@@ -1,9 +1,6 @@
 ---
 title: 'Lingjiao Waterfall: Pingxi Travel Guide (4.1★)'
-description: >-
-  Lingjiao Waterfall (also spelled Lingjiao/Língjiǎo Falls) sits in Pingxi
-  District, New Taipei City, reached by a short rainforest trail off the old
-  railway line. 4.1★ (2,131 reviews) — what visitors say, hours, and tips.
+description: Lingjiao Waterfall (also spelled Lingjiao/Língjiǎo Falls) sits in Pingxi District, New Taipei City, reached by a short rainforest trail off the old railway line. 4.1★ (2,131 reviews). What visitors say, hours, and tips.
 country: Taiwan
 region: Pingxi
 category: attraction

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: nara-nara-national-museum
-srcHash: '6e13c56b1b4b'
+srcHash: '69f4b9343d5a'
 title: 'Museo Nacional de Nara: Guía de viaje (4,4★)'
 description: 'Visite el Museo Nacional de Nara por su colección de escultura budista, en especial la evocadora galería subterránea de budas de bronce dorado y madera de la Sala de Escultura Budista de Nara. 4,4★ (5.688 reseñas): lo que opinan los visitantes, horarios y consejos.'
 quickAnswer: Visite el Museo Nacional de Nara por su colección de escultura budista, en especial la evocadora galería subterránea de budas de bronce dorado y madera de la Sala de Escultura Budista de Nara. Se encuentra dentro del Parque de Nara, a 5-10 minutos a pie de la estación de Kintetsu Nara, y combina fácilmente con una visita al Todai-ji y al Kasuga Taisha. Los fines de semana la afluencia alcanza su punto máximo entre las 11:00 y las 16:00, así que conviene reservar la última hora antes del cierre (16:00-17:00) para disfrutar de una visita más tranquila.

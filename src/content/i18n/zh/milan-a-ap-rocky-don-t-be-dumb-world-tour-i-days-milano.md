@@ -3,7 +3,7 @@ lang: zh
 slug: milan-a-ap-rocky-don-t-be-dumb-world-tour-i-days-milano
 srcHash: '9b9f9ff03e42'
 title: A$AP Rocky "Don't Be Dumb"世界巡演（I-Days Milano）：日期、门票与场馆信息（米兰）
-description: A$AP Rocky的"Don't Be Dumb"世界巡演原定于2026年9月10日在米兰圣西罗竞马场（Ippodromo SNAI San Siro）举办I-DAYS Milano站——本文介绍场馆、交通与门票信息。
+description: A$AP Rocky的"Don't Be Dumb"世界巡演原定于2026年9月10日在米兰圣西罗竞马场（Ippodromo SNAI San Siro）举办I-DAYS Milano站。本文介绍场馆、交通与门票信息。
 quickAnswer: A$AP Rocky"Don't Be Dumb"世界巡演的意大利唯一场次，原定于2026年9月10日在米兰圣西罗竞马场（Ippodromo SNAI San Siro）举行，即I-DAYS Milano Coca-Cola音乐节的一部分。这座场馆是紧邻圣西罗球场的历史悠久的赛马场，可通过地铁5号线（San Siro Ippodromo站）抵达。门票通过I-DAYS及其授权合作伙伴销售，分为普通入场票和升级票档。
 faq:
   - q: 演唱会具体在哪里举行？

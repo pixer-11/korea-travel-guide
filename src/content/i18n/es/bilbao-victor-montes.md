@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bilbao-victor-montes
-srcHash: 'd44663d7c9f8'
+srcHash: 'dccabca6820c'
 title: 'Víctor Montes: dónde comer en Bilbao'
 description: Víctor Montes se encuentra en la Plaza Nueva (Plaza Berria), en el Casco Viejo de Bilbao, dentro de un antiguo edificio de mercado con una fachada pintada de gran carácter. Aquí se viene a tomar pintxos vascos clásicos en la barra o a disfrutar de un menú de precio medio en el comedor de atrás.
 quickAnswer: Víctor Montes se encuentra en la Plaza Nueva (Plaza Berria), en el Casco Viejo de Bilbao, dentro de un antiguo edificio de mercado con una fachada pintada de gran carácter. Aquí se viene a tomar pintxos vascos clásicos en la barra o a disfrutar de un menú de precio medio en el comedor de atrás. Es un local realmente popular (4,4 estrellas y más de 5.000 reseñas), así que conviene ir a comer un día de semana hacia la una de la tarde, o hacer una ronda de pintxos a primera hora de la tarde, antes de las ocho, para evitar las aglomeraciones. Los pintxos en la barra tienen un precio asequible, mientras que comer sentado sale más caro.

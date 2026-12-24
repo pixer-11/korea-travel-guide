@@ -1,6 +1,6 @@
 ---
 title: 'Lei: New York Travel Guide'
-description: 'Lei in New York, United States — a new/trending spot: what it is, where it is, and how to visit.'
+description: Lei is a Chinese home-cooking wine bar in Manhattan's Chinatown that picked up a James Beard award and a spot on Bon Appétit's best new restaurants of 2026, so tables are getting harder to land.
 country: United States
 region: New York
 category: hidden-gem

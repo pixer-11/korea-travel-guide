@@ -1,6 +1,6 @@
 ---
 title: 'Chambacú: Where to Eat in Barcelona'
-description: 'Chambacú in Barcelona, Spain — a new/trending spot: what it is, where it is, and how to visit.'
+description: Chambacú is a Colombian-rooted Latin American restaurant on Carrer de Muntaner in Barcelona's Eixample district, from chef Santiago Sánchez Arango.
 country: Spain
 region: Barcelona
 category: restaurant

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: macau-peninsula-wong-chi-kei
-srcHash: '0d8f872a350e'
+srcHash: '5c5d11a346af'
 title: 'Wong Chi Kei: dónde comer en la península de Macao (4.1★)'
 description: En la Rua de Cinco de Outubro, en la península de Macao, Wong Chi Kei sirve fideos cantoneses a precios económicos. Con 4.1★ y 285 reseñas, le contamos qué opinan los visitantes, su horario y algunos consejos.
 quickAnswer: En la Rua de Cinco de Outubro, en la península de Macao, se encuentra Wong Chi Kei, una casa de fideos cantonesa de precios económicos. Lo más recomendable son los fideos con wonton, los fideos secos con huevas de gamba o un cuenco de congee. Abre todos los días de 10 a. m. a medianoche, así que sirve tanto para un almuerzo temprano como para una cena tardía después de recorrer las calles antiguas que se extienden al oeste de la plaza del Senado (Largo do Senado).

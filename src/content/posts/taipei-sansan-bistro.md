@@ -50,31 +50,15 @@ quickAnswer: >-
   confirm current hours directly, and expect a scene as much as a meal.
 faq:
   - q: Do I need a reservation for Sansan Bistro?
-    a: >-
-      Yes — strongly recommended, especially since its January 2026 Michelin
-      Guide Taiwan listing. Book through the restaurant's official channel as
-      early as possible and have a backup date ready.
+    a: Yes, strongly recommended, especially since its January 2026 Michelin Guide Taiwan listing. Book through the restaurant's official channel as early as possible and have a backup date ready.
   - q: What kind of food does Sansan Bistro serve?
-    a: >-
-      Neo-Sichuan cuisine — classic ma-la, chili, and fermented flavors reworked
-      with modern technique and plating — paired with an inventive,
-      spice-friendly cocktail menu rather than typical Sichuan beer-and-baijiu
-      service.
+    a: Neo-Sichuan cuisine — classic ma-la, chili, and fermented flavors reworked with modern technique and plating — paired with an inventive, spice-friendly cocktail menu rather than typical Sichuan beer-and-baijiu service.
   - q: How much does a meal cost?
-    a: >-
-      Specific pricing isn't published here and can change; confirm current menu
-      pricing directly with the restaurant before booking, especially given its
-      recent surge in popularity.
+    a: Specific pricing isn't published here and can change; confirm current menu pricing directly with the restaurant before booking, especially given its recent surge in popularity.
   - q: What's the best time to visit to actually get a table?
-    a: >-
-      Early weeknight dinner seatings are generally the easiest to book at newly
-      Michelin-listed restaurants; weekends fill fastest. Always confirm hours
-      directly, as these can change post-recognition.
+    a: Early weeknight dinner seatings are generally the easiest to book at newly Michelin-listed restaurants; weekends fill fastest. Always confirm hours directly, as these can change post-recognition.
   - q: What should I wear or expect atmosphere-wise?
-    a: >-
-      The dining room has a moody, design-led look — burgundy-red tones with
-      wood and metal accents — so smart-casual dress fits the vibe better than
-      strictly casual attire.
+    a: The dining room has a moody, design-led look (burgundy-red tones with wood and metal accents), so smart-casual dress fits the vibe better than strictly casual attire.
 aiGenerated: true
 draft: true
 updatedDate: '2026-11-18'

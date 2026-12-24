@@ -1,6 +1,6 @@
 ---
 title: "Markthalle: Stuttgart Travel Guide (4.6★)"
-description: "Markthalle Stuttgart is the city-centre food hall at Dorotheenstraße 4, a short walk from Schillerplatz and the Altes Schloss, with cheese, meat and international stalls under an early-1900s art nouveau roof. 4.6★ (9,994 reviews) — what visitors say, hours, and tips."
+description: Markthalle Stuttgart is the city-centre food hall at Dorotheenstraße 4, a short walk from Schillerplatz and the Altes Schloss, with cheese, meat and international stalls under an early-1900s art nouveau roof. 4.6★ (9,994 reviews). What visitors say, hours, and tips.
 country: "Germany"
 region: "Stuttgart"
 category: "hidden-gem"

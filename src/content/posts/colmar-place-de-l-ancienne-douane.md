@@ -1,6 +1,6 @@
 ---
 title: "Place de l'Ancienne Douane: Colmar Travel Guide (4.8★)"
-description: "Place de l'Ancienne Douane is an open square in Colmar's old town. 4.8★ (210 reviews) — what visitors say, hours, and tips."
+description: Place de l'Ancienne Douane is an open square in Colmar's old town. 4.8★ (210 reviews). What visitors say, hours, and tips.
 country: "France"
 region: "Colmar"
 category: "hidden-gem"

@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: matamata-hobbiton-movie-set
-srcHash: 'eaa9446aeeeb'
+srcHash: '210d63c921e7'
 title: 霍比屯电影片场：玛塔玛塔旅行指南（4.7★）
 description: 霍比屯电影片场位于新西兰怀卡托地区一座仍在经营的牧羊场里，地址在 Buckland Road，从玛塔玛塔（Matamata）开车过去约15分钟。评分4.7★（284条评价），本文汇总游客评价、开放时间和游览建议。
 quickAnswer: 霍比屯电影片场坐落在新西兰怀卡托地区的一座牧羊场里，牧场至今仍在经营，地址在 Buckland Road，距玛塔玛塔（Matamata）镇约15分钟车程。片场只能跟随导览团参观，每一团都要先搭乘接驳大巴进场。出发前请先在网上订票，算上大巴往返，整个行程预留约两个半小时即可。本周的发团时间请以官网为准。

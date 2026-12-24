@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: kep-popokvil-waterfall
-srcHash: '887ad3efe0f7'
+srcHash: '038df634d930'
 title: 波哥瀑布（Popokvil Waterfall）：贡布旅行指南（4.0★）
 description: 波哥瀑布位于贡布上方高原的波哥国家公园内，评分4.0★（1,043条评价）。本文汇总游客评价、开放时间与实用贴士。
 quickAnswer: 波哥瀑布位于贡布上方的高原上，属于波哥国家公园（Bokor National Park）。瀑布分上下两层，中间由一条步道相连。雨季（大约5月至10月）水量充沛，游客也最多。建议早点出发，因为山里的雾气和降雨往往到午后就会越来越重。

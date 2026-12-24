@@ -57,29 +57,15 @@ quickAnswer: >-
   crowds rather than expecting solitude.
 faq:
   - q: How do I get to the Temple of Heaven by subway?
-    a: >-
-      Take Beijing Subway Line 5 to Tiantiandong Gate (Temple of Heaven East
-      Gate) station, which lets you out right at the East Gate; Line 8 also
-      serves the area nearby.
+    a: Take Beijing Subway Line 5 to Tiantiandong Gate (Temple of Heaven East Gate) station, which lets you out right at the East Gate; Line 8 also serves the area nearby.
   - q: How much time should I plan for a visit?
-    a: >-
-      Two to three hours covers the main axis (South Gate, Round Altar, Imperial
-      Vault, Hall of Prayer for Good Harvests); add extra time if you want to
-      sit in the surrounding park like local visitors do.
+    a: Two to three hours covers the main axis (South Gate, Round Altar, Imperial Vault, Hall of Prayer for Good Harvests); add extra time if you want to sit in the surrounding park like local visitors do.
   - q: Do I need a special ticket to enter the halls?
-    a: >-
-      Yes — a park-only ticket exists but won't admit you to the inner
-      monuments. Buy the combined ticket that includes the Hall of Prayer for
-      Good Harvests, Echo Wall, and Round Altar.
+    a: Yes, a park-only ticket exists but won't admit you to the inner monuments. Buy the combined ticket that includes the Hall of Prayer for Good Harvests, Echo Wall, and Round Altar.
   - q: When is it least crowded?
-    a: >-
-      Right at opening in the early morning, or after about 4pm, are calmest;
-      tour groups tend to fill the site from mid-morning into early afternoon.
+    a: Right at opening in the early morning, or after about 4pm, are calmest; tour groups tend to fill the site from mid-morning into early afternoon.
   - q: What's nearby if I want to combine this with another sight?
-    a: >-
-      The Temple of Heaven sits south of the Forbidden City and Tiananmen Square
-      along Beijing's historic axis, making it easy to pair with a full day
-      exploring central Dongcheng District.
+    a: The Temple of Heaven sits south of the Forbidden City and Tiananmen Square along Beijing's historic axis, making it easy to pair with a full day exploring central Dongcheng District.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-27'

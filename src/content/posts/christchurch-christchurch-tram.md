@@ -1,10 +1,6 @@
 ---
 title: 'Christchurch Tram: Travel Guide (4.6★)'
-description: >-
-  The Christchurch Tram is a narrated heritage tram loop around Christchurch
-  Central City, boarding from stops including 109 Worcester Street, with hop-on,
-  hop-off travel between landmarks like Cathedral Square, New Regent Street and
-  the Arts Centre. 4.6★ (2,318 reviews) — what visitors say, hours, and tips.
+description: The Christchurch Tram is a narrated heritage tram loop around Christchurch Central City, boarding from stops including 109 Worcester Street, with hop-on, hop-off travel between landmarks like Cathedral Square, New Regent Street and the Arts Centre. 4.6★ (2,318 reviews). What visitors say, hours, and tips.
 country: New Zealand
 region: Christchurch
 category: attraction

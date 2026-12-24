@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bologna-piazza-maggiore
-srcHash: 'ace300814088'
+srcHash: 'c4075045381f'
 title: 'Piazza Maggiore: guía de viaje de Bolonia'
 description: Piazza Maggiore es el corazón medieval de Bolonia, enmarcado por la fachada de mármol inacabada de la Basílica de San Petronio, el almenado Palazzo d'Accursio y el Palazzo dei Notai, y la vecina Piazza del Nettuno con la fuente de bronce de Neptuno de Giambologna.
 quickAnswer: Piazza Maggiore es el corazón medieval de Bolonia, enmarcado por la fachada de mármol inacabada de la Basílica de San Petronio, el almenado Palazzo d'Accursio y el Palazzo dei Notai, y la vecina Piazza del Nettuno con la fuente de bronce de Neptuno de Giambologna. Es gratuita, está abierta todo el día, y se disfruta mejor a primera hora de la mañana (antes de las 9h) o después de cenar, ya que a mediodía y a primera hora de la tarde es cuando hay más afluencia. Reserva entre 45 minutos y una hora solo para sentarte, contemplar el ladrillo visto y recorrer los soportales del perímetro.
@@ -26,7 +26,7 @@ Esto es Piazza Maggiore, y ha sido el salón cívico de Bolonia desde el siglo X
 
 ## Qué estás viendo en realidad
 
-El muro imponente en el lado sur de la plaza es la Basílica de San Petronio (Basilica di San Petronio) —y si la fachada parece inacabada, es porque lo está. Fíjate bien: el tercio inferior es mármol pulido en blanco y rosa con un patrón geométrico preciso, y por encima el ladrillo queda en bruto, expuesto, a la espera de un revestimiento que nunca llegó (cuenta la leyenda que los fondos se destinaron, en cambio, a construir el Archiginnasio de la universidad).
+El muro imponente en el lado sur de la plaza es la Basílica de San Petronio (Basilica di San Petronio), y si la fachada parece inacabada, es porque lo está. Fíjate bien: el tercio inferior es mármol pulido en blanco y rosa con un patrón geométrico preciso, y por encima el ladrillo queda en bruto, expuesto, a la espera de un revestimiento que nunca llegó (cuenta la leyenda que los fondos se destinaron, en cambio, a construir el Archiginnasio de la universidad).
 
 Entra —la nave es gratuita— y estarás dentro de una de las iglesias de ladrillo más grandes del mundo, con un reloj de sol grabado en el suelo por el astrónomo Cassini en 1655 que todavía funciona.
 

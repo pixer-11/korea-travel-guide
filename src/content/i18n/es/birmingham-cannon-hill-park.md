@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: birmingham-cannon-hill-park
-srcHash: 'c1632cd77d28'
+srcHash: '3b98047467e1'
 title: 'Cannon Hill Park: guía de viaje de Birmingham (4.6★)'
 description: En el límite entre Moseley y Edgbaston, a unas dos millas al sur del centro de Birmingham, se extiende Cannon Hill Park. Con una valoración de 4.6★ (11,677 reseñas), le contamos qué opinan los visitantes, sus horarios y algunos consejos.
 quickAnswer: A unas dos millas al sur del centro de Birmingham, en el límite entre Moseley y Edgbaston, se encuentra Cannon Hill Park. Abre todos los días de 7:30am a 8:15pm y ofrece lagos con barcas, minigolf, pistas de tenis y senderos. Si busca tranquilidad, venga entre semana de 8am a 10am o el fin de semana de 8am a 9am. Evite llegar entre las 10am y las 7pm un fin de semana soleado.

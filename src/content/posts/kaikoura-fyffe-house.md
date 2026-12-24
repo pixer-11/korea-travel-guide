@@ -1,6 +1,6 @@
 ---
 title: "Fyffe House: Kaikoura Travel Guide (4.5★)"
-description: "Fyffe House is Kaikōura's oldest surviving building, a small timber whaling-era cottage at 62 Avoca Street on the road out to the Kaikōura Peninsula, run as a museum by Heritage New Zealand. 4.5★ (302 reviews) — what visitors say, hours, and tips."
+description: Fyffe House is Kaikōura's oldest surviving building, a small timber whaling-era cottage at 62 Avoca Street on the road out to the Kaikōura Peninsula, run as a museum by Heritage New Zealand. 4.5★ (302 reviews). What visitors say, hours, and tips.
 country: "New Zealand"
 region: "Kaikoura"
 category: "hidden-gem"

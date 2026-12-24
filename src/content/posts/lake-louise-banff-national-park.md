@@ -1,6 +1,6 @@
 ---
 title: "Banff National Park: Lake Louise Travel Guide (4.8★)"
-description: "Banff National Park's Lake Louise is a glacier-fed lake 57 km west of Banff town in Alberta, reached off the Trans-Canada Highway, with the Victoria Glacier at its far end and the Fairmont Chateau Lake Louise on its shore. 4.8★ (29,742 reviews) — what visitors say, hours, and tips."
+description: Banff National Park's Lake Louise is a glacier-fed lake 57 km west of Banff town in Alberta, reached off the Trans-Canada Highway, with the Victoria Glacier at its far end and the Fairmont Chateau Lake Louise on its shore. 4.8★ (29,742 reviews). What visitors say, hours, and tips.
 country: "Canada"
 region: "Lake Louise"
 category: "attraction"

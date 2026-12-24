@@ -1,9 +1,6 @@
 ---
 title: 'Independence Park: Sihanoukville Travel Guide (4.3★)'
-description: >-
-  Independence Park in Sihanoukville is the hillside park around the
-  Independence Monument on Victory Hill, open 24 hours and free to enter. 4.3★
-  (383 reviews) — what visitors say, hours, and tips.
+description: Independence Park in Sihanoukville is the hillside park around the Independence Monument on Victory Hill, open 24 hours and free to enter. 4.3★ (383 reviews). What visitors say, hours, and tips.
 country: Cambodia
 region: Sihanoukville
 category: attraction

@@ -1,9 +1,6 @@
 ---
 title: 'Kiyomizu-dera: Kyoto Travel Guide (4.6★)'
-description: >-
-  Kiyomizu-dera, the wooden temple on Mount Otowa in Kyoto's Higashiyama Ward,
-  opens daily from 6am to 6pm and rewards an early arrival. 4.6★ (76,308
-  reviews) — what visitors say, hours, and tips.
+description: Kiyomizu-dera, the wooden temple on Mount Otowa in Kyoto's Higashiyama Ward, opens daily from 6am to 6pm and rewards an early arrival. 4.6★ (76,308 reviews). What visitors say, hours, and tips.
 country: Japan
 region: Kyoto
 category: attraction

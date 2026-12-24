@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: austin-texas-farmers-market-at-mueller
-srcHash: '756273c37379'
+srcHash: '6c3e875ea96a'
 title: 'Texas Farmers'' Market en Mueller: guía de viaje de Austin (4,7★)'
 description: 'El Texas Farmers'' Market en Mueller solo abre los domingos, de 10:00 a 14:00, en el 2006 Philomena St, en el barrio de Mueller, sobre el terreno del antiguo aeropuerto de Austin. 4,7★ (1.418 opiniones): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Texas Farmers' Market en Mueller solo abre los domingos, de 10:00 a 14:00, en el 2006 Philomena St, en el barrio de Mueller, sobre el terreno del antiguo aeropuerto de la ciudad. Conviene llegar temprano para encontrar la mejor selección de productos y aparcar sin problemas. Después, vale la pena reservar tiempo para pasear por Lake Park, que está justo al lado.

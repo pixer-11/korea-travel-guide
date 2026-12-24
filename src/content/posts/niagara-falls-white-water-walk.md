@@ -1,9 +1,6 @@
 ---
 title: 'White Water Walk: Niagara Falls Travel Guide (4.6★)'
-description: >-
-  White Water Walk in Niagara Falls, Ontario, is a Niagara Parks attraction on
-  River Road, about 3 km downriver from the Horseshoe Falls. 4.6★ (8,208
-  reviews) — what visitors say, hours, and tips.
+description: White Water Walk in Niagara Falls, Ontario, is a Niagara Parks attraction on River Road, about 3 km downriver from the Horseshoe Falls. 4.6★ (8,208 reviews). What visitors say, hours, and tips.
 country: Canada
 region: Niagara Falls
 category: hidden-gem

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: da-lat-da-lat-market
-srcHash: 'ad6c6dd6ea0a'
+srcHash: '89301f4679c9'
 title: 'Mercado de Da Lat: Guía de viaje (4,5★)'
 description: 'El Mercado de Da Lat (Chợ Đà Lạt) se encuentra en el número 24 de la calle Nguyễn Thị Minh Khai, en el barrio de Xuân Hương, en pleno centro de Da Lat, a poca distancia cuesta arriba del lago Xuan Huong. 4,5★ (1.697 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Mercado de Da Lat (Chợ Đà Lạt) se encuentra en el número 24 de la calle Nguyễn Thị Minh Khai, en el barrio de Xuân Hương, en pleno centro de Da Lat, a poca distancia cuesta arriba del lago Xuan Huong. Conviene ir de día para comprar fruta deshidratada, té de alcachofa y productos del altiplano, y volver por la noche, cuando los puestos callejeros de la entrada se llenan de papel de arroz a la parrilla y leche de soja caliente. Aquí no se indican horarios de apertura, así que conviene comprobarlos antes de ir.

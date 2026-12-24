@@ -51,13 +51,7 @@ place:
 tags:
   - rome
   - new & trending
-quickAnswer: >-
-  Luna is a 2025 specialty coffee-and-brunch spot near Piazza Barberini, opened
-  by the team behind Faro and Aliena Coffee Roasters, pairing a serious espresso
-  program with an in-house bakery and a playful space-themed menu. It's best
-  treated as a mid-morning or weekend brunch stop while exploring central Rome —
-  arrive without a fixed time slot expectation and confirm current hours before
-  heading over, since new openings adjust schedules often in their first year.
+quickAnswer: Luna is a 2025 specialty coffee-and-brunch spot near Piazza Barberini, opened by the team behind Faro and Aliena Coffee Roasters, pairing a serious espresso program with an in-house bakery and a playful space-themed menu. It's best treated as a mid-morning or weekend brunch stop while exploring central Rome. Arrive without a fixed time slot expectation and confirm current hours before heading over, since new openings adjust schedules often in their first year.
 faq:
   - q: How do I get to Luna in Rome?
     a: >-

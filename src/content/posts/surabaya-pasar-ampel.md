@@ -1,6 +1,6 @@
 ---
 title: "Pasar Ampel: Surabaya Travel Guide (4.5★)"
-description: "Pasar Ampel is the market alley that runs off Jalan Nyamplungan in Surabaya's Ampel district, right beside the Sunan Ampel mosque and tomb complex. 4.5★ (3,173 reviews) — what visitors say, hours, and tips."
+description: Pasar Ampel is the market alley that runs off Jalan Nyamplungan in Surabaya's Ampel district, right beside the Sunan Ampel mosque and tomb complex. 4.5★ (3,173 reviews). What visitors say, hours, and tips.
 country: "Indonesia"
 region: "Surabaya"
 category: "hidden-gem"

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: beijing-central-radio-tv-tower
-srcHash: 'b6f5575c0c3b'
+srcHash: '88ad1265172c'
 title: 'Torre Central de Radio y Televisión: guía de viaje de Pekín (4.1★)'
 description: 'En el distrito de Haidian, junto a la Tercera Ronda Oeste y frente al parque Yuyuantan, se alza la Torre Central de Radio y Televisión de Pekín. 4.1★ (129 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En el distrito de Haidian, junto a la Tercera Ronda Oeste de Pekín y justo enfrente del parque Yuyuantan, se alza la Torre Central de Radio y Televisión. Cuenta con un restaurante giratorio y con un mirador al aire libre desde el que se domina toda la ciudad. Conviene subir un día despejado, a ser posible cuando el viento del norte haya limpiado el aire, y reservar entre 1.5 y 2 horas para la visita.

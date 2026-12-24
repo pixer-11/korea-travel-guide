@@ -1,10 +1,6 @@
 ---
 title: 'Fo Guang Shan Buddha Museum: Kaohsiung Travel Guide (4.6★)'
-description: >-
-  Fo Guang Shan Buddha Museum, in Kaohsiung's Dashu District, is a sprawling
-  complex of eight pagodas leading to a 36-meter bronze Amitabha Buddha, free to
-  enter and open 9am–6pm most weekdays (till 7pm weekends, closed Tuesdays).
-  4.6★ (40,152 reviews) — what visitors say, hours, and tips.
+description: Fo Guang Shan Buddha Museum, in Kaohsiung's Dashu District, is a sprawling complex of eight pagodas leading to a 36-meter bronze Amitabha Buddha, free to enter and open 9am–6pm most weekdays (till 7pm weekends, closed Tuesdays). 4.6★ (40,152 reviews). What visitors say, hours, and tips.
 country: Taiwan
 region: Kaohsiung
 category: attraction

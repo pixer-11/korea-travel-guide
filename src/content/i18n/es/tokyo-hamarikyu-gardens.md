@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tokyo-hamarikyu-gardens
-srcHash: '147c95ebf7c9'
+srcHash: '6ce456fcd241'
 title: 'Jardines Hamarikyu: guía de viaje de Tokio (4,5★)'
 description: 'Los Jardines Hamarikyu, en el distrito de Chuo (Tokio), son un jardín señorial del siglo XVII a orillas de la bahía de Tokio, abierto todos los días de 9:00 a 17:00. 4,5★ (13.180 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: Los Jardines Hamarikyu, en el distrito de Chuo (Tokio), son un jardín señorial del siglo XVII a orillas de la bahía de Tokio, abierto todos los días de 9:00 a 17:00. Entre semana hay tranquilidad a cualquier hora; los fines de semana conviene ir entre las 9:00 y las 11:00, ya que de 12:00 a 16:00 se concentra la mayor afluencia. Calcule entre 60 y 90 minutos, más si se detiene en la casa de té.

@@ -1,9 +1,6 @@
 ---
 title: 'Belcher Bay Park: Kennedy Town Travel Guide (4.0★)'
-description: >-
-  Belcher Bay Park is a slim, tree-shaded waterfront strip in Kennedy Town, good
-  for an early jog, a harbour sunset, or letting kids loose in the playground.
-  4.0★ (1,626 reviews) — what visitors say, hours, and tips.
+description: Belcher Bay Park is a slim, tree-shaded waterfront strip in Kennedy Town, good for an early jog, a harbour sunset, or letting kids loose in the playground. 4.0★ (1,626 reviews). What visitors say, hours, and tips.
 country: Hong Kong
 region: Kennedy Town
 category: attraction
@@ -74,27 +71,15 @@ quickAnswer: >-
   30–45 minutes unless you're settling in for a picnic.
 faq:
   - q: How do I get to Belcher Bay Park from the MTR?
-    a: >-
-      Take the Island Line to Kennedy Town Station (the western terminus), leave
-      via Exit A, and walk downhill toward the water for about 8–10 minutes.
+    a: Take the Island Line to Kennedy Town Station (the western terminus), leave via Exit A, and walk downhill toward the water for about 8–10 minutes.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekends between 7am and 8am are calmest, before joggers, families, and
-      dog walkers arrive. Crowds build steadily and stay heavy from 10am to 10pm
-      on weekends.
+    a: Weekends between 7am and 8am are calmest, before joggers, families, and dog walkers arrive. Crowds build steadily and stay heavy from 10am to 10pm on weekends.
   - q: Is Belcher Bay Park open at night?
-    a: >-
-      Yes, it's open 24 hours every day of the week. Lighting after dark is
-      functional rather than scenic, so it suits a stroll more than lingering.
+    a: Yes, it's open 24 hours every day of the week. Lighting after dark is functional rather than scenic, so it suits a stroll more than lingering.
   - q: How much time should I plan for a visit?
-    a: >-
-      Most people spend 30–45 minutes walking the promenade and playground area.
-      Bring a mat and snacks if you want to stay longer for a sunset picnic.
+    a: Most people spend 30–45 minutes walking the promenade and playground area. Bring a mat and snacks if you want to stay longer for a sunset picnic.
   - q: Is there food and drink inside the park?
-    a: >-
-      No, there are no kiosks inside — bring your own water. Cafés and noodle
-      shops are just outside on Belcher's Street and North Street, and Kennedy
-      Town's main food streets are a short walk uphill.
+    a: No, there are no kiosks inside. Bring your own water. Cafés and noodle shops are just outside on Belcher's Street and North Street, and Kennedy Town's main food streets are a short walk uphill.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-10'

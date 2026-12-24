@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: pavlodar-mashkhur-zhusup-mosque
-srcHash: 'ee1a4681f0c2'
+srcHash: '1630338940bc'
 title: 'Mezquita Mashkhur Zhusup: guía de viaje de Pavlodar (4.9★)'
 description: La mezquita Mashkhur Zhusup es la principal de Pavlodar y el monumento más conocido de la ciudad. Se encuentra en Makhmet Qayyrbayev St 107, en pleno centro, a poca distancia a pie o en coche del malecón del Irtish. Tiene una valoración de 4.9★ (1,923 reseñas). Aquí encontrará las opiniones de los visitantes, información sobre horarios y consejos prácticos.
 quickAnswer: La mezquita Mashkhur Zhusup es la principal de Pavlodar y el monumento más conocido de la ciudad. Está en Makhmet Qayyrbayev St 107, en pleno centro, a poca distancia a pie o en coche del malecón del Irtish. Por lo general se admiten visitantes fuera de las horas de oración. Conviene vestir con recato, las mujeres deben llevar pañuelo para la cabeza y, si quiere recorrerla con calma, es mejor evitar la oración del mediodía del viernes. Calcule entre 45 minutos y una hora para la visita y consulte los horarios en el lugar antes de ir.

@@ -1,6 +1,6 @@
 ---
 title: "New Praya: Kennedy Town Travel Guide (4.3★)"
-description: "New Praya, Kennedy Town is the harbour-edge street at the western end of Hong Kong Island, a short downhill walk from Kennedy Town MTR station (Island Line terminus). 4.3★ (129 reviews) — what visitors say, hours, and tips."
+description: New Praya, Kennedy Town is the harbour-edge street at the western end of Hong Kong Island, a short downhill walk from Kennedy Town MTR station (Island Line terminus). 4.3★ (129 reviews). What visitors say, hours, and tips.
 country: "Hong Kong"
 region: "Kennedy Town"
 category: "attraction"

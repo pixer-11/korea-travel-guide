@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: darwin-stokes-hill-wharf
-srcHash: 'b86d08834297'
+srcHash: 'f6d14aba4360'
 title: 'Stokes Hill Wharf: guía de viaje de Darwin (4.4★)'
 description: En pleno Darwin Waterfront, en 45 Stokes Hill Rd (Darwin City), se encuentra Stokes Hill Wharf. Con una valoración de 4.4★ (3,212 reseñas), le contamos qué opinan los visitantes, los horarios y algunos consejos prácticos.
 quickAnswer: En el Darwin Waterfront, en 45 Stokes Hill Rd (Darwin City), se encuentra Stokes Hill Wharf, un muelle histórico que sigue en activo. Cuenta con una plataforma de pesca, restaurantes informales, un centro turístico y amplias vistas sobre el puerto. Actualmente abre de 11am–9pm. Si busca tranquilidad, vaya entre semana de 11am a 12pm; los fines de semana, de 5pm a 9pm, es cuando más gente hay, así que conviene evitar esa franja.

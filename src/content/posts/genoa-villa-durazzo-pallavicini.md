@@ -1,6 +1,6 @@
 ---
 title: 'Villa Durazzo-Pallavicini: Genoa Travel Guide (4.6★)'
-description: Villa Durazzo-Pallavicini in Genoa's Pegli district is a 19th-century romantic park laid out as a theatrical walk through fake ruins, a lake and a small botanical garden, with the villa museum at its heart. 4.6★ (3,271 reviews) — what visitors say, hours, and tips.
+description: Villa Durazzo-Pallavicini in Genoa's Pegli district is a 19th-century romantic park laid out as a theatrical walk through fake ruins, a lake and a small botanical garden, with the villa museum at its heart. 4.6★ (3,271 reviews). What visitors say, hours, and tips.
 country: Italy
 region: Genoa
 category: attraction

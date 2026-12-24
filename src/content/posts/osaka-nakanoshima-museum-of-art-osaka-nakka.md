@@ -1,9 +1,6 @@
 ---
 title: 'Nakanoshima Museum of Art, Osaka (NAKKA): Travel Guide'
-description: >-
-  The Nakanoshima Museum of Art, Osaka (NAKKA) sits on Nakanoshima island in
-  Kita Ward, a five-minute walk from Watanabebashi Station. 4.4★ (6,604 reviews)
-  — what visitors say, hours, and tips.
+description: The Nakanoshima Museum of Art, Osaka (NAKKA) sits on Nakanoshima island in Kita Ward, a five-minute walk from Watanabebashi Station. 4.4★ (6,604 reviews). What visitors say, hours, and tips.
 country: Japan
 region: Osaka
 category: attraction

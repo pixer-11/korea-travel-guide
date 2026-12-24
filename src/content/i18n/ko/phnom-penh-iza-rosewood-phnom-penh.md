@@ -1,9 +1,9 @@
 ---
 lang: ko
 slug: phnom-penh-iza-rosewood-phnom-penh
-srcHash: 'daf81d3246ff'
+srcHash: 'd1aa02d8dc2d'
 title: '이자(Iza, 로즈우드 프놈펜): 어디서 먹을까'
-description: 캄보디아 프놈펜에서 요즘 뜨고 있는 곳, 로즈우드 프놈펜(Rosewood Phnom Penh) 안에 자리한 이자(Iza)를 소개합니다. 어떤 곳인지, 어디에 있는지, 어떻게 방문하면 되는지 정리했습니다.
+description: 이자는 모니봉 대로(Monivong Boulevard)에 있는 바타낙 캐피탈 타워(Vattanac Capital Tower) 높은 층, 로즈우드 프놈펜 안에 자리한 일본 파인다이닝 레스토랑입니다.
 quickAnswer: 이자는 모니봉 대로(Monivong Boulevard)에 있는 바타낙 캐피탈 타워(Vattanac Capital Tower) 높은 층, 로즈우드 프놈펜 안에 자리한 일본 파인다이닝 레스토랑입니다. 일본 요리 기술에 대한 확실한 실력을 갖춘 셰프를 중심으로 운영되며, 가볍게 들르는 곳이라기보다는 프놈펜을 대표하는 고급 레스토랑 중 하나로 자리매김했습니다. 호텔을 통해 미리 예약하시고, 로즈우드 계열 레스토랑은 영업시간과 좌석 운영이 계절에 따라 바뀌는 편이니 방문 전에 최신 정보를 다시 확인하시기 바랍니다.
 faq:
   - q: 이자는 어떻게 예약하나요?

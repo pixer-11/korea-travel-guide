@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: lyon-les-grands-buffets-lyonnais
-srcHash: '71f209363383'
+srcHash: '19690f62bc8e'
 title: 'Les Grands Buffets Lyonnais: dónde comer en Lyon (4.3★)'
 description: 'Les Grands Buffets Lyonnais, en Rue du Bœuf, en Vieux Lyon, es un amplio bufet libre de clásicos lyoneses —charcutería, quenelles, quesos, asados y postres— a precio fijo. 4.3★ (5.825 reseñas): qué dicen los visitantes, horarios y consejos.'
 quickAnswer: Les Grands Buffets Lyonnais, en Rue du Bœuf, en Vieux Lyon, es un amplio bufet libre de clásicos lyoneses —charcutería, quenelles, quesos, asados y postres— a precio fijo. Cierra los lunes y martes, y abre para comer y cenar de miércoles a sábado, solo para comer los domingos. Los fines de semana hay mucho movimiento desde el mediodía hasta las 22:00, así que conviene llegar justo a la apertura para conseguir las mesas más tranquilas.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuándo es el momento más tranquilo para ir?
     a: La comida entre semana, o justo a la apertura del mediodía o de las 19:00, ofrece las mejores probabilidades de evitar espera; los fines de semana hay mucho movimiento desde el mediodía hasta las 22:00.
   - q: ¿Cuánto cuesta?
-    a: Se sitúa en el rango de precio medio-alto para Lyon (nivel de precio 3 de 4), con una tarifa de bufet fija en lugar de carta — conviene confirmar el precio actual al reservar.
+    a: Se sitúa en el rango de precio medio-alto para Lyon (nivel de precio 3 de 4), con una tarifa de bufet fija en lugar de carta. Conviene confirmar el precio actual al reservar.
   - q: ¿Cómo llego sin coche?
     a: Toma la línea D de metro hasta la estación Vieux Lyon–Cathédrale Saint-Jean, y luego camina unos minutos por las calles del casco antiguo hasta Rue du Bœuf.
 ---
@@ -34,11 +34,11 @@ La parada de metro más cercana es Vieux Lyon–Cathédrale Saint-Jean, en la l�
 
 El formato bufet permite armar tu propia estrategia, pero hay algunos platos lyoneses que conviene priorizar antes de llenarse de pan:
 
-- **Quenelles de brochet** — dumplings de lucio en una salsa untuosa, un sello distintivo de Lyon
-- **Mesa de charcutería** — rosette de Lyon, saucisson, patés
-- **Tabla de quesos** — busca el Saint-Marcellin y un buen Comté
-- **Asados trinchados** — lo que toque ese día en la línea caliente rotativa
-- **Postres** — tartas, mousses y, normalmente, algo cargado de chocolate
+- **Quenelles de brochet**: dumplings de lucio en una salsa untuosa, un sello distintivo de Lyon
+- **Mesa de charcutería**: rosette de Lyon, saucisson, patés
+- **Tabla de quesos**: busca el Saint-Marcellin y un buen Comté
+- **Asados trinchados**: lo que toque ese día en la línea caliente rotativa
+- **Postres**: tartas, mousses y, normalmente, algo cargado de chocolate
 
 Toma tu tiempo. La sala premia un recorrido pausado en dos tiempos, mejor que un único asalto frenético de amontonar platos.
 
@@ -54,9 +54,9 @@ Es una institución lyonesa muy conocida, no un hallazgo escondido, así que con
 
 - **Reserva con antelación**, especialmente para la cena de fin de semana; sin reserva se corre el riesgo de esperar, incluso con el tamaño de la sala.
 - **Llega a la apertura** (12:00 o 19:00) para adelantarte a la afluencia y elegir primero entre los platos calientes.
-- **Paga con tarjeta** — es lo habitual en los restaurantes de Lyon de este rango de precios, aunque nunca está de más llevar algo de efectivo como respaldo.
+- **Paga con tarjeta**: es lo habitual en los restaurantes de Lyon de este rango de precios, aunque nunca está de más llevar algo de efectivo como respaldo.
 - **Sáltate la cesta de pan** al principio; guarda el apetito para las mesas de charcutería y queso, que son el verdadero motivo para venir.
-- **Espera encontrar un público mixto** de turistas y locales celebrando cumpleaños u ocasiones en grupo — es un lugar pensado para grandes apetitos y mesas grandes, no para una cena romántica y tranquila.
+- **Espera encontrar un público mixto** de turistas y locales celebrando cumpleaños u ocasiones en grupo. Es un lugar pensado para grandes apetitos y mesas grandes, no para una cena romántica y tranquila.
 
 El error más común es tratarlo como una comida rápida. Reserva al menos dos horas si quieres pasar por la charcutería, un plato caliente, quesos y postre sin prisas.
 
@@ -64,8 +64,8 @@ El error más común es tratarlo como una comida rápida. Reserva al menos dos h
 
 Vieux Lyon invita a demorarse, así que conviene organizar el día en torno a la comida en lugar de tratarla como una parada rápida.
 
-- **Catedral de Saint-Jean-Baptiste** — a pocos minutos a pie, con detalles góticos y románicos que merecen veinte minutos
-- **Traboules** — los pasajes cubiertos que serpentean entre los edificios; varios accesibles están cerca de Rue du Bœuf
-- **Funicular de Fourvière** — súbelo hasta la basílica y las ruinas del teatro romano para disfrutar de la vista sobre el Saona
+- **Catedral de Saint-Jean-Baptiste**: a pocos minutos a pie, con detalles góticos y románicos que merecen veinte minutos
+- **Traboules**: los pasajes cubiertos que serpentean entre los edificios; varios accesibles están cerca de Rue du Bœuf
+- **Funicular de Fourvière**: súbelo hasta la basílica y las ruinas del teatro romano para disfrutar de la vista sobre el Saona
 
 Ven con un plan de paseo antes y después de la comida: este bufet llena tanto que apetecerá caminar tanto antes como después.

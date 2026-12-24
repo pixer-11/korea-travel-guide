@@ -1,6 +1,6 @@
 ---
 title: 'Malva (Hilton Istanbul Bosphorus): Where to Eat'
-description: 'Malva (Hilton Istanbul Bosphorus) in Istanbul, Turkey — a new/trending spot: what it is, where it is, and how to visit.'
+description: Malva is the new signature Turkish restaurant inside the relaunched Hilton Istanbul Bosphorus in Harbiye/Şişli, on the edge of Nişantaşı and a short walk up from Taksim.
 country: Turkey
 region: Istanbul
 category: restaurant

@@ -1,10 +1,6 @@
 ---
 title: 'Serapeum of Alexandria: Travel Guide (4.3★)'
-description: >-
-  The Serapeum of Alexandria sits on a low hill in the Karmouz district, crowned
-  by Pompey's Pillar, a single red-granite Roman column with sphinxes and
-  underground temple galleries around it. 4.3★ (8,775 reviews) — what visitors
-  say, hours, and tips.
+description: The Serapeum of Alexandria sits on a low hill in the Karmouz district, crowned by Pompey's Pillar, a single red-granite Roman column with sphinxes and underground temple galleries around it. 4.3★ (8,775 reviews). What visitors say, hours, and tips.
 country: Egypt
 region: Alexandria
 category: attraction

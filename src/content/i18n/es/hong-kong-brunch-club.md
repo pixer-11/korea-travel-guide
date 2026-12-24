@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hong-kong-brunch-club
-srcHash: '89b0f091fae7'
+srcHash: '58aef0810193'
 title: 'Brunch Club: dónde comer en Hong Kong (4.1★)'
 description: 'Brunch Club es un café informal de horario continuo en Peel Street, en Central, célebre por sus huevos benedictinos, su tostada de aguacate y su café bien cargado, todo en una sala pequeña y llena de plantas. 4.1★ (471 reseñas): lo que opinan los visitantes, horarios y consejos.'
 quickAnswer: Brunch Club es un café informal de horario continuo en Peel Street, en Central, célebre por sus huevos benedictinos, su tostada de aguacate y su café bien cargado, todo en una sala pequeña y llena de plantas. Los fines de semana, entre las 10:00 y las 16:00, es cuando más gente hay, así que conviene ir un día laborable por la mañana o por la noche (17:00–21:00) si se quiere mesa sin esperar. Ten en cuenta que los domingos el horario termina a las 17:00.

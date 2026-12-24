@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: coloane-village-hac-sa-reservoir-barbecue-park
-srcHash: 'c22c329c5947'
+srcHash: 'aff801780e13'
 title: '학사 저수지 바비큐 공원: 학사 여행 가이드 (4.3★)'
 description: 마카오 콜로안의 Estrada de Hac Sa에 있는 학사 저수지 바비큐 공원은 학사 비치에서 내륙 쪽으로 조금만 걸으면 닿습니다. 평점 4.3★(리뷰 165개)인 이곳의 방문객 후기와 운영 시간, 여행 팁을 정리했습니다.
 quickAnswer: 학사 저수지 바비큐 공원(Hác Sá Reservoir Barbecue Park)은 마카오 콜로안(Coloane)의 Estrada de Hac Sa에 있으며, 학사 비치에서 내륙 쪽으로 조금만 걸으면 됩니다. 누구나 쓸 수 있는 바비큐 화덕이 있고, 저수지를 한 바퀴 도는 산책로와 어린이용 유리 미끄럼틀도 갖추고 있습니다. 구글에는 24시간 운영으로 나와 있지만, 10월부터 12월 사이 날씨가 건조한 날 낮에 가야 제대로 즐길 수 있습니다.

@@ -1,6 +1,6 @@
 ---
 title: 'Alun - Alun: Surabaya Travel Guide (4.8★)'
-description: Alun - Alun Surabaya is the city's public square on Jl. Gubernur Suryo in Embong Kaliasin, Genteng, central Surabaya, set beside the colonial Balai Pemuda building and a short walk from Jalan Tunjungan. 4.8★ (12,582 reviews) — what visitors say, hours, and tips.
+description: Alun - Alun Surabaya is the city's public square on Jl. Gubernur Suryo in Embong Kaliasin, Genteng, central Surabaya, set beside the colonial Balai Pemuda building and a short walk from Jalan Tunjungan. 4.8★ (12,582 reviews). What visitors say, hours, and tips.
 country: Indonesia
 region: Surabaya
 category: hidden-gem

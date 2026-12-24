@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: katong-sri-senpaga-vinayagar-temple
-srcHash: 'd0d9a8d1e01f'
+srcHash: '5981c8160fd5'
 title: 'Templo Sri Senpaga Vinayagar: guía de viaje de Katong (4,8★)'
 description: 'El templo Sri Senpaga Vinayagar, en Katong, es un santuario hindú en activo dedicado al Señor Ganesha, situado en Ceylon Road, cerca de Joo Chiat y de las calles de shophouses de East Coast. 4,8★ (2.107 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El templo Sri Senpaga Vinayagar, en Katong, es un santuario hindú en activo dedicado al Señor Ganesha, situado en Ceylon Road, cerca de Joo Chiat y de las calles de shophouses de East Coast. Abre a diario de 6:30 a 12:00 y de 18:30 a 21:00, y el mejor momento para contemplar el gopuram tallado sin aglomeraciones es una mañana entre semana, ya que los fines de semana hay mucha afluencia de 8:00 a 21:00. La entrada es gratuita; conviene reservar entre 30 y 45 minutos para visitar el santuario y el patio.

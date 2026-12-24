@@ -54,31 +54,15 @@ quickAnswer: >-
   of Chinatown.
 faq:
   - q: How do I get to Manchinro?
-    a: >-
-      Take the JR Negishi Line to Ishikawacho Station, use the Chinatown exit,
-      and walk north about 7-8 minutes into the district; it's on the main
-      street near the Zenrinmon and Chojumon gates.
+    a: Take the JR Negishi Line to Ishikawacho Station, use the Chinatown exit, and walk north about 7-8 minutes into the district; it's on the main street near the Zenrinmon and Chojumon gates.
   - q: How much does a meal cost?
-    a: >-
-      It's mid-to-upper range for Chinatown — expect to pay noticeably more than
-      at casual noodle or bun stalls nearby, especially if you order specialties
-      like abalone, shark fin soup, or Peking duck. Confirm current menu prices
-      before you go, as they change.
+    a: It's mid-to-upper range for Chinatown. Expect to pay noticeably more than at casual noodle or bun stalls nearby, especially if you order specialties like abalone, shark fin soup, or Peking duck. Confirm current menu prices before you go, as they change.
   - q: When is the best time to visit to avoid crowds?
-    a: >-
-      Weekends and midday hours draw the heaviest Chinatown foot traffic. An
-      early weekday lunch, right at opening, is your best bet for a calmer meal
-      and shorter wait.
+    a: Weekends and midday hours draw the heaviest Chinatown foot traffic. An early weekday lunch, right at opening, is your best bet for a calmer meal and shorter wait.
   - q: Should I book ahead?
-    a: >-
-      Yes — Manchinro is one of Chinatown's best-known restaurants, and tables
-      for dinner or weekend meals fill quickly. Reserve in advance if you can,
-      especially for a group or a private room.
+    a: Yes, Manchinro is one of Chinatown's best-known restaurants, and tables for dinner or weekend meals fill quickly. Reserve in advance if you can, especially for a group or a private room.
   - q: What's nearby if I want to explore after eating?
-    a: >-
-      Yamashita Park and the waterfront are a 15-20 minute walk away, and
-      Chinatown's main gates, shops, and steamed-bun stalls are all within a few
-      minutes on foot for an after-dinner stroll.
+    a: Yamashita Park and the waterfront are a 15-20 minute walk away, and Chinatown's main gates, shops, and steamed-bun stalls are all within a few minutes on foot for an after-dinner stroll.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-19'

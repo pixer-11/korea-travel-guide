@@ -1,9 +1,6 @@
 ---
 title: 'Colossi of Memnon: Luxor Travel Guide (4.6★)'
-description: >-
-  The Colossi of Memnon stand on Luxor's West Bank, beside the main road from
-  the Nile toward the Valley of the Kings, Medinet Habu and the Ramesseum. 4.6★
-  (12,008 reviews) — what visitors say, hours, and tips.
+description: The Colossi of Memnon stand on Luxor's West Bank, beside the main road from the Nile toward the Valley of the Kings, Medinet Habu and the Ramesseum. 4.6★ (12,008 reviews). What visitors say, hours, and tips.
 country: Egypt
 region: Luxor
 category: attraction

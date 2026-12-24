@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: los-angeles-grand-central-market
-srcHash: '5476ca273144'
+srcHash: 'e3d3aa7757d3'
 title: 'Grand Central Market: Guía de viaje de Los Ángeles (4.5★)'
-description: Grand Central Market es un mercado gastronómico de 1917 en Broadway, en el centro de Los Ángeles (Downtown LA), repleto de decenas de puestos que van desde tacos hasta ramen y ostras frescas. 4.5★ (37,230 reseñas) — lo que dicen los visitantes, horarios y consejos.
+description: Grand Central Market es un mercado gastronómico de 1917 en Broadway, en el centro de Los Ángeles (Downtown LA), repleto de decenas de puestos que van desde tacos hasta ramen y ostras frescas. 4.5★ (37,230 reseñas). Lo que dicen los visitantes, horarios y consejos.
 quickAnswer: Grand Central Market es un mercado gastronómico de 1917 en Broadway, en el centro de Los Ángeles (Downtown LA), repleto de decenas de puestos que van desde tacos hasta ramen y ostras frescas. Abre todos los días de 8am a 9pm, y aunque los fines de semana se llena de 11am a 7pm, una visita temprano por la mañana o a última hora de la tarde te permite sentarte sin problema. A pesar del nombre, hoy en día es un lugar muy popular —no un hallazgo escondido—, así que elegir bien el momento importa más que encontrarlo.
 faq:
   - q: ¿Cuál es el horario de apertura?
@@ -15,7 +15,7 @@ faq:
   - q: ¿Cuánto tiempo debo planear para la visita?
     a: Calcula entre 45 minutos y una hora para comer y recorrer el lugar. Si quieres probar comida de varios puestos, mejor destina cerca de 90 minutos.
   - q: ¿Vale la pena por el precio?
-    a: Sí — en general es un mercado gastronómico accesible, con la mayoría de los platos a precios de comida callejera informal y no de restaurante.
+    a: Sí, en general es un mercado gastronómico accesible, con la mayoría de los platos a precios de comida callejera informal y no de restaurante.
 ---
 
 ## Por qué ir
@@ -30,16 +30,16 @@ El mercado está en 317 S Broadway, en el Historic Core del centro de Los Ángel
 
 La estación de Metro Pershing Square (línea Red/Purple) está a dos minutos caminando. Si vas en auto, las calles de alrededor tienen parquímetros y hay estacionamientos de paga cerca, aunque el tráfico del centro en días de semana puede quitarte tiempo de la visita.
 
-Justo enfrente está el Bradbury Building, famoso por su atrio de hierro forjado — vale la pena dedicarle cinco minutos aunque solo hayas venido a comer. Angels Flight, el pequeño funicular, está una cuadra cuesta arriba.
+Justo enfrente está el Bradbury Building, famoso por su atrio de hierro forjado. Vale la pena dedicarle cinco minutos aunque solo hayas venido a comer. Angels Flight, el pequeño funicular, está una cuadra cuesta arriba.
 
 ## Qué comer
 
 Con tantos puestos, la parálisis por decisión es real. Algunas apuestas seguras:
 
-- **Egg Slut** — el gran éxito del mercado, conocido por el "Slut" (huevo escalfado sobre puré de papa en un frasco). Espera encontrar cola.
-- **Sarita's Pupuseria** — pupusas gruesas a la plancha con curtido encima.
-- **China Café** — un puesto tradicional que lleva ahí desde décadas anteriores del mercado, bueno para fideos económicos.
-- **Valeria's** — tacos y quesadillas que compiten con cualquier lugar de la ciudad.
+- **Egg Slut**: el gran éxito del mercado, conocido por el "Slut" (huevo escalfado sobre puré de papa en un frasco). Espera encontrar cola.
+- **Sarita's Pupuseria**: pupusas gruesas a la plancha con curtido encima.
+- **China Café**: un puesto tradicional que lleva ahí desde décadas anteriores del mercado, bueno para fideos económicos.
+- **Valeria's**: tacos y quesadillas que compiten con cualquier lugar de la ciudad.
 - **Ostras y cócteles** en un par de los puestos más nuevos, si buscas algo menos clásico que la comida de calle.
 
 Busca un banco en alguna de las barras compartidas en lugar de buscar mesa: la rotación es más rápida y estarás comiendo en minutos.
@@ -56,9 +56,9 @@ Las mañanas de días de semana antes de las 11am son, en general, el momento m�
 
 Este es un lugar muy popular, con locales y turistas mezclados, así que el objetivo no es encontrarlo, sino no tener que luchar contra la multitud.
 
-- **Paga con tarjeta o pago sin contacto** — casi todos los puestos aceptan pago contactless, y no es necesario llevar efectivo.
+- **Paga con tarjeta o pago sin contacto**: casi todos los puestos aceptan pago contactless, y no es necesario llevar efectivo.
 - **Estrategia para evitar filas**: divide tu grupo para que una persona pida en Egg Slut mientras los demás buscan asiento o van a otro puesto.
-- **Pide en el mostrador y luego hazte a un lado** — la mayoría de los vendedores llaman por nombre o número cuando la comida está lista; no te quedes justo frente a la ventanilla de entrega.
+- **Pide en el mostrador y luego hazte a un lado**: la mayoría de los vendedores llaman por nombre o número cuando la comida está lista; no te quedes justo frente a la ventanilla de entrega.
 - **Lleva tu propio vaso reutilizable** si eres cliente habitual — algunos puestos de café te lo rellenan.
 - **El error que cometen los turistas**: recorrer todo el mercado antes de pedir en algún lugar. Para cuando te decides, la fila de tu primera opción ya se ha duplicado. Elige algo en tu primera vuelta y regresa para una segunda ronda.
 

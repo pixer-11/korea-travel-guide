@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: malang-wisata-paralayang
-srcHash: '51c588d4984e'
+srcHash: '8dc554c6a458'
 title: Wisata paralayang：玛琅旅行指南（4.7★）
 description: Wisata paralayang位于玛琅县巴图（Batu）西缘的Pujon，是当地的滑翔伞起飞山丘。评分4.7★（9,138条评价），这里汇总了游客评价、开放时间和实用贴士。
 quickAnswer: Wisata paralayang是玛琅县巴图（Batu）西缘Pujon的一座滑翔伞起飞山丘。站在山顶，巴图城、玛琅盆地和四周的火山尽收眼底。想避开人潮，最好选工作日早上7点到9点前来。周末中午12点以后山顶游人如织，尽量别凑这个热闹。

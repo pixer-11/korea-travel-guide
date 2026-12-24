@@ -1,9 +1,9 @@
 ---
 lang: ko
 slug: taipei-aufglet
-srcHash: '3e88700c21d9'
+srcHash: '9d07ae37b309'
 title: 'AUFGLET: 타이베이 여행 가이드'
-description: 대만 타이베이에 새로 등장해 화제가 되고 있는 AUFGLET을 소개합니다 — 어떤 곳인지, 어디에 있는지, 어떻게 가면 되는지 정리했습니다.
+description: AUFGLET은 서울 디저트 카페 브랜드가 처음으로 해외에 낸 매장으로, 타이베이 다안(Da'an)구의 한 건물 1층에 자리 잡고 있습니다.
 quickAnswer: AUFGLET은 서울 디저트 카페 브랜드가 처음으로 해외에 낸 매장으로, 타이베이 다안(Da'an)구의 한 건물 1층에 자리 잡고 있습니다. 현지 브랜드 INVINCIBLE, 그리고 The Antipodean/French Twist와 협업한 곳이라 이미 패션과 미식에 관심 많은 사람들이 몰려들고 있는데요, 줄 서지 않고 앉으려면 평일 오전에 방문하는 편이 좋습니다. 다만 워낙 최근에 문을 연 곳이라 운영 시간이나 예약 가능 여부가 아직 유동적일 수 있으니, 방문 전에 최신 정보를 꼭 확인하시기 바랍니다.
 faq:
   - q: AUFGLET 타이베이는 정확히 어디에 있나요?

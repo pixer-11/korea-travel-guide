@@ -1,9 +1,6 @@
 ---
 title: 'Burj Park: Downtown Dubai Travel Guide (4.5★)'
-description: >-
-  Burj Park is the waterfront lawn at the foot of Burj Khalifa in Downtown
-  Dubai, open 24 hours and free to enter. 4.5★ (423 reviews) — what visitors
-  say, hours, and tips.
+description: Burj Park is the waterfront lawn at the foot of Burj Khalifa in Downtown Dubai, open 24 hours and free to enter. 4.5★ (423 reviews). What visitors say, hours, and tips.
 country: United Arab Emirates
 region: Downtown Dubai
 category: attraction

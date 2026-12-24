@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: nagoya-asian-games-2026
-srcHash: '12c2dcebdb11'
+srcHash: 'de9c0034aef5'
 title: 'Juegos Asiáticos 2026: fechas, entradas y sedes (Nagoya)'
 description: Las fechas anunciadas para los Juegos Asiáticos 2026 de Nagoya (Japón) eran del 19 de septiembre al 4 de octubre de 2026. Las sedes se repartían por la prefectura de Aichi, y el estadio principal y los pabellones de Nagoya eran el eje.
 quickAnswer: Las fechas anunciadas para la 20.ª edición de los Juegos Asiáticos eran del 19 de septiembre al 4 de octubre de 2026. Las sedes se repartían por toda la prefectura de Aichi, con Nagoya (Japón) como centro. El comité organizador de los Juegos Asiáticos 2026 y Aichi-Nagoya se encargaba de la venta de entradas, del calendario completo por deporte y sede y de los detalles de las ceremonias de apertura y clausura. Según el plan, las competiciones se repartirían entre el estadio principal y los pabellones de Nagoya y varias sedes satélite en otras ciudades de Aichi. Los Juegos durarían unas dos semanas y media.

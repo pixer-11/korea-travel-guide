@@ -1,6 +1,6 @@
 ---
 title: "National Museum of the Philippines: Davao Travel Guide"
-description: "The National Museum of the Philippines Davao is on Palma Gil Street in Poblacion District, Davao City, a short walk from People's Park and San Pedro Cathedral. 4.8★ (238 reviews) — what visitors say, hours, and tips."
+description: The National Museum of the Philippines Davao is on Palma Gil Street in Poblacion District, Davao City, a short walk from People's Park and San Pedro Cathedral. 4.8★ (238 reviews). What visitors say, hours, and tips.
 country: "Philippines"
 region: "Davao"
 category: "attraction"

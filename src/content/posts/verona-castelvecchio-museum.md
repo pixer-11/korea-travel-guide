@@ -1,10 +1,6 @@
 ---
 title: 'Castelvecchio Museum: Verona Travel Guide (4.6★)'
-description: >-
-  Castelvecchio Museum sits on Corso Castelvecchio in central Verona, right
-  beside the fortified bridge over the Adige, and it's closed Mondays but open
-  10am to 6pm every other day of the week. 4.6★ (20,919 reviews) — what visitors
-  say, hours, and tips.
+description: Castelvecchio Museum sits on Corso Castelvecchio in central Verona, right beside the fortified bridge over the Adige, and it's closed Mondays but open 10am to 6pm every other day of the week. 4.6★ (20,919 reviews). What visitors say, hours, and tips.
 country: Italy
 region: Verona
 category: attraction

@@ -1,6 +1,6 @@
 ---
 title: "Bay of Islands Vintage Railway: Paihia Travel Guide (4.6★)"
-description: "The Bay of Islands Vintage Railway runs from 102 Gillies Street in Kawakawa, a short drive inland from Paihia, and it is best known for trains running right down the middle of the town's main street. 4.6★ (558 reviews) — what visitors say, hours, and tips."
+description: The Bay of Islands Vintage Railway runs from 102 Gillies Street in Kawakawa, a short drive inland from Paihia, and it is best known for trains running right down the middle of the town's main street. 4.6★ (558 reviews). What visitors say, hours, and tips.
 country: "New Zealand"
 region: "Paihia"
 category: "hidden-gem"

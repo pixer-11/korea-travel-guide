@@ -1,9 +1,9 @@
 ---
 lang: ko
 slug: tashkent-sette-restaurant-and-bar
-srcHash: 'c4ea573096e5'
+srcHash: '5c053c31112e'
 title: '세테 레스토랑 앤 바: 타슈켄트 여행 가이드'
-description: 우즈베키스탄 타슈켄트에서 새롭게 주목받는 세테 레스토랑 앤 바를 소개합니다. 어떤 곳인지, 위치는 어디인지, 어떻게 방문하면 좋은지 정리했습니다.
+description: 세테 레스토랑 앤 바(Sette Restaurant and Bar)는 시내 중심 아미르 티무르 광장 바로 옆에 있는 하얏트 리젠시 타슈켄트(Hyatt Regency Tashkent) 7층의 루프톱 레스토랑 겸 바입니다.
 quickAnswer: 세테 레스토랑 앤 바(Sette Restaurant and Bar)는 시내 중심 아미르 티무르 광장 바로 옆에 있는 하얏트 리젠시 타슈켄트(Hyatt Regency Tashkent) 7층의 루프톱 레스토랑 겸 바입니다. 실내 다이닝 공간과 타슈켄트의 노을을 내려다보는 야외 테라스가 있고, 지역 와인보다 해외 와인 위주로 꾸린 와인 리스트로도 이름이 나 있습니다. 해가 지기 전인 이른 저녁에 찾는 것이 좋습니다. 타슈켄트에서 새로 떠오른 루프톱 명소인 만큼 미리 예약하시기 바랍니다.
 faq:
   - q: 세테 레스토랑 앤 바는 정확히 어디에 있나요?

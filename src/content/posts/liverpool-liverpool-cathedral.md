@@ -1,9 +1,6 @@
 ---
 title: 'Liverpool Cathedral: Travel Guide (4.8★)'
-description: >-
-  Liverpool Cathedral stands on St James' Mount at the south end of Hope Street
-  in Liverpool city centre. 4.8★ (16,812 reviews) — what visitors say, hours,
-  and tips.
+description: Liverpool Cathedral stands on St James' Mount at the south end of Hope Street in Liverpool city centre. 4.8★ (16,812 reviews). What visitors say, hours, and tips.
 country: United Kingdom
 region: Liverpool
 category: attraction

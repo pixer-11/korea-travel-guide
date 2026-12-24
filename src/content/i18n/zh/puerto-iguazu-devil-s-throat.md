@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: puerto-iguazu-devil-s-throat
-srcHash: '6247b59807b9'
+srcHash: '1afa51b84f9c'
 title: 魔鬼咽喉：伊瓜苏港旅行指南（4.9★）
 description: 魔鬼咽喉（Garganta del Diablo）是伊瓜苏瀑布落差最大的一段，评分4.9★（662条评价）。本文汇总游客评价、开放时间与实用贴士。
 quickAnswer: 魔鬼咽喉（Garganta del Diablo）是伊瓜苏瀑布落差最大的一段，位于伊瓜苏国家公园内，距伊瓜苏港（Puerto Iguazu）约18公里。游客需先搭乘园内的丛林小火车，再走过一段横跨河面的长栈道才能抵达。最好赶早上的头班车，抢在旅行团大批涌入之前到达；另外，做好被淋湿的准备。

@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: abu-dhabi-the-corrs-live-in-concert
-srcHash: 'e95be28411d7'
+srcHash: '060f843e5953'
 title: 可儿家族（The Corrs）阿布扎比演唱会须知
 description: 可儿家族（The Corrs）在阿布扎比亚斯岛阿提哈德体育馆（Etihad Arena）有一场仅此一晚的演唱会，日期为2026年9月27日。
 quickAnswer: 可儿家族（The Corrs）在阿布扎比亚斯岛阿提哈德体育馆（Etihad Arena）有一场仅此一晚的演唱会，日期为2026年9月27日。

@@ -1,10 +1,6 @@
 ---
 title: 'Kenting National Park: Travel Guide (4.5★)'
-description: >-
-  Kenting National Park sprawls across the southern tip of Taiwan, mixing
-  coral-reef coastline, tropical forest, and grassy highlands — plan on a full
-  day with your own scooter or car to link the highlights. 4.5★ (22,074 reviews)
-  — what visitors say, hours, and tips.
+description: Kenting National Park sprawls across the southern tip of Taiwan, mixing coral-reef coastline, tropical forest, and grassy highlands. Plan on a full day with your own scooter or car to link the highlights. 4.5★ (22,074 reviews). What visitors say, hours, and tips.
 country: Taiwan
 region: Kenting
 category: attraction
@@ -45,40 +41,18 @@ place:
 tags:
   - kenting
   - top attraction
-quickAnswer: >-
-  Kenting National Park sprawls across the southern tip of Taiwan, mixing
-  coral-reef coastline, tropical forest, and grassy highlands — plan on a full
-  day with your own scooter or car to link the highlights. The visitor center
-  and some attraction sites run 9am–5pm and close Mondays, so build your route
-  around that. Go on a weekday morning to beat the tour buses and beach crowds
-  that swell by midday.
+quickAnswer: Kenting National Park sprawls across the southern tip of Taiwan, mixing coral-reef coastline, tropical forest, and grassy highlands. Plan on a full day with your own scooter or car to link the highlights. The visitor center and some attraction sites run 9am–5pm and close Mondays, so build your route around that. Go on a weekday morning to beat the tour buses and beach crowds that swell by midday.
 faq:
   - q: How do I get to Kenting National Park without a car?
-    a: >-
-      Take the Kenting Express bus directly from Kaohsiung's High Speed Rail
-      station or airport — it runs straight into Kenting village in about two
-      hours. Within the park, a rental scooter is far more practical than local
-      buses.
+    a: Take the Kenting Express bus directly from Kaohsiung's High Speed Rail station or airport. It runs straight into Kenting village in about two hours. Within the park, a rental scooter is far more practical than local buses.
   - q: How much time should I budget for a visit?
-    a: >-
-      A full day lets you cover three or four major sites — say Eluanbi, Sheding
-      Nature Park, and one beach — without rushing. Trying to see everything in
-      one day means a lot of time spent riding between stops.
+    a: A full day lets you cover three or four major sites (say Eluanbi, Sheding Nature Park, and one beach) without rushing. Trying to see everything in one day means a lot of time spent riding between stops.
   - q: When is Kenting National Park least crowded?
-    a: >-
-      Weekday mornings right at the 9am opening are consistently quietest. Avoid
-      weekends and Taiwanese holidays, when the coast road and main beaches fill
-      with tour groups by mid-morning.
+    a: Weekday mornings right at the 9am opening are consistently quietest. Avoid weekends and Taiwanese holidays, when the coast road and main beaches fill with tour groups by mid-morning.
   - q: Is there one ticket for the whole national park?
-    a: >-
-      No — attractions like Eluanbi Park, Longpan Park, and the Forest
-      Recreation Area each charge their own small entry fee, usually payable in
-      cash on-site.
+    a: No, attractions like Eluanbi Park, Longpan Park, and the Forest Recreation Area each charge their own small entry fee, usually payable in cash on-site.
   - q: What's nearby if I want to extend the trip?
-    a: >-
-      Kenting village itself has a well-known night market for evening food, and
-      South Bay and White Sand Bay are both a short scooter ride away for
-      swimming or water sports.
+    a: Kenting village itself has a well-known night market for evening food, and South Bay and White Sand Bay are both a short scooter ride away for swimming or water sports.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-10'

@@ -55,30 +55,15 @@ quickAnswer: >-
   Thursday–Saturday, and expect a fuller room after 8pm.
 faq:
   - q: Where exactly is Trilye Restaurant located?
-    a: >-
-      It's at Kuleli Sokağı No: 32 in the Kazım Özalp neighborhood of Çankaya,
-      Ankara — a short taxi ride from Kızılay and the Tunalı Hilmi shopping
-      area.
+    a: 'It''s at Kuleli Sokağı No: 32 in the Kazım Özalp neighborhood of Çankaya, Ankara — a short taxi ride from Kızılay and the Tunalı Hilmi shopping area.'
   - q: Do I need a reservation?
-    a: >-
-      Yes, especially for dinner Thursday through Saturday. It's a well-known,
-      consistently busy restaurant, so booking ahead by phone is strongly
-      recommended.
+    a: Yes, especially for dinner Thursday through Saturday. It's a well-known, consistently busy restaurant, so booking ahead by phone is strongly recommended.
   - q: Is Trilye expensive?
-    a: >-
-      It's on the pricier end for Ankara, reflecting its seafood focus — fish is
-      typically priced by weight and varies daily, so ask your server the day's
-      rate before ordering.
+    a: It's on the pricier end for Ankara, reflecting its seafood focus. Fish is typically priced by weight and varies daily, so ask your server the day's rate before ordering.
   - q: What should I order?
-    a: >-
-      Start with a meze selection, then ask about the day's fresh whole fish,
-      grilled or baked. Pasta and salads are also available if you're not set on
-      seafood.
+    a: Start with a meze selection, then ask about the day's fresh whole fish, grilled or baked. Pasta and salads are also available if you're not set on seafood.
   - q: How do I get there without a car?
-    a: >-
-      Take the Ankaray or Metro to Kızılay station, then a taxi or ride-hail for
-      the final 10-15 minutes into Çankaya, since the neighborhood's streets are
-      hilly with limited parking.
+    a: Take the Ankaray or Metro to Kızılay station, then a taxi or ride-hail for the final 10-15 minutes into Çankaya, since the neighborhood's streets are hilly with limited parking.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-23'

@@ -1,10 +1,6 @@
 ---
 title: 'Mitaki Temple: Hiroshima Travel Guide (4.6★)'
-description: >-
-  Mitaki Temple (Mitaki-ji) is a wooded, waterfall-fed Shingon Buddhist temple
-  tucked into a ravine above Mitaki Station, about 10 minutes by JR train from
-  Hiroshima Station — a quiet counterpoint to the Peace Memorial Park. 4.6★
-  (1,325 reviews) — what visitors say, hours, and tips.
+description: Mitaki Temple (Mitaki-ji) is a wooded, waterfall-fed Shingon Buddhist temple tucked into a ravine above Mitaki Station, about 10 minutes by JR train from Hiroshima Station — a quiet counterpoint to the Peace Memorial Park. 4.6★ (1,325 reviews). What visitors say, hours, and tips.
 country: Japan
 region: Hiroshima
 category: attraction

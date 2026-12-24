@@ -1,9 +1,6 @@
 ---
 title: 'Römerberg: Frankfurt Travel Guide (4.6★)'
-description: >-
-  Römerberg is the cobbled main square of Frankfurt's Altstadt, a short walk
-  from Dom/Römer U-Bahn station (U4, U5). 4.6★ (31,610 reviews) — what visitors
-  say, hours, and tips.
+description: Römerberg is the cobbled main square of Frankfurt's Altstadt, a short walk from Dom/Römer U-Bahn station (U4, U5). 4.6★ (31,610 reviews). What visitors say, hours, and tips.
 country: Germany
 region: Frankfurt
 category: hidden-gem

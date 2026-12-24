@@ -1,10 +1,6 @@
 ---
 title: 'Heritage Park: Calgary Travel Guide (4.7★)'
-description: >-
-  Heritage Park in southwest Calgary is a living-history village on the Glenmore
-  Reservoir, with a steam train, a sternwheeler, antique midway rides and
-  costumed interpreters. 4.7★ (8,658 reviews) — what visitors say, hours, and
-  tips.
+description: Heritage Park in southwest Calgary is a living-history village on the Glenmore Reservoir, with a steam train, a sternwheeler, antique midway rides and costumed interpreters. 4.7★ (8,658 reviews). What visitors say, hours, and tips.
 country: Canada
 region: Calgary
 category: attraction

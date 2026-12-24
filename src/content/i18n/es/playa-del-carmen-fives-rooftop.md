@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: playa-del-carmen-fives-rooftop
-srcHash: '12f829a9f5e8'
+srcHash: 'a83668c2bccb'
 title: 'Fives Rooftop: guía de viaje de Playa del Carmen (4.5★)'
 description: En la 10 Avenida Norte del Centro de Playa del Carmen, a una cuadra de la peatonal Quinta Avenida, se encuentra Fives Rooftop, un restaurante en una azotea al aire libre. Con 4.5★ (422 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
 quickAnswer: Fives Rooftop es un restaurante en una azotea al aire libre. Se ubica en la 10 Avenida Norte, en el Centro de Playa del Carmen, a una cuadra tierra adentro de la peatonal Quinta Avenida. Entre semana, la franja más tranquila suele ser de 7pm–9pm. Sin embargo, de martes a viernes cierra actualmente a las 8pm, así que el lunes por la noche, cuando abre hasta las 11pm, es la opción más sencilla para encontrarlo en calma. Conviene evitar los fines de semana de 1pm–5pm, que es cuando hay más gente.

@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: hua-hin-khao-hin-lek-fai
-srcHash: 'd0c852d87bfb'
+srcHash: 'df9fec04b3bc'
 title: 'Khao Hin Lek Fai: Guía de viaje de Hua Hin (4.3★)'
-description: Khao Hin Lek Fai es el mirador en la colina de Hua Hin, a un breve pero empinado trayecto en coche o a pie sobre la ciudad, abierto todos los días de 6:00 a 20:00. 4.3★ (2,115 reseñas) — lo que dicen los visitantes, horarios y consejos.
+description: Khao Hin Lek Fai es el mirador en la colina de Hua Hin, a un breve pero empinado trayecto en coche o a pie sobre la ciudad, abierto todos los días de 6:00 a 20:00. 4.3★ (2,115 reseñas). Lo que dicen los visitantes, horarios y consejos.
 quickAnswer: Khao Hin Lek Fai es el mirador en la colina de Hua Hin, a un breve pero empinado trayecto en coche o a pie sobre la ciudad, abierto todos los días de 6:00 a 20:00. Ve cerca de la apertura para disfrutar del aire fresco y la luz suave, o llega a media tarde para ver la puesta de sol sobre el perfil del golfo de Tailandia.
 faq:
   - q: ¿Cómo llego a Khao Hin Lek Fai desde el centro de Hua Hin?
@@ -15,7 +15,7 @@ faq:
   - q: ¿Cuál es el mejor momento para visitar y disfrutar de las vistas?
     a: Temprano en la mañana para el aire fresco y la luz suave, o la hora antes del atardecer para las mejores fotos sobre la costa. Evita el mediodía, cuando el sol es intenso y escasea la sombra.
   - q: ¿Vale la pena visitarlo si tengo poco tiempo?
-    a: Sí — la mayoría de las visitas toman entre 30 y 60 minutos ida y vuelta, incluyendo fotos, lo que lo convierte en un complemento fácil para un día en Hua Hin más que en una excursión de medio día.
+    a: Sí, la mayoría de las visitas toman entre 30 y 60 minutos ida y vuelta, incluyendo fotos, lo que lo convierte en un complemento fácil para un día en Hua Hin más que en una excursión de medio día.
 ---
 
 ## Por qué ir
@@ -57,11 +57,11 @@ Si dependes de la luz natural para tus fotos, consulta la hora local de la puest
 
 Los residentes de Hua Hin ven esta colina menos como una parada turística y más como una ruta diaria de ejercicio, y eso debería influir en cómo la abordas.
 
-- **Ve temprano o para el atardecer** — los locales suben al amanecer por el aire fresco y la ruta de caminata; los turistas se concentran más al atardecer.
+- **Ve temprano o para el atardecer**: los locales suben al amanecer por el aire fresco y la ruta de caminata; los turistas se concentran más al atardecer.
 - **Usa calzado adecuado**, no sandalias, si vas a caminar cualquier tramo de la carretera o el sendero: es más empinado de lo que sugieren las fotos.
 - **Lleva agua.** Hay poca sombra y ningún vendedor confiable en la cima.
 - **Vigila tus pertenencias** cerca de la línea de árboles, donde los monos buscan comida; no agites alimentos.
-- **Presta atención al horario de tu descenso** — la carretera no tiene iluminación, así que planea bajar poco después del atardecer en lugar de quedarte hasta que oscurezca.
+- **Presta atención al horario de tu descenso**: la carretera no tiene iluminación, así que planea bajar poco después del atardecer en lugar de quedarte hasta que oscurezca.
 
 Este no es un lugar poco conocido: es una parada muy popular en cualquier visita a Hua Hin, así que espera compañía en los horarios de mayor afluencia, sobre todo las tardes de fin de semana. Si la plataforma de la cima se siente abarrotada, los senderos pavimentados justo debajo suelen ofrecer un ángulo más tranquilo sobre la misma vista.
 

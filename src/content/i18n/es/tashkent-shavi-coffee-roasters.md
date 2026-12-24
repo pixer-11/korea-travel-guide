@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: tashkent-shavi-coffee-roasters
-srcHash: '92566f31dde4'
+srcHash: '913ea30238d0'
 title: 'Shavi Coffee Roasters: guía de viaje de Taskent'
-description: 'Shavi Coffee Roasters en Taskent, Uzbekistán, un local nuevo y muy popular: qué es, dónde queda y cómo visitarlo.'
+description: Shavi Coffee Roasters en Taskent es la nueva sede de la cadena de café de Tiflis en la calle Bukhara, y desde su apertura ya se ha convertido en uno de los mostradores de café más concurridos de la ciudad.
 quickAnswer: Shavi Coffee Roasters en Taskent es la nueva sede de la cadena de café de Tiflis en la calle Bukhara, y desde su apertura ya se ha convertido en uno de los mostradores de café más concurridos de la ciudad. Todavía no existen datos verificados de afluencia, así que conviene ir un día entre semana a media mañana si se quiere conseguir asiento, y confirmar el horario vigente antes de salir, ya que un local tan reciente aún puede estar ajustando sus horarios. Incluso fuera de las horas punta es de esperar una espera breve, dado lo rápido que ha ganado popularidad.
 faq: []
 ---

@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: vancouver-lonsdale-quay-market
-srcHash: '8d6cd00b602c'
+srcHash: '9ffec224767e'
 title: '론스데일 키 마켓: 밴쿠버 여행 가이드 (4.4★)'
 description: 론스데일 키 마켓(Lonsdale Quay Market)은 노스밴쿠버 해안가의 론스데일 키 시버스 터미널 바로 옆에 있습니다. 다운타운 워터프런트역에서 배를 타고 버라드 만을 잠깐 건너면 닿습니다. 평점 4.4★(리뷰 7,841개)를 받은 이곳의 방문객 후기와 운영 시간, 방문 팁을 정리했습니다.
 quickAnswer: 론스데일 키 마켓(Lonsdale Quay Market)은 노스밴쿠버 해안가의 론스데일 키 시버스(SeaBus) 터미널 바로 옆에 있습니다. 다운타운 워터프런트역(Waterfront Station)에서 배를 타고 버라드 만(Burrard Inlet)을 잠깐 건너면 도착합니다. 현재 운영 시간은 매일 오전 9시~오후 7시입니다. 대체로 한산한 오전 9시~11시 사이에 방문하시고, 인파가 가장 몰리는 주말 정오~오후 7시는 되도록 피하시는 것이 좋습니다.

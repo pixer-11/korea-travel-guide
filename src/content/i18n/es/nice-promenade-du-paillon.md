@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: nice-promenade-du-paillon
-srcHash: '2079047f0e4f'
+srcHash: 'd0103b7948d6'
 title: 'Promenade du Paillon: Guía de viaje de Niza'
 description: La Promenade du Paillon es una franja de parque de 12 hectáreas que atraviesa el corazón de Niza (Nice), uniendo la Place Masséna con el Museo de Arte Moderno y Contemporáneo (MAMAC) y el Nice Acropolis.
 quickAnswer: La Promenade du Paillon es una franja de parque de 12 hectáreas que atraviesa el corazón de Niza (Nice), uniendo la Place Masséna con el Museo de Arte Moderno y Contemporáneo (MAMAC) y el Nice Acropolis. Ve por la mañana o al atardecer para evitar la avalancha de después del colegio y de los fines de semana en torno al estanque espejo y las zonas de juego, y calcula una hora para recorrerla de punta a punta, más si vas con niños. Es gratuita, siempre está abierta y combina de maravilla con un café en la Place Masséna o un paseo por el casco antiguo, a solo unos pasos.
@@ -32,13 +32,13 @@ El casco antiguo (Vieux Nice) queda justo al este, así que la mayoría de los v
 
 ## Qué ver
 
-Es mejor dividir el paseo en tramos que intentar verlo todo de una sola vez. Cerca del mar, el Jardin Albert 1er y las fuentes junto a la Place Masséna dan paso al estanque espejo y la zona de juegos —el tramo más fotografiado, sobre todo al atardecer, cuando el agua recoge la luz de los edificios circundantes. Más al norte, pasando la Rue de la Préfecture, el parque se vuelve más frondoso y tranquilo, con una zona de juegos infantil dedicada, un espacio para patinar y extensiones de césped donde los vecinos realmente se sientan a comer en lugar de solo cruzar de paso.
+Es mejor dividir el paseo en tramos que intentar verlo todo de una sola vez. Cerca del mar, el Jardin Albert 1er y las fuentes junto a la Place Masséna dan paso al estanque espejo y la zona de juegos: el tramo más fotografiado, sobre todo al atardecer, cuando el agua recoge la luz de los edificios circundantes. Más al norte, pasando la Rue de la Préfecture, el parque se vuelve más frondoso y tranquilo, con una zona de juegos infantil dedicada, un espacio para patinar y extensiones de césped donde los vecinos realmente se sientan a comer en lugar de solo cruzar de paso.
 
 En el extremo norte, la Promenade desemboca en el MAMAC, el museo de arte moderno de Niza alojado en un llamativo cubo de mármol blanco y cristal, y en el centro de convenciones Nice Acropolis. Todo el recorrido de punta a punta lleva entre 20 y 25 minutos sin detenerse; date una hora si realmente quieres sentarte, observar las fuentes o dejar que los niños se suelten en la zona de juegos.
 
 ## Cuándo ir
 
-Se trata de un parque conocido y muy frecuentado —es de esos lugares que casi todo visitante de Niza acaba recorriendo en algún momento, ya que conecta muchos de los puntos emblemáticos de la ciudad. Eso significa que el estanque espejo y las zonas de juego se llenan de verdad las tardes de fin de semana y a la salida del colegio.
+Se trata de un parque conocido y muy frecuentado. Es de esos lugares que casi todo visitante de Niza acaba recorriendo en algún momento, ya que conecta muchos de los puntos emblemáticos de la ciudad. Eso significa que el estanque espejo y las zonas de juego se llenan de verdad las tardes de fin de semana y a la salida del colegio.
 
 Por la mañana temprano, antes del calor y de las multitudes, la luz es más suave y tendrás largos tramos del camino casi para ti solo. La primavera y principios de otoño son las estaciones más agradables; al mediodía en verano puede hacer un calor brutal, con poca sombra sobre el tramo central del estanque.
 
@@ -48,4 +48,4 @@ Trata la Promenade como una vía de paso, no como un destino en sí mismo —as�
 
 No hay nada que comprar ni reservar —es simplemente un parque público abierto—, así que la única norma de comportamiento real es mantenerse en los bordes del estanque espejo si no eres uno de los niños que chapotean en él, y dejar espacio a los corredores y ciclistas que usan los senderos como una auténtica ruta de desplazamiento diario, mañana y tarde.
 
-El error más habitual de los visitantes es recorrer todo el trayecto en diez minutos para hacer fotos, sin notar que el parque cambia de carácter manzana a manzana —el extremo norte, tranquilo y lleno de árboles, cerca del MAMAC, no se parece en nada a la bulliciosa plaza de las fuentes junto a la Place Masséna. Si viajas con niños, la zona de juegos y los chorros de la fuente son el gran atractivo, pero conviene ir a primera hora del día si quieres tenerlos para vosotros solos.
+El error más habitual de los visitantes es recorrer todo el trayecto en diez minutos para hacer fotos, sin notar que el parque cambia de carácter manzana a manzana. El extremo norte, tranquilo y lleno de árboles, cerca del MAMAC, no se parece en nada a la bulliciosa plaza de las fuentes junto a la Place Masséna. Si viajas con niños, la zona de juegos y los chorros de la fuente son el gran atractivo, pero conviene ir a primera hora del día si quieres tenerlos para vosotros solos.

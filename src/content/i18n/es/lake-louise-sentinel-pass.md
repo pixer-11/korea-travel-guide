@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: lake-louise-sentinel-pass
-srcHash: 'e4fb567b42a2'
+srcHash: 'fb1053c1e065'
 title: 'Sentinel Pass: guía de viaje de Lake Louise (4.9★)'
 description: Cerca de Lake Louise, el Sentinel Pass es una exigente excursión de un día con salida desde el lago Moraine. Tiene una valoración de 4.9★ (259 reseñas). Aquí encontrará la opinión de los visitantes, los horarios y consejos prácticos.
 quickAnswer: Cerca de Lake Louise, el Sentinel Pass es una exigente excursión de un día que parte del lago Moraine. Tras atravesar el Larch Valley, la senda llega a un collado situado a unos 2,611 m. Desde allí se domina el Paradise Valley y, a la espalda, el Valle de los Diez Picos (Valley of the Ten Peaks). El recorrido de ida y vuelta ronda los 11.6 km y requiere entre 5–7 horas. Los coches particulares ya no pueden circular por la carretera del lago Moraine (Moraine Lake Road), así que conviene reservar plaza en un lanzadera de Parks Canada.

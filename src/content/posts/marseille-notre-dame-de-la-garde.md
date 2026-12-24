@@ -67,34 +67,18 @@ place:
 tags:
   - marseille
   - Notre-Dame de la Garde
-quickAnswer: >-
-  Notre-Dame de la Garde is the neo-Byzantine basilica atop Marseille's highest
-  hill (154m), topped by a 9.5m gilded statue of the Virgin Mary. It's free to
-  enter, open daily, and best visited at sunset or early morning for panoramic
-  views over the Vieux-Port and Mediterranean. Plan on 45–90 minutes, and walk
-  or take bus 60 up—the climb is steep.
+quickAnswer: Notre-Dame de la Garde is the neo-Byzantine basilica atop Marseille's highest hill (154m), topped by a 9.5m gilded statue of the Virgin Mary. It's free to enter, open daily, and best visited at sunset or early morning for panoramic views over the Vieux-Port and Mediterranean. Plan on 45–90 minutes, and walk or take bus 60 up. The climb is steep.
 faq:
   - q: Is Notre-Dame de la Garde free to visit?
-    a: >-
-      Yes, entry to both the basilica and the terrace is free, though donation
-      boxes are available for upkeep of the site.
+    a: Yes, entry to both the basilica and the terrace is free, though donation boxes are available for upkeep of the site.
   - q: How do I get to Notre-Dame de la Garde without a car?
-    a: >-
-      Take bus 60 from the Vieux-Port area directly to the entrance, ride the
-      Petit Train de la Bonne Mère, or walk uphill from the Vieux-Port in about
-      25–35 minutes—it's a steep climb, so wear comfortable shoes.
+    a: Take bus 60 from the Vieux-Port area directly to the entrance, ride the Petit Train de la Bonne Mère, or walk uphill from the Vieux-Port in about 25–35 minutes. It's a steep climb, so wear comfortable shoes.
   - q: How much time should I plan for the visit?
-    a: >-
-      Budget 45–90 minutes to see the crypt, upper basilica, and circle the
-      terrace for views; add time in summer for crowds.
+    a: Budget 45–90 minutes to see the crypt, upper basilica, and circle the terrace for views; add time in summer for crowds.
   - q: What's the best time of day to visit?
-    a: >-
-      Early morning or around sunset offer the best light, clearest views over
-      the Vieux-Port and Calanques, and fewer crowds than midday.
+    a: Early morning or around sunset offer the best light, clearest views over the Vieux-Port and Calanques, and fewer crowds than midday.
   - q: Is there a dress code?
-    a: >-
-      Yes—as an active place of worship, visitors are expected to cover
-      shoulders and knees when entering the basilica.
+    a: Yes, as an active place of worship, visitors are expected to cover shoulders and knees when entering the basilica.
 aiGenerated: true
 updatedDate: '2026-12-16'
 ---

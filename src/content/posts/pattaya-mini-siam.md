@@ -55,28 +55,15 @@ quickAnswer: >-
   other North Pattaya stops since it sits away from the beach strip.
 faq:
   - q: How much time should I set aside for Mini Siam?
-    a: >-
-      Plan for about 1.5–2 hours to walk the full grounds comfortably; add extra
-      time if you're visiting with kids or want to stay through sunset for the
-      lit-up models.
+    a: Plan for about 1.5–2 hours to walk the full grounds comfortably; add extra time if you're visiting with kids or want to stay through sunset for the lit-up models.
   - q: How do I get to Mini Siam without a rental car?
-    a: >-
-      Take a Grab or metered taxi (about 10–15 minutes from Central Pattaya) or
-      flag down a blue songthaew along Sukhumvit Road and ask for Mini Siam;
-      it's directly on the highway.
+    a: Take a Grab or metered taxi (about 10–15 minutes from Central Pattaya) or flag down a blue songthaew along Sukhumvit Road and ask for Mini Siam; it's directly on the highway.
   - q: What's the best time of day to visit?
-    a: >-
-      Late afternoon, roughly 4–5pm, works best — you get daylight for photos
-      early on and can stay to see several replicas lit up after dusk.
+    a: Late afternoon, roughly 4–5pm, works best. You get daylight for photos early on and can stay to see several replicas lit up after dusk.
   - q: Is there food available on site?
-    a: >-
-      Yes, there's an on-site café for drinks and snacks, though it's wise to
-      carry water too since shaded areas between exhibits are limited.
+    a: Yes, there's an on-site café for drinks and snacks, though it's wise to carry water too since shaded areas between exhibits are limited.
   - q: Is Mini Siam good for kids?
-    a: >-
-      Yes, it's a popular family stop — the open layout, viewing platforms, and
-      photo-friendly scale models make it easy for children to enjoy without a
-      long attention span requirement.
+    a: Yes, it's a popular family stop — the open layout, viewing platforms, and photo-friendly scale models make it easy for children to enjoy without a long attention span requirement.
 aiGenerated: true
 draft: false
 updatedDate: '2026-10-28'

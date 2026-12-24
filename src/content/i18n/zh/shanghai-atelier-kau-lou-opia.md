@@ -1,9 +1,9 @@
 ---
 lang: zh
 slug: shanghai-atelier-kau-lou-opia
-srcHash: 'd1baa1a12c19'
+srcHash: '2b84eba7bddc'
 title: Atelier Kau Lou & Opia：上海旅行指南
-description: 上海新晋人气去处 Atelier Kau Lou & Opia——它是什么、在哪里、该怎么去，一次说清楚。
+description: Atelier Kau Lou & Opia 是上海一次“二合一”的全新开业：粤菜餐厅 Kau Lou 与紧邻的鸡尾酒吧 Opia 携手亮相，两者都于2026年9月开业，正好赶上那个季节扎堆涌现的新店潮。
 quickAnswer: Atelier Kau Lou & Opia 是上海一次“二合一”的全新开业：粤菜餐厅 Kau Lou 与紧邻的鸡尾酒吧 Opia 携手亮相，两者都于2026年9月开业，正好赶上那个季节扎堆涌现的新店潮。因为还没有沉淀出口碑，它的吸引力就在于抢先体验一种上海本地尚未完全跟上的新玩法。出发前务必确认好营业时间并提前订位，毕竟开业初期，时间安排还可能有所调整。
 faq:
   - q: Atelier Kau Lou & Opia 具体在上海哪里？

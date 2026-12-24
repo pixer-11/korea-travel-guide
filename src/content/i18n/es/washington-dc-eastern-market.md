@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: washington-dc-eastern-market
-srcHash: 'c0f4367f993c'
+srcHash: '435dc6089534'
 title: 'Eastern Market: Guía de viaje de Washington D. C. (4.5★)'
 description: 'Eastern Market, en el barrio de Capitol Hill de Washington D. C., es el mercado público más antiguo de la ciudad en funcionamiento continuo; abre de martes a domingo (cerrado los lunes) en 225 7th St SE. 4.5★ (4,468 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: Eastern Market, en el barrio de Capitol Hill de Washington D. C., es el mercado público más antiguo de la ciudad en funcionamiento continuo; abre de martes a domingo (cerrado los lunes) en 225 7th St SE. Los fines de semana son los momentos de mayor afluencia, de 9am a 5pm; si busca más tranquilidad, la mejor opción es la última hora antes del cierre, de 5pm a 6pm los sábados. Vale la pena ir por los puestos del food hall, el mercado de arte al aire libre de sábados y domingos, y los cangrejos azules que se venden por libra.

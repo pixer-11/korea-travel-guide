@@ -1,6 +1,6 @@
 ---
 title: 'Bartiga: Jakarta Travel Guide'
-description: 'Bartiga in Jakarta, Indonesia — a new/trending spot: what it is, where it is, and how to visit.'
+description: Bartiga is a small, sound-focused listening bar tucked into the basement level of The Darmawangsa Square in South Jakarta's Kebayoran Baru area. The kind of place you go to actually hear the music, not shout over it.
 country: Indonesia
 region: Jakarta
 category: trendy
@@ -9,7 +9,7 @@ gallery: []
 tags:
   - jakarta
   - new & trending
-quickAnswer: Bartiga is a small, sound-focused listening bar tucked into the basement level of The Darmawangsa Square in South Jakarta's Kebayoran Baru area — the kind of place you go to actually hear the music, not shout over it. It's newly opened and building buzz among Jakarta's nightlife crowd, so book ahead or arrive early on weekends. Confirm current hours and reservation policy before you go, since details are still settling as the venue finds its rhythm.
+quickAnswer: Bartiga is a small, sound-focused listening bar tucked into the basement level of The Darmawangsa Square in South Jakarta's Kebayoran Baru area. The kind of place you go to actually hear the music, not shout over it. It's newly opened and building buzz among Jakarta's nightlife crowd, so book ahead or arrive early on weekends. Confirm current hours and reservation policy before you go, since details are still settling as the venue finds its rhythm.
 faq:
   - q: Where exactly is Bartiga located?
     a: In the basement level of The Darmawangsa Square, a retail and dining complex in Kebayoran Baru, South Jakarta.

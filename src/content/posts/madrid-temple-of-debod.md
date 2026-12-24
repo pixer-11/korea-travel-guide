@@ -1,9 +1,6 @@
 ---
 title: 'Temple of Debod: Madrid Travel Guide (4.4★)'
-description: >-
-  The Temple of Debod is a genuine 2,200-year-old Egyptian temple, gifted to
-  Spain in 1968 and rebuilt on a hill in Parque del Oeste, near Príncipe Pío and
-  Plaza de España. 4.4★ (71,664 reviews) — what visitors say, hours, and tips.
+description: The Temple of Debod is a genuine 2,200-year-old Egyptian temple, gifted to Spain in 1968 and rebuilt on a hill in Parque del Oeste, near Príncipe Pío and Plaza de España. 4.4★ (71,664 reviews). What visitors say, hours, and tips.
 country: Spain
 region: Madrid
 category: hidden-gem
@@ -67,28 +64,15 @@ quickAnswer: >-
   to arrive before the 3pm–8pm weekend crush sets in.
 faq:
   - q: Is the Temple of Debod free to visit?
-    a: >-
-      Yes — the surrounding gardens, pools, and terrace are open and free to
-      walk around at any time. There's a small interior museum area that follows
-      the official Tuesday–Sunday, 10am–8pm hours; check current admission
-      details before you go since these can change.
+    a: Yes, the surrounding gardens, pools, and terrace are open and free to walk around at any time. There's a small interior museum area that follows the official Tuesday–Sunday, 10am–8pm hours; check current admission details before you go since these can change.
   - q: What's the best time of day to see it?
-    a: >-
-      Sunset is the classic time, when the sandstone glows and you get panoramic
-      views over the Manzanares valley. For fewer crowds, go right at opening,
-      10am, especially on a weekday.
+    a: Sunset is the classic time, when the sandstone glows and you get panoramic views over the Manzanares valley. For fewer crowds, go right at opening, 10am, especially on a weekday.
   - q: When should I avoid visiting?
-    a: >-
-      Weekend afternoons from 3pm to 8pm are the busiest stretch, so if you want
-      a calmer visit, come earlier in the day or on a weekday.
+    a: Weekend afternoons from 3pm to 8pm are the busiest stretch, so if you want a calmer visit, come earlier in the day or on a weekday.
   - q: How do I get there by metro?
-    a: >-
-      Take Line 3 or 10 to Plaza de España, or Line 6, 10, or R to Príncipe Pío,
-      then walk 10 minutes through Parque del Oeste.
+    a: Take Line 3 or 10 to Plaza de España, or Line 6, 10, or R to Príncipe Pío, then walk 10 minutes through Parque del Oeste.
   - q: How long should I plan for the visit?
-    a: >-
-      About 20–30 minutes to see the temple and terrace, plus another 20 minutes
-      if you go into the small on-site museum.
+    a: About 20–30 minutes to see the temple and terrace, plus another 20 minutes if you go into the small on-site museum.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-15'

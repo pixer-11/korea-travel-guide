@@ -1,9 +1,6 @@
 ---
 title: 'Ramkhamhaeng National Museum: Sukhothai Travel Guide (4.4★)'
-description: >-
-  Ramkhamhaeng National Museum sits inside Sukhothai Historical Park in Mueang
-  Kao, open daily 9am to 4pm. 4.4★ (344 reviews) — what visitors say, hours, and
-  tips.
+description: Ramkhamhaeng National Museum sits inside Sukhothai Historical Park in Mueang Kao, open daily 9am to 4pm. 4.4★ (344 reviews). What visitors say, hours, and tips.
 country: Thailand
 region: Sukhothai
 category: attraction

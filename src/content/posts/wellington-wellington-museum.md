@@ -1,6 +1,6 @@
 ---
 title: "Wellington Museum: Travel Guide (4.6★)"
-description: "Wellington Museum stands at 3 Jervois Quay on the Wellington Central waterfront, inside the 1892 Bond Store at the entrance to Queens Wharf. 4.6★ (2,712 reviews) — what visitors say, hours, and tips."
+description: Wellington Museum stands at 3 Jervois Quay on the Wellington Central waterfront, inside the 1892 Bond Store at the entrance to Queens Wharf. 4.6★ (2,712 reviews). What visitors say, hours, and tips.
 country: "New Zealand"
 region: "Wellington"
 category: "attraction"

@@ -1,9 +1,6 @@
 ---
 title: 'Coyoacan Market: Mexico City Travel Guide (4.5★)'
-description: >-
-  Coyoacan Market (Mercado de Coyoacán) is a two-storey covered market on
-  Ignacio Allende in Coyoacán, Mexico City, about three blocks from the Frida
-  Kahlo Museum. 4.5★ (56,210 reviews) — what visitors say, hours, and tips.
+description: Coyoacan Market (Mercado de Coyoacán) is a two-storey covered market on Ignacio Allende in Coyoacán, Mexico City, about three blocks from the Frida Kahlo Museum. 4.5★ (56,210 reviews). What visitors say, hours, and tips.
 country: Mexico
 region: Mexico City
 category: hidden-gem

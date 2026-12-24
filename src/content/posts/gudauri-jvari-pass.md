@@ -1,6 +1,6 @@
 ---
 title: "Jvari Pass: Gudauri Travel Guide (4.7★)"
-description: "Jvari Pass is the highest point of the Georgian Military Road (E117), about 2,379 m up, a short drive north of the Gudauri ski resort on the way to Stepantsminda (Kazbegi). 4.7★ (580 reviews) — what visitors say, hours, and tips."
+description: Jvari Pass is the highest point of the Georgian Military Road (E117), about 2,379 m up, a short drive north of the Gudauri ski resort on the way to Stepantsminda (Kazbegi). 4.7★ (580 reviews). What visitors say, hours, and tips.
 country: "Georgia"
 region: "Gudauri"
 category: "hidden-gem"

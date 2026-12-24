@@ -1,10 +1,6 @@
 ---
 title: 'Royal Mile: Edinburgh Travel Guide (4.7★)'
-description: >-
-  The Royal Mile is the chain of streets through Edinburgh's Old Town that runs
-  downhill from Edinburgh Castle to the Palace of Holyroodhouse, and it's
-  roughly a Scots mile long. 4.7★ (25,613 reviews) — what visitors say, hours,
-  and tips.
+description: The Royal Mile is the chain of streets through Edinburgh's Old Town that runs downhill from Edinburgh Castle to the Palace of Holyroodhouse, and it's roughly a Scots mile long. 4.7★ (25,613 reviews). What visitors say, hours, and tips.
 country: United Kingdom
 region: Edinburgh
 category: attraction

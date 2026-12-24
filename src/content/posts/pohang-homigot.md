@@ -1,9 +1,6 @@
 ---
 title: 'Homigot: Pohang Travel Guide'
-description: >-
-  Homigot, on the easternmost tip of the Korean mainland in Nam-gu, Pohang, is
-  famous for the "Hand of Harmony" — matching bronze hands rising from the sea
-  and from the plaza above it — and for arguably the best sunrise view in Korea.
+description: Homigot, on the easternmost tip of the Korean mainland in Nam-gu, Pohang, is famous for the "Hand of Harmony" (matching bronze hands rising from the sea and from the plaza above it) and for arguably the best sunrise view in Korea.
 country: South Korea
 region: Pohang
 category: attraction
@@ -46,41 +43,18 @@ place:
 tags:
   - pohang
   - top attraction
-quickAnswer: >-
-  Homigot, on the easternmost tip of the Korean mainland in Nam-gu, Pohang, is
-  famous for the "Hand of Harmony" — matching bronze hands rising from the sea
-  and from the plaza above it — and for arguably the best sunrise view in Korea.
-  Plan for 1.5–2 hours: watch the sun break the horizon over the sea-hand, then
-  walk the plaza, lighthouse museum, and the smoking-squid street stalls. It's
-  an easy half-day trip from central Pohang by car or taxi, best done at dawn or
-  late afternoon rather than midday.
+quickAnswer: 'Homigot, on the easternmost tip of the Korean mainland in Nam-gu, Pohang, is famous for the "Hand of Harmony" (matching bronze hands rising from the sea and from the plaza above it) and for arguably the best sunrise view in Korea. Plan for 1.5–2 hours: watch the sun break the horizon over the sea-hand, then walk the plaza, lighthouse museum, and the smoking-squid street stalls. It''s an easy half-day trip from central Pohang by car or taxi, best done at dawn or late afternoon rather than midday.'
 faq:
   - q: How do I get to Homigot from Pohang without a car?
-    a: >-
-      Take a taxi (about 40–50 minutes from central Pohang) or a local city bus
-      from Pohang's bus terminal area — buses run less frequently early morning
-      and at night, so check schedules the evening before if you're chasing
-      sunrise.
+    a: Take a taxi (about 40–50 minutes from central Pohang) or a local city bus from Pohang's bus terminal area. Buses run less frequently early morning and at night, so check schedules the evening before if you're chasing sunrise.
   - q: What time should I arrive for sunrise?
-    a: >-
-      Aim to be at the plaza 30–40 minutes before official sunrise time so you
-      can find a spot near the water and watch the color of the sky change;
-      sunrise times shift seasonally, so check the current time before you go.
+    a: Aim to be at the plaza 30–40 minutes before official sunrise time so you can find a spot near the water and watch the color of the sky change; sunrise times shift seasonally, so check the current time before you go.
   - q: Is there an entrance fee?
-    a: >-
-      The Homigot plaza and hand sculptures are open and free to walk around;
-      the small lighthouse museum may have its own modest admission, which is
-      worth confirming locally as it can change.
+    a: The Homigot plaza and hand sculptures are open and free to walk around; the small lighthouse museum may have its own modest admission, which is worth confirming locally as it can change.
   - q: How long should I plan to spend at Homigot?
-    a: >-
-      Budget 1.5–2 hours total: time for sunrise at the plaza, a walk to the
-      lighthouse and museum, and a stop at the seafood snack stalls along the
-      promenade.
+    a: 'Budget 1.5–2 hours total: time for sunrise at the plaza, a walk to the lighthouse and museum, and a stop at the seafood snack stalls along the promenade.'
   - q: Is Homigot crowded?
-    a: >-
-      It draws a loyal following (4.4 rating from 400+ reviews) but isn't
-      overrun outside of New Year's Day, when huge crowds gather for the year's
-      first sunrise — an ordinary morning here still feels calm.
+    a: It draws a loyal following (4.4 rating from 400+ reviews) but isn't overrun outside of New Year's Day, when huge crowds gather for the year's first sunrise — an ordinary morning here still feels calm.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-04'

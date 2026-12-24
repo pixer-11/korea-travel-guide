@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: taipa-village-taipa-houses
-srcHash: 'feba10ea2260'
+srcHash: 'c15bf88e9936'
 title: 'Casas de Taipa: guía de viaje de la Villa de Taipa (4.2★)'
 description: En la Avenida da Praia de la Villa de Taipa, en Macao, se alinean las Casas de Taipa, cinco viviendas coloniales de color verde menta. Con una valoración de 4.2★ (2,072 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: Las Casas de Taipa (Taipa Houses) son cinco viviendas coloniales de color verde menta alineadas en la Avenida da Praia, en la Villa de Taipa (Taipa Village), en Macao. Hoy acogen pequeñas exposiciones sobre la historia local y la vida doméstica macaense. La visita lleva entre 45 y 60 minutos. Puede ir cualquier día de martes a domingo, de 10am a 7pm, ya que los lunes permanecen cerradas. Merece la pena completar el recorrido con la cercana Rua do Cunha y la iglesia de Nuestra Señora del Carmen (Our Lady of Carmo Church).

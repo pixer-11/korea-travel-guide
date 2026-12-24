@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: sunshine-coast-the-wharf-mooloolaba
-srcHash: '2bd170a8729b'
+srcHash: '43e2b831af1b'
 title: 穆卢拉巴码头（The Wharf Mooloolaba）：阳光海岸旅行指南（4.5★）
 description: 穆卢拉巴码头位于阳光海岸穆卢拉巴的123 Parkyn Parade，是一处临河的餐饮与游乐区。SEA LIFE阳光海岸水族馆、水岸餐厅和港湾游船码头都在同一条木栈道上。评分4.5★（3,303条评价），本文汇总游客评价、开放时间和实用建议。
 quickAnswer: 穆卢拉巴码头（The Wharf Mooloolaba）位于阳光海岸穆卢拉巴的123 Parkyn Parade，是一处临河的餐饮与游乐区。SEA LIFE阳光海岸水族馆（SEA LIFE Sunshine Coast）、水岸餐厅和港湾游船码头都在同一条木栈道上。目前公布的开放时间是本周每天早上6:30–晚上11:00，不过各商户的营业时间各不相同。清早可以来栈道上喝杯咖啡，傍晚可以来吃一顿日落晚餐。如果还要逛水族馆，建议留出2–4小时。

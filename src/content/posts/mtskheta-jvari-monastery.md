@@ -1,9 +1,6 @@
 ---
 title: 'Jvari Monastery: Mtskheta Travel Guide (4.8★)'
-description: >-
-  Jvari Monastery stands on a rocky hilltop above Mtskheta, about 20 km north of
-  Tbilisi, where the Aragvi and Mtkvari rivers meet. 4.8★ (12,035 reviews) —
-  what visitors say, hours, and tips.
+description: Jvari Monastery stands on a rocky hilltop above Mtskheta, about 20 km north of Tbilisi, where the Aragvi and Mtkvari rivers meet. 4.8★ (12,035 reviews). What visitors say, hours, and tips.
 country: Georgia
 region: Mtskheta
 category: attraction

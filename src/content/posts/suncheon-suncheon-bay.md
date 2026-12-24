@@ -40,7 +40,7 @@ faq:
   - q: Is Yongsan Observatory a difficult climb?
     a: It's a moderate uphill walk with stairs, taking roughly 40–50 minutes round-trip access from the wetland boardwalk. Manageable for most fitness levels but wear proper walking shoes.
   - q: Can I combine this with other Suncheon attractions?
-    a: Yes — the Suncheon Drama Filming Set is nearby and makes an easy add-on, and downtown Suncheon has markets serving local seafood, including cockle (kkomak) dishes tied to the bay's tidal flats.
+    a: Yes, the Suncheon Drama Filming Set is nearby and makes an easy add-on, and downtown Suncheon has markets serving local seafood, including cockle (kkomak) dishes tied to the bay's tidal flats.
 aiGenerated: true
 draft: false
 country: South Korea

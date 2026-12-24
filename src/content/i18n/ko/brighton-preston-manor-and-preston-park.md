@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: brighton-preston-manor-and-preston-park
-srcHash: '20021e1bc0d4'
+srcHash: '883f3db570ea'
 title: '프레스턴 매너와 프레스턴 파크: 브라이턴 여행 가이드 (4.5★)'
 description: 브라이턴 해안에서 북쪽으로 약 1.5마일 떨어진 프레스턴 로드에 프레스턴 매너와 프레스턴 파크가 있으며, 프레스턴 파크역에서 걸어서 금방입니다. 평점 4.5★(리뷰 4,963개)를 받은 이곳의 방문객 후기와 운영 시간, 여행 팁을 정리했습니다.
 quickAnswer: 프레스턴 매너(Preston Manor)와 프레스턴 파크(Preston Park)는 브라이턴 해안에서 북쪽으로 약 1.5마일 떨어진 프레스턴 로드(Preston Road)에 있으며, 프레스턴 파크역에서 걸어서 금방입니다. 공원은 24시간 개방됩니다. 반면 조지 왕조 시대 저택은 관람할 수 있는 날이 훨씬 적으니 방문 전에 브라이턴 앤 호브 박물관(Brighton & Hove Museums) 웹사이트를 꼭 확인하시기 바랍니다. 저택과 공원, 길 건너편 더 루커리(The Rookery)까지 둘러보려면 반나절 정도 잡으시면 됩니다.

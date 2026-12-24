@@ -1,8 +1,6 @@
 ---
 title: 'Füssen Altstadt: Travel Guide (4.7★)'
-description: >-
-  Füssen Altstadt is the compact medieval old town of Füssen in southern
-  Bavaria. 4.7★ (981 reviews) — what visitors say, hours, and tips.
+description: Füssen Altstadt is the compact medieval old town of Füssen in southern Bavaria. 4.7★ (981 reviews). What visitors say, hours, and tips.
 country: Germany
 region: Füssen
 category: hidden-gem

@@ -63,37 +63,18 @@ place:
 tags:
   - lombok
   - street food
-quickAnswer: >-
-  Vandal Restaurant is a globally-inspired street-food kitchen on Jl. Raya Kuta
-  in Kuta Lombok, a short walk or scooter ride from most guesthouses in the
-  area. It's rated 4.7 from 243 reviews and works well for a relaxed dinner
-  before or after exploring Kuta's beaches — go early evening on a weekday for
-  the calmest seating and freshest kitchen output.
+quickAnswer: Vandal Restaurant is a globally-inspired street-food kitchen on Jl. Raya Kuta in Kuta Lombok, a short walk or scooter ride from most guesthouses in the area. It's rated 4.7 from 243 reviews and works well for a relaxed dinner before or after exploring Kuta's beaches. Go early evening on a weekday for the calmest seating and freshest kitchen output.
 faq:
   - q: How do I get to Vandal Restaurant without a car?
-    a: >-
-      It's on the main road through Kuta village, so most travelers staying in
-      central Kuta can walk or take a short scooter ride. Ride-hailing apps like
-      Gojek or Grab operate in parts of Kuta but coverage is inconsistent, so a
-      hotel-arranged driver or rented scooter is more reliable.
+    a: It's on the main road through Kuta village, so most travelers staying in central Kuta can walk or take a short scooter ride. Ride-hailing apps like Gojek or Grab operate in parts of Kuta but coverage is inconsistent, so a hotel-arranged driver or rented scooter is more reliable.
   - q: What kind of food does Vandal serve?
-    a: >-
-      It's described as elevated global street food — expect shareable,
-      street-food-style dishes with international influences rather than a
-      single national cuisine, plated with more polish than a typical roadside
-      stall.
+    a: It's described as elevated global street food. Expect shareable, street-food-style dishes with international influences rather than a single national cuisine, plated with more polish than a typical roadside stall.
   - q: What's the best time to visit to avoid crowds?
-    a: >-
-      Early dinner on a weekday, just as service starts, is typically calmer
-      than the 7-8pm peak or weekend nights during dry season (May-September).
+    a: Early dinner on a weekday, just as service starts, is typically calmer than the 7-8pm peak or weekend nights during dry season (May-September).
   - q: How long should I plan to stay?
-    a: >-
-      Budget around 1-1.5 hours for a sharing-style dinner of two to three
-      dishes per person, longer if ordering in rounds.
+    a: Budget around 1-1.5 hours for a sharing-style dinner of two to three dishes per person, longer if ordering in rounds.
   - q: Is Vandal within walking distance of Kuta Beach?
-    a: >-
-      Yes — Kuta Beach, the local market, and surf shops are all a short walk or
-      quick scooter ride away, making it convenient to pair with a beach day.
+    a: Yes, Kuta Beach, the local market, and surf shops are all a short walk or quick scooter ride away, making it convenient to pair with a beach day.
 aiGenerated: true
 draft: false
 photoless: true

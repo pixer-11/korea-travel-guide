@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: stuttgart-schlossplatz
-srcHash: '6995fac36eef'
+srcHash: 'bb92f9eedaca'
 title: 王宫广场：斯图加特旅行指南（4.6★）
 description: 王宫广场是斯图加特市中心的主广场，坐落在国王大街、新王宫和艺术博物馆交汇处，全天开放，免费进入。4.6★（46,866条评价），游客评价、开放时间与实用贴士一文看全。
 quickAnswer: 王宫广场（Schlossplatz）是斯图加特市中心的主广场，国王大街（Königstraße）、新王宫（Neues Schloss）和艺术博物馆（Kunstmuseum）都汇聚于此。广场全天开放，无需门票。单逛广场留出30到60分钟就够了，碰上夏季节庆或音乐会，可以多待一会儿。王宫广场轻轨站就在广场正下方，从斯图加特中央火车站（Stuttgart Hauptbahnhof）沿国王大街步行过来约需10分钟。

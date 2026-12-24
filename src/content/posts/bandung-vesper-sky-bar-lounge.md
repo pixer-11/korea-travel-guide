@@ -1,6 +1,6 @@
 ---
 title: "Vesper Sky Bar & Lounge: Bandung Travel Guide (4.5★)"
-description: "Vesper Sky Bar & Lounge is an open-air rooftop bar on Jl. L. L. R.E. 4.5★ (383 reviews) — what visitors say, hours, and tips."
+description: Vesper Sky Bar & Lounge is an open-air rooftop bar on Jl. L. L. R.E. 4.5★ (383 reviews). What visitors say, hours, and tips.
 country: "Indonesia"
 region: "Bandung"
 category: "attraction"

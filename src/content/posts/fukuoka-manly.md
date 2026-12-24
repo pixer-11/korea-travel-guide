@@ -72,28 +72,15 @@ quickAnswer: >-
   city, and plan on 45–75 minutes for a relaxed sit-down meal.
 faq:
   - q: How do I get to Manly in Fukuoka?
-    a: >-
-      Walk about 5–7 minutes east from Tenjin Minami Station (Nanakuma Line)
-      into Imaizumi, or about 10–12 minutes south from Tenjin/Nishitetsu Fukuoka
-      Station through the Imaizumi shopping streets.
+    a: Walk about 5–7 minutes east from Tenjin Minami Station (Nanakuma Line) into Imaizumi, or about 10–12 minutes south from Tenjin/Nishitetsu Fukuoka Station through the Imaizumi shopping streets.
   - q: What is Manly known for?
-    a: >-
-      It's an Australian-themed café known for ricotta hotcakes, meat pies, and
-      hearty all-day breakfast plates, served in a rustic interior with outdoor
-      seating — a change of pace from Fukuoka's typical souffle-pancake cafés.
+    a: It's an Australian-themed café known for ricotta hotcakes, meat pies, and hearty all-day breakfast plates, served in a rustic interior with outdoor seating. A change of pace from Fukuoka's typical souffle-pancake cafés.
   - q: How much does a meal cost?
-    a: >-
-      It's mid-range for a Fukuoka café; confirm current menu prices on-site as
-      they can change.
+    a: It's mid-range for a Fukuoka café; confirm current menu prices on-site as they can change.
   - q: How long should I plan to stay?
-    a: >-
-      Most visits run 45–75 minutes for a full sit-down meal, longer if you're
-      claiming an outdoor table on a nice day.
+    a: Most visits run 45–75 minutes for a full sit-down meal, longer if you're claiming an outdoor table on a nice day.
   - q: When is the best time to visit to avoid crowds?
-    a: >-
-      Weekday mornings right at opening (11am) through noon are calmer; weekend
-      brunch hours, especially Saturday midday, are the busiest given its strong
-      local following.
+    a: Weekday mornings right at opening (11am) through noon are calmer; weekend brunch hours, especially Saturday midday, are the busiest given its strong local following.
 aiGenerated: true
 updatedDate: '2026-12-03'
 ---

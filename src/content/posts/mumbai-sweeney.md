@@ -1,6 +1,6 @@
 ---
 title: 'Sweeney: Mumbai Travel Guide'
-description: 'Sweeney in Mumbai, India — a new/trending spot: what it is, where it is, and how to visit.'
+description: Sweeney is a buzzy new restaurant-bar tucked into a heritage building in Ballard Estate, Fort, co-owned by Malaika Arora and restaurateur Dhaval Udeshi.
 country: India
 region: Mumbai
 category: trendy
@@ -18,7 +18,7 @@ faq:
   - q: What's the deal with the mango tree?
     a: A roughly 140-year-old mango tree covers nearly half the outdoor seating area, and staff reportedly give guests a jar of mango jam if a mango falls on them while they're sitting underneath it.
   - q: What should I order or expect on the menu?
-    a: Specific menu details aren't confirmed here — ask the restaurant directly or check their current offerings before visiting, since menus at new openings evolve quickly.
+    a: Specific menu details aren't confirmed here. Ask the restaurant directly or check their current offerings before visiting, since menus at new openings evolve quickly.
   - q: What else can I do nearby?
     a: Ballard Estate itself is worth a slow walk for its intact early-20th-century architecture, and you're a short ride from CST, Horniman Circle, and the rest of the Fort district's colonial-era sights.
 aiGenerated: true

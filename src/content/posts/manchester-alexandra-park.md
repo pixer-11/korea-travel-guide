@@ -1,10 +1,6 @@
 ---
 title: 'Alexandra Park: Manchester Travel Guide (4.6★)'
-description: >-
-  Alexandra Park is a 60-acre Victorian park on Russell Street in south
-  Manchester, between Whalley Range and Moss Side, with a lake, sports pitches
-  and play areas, and it is open 6am to midnight every day. 4.6★ (4,571 reviews)
-  — what visitors say, hours, and tips.
+description: Alexandra Park is a 60-acre Victorian park on Russell Street in south Manchester, between Whalley Range and Moss Side, with a lake, sports pitches and play areas, and it is open 6am to midnight every day. 4.6★ (4,571 reviews). What visitors say, hours, and tips.
 country: United Kingdom
 region: Manchester
 category: attraction

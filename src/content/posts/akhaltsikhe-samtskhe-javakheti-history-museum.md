@@ -1,6 +1,6 @@
 ---
 title: "Samtskhe-Javakheti History Museum: Akhaltsikhe Travel Guide"
-description: "The Samtskhe-Javakheti History Museum sits inside the restored Rabati Castle complex in Akhaltsikhe. 4.7★ (225 reviews) — what visitors say, hours, and tips."
+description: The Samtskhe-Javakheti History Museum sits inside the restored Rabati Castle complex in Akhaltsikhe. 4.7★ (225 reviews). What visitors say, hours, and tips.
 country: "Georgia"
 region: "Akhaltsikhe"
 category: "attraction"

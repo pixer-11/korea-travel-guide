@@ -1,9 +1,6 @@
 ---
 title: 'Istanbul Museum of Modern Art: Travel Guide (4.4★)'
-description: >-
-  The Istanbul Museum of Modern Art (İstanbul Modern) sits on the Bosphorus
-  waterfront at Tophane in Karaköy, Beyoğlu, a short walk from Tophane stop on
-  the T1 tram. 4.4★ (11,502 reviews) — what visitors say, hours, and tips.
+description: The Istanbul Museum of Modern Art (İstanbul Modern) sits on the Bosphorus waterfront at Tophane in Karaköy, Beyoğlu, a short walk from Tophane stop on the T1 tram. 4.4★ (11,502 reviews). What visitors say, hours, and tips.
 country: Turkey
 region: Istanbul
 category: attraction

@@ -72,32 +72,15 @@ quickAnswer: >-
   leans out over Michigan Avenue.
 faq:
   - q: How do I get to 360 CHICAGO?
-    a: >-
-      It's inside the John Hancock Center at 875 N Michigan Ave. The nearest CTA
-      stop is Chicago Avenue on the Red Line, about a 10-minute walk east, or
-      Chicago Avenue on the Brown/Purple Line a bit further west. It's also an
-      easy walk up Michigan Avenue from downtown.
+    a: It's inside the John Hancock Center at 875 N Michigan Ave. The nearest CTA stop is Chicago Avenue on the Red Line, about a 10-minute walk east, or Chicago Avenue on the Brown/Purple Line a bit further west. It's also an easy walk up Michigan Avenue from downtown.
   - q: What are the quietest times to visit?
-    a: >-
-      On weekdays, foot traffic stays fairly steady from open (9am) to close
-      (11pm), so any weekday works. On weekends, the calmest window is 9–11am
-      right after opening; avoid 2pm–10pm on Saturdays and Sundays when it's
-      busiest.
+    a: On weekdays, foot traffic stays fairly steady from open (9am) to close (11pm), so any weekday works. On weekends, the calmest window is 9–11am right after opening; avoid 2pm–10pm on Saturdays and Sundays when it's busiest.
   - q: How long should I plan to spend there?
-    a: >-
-      Budget 45 minutes for just the observation deck, or 60–90 minutes if you
-      also want to do TILT and have a drink at the bar on the same floor.
+    a: Budget 45 minutes for just the observation deck, or 60–90 minutes if you also want to do TILT and have a drink at the bar on the same floor.
   - q: Is TILT worth doing and does it cost extra?
-    a: >-
-      TILT, the glass platform that tips out over the edge of the building, is a
-      separate timed experience with its own line. It's the signature thrill of
-      the visit — do it early before the queue builds. Confirm current pricing
-      when you book, as it's typically an add-on to general admission.
+    a: TILT, the glass platform that tips out over the edge of the building, is a separate timed experience with its own line. It's the signature thrill of the visit. Do it early before the queue builds. Confirm current pricing when you book, as it's typically an add-on to general admission.
   - q: What's nearby if I want to make a day of it?
-    a: >-
-      You're steps from the Magnificent Mile's shopping strip, the Wrigley
-      Building, Tribune Tower, and Oak Street Beach on Lake Michigan — easy to
-      combine with the observatory visit before or after.
+    a: You're steps from the Magnificent Mile's shopping strip, the Wrigley Building, Tribune Tower, and Oak Street Beach on Lake Michigan — easy to combine with the observatory visit before or after.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-01'

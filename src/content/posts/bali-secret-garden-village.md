@@ -63,38 +63,18 @@ place:
 tags:
   - bali
   - hidden gem
-quickAnswer: >-
-  Secret Garden Village is a family-friendly cultural park on the
-  Denpasar–Bedugul road in Baturiti, Tabanan, about 90 minutes to 2 hours north
-  of Denpasar/Seminyak and roughly 20–30 minutes south of Bedugul's Ulun Danu
-  Beratan Temple. Despite the name, it's a well-known, heavily visited
-  attraction (4.6 rating, 5,500+ reviews) built around Balinese history, crafts,
-  and gardens — plan 2–3 hours and pair it with a Bedugul day trip. Go on a
-  weekday morning to avoid tour-bus crowds.
+quickAnswer: Secret Garden Village is a family-friendly cultural park on the Denpasar–Bedugul road in Baturiti, Tabanan, about 90 minutes to 2 hours north of Denpasar/Seminyak and roughly 20–30 minutes south of Bedugul's Ulun Danu Beratan Temple. Despite the name, it's a well-known, heavily visited attraction (4.6 rating, 5,500+ reviews) built around Balinese history, crafts, and gardens. Plan 2–3 hours and pair it with a Bedugul day trip. Go on a weekday morning to avoid tour-bus crowds.
 faq:
   - q: How do I get to Secret Garden Village without a car?
-    a: >-
-      Public transport doesn't serve it well; almost everyone arrives by private
-      car, hired driver, or as part of a day-tour package that also covers
-      Bedugul and Ulun Danu Beratan Temple.
+    a: Public transport doesn't serve it well; almost everyone arrives by private car, hired driver, or as part of a day-tour package that also covers Bedugul and Ulun Danu Beratan Temple.
   - q: How much time should I set aside?
-    a: >-
-      Plan on 2 to 3 hours to walk the gardens, take in the cultural displays,
-      and grab food or souvenirs, rather than a quick 20-minute stop.
+    a: Plan on 2 to 3 hours to walk the gardens, take in the cultural displays, and grab food or souvenirs, rather than a quick 20-minute stop.
   - q: What's the best time of day to visit to avoid crowds?
-    a: >-
-      Go right at opening or after 3pm on a weekday — mid-morning to early
-      afternoon is when tour buses and large groups typically arrive.
+    a: Go right at opening or after 3pm on a weekday. Mid-morning to early afternoon is when tour buses and large groups typically arrive.
   - q: Is it worth combining with other Bedugul attractions?
-    a: >-
-      Yes — it sits directly on the Denpasar–Bedugul highway, about 20–30
-      minutes south of Ulun Danu Beratan Temple and the Bali Botanic Garden,
-      making it easy to pair in one day trip.
+    a: Yes, it sits directly on the Denpasar–Bedugul highway, about 20–30 minutes south of Ulun Danu Beratan Temple and the Bali Botanic Garden, making it easy to pair in one day trip.
   - q: What should I bring given the location?
-    a: >-
-      A light jacket, since Baturiti's higher elevation is noticeably cooler and
-      mistier than coastal Bali, plus some small rupiah notes for food stalls
-      and shops.
+    a: A light jacket, since Baturiti's higher elevation is noticeably cooler and mistier than coastal Bali, plus some small rupiah notes for food stalls and shops.
 aiGenerated: true
 updatedDate: '2026-11-26'
 ---

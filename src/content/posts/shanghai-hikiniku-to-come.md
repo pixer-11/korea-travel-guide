@@ -1,6 +1,6 @@
 ---
 title: 'Hikiniku To Come: Shanghai Travel Guide'
-description: 'Hikiniku To Come in Shanghai, China — a new/trending spot: what it is, where it is, and how to visit.'
+description: Hikiniku To Come is the Tokyo-born hamburger steak (hambāgu) specialist that landed in Shanghai's new FUFU complex on Donghu Lu and has been drawing queues since day one.
 country: China
 region: Shanghai
 category: trendy
@@ -25,7 +25,7 @@ faq:
   - q: When's the best time to avoid the crowds?
     a: Weekday visits outside the typical Shanghai lunch (12–1:30pm) and dinner (6:30–8pm) rushes give you the best shot at a shorter wait; weekend dinners tend to have the longest lines.
   - q: How should I pay?
-    a: Mobile payment — Alipay or WeChat Pay — is standard practice in Shanghai and the fastest option; tipping isn't expected.
+    a: Mobile payment (Alipay or WeChat Pay) is standard practice in Shanghai and the fastest option; tipping isn't expected.
 aiGenerated: true
 draft: true
 ---

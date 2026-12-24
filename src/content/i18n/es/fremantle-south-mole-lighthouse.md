@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: fremantle-south-mole-lighthouse
-srcHash: '8a7228fe80ec'
+srcHash: 'fc73bf3ae168'
 title: 'Faro del South Mole: guía de viaje de Fremantle (4.5★)'
 description: 'En el extremo del rompeolas que protege el lado sur de la entrada al puerto de Fremantle se alza el faro del South Mole, al que se llega en coche o a pie desde Fleet St, en el West End de Fremantle. 4.5★ (629 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: El faro del South Mole (South Mole Lighthouse) se alza en el extremo del rompeolas que protege el lado sur de la entrada al puerto de Fremantle. Se llega en coche o a pie desde Fleet St, en el West End de Fremantle. Los fines de semana, la franja más tranquila suele ser la de 12pm a 2pm. Conviene evitar las horas de 7am–9am y de 2pm–11pm, cuando el espigón registra más tráfico.

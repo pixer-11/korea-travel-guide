@@ -1,8 +1,6 @@
 ---
 title: 'San Martin Park: Salta Travel Guide (4.3★)'
-description: >-
-  San Martin Park in Salta sits on Av. San Martín, on the southeast edge of the
-  city centre. 4.3★ (27,182 reviews) — what visitors say, hours, and tips.
+description: San Martin Park in Salta sits on Av. San Martín, on the southeast edge of the city centre. 4.3★ (27,182 reviews). What visitors say, hours, and tips.
 country: Argentina
 region: Salta
 category: attraction

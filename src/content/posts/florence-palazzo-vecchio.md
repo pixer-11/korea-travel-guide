@@ -55,34 +55,15 @@ quickAnswer: >-
   two hours before closing to avoid the worst of the crowds that build midday.
 faq:
   - q: How much time should I budget for Palazzo Vecchio?
-    a: >-
-      Plan on 1.5–2 hours for the main museum rooms and courtyard. Add 30–45
-      minutes if you climb the tower, and another 30 minutes for the
-      archaeological excavations beneath the building, since both require
-      separate tickets and entry queues.
+    a: Plan on 1.5–2 hours for the main museum rooms and courtyard. Add 30–45 minutes if you climb the tower, and another 30 minutes for the archaeological excavations beneath the building, since both require separate tickets and entry queues.
   - q: Do I need to book tickets in advance?
-    a: >-
-      Yes, it's strongly recommended. Palazzo Vecchio is one of Florence's most
-      visited sights, and online timed-entry booking lets you skip the walk-up
-      line that often forms across Piazza della Signoria, especially in peak
-      season.
+    a: Yes, it's strongly recommended. Palazzo Vecchio is one of Florence's most visited sights, and online timed-entry booking lets you skip the walk-up line that often forms across Piazza della Signoria, especially in peak season.
   - q: What's the best time of day to visit to avoid crowds?
-    a: >-
-      Aim for right at opening or within the last two hours before closing.
-      Midday, particularly in high season from April to September, is when tour
-      groups converge on the square and the museum feels busiest.
+    a: Aim for right at opening or within the last two hours before closing. Midday, particularly in high season from April to September, is when tour groups converge on the square and the museum feels busiest.
   - q: How do I get to Palazzo Vecchio?
-    a: >-
-      It's in Piazza della Signoria in central Florence, a 12–15 minute walk
-      from Firenze Santa Maria Novella train station, and immediately next to
-      the Uffizi Gallery. The historic center is pedestrianized, so there's no
-      metro or tram stop right at the door.
+    a: It's in Piazza della Signoria in central Florence, a 12–15 minute walk from Firenze Santa Maria Novella train station, and immediately next to the Uffizi Gallery. The historic center is pedestrianized, so there's no metro or tram stop right at the door.
   - q: Is the tower worth the extra ticket?
-    a: >-
-      If you're comfortable with narrow stairs and tight spaces, yes — it offers
-      one of the best close-up views of Brunelleschi's Duomo dome. It's a
-      separate, limited-capacity ticket, so book it alongside your main entry if
-      you want to guarantee a slot.
+    a: If you're comfortable with narrow stairs and tight spaces, yes. It offers one of the best close-up views of Brunelleschi's Duomo dome. It's a separate, limited-capacity ticket, so book it alongside your main entry if you want to guarantee a slot.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-03'

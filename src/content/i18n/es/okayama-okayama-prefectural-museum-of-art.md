@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: okayama-okayama-prefectural-museum-of-art
-srcHash: 'c78ade947466'
+srcHash: 'ef63838c827c'
 title: 'Museo de Arte de la Prefectura de Okayama: guía de viaje (4.1★)'
 description: 'A pocos pasos del Castillo de Okayama y del jardín Kōrakuen, en el barrio de Tenjinchō (distrito de Kita), el Museo de Arte de la Prefectura de Okayama reúne el arte vinculado a la prefectura: pintura a tinta de Sesshū y Miyamoto Musashi junto a obra japonesa y de estilo occidental más tardía. 4.1★ (1,564 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: 'A pocos pasos del Castillo de Okayama y del jardín Kōrakuen, en el barrio de Tenjinchō (distrito de Kita), se encuentra el Museo de Arte de la Prefectura de Okayama (Okayama Prefectural Museum of Art). Es el lugar indicado para conocer el arte ligado a la prefectura: la pintura a tinta de Sesshū y Miyamoto Musashi convive con obra japonesa y de estilo occidental de épocas posteriores. Actualmente abre de martes a domingo, en horario de 9am–5pm, y cierra los lunes. Los fines de semana hay mucha afluencia de 9am a 5pm, así que entre semana tendrá más posibilidades de recorrer salas tranquilas.'

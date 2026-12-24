@@ -1,9 +1,6 @@
 ---
 title: 'Yodgorlik Silk Factory: Margilan Travel Guide (4.2★)'
-description: >-
-  Yodgorlik Silk Factory in Margilan runs a hands-on tour showing every stage of
-  Uzbek silk-making, from boiling cocoons to hand-looming khan-atlas fabric.
-  4.2★ (224 reviews) — what visitors say, hours, and tips.
+description: Yodgorlik Silk Factory in Margilan runs a hands-on tour showing every stage of Uzbek silk-making, from boiling cocoons to hand-looming khan-atlas fabric. 4.2★ (224 reviews). What visitors say, hours, and tips.
 country: Uzbekistan
 region: Margilan
 category: attraction
@@ -54,29 +51,15 @@ quickAnswer: >-
   attached shop.
 faq:
   - q: How long should I spend at Yodgorlik Silk Factory?
-    a: >-
-      Plan for about an hour to walk through all the stages — cocoon boiling,
-      hand-reeling, dyeing, and weaving — without feeling rushed.
+    a: Plan for about an hour to walk through all the stages (cocoon boiling, hand-reeling, dyeing, and weaving) without feeling rushed.
   - q: What are the opening hours?
-    a: >-
-      Open daily, including weekends, from 8:00 AM to 5:00 PM. There's no midday
-      closure, so any time in that window works.
+    a: Open daily, including weekends, from 8:00 AM to 5:00 PM. There's no midday closure, so any time in that window works.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekday mornings tend to be calmest. The factory is under-the-radar
-      compared to other Fergana Valley stops, so it's rarely crowded at any
-      hour, but arriving a couple of hours before the 5pm close avoids feeling
-      rushed.
+    a: Weekday mornings tend to be calmest. The factory is under-the-radar compared to other Fergana Valley stops, so it's rarely crowded at any hour, but arriving a couple of hours before the 5pm close avoids feeling rushed.
   - q: How do I get to Margilan and the factory?
-    a: >-
-      Most visitors base themselves in Fergana city, about 12km away, and take a
-      shared taxi or private car (20-30 minutes). From Tashkent, it's a domestic
-      flight or a 5-6 hour drive over the Kamchik Pass.
+    a: Most visitors base themselves in Fergana city, about 12km away, and take a shared taxi or private car (20-30 minutes). From Tashkent, it's a domestic flight or a 5-6 hour drive over the Kamchik Pass.
   - q: Can I buy silk products there?
-    a: >-
-      Yes, there's a small on-site shop selling khan-atlas scarves, fabric by
-      the meter, and finished garments. Bring cash, as card payment can be
-      unreliable in this area.
+    a: Yes, there's a small on-site shop selling khan-atlas scarves, fabric by the meter, and finished garments. Bring cash, as card payment can be unreliable in this area.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-16'

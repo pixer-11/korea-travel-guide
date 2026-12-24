@@ -1,10 +1,6 @@
 ---
 title: 'Shifen Old Street: Pingxi Travel Guide (4.3★)'
-description: >-
-  Shifen Old Street is a narrow lane in Pingxi District where the Pingxi Line
-  railway runs right between rows of shops, and where visitors write wishes on
-  giant paper sky lanterns and release them skyward. 4.3★ (52,872 reviews) —
-  what visitors say, hours, and tips.
+description: Shifen Old Street is a narrow lane in Pingxi District where the Pingxi Line railway runs right between rows of shops, and where visitors write wishes on giant paper sky lanterns and release them skyward. 4.3★ (52,872 reviews). What visitors say, hours, and tips.
 country: Taiwan
 region: Pingxi
 category: hidden-gem
@@ -39,13 +35,7 @@ place:
 tags:
   - pingxi
   - hidden gem
-quickAnswer: >-
-  Shifen Old Street is a narrow lane in Pingxi District where the Pingxi Line
-  railway runs right between rows of shops, and where visitors write wishes on
-  giant paper sky lanterns and release them skyward. Take the train from Ruifang
-  Station on the Pingxi Line and get off at Shifen — the street sits right
-  beside the platform. Go on a weekday morning if you can; weekends and holiday
-  afternoons bring heavy crowds who cluster right on the tracks for photos.
+quickAnswer: Shifen Old Street is a narrow lane in Pingxi District where the Pingxi Line railway runs right between rows of shops, and where visitors write wishes on giant paper sky lanterns and release them skyward. Take the train from Ruifang Station on the Pingxi Line and get off at Shifen. The street sits right beside the platform. Go on a weekday morning if you can; weekends and holiday afternoons bring heavy crowds who cluster right on the tracks for photos.
 faq:
   - q: How do I get to Shifen Old Street from Taipei?
     a: >-

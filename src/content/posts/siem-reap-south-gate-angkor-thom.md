@@ -1,10 +1,6 @@
 ---
 title: 'South Gate Angkor Thom: Siem Reap Travel Guide (4.9★)'
-description: >-
-  South Gate Angkor Thom, the causeway entrance in the Siem Reap Angkor
-  Archaeological Park, is best reached by tuk-tuk or bicycle as part of a
-  small-circuit Angkor tour, ideally right after sunrise before the tour buses
-  catch up. 4.9★ (133 reviews) — what visitors say, hours, and tips.
+description: South Gate Angkor Thom, the causeway entrance in the Siem Reap Angkor Archaeological Park, is best reached by tuk-tuk or bicycle as part of a small-circuit Angkor tour, ideally right after sunrise before the tour buses catch up. 4.9★ (133 reviews). What visitors say, hours, and tips.
 country: Cambodia
 region: Siem Reap
 category: attraction

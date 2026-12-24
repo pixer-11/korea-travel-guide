@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: guanajuato-mercado-hidalgo
-srcHash: '85a0584b058c'
+srcHash: 'a0afb0e70377'
 title: 伊达尔戈市场（Mercado Hidalgo）：瓜纳华托旅行指南（4.5★）
 description: 伊达尔戈市场是瓜纳华托一座建于1910年代的铸铁结构市场大厅，坐落在历史中心西缘的华雷斯大道上。评分4.5★（8,165条评价）。本文汇总游客评价、营业时间和游览建议。
 quickAnswer: 伊达尔戈市场（Mercado Hidalgo）是瓜纳华托的铸铁市场大厅，建于1910年代，位于历史中心西缘的华雷斯大道（Avenida Juárez）上，每天早上8点至晚上8点营业。不妨先在一楼的家常小馆吃一顿，再上二楼回廊，那里有草帽、篮筐和各色手工艺品。

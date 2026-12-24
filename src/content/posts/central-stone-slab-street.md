@@ -1,6 +1,6 @@
 ---
 title: "Stone Slab Street: Central Travel Guide (4.2★)"
-description: "Stone Slab Street is the nickname for Pottinger Street in Central, Hong Kong: a steep, stepped lane of uneven granite slabs lined with small stalls, running uphill from Queen's Road Central towards Hollywood Road. 4.2★ (997 reviews) — what visitors say, hours, and tips."
+description: 'Stone Slab Street is the nickname for Pottinger Street in Central, Hong Kong: a steep, stepped lane of uneven granite slabs lined with small stalls, running uphill from Queen''s Road Central towards Hollywood Road. 4.2★ (997 reviews). What visitors say, hours, and tips.'
 country: "Hong Kong"
 region: "Central"
 category: "hidden-gem"

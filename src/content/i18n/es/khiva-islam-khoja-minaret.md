@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: khiva-islam-khoja-minaret
-srcHash: 'e9f26453a5fd'
+srcHash: '097a75619fdc'
 title: 'Minarete de Islam Khoja: guía de viaje de Jiva (4.5★)'
 description: 'Con sus franjas de azulejos turquesa, azul oscuro y crema, el Minarete de Islam Khoja es el monumento más alto y fotogénico de Itchan Kala, la ciudad amurallada de Jiva. 4.5★ (503 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: 'Dentro de Itchan Kala, el casco antiguo amurallado de Jiva (Khiva), ningún monumento es tan alto ni tan fotogénico como el Minarete de Islam Khoja, revestido de llamativas franjas de azulejos turquesa, azul oscuro y crema. Abre todos los días: de lunes a viernes, de 8:00 a 20:00, y los fines de semana, de 8:00 a 18:00. La visita se completa con el museo de la madrasa contigua. Si acude a primera hora de la mañana o poco antes del cierre, disfrutará de una luz más suave y encontrará mucha menos gente subiendo delante de usted por la estrecha escalera.'

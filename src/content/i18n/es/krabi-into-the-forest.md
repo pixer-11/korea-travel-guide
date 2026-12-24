@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: krabi-into-the-forest
-srcHash: '0640033247b7'
+srcHash: 'c3f168103e84'
 title: 'Into the Forest: Guía de viaje de Krabi'
-description: Into the Forest es una cafetería ambientada en la selva y un atractivo muy fotogénico en Khao Thong, a las afueras de la ciudad de Krabi — lo mejor es visitarla un día laborable por la mañana (antes de las 10:00) o a última hora de la tarde para evitar las multitudes de autobuses turísticos y la luz dura del mediodía.
-quickAnswer: Into the Forest es una cafetería ambientada en la selva y un atractivo muy fotogénico en Khao Thong, a las afueras de la ciudad de Krabi — lo mejor es visitarla un día laborable por la mañana (antes de las 10:00) o a última hora de la tarde para evitar las multitudes de autobuses turísticos y la luz dura del mediodía. Calcula entre 1 y 2 horas, lleva efectivo para la entrada y las bebidas, y combínala con una parada en el mercado nocturno de la ciudad de Krabi o en Wat Tham Sua, ya que está a unos 15–20 minutos en coche del centro de la ciudad. Es un local de precio moderado (gama media), así que espera precios de cafetería y no de comida callejera.
+description: Into the Forest es una cafetería ambientada en la selva y un atractivo muy fotogénico en Khao Thong, a las afueras de la ciudad de Krabi. Lo mejor es visitarla un día laborable por la mañana (antes de las 10:00) o a última hora de la tarde para evitar las multitudes de autobuses turísticos y la luz dura del mediodía.
+quickAnswer: Into the Forest es una cafetería ambientada en la selva y un atractivo muy fotogénico en Khao Thong, a las afueras de la ciudad de Krabi. Lo mejor es visitarla un día laborable por la mañana (antes de las 10:00) o a última hora de la tarde para evitar las multitudes de autobuses turísticos y la luz dura del mediodía. Calcula entre 1 y 2 horas, lleva efectivo para la entrada y las bebidas, y combínala con una parada en el mercado nocturno de la ciudad de Krabi o en Wat Tham Sua, ya que está a unos 15–20 minutos en coche del centro de la ciudad. Es un local de precio moderado (gama media), así que espera precios de cafetería y no de comida callejera.
 faq:
   - q: ¿Dónde está exactamente Into the Forest?
     a: Está en 359 Moo 1, Tambon Khao Thong, Amphoe Mueang Krabi, a unos 15–20 minutos en coche o en scooter de la ciudad de Krabi (Krabi Town), en dirección a Khao Thong y las colinas de piedra caliza del interior.
@@ -20,7 +20,7 @@ faq:
 
 ## Por qué ir
 
-Into the Forest se ha convertido, sin hacer mucho ruido, en uno de los lugares más fotografiados y recientes de Krabi, y las cifras respaldan el revuelo: una valoración de 4,9 en más de 5.000 reseñas es inusualmente alta para cualquier cafetería-atracción en Tailandia. Lo que lo diferencia del típico itinerario de playa e islas que siguen la mayoría de los visitantes es su entorno — un espacio selvático ajardinado en Khao Thong, en el interior de Krabi, donde pasarelas de madera elevadas, vegetación tropical y pequeños elementos de agua están pensados tanto para pasear y fotografiar como para sentarse a tomar un café.
+Into the Forest se ha convertido, sin hacer mucho ruido, en uno de los lugares más fotografiados y recientes de Krabi, y las cifras respaldan el revuelo: una valoración de 4,9 en más de 5.000 reseñas es inusualmente alta para cualquier cafetería-atracción en Tailandia. Lo que lo diferencia del típico itinerario de playa e islas que siguen la mayoría de los visitantes es su entorno: un espacio selvático ajardinado en Khao Thong, en el interior de Krabi, donde pasarelas de madera elevadas, vegetación tropical y pequeños elementos de agua están pensados tanto para pasear y fotografiar como para sentarse a tomar un café.
 
 Es el tipo de lugar que recompensa una exploración pausada más que una visita rápida, y ofrece a los visitantes una razón para conocer una cara de Krabi que no son los acantilados de piedra caliza ni los barcos longtail.
 
@@ -38,7 +38,7 @@ La cafetería del lugar sirve la típica oferta de café tailandés: cafés hela
 
 ## Cuándo ir
 
-La temporada seca de Krabi, aproximadamente de noviembre a abril, ofrece el clima más fiable para pasear al aire libre y hacer fotografías, con menos riesgo de que las pasarelas se vuelvan resbaladizas por la lluvia. Dentro de un mismo día, lo ideal es ir en las primeras horas tras la apertura o a última hora de la tarde, con la luz previa a la puesta de sol — el sol del mediodía en Krabi es intenso y aplana el verdor en las fotos, mientras que por la mañana hay menos gente y menos calor.
+La temporada seca de Krabi, aproximadamente de noviembre a abril, ofrece el clima más fiable para pasear al aire libre y hacer fotografías, con menos riesgo de que las pasarelas se vuelvan resbaladizas por la lluvia. Dentro de un mismo día, lo ideal es ir en las primeras horas tras la apertura o a última hora de la tarde, con la luz previa a la puesta de sol. El sol del mediodía en Krabi es intenso y aplana el verdor en las fotos, mientras que por la mañana hay menos gente y menos calor.
 
 Los fines de semana suelen atraer a más visitantes locales y familias, así que una visita entre semana suele resultar más tranquila si tu agenda lo permite.
 

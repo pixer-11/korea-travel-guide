@@ -1,6 +1,6 @@
 ---
 title: 'National Museum of Mongolia: Ulaanbaatar Travel Guide (4.4★)'
-description: The National Museum of Mongolia stands on Travel Street (Juulchin Street) in central Ulaanbaatar, about a block from the northwest corner of Sükhbaatar Square. 4.4★ (1,693 reviews) — what visitors say, hours, and tips.
+description: The National Museum of Mongolia stands on Travel Street (Juulchin Street) in central Ulaanbaatar, about a block from the northwest corner of Sükhbaatar Square. 4.4★ (1,693 reviews). What visitors say, hours, and tips.
 country: "Mongolia"
 region: Ulaanbaatar
 category: "attraction"

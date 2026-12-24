@@ -1,6 +1,6 @@
 ---
 title: 'Noush: Barcelona Travel Guide'
-description: 'Noush in Barcelona, Spain — a new/trending spot: what it is, where it is, and how to visit.'
+description: Noush is a small plant-based Persian restaurant in Barcelona's Sants neighborhood, opened recently and already drawing locals for its stews, herby rice, and comforting vegan takes on Persian classics.
 country: Spain
 region: Barcelona
 category: hidden-gem
@@ -14,7 +14,7 @@ faq:
   - q: How do I get to Noush by public transport?
     a: Take Metro Line 3 or Line 5 to Sants Estació, then walk into the surrounding Sants neighborhood streets.
   - q: Do I need a reservation?
-    a: It's a small, newly opened restaurant generating local buzz, so booking ahead is a good idea if they take reservations — call or check their online listing before you go.
+    a: It's a small, newly opened restaurant generating local buzz, so booking ahead is a good idea if they take reservations. Call or check their online listing before you go.
   - q: Is the menu fully vegan?
     a: Yes, Noush reworks Persian classics like stews and herbed rice into plant-based versions, though exact current dishes should be confirmed on site or via their listed menu.
   - q: What's the best time to visit?

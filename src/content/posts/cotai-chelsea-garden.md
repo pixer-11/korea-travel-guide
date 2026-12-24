@@ -1,6 +1,6 @@
 ---
 title: "Chelsea Garden: Where to Eat in Cotai (4.9★)"
-description: "Chelsea Garden is a mid-range restaurant on Level 1 of Londoner Grand, inside The Londoner Macao on the Cotai Strip. 4.9★ (565 reviews) — what visitors say, hours, and tips."
+description: Chelsea Garden is a mid-range restaurant on Level 1 of Londoner Grand, inside The Londoner Macao on the Cotai Strip. 4.9★ (565 reviews). What visitors say, hours, and tips.
 country: "Macau"
 region: "Cotai"
 category: "restaurant"

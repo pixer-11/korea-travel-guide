@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: hac-sa-lou-lim-ioc-garden
-srcHash: '30d940ab4b4f'
+srcHash: '5d4bd7db1fbd'
 title: '루림옥 정원: 마카오 반도 여행 가이드 (4.4★)'
 description: 루림옥 정원(Lou Lim Ioc Garden)은 마카오 반도의 10 Estrada de Adolfo Loureiro에 있으며, 탑섹 광장에서 조금만 걸으면 닿습니다. 평점 4.4★(리뷰 729개)를 받은 이곳의 방문객 후기와 운영 시간, 여행 팁을 정리했습니다.
 quickAnswer: 루림옥 정원(Lou Lim Ioc Garden)은 마카오 반도의 10 Estrada de Adolfo Loureiro에 있으며, 탑섹 광장에서 걸어서 금방입니다. 담장으로 둘러싸인 아담한 쑤저우식 정원으로, 정자와 지그재그 다리, 연못을 갖추고 있습니다. 매일 오전 6시부터 자정까지 문을 엽니다. 둘러보는 데는 45분에서 1시간 정도 잡으면 되고, 가장 한적하게 즐기려면 이른 아침이나 해가 진 뒤에 찾는 것이 좋습니다.

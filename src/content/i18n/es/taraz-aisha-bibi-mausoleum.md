@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: taraz-aisha-bibi-mausoleum
-srcHash: 'd16f209053e2'
+srcHash: '399ed59caf5e'
 title: 'Mausoleo de Aisha Bibi: guía de viaje de Taraz (4.7★)'
 description: El mausoleo de Aisha Bibi se encuentra en la aldea homónima, a unos 18 km al oeste del centro de Taraz, y la forma más cómoda de llegar es en taxi. Con 4.7★ (1,300 reseñas), reunimos aquí las opiniones de los visitantes, el horario y consejos prácticos.
 quickAnswer: A unos 18 km al oeste del centro de Taraz, en la aldea de Aisha Bibi, se alza este mausoleo, al que se llega con mayor comodidad en taxi. Se trata de una pequeña tumba medieval de época karajánida cuyos muros están revestidos por completo de placas de terracota tallada. En la actualidad abre todos los días de 9am–6pm, y basta una hora para recorrerlo junto con el vecino mausoleo de Babaji Khatun.

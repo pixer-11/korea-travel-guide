@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: miami-bayside-marketplace
-srcHash: '569152db7a98'
+srcHash: '7a64e0ceef31'
 title: 'Bayside Marketplace: guía de viaje de Miami (4,5★)'
 description: 'Bayside Marketplace es el complejo comercial y gastronómico al aire libre situado junto a la bahía de Biscayne, en el 401 de Biscayne Blvd, en pleno centro de Miami, entre Bayfront Park y el AmericanAirlines Arena. 4,5★ (80.099 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: Bayside Marketplace es el complejo comercial y gastronómico al aire libre situado junto a la bahía de Biscayne, en el 401 de Biscayne Blvd, en pleno centro de Miami, entre Bayfront Park y el AmericanAirlines Arena. Es un lugar muy visitado, nada escondido, así que conviene ir un día laborable a primera hora, justo después de la apertura a las 10 de la mañana, si se quiere tener los muelles y los paseos para uno solo. Calcule una hora para recorrerlo con calma, o dos o tres si añade un paseo en barco o una comida frente al agua.

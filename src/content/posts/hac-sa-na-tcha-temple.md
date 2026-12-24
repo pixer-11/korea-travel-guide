@@ -1,6 +1,6 @@
 ---
 title: 'Na Tcha Temple: Macau Peninsula Travel Guide (4.2★)'
-description: "Na Tcha Temple sits on the Macau peninsula, directly beside the Ruins of St. Paul's. 4.2★ (190 reviews) — what visitors say, hours, and tips."
+description: Na Tcha Temple sits on the Macau peninsula, directly beside the Ruins of St. Paul's. 4.2★ (190 reviews). What visitors say, hours, and tips.
 country: "Macau"
 region: Macau Peninsula
 category: "attraction"

@@ -73,29 +73,15 @@ quickAnswer: >-
   without a wait; weekend afternoons after 11am get busy.
 faq:
   - q: How do I get to Café Joyeux in Lyon?
-    a: >-
-      Take metro Line A to Cordeliers station; the café is about a two-minute
-      walk down Rue Ferrandière. It's also roughly an 8-10 minute walk from
-      Place Bellecour.
+    a: Take metro Line A to Cordeliers station; the café is about a two-minute walk down Rue Ferrandière. It's also roughly an 8-10 minute walk from Place Bellecour.
   - q: What is Café Joyeux known for?
-    a: >-
-      It's a café staffed largely by people with intellectual and cognitive
-      disabilities, serving coffee, croissants, pastries, and light lunch items
-      like quiches and salads, and it's well rated for quality, not just its
-      mission.
+    a: It's a café staffed largely by people with intellectual and cognitive disabilities, serving coffee, croissants, pastries, and light lunch items like quiches and salads, and it's well rated for quality, not just its mission.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekday mornings between 8:30am and 10am are calmest. On weekends, it
-      stays manageable from opening until around 11am, then gets busy until
-      closing.
+    a: Weekday mornings between 8:30am and 10am are calmest. On weekends, it stays manageable from opening until around 11am, then gets busy until closing.
   - q: What are the opening hours?
-    a: >-
-      8:30am to 7pm Monday through Saturday, and 9:30am to 7pm on Sunday. Hours
-      can change, so it's worth a quick check before you go.
+    a: 8:30am to 7pm Monday through Saturday, and 9:30am to 7pm on Sunday. Hours can change, so it's worth a quick check before you go.
   - q: How much does it cost and how should I pay?
-    a: >-
-      It's mid-range for central Lyon — not the cheapest bakery, not a splurge.
-      Card and cash are both accepted, as at most Lyon cafés.
+    a: It's mid-range for central Lyon, not the cheapest bakery, not a splurge. Card and cash are both accepted, as at most Lyon cafés.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-14'

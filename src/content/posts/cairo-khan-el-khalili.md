@@ -1,9 +1,6 @@
 ---
 title: 'Khan el-Khalili: Cairo Travel Guide (4.4★)'
-description: >-
-  Khan el-Khalili is Cairo's great bazaar in the El Gamaliya district of Islamic
-  Cairo, beside Al-Hussein Mosque and across the road from Al-Azhar Mosque. 4.4★
-  (76,541 reviews) — what visitors say, hours, and tips.
+description: Khan el-Khalili is Cairo's great bazaar in the El Gamaliya district of Islamic Cairo, beside Al-Hussein Mosque and across the road from Al-Azhar Mosque. 4.4★ (76,541 reviews). What visitors say, hours, and tips.
 country: Egypt
 region: Cairo
 category: attraction

@@ -1,9 +1,6 @@
 ---
 title: 'Howick Historical Village: Auckland Travel Guide (4.7★)'
-description: >-
-  Howick Historical Village is a recreated colonial settlement inside Lloyd
-  Elsmore Park on Bells Road, Pakuranga, in east Auckland. 4.7★ (842 reviews) —
-  what visitors say, hours, and tips.
+description: Howick Historical Village is a recreated colonial settlement inside Lloyd Elsmore Park on Bells Road, Pakuranga, in east Auckland. 4.7★ (842 reviews). What visitors say, hours, and tips.
 country: New Zealand
 region: Auckland
 category: hidden-gem

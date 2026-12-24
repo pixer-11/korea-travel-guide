@@ -57,32 +57,17 @@ quickAnswer: >-
   you're eating at one of the lakeside restaurants here.
 faq:
   - q: What are Ambrai Ghat's opening hours?
-    a: >-
-      It's open daily from 5:00 AM to 7:00 PM — early enough to catch locals
-      bathing and washing at dawn, and late enough to cover sunset.
+    a: It's open daily from 5:00 AM to 7:00 PM — early enough to catch locals bathing and washing at dawn, and late enough to cover sunset.
   - q: When is the best time to visit for photos?
-    a: >-
-      Sunset (roughly the last hour before closing) gives the best light on the
-      City Palace and Lake Palace, but try to arrive by 3:30-4pm — weekends get
-      very crowded between 4pm and 7pm.
+    a: Sunset (roughly the last hour before closing) gives the best light on the City Palace and Lake Palace, but try to arrive by 3:30-4pm. Weekends get very crowded between 4pm and 7pm.
   - q: Is there an entrance fee?
-    a: >-
-      No, the ghat and promenade are free and open to the public. You only pay
-      separately if you take a boat ride on Lake Pichola or eat at one of the
-      lakeside restaurants.
+    a: No, the ghat and promenade are free and open to the public. You only pay separately if you take a boat ride on Lake Pichola or eat at one of the lakeside restaurants.
   - q: How do I get to Ambrai Ghat?
-    a: >-
-      It's on the Chandpole side of Lake Pichola, opposite the City Palace. Walk
-      over from Jagdish Temple/City Palace area via the nearby bridge, or take
-      an auto-rickshaw — any driver will know it by name.
+    a: It's on the Chandpole side of Lake Pichola, opposite the City Palace. Walk over from Jagdish Temple/City Palace area via the nearby bridge, or take an auto-rickshaw. Any driver will know it by name.
   - q: How long should I plan to stay?
-    a: >-
-      Allow 30-45 minutes for a walk and photos, or 1.5-2 hours if you're
-      settling in at a terrace restaurant for sunset and a meal.
+    a: Allow 30-45 minutes for a walk and photos, or 1.5-2 hours if you're settling in at a terrace restaurant for sunset and a meal.
   - q: What's nearby worth combining with a visit?
-    a: >-
-      The City Palace, Jagdish Temple, and Bagore Ki Haveli (with its evening
-      folk dance show) are all a short walk or quick auto ride from the ghat.
+    a: The City Palace, Jagdish Temple, and Bagore Ki Haveli (with its evening folk dance show) are all a short walk or quick auto ride from the ghat.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-20'

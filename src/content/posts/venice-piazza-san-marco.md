@@ -44,30 +44,15 @@ quickAnswer: >-
   the San Marco stops.
 faq:
   - q: How do I get to Piazza San Marco?
-    a: >-
-      Take vaporetto line 1, 2, or 5.1 to San Marco-Vallaresso or San Zaccaria,
-      or walk 30-40 minutes from the train station through the historic center.
-      There's no car or bus access anywhere in central Venice.
+    a: Take vaporetto line 1, 2, or 5.1 to San Marco-Vallaresso or San Zaccaria, or walk 30-40 minutes from the train station through the historic center. There's no car or bus access anywhere in central Venice.
   - q: How much time should I budget?
-    a: >-
-      Plan at least half a day: about 45-60 minutes for the basilica, 30 minutes
-      for the Campanile, and 1-2 hours for the Doge's Palace, plus time to
-      simply sit in the square.
+    a: 'Plan at least half a day: about 45-60 minutes for the basilica, 30 minutes for the Campanile, and 1-2 hours for the Doge''s Palace, plus time to simply sit in the square.'
   - q: Is Piazza San Marco free to visit?
-    a: >-
-      The square itself and the basilica's main entrance are free, though
-      skip-the-line tickets, the Campanile, Doge's Palace, and the clock tower
-      all charge admission that changes periodically — check official sites
-      before you go.
+    a: The square itself and the basilica's main entrance are free, though skip-the-line tickets, the Campanile, Doge's Palace, and the clock tower all charge admission that changes periodically. Check official sites before you go.
   - q: What's the best time of day to visit?
-    a: >-
-      Before 9am or after 7pm for the fewest crowds; midday (10am-4pm) is
-      consistently packed, especially when cruise ships dock.
+    a: Before 9am or after 7pm for the fewest crowds; midday (10am-4pm) is consistently packed, especially when cruise ships dock.
   - q: What's nearby worth combining with a visit?
-    a: >-
-      The Bridge of Sighs, Correr Museum, the waterfront Bacino di San Marco for
-      lagoon views, and vaporetto connections to Murano and Burano are all
-      within a few minutes' walk or short boat ride.
+    a: The Bridge of Sighs, Correr Museum, the waterfront Bacino di San Marco for lagoon views, and vaporetto connections to Murano and Burano are all within a few minutes' walk or short boat ride.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-17'

@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: beijing-arabica-baitasi-store
-srcHash: 'fb73f440d6cd'
+srcHash: '65fa5217e68d'
 title: '% Arabica Baitasi Store: guía de viaje de Pekín'
-description: '% Arabica Baitasi Store en Pekín, China, es un local nuevo y muy comentado: qué es, dónde queda y cómo visitarlo.'
+description: '% Arabica Baitasi Store es una cafetería minimalista nacida en Kioto, instalada en el barrio de hutongs de Baitasi, en Pekín, a pocos pasos del Templo de la Estupa Blanca.'
 quickAnswer: '% Arabica Baitasi Store es una cafetería minimalista nacida en Kioto, instalada en el barrio de hutongs de Baitasi, en Pekín, a pocos pasos del Templo de la Estupa Blanca. Es conocida por su patio abierto de diseño francés, que conserva intacta la vieja estructura de madera y los muros de ladrillo gris, y forma parte de una pequeña ola de cafeterías de diseño que están revitalizando este antiguo barrio. Conviene ir un día laborable por la mañana si se quiere disfrutar del patio en soledad; antes de acercarse, conviene confirmar el horario vigente.'
 faq:
   - q: ¿Dónde queda exactamente % Arabica Baitasi Store?

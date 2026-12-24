@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: le-castellet-bol-d-or-fim-endurance-world-championship-finale
-srcHash: '508d4e8e999d'
+srcHash: '070ddcd2c130'
 title: 勒卡斯泰莱：博尔多尔耐力赛（FIM耐力世锦赛总决赛）出行须知
 description: 博尔多尔（Bol d'Or）赛事原定于2026年9月17日至20日在法国勒卡斯泰莱（Le Castellet）附近的保罗·里卡尔赛道（Circuit Paul Ricard）举行，是FIM耐力世锦赛（FIM Endurance World Championship）赛季收官战，为期24小时。
 quickAnswer: 博尔多尔是为FIM耐力世锦赛赛季收官的24小时耐力赛，原定于2026年9月17日至20日在普罗旺斯（Provence）勒卡斯泰莱附近的保罗·里卡尔赛道举行。整个赛程安排横跨一个长周末：周四和周五进行练习赛与排位赛，正赛则从周六下午一直持续到周日，通宵不间断。分级门票、开放时间及各场次安排均由博尔多尔和FIM耐力世锦赛主办方公布。

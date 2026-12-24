@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: dubai-najwa-karam-live-in-dubai
-srcHash: 'a9497b8d45ef'
+srcHash: 'db47892275e1'
 title: 纳瓦·卡拉姆迪拜演唱会：日期、门票与场馆（迪拜）
 description: 纳瓦·卡拉姆迪拜演唱会的日程为2026年10月2日，地点是迪拜City Walk街区的可口可乐竞技场。门票由场馆官方票务合作方发售。
 quickAnswer: 纳瓦·卡拉姆（Najwa Karam）迪拜演唱会的日程为2026年10月2日，这位黎巴嫩天后登上了可口可乐竞技场（Coca-Cola Arena）的舞台。场馆位于City Walk街区，从迪拜市中心打车过去不远，也可以先坐地铁再步行。门票由场馆官方票务合作方发售，座位从上层看台到舞台附近的高端席位分为多个档次。

@@ -1,9 +1,6 @@
 ---
 title: 'Royal Palace of Cambodia: Phnom Penh Travel Guide (4.3★)'
-description: >-
-  The Royal Palace of Cambodia is open daily from 8am to 5pm; go right at
-  opening, since it's very popular and weekend crowds build fast after 10am.
-  4.3★ (13,883 reviews) — what visitors say, hours, and tips.
+description: The Royal Palace of Cambodia is open daily from 8am to 5pm; go right at opening, since it's very popular and weekend crowds build fast after 10am. 4.3★ (13,883 reviews). What visitors say, hours, and tips.
 country: Cambodia
 region: Phnom Penh
 category: attraction
@@ -58,12 +55,7 @@ place:
 tags:
   - phnom penh
   - Royal Palace
-quickAnswer: >-
-  The Royal Palace of Cambodia is open daily from 8am to 5pm; go right at
-  opening, since it's very popular and weekend crowds build fast after 10am.
-  Budget about 1–1.5 hours for the Throne Hall, Silver Pagoda and palace
-  gardens. Dress modestly — shoulders and knees covered — or you'll be turned
-  away at the gate.
+quickAnswer: The Royal Palace of Cambodia is open daily from 8am to 5pm; go right at opening, since it's very popular and weekend crowds build fast after 10am. Budget about 1–1.5 hours for the Throne Hall, Silver Pagoda and palace gardens. Dress modestly (shoulders and knees covered) or you'll be turned away at the gate.
 faq:
   - q: What are the opening hours?
     a: >-

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: lake-khuvsgul-khuvsgul-lake
-srcHash: 'f7640973eb3c'
+srcHash: '21bca6fd60d2'
 title: 'Lago Khuvsgul: guía de viaje del lago Khövsgöl (4.8★)'
 description: En el extremo norte de Mongolia, dentro de la provincia de Khövsgöl, se encuentra el lago Khuvsgul. Lo habitual es llegar por Khatgal, una aldea situada en su extremo sur, a unos 100km de Mörön, la capital provincial. Con una valoración de 4.8★ (280 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y consejos prácticos.
 quickAnswer: En el extremo norte de Mongolia, dentro de la provincia de Khövsgöl, se encuentra el lago Khuvsgul. Lo habitual es llegar por Khatgal, una aldea situada en su extremo sur, a unos 100km de Mörön, la capital provincial. Si quiere encontrar el agua descongelada, los campamentos de ger abiertos y rutas a caballo por orillas cubiertas de alerces, viaje entre junio y agosto. Para caminar sobre el hielo firme, la época indicada es pleno invierno.

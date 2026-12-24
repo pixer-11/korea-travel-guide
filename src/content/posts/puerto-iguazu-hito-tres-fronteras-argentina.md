@@ -1,10 +1,6 @@
 ---
 title: 'Hito Tres Fronteras (Argentina): Puerto Iguazu Travel Guide'
-description: >-
-  Hito Tres Fronteras (Argentina) sits on Av. Río Iguazú at the western edge of
-  Puerto Iguazú, where the Iguazú and Paraná rivers meet and you can see Brazil
-  and Paraguay from one railing. 4.4★ (65,358 reviews) — what visitors say,
-  hours, and tips.
+description: Hito Tres Fronteras (Argentina) sits on Av. Río Iguazú at the western edge of Puerto Iguazú, where the Iguazú and Paraná rivers meet and you can see Brazil and Paraguay from one railing. 4.4★ (65,358 reviews). What visitors say, hours, and tips.
 country: Argentina
 region: Puerto Iguazu
 category: hidden-gem

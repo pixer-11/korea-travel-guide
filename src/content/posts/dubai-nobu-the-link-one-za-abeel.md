@@ -1,6 +1,6 @@
 ---
 title: 'Nobu (The Link, One Za''abeel): Dubai Travel Guide'
-description: 'Nobu (The Link, One Za''abeel) in Dubai, United Arab Emirates — a new/trending spot: what it is, where it is, and how to visit.'
+description: Nobu at The Link, One Za'abeel is the third and newest Dubai outpost of the famed Japanese-Peruvian brand, suspended 230 metres up inside the record-breaking cantilevered structure connecting One Za'abeel's twin towers.
 country: United Arab Emirates
 region: Dubai
 category: trendy

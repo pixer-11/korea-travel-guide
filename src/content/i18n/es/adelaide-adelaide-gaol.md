@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: adelaide-adelaide-gaol
-srcHash: '55d7ad63e489'
+srcHash: '3d898f1cf707'
 title: 'Cárcel de Adelaida (Adelaide Gaol): guía de viaje (4.6★)'
 description: En el 18 Gaol Rd, en el extremo occidental de los Adelaide Park Lands y a poca distancia del centro, se alza la antigua cárcel de Adelaida. Con 4.6★ (185 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: En el 18 Gaol Rd, en el extremo occidental de los Adelaide Park Lands y a poca distancia del centro, se encuentra la cárcel de Adelaida (Adelaide Gaol). Acogió presos desde 1841 hasta 1988, lo que la sitúa entre las prisiones australianas que más tiempo funcionaron sin interrupción. Hoy es un museo que ofrece visitas históricas y recorridos de fantasmas. Actualmente abre de 10am–4pm. Conviene reservarle unas dos horas y llegar antes de las 2pm para recorrerla sin prisas.

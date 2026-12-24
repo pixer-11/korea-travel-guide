@@ -1,9 +1,6 @@
 ---
 title: 'La Plantation: Kampot Travel Guide (4.7★)'
-description: >-
-  La Plantation is a working pepper farm outside Kampot, Cambodia, in Bosjheng
-  village, open daily 9am–5pm (until 7pm on weekends). 4.7★ (2,450 reviews) —
-  what visitors say, hours, and tips.
+description: La Plantation is a working pepper farm outside Kampot, Cambodia, in Bosjheng village, open daily 9am–5pm (until 7pm on weekends). 4.7★ (2,450 reviews). What visitors say, hours, and tips.
 country: Cambodia
 region: Kampot
 category: attraction

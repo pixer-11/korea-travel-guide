@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: suzhou-suzhou-museum
-srcHash: '206a7439a54d'
+srcHash: '7030a77f9874'
 title: 'Museo de Suzhou: Guía de viaje (4.4★)'
 description: El Museo de Suzhou, en Dongbei Jie junto al Jardín del Administrador Humilde, es una parada de medio día para quienes visitan el casco antiguo — entrada gratuita (reserva franja horaria en línea o en la puerta), diseñado por I.M. 4.4★ (498 reseñas) — opiniones de los visitantes, horarios y consejos.
 quickAnswer: El Museo de Suzhou, en Dongbei Jie junto al Jardín del Administrador Humilde, es una parada de medio día para quienes visitan el casco antiguo — entrada gratuita (reserva franja horaria en línea o en la puerta), diseñado por I.M. Pei, y se disfruta mejor justo al abrir en una mañana entre semana, antes de que lleguen los grupos turísticos. Calcula entre 90 minutos y dos horas, más si te detienes a disfrutar del patio-jardín.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuánto tiempo debería reservar para la visita?
     a: Calcula 90 minutos para una visita centrada; reserva cerca de dos horas si quieres detenerte en el jardín del patio y leer con calma las salas de caligrafía y cerámica.
   - q: ¿Cuál es el mejor momento para visitarlo y evitar las multitudes?
-    a: Ve una mañana entre semana lo más cerca posible de la hora de apertura — las multitudes aumentan de forma constante a media mañana y se mantienen densas durante toda la tarde, especialmente los fines de semana y en los días festivos nacionales chinos.
+    a: Ve una mañana entre semana lo más cerca posible de la hora de apertura. Las multitudes aumentan de forma constante a media mañana y se mantienen densas durante toda la tarde, especialmente los fines de semana y en los días festivos nacionales chinos.
   - q: ¿Qué más hay cerca?
     a: El Jardín del Administrador Humilde (Humble Administrator's Garden) está justo al lado, la Mansión del Príncipe Zhong (Prince Zhong's Mansion) linda con el museo, y tanto las tiendas de la calle Guanqian (Guanqian Street) como las casas de té junto al canal de la calle Pingjiang (Pingjiang Road) están a un corto paseo.
 ---
@@ -28,11 +28,11 @@ El museo está justo al lado del Zhuozheng Yuan (Jardín del Administrador Humil
 
 Por dentro, la colección es más pequeña y concentrada de lo que cabría esperar de una ciudad tan antigua — esto no es la inmensidad del Museo de Shanghái (Shanghai Museum). En cambio, se centra en aquello por lo que Suzhou es famosa: delicada caligrafía y pintura en rollo de las dinastías Ming y Qing, tallas de jade y marfil, laca, y una sala de reliquias excavadas localmente, incluidos objetos budistas de la Pagoda Yunyan (Yunyan Pagoda).
 
-Un punto destacado y tranquilo es la sala de cerámica, donde las piezas de celadón y azul y blanco están iluminadas de forma que el esmalte parece guardar su propia luz. Dedica tiempo extra a la sala de caligrafía aunque no sepas leer los caracteres — el trazo del pincel es en sí mismo lo importante.
+Un punto destacado y tranquilo es la sala de cerámica, donde las piezas de celadón y azul y blanco están iluminadas de forma que el esmalte parece guardar su propia luz. Dedica tiempo extra a la sala de caligrafía aunque no sepas leer los caracteres. El trazo del pincel es en sí mismo lo importante.
 
 ## El edificio es la exposición
 
-No te apresures a pasar de largo por la arquitectura para llegar a las vitrinas, porque aquí ambas cosas son inseparables. El patio central de Pei toma prestado el vocabulario de un jardín de erudito — una formación rocosa cortada y dispuesta contra un muro encalado como una pintura a tinta de la dinastía Song, un estanque quieto, un pasillo cubierto con celosías geométricas que enmarcan cada vista.
+No te apresures a pasar de largo por la arquitectura para llegar a las vitrinas, porque aquí ambas cosas son inseparables. El patio central de Pei toma prestado el vocabulario de un jardín de erudito: una formación rocosa cortada y dispuesta contra un muro encalado como una pintura a tinta de la dinastía Song, un estanque quieto, un pasillo cubierto con celosías geométricas que enmarcan cada vista.
 
 La luz cae a través de claraboyas piramidales y aberturas en forma de diamante en franjas que cambian a lo largo del día, así que los corredores se sienten distintos a las 9:30 de la mañana que al mediodía. Reserva unos minutos extra solo para sentarte junto al agua del patio en lugar de seguir directo a la próxima sala.
 
@@ -40,7 +40,7 @@ La luz cae a través de claraboyas piramidales y aberturas en forma de diamante 
 
 El museo se encuentra en 204 Dongbei Jie, en el distrito de Gusu (Gusu District), en el núcleo histórico al norte de la zona comercial de la calle Guanqian (Guanqian Street). Está a poca distancia a pie del casco antiguo de Suzhou, surcado de canales, y la mayoría de los visitantes lo combinan con el Jardín del Administrador Humilde y su vecino, la Mansión del Príncipe Zhong (Prince Zhong's Mansion), todo a pocos minutos a pie entre sí.
 
-En metro, toma la Línea 4 hasta la estación Lindun Road (Lindun Road Station) y camina unos 15–20 minutos hacia el norte, o combínalo con un taxi o servicio de coche compartido si vienes directamente desde un hotel fuera del casco antiguo — el tráfico en los callejones estrechos cerca de la calle Pingjiang (Pingjiang Road) puede ralentizar el trayecto.
+En metro, toma la Línea 4 hasta la estación Lindun Road (Lindun Road Station) y camina unos 15–20 minutos hacia el norte, o combínalo con un taxi o servicio de coche compartido si vienes directamente desde un hotel fuera del casco antiguo. El tráfico en los callejones estrechos cerca de la calle Pingjiang (Pingjiang Road) puede ralentizar el trayecto.
 
 ## Cuándo ir
 
@@ -48,7 +48,7 @@ Calcula 90 minutos para una visita centrada, o dos horas si quieres detenerte en
 
 ## Cómo visitarlo como un local
 
-Reserva tu entrada gratuita con franja horaria en línea con antelación (a través de la cuenta oficial de WeChat o el sitio web del museo) en lugar de presentarte sin más y confiar en la suerte — es la práctica habitual entre los locales y te ahorra hacer cola en la puerta, ya que las franjas para el mismo día pueden agotarse hacia media mañana.
+Reserva tu entrada gratuita con franja horaria en línea con antelación (a través de la cuenta oficial de WeChat o el sitio web del museo) en lugar de presentarte sin más y confiar en la suerte. Es la práctica habitual entre los locales y te ahorra hacer cola en la puerta, ya que las franjas para el mismo día pueden agotarse hacia media mañana.
 
 Lleva tu pasaporte; se verifica contra tu reserva en la entrada. Llega lo más cerca posible de la hora de apertura, ya que la afluencia aumenta de forma constante a media mañana y se mantiene alta hasta media tarde. Una vez dentro, la mayoría de la gente avanza en sentido antihorario desde el vestíbulo principal, pasando primero por la sala de historia y volviendo después por el ala de artes y oficios — ir brevemente a contracorriente puede darte unos minutos de tranquilidad a solas en las salas más concurridas.
 

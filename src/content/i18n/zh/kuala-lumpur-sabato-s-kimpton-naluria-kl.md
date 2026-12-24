@@ -1,9 +1,9 @@
 ---
 lang: zh
 slug: kuala-lumpur-sabato-s-kimpton-naluria-kl
-srcHash: '8e9aa5c0a658'
+srcHash: 'f63ec89bcea0'
 title: Sabato's（Kimpton Naluria KL）：吉隆坡旅行指南
-description: 这家吉隆坡新晋人气餐厅藏在 Kimpton Naluria KL 酒店里。本文介绍 Sabato's 是什么样的餐厅、位置在哪、怎么去。
+description: Sabato's 是一家新开的意式美国菜餐厅，位于敦拉萨国际贸易中心（Tun Razak Exchange，简称 TRX）的 Kimpton Naluria KL 酒店内。
 quickAnswer: Sabato's 是一家新开的意式美国菜餐厅，位于敦拉萨国际贸易中心（Tun Razak Exchange，简称 TRX）的 Kimpton Naluria KL 酒店内。店内装修成复古的 1970 年代纽约迪斯科风格，主打分量十足的分享菜和经典红酱意式菜肴。乘地铁布城线（Putrajaya Line）到 TRX 站即可抵达。餐厅人气正旺，周末晚餐很快订满，建议提前订位。具体营业时间、订位规定和菜单价格，请出发前直接向酒店确认。
 faq:
   - q: 怎么去 Sabato's？

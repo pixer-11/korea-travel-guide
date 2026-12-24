@@ -1,10 +1,6 @@
 ---
 title: 'Ben Thanh Market: Ho Chi Minh City Travel Guide (4.0★)'
-description: >-
-  Ben Thanh Market sits at the center of District 1 in Ho Chi Minh City, right
-  where Le Loi, Ham Nghi and Tran Hung Dao streets converge, and it's one of the
-  most-reviewed markets in the country, not a quiet find. 4.0★ (86,858 reviews)
-  — what visitors say, hours, and tips.
+description: Ben Thanh Market sits at the center of District 1 in Ho Chi Minh City, right where Le Loi, Ham Nghi and Tran Hung Dao streets converge, and it's one of the most-reviewed markets in the country, not a quiet find. 4.0★ (86,858 reviews). What visitors say, hours, and tips.
 country: Vietnam
 region: Ho Chi Minh City
 category: hidden-gem

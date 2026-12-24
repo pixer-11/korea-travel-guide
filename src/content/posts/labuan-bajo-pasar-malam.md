@@ -1,9 +1,6 @@
 ---
 title: 'Pasar Malam: Labuan Bajo Travel Guide (4.2★)'
-description: >-
-  Pasar Malam is Labuan Bajo's night market on Jl. Soekarno Hatta, a short walk
-  up from the harbour front in this Flores port town. 4.2★ (140 reviews) — what
-  visitors say, hours, and tips.
+description: Pasar Malam is Labuan Bajo's night market on Jl. Soekarno Hatta, a short walk up from the harbour front in this Flores port town. 4.2★ (140 reviews). What visitors say, hours, and tips.
 country: Indonesia
 region: Labuan Bajo
 category: hidden-gem

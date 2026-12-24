@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: shanghai-ignis-table
-srcHash: '446c38da7c37'
+srcHash: '401a96a9e026'
 title: 'Ignis Table: dónde comer en Shanghái'
-description: 'Ignis Table, en Shanghái, China, es uno de los locales del momento: qué es, dónde está y cómo reservar.'
+description: Ignis Table es un restaurante de mesa del chef recién inaugurado en Zhonghua Mansion, dirigido por el chef Julien Xu (que pasó antes por Ultraviolet y Rêver), con un único menú degustación centrado en mariscos y pescados de primera calidad, y con precios en la franja alta para la ciudad.
 quickAnswer: Ignis Table es un restaurante de mesa del chef recién inaugurado en Zhonghua Mansion, dirigido por el chef Julien Xu (que pasó antes por Ultraviolet y Rêver), con un único menú degustación centrado en mariscos y pescados de primera calidad, y con precios en la franja alta para la ciudad. Las plazas son limitadas y se agotan con rapidez a medida que el boca a boca crece, así que conviene reservar con bastante antelación y confirmar directamente con el restaurante el horario vigente antes de ir.
 faq:
   - q: ¿Cuánto cuesta comer en Ignis Table?

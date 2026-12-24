@@ -1,11 +1,6 @@
 ---
 title: 'Palais Longchamp: Marseille Travel Guide (4.6★)'
-description: >-
-  Palais Longchamp is Marseille's grandest 19th-century monument: a colonnaded
-  water castle with a roaring central cascade, flanked by the city's Musée des
-  Beaux-Arts and Muséum d'Histoire Naturelle, all set inside a leafy public park
-  in the 4th arrondissement. 4.6★ (20,896 reviews) — what visitors say, hours,
-  and tips.
+description: 'Palais Longchamp is Marseille''s grandest 19th-century monument: a colonnaded water castle with a roaring central cascade, flanked by the city''s Musée des Beaux-Arts and Muséum d''Histoire Naturelle, all set inside a leafy public park in the 4th arrondissement. 4.6★ (20,896 reviews). What visitors say, hours, and tips.'
 country: France
 region: Marseille
 category: attraction
@@ -75,30 +70,15 @@ quickAnswer: >-
   8am, before the plaza fills with families and photographers later in the day.
 faq:
   - q: Is Palais Longchamp free to visit?
-    a: >-
-      Yes — the plaza, fountain, colonnade, and surrounding park are free to
-      walk around. Only the two museums inside (Musée des Beaux-Arts and Muséum
-      d'Histoire Naturelle) charge a small entrance fee.
+    a: Yes, the plaza, fountain, colonnade, and surrounding park are free to walk around. Only the two museums inside (Musée des Beaux-Arts and Muséum d'Histoire Naturelle) charge a small entrance fee.
   - q: How do I get to Palais Longchamp?
-    a: >-
-      Take Métro Line 1 to Cinq Avenues Longchamp station, which lets out almost
-      at the front gate. It's also a 15–20 minute uphill walk from the
-      Vieux-Port along Boulevard Longchamp.
+    a: Take Métro Line 1 to Cinq Avenues Longchamp station, which lets out almost at the front gate. It's also a 15–20 minute uphill walk from the Vieux-Port along Boulevard Longchamp.
   - q: When is the best time to visit to avoid crowds?
-    a: >-
-      The calmest window is 8am–9am on both weekdays and weekends. Weekends get
-      busy between 10am and 6pm, so aim for a morning visit around 8–9am if you
-      want quiet photos.
+    a: The calmest window is 8am–9am on both weekdays and weekends. Weekends get busy between 10am and 6pm, so aim for a morning visit around 8–9am if you want quiet photos.
   - q: How long should I plan to spend there?
-    a: >-
-      Seeing the fountain, colonnade, and plaza takes 30–45 minutes. Add 45
-      minutes to an hour for each museum, and extra time if you want to wander
-      the park behind the palace.
+    a: Seeing the fountain, colonnade, and plaza takes 30–45 minutes. Add 45 minutes to an hour for each museum, and extra time if you want to wander the park behind the palace.
   - q: What's nearby worth combining with a visit?
-    a: >-
-      The Cours Julien district, with its street art and cafés, is a walkable
-      20-minute stroll south, and La Canebière and the Old Port are both
-      reachable on foot or via the same métro line.
+    a: The Cours Julien district, with its street art and cafés, is a walkable 20-minute stroll south, and La Canebière and the Old Port are both reachable on foot or via the same métro line.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-16'

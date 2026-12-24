@@ -1,9 +1,6 @@
 ---
 title: 'Parmarth Niketan Ashram: Rishikesh Travel Guide (4.6★)'
-description: >-
-  Parmarth Niketan Ashram sits on Main Market Road in Swarg Ashram, on the
-  eastern bank near Ram Jhula, and it's open daily from 8am to 10pm. 4.6★
-  (23,950 reviews) — what visitors say, hours, and tips.
+description: Parmarth Niketan Ashram sits on Main Market Road in Swarg Ashram, on the eastern bank near Ram Jhula, and it's open daily from 8am to 10pm. 4.6★ (23,950 reviews). What visitors say, hours, and tips.
 country: India
 region: Rishikesh
 category: attraction

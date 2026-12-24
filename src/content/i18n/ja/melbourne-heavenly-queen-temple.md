@@ -1,7 +1,7 @@
 ---
 lang: ja
 slug: melbourne-heavenly-queen-temple
-srcHash: '65dc36520203'
+srcHash: '4cbddca2afe9'
 title: 天后宮（Heavenly Queen Temple）：メルボルン旅行ガイド（4.7★）
 description: メルボルンのインナーウェスト、フッツクレー（Footscray）の20 Joseph Rdにある天后宮は、フッツクレー駅から気軽に歩いて行けます。評価は4.7★（口コミ800件）。訪れた人の声や開門時間、参拝のコツをまとめました。
 quickAnswer: 天后宮は、メルボルンのインナーウェストにあるフッツクレー（Footscray）の20 Joseph Rdにあり、フッツクレー駅から気軽に歩いて行けます。海の女神・媽祖を祀る、今も参拝者の絶えない中国寺院です。ゆっくり見学したいなら平日の午前10時〜午後3時がおすすめです。いちばん混み合う週末の午前10時〜午後4時は避けたほうがよいでしょう。

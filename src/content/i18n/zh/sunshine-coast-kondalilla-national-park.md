@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: sunshine-coast-kondalilla-national-park
-srcHash: '5f0d53f49f87'
+srcHash: '4aad969cddbe'
 title: 孔达利拉国家公园：阳光海岸旅行指南（4.7★）
 description: 孔达利拉国家公园位于阳光海岸腹地的弗拉克斯顿，是一片雨林公园，离蒙特维尔只有几分钟车程。评分4.7★（1,747条评价）。本文汇总游客评价、开放时间和实用建议。
 quickAnswer: 孔达利拉国家公园（Kondalilla National Park）是一片雨林公园，位于阳光海岸腹地的弗拉克斯顿（Flaxton），离蒙特维尔（Montville）只有几分钟车程。沿园内步道可以走到孔达利拉瀑布，也能到斯基恩溪（Skene Creek）上的天然泳池和岩池。周末上午8点到晚上8点游客都很多，能选工作日就尽量选工作日。走完整条瀑布环线要留出两到三小时。

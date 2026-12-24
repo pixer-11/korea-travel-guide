@@ -1,9 +1,6 @@
 ---
 title: 'Museum Geologi: Bandung Travel Guide (4.7★)'
-description: >-
-  Museum Geologi in Bandung sits on Jl. Diponegoro in Cihaur Geulis, a short
-  becak or Grab ride from the city center near Gedung Sate. 4.7★ (19,047
-  reviews) — what visitors say, hours, and tips.
+description: Museum Geologi in Bandung sits on Jl. Diponegoro in Cihaur Geulis, a short becak or Grab ride from the city center near Gedung Sate. 4.7★ (19,047 reviews). What visitors say, hours, and tips.
 country: Indonesia
 region: Bandung
 category: attraction

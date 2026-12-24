@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cairns-cairns-museum
-srcHash: '2f1a313809fd'
+srcHash: '7588e72b0d6f'
 title: 'Museo de Cairns (Cairns Museum): guía de viaje (4.5★)'
 description: 'En la esquina de Lake Street con Shields Street, sobre el paseo peatonal City Place de Cairns City, el Museo de Cairns reúne objetos, fotografías y documentos de archivo que narran la vida en el trópico. Tiene 4.5★ (703 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En la esquina de Lake Street con Shields Street, sobre el paseo peatonal City Place de Cairns City, el Museo de Cairns reúne objetos, fotografías y documentos de archivo que narran la vida en el trópico. Abre de lunes a sábado de 10am a 4pm y cierra los domingos. Conviene evitar el sábado de 12pm a 4pm, su franja de mayor afluencia, y reservar alrededor de una hora para la visita.

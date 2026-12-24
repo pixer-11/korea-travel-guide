@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: guanajuato-mirador-hacia-el-pipila
-srcHash: 'dfcfc37202fa'
+srcHash: 'e6b991271d24'
 title: 'Mirador Hacia El Pipila: guía de viaje de Guanajuato (4.7★)'
 description: 'En la ladera que domina la Zona Centro de Guanajuato se alza el Mirador Hacia El Pipila, donde la gigantesca estatua de piedra del héroe de la Independencia contempla desde lo alto las casas de colores y las cúpulas de la ciudad. 4.7★ (876 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: 'En la ladera que domina la Zona Centro de Guanajuato se alza el Mirador Hacia El Pipila, donde la gigantesca estatua de piedra de El Pípila, héroe de la Independencia, contempla desde lo alto las casas de colores y las cúpulas de la ciudad. Los fines de semana, los momentos más tranquilos son de 7am–9am y de 3pm–4pm. Conviene evitar la franja de 9am–1pm, así como las horas de mayor afluencia por la tarde y la noche: de 7pm–8pm y de 10pm–11pm.'

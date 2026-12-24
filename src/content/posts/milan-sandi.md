@@ -1,6 +1,6 @@
 ---
 title: 'Sandì: Milan Travel Guide'
-description: 'Sandì in Milan, Italy — a new/trending spot: what it is, where it is, and how to visit.'
+description: Sandì is a family-run restaurant inside a converted 1960s bakery, reworking Italian classics in a room designed with green marine granite and dark wood that nods to 1990s Milanese bars.
 country: Italy
 region: Milan
 category: trendy
@@ -19,7 +19,7 @@ tags:
 quickAnswer: Sandì is a family-run restaurant inside a converted 1960s bakery, reworking Italian classics in a room designed with green marine granite and dark wood that nods to 1990s Milanese bars. It's one of the buzziest new openings on the city's radar ahead of the 2026 Winter Olympics, so book ahead and confirm current hours before you go.
 faq:
   - q: Do I need a reservation at Sandì?
-    a: Given how much buzz it's generating ahead of Milan's 2026 Olympics-era dining boom, yes — book ahead through their official channel rather than risking a walk-in, especially for evening service.
+    a: Given how much buzz it's generating ahead of Milan's 2026 Olympics-era dining boom, yes. Book ahead through their official channel rather than risking a walk-in, especially for evening service.
   - q: What kind of food does Sandì serve?
     a: It reinterprets Italian classics rather than inventing an entirely new cuisine, but specific dishes and prices weren't confirmed, so ask your server about current menu items on the day.
   - q: What's the design story behind the space?

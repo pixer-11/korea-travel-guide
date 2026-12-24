@@ -1,9 +1,6 @@
 ---
 title: 'Toshhovli Palace: Khiva Travel Guide (4.7★)'
-description: >-
-  Toshhovli Palace sits inside Khiva's walled old city, Ichan-Qala, a
-  five-minute walk from the Kunya-Ark citadel. 4.7★ (606 reviews) — what
-  visitors say, hours, and tips.
+description: Toshhovli Palace sits inside Khiva's walled old city, Ichan-Qala, a five-minute walk from the Kunya-Ark citadel. 4.7★ (606 reviews). What visitors say, hours, and tips.
 country: Uzbekistan
 region: Khiva
 category: attraction
@@ -44,28 +41,15 @@ quickAnswer: >-
   usually covered by Ichan-Qala's combined museum ticket, sold at the gates.
 faq:
   - q: How much time should I budget for Toshhovli Palace?
-    a: >-
-      Plan for 45-60 minutes to see both courtyards, the throne room, and the
-      handicraft museum rooms without rushing.
+    a: Plan for 45-60 minutes to see both courtyards, the throne room, and the handicraft museum rooms without rushing.
   - q: Is entry included in a general Khiva ticket?
-    a: >-
-      Yes — Ichan-Qala sells a combined museum ticket at its main gates that
-      typically covers Toshhovli along with most other old-city monuments. Buy
-      it at the gate rather than seeking a separate ticket booth.
+    a: Yes, Ichan-Qala sells a combined museum ticket at its main gates that typically covers Toshhovli along with most other old-city monuments. Buy it at the gate rather than seeking a separate ticket booth.
   - q: What's the best time of day to visit?
-    a: >-
-      Early morning gives the best light on the tiled courtyards and fewer tour
-      groups. It's less visited overall than Khiva's other headline sites, so
-      even midday rarely feels crowded.
+    a: Early morning gives the best light on the tiled courtyards and fewer tour groups. It's less visited overall than Khiva's other headline sites, so even midday rarely feels crowded.
   - q: How do I get to Toshhovli from outside Khiva?
-    a: >-
-      Fly or take the train to Urgench, then a taxi of roughly 30-40 minutes
-      into Khiva. Once inside the Ichan-Qala walls, it's a short walk east of
-      the Kunya-Ark citadel.
+    a: Fly or take the train to Urgench, then a taxi of roughly 30-40 minutes into Khiva. Once inside the Ichan-Qala walls, it's a short walk east of the Kunya-Ark citadel.
   - q: What else is nearby worth combining with the visit?
-    a: >-
-      Kunya-Ark citadel is two minutes away, and the Juma Mosque with its carved
-      wooden columns is an easy walk within the same old-city walls.
+    a: Kunya-Ark citadel is two minutes away, and the Juma Mosque with its carved wooden columns is an easy walk within the same old-city walls.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-11'

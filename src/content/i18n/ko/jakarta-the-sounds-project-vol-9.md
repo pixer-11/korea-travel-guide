@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: jakarta-the-sounds-project-vol-9
-srcHash: 'd13aeedb1e16'
+srcHash: '03eac8925bc6'
 title: 자카르타 '더 사운즈 프로젝트 Vol. 9' 핵심 정리
 description: 인도네시아 자카르타의 더 사운즈 프로젝트 Vol. 9는 2026년 8월 7~9일 일정으로 발표되었습니다. 사흘간 이어지는 페스티벌의 일정과 장소, 라인업, 티켓 판매 정보를 발표 내용을 바탕으로 정리했습니다.
 quickAnswer: 더 사운즈 프로젝트 Vol. 9(The Sounds Project Vol. 9)의 일정은 2026년 8월 7~9일이었고, 장소는 북자카르타 안콜(Ancol)의 에코벤션 에코파크(Ecovention Ecopark)였습니다. 사흘 동안 여러 장르를 아우르는 라인업에는 파뭉카스(Pamungkas), 리즈키 페비안(Rizky Febian) 같은 인도네시아 아티스트와 호주 록밴드 젯(Jet) 같은 해외 게스트가 함께 이름을 올렸습니다. 티켓은 더 사운즈 프로젝트 공식 채널에서 판매되었습니다.

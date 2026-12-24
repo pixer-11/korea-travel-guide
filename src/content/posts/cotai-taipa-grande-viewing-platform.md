@@ -1,6 +1,6 @@
 ---
 title: "Taipa Grande Viewing Platform: Cotai Travel Guide (4.7★)"
-description: "The Taipa Grande Viewing Platform is a lookout on Taipa Grande, the larger hill on Taipa island just north of Cotai, Macau. 4.7★ (176 reviews) — what visitors say, hours, and tips."
+description: The Taipa Grande Viewing Platform is a lookout on Taipa Grande, the larger hill on Taipa island just north of Cotai, Macau. 4.7★ (176 reviews). What visitors say, hours, and tips.
 country: "Macau"
 region: "Cotai"
 category: "attraction"

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: xi-an-2026-xi-an-grand-prix-snooker
-srcHash: '7acf2c10dbee'
+srcHash: '15206ced45ef'
 title: 'Gran Premio de Xi''an 2026 (snooker): lo esencial (Xi''an)'
 description: El Gran Premio de Xi'an 2026 de snooker, prueba puntuable del World Snooker Tour, tenía como fechas anunciadas del 28 de septiembre al 4 de octubre de 2026 en Xi'an (China).
 quickAnswer: 'El Gran Premio de Xi''an 2026 estaba programado del 28 de septiembre al 4 de octubre de 2026 y formaba parte del calendario puntuable del World Snooker Tour. El calendario contemplaba una semana de competición en Xi''an para los mejores profesionales, desde las rondas de clasificación hasta la final. El anuncio no precisó la sede, el precio de las entradas ni el horario de las sesiones diarias. Según el plan publicado, el torneo seguía un formato eliminatorio de una semana: los enfrentamientos de mayor nivel se concentraban en la segunda mitad y la final era el 4 de octubre.'

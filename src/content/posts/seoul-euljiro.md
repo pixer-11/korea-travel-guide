@@ -36,7 +36,7 @@ faq:
   - q: How long should I plan to spend there?
     a: Two to three hours covers a daytime alley walk plus dinner and a drink; you can easily extend it by combining with a walk to nearby Gwangjang Market or Cheonggyecheon Stream.
   - q: Is Euljiro close to other attractions?
-    a: Yes — Gwangjang Market (famous for bindaetteok and mayak gimbap) is a short walk northeast, and Cheonggyecheon Stream runs just north of Euljiro-ro, connecting toward Dongdaemun and Jongno.
+    a: Yes, Gwangjang Market (famous for bindaetteok and mayak gimbap) is a short walk northeast, and Cheonggyecheon Stream runs just north of Euljiro-ro, connecting toward Dongdaemun and Jongno.
 aiGenerated: true
 draft: false
 ---

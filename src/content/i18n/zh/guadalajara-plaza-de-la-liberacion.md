@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: guadalajara-plaza-de-la-liberacion
-srcHash: 'ccb813e7697e'
+srcHash: 'cb18465611dd'
 title: 瓜达拉哈拉解放广场旅行指南（4.7★）
 description: 解放广场（Plaza de la Liberación）位于瓜达拉哈拉老城区（Zona Centro），是一片开阔的石砌广场，一头连着主教座堂的背面，另一头正对德戈利亚多剧院的柱廊。4.7★（14,440条评价），游客口碑、开放时间和游览贴士都在这里。
 quickAnswer: 解放广场（Plaza de la Liberación）位于瓜达拉哈拉老城区（Zona Centro），是一片开阔的石砌广场，一头连着主教座堂的背面，另一头正对德戈利亚多剧院（Teatro Degollado）的柱廊。这里是公共广场，24小时开放，无需门票。只逛广场的话，留出30到60分钟就够了。要是再去州政府宫（Palacio de Gobierno）看奥罗斯科的壁画，然后一路步行到卡瓦尼亚斯救济院（Hospicio Cabañas），就得花上半天。

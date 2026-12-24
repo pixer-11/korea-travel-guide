@@ -1,6 +1,6 @@
 ---
 title: 'Maché: Madrid Travel Guide'
-description: 'Maché in Madrid, Spain — a new/trending spot: what it is, where it is, and how to visit.'
+description: Maché is a restaurant and cocktail bar in Madrid's Barrio de las Letras, mixing Spanish culinary roots with international flavors and turning into a live-music bar on weekend nights.
 country: Spain
 region: Madrid
 category: trendy

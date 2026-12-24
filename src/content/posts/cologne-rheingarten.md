@@ -1,6 +1,6 @@
 ---
 title: "Rheingarten: Cologne Travel Guide (4.5★)"
-description: "Rheingarten is the strip of riverside parkland on the Rheinpromenade in Cologne's Altstadt, running along the Rhine between the Hohenzollern Bridge and the old-town quarter below Groß St. 4.5★ (8,242 reviews) — what visitors say, hours, and tips."
+description: Rheingarten is the strip of riverside parkland on the Rheinpromenade in Cologne's Altstadt, running along the Rhine between the Hohenzollern Bridge and the old-town quarter below Groß St. 4.5★ (8,242 reviews). What visitors say, hours, and tips.
 country: "Germany"
 region: "Cologne"
 category: "attraction"

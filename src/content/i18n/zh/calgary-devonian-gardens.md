@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: calgary-devonian-gardens
-srcHash: 'dd09c977dd0d'
+srcHash: '79ceb0b14651'
 title: 德文尼安花园：卡尔加里旅行指南（4.6★）
 description: 德文尼安花园（Devonian Gardens）位于卡尔加里市中心CORE购物中心（CORE Shopping Centre）四楼，地址为317 7 Ave SW。玻璃屋顶下有棕榈、鱼池和儿童游乐区。评分4.6★（4,049条评价），本文介绍游客评价、开放时间和游览建议。
 quickAnswer: 德文尼安花园（Devonian Gardens）是一座室内热带花园，位于卡尔加里市中心CORE购物中心（CORE Shopping Centre）四楼，地址为317 7 Ave SW。花园在玻璃屋顶下种着棕榈，还有鱼池和儿童游乐区。目前周一至周六上午10点–下午6点开放，周日中午12点–下午5点开放。游览时间建议留出30–60分钟。市区天寒或阴沉、街上不好走的日子，最适合来这里。

@@ -1,6 +1,6 @@
 ---
 title: 'Superauto: Barcelona Travel Guide'
-description: 'Superauto in Barcelona, Spain — a new/trending spot: what it is, where it is, and how to visit.'
+description: Superauto is an all-day restaurant in Eixample Esquerra, Barcelona, set inside the former Auto Rosellón garage space.
 country: Spain
 region: Barcelona
 category: trendy

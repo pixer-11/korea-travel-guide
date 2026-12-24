@@ -1,10 +1,6 @@
 ---
 title: 'Valley of the Kings: Luxor Travel Guide (4.8★)'
-description: >-
-  The Valley of the Kings sits on Luxor's West Bank, a limestone wadi below the
-  pyramid-shaped peak of al-Qurn where 63 tombs have been found, including
-  Tutankhamun's. It's currently open 6am–5pm. 4.8★ (23,784 reviews) — what
-  visitors say, hours, and tips.
+description: The Valley of the Kings sits on Luxor's West Bank, a limestone wadi below the pyramid-shaped peak of al-Qurn where 63 tombs have been found, including Tutankhamun's. It's currently open 6am–5pm. 4.8★ (23,784 reviews). What visitors say, hours, and tips.
 country: Egypt
 region: Luxor
 category: attraction

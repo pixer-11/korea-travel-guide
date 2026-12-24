@@ -1,9 +1,6 @@
 ---
 title: 'Chalok baan kao bay: Koh Tao Travel Guide (4.4★)'
-description: >-
-  Chalok Baan Kao Bay is a curved, coconut-palm-backed beach on Koh Tao's south
-  coast, quieter and more local-feeling than Sairee Beach up north. 4.4★ (659
-  reviews) — what visitors say, hours, and tips.
+description: Chalok Baan Kao Bay is a curved, coconut-palm-backed beach on Koh Tao's south coast, quieter and more local-feeling than Sairee Beach up north. 4.4★ (659 reviews). What visitors say, hours, and tips.
 country: Thailand
 region: Koh Tao
 category: attraction
@@ -81,27 +78,15 @@ quickAnswer: >-
   want the sand to yourself.
 faq:
   - q: How do I get to Chalok Baan Kao Bay from the ferry pier?
-    a: >-
-      From Mae Haad pier, take a shared songthaew south for about 10–15 minutes,
-      or rent a scooter and drive yourself along the paved coastal road.
+    a: From Mae Haad pier, take a shared songthaew south for about 10–15 minutes, or rent a scooter and drive yourself along the paved coastal road.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekdays between 7am and 8am are calmest; on weekends the quiet window
-      stretches from 7am to 10am. Avoid Saturday and Sunday afternoons into the
-      evening (3pm–11pm), when it's busiest.
+    a: Weekdays between 7am and 8am are calmest; on weekends the quiet window stretches from 7am to 10am. Avoid Saturday and Sunday afternoons into the evening (3pm–11pm), when it's busiest.
   - q: Is there an entry fee or set opening hours?
-    a: >-
-      No, the beach is open 24 hours daily with free access — there's no gate or
-      ticket.
+    a: No, the beach is open 24 hours daily with free access. There's no gate or ticket.
   - q: How long should I plan to spend there?
-    a: >-
-      A couple of hours covers a swim and lunch; a half-day lets you add
-      snorkeling or a dive trip out of one of the beachfront dive centers.
+    a: A couple of hours covers a swim and lunch; a half-day lets you add snorkeling or a dive trip out of one of the beachfront dive centers.
   - q: Is Chalok Baan Kao good for snorkeling and diving?
-    a: >-
-      Yes — the rocky points at either end of the bay have decent snorkeling,
-      and several dive centers here run boats to nearby sites like Chumphon
-      Pinnacle and Southwest Pinnacle.
+    a: Yes, the rocky points at either end of the bay have decent snorkeling, and several dive centers here run boats to nearby sites like Chumphon Pinnacle and Southwest Pinnacle.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-11'

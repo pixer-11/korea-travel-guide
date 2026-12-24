@@ -1,9 +1,6 @@
 ---
 title: 'Dragon Bridge: Da Nang Travel Guide (4.5★)'
-description: >-
-  Dragon Bridge (Cầu Rồng) crosses the Han River in central Da Nang, linking the
-  city-centre riverfront to An Hai on the east bank. 4.5★ (9,591 reviews) — what
-  visitors say, hours, and tips.
+description: Dragon Bridge (Cầu Rồng) crosses the Han River in central Da Nang, linking the city-centre riverfront to An Hai on the east bank. 4.5★ (9,591 reviews). What visitors say, hours, and tips.
 country: Vietnam
 region: Da Nang
 category: hidden-gem

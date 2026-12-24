@@ -1,9 +1,6 @@
 ---
 title: 'Taman Saujana Hijau: Putrajaya Travel Guide (4.7★)'
-description: >-
-  Taman Saujana Hijau is Putrajaya's big open-air park of themed gardens,
-  jogging loops and lake views, open daily 7am–7pm. 4.7★ (7,180 reviews) — what
-  visitors say, hours, and tips.
+description: Taman Saujana Hijau is Putrajaya's big open-air park of themed gardens, jogging loops and lake views, open daily 7am–7pm. 4.7★ (7,180 reviews). What visitors say, hours, and tips.
 country: Malaysia
 region: Putrajaya
 category: hidden-gem
@@ -55,27 +52,15 @@ quickAnswer: >-
   or bring a bike for longer loops.
 faq:
   - q: What are the opening hours?
-    a: >-
-      Taman Saujana Hijau is open daily from 7:00 AM to 7:00 PM, with no midday
-      closure.
+    a: Taman Saujana Hijau is open daily from 7:00 AM to 7:00 PM, with no midday closure.
   - q: How do I get there without a car?
-    a: >-
-      There's no direct MRT/LRT station at the park; the nearest rail hub is
-      Putrajaya Sentral, several kilometres away, so most visitors finish the
-      trip by Grab or taxi.
+    a: There's no direct MRT/LRT station at the park; the nearest rail hub is Putrajaya Sentral, several kilometres away, so most visitors finish the trip by Grab or taxi.
   - q: When is it quietest?
-    a: >-
-      Weekday mornings shortly after the 7am opening are calmest. Weekends and
-      midday hours tend to draw the biggest crowds of joggers, cyclists, and
-      families.
+    a: Weekday mornings shortly after the 7am opening are calmest. Weekends and midday hours tend to draw the biggest crowds of joggers, cyclists, and families.
   - q: How long should I plan to spend here?
-    a: >-
-      A walking visit takes about an hour; cycling a fuller loop of the themed
-      gardens and lakeside paths can easily fill two hours.
+    a: A walking visit takes about an hour; cycling a fuller loop of the themed gardens and lakeside paths can easily fill two hours.
   - q: Is there an entrance fee?
-    a: >-
-      No, the park is free to enter and there's nothing to pre-book — just walk
-      or cycle in during opening hours.
+    a: No, the park is free to enter and there's nothing to pre-book. Just walk or cycle in during opening hours.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-06'

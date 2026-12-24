@@ -1,6 +1,6 @@
 ---
 title: "Orakei Korako Geothermal Park & Cave: Taupo Travel Guide"
-description: "Orakei Korako Geothermal Park & Cave sits on Lake Ohakuri, roughly half an hour's drive north of Taupō. 4.7★ (2,258 reviews) — what visitors say, hours, and tips."
+description: Orakei Korako Geothermal Park & Cave sits on Lake Ohakuri, roughly half an hour's drive north of Taupō. 4.7★ (2,258 reviews). What visitors say, hours, and tips.
 country: "New Zealand"
 region: "Taupo"
 category: "hidden-gem"

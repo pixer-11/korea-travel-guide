@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: york-york-city-walls
-srcHash: '68f8e6369d50'
+srcHash: '9862bd1e0cea'
 title: 'Murallas de York: guía de viaje (4.7★)'
 description: Las murallas de York rodean el centro de la ciudad y pueden recorrerse a diario de 8am a 8pm sin necesidad de entrada. Con una valoración de 4.7★ (2,715 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y consejos prácticos.
 quickAnswer: Las murallas de York (York City Walls) rodean el centro de la ciudad y pueden recorrerse todos los días de 8am a 8pm, sin entrada. Entre semana se mantienen tranquilas durante todo el horario. Los fines de semana conviene evitar la franja de 11am a 6pm, cuando el estrecho paseo registra más afluencia. Si tiene que elegir un tramo, quédese con el que une Bootham Bar y Monk Bar, desde el que se contempla la catedral de York (York Minster).

@@ -1,9 +1,6 @@
 ---
 title: 'Philadelphia Museum of Art: Travel Guide (4.8★)'
-description: >-
-  The Philadelphia Museum of Art sits at 2600 Benjamin Franklin Parkway, on the
-  western edge of Center City above the Schuylkill River. 4.8★ (23,706 reviews)
-  — what visitors say, hours, and tips.
+description: The Philadelphia Museum of Art sits at 2600 Benjamin Franklin Parkway, on the western edge of Center City above the Schuylkill River. 4.8★ (23,706 reviews). What visitors say, hours, and tips.
 country: United States
 region: Philadelphia
 category: attraction

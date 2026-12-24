@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: surabaya-monumen-bambu-runcing
-srcHash: 'ff6efd97687a'
+srcHash: '4c3eb8394e03'
 title: 'Monumen Bambu Runcing: guía de viaje de Surabaya (4.7★)'
 description: 'En la calle Jalan Panglima Sudirman, en pleno distrito de Genteng, en el centro de Surabaya, se alza el Monumen Bambu Runcing: un grupo de enormes lanzas de bambú en hormigón rodeadas por una fuente y parterres de flores. 4.7★ (6,195 reseñas): opiniones de los visitantes, horario y consejos.'
 quickAnswer: 'En la calle Jalan Panglima Sudirman, en pleno distrito de Genteng, en el centro de Surabaya, se alza el Monumen Bambu Runcing: un grupo de enormes lanzas de bambú en hormigón rodeadas por una fuente y parterres de flores. Según la información actual, el recinto abre las 24 horas y la entrada es libre. Bastan 20–30 minutos, a primera hora de la mañana o a última de la tarde, cuando el calor da tregua. Si lo combina con el Tugu Pahlawan y el Museo 10 de Noviembre, tendrá media jornada dedicada a la historia de la independencia en Surabaya.'

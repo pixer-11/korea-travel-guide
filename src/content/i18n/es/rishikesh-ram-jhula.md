@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: rishikesh-ram-jhula
-srcHash: 'df55f5f32455'
+srcHash: 'be322a17271d'
 title: 'Ram Jhula: guía de viaje de Rishikesh (4,6★)'
 description: 'Ram Jhula es el puente colgante de hierro que une Swarg Ashram con Shivananda Nagar sobre el Ganges, en Rishikesh; permanece abierto las 24 horas y cruzarlo es gratuito. 4,6★ (34.132 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: Ram Jhula es el puente colgante de hierro que une Swarg Ashram con Shivananda Nagar sobre el Ganges, en Rishikesh; permanece abierto las 24 horas y cruzarlo es gratuito. Conviene ir al amanecer (antes de las 7:00) o después de las 20:00 para evitar el denso tráfico de peatones, motos y vacas que satura el tablero del puente a mediodía. Calcule entre 45 minutos y una hora para cruzarlo con calma, recorrer los ghats y presenciar cerca el Ganga Aarti de la tarde.

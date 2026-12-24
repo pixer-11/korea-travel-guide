@@ -36,42 +36,18 @@ place:
 tags:
   - seoul
   - new & trending
-quickAnswer: >-
-  Artist Bakery is a bakery-café near Anguk Station in Jongno-gu, opened by the
-  team behind the wildly popular London Bagel Museum, and it now pulls queues
-  just as long — arrive right at opening or resign yourself to a wait. It's
-  known for salt breads and baguette sandwiches, and this is a very-popular,
-  well-documented spot rather than a hidden find, so plan around the crowds, not
-  against them. Confirm current hours and whether reservations or line-up apps
-  are in use before you go, since bakery queue systems in this neighborhood
-  change often.
+quickAnswer: Artist Bakery is a bakery-café near Anguk Station in Jongno-gu, opened by the team behind the wildly popular London Bagel Museum, and it now pulls queues just as long. Arrive right at opening or resign yourself to a wait. It's known for salt breads and baguette sandwiches, and this is a very-popular, well-documented spot rather than a hidden find, so plan around the crowds, not against them. Confirm current hours and whether reservations or line-up apps are in use before you go, since bakery queue systems in this neighborhood change often.
 faq:
   - q: How do I get to Artist Bakery?
-    a: >-
-      It's in the Anguk neighborhood of Jongno-gu, a short walk from Anguk
-      Station on Line 3 — the same area as Bukchon Hanok Village and Jogyesa
-      Temple.
+    a: It's in the Anguk neighborhood of Jongno-gu, a short walk from Anguk Station on Line 3 — the same area as Bukchon Hanok Village and Jogyesa Temple.
   - q: Do I need a reservation?
-    a: >-
-      The bakery is known for long queues even on weekdays, and Anguk-area
-      bakeries from this same team have historically used sign-up sheets or
-      waitlist apps. Check current procedures the day you plan to visit, since
-      systems change.
+    a: The bakery is known for long queues even on weekdays, and Anguk-area bakeries from this same team have historically used sign-up sheets or waitlist apps. Check current procedures the day you plan to visit, since systems change.
   - q: What's the best time to avoid the crowds?
-    a: >-
-      Arrive right at opening. Popular items like the salt bread routinely sell
-      out by midday, and afternoon visits often mean a picked-over case or a
-      long stand-by wait.
+    a: Arrive right at opening. Popular items like the salt bread routinely sell out by midday, and afternoon visits often mean a picked-over case or a long stand-by wait.
   - q: What should I order?
-    a: >-
-      The salt bread and baguette sandwiches are the signature items to try —
-      eat the salt bread fresh rather than saving it, since the texture is best
-      within the first hour.
+    a: The salt bread and baguette sandwiches are the signature items to try. Eat the salt bread fresh rather than saving it, since the texture is best within the first hour.
   - q: What else is nearby if I have to wait?
-    a: >-
-      Use queue time to wander Bukchon Hanok Village's lanes or walk toward
-      Insadong and Jogyesa Temple, all within easy walking distance of Anguk
-      Station.
+    a: Use queue time to wander Bukchon Hanok Village's lanes or walk toward Insadong and Jogyesa Temple, all within easy walking distance of Anguk Station.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-19'

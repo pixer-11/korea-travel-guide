@@ -1,9 +1,6 @@
 ---
 title: 'National Museum of Marine Biology & Aquarium: Kenting Travel Guide'
-description: >-
-  The National Museum of Marine Biology & Aquarium sits in Checheng Township,
-  about a 20-minute drive north of Kenting town, and is open daily 9am–6pm. 4.6★
-  (46,166 reviews) — what visitors say, hours, and tips.
+description: The National Museum of Marine Biology & Aquarium sits in Checheng Township, about a 20-minute drive north of Kenting town, and is open daily 9am–6pm. 4.6★ (46,166 reviews). What visitors say, hours, and tips.
 country: Taiwan
 region: Kenting
 category: attraction

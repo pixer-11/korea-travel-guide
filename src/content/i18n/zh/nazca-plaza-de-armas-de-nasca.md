@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: nazca-plaza-de-armas-de-nasca
-srcHash: 'f89f0cfe727b'
+srcHash: 'e136c7c4ceac'
 title: 纳斯卡武器广场：纳斯卡旅行指南（4.3★）
 description: 纳斯卡武器广场（Plaza de Armas de Nasca）是纳斯卡镇的中心广场，位于La Cultura片区。评分4.3★（4,762条评价），本文汇总游客评价、开放时间和实用建议。
 quickAnswer: 纳斯卡武器广场（Plaza de Armas de Nasca）是纳斯卡镇的中心广场，位于La Cultura片区。广场免费开放，全天不关门，碰头集合、在两趟纳斯卡线条行程之间歇歇脚、傍晚出门散步，都可以来这里。每天最清静的时段是早上7点到8点。周末上午10点至下午3点、下午4点至晚上11点人最多，最好错开。

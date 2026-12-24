@@ -1,9 +1,6 @@
 ---
 title: 'Emerald Pool: Krabi Travel Guide (4.3★)'
-description: >-
-  Emerald Pool (Sa Morakot) sits in Khlong Thom District, Krabi, about an hour's
-  drive southeast of Krabi Town and Ao Nang. 4.3★ (14,002 reviews) — what
-  visitors say, hours, and tips.
+description: Emerald Pool (Sa Morakot) sits in Khlong Thom District, Krabi, about an hour's drive southeast of Krabi Town and Ao Nang. 4.3★ (14,002 reviews). What visitors say, hours, and tips.
 country: Thailand
 region: Krabi
 category: hidden-gem

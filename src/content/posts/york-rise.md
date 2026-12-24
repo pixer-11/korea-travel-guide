@@ -1,6 +1,6 @@
 ---
 title: "Rise.: York Travel Guide (4.7★)"
-description: "Rise. is a brunch restaurant at 44 Fossgate in York city centre, a short walk from the Shambles and the Merchant Adventurers' Hall. 4.7★ (1,044 reviews) — what visitors say, hours, and tips."
+description: Rise. is a brunch restaurant at 44 Fossgate in York city centre, a short walk from the Shambles and the Merchant Adventurers' Hall. 4.7★ (1,044 reviews). What visitors say, hours, and tips.
 country: "United Kingdom"
 region: "York"
 category: "trendy"

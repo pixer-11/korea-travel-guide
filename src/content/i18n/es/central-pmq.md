@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: central-pmq
-srcHash: 'd133c2010788'
+srcHash: '6de5d8371ec3'
 title: 'PMQ: guía de viaje de Central (4.2★)'
 description: En Aberdeen Street, en el barrio de Central (Hong Kong), dos antiguos bloques de viviendas policiales situados entre Hollywood Road y Staunton Street acogen hoy PMQ, un centro de diseño y artesanía. Con 4.2★ (5,313 reseñas), esta guía recoge las opiniones de los visitantes, el horario y varios consejos prácticos.
 quickAnswer: En Aberdeen Street, en el barrio de Central (Hong Kong), se encuentra PMQ, un centro de diseño y artesanía instalado en dos antiguos bloques de viviendas policiales, entre Hollywood Road y Staunton Street. Actualmente abre todos los días de 12pm a 10pm. Si busca tranquilidad, la mejor franja suele ser entre semana de 9pm a 10pm. Conviene evitar los fines de semana de 1pm a 7pm, cuando se prevé la mayor afluencia.

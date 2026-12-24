@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: hyderabad-purani-haveli
-srcHash: '0c9d4042a28b'
+srcHash: '3cc2574dd058'
 title: 海得拉巴旧宫（Purani Haveli）旅行指南（4.4★）
 description: 旧宫（Purani Haveli）是一座19世纪的欧式宫殿，坐落在海得拉巴老城的帕塔尔加蒂（Pathar Gatti）附近，离查尔米纳塔约一公里。评分4.4★（662条评价），本文汇总游客评价、开放时间和参观建议。
 quickAnswer: 旧宫（Purani Haveli）是海得拉巴老城里的一座19世纪欧式宫殿，位于帕塔尔加蒂（Pathar Gatti）附近，距查尔米纳塔约一公里。宫内设有尼扎姆博物馆，展出末代尼扎姆收到的银禧贺礼，还有一座出了名的超长木制衣橱。博物馆周一至周四及周六上午10点至下午5点开放，周五、周日闭馆，安排行程时请避开这两天。

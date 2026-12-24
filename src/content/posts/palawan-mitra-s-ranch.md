@@ -1,10 +1,6 @@
 ---
 title: 'Mitra''s Ranch: Palawan Travel Guide (4.2★)'
-description: >-
-  Mitra's Ranch is a hilltop viewpoint on Mitra Road just outside Puerto
-  Princesa, open daily 5am–6pm, with sweeping views over the city and the sea,
-  plus a zip line and picnic huts. 4.2★ (1,375 reviews) — what visitors say,
-  hours, and tips.
+description: Mitra's Ranch is a hilltop viewpoint on Mitra Road just outside Puerto Princesa, open daily 5am–6pm, with sweeping views over the city and the sea, plus a zip line and picnic huts. 4.2★ (1,375 reviews). What visitors say, hours, and tips.
 country: Philippines
 region: Palawan
 category: attraction
@@ -73,28 +69,15 @@ quickAnswer: >-
   minutes to 1.5 hours, longer if you ride the zip line.
 faq:
   - q: How do I get to Mitra's Ranch without a private tour?
-    a: >-
-      Hire a tricycle or habal-habal (motorbike taxi) from downtown Puerto
-      Princesa — there's no direct jeepney route, and the final approach road is
-      steep, so a motorbike or car is easier than walking or cycling.
+    a: Hire a tricycle or habal-habal (motorbike taxi) from downtown Puerto Princesa. There's no direct jeepney route, and the final approach road is steep, so a motorbike or car is easier than walking or cycling.
   - q: What's the entrance fee?
-    a: >-
-      There's a small entrance fee, plus minor separate charges for parking and
-      the zip line. Amounts can change, so bring cash in pesos and treat any
-      figure you're told as approximate.
+    a: There's a small entrance fee, plus minor separate charges for parking and the zip line. Amounts can change, so bring cash in pesos and treat any figure you're told as approximate.
   - q: When is the quietest time to visit?
-    a: >-
-      Between 7am and 9am, on both weekdays and weekends, according to typical
-      foot-traffic. Avoid weekend afternoons from 2pm to 6pm, when it's busiest.
+    a: Between 7am and 9am, on both weekdays and weekends, according to typical foot-traffic. Avoid weekend afternoons from 2pm to 6pm, when it's busiest.
   - q: How long should I spend at Mitra's Ranch?
-    a: >-
-      Plan for 45 minutes to 1.5 hours — longer if you want to ride the zip line
-      or linger for sunrise or sunset light.
+    a: Plan for 45 minutes to 1.5 hours — longer if you want to ride the zip line or linger for sunrise or sunset light.
   - q: What else is nearby?
-    a: >-
-      It pairs well with a Puerto Princesa city tour, and Honda Bay's
-      island-hopping trips depart from a wharf not far from downtown, making it
-      easy to combine with a hilltop-and-beach day.
+    a: It pairs well with a Puerto Princesa city tour, and Honda Bay's island-hopping trips depart from a wharf not far from downtown, making it easy to combine with a hilltop-and-beach day.
 aiGenerated: true
 draft: false
 updatedDate: '2026-10-17'

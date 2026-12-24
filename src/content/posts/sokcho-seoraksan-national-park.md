@@ -1,10 +1,6 @@
 ---
 title: 'Seoraksan National Park: Sokcho Travel Guide (4.5★)'
-description: >-
-  Seoraksan National Park in Sokcho is Korea's third-highest mountain range,
-  famed for granite peaks, waterfalls and autumn foliage that peaks in
-  mid-to-late October. 4.5★ (1,295 reviews) — what visitors say, hours, and
-  tips.
+description: Seoraksan National Park in Sokcho is Korea's third-highest mountain range, famed for granite peaks, waterfalls and autumn foliage that peaks in mid-to-late October. 4.5★ (1,295 reviews). What visitors say, hours, and tips.
 country: South Korea
 region: Sokcho
 category: attraction

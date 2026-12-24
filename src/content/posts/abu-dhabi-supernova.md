@@ -1,6 +1,6 @@
 ---
 title: 'Supernova: Abu Dhabi Travel Guide'
-description: 'Supernova in Abu Dhabi, United Arab Emirates — a new/trending spot: what it is, where it is, and how to visit.'
+description: Supernova, the smash-burger spot tucked inside a standalone villa called "The House" in Al Bateen, Abu Dhabi, is the local outpost of London's cult Soho burger concept.
 country: United Arab Emirates
 region: Abu Dhabi
 category: hidden-gem

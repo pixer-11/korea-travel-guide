@@ -69,28 +69,15 @@ quickAnswer: >-
   a weekday morning or during the free evening hours for the calmest visit.
 faq:
   - q: How do I get to the Prado by metro?
-    a: >-
-      Take Line 2 to Banco de España station, then walk about 5 minutes south
-      along Paseo del Prado to the Jerónimos entrance.
+    a: Take Line 2 to Banco de España station, then walk about 5 minutes south along Paseo del Prado to the Jerónimos entrance.
   - q: How long should I plan to spend at the Prado?
-    a: >-
-      Budget at least 2.5–3 hours for the highlights (Velázquez, Goya, El Greco,
-      Bosch); serious art fans often spend half a day.
+    a: Budget at least 2.5–3 hours for the highlights (Velázquez, Goya, El Greco, Bosch); serious art fans often spend half a day.
   - q: Is there a way to visit for free?
-    a: >-
-      The Prado offers free entry during designated evening hours most days of
-      the week — check the official website for current times, as they can
-      change.
+    a: The Prado offers free entry during designated evening hours most days of the week. Check the official website for current times, as they can change.
   - q: Do I need to book tickets in advance?
-    a: >-
-      Yes, timed online booking is highly recommended, especially in spring and
-      autumn, to avoid long lines at the entrance.
+    a: Yes, timed online booking is highly recommended, especially in spring and autumn, to avoid long lines at the entrance.
   - q: What else is nearby if I want to see more art?
-    a: >-
-      The Prado is part of Madrid's 'Golden Triangle of Art' with the
-      Thyssen-Bornemisza Museum and Reina Sofía (home to Picasso's Guernica),
-      both within a 10-minute walk, and Retiro Park borders the museum for a
-      break afterward.
+    a: The Prado is part of Madrid's 'Golden Triangle of Art' with the Thyssen-Bornemisza Museum and Reina Sofía (home to Picasso's Guernica), both within a 10-minute walk, and Retiro Park borders the museum for a break afterward.
 aiGenerated: true
 updatedDate: '2026-12-15'
 ---

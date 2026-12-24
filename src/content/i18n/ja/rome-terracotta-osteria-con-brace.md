@@ -1,9 +1,9 @@
 ---
 lang: ja
 slug: rome-terracotta-osteria-con-brace
-srcHash: 'f84db3e6df28'
+srcHash: '188bb507247b'
 title: テラコッタ・オステリア・コン・ブラーチェ:ローマ旅行ガイド
-description: イタリア・ローマにある新進気鋭のスポット、テラコッタ・オステリア・コン・ブラーチェ(Terracotta – Osteria con Brace)について、その特徴、立地、訪れ方をご紹介します。
+description: テラコッタ・オステリア・コン・ブラーチェは、ローマのフラミニオ/パリオリ(Flaminio/Parioli)エリア、アウディトリウム・パルコ・デッラ・ムジカ(Auditorium Parco della Musica)近くにある、薪火を使った新しいオステリアです。
 quickAnswer: テラコッタ・オステリア・コン・ブラーチェは、ローマのフラミニオ/パリオリ(Flaminio/Parioli)エリア、アウディトリウム・パルコ・デッラ・ムジカ(Auditorium Parco della Musica)近くにある、薪火を使った新しいオステリアです。オステリア・デッラ・パローラ(Osteria della Parola)やカリゴラ(Caligola)を手がけたチームが営んでおり、2026年のオープン以来、屋内約80席に屋外テラスを備えた店構えながら早くも常連客がつく人気ぶりです。週末の夜に席を確保したいなら、事前予約が欠かせません。アウディトリウムでのコンサートの前後に立ち寄る、夕食の目的地として訪れるのがおすすめです。
 faq:
   - q: テラコッタ・オステリア・コン・ブラーチェは正確にはどこにありますか?

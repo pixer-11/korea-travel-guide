@@ -51,29 +51,15 @@ quickAnswer: >-
   through Yamashita Park or a visit to the Hikawa Maru moored just offshore.
 faq:
   - q: How do I get to Yokohama Marine Tower by train?
-    a: >-
-      Take the Minatomirai Line to Motomachi-Chukagai Station (about 8 minutes
-      on foot) or Nihon-Odori Station (about 10–12 minutes on foot); both put
-      you at the edge of Yamashita Park.
+    a: Take the Minatomirai Line to Motomachi-Chukagai Station (about 8 minutes on foot) or Nihon-Odori Station (about 10–12 minutes on foot); both put you at the edge of Yamashita Park.
   - q: How long should I spend there?
-    a: >-
-      Budget 45–60 minutes: about 20–30 minutes on the observation floors, plus
-      time for the small exhibits and café downstairs.
+    a: 'Budget 45–60 minutes: about 20–30 minutes on the observation floors, plus time for the small exhibits and café downstairs.'
   - q: What's the best time of day to visit?
-    a: >-
-      Late afternoon into dusk gives you daylight harbor views and then the city
-      lights coming on, all in one visit; weekday mornings are calmest if you
-      want to avoid queues.
+    a: Late afternoon into dusk gives you daylight harbor views and then the city lights coming on, all in one visit; weekday mornings are calmest if you want to avoid queues.
   - q: What else can I see nearby?
-    a: >-
-      Yamashita Park surrounds the tower, the historic ocean liner Hikawa Maru
-      is moored just up the waterfront, and Yokohama Chinatown and Osanbashi
-      Pier are both roughly a 10-minute walk away.
+    a: Yamashita Park surrounds the tower, the historic ocean liner Hikawa Maru is moored just up the waterfront, and Yokohama Chinatown and Osanbashi Pier are both roughly a 10-minute walk away.
   - q: Is it worth it if the weather is cloudy?
-    a: >-
-      The harbor and park views are still worthwhile, but save it for a clearer
-      day if you can — the main draw is the sightline across Minato Mirai's
-      skyline and the bay, which needs decent visibility to pay off.
+    a: The harbor and park views are still worthwhile, but save it for a clearer day if you can. The main draw is the sightline across Minato Mirai's skyline and the bay, which needs decent visibility to pay off.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-19'

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: chandigarh-quick-style-india-tour-2026
-srcHash: 'e5bc193d54c2'
+srcHash: '921b0a32e3f5'
 title: 'Gira de Quick Style por la India en 2026: lo esencial sobre la cita de Chandigarh'
 description: El trío noruego de baile Quick Style, célebre por sus coreografías virales de estilo urbano, tenía prevista una parada de su gira india de 2026 en Chandigarh el 29 de agosto de 2026, después de pasar por Delhi, Bombay y Bangalore.
 quickAnswer: El trío noruego de baile Quick Style, célebre por sus coreografías virales de estilo urbano, tenía prevista una parada de su gira india de 2026 en Chandigarh el 29 de agosto de 2026, después de pasar por Delhi, Bombay y Bangalore.

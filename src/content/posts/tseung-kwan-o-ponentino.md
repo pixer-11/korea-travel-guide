@@ -1,6 +1,6 @@
 ---
 title: 'Ponentino: Where to Eat in Tseung Kwan O'
-description: 'Ponentino in Tseung Kwan O, Hong Kong — a new/trending spot: what it is, where it is, and how to visit.'
+description: Ponentino is a rooftop Italian restaurant on the 47th floor of the Royal Garden Kowloon East hotel in Tseung Kwan O, a short taxi ride from Tseung Kwan O MTR station.
 country: Hong Kong
 region: Tseung Kwan O
 category: restaurant

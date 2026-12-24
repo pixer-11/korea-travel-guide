@@ -1,7 +1,7 @@
 ---
 lang: ja
 slug: bocaue-post-malone-live-in-manila
-srcHash: '857fdae9c03e'
+srcHash: '5066786909c5'
 title: ポスト・マローン マニラ公演ガイド（ボカウエ）
 description: ポスト・マローンは2026年9月29日、マニラ首都圏の北にあるブラカン州ボカウエ（Bocaue, Bulacan）のフィリピン・アリーナ（Philippine Arena）で公演を行う予定でした。
 quickAnswer: ポスト・マローンは最新ワールドツアーの一環として、2026年9月29日にブラカン州ボカウエのフィリピン・アリーナに出演する予定でした。開場時刻や出演時刻は最後まで公表されませんでした。この公演の目安になっていたのは、日付だけでした。

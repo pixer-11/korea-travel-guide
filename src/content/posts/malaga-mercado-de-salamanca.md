@@ -1,9 +1,6 @@
 ---
 title: 'Mercado de Salamanca: Malaga Travel Guide (4.2★)'
-description: >-
-  Mercado de Salamanca is a neighbourhood food market at Calle San Bartolomé 1
-  in Málaga's El Molinillo district, about a 15-minute walk north of the old
-  town. 4.2★ (2,407 reviews) — what visitors say, hours, and tips.
+description: Mercado de Salamanca is a neighbourhood food market at Calle San Bartolomé 1 in Málaga's El Molinillo district, about a 15-minute walk north of the old town. 4.2★ (2,407 reviews). What visitors say, hours, and tips.
 country: Spain
 region: Malaga
 category: hidden-gem

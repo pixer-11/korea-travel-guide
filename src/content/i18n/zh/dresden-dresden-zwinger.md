@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: dresden-dresden-zwinger
-srcHash: 'e6265aebd706'
+srcHash: '4779e47ccbf7'
 title: 德累斯顿茨温格宫旅行指南（4.7★）
 description: 茨温格宫（Dresden Zwinger）是一座巴洛克宫殿建筑群，位于德累斯顿老城的索菲恩街（Sophienstraße），紧邻剧院广场和森帕歌剧院，庭院每天早上6点至晚上10点开放。4.7★（57,245条评价），本文汇总游客评价、开放时间和游览建议。
 quickAnswer: 茨温格宫（Dresden Zwinger）是一座巴洛克宫殿建筑群，坐落在德累斯顿老城的索菲恩街（Sophienstraße），与剧院广场和森帕歌剧院相邻，庭院每天早上6点至晚上10点开放。工作日从早上7点到晚上10点游人都不多。周末上午11点至晚上8点是人流高峰，最好避开这段时间前往。

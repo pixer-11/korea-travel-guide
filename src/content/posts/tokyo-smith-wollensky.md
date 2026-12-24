@@ -46,43 +46,18 @@ place:
 tags:
   - tokyo
   - new & trending
-quickAnswer: >-
-  Smith & Wollensky, the legendary New York steakhouse, has opened its first
-  Japan location in Ginza, spread across three floors and serving USDA Prime
-  dry-aged steaks with the brand's signature American hospitality. It's a
-  trending, reservation-worthy spot best visited for dinner on a weeknight or
-  for a quieter weekend lunch — book ahead and confirm current hours before you
-  go, since details can shift in the first months after an opening of this
-  scale.
+quickAnswer: Smith & Wollensky, the legendary New York steakhouse, has opened its first Japan location in Ginza, spread across three floors and serving USDA Prime dry-aged steaks with the brand's signature American hospitality. It's a trending, reservation-worthy spot best visited for dinner on a weeknight or for a quieter weekend lunch. Book ahead and confirm current hours before you go, since details can shift in the first months after an opening of this scale.
 faq:
   - q: Do I need a reservation at Smith & Wollensky Tokyo?
-    a: >-
-      Yes, booking ahead is strongly recommended, especially for dinner. As a
-      newly opened, high-profile debut in Ginza, prime time slots are likely to
-      fill quickly — reserve through the restaurant's official site or by phone
-      once you've confirmed current contact details.
+    a: Yes, booking ahead is strongly recommended, especially for dinner. As a newly opened, high-profile debut in Ginza, prime time slots are likely to fill quickly. Reserve through the restaurant's official site or by phone once you've confirmed current contact details.
   - q: How do I get to Smith & Wollensky in Ginza?
-    a: >-
-      The easiest access is via Ginza Station, served by the Ginza, Marunouchi,
-      and Hibiya subway lines, or nearby Higashi-Ginza and Yurakucho stations.
-      Confirm the exact building and entrance ahead of time since Ginza has many
-      similar upscale storefronts.
+    a: The easiest access is via Ginza Station, served by the Ginza, Marunouchi, and Hibiya subway lines, or nearby Higashi-Ginza and Yurakucho stations. Confirm the exact building and entrance ahead of time since Ginza has many similar upscale storefronts.
   - q: What should I order there?
-    a: >-
-      The signature draw is USDA Prime dry-aged steak, the specialty that built
-      the Smith & Wollensky brand in New York. Exact menu items and prices
-      aren't confirmed for the Tokyo location, so check the current menu
-      directly before visiting.
+    a: The signature draw is USDA Prime dry-aged steak, the specialty that built the Smith & Wollensky brand in New York. Exact menu items and prices aren't confirmed for the Tokyo location, so check the current menu directly before visiting.
   - q: What's the best time to visit to avoid crowds?
-    a: >-
-      Weekday lunches or early weeknight dinners tend to be calmer than Friday
-      and Saturday evenings, which typically see the heaviest demand at Ginza's
-      top steakhouses, particularly a buzzy new opening like this one.
+    a: Weekday lunches or early weeknight dinners tend to be calmer than Friday and Saturday evenings, which typically see the heaviest demand at Ginza's top steakhouses, particularly a buzzy new opening like this one.
   - q: What else is nearby if I want to make a day of it?
-    a: >-
-      Ginza's department stores and the Kabukiza Theatre are within walking
-      distance, and Hibiya Park, the Imperial Palace grounds, and Tsukiji Outer
-      Market are all short trips away for pairing with your meal.
+    a: Ginza's department stores and the Kabukiza Theatre are within walking distance, and Hibiya Park, the Imperial Palace grounds, and Tsukiji Outer Market are all short trips away for pairing with your meal.
 aiGenerated: true
 updatedDate: '2026-09-22'
 ---

@@ -1,9 +1,6 @@
 ---
 title: 'Baluarte de San Diego: Manila Travel Guide (4.5★)'
-description: >-
-  Baluarte de San Diego is a circular stone fort ruin tucked inside Intramuros'
-  walls, built in 1586 and now planted with a bonsai collection inside its old
-  gun emplacements. 4.5★ (868 reviews) — what visitors say, hours, and tips.
+description: Baluarte de San Diego is a circular stone fort ruin tucked inside Intramuros' walls, built in 1586 and now planted with a bonsai collection inside its old gun emplacements. 4.5★ (868 reviews). What visitors say, hours, and tips.
 country: Philippines
 region: Manila
 category: hidden-gem
@@ -67,26 +64,15 @@ quickAnswer: >-
   to an hour, and pair it with a walk along the adjacent walls.
 faq:
   - q: How much time should I budget for Baluarte de San Diego?
-    a: >-
-      About 45 minutes to an hour is enough to walk the full ring, see the
-      bonsai garden, and climb to the upper viewpoint.
+    a: About 45 minutes to an hour is enough to walk the full ring, see the bonsai garden, and climb to the upper viewpoint.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekdays between 8am and 9am, or weekends between 8am and 10am, right
-      after opening — weekend afternoons from 1pm to 5pm get noticeably busier.
+    a: Weekdays between 8am and 9am, or weekends between 8am and 10am, right after opening. Weekend afternoons from 1pm to 5pm get noticeably busier.
   - q: How do I get to Baluarte de San Diego?
-    a: >-
-      It's on Sta. Lucia St. inside Intramuros, a short walk from Fort
-      Santiago's main gate. Enter through the Sta. Lucia or Victoria gates, or
-      take a taxi/ride-hail directly there.
+    a: It's on Sta. Lucia St. inside Intramuros, a short walk from Fort Santiago's main gate. Enter through the Sta. Lucia or Victoria gates, or take a taxi/ride-hail directly there.
   - q: What are the opening hours?
-    a: >-
-      It's open daily from 8:00 AM to 5:00 PM, with no variation across the week
-      — confirm current hours before visiting since schedules can shift.
+    a: It's open daily from 8:00 AM to 5:00 PM, with no variation across the week. Confirm current hours before visiting since schedules can shift.
   - q: What else is nearby?
-    a: >-
-      Fort Santiago, Manila Cathedral, San Agustin Church, and Casa Manila are
-      all within easy walking distance inside Intramuros.
+    a: Fort Santiago, Manila Cathedral, San Agustin Church, and Casa Manila are all within easy walking distance inside Intramuros.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-16'

@@ -1,6 +1,6 @@
 ---
 title: "Fan Tan Alley: Victoria Travel Guide (4.5★)"
-description: "Fan Tan Alley is a brick-walled passage in Victoria's Chinatown, linking Fisgard Street to Pandora Avenue, and it's often called the narrowest street in Canada. 4.5★ (218 reviews) — what visitors say, hours, and tips."
+description: Fan Tan Alley is a brick-walled passage in Victoria's Chinatown, linking Fisgard Street to Pandora Avenue, and it's often called the narrowest street in Canada. 4.5★ (218 reviews). What visitors say, hours, and tips.
 country: "Canada"
 region: "Victoria"
 category: "hidden-gem"

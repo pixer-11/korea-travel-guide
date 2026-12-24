@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bali-chai-of-the-tiger-indian-street-food
-srcHash: '3a9abf07cec1'
+srcHash: 'ca694cb478e7'
 title: 'CHAI OF THE TIGER (comida callejera india): dónde comer en Bali'
 description: CHAI OF THE TIGER es un pequeño local de comida callejera india en Tebesaya, Peliatan (justo al sureste del centro de Ubud), donde sirven chaat, kathi rolls y masala chai en un ambiente informal y sin pretensiones.
 quickAnswer: CHAI OF THE TIGER es un pequeño local de comida callejera india en Tebesaya, Peliatan (justo al sureste del centro de Ubud), donde sirven chaat, kathi rolls y masala chai en un ambiente informal y sin pretensiones. Ha conseguido una calificación de 4.6 con casi 800 reseñas sin convertirse en una atracción masiva para turistas, así que conviene ir a almorzar o a cenar temprano, esperar un menú compacto de clásicos callejeros indios en lugar de una carta completa de curry-house, y llevar efectivo de reserva aunque acepten tarjetas.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cómo llego a CHAI OF THE TIGER desde el centro de Ubud?
     a: Está en Banjar Tebesaya, Peliatan, a unos 15-20 minutos a pie desde Monkey Forest Road, o a pocos minutos en moto, Grab o Gojek. No hay transporte público directo, así que lo más sencillo es el transporte privado.
   - q: ¿Qué tipo de comida sirven?
-    a: Comida callejera india — chaat, kathi rolls, samosas y masala chai — en lugar de una carta completa de restaurante de curry y biryani. Las porciones están pensadas para pedir varios platos y compartir.
+    a: Comida callejera india (chaat, kathi rolls, samosas y masala chai) en lugar de una carta completa de restaurante de curry y biryani. Las porciones están pensadas para pedir varios platos y compartir.
   - q: ¿Cuánto cuesta una comida?
     a: Los precios no se publican de forma fiable aquí, ya que los menús de comida callejera cambian; espera precios informales, tipo tentempié, típicos de los cafés de Ubud, y confirma los precios actuales al llegar.
   - q: ¿Hay mucha gente y conviene reservar?
@@ -20,7 +20,7 @@ faq:
 
 ## Por qué ir
 
-La oferta gastronómica de Ubud se inclina fuertemente hacia los warungs balineses, los cafés de comida cruda y los locales de brunch aptos para Instagram, así que un puesto dedicado a la comida callejera india destaca por sí solo. CHAI OF THE TIGER se centra en lo que realmente comerías en un carrito callejero de Mumbai o Delhi — chaat, rolls, chutneys y un auténtico masala chai — en lugar de una versión diluida y aburguesada de la cocina india pensada para turistas.
+La oferta gastronómica de Ubud se inclina fuertemente hacia los warungs balineses, los cafés de comida cruda y los locales de brunch aptos para Instagram, así que un puesto dedicado a la comida callejera india destaca por sí solo. CHAI OF THE TIGER se centra en lo que realmente comerías en un carrito callejero de Mumbai o Delhi (chaat, rolls, chutneys y un auténtico masala chai) en lugar de una versión diluida y aburguesada de la cocina india pensada para turistas.
 
 Con una calificación de 4.6 en casi 800 reseñas, ha construido una clientela fiel mientras se mantiene fuera del radar en comparación con los restaurantes de mayor renombre de Ubud, lo que se traduce en menos esperas y un ritmo más relajado que en los locales más famosos de la ciudad.
 
@@ -44,7 +44,7 @@ Como los asientos en locales de estilo callejero suelen ser limitados e informal
 
 ## Cómo visitarlo como un local
 
-Trátalo como un lugar informal y de rotación rápida, no como una experiencia de restaurante para sentarse con calma — pide en el mostrador o desde un menú breve en la mesa, espera que la comida llegue rápido y no te demores con un solo chai si hay gente esperando detrás. El efectivo sigue siendo un respaldo seguro incluso donde se aceptan tarjetas o pagos móviles QRIS, ya que las cocinas pequeñas en calles residenciales pueden tener problemas de conectividad.
+Trátalo como un lugar informal y de rotación rápida, no como una experiencia de restaurante para sentarse con calma. Pide en el mostrador o desde un menú breve en la mesa, espera que la comida llegue rápido y no te demores con un solo chai si hay gente esperando detrás. El efectivo sigue siendo un respaldo seguro incluso donde se aceptan tarjetas o pagos móviles QRIS, ya que las cocinas pequeñas en calles residenciales pueden tener problemas de conectividad.
 
 Dejar propina no es una costumbre muy arraigada en los locales informales de Bali; redondear la cuenta o dejar el cambio pequeño se agradece, pero no se espera. El error más común de los visitantes es presentarse esperando una carta completa de restaurante del norte de la India con salsas espesas — ven, en cambio, por los sabores más marcados e intensos de los tentempiés callejeros, y pide en pequeñas rondas en lugar de un solo plato grande.
 

@@ -1,6 +1,6 @@
 ---
 title: "Old Rabati: Akhaltsikhe Travel Guide (4.7★)"
-description: "Old Rabati is a restaurant at Tsikhisdziri 6 in Akhaltsikhe's Rabati quarter, on the street that runs along the foot of Rabati Castle. 4.7★ (636 reviews) — what visitors say, hours, and tips."
+description: Old Rabati is a restaurant at Tsikhisdziri 6 in Akhaltsikhe's Rabati quarter, on the street that runs along the foot of Rabati Castle. 4.7★ (636 reviews). What visitors say, hours, and tips.
 country: "Georgia"
 region: "Akhaltsikhe"
 category: "attraction"

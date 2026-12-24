@@ -12,6 +12,7 @@ import { reflow } from '../../src/lib/paragraphs.mjs';
 import { FUTURE_PROMISE, FABRICATED_AVAILABILITY, ADVICE_IMPERATIVE } from '../../src/lib/ended-event-claims.mjs';
 import { upcomingPastTense, endedPresentTense, splitSentences } from './invented-outcomes.mjs';
 import { fixWeekdays } from './weekday-date.mjs';
+import { dashBody, dashLine } from './dash-prose.mjs';
 import { unstar } from './stray-asterisks.mjs';
 
 const MODEL = process.env.WRITER_MODEL || 'claude-opus-5-5';
@@ -501,9 +502,10 @@ export async function writeArticle({ apiKey, title, region, country, category, f
     if (fixed !== s) console.log('  (event draft had the wrong weekday next to its date - put right from the calendar)');
     return fixed;
   };
+  // The prompt bans the long dash and holds almost always; this is the rest.
   return {
-    quickAnswer: unstar(day(out.quickAnswer ?? '')), // plain text on the page
-    body: day(body),
-    faq: Array.isArray(out.faq) ? out.faq.slice(0, 6).map((x) => (typeof x?.a === 'string' ? { ...x, q: unstar(x.q), a: unstar(day(x.a)) } : x)) : [],
+    quickAnswer: dashLine(unstar(day(out.quickAnswer ?? '')), 'en'), // plain text on the page
+    body: dashBody(day(body), 'en'),
+    faq: Array.isArray(out.faq) ? out.faq.slice(0, 6).map((x) => (typeof x?.a === 'string' ? { ...x, q: unstar(x.q), a: dashLine(unstar(day(x.a)), 'en') } : x)) : [],
   };
 }

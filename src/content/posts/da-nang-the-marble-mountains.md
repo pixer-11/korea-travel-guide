@@ -76,29 +76,15 @@ quickAnswer: >-
   steps.
 faq:
   - q: How do I get to the Marble Mountains from Da Nang or Hoi An?
-    a: >-
-      By taxi, Grab, or rented motorbike — it's about a 20-minute drive from
-      central Da Nang and 15-20 minutes from Hoi An Ancient Town along the
-      coastal road.
+    a: By taxi, Grab, or rented motorbike. It's about a 20-minute drive from central Da Nang and 15-20 minutes from Hoi An Ancient Town along the coastal road.
   - q: How long should I plan to spend there?
-    a: >-
-      Most visitors need 2-3 hours to walk the cave and pagoda loop on Thuy Son
-      at a relaxed pace, including photo stops at the viewing platforms.
-  - q: 'Is there an elevator, or do I have to climb?'
-    a: >-
-      Both options exist — you can walk 156 stone steps up Thuy Son or pay a
-      small additional fee to take an elevator most of the way, which many
-      visitors prefer in the heat.
+    a: Most visitors need 2-3 hours to walk the cave and pagoda loop on Thuy Son at a relaxed pace, including photo stops at the viewing platforms.
+  - q: Is there an elevator, or do I have to climb?
+    a: Both options exist. You can walk 156 stone steps up Thuy Son or pay a small additional fee to take an elevator most of the way, which many visitors prefer in the heat.
   - q: What's the best time of day or year to visit?
-    a: >-
-      Early morning or late afternoon avoids the heat and tour-bus crowds; the
-      dry season from roughly February to August offers safer, less slippery
-      footing in the caves.
+    a: Early morning or late afternoon avoids the heat and tour-bus crowds; the dry season from roughly February to August offers safer, less slippery footing in the caves.
   - q: What else is nearby worth combining with this visit?
-    a: >-
-      Non Nuoc Beach and My Khe Beach are minutes away for a post-hike swim, and
-      the marble-carving shops in Non Nuoc village at the mountain's base make
-      for an easy browse.
+    a: Non Nuoc Beach and My Khe Beach are minutes away for a post-hike swim, and the marble-carving shops in Non Nuoc village at the mountain's base make for an easy browse.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-02'

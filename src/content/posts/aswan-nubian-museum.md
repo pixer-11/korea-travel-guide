@@ -1,6 +1,6 @@
 ---
 title: "Nubian Museum: Aswan Travel Guide (4.6★)"
-description: "The Nubian Museum in Aswan sits on the hillside above the Corniche, near the Old Cataract Hotel. 4.6★ (4,276 reviews) — what visitors say, hours, and tips."
+description: The Nubian Museum in Aswan sits on the hillside above the Corniche, near the Old Cataract Hotel. 4.6★ (4,276 reviews). What visitors say, hours, and tips.
 country: "Egypt"
 region: "Aswan"
 category: "attraction"

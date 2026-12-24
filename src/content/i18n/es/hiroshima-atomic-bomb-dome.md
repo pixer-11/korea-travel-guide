@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: hiroshima-atomic-bomb-dome
-srcHash: '18cbefda8a75'
+srcHash: '3ef036ab26d7'
 title: 'Cúpula de la Bomba Atómica: Guía de viaje de Hiroshima'
-description: La Cúpula de la Bomba Atómica se encuentra a orillas del río Motoyasu, en el barrio de Naka, a dos minutos a pie del Parque Memorial de la Paz — ve a primera hora de la mañana o justo antes del atardecer.
-quickAnswer: La Cúpula de la Bomba Atómica se encuentra a orillas del río Motoyasu (Motoyasu River), en el barrio de Naka (Naka Ward), a dos minutos a pie del Parque Memorial de la Paz (Peace Memorial Park) — ve a primera hora de la mañana o justo antes del atardecer para evitar aglomeraciones y disfrutar de mejor luz. La visita exterior es gratuita (no se puede acceder al interior), y la mayoría de los visitantes dedica entre 15 y 30 minutos a la Cúpula antes de continuar hacia el Parque y el Museo Memorial de la Paz. La parada más cercana es la parada de tranvía Genbaku Dome-mae, justo al otro lado del río.
+description: La Cúpula de la Bomba Atómica se encuentra a orillas del río Motoyasu, en el barrio de Naka, a dos minutos a pie del Parque Memorial de la Paz. Ve a primera hora de la mañana o justo antes del atardecer.
+quickAnswer: La Cúpula de la Bomba Atómica se encuentra a orillas del río Motoyasu (Motoyasu River), en el barrio de Naka (Naka Ward), a dos minutos a pie del Parque Memorial de la Paz (Peace Memorial Park). Ve a primera hora de la mañana o justo antes del atardecer para evitar aglomeraciones y disfrutar de mejor luz. La visita exterior es gratuita (no se puede acceder al interior), y la mayoría de los visitantes dedica entre 15 y 30 minutos a la Cúpula antes de continuar hacia el Parque y el Museo Memorial de la Paz. La parada más cercana es la parada de tranvía Genbaku Dome-mae, justo al otro lado del río.
 faq:
   - q: ¿Se puede entrar en la Cúpula de la Bomba Atómica?
     a: No. La estructura está vallada y solo puede observarse desde el camino que la rodea y desde la orilla opuesta del río; la entrada está prohibida para preservar la ruina.
@@ -26,7 +26,7 @@ Desde entonces se ha dejado deliberadamente intacto —sin restauración, solo c
 
 ## Cómo llegar
 
-La Cúpula se encuentra en 1-chōme-1-10 Ōtemachi, en el barrio de Naka (Naka Ward), justo en la orilla este del río Motoyasu. La forma más sencilla de llegar es en tranvía —la icónica red de tranvías eléctricos de Hiroshima, que sigue en funcionamiento. Toma cualquier tranvía en dirección a las líneas de Hiroshima Station/Eba/Hatchobori y bájate en la parada Genbaku Dome-mae, que queda justo enfrente de la ruina, al otro lado del río.
+La Cúpula se encuentra en 1-chōme-1-10 Ōtemachi, en el barrio de Naka (Naka Ward), justo en la orilla este del río Motoyasu. La forma más sencilla de llegar es en tranvía: la icónica red de tranvías eléctricos de Hiroshima, que sigue en funcionamiento. Toma cualquier tranvía en dirección a las líneas de Hiroshima Station/Eba/Hatchobori y bájate en la parada Genbaku Dome-mae, que queda justo enfrente de la ruina, al otro lado del río.
 
 Desde la estación de Hiroshima (Hiroshima Station), el trayecto en tranvía dura unos 15 minutos. Si vienes a pie desde el Parque Memorial de la Paz (Peace Memorial Park), cruzando el puente Motoyasu-gawa Peace Bridge o el puente Motoyasu, son 5 minutos caminando. La red de autobuses de Hiroshima y las bicicletas de alquiler (muchos hoteles y la estación tienen estaciones de bike-share) también llegan fácilmente a la zona. No hay estacionamiento propio en el lugar, por lo que ir en coche es la opción menos conveniente.
 
@@ -36,7 +36,7 @@ No se puede acceder al interior —la estructura está vallada por motivos de pr
 
 Placas alrededor del sitio (en japonés e inglés) explican la función original del edificio como sala de exhibición de la industria y los productos locales. Calcula entre 15 y 30 minutos en la Cúpula en sí, pero combínala con el adyacente Parque Memorial de la Paz, hogar del Monumento a la Paz de los Niños, la Llama de la Paz y el Cenotafio para las Víctimas de la Bomba Atómica, todos conectados por caminos sombreados.
 
-El Museo Memorial de la Paz de Hiroshima se encuentra en el extremo sur del parque y merece entre 1 y 2 horas para obtener contexto histórico —muchos visitantes van primero al museo y luego a la Cúpula, para terminar la visita en la propia ruina.
+El Museo Memorial de la Paz de Hiroshima se encuentra en el extremo sur del parque y merece entre 1 y 2 horas para obtener contexto histórico. Muchos visitantes van primero al museo y luego a la Cúpula, para terminar la visita en la propia ruina.
 
 ## Cuándo ir
 

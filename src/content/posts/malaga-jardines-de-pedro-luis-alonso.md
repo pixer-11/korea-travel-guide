@@ -1,10 +1,6 @@
 ---
 title: 'Jardines de Pedro Luis Alonso: Malaga Travel Guide (4.5★)'
-description: >-
-  Jardines de Pedro Luis Alonso sits right by Málaga's Ayuntamiento (city hall)
-  in the Distrito Centro, a small, formal garden of clipped hedges, rose beds
-  and a lily pond that's open 24 hours and free to enter. 4.5★ (1,471 reviews) —
-  what visitors say, hours, and tips.
+description: Jardines de Pedro Luis Alonso sits right by Málaga's Ayuntamiento (city hall) in the Distrito Centro, a small, formal garden of clipped hedges, rose beds and a lily pond that's open 24 hours and free to enter. 4.5★ (1,471 reviews). What visitors say, hours, and tips.
 country: Spain
 region: Malaga
 category: attraction

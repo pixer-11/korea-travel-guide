@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: fremantle-esplanade-park
-srcHash: 'e2fdcf00d1c5'
+srcHash: '4badec07efa1'
 title: 弗里曼特尔滨海公园（Esplanade Park）旅行指南（4.5★）
 description: 滨海公园位于弗里曼特尔的Marine Terrace，夹在市中心与渔船港之间，大片草坪上高大的诺福克岛松投下浓荫，园内还有观景摩天轮、儿童游乐场和咖啡馆。评分4.5★（2,729条评价），游客口碑、开放时间与游玩贴士一网打尽。
 quickAnswer: 滨海公园（Esplanade Park）位于弗里曼特尔的Marine Terrace，夹在市中心与渔船港（Fishing Boat Harbour）之间。大片草坪上，高大的诺福克岛松投下浓荫，园内还有观景摩天轮、儿童游乐场和咖啡馆。谷歌目前显示公园24小时开放。逛公园本身留出一小时即可；如果顺路去巴瑟斯海滩和渔船港，就要多留些时间。

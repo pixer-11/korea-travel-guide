@@ -1,9 +1,6 @@
 ---
 title: 'Jonker Street Night Market: Malacca Travel Guide (4.3★)'
-description: >-
-  Jonker Street Night Market fills Jalan Hang Jebat in Malacca's old Chinatown
-  every Friday, Saturday and Sunday from 6pm to midnight, and it's closed Monday
-  to Thursday. 4.3★ (31,800 reviews) — what visitors say, hours, and tips.
+description: Jonker Street Night Market fills Jalan Hang Jebat in Malacca's old Chinatown every Friday, Saturday and Sunday from 6pm to midnight, and it's closed Monday to Thursday. 4.3★ (31,800 reviews). What visitors say, hours, and tips.
 country: Malaysia
 region: Malacca
 category: hidden-gem

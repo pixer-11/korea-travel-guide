@@ -1,9 +1,6 @@
 ---
 title: 'Lou Mitchell''s: Where to Eat in Chicago (4.6★)'
-description: >-
-  Lou Mitchell's is a breakfast and lunch diner at 565 W Jackson Blvd in
-  Chicago's West Loop, serving since 1923 and a short walk from Union Station.
-  4.6★ (4,991 reviews) — what visitors say, hours, and tips.
+description: Lou Mitchell's is a breakfast and lunch diner at 565 W Jackson Blvd in Chicago's West Loop, serving since 1923 and a short walk from Union Station. 4.6★ (4,991 reviews). What visitors say, hours, and tips.
 country: United States
 region: Chicago
 category: restaurant

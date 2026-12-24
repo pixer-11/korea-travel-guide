@@ -1,6 +1,6 @@
 ---
 title: "Chinatown: Sydney Travel Guide (4.3★)"
-description: "Chinatown Sydney centres on Dixon Street in Haymarket, a pedestrian strip of restaurants, bakeries and shops between paifang gates, a short walk from Central Station and Darling Harbour. 4.3★ (7,926 reviews) — what visitors say, hours, and tips."
+description: Chinatown Sydney centres on Dixon Street in Haymarket, a pedestrian strip of restaurants, bakeries and shops between paifang gates, a short walk from Central Station and Darling Harbour. 4.3★ (7,926 reviews). What visitors say, hours, and tips.
 country: "Australia"
 region: "Sydney"
 category: "hidden-gem"

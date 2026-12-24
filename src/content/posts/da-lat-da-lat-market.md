@@ -1,6 +1,6 @@
 ---
 title: "Da Lat Market: Travel Guide (4.5★)"
-description: "Da Lat Market (Chợ Đà Lạt) sits at 24 Nguyễn Thị Minh Khai in central Da Lat's Xuân Hương ward, a short walk uphill from Xuan Huong Lake. 4.5★ (1,697 reviews) — what visitors say, hours, and tips."
+description: Da Lat Market (Chợ Đà Lạt) sits at 24 Nguyễn Thị Minh Khai in central Da Lat's Xuân Hương ward, a short walk uphill from Xuan Huong Lake. 4.5★ (1,697 reviews). What visitors say, hours, and tips.
 country: "Vietnam"
 region: "Da Lat"
 category: "hidden-gem"

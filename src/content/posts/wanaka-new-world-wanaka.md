@@ -1,6 +1,6 @@
 ---
 title: "New World Wānaka: Wanaka Travel Guide (4.1★)"
-description: "New World Wānaka is the big full-service supermarket at 20 Dunmore Street in central Wanaka, a short walk up from the Lake Wānaka waterfront. 4.1★ (2,049 reviews) — what visitors say, hours, and tips."
+description: New World Wānaka is the big full-service supermarket at 20 Dunmore Street in central Wanaka, a short walk up from the Lake Wānaka waterfront. 4.1★ (2,049 reviews). What visitors say, hours, and tips.
 country: "New Zealand"
 region: "Wanaka"
 category: "hidden-gem"

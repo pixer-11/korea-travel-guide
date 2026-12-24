@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: sheung-wan-lugard-road-lookout
-srcHash: '2ca2a969d397'
+srcHash: '4aebc8c8c02b'
 title: 'Mirador de Lugard Road: guía de viaje de Sheung Wan (4.7★)'
 description: En el Pico Victoria, a unos 1,300 pies de altura, el mirador de Lugard Road ofrece desde su barandilla una vista de Sheung Wan, Central y el puerto. Con 4.7★ (2,494 reseñas), le contamos qué opinan los visitantes, el horario y algunos consejos.
 quickAnswer: A unos 1,300 pies de altura en el Pico Victoria (Victoria Peak), el mirador de Lugard Road (Lugard Road Lookout) es un balcón con barandilla desde el que se domina Sheung Wan, Central y el puerto. Desde la Peak Tower se llega en 15–20 minutos por un camino llano. La entrada es gratuita y, según Google, abre las 24 horas. Lo ideal es acudir al anochecer un día laborable o en una tarde despejada de otoño. Conviene evitar los fines de semana entre las 8am–9am, las 11am–2pm y las 9pm–10pm, que suelen ser las horas de mayor afluencia.

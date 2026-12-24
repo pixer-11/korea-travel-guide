@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: clarke-quay-boat-quay
-srcHash: 'fb4e779ed7a2'
+srcHash: '312b56d4e96e'
 title: 'Boat Quay: guía de viaje de Clarke Quay (4.5★)'
 description: 'A orillas del río Singapur, en su margen sur, Boat Quay reúne una hilera de casas-tienda restauradas, a pocos pasos río abajo de Clarke Quay y junto a la estación de MRT Raffles Place. 4.5★ (5,169 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: A orillas del río Singapur, en su margen sur, Boat Quay reúne una hilera de casas-tienda restauradas, a pocos pasos río abajo de Clarke Quay y junto a la estación de MRT Raffles Place. El paseo está abierto a cualquier hora del día y de la noche. Los momentos de mayor calma van de 7am a 9am entre semana y de 7am a 2pm los fines de semana; la mayor afluencia se concentra en las noches de fin de semana, de 6pm a 11pm.

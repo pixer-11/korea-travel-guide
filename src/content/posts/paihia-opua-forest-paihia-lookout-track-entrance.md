@@ -1,6 +1,6 @@
 ---
 title: "Opua Forest Paihia Lookout Track Entrance: Travel Guide"
-description: "The Opua Forest Paihia Lookout Track Entrance is at 76 School Road in Paihia, an easy walk up from the Bay of Islands waterfront. 4.5★ (187 reviews) — what visitors say, hours, and tips."
+description: The Opua Forest Paihia Lookout Track Entrance is at 76 School Road in Paihia, an easy walk up from the Bay of Islands waterfront. 4.5★ (187 reviews). What visitors say, hours, and tips.
 country: "New Zealand"
 region: "Paihia"
 category: "attraction"

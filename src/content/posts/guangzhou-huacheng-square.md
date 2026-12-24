@@ -49,27 +49,15 @@ quickAnswer: >-
   3.
 faq:
   - q: Is there an entrance fee for Huacheng Square?
-    a: >-
-      No — it's a free, open public plaza with no gate or set opening hours, so
-      you can walk through any time of day.
+    a: No, it's a free, open public plaza with no gate or set opening hours, so you can walk through any time of day.
   - q: How do I get to Huacheng Square by metro?
-    a: >-
-      Take Guangzhou Metro Line 3 to Zhujiang New Town or Gymnasium station;
-      both exits put you within a short walk of the square.
+    a: Take Guangzhou Metro Line 3 to Zhujiang New Town or Gymnasium station; both exits put you within a short walk of the square.
   - q: How much time should I budget for a visit?
-    a: >-
-      30–45 minutes if you're passing through to nearby sights, up to an hour if
-      you want to sit, photograph the Opera House, or wait for evening lights.
+    a: 30–45 minutes if you're passing through to nearby sights, up to an hour if you want to sit, photograph the Opera House, or wait for evening lights.
   - q: What's the best time of day to visit?
-    a: >-
-      Late afternoon to early evening, when the heat breaks and the surrounding
-      towers and Canton Tower across the river begin lighting up; summer midday
-      can be very hot with little shade.
+    a: Late afternoon to early evening, when the heat breaks and the surrounding towers and Canton Tower across the river begin lighting up; summer midday can be very hot with little shade.
   - q: What else can I combine it with nearby?
-    a: >-
-      The Guangzhou Opera House, Guangdong Museum, and Guangzhou Library sit
-      right at its edges, and the Canton Tower is a short walk across the Pearl
-      River.
+    a: The Guangzhou Opera House, Guangdong Museum, and Guangzhou Library sit right at its edges, and the Canton Tower is a short walk across the Pearl River.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-04'

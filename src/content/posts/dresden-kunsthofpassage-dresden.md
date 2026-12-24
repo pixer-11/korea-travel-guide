@@ -1,9 +1,6 @@
 ---
 title: 'Kunsthofpassage: Dresden Travel Guide (4.6★)'
-description: >-
-  The Kunsthofpassage in Dresden's Äußere Neustadt is a chain of five themed,
-  artist-designed courtyards between Görlitzer Straße and Alaunstraße. 4.6★
-  (7,781 reviews) — what visitors say, hours, and tips.
+description: The Kunsthofpassage in Dresden's Äußere Neustadt is a chain of five themed, artist-designed courtyards between Görlitzer Straße and Alaunstraße. 4.6★ (7,781 reviews). What visitors say, hours, and tips.
 country: Germany
 region: Dresden
 category: hidden-gem

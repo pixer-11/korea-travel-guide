@@ -1,10 +1,6 @@
 ---
 title: 'Merlion Park: Singapore Travel Guide (4.6★)'
-description: >-
-  Merlion Park sits right on Singapore's Marina Bay waterfront, open 24 hours,
-  and the quietest window to see the 70-ton Merlion statue without a crowd is
-  7am–9am on weekdays or 7am–8am on weekends. 4.6★ (77,484 reviews) — what
-  visitors say, hours, and tips.
+description: Merlion Park sits right on Singapore's Marina Bay waterfront, open 24 hours, and the quietest window to see the 70-ton Merlion statue without a crowd is 7am–9am on weekdays or 7am–8am on weekends. 4.6★ (77,484 reviews). What visitors say, hours, and tips.
 country: Singapore
 region: Singapore
 category: attraction

@@ -1,9 +1,6 @@
 ---
 title: 'Shakespeare and Company: Paris Travel Guide (4.6★)'
-description: >-
-  Shakespeare and Company is the English-language bookshop at 37 Rue de la
-  Bûcherie in Paris's 5th arrondissement, on the Left Bank facing Notre-Dame
-  across the Seine. 4.6★ (26,124 reviews) — what visitors say, hours, and tips.
+description: Shakespeare and Company is the English-language bookshop at 37 Rue de la Bûcherie in Paris's 5th arrondissement, on the Left Bank facing Notre-Dame across the Seine. 4.6★ (26,124 reviews). What visitors say, hours, and tips.
 country: France
 region: Paris
 category: hidden-gem

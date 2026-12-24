@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: istanbul-kinu-cafe
-srcHash: '813549037fe3'
+srcHash: 'c80c63e11aef'
 title: 'kinu café: guía de viaje de Estambul'
-description: 'Todo sobre kinu café, el nuevo local de moda en Estambul (Turquía): qué es, dónde se encuentra y cómo visitarlo.'
+description: Inaugurado en abril de 2026 en Beyoğlu (Estambul), kinu café sirve exclusivamente matcha en un interior de inspiración minimalista japonesa firmado por el estudio de diseño KUD.
 quickAnswer: Inaugurado en abril de 2026 en Beyoğlu (Estambul), kinu café sirve exclusivamente matcha en un interior de inspiración minimalista japonesa firmado por el estudio de diseño KUD. Lo gestiona la plataforma de estilo de vida Illusory Superiority y en poco tiempo se ha convertido en punto de encuentro para el público de matcha, cada vez más numeroso en la ciudad. Si quiere sentarse sin esperar, acuda una mañana entre semana, y antes de ir compruebe el horario vigente y si hace falta reservar.
 faq:
   - q: ¿Dónde se encuentra exactamente kinu café?

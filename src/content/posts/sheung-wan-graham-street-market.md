@@ -1,9 +1,6 @@
 ---
 title: 'Graham Street Market: Central Travel Guide (4.2★)'
-description: >-
-  Graham Street Market is a working street market strung along Graham Street and
-  Gage Street in Sheung Wan/Central, open daily 8am–6pm. 4.2★ (128 reviews) —
-  what visitors say, hours, and tips.
+description: Graham Street Market is a working street market strung along Graham Street and Gage Street in Sheung Wan/Central, open daily 8am–6pm. 4.2★ (128 reviews). What visitors say, hours, and tips.
 country: Hong Kong
 region: Central
 category: hidden-gem
@@ -56,13 +53,7 @@ place:
 tags:
   - central
   - local market
-quickAnswer: >-
-  Graham Street Market is a working street market strung along Graham Street and
-  Gage Street in Sheung Wan/Central, open daily 8am–6pm. Go for the produce
-  stalls, wet-market butchers, and dried-goods shops rather than a checklist of
-  sights — weekends are calmer at 1pm–2pm and 3pm–6pm, while 8am–1pm draws the
-  heaviest crowds. Budget 30–45 minutes, and pair it with a wander into nearby
-  Tai Ping Shan Street.
+quickAnswer: Graham Street Market is a working street market strung along Graham Street and Gage Street in Sheung Wan/Central, open daily 8am–6pm. Go for the produce stalls, wet-market butchers, and dried-goods shops rather than a checklist of sights. Weekends are calmer at 1pm–2pm and 3pm–6pm, while 8am–1pm draws the heaviest crowds. Budget 30–45 minutes, and pair it with a wander into nearby Tai Ping Shan Street.
 faq:
   - q: How do I get to Graham Street Market?
     a: >-

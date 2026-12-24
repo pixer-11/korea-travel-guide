@@ -1,9 +1,6 @@
 ---
 title: 'Zhangjiajie Glass Bridge: Travel Guide (4.6★)'
-description: >-
-  The Zhangjiajie Glass Bridge spans Zhangjiajie Grand Canyon in Wulingyuan
-  District, hanging roughly 300 meters above the canyon floor with a see-through
-  glass walkway. 4.6★ (3,178 reviews) — what visitors say, hours, and tips.
+description: The Zhangjiajie Glass Bridge spans Zhangjiajie Grand Canyon in Wulingyuan District, hanging roughly 300 meters above the canyon floor with a see-through glass walkway. 4.6★ (3,178 reviews). What visitors say, hours, and tips.
 country: China
 region: Zhangjiajie
 category: hidden-gem

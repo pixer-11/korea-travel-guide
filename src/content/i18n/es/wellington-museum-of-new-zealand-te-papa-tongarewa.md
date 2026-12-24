@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: wellington-museum-of-new-zealand-te-papa-tongarewa
-srcHash: '01f910095be0'
+srcHash: '41448fcc19c2'
 title: 'Museo de Nueva Zelanda Te Papa Tongarewa: guía de viaje de Wellington'
 description: En pleno paseo marítimo de Wellington, en el 55 de Cable Street (Te Aro), se encuentra el Museo de Nueva Zelanda Te Papa Tongarewa, a unos 15 minutos a pie y sin cuestas desde la estación de ferrocarril. Con una valoración de 4.7★ (26,440 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
 quickAnswer: En pleno paseo marítimo de Wellington, en el 55 de Cable Street (Te Aro), se alza el Museo de Nueva Zelanda Te Papa Tongarewa. Desde la estación de ferrocarril de Wellington (Wellington Railway Station) se llega en unos 15 minutos a pie por terreno llano. Actualmente abre de 10am–6pm. Reserve entre tres y cuatro horas para ver el calamar colosal, el marae Rongomaraeroa y las galerías de Toi Art, y consulte en la web oficial el horario de este mes y las posibles tarifas.

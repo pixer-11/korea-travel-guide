@@ -1,10 +1,6 @@
 ---
 title: 'Blanton Museum of Art: Austin Travel Guide (4.7★)'
-description: >-
-  The Blanton Museum of Art sits on the University of Texas at Austin campus,
-  right at the corner of Martin Luther King Jr Blvd and Congress Avenue
-  downtown, and it's the state's largest university art museum. 4.7★ (3,830
-  reviews) — what visitors say, hours, and tips.
+description: The Blanton Museum of Art sits on the University of Texas at Austin campus, right at the corner of Martin Luther King Jr Blvd and Congress Avenue downtown, and it's the state's largest university art museum. 4.7★ (3,830 reviews). What visitors say, hours, and tips.
 country: United States
 region: Austin
 category: attraction

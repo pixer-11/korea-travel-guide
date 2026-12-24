@@ -1,6 +1,6 @@
 ---
 title: "Kobe Motomachi Shopping Street: Travel Guide (4.0★)"
-description: "Kobe Motomachi Shopping Street is a long covered arcade in Kobe's Chuo Ward, running west from Motomachi Station (JR and Hanshin) toward Kobe Station, with Nankinmachi Chinatown just a block south. 4.0★ (1,222 reviews) — what visitors say, hours, and tips."
+description: Kobe Motomachi Shopping Street is a long covered arcade in Kobe's Chuo Ward, running west from Motomachi Station (JR and Hanshin) toward Kobe Station, with Nankinmachi Chinatown just a block south. 4.0★ (1,222 reviews). What visitors say, hours, and tips.
 country: "Japan"
 region: "Kobe"
 category: "hidden-gem"

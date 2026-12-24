@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: varanasi-dashashwamedh-ghat
-srcHash: 'f7f746e554ba'
+srcHash: '418551db95b8'
 title: 'Dashashwamedh Ghat: guía de viaje de Benarés (4.6★)'
 description: 'El Dashashwamedh Ghat, el ghat principal de Benarés, se encuentra al final de Dashashwamedh Ghat Road, cerca de Godowlia. Abre las 24 horas y la entrada es gratuita. 4.6★ (72.575 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Dashashwamedh Ghat, el ghat principal de Benarés, se encuentra al final de Dashashwamedh Ghat Road, cerca de Godowlia. Abre las 24 horas y la entrada es gratuita. Conviene ir al amanecer para los paseos en barca y los rituales de baño, o al anochecer para la ceremonia del fuego conocida como Ganga Aarti; si no le gustan las aglomeraciones, evite el horario de 16:00 a 22:00 los fines de semana. Calcule entre 1 y 2 horas, más si añade un paseo en barca al amanecer.

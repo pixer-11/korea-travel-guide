@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tigre-sarmiento-house
-srcHash: '1b616b450212'
+srcHash: '3d625d9aade0'
 title: 'Casa de Sarmiento: guía de viaje de Tigre (4.5★)'
 description: En una isla del Delta del Tigre se encuentra la Casa de Sarmiento, un pequeño museo con una valoración de 4.5★ (1,378 reseñas). Aquí encontrará las opiniones de los visitantes, los horarios y algunos consejos.
 quickAnswer: En una isla del Delta del Tigre se encuentra la Casa de Sarmiento, un pequeño museo que conserva la cabaña ribereña de Domingo Faustino Sarmiento, presidente argentino del siglo XIX. Solo se llega en lancha de pasajeros desde la Estación Fluvial de Tigre. Por ahora abre de miércoles a domingo, de 10am a 6pm, y cierra lunes y martes. Conviene reservar media jornada y organizarla en función de los horarios de la lancha.

@@ -1,6 +1,6 @@
 ---
 title: 'Fashion Street: Mumbai Travel Guide (4.0★)'
-description: Fashion Street in Churchgate, Mumbai, is the stretch of roadside stalls opposite Bombay Gymkhana on New Marine Lines, open daily 10am–10pm. 4.0★ (43,183 reviews) — what visitors say, hours, and tips.
+description: Fashion Street in Churchgate, Mumbai, is the stretch of roadside stalls opposite Bombay Gymkhana on New Marine Lines, open daily 10am–10pm. 4.0★ (43,183 reviews). What visitors say, hours, and tips.
 country: India
 region: Mumbai
 category: hidden-gem

@@ -1,6 +1,6 @@
 ---
 title: 'Lina Anatolian Kitchen: Istanbul Travel Guide'
-description: 'Lina Anatolian Kitchen in Istanbul, Turkey — a new/trending spot: what it is, where it is, and how to visit.'
+description: Lina Anatolian Kitchen is a rooftop restaurant in Karaköy, Istanbul, set above The Maestro Hotel with open views over the Bosphorus.
 country: Turkey
 region: Istanbul
 category: trendy

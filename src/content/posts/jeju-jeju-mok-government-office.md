@@ -1,9 +1,6 @@
 ---
 title: 'Jeju-mok Government Office: Travel Guide (4.3★)'
-description: >-
-  The Jeju-mok Government Office sits at 13 Gwandeok-ro 7-gil in old Jeju City,
-  a short walk from Dongmun Market. 4.3★ (1,660 reviews) — what visitors say,
-  hours, and tips.
+description: The Jeju-mok Government Office sits at 13 Gwandeok-ro 7-gil in old Jeju City, a short walk from Dongmun Market. 4.3★ (1,660 reviews). What visitors say, hours, and tips.
 country: South Korea
 region: Jeju
 category: hidden-gem

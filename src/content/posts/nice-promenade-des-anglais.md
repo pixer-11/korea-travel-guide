@@ -44,30 +44,15 @@ quickAnswer: >-
   or half a day if you rent a bike and ride the whole length.
 faq:
   - q: How long does it take to walk the whole Promenade des Anglais?
-    a: >-
-      The full 7 km takes about 1.5–2 hours walking at a steady pace one-way;
-      most visitors instead walk a central 2-3 km stretch between the Old Town
-      and the Negresco (about 30-40 minutes) and use a bike or bus for the rest.
+    a: The full 7 km takes about 1.5–2 hours walking at a steady pace one-way; most visitors instead walk a central 2-3 km stretch between the Old Town and the Negresco (about 30-40 minutes) and use a bike or bus for the rest.
   - q: Is the Promenade des Anglais free to visit?
-    a: >-
-      Yes, the walkway itself is free and open 24/7. You only pay if you rent a
-      bike, use a beach club's loungers, or eat at seafront cafés — public beach
-      access along it is also free.
+    a: Yes, the walkway itself is free and open 24/7. You only pay if you rent a bike, use a beach club's loungers, or eat at seafront cafés. Public beach access along it is also free.
   - q: What's the nearest public transport stop?
-    a: >-
-      The T2 tram stop at Masséna sits about a 5-minute walk from the promenade,
-      and the same line connects directly to Nice-Ville train station and the
-      airport.
+    a: The T2 tram stop at Masséna sits about a 5-minute walk from the promenade, and the same line connects directly to Nice-Ville train station and the airport.
   - q: Can you cycle the Promenade des Anglais?
-    a: >-
-      Yes, a separated bike/skate lane runs its full length, and Vélo Bleu
-      bike-share docking stations are spaced along the route, making one-way
-      rides between the Old Town and the airport area easy.
+    a: Yes, a separated bike/skate lane runs its full length, and Vélo Bleu bike-share docking stations are spaced along the route, making one-way rides between the Old Town and the airport area easy.
   - q: What should I combine with a visit?
-    a: >-
-      Pair it with Vieux Nice and the Cours Saleya market at the eastern end, or
-      walk inland via the Promenade du Paillon gardens toward the Musée Matisse
-      in Cimiez.
+    a: Pair it with Vieux Nice and the Cours Saleya market at the eastern end, or walk inland via the Promenade du Paillon gardens toward the Musée Matisse in Cimiez.
 aiGenerated: true
 draft: false
 updatedDate: '2026-09-26'

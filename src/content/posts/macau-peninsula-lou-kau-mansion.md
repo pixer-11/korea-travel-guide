@@ -1,6 +1,6 @@
 ---
 title: "Lou Kau Mansion: Macau Peninsula Travel Guide (4.1★)"
-description: "Lou Kau Mansion is a preserved Chinese merchant's house from around 1889 at 7 Travessa da Sé, a short walk from Senado Square on the Macau Peninsula. 4.1★ (674 reviews) — what visitors say, hours, and tips."
+description: Lou Kau Mansion is a preserved Chinese merchant's house from around 1889 at 7 Travessa da Sé, a short walk from Senado Square on the Macau Peninsula. 4.1★ (674 reviews). What visitors say, hours, and tips.
 country: "Macau"
 region: "Macau Peninsula"
 category: "hidden-gem"

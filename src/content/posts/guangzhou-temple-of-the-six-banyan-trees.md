@@ -1,9 +1,6 @@
 ---
 title: 'Temple of the Six Banyan Trees: Guangzhou Travel Guide'
-description: >-
-  The Temple of the Six Banyan Trees is a working Buddhist temple in central
-  Guangzhou, famous for its nine-story, flower-shaped Flower Pagoda (Hua Ta).
-  4.6★ (875 reviews) — what visitors say, hours, and tips.
+description: The Temple of the Six Banyan Trees is a working Buddhist temple in central Guangzhou, famous for its nine-story, flower-shaped Flower Pagoda (Hua Ta). 4.6★ (875 reviews). What visitors say, hours, and tips.
 country: China
 region: Guangzhou
 category: attraction
@@ -42,13 +39,7 @@ place:
 tags:
   - guangzhou
   - historic site
-quickAnswer: >-
-  The Temple of the Six Banyan Trees is a working Buddhist temple in central
-  Guangzhou, famous for its nine-story, flower-shaped Flower Pagoda (Hua Ta).
-  It's open daily 8am–5pm, and since it sees far fewer foreign visitors than
-  Chen Clan Ancestral Hall or Guangxiao Temple, you can usually wander the
-  courtyards without crowds — arrive on a weekday morning for the quietest, most
-  contemplative visit.
+quickAnswer: The Temple of the Six Banyan Trees is a working Buddhist temple in central Guangzhou, famous for its nine-story, flower-shaped Flower Pagoda (Hua Ta). It's open daily 8am–5pm, and since it sees far fewer foreign visitors than Chen Clan Ancestral Hall or Guangxiao Temple, you can usually wander the courtyards without crowds. Arrive on a weekday morning for the quietest, most contemplative visit.
 faq:
   - q: How much time should I budget for the Temple of the Six Banyan Trees?
     a: >-

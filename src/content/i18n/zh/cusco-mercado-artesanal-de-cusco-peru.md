@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: cusco-mercado-artesanal-de-cusco-peru
-srcHash: 'd197bb08efe5'
+srcHash: '36810d66f55a'
 title: 库斯科手工艺品市场（MERCADO ARTESANAL DE CUSCO PERÚ）旅行指南（4.4★）
 description: 库斯科手工艺品市场（MERCADO ARTESANAL DE CUSCO PERÚ）位于库斯科太阳大道下段的Av. El Sol 1226，从武器广场一路下坡步行约15–20分钟即到。评分4.4★（552条评价），本文汇总游客评价、营业时间和实用贴士。
 quickAnswer: 库斯科手工艺品市场（MERCADO ARTESANAL DE CUSCO PERÚ）坐落在库斯科太阳大道（Avenida El Sol）下段，地址为Av. El Sol 1226，从武器广场（Plaza de Armas）一路下坡步行约15–20分钟即到。市场目前每天早上8点–晚上8点营业，上午去或傍晚前顺路逛逛都很方便。比起主广场周边的店铺，这里清静得多，挑选羊驼毛制品、纺织品和纪念品时可以从容比较。

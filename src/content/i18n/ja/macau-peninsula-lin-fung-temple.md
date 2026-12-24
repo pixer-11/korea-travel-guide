@@ -1,7 +1,7 @@
 ---
 lang: ja
 slug: macau-peninsula-lin-fung-temple
-srcHash: '9604ea348702'
+srcHash: 'fe1807110311'
 title: 蓮峰廟（Lin Fung Temple）：マカオ半島の観光ガイド（4.2★）
 description: マカオ半島北部の提督馬路（Avenida do Almirante Lacerda）に建つ蓮峰廟は、国境ゲートの関閘（Portas do Cerco）から歩いてすぐの場所にあり、毎日午前7時から午後5時まで開いています。評価は4.2★（142件のレビュー）です。訪れた人の声、開門時間、見学のコツをまとめました。
 quickAnswer: 蓮峰廟はマカオ半島北部の提督馬路（Avenida do Almirante Lacerda）沿いにあります。国境ゲートの関閘（Portas do Cerco）から歩いてすぐで、開門時間は毎日午前7時から午後5時までです。人が少ないのは、平日なら午前7時から8時、週末なら午前7時から9時です。所要時間は45分から1時間ほどですが、隣の林則徐の記念館にも寄るならもう少し長めにみておきましょう。

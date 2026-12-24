@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: gold-coast-burleigh-head-national-park
-srcHash: 'a6409c0ab599'
+srcHash: 'fba5fd97014a'
 title: 'Parque Nacional Burleigh Head: guía de viaje de la Gold Coast (4.8★)'
 description: En el promontorio que cierra por el sur Burleigh Heads, en la Gold Coast, se encuentra el Parque Nacional Burleigh Head, con acceso desde Goodwin Terrace. Tiene una valoración de 4.8★ (4,008 reseñas). Aquí encontrará las opiniones de los visitantes, los horarios y algunos consejos.
 quickAnswer: El Parque Nacional Burleigh Head ocupa el promontorio del extremo sur de Burleigh Heads, en la Gold Coast, y se accede a él desde Goodwin Terrace. Abre las 24 horas, pero los fines de semana hay mucha gente entre las 8am–7pm, así que es mejor elegir un día laborable. La franja más tranquila prevista es la de 9pm–11pm entre semana, más adecuada para un paseo corto que para el recorrido completo.

@@ -1,6 +1,6 @@
 ---
 title: 'Corvino: Where to Eat in Istanbul'
-description: 'Corvino in Istanbul, Turkey — a new/trending spot: what it is, where it is, and how to visit.'
+description: Corvino is a newly opened Italian restaurant in Suadiye, on Istanbul's Asian side, built around a daily house bakery that turns out its own bread, tiramisu and cannoli.
 country: Turkey
 region: Istanbul
 category: restaurant

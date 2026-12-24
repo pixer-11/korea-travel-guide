@@ -1,9 +1,6 @@
 ---
 title: 'Hallim Park: Jeju Travel Guide (4.4★)'
-description: >-
-  Hallim Park on Jeju's west coast packs two lava caves, subtropical gardens, a
-  small zoo and a folk village into one walkable site — plan on 2 to 3 hours.
-  4.4★ (6,252 reviews) — what visitors say, hours, and tips.
+description: Hallim Park on Jeju's west coast packs two lava caves, subtropical gardens, a small zoo and a folk village into one walkable site. Plan on 2 to 3 hours. 4.4★ (6,252 reviews). What visitors say, hours, and tips.
 country: South Korea
 region: Jeju
 category: attraction
@@ -61,34 +58,18 @@ place:
 tags:
   - jeju
   - park
-quickAnswer: >-
-  Hallim Park on Jeju's west coast packs two lava caves, subtropical gardens, a
-  small zoo and a folk village into one walkable site — plan on 2 to 3 hours.
-  It's open daily 9am–6:30pm, and the calmest visit is a weekday morning, since
-  weekend crowds build steadily from noon to 5pm. Buy tickets at the gate and
-  wear shoes you don't mind scuffing on cave rock.
+quickAnswer: Hallim Park on Jeju's west coast packs two lava caves, subtropical gardens, a small zoo and a folk village into one walkable site. Plan on 2 to 3 hours. It's open daily 9am–6:30pm, and the calmest visit is a weekday morning, since weekend crowds build steadily from noon to 5pm. Buy tickets at the gate and wear shoes you don't mind scuffing on cave rock.
 faq:
   - q: How long should I spend at Hallim Park?
-    a: >-
-      Plan for 2 to 3 hours to comfortably cover both lava caves, the gardens,
-      folk village and zoo without rushing.
+    a: Plan for 2 to 3 hours to comfortably cover both lava caves, the gardens, folk village and zoo without rushing.
   - q: What are the opening hours?
-    a: >-
-      Hallim Park is open daily from 9:00 AM to 6:30 PM, with no listed closed
-      days — always confirm on the day if you're visiting a public holiday.
+    a: Hallim Park is open daily from 9:00 AM to 6:30 PM, with no listed closed days — always confirm on the day if you're visiting a public holiday.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekdays stay calm 9am–11am and 5pm–6pm. On weekends, try to arrive right
-      at 9am, since crowds build steadily from noon to 5pm.
+    a: Weekdays stay calm 9am–11am and 5pm–6pm. On weekends, try to arrive right at 9am, since crowds build steadily from noon to 5pm.
   - q: How do I get to Hallim Park without a car?
-    a: >-
-      Intercity buses from Jeju City's bus terminal stop near the entrance, but
-      service is infrequent — a rental car or taxi is the more reliable option
-      for most visitors.
+    a: Intercity buses from Jeju City's bus terminal stop near the entrance, but service is infrequent. A rental car or taxi is the more reliable option for most visitors.
   - q: What's nearby if I want to make a half-day of it?
-    a: >-
-      Hyeopjae and Geumneung beaches are about five minutes away by car, making
-      an easy pairing for a coastal half-day itinerary.
+    a: Hyeopjae and Geumneung beaches are about five minutes away by car, making an easy pairing for a coastal half-day itinerary.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-08'

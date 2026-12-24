@@ -1,9 +1,6 @@
 ---
 title: 'Skytropolis Indoor Theme Park: Genting Highlands Travel Guide'
-description: >-
-  Skytropolis Indoor Theme Park sits on Level 1 of First World Plaza at Resorts
-  World Genting, open daily 11am–9pm (10pm Saturdays). 4.0★ (3,109 reviews) —
-  what visitors say, hours, and tips.
+description: Skytropolis Indoor Theme Park sits on Level 1 of First World Plaza at Resorts World Genting, open daily 11am–9pm (10pm Saturdays). 4.0★ (3,109 reviews). What visitors say, hours, and tips.
 country: Malaysia
 region: Genting Highlands
 category: attraction
@@ -58,30 +55,15 @@ quickAnswer: >-
   11am opening or after 7pm to dodge the school-holiday crush.
 faq:
   - q: What are the opening hours for Skytropolis?
-    a: >-
-      It's open 11am–9pm Sunday through Friday, and 11am–10pm on Saturdays.
-      Always double-check current hours before you go, since resort schedules
-      can shift around holidays.
+    a: It's open 11am–9pm Sunday through Friday, and 11am–10pm on Saturdays. Always double-check current hours before you go, since resort schedules can shift around holidays.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekday mornings right at the 11am opening are typically calmest. On
-      Saturdays, the extra hour after 7pm before the 10pm close also sees
-      shorter queues.
+    a: Weekday mornings right at the 11am opening are typically calmest. On Saturdays, the extra hour after 7pm before the 10pm close also sees shorter queues.
   - q: How do I get to Skytropolis?
-    a: >-
-      It's on Level 1 of First World Plaza at Resorts World Genting. Arrive via
-      the Genting Skyway cable car from Gohtong Jaya, or drive up and park in
-      the resort's car parks — the park itself is a short indoor walk from
-      either.
+    a: It's on Level 1 of First World Plaza at Resorts World Genting. Arrive via the Genting Skyway cable car from Gohtong Jaya, or drive up and park in the resort's car parks. The park itself is a short indoor walk from either.
   - q: How long should I plan to spend there?
-    a: >-
-      Two to three hours is enough to cover most of the 20-plus rides at a
-      relaxed pace, longer if you're visiting with young kids or during busier
-      hours when queues stretch.
+    a: Two to three hours is enough to cover most of the 20-plus rides at a relaxed pace, longer if you're visiting with young kids or during busier hours when queues stretch.
   - q: Is it worth visiting if the weather is bad outside?
-    a: >-
-      Yes — it's fully indoor and climate-controlled, making it one of the best
-      options at Genting Highlands when the summit is fogged in or rainy.
+    a: Yes, it's fully indoor and climate-controlled, making it one of the best options at Genting Highlands when the summit is fogged in or rainy.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-04'

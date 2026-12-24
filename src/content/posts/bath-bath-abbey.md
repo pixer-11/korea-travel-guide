@@ -1,8 +1,6 @@
 ---
 title: 'Bath Abbey: Travel Guide (4.6★)'
-description: >-
-  Bath Abbey stands in Abbey Churchyard in central Bath, beside the Roman Baths.
-  4.6★ (7,498 reviews) — what visitors say, hours, and tips.
+description: Bath Abbey stands in Abbey Churchyard in central Bath, beside the Roman Baths. 4.6★ (7,498 reviews). What visitors say, hours, and tips.
 country: United Kingdom
 region: Bath
 category: attraction

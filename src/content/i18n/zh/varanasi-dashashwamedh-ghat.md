@@ -1,9 +1,9 @@
 ---
 lang: zh
 slug: varanasi-dashashwamedh-ghat
-srcHash: 'f7f746e554ba'
+srcHash: '418551db95b8'
 title: 恒河十王庙河坛（达萨斯瓦梅朵河坛）瓦拉纳西旅行指南（4.6★）
-description: 十王庙河坛（Dashashwamedh Ghat）是瓦拉纳西最主要的河坛，位于十王庙路（Dashashwamedh Ghat Road）尽头、临近戈多利亚（Godowlia）路口，全天24小时开放，免费入场。4.6★（72,575条评价）——看看游客怎么说，以及开放时间与实用建议。
+description: 十王庙河坛（Dashashwamedh Ghat）是瓦拉纳西最主要的河坛，位于十王庙路（Dashashwamedh Ghat Road）尽头、临近戈多利亚（Godowlia）路口，全天24小时开放，免费入场。4.6★（72,575条评价）。看看游客怎么说，以及开放时间与实用建议。
 quickAnswer: 十王庙河坛（Dashashwamedh Ghat）是瓦拉纳西最主要的河坛，位于十王庙路（Dashashwamedh Ghat Road）尽头、临近戈多利亚（Godowlia）路口，全天24小时开放，免费入场。想看晨间沐浴仪式和乘船游河，清晨去最合适；想看恒河夜祭（Ganga Aarti）的火祭仪式，则傍晚前往。如果不喜欢人挤人，周末下午4点到晚上10点这段时间最好避开。安排1到2小时游览时间即可，若想加上日出乘船，时间要再宽裕一些。
 faq:
   - q: 参观十王庙河坛需要门票吗？

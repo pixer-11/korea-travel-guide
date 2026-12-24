@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: canberra-national-gallery-of-australia
-srcHash: '23f05cef06a3'
+srcHash: '5ce232394814'
 title: '호주 국립 미술관: 캔버라 여행 가이드 (4.6★)'
 description: 호주 국립 미술관은 캔버라 벌리 그리핀 호숫가의 의회 삼각지대, 파크스의 파크스 플레이스 이스트에 있습니다. 평점 4.6★(리뷰 7,349개)을 받은 이곳의 방문객 후기와 운영 시간, 관람 팁을 정리했습니다.
 quickAnswer: 호주 국립 미술관(National Gallery of Australia)은 캔버라 벌리 그리핀 호수(Lake Burley Griffin) 옆 의회 삼각지대(Parliamentary Triangle)에 있습니다. 주소는 파크스(Parkes)의 파크스 플레이스 이스트(Parkes Place East)입니다. 호주와 세계 각국의 미술품을 소장하고 있으며, 원주민 미술 컬렉션은 세계적으로도 손꼽히는 규모입니다. 상설 전시는 무료로 관람할 수 있습니다. 가장 한산한 시간대는 대개 매일 오후 4시–5시입니다. 가장 붐비는 주말 정오~오후 4시 사이는 피하는 것이 좋습니다.

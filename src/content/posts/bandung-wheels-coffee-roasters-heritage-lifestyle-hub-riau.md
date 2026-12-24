@@ -76,30 +76,15 @@ quickAnswer: >-
   heritage architecture without the weekend crowd crush.
 faq:
   - q: How do I get to Wheels Coffee Roasters Heritage Lifestyle Hub?
-    a: >-
-      It's on Jl. L.L.R.E. Martadinata No. 65 (Jl. Riau) in Bandung Wetan.
-      Bandung has no metro, so most visitors arrive by car, taxi, or Gojek/Grab;
-      it's about a 10–15 minute drive from the city center.
+    a: It's on Jl. L.L.R.E. Martadinata No. 65 (Jl. Riau) in Bandung Wetan. Bandung has no metro, so most visitors arrive by car, taxi, or Gojek/Grab; it's about a 10–15 minute drive from the city center.
   - q: How much does a visit typically cost?
-    a: >-
-      Exact prices vary and change over time, but it's positioned as a specialty
-      coffee and brunch café, so expect café-level pricing for coffee and mains
-      — confirm current menu prices on-site or via their social media before
-      visiting.
+    a: Exact prices vary and change over time, but it's positioned as a specialty coffee and brunch café, so expect café-level pricing for coffee and mains. Confirm current menu prices on-site or via their social media before visiting.
   - q: What's the best time to visit to avoid crowds?
-    a: >-
-      Weekday mornings between about 9:30 and 11:30 AM are calmest. Weekends,
-      especially Saturday afternoons, are the busiest as it draws heavy local
-      and out-of-town foot traffic.
+    a: Weekday mornings between about 9:30 and 11:30 AM are calmest. Weekends, especially Saturday afternoons, are the busiest as it draws heavy local and out-of-town foot traffic.
   - q: How long should I plan to stay?
-    a: >-
-      Plan for at least an hour, closer to 1.5 hours if you want to explore the
-      heritage building, order food, and find seating during busier periods.
+    a: Plan for at least an hour, closer to 1.5 hours if you want to explore the heritage building, order food, and find seating during busier periods.
   - q: What else is nearby?
-    a: >-
-      Jl. Riau is a well-known factory outlet and colonial-heritage shopping
-      street, so it's easy to pair this visit with browsing nearby clothing
-      outlets and other heritage buildings along the same road.
+    a: Jl. Riau is a well-known factory outlet and colonial-heritage shopping street, so it's easy to pair this visit with browsing nearby clothing outlets and other heritage buildings along the same road.
 aiGenerated: true
 updatedDate: '2026-11-26'
 ---

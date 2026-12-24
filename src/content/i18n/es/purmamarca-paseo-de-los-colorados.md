@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: purmamarca-paseo-de-los-colorados
-srcHash: 'bd870825d5c4'
+srcHash: '3e4e2a7a2583'
 title: 'Paseo de los Colorados: guía de viaje de Purmamarca (4.7★)'
 description: En las afueras de Purmamarca, en la provincia argentina de Jujuy, el Paseo de los Colorados recorre unos 3 km de camino de tierra entre formaciones rocosas de color rojo óxido. Con 4.7★ (210 reseñas), reunimos aquí las opiniones de los visitantes, los horarios y algunos consejos.
 quickAnswer: 'En las afueras de Purmamarca, en la provincia argentina de Jujuy, el Paseo de los Colorados es un circuito de tierra de unos 3 km que serpentea entre formaciones rocosas de color rojo óxido. Se sale a pie desde las mismas calles del pueblo y la vuelta lleva entre una hora y una hora y media. Conviene recorrerlo a primera hora de la mañana o al caer la tarde: el sol bajo intensifica los rojos y el calor, a 2,300 metros de altura, se soporta mejor.'

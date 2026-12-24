@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: fussen-walderlebniszentrum-ziegelwies
-srcHash: '78836373ee16'
+srcHash: 'c780aca1fca1'
 title: 菲森齐格尔维斯森林体验中心旅行指南（4.7★）
 description: 菲森的齐格尔维斯森林体验中心坐落在莱希河畔，紧挨巴伐利亚与蒂罗尔的边界，是一处森林科普教育中心。评分4.7★（4,682条评价），本文汇总游客评价、开放时间和游览建议。
 quickAnswer: 齐格尔维斯森林体验中心（Walderlebniszentrum Ziegelwies）位于菲森（Füssen）的莱希河畔，紧挨巴伐利亚与蒂罗尔的边界，是一处森林科普教育中心。园内有展览馆和探险步道，还有一条能走进奥地利的树冠步道（Baumkronenweg）。园区标注的开放时间为每天上午9:00–晚上7:30，建议预留两到三个小时。莱希瀑布离这里只有几步路，可以顺道一起游览。

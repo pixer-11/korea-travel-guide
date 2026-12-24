@@ -1,6 +1,6 @@
 ---
 title: "Lin Fung Temple: Macau Peninsula Travel Guide (4.2★)"
-description: "Lin Fung Temple sits on Avenida do Almirante Lacerda in the northern Macau Peninsula, a short walk from the Portas do Cerco border gate, and opens daily from 7am to 5pm. 4.2★ (142 reviews) — what visitors say, hours, and tips."
+description: Lin Fung Temple sits on Avenida do Almirante Lacerda in the northern Macau Peninsula, a short walk from the Portas do Cerco border gate, and opens daily from 7am to 5pm. 4.2★ (142 reviews). What visitors say, hours, and tips.
 country: "Macau"
 region: "Macau Peninsula"
 category: "hidden-gem"

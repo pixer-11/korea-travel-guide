@@ -1,10 +1,6 @@
 ---
 title: 'National Museum: Bangkok Travel Guide (4.7★)'
-description: >-
-  The National Museum Bangkok, just north of Sanam Luang near the Grand Palace,
-  is Southeast Asia's largest museum and the best place in the country to see
-  royal regalia, funeral chariots, and Buddhist art under one roof. 4.7★ (10,120
-  reviews) — what visitors say, hours, and tips.
+description: The National Museum Bangkok, just north of Sanam Luang near the Grand Palace, is Southeast Asia's largest museum and the best place in the country to see royal regalia, funeral chariots, and Buddhist art under one roof. 4.7★ (10,120 reviews). What visitors say, hours, and tips.
 country: Thailand
 region: Bangkok
 category: attraction
@@ -61,25 +57,15 @@ quickAnswer: >-
   worst of the heat.
 faq:
   - q: How much time should I set aside?
-    a: >-
-      Plan for two to three hours to see the main halls properly, longer if you
-      take a guided tour or linger over the chronological art galleries.
+    a: Plan for two to three hours to see the main halls properly, longer if you take a guided tour or linger over the chronological art galleries.
   - q: What days is it open?
     a: The museum is closed Monday and Tuesday; visit Wednesday through Sunday.
   - q: Is it worth combining with the Grand Palace?
-    a: >-
-      Yes — it's a 15-20 minute walk from the Grand Palace and Wat Pho, making
-      it an easy add-on to a Rattanakosin Island temple day.
+    a: Yes, it's a 15-20 minute walk from the Grand Palace and Wat Pho, making it an easy add-on to a Rattanakosin Island temple day.
   - q: Are there English tours?
-    a: >-
-      Free English-language guided tours have traditionally been offered on
-      Wednesday and Thursday mornings; confirm the current schedule at the
-      entrance since timing can change.
+    a: Free English-language guided tours have traditionally been offered on Wednesday and Thursday mornings; confirm the current schedule at the entrance since timing can change.
   - q: How do I get there without a car?
-    a: >-
-      Take the Chao Phraya Express Boat to Tha Chang pier and walk about 10
-      minutes, or take a taxi directly to Na Phra That Road, since no BTS/MRT
-      station is within easy walking distance.
+    a: Take the Chao Phraya Express Boat to Tha Chang pier and walk about 10 minutes, or take a taxi directly to Na Phra That Road, since no BTS/MRT station is within easy walking distance.
 aiGenerated: true
 updatedDate: '2026-11-26'
 ---

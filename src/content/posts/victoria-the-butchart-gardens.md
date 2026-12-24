@@ -1,6 +1,6 @@
 ---
 title: "The Butchart Gardens: Victoria Travel Guide (4.8★)"
-description: "The Butchart Gardens sits at 800 Benvenuto Ave in Brentwood Bay, on the Saanich Peninsula about 20 km north of downtown Victoria. 4.8★ (29,782 reviews) — what visitors say, hours, and tips."
+description: The Butchart Gardens sits at 800 Benvenuto Ave in Brentwood Bay, on the Saanich Peninsula about 20 km north of downtown Victoria. 4.8★ (29,782 reviews). What visitors say, hours, and tips.
 country: "Canada"
 region: "Victoria"
 category: "attraction"

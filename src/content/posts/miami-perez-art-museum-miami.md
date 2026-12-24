@@ -1,9 +1,6 @@
 ---
 title: 'Pérez Art Museum: Miami Travel Guide (4.5★)'
-description: >-
-  Pérez Art Museum Miami (PAMM) sits on the Biscayne Bay waterfront at 1103
-  Biscayne Blvd, next to Museum Park in downtown Miami. 4.5★ (8,060 reviews) —
-  what visitors say, hours, and tips.
+description: Pérez Art Museum Miami (PAMM) sits on the Biscayne Bay waterfront at 1103 Biscayne Blvd, next to Museum Park in downtown Miami. 4.5★ (8,060 reviews). What visitors say, hours, and tips.
 country: United States
 region: Miami
 category: attraction

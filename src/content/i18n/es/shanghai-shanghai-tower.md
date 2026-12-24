@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: shanghai-shanghai-tower
-srcHash: '9a98bfde2b96'
+srcHash: 'd821ccfbd1fc'
 title: 'Shanghai Tower: Guía de viaje (4.6★)'
-description: El mirador de la Shanghai Tower (piso 118-119) abre a diario de 8:30 a 9:30 en Lujiazui, Pudong — la franja más tranquila es de 8:30 a 9:30 cualquier día, mientras que las noches de fin de semana de 19:00 a 21:00 atraen a las multitudes más numerosas para ver el horizonte nocturno. 4.6★ (3,383 reseñas) — lo que dicen los visitantes, horarios y consejos.
-quickAnswer: El mirador de la Shanghai Tower (piso 118-119) abre a diario de 8:30 a 9:30 en Lujiazui, Pudong — la franja más tranquila es de 8:30 a 9:30 cualquier día, mientras que las noches de fin de semana de 19:00 a 21:00 atraen a las multitudes más numerosas para ver el horizonte nocturno. Reserva entradas con horario fijo en línea con antelación, toma la línea 2 del metro hasta la estación Lujiazui, y calcula unas dos horas en total, incluyendo el control de seguridad y el trayecto en el ascensor de dos pisos.
+description: El mirador de la Shanghai Tower (piso 118-119) abre a diario de 8:30 a 9:30 en Lujiazui, Pudong. La franja más tranquila es de 8:30 a 9:30 cualquier día, mientras que las noches de fin de semana de 19:00 a 21:00 atraen a las multitudes más numerosas para ver el horizonte nocturno. 4.6★ (3,383 reseñas). Lo que dicen los visitantes, horarios y consejos.
+quickAnswer: El mirador de la Shanghai Tower (piso 118-119) abre a diario de 8:30 a 9:30 en Lujiazui, Pudong. La franja más tranquila es de 8:30 a 9:30 cualquier día, mientras que las noches de fin de semana de 19:00 a 21:00 atraen a las multitudes más numerosas para ver el horizonte nocturno. Reserva entradas con horario fijo en línea con antelación, toma la línea 2 del metro hasta la estación Lujiazui, y calcula unas dos horas en total, incluyendo el control de seguridad y el trayecto en el ascensor de dos pisos.
 faq:
   - q: ¿Cuál es el horario de apertura?
     a: El mirador de la Shanghai Tower abre a diario de 8:30 a 9:30, sin variación durante la semana.
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
-    a: Tanto entre semana como en fin de semana, el momento más tranquilo es entre las 8:30 y las 9:30, justo después de la apertura — llega en ese horario para evitar las colas en los ascensores y en el mirador.
+    a: Tanto entre semana como en fin de semana, el momento más tranquilo es entre las 8:30 y las 9:30, justo después de la apertura. Llega en ese horario para evitar las colas en los ascensores y en el mirador.
   - q: ¿Cómo llego en metro?
     a: Toma la línea 2 del metro (o la línea 14) hasta la estación Lujiazui y sigue las indicaciones hacia Lujiazui/IFC; es un corto paseo desde la salida hasta la entrada de la torre.
   - q: ¿Cuánto tiempo debería reservar para la visita?

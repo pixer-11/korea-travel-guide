@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: verona-arena-di-verona-opera-festival
-srcHash: 'cb131f3bdc28'
+srcHash: 'efc6d1cc003d'
 title: 'Festival de Ópera de la Arena de Verona: lo esencial (Verona)'
 description: Las fechas anunciadas para la 103.ª edición del Festival de Ópera de la Arena de Verona iban del 12 de junio al 12 de septiembre de 2026, en el anfiteatro romano de 2000 años de la Piazza Bra.
 quickAnswer: Las fechas anunciadas para la 103.ª edición del Festival de Ópera de la Arena de Verona iban del 12 de junio al 12 de septiembre de 2026. El escenario era el anfiteatro romano de 2000 años que se alza en la Piazza Bra. El programa anunciaba grandes montajes al aire libre de Aida, Turandot, Nabucco y La Traviata, que se alternaban según la fecha a lo largo del verano. Las entradas se vendían por categorías, desde las gradas de piedra sin numerar hasta las sillas reservadas junto al escenario.

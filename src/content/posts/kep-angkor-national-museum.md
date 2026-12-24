@@ -1,9 +1,6 @@
 ---
 title: 'Angkor National Museum: Siem Reap Travel Guide (4.5★)'
-description: >-
-  The Angkor National Museum is in Siem Reap, on Vithei Preah Sihanouk Ave, a
-  short walk or tuk-tuk ride from the town center, and it's open daily
-  8:30am–6pm. 4.5★ (6,574 reviews) — what visitors say, hours, and tips.
+description: The Angkor National Museum is in Siem Reap, on Vithei Preah Sihanouk Ave, a short walk or tuk-tuk ride from the town center, and it's open daily 8:30am–6pm. 4.5★ (6,574 reviews). What visitors say, hours, and tips.
 country: Cambodia
 region: Siem Reap
 category: attraction
@@ -61,25 +58,15 @@ quickAnswer: >-
   hours and go before, not after, your Angkor Archaeological Park visit.
 faq:
   - q: Is the Angkor National Museum actually in Kep?
-    a: >-
-      No — the museum is in Siem Reap on Vithei Preah Sihanouk Avenue, not in
-      the coastal town of Kep. It's the main museum serving visitors to the
-      Angkor Archaeological Park.
+    a: No, the museum is in Siem Reap on Vithei Preah Sihanouk Avenue, not in the coastal town of Kep. It's the main museum serving visitors to the Angkor Archaeological Park.
   - q: What are the opening hours?
-    a: 'It''s open daily from 8:30am to 6pm, with no weekly closure day.'
+    a: It's open daily from 8:30am to 6pm, with no weekly closure day.
   - q: When is the quietest time to visit?
-    a: >-
-      Both on weekdays and weekends, 9am–10am is the calmest window, right after
-      opening. Weekends get heavily crowded from 1pm until closing.
+    a: Both on weekdays and weekends, 9am–10am is the calmest window, right after opening. Weekends get heavily crowded from 1pm until closing.
   - q: How long should I spend there?
-    a: >-
-      Plan on about two hours for a thorough visit; add extra time if you rent
-      the audio guide and read every gallery panel.
+    a: Plan on about two hours for a thorough visit; add extra time if you rent the audio guide and read every gallery panel.
   - q: Should I visit before or after the temples?
-    a: >-
-      Before. The galleries explain the history and symbolism behind Angkor Wat
-      and the other temples, so seeing the museum first makes the ruins easier
-      to understand.
+    a: Before. The galleries explain the history and symbolism behind Angkor Wat and the other temples, so seeing the museum first makes the ruins easier to understand.
 aiGenerated: true
 updatedDate: '2026-12-11'
 ---

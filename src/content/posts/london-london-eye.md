@@ -1,9 +1,6 @@
 ---
 title: 'London Eye: Travel Guide (4.5★)'
-description: >-
-  The London Eye stands on the South Bank beside County Hall, a short walk from
-  Waterloo station or across Westminster Bridge from Westminster station. 4.5★
-  (205,346 reviews) — what visitors say, hours, and tips.
+description: The London Eye stands on the South Bank beside County Hall, a short walk from Waterloo station or across Westminster Bridge from Westminster station. 4.5★ (205,346 reviews). What visitors say, hours, and tips.
 country: United Kingdom
 region: London
 category: attraction

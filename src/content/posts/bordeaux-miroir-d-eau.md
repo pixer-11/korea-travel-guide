@@ -44,29 +44,15 @@ quickAnswer: >-
   Richelieu.
 faq:
   - q: Is the Miroir d'eau free to visit?
-    a: >-
-      Yes — it's an open public square with no entry fee or gate; you can walk
-      up and step in any time.
+    a: Yes, it's an open public square with no entry fee or gate; you can walk up and step in any time.
   - q: What's the best time of day to see it?
-    a: >-
-      Early morning or the hour around sunset, when crowds are thinner and the
-      light gives the clearest reflection of the Place de la Bourse; midday in
-      summer is the busiest and hottest time.
+    a: Early morning or the hour around sunset, when crowds are thinner and the light gives the clearest reflection of the Place de la Bourse; midday in summer is the busiest and hottest time.
   - q: How do I get there by public transport?
-    a: >-
-      Take Tram Line B to the Place de la Bourse stop, which lets out right at
-      the pool, or Tram Line C from Bordeaux Saint-Jean station plus a short
-      riverside walk.
+    a: Take Tram Line B to the Place de la Bourse stop, which lets out right at the pool, or Tram Line C from Bordeaux Saint-Jean station plus a short riverside walk.
   - q: How long should I plan to spend there?
-    a: >-
-      Most visitors spend 20–40 minutes watching a couple of mist cycles and
-      taking photos, longer if you combine it with a walk along the Quai
-      Richelieu.
+    a: Most visitors spend 20–40 minutes watching a couple of mist cycles and taking photos, longer if you combine it with a walk along the Quai Richelieu.
   - q: What's nearby worth combining with a visit?
-    a: >-
-      The Place de la Bourse's 18th-century architecture right behind the pool,
-      riverside cafés along the Quai Richelieu, and — a tram ride away — the
-      Cité du Vin museum and the Jardin Public.
+    a: The Place de la Bourse's 18th-century architecture right behind the pool, riverside cafés along the Quai Richelieu, and — a tram ride away — the Cité du Vin museum and the Jardin Public.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-28'
@@ -85,7 +71,7 @@ It's the kind of thing that photographs well because it genuinely looks differen
 
 ## Getting there
 
-The Miroir d'eau sits on Place de la Bourse, directly on the Quai Richelieu in central Bordeaux, facing the Garonne. The closest tram stop is Place de la Bourse itself, on Line B — walk out and you're basically standing in it. From the Bordeaux Saint-Jean train station, it's about a 15–20 minute tram ride on Line C toward the city center, then a short walk along the riverbank. It's flat, stroller-friendly, and impossible to miss once you're on the quay — just follow the water.
+The Miroir d'eau sits on Place de la Bourse, directly on the Quai Richelieu in central Bordeaux, facing the Garonne. The closest tram stop is Place de la Bourse itself, on Line B. Walk out and you're basically standing in it. From the Bordeaux Saint-Jean train station, it's about a 15–20 minute tram ride on Line C toward the city center, then a short walk along the riverbank. It's flat, stroller-friendly, and impossible to miss once you're on the quay. Just follow the water.
 
 ## When to go
 

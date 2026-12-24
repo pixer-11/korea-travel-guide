@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: putrajaya-seri-perdana-bridge
-srcHash: 'a9e352e37079'
+srcHash: '139129e8bd3f'
 title: 'Puente Seri Perdana: guía de viaje de Putrajaya (4.6★)'
 description: El puente Seri Perdana lleva la avenida Lebuh Perdana Barat sobre el lago de Putrajaya, en el Presint 1, corazón administrativo de la ciudad. Con 4.6★ (110 reseñas), aquí encontrará lo que opinan los visitantes, el horario y consejos prácticos.
 quickAnswer: En el Presint 1, el núcleo gubernamental de Putrajaya, el puente Seri Perdana cruza el lago de Putrajaya y por él discurre la avenida Lebuh Perdana Barat. Es una parada más tranquila que el puente Putra o el Seri Wawasan. Permanece abierto a cualquier hora, aunque los mejores momentos para visitarlo son el amanecer y el atardecer. Desde Putrajaya Sentral conviene tomar un Grab y reservar entre 20 y 40 minutos, o algo más si piensa esperar a la foto perfecta.

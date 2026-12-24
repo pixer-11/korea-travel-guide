@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: florence-loggia-del-mercato-nuovo
-srcHash: 'f394a1753f98'
+srcHash: '516f2cd38096'
 title: 'Loggia del Mercato Nuovo: guía de viaje de Florencia (4,3★)'
 description: 'La Loggia del Mercato Nuovo es un mercado cubierto del siglo XVI en pleno centro de Florencia, entre la Piazza della Repubblica y el Ponte Vecchio, famoso por su fuente de bronce con forma de jabalí conocida como Il Porcellino. 4,3★ (4.581 reseñas): qué dicen los visitantes, horarios y consejos.'
 quickAnswer: La Loggia del Mercato Nuovo es un mercado cubierto del siglo XVI situado en pleno centro de Florencia, entre la Piazza della Repubblica y el Ponte Vecchio, y debe su fama a la fuente de bronce con forma de jabalí conocida como Il Porcellino. Abre a diario de 9:00 a 18:00, y los fines de semana el momento más tranquilo es entre las 9:00 y las 10:00. Esa hora es tu mejor oportunidad para frotar el hocico del jabalí sin tener una cola detrás.

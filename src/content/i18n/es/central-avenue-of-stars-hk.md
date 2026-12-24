@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: central-avenue-of-stars-hk
-srcHash: '1e6187909f6b'
+srcHash: 'eb71455e66e7'
 title: 'Avenida de las Estrellas de Hong Kong: guía de viaje por Tsim Sha Tsui (4.4★)'
 description: A pocos minutos a pie del muelle del Star Ferry, en el paseo marítimo de Tsim Sha Tsui, la Avenida de las Estrellas rinde homenaje al cine de Hong Kong con la estatua de Bruce Lee y decenas de placas con huellas de manos. Con 4.4★ en 17,758 reseñas, aquí encontrará qué opinan los visitantes, los horarios y consejos útiles.
 quickAnswer: En el paseo marítimo de Tsim Sha Tsui, a pocos minutos a pie del muelle del Star Ferry, la Avenida de las Estrellas (Avenue of Stars) homenajea al cine de Hong Kong con la estatua de Bruce Lee y decenas de placas con huellas de manos. La entrada es gratuita y el paseo permanece abierto las 24 horas. Entre las 7am y las 9am lo tendrá prácticamente para usted solo. En cambio, los fines de semana se llena a media tarde y no se vacía hasta las 11pm.

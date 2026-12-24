@@ -1,6 +1,6 @@
 ---
 title: 'Isabel Mayfair: Abu Dhabi Travel Guide'
-description: 'Isabel Mayfair in Abu Dhabi, United Arab Emirates — a new/trending spot: what it is, where it is, and how to visit.'
+description: Isabel Mayfair Abu Dhabi is the London restaurant's first international outpost, located at The Galleria on Al Maryah Island, which opened in April 2026.
 country: United Arab Emirates
 region: Abu Dhabi
 category: trendy
@@ -13,7 +13,7 @@ faq:
   - q: Where exactly is Isabel Mayfair in Abu Dhabi?
     a: It's inside The Galleria mall on Al Maryah Island, Abu Dhabi's financial and luxury retail district, near hotels like Rosewood Abu Dhabi and Four Seasons Al Maryah Island.
   - q: Do I need a reservation?
-    a: Yes — as a newly opened, high-profile restaurant it fills quickly, especially Thursday and Friday evenings. Book ahead online or by phone and reconfirm the day of your visit.
+    a: Yes, as a newly opened, high-profile restaurant it fills quickly, especially Thursday and Friday evenings. Book ahead online or by phone and reconfirm the day of your visit.
   - q: What kind of food does it serve?
     a: Mediterranean fine dining in the style of the original London restaurant, with an emphasis on seafood and shared plates, though exact menu items aren't confirmed publicly yet.
   - q: What should I wear?

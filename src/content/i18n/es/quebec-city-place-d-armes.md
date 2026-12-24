@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: quebec-city-place-d-armes
-srcHash: '37720b651a60'
+srcHash: 'b2874050a459'
 title: 'Place d''Armes: guía de viaje de Quebec (4.6★)'
 description: 'Frente al Château Frontenac, en la Ciudad Alta del Viejo Quebec, se encuentra la Place d''Armes, una pequeña plaza arbolada de acceso gratuito. 4.6★ (984 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: Justo delante del Château Frontenac, en la Ciudad Alta del Viejo Quebec, se encuentra la Place d'Armes, una pequeña plaza arbolada de acceso gratuito. La mayoría de los visitantes la cruza sin detenerse camino de la terraza Dufferin. Merece la pena dedicarle entre 20 y 30 minutos para recorrer el Monument de la Foi, la Rue du Trésor y los edificios antiguos que la rodean. Si piensa ir muy temprano o muy tarde, consulte antes el horario municipal.

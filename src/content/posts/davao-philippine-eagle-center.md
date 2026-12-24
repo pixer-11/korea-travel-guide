@@ -46,13 +46,7 @@ place:
 tags:
   - davao
   - hidden gem
-quickAnswer: >-
-  The Philippine Eagle Center sits in Malagos, about 45–60 minutes from downtown
-  Davao, and is open daily 8:00 AM–4:30 PM. Budget 1.5–2 hours to walk the
-  forested trail past the mesh-domed enclosures, and go on a weekday morning if
-  you can — it's well-known but far enough out of town that it rarely feels
-  crowded. Combine it with the nearby Malagos Garden Resort or chocolate farm to
-  make a half-day trip.
+quickAnswer: The Philippine Eagle Center sits in Malagos, about 45–60 minutes from downtown Davao, and is open daily 8:00 AM–4:30 PM. Budget 1.5–2 hours to walk the forested trail past the mesh-domed enclosures, and go on a weekday morning if you can. It's well-known but far enough out of town that it rarely feels crowded. Combine it with the nearby Malagos Garden Resort or chocolate farm to make a half-day trip.
 faq:
   - q: How do I get to the Philippine Eagle Center from Davao City?
     a: >-

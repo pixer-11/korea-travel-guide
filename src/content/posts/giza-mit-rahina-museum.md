@@ -1,9 +1,6 @@
 ---
 title: 'Mit Rahina Museum: Giza Travel Guide (4.5★)'
-description: >-
-  Mit Rahina Museum sits in Mit Rahinah village, Badrshein, in Giza Governorate,
-  about 20 km south of central Cairo on the site of ancient Memphis. 4.5★ (4,617
-  reviews) — what visitors say, hours, and tips.
+description: Mit Rahina Museum sits in Mit Rahinah village, Badrshein, in Giza Governorate, about 20 km south of central Cairo on the site of ancient Memphis. 4.5★ (4,617 reviews). What visitors say, hours, and tips.
 country: Egypt
 region: Giza
 category: hidden-gem

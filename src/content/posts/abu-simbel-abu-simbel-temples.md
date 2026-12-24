@@ -1,9 +1,6 @@
 ---
 title: 'Abu Simbel Temples: Travel Guide (4.8★)'
-description: >-
-  The Abu Simbel Temples stand on the western shore of Lake Nasser in the town
-  of Abu Simbel, about 280 km south of Aswan. 4.8★ (21,194 reviews) — what
-  visitors say, hours, and tips.
+description: The Abu Simbel Temples stand on the western shore of Lake Nasser in the town of Abu Simbel, about 280 km south of Aswan. 4.8★ (21,194 reviews). What visitors say, hours, and tips.
 country: Egypt
 region: Abu Simbel
 category: attraction

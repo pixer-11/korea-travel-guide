@@ -1,6 +1,6 @@
 ---
 title: "Giant Wild Goose Pagoda: Xi'an Travel Guide (4.5★)"
-description: "Giant Wild Goose Pagoda stands inside Da Ci'en Temple in Xi'an's Yanta District, a short walk from Dayanta Station on Metro Lines 3 and 4. 4.5★ (1,098 reviews) — what visitors say, hours, and tips."
+description: Giant Wild Goose Pagoda stands inside Da Ci'en Temple in Xi'an's Yanta District, a short walk from Dayanta Station on Metro Lines 3 and 4. 4.5★ (1,098 reviews). What visitors say, hours, and tips.
 country: "China"
 region: "Xi'an"
 category: "attraction"

@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: istanbul-sakhalin
-srcHash: '71003552a012'
+srcHash: '888d33b74190'
 title: 'Sakhalin: guía de viaje de Istanbul'
-description: 'Sakhalin en Istanbul, Turquía: un local nuevo y de moda. Qué es, dónde está y cómo visitarlo.'
+description: Sakhalin en Istanbul es la segunda sede turca del concepto de mariscos Sakhalin, ubicada dentro del Zorlu Center, en el lado europeo de la ciudad.
 quickAnswer: Sakhalin en Istanbul es la segunda sede turca del concepto de mariscos Sakhalin, ubicada dentro del Zorlu Center, en el lado europeo de la ciudad. Funciona bajo el sello White Rabbit Family del chef Vladimir Mukhin, reconocido por su cocina de mariscos con fusión mediterránea-asiática, así que conviene reservar con antelación y confirmar los horarios directamente con el restaurante, ya que al tratarse de una apertura reciente el calendario puede variar. Vale la pena ir por el concepto y el prestigio del chef, no por buscar una comida económica.
 faq:
   - q: ¿Dónde está exactamente Sakhalin Istanbul?

@@ -1,9 +1,6 @@
 ---
 title: 'Dab-pa Modern Chinese Cuisine: Where to Eat in Sha Tin'
-description: >-
-  Dab-pa Modern Chinese Cuisine sits on the first floor of New Town Plaza's
-  Phase 1 in Sha Tin, open daily 11:30am–10pm. 4.3★ (490 reviews) — what
-  visitors say, hours, and tips.
+description: Dab-pa Modern Chinese Cuisine sits on the first floor of New Town Plaza's Phase 1 in Sha Tin, open daily 11:30am–10pm. 4.3★ (490 reviews). What visitors say, hours, and tips.
 country: Hong Kong
 region: Sha Tin
 category: restaurant

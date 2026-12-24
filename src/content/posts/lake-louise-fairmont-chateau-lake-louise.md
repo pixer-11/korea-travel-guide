@@ -1,9 +1,6 @@
 ---
 title: 'Fairmont Chateau: Lake Louise Travel Guide (4.6★)'
-description: >-
-  Fairmont Chateau Lake Louise is the grand railway-era hotel on the east shore
-  of Lake Louise in Banff National Park, Alberta, facing Victoria Glacier across
-  the water. 4.6★ (24,743 reviews) — what visitors say, hours, and tips.
+description: Fairmont Chateau Lake Louise is the grand railway-era hotel on the east shore of Lake Louise in Banff National Park, Alberta, facing Victoria Glacier across the water. 4.6★ (24,743 reviews). What visitors say, hours, and tips.
 country: Canada
 region: Lake Louise
 category: hidden-gem

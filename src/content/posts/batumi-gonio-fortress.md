@@ -1,10 +1,6 @@
 ---
 title: 'Gonio Fortress: Batumi Travel Guide (4.5★)'
-description: >-
-  Gonio Fortress sits in Gonio, about 12 km south of central Batumi on the coast
-  road to the Turkish border at Sarpi, and makes an easy half-day trip by
-  minibus, taxi or Bolt. 4.5★ (6,747 reviews) — what visitors say, hours, and
-  tips.
+description: Gonio Fortress sits in Gonio, about 12 km south of central Batumi on the coast road to the Turkish border at Sarpi, and makes an easy half-day trip by minibus, taxi or Bolt. 4.5★ (6,747 reviews). What visitors say, hours, and tips.
 country: Georgia
 region: Batumi
 category: attraction

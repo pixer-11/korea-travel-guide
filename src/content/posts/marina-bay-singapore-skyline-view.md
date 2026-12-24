@@ -1,6 +1,6 @@
 ---
 title: 'Singapore Skyline View: Marina Bay Travel Guide (4.8★)'
-description: Singapore Skyline View is a free, open-24-hours waterfront viewpoint at 10 Bayfront Ave on the Marina Bay Sands side of Marina Bay. 4.8★ (379 reviews) — what visitors say, hours, and tips.
+description: Singapore Skyline View is a free, open-24-hours waterfront viewpoint at 10 Bayfront Ave on the Marina Bay Sands side of Marina Bay. 4.8★ (379 reviews). What visitors say, hours, and tips.
 country: Singapore
 region: Marina Bay
 category: hidden-gem

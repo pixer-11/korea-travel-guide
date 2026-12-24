@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: gyeongju-cheomseongdae-observatory
-srcHash: '75eed9c4dd27'
+srcHash: '4c4464ac85a5'
 title: 'Observatorio Cheomseongdae: guía de viaje de Gyeongju (4,5★)'
 description: 'El observatorio Cheomseongdae se encuentra en el distrito de Wolseong, en Gyeongju, dentro del parque llano que une el Parque Tumuli con los terrenos del Palacio Donggung y el estanque Wolji. 4,5★ (20.773 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: El observatorio Cheomseongdae se encuentra en el distrito de Wolseong, en Gyeongju, dentro del parque llano que une el Parque Tumuli con los terrenos del Palacio Donggung y el estanque Wolji. Se trata de una torre de piedra baja y con forma de botella que se contempla desde fuera, sin poder subir a ella; lo mejor es verla a la apertura o justo después del atardecer, cuando se encienden los focos. Las mañanas de días laborables, entre las 9:00 y el mediodía, son el momento más tranquilo, mientras que las tardes de fin de semana a partir de la 1:00 p. m. reúnen a la mayor cantidad de gente.

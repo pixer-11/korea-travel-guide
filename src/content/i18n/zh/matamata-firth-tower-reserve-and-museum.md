@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: matamata-firth-tower-reserve-and-museum
-srcHash: '449462c227f8'
+srcHash: 'd41b60cb6f36'
 title: 玛塔玛塔弗斯塔保护区与博物馆旅行指南（4.6★）
 description: 弗斯塔保护区与博物馆位于Tower Road，距玛塔玛塔市中心东北约3公里，评分4.6★（409条评价）。本文汇总游客评价、开放时间与参观建议。
 quickAnswer: 弗斯塔保护区与博物馆（Firth Tower Reserve and Museum）坐落在Tower Road，距玛塔玛塔（Matamata）市中心东北约3公里。园区的核心是一座建于1882年的混凝土塔楼，当年是玛塔玛塔庄园的办公处，如今用来展示当地历史。目前每周四至周一上午10点–下午4点开放，周二、周三闭馆。建议留出一到两个小时，并与霍比特村或怀雷雷瀑布安排在同一天游览。

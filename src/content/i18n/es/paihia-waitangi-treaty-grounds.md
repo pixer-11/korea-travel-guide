@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: paihia-waitangi-treaty-grounds
-srcHash: 'ebc19b346357'
+srcHash: 'e268b72cbde3'
 title: 'Terrenos del Tratado de Waitangi: guía de viaje de Paihia (4.7★)'
 description: Al norte de Paihia, en la Bahía de las Islas, se encuentran los Terrenos del Tratado de Waitangi, a unos 30 minutos a pie por el paseo marítimo tras cruzar el puente del río Waitangi. Con una valoración de 4.7★ (4,217 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y consejos prácticos.
 quickAnswer: Los Terrenos del Tratado de Waitangi (Waitangi Treaty Grounds) quedan justo al norte de Paihia, en la Bahía de las Islas. Desde el centro se llega en unos 30 minutos caminando junto al mar y cruzando el puente del río Waitangi. Aquí se firmó por primera vez el Tratado de Waitangi, el 6 de febrero de 1840. Reserve entre tres y cuatro horas para recorrer los dos museos, la Casa del Tratado, la casa de reuniones tallada y la gran canoa ceremonial. El horario actual es de 9am–5pm, aunque varía a lo largo del año, así que conviene consultar en la web oficial el de este mes.

@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: almaty-central-state-museum-of-the-republic-of-kazakhstan
-srcHash: '5b4edc4ad48d'
+srcHash: 'ebcdf1a6ba33'
 title: 哈萨克斯坦共和国中央国家博物馆：阿拉木图旅行指南
 description: 哈萨克斯坦共和国中央国家博物馆位于阿拉木图 Samal-1, 44，从共和国广场沿上坡步行片刻即到。评分4.3★（3,729条评价），本文汇总游客评价、开放时间与参观建议。
 quickAnswer: 哈萨克斯坦共和国中央国家博物馆位于阿拉木图 Samal-1, 44，从共和国广场往坡上走几分钟就到。从塞种人的黄金、草原考古，到毡房，再到独立时代，想一次看全哈萨克斯坦的历史，这里是国内最全面的去处。建议预留2–3小时。博物馆目前逢周二闭馆。周末上午11点至下午6点通常人最多，最好在11点前到。

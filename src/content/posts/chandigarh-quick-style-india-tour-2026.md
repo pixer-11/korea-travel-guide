@@ -27,7 +27,7 @@ faq:
   - q: How do I get tickets?
     a: No ticketing partner and no ticket price were named for the Chandigarh date.
   - q: How do I get to Chandigarh for the show?
-    a: Chandigarh International Airport (IXC) has flights from major Indian cities. Trains and buses run from Delhi — roughly 4-5 hours by road via NH44 — into Chandigarh Railway Station or Sector 43 ISBT.
+    a: Chandigarh International Airport (IXC) has flights from major Indian cities. Trains and buses run from Delhi (roughly 4-5 hours by road via NH44) into Chandigarh Railway Station or Sector 43 ISBT.
   - q: What else can I do in Chandigarh around the concert?
     a: Sukhna Lake, the Rock Garden, and Le Corbusier's Capitol Complex are all classic half-day visits. Mornings suit them best, given Chandigarh's August heat and humidity, which leaves the evening open.
   - q: When should I plan to arrive on show day?

@@ -1,9 +1,9 @@
 ---
 lang: zh
 slug: singapore-redhill-market
-srcHash: 'bde896c4e526'
+srcHash: '9bf439864111'
 title: 红山巴刹：新加坡旅行指南（4.2★）
-description: 红山巴刹（Redhill Market）位于新加坡红山区（Bukit Merah）红山路79号，从东西线红山地铁站步行即可到达。4.2星（3,648条评价）——游客怎么说、营业时间与实用贴士，一次看懂。
+description: 红山巴刹（Redhill Market）位于新加坡红山区（Bukit Merah）红山路79号，从东西线红山地铁站步行即可到达。4.2星（3,648条评价）。游客怎么说、营业时间与实用贴士，一次看懂。
 quickAnswer: 红山巴刹位于新加坡红山区（Bukit Merah）红山路79号，从东西线红山（Redhill）地铁站步行不远即可到达。这是一座仍在正常运作的湿巴刹，售卖肉类、鱼鲜、蔬菜和水果，旁边还设有熟食摊位。想看巴刹交易的热闹场面，建议早上前往。资料显示该建筑全天24小时开放，但每个摊位各有自己的营业时间。
 faq:
   - q: 去红山巴刹怎么搭地铁？

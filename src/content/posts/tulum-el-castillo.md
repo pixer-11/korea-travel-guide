@@ -1,6 +1,6 @@
 ---
 title: "El Castillo: Tulum Travel Guide (4.7★)"
-description: "El Castillo is the cliff-top temple-pyramid at the centre of the Tulum archaeological zone, in the Zona Hotelera a few kilometres north of Tulum town, and it is open daily from 9:00 AM to 5:00 PM. 4.7★ (1,075 reviews) — what visitors say, hours, and tips."
+description: El Castillo is the cliff-top temple-pyramid at the centre of the Tulum archaeological zone, in the Zona Hotelera a few kilometres north of Tulum town, and it is open daily from 9:00 AM to 5:00 PM. 4.7★ (1,075 reviews). What visitors say, hours, and tips.
 country: "Mexico"
 region: "Tulum"
 category: "attraction"

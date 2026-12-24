@@ -20,21 +20,21 @@ faq:
 
 ## Por qué ir
 
-El Fuerte de Fujairah (Fujairah Fort) está considerado ampliamente como el fuerte más antiguo de los Emiratos Árabes Unidos, construido entre 1500 y 1550 d. C. — mucho antes que los demás fuertes costeros del país. Se alza sobre un afloramiento rocoso natural que domina Al Sharyah, lo que le confería una posición defensiva privilegiada para vigilar el acceso desde las montañas Hajar hacia la costa.
+El Fuerte de Fujairah (Fujairah Fort) está considerado ampliamente como el fuerte más antiguo de los Emiratos Árabes Unidos, construido entre 1500 y 1550 d. C. mucho antes que los demás fuertes costeros del país. Se alza sobre un afloramiento rocoso natural que domina Al Sharyah, lo que le confería una posición defensiva privilegiada para vigilar el acceso desde las montañas Hajar hacia la costa.
 
-La estructura está construida con materiales locales — piedra, adobe y coral — y su silueta de tres torres circulares unidas por gruesos muros defensivos es una de las vistas más fotografiadas de la ciudad de Fujairah. No se trata de un fuerte convertido en pieza de museo perfectamente cuidada; buena parte de su atractivo reside en que todavía parece una fortificación en funcionamiento que ha resistido cinco siglos, incluidos los disparos de cañón de principios del siglo XX.
+La estructura está construida con materiales locales (piedra, adobe y coral) y su silueta de tres torres circulares unidas por gruesos muros defensivos es una de las vistas más fotografiadas de la ciudad de Fujairah. No se trata de un fuerte convertido en pieza de museo perfectamente cuidada; buena parte de su atractivo reside en que todavía parece una fortificación en funcionamiento que ha resistido cinco siglos, incluidos los disparos de cañón de principios del siglo XX.
 
 ## Cómo llegar
 
-El Fuerte de Fujairah se encuentra en Al Sharyah, justo al lado del Museo de Fujairah (el código Plus Code de Google de la zona es 48QP+FRQ). Está a poca distancia en coche del centro de la ciudad de Fujairah — la mayoría de los visitantes llega en taxi o en coche de alquiler, ya que los emiratos de la Costa Este de los EAU no cuentan con red de metro.
+El Fuerte de Fujairah se encuentra en Al Sharyah, justo al lado del Museo de Fujairah (el código Plus Code de Google de la zona es 48QP+FRQ). Está a poca distancia en coche del centro de la ciudad de Fujairah. La mayoría de los visitantes llega en taxi o en coche de alquiler, ya que los emiratos de la Costa Este de los EAU no cuentan con red de metro.
 
 Suele haber estacionamiento informal cerca del museo y del Heritage Village, al pie de la colina. Si vienes desde Dubái o Sharjah, el trayecto cruzando las montañas Hajar por la autopista E99 o E84 lleva aproximadamente entre 1,5 y 2 horas, y el fuerte se puede añadir fácilmente a una excursión de un día que también incluya la Mezquita de Al Bidyah o las playas de Fujairah.
 
 ## Qué ver
 
-Las tres torres circulares del fuerte son el principal atractivo — sube por los senderos y escaleras restaurados para disfrutar de vistas sobre la ciudad de baja altura que la rodea y las montañas al fondo. Fíjate en las aspilleras y posiciones de tiro integradas en los muros, prueba del uso militar activo del fuerte hasta bien entrado el siglo XX (resultó parcialmente dañado por el bombardeo naval británico de 1925).
+Las tres torres circulares del fuerte son el principal atractivo. Sube por los senderos y escaleras restaurados para disfrutar de vistas sobre la ciudad de baja altura que la rodea y las montañas al fondo. Fíjate en las aspilleras y posiciones de tiro integradas en los muros, prueba del uso militar activo del fuerte hasta bien entrado el siglo XX (resultó parcialmente dañado por el bombardeo naval británico de 1925).
 
-Al pie de la colina, el Heritage Village contiguo recrea un asentamiento tradicional de Fujairah con casas barasti (de hojas de palmera) reconstruidas, lo que ofrece un contexto útil sobre cómo el fuerte funcionaba como ancla protectora del pueblo situado debajo. El Museo de Fujairah, justo al lado, alberga objetos — cerámica, armas y hallazgos arqueológicos de la región — que completan la historia que el fuerte en sí no explica con paneles informativos.
+Al pie de la colina, el Heritage Village contiguo recrea un asentamiento tradicional de Fujairah con casas barasti (de hojas de palmera) reconstruidas, lo que ofrece un contexto útil sobre cómo el fuerte funcionaba como ancla protectora del pueblo situado debajo. El Museo de Fujairah, justo al lado, alberga objetos (cerámica, armas y hallazgos arqueológicos de la región) que completan la historia que el fuerte en sí no explica con paneles informativos.
 
 ## Cuándo ir
 
@@ -44,9 +44,9 @@ Las visitas en verano (de junio a septiembre) son posibles, pero la piedra expue
 
 ## Cómo visitarlo como un local
 
-El Fuerte de Fujairah es bien conocido y recibe un flujo constante de visitantes, especialmente los fines de semana (viernes y sábado) y en fechas festivas, así que si quieres tener las torres para ti solo, llega justo a la apertura en una mañana entre semana. Aquí no hay complicaciones con la taquilla — la entrada es sencilla, y el pago (cuando corresponde, como en el caso del museo contiguo) suele hacerse en efectivo o con tarjeta; no esperes una señalización elaborada en inglés en cada rincón, así que echar un vistazo rápido a los paneles informativos del museo antes de subir ayuda a orientarse.
+El Fuerte de Fujairah es bien conocido y recibe un flujo constante de visitantes, especialmente los fines de semana (viernes y sábado) y en fechas festivas, así que si quieres tener las torres para ti solo, llega justo a la apertura en una mañana entre semana. Aquí no hay complicaciones con la taquilla. La entrada es sencilla, y el pago (cuando corresponde, como en el caso del museo contiguo) suele hacerse en efectivo o con tarjeta; no esperes una señalización elaborada en inglés en cada rincón, así que echar un vistazo rápido a los paneles informativos del museo antes de subir ayuda a orientarse.
 
-La etiqueta es simple: usa calzado cerrado, ya que los caminos de piedra son irregulares y pueden resultar resbaladizos incluso sin lluvia, y ten en cuenta que se trata de un sitio patrimonial, no de un parque infantil — evita subirte a las secciones de muro no estabilizadas fuera de los senderos marcados. El error más común de los visitantes es tratar el fuerte como una parada fotográfica de cinco minutos y saltarse por completo el museo y el Heritage Village; dedicar tiempo a ambos aporta mucho más peso a la historia del fuerte del que las torres por sí solas pueden transmitir.
+La etiqueta es simple: usa calzado cerrado, ya que los caminos de piedra son irregulares y pueden resultar resbaladizos incluso sin lluvia, y ten en cuenta que se trata de un sitio patrimonial, no de un parque infantil. Evita subirte a las secciones de muro no estabilizadas fuera de los senderos marcados. El error más común de los visitantes es tratar el fuerte como una parada fotográfica de cinco minutos y saltarse por completo el museo y el Heritage Village; dedicar tiempo a ambos aporta mucho más peso a la historia del fuerte del que las torres por sí solas pueden transmitir.
 
 Viste de manera modesta, como corresponde en cualquier sitio patrimonial público de Fujairah — cubrir hombros y rodillas es una opción segura por defecto.
 

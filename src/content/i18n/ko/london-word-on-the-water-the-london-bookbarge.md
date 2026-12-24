@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: london-word-on-the-water-the-london-bookbarge
-srcHash: '6ae7cdaf4128'
+srcHash: '0039ffa9fed9'
 title: 워드 온 더 워터 - 런던 북바지 여행 가이드
 description: 워드 온 더 워터 - 런던 북바지(Word On The Water - The London Bookbarge)는 킹스크로스(London N1C)의 리젠트 운하 산책로에 정박한 바지선 서점입니다. 그래너리 스퀘어 바로 옆이라 킹스크로스 세인트판크라스역에서 조금만 걸으면 닿으며, 평점 4.8★(리뷰 1,606개)를 받은 이곳의 방문객 후기와 영업시간, 알아 두면 좋은 팁을 정리했습니다.
 quickAnswer: 워드 온 더 워터 - 런던 북바지(Word On The Water - The London Bookbarge)는 킹스크로스(London N1C)의 리젠트 운하(Regent's Canal) 산책로에 정박해 있는 바지선 서점입니다. 그래너리 스퀘어(Granary Square) 옆이어서 킹스크로스 세인트판크라스(King's Cross St Pancras)역에서 걸어서 금방입니다. 현재는 요일과 관계없이 매일 정오–오후 7시에 문을 열기 때문에 오후에 찾아가는 일정으로 잡으시는 편이 좋습니다. 30–45분쯤 책을 구경한 다음 운하를 따라 산책을 이어 가 보시기 바랍니다.

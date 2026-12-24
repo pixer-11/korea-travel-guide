@@ -1,10 +1,6 @@
 ---
 title: 'State Art Museum of Adjara: Batumi Travel Guide (4.4★)'
-description: >-
-  The State Art Museum of Adjara is a compact art museum at 8 Zurab Gorgiladze
-  Street in central Batumi, showing permanent and rotating collections of
-  painting and sculpture from several eras. 4.4★ (963 reviews) — what visitors
-  say, hours, and tips.
+description: The State Art Museum of Adjara is a compact art museum at 8 Zurab Gorgiladze Street in central Batumi, showing permanent and rotating collections of painting and sculpture from several eras. 4.4★ (963 reviews). What visitors say, hours, and tips.
 country: Georgia
 region: Batumi
 category: attraction

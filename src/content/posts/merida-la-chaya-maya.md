@@ -1,9 +1,6 @@
 ---
 title: 'La Chaya Maya: Where to Eat in Merida (4.5★)'
-description: >-
-  La Chaya Maya is a very popular Yucatecan-style restaurant on Calle 57 at
-  Calle 62, beside Parque Santa Lucía in Mérida's Centro, and it is open 7am to
-  11pm every day. 4.5★ (26,319 reviews) — what visitors say, hours, and tips.
+description: La Chaya Maya is a very popular Yucatecan-style restaurant on Calle 57 at Calle 62, beside Parque Santa Lucía in Mérida's Centro, and it is open 7am to 11pm every day. 4.5★ (26,319 reviews). What visitors say, hours, and tips.
 country: Mexico
 region: Merida
 category: restaurant

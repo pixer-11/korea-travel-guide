@@ -56,33 +56,15 @@ quickAnswer: >-
   just don't expect to have it to yourself.
 faq:
   - q: Is the U.S. National Arboretum free?
-    a: >-
-      Yes, admission is completely free, though the Arboretum accepts donations
-      and it's a good idea to confirm current hours online before visiting,
-      since it closes earlier than most city parks and shuts entirely on
-      Christmas Day.
+    a: Yes, admission is completely free, though the Arboretum accepts donations and it's a good idea to confirm current hours online before visiting, since it closes earlier than most city parks and shuts entirely on Christmas Day.
   - q: How do I get there without a car?
-    a: >-
-      The nearest Metro stations, Stadium-Armory and Minnesota Ave (both
-      Blue/Orange/Silver lines), are each about a 20-25 minute walk away, so
-      most visitors drive, bike, or take a rideshare directly to the free
-      on-site parking near the R Street NE entrance.
+    a: The nearest Metro stations, Stadium-Armory and Minnesota Ave (both Blue/Orange/Silver lines), are each about a 20-25 minute walk away, so most visitors drive, bike, or take a rideshare directly to the free on-site parking near the R Street NE entrance.
   - q: How long should I plan to spend there?
-    a: >-
-      Budget at least two to three hours to see the Capitol Columns, the
-      National Bonsai & Penjing Museum, and one or two other collections; a full
-      loop of the 446-acre grounds can easily fill half a day.
-  - q: 'When is the best time to visit, and when is it least crowded?'
-    a: >-
-      April brings the famous azalea bloom and the biggest crowds, especially on
-      weekend afternoons; for a quieter visit, come on a weekday morning. Fall
-      (late October–November) is a beautiful, less crowded alternative for
-      foliage.
+    a: Budget at least two to three hours to see the Capitol Columns, the National Bonsai & Penjing Museum, and one or two other collections; a full loop of the 446-acre grounds can easily fill half a day.
+  - q: When is the best time to visit, and when is it least crowded?
+    a: April brings the famous azalea bloom and the biggest crowds, especially on weekend afternoons; for a quieter visit, come on a weekday morning. Fall (late October–November) is a beautiful, less crowded alternative for foliage.
   - q: What's the must-see spot for photos?
-    a: >-
-      The 22 Corinthian columns from the original U.S. Capitol, standing alone
-      in a meadow off Ellipse Road, are the Arboretum's signature sight — best
-      photographed in late-afternoon golden light.
+    a: The 22 Corinthian columns from the original U.S. Capitol, standing alone in a meadow off Ellipse Road, are the Arboretum's signature sight, best photographed in late-afternoon golden light.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-19'

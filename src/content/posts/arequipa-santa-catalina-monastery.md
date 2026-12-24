@@ -1,9 +1,6 @@
 ---
 title: 'Santa Catalina Monastery: Arequipa Travel Guide (4.7★)'
-description: >-
-  Santa Catalina Monastery sits at Santa Catalina 301 in Arequipa's historic
-  centre, a short walk north of the Plaza de Armas. 4.7★ (10,620 reviews) — what
-  visitors say, hours, and tips.
+description: Santa Catalina Monastery sits at Santa Catalina 301 in Arequipa's historic centre, a short walk north of the Plaza de Armas. 4.7★ (10,620 reviews). What visitors say, hours, and tips.
 country: Peru
 region: Arequipa
 category: attraction

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: lake-louise-banff-national-park
-srcHash: 'ffb41f4e2260'
+srcHash: 'd60206a2832b'
 title: 'Parque Nacional Banff: guía de viaje del lago Louise (4.8★)'
 description: El lago Louise, en el Parque Nacional Banff (Alberta), se alimenta de un glaciar y está a 57 km al oeste del pueblo de Banff, con acceso desde la autopista Transcanadiense. En su extremo se alza el glaciar Victoria y en su orilla, el Fairmont Chateau Lake Louise. Tiene una valoración de 4.8★ (29,742 reseñas), y aquí encontrará las opiniones de los visitantes, los horarios y consejos prácticos.
 quickAnswer: En el Parque Nacional Banff (Alberta), a 57 km al oeste del pueblo de Banff y con acceso desde la autopista Transcanadiense, se encuentra el lago Louise, alimentado por las aguas de un glaciar. El glaciar Victoria cierra su extremo más lejano, mientras que en la orilla se levanta el Fairmont Chateau Lake Louise. Como el aparcamiento junto al lago se llena muy temprano, conviene tomar el autobús lanzadera de Parks Canada o llegar fuera de las franjas de mayor afluencia del fin de semana. Los sábados y domingos, el momento más tranquilo suele ser de 7pm a 9pm. Es mejor evitar las franjas de 7am–8am, 9am–10am, 11am–12pm, 2pm–6pm y 9pm–11pm.

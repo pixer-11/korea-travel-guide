@@ -1,10 +1,6 @@
 ---
 title: 'OMSI: Portland Travel Guide (4.5★)'
-description: >-
-  OMSI (Oregon Museum of Science and Industry) sits on the east bank of the
-  Willamette River at 1945 SE Water Ave in Portland's Central Eastside, not far
-  from OMSI/SE Water MAX station. 4.5★ (10,754 reviews) — what visitors say,
-  hours, and tips.
+description: OMSI (Oregon Museum of Science and Industry) sits on the east bank of the Willamette River at 1945 SE Water Ave in Portland's Central Eastside, not far from OMSI/SE Water MAX station. 4.5★ (10,754 reviews). What visitors say, hours, and tips.
 country: United States
 region: Portland
 category: attraction

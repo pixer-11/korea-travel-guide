@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: cairns-cairns-aquarium
-srcHash: 'b96c9a0572af'
+srcHash: 'a3b3db4bd0db'
 title: 凯恩斯水族馆（Cairns Aquarium）旅行指南（4.6★）
 description: 凯恩斯水族馆位于凯恩斯市区5 Florence St，从滨海大道（Esplanade）步行过去用不了多久。馆内按9个生态系统布展，从内陆河流一路延伸到珊瑚礁，共展出16,000多件生物标本。评分4.6★（7,466条评价），本文整理了游客评价、开放时间和参观建议。
 quickAnswer: 凯恩斯水族馆（Cairns Aquarium）位于凯恩斯市区5 Florence St，从滨海大道（Esplanade）步行过去用不了多久。馆内按9个生态系统布展，从内陆河流一路延伸到珊瑚礁，共展出16,000多件生物标本。根据我们的客流数据，上午9:30至下午3:30之间馆内最清静；周末的上午11点–下午2点是人流高峰，最好错开。

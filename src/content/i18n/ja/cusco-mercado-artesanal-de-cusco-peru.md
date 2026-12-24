@@ -1,7 +1,7 @@
 ---
 lang: ja
 slug: cusco-mercado-artesanal-de-cusco-peru
-srcHash: 'd197bb08efe5'
+srcHash: '36810d66f55a'
 title: クスコ民芸品市場（MERCADO ARTESANAL DE CUSCO PERÚ）旅行ガイド（4.4★）
 description: クスコ民芸品市場（MERCADO ARTESANAL DE CUSCO PERÚ）は、Av. El Sol 1226にある民芸品市場です。エル・ソル通りを下りきるあたりにあり、アルマス広場からは下り坂を歩いて15〜20分ほどです。評価は4.4★（口コミ552件）で、訪れた人の感想や営業時間、楽しみ方のコツをまとめました。
 quickAnswer: クスコ民芸品市場（MERCADO ARTESANAL DE CUSCO PERÚ）は、クスコのエル・ソル通りを下りきるあたり、Av. El Sol 1226にある民芸品市場です。アルマス広場からは下り坂を歩いて15〜20分ほどです。現在の営業時間は毎日午前8時〜午後8時なので、朝のうちにも夕方近くにも気軽に立ち寄れます。中心の広場周辺の店に比べて落ち着いているため、アルパカ製品や織物、おみやげをじっくり見比べられます。

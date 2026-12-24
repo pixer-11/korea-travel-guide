@@ -1,6 +1,6 @@
 ---
 title: "Song of the Forest: Chiayi Travel Guide (4.2★)"
-description: "Song of the Forest is a free-standing public artwork in Chiayi City's East District, on Wenhua Road: a large dome built from reclaimed wooden railroad ties inside a small landscaped park. 4.2★ (6,076 reviews) — what visitors say, hours, and tips."
+description: 'Song of the Forest is a free-standing public artwork in Chiayi City''s East District, on Wenhua Road: a large dome built from reclaimed wooden railroad ties inside a small landscaped park. 4.2★ (6,076 reviews). What visitors say, hours, and tips.'
 country: "Taiwan"
 region: "Chiayi"
 category: "attraction"

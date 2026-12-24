@@ -1,10 +1,6 @@
 ---
 title: 'Kolkata Rajbari: Where to Eat (4.6★)'
-description: >-
-  Kolkata Rajbari is a large, easygoing Bengali restaurant on Jatin Das Road in
-  Kalighat, south Kolkata, serving curries, rice dishes and other traditional
-  food at mid-range prices. 4.6★ (17,459 reviews) — what visitors say, hours,
-  and tips.
+description: Kolkata Rajbari is a large, easygoing Bengali restaurant on Jatin Das Road in Kalighat, south Kolkata, serving curries, rice dishes and other traditional food at mid-range prices. 4.6★ (17,459 reviews). What visitors say, hours, and tips.
 country: India
 region: Kolkata
 category: restaurant

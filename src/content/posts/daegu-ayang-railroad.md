@@ -1,6 +1,6 @@
 ---
 title: "Ayang railroad: Daegu Travel Guide (4.1★)"
-description: "Ayang railroad is a former railway bridge over the Geumho River in Jijeo-dong, Dong-gu, Daegu, and today it is a pedestrian walkway. 4.1★ (1,285 reviews) — what visitors say, hours, and tips."
+description: Ayang railroad is a former railway bridge over the Geumho River in Jijeo-dong, Dong-gu, Daegu, and today it is a pedestrian walkway. 4.1★ (1,285 reviews). What visitors say, hours, and tips.
 country: "South Korea"
 region: "Daegu"
 category: "attraction"

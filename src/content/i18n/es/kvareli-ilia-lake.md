@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kvareli-ilia-lake
-srcHash: '66b3c42ac246'
+srcHash: '606d165a4b20'
 title: 'Lago Ilia: guía de viaje de Kvareli (4.6★)'
 description: 'Al norte de Kvareli, en la región vinícola georgiana de Kajetia, el lago Ilia es un embalse con las montañas como telón de fondo. 4.6★ (235 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: Con las montañas como telón de fondo, el lago Ilia es un embalse situado justo al norte de Kvareli, en Kajetia, la región vinícola de Georgia. Se llega en un breve trayecto en taxi desde el centro, y el paseo por la orilla lleva entre una y dos horas. Conviene ir por la mañana, en primavera o durante la vendimia de septiembre–octubre, cuando las cumbres del Cáucaso que se alzan tras el agua suelen verse con mayor nitidez. La visita se completa bien con los túneles de vino de Kvareli y la ciudadela de Gremi.

@@ -1,6 +1,6 @@
 ---
 title: "Temple of Nefertari: Abu Simbel Travel Guide (4.8★)"
-description: "The Temple of Nefertari in Abu Simbel is the smaller of the two rock-cut temples that Ramesses II built on the shore of Lake Nasser. 4.8★ (672 reviews) — what visitors say, hours, and tips."
+description: The Temple of Nefertari in Abu Simbel is the smaller of the two rock-cut temples that Ramesses II built on the shore of Lake Nasser. 4.8★ (672 reviews). What visitors say, hours, and tips.
 country: "Egypt"
 region: "Abu Simbel"
 category: "hidden-gem"

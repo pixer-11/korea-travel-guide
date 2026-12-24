@@ -1,8 +1,6 @@
 ---
 title: 'Luxor Museum: Travel Guide (4.6★)'
-description: >-
-  Luxor Museum sits on the Corniche in Luxor City, between Luxor Temple and
-  Karnak. 4.6★ (8,256 reviews) — what visitors say, hours, and tips.
+description: Luxor Museum sits on the Corniche in Luxor City, between Luxor Temple and Karnak. 4.6★ (8,256 reviews). What visitors say, hours, and tips.
 country: Egypt
 region: Luxor
 category: hidden-gem

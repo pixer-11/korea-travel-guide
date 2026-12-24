@@ -1,6 +1,6 @@
 ---
 title: "Acueductos de Cantalloc: Nazca Travel Guide (4.6★)"
-description: "Acueductos de Cantalloc is an archaeological site about 4 km east of Nazca town, where dozens of spiral stone shafts drop down to underground water channels built by the Nazca culture. 4.6★ (956 reviews) — what visitors say, hours, and tips."
+description: Acueductos de Cantalloc is an archaeological site about 4 km east of Nazca town, where dozens of spiral stone shafts drop down to underground water channels built by the Nazca culture. 4.6★ (956 reviews). What visitors say, hours, and tips.
 country: "Peru"
 region: "Nazca"
 category: "hidden-gem"

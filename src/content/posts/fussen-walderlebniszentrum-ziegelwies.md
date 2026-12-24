@@ -1,6 +1,6 @@
 ---
 title: "Walderlebniszentrum Ziegelwies: Füssen Travel Guide (4.7★)"
-description: "Walderlebniszentrum Ziegelwies in Füssen is a forest-education centre on the Lech river, right on the Bavarian–Tyrolean border. 4.7★ (4,682 reviews) — what visitors say, hours, and tips."
+description: Walderlebniszentrum Ziegelwies in Füssen is a forest-education centre on the Lech river, right on the Bavarian–Tyrolean border. 4.7★ (4,682 reviews). What visitors say, hours, and tips.
 country: "Germany"
 region: "Füssen"
 category: "attraction"

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: birmingham-national-sea-life-centre-birmingham
-srcHash: 'ec3feeaf9b86'
+srcHash: 'add91377c5bc'
 title: 'National SEA LIFE Centre de Birmingham: guía de viaje (4.2★)'
 description: A orillas del canal, en Brindleyplace y a pocos minutos a pie de Broad Street y del centro, se encuentra el National SEA LIFE Centre de Birmingham. Con una valoración de 4.2★ (15,922 reseñas), le contamos qué opinan los visitantes, cuáles son los horarios y qué conviene tener en cuenta.
 quickAnswer: El National SEA LIFE Centre de Birmingham se levanta junto al canal, en Brindleyplace, a un corto paseo de Broad Street y del centro de la ciudad. La franja más tranquila es la de 10am a 11am entre semana. Durante el fin de semana, procure no llegar entre las 12pm y las 5pm, que es cuando más gente hay. Lo recomendable es comprar por internet una entrada con hora asignada y reservar unas dos horas para recorrer el túnel oceánico y ver los pingüinos y las nutrias.

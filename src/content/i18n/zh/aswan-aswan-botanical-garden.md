@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: aswan-aswan-botanical-garden
-srcHash: '5d34c4fd0be0'
+srcHash: 'b4be61637e93'
 title: 阿斯旺植物园旅行指南（4.4★）
 description: 阿斯旺植物园位于尼罗河中的基奇纳岛（Kitchener's Island），就在象岛西侧。评分4.4★（2,436条评价），本文汇总游客评价、开放时间和实用贴士。
 quickAnswer: 阿斯旺植物园占据了整座基奇纳岛（Kitchener's Island）。这座小岛位于阿斯旺的尼罗河中，紧挨着象岛西侧。上岛只能坐船：可以从滨河大道（Corniche）乘三角帆船或摩托艇过去，也可以从象岛短程摆渡。植物园目前的开放时间为上午8点至下午5点。工作日上午8点至11点、周末上午8点至9点人最少，建议早点出发。

@@ -1,9 +1,6 @@
 ---
 title: 'Asian Civilisations Museum: Singapore Travel Guide (4.6★)'
-description: >-
-  The Asian Civilisations Museum in Singapore sits right on the Singapore River
-  at Empress Place, just steps from Raffles Landing Site and a short walk from
-  Raffles Place MRT. 4.6★ (6,455 reviews) — what visitors say, hours, and tips.
+description: The Asian Civilisations Museum in Singapore sits right on the Singapore River at Empress Place, just steps from Raffles Landing Site and a short walk from Raffles Place MRT. 4.6★ (6,455 reviews). What visitors say, hours, and tips.
 country: Singapore
 region: Singapore
 category: attraction

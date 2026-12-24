@@ -1,9 +1,9 @@
 ---
 lang: zh
 slug: koh-samui-mu-ko-ang-thong-national-marine-park
-srcHash: 'e3b29be37337'
+srcHash: '873499dc19dc'
 title: 攀安通国家海洋公园：苏梅岛旅行指南
-description: 攀安通国家海洋公园（Mu Ko Ang Thong National Marine Park）由苏梅岛（Koh Samui）附近的42座石灰岩小岛组成，只能通过班拉码头（Bangrak）或那通码头（Nathon）出发的跟团船游或包船前往。4.7★（4,672条评价）——游客怎么说、开放时间及实用建议，一并奉上。
+description: 攀安通国家海洋公园（Mu Ko Ang Thong National Marine Park）由苏梅岛（Koh Samui）附近的42座石灰岩小岛组成，只能通过班拉码头（Bangrak）或那通码头（Nathon）出发的跟团船游或包船前往。4.7★（4,672条评价）。游客怎么说、开放时间及实用建议，一并奉上。
 quickAnswer: 攀安通国家海洋公园由42座石灰岩小岛组成，坐落在苏梅岛附近海域，唯一的抵达方式是从班拉码头或那通码头出发参加跟团船游或包船前往，没有其他途径。公园大门每天8:00至17:00开放，船只通常安排在上午较晚时段抵达，因此8:00至10:00、大批一日游团队登岛之前，是最清静的时段。建议预留一整天：大多数行程从早上8点持续到下午5点，涵盖观景台徒步、翡翠湖（Emerald Lake）以及浮潜活动。
 faq:
   - q: 从苏梅岛怎样前往攀安通国家海洋公园？

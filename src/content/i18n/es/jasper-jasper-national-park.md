@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: jasper-jasper-national-park
-srcHash: 'f547a4223dc6'
+srcHash: '76086eb3d3d8'
 title: 'Parque Nacional Jasper: guía de viaje (4.8★)'
 description: En las Montañas Rocosas de Alberta, el Parque Nacional Jasper rodea la localidad del mismo nombre, a unas cuatro horas en coche al oeste de Edmonton por la autopista 16. Con una valoración de 4.8★ (13,140 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: En las Montañas Rocosas de Alberta, el Parque Nacional Jasper rodea la localidad del mismo nombre, a unas cuatro horas en coche al oeste de Edmonton por la autopista 16. Para la mayoría de los visitantes, la mejor época va de finales de junio a septiembre, cuando se puede llegar sin problema al lago Maligne, a la Icefields Parkway y a la carretera del monte Edith Cavell. Conviene reservar al menos dos o tres días completos y comprar el pase de Parks Canada antes de entrar en el parque.

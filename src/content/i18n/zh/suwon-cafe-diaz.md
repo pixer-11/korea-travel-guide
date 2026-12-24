@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: suwon-cafe-diaz
-srcHash: '30d71b6471ff'
+srcHash: 'caedf6ac3669'
 title: Cafe Diaz：水原旅行指南
 description: Cafe Diaz 是位于水原市八达区（Paldal-gu）的一家大型设计感咖啡馆，以工业风与植物元素交融的独特室内风格，以及居高不下的访客评分而闻名。
 quickAnswer: Cafe Diaz 是位于水原市八达区（Paldal-gu）的一家大型设计感咖啡馆，以工业风与植物元素交融的独特室内风格，以及持续走高的访客评分（1,800余条评价，评分4.9）而闻名。建议选择工作日上午或平日前往，以确保能有座位；预算方面可按中等消费水平安排咖啡加甜点的花费；由于咖啡馆离水原华城老城区很近，不妨顺路沿华城城墙散步。
@@ -24,7 +24,7 @@ faq:
 
 ## 交通方式
 
-Cafe Diaz位于八达区（Paldal-gu）的Ingye-ro 166beon-gil 48-7号——这里是水原的历史核心区,也是联合国教科文组织（UNESCO）世界遗产水原华城（Suwon Hwaseong Fortress）所在地。从城墙沿线的多个地点都可以步行抵达八达区；如果搭乘公共交通,水原站（Suwon Station，位于盆唐线和京釜线上，并有KTX停靠）是这一带的交通枢纽，从那里打车前往仁溪洞（Ingye-dong）是最简便的方式，车程视路况大约10-15分钟。
+Cafe Diaz位于八达区（Paldal-gu）的Ingye-ro 166beon-gil 48-7号。这里是水原的历史核心区,也是联合国教科文组织（UNESCO）世界遗产水原华城（Suwon Hwaseong Fortress）所在地。从城墙沿线的多个地点都可以步行抵达八达区；如果搭乘公共交通,水原站（Suwon Station，位于盆唐线和京釜线上，并有KTX停靠）是这一带的交通枢纽，从那里打车前往仁溪洞（Ingye-dong）是最简便的方式，车程视路况大约10-15分钟。
 
 如果偏好乘坐公交车，可以留意经过仁溪洞、开往华城南门（八达门，Paldalmun）方向的当地线路，然后步行进入。由于这家咖啡馆位于较小的支路（所谓的"beon-gil"小巷）上，建议在韩国本地地图应用（如Naver Map或Kakao Map）中输入准确地址，而不是使用Google地图，因为后者在韩国定位具体入口时往往不够精准。
 

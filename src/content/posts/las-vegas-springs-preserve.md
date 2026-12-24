@@ -61,14 +61,7 @@ place:
 tags:
   - las vegas
   - hidden gem
-quickAnswer: >-
-  Springs Preserve is a 180-acre desert oasis at 333 S Valley View Blvd, about
-  10 minutes from the Strip, built around the actual freshwater springs that
-  gave Las Vegas its name. Plan on 3–4 hours to cover the walking trails,
-  botanical gardens, and museums, and go right at the 9am opening — it's closed
-  Tuesdays and Wednesdays, and the trails and exhibits stay busy throughout the
-  day on weekends. It's genuinely well-loved and well-visited, so this is less
-  an undiscovered spot and more a well-run one worth timing carefully.
+quickAnswer: Springs Preserve is a 180-acre desert oasis at 333 S Valley View Blvd, about 10 minutes from the Strip, built around the actual freshwater springs that gave Las Vegas its name. Plan on 3–4 hours to cover the walking trails, botanical gardens, and museums, and go right at the 9am opening. It's closed Tuesdays and Wednesdays, and the trails and exhibits stay busy throughout the day on weekends. It's genuinely well-loved and well-visited, so this is less an undiscovered spot and more a well-run one worth timing carefully.
 faq:
   - q: How do I get to Springs Preserve from the Strip?
     a: >-

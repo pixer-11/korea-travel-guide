@@ -1,6 +1,6 @@
 ---
 title: "Olympic Sculpture Park: Seattle Travel Guide (4.5★)"
-description: "Olympic Sculpture Park sits in Seattle's Belltown neighbourhood at 2901 Western Ave, a 9-acre outdoor branch of the Seattle Art Museum that zigzags down to the Elliott Bay shoreline. 4.5★ (9,549 reviews) — what visitors say, hours, and tips."
+description: Olympic Sculpture Park sits in Seattle's Belltown neighbourhood at 2901 Western Ave, a 9-acre outdoor branch of the Seattle Art Museum that zigzags down to the Elliott Bay shoreline. 4.5★ (9,549 reviews). What visitors say, hours, and tips.
 country: "United States"
 region: "Seattle"
 category: "hidden-gem"

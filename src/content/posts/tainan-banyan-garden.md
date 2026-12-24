@@ -1,9 +1,6 @@
 ---
 title: 'Banyan Garden: Tainan Travel Guide (4.7★)'
-description: >-
-  Banyan Garden (榕園) sits inside National Cheng Kung University's Guang-Fu
-  Campus in East District, Tainan, and it's open 24 hours with free entry. 4.7★
-  (3,980 reviews) — what visitors say, hours, and tips.
+description: Banyan Garden (榕園) sits inside National Cheng Kung University's Guang-Fu Campus in East District, Tainan, and it's open 24 hours with free entry. 4.7★ (3,980 reviews). What visitors say, hours, and tips.
 country: Taiwan
 region: Tainan
 category: attraction
@@ -51,26 +48,15 @@ quickAnswer: >-
   and families picnic here, and there's no admission fee to check.
 faq:
   - q: Is there an entry fee for Banyan Garden?
-    a: >-
-      No — it's a free, open part of NCKU's Guang-Fu Campus with no ticket booth
-      or gate.
+    a: No, it's a free, open part of NCKU's Guang-Fu Campus with no ticket booth or gate.
   - q: What are the opening hours?
-    a: >-
-      It's open 24 hours every day, since it's an open campus green space rather
-      than a ticketed attraction.
+    a: It's open 24 hours every day, since it's an open campus green space rather than a ticketed attraction.
   - q: When is the best time to visit to avoid crowds?
-    a: >-
-      Early morning is quietest. Weekday early afternoons during term time tend
-      to be busiest as classes let out.
+    a: Early morning is quietest. Weekday early afternoons during term time tend to be busiest as classes let out.
   - q: How do I get there?
-    a: >-
-      It's inside National Cheng Kung University's Guang-Fu Campus at No. 1
-      Dasyue Road, East District, Tainan — walkable or a short bike/YouBike ride
-      from central Tainan.
+    a: It's inside National Cheng Kung University's Guang-Fu Campus at No. 1 Dasyue Road, East District, Tainan — walkable or a short bike/YouBike ride from central Tainan.
   - q: How long should I spend there?
-    a: >-
-      Most visitors spend 20–40 minutes at the garden itself, or up to an hour
-      if combining it with a walk around the rest of the historic campus.
+    a: Most visitors spend 20–40 minutes at the garden itself, or up to an hour if combining it with a walk around the rest of the historic campus.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-24'

@@ -1,6 +1,6 @@
 ---
 title: "Cape Byron: Byron Bay Travel Guide (4.8★)"
-description: "Cape Byron in Byron Bay is the easternmost point of mainland Australia: a forested headland with a white 1901 lighthouse and a loop walking track about 3 km from the town centre. 4.8★ (187 reviews) — what visitors say, hours, and tips."
+description: 'Cape Byron in Byron Bay is the easternmost point of mainland Australia: a forested headland with a white 1901 lighthouse and a loop walking track about 3 km from the town centre. 4.8★ (187 reviews). What visitors say, hours, and tips.'
 country: "Australia"
 region: "Byron Bay"
 category: "hidden-gem"

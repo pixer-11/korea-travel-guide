@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: bandung-vesper-sky-bar-lounge
-srcHash: '352c6595f354'
+srcHash: '534962a1f55a'
 title: Vesper Sky Bar & Lounge：万隆旅行指南（4.5★）
 description: Vesper Sky Bar & Lounge 是万隆 Jl. L. L. R.E. Martadinata 上的一家露天屋顶酒吧，评分4.5★（383条评价）。这里汇总了游客评价、营业时间和实用贴士。
 quickAnswer: Vesper Sky Bar & Lounge 位于万隆东万隆区（Bandung Wetan）的 Jl. L. L. R.E. Martadinata，也就是当地人常说的廖内街（Jalan Riau）。这是一家露天屋顶酒吧，一边看城市景色，一边吃西班牙小食和烧烤下酒菜。目前每天下午3点营业至午夜。工作日下午3点到4点、周末下午3点到7点通常最清静，周末晚上8点到9点人最多。

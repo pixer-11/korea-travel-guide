@@ -1,7 +1,7 @@
 ---
 lang: ja
 slug: merida-monumento-a-la-patria
-srcHash: '294576573fe2'
+srcHash: '520de8fc4bc4'
 title: 祖国記念碑（Monumento a La Patria）：メリダ観光ガイド（4.8★）
 description: メリダのセントロを貫くモンテホ通り（Paseo de Montejo）。そのロータリーに建つ祖国記念碑は、コロンビア出身の彫刻家ロムロ・ロソ（Rómulo Rozo）がメキシコの歴史をたたえて石に刻んだ作品です。評価4.8★（口コミ12,997件）。訪れた人の声や開放時間、見学のコツをまとめました。
 quickAnswer: 祖国記念碑（Monumento a La Patria）は、メリダのセントロを走るモンテホ通り（Paseo de Montejo）のロータリーに建っています。コロンビア出身の彫刻家ロムロ・ロソ（Rómulo Rozo）が、メキシコの歴史への敬意を込めて石に刻んだ作品です。門はなく24時間開放されており、日が暮れるとライトアップされます。涼しい夕方か早朝に訪れ、20〜40分ほど見て回るのがおすすめです。

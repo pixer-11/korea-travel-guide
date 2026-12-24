@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: iquitos-casa-de-fierro
-srcHash: '7353d330b26f'
+srcHash: '440513973c1e'
 title: 'Casa de Fierro: guía de viaje de Iquitos (4.5★)'
 description: En pleno centro de Iquitos, en la esquina de la Plaza de Armas (Jirón Putumayo 182), se levanta la Casa de Fierro, una casa prefabricada de hierro que suele atribuirse a Gustave Eiffel. Con 4.5★ (1,191 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
 quickAnswer: En la esquina de la Plaza de Armas, en el centro de Iquitos, se encuentra la Casa de Fierro (Jirón Putumayo 182). Esta casa prefabricada de hierro se atribuye por lo general a Gustave Eiffel. Su fachada metálica atornillada puede contemplarse desde la plaza a cualquier hora. En su interior funciona hoy un restaurante, que actualmente abre de lunes a sábado de 11am a 10pm y cierra los domingos. Para ver el exterior bastan unos 20 minutos, aunque la visita se alarga si decide comer en la planta alta.

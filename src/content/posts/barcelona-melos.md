@@ -1,6 +1,6 @@
 ---
 title: 'Melós: Where to Eat in Barcelona'
-description: 'Melós in Barcelona, Spain — a new/trending spot: what it is, where it is, and how to visit.'
+description: Melós is a tasting-counter restaurant in Barcelona's Dreta de l'Eixample, opened by chef Miquel Pardo as his first solo project and already one of the most talked-about tables to open in the city in 2026.
 country: Spain
 region: Barcelona
 category: restaurant

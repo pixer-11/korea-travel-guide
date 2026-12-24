@@ -73,13 +73,7 @@ place:
 tags:
   - labuan bajo
   - local restaurant
-quickAnswer: >-
-  La Moringa is a well-rated, casual-but-polished restaurant on Jl. Trans Flores
-  in Labuan Bajo, best for a relaxed dinner of Indonesian and international
-  dishes after a day trip to Komodo National Park. With a 4.9 rating across
-  2,300+ reviews and mid-range prices, it's a safe, satisfying choice — go early
-  evening (before 7pm) or book ahead to avoid a wait, since it's popular with
-  both travelers and tour groups passing through town.
+quickAnswer: La Moringa is a well-rated, casual-but-polished restaurant on Jl. Trans Flores in Labuan Bajo, best for a relaxed dinner of Indonesian and international dishes after a day trip to Komodo National Park. With a 4.9 rating across 2,300+ reviews and mid-range prices, it's a safe, satisfying choice. Go early evening (before 7pm) or book ahead to avoid a wait, since it's popular with both travelers and tour groups passing through town.
 faq:
   - q: How do I get to La Moringa from the harbor or my hotel?
     a: >-

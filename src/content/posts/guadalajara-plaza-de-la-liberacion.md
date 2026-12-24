@@ -1,6 +1,6 @@
 ---
 title: "Plaza de la Liberación: Guadalajara Travel Guide (4.7★)"
-description: "Plaza de la Liberación is the broad stone square in Guadalajara's Zona Centro that links the back of the Catedral to the columned front of Teatro Degollado. 4.7★ (14,440 reviews) — what visitors say, hours, and tips."
+description: Plaza de la Liberación is the broad stone square in Guadalajara's Zona Centro that links the back of the Catedral to the columned front of Teatro Degollado. 4.7★ (14,440 reviews). What visitors say, hours, and tips.
 country: "Mexico"
 region: "Guadalajara"
 category: "attraction"

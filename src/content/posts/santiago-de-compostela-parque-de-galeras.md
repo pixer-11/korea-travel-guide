@@ -1,9 +1,6 @@
 ---
 title: 'Parque de Galeras: Santiago de Compostela Travel Guide'
-description: >-
-  Parque de Galeras is a small terraced park in the old town of Santiago de
-  Compostela, tucked just below Rúa das Galeras a short walk from the cathedral.
-  4.6★ (532 reviews) — what visitors say, hours, and tips.
+description: Parque de Galeras is a small terraced park in the old town of Santiago de Compostela, tucked just below Rúa das Galeras a short walk from the cathedral. 4.6★ (532 reviews). What visitors say, hours, and tips.
 country: Spain
 region: Santiago de Compostela
 category: attraction

@@ -1,9 +1,6 @@
 ---
 title: 'Lower Duden Waterfalls: Antalya Travel Guide (4.7★)'
-description: >-
-  Lower Duden Waterfalls sits where the Duden River drops straight off a cliff
-  into the Mediterranean, just east of Antalya near Lara Beach. 4.7★ (33,046
-  reviews) — what visitors say, hours, and tips.
+description: Lower Duden Waterfalls sits where the Duden River drops straight off a cliff into the Mediterranean, just east of Antalya near Lara Beach. 4.7★ (33,046 reviews). What visitors say, hours, and tips.
 country: Turkey
 region: Antalya
 category: attraction

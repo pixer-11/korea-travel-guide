@@ -1,6 +1,6 @@
 ---
 title: 'Merdeka Grill (Park Hyatt Kuala Lumpur): Travel Guide'
-description: 'Merdeka Grill (Park Hyatt Kuala Lumpur) in Kuala Lumpur, Malaysia — a new/trending spot: what it is, where it is, and how to visit.'
+description: Merdeka Grill is the new steakhouse-style restaurant inside Park Hyatt Kuala Lumpur, perched on the upper floors of Merdeka 118 — currently Southeast Asia's tallest building.
 country: Malaysia
 region: Kuala Lumpur
 category: trendy
@@ -13,11 +13,11 @@ faq:
   - q: How do I get to Merdeka Grill?
     a: It's inside Park Hyatt Kuala Lumpur, part of the Merdeka 118 tower. The closest rail stop is Merdeka 118 station on the MRT Kajang Line, or take a taxi/Grab directly to the hotel lobby.
   - q: Do I need a reservation?
-    a: Yes — as a recently opened, high-profile restaurant in Southeast Asia's tallest building, tables fill quickly, especially on weekend evenings. Book ahead through Park Hyatt Kuala Lumpur and confirm current hours.
+    a: Yes, as a recently opened, high-profile restaurant in Southeast Asia's tallest building, tables fill quickly, especially on weekend evenings. Book ahead through Park Hyatt Kuala Lumpur and confirm current hours.
   - q: What's the best time to visit?
     a: Evenings, so you get the skyline lit up rather than a daytime view. Weeknights are likely calmer than Friday and Saturday nights while the restaurant is newly trending.
   - q: What should I wear?
-    a: Smart-casual or smarter — the setting is an upscale hotel restaurant with a design-forward dining room, not a casual walk-in spot.
+    a: Smart-casual or smarter. The setting is an upscale hotel restaurant with a design-forward dining room, not a casual walk-in spot.
   - q: Is this the same as the Merdeka 118 observation deck?
     a: No, they're separate. The observation deck has its own ticketing and entrance, distinct from the Park Hyatt's lobby access to Merdeka Grill.
 aiGenerated: true

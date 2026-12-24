@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: fremantle-new-edition
-srcHash: '3795d4c89f54'
+srcHash: '4a4ae4869737'
 title: New Edition书店：弗里曼特尔旅行指南（4.8★）
 description: New Edition是弗里曼特尔西区（West End）的一家独立书店，地址为41 High St，从弗里曼特尔火车站和圆屋（Round House）步行过去都不远。评分4.8★（569条评价），本文汇总游客评价、营业时间和到访建议。
 quickAnswer: New Edition是弗里曼特尔西区（West End）的一家独立书店，位于41 High St，从弗里曼特尔火车站和圆屋（Round House）步行过去都不远。书店目前每天营业，时间为上午9点–晚上9点，白天能逛，晚饭后也能来。如果打算晚上去，最好先确认营业时间。想好好逛一逛的话，留出30–60分钟比较合适。

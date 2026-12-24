@@ -1,6 +1,6 @@
 ---
 title: "Mercado Benito Juárez: Oaxaca Travel Guide (4.5★)"
-description: "Mercado Benito Juárez is the main covered market in Oaxaca's Centro, a block south of the Zócalo on Calle Las Casas, selling produce, mole paste, chocolate, chapulines, mezcal, textiles and crafts. 4.5★ (33,173 reviews) — what visitors say, hours, and tips."
+description: Mercado Benito Juárez is the main covered market in Oaxaca's Centro, a block south of the Zócalo on Calle Las Casas, selling produce, mole paste, chocolate, chapulines, mezcal, textiles and crafts. 4.5★ (33,173 reviews). What visitors say, hours, and tips.
 country: "Mexico"
 region: "Oaxaca"
 category: "hidden-gem"

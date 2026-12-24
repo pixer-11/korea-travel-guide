@@ -1,6 +1,6 @@
 ---
 title: 'House of Tan Yeok Nee: Singapore Travel Guide'
-description: 'House of Tan Yeok Nee in Singapore, Singapore — a new/trending spot: what it is, where it is, and how to visit.'
+description: House of Tan Yeok Nee is a restored 19th-century Teochew mansion on Penang Road in Singapore, now home to Bar Kap, Jing Studio and other food-and-drink concepts inside its original courtyards.
 country: Singapore
 region: Singapore
 category: hidden-gem

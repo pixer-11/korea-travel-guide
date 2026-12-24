@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: aswan-king-jamaica-restaurant-cafe-best-restaurant-in-aswan
-srcHash: 'f09bc399171b'
+srcHash: '158428820626'
 title: 阿斯旺“最佳餐厅”牙买加之王餐厅咖啡馆旅行指南
 description: 号称“阿斯旺最佳餐厅”的牙买加之王餐厅咖啡馆（King Jamaica Restaurant & Café）坐落在象岛上，从阿斯旺滨河大道乘船渡过尼罗河，片刻即到。评分4.7★（1,729条评价）。本文汇总游客评价、营业时间和实用贴士。
 quickAnswer: 号称“阿斯旺最佳餐厅”的牙买加之王餐厅咖啡馆（King Jamaica Restaurant & Café）位于象岛，从阿斯旺滨河大道坐船过尼罗河，用不了多久就到。目前每天早上8点营业至凌晨3点。工作日早上8点至10点、周末早上8点至中午12点客人最少；周末晚上6点至11点最为热闹。

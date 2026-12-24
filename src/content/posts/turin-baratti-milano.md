@@ -68,26 +68,13 @@ quickAnswer: >-
   wait, and skip the 10am–8pm weekend rush if you can.
 faq:
   - q: How do I get to Baratti & Milano?
-    a: >-
-      It's on Piazza Castello at the entrance to the Galleria Subalpina, in
-      central Turin — about a 20-minute walk from Porta Nuova station, or a
-      short tram ride. It's within easy walking distance of the Royal Palace and
-      Palazzo Madama.
+    a: It's on Piazza Castello at the entrance to the Galleria Subalpina, in central Turin — about a 20-minute walk from Porta Nuova station, or a short tram ride. It's within easy walking distance of the Royal Palace and Palazzo Madama.
   - q: What's the best time to visit to avoid crowds?
-    a: >-
-      Weekdays between 9am and 10am, right at opening, are the quietest hours.
-      Weekends stay busy from opening (9am) until close (8pm), so expect a
-      fuller room any time you go on a Saturday or Sunday.
+    a: Weekdays between 9am and 10am, right at opening, are the quietest hours. Weekends stay busy from opening (9am) until close (8pm), so expect a fuller room any time you go on a Saturday or Sunday.
   - q: What should I order?
-    a: >-
-      The bicerin — a layered espresso, drinking chocolate, and cream served
-      unstirred — and a few gianduiotti, Turin's classic hazelnut chocolates
-      sold by weight at the counter.
+    a: The bicerin (a layered espresso, drinking chocolate, and cream served unstirred) and a few gianduiotti, Turin's classic hazelnut chocolates sold by weight at the counter.
   - q: Is it expensive?
-    a: >-
-      It's on the pricier side for a café, reflecting the historic setting and
-      table service, but a coffee at the standing bar costs noticeably less than
-      sitting at a table.
+    a: It's on the pricier side for a café, reflecting the historic setting and table service, but a coffee at the standing bar costs noticeably less than sitting at a table.
   - q: What days is it closed?
     a: It's closed all day Monday. Tuesday through Sunday it's open 9am to 8pm.
 aiGenerated: true

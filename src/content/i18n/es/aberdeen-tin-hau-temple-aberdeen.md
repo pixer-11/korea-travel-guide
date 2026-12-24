@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: aberdeen-tin-hau-temple-aberdeen
-srcHash: 'f03ee22ddb4d'
+srcHash: 'd693703de432'
 title: 'Templo de Tin Hau en Aberdeen: guía de viaje (4.1★)'
 description: 'El Templo de Tin Hau, en Aberdeen, se encuentra en Aberdeen Main Road, al sur de la isla de Hong Kong, a poca distancia a pie del refugio antitifones y del mercado húmedo. 4.1★ (162 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Templo de Tin Hau, en Aberdeen, se encuentra en Aberdeen Main Road, al sur de la isla de Hong Kong, a poca distancia a pie del refugio antitifones y del mercado húmedo. Abre todos los días de 8:00 a 17:00, y el momento más tranquilo para visitarlo es entre las 16:00 y las 17:00; los fines de semana se llena de fieles haciendo ofrendas entre las 8:00 y las 15:00. Calcule entre 15 y 20 minutos, y combine la visita con un paseo por el puerto o una excursión a los restaurantes flotantes.

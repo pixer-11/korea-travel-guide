@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: hobart-elizabeth-street-pier
-srcHash: 'a1ca10f55c1f'
+srcHash: '23bb15161390'
 title: '엘리자베스 스트리트 피어: 호바트 여행 가이드 (4.5★)'
 description: 엘리자베스 스트리트 피어는 호바트 설리번스 코브 해안가의 프랭클린 워프에 있습니다. 평점 4.5★(리뷰 421개)를 받은 이곳의 방문객 후기와 운영 시간, 여행 팁을 모았습니다.
 quickAnswer: 엘리자베스 스트리트 피어(Elizabeth Street Pier)는 호바트 설리번스 코브(Sullivans Cove) 해안가의 프랭클린 워프(Franklin Wharf)에 있습니다. 부두 위에 길게 들어선 건물로, 1층에는 바다를 바라보는 레스토랑과 바가 모여 있고 위층은 숙박 시설입니다. 컨스티튜션 독(Constitution Dock), 브룩 스트리트 피어(Brooke Street Pier), 살라망카 플레이스(Salamanca Place)까지는 걸어서 몇 분이면 닿습니다. 식사를 하고 부두를 따라 산책하려면 1시간 정도 잡으시면 됩니다. 가게마다 운영 시간이 다르니 방문 전에 꼭 확인하시기 바랍니다.

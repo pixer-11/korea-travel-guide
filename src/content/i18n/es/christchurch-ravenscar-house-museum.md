@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: christchurch-ravenscar-house-museum
-srcHash: 'e9c6c98cd472'
+srcHash: 'fbfe62960951'
 title: 'Ravenscar House Museum: guía de viaje de Christchurch (4.6★)'
 description: El Ravenscar House Museum se encuentra en 52 Rolleston Avenue, en el centro de Christchurch, frente a los Jardines Botánicos. Tiene una valoración de 4.6★ (113 reseñas). Aquí encontrará lo que opinan los visitantes, además de horarios y consejos.
 quickAnswer: Frente a los Jardines Botánicos, en 52 Rolleston Avenue, dentro del centro de Christchurch (Christchurch Central City), se encuentra el Ravenscar House Museum. Esta colección privada reúne arte, diseño y antigüedades de Nueva Zelanda, y cada sala está dispuesta como una estancia de una casa habitada. El horario actual es de 10am–5pm. Entre semana, los momentos más tranquilos suelen ser primera hora de la mañana (10am–11am), el mediodía (12pm–1pm) y la última hora (4pm–5pm).

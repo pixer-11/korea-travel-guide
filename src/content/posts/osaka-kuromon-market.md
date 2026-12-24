@@ -1,9 +1,6 @@
 ---
 title: 'Kuromon Market: Osaka Travel Guide (4.1★)'
-description: >-
-  Kuromon Market in Nipponbashi, central Osaka, is a covered food market open
-  daily from 9am to 5pm, best tackled early on a weekday before tour groups fill
-  the aisle. 4.1★ (21,322 reviews) — what visitors say, hours, and tips.
+description: Kuromon Market in Nipponbashi, central Osaka, is a covered food market open daily from 9am to 5pm, best tackled early on a weekday before tour groups fill the aisle. 4.1★ (21,322 reviews). What visitors say, hours, and tips.
 country: Japan
 region: Osaka
 category: hidden-gem

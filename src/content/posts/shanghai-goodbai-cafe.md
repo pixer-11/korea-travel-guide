@@ -17,7 +17,7 @@ gallery: []
 tags:
   - shanghai
   - new & trending
-quickAnswer: Goodbai Cafe is a design-forward cafe-concept-store in Jing'an District, Shanghai, opened by actor Bai Jing Ting, and it has become a Xiaohongshu (Little Red Book) viral hit for its striking interior and the signature Goodbai Latte. Expect queues, a photogenic minimalist space, and a merch/concept-store angle rather than just coffee — go on a weekday morning if you want a shorter wait, and confirm current hours and whether reservations are needed before heading over.
+quickAnswer: Goodbai Cafe is a design-forward cafe-concept-store in Jing'an District, Shanghai, opened by actor Bai Jing Ting, and it has become a Xiaohongshu (Little Red Book) viral hit for its striking interior and the signature Goodbai Latte. Expect queues, a photogenic minimalist space, and a merch/concept-store angle rather than just coffee. Go on a weekday morning if you want a shorter wait, and confirm current hours and whether reservations are needed before heading over.
 faq:
   - q: Where exactly is Goodbai Cafe located?
     a: It's in Jing'an District, Shanghai. Because it's a newly viral spot, confirm the current pinned location on Xiaohongshu, Dianping, or Amap (Gaode Maps) before heading out, as details can shift.

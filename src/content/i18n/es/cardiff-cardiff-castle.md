@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cardiff-cardiff-castle
-srcHash: '4471cc2e2c4b'
+srcHash: '76927b377b34'
 title: 'Castillo de Cardiff (Cardiff Castle): guía de viaje (4.6★)'
 description: El Castillo de Cardiff se alza en Castle Street, en pleno centro de Cardiff, a pocos minutos a pie de las estaciones de Cardiff Central y Queen Street. Con una valoración de 4.6★ (23,100 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y algunos consejos.
 quickAnswer: El Castillo de Cardiff (Cardiff Castle) se encuentra en Castle Street, en el centro de la ciudad, a poca distancia a pie tanto de la estación de Cardiff Central como de la de Queen Street. En un mismo recinto reúne murallas romanas, una torre del homenaje normanda y los suntuosos interiores neogóticos victorianos de William Burges. Abre todos los días hasta las 5 de la tarde. Los momentos más tranquilos son de 10 a 11 de la mañana entre semana y de 9 a 10 de la mañana los fines de semana, antes de la gran afluencia que se registra de 11 de la mañana a 5 de la tarde el sábado y el domingo.

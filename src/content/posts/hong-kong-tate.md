@@ -1,6 +1,6 @@
 ---
 title: 'TATE: Where to Eat in Hong Kong'
-description: 'TATE in Hong Kong, Hong Kong — a new/trending spot: what it is, where it is, and how to visit.'
+description: TATE is Cheffe Vicky Lau's two-Michelin-starred restaurant, now in a new permanent home in Sheung Wan, Hong Kong.
 country: Hong Kong
 region: Hong Kong
 category: restaurant

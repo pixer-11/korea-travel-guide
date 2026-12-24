@@ -1,6 +1,6 @@
 ---
 title: 'Liminal: Istanbul Travel Guide'
-description: 'Liminal in Istanbul, Turkey — a new/trending spot: what it is, where it is, and how to visit.'
+description: Liminal is a cocktail bar in Suadiye, on Istanbul's Asian side, that opened in early 2026 and has quickly become one of the neighbourhood's talking points.
 country: Turkey
 region: Istanbul
 category: hidden-gem

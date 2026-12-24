@@ -1,6 +1,6 @@
 ---
 title: "Kaffeehaus Goldene Waage: Frankfurt Travel Guide (4.6★)"
-description: "Kaffeehaus Goldene Waage is a mid-range coffee house at Markt 5 in Frankfurt's rebuilt Neue Altstadt (Old Town), inside a half-timbered Renaissance house facing the Cathedral. 4.6★ (1,927 reviews) — what visitors say, hours, and tips."
+description: Kaffeehaus Goldene Waage is a mid-range coffee house at Markt 5 in Frankfurt's rebuilt Neue Altstadt (Old Town), inside a half-timbered Renaissance house facing the Cathedral. 4.6★ (1,927 reviews). What visitors say, hours, and tips.
 country: "Germany"
 region: "Frankfurt"
 category: "trendy"

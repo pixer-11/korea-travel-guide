@@ -1,6 +1,6 @@
 ---
 title: "Gombori Pass: Telavi Travel Guide (4.7★)"
-description: "Gombori Pass is the mountain crossing on the Vaziani–Gombori–Telavi road, the short way from Tbilisi to Telavi over the Gombori Range at around 1,600 metres. 4.7★ (447 reviews) — what visitors say, hours, and tips."
+description: Gombori Pass is the mountain crossing on the Vaziani–Gombori–Telavi road, the short way from Tbilisi to Telavi over the Gombori Range at around 1,600 metres. 4.7★ (447 reviews). What visitors say, hours, and tips.
 country: "Georgia"
 region: "Telavi"
 category: "hidden-gem"

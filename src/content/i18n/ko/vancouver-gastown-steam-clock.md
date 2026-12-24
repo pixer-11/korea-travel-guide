@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: vancouver-gastown-steam-clock
-srcHash: '0628d3e51ac6'
+srcHash: '8467708f0120'
 title: '개스타운 증기 시계: 밴쿠버 여행 가이드 (4.5★)'
 description: 개스타운 증기 시계(Gastown Steam Clock)는 밴쿠버 개스타운의 305 Water St에 있으며, 워터프론트역에서 동쪽으로 조금만 걸으면 닿습니다. 리뷰 29,313개에서 4.5★를 받은 이곳의 방문객 평가와 관람 시간, 여행 팁을 정리했습니다.
 quickAnswer: 개스타운 증기 시계(Gastown Steam Clock)는 밴쿠버 개스타운의 305 Water St에 있습니다. 워터프론트역(Waterfront Station)에서 동쪽으로 조금만 걸으면 됩니다. 길가에 서 있어서 24시간 언제든 볼 수 있고, 15분마다 증기 기적을 울립니다. 평일에는 오전 7시–8시와 오후 10시–11시가 가장 한산합니다. 반면 주말 오전 11시–오후 9시에는 모퉁이가 사람들로 꽉 차니 피하시는 게 좋습니다.

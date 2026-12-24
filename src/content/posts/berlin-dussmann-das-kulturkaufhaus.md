@@ -1,10 +1,6 @@
 ---
 title: 'Dussmann das KulturKaufhaus: Berlin Travel Guide (4.8★)'
-description: >-
-  Dussmann das KulturKaufhaus is a multi-floor book, music and film store at
-  Friedrichstraße 90 in Berlin's Mitte district, a short walk from S+U
-  Friedrichstraße station. 4.8★ (22,930 reviews) — what visitors say, hours, and
-  tips.
+description: Dussmann das KulturKaufhaus is a multi-floor book, music and film store at Friedrichstraße 90 in Berlin's Mitte district, a short walk from S+U Friedrichstraße station. 4.8★ (22,930 reviews). What visitors say, hours, and tips.
 country: Germany
 region: Berlin
 category: hidden-gem

@@ -54,29 +54,15 @@ quickAnswer: >-
   including travel time.
 faq:
   - q: Do I need to book tickets in advance?
-    a: >-
-      Yes — visits are guided-tour only on a fixed schedule, and slots can sell
-      out on weekends and holidays, so book online ahead rather than arriving
-      unannounced.
+    a: Yes, visits are guided-tour only on a fixed schedule, and slots can sell out on weekends and holidays, so book online ahead rather than arriving unannounced.
   - q: How long does a visit take?
-    a: >-
-      The guided tour itself runs about 60-75 minutes; allow extra time for the
-      uphill walk from the metro and for exploring the adjacent Capodimonte park
-      or museum.
+    a: The guided tour itself runs about 60-75 minutes; allow extra time for the uphill walk from the metro and for exploring the adjacent Capodimonte park or museum.
   - q: How do I get there from central Naples?
-    a: >-
-      Take Metro Line 1 or 2 to Piazza Cavour or Museo station, then walk about
-      15-20 minutes uphill along Via Capodimonte, or take a taxi (around 10
-      minutes) or local bus up the hill.
+    a: Take Metro Line 1 or 2 to Piazza Cavour or Museo station, then walk about 15-20 minutes uphill along Via Capodimonte, or take a taxi (around 10 minutes) or local bus up the hill.
   - q: Is it a hidden or quiet site?
-    a: >-
-      No — it's a well-known, heavily reviewed attraction (4.7 stars, over
-      13,000 reviews), so expect crowds, especially midday and in peak season
-      (April-October).
+    a: No, it's a well-known, heavily reviewed attraction (4.7 stars, over 13,000 reviews), so expect crowds, especially midday and in peak season (April-October).
   - q: What's nearby to combine with the visit?
-    a: >-
-      The Museo di Capodimonte and its royal park sit right next door, making it
-      easy to turn the catacombs into a half-day outing on the Capodimonte hill.
+    a: The Museo di Capodimonte and its royal park sit right next door, making it easy to turn the catacombs into a half-day outing on the Capodimonte hill.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-20'

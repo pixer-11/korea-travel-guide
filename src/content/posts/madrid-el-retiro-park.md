@@ -1,9 +1,6 @@
 ---
 title: 'El Retiro Park: Madrid Travel Guide (4.8★)'
-description: >-
-  El Retiro Park sits in Madrid's Retiro district, a 15-minute walk east of Sol
-  and steps from the Prado. 4.8★ (218,871 reviews) — what visitors say, hours,
-  and tips.
+description: El Retiro Park sits in Madrid's Retiro district, a 15-minute walk east of Sol and steps from the Prado. 4.8★ (218,871 reviews). What visitors say, hours, and tips.
 country: Spain
 region: Madrid
 category: attraction

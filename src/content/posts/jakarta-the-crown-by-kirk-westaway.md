@@ -1,6 +1,6 @@
 ---
 title: 'The Crown by Kirk Westaway: Where to Eat in Jakarta'
-description: 'The Crown by Kirk Westaway in Jakarta, Indonesia — a new/trending spot: what it is, where it is, and how to visit.'
+description: The Crown by Kirk Westaway sits on the 22nd floor of Fairmont Jakarta, in the Senayan/SCBD area, serving a modern British tasting menu with panoramic city views.
 country: Indonesia
 region: Jakarta
 category: restaurant
@@ -9,16 +9,16 @@ gallery: []
 tags:
   - jakarta
   - new & trending
-quickAnswer: The Crown by Kirk Westaway sits on the 22nd floor of Fairmont Jakarta, in the Senayan/SCBD area, serving a modern British tasting menu with panoramic city views. It's a special-occasion, reservation-only restaurant — book well ahead, especially for a window table at sunset. Confirm exact hours and menu pricing directly with Fairmont Jakarta before you go, since details on a newly opened venue shift fast.
+quickAnswer: The Crown by Kirk Westaway sits on the 22nd floor of Fairmont Jakarta, in the Senayan/SCBD area, serving a modern British tasting menu with panoramic city views. It's a special-occasion, reservation-only restaurant. Book well ahead, especially for a window table at sunset. Confirm exact hours and menu pricing directly with Fairmont Jakarta before you go, since details on a newly opened venue shift fast.
 faq:
   - q: How do I get to The Crown by Kirk Westaway?
     a: It's on the 22nd floor of Fairmont Jakarta in the Senayan/SCBD area, on Jl. Asia Afrika. Taxis and ride-hailing apps (Gojek, Grab) are the easiest way in from most parts of the city.
   - q: Do I need a reservation?
-    a: Yes — as a newly opened, high-profile fine-dining restaurant, tables are booking up quickly. Reserve ahead, especially for weekend evenings or a window table.
+    a: Yes, as a newly opened, high-profile fine-dining restaurant, tables are booking up quickly. Reserve ahead, especially for weekend evenings or a window table.
   - q: What kind of food does it serve?
     a: A modern interpretation of British cuisine from chef Kirk Westaway, known for his Michelin-starred work in Hong Kong. Exact menu and pricing details are best confirmed directly with the restaurant since it's a recent opening.
   - q: What's the best time to go for the view?
-    a: Sunset is the prime window — the light over the skyline is at its best before Jakarta's evening haze sets in. An early evening reservation also tends to be calmer than peak weekend slots.
+    a: Sunset is the prime window. The light over the skyline is at its best before Jakarta's evening haze sets in. An early evening reservation also tends to be calmer than peak weekend slots.
   - q: What else is nearby?
     a: Senayan City mall and the Gelora Bung Karno stadium complex are both close by, making it easy to combine dinner with an afternoon in the Senayan area.
 aiGenerated: true

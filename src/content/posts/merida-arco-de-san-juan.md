@@ -1,6 +1,6 @@
 ---
 title: "Arco de San Juan: Merida Travel Guide (4.3★)"
-description: "Arco de San Juan is a colonial-era stone arch on Calle 64 in Mérida's Centro, at the edge of Parque de San Juan and about a 10-minute walk south of the Plaza Grande. 4.3★ (151 reviews) — what visitors say, hours, and tips."
+description: Arco de San Juan is a colonial-era stone arch on Calle 64 in Mérida's Centro, at the edge of Parque de San Juan and about a 10-minute walk south of the Plaza Grande. 4.3★ (151 reviews). What visitors say, hours, and tips.
 country: "Mexico"
 region: "Merida"
 category: "hidden-gem"

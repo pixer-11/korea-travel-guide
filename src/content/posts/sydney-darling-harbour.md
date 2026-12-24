@@ -1,6 +1,6 @@
 ---
 title: "Darling Harbour: Sydney Travel Guide (4.7★)"
-description: "Darling Harbour is the waterfront precinct on the western edge of Sydney's CBD. 4.7★ (65,380 reviews) — what visitors say, hours, and tips."
+description: Darling Harbour is the waterfront precinct on the western edge of Sydney's CBD. 4.7★ (65,380 reviews). What visitors say, hours, and tips.
 country: "Australia"
 region: "Sydney"
 category: "attraction"

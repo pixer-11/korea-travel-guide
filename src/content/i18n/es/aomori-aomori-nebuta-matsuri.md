@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: aomori-aomori-nebuta-matsuri
-srcHash: '75172764f970'
+srcHash: '07f9fcf924b2'
 title: 'Aomori Nebuta Matsuri: lo que conviene saber (Aomori)'
 description: Las fechas anunciadas del Aomori Nebuta Matsuri eran del 2 al 7 de agosto de 2026, en la ciudad de Aomori, en el norte de Honshu.
 quickAnswer: Las fechas anunciadas del Aomori Nebuta Matsuri eran del 2 al 7 de agosto de 2026, en la ciudad de Aomori, en el norte de Honshu. Cada noche, unas carrozas iluminadas gigantescas con forma de guerreros (nebuta) recorrían las calles del centro. Las acompañaban bailarines haneto y tambores taiko, y la última noche correspondía al desfile de clausura con entrega de premios. Por lo general, las primeras noches entre semana eran las menos concurridas. El festival ofrecía tanto puntos gratuitos a pie de calle a lo largo del recorrido como asientos de pago en gradas.

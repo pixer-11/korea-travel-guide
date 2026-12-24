@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: waitomo-waitomo-glowworm-caves
-srcHash: '4879aecb840e'
+srcHash: '093ea3bd2351'
 title: 怀托摩萤火虫洞旅行指南（4.5★）
 description: 怀托摩萤火虫洞位于怀托摩村（39 Waitomo Village Road），从奥克兰向南开车约三小时可达。4.5★（13,766条评价），游客口碑、开放时间和游览建议都在这里。
 quickAnswer: 怀托摩萤火虫洞位于怀托摩村，地址为39 Waitomo Village Road，从奥克兰向南开车约三小时。游客先跟着向导穿过几座石灰岩洞厅，最后安静地乘船，从满是萤火虫的洞顶下漂过。建议提前在网上预订固定场次。从奥克兰来的一日游大巴比较集中，尽量选一早或傍晚的场次。洞内游览约45分钟，游客中心也要再留些时间。

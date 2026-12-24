@@ -1,9 +1,9 @@
 ---
 lang: zh
 slug: istanbul-kinu-cafe
-srcHash: '813549037fe3'
+srcHash: 'c80c63e11aef'
 title: kinu café：伊斯坦布尔旅行指南
-description: kinu café是土耳其伊斯坦布尔新近走红的人气店。本文介绍它的特色、位置和到访攻略。
+description: kinu café于2026年4月在伊斯坦布尔贝伊奥卢区（Beyoğlu）开业，只卖抹茶。
 quickAnswer: kinu café于2026年4月在伊斯坦布尔贝伊奥卢区（Beyoğlu）开业，只卖抹茶。店内的日式极简风格空间由设计工作室KUD操刀，背后的运营方是生活方式平台Illusory Superiority。开业不久，这里就吸引了城中越来越多的抹茶爱好者。想不排队就有座位，最好挑工作日上午去。出发前请先确认最新营业时间，以及是否需要预约。
 faq:
   - q: kinu café具体在哪里？

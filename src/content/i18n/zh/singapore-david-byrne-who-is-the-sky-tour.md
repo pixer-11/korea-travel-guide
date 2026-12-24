@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: singapore-david-byrne-who-is-the-sky-tour
-srcHash: '7e2ddd19d6e0'
+srcHash: 'f0bf9f73efde'
 title: 大卫·伯恩“谁是天空？”巡演新加坡站：观演须知
 description: 大卫·伯恩“谁是天空？”巡演新加坡站的日程为2026年8月7日，演出地点是圣淘沙门户（Sentosa Gateway）星宇表演艺术中心内的星宇剧院。同台的是一支由乐手、歌手和舞者组成的13人团队。
 quickAnswer: 大卫·伯恩“谁是天空？”巡演新加坡站的日程为2026年8月7日，演出地点是圣淘沙门户（Sentosa Gateway）星宇表演艺术中心内的星宇剧院。与他同台的是一支由乐手、歌手和舞者组成的13人团队。门票在演出前已开售。场馆紧邻怡丰城（VivoCity），周边可逛可吃的地方不少，消磨一个下午绰绰有余。

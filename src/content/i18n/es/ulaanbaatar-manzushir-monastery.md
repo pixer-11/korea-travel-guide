@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: ulaanbaatar-manzushir-monastery
-srcHash: 'ca65c3006150'
+srcHash: 'ea880650fafa'
 title: 'Monasterio de Manzushir: guía de viaje de Ulán Bator (4.6★)'
 description: En la ladera sur del Bogd Khan Uul, a pocos minutos en coche por encima de Zuunmod y a unos 45 km al sur del centro de Ulán Bator, se alzan las ruinas del monasterio budista de Manzushir, del siglo XVIII. Con 4.6★ (467 reseñas), le contamos qué opinan los visitantes, los horarios y algunos consejos.
 quickAnswer: 'En la ladera sur del Bogd Khan Uul, a pocos minutos en coche por encima de Zuunmod y a unos 45 km al sur del centro de Ulán Bator (Ulaanbaatar), se conservan las ruinas del monasterio budista de Manzushir, fundado en el siglo XVIII. Conviene reservarle media jornada: primero, una visita al pequeño museo y al caldero de bronce; después, la subida hasta las pinturas rupestres que dominan las ruinas. Recibe muchos menos visitantes que los templos de la capital, de modo que rara vez se llena, ni siquiera un fin de semana de verano.'

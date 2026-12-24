@@ -47,28 +47,15 @@ quickAnswer: >-
   only if driving south into the city.
 faq:
   - q: Is it free to visit the Golden Gate Bridge?
-    a: >-
-      Yes — walking, biking, and visiting the Welcome Center are all free. Only
-      drivers heading southbound into San Francisco pay a toll, collected
-      electronically with no cash option at the plaza.
+    a: Yes, walking, biking, and visiting the Welcome Center are all free. Only drivers heading southbound into San Francisco pay a toll, collected electronically with no cash option at the plaza.
   - q: How long does it take to walk across?
-    a: >-
-      The pedestrian sidewalk is about 1.7 miles one-way; most visitors take 45
-      minutes to an hour each direction, longer with photo stops.
+    a: The pedestrian sidewalk is about 1.7 miles one-way; most visitors take 45 minutes to an hour each direction, longer with photo stops.
   - q: What's the best time to see the bridge without fog?
-    a: >-
-      Early morning before 10am or the hour before sunset usually offer the
-      clearest views; September and October tend to have the least fog overall.
+    a: Early morning before 10am or the hour before sunset usually offer the clearest views; September and October tend to have the least fog overall.
   - q: Where's the best photo spot?
-    a: >-
-      Battery Spencer in the Marin Headlands, just north of the bridge, is the
-      classic wide shot with the towers and city skyline; Fort Point below the
-      south end gives a dramatic close-up angle.
+    a: Battery Spencer in the Marin Headlands, just north of the bridge, is the classic wide shot with the towers and city skyline; Fort Point below the south end gives a dramatic close-up angle.
   - q: How do I get there without a car?
-    a: >-
-      Muni buses 28 and 29 stop near the toll plaza on the San Francisco side,
-      and Golden Gate Transit buses cross the bridge from downtown to Marin
-      viewpoints.
+    a: Muni buses 28 and 29 stop near the toll plaza on the San Francisco side, and Golden Gate Transit buses cross the bridge from downtown to Marin viewpoints.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-14'

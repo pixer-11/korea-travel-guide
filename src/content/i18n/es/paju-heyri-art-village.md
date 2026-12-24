@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: paju-heyri-art-village
-srcHash: 'b358d390aafc'
+srcHash: '52e2ae3e9ac0'
 title: Heyri Art Village en Paju
 description: Heyri Art Village es un distrito cultural construido desde cero en Paju, a unos 40–50 minutos al norte del centro de Seúl, repleto de pequeños museos, galerías y librerías.
 quickAnswer: Heyri Art Village es un distrito cultural construido desde cero en Paju, a unos 40–50 minutos al norte del centro de Seúl, repleto de pequeños museos, galerías, librerías y edificios de autor pensados para recorrerse a pie en unas 3–4 horas. Combina bien con una visita a la cercana Paju Book City o a la zona de Imjingak/DMZ, ya que las tres se encuentran a lo largo de la misma carretera al norte de Seúl. Ve una mañana entre semana si quieres encontrar los callejones tranquilos, y comprueba qué galerías están abiertas antes de ir, ya que algunos espacios más pequeños rotan sus exposiciones o cierran los lunes.
@@ -40,11 +40,11 @@ Muchos visitantes también reservan un tour de medio día que combina Heyri con 
 
 Reserva al menos 3–4 horas para recorrer bien el pueblo; es más grande y montañoso de lo que sugieren las fotos. Algunos puntos destacados a tener en cuenta mientras paseas:
 
-- **Pequeños museos temáticos** — Heyri es conocido por colecciones muy específicas: salas dedicadas al arte del libro, la fotografía, la ilustración y el arte moderno coreano. Los nombres y horarios cambian, así que conviene vivirlo como una experiencia de "descubrir sobre la marcha" más que seguir una lista fija.
-- **La arquitectura en sí** — Muchos edificios fueron diseñados por arquitectos coreanos destacados como declaraciones personales, así que incluso si te saltas las exposiciones de pago, vale la pena el paseo entre fachadas de acero corrugado, hormigón visto y aleros en voladizo.
-- **Librerías y tiendas de diseño** — Librerías independientes y boutiques de artesanía y diseño están repartidas por todo el pueblo, reflejo de las raíces literarias de sus fundadores.
-- **Cafés con vistas** — Varios cafés de varios pisos construidos en la ladera ofrecen asientos en la azotea o junto a la ventana con vistas a los tejados del pueblo y al campo circundante; una buena parada para descansar a mitad del recorrido.
-- **Esculturas al aire libre y zonas verdes abiertas** — Hay instalaciones de arte público entre los edificios, y los espacios verdes abiertos hacen que sea cómodo para los niños correr entre una parada y otra.
+- **Pequeños museos temáticos**: Heyri es conocido por colecciones muy específicas: salas dedicadas al arte del libro, la fotografía, la ilustración y el arte moderno coreano. Los nombres y horarios cambian, así que conviene vivirlo como una experiencia de "descubrir sobre la marcha" más que seguir una lista fija.
+- **La arquitectura en sí**: Muchos edificios fueron diseñados por arquitectos coreanos destacados como declaraciones personales, así que incluso si te saltas las exposiciones de pago, vale la pena el paseo entre fachadas de acero corrugado, hormigón visto y aleros en voladizo.
+- **Librerías y tiendas de diseño**: Librerías independientes y boutiques de artesanía y diseño están repartidas por todo el pueblo, reflejo de las raíces literarias de sus fundadores.
+- **Cafés con vistas**: Varios cafés de varios pisos construidos en la ladera ofrecen asientos en la azotea o junto a la ventana con vistas a los tejados del pueblo y al campo circundante; una buena parada para descansar a mitad del recorrido.
+- **Esculturas al aire libre y zonas verdes abiertas**: Hay instalaciones de arte público entre los edificios, y los espacios verdes abiertos hacen que sea cómodo para los niños correr entre una parada y otra.
 
 ## Cuándo ir
 

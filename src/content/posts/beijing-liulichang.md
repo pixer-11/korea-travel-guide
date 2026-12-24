@@ -1,6 +1,6 @@
 ---
 title: "Liulichang: Beijing Travel Guide (4.5★)"
-description: "Liulichang is a restored lane of calligraphy, painting and antique shops in Xicheng District, Beijing, about a ten-minute walk south of Hepingmen Station on Line 2. 4.5★ (150 reviews) — what visitors say, hours, and tips."
+description: Liulichang is a restored lane of calligraphy, painting and antique shops in Xicheng District, Beijing, about a ten-minute walk south of Hepingmen Station on Line 2. 4.5★ (150 reviews). What visitors say, hours, and tips.
 country: "China"
 region: "Beijing"
 category: "hidden-gem"

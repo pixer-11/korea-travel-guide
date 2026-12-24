@@ -78,30 +78,15 @@ quickAnswer: >-
   early.
 faq:
   - q: Where exactly is Maison Trang located?
-    a: >-
-      At 24-26 Võ Thị Sáu in the Thuận Hóa ward of Hue, on the south side of the
-      Perfume River, close to many central hotels and a short ride from the
-      Imperial City.
+    a: At 24-26 Võ Thị Sáu in the Thuận Hóa ward of Hue, on the south side of the Perfume River, close to many central hotels and a short ride from the Imperial City.
   - q: How do I get there without a car?
-    a: >-
-      Use the Grab app (Vietnam's main ride-hailing service) or a metered taxi —
-      Hue has no metro or extensive public bus network geared to tourists.
-      Walking is feasible if you're staying in Thuận Hóa or Phú Hội.
+    a: Use the Grab app (Vietnam's main ride-hailing service) or a metered taxi. Hue has no metro or extensive public bus network geared to tourists. Walking is feasible if you're staying in Thuận Hóa or Phú Hội.
   - q: What should I order first?
-    a: >-
-      Start with bún bò Huế for the city's signature spicy noodle soup, then
-      share bánh khoái (crispy pancake) and the bánh bèo/nậm/lọc trio of steamed
-      rice cakes for a fuller taste of Hue home-style cooking.
+    a: Start with bún bò Huế for the city's signature spicy noodle soup, then share bánh khoái (crispy pancake) and the bánh bèo/nậm/lọc trio of steamed rice cakes for a fuller taste of Hue home-style cooking.
   - q: Is it expensive?
-    a: >-
-      No — it's listed at the lowest price tier, making it an affordable option
-      even with the standout 4.8 rating from thousands of reviews. Exact prices
-      vary, so check current menu pricing on arrival.
+    a: No, it's listed at the lowest price tier, making it an affordable option even with the standout 4.8 rating from thousands of reviews. Exact prices vary, so check current menu pricing on arrival.
   - q: What's the best time to visit to avoid crowds?
-    a: >-
-      Aim for right at opening or the mid-afternoon lull between lunch and
-      dinner; peak hours (12-1:30pm and 6:30-8pm) can mean a short wait given
-      its popularity.
+    a: Aim for right at opening or the mid-afternoon lull between lunch and dinner; peak hours (12-1:30pm and 6:30-8pm) can mean a short wait given its popularity.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-07'

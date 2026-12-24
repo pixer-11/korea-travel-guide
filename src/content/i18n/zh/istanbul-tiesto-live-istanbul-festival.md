@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: istanbul-tiesto-live-istanbul-festival
-srcHash: '1d71691e4dbc'
+srcHash: '3fc4c90fa901'
 title: 铁斯托伊斯坦布尔音乐节演出须知（伊斯坦布尔）
 description: 这届音乐节的日程为2026年8月8日，由铁斯托（Tiësto）领衔，场地是历史半岛马尔马拉海沿岸的耶尼卡帕节庆公园（Festival Alanı Yenikapı）。
 quickAnswer: 这届音乐节的日程为2026年8月8日，由铁斯托（Tiësto）领衔，场地是历史半岛马尔马拉海沿岸的耶尼卡帕节庆公园（Festival Alanı Yenikapı）。耶尼卡帕本身就是伊斯坦布尔最大的交通枢纽之一，T1有轨电车、M1A/M1B地铁和马尔马拉伊铁路（Marmaray）都在这里设站，下车步行不远便是场地。票档、入场时间和舞台安排等信息，始终没有在公开资料中出现。

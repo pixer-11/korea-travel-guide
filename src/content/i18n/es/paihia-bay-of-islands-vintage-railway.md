@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: paihia-bay-of-islands-vintage-railway
-srcHash: '790d8718883b'
+srcHash: 'ae79aa771387'
 title: 'Bay of Islands Vintage Railway: guía de viaje desde Paihia (4.6★)'
 description: 'El Bay of Islands Vintage Railway sale del número 102 de Gillies Street, en Kawakawa, a pocos minutos en coche de Paihia hacia el interior. Su fama se debe a que los trenes circulan por el centro mismo de la calle principal del pueblo. 4.6★ (558 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: El Bay of Islands Vintage Railway sale del número 102 de Gillies Street, en Kawakawa, a pocos minutos en coche de Paihia hacia el interior. Su fama se debe a que los trenes circulan por el centro mismo de la calle principal del pueblo. Actualmente el recinto abre de lunes a jueves de 8am–5pm y de viernes a domingo de 9:30am–3:30pm. Los trenes, sin embargo, tienen su propio horario de salidas, así que conviene consultar la web oficial del ferrocarril antes de ponerse en camino. Reserve media jornada y aproveche para conocer los baños Hundertwasser (Hundertwasser Toilets), que quedan a dos pasos.

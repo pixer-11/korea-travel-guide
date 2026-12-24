@@ -1,6 +1,6 @@
 ---
 title: 'Baroof: Lyon Travel Guide'
-description: 'Baroof in Lyon, France — a new/trending spot: what it is, where it is, and how to visit.'
+description: Baroof is a hybrid bar in Lyon's 7th arrondissement, roughly between Jean Macé and Gerland, that turns into an urban guinguette on its terrace in summer and an après-ski-style den indoors come winter.
 country: France
 region: Lyon
 category: hidden-gem

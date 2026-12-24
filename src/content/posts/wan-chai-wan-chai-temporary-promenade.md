@@ -1,9 +1,6 @@
 ---
 title: 'Wan Chai Temporary Promenade: Travel Guide (4.2★)'
-description: >-
-  The Wan Chai Temporary Promenade is a waterfront walkway behind the Hong Kong
-  Convention and Exhibition Centre in Wan Chai, open 24 hours with no admission
-  fee. 4.2★ (548 reviews) — what visitors say, hours, and tips.
+description: The Wan Chai Temporary Promenade is a waterfront walkway behind the Hong Kong Convention and Exhibition Centre in Wan Chai, open 24 hours with no admission fee. 4.2★ (548 reviews). What visitors say, hours, and tips.
 country: Hong Kong
 region: Wan Chai
 category: attraction

@@ -1,6 +1,6 @@
 ---
 title: 'Ignis Table: Where to Eat in Shanghai'
-description: 'Ignis Table in Shanghai, China — a new/trending spot: what it is, where it is, and how to visit.'
+description: Ignis Table is a newly opened chef's table restaurant in Zhonghua Mansion, led by chef Julien Xu (ex-Ultraviolet, ex-Rêver), serving a single tasting menu, on the pricier side for the city, built around premium seafood.
 country: China
 region: Shanghai
 category: restaurant
@@ -13,7 +13,7 @@ faq:
   - q: How much does a meal at Ignis Table cost?
     a: The set menu sits on the pricier side for the city. Confirm the current price, and whether it includes service or drinks, directly with the restaurant when you reserve.
   - q: Do I need a reservation?
-    a: Yes. It's a chef's table format with limited seating built around a single tasting menu, so walk-ins aren't realistic — book ahead, especially for weekends.
+    a: Yes. It's a chef's table format with limited seating built around a single tasting menu, so walk-ins aren't realistic. Book ahead, especially for weekends.
   - q: Where exactly is it located?
     a: Inside Zhonghua Mansion, a multi-restaurant building in central Shanghai. Confirm the specific floor or unit when booking, since details can shift for newly opened venues.
   - q: Who is the chef and why does that matter?

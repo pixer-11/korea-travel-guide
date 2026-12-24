@@ -1,10 +1,6 @@
 ---
 title: 'Gaslamp Quarter: San Diego Travel Guide (4.5★)'
-description: >-
-  The Gaslamp Quarter is downtown San Diego's historic district: about 16 blocks
-  of Victorian-era commercial buildings along Fifth Avenue, between Broadway and
-  the Convention Center. 4.5★ (2,377 reviews) — what visitors say, hours, and
-  tips.
+description: 'The Gaslamp Quarter is downtown San Diego''s historic district: about 16 blocks of Victorian-era commercial buildings along Fifth Avenue, between Broadway and the Convention Center. 4.5★ (2,377 reviews). What visitors say, hours, and tips.'
 country: United States
 region: San Diego
 category: hidden-gem

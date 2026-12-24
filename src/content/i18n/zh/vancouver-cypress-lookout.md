@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: vancouver-cypress-lookout
-srcHash: '52906ca13cef'
+srcHash: '4c10a4046aad'
 title: 赛普拉斯观景台：温哥华旅行指南（4.8★）
 description: 赛普拉斯观景台（Cypress Lookout）位于西温哥华的赛普拉斯碗路旁，是上赛普拉斯山途中的一处路边停车观景点，温哥华市区、布勒内湾和狮门大桥一览无余。评分4.8★（2,707条评价），游客评价、开放时间和实用建议都在这里。
 quickAnswer: 赛普拉斯观景台（Cypress Lookout）位于西温哥华的赛普拉斯碗路（Cypress Bowl Road）旁，是上赛普拉斯山（Cypress Mountain）途中的一处路边停车观景点，温哥华市区、布勒内湾和狮门大桥尽收眼底。从1号高速公路8号出口驶出，沿盘山路开上去，在栏杆边留出20–40分钟就够了。最好挑个晴朗的傍晚去，看完日落再看城市灯火。观景台的停车场不大，很快就会停满，记得早点到。

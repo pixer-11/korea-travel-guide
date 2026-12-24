@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hsinchu-hsinchu-moat-park
-srcHash: 'e13ea3230b14'
+srcHash: '2c96ff1ec1ab'
 title: 'Parque del Foso de Hsinchu: guía de viaje (4.3★)'
 description: Entre la estación de Hsinchu y la Puerta Yingxi (la Puerta Este), en el distrito Este de la ciudad, se extiende el Parque del Foso de Hsinchu, una larga y estrecha franja verde que sigue el antiguo foso de la dinastía Qing. Con una valoración de 4.3★ (3,300 reseñas), le contamos qué opinan los visitantes, el horario y algunos consejos.
 quickAnswer: A pocos pasos de la estación de Hsinchu y de la Puerta Yingxi (la Puerta Este), el Parque del Foso de Hsinchu (Hsinchu Moat Park) recorre el distrito Este de la ciudad como una larga y estrecha franja verde trazada sobre el antiguo foso de la época Qing. Figura como abierto las 24 horas. Los fines de semana, la franja más tranquila va de 7am a 8am, mientras que la mayor afluencia se concentra entre las 11am y las 10pm; si desea pasear sin apenas gente, conviene madrugar.

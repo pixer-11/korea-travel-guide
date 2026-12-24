@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kas-patara-ancient-city
-srcHash: '2793422b4798'
+srcHash: '11d1de88ab71'
 title: 'Ciudad Antigua de Patara: guía de viaje de Kas (4,6★)'
 description: 'Entre Kalkan y Kas, en la costa licia de Turquía, la Ciudad Antigua de Patara reúne un extenso campo de ruinas de época romana y una de las playas de arena más largas del país. 4,6★ (7.873 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: 'Entre Kalkan y Kas, en la costa licia de Turquía, la Ciudad Antigua de Patara reúne un extenso campo de ruinas de época romana y una de las playas de arena más largas del país. Resérvale medio día: dos o tres horas para las ruinas y luego tiempo para nadar. Lo mejor es llegar a primera hora de la mañana, ya que el sitio abre a las 8:00 y se mantiene más tranquilo durante la mañana que en la franja de mayor afluencia de los fines de semana, entre las 12:00 y las 18:00.'

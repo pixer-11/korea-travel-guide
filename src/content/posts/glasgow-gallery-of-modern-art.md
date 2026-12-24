@@ -1,6 +1,6 @@
 ---
 title: "Gallery of Modern Art: Glasgow Travel Guide (4.0★)"
-description: "The Gallery of Modern Art sits in Royal Exchange Square in Glasgow city centre, a short walk from Buchanan Street subway and Queen Street station. 4.0★ (1,561 reviews) — what visitors say, hours, and tips."
+description: The Gallery of Modern Art sits in Royal Exchange Square in Glasgow city centre, a short walk from Buchanan Street subway and Queen Street station. 4.0★ (1,561 reviews). What visitors say, hours, and tips.
 country: "United Kingdom"
 region: "Glasgow"
 category: "attraction"

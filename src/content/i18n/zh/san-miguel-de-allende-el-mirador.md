@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: san-miguel-de-allende-el-mirador
-srcHash: '7b1ea1f8c353'
+srcHash: 'ec825c6814be'
 title: 观景台（El Mirador）：圣米格尔-德阿连德旅行指南（4.6★）
 description: 观景台（El Mirador）坐落在圣米格尔-德阿连德中心区上方的山坡上，位于Salida Real a Querétaro路旁，全城风光连同教区教堂的粉色尖塔尽收眼底。评分4.6★（13,166条评价），本文汇总游客评价、开放时间与实用贴士。
 quickAnswer: 观景台（El Mirador）位于Salida Real a Querétaro路旁的山坡上，俯瞰圣米格尔-德阿连德中心区（Zona Centro）。站在这里，整座小城一览无余，视线可一直延伸到教区教堂的粉色尖塔。观景台目前标注为24小时开放。无论工作日还是周末，早上7点至8点通常最为清静。周末上午11点至晚上10点人最多，建议避开。

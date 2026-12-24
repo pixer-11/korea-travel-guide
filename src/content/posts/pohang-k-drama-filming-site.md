@@ -18,7 +18,7 @@ faq:
   - q: How do I get to the Guryongpo filming site from Seoul?
     a: Take the KTX to Pohang Station (about 2.5-3 hours), then a local bus or taxi (30-40 minutes) to Guryongpo Modern Culture Street.
   - q: Is there an entrance fee for the filming location?
-    a: Walking the historic street itself is free; the Guryongpo Modern History Museum charges a small admission, typically a few thousand won — confirm current pricing on-site.
+    a: Walking the historic street itself is free; the Guryongpo Modern History Museum charges a small admission, typically a few thousand won. Confirm current pricing on-site.
   - q: How much time should I set aside?
     a: Plan roughly 3-4 hours to walk the historic street, visit the museum, and continue to Homigot Sunrise Square nearby.
   - q: What's the best time of year to visit?

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: fussen-hohes-schloss
-srcHash: 'ca457b2bf501'
+srcHash: '140cce834ee7'
 title: 'Hohes Schloss: guía de viaje de Füssen (4.5★)'
 description: 'Sobre el casco antiguo de Füssen, a un corto paseo cuesta arriba desde la estación, se alza el Hohes Schloss, un castillo del gótico tardío con muros pintados en el patio, una galería de arte regional del siglo XVI y una torre con vistas al Lech y a los Alpes. 4.5★ (2,752 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: Sobre el casco antiguo de Füssen, a un corto paseo cuesta arriba desde la estación, se alza el Hohes Schloss, un castillo del gótico tardío. Conserva muros pintados en el patio, una galería de arte regional del siglo XVI y una torre desde la que se contemplan el Lech y los Alpes. Abre de martes a domingo, de 10am a 5pm, y cierra los lunes. Durante el fin de semana hay mucha gente a lo largo de todo el horario de apertura, de 10am–5pm, así que conviene ir entre el martes y el viernes.

@@ -1,9 +1,6 @@
 ---
 title: 'Chocolatería San Ginés: Where to Eat in Madrid (4.3★)'
-description: >-
-  Chocolatería San Ginés, tucked in a narrow passageway just off Calle Mayor
-  near Puerta del Sol, serves thick hot chocolate and fresh churros 24 hours a
-  day, every day. 4.3★ (74,826 reviews) — what visitors say, hours, and tips.
+description: Chocolatería San Ginés, tucked in a narrow passageway just off Calle Mayor near Puerta del Sol, serves thick hot chocolate and fresh churros 24 hours a day, every day. 4.3★ (74,826 reviews). What visitors say, hours, and tips.
 country: Spain
 region: Madrid
 category: restaurant
@@ -55,30 +52,15 @@ quickAnswer: >-
   in it.
 faq:
   - q: What are the best hours to avoid crowds?
-    a: >-
-      It's open 24/7, so the calmest window is generally weekday mid-morning
-      (around 10am-noon) or well after midnight, when the after-clubbing crowd
-      thins but the room is still open. Weekend afternoons and evenings see the
-      longest queues.
+    a: It's open 24/7, so the calmest window is generally weekday mid-morning (around 10am-noon) or well after midnight, when the after-clubbing crowd thins but the room is still open. Weekend afternoons and evenings see the longest queues.
   - q: How much does chocolate con churros cost?
-    a: >-
-      It's budget-friendly to mid-range for Madrid, generally a few euros for a
-      classic order of churros with chocolate. Prices can shift, so treat any
-      figure you see online as approximate and check the menu on arrival.
+    a: It's budget-friendly to mid-range for Madrid, generally a few euros for a classic order of churros with chocolate. Prices can shift, so treat any figure you see online as approximate and check the menu on arrival.
   - q: How do I get there by metro?
-    a: >-
-      The closest stations are Sol (Lines 1, 2, 3) and Ópera (Lines 2, 5), both
-      about a 5-minute walk. Look for the narrow Pasadizo de San Ginés passage
-      behind the Iglesia de San Ginés, just off Calle Mayor.
+    a: The closest stations are Sol (Lines 1, 2, 3) and Ópera (Lines 2, 5), both about a 5-minute walk. Look for the narrow Pasadizo de San Ginés passage behind the Iglesia de San Ginés, just off Calle Mayor.
   - q: How long should I plan to spend here?
-    a: >-
-      Most visits run 20-30 minutes — it's a quick, focused stop rather than a
-      long sit-down meal, and tables turn over fast when there's a queue.
+    a: Most visits run 20-30 minutes. It's a quick, focused stop rather than a long sit-down meal, and tables turn over fast when there's a queue.
   - q: What's nearby if I want to make it part of a longer walk?
-    a: >-
-      Plaza Mayor, Puerta del Sol, and the Teatro Real/Ópera area are all within
-      a 5-10 minute walk, making this an easy add-on to a Centro sightseeing
-      route.
+    a: Plaza Mayor, Puerta del Sol, and the Teatro Real/Ópera area are all within a 5-10 minute walk, making this an easy add-on to a Centro sightseeing route.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-15'

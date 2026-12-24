@@ -24,7 +24,7 @@ faq:
 
 ## 如何前往
 
-塔楼坐落在班达希利尔（Banda Hilir）的Jalan Merdeka路上，正对着法摩沙古堡（A Famosa）残存的城门遗迹，距离红屋（Stadthuys）、基督教堂（Christ Church）和鸡场街（Jonker Street）也只有几百米。如果你已经在荷兰广场（Dutch Square）/鸡场街（Jonker Street）一带的历史街区步行游览，直接走过去就行——大多数游客会把它和参观红色殖民建筑、攀登圣保罗山（St Paul's Hill）安排在同一个下午。从马六甲市中心任何地方乘坐Grab或本地出租车都只需几分钟；如果自驾，附近也有收费停车场。留意塔楼底部的售票处，就在夜晚会亮灯的小型音乐喷泉旁边。
+塔楼坐落在班达希利尔（Banda Hilir）的Jalan Merdeka路上，正对着法摩沙古堡（A Famosa）残存的城门遗迹，距离红屋（Stadthuys）、基督教堂（Christ Church）和鸡场街（Jonker Street）也只有几百米。如果你已经在荷兰广场（Dutch Square）/鸡场街（Jonker Street）一带的历史街区步行游览，直接走过去就行。大多数游客会把它和参观红色殖民建筑、攀登圣保罗山（St Paul's Hill）安排在同一个下午。从马六甲市中心任何地方乘坐Grab或本地出租车都只需几分钟；如果自驾，附近也有收费停车场。留意塔楼底部的售票处，就在夜晚会亮灯的小型音乐喷泉旁边。
 
 ## 参观游玩指南
 

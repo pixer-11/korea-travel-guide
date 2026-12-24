@@ -1,9 +1,6 @@
 ---
 title: 'Registan Square: Samarkand Travel Guide (4.8★)'
-description: >-
-  Registan Square is open daily 8am–8pm, and the three tiled madrasas glow best
-  in the early morning or an hour before closing. 4.8★ (17,654 reviews) — what
-  visitors say, hours, and tips.
+description: Registan Square is open daily 8am–8pm, and the three tiled madrasas glow best in the early morning or an hour before closing. 4.8★ (17,654 reviews). What visitors say, hours, and tips.
 country: Uzbekistan
 region: Samarkand
 category: attraction
@@ -64,34 +61,18 @@ place:
 tags:
   - samarkand
   - top attraction
-quickAnswer: >-
-  Registan Square is open daily 8am–8pm, and the three tiled madrasas glow best
-  in the early morning or an hour before closing. Go on a weekday between 8am
-  and 11am (or by 10am on weekends) to beat the crowds — afternoons from 1pm on
-  weekends get packed with tour groups. Budget 1.5–2 hours to walk all three
-  courtyards.
+quickAnswer: Registan Square is open daily 8am–8pm, and the three tiled madrasas glow best in the early morning or an hour before closing. Go on a weekday between 8am and 11am (or by 10am on weekends) to beat the crowds. Afternoons from 1pm on weekends get packed with tour groups. Budget 1.5–2 hours to walk all three courtyards.
 faq:
   - q: What are Registan Square's opening hours?
-    a: >-
-      It's open daily from 8:00 AM to 8:00 PM, with no listed weekly closure —
-      but it's worth confirming locally before you go, especially around public
-      holidays.
+    a: It's open daily from 8:00 AM to 8:00 PM, with no listed weekly closure, but it's worth confirming locally before you go, especially around public holidays.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekdays between 8am and 11am are calmest. On weekends, aim to arrive
-      before 10am — from 1pm onward weekend crowds build steadily until closing.
+    a: Weekdays between 8am and 11am are calmest. On weekends, aim to arrive before 10am — from 1pm onward weekend crowds build steadily until closing.
   - q: How long should I spend at Registan?
-    a: >-
-      Plan on 1.5 to 2 hours to walk all three madrasas properly, including the
-      courtyards and, if open, a minaret climb.
+    a: Plan on 1.5 to 2 hours to walk all three madrasas properly, including the courtyards and, if open, a minaret climb.
   - q: How do I get to Registan Square?
-    a: >-
-      It's centrally located in Samarkand's old town, walkable from most central
-      hotels, or a short taxi/ride-hailing trip from anywhere else in the city.
+    a: It's centrally located in Samarkand's old town, walkable from most central hotels, or a short taxi/ride-hailing trip from anywhere else in the city.
   - q: What else is near Registan Square?
-    a: >-
-      Gur-e-Amir mausoleum, Shah-i-Zinda necropolis, and Siab Bazaar are all
-      within a short taxi ride or walk, making for a full day of sightseeing.
+    a: Gur-e-Amir mausoleum, Shah-i-Zinda necropolis, and Siab Bazaar are all within a short taxi ride or walk, making for a full day of sightseeing.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-13'

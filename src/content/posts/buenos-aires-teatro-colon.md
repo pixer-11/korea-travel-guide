@@ -1,9 +1,6 @@
 ---
 title: 'Teatro Colón: Buenos Aires Travel Guide (4.8★)'
-description: >-
-  Teatro Colón is Buenos Aires' opera house, at Cerrito 628 in San Nicolás, a
-  short walk from the Obelisco and Tribunales station on Subte Line D. Book.
-  4.8★ (90,487 reviews) — what visitors say, hours, and tips.
+description: Teatro Colón is Buenos Aires' opera house, at Cerrito 628 in San Nicolás, a short walk from the Obelisco and Tribunales station on Subte Line D. Book. 4.8★ (90,487 reviews). What visitors say, hours, and tips.
 country: Argentina
 region: Buenos Aires
 category: attraction

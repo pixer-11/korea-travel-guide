@@ -1,9 +1,6 @@
 ---
 title: 'The Grotto: Portland Travel Guide (4.7★)'
-description: >-
-  The Grotto, formally the National Sanctuary of Our Sorrowful Mother, sits off
-  NE Skidmore Street in northeast Portland and is open daily from 9am to 8pm.
-  4.7★ (4,320 reviews) — what visitors say, hours, and tips.
+description: The Grotto, formally the National Sanctuary of Our Sorrowful Mother, sits off NE Skidmore Street in northeast Portland and is open daily from 9am to 8pm. 4.7★ (4,320 reviews). What visitors say, hours, and tips.
 country: United States
 region: Portland
 category: attraction

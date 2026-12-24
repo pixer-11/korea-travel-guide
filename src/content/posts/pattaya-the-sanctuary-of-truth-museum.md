@@ -48,30 +48,15 @@ quickAnswer: >-
   Road/Walking Street), or reachable by songthaew and a short walk.
 faq:
   - q: How long should I plan to spend at the Sanctuary of Truth?
-    a: >-
-      Most visitors spend 1.5 to 2 hours touring the towers and galleries; add
-      20–30 minutes if you want to catch one of the traditional dance or puppet
-      shows near the entrance.
+    a: Most visitors spend 1.5 to 2 hours touring the towers and galleries; add 20–30 minutes if you want to catch one of the traditional dance or puppet shows near the entrance.
   - q: How do I get there from central Pattaya?
-    a: >-
-      It's about 15–20 minutes by taxi or Grab from Beach Road/Walking Street,
-      since the site sits in Naklua, north of the main tourist strip. Songthaews
-      along Naklua Road also pass nearby, followed by a short walk.
+    a: It's about 15–20 minutes by taxi or Grab from Beach Road/Walking Street, since the site sits in Naklua, north of the main tourist strip. Songthaews along Naklua Road also pass nearby, followed by a short walk.
   - q: Is the museum really still under construction?
-    a: >-
-      Yes — construction began in 1981 and continues by design, with woodcarvers
-      and craftsmen actively working on-site, so the experience can vary
-      slightly between visits.
+    a: Yes, construction began in 1981 and continues by design, with woodcarvers and craftsmen actively working on-site, so the experience can vary slightly between visits.
   - q: What should I wear?
-    a: >-
-      Modest dress covering shoulders and knees is recommended since it's a
-      religious and cultural site, and closed-toe shoes are practical for the
-      uneven wooden and stone walkways.
+    a: Modest dress covering shoulders and knees is recommended since it's a religious and cultural site, and closed-toe shoes are practical for the uneven wooden and stone walkways.
   - q: What else is nearby worth combining with this visit?
-    a: >-
-      The Naklua Market and seafood restaurants along the coast road make a
-      natural pairing, letting you turn the trip into a half-day outing rather
-      than a single stop.
+    a: The Naklua Market and seafood restaurants along the coast road make a natural pairing, letting you turn the trip into a half-day outing rather than a single stop.
 aiGenerated: true
 updatedDate: '2026-10-29'
 ---

@@ -46,29 +46,15 @@ quickAnswer: >-
   into Buñol's castle quarter afterward.
 faq:
   - q: Do I need a reservation at Posada Venta Pilar?
-    a: >-
-      It's not essential on quiet weekdays, but booking ahead is strongly
-      recommended for weekend lunches and especially around late-August Tomatina
-      dates, when the restaurant fills quickly.
+    a: It's not essential on quiet weekdays, but booking ahead is strongly recommended for weekend lunches and especially around late-August Tomatina dates, when the restaurant fills quickly.
   - q: How do I get to Buñol without a car?
-    a: >-
-      Take the Cercanías C-3 train from Valencia Nord station; the journey takes
-      under an hour and Buñol's station is a 10–15 minute walk from the
-      restaurant.
+    a: Take the Cercanías C-3 train from Valencia Nord station; the journey takes under an hour and Buñol's station is a 10–15 minute walk from the restaurant.
   - q: What should I order?
-    a: >-
-      The arroz al horno (baked rice) is the signature dish, alongside local
-      cured meats and cheeses as starters; ask if a menú del día (fixed lunch
-      menu) is available for the best value.
+    a: The arroz al horno (baked rice) is the signature dish, alongside local cured meats and cheeses as starters; ask if a menú del día (fixed lunch menu) is available for the best value.
   - q: Is this a touristy spot or a local favorite?
-    a: >-
-      It's a well-known, well-visited address rather than an off-the-radar find
-      — expect a mix of travelers and locals, especially busy around the
-      Tomatina festival.
+    a: It's a well-known, well-visited address rather than an off-the-radar find. Expect a mix of travelers and locals, especially busy around the Tomatina festival.
   - q: What else is nearby worth combining with a meal here?
-    a: >-
-      Buñol Castle and the old town bridge are a short walk away, and the Museo
-      del Tomate is worth a stop if you're visiting around festival season.
+    a: Buñol Castle and the old town bridge are a short walk away, and the Museo del Tomate is worth a stop if you're visiting around festival season.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-29'

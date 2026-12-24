@@ -1,9 +1,6 @@
 ---
 title: 'Din Tai Fung: Where to Eat in Orchard Road (4.4★)'
-description: >-
-  This branch of Din Tai Fung sits in the basement of Paragon mall at 290
-  Orchard Road, open daily 11am–9pm (9:15pm Fri–Sat). 4.4★ (2,059 reviews) —
-  what visitors say, hours, and tips.
+description: This branch of Din Tai Fung sits in the basement of Paragon mall at 290 Orchard Road, open daily 11am–9pm (9:15pm Fri–Sat). 4.4★ (2,059 reviews). What visitors say, hours, and tips.
 country: Singapore
 region: Orchard Road
 category: restaurant
@@ -52,34 +49,18 @@ place:
 tags:
   - orchard road
   - noodles
-quickAnswer: >-
-  This branch of Din Tai Fung sits in the basement of Paragon mall at 290
-  Orchard Road, open daily 11am–9pm (9:15pm Fri–Sat). Come for xiao long bao
-  with the paper-thin, exactly-pleated skins, not for a quiet meal — it's
-  busiest 12pm–7pm on weekends. Aim for 8–9pm on a weekday, when the dining room
-  actually empties out.
+quickAnswer: This branch of Din Tai Fung sits in the basement of Paragon mall at 290 Orchard Road, open daily 11am–9pm (9:15pm Fri–Sat). Come for xiao long bao with the paper-thin, exactly-pleated skins, not for a quiet meal. It's busiest 12pm–7pm on weekends. Aim for 8–9pm on a weekday, when the dining room actually empties out.
 faq:
   - q: Do I need a reservation?
-    a: >-
-      No — this branch operates on a walk-in queue system with a buzzer or
-      number called out. There's no phone booking for standard tables.
+    a: No, this branch operates on a walk-in queue system with a buzzer or number called out. There's no phone booking for standard tables.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekdays between 8pm and 9pm, just before closing, is the forecast quiet
-      window. Weekend crowds stay fairly steady all day.
+    a: Weekdays between 8pm and 9pm, just before closing, is the forecast quiet window. Weekend crowds stay fairly steady all day.
   - q: What time should I avoid on weekends?
-    a: >-
-      Skip noon to 7pm on Saturday and Sunday — that's the busiest stretch, with
-      the longest queues.
+    a: Skip noon to 7pm on Saturday and Sunday. That's the busiest stretch, with the longest queues.
   - q: How do I get there by MRT?
-    a: >-
-      Take Orchard Station on the North-South Line; it connects underground
-      directly to Paragon mall, where the restaurant sits in the basement
-      (#B1-03).
+    a: Take Orchard Station on the North-South Line; it connects underground directly to Paragon mall, where the restaurant sits in the basement (#B1-03).
   - q: How long should I plan for a meal?
-    a: >-
-      Budget 45–75 minutes including a possible queue, especially at lunch or on
-      weekends when tables turn over quickly but wait times add up.
+    a: Budget 45–75 minutes including a possible queue, especially at lunch or on weekends when tables turn over quickly but wait times add up.
 aiGenerated: true
 heroImage:
   url: >-

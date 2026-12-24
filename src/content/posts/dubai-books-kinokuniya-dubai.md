@@ -1,6 +1,6 @@
 ---
 title: 'Books Kinokuniya: Dubai Travel Guide (4.7★)'
-description: Books Kinokuniya Dubai is the Japanese chain's big outpost inside The Dubai Mall, near the Fashion Parking entrance, and it's busy enough that timing your visit matters. 4.7★ (10,223 reviews) — what visitors say, hours, and tips.
+description: Books Kinokuniya Dubai is the Japanese chain's big outpost inside The Dubai Mall, near the Fashion Parking entrance, and it's busy enough that timing your visit matters. 4.7★ (10,223 reviews). What visitors say, hours, and tips.
 country: United Arab Emirates
 region: Dubai
 category: hidden-gem

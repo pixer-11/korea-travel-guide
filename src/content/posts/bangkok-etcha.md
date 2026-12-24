@@ -1,6 +1,6 @@
 ---
 title: 'etcha: Where to Eat in Bangkok'
-description: 'etcha in Bangkok, Thailand — a new/trending spot: what it is, where it is, and how to visit.'
+description: Etcha is the "borderless dining" restaurant on the 7th floor of the Chatrium Grand Bangkok, on the Chao Phraya riverside near Krung Thon Buri, where chef Giacomo Primante earned a first Michelin Star in 2026 for cooking that runs European technique through Thai produce.
 country: Thailand
 region: Bangkok
 category: restaurant

@@ -1,9 +1,6 @@
 ---
 title: 'Red Pyramid: Giza Travel Guide (4.8★)'
-description: >-
-  The Red Pyramid stands at Dahshur in Giza Governorate, about 40 km south of
-  central Cairo, and you can walk down inside it to its corbelled burial
-  chambers. 4.8★ (2,702 reviews) — what visitors say, hours, and tips.
+description: The Red Pyramid stands at Dahshur in Giza Governorate, about 40 km south of central Cairo, and you can walk down inside it to its corbelled burial chambers. 4.8★ (2,702 reviews). What visitors say, hours, and tips.
 country: Egypt
 region: Giza
 category: hidden-gem

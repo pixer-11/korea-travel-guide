@@ -1,9 +1,6 @@
 ---
 title: 'The Roman Baths: Bath Travel Guide (4.6★)'
-description: >-
-  The Roman Baths sit on Abbey Churchyard in central Bath, beside Bath Abbey and
-  a short walk from Bath Spa station, and open daily 9am to 6pm. 4.6★ (40,841
-  reviews) — what visitors say, hours, and tips.
+description: The Roman Baths sit on Abbey Churchyard in central Bath, beside Bath Abbey and a short walk from Bath Spa station, and open daily 9am to 6pm. 4.6★ (40,841 reviews). What visitors say, hours, and tips.
 country: United Kingdom
 region: Bath
 category: attraction

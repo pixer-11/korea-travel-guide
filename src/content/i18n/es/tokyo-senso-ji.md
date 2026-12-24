@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tokyo-senso-ji
-srcHash: '99628c1f8a43'
+srcHash: '34b83fdebc53'
 title: 'Sensō-ji: guía de viaje de Tokio'
 description: El Sensō-ji, el templo más antiguo de Tokio (terminado en el año 645), se encuentra en Asakusa y se llega fácilmente desde la estación de Asakusa (líneas de metro Ginza o Asakusa, salida 1).
 quickAnswer: El Sensō-ji, el templo más antiguo de Tokio (terminado en el año 645), se encuentra en Asakusa y se llega fácilmente desde la estación de Asakusa (líneas de metro Ginza o Asakusa, salida 1). Desde el Kaminarimon, la "Puerta del Trueno", hasta el salón principal se camina por la calle comercial Nakamise-dōri; conviene reservar entre 1,5 y 2 horas para recorrer el recinto, la Pagoda de Cinco Pisos y el vecino Santuario Asakusa. Es mejor ir a primera hora de la mañana (antes de las 9:00) o al anochecer para evitar las horas de mayor afluencia; el recinto exterior y las puertas están iluminados y son accesibles en cualquier momento, de forma gratuita.

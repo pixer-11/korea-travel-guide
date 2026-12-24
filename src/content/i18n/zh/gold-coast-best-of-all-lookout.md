@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: gold-coast-best-of-all-lookout
-srcHash: 'e2d0b25369df'
+srcHash: '924cc4b73fee'
 title: 黄金海岸最佳观景台（Best of All Lookout）旅行指南（4.8★）
 description: 最佳观景台（Best of All Lookout）位于黄金海岸内陆的春溪国家公园，就在Repeater Station Road的尽头，从海边开车过去需要一小时或更久。这里评分4.8★（1,456条评价），本文汇总了游客评价、开放时间和游览建议。
 quickAnswer: 最佳观景台（Best of All Lookout）位于黄金海岸内陆的春溪国家公园（Springbrook National Park），就在Repeater Station Road的尽头，从海边开车过去需要一小时或更久。往返约600米的雨林小径会经过古老的南极山毛榉，尽头是一座带护栏的观景平台。站在平台上，特威德河谷、沃伦宾山（Wollumbin，又名警告山Mount Warning）以及延伸向拜伦湾的海岸线都能尽收眼底。周末上午9点到晚上7点通常人最多，有条件的话最好选工作日上午前往。

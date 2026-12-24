@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: wellington-wellington-museum
-srcHash: 'b03aaafada1f'
+srcHash: 'bbd12b4f2baa'
 title: 惠灵顿博物馆旅行指南（4.6★）
 description: 惠灵顿博物馆位于惠灵顿市中心海滨的3 Jervois Quay，就设在皇后码头（Queens Wharf）入口处那座建于1892年的保税仓库里。4.6★（2,712条评价），游客口碑、开放时间和参观建议都在这里。
 quickAnswer: 惠灵顿博物馆位于惠灵顿市中心海滨的3 Jervois Quay，馆舍是皇后码头（Queens Wharf）入口处那座建于1892年的保税仓库。馆内分好几层，讲述这座城市和它的港口的故事，大多数游客会在这里待上1–2小时。工作日人最少的时段是下午4点–5点。周末上午11点到下午4点是一周里最拥挤的时候，最好错开。

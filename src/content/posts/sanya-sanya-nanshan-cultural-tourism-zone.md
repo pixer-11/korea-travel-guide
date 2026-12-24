@@ -1,9 +1,6 @@
 ---
 title: 'Sanya Nanshan Cultural Tourism Zone: Travel Guide (4.7★)'
-description: >-
-  Nanshan Cultural Tourism Zone sits about 40km west of downtown Sanya in Yazhou
-  District, best known for the towering 108-metre Guanyin statue rising from the
-  sea. 4.7★ (239 reviews) — what visitors say, hours, and tips.
+description: Nanshan Cultural Tourism Zone sits about 40km west of downtown Sanya in Yazhou District, best known for the towering 108-metre Guanyin statue rising from the sea. 4.7★ (239 reviews). What visitors say, hours, and tips.
 country: China
 region: Sanya
 category: hidden-gem

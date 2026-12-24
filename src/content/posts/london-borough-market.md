@@ -1,9 +1,6 @@
 ---
 title: 'Borough Market: Where to Eat in London (4.6★)'
-description: >-
-  Borough Market is London's best-known food market, under the railway viaducts
-  beside London Bridge station in Southwark (SE1 9AH). 4.6★ (131,361 reviews) —
-  what visitors say, hours, and tips.
+description: Borough Market is London's best-known food market, under the railway viaducts beside London Bridge station in Southwark (SE1 9AH). 4.6★ (131,361 reviews). What visitors say, hours, and tips.
 country: United Kingdom
 region: London
 category: restaurant

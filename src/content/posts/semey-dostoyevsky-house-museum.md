@@ -1,6 +1,6 @@
 ---
 title: "Dostoyevsky House-museum: Semey Travel Guide (4.6★)"
-description: "The Dostoyevsky House-museum in Semey, Kazakhstan, sits at ул. 4.6★ (378 reviews) — what visitors say, hours, and tips."
+description: The Dostoyevsky House-museum in Semey, Kazakhstan, sits at ул. 4.6★ (378 reviews). What visitors say, hours, and tips.
 country: "Kazakhstan"
 region: "Semey"
 category: "hidden-gem"

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: davao-national-museum-of-the-philippines-davao
-srcHash: 'f9bd7d020f6e'
+srcHash: '6fb55aa3bee1'
 title: 'Museo Nacional de Filipinas en Davao: guía de viaje'
 description: En la calle Palma Gil, dentro del distrito de Poblacion de la ciudad de Davao, se encuentra el Museo Nacional de Filipinas en Davao, a pocos pasos de People's Park y de la Catedral de San Pedro. Con 4.8★ (238 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
 quickAnswer: El Museo Nacional de Filipinas en Davao (National Museum of the Philippines Davao) se encuentra en la calle Palma Gil, en el distrito de Poblacion de la ciudad de Davao, a pocos pasos de People's Park y de la Catedral de San Pedro. Actualmente abre todos los días de 9am–5pm. Entre semana, la franja más tranquila es la de 9am–10am. Los fines de semana conviene evitar el intervalo de 10am–3pm y aprovechar la calma de 4pm–5pm.

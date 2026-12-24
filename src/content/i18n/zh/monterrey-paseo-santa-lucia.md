@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: monterrey-paseo-santa-lucia
-srcHash: 'c9708fca4e56'
+srcHash: '2056e384119c'
 title: 圣卢西亚河滨步道（Paseo Santa Lucía）：蒙特雷旅行指南（4.8★）
 description: 圣卢西亚河滨步道是蒙特雷市中心一条全长2.5公里的人工河道步道，西起大广场一带的博物馆，东至丰迪多拉公园。评分4.8★（1,106条评价），这里汇总了游客评价、开放时间和游览建议。
 quickAnswer: 圣卢西亚河滨步道是蒙特雷市中心（Centro）一条全长2.5公里的人工河道步道，西起大广场（Macroplaza）一带的博物馆，东至丰迪多拉公园（Parque Fundidora）。建议傍晚前往，步行或乘船都可以。步道每天上午10点至晚上9点开放。最美的是傍晚时分，夕照洒在桥下，天际线上还能望见马鞍山（Cerro de la Silla）。

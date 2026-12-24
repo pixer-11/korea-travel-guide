@@ -1,6 +1,6 @@
 ---
 title: "Huaca Huallamarca: Lima Travel Guide (4.4★)"
-description: "Huaca Huallamarca is a restored adobe pyramid with a small site museum on the corner of Avenida Nicolás de Ribera and Avenida El Rosario in San Isidro, Lima. 4.4★ (2,028 reviews) — what visitors say, hours, and tips."
+description: Huaca Huallamarca is a restored adobe pyramid with a small site museum on the corner of Avenida Nicolás de Ribera and Avenida El Rosario in San Isidro, Lima. 4.4★ (2,028 reviews). What visitors say, hours, and tips.
 country: "Peru"
 region: "Lima"
 category: "attraction"

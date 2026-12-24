@@ -1,9 +1,9 @@
 ---
 lang: zh
 slug: lombok-elamu-lombok
-srcHash: '5ad916513bc2'
+srcHash: '90c89e510fc4'
 title: Elamu：龙目岛美食指南（4.8★）
-description: Elamu Lombok 是一家位于龙目岛南部（South Lombok）库塔海滩（Kuta Beach）附近的希腊餐厅，距离主干道 Jalan Pariwisata Pantai Kuta 车程不远。4.8★（2,821条评价）——看看游客怎么说、营业时间及实用建议。
+description: Elamu Lombok 是一家位于龙目岛南部（South Lombok）库塔海滩（Kuta Beach）附近的希腊餐厅，距离主干道 Jalan Pariwisata Pantai Kuta 车程不远。4.8★（2,821条评价）。看看游客怎么说、营业时间及实用建议。
 quickAnswer: Elamu Lombok 是一家位于龙目岛南部库塔海滩附近的希腊餐厅，距离主干道 Jalan Pariwisata Pantai Kuta 车程不远。凭借地中海风味菜肴——烤肉、新鲜沙拉和各式酱料——在悠闲的热带氛围中赢得了良好口碑（4.8星，超过2,400条评价）。建议早点来吃晚餐，旺季记得提前预订，饭前不妨先到库塔海滩（Kuta Beach）或丹戎安海滩（Tanjung Aan）看场日落。
 faq:
   - q: 没有车怎么去 Elamu Lombok？
@@ -20,13 +20,13 @@ faq:
 
 ## 为什么值得一去
 
-龙目岛的库塔（Kuta）地区遍布供应什锦饭（nasi campur）和烤鱼的小吃摊（warung），因此一家希腊餐厅能凭借2,400多条评价获得4.8的高分，格外引人注意。Elamu Lombok 已成为许多想暂时告别印尼家常菜的旅行者的心头好——这里供应希腊千层茄盒（moussaka）、烤肉串（souvlaki）、希腊酸奶黄瓜酱（tzatziki）、烤哈罗米芝士（halloumi），以及丰盛的地中海开胃拼盘，用餐环境则是龙目岛海滨小镇典型的露天绿植风格。
+龙目岛的库塔（Kuta）地区遍布供应什锦饭（nasi campur）和烤鱼的小吃摊（warung），因此一家希腊餐厅能凭借2,400多条评价获得4.8的高分，格外引人注意。Elamu Lombok 已成为许多想暂时告别印尼家常菜的旅行者的心头好。这里供应希腊千层茄盒（moussaka）、烤肉串（souvlaki）、希腊酸奶黄瓜酱（tzatziki）、烤哈罗米芝士（halloumi），以及丰盛的地中海开胃拼盘，用餐环境则是龙目岛海滨小镇典型的露天绿植风格。
 
 无论是在库塔或马乌恩（Mawun）冲浪后想找个地方慵懒地吃顿午饭，还是结束了一整天沙滩巡游后想正式坐下来吃顿晚餐，这里都很合适。
 
 ## 交通方式
 
-Elamu Lombok 位于中龙目岛县（Kabupaten Lombok Tengah）普朱特区（Kecamatan Pujut）库塔（Kuta）的 Jl. Pariwisata Pantai Kuta 路上——这条主干道贯穿库塔村通向海滩，并连接东西两侧一连串的海湾（丹戎安 Tanjung Aan、马乌恩 Mawun、瑟隆布拉纳克 Selong Belanak）。由于龙目岛没有像邻近的巴厘岛那样可靠的打车软件覆盖，也没有火车或地铁系统，大多数游客选择骑摩托车或包车前往。
+Elamu Lombok 位于中龙目岛县（Kabupaten Lombok Tengah）普朱特区（Kecamatan Pujut）库塔（Kuta）的 Jl. Pariwisata Pantai Kuta 路上。这条主干道贯穿库塔村通向海滩，并连接东西两侧一连串的海湾（丹戎安 Tanjung Aan、马乌恩 Mawun、瑟隆布拉纳克 Selong Belanak）。由于龙目岛没有像邻近的巴厘岛那样可靠的打车软件覆盖，也没有火车或地铁系统，大多数游客选择骑摩托车或包车前往。
 
 如果你就住在库塔村内，从大多数民宿步行或骑摩托车五分钟即可到达；如果你是从龙目国际机场（Lombok International Airport，即 Zainuddin Abdul Majid 机场，向北车程约30-40分钟）出发，建议提前安排出租车或酒店接送，因为机场出租车排队情况在非航班到达高峰时段可能不太稳定。
 
@@ -44,7 +44,7 @@ Elamu Lombok 位于中龙目岛县（Kabupaten Lombok Tengah）普朱特区（Ke
 
 库塔一些比较成熟的餐厅通常现金和刷卡都可以使用，但随身携带一些印尼盾现金仍是明智之举，因为这一带的刷卡机和网络信号有时不太稳定。在印尼小费并非强制，但为服务周到而凑整或留些零钱表示心意，在接待国际游客较多的餐厅中已越来越常见，也颇受欢迎。
 
-游客在这里最常犯的错误，就是把它当成沙滩行程之间随便对付一口的地方——这里的美食和氛围值得你放慢脚步、正式坐下来享用，因此不妨为它留出充裕的时间，而不是硬塞在其他行程的空档里。
+游客在这里最常犯的错误，就是把它当成沙滩行程之间随便对付一口的地方。这里的美食和氛围值得你放慢脚步、正式坐下来享用，因此不妨为它留出充裕的时间，而不是硬塞在其他行程的空档里。
 
 ## 顺路可去的周边景点
 

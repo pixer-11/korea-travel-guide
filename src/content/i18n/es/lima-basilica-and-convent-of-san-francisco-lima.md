@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: lima-basilica-and-convent-of-san-francisco-lima
-srcHash: '5f23bfddd5aa'
+srcHash: '465f2c61dd5f'
 title: 'Basílica y Convento de San Francisco de Lima: guía de viaje'
 description: En pleno centro histórico de Lima, sobre el jirón Lampa y a unas dos cuadras de la Plaza Mayor, se levantan la Basílica y el Convento de San Francisco. Con 4.6★ (18,169 reseñas), reunimos aquí opiniones de visitantes, horarios y consejos.
 quickAnswer: En pleno centro histórico de Lima, sobre el jirón Lampa y a unas dos cuadras de la Plaza Mayor, se levantan la Basílica y el Convento de San Francisco. La visita se hace siempre con guía y recorre los claustros, la antigua biblioteca y las catacumbas revestidas de huesos. Lo ideal es acudir entre semana de 9am a 11am, o el fin de semana de 9am a 10am. Conviene evitar las tardes del sábado y el domingo, de 12pm a 6pm, que es cuando más gente hay.

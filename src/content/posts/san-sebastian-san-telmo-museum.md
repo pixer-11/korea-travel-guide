@@ -1,10 +1,6 @@
 ---
 title: 'San Telmo Museum: San Sebastian Travel Guide (4.5★)'
-description: >-
-  San Telmo Museum sits in the Parte Vieja (old town) of San Sebastian, on Plaza
-  Zuloaga, and covers Basque history, ethnography, art and archaeology inside a
-  former 16th-century monastery. 4.5★ (4,278 reviews) — what visitors say,
-  hours, and tips.
+description: San Telmo Museum sits in the Parte Vieja (old town) of San Sebastian, on Plaza Zuloaga, and covers Basque history, ethnography, art and archaeology inside a former 16th-century monastery. 4.5★ (4,278 reviews). What visitors say, hours, and tips.
 country: Spain
 region: San Sebastian
 category: attraction

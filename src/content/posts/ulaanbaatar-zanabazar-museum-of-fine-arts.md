@@ -1,6 +1,6 @@
 ---
 title: "Zanabazar Museum of Fine Arts: Ulaanbaatar Travel Guide"
-description: "The Zanabazar Museum of Fine Arts in central Ulaanbaatar sits a short walk west of Sükhbaatar Square. 4.4★ (480 reviews) — what visitors say, hours, and tips."
+description: The Zanabazar Museum of Fine Arts in central Ulaanbaatar sits a short walk west of Sükhbaatar Square. 4.4★ (480 reviews). What visitors say, hours, and tips.
 country: "Mongolia"
 region: "Ulaanbaatar"
 category: "hidden-gem"

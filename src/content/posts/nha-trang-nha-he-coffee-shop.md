@@ -73,33 +73,15 @@ quickAnswer: >-
   rating across 1,250+ reviews.
 faq:
   - q: How do I get to Nha He Coffee Shop from the beach?
-    a: >-
-      It's a few blocks inland from Tran Phu beachfront on Nguyễn Thiện Thuật. A
-      Grab car or motorbike taxi from most beachfront hotels takes under 15
-      minutes; walking takes about 15-20 minutes. Since the café is down an
-      alley (120/8), navigate using the exact pinned address rather than just
-      the street name.
+    a: It's a few blocks inland from Tran Phu beachfront on Nguyễn Thiện Thuật. A Grab car or motorbike taxi from most beachfront hotels takes under 15 minutes; walking takes about 15-20 minutes. Since the café is down an alley (120/8), navigate using the exact pinned address rather than just the street name.
   - q: What should I order?
-    a: >-
-      Try the cà phê trứng (Vietnamese egg coffee) or cà phê dừa (coconut
-      coffee) for the specialty experience, or a classic cà phê sữa đá (iced
-      milk coffee) if you want something simpler. Prices are budget-friendly, in
-      the lower-mid range for Nha Trang cafés.
+    a: Try the cà phê trứng (Vietnamese egg coffee) or cà phê dừa (coconut coffee) for the specialty experience, or a classic cà phê sữa đá (iced milk coffee) if you want something simpler. Prices are budget-friendly, in the lower-mid range for Nha Trang cafés.
   - q: How long should I plan to stay?
-    a: >-
-      Most visitors spend 1-2 hours here given the relaxed garden-courtyard
-      seating — it's better suited to lingering than a quick takeaway stop,
-      though grab-and-go is possible if you're short on time.
+    a: Most visitors spend 1-2 hours here given the relaxed garden-courtyard seating. It's better suited to lingering than a quick takeaway stop, though grab-and-go is possible if you're short on time.
   - q: What's the best time of day to visit?
-    a: >-
-      Weekday mornings between roughly 8 and 11am are quietest and coolest.
-      Weekends and evenings tend to draw bigger crowds given the café's strong
-      reputation, so arrive early if visiting then.
+    a: Weekday mornings between roughly 8 and 11am are quietest and coolest. Weekends and evenings tend to draw bigger crowds given the café's strong reputation, so arrive early if visiting then.
   - q: Is it close to other things to see in Nha Trang?
-    a: >-
-      Yes — it's within easy reach of the central beach strip, Nha Trang Center,
-      and Louisiane Brewhouse, and sits in a residential pocket worth exploring
-      on foot for local eateries away from the main tourist road.
+    a: Yes, it's within easy reach of the central beach strip, Nha Trang Center, and Louisiane Brewhouse, and sits in a residential pocket worth exploring on foot for local eateries away from the main tourist road.
 aiGenerated: true
 updatedDate: '2026-09-26'
 ---

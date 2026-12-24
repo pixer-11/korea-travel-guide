@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: lantau-island-tian-tan-buddha
-srcHash: '06e336765d91'
+srcHash: 'caba3be41ab1'
 title: 'Buda Tian Tan: guía de viaje de la isla de Lantau (4.6★)'
 description: 'El Buda Tian Tan se alza sobre la meseta de Ngong Ping, en la isla de Lantau (Lantau Island), a la que se llega en teleférico o autobús desde la estación de metro de Tung Chung. 4.6★ (19,986 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Buda Tian Tan se alza sobre la meseta de Ngong Ping, en la isla de Lantau (Lantau Island), a la que se llega en teleférico o autobús desde la estación de metro de Tung Chung. Abre todos los días de 10am a 5:30pm; conviene ir justo a la apertura, entre las 10 y las 11am, a ser posible en día de semana, para ver los más de 260 escalones y la enorme figura de bronce sin las multitudes. Reserva medio día, incluyendo el trayecto en teleférico, la subida y una visita al Monasterio Po Lin, justo al lado.
@@ -28,8 +28,8 @@ Toma el metro (MTR) hasta la estación de Tung Chung, en la línea Tung Chung Li
 
 Desde allí tienes dos opciones:
 
-- **Teleférico Ngong Ping 360** — un trayecto de 25 minutos deslizándose sobre montañas y agua, la ruta más panorámica, aunque genera colas largas los fines de semana.
-- **Autobús 23** — más económico, sube dando vueltas por la carretera de montaña; no hay colas, pero tampoco vistas.
+- **Teleférico Ngong Ping 360**: un trayecto de 25 minutos deslizándose sobre montañas y agua, la ruta más panorámica, aunque genera colas largas los fines de semana.
+- **Autobús 23**: más económico, sube dando vueltas por la carretera de montaña; no hay colas, pero tampoco vistas.
 
 Ambas opciones te dejan en la aldea de Ngong Ping (Ngong Ping Village), a poca distancia a pie de la base de la estatua.
 
@@ -41,9 +41,9 @@ En la cima, el propio Buda mide 34 metros de altura, con la mano derecha alzada 
 
 Cerca de allí, no te pierdas:
 
-- **Monasterio Po Lin** — el templo en funcionamiento a los pies de la estatua, con humo de incienso serpenteando entre columnas rojas y altares con pan de oro.
-- **El Sendero de la Sabiduría (Wisdom Path)** — un conjunto de columnas de madera talladas con escrituras budistas dispuesto en la ladera, a 15 minutos a pie desde la aldea.
-- **Aldea de Ngong Ping (Ngong Ping Village)** — tiendas y puestos de comida agrupados cerca de la terminal del teleférico, ideales para un descanso antes o después de la subida.
+- **Monasterio Po Lin**: el templo en funcionamiento a los pies de la estatua, con humo de incienso serpenteando entre columnas rojas y altares con pan de oro.
+- **El Sendero de la Sabiduría (Wisdom Path)**: un conjunto de columnas de madera talladas con escrituras budistas dispuesto en la ladera, a 15 minutos a pie desde la aldea.
+- **Aldea de Ngong Ping (Ngong Ping Village)**: tiendas y puestos de comida agrupados cerca de la terminal del teleférico, ideales para un descanso antes o después de la subida.
 
 Calcula entre dos y tres horas para la estatua, el monasterio y la aldea juntos; añade otra hora más si también vas a recorrer el Sendero de la Sabiduría.
 

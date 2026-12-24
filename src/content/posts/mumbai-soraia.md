@@ -1,6 +1,6 @@
 ---
 title: 'Soraia: Mumbai Travel Guide'
-description: 'Soraia in Mumbai, India — a new/trending spot: what it is, where it is, and how to visit.'
+description: Soraia is a glossy new indoor-outdoor club and dining space set inside the grounds of the Royal Western India Turf Club in Mahalaxmi, Mumbai, designed by Gauri Khan.
 country: India
 region: Mumbai
 category: trendy
@@ -14,7 +14,7 @@ gallery: []
 tags:
   - mumbai
   - new & trending
-quickAnswer: Soraia is a glossy new indoor-outdoor club and dining space set inside the grounds of the Royal Western India Turf Club in Mahalaxmi, Mumbai, designed by Gauri Khan. Go in the evening when the fountain and greenery are lit and the space shifts from a leisurely dinner scene into a livelier club atmosphere — but confirm reservations, dress code and current hours directly with the venue before you go, since details are still settling as it beds in for the 2026 season.
+quickAnswer: Soraia is a glossy new indoor-outdoor club and dining space set inside the grounds of the Royal Western India Turf Club in Mahalaxmi, Mumbai, designed by Gauri Khan. Go in the evening when the fountain and greenery are lit and the space shifts from a leisurely dinner scene into a livelier club atmosphere, but confirm reservations, dress code and current hours directly with the venue before you go, since details are still settling as it beds in for the 2026 season.
 faq:
   - q: Where exactly is Soraia located?
     a: Inside the grounds of the Royal Western India Turf Club in Mahalaxmi, Mumbai — near the racecourse and a short auto or cab ride from Mahalaxmi railway station on the Western Line.

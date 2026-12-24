@@ -1,9 +1,6 @@
 ---
 title: 'Lincoln Memorial: Washington DC Travel Guide (4.8★)'
-description: >-
-  The Lincoln Memorial in Washington DC sits at the west end of the National
-  Mall, facing the Reflecting Pool and the Washington Monument. 4.8★ (54,287
-  reviews) — what visitors say, hours, and tips.
+description: The Lincoln Memorial in Washington DC sits at the west end of the National Mall, facing the Reflecting Pool and the Washington Monument. 4.8★ (54,287 reviews). What visitors say, hours, and tips.
 country: United States
 region: Washington DC
 category: attraction

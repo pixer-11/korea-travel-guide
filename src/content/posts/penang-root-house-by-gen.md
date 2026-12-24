@@ -51,31 +51,15 @@ quickAnswer: >-
   hours before heading over.
 faq:
   - q: Where exactly is Root House by Gēn located?
-    a: >-
-      It's inside the 1926 Heritage Hotel in George Town, Penang's UNESCO-listed
-      historic core, within walking distance of Armenian Street and the Cheong
-      Fatt Tze Mansion.
+    a: It's inside the 1926 Heritage Hotel in George Town, Penang's UNESCO-listed historic core, within walking distance of Armenian Street and the Cheong Fatt Tze Mansion.
   - q: Do I need a reservation?
-    a: >-
-      It's strongly recommended. As a newly opened, trending concept from the
-      team behind Gēn, tables can fill quickly, especially on weekend evenings —
-      book ahead and confirm the current reservation process directly with the
-      restaurant.
+    a: It's strongly recommended. As a newly opened, trending concept from the team behind Gēn, tables can fill quickly, especially on weekend evenings. Book ahead and confirm the current reservation process directly with the restaurant.
   - q: What kind of food does it serve?
-    a: >-
-      A refined, modern take on Malaysian Chinese cuisine. Specific menu items
-      and prices weren't confirmed at the time of writing, so check the
-      restaurant's own channels for current offerings.
+    a: A refined, modern take on Malaysian Chinese cuisine. Specific menu items and prices weren't confirmed at the time of writing, so check the restaurant's own channels for current offerings.
   - q: How do I get there without a car?
-    a: >-
-      George Town's old town is highly walkable, so if you're staying within the
-      heritage zone you can likely walk. Otherwise, e-hailing apps or trishaws
-      are the easiest way in from elsewhere on the island.
+    a: George Town's old town is highly walkable, so if you're staying within the heritage zone you can likely walk. Otherwise, e-hailing apps or trishaws are the easiest way in from elsewhere on the island.
   - q: What's nearby to combine with a visit?
-    a: >-
-      The restaurant sits in the heart of George Town's heritage district, close
-      to the Blue Mansion, Armenian Street, and the city's famous street art
-      trail — good for an afternoon of sightseeing before dinner.
+    a: The restaurant sits in the heart of George Town's heritage district, close to the Blue Mansion, Armenian Street, and the city's famous street art trail — good for an afternoon of sightseeing before dinner.
 aiGenerated: true
 draft: false
 updatedDate: '2026-10-29'

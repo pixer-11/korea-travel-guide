@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: beijing-mutianyu-great-wall-scenic-area-ticket-office
-srcHash: '5b6e99229017'
+srcHash: '7deed4c23047'
 title: 'Taquilla de la Zona Escénica de la Gran Muralla de Mutianyu: Guía de Viaje de Pekín'
 description: La taquilla de la Zona Escénica de la Gran Muralla de Mutianyu, en el distrito de Huairou, a unos 70-80 km al noreste del centro de Pekín, es donde se compran las entradas y los boletos combinados de teleférico y tobogán.
 quickAnswer: La taquilla de la Zona Escénica de la Gran Muralla de Mutianyu, en el distrito de Huairou, a unos 70-80 km al noreste del centro de Pekín, es donde se compran las entradas y los boletos combinados de teleférico y tobogán antes de recorrer uno de los tramos mejor conservados y menos concurridos de la Gran Muralla. Reserva entre medio día y un día completo, compra las entradas en línea o en el lugar, y toma el teleférico para evitar la subida inicial más empinada. Con una calificación de 4.8 sobre casi 1,500 reseñas, es constantemente uno de los puntos de acceso más cómodos para los visitantes de la Muralla.
@@ -32,7 +32,7 @@ Muchos hoteles en Pekín organizan transporte de ida y vuelta con algunas horas 
 
 ## Qué ver y hacer
 
-Una vez que pases la taquilla, deberás elegir entre subir directamente por los escalones de piedra o tomar el teleférico parte del trayecto —un gasto que vale la pena dado lo empinado e irregular que es el ascenso inicial. Desde la estación superior del teleférico, puedes caminar en cualquier dirección a lo largo de la muralla: hacia la derecha (este) te lleva hacia la Torre 14 y más allá, hacia algunos tramos más exigentes, menos restaurados y con menos gente; hacia la izquierda (oeste) conduce a la torre de vigilancia de Zhengguantai, uno de los puntos más fotografiados de este tramo.
+Una vez que pases la taquilla, deberás elegir entre subir directamente por los escalones de piedra o tomar el teleférico parte del trayecto: un gasto que vale la pena dado lo empinado e irregular que es el ascenso inicial. Desde la estación superior del teleférico, puedes caminar en cualquier dirección a lo largo de la muralla: hacia la derecha (este) te lleva hacia la Torre 14 y más allá, hacia algunos tramos más exigentes, menos restaurados y con menos gente; hacia la izquierda (oeste) conduce a la torre de vigilancia de Zhengguantai, uno de los puntos más fotografiados de este tramo.
 
 Calcula al menos 3 horas para una caminata cómoda de ida y vuelta que cubra unas cuantas torres, o un día completo si quieres avanzar más a lo largo de la cresta. Para el descenso, el tobogán es una opción popular y algo kitsch que reduce el desgaste en las rodillas y resulta genuinamente divertida. En la base, pequeños puestos y restaurantes cerca de la taquilla venden bocadillos locales y platos sencillos de fideos o dumplings si necesitas reponer energías antes o después de la subida.
 

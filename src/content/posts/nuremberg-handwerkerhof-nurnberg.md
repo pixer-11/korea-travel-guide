@@ -1,9 +1,6 @@
 ---
 title: 'Handwerkerhof Nürnberg: Nuremberg Travel Guide (4.6★)'
-description: >-
-  Handwerkerhof Nürnberg is a walled craft courtyard at Königstraße 82 in
-  Nuremberg's Old Town, directly across from the Hauptbahnhof inside the
-  Königstor gate. 4.6★ (6,906 reviews) — what visitors say, hours, and tips.
+description: Handwerkerhof Nürnberg is a walled craft courtyard at Königstraße 82 in Nuremberg's Old Town, directly across from the Hauptbahnhof inside the Königstor gate. 4.6★ (6,906 reviews). What visitors say, hours, and tips.
 country: Germany
 region: Nuremberg
 category: hidden-gem

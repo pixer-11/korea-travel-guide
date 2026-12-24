@@ -1,10 +1,6 @@
 ---
 title: 'Two Rivers Mansion: Nashville Travel Guide (4.7★)'
-description: >-
-  Two Rivers Mansion, an Italianate villa in Nashville's Donelson/McGavock Pike
-  area, keeps famously limited public hours: 9am to noon on Mondays, Wednesdays
-  and Thursdays only, with no access Friday through Sunday or on Tuesdays. 4.7★
-  (146 reviews) — what visitors say, hours, and tips.
+description: 'Two Rivers Mansion, an Italianate villa in Nashville''s Donelson/McGavock Pike area, keeps famously limited public hours: 9am to noon on Mondays, Wednesdays and Thursdays only, with no access Friday through Sunday or on Tuesdays. 4.7★ (146 reviews). What visitors say, hours, and tips.'
 country: United States
 region: Nashville
 category: attraction

@@ -1,6 +1,6 @@
 ---
 title: 'Rahul Akerkar''s new all-day café (NCPA complex): Where to Eat in Mumbai'
-description: 'Rahul Akerkar''s new all-day café (NCPA complex) in Mumbai, India — a new/trending spot: what it is, where it is, and how to visit.'
+description: Rahul Akerkar's new all-day café inside the NCPA complex in Nariman Point is the fire-cooked spot Mumbai's been passing around on group chats, with the Flint Eggs Benny at breakfast and black truffle butter spaghetti later in the day pulling in crowds from morning through late night.
 country: India
 region: Mumbai
 category: restaurant

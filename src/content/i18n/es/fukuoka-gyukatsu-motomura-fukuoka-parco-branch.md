@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: fukuoka-gyukatsu-motomura-fukuoka-parco-branch
-srcHash: '05cebbfcb600'
+srcHash: 'c3e5cd99411e'
 title: 'Gyukatsu Motomura, sucursal Fukuoka Parco: dónde comer'
 description: 'Gyukatsu Motomura es un especialista en chuletas de ternera empanadas y selladas, ubicado en el sótano (B2F) del nuevo edificio de Fukuoka Parco en Tenjin: una comida sentada, rápida y asequible (nivel de precio ¥¥, similar al presupuesto de un almuerzo tipo set) que mantiene calificaciones casi perfectas entre cerca de 15,000 reseñas.'
 quickAnswer: 'Gyukatsu Motomura es un especialista en chuletas de ternera empanadas y selladas, ubicado en el sótano (B2F) del nuevo edificio de Fukuoka Parco en Tenjin: una comida sentada, rápida y asequible (nivel de precio ¥¥, similar al presupuesto de un almuerzo tipo set) que mantiene calificaciones casi perfectas entre cerca de 15,000 reseñas. Pide el set de gyukatsu emblemático con tu propia mini plancha de piedra caliente, cocínalo entre poco hecho y medio, y ten en cuenta que suele haber una breve espera durante las horas pico de almuerzo y cena, ya que el restaurante está dentro de un centro comercial muy concurrido.'

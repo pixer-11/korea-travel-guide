@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: sydney-chinatown-sydney
-srcHash: '3dabb545bfe5'
+srcHash: 'abf1d1028984'
 title: 悉尼唐人街旅游指南（4.3★）
 description: 悉尼唐人街以禧市（Haymarket）的德信街（Dixon Street）为中心，两端各立一座牌坊，中间是一条汇集餐馆、面包店和商铺的步行街，步行不远就能到中央车站和达令港。4.3★（7,926条评价），这里整理了游客评价、开放时间和游览贴士。
 quickAnswer: 悉尼唐人街以禧市（Haymarket）的德信街（Dixon Street）为中心，两端各立一座牌坊，中间是一条汇集餐馆、面包店和商铺的步行街，走几分钟就能到中央车站和达令港。街区全天24小时开放。每天早上7点–9点人最少；周末中午12点–晚上11点人流最密集，最好避开。

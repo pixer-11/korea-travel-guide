@@ -1,6 +1,6 @@
 ---
 title: "Powell's City of Books: Portland Travel Guide (4.9★)"
-description: "Powell's City of Books fills an entire city block at 1005 W Burnside St, where downtown Portland meets the Pearl District, and new and used books share the same shelves. 4.9★ (39,524 reviews) — what visitors say, hours, and tips."
+description: Powell's City of Books fills an entire city block at 1005 W Burnside St, where downtown Portland meets the Pearl District, and new and used books share the same shelves. 4.9★ (39,524 reviews). What visitors say, hours, and tips.
 country: "United States"
 region: "Portland"
 category: "hidden-gem"

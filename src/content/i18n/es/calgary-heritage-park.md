@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: calgary-heritage-park
-srcHash: 'f144fcee8c72'
+srcHash: '31ea046cfbbc'
 title: 'Heritage Park: guía de viaje de Calgary (4.7★)'
 description: 'En el suroeste de Calgary, a orillas del embalse Glenmore, Heritage Park recrea una aldea histórica viva con tren de vapor, barco de rueda de popa, atracciones de feria antiguas y guías caracterizados de época. 4.7★ (8,658 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En el suroeste de Calgary, a orillas del embalse Glenmore, Heritage Park recrea una aldea histórica viva con tren de vapor, barco de rueda de popa, atracciones de feria antiguas y guías caracterizados de época. Conviene dedicarle como mínimo media jornada. Los fines de semana, la mayor afluencia se concentra de 10am–5pm, así que es preferible ir entre semana si es posible. Antes de salir, consulte en el sitio oficial los horarios de la temporada en curso.

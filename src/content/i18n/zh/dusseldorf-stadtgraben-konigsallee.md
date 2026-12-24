@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: dusseldorf-stadtgraben-konigsallee
-srcHash: '750ded507d92'
+srcHash: 'd21c6a9568ce'
 title: 城壕（Stadtgraben）：杜塞尔多夫旅行指南（4.7★）
 description: 城壕是杜塞尔多夫国王大道正中的一条长运河，两岸绿树成行。东岸精品店林立，西岸多为银行，相对清静。综合评分4.7★（104条评价），附游客评价、开放时间和游览建议。
 quickAnswer: 杜塞尔多夫的国王大道（Königsallee）正中有一条长长的运河，叫城壕（Stadtgraben），两岸绿树成行。运河东边是精品店，西边多是银行，相对清静。这里全天开放，散步不花一分钱。乘U-Bahn地铁到Steinstraße/Königsallee站下车，从头走到尾大约需要30到60分钟，终点是宫廷花园附近的特里同喷泉。

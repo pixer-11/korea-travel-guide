@@ -1,6 +1,6 @@
 ---
 title: "Sky Terrace 428: Central Travel Guide (4.5★)"
-description: "Sky Terrace 428 is the open-air rooftop viewing deck on top of the Peak Tower at The Peak, above Central, Hong Kong, 428 metres above sea level. 4.5★ (4,241 reviews) — what visitors say, hours, and tips."
+description: Sky Terrace 428 is the open-air rooftop viewing deck on top of the Peak Tower at The Peak, above Central, Hong Kong, 428 metres above sea level. 4.5★ (4,241 reviews). What visitors say, hours, and tips.
 country: "Hong Kong"
 region: "Central"
 category: "attraction"

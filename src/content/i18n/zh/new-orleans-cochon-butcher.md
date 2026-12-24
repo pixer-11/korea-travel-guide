@@ -1,9 +1,9 @@
 ---
 lang: zh
 slug: new-orleans-cochon-butcher
-srcHash: 'd6adf7c7f332'
+srcHash: '57268c532f72'
 title: Cochon Butcher：新奥尔良美食指南（4.8星）
-description: Cochon Butcher 是 Cochon 餐厅旗下走轻松路线的三明治与熟食肉铺，藏身于仓库区一条紧邻 Tchoupitoulas Street 的小巷里。4.8星（2,878条评价）——看看游客怎么说，以及营业时间和实用建议。
+description: Cochon Butcher 是 Cochon 餐厅旗下走轻松路线的三明治与熟食肉铺，藏身于仓库区一条紧邻 Tchoupitoulas Street 的小巷里。4.8星（2,878条评价）。看看游客怎么说，以及营业时间和实用建议。
 quickAnswer: Cochon Butcher 是 Cochon 餐厅旗下走轻松路线的三明治与熟食肉铺，藏身于仓库区一条紧邻 Tchoupitoulas Street 的小巷里。推荐点一份 muffuletta 或猪五花 cubano，在柜台点餐，午餐高峰期要有排队的心理准备。这里每天营业时间为上午11点到晚上10点，如果想避开排队、顺利拿到座位，最佳时段是下午2点到4点。
 faq:
   - q: 怎么去 Cochon Butcher？
@@ -11,7 +11,7 @@ faq:
   - q: 什么时间去能避开排队？
     a: 最好选在工作日下午2点到4点之间前往。正午到下午1点30分是午餐高峰期，尤其靠近会议中心的时段，排队的人会明显增多。
   - q: 需要预订吗？
-    a: 不需要——这里是柜台点餐制。在收银台点餐、领号，然后自己找共享长桌或吧台的座位坐下即可。
+    a: 不需要，这里是柜台点餐制。在收银台点餐、领号，然后自己找共享长桌或吧台的座位坐下即可。
   - q: 应该点什么？
     a: 最出彩的是 muffuletta 和猪五花 cubano，另外 boudin 炸肉丸，以及当天供应的柴火烤生蚝 po'boy 也都值得一试。
   - q: 适合快速解决一餐，还是适合坐下来慢慢吃？

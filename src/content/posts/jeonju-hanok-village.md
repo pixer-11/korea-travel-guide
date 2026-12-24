@@ -53,31 +53,15 @@ quickAnswer: >-
   city.
 faq:
   - q: How do I get to Jeonju Hanok Village from Seoul?
-    a: >-
-      Take a KTX train from Seoul's Yongsan Station to Jeonju Station (about 1
-      hour 40 minutes to 2 hours), then a taxi or local bus into the village
-      (15-20 minutes). Intercity buses from Seoul's bus terminals are a cheaper
-      alternative, arriving at Jeonju Bus Terminal.
+    a: Take a KTX train from Seoul's Yongsan Station to Jeonju Station (about 1 hour 40 minutes to 2 hours), then a taxi or local bus into the village (15-20 minutes). Intercity buses from Seoul's bus terminals are a cheaper alternative, arriving at Jeonju Bus Terminal.
   - q: How much time should I set aside for the hanok village?
-    a: >-
-      Plan for 3-5 hours to see the main sights (Gyeonggijeon, Omokdae, Jeondong
-      Cathedral) and eat, longer if you rent a hanbok or want to explore Nambu
-      Market nearby.
+    a: Plan for 3-5 hours to see the main sights (Gyeonggijeon, Omokdae, Jeondong Cathedral) and eat, longer if you rent a hanbok or want to explore Nambu Market nearby.
   - q: What's the best time of day and year to visit?
-    a: >-
-      Weekday mornings before 10 a.m. have the fewest crowds. Spring and autumn
-      offer the best weather, though weekends and holidays get busy; winter is
-      quieter with occasional snow.
+    a: Weekday mornings before 10 a.m. have the fewest crowds. Spring and autumn offer the best weather, though weekends and holidays get busy; winter is quieter with occasional snow.
   - q: Is renting a hanbok worth it?
-    a: >-
-      Yes — it's a popular local tradition, not just a tourist photo op, and
-      wearing one often grants free or discounted entry to nearby sites like
-      Gyeonggijeon Shrine.
+    a: Yes, it's a popular local tradition, not just a tourist photo op, and wearing one often grants free or discounted entry to nearby sites like Gyeonggijeon Shrine.
   - q: What food should I try there?
-    a: >-
-      Jeonju bibimbap is the must-try dish, ideally served dolsot-style in a hot
-      stone bowl. Also look for kongnamul gukbap (bean sprout soup) and
-      makgeolli served with side dishes at local taverns.
+    a: Jeonju bibimbap is the must-try dish, ideally served dolsot-style in a hot stone bowl. Also look for kongnamul gukbap (bean sprout soup) and makgeolli served with side dishes at local taverns.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-09'

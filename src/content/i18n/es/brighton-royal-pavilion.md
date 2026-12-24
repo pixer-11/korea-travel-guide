@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: brighton-royal-pavilion
-srcHash: 'c499d402a533'
+srcHash: 'd0ea2cc1c605'
 title: 'Pabellón Real (Royal Pavilion): guía de viaje de Brighton (4.6★)'
 description: 'Construido para el rey Jorge IV, el Pabellón Real de Brighton es un palacio costero de estilo Regencia que luce cúpulas bulbosas y minaretes en el exterior, mientras que en su interior abundan los dragones y los salones de inspiración china. 4.6★ (13,676 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: Construido para el rey Jorge IV, el Pabellón Real (Royal Pavilion) de Brighton es un palacio costero de estilo Regencia que luce cúpulas bulbosas y minaretes en el exterior, mientras que en su interior abundan los dragones y los salones de inspiración china. Abre todos los días de 10am a 5:15pm. Si busca la menor afluencia posible, acuda un día laborable entre las 10am y las 11am y evite los fines de semana de 12pm a 5pm.

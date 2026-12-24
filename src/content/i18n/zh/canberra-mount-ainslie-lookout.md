@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: canberra-mount-ainslie-lookout
-srcHash: '0e94aa9306f8'
+srcHash: '9a2106973293'
 title: 安斯利山观景台：堪培拉旅行指南（4.7★）
 description: 安斯利山观景台（Mount Ainslie Lookout）是堪培拉最负盛名的城市观景点。可沿安斯利山路驾车直达山顶停车场，也可从澳大利亚战争纪念馆后方出发，走科科达小道纪念步道登顶。评分4.7★（5,847条评价），本文汇总游客评价、开放时间与实用贴士。
 quickAnswer: 安斯利山观景台（Mount Ainslie Lookout）是堪培拉最负盛名的城市观景点。驾车可沿安斯利山路（Mount Ainslie Drive）直达山顶停车场；步行则可从澳大利亚战争纪念馆后方出发，走科科达小道纪念步道（Kokoda Track Memorial Walk）上山。日出和日落时分最值得一去，此时沿澳新军团大道一路望向国会大厦，视野最为清晰。驾车前往留出30分钟即可，步行往返则需约两小时。

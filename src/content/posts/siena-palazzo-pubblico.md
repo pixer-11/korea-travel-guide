@@ -1,6 +1,6 @@
 ---
 title: "Palazzo Pubblico: Siena Travel Guide (4.7★)"
-description: "Palazzo Pubblico is Siena's Gothic town hall at the low end of Piazza del Campo, home to the Museo Civico and the Torre del Mangia. 4.7★ (2,179 reviews) — what visitors say, hours, and tips."
+description: Palazzo Pubblico is Siena's Gothic town hall at the low end of Piazza del Campo, home to the Museo Civico and the Torre del Mangia. 4.7★ (2,179 reviews). What visitors say, hours, and tips.
 country: "Italy"
 region: "Siena"
 category: "hidden-gem"

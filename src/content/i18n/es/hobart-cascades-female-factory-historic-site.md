@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hobart-cascades-female-factory-historic-site
-srcHash: 'f10fc84d47eb'
+srcHash: '85057b23c644'
 title: 'Cascades Female Factory Historic Site: guía de viaje de Hobart'
 description: 'En South Hobart, en el 16 Degraves St, se alza la Cascades Female Factory, antiguo correccional de mujeres convictas declarado Patrimonio de la Humanidad y abierto a diario de 9:30am a 4:30pm. Valoración de 4.4★ (1,666 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En el 16 Degraves St de South Hobart se conserva la Cascades Female Factory, antiguo correccional de mujeres convictas declarado Patrimonio de la Humanidad, que abre todos los días de 9:30am a 4:30pm. Para recorrer los patios amurallados, ver las exposiciones y asistir a una visita teatralizada conviene reservar entre una y dos horas. Desde el centro de la ciudad se llega a pie por el sendero del Hobart Rivulet.

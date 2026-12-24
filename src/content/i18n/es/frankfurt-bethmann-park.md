@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: frankfurt-bethmann-park
-srcHash: 'e74c28ebfcb6'
+srcHash: 'd78e2bdf1db3'
 title: 'Bethmannpark: guía de viaje de Fráncfort (4.6★)'
 description: El Bethmannpark se encuentra en Friedberger Landstraße 8, en Fráncfort, justo donde el centro (Innenstadt) linda con los barrios de Nordend y Bornheim. Con una valoración de 4.6★ (5,228 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y algunos consejos.
 quickAnswer: El Bethmannpark se encuentra en Friedberger Landstraße 8, en Fráncfort, justo donde el centro (Innenstadt) linda con los barrios de Nordend y Bornheim. Este parque vallado de 3 hectáreas debe su atractivo principal a un jardín chino con puentes y un pabellón a orillas del agua. Entre semana, la franja más tranquila va de 7am a 8am. Los fines de semana conviene evitar el intervalo de 12pm–8pm, cuando la afluencia alcanza su punto máximo.

@@ -1,10 +1,6 @@
 ---
 title: 'George Brown Darwin Botanic Gardens: Travel Guide (4.5★)'
-description: >-
-  George Brown Darwin Botanic Gardens covers 42 hectares of native and tropical
-  plants on Gilruth Avenue in The Gardens, a short trip north of Darwin's city
-  centre, with an orchid house and a cafe on site. 4.5★ (2,125 reviews) — what
-  visitors say, hours, and tips.
+description: George Brown Darwin Botanic Gardens covers 42 hectares of native and tropical plants on Gilruth Avenue in The Gardens, a short trip north of Darwin's city centre, with an orchid house and a cafe on site. 4.5★ (2,125 reviews). What visitors say, hours, and tips.
 country: Australia
 region: Darwin
 category: attraction

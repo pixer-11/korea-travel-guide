@@ -1,6 +1,6 @@
 ---
 title: "Schlossplatz: Stuttgart Travel Guide (4.6★)"
-description: "Schlossplatz is the main square of central Stuttgart, at the meeting point of Königstraße, the Neues Schloss and the Kunstmuseum, and it is open around the clock with no entry needed. 4.6★ (46,866 reviews) — what visitors say, hours, and tips."
+description: Schlossplatz is the main square of central Stuttgart, at the meeting point of Königstraße, the Neues Schloss and the Kunstmuseum, and it is open around the clock with no entry needed. 4.6★ (46,866 reviews). What visitors say, hours, and tips.
 country: "Germany"
 region: "Stuttgart"
 category: "attraction"

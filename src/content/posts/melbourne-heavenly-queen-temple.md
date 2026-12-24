@@ -1,9 +1,6 @@
 ---
 title: 'Heavenly Queen Temple: Melbourne Travel Guide (4.7★)'
-description: >-
-  Heavenly Queen Temple is at 20 Joseph Rd in Footscray, in Melbourne's inner
-  west, and it's an easy walk from Footscray Station. 4.7★ (800 reviews) — what
-  visitors say, hours, and tips.
+description: Heavenly Queen Temple is at 20 Joseph Rd in Footscray, in Melbourne's inner west, and it's an easy walk from Footscray Station. 4.7★ (800 reviews). What visitors say, hours, and tips.
 country: Australia
 region: Melbourne
 category: attraction

@@ -1,10 +1,6 @@
 ---
 title: 'Bremer Geschichtenhaus | bras e.V.: Bremen Travel Guide'
-description: >-
-  Bremer Geschichtenhaus | bras e.V. is a living history museum at Wüstestätte
-  10 in Bremen's Schnoor quarter, where costumed actors walk you through the
-  city's story from the 1600s to the early 1900s. 4.8★ (955 reviews) — what
-  visitors say, hours, and tips.
+description: Bremer Geschichtenhaus | bras e.V. is a living history museum at Wüstestätte 10 in Bremen's Schnoor quarter, where costumed actors walk you through the city's story from the 1600s to the early 1900s. 4.8★ (955 reviews). What visitors say, hours, and tips.
 country: Germany
 region: Bremen
 category: hidden-gem

@@ -1,11 +1,6 @@
 ---
 title: 'Ralph''s Coffee: New York Travel Guide (4.2★)'
-description: >-
-  Ralph's Coffee is the Ralph Lauren-branded café tucked inside the flagship
-  mansion store at 888 Madison Ave (at 72nd St) on the Upper East Side — order a
-  cappuccino or the Ralph's Coffee Ice Cream and sit under the green-and-white
-  striped awning either indoors or in the small courtyard. 4.2★ (1,675 reviews)
-  — what visitors say, hours, and tips.
+description: Ralph's Coffee is the Ralph Lauren-branded café tucked inside the flagship mansion store at 888 Madison Ave (at 72nd St) on the Upper East Side. Order a cappuccino or the Ralph's Coffee Ice Cream and sit under the green-and-white striped awning either indoors or in the small courtyard. 4.2★ (1,675 reviews). What visitors say, hours, and tips.
 country: United States
 region: New York
 category: trendy
@@ -60,38 +55,18 @@ place:
 tags:
   - new york
   - trendy cafe
-quickAnswer: >-
-  Ralph's Coffee is the Ralph Lauren-branded café tucked inside the flagship
-  mansion store at 888 Madison Ave (at 72nd St) on the Upper East Side — order a
-  cappuccino or the Ralph's Coffee Ice Cream and sit under the green-and-white
-  striped awning either indoors or in the small courtyard. It's open daily
-  8am–6pm (till 7pm Fri/Sat); go right at opening or any weekday morning to skip
-  the afternoon crowds, since weekends get busiest from 1pm to 6pm.
+quickAnswer: Ralph's Coffee is the Ralph Lauren-branded café tucked inside the flagship mansion store at 888 Madison Ave (at 72nd St) on the Upper East Side. Order a cappuccino or the Ralph's Coffee Ice Cream and sit under the green-and-white striped awning either indoors or in the small courtyard. It's open daily 8am–6pm (till 7pm Fri/Sat); go right at opening or any weekday morning to skip the afternoon crowds, since weekends get busiest from 1pm to 6pm.
 faq:
   - q: What are the best hours to avoid crowds at Ralph's Coffee?
-    a: >-
-      Crowd levels stay fairly steady from open to close on both weekdays and
-      weekends, but weekend afternoons from 1pm to 6pm are the busiest stretch —
-      go on a weekday morning or before 1pm on weekends for the calmest visit.
+    a: Crowd levels stay fairly steady from open to close on both weekdays and weekends, but weekend afternoons from 1pm to 6pm are the busiest stretch. Go on a weekday morning or before 1pm on weekends for the calmest visit.
   - q: How do I get to Ralph's Coffee by subway?
-    a: >-
-      Take the 6 train to 68th Street–Hunter College, then walk about 10 minutes
-      northeast to 888 Madison Ave at 72nd Street.
+    a: Take the 6 train to 68th Street–Hunter College, then walk about 10 minutes northeast to 888 Madison Ave at 72nd Street.
   - q: What should I order at Ralph's Coffee?
-    a: >-
-      The cappuccino and cold brew are solid, but the standout is the Ralph's
-      Coffee Ice Cream, a coffee soft serve that's become the café's signature
-      item, especially popular in warmer months.
+    a: The cappuccino and cold brew are solid, but the standout is the Ralph's Coffee Ice Cream, a coffee soft serve that's become the café's signature item, especially popular in warmer months.
   - q: Is Ralph's Coffee expensive?
-    a: >-
-      It's on the pricier side for a coffee shop, in line with its Madison
-      Avenue flagship-store setting, but there's no cover or minimum — you're
-      paying boutique-café prices, not restaurant prices.
+    a: It's on the pricier side for a coffee shop, in line with its Madison Avenue flagship-store setting, but there's no cover or minimum. You're paying boutique-café prices, not restaurant prices.
   - q: What else is nearby worth combining with a visit?
-    a: >-
-      The Frick Collection, the Met, and Central Park's Engineers' Gate are all
-      within about a 15-minute walk, making Ralph's a natural coffee break
-      before or after a museum or park visit.
+    a: The Frick Collection, the Met, and Central Park's Engineers' Gate are all within about a 15-minute walk, making Ralph's a natural coffee break before or after a museum or park visit.
 aiGenerated: true
 updatedDate: '2026-09-24'
 ---

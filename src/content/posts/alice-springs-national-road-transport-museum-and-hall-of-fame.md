@@ -1,6 +1,6 @@
 ---
 title: "National Road Transport Museum and Hall of Fame: Alice Springs Travel Guide"
-description: "The National Road Transport Museum and Hall of Fame sits at 92 Norris Bell Ave in Arumbera, a short drive south of central Alice Springs through Heavitree Gap. 4.6★ (777 reviews) — what visitors say, hours, and tips."
+description: The National Road Transport Museum and Hall of Fame sits at 92 Norris Bell Ave in Arumbera, a short drive south of central Alice Springs through Heavitree Gap. 4.6★ (777 reviews). What visitors say, hours, and tips.
 country: "Australia"
 region: "Alice Springs"
 category: "attraction"

@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: puerto-iguazu-devil-s-throat
-srcHash: '6247b59807b9'
+srcHash: '1afa51b84f9c'
 title: '악마의 목구멍: 푸에르토 이구아수 여행 가이드 (4.9★)'
 description: 이구아수 폭포에서 가장 큰 낙차를 자랑하는 곳이 바로 악마의 목구멍(Garganta del Diablo)입니다. 4.9★(리뷰 662개)를 받은 이곳의 방문객 후기와 운영 시간, 여행 팁을 정리했습니다.
 quickAnswer: 악마의 목구멍(Garganta del Diablo)은 이구아수 폭포에서 낙차가 가장 큰 곳입니다. 푸에르토 이구아수(Puerto Iguazu)에서 약 18 km 떨어진 이구아수 국립공원 안에 있으며, 공원의 정글 열차를 탄 뒤 강 위로 길게 놓인 산책로를 걸어가야 닿을 수 있습니다. 단체 관광객이 몰려들기 전인 오전 첫 열차 시간대가 가장 좋고, 옷이 젖는 것은 미리 각오하셔야 합니다.

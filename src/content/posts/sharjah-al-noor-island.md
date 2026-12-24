@@ -50,32 +50,15 @@ quickAnswer: >-
   temperature both work in your favor.
 faq:
   - q: How do I get to Al Noor Island?
-    a: >-
-      It's located in Khalid Lagoon off Buhairah Corniche Road at Al Majaz 1 in
-      Sharjah. Taxi or ride-hailing apps are the easiest options since no direct
-      bus route serves the entrance bridge; from Dubai, expect a 30–45 minute
-      drive.
+    a: It's located in Khalid Lagoon off Buhairah Corniche Road at Al Majaz 1 in Sharjah. Taxi or ride-hailing apps are the easiest options since no direct bus route serves the entrance bridge; from Dubai, expect a 30–45 minute drive.
   - q: How much time should I budget?
-    a: >-
-      Plan for 1.5 to 2.5 hours to walk the full loop, including the butterfly
-      house, book pavilion, art installations, and a coffee stop, without
-      feeling rushed.
+    a: Plan for 1.5 to 2.5 hours to walk the full loop, including the butterfly house, book pavilion, art installations, and a coffee stop, without feeling rushed.
   - q: What's the best time of day or year to visit?
-    a: >-
-      Late afternoon into early evening works best year-round for light and
-      comfort. October through April offers the most pleasant outdoor
-      temperatures; in summer, an after-sunset visit is far more comfortable
-      than midday.
+    a: Late afternoon into early evening works best year-round for light and comfort. October through April offers the most pleasant outdoor temperatures; in summer, an after-sunset visit is far more comfortable than midday.
   - q: Is Al Noor Island good for kids?
-    a: >-
-      Yes — there's a dedicated playground alongside the butterfly house and
-      gardens, making it workable as a family outing rather than only a couples'
-      or solo stop.
+    a: Yes, there's a dedicated playground alongside the butterfly house and gardens, making it workable as a family outing rather than only a couples' or solo stop.
   - q: What else is nearby?
-    a: >-
-      Al Majaz Waterfront sits directly across the lagoon, with its own fountain
-      shows and casual restaurants, making it an easy pairing before or after
-      visiting the island.
+    a: Al Majaz Waterfront sits directly across the lagoon, with its own fountain shows and casual restaurants, making it an easy pairing before or after visiting the island.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-18'

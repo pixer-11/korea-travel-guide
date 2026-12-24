@@ -1,10 +1,6 @@
 ---
 title: 'Bena Traditional Village (Thatched Roof Village): Labuan Bajo Travel Guide'
-description: >-
-  Bena Traditional Village, the thatched-roof village near Bajawa in Ngada
-  regency, sits about 4-5 hours by road from Labuan Bajo, making it a stop on a
-  multi-day Flores overland trip rather than a day trip. 4.6★ (1,489 reviews) —
-  what visitors say, hours, and tips.
+description: Bena Traditional Village, the thatched-roof village near Bajawa in Ngada regency, sits about 4-5 hours by road from Labuan Bajo, making it a stop on a multi-day Flores overland trip rather than a day trip. 4.6★ (1,489 reviews). What visitors say, hours, and tips.
 country: Indonesia
 region: Labuan Bajo
 category: attraction

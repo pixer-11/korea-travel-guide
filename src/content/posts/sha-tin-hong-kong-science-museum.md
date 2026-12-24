@@ -1,9 +1,6 @@
 ---
 title: 'Hong Kong Science Museum: Tsim Sha Tsui Travel Guide (4.4★)'
-description: >-
-  Hong Kong Science Museum sits in Tsim Sha Tsui East, on the Kowloon side, next
-  door to the Hong Kong Museum of History. 4.4★ (3,654 reviews) — what visitors
-  say, hours, and tips.
+description: Hong Kong Science Museum sits in Tsim Sha Tsui East, on the Kowloon side, next door to the Hong Kong Museum of History. 4.4★ (3,654 reviews). What visitors say, hours, and tips.
 country: Hong Kong
 region: Tsim Sha Tsui
 category: attraction
@@ -70,26 +67,15 @@ quickAnswer: >-
   visiting with curious kids.
 faq:
   - q: Is the Hong Kong Science Museum actually in Sha Tin?
-    a: >-
-      No — it's located in Tsim Sha Tsui East, Kowloon, near East Tsim Sha Tsui
-      MTR Station. From Sha Tin it's about a 20–25 minute ride on the East Rail
-      Line.
+    a: No, it's located in Tsim Sha Tsui East, Kowloon, near East Tsim Sha Tsui MTR Station. From Sha Tin it's about a 20–25 minute ride on the East Rail Line.
   - q: What are the opening hours?
-    a: >-
-      10am–7pm Monday, Tuesday, Wednesday and Friday; 10am–9pm Saturday and
-      Sunday. It's closed every Thursday, so avoid planning a visit that day.
+    a: 10am–7pm Monday, Tuesday, Wednesday and Friday; 10am–9pm Saturday and Sunday. It's closed every Thursday, so avoid planning a visit that day.
   - q: When is the best time to visit to avoid crowds?
-    a: >-
-      Arrive right at 10am opening, especially on weekends. The museum gets
-      busiest between 12pm and 7pm on both Saturday and Sunday.
+    a: Arrive right at 10am opening, especially on weekends. The museum gets busiest between 12pm and 7pm on both Saturday and Sunday.
   - q: How long should I plan for a visit?
-    a: >-
-      Budget at least 2 hours for a brisk visit, or 3+ hours if you're going
-      with kids who want to explore the interactive exhibits fully.
+    a: Budget at least 2 hours for a brisk visit, or 3+ hours if you're going with kids who want to explore the interactive exhibits fully.
   - q: What's nearby if I want to make a full day of it?
-    a: >-
-      The Hong Kong Museum of History sits right next door, and the Tsim Sha
-      Tsui waterfront with the Avenue of Stars is a short walk away.
+    a: The Hong Kong Museum of History sits right next door, and the Tsim Sha Tsui waterfront with the Avenue of Stars is a short walk away.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-25'

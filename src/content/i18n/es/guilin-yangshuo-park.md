@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: guilin-yangshuo-park
-srcHash: '03f22646abdb'
+srcHash: '2dff7abafc52'
 title: 'Parque de Yangshuo: guía de viaje de Guilin (4,5★)'
 description: 'El Parque de Yangshuo se encuentra en Diecui Lu, en el límite de la ciudad de Yangshuo; es gratuito y permanece abierto las 24 horas, así que no hay que hacer cola para entrar. 4,5★ (1.317 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: El Parque de Yangshuo se encuentra en Diecui Lu, en el límite de la ciudad de Yangshuo; es gratuito y permanece abierto las 24 horas, así que no hay que hacer cola para entrar. Si quiere tener los senderos para usted solo, vaya entre las 7:00 y las 13:00, cualquier día de la semana; los prados junto a los picos kársticos se llenan de vecinos de la zona desde alrededor de las 16:00 hasta las 23:00 los fines de semana. Calcule entre 45 minutos y una hora para dar una vuelta completa, o más tiempo si se queda a observar cómo se reúne el público al caer la tarde.

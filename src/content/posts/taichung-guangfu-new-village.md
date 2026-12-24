@@ -1,9 +1,6 @@
 ---
 title: 'GuangFu New Village: Taichung Travel Guide (4.3★)'
-description: >-
-  GuangFu New Village is a 1950s military dependents' village in Wufeng
-  District, Taichung, now reborn as a low-rise campus of art studios, galleries
-  and indie cafes. 4.3★ (10,801 reviews) — what visitors say, hours, and tips.
+description: GuangFu New Village is a 1950s military dependents' village in Wufeng District, Taichung, now reborn as a low-rise campus of art studios, galleries and indie cafes. 4.3★ (10,801 reviews). What visitors say, hours, and tips.
 country: Taiwan
 region: Taichung
 category: hidden-gem
@@ -59,29 +56,15 @@ quickAnswer: >-
   coffee.
 faq:
   - q: How do I get to GuangFu New Village from central Taichung?
-    a: >-
-      It's in Wufeng District, away from the MRT network, so a taxi, rideshare,
-      or rented scooter is the most practical option — figure roughly 30-40
-      minutes from downtown Taichung.
+    a: It's in Wufeng District, away from the MRT network, so a taxi, rideshare, or rented scooter is the most practical option — figure roughly 30-40 minutes from downtown Taichung.
   - q: How much time should I plan for a visit?
-    a: >-
-      Two to three hours is enough to wander the lanes, pop into a few studios
-      and galleries, and have a coffee. Half a day lets you go slower and catch
-      more open studios.
+    a: Two to three hours is enough to wander the lanes, pop into a few studios and galleries, and have a coffee. Half a day lets you go slower and catch more open studios.
   - q: Is there an entrance fee?
-    a: >-
-      The village itself is a public residential-and-arts area with no general
-      admission fee, though individual galleries or special exhibitions may
-      charge their own entry — confirm on-site.
+    a: The village itself is a public residential-and-arts area with no general admission fee, though individual galleries or special exhibitions may charge their own entry. Confirm on-site.
   - q: When is it least crowded?
-    a: >-
-      Weekday mornings are noticeably quieter than weekends, when day-trippers
-      and tour groups fill the main lanes by early afternoon.
+    a: Weekday mornings are noticeably quieter than weekends, when day-trippers and tour groups fill the main lanes by early afternoon.
   - q: What's nearby worth combining with a visit?
-    a: >-
-      The National Museum of Natural Science's Wufeng campus and the 921
-      Earthquake Museum are both a short drive away and pair well with a
-      half-day trip out to this side of Taichung.
+    a: The National Museum of Natural Science's Wufeng campus and the 921 Earthquake Museum are both a short drive away and pair well with a half-day trip out to this side of Taichung.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-24'

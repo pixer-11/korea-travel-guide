@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cambridge-museum-of-archaeology-and-anthropology
-srcHash: '38c8f0326ee8'
+srcHash: 'e74e03be24b6'
 title: 'Museo de Arqueología y Antropología: guía de viaje de Cambridge'
 description: 'En pleno centro de Cambridge, en Downing Street y a pocos minutos a pie de los comercios de Grand Arcade y Lion Yard, se encuentra el Museo de Arqueología y Antropología. 4.7★ (487 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En pleno centro de Cambridge, en Downing Street y a pocos minutos a pie de los comercios de Grand Arcade y Lion Yard, se encuentra el Museo de Arqueología y Antropología (Museum of Archaeology and Anthropology). Abre de martes a sábado de 10am a 5pm y los domingos de 12pm a 5pm. Los lunes permanece cerrado. Calcule entre 60 y 90 minutos para la visita y organice su recorrido en torno al imponente tótem haida que se eleva por el hueco de la escalera.

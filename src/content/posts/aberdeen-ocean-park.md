@@ -1,9 +1,6 @@
 ---
 title: 'Ocean Park: Aberdeen Travel Guide (4.3★)'
-description: >-
-  Ocean Park sprawls across a headland above Aberdeen, split into a lowland area
-  and a hilltop zone linked by cable car and funicular. 4.3★ (34,081 reviews) —
-  what visitors say, hours, and tips.
+description: Ocean Park sprawls across a headland above Aberdeen, split into a lowland area and a hilltop zone linked by cable car and funicular. 4.3★ (34,081 reviews). What visitors say, hours, and tips.
 country: Hong Kong
 region: Aberdeen
 category: attraction
@@ -53,28 +50,15 @@ quickAnswer: >-
   holidays draw the thickest crowds.
 faq:
   - q: How much time should I set aside for Ocean Park?
-    a: >-
-      Plan for a full day, roughly six to eight hours, to see both the
-      Waterfront and Summit areas without rushing between rides and exhibits.
+    a: Plan for a full day, roughly six to eight hours, to see both the Waterfront and Summit areas without rushing between rides and exhibits.
   - q: How do I get to Ocean Park by public transport?
-    a: >-
-      Take the MTR South Island Line to Ocean Park Station and leave via Exit B,
-      which opens directly onto the entrance plaza.
+    a: Take the MTR South Island Line to Ocean Park Station and leave via Exit B, which opens directly onto the entrance plaza.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekday mornings, particularly Tuesday to Thursday right at the 10:00 AM
-      opening, are consistently calmer than weekends or Hong Kong public
-      holidays.
+    a: Weekday mornings, particularly Tuesday to Thursday right at the 10:00 AM opening, are consistently calmer than weekends or Hong Kong public holidays.
   - q: What are the park's hours?
-    a: >-
-      It's open 10:00 AM to 6:30 PM Monday and Tuesday, and 10:00 AM to 7:00 PM
-      Wednesday through Sunday. Confirm current hours before you go, as they can
-      shift around holidays.
+    a: It's open 10:00 AM to 6:30 PM Monday and Tuesday, and 10:00 AM to 7:00 PM Wednesday through Sunday. Confirm current hours before you go, as they can shift around holidays.
   - q: Should I ride the cable car or the Ocean Express train?
-    a: >-
-      Do both — take one up to the Summit and the other back down, so you get
-      the harbor views from the cable car and the quicker funicular ride on the
-      return.
+    a: Do both. Take one up to the Summit and the other back down, so you get the harbor views from the cable car and the quicker funicular ride on the return.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-22'

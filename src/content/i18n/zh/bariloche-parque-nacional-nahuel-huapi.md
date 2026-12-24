@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: bariloche-parque-nacional-nahuel-huapi
-srcHash: '96bf72e44305'
+srcHash: '472adec9a7f1'
 title: 纳韦尔瓦皮国家公园：巴里洛切旅行指南（4.8★）
 description: 巴里洛切四面都被纳韦尔瓦皮国家公园环抱。公园管理处位于Av. San Martín 24，从市政中心广场步行过去很近。4.8★（39,652条评价），游客口碑、开放时间和实用建议都在这里。
 quickAnswer: 巴里洛切四面都被纳韦尔瓦皮国家公园（Parque Nacional Nahuel Huapi）环抱。公园管理处位于Av. San Martín 24，从市政中心广场（Centro Cívico）步行过去很近。建议至少留出三天：第一天沿湖自驾小环线（Circuito Chico），第二天从卡特德拉尔镇（Villa Catedral）出发徒步，第三天长途驱车前往特罗纳多尔山（Cerro Tronador）。想徒步就选12月至3月，想滑雪就选6月至9月。

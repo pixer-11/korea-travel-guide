@@ -4,26 +4,28 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
+import { normalizeOffer, officialPage } from '../../src/lib/eventOffers.mjs';
 
 const src = readFileSync(new URL('../discover-events.mjs', import.meta.url), 'utf8');
 
 test('event facts carry venue, organiser, official site, ticket page and performer — only when present', () => {
   const block = src.slice(src.indexOf('const eventFacts = '), src.indexOf('guidance:', src.indexOf('const eventFacts = ')));
-  for (const k of ['venue: str(item.venue, 120)', 'organizer: str(item.organizer)', 'officialSite: url(item.organizerUrl)', 'officialTicketPage: url(item.ticketUrl)', 'performer: str(item.performer)']) {
+  for (const k of ['venue: str(item.venue, 120)', 'organizer: str(item.organizer)', 'officialSite: officialPage(item.organizerUrl) ?? undefined', 'officialTicketPage: normalizeOffer({ url: item.ticketUrl })?.url', 'performer: str(item.performer)']) {
     assert.ok(block.includes(k), k);
   }
   assert.match(block, /kind === 'event' \?/, 'events only; hotspots unchanged');
   assert.match(block, /filter\(\(\[, v\]\) => v !== undefined\)/, 'absent fields are left out, not sent as null');
   // a literal "null" string from the model is absent, and a non-URL is not a page
   const str = (v, max = 160) => (typeof v === 'string' && v.trim() && v.trim().toLowerCase() !== 'null' ? v.trim().slice(0, max) : undefined);
-  const url = (v) => (/^https?:\/\/\S+$/.test(String(v || '').trim()) ? String(v).trim() : undefined);
   assert.ok(src.includes(String(str).replace(/^\(v, max = 160\) => /, '')), 'test copy matches the source');
   assert.equal(str('null'), undefined);
   assert.equal(str('  '), undefined);
   assert.equal(str(null), undefined);
   assert.equal(str(' Cadillac Arena '), 'Cadillac Arena');
-  assert.equal(url('chinaopen.com'), undefined);
-  assert.equal(url('https://www.chinaopen.com/en/'), 'https://www.chinaopen.com/en/');
+  assert.equal(officialPage('chinaopen.com'), null);
+  assert.equal(officialPage('https://www.chinaopen.com/en/'), 'https://www.chinaopen.com/en/');
+  // A purchase agent handed over as "the official ticket page" came back in the prose (ATEEZ Tokyo, 12-24).
+  assert.equal(normalizeOffer({ url: 'https://www.japanconcerttickets.com/ateez' })?.url, undefined);
 });
 
 test('the guidance tells the writer to use them, and never a price — one copy, shared', async () => {

@@ -1,6 +1,6 @@
 ---
 title: "Three Kings Monument: Chiang Mai Travel Guide (4.3★)"
-description: "The Three Kings Monument stands on Prapokklao Road in the centre of Chiang Mai's Old City, in front of the Chiang Mai City Arts & Cultural Centre. 4.3★ (9,053 reviews) — what visitors say, hours, and tips."
+description: The Three Kings Monument stands on Prapokklao Road in the centre of Chiang Mai's Old City, in front of the Chiang Mai City Arts & Cultural Centre. 4.3★ (9,053 reviews). What visitors say, hours, and tips.
 country: "Thailand"
 region: "Chiang Mai"
 category: "hidden-gem"

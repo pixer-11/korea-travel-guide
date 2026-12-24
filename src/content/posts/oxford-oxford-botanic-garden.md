@@ -1,9 +1,6 @@
 ---
 title: 'Oxford Botanic Garden: Travel Guide (4.5★)'
-description: >-
-  Oxford Botanic Garden sits on Rose Lane at the east end of Oxford's High
-  Street, beside Magdalen Bridge. 4.5★ (5,774 reviews) — what visitors say,
-  hours, and tips.
+description: Oxford Botanic Garden sits on Rose Lane at the east end of Oxford's High Street, beside Magdalen Bridge. 4.5★ (5,774 reviews). What visitors say, hours, and tips.
 country: United Kingdom
 region: Oxford
 category: attraction

@@ -1,6 +1,6 @@
 ---
 title: "The Distillery Historic District: Toronto Travel Guide"
-description: "The Distillery Historic District in Toronto is a car-free grid of Victorian brick warehouses at 55 Mill St, east of downtown. 4.6★ (26,898 reviews) — what visitors say, hours, and tips."
+description: The Distillery Historic District in Toronto is a car-free grid of Victorian brick warehouses at 55 Mill St, east of downtown. 4.6★ (26,898 reviews). What visitors say, hours, and tips.
 country: "Canada"
 region: "Toronto"
 category: "hidden-gem"

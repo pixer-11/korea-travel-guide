@@ -1,10 +1,6 @@
 ---
 title: 'Hong Kong Museum of Art: Travel Guide (4.5★)'
-description: >-
-  The Hong Kong Museum of Art sits right on the Tsim Sha Tsui waterfront, a few
-  minutes' walk from Star Ferry pier, with harbour views as good as the Chinese
-  paintings and antiquities inside. 4.5★ (4,907 reviews) — what visitors say,
-  hours, and tips.
+description: The Hong Kong Museum of Art sits right on the Tsim Sha Tsui waterfront, a few minutes' walk from Star Ferry pier, with harbour views as good as the Chinese paintings and antiquities inside. 4.5★ (4,907 reviews). What visitors say, hours, and tips.
 country: Hong Kong
 region: Hong Kong
 category: attraction
@@ -56,12 +52,7 @@ place:
 tags:
   - hong kong
   - art gallery
-quickAnswer: >-
-  The Hong Kong Museum of Art sits right on the Tsim Sha Tsui waterfront, a few
-  minutes' walk from Star Ferry pier, with harbour views as good as the Chinese
-  paintings and antiquities inside. Plan on two to three hours, go on a weekday
-  morning if you can, and skip Thursdays entirely — that's the museum's closed
-  day. Weekends run late (until 9pm) but get busy from 1pm onward.
+quickAnswer: The Hong Kong Museum of Art sits right on the Tsim Sha Tsui waterfront, a few minutes' walk from Star Ferry pier, with harbour views as good as the Chinese paintings and antiquities inside. Plan on two to three hours, go on a weekday morning if you can, and skip Thursdays entirely. That's the museum's closed day. Weekends run late (until 9pm) but get busy from 1pm onward.
 faq:
   - q: How do I get to the Hong Kong Museum of Art?
     a: >-

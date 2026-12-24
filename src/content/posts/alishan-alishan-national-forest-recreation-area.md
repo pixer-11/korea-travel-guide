@@ -1,10 +1,6 @@
 ---
 title: 'Alishan National Forest Recreation Area: Travel Guide (4.6★)'
-description: >-
-  Alishan National Forest Recreation Area, up in Chiayi County's high mountains,
-  is Taiwan's classic alpine escape: cypress and cedar forest trails, a working
-  narrow-gauge railway, and a famous sunrise viewpoint. 4.6★ (43,057 reviews) —
-  what visitors say, hours, and tips.
+description: 'Alishan National Forest Recreation Area, up in Chiayi County''s high mountains, is Taiwan''s classic alpine escape: cypress and cedar forest trails, a working narrow-gauge railway, and a famous sunrise viewpoint. 4.6★ (43,057 reviews). What visitors say, hours, and tips.'
 country: Taiwan
 region: Alishan
 category: attraction

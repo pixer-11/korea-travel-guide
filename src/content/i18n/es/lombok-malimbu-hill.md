@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: lombok-malimbu-hill
-srcHash: 'b2b00693dcc6'
+srcHash: 'bfc3bfce58f5'
 title: 'Colina de Malimbu: guía de viaje de Lombok (4.6★)'
 description: 'En la carretera costera que une Senggigi con Pemenang, al norte de Lombok, la colina de Malimbu (Malimbu Hill) es un mirador al borde del camino desde el que se contemplan al norte las tres islas Gili y, al oeste, el estrecho que lleva a Bali. 4.6★ (1,310 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: 'La colina de Malimbu (Malimbu Hill) es un mirador al borde de la carretera costera que une Senggigi con Pemenang, en el norte de Lombok. Desde allí se divisan al norte las tres islas Gili y, al oeste, el estrecho que lleva a Bali. Para ver el atardecer, conviene ir entre semana: los fines de semana, las horas de mayor afluencia son de 8am a 10am y de 3pm a 8pm, mientras que la franja más tranquila es la de 10pm a 11pm, ya de noche. Calcule entre 30 y 60 minutos de visita, sin contar el trayecto.'

@@ -1,9 +1,6 @@
 ---
 title: 'Altstadt Rothenburg: Rothenburg ob der Tauber Travel Guide'
-description: >-
-  Altstadt Rothenburg is the walled medieval old town of Rothenburg ob der
-  Tauber, Germany, on the Romantic Road in Bavaria's Franconia region. 4.8★ (112
-  reviews) — what visitors say, hours, and tips.
+description: Altstadt Rothenburg is the walled medieval old town of Rothenburg ob der Tauber, Germany, on the Romantic Road in Bavaria's Franconia region. 4.8★ (112 reviews). What visitors say, hours, and tips.
 country: Germany
 region: Rothenburg ob der Tauber
 category: hidden-gem

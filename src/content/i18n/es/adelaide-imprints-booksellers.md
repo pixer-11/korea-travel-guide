@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: adelaide-imprints-booksellers
-srcHash: '67e41a1734f1'
+srcHash: '227e013546f7'
 title: 'Imprints Booksellers: guía de viaje de Adelaida (4.7★)'
 description: En el West End de Adelaida, en el 107 de Hindley St, se encuentra Imprints Booksellers, una librería independiente situada a pocos minutos a pie al oeste de Rundle Mall y King William Street. Con una valoración de 4.7★ (130 reseñas), aquí encontrará la opinión de los visitantes, el horario y consejos prácticos.
 quickAnswer: Imprints Booksellers es una librería independiente que se encuentra en el 107 de Hindley St, en el West End de Adelaida, a pocos minutos a pie al oeste de Rundle Mall y King William Street. Actualmente abre de lunes a sábado, de 10am a 5:30pm, y cierra los domingos, de modo que conviene incluirla en una ruta diurna. Reserve entre 30 y 60 minutos para la visita y complétela con la Biblioteca Estatal o la Galería de Arte, ambas en North Terrace.

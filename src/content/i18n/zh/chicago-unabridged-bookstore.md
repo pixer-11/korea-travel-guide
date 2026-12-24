@@ -1,9 +1,9 @@
 ---
 lang: zh
 slug: chicago-unabridged-bookstore
-srcHash: '52447e5cb2c5'
+srcHash: '10a12ef63231'
 title: Unabridged Bookstore：芝加哥旅行指南（4.9★）
-description: Unabridged Bookstore是一家老牌独立书店，坐落在芝加哥莱克维尤（Lakeview）街区的北百老汇大道（North Broadway）上，从Belmont红线/棕线/紫线地铁站步行即可到达。4.9星（1,237条评价）——看看游客怎么说、营业时间及实用建议。
+description: Unabridged Bookstore是一家老牌独立书店，坐落在芝加哥莱克维尤（Lakeview）街区的北百老汇大道（North Broadway）上，从Belmont红线/棕线/紫线地铁站步行即可到达。4.9星（1,237条评价）。看看游客怎么说、营业时间及实用建议。
 quickAnswer: Unabridged Bookstore是一家老牌独立书店，坐落在芝加哥莱克维尤（Lakeview）街区的北百老汇大道（North Broadway）上，从Belmont红线/棕线/紫线地铁站步行即可到达。书店每天上午10点开到晚上7点，不用担心赶在打烊前进门。不妨专门去看看LGBT文学专区和儿童书区，这两块内容都足够丰富，就算你原本是为别的书来的，也值得为它们绕一趟。
 faq:
   - q: 不开车怎么去Unabridged Bookstore？
@@ -40,7 +40,7 @@ Unabridged书店一周七天作息不变：早上10点开到晚上7点，不提�
 
 ## 不必带着计划来逛
 
-这不是那种适合五分钟速战速决的书店。过道窄得很，逛着逛着难免会跟另一位顾客擦肩而过——这在这里很正常，不是该走人的信号。
+这不是那种适合五分钟速战速决的书店。过道窄得很，逛着逛着难免会跟另一位顾客擦肩而过。这在这里很正常，不是该走人的信号。
 
 - 如果你要找特定的书，不妨直接问店员；这家店更适合当面交流，而不是自己漫无目的地找
 - 先看看店员推荐卡，再去手机上查评论，前者往往更管用

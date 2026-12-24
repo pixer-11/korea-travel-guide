@@ -49,35 +49,18 @@ place:
 tags:
   - mong kok
   - trendy cafe
-quickAnswer: >-
-  Beans Cafe is a small, well-rated coffee shop tucked into Level 4A of Langham
-  Place mall in Mong Kok, open daily from noon to 10pm. It's a genuine
-  quiet-corner find inside a mall usually packed with shoppers — go on a weekday
-  afternoon (4pm–10pm) or, on weekends, after 9pm, to get it near-empty.
-  Budget-friendly to mid-range, and easy to combine with a Langham Place
-  shopping stop.
+quickAnswer: Beans Cafe is a small, well-rated coffee shop tucked into Level 4A of Langham Place mall in Mong Kok, open daily from noon to 10pm. It's a genuine quiet-corner find inside a mall usually packed with shoppers. Go on a weekday afternoon (4pm–10pm) or, on weekends, after 9pm, to get it near-empty. Budget-friendly to mid-range, and easy to combine with a Langham Place shopping stop.
 faq:
   - q: How do I get to Beans Cafe?
-    a: >-
-      Take Mong Kok MTR Station Exit C3, which leads directly into Langham Place
-      mall. Beans Cafe is on Level 4A, shop no. 7 — a mezzanine floor, so check
-      the mall directory near the main atrium escalators.
+    a: Take Mong Kok MTR Station Exit C3, which leads directly into Langham Place mall. Beans Cafe is on Level 4A, shop no. 7 — a mezzanine floor, so check the mall directory near the main atrium escalators.
   - q: What are the opening hours?
-    a: >-
-      It's open daily from 12:00 PM to 10:00 PM, with no variation across the
-      week.
+    a: It's open daily from 12:00 PM to 10:00 PM, with no variation across the week.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekdays, it's calmest from 4pm to 10pm. On weekends, wait until 9pm–10pm;
-      the mid-afternoon-to-evening slot (1pm–8pm) gets busy.
+    a: Weekdays, it's calmest from 4pm to 10pm. On weekends, wait until 9pm–10pm; the mid-afternoon-to-evening slot (1pm–8pm) gets busy.
   - q: How much does it cost?
-    a: >-
-      It's mid-range for a Hong Kong specialty café — not the cheapest option in
-      Mong Kok, but not premium either.
+    a: It's mid-range for a Hong Kong specialty café, not the cheapest option in Mong Kok, but not premium either.
   - q: What's nearby if I want to combine the visit?
-    a: >-
-      Langham Place itself has shopping and a cinema. A short walk brings you to
-      the Ladies' Market, Sneaker Street, and the Flower Market.
+    a: Langham Place itself has shopping and a cinema. A short walk brings you to the Ladies' Market, Sneaker Street, and the Flower Market.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-17'

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: barra-macau-tower-convention-and-entertainment-center
-srcHash: 'b71c796d5223'
+srcHash: '46933ae80958'
 title: 'Torre de Macao (Macau Tower Convention and Entertainment Center): guía de viaje de Barra'
 description: 'Frente al lago Sai Van, en Barra, en el extremo sur de la península de Macao, se alza el Macau Tower Convention and Entertainment Center, cuya torre de 338 metros ofrece el mirador más alto de la ciudad. 4.4★ (8,492 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En el paseo del lago Sai Van, en Barra, en el extremo sur de la península de Macao, se encuentra el Macau Tower Convention and Entertainment Center. Su torre de 338 metros es el mirador más alto de la ciudad. La franja más tranquila suele ir de 10am a 12pm, cualquier día de la semana; conviene evitar los fines de semana de 3pm a 8pm. Para recorrer los miradores bastan 1–2 horas, aunque necesitará más tiempo si reserva el salto de puenting o una comida en el restaurante giratorio.

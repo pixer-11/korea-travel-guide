@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: davao-museo-dabawenyo
-srcHash: '9fb5cde3e5a9'
+srcHash: 'bb5bfb19a290'
 title: 'Museo Dabawenyo: guía de viaje de Davao (4.4★)'
 description: En la calle Mabini, dentro del distrito de Poblacion de Davao, el Museo Dabawenyo repasa en pocas salas la gente, la historia, el arte y la cultura de la ciudad. Tiene una valoración de 4.4★ (545 reseñas). Aquí encontrará las opiniones de los visitantes, el horario y algunos consejos.
 quickAnswer: En la calle Mabini, dentro del distrito de Poblacion de Davao, se encuentra el Museo Dabawenyo, un pequeño museo municipal dedicado a la gente, la historia, el arte y la cultura de Davao. Para recorrerlo basta con una hora aproximadamente. Tenga en cuenta que actualmente abre de lunes a sábado, de 9am a 6pm, y que los domingos permanece cerrado. La visita se combina fácilmente con un paseo hasta la catedral de San Pedro y el People's Park, ambos muy cerca.

@@ -1,10 +1,6 @@
 ---
 title: 'Cape Merry: Churchill Travel Guide (4.7★)'
-description: >-
-  Cape Merry is the rocky point at the mouth of the Churchill River in
-  Churchill, Manitoba, with an 18th-century stone gun battery and a view across
-  the water to Prince of Wales Fort. 4.7★ (132 reviews) — what visitors say,
-  hours, and tips.
+description: Cape Merry is the rocky point at the mouth of the Churchill River in Churchill, Manitoba, with an 18th-century stone gun battery and a view across the water to Prince of Wales Fort. 4.7★ (132 reviews). What visitors say, hours, and tips.
 country: Canada
 region: Churchill
 category: attraction

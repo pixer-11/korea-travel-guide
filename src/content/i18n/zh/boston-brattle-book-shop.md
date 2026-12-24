@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: boston-brattle-book-shop
-srcHash: '17928d752c90'
+srcHash: 'db1e8af8bf78'
 title: 布拉特尔书店（Brattle Book Shop）：波士顿旅行指南（4.7★）
 description: 布拉特尔书店位于波士顿市中心商业区Downtown Crossing的西街9号（9 West St），是一家三层楼的二手及珍本书店，从Downtown Crossing站或公园街站（Park Street）步行几分钟即到。评分4.7★（1,598条评价）。本文汇总了游客评价、营业时间和实用贴士。
 quickAnswer: 布拉特尔书店位于波士顿市中心商业区Downtown Crossing的西街9号（9 West St），是一家三层楼的二手及珍本书店。从地铁Downtown Crossing站或公园街站（Park Street）出来，步行几分钟就能到。书店目前的营业时间为周一至周六上午9:00至下午5:30，周日不营业。周六上午10点到下午5点通常人很多，想从容淘书，最好选工作日来，或者周六早上9点一开门就进店。

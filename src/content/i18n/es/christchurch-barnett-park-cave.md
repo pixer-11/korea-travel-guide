@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: christchurch-barnett-park-cave
-srcHash: 'd80b72bb4d1e'
+srcHash: '5b33c1938e54'
 title: 'Cueva de Barnett Park (Barnett Park Cave): guía de viaje de Christchurch (4.7★)'
 description: 'En una tranquila reserva de Redcliffs, en Christchurch, un breve sendero remonta un valle de las Port Hills hasta la cueva de Barnett Park, un abrigo de roca volcánica. 4.7★ (139 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En una tranquila reserva de Redcliffs, en Christchurch, se encuentra la cueva de Barnett Park, un abrigo de roca volcánica al que se llega por un breve sendero que remonta un valle de las Port Hills. Como casi todo el mundo pasa de largo en coche camino de Sumner, la excursión resulta muy apacible. Calcule alrededor de una hora, lleve calzado con buen agarre y, antes de salir, consulte en el Ayuntamiento de Christchurch (Christchurch City Council) si el sendero está abierto.

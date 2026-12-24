@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: borjomi-gogia-fortress
-srcHash: '3d2b1fee853b'
+srcHash: 'acc8ea70db0d'
 title: 博尔若米戈吉亚要塞旅行指南（4.5★）
 description: 戈吉亚要塞是格鲁吉亚博尔若米城外山顶上的一处中世纪遗址，从吉奥尔吉·萨卡泽街步行即可上山。评分4.5★（262条评价），本文汇总游客评价、开放时间与实用贴士。
 quickAnswer: 戈吉亚要塞（Gogia Fortress）位于格鲁吉亚博尔若米城外的山顶，是一处中世纪遗址，从吉奥尔吉·萨卡泽街（Giorgi Saakadze Street）步行可达。谷歌地图目前显示其24小时开放。登顶后能看到残存的石墙，还能俯瞰整座小城和姆特克瓦里河谷。往返预留1–2小时即可。建议白天前往，带足饮水，穿一双抓地力好的鞋，出发前在地图应用里输入Plus Code：R9RG+HH7。

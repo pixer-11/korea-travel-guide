@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: christchurch-air-force-museum-of-new-zealand
-srcHash: 'a46bb74adac0'
+srcHash: 'ff25e8ce8b25'
 title: 'Museo de la Fuerza Aérea de Nueva Zelanda: guía de viaje de Christchurch'
 description: En el 45 de Harvard Avenue, en el barrio de Wigram (Christchurch), se alza el Museo de la Fuerza Aérea de Nueva Zelanda, sobre el antiguo aeródromo donde nació la aviación militar del país. Con una valoración de 4.7★ (2,418 reseñas), le contamos qué opinan los visitantes, cuál es el horario y qué conviene tener en cuenta.
 quickAnswer: El Museo de la Fuerza Aérea de Nueva Zelanda (Air Force Museum of New Zealand) ocupa el antiguo aeródromo de Wigram, en el 45 de Harvard Avenue (Christchurch), donde comenzó la aviación militar del país. Para recorrer las salas de aviones y probar el simulador de vuelo hacen falta entre dos y tres horas. Si tiene ocasión, reserve también una visita guiada a las zonas internas. El horario actual es de 9:30am–4:30pm, y quien llega a la hora de apertura suele adelantarse a los grupos escolares y a las familias.

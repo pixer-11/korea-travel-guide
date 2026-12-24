@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kobe-kobe-city-museum
-srcHash: 'e936468c42e5'
+srcHash: 'c9b587b8d23c'
 title: 'Museo Municipal de Kobe: Guía de viaje (4.2★)'
 description: 'El Museo Municipal de Kobe se encuentra en el distrito de Kyomachi, en el barrio de Chuo, dentro del antiguo distrito bancario cercano a las estaciones de Sannomiya y Motomachi. 4.2★ (3.317 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Museo Municipal de Kobe se encuentra en el distrito de Kyomachi, en el barrio de Chuo, dentro del antiguo distrito bancario cercano a las estaciones de Sannomiya y Motomachi. Cierra los lunes, así que conviene ir un viernes o sábado por la tarde-noche (abre hasta las 20:00) para evitar los grupos que llegan durante el día. El propio edificio, una antigua sucursal del Banco de Japón, atrae tanto como el arte Namban y los hallazgos arqueológicos que alberga en su interior.

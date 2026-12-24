@@ -1,10 +1,6 @@
 ---
 title: 'Alte Nationalgalerie: Berlin Travel Guide (4.5★)'
-description: >-
-  The Alte Nationalgalerie is the temple-shaped art museum on Museum Island in
-  Berlin's Mitte district, home to Caspar David Friedrich, Adolph Menzel and a
-  strong set of French Impressionists. 4.5★ (10,303 reviews) — what visitors
-  say, hours, and tips.
+description: The Alte Nationalgalerie is the temple-shaped art museum on Museum Island in Berlin's Mitte district, home to Caspar David Friedrich, Adolph Menzel and a strong set of French Impressionists. 4.5★ (10,303 reviews). What visitors say, hours, and tips.
 country: Germany
 region: Berlin
 category: attraction

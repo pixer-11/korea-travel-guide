@@ -1,10 +1,6 @@
 ---
 title: 'Sirinat National Park: Phuket Travel Guide (4.4★)'
-description: >-
-  Sirinat National Park in Phuket's Thalang district strings together Nai Yang,
-  Mai Khao and Nai Thon beaches with mangrove forest and the famous low-flying
-  planes over Mai Khao's northern end, near Phuket Airport. 4.4★ (6,242 reviews)
-  — what visitors say, hours, and tips.
+description: Sirinat National Park in Phuket's Thalang district strings together Nai Yang, Mai Khao and Nai Thon beaches with mangrove forest and the famous low-flying planes over Mai Khao's northern end, near Phuket Airport. 4.4★ (6,242 reviews). What visitors say, hours, and tips.
 country: Thailand
 region: Phuket
 category: attraction

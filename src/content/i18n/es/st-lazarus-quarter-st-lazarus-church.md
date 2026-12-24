@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: st-lazarus-quarter-st-lazarus-church
-srcHash: 'b555dfc5f8b3'
+srcHash: 'f5a471716a0a'
 title: 'Iglesia de San Lázaro: guía de viaje del barrio de San Lázaro (4.3★)'
 description: En el Adro de São Lazaro, en pleno barrio de San Lázaro de Macao, se alza la Iglesia de San Lázaro. Con una valoración de 4.3★ (205 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: En el Adro de São Lazaro, en pleno barrio de San Lázaro de Macao, se alza la Iglesia de San Lázaro (St. Lazarus' Church). Su parroquia se fundó en la década de 1550, y el edificio actual se renovó a finales del siglo XIX. Abre todos los días de 8:30am a 12pm y de nuevo de 3pm a 6pm. Conviene organizar la visita teniendo en cuenta el cierre del mediodía y completarla con un paseo sin prisas por las callejuelas empedradas de los alrededores.

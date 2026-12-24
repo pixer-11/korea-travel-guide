@@ -49,30 +49,15 @@ quickAnswer: >-
   Lu Di Lu; bring a light jacket, as the cave stays cool and damp year-round.
 faq:
   - q: How long should I spend at Reed Flute Cave?
-    a: >-
-      Plan for 1 to 1.5 hours: the guided walking loop covers about 500 meters
-      through the main chambers, plus time getting to and from the entrance
-      gate.
+    a: 'Plan for 1 to 1.5 hours: the guided walking loop covers about 500 meters through the main chambers, plus time getting to and from the entrance gate.'
   - q: How do I get to Reed Flute Cave without a tour group?
-    a: >-
-      Take public bus route 3 or 58 from central Guilin, or grab a
-      taxi/ride-hail car — it's about 5km northwest of downtown and takes under
-      30 minutes either way.
+    a: Take public bus route 3 or 58 from central Guilin, or grab a taxi/ride-hail car. It's about 5km northwest of downtown and takes under 30 minutes either way.
   - q: What's the quietest time to visit?
-    a: >-
-      Weekday mornings, before mid-morning tour buses arrive from the hotels.
-      Avoid Chinese national holidays like Golden Week, when the single walking
-      path gets congested.
-  - q: Is the cave cold or damp — what should I wear?
-    a: >-
-      It stays cool and humid year-round regardless of the season outside, so
-      bring a light jacket and shoes with good grip; condensation on railings
-      and the path is normal.
+    a: Weekday mornings, before mid-morning tour buses arrive from the hotels. Avoid Chinese national holidays like Golden Week, when the single walking path gets congested.
+  - q: Is the cave cold or damp. What should I wear?
+    a: It stays cool and humid year-round regardless of the season outside, so bring a light jacket and shoes with good grip; condensation on railings and the path is normal.
   - q: What else is nearby worth combining with this visit?
-    a: >-
-      Guangming Hill and Ludi Park's other scenic corners are right next door,
-      and Elephant Trunk Hill and the Li River waterfront are an easy taxi ride
-      back toward central Guilin.
+    a: Guangming Hill and Ludi Park's other scenic corners are right next door, and Elephant Trunk Hill and the Li River waterfront are an easy taxi ride back toward central Guilin.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-05'

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: annecy-parc-animalier-de-la-grande-jeanne
-srcHash: '7472a83719ec'
+srcHash: '12347efb4072'
 title: 'Parc Animalier de la Grande Jeanne: guía de viaje de Annecy'
 description: 'El Parc Animalier de la Grande Jeanne se encuentra en las laderas bajas del Semnoz, unos 4 km por encima de Annecy; la entrada es gratuita, está abierto las 24 horas y no hay taquilla que retrase el acceso. 4,2★ (1.349 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: El Parc Animalier de la Grande Jeanne se encuentra en las laderas bajas del Semnoz, unos 4 km por encima de Annecy. La entrada es gratuita, el parque está abierto las 24 horas y no hay taquilla que ralentice el acceso. Los fines de semana, el momento más tranquilo es entre las 7:00 y las 9:00, mientras que la mayor afluencia se da entre las 11:00 y las 17:00, así que llegar temprano permite evitar las multitudes. Conviene llevar un picnic y calzado cómodo para los caminos de grava, y hay que tener en cuenta que los animales que se ven son especies alpinas salvajes, como marmotas e íbices, y no leones ni elefantes.

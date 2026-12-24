@@ -1,10 +1,6 @@
 ---
 title: 'Konya Tropical Butterfly Garden: Travel Guide (4.6★)'
-description: >-
-  Konya Tropical Butterfly Garden (in Selçuklu, on the northern edge of Konya)
-  is a glass-domed tropical park where thousands of free-flying butterflies
-  drift through humid, plant-choked air alongside an insect museum. 4.6★ (30,634
-  reviews) — what visitors say, hours, and tips.
+description: Konya Tropical Butterfly Garden (in Selçuklu, on the northern edge of Konya) is a glass-domed tropical park where thousands of free-flying butterflies drift through humid, plant-choked air alongside an insect museum. 4.6★ (30,634 reviews). What visitors say, hours, and tips.
 country: Turkey
 region: Konya
 category: hidden-gem
@@ -61,28 +57,15 @@ quickAnswer: >-
   visit.
 faq:
   - q: What are the opening hours?
-    a: >-
-      Tuesday through Sunday, 9:30am–5:30pm. The garden is closed all day
-      Monday.
+    a: Tuesday through Sunday, 9:30am–5:30pm. The garden is closed all day Monday.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekday mornings right at the 9:30am opening tend to be calmest. Weekends
-      are busy throughout the full 10am–5pm window, so avoid those hours if you
-      can.
+    a: Weekday mornings right at the 9:30am opening tend to be calmest. Weekends are busy throughout the full 10am–5pm window, so avoid those hours if you can.
   - q: How long should I plan to spend there?
-    a: >-
-      Most visitors spend 1.5 to 2 hours walking the dome, insect museum and
-      children's area at an unhurried pace.
+    a: Most visitors spend 1.5 to 2 hours walking the dome, insect museum and children's area at an unhurried pace.
   - q: How do I get there from central Konya?
-    a: >-
-      It's about a 20–25 minute taxi or drive to Parsana in Selçuklu. On-site
-      parking is available; public buses also serve the area, but confirm the
-      current route locally before relying on one.
+    a: It's about a 20–25 minute taxi or drive to Parsana in Selçuklu. On-site parking is available; public buses also serve the area, but confirm the current route locally before relying on one.
   - q: Is it good for young children?
-    a: >-
-      Yes — there's a dedicated children's activity area and educational
-      programs on metamorphosis alongside the main butterfly dome and insect
-      museum.
+    a: Yes, there's a dedicated children's activity area and educational programs on metamorphosis alongside the main butterfly dome and insect museum.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-12'

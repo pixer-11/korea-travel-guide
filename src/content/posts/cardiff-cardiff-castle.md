@@ -1,9 +1,6 @@
 ---
 title: 'Cardiff Castle: Travel Guide (4.6★)'
-description: >-
-  Cardiff Castle sits on Castle Street in Cardiff city centre, a short walk from
-  both Cardiff Central and Queen Street stations. 4.6★ (23,100 reviews) — what
-  visitors say, hours, and tips.
+description: Cardiff Castle sits on Castle Street in Cardiff city centre, a short walk from both Cardiff Central and Queen Street stations. 4.6★ (23,100 reviews). What visitors say, hours, and tips.
 country: United Kingdom
 region: Cardiff
 category: attraction

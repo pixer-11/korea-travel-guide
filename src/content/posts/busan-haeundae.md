@@ -34,7 +34,7 @@ faq:
   - q: When is the best time to visit Haeundae Beach?
     a: Late May–June and September–October offer mild weather with fewer crowds. Summer (July–August) is peak season with a marked swim zone but very dense crowds; winter is quiet and good for walking, especially around the New Year sunrise.
   - q: Is Haeundae good for a day trip from Nampo-dong or Seomyeon?
-    a: Yes — it's a straightforward Line 2 subway ride of roughly 30–50 minutes from central Busan, making it an easy half- or full-day add-on to a Busan itinerary.
+    a: Yes, it's a straightforward Line 2 subway ride of roughly 30–50 minutes from central Busan, making it an easy half- or full-day add-on to a Busan itinerary.
   - q: What food is Haeundae known for?
     a: Fresh seafood (grilled fish, hoe raw fish platters) at restaurants just off the beach, plus street snacks like ssiat hotteok (seed-stuffed sweet pancakes) sold from carts near the beach entrance.
 aiGenerated: true

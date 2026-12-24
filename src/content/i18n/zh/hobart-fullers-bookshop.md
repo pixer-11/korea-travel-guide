@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: hobart-fullers-bookshop
-srcHash: 'c65962a3db6c'
+srcHash: 'e405a483bd84'
 title: 霍巴特富勒书店（Fullers Bookshop）旅行指南（4.7★）
 description: 富勒书店位于霍巴特市中心的柯林斯街131号（131 Collins St），步行不远就是富兰克林广场和伊丽莎白街步行街。评分4.7★（843条评价），本文整理了游客评价、营业时间和实用贴士。
 quickAnswer: 富勒书店（Fullers Bookshop）位于霍巴特市中心的柯林斯街131号（131 Collins St），离富兰克林广场和伊丽莎白街步行街都只有几步路。工作日人最少的时段是上午9点–10点和下午4点–5点，周末则是上午9点–11点和下午3点–5点。周六、周日中午12点到下午3点最好别去。逛一趟一般需要30–60分钟，喜欢慢慢翻书的话可以多留些时间。

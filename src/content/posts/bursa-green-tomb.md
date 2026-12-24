@@ -1,9 +1,6 @@
 ---
 title: 'Green Tomb: Bursa Travel Guide (4.8★)'
-description: >-
-  The Green Tomb (Yeşil Türbe) sits in Bursa's Yıldırım district, open daily
-  8am–8pm, and it's free to enter. 4.8★ (8,809 reviews) — what visitors say,
-  hours, and tips.
+description: The Green Tomb (Yeşil Türbe) sits in Bursa's Yıldırım district, open daily 8am–8pm, and it's free to enter. 4.8★ (8,809 reviews). What visitors say, hours, and tips.
 country: Turkey
 region: Bursa
 category: hidden-gem
@@ -65,33 +62,18 @@ place:
 tags:
   - bursa
   - hidden gem
-quickAnswer: >-
-  The Green Tomb (Yeşil Türbe) sits in Bursa's Yıldırım district, open daily
-  8am–8pm, and it's free to enter. Go early — 8am to 11am on weekends or 8am to
-  noon on weekdays — before tour buses fill the courtyard after midday. Budget
-  30–45 minutes, then wander into the adjoining Green Mosque complex just
-  downhill.
+quickAnswer: The Green Tomb (Yeşil Türbe) sits in Bursa's Yıldırım district, open daily 8am–8pm, and it's free to enter. Go early (8am to 11am on weekends or 8am to noon on weekdays) before tour buses fill the courtyard after midday. Budget 30–45 minutes, then wander into the adjoining Green Mosque complex just downhill.
 faq:
   - q: Is there an entrance fee for the Green Tomb?
-    a: >-
-      No, entry is free. Donation boxes are sometimes present, but there's no
-      official ticket.
+    a: No, entry is free. Donation boxes are sometimes present, but there's no official ticket.
   - q: What are the quietest hours to visit?
-    a: >-
-      8am to noon on weekdays, or 8am to 11am on weekends. Weekend afternoons
-      from noon to 7pm are the busiest and worth avoiding.
+    a: 8am to noon on weekdays, or 8am to 11am on weekends. Weekend afternoons from noon to 7pm are the busiest and worth avoiding.
   - q: How long should I spend there?
-    a: >-
-      Most visitors spend 30–45 minutes, longer if you also walk through the
-      Green Mosque just below it.
+    a: Most visitors spend 30–45 minutes, longer if you also walk through the Green Mosque just below it.
   - q: How do I get there without a car?
-    a: >-
-      Take the T1 tram to the Yeşil stop, then walk uphill a few minutes, or
-      take a short taxi ride from central Bursa.
+    a: Take the T1 tram to the Yeşil stop, then walk uphill a few minutes, or take a short taxi ride from central Bursa.
   - q: Is there a dress code?
-    a: >-
-      Yes — it's an active tomb and place of worship, so cover shoulders and
-      knees, and remove shoes before entering the carpeted interior.
+    a: Yes, it's an active tomb and place of worship, so cover shoulders and knees, and remove shoes before entering the carpeted interior.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-29'

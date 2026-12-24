@@ -1,9 +1,6 @@
 ---
 title: 'National Museum of Scotland: Edinburgh Travel Guide (4.8★)'
-description: >-
-  The National Museum of Scotland sits on Chambers Street in Edinburgh's Old
-  Town, a short walk from the Royal Mile, and general admission is free. 4.8★
-  (60,143 reviews) — what visitors say, hours, and tips.
+description: The National Museum of Scotland sits on Chambers Street in Edinburgh's Old Town, a short walk from the Royal Mile, and general admission is free. 4.8★ (60,143 reviews). What visitors say, hours, and tips.
 country: United Kingdom
 region: Edinburgh
 category: attraction

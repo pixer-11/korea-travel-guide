@@ -1,10 +1,6 @@
 ---
 title: 'The Last Bookstore: Los Angeles Travel Guide (4.7★)'
-description: >-
-  The Last Bookstore sits inside a converted 1914 bank building at 453 S Spring
-  St in Downtown LA's Historic Core — come for the spiral book tunnel, the
-  vault-turned-horror-room, and floors of used and new titles. 4.7★ (13,048
-  reviews) — what visitors say, hours, and tips.
+description: The Last Bookstore sits inside a converted 1914 bank building at 453 S Spring St in Downtown LA's Historic Core. Come for the spiral book tunnel, the vault-turned-horror-room, and floors of used and new titles. 4.7★ (13,048 reviews). What visitors say, hours, and tips.
 country: United States
 region: Los Angeles
 category: hidden-gem
@@ -66,33 +62,18 @@ place:
 tags:
   - los angeles
   - bookshop
-quickAnswer: >-
-  The Last Bookstore sits inside a converted 1914 bank building at 453 S Spring
-  St in Downtown LA's Historic Core — come for the spiral book tunnel, the
-  vault-turned-horror-room, and floors of used and new titles. With over 12,000
-  reviews and a 4.7 rating, it's well-visited, so aim for evenings: it's calmest
-  7-11pm on weekdays and 8-11pm on weekends.
+quickAnswer: 'The Last Bookstore sits inside a converted 1914 bank building at 453 S Spring St in Downtown LA''s Historic Core. Come for the spiral book tunnel, the vault-turned-horror-room, and floors of used and new titles. With over 12,000 reviews and a 4.7 rating, it''s well-visited, so aim for evenings: it''s calmest 7-11pm on weekdays and 8-11pm on weekends.'
 faq:
   - q: How do I get to The Last Bookstore without a car?
-    a: >-
-      Take the Metro B or D Line to Pershing Square Station, then walk about
-      five minutes to 453 S Spring St.
+    a: Take the Metro B or D Line to Pershing Square Station, then walk about five minutes to 453 S Spring St.
   - q: When is it least crowded?
-    a: >-
-      Weekday evenings from 7-11pm and weekend evenings from 8-11pm are the
-      quietest windows. Avoid 11am-6pm on weekends, when it's busiest.
+    a: Weekday evenings from 7-11pm and weekend evenings from 8-11pm are the quietest windows. Avoid 11am-6pm on weekends, when it's busiest.
   - q: How long should I plan to spend there?
-    a: >-
-      Budget 45 minutes to an hour for a quick look at the book tunnel and vault
-      room, or longer if you plan to actually browse and shop.
+    a: Budget 45 minutes to an hour for a quick look at the book tunnel and vault room, or longer if you plan to actually browse and shop.
   - q: Is the book tunnel hard to find?
-    a: >-
-      It's on the upper mezzanine level, built as a spiral archway from stacked
-      hardcovers — head upstairs and follow the crowd with cameras out.
+    a: It's on the upper mezzanine level, built as a spiral archway from stacked hardcovers. Head upstairs and follow the crowd with cameras out.
   - q: What's nearby if I want to make a half-day of it?
-    a: >-
-      Grand Central Market, the Bradbury Building, Pershing Square, and
-      Broadway's historic theater row are all within easy walking distance.
+    a: Grand Central Market, the Bradbury Building, Pershing Square, and Broadway's historic theater row are all within easy walking distance.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-14'

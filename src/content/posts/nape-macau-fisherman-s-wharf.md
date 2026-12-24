@@ -1,9 +1,6 @@
 ---
 title: 'Macau Fisherman''s Wharf: NAPE Travel Guide (4.1★)'
-description: >-
-  Macau Fisherman's Wharf sits on Av. Dr. Sun Yat Sen in NAPE, a short walk from
-  the Outer Harbour Ferry Terminal. 4.1★ (6,505 reviews) — what visitors say,
-  hours, and tips.
+description: Macau Fisherman's Wharf sits on Av. Dr. Sun Yat Sen in NAPE, a short walk from the Outer Harbour Ferry Terminal. 4.1★ (6,505 reviews). What visitors say, hours, and tips.
 country: Macau
 region: NAPE
 category: attraction

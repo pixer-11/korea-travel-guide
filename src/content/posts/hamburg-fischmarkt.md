@@ -1,6 +1,6 @@
 ---
 title: "Fischmarkt: Hamburg Travel Guide (4.5★)"
-description: "Fischmarkt in Hamburg's Altona-St. Pauli waterfront runs on Sunday mornings only, currently from 5:00 to 9:30 AM, and it is closed the rest of the week. 4.5★ (2,542 reviews) — what visitors say, hours, and tips."
+description: Fischmarkt in Hamburg's Altona-St. Pauli waterfront runs on Sunday mornings only, currently from 5:00 to 9:30 AM, and it is closed the rest of the week. 4.5★ (2,542 reviews). What visitors say, hours, and tips.
 country: "Germany"
 region: "Hamburg"
 category: "hidden-gem"

@@ -1,9 +1,6 @@
 ---
 title: 'Cerro de los Siete Colores: Purmamarca Travel Guide (4.8★)'
-description: >-
-  Cerro de los Siete Colores is the striped hill directly behind the village of
-  Purmamarca in Jujuy Province's Quebrada de Humahuaca. 4.8★ (1,784 reviews) —
-  what visitors say, hours, and tips.
+description: Cerro de los Siete Colores is the striped hill directly behind the village of Purmamarca in Jujuy Province's Quebrada de Humahuaca. 4.8★ (1,784 reviews). What visitors say, hours, and tips.
 country: Argentina
 region: Purmamarca
 category: attraction

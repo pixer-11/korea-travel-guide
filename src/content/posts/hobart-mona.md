@@ -1,9 +1,6 @@
 ---
 title: 'MONA: Hobart Travel Guide (4.3★)'
-description: >-
-  MONA sits at 655 Main Rd in Berriedale, a northern suburb of Hobart, on the
-  Moorilla winery peninsula. 4.3★ (13,835 reviews) — what visitors say, hours,
-  and tips.
+description: MONA sits at 655 Main Rd in Berriedale, a northern suburb of Hobart, on the Moorilla winery peninsula. 4.3★ (13,835 reviews). What visitors say, hours, and tips.
 country: Australia
 region: Hobart
 category: hidden-gem

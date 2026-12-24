@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: brisbane-brisbane-australia-temple
-srcHash: '16562c23d3cf'
+srcHash: '6c5aec71e315'
 title: 布里斯班澳大利亚圣殿旅行指南（4.8★）
 description: 布里斯班澳大利亚圣殿位于袋鼠角（Kangaroo Point）200 River Terrace，评分4.8★（271条评价）。本文汇总游客评价、开放时间和参观建议。
 quickAnswer: 布里斯班澳大利亚圣殿坐落在袋鼠角（Kangaroo Point）的200 River Terrace，属于后期圣徒教会。白色的圣殿俯瞰布里斯班河，游客可以在园区内随意散步，也可以拍摄建筑外观。殿内只对持有圣殿推荐书的教会成员开放。圣殿周日和周一闭馆，周六上午8点至晚上7点人最多，建议安排在工作日前往。

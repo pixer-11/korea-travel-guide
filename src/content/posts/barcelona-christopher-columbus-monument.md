@@ -1,10 +1,6 @@
 ---
 title: 'Christopher Columbus monument: Barcelona Travel Guide (4.5★)'
-description: >-
-  The Columbus Monument sits at the harbor end of La Rambla, where Barcelona's
-  most famous street meets the sea — a 60-metre cast-iron and stone column from
-  1888 with a statue of Christopher Columbus on top, one arm outstretched toward
-  the water. 4.5★ (53,938 reviews) — what visitors say, hours, and tips.
+description: The Columbus Monument sits at the harbor end of La Rambla, where Barcelona's most famous street meets the sea — a 60-metre cast-iron and stone column from 1888 with a statue of Christopher Columbus on top, one arm outstretched toward the water. 4.5★ (53,938 reviews). What visitors say, hours, and tips.
 country: Spain
 region: Barcelona
 category: attraction
@@ -53,28 +49,15 @@ quickAnswer: >-
   minutes unless you queue for the lift, which can take longer.
 faq:
   - q: What are the opening hours for the viewing platform?
-    a: >-
-      8:30 AM to 2:30 PM every day of the week, with no evening access. The
-      plaza and monument exterior can be viewed at any time.
+    a: 8:30 AM to 2:30 PM every day of the week, with no evening access. The plaza and monument exterior can be viewed at any time.
   - q: How do I get there by metro?
-    a: >-
-      Take Line 3 (green) to Drassanes station — it's about a two-minute walk
-      from the exit to Plaça Portal de la Pau, right at the harbor end of La
-      Rambla.
+    a: Take Line 3 (green) to Drassanes station. It's about a two-minute walk from the exit to Plaça Portal de la Pau, right at the harbor end of La Rambla.
   - q: How long should I plan to spend here?
-    a: >-
-      20–30 minutes to see the base and take photos; add extra time if you queue
-      for the lift to the top, especially later in the morning.
+    a: 20–30 minutes to see the base and take photos; add extra time if you queue for the lift to the top, especially later in the morning.
   - q: When is it least crowded?
-    a: >-
-      Right at the 8:30am opening. This is a very popular stop, and both foot
-      traffic and lift queues build steadily through the morning and stay heavy
-      until closing.
+    a: Right at the 8:30am opening. This is a very popular stop, and both foot traffic and lift queues build steadily through the morning and stay heavy until closing.
   - q: What else is nearby?
-    a: >-
-      Port Vell marina and the Rambla de Mar footbridge to Maremagnum and the
-      Barcelona Aquarium are steps away, and Golondrinas harbor-tour boats
-      depart from the adjacent dock.
+    a: Port Vell marina and the Rambla de Mar footbridge to Maremagnum and the Barcelona Aquarium are steps away, and Golondrinas harbor-tour boats depart from the adjacent dock.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-27'

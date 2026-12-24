@@ -1,6 +1,6 @@
 ---
 title: "Book Punch: Mong Kok Travel Guide (4.7★)"
-description: "一拳書館 Book Punch is an independent upstairs bookshop on the 3rd floor of the Tai Nan Commercial Building, 169-171 Tai Nan Street, in the Tong Mi corner of Mong Kok, Kowloon. 4.7★ (216 reviews) — what visitors say, hours, and tips."
+description: 一拳書館 Book Punch is an independent upstairs bookshop on the 3rd floor of the Tai Nan Commercial Building, 169-171 Tai Nan Street, in the Tong Mi corner of Mong Kok, Kowloon. 4.7★ (216 reviews). What visitors say, hours, and tips.
 country: "Hong Kong"
 region: "Mong Kok"
 category: "hidden-gem"

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cannes-la-malmaison
-srcHash: '5659d9fdc9e9'
+srcHash: '06ee416eba7f'
 title: 'La Malmaison: guía de viaje de Cannes (4,3★)'
 description: 'La Malmaison, en La Croisette de Cannes, es una pequeña galería de arte municipal instalada en un antiguo hotel de la Belle Époque, abierta de martes a domingo (cerrada los lunes) con un descanso al mediodía de 13:00 a 14:00. 4,3★ (505 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: La Malmaison, en La Croisette de Cannes, es una pequeña galería de arte municipal instalada en un antiguo hotel de la Belle Époque, abierta de martes a domingo (cerrada los lunes) con un descanso al mediodía de 13:00 a 14:00. Es una parada tranquila y con aire acondicionado dedicada a una exposición individual temporal, no a una colección permanente, y la mayoría de las visitas duran entre 45 minutos y una hora. Conviene ir un día laborable por la mañana, justo después de la apertura a las 10:00, si se quiere disfrutar de las salas casi vacías.

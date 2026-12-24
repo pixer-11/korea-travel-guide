@@ -1,6 +1,6 @@
 ---
 title: "Adelaide Botanic Garden: Travel Guide (4.7★)"
-description: "Adelaide Botanic Garden sits on North Terrace at the eastern edge of Adelaide's city centre, a short tram ride or walk from Rundle Mall. 4.7★ (10,832 reviews) — what visitors say, hours, and tips."
+description: Adelaide Botanic Garden sits on North Terrace at the eastern edge of Adelaide's city centre, a short tram ride or walk from Rundle Mall. 4.7★ (10,832 reviews). What visitors say, hours, and tips.
 country: "Australia"
 region: "Adelaide"
 category: "attraction"

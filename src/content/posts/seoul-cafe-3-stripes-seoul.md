@@ -14,14 +14,14 @@ gallery: []
 tags:
   - seoul
   - new & trending
-quickAnswer: CAFE 3 STRIPES SEOUL is Adidas's branded cafe and art space in Seongsu-dong, Seoul's industrial-turned-hipster district, opened in late 2025 with a splashy fashion-show preview. Go for the design-forward, Instagram-ready interior and a roughly 50-item, health-conscious menu built with the Korean creative collective DORE CREATIVE CREW — treat it as a 45–60 minute stop paired with Seongsu's other flagship stores and cafes. Confirm current hours and whether reservations are needed before heading over, since brand pop-up-style spaces often adjust schedules seasonally.
+quickAnswer: CAFE 3 STRIPES SEOUL is Adidas's branded cafe and art space in Seongsu-dong, Seoul's industrial-turned-hipster district, opened in late 2025 with a splashy fashion-show preview. Go for the design-forward, Instagram-ready interior and a roughly 50-item, health-conscious menu built with the Korean creative collective DORE CREATIVE CREW. Treat it as a 45–60 minute stop paired with Seongsu's other flagship stores and cafes. Confirm current hours and whether reservations are needed before heading over, since brand pop-up-style spaces often adjust schedules seasonally.
 faq:
   - q: How do I get to CAFE 3 STRIPES SEOUL?
     a: Take Seoul Subway Line 2 to Seongsu Station, then walk north into the Seongsu-dong cafe and flagship-store district; the cafe sits within this cluster of converted industrial buildings.
   - q: Do I need a reservation?
     a: It's not confirmed whether reservations are required, but as a high-buzz newly opened brand space, it's worth checking Adidas Korea's official channels or social media shortly before visiting to confirm reservation policy and hours.
   - q: What's on the menu?
-    a: Around 50 health-conscious, Gen Z-oriented items developed with the Korean creative collective DORE CREATIVE CREW — exact dishes and prices aren't published, so check on-site or via official channels.
+    a: Around 50 health-conscious, Gen Z-oriented items developed with the Korean creative collective DORE CREATIVE CREW. Exact dishes and prices aren't published, so check on-site or via official channels.
   - q: How long should I plan to spend there?
     a: Budget roughly 45–60 minutes to take in the installations, photograph the space, and order from the menu, more if you're combining it with a broader Seongsu-dong cafe-hopping itinerary.
   - q: What else is nearby?

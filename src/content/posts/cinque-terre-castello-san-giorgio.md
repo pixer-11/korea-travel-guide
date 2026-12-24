@@ -1,9 +1,6 @@
 ---
 title: 'Castello San Giorgio: Cinque Terre Travel Guide (4.4★)'
-description: >-
-  Castello San Giorgio sits above La Spezia, not in one of the five Cinque Terre
-  villages themselves, making it an easy add-on day trip via the train line that
-  serves both. 4.4★ (3,397 reviews) — what visitors say, hours, and tips.
+description: Castello San Giorgio sits above La Spezia, not in one of the five Cinque Terre villages themselves, making it an easy add-on day trip via the train line that serves both. 4.4★ (3,397 reviews). What visitors say, hours, and tips.
 country: Italy
 region: Cinque Terre
 category: attraction

@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: toronto-360-the-restaurant-at-the-cn-tower
-srcHash: 'f0c21226b233'
+srcHash: '7e1f00362270'
 title: 'CN 타워 360 레스토랑: 토론토 여행 가이드'
 description: CN 타워 360 레스토랑(360 The Restaurant at the CN Tower)은 유니언역 옆 290 Bremner Blvd에 있습니다. 토론토 도심 350미터 상공에서 천천히 회전하는 레스토랑으로, 평점은 4.1★(리뷰 9,022개)입니다. 방문객 후기와 영업시간, 방문 팁을 정리했습니다.
 quickAnswer: CN 타워 360 레스토랑은 토론토 도심 350미터 상공에서 회전하는 레스토랑입니다. 주소는 290 Bremner Blvd이며 유니언역 바로 옆에 있습니다. 캐나다 지역 요리를 선보이고, 현재 영업시간은 오전 11시 30분–오후 10시 30분입니다. 예약은 미리 해 두는 것이 좋습니다. 가장 한산한 분위기를 원하신다면 평일 정오–오후 4시 사이를 고르십시오.

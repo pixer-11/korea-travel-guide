@@ -1,10 +1,6 @@
 ---
 title: 'Cai Rang Floating Market: Can Tho Travel Guide (4.1★)'
-description: >-
-  Cai Rang Floating Market runs 24/7 on the Can Tho River, but the real action —
-  hundreds of boats loaded with pineapples, dragon fruit, and steaming bowls of
-  noodle soup — happens between roughly 5am and 8am. 4.1★ (8,202 reviews) — what
-  visitors say, hours, and tips.
+description: Cai Rang Floating Market runs 24/7 on the Can Tho River, but the real action (hundreds of boats loaded with pineapples, dragon fruit, and steaming bowls of noodle soup) happens between roughly 5am and 8am. 4.1★ (8,202 reviews). What visitors say, hours, and tips.
 country: Vietnam
 region: Can Tho
 category: attraction
@@ -67,38 +63,18 @@ place:
 tags:
   - can tho
   - top attraction
-quickAnswer: >-
-  Cai Rang Floating Market runs 24/7 on the Can Tho River, but the real action —
-  hundreds of boats loaded with pineapples, dragon fruit, and steaming bowls of
-  noodle soup — happens between roughly 5am and 8am. Hire a boat from Ninh Kieu
-  Wharf the night before or early that morning, budget an hour or two on the
-  water, and go on a weekday if you can; weekends stay busy from 7am to 10pm,
-  while weekday afternoons (1pm–3pm) are the calmest.
+quickAnswer: Cai Rang Floating Market runs 24/7 on the Can Tho River, but the real action (hundreds of boats loaded with pineapples, dragon fruit, and steaming bowls of noodle soup) happens between roughly 5am and 8am. Hire a boat from Ninh Kieu Wharf the night before or early that morning, budget an hour or two on the water, and go on a weekday if you can; weekends stay busy from 7am to 10pm, while weekday afternoons (1pm–3pm) are the calmest.
 faq:
   - q: What time should I arrive at Cai Rang Floating Market?
-    a: >-
-      Aim to be on the water by 5am–6am. The wholesale trading and the densest
-      cluster of boats peak between roughly 5am and 8am, after which many
-      trading boats head off to deliver goods.
+    a: Aim to be on the water by 5am–6am. The wholesale trading and the densest cluster of boats peak between roughly 5am and 8am, after which many trading boats head off to deliver goods.
   - q: How do I get to the market from Can Tho city?
-    a: >-
-      Hire a boat from Ninh Kieu Wharf in central Can Tho, a 30–45 minute ride.
-      Alternatively, drive to Cai Rang Tourist Wharf, which is closer, and take
-      a shorter boat ride from there.
+    a: Hire a boat from Ninh Kieu Wharf in central Can Tho, a 30–45 minute ride. Alternatively, drive to Cai Rang Tourist Wharf, which is closer, and take a shorter boat ride from there.
   - q: How much time should I budget for the visit?
-    a: >-
-      Most boat trips run 1.5 to 3 hours round-trip depending on whether you go
-      straight from Ninh Kieu or start closer at Cai Rang Tourist Wharf.
+    a: Most boat trips run 1.5 to 3 hours round-trip depending on whether you go straight from Ninh Kieu or start closer at Cai Rang Tourist Wharf.
   - q: When is the market quietest?
-    a: >-
-      Weekday afternoons between 1pm and 3pm see the fewest boats. Weekends stay
-      busy from 7am to 10pm, so avoid those hours if you want more space on the
-      water.
+    a: Weekday afternoons between 1pm and 3pm see the fewest boats. Weekends stay busy from 7am to 10pm, so avoid those hours if you want more space on the water.
   - q: Can I pay by card on the boats?
-    a: >-
-      No — bring cash in small Vietnamese đồng notes. Vendors selling fruit,
-      coffee, and noodle soup from their boats deal in cash only and can't break
-      large bills.
+    a: No, bring cash in small Vietnamese đồng notes. Vendors selling fruit, coffee, and noodle soup from their boats deal in cash only and can't break large bills.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-29'

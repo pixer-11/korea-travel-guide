@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: toronto-st-lawrence-market
-srcHash: 'e7a565be8d6b'
+srcHash: '7fbf7e40de89'
 title: 多伦多圣劳伦斯市场旅行指南（4.6★）
 description: 圣劳伦斯市场是多伦多规模最大的历史美食市场，坐落于东前街与贾维斯街交汇处的老城区。评分4.6★（44,194条评价），本文汇总游客口碑、营业时间和实用贴士。
 quickAnswer: 圣劳伦斯市场（St. Lawrence Market）位于多伦多老城区/圣劳伦斯街区，就在东前街（Front Street East）与贾维斯街（Jarvis Street）路口。这座历史悠久的大型美食市场共有两层，商户超过100家。按目前的营业安排，市场周一闭市，周二至周五上午9点–晚上7点营业，周六早上7点–下午5点，周日上午10点–下午5点。想逛农夫市集就挑周六上午来，想淘古董则选周日。

@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: victoria-split-rock-lookout
-srcHash: '65b0492fc100'
+srcHash: 'c95462803660'
 title: 裂石观景台（Split Rock Lookout）：维多利亚旅行指南（4.7★）
 description: 裂石观景台位于维多利亚以北的考伊琴谷（Cowichan Valley），是一处岩石观景点。评分4.7★（565条评价），本文汇总游客评价、开放时间与实用贴士。
 quickAnswer: 裂石观景台（Split Rock Lookout）是维多利亚以北考伊琴谷（Cowichan Valley）中的一处岩石观景点。前往需自驾，沿横加公路（1号公路）北上，翻越马拉哈特（Malahat）即可抵达。Google目前显示这里全天24小时开放，因此行程主要根据日照和天气来安排。出发前请先查好路线和路况。

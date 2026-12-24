@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: vancouver-vancouver-seawall
-srcHash: '3411fa0ed685'
+srcHash: '2c25fa9bbb36'
 title: 'Seawall de Vancouver: guía de viaje (4.8★)'
 description: 'Con su borde de piedra, el Seawall de Vancouver recorre unos 28 km de costa desde Coal Harbour hasta False Creek y Kitsilano, pasando por Stanley Park y English Bay. Valoración de 4.8★ (3,052 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: Con su borde de piedra, el Seawall de Vancouver recorre unos 28 km de costa desde Coal Harbour hasta False Creek y Kitsilano, pasando por Stanley Park y English Bay. Su tramo más conocido es la vuelta de aproximadamente 9 km a Stanley Park. El mejor momento para visitarlo es entre las 7am y las 8am de un día laborable. Los fines de semana conviene evitar la franja de 9am–7pm, cuando registra la mayor afluencia.

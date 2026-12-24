@@ -1,9 +1,6 @@
 ---
 title: 'Brighton i360: Travel Guide (4.5★)'
-description: >-
-  Brighton i360 is the glass observation pod on Brighton seafront, at the foot
-  of the West Pier ruins on Lower Kings Road, open daily from 8am to 7pm. 4.5★
-  (15,126 reviews) — what visitors say, hours, and tips.
+description: Brighton i360 is the glass observation pod on Brighton seafront, at the foot of the West Pier ruins on Lower Kings Road, open daily from 8am to 7pm. 4.5★ (15,126 reviews). What visitors say, hours, and tips.
 country: United Kingdom
 region: Brighton
 category: attraction

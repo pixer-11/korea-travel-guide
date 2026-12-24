@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: granada-generalife
-srcHash: '01a42cc8d891'
+srcHash: '251ac7f07048'
 title: 'Generalife: Guía de viaje de Granada'
 description: El Generalife es el palacio de verano y los jardines de la Alhambra, a un corto paseo cuesta arriba desde los Palacios Nazaríes principales, abierto todos los días de 8:30 a 20:00.
 quickAnswer: 'El Generalife es el palacio de verano y los jardines de la Alhambra, a un corto paseo cuesta arriba desde los Palacios Nazaríes principales, abierto todos los días de 8:30 a 20:00. Compra una entrada combinada de la Alhambra con bastante antelación y reserva el horario de entrada más temprano posible: la afluencia aumenta de forma constante entre las 11:00 y las 14:00, especialmente los fines de semana. Calcula entre 45 y 60 minutos solo para los jardines, más si te detienes junto a la Escalera del Agua.'
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cuánto tiempo debería dedicar al Generalife?
     a: Calcula entre 45 y 60 minutos para recorrer con calma los jardines, los patios y la Escalera del Agua; añade tiempo extra si quieres sentarte junto al Patio de la Acequia.
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
-    a: Los datos de afluencia muestran que las condiciones se mantienen manejables durante todo el horario de apertura, de 8:30 a 20:00, pero los fines de semana la mayor concurrencia se da entre las 11:00 y las 14:00 — apunta a justo después de la apertura o más tarde por la tarde.
+    a: Los datos de afluencia muestran que las condiciones se mantienen manejables durante todo el horario de apertura, de 8:30 a 20:00, pero los fines de semana la mayor concurrencia se da entre las 11:00 y las 14:00. Apunta a justo después de la apertura o más tarde por la tarde.
   - q: ¿El Generalife está a poca distancia a pie del centro de Granada?
     a: Sí, es una subida empinada de 20 a 25 minutos desde Plaza Nueva, o puedes tomar el minibús C3 desde Plaza Nueva hasta la zona de entrada de la Alhambra.
   - q: ¿Qué más hay cerca?
@@ -24,7 +24,7 @@ Sales de los jardines de la zona de entrada de la Alhambra, pasas junto a setos 
 
 El Generalife fue el palacio de verano de los sultanes nazaríes, separado de la fortaleza de la Alcazaba y de los intrincados Palacios Nazaríes, más abajo en la colina. Su propósito era el descanso y el placer, no el poder, y eso se nota en cada rincón: patios construidos alrededor de agua quieta o corriente, arcadas con sombra y jardines escalonados diseñados para que nunca estés lejos del sonido de una fuente.
 
-El Patio de la Acequia, el largo estanque rectangular bordeado de chorros de agua en arco y parterres de flores, es la imagen que la mayoría se lleva de Granada. Modificaciones posteriores de época renacentista añadieron paseos flanqueados por cipreses y miradores con vistas hacia las murallas rojas de la Alhambra y, más allá, la extensión blanca del Albaicín — una de las vistas mejor enmarcadas de la ciudad, y gratuita una vez dentro.
+El Patio de la Acequia, el largo estanque rectangular bordeado de chorros de agua en arco y parterres de flores, es la imagen que la mayoría se lleva de Granada. Modificaciones posteriores de época renacentista añadieron paseos flanqueados por cipreses y miradores con vistas hacia las murallas rojas de la Alhambra y, más allá, la extensión blanca del Albaicín: una de las vistas mejor enmarcadas de la ciudad, y gratuita una vez dentro.
 
 ## Cómo llegar
 
@@ -40,7 +40,7 @@ Dedica al menos 45 minutos para recorrer los jardines con calma, cerca de una ho
 
 ## Cuándo ir
 
-El Generalife mantiene el mismo horario que el resto de la Alhambra, lo que te da un margen amplio para planificar. La afluencia habitual muestra que las condiciones más tranquilas se dan a primera hora de la mañana y al final de la tarde, tanto en días de semana como en fines de semana — pero la excepción a vigilar es la media mañana: la afluencia aumenta notablemente entre las 11:00 y las 14:00 los fines de semana, cuando los grupos turísticos se concentran en los jardines de camino a los Palacios Nazaríes.
+El Generalife mantiene el mismo horario que el resto de la Alhambra, lo que te da un margen amplio para planificar. La afluencia habitual muestra que las condiciones más tranquilas se dan a primera hora de la mañana y al final de la tarde, tanto en días de semana como en fines de semana, pero la excepción a vigilar es la media mañana: la afluencia aumenta notablemente entre las 11:00 y las 14:00 los fines de semana, cuando los grupos turísticos se concentran en los jardines de camino a los Palacios Nazaríes.
 
 Procura conseguir un horario de entrada justo después de la apertura o más tarde por la tarde, y notarás mucho más espacio junto a los estanques.
 

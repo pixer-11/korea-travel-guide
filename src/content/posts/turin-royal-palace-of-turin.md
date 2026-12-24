@@ -1,9 +1,6 @@
 ---
 title: 'Royal Palace of Turin: Travel Guide (4.8★)'
-description: >-
-  The Royal Palace of Turin (Palazzo Reale di Torino) sits on Piazzetta Reale in
-  the heart of Turin, right next to the Cathedral and Museo Egizio. 4.8★ (12,326
-  reviews) — what visitors say, hours, and tips.
+description: The Royal Palace of Turin (Palazzo Reale di Torino) sits on Piazzetta Reale in the heart of Turin, right next to the Cathedral and Museo Egizio. 4.8★ (12,326 reviews). What visitors say, hours, and tips.
 country: Italy
 region: Turin
 category: attraction
@@ -56,12 +53,7 @@ place:
 tags:
   - turin
   - historic site
-quickAnswer: >-
-  The Royal Palace of Turin (Palazzo Reale di Torino) sits on Piazzetta Reale in
-  the heart of Turin, right next to the Cathedral and Museo Egizio. It's open
-  daily 9am–7pm except Wednesdays, and the calmest window is 9am–10am on
-  weekdays — weekends stay busy from 10am straight through closing. Budget at
-  least 90 minutes for the state apartments, armory and gardens.
+quickAnswer: The Royal Palace of Turin (Palazzo Reale di Torino) sits on Piazzetta Reale in the heart of Turin, right next to the Cathedral and Museo Egizio. It's open daily 9am–7pm except Wednesdays, and the calmest window is 9am–10am on weekdays. Weekends stay busy from 10am straight through closing. Budget at least 90 minutes for the state apartments, armory and gardens.
 faq:
   - q: How long should I spend at the Royal Palace of Turin?
     a: >-

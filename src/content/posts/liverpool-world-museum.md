@@ -1,10 +1,6 @@
 ---
 title: 'World Museum: Liverpool Travel Guide (4.6★)'
-description: >-
-  World Museum sits on William Brown Street in Liverpool city centre, a few
-  minutes' walk from Lime Street station, with five floors of natural history,
-  science and world cultures exhibits plus a planetarium. 4.6★ (16,312 reviews)
-  — what visitors say, hours, and tips.
+description: World Museum sits on William Brown Street in Liverpool city centre, a few minutes' walk from Lime Street station, with five floors of natural history, science and world cultures exhibits plus a planetarium. 4.6★ (16,312 reviews). What visitors say, hours, and tips.
 country: United Kingdom
 region: Liverpool
 category: attraction

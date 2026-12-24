@@ -1,9 +1,6 @@
 ---
 title: 'Alcázar de Segovia: Travel Guide (4.7★)'
-description: >-
-  The Alcázar de Segovia is open daily 10am–7:30pm, and the prow-shaped castle
-  rewards an early visit — arrive right at opening to beat the tour buses that
-  roll in by midday. 4.7★ (66,758 reviews) — what visitors say, hours, and tips.
+description: The Alcázar de Segovia is open daily 10am–7:30pm, and the prow-shaped castle rewards an early visit. Arrive right at opening to beat the tour buses that roll in by midday. 4.7★ (66,758 reviews). What visitors say, hours, and tips.
 country: Spain
 region: Segovia
 category: hidden-gem
@@ -47,34 +44,18 @@ place:
 tags:
   - segovia
   - hidden gem
-quickAnswer: >-
-  The Alcázar de Segovia is open daily 10am–7:30pm, and the prow-shaped castle
-  rewards an early visit — arrive right at opening to beat the tour buses that
-  roll in by midday. Budget 90 minutes to two hours for the rooms, armoury, and
-  tower climb. It's one of Spain's most-visited castles, so this is not a quiet
-  secret — plan around the crowds rather than expecting to avoid them.
+quickAnswer: The Alcázar de Segovia is open daily 10am–7:30pm, and the prow-shaped castle rewards an early visit. Arrive right at opening to beat the tour buses that roll in by midday. Budget 90 minutes to two hours for the rooms, armoury, and tower climb. It's one of Spain's most-visited castles, so this is not a quiet secret. Plan around the crowds rather than expecting to avoid them.
 faq:
   - q: What are the opening hours for the Alcázar de Segovia?
-    a: >-
-      It's open every day of the week from 10:00 AM to 7:30 PM, with no midday
-      closure.
+    a: It's open every day of the week from 10:00 AM to 7:30 PM, with no midday closure.
   - q: How long should I spend at the Alcázar?
-    a: >-
-      Plan on 90 minutes to two hours, longer if you climb the Tower of John II
-      and linger in the armoury.
+    a: Plan on 90 minutes to two hours, longer if you climb the Tower of John II and linger in the armoury.
   - q: When is the best time to avoid crowds?
-    a: >-
-      Arrive right at the 10am opening, or come in the final two hours before
-      the 7:30pm close — midday draws the heaviest tour-group traffic.
+    a: Arrive right at the 10am opening, or come in the final two hours before the 7:30pm close. Midday draws the heaviest tour-group traffic.
   - q: Do I need to book tickets in advance?
-    a: >-
-      Booking online ahead of time is strongly recommended, since this is one of
-      Spain's most-visited castles and walk-up lines can be long.
+    a: Booking online ahead of time is strongly recommended, since this is one of Spain's most-visited castles and walk-up lines can be long.
   - q: How do I get to the Alcázar from Segovia's city center?
-    a: >-
-      It's a 15-20 minute walk from the Roman Aqueduct through the old town; the
-      castle sits at the western edge of the historic center, and no metro or
-      bus is needed within town.
+    a: It's a 15-20 minute walk from the Roman Aqueduct through the old town; the castle sits at the western edge of the historic center, and no metro or bus is needed within town.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-23'

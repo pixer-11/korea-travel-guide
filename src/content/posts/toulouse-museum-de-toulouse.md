@@ -1,10 +1,6 @@
 ---
 title: 'Muséum de Toulouse: Travel Guide (4.5★)'
-description: >-
-  The Muséum de Toulouse is a full morning or afternoon out — a 19th-century
-  natural history museum with a taxidermy-filled main hall, dinosaur bones, and
-  a botanical garden (Jardin des Plantes) right next door. 4.5★ (5,165 reviews)
-  — what visitors say, hours, and tips.
+description: The Muséum de Toulouse is a full morning or afternoon out — a 19th-century natural history museum with a taxidermy-filled main hall, dinosaur bones, and a botanical garden (Jardin des Plantes) right next door. 4.5★ (5,165 reviews). What visitors say, hours, and tips.
 country: France
 region: Toulouse
 category: attraction

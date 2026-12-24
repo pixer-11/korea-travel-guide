@@ -1,6 +1,6 @@
 ---
 title: "Parque Nacional Nahuel Huapi: Bariloche Travel Guide (4.8★)"
-description: "Parque Nacional Nahuel Huapi surrounds Bariloche on every side, and the park's administration sits at Av. San Martín 24, a short walk from the Centro Cívico. 4.8★ (39,652 reviews) — what visitors say, hours, and tips."
+description: Parque Nacional Nahuel Huapi surrounds Bariloche on every side, and the park's administration sits at Av. San Martín 24, a short walk from the Centro Cívico. 4.8★ (39,652 reviews). What visitors say, hours, and tips.
 country: "Argentina"
 region: "Bariloche"
 category: "attraction"

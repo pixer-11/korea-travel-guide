@@ -1,6 +1,6 @@
 ---
 title: "Vancouver Seawall: Travel Guide (4.8★)"
-description: "The Vancouver Seawall is a stone-edged waterfront path that runs about 28 km from Coal Harbour through Stanley Park and English Bay to False Creek and Kitsilano. 4.8★ (3,052 reviews) — what visitors say, hours, and tips."
+description: The Vancouver Seawall is a stone-edged waterfront path that runs about 28 km from Coal Harbour through Stanley Park and English Bay to False Creek and Kitsilano. 4.8★ (3,052 reviews). What visitors say, hours, and tips.
 country: "Canada"
 region: "Vancouver"
 category: "attraction"

@@ -14,7 +14,7 @@ faq:
   - q: How do I get to Suwon's restaurant district from Seoul?
     a: Take Line 1 of the subway to Suwon Station (about 1-1.5 hours from central Seoul) or a KTX/ITX train (roughly 30-45 minutes), then a short bus ride or taxi (10-15 minutes) to Paldalmun Gate, the center of the historic dining area.
   - q: What is the must-try dish in Suwon?
-    a: Suwon galbi — thick-cut grilled beef short ribs — is the city's signature dish, best found in restaurants clustered near Paldalmun Gate and Suwon Yeongdong Market.
+    a: Suwon galbi (thick-cut grilled beef short ribs) is the city's signature dish, best found in restaurants clustered near Paldalmun Gate and Suwon Yeongdong Market.
   - q: How much does a Suwon galbi meal typically cost?
     a: Prices vary by restaurant and cut, and change over time, so it's best to check current menus on-site or via Naver Map/KakaoMap rather than rely on fixed figures.
   - q: How long should I plan for a food-and-sightseeing visit?

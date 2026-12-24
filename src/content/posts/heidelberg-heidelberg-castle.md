@@ -1,9 +1,6 @@
 ---
 title: 'Heidelberg Castle: Travel Guide (4.7★)'
-description: >-
-  Heidelberg Castle is a red sandstone ruin on the wooded slope above
-  Heidelberg's Altstadt, open daily from 9am to 6pm. 4.7★ (66,001 reviews) —
-  what visitors say, hours, and tips.
+description: Heidelberg Castle is a red sandstone ruin on the wooded slope above Heidelberg's Altstadt, open daily from 9am to 6pm. 4.7★ (66,001 reviews). What visitors say, hours, and tips.
 country: Germany
 region: Heidelberg
 category: attraction

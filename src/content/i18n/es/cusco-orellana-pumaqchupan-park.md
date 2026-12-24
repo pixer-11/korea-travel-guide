@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cusco-orellana-pumaqchupan-park
-srcHash: 'f2c44245793d'
+srcHash: 'ea2e75fe36e3'
 title: 'Parque Orellana Pumaqchupan: guía de viaje de Cusco (4.4★)'
 description: 'En la Av. El Sol 954, en la parte baja de la avenida y dentro de la zona de Pumaqchupan, se encuentra el Parque Orellana Pumaqchupan, a un cómodo paseo cuesta abajo desde el Qorikancha y la Plaza de Armas de Cusco. 4.4★ (563 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En la Av. El Sol 954, en la parte baja de la avenida y dentro de la zona de Pumaqchupan, se encuentra el Parque Orellana Pumaqchupan, a un cómodo paseo cuesta abajo desde el Qorikancha y la Plaza de Armas de Cusco. Este pequeño parque público recibe pocas visitas y figura como abierto las 24 horas. Entre semana, la hora más tranquila es de 7am a 8am. Los fines de semana conviene evitar las franjas de 8am a 11am y de 4pm a 11pm, que son las de mayor afluencia.

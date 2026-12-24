@@ -1,6 +1,6 @@
 ---
 title: "Former Kowloon-Canton Railway Clock Tower: Tsim Sha Tsui Travel Guide"
-description: "The Former Kowloon-Canton Railway Clock Tower stands on the Tsim Sha Tsui waterfront at 10 Salisbury Road, Kowloon, beside the Star Ferry pier and the Hong Kong Cultural Centre. 4.4★ (5,495 reviews) — what visitors say, hours, and tips."
+description: The Former Kowloon-Canton Railway Clock Tower stands on the Tsim Sha Tsui waterfront at 10 Salisbury Road, Kowloon, beside the Star Ferry pier and the Hong Kong Cultural Centre. 4.4★ (5,495 reviews). What visitors say, hours, and tips.
 country: "Hong Kong"
 region: "Tsim Sha Tsui"
 category: "hidden-gem"

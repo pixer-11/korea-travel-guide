@@ -1,6 +1,6 @@
 ---
 title: "Martial Glacier: Ushuaia Travel Guide (4.8★)"
-description: "Martial Glacier sits on the mountainside directly above Ushuaia, Argentina, a short taxi ride up from the town centre to a trailhead where the hike begins. 4.8★ (3,480 reviews) — what visitors say, hours, and tips."
+description: Martial Glacier sits on the mountainside directly above Ushuaia, Argentina, a short taxi ride up from the town centre to a trailhead where the hike begins. 4.8★ (3,480 reviews). What visitors say, hours, and tips.
 country: "Argentina"
 region: "Ushuaia"
 category: "hidden-gem"

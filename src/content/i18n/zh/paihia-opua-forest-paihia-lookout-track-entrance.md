@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: paihia-opua-forest-paihia-lookout-track-entrance
-srcHash: 'c6bc56ffe0a3'
+srcHash: 'f824cf613e04'
 title: 奥普阿森林派希亚观景步道入口旅行指南
 description: 奥普阿森林派希亚观景步道入口位于派希亚学校路（School Road）76号，从岛屿湾海滨步行上坡即可轻松抵达。4.5★（187条评价）：游客评价、开放时间及实用建议一览。
 quickAnswer: 奥普阿森林派希亚观景步道入口位于派希亚学校路（School Road）76号，从岛屿湾海滨步行上坡即可轻松抵达。由此向上攀登，可回望派希亚、怀唐伊和整片海湾。也可以沿山脊步道走约6 km，一直到奥罗马霍路（Oromahoe Road）。清晨或傍晚光线更柔和，是出行的好时段。为保护贝壳杉，请在步道入口清洁鞋靴。

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: komodo-komodo-national-park
-srcHash: '55b854c83da0'
+srcHash: '7e042c0ff2bd'
 title: 'Parque Nacional de Komodo: Guía de Viaje (4.6★)'
 description: 'El Parque Nacional de Komodo, en Nusa Tenggara Oriental, se disfruta mejor con una excursión en barco de varios días desde Labuan Bajo que recorra las islas de Komodo y Rinca para hacer trekking de dragones, además de la Isla Padar y Pink Beach para hacer esnórquel. 4.6★ (7.189 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Parque Nacional de Komodo, en Nusa Tenggara Oriental, se disfruta mejor con una excursión en barco de varios días desde Labuan Bajo que recorra las islas de Komodo y Rinca para hacer trekking de dragones, además de la Isla Padar y Pink Beach para hacer esnórquel. Calcula un mínimo de 2-3 días, reserva una caminata guiada por un ranger autorizado (obligatorio) y sal temprano por la mañana para evitar tanto el calor como las multitudes. Los fines de semana son los más concurridos, entre las 9am y las 7pm, así que si tu itinerario permite flexibilidad, apunta a la calma de una tarde de entre semana, alrededor de las 3-4pm.
@@ -38,10 +38,10 @@ Los dragones son el gran atractivo, pero no son lo único. Los rangers te guían
 
 Además de los dragones:
 
-- **Isla Padar** — la caminata al mirador de las tres bahías, de unos 20-30 minutos de subida, es el lugar más fotografiado del parque
-- **Pink Beach** — arena con tono rosa-rojizo por el coral rojo triturado, con esnórquel fácil justo desde la orilla
-- **Manta Point** — avistamientos estacionales de mantarrayas, mejor organizados como parada extra de buceo
-- **Isla Rinca** — una alternativa más tranquila a la propia Isla Komodo para ver dragones
+- **Isla Padar**: la caminata al mirador de las tres bahías, de unos 20-30 minutos de subida, es el lugar más fotografiado del parque
+- **Pink Beach**: arena con tono rosa-rojizo por el coral rojo triturado, con esnórquel fácil justo desde la orilla
+- **Manta Point**: avistamientos estacionales de mantarrayas, mejor organizados como parada extra de buceo
+- **Isla Rinca**: una alternativa más tranquila a la propia Isla Komodo para ver dragones
 
 El esnórquel y el buceo aquí están entre los mejores de Indonesia: espera ver tiburones de arrecife, tortugas y densos jardines de coral en aguas cálidas y cristalinas.
 

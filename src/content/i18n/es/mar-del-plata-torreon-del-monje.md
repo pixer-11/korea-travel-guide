@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: mar-del-plata-torreon-del-monje
-srcHash: '783b74ff5489'
+srcHash: 'daadc258c965'
 title: 'Torreón del Monje: guía de viaje de Mar del Plata (4.4★)'
 description: Sobre los acantilados del Paseo Jesús de Galíndez, en Mar del Plata, se alza el Torreón del Monje, una torre almenada entre las playas del Bristol y Playa Varese. Con 4.4★ (25,501 reseñas), reunimos aquí opiniones de visitantes, horarios y consejos.
 quickAnswer: Sobre los acantilados del Paseo Jesús de Galíndez, en la costa de Mar del Plata, entre las playas del Bristol y Playa Varese, se alza el Torreón del Monje, una torre de almenas. Puede visitarse para recorrer su pasarela de piedra y contemplar el mar, o bien para sentarse en su café-restaurante. Actualmente abre todos los días a las 7am; cierra a las 7pm de lunes a jueves y a las 8pm de viernes a domingo. Si busca un hueco libre junto a las barandas, lo más recomendable es ir temprano por la mañana y evitar enero y febrero.

@@ -1,6 +1,6 @@
 ---
 title: "The Naam: Where to Eat in Vancouver (4.3★)"
-description: "The Naam is a long-running vegetarian restaurant at 2724 W 4th Ave in Vancouver's Kitsilano neighbourhood, with a garden patio, local art on the walls and live music every night. 4.3★ (3,016 reviews) — what visitors say, hours, and tips."
+description: The Naam is a long-running vegetarian restaurant at 2724 W 4th Ave in Vancouver's Kitsilano neighbourhood, with a garden patio, local art on the walls and live music every night. 4.3★ (3,016 reviews). What visitors say, hours, and tips.
 country: "Canada"
 region: "Vancouver"
 category: "restaurant"

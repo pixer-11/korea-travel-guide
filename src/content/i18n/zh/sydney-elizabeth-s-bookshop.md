@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: sydney-elizabeth-s-bookshop
-srcHash: '8548e41a54a5'
+srcHash: '1437157b12e3'
 title: 悉尼伊丽莎白书店（Elizabeth's Bookshop）旅行指南（4.6★）
 description: 伊丽莎白书店位于悉尼纽敦（Newtown）的257 King St，从T2内西线纽敦站沿国王街步行几分钟即到。评分4.6★（418条评价），这里汇总了访客评价、营业时间和实用建议。
 quickAnswer: 伊丽莎白书店位于悉尼纽敦的257 King St，从T2内西线纽敦站出来，沿国王街走几分钟就能到。目前书店每晚营业到晚上10:30，吃完晚饭还能进去逛逛。周末通常下午3点到6点人最少，上午10点到12点和下午2点到3点人最多。

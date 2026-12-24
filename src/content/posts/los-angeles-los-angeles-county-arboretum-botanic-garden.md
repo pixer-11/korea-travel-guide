@@ -1,10 +1,6 @@
 ---
 title: 'Los Angeles County Arboretum & Botanic Garden: Travel Guide'
-description: >-
-  The LA County Arboretum in Arcadia is a 127-acre botanic garden with peacocks
-  roaming free, a historic Queen Anne cottage, and a lagoon that doubled as the
-  "Fantasy Island" lagoon. 4.8★ (5,710 reviews) — what visitors say, hours, and
-  tips.
+description: The LA County Arboretum in Arcadia is a 127-acre botanic garden with peacocks roaming free, a historic Queen Anne cottage, and a lagoon that doubled as the "Fantasy Island" lagoon. 4.8★ (5,710 reviews). What visitors say, hours, and tips.
 country: United States
 region: Los Angeles
 category: attraction
@@ -73,27 +69,15 @@ quickAnswer: >-
   Budget two to three hours to walk the grounds properly.
 faq:
   - q: How do I get to the Arboretum without a car?
-    a: >-
-      Take Metro's L Line (Gold) to Arcadia Station — it's about a 10-minute
-      walk to the entrance from there.
+    a: Take Metro's L Line (Gold) to Arcadia Station — it's about a 10-minute walk to the entrance from there.
   - q: How long should I plan to spend inside?
-    a: >-
-      Two to three hours is realistic if you want to see the Queen Anne Cottage,
-      the lagoon, the tropical greenhouse, and the bird sanctuary without
-      rushing.
+    a: Two to three hours is realistic if you want to see the Queen Anne Cottage, the lagoon, the tropical greenhouse, and the bird sanctuary without rushing.
   - q: When is it least crowded?
-    a: >-
-      Weekdays between 4pm and 7pm are quietest. On weekends, the calmest window
-      is 6pm to 7pm, right before closing. Try to avoid 10am to 5pm on Saturdays
-      and Sundays, when it's busiest.
+    a: Weekdays between 4pm and 7pm are quietest. On weekends, the calmest window is 6pm to 7pm, right before closing. Try to avoid 10am to 5pm on Saturdays and Sundays, when it's busiest.
   - q: What are the peacocks like — can I feed them?
-    a: >-
-      They roam freely across the grounds and are a highlight for most visitors,
-      but they're wild animals — don't feed or chase them.
+    a: They roam freely across the grounds and are a highlight for most visitors, but they're wild animals. Don't feed or chase them.
   - q: Is there anything nearby worth combining with a visit?
-    a: >-
-      Santa Anita Park racetrack is right next door, and downtown Arcadia's
-      restaurants are a short drive away for a meal after.
+    a: Santa Anita Park racetrack is right next door, and downtown Arcadia's restaurants are a short drive away for a meal after.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-14'

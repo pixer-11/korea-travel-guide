@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bohol-national-museum-of-the-philippines-bohol
-srcHash: 'e3efba2cd71c'
+srcHash: 'c5dfe92e2717'
 title: 'Museo Nacional de Filipinas en Bohol: guía de viaje'
 description: El Museo Nacional de Filipinas – Bohol ocupa el antiguo edificio del Capitolio, en la Poblacion de la ciudad de Tagbilaran, y abre todos los días de 9am a 6pm. Con una valoración de 4.6★ (432 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
 quickAnswer: El Museo Nacional de Filipinas – Bohol (National Museum of the Philippines – Bohol) tiene su sede en el antiguo edificio del Capitolio, en la Poblacion de la ciudad de Tagbilaran, y abre todos los días de 9am a 6pm. Es un museo pequeño y muy bien concebido que recorre la arqueología, la etnografía y el arte de Bohol; con una hora aproximadamente basta para visitarlo. Los fines de semana, las franjas más tranquilas son de 9am a 10am y de 1pm a 3pm, así que, si puede, evite la aglomeración de 3 a 5pm.

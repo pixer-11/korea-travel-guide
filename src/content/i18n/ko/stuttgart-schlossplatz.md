@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: stuttgart-schlossplatz
-srcHash: '6995fac36eef'
+srcHash: 'bb92f9eedaca'
 title: '슐로스플라츠: 슈투트가르트 여행 가이드 (4.6★)'
 description: 슐로스플라츠는 슈투트가르트 도심의 중심 광장입니다. 쾨니히슈트라세와 신궁전, 쿤스트무제움이 만나는 자리에 있으며 입장 절차 없이 24시간 개방됩니다. 평점 4.6★(리뷰 46,866개)를 바탕으로 방문객 후기와 운영 시간, 여행 팁을 정리했습니다.
 quickAnswer: 슐로스플라츠(Schlossplatz)는 슈투트가르트 도심의 중심 광장입니다. 쾨니히슈트라세(Königstraße)와 신궁전(Neues Schloss), 쿤스트무제움(Kunstmuseum)이 만나는 곳에 있으며, 입장 절차 없이 24시간 내내 개방됩니다. 광장만 둘러본다면 30~60분이면 충분하고, 여름 축제나 콘서트가 열리는 날에는 시간을 더 넉넉히 잡는 것이 좋습니다. 광장 바로 아래에 슈타트반(Stadtbahn) 슐로스플라츠 정류장이 있고, 슈투트가르트 중앙역(Stuttgart Hauptbahnhof)에서는 쾨니히슈트라세를 따라 10분 정도 걸으면 도착합니다.

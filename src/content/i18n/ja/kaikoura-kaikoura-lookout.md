@@ -1,7 +1,7 @@
 ---
 lang: ja
 slug: kaikoura-kaikoura-lookout
-srcHash: '20c0c6a7f14d'
+srcHash: '3940573befec'
 title: カイコウラ展望台 旅行ガイド（4.7★）
 description: カイコウラ展望台（Kaikoura Lookout）は、カイコウラのサウスベイ地区、274 Scarborough Streetにあります。町を見下ろす丘の上に建ち、評価は4.7★（口コミ628件）です。訪れた人の声や営業時間、訪問のコツをまとめました。
 quickAnswer: カイコウラ展望台（Kaikoura Lookout）があるのは、カイコウラのサウスベイ地区、274 Scarborough Streetです。町を見下ろす丘の上にあり、ふたつの湾とカイコウラ半島、シーウォード・カイコウラ山脈をその場で一度に見渡せます。週末なら午前7時〜9時がいちばん空いています。混雑するのは午後12時〜午後11時なので、この時間帯はなるべく避けましょう。

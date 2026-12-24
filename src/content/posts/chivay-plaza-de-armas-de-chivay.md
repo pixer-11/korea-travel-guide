@@ -1,6 +1,6 @@
 ---
 title: 'Plaza de Armas de Chivay: Travel Guide (4.4★)'
-description: Plaza de Armas de Chivay is the main square of Chivay, the market town at the head of the Colca Canyon in Peru's Arequipa region, and it is open to walk through at any hour. 4.4★ (1,637 reviews) — what visitors say, hours, and tips.
+description: Plaza de Armas de Chivay is the main square of Chivay, the market town at the head of the Colca Canyon in Peru's Arequipa region, and it is open to walk through at any hour. 4.4★ (1,637 reviews). What visitors say, hours, and tips.
 country: Peru
 region: Chivay
 category: attraction

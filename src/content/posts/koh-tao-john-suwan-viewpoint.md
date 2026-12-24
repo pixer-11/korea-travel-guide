@@ -1,6 +1,6 @@
 ---
 title: "John-Suwan Viewpoint: Koh Tao Travel Guide (4.7★)"
-description: "John-Suwan Viewpoint sits on Koh Tao's southern tip above Chalok Baan Kao. 4.7★ (3,585 reviews) — what visitors say, hours, and tips."
+description: John-Suwan Viewpoint sits on Koh Tao's southern tip above Chalok Baan Kao. 4.7★ (3,585 reviews). What visitors say, hours, and tips.
 country: "Thailand"
 region: "Koh Tao"
 category: "attraction"

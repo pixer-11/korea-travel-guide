@@ -43,29 +43,15 @@ quickAnswer: >-
   River.
 faq:
   - q: How do I get to Home Dawn Cafe @ Clarke Quay by public transport?
-    a: >-
-      Take the North East Line to Clarke Quay MRT (NE5), exit toward Eu Tong Sen
-      Street/Read Bridge, and walk north along River Valley Road for about 5-8
-      minutes to Block 3A.
+    a: Take the North East Line to Clarke Quay MRT (NE5), exit toward Eu Tong Sen Street/Read Bridge, and walk north along River Valley Road for about 5-8 minutes to Block 3A.
   - q: Is this cafe in the main Clarke Quay nightlife area?
-    a: >-
-      No — it's one block back from the riverside bar and club strip, in a
-      quieter low-rise building, which makes it a better fit for daytime coffee
-      or brunch than late-night socializing.
+    a: No, it's one block back from the riverside bar and club strip, in a quieter low-rise building, which makes it a better fit for daytime coffee or brunch than late-night socializing.
   - q: What's the best time to visit to avoid crowds?
-    a: >-
-      Weekday mornings to early afternoon are quietest, since Clarke Quay's foot
-      traffic is driven mainly by its evening nightlife scene rather than
-      daytime visitors.
+    a: Weekday mornings to early afternoon are quietest, since Clarke Quay's foot traffic is driven mainly by its evening nightlife scene rather than daytime visitors.
   - q: How long should I plan to spend there?
-    a: >-
-      A coffee or light brunch typically takes 45 minutes to an hour; pair it
-      with a walk along the Singapore River or a visit to Fort Canning Park for
-      a half-day outing.
+    a: A coffee or light brunch typically takes 45 minutes to an hour; pair it with a walk along the Singapore River or a visit to Fort Canning Park for a half-day outing.
   - q: What else is nearby worth combining with a visit?
-    a: >-
-      Read Bridge, Coleman Bridge, the Central shopping block, river cruise
-      jetties, and Fort Canning Park are all within a 10-15 minute walk.
+    a: Read Bridge, Coleman Bridge, the Central shopping block, river cruise jetties, and Fort Canning Park are all within a 10-15 minute walk.
 aiGenerated: true
 updatedDate: '2026-12-01'
 photoless: true

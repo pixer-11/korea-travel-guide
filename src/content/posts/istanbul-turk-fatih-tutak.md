@@ -48,37 +48,18 @@ place:
 tags:
   - istanbul
   - new & trending
-quickAnswer: >-
-  TURK Fatih Tutak is chef Fatih Tutak's tasting-menu restaurant in Istanbul,
-  built around a modern, research-driven take on Anatolian ingredients and
-  techniques. It holds a place in the Michelin Guide Türkiye 2026 selection plus
-  a Green Star for sustainable practice, and is currently one of the most
-  talked-about tables in the city — so book well ahead and reconfirm
-  hours/reservation policy directly with the restaurant before you go.
+quickAnswer: TURK Fatih Tutak is chef Fatih Tutak's tasting-menu restaurant in Istanbul, built around a modern, research-driven take on Anatolian ingredients and techniques. It holds a place in the Michelin Guide Türkiye 2026 selection plus a Green Star for sustainable practice, and is currently one of the most talked-about tables in the city, so book well ahead and reconfirm hours/reservation policy directly with the restaurant before you go.
 faq:
   - q: Do I need a reservation for TURK Fatih Tutak?
-    a: >-
-      Yes — it's a tasting-menu restaurant with limited seatings, so book ahead
-      through the official website or phone rather than expecting a walk-in
-      table, especially for weekend evenings.
+    a: Yes, it's a tasting-menu restaurant with limited seatings, so book ahead through the official website or phone rather than expecting a walk-in table, especially for weekend evenings.
   - q: How much does a meal cost?
-    a: >-
-      Exact tasting-menu pricing isn't fixed here since it can change
-      seasonally; confirm current pricing directly with the restaurant when you
-      reserve.
+    a: Exact tasting-menu pricing isn't fixed here since it can change seasonally; confirm current pricing directly with the restaurant when you reserve.
   - q: How long does the meal take?
-    a: >-
-      As with most multi-course tasting menus, expect the meal to run a couple
-      of hours or more, so avoid scheduling anything immediately after.
+    a: As with most multi-course tasting menus, expect the meal to run a couple of hours or more, so avoid scheduling anything immediately after.
   - q: What kind of food should I expect?
-    a: >-
-      A modern, research-driven take on Anatolian ingredients and techniques —
-      think reworked regional staples and preservation methods rather than
-      classic kebab or meze fare, presented as a tasting sequence.
+    a: A modern, research-driven take on Anatolian ingredients and techniques — think reworked regional staples and preservation methods rather than classic kebab or meze fare, presented as a tasting sequence.
   - q: Is it award-winning?
-    a: >-
-      Yes — it's part of the Michelin Guide Türkiye 2026 selection and holds a
-      Michelin Green Star for its sustainable approach to gastronomy.
+    a: Yes, it's part of the Michelin Guide Türkiye 2026 selection and holds a Michelin Green Star for its sustainable approach to gastronomy.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-08'

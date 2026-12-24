@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: guadalajara-plaza-de-la-liberacion
-srcHash: 'ccb813e7697e'
+srcHash: 'cb18465611dd'
 title: 'Plaza de la Liberación: guía de viaje de Guadalajara (4.7★)'
 description: 'En la Zona Centro de Guadalajara, la Plaza de la Liberación es una amplia explanada de piedra que une la parte posterior de la Catedral con la fachada de columnas del Teatro Degollado. 4.7★ (14,440 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En la Zona Centro de Guadalajara, la Plaza de la Liberación es una amplia explanada de piedra que une la parte posterior de la Catedral con la fachada de columnas del Teatro Degollado. Al tratarse de una plaza pública, permanece abierta las 24 horas y la entrada es gratuita. Basta con dedicarle entre 30 y 60 minutos, aunque la visita puede ocupar media jornada si se suman los murales de Orozco del Palacio de Gobierno y el paseo hasta el Hospicio Cabañas.

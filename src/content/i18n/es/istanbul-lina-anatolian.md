@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: istanbul-lina-anatolian
-srcHash: '488cd97405ad'
+srcHash: 'bba816d55124'
 title: 'Lina Anatolian: guía de viaje de Estambul'
-description: 'Lina Anatolian, en Estambul, Turquía, es uno de los locales del momento: qué es, dónde está y cómo planear la visita.'
+description: Lina Anatolian es un restaurante recién abierto en Karaköy, Estambul, que sirve reinterpretaciones modernas de la cocina anatolia con vistas al Bósforo.
 quickAnswer: Lina Anatolian es un restaurante recién abierto en Karaköy, Estambul, que sirve reinterpretaciones modernas de la cocina anatolia con vistas al Bósforo. Se encuentra en el grupo de restaurantes de diseño cuidado que Karaköy reúne cerca del muelle, así que conviene reservar con antelación, sobre todo si se busca una mesa junto a la ventana al atardecer. Antes de ir, confirme directamente el horario y la política de reservas vigentes, ya que los datos de un local recién inaugurado cambian con rapidez.
 faq:
   - q: ¿Dónde está exactamente Lina Anatolian?

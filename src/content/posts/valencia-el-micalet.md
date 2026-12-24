@@ -1,6 +1,6 @@
 ---
 title: "El Micalet: Valencia Travel Guide (4.7★)"
-description: "El Micalet is the Gothic octagonal bell tower of Valencia Cathedral, standing on Plaça de la Reina in the Ciutat Vella old town, and you can climb its spiral staircase of roughly 207 steps for a full view over the city's rooftops. 4.7★ (7,814 reviews) — what visitors say, hours, and tips."
+description: El Micalet is the Gothic octagonal bell tower of Valencia Cathedral, standing on Plaça de la Reina in the Ciutat Vella old town, and you can climb its spiral staircase of roughly 207 steps for a full view over the city's rooftops. 4.7★ (7,814 reviews). What visitors say, hours, and tips.
 country: "Spain"
 region: "Valencia"
 category: "hidden-gem"

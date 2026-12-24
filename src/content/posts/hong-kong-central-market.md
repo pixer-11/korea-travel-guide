@@ -1,10 +1,6 @@
 ---
 title: 'Central Market: Hong Kong Travel Guide (4.1★)'
-description: >-
-  Central Market in Hong Kong's Central district is the revamped 1930s Bauhaus
-  market building on Queen's Road Central, now a free-to-enter mall of shops,
-  food stalls and event space open daily 10am to 10pm. 4.1★ (9,523 reviews) —
-  what visitors say, hours, and tips.
+description: Central Market in Hong Kong's Central district is the revamped 1930s Bauhaus market building on Queen's Road Central, now a free-to-enter mall of shops, food stalls and event space open daily 10am to 10pm. 4.1★ (9,523 reviews). What visitors say, hours, and tips.
 country: Hong Kong
 region: Hong Kong
 category: hidden-gem

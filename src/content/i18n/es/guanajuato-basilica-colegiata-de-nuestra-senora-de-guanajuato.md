@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: guanajuato-basilica-colegiata-de-nuestra-senora-de-guanajuato
-srcHash: 'bd0a68c2e02a'
+srcHash: 'cbb0202617df'
 title: 'Basílica Colegiata de Nuestra Señora de Guanajuato: guía de viaje'
 description: En plena Plaza de la Paz, en la Zona Centro de la ciudad de Guanajuato (C. Ponciano Aguilar 7), se alza la Basílica Colegiata de Nuestra Señora de Guanajuato, a la que se llega cómodamente a pie desde el Jardín de la Unión. Con 4.8★ (2,155 reseñas), aquí encontrará la opinión de los visitantes, los horarios y consejos prácticos.
 quickAnswer: En plena Plaza de la Paz, en la Zona Centro de la ciudad de Guanajuato (C. Ponciano Aguilar 7), se alza la Basílica Colegiata de Nuestra Señora de Guanajuato, a la que se llega cómodamente a pie desde el Jardín de la Unión. Su horario actual es de 9:30am–4pm de lunes a viernes y de 9:30am–12:30pm los sábados; según Google, el domingo permanece cerrada. Basta con dedicarle entre 20 y 40 minutos. Lo que de verdad merece la visita es la Virgen de madera del altar mayor, una imagen que, según se cree, data del siglo VIII.

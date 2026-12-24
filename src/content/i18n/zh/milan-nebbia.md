@@ -1,9 +1,9 @@
 ---
 lang: zh
 slug: milan-nebbia
-srcHash: 'e2391c6b50f2'
+srcHash: '0aefd24fb89b'
 title: Nebbia：米兰旅行指南
-description: 意大利米兰新晋热门餐厅Nebbia全解析：它是什么、地址在哪、以及该如何前往品尝。
+description: Nebbia是一家小巧的新派trattoria（家常餐馆），藏身于米兰纳维利运河区（Navigli）附近，从沿河热闹的人群那里走几步路就能到。
 quickAnswer: Nebbia是一家小巧的新派trattoria（家常餐馆），藏身于米兰纳维利运河区（Navigli）附近，从沿河热闹的人群那里走几步路就能到。这里以精致的时令小盘菜出名，尤其是一道挤花肝酱吐司，如今已被米兰其他trattoria争相效仿。如果可以，建议挑平日晚上前往，并提前订位，把它当作运河边酒吧扎堆之外的一处清静之选。
 faq:
   - q: Nebbia具体在米兰哪个位置？

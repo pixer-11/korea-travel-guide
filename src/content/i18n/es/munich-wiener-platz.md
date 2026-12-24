@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: munich-wiener-platz
-srcHash: 'c44b90d4332c'
+srcHash: '53847da893e0'
 title: 'Wiener Platz: guía de viaje de Múnich (4.6★)'
 description: En el barrio de Haidhausen, al este del Isar, se encuentra Wiener Platz, una pequeña plaza de mercado de Múnich. Con una valoración de 4.6★ (2,771 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y algunos consejos.
 quickAnswer: En el barrio muniqués de Haidhausen, al este del Isar, se encuentra Wiener Platz, una pequeña plaza de mercado. Debe su fama a los puestos que abren durante todo el año, a su fuente y a la cervecería al aire libre que ocupa la esquina en verano. Para llegar, tome el tranvía 15 o 25 hasta la parada Wiener Platz; también puede caminar unos minutos desde la estación de metro (U-Bahn) Max-Weber-Platz (U4/U5). Calcule alrededor de una hora, o algo más si la tarde es cálida.

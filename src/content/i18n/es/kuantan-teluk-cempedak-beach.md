@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kuantan-teluk-cempedak-beach
-srcHash: 'a0b58d100d0e'
+srcHash: '01b0512edb14'
 title: 'Playa de Teluk Cempedak: guía de viaje de Kuantan (4.6★)'
 description: 'A pocos minutos al este del centro de Kuantan, en coche o en Grab, se encuentra Teluk Cempedak, la playa más próxima a la ciudad, con una pasarela que rodea entre la selva el promontorio de su extremo norte. 4.6★ (2,137 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: A pocos minutos al este del centro de Kuantan, en coche o en Grab, se encuentra Teluk Cempedak, la playa más próxima a la ciudad, con una pasarela que rodea entre la selva el promontorio de su extremo norte. Conviene ir a primera hora de la mañana, ya que la playa mira hacia el amanecer sobre el mar de la China Meridional. Para bañarse, lo mejor son los meses más tranquilos entre un monzón del nordeste y el siguiente, aproximadamente de abril a octubre.

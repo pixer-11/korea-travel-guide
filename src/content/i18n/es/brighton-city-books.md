@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: brighton-city-books
-srcHash: 'd20313066989'
+srcHash: '252628a18804'
 title: 'City Books: guía de viaje de Brighton (4.8★)'
 description: 'En el número 23 de Western Road, en Hove, justo al oeste del límite con Brighton, se encuentra City Books, una librería independiente a dos minutos a pie de Brunswick Square y de los jardines del paseo marítimo. Valoración de 4.8★ (255 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En el número 23 de Western Road, en Hove, justo al oeste del límite con Brighton, se encuentra City Books, una librería independiente a dos minutos a pie de Brunswick Square y de los jardines del paseo marítimo. Actualmente abre de lunes a sábado de 9:30am a 5:30pm y los domingos de 11am a 4:30pm. Merece media hora de visita sin prisas, que puede completarse con un paseo hasta el paseo marítimo de Hove.

@@ -20,15 +20,15 @@ faq:
 
 ## Por qué ir
 
-Taman Sari, a menudo llamado el Castillo del Agua, se construyó en la década de 1750 como jardín de recreo y refugio del Sultán de Yogyakarta, encargado por el Sultán Hamengkubuwono I poco después de la fundación del propio Sultanato de Yogyakarta. Lo que queda hoy es un compacto complejo de piscinas de baño, jardines hundidos, túneles y una torre mirador de varios niveles, todo ello con una mezcla singular de detalles arquitectónicos javaneses, portugueses y chinos — un recordatorio de que artesanos europeos y chinos participaron en su construcción original.
+Taman Sari, a menudo llamado el Castillo del Agua, se construyó en la década de 1750 como jardín de recreo y refugio del Sultán de Yogyakarta, encargado por el Sultán Hamengkubuwono I poco después de la fundación del propio Sultanato de Yogyakarta. Lo que queda hoy es un compacto complejo de piscinas de baño, jardines hundidos, túneles y una torre mirador de varios niveles, todo ello con una mezcla singular de detalles arquitectónicos javaneses, portugueses y chinos: un recordatorio de que artesanos europeos y chinos participaron en su construcción original.
 
 Con una calificación de 4,6 en más de 45,000 reseñas, es uno de los sitios más elogiados de la ciudad de forma constante, y esa reputación se debe menos a su grandiosidad que a su atmósfera: yeso descascarado, piedra cubierta de musgo y una disposición laberíntica que premia el paseo tranquilo más que la foto rápida.
 
 ## Cómo llegar
 
-Taman Sari se ubica en la zona de Patehan, en el distrito de Kraton, inmediatamente al suroeste del Palacio del Sultán de Yogyakarta (Kraton Ngayogyakarta Hadiningrat) — lo bastante cerca como para ir caminando entre ambos en unos 10-15 minutos. La mayoría de los visitantes se alojan en la zona de Malioboro, a unos 20-25 minutos a pie o un breve trayecto hacia el sur en becak (pedicab), andong (carro tirado por caballos) o servicio de transporte con aplicación.
+Taman Sari se ubica en la zona de Patehan, en el distrito de Kraton, inmediatamente al suroeste del Palacio del Sultán de Yogyakarta (Kraton Ngayogyakarta Hadiningrat): lo bastante cerca como para ir caminando entre ambos en unos 10-15 minutos. La mayoría de los visitantes se alojan en la zona de Malioboro, a unos 20-25 minutos a pie o un breve trayecto hacia el sur en becak (pedicab), andong (carro tirado por caballos) o servicio de transporte con aplicación.
 
-Si llegas desde la estación de tren principal de Yogyakarta, Stasiun Tugu, calcula entre 15 y 20 minutos en coche o mototaxi (Gojek/Grab son ampliamente usados y confiables en la ciudad). No hay ninguna parada de tren directa ni de autobús Trans Jogja justo en la entrada, así que un breve paseo por los callejones del kampung (aldea) forma parte del trayecto — sigue la señalización desde la plaza sur del Kraton, Alun-Alun Kidul.
+Si llegas desde la estación de tren principal de Yogyakarta, Stasiun Tugu, calcula entre 15 y 20 minutos en coche o mototaxi (Gojek/Grab son ampliamente usados y confiables en la ciudad). No hay ninguna parada de tren directa ni de autobús Trans Jogja justo en la entrada, así que un breve paseo por los callejones del kampung (aldea) forma parte del trayecto. Sigue la señalización desde la plaza sur del Kraton, Alun-Alun Kidul.
 
 ## Qué ver y hacer
 
@@ -38,7 +38,7 @@ La segunda zona, más atmosférica, se encuentra a través de un laberinto de pa
 
 La luz natural se filtra desde arriba a través de una abertura circular, y el juego cambiante de esa luz es parte de lo que hace inolvidable este espacio.
 
-Calcula entre 60 y 90 minutos para una visita completa, más si contratas a uno de los guías locales informales que esperan cerca de la entrada — no son oficiales, pero suelen tener buenos conocimientos y negocian un precio justo en el momento. Usa calzado que puedas ponerte y quitarte con facilidad, ya que las secciones de túneles requieren agacharse y hay escalones irregulares.
+Calcula entre 60 y 90 minutos para una visita completa, más si contratas a uno de los guías locales informales que esperan cerca de la entrada. No son oficiales, pero suelen tener buenos conocimientos y negocian un precio justo en el momento. Usa calzado que puedas ponerte y quitarte con facilidad, ya que las secciones de túneles requieren agacharse y hay escalones irregulares.
 
 ## Cuándo ir
 

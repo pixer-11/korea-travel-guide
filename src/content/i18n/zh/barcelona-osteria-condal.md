@@ -26,7 +26,7 @@ faq:
 
 ## 掌勺的主厨
 
-厨房由Paolo Casagrande主理。他最广为人知的身份是Lasarte的主厨——这家餐厅由马丁·贝拉萨特吉（Martín Berasategui）创办，开在格拉西亚大道（Passeig de Gràcia）上的Monument酒店里，是巴塞罗那第一家摘得米其林三星的餐厅。
+厨房由Paolo Casagrande主理。他最广为人知的身份是Lasarte的主厨。这家餐厅由马丁·贝拉萨特吉（Martín Berasategui）创办，开在格拉西亚大道（Passeig de Gràcia）上的Monument酒店里，是巴塞罗那第一家摘得米其林三星的餐厅。
 
 有这样的履历，难怪这家新店备受期待。不过，两家店最好分开来看：Lasarte是品鉴菜单的殿堂，而单看osteria这个名字，就知道这里走的是更随性的路线。
 

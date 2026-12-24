@@ -73,4 +73,4 @@ Payment for tickets and most nearby restaurants is standard card/cash Italian pr
 
 ## Tickets and the schedule
 
-Opera dates at the Arena rotate between titles across a season, and ticket categories, curtain times and prices shift from year to year. For the 103rd edition, four titles — Aida, Turandot, Nabucco and La Traviata — were spread over the June 12 to September 12 run, each with its own dates, and seating was sold from the unnumbered stone steps up to reserved chairs near the stage.
+Opera dates at the Arena rotate between titles across a season, and ticket categories, curtain times and prices shift from year to year. For the 103rd edition, four titles (Aida, Turandot, Nabucco and La Traviata) were spread over the June 12 to September 12 run, each with its own dates, and seating was sold from the unnumbered stone steps up to reserved chairs near the stage.

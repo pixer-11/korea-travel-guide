@@ -1,9 +1,6 @@
 ---
 title: 'Saigon Skydeck: Ho Chi Minh City Travel Guide (4.4★)'
-description: >-
-  Saigon Skydeck sits on the 49th floor of the Bitexco Financial Tower at 36 Hồ
-  Tùng Mậu, open daily 9:30am–9:30pm. 4.4★ (12,769 reviews) — what visitors say,
-  hours, and tips.
+description: Saigon Skydeck sits on the 49th floor of the Bitexco Financial Tower at 36 Hồ Tùng Mậu, open daily 9:30am–9:30pm. 4.4★ (12,769 reviews). What visitors say, hours, and tips.
 country: Vietnam
 region: Ho Chi Minh City
 category: attraction
@@ -72,26 +69,15 @@ quickAnswer: >-
   Chill Skybar level.
 faq:
   - q: What are the opening hours for Saigon Skydeck?
-    a: >-
-      It's open every day of the week from 9:30am to 9:30pm, with no listed
-      weekly closing day.
+    a: It's open every day of the week from 9:30am to 9:30pm, with no listed weekly closing day.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekdays between 10am and 3pm are the calmest window; on weekends, only
-      the 10–11am slot is quiet before crowds build.
+    a: Weekdays between 10am and 3pm are the calmest window; on weekends, only the 10–11am slot is quiet before crowds build.
   - q: What time should I avoid?
-    a: >-
-      Skip weekend evenings from 5pm to 9pm — that's the busiest stretch as
-      sunset-chasers and after-dinner visitors overlap.
+    a: Skip weekend evenings from 5pm to 9pm. That's the busiest stretch as sunset-chasers and after-dinner visitors overlap.
   - q: How long should I plan to spend there?
-    a: >-
-      About 45 minutes to an hour is enough for the full loop of windows; add
-      extra time if you plan to stop at the Skybar one floor up.
+    a: About 45 minutes to an hour is enough for the full loop of windows; add extra time if you plan to stop at the Skybar one floor up.
   - q: How do I get to Bitexco Financial Tower?
-    a: >-
-      It's centrally located at 36 Hồ Tùng Mậu in District 1, a 5–10 minute walk
-      from the Saigon Opera House and Nguyễn Huệ walking street, with Grab and
-      taxi drop-off right at the entrance.
+    a: It's centrally located at 36 Hồ Tùng Mậu in District 1, a 5–10 minute walk from the Saigon Opera House and Nguyễn Huệ walking street, with Grab and taxi drop-off right at the entrance.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-06'

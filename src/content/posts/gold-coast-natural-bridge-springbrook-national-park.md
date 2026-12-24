@@ -1,9 +1,6 @@
 ---
 title: 'Natural Bridge, Springbrook National Park: Gold Coast Travel Guide'
-description: >-
-  Natural Bridge, Springbrook National Park sits off Bakers Rd in the Numinbah
-  Valley, about an hour's drive inland from the Gold Coast. 4.8★ (4,439 reviews)
-  — what visitors say, hours, and tips.
+description: Natural Bridge, Springbrook National Park sits off Bakers Rd in the Numinbah Valley, about an hour's drive inland from the Gold Coast. 4.8★ (4,439 reviews). What visitors say, hours, and tips.
 country: Australia
 region: Gold Coast
 category: hidden-gem

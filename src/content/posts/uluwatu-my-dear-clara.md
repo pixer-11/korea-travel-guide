@@ -1,6 +1,6 @@
 ---
 title: 'My Dear Clara: Uluwatu Travel Guide'
-description: 'My Dear Clara in Uluwatu, Indonesia — a new/trending spot: what it is, where it is, and how to visit.'
+description: My Dear Clara is the new Italian restaurant in Uluwatu from the team behind KALA, serving handmade pasta, cheese and pizza across two open floors.
 country: Indonesia
 region: Uluwatu
 category: trendy

@@ -1,10 +1,6 @@
 ---
 title: 'Parque de Santa Ana: Merida Travel Guide (4.6★)'
-description: >-
-  Parque de Santa Ana is a shaded square at Calle 60 and Calle 45 in Mérida's
-  Centro, facing the 18th-century Iglesia de Santa Ana with the Santa Ana market
-  food stalls beside it. 4.6★ (13,068 reviews) — what visitors say, hours, and
-  tips.
+description: Parque de Santa Ana is a shaded square at Calle 60 and Calle 45 in Mérida's Centro, facing the 18th-century Iglesia de Santa Ana with the Santa Ana market food stalls beside it. 4.6★ (13,068 reviews). What visitors say, hours, and tips.
 country: Mexico
 region: Merida
 category: attraction

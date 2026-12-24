@@ -36,36 +36,18 @@ place:
 tags:
   - seville
   - top attraction
-quickAnswer: >-
-  La Giralda is the bell tower of Seville Cathedral, rising over the Casco
-  Antiguo at Av. de la Constitución, s/n. Climb it as part of your cathedral
-  ticket — go right at opening (doors typically open around 10:30am, earlier on
-  some days) or in the last hour before closing to dodge the tour-group crush
-  that fills the ramps by midday. Budget 45–60 minutes for the climb and views,
-  more if you're touring the whole cathedral.
+quickAnswer: La Giralda is the bell tower of Seville Cathedral, rising over the Casco Antiguo at Av. de la Constitución, s/n. Climb it as part of your cathedral ticket. Go right at opening (doors typically open around 10:30am, earlier on some days) or in the last hour before closing to dodge the tour-group crush that fills the ramps by midday. Budget 45–60 minutes for the climb and views, more if you're touring the whole cathedral.
 faq:
   - q: Do I need a separate ticket for La Giralda?
-    a: >-
-      No — access to the tower is included with your Seville Cathedral admission
-      ticket; there's no standalone entrance fee.
+    a: No, access to the tower is included with your Seville Cathedral admission ticket; there's no standalone entrance fee.
   - q: How long does the climb take?
-    a: >-
-      Plan for 20–30 minutes for the climb and viewpoint itself, and 45–60
-      minutes if you count waiting on the ramps during busier hours.
+    a: Plan for 20–30 minutes for the climb and viewpoint itself, and 45–60 minutes if you count waiting on the ramps during busier hours.
   - q: When is the quietest time to visit?
-    a: >-
-      Right at opening (cathedral doors typically open around mid-morning) or in
-      the last hour before closing tend to be calmest; try to avoid the midday
-      hours when tour groups fill the ramps.
+    a: Right at opening (cathedral doors typically open around mid-morning) or in the last hour before closing tend to be calmest; try to avoid the midday hours when tour groups fill the ramps.
   - q: How do you get up the tower — stairs or elevator?
-    a: >-
-      Neither, technically — it's a series of 35 gently sloping ramps built wide
-      enough for a horse to climb, though it's still a workout by the top.
+    a: Neither, technically. It's a series of 35 gently sloping ramps built wide enough for a horse to climb, though it's still a workout by the top.
   - q: What else is nearby?
-    a: >-
-      The Real Alcázar and Archivo de Indias sit right across the same square,
-      and the Barrio Santa Cruz is a short walk away — easy to combine into one
-      half-day loop.
+    a: The Real Alcázar and Archivo de Indias sit right across the same square, and the Barrio Santa Cruz is a short walk away, easy to combine into one half-day loop.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-19'

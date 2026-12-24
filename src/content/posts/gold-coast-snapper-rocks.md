@@ -1,6 +1,6 @@
 ---
 title: "Snapper Rocks: Gold Coast Travel Guide (4.8★)"
-description: "Snapper Rocks sits at the southern tip of the Gold Coast in Coolangatta, where the black rock headland meets the Queensland–New South Wales border and the start of the Superbank point break. 4.8★ (3,179 reviews) — what visitors say, hours, and tips."
+description: Snapper Rocks sits at the southern tip of the Gold Coast in Coolangatta, where the black rock headland meets the Queensland–New South Wales border and the start of the Superbank point break. 4.8★ (3,179 reviews). What visitors say, hours, and tips.
 country: "Australia"
 region: "Gold Coast"
 category: "attraction"

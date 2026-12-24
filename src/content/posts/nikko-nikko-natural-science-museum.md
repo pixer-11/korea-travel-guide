@@ -1,6 +1,6 @@
 ---
 title: 'Nikko Natural Science Museum: Travel Guide (4.0★)'
-description: Nikko Natural Science Museum sits at Chugushi, on the road along Lake Chuzenji near the Chuzenji-ko/Kegon Falls area, open daily 9am to 5pm. 4.0★ (419 reviews) — what visitors say, hours, and tips.
+description: Nikko Natural Science Museum sits at Chugushi, on the road along Lake Chuzenji near the Chuzenji-ko/Kegon Falls area, open daily 9am to 5pm. 4.0★ (419 reviews). What visitors say, hours, and tips.
 country: Japan
 region: Nikko
 category: attraction

@@ -56,30 +56,15 @@ quickAnswer: >-
   for the shortest lines and best light for photos.
 faq:
   - q: How do I get to the Statue of Liberty?
-    a: >-
-      Take the official Statue City Cruises ferry from Battery Park in Manhattan
-      (near South Ferry station, 1 train) or from Liberty State Park in Jersey
-      City. It's the only legal way to land on Liberty Island.
+    a: Take the official Statue City Cruises ferry from Battery Park in Manhattan (near South Ferry station, 1 train) or from Liberty State Park in Jersey City. It's the only legal way to land on Liberty Island.
   - q: How long does a visit take?
-    a: >-
-      Plan for 4–5 hours round trip if you visit both Liberty Island and Ellis
-      Island, including ferry rides, security screening, and time exploring each
-      site.
+    a: Plan for 4–5 hours round trip if you visit both Liberty Island and Ellis Island, including ferry rides, security screening, and time exploring each site.
   - q: Do I need to book crown access in advance?
-    a: >-
-      Yes — crown tickets are limited, require climbing about 162 steps with no
-      elevator, and typically sell out weeks or months ahead. Book directly
-      through Statue City Cruises or the NPS website as early as possible.
+    a: Yes, crown tickets are limited, require climbing about 162 steps with no elevator, and typically sell out weeks or months ahead. Book directly through Statue City Cruises or the NPS website as early as possible.
   - q: What's the best time to visit to avoid crowds?
-    a: >-
-      Take the first ferry on a weekday morning for the shortest security lines
-      and clearest skyline photos; weekends and midday in peak summer are
-      busiest.
+    a: Take the first ferry on a weekday morning for the shortest security lines and clearest skyline photos; weekends and midday in peak summer are busiest.
   - q: Can I visit Ellis Island too?
-    a: >-
-      Yes, the same ferry ticket includes a stop at Ellis Island, home to the
-      National Museum of Immigration in the restored Great Hall — worth 45
-      minutes to an hour.
+    a: Yes, the same ferry ticket includes a stop at Ellis Island, home to the National Museum of Immigration in the restored Great Hall — worth 45 minutes to an hour.
 aiGenerated: true
 draft: false
 updatedDate: '2026-09-24'

@@ -1,10 +1,6 @@
 ---
 title: 'Abu Dhabi Dates Market: Travel Guide (4.4★)'
-description: >-
-  The Abu Dhabi Dates Market sits inside Mina Zayed's Mina Market area, right by
-  Zayed Port, and it's a small shop packed floor to ceiling with dried fruit,
-  nuts and sweets rather than an open-air souk. 4.4★ (11,054 reviews) — what
-  visitors say, hours, and tips.
+description: The Abu Dhabi Dates Market sits inside Mina Zayed's Mina Market area, right by Zayed Port, and it's a small shop packed floor to ceiling with dried fruit, nuts and sweets rather than an open-air souk. 4.4★ (11,054 reviews). What visitors say, hours, and tips.
 country: United Arab Emirates
 region: Abu Dhabi
 category: hidden-gem

@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: belfast-cave-hill-country-park
-srcHash: 'b3954174f085'
+srcHash: '325acb53cbab'
 title: 贝尔法斯特洞穴山郊野公园旅行指南（4.8★）
 description: 洞穴山郊野公园（Cave Hill Country Park）位于贝尔法斯特北部的安特里姆路（Antrim Road）。这片玄武岩山坡全天24小时开放，山脚坐落着贝尔法斯特城堡。沿步道上行，途经洞穴和铁器时代古堡，便可登上“拿破仑之鼻”。4.8★（653条评价），游客口碑、开放时间和实用贴士都在这里。
 quickAnswer: 洞穴山郊野公园（Cave Hill Country Park）位于贝尔法斯特北部的安特里姆路（Antrim Road）。这片玄武岩山坡全天24小时开放，山脚坐落着贝尔法斯特城堡。沿步道上行，途经洞穴和铁器时代古堡，便可登上“拿破仑之鼻”。走完整条环线需要2–3小时。周末建议早上8点出发，因为从10点起游人渐多，热闹一直持续到晚上8点。

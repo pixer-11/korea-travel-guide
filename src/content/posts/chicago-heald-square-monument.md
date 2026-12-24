@@ -1,9 +1,6 @@
 ---
 title: 'Heald Square Monument: Chicago Travel Guide (4.6★)'
-description: >-
-  Heald Square Monument stands at East Wacker Drive and North Wabash Avenue in
-  Chicago's Loop, on the south bank of the Chicago River just above the
-  Riverwalk. 4.6★ (153 reviews) — what visitors say, hours, and tips.
+description: Heald Square Monument stands at East Wacker Drive and North Wabash Avenue in Chicago's Loop, on the south bank of the Chicago River just above the Riverwalk. 4.6★ (153 reviews). What visitors say, hours, and tips.
 country: United States
 region: Chicago
 category: hidden-gem

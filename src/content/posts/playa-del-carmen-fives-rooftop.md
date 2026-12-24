@@ -1,6 +1,6 @@
 ---
 title: "Fives Rooftop: Playa del Carmen Travel Guide (4.5★)"
-description: "Fives Rooftop is an open-air rooftop restaurant on 10 Avenida Norte in Centro, Playa del Carmen, one block inland from pedestrian Quinta Avenida. 4.5★ (422 reviews) — what visitors say, hours, and tips."
+description: Fives Rooftop is an open-air rooftop restaurant on 10 Avenida Norte in Centro, Playa del Carmen, one block inland from pedestrian Quinta Avenida. 4.5★ (422 reviews). What visitors say, hours, and tips.
 country: "Mexico"
 region: "Playa del Carmen"
 category: "attraction"

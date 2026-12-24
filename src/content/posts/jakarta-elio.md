@@ -1,6 +1,6 @@
 ---
 title: 'Elio: Where to Eat in Jakarta'
-description: 'Elio in Jakarta, Indonesia — a new/trending spot: what it is, where it is, and how to visit.'
+description: Elio is the Mediterranean coastal-concept restaurant inside Plaza Senayan in Jakarta that has diners talking about lamb ribs, kofta skewers and mezze platters pulled from Greek, Southern Italian, Spanish-Portuguese and Middle Eastern kitchens.
 country: Indonesia
 region: Jakarta
 category: restaurant

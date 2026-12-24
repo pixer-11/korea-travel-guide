@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: christchurch-scorpio-books
-srcHash: '911fc6f1d1b3'
+srcHash: 'e87df12419f1'
 title: 'Scorpio Books: guía de viaje de Christchurch (4.8★)'
 description: Scorpio Books es una librería independiente situada en el 120 Hereford Street, en el centro de Christchurch (Central City), a pocos pasos de la plaza de la Catedral y del río Avon. Tiene una valoración de 4.8★ (1,275 reseñas). Aquí encontrará lo que opinan los visitantes, el horario y algunos consejos.
 quickAnswer: En el 120 Hereford Street, en pleno centro de Christchurch (Central City), se encuentra Scorpio Books, una librería independiente a pocos pasos de la plaza de la Catedral (Cathedral Square) y del río Avon. Actualmente abre de 9am–6pm entre semana y de 10am–5pm los fines de semana. Si busca tranquilidad para hojear libros, acuda un día laborable de 9am–10am o de 4pm–6pm. Conviene evitar las tardes del fin de semana entre las 12pm y las 4pm.

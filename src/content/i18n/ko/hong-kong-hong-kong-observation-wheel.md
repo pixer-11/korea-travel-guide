@@ -1,9 +1,9 @@
 ---
 lang: ko
 slug: hong-kong-hong-kong-observation-wheel
-srcHash: '6294d137a8e2'
+srcHash: '07260c278c35'
 title: 홍콩 옵저베이션 휠 여행 가이드 (4.3★)
-description: 홍콩 옵저베이션 휠(Hong Kong Observation Wheel)은 스타페리 선착장(Star Ferry Pier) 인근 센트럴(Central) 워터프론트에 자리하며, 냉방이 되는 밀폐형 캐빈을 타고 20분간 항구와 스카이라인 전망을 즐길 수 있습니다. 4.3★ (14,692개 리뷰) — 방문객들의 후기, 운영시간, 방문 팁을 소개합니다.
+description: 홍콩 옵저베이션 휠(Hong Kong Observation Wheel)은 스타페리 선착장(Star Ferry Pier) 인근 센트럴(Central) 워터프론트에 자리하며, 냉방이 되는 밀폐형 캐빈을 타고 20분간 항구와 스카이라인 전망을 즐길 수 있습니다. 4.3★ (14,692개 리뷰). 방문객들의 후기, 운영시간, 방문 팁을 소개합니다.
 quickAnswer: 홍콩 옵저베이션 휠(Hong Kong Observation Wheel)은 스타페리 선착장(Star Ferry Pier) 인근 센트럴(Central) 워터프론트에 자리하며, 냉방이 되는 밀폐형 캐빈을 타고 20분간 항구와 스카이라인 전망을 즐길 수 있습니다. 주말 오후 1시~9시 사이가 가장 혼잡하니, 평일이나 주말 오전 이른 시간대를 노리는 것이 좋습니다. 빅토리아 하버(Victoria Harbour)의 멋진 빛을 감상하려면 일몰 무렵에 방문한 뒤, 이어지는 심포니 오브 라이트(Symphony of Lights) 쇼까지 관람해보세요.
 faq:
   - q: 탑승 시간은 얼마나 걸리나요?
@@ -15,7 +15,7 @@ faq:
   - q: MTR을 이용해 어떻게 가나요?
     a: 통충선(Tung Chung) 또는 에어포트 익스프레스(Airport Express) 노선의 홍콩역(Hong Kong Station)에서 A2번 출구로 나와 표지판을 따라 스타페리 선착장(Star Ferry Pier) 워터프론트 방향으로 가면 됩니다. 그곳에서 조금만 걸으면 도착합니다.
   - q: 주변에 함께 즐기면 좋은 곳이 있나요?
-    a: 네 — 스타페리 선착장(Star Ferry Pier)과 센트럴 하버프론트(Central Harbourfront) 바로 옆에 위치해 있어, 매일 밤 8시에 열리는 심포니 오브 라이트(Symphony of Lights) 쇼와 함께 즐기기에도 좋습니다.
+    a: 네, 스타페리 선착장(Star Ferry Pier)과 센트럴 하버프론트(Central Harbourfront) 바로 옆에 위치해 있어, 매일 밤 8시에 열리는 심포니 오브 라이트(Symphony of Lights) 쇼와 함께 즐기기에도 좋습니다.
 ---
 
 ## 왜 가야 할까

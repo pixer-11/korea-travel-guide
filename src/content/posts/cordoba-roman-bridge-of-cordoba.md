@@ -1,6 +1,6 @@
 ---
 title: "Roman Bridge of Córdoba: Cordoba Travel Guide (4.7★)"
-description: "The Roman Bridge of Córdoba crosses the Guadalquivir between the Mezquita-Catedral and the Torre de la Calahorra in central Córdoba, and the best time to walk it is 7am–9am, its quietest window on both weekdays and weekends. 4.7★ (33,499 reviews) — what visitors say, hours, and tips."
+description: The Roman Bridge of Córdoba crosses the Guadalquivir between the Mezquita-Catedral and the Torre de la Calahorra in central Córdoba, and the best time to walk it is 7am–9am, its quietest window on both weekdays and weekends. 4.7★ (33,499 reviews). What visitors say, hours, and tips.
 country: "Spain"
 region: "Cordoba"
 category: "attraction"

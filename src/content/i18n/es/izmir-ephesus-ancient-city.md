@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: izmir-ephesus-ancient-city
-srcHash: 'ae057626cfec'
+srcHash: 'b3d73b5629de'
 title: 'Éfeso, la ciudad antigua: guía de viaje de Selçuk (4,8★)'
 description: 'Éfeso es la ciudad romana mejor conservada del Mediterráneo oriental, con la Biblioteca de Celso y el Gran Teatro como sus grandes protagonistas. 4,8★ (42.149 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: Éfeso es la ciudad romana mejor conservada del Mediterráneo oriental, con la Biblioteca de Celso y el Gran Teatro como sus grandes protagonistas. Entra por la Puerta Superior (Magnesia) y baja caminando hasta la Puerta Inferior para no tener que desandar el camino. Para esquivar a los grupos de autobuses turísticos, acude justo a la apertura, a las 8:00, o aprovecha el horario nocturno de miércoles a sábado (19:00–22:00).

@@ -1,6 +1,6 @@
 ---
 title: "Gigantic Sculptures by Merab Phiranishvili.: Stepantsminda Travel Guide"
-description: "Gigantic Sculptures by Merab Phiranishvili. is an open-air field of huge carved stone heads in Sno, a small village a few kilometres south of Stepantsminda on the road toward Juta. 4.4★ (670 reviews) — what visitors say, hours, and tips."
+description: Gigantic Sculptures by Merab Phiranishvili. is an open-air field of huge carved stone heads in Sno, a small village a few kilometres south of Stepantsminda on the road toward Juta. 4.4★ (670 reviews). What visitors say, hours, and tips.
 country: "Georgia"
 region: "Stepantsminda"
 category: "hidden-gem"

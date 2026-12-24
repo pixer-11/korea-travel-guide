@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: chicago-medinah-temple
-srcHash: '3c0b6b4b2408'
+srcHash: 'a36d17b312f7'
 title: 芝加哥麦地那神殿（Medinah Temple）旅行指南（4.3★）
 description: 麦地那神殿位于芝加哥河北区（River North）600 N Wabash Ave，如今里面开着一家布鲁明戴尔（Bloomingdale's）家居家具店，但单看外立面就值得专程绕过去一趟。评分4.3★（343条评价），本文汇总游客评价、开放时间和实用贴士。
 quickAnswer: 麦地那神殿坐落在芝加哥河北区的600 N Wabash Ave，老建筑的外壳里如今是一家布鲁明戴尔家居家具店，不过光看外观就值得特意绕道。建议工作日上午9点至下午5点之间前往（周末不开放）。进店逛逛之前或之后，不妨在沃巴什大道上停下脚步，好好欣赏一下摩尔风格的圆顶和陶砖装饰。

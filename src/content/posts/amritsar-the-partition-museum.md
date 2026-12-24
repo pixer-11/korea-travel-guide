@@ -1,9 +1,6 @@
 ---
 title: 'The Partition Museum: Amritsar Travel Guide (4.6★)'
-description: >-
-  The Partition Museum in Amritsar, housed in the old Town Hall on Hall Rd near
-  Golden Temple, is closed Mondays and open 10am–6pm the rest of the week. 4.6★
-  (21,297 reviews) — what visitors say, hours, and tips.
+description: The Partition Museum in Amritsar, housed in the old Town Hall on Hall Rd near Golden Temple, is closed Mondays and open 10am–6pm the rest of the week. 4.6★ (21,297 reviews). What visitors say, hours, and tips.
 country: India
 region: Amritsar
 category: attraction

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hsinchu-hsinchu-city-art-gallery-reclamation-hall
-srcHash: '44c197ebfb5f'
+srcHash: 'e1af36b9cfef'
 title: 'Museo de Arte de Hsinchu y Sala de la Colonización: guía de viaje'
 description: En la calle Zhongyang, en el distrito Este de Hsinchu, el Museo de Arte de la ciudad y la Sala de la Colonización quedan a un paseo de la estación de tren y del antiguo foso de la Puerta Este. Con 4.3★ (1,444 reseñas), le contamos qué opinan los visitantes, los horarios y algunos consejos.
 quickAnswer: En la calle Zhongyang (Zhongyang Road), dentro del distrito Este de Hsinchu, se encuentran el Museo de Arte de la ciudad y la Sala de la Colonización (Hsinchu City Art Gallery & Reclamation Hall). Desde la estación de tren de Hsinchu y desde el antiguo foso que rodea la Puerta Este se llega cómodamente a pie. Por ahora abre de martes a domingo, de 9am a 5pm, y cierra los lunes. Los fines de semana conviene llegar entre las 9am y las 10am y marcharse antes de las 12pm, ya que la franja de mayor afluencia es la tarde, de 12pm a 5pm.

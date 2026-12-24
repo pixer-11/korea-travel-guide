@@ -1,9 +1,6 @@
 ---
 title: 'Chiayi Performing Arts Center: Travel Guide (4.4★)'
-description: >-
-  Chiayi Performing Arts Center sits in Minxiong Township, a short drive north
-  of Chiayi city proper. 4.4★ (3,691 reviews) — what visitors say, hours, and
-  tips.
+description: Chiayi Performing Arts Center sits in Minxiong Township, a short drive north of Chiayi city proper. 4.4★ (3,691 reviews). What visitors say, hours, and tips.
 country: Taiwan
 region: Chiayi
 category: attraction
@@ -49,38 +46,18 @@ place:
 tags:
   - chiayi
   - art gallery
-quickAnswer: >-
-  Chiayi Performing Arts Center sits in Minxiong Township, a short drive north
-  of Chiayi city proper. It's open weekdays 8am–5pm and closed on weekends, so
-  plan around that if you want to see inside — the building's sculptural
-  concrete exterior and gardens are viewable anytime you pass by. Give it 30–45
-  minutes unless a performance is on, in which case check the schedule and book
-  ahead.
+quickAnswer: Chiayi Performing Arts Center sits in Minxiong Township, a short drive north of Chiayi city proper. It's open weekdays 8am–5pm and closed on weekends, so plan around that if you want to see inside. The building's sculptural concrete exterior and gardens are viewable anytime you pass by. Give it 30–45 minutes unless a performance is on, in which case check the schedule and book ahead.
 faq:
   - q: What are the opening hours for Chiayi Performing Arts Center?
-    a: >-
-      It's open Monday to Friday, 8am to 5pm, and closed entirely on Saturdays
-      and Sundays — plan a weekday visit if you want to see inside.
+    a: It's open Monday to Friday, 8am to 5pm, and closed entirely on Saturdays and Sundays. Plan a weekday visit if you want to see inside.
   - q: How do I get to Chiayi Performing Arts Center?
-    a: >-
-      It's in Minxiong Township, about a 15–20 minute drive north of Chiayi
-      city. Most visitors arrive by car or scooter since public transit in the
-      area is limited; there's parking near the plaza.
+    a: It's in Minxiong Township, about a 15–20 minute drive north of Chiayi city. Most visitors arrive by car or scooter since public transit in the area is limited; there's parking near the plaza.
   - q: How long should I spend there?
-    a: >-
-      Budget 30–45 minutes to walk the grounds and see the exterior. If you're
-      attending a performance, allow extra time for the show itself, typically
-      1.5–2 hours.
+    a: Budget 30–45 minutes to walk the grounds and see the exterior. If you're attending a performance, allow extra time for the show itself, typically 1.5–2 hours.
   - q: Is it worth visiting if there's no performance scheduled?
-    a: >-
-      Yes — the building's concrete architecture, courtyards, and reflecting
-      pools are viewable anytime and are a big part of the draw, even without a
-      show.
+    a: Yes, the building's concrete architecture, courtyards, and reflecting pools are viewable anytime and are a big part of the draw, even without a show.
   - q: What else is nearby?
-    a: >-
-      The Minxiong Ghost House (old Minxiong Residence) is a short drive away,
-      and Chiayi city — with its night markets and the Alishan Forest Railway
-      station — is close enough to combine in the same day.
+    a: The Minxiong Ghost House (old Minxiong Residence) is a short drive away, and Chiayi city (with its night markets and the Alishan Forest Railway station) is close enough to combine in the same day.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-24'

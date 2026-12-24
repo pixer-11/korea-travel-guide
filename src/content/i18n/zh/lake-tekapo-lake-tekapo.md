@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: lake-tekapo-lake-tekapo
-srcHash: '544ec64c3c67'
+srcHash: 'f047834f84c5'
 title: 特卡波湖旅行指南（4.8★）
 description: 特卡波湖（Lake Tekapo）位于新西兰麦肯齐盆地，紧挨着特卡波小镇，湖水来自冰川融水，从基督城沿8号国道自驾约三小时可达。4.8★（350条评价），游客口碑、开放时间和实用贴士都在这里。
 quickAnswer: 特卡波湖（Lake Tekapo）位于新西兰麦肯齐盆地（Mackenzie Basin），紧挨着特卡波小镇，湖水来自冰川融水，从基督城沿8号国道（State Highway 8）开车约三小时。上午来最好，这时的湖水最清透，碧蓝色最正，还可以顺路看看石砌的好牧羊人教堂。之后建议在镇上住一晚。这片湖位于奥拉基麦肯齐国际暗夜保护区内，星空才是这里真正的重头戏。

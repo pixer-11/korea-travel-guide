@@ -1,6 +1,6 @@
 ---
 title: "Small Wild Goose Pagoda: Xi'an Travel Guide (4.6★)"
-description: "The Small Wild Goose Pagoda stands in Xi'an's Beilin District at 72 Youyi West Road, about a 15-minute walk from Nanshaomen metro station. 4.6★ (579 reviews) — what visitors say, hours, and tips."
+description: The Small Wild Goose Pagoda stands in Xi'an's Beilin District at 72 Youyi West Road, about a 15-minute walk from Nanshaomen metro station. 4.6★ (579 reviews). What visitors say, hours, and tips.
 country: "China"
 region: "Xi'an"
 category: "attraction"

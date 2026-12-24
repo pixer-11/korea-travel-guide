@@ -21,7 +21,7 @@ test('withRatingSignal appends a terminal-punctuated sentence once', () => {
   const desc = 'A quiet grill house on Mina Street.';
   const place = { rating: 4.9, userRatingsTotal: 1961 };
   const out = withRatingSignal(desc, place);
-  assert.equal(out, 'A quiet grill house on Mina Street. 4.9★ (1,961 reviews) — what visitors say, hours, and tips.');
+  assert.equal(out, 'A quiet grill house on Mina Street. 4.9★ (1,961 reviews). What visitors say, hours, and tips.');
   assert.match(out, /[.!?]$/); // TRUNCATED-DESCRIPTION gate: terminal punctuation
   assert.equal(withRatingSignal(out, place), out); // idempotent — never double-appends
 });
@@ -51,7 +51,7 @@ test('clip never ends inside an address abbreviation', () => {
 
 test('withRatingSignal closes a fragment inherited from an older post', () => {
   const out = withRatingSignal('A hilltop garden in the Fourvière district (8 Pl', { rating: 4.7, userRatingsTotal: 2109 });
-  assert.equal(out, 'A hilltop garden in the Fourvière district. 4.7★ (2,109 reviews) — what visitors say, hours, and tips.');
+  assert.equal(out, 'A hilltop garden in the Fourvière district. 4.7★ (2,109 reviews). What visitors say, hours, and tips.');
 });
 
 test('makeTitle appends the star badge only within the 60-char budget', () => {

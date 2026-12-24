@@ -1,6 +1,6 @@
 ---
 title: 'Téléphérique Aiguille du Midi: Chamonix Travel Guide (4.7★)'
-description: The Téléphérique Aiguille du Midi leaves from the south end of Chamonix town centre and climbs in two stages to a 3,842-metre summit facing Mont Blanc. 4.7★ (16,547 reviews) — what visitors say, hours, and tips.
+description: The Téléphérique Aiguille du Midi leaves from the south end of Chamonix town centre and climbs in two stages to a 3,842-metre summit facing Mont Blanc. 4.7★ (16,547 reviews). What visitors say, hours, and tips.
 country: France
 region: Chamonix
 category: hidden-gem

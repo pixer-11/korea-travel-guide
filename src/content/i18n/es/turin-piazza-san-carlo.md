@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: turin-piazza-san-carlo
-srcHash: 'b1b4f96ad1d4'
+srcHash: '2211f24130e4'
 title: 'Piazza San Carlo: guía de viaje de Turín (4.7★)'
 description: En pleno centro de Turín, sobre la Via Roma, se abre Piazza San Carlo, una plaza barroca del siglo XVII rodeada de soportales. Con 4.7★ y 30,691 reseñas, reunimos aquí las opiniones de los visitantes, el horario y varios consejos.
 quickAnswer: En pleno centro de Turín, sobre la Via Roma, se abre Piazza San Carlo, una plaza barroca del siglo XVII rodeada de soportales. Está abierta las 24 horas y se llega caminando unos cinco minutos hacia el norte desde la estación de Porta Nuova. Si quiere encontrarla casi vacía, vaya entre las 7am y las 8am entre semana, o entre las 7am y las 9am el fin de semana. Conviene evitar los fines de semana de 11am a 11pm, porque la afluencia no afloja en todo el día.

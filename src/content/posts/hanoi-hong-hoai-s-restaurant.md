@@ -73,30 +73,15 @@ quickAnswer: >-
   stools.
 faq:
   - q: How do I get to Hong Hoai's Restaurant?
-    a: >-
-      It's located on P. Bát Đàn near 20 P. Hàng Bồ in the Old Quarter, Hoàn
-      Kiếm district — about a 10-12 minute walk north from Hoàn Kiếm Lake. Taxi,
-      Grab, or walking are the most practical options since there's no direct
-      metro stop in the Old Quarter.
+    a: It's located on P. Bát Đàn near 20 P. Hàng Bồ in the Old Quarter, Hoàn Kiếm district — about a 10-12 minute walk north from Hoàn Kiếm Lake. Taxi, Grab, or walking are the most practical options since there's no direct metro stop in the Old Quarter.
   - q: How much does a meal cost?
-    a: >-
-      Prices aren't posted online and can change, but expect the typical low
-      cost of Hanoi street-food eateries — bring small-denomination cash, as
-      card payment isn't standard at this type of spot.
+    a: Prices aren't posted online and can change, but expect the typical low cost of Hanoi street-food eateries. Bring small-denomination cash, as card payment isn't standard at this type of spot.
   - q: What's the best time to visit?
-    a: >-
-      Late morning (around 10:30-11am) or mid-afternoon (2-4pm) helps avoid peak
-      lunch crowds. October to April offers the most comfortable weather for the
-      walk over and back.
+    a: Late morning (around 10:30-11am) or mid-afternoon (2-4pm) helps avoid peak lunch crowds. October to April offers the most comfortable weather for the walk over and back.
   - q: How long should I plan to spend there?
-    a: >-
-      Most visitors spend 30-45 minutes eating, since seating is casual
-      streetside/stool-style and turnover is quick — it fits easily into a
-      longer Old Quarter walking itinerary.
+    a: Most visitors spend 30-45 minutes eating, since seating is casual streetside/stool-style and turnover is quick — it fits easily into a longer Old Quarter walking itinerary.
   - q: What's nearby if I want to explore after eating?
-    a: >-
-      Hoàn Kiếm Lake, Đồng Xuân Market, and the cafés around Nhà Thờ Street and
-      St. Joseph's Cathedral are all within easy walking distance.
+    a: Hoàn Kiếm Lake, Đồng Xuân Market, and the cafés around Nhà Thờ Street and St. Joseph's Cathedral are all within easy walking distance.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-05'

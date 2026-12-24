@@ -1,9 +1,6 @@
 ---
 title: 'Plaza San Martin: Puerto Iguazu Travel Guide (4.3★)'
-description: >-
-  Plaza San Martin sits on Avenida Victoria Aguirre, the main road through
-  central Puerto Iguazu, and Google currently lists it as open 24 hours. 4.3★
-  (3,736 reviews) — what visitors say, hours, and tips.
+description: Plaza San Martin sits on Avenida Victoria Aguirre, the main road through central Puerto Iguazu, and Google currently lists it as open 24 hours. 4.3★ (3,736 reviews). What visitors say, hours, and tips.
 country: Argentina
 region: Puerto Iguazu
 category: hidden-gem

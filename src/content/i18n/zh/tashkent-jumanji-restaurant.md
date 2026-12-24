@@ -1,9 +1,9 @@
 ---
 lang: zh
 slug: tashkent-jumanji-restaurant
-srcHash: '4d636b068a02'
+srcHash: '953c797fb2a8'
 title: 塔什干勇敢者游戏餐厅（Jumanji Restaurant）：塔什干吃什么
-description: 乌兹别克斯坦塔什干的勇敢者游戏餐厅（Jumanji Restaurant）是城中新晋网红店。本文介绍它的特色、位置和探店攻略。
+description: 塔什干的勇敢者游戏餐厅（Jumanji Restaurant）以丛林为主题，主打东西融合菜。
 quickAnswer: 塔什干的勇敢者游戏餐厅（Jumanji Restaurant）以丛林为主题，主打东西融合菜。竹制陈设和满眼绿植是它的招牌，菜单融合东方与欧洲风味，镇店之作是“勇敢者游戏鱼”（Jumanji fish）。这里更适合从容地吃一顿晚餐，不太适合匆忙解决午饭。餐厅是城里新近走红的店，出发前最好先打电话确认营业时间并订位。用餐环境绿意浓密、沉浸感十足，跟安静极简的风格完全不沾边。
 faq:
   - q: 塔什干的勇敢者游戏餐厅以什么出名？

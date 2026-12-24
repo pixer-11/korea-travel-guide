@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: udaipur-gulab-bagh
-srcHash: '4a51dc3b4fc0'
+srcHash: '09ec34459e04'
 title: 'Gulab Bagh: guía de viaje de Udaipur (4,4★)'
 description: 'Gulab Bagh, en Udaipur, es un extenso jardín del siglo XIX situado junto a Gulab Bagh Road, a poca distancia a pie del City Palace, abierto todos los días de 10:00 a 18:00. 4,4★ (5.660 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: Gulab Bagh, en Udaipur, es un extenso jardín del siglo XIX situado junto a Gulab Bagh Road, a poca distancia a pie del City Palace, abierto todos los días de 10:00 a 18:00. Es un lugar muy frecuentado para un paseo matutino, con senderos arbolados, fuentes, aparatos de gimnasia al aire libre y, dentro del recinto, un pequeño zoológico y una biblioteca. Conviene ir temprano entre semana para evitar los grupos escolares y las aglomeraciones de fin de semana, que llenan los céspedes principales hacia media mañana.

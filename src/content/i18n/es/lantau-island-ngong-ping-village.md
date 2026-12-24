@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: lantau-island-ngong-ping-village
-srcHash: '4d3674eee981'
+srcHash: 'f4d6ff37bc3e'
 title: 'Ngong Ping Village: guía de viaje de la isla de Lantau (4,3★)'
 description: 'Ngong Ping Village se encuentra en la meseta de Ngong Ping, en la isla de Lantau (Hong Kong), en la estación superior del teleférico Ngong Ping 360 desde Tung Chung. 4,3★ (2.879 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: Ngong Ping Village se encuentra en la meseta de Ngong Ping, en la isla de Lantau (Hong Kong), en la estación superior del teleférico Ngong Ping 360 desde Tung Chung. Se trata de una franja al aire libre de 1,5 hectáreas con tiendas, restaurantes y espectáculos culturales, abierta todos los días de 10:00 a 18:00. Utilícela como puerta de entrada al Buda Tian Tan y al Monasterio Po Lin, y calcule medio día para toda la visita.

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tigre-museo-de-arte-de-tigre
-srcHash: '6780493cc713'
+srcHash: '2f1015c16253'
 title: 'Museo de Arte de Tigre: guía de viaje (4.7★)'
 description: 'A orillas del río, en el Paseo Victorica de Tigre y a una hora al norte de Buenos Aires, el Museo de Arte de Tigre ocupa el edificio Belle Époque del antiguo Tigre Club, de 1912, y alberga una colección de arte argentino. 4.7★ (17,079 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: A orillas del río, en el Paseo Victorica de Tigre y a una hora al norte de Buenos Aires, el Museo de Arte de Tigre ocupa el edificio Belle Époque del antiguo Tigre Club, de 1912, y alberga una colección de arte argentino. Actualmente abre de miércoles a viernes, 1–6pm, y los fines de semana, 12–6pm; lunes y martes permanece cerrado. Como los fines de semana de 12pm a 6pm son la franja más concurrida, conviene ir una tarde entre semana, cuando hay más tranquilidad.

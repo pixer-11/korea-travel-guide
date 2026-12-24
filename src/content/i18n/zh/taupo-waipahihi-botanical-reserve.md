@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: taupo-waipahihi-botanical-reserve
-srcHash: '2dcb1551b034'
+srcHash: 'a841841cc19a'
 title: 怀帕希希植物保护区：陶波旅行指南（4.6★）
 description: 怀帕希希植物保护区（Waipahihi Botanical Reserve）位于Hyde Avenue与Shepherd Road交会处，坐落在湖滨小区怀帕希希（Waipahihi）上方的山坡上，从陶波市中心往南开车不远即到。评分4.6★（579条评价），本文汇总游客评价、开放时间和游览贴士。
 quickAnswer: 怀帕希希植物保护区（Waipahihi Botanical Reserve）位于Hyde Avenue与Shepherd Road交会处，坐落在湖滨小区怀帕希希（Waipahihi）上方的山坡上，从陶波市中心往南开车不远即到。园区不收门票，随意捐款即可入内。这里有步道、野餐桌，还能看到不少珍稀开花植物，春季花开最盛。建议预留一到两个小时，出发前请先查好最新开放时间。

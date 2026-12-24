@@ -1,10 +1,6 @@
 ---
 title: 'Bodega Vasija Secreta: Cafayate Travel Guide (4.5★)'
-description: >-
-  Bodega Vasija Secreta is a long-established winery on Ruta 40 at the northern
-  entrance to Cafayate, in Argentina's Salta province, and a short taxi or bike
-  ride from the town plaza. 4.5★ (2,933 reviews) — what visitors say, hours, and
-  tips.
+description: Bodega Vasija Secreta is a long-established winery on Ruta 40 at the northern entrance to Cafayate, in Argentina's Salta province, and a short taxi or bike ride from the town plaza. 4.5★ (2,933 reviews). What visitors say, hours, and tips.
 country: Argentina
 region: Cafayate
 category: hidden-gem

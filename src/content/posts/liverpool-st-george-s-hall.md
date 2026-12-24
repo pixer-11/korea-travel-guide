@@ -1,10 +1,6 @@
 ---
 title: 'St George''s Hall: Liverpool Travel Guide (4.7★)'
-description: >-
-  St George's Hall in Liverpool city centre stands directly opposite Lime Street
-  station on St George's Place, so you can be inside within a few minutes of
-  stepping off the train. 4.7★ (4,588 reviews) — what visitors say, hours, and
-  tips.
+description: St George's Hall in Liverpool city centre stands directly opposite Lime Street station on St George's Place, so you can be inside within a few minutes of stepping off the train. 4.7★ (4,588 reviews). What visitors say, hours, and tips.
 country: United Kingdom
 region: Liverpool
 category: hidden-gem

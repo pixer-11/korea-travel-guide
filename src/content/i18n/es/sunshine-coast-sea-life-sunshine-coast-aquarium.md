@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: sunshine-coast-sea-life-sunshine-coast-aquarium
-srcHash: 'a17fe6de430b'
+srcHash: 'b12c2b15faa8'
 title: 'SEA LIFE Sunshine Coast Aquarium: guía de viaje (4.3★)'
 description: El acuario SEA LIFE Sunshine Coast se encuentra en Parkyn Parade, dentro del recinto de The Wharf, en Mooloolaba, junto a la desembocadura del río Mooloolah y a pocos pasos de la playa de Mooloolaba. Tiene una valoración de 4.3★ (7,654 reseñas); aquí encontrará las opiniones de los visitantes, los horarios y algunos consejos.
 quickAnswer: El acuario SEA LIFE Sunshine Coast se encuentra en Parkyn Parade, dentro del recinto de The Wharf, en Mooloolaba, junto a la desembocadura del río Mooloolah y a pocos pasos de la playa de Mooloolaba. Para recorrer el túnel de tiburones, ver las exhibiciones de focas y visitar los estanques táctiles, conviene reservar entre dos y tres horas. Antes de ir, consulte en la web oficial de SEA LIFE el programa diario de charlas y el horario vigente.

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: nazca-nazca-lines
-srcHash: 'cf170872751a'
+srcHash: 'd5c4ebce1849'
 title: 'Líneas de Nazca: guía de viaje (4.6★)'
 description: 'La mejor manera de contemplar las Líneas de Nazca es sobrevolarlas en avioneta desde el Aeródromo María Reiche Neuman, a las afueras de la ciudad de Nazca, en el sur del Perú. 4.6★ (4,138 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: La mejor manera de contemplar las Líneas de Nazca es sobrevolarlas en avioneta desde el Aeródromo María Reiche Neuman, a las afueras de la ciudad de Nazca, en el sur del Perú. Si busca una alternativa más económica, junto a la Carretera Panamericana se alza una torre de observación desde la que se distinguen dos figuras. Conviene reservar un vuelo matutino, desayunar algo ligero antes de subir al avión y reservar alrededor de medio día para toda la visita.

@@ -1,10 +1,6 @@
 ---
 title: 'Bungkul Park: Surabaya Travel Guide (4.6★)'
-description: >-
-  Taman Bungkul (Bungkul Park) sits on Jalan Raya Darmo in the Wonokromo
-  district of Surabaya, and it's one of the city's busiest green spaces, so aim
-  for early morning on a weekday if you want breathing room. 4.6★ (58,782
-  reviews) — what visitors say, hours, and tips.
+description: Taman Bungkul (Bungkul Park) sits on Jalan Raya Darmo in the Wonokromo district of Surabaya, and it's one of the city's busiest green spaces, so aim for early morning on a weekday if you want breathing room. 4.6★ (58,782 reviews). What visitors say, hours, and tips.
 country: Indonesia
 region: Surabaya
 category: attraction

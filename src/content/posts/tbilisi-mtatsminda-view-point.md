@@ -1,6 +1,6 @@
 ---
 title: "Mtatsminda View Point: Tbilisi Travel Guide (4.8★)"
-description: "Mtatsminda View Point sits on the Mtatsminda Plateau in Tbilisi, on Kakutsa Cholokashvili Street at the top of the city's holy mountain, with the whole Old Town, Narikala Fortress and the Mtkvari River laid out below. 4.8★ (238 reviews) — what visitors say, hours, and tips."
+description: Mtatsminda View Point sits on the Mtatsminda Plateau in Tbilisi, on Kakutsa Cholokashvili Street at the top of the city's holy mountain, with the whole Old Town, Narikala Fortress and the Mtkvari River laid out below. 4.8★ (238 reviews). What visitors say, hours, and tips.
 country: "Georgia"
 region: "Tbilisi"
 category: "attraction"

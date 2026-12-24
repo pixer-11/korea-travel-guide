@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: churchill-cape-merry
-srcHash: '95ba8173b5cb'
+srcHash: '2f419cfd7fb0'
 title: 'Cabo Merry: guía de viaje de Churchill (4.7★)'
 description: 'En la desembocadura del río Churchill, en Churchill (Manitoba), se alza Cabo Merry, un promontorio rocoso con una batería de cañones de piedra del siglo XVIII y vistas al fuerte Prince of Wales, en la orilla opuesta. Valoración de 4.7★ (132 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En la desembocadura del río Churchill, en Churchill (Manitoba), se encuentra Cabo Merry (Cape Merry), un promontorio rocoso que conserva una batería de cañones de piedra del siglo XVIII y desde el que se divisa, al otro lado del agua, el fuerte Prince of Wales. En julio y agosto es uno de los mejores puntos en tierra firme para observar ballenas beluga. Por la presencia de osos polares, conviene llegar en vehículo y no a pie. Entre semana, el momento más tranquilo es de 8pm a 9pm.

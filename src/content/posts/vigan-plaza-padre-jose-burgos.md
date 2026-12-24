@@ -1,9 +1,6 @@
 ---
 title: 'Plaza Padre Jose Burgos: Vigan Travel Guide (4.4★)'
-description: >-
-  Plaza Padre Jose Burgos is Vigan's central square, anchored by a monument to
-  the executed priest and ringed by food kiosks that come alive after dark. 4.4★
-  (2,099 reviews) — what visitors say, hours, and tips.
+description: Plaza Padre Jose Burgos is Vigan's central square, anchored by a monument to the executed priest and ringed by food kiosks that come alive after dark. 4.4★ (2,099 reviews). What visitors say, hours, and tips.
 country: Philippines
 region: Vigan
 category: attraction

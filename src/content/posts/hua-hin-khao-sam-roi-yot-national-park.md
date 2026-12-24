@@ -1,9 +1,6 @@
 ---
 title: 'Khao Sam Roi Yot National Park: Hua Hin Travel Guide (4.6★)'
-description: >-
-  Khao Sam Roi Yot National Park sits about an hour south of Hua Hin, straddling
-  Kui Buri and Sam Roi Yot districts on Prachuap Khiri Khan's coast. 4.6★ (4,341
-  reviews) — what visitors say, hours, and tips.
+description: Khao Sam Roi Yot National Park sits about an hour south of Hua Hin, straddling Kui Buri and Sam Roi Yot districts on Prachuap Khiri Khan's coast. 4.6★ (4,341 reviews). What visitors say, hours, and tips.
 country: Thailand
 region: Hua Hin
 category: attraction

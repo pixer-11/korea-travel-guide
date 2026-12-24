@@ -1,6 +1,6 @@
 ---
 title: "Lonsdale Quay Market: Vancouver Travel Guide (4.4★)"
-description: "Lonsdale Quay Market sits on the North Vancouver waterfront beside the Lonsdale Quay SeaBus terminal, a short ferry ride across Burrard Inlet from Waterfront Station downtown. 4.4★ (7,841 reviews) — what visitors say, hours, and tips."
+description: Lonsdale Quay Market sits on the North Vancouver waterfront beside the Lonsdale Quay SeaBus terminal, a short ferry ride across Burrard Inlet from Waterfront Station downtown. 4.4★ (7,841 reviews). What visitors say, hours, and tips.
 country: "Canada"
 region: "Vancouver"
 category: "hidden-gem"

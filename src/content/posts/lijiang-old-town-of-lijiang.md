@@ -1,10 +1,6 @@
 ---
 title: 'Old Town of Lijiang: Travel Guide (4.6★)'
-description: >-
-  The Old Town of Lijiang is a UNESCO-listed maze of cobbled lanes, canals and
-  timber Naxi houses at the foot of the Yunnan hills — open 24 hours, with no
-  gate to close behind you. 4.6★ (1,517 reviews) — what visitors say, hours, and
-  tips.
+description: The Old Town of Lijiang is a UNESCO-listed maze of cobbled lanes, canals and timber Naxi houses at the foot of the Yunnan hills — open 24 hours, with no gate to close behind you. 4.6★ (1,517 reviews). What visitors say, hours, and tips.
 country: China
 region: Lijiang
 category: attraction

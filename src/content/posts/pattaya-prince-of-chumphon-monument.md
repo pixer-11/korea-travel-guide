@@ -1,9 +1,6 @@
 ---
 title: 'Prince of Chumphon Monument: Pattaya Travel Guide (4.7★)'
-description: >-
-  The Prince of Chumphon Monument in Pattaya sits on a headland above Bang
-  Lamung District, and it's open daily from 7:30am to 7pm with no admission
-  charge. 4.7★ (1,422 reviews) — what visitors say, hours, and tips.
+description: The Prince of Chumphon Monument in Pattaya sits on a headland above Bang Lamung District, and it's open daily from 7:30am to 7pm with no admission charge. 4.7★ (1,422 reviews). What visitors say, hours, and tips.
 country: Thailand
 region: Pattaya
 category: attraction

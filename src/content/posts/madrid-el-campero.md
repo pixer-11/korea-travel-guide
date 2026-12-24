@@ -1,6 +1,6 @@
 ---
 title: 'El Campero: Where to Eat in Madrid'
-description: 'El Campero in Madrid, Spain — a new/trending spot: what it is, where it is, and how to visit.'
+description: El Campero, the Barbate tuna specialist's Madrid outpost, has landed in a 19th-century palace in the Salamanca district.
 country: Spain
 region: Madrid
 category: restaurant

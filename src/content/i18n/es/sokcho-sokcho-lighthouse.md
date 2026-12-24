@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: sokcho-sokcho-lighthouse
-srcHash: '83b864654f53'
+srcHash: '95207facb4cb'
 title: 'Faro de Sokcho: guía de viaje (4.3★)'
 description: En lo alto de una empinada escalera, sobre una colina rocosa del barrio de Yeongnang-dong, se alza el faro de Sokcho. Con 4.3★ (871 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
 quickAnswer: Al final de una empinada escalera, sobre una colina rocosa del barrio de Yeongnang-dong, se levanta el faro de Sokcho (Sokcho Lighthouse). Desde arriba se domina a un lado el mar del Este y al otro, el macizo de Seoraksan. Abre todos los días de 9am a 6pm y es mucho más tranquilo que las playas de la ciudad. Calcule alrededor de una hora y combine la visita con el pabellón de Yeonggeumjeong, situado al pie de la colina.

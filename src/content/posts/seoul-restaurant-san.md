@@ -1,6 +1,6 @@
 ---
 title: 'Restaurant San: Where to Eat in Seoul'
-description: 'Restaurant San in Seoul, South Korea — a new/trending spot: what it is, where it is, and how to visit.'
+description: Restaurant San is a modern Korean fine-dining table in Gangnam, Seoul, led by chef Jo Seung-Hyun, that opened in 2024 and was named "One To Watch" at Asia's 50 Best Restaurants 2026.
 country: South Korea
 region: Seoul
 category: restaurant
@@ -13,18 +13,18 @@ heroImage:
 tags:
   - seoul
   - new & trending
-quickAnswer: Restaurant San is a modern Korean fine-dining table in Gangnam, Seoul, led by chef Jo Seung-Hyun, that opened in 2024 and was named "One To Watch" at Asia's 50 Best Restaurants 2026. It's a tasting-menu destination best booked well ahead — confirm exact hours, seating times and reservation windows directly with the restaurant before you plan a trip around it.
+quickAnswer: Restaurant San is a modern Korean fine-dining table in Gangnam, Seoul, led by chef Jo Seung-Hyun, that opened in 2024 and was named "One To Watch" at Asia's 50 Best Restaurants 2026. It's a tasting-menu destination best booked well ahead. Confirm exact hours, seating times and reservation windows directly with the restaurant before you plan a trip around it.
 faq:
   - q: Where exactly is Restaurant San located?
     a: It's in the Gangnam district of Seoul, south of the Han River. Confirm the exact street address via a map app or the restaurant's official site before you go, since fine-dining venues in Gangnam are sometimes inside office towers or below street level.
   - q: Do I need a reservation?
-    a: Yes — as a 2026 Asia's 50 Best 'One To Watch' winner, demand for tables has risen sharply. Book as far in advance as possible rather than trying to walk in.
+    a: Yes, as a 2026 Asia's 50 Best 'One To Watch' winner, demand for tables has risen sharply. Book as far in advance as possible rather than trying to walk in.
   - q: How much does a meal cost?
     a: Pricing isn't published here since tasting menus and costs at this level change seasonally. Check the restaurant's official booking channel for current menu pricing before you visit.
   - q: What kind of food does it serve?
     a: Modern Korean fine dining — a chef-driven tasting menu format from chef Jo Seung-Hyun that reinterprets Korean ingredients and technique, rather than a casual or à la carte menu.
   - q: How do I get there by subway?
-    a: Gangnam Station (Line 2) and Sinnonhyeon Station (Sinbundang Line) are the main hubs for the district; depending on the exact address, Apgujeong or Cheongdam stations may be closer — check before you set out.
+    a: Gangnam Station (Line 2) and Sinnonhyeon Station (Sinbundang Line) are the main hubs for the district; depending on the exact address, Apgujeong or Cheongdam stations may be closer. Check before you set out.
 aiGenerated: true
 draft: true
 ---

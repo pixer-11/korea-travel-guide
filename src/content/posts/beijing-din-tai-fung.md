@@ -1,6 +1,6 @@
 ---
 title: "Din Tai Fung: Where to Eat in Beijing (4.5★)"
-description: "Din Tai Fung in Beijing's Chaoyang District sits at 24 Xinyuan Xili Zhongjie, near Liangmaqiao. 4.5★ (107 reviews) — what visitors say, hours, and tips."
+description: Din Tai Fung in Beijing's Chaoyang District sits at 24 Xinyuan Xili Zhongjie, near Liangmaqiao. 4.5★ (107 reviews). What visitors say, hours, and tips.
 country: "China"
 region: "Beijing"
 category: "restaurant"

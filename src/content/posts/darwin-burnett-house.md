@@ -1,6 +1,6 @@
 ---
 title: "Burnett House: Darwin Travel Guide (4.5★)"
-description: "Burnett House is a restored 1938 home in Larrakeyah, Darwin, on Myilly Point above Mindil Beach, and the only two-storey house by architect Beni Burnett still standing. 4.5★ (100 reviews) — what visitors say, hours, and tips."
+description: Burnett House is a restored 1938 home in Larrakeyah, Darwin, on Myilly Point above Mindil Beach, and the only two-storey house by architect Beni Burnett still standing. 4.5★ (100 reviews). What visitors say, hours, and tips.
 country: "Australia"
 region: "Darwin"
 category: "hidden-gem"

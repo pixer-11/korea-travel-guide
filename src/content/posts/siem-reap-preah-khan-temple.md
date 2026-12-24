@@ -1,9 +1,6 @@
 ---
 title: 'Preah Khan Temple: Siem Reap Travel Guide (4.8★)'
-description: >-
-  Preah Khan Temple sits about 3km north of Angkor Thom in the Siem Reap temple
-  complex, open daily 7:30am–6:30pm. 4.8★ (3,749 reviews) — what visitors say,
-  hours, and tips.
+description: Preah Khan Temple sits about 3km north of Angkor Thom in the Siem Reap temple complex, open daily 7:30am–6:30pm. 4.8★ (3,749 reviews). What visitors say, hours, and tips.
 country: Cambodia
 region: Siem Reap
 category: attraction

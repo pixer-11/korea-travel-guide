@@ -1,6 +1,6 @@
 ---
 title: "Historic Sanctuary of Machu Picchu: Aguas Calientes Travel Guide"
-description: "The Historic Sanctuary of Machu Picchu sits on a ridge above Aguas Calientes, the Peruvian town where the train from Cusco and Ollantaytambo ends. 4.8★ (85,572 reviews) — what visitors say, hours, and tips."
+description: The Historic Sanctuary of Machu Picchu sits on a ridge above Aguas Calientes, the Peruvian town where the train from Cusco and Ollantaytambo ends. 4.8★ (85,572 reviews). What visitors say, hours, and tips.
 country: "Peru"
 region: "Aguas Calientes"
 category: "attraction"

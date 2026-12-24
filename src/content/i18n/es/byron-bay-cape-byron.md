@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: byron-bay-cape-byron
-srcHash: '09707a482618'
+srcHash: 'd1f7dd291f82'
 title: 'Cabo Byron: guía de viaje de Byron Bay (4.8★)'
 description: 'A unos 3 km del centro de Byron Bay, el cabo Byron (Cape Byron) es el punto más oriental de la Australia continental: un promontorio boscoso con un faro blanco de 1901 y un sendero circular. 4.8★ (187 reseñas). Opiniones de los visitantes, horarios y consejos.'
 quickAnswer: A unos 3 km del centro de Byron Bay se alza el cabo Byron (Cape Byron), el punto más oriental de la Australia continental. Es un promontorio cubierto de bosque, coronado por un faro blanco de 1901 y rodeado por un sendero circular. Según el horario publicado, abre todos los días de 9:30 a 16:30. La mejor época para visitarlo va de junio a noviembre, cuando las ballenas jorobadas pasan muy cerca de los acantilados. Si llega a pie desde el pueblo, no tendrá que pelear por las escasas plazas de aparcamiento del faro.

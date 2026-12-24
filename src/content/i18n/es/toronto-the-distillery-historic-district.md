@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: toronto-the-distillery-historic-district
-srcHash: 'f71c732a5476'
+srcHash: '47a585ced8e2'
 title: 'Distillery Historic District: guía de viaje de Toronto'
 description: Al este del centro de Toronto, en 55 Mill St, el Distillery Historic District reúne almacenes victorianos de ladrillo en un entramado de calles sin coches. Con 4.6★ (26,898 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: En 55 Mill St, al este del centro de Toronto, el Distillery Historic District forma un entramado peatonal de almacenes victorianos de ladrillo. Sus edificios albergan galerías, tiendas, cafeterías y restaurantes. De lunes a viernes, la franja más tranquila va de 10am a 11am, y los jueves y viernes también de 8pm a 9pm. Conviene evitar los fines de semana entre 1pm y 9pm, cuando más gente recorre sus calles.

@@ -49,38 +49,22 @@ quickAnswer: >-
   quieter, cooler visit.
 faq:
   - q: How do I get to Juknokwon from Gwangju?
-    a: >-
-      Take an intercity bus from Gwangju's U-Square (Gwangcheon) Bus Terminal to
-      Damyang, about 30–40 minutes, then walk roughly 15–20 minutes from
-      Damyang's bus terminal to the park entrance.
+    a: Take an intercity bus from Gwangju's U-Square (Gwangcheon) Bus Terminal to Damyang, about 30–40 minutes, then walk roughly 15–20 minutes from Damyang's bus terminal to the park entrance.
   - q: How long should I plan to spend there?
-    a: >-
-      Budget at least 1.5 to 2 hours to walk one of the longer loop trails; a
-      quick pass on the main paved path near the entrance takes 20–30 minutes
-      but skips the quieter interior groves.
+    a: Budget at least 1.5 to 2 hours to walk one of the longer loop trails; a quick pass on the main paved path near the entrance takes 20–30 minutes but skips the quieter interior groves.
   - q: When is the best time to visit to avoid crowds?
-    a: >-
-      Weekday mornings shortly after opening are calmest, before tour buses from
-      Gwangju and Suncheon arrive; weekend afternoons see the heaviest foot
-      traffic near the main entrance.
+    a: Weekday mornings shortly after opening are calmest, before tour buses from Gwangju and Suncheon arrive; weekend afternoons see the heaviest foot traffic near the main entrance.
   - q: Is there a night walk?
-    a: >-
-      Parts of the park have lights strung through the bamboo for evening walks,
-      but this isn't guaranteed to run year-round — confirm current hours and
-      whether the light-up is active before planning around it.
+    a: Parts of the park have lights strung through the bamboo for evening walks, but this isn't guaranteed to run year-round. Confirm current hours and whether the light-up is active before planning around it.
   - q: What else is nearby?
-    a: >-
-      The Korean Traditional Garden and Metasequoia-lined road sit right next to
-      Juknokwon, and Gwanbangjerim forest walk plus Damyang's bamboo craft
-      museum and tteokgalbi restaurant street are all within easy reach in
-      Damyang-eup.
+    a: The Korean Traditional Garden and Metasequoia-lined road sit right next to Juknokwon, and Gwanbangjerim forest walk plus Damyang's bamboo craft museum and tteokgalbi restaurant street are all within easy reach in Damyang-eup.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-02'
 ---
 ## Why go
 
-You step through the entrance gate and the temperature drops before you've walked ten meters (that's the bamboo doing its work, filtering the Jeolla sunlight into a shifting green-gold haze). Juknokwon isn't a single grove; it's a 31-hectare park stitched together from eight named paths — Unhyang-gil, Sasibudae-gil, Jeongsimpumseong-gil among them — that thread through stands of moso bamboo so dense the culms creak and knock together overhead when the wind picks up.
+You step through the entrance gate and the temperature drops before you've walked ten meters (that's the bamboo doing its work, filtering the Jeolla sunlight into a shifting green-gold haze). Juknokwon isn't a single grove; it's a 31-hectare park stitched together from eight named paths (Unhyang-gil, Sasibudae-gil, Jeongsimpumseong-gil among them) that thread through stands of moso bamboo so dense the culms creak and knock together overhead when the wind picks up.
 
 This is the reason Damyang calls itself Korea's bamboo capital, and Juknokwon is the place that claim is built on.
 

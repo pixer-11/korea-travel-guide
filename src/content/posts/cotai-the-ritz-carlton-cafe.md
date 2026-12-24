@@ -1,6 +1,6 @@
 ---
 title: "The Ritz-Carlton Cafe: Cotai Travel Guide (4.3★)"
-description: "The Ritz-Carlton Cafe is the ground-floor restaurant of The Ritz-Carlton Macau, inside the Galaxy Macau resort in Cotai, and it currently serves from 7am to 10:30pm every day this week. 4.3★ (136 reviews) — what visitors say, hours, and tips."
+description: The Ritz-Carlton Cafe is the ground-floor restaurant of The Ritz-Carlton Macau, inside the Galaxy Macau resort in Cotai, and it currently serves from 7am to 10:30pm every day this week. 4.3★ (136 reviews). What visitors say, hours, and tips.
 country: "Macau"
 region: "Cotai"
 category: "trendy"

@@ -1,6 +1,6 @@
 ---
 title: "Ameyoko market: Tokyo Travel Guide (4.3★)"
-description: "Ameyoko market runs in a dense strip between Ueno and Okachimachi stations in Taito City, Tokyo, packed with stalls selling seafood, dried snacks, sneakers and army-surplus gear. 4.3★ (12,093 reviews) — what visitors say, hours, and tips."
+description: Ameyoko market runs in a dense strip between Ueno and Okachimachi stations in Taito City, Tokyo, packed with stalls selling seafood, dried snacks, sneakers and army-surplus gear. 4.3★ (12,093 reviews). What visitors say, hours, and tips.
 country: "Japan"
 region: "Tokyo"
 category: "hidden-gem"

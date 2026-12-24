@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: brisbane-the-commissariat-store-museum
-srcHash: '026e585db122'
+srcHash: 'b3779ab7f60a'
 title: '커미서리엇 스토어 박물관: 브리즈번 여행 가이드 (4.5★)'
 description: 커미서리엇 스토어 박물관은 브리즈번 시티 115 William St에 있습니다. 1829년 죄수들이 지은 석조 창고를 그대로 쓰고 있습니다. 평점 4.5★(리뷰 166개)를 받은 이곳의 방문객 후기와 운영 시간, 관람 팁을 정리했습니다.
 quickAnswer: 커미서리엇 스토어 박물관(The Commissariat Store Museum)은 브리즈번 시티 115 William St에 있으며, 1829년 죄수들이 지은 석조 창고 건물을 쓰고 있습니다. 3개 층에 걸쳐 브리즈번의 유형지 시절과 식민지 역사를 소개하는 박물관인데, 문을 여는 날은 화요일부터 금요일까지뿐이고 시간은 오전 10시부터 오후 4시까지입니다. 평일에 1시간 정도 여유를 두고 들른 뒤 노스키(North Quay) 강변을 함께 걸어 보시기를 권합니다.

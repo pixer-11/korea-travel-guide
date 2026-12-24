@@ -1,9 +1,6 @@
 ---
 title: 'The Avenue of Sphinxes: Luxor Travel Guide (4.7★)'
-description: >-
-  The Avenue of Sphinxes in Luxor runs roughly 2.7 km across the East Bank,
-  linking Karnak Temple in the north with Luxor Temple on the Nile Corniche.
-  4.7★ (973 reviews) — what visitors say, hours, and tips.
+description: The Avenue of Sphinxes in Luxor runs roughly 2.7 km across the East Bank, linking Karnak Temple in the north with Luxor Temple on the Nile Corniche. 4.7★ (973 reviews). What visitors say, hours, and tips.
 country: Egypt
 region: Luxor
 category: attraction

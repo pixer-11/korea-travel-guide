@@ -1,6 +1,6 @@
 ---
 title: "Black Sheep Coffee: Belfast Travel Guide (4.3★)"
-description: "Black Sheep Coffee on Ann Street sits in Belfast city centre, between Cornmarket and the Albert Memorial Clock. 4.3★ (144 reviews) — what visitors say, hours, and tips."
+description: Black Sheep Coffee on Ann Street sits in Belfast city centre, between Cornmarket and the Albert Memorial Clock. 4.3★ (144 reviews). What visitors say, hours, and tips.
 country: "United Kingdom"
 region: "Belfast"
 category: "trendy"

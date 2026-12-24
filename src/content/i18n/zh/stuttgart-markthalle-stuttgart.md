@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: stuttgart-markthalle-stuttgart
-srcHash: '30b8ec08f0fe'
+srcHash: '70e494f0ed90'
 title: 斯图加特市场大厅（Markthalle）旅行指南（4.6★）
 description: 斯图加特市场大厅位于市中心Dorotheenstraße 4，离席勒广场和老王宫只有几步路。20世纪初建成的新艺术风格穹顶下，奶酪、肉类和各国美食摊位云集。评分4.6★（9,994条评价），本文汇总游客评价、营业时间和实用贴士。
 quickAnswer: 斯图加特市场大厅（Markthalle Stuttgart）是市中心的美食市场，地址为Dorotheenstraße 4，步行几分钟就能到席勒广场和老王宫。20世纪初建成的新艺术风格穹顶下，奶酪、肉类和各国美食摊位一应俱全。周六上午9点到下午5点人最多，建议工作日前往，或者周六早上7点一开门就去。目前的营业时间为周一至周五上午7:30至下午6:30，周六上午7点至下午5点，周日休息。

@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: vancouver-vancouver-art-gallery
-srcHash: '2be4c1cc704a'
+srcHash: '7fe6a8ae3eb1'
 title: 温哥华美术馆旅行指南（4.3★）
 description: 温哥华美术馆位于温哥华市中心 750 Hornby St，由昔日的省法院大楼改建而成，北临西乔治亚街（West Georgia Street），南接罗布森广场（Robson Square）。评分 4.3★（9,445 条评价），本文汇总游客评价、开放时间与参观建议。
 quickAnswer: 温哥华美术馆位于温哥华市中心 750 Hornby St，由昔日的省法院大楼改建而成，北临西乔治亚街，南接罗布森广场。来这里可以欣赏艾米莉·卡尔（Emily Carr）的画作，还有各类巡回特展和颇具分量的摄影收藏。目前美术馆逢周二闭馆，周五开放至晚上8点。想在人少的展厅里安静看展，最好选周五下午5点到6点前往；周末中午12点至下午5点则尽量避开。

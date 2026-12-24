@@ -1,9 +1,6 @@
 ---
 title: 'Quang Ninh Museum: Ha Long Bay Travel Guide (4.5★)'
-description: >-
-  Quang Ninh Museum sits on Tran Quoc Nghiem road along Ha Long's waterfront,
-  easily combined with a Ha Long Bay boat trip. 4.5★ (12,331 reviews) — what
-  visitors say, hours, and tips.
+description: Quang Ninh Museum sits on Tran Quoc Nghiem road along Ha Long's waterfront, easily combined with a Ha Long Bay boat trip. 4.5★ (12,331 reviews). What visitors say, hours, and tips.
 country: Vietnam
 region: Ha Long Bay
 category: attraction
@@ -53,12 +50,7 @@ place:
 tags:
   - ha long bay
   - museum
-quickAnswer: >-
-  Quang Ninh Museum sits on Tran Quoc Nghiem road along Ha Long's waterfront,
-  easily combined with a Ha Long Bay boat trip. It's open daily 8am–12pm and
-  1–5pm, and the calmest window is weekday mornings from 8am to 12pm — weekends
-  stay busy all day (9am–5pm). Budget 1–1.5 hours for the collection, plus time
-  to admire the black-glass building itself.
+quickAnswer: Quang Ninh Museum sits on Tran Quoc Nghiem road along Ha Long's waterfront, easily combined with a Ha Long Bay boat trip. It's open daily 8am–12pm and 1–5pm, and the calmest window is weekday mornings from 8am to 12pm. Weekends stay busy all day (9am–5pm). Budget 1–1.5 hours for the collection, plus time to admire the black-glass building itself.
 faq:
   - q: What are the opening hours for Quang Ninh Museum?
     a: >-

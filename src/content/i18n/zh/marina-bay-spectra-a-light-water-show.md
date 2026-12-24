@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: marina-bay-spectra-a-light-water-show
-srcHash: '1ac9cda5d205'
+srcHash: 'e0e390738980'
 title: Spectra 光影水舞秀：滨海湾旅行指南
 description: Spectra 光影水舞秀在滨海湾金沙前方的活动广场上演，评分4.7★（6,167条评价）。这里汇总了游客评价、演出时间和观赏建议。
 quickAnswer: Spectra 光影水舞秀在滨海湾金沙前方的活动广场（Event Plaza）上演。目前每晚8点、9点各有一场，周五和周六晚10点再加演一场，每场约15分钟。乘地铁到海湾舫站（Bayfront，环线和滨海市区线），穿过金沙购物商城就能走到临水的台阶。想抢前排位置，最好提前20–30分钟到场。

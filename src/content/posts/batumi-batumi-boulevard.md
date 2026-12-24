@@ -1,6 +1,6 @@
 ---
 title: "Batumi Boulevard: Travel Guide (4.8★)"
-description: "Batumi Boulevard is the long seafront park along Batumi's Black Sea shore. 4.8★ (15,643 reviews) — what visitors say, hours, and tips."
+description: Batumi Boulevard is the long seafront park along Batumi's Black Sea shore. 4.8★ (15,643 reviews). What visitors say, hours, and tips.
 country: "Georgia"
 region: "Batumi"
 category: "hidden-gem"

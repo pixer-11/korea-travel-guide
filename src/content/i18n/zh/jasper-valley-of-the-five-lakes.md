@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: jasper-valley-of-the-five-lakes
-srcHash: '5eea6995b13d'
+srcHash: 'a3371c478907'
 title: 五湖谷：贾斯珀旅行指南（4.7★）
 description: 五湖谷（Valley of the Five Lakes）位于贾斯珀镇以南的冰原大道（93号公路）旁，是一条起伏平缓的短途环线步道。评分4.7★（114条评价），游客评价、开放时间和实用贴士都在这里。
 quickAnswer: 五湖谷（Valley of the Five Lakes）就在贾斯珀镇以南的冰原大道（93号公路）旁，是一条起伏平缓的短途环线步道。沿途五个小湖，绿与蓝的色调各有微妙差别。走一圈大约需要两小时。清晨或傍晚前往，步道上最清静。出发前别忘了查看加拿大国家公园管理局（Parks Canada）发布的步道状况。

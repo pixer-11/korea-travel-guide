@@ -54,30 +54,15 @@ quickAnswer: >-
   for a portrait artist or a fortune teller.
 faq:
   - q: Is Jackson Square free to visit?
-    a: >-
-      Yes, walking through the park itself is free. The surrounding museums —
-      the Cabildo and the Presbytère — charge admission, and St. Louis Cathedral
-      is free to enter outside of services.
+    a: Yes, walking through the park itself is free. The surrounding museums (the Cabildo and the Presbytère) charge admission, and St. Louis Cathedral is free to enter outside of services.
   - q: What's the quietest time to visit Jackson Square?
-    a: >-
-      Early morning, shortly after the gates open, is calmest — before tour
-      groups and street performers fill the sidewalks and before the midday heat
-      sets in.
+    a: Early morning, shortly after the gates open, is calmest — before tour groups and street performers fill the sidewalks and before the midday heat sets in.
   - q: How do I get to Jackson Square without a car?
-    a: >-
-      It's in the French Quarter at Decatur and St. Peter Streets. Take the RTA
-      Riverfront streetcar to the Toulouse or French Market stop and walk one
-      block inland, or simply walk in from anywhere in the Quarter or CBD.
+    a: It's in the French Quarter at Decatur and St. Peter Streets. Take the RTA Riverfront streetcar to the Toulouse or French Market stop and walk one block inland, or simply walk in from anywhere in the Quarter or CBD.
   - q: How long should I spend at Jackson Square?
-    a: >-
-      Plan on 45 minutes to an hour to see the square and cathedral exterior.
-      Add another hour if you want to tour the Cabildo or Presbytère museums or
-      get a portrait drawn.
+    a: Plan on 45 minutes to an hour to see the square and cathedral exterior. Add another hour if you want to tour the Cabildo or Presbytère museums or get a portrait drawn.
   - q: What's nearby worth combining with a visit?
-    a: >-
-      Café du Monde for beignets is a block away, the Mississippi River Moonwalk
-      is right behind the square, and the French Market stretches along Decatur
-      Street just past the cathedral.
+    a: Café du Monde for beignets is a block away, the Mississippi River Moonwalk is right behind the square, and the French Market stretches along Decatur Street just past the cathedral.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-23'

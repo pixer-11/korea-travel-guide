@@ -1,9 +1,6 @@
 ---
 title: 'Museum Pasifika: Bali Travel Guide (4.6★)'
-description: >-
-  Museum Pasifika Bali sits inside the Nusa Dua tourism complex (BTDC/ITDC area)
-  in Benoa, South Kuta, and is open daily from 10am to 6pm. 4.6★ (859 reviews) —
-  what visitors say, hours, and tips.
+description: Museum Pasifika Bali sits inside the Nusa Dua tourism complex (BTDC/ITDC area) in Benoa, South Kuta, and is open daily from 10am to 6pm. 4.6★ (859 reviews). What visitors say, hours, and tips.
 country: Indonesia
 region: Bali
 category: attraction
@@ -61,36 +58,18 @@ place:
 tags:
   - bali
   - museum
-quickAnswer: >-
-  Museum Pasifika Bali sits inside the Nusa Dua tourism complex (BTDC/ITDC area)
-  in Benoa, South Kuta, and is open daily from 10am to 6pm. It's quietest on
-  weekdays between 5pm and 6pm, or weekend mornings from 10am to 11am — avoid
-  weekend afternoons between 3pm and 5pm when it fills up. Budget 1.5–2 hours to
-  walk its 11 pavilions of Asian-Pacific art.
+quickAnswer: Museum Pasifika Bali sits inside the Nusa Dua tourism complex (BTDC/ITDC area) in Benoa, South Kuta, and is open daily from 10am to 6pm. It's quietest on weekdays between 5pm and 6pm, or weekend mornings from 10am to 11am. Avoid weekend afternoons between 3pm and 5pm when it fills up. Budget 1.5–2 hours to walk its 11 pavilions of Asian-Pacific art.
 faq:
   - q: Where exactly is Museum Pasifika located?
-    a: >-
-      It's inside the BTDC/ITDC tourism complex in Benoa, South Kuta, Badung
-      Regency — walking distance from many Nusa Dua resorts and a short drive
-      from Tanjung Benoa.
+    a: It's inside the BTDC/ITDC tourism complex in Benoa, South Kuta, Badung Regency — walking distance from many Nusa Dua resorts and a short drive from Tanjung Benoa.
   - q: What are the opening hours?
-    a: >-
-      It's open daily, including weekends, from 10:00 AM to 6:00 PM, with no
-      listed weekly closing day.
+    a: It's open daily, including weekends, from 10:00 AM to 6:00 PM, with no listed weekly closing day.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekdays between 5pm and 6pm are the calmest, and weekend mornings from
-      10am to 11am are nearly as quiet. Avoid weekend afternoons between 3pm and
-      5pm, when it's busiest.
+    a: Weekdays between 5pm and 6pm are the calmest, and weekend mornings from 10am to 11am are nearly as quiet. Avoid weekend afternoons between 3pm and 5pm, when it's busiest.
   - q: How long should I plan to spend there?
-    a: >-
-      Most visitors need 1.5 to 2 hours to walk through all 11 pavilions at a
-      comfortable pace.
+    a: Most visitors need 1.5 to 2 hours to walk through all 11 pavilions at a comfortable pace.
   - q: Is it good for kids?
-    a: >-
-      Yes — the editorial description flags it as kid-friendly, with varied art
-      forms, open courtyards, and enough space for children to move between
-      pavilions without feeling cooped up.
+    a: Yes, the editorial description flags it as kid-friendly, with varied art forms, open courtyards, and enough space for children to move between pavilions without feeling cooped up.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-26'

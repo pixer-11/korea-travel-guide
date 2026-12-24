@@ -1,6 +1,6 @@
 ---
 title: 'Erdene Zuu Monastery: Kharkhorin Travel Guide (4.5★)'
-description: Erdene Zuu Monastery sits at the edge of Kharkhorin in Övörkhangai province. 4.5★ (1,190 reviews) — what visitors say, hours, and tips.
+description: Erdene Zuu Monastery sits at the edge of Kharkhorin in Övörkhangai province. 4.5★ (1,190 reviews). What visitors say, hours, and tips.
 country: "Mongolia"
 region: Kharkhorin
 category: "attraction"

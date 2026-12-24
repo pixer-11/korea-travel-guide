@@ -1,6 +1,6 @@
 ---
 title: "Faro de Comercio: Monterrey Travel Guide (4.3★)"
-description: "Faro de Comercio is a slim orange concrete monument on the Macroplaza, at the western edge of Barrio Antiguo in central Monterrey. 4.3★ (123 reviews) — what visitors say, hours, and tips."
+description: Faro de Comercio is a slim orange concrete monument on the Macroplaza, at the western edge of Barrio Antiguo in central Monterrey. 4.3★ (123 reviews). What visitors say, hours, and tips.
 country: "Mexico"
 region: "Monterrey"
 category: "hidden-gem"

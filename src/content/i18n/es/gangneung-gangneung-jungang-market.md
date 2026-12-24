@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: gangneung-gangneung-jungang-market
-srcHash: 'a422a2c827f6'
+srcHash: '92b2c0796375'
 title: 'Mercado Jungang de Gangneung: Guía de viaje (4.0★)'
 description: 'El Mercado Jungang de Gangneung es el principal mercado tradicional del centro de Gangneung, en 21 Geumseong-ro, a unos 20 minutos a pie de la estación de Gangneung (KTX). 4.0★ (17.099 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: El Mercado Jungang de Gangneung es el principal mercado tradicional del centro de Gangneung, en 21 Geumseong-ro, a unos 20 minutos a pie de la estación de Gangneung (KTX). Abre todos los días de 8:00 a 19:00. Conviene ir entre las 8:00 y las 11:00 los días de semana, o entre las 8:00 y las 10:00 los fines de semana, ya que de 11:00 a 19:00 el fin de semana se llena de gente.

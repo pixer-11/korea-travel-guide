@@ -1,9 +1,6 @@
 ---
 title: 'Severinstorburg: Cologne Travel Guide (4.5★)'
-description: >-
-  Severinstorburg is a medieval city gate on Chlodwigplatz in Cologne's
-  Südstadt, at the southern end of Severinstraße. 4.5★ (1,210 reviews) — what
-  visitors say, hours, and tips.
+description: Severinstorburg is a medieval city gate on Chlodwigplatz in Cologne's Südstadt, at the southern end of Severinstraße. 4.5★ (1,210 reviews). What visitors say, hours, and tips.
 country: Germany
 region: Cologne
 category: attraction

@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: barra-maritime-museum
-srcHash: '8fc643106ab8'
+srcHash: '47136a84367c'
 title: '해사박물관: 바라 여행 가이드 (4.3★)'
 description: 해사박물관은 아마 사원과 마주한 바라 해안가, 1 Largo do Pagode da Barra에 있습니다. 평점 4.3★(리뷰 249개)를 받은 이곳의 방문객 후기와 운영 시간, 관람 팁을 정리했습니다.
 quickAnswer: 해사박물관은 바라 해안가의 1 Largo do Pagode da Barra에 있으며, 아마 사원과 마주 보고 있습니다. 화요일은 휴관하고, 나머지 요일에는 매일 오전 10시부터 오후 6시까지 문을 엽니다. 관람에는 1~1.5시간 정도를 잡으시고, 광장 바로 건너편의 아마 사원도 함께 둘러보시기 바랍니다.

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hiroshima-hiroshima-peace-memorial-museum
-srcHash: '7131c8e9d421'
+srcHash: 'b52038af732f'
 title: 'Museo Conmemorativo de la Paz de Hiroshima: guía de viaje (4.6★)'
 description: Reserve entre 90 minutos y dos horas para el Museo Conmemorativo de la Paz de Hiroshima. Se encuentra en el Parque Conmemorativo de la Paz, en el distrito de Naka, a pocos minutos del centro a pie o en tranvía. Tiene una valoración de 4.6★ (31,627 reseñas); aquí encontrará las opiniones de los visitantes, información sobre horarios y algunos consejos.
 quickAnswer: Para recorrer el Museo Conmemorativo de la Paz de Hiroshima conviene reservar entre 90 minutos y dos horas. Se encuentra en el Parque Conmemorativo de la Paz, en el distrito de Naka, y desde el centro se llega con un breve paseo o en tranvía. Si puede, vaya temprano un día laborable. Las exposiciones tienen una enorme carga emocional y merece la pena recorrer con calma el Edificio Este y el Edificio Principal antes de que, hacia el mediodía, los grupos organizados llenen las salas. A pocos minutos a pie están la Cúpula de la Bomba Atómica y el Cenotafio, por lo que resulta fácil completar la visita con ambos.

@@ -1,6 +1,6 @@
 ---
 title: "Coptic Museum: Cairo Travel Guide (4.5★)"
-description: "The Coptic Museum sits on Mari Gerges Street in Old Cairo (Coptic Cairo), a short walk from Mar Girgis metro station on Line 1. 4.5★ (1,707 reviews) — what visitors say, hours, and tips."
+description: The Coptic Museum sits on Mari Gerges Street in Old Cairo (Coptic Cairo), a short walk from Mar Girgis metro station on Line 1. 4.5★ (1,707 reviews). What visitors say, hours, and tips.
 country: "Egypt"
 region: "Cairo"
 category: "hidden-gem"

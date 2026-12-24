@@ -1,10 +1,6 @@
 ---
 title: 'Notre-Dame Cathedral of Paris: Travel Guide'
-description: >-
-  Notre-Dame reopened to visitors in December 2024 after the 2019 fire and
-  restoration, and it's once again one of the most-visited sights in Paris — so
-  aim for the doors right at opening (7:50am weekdays, 8:15am weekends) or, on
-  Thursdays, take advantage of the extended 10pm hours.
+description: Notre-Dame reopened to visitors in December 2024 after the 2019 fire and restoration, and it's once again one of the most-visited sights in Paris, so aim for the doors right at opening (7:50am weekdays, 8:15am weekends) or, on Thursdays, take advantage of the extended 10pm hours.
 country: France
 region: Paris
 category: attraction
@@ -66,42 +62,18 @@ place:
 tags:
   - paris
   - Notre-Dame Cathedral
-quickAnswer: >-
-  Notre-Dame reopened to visitors in December 2024 after the 2019 fire and
-  restoration, and it's once again one of the most-visited sights in Paris — so
-  aim for the doors right at opening (7:50am weekdays, 8:15am weekends) or, on
-  Thursdays, take advantage of the extended 10pm hours. Weekend mornings between
-  8:15am and 10am are the calmest window; avoid 11am–6pm on Saturdays and
-  Sundays when queues stretch across the parvis. Entry to the nave is free, and
-  you'll want 45 minutes to an hour inside plus time to circle the exterior.
+quickAnswer: Notre-Dame reopened to visitors in December 2024 after the 2019 fire and restoration, and it's once again one of the most-visited sights in Paris, so aim for the doors right at opening (7:50am weekdays, 8:15am weekends) or, on Thursdays, take advantage of the extended 10pm hours. Weekend mornings between 8:15am and 10am are the calmest window; avoid 11am–6pm on Saturdays and Sundays when queues stretch across the parvis. Entry to the nave is free, and you'll want 45 minutes to an hour inside plus time to circle the exterior.
 faq:
   - q: Do I need to book tickets in advance?
-    a: >-
-      No advance booking is required for general visits — entry to the nave is
-      free and works on a walk-in queue basis. Special access (towers, treasury)
-      may have separate arrangements, so check the official Notre-Dame website
-      before you go.
+    a: No advance booking is required for general visits. Entry to the nave is free and works on a walk-in queue basis. Special access (towers, treasury) may have separate arrangements, so check the official Notre-Dame website before you go.
   - q: What's the quietest time to visit?
-    a: >-
-      On weekdays it stays relatively calm all day, from opening at 7:50am until
-      closing (7pm, or 10pm on Thursdays). On weekends the only real quiet
-      window is 8:15am–10am, right after opening — after 11am, queues build
-      until around 6pm.
+    a: On weekdays it stays relatively calm all day, from opening at 7:50am until closing (7pm, or 10pm on Thursdays). On weekends the only real quiet window is 8:15am–10am, right after opening — after 11am, queues build until around 6pm.
   - q: How long should I plan for the visit?
-    a: >-
-      Budget 45 minutes to an hour for the interior, plus extra time to walk the
-      exterior and see the flying buttresses from Square Jean XXIII behind the
-      apse.
+    a: Budget 45 minutes to an hour for the interior, plus extra time to walk the exterior and see the flying buttresses from Square Jean XXIII behind the apse.
   - q: What's the closest metro station?
-    a: >-
-      Cité station on Line 4 is closest, a short walk across the Pont au Double.
-      Saint-Michel–Notre-Dame (Line 4 and RER B/C) is another good option from
-      the Left Bank.
+    a: Cité station on Line 4 is closest, a short walk across the Pont au Double. Saint-Michel–Notre-Dame (Line 4 and RER B/C) is another good option from the Left Bank.
   - q: Is Notre-Dame fully open after the restoration?
-    a: >-
-      Yes, the cathedral reopened to the public in December 2024 following the
-      restoration after the 2019 fire. Interior areas may still see occasional
-      adjustments, so it's worth confirming current hours before visiting.
+    a: Yes, the cathedral reopened to the public in December 2024 following the restoration after the 2019 fire. Interior areas may still see occasional adjustments, so it's worth confirming current hours before visiting.
 aiGenerated: true
 draft: false
 updatedDate: '2026-10-27'

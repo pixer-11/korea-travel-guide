@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: sunshine-coast-sea-life-sunshine-coast-aquarium
-srcHash: 'a17fe6de430b'
+srcHash: 'b12c2b15faa8'
 title: 씨라이프 선샤인 코스트 아쿠아리움 여행 가이드 (4.3★)
 description: 물루라바 더 워프의 파킨 퍼레이드에 자리한 씨라이프 선샤인 코스트 아쿠아리움은 물룰라 강 하구 바로 옆에 있으며, 물루라바 해변까지 걸어서 금방입니다. 평점 4.3★(리뷰 7,654개)를 받은 이곳의 방문객 후기와 운영 시간, 알아 두면 좋은 팁을 정리했습니다.
 quickAnswer: 씨라이프 선샤인 코스트 아쿠아리움(SEA LIFE Sunshine Coast Aquarium)은 물루라바(Mooloolaba) 더 워프(The Wharf)의 파킨 퍼레이드(Parkyn Parade)에 있습니다. 물룰라 강(Mooloolah River) 하구와 맞닿아 있고, 물루라바 해변에서도 조금만 걸으면 닿습니다. 상어 터널과 물개 공연, 터치 풀까지 둘러보려면 2~3시간은 잡아 두시는 것이 좋습니다. 매일 달라지는 설명회 일정과 현재 운영 시간은 방문 전에 씨라이프 공식 웹사이트에서 꼭 확인하시기 바랍니다.

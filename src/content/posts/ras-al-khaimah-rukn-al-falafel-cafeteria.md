@@ -69,31 +69,15 @@ quickAnswer: >-
   falafel batches and shortest wait.
 faq:
   - q: How do I get to Rukn Al Falafel Cafeteria without a car?
-    a: >-
-      Use a taxi or ride-hailing app and search the Plus Code QWRW+G3C, Sidrow,
-      Ras Al Khaimah — there's no metro in RAK, and the cafeteria isn't on a
-      major named street, so GPS coordinates work better than a street address.
+    a: Use a taxi or ride-hailing app and search the Plus Code QWRW+G3C, Sidrow, Ras Al Khaimah. There's no metro in RAK, and the cafeteria isn't on a major named street, so GPS coordinates work better than a street address.
   - q: How much does a meal cost?
-    a: >-
-      It's budget-friendly (price level 2), typically a low-cost stop — a
-      falafel sandwich or shawarma plus a drink usually comes to a modest total,
-      well below hotel restaurant prices. Exact prices can shift, so treat any
-      figure as approximate.
+    a: It's budget-friendly (price level 2), typically a low-cost stop — a falafel sandwich or shawarma plus a drink usually comes to a modest total, well below hotel restaurant prices. Exact prices can shift, so treat any figure as approximate.
   - q: What's the best dish to order?
-    a: >-
-      Start with the falafel sandwich, freshly fried and served in khubz with
-      tahini and salad. Shawarma (chicken or beef) and hummus or moutabal are
-      the other reliable picks.
+    a: Start with the falafel sandwich, freshly fried and served in khubz with tahini and salad. Shawarma (chicken or beef) and hummus or moutabal are the other reliable picks.
   - q: What's the best time to visit?
-    a: >-
-      Late morning to early afternoon (around 11am–2pm) for the freshest falafel
-      and quickest counter turnover, or early evening once the day cools down.
-      Avoid the midday Friday prayer-time lull.
+    a: Late morning to early afternoon (around 11am–2pm) for the freshest falafel and quickest counter turnover, or early evening once the day cools down. Avoid the midday Friday prayer-time lull.
   - q: How long should I plan to spend there?
-    a: >-
-      It's a quick-service cafeteria, not a sit-down restaurant — 20 to 30
-      minutes is enough to order, eat, and move on, making it easy to combine
-      with a Corniche walk or a visit to RAK's old fort museum.
+    a: It's a quick-service cafeteria, not a sit-down restaurant. 20 to 30 minutes is enough to order, eat, and move on, making it easy to combine with a Corniche walk or a visit to RAK's old fort museum.
 aiGenerated: true
 draft: false
 photoless: true

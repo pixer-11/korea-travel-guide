@@ -1,10 +1,6 @@
 ---
 title: 'Parc Borély: Marseille Travel Guide (4.5★)'
-description: >-
-  Parc Borély sits south of the city center in Marseille's 8th arrondissement,
-  between the Prado beaches and the Huveaune river, and it's free to enter daily
-  from 6:30am to 9pm. 4.5★ (14,300 reviews) — what visitors say, hours, and
-  tips.
+description: Parc Borély sits south of the city center in Marseille's 8th arrondissement, between the Prado beaches and the Huveaune river, and it's free to enter daily from 6:30am to 9pm. 4.5★ (14,300 reviews). What visitors say, hours, and tips.
 country: France
 region: Marseille
 category: attraction

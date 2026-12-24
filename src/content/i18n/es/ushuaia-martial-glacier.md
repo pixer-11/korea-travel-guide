@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: ushuaia-martial-glacier
-srcHash: 'd93bd8681766'
+srcHash: '283e6386ca93'
 title: 'Glaciar Martial: guía de viaje de Ushuaia (4.8★)'
 description: 'En la ladera que domina Ushuaia (Argentina) se encuentra el glaciar Martial. Desde el centro, un breve trayecto en taxi lleva hasta el inicio del sendero. Valoración de 4.8★ (3,480 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: 'En la ladera que domina Ushuaia (Argentina) se encuentra el glaciar Martial. Desde el centro, un breve trayecto en taxi lleva hasta el punto donde arranca la caminata. Conviene reservar media jornada: la mayoría de los visitantes tarda unas 2–3 horas en subir por el valle hasta el mirador del glaciar y volver, y a medida que se asciende el canal Beagle va apareciendo a sus espaldas.'

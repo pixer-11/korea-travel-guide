@@ -1,8 +1,6 @@
 ---
 title: 'Cloud Gate: Chicago Travel Guide'
-description: >-
-  Cloud Gate — universally nicknamed \"The Bean\" — sits in AT&T Plaza at the
-  northwest corner of Millennium Park, 201 E Randolph St.
+description: Cloud Gate (universally nicknamed \"The Bean\") sits in AT&T Plaza at the northwest corner of Millennium Park, 201 E Randolph St.
 country: United States
 region: Chicago
 category: attraction
@@ -33,12 +31,7 @@ place:
 tags:
   - chicago
   - Millennium Park Cloud Gate
-quickAnswer: >-
-  Cloud Gate — universally nicknamed "The Bean" — sits in AT&T Plaza at the
-  northwest corner of Millennium Park, 201 E Randolph St. It's free, open 24
-  hours, and best visited early morning or after sunset to avoid crowds; give it
-  20–30 minutes, longer if you want photos under the "omphalos" concave
-  underside.
+quickAnswer: Cloud Gate (universally nicknamed "The Bean") sits in AT&T Plaza at the northwest corner of Millennium Park, 201 E Randolph St. It's free, open 24 hours, and best visited early morning or after sunset to avoid crowds; give it 20–30 minutes, longer if you want photos under the "omphalos" concave underside.
 faq:
   - q: Is there an admission fee for Cloud Gate?
     a: >-

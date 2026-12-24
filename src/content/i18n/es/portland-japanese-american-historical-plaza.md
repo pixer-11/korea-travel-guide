@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: portland-japanese-american-historical-plaza
-srcHash: '8945cbb6bb9f'
+srcHash: '42a85a4107be'
 title: 'Plaza Histórica Japonesa Estadounidense: guía de viaje de Portland'
 description: 'En el extremo norte del Tom McCall Waterfront Park, a orillas del río Willamette y junto al puente Steel, se encuentra la Plaza Histórica Japonesa Estadounidense de Portland. 4.6★ (258 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: La Plaza Histórica Japonesa Estadounidense (Japanese American Historical Plaza) de Portland se encuentra en el extremo norte del Tom McCall Waterfront Park, a orillas del río Willamette y cerca del puente Steel (Steel Bridge). Este espacio público al aire libre abre todos los días de 5am a medianoche. Suele haber más tranquilidad de 7am a 11am entre semana, de 7am a 9am los fines de semana y de nuevo de 10pm a 11pm, aunque conviene evitar los fines de semana de 11am a 8pm. Si quiere ver los cerezos en flor, vaya a finales de marzo o principios de abril.

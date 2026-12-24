@@ -1,10 +1,6 @@
 ---
 title: 'Hurghada Grand Aquarium: Travel Guide (4.1★)'
-description: >-
-  Hurghada Grand Aquarium sits on Villages Road in Hurghada, the long hotel
-  strip along the Red Sea coast, and combines marine and freshwater tanks, an
-  underwater tunnel, a Bedouin life exhibit, a small zoo and a restaurant. 4.1★
-  (12,500 reviews) — what visitors say, hours, and tips.
+description: Hurghada Grand Aquarium sits on Villages Road in Hurghada, the long hotel strip along the Red Sea coast, and combines marine and freshwater tanks, an underwater tunnel, a Bedouin life exhibit, a small zoo and a restaurant. 4.1★ (12,500 reviews). What visitors say, hours, and tips.
 country: Egypt
 region: Hurghada
 category: attraction

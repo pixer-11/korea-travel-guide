@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: strasbourg-grande-ile-de-strasbourg
-srcHash: '0440f9b8607e'
+srcHash: '2fa0d5d44e55'
 title: 'Grande-Île de Estrasburgo: guía de viaje (4.7★)'
 description: 'En el corazón de Estrasburgo (Francia), la Grande-Île es una isla rodeada por el río Ill y el canal del Fossé du Faux-Rempart. Reúne la catedral, la Petite France y el Palacio Rohan, y se recorre de un extremo a otro en unos 20 minutos a pie. 4.7★ (1,180 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: 'En el corazón de Estrasburgo (Francia), la Grande-Île es una isla rodeada por el río Ill y el canal del Fossé du Faux-Rempart. En ella se concentran la catedral, la Petite France y el Palacio Rohan, y bastan unos 20 minutos a pie para cruzarla de punta a punta. Como se trata de un barrio público, puede recorrerse a cualquier hora. Conviene dedicarle al menos un día entero: empiece temprano por la catedral y deje la Petite France para la tarde.'

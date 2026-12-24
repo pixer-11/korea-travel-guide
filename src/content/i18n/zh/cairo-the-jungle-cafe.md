@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: cairo-the-jungle-cafe
-srcHash: '92bb206a51cc'
+srcHash: 'd07c305b1bfd'
 title: 丛林咖啡馆（The Jungle café）：开罗旅行指南（4.4★）
 description: 丛林咖啡馆（The Jungle café）是开罗市中心艾兹贝基亚区一家价格亲民的咖啡店，地址为埃马德丁街（Emad El-Deen Street）7号，从地铁1号线奥拉比站（Orabi）步行即可到达。评分4.4★（942条评价），本文汇总游客评价、营业时间和实用贴士。
 quickAnswer: 丛林咖啡馆（The Jungle café）位于开罗市中心艾兹贝基亚区埃马德丁街（Emad El-Deen Street）7号，是一家价格亲民的咖啡店，从地铁1号线奥拉比站（Orabi）步行过去不远。目前除周五外每天上午9点营业至午夜，周五则中午才开门。上午9点至下午1点通常最清静；想找张安静的桌子，就别挑周末晚上8点到11点去。

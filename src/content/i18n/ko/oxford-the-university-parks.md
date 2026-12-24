@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: oxford-the-university-parks
-srcHash: '27adcfbd3cc3'
+srcHash: '5d2d2238891d'
 title: '유니버시티 파크스: 옥스퍼드 여행 가이드 (4.7★)'
 description: 옥스퍼드의 유니버시티 파크스(The University Parks)는 사우스 파크스 로드(South Parks Road)에 자리한 70에이커 규모의 강변 공원으로, 시내 중심에서 북동쪽으로 조금만 걸으면 닿는 자연사 박물관 바로 뒤편에 있습니다. 1,829개의 리뷰에서 4.7★를 받은 이곳의 방문객 후기와 개방 시간, 알아 두면 좋은 팁을 정리했습니다.
 quickAnswer: 옥스퍼드의 유니버시티 파크스(The University Parks)는 사우스 파크스 로드(South Parks Road)에 펼쳐진 70에이커의 강변 공원입니다. 시내 중심에서 북동쪽으로 조금만 걸으면 나오며, 자연사 박물관 바로 뒤편에 있습니다. 처웰강(River Cherwell)까지 한 바퀴 돌고 크리켓 경기장과 정원 화단까지 둘러보려면 한두 시간쯤 잡으시면 됩니다. 해가 지면 문을 잠그고 폐장 시간도 계절마다 달라지니, 출발 전에 입구 게시판을 꼭 확인하시기 바랍니다.

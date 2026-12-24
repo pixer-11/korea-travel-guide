@@ -1,10 +1,6 @@
 ---
 title: 'Hollywood Road Park: Sheung Wan Travel Guide (4.0★)'
-description: >-
-  Hollywood Road Park is a small, terraced pocket of calm just below Man Mo
-  Temple in Sheung Wan, built around ornamental ponds, a red-columned Chinese
-  pavilion and a traditional moon gate. 4.0★ (853 reviews) — what visitors say,
-  hours, and tips.
+description: Hollywood Road Park is a small, terraced pocket of calm just below Man Mo Temple in Sheung Wan, built around ornamental ponds, a red-columned Chinese pavilion and a traditional moon gate. 4.0★ (853 reviews). What visitors say, hours, and tips.
 country: Hong Kong
 region: Sheung Wan
 category: attraction
@@ -71,13 +67,7 @@ place:
 tags:
   - sheung wan
   - top attraction
-quickAnswer: >-
-  Hollywood Road Park is a small, terraced pocket of calm just below Man Mo
-  Temple in Sheung Wan, built around ornamental ponds, a red-columned Chinese
-  pavilion and a traditional moon gate. It's open 24 hours, and quietest between
-  7am and 8am — weekdays or weekends — before the tai chi crowd and weekend
-  visitors arrive by mid-morning. Give it 20-30 minutes on your way between Man
-  Mo Temple and the Sheung Wan antique shops.
+quickAnswer: Hollywood Road Park is a small, terraced pocket of calm just below Man Mo Temple in Sheung Wan, built around ornamental ponds, a red-columned Chinese pavilion and a traditional moon gate. It's open 24 hours, and quietest between 7am and 8am (weekdays or weekends) before the tai chi crowd and weekend visitors arrive by mid-morning. Give it 20-30 minutes on your way between Man Mo Temple and the Sheung Wan antique shops.
 faq:
   - q: How do I get to Hollywood Road Park?
     a: >-

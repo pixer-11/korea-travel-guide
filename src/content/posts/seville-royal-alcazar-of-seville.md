@@ -1,10 +1,6 @@
 ---
 title: 'Royal Alcázar of Seville: Travel Guide'
-description: >-
-  The Royal Alcázar of Seville is a still-functioning royal palace in the Casco
-  Antiguo, prized for its Mudéjar palace rooms, tiled courtyards, and sprawling
-  gardens — plan 2.5–3 hours and book timed-entry tickets online well in
-  advance, since it regularly sells out.
+description: The Royal Alcázar of Seville is a still-functioning royal palace in the Casco Antiguo, prized for its Mudéjar palace rooms, tiled courtyards, and sprawling gardens. Plan 2.5–3 hours and book timed-entry tickets online well in advance, since it regularly sells out.
 country: Spain
 region: Seville
 category: attraction
@@ -46,37 +42,18 @@ place:
 tags:
   - seville
   - Royal Alcazar of Seville
-quickAnswer: >-
-  The Royal Alcázar of Seville is a still-functioning royal palace in the Casco
-  Antiguo, prized for its Mudéjar palace rooms, tiled courtyards, and sprawling
-  gardens — plan 2.5–3 hours and book timed-entry tickets online well in
-  advance, since it regularly sells out. Go right at opening (usually 9:30am) to
-  beat both heat and crowds, and pair the visit with the adjacent Seville
-  Cathedral and Giralda, a two-minute walk away.
+quickAnswer: The Royal Alcázar of Seville is a still-functioning royal palace in the Casco Antiguo, prized for its Mudéjar palace rooms, tiled courtyards, and sprawling gardens. Plan 2.5–3 hours and book timed-entry tickets online well in advance, since it regularly sells out. Go right at opening (usually 9:30am) to beat both heat and crowds, and pair the visit with the adjacent Seville Cathedral and Giralda, a two-minute walk away.
 faq:
   - q: Do I need to book tickets in advance?
-    a: >-
-      Yes — book online with a timed entry slot. Walk-up availability is
-      unreliable, and tickets frequently sell out days in advance during spring
-      and fall.
+    a: Yes, book online with a timed entry slot. Walk-up availability is unreliable, and tickets frequently sell out days in advance during spring and fall.
   - q: How long should I plan to spend there?
-    a: >-
-      Budget 2.5 to 3 hours for the palace rooms and gardens; add extra time if
-      you're touring the optional Royal Apartments or lingering in the gardens.
+    a: Budget 2.5 to 3 hours for the palace rooms and gardens; add extra time if you're touring the optional Royal Apartments or lingering in the gardens.
   - q: What's the nearest way to get there without a car?
-    a: >-
-      The Archivo de Indias tram stop (T1 line) is about a 3-minute walk. Most
-      visitors simply walk from the Casco Antiguo or Barrio Santa Cruz, since
-      the entrance is on Plaza del Triunfo next to the Cathedral.
+    a: The Archivo de Indias tram stop (T1 line) is about a 3-minute walk. Most visitors simply walk from the Casco Antiguo or Barrio Santa Cruz, since the entrance is on Plaza del Triunfo next to the Cathedral.
   - q: What's the best time of day and year to visit?
-    a: >-
-      Aim for an opening time slot (around 9:30am) to avoid heat and crowds, and
-      visit in March–May or October–November for the mildest weather.
+    a: Aim for an opening time slot (around 9:30am) to avoid heat and crowds, and visit in March–May or October–November for the mildest weather.
   - q: Can I combine it with other sights nearby?
-    a: >-
-      Yes — Seville Cathedral and the Giralda tower are steps away on the same
-      plaza, and the historic Barrio Santa Cruz neighborhood borders the palace,
-      making it easy to build a half-day loop.
+    a: Yes, Seville Cathedral and the Giralda tower are steps away on the same plaza, and the historic Barrio Santa Cruz neighborhood borders the palace, making it easy to build a half-day loop.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-17'

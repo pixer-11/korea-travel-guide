@@ -1,10 +1,6 @@
 ---
 title: 'Tianmenshan Temple: Zhangjiajie Travel Guide (4.4★)'
-description: >-
-  Tianmenshan Temple sits just below the summit plateau of Tianmen Mountain in
-  Zhangjiajie, a short walk from the cable car's upper station and the
-  Cliff-Hanging Walkway. 4.4★ (165 reviews) — what visitors say, hours, and
-  tips.
+description: Tianmenshan Temple sits just below the summit plateau of Tianmen Mountain in Zhangjiajie, a short walk from the cable car's upper station and the Cliff-Hanging Walkway. 4.4★ (165 reviews). What visitors say, hours, and tips.
 country: China
 region: Zhangjiajie
 category: attraction

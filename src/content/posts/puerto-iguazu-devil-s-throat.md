@@ -1,6 +1,6 @@
 ---
 title: "Devil's Throat: Puerto Iguazu Travel Guide (4.9★)"
-description: "Devil's Throat (Garganta del Diablo) is the largest drop of Iguazú Falls. 4.9★ (662 reviews) — what visitors say, hours, and tips."
+description: Devil's Throat (Garganta del Diablo) is the largest drop of Iguazú Falls. 4.9★ (662 reviews). What visitors say, hours, and tips.
 country: "Argentina"
 region: "Puerto Iguazu"
 category: "attraction"

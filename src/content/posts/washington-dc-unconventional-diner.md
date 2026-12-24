@@ -1,9 +1,6 @@
 ---
 title: 'Unconventional Diner: Where to Eat in Washington DC (4.7★)'
-description: >-
-  Unconventional Diner sits on 9th Street NW in Shaw, serving upscale comfort
-  food from 7am to 10pm daily. 4.7★ (9,902 reviews) — what visitors say, hours,
-  and tips.
+description: Unconventional Diner sits on 9th Street NW in Shaw, serving upscale comfort food from 7am to 10pm daily. 4.7★ (9,902 reviews). What visitors say, hours, and tips.
 country: United States
 region: Washington DC
 category: restaurant

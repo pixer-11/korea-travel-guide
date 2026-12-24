@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: canberra-mount-ainslie-lookout
-srcHash: '0e94aa9306f8'
+srcHash: '9a2106973293'
 title: 'Mirador del monte Ainslie (Mount Ainslie Lookout): guía de viaje de Canberra (4.7★)'
 description: El mirador del monte Ainslie es el punto panorámico más conocido de Canberra. Se sube en coche por Mount Ainslie Drive, que termina en un aparcamiento junto a la cumbre, o a pie por el Kokoda Track Memorial Walk, que parte de detrás del Australian War Memorial. Con una valoración de 4.7★ (5,847 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
 quickAnswer: El mirador del monte Ainslie (Mount Ainslie Lookout) es el punto panorámico más conocido de Canberra. Puede llegar en coche por Mount Ainslie Drive, que desemboca en un aparcamiento situado en la misma cumbre, o a pie por el Kokoda Track Memorial Walk, que arranca detrás del Australian War Memorial. Los mejores momentos son el amanecer y el atardecer, cuando la perspectiva que baja en línea recta por Anzac Parade hasta Parliament House se ve con mayor nitidez. En coche bastan 30 minutos; si sube y baja andando, calcule unas dos horas.

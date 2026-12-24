@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: cusco-vinicunca-rainbow-mountain
-srcHash: 'cfda6ea55695'
+srcHash: '69c0072197ff'
 title: 彩虹山（Vinicunca）：库斯科旅行指南（4.8★）
 description: 彩虹山（Vinicunca）位于比尔卡诺塔山脉（Cordillera de Vilcanota），从库斯科往东南驱车约三小时可达。评分4.8★（1,913条评价），本文汇总游客评价、开放时间和实用贴士。
 quickAnswer: 彩虹山（Vinicunca）位于比尔卡诺塔山脉（Cordillera de Vilcanota），从库斯科往东南驱车约三小时可达。游览要花上一整天：天亮前从库斯科出发，最后徒步约5公里，登上海拔5,000米出头的山脊顶端。建议旱季（5月至9月）前往，出发前至少在库斯科待两天，让身体适应高海拔。

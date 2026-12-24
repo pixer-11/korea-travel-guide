@@ -1,9 +1,6 @@
 ---
 title: 'Gamcheon Culture Village: Busan Travel Guide'
-description: >-
-  Gamcheon Culture Village is a hillside neighborhood of pastel-colored houses,
-  murals, and small galleries in Busan's Saha-gu district — best reached by taxi
-  or bus from Toseong Station (Line 1, Exit 6).
+description: Gamcheon Culture Village is a hillside neighborhood of pastel-colored houses, murals, and small galleries in Busan's Saha-gu district, best reached by taxi or bus from Toseong Station (Line 1, Exit 6).
 country: South Korea
 region: Busan
 category: hidden-gem
@@ -44,38 +41,18 @@ place:
 tags:
   - busan
   - hidden gem
-quickAnswer: >-
-  Gamcheon Culture Village is a hillside neighborhood of pastel-colored houses,
-  murals, and small galleries in Busan's Saha-gu district — best reached by taxi
-  or bus from Toseong Station (Line 1, Exit 6). Plan on 2–3 hours to wander the
-  stairways, pick up a stamp map at the information center, and catch photos of
-  the terraced rooftops in soft morning or late-afternoon light. It's a
-  well-visited, camera-friendly attraction, so go early or on a weekday to avoid
-  the busiest crowds.
+quickAnswer: Gamcheon Culture Village is a hillside neighborhood of pastel-colored houses, murals, and small galleries in Busan's Saha-gu district, best reached by taxi or bus from Toseong Station (Line 1, Exit 6). Plan on 2–3 hours to wander the stairways, pick up a stamp map at the information center, and catch photos of the terraced rooftops in soft morning or late-afternoon light. It's a well-visited, camera-friendly attraction, so go early or on a weekday to avoid the busiest crowds.
 faq:
   - q: How do I get to Gamcheon Culture Village without a car?
-    a: >-
-      Take Busan Metro Line 1 to Toseong Station, use Exit 6, then catch a short
-      taxi or the local village bus/shuttle up the hill — it's too steep and far
-      to comfortably walk from the station.
+    a: Take Busan Metro Line 1 to Toseong Station, use Exit 6, then catch a short taxi or the local village bus/shuttle up the hill. It's too steep and far to comfortably walk from the station.
   - q: Is there an entrance fee?
-    a: >-
-      The village itself is free to walk through since it's a residential
-      neighborhood; only specific small galleries or museum spaces inside may
-      charge a small admission or request a donation.
+    a: The village itself is free to walk through since it's a residential neighborhood; only specific small galleries or museum spaces inside may charge a small admission or request a donation.
   - q: How much time should I budget?
-    a: >-
-      Plan on 2–3 hours to follow the stamp map and see the main mural spots and
-      viewpoints; photographers or slow explorers can spend 4+ hours.
+    a: Plan on 2–3 hours to follow the stamp map and see the main mural spots and viewpoints; photographers or slow explorers can spend 4+ hours.
   - q: When is it least crowded?
-    a: >-
-      Weekday mornings right after opening, or roughly 90 minutes before sunset,
-      are calmest. Weekends and Korean public holidays are the busiest.
+    a: Weekday mornings right after opening, or roughly 90 minutes before sunset, are calmest. Weekends and Korean public holidays are the busiest.
   - q: What else is nearby?
-    a: >-
-      Jagalchi Fish Market and Nampo-dong's shopping streets are about 15–20
-      minutes away by taxi, and Songdo Beach with its coastal skywalk is a bit
-      further along the coast.
+    a: Jagalchi Fish Market and Nampo-dong's shopping streets are about 15–20 minutes away by taxi, and Songdo Beach with its coastal skywalk is a bit further along the coast.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-29'

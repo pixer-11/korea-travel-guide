@@ -1,10 +1,6 @@
 ---
 title: 'Sitio arqueológico Pinkuylluna: Ollantaytambo Travel Guide'
-description: >-
-  Sitio arqueológico Pinkuylluna is the Inca storehouse ruin on the mountain
-  right above Ollantaytambo town, reached by a steep stone path that starts off
-  Calle Lares near the main plaza. 4.7★ (862 reviews) — what visitors say,
-  hours, and tips.
+description: Sitio arqueológico Pinkuylluna is the Inca storehouse ruin on the mountain right above Ollantaytambo town, reached by a steep stone path that starts off Calle Lares near the main plaza. 4.7★ (862 reviews). What visitors say, hours, and tips.
 country: Peru
 region: Ollantaytambo
 category: attraction

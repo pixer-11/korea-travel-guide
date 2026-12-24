@@ -1,6 +1,6 @@
 ---
 title: 'Bartolomeo: Milan Travel Guide'
-description: 'Bartolomeo in Milan, Italy — a new/trending spot: what it is, where it is, and how to visit.'
+description: Bartolomeo is a new all-day café-bar on Via Bartolomeo Eustachi, in the quieter grid east of Piazza Lima, built to carry you from breakfast espresso through evening drinks without a single change of scene.
 country: Italy
 region: Milan
 category: trendy
@@ -20,7 +20,7 @@ faq:
   - q: Do I need a reservation?
     a: It's a new and popular opening, so it's worth checking whether they take bookings for evening drinks, especially on warm-weather nights. Confirm directly before you go.
   - q: How do I get there?
-    a: Search Via Bartolomeo Eustachi in a map app from wherever you're staying — the area is well connected to central Milan, Porta Venezia and Loreto by public transport.
+    a: Search Via Bartolomeo Eustachi in a map app from wherever you're staying. The area is well connected to central Milan, Porta Venezia and Loreto by public transport.
 aiGenerated: true
 draft: true
 ---

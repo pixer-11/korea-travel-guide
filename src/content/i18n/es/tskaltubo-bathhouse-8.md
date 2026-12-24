@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tskaltubo-bathhouse-8
-srcHash: '6066e3dceed7'
+srcHash: '33c8cf2eaf12'
 title: 'Baño 8: guía de viaje de Tskaltubo (4.8★)'
 description: El Baño 8 es un edificio termal de la época soviética, hoy en desuso, situado en Tskaltubo, la antigua ciudad balneario de aguas radónicas a unos 10 km al noroeste de Kutaisi, en el oeste de Georgia. Con una valoración de 4.8★ (150 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
 quickAnswer: En Tskaltubo, la antigua ciudad balneario de aguas radónicas situada a unos 10 km al noroeste de Kutaisi, en el oeste de Georgia, se alza el Baño 8, un edificio termal de la época soviética que hoy está en desuso. Según Google, permanece abierto las 24 horas. Los fines de semana, la franja más tranquila es de 7am a 9am; conviene evitar llegar entre la 1pm y las 10pm, cuando suelen concentrarse visitantes y fotógrafos.

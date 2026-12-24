@@ -1,9 +1,6 @@
 ---
 title: 'Jiufen Qingyun temple: Travel Guide (4.7★)'
-description: >-
-  Qingyun Temple sits above Jiufen's old town on Biner Road, a short uphill walk
-  from the main Shuqi Road shopping lane, and it stays open daily from 7am to
-  5:30pm. 4.7★ (879 reviews) — what visitors say, hours, and tips.
+description: Qingyun Temple sits above Jiufen's old town on Biner Road, a short uphill walk from the main Shuqi Road shopping lane, and it stays open daily from 7am to 5:30pm. 4.7★ (879 reviews). What visitors say, hours, and tips.
 country: Taiwan
 region: Jiufen
 category: attraction

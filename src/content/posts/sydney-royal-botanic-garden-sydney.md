@@ -1,6 +1,6 @@
 ---
 title: "Royal Botanic Garden: Sydney Travel Guide (4.7★)"
-description: "Royal Botanic Garden Sydney covers the harbour foreshore of Farm Cove, between the Sydney Opera House and Mrs Macquaries Point in central Sydney, and is open daily from 7am to 5pm. 4.7★ (25,525 reviews) — what visitors say, hours, and tips."
+description: Royal Botanic Garden Sydney covers the harbour foreshore of Farm Cove, between the Sydney Opera House and Mrs Macquaries Point in central Sydney, and is open daily from 7am to 5pm. 4.7★ (25,525 reviews). What visitors say, hours, and tips.
 country: "Australia"
 region: "Sydney"
 category: "attraction"

@@ -1,10 +1,6 @@
 ---
 title: 'Shitennō-ji: Osaka Travel Guide (4.4★)'
-description: >-
-  Shitennō-ji in Tennoji Ward is one of Japan's oldest officially administered
-  temples, founded in 593 by Prince Shōtoku, with a rebuilt five-story pagoda
-  you can still climb. 4.4★ (13,302 reviews) — what visitors say, hours, and
-  tips.
+description: Shitennō-ji in Tennoji Ward is one of Japan's oldest officially administered temples, founded in 593 by Prince Shōtoku, with a rebuilt five-story pagoda you can still climb. 4.4★ (13,302 reviews). What visitors say, hours, and tips.
 country: Japan
 region: Osaka
 category: attraction

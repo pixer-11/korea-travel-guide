@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: labuan-bajo-la-moringa-labuan-bajo
-srcHash: '8d42f597ea7e'
+srcHash: '909078b7641f'
 title: 'La Moringa: dónde comer en Labuan Bajo (4.8★)'
 description: La Moringa es un restaurante informal pero cuidado, bien valorado, ubicado en Jl. Trans Flores, en Labuan Bajo, ideal para una cena relajada de platos indonesios e internacionales tras una excursión de un día al Parque Nacional de Komodo.
 quickAnswer: La Moringa es un restaurante informal pero cuidado, bien valorado, ubicado en Jl. Trans Flores, en Labuan Bajo, ideal para una cena relajada de platos indonesios e internacionales tras una excursión de un día al Parque Nacional de Komodo. Con una calificación de 4.9 sobre más de 2.300 reseñas y precios de rango medio, es una opción segura y satisfactoria. Conviene ir temprano por la noche (antes de las 19:00) o reservar con antelación para evitar esperas, ya que es un lugar popular tanto entre viajeros como entre grupos turísticos que pasan por la ciudad.

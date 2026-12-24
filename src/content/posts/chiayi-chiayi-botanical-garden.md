@@ -1,10 +1,6 @@
 ---
 title: 'Chiayi Botanical Garden: Travel Guide (4.6★)'
-description: >-
-  Chiayi Botanical Garden sits on the eastern edge of Chiayi City, in East
-  District near Dongchuan Village, and it's open 24 hours every day with no
-  admission gate to worry about. 4.6★ (1,343 reviews) — what visitors say,
-  hours, and tips.
+description: Chiayi Botanical Garden sits on the eastern edge of Chiayi City, in East District near Dongchuan Village, and it's open 24 hours every day with no admission gate to worry about. 4.6★ (1,343 reviews). What visitors say, hours, and tips.
 country: Taiwan
 region: Chiayi
 category: attraction

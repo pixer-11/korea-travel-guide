@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tokushima-tokushima-awa-odori
-srcHash: '6f878df613fa'
+srcHash: 'e41cb07341d0'
 title: 'Awa Odori de Tokushima: lo esencial (Tokushima)'
 description: El Awa Odori de Tokushima tenía fechas anunciadas del 11 al 15 de agosto de 2026. Durante las fiestas de Obon, el baile llenaba cada noche las calles del centro de la ciudad de Tokushima.
 quickAnswer: 'Las fechas anunciadas del Awa Odori de Tokushima eran del 11 al 15 de agosto de 2026. Cada noche de las vacaciones de Obon, el festival se adueñaba de las calles del centro de la ciudad de Tokushima. El baile empezaba tras la puesta de sol, cuando las comparsas de tambores y shamisen alcanzaban su mejor momento, y se repartía entre los principales escenarios: Yasaki-machi, Aiba-hama y otros tablados a lo largo de las calles céntricas. Las noches del 11 y el 12 suelen ser más tranquilas que las últimas. La ubicación de los escenarios, los detalles de las entradas y el programa se anunciaban en la web oficial de turismo del Awa Odori.'

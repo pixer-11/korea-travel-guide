@@ -1,9 +1,6 @@
 ---
 title: 'Langkawi Sky Bridge: Travel Guide (4.6★)'
-description: >-
-  The Langkawi Sky Bridge is a 125-metre curved suspension bridge at the top of
-  Gunung Mat Cincang, reached via the SkyCab cable car from Oriental Village.
-  4.6★ (20,877 reviews) — what visitors say, hours, and tips.
+description: The Langkawi Sky Bridge is a 125-metre curved suspension bridge at the top of Gunung Mat Cincang, reached via the SkyCab cable car from Oriental Village. 4.6★ (20,877 reviews). What visitors say, hours, and tips.
 country: Malaysia
 region: Langkawi
 category: attraction
@@ -75,28 +72,15 @@ quickAnswer: >-
   once you factor in cable car queues.
 faq:
   - q: How do you get to the Langkawi Sky Bridge?
-    a: >-
-      You take the SkyCab cable car from Oriental Village in Burau Bay, on
-      Langkawi's northwest coast. It's a two-stage cable car ride of about 15
-      minutes, followed by a short walk to the bridge.
+    a: You take the SkyCab cable car from Oriental Village in Burau Bay, on Langkawi's northwest coast. It's a two-stage cable car ride of about 15 minutes, followed by a short walk to the bridge.
   - q: What are the opening hours?
-    a: >-
-      The Sky Bridge and SkyCab operate daily from 9:30am to 6:00pm. There are
-      no reduced days — hours are the same all week.
+    a: The Sky Bridge and SkyCab operate daily from 9:30am to 6:00pm. There are no reduced days. Hours are the same all week.
   - q: When is the quietest time to visit?
-    a: >-
-      Both weekdays and weekends are calmest between 5pm and 6pm, right before
-      closing. Weekend crowds peak between 11am and 4pm, so avoid that window if
-      you can.
+    a: Both weekdays and weekends are calmest between 5pm and 6pm, right before closing. Weekend crowds peak between 11am and 4pm, so avoid that window if you can.
   - q: How long should I plan for the visit?
-    a: >-
-      Budget at least half a day. The cable car and bridge crossing itself takes
-      under an hour, but queues at busy times can add significantly more.
+    a: Budget at least half a day. The cable car and bridge crossing itself takes under an hour, but queues at busy times can add significantly more.
   - q: Is the cable car ticket the same as the bridge ticket?
-    a: >-
-      Yes — the SkyCab cable car ticket is what gets you up the mountain and
-      includes access to the Sky Bridge; there's no separate entry fee once
-      you're at the top.
+    a: Yes, the SkyCab cable car ticket is what gets you up the mountain and includes access to the Sky Bridge; there's no separate entry fee once you're at the top.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-13'

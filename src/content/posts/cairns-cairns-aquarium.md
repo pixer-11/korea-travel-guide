@@ -1,6 +1,6 @@
 ---
 title: "Cairns Aquarium: Travel Guide (4.6★)"
-description: Cairns Aquarium sits at 5 Florence St in Cairns City, a short walk from the Esplanade, and holds more than 16,000 specimens across 9 ecosystems, from inland rivers out to the reef. 4.6★ (7,466 reviews) — what visitors say, hours, and tips.
+description: Cairns Aquarium sits at 5 Florence St in Cairns City, a short walk from the Esplanade, and holds more than 16,000 specimens across 9 ecosystems, from inland rivers out to the reef. 4.6★ (7,466 reviews). What visitors say, hours, and tips.
 country: Australia
 region: Cairns
 category: attraction

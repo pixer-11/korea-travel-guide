@@ -54,29 +54,15 @@ quickAnswer: >-
   the MRT Red Line to Xiangshan Station, Exit 2, and follow the signs uphill.
 faq:
   - q: How long does the Elephant Mountain hike take?
-    a: >-
-      Most visitors reach the main viewpoint in 20-40 minutes of steep stair
-      climbing. Budget 1-1.5 hours total for a there-and-back trip with photo
-      stops.
+    a: Most visitors reach the main viewpoint in 20-40 minutes of steep stair climbing. Budget 1-1.5 hours total for a there-and-back trip with photo stops.
   - q: What's the best time to avoid crowds?
-    a: >-
-      Sunrise is far quieter than sunset, since sunset is when most locals and
-      tourists arrive for the classic Taipei 101 shot. Weekday mornings are your
-      best bet for space on the summit boulders.
+    a: Sunrise is far quieter than sunset, since sunset is when most locals and tourists arrive for the classic Taipei 101 shot. Weekday mornings are your best bet for space on the summit boulders.
   - q: Is there an entrance fee?
-    a: >-
-      No, the trail is free and open 24 hours daily, with no ticket gate at any
-      point.
+    a: No, the trail is free and open 24 hours daily, with no ticket gate at any point.
   - q: How do I get to the trailhead?
-    a: >-
-      Take the MRT Red Line to Xiangshan Station, leave via Exit 2, and follow
-      signage through the small park to the trail entrance, about 5-10 minutes
-      on foot.
+    a: Take the MRT Red Line to Xiangshan Station, leave via Exit 2, and follow signage through the small park to the trail entrance, about 5-10 minutes on foot.
   - q: Is the trail difficult?
-    a: >-
-      It's short but steep — mostly uneven stone stairs with railings.
-      Reasonably fit walkers manage it easily, but wear proper shoes since the
-      steps can get slippery when wet.
+    a: It's short but steep, mostly uneven stone stairs with railings. Reasonably fit walkers manage it easily, but wear proper shoes since the steps can get slippery when wet.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-20'

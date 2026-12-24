@@ -1,10 +1,6 @@
 ---
 title: 'Oak Alley Plantation: New Orleans Travel Guide (4.6★)'
-description: >-
-  Oak Alley Plantation sits about an hour west of New Orleans on LA-18 in
-  Vacherie, best known for its quarter-mile tunnel of 300-year-old live oaks
-  leading to a Greek Revival mansion. 4.6★ (10,792 reviews) — what visitors say,
-  hours, and tips.
+description: Oak Alley Plantation sits about an hour west of New Orleans on LA-18 in Vacherie, best known for its quarter-mile tunnel of 300-year-old live oaks leading to a Greek Revival mansion. 4.6★ (10,792 reviews). What visitors say, hours, and tips.
 country: United States
 region: New Orleans
 category: hidden-gem

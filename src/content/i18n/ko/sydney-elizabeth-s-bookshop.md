@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: sydney-elizabeth-s-bookshop
-srcHash: '8548e41a54a5'
+srcHash: '1437157b12e3'
 title: '엘리자베스 북숍(Elizabeth''s Bookshop): 시드니 여행 가이드 (4.6★)'
 description: 시드니 뉴타운의 257 King St에 있는 엘리자베스 북숍은 T2 이너 웨스트 라인 뉴타운역에서 킹 스트리트를 따라 조금만 걸으면 닿습니다. 평점 4.6★(리뷰 418개)를 받은 이곳의 방문객 후기와 영업시간, 방문 팁을 정리했습니다.
 quickAnswer: 엘리자베스 북숍(Elizabeth's Bookshop)은 시드니 뉴타운(Newtown)의 257 King St에 있습니다. T2 이너 웨스트 라인(T2 Inner West line) 뉴타운역에서 킹 스트리트(King Street)를 따라 조금만 걸으면 됩니다. 현재는 매일 밤 오후 10시 30분까지 문을 열기 때문에 저녁 식사를 마친 뒤에도 책을 둘러볼 수 있습니다. 주말에는 보통 오후 3시~6시 사이가 가장 한산하고, 오전 10시~오후 12시와 오후 2시~3시 사이가 가장 붐빕니다.

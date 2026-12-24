@@ -1,9 +1,6 @@
 ---
 title: 'National Gallery of Canada: Ottawa Travel Guide (4.7★)'
-description: >-
-  The National Gallery of Canada stands at 380 Sussex Drive in Ottawa, a short
-  walk from the ByWard Market and Parliament Hill. 4.7★ (10,958 reviews) — what
-  visitors say, hours, and tips.
+description: The National Gallery of Canada stands at 380 Sussex Drive in Ottawa, a short walk from the ByWard Market and Parliament Hill. 4.7★ (10,958 reviews). What visitors say, hours, and tips.
 country: Canada
 region: Ottawa
 category: attraction

@@ -1,6 +1,6 @@
 ---
 title: 'Tagaytay City Market: Travel Guide (4.3★)'
-description: Tagaytay City Market is the town's public palengke on Santa Rosa–Tagaytay Road in Tagaytay City, Cavite, open daily from 5:00 AM to 8:00 PM. 4.3★ (1,632 reviews) — what visitors say, hours, and tips.
+description: Tagaytay City Market is the town's public palengke on Santa Rosa–Tagaytay Road in Tagaytay City, Cavite, open daily from 5:00 AM to 8:00 PM. 4.3★ (1,632 reviews). What visitors say, hours, and tips.
 country: Philippines
 region: Tagaytay
 category: hidden-gem

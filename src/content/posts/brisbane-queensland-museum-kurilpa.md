@@ -1,6 +1,6 @@
 ---
 title: "Queensland Museum Kurilpa: Brisbane Travel Guide (4.6★)"
-description: "Queensland Museum Kurilpa is the state's natural history, science and culture museum. 4.6★ (10,309 reviews) — what visitors say, hours, and tips."
+description: Queensland Museum Kurilpa is the state's natural history, science and culture museum. 4.6★ (10,309 reviews). What visitors say, hours, and tips.
 country: "Australia"
 region: "Brisbane"
 category: "attraction"

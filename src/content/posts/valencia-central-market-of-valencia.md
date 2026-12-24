@@ -1,6 +1,6 @@
 ---
 title: "Central Market of Valencia: Travel Guide (4.7★)"
-description: "The Central Market of Valencia (Mercado Central) sits in Ciutat Vella on C/ de Palafox, across from the Lonja de la Seda, and it's open 7:30am–3pm Monday through Saturday, closed Sundays. 4.7★ (96,922 reviews) — what visitors say, hours, and tips."
+description: The Central Market of Valencia (Mercado Central) sits in Ciutat Vella on C/ de Palafox, across from the Lonja de la Seda, and it's open 7:30am–3pm Monday through Saturday, closed Sundays. 4.7★ (96,922 reviews). What visitors say, hours, and tips.
 country: "Spain"
 region: "Valencia"
 category: "hidden-gem"

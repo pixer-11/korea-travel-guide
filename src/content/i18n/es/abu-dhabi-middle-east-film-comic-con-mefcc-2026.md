@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: abu-dhabi-middle-east-film-comic-con-mefcc-2026
-srcHash: 'b4a7beebf4e3'
+srcHash: '49f7b4247e6b'
 title: 'Middle East Film & Comic Con (MEFCC) 2026: fechas, entradas y recinto (Abu Dabi)'
 description: La 14.ª edición de la Middle East Film & Comic Con (MEFCC) estaba prevista del 11 al 13 de septiembre de 2026 en el ADNEC Centre Abu Dhabi.
 quickAnswer: Las fechas anunciadas para la Middle East Film & Comic Con (MEFCC) 2026 eran del 11 al 13 de septiembre de 2026. Esta 14.ª edición de la gran convención de cultura pop tenía como sede el ADNEC Centre Abu Dhabi. En los pabellones de exposición de ADNEC se repartían paneles con invitados famosos, concursos de cosplay, zonas de videojuegos y puestos de la zona de artistas. Las entradas se vendían en la web oficial de MEFCC, para un solo día o para el fin de semana completo.

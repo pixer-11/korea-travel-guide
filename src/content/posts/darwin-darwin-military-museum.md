@@ -1,9 +1,6 @@
 ---
 title: 'Darwin Military Museum: Travel Guide (4.6★)'
-description: >-
-  Darwin Military Museum sits on the East Point headland at 5434 Alec Fong Lim
-  Dr, East Point, a short drive north of Darwin city. 4.6★ (2,316 reviews) —
-  what visitors say, hours, and tips.
+description: Darwin Military Museum sits on the East Point headland at 5434 Alec Fong Lim Dr, East Point, a short drive north of Darwin city. 4.6★ (2,316 reviews). What visitors say, hours, and tips.
 country: Australia
 region: Darwin
 category: hidden-gem

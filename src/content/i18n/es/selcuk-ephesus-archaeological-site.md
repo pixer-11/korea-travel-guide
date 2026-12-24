@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: selcuk-ephesus-archaeological-site
-srcHash: '379f7af429f2'
+srcHash: '2754601a0f44'
 title: 'Sitio Arqueológico de Éfeso: Guía de viaje de Selçuk (4,8★)'
 description: 'Éfeso es una de las ciudades antiguas mejor conservadas del Mediterráneo, y con 4,8 estrellas de casi 15.000 reseñas, no es ningún secreto: ve justo a las 8 de la mañana, a la apertura, o después de las 16h para evitar la avalancha de autobuses turísticos.'
 quickAnswer: 'Éfeso es una de las ciudades antiguas mejor conservadas del Mediterráneo, y con 4,8 estrellas de casi 15.000 reseñas, no es ningún secreto: ve justo a las 8 de la mañana, a la apertura, o después de las 16h para evitar la avalancha de autobuses turísticos. Calcula al menos dos o tres horas, entra por la puerta superior (Magnesia) y camina cuesta abajo hasta la Biblioteca de Celso y el Gran Teatro. Usa calzado adecuado; las calles de mármol son resbaladizas y casi no hay sombra.'
@@ -38,10 +38,10 @@ El sitio abre todos los días de 8:00 AM a 6:45 PM, y necesitarás al menos dos 
 
 Puntos destacados a lo largo de la ruta principal:
 
-- **El Gran Teatro** — tallado en la ladera de la colina, con capacidad para 25.000 espectadores
-- **Biblioteca de Celso** — la foto de postal, mejor con la luz suave de la mañana o al final del día
-- **Calle de Curetes** — avenida principal empedrada en mármol, flanqueada por bases de estatuas y fachadas de tiendas
-- **Casas en Terraza** — entrada aparte, con techo cubierto, suelos de mosaico y salas con frescos de los efesios adinerados
+- **El Gran Teatro**: tallado en la ladera de la colina, con capacidad para 25.000 espectadores
+- **Biblioteca de Celso**: la foto de postal, mejor con la luz suave de la mañana o al final del día
+- **Calle de Curetes**: avenida principal empedrada en mármol, flanqueada por bases de estatuas y fachadas de tiendas
+- **Casas en Terraza**: entrada aparte, con techo cubierto, suelos de mosaico y salas con frescos de los efesios adinerados
 - **Templo de Adriano** y el **Odeón**, más arriba, cerca de la entrada
 
 Lleva agua: hay poca sombra una vez pasada la puerta de entrada, y el mármol bajo los pies refleja mucho calor en verano.
@@ -50,7 +50,7 @@ Lleva agua: hay poca sombra una vez pasada la puerta de entrada, y el mármol ba
 
 Éfeso no es un campo de ruinas aislado. La Casa de la Virgen María y la Basílica de San Juan están a poca distancia en coche, y el Museo Arqueológico de Éfeso, en el centro de Selçuk, conserva objetos extraídos directamente del sitio, incluidas piezas del Templo de Artemisa.
 
-El templo en sí, una de las Siete Maravillas del Mundo Antiguo, sobrevive hoy como una sola columna reconstruida en un campo a las afueras del pueblo — vale la pena una parada rápida, no un viaje especial.
+El templo en sí, una de las Siete Maravillas del Mundo Antiguo, sobrevive hoy como una sola columna reconstruida en un campo a las afueras del pueblo. Vale la pena una parada rápida, no un viaje especial.
 
 Resérvate un día completo en Selçuk si quieres ver las ruinas más estos lugares complementarios sin prisas.
 
@@ -58,9 +58,9 @@ Resérvate un día completo en Selçuk si quieres ver las ruinas más estos luga
 
 Éfeso recibe un intenso flujo de cruceros y autobuses turísticos procedentes de Kuşadası, que llegan en oleadas durante la última parte de la mañana. Es un sitio muy popular: no esperes tenerlo para ti solo, pero puedes evitar lo peor.
 
-- **Ve a la apertura (8:00 AM) o después de las 4:00 PM** — la luz es mejor para fotos y las multitudes disminuyen notablemente
+- **Ve a la apertura (8:00 AM) o después de las 4:00 PM**: la luz es mejor para fotos y las multitudes disminuyen notablemente
 - **Compra las entradas en línea o mediante el sistema oficial e-Devlet/Müze Kart de Turquía** con antelación siempre que sea posible, para saltarte la fila de entrada
-- **Contrata un guía licenciado en la puerta** si quieres contexto histórico — muchos locales lo hacen así en lugar de reservar con antelación, ya que los guías se agrupan en ambas entradas
+- **Contrata un guía licenciado en la puerta** si quieres contexto histórico. Muchos locales lo hacen así en lugar de reservar con antelación, ya que los guías se agrupan en ambas entradas
 - **Lleva efectivo en billetes pequeños de lira** para el agua, las propinas del guía y el suplemento de las Casas en Terraza
 - **El error más común**: entrar por la Puerta Inferior y subir cuesta arriba con el calor del mediodía. Entra por arriba, sal por abajo.
 

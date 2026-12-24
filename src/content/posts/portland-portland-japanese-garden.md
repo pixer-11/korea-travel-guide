@@ -1,10 +1,6 @@
 ---
 title: 'Portland Japanese Garden: Travel Guide (4.6★)'
-description: >-
-  Portland Japanese Garden sits in Washington Park in Portland, Oregon, and it's
-  well worth timing your visit around the crowds rather than avoiding the place
-  altogether — this is a very popular attraction, not a hidden find. 4.6★ (8,607
-  reviews) — what visitors say, hours, and tips.
+description: Portland Japanese Garden sits in Washington Park in Portland, Oregon, and it's well worth timing your visit around the crowds rather than avoiding the place altogether. This is a very popular attraction, not a hidden find. 4.6★ (8,607 reviews). What visitors say, hours, and tips.
 country: United States
 region: Portland
 category: hidden-gem
@@ -59,12 +55,7 @@ place:
 tags:
   - portland
   - hidden gem
-quickAnswer: >-
-  Portland Japanese Garden sits in Washington Park in Portland, Oregon, and it's
-  well worth timing your visit around the crowds rather than avoiding the place
-  altogether — this is a very popular attraction, not a hidden find. Weekends
-  run busy from 10am to 5pm, so aim for a weekday morning right at opening. Plan
-  on 90 minutes to two hours to see all eight garden styles properly.
+quickAnswer: Portland Japanese Garden sits in Washington Park in Portland, Oregon, and it's well worth timing your visit around the crowds rather than avoiding the place altogether. This is a very popular attraction, not a hidden find. Weekends run busy from 10am to 5pm, so aim for a weekday morning right at opening. Plan on 90 minutes to two hours to see all eight garden styles properly.
 faq:
   - q: How much time should I budget for the Portland Japanese Garden?
     a: >-

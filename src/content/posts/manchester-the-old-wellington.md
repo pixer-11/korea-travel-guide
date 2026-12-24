@@ -1,9 +1,6 @@
 ---
 title: 'The Old Wellington: Manchester Travel Guide (4.6★)'
-description: >-
-  The Old Wellington is a half-timbered Tudor pub on Shambles Square in
-  Manchester city centre, beside Manchester Cathedral and a short walk from
-  Victoria station. 4.6★ (5,260 reviews) — what visitors say, hours, and tips.
+description: The Old Wellington is a half-timbered Tudor pub on Shambles Square in Manchester city centre, beside Manchester Cathedral and a short walk from Victoria station. 4.6★ (5,260 reviews). What visitors say, hours, and tips.
 country: United Kingdom
 region: Manchester
 category: hidden-gem

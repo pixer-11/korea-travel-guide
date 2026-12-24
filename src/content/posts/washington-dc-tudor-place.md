@@ -1,6 +1,6 @@
 ---
 title: "Tudor Place: Washington DC Travel Guide (4.5★)"
-description: "Tudor Place is an 1816 neoclassical house museum at 1644 31st St NW in Georgetown, Washington DC, seen on hourly guided tours with gardens you can walk around afterwards. 4.5★ (628 reviews) — what visitors say, hours, and tips."
+description: Tudor Place is an 1816 neoclassical house museum at 1644 31st St NW in Georgetown, Washington DC, seen on hourly guided tours with gardens you can walk around afterwards. 4.5★ (628 reviews). What visitors say, hours, and tips.
 country: "United States"
 region: "Washington DC"
 category: "hidden-gem"

@@ -1,9 +1,6 @@
 ---
 title: 'Plaza de Mayo: Buenos Aires Travel Guide (4.6★)'
-description: >-
-  Plaza de Mayo is the main square of Buenos Aires, in the Monserrat and San
-  Nicolás districts, with the pink Casa Rosada on one side and the white Cabildo
-  on the other. 4.6★ (143,637 reviews) — what visitors say, hours, and tips.
+description: Plaza de Mayo is the main square of Buenos Aires, in the Monserrat and San Nicolás districts, with the pink Casa Rosada on one side and the white Cabildo on the other. 4.6★ (143,637 reviews). What visitors say, hours, and tips.
 country: Argentina
 region: Buenos Aires
 category: hidden-gem

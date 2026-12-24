@@ -1,6 +1,6 @@
 ---
 title: "New Edition: Fremantle Travel Guide (4.8★)"
-description: "New Edition is an independent bookshop at 41 High St in Fremantle's West End, a short walk from Fremantle train station and the Round House. 4.8★ (569 reviews) — what visitors say, hours, and tips."
+description: New Edition is an independent bookshop at 41 High St in Fremantle's West End, a short walk from Fremantle train station and the Round House. 4.8★ (569 reviews). What visitors say, hours, and tips.
 country: "Australia"
 region: "Fremantle"
 category: "hidden-gem"

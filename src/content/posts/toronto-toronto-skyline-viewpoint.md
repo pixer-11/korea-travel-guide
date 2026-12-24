@@ -1,6 +1,6 @@
 ---
 title: "Toronto Skyline Viewpoint: Travel Guide (4.8★)"
-description: "Toronto Skyline Viewpoint sits at a ferry dock on the Toronto Islands, across the inner harbour from downtown, and it gives you the whole skyline with the CN Tower at its centre. 4.8★ (1,500 reviews) — what visitors say, hours, and tips."
+description: Toronto Skyline Viewpoint sits at a ferry dock on the Toronto Islands, across the inner harbour from downtown, and it gives you the whole skyline with the CN Tower at its centre. 4.8★ (1,500 reviews). What visitors say, hours, and tips.
 country: "Canada"
 region: "Toronto"
 category: "attraction"

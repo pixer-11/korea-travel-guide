@@ -1,6 +1,6 @@
 ---
 title: "Museum of Bath at Work: Travel Guide (4.6★)"
-description: "The Museum of Bath at Work sits on Julian Road in Bath's upper town, a few minutes' walk north of the Royal Crescent and the Circus, inside a real tennis court built in 1777. 4.6★ (242 reviews) — what visitors say, hours, and tips."
+description: The Museum of Bath at Work sits on Julian Road in Bath's upper town, a few minutes' walk north of the Royal Crescent and the Circus, inside a real tennis court built in 1777. 4.6★ (242 reviews). What visitors say, hours, and tips.
 country: "United Kingdom"
 region: "Bath"
 category: "hidden-gem"

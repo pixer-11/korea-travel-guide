@@ -1,6 +1,6 @@
 ---
 title: "Vancouver Art Gallery: Travel Guide (4.3★)"
-description: "The Vancouver Art Gallery sits at 750 Hornby St in downtown Vancouver, inside the old provincial courthouse between Robson Square and West Georgia Street. 4.3★ (9,445 reviews) — what visitors say, hours, and tips."
+description: The Vancouver Art Gallery sits at 750 Hornby St in downtown Vancouver, inside the old provincial courthouse between Robson Square and West Georgia Street. 4.3★ (9,445 reviews). What visitors say, hours, and tips.
 country: "Canada"
 region: "Vancouver"
 category: "attraction"

@@ -1,9 +1,6 @@
 ---
 title: 'Basilica of Our Lady of Guadalupe: Mexico City Travel Guide'
-description: >-
-  The Basilica of Our Lady of Guadalupe is in Villa de Guadalupe, in Mexico
-  City's Gustavo A. Madero borough, about 6 km north of the Zócalo. 4.8★
-  (188,181 reviews) — what visitors say, hours, and tips.
+description: The Basilica of Our Lady of Guadalupe is in Villa de Guadalupe, in Mexico City's Gustavo A. Madero borough, about 6 km north of the Zócalo. 4.8★ (188,181 reviews). What visitors say, hours, and tips.
 country: Mexico
 region: Mexico City
 category: attraction

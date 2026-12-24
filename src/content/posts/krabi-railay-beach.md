@@ -33,38 +33,18 @@ place:
 tags:
   - krabi
   - Railay Beach
-quickAnswer: >-
-  Railay Beach is a car-free limestone peninsula near Ao Nang reachable only by
-  longtail boat (about 15-20 minutes from Ao Nang or Nopparat Thara pier). Come
-  for the karst cliffs, rock climbing, and lagoon views — plan on a half-day
-  trip or an overnight stay to see all four beaches (West Railay, East Railay,
-  Phra Nang, and the Diamond/Ton Sai area) without rushing.
+quickAnswer: Railay Beach is a car-free limestone peninsula near Ao Nang reachable only by longtail boat (about 15-20 minutes from Ao Nang or Nopparat Thara pier). Come for the karst cliffs, rock climbing, and lagoon views. Plan on a half-day trip or an overnight stay to see all four beaches (West Railay, East Railay, Phra Nang, and the Diamond/Ton Sai area) without rushing.
 faq:
   - q: How do you get to Railay Beach?
-    a: >-
-      Only by longtail boat — there's no road access. Boats leave regularly from
-      Ao Nang Beach or Nopparat Thara Pier (about 15-20 minutes), or from Khlong
-      Chilat pier near Krabi Town if you're coming from the airport.
+    a: Only by longtail boat. There's no road access. Boats leave regularly from Ao Nang Beach or Nopparat Thara Pier (about 15-20 minutes), or from Khlong Chilat pier near Krabi Town if you're coming from the airport.
   - q: How much does the boat to Railay cost?
-    a: >-
-      Shared longtail boats are inexpensive and priced per person, paid in cash
-      at the pier; chartering a private boat or traveling at night costs more.
-      Prices can shift seasonally, so confirm current rates at the ticket booth.
+    a: Shared longtail boats are inexpensive and priced per person, paid in cash at the pier; chartering a private boat or traveling at night costs more. Prices can shift seasonally, so confirm current rates at the ticket booth.
   - q: How long should I spend at Railay?
-    a: >-
-      A half-day covers West Railay and Phra Nang Beach, but a full day lets you
-      add the viewpoint lagoon or a climbing session, and an overnight stay is
-      worth it for quiet early-morning beach time.
+    a: A half-day covers West Railay and Phra Nang Beach, but a full day lets you add the viewpoint lagoon or a climbing session, and an overnight stay is worth it for quiet early-morning beach time.
   - q: Is Railay Beach good for non-climbers?
-    a: >-
-      Yes — swimming, sunbathing, and cave/lagoon walks at Phra Nang Beach don't
-      require any climbing experience, though the viewpoint hike does involve
-      some steep, rope-assisted scrambling.
+    a: Yes, swimming, sunbathing, and cave/lagoon walks at Phra Nang Beach don't require any climbing experience, though the viewpoint hike does involve some steep, rope-assisted scrambling.
   - q: What's the best time of year to visit?
-    a: >-
-      November to April (dry season) has the calmest seas and clearest water;
-      December-February is peak season. May-October is rainier with occasional
-      choppy boat crossings, though showers are usually brief.
+    a: November to April (dry season) has the calmest seas and clearest water; December-February is peak season. May-October is rainier with occasional choppy boat crossings, though showers are usually brief.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-12'

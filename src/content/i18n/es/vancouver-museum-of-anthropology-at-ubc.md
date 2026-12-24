@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: vancouver-museum-of-anthropology-at-ubc
-srcHash: '9042b81ae4b2'
+srcHash: '3b1645dc4ccf'
 title: 'Museo de Antropología de la UBC: guía de viaje de Vancouver (4.7★)'
 description: 'En el campus de la Universidad de la Columbia Británica, en Point Grey, al extremo oeste de Vancouver, se encuentra el Museo de Antropología de la UBC. Valoración de 4.7★ (6,125 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En el campus de la Universidad de la Columbia Británica, en Point Grey, al extremo oeste de Vancouver, se encuentra el Museo de Antropología de la UBC. Su mayor reclamo es el Gran Salón de hormigón y vidrio que Arthur Erickson diseñó para albergar los postes de la costa noroeste. La franja más tranquila de cualquier día de apertura va de 10am a 11am, así que conviene llegar a esa hora y evitar los fines de semana entre la 1pm y las 4pm. Calcule entre 2 y 3 horas de visita y tenga en cuenta que, por ahora, el museo cierra los lunes.

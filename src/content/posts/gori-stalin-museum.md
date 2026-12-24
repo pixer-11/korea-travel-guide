@@ -1,10 +1,6 @@
 ---
 title: 'Stalin Museum: Gori Travel Guide (4.1★)'
-description: >-
-  The Stalin Museum in Gori, Georgia, sits at 32 Stalin Ave, about an hour west
-  of Tbilisi, and covers the dictator's life through photos, art and
-  memorabilia, plus his birth house and armoured railway carriage outside. 4.1★
-  (7,951 reviews) — what visitors say, hours, and tips.
+description: The Stalin Museum in Gori, Georgia, sits at 32 Stalin Ave, about an hour west of Tbilisi, and covers the dictator's life through photos, art and memorabilia, plus his birth house and armoured railway carriage outside. 4.1★ (7,951 reviews). What visitors say, hours, and tips.
 country: Georgia
 region: Gori
 category: attraction

@@ -1,6 +1,6 @@
 ---
 title: "Wiener Platz: Munich Travel Guide (4.6★)"
-description: "Wiener Platz is a small market square in Munich's Haidhausen district, east of the Isar. 4.6★ (2,771 reviews) — what visitors say, hours, and tips."
+description: Wiener Platz is a small market square in Munich's Haidhausen district, east of the Isar. 4.6★ (2,771 reviews). What visitors say, hours, and tips.
 country: "Germany"
 region: "Munich"
 category: "hidden-gem"

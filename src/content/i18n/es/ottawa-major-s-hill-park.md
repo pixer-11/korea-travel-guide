@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: ottawa-major-s-hill-park
-srcHash: '2440970094be'
+srcHash: '63905135485c'
 title: 'Parque Major''s Hill: guía de viaje de Ottawa (4.8★)'
 description: En pleno centro de Ottawa, sobre un promontorio rodeado por el ByWard Market, las esclusas del canal Rideau y el Fairmont Château Laurier, el parque Major's Hill ofrece algunas de las vistas más despejadas de la colina del Parlamento y del río Ottawa. Con una valoración de 4.8★ (3,017 reseñas), aquí encontrará la opinión de los visitantes, el horario y consejos prácticos.
 quickAnswer: En pleno centro de Ottawa, sobre un promontorio rodeado por el ByWard Market, las esclusas del canal Rideau y el Fairmont Château Laurier, el parque Major's Hill ofrece algunas de las vistas más despejadas de la colina del Parlamento y del río Ottawa. Según Google, actualmente abre las 24 horas. Tanto entre semana como en fin de semana, el momento más tranquilo es de 7am a 8am. Los fines de semana conviene evitar la franja de 12pm a 9pm, cuando hay más gente.

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: semey-dostoyevsky-house-museum
-srcHash: 'da68f6f3cbd0'
+srcHash: '5822bd315425'
 title: 'Casa-Museo Dostoievski: guía de viaje de Semey (4.6★)'
 description: Con una valoración de 4.6★ (378 reseñas), la Casa-Museo Dostoievski de Semey (Kazajistán) se encuentra en ул. Достоевского 118. Aquí encontrará las opiniones de los visitantes, los horarios y algunos consejos prácticos.
 quickAnswer: En ул. Достоевского 118, en la ciudad kazaja de Semey, la Casa-Museo Dostoievski conserva la casa de madera en la que vivió Fiódor Dostoievski durante su destierro como soldado en la década de 1850. Junto a ella se levanta una sala de exposiciones de mayor tamaño. Actualmente abre de martes a domingo, de 9:00 a 18:00, y cierra los lunes. Los fines de semana, la franja más tranquila suele ser la de 9:00 a 10:00.

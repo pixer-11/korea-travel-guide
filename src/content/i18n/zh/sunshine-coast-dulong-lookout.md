@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: sunshine-coast-dulong-lookout
-srcHash: 'c7e98e87a12e'
+srcHash: '9534981dd8b5'
 title: 杜隆观景点：阳光海岸旅行指南（4.6★）
 description: 杜隆观景点（Dulong Lookout）是一处小型路边观景点，位于阳光海岸腹地楠伯（Nambour）上方布莱克奥尔山脉的库里尔帕（Kureelpa），就在杜隆路（Dulong Road）旁。4.6★（420条评价），游客评价、开放时间和实用贴士都在这里。
 quickAnswer: 杜隆观景点（Dulong Lookout）在阳光海岸腹地的布莱克奥尔山脉（Blackall Range）上，俯瞰山下的楠伯（Nambour）。它位于库里尔帕（Kureelpa）的杜隆路（Dulong Road）路边，规模不大。站在这里向东望去，农田和马卢奇平原（Maroochy）一路铺展到海边，所以最好清晨赶来，看日出时分的光线。停留时间预留15–30分钟即可。上山没有公共交通，必须自驾。

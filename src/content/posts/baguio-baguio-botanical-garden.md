@@ -1,9 +1,6 @@
 ---
 title: 'Baguio Botanical Garden: Travel Guide (4.5★)'
-description: >-
-  Baguio Botanical Garden is a free, open-air park on Leonard Wood Road, best
-  known for its pine-shaded paths, Cordillera-style native huts, and flower
-  gardens. 4.5★ (8,478 reviews) — what visitors say, hours, and tips.
+description: Baguio Botanical Garden is a free, open-air park on Leonard Wood Road, best known for its pine-shaded paths, Cordillera-style native huts, and flower gardens. 4.5★ (8,478 reviews). What visitors say, hours, and tips.
 country: Philippines
 region: Baguio
 category: attraction
@@ -64,11 +61,7 @@ place:
 tags:
   - baguio
   - park
-quickAnswer: >-
-  Baguio Botanical Garden is a free, open-air park on Leonard Wood Road, best
-  known for its pine-shaded paths, Cordillera-style native huts, and flower
-  gardens. It's open daily 6am–6pm and gets busy fast — go on a weekday, or
-  before 8am on weekends, to have the paths to yourself.
+quickAnswer: Baguio Botanical Garden is a free, open-air park on Leonard Wood Road, best known for its pine-shaded paths, Cordillera-style native huts, and flower gardens. It's open daily 6am–6pm and gets busy fast. Go on a weekday, or before 8am on weekends, to have the paths to yourself.
 faq:
   - q: How much does it cost to enter Baguio Botanical Garden?
     a: >-

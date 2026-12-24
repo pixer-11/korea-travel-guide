@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: rome-janiculum-hill
-srcHash: 'ae818b83a16d'
+srcHash: '0ec61a2a97c0'
 title: 'Colina del Janículo: Guía de viaje de Roma (4.7★)'
-description: El Janículo (Gianicolo) es una terraza panorámica gratuita y abierta las 24 horas en la orilla oeste de Roma, a la que se llega mejor en taxi, en el autobús 115 o con una empinada caminata de 15 minutos desde Trastevere. 4.7★ (26.300 opiniones) — qué dicen los visitantes, horarios y consejos.
+description: El Janículo (Gianicolo) es una terraza panorámica gratuita y abierta las 24 horas en la orilla oeste de Roma, a la que se llega mejor en taxi, en el autobús 115 o con una empinada caminata de 15 minutos desde Trastevere. 4.7★ (26.300 opiniones). Qué dicen los visitantes, horarios y consejos.
 quickAnswer: El Janículo (Gianicolo) es una terraza panorámica gratuita y abierta las 24 horas en la orilla oeste de Roma, a la que se llega mejor en taxi, en el autobús 115 o con una empinada caminata de 15 minutos desde Trastevere. Ve entre las 7 y las 9 de la mañana —la franja de tranquilidad prevista tanto en días de semana como en fines de semana— para disfrutar solo de la vista, la fuente y el punto donde dispara el cañón antes de que lleguen las multitudes, que se mantienen densas hasta las 23:00 los fines de semana. Reserva medio día para combinar la colina con un paseo por Trastevere, abajo.
 faq:
   - q: ¿Cómo llego a la colina del Janículo desde el centro de Roma?
@@ -26,7 +26,7 @@ Este es el Gianicolo, uno de los puntos más altos de Roma, y a diferencia del C
 
 La colina del Janículo no forma parte de las siete colinas oficiales de la Roma antigua —está justo al otro lado del Tíber—, y precisamente por eso se convirtió en el mejor balcón panorámico de la ciudad: nadie construyó encima. La estatua ecuestre de Garibaldi domina la terraza principal, espada en mano, mirando hacia la ciudad que luchó por unificar.
 
-Debajo de él, la cúpula de San Pedro marca el horizonte hacia el noroeste, y en una tarde despejada se distinguen la curva gris del Panteón, el mármol blanco del Altare della Patria y, más lejos, los Montes Albanos. Al mediodía, todavía dispara un cañón desde la terraza —una tradición que data del siglo XIX, cuando servía para que los romanos pusieran en hora sus relojes.
+Debajo de él, la cúpula de San Pedro marca el horizonte hacia el noroeste, y en una tarde despejada se distinguen la curva gris del Panteón, el mármol blanco del Altare della Patria y, más lejos, los Montes Albanos. Al mediodía, todavía dispara un cañón desde la terraza: una tradición que data del siglo XIX, cuando servía para que los romanos pusieran en hora sus relojes.
 
 ## Cómo llegar
 

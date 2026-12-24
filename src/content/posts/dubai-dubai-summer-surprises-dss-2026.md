@@ -24,7 +24,7 @@ faq:
   - q: What are the exact dates for Dubai Summer Surprises 2026?
     a: DSS 2026 was set for July 3 to August 30, 2026. Sub-events and promotional phases sat inside that window, each with its own dates announced separately by the organisers and participating venues.
   - q: Is there an entry ticket for DSS?
-    a: DSS itself is a citywide retail and entertainment campaign, not a single ticketed event, so there is no general admission fee. Individual attractions — theme parks, water parks, specific shows — carry their own tickets and prices.
+    a: DSS itself is a citywide retail and entertainment campaign, not a single ticketed event, so there is no general admission fee. Individual attractions (theme parks, water parks, specific shows) carry their own tickets and prices.
   - q: How do I get to the main DSS venues?
     a: Most participating malls sit on the Dubai Metro Red Line — The Dubai Mall (via Burj Khalifa/Dubai Mall Station), Mall of the Emirates, and Ibn Battuta Mall all have dedicated or nearby stops, making the metro the easiest way to move between locations in summer heat.
   - q: How long should I plan to spend at DSS activities?

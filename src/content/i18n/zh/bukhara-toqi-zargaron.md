@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: bukhara-toqi-zargaron
-srcHash: 'cd7db7cf4d8a'
+srcHash: 'ce7e36a13e34'
 title: 布哈拉珠宝商圆顶市场（Toqi Zargaron）旅行指南（4.6★）
 description: 珠宝商圆顶市场藏身于布哈拉老城的有顶集市街区，是城中仅存的四座圆顶商贸拱廊之一。评分4.6★（186条评价），游客评价、开放时间和实用贴士都在这里。
 quickAnswer: 珠宝商圆顶市场（Toqi Zargaron）藏身于布哈拉老城的有顶集市街区，是城中仅存的四座圆顶商贸拱廊之一。这里全天24小时开放，不过最值得的是早点来：工作日上午8–9点，或周末上午8–11点，那时旅行团还没到，珠宝摊位也还没完全开张。单逛这里花上15-20分钟就够了，之后可以顺路去附近的莱比-豪兹（Lyabi-Hauz）和卡扬宣礼塔（Kalyan Minaret）看看。

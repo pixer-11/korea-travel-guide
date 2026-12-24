@@ -1,9 +1,6 @@
 ---
 title: 'Ephesus Archaeological Site: Selcuk Travel Guide (4.8★)'
-description: >-
-  Ephesus is one of the best-preserved ancient cities in the Mediterranean, and
-  with 4.8 stars from nearly 15,000 reviews, it's not a secret — go right at 8am
-  opening or after 4pm to beat the tour-bus crush.
+description: Ephesus is one of the best-preserved ancient cities in the Mediterranean, and with 4.8 stars from nearly 15,000 reviews, it's not a secret. Go right at 8am opening or after 4pm to beat the tour-bus crush.
 country: Turkey
 region: Selcuk
 category: hidden-gem
@@ -49,36 +46,18 @@ place:
 tags:
   - selcuk
   - hidden gem
-quickAnswer: >-
-  Ephesus is one of the best-preserved ancient cities in the Mediterranean, and
-  with 4.8 stars from nearly 15,000 reviews, it's not a secret — go right at 8am
-  opening or after 4pm to beat the tour-bus crush. Plan on two to three hours
-  minimum, enter via the upper (Magnesia) gate and walk downhill to the Library
-  of Celsus and Great Theatre. Wear real shoes; the marble streets are slick and
-  there's almost no shade.
+quickAnswer: Ephesus is one of the best-preserved ancient cities in the Mediterranean, and with 4.8 stars from nearly 15,000 reviews, it's not a secret. Go right at 8am opening or after 4pm to beat the tour-bus crush. Plan on two to three hours minimum, enter via the upper (Magnesia) gate and walk downhill to the Library of Celsus and Great Theatre. Wear real shoes; the marble streets are slick and there's almost no shade.
 faq:
   - q: How long does it take to visit Ephesus?
-    a: >-
-      Budget two hours for the main route from Upper Gate to Lower Gate, or
-      three hours if you add the separately-ticketed Terrace Houses.
+    a: Budget two hours for the main route from Upper Gate to Lower Gate, or three hours if you add the separately-ticketed Terrace Houses.
   - q: Which entrance should I use?
-    a: >-
-      Enter at the Upper Gate (near Magnesia) and walk downhill to the Lower
-      Gate — it's an easier walk and puts the Library of Celsus and Great
-      Theatre near the end of your visit.
+    a: Enter at the Upper Gate (near Magnesia) and walk downhill to the Lower Gate. It's an easier walk and puts the Library of Celsus and Great Theatre near the end of your visit.
   - q: How do I get to Ephesus from Selçuk without a tour?
-    a: >-
-      Take a taxi (about 10 minutes) or a seasonal dolmuş minibus from the
-      Selçuk otogar directly to the site's Upper or Lower Gate.
+    a: Take a taxi (about 10 minutes) or a seasonal dolmuş minibus from the Selçuk otogar directly to the site's Upper or Lower Gate.
   - q: When is Ephesus least crowded?
-    a: >-
-      Right at 8:00 AM opening or after 4:00 PM, before and after the main wave
-      of cruise-ship and tour-bus groups from Kuşadası arrive.
+    a: Right at 8:00 AM opening or after 4:00 PM, before and after the main wave of cruise-ship and tour-bus groups from Kuşadası arrive.
   - q: Is the Temple of Artemis worth visiting too?
-    a: >-
-      It's a quick stop — only a single reconstructed column remains in a field
-      near town — but many visitors combine it with the Ephesus Archaeological
-      Museum in Selçuk, which holds artifacts from the original temple.
+    a: It's a quick stop (only a single reconstructed column remains in a field near town), but many visitors combine it with the Ephesus Archaeological Museum in Selçuk, which holds artifacts from the original temple.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-22'

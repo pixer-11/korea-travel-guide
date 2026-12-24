@@ -1,10 +1,6 @@
 ---
 title: 'Alexandria National Museum: Travel Guide (4.4★)'
-description: >-
-  The Alexandria National Museum sits on Tariq al-Horreya (Fouad Street) in
-  Alexandria's Bab Sharqi district, in a restored Italianate palace with three
-  floors of Egyptian history, from Pharaonic statues to Islamic coins. 4.4★
-  (3,268 reviews) — what visitors say, hours, and tips.
+description: The Alexandria National Museum sits on Tariq al-Horreya (Fouad Street) in Alexandria's Bab Sharqi district, in a restored Italianate palace with three floors of Egyptian history, from Pharaonic statues to Islamic coins. 4.4★ (3,268 reviews). What visitors say, hours, and tips.
 country: Egypt
 region: Alexandria
 category: attraction

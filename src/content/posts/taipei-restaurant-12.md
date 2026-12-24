@@ -1,6 +1,6 @@
 ---
 title: 'Restaurant 12: Where to Eat in Taipei'
-description: 'Restaurant 12 in Taipei, Taiwan — a new/trending spot: what it is, where it is, and how to visit.'
+description: Restaurant 12 is a newly One-MICHELIN-Starred restaurant in Taipei, run by chef Jonatan Motos Ferran, known for French technique applied to Taiwanese ingredients.
 country: Taiwan
 region: Taipei
 category: restaurant

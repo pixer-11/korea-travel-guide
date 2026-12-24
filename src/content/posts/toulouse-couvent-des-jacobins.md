@@ -1,10 +1,6 @@
 ---
 title: 'Couvent des Jacobins: Toulouse Travel Guide (4.6★)'
-description: >-
-  Couvent des Jacobins in central Toulouse, a few steps from Place du Capitole,
-  is open Tuesday, Wednesday, Friday, Saturday and Sunday from 10am to 6pm, but
-  closed Monday and Thursday. 4.6★ (7,919 reviews) — what visitors say, hours,
-  and tips.
+description: Couvent des Jacobins in central Toulouse, a few steps from Place du Capitole, is open Tuesday, Wednesday, Friday, Saturday and Sunday from 10am to 6pm, but closed Monday and Thursday. 4.6★ (7,919 reviews). What visitors say, hours, and tips.
 country: France
 region: Toulouse
 category: attraction

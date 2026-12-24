@@ -45,40 +45,18 @@ place:
 tags:
   - seoul
   - temple cuisine
-quickAnswer: >-
-  Sanchon is a temple-food restaurant tucked down a narrow alley off
-  Insadong-gil in central Seoul, serving a fixed-course, no-meat,
-  no-garlic/onion menu inspired by Buddhist monastic cooking. Go hungry and
-  unhurried — a meal runs 90 minutes to two hours with 10-20 small dishes plus
-  rice and soup. Reserve ahead if you can, dress code is casual, and pair it
-  with an afternoon walking Insadong's craft and tea shops.
+quickAnswer: Sanchon is a temple-food restaurant tucked down a narrow alley off Insadong-gil in central Seoul, serving a fixed-course, no-meat, no-garlic/onion menu inspired by Buddhist monastic cooking. Go hungry and unhurried. A meal runs 90 minutes to two hours with 10-20 small dishes plus rice and soup. Reserve ahead if you can, dress code is casual, and pair it with an afternoon walking Insadong's craft and tea shops.
 faq:
   - q: How do I get to Sanchon by subway?
-    a: >-
-      Take Line 3 to Anguk Station, exit 6, then walk about 5-7 minutes south
-      down Insadong-gil; Jonggak Station on Line 1 is a 10-minute walk from the
-      north end of Insadong.
+    a: Take Line 3 to Anguk Station, exit 6, then walk about 5-7 minutes south down Insadong-gil; Jonggak Station on Line 1 is a 10-minute walk from the north end of Insadong.
   - q: Is Sanchon vegetarian or vegan-friendly?
-    a: >-
-      Yes — the menu is Korean Buddhist temple food, meaning no meat, fish,
-      eggs, garlic, or onion. It's one of the more reliable vegan-oriented
-      set-course experiences in central Seoul, though it's wise to flag any
-      specific allergy with staff.
+    a: Yes, the menu is Korean Buddhist temple food, meaning no meat, fish, eggs, garlic, or onion. It's one of the more reliable vegan-oriented set-course experiences in central Seoul, though it's wise to flag any specific allergy with staff.
   - q: Do I need a reservation?
-    a: >-
-      It's strongly recommended, especially for evening seatings and weekends,
-      since Sanchon serves fixed set courses rather than quick à la carte plates
-      and seating is limited.
+    a: It's strongly recommended, especially for evening seatings and weekends, since Sanchon serves fixed set courses rather than quick à la carte plates and seating is limited.
   - q: How long does a meal take?
-    a: >-
-      Budget 90 minutes to two hours. The set courses arrive as a long sequence
-      of small dishes, so it's a slow, multi-course dining experience rather
-      than a fast meal.
+    a: Budget 90 minutes to two hours. The set courses arrive as a long sequence of small dishes, so it's a slow, multi-course dining experience rather than a fast meal.
   - q: What else is nearby worth combining with a visit?
-    a: >-
-      Insadong-gil's craft shops and Ssamziegil market are right outside, and
-      Jogyesa Temple is a short walk away, offering context for the Buddhist
-      temple cuisine served at Sanchon.
+    a: Insadong-gil's craft shops and Ssamziegil market are right outside, and Jogyesa Temple is a short walk away, offering context for the Buddhist temple cuisine served at Sanchon.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-17'

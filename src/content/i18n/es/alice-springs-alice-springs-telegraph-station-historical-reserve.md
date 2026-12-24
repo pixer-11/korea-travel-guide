@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: alice-springs-alice-springs-telegraph-station-historical-reserve
-srcHash: '45658f243e03'
+srcHash: '754968df9a3f'
 title: 'Reserva Histórica de la Estación de Telégrafo de Alice Springs: guía de viaje'
 description: A unos 4 km al norte del centro de Alice Springs, en Stuart (Territorio del Norte), se encuentra la Reserva Histórica de la Estación de Telégrafo. Con una valoración de 4.5★ (1,640 reseñas), reunimos aquí las opiniones de los visitantes, los horarios y algunos consejos.
 quickAnswer: La Reserva Histórica de la Estación de Telégrafo de Alice Springs (Alice Springs Telegraph Station Historical Reserve) se encuentra en Stuart (Territorio del Norte), a unos 4 km al norte del centro de Alice Springs. En su recinto se conservan los edificios de piedra restaurados de la estación repetidora de la Línea Telegráfica Terrestre de 1872, junto con la charca que dio nombre a la ciudad, un museo de aparatos de comunicación y una cafetería. Conviene ir en los meses más frescos, de abril a septiembre, llegar a primera hora y reservar entre dos y tres horas para la visita.

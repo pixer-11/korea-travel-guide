@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: el-gouna-orange-bay
-srcHash: '7b60493470aa'
+srcHash: '18b1f3e0cc92'
 title: 'Orange Bay: guía de viaje desde El Gouna (4.4★)'
 description: 'En la isla de Giftun, a un trayecto en barco de la costa entre El Gouna y Hurghada, se encuentra Orange Bay, una playa de arena célebre por sus aguas claras y poco profundas, el esnórquel y el almuerzo junto al mar. 4.4★ (14,310 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En la isla de Giftun, a un trayecto en barco de la costa entre El Gouna y Hurghada, se encuentra Orange Bay, una playa de arena célebre por sus aguas claras y poco profundas, el esnórquel y el almuerzo junto al mar. Solo se llega en una excursión organizada en barco, que suele contratarse en el propio hotel de El Gouna o con un centro de buceo o una agencia. Como la playa abre actualmente de 6am–6pm, conviene elegir un barco temprano para aprovechar al máximo la estancia en la isla.

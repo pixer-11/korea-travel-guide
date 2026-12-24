@@ -1,9 +1,6 @@
 ---
 title: 'Kubah National Park: Kuching Travel Guide (4.3★)'
-description: >-
-  Kubah National Park sits about 20km west of Kuching city, a mountainous
-  rainforest reserve with waterfall and viewpoint trails. 4.3★ (1,504 reviews) —
-  what visitors say, hours, and tips.
+description: Kubah National Park sits about 20km west of Kuching city, a mountainous rainforest reserve with waterfall and viewpoint trails. 4.3★ (1,504 reviews). What visitors say, hours, and tips.
 country: Malaysia
 region: Kuching
 category: attraction
@@ -56,36 +53,18 @@ place:
 tags:
   - kuching
   - top attraction
-quickAnswer: >-
-  Kubah National Park sits about 20km west of Kuching city, a mountainous
-  rainforest reserve with waterfall and viewpoint trails. Go on a weekday
-  morning between 7am and noon, when it's quietest, and budget 3-4 hours for a
-  solid trail plus time to cool off at the waterfall. Hire a car or grab a
-  taxi/Grab — there's no direct city bus route to rely on.
+quickAnswer: Kubah National Park sits about 20km west of Kuching city, a mountainous rainforest reserve with waterfall and viewpoint trails. Go on a weekday morning between 7am and noon, when it's quietest, and budget 3-4 hours for a solid trail plus time to cool off at the waterfall. Hire a car or grab a taxi/Grab. There's no direct city bus route to rely on.
 faq:
   - q: How do I get to Kubah National Park from Kuching city?
-    a: >-
-      There's no direct public bus, so most visitors drive, hire a car, or take
-      a taxi/Grab — the trip takes roughly 30-40 minutes covering about 20km.
+    a: There's no direct public bus, so most visitors drive, hire a car, or take a taxi/Grab. The trip takes roughly 30-40 minutes covering about 20km.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekday mornings between 7am and 12pm are consistently the calmest window.
-      Weekends, especially from 5pm onward, get considerably busier.
+    a: Weekday mornings between 7am and 12pm are consistently the calmest window. Weekends, especially from 5pm onward, get considerably busier.
   - q: How long should I plan for a visit?
-    a: >-
-      Budget at least 3-4 hours for a proper trail plus waterfall time; longer
-      if you attempt the Summit Trail or connect through to Matang via the Rayu
-      Trail.
+    a: Budget at least 3-4 hours for a proper trail plus waterfall time; longer if you attempt the Summit Trail or connect through to Matang via the Rayu Trail.
   - q: Can I see orangutans at Kubah?
-    a: >-
-      Not reliably — wildlife here tends toward bearded pigs, hornbills, and
-      smaller forest creatures. For orangutans, head to nearby Semenggoh
-      Wildlife Centre or Matang Wildlife Centre.
+    a: Not reliably. Wildlife here tends toward bearded pigs, hornbills, and smaller forest creatures. For orangutans, head to nearby Semenggoh Wildlife Centre or Matang Wildlife Centre.
   - q: What should I bring?
-    a: >-
-      Cash for entrance fees, closed-toe shoes for slippery sandstone sections,
-      water, and a light rain layer since afternoon showers are common
-      year-round.
+    a: Cash for entrance fees, closed-toe shoes for slippery sandstone sections, water, and a light rain layer since afternoon showers are common year-round.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-12'

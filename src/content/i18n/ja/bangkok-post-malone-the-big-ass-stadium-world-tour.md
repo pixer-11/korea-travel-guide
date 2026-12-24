@@ -1,7 +1,7 @@
 ---
 lang: ja
 slug: bangkok-post-malone-the-big-ass-stadium-world-tour
-srcHash: '9e17fe923b4b'
+srcHash: 'fcc3884bdf56'
 title: ポスト・マローン「THE BIG ASS STADIUM WORLD TOUR」バンコク公演について知っておきたいこと
 description: ポスト・マローンの「BIG ASS Stadium World Tour」は、2026年9月22日にバンコクのラーチャマンガラ国立競技場で開催される予定で、3年ぶりとなるバンコク公演でした。
 quickAnswer: ポスト・マローンの「BIG ASS Stadium World Tour」は、2026年9月22日、バンコクのラーチャマンガラ国立競技場（Rajamangala National Stadium）での開催が予定されており、3年ぶりとなるバンコク公演でした。同競技場はバンコク東部のフアマーク(Hua Mak)エリアにあり、エアポート・レールリンク（Airport Rail Link）やMRTオレンジラインでアクセスできます。この規模のコンサートでは通常、本編開演の数時間前に開場となりますが、正確な開場時間やチケットの区分、前座の出演有無については事前に詳細が発表されていませんでした。

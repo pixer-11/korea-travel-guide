@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: banff-banff-park-museum-national-historic-site
-srcHash: 'aa5c8918994f'
+srcHash: 'ba53105272c4'
 title: 'Sitio Histórico Nacional Banff Park Museum: guía de viaje'
 description: En el 91 Banff Ave, en pleno centro de Banff, se alza el Sitio Histórico Nacional Banff Park Museum, al final de la calle principal que da al río y junto al puente del río Bow (Bow River Bridge). Tiene una valoración de 4.6★ (912 reseñas). Aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
 quickAnswer: En el 91 Banff Ave, en pleno centro de Banff, se encuentra el Sitio Histórico Nacional Banff Park Museum. Está al final de la calle principal, del lado del río, junto al puente del río Bow (Bow River Bridge). Es un pequeño museo de historia natural donde, en un edificio de madera de 1903, se recorre en una hora la fauna disecada de las Rocosas. Actualmente abre de jueves a lunes de 9:30am–5pm y cierra martes y miércoles. Como Parks Canada modifica el horario a lo largo del año, conviene consultar antes la web oficial.

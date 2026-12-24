@@ -1,6 +1,6 @@
 ---
 title: 'Café Onion Gwangjang Market: Seoul Travel Guide'
-description: 'Café Onion Gwangjang Market in Seoul, South Korea — a new/trending spot: what it is, where it is, and how to visit.'
+description: Café Onion Gwangjang Market is the fourth branch of Seoul's Onion café chain, tucked inside Gwangjang Market in the Jongno district.
 country: South Korea
 region: Seoul
 category: hidden-gem

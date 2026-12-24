@@ -1,9 +1,6 @@
 ---
 title: 'Ba Bar Green: Where to Eat in Seattle (4.6★)'
-description: >-
-  Ba Bar Green sits at 500 Terry Ave N in South Lake Union, Seattle's biotech
-  and tech corridor, and it's the all-vegan spinoff of the Vietnamese Ba Bar
-  restaurants. 4.6★ (219 reviews) — what visitors say, hours, and tips.
+description: Ba Bar Green sits at 500 Terry Ave N in South Lake Union, Seattle's biotech and tech corridor, and it's the all-vegan spinoff of the Vietnamese Ba Bar restaurants. 4.6★ (219 reviews). What visitors say, hours, and tips.
 country: United States
 region: Seattle
 category: restaurant

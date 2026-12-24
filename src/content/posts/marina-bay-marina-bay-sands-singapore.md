@@ -1,10 +1,6 @@
 ---
 title: 'Marina Bay Sands Singapore: Travel Guide (4.7★)'
-description: >-
-  Marina Bay Sands Singapore, in the Marina Bay district, is the three-tower
-  hotel topped by the SkyPark and its famous infinity pool, best known from
-  postcard shots of the Singapore skyline. 4.7★ (65,732 reviews) — what visitors
-  say, hours, and tips.
+description: Marina Bay Sands Singapore, in the Marina Bay district, is the three-tower hotel topped by the SkyPark and its famous infinity pool, best known from postcard shots of the Singapore skyline. 4.7★ (65,732 reviews). What visitors say, hours, and tips.
 country: Singapore
 region: Marina Bay
 category: attraction

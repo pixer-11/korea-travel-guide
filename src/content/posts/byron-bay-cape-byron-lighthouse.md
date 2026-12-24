@@ -1,6 +1,6 @@
 ---
 title: "Cape Byron Lighthouse: Byron Bay Travel Guide (4.7★)"
-description: "Cape Byron Lighthouse sits on the headland at the end of Lighthouse Rd, about 3 km from the Byron Bay town centre, on the most easterly point of mainland Australia. 4.7★ (9,601 reviews) — what visitors say, hours, and tips."
+description: Cape Byron Lighthouse sits on the headland at the end of Lighthouse Rd, about 3 km from the Byron Bay town centre, on the most easterly point of mainland Australia. 4.7★ (9,601 reviews). What visitors say, hours, and tips.
 country: "Australia"
 region: "Byron Bay"
 category: "attraction"

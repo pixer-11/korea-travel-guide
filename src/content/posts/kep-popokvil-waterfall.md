@@ -1,6 +1,6 @@
 ---
 title: 'Popokvil Waterfall: Kampot Travel Guide (4.0★)'
-description: "Popokvil Waterfall sits inside Bokor National Park, on the plateau above Kampot. 4.0★ (1,043 reviews) — what visitors say, hours, and tips."
+description: Popokvil Waterfall sits inside Bokor National Park, on the plateau above Kampot. 4.0★ (1,043 reviews). What visitors say, hours, and tips.
 country: "Cambodia"
 region: Kampot
 category: "hidden-gem"

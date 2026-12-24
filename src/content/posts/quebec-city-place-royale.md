@@ -1,10 +1,6 @@
 ---
 title: 'Place Royale: Quebec City Travel Guide (4.7★)'
-description: >-
-  Place Royale is the small cobblestoned square in Quebec City's Lower Town
-  (Basse-Ville) in Old Québec, built on the ground where Samuel de Champlain
-  founded the city in 1608. 4.7★ (2,756 reviews) — what visitors say, hours, and
-  tips.
+description: Place Royale is the small cobblestoned square in Quebec City's Lower Town (Basse-Ville) in Old Québec, built on the ground where Samuel de Champlain founded the city in 1608. 4.7★ (2,756 reviews). What visitors say, hours, and tips.
 country: Canada
 region: Quebec City
 category: attraction

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: jasper-lac-beauvert
-srcHash: 'e0bee95b3d5f'
+srcHash: '5fb566bf93d0'
 title: 'Lac Beauvert: guía de viaje de Jasper (4.8★)'
 description: A pocos minutos en coche al este del núcleo urbano de Jasper, por la Old Fort Point Road, se encuentra Lac Beauvert, un pequeño lago de aguas verde glaciar en cuya orilla se alza el Fairmont Jasper Park Lodge. Con una valoración de 4.8★ (286 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: A pocos minutos en coche al este del núcleo urbano de Jasper, por la Old Fort Point Road, se encuentra Lac Beauvert, un pequeño lago de aguas verde glaciar en cuya orilla se alza el Fairmont Jasper Park Lodge. Lo ideal es recorrer el sendero llano que lo rodea a primera o a última hora del día, cuando el color del agua es más intenso y la orilla está tranquila. Reserve entre 1 y 2 horas para la visita y no olvide llevar un pase válido de Parks Canada.

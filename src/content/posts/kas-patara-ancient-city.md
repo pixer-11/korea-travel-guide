@@ -1,9 +1,6 @@
 ---
 title: 'Patara Ancient City: Kas Travel Guide (4.6★)'
-description: >-
-  Patara Ancient City sits between Kalkan and Kas on Turkey's Lycian coast,
-  combining a sprawling Roman-era ruin field with one of the country's longest
-  sandy beaches. 4.6★ (7,873 reviews) — what visitors say, hours, and tips.
+description: Patara Ancient City sits between Kalkan and Kas on Turkey's Lycian coast, combining a sprawling Roman-era ruin field with one of the country's longest sandy beaches. 4.6★ (7,873 reviews). What visitors say, hours, and tips.
 country: Turkey
 region: Kas
 category: attraction
@@ -61,35 +58,18 @@ place:
 tags:
   - kas
   - historic site
-quickAnswer: >-
-  Patara Ancient City sits between Kalkan and Kas on Turkey's Lycian coast,
-  combining a sprawling Roman-era ruin field with one of the country's longest
-  sandy beaches. Give it half a day: two to three hours for the ruins, then time
-  to swim. Aim for early morning — the site opens at 8am and stays calmer
-  through the morning than the 12pm–6pm weekend crush.
+quickAnswer: 'Patara Ancient City sits between Kalkan and Kas on Turkey''s Lycian coast, combining a sprawling Roman-era ruin field with one of the country''s longest sandy beaches. Give it half a day: two to three hours for the ruins, then time to swim. Aim for early morning. The site opens at 8am and stays calmer through the morning than the 12pm–6pm weekend crush.'
 faq:
   - q: How long should I spend at Patara?
-    a: >-
-      Plan on two to three hours for the ruins alone. If you're adding the
-      beach, allow half a day total.
+    a: Plan on two to three hours for the ruins alone. If you're adding the beach, allow half a day total.
   - q: When is the quietest time to visit?
-    a: >-
-      Both weekdays and weekends are calmest within the 8am–11pm window; the
-      crowd spike is specifically 12pm–6pm on weekends, so arriving near opening
-      is your best bet.
+    a: Both weekdays and weekends are calmest within the 8am–11pm window; the crowd spike is specifically 12pm–6pm on weekends, so arriving near opening is your best bet.
   - q: How do I get to Patara without a car?
-    a: >-
-      Seasonal dolmuş (shared minibuses) run from both Kalkan and Kas to the
-      Patara turnoff, or you can take a short taxi ride from either town.
+    a: Seasonal dolmuş (shared minibuses) run from both Kalkan and Kas to the Patara turnoff, or you can take a short taxi ride from either town.
   - q: Can I visit the ruins and the beach in one trip?
-    a: >-
-      Yes — the same ticket road leads to both. Most visitors do the ruins
-      first, then walk down to the beach to swim afterward.
+    a: Yes, the same ticket road leads to both. Most visitors do the ruins first, then walk down to the beach to swim afterward.
   - q: What should I bring?
-    a: >-
-      Water, sun protection, closed shoes for uneven paths, and a swimsuit if
-      you plan to hit the beach afterward. Cash as backup for the entrance fee
-      is a good idea.
+    a: Water, sun protection, closed shoes for uneven paths, and a swimsuit if you plan to hit the beach afterward. Cash as backup for the entrance fee is a good idea.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-10'

@@ -1,6 +1,6 @@
 ---
 title: "Paperchain Bookstore: Canberra Travel Guide (4.7★)"
-description: "Paperchain Bookstore is an independent bookshop at 34 Franklin St, Griffith, in the Manuka shopping village of Canberra's inner south, trading since 1982. 4.7★ (288 reviews) — what visitors say, hours, and tips."
+description: Paperchain Bookstore is an independent bookshop at 34 Franklin St, Griffith, in the Manuka shopping village of Canberra's inner south, trading since 1982. 4.7★ (288 reviews). What visitors say, hours, and tips.
 country: "Australia"
 region: "Canberra"
 category: "hidden-gem"

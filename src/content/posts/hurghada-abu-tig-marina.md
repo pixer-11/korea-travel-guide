@@ -1,9 +1,6 @@
 ---
 title: 'Abu Tig Marina: Hurghada Travel Guide (4.8★)'
-description: >-
-  Abu Tig Marina is the yacht harbour and waterfront promenade of El Gouna, the
-  lagoon resort town just north of Hurghada city. 4.8★ (423 reviews) — what
-  visitors say, hours, and tips.
+description: Abu Tig Marina is the yacht harbour and waterfront promenade of El Gouna, the lagoon resort town just north of Hurghada city. 4.8★ (423 reviews). What visitors say, hours, and tips.
 country: Egypt
 region: Hurghada
 category: hidden-gem

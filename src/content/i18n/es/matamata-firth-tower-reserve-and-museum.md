@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: matamata-firth-tower-reserve-and-museum
-srcHash: '449462c227f8'
+srcHash: 'd41b60cb6f36'
 title: 'Reserva y Museo Firth Tower: guía de viaje de Matamata (4.6★)'
 description: La Reserva y Museo Firth Tower (Firth Tower Reserve and Museum) se encuentra en Tower Road, a unos 3 km al noreste del centro de Matamata. Con 4.6★ (409 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
 quickAnswer: En Tower Road, a unos 3 km al noreste del centro de Matamata, se encuentra la Reserva y Museo Firth Tower (Firth Tower Reserve and Museum). Su pieza central es una torre de hormigón de 1882 que albergó la oficina de la finca de Matamata y que hoy acoge exposiciones de historia local. Actualmente abre de jueves a lunes, de 10am a 4pm, y cierra martes y miércoles. Calcule entre una y dos horas de visita y combínela con Hobbiton o con las cataratas Wairere.

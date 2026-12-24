@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: victoria-miniature-world
-srcHash: 'dd1fa8028d7a'
+srcHash: 'b2dbf9d6d13a'
 title: 'Miniature World: guía de viaje de Victoria (4.6★)'
 description: En el edificio del Fairmont Empress, junto al Inner Harbour del centro de Victoria, Miniature World (649 Humboldt St) reúne dioramas y maquetas ferroviarias construidos a mano. Con una valoración de 4.6★ en 3,687 reseñas, aquí encontrará la opinión de los visitantes, el horario y consejos prácticos.
 quickAnswer: Miniature World es un museo de dioramas y maquetas ferroviarias hechos a mano. Ocupa parte del edificio del Fairmont Empress, en el 649 Humboldt St, frente al Inner Harbour del centro de Victoria. Calcule entre 1–1.5 horas de visita. Los fines de semana entre las 12pm y las 5pm hay más gente que nunca, así que conviene llegar cerca de la apertura, que actualmente es a las 10am.

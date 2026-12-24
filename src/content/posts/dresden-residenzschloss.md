@@ -1,10 +1,6 @@
 ---
 title: 'Residenzschloss: Dresden Travel Guide (4.7★)'
-description: >-
-  The Residenzschloss in Dresden is the rebuilt royal palace at Taschenberg 2 in
-  the Altstadt, home to the Green Vault treasuries, the Armoury, the Turkish
-  Chamber and the Coin Cabinet. 4.7★ (13,220 reviews) — what visitors say,
-  hours, and tips.
+description: The Residenzschloss in Dresden is the rebuilt royal palace at Taschenberg 2 in the Altstadt, home to the Green Vault treasuries, the Armoury, the Turkish Chamber and the Coin Cabinet. 4.7★ (13,220 reviews). What visitors say, hours, and tips.
 country: Germany
 region: Dresden
 category: attraction

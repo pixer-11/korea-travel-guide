@@ -1,9 +1,6 @@
 ---
 title: 'Siola Surabaya Museum: Travel Guide (4.6★)'
-description: >-
-  Siola Surabaya Museum sits right on Jl. Tunjungan in the Genteng district of
-  downtown Surabaya, inside a restored 1877 Dutch-era department store building.
-  4.6★ (8,397 reviews) — what visitors say, hours, and tips.
+description: Siola Surabaya Museum sits right on Jl. Tunjungan in the Genteng district of downtown Surabaya, inside a restored 1877 Dutch-era department store building. 4.6★ (8,397 reviews). What visitors say, hours, and tips.
 country: Indonesia
 region: Surabaya
 category: attraction

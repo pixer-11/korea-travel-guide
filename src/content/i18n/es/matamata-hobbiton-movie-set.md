@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: matamata-hobbiton-movie-set
-srcHash: 'eaa9446aeeeb'
+srcHash: '210d63c921e7'
 title: 'Hobbiton Movie Set: guía de viaje de Matamata (4.7★)'
 description: En una granja ovina en plena actividad de Buckland Road, a unos 15 minutos en coche de Matamata, en la región neozelandesa de Waikato, se encuentra el Hobbiton Movie Set. Con una valoración de 4.7★ (284 reseñas), le contamos qué opinan los visitantes, los horarios y algunos consejos prácticos.
 quickAnswer: El Hobbiton Movie Set ocupa una granja ovina en plena actividad de Buckland Road, a unos 15 minutos en coche de Matamata, en la región neozelandesa de Waikato. Solo puede visitarse con visita guiada, y todas comienzan con un trayecto en autocar lanzadera hasta el plató. Conviene reservar por internet antes de ir y calcular unas dos horas y media en total, autocar incluido. Los horarios de salida de cada semana figuran en la web oficial.

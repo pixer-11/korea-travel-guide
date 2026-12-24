@@ -1,8 +1,6 @@
 ---
 title: 'Botanical Building: San Diego Travel Guide (4.7★)'
-description: >-
-  The Botanical Building in Balboa Park, San Diego, is open daily 10am–4pm and
-  free to enter. 4.7★ (5,169 reviews) — what visitors say, hours, and tips.
+description: The Botanical Building in Balboa Park, San Diego, is open daily 10am–4pm and free to enter. 4.7★ (5,169 reviews). What visitors say, hours, and tips.
 country: United States
 region: San Diego
 category: attraction

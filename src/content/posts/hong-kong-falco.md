@@ -1,6 +1,6 @@
 ---
 title: 'Falco: Hong Kong Travel Guide'
-description: 'Falco in Hong Kong, Hong Kong — a new/trending spot: what it is, where it is, and how to visit.'
+description: Falco is a coffee-by-day, cocktail-by-night bar tucked on Wa Lane in Sheung Wan, Hong Kong, and it's worth seeking out for the harissa-crusted lamb chops and the watermelon-cherry tomato gin and tonic.
 country: Hong Kong
 region: Hong Kong
 category: trendy

@@ -1,9 +1,6 @@
 ---
 title: 'Johnny Cash Museum: Nashville Travel Guide (4.6★)'
-description: >-
-  The Johnny Cash Museum sits on 3rd Avenue South in downtown Nashville, on the
-  lower level of a red-brick building a short walk from Broadway's honky-tonks.
-  4.6★ (11,586 reviews) — what visitors say, hours, and tips.
+description: The Johnny Cash Museum sits on 3rd Avenue South in downtown Nashville, on the lower level of a red-brick building a short walk from Broadway's honky-tonks. 4.6★ (11,586 reviews). What visitors say, hours, and tips.
 country: United States
 region: Nashville
 category: attraction

@@ -1,9 +1,6 @@
 ---
 title: 'Palermo Cathedral: Travel Guide (4.7★)'
-description: >-
-  Palermo Cathedral, on Via Vittorio Emanuele in the heart of the old city, is
-  open daily from 7am to 7pm. 4.7★ (52,601 reviews) — what visitors say, hours,
-  and tips.
+description: Palermo Cathedral, on Via Vittorio Emanuele in the heart of the old city, is open daily from 7am to 7pm. 4.7★ (52,601 reviews). What visitors say, hours, and tips.
 country: Italy
 region: Palermo
 category: attraction

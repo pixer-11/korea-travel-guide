@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: ulaanbaatar-choijin-lama-temple-museum
-srcHash: '7532da0361c3'
+srcHash: 'b068e0484834'
 title: 乔伊金喇嘛庙博物馆：乌兰巴托旅行指南（4.4★）
 description: 乔伊金喇嘛庙博物馆位于乌兰巴托市中心苏赫巴托尔区的Genden St，从苏赫巴托尔广场往南步行几分钟即到。评分4.4★（867条评价），游客评价、开放时间和游览建议都在这里。
 quickAnswer: 乔伊金喇嘛庙博物馆（Choijin Lama Temple Museum）位于乌兰巴托市中心苏赫巴托尔区的Genden St，从苏赫巴托尔广场往南步行几分钟即到。这座寺院建筑群建于20世纪初，后来改为博物馆。各座殿堂里陈列着佛教造像、卷轴绘画和查玛（tsam）法舞面具。游览大约需要1–1.5小时。目前每天上午9点–下午6点开放。开放时间可能随季节调整，出发前最好先查一下官方信息。

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: jakarta-mayestik-market
-srcHash: '517affedff60'
+srcHash: 'ec575a22694c'
 title: 'Mercado Mayestik: guía de viaje de Yakarta (4,5★)'
 description: 'El mercado Mayestik es un edificio de diez plantas en Kebayoran Baru, en el sur de Yakarta, famoso por sus telas: batik, encaje, brocado y tejidos lisos vendidos por metro. 4,5★ (33.951 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El mercado Mayestik es un edificio de diez plantas dedicado a las telas en Kebayoran Baru, sur de Yakarta, conocido por su batik, encaje, brocado y tejidos lisos que se venden por metro. Abre todos los días de 9:00 a 18:00. Conviene llegar por la mañana para tener tiempo de comparar puestos y aun así poder llevar la tela a un sastre ese mismo día.

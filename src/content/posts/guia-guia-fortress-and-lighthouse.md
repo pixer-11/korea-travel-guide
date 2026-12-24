@@ -1,9 +1,6 @@
 ---
 title: 'Guia Fortress and Lighthouse: Travel Guide (4.5★)'
-description: >-
-  Guia Fortress and Lighthouse sits on Guia Hill, the highest point of the Macau
-  peninsula, and is open 10am to 5pm every day. 4.5★ (1,003 reviews) — what
-  visitors say, hours, and tips.
+description: Guia Fortress and Lighthouse sits on Guia Hill, the highest point of the Macau peninsula, and is open 10am to 5pm every day. 4.5★ (1,003 reviews). What visitors say, hours, and tips.
 country: Macau
 region: Guia
 category: attraction

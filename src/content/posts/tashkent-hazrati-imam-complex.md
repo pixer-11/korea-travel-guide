@@ -1,9 +1,6 @@
 ---
 title: 'Hazrati Imam complex: Tashkent Travel Guide (4.7★)'
-description: >-
-  Hazrati Imam complex is Tashkent's spiritual and architectural heart, home to
-  the Uthman Quran and a cluster of turquoise-domed madrasahs and mosques in the
-  old city. 4.7★ (4,050 reviews) — what visitors say, hours, and tips.
+description: Hazrati Imam complex is Tashkent's spiritual and architectural heart, home to the Uthman Quran and a cluster of turquoise-domed madrasahs and mosques in the old city. 4.7★ (4,050 reviews). What visitors say, hours, and tips.
 country: Uzbekistan
 region: Tashkent
 category: attraction
@@ -49,25 +46,15 @@ quickAnswer: >-
   and thinnest crowds before tour buses arrive midday.
 faq:
   - q: How much time should I budget for Hazrati Imam complex?
-    a: >-
-      Plan on 1.5 to 2 hours to walk the plaza, visit the madrasahs, and see the
-      Uthman Quran without rushing.
+    a: Plan on 1.5 to 2 hours to walk the plaza, visit the madrasahs, and see the Uthman Quran without rushing.
   - q: Is there an entrance fee?
-    a: >-
-      The main grounds are generally free to enter, though the room holding the
-      Uthman Quran sometimes charges a small separate fee — confirm on arrival.
+    a: The main grounds are generally free to enter, though the room holding the Uthman Quran sometimes charges a small separate fee. Confirm on arrival.
   - q: What's the closest metro station?
-    a: >-
-      Chorsu station on the Yunusabad line, about a 10-15 minute walk north
-      through Tashkent's old city streets.
+    a: Chorsu station on the Yunusabad line, about a 10-15 minute walk north through Tashkent's old city streets.
   - q: What should I wear?
-    a: >-
-      Modest clothing covering shoulders and knees, plus a headscarf for women
-      entering prayer areas. Shoes come off before entering mosque interiors.
+    a: Modest clothing covering shoulders and knees, plus a headscarf for women entering prayer areas. Shoes come off before entering mosque interiors.
   - q: When is the best time to visit to avoid crowds?
-    a: >-
-      Shortly after the 9am opening is quietest. Midday tends to draw the most
-      tour groups, so aim for morning or late afternoon.
+    a: Shortly after the 9am opening is quietest. Midday tends to draw the most tour groups, so aim for morning or late afternoon.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-24'

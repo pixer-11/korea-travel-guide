@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: hanoi-vietnamese-super-cup-2026
-srcHash: '2af133ce7bfb'
+srcHash: '207a82741a16'
 title: 2026 베트남 슈퍼컵 핵심 정리 (하노이)
 description: V.리그 1 우승팀과 베트남컵 우승팀이 맞붙는 2026 베트남 슈퍼컵의 일정은 2026년 8월 30일, 장소는 하노이 도심의 항더이 경기장(Hàng Đẫy Stadium)이었습니다.
 quickAnswer: V.리그 1 우승팀과 베트남컵 우승팀이 맞붙는 2026 베트남 슈퍼컵의 일정은 2026년 8월 30일, 장소는 하노이 도심의 항더이 경기장(Hàng Đẫy Stadium)이었습니다.

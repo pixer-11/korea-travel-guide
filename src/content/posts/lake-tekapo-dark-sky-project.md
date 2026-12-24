@@ -1,6 +1,6 @@
 ---
 title: "Dark Sky Project: Lake Tekapo Travel Guide (4.5★)"
-description: "Dark Sky Project sits on the lakefront in Lake Tekapo township at 1 Motuariki Lane, and it's the base for guided stargazing tours and telescope viewing inside the Aoraki Mackenzie International Dark Sky Reserve. 4.5★ (2,483 reviews) — what visitors say, hours, and tips."
+description: Dark Sky Project sits on the lakefront in Lake Tekapo township at 1 Motuariki Lane, and it's the base for guided stargazing tours and telescope viewing inside the Aoraki Mackenzie International Dark Sky Reserve. 4.5★ (2,483 reviews). What visitors say, hours, and tips.
 country: "New Zealand"
 region: "Lake Tekapo"
 category: "attraction"

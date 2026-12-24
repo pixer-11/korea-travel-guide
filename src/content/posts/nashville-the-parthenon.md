@@ -1,9 +1,6 @@
 ---
 title: 'The Parthenon: Nashville Travel Guide (4.6★)'
-description: >-
-  The Parthenon sits in the middle of Centennial Park just west of downtown
-  Nashville, open daily (9am–4:30pm Mon–Sat, 12:30–4:30pm Sunday). 4.6★ (15,719
-  reviews) — what visitors say, hours, and tips.
+description: The Parthenon sits in the middle of Centennial Park just west of downtown Nashville, open daily (9am–4:30pm Mon–Sat, 12:30–4:30pm Sunday). 4.6★ (15,719 reviews). What visitors say, hours, and tips.
 country: United States
 region: Nashville
 category: hidden-gem
@@ -55,26 +52,15 @@ quickAnswer: >-
   shot at a quiet look at the statue.
 faq:
   - q: How long should I spend at the Parthenon?
-    a: >-
-      Plan 45–75 minutes for the statue of Athena Parthenos and the art
-      galleries, plus extra time if you want to walk the surrounding Centennial
-      Park.
+    a: Plan 45–75 minutes for the statue of Athena Parthenos and the art galleries, plus extra time if you want to walk the surrounding Centennial Park.
   - q: What are the opening hours?
-    a: >-
-      9am–4:30pm Monday through Saturday, and a shorter 12:30–4:30pm on Sundays.
-      Confirm current hours before visiting, especially around holidays.
+    a: 9am–4:30pm Monday through Saturday, and a shorter 12:30–4:30pm on Sundays. Confirm current hours before visiting, especially around holidays.
   - q: When is it least crowded?
-    a: >-
-      Weekday mornings right at opening are calmest. It's a heavily visited
-      landmark, so afternoons and weekends draw noticeably bigger crowds.
+    a: Weekday mornings right at opening are calmest. It's a heavily visited landmark, so afternoons and weekends draw noticeably bigger crowds.
   - q: How do I get there without a car?
-    a: >-
-      WeGo bus routes run along West End Avenue with stops a short walk from the
-      park entrance, or it's about a 35–40 minute walk from downtown Nashville.
+    a: WeGo bus routes run along West End Avenue with stops a short walk from the park entrance, or it's about a 35–40 minute walk from downtown Nashville.
   - q: Is there anything else to do nearby?
-    a: >-
-      Centennial Park surrounds the building with a lake, walking paths, a
-      sunken garden, and a WWI memorial — easy to combine with your visit.
+    a: Centennial Park surrounds the building with a lake, walking paths, a sunken garden, and a WWI memorial, easy to combine with your visit.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-21'

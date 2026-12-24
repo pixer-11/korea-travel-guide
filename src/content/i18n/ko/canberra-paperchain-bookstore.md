@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: canberra-paperchain-bookstore
-srcHash: 'ca1f5a6f2102'
+srcHash: '6962ba637ee4'
 title: '페이퍼체인 서점: 캔버라 여행 가이드 (4.7★)'
 description: 페이퍼체인 서점은 캔버라 남부 도심 마누카 쇼핑 빌리지의 34 Franklin St, Griffith에서 1982년부터 영업해 온 독립 서점입니다. 평점 4.7★(리뷰 288개)를 받은 이곳의 방문객 후기와 영업시간, 방문 팁을 정리했습니다.
 quickAnswer: 페이퍼체인 서점(Paperchain Bookstore)은 캔버라 남부 도심의 마누카 쇼핑 빌리지에 있는 독립 서점입니다. 주소는 34 Franklin St, Griffith이며 1982년부터 영업하고 있습니다. 현재 영업시간은 월요일부터 토요일까지 오전 9시~오후 7시, 일요일은 오전 9시~오후 5시입니다. 평일에는 낮 12시~오후 3시가 대체로 가장 한산합니다. 주말에는 오후 2시~3시를 피하고, 토요일 늦은 오후에 들르시는 편이 좋습니다.

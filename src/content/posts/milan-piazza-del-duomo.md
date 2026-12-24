@@ -52,29 +52,15 @@ quickAnswer: >-
   queuing for the Duomo or its rooftop terraces.
 faq:
   - q: How do I get to Piazza del Duomo?
-    a: >-
-      Take metro line M1 (red) or M3 (yellow) to Duomo station and follow the
-      exit signposted Piazza del Duomo, which leads directly into the square.
+    a: Take metro line M1 (red) or M3 (yellow) to Duomo station and follow the exit signposted Piazza del Duomo, which leads directly into the square.
   - q: How long should I spend at Piazza del Duomo?
-    a: >-
-      Allow 20-30 minutes to see the square itself, plus 1-2 hours if you're
-      also visiting the cathedral interior, rooftop terraces, or the Galleria's
-      shops and cafés.
+    a: Allow 20-30 minutes to see the square itself, plus 1-2 hours if you're also visiting the cathedral interior, rooftop terraces, or the Galleria's shops and cafés.
   - q: What's the best time of day to visit?
-    a: >-
-      Early morning before 9am or evening after 7pm are calmest and give the
-      best light on the facade; midday and weekend afternoons draw the biggest
-      crowds.
+    a: Early morning before 9am or evening after 7pm are calmest and give the best light on the facade; midday and weekend afternoons draw the biggest crowds.
   - q: Is it worth buying tickets in advance?
-    a: >-
-      Yes — buying timed-entry tickets online for the Duomo and its rooftop
-      terraces in advance lets you skip the on-site queues, which can be long,
-      especially in the middle of the day.
+    a: Yes, buying timed-entry tickets online for the Duomo and its rooftop terraces in advance lets you skip the on-site queues, which can be long, especially in the middle of the day.
   - q: What else is near Piazza del Duomo?
-    a: >-
-      The Royal Palace (Palazzo Reale) sits right on the square, and the
-      Galleria Vittorio Emanuele II arcade opens directly off it, leading toward
-      La Scala opera house a short walk away.
+    a: The Royal Palace (Palazzo Reale) sits right on the square, and the Galleria Vittorio Emanuele II arcade opens directly off it, leading toward La Scala opera house a short walk away.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-17'

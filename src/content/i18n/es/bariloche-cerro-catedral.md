@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bariloche-cerro-catedral
-srcHash: '8d1dc6a1549f'
+srcHash: '87e09fe017ba'
 title: 'Cerro Catedral: guía de viaje de Bariloche (4.5★)'
 description: 'A unos 20 km al suroeste del centro de Bariloche se alza Cerro Catedral, el cerro de esquí de la ciudad, al que se llega en media hora aproximadamente en coche o en la línea 55 de autobús. 4.5★ (3,434 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: A unos 20 km al suroeste del centro de Bariloche se alza Cerro Catedral, el cerro de esquí de la ciudad. Se llega en media hora aproximadamente, ya sea en coche o en la línea 55 del autobús urbano. Para esquiar conviene ir entre finales de junio y septiembre. De diciembre a marzo, en cambio, es temporada de senderismo, con vistas al lago Gutiérrez y al Nahuel Huapi. En cualquiera de los dos casos, reserve un día entero.

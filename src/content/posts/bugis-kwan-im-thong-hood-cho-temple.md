@@ -1,8 +1,6 @@
 ---
 title: 'Kwan Im Thong Hood Cho Temple: Bugis Travel Guide (4.7★)'
-description: >-
-  Kwan Im Thong Hood Cho Temple sits on Waterloo Street in Bugis, open daily
-  7am–6:30pm. 4.7★ (8,390 reviews) — what visitors say, hours, and tips.
+description: Kwan Im Thong Hood Cho Temple sits on Waterloo Street in Bugis, open daily 7am–6:30pm. 4.7★ (8,390 reviews). What visitors say, hours, and tips.
 country: Singapore
 region: Bugis
 category: attraction

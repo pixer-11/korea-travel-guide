@@ -1,9 +1,6 @@
 ---
 title: 'Dongmun Traditional Market: Jeju Travel Guide (4.1★)'
-description: >-
-  Dongmun Traditional Market is Jeju City's oldest permanent market, a few
-  streets inland from the old harbour. 4.1★ (35,695 reviews) — what visitors
-  say, hours, and tips.
+description: Dongmun Traditional Market is Jeju City's oldest permanent market, a few streets inland from the old harbour. 4.1★ (35,695 reviews). What visitors say, hours, and tips.
 country: South Korea
 region: Jeju
 category: hidden-gem

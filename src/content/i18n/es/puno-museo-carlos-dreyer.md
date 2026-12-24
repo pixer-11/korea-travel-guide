@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: puno-museo-carlos-dreyer
-srcHash: '3c4fce62e786'
+srcHash: '1b51d5af4aeb'
 title: 'Museo Carlos Dreyer: guía de viaje de Puno (4.5★)'
 description: A pocos pasos de la Plaza de Armas, en pleno centro de Puno, el Museo Carlos Dreyer es un pequeño museo situado en la calle Conde de Lemos. Con 4.5★ (291 reseñas), le contamos qué opinan los visitantes, cuál es su horario y algunos consejos útiles.
 quickAnswer: A pocos pasos de la Plaza de Armas, en pleno centro de Puno, el Museo Carlos Dreyer es un pequeño museo situado en la calle Conde de Lemos. Sus salas reúnen los cuadros del altiplano pintados por Carlos Dreyer junto a objetos y obras de arte incas y coloniales. Actualmente abre de lunes a viernes, de 9am a 6pm, y cierra los fines de semana. Conviene, por tanto, reservarle un día laborable y calcular alrededor de una hora de visita.

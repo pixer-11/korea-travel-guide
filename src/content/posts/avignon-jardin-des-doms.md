@@ -1,9 +1,6 @@
 ---
 title: 'Jardin des Doms: Avignon Travel Guide (4.5★)'
-description: >-
-  Jardin des Doms is the hilltop park directly above the Palais des Papes, open
-  daily 7:30am–10pm, with sweeping views over the Rhône and the Pont
-  Saint-Bénézet. 4.5★ (4,026 reviews) — what visitors say, hours, and tips.
+description: Jardin des Doms is the hilltop park directly above the Palais des Papes, open daily 7:30am–10pm, with sweeping views over the Rhône and the Pont Saint-Bénézet. 4.5★ (4,026 reviews). What visitors say, hours, and tips.
 country: France
 region: Avignon
 category: attraction
@@ -70,34 +67,18 @@ place:
 tags:
   - avignon
   - top attraction
-quickAnswer: >-
-  Jardin des Doms is the hilltop park directly above the Palais des Papes, open
-  daily 7:30am–10pm, with sweeping views over the Rhône and the Pont
-  Saint-Bénézet. Climb up in late afternoon for the best light, and go early
-  morning or after 8pm if you want the paths to yourself — weekends get busy
-  from noon to 8pm. Budget 45 minutes to an hour, more if you linger by the pond
-  or the café.
+quickAnswer: Jardin des Doms is the hilltop park directly above the Palais des Papes, open daily 7:30am–10pm, with sweeping views over the Rhône and the Pont Saint-Bénézet. Climb up in late afternoon for the best light, and go early morning or after 8pm if you want the paths to yourself. Weekends get busy from noon to 8pm. Budget 45 minutes to an hour, more if you linger by the pond or the café.
 faq:
   - q: How do I get to Jardin des Doms?
-    a: >-
-      Walk up Montée des Moulins from the Palais des Papes (about 10-15 minutes
-      on foot from Place de l'Horloge), or take the small lift/funicular near
-      the palace if you'd rather skip the climb.
+    a: Walk up Montée des Moulins from the Palais des Papes (about 10-15 minutes on foot from Place de l'Horloge), or take the small lift/funicular near the palace if you'd rather skip the climb.
   - q: Is there an entry fee?
-    a: 'No, the garden is free and open to the public daily from 7:30am to 10pm.'
+    a: No, the garden is free and open to the public daily from 7:30am to 10pm.
   - q: When is the quietest time to visit?
-    a: >-
-      On weekdays, 8pm to 10pm is calmest. On weekends the park stays relatively
-      quiet from 8am onward, but fills up between noon and 8pm — try to avoid
-      that window.
+    a: On weekdays, 8pm to 10pm is calmest. On weekends the park stays relatively quiet from 8am onward, but fills up between noon and 8pm. Try to avoid that window.
   - q: How long should I plan to spend there?
-    a: >-
-      45 minutes covers the main terraces and pond; give it a full hour if you
-      want to sit down at the café or linger over the view.
+    a: 45 minutes covers the main terraces and pond; give it a full hour if you want to sit down at the café or linger over the view.
   - q: What's nearby?
-    a: >-
-      The Palais des Papes and Pont Saint-Bénézet are both within a short walk
-      downhill, making the garden an easy add-on to either visit.
+    a: The Palais des Papes and Pont Saint-Bénézet are both within a short walk downhill, making the garden an easy add-on to either visit.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-23'

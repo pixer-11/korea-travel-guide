@@ -1,6 +1,6 @@
 ---
 title: "Mercado San Telmo: Buenos Aires Travel Guide (4.5★)"
-description: "Mercado San Telmo is a covered 1897 iron-and-glass market at Bolívar 970 in the San Telmo neighbourhood of Buenos Aires, mixing produce stalls, antique dealers and casual food counters. 4.5★ (29,105 reviews) — what visitors say, hours, and tips."
+description: Mercado San Telmo is a covered 1897 iron-and-glass market at Bolívar 970 in the San Telmo neighbourhood of Buenos Aires, mixing produce stalls, antique dealers and casual food counters. 4.5★ (29,105 reviews). What visitors say, hours, and tips.
 country: "Argentina"
 region: "Buenos Aires"
 category: "attraction"

@@ -1,6 +1,6 @@
 ---
 title: 'Mu Ko Ang Thong National Marine Park: Koh Samui Travel Guide'
-description: Mu Ko Ang Thong National Marine Park is an archipelago of 42 limestone islands off Koh Samui, reached only by organized boat tour or private charter from Bangrak or Nathon pier. 4.7★ (4,672 reviews) — what visitors say, hours, and tips.
+description: Mu Ko Ang Thong National Marine Park is an archipelago of 42 limestone islands off Koh Samui, reached only by organized boat tour or private charter from Bangrak or Nathon pier. 4.7★ (4,672 reviews). What visitors say, hours, and tips.
 country: Thailand
 region: Koh Samui
 category: attraction

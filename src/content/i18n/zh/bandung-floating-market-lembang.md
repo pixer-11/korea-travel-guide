@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: bandung-floating-market-lembang
-srcHash: '8c6aa9941a09'
+srcHash: '15b6f7df92b6'
 title: 万隆浮罗冒山水上市场（Floating Market Lembang）攻略：4.5星好评的水上美食体验
 description: 浮罗冒山水上市场位于万隆市区以北的冷宾（Lembang）大酒店路（Jl. Grand Hotel）上，整个市场围绕一片小湖而建，摊贩们不摆摊设点，而是划着木船在湖面上卖吃食。这里评分高达4.5星（56,329条评价），本文告诉你游客的真实评价、营业时间和实用建议。
 quickAnswer: 浮罗冒山水上市场位于万隆市区以北的冷宾大酒店路（Jl. Grand Hotel）上，围绕一片小湖而建，摊贩不设摊位，而是划着木船在湖上卖食物。这里人气很旺，想少排队的话，工作日早上刚开门时是最佳时机。建议预留两到三个小时，既能吃东西，又能逛逛周边的花园和兔子乐园，还能沿湖边小道散散步。

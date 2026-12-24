@@ -1,6 +1,6 @@
 ---
 title: 'Milli: Singapore Travel Guide'
-description: 'Milli in Singapore, Singapore — a new/trending spot: what it is, where it is, and how to visit.'
+description: Milli is a two-storey rooftop restaurant, bar, and lounge perched above the National Gallery Singapore in the Civic District, giving sweeping views over the Padang, Marina Bay, and the colonial-era skyline.
 country: Singapore
 region: Singapore
 category: trendy
@@ -21,11 +21,11 @@ faq:
   - q: How do I get to Milli by MRT?
     a: City Hall station (North-South and East-West lines) is the closest stop, a short walk to the National Gallery Singapore building on St Andrew's Road/Coleman Street. Raffles Place and Esplanade stations also work if you're coming from those areas.
   - q: Do I need a reservation?
-    a: Yes — as a newly opened rooftop in a prime, high-visibility location, walk-ins are unlikely to get a view table, especially in the evening. Book ahead through Milli's own channels.
+    a: Yes, as a newly opened rooftop in a prime, high-visibility location, walk-ins are unlikely to get a view table, especially in the evening. Book ahead through Milli's own channels.
   - q: What are Milli's opening hours?
     a: Hours weren't fully settled publicly at time of writing since the venue only opened in late May 2026. Confirm current hours directly with Milli or its booking platform before you go.
   - q: Is Milli part of the National Gallery museum ticket?
-    a: No — Milli operates as an independent restaurant, bar, and lounge on top of the National Gallery building, with its own entrance and hours separate from museum admission.
+    a: No, Milli operates as an independent restaurant, bar, and lounge on top of the National Gallery building, with its own entrance and hours separate from museum admission.
   - q: What's the best time of day to visit?
     a: Late afternoon into early evening, so you can watch the Padang and skyline shift from daylight to lit-up night from the same seat. Weeknights tend to be calmer than Friday and Saturday evenings.
 aiGenerated: true

@@ -1,10 +1,6 @@
 ---
 title: 'Parc Phœnix: Nice Travel Guide (4.2★)'
-description: >-
-  Parc Phœnix is a large botanical garden and free-entry zoo on the western
-  Promenade des Anglais, best known for its huge tropical glasshouse, aviaries,
-  otters and wallabies. 4.2★ (12,947 reviews) — what visitors say, hours, and
-  tips.
+description: Parc Phœnix is a large botanical garden and free-entry zoo on the western Promenade des Anglais, best known for its huge tropical glasshouse, aviaries, otters and wallabies. 4.2★ (12,947 reviews). What visitors say, hours, and tips.
 country: France
 region: Nice
 category: attraction
@@ -67,26 +63,15 @@ quickAnswer: >-
   which stays calm all day. Give yourself two to three hours to see it properly.
 faq:
   - q: How do I get to Parc Phœnix without a car?
-    a: >-
-      Take Tram Line 2 to the Parc Phœnix stop — it drops you right at the
-      entrance, about 20 minutes from central Nice.
+    a: Take Tram Line 2 to the Parc Phœnix stop — it drops you right at the entrance, about 20 minutes from central Nice.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekdays stay calm all day. On weekends, arrive between 9:30am and 10am,
-      right at opening, before crowds build from noon to 6pm.
+    a: Weekdays stay calm all day. On weekends, arrive between 9:30am and 10am, right at opening, before crowds build from noon to 6pm.
   - q: How long should I plan to spend there?
-    a: >-
-      Most visitors need two to three hours to see the glasshouse, gardens and
-      animal enclosures without rushing.
+    a: Most visitors need two to three hours to see the glasshouse, gardens and animal enclosures without rushing.
   - q: Is entry free?
-    a: >-
-      The gardens and zoo areas are typically free to enter, though the
-      glasshouse and some exhibits can have a small charge — confirm current
-      pricing at the entrance.
+    a: The gardens and zoo areas are typically free to enter, though the glasshouse and some exhibits can have a small charge. Confirm current pricing at the entrance.
   - q: What's nearby if I want to extend the visit?
-    a: >-
-      The Promenade des Anglais runs right outside, and the same tram line
-      connects onward to Nice's Old Town and main museums.
+    a: The Promenade des Anglais runs right outside, and the same tram line connects onward to Nice's Old Town and main museums.
 aiGenerated: true
 draft: false
 updatedDate: '2026-09-26'

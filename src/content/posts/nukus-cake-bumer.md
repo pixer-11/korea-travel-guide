@@ -1,9 +1,6 @@
 ---
 title: 'Cake "Bumer": Nukus Travel Guide (4.1★)'
-description: >-
-  Cake "Bumer" is a bakery-café on Т. Кайыпбергенов 54 in Nukus, open daily
-  8:30am–11pm, known for its cakes, pastries and light meals in a bright, modern
-  setting. 4.1★ (173 reviews) — what visitors say, hours, and tips.
+description: Cake "Bumer" is a bakery-café on Т. Кайыпбергенов 54 in Nukus, open daily 8:30am–11pm, known for its cakes, pastries and light meals in a bright, modern setting. 4.1★ (173 reviews). What visitors say, hours, and tips.
 country: Uzbekistan
 region: Nukus
 category: trendy
@@ -55,26 +52,15 @@ quickAnswer: >-
   outside the dinner rush (roughly 7–9pm) if you want a table without waiting.
 faq:
   - q: What are the opening hours for Cake "Bumer"?
-    a: >-
-      It's open daily from 8:30am to 11:00pm, with no day off — one of the
-      longer daily windows among Nukus cafés.
+    a: It's open daily from 8:30am to 11:00pm, with no day off — one of the longer daily windows among Nukus cafés.
   - q: How much does it cost to eat there?
-    a: >-
-      It's mid-range for Nukus — not the cheapest bakery in town, but
-      reasonable, especially for cake by the slice rather than a whole cake
-      order.
+    a: It's mid-range for Nukus, not the cheapest bakery in town, but reasonable, especially for cake by the slice rather than a whole cake order.
   - q: Is it easy to get to from central Nukus?
-    a: >-
-      Yes — it's a short taxi or ride-hail ride from most central hotels and the
-      main square; show the driver the Cyrillic address if needed.
+    a: Yes, it's a short taxi or ride-hail ride from most central hotels and the main square; show the driver the Cyrillic address if needed.
   - q: When is the best time to visit to avoid crowds?
-    a: >-
-      Mornings tend to be calmer for coffee and pastries; try to avoid the
-      roughly 7–9pm dinner-hour rush if you want a table without waiting.
+    a: Mornings tend to be calmer for coffee and pastries; try to avoid the roughly 7–9pm dinner-hour rush if you want a table without waiting.
   - q: What's nearby worth combining with a visit?
-    a: >-
-      The Savitsky Museum, famous for its Soviet avant-garde art collection, is
-      a natural pairing — sightsee, then stop for cake and tea afterward.
+    a: The Savitsky Museum, famous for its Soviet avant-garde art collection, is a natural pairing — sightsee, then stop for cake and tea afterward.
 aiGenerated: true
 draft: false
 updatedDate: '2026-09-27'

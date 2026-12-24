@@ -1,10 +1,6 @@
 ---
 title: 'Antalya Toy Museum: Travel Guide (4.6★)'
-description: >-
-  The Antalya Toy Museum sits inside a restored Ottoman-era stone house in the
-  old town of Kaleiçi, just above the yacht harbor, and holds several thousand
-  toys made between the 1860s and the 1990s. 4.6★ (1,623 reviews) — what
-  visitors say, hours, and tips.
+description: The Antalya Toy Museum sits inside a restored Ottoman-era stone house in the old town of Kaleiçi, just above the yacht harbor, and holds several thousand toys made between the 1860s and the 1990s. 4.6★ (1,623 reviews). What visitors say, hours, and tips.
 country: Turkey
 region: Antalya
 category: attraction
@@ -55,25 +51,15 @@ quickAnswer: >-
   early on a weekday morning to have the creaky wooden rooms mostly to yourself.
 faq:
   - q: What are the opening hours?
-    a: 'Tuesday through Sunday, 9:00 AM to 6:00 PM. It''s closed all day Monday.'
+    a: Tuesday through Sunday, 9:00 AM to 6:00 PM. It's closed all day Monday.
   - q: How much time should I plan for the visit?
-    a: >-
-      About 30–45 minutes is enough for most visitors, even reading the labels
-      carefully.
+    a: About 30–45 minutes is enough for most visitors, even reading the labels carefully.
   - q: How do I get to the Antalya Toy Museum?
-    a: >-
-      It's inside Kaleiçi (Antalya's old town) on Yat Limanı Sokak, just above
-      the yacht harbor — reachable on foot from anywhere in the old town, or by
-      taxi to the edge of the pedestrian zone.
+    a: It's inside Kaleiçi (Antalya's old town) on Yat Limanı Sokak, just above the yacht harbor — reachable on foot from anywhere in the old town, or by taxi to the edge of the pedestrian zone.
   - q: When is the best time to visit to avoid crowds?
-    a: >-
-      Weekday mornings shortly after the 9am opening tend to be quietest, before
-      tour groups and cruise-day visitors arrive.
+    a: Weekday mornings shortly after the 9am opening tend to be quietest, before tour groups and cruise-day visitors arrive.
   - q: Is it worth visiting with kids?
-    a: >-
-      Yes — the wind-up toys, dollhouses and tin robots tend to appeal to
-      children, though the small rooms and glass cases suit a calm, close-up
-      look rather than running around.
+    a: Yes, the wind-up toys, dollhouses and tin robots tend to appeal to children, though the small rooms and glass cases suit a calm, close-up look rather than running around.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-25'

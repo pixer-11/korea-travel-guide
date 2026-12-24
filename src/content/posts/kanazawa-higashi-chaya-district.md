@@ -1,9 +1,6 @@
 ---
 title: 'Higashi Chaya District: Kanazawa Travel Guide (4.2★)'
-description: >-
-  Higashi Chaya District in Kanazawa is a preserved geisha teahouse quarter east
-  of the Asano River, easily reached by bus or taxi from Kanazawa Station. 4.2★
-  (24,548 reviews) — what visitors say, hours, and tips.
+description: Higashi Chaya District in Kanazawa is a preserved geisha teahouse quarter east of the Asano River, easily reached by bus or taxi from Kanazawa Station. 4.2★ (24,548 reviews). What visitors say, hours, and tips.
 country: Japan
 region: Kanazawa
 category: attraction
@@ -82,39 +79,18 @@ place:
 tags:
   - kanazawa
   - historic site
-quickAnswer: >-
-  Higashi Chaya District in Kanazawa is a preserved geisha teahouse quarter east
-  of the Asano River, easily reached by bus or taxi from Kanazawa Station. It's
-  a district, not a ticketed site, so it's open around the clock — but for the
-  atmospheric wooden-lattice streets without crowds, come before 10am. Weekends
-  from 10am to 6pm are when tour groups pack the main lane.
+quickAnswer: Higashi Chaya District in Kanazawa is a preserved geisha teahouse quarter east of the Asano River, easily reached by bus or taxi from Kanazawa Station. It's a district, not a ticketed site, so it's open around the clock, but for the atmospheric wooden-lattice streets without crowds, come before 10am. Weekends from 10am to 6pm are when tour groups pack the main lane.
 faq:
   - q: How do I get to Higashi Chaya District from Kanazawa Station?
-    a: >-
-      Take the Kanazawa Loop Bus or a city bus toward Hashiba-cho, then walk
-      about 5 minutes across the Asano River. A taxi takes roughly 10–15
-      minutes.
+    a: Take the Kanazawa Loop Bus or a city bus toward Hashiba-cho, then walk about 5 minutes across the Asano River. A taxi takes roughly 10–15 minutes.
   - q: Is there an entrance fee for Higashi Chaya District?
-    a: >-
-      No — it's a public street district, open 24/7 with no admission.
-      Individual sights like Shima Teahouse or Kaikaro charge a small entry fee
-      to go inside.
+    a: No, it's a public street district, open 24/7 with no admission. Individual sights like Shima Teahouse or Kaikaro charge a small entry fee to go inside.
   - q: When is the quietest time to visit?
-    a: >-
-      Foot traffic is calmest from 7am to 8am and again late in the evening, 8pm
-      to 11pm on weekdays and 9pm to 11pm on weekends. For the emptiest streets,
-      aim for right around 7am; avoid 10am–6pm on weekends, which is the busiest
-      window.
+    a: Foot traffic is calmest from 7am to 8am and again late in the evening, 8pm to 11pm on weekdays and 9pm to 11pm on weekends. For the emptiest streets, aim for right around 7am; avoid 10am–6pm on weekends, which is the busiest window.
   - q: How long should I spend here?
-    a: >-
-      Two to three hours covers the main street, a teahouse museum or two, and a
-      gold-leaf shop stop. Add 20–30 minutes if you walk across to Kazuemachi
-      district as well.
+    a: Two to three hours covers the main street, a teahouse museum or two, and a gold-leaf shop stop. Add 20–30 minutes if you walk across to Kazuemachi district as well.
   - q: Can I see a real geisha performance?
-    a: >-
-      A few teahouses still host performances, but these are typically by
-      reservation and limited in seating — arrange this in advance rather than
-      expecting a walk-in show.
+    a: A few teahouses still host performances, but these are typically by reservation and limited in seating — arrange this in advance rather than expecting a walk-in show.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-10'

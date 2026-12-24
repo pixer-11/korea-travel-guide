@@ -1,9 +1,6 @@
 ---
 title: 'Stanley Market: Travel Guide (4.0★)'
-description: >-
-  Stanley Market is a warren of narrow covered lanes on Hong Kong's south side,
-  packed with stalls selling clothing, silk, souvenirs and knock-off designer
-  goods. 4.0★ (8,795 reviews) — what visitors say, hours, and tips.
+description: Stanley Market is a warren of narrow covered lanes on Hong Kong's south side, packed with stalls selling clothing, silk, souvenirs and knock-off designer goods. 4.0★ (8,795 reviews). What visitors say, hours, and tips.
 country: Hong Kong
 region: Stanley
 category: hidden-gem
@@ -57,36 +54,18 @@ place:
 tags:
   - stanley
   - hidden gem
-quickAnswer: >-
-  Stanley Market is a warren of narrow covered lanes on Hong Kong's south side,
-  packed with stalls selling clothing, silk, souvenirs and knock-off designer
-  goods. It's calmest in the 10am–7pm window on both weekdays and weekends —
-  just avoid the weekend crush between 12pm and 5pm. Give it an hour or two,
-  then wander down to Stanley's waterfront for the real payoff.
+quickAnswer: Stanley Market is a warren of narrow covered lanes on Hong Kong's south side, packed with stalls selling clothing, silk, souvenirs and knock-off designer goods. It's calmest in the 10am–7pm window on both weekdays and weekends. Just avoid the weekend crush between 12pm and 5pm. Give it an hour or two, then wander down to Stanley's waterfront for the real payoff.
 faq:
   - q: How do I get to Stanley Market from Central?
-    a: >-
-      Take bus 6, 6X, 6A or 260 from the Exchange Square bus terminus in Central
-      — the ride takes about 25–30 minutes and drops you right near Stanley New
-      Street.
+    a: Take bus 6, 6X, 6A or 260 from the Exchange Square bus terminus in Central. The ride takes about 25–30 minutes and drops you right near Stanley New Street.
   - q: When is the quietest time to visit?
-    a: >-
-      Both weekdays and weekends stay calm from 10am to 7pm. Just avoid weekends
-      between 12pm and 5pm, when tour groups and day-trippers pack the lanes.
+    a: Both weekdays and weekends stay calm from 10am to 7pm. Just avoid weekends between 12pm and 5pm, when tour groups and day-trippers pack the lanes.
   - q: How long should I spend at the market?
-    a: >-
-      An hour is enough for a browse; give it two if you plan to bargain
-      properly. Pair it with a walk to the waterfront and Murray House
-      afterward.
-  - q: 'Should I bargain, and how much?'
-    a: >-
-      Yes — haggling is standard practice. Start around half the asking price
-      and negotiate toward the middle; vendors expect it.
+    a: An hour is enough for a browse; give it two if you plan to bargain properly. Pair it with a walk to the waterfront and Murray House afterward.
+  - q: Should I bargain, and how much?
+    a: Yes, haggling is standard practice. Start around half the asking price and negotiate toward the middle; vendors expect it.
   - q: What's nearby worth visiting after the market?
-    a: >-
-      Stanley's waterfront promenade, the relocated colonial-era Murray House
-      with its harbour-view restaurants, and the seaside Tin Hau Temple are all
-      a short walk away.
+    a: Stanley's waterfront promenade, the relocated colonial-era Murray House with its harbour-view restaurants, and the seaside Tin Hau Temple are all a short walk away.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-22'

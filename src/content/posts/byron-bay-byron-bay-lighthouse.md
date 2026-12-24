@@ -1,9 +1,6 @@
 ---
 title: 'Byron Bay Lighthouse: Travel Guide (4.8★)'
-description: >-
-  Byron Bay Lighthouse stands on Cape Byron at 59 Brownell Dr, about 3 km from
-  the Byron Bay town centre. 4.8★ (485 reviews) — what visitors say, hours, and
-  tips.
+description: Byron Bay Lighthouse stands on Cape Byron at 59 Brownell Dr, about 3 km from the Byron Bay town centre. 4.8★ (485 reviews). What visitors say, hours, and tips.
 country: Australia
 region: Byron Bay
 category: attraction

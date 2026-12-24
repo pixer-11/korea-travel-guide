@@ -1,9 +1,6 @@
 ---
 title: 'Phu Quoc National Park: Travel Guide (4.2★)'
-description: >-
-  Phu Quoc National Park covers roughly 70% of the island's northern half, a
-  UNESCO Biosphere Reserve of dense evergreen forest, waterfalls and rare
-  wildlife. 4.2★ (1,103 reviews) — what visitors say, hours, and tips.
+description: Phu Quoc National Park covers roughly 70% of the island's northern half, a UNESCO Biosphere Reserve of dense evergreen forest, waterfalls and rare wildlife. 4.2★ (1,103 reviews). What visitors say, hours, and tips.
 country: Vietnam
 region: Phu Quoc
 category: attraction
@@ -38,29 +35,15 @@ quickAnswer: >-
   afternoon storms roll in fast in the wet months.
 faq:
   - q: How do I get to Phu Quoc National Park without a tour?
-    a: >-
-      Rent a motorbike in Duong Dong and ride 30–45 minutes into the interior
-      toward Suoi Tranh or Suoi Da Ban waterfalls; a hired car or driver works
-      if you'd rather not ride.
+    a: Rent a motorbike in Duong Dong and ride 30–45 minutes into the interior toward Suoi Tranh or Suoi Da Ban waterfalls; a hired car or driver works if you'd rather not ride.
   - q: Is there an entrance fee?
-    a: >-
-      There's no formal ticket gate for the park itself, though some waterfall
-      access points charge a small local parking or entry fee — bring small cash
-      notes just in case.
+    a: There's no formal ticket gate for the park itself, though some waterfall access points charge a small local parking or entry fee. Bring small cash notes just in case.
   - q: How long should I spend at the park?
-    a: >-
-      Half a day covers a waterfall-and-village loop; allow a full day if you
-      want to hike deeper trails or combine it with Ham Ninh fishing village.
+    a: Half a day covers a waterfall-and-village loop; allow a full day if you want to hike deeper trails or combine it with Ham Ninh fishing village.
   - q: When is the best time to visit?
-    a: >-
-      Dry season, November to April, when trails are firm and afternoon storms
-      are rare; aim to arrive before 10am for cooler temperatures and calmer
-      trails.
+    a: Dry season, November to April, when trails are firm and afternoon storms are rare; aim to arrive before 10am for cooler temperatures and calmer trails.
   - q: What should I bring?
-    a: >-
-      Proper closed-toe shoes for slippery granite, water, snacks, sun
-      protection, and a full fuel tank — there's little infrastructure once
-      you're inside the park.
+    a: Proper closed-toe shoes for slippery granite, water, snacks, sun protection, and a full fuel tank. There's little infrastructure once you're inside the park.
 aiGenerated: true
 draft: true
 updatedDate: '2026-11-01'

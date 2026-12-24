@@ -1,10 +1,6 @@
 ---
 title: 'Ananuri Fortress Complex: Gudauri Travel Guide (4.6★)'
-description: >-
-  Ananuri Fortress Complex sits on the Georgian Military Road above the Zhinvali
-  Reservoir, roughly 45 km south of Gudauri and about 72 km north of Tbilisi, so
-  it makes an easy stop between the two. 4.6★ (16,154 reviews) — what visitors
-  say, hours, and tips.
+description: Ananuri Fortress Complex sits on the Georgian Military Road above the Zhinvali Reservoir, roughly 45 km south of Gudauri and about 72 km north of Tbilisi, so it makes an easy stop between the two. 4.6★ (16,154 reviews). What visitors say, hours, and tips.
 country: Georgia
 region: Gudauri
 category: attraction

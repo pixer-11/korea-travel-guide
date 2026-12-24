@@ -1,6 +1,6 @@
 ---
 title: 'Restaurant Caravan: Where to Eat in Tashkent'
-description: 'Restaurant Caravan in Tashkent, Uzbekistan — a new/trending spot: what it is, where it is, and how to visit.'
+description: Restaurant Caravan is a multi-story Uzbek restaurant in Tashkent known for serving two distinct styles of plov and for a following that includes local celebrities.
 country: Uzbekistan
 region: Tashkent
 category: restaurant

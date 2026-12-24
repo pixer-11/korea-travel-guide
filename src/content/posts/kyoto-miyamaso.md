@@ -1,6 +1,6 @@
 ---
 title: 'Miyamaso: Kyoto Travel Guide'
-description: 'Miyamaso in Kyoto, Japan — a new/trending spot: what it is, where it is, and how to visit.'
+description: Miyamaso is a mountain ryokan-restaurant deep in the Hanase valley, roughly an hour north of central Kyoto, that in 2026 became the city's first new.
 country: Japan
 region: Kyoto
 category: hidden-gem
@@ -14,11 +14,11 @@ faq:
   - q: How do I get to Miyamaso from central Kyoto?
     a: It's roughly an hour's drive north into the Hanase valley, well outside the subway and JR network. A hired car or taxi is the most practical option; local buses run toward Hanase but on limited schedules, so check timetables in advance if you plan to rely on them.
   - q: Do I need a reservation, and how far ahead?
-    a: Yes — reservations are essential and have become significantly harder to secure since Miyamaso earned Three MICHELIN Stars in 2026. Contact the ryokan directly as early as possible and reconfirm your booking, along with current hours, shortly before your visit.
+    a: Yes, reservations are essential and have become significantly harder to secure since Miyamaso earned Three MICHELIN Stars in 2026. Contact the ryokan directly as early as possible and reconfirm your booking, along with current hours, shortly before your visit.
   - q: What kind of food does Miyamaso serve?
     a: It's known for tsumikusa cuisine — kaiseki-style courses built around wild plants, mushrooms, roots and river fish foraged from the surrounding mountains, so the exact dishes change with what's seasonally available rather than following a fixed menu.
   - q: How long should I plan for the visit?
-    a: Treat it as a half-day-or-more excursion once you factor in the drive and an unhurried multi-course meal — it's not something to squeeze between other Kyoto sightseeing.
+    a: Treat it as a half-day-or-more excursion once you factor in the drive and an unhurried multi-course meal. It's not something to squeeze between other Kyoto sightseeing.
   - q: Is it expensive?
     a: As a Three-MICHELIN-Star kaiseki restaurant, it sits at the high end of Kyoto dining. Exact pricing isn't published here, so confirm current costs directly with the ryokan when you book.
 aiGenerated: true

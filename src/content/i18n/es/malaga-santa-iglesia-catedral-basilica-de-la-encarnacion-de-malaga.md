@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: malaga-santa-iglesia-catedral-basilica-de-la-encarnacion-de-malaga
-srcHash: 'ed3680f3d563'
+srcHash: '172a7c51e8d7'
 title: 'Santa Iglesia Catedral Basílica de la Encarnación de Málaga: Guía de viaje de Málaga'
 description: 'La Santa Iglesia Catedral Basílica de la Encarnación de Málaga, conocida popularmente como "La Manquita" porque su segunda torre nunca se terminó, se encuentra en la calle Molina Lario, en el Distrito Centro. 4,6★ (38.132 opiniones): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: La Santa Iglesia Catedral Basílica de la Encarnación de Málaga, conocida popularmente como "La Manquita" porque su segunda torre nunca se terminó, se encuentra en la calle Molina Lario, en el Distrito Centro. Es uno de los monumentos más visitados de Málaga, así que conviene llegar cerca de la hora de apertura para adelantarse a los grupos turísticos y a las oleadas de cruceristas. Calcule una hora para recorrer la nave y el coro, y algo más si sube a las terrazas de la azotea.

@@ -1,6 +1,6 @@
 ---
 title: 'Baan Phadthai: Where to Eat in Hyderabad'
-description: 'Baan Phadthai in Hyderabad, India — a new/trending spot: what it is, where it is, and how to visit.'
+description: Baan Phadthai, the Bangkok import with a Michelin Bib Gourmand pedigree, has landed in Hyderabad at Sattva Knowledge City.
 country: India
 region: Hyderabad
 category: restaurant

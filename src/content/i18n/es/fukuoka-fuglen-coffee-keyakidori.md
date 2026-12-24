@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: fukuoka-fuglen-coffee-keyakidori
-srcHash: 'f513176aa416'
+srcHash: 'dd459a03372c'
 title: 'Fuglen Coffee Keyakidori: guía de viaje de Fukuoka'
-description: 'Fuglen Coffee – Keyakidori, en Fukuoka (Japón), es un local nuevo y de moda: qué es, dónde queda y cómo visitarlo.'
+description: El segundo local de Fuglen Coffee en Fukuoka se encuentra en una tranquila calle secundaria cerca de la avenida Keyakidori, en el frondoso distrito de Chuo, conocido por sus boutiques y su paseo arbolado.
 quickAnswer: El segundo local de Fuglen Coffee en Fukuoka se encuentra en una tranquila calle secundaria cerca de la avenida Keyakidori, en el frondoso distrito de Chuo, conocido por sus boutiques y su paseo arbolado. De día funciona como una cafetería de especialidad de barrio y, al caer la noche, se transforma en bar de cócteles, un formato que Fuglen inauguró en Oslo y luego llevó a Tokio. Como abrió recién en mayo de 2026, conviene confirmar antes de ir el horario vigente, la disponibilidad de mesas y si hace falta reserva.
 faq:
   - q: ¿Dónde queda exactamente este local de Fuglen?

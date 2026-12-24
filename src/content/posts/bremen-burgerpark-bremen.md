@@ -1,6 +1,6 @@
 ---
 title: 'Bürgerpark: Bremen Travel Guide (4.8★)'
-description: Bürgerpark in Bremen is the city's big 19th-century landscape park, roughly a ten-minute walk north of the Hauptbahnhof across the Bürgerweide. 4.8★ (2,711 reviews) — what visitors say, hours, and tips.
+description: Bürgerpark in Bremen is the city's big 19th-century landscape park, roughly a ten-minute walk north of the Hauptbahnhof across the Bürgerweide. 4.8★ (2,711 reviews). What visitors say, hours, and tips.
 country: Germany
 region: Bremen
 category: attraction

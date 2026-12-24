@@ -56,30 +56,15 @@ quickAnswer: >-
   transport from most west-coast resorts.
 faq:
   - q: How do I get to Green Elephant Sanctuary Park without a car?
-    a: >-
-      Take a Grab or metered taxi from your hotel — most west-coast resorts
-      (Surin to Layan) are 10–20 minutes away. Some bookings include hotel
-      pickup from nearby beach areas, so ask when reserving.
-  - q: 'Is this an ethical, no-riding sanctuary?'
-    a: >-
-      Yes — the park is built around observing, feeding, walking with, and
-      bathing rescued elephants rather than riding or performance shows, which
-      is reflected in its strong review record.
+    a: Take a Grab or metered taxi from your hotel — most west-coast resorts (Surin to Layan) are 10–20 minutes away. Some bookings include hotel pickup from nearby beach areas, so ask when reserving.
+  - q: Is this an ethical, no-riding sanctuary?
+    a: Yes, the park is built around observing, feeding, walking with, and bathing rescued elephants rather than riding or performance shows, which is reflected in its strong review record.
   - q: How long does a visit take?
-    a: >-
-      Plan for about half a day, roughly 3 hours including a feeding session,
-      jungle walk, and mud/bath time, plus transport to and from your
-      accommodation.
+    a: Plan for about half a day, roughly 3 hours including a feeding session, jungle walk, and mud/bath time, plus transport to and from your accommodation.
   - q: What should I wear or bring?
-    a: >-
-      Wear clothes and shoes you don't mind getting wet and muddy, bring a
-      change of clothes and a towel, and pack insect repellent since the
-      compound is forested.
+    a: Wear clothes and shoes you don't mind getting wet and muddy, bring a change of clothes and a towel, and pack insect repellent since the compound is forested.
   - q: When is the best time to visit?
-    a: >-
-      Book a morning session during the November–April dry season for cooler
-      weather and more active elephants; reserve a few days ahead in the busy
-      December–February period.
+    a: Book a morning session during the November–April dry season for cooler weather and more active elephants; reserve a few days ahead in the busy December–February period.
 aiGenerated: true
 updatedDate: '2026-11-01'
 ---

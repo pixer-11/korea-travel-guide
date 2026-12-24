@@ -1,6 +1,6 @@
 ---
 title: 'La Scène: Ho Chi Minh City Travel Guide'
-description: 'La Scène in Ho Chi Minh City, Vietnam — a new/trending spot: what it is, where it is, and how to visit.'
+description: La Scène is an all-day café that turns into a vinyl listening room by night, co-run by a well-known Saigon record collector. It's one of the names locals keep name-dropping in Ho Chi Minh City's fast-moving café and bar scene right now.
 country: Vietnam
 region: Ho Chi Minh City
 category: trendy
@@ -17,7 +17,7 @@ gallery: []
 tags:
   - ho chi minh city
   - new & trending
-quickAnswer: La Scène is an all-day café that turns into a vinyl listening room by night, co-run by a well-known Saigon record collector — it's one of the names locals keep name-dropping in Ho Chi Minh City's fast-moving café and bar scene right now. Go for a slow coffee in the afternoon to claim a good seat, then come back after dark when the needle drops and the room fills in. Confirm current hours and whether you need to book before you go, since details at trending spots like this shift fast.
+quickAnswer: La Scène is an all-day café that turns into a vinyl listening room by night, co-run by a well-known Saigon record collector. It's one of the names locals keep name-dropping in Ho Chi Minh City's fast-moving café and bar scene right now. Go for a slow coffee in the afternoon to claim a good seat, then come back after dark when the needle drops and the room fills in. Confirm current hours and whether you need to book before you go, since details at trending spots like this shift fast.
 faq:
   - q: What exactly is La Scène?
     a: It's an all-day café in Ho Chi Minh City that transitions into a vinyl listening bar in the evenings, co-run by a well-known Saigon record collector — part of the city's growing wave of listening-bar concepts.

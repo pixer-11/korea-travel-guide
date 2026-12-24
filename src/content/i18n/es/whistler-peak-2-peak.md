@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: whistler-peak-2-peak
-srcHash: 'b2a465f9d287'
+srcHash: '02cca8d3700f'
 title: 'Peak 2 Peak: guía de viaje de Whistler (4.8★)'
 description: Sobre Whistler Village, en la Columbia Británica, la telecabina Peak 2 Peak une las montañas Whistler y Blackcomb. Tiene una valoración de 4.8★ (3,982 reseñas). Aquí encontrará las opiniones de los visitantes, los horarios y varios consejos.
 quickAnswer: Sobre Whistler Village, en la Columbia Británica, la telecabina Peak 2 Peak une las montañas Whistler y Blackcomb. El trayecto entre Roundhouse Lodge y Rendezvous Lodge dura unos 11 minutos. En invierno se incluye en el forfait y en verano, en la entrada panorámica. Como para llegar al punto de salida hay que subir antes en otra telecabina, conviene reservar entre media jornada y un día completo para disfrutar de las montañas.

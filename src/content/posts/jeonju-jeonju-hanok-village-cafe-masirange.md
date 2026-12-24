@@ -67,31 +67,15 @@ quickAnswer: >-
   nearby.
 faq:
   - q: How do I get to Masirange in Jeonju Hanok Village?
-    a: >-
-      It's located at 100 Jeondongseongdang-gil, Wansan-gu, near Jeondong
-      Catholic Church. From Jeonju Station or the bus terminal, take a 15–20
-      minute taxi to the Hanok Village, then walk in — the village core is
-      pedestrian-only in most alleys.
+    a: It's located at 100 Jeondongseongdang-gil, Wansan-gu, near Jeondong Catholic Church. From Jeonju Station or the bus terminal, take a 15–20 minute taxi to the Hanok Village, then walk in. The village core is pedestrian-only in most alleys.
   - q: How much time should I plan for a visit?
-    a: >-
-      Around 45 minutes to an hour for tea/coffee and a look around the hanok
-      interior and courtyard; longer if you plan to sit and relax or if you're
-      waiting for a hanbok photo session nearby.
+    a: Around 45 minutes to an hour for tea/coffee and a look around the hanok interior and courtyard; longer if you plan to sit and relax or if you're waiting for a hanbok photo session nearby.
   - q: What's the best time of day or year to visit?
-    a: >-
-      Early morning (before 11 AM) or after 4 PM avoids the worst crowds. Spring
-      cherry blossom season and fall foliage (April and October–November) are
-      the most popular and busiest times to visit the whole village.
+    a: Early morning (before 11 AM) or after 4 PM avoids the worst crowds. Spring cherry blossom season and fall foliage (April and October–November) are the most popular and busiest times to visit the whole village.
   - q: What should I order?
-    a: >-
-      Traditional Korean teas and hanok-style desserts are the specialty of this
-      genre of café — expect options like grain-based lattes, rice cake toast,
-      and seasonal bingsu, alongside standard espresso drinks.
+    a: Traditional Korean teas and hanok-style desserts are the specialty of this genre of café. Expect options like grain-based lattes, rice cake toast, and seasonal bingsu, alongside standard espresso drinks.
   - q: What else is nearby?
-    a: >-
-      Gyeonggijeon Shrine, Jeondong Catholic Church, and Omokdae pavilion are
-      all within a 10–15 minute walk, making it easy to combine with a
-      hanbok-rental stroll through the rest of the Hanok Village.
+    a: Gyeonggijeon Shrine, Jeondong Catholic Church, and Omokdae pavilion are all within a 10–15 minute walk, making it easy to combine with a hanbok-rental stroll through the rest of the Hanok Village.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-09'

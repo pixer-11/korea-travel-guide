@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: el-gouna-recap-festival-el-gouna
-srcHash: 'b0074efa365d'
+srcHash: 'f385f85ba581'
 title: 埃尔古纳Recap音乐节：日期、门票与场地（埃尔古纳）
 description: 埃尔古纳Recap音乐节是在埃及红海之滨小城埃尔古纳（El Gouna）举办的跨年电子音乐与文化节，日程为2026年12月29日至2027年1月2日。
 quickAnswer: 埃尔古纳Recap音乐节是在埃及红海之滨小城埃尔古纳（El Gouna）举办的跨年电子音乐与文化节，日程为2026年12月29日至2027年1月2日。多位艺人分别在古纳音乐厅（Gouna Concert Hall）和镇上的几处海滩场地登台。大多数游客从赫尔格达国际机场入境，机场位于小镇以南，车程约半小时。游客通常会连住五晚，把跨年夜也一并包括在内。

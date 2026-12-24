@@ -56,36 +56,18 @@ place:
 tags:
   - tainan
   - hidden gem
-quickAnswer: >-
-  Shennong Street is a 200-metre stretch of Qing Dynasty–era shophouses in
-  Tainan's West Central District, easily covered in 45–90 minutes. It's
-  genuinely popular rather than a secret find — reviewers consistently rate it
-  highly — so aim for morning on a weekday, since weekends stay busy from
-  roughly 9am to 11pm. Come for the architecture, wooden lintels, and
-  lantern-lit evenings rather than expecting an empty lane.
+quickAnswer: Shennong Street is a 200-metre stretch of Qing Dynasty–era shophouses in Tainan's West Central District, easily covered in 45–90 minutes. It's genuinely popular rather than a secret find (reviewers consistently rate it highly), so aim for morning on a weekday, since weekends stay busy from roughly 9am to 11pm. Come for the architecture, wooden lintels, and lantern-lit evenings rather than expecting an empty lane.
 faq:
   - q: How long does it take to see Shennong Street?
-    a: >-
-      Most visitors spend 45 minutes to 1.5 hours, longer if you stop into
-      shops, cafés, or galleries along the way.
+    a: Most visitors spend 45 minutes to 1.5 hours, longer if you stop into shops, cafés, or galleries along the way.
   - q: How do I get to Shennong Street from Tainan Railway Station?
-    a: >-
-      It's about a 10–15 minute taxi ride, or you can take a city bus toward the
-      West Central District's temple area and walk the last few minutes. YouBike
-      docks are also common in this district.
+    a: It's about a 10–15 minute taxi ride, or you can take a city bus toward the West Central District's temple area and walk the last few minutes. YouBike docks are also common in this district.
   - q: When is the quietest time to visit?
-    a: >-
-      No exact quiet-hour data is published for this street, but weekday
-      mornings are your best bet — weekends stay busy from around 9am to 11pm.
+    a: No exact quiet-hour data is published for this street, but weekday mornings are your best bet. Weekends stay busy from around 9am to 11pm.
   - q: Is Shennong Street free to visit?
-    a: >-
-      Yes, it's an open public street with no entrance fee; you only pay for
-      anything you buy in the shops, cafés, or galleries along it.
+    a: Yes, it's an open public street with no entrance fee; you only pay for anything you buy in the shops, cafés, or galleries along it.
   - q: What else is nearby?
-    a: >-
-      The Grand Matsu Temple, Confucius Temple, Hayashi Department Store, and
-      Zhengxing Street are all within a short walk and pair well with a Shennong
-      Street visit.
+    a: The Grand Matsu Temple, Confucius Temple, Hayashi Department Store, and Zhengxing Street are all within a short walk and pair well with a Shennong Street visit.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-19'

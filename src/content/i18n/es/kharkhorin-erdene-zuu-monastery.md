@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kharkhorin-erdene-zuu-monastery
-srcHash: 'd88f49c91fd6'
+srcHash: '9f8913c31838'
 title: 'Monasterio de Erdene Zuu: guía de viaje de Kharkhorin (4.5★)'
 description: A las afueras de Kharkhorin, en la provincia de Övörkhangai, se alza el monasterio de Erdene Zuu, valorado con 4.5★ (1,190 reseñas). Opiniones de los visitantes, horarios y consejos.
 quickAnswer: 'A las afueras de Kharkhorin, en la provincia de Övörkhangai, se encuentra el monasterio de Erdene Zuu, el monasterio budista más antiguo que se conserva en Mongolia. Lo rodea una larga muralla blanca jalonada de estupas. Conviene llegar a las 9:00: la franja más tranquila, todos los días, es de 9:00 a 10:00, y los fines de semana es mejor evitar el intervalo de 11:00 a 14:00.'

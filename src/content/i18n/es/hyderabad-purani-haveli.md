@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hyderabad-purani-haveli
-srcHash: '0c9d4042a28b'
+srcHash: '3cc2574dd058'
 title: 'Purani Haveli: guía de viaje de Hyderabad (4.4★)'
 description: 'A un kilómetro de Charminar, junto a Pathar Gatti, se alza Purani Haveli, un palacio de estilo europeo del siglo XIX situado en la Ciudad Vieja de Hyderabad. Valoración de 4.4★ (662 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En la Ciudad Vieja de Hyderabad, cerca de Pathar Gatti y a un kilómetro de Charminar, se encuentra Purani Haveli, un palacio de estilo europeo del siglo XIX. Hoy alberga el Museo del Nizam (Nizam's Museum), donde se exponen los regalos que recibió el último nizam con motivo de su jubileo, además de un armario de madera célebre por su enorme longitud. Abre de lunes a jueves y los sábados, de 10am a 5pm. Como permanece cerrado los viernes y los domingos, conviene organizar la visita teniendo en cuenta esos dos días.

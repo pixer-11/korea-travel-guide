@@ -45,29 +45,15 @@ quickAnswer: >-
   and expect to pay per-cup café prices rather than a ticketed attraction.
 faq:
   - q: How do I get to Coffee Street from Seoul?
-    a: >-
-      Take the KTX-Gangneung Line high-speed train from Seoul Station or
-      Cheongnyangni Station (about 2-2.5 hours) to Gangneung Station, then a
-      local bus or taxi (10-15 minutes) to Anmok Beach/Coffee Street.
+    a: Take the KTX-Gangneung Line high-speed train from Seoul Station or Cheongnyangni Station (about 2-2.5 hours) to Gangneung Station, then a local bus or taxi (10-15 minutes) to Anmok Beach/Coffee Street.
   - q: Is there an entrance fee for Coffee Street?
-    a: >-
-      No, it's a public street of independent cafés — you only pay for what you
-      order at each café, similar to visiting any commercial street.
+    a: No, it's a public street of independent cafés. You only pay for what you order at each café, similar to visiting any commercial street.
   - q: How much time should I budget?
-    a: >-
-      Plan for at least 2-3 hours to enjoy a coffee with a view and walk part of
-      the coastal boardwalk; add more time if you want to continue on to
-      Gyeongpo Beach.
+    a: Plan for at least 2-3 hours to enjoy a coffee with a view and walk part of the coastal boardwalk; add more time if you want to continue on to Gyeongpo Beach.
   - q: What's the best time of day or year to visit?
-    a: >-
-      Late afternoon to sunset is best for the ocean views; spring and autumn
-      bring milder weather and smaller crowds than the packed summer beach
-      season (July-August).
+    a: Late afternoon to sunset is best for the ocean views; spring and autumn bring milder weather and smaller crowds than the packed summer beach season (July-August).
   - q: What else is nearby?
-    a: >-
-      Gyeongpo Beach and Gyeongpodae Pavilion are connected via a scenic
-      pine-lined boardwalk from Anmok Beach; Ojukheon House and Jumunjin fish
-      market are also within easy reach for a fuller day trip.
+    a: Gyeongpo Beach and Gyeongpodae Pavilion are connected via a scenic pine-lined boardwalk from Anmok Beach; Ojukheon House and Jumunjin fish market are also within easy reach for a fuller day trip.
 aiGenerated: true
 draft: true
 updatedDate: '2026-12-04'

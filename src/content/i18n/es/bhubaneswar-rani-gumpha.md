@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bhubaneswar-rani-gumpha
-srcHash: '5cb9e429d882'
+srcHash: '87c335575835'
 title: 'Rani Gumpha: guía de viaje de Bhubaneswar (4.5★)'
 description: 'De todas las cuevas de Udayagiri, en Khandagiri (en el extremo occidental de Bhubaneswar), Rani Gumpha es la mayor y la de talla más rica: un monasterio jainista de dos plantas excavado en la arenisca hace unos 2.000 años. Tiene una valoración de 4.5★ (853 reseñas). Aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.'
 quickAnswer: 'En el extremo occidental de Bhubaneswar, junto a Khandagiri, se encuentra Rani Gumpha. Es la mayor de las cuevas de Udayagiri y también la que presenta una talla más rica: un monasterio jainista de dos plantas que se excavó en la arenisca hace unos 2.000 años. Abre todos los días de 6:00 AM a 6:00 PM. Conviene ir a primera hora de la mañana, cuando la luz sobre los frisos es suave y la subida resulta más fresca. Reserve entre una y dos horas para Rani Gumpha y el resto de las cuevas de Udayagiri y Khandagiri.'

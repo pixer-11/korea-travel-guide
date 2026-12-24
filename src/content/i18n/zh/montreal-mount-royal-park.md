@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: montreal-mount-royal-park
-srcHash: 'bd781a6698ee'
+srcHash: '4f3c4fdc64a7'
 title: 蒙特利尔皇家山公园旅行指南（4.8★）
 description: 皇家山公园是蒙特利尔市中心上方一座林木茂密的山。可从皮尔街（Peel Street）台阶步行上山，也可乘地铁橙线到Mont-Royal站后换乘11路公交。4.8★（26,717条评价），本文汇总游客评价、开放时间和实用贴士。
 quickAnswer: 皇家山公园是蒙特利尔市中心上方一座林木茂密的山。可从皮尔街（Peel Street）台阶步行上山，也可乘地铁橙线到Mont-Royal站，再换乘11路公交。无论平日还是周末，早上7点到9点都是最清静的时段。周末上午11点到晚上9点是观景台和海狸湖人最多的时候，尽量别在这段时间到达。

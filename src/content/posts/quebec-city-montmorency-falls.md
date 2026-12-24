@@ -1,9 +1,6 @@
 ---
 title: 'Montmorency Falls: Quebec City Travel Guide (4.7★)'
-description: >-
-  Montmorency Falls is in Quebec City's Beauport area, roughly a 15-minute drive
-  east of Old Quebec, where the Montmorency River drops 83 metres into the St.
-  Lawrence. 4.7★ (39,082 reviews) — what visitors say, hours, and tips.
+description: Montmorency Falls is in Quebec City's Beauport area, roughly a 15-minute drive east of Old Quebec, where the Montmorency River drops 83 metres into the St. Lawrence. 4.7★ (39,082 reviews). What visitors say, hours, and tips.
 country: Canada
 region: Quebec City
 category: attraction

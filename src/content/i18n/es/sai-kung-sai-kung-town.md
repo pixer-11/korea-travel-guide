@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: sai-kung-sai-kung-town
-srcHash: '6bf49043efd0'
+srcHash: 'd4a43b5d4230'
 title: 'Sai Kung Town: guía de viaje (4.4★)'
 description: 'Antiguo pueblo pesquero de la costa este de Hong Kong, Sai Kung Town es hoy un paseo marítimo con restaurantes de marisco y embarcaderos de sampanes, además de la puerta de entrada a los senderos del Parque Rural de Sai Kung. 4.4★ (120 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: 'En la costa este de Hong Kong, el antiguo pueblo pesquero de Sai Kung Town se ha convertido en un paseo marítimo de restaurantes de marisco y embarcaderos de sampanes desde el que parten los senderos hacia el Parque Rural de Sai Kung (Sai Kung Country Park). Lo ideal es llegar a última hora de la tarde de un día laborable, antes de que se llenen los restaurantes para la cena: así podrá ver los barcos de pesca y los puestos flotantes de marisco. Después, recorra la orilla hasta el muelle público de Sai Kung (Sai Kung Public Pier). Si piensa combinar la visita con una caminata o una excursión a las playas de la península, resérvele medio día.'

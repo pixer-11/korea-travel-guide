@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: quebec-city-dufferin-terrace
-srcHash: 'c49db17e51a3'
+srcHash: 'a5dc7a79e7a4'
 title: 'Terraza Dufferin: guía de viaje de la ciudad de Quebec (4.8★)'
 description: 'En el Viejo Quebec, la Terraza Dufferin es un largo paseo de madera que bordea el acantilado, pasa junto al Château Frontenac y se asoma al río San Lorenzo. 4.8★ (2,565 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En el Viejo Quebec (Vieux-Québec), la Terraza Dufferin es un largo paseo de madera que bordea el acantilado, pasa junto al Château Frontenac y se asoma al río San Lorenzo. Según la información actual, permanece abierta las 24 horas y recorrerla es gratis. Calcule entre 30 y 60 minutos. Si quiere evitar las aglomeraciones, no vaya los fines de semana entre las 12pm y las 10pm, que es cuando suele haber más gente.

@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: monterrey-fundidora-park
-srcHash: 'c7f145a4c486'
+srcHash: '0ffdec142333'
 title: '푼디도라 공원: 몬테레이 여행 가이드 (4.8★)'
 description: 푼디도라 공원(Parque Fundidora)은 몬테레이 오브레라 지구의 옛 제철소 부지에 조성된 대형 공원으로, 매일 오전 6시부터 오후 10시까지 문을 엽니다. 평점 4.8★(리뷰 146,150개)을 받은 이곳의 방문객 후기와 운영 시간, 여행 팁을 정리했습니다.
 quickAnswer: 푼디도라 공원(Parque Fundidora)은 몬테레이 오브레라(Obrera) 지구의 옛 제철소 부지에 들어선 대형 공원이며, 매일 오전 6시부터 오후 10시까지 개방합니다. 일정은 최소 반나절 정도 잡으시기 바랍니다. 보존된 용광로 사이로 난 산책로를 걷고, 오르노3(Horno3)에 올라 세로 데 라 시야(Cerro de la Silla)의 전망을 감상해 보십시오. 공원까지는 파세오 산타 루시아(Paseo Santa Lucía) 수변 산책로를 따라 걸어가거나, 메트로 1호선을 타고 파르케 푼디도라(Parque Fundidora)역에서 내리시면 됩니다.

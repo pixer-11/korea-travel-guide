@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cinque-terre-manarola-viewpoint
-srcHash: 'd0bb8d0383f1'
+srcHash: '5409d6f7ea87'
 title: 'Mirador de Manarola: guía de viaje de Cinque Terre (4.9★)'
 description: 'En la Via Belvedere de Manarola, en Cinque Terre, un sendero bordea el promontorio y ofrece la imagen clásica del pueblo, con sus casas de colores pastel escalonadas sobre el puerto. Valoración de 4.9★ (1,743 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En la Via Belvedere de Manarola, en Cinque Terre, el mirador es un sendero curvo que rodea el promontorio y desde el que se obtiene la fotografía clásica del pueblo, con sus casas de colores pastel escalonadas hasta el puerto. Se trata de un paseo público y gratuito, sin ningún tipo de acceso controlado. Según las previsiones, las horas más tranquilas van de 7am a 9am y de 9pm a 11pm. Conviene evitar los fines de semana entre las 10am y las 7pm, cuando la barandilla suele estar abarrotada.

@@ -1,10 +1,6 @@
 ---
 title: 'GALAXY MACAU: Cotai Travel Guide (4.5★)'
-description: >-
-  GALAXY MACAU is a large integrated resort in Cotai, Macau, with several hotel
-  brands, a casino, shopping promenades, a spa and the Grand Resort Deck water
-  park under one gold-domed roofline. 4.5★ (15,112 reviews) — what visitors say,
-  hours, and tips.
+description: GALAXY MACAU is a large integrated resort in Cotai, Macau, with several hotel brands, a casino, shopping promenades, a spa and the Grand Resort Deck water park under one gold-domed roofline. 4.5★ (15,112 reviews). What visitors say, hours, and tips.
 country: Macau
 region: Cotai
 category: hidden-gem

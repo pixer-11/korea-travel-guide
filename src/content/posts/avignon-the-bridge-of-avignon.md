@@ -1,9 +1,6 @@
 ---
 title: 'The Bridge of Avignon: Travel Guide (4.3★)'
-description: >-
-  The Bridge of Avignon (Pont Saint-Bénézet) sits on the Rhône just below the
-  Palais des Papes, and today only four of its original arches survive. 4.3★
-  (21,499 reviews) — what visitors say, hours, and tips.
+description: The Bridge of Avignon (Pont Saint-Bénézet) sits on the Rhône just below the Palais des Papes, and today only four of its original arches survive. 4.3★ (21,499 reviews). What visitors say, hours, and tips.
 country: France
 region: Avignon
 category: attraction

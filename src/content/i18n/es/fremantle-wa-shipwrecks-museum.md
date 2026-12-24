@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: fremantle-wa-shipwrecks-museum
-srcHash: 'e2423045c2a7'
+srcHash: 'b1697b2108a3'
 title: 'Museo de los Naufragios de Australia Occidental (WA Shipwrecks Museum): guía de viaje de Fremantle (4.7★)'
 description: En el West End de Fremantle, en el 47 Cliff St y a pocos pasos de la estación de tren de Fremantle, se encuentra el Museo de los Naufragios de Australia Occidental, que abre todos los días de 9:30am a 5pm. Con una valoración de 4.7★ (2,679 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: En el 47 Cliff St, dentro del West End de Fremantle y a poca distancia a pie de la estación de tren de Fremantle, se alza el Museo de los Naufragios de Australia Occidental (WA Shipwrecks Museum). Abre a diario de 9:30am a 5pm. Para recorrer con calma la galería del Batavia y los hallazgos de los pecios neerlandeses conviene reservar entre 1.5 y 2 horas. Entre semana, la franja más tranquila va de 4pm a 5pm; los fines de semana, en cambio, la mayor afluencia se concentra de 11am a 4pm.

@@ -50,33 +50,15 @@ quickAnswer: >-
   as these details are still settling in the opening weeks.
 faq:
   - q: Where exactly is Vannelli Coffee in Tokyo?
-    a: >-
-      It's the brand's first global flagship, located in Omotesando, Tokyo's
-      boulevard between Shibuya and Harajuku known for flagship fashion stores
-      and design-forward cafés. Confirm the exact street address before you go,
-      since it's a very recent opening.
+    a: It's the brand's first global flagship, located in Omotesando, Tokyo's boulevard between Shibuya and Harajuku known for flagship fashion stores and design-forward cafés. Confirm the exact street address before you go, since it's a very recent opening.
   - q: How do I get to Omotesando for Vannelli Coffee?
-    a: >-
-      Take the Tokyo Metro to Omotesando Station, served by the Ginza, Chiyoda,
-      and Hanzomon lines, then walk to the boulevard from there — the area is
-      very walkable and easy to combine with a Harajuku or Shibuya stroll.
+    a: Take the Tokyo Metro to Omotesando Station, served by the Ginza, Chiyoda, and Hanzomon lines, then walk to the boulevard from there. The area is very walkable and easy to combine with a Harajuku or Shibuya stroll.
   - q: What makes this coffee shop different from other Omotesando cafés?
-    a: >-
-      Its centerpiece is a movable coffee showcase where you explore beans by
-      aroma and origin before ordering, created by a brand founded by champion
-      baristas from Italy — it's built as an experience, not just a counter for
-      quick espresso.
+    a: Its centerpiece is a movable coffee showcase where you explore beans by aroma and origin before ordering, created by a brand founded by champion baristas from Italy. It's built as an experience, not just a counter for quick espresso.
   - q: When is the best time to visit to avoid crowds?
-    a: >-
-      Given it just opened as a global flagship in February 2026, expect strong
-      interest, especially on weekends. A weekday morning is your best bet for
-      time with the showcase without a long wait.
-  - q: 'Do I need a reservation, and what should I confirm before going?'
-    a: >-
-      Reservation policy and hours weren't confirmed at publication, so check
-      Vannelli Coffee's official channels shortly before your visit to confirm
-      current opening hours and whether the showcase experience requires
-      booking.
+    a: Given it just opened as a global flagship in February 2026, expect strong interest, especially on weekends. A weekday morning is your best bet for time with the showcase without a long wait.
+  - q: Do I need a reservation, and what should I confirm before going?
+    a: Reservation policy and hours weren't confirmed at publication, so check Vannelli Coffee's official channels shortly before your visit to confirm current opening hours and whether the showcase experience requires booking.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-19'

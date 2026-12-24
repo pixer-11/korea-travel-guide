@@ -1,10 +1,6 @@
 ---
 title: 'Howrah Bridge: Kolkata Travel Guide (4.6★)'
-description: >-
-  Howrah Bridge is Kolkata's iconic 1943 cantilever bridge over the Hooghly
-  River, open 24 hours and best seen at sunrise or from a river ferry rather
-  than on foot in traffic. 4.6★ (137,055 reviews) — what visitors say, hours,
-  and tips.
+description: Howrah Bridge is Kolkata's iconic 1943 cantilever bridge over the Hooghly River, open 24 hours and best seen at sunrise or from a river ferry rather than on foot in traffic. 4.6★ (137,055 reviews). What visitors say, hours, and tips.
 country: India
 region: Kolkata
 category: attraction

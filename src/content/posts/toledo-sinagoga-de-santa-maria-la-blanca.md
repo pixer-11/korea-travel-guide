@@ -1,9 +1,6 @@
 ---
 title: 'Sinagoga de Santa María La Blanca: Toledo Travel Guide'
-description: >-
-  Sinagoga de Santa María La Blanca sits on Calle de los Reyes Católicos in
-  Toledo's old Jewish quarter, open daily 10am–6:45pm. 4.0★ (7,449 reviews) —
-  what visitors say, hours, and tips.
+description: Sinagoga de Santa María La Blanca sits on Calle de los Reyes Católicos in Toledo's old Jewish quarter, open daily 10am–6:45pm. 4.0★ (7,449 reviews). What visitors say, hours, and tips.
 country: Spain
 region: Toledo
 category: attraction

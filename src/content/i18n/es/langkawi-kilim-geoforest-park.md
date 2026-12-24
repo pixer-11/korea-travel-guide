@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: langkawi-kilim-geoforest-park
-srcHash: 'f8803f6e8654'
+srcHash: '26c1d696f8ee'
 title: 'Parque Geoforestal de Kilim: guía de viaje de Langkawi'
 description: El Parque Geoforestal de Kilim es un ecosistema fluvial de manglares y piedra caliza en la costa noreste de Langkawi, que se recorre mejor en un tour en barco de unas dos horas que sale del muelle turístico del río Kilim y que incluye canales de manglar, una granja de peces, una cueva y avistamiento de águilas en la laguna abierta.
 quickAnswer: El Parque Geoforestal de Kilim es un ecosistema fluvial de manglares y piedra caliza en la costa noreste de Langkawi, que se recorre mejor en un tour en barco de unas dos horas que sale del muelle turístico del río Kilim y que incluye canales de manglar, una granja de peces, una cueva y avistamiento de águilas en la laguna abierta. Conviene ir entre las 9 y las 11 de la mañana, cuando el agua está más calmada y hay menos tráfico, y reservar el barco con antelación, ya que es una de las excursiones más visitadas de la isla. Si además se añade kayak o almuerzo en el restaurante flotante, hay que calcular medio día.

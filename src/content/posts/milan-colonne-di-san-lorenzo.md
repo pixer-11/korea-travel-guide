@@ -1,10 +1,6 @@
 ---
 title: 'Colonne di San Lorenzo: Milan Travel Guide (4.4★)'
-description: >-
-  The Colonne di San Lorenzo are 16 Roman marble columns standing on Corso di
-  Porta Ticinese, right in front of the Basilica di San Sant'Eusorgio, open
-  around the clock since they're an open-air street monument. 4.4★ (738 reviews)
-  — what visitors say, hours, and tips.
+description: The Colonne di San Lorenzo are 16 Roman marble columns standing on Corso di Porta Ticinese, right in front of the Basilica di San Sant'Eusorgio, open around the clock since they're an open-air street monument. 4.4★ (738 reviews). What visitors say, hours, and tips.
 country: Italy
 region: Milan
 category: attraction

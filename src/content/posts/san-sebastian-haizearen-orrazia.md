@@ -59,29 +59,15 @@ quickAnswer: >-
   length of La Concha and Ondarreta to reach it.
 faq:
   - q: How do I get to Haizearen Orrazia (Comb of the Wind)?
-    a: >-
-      Walk the seafront promenade from La Concha/Ondarreta beach — about 30–40
-      minutes from the Old Town — or take a bus running toward
-      Ondarreta/Igueldo, which drops you a few minutes' walk away. It sits right
-      at the base of the Monte Igueldo funicular.
+    a: Walk the seafront promenade from La Concha/Ondarreta beach (about 30–40 minutes from the Old Town), or take a bus running toward Ondarreta/Igueldo, which drops you a few minutes' walk away. It sits right at the base of the Monte Igueldo funicular.
   - q: Is there an entrance fee?
-    a: >-
-      No — it's an open-air public sculpture on the seafront with no ticket or
-      gate, and it's accessible 24 hours a day.
+    a: No, it's an open-air public sculpture on the seafront with no ticket or gate, and it's accessible 24 hours a day.
   - q: When is the best time to visit to avoid crowds?
-    a: >-
-      Go around sunrise or the hour before sunset on a weekday. It's one of San
-      Sebastián's most-visited sights, so midday and weekends — especially in
-      summer — bring the heaviest foot traffic along the promenade.
+    a: Go around sunrise or the hour before sunset on a weekday. It's one of San Sebastián's most-visited sights, so midday and weekends (especially in summer) bring the heaviest foot traffic along the promenade.
   - q: How long should I spend there?
-    a: >-
-      20–30 minutes is enough for the sculpture itself, but plan closer to an
-      hour if you're walking the promenade from town and pairing it with
-      Ondarreta beach or the Monte Igueldo funicular.
+    a: 20–30 minutes is enough for the sculpture itself, but plan closer to an hour if you're walking the promenade from town and pairing it with Ondarreta beach or the Monte Igueldo funicular.
   - q: What's nearby worth combining with the visit?
-    a: >-
-      Ondarreta beach, the Miramar Palace gardens, and the Monte Igueldo
-      funicular and viewpoint are all within a 10-minute walk.
+    a: Ondarreta beach, the Miramar Palace gardens, and the Monte Igueldo funicular and viewpoint are all within a 10-minute walk.
 aiGenerated: true
 updatedDate: '2026-11-15'
 ---

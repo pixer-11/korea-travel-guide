@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: singapore-itzy-3rd-world-tour-tunnel-vision
-srcHash: '0b099d531127'
+srcHash: '5fd1439535e9'
 title: '3.ª gira mundial de ITZY, <TUNNEL VISION>: fechas, entradas y recinto en Singapur'
 description: La 3.ª gira mundial de ITZY, TUNNEL VISION, tenía fecha en Singapur el 30 de septiembre de 2026. Era la primera cita del grupo en la ciudad desde su visita anterior.
 quickAnswer: La parada de Singapur de TUNNEL VISION, la 3.ª gira mundial de ITZY, estaba prevista para el 30 de septiembre de 2026. Con ella, el grupo volvía por primera vez a la ciudad desde su último concierto allí.

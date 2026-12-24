@@ -47,33 +47,15 @@ quickAnswer: >-
   scattered along rural D-roads with no train access.
 faq:
   - q: What is the best time of year to see lavender fields in Provence?
-    a: >-
-      Mid-June through early August, with peak bloom generally in the last two
-      weeks of July. Fields are often harvested and cut down by mid-August, so
-      timing is critical.
+    a: Mid-June through early August, with peak bloom generally in the last two weeks of July. Fields are often harvested and cut down by mid-August, so timing is critical.
   - q: How do I get to the Bonnieux lavender fields without a car?
-    a: >-
-      It's difficult — there's no direct train or bus service. A rental car from
-      Avignon, Aix-en-Provence, or Marseille is the practical option, and using
-      the Plus Code (R7RQ+C9) in GPS apps is more reliable than the street
-      address.
+    a: It's difficult. There's no direct train or bus service. A rental car from Avignon, Aix-en-Provence, or Marseille is the practical option, and using the Plus Code (R7RQ+C9) in GPS apps is more reliable than the street address.
   - q: How long should I plan to spend at the lavender fields?
-    a: >-
-      Most visitors spend 30–60 minutes at a single field for photos and a short
-      walk along the edges, then combine it with 1–2 hours exploring Bonnieux
-      village or nearby Gordes and Sénanque Abbey.
+    a: Most visitors spend 30–60 minutes at a single field for photos and a short walk along the edges, then combine it with 1–2 hours exploring Bonnieux village or nearby Gordes and Sénanque Abbey.
   - q: Is Bonnieux better than Valensole for lavender photos?
-    a: >-
-      Valensole Plateau has larger, more uniform rows ideal for classic wide
-      horizon shots, while Bonnieux and the Luberon offer smaller fields set
-      against hilltop villages, stone architecture, and varied terrain — better
-      for scenic, layered photos.
+    a: Valensole Plateau has larger, more uniform rows ideal for classic wide horizon shots, while Bonnieux and the Luberon offer smaller fields set against hilltop villages, stone architecture, and varied terrain, better for scenic, layered photos.
   - q: Are the lavender fields free to visit?
-    a: >-
-      Many roadside fields in the Luberon, including those near Bonnieux, can be
-      viewed and photographed for free from field edges; some larger commercial
-      farms elsewhere in Provence charge a small entry fee or sell tours —
-      confirm locally as this varies by farm and season.
+    a: Many roadside fields in the Luberon, including those near Bonnieux, can be viewed and photographed for free from field edges; some larger commercial farms elsewhere in Provence charge a small entry fee or sell tours. Confirm locally as this varies by farm and season.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-05'

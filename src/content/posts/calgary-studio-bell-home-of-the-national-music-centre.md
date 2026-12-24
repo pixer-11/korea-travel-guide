@@ -1,6 +1,6 @@
 ---
 title: "Studio Bell, home of the National Music Centre: Calgary Travel Guide"
-description: "Studio Bell, home of the National Music Centre, stands at 850 4 St. SE in Calgary's East Village. 4.6★ (3,271 reviews) — what visitors say, hours, and tips."
+description: Studio Bell, home of the National Music Centre, stands at 850 4 St. SE in Calgary's East Village. 4.6★ (3,271 reviews). What visitors say, hours, and tips.
 country: "Canada"
 region: "Calgary"
 category: "attraction"

@@ -1,9 +1,6 @@
 ---
 title: 'The Palm Fountain: Palm Jumeirah Travel Guide (4.5★)'
-description: >-
-  The Palm Fountain sits at The Pointe on Palm Jumeirah, running nightly shows
-  from 6pm to 10:30pm (Sunday and Saturday it stretches to midnight). 4.5★
-  (2,904 reviews) — what visitors say, hours, and tips.
+description: The Palm Fountain sits at The Pointe on Palm Jumeirah, running nightly shows from 6pm to 10:30pm (Sunday and Saturday it stretches to midnight). 4.5★ (2,904 reviews). What visitors say, hours, and tips.
 country: United Arab Emirates
 region: Palm Jumeirah
 category: hidden-gem
@@ -45,30 +42,15 @@ quickAnswer: >-
   shows run roughly every 30 minutes once dark falls.
 faq:
   - q: What are the Palm Fountain show times?
-    a: >-
-      The plaza itself is open 6:00–10:30pm Monday through Friday, and
-      6:00pm–midnight on Saturday and Sunday. Shows repeat at intervals through
-      the evening once it's dark — confirm the current schedule locally since it
-      can shift.
+    a: The plaza itself is open 6:00–10:30pm Monday through Friday, and 6:00pm–midnight on Saturday and Sunday. Shows repeat at intervals through the evening once it's dark. Confirm the current schedule locally since it can shift.
   - q: Is there an entry fee?
-    a: >-
-      No, watching the fountain shows is free. You'll only spend money if you
-      eat or drink at one of the restaurants along The Pointe promenade.
+    a: No, watching the fountain shows is free. You'll only spend money if you eat or drink at one of the restaurants along The Pointe promenade.
   - q: How do I get to The Palm Fountain without a car?
-    a: >-
-      Take the Palm Monorail to Gateway Towers or Atlantis station, then walk
-      along the promenade to The Pointe. Taxis and ride-shares can drop you
-      directly at The Pointe entrance.
+    a: Take the Palm Monorail to Gateway Towers or Atlantis station, then walk along the promenade to The Pointe. Taxis and ride-shares can drop you directly at The Pointe entrance.
   - q: What's the best time to avoid crowds?
-    a: >-
-      Arrive right at 6pm opening, before the after-dinner crowd builds up
-      around 9pm. Weeknights are generally calmer than the extended Saturday and
-      Sunday hours.
+    a: Arrive right at 6pm opening, before the after-dinner crowd builds up around 9pm. Weeknights are generally calmer than the extended Saturday and Sunday hours.
   - q: How long should I plan to stay?
-    a: >-
-      Most visitors spend 45 minutes to an hour, watching one or two show cycles
-      and walking the promenade. Add extra time if you're eating dinner at one
-      of The Pointe's restaurants first.
+    a: Most visitors spend 45 minutes to an hour, watching one or two show cycles and walking the promenade. Add extra time if you're eating dinner at one of The Pointe's restaurants first.
 aiGenerated: true
 draft: false
 updatedDate: '2026-10-18'

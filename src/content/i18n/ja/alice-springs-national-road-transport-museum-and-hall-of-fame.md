@@ -1,7 +1,7 @@
 ---
 lang: ja
 slug: alice-springs-national-road-transport-museum-and-hall-of-fame
-srcHash: 'db3d8ea7e83f'
+srcHash: 'b229ff9dddfb'
 title: 国立道路輸送博物館＆殿堂：アリススプリングス旅行ガイド
 description: 国立道路輸送博物館＆殿堂は、アリススプリングス中心部からヘヴィツリー・ギャップを抜けて南へ車ですぐのアランベラ（92 Norris Bell Ave, Arumbera）にあります。評価4.6★（777件のレビュー）。訪問者の声、開館時間、見学のコツをまとめました。
 quickAnswer: 国立道路輸送博物館＆殿堂は、アリススプリングス中心部からヘヴィツリー・ギャップ（Heavitree Gap）を抜けて南へ少し走ったアランベラ（92 Norris Bell Ave, Arumbera）にあります。現在の開館時間は9:00〜15:00で、休館日は土曜日のみです。午前中に訪れる計画を立て、展示棟の見学には2〜3時間を見ておきましょう。

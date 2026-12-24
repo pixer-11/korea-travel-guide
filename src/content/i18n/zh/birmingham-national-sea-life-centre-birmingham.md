@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: birmingham-national-sea-life-centre-birmingham
-srcHash: 'ec3feeaf9b86'
+srcHash: 'add91377c5bc'
 title: 伯明翰国家海洋生物中心（National SEA LIFE Centre）旅行指南（4.2★）
 description: 伯明翰国家海洋生物中心坐落在布林德利广场（Brindleyplace）的运河边，从布罗德街（Broad Street）和市中心步行过去不远。评分4.2★（15,922条评价），这里汇总了游客评价、开放时间和游览建议。
 quickAnswer: 伯明翰国家海洋生物中心坐落在布林德利广场（Brindleyplace）的运河边，从布罗德街（Broad Street）和市中心步行过去不远。工作日上午10点到11点游客最少。周末中午12点到下午5点是人流高峰，最好别在这个时段到达。建议提前在网上预订分时段门票。海底隧道、企鹅和水獭看下来大约需要两小时，请留足时间。

@@ -1,6 +1,6 @@
 ---
 title: "Elliott Bay Book Company: Seattle Travel Guide (4.9★)"
-description: "Elliott Bay Book Company is a large independent bookstore at 1521 10th Ave in Seattle's Capitol Hill neighbourhood, a short walk from Capitol Hill light rail station. 4.9★ (5,005 reviews) — what visitors say, hours, and tips."
+description: Elliott Bay Book Company is a large independent bookstore at 1521 10th Ave in Seattle's Capitol Hill neighbourhood, a short walk from Capitol Hill light rail station. 4.9★ (5,005 reviews). What visitors say, hours, and tips.
 country: "United States"
 region: "Seattle"
 category: "hidden-gem"

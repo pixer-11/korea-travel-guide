@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: frankfurt-kaffeehaus-goldene-waage
-srcHash: '09aad82cb738'
+srcHash: 'a527695ee460'
 title: 金秤咖啡馆（Kaffeehaus Goldene Waage）：法兰克福旅行指南（4.6★）
 description: 金秤咖啡馆位于法兰克福重建后的新老城区（Neue Altstadt）Markt 5，藏身于一栋文艺复兴风格的木桁架老宅中，与大教堂隔街相望，消费属中等水平。评分4.6★（1,927条评价），本文汇总游客口碑、营业时间和实用贴士。
 quickAnswer: 金秤咖啡馆（Kaffeehaus Goldene Waage）位于法兰克福重建后的新老城区（Neue Altstadt）Markt 5，消费属中等水平。咖啡馆设在一栋文艺复兴风格的木桁架老宅里，正对大教堂。每天上午11点开门，晚上7点打烊，周六延长到晚上7:30。周末11点到12点客人最少，12点到晚上7点最为热闹。想不排队就有座位，最好开门时就到。

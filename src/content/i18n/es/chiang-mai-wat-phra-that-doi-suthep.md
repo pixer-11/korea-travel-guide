@@ -26,7 +26,7 @@ El elemento central es un chedi dorado enchapado en cobre que alberga esa reliqu
 
 ## Cómo llegar
 
-El templo está en el subdistrito de Suthep, distrito de Mueang Chiang Mai, a unos 15 km del casco antiguo — calcula entre 30 y 45 minutos según el tráfico y desde qué punto de la montaña partas. La mayoría de los visitantes organizan el transporte a través de:
+El templo está en el subdistrito de Suthep, distrito de Mueang Chiang Mai, a unos 15 km del casco antiguo. Calcula entre 30 y 45 minutos según el tráfico y desde qué punto de la montaña partas. La mayoría de los visitantes organizan el transporte a través de:
 
 - **Songthaew (camioneta roja) o furgoneta compartida**: Se reúnen cerca de la puerta principal de la Universidad de Chiang Mai en Huay Kaew Road y en varios puntos alrededor del foso; salen cuando se llenan y son la opción más económica.
 - **Grab o taxi con taxímetro**: Cómodo y disponible bajo demanda, aunque los conductores suelen preferir una tarifa de ida y vuelta con tiempo de espera incluido.
@@ -37,11 +37,11 @@ Desde el área de estacionamiento, se llega a la base del templo subiendo la fam
 
 ## Qué ver y hacer
 
-- **El chedi dorado**: La estupa relicario es el corazón espiritual del templo — camina en sentido de las agujas del reloj a su alrededor, como es costumbre, y fíjate en las agujas en forma de sombrilla (chatra) en sus esquinas.
+- **El chedi dorado**: La estupa relicario es el corazón espiritual del templo. Camina en sentido de las agujas del reloj a su alrededor, como es costumbre, y fíjate en las agujas en forma de sombrilla (chatra) en sus esquinas.
 - **Viharns e imágenes de Buda**: Varios salones rodean el chedi con estatuas de Buda en distintas mudras (posiciones de manos); busca las figuras de bronce más antiguas y desgastadas junto a otras más recientes y doradas.
 - **Terraza mirador de la ciudad**: En el lado oriental del templo, un mirador ofrece una vista extensa de Chiang Mai y el valle del río Ping — mejor a primera hora de la mañana o justo antes del atardecer, cuando hay menos neblina.
 - **Pequeño museo y paseo de campanas**: Un modesto museo cerca de la entrada narra la historia del templo y el arte budista Lanna; cerca, filas de campanas permiten a los visitantes tocarlas por mérito al pasar.
-- **Bendiciones de monjes**: Los monjes residentes ofrecen periódicamente bendiciones con hilo (sai sin) a los visitantes — se acostumbra dar una pequeña donación.
+- **Bendiciones de monjes**: Los monjes residentes ofrecen periódicamente bendiciones con hilo (sai sin) a los visitantes. Se acostumbra dar una pequeña donación.
 
 Se requiere vestimenta modesta: hombros y rodillas cubiertos, y hay que descalzarse antes de entrar a la terraza principal del chedi. Por lo general hay sarongs disponibles para pedir prestados o alquilar en la entrada para quienes no vayan vestidos adecuadamente.
 

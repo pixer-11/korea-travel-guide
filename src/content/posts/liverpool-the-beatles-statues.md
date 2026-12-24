@@ -1,10 +1,6 @@
 ---
 title: 'The Beatles Statues: Liverpool Travel Guide (4.7★)'
-description: >-
-  The Beatles Statues stand at Pier Head on the Liverpool waterfront: four
-  larger-than-life bronzes by Andy Edwards, unveiled in 2015, with the Royal
-  Liver Building behind them. 4.7★ (8,052 reviews) — what visitors say, hours,
-  and tips.
+description: 'The Beatles Statues stand at Pier Head on the Liverpool waterfront: four larger-than-life bronzes by Andy Edwards, unveiled in 2015, with the Royal Liver Building behind them. 4.7★ (8,052 reviews). What visitors say, hours, and tips.'
 country: United Kingdom
 region: Liverpool
 category: hidden-gem

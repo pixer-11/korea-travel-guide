@@ -1,9 +1,6 @@
 ---
 title: 'Kaymakli Underground City: Cappadocia Travel Guide (4.7★)'
-description: >-
-  Kaymakli Underground City sits under the town of Kaymaklı in Cappadocia, about
-  20km south of Nevşehir, and it's open every day from 8:00 AM to 7:15 PM. 4.7★
-  (21,206 reviews) — what visitors say, hours, and tips.
+description: Kaymakli Underground City sits under the town of Kaymaklı in Cappadocia, about 20km south of Nevşehir, and it's open every day from 8:00 AM to 7:15 PM. 4.7★ (21,206 reviews). What visitors say, hours, and tips.
 country: Turkey
 region: Cappadocia
 category: hidden-gem

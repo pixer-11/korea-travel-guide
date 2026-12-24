@@ -2,11 +2,7 @@
 title: >-
   Santa Iglesia Catedral Basílica de la Encarnación de Málaga: Malaga Travel
   Guide
-description: >-
-  The Santa Iglesia Catedral Basílica de la Encarnación de Málaga, known locally
-  as "La Manquita" (the one-armed lady) because its second tower was never
-  finished, sits on Calle Molina Lario in the Distrito Centro. 4.6★ (38,132
-  reviews) — what visitors say, hours, and tips.
+description: The Santa Iglesia Catedral Basílica de la Encarnación de Málaga, known locally as "La Manquita" (the one-armed lady) because its second tower was never finished, sits on Calle Molina Lario in the Distrito Centro. 4.6★ (38,132 reviews). What visitors say, hours, and tips.
 country: Spain
 region: Malaga
 category: attraction

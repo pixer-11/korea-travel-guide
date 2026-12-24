@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: sentosa-fort-siloso
-srcHash: 'c03bf0a42359'
+srcHash: 'ed7bcbfeae51'
 title: 'Fort Siloso: Guía de viaje de Sentosa (4,6★)'
 description: 'Fort Siloso, el fuerte costero de la Segunda Guerra Mundial restaurado en Sentosa, se encuentra en el extremo occidental de Siloso Road y abre todos los días de 9:00 a 18:00. 4,6★ (2.672 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: Fort Siloso, el fuerte costero de la Segunda Guerra Mundial restaurado en Sentosa, se encuentra en el extremo occidental de Siloso Road y abre todos los días de 9:00 a 18:00. Las mañanas de fin de semana entre las 9:00 y las 11:00 son el momento más tranquilo, así que aprovecha esa franja si quieres tener las baterías de artillería y los túneles para ti solo. Reserva al menos dos horas para recorrer todo el recinto, y más si te apasiona la historia militar.

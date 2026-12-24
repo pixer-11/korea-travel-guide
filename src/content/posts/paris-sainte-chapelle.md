@@ -1,9 +1,6 @@
 ---
 title: 'Sainte-Chapelle: Paris Travel Guide (4.6★)'
-description: >-
-  Sainte-Chapelle sits on the Île de la Cité at 10 Bd du Palais, inside the same
-  walled complex as the Palais de Justice, and it's busiest on weekends between
-  1pm and 5pm. 4.6★ (50,767 reviews) — what visitors say, hours, and tips.
+description: Sainte-Chapelle sits on the Île de la Cité at 10 Bd du Palais, inside the same walled complex as the Palais de Justice, and it's busiest on weekends between 1pm and 5pm. 4.6★ (50,767 reviews). What visitors say, hours, and tips.
 country: France
 region: Paris
 category: attraction

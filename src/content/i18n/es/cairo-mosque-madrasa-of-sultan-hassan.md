@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cairo-mosque-madrasa-of-sultan-hassan
-srcHash: '7c4f0f7cc5eb'
+srcHash: '02da7582b09f'
 title: 'Mezquita-madrasa del Sultán Hasán: guía de viaje de El Cairo (4.7★)'
 description: En la plaza de Midan Salah al-Din, dentro del distrito cairota de El Khalifa, se alza la Mezquita-madrasa del Sultán Hasán, justo a los pies de la Ciudadela y frente a la Mezquita de Al-Rifa'i. Con 4.7★ y 11,261 reseñas, aquí encontrará la opinión de los visitantes, el horario y consejos prácticos.
 quickAnswer: La Mezquita-madrasa del Sultán Hasán se encuentra en la plaza de Midan Salah al-Din, en el distrito de El Khalifa de El Cairo, justo debajo de la Ciudadela y frente a la Mezquita de Al-Rifa'i. Hoy en día abre de 9am–5pm. Al tratarse de una mezquita en activo, sin embargo, el horario varía con los rezos y las festividades, por lo que conviene confirmarlo antes de ir. Calcule alrededor de una hora de visita y lleve los hombros y las rodillas cubiertos. Merece la pena completar la visita con la Mezquita de Al-Rifa'i, al otro lado de la calle.

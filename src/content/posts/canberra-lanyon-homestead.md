@@ -1,6 +1,6 @@
 ---
 title: "Lanyon Homestead: Canberra Travel Guide (4.5★)"
-description: "Lanyon Homestead sits on Tharwa Drive near the village of Tharwa, about half an hour's drive south of central Canberra, beside the Murrumbidgee River. 4.5★ (390 reviews) — what visitors say, hours, and tips."
+description: Lanyon Homestead sits on Tharwa Drive near the village of Tharwa, about half an hour's drive south of central Canberra, beside the Murrumbidgee River. 4.5★ (390 reviews). What visitors say, hours, and tips.
 country: "Australia"
 region: "Canberra"
 category: "hidden-gem"

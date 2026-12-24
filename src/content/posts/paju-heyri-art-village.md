@@ -54,30 +54,15 @@ quickAnswer: >-
   on Mondays.
 faq:
   - q: How do I get to Heyri Art Village without a car?
-    a: >-
-      Take Seoul Subway Line 3 to Daegok Station, then transfer to a local bus
-      toward Tanhyeon/Heyri (about 20–30 minutes). Direct buses also run from
-      areas like Hapjeong/Sinchon — check current schedules before you go.
+    a: Take Seoul Subway Line 3 to Daegok Station, then transfer to a local bus toward Tanhyeon/Heyri (about 20–30 minutes). Direct buses also run from areas like Hapjeong/Sinchon. Check current schedules before you go.
   - q: How much time should I plan for a visit?
-    a: >-
-      Set aside at least 3–4 hours to walk the village and pop into a few
-      museums or cafés; it's hillier and more spread out than it looks in
-      photos.
+    a: Set aside at least 3–4 hours to walk the village and pop into a few museums or cafés; it's hillier and more spread out than it looks in photos.
   - q: Is there an entrance fee for Heyri itself?
-    a: >-
-      The village and streets are free to walk; individual museums and galleries
-      charge their own admission, which varies by venue, so budget a little
-      extra if you plan to enter several.
+    a: The village and streets are free to walk; individual museums and galleries charge their own admission, which varies by venue, so budget a little extra if you plan to enter several.
   - q: What's the best time of year to visit?
-    a: >-
-      Spring and autumn offer the most comfortable walking weather; weekday
-      mornings are quieter than weekends, and some smaller galleries reduce
-      hours in winter.
+    a: Spring and autumn offer the most comfortable walking weather; weekday mornings are quieter than weekends, and some smaller galleries reduce hours in winter.
   - q: Can I combine Heyri with other Paju attractions?
-    a: >-
-      Yes — Paju Book City and the Imjingak/DMZ tour area are both nearby along
-      the same route north of Seoul, making it easy to build a full-day
-      itinerary.
+    a: Yes, Paju Book City and the Imjingak/DMZ tour area are both nearby along the same route north of Seoul, making it easy to build a full-day itinerary.
 aiGenerated: true
 draft: false
 country: South Korea

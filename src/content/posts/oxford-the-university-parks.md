@@ -1,6 +1,6 @@
 ---
 title: 'The University Parks: Oxford Travel Guide (4.7★)'
-description: The University Parks in Oxford is a 70-acre stretch of riverside parkland on South Parks Road, a short walk north-east of the city centre and right behind the Museum of Natural History. 4.7★ (1,829 reviews) — what visitors say, hours, and tips.
+description: The University Parks in Oxford is a 70-acre stretch of riverside parkland on South Parks Road, a short walk north-east of the city centre and right behind the Museum of Natural History. 4.7★ (1,829 reviews). What visitors say, hours, and tips.
 country: United Kingdom
 region: Oxford
 category: attraction

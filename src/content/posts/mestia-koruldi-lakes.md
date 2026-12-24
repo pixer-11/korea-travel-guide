@@ -1,6 +1,6 @@
 ---
 title: "Koruldi Lakes: Mestia Travel Guide (4.7★)"
-description: "Koruldi Lakes is a set of small alpine lakes on the ridge above Mestia, in Georgia's Svaneti region. 4.7★ (275 reviews) — what visitors say, hours, and tips."
+description: Koruldi Lakes is a set of small alpine lakes on the ridge above Mestia, in Georgia's Svaneti region. 4.7★ (275 reviews). What visitors say, hours, and tips.
 country: "Georgia"
 region: "Mestia"
 category: "attraction"

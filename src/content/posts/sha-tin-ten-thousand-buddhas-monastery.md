@@ -1,9 +1,6 @@
 ---
 title: 'Ten Thousand Buddhas Monastery: Sha Tin Travel Guide (4.5★)'
-description: >-
-  Ten Thousand Buddhas Monastery sits on a hillside above Sha Tin, reached by a
-  steep 15–20 minute climb past hundreds of golden Buddha statues lining the
-  path. 4.5★ (2,694 reviews) — what visitors say, hours, and tips.
+description: Ten Thousand Buddhas Monastery sits on a hillside above Sha Tin, reached by a steep 15–20 minute climb past hundreds of golden Buddha statues lining the path. 4.5★ (2,694 reviews). What visitors say, hours, and tips.
 country: Hong Kong
 region: Sha Tin
 category: hidden-gem
@@ -68,27 +65,15 @@ quickAnswer: >-
   wear shoes with grip.
 faq:
   - q: How long does the visit take?
-    a: >-
-      Plan for about 1.5–2 hours total, including the 15–20 minute climb up, an
-      hour exploring the halls and pagoda, and the walk back down.
+    a: Plan for about 1.5–2 hours total, including the 15–20 minute climb up, an hour exploring the halls and pagoda, and the walk back down.
   - q: What's the quietest time to visit?
-    a: >-
-      Weekday mornings through afternoons (9am–5pm) are consistently calm.
-      Weekends see steady crowds from 9am until around 4pm, so aim for a weekday
-      if you can.
+    a: Weekday mornings through afternoons (9am–5pm) are consistently calm. Weekends see steady crowds from 9am until around 4pm, so aim for a weekday if you can.
   - q: How do I get there by public transport?
-    a: >-
-      Take the MTR East Rail Line to Sha Tin Station, exit via Exit B, then
-      follow signposted paths through Pai Tau Village to the base of the
-      staircase, about a 10-minute walk.
+    a: Take the MTR East Rail Line to Sha Tin Station, exit via Exit B, then follow signposted paths through Pai Tau Village to the base of the staircase, about a 10-minute walk.
   - q: Is there an entrance fee?
-    a: >-
-      Historically entry has been free or donation-based, but policies can
-      change — check current signage or official sources before you go.
+    a: Historically entry has been free or donation-based, but policies can change. Check current signage or official sources before you go.
   - q: Is the climb difficult?
-    a: >-
-      The staircase is steep and uneven with no shortcut, so wear shoes with
-      good grip and bring water, especially in warmer months.
+    a: The staircase is steep and uneven with no shortcut, so wear shoes with good grip and bring water, especially in warmer months.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-22'

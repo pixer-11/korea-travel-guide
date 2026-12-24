@@ -1,10 +1,6 @@
 ---
 title: 'Clara-Zetkin-Park: Leipzig Travel Guide (4.7★)'
-description: >-
-  Clara-Zetkin-Park is Leipzig's big central park, an easy walk south-west of
-  the Innenstadt between the Südvorstadt and Schleußig neighbourhoods, open 24
-  hours with free entry. 4.7★ (10,029 reviews) — what visitors say, hours, and
-  tips.
+description: Clara-Zetkin-Park is Leipzig's big central park, an easy walk south-west of the Innenstadt between the Südvorstadt and Schleußig neighbourhoods, open 24 hours with free entry. 4.7★ (10,029 reviews). What visitors say, hours, and tips.
 country: Germany
 region: Leipzig
 category: attraction

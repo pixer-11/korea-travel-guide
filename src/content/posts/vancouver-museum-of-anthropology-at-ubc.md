@@ -1,6 +1,6 @@
 ---
 title: "Museum of Anthropology at UBC: Vancouver Travel Guide (4.7★)"
-description: "The Museum of Anthropology at UBC sits on the University of British Columbia campus at Point Grey, on Vancouver's far west side. 4.7★ (6,125 reviews) — what visitors say, hours, and tips."
+description: The Museum of Anthropology at UBC sits on the University of British Columbia campus at Point Grey, on Vancouver's far west side. 4.7★ (6,125 reviews). What visitors say, hours, and tips.
 country: "Canada"
 region: "Vancouver"
 category: "attraction"

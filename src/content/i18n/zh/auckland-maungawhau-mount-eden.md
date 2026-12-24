@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: auckland-maungawhau-mount-eden
-srcHash: '3fd6836b9031'
+srcHash: '0ce3fb6abb82'
 title: 伊甸山（Maungawhau）：奥克兰旅行指南（4.7★）
 description: 伊甸山（Maungawhau / Mount Eden）是奥克兰伊甸山区的一座火山锥，从伊甸山路（Mount Eden Road）出发，不久就能登顶，俯瞰草木覆盖的深邃火山口，并将两大海港尽收眼底。4.7★（8,447条评价），游客口碑、开放时间和游玩建议都在这里。
 quickAnswer: 伊甸山（Maungawhau / Mount Eden）是奥克兰伊甸山区的一座火山锥。从伊甸山路（Mount Eden Road）出发，不用走多久就能登顶，山顶有一座绿草覆盖的深邃火山口，两大海港的360度全景也一览无余。私家车已经不能开上山顶，只能步行上山。建议预留1–2小时。出发前请先确认当前的开放时间：本周上午7点开门、晚上8:30关门，但全年开放时间会有调整。

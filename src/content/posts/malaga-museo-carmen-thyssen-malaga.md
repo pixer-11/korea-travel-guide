@@ -1,9 +1,6 @@
 ---
 title: 'Museo Carmen Thyssen Málaga: Malaga Travel Guide (4.6★)'
-description: >-
-  Museo Carmen Thyssen Málaga sits on Calle Compañía in the Centro Histórico,
-  inside a restored 16th-century palace just off Plaza de la Merced. 4.6★
-  (10,419 reviews) — what visitors say, hours, and tips.
+description: Museo Carmen Thyssen Málaga sits on Calle Compañía in the Centro Histórico, inside a restored 16th-century palace just off Plaza de la Merced. 4.6★ (10,419 reviews). What visitors say, hours, and tips.
 country: Spain
 region: Malaga
 category: attraction

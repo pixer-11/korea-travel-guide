@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: boryeong-national-museum-of-korea
-srcHash: 'a4dabdd4b28c'
+srcHash: 'd936d0da4d07'
 title: 韩国国立中央博物馆：首尔旅行指南（4.7★）
 description: 韩国国立中央博物馆位于首尔龙山区西冰库路137号，紧邻二村站。评分4.7★（29,631条评价），这里汇总了游客评价、开放时间和参观建议。
 quickAnswer: 韩国国立中央博物馆位于首尔龙山区西冰库路（Seobinggo-ro）137号，就在二村站（Ichon Station）旁边。大部分日子的开放时间为上午9:30至下午5:30，每周三和周六延长至晚上9点。周末人流从中午12点到下午6点最为集中，建议改在工作日的上午10点至下午6点前往。

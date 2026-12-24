@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: lantau-island-sheung-yiu-folk-museum
-srcHash: '4ad422e2d1f1'
+srcHash: 'da7b7c5c5b26'
 title: 'Museo Folclórico de Sheung Yiu: guía de viaje de Sai Kung (4.1★)'
 description: En pleno Parque Rural de Sai Kung, en los Nuevos Territorios y a poca distancia de Pak Tam Chung, se encuentra el Museo Folclórico de Sheung Yiu. Con una valoración de 4.1★ (659 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
 quickAnswer: El Museo Folclórico de Sheung Yiu (Sheung Yiu Folk Museum) se encuentra en el Parque Rural de Sai Kung (Sai Kung Country Park), en los Nuevos Territorios, a poca distancia de Pak Tam Chung. Este pequeño museo de entrada gratuita recrea una aldea amurallada hakka del siglo XIX y conserva aperos de labranza y enseres domésticos originales. Conviene visitarlo una mañana entre semana, cuando apenas hay nadie. Basta con reservar entre 30 y 45 minutos. Abre todos los días de 10:00 a 18:00, salvo los martes.

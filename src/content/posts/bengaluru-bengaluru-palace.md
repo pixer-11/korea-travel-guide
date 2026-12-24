@@ -48,30 +48,15 @@ quickAnswer: >-
   tour groups that arrive by mid-morning.
 faq:
   - q: How long should I spend at Bengaluru Palace?
-    a: >-
-      Plan on 60–90 minutes for the audio-guided interior tour; add another hour
-      or more if you also want to walk the grounds or use the on-site amusement
-      park.
+    a: Plan on 60–90 minutes for the audio-guided interior tour; add another hour or more if you also want to walk the grounds or use the on-site amusement park.
   - q: What's the best time to visit to avoid crowds?
-    a: >-
-      Go right after opening on a weekday. This is a very popular attraction,
-      and tour groups and weekend crowds build up steadily through the late
-      morning and afternoon.
+    a: Go right after opening on a weekday. This is a very popular attraction, and tour groups and weekend crowds build up steadily through the late morning and afternoon.
   - q: How do I get to Bengaluru Palace by public transport?
-    a: >-
-      Take the Namma Metro Green Line to Mantri Square Sampige Road station,
-      then walk or take a short auto-rickshaw ride (about 15–20 minutes on foot)
-      to the palace on Palace Road.
+    a: Take the Namma Metro Green Line to Mantri Square Sampige Road station, then walk or take a short auto-rickshaw ride (about 15–20 minutes on foot) to the palace on Palace Road.
   - q: Is photography allowed inside the palace?
-    a: >-
-      Yes, typically for an extra camera fee paid at the gate alongside your
-      entry ticket — carry some cash since fees and policies can change.
+    a: Yes, typically for an extra camera fee paid at the gate alongside your entry ticket. Carry some cash since fees and policies can change.
   - q: Are there other things to do on site besides the palace tour?
-    a: >-
-      Yes — the grounds include an amusement park with rides and activities like
-      go-karting, and the lawns regularly host large outdoor concerts and
-      events, so check ahead in case part of the site is closed for a private
-      function.
+    a: Yes, the grounds include an amusement park with rides and activities like go-karting, and the lawns regularly host large outdoor concerts and events, so check ahead in case part of the site is closed for a private function.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-28'
@@ -94,7 +79,7 @@ Outside, the manicured lawns and fort-like perimeter wall are where the palace d
 
 ## When to go
 
-Mornings, right after opening, are the calmest stretch. Heat builds fast in Bengaluru's mid-morning sun, and tour groups tend to pile in as the day goes on. Weekdays are noticeably thinner than weekends. Because this is one of Bengaluru's most visited landmarks — over 100,000 reviews and counting — expect a steady flow of domestic tour groups and school trips through the late morning and afternoon; if your schedule allows it, an early slot on a weekday is the difference between wandering the durbar hall in relative quiet and shuffling through it behind a dozen other groups.
+Mornings, right after opening, are the calmest stretch. Heat builds fast in Bengaluru's mid-morning sun, and tour groups tend to pile in as the day goes on. Weekdays are noticeably thinner than weekends. Because this is one of Bengaluru's most visited landmarks (over 100,000 reviews and counting) expect a steady flow of domestic tour groups and school trips through the late morning and afternoon; if your schedule allows it, an early slot on a weekday is the difference between wandering the durbar hall in relative quiet and shuffling through it behind a dozen other groups.
 
 ## How to visit like a local
 

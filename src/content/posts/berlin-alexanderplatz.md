@@ -1,9 +1,6 @@
 ---
 title: 'Alexanderplatz: Berlin Travel Guide (4.3★)'
-description: >-
-  Alexanderplatz is the big open square in Berlin's Mitte district, next to the
-  Alexanderplatz S-Bahn and U-Bahn station (U2, U5, U8 and several S-Bahn
-  lines). 4.3★ (246,456 reviews) — what visitors say, hours, and tips.
+description: Alexanderplatz is the big open square in Berlin's Mitte district, next to the Alexanderplatz S-Bahn and U-Bahn station (U2, U5, U8 and several S-Bahn lines). 4.3★ (246,456 reviews). What visitors say, hours, and tips.
 country: Germany
 region: Berlin
 category: hidden-gem

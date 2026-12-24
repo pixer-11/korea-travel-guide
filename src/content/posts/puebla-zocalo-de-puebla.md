@@ -1,9 +1,6 @@
 ---
 title: 'Zócalo de Puebla: Travel Guide (4.7★)'
-description: >-
-  The Zócalo de Puebla is the main square of Puebla's Centro Histórico, with the
-  city's cathedral on its south side and arcaded portales on the others. 4.7★
-  (110,044 reviews) — what visitors say, hours, and tips.
+description: The Zócalo de Puebla is the main square of Puebla's Centro Histórico, with the city's cathedral on its south side and arcaded portales on the others. 4.7★ (110,044 reviews). What visitors say, hours, and tips.
 country: Mexico
 region: Puebla
 category: hidden-gem

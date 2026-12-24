@@ -1,7 +1,7 @@
 ---
 lang: ja
 slug: monterrey-macroplaza
-srcHash: 'df71603dc3fb'
+srcHash: 'f0b6c8586fdc'
 title: マクロプラザ：モンテレイ旅行ガイド（4.7★）
 description: モンテレイのセントロにあるマクロプラザは、州政府庁舎からマルコ（MARCO）まで続く広大な公共広場です。評価4.7★（91,260件のレビュー）。訪れた人の声や開場時間、楽しみ方のコツをご紹介します。
 quickAnswer: マクロプラザ（Macroplaza）は、モンテレイのセントロ（Centro）にある広大な公共広場です。北端の州政府庁舎（Palacio de Gobierno）から南端のマルコ（MARCO）まで続いています。24時間開放されており、最寄り駅は地下鉄2号線のサラゴサ駅（Zaragoza）とパドレ・ミエル駅（Padre Mier）です。厳しい暑さを避けるには、早朝か日没後に歩くのがおすすめです。夜まで残れば、ファロ・デル・コメルシオ（Faro del Comercio）から街の上空に放たれるレーザーも見られます。

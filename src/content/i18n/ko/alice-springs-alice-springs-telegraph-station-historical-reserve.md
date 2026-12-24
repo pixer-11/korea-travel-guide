@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: alice-springs-alice-springs-telegraph-station-historical-reserve
-srcHash: '45658f243e03'
+srcHash: '754968df9a3f'
 title: 앨리스스프링스 전신국 역사 보호구역 여행 가이드
 description: 앨리스스프링스 전신국 역사 보호구역은 노던 준주 스튜어트에 있으며, 앨리스스프링스 시내에서 북쪽으로 약 4 km 떨어져 있습니다. 평점 4.5★(리뷰 1,640개)를 받은 이곳의 방문객 후기와 운영 시간, 둘러보는 요령을 정리했습니다.
 quickAnswer: 앨리스스프링스 전신국 역사 보호구역(Alice Springs Telegraph Station Historical Reserve)은 노던 준주 스튜어트에 있으며, 앨리스스프링스 시내에서 북쪽으로 약 4 km 떨어져 있습니다. 1872년에 세워진 대륙횡단 전신선 중계소의 석조 건물들이 복원되어 있고, 도시 이름의 유래가 된 물웅덩이와 통신 장비 박물관, 카페도 있습니다. 비교적 선선한 4월에서 9월 사이에 가시고, 되도록 이른 시간에 도착해서 두세 시간 정도 머물 계획을 세우시길 권합니다.

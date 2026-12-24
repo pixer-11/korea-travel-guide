@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: brisbane-queensland-museum-kurilpa
-srcHash: '7113c6b11fdb'
+srcHash: '896926b11ddb'
 title: 布里斯班昆士兰博物馆库里尔帕馆旅行指南（4.6★）
 description: 昆士兰博物馆库里尔帕馆是昆士兰州的自然历史、科学与文化博物馆，评分4.6★（10,309条评价）。本文汇总游客评价、开放时间和参观建议。
 quickAnswer: 昆士兰博物馆库里尔帕馆（Queensland Museum Kurilpa）是昆士兰州的自然历史、科学与文化博物馆，位于南布里斯班（South Brisbane）的昆士兰文化中心内。从中央商务区步行过维多利亚桥（Victoria Bridge）即可到达，路程不远。博物馆每天上午9:30至下午5:00开放。工作日下午4点至5点游客最少；周末上午11点至下午4点人最多，最好错开这段时间。

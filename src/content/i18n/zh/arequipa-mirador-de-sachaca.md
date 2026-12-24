@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: arequipa-mirador-de-sachaca
-srcHash: '049b4007ef53'
+srcHash: '6bbae186242d'
 title: 萨查卡观景台（Mirador de Sachaca）：阿雷基帕旅行指南（4.3★）
 description: 萨查卡观景台是一座白色火山岩砌成的瞭望塔，位于阿雷基帕市中心西南方的萨查卡区，打车很快就到。4.3★（1,405条评价），这里汇总了游客评价、开放时间和实用贴士。
 quickAnswer: 萨查卡观景台（Mirador de Sachaca）是一座用白色火山岩砌成的瞭望塔，坐落在阿雷基帕（Arequipa）市中心西南方的萨查卡区，打车很快就到。登上塔顶，米斯蒂（El Misti）、查查尼（Chachani）和皮丘皮丘（Pichu Pichu）三座火山高耸在乡野（campiña）一片片绿色梯田之上。观景台目前每天上午10点至下午5点开放。想把火山看得最清楚，建议上午晚些时候前往，留出30–45分钟即可。

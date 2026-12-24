@@ -1,6 +1,6 @@
 ---
 title: "Crystal Cascades: Cairns Travel Guide (4.7★)"
-description: "Crystal Cascades is a chain of small rainforest waterfalls and freshwater swimming holes on Freshwater Creek in Redlynch, about 20 minutes' drive from central Cairns, reached by a short paved walk from the car park at the end of Redlynch Intake Road. 4.7★ (1,948 reviews) — what visitors say, hours, and tips."
+description: Crystal Cascades is a chain of small rainforest waterfalls and freshwater swimming holes on Freshwater Creek in Redlynch, about 20 minutes' drive from central Cairns, reached by a short paved walk from the car park at the end of Redlynch Intake Road. 4.7★ (1,948 reviews). What visitors say, hours, and tips.
 country: "Australia"
 region: "Cairns"
 category: "hidden-gem"

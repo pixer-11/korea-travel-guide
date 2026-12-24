@@ -1,9 +1,6 @@
 ---
 title: 'Sea of Sand Bromo: Mount Bromo Travel Guide (4.8★)'
-description: >-
-  The Sea of Sand (Lautan Pasir) is the flat, grey volcanic plain you cross on
-  foot or by jeep between the Bromo viewpoint parking area and the crater
-  itself. 4.8★ (11,321 reviews) — what visitors say, hours, and tips.
+description: The Sea of Sand (Lautan Pasir) is the flat, grey volcanic plain you cross on foot or by jeep between the Bromo viewpoint parking area and the crater itself. 4.8★ (11,321 reviews). What visitors say, hours, and tips.
 country: Indonesia
 region: Mount Bromo
 category: attraction
@@ -66,27 +63,15 @@ quickAnswer: >-
   everything.
 faq:
   - q: How do I get to the Sea of Sand?
-    a: >-
-      Base yourself in Cemorolawang or Ngadisari and book a jeep tour through
-      your homestay — they collect you before dawn and drive down onto the plain
-      after the sunrise viewpoint stop.
+    a: Base yourself in Cemorolawang or Ngadisari and book a jeep tour through your homestay — they collect you before dawn and drive down onto the plain after the sunrise viewpoint stop.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekdays are calmer overall, and on any day try to be on the sand before
-      7am — weekends get busiest from 7am to 12pm as sunrise crowds descend.
+    a: Weekdays are calmer overall, and on any day try to be on the sand before 7am. Weekends get busiest from 7am to 12pm as sunrise crowds descend.
   - q: How long does a visit take?
-    a: >-
-      The full sunrise-viewpoint-to-crater loop typically runs 4 to 6 hours from
-      hotel pickup to drop-off.
-  - q: 'Do I need a jeep, or can I walk?'
-    a: >-
-      Jeeps are how almost everyone crosses the plain and reach the crater base;
-      walking in is possible but long and very dusty without one.
+    a: The full sunrise-viewpoint-to-crater loop typically runs 4 to 6 hours from hotel pickup to drop-off.
+  - q: Do I need a jeep, or can I walk?
+    a: Jeeps are how almost everyone crosses the plain and reach the crater base; walking in is possible but long and very dusty without one.
   - q: What should I wear?
-    a: >-
-      Layers — it's cold at the pre-dawn viewpoint and hot and shadeless by
-      mid-morning on the open sand. Closed shoes are essential for the volcanic
-      ash.
+    a: Layers — it's cold at the pre-dawn viewpoint and hot and shadeless by mid-morning on the open sand. Closed shoes are essential for the volcanic ash.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-18'

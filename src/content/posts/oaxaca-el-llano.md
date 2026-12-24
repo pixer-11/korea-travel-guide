@@ -1,9 +1,6 @@
 ---
 title: 'El Llano: Oaxaca Travel Guide (4.5★)'
-description: >-
-  El Llano is a 24-hour city park in Centro, Oaxaca de Juárez, officially Parque
-  Juárez, about a 15-minute walk north-east of the Zócalo. 4.5★ (20,952 reviews)
-  — what visitors say, hours, and tips.
+description: El Llano is a 24-hour city park in Centro, Oaxaca de Juárez, officially Parque Juárez, about a 15-minute walk north-east of the Zócalo. 4.5★ (20,952 reviews). What visitors say, hours, and tips.
 country: Mexico
 region: Oaxaca
 category: attraction

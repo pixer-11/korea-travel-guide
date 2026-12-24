@@ -1,9 +1,6 @@
 ---
 title: 'Dakshineswar Kali Temple: Kolkata Travel Guide (4.7★)'
-description: >-
-  Dakshineswar Kali Temple sits on the Hooghly's east bank in north Kolkata,
-  open daily 5–12:30pm and 3:30–7:30pm. 4.7★ (105,330 reviews) — what visitors
-  say, hours, and tips.
+description: Dakshineswar Kali Temple sits on the Hooghly's east bank in north Kolkata, open daily 5–12:30pm and 3:30–7:30pm. 4.7★ (105,330 reviews). What visitors say, hours, and tips.
 country: India
 region: Kolkata
 category: attraction
@@ -61,36 +58,18 @@ place:
 tags:
   - kolkata
   - historic site
-quickAnswer: >-
-  Dakshineswar Kali Temple sits on the Hooghly's east bank in north Kolkata,
-  open daily 5–12:30pm and 3:30–7:30pm. Go right at opening or during the 7–8am
-  lull on weekdays to avoid the crush — weekends stay busy from 8am to 7pm.
-  Budget 1–1.5 hours, dress modestly, and expect to leave shoes at a counter
-  before entering.
+quickAnswer: Dakshineswar Kali Temple sits on the Hooghly's east bank in north Kolkata, open daily 5–12:30pm and 3:30–7:30pm. Go right at opening or during the 7–8am lull on weekdays to avoid the crush. Weekends stay busy from 8am to 7pm. Budget 1–1.5 hours, dress modestly, and expect to leave shoes at a counter before entering.
 faq:
   - q: What are the opening hours?
-    a: >-
-      Daily, 5:00 AM–12:30 PM and 3:30–7:30 PM, with a closure in between. This
-      schedule is the same every day of the week — always check for festival-day
-      changes before you go.
+    a: Daily, 5:00 AM–12:30 PM and 3:30–7:30 PM, with a closure in between. This schedule is the same every day of the week. Always check for festival-day changes before you go.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekday mornings between 7am and 8am see the lightest crowds. Weekends
-      stay busy from 8am to 7pm, so early arrival near the 5am opening is your
-      best bet then.
+    a: Weekday mornings between 7am and 8am see the lightest crowds. Weekends stay busy from 8am to 7pm, so early arrival near the 5am opening is your best bet then.
   - q: How do I get there by public transport?
-    a: >-
-      Take the Kolkata Metro Blue Line to Dakshineswar station, the northern
-      terminus — the temple is a short walk from the exit.
+    a: Take the Kolkata Metro Blue Line to Dakshineswar station, the northern terminus. The temple is a short walk from the exit.
   - q: How long should I spend at the temple?
-    a: >-
-      Plan for 1 to 1.5 hours to see the main shrine, the twelve Shiva temples,
-      Ramakrishna's preserved room, and the riverside ghat.
+    a: Plan for 1 to 1.5 hours to see the main shrine, the twelve Shiva temples, Ramakrishna's preserved room, and the riverside ghat.
   - q: Is there anything nearby worth combining with this visit?
-    a: >-
-      Belur Math, the Ramakrishna Mission's headquarters, sits directly across
-      the Hooghly River and is reachable by a short ferry ride, making it a
-      natural pairing for a half-day trip.
+    a: Belur Math, the Ramakrishna Mission's headquarters, sits directly across the Hooghly River and is reachable by a short ferry ride, making it a natural pairing for a half-day trip.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-12'

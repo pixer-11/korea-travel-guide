@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: vancouver-vancouver-art-gallery
-srcHash: '2be4c1cc704a'
+srcHash: '7fe6a8ae3eb1'
 title: 'Galería de Arte de Vancouver: guía de viaje (4.3★)'
 description: En el antiguo tribunal provincial, entre Robson Square y West Georgia Street, se encuentra la Galería de Arte de Vancouver (750 Hornby St, centro de Vancouver). Con 4.3★ en 9,445 reseñas, reunimos aquí las opiniones de los visitantes, el horario y varios consejos.
 quickAnswer: En pleno centro de Vancouver, en el 750 Hornby St, la Galería de Arte de Vancouver (Vancouver Art Gallery) ocupa el antiguo tribunal provincial, entre Robson Square y West Georgia Street. Es el lugar indicado para contemplar las pinturas de Emily Carr, además de exposiciones itinerantes y una destacada colección de fotografía. Actualmente cierra los martes, y los viernes abre hasta las 8pm. Las salas están más tranquilas los viernes entre las 5pm y las 6pm; conviene evitar, en cambio, las tardes de fin de semana entre las 12pm y las 5pm.

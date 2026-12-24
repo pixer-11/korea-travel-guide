@@ -1,6 +1,6 @@
 ---
 title: "Cave Hill Country Park: Belfast Travel Guide (4.8★)"
-description: "Cave Hill Country Park sits on the Antrim Road in north Belfast: a basalt hillside open 24 hours, with trails climbing past caves and an Iron Age fort to Napoleon's Nose, with Belfast Castle on its lower slopes. 4.8★ (653 reviews) — what visitors say, hours, and tips."
+description: 'Cave Hill Country Park sits on the Antrim Road in north Belfast: a basalt hillside open 24 hours, with trails climbing past caves and an Iron Age fort to Napoleon''s Nose, with Belfast Castle on its lower slopes. 4.8★ (653 reviews). What visitors say, hours, and tips.'
 country: "United Kingdom"
 region: "Belfast"
 category: "attraction"

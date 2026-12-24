@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: birmingham-victoria-square
-srcHash: '351f40c5daf1'
+srcHash: '4d205fd0519b'
 title: 'Victoria Square: guía de viaje de Birmingham (4.7★)'
 description: 'En lo alto de New Street, en pleno centro de Birmingham (B1 1BD), se abre Victoria Square, una plaza cívica gratuita y de acceso libre que enmarcan la victoriana Council House y el Town Hall con su columnata. Valoración de 4.7★ (151 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En lo alto de New Street, en pleno centro de Birmingham (B1 1BD), se abre Victoria Square, una plaza cívica gratuita y de acceso libre que enmarcan la victoriana Council House y el Town Hall con su columnata. Con 20–40 minutos basta para ver la escultura conocida como Floozie in the Jacuzzi, la estatua de la reina Victoria y las fachadas; después puede seguir a pie hasta Chamberlain Square. La parada de tranvía Town Hall está justo al lado, y la estación de Birmingham New Street queda a un corto paseo cuesta abajo.

@@ -1,9 +1,6 @@
 ---
 title: 'Jallianwala Bagh: Amritsar Travel Guide (4.6★)'
-description: >-
-  Jallianwala Bagh is a walled memorial garden in Amritsar's old city, a
-  two-minute walk from the Golden Temple, marking the site of the 1919 massacre.
-  4.6★ (105,170 reviews) — what visitors say, hours, and tips.
+description: Jallianwala Bagh is a walled memorial garden in Amritsar's old city, a two-minute walk from the Golden Temple, marking the site of the 1919 massacre. 4.6★ (105,170 reviews). What visitors say, hours, and tips.
 country: India
 region: Amritsar
 category: attraction

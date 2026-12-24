@@ -1,9 +1,6 @@
 ---
 title: 'Siem Reap Art Center Night Market: Travel Guide (4.2★)'
-description: >-
-  Siem Reap Art Center Night Market sits on Hospital Street, a short walk from
-  Pub Street, and opens 4pm to 11pm every night except Sunday, when it's closed.
-  4.2★ (6,140 reviews) — what visitors say, hours, and tips.
+description: Siem Reap Art Center Night Market sits on Hospital Street, a short walk from Pub Street, and opens 4pm to 11pm every night except Sunday, when it's closed. 4.2★ (6,140 reviews). What visitors say, hours, and tips.
 country: Cambodia
 region: Siem Reap
 category: hidden-gem

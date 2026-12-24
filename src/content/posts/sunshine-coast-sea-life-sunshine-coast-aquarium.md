@@ -1,6 +1,6 @@
 ---
 title: "SEA LIFE Sunshine Coast Aquarium: Travel Guide (4.3★)"
-description: "SEA LIFE Sunshine Coast Aquarium sits on Parkyn Parade at The Wharf in Mooloolaba, beside the mouth of the Mooloolah River and a short walk from Mooloolaba Beach. 4.3★ (7,654 reviews) — what visitors say, hours, and tips."
+description: SEA LIFE Sunshine Coast Aquarium sits on Parkyn Parade at The Wharf in Mooloolaba, beside the mouth of the Mooloolah River and a short walk from Mooloolaba Beach. 4.3★ (7,654 reviews). What visitors say, hours, and tips.
 country: "Australia"
 region: "Sunshine Coast"
 category: "attraction"

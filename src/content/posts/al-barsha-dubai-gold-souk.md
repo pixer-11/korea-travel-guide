@@ -1,10 +1,6 @@
 ---
 title: 'Dubai Gold Souk: Deira Travel Guide (4.4★)'
-description: >-
-  The Dubai Gold Souk sits in Deira's Al Ras district, on the north bank of
-  Dubai Creek — it's the historic covered market strung with hundreds of gold
-  shops behind a carved wooden arch. 4.4★ (11,624 reviews) — what visitors say,
-  hours, and tips.
+description: The Dubai Gold Souk sits in Deira's Al Ras district, on the north bank of Dubai Creek. It's the historic covered market strung with hundreds of gold shops behind a carved wooden arch. 4.4★ (11,624 reviews). What visitors say, hours, and tips.
 country: United Arab Emirates
 region: Deira
 category: hidden-gem
@@ -33,34 +29,18 @@ place:
 tags:
   - deira
   - local market
-quickAnswer: >-
-  The Dubai Gold Souk sits in Deira's Al Ras district, on the north bank of
-  Dubai Creek — it's the historic covered market strung with hundreds of gold
-  shops behind a carved wooden arch. Come in the early evening, after 4pm and
-  before the after-dinner rush, when the alleys are lit but not yet packed. It's
-  free to walk through and browse; you only pay if you buy.
+quickAnswer: The Dubai Gold Souk sits in Deira's Al Ras district, on the north bank of Dubai Creek. It's the historic covered market strung with hundreds of gold shops behind a carved wooden arch. Come in the early evening, after 4pm and before the after-dinner rush, when the alleys are lit but not yet packed. It's free to walk through and browse; you only pay if you buy.
 faq:
   - q: Is the Dubai Gold Souk actually in Al Barsha?
-    a: >-
-      No — it's physically located in Al Ras, Deira, on the northern side of
-      Dubai Creek. Head to Al Ras/Deira, not Al Barsha, to find it.
+    a: No, it's physically located in Al Ras, Deira, on the northern side of Dubai Creek. Head to Al Ras/Deira, not Al Barsha, to find it.
   - q: How do I get to the Gold Souk without a car?
-    a: >-
-      Take the Metro Green Line to Al Ras Station and walk 5–8 minutes, or cross
-      Dubai Creek by traditional abra ferry from Bur Dubai for a more scenic
-      route.
+    a: Take the Metro Green Line to Al Ras Station and walk 5–8 minutes, or cross Dubai Creek by traditional abra ferry from Bur Dubai for a more scenic route.
   - q: Is entry free?
-    a: >-
-      Yes, walking through and browsing is free — you only spend money if you
-      choose to buy jewellery or gemstones.
+    a: Yes, walking through and browsing is free. You only spend money if you choose to buy jewellery or gemstones.
   - q: When is it least crowded?
-    a: >-
-      It's busiest in the evenings, especially Thursday and Friday nights. Go in
-      the late afternoon shortly after shops reopen for a calmer browse.
+    a: It's busiest in the evenings, especially Thursday and Friday nights. Go in the late afternoon shortly after shops reopen for a calmer browse.
   - q: How much time should I plan for a visit?
-    a: >-
-      Budget 45 minutes to an hour for a general wander; allow longer if you
-      intend to compare shops and negotiate on a purchase.
+    a: Budget 45 minutes to an hour for a general wander; allow longer if you intend to compare shops and negotiate on a purchase.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-25'

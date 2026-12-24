@@ -1,9 +1,6 @@
 ---
 title: 'Grand Ole Opry: Nashville Travel Guide (4.8★)'
-description: >-
-  The Grand Ole Opry is a live radio show and concert hall at 600 Opry Mills Dr
-  in Nashville's Music Valley area, about a 15–20 minute drive northeast of
-  downtown. 4.8★ (33,412 reviews) — what visitors say, hours, and tips.
+description: The Grand Ole Opry is a live radio show and concert hall at 600 Opry Mills Dr in Nashville's Music Valley area, about a 15–20 minute drive northeast of downtown. 4.8★ (33,412 reviews). What visitors say, hours, and tips.
 country: United States
 region: Nashville
 category: hidden-gem

@@ -1,6 +1,6 @@
 ---
 title: "Ueno Park: Tokyo Travel Guide (4.4★)"
-description: "Ueno Park in Taito City, Tokyo, is open daily from 5am to 11pm and holds the city's densest cluster of museums, a zoo, and a lake with boat rentals inside a single green space. 4.4★ (34,828 reviews) — what visitors say, hours, and tips."
+description: Ueno Park in Taito City, Tokyo, is open daily from 5am to 11pm and holds the city's densest cluster of museums, a zoo, and a lake with boat rentals inside a single green space. 4.4★ (34,828 reviews). What visitors say, hours, and tips.
 country: "Japan"
 region: "Tokyo"
 category: "attraction"

@@ -1,6 +1,6 @@
 ---
 title: "Taikhar Rock: Tsetserleg Travel Guide (4.3★)"
-description: "Taikhar Rock (Taikhar Chuluu) is a lone granite outcrop beside the Khoid Tamir River, a short drive west of Tsetserleg in Arkhangai's Ikh Tamir district. 4.3★ (233 reviews) — what visitors say, hours, and tips."
+description: Taikhar Rock (Taikhar Chuluu) is a lone granite outcrop beside the Khoid Tamir River, a short drive west of Tsetserleg in Arkhangai's Ikh Tamir district. 4.3★ (233 reviews). What visitors say, hours, and tips.
 country: "Mongolia"
 region: "Tsetserleg"
 category: "attraction"

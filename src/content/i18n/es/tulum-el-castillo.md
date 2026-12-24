@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tulum-el-castillo
-srcHash: '48d5cb37ce11'
+srcHash: '5805c65f5bc6'
 title: 'El Castillo: guía de viaje de Tulum (4.7★)'
 description: 'En lo alto del acantilado, en pleno centro de la zona arqueológica de Tulum, se alza El Castillo, un templo-pirámide situado en la Zona Hotelera, a pocos kilómetros al norte del pueblo de Tulum. Abre todos los días de 9:00 AM a 5:00 PM. 4.7★ (1,075 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En lo alto del acantilado, en pleno centro de la zona arqueológica de Tulum, se alza El Castillo, un templo-pirámide situado en la Zona Hotelera, a pocos kilómetros al norte del pueblo de Tulum. Abre todos los días de 9:00 AM a 5:00 PM. Lo ideal es llegar a las 9:00 AM, antes de que apriete el calor y de que lleguen los autobuses de excursiones, y reservar entre 1.5 y 2 horas para recorrer todo el recinto amurallado.

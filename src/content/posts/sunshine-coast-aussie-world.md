@@ -1,6 +1,6 @@
 ---
 title: "Aussie World: Sunshine Coast Travel Guide (4.3★)"
-description: "Aussie World is a long-running family theme park at 1 Downunder Dr, Palmview, on the Sunshine Coast just off the Bruce Highway. 4.3★ (3,938 reviews) — what visitors say, hours, and tips."
+description: Aussie World is a long-running family theme park at 1 Downunder Dr, Palmview, on the Sunshine Coast just off the Bruce Highway. 4.3★ (3,938 reviews). What visitors say, hours, and tips.
 country: "Australia"
 region: "Sunshine Coast"
 category: "hidden-gem"

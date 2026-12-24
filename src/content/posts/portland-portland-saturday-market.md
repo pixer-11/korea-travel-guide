@@ -1,10 +1,6 @@
 ---
 title: 'Portland Saturday Market: Travel Guide (4.5★)'
-description: >-
-  Portland Saturday Market sets up at 2 SW Naito Pkwy in Tom McCall Waterfront
-  Park, beside the west end of the Burnside Bridge in Portland's Old Town, with
-  craft and gift vendors, food carts and live entertainment. 4.5★ (4,936
-  reviews) — what visitors say, hours, and tips.
+description: Portland Saturday Market sets up at 2 SW Naito Pkwy in Tom McCall Waterfront Park, beside the west end of the Burnside Bridge in Portland's Old Town, with craft and gift vendors, food carts and live entertainment. 4.5★ (4,936 reviews). What visitors say, hours, and tips.
 country: United States
 region: Portland
 category: hidden-gem

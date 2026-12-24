@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: leipzig-clara-zetkin-park
-srcHash: '17dc86dc81ac'
+srcHash: '6ba2b624739c'
 title: 'Clara-Zetkin-Park: guía de viaje de Leipzig (4.7★)'
 description: El Clara-Zetkin-Park es el gran parque central de Leipzig. Se llega dando un paseo corto hacia el suroeste desde el centro (Innenstadt), entre los barrios de Südvorstadt y Schleußig, y permanece abierto las 24 horas con entrada gratuita. Tiene una valoración de 4.7★ (10,029 reseñas); aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: A un paseo corto al suroeste del centro (Innenstadt), entre los barrios de Südvorstadt y Schleußig, se extiende el Clara-Zetkin-Park, el gran parque central de Leipzig. Abre las 24 horas y la entrada es gratuita. Entre sus atractivos figuran senderos boscosos, un templete histórico donde se celebran conciertos en verano, un café al aire libre y un monumento a Schubert. Los fines de semana, la mayor afluencia se concentra de 11am a 8pm; si prefiere disfrutar del césped casi en solitario, acuda antes de las 11am o después de las 8pm.

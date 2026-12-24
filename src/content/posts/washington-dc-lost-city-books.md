@@ -1,6 +1,6 @@
 ---
 title: "Lost City Books: Washington DC Travel Guide (4.7★)"
-description: "Lost City Books is a multi-level used and out-of-print bookshop at 2467 18th St NW in Adams Morgan, Washington DC, open daily from 10am (to 9pm, or 8pm on Sundays). 4.7★ (626 reviews) — what visitors say, hours, and tips."
+description: Lost City Books is a multi-level used and out-of-print bookshop at 2467 18th St NW in Adams Morgan, Washington DC, open daily from 10am (to 9pm, or 8pm on Sundays). 4.7★ (626 reviews). What visitors say, hours, and tips.
 country: "United States"
 region: "Washington DC"
 category: "hidden-gem"

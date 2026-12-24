@@ -1,9 +1,6 @@
 ---
 title: 'Penang Street Art: Travel Guide (4.4★)'
-description: >-
-  Penang Street Art is a spread of murals and wrought-iron caricatures across
-  George Town's UNESCO-listed old quarter, and you can walk the lanes free at
-  any hour. 4.4★ (12,357 reviews) — what visitors say, hours, and tips.
+description: Penang Street Art is a spread of murals and wrought-iron caricatures across George Town's UNESCO-listed old quarter, and you can walk the lanes free at any hour. 4.4★ (12,357 reviews). What visitors say, hours, and tips.
 country: Malaysia
 region: Penang
 category: hidden-gem

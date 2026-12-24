@@ -1,9 +1,9 @@
 ---
 lang: zh
 slug: washington-dc-baked-wired
-srcHash: '8c516a9c696e'
+srcHash: 'cc3e6596ff78'
 title: Baked & Wired：华盛顿特区旅行指南（4.5星）
-description: Baked & Wired是位于华盛顿特区乔治城（Georgetown）托马斯·杰斐逊街西北段（Thomas Jefferson Street NW）的一家烘焙咖啡馆，以超大杯子蛋糕和招牌格兰诺拉麦片闻名。4.5星（3,826条评价）——看看游客怎么说，营业时间和实用建议。
+description: Baked & Wired是位于华盛顿特区乔治城（Georgetown）托马斯·杰斐逊街西北段（Thomas Jefferson Street NW）的一家烘焙咖啡馆，以超大杯子蛋糕和招牌格兰诺拉麦片闻名。4.5星（3,826条评价）。看看游客怎么说，营业时间和实用建议。
 quickAnswer: Baked & Wired是华盛顿特区乔治城托马斯·杰斐逊街西北段上的一家烘焙咖啡馆，以超大杯子蛋糕和招牌格兰诺拉麦片著称。这里每天营业，时间是早上8点到下午4点，最清静的时段就在刚开门那会儿：工作日是早上8点到10点，周末则是早上8点到9点。周末过了9点人就多起来，一直忙到打烊都不消停。
 faq:
   - q: Baked & Wired有什么出名的？

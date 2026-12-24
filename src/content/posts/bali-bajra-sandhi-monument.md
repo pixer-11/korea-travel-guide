@@ -1,9 +1,6 @@
 ---
 title: 'Bajra Sandhi Monument: Bali Travel Guide (4.6★)'
-description: >-
-  Bajra Sandhi Monument sits in the middle of Renon, a government district in
-  Denpasar Selatan, inside a wide public park that locals use for jogging and
-  kite-flying. 4.6★ (15,967 reviews) — what visitors say, hours, and tips.
+description: Bajra Sandhi Monument sits in the middle of Renon, a government district in Denpasar Selatan, inside a wide public park that locals use for jogging and kite-flying. 4.6★ (15,967 reviews). What visitors say, hours, and tips.
 country: Indonesia
 region: Bali
 category: hidden-gem

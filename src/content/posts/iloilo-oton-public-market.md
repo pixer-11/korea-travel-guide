@@ -1,6 +1,6 @@
 ---
 title: "Oton Public Market: Iloilo Travel Guide (4.2★)"
-description: "Oton Public Market sits on Mabini Street in the town centre of Oton, Iloilo, a short jeepney ride west of Iloilo City. 4.2★ (610 reviews) — what visitors say, hours, and tips."
+description: Oton Public Market sits on Mabini Street in the town centre of Oton, Iloilo, a short jeepney ride west of Iloilo City. 4.2★ (610 reviews). What visitors say, hours, and tips.
 country: "Philippines"
 region: "Iloilo"
 category: "hidden-gem"

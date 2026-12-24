@@ -1,6 +1,6 @@
 ---
 title: "Peyto Lake Viewpoint: Lake Louise Travel Guide (4.9★)"
-description: "Peyto Lake Viewpoint is at Bow Summit on the Icefields Parkway (Highway 93 North), roughly 40 minutes' drive north of Lake Louise village in Banff National Park. 4.9★ (1,373 reviews) — what visitors say, hours, and tips."
+description: Peyto Lake Viewpoint is at Bow Summit on the Icefields Parkway (Highway 93 North), roughly 40 minutes' drive north of Lake Louise village in Banff National Park. 4.9★ (1,373 reviews). What visitors say, hours, and tips.
 country: "Canada"
 region: "Lake Louise"
 category: "hidden-gem"

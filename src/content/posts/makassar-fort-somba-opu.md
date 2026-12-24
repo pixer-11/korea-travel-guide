@@ -1,9 +1,6 @@
 ---
 title: 'Fort Somba Opu: Makassar Travel Guide (4.3★)'
-description: >-
-  Fort Somba Opu sits in Barombong, southwest Makassar, a reconstructed
-  16th-century fort that was once the seat of the Sultanate of Gowa. 4.3★ (1,020
-  reviews) — what visitors say, hours, and tips.
+description: Fort Somba Opu sits in Barombong, southwest Makassar, a reconstructed 16th-century fort that was once the seat of the Sultanate of Gowa. 4.3★ (1,020 reviews). What visitors say, hours, and tips.
 country: Indonesia
 region: Makassar
 category: attraction

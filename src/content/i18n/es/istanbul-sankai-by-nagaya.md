@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: istanbul-sankai-by-nagaya
-srcHash: 'def826a0a503'
+srcHash: '191e4853616b'
 title: 'Sankai by Nagaya: Guía de viaje de Estambul'
-description: 'Sankai by Nagaya en Estambul, Turquía — un lugar nuevo y de moda: qué es, dónde está y cómo visitarlo.'
+description: Sankai by Nagaya es una barra omakase japonesa ubicada dentro del Bebek Hotel by The Stay, en el barrio de Bebek, sobre el Bósforo en Estambul, a cargo del chef con estrella Michelin Yoshizumi Nagaya.
 quickAnswer: 'Sankai by Nagaya es una barra omakase japonesa ubicada dentro del Bebek Hotel by The Stay, en el barrio de Bebek, sobre el Bósforo en Estambul, a cargo del chef con estrella Michelin Yoshizumi Nagaya. Es una experiencia gastronómica pequeña y de gran precisión, no un lugar para entrar sin reserva: reserva con antelación y confirma directamente con el hotel los horarios y turnos vigentes, ya que los detalles pueden cambiar mientras el concepto se consolida.'
 faq:
   - q: ¿Dónde está exactamente Sankai by Nagaya?
     a: Está dentro del Bebek Hotel by The Stay, en el barrio de Bebek, en el lado europeo del Bósforo en Estambul, al norte de Ortaköy.
   - q: ¿Necesito reserva?
-    a: Sí — al tratarse de un concepto omakase de barra pequeña, los turnos son limitados, así que conviene reservar con antelación a través del Bebek Hotel en lugar de presentarse sin avisar.
+    a: Sí, al tratarse de un concepto omakase de barra pequeña, los turnos son limitados, así que conviene reservar con antelación a través del Bebek Hotel en lugar de presentarse sin avisar.
   - q: ¿Cuánto cuesta?
     a: Los precios aún no se han confirmado públicamente; contacta directamente con el hotel para conocer el precio actual del omakase antes de planificar tu visita.
   - q: ¿Cuál es el horario de apertura?

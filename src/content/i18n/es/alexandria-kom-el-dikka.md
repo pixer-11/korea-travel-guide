@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: alexandria-kom-el-dikka
-srcHash: 'fef8467ca001'
+srcHash: 'a49d3201c516'
 title: 'Kom el Dikka: guía de viaje de Alejandría (4.3★)'
 description: 'En pleno centro de Alejandría, a pocos pasos de la estación de ferrocarril Misr y de la calle Horreya, se hunde el yacimiento romano de Kom el Dikka. 4.3★ (191 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En pleno centro de Alejandría, a pocos pasos de la estación de ferrocarril Misr y de la calle Horreya, se encuentra Kom el Dikka, un yacimiento romano situado por debajo del nivel de la calle. Conserva un pequeño teatro de mármol, salas de conferencias de época romana tardía, unas termas y los mosaicos de aves de la Villa de los Pájaros. Actualmente abre todos los días de 8am–5pm, y con 1.5–2 horas se recorre sin prisas.

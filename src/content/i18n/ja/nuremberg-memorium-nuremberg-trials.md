@@ -1,7 +1,7 @@
 ---
 lang: ja
 slug: nuremberg-memorium-nuremberg-trials
-srcHash: 'ae9bf5bcb47d'
+srcHash: 'a126bb9c873b'
 title: ニュルンベルク裁判記念館 旅行ガイド（4.6★）
 description: ニュルンベルク裁判記念館（Memorium Nuremberg Trials）は、ニュルンベルク司法庁舎内にある第600号法廷の展示施設兼見学者用入口です。市西部のゴステンホーフ／ベーレンシャンツェ地区、Bärenschanzstraße 72にあり、地下鉄U1のベーレンシャンツェ駅から歩いてすぐです。評価は4.6★（6,509件）。訪問者の声や開館時間、見学のコツをまとめました。
 quickAnswer: ニュルンベルク裁判記念館（Memorium Nuremberg Trials）は、ニュルンベルク司法庁舎内にある第600号法廷の展示施設兼見学者用入口です。所在地は市西部のゴステンホーフ／ベーレンシャンツェ（Gostenhof/Bärenschanze）地区のBärenschanzstraße 72で、地下鉄U1のベーレンシャンツェ（Bärenschanze）駅から歩いてすぐです。開館時間は月曜と水〜金曜が午前9時〜午後6時、土日が午前10時〜午後6時で、火曜は休館日です。最も混み合うのは週末の午前11時〜午後5時です。平日に訪れるか、週末なら午前10時の開館に合わせて到着するのがおすすめです。

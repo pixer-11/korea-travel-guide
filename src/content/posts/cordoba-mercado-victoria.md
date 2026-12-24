@@ -1,6 +1,6 @@
 ---
 title: 'Mercado Victoria: Cordoba Travel Guide (4.3★)'
-description: Mercado Victoria is a gastro market on Paseo de la Victoria in Córdoba's Centro, on the edge of the Jardines de la Victoria and a short walk from the Judería. 4.3★ (25,126 reviews) — what visitors say, hours, and tips.
+description: Mercado Victoria is a gastro market on Paseo de la Victoria in Córdoba's Centro, on the edge of the Jardines de la Victoria and a short walk from the Judería. 4.3★ (25,126 reviews). What visitors say, hours, and tips.
 country: Spain
 region: Cordoba
 category: hidden-gem

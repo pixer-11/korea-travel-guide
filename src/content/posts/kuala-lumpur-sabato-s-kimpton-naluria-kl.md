@@ -1,6 +1,6 @@
 ---
 title: 'Sabato''s (Kimpton Naluria KL): Kuala Lumpur Travel Guide'
-description: 'Sabato''s (Kimpton Naluria KL) in Kuala Lumpur, Malaysia — a new/trending spot: what it is, where it is, and how to visit.'
+description: Sabato's is a new Italian-American restaurant inside the Kimpton Naluria KL in Tun Razak Exchange, done up as a retro 1970s New York disco with generous shared plates and red-sauce classics.
 country: Malaysia
 region: Kuala Lumpur
 category: trendy
@@ -8,12 +8,12 @@ pubDate: '2026-08-19'
 tags:
   - kuala lumpur
   - new & trending
-quickAnswer: Sabato's is a new Italian-American restaurant inside the Kimpton Naluria KL in Tun Razak Exchange, done up as a retro 1970s New York disco with generous shared plates and red-sauce classics. Reach it via TRX MRT station on the Putrajaya Line, and book ahead — it's trending fast and weekend dinners fill up. Confirm current hours, reservation policy, and menu prices directly with the hotel before visiting.
+quickAnswer: Sabato's is a new Italian-American restaurant inside the Kimpton Naluria KL in Tun Razak Exchange, done up as a retro 1970s New York disco with generous shared plates and red-sauce classics. Reach it via TRX MRT station on the Putrajaya Line, and book ahead. It's trending fast and weekend dinners fill up. Confirm current hours, reservation policy, and menu prices directly with the hotel before visiting.
 faq:
   - q: How do I get to Sabato's?
     a: Take the MRT Putrajaya Line to TRX station — the Kimpton Naluria KL, where Sabato's is located on the ground floor, is a short walk away.
   - q: Do I need a reservation?
-    a: It's a newly opened, buzzy spot, so yes — book ahead, especially for Friday and Saturday dinner, when tables fill quickly.
+    a: It's a newly opened, buzzy spot, so yes. Book ahead, especially for Friday and Saturday dinner, when tables fill quickly.
   - q: What kind of food does Sabato's serve?
     a: Italian-American comfort food built around shared plates and red-sauce classics, best suited to a table splitting several dishes rather than solo dining.
   - q: What's the dress code and vibe like?

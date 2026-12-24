@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: cairns-cairns-museum
-srcHash: '2f1a313809fd'
+srcHash: '7588e72b0d6f'
 title: 凯恩斯博物馆旅行指南（4.5★）
 description: 凯恩斯博物馆位于凯恩斯市中心湖街（Lake Street），就在City Place步行街与希尔兹街（Shields Street）交汇的街角。馆内借助实物、老照片和档案资料，讲述热带地区的生活变迁。评分4.5★（703条评价），本文汇总游客评价、开放时间与参观建议。
 quickAnswer: 凯恩斯博物馆位于凯恩斯市中心湖街（Lake Street），就在City Place步行街与希尔兹街（Shields Street）交汇的街角。馆内借助实物、老照片和档案资料，讲述热带地区的生活变迁。周一至周六上午10点至下午4点开放，周日闭馆。周六中午12点至下午4点人最多，最好错开。参观时间预留1小时左右即可。

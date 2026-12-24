@@ -63,30 +63,15 @@ quickAnswer: >-
   especially for weekend visits.
 faq:
   - q: How long does the Gangchon Rail Park ride take?
-    a: >-
-      The one-way rail bike route is about 8km and takes roughly 40–50 minutes,
-      followed by a shuttle bus back to the start, so plan for around 1.5–2
-      hours total including boarding.
+    a: The one-way rail bike route is about 8km and takes roughly 40–50 minutes, followed by a shuttle bus back to the start, so plan for around 1.5–2 hours total including boarding.
   - q: What's the quietest time to visit?
-    a: >-
-      Weekdays between 9am and 11am, right after the park opens at 9:00 AM, are
-      the calmest. Weekends from 11am to 5pm are the busiest window and worth
-      avoiding if you can.
+    a: Weekdays between 9am and 11am, right after the park opens at 9:00 AM, are the calmest. Weekends from 11am to 5pm are the busiest window and worth avoiding if you can.
   - q: Do I need to book in advance?
-    a: >-
-      Yes — departures run on fixed time slots that can sell out, especially on
-      weekends and during autumn foliage season, so reserve online or by phone
-      ahead of your visit.
+    a: Yes, departures run on fixed time slots that can sell out, especially on weekends and during autumn foliage season, so reserve online or by phone ahead of your visit.
   - q: How do I get to Gangchon Rail Park from Seoul?
-    a: >-
-      Take the ITX-Cheongchun train on the Gyeongchun Line from Yongsan or
-      Cheongnyangni to Gangchon or Gimyujeong Station (just over an hour), then
-      a short taxi ride to the park entrance in Sindong-myeon.
+    a: Take the ITX-Cheongchun train on the Gyeongchun Line from Yongsan or Cheongnyangni to Gangchon or Gimyujeong Station (just over an hour), then a short taxi ride to the park entrance in Sindong-myeon.
   - q: What else is nearby?
-    a: >-
-      Gangchon town has cafés and restaurants for a post-ride lunch, and the
-      area's rail-trail paths and riverside scenery make for an easy extension
-      of the visit before heading back into central Chuncheon.
+    a: Gangchon town has cafés and restaurants for a post-ride lunch, and the area's rail-trail paths and riverside scenery make for an easy extension of the visit before heading back into central Chuncheon.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-01'

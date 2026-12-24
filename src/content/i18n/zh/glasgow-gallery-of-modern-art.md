@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: glasgow-gallery-of-modern-art
-srcHash: '3f4363d4b441'
+srcHash: '80805f75fb49'
 title: 格拉斯哥现代艺术馆旅行指南（4.0★）
 description: 格拉斯哥现代艺术馆位于市中心的皇家交易所广场（Royal Exchange Square），从布坎南街地铁站和皇后街火车站步行过去都很近。4.0★（1,561条评价），为你整理游客评价、开放时间和参观建议。
 quickAnswer: 格拉斯哥现代艺术馆坐落在市中心的皇家交易所广场（Royal Exchange Square），从布坎南街（Buchanan Street）地铁站或皇后街（Queen Street）火车站步行片刻即到。工作日上午10:00–11:00和下午4:00–5:00人最少；周末中午12:00至下午4:00通常最拥挤，最好避开。参观大约需要1小时到90分钟。

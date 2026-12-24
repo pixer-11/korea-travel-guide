@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: mumbai-soraia
-srcHash: 'de9a236d9333'
+srcHash: 'a9c4f6eaa0df'
 title: 'Soraia: Guía de viaje de Mumbai'
-description: 'Soraia en Mumbai, India — un lugar nuevo y de moda: qué es, dónde está y cómo visitarlo.'
+description: Soraia es un flamante club y espacio gastronómico interior-exterior de aspecto sofisticado, ubicado dentro de los terrenos del Royal Western India Turf Club en Mahalaxmi, Mumbai, diseñado por Gauri Khan.
 quickAnswer: Soraia es un flamante club y espacio gastronómico interior-exterior de aspecto sofisticado, ubicado dentro de los terrenos del Royal Western India Turf Club en Mahalaxmi, Mumbai, diseñado por Gauri Khan. Ve por la noche, cuando la fuente y la vegetación se iluminan y el espacio pasa de una escena de cena tranquila a un ambiente de club más animado, pero confirma las reservas, el código de vestimenta y el horario actual directamente con el local antes de ir, ya que los detalles todavía se están definiendo mientras se asienta de cara a la temporada 2026.
 faq:
   - q: ¿Dónde se encuentra exactamente Soraia?

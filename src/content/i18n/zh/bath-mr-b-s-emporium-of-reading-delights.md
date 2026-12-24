@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: bath-mr-b-s-emporium-of-reading-delights
-srcHash: '79200be91885'
+srcHash: '42bc3d929241'
 title: B先生阅读乐园书店（Mr B's Emporium of Reading Delights）：巴斯旅行指南
 description: B先生阅读乐园书店（Mr B's Emporium of Reading Delights）是巴斯市中心的一家独立书店，地址为14-15 John St，步行不远即可到达米尔森街（Milsom Street）和女王广场（Queen Square）。评分4.9★（1,298条评价），本文汇总游客评价、营业时间与实用贴士。
 quickAnswer: B先生阅读乐园书店（Mr B's Emporium of Reading Delights）是一家独立书店，位于巴斯市中心14-15 John St，离米尔森街（Milsom Street）和女王广场（Queen Square）都只有几步路。来这里，一定要和店员聊聊：告诉他们你最近爱上了哪本书，他们就会递给你一本你闻所未闻的好书。目前营业时间为周一至周六上午9:30–下午5:30，周日上午11点–下午5点。
@@ -24,7 +24,7 @@ faq:
 
 这是一家综合性书店，小说类尤其出彩，向来乐于力推那些被连锁书店忽视的好书。店员手写的推荐卡就摆在他们力荐的书旁边。书店曾多次斩获全国性的独立书店奖项，评论者给出的评分也一贯高得出奇。
 
-如果只是随便逛逛，留出45分钟就够了。但若在柜台前和店员聊了起来，就得多留些时间——这家店的好口碑，正是在这样的交谈中赢来的。
+如果只是随便逛逛，留出45分钟就够了。但若在柜台前和店员聊了起来，就得多留些时间。这家店的好口碑，正是在这样的交谈中赢来的。
 
 ## 怎样向店员讨教才得法
 

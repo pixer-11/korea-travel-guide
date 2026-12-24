@@ -1,6 +1,6 @@
 ---
 title: 'Cerulean: Where to Eat in Manila'
-description: 'Cerulean in Manila, Philippines — a new/trending spot: what it is, where it is, and how to visit.'
+description: Cerulean is the seafood-driven restaurant chef Francis Tolentino opened in Manila in July 2026, following his fine-dining debut Taupe.
 country: Philippines
 region: Manila
 category: restaurant

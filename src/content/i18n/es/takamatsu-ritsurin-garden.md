@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: takamatsu-ritsurin-garden
-srcHash: '026759c28895'
+srcHash: '86119bc903f3'
 title: 'Jardín Ritsurin: guía de viaje de Takamatsu (4.5★)'
 description: En Ritsurin-chō (Takamatsu), a unos 2 km al sur de la estación JR de Takamatsu, se encuentra el Jardín Ritsurin, un jardín de paseo que un señor feudal mandó crear en el siglo XVII y donde hay estanques, puentes en arco, una casa de té y paseos en barca de madera. Con una valoración de 4.5★ (16,296 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
 quickAnswer: En Ritsurin-chō (Takamatsu), a unos 2 km al sur de la estación JR de Takamatsu, se encuentra el Jardín Ritsurin, un jardín de paseo que un señor feudal mandó crear en el siglo XVII. Cuenta con estanques, puentes en arco y una casa de té, y ofrece paseos en barca de madera. Abre todos los días de 6am a 5:30pm, salvo los sábados, cuando el cierre se retrasa hasta las 6:30pm. Para recorrer los senderos con tranquilidad, lo ideal es llegar entre las 7am y las 9am. Los fines de semana conviene evitar la franja de 10am a 4pm, que es la de mayor afluencia.

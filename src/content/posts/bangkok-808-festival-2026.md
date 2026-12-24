@@ -85,4 +85,4 @@ Thai crowds at large festivals tend to be relaxed but organized. Security bag ch
 - October showers can be sudden on the walk between the BTS and the venue entrance, even with the show itself indoors.
 - Barricade spots near the stage fill fast for headliner sets, usually well before the set starts.
 
-That combination — an indoor hall, a BTS stop at the door, and a bass-heavy bill — is the shape 808 Festival built its reputation on over its first dozen editions.
+That combination (an indoor hall, a BTS stop at the door, and a bass-heavy bill) is the shape 808 Festival built its reputation on over its first dozen editions.

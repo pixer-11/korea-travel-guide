@@ -1,6 +1,6 @@
 ---
 title: "Basílica and Convent of San Francisco |: Lima Travel Guide"
-description: "The Basílica and Convent of San Francisco | Lima stands on Jirón Lampa in Lima's historic centre, about two blocks from the Plaza Mayor. 4.6★ (18,169 reviews) — what visitors say, hours, and tips."
+description: The Basílica and Convent of San Francisco | Lima stands on Jirón Lampa in Lima's historic centre, about two blocks from the Plaza Mayor. 4.6★ (18,169 reviews). What visitors say, hours, and tips.
 country: "Peru"
 region: "Lima"
 category: "attraction"

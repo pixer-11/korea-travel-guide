@@ -75,30 +75,15 @@ quickAnswer: >-
   mid-morning weekday visit if you want a seat rather than a takeaway cup.
 faq:
   - q: How do I get to Tonkin Specialty Coffee?
-    a: >-
-      It's at 91 Lý Tự Trọng in District 1's Bến Thành ward, about a 5-7 minute
-      walk from Bến Thành Market. Ride-hailing apps like Grab or a metered taxi
-      are the easiest options from elsewhere in the city.
+    a: It's at 91 Lý Tự Trọng in District 1's Bến Thành ward, about a 5-7 minute walk from Bến Thành Market. Ride-hailing apps like Grab or a metered taxi are the easiest options from elsewhere in the city.
   - q: How much does coffee cost there?
-    a: >-
-      The price level is budget-friendly for a specialty café — expect to pay
-      noticeably less than specialty coffee prices in cities like Singapore or
-      Tokyo, though exact menu prices should be confirmed on-site since they can
-      change.
+    a: The price level is budget-friendly for a specialty café. Expect to pay noticeably less than specialty coffee prices in cities like Singapore or Tokyo, though exact menu prices should be confirmed on-site since they can change.
   - q: How long should I plan to stay?
-    a: >-
-      30 to 45 minutes is typical for a sit-down cup, given the small seating
-      area. If it's busy, a takeaway order is quick.
+    a: 30 to 45 minutes is typical for a sit-down cup, given the small seating area. If it's busy, a takeaway order is quick.
   - q: What should I order?
-    a: >-
-      Try a single-origin pour-over made from Vietnamese highland beans (Da Lat
-      or Cau Dat are common origins), or a phin-brewed specialty coffee if you
-      want the classic Vietnamese format with higher-grade beans.
+    a: Try a single-origin pour-over made from Vietnamese highland beans (Da Lat or Cau Dat are common origins), or a phin-brewed specialty coffee if you want the classic Vietnamese format with higher-grade beans.
   - q: What's nearby if I want to make a morning of it?
-    a: >-
-      Bến Thành Market is a short walk away, and the Bitexco Financial Tower and
-      Saigon Notre-Dame Cathedral / Central Post Office are both within 10-15
-      minutes on foot.
+    a: Bến Thành Market is a short walk away, and the Bitexco Financial Tower and Saigon Notre-Dame Cathedral / Central Post Office are both within 10-15 minutes on foot.
 aiGenerated: true
 updatedDate: '2026-12-06'
 ---

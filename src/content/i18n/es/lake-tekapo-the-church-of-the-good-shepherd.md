@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: lake-tekapo-the-church-of-the-good-shepherd
-srcHash: 'c3b97c9c271e'
+srcHash: '7b84b3c2533b'
 title: 'Iglesia del Buen Pastor: guía de viaje del lago Tekapo'
 description: 'A pocos pasos de los comercios de la carretera estatal 8, en Pioneer Drive y en el extremo del pueblo de Lake Tekapo, se alza la Iglesia del Buen Pastor. Valoración de 4.6★ (6,537 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En Pioneer Drive, en el extremo del pueblo de Lake Tekapo y a pocos pasos de los comercios de la carretera estatal 8 (State Highway 8), se alza la Iglesia del Buen Pastor (Church of the Good Shepherd). Por ahora, el interior abre de 9am–5pm, y la franja más tranquila, cualquier día de la semana, es la de 9am–10am. Los fines de semana conviene evitar las horas de 11am–12pm y de 3pm–5pm, cuando se acumulan los autocares turísticos.

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hobart-fullers-bookshop
-srcHash: 'c65962a3db6c'
+srcHash: 'e405a483bd84'
 title: 'Fullers Bookshop: guía de viaje de Hobart (4.7★)'
 description: En el 131 de Collins St, en pleno centro de Hobart, se encuentra Fullers Bookshop, a pocos pasos de Franklin Square y del Elizabeth Street Mall. Con 4.7★ (843 reseñas), aquí encontrará la opinión de los visitantes, el horario y algunos consejos.
 quickAnswer: En el 131 de Collins St, en pleno centro de Hobart, se encuentra Fullers Bookshop, a pocos pasos de Franklin Square y del Elizabeth Street Mall. Entre semana, los momentos más tranquilos van de 9am a 10am y de 4pm a 5pm. Los fines de semana conviene ir de 9am a 11am o de 3pm a 5pm, así que es mejor evitar la franja de 12pm a 3pm del sábado y el domingo. Calcule entre 30 y 60 minutos, o algo más si le gusta curiosear sin prisa.

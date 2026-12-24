@@ -44,29 +44,15 @@ quickAnswer: >-
   if you linger on the lawns.
 faq:
   - q: How do I get to India Gate by metro?
-    a: >-
-      Take the Yellow or Violet Line to Central Secretariat station, then walk
-      about 15–20 minutes or grab a short auto-rickshaw ride. Khan Market and
-      Pragati Maidan on the Blue Line are alternatives about 2 km away.
+    a: Take the Yellow or Violet Line to Central Secretariat station, then walk about 15–20 minutes or grab a short auto-rickshaw ride. Khan Market and Pragati Maidan on the Blue Line are alternatives about 2 km away.
   - q: Is there an entry fee for India Gate?
-    a: >-
-      No, it's a public monument with free access at all times — be cautious of
-      anyone offering to sell you tickets.
+    a: No, it's a public monument with free access at all times. Be cautious of anyone offering to sell you tickets.
   - q: How long should I spend there?
-    a: >-
-      Most visitors spend 45 minutes to an hour walking the arch and lawns; add
-      extra time if you plan to picnic on the grass or walk toward the National
-      War Memorial nearby.
+    a: Most visitors spend 45 minutes to an hour walking the arch and lawns; add extra time if you plan to picnic on the grass or walk toward the National War Memorial nearby.
   - q: When is the best time to visit to avoid crowds?
-    a: >-
-      Weekday mornings are noticeably quieter than weekend evenings, which is
-      when families and photographers pack the lawns for the sunset
-      floodlighting.
+    a: Weekday mornings are noticeably quieter than weekend evenings, which is when families and photographers pack the lawns for the sunset floodlighting.
   - q: What's the best time of year to go?
-    a: >-
-      October to March offers cooler, more comfortable weather for standing
-      outdoors; if visiting April to June, aim for early morning or after sunset
-      to avoid the midday heat.
+    a: October to March offers cooler, more comfortable weather for standing outdoors; if visiting April to June, aim for early morning or after sunset to avoid the midday heat.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-21'

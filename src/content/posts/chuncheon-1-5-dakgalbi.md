@@ -62,29 +62,15 @@ quickAnswer: >-
   dakgalbi is built for sharing.
 faq:
   - q: How do I get to 1.5 Dakgalbi from Seoul?
-    a: >-
-      Take the ITX-Cheongchun train from Yongsan or Cheongnyangni Station to
-      Chuncheon Station (about 1 to 1.5 hours), then a short taxi ride to 77
-      Human-ro in the dakgalbi restaurant district.
+    a: Take the ITX-Cheongchun train from Yongsan or Cheongnyangni Station to Chuncheon Station (about 1 to 1.5 hours), then a short taxi ride to 77 Human-ro in the dakgalbi restaurant district.
   - q: When is the quietest time to visit?
-    a: >-
-      Foot-traffic data shows it's calmest from 11am to 5pm on weekdays and from
-      11am to 12pm on weekends — just avoid the weekend dinner window of 5pm to
-      10pm, when it gets busiest.
+    a: Foot-traffic data shows it's calmest from 11am to 5pm on weekdays and from 11am to 12pm on weekends. Just avoid the weekend dinner window of 5pm to 10pm, when it gets busiest.
   - q: How much does dakgalbi cost here?
-    a: >-
-      It's mid-range by Korean standards, typically priced per person for the
-      shared pan; confirm current menu prices on-site since they can shift year
-      to year.
+    a: It's mid-range by Korean standards, typically priced per person for the shared pan; confirm current menu prices on-site since they can shift year to year.
   - q: Do I need a reservation?
-    a: >-
-      No formal reservation system is typical for this kind of restaurant — it's
-      walk-in seating, so expect a short wait during weekend evening peak hours.
+    a: No formal reservation system is typical for this kind of restaurant. It's walk-in seating, so expect a short wait during weekend evening peak hours.
   - q: How long should I plan to spend there?
-    a: >-
-      Budget at least an hour to 90 minutes: time for the chicken and vegetables
-      to cook and char properly, plus the bokkeumbap fried rice finish most
-      people order afterward.
+    a: 'Budget at least an hour to 90 minutes: time for the chicken and vegetables to cook and char properly, plus the bokkeumbap fried rice finish most people order afterward.'
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-01'
@@ -94,7 +80,7 @@ You smell Chuncheon's signature dish before you see it, a sweet-hot cloud of goc
 
 ## Why go
 
-Chuncheon without dakgalbi is like Jeonju without bibimbap—you're missing the reason people make the trip. 1.5 Dakgalbi has earned a strong reputation locally and among visitors, holding a rating of 4.4 across nearly 1,800 reviews, which puts it firmly among the city's most consistently well-regarded spots for the dish. It's not a quiet insider secret; this is a well-known address that regularly draws a crowd, and the room fills with the hiss and clatter of metal spatulas scraping against giant round pans from late afternoon onward.
+Chuncheon without dakgalbi is like Jeonju without bibimbap. You're missing the reason people make the trip. 1.5 Dakgalbi has earned a strong reputation locally and among visitors, holding a rating of 4.4 across nearly 1,800 reviews, which puts it firmly among the city's most consistently well-regarded spots for the dish. It's not a quiet insider secret; this is a well-known address that regularly draws a crowd, and the room fills with the hiss and clatter of metal spatulas scraping against giant round pans from late afternoon onward.
 
 ## What to eat
 

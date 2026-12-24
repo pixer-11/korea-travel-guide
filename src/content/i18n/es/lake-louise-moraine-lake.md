@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: lake-louise-moraine-lake
-srcHash: '60fbc46214d7'
+srcHash: '8c71e51e83d5'
 title: 'Lago Moraine: guía de viaje de Lake Louise (4.8★)'
 description: 'A unos 14 km por encima de la localidad de Lake Louise, en el Parque Nacional Banff, se encuentra el lago Moraine. Como su carretera de acceso ya está cerrada a los coches particulares, solo se llega en el lanzadera de Parks Canada, con Roam Transit, en autobús turístico o en bicicleta. 4.8★ (4,334 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: 'A unos 14 km por encima de la localidad de Lake Louise, en el Parque Nacional Banff, se encuentra el lago Moraine (Moraine Lake). Su carretera de acceso ya no admite coches particulares, de modo que se llega en el autobús lanzadera de Parks Canada, con Roam Transit, en un autobús turístico o en bicicleta. Conviene reservar plaza con antelación y planear la visita entre julio y principios de octubre: en esos meses la carretera está abierta y el agua de deshielo glaciar luce su tono verdeazulado más intenso.'

@@ -61,14 +61,7 @@ place:
 tags:
   - lombok
   - trendy cafe
-quickAnswer: >-
-  Kenza Cafe & Restaurant is a well-known, mid-priced (price level 2) spot on
-  Jl. Raya Kuta No.5B in Kuta, Lombok Tengah — a short walk or quick scooter
-  ride from Kuta Beach. With a 4.6 rating across 3,666+ reviews, it's a reliable
-  choice for all-day Western and Indonesian menus, smoothie bowls, and coffee in
-  a relaxed, Instagram-friendly setting. Plan for a casual lunch or breakfast
-  stop rather than a formal dinner reservation, and expect it to be busy — it's
-  popular, not undiscovered.
+quickAnswer: Kenza Cafe & Restaurant is a well-known, mid-priced (price level 2) spot on Jl. Raya Kuta No.5B in Kuta, Lombok Tengah — a short walk or quick scooter ride from Kuta Beach. With a 4.6 rating across 3,666+ reviews, it's a reliable choice for all-day Western and Indonesian menus, smoothie bowls, and coffee in a relaxed, Instagram-friendly setting. Plan for a casual lunch or breakfast stop rather than a formal dinner reservation, and expect it to be busy. It's popular, not undiscovered.
 faq:
   - q: How do I get to Kenza Cafe & Restaurant from the airport?
     a: >-
@@ -107,7 +100,7 @@ It's a mid-range spot (price level 2), so it sits comfortably above basic street
 
 ## Getting there
 
-Kenza sits directly on Jl. Raya Kuta No.5B, in Kuta village, Kecamatan Pujut, Lombok Tengah — the main strip that runs through the heart of Kuta town, so it's walkable from most guesthouses and hotels clustered around the village center. If you're coming from Lombok International Airport (Bandara Internasional Lombok, BIL) in Praya, the drive is short — roughly 20–25 minutes by car or taxi, since Kuta sits just south of the airport, making this one of the more accessible trendy cafes on the island for arriving travelers.
+Kenza sits directly on Jl. Raya Kuta No.5B, in Kuta village, Kecamatan Pujut, Lombok Tengah — the main strip that runs through the heart of Kuta town, so it's walkable from most guesthouses and hotels clustered around the village center. If you're coming from Lombok International Airport (Bandara Internasional Lombok, BIL) in Praya, the drive is short, roughly 20–25 minutes by car or taxi, since Kuta sits just south of the airport, making this one of the more accessible trendy cafes on the island for arriving travelers.
 
 Grab (ride-hailing) coverage in Kuta can be inconsistent, so many visitors rely on hotel shuttles, rented scooters, or a pre-arranged driver. If you're staying near Kuta Beach itself, expect a 5–10 minute walk inland to reach the restaurant.
 
@@ -125,7 +118,7 @@ If you're set on a specific dish or want a quieter table, avoid rolling in right
 
 ## How to visit like a local
 
-This is a well-known, well-reviewed restaurant, not a quiet find — arrive expecting other travelers, especially at breakfast and lunch peak hours (roughly 9–11am and 12–2pm). The most useful move is to shift your visit slightly off those windows — a late breakfast around 8am or a mid-afternoon coffee run tends to mean faster service and easier seating. Walking in rather than expecting a formal reservation system is standard for casual Kuta cafes, though it's worth calling ahead if you're part of a larger group.
+This is a well-known, well-reviewed restaurant, not a quiet find. Arrive expecting other travelers, especially at breakfast and lunch peak hours (roughly 9–11am and 12–2pm). The most useful move is to shift your visit slightly off those windows — a late breakfast around 8am or a mid-afternoon coffee run tends to mean faster service and easier seating. Walking in rather than expecting a formal reservation system is standard for casual Kuta cafes, though it's worth calling ahead if you're part of a larger group.
 
 Card payment is increasingly accepted at established Kuta restaurants, but carrying some rupiah cash is still the safer bet in case of connectivity issues or card machine downtime — Kuta's infrastructure, while improving, isn't as consistent as Bali's tourist hubs. Tipping isn't obligatory in Indonesia the way it is in Western countries; rounding up the bill or leaving small change is appreciated but not expected.
 

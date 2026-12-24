@@ -79,31 +79,15 @@ quickAnswer: >-
   profile tend to fill up fast, especially on weekends.
 faq:
   - q: How do I get to Yoichiba from Kyoto Station?
-    a: >-
-      Take the Karasuma Line subway north to Karasuma Oike Station (about 5–6
-      minutes), then walk east through Nakagyo Ward's central streets toward
-      Uraderachō, roughly a 5–10 minute walk from the station exits.
+    a: Take the Karasuma Line subway north to Karasuma Oike Station (about 5–6 minutes), then walk east through Nakagyo Ward's central streets toward Uraderachō, roughly a 5–10 minute walk from the station exits.
   - q: Do I need a reservation?
-    a: >-
-      Yes — with a 4.8 rating over 421 reviews, tables are likely to be in
-      demand, especially on weekends and during cherry blossom (late
-      March–April) or autumn foliage (November) season. Book ahead online or by
-      phone where possible.
+    a: Yes, with a 4.8 rating over 421 reviews, tables are likely to be in demand, especially on weekends and during cherry blossom (late March–April) or autumn foliage (November) season. Book ahead online or by phone where possible.
   - q: How long should I plan for the meal?
-    a: >-
-      Expect a relaxed 1.5–2 hour seated dinner if ordering a multi-course or
-      chef's selection menu, which is typical at small Nakagyo dining spots.
+    a: Expect a relaxed 1.5–2 hour seated dinner if ordering a multi-course or chef's selection menu, which is typical at small Nakagyo dining spots.
   - q: What's nearby if I arrive early or stay after?
-    a: >-
-      Nishiki Market for snacking and browsing, the Pontocho alley for a classic
-      evening atmosphere, and the Kamogawa riverbank for a stroll are all within
-      easy walking distance in Nakagyo Ward.
+    a: Nishiki Market for snacking and browsing, the Pontocho alley for a classic evening atmosphere, and the Kamogawa riverbank for a stroll are all within easy walking distance in Nakagyo Ward.
   - q: Is it better to go for lunch or dinner?
-    a: >-
-      Dinner service tends to offer the fuller menu experience at this style of
-      restaurant; lunch may have a shorter or set menu. Confirm current hours
-      before visiting since small Kyoto restaurants often close between lunch
-      and dinner service.
+    a: Dinner service tends to offer the fuller menu experience at this style of restaurant; lunch may have a shorter or set menu. Confirm current hours before visiting since small Kyoto restaurants often close between lunch and dinner service.
 aiGenerated: true
 updatedDate: '2026-12-13'
 ---

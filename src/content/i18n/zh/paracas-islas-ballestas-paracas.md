@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: paracas-islas-ballestas-paracas
-srcHash: 'edb5593bc405'
+srcHash: '24da17049e7d'
 title: 巴列斯塔斯群岛：帕拉卡斯旅行指南（4.8★）
 description: 巴列斯塔斯群岛不能登岛，想看只能从帕拉卡斯的埃尔查科码头（El Chaco）坐船出海，往返约两小时。4.8★（178条评价），游客真实评价、开放时间和实用建议都在这里。
 quickAnswer: 巴列斯塔斯群岛不能登岛，想看只能从帕拉卡斯的埃尔查科码头（El Chaco）坐船出海，往返约两小时。目前每天上午8点至下午1点之间发船。一天当中风会越刮越大，所以最早一班船通常风浪最小。

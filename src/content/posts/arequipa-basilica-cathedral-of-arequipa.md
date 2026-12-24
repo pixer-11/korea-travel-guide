@@ -1,6 +1,6 @@
 ---
 title: "Basilica Cathedral of Arequipa: Travel Guide (4.7★)"
-description: "The Basilica Cathedral of Arequipa fills the entire north side of the Plaza de Armas in Arequipa's historic centre. 4.7★ (2,035 reviews) — what visitors say, hours, and tips."
+description: The Basilica Cathedral of Arequipa fills the entire north side of the Plaza de Armas in Arequipa's historic centre. 4.7★ (2,035 reviews). What visitors say, hours, and tips.
 country: "Peru"
 region: "Arequipa"
 category: "attraction"

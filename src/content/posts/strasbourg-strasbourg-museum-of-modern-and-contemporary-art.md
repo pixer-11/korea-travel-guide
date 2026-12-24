@@ -1,9 +1,6 @@
 ---
 title: 'Strasbourg Museum of Modern and Contemporary Art: Travel Guide'
-description: >-
-  The Strasbourg Museum of Modern and Contemporary Art (MAMCS) sits on Place
-  Hans-Jean-Arp, right on the Ill river across from the old town's Petite France
-  quarter. 4.4★ (5,623 reviews) — what visitors say, hours, and tips.
+description: The Strasbourg Museum of Modern and Contemporary Art (MAMCS) sits on Place Hans-Jean-Arp, right on the Ill river across from the old town's Petite France quarter. 4.4★ (5,623 reviews). What visitors say, hours, and tips.
 country: France
 region: Strasbourg
 category: attraction

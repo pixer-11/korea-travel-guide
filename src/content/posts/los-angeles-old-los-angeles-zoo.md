@@ -1,10 +1,6 @@
 ---
 title: 'Old Los Angeles Zoo: Travel Guide (4.6★)'
-description: >-
-  The Old Los Angeles Zoo is a free, open-air ruin site inside Griffith Park
-  where you can walk right into the cracked, graffiti-layered concrete grottoes
-  that housed animals from 1912 until the zoo closed in 1966. 4.6★ (1,524
-  reviews) — what visitors say, hours, and tips.
+description: The Old Los Angeles Zoo is a free, open-air ruin site inside Griffith Park where you can walk right into the cracked, graffiti-layered concrete grottoes that housed animals from 1912 until the zoo closed in 1966. 4.6★ (1,524 reviews). What visitors say, hours, and tips.
 country: United States
 region: Los Angeles
 category: hidden-gem
@@ -78,27 +74,15 @@ quickAnswer: >-
   bring a headlamp if you want to peer into the darker dens.
 faq:
   - q: Is there an entrance fee for the Old Los Angeles Zoo?
-    a: >-
-      No, it's free to visit — it's an open, unstaffed part of Griffith Park
-      with no ticket booth or gate.
+    a: No, it's free to visit. It's an open, unstaffed part of Griffith Park with no ticket booth or gate.
   - q: What are the opening hours?
-    a: >-
-      The site is accessible daily from 5:30am to 10:30pm, though visiting in
-      daylight is best for actually seeing into the enclosures.
+    a: The site is accessible daily from 5:30am to 10:30pm, though visiting in daylight is best for actually seeing into the enclosures.
   - q: When is the quietest time to visit?
-    a: >-
-      On weekends, 7am to 9am is the calm window before crowds build; busiest
-      weekend hours run roughly 9am to 8pm, so aim early if you want the ruins
-      to yourself.
+    a: On weekends, 7am to 9am is the calm window before crowds build; busiest weekend hours run roughly 9am to 8pm, so aim early if you want the ruins to yourself.
   - q: How long should I plan to spend here?
-    a: >-
-      Most visitors spend 45 minutes to 90 minutes exploring the grottoes and
-      picnic area, longer if you continue onto connecting Griffith Park trails.
+    a: Most visitors spend 45 minutes to 90 minutes exploring the grottoes and picnic area, longer if you continue onto connecting Griffith Park trails.
   - q: What's nearby worth combining with this visit?
-    a: >-
-      The Autry Museum of the American West, the Griffith Park merry-go-round,
-      and trailheads toward Griffith Observatory and Mount Hollywood are all
-      within a short walk or drive.
+    a: The Autry Museum of the American West, the Griffith Park merry-go-round, and trailheads toward Griffith Observatory and Mount Hollywood are all within a short walk or drive.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-14'

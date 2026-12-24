@@ -1,9 +1,6 @@
 ---
 title: 'Kep National Park: Travel Guide (4.2★)'
-description: >-
-  Kep National Park is a small, walkable coastal hill park in southern Cambodia,
-  best known for its circular ridge trail, sea viewpoints, and a hilltop pagoda.
-  4.2★ (439 reviews) — what visitors say, hours, and tips.
+description: Kep National Park is a small, walkable coastal hill park in southern Cambodia, best known for its circular ridge trail, sea viewpoints, and a hilltop pagoda. 4.2★ (439 reviews). What visitors say, hours, and tips.
 country: Cambodia
 region: Kep
 category: attraction

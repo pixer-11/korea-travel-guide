@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: bangkok-post-malone-the-big-ass-stadium-world-tour
-srcHash: '9e17fe923b4b'
+srcHash: 'fcc3884bdf56'
 title: Post Malone《BIG ASS Stadium World Tour》曼谷站观演须知
 description: Post Malone的《BIG ASS Stadium World Tour》世界巡演原定于2026年9月22日在曼谷拉贾曼加拉国家体育场（Rajamangala National Stadium）举行，这将是他三年来首次在曼谷开唱。
 quickAnswer: Post Malone的《BIG ASS Stadium World Tour》世界巡演原定于2026年9月22日在曼谷拉贾曼加拉国家体育场（Rajamangala National Stadium）举行，这也是他三年来首次在曼谷开唱。该体育场位于曼谷东部华马克（Hua Mak）地区，机场快线（Airport Rail Link）和地铁橙线均可到达。这类规模的演出通常会在压轴表演前数小时开放入场，但具体的入场时间、票价档位以及是否有暖场嘉宾，官方并未提前公布。
@@ -11,7 +11,7 @@ faq:
   - q: 几点开放入场？Post Malone几点登台？
     a: 具体的入场时间和演出时间官方并未提前公布。以往曼谷的大型体育场演出，通常会在压轴表演前3到4小时开放入场。
   - q: 这是Post Malone第一次来曼谷吗？
-    a: 不是——这个日期标志着他时隔大约三年后重返曼谷，也是这次巡演中泰国及周边地区乐迷最期待的体育场站之一。
+    a: 不是，这个日期标志着他时隔大约三年后重返曼谷，也是这次巡演中泰国及周边地区乐迷最期待的体育场站之一。
   - q: 如果专程为这场演唱会来曼谷，住哪里比较合适？
     a: 素坤逸（Sukhumvit）和阿索克（Asoke）都是便利且位置居中的选择，只需一次机场快线或地铁换乘即可到达华马克，从这两个区域到体育场大约需要25到35分钟。
   - q: 9月下旬曼谷的天气如何？

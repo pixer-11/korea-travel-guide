@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: glasgow-cafe-gandolfi
-srcHash: 'ff44299b8a39'
+srcHash: '7c12c7cd64c9'
 title: 甘多尔菲咖啡馆（Cafe Gandolfi）：格拉斯哥旅行指南（4.6★）
 description: 甘多尔菲咖啡馆是格拉斯哥商人城一家颇有名气的小酒馆餐厅，地址为64 Albion Street。评分4.6★（1,785条评价），本文汇总游客评价、营业时间和实用建议。
 quickAnswer: 甘多尔菲咖啡馆（Cafe Gandolfi）位于格拉斯哥商人城（Merchant City）的64 Albion Street，是当地颇有名气的小酒馆餐厅。周二至周六从早餐一直营业到深夜晚餐时段，周一和周日下午4点打烊。周末预测中没有特别清静的时段，下午2点–晚上10点之间尽量别去。

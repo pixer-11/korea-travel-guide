@@ -1,6 +1,6 @@
 ---
 title: "Basílica Colegiata de Nuestra Señora de Guanajuato: Travel Guide"
-description: "The Basílica Colegiata de Nuestra Señora de Guanajuato stands on Plaza de la Paz in the Zona Centro of Guanajuato city, at C. Ponciano Aguilar 7, and is easy to reach on foot from Jardín de la Unión. 4.8★ (2,155 reviews) — what visitors say, hours, and tips."
+description: The Basílica Colegiata de Nuestra Señora de Guanajuato stands on Plaza de la Paz in the Zona Centro of Guanajuato city, at C. Ponciano Aguilar 7, and is easy to reach on foot from Jardín de la Unión. 4.8★ (2,155 reviews). What visitors say, hours, and tips.
 country: "Mexico"
 region: "Guanajuato"
 category: "attraction"

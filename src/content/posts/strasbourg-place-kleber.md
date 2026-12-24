@@ -1,6 +1,6 @@
 ---
 title: "Place Kléber: Strasbourg Travel Guide (4.5★)"
-description: "Place Kléber is the main square of central Strasbourg, a broad pedestrian space on the Grande Île a few minutes' walk from the cathedral. 4.5★ (20,151 reviews) — what visitors say, hours, and tips."
+description: Place Kléber is the main square of central Strasbourg, a broad pedestrian space on the Grande Île a few minutes' walk from the cathedral. 4.5★ (20,151 reviews). What visitors say, hours, and tips.
 country: "France"
 region: "Strasbourg"
 category: "attraction"

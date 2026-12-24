@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: florence-giotto-s-bell-tower
-srcHash: '689ab1f5b9eb'
+srcHash: '7b98e39b152e'
 title: 'Campanario de Giotto: guía de viaje de Florencia (4.8★)'
 description: 'Junto a la catedral, en la Piazza del Duomo del centro de Florencia, se alza el Campanario de Giotto: 414 escalones sin ascensor conducen a una terraza casi a la altura de la cúpula de Brunelleschi. 4.8★ (8,152 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: Junto a la catedral, en la Piazza del Duomo del centro de Florencia, se alza el Campanario de Giotto. Tras subir 414 escalones (no hay ascensor), se llega a una terraza situada casi a la misma altura que la cúpula de Brunelleschi. En la actualidad abre de 8:15am a 6:45pm, y los fines de semana la franja más tranquila suele ser la de 9am–10am. Esos mismos días conviene evitar las horas de 10am–11am y de 3pm–6pm, cuando la escalera registra la mayor afluencia.

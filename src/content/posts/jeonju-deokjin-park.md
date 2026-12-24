@@ -1,9 +1,6 @@
 ---
 title: 'Deokjin Park: Jeonju Travel Guide (4.2★)'
-description: >-
-  Deokjin Park in Jeonju's Deokjin-gu district is best known for its
-  lotus-covered lake, crossed by a long wooden bridge leading to a pagoda
-  pavilion. 4.2★ (4,177 reviews) — what visitors say, hours, and tips.
+description: Deokjin Park in Jeonju's Deokjin-gu district is best known for its lotus-covered lake, crossed by a long wooden bridge leading to a pagoda pavilion. 4.2★ (4,177 reviews). What visitors say, hours, and tips.
 country: South Korea
 region: Jeonju
 category: attraction

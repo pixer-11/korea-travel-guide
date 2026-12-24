@@ -1,10 +1,6 @@
 ---
 title: 'St. Peter''s Square: Manchester Travel Guide (4.6★)'
-description: >-
-  St. Peter's Square is Manchester city centre's main civic square, framed by
-  the domed Central Library, the Town Hall Extension and the Cenotaph, with the
-  city's busiest Metrolink tram stop running through it. 4.6★ (2,858 reviews) —
-  what visitors say, hours, and tips.
+description: St. Peter's Square is Manchester city centre's main civic square, framed by the domed Central Library, the Town Hall Extension and the Cenotaph, with the city's busiest Metrolink tram stop running through it. 4.6★ (2,858 reviews). What visitors say, hours, and tips.
 country: United Kingdom
 region: Manchester
 category: attraction

@@ -1,9 +1,6 @@
 ---
 title: 'Taroko National Park: Taroko Gorge Travel Guide (4.6★)'
-description: >-
-  Taroko Gorge, in Taroko National Park on Taiwan's east coast near Hualien, is
-  a marble canyon carved by the Liwu River with trails, temples and swinging
-  bridges. 4.6★ (24,797 reviews) — what visitors say, hours, and tips.
+description: Taroko Gorge, in Taroko National Park on Taiwan's east coast near Hualien, is a marble canyon carved by the Liwu River with trails, temples and swinging bridges. 4.6★ (24,797 reviews). What visitors say, hours, and tips.
 country: Taiwan
 region: Taroko Gorge
 category: attraction
@@ -69,13 +66,7 @@ place:
 tags:
   - taroko gorge
   - top attraction
-quickAnswer: >-
-  Taroko Gorge, in Taroko National Park on Taiwan's east coast near Hualien, is
-  a marble canyon carved by the Liwu River with trails, temples and swinging
-  bridges. Give it a full day, base yourself in Hualien City, and aim for early
-  morning or evening — weekends get packed between 9am and 5pm, while 6pm–11pm
-  stays calm. Rent a scooter or join a shuttle tour, since public transport
-  inside the gorge is limited.
+quickAnswer: Taroko Gorge, in Taroko National Park on Taiwan's east coast near Hualien, is a marble canyon carved by the Liwu River with trails, temples and swinging bridges. Give it a full day, base yourself in Hualien City, and aim for early morning or evening. Weekends get packed between 9am and 5pm, while 6pm–11pm stays calm. Rent a scooter or join a shuttle tour, since public transport inside the gorge is limited.
 faq:
   - q: How long should I spend at Taroko Gorge?
     a: >-

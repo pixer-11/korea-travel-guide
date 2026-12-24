@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: mar-del-plata-catedral-mar-del-plata
-srcHash: 'b69b255d0228'
+srcHash: '451cdb6ab209'
 title: 마르델플라타 대성당(Catedral) 여행 가이드 (4.7★)
 description: 마르델플라타 대성당은 성 베드로와 성 체칠리아에게 봉헌된 신고딕 양식 성당입니다. 시내 중심가의 산마르틴 광장(Plaza San Martín)을 마주하고 있으며, 브리스톨 해변(Playa Bristol)과 람블라(Rambla)에서 내륙 쪽으로 조금만 걸으면 닿습니다. 평점 4.7★(리뷰 198개)이며, 방문객 후기와 운영 시간, 방문 팁을 함께 정리했습니다.
 quickAnswer: 마르델플라타 대성당(Catedral Mar del Plata)은 성 베드로와 성 체칠리아에게 봉헌된 신고딕 양식 성당입니다. 시내 중심가의 산마르틴 광장(Plaza San Martín)을 마주하고 있으며, 브리스톨 해변(Playa Bristol)과 람블라(Rambla)에서 내륙 쪽으로 조금만 걸으면 됩니다. 관람에는 20–40분 정도면 충분합니다. 출발 전에 본당의 최신 일정을 확인하시고, 신랑을 자유롭게 둘러보고 싶다면 미사가 없는 시간에 들르시기 바랍니다.

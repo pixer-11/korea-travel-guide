@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: perth-perth-makers-market
-srcHash: '04ae3e9f0ddd'
+srcHash: 'aff3e6583174'
 title: 珀斯手作人市集旅行指南（4.6★）
 description: 珀斯手作人市集是一个小型手工制品市集，位于天鹅河南岸的阿普尔克罗斯（58 Duncraig Rd），从珀斯市中心开车过去约15–20分钟。评分4.6★（194条评价），本文汇总游客评价、开放时间和实用贴士。
 quickAnswer: 珀斯手作人市集（Perth Makers Market）是一个小型手工制品市集，地址为58 Duncraig Rd，位于天鹅河南岸的阿普尔克罗斯（Applecross），从珀斯市中心开车过去约15–20分钟。市集只在固定日期开放，并非天天营业，出发前请先查看主办方的最新动态。逛完不妨顺路去阿普尔克罗斯的河滨步道走走。

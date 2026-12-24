@@ -1,6 +1,6 @@
 ---
 title: "Taposiris Magna: Alexandria Travel Guide (4.5★)"
-description: "Taposiris Magna sits on a limestone ridge at Abusir, near Borg El Arab, about 45 km west of central Alexandria. 4.5★ (167 reviews) — what visitors say, hours, and tips."
+description: Taposiris Magna sits on a limestone ridge at Abusir, near Borg El Arab, about 45 km west of central Alexandria. 4.5★ (167 reviews). What visitors say, hours, and tips.
 country: "Egypt"
 region: "Alexandria"
 category: "attraction"

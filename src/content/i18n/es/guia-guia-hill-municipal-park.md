@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: guia-guia-hill-municipal-park
-srcHash: 'ad7c8a7907ee'
+srcHash: '982144569a89'
 title: 'Parque Municipal de la Colina de Guia: guía de viaje (4.3★)'
 description: 'En lo alto de Guia, el punto más elevado de la península de Macao, se extiende este parque arbolado que acoge la Fortaleza de Guia, su capilla y el faro de 1865. 4.3★ (533 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En lo alto de Guia, el punto más elevado de la península de Macao, se extiende el Parque Municipal de la Colina de Guia (Guia Hill Municipal Park), un parque arbolado que acoge la Fortaleza de Guia, su capilla y el faro de 1865. Para subir puede tomar el breve teleférico de Guia desde el Jardín de la Flora o recorrer a pie el sendero circular, protegido por la sombra de los árboles. Calcule entre 1.5–2 horas de visita. Según la información actual, el recinto del parque abre las 24 horas, aunque conviene consultar en la web oficial los horarios de la fortaleza y del teleférico.

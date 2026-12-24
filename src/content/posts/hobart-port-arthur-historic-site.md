@@ -1,6 +1,6 @@
 ---
 title: 'Port Arthur Historic Site: Hobart Travel Guide (4.6★)'
-description: Port Arthur Historic Site is a former convict settlement on the Tasman Peninsula, about a 90-minute drive southeast of Hobart along the Arthur Highway. 4.6★ (11,611 reviews) — what visitors say, hours, and tips.
+description: Port Arthur Historic Site is a former convict settlement on the Tasman Peninsula, about a 90-minute drive southeast of Hobart along the Arthur Highway. 4.6★ (11,611 reviews). What visitors say, hours, and tips.
 country: Australia
 region: Hobart
 category: attraction

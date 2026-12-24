@@ -1,6 +1,6 @@
 ---
 title: 'Mineral: Where to Eat in Barcelona'
-description: 'Mineral in Barcelona, Spain — a new/trending spot: what it is, where it is, and how to visit.'
+description: Mineral is the new Barcelona restaurant from chef Oliver Peña, formerly of Teatro (successor to Tickets), and it's currently one of the city's most-talked-about openings among locals.
 country: Spain
 region: Barcelona
 category: restaurant
@@ -9,10 +9,10 @@ gallery: []
 tags:
   - barcelona
   - new & trending
-quickAnswer: Mineral is the new Barcelona restaurant from chef Oliver Peña, formerly of Teatro (successor to Tickets), and it's currently one of the city's most-talked-about openings among locals. Because it just opened, exact address, hours, and reservation policy are still settling — confirm all three directly with the restaurant before you go. Expect demand for tables to be high, so book as far ahead as possible.
+quickAnswer: Mineral is the new Barcelona restaurant from chef Oliver Peña, formerly of Teatro (successor to Tickets), and it's currently one of the city's most-talked-about openings among locals. Because it just opened, exact address, hours, and reservation policy are still settling. Confirm all three directly with the restaurant before you go. Expect demand for tables to be high, so book as far ahead as possible.
 faq:
   - q: Where exactly is Mineral located in Barcelona?
-    a: As a very recent opening, its precise address hasn't been widely confirmed yet — check the restaurant's official page or a recently dated review for the current location before planning your route.
+    a: As a very recent opening, its precise address hasn't been widely confirmed yet. Check the restaurant's official page or a recently dated review for the current location before planning your route.
   - q: Do I need a reservation at Mineral?
     a: Given the buzz around chef Oliver Peña's move from Teatro, expect high demand. Reserve as early as possible and don't rely on walk-in availability, especially for dinner.
   - q: What kind of food does Mineral serve?

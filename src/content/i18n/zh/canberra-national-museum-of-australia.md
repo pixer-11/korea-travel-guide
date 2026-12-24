@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: canberra-national-museum-of-australia
-srcHash: 'c8446b37ff0a'
+srcHash: '21ebb614e32e'
 title: 澳大利亚国家博物馆：堪培拉旅行指南（4.5★）
 description: 澳大利亚国家博物馆坐落在堪培拉阿克顿半岛（Acton Peninsula），紧邻伯利·格里芬湖（Lake Burley Griffin）。这座湖畔建筑浓缩了澳大利亚5万年的历史。评分4.5★（8,760条评价），本文汇总游客评价、开放时间和参观建议。
 quickAnswer: 澳大利亚国家博物馆坐落在堪培拉阿克顿半岛（Acton Peninsula），紧邻伯利·格里芬湖（Lake Burley Griffin）。这座湖畔建筑浓缩了澳大利亚5万年的历史。博物馆每天9:00至17:00开放。工作日全天游客都不多；周末建议9:00到10:00之间入馆，11:00至17:00人最多，最好错开。

@@ -39,27 +39,15 @@ quickAnswer: >-
   in the early morning or an hour before dusk.
 faq:
   - q: How do I get to the Le Suquet viewpoint?
-    a: >-
-      Walk up from the Vieux Port or Cannes train station via Rue Saint-Antoine
-      or Rue du Suquet — about 10–15 minutes on foot, mostly steps and cobbled
-      lanes, ending at Place de la Castre next to the Tour du Suquet.
+    a: Walk up from the Vieux Port or Cannes train station via Rue Saint-Antoine or Rue du Suquet — about 10–15 minutes on foot, mostly steps and cobbled lanes, ending at Place de la Castre next to the Tour du Suquet.
   - q: Is there an entrance fee for the view?
-    a: >-
-      No — the terrace and square around the Musée de La Castre are open public
-      space. You only pay if you want to enter the museum itself.
+    a: No, the terrace and square around the Musée de La Castre are open public space. You only pay if you want to enter the museum itself.
   - q: When is the quietest time to visit?
-    a: >-
-      Early morning or the hour before sunset tend to be calmest; midday in July
-      and August draws more day-trippers doing the old-town loop.
+    a: Early morning or the hour before sunset tend to be calmest; midday in July and August draws more day-trippers doing the old-town loop.
   - q: How long should I spend there?
-    a: >-
-      Plan on 30–40 minutes for the viewpoint and square, longer if you add the
-      museum or a coffee in the surrounding lanes.
+    a: Plan on 30–40 minutes for the viewpoint and square, longer if you add the museum or a coffee in the surrounding lanes.
   - q: What else is nearby?
-    a: >-
-      The Vieux Port and its harborfront restaurants are a short walk downhill,
-      and the Marché Forville food market and the Palais des Festivals are both
-      within about 15 minutes on foot.
+    a: The Vieux Port and its harborfront restaurants are a short walk downhill, and the Marché Forville food market and the Palais des Festivals are both within about 15 minutes on foot.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-29'

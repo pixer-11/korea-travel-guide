@@ -1,9 +1,6 @@
 ---
 title: 'Night Bazaar: Chiang Mai Travel Guide (4.3★)'
-description: >-
-  Night Bazaar Chiang Mai is the sprawling evening market strip along Changklan
-  Road, open nightly from 5pm to midnight. 4.3★ (28,261 reviews) — what visitors
-  say, hours, and tips.
+description: Night Bazaar Chiang Mai is the sprawling evening market strip along Changklan Road, open nightly from 5pm to midnight. 4.3★ (28,261 reviews). What visitors say, hours, and tips.
 country: Thailand
 region: Chiang Mai
 category: hidden-gem

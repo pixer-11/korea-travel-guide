@@ -1,6 +1,6 @@
 ---
 title: "Cornwall Park: Auckland Travel Guide (4.8★)"
-description: "Cornwall Park in Epsom, Auckland is a large grassy park and working farm wrapped around the volcanic cone of Maungakiekie / One Tree Hill, with a café and creamery for runners, cyclists and picnickers. 4.8★ (11,491 reviews) — what visitors say, hours, and tips."
+description: Cornwall Park in Epsom, Auckland is a large grassy park and working farm wrapped around the volcanic cone of Maungakiekie / One Tree Hill, with a café and creamery for runners, cyclists and picnickers. 4.8★ (11,491 reviews). What visitors say, hours, and tips.
 country: "New Zealand"
 region: "Auckland"
 category: "attraction"

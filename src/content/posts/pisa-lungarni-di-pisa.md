@@ -1,6 +1,6 @@
 ---
 title: "Lungarni di Pisa: Travel Guide (4.7★)"
-description: "Lungarni di Pisa are the riverside streets that follow both banks of the Arno through central Pisa, with Ponte di Mezzo at their middle, about a 15-minute walk from Pisa Centrale station. 4.7★ (1,295 reviews) — what visitors say, hours, and tips."
+description: Lungarni di Pisa are the riverside streets that follow both banks of the Arno through central Pisa, with Ponte di Mezzo at their middle, about a 15-minute walk from Pisa Centrale station. 4.7★ (1,295 reviews). What visitors say, hours, and tips.
 country: "Italy"
 region: "Pisa"
 category: "attraction"

@@ -1,6 +1,6 @@
 ---
 title: "Catacombs of Kom el Shoqafa: Alexandria Travel Guide (4.5★)"
-description: "The Catacombs of Kom el Shoqafa sit in Alexandria's Karmouz district, a short walk from Pompey's Pillar. 4.5★ (6,648 reviews) — what visitors say, hours, and tips."
+description: The Catacombs of Kom el Shoqafa sit in Alexandria's Karmouz district, a short walk from Pompey's Pillar. 4.5★ (6,648 reviews). What visitors say, hours, and tips.
 country: "Egypt"
 region: "Alexandria"
 category: "hidden-gem"

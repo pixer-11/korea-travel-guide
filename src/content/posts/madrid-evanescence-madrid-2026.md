@@ -96,6 +96,6 @@ Re-entry policies vary by promoter and aren't printed anywhere months out; venue
 
 ## Planning around the date
 
-October 2, 2026 falls on a Friday, which means Madrid's metro keeps its normal weekday evening schedule rather than the reduced weekend service — useful for a late exit after an arena show.
+October 2, 2026 falls on a Friday, which means Madrid's metro keeps its normal weekday evening schedule rather than the reduced weekend service, useful for a late exit after an arena show.
 
 This was a single date rather than a residency, and hotel and flight prices around Madrid shift with whatever else is happening in the city that week. Accommodation near a Line 5 stop, rather than only near the historic centre, cuts real time off the journey back from Carabanchel.

@@ -1,7 +1,7 @@
 ---
 lang: ja
 slug: wellington-museum-of-new-zealand-te-papa-tongarewa
-srcHash: '01f910095be0'
+srcHash: '41448fcc19c2'
 title: ニュージーランド国立博物館テ・パパ・トンガレワ｜ウェリントン観光ガイド
 description: ニュージーランド国立博物館テ・パパ・トンガレワは、ウェリントンのウォーターフロントにあります。所在地は55 Cable Street, Te Aroで、ウェリントン駅から平坦な道を歩いて約15分です。評価4.7★（26,440件のレビュー）を集める人気施設について、訪問者の声や開館時間、見学のコツをまとめました。
 quickAnswer: ニュージーランド国立博物館テ・パパ・トンガレワ（Museum of New Zealand Te Papa Tongarewa）は、ウェリントンのウォーターフロントにあります。所在地は55 Cable Street, Te Aroで、ウェリントン駅（Wellington Railway Station）からは平坦な道を歩いて約15分です。現在の開館時間は午前10時〜午後6時です。ダイオウホウズキイカの標本、ロンゴマラエロアのマラエ、トイ・アートの展示室をじっくり見るなら、3〜4時間を見込んでおきましょう。その月の開館時間や料金は、事前に公式サイトでご確認ください。

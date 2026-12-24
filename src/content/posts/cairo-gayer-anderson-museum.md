@@ -1,6 +1,6 @@
 ---
 title: "Gayer-Anderson Museum: Cairo Travel Guide (4.6★)"
-description: "The Gayer-Anderson Museum is a pair of joined Ottoman-era houses in Sayeda Zeinab, Cairo, built against the outer wall of the Mosque of Ibn Tulun. 4.6★ (1,970 reviews) — what visitors say, hours, and tips."
+description: The Gayer-Anderson Museum is a pair of joined Ottoman-era houses in Sayeda Zeinab, Cairo, built against the outer wall of the Mosque of Ibn Tulun. 4.6★ (1,970 reviews). What visitors say, hours, and tips.
 country: "Egypt"
 region: "Cairo"
 category: "hidden-gem"

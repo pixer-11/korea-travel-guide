@@ -1,10 +1,6 @@
 ---
 title: 'The Alchemist Cafe (Shatin): Sha Tin Travel Guide (4.0★)'
-description: >-
-  The Alchemist Cafe sits inside the Hong Kong Heritage Museum complex in Sha
-  Tin (shop G6, Man Lam Road), a bright, plant-filled spot for brunch or coffee
-  between museum galleries. 4.0★ (749 reviews) — what visitors say, hours, and
-  tips.
+description: The Alchemist Cafe sits inside the Hong Kong Heritage Museum complex in Sha Tin (shop G6, Man Lam Road), a bright, plant-filled spot for brunch or coffee between museum galleries. 4.0★ (749 reviews). What visitors say, hours, and tips.
 country: Hong Kong
 region: Sha Tin
 category: trendy
@@ -70,27 +66,15 @@ quickAnswer: >-
   right through to 8pm, so aim for a late-afternoon coffee instead.
 faq:
   - q: How do I get to The Alchemist Cafe in Sha Tin?
-    a: >-
-      Take the MTR Ma On Shan Line to Che Kung Temple Station, Exit B, then walk
-      about 10 minutes along the river path to the Hong Kong Heritage Museum,
-      where the cafe is on the ground floor (Shop G6).
+    a: Take the MTR Ma On Shan Line to Che Kung Temple Station, Exit B, then walk about 10 minutes along the river path to the Hong Kong Heritage Museum, where the cafe is on the ground floor (Shop G6).
   - q: What are the opening hours?
-    a: >-
-      Monday to Friday it's open 10am–10pm. Saturday and Sunday it opens earlier
-      at 8:30am, still closing at 10pm.
+    a: Monday to Friday it's open 10am–10pm. Saturday and Sunday it opens earlier at 8:30am, still closing at 10pm.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekdays are calm throughout the full 10am–10pm window. Weekends stay busy
-      from about 9am to 8pm, so avoid that stretch if you want a quiet table.
+    a: Weekdays are calm throughout the full 10am–10pm window. Weekends stay busy from about 9am to 8pm, so avoid that stretch if you want a quiet table.
   - q: Do I need a museum ticket to eat there?
-    a: >-
-      No — the cafe sits near the museum entrance and can be visited on its own
-      without paying for museum admission.
+    a: No, the cafe sits near the museum entrance and can be visited on its own without paying for museum admission.
   - q: How much does it cost and how long should I plan to stay?
-    a: >-
-      It's mid-range pricing, enough for a proper brunch or lunch. Most visitors
-      spend 45 minutes to an hour, often bookending a museum visit or river
-      walk.
+    a: It's mid-range pricing, enough for a proper brunch or lunch. Most visitors spend 45 minutes to an hour, often bookending a museum visit or river walk.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-23'

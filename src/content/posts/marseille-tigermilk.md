@@ -1,6 +1,6 @@
 ---
 title: 'Tigermilk: Marseille Travel Guide'
-description: 'Tigermilk in Marseille, France — a new/trending spot: what it is, where it is, and how to visit.'
+description: Tigermilk Marseille is the tenth outpost of the South American-inspired restaurant group, set inside a striking 350 m² hacienda-style building — a new, buzzy addition to the city's dining scene.
 country: France
 region: Marseille
 category: trendy
@@ -12,7 +12,7 @@ tags:
 quickAnswer: Tigermilk Marseille is the tenth outpost of the South American-inspired restaurant group, set inside a striking 350 m² hacienda-style building — a new, buzzy addition to the city's dining scene. Go for the dramatic architecture and ceviche-and-pisco style South American flavors as much as the food itself; book ahead since it's freshly opened and drawing crowds, and confirm current hours and reservation policy before you go, as these are still settling in.
 faq:
   - q: Do I need a reservation at Tigermilk Marseille?
-    a: It's strongly recommended. As a newly opened, buzzy restaurant in a large 350 m² space, demand is likely high in its first months — check the restaurant's official website or phone line for current booking options before you go.
+    a: It's strongly recommended. As a newly opened, buzzy restaurant in a large 350 m² space, demand is likely high in its first months. Check the restaurant's official website or phone line for current booking options before you go.
   - q: What kind of food does Tigermilk serve?
     a: Tigermilk is a South American-inspired restaurant group; expect flavors and dishes in that tradition (think ceviche-style preparations and pisco cocktails), though the specific Marseille menu should be confirmed directly with the restaurant rather than assumed.
   - q: What's distinctive about the Marseille location?
@@ -20,7 +20,7 @@ faq:
   - q: When is the best time to visit to avoid crowds?
     a: No official crowd data is available yet since this is a new opening, but as a general rule, early weeknight dinners tend to be quieter than Friday or Saturday nights at newly trending restaurants.
   - q: Should I confirm hours before visiting?
-    a: Yes — exact opening hours and days weren't confirmed at publication and can shift in the early months after a launch, so check directly with the restaurant or its official channels before making plans.
+    a: Yes, exact opening hours and days weren't confirmed at publication and can shift in the early months after a launch, so check directly with the restaurant or its official channels before making plans.
 aiGenerated: true
 draft: true
 ---

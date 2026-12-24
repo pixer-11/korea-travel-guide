@@ -64,29 +64,15 @@ quickAnswer: >-
   since it's still under the radar for foreign tourists.
 faq:
   - q: How do I get to Hong Kong Street Foods from central Yogyakarta?
-    a: >-
-      It's on Jl. A.M. Sangaji No. 88 in Tegalrejo, about 10–15 minutes by car
-      or motorbike from Malioboro Street and Tugu Yogyakarta. Grab or Gojek is
-      the easiest way to get there.
+    a: It's on Jl. A.M. Sangaji No. 88 in Tegalrejo, about 10–15 minutes by car or motorbike from Malioboro Street and Tugu Yogyakarta. Grab or Gojek is the easiest way to get there.
   - q: What should I order first?
-    a: >-
-      Start with the char siu (Hong Kong-style barbecued pork), either as rice
-      or noodles, and add a bowl of wonton noodle soup (wonton mee) if you want
-      something warm and brothy.
+    a: Start with the char siu (Hong Kong-style barbecued pork), either as rice or noodles, and add a bowl of wonton noodle soup (wonton mee) if you want something warm and brothy.
   - q: Is it expensive?
-    a: >-
-      It's a casual restaurant, not fine dining, so expect standard mid-range
-      Indonesian restaurant pricing rather than premium prices — but confirm
-      current menu prices on-site or via delivery apps since they can change.
+    a: It's a casual restaurant, not fine dining, so expect standard mid-range Indonesian restaurant pricing rather than premium prices, but confirm current menu prices on-site or via delivery apps since they can change.
   - q: When is it least crowded?
-    a: >-
-      Weekday lunch or early dinner tends to be quieter; weekend evenings around
-      7–8 PM draw the biggest local crowds.
+    a: Weekday lunch or early dinner tends to be quieter; weekend evenings around 7–8 PM draw the biggest local crowds.
   - q: Can I pay by card or only cash?
-    a: >-
-      Most casual Yogyakarta restaurants, including places like this, accept
-      QRIS mobile QR payments alongside cash, so bring either — but carrying
-      some small cash as backup is still wise.
+    a: Most casual Yogyakarta restaurants, including places like this, accept QRIS mobile QR payments alongside cash, so bring either, but carrying some small cash as backup is still wise.
 aiGenerated: true
 draft: true
 updatedDate: '2026-11-18'
@@ -94,7 +80,7 @@ updatedDate: '2026-11-18'
 
 ## Why go
 
-Yogyakarta's dining scene is dominated by gudeg, angkringan carts, and Javanese warungs, so a restaurant built entirely around Hong Kong street-food staples stands out. Hong Kong Street Foods has built a strong local reputation (4.7 stars across nearly 1,200 reviews) without yet becoming a fixture on international tourist itineraries — which means you can walk in on most weeknights and actually get a table.
+Yogyakarta's dining scene is dominated by gudeg, angkringan carts, and Javanese warungs, so a restaurant built entirely around Hong Kong street-food staples stands out. Hong Kong Street Foods has built a strong local reputation (4.7 stars across nearly 1,200 reviews) without yet becoming a fixture on international tourist itineraries, which means you can walk in on most weeknights and actually get a table.
 
 The appeal is straightforward: char siu (barbecued pork) with that glossy caramelized edge, wonton noodle soup with thin egg noodles and springy shrimp-pork dumplings, and other Cantonese-style snacks that are hard to find elsewhere in the city.
 
@@ -108,7 +94,7 @@ If you're coming from Tugu Station (Yogyakarta's main train station), it's a sho
 
 Expect a menu built around Hong Kong cha chaan teng (tea restaurant) staples rather than fine-dining dim sum. Priority orders: char siu rice or char siu noodles, wonton mee (wonton noodle soup), and any siu mai or dumpling appetizers on offer. Many dishes lean toward comfort-food portions rather than delicate small plates, so it suits a full sit-down meal rather than a grazing snack stop.
 
-Because the restaurant trades on being a "street foods" concept, dishes are generally fast-fired and served quickly — don't expect a long, leisurely tasting menu format.
+Because the restaurant trades on being a "street foods" concept, dishes are generally fast-fired and served quickly. Don't expect a long, leisurely tasting menu format.
 
 ## When to go
 
@@ -124,6 +110,6 @@ Because portions are generous, it's easy to share two mains between two people i
 
 ## Nearby to combine with your visit
 
-Tugu Yogyakarta and Tugu Station are close enough to combine with a meal here — visit the monument in late afternoon light, then head to Jl. A.M. Sangaji for dinner. Malioboro Street, with its shopping and street performers, is a further short ride south and makes sense as a bookend for an evening that starts or ends with a Hong Kong-style meal in Tegalrejo.
+Tugu Yogyakarta and Tugu Station are close enough to combine with a meal here. Visit the monument in late afternoon light, then head to Jl. A.M. Sangaji for dinner. Malioboro Street, with its shopping and street performers, is a further short ride south and makes sense as a bookend for an evening that starts or ends with a Hong Kong-style meal in Tegalrejo.
 
 Given the restaurant's residential-adjacent location, there aren't major tourist attractions immediately next door, so treat it as a deliberate food-focused detour rather than a stop you'll stumble upon while sightseeing.

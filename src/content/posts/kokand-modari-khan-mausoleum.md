@@ -37,36 +37,18 @@ place:
 tags:
   - kokand
   - hidden gem
-quickAnswer: >-
-  Modari Khan Mausoleum is a quiet 19th-century royal tomb on the northern edge
-  of Kokand, easy to pair with the nearby Khudayar Khan Palace on a half-day
-  loop of the city. Give it 20-30 minutes — there's rarely anyone else around,
-  so you can look closely at the tilework without jostling for space. Go by taxi
-  or rented car, since it sits on an unnamed side road away from the main
-  tourist strip.
+quickAnswer: Modari Khan Mausoleum is a quiet 19th-century royal tomb on the northern edge of Kokand, easy to pair with the nearby Khudayar Khan Palace on a half-day loop of the city. Give it 20-30 minutes. There's rarely anyone else around, so you can look closely at the tilework without jostling for space. Go by taxi or rented car, since it sits on an unnamed side road away from the main tourist strip.
 faq:
   - q: How do I get to Modari Khan Mausoleum?
-    a: >-
-      Take a taxi or rented car in Kokand and navigate using the map pin
-      (GXQ3+C92) rather than the name, since it's on an unnamed side road most
-      drivers won't recognize by address.
+    a: Take a taxi or rented car in Kokand and navigate using the map pin (GXQ3+C92) rather than the name, since it's on an unnamed side road most drivers won't recognize by address.
   - q: How much time should I plan for the visit?
-    a: >-
-      20-30 minutes is enough to walk around the dome, look at the tile
-      fragments, and step into the small tomb chamber.
+    a: 20-30 minutes is enough to walk around the dome, look at the tile fragments, and step into the small tomb chamber.
   - q: Is there an entry fee?
-    a: >-
-      There's no formal ticket booth on site; bring some cash in Uzbek som just
-      in case, but don't expect an official admission system like at the
-      Khudayar Khan Palace.
+    a: There's no formal ticket booth on site; bring some cash in Uzbek som just in case, but don't expect an official admission system like at the Khudayar Khan Palace.
   - q: What else should I see nearby?
-    a: >-
-      Pair it with the Khudayar Khan Palace, the Dakhma-i-Shakhon tomb complex,
-      and the Juma Mosque, all a short drive away in central Kokand.
+    a: Pair it with the Khudayar Khan Palace, the Dakhma-i-Shakhon tomb complex, and the Juma Mosque, all a short drive away in central Kokand.
   - q: Is it crowded?
-    a: >-
-      No — it's genuinely under-the-radar with no tour groups or queues, so
-      you'll likely have the site to yourself at any time of day.
+    a: No, it's genuinely under-the-radar with no tour groups or queues, so you'll likely have the site to yourself at any time of day.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-11'

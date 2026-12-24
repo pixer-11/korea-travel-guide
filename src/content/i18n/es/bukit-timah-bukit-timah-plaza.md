@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bukit-timah-bukit-timah-plaza
-srcHash: 'fcfd5af14802'
+srcHash: '1fe56f15a92e'
 title: 'Bukit Timah Plaza: Guía de Viaje (4.0★)'
 description: 'Bukit Timah Plaza es un centro comercial de barrio de varios pisos ubicado en 1 Jalan Anak Bukit, en Bukit Timah, Singapur, junto a la estación de metro Beauty World de la Downtown Line. 4.0★ (1.990 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: Bukit Timah Plaza es un centro comercial de barrio de varios pisos ubicado en 1 Jalan Anak Bukit, en Bukit Timah, Singapur, junto a la estación de metro Beauty World de la Downtown Line. Abre todos los días de 10:00 a 22:00 y cuenta con un supermercado, opciones de comida informal, tiendas especializadas y numerosos centros educativos. Entre semana está tranquilo a cualquier hora. Los fines de semana conviene evitar el tramo de 11:00 a 20:00 y visitarlo, en cambio, entre las 21:00 y las 22:00.

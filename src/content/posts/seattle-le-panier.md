@@ -1,9 +1,6 @@
 ---
 title: 'Le Panier: Seattle Travel Guide (4.7★)'
-description: >-
-  Le Panier is a French-style bakery on Pike Place in Seattle's Pike Place
-  Market, best known for its lavender shortbread and towers of macarons. 4.7★
-  (3,163 reviews) — what visitors say, hours, and tips.
+description: Le Panier is a French-style bakery on Pike Place in Seattle's Pike Place Market, best known for its lavender shortbread and towers of macarons. 4.7★ (3,163 reviews). What visitors say, hours, and tips.
 country: United States
 region: Seattle
 category: trendy

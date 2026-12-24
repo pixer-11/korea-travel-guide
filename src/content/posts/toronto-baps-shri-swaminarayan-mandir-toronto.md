@@ -1,6 +1,6 @@
 ---
 title: "BAPS Shri Swaminarayan Mandir: Toronto Travel Guide (4.8★)"
-description: "BAPS Shri Swaminarayan Mandir, Toronto stands at 61 Claireville Dr in Etobicoke, beside Highway 427 in the city's northwest corner, and Google currently lists it as open 9am–7pm. 4.8★ (8,740 reviews) — what visitors say, hours, and tips."
+description: BAPS Shri Swaminarayan Mandir, Toronto stands at 61 Claireville Dr in Etobicoke, beside Highway 427 in the city's northwest corner, and Google currently lists it as open 9am–7pm. 4.8★ (8,740 reviews). What visitors say, hours, and tips.
 country: "Canada"
 region: "Toronto"
 category: "attraction"

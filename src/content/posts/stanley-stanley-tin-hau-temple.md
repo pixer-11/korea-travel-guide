@@ -1,10 +1,6 @@
 ---
 title: 'Stanley Tin Hau Temple: Travel Guide (4.3★)'
-description: >-
-  Stanley Tin Hau Temple sits at the edge of Stanley's main waterfront strip, a
-  short walk from Stanley Market and Murray House, and it's open daily from 8am
-  to 6pm with no admission charge. 4.3★ (105 reviews) — what visitors say,
-  hours, and tips.
+description: Stanley Tin Hau Temple sits at the edge of Stanley's main waterfront strip, a short walk from Stanley Market and Murray House, and it's open daily from 8am to 6pm with no admission charge. 4.3★ (105 reviews). What visitors say, hours, and tips.
 country: Hong Kong
 region: Stanley
 category: attraction

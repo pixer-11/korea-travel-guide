@@ -1,10 +1,6 @@
 ---
 title: 'Kuching Waterfront: Travel Guide (4.7★)'
-description: >-
-  Kuching Waterfront is the mile-long promenade along the Sarawak River in the
-  city centre, best walked in the late afternoon as the light turns gold and the
-  astana and fort glow across the water. 4.7★ (2,784 reviews) — what visitors
-  say, hours, and tips.
+description: Kuching Waterfront is the mile-long promenade along the Sarawak River in the city centre, best walked in the late afternoon as the light turns gold and the astana and fort glow across the water. 4.7★ (2,784 reviews). What visitors say, hours, and tips.
 country: Malaysia
 region: Kuching
 category: hidden-gem

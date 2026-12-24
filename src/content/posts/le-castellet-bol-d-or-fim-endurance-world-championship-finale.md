@@ -21,7 +21,7 @@ faq:
   - q: Is it cold at night in September?
     a: Days are typically warm, but Provence nights in mid-to-late September cool down noticeably, which matters for anyone trackside into the small hours.
   - q: Do I need to buy tickets in advance?
-    a: Endurance racing events like this typically sell tiered tickets — grandstand, general admission and camping packages — and a popular finale weekend can sell out, so walk-up access is never a given.
+    a: Endurance racing events like this typically sell tiered tickets (grandstand, general admission and camping packages) and a popular finale weekend can sell out, so walk-up access is never a given.
 aiGenerated: true
 draft: false
 eventRecurring: true

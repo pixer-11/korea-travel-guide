@@ -1,6 +1,6 @@
 ---
 title: "Granville Island Public Market: Vancouver Travel Guide"
-description: "Granville Island Public Market sits on Granville Island in Vancouver, under the south end of the Granville Street Bridge, and is currently open 9am–6pm every day of the week. 4.6★ (25,377 reviews) — what visitors say, hours, and tips."
+description: Granville Island Public Market sits on Granville Island in Vancouver, under the south end of the Granville Street Bridge, and is currently open 9am–6pm every day of the week. 4.6★ (25,377 reviews). What visitors say, hours, and tips.
 country: "Canada"
 region: "Vancouver"
 category: "attraction"

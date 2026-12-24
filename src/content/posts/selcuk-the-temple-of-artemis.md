@@ -1,9 +1,6 @@
 ---
 title: 'The Temple of Artemis: Selcuk Travel Guide (4.2★)'
-description: >-
-  The Temple of Artemis site in Selçuk is a free, open-air field with a single
-  reconstructed column standing where one of the Seven Wonders of the Ancient
-  World once stood. 4.2★ (6,633 reviews) — what visitors say, hours, and tips.
+description: The Temple of Artemis site in Selçuk is a free, open-air field with a single reconstructed column standing where one of the Seven Wonders of the Ancient World once stood. 4.2★ (6,633 reviews). What visitors say, hours, and tips.
 country: Turkey
 region: Selcuk
 category: attraction
@@ -61,35 +58,18 @@ place:
 tags:
   - selcuk
   - top attraction
-quickAnswer: >-
-  The Temple of Artemis site in Selçuk is a free, open-air field with a single
-  reconstructed column standing where one of the Seven Wonders of the Ancient
-  World once stood. It's open daily 8am–7pm, and the calmest visit is any
-  weekday morning, well before the 2pm–6pm weekend crush. Budget 20–30 minutes —
-  this is a quick, humbling stop, not a half-day ruin.
+quickAnswer: The Temple of Artemis site in Selçuk is a free, open-air field with a single reconstructed column standing where one of the Seven Wonders of the Ancient World once stood. It's open daily 8am–7pm, and the calmest visit is any weekday morning, well before the 2pm–6pm weekend crush. Budget 20–30 minutes. This is a quick, humbling stop, not a half-day ruin.
 faq:
   - q: Is there an entrance fee for the Temple of Artemis in Selçuk?
-    a: >-
-      No, the site is free and open-air with no ticket booth — you can walk in
-      anytime during opening hours.
+    a: No, the site is free and open-air with no ticket booth. You can walk in anytime during opening hours.
   - q: How long should I plan to spend there?
-    a: >-
-      Most visitors need 20–30 minutes, since only one reconstructed column and
-      scattered fragments remain.
+    a: Most visitors need 20–30 minutes, since only one reconstructed column and scattered fragments remain.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekdays are calm 8am–10am and 6pm–7pm, and weekends stay quiet too from
-      8am–11am and 6pm–7pm, but are busy between 2pm and 6pm, when tour groups
-      peak.
+    a: Weekdays are calm 8am–10am and 6pm–7pm, and weekends stay quiet too from 8am–11am and 6pm–7pm, but are busy between 2pm and 6pm, when tour groups peak.
   - q: How do I get there from central Selçuk or Ephesus?
-    a: >-
-      It's about a 20-minute walk from central Selçuk's train station, or
-      roughly 3km (a short taxi/dolmuş ride) from the Ephesus archaeological
-      site.
+    a: It's about a 20-minute walk from central Selçuk's train station, or roughly 3km (a short taxi/dolmuş ride) from the Ephesus archaeological site.
   - q: What else can I see nearby?
-    a: >-
-      The Basilica of St. John and Ayasuluk Hill are both within easy walking
-      distance and pair well with the Temple in one visit.
+    a: The Basilica of St. John and Ayasuluk Hill are both within easy walking distance and pair well with the Temple in one visit.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-22'

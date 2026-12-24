@@ -1,10 +1,6 @@
 ---
 title: 'Former Ford Factory: Bukit Timah Travel Guide (4.5★)'
-description: >-
-  Former Ford Factory in Bukit Timah is the art deco building where the British
-  surrendered Singapore to Japan on 15 February 1942, now a compact museum run
-  by the National Archives. 4.5★ (1,494 reviews) — what visitors say, hours, and
-  tips.
+description: Former Ford Factory in Bukit Timah is the art deco building where the British surrendered Singapore to Japan on 15 February 1942, now a compact museum run by the National Archives. 4.5★ (1,494 reviews). What visitors say, hours, and tips.
 country: Singapore
 region: Bukit Timah
 category: attraction

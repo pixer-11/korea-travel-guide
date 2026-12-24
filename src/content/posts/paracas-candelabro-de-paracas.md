@@ -1,6 +1,6 @@
 ---
 title: "Candelabro de Paracas: Travel Guide (4.7★)"
-description: "The Candelabro de Paracas is a giant geoglyph cut into a sandy hillside on the north side of the Paracas Peninsula, facing Pisco Bay, and the best way to see it is from the water. 4.7★ (1,000 reviews) — what visitors say, hours, and tips."
+description: The Candelabro de Paracas is a giant geoglyph cut into a sandy hillside on the north side of the Paracas Peninsula, facing Pisco Bay, and the best way to see it is from the water. 4.7★ (1,000 reviews). What visitors say, hours, and tips.
 country: "Peru"
 region: "Paracas"
 category: "hidden-gem"

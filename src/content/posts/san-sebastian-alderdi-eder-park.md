@@ -1,9 +1,6 @@
 ---
 title: 'Alderdi Eder Park: San Sebastian Travel Guide (4.6★)'
-description: >-
-  Alderdi Eder Park sits in San Sebastián's old town, right where Playa de la
-  Concha meets the Ayuntamiento (old casino building). 4.6★ (17,781 reviews) —
-  what visitors say, hours, and tips.
+description: Alderdi Eder Park sits in San Sebastián's old town, right where Playa de la Concha meets the Ayuntamiento (old casino building). 4.6★ (17,781 reviews). What visitors say, hours, and tips.
 country: Spain
 region: San Sebastian
 category: attraction

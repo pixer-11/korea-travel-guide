@@ -1,9 +1,6 @@
 ---
 title: 'Logge dei Banchi: Pisa Travel Guide (4.3★)'
-description: >-
-  Logge dei Banchi is an open stone loggia in central Pisa, on Via di Banchi at
-  the south end of Ponte di Mezzo, where Corso Italia meets the Arno. 4.3★
-  (1,324 reviews) — what visitors say, hours, and tips.
+description: Logge dei Banchi is an open stone loggia in central Pisa, on Via di Banchi at the south end of Ponte di Mezzo, where Corso Italia meets the Arno. 4.3★ (1,324 reviews). What visitors say, hours, and tips.
 country: Italy
 region: Pisa
 category: hidden-gem

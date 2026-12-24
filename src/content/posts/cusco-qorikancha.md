@@ -1,10 +1,6 @@
 ---
 title: 'Qorikancha: Cusco Travel Guide (4.7★)'
-description: >-
-  Qorikancha, Cusco's Inca Temple of the Sun, stands on Santo Domingo a short
-  walk downhill from the Plaza de Armas, with the colonial Convent of Santo
-  Domingo built on top of it. 4.7★ (20,721 reviews) — what visitors say, hours,
-  and tips.
+description: Qorikancha, Cusco's Inca Temple of the Sun, stands on Santo Domingo a short walk downhill from the Plaza de Armas, with the colonial Convent of Santo Domingo built on top of it. 4.7★ (20,721 reviews). What visitors say, hours, and tips.
 country: Peru
 region: Cusco
 category: attraction

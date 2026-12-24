@@ -1,10 +1,6 @@
 ---
 title: 'Old Elbe Tunnel: Hamburg Travel Guide (4.7★)'
-description: >-
-  The Old Elbe Tunnel (St. Pauli Elbtunnel) runs under the Elbe from St.
-  Pauli-Landungsbrücken in Hamburg to Steinwerder on the south bank, and it's
-  listed as open 24 hours. 4.7★ (39,896 reviews) — what visitors say, hours, and
-  tips.
+description: The Old Elbe Tunnel (St. Pauli Elbtunnel) runs under the Elbe from St. Pauli-Landungsbrücken in Hamburg to Steinwerder on the south bank, and it's listed as open 24 hours. 4.7★ (39,896 reviews). What visitors say, hours, and tips.
 country: Germany
 region: Hamburg
 category: attraction

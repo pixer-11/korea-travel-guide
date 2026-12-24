@@ -1,6 +1,6 @@
 ---
 title: "La Cátedral: Paracas Travel Guide (4.7★)"
-description: "La Cátedral is a clifftop viewpoint inside the Reserva Nacional de Paracas, a short drive south of Paracas town on Peru's south coast. 4.7★ (2,801 reviews) — what visitors say, hours, and tips."
+description: La Cátedral is a clifftop viewpoint inside the Reserva Nacional de Paracas, a short drive south of Paracas town on Peru's south coast. 4.7★ (2,801 reviews). What visitors say, hours, and tips.
 country: "Peru"
 region: "Paracas"
 category: "attraction"

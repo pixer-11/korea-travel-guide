@@ -1,9 +1,6 @@
 ---
 title: 'Campuhan Ridge Walk: Ubud Travel Guide (4.3★)'
-description: >-
-  Campuhan Ridge Walk is a free, open-24-hours ridge trail in central Ubud,
-  about a 10-minute walk from Ubud Palace. 4.3★ (18,475 reviews) — what visitors
-  say, hours, and tips.
+description: Campuhan Ridge Walk is a free, open-24-hours ridge trail in central Ubud, about a 10-minute walk from Ubud Palace. 4.3★ (18,475 reviews). What visitors say, hours, and tips.
 country: Indonesia
 region: Ubud
 category: hidden-gem

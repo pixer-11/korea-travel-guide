@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: central-the-peak-tower
-srcHash: '1d1530c588c1'
+srcHash: '57136bf42213'
 title: 'The Peak Tower: guía de viaje de Central (4.4★)'
 description: En lo alto del pico Victoria (Victoria Peak), sobre el distrito de Central, en la isla de Hong Kong, The Peak Tower alberga la estación superior del Peak Tram, tiendas, Madame Tussauds y el mirador Sky Terrace 428. Con 4.4★ (32,077 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
 quickAnswer: En lo alto del pico Victoria (Victoria Peak), sobre el distrito de Central, en la isla de Hong Kong, se alza The Peak Tower. El edificio acoge la estación superior del Peak Tram, varias tiendas, Madame Tussauds y el mirador Sky Terrace 428. Actualmente abre de 7am–11pm. Para evitar las largas colas del funicular, conviene ir a primera hora de la mañana o entre semana. Si quiere disfrutar de la vista del puerto sin pagar la terraza, recorra a pie Lugard Road.

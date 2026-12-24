@@ -1,6 +1,6 @@
 ---
 title: "Benesse House Museum: Naoshima Travel Guide (4.3★)"
-description: "Benesse House Museum is Tadao Ando's hillside contemporary art museum on the south coast of Naoshima, a short free shuttle ride from the Tsutsuji-so stop and about twenty minutes by bus or bike from Miyanoura Port. 4.3★ (2,684 reviews) — what visitors say, hours, and tips."
+description: Benesse House Museum is Tadao Ando's hillside contemporary art museum on the south coast of Naoshima, a short free shuttle ride from the Tsutsuji-so stop and about twenty minutes by bus or bike from Miyanoura Port. 4.3★ (2,684 reviews). What visitors say, hours, and tips.
 country: "Japan"
 region: "Naoshima"
 category: "attraction"

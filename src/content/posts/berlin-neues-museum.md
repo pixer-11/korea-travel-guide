@@ -1,8 +1,6 @@
 ---
 title: 'Neues Museum: Berlin Travel Guide (4.5★)'
-description: >-
-  The Neues Museum sits on Museum Island in Berlin's Mitte district, at
-  Bodestraße 1-3. 4.5★ (15,954 reviews) — what visitors say, hours, and tips.
+description: The Neues Museum sits on Museum Island in Berlin's Mitte district, at Bodestraße 1-3. 4.5★ (15,954 reviews). What visitors say, hours, and tips.
 country: Germany
 region: Berlin
 category: attraction

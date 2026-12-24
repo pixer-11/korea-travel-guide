@@ -1,6 +1,6 @@
 ---
 title: "Mount Royal Park: Montreal Travel Guide (4.8★)"
-description: "Mount Royal Park is the forested mountain above downtown Montreal, reached on foot from the Peel Street stairs or by the 11 bus from Mont-Royal metro (Orange Line). 4.8★ (26,717 reviews) — what visitors say, hours, and tips."
+description: Mount Royal Park is the forested mountain above downtown Montreal, reached on foot from the Peel Street stairs or by the 11 bus from Mont-Royal metro (Orange Line). 4.8★ (26,717 reviews). What visitors say, hours, and tips.
 country: "Canada"
 region: "Montreal"
 category: "attraction"

@@ -1,6 +1,6 @@
 ---
 title: "Interactive Aquarium Cancún: Cancun Travel Guide (4.3★)"
-description: "Interactive Aquarium Cancún sits inside the La Isla shopping village at km 12.5 of Boulevard Kukulcán, in Cancún's Hotel Zone, and it's open every day from 9:30am to 8pm. 4.3★ (8,169 reviews) — what visitors say, hours, and tips."
+description: Interactive Aquarium Cancún sits inside the La Isla shopping village at km 12.5 of Boulevard Kukulcán, in Cancún's Hotel Zone, and it's open every day from 9:30am to 8pm. 4.3★ (8,169 reviews). What visitors say, hours, and tips.
 country: "Mexico"
 region: "Cancun"
 category: "attraction"

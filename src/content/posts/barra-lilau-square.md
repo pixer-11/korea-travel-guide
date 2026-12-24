@@ -1,9 +1,6 @@
 ---
 title: 'Lilau Square: Barra Travel Guide (4.2★)'
-description: >-
-  Lilau Square in Barra, Macau is a small, open-all-hours plaza built around the
-  old Lilau spring, part of the UNESCO-listed Historic Centre of Macao. 4.2★
-  (177 reviews) — what visitors say, hours, and tips.
+description: Lilau Square in Barra, Macau is a small, open-all-hours plaza built around the old Lilau spring, part of the UNESCO-listed Historic Centre of Macao. 4.2★ (177 reviews). What visitors say, hours, and tips.
 country: Macau
 region: Barra
 category: hidden-gem

@@ -1,11 +1,6 @@
 ---
 title: 'Old Ebbitt Grill: Where to Eat in Washington DC (4.6★)'
-description: >-
-  Old Ebbitt Grill, a gaslit Victorian tavern at 675 15th St NW, sits a block
-  from the White House and is open daily from 8am (9am weekends) until 2am,
-  making it one of the few spots downtown for a proper late breakfast, sit-down
-  lunch, or after-work oyster hour. 4.6★ (20,891 reviews) — what visitors say,
-  hours, and tips.
+description: Old Ebbitt Grill, a gaslit Victorian tavern at 675 15th St NW, sits a block from the White House and is open daily from 8am (9am weekends) until 2am, making it one of the few spots downtown for a proper late breakfast, sit-down lunch, or after-work oyster hour. 4.6★ (20,891 reviews). What visitors say, hours, and tips.
 country: United States
 region: Washington DC
 category: restaurant
@@ -51,30 +46,15 @@ quickAnswer: >-
   tourists, and regulars at the long mahogany bar.
 faq:
   - q: How do I get to Old Ebbitt Grill without a car?
-    a: >-
-      Take the Metro to Metro Center (Red, Orange, Silver, or Blue/Yellow lines)
-      and use the 13th & G Streets exit — it's about a two-minute walk from
-      there, and the restaurant is a block and a half from the White House.
+    a: Take the Metro to Metro Center (Red, Orange, Silver, or Blue/Yellow lines) and use the 13th & G Streets exit. It's about a two-minute walk from there, and the restaurant is a block and a half from the White House.
   - q: What's the best time to visit to avoid crowds?
-    a: >-
-      Go for a late breakfast between 9:30 and 10:30am, or arrive after 9:30pm
-      for dinner. Weekday lunch (noon-2pm) and dinner (6-9pm) draw the biggest
-      crowds from nearby offices and tourists.
+    a: Go for a late breakfast between 9:30 and 10:30am, or arrive after 9:30pm for dinner. Weekday lunch (noon-2pm) and dinner (6-9pm) draw the biggest crowds from nearby offices and tourists.
   - q: Do I need a reservation?
-    a: >-
-      Reservations are recommended for dinner, especially in busy tourist
-      seasons like spring cherry blossom time, but the bar area takes walk-ins
-      and is a great option for solo diners or small groups wanting the raw bar.
+    a: Reservations are recommended for dinner, especially in busy tourist seasons like spring cherry blossom time, but the bar area takes walk-ins and is a great option for solo diners or small groups wanting the raw bar.
   - q: What should I order?
-    a: >-
-      The raw bar oysters are the headline — usually several East and West Coast
-      varieties — alongside the crab cakes and the classic burger. Breakfast,
-      served until late morning, includes eggs Benedict and corned beef hash.
+    a: The raw bar oysters are the headline — usually several East and West Coast varieties — alongside the crab cakes and the classic burger. Breakfast, served until late morning, includes eggs Benedict and corned beef hash.
   - q: How much does a meal cost?
-    a: >-
-      It's mid-range for DC: expect moderate entree prices rather than budget
-      diner rates or high-end fine-dining prices. Confirm current menu prices on
-      the restaurant's website before you go.
+    a: 'It''s mid-range for DC: expect moderate entree prices rather than budget diner rates or high-end fine-dining prices. Confirm current menu prices on the restaurant''s website before you go.'
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-21'

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bocaue-post-malone-live-in-manila
-srcHash: '857fdae9c03e'
+srcHash: '5066786909c5'
 title: 'Post Malone en concierto en Manila: lo que hay que saber (Bocaue)'
 description: Post Malone tenía prevista una actuación en el Philippine Arena de Bocaue (Bulacan), al norte de la Gran Manila, el 29 de septiembre de 2026.
 quickAnswer: La actuación de Post Malone en el Philippine Arena de Bocaue (Bulacan), dentro de su última gira mundial, estaba programada para el 29 de septiembre de 2026. Nunca se hicieron públicos los horarios de apertura de puertas ni de las actuaciones, así que la única referencia del concierto era la fecha.

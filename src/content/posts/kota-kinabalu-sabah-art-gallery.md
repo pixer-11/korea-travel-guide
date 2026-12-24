@@ -1,8 +1,6 @@
 ---
 title: 'Sabah Art Gallery: Kota Kinabalu Travel Guide (4.4★)'
-description: >-
-  Sabah Art Gallery sits on Jalan Shantung in Kota Kinabalu, open 9am–4pm daily
-  except Monday. 4.4★ (817 reviews) — what visitors say, hours, and tips.
+description: Sabah Art Gallery sits on Jalan Shantung in Kota Kinabalu, open 9am–4pm daily except Monday. 4.4★ (817 reviews). What visitors say, hours, and tips.
 country: Malaysia
 region: Kota Kinabalu
 category: attraction
@@ -55,27 +53,15 @@ quickAnswer: >-
   weekday morning for the quietest, most unhurried look at the galleries.
 faq:
   - q: What are the opening hours for Sabah Art Gallery?
-    a: >-
-      It's open Tuesday to Sunday, 9:00 AM to 4:00 PM, and closed all day
-      Monday. Always double-check before visiting in case of holiday closures.
+    a: It's open Tuesday to Sunday, 9:00 AM to 4:00 PM, and closed all day Monday. Always double-check before visiting in case of holiday closures.
   - q: How much time should I budget for a visit?
-    a: >-
-      Most visitors spend 60–90 minutes walking through the exhibition halls at
-      a relaxed pace.
+    a: Most visitors spend 60–90 minutes walking through the exhibition halls at a relaxed pace.
   - q: How do I get to Sabah Art Gallery from central Kota Kinabalu?
-    a: >-
-      There's no rail system in the city, so a Grab ride or taxi from the
-      waterfront/Gaya Street area is the easiest option, taking roughly 10–15
-      minutes depending on traffic.
+    a: There's no rail system in the city, so a Grab ride or taxi from the waterfront/Gaya Street area is the easiest option, taking roughly 10–15 minutes depending on traffic.
   - q: Is Sabah Art Gallery crowded?
-    a: >-
-      It's still under-the-radar compared to Kota Kinabalu's beaches and
-      markets, so crowds are rarely an issue — weekday mornings right after
-      opening are the quietest.
+    a: It's still under-the-radar compared to Kota Kinabalu's beaches and markets, so crowds are rarely an issue. Weekday mornings right after opening are the quietest.
   - q: What else is nearby worth combining with this visit?
-    a: >-
-      The Sabah State Museum is a short trip away and makes a natural pairing if
-      you want to combine art with the region's natural history and ethnography.
+    a: The Sabah State Museum is a short trip away and makes a natural pairing if you want to combine art with the region's natural history and ethnography.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-12'

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: buenos-aires-tres-de-febrero-park
-srcHash: 'd90726beaadf'
+srcHash: '8a5e682bfdee'
 title: 'Parque Tres de Febrero: guía de viaje de Buenos Aires (4.7★)'
 description: En pleno barrio de Palermo, el Parque Tres de Febrero, conocido popularmente como los Bosques de Palermo, es el mayor parque paisajístico de Buenos Aires. Con una valoración de 4.7★ (40,213 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y consejos prácticos.
 quickAnswer: Conocido popularmente como los Bosques de Palermo, el Parque Tres de Febrero es el mayor parque paisajístico de Buenos Aires y se encuentra en el barrio de Palermo. Entre sus atractivos figuran unos lagos con botes a pedal, el jardín de rosas del Rosedal y el Planetario Galileo Galilei. Según Google, actualmente cierra los lunes y abre de martes a domingo de 8am–8pm. Como los fines de semana se llena de 1pm–8pm, conviene ir entre semana o, si va en sábado o domingo, antes de la 1pm.

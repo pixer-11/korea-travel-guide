@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: montreal-crew-collective-cafe
-srcHash: 'e797c25c4c73'
+srcHash: '97f2de21aab6'
 title: Crew Collective & Cafe：蒙特利尔旅行指南（4.4★）
 description: Crew Collective & Cafe位于蒙特利尔老城圣雅克街（Rue Saint-Jacques）360号，由加拿大皇家银行昔日的营业大厅改建而成，既是咖啡馆，也是联合办公空间，从Square-Victoria–OACI地铁站步行很快就到。评分4.4★（6,393条评价）。本文汇总了游客评价、营业时间和实用贴士。
 quickAnswer: Crew Collective & Cafe是一家咖啡馆兼联合办公空间，设在加拿大皇家银行昔日的营业大厅里。它位于蒙特利尔老城圣雅克街（Rue Saint-Jacques）360号，从Square-Victoria–OACI地铁站步行很快就能到。目前每天早上8点开门，周二至周六晚上8点关门，周日和周一则提前到下午6点。这里人气很旺，想找到座位、拍一张没有人头的天花板照片，最好一早就来。

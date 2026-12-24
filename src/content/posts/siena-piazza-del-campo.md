@@ -74,33 +74,15 @@ quickAnswer: >-
   climb the tower or linger over a coffee on the slope.
 faq:
   - q: How do I get to Piazza del Campo?
-    a: >-
-      It's fully pedestrian and sits at the heart of Siena's historic center.
-      Regional trains from Florence (about 1.5 hours) arrive at Siena station,
-      from which it's roughly a 20-minute uphill walk or a short local bus ride
-      into the old town; if driving, park outside the walls (Siena's center is
-      largely traffic-restricted) and walk in.
+    a: It's fully pedestrian and sits at the heart of Siena's historic center. Regional trains from Florence (about 1.5 hours) arrive at Siena station, from which it's roughly a 20-minute uphill walk or a short local bus ride into the old town; if driving, park outside the walls (Siena's center is largely traffic-restricted) and walk in.
   - q: When is the quietest time to visit?
-    a: >-
-      Between 7am and 9am on both weekdays and weekends, before shops open and
-      tour groups arrive. Weekends stay crowded from 11am until around 11pm, so
-      plan around that stretch if you want breathing room.
+    a: Between 7am and 9am on both weekdays and weekends, before shops open and tour groups arrive. Weekends stay crowded from 11am until around 11pm, so plan around that stretch if you want breathing room.
   - q: How long should I spend at the Campo?
-    a: >-
-      Budget 45 minutes to an hour just to sit, walk the perimeter, and take in
-      the Palazzo Pubblico's facade. Add an hour or more if you tour the Museo
-      Civico or climb the Torre del Mangia.
+    a: Budget 45 minutes to an hour just to sit, walk the perimeter, and take in the Palazzo Pubblico's facade. Add an hour or more if you tour the Museo Civico or climb the Torre del Mangia.
   - q: Is it worth visiting during the Palio?
-    a: >-
-      If your dates align with July 2 or August 16, absolutely — but expect the
-      square to be completely packed, standing-room only in the center, with
-      tickets or reservations needed for seated viewing along the edges. Book
-      accommodation well in advance for these dates.
+    a: If your dates align with July 2 or August 16, absolutely, but expect the square to be completely packed, standing-room only in the center, with tickets or reservations needed for seated viewing along the edges. Book accommodation well in advance for these dates.
   - q: What's nearby worth combining with the visit?
-    a: >-
-      The Duomo di Siena and its striped bell tower are a short walk away, as is
-      the Piazza Salimbeni and the winding shopping streets of Via di Città and
-      Banchi di Sopra.
+    a: The Duomo di Siena and its striped bell tower are a short walk away, as is the Piazza Salimbeni and the winding shopping streets of Via di Città and Banchi di Sopra.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-20'

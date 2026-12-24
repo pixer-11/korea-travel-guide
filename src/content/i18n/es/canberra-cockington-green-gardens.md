@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: canberra-cockington-green-gardens
-srcHash: 'cb07fc21888a'
+srcHash: '2dfbebd8c95f'
 title: 'Cockington Green Gardens: guía de viaje de Canberra (4.4★)'
 description: En el 11 de Gold Creek Rd, en Nicholls, dentro del distrito de Gold Creek al norte de Canberra, Cockington Green Gardens reúne desde hace décadas un pueblo en miniatura y un parque ajardinado. Con 4.4★ en 4,222 reseñas, aquí encontrará las opiniones de los visitantes, los horarios y consejos prácticos.
 quickAnswer: En el 11 de Gold Creek Rd, en Nicholls, dentro del distrito de Gold Creek al norte de Canberra, se encuentra Cockington Green Gardens, un veterano pueblo en miniatura rodeado de un parque ajardinado. Para recorrer las maquetas y los jardines y hacer una parada en la cafetería conviene reservar entre una hora y media y dos horas. Si busca tranquilidad, elija un día laborable, cuando el parque está apacible de 9:30am a 5pm. Evite en cambio los fines de semana entre las 10am y las 4pm, que es cuando se concentra más gente.

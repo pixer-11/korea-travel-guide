@@ -1,9 +1,6 @@
 ---
 title: 'Mercado Hidalgo: Guanajuato Travel Guide (4.5★)'
-description: >-
-  Mercado Hidalgo is Guanajuato's cast-iron market hall from the 1910s, on
-  Avenida Juárez at the western edge of the historic centre. 4.5★ (8,165
-  reviews) — what visitors say, hours, and tips.
+description: Mercado Hidalgo is Guanajuato's cast-iron market hall from the 1910s, on Avenida Juárez at the western edge of the historic centre. 4.5★ (8,165 reviews). What visitors say, hours, and tips.
 country: Mexico
 region: Guanajuato
 category: hidden-gem

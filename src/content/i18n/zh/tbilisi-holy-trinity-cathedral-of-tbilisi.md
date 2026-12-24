@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: tbilisi-holy-trinity-cathedral-of-tbilisi
-srcHash: '770b833a3aeb'
+srcHash: 'fa7b33382b81'
 title: 第比利斯圣三一大教堂旅行指南（4.8★）
 description: 第比利斯圣三一大教堂当地人称“萨梅巴”（Sameba），坐落在阿夫拉巴里（Avlabari）区的埃利亚山（Elia Hill）上。从地铁1号线阿夫拉巴里站上坡步行约10分钟即可到达。评分4.8★（17,022条评价），本文介绍游客口碑、开放时间和参观建议。
 quickAnswer: 第比利斯圣三一大教堂当地人称“萨梅巴”（Sameba），坐落在阿夫拉巴里（Avlabari）区的埃利亚山（Elia Hill）上。从地铁1号线阿夫拉巴里站出来，上坡步行约10分钟就到。目前的开放时间为周一至周五早上7点至晚上10点，周末早上7点至晚上9点。参观大约需要45–90分钟。进门前请遮住肩膀和膝盖。

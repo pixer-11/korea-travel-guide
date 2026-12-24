@@ -1,6 +1,6 @@
 ---
 title: "Margaritaville: Where to Eat in Cozumel (4.4★)"
-description: "Margaritaville Cozumel is an American-style restaurant at km 4.5 of the Carretera Costera Sur, in the cruise terminal zone south of downtown San Miguel. 4.4★ (2,173 reviews) — what visitors say, hours, and tips."
+description: Margaritaville Cozumel is an American-style restaurant at km 4.5 of the Carretera Costera Sur, in the cruise terminal zone south of downtown San Miguel. 4.4★ (2,173 reviews). What visitors say, hours, and tips.
 country: "Mexico"
 region: "Cozumel"
 category: "restaurant"

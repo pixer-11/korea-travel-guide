@@ -1,9 +1,6 @@
 ---
 title: 'Zojo-ji: Tokyo Travel Guide (4.5★)'
-description: >-
-  Zojo-ji is the big Jodo-shu Buddhist temple in Shibakoen, Minato City, best
-  known for the photograph of its wooden Sanmon gate framed against Tokyo Tower.
-  4.5★ (13,225 reviews) — what visitors say, hours, and tips.
+description: Zojo-ji is the big Jodo-shu Buddhist temple in Shibakoen, Minato City, best known for the photograph of its wooden Sanmon gate framed against Tokyo Tower. 4.5★ (13,225 reviews). What visitors say, hours, and tips.
 country: Japan
 region: Tokyo
 category: attraction

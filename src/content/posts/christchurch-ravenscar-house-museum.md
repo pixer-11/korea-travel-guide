@@ -1,6 +1,6 @@
 ---
 title: "Ravenscar House Museum: Christchurch Travel Guide (4.6★)"
-description: "Ravenscar House Museum sits at 52 Rolleston Avenue in Christchurch Central City, across from the Botanic Gardens. 4.6★ (113 reviews) — what visitors say, hours, and tips."
+description: Ravenscar House Museum sits at 52 Rolleston Avenue in Christchurch Central City, across from the Botanic Gardens. 4.6★ (113 reviews). What visitors say, hours, and tips.
 country: "New Zealand"
 region: "Christchurch"
 category: "attraction"

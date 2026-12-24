@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: da-nang-bep-cuon-a-nang-michelin-selected-2025-2026
-srcHash: 'e302a830d834'
+srcHash: '2bbc01759ae7'
 title: 'Bếp Cuốn Đà Nẵng: dónde comer en Da Nang'
 description: Incluido en la selección de la Guía Michelin para 2025-2026, Bếp Cuốn Đà Nẵng está especializado en los «cuốn» vietnamitas, es decir, rollitos frescos y platos que cada comensal enrolla a su gusto. Se encuentra en 31-33 Trần Bạch Đằng, en la zona de An Hải, en la orilla oriental del río Han.
 quickAnswer: 'En 31-33 Trần Bạch Đằng, dentro de la zona de An Hải y en la orilla oriental del río Han, se encuentra Bếp Cuốn Đà Nẵng. Este restaurante figura en la selección de la Guía Michelin para 2025-2026 y está especializado en los «cuốn» vietnamitas: rollitos frescos y platos que el propio comensal enrolla en la mesa. Sus precios son moderados para lo habitual en la ciudad. Lo encontrará todo en un comedor diáfano y animado, con una carta que gira en torno al papel de arroz, las hierbas frescas y las carnes y mariscos a la parrilla o al vapor. Con una valoración de 4.9 estrellas en más de 17,000 reseñas, se forman colas todas las noches. Para evitarlas, le conviene cenar temprano un día laborable, hacia las 5:30-6 pm.'

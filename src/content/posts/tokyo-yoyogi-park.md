@@ -1,6 +1,6 @@
 ---
 title: "Yoyogi Park: Tokyo Travel Guide (4.4★)"
-description: "Yoyogi Park sits in Shibuya, Tokyo, a short walk from Harajuku Station on the JR Yamanote Line and right beside Meiji Jingu shrine. 4.4★ (27,903 reviews) — what visitors say, hours, and tips."
+description: Yoyogi Park sits in Shibuya, Tokyo, a short walk from Harajuku Station on the JR Yamanote Line and right beside Meiji Jingu shrine. 4.4★ (27,903 reviews). What visitors say, hours, and tips.
 country: "Japan"
 region: "Tokyo"
 category: "attraction"

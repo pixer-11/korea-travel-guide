@@ -1,9 +1,6 @@
 ---
 title: 'Hayashibara Museum of Art: Okayama Travel Guide (4.0★)'
-description: >-
-  The Hayashibara Museum of Art sits in Okayama's Marunouchi district, a short
-  walk from Okayama Castle. 4.0★ (326 reviews) — what visitors say, hours, and
-  tips.
+description: The Hayashibara Museum of Art sits in Okayama's Marunouchi district, a short walk from Okayama Castle. 4.0★ (326 reviews). What visitors say, hours, and tips.
 country: Japan
 region: Okayama
 category: hidden-gem

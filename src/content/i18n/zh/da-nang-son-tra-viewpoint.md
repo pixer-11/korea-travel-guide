@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: da-nang-son-tra-viewpoint
-srcHash: '7d82f8f55413'
+srcHash: '57a9c00a9afa'
 title: 山茶观景点（Son Tra Viewpoint）：岘港旅行指南（4.9★）
 description: 山茶观景点是岘港山茶郡一家价格适中的小咖啡馆，地图上的定位码为4835+97，评分4.9★（211条评价）。本文整理了游客评价、营业时间和实用建议。
 quickAnswer: 山茶观景点（Son Tra Viewpoint）位于岘港山茶郡，是一家价格适中的小咖啡馆，地图定位码为4835+97。来这里主要是为了看风景，目前知道它的游客还不多。导航时别直接搜店名，最好把定位码粘贴到Grab或谷歌地图里。店家没有公布营业时间，出发前务必先确认。

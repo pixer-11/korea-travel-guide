@@ -1,9 +1,6 @@
 ---
 title: 'Chiayi Old Prison: Travel Guide (4.3★)'
-description: >-
-  Chiayi Old Prison sits on Weixin Road in Chiayi City's East District. It is a
-  Japanese-era jail completed in 1922 and turned into a museum in 2011. 4.3★
-  (6,590 reviews) — what visitors say, hours, and tips.
+description: Chiayi Old Prison sits on Weixin Road in Chiayi City's East District. It is a Japanese-era jail completed in 1922 and turned into a museum in 2011. 4.3★ (6,590 reviews). What visitors say, hours, and tips.
 country: Taiwan
 region: Chiayi
 category: hidden-gem

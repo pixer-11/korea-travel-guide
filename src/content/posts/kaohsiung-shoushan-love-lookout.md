@@ -1,10 +1,6 @@
 ---
 title: 'Shoushan LOVE Lookout: Kaohsiung Travel Guide (4.5★)'
-description: >-
-  Shoushan LOVE Lookout is an observation deck on Shoushan (Monkey Mountain) in
-  Kaohsiung's Gushan District, best known for its illuminated metal "LOVE" sign
-  and sweeping views over the harbor and city skyline. 4.5★ (8,737 reviews) —
-  what visitors say, hours, and tips.
+description: Shoushan LOVE Lookout is an observation deck on Shoushan (Monkey Mountain) in Kaohsiung's Gushan District, best known for its illuminated metal "LOVE" sign and sweeping views over the harbor and city skyline. 4.5★ (8,737 reviews). What visitors say, hours, and tips.
 country: Taiwan
 region: Kaohsiung
 category: attraction
@@ -73,13 +69,7 @@ place:
 tags:
   - kaohsiung
   - viewpoint
-quickAnswer: >-
-  Shoushan LOVE Lookout is an observation deck on Shoushan (Monkey Mountain) in
-  Kaohsiung's Gushan District, best known for its illuminated metal "LOVE" sign
-  and sweeping views over the harbor and city skyline. It's open 24 hours daily,
-  so the calmest window is 7am–8am on weekdays, well before tour buses and photo
-  crowds arrive. Budget 30–45 minutes, and watch your belongings — this is
-  macaque territory.
+quickAnswer: Shoushan LOVE Lookout is an observation deck on Shoushan (Monkey Mountain) in Kaohsiung's Gushan District, best known for its illuminated metal "LOVE" sign and sweeping views over the harbor and city skyline. It's open 24 hours daily, so the calmest window is 7am–8am on weekdays, well before tour buses and photo crowds arrive. Budget 30–45 minutes, and watch your belongings. This is macaque territory.
 faq:
   - q: What are the opening hours for Shoushan LOVE Lookout?
     a: >-

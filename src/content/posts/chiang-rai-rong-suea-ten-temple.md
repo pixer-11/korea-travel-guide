@@ -78,27 +78,15 @@ quickAnswer: >-
   (shoulders and knees covered) since this remains an active place of worship.
 faq:
   - q: Is there an entrance fee for Rong Suea Ten?
-    a: >-
-      No, entry to the Blue Temple is free, though donation boxes are placed
-      around the grounds for temple upkeep.
+    a: No, entry to the Blue Temple is free, though donation boxes are placed around the grounds for temple upkeep.
   - q: How do I get to the Blue Temple without a car?
-    a: >-
-      There's no direct public bus; most visitors use a rented scooter, taxi, or
-      hired songthaew from Chiang Rai city, about a 10–15 minute ride.
+    a: There's no direct public bus; most visitors use a rented scooter, taxi, or hired songthaew from Chiang Rai city, about a 10–15 minute ride.
   - q: How much time should I plan for a visit?
-    a: >-
-      Most visitors spend 30–45 minutes, enough to walk the exterior, view the
-      interior murals and Buddha image, and take photos at the entrance gate.
+    a: Most visitors spend 30–45 minutes, enough to walk the exterior, view the interior murals and Buddha image, and take photos at the entrance gate.
   - q: What should I wear?
-    a: >-
-      Dress modestly with shoulders and knees covered, as this is an active
-      place of worship, and be ready to remove shoes before entering raised
-      areas.
+    a: Dress modestly with shoulders and knees covered, as this is an active place of worship, and be ready to remove shoes before entering raised areas.
   - q: Can I combine this with other Chiang Rai temples in one day?
-    a: >-
-      Yes — it's commonly visited alongside Wat Rong Khun (White Temple) and
-      Baan Dam Museum (Black House), both within a 15–25 minute drive, forming a
-      popular half-day temple loop.
+    a: Yes, it's commonly visited alongside Wat Rong Khun (White Temple) and Baan Dam Museum (Black House), both within a 15–25 minute drive, forming a popular half-day temple loop.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-01'

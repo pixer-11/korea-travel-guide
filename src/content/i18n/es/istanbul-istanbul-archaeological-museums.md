@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: istanbul-istanbul-archaeological-museums
-srcHash: 'd53356feff0b'
+srcHash: 'fbfb8b21917c'
 title: 'Museos Arqueológicos de Istanbul: Guía de Viaje (4.6★)'
 description: 'Los Museos Arqueológicos de Istanbul se encuentran en Cankurtaran, dentro de los jardines exteriores del Palacio de Topkapı, en Fatih, y abren todos los días de 9:00 a 21:00. 4.6★ (22.131 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: Los Museos Arqueológicos de Istanbul se encuentran en Cankurtaran, dentro de los jardines exteriores del Palacio de Topkapı, en Fatih, y abren todos los días de 9:00 a 21:00. Los fines de semana se llenan entre las 12:00 y las 18:00, así que conviene ir un día de semana por la mañana o al final de la tarde. Reserva entre dos y tres horas para recorrer los tres edificios y las salas de sarcófagos, en especial el Sarcófago de Alejandro.

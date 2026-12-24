@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: alice-springs-todd-mall-markets
-srcHash: '1f613fac8899'
+srcHash: 'fb925d17bb6c'
 title: 托德购物街市集：爱丽斯泉旅行指南（4.1★）
 description: 托德购物街市集（Todd Mall Markets）是爱丽斯泉步行街托德购物街上的周日早市，目前临时设在市政草坪（Council Lawns）。评分4.1★（110条评价），本文汇总游客评价、开放时间和实用建议。
 quickAnswer: 托德购物街市集（Todd Mall Markets）是爱丽斯泉（Alice Springs）步行街托德购物街（Todd Mall）上的周日早市，目前临时设在市政草坪（Council Lawns）。市集现在只在周日上午9点至下午1点开放，周末行程最好围绕它来安排，出发前也请先查看主办方的日程。逛上一个小时左右，就可以步行去几步之外的原住民艺术画廊和阿德莱德之家。

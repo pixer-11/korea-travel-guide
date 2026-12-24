@@ -69,30 +69,15 @@ quickAnswer: >-
   minutes, more if you linger in the leather school and cloisters.
 faq:
   - q: How long should I spend at Santa Croce?
-    a: >-
-      Plan 60–90 minutes for the church, tombs, and Pazzi Chapel; add 20–30
-      minutes if you want to see the museum, cloisters, and leather school.
+    a: Plan 60–90 minutes for the church, tombs, and Pazzi Chapel; add 20–30 minutes if you want to see the museum, cloisters, and leather school.
   - q: When is the quietest time to visit?
-    a: >-
-      Foot-traffic data shows 9:30am–11am, right after opening, is calmest on
-      weekdays and Saturdays. On Sundays, when the basilica opens later at
-      12:30pm, arriving right at opening is your best bet. Avoid weekend
-      afternoons between 1pm and 5pm, when it's busiest.
+    a: Foot-traffic data shows 9:30am–11am, right after opening, is calmest on weekdays and Saturdays. On Sundays, when the basilica opens later at 12:30pm, arriving right at opening is your best bet. Avoid weekend afternoons between 1pm and 5pm, when it's busiest.
   - q: What are the opening hours?
-    a: >-
-      Monday to Saturday it's open 9:30am–5:30pm; Sunday hours are shorter,
-      12:30–5:45pm, due to morning services. Always check the official schedule
-      before visiting, as hours can shift around holidays.
+    a: Monday to Saturday it's open 9:30am–5:30pm; Sunday hours are shorter, 12:30–5:45pm, due to morning services. Always check the official schedule before visiting, as hours can shift around holidays.
   - q: How do I get to Santa Croce from the train station?
-    a: >-
-      From Firenze Santa Maria Novella it's about a 20–25 minute walk east
-      through the historic center, or a short bus/taxi ride. On foot from the
-      Duomo, it's roughly 10–15 minutes.
+    a: From Firenze Santa Maria Novella it's about a 20–25 minute walk east through the historic center, or a short bus/taxi ride. On foot from the Duomo, it's roughly 10–15 minutes.
   - q: Is Santa Croce worth it if I've already seen the Duomo and Uffizi?
-    a: >-
-      Yes — it holds a different draw: the tombs of Michelangelo, Galileo, and
-      Machiavelli, plus Giotto's frescoes and Brunelleschi's Pazzi Chapel, none
-      of which overlap with those other sights.
+    a: 'Yes, it holds a different draw: the tombs of Michelangelo, Galileo, and Machiavelli, plus Giotto''s frescoes and Brunelleschi''s Pazzi Chapel, none of which overlap with those other sights.'
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-03'

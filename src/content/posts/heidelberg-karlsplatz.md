@@ -1,9 +1,6 @@
 ---
 title: 'Karlsplatz: Heidelberg Travel Guide (4.6★)'
-description: >-
-  Karlsplatz is an open square at the eastern end of Hauptstraße in Heidelberg's
-  Altstadt, directly below Heidelberg Castle. 4.6★ (1,487 reviews) — what
-  visitors say, hours, and tips.
+description: Karlsplatz is an open square at the eastern end of Hauptstraße in Heidelberg's Altstadt, directly below Heidelberg Castle. 4.6★ (1,487 reviews). What visitors say, hours, and tips.
 country: Germany
 region: Heidelberg
 category: hidden-gem

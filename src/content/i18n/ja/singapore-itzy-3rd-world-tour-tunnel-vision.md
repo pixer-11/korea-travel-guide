@@ -1,7 +1,7 @@
 ---
 lang: ja
 slug: singapore-itzy-3rd-world-tour-tunnel-vision
-srcHash: '0b099d531127'
+srcHash: '5fd1439535e9'
 title: ITZY 3rd World Tour <TUNNEL VISION>シンガポール公演：日程・チケット・会場
 description: ITZYの3rdワールドツアー「TUNNEL VISION」のシンガポール公演は、2026年9月30日の予定でした。前回の来訪以来、久しぶりのシンガポール公演となるはずでした。
 quickAnswer: ITZYの3rdワールドツアー「TUNNEL VISION」は、2026年9月30日にシンガポールで公演する予定でした。前回のシンガポール公演以来、初めての再訪となるステージでした。

@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: ulaanbaatar-manzushir-monastery
-srcHash: 'ca65c3006150'
+srcHash: 'ea880650fafa'
 title: 曼珠什里寺：乌兰巴托旅行指南（4.6★）
 description: 曼珠什里寺（Manzushir Monastery）是一座始建于18世纪的佛寺遗址，位于博格达汗山（Bogd Khan Uul）南坡，从宗莫德（Zuunmod）开车上山只需片刻，距乌兰巴托市中心约45公里。评分4.6★（467条评价），这里汇总了游客评价、开放时间和实用贴士。
 quickAnswer: 曼珠什里寺（Manzushir Monastery）坐落在博格达汗山（Bogd Khan Uul）南坡，是一处18世纪佛寺的遗址。从宗莫德（Zuunmod）开车上山很快就到，距乌兰巴托市中心约45公里。建议留出半天：先参观小型博物馆和那口青铜大锅，再登上遗址上方去看岩画。这里的游客比市内各大寺庙少得多，就算是夏季周末也很少觉得拥挤。

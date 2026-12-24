@@ -1,9 +1,6 @@
 ---
 title: 'Plaza de Armas: Arequipa Travel Guide (4.7★)'
-description: >-
-  Plaza de Armas is the main square of Arequipa's historic centre: arcaded white
-  stone on three sides and the Basilica Cathedral filling the whole fourth. 4.7★
-  (52,593 reviews) — what visitors say, hours, and tips.
+description: 'Plaza de Armas is the main square of Arequipa''s historic centre: arcaded white stone on three sides and the Basilica Cathedral filling the whole fourth. 4.7★ (52,593 reviews). What visitors say, hours, and tips.'
 country: Peru
 region: Arequipa
 category: attraction

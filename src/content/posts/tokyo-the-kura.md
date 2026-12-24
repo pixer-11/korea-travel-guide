@@ -1,6 +1,6 @@
 ---
 title: 'The Kura: Tokyo Travel Guide'
-description: 'The Kura in Tokyo, Japan — a new/trending spot: what it is, where it is, and how to visit.'
+description: The Kura is a Japanese-inspired music bar in Tokyo that opened August 1, 2026, mixing Japanese design cues with American R&B, soul and hip-hop through alternating DJ nights and low-key bar evenings.
 country: Japan
 region: Tokyo
 category: trendy

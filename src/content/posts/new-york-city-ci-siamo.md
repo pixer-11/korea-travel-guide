@@ -44,12 +44,7 @@ place:
 tags:
   - new york
   - new & trending
-quickAnswer: >-
-  Ci Siamo is a modern Italian restaurant from Danny Meyer's Union Square
-  Hospitality Group in Manhattan's Hudson Yards/Manhattan West area, best known
-  for its Rigatoni Alla Gricia. It topped Yelp's 2026 Top 100 Places to Eat in
-  the U.S., so reservations are the single hardest part of the visit — book as
-  far ahead as the platform allows and reconfirm hours before you go.
+quickAnswer: Ci Siamo is a modern Italian restaurant from Danny Meyer's Union Square Hospitality Group in Manhattan's Hudson Yards/Manhattan West area, best known for its Rigatoni Alla Gricia. It topped Yelp's 2026 Top 100 Places to Eat in the U.S., so reservations are the single hardest part of the visit. Book as far ahead as the platform allows and reconfirm hours before you go.
 faq:
   - q: How do I get a reservation at Ci Siamo?
     a: >-

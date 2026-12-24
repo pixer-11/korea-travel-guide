@@ -1,10 +1,6 @@
 ---
 title: 'Museo Amparo: Puebla Travel Guide (4.8★)'
-description: >-
-  Museo Amparo sits at Calle 2 Sur 708 in Puebla's Centro, two blocks south of
-  the Zócalo, and holds over 3,500 pieces running from pre-Columbian sculpture
-  to viceregal painting and contemporary art. 4.8★ (11,564 reviews) — what
-  visitors say, hours, and tips.
+description: Museo Amparo sits at Calle 2 Sur 708 in Puebla's Centro, two blocks south of the Zócalo, and holds over 3,500 pieces running from pre-Columbian sculpture to viceregal painting and contemporary art. 4.8★ (11,564 reviews). What visitors say, hours, and tips.
 country: Mexico
 region: Puebla
 category: attraction

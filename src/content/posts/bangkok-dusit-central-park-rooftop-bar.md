@@ -1,6 +1,6 @@
 ---
 title: 'Dusit Central Park rooftop bar: Bangkok Travel Guide'
-description: 'Dusit Central Park rooftop bar in Bangkok, Thailand — a new/trending spot: what it is, where it is, and how to visit.'
+description: Dusit Central Park's rooftop bar sits on the 44th floor of the newly opened Dusit Central Park complex on Silom/Rama IV, giving 360-degree views over Lumpini Park and the Bangkok skyline.
 country: Thailand
 region: Bangkok
 category: trendy
@@ -9,7 +9,7 @@ gallery: []
 tags:
   - bangkok
   - new & trending
-quickAnswer: Dusit Central Park's rooftop bar sits on the 44th floor of the newly opened Dusit Central Park complex on Silom/Rama IV, giving 360-degree views over Lumpini Park and the Bangkok skyline. It's split into four zones — Main Hall, Living Room, Terrace, and a hidden speakeasy called the Whispering Room — so arrive early and confirm reservations, since hours and booking policies are still settling in as a new opening.
+quickAnswer: Dusit Central Park's rooftop bar sits on the 44th floor of the newly opened Dusit Central Park complex on Silom/Rama IV, giving 360-degree views over Lumpini Park and the Bangkok skyline. It's split into four zones (Main Hall, Living Room, Terrace, and a hidden speakeasy called the Whispering Room), so arrive early and confirm reservations, since hours and booking policies are still settling in as a new opening.
 faq:
   - q: How do I get to Dusit Central Park's rooftop bar?
     a: Take the MRT to Lumphini station and walk to the corner of Silom and Rama IV, where Dusit Central Park now stands on the former Dusit Thani hotel site. Confirm the tower entrance and elevator access with the venue first, as it's a very new building.

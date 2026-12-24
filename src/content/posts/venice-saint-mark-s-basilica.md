@@ -1,10 +1,6 @@
 ---
 title: 'Saint Mark''s Basilica: Venice Travel Guide (4.7★)'
-description: >-
-  Saint Mark's Basilica, on the eastern side of Piazza San Marco, is Venice's
-  great Byzantine cathedral — five domes, a facade of looted marble and bronze,
-  and an interior sheathed in gold mosaic. 4.7★ (31,003 reviews) — what visitors
-  say, hours, and tips.
+description: Saint Mark's Basilica, on the eastern side of Piazza San Marco, is Venice's great Byzantine cathedral — five domes, a facade of looted marble and bronze, and an interior sheathed in gold mosaic. 4.7★ (31,003 reviews). What visitors say, hours, and tips.
 country: Italy
 region: Venice
 category: attraction
@@ -72,30 +68,15 @@ quickAnswer: >-
   Loggia dei Cavalli, the Pala d'Oro, and the Treasury.
 faq:
   - q: Do I need to pay to enter Saint Mark's Basilica?
-    a: >-
-      The main church is free to enter, but the Pala d'Oro (golden altar
-      screen), the Treasury, and the Museo di San Marco with access to the
-      Loggia dei Cavalli each carry a small separate fee.
+    a: The main church is free to enter, but the Pala d'Oro (golden altar screen), the Treasury, and the Museo di San Marco with access to the Loggia dei Cavalli each carry a small separate fee.
   - q: When is the quietest time to visit?
-    a: >-
-      Foot-traffic forecasts show the calmest window is 4pm–5pm every day (the
-      basilica opens only at 2pm on Sundays); the stretch to avoid is 12pm–3pm
-      on weekdays and Saturdays, and 2pm–3pm on Sundays, when the piazza fills
-      with tour groups.
+    a: Foot-traffic forecasts show the calmest window is 4pm–5pm every day (the basilica opens only at 2pm on Sundays); the stretch to avoid is 12pm–3pm on weekdays and Saturdays, and 2pm–3pm on Sundays, when the piazza fills with tour groups.
   - q: How do I get to the basilica without a metro?
-    a: >-
-      Venice has no metro — take vaporetto lines 1 or 2 to San Marco-Vallaresso
-      or San Zaccaria, both a short walk away, or walk about 15-20 minutes from
-      the Rialto Bridge through the Mercerie.
+    a: Venice has no metro. Take vaporetto lines 1 or 2 to San Marco-Vallaresso or San Zaccaria, both a short walk away, or walk about 15-20 minutes from the Rialto Bridge through the Mercerie.
   - q: How long should I plan to spend inside?
-    a: >-
-      About 45 minutes for the church alone, or up to 90 minutes if you add the
-      Pala d'Oro, Treasury, and the Loggia dei Cavalli museum.
+    a: About 45 minutes for the church alone, or up to 90 minutes if you add the Pala d'Oro, Treasury, and the Loggia dei Cavalli museum.
   - q: Is there a dress code?
-    a: >-
-      Yes — shoulders and knees must be covered for both men and women, and
-      visitors in shorts, sleeveless tops, or low necklines are turned away at
-      the door regardless of the weather.
+    a: Yes, shoulders and knees must be covered for both men and women, and visitors in shorts, sleeveless tops, or low necklines are turned away at the door regardless of the weather.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-20'

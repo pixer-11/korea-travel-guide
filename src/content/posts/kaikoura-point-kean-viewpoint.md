@@ -1,6 +1,6 @@
 ---
 title: "Point Kean Viewpoint: Kaikoura Travel Guide (4.7★)"
-description: "Point Kean Viewpoint sits at the very end of Fyffe Quay on the Kaikōura Peninsula, about 4km from Kaikōura town. 4.7★ (1,373 reviews) — what visitors say, hours, and tips."
+description: Point Kean Viewpoint sits at the very end of Fyffe Quay on the Kaikōura Peninsula, about 4km from Kaikōura town. 4.7★ (1,373 reviews). What visitors say, hours, and tips.
 country: "New Zealand"
 region: "Kaikoura"
 category: "attraction"

@@ -48,31 +48,15 @@ quickAnswer: >-
   nearby Changi Beach or a ferry to Pulau Ubin.
 faq:
   - q: How do I get to Changi Village Hawker Centre without a car?
-    a: >-
-      Take the East-West MRT Line to Tanah Merah or Pasir Ris station, then
-      transfer to a bus heading to Changi Village bus interchange, which sits
-      right next to the hawker centre. A taxi or ride-hail from Changi Airport
-      takes about 15–20 minutes.
+    a: Take the East-West MRT Line to Tanah Merah or Pasir Ris station, then transfer to a bus heading to Changi Village bus interchange, which sits right next to the hawker centre. A taxi or ride-hail from Changi Airport takes about 15–20 minutes.
   - q: What should I order first?
-    a: >-
-      Start with the nasi lemak — coconut rice, sambal, fried egg, anchovies,
-      and cucumber — then add satay and fried banana fritters if you have room.
-      These three are the stalls people specifically travel here for.
+    a: Start with the nasi lemak (coconut rice, sambal, fried egg, anchovies, and cucumber), then add satay and fried banana fritters if you have room. These three are the stalls people specifically travel here for.
   - q: When is it least crowded?
-    a: >-
-      Weekday mornings or the mid-afternoon lull (around 10am or 3pm) are
-      quieter than the 12–2pm lunch rush and weekend crowds, when day-trippers
-      heading to Changi Beach or Pulau Ubin pack the tables.
+    a: Weekday mornings or the mid-afternoon lull (around 10am or 3pm) are quieter than the 12–2pm lunch rush and weekend crowds, when day-trippers heading to Changi Beach or Pulau Ubin pack the tables.
   - q: How much does a meal cost?
-    a: >-
-      It's a budget-friendly hawker centre (low price level), with most plates
-      and skewers priced cheaply in cash — expect to pay per dish at the stall
-      counter rather than get a bill at the table.
+    a: It's a budget-friendly hawker centre (low price level), with most plates and skewers priced cheaply in cash. Expect to pay per dish at the stall counter rather than get a bill at the table.
   - q: What else can I do nearby?
-    a: >-
-      Changi Beach Park is a short walk away, and the ferry terminal for Pulau
-      Ubin, a quieter island good for cycling, is close by — both pair naturally
-      with a meal here.
+    a: Changi Beach Park is a short walk away, and the ferry terminal for Pulau Ubin, a quieter island good for cycling, is close by — both pair naturally with a meal here.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-19'

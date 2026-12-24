@@ -1,6 +1,6 @@
 ---
 title: "Tamsui Old Street: Taipei Travel Guide (4.4★)"
-description: "Tamsui Old Street is a compact pedestrian strip of snack stalls, shops and street performers in Tamsui District, New Taipei City, a short walk from Tamsui MRT Station at the end of the red Tamsui-Xinyi Line. 4.4★ (34,433 reviews) — what visitors say, hours, and tips."
+description: Tamsui Old Street is a compact pedestrian strip of snack stalls, shops and street performers in Tamsui District, New Taipei City, a short walk from Tamsui MRT Station at the end of the red Tamsui-Xinyi Line. 4.4★ (34,433 reviews). What visitors say, hours, and tips.
 country: "Taiwan"
 region: "Taipei"
 category: "hidden-gem"

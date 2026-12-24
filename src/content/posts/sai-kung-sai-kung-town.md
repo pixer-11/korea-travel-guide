@@ -1,9 +1,6 @@
 ---
 title: 'Sai Kung Town: Travel Guide (4.4★)'
-description: >-
-  Sai Kung Town is a former fishing village on Hong Kong's east coast, now a
-  promenade of seafood restaurants, sampan piers and gateway trails into Sai
-  Kung Country Park. 4.4★ (120 reviews) — what visitors say, hours, and tips.
+description: Sai Kung Town is a former fishing village on Hong Kong's east coast, now a promenade of seafood restaurants, sampan piers and gateway trails into Sai Kung Country Park. 4.4★ (120 reviews). What visitors say, hours, and tips.
 country: Hong Kong
 region: Sai Kung
 category: hidden-gem
@@ -76,28 +73,15 @@ quickAnswer: >-
   or beach trip out to the peninsula.
 faq:
   - q: How do I get to Sai Kung Town without a car?
-    a: >-
-      Take green minibus 1A or 1 from Diamond Hill or Choi Hung MTR stations —
-      it's about 20-25 minutes and drops you near the town centre and pier.
+    a: Take green minibus 1A or 1 from Diamond Hill or Choi Hung MTR stations. It's about 20-25 minutes and drops you near the town centre and pier.
   - q: What's the quietest time to visit?
-    a: >-
-      On weekdays the forecast flags no standout quiet hour, so come before 5pm,
-      when the evening rush starts. Weekends get busy from 9am to 2pm and again
-      from 5pm, with day-trippers heading to the beaches.
+    a: On weekdays the forecast flags no standout quiet hour, so come before 5pm, when the evening rush starts. Weekends get busy from 9am to 2pm and again from 5pm, with day-trippers heading to the beaches.
   - q: How long should I spend in Sai Kung Town?
-    a: >-
-      Budget 2-3 hours for the waterfront, market and a seafood meal, or a half
-      day if you're combining it with a sampan ride or a hike into Sai Kung
-      Country Park.
+    a: Budget 2-3 hours for the waterfront, market and a seafood meal, or a half day if you're combining it with a sampan ride or a hike into Sai Kung Country Park.
   - q: Is Sai Kung Town good for a day trip with kids?
-    a: >-
-      Yes — the pier, sampans and seafood tanks are visually engaging for kids,
-      and short boat rides to nearby beaches like Hap Mun Bay are an easy
-      add-on.
+    a: Yes, the pier, sampans and seafood tanks are visually engaging for kids, and short boat rides to nearby beaches like Hap Mun Bay are an easy add-on.
   - q: Do I need cash?
-    a: >-
-      Cash is still preferred at market stalls and smaller sampan sellers,
-      though most sit-down restaurants now accept cards or mobile payment.
+    a: Cash is still preferred at market stalls and smaller sampan sellers, though most sit-down restaurants now accept cards or mobile payment.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-13'

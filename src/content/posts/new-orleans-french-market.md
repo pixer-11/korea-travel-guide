@@ -1,10 +1,6 @@
 ---
 title: 'French Market: New Orleans Travel Guide (4.5★)'
-description: >-
-  The French Market is a six-block open-air bazaar along N Peters St in the
-  French Quarter, open daily 10am–6pm, mixing a covered flea market of jewelry,
-  art, and souvenirs with food stalls selling pralines, hot sauce, and
-  muffulettas. 4.5★ (17,636 reviews) — what visitors say, hours, and tips.
+description: The French Market is a six-block open-air bazaar along N Peters St in the French Quarter, open daily 10am–6pm, mixing a covered flea market of jewelry, art, and souvenirs with food stalls selling pralines, hot sauce, and muffulettas. 4.5★ (17,636 reviews). What visitors say, hours, and tips.
 country: United States
 region: New Orleans
 category: hidden-gem
@@ -54,28 +50,15 @@ quickAnswer: >-
   more if you linger over food.
 faq:
   - q: What are the French Market's hours?
-    a: >-
-      It's open daily from 10:00 AM to 6:00 PM, seven days a week, with no
-      variation by day currently listed — plan your visit inside that window.
+    a: It's open daily from 10:00 AM to 6:00 PM, seven days a week, with no variation by day currently listed. Plan your visit inside that window.
   - q: Is the French Market free to visit?
-    a: >-
-      Yes, there's no admission charge — it's an open public market, so you only
-      pay for what you eat or buy.
+    a: Yes, there's no admission charge. It's an open public market, so you only pay for what you eat or buy.
   - q: When is the quietest time to go?
-    a: >-
-      Right around opening (10am) on a weekday is calmest; afternoons and
-      weekends draw the biggest crowds, especially once tour groups arrive after
-      lunch.
+    a: Right around opening (10am) on a weekday is calmest; afternoons and weekends draw the biggest crowds, especially once tour groups arrive after lunch.
   - q: How do I get there without a car?
-    a: >-
-      It's a short walk from anywhere in the French Quarter, or take the RTA
-      Riverfront streetcar, which stops within a couple of blocks along the
-      levee.
+    a: It's a short walk from anywhere in the French Quarter, or take the RTA Riverfront streetcar, which stops within a couple of blocks along the levee.
   - q: How much time should I budget?
-    a: >-
-      45–90 minutes covers a solid walk-through of both the craft/flea stalls
-      and the food vendors; add extra time if you plan to sit down for beignets
-      at Café du Monde.
+    a: 45–90 minutes covers a solid walk-through of both the craft/flea stalls and the food vendors; add extra time if you plan to sit down for beignets at Café du Monde.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-23'

@@ -1,6 +1,6 @@
 ---
 title: "The Little Apple Bookshop: York Travel Guide (4.8★)"
-description: "The Little Apple Bookshop is a small independent bookshop at 13 High Petergate in central York, a few minutes' walk from York Minster and Bootham Bar. 4.8★ (195 reviews) — what visitors say, hours, and tips."
+description: The Little Apple Bookshop is a small independent bookshop at 13 High Petergate in central York, a few minutes' walk from York Minster and Bootham Bar. 4.8★ (195 reviews). What visitors say, hours, and tips.
 country: "United Kingdom"
 region: "York"
 category: "hidden-gem"

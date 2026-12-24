@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: alanya-alanya-castle
-srcHash: '7d596f45882e'
+srcHash: '168a259d59f1'
 title: 'Castillo de Alanya: Guía de viaje (4,7★)'
 description: El Castillo de Alanya abre todos los días de 8:00 a 20:30, y con más de 32.000 reseñas y una puntuación de 4,7, es uno de los lugares más visitados de la Riviera turca, no un rincón escondido.
 quickAnswer: El Castillo de Alanya abre todos los días de 8:00 a 20:30, y con más de 32.000 reseñas y una puntuación de 4,7, es uno de los lugares más visitados de la Riviera turca, no un rincón escondido. Conviene llegar justo a las 8:00 o en las dos últimas horas antes del cierre para esquivar los autobuses turísticos, y hay que reservar al menos medio día, ya que las murallas se extienden casi 6,5 km a lo largo de la península. Es recomendable calzar zapatos adecuados, porque los caminos empedrados del interior son empinados e irregulares.

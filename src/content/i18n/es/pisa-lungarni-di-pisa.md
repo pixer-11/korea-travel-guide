@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: pisa-lungarni-di-pisa
-srcHash: '3944e89dde55'
+srcHash: '3aea3b826ce9'
 title: 'Lungarni de Pisa: guía de viaje (4.7★)'
 description: Los Lungarni de Pisa son las calles que bordean las dos orillas del Arno a su paso por el centro de Pisa. En su punto medio se encuentra el Ponte di Mezzo, a unos 15 minutos a pie de la estación de Pisa Centrale. Con una valoración de 4.7★ (1,295 reseñas), aquí encontrará la opinión de los visitantes, los horarios y consejos prácticos.
 quickAnswer: Los Lungarni de Pisa son las calles ribereñas que acompañan al Arno por ambas orillas en pleno centro de Pisa. Tienen su punto medio en el Ponte di Mezzo, a unos 15 minutos a pie de la estación de Pisa Centrale. Pueden recorrerse gratis a cualquier hora del día o de la noche. Lo ideal es pasear entre semana, desde media tarde hasta el anochecer, ya que según las previsiones la mayor afluencia se concentra los fines de semana de 5pm a 11pm.

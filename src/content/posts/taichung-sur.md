@@ -1,6 +1,6 @@
 ---
 title: 'Sur: Taichung Travel Guide'
-description: 'Sur in Taichung, Taiwan — a new/trending spot: what it is, where it is, and how to visit.'
+description: Sur is a sustainability-focused restaurant in Taichung, Taiwan, newly awarded a MICHELIN Green Star in the 2026 guide for its environmental approach to fine dining.
 country: Taiwan
 region: Taichung
 category: hidden-gem

@@ -1,6 +1,6 @@
 ---
 title: 'EMIRHAN: Where to Eat in Samarkand'
-description: 'EMIRHAN in Samarkand, Uzbekistan — a new/trending spot: what it is, where it is, and how to visit.'
+description: EMIRHAN is a rooftop Uzbek restaurant in Samarkand known for panoramic views over the city's historic mosques and madrasas by day and an illuminated skyline at night.
 country: Uzbekistan
 region: Samarkand
 category: restaurant
@@ -17,7 +17,7 @@ faq:
   - q: Do I need a reservation?
     a: As a trending rooftop restaurant, tables can fill quickly, especially around sunset, so it's worth booking ahead or confirming availability the same day.
   - q: What kind of food does EMIRHAN serve?
-    a: It focuses on Uzbek cuisine, though exact dishes and prices aren't fixed here since menus at newer restaurants can shift — ask staff for current recommendations.
+    a: It focuses on Uzbek cuisine, though exact dishes and prices aren't fixed here since menus at newer restaurants can shift. Ask staff for current recommendations.
   - q: How do I get there?
     a: Most visitors arrive on foot or by short taxi from the Registan area; confirm the exact address with your hotel or a taxi app beforehand.
 aiGenerated: true

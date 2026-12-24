@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: purmamarca-paseo-de-los-colorados
-srcHash: 'bd870825d5c4'
+srcHash: '3e4e2a7a2583'
 title: 普尔马马尔卡红岩步道（Paseo de los Colorados）旅行指南（4.7★）
 description: 红岩步道位于阿根廷胡胡伊省普尔马马尔卡村边，是一条全长约3公里的土路环线，沿途尽是铁锈红色的岩层。4.7★（210条评价），游客评价、开放时间和实用贴士都在这里。
 quickAnswer: 红岩步道（Paseo de los Colorados）位于阿根廷胡胡伊省普尔马马尔卡（Purmamarca）村边，是一条约3公里长的土路环线，两旁是铁锈红色的岩层。从村里街道出发，步行一圈大约需要一个到一个半小时。清晨或傍晚去最好：太阳低垂，岩石红得更浓；海拔2,300米处的暑热也没那么难熬。

@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: labuan-bajo-puncak-waringin
-srcHash: '928972cff8c3'
+srcHash: '15628260d2f2'
 title: 纳闽巴霍旅行指南：Puncak Waringin观景台（4.6★）
 description: Puncak Waringin是纳闽巴霍港口上方的山顶观景台。站在这里向西望去，泊船点点，群岛一直延伸到科莫多国家公园方向。评分4.6★（1,452条评价），本文汇总游客评价、开放时间和实用贴士。
 quickAnswer: Puncak Waringin是纳闽巴霍港口上方的山顶观景台。站在这里向西望去，海湾里泊满船只，群岛一直延伸到科莫多国家公园方向。日落是这里最大的看点，但周末傍晚5点–11点人最多。想要宽敞的位置和清透的晨光，不妨选周末早上7点–中午12点前往。

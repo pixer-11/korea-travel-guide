@@ -1,10 +1,6 @@
 ---
 title: 'Pinang Peranakan Mansion: Penang Travel Guide (4.5★)'
-description: >-
-  Pinang Peranakan Mansion in Georgetown is open daily 9:30am–5:30pm, and it's
-  the best way to see a 19th-century Baba Nyonya merchant's home crammed with
-  carved teak, mother-of-pearl inlay and antiques. 4.5★ (6,594 reviews) — what
-  visitors say, hours, and tips.
+description: Pinang Peranakan Mansion in Georgetown is open daily 9:30am–5:30pm, and it's the best way to see a 19th-century Baba Nyonya merchant's home crammed with carved teak, mother-of-pearl inlay and antiques. 4.5★ (6,594 reviews). What visitors say, hours, and tips.
 country: Malaysia
 region: Penang
 category: attraction

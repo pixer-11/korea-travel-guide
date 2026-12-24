@@ -21,7 +21,7 @@ faq:
   - q: Where can I check ticket prices and showtimes?
     a: Ticket prices, door times and start times were not part of the tour announcement. Tickets for Proscenium shows are sold through the ticketing platforms tied to the promoter.
   - q: Is there somewhere to eat nearby before the show?
-    a: Yes — Power Plant Mall sits right next to the Proscenium within Rockwell Center and has a wide range of restaurants and cafés for a pre- or post-show meal.
+    a: Yes, Power Plant Mall sits right next to the Proscenium within Rockwell Center and has a wide range of restaurants and cafés for a pre- or post-show meal.
 aiGenerated: true
 eventRecurring: false
 photoless: true

@@ -1,6 +1,6 @@
 ---
 title: 'Seomun Market: Daegu Travel Guide (4.2★)'
-description: Seomun Market in Jung-gu, Daegu, is the city's largest traditional market, a maze of covered daytime stalls and a separate night market food alley. 4.2★ (18,645 reviews) — what visitors say, hours, and tips.
+description: Seomun Market in Jung-gu, Daegu, is the city's largest traditional market, a maze of covered daytime stalls and a separate night market food alley. 4.2★ (18,645 reviews). What visitors say, hours, and tips.
 country: South Korea
 region: Daegu
 category: hidden-gem

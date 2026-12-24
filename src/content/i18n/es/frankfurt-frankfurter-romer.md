@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: frankfurt-frankfurter-romer
-srcHash: 'c618cfe827f4'
+srcHash: 'f9913be514c5'
 title: 'Frankfurter Römer: guía de viaje de Fráncfort (4.7★)'
 description: El Römer es el ayuntamiento medieval de Fráncfort. Se alza en la plaza del Römerberg, en pleno casco antiguo (Innenstadt, Altstadt), a dos minutos a pie de la estación de metro Dom/Römer (U4, U5). Tiene una valoración de 4.7★ (4,341 reseñas); aquí encontrará las opiniones de los visitantes, los horarios y algunos consejos.
 quickAnswer: El Römer es el ayuntamiento medieval de Fráncfort. Se encuentra en la plaza del Römerberg, en el casco antiguo (Innenstadt, Altstadt), y desde la estación de metro Dom/Römer (U4, U5) se llega a pie en dos minutos. Contemplar la fachada y la plaza es gratis y se puede hacer a cualquier hora del día o de la noche. Entre semana, la franja más tranquila va de 7am a 8am. Los fines de semana, en cambio, la mayor afluencia se concentra de 11am a 11pm, así que le conviene madrugar.

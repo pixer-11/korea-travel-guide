@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: tagaytay-taal-volcano-view
-srcHash: 'edf00297d4e3'
+srcHash: '4747105b9c9c'
 title: 塔阿尔火山观景点：大雅台旅行指南（4.7★）
 description: 塔阿尔火山观景点位于Kaybagal South，就在大雅台—纳苏格布公路（Tagaytay-Nasugbu Highway）路边。这里避开了山脊上几处主要观景台的人潮，塔阿尔火山和火山口湖的全貌一览无余。评分4.7★（121条评价），本文汇总游客评价、开放时间与实用贴士。
 quickAnswer: 塔阿尔火山观景点位于Kaybagal South，就在大雅台—纳苏格布公路（Tagaytay-Nasugbu Highway）路边。这里没有山脊上几处主要观景台那样的人潮，塔阿尔火山和火山口湖的景致毫无遮挡。评价人数不多，但个个是忠实拥趸，打出了4.8的评分。这里不必专程安排一整段行程，停留20-30分钟最为合适。建议清晨前往，赶在云层涌上火山口之前看到晴朗的天空。

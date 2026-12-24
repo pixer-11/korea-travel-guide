@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: playa-del-carmen-xcaret-park
-srcHash: '9037342bd276'
+srcHash: 'fbc3f034ee2f'
 title: Xcaret 公园：普拉亚德尔卡门旅行指南（4.8★）
 description: Xcaret 公园位于普拉亚德尔卡门（Playa del Carmen）以南的海岸上，从坎昆沿 307 号公路驾车南下约一小时可达。4.8★（118,472 条评价），游客口碑、开放时间与实用贴士一览。
 quickAnswer: Xcaret 公园坐落在普拉亚德尔卡门（Playa del Carmen）以南不远的海岸边，从坎昆沿 307 号公路开车过去约一小时。公园每天早上8:30至晚上10:00开放，最好留出一整天：开园就进场，上午先漂流地下河，晚上再留下来看演出。出发前记得网上订票，防晒霜只能带可生物降解的。

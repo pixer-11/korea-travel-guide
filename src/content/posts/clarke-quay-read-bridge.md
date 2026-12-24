@@ -1,6 +1,6 @@
 ---
 title: "Read Bridge: Clarke Quay Travel Guide (4.5★)"
-description: "Read Bridge in Clarke Quay, Singapore, is a 19th-century pedestrian bridge over the Singapore River. 4.5★ (318 reviews) — what visitors say, hours, and tips."
+description: Read Bridge in Clarke Quay, Singapore, is a 19th-century pedestrian bridge over the Singapore River. 4.5★ (318 reviews). What visitors say, hours, and tips.
 country: "Singapore"
 region: "Clarke Quay"
 category: "attraction"

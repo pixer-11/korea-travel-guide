@@ -1,6 +1,6 @@
 ---
 title: "Todd Mall Markets: Alice Springs Travel Guide (4.1★)"
-description: "Todd Mall Markets is a Sunday-morning street market on Alice Springs' pedestrian Todd Mall, currently set up on the Council Lawns while it sits in a temporary location. 4.1★ (110 reviews) — what visitors say, hours, and tips."
+description: Todd Mall Markets is a Sunday-morning street market on Alice Springs' pedestrian Todd Mall, currently set up on the Council Lawns while it sits in a temporary location. 4.1★ (110 reviews). What visitors say, hours, and tips.
 country: "Australia"
 region: "Alice Springs"
 category: "hidden-gem"

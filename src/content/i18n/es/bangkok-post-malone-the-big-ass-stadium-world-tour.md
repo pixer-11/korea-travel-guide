@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bangkok-post-malone-the-big-ass-stadium-world-tour
-srcHash: '9e17fe923b4b'
+srcHash: 'fcc3884bdf56'
 title: 'Post Malone: The BIG ASS Stadium World Tour: lo que había que saber (Bangkok)'
 description: La gira The BIG ASS Stadium World Tour de Post Malone tenía previsto pasar por el Estadio Nacional Rajamangala de Bangkok el 22 de septiembre de 2026, en lo que iba a ser su primer concierto en la ciudad en tres años.
 quickAnswer: La gira The BIG ASS Stadium World Tour de Post Malone tenía prevista una fecha en el Estadio Nacional Rajamangala de Bangkok para el 22 de septiembre de 2026, lo que habría sido su primer concierto en la ciudad en tres años. El estadio se encuentra en la zona de Hua Mak, en el este de Bangkok, a la que se llega mediante el Airport Rail Link y la línea naranja del MRT. En espectáculos de esta magnitud, las puertas suelen abrirse varias horas antes de la actuación principal, aunque los horarios exactos de acceso, las categorías de entradas y los posibles teloneros no se habían detallado con antelación.

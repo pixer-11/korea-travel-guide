@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cusco-vinicunca-rainbow-mountain
-srcHash: 'cfda6ea55695'
+srcHash: '69c0072197ff'
 title: 'Montaña de Siete Colores de Vinicunca: guía de viaje desde Cusco (4.8★)'
 description: En la cordillera de Vilcanota, a unas tres horas en coche al sureste de Cusco, se alza la Montaña de Siete Colores de Vinicunca. Tiene una valoración de 4.8★ (1,913 reseñas). Aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
 quickAnswer: 'La Montaña de Siete Colores de Vinicunca se encuentra en la cordillera de Vilcanota, a unas tres horas por carretera al sureste de Cusco. Se visita en una larga excursión de un día: la salida desde Cusco es antes del amanecer y, al final del trayecto, hay que caminar unos 5 km hasta una cresta que supera ligeramente los 5,000 m. Conviene ir en la estación seca (de mayo a septiembre) y aclimatarse antes en Cusco durante al menos dos días.'

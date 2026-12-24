@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bandung-sudirman-street-day-and-night-market
-srcHash: '353fdeaf0225'
+srcHash: '991db1f2421a'
 title: 'Mercado Diurno y Nocturno de la Calle Sudirman: dónde comer en Bandung'
 description: El Mercado Diurno y Nocturno de la Calle Sudirman (Jl. Sudirman No.107, Karanganyar, Astanaanyar) es un extenso y muy popular patio de comidas en el oeste de Bandung, donde los bocados callejeros chino-indonesios convivan con puestos halal.
 quickAnswer: El Mercado Diurno y Nocturno de la Calle Sudirman (Jl. Sudirman No.107, Karanganyar, Astanaanyar) es un extenso y muy popular patio de comidas en el oeste de Bandung, donde los bocados callejeros chino-indonesios convivan con puestos halal. Conviene ir un día de semana, entre las 17:00 y las 19:00, para evitar la avalancha del fin de semana; conviene llevar efectivo en billetes pequeños y probar un poco de varios puestos en lugar de sentarse a comer un solo plato grande, ya que la idea es ir picando de aquí y de allá. Basta con reservar entre una hora y noventa minutos, y conviene combinar la visita con un paseo previo por las antiguas casas-tienda de Jl. Sudirman.

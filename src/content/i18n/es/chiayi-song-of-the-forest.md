@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: chiayi-song-of-the-forest
-srcHash: '922427d346ce'
+srcHash: '7b0105346ce3'
 title: 'Canción del Bosque (Song of the Forest): guía de viaje de Chiayi (4.2★)'
 description: En la calle Wenhua (Wenhua Road), dentro del distrito Este de la ciudad de Chiayi, se levanta Canción del Bosque (Song of the Forest). Esta obra de arte público exenta es una gran cúpula de traviesas de madera recuperadas, instalada en un pequeño parque ajardinado. Con 4.2★ y 6,076 reseñas, aquí encontrará las opiniones de los visitantes, el horario y algunos consejos.
 quickAnswer: En la calle Wenhua (Wenhua Road), dentro del distrito Este de la ciudad de Chiayi, un pequeño parque ajardinado alberga Canción del Bosque (Song of the Forest). Esta obra de arte público exenta es una gran cúpula de traviesas de madera recuperadas. Según Google, abre actualmente las 24 horas. Los fines de semana hay más afluencia de 8am–12pm y de 4pm–8pm, así que conviene ir entre semana o aprovechar la calma de primera hora de la tarde del sábado o el domingo. Calcule entre 20–40 minutos para la visita.

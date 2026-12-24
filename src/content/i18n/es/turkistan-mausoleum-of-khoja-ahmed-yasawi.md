@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: turkistan-mausoleum-of-khoja-ahmed-yasawi
-srcHash: 'c9e7ddbb7282'
+srcHash: 'd9d85b3873a8'
 title: 'Mausoleo de Hoja Ahmed Yasawi: guía de viaje de Turkestán'
 description: 'En Turkestán (Kazajistán) se alza el Mausoleo de Hoja Ahmed Yasawi, el santuario timúrida inacabado del siglo XIV que guarda los restos de un poeta sufí del siglo XII y que constituye el principal lugar de peregrinación de Asia Central. Valoración de 4.8★ (11,713 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En Turkestán (Kazajistán) se alza el Mausoleo de Hoja Ahmed Yasawi, un santuario timúrida del siglo XIV que nunca llegó a terminarse. Está dedicado a un poeta sufí del siglo XII y es el lugar de peregrinación más importante de Asia Central. Conviene reservar entre 1–2 horas para la visita. Para evitar las aglomeraciones de los fines de semana, que se concentran de 12pm a 7pm, lo ideal es llegar entre las 9am y las 11am si es día laborable, o entre las 9am y las 10am si es fin de semana. Por ahora abre de lunes a sábado de 9am–6pm y el domingo hasta las 8pm, aunque el horario puede variar a lo largo del año.

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cinque-terre-parco-nazionale-delle-cinque-terre
-srcHash: 'f673b7ca6bfb'
+srcHash: '89953f65b084'
 title: 'Parque Nacional de Cinque Terre: Guía de viaje (4,7★)'
 description: 'El Parque Nacional de Cinque Terre está formado por cinco pueblos colgados de los acantilados —Monterosso, Vernazza, Corniglia, Manarola, Riomaggiore— unidos por senderos, trenes y barcos a lo largo de la costa protegida de Liguria. 4,7★ (46.787 opiniones): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Parque Nacional de Cinque Terre está formado por cinco pueblos colgados de los acantilados —Monterosso, Vernazza, Corniglia, Manarola, Riomaggiore— unidos por senderos, trenes y barcos a lo largo de la costa protegida de Liguria. Está abierto las 24 horas, pero para una visita más tranquila conviene ir los fines de semana por la mañana, entre las 7:00 y las 10:00; evita la avalancha de gente de 13:00 a 14:00, de 16:00 a 18:00 y de 21:00 a 23:00 los fines de semana. Dedícale un día completo como mínimo, y dos si quieres realmente recorrer los senderos.
@@ -36,11 +36,11 @@ Una Cinque Terre card (que se vende en las estaciones) cubre el acceso a los sen
 
 Cada pueblo tiene su propia personalidad, y se nota el cambio en cuanto se baja del tren.
 
-- **Monterosso** — el único con una playa de arena de verdad; ideal para darse un baño entre caminatas.
-- **Vernazza** — un pequeño puerto rodeado de casas en tonos pastel, a menudo considerado el más bonito de los cinco.
-- **Corniglia** — encaramado en un acantilado sin frente marítimo, al que se llega por una larga escalera o en autobús lanzadera.
-- **Manarola** — famoso al atardecer, cuando las casas del acantilado se iluminan de color naranja sobre el agua.
-- **Riomaggiore** — el más animado por las noches, con callejones estrechos que se apilan sobre el puerto.
+- **Monterosso**: el único con una playa de arena de verdad; ideal para darse un baño entre caminatas.
+- **Vernazza**: un pequeño puerto rodeado de casas en tonos pastel, a menudo considerado el más bonito de los cinco.
+- **Corniglia**: encaramado en un acantilado sin frente marítimo, al que se llega por una larga escalera o en autobús lanzadera.
+- **Manarola**: famoso al atardecer, cuando las casas del acantilado se iluminan de color naranja sobre el agua.
+- **Riomaggiore**: el más animado por las noches, con callejones estrechos que se apilan sobre el puerto.
 
 El Sentiero Azzurro (Sendero Azul) unía antiguamente los cinco pueblos a lo largo de los acantilados; algunos tramos siguen cerrados tras desprendimientos, así que conviene consultar el estado actual del sendero antes de salir. El tramo entre Manarola y Riomaggiore, conocido como Via dell'Amore, es el más suave y suele ser el primero en reabrir tras los cierres por mantenimiento.
 

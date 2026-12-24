@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: matamata-kaimai-mamaku-lookout
-srcHash: '08e364427c9b'
+srcHash: '839687fb3dcd'
 title: 凯迈-马马库观景台：玛塔玛塔旅行指南（4.5★）
 description: 凯迈-马马库观景台（Kaimai Mamaku Lookout）位于下凯迈（Lower Kaimai）3159 State Highway 29，是一处免费的路边观景点，地处分隔玛塔玛塔与陶朗加的山脉丰盛湾一侧。评分4.5★（334条评价），本文汇总游客评价、开放时间和实用贴士。
 quickAnswer: 凯迈-马马库观景台（Kaimai Mamaku Lookout）是一处免费的路边观景点，地址为3159 State Highway 29, Lower Kaimai，位于分隔玛塔玛塔与陶朗加的山脉丰盛湾一侧。翻越凯迈山脉途中，在这里停留10至20分钟正合适，目前显示为24小时开放。周末上午10点至晚上9点通常人多，若想在护栏边多些空间，建议工作日前往，或周末上午10点前到达。

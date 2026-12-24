@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: tbilisi-bridge-of-love
-srcHash: '65117682ffae'
+srcHash: '936d138a2c52'
 title: 第比利斯爱情桥（Bridge Of Love）旅行指南（4.5★）
 description: 爱情桥位于第比利斯老城的阿巴诺图巴尼硫磺浴场区，地址31 Abano St。评分4.5★（565条评价），本文汇总游客评价、开放时间与实用建议。
 quickAnswer: 爱情桥位于第比利斯老城的阿巴诺图巴尼（Abanotubani）硫磺浴场区，地址是31 Abano St。这是一座横跨溪流的小步行桥，桥下的溪水流经列格夫塔赫维峡谷（Leghvtakhevi）。谷歌地图目前显示其24小时开放，逛完只需15–20分钟。最好把它和浴场、峡谷瀑布以及登纳里卡拉要塞的步行路线串在一起游览。

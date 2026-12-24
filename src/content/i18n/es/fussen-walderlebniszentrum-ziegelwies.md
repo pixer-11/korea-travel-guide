@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: fussen-walderlebniszentrum-ziegelwies
-srcHash: '78836373ee16'
+srcHash: 'c780aca1fca1'
 title: 'Walderlebniszentrum Ziegelwies: guía de viaje de Füssen (4.7★)'
 description: A orillas del río Lech y justo en la frontera entre Baviera y el Tirol, el Walderlebniszentrum Ziegelwies de Füssen es un centro de educación forestal con una valoración de 4.7★ (4,682 reseñas). Opiniones de los visitantes, horarios y consejos.
 quickAnswer: El Walderlebniszentrum Ziegelwies es un centro de educación forestal de Füssen situado junto al río Lech, en plena frontera entre Baviera y el Tirol. Cuenta con una exposición, senderos de aventura y el Baumkronenweg, una pasarela entre las copas de los árboles que se adentra en Austria. Según la información publicada, el recinto abre todos los días de 9:00 AM a 7:30 PM. Conviene reservarle entre dos y tres horas y combinar la visita con la cascada del Lechfall, a poca distancia a pie.

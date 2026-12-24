@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: telavi-gombori-pass
-srcHash: '8938e15a93f5'
+srcHash: '31693b232999'
 title: 'Paso de Gombori: guía de viaje de Telavi (4.7★)'
 description: 'El paso de Gombori es el puerto de montaña de la carretera Vaziani–Gombori–Telavi, el atajo entre Tiflis (Tbilisi) y Telavi que cruza la cordillera de Gombori a unos 1,600 metros. 4.7★ (447 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: El paso de Gombori es el puerto de montaña de la carretera Vaziani–Gombori–Telavi, el atajo que une Tiflis (Tbilisi) con Telavi atravesando la cordillera de Gombori a unos 1,600 metros. Al tratarse de una vía pública, se puede llegar a cualquier hora; aun así, conviene ir de día y con buen tiempo para contemplar, en la vertiente de Telavi, el valle de Alazani y el Gran Cáucaso. Reserve entre 20–40 minutos para las paradas del trayecto y, en invierno, infórmese sobre la nieve antes de salir.

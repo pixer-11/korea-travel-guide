@@ -1,6 +1,6 @@
 ---
 title: "Bistro L'Orygine: Where to Eat in Quebec City (4.7★)"
-description: "Bistro L'Orygine is a rustic-chic dinner restaurant at 36 ½ Rue Saint-Pierre in Quebec City's Old Port (Lower Town). 4.7★ (963 reviews) — what visitors say, hours, and tips."
+description: Bistro L'Orygine is a rustic-chic dinner restaurant at 36 ½ Rue Saint-Pierre in Quebec City's Old Port (Lower Town). 4.7★ (963 reviews). What visitors say, hours, and tips.
 country: "Canada"
 region: "Quebec City"
 category: "restaurant"

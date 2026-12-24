@@ -1,9 +1,6 @@
 ---
 title: 'Africam Safari: Puebla Travel Guide (4.6★)'
-description: >-
-  Africam Safari, on the Valsequillo road at Km 16.5 south of Puebla city, is a
-  drive-through wildlife park with more than 450 species. 4.6★ (43,999 reviews)
-  — what visitors say, hours, and tips.
+description: Africam Safari, on the Valsequillo road at Km 16.5 south of Puebla city, is a drive-through wildlife park with more than 450 species. 4.6★ (43,999 reviews). What visitors say, hours, and tips.
 country: Mexico
 region: Puebla
 category: hidden-gem

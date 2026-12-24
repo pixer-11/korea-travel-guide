@@ -1,10 +1,6 @@
 ---
 title: 'Eluanbi Lighthouse: Kenting Travel Guide (4.4★)'
-description: >-
-  Eluanbi Lighthouse sits at Taiwan's southernmost tip, a squat white
-  fortress-lighthouse ringed by gun ports and tropical gardens, open Tuesday to
-  Sunday 9am–6pm (closed Mondays). 4.4★ (15,064 reviews) — what visitors say,
-  hours, and tips.
+description: Eluanbi Lighthouse sits at Taiwan's southernmost tip, a squat white fortress-lighthouse ringed by gun ports and tropical gardens, open Tuesday to Sunday 9am–6pm (closed Mondays). 4.4★ (15,064 reviews). What visitors say, hours, and tips.
 country: Taiwan
 region: Kenting
 category: hidden-gem
@@ -53,13 +49,7 @@ place:
 tags:
   - kenting
   - hidden gem
-quickAnswer: >-
-  Eluanbi Lighthouse sits at Taiwan's southernmost tip, a squat white
-  fortress-lighthouse ringed by gun ports and tropical gardens, open Tuesday to
-  Sunday 9am–6pm (closed Mondays). It's genuinely popular — expect company all
-  day on weekends, so arrive right at 9am or after 4pm for breathing room.
-  Budget 45–60 minutes to walk the grounds, climb the viewing terrace, and pop
-  into the small museum.
+quickAnswer: Eluanbi Lighthouse sits at Taiwan's southernmost tip, a squat white fortress-lighthouse ringed by gun ports and tropical gardens, open Tuesday to Sunday 9am–6pm (closed Mondays). It's genuinely popular. Expect company all day on weekends, so arrive right at 9am or after 4pm for breathing room. Budget 45–60 minutes to walk the grounds, climb the viewing terrace, and pop into the small museum.
 faq:
   - q: What are the opening hours for Eluanbi Lighthouse?
     a: >-

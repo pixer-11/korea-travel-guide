@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: sunshine-coast-sea-life-sunshine-coast-aquarium
-srcHash: 'a17fe6de430b'
+srcHash: 'b12c2b15faa8'
 title: 阳光海岸海洋生物水族馆旅行指南（4.3★）
 description: 阳光海岸海洋生物水族馆位于穆鲁拉巴码头区的帕金大道上，紧邻穆鲁拉河入海口，步行不远就是穆鲁拉巴海滩。评分4.3★（7,654条评价），游客口碑、开放时间与实用贴士一文看全。
 quickAnswer: 阳光海岸海洋生物水族馆（SEA LIFE Sunshine Coast Aquarium）坐落在穆鲁拉巴（Mooloolaba）码头区（The Wharf）的帕金大道（Parkyn Parade）上，紧挨着穆鲁拉河（Mooloolah River）入海口，步行不远就是穆鲁拉巴海滩。鲨鱼隧道、海豹表演和触摸池一路看下来，建议预留两到三个小时。出发前，请先到SEA LIFE官网查看当天的讲解时间表和最新开放时间。

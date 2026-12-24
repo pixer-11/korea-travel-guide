@@ -1,9 +1,6 @@
 ---
 title: 'The Museum of Flight: Seattle Travel Guide (4.8★)'
-description: >-
-  The Museum of Flight, in Seattle's Georgetown/Tukwila area next to Boeing
-  Field, is one of the world's largest air and space museums and open daily from
-  10am to 5pm. 4.8★ (18,897 reviews) — what visitors say, hours, and tips.
+description: The Museum of Flight, in Seattle's Georgetown/Tukwila area next to Boeing Field, is one of the world's largest air and space museums and open daily from 10am to 5pm. 4.8★ (18,897 reviews). What visitors say, hours, and tips.
 country: United States
 region: Seattle
 category: attraction

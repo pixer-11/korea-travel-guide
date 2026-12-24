@@ -1,6 +1,6 @@
 ---
 title: 'OSA: Where to Eat in Madrid'
-description: 'OSA in Madrid, Spain — a new/trending spot: what it is, where it is, and how to visit.'
+description: OSA is the Madrid restaurant chefs Jorge Muñoz and Sara Peral opened after years at Mugaritz, and it's now one of the hardest, buzziest tables to land in the city.
 country: Spain
 region: Madrid
 category: restaurant
@@ -17,7 +17,7 @@ faq:
   - q: Do I need to speak Spanish to book or dine there?
     a: Not necessarily — many in-demand Madrid restaurants handle bookings online and staff who deal with international diners regularly. Still, check the reservation platform's language options when you book.
   - q: Should I confirm hours before going?
-    a: Yes — check OSA's official site or booking channel shortly before your visit. Hours and reservation windows at newer, high-demand restaurants can change as the kitchen's schedule evolves.
+    a: Yes, check OSA's official site or booking channel shortly before your visit. Hours and reservation windows at newer, high-demand restaurants can change as the kitchen's schedule evolves.
   - q: Is OSA walk-in friendly?
     a: Treat it as reservation-only in practice. Given its popularity, walking in without a booking is a real risk of being turned away, especially on weekend evenings.
 aiGenerated: true

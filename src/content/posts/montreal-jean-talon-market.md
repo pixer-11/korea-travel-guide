@@ -1,9 +1,6 @@
 ---
 title: 'Jean Talon Market: Montreal Travel Guide (4.6★)'
-description: >-
-  Jean Talon Market is Montreal's big open-air farmers' market in Little Italy,
-  a few minutes' walk from De Castelnau metro station (Blue Line). 4.6★ (34,131
-  reviews) — what visitors say, hours, and tips.
+description: Jean Talon Market is Montreal's big open-air farmers' market in Little Italy, a few minutes' walk from De Castelnau metro station (Blue Line). 4.6★ (34,131 reviews). What visitors say, hours, and tips.
 country: Canada
 region: Montreal
 category: hidden-gem

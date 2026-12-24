@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: ulaanbaatar-chinggis-khaan-national-museum-mongolia
-srcHash: 'df60f5834301'
+srcHash: 'ca70df087bb6'
 title: 'Museo Nacional Chinggis Khaan de Mongolia: guía de viaje de Ulán Bator'
 description: 'En la calle Sambuu, en pleno centro de Ulán Bator y a pocos pasos al noroeste de la plaza Sükhbaatar, se alza el Museo Nacional Chinggis Khaan de Mongolia, el gran museo de la ciudad dedicado a los imperios de la estepa y al Imperio mongol. 4.5★ (1,900 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En la calle Sambuu, en pleno centro de Ulán Bator y a pocos pasos al noroeste de la plaza Sükhbaatar, se alza el Museo Nacional Chinggis Khaan de Mongolia, el gran museo de la ciudad dedicado a los imperios de la estepa y al Imperio mongol. Conviene reservar entre 2–3 horas para la visita. Actualmente abre todos los días de la semana de 9am–5pm, aunque el horario varía según la temporada; antes de ir, compruebe en la web oficial el horario de este mes.

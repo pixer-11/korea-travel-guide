@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: dubai-love-lake
-srcHash: '80e9b5e46df6'
+srcHash: '60df66225a93'
 title: 'Love Lake: Guía de viaje de Dubái'
 description: Love Lake es un par de lagos artificiales con forma de corazón en la zona desértica de Al Qudra (Saih Al Salam), parte de la cadena de lagos Al Qudra Lakes de Dubái, ideal para visitar al amanecer o al atardecer, cuando las temperaturas son más frescas y la luz es mejor.
 quickAnswer: 'Love Lake es un par de lagos artificiales con forma de corazón en la zona desértica de Al Qudra (Saih Al Salam), parte de la cadena de lagos Al Qudra Lakes de Dubái, ideal para visitar al amanecer o al atardecer, cuando las temperaturas son más frescas y la luz es mejor. Es un destino al que solo se puede llegar en coche —hay que llevar vehículo propio o ir en taxi/coche de alquiler—, cuenta con una plataforma de observación, senderos para caminar y zonas de pícnic, y la entrada es gratuita. Hay que esperar aglomeraciones: es una atracción muy conocida y fotografiada, no un rincón secreto.'
@@ -22,7 +22,7 @@ faq:
 
 Love Lake se gana su nombre a pulso: dos lagos contiguos tallados en el desierto cerca de Al Qudra forman un par de corazones entrelazados, visibles en su totalidad solo desde arriba (las fotos con dron dominan Instagram), aunque siguen siendo impresionantes a nivel del suelo gracias a una plataforma de observación elevada de madera. Se encuentra dentro de la red de lagos Al Qudra Lakes de Dubái, una serie de lagos artificiales creados para reverdecer el desierto y dar apoyo a las aves migratorias, así que además del motivo del corazón podrás ver flamencos, garzas y algún que otro órix merodeando por la zona de conservación cercana.
 
-Con una calificación de 4,6 en más de 10.000 reseñas, es sin duda una de las atracciones gratuitas más visitadas de Dubái —hay que esperar un aparcamiento concurrido y un flujo constante de gente, más que un secreto tranquilo del desierto.
+Con una calificación de 4,6 en más de 10.000 reseñas, es sin duda una de las atracciones gratuitas más visitadas de Dubái. Hay que esperar un aparcamiento concurrido y un flujo constante de gente, más que un secreto tranquilo del desierto.
 
 ## Cómo llegar
 
@@ -32,7 +32,7 @@ Si conduces tú mismo, sigue las señales hacia Al Qudra Road (D63) y continúa 
 
 ## Qué ver y hacer
 
-La experiencia principal es el propio lago con forma de corazón, que se aprecia mejor desde la plataforma de madera elevada, que enmarca el agua y las dunas del desierto de fondo. Los senderos rodean ambos lagos, lo que permite un paseo de 20 a 30 minutos si quieres ver la forma desde distintos ángulos a nivel del suelo. Los fotógrafos se agrupan en unos pocos puntos fijos donde la curva del "corazón" se aprecia claramente en las fotos —llega temprano para conseguir una toma sin obstáculos.
+La experiencia principal es el propio lago con forma de corazón, que se aprecia mejor desde la plataforma de madera elevada, que enmarca el agua y las dunas del desierto de fondo. Los senderos rodean ambos lagos, lo que permite un paseo de 20 a 30 minutos si quieres ver la forma desde distintos ángulos a nivel del suelo. Los fotógrafos se agrupan en unos pocos puntos fijos donde la curva del "corazón" se aprecia claramente en las fotos. Llega temprano para conseguir una toma sin obstáculos.
 
 Hay zonas con sombra para sentarse y bancos de pícnic repartidos por el lugar, y muchos visitantes llevan su propia comida y esteras para sentarse junto al lago, ya que las cafeterías propias del lugar son mínimas o inexistentes. Un dron (donde esté permitido localmente) es la única forma de captar la forma completa del corazón desde arriba; consulta la normativa actual sobre drones en los Emiratos Árabes Unidos antes de volar, ya que las restricciones cambian.
 
@@ -46,9 +46,9 @@ Los meses de invierno (de noviembre a marzo) ofrecen las condiciones más agrada
 
 Como Love Lake es una atracción muy conocida y concurrida, y no un hallazgo poco frecuentado, la estrategia local más inteligente es el momento elegido, no el secretismo: llega justo al amanecer, antes de que aparezcan los grupos turísticos y los fotógrafos, o ve entre semana por la tarde, después del peor calor pero antes de que llegue el gentío del fin de semana.
 
-La entrada es gratuita, así que no hay cola de tickets que gestionar —el verdadero cuello de botella es el aparcamiento, que se llena rápido durante la hora dorada, así que llega entre 20 y 30 minutos antes de la hora en la que realmente quieres hacer fotos. No hay vendedores formales en el lugar, así que el pago por app o en efectivo no es realmente un factor; lleva tu propia agua y snacks en lugar de esperar poder comprarlos allí.
+La entrada es gratuita, así que no hay cola de tickets que gestionar. El verdadero cuello de botella es el aparcamiento, que se llena rápido durante la hora dorada, así que llega entre 20 y 30 minutos antes de la hora en la que realmente quieres hacer fotos. No hay vendedores formales en el lugar, así que el pago por app o en efectivo no es realmente un factor; lleva tu propia agua y snacks en lugar de esperar poder comprarlos allí.
 
-Vístete de forma modesta y cómoda, teniendo en cuenta la exposición al sol y el terreno arenoso e irregular alrededor de los senderos. El error más común de los visitantes es tratarlo como una parada fotográfica rápida de cinco minutos en coche y luego quedarse atrapado en la misma salida lenta que todos los demás al anochecer —en lugar de eso, tómate tu tiempo para pasear alrededor de ambos lagos o lleva un pícnic, y márchate bien antes del pico de tráfico del atardecer o un poco después de que se despeje.
+Vístete de forma modesta y cómoda, teniendo en cuenta la exposición al sol y el terreno arenoso e irregular alrededor de los senderos. El error más común de los visitantes es tratarlo como una parada fotográfica rápida de cinco minutos en coche y luego quedarse atrapado en la misma salida lenta que todos los demás al anochecer. En lugar de eso, tómate tu tiempo para pasear alrededor de ambos lagos o lleva un pícnic, y márchate bien antes del pico de tráfico del atardecer o un poco después de que se despeje.
 
 ## Paradas cercanas que vale la pena combinar
 

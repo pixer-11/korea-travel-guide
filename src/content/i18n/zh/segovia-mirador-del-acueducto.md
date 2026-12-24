@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: segovia-mirador-del-acueducto
-srcHash: '1e1d078bf0e3'
+srcHash: 'c12d4540bc5f'
 title: 塞哥维亚引水渠观景台（Mirador del Acueducto）旅行指南（4.8★）
 description: 引水渠观景台是塞哥维亚老城圣胡安街上的一处小观景点，评分4.8★（232条评价）。本文汇总游客评价、开放时间和实用贴士。
 quickAnswer: 引水渠观景台（Mirador del Acueducto）位于塞哥维亚老城的圣胡安街（Calle San Juan），地方不大。站在这里，可以顺着古罗马引水渠的花岗岩拱券一路望向阿索格霍广场（Plaza del Azoguejo）。谷歌目前显示这里24小时开放。工作日一般晚上8点至9点人最少；周末则最好避开上午8点至9点、上午10点至中午12点和下午3点至晚上9点这几个时段。

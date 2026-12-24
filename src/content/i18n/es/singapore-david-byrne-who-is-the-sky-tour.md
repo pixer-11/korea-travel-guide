@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: singapore-david-byrne-who-is-the-sky-tour
-srcHash: '7e2ddd19d6e0'
+srcHash: 'f0bf9f73efde'
 title: 'David Byrne y su gira «Who Is The Sky?» en Singapur: lo esencial'
 description: La gira «Who Is The Sky?» de David Byrne tenía fecha el 7 de agosto de 2026 en The Star Theatre, dentro de The Star Performing Arts Centre, en Sentosa Gateway (Singapur). Byrne iba a actuar con una banda de 13 integrantes entre músicos, cantantes y bailarines.
 quickAnswer: La fecha anunciada para la gira «Who Is The Sky?» de David Byrne era el 7 de agosto de 2026, en The Star Theatre, dentro de The Star Performing Arts Centre, en Sentosa Gateway (Singapur). Byrne iba a actuar acompañado de una banda de 13 integrantes entre músicos, cantantes y bailarines. Las entradas salieron a la venta antes del concierto. El recinto se encuentra junto al centro comercial VivoCity, y en los alrededores hay de sobra para llenar una tarde.

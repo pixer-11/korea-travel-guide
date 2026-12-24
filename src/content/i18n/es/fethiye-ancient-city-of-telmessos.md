@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: fethiye-ancient-city-of-telmessos
-srcHash: '1087636b2609'
+srcHash: '4b4107462a97'
 title: 'Ciudad antigua de Telmessos: guía de viaje de Fethiye (4,5★)'
 description: 'Justo encima de la Fethiye actual, tallada en el acantilado sobre Kesikkapı, se encuentra las tumbas rupestres de Telmessos: abren todos los días de 9:00 a 19:30 y se recorren en 30-45 minutos. 4,5★ (1,006 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: 'Justo encima de la Fethiye actual, talladas en el acantilado sobre Kesikkapı, están las tumbas rupestres de Telmessos: abren todos los días de 9:00 a 19:30 y se recorren fácilmente en 30-45 minutos. Conviene ir un día entre semana por la mañana, de 9:00 a 14:00 (o antes de las 13:00 los fines de semana), para tener casi para uno solo las escalinatas de piedra antes de que lleguen los grupos turísticos y el calor de la tarde.'
@@ -36,9 +36,9 @@ No hace falta taxi ni dolmuş salvo que te alojes fuera del centro, ya que la ma
 
 El sitio es en realidad un conjunto disperso de tumbas y no un monumento único y cerrado, así que conviene tomarse tiempo para pasear entre ellas.
 
-- **Tumba de Amintas** — la gran atracción, una tumba con fachada de templo y una inscripción que menciona a Amintas, hijo de Hermagios
-- **Tumbas más pequeñas, tipo palomar y sarcófago** — talladas en la roca cerca de allí, menos fotografiadas pero que merecen una mirada
-- **Vistas sobre el puerto de Fethiye y la bahía** — especialmente nítidas con la luz suave de primera hora de la mañana o justo antes del atardecer
+- **Tumba de Amintas**: la gran atracción, una tumba con fachada de templo y una inscripción que menciona a Amintas, hijo de Hermagios
+- **Tumbas más pequeñas, tipo palomar y sarcófago**: talladas en la roca cerca de allí, menos fotografiadas pero que merecen una mirada
+- **Vistas sobre el puerto de Fethiye y la bahía**: especialmente nítidas con la luz suave de primera hora de la mañana o justo antes del atardecer
 
 Conviene llevar agua, ya que arriba, en la terraza rocosa abierta, apenas hay sombra, y hacia el mediodía la piedra devuelve el calor con fuerza.
 

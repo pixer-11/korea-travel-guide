@@ -1,6 +1,6 @@
 ---
 title: 'SANA Uluwatu: Where to Eat in Bali'
-description: 'SANA Uluwatu in Bali, Indonesia — a new/trending spot: what it is, where it is, and how to visit.'
+description: SANA Uluwatu is the all-day Australian-Asian restaurant inside the new NUJU hotel in Bingin, Uluwatu, and it's one of Bali's most talked-about 2026 openings.
 country: Indonesia
 region: Bali
 category: restaurant

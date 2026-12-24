@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: melbourne-hill-of-content-bookshop
-srcHash: '2920ec42429f'
+srcHash: 'b2f0a0c8c4c8'
 title: 'Hill of Content Bookshop: guía de viaje de Melbourne (4.8★)'
 description: 'En el tranquilo extremo oriental del distrito central de Melbourne, en Shop 1/32 Bourke St, se encuentra Hill of Content Bookshop, una librería generalista de corte tradicional a pocos pasos de la estación Parliament y del Princess Theatre. Valoración de 4.8★ (415 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: Hill of Content Bookshop es una librería generalista de corte tradicional situada en Shop 1/32 Bourke St, en el tranquilo extremo oriental del distrito central de Melbourne y a pocos pasos de la estación Parliament y del Princess Theatre. Merece la visita por sus libreros, que conocen muy bien el oficio, y por unas estanterías donde caben todos los géneros. De jueves a sábado cierra actualmente a las 8pm, de modo que puede curiosear antes de ir al teatro o de salir a cenar.

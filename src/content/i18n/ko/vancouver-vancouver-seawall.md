@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: vancouver-vancouver-seawall
-srcHash: '3411fa0ed685'
+srcHash: '2c25fa9bbb36'
 title: 밴쿠버 시월 여행 가이드 (4.8★)
 description: 밴쿠버 시월은 가장자리를 돌로 쌓은 해안 산책로입니다. 콜 하버에서 출발해 스탠리 파크와 잉글리시 베이를 지나 폴스 크리크와 키칠라노까지 약 28km 이어집니다. 평점 4.8★(리뷰 3,052개)을 받은 곳으로, 방문객 후기와 운영 시간, 여행 팁을 정리했습니다.
 quickAnswer: 밴쿠버 시월(Vancouver Seawall)은 가장자리를 돌로 쌓은 해안 산책로입니다. 콜 하버(Coal Harbour)에서 시작해 스탠리 파크(Stanley Park)와 잉글리시 베이(English Bay)를 거쳐 폴스 크리크(False Creek)와 키칠라노(Kitsilano)까지 약 28km 이어집니다. 가장 유명한 구간은 스탠리 파크를 한 바퀴 도는 약 9km 코스입니다. 가장 좋은 시간대는 평일 오전 7시~8시입니다. 주말 오전 9시~오후 7시에는 사람이 가장 많으니 피하는 것이 좋습니다.

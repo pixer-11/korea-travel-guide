@@ -57,29 +57,15 @@ quickAnswer: >-
   by again after dark when the interior lighting show reshuffles the colors.
 faq:
   - q: Is there an entrance fee for the Dome of Light?
-    a: >-
-      No separate ticket — it's inside the paid area of Formosa Boulevard MRT
-      station, so you just pay the standard MRT fare (EasyCard or token) to pass
-      through the gates and view it.
+    a: No separate ticket. It's inside the paid area of Formosa Boulevard MRT station, so you just pay the standard MRT fare (EasyCard or token) to pass through the gates and view it.
   - q: What's the best time of day to visit?
-    a: >-
-      Weekday mid-morning to mid-afternoon is calmest, since rush-hour commuters
-      (early morning and early evening) move through quickly and don't linger.
-      Evenings bring more visitors specifically there for photos.
+    a: Weekday mid-morning to mid-afternoon is calmest, since rush-hour commuters (early morning and early evening) move through quickly and don't linger. Evenings bring more visitors specifically there for photos.
   - q: How long should I spend there?
-    a: >-
-      Most people spend 15–30 minutes: a few minutes to take in the dome, plus
-      time to circle the concourse, read the panel descriptions, and catch the
-      light show if one's running.
+    a: 'Most people spend 15–30 minutes: a few minutes to take in the dome, plus time to circle the concourse, read the panel descriptions, and catch the light show if one''s running.'
   - q: How do I get there from the High Speed Rail station?
-    a: >-
-      Take the Red Line from Zuoying HSR station directly to Formosa Boulevard
-      Station — no transfers needed since it's on the same line.
+    a: Take the Red Line from Zuoying HSR station directly to Formosa Boulevard Station — no transfers needed since it's on the same line.
   - q: What else is nearby worth combining with this stop?
-    a: >-
-      The Kaohsiung History Museum and the Wufu Road area are both within easy
-      walking distance, and Xinxing District has plenty of night-market-style
-      food stalls around the station exits.
+    a: The Kaohsiung History Museum and the Wufu Road area are both within easy walking distance, and Xinxing District has plenty of night-market-style food stalls around the station exits.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-10'

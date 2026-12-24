@@ -1,9 +1,6 @@
 ---
 title: 'Tofu Vegan: Where to Eat in Brighton (5.0★)'
-description: >-
-  Tofu Vegan Brighton is a fully vegan restaurant at 15 Meeting House Lane, in
-  the narrow alleys of The Lanes in central Brighton. 5.0★ (949 reviews) — what
-  visitors say, hours, and tips.
+description: Tofu Vegan Brighton is a fully vegan restaurant at 15 Meeting House Lane, in the narrow alleys of The Lanes in central Brighton. 5.0★ (949 reviews). What visitors say, hours, and tips.
 country: United Kingdom
 region: Brighton
 category: restaurant

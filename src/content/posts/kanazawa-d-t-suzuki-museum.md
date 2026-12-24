@@ -1,9 +1,6 @@
 ---
 title: 'D.T. Suzuki Museum: Kanazawa Travel Guide (4.5★)'
-description: >-
-  The D.T. Suzuki Museum in Kanazawa's Hondamachi district is dedicated to the
-  Zen Buddhist scholar D.T. Suzuki, who was born in the city. 4.5★ (2,462
-  reviews) — what visitors say, hours, and tips.
+description: The D.T. Suzuki Museum in Kanazawa's Hondamachi district is dedicated to the Zen Buddhist scholar D.T. Suzuki, who was born in the city. 4.5★ (2,462 reviews). What visitors say, hours, and tips.
 country: Japan
 region: Kanazawa
 category: attraction
@@ -72,29 +69,15 @@ quickAnswer: >-
   Kanazawa Castle Park nearby.
 faq:
   - q: What are the D.T. Suzuki Museum's opening hours?
-    a: >-
-      Tuesday through Sunday, 9:30am–5pm. It's closed all day Monday, so plan
-      around that if you're combining it with other Kanazawa sights.
+    a: Tuesday through Sunday, 9:30am–5pm. It's closed all day Monday, so plan around that if you're combining it with other Kanazawa sights.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekday mornings, especially Tuesday or Wednesday right after the 9:30am
-      opening. Weekends stay busy from 10am to 5pm, so avoid that window if you
-      want the Contemplative Space to yourself.
+    a: Weekday mornings, especially Tuesday or Wednesday right after the 9:30am opening. Weekends stay busy from 10am to 5pm, so avoid that window if you want the Contemplative Space to yourself.
   - q: How long should I spend at the museum?
-    a: >-
-      Most visitors need 45 minutes to an hour. Add extra time if you plan to
-      sit by the Water Mirror Garden, which is the main reason to visit
-      unhurried.
+    a: Most visitors need 45 minutes to an hour. Add extra time if you plan to sit by the Water Mirror Garden, which is the main reason to visit unhurried.
   - q: Is the museum easy to combine with other Kanazawa attractions?
-    a: >-
-      Yes — it's a short walk from Kenroku-en Garden and Kanazawa Castle Park,
-      making it a natural add-on to a morning of sightseeing in central
-      Kanazawa.
-  - q: 'Who was D.T. Suzuki, and why does Kanazawa have a museum for him?'
-    a: >-
-      Daisetsu Teitaro Suzuki was a Kanazawa-born scholar who introduced Zen
-      Buddhism to Western audiences through his writing. The museum, designed by
-      architect Yoshio Taniguchi, was built in his honor near his birthplace.
+    a: Yes, it's a short walk from Kenroku-en Garden and Kanazawa Castle Park, making it a natural add-on to a morning of sightseeing in central Kanazawa.
+  - q: Who was D.T. Suzuki, and why does Kanazawa have a museum for him?
+    a: Daisetsu Teitaro Suzuki was a Kanazawa-born scholar who introduced Zen Buddhism to Western audiences through his writing. The museum, designed by architect Yoshio Taniguchi, was built in his honor near his birthplace.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-10'

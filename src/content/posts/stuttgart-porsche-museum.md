@@ -1,6 +1,6 @@
 ---
 title: "Porsche Museum: Stuttgart Travel Guide (4.7★)"
-description: "The Porsche Museum in Stuttgart-Zuffenhausen sits at Porscheplatz 1, directly opposite the S6 stop Neuwirtshaus (Porscheplatz), and opens Tuesday to Sunday from 9am to 6pm. 4.7★ (40,294 reviews) — what visitors say, hours, and tips."
+description: The Porsche Museum in Stuttgart-Zuffenhausen sits at Porscheplatz 1, directly opposite the S6 stop Neuwirtshaus (Porscheplatz), and opens Tuesday to Sunday from 9am to 6pm. 4.7★ (40,294 reviews). What visitors say, hours, and tips.
 country: "Germany"
 region: "Stuttgart"
 category: "attraction"

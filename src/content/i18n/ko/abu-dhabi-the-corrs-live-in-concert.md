@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: abu-dhabi-the-corrs-live-in-concert
-srcHash: 'e95be28411d7'
+srcHash: '060f843e5953'
 title: 더 코어스 라이브 콘서트 안내 (아부다비)
 description: 더 코어스(The Corrs)의 단 하룻밤 공연은 2026년 9월 27일 아부다비 야스 섬의 에티하드 아레나(Etihad Arena) 일정이었습니다.
 quickAnswer: 더 코어스(The Corrs)의 단 하룻밤 공연은 2026년 9월 27일 아부다비 야스 섬의 에티하드 아레나(Etihad Arena) 일정이었습니다.

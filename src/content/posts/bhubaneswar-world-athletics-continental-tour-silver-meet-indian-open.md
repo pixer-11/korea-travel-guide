@@ -1,6 +1,6 @@
 ---
 title: 'World Athletics Continental Tour Silver Meet (Indian Open): What to Know (Bhubaneswar)'
-description: India's first World Athletics Continental Tour Silver Meet — the Indian Open — was set for Kalinga Stadium in Bhubaneswar on August 22, 2026, an upgrade from the bronze-level meet held there in 2025.
+description: India's first World Athletics Continental Tour Silver Meet (the Indian Open) was set for Kalinga Stadium in Bhubaneswar on August 22, 2026, an upgrade from the bronze-level meet held there in 2025.
 country: India
 region: Bhubaneswar
 category: event
@@ -10,7 +10,7 @@ eventEndDate: '2026-08-22'
 tags:
   - bhubaneswar
   - event
-quickAnswer: India's first World Athletics Continental Tour Silver Meet — the Indian Open — was set for Kalinga Stadium in Bhubaneswar on August 22, 2026, an upgrade from the bronze-level meet held there in 2025. Organisers announced a single-day programme of international track and field weighted toward the evening, with tickets, gate times and the full schedule released through official World Athletics and Odisha sports channels.
+quickAnswer: India's first World Athletics Continental Tour Silver Meet (the Indian Open) was set for Kalinga Stadium in Bhubaneswar on August 22, 2026, an upgrade from the bronze-level meet held there in 2025. Organisers announced a single-day programme of international track and field weighted toward the evening, with tickets, gate times and the full schedule released through official World Athletics and Odisha sports channels.
 faq:
   - q: What date is the Indian Open in Bhubaneswar?
     a: The 2026 Indian Open was set for August 22, 2026, at Kalinga Stadium in Bhubaneswar. Continental Tour dates are generally confirmed a few weeks ahead on the World Athletics calendar and through Odisha sports channels.

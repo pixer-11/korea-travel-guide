@@ -1,10 +1,6 @@
 ---
 title: 'Lo Pan Temple: Kennedy Town Travel Guide (4.2★)'
-description: >-
-  Lo Pan Temple in Kennedy Town is a small 1884 shrine on Ching Lin Terrace
-  dedicated to Lo Pan, the patron saint of builders and carpenters, and it's
-  open daily from 9am to 5pm. 4.2★ (150 reviews) — what visitors say, hours, and
-  tips.
+description: Lo Pan Temple in Kennedy Town is a small 1884 shrine on Ching Lin Terrace dedicated to Lo Pan, the patron saint of builders and carpenters, and it's open daily from 9am to 5pm. 4.2★ (150 reviews). What visitors say, hours, and tips.
 country: Hong Kong
 region: Kennedy Town
 category: attraction

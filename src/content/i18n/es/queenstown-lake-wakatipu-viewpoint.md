@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: queenstown-lake-wakatipu-viewpoint
-srcHash: '155681984fe6'
+srcHash: 'a3c230d09560'
 title: 'Mirador del lago Wakatipu: guía de viaje de Queenstown (4.8★)'
 description: En una colina sobre Queenstown, junto a Hensman Road, se encuentra el mirador del lago Wakatipu (Lake Wakatipu Viewpoint). Este mirador gratuito y al aire libre, situado al borde de la calle, ofrece una amplia vista del lago hasta Cecil Peak y Walter Peak. Tiene una valoración de 4.8★ (583 reseñas). Aquí encontrará las opiniones de los visitantes, los horarios y algunos consejos.
 quickAnswer: En una colina sobre Queenstown, junto a Hensman Road, se encuentra el mirador del lago Wakatipu (Lake Wakatipu Viewpoint). Es gratuito, está al aire libre, al borde de la calle, y desde él se domina el lago hasta Cecil Peak y Walter Peak. Los fines de semana, la franja más tranquila va de las 7am a las 8am. Conviene evitar las horas de mayor afluencia, de 10am a 12pm y de 2pm a 8pm.

@@ -1,10 +1,6 @@
 ---
 title: 'Giardini della Villa Reale: Monza Travel Guide (4.7★)'
-description: >-
-  The Giardini della Villa Reale in Monza are the formal gardens attached to the
-  Royal Villa, open daily from 7am to 8pm, free to walk into and easiest on
-  weekends if you arrive by 9am. 4.7★ (1,486 reviews) — what visitors say,
-  hours, and tips.
+description: The Giardini della Villa Reale in Monza are the formal gardens attached to the Royal Villa, open daily from 7am to 8pm, free to walk into and easiest on weekends if you arrive by 9am. 4.7★ (1,486 reviews). What visitors say, hours, and tips.
 country: Italy
 region: Monza
 category: attraction

@@ -48,31 +48,15 @@ quickAnswer: >-
   afternoon to see it at its best.
 faq:
   - q: How do I get to Cloud 9 from the airport?
-    a: >-
-      Fly into Sayak Airport (IAO), then take a van, tricycle, or habal-habal
-      about 40–50 minutes to General Luna. From there it's a further 10–15
-      minutes by tricycle or a 20-minute bike ride to the Cloud 9 boardwalk.
+    a: Fly into Sayak Airport (IAO), then take a van, tricycle, or habal-habal about 40–50 minutes to General Luna. From there it's a further 10–15 minutes by tricycle or a 20-minute bike ride to the Cloud 9 boardwalk.
   - q: Is Cloud 9 suitable for beginner surfers?
-    a: >-
-      The main reef break is fast and shallow, better suited to intermediate and
-      advanced surfers. Beginners can rent boards and book instructors right at
-      the beach, who typically take new surfers to gentler nearby breaks like
-      Jacking Horse or Quicksilver.
+    a: The main reef break is fast and shallow, better suited to intermediate and advanced surfers. Beginners can rent boards and book instructors right at the beach, who typically take new surfers to gentler nearby breaks like Jacking Horse or Quicksilver.
   - q: When is the best time to visit to avoid crowds?
-    a: >-
-      Go before 8am or in the late afternoon near sunset — these are the
-      quietest windows for both the boardwalk viewing tower and the water
-      itself.
+    a: Go before 8am or in the late afternoon near sunset. These are the quietest windows for both the boardwalk viewing tower and the water itself.
   - q: What's the best season for surfing at Cloud 9?
-    a: >-
-      August to November brings the biggest, most consistent swells and the best
-      surfing, though it's also the busiest period. March to June offers
-      smaller, calmer waves better suited to less experienced surfers.
+    a: August to November brings the biggest, most consistent swells and the best surfing, though it's also the busiest period. March to June offers smaller, calmer waves better suited to less experienced surfers.
   - q: Do I need to book a surf lesson in advance?
-    a: >-
-      Not usually — equipment rental stalls and instructors are available right
-      at the beach access near the boardwalk, and lessons are typically arranged
-      and paid for in cash on the spot.
+    a: Not usually. Equipment rental stalls and instructors are available right at the beach access near the boardwalk, and lessons are typically arranged and paid for in cash on the spot.
 aiGenerated: true
 updatedDate: '2026-11-19'
 ---

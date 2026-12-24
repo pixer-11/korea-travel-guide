@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: glasgow-riverside-museum
-srcHash: '0f81f9053f87'
+srcHash: '0945b8d11c07'
 title: 'Museo Riverside (Riverside Museum): guía de viaje de Glasgow (4.7★)'
 description: 'En el muelle de Pointhouse (Pointhouse Quay), en el barrio de Partick, donde el río Kelvin desemboca en el Clyde, se encuentra el Museo Riverside de Glasgow, a unos 10 o 15 minutos a pie de la estación de Partick. 4.7★ (21,209 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: El Museo Riverside se levanta en el muelle de Pointhouse (Pointhouse Quay), en el barrio glasgowiano de Partick, justo donde el río Kelvin se une al Clyde. Desde la estación de Partick se llega a pie en unos 10 o 15 minutos. Los días laborables hay poca gente durante todo el horario, de 10am a 5pm (los viernes abre a las 11am). Los fines de semana la mayor afluencia se concentra entre las 11am y las 5pm, así que, si va en sábado, conviene llegar a la apertura de las 10am.

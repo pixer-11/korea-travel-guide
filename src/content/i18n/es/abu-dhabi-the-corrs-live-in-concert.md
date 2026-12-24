@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: abu-dhabi-the-corrs-live-in-concert
-srcHash: 'e95be28411d7'
+srcHash: '060f843e5953'
 title: 'The Corrs en concierto en Abu Dabi: lo esencial'
 description: The Corrs tenían anunciado un único concierto en el Etihad Arena, en la isla de Yas (Abu Dabi), el 27 de septiembre de 2026.
 quickAnswer: The Corrs tenían anunciado un único concierto en el Etihad Arena, en la isla de Yas (Abu Dabi), el 27 de septiembre de 2026.

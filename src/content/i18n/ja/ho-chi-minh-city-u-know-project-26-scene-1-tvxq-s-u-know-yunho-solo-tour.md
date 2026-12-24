@@ -1,7 +1,7 @@
 ---
 lang: ja
 slug: ho-chi-minh-city-u-know-project-26-scene-1-tvxq-s-u-know-yunho-solo-tour
-srcHash: 'a706716b3102'
+srcHash: 'c0da44422f85'
 title: '「U-KNOW Project 26: SCENE#1」(東方神起ユンホのソロツアー)ホーチミン公演の基本情報'
 description: ユンホのソロツアー「SCENE#1」ホーチミン公演の日程は2026年9月19日でした。会場はタンビン区にある第7軍管区屋内競技場です。
 quickAnswer: ユンホのソロツアー「SCENE#1」ホーチミン公演の日程は2026年9月19日で、会場はタンビン区の第7軍管区屋内競技場でした。このアリーナは中心部の1区から少し外れた場所にあります。移動手段はGrabの配車かメータータクシーが一般的です。市内でコンサートがある夜は、渋滞も料金の割増も珍しくありません。

@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: quebec-city-joan-of-arc-garden
-srcHash: 'db0a2e3d9931'
+srcHash: 'b60b5d1b5ecd'
 title: 圣女贞德花园：魁北克城旅行指南（4.7★）
 description: 圣女贞德花园（Jardin Jeanne-d'Arc）是魁北克城一座规整的法式花园，紧挨大林荫道（Grande Allée），位于亚伯拉罕平原边缘，从老城城墙的圣路易门步行过去约15分钟。评分4.7★（871条评价），本文汇总游客评价、开放时间与游览建议。
 quickAnswer: 圣女贞德花园（Jardin Jeanne-d'Arc）是魁北克城一座规整的花园，坐落在亚伯拉罕平原边缘，离大林荫道（Grande Allée）不远，从老城城墙的圣路易门步行约15分钟即到。周末上午9点至11点最清静，上午11点至下午3点人最多。游览花园本身需20至40分钟；如果还想接着逛战场公园，就得多留些时间。

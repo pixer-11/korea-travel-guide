@@ -18,7 +18,7 @@ faq:
   - q: How do I get to AsiaWorld-Expo from central Hong Kong?
     a: The MTR Tung Chung Line runs to AsiaWorld-Expo Station — a direct stop connected to the venue, typically 45–60 minutes from Central or Kowloon.
   - q: Can I go straight from the airport?
-    a: Yes — AsiaWorld-Expo is linked to Hong Kong International Airport by a short covered walkway, about a five-minute walk from the terminal.
+    a: Yes, AsiaWorld-Expo is linked to Hong Kong International Airport by a short covered walkway, about a five-minute walk from the terminal.
   - q: Where do I buy tickets?
     a: Ticketing for this show had not been finalized. Major AsiaWorld-Expo concerts generally sell through platforms such as Cityline or the artist's designated ticketing partner, often with a fan club presale ahead of the general sale.
   - q: How early should I arrive?

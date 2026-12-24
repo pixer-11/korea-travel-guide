@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: goyang-bigbang-2026-2027-world-tour-xx-cosmos-goyang-opening-shows
-srcHash: '3f7b85f50d40'
+srcHash: '40eb7dd43743'
 title: '빅뱅 2026-2027 월드투어 "XX: COSMOS" 고양 오프닝 공연 총정리 (고양)'
 description: '데뷔 20주년을 기념하는 빅뱅 월드투어 "XX: COSMOS"의 첫 무대로, 고양종합운동장에서 2026년 8월 21~23일 사흘간 스타디움 공연 일정이 잡혀 있었습니다.'
 quickAnswer: '데뷔 20주년을 기념하는 빅뱅 월드투어 "XX: COSMOS"의 첫 무대로, 고양종합운동장에서 2026년 8월 21~23일 사흘간 스타디움 공연 일정이 잡혀 있었습니다. 가장 가까운 역은 서울 지하철 3호선 원흥역입니다.'

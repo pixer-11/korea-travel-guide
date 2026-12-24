@@ -1,9 +1,6 @@
 ---
 title: 'Lyon Botanical Garden: Travel Guide (4.7★)'
-description: >-
-  The Lyon Botanical Garden sits inside Parc de la Tête d'Or in the 6th
-  arrondissement, free to enter, open 9am–6pm daily (9am–5pm Sunday). 4.7★
-  (4,886 reviews) — what visitors say, hours, and tips.
+description: The Lyon Botanical Garden sits inside Parc de la Tête d'Or in the 6th arrondissement, free to enter, open 9am–6pm daily (9am–5pm Sunday). 4.7★ (4,886 reviews). What visitors say, hours, and tips.
 country: France
 region: Lyon
 category: attraction

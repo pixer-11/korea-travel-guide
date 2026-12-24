@@ -1,9 +1,6 @@
 ---
 title: 'Al-Azhar Park: Cairo Travel Guide (4.5★)'
-description: >-
-  Al-Azhar Park sits on a hill in Cairo's Al-Darb Al-Ahmar district, with its
-  entrance on Salah Salem Street and views across the Citadel and the minarets
-  of Islamic Cairo. 4.5★ (41,572 reviews) — what visitors say, hours, and tips.
+description: Al-Azhar Park sits on a hill in Cairo's Al-Darb Al-Ahmar district, with its entrance on Salah Salem Street and views across the Citadel and the minarets of Islamic Cairo. 4.5★ (41,572 reviews). What visitors say, hours, and tips.
 country: Egypt
 region: Cairo
 category: attraction

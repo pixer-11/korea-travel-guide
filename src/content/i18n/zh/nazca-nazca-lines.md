@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: nazca-nazca-lines
-srcHash: 'cf170872751a'
+srcHash: 'd5c4ebce1849'
 title: 纳斯卡线条旅行指南（4.6★）
 description: 纳斯卡线条位于秘鲁南部，最佳观赏方式是从纳斯卡镇外的玛丽亚·赖歇·纽曼机场（María Reiche Neuman Aerodrome）搭乘小型飞机俯瞰。4.6★（4,138条评价），本文汇总游客评价、开放时间与实用贴士。
 quickAnswer: 要看纳斯卡线条，最好的办法是到秘鲁南部纳斯卡镇外的玛丽亚·赖歇·纽曼机场（María Reiche Neuman Aerodrome），坐小飞机从空中俯瞰。泛美公路边有一座观景塔，能看到两个图案，花费更省。建议预订上午的航班，起飞前别吃太饱，整个行程大约预留半天。

@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: quebec-city-bistro-l-orygine
-srcHash: '4aec5b678c2b'
+srcHash: 'c42281658194'
 title: Bistro L'Orygine：魁北克城值得一去的餐厅（4.7★）
 description: Bistro L'Orygine位于魁北克城老港（下城）的36 ½ Rue Saint-Pierre，是一家只做晚餐、风格质朴雅致的餐厅，评分4.7★（963条评价）。本文汇总食客评价、营业时间和实用建议。
 quickAnswer: Bistro L'Orygine坐落在魁北克城老港（下城）的36 ½ Rue Saint-Pierre，室内装潢质朴雅致，另设露台。餐厅主打精致的本地有机菜肴，价位偏高。目前只供应晚餐，每天下午5点至晚上10点营业，建议提前订位。从芳堤娜城堡出发，可乘缆车或沿山坡街（Côte de la Montagne）步行直达。

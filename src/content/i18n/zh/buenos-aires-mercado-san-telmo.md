@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: buenos-aires-mercado-san-telmo
-srcHash: 'c33b0bd09ab6'
+srcHash: 'cba94dccb3fc'
 title: 圣特尔莫市场（Mercado San Telmo）：布宜诺斯艾利斯旅行指南（4.5★）
 description: 圣特尔莫市场建于1897年，是一座铁架玻璃顶的室内市场，位于布宜诺斯艾利斯圣特尔莫区Bolívar 970。蔬果摊、古董铺和平价小吃柜台都在这里。评分4.5★（29,105条评价），本文汇总游客评价、营业时间和实用贴士。
 quickAnswer: 圣特尔莫市场位于布宜诺斯艾利斯圣特尔莫区Bolívar 970，是一座1897年建成的铁架玻璃顶室内市场，里面有蔬果摊、古董铺，也有平价小吃柜台。市场目前每天上午9点–晚上8点开放，不过各摊位的营业时间由摊主自定。周日门外的Defensa街有圣佩德罗特尔莫集市（Feria de San Pedro Telmo），所以这一天人最多。想慢慢逛的话，建议选工作日上午前来。

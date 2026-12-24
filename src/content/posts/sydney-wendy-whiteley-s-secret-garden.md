@@ -1,6 +1,6 @@
 ---
 title: 'Wendy Whiteley''s Secret Garden: Sydney Travel Guide (4.8★)'
-description: Wendy Whiteley's Secret Garden is a free, always-open public garden in Lavender Bay, North Sydney, about a 10-minute walk from Milsons Point Station and next to Luna Park. 4.8★ (3,711 reviews) — what visitors say, hours, and tips.
+description: Wendy Whiteley's Secret Garden is a free, always-open public garden in Lavender Bay, North Sydney, about a 10-minute walk from Milsons Point Station and next to Luna Park. 4.8★ (3,711 reviews). What visitors say, hours, and tips.
 country: Australia
 region: Sydney
 category: hidden-gem

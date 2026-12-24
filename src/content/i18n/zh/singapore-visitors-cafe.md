@@ -1,9 +1,9 @@
 ---
 lang: zh
 slug: singapore-visitors-cafe
-srcHash: '41551d6c77f6'
+srcHash: 'a1cc74f8894a'
 title: Visitors Cafe：新加坡旅行指南
-description: 新加坡新晋网红店Visitors Cafe：这是一家怎样的咖啡馆、开在哪里、怎么去，一文看懂。
+description: Visitors Cafe是一家韩式全日咖啡馆，开在新加坡丹戎巴葛广场（Tanjong Pagar Plaza），主理团队还经营着Noci Pasta Bar、Seoul Noodle Shop和Wonderful Bapsang。
 quickAnswer: Visitors Cafe是一家韩式全日咖啡馆，开在新加坡丹戎巴葛广场（Tanjong Pagar Plaza），主理团队还经营着Noci Pasta Bar、Seoul Noodle Shop和Wonderful Bapsang。店铺外立面一片纯白，店内是首尔圣水洞式的布置：白墙、暖色原木，再加上低垂的灯光。凭着这套设计，它在网上迅速走红。想不排队就有座位，最好挑工作日上午去。这类新晋网红店变化快，出发前请先确认最新营业时间以及是否接受预订。
 faq:
   - q: Visitors Cafe具体在哪里？

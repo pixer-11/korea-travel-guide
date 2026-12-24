@@ -1,6 +1,6 @@
 ---
 title: Kapitan's Club in Kuala Lumpur
-description: 'Kapitan''s Club in Kuala Lumpur, Malaysia — a new/trending spot: what it is, where it is, and how to visit.'
+description: Kapitan's Club is a recently opened Straits/Peranakan-inspired restaurant inside the Yap Ah Shak House heritage building in Chow Kit, Kuala Lumpur — a foodie hub known for pairing old shophouse architecture with contemporary dining concepts.
 country: Malaysia
 region: Kuala Lumpur
 category: restaurant

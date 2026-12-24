@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: merida-arco-de-san-juan
-srcHash: '75d5976239c1'
+srcHash: 'f18ceb5d0c5b'
 title: 'Arco de San Juan: guía de viaje de Mérida (4.3★)'
 description: En el Centro de Mérida, sobre la Calle 64, se alza el Arco de San Juan, un arco de piedra de la época colonial situado junto al Parque de San Juan, a unos 10 minutos a pie al sur de la Plaza Grande. Con una valoración de 4.3★ (151 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: Junto al Parque de San Juan, sobre la Calle 64 del Centro de Mérida, se levanta el Arco de San Juan, un arco de piedra de la época colonial que queda a unos 10 minutos a pie al sur de la Plaza Grande. Al tratarse de una estructura pública sobre la calle, sin reja ni puerta, puede verse a cualquier hora. Conviene ir a primera hora de la mañana o ya de noche, porque el calor yucateco aprieta cada vez más conforme avanza el día.

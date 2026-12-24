@@ -1,10 +1,6 @@
 ---
 title: 'Dogo Onsen Main Building: Matsuyama Travel Guide (4.2★)'
-description: >-
-  Dogo Onsen Main Building in Matsuyama's Dogo district is a three-storey wooden
-  bathhouse from 1894, open daily 6:00am to 11:00pm, a short walk from Dogo
-  Onsen tram station. 4.2★ (16,763 reviews) — what visitors say, hours, and
-  tips.
+description: Dogo Onsen Main Building in Matsuyama's Dogo district is a three-storey wooden bathhouse from 1894, open daily 6:00am to 11:00pm, a short walk from Dogo Onsen tram station. 4.2★ (16,763 reviews). What visitors say, hours, and tips.
 country: Japan
 region: Matsuyama
 category: attraction

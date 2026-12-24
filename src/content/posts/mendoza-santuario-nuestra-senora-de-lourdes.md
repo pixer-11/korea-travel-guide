@@ -1,9 +1,6 @@
 ---
 title: 'Santuario Nuestra Señora de Lourdes: Mendoza Travel Guide'
-description: >-
-  Santuario Nuestra Señora de Lourdes is a hillside pilgrimage church and grotto
-  in El Challao, in the foothills northwest of central Mendoza, at P. Julio
-  Valicenti 3530. 4.7★ (12,654 reviews) — what visitors say, hours, and tips.
+description: Santuario Nuestra Señora de Lourdes is a hillside pilgrimage church and grotto in El Challao, in the foothills northwest of central Mendoza, at P. Julio Valicenti 3530. 4.7★ (12,654 reviews). What visitors say, hours, and tips.
 country: Argentina
 region: Mendoza
 category: attraction

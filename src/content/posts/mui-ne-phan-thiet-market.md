@@ -1,10 +1,6 @@
 ---
 title: 'Phan Thiết Market: Mui Ne Travel Guide (4.3★)'
-description: >-
-  Phan Thiết Market is the main covered market on Lý Thường Kiệt street in
-  central Phan Thiết, about 20 km west of the Mui Ne beach strip, and it's open
-  daily from 5:30am to 6pm. 4.3★ (4,245 reviews) — what visitors say, hours, and
-  tips.
+description: Phan Thiết Market is the main covered market on Lý Thường Kiệt street in central Phan Thiết, about 20 km west of the Mui Ne beach strip, and it's open daily from 5:30am to 6pm. 4.3★ (4,245 reviews). What visitors say, hours, and tips.
 country: Vietnam
 region: Mui Ne
 category: hidden-gem

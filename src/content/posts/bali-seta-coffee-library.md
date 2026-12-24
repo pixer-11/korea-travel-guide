@@ -1,6 +1,6 @@
 ---
 title: 'Seta Coffee Library: Bali Travel Guide'
-description: 'Seta Coffee Library in Bali, Indonesia — a new/trending spot: what it is, where it is, and how to visit.'
+description: Seta Coffee Library is a book-lined specialty coffee café on Jl. Raya Pengosekan in central Ubud, a short walk or scooter ride from the Monkey Forest and Ubud's main strip.
 country: Indonesia
 region: Bali
 category: hidden-gem

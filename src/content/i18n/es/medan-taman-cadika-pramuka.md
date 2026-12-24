@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: medan-taman-cadika-pramuka
-srcHash: 'a1f041a4ee0c'
+srcHash: 'b2fc4f3c0fa9'
 title: 'Taman Cadika Pramuka: Guía de Viaje de Medan (4.4★)'
 description: 'Taman Cadika Pramuka es un amplio parque público en Medan Johor, en Jalan Karya Wisata, cerca de Pangkalan Masyhur, muy popular entre las familias por su lago, su recinto de ciervos y sus zonas de picnic. 4.4★ (6.042 reseñas): qué opinan los visitantes, horarios y consejos prácticos.'
 quickAnswer: Taman Cadika Pramuka es un amplio parque público en Medan Johor, en Jalan Karya Wisata, cerca de Pangkalan Masyhur, muy popular entre las familias por su lago, su recinto de ciervos y sus zonas de picnic. No existe un dato único sobre el "mejor momento" para ir, pero las mañanas de entre semana son más tranquilas que las tardes de fin de semana, cuando se llena de familias locales. La entrada es gratuita, y conviene plantearlo como una escapada al aire libre de dos horas más que como un destino para el día completo.

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: goyang-bukhansanseong-fortress
-srcHash: '54e101fb09dc'
+srcHash: 'a3e3966cc6e8'
 title: 'Fortaleza de Bukhansanseong: guía de viaje de Goyang (4.5★)'
 description: 'La fortaleza de Bukhansanseong, en Goyang, es un circuito amurallado del siglo XVIII que asciende por la vertiente norte del Parque Nacional de Bukhansan. Se llega en autobús hasta el inicio de sendero de Bukhansanseong, en Bukhan-dong (Deogyang-gu). Valorada con 4.5★ (865 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: Por la vertiente norte del Parque Nacional de Bukhansan asciende la fortaleza de Bukhansanseong, un circuito de murallas de montaña levantado en el siglo XVIII en Goyang. Para llegar hay que tomar un autobús hasta el inicio de sendero de Bukhansanseong, en Bukhan-dong (Deogyang-gu). Lo ideal es ir a primera hora de la mañana de un día laborable, en primavera u otoño, cuando las crestas de granito y el pinar no están invadidos por las multitudes del fin de semana. Si quiere recorrer al menos un tramo completo de puerta a puerta y no quedarse solo en la zona de la entrada, resérvese media jornada.

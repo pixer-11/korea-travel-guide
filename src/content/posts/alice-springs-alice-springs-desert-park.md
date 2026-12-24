@@ -1,6 +1,6 @@
 ---
 title: "Alice Springs Desert Park: Travel Guide (4.6★)"
-description: "Alice Springs Desert Park sits on Larapinta Drive, roughly 7 km west of the Alice Springs town centre, at the foot of the West MacDonnell Ranges. 4.6★ (1,935 reviews) — what visitors say, hours, and tips."
+description: Alice Springs Desert Park sits on Larapinta Drive, roughly 7 km west of the Alice Springs town centre, at the foot of the West MacDonnell Ranges. 4.6★ (1,935 reviews). What visitors say, hours, and tips.
 country: "Australia"
 region: "Alice Springs"
 category: "attraction"

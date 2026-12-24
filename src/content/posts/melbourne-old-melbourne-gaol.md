@@ -1,6 +1,6 @@
 ---
 title: "Old Melbourne Gaol: Travel Guide (4.5★)"
-description: "Old Melbourne Gaol sits at 377 Russell St in the Melbourne CBD, a short walk from Melbourne Central station. 4.5★ (3,835 reviews) — what visitors say, hours, and tips."
+description: Old Melbourne Gaol sits at 377 Russell St in the Melbourne CBD, a short walk from Melbourne Central station. 4.5★ (3,835 reviews). What visitors say, hours, and tips.
 country: "Australia"
 region: "Melbourne"
 category: "hidden-gem"

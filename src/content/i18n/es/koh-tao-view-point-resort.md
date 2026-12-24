@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: koh-tao-view-point-resort
-srcHash: '88dbaf5464d4'
+srcHash: 'ef2c47e9b2f2'
 title: 'View Point Resort: guía de viaje de Koh Tao (4.6★)'
 description: 'View Point Resort se encuentra en la costa de Koh Tao, en la zona de Chalok Baan Kao de esta pequeña isla del Golfo de Tailandia, todavía poco conocido frente a las hileras de tiendas de buceo más al norte. 4.6★ (816 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: View Point Resort se encuentra en la costa de Koh Tao, en la zona de Chalok Baan Kao de esta pequeña isla del Golfo de Tailandia, todavía poco conocido frente a las hileras de tiendas de buceo más al norte. Cuenta con piscina exterior, restaurante y bar al aire libre, y spa, y al ser un resort permanece abierto las 24 horas. Conviene ir al atardecer desde la terraza de la piscina en lugar de al mediodía, cuando la luz es más plana.

@@ -1,10 +1,6 @@
 ---
 title: 'Mak''s Noodle: Where to Eat in Central (4.1★)'
-description: >-
-  Mak's Noodle on Wellington Street in Central serves small, precise bowls of
-  wonton noodles — thin egg noodles, springy shrimp wontons, a clean pork-bone
-  broth — in a narrow shopfront that's been doing this for decades. 4.1★ (2,378
-  reviews) — what visitors say, hours, and tips.
+description: Mak's Noodle on Wellington Street in Central serves small, precise bowls of wonton noodles (thin egg noodles, springy shrimp wontons, a clean pork-bone broth) in a narrow shopfront that's been doing this for decades. 4.1★ (2,378 reviews). What visitors say, hours, and tips.
 country: Hong Kong
 region: Central
 category: restaurant
@@ -48,38 +44,18 @@ place:
 tags:
   - central
   - street food
-quickAnswer: >-
-  Mak's Noodle on Wellington Street in Central serves small, precise bowls of
-  wonton noodles — thin egg noodles, springy shrimp wontons, a clean pork-bone
-  broth — in a narrow shopfront that's been doing this for decades. Go on the
-  earlier or later side; weekday afternoons from 5-9pm and weekends after 8pm
-  are noticeably calmer than the 11am-3pm weekend crush. It's open daily
-  11am-9pm, budget-friendly, and best treated as a quick, focused stop rather
-  than a leisurely meal.
+quickAnswer: Mak's Noodle on Wellington Street in Central serves small, precise bowls of wonton noodles (thin egg noodles, springy shrimp wontons, a clean pork-bone broth) in a narrow shopfront that's been doing this for decades. Go on the earlier or later side; weekday afternoons from 5-9pm and weekends after 8pm are noticeably calmer than the 11am-3pm weekend crush. It's open daily 11am-9pm, budget-friendly, and best treated as a quick, focused stop rather than a leisurely meal.
 faq:
   - q: What should I order at Mak's Noodle?
-    a: >-
-      The house specialty: wonton noodles, thin egg noodles in pork-bone broth
-      with shrimp wontons. Portions are small, so many diners add a side of
-      blanched choi sum or a second bowl.
+    a: 'The house specialty: wonton noodles, thin egg noodles in pork-bone broth with shrimp wontons. Portions are small, so many diners add a side of blanched choi sum or a second bowl.'
   - q: When is the quietest time to visit?
-    a: >-
-      Weekday afternoons from 5pm to 9pm, or weekends after 8pm. Avoid weekend
-      late-morning to early afternoon (11am-3pm), which is consistently the
-      busiest stretch.
+    a: Weekday afternoons from 5pm to 9pm, or weekends after 8pm. Avoid weekend late-morning to early afternoon (11am-3pm), which is consistently the busiest stretch.
   - q: How do I get to Mak's Noodle by MTR?
-    a: >-
-      It's at 77 Wellington Street, about a 5-8 minute walk from Central Station
-      (Exits D1/D2) or Sheung Wan Station (Exit E2).
+    a: It's at 77 Wellington Street, about a 5-8 minute walk from Central Station (Exits D1/D2) or Sheung Wan Station (Exit E2).
   - q: How much does a meal cost?
-    a: >-
-      Mak's is budget-friendly by Hong Kong standards, priced for a quick, small
-      bowl rather than a full sit-down meal — expect a modest, casual-eatery
-      price point.
+    a: Mak's is budget-friendly by Hong Kong standards, priced for a quick, small bowl rather than a full sit-down meal. Expect a modest, casual-eatery price point.
   - q: How long should I plan to stay?
-    a: >-
-      Most diners are in and out within 15-20 minutes. It's built for a fast,
-      focused meal, not lingering.
+    a: Most diners are in and out within 15-20 minutes. It's built for a fast, focused meal, not lingering.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-30'

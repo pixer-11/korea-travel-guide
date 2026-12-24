@@ -1,9 +1,6 @@
 ---
 title: 'Subhash Bose Park: Kochi Travel Guide (4.5★)'
-description: >-
-  Subhash Bose Park sits on Marine Drive in Kochi, right along the Kochi
-  backwaters, and it's the easiest lakefront stop for a walk between boat-jetty
-  errands. 4.5★ (30,036 reviews) — what visitors say, hours, and tips.
+description: Subhash Bose Park sits on Marine Drive in Kochi, right along the Kochi backwaters, and it's the easiest lakefront stop for a walk between boat-jetty errands. 4.5★ (30,036 reviews). What visitors say, hours, and tips.
 country: India
 region: Kochi
 category: attraction

@@ -1,6 +1,6 @@
 ---
 title: "Alamillo Park: Seville Travel Guide (4.6★)"
-description: "Alamillo Park (Parque del Alamillo) in Seville is a sprawling green space on the west bank of the Guadalquivir, split into two halves by the old riverbed. 4.6★ (11,029 reviews) — what visitors say, hours, and tips."
+description: Alamillo Park (Parque del Alamillo) in Seville is a sprawling green space on the west bank of the Guadalquivir, split into two halves by the old riverbed. 4.6★ (11,029 reviews). What visitors say, hours, and tips.
 country: "Spain"
 region: "Seville"
 category: "attraction"

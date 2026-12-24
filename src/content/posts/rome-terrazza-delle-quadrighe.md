@@ -1,10 +1,6 @@
 ---
 title: 'Terrazza delle Quadrighe: Rome Travel Guide (4.6★)'
-description: >-
-  Terrazza delle Quadrighe is the roof terrace on top of the Vittoriano in
-  Rome's Piazza Venezia, reached by a glass lift, with 360° views over the Roman
-  Forum, the Colosseum and St Peter's dome. 4.6★ (590 reviews) — what visitors
-  say, hours, and tips.
+description: Terrazza delle Quadrighe is the roof terrace on top of the Vittoriano in Rome's Piazza Venezia, reached by a glass lift, with 360° views over the Roman Forum, the Colosseum and St Peter's dome. 4.6★ (590 reviews). What visitors say, hours, and tips.
 country: Italy
 region: Rome
 category: attraction

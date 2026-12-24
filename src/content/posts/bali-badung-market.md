@@ -1,9 +1,6 @@
 ---
 title: 'Badung Market: Bali Travel Guide (4.5★)'
-description: >-
-  Badung Market (Pasar Badung) in Denpasar is Bali's largest traditional market,
-  open 24 hours every day, spread over several floors along the Badung River in
-  Dauh Puri Kangin. 4.5★ (18,581 reviews) — what visitors say, hours, and tips.
+description: Badung Market (Pasar Badung) in Denpasar is Bali's largest traditional market, open 24 hours every day, spread over several floors along the Badung River in Dauh Puri Kangin. 4.5★ (18,581 reviews). What visitors say, hours, and tips.
 country: Indonesia
 region: Bali
 category: hidden-gem

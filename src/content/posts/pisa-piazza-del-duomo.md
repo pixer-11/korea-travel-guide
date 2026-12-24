@@ -1,10 +1,6 @@
 ---
 title: 'Piazza del Duomo: Pisa Travel Guide (4.7★)'
-description: >-
-  Piazza del Duomo in Pisa, also called the Piazza dei Miracoli, is a walled
-  lawn in the city's northwest corner holding the Leaning Tower, the cathedral,
-  the Baptistery and the Camposanto. 4.7★ (143,453 reviews) — what visitors say,
-  hours, and tips.
+description: Piazza del Duomo in Pisa, also called the Piazza dei Miracoli, is a walled lawn in the city's northwest corner holding the Leaning Tower, the cathedral, the Baptistery and the Camposanto. 4.7★ (143,453 reviews). What visitors say, hours, and tips.
 country: Italy
 region: Pisa
 category: hidden-gem

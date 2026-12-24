@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: sunshine-coast-kondalilla-national-park
-srcHash: '5f0d53f49f87'
+srcHash: '4aad969cddbe'
 title: 'Parque Nacional Kondalilla: guía de viaje por la Sunshine Coast (4.7★)'
 description: En el interior de la Sunshine Coast, a pocos minutos de Montville, el Parque Nacional Kondalilla protege un bosque lluvioso en Flaxton. Con 4.7★ (1,747 reseñas), reunimos aquí opiniones de visitantes, horarios y consejos.
 quickAnswer: El Parque Nacional Kondalilla (Kondalilla National Park) protege un bosque lluvioso en Flaxton, en el interior de la Sunshine Coast y a pocos minutos de Montville. Sus senderos llevan hasta las cataratas Kondalilla y a una poza y unas piscinas naturales del arroyo Skene (Skene Creek). Los fines de semana hay mucha gente de 8am a 8pm, así que, si puede, vaya entre semana. Para completar el circuito de las cataratas, cuente con dos o tres horas.

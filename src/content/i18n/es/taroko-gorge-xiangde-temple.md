@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: taroko-gorge-xiangde-temple
-srcHash: 'c86930b9fd0b'
+srcHash: '2b57bd4fa4ff'
 title: 'Templo Xiangde: Guía de viaje del Desfiladero de Taroko (4,5★)'
 description: 'El Templo Xiangde se alza sobre la aldea de Tianxiang, en el Desfiladero de Taroko, y se llega tras una empinada subida de 15 a 20 minutos desde el puente colgante cercano al albergue católico. 4,5★ (1.310 reseñas): qué opinan los visitantes, horarios y consejos.'
 quickAnswer: El Templo Xiangde se alza sobre la aldea de Tianxiang, en el Desfiladero de Taroko, y se llega tras una empinada subida de 15 a 20 minutos desde el puente colgante cercano al albergue católico. Abre todos los días de 8:00 a 16:00 y, aunque los fines de semana atrae autobuses turísticos entre las 10:00 y las 14:00, el resto de la franja de 8:00 a 16:00 suele estar tranquilo. Calcule unos 45 minutos para la ida y vuelta, incluidas las escaleras, o menos si se salta la pagoda.

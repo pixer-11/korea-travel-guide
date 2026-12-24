@@ -1,6 +1,6 @@
 ---
 title: "Sentinel Pass: Lake Louise Travel Guide (4.9★)"
-description: "Sentinel Pass near Lake Louise is a steep day hike from the Moraine Lake trailhead. 4.9★ (259 reviews) — what visitors say, hours, and tips."
+description: Sentinel Pass near Lake Louise is a steep day hike from the Moraine Lake trailhead. 4.9★ (259 reviews). What visitors say, hours, and tips.
 country: "Canada"
 region: "Lake Louise"
 category: "attraction"

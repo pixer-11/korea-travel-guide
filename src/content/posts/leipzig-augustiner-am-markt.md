@@ -1,9 +1,6 @@
 ---
 title: 'Augustiner Am Markt: Where to Eat in Leipzig (4.3★)'
-description: >-
-  Augustiner Am Markt is a Bavarian restaurant at Markt 5-6 on Leipzig's main
-  market square, facing the Old Town Hall, serving sausages, cold snack boards,
-  beer and pastries. 4.3★ (5,318 reviews) — what visitors say, hours, and tips.
+description: Augustiner Am Markt is a Bavarian restaurant at Markt 5-6 on Leipzig's main market square, facing the Old Town Hall, serving sausages, cold snack boards, beer and pastries. 4.3★ (5,318 reviews). What visitors say, hours, and tips.
 country: Germany
 region: Leipzig
 category: restaurant

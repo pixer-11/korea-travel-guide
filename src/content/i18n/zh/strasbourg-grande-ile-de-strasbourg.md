@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: strasbourg-grande-ile-de-strasbourg
-srcHash: '0440f9b8607e'
+srcHash: '2fa0d5d44e55'
 title: 斯特拉斯堡大岛旅行指南（4.7★）
 description: 斯特拉斯堡大岛（Grande-Île）位于法国斯特拉斯堡市中心，四周被伊尔河与伪城墙运河（Fossé du Faux-Rempart）环抱。大教堂、小法兰西和罗昂宫都集中在岛上，从一头走到另一头大约只需20分钟。评分4.7★（1,180条评价），本文汇总游客评价、开放时间和游览建议。
 quickAnswer: 斯特拉斯堡大岛（Grande-Île）位于法国斯特拉斯堡市中心，四周被伊尔河与伪城墙运河（Fossé du Faux-Rempart）环抱。大教堂、小法兰西和罗昂宫都集中在岛上，从一头走到另一头大约只需20分钟。大岛是开放的城市街区，任何时段都可以随意漫步。建议至少留出一整天：清早先去大教堂，小法兰西留到傍晚再逛。

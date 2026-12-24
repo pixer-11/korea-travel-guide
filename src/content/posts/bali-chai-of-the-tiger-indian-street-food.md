@@ -78,29 +78,15 @@ quickAnswer: >-
   curry-house spread, and bring cash as backup even if cards are accepted.
 faq:
   - q: How do I get to CHAI OF THE TIGER from central Ubud?
-    a: >-
-      It's in Banjar Tebesaya, Peliatan, about 15–20 minutes on foot from Monkey
-      Forest Road, or a few minutes by scooter, Grab, or Gojek. There's no
-      direct public transit, so private transport is easiest.
+    a: It's in Banjar Tebesaya, Peliatan, about 15–20 minutes on foot from Monkey Forest Road, or a few minutes by scooter, Grab, or Gojek. There's no direct public transit, so private transport is easiest.
   - q: What kind of food does it serve?
-    a: >-
-      Indian street food — chaat, kathi rolls, samosas, and masala chai — rather
-      than a full curry-and-biryani restaurant menu. Portions suit ordering a
-      few dishes to share.
+    a: Indian street food — chaat, kathi rolls, samosas, and masala chai — rather than a full curry-and-biryani restaurant menu. Portions suit ordering a few dishes to share.
   - q: How much does a meal cost?
-    a: >-
-      Prices aren't published here reliably since street-food menus shift;
-      expect casual, snack-style pricing typical of Ubud cafés, and confirm
-      current prices on arrival.
-  - q: 'Is it busy, and should I book ahead?'
-    a: >-
-      It's well-rated (4.6 from ~795 reviews) but still under the radar, so
-      booking generally isn't necessary — just avoid the tight 12:30–1:30pm
-      lunch rush for the easiest seating.
+    a: Prices aren't published here reliably since street-food menus shift; expect casual, snack-style pricing typical of Ubud cafés, and confirm current prices on arrival.
+  - q: Is it busy, and should I book ahead?
+    a: It's well-rated (4.6 from ~795 reviews) but still under the radar, so booking generally isn't necessary. Just avoid the tight 12:30–1:30pm lunch rush for the easiest seating.
   - q: What else is nearby?
-    a: >-
-      Peliatan Royal Palace (Legong dance performances), local art studios, and
-      an easy walk or scooter ride to central Ubud's markets and rice terraces.
+    a: Peliatan Royal Palace (Legong dance performances), local art studios, and an easy walk or scooter ride to central Ubud's markets and rice terraces.
 aiGenerated: true
 updatedDate: '2026-11-26'
 draft: false

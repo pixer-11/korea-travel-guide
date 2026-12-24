@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: arlington-bts-world-tour-arlington
-srcHash: '05cfcb33b3de'
+srcHash: '71c63b1527fa'
 title: BTS世界巡演阿灵顿站：观演须知（阿灵顿）
 description: BTS第四次世界巡演阿灵顿站的日程为2026年8月15日至16日，地点为得克萨斯州阿灵顿的AT&T体育场（AT&T Stadium）。这是成员们服完韩国义务兵役后的首轮体育场巡演。
 quickAnswer: BTS第四次世界巡演阿灵顿站的日程为2026年8月15日至16日，地点为得克萨斯州阿灵顿的AT&T体育场（AT&T Stadium）。这是成员们服完韩国义务兵役后的首轮体育场巡演。门票只通过两类渠道发售：一是BTS/Big Hit Music官方巡演渠道，二是Ticketmaster和AT&T体育场的认证售票处。

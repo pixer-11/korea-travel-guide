@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: toronto-pocket-planet-canada
-srcHash: '43386d8c24df'
+srcHash: '09bd033f65f5'
 title: Pocket Planet Canada：多伦多旅行指南（4.9★）
 description: Pocket Planet Canada是多伦多市中心的一处景点，地址为10 Dundas St E，位于央街（Yonge）与登打士街（Dundas）路口，从1号线登打士站步行片刻即到。评分4.9★（4,024条评价）。本文汇总游客评价、开放时间与实用贴士。
 quickAnswer: Pocket Planet Canada是多伦多市中心的一处景点，地址为10 Dundas St E，就在央街与登打士街路口，从1号线登打士站步行片刻即到。工作日上午10点至中午12点通常最清静。周末中午12点至下午6点是人流高峰，最好避开。目前周四至周六营业到晚上9点。

@@ -10,12 +10,12 @@ eventEndDate: '2026-09-05'
 tags:
   - hanoi
   - event
-quickAnswer: Miss World 2026 — the pageant's 75th anniversary edition — was set for August 9 to September 5, 2026, with roughly 130 national delegates on a monthlong tour of Vietnam. The schedule placed early contestant activities and cultural events in Hanoi and the grand finale in Ho Chi Minh City on September 5, with a live broadcast. The specific venue, the detailed host-city split and ticket sales were not part of the announcement.
+quickAnswer: Miss World 2026 (the pageant's 75th anniversary edition) was set for August 9 to September 5, 2026, with roughly 130 national delegates on a monthlong tour of Vietnam. The schedule placed early contestant activities and cultural events in Hanoi and the grand finale in Ho Chi Minh City on September 5, with a live broadcast. The specific venue, the detailed host-city split and ticket sales were not part of the announcement.
 faq:
   - q: When exactly is Miss World 2026?
     a: August 9 to September 5, 2026. The grand finale was scheduled for September 5 in Ho Chi Minh City, broadcast live, closing a four-week programme built around the pageant's 75th anniversary.
   - q: Will the whole event happen in one city?
-    a: No — the announced programme spread contestant arrivals and early events across Vietnam, with Hanoi featuring in the northern leg, while the grand finale was set for Ho Chi Minh City.
+    a: No, the announced programme spread contestant arrivals and early events across Vietnam, with Hanoi featuring in the northern leg, while the grand finale was set for Ho Chi Minh City.
   - q: How do I get tickets to the finale?
     a: Ticket details were not part of the announcement, and no on-sale date was given. In past editions, some sub-competitions and fast-track finals have been open to ticketed public attendance.
   - q: What's the best way to travel between Hanoi and Ho Chi Minh City?

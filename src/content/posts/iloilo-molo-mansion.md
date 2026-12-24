@@ -1,9 +1,6 @@
 ---
 title: 'Molo Mansion: Iloilo Travel Guide (4.5★)'
-description: >-
-  Molo Mansion is a restored early-1900s ancestral home in Molo, Iloilo City,
-  now housing a café and souvenir shop full of local artisanal goods. 4.5★
-  (1,657 reviews) — what visitors say, hours, and tips.
+description: Molo Mansion is a restored early-1900s ancestral home in Molo, Iloilo City, now housing a café and souvenir shop full of local artisanal goods. 4.5★ (1,657 reviews). What visitors say, hours, and tips.
 country: Philippines
 region: Iloilo
 category: attraction

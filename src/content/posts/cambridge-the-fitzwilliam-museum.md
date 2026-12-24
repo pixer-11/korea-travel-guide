@@ -1,6 +1,6 @@
 ---
 title: 'The Fitzwilliam Museum: Cambridge Travel Guide (4.7★)'
-description: The Fitzwilliam Museum is the University of Cambridge's art and antiquities museum on Trumpington Street, a 10-minute walk south of King's College. 4.7★ (9,491 reviews) — what visitors say, hours, and tips.
+description: The Fitzwilliam Museum is the University of Cambridge's art and antiquities museum on Trumpington Street, a 10-minute walk south of King's College. 4.7★ (9,491 reviews). What visitors say, hours, and tips.
 country: United Kingdom
 region: Cambridge
 category: attraction

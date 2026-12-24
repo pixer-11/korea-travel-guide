@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cancun-mumma-rooftop-bar
-srcHash: '267f72d737d0'
+srcHash: 'd76717b1e990'
 title: 'MUMMA Rooftop Bar: guía de viaje de Cancún (4.6★)'
 description: En el tercer piso del Nomads Hotel, Hostel & Rooftop Pool, sobre la avenida Carlos Nader, MUMMA Rooftop Bar es un bar y asador en azotea de precio medio situado en el centro de Cancún, lejos de la Zona Hotelera. Con 4.6★ (1,250 reseñas), le contamos qué opinan los visitantes, cuál es su horario y algunos consejos.
 quickAnswer: En el tercer piso del Nomads Hotel, Hostel & Rooftop Pool, sobre la avenida Carlos Nader, se encuentra MUMMA Rooftop Bar, un bar y asador en azotea de precio medio. Está en el centro de Cancún, bastante lejos de la Zona Hotelera. Los fines de semana, el momento más tranquilo va de 11am a 5pm y el de mayor afluencia, de 8pm a 11pm. Actualmente cierra a las 2am de domingo a miércoles y a las 3am de jueves a sábado.

@@ -46,27 +46,15 @@ quickAnswer: >-
   Street.
 faq:
   - q: Do I need a separate ticket for the Temple of Domitian?
-    a: >-
-      No — it's included in the standard Ephesus archaeological site entrance
-      ticket, since it sits directly on Curetes Street within the ruins.
+    a: No, it's included in the standard Ephesus archaeological site entrance ticket, since it sits directly on Curetes Street within the ruins.
   - q: How much time should I set aside just for this spot?
-    a: >-
-      5-10 minutes at the temple substructure and museum building, though it's
-      best combined with a 2.5-3 hour walk through all of Ephesus.
+    a: 5-10 minutes at the temple substructure and museum building, though it's best combined with a 2.5-3 hour walk through all of Ephesus.
   - q: What's the best way to get there from Izmir city?
-    a: >-
-      Take an intercity bus or minibus from Izmir's otogar to Selçuk (about an
-      hour), then a short taxi or 30-40 minute walk to the Ephesus gates.
-  - q: 'Is this considered a must-see, or skippable?'
-    a: >-
-      It's a quieter, less-visited part of Ephesus compared to the Library of
-      Celsus or Great Theatre, which makes it a good spot to slow down without
-      crowds.
+    a: Take an intercity bus or minibus from Izmir's otogar to Selçuk (about an hour), then a short taxi or 30-40 minute walk to the Ephesus gates.
+  - q: Is this considered a must-see, or skippable?
+    a: It's a quieter, less-visited part of Ephesus compared to the Library of Celsus or Great Theatre, which makes it a good spot to slow down without crowds.
   - q: What else is nearby worth combining with this visit?
-    a: >-
-      The Temple of Hadrian, the Terrace Houses (separate ticket), and the
-      Ephesus Museum in Selçuk, which displays artifacts found at the temple
-      site.
+    a: The Temple of Hadrian, the Terrace Houses (separate ticket), and the Ephesus Museum in Selçuk, which displays artifacts found at the temple site.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-08'

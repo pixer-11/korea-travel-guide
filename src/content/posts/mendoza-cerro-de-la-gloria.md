@@ -1,9 +1,6 @@
 ---
 title: 'Cerro de la Gloria: Mendoza Travel Guide (4.7★)'
-description: >-
-  Cerro de la Gloria is the hill inside Parque General San Martín, on the
-  western edge of Mendoza city, topped by the bronze Monument to the Army of the
-  Andes. 4.7★ (3,051 reviews) — what visitors say, hours, and tips.
+description: Cerro de la Gloria is the hill inside Parque General San Martín, on the western edge of Mendoza city, topped by the bronze Monument to the Army of the Andes. 4.7★ (3,051 reviews). What visitors say, hours, and tips.
 country: Argentina
 region: Mendoza
 category: attraction

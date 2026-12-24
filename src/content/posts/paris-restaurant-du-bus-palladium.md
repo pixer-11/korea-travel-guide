@@ -1,6 +1,6 @@
 ---
 title: 'Restaurant du Bus Palladium: Paris Travel Guide'
-description: 'Restaurant du Bus Palladium in Paris, France — a new/trending spot: what it is, where it is, and how to visit.'
+description: Restaurant du Bus Palladium is the new all-day restaurant inside the hotel that has risen on the site of the old Bus Palladium rock club in Paris's 9th arrondissement, near Pigalle and South Pigalle (SoPi).
 country: France
 region: Paris
 category: hidden-gem

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: fujairah-fujairah-heritage-village
-srcHash: '463586a23682'
+srcHash: '2973e9893a9f'
 title: 'Aldea Patrimonial de Fujairah: guía de viaje (4.5★)'
 description: En Al Sharyah, a las afueras de la ciudad de Fujairah, la Aldea Patrimonial de Fujairah es un museo al aire libre dedicado a la vida tradicional de la costa este. Tiene una valoración de 4.5★ (179 reseñas). Aquí encontrará las opiniones de los visitantes, el horario y algunos consejos.
 quickAnswer: En Al Sharyah, a las afueras de la ciudad de Fujairah, se encuentra la Aldea Patrimonial de Fujairah (Fujairah Heritage Village), un museo al aire libre que recrea la vida tradicional de la costa este. Casi todos los días abre de 8am a 6:30pm, aunque los viernes solo lo hace de 2:30 a 6:30pm. Calcule alrededor de una hora de visita y, en los meses más frescos (de octubre a abril), procure llegar temprano. Muy cerca están el Fuerte de Fujairah y los Jardines de Ain Al Madhab, que combinan muy bien con la aldea.

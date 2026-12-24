@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: toulouse-place-du-capitole
-srcHash: 'b4cebf2eb35f'
+srcHash: '8612b209c797'
 title: 'Plaza del Capitolio (Place du Capitole): guía de viaje de Toulouse (4.6★)'
 description: En pleno centro de Toulouse, la plaza del Capitolio es una enorme explanada presidida por el Capitolio, un edificio de ladrillo rosado y piedra que alberga a la vez el ayuntamiento y la ópera. Con 4.6★ (32,995 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y consejos prácticos.
 quickAnswer: La plaza del Capitolio (Place du Capitole) es la plaza mayor del centro de Toulouse. Ante esta enorme explanada se alza el Capitolio, de ladrillo rosado y piedra, que acoge tanto el ayuntamiento como la ópera. La plaza está abierta a todas horas y los salones de gala del edificio, decorados con frescos, se visitan gratis. Como el palacio fija sus propios horarios de visita, conviene consultar la web oficial del ayuntamiento antes de ir.

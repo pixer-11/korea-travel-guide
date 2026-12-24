@@ -1,9 +1,6 @@
 ---
 title: 'Faneuil Hall Marketplace: Boston Travel Guide (4.5★)'
-description: >-
-  Faneuil Hall Marketplace in downtown Boston is a set of three historic granite
-  market buildings and a cobblestone promenade beside Faneuil Hall. 4.5★ (49,390
-  reviews) — what visitors say, hours, and tips.
+description: Faneuil Hall Marketplace in downtown Boston is a set of three historic granite market buildings and a cobblestone promenade beside Faneuil Hall. 4.5★ (49,390 reviews). What visitors say, hours, and tips.
 country: United States
 region: Boston
 category: hidden-gem

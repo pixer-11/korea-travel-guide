@@ -1,6 +1,6 @@
 ---
 title: 'Little Luck: Los Angeles Travel Guide'
-description: 'Little Luck in Los Angeles, United States — a new/trending spot: what it is, where it is, and how to visit.'
+description: Little Luck is the new Japanese restaurant from H.wood Group (the team behind The Nice Guy and Delilah) in Los Angeles, opening for fall 2026 under executive chef Erik Idos.
 country: United States
 region: Los Angeles
 category: trendy

@@ -1,6 +1,6 @@
 ---
 title: "Museum of Brisbane: Travel Guide (4.5★)"
-description: "Museum of Brisbane is on Level 3 of Brisbane City Hall, 64 Adelaide St, facing King George Square in the Brisbane CBD. It opens daily from 10am to 5pm. 4.5★ (3,540 reviews) — what visitors say, hours, and tips."
+description: Museum of Brisbane is on Level 3 of Brisbane City Hall, 64 Adelaide St, facing King George Square in the Brisbane CBD. It opens daily from 10am to 5pm. 4.5★ (3,540 reviews). What visitors say, hours, and tips.
 country: "Australia"
 region: "Brisbane"
 category: "hidden-gem"

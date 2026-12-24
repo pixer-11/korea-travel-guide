@@ -1,6 +1,6 @@
 ---
 title: "Riccarton House and Bush: Christchurch Travel Guide (4.6★)"
-description: "Riccarton House and Bush is a heritage homestead and native forest remnant at 16 Kahu Road in Fendalton, about 3km west of Christchurch's city centre. 4.6★ (2,319 reviews) — what visitors say, hours, and tips."
+description: Riccarton House and Bush is a heritage homestead and native forest remnant at 16 Kahu Road in Fendalton, about 3km west of Christchurch's city centre. 4.6★ (2,319 reviews). What visitors say, hours, and tips.
 country: "New Zealand"
 region: "Christchurch"
 category: "attraction"

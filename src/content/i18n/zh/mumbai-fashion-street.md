@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: mumbai-fashion-street
-srcHash: 'd46e37cdd41f'
+srcHash: 'bcf93fa028f6'
 title: 孟买购物指南：时尚街（Fashion Street）攻略（4.0★）
 description: 时尚街位于孟买丘吉尔门（Churchgate），沿新海洋大道（New Marine Lines）分布，就在孟买体育俱乐部（Bombay Gymkhana）对面，每天10:00至22:00营业。4.0星评分（43,183条评价），本文汇总游客评价、营业时间与实用建议。
 quickAnswer: 时尚街位于孟买丘吉尔门（Churchgate），是新海洋大道（New Marine Lines）上孟买体育俱乐部（Bombay Gymkhana）对面的一整条路边摊集市，每天10:00至22:00营业。这里积累了超过43,000条评价，人气一直很旺，如果想悠闲逛逛，建议工作日上午10点到下午1点之间前往。周末下午2点以后要避开，那时人潮会一直持续到打烊，挤得几乎走不动。

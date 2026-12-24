@@ -1,7 +1,7 @@
 ---
 lang: ja
 slug: macau-peninsula-wong-chi-kei
-srcHash: '0d8f872a350e'
+srcHash: '5c5d11a346af'
 title: 黄枝記（Wong Chi Kei）：マカオ半島で食べるならここ（4.1★）
 description: 十月初五街にある黄枝記は、マカオ半島で手頃な値段で食べられる広東式の麺店です。評価は4.1★（285件のレビュー）。訪れた人の声や営業時間、楽しみ方のコツをまとめました。
 quickAnswer: 十月初五街（Rua de Cinco de Outubro）の黄枝記（Wong Chi Kei）は、マカオ半島にある手頃な値段の広東式麺店です。おすすめは雲呑麺、蝦子撈麺、そしてお粥です。営業は毎日午前10時〜深夜0時です。早めの昼食にも、セナド広場の西に広がる旧市街を歩いたあとの夜食にも使えます。

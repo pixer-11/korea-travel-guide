@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kolkata-new-market-kolkata
-srcHash: '04f8ca3af4e4'
+srcHash: 'fb1326c30b5c'
 title: 'New Market: guía de viaje de Calcuta (4,4★)'
 description: 'New Market Calcuta es el bazar victoriano cubierto de Lindsay Street, en el barrio de Dharmatala, a unos diez minutos a pie de la estación de metro Esplanade. 4,4★ (44.082 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: New Market Calcuta es el bazar victoriano cubierto de Lindsay Street, en el barrio de Dharmatala, a unos diez minutos a pie de la estación de metro Esplanade. Abre todos los días de 10:30 a 20:30. Para una visita tranquila, conviene ir entre semana de 11:00 a 12:00, y evitar los fines de semana de 14:00 a 20:00, que es cuando hay más gente.

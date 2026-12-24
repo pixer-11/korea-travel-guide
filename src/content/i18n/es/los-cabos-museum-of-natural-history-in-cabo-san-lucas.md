@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: los-cabos-museum-of-natural-history-in-cabo-san-lucas
-srcHash: '972c600c3e71'
+srcHash: '7bb094095dd6'
 title: 'Museo de Historia Natural de Cabo San Lucas: guía de viaje de Los Cabos'
 description: En plena Plaza Amelia Wilkes, en el barrio del Centro, se encuentra el Museo de Historia Natural de Cabo San Lucas, a pocos minutos a pie cuesta arriba desde la marina. Con 4.3★ (672 reseñas), le contamos qué opinan los visitantes, sus horarios y algunos consejos.
 quickAnswer: En plena Plaza Amelia Wilkes, en el barrio del Centro, se encuentra el Museo de Historia Natural de Cabo San Lucas, a pocos minutos a pie cuesta arriba desde la marina. Este pequeño museo está dedicado a la geología y la arqueología de Baja California Sur, y la mayoría de la gente lo recorre en menos de una hora. Abre de lunes a sábado de 10am a 3pm y cierra los domingos, así que conviene ir por la mañana.

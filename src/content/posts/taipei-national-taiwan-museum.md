@@ -1,9 +1,6 @@
 ---
 title: 'National Taiwan Museum: Taipei Travel Guide (4.6★)'
-description: >-
-  The National Taiwan Museum sits in 228 Peace Memorial Park, a two-minute walk
-  from NTU Hospital MRT Station (Red Line, Exit 1). 4.6★ (14,204 reviews) — what
-  visitors say, hours, and tips.
+description: The National Taiwan Museum sits in 228 Peace Memorial Park, a two-minute walk from NTU Hospital MRT Station (Red Line, Exit 1). 4.6★ (14,204 reviews). What visitors say, hours, and tips.
 country: Taiwan
 region: Taipei
 category: attraction
@@ -57,29 +54,15 @@ quickAnswer: >-
   at opening or after 3pm to dodge the tour groups.
 faq:
   - q: How do I get to the National Taiwan Museum by MRT?
-    a: >-
-      Take the Red Line to NTU Hospital Station and exit via Exit 1. The museum
-      is a two-minute walk through 228 Peace Memorial Park.
+    a: Take the Red Line to NTU Hospital Station and exit via Exit 1. The museum is a two-minute walk through 228 Peace Memorial Park.
   - q: What are the opening hours?
-    a: >-
-      Tuesday through Sunday, 9:30am to 5:00pm. It's closed every Monday, and
-      last entry is typically around 4:30pm — worth confirming at the ticket
-      counter.
+    a: Tuesday through Sunday, 9:30am to 5:00pm. It's closed every Monday, and last entry is typically around 4:30pm. Worth confirming at the ticket counter.
   - q: How long should I plan to spend there?
-    a: >-
-      Most visitors spend one to two hours in the main building. Add another
-      hour if you're combining it with the nearby Land Bank Exhibition Hall's
-      dinosaur gallery.
+    a: Most visitors spend one to two hours in the main building. Add another hour if you're combining it with the nearby Land Bank Exhibition Hall's dinosaur gallery.
   - q: When is it least crowded?
-    a: >-
-      Right at opening (9:30am) or after 3pm on weekdays. It's a very popular
-      stop on the Taipei sightseeing circuit, so weekend mid-mornings and early
-      afternoons draw the biggest tour-group crowds.
+    a: Right at opening (9:30am) or after 3pm on weekdays. It's a very popular stop on the Taipei sightseeing circuit, so weekend mid-mornings and early afternoons draw the biggest tour-group crowds.
   - q: What's nearby if I want to make a half-day of it?
-    a: >-
-      228 Peace Memorial Park surrounds the museum, and the Land Bank Exhibition
-      Hall and Presidential Office Building are both within easy walking
-      distance.
+    a: 228 Peace Memorial Park surrounds the museum, and the Land Bank Exhibition Hall and Presidential Office Building are both within easy walking distance.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-23'

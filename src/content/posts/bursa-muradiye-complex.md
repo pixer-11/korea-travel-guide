@@ -1,10 +1,6 @@
 ---
 title: 'Muradiye Complex: Bursa Travel Guide (4.9★)'
-description: >-
-  The Muradiye Complex in Bursa's Muradiye district, west of the city centre, is
-  Sultan Murad II's 15th-century mosque, madrasa and walled garden of royal
-  tombs, and you need 1–1.5 hours for it. 4.9★ (3,920 reviews) — what visitors
-  say, hours, and tips.
+description: The Muradiye Complex in Bursa's Muradiye district, west of the city centre, is Sultan Murad II's 15th-century mosque, madrasa and walled garden of royal tombs, and you need 1–1.5 hours for it. 4.9★ (3,920 reviews). What visitors say, hours, and tips.
 country: Turkey
 region: Bursa
 category: hidden-gem

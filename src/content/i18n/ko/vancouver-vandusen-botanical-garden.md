@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: vancouver-vandusen-botanical-garden
-srcHash: 'dcae659b6fb2'
+srcHash: '2dc46c71991f'
 title: '밴듀슨 식물원: 밴쿠버 여행 가이드 (4.7★)'
 description: 밴듀슨 식물원은 밴쿠버 쇼너시(Shaughnessy) 지역의 5251 Oak St에 있습니다. 캐나다 라인 오크리지–41번가(Oakridge–41st Avenue)역에서 걸어서 15–20분 정도 걸리고, 오크 스트리트 버스를 타면 바로 옆에서 내릴 수 있습니다. 4.7★(리뷰 13,989개)를 받은 이곳의 방문객 평가와 운영 시간, 알아 두면 좋은 팁을 정리했습니다.
 quickAnswer: 밴듀슨 식물원(VanDusen Botanical Garden)은 밴쿠버 쇼너시(Shaughnessy) 지역의 5251 Oak St에 있습니다. 캐나다 라인 오크리지–41번가(Oakridge–41st Avenue)역에서 걸어서 15–20분 정도 걸리고, 오크 스트리트 버스를 타면 바로 옆에서 내릴 수 있습니다. 현재는 매일 오전 10시–오후 2시에 문을 엽니다. 평일 오전 10시–11시가 대체로 가장 한산합니다. 반면 주말 오전 11시–오후 2시는 가장 붐비므로 이 시간대는 피하는 것이 좋습니다.

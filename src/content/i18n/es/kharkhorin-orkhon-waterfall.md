@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kharkhorin-orkhon-waterfall
-srcHash: '49a064d9f308'
+srcHash: '4799db095495'
 title: 'Cascada del Orjón: guía de viaje desde Jarjorin (4.7★)'
 description: En el alto valle del Orjón, la cascada del Orjón (Ulaan Tsutgalan) se precipita por un desfiladero de basalto, a un largo trayecto en 4x4 al suroeste de Jarjorin (provincia de Övörjangai). Con 4.7★ y 317 reseñas, aquí encontrará las opiniones de los visitantes, los horarios y consejos prácticos.
 quickAnswer: La cascada del Orjón (Ulaan Tsutgalan) cae por un desfiladero de basalto en el alto valle del Orjón. Desde Jarjorin, en la provincia de Övörjangai, se llega tras un largo trayecto en 4x4 hacia el suroeste. Su mayor caudal coincide con julio y agosto, cuando ya han pasado las lluvias estivales; en primavera, en cambio, puede quedarse en un hilo de agua. Conviene reservarle un día entero desde Jarjorin, aunque lo ideal es pasar la noche en algún campamento de yurtas cercano.

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: washington-dc-tudor-place
-srcHash: '978c5d480cd5'
+srcHash: 'cacb452f3d89'
 title: 'Tudor Place: guía de viaje de Washington DC (4.5★)'
 description: 'Tudor Place es una casa museo neoclásica de 1816 situada en 1644 31st St NW, en Georgetown, Washington DC, que se recorre mediante visitas guiadas cada hora y cuyos jardines pueden explorarse libremente después. 4.5★ (628 reseñas): esto es lo que dicen los visitantes, el horario y algunos consejos.'
 quickAnswer: Tudor Place es una casa museo neoclásica de 1816 situada en 1644 31st St NW, en Georgetown, Washington DC, que se recorre mediante visitas guiadas cada hora y cuyos jardines pueden explorarse libremente después. Abre de martes a sábado de 10:00 a 16:00 y los domingos de 12:00 a 16:00; permanece cerrada los lunes. Los fines de semana son los días de mayor afluencia durante todo el tramo de 10:00 a 16:00, así que conviene reservar un horario entre martes y viernes si es posible.

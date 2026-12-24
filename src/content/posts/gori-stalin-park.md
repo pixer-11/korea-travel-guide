@@ -1,10 +1,6 @@
 ---
 title: 'Stalin Park: Gori Travel Guide (4.3★)'
-description: >-
-  Stalin Park in Gori, Georgia, is the landscaped ground on Stalin Avenue that
-  surrounds the Joseph Stalin Museum, his birth house under a columned pavilion
-  and his green railway carriage. 4.3★ (3,181 reviews) — what visitors say,
-  hours, and tips.
+description: Stalin Park in Gori, Georgia, is the landscaped ground on Stalin Avenue that surrounds the Joseph Stalin Museum, his birth house under a columned pavilion and his green railway carriage. 4.3★ (3,181 reviews). What visitors say, hours, and tips.
 country: Georgia
 region: Gori
 category: attraction

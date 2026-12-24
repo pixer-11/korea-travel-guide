@@ -1,9 +1,6 @@
 ---
 title: 'Hua Hin Night Market: Travel Guide (4.2★)'
-description: >-
-  Hua Hin Night Market runs every evening from 6pm to midnight on Soi 72
-  (Dechanuchit Road) in central Hua Hin, a short walk from the Clock Tower on
-  Phetkasem Road. 4.2★ (25,774 reviews) — what visitors say, hours, and tips.
+description: Hua Hin Night Market runs every evening from 6pm to midnight on Soi 72 (Dechanuchit Road) in central Hua Hin, a short walk from the Clock Tower on Phetkasem Road. 4.2★ (25,774 reviews). What visitors say, hours, and tips.
 country: Thailand
 region: Hua Hin
 category: hidden-gem

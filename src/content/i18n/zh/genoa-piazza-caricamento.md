@@ -1,9 +1,9 @@
 ---
 lang: zh
 slug: genoa-piazza-caricamento
-srcHash: '7a900d30b3e4'
+srcHash: '68db7f71baa1'
 title: 卡里卡门托广场：热那亚旅行指南（4.2★）
-description: 卡里卡门托广场（Piazza Caricamento）是热那亚老港口沿岸的一片开阔广场，古港区（Porto Antico）与中世纪老城区（centro storico）在此交汇，距圣乔治（San Giorgio）地铁站步行即到。4.2★（331条评价）——游客怎么说、开放时间和实用建议，一次看懂。
+description: 卡里卡门托广场（Piazza Caricamento）是热那亚老港口沿岸的一片开阔广场，古港区（Porto Antico）与中世纪老城区（centro storico）在此交汇，距圣乔治（San Giorgio）地铁站步行即到。4.2★（331条评价）。游客怎么说、开放时间和实用建议，一次看懂。
 quickAnswer: 卡里卡门托广场是热那亚老港口沿岸的一片开阔广场，古港区与中世纪老城区正是在这里交汇，从圣乔治地铁站走过来只需几分钟。这是一处全天24小时开放的公共空间。花上30到60分钟，看看圣乔治宫（Palazzo San Giorgio）、逛逛索托里帕拱廊（Sottoripa），再买一份纸筒装炸鱼尝尝，之后可以继续前往水族馆，或沿圣洛伦佐街（Via San Lorenzo）向上走到大教堂。
 faq:
   - q: 怎么去卡里卡门托广场？
@@ -66,7 +66,7 @@ faq:
 - **从热那亚布里尼奥莱站（Genova Brignole）出发**：地铁可直达圣乔治站。
 - **从老城区步行前往**：沿圣洛伦佐街（Via San Lorenzo）从大教堂一路向下，即可直接走到广场。
 
-开车进入老城区（centro storico）实在不太划算——这一带巷道狭窄，部分路段限行，停车也十分困难。
+开车进入老城区（centro storico）实在不太划算。这一带巷道狭窄，部分路段限行，停车也十分困难。
 
 ## 白天、夜晚与港口的灯光
 

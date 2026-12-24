@@ -44,31 +44,15 @@ quickAnswer: >-
   hours, longer if you're catching fireworks or a boat tour.
 faq:
   - q: How do I get to Navy Pier without a car?
-    a: >-
-      Take the CTA Red Line to Grand/State and walk about 15-20 minutes east,
-      hop on CTA bus 29, or ride the free seasonal trolley/water taxi from the
-      Loop. It's also a flat, scenic 15-20 minute walk from Michigan Avenue.
+    a: Take the CTA Red Line to Grand/State and walk about 15-20 minutes east, hop on CTA bus 29, or ride the free seasonal trolley/water taxi from the Loop. It's also a flat, scenic 15-20 minute walk from Michigan Avenue.
   - q: How long should I spend at Navy Pier?
-    a: >-
-      Budget 2 to 4 hours for the wheel, gardens, and stained-glass museum; add
-      extra time if you're doing a boat tour, IMAX film, or staying for evening
-      fireworks.
+    a: Budget 2 to 4 hours for the wheel, gardens, and stained-glass museum; add extra time if you're doing a boat tour, IMAX film, or staying for evening fireworks.
   - q: What time is Navy Pier open?
-    a: >-
-      11am–8pm Monday through Thursday, 11am–10pm Friday and Saturday, and
-      11am–9pm Sunday. Confirm hours online before visiting, especially in
-      winter, since some individual attractions run shorter seasonal schedules.
+    a: 11am–8pm Monday through Thursday, 11am–10pm Friday and Saturday, and 11am–9pm Sunday. Confirm hours online before visiting, especially in winter, since some individual attractions run shorter seasonal schedules.
   - q: When is Navy Pier least crowded?
-    a: >-
-      Right at the 11am opening or after 6pm on a weekday evening. Weekends and
-      fireworks nights draw the heaviest crowds, especially from early afternoon
-      onward.
+    a: Right at the 11am opening or after 6pm on a weekday evening. Weekends and fireworks nights draw the heaviest crowds, especially from early afternoon onward.
   - q: Is Navy Pier free to visit?
-    a: >-
-      Walking the pier, the gardens, and window-shopping cost nothing, but
-      individual attractions like the Centennial Wheel, boat cruises, and the
-      Children's Museum charge separate admission — check current prices before
-      you go.
+    a: Walking the pier, the gardens, and window-shopping cost nothing, but individual attractions like the Centennial Wheel, boat cruises, and the Children's Museum charge separate admission. Check current prices before you go.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-01'

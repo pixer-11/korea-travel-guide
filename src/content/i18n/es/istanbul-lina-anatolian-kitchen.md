@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: istanbul-lina-anatolian-kitchen
-srcHash: '520f9bbe43e9'
+srcHash: '854cfbddec4d'
 title: 'Lina Anatolian Kitchen: guía de viaje de Estambul'
-description: 'Lina Anatolian Kitchen en Estambul, Turquía: qué es, dónde está y cómo visitar este local que se ha puesto de moda.'
+description: Lina Anatolian Kitchen es un restaurante en la azotea del The Maestro Hotel, en Karaköy (Estambul), con vistas abiertas al Bósforo.
 quickAnswer: Lina Anatolian Kitchen es un restaurante en la azotea del The Maestro Hotel, en Karaköy (Estambul), con vistas abiertas al Bósforo. Se ha ganado su nombre en 2026 gracias a reinterpretaciones modernas de la cocina anatolia, alejándose de la fórmula habitual de mezze y kebab, y ya es una de las mesas más difíciles de conseguir sin reserva en el barrio. Conviene reservar con antelación, sobre todo para el horario del atardecer, y confirmar directamente con el hotel el horario vigente antes de ir.
 faq:
   - q: ¿Dónde está exactamente Lina Anatolian Kitchen?

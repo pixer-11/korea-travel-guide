@@ -1,10 +1,6 @@
 ---
 title: 'Lingnan Garden: Mong Kok Travel Guide (4.3★)'
-description: >-
-  Lingnan Garden sits in Lai Chi Kok, a short ride from central Mong Kok, and
-  it's a public garden built around a lotus pond, pavilions and a small
-  waterfall rather than a temple or market. 4.3★ (2,347 reviews) — what visitors
-  say, hours, and tips.
+description: Lingnan Garden sits in Lai Chi Kok, a short ride from central Mong Kok, and it's a public garden built around a lotus pond, pavilions and a small waterfall rather than a temple or market. 4.3★ (2,347 reviews). What visitors say, hours, and tips.
 country: Hong Kong
 region: Mong Kok
 category: attraction

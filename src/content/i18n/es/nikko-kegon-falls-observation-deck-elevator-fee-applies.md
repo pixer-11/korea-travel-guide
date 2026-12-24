@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: nikko-kegon-falls-observation-deck-elevator-fee-applies
-srcHash: 'ef599a720ed0'
+srcHash: '3cedd952d81f'
 title: 'Mirador de la cascada Kegon (ascensor de pago): guía de viaje de Nikko'
 description: Junto al lago Chuzenji, en Chūgūshi (Nikko), un ascensor de pago desciende a través de la roca hasta el mirador de la cascada Kegon (Kegon Falls Observation Deck), situado frente a la base de un salto de 97 metros. Con una valoración de 4.5★ (1,087 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
 quickAnswer: En Nikko, a orillas del lago Chuzenji y dentro de la zona de Chūgūshi, se encuentra el mirador de la cascada Kegon, cuyo ascensor es de pago. El ascensor atraviesa la roca hasta una plataforma situada frente a la base de la cascada, de 97 metros de altura. Entre semana suele haber menos gente de 8am a 10am y de 4pm a 5pm, y los fines de semana, de 8am a 9am y de 4pm a 5pm. Conviene evitar los fines de semana entre las 11am y las 4pm.

@@ -14,7 +14,7 @@ gallery: []
 tags:
   - seoul
   - Seongsu cafes
-quickAnswer: Seongsu-dong, Seoul's former shoe-factory district, is now the city's densest cluster of design-forward cafes housed in converted warehouses and workshops. Base yourself around Seongsu Station (Line 2) or Ttukseom Station (Line 2), and plan two to three hours of wandering plus one sit-down coffee stop — this is a neighborhood you explore on foot, not a single destination. Go on a weekday morning if you want to actually get a seat; weekends bring long queues at the most photogenic spots.
+quickAnswer: Seongsu-dong, Seoul's former shoe-factory district, is now the city's densest cluster of design-forward cafes housed in converted warehouses and workshops. Base yourself around Seongsu Station (Line 2) or Ttukseom Station (Line 2), and plan two to three hours of wandering plus one sit-down coffee stop. This is a neighborhood you explore on foot, not a single destination. Go on a weekday morning if you want to actually get a seat; weekends bring long queues at the most photogenic spots.
 faq:
   - q: How do I get to Seongsu's cafe district?
     a: Take Line 2 to Seongsu Station and use Exit 3 for the main cafe cluster, or Exit 2 if heading toward Seoul Forest. Ttukseom Station, one stop away on the same line, is a good alternative entry point.

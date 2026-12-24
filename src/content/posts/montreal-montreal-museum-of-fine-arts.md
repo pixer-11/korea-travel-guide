@@ -1,9 +1,6 @@
 ---
 title: 'Montreal Museum of Fine Arts: Travel Guide (4.7★)'
-description: >-
-  The Montreal Museum of Fine Arts sits on Rue Sherbrooke Ouest in Montreal's
-  Golden Square Mile, a short walk from Guy-Concordia metro on the Green Line.
-  4.7★ (17,999 reviews) — what visitors say, hours, and tips.
+description: The Montreal Museum of Fine Arts sits on Rue Sherbrooke Ouest in Montreal's Golden Square Mile, a short walk from Guy-Concordia metro on the Green Line. 4.7★ (17,999 reviews). What visitors say, hours, and tips.
 country: Canada
 region: Montreal
 category: attraction

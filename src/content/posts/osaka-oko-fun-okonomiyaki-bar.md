@@ -57,30 +57,15 @@ quickAnswer: >-
   pair the visit with a stroll along the Dotonbori canal afterward.
 faq:
   - q: How do I get to OKO - Fun Okonomiyaki Bar?
-    a: >-
-      Walk from Namba Station (Midosuji, Sennichimae, or Yotsubashi subway
-      lines, plus Nankai and Kintetsu lines) — it's about 5-10 minutes north
-      toward the Dotonbori canal, near the Glico Running Man sign.
+    a: Walk from Namba Station (Midosuji, Sennichimae, or Yotsubashi subway lines, plus Nankai and Kintetsu lines). It's about 5-10 minutes north toward the Dotonbori canal, near the Glico Running Man sign.
   - q: How much does a meal cost?
-    a: >-
-      It's listed in the lowest price tier, so expect budget-friendly pricing
-      typical of casual okonomiyaki counters — a filling meal for one is
-      generally inexpensive by Osaka dining standards, though menu prices should
-      be confirmed on-site or via the current menu.
+    a: It's listed in the lowest price tier, so expect budget-friendly pricing typical of casual okonomiyaki counters. A filling meal for one is generally inexpensive by Osaka dining standards, though menu prices should be confirmed on-site or via the current menu.
   - q: What's the best dish to order?
-    a: >-
-      Start with classic pork (buta-tama) or seafood okonomiyaki; if available,
-      negiyaki is a lighter alternative, and cheese or mochi are popular
-      add-ins.
+    a: Start with classic pork (buta-tama) or seafood okonomiyaki; if available, negiyaki is a lighter alternative, and cheese or mochi are popular add-ins.
   - q: When should I visit to avoid a wait?
-    a: >-
-      Given its 4.7 rating and Dotonbori's evening crowds, aim for an early
-      dinner right at opening or a quieter lunch slot to minimize queuing.
+    a: Given its 4.7 rating and Dotonbori's evening crowds, aim for an early dinner right at opening or a quieter lunch slot to minimize queuing.
   - q: What else is nearby?
-    a: >-
-      The Dotonbori canal, Shinsaibashi shopping arcade, and Kuromon Ichiba
-      Market are all within easy walking distance for a broader Osaka food
-      crawl.
+    a: The Dotonbori canal, Shinsaibashi shopping arcade, and Kuromon Ichiba Market are all within easy walking distance for a broader Osaka food crawl.
 aiGenerated: true
 draft: true
 updatedDate: '2026-10-16'
@@ -94,15 +79,15 @@ It's a low-price-tier spot (priceLevel 1), meaning it's positioned as an easy, w
 
 ## Getting there
 
-The restaurant sits at 2-chōme-4-13 Dōtonbori, Chuo Ward, right in the heart of Osaka's most famous nightlife and dining strip. The closest major transit hub is Namba Station, served by the Midosuji, Sennichimae, and Yotsubashi subway lines, as well as the Nankai Main Line and Kintetsu Namba Line — making it one of the most connected stations in the city.
+The restaurant sits at 2-chōme-4-13 Dōtonbori, Chuo Ward, right in the heart of Osaka's most famous nightlife and dining strip. The closest major transit hub is Namba Station, served by the Midosuji, Sennichimae, and Yotsubashi subway lines, as well as the Nankai Main Line and Kintetsu Namba Line, making it one of the most connected stations in the city.
 
 From Namba Station, it's a walk of roughly 5-10 minutes north toward the Dotonbori canal; head toward the glowing Glico Running Man sign, one of Osaka's most photographed landmarks, and use it as an orientation point since the restaurant is tucked within the dense grid of streets just off the canal. Given the area's maze of narrow lanes and illuminated signage, it's worth pulling up a map on your phone for the final stretch rather than relying on landmarks alone.
 
 ## What to eat
 
-Okonomiyaki is the headline dish, and the "fun" in the name typically refers to interactive, tableside grilling — some counters let you watch the chef work the teppan, while others offer a hands-on element for a bit of theater with your meal. Classic pork (buta-tama) and seafood (seafood mix) versions are the standards to try first if you've never had okonomiyaki, and cheese or mochi add-ins are common upgrades worth ordering if you want a richer bite.
+Okonomiyaki is the headline dish, and the "fun" in the name typically refers to interactive, tableside grilling. Some counters let you watch the chef work the teppan, while others offer a hands-on element for a bit of theater with your meal. Classic pork (buta-tama) and seafood (seafood mix) versions are the standards to try first if you've never had okonomiyaki, and cheese or mochi add-ins are common upgrades worth ordering if you want a richer bite.
 
-Many okonomiyaki spots in this category also serve negiyaki, a lighter, green-onion-heavy variation, and yakisoba or monjayaki as sides — worth asking about if you want to sample beyond the core dish. Because it's a casual, teppan-style bar, expect an open kitchen setup, quick turnaround, and a menu built for sharing between two or more people.
+Many okonomiyaki spots in this category also serve negiyaki, a lighter, green-onion-heavy variation, and yakisoba or monjayaki as sides. Worth asking about if you want to sample beyond the core dish. Because it's a casual, teppan-style bar, expect an open kitchen setup, quick turnaround, and a menu built for sharing between two or more people.
 
 ## When to go
 
@@ -114,4 +99,4 @@ As with most independent restaurants in Japan, hours can shift around holidays o
 
 Because it's positioned directly in Dotonbori, you're steps from other Osaka food-crawl staples — takoyaki stalls, kushikatsu counters, and the canal itself, which is especially atmospheric after dark when the neon signage reflects off the water. Pair a visit here with a walk to nearby Shinsaibashi shopping arcade for browsing before or after your meal, or continue toward Kuromon Ichiba Market (a 10-15 minute walk) earlier in the day for a market-style food crawl.
 
-Given the price tier and rating, this is a good pick for solo diners or small groups who want a genuine Osaka specialty without a long sit-down commitment — budget roughly 45 minutes to an hour for a full meal at the counter.
+Given the price tier and rating, this is a good pick for solo diners or small groups who want a genuine Osaka specialty without a long sit-down commitment. Budget roughly 45 minutes to an hour for a full meal at the counter.

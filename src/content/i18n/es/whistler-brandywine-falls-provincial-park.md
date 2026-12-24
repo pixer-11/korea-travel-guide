@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: whistler-brandywine-falls-provincial-park
-srcHash: 'bc11a1cf52d3'
+srcHash: '2bb367db94a1'
 title: 'Parque Provincial Brandywine Falls: guía de viaje desde Whistler'
 description: A pocos minutos al sur de Whistler, junto a la Highway 99, se encuentra el Parque Provincial Brandywine Falls. Con 4.7★ (3,291 reseñas), le contamos qué opinan los visitantes, cuáles son los horarios y qué conviene saber antes de ir.
 quickAnswer: El Parque Provincial Brandywine Falls se encuentra junto a la Highway 99, a poca distancia en coche al sur de Whistler. Desde el aparcamiento, un paseo llano por el bosque conduce hasta una plataforma vallada que se asoma a una cascada de 70 metros, cuyas aguas se precipitan sobre roca volcánica. Si busca tranquilidad, llegue entre las 7am y las 8am. Los fines de semana, entre las 9am y las 6pm, el sendero y el aparcamiento registran la mayor afluencia, así que es mejor evitar esa franja.

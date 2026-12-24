@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: pattaya-pattaya-park-night-market
-srcHash: '5cdc9c3329ba'
+srcHash: '97a4e89bee42'
 title: 'Mercado Nocturno Pattaya Park: Guía de Viaje (4.4★)'
 description: 'El Mercado Nocturno Pattaya Park se encuentra en Pattaya City, en el distrito de Bang Lamung, del lado de Jomtien, y abre todos los días de mediodía a 1 de la madrugada. 4.4★ (7.834 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Mercado Nocturno Pattaya Park se encuentra en Pattaya City, en el distrito de Bang Lamung, del lado de Jomtien, y abre todos los días de mediodía a 1 de la madrugada. El momento más tranquilo es entre las 12 y las 16 h, tanto entre semana como los fines de semana, mientras que la mayor afluencia se da después de las 18 h los fines de semana, cuando los pasillos techados se llenan de compradores y comensales. Conviene ir a primera hora de la tarde si se busca espacio para curiosear con calma, o después del anochecer si lo que se quiere es vivir el ambiente pleno y bullicioso del mercado.

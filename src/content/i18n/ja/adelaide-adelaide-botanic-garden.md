@@ -1,7 +1,7 @@
 ---
 lang: ja
 slug: adelaide-adelaide-botanic-garden
-srcHash: '1ddccd16bb2c'
+srcHash: 'cd7656d0ee36'
 title: アデレード植物園 旅行ガイド（4.7★）
 description: アデレード植物園（Adelaide Botanic Garden）は、アデレード市街の東端、ノーステラス沿いにあります。ランドル・モールからはトラムですぐ、歩いても行ける距離です。評価は4.7★（10,832件）。訪れた人の声や開園時間、見学のコツをまとめました。
 quickAnswer: アデレード植物園（Adelaide Botanic Garden）は、アデレード市街の東端を走るノーステラス（North Terrace）沿いにあります。ランドル・モール（Rundle Mall）からはトラムですぐで、歩いても行けます。パームハウス、バイセンテニアル温室、ウォレミマツ、経済植物学博物館をひと通り見るなら、2〜3時間は確保しておきましょう。開門時間は季節ごとに変わるので、出かける前に公式サイトで確認してください。

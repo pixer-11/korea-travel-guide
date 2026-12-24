@@ -1,6 +1,6 @@
 ---
 title: "Southernmost Point of Continental Asia: Sentosa Travel Guide"
-description: "The Southernmost Point of Continental Asia sits on a tiny islet off Palawan Beach on Sentosa, Singapore, reached by a rope suspension bridge and topped by two wooden viewing towers. 4.4★ (1,663 reviews) — what visitors say, hours, and tips."
+description: The Southernmost Point of Continental Asia sits on a tiny islet off Palawan Beach on Sentosa, Singapore, reached by a rope suspension bridge and topped by two wooden viewing towers. 4.4★ (1,663 reviews). What visitors say, hours, and tips.
 country: "Singapore"
 region: "Sentosa"
 category: "attraction"

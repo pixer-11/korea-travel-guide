@@ -1,10 +1,10 @@
 ---
 lang: zh
 slug: pattaya-the-collective-pattaya
-srcHash: 'ce308a8be315'
+srcHash: '8a374b62e44f'
 title: The Collective：芭堤雅餐厅推荐指南
 description: The Collective芭堤雅店坐落于海滩路（Beach Road）的芭堤雅假日酒店（Holiday Inn Pattaya）内，是一家全天供应的餐厅，以丰盛的国际自助餐（海鲜、寿司、咖喱、现场烹饪档口）和单点菜单闻名。
-quickAnswer: The Collective芭堤雅店坐落于海滩路（Beach Road）的芭堤雅假日酒店（Holiday Inn Pattaya）内，是一家全天供应的餐厅，以丰盛的国际自助餐（海鲜、寿司、咖喱、现场烹饪档口）和单点菜单闻名。凭借2,173条以上评价积累的4.8分好评，这里是想在海滨一带就能吃遍各种菜式的家庭和团体的稳妥之选——建议选择午餐或晚餐自助时段前往，周末最好提前订位。
+quickAnswer: The Collective芭堤雅店坐落于海滩路（Beach Road）的芭堤雅假日酒店（Holiday Inn Pattaya）内，是一家全天供应的餐厅，以丰盛的国际自助餐（海鲜、寿司、咖喱、现场烹饪档口）和单点菜单闻名。凭借2,173条以上评价积累的4.8分好评，这里是想在海滨一带就能吃遍各种菜式的家庭和团体的稳妥之选。建议选择午餐或晚餐自助时段前往，周末最好提前订位。
 faq:
   - q: The Collective芭堤雅店具体位于哪里？
     a: 它位于Chon Buri省Bang Lamung县Muang Pattaya海滩路463/99号的芭堤雅假日酒店内，在海滩路靠海的一侧，乘坐双条车、出租车都很方便，从芭堤雅市中心或步行街步行也能到达。

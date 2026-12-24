@@ -1,9 +1,6 @@
 ---
 title: 'Ocean Expo Park: Okinawa Travel Guide (4.5★)'
-description: >-
-  Ocean Expo Park in Motobu, northern Okinawa, is open daily from 8:00 AM to
-  6:00 PM and is best tackled first thing at opening or after 4pm when tour
-  buses thin out. 4.5★ (19,231 reviews) — what visitors say, hours, and tips.
+description: Ocean Expo Park in Motobu, northern Okinawa, is open daily from 8:00 AM to 6:00 PM and is best tackled first thing at opening or after 4pm when tour buses thin out. 4.5★ (19,231 reviews). What visitors say, hours, and tips.
 country: Japan
 region: Okinawa
 category: attraction
@@ -48,13 +45,7 @@ place:
 tags:
   - okinawa
   - park
-quickAnswer: >-
-  Ocean Expo Park in Motobu, northern Okinawa, is open daily from 8:00 AM to
-  6:00 PM and is best tackled first thing at opening or after 4pm when tour
-  buses thin out. Give yourself at least half a day — the Churaumi Aquarium
-  alone deserves two to three hours — and expect crowds, since this is one of
-  Okinawa's most-visited sites. Admission to the park itself is free; only the
-  aquarium and a few sub-attractions charge entry.
+quickAnswer: Ocean Expo Park in Motobu, northern Okinawa, is open daily from 8:00 AM to 6:00 PM and is best tackled first thing at opening or after 4pm when tour buses thin out. Give yourself at least half a day (the Churaumi Aquarium alone deserves two to three hours) and expect crowds, since this is one of Okinawa's most-visited sites. Admission to the park itself is free; only the aquarium and a few sub-attractions charge entry.
 faq:
   - q: How much time should I budget for Ocean Expo Park?
     a: >-

@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: yogyakarta-keraton-ngayogyakarta-hadiningrat
-srcHash: 'ef803c0bdad7'
+srcHash: '036440eca68d'
 title: 족자카르타 왕궁 크라톤(Keraton Ngayogyakarta Hadiningrat) 여행 가이드
 description: 크라톤(Keraton Ngayogyakarta Hadiningrat)은 족자카르타 중심부 크라톤 지구에 있는 술탄의 왕궁입니다. 화요일부터 일요일까지 오전 9시부터 오후 3시까지 문을 열고 월요일에는 쉽니다. 평점 4.7★(리뷰 39,589개)를 받은 이곳의 방문객 후기와 운영 시간, 여행 팁을 정리했습니다.
 quickAnswer: 크라톤(Keraton Ngayogyakarta Hadiningrat)은 족자카르타 중심부 크라톤 지구에 자리한 술탄의 왕궁입니다. 운영 시간은 화요일부터 일요일까지 오전 9시부터 오후 3시까지이며, 월요일은 휴무입니다. 주말에는 운영 시간(오전 9시–오후 3시) 내내 사람이 붐비므로, 평일 오전 9시 개장 직후에 찾는 것이 좋습니다. 관람에는 1.5~2시간 정도 걸리며, 관람을 마친 뒤에는 걸어서 타만사리까지 둘러보시기 바랍니다.

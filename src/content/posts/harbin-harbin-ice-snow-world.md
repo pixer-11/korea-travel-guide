@@ -1,10 +1,6 @@
 ---
 title: 'Harbin Ice & Snow World: Travel Guide (4.7★)'
-description: >-
-  Harbin Ice and Snow World is a massive winter-only park of illuminated ice
-  buildings and slides on the Songhua River, usually running roughly late
-  December through February. 4.7★ (183 reviews) — what visitors say, hours, and
-  tips.
+description: Harbin Ice and Snow World is a massive winter-only park of illuminated ice buildings and slides on the Songhua River, usually running roughly late December through February. 4.7★ (183 reviews). What visitors say, hours, and tips.
 country: China
 region: Harbin
 category: hidden-gem
@@ -44,30 +40,15 @@ quickAnswer: >-
   Budget two to three hours and dress for temperatures well below freezing.
 faq:
   - q: How do I get to Harbin Ice and Snow World from central Harbin?
-    a: >-
-      Take a taxi or ride-hailing car from Zhongyang Street across the Songhua
-      River to Daoli District — it's roughly a 20 to 30 minute drive. Seasonal
-      public buses also run out to the site.
+    a: Take a taxi or ride-hailing car from Zhongyang Street across the Songhua River to Daoli District. It's roughly a 20 to 30 minute drive. Seasonal public buses also run out to the site.
   - q: What time of day is best to visit?
-    a: >-
-      Arrive as dusk is settling in rather than in daylight, so you see the ice
-      structures transition into their full illuminated glow. Weeknight evenings
-      are calmer than weekend nights.
+    a: Arrive as dusk is settling in rather than in daylight, so you see the ice structures transition into their full illuminated glow. Weeknight evenings are calmer than weekend nights.
   - q: How long should I plan to spend there?
-    a: >-
-      Budget two to three hours to walk the full site, ride a few slides, and
-      warm up at a hot drink stall in between. Rushing it in an hour undersells
-      the place.
+    a: Budget two to three hours to walk the full site, ride a few slides, and warm up at a hot drink stall in between. Rushing it in an hour undersells the place.
   - q: What months is it open?
-    a: >-
-      It's a seasonal winter attraction, typically running from late December
-      into February depending on that year's weather. Confirm current dates
-      before booking travel, since there's no ice city outside that window.
+    a: It's a seasonal winter attraction, typically running from late December into February depending on that year's weather. Confirm current dates before booking travel, since there's no ice city outside that window.
   - q: What should I wear?
-    a: >-
-      Full winter layering: thermal base layers, a windproof shell, insulated
-      boots, and ear coverage. Temperatures regularly drop well below freezing,
-      and vendors on-site rent heavier coats and hand warmers if needed.
+    a: 'Full winter layering: thermal base layers, a windproof shell, insulated boots, and ear coverage. Temperatures regularly drop well below freezing, and vendors on-site rent heavier coats and hand warmers if needed.'
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-06'

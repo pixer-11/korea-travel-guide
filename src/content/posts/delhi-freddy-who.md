@@ -1,6 +1,6 @@
 ---
 title: 'Freddy Who: Delhi Travel Guide'
-description: 'Freddy Who in Delhi, India — a new/trending spot: what it is, where it is, and how to visit.'
+description: Freddy Who is a new cocktail bar in Vasant Vihar, South Delhi, built around vintage glamour — mirrored ceilings, moody lighting and plush leather booths — paired with an inventive cocktail menu.
 country: India
 region: Delhi
 category: trendy

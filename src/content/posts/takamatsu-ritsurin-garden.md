@@ -1,6 +1,6 @@
 ---
 title: "Ritsurin Garden: Takamatsu Travel Guide (4.5★)"
-description: Ritsurin Garden is a 17th-century feudal lord's stroll garden in Ritsurin-chō, Takamatsu, about 2 km south of JR Takamatsu Station, with ponds, arched bridges, a teahouse and a wooden boat ride. 4.5★ (16,296 reviews) — what visitors say, hours, and tips.
+description: Ritsurin Garden is a 17th-century feudal lord's stroll garden in Ritsurin-chō, Takamatsu, about 2 km south of JR Takamatsu Station, with ponds, arched bridges, a teahouse and a wooden boat ride. 4.5★ (16,296 reviews). What visitors say, hours, and tips.
 country: Japan
 region: Takamatsu
 category: attraction

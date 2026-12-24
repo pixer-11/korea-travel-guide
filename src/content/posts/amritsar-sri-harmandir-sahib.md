@@ -1,10 +1,6 @@
 ---
 title: 'Sri Harmandir Sahib: Amritsar Travel Guide (4.9★)'
-description: >-
-  Sri Harmandir Sahib (the Golden Temple) never closes, so there's no wrong time
-  to go — but the calmest window is 7am–8am on weekdays, before tour buses and
-  weekend crowds arrive. 4.9★ (210,197 reviews) — what visitors say, hours, and
-  tips.
+description: Sri Harmandir Sahib (the Golden Temple) never closes, so there's no wrong time to go, but the calmest window is 7am–8am on weekdays, before tour buses and weekend crowds arrive. 4.9★ (210,197 reviews). What visitors say, hours, and tips.
 country: India
 region: Amritsar
 category: hidden-gem
@@ -61,36 +57,18 @@ place:
 tags:
   - amritsar
   - hidden gem
-quickAnswer: >-
-  Sri Harmandir Sahib (the Golden Temple) never closes, so there's no wrong time
-  to go — but the calmest window is 7am–8am on weekdays, before tour buses and
-  weekend crowds arrive. Avoid 6pm–11pm on weekends, when the complex is at its
-  busiest. Budget 2-3 hours, dress modestly, cover your head, and expect to walk
-  barefoot through cool marble and warm langar halls.
+quickAnswer: Sri Harmandir Sahib (the Golden Temple) never closes, so there's no wrong time to go, but the calmest window is 7am–8am on weekdays, before tour buses and weekend crowds arrive. Avoid 6pm–11pm on weekends, when the complex is at its busiest. Budget 2-3 hours, dress modestly, cover your head, and expect to walk barefoot through cool marble and warm langar halls.
 faq:
   - q: What time is quietest to visit?
-    a: >-
-      Weekdays between 7am and 8am see the fewest crowds — the complex is open
-      24 hours, so early morning gives you cooler marble and shorter queues
-      before tour groups arrive.
+    a: Weekdays between 7am and 8am see the fewest crowds. The complex is open 24 hours, so early morning gives you cooler marble and shorter queues before tour groups arrive.
   - q: Is there an entry fee?
-    a: >-
-      No, entry is completely free, as is the langar (community meal) served
-      continuously in the dining hall.
+    a: No, entry is completely free, as is the langar (community meal) served continuously in the dining hall.
   - q: How long should I plan for a visit?
-    a: >-
-      Budget at least 2-3 hours to walk the parikrama, queue for the inner
-      sanctum, and eat at the langar — longer if you want to catch the dawn or
-      night ceremonies.
+    a: Budget at least 2-3 hours to walk the parikrama, queue for the inner sanctum, and eat at the langar — longer if you want to catch the dawn or night ceremonies.
   - q: What should I wear and bring?
-    a: >-
-      Cover your head (scarves are provided free if needed), wear modest
-      clothing that covers knees, and go barefoot inside — leave shoes at the
-      free counters near each entrance.
+    a: Cover your head (scarves are provided free if needed), wear modest clothing that covers knees, and go barefoot inside. Leave shoes at the free counters near each entrance.
   - q: When should I avoid going?
-    a: >-
-      Skip 6pm to 11pm on weekends, when domestic tourist numbers peak and the
-      queue to enter the inner shrine grows considerably longer.
+    a: Skip 6pm to 11pm on weekends, when domestic tourist numbers peak and the queue to enter the inner shrine grows considerably longer.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-23'

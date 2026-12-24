@@ -1,6 +1,6 @@
 ---
 title: 'URBAN PARADISE: Taipei Travel Guide'
-description: 'URBAN PARADISE in Taipei, Taiwan — a new/trending spot: what it is, where it is, and how to visit.'
+description: URBAN PARADISE is a boutique buffet restaurant inside the Breeze Song Gao mall in Taipei's Xinyi District, opened in 2025 and built around the idea.
 country: Taiwan
 region: Taipei
 category: trendy
@@ -18,7 +18,7 @@ faq:
   - q: How do I get to URBAN PARADISE by MRT?
     a: Take the Blue Line (Bamboo Line/Banqiao–Nangang Line) to Taipei City Hall Station, then walk a few minutes into the Breeze Song Gao complex in Xinyi District, where the restaurant is located.
   - q: Do I need a reservation?
-    a: It's strongly recommended. As a recently opened, trending boutique buffet, seatings can fill up, especially evenings and weekends — book through Breeze's official channels before you go.
+    a: It's strongly recommended. As a recently opened, trending boutique buffet, seatings can fill up, especially evenings and weekends. Book through Breeze's official channels before you go.
   - q: How much does it cost?
     a: Exact pricing isn't published here, but boutique buffets in Xinyi's mall scene generally sit on the pricier side of Taipei dining. Check current pricing directly with Breeze Song Gao before visiting.
   - q: When is the best time to visit to avoid crowds?

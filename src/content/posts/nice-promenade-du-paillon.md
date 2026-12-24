@@ -49,27 +49,15 @@ quickAnswer: >-
   or a wander into the Old Town, just steps away.
 faq:
   - q: How do I get to the Promenade du Paillon?
-    a: >-
-      Take Tram 1 to the Masséna stop, right at the park's southern entrance, or
-      walk about 15 minutes downhill from Gare de Nice-Ville train station.
+    a: Take Tram 1 to the Masséna stop, right at the park's southern entrance, or walk about 15 minutes downhill from Gare de Nice-Ville train station.
   - q: Is there an entrance fee?
-    a: >-
-      No, it's a free public park with no set hours — you can walk through at
-      any time.
+    a: No, it's a free public park with no set hours. You can walk through at any time.
   - q: How long should I spend there?
-    a: >-
-      Walking the full length takes 20-25 minutes; allow an hour if you want to
-      sit by the mirror pool or let kids use the play area.
+    a: Walking the full length takes 20-25 minutes; allow an hour if you want to sit by the mirror pool or let kids use the play area.
   - q: When is it least crowded?
-    a: >-
-      Early morning is calmest. Weekend afternoons and after school hours
-      (roughly mid-afternoon onward) see the heaviest crowds around the mirror
-      pool and playgrounds.
+    a: Early morning is calmest. Weekend afternoons and after school hours (roughly mid-afternoon onward) see the heaviest crowds around the mirror pool and playgrounds.
   - q: What else is nearby?
-    a: >-
-      The Old Town (Vieux Nice) and Cours Saleya market are a few minutes' walk
-      east, MAMAC modern art museum sits at the park's northern end, and Place
-      Masséna anchors the southern entrance.
+    a: The Old Town (Vieux Nice) and Cours Saleya market are a few minutes' walk east, MAMAC modern art museum sits at the park's northern end, and Place Masséna anchors the southern entrance.
 aiGenerated: true
 draft: false
 updatedDate: '2026-09-26'

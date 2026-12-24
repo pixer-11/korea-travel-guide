@@ -1,9 +1,6 @@
 ---
 title: 'Pantai Losari: Makassar Travel Guide (4.6★)'
-description: >-
-  Pantai Losari is Makassar's waterfront promenade on the Makassar Strait, open
-  around the clock, and best experienced right before and during sunset. 4.6★
-  (4,959 reviews) — what visitors say, hours, and tips.
+description: Pantai Losari is Makassar's waterfront promenade on the Makassar Strait, open around the clock, and best experienced right before and during sunset. 4.6★ (4,959 reviews). What visitors say, hours, and tips.
 country: Indonesia
 region: Makassar
 category: attraction
@@ -70,29 +67,15 @@ quickAnswer: >-
   stroll rather than for beach swimming.
 faq:
   - q: Is Pantai Losari a swimming beach?
-    a: >-
-      No — it's a seafront promenade along the Makassar Strait, not a sand beach
-      for swimming. Go for the sunset views, the mosque, and the street food
-      rather than for a swim.
+    a: No, it's a seafront promenade along the Makassar Strait, not a sand beach for swimming. Go for the sunset views, the mosque, and the street food rather than for a swim.
   - q: When is the best time to visit Pantai Losari?
-    a: >-
-      Late afternoon into evening, timed for sunset, is when it's at its best.
-      It's open 24 hours daily, but there's little reason to visit in the middle
-      of the night.
+    a: Late afternoon into evening, timed for sunset, is when it's at its best. It's open 24 hours daily, but there's little reason to visit in the middle of the night.
   - q: How do I get to Pantai Losari from the airport?
-    a: >-
-      It's about a 30-45 minute drive from Sultan Hasanuddin International
-      Airport by taxi or ride-hailing app (Grab/Gojek); there's no direct train
-      or metro link.
+    a: It's about a 30-45 minute drive from Sultan Hasanuddin International Airport by taxi or ride-hailing app (Grab/Gojek); there's no direct train or metro link.
   - q: When should I avoid to skip the crowds?
-    a: >-
-      Weekends from 5pm to 11pm are the busiest window, as local families and
-      groups gather after dark. A weekday visit or an earlier weekend arrival is
-      calmer.
+    a: Weekends from 5pm to 11pm are the busiest window, as local families and groups gather after dark. A weekday visit or an earlier weekend arrival is calmer.
   - q: What's nearby worth combining with a visit?
-    a: >-
-      Fort Rotterdam and Makassar's old Dutch colonial quarter are a short walk
-      or quick becak ride away, and pair well with a Losari sunset stop.
+    a: Fort Rotterdam and Makassar's old Dutch colonial quarter are a short walk or quick becak ride away, and pair well with a Losari sunset stop.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-15'

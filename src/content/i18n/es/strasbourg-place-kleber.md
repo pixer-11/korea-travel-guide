@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: strasbourg-place-kleber
-srcHash: 'e1d844d00b33'
+srcHash: '3decd6e32dd2'
 title: 'Plaza Kléber: guía de viaje de Estrasburgo (4.5★)'
 description: 'La plaza Kléber (Place Kléber) es la plaza principal del centro de Estrasburgo: un amplio espacio peatonal de la Grande Île, a pocos minutos a pie de la catedral. 4.5★ (20,151 reseñas). Opiniones de los visitantes, horarios y consejos.'
 quickAnswer: La plaza Kléber (Place Kléber) es la plaza principal del centro de Estrasburgo. Este amplio espacio peatonal de la Grande Île queda a pocos minutos a pie de la catedral. Al ser una plaza pública, permanece abierta las 24 horas, y en su esquina suroeste se encuentra la parada de tranvía Homme de Fer. Cada Adviento acoge el Gran Árbol de Navidad, pieza central del mercado navideño de la ciudad, en la que es su temporada de mayor afluencia.

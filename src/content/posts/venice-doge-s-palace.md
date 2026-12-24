@@ -1,10 +1,6 @@
 ---
 title: 'Doge''s Palace: Venice Travel Guide (4.7★)'
-description: >-
-  Go right at opening (9am) or in the last two hours before closing to dodge the
-  worst of the crowds — weekends get packed 11am–5pm, so aim for a weekday
-  morning if you can. 4.7★ (40,931 reviews) — what visitors say, hours, and
-  tips.
+description: Go right at opening (9am) or in the last two hours before closing to dodge the worst of the crowds. Weekends get packed 11am–5pm, so aim for a weekday morning if you can. 4.7★ (40,931 reviews). What visitors say, hours, and tips.
 country: Italy
 region: Venice
 category: attraction
@@ -61,13 +57,7 @@ place:
 tags:
   - venice
   - museum
-quickAnswer: >-
-  Go right at opening (9am) or in the last two hours before closing to dodge the
-  worst of the crowds — weekends get packed 11am–5pm, so aim for a weekday
-  morning if you can. Buy a timed-entry ticket online in advance, budget two to
-  three hours, and combine it with the Bridge of Sighs and Secret Itineraries
-  tour if you have time. It sits directly on Piazza San Marco, a two-minute walk
-  from the Vaporetto stop of the same name.
+quickAnswer: Go right at opening (9am) or in the last two hours before closing to dodge the worst of the crowds. Weekends get packed 11am–5pm, so aim for a weekday morning if you can. Buy a timed-entry ticket online in advance, budget two to three hours, and combine it with the Bridge of Sighs and Secret Itineraries tour if you have time. It sits directly on Piazza San Marco, a two-minute walk from the Vaporetto stop of the same name.
 faq:
   - q: How long should I spend at the Doge's Palace?
     a: >-

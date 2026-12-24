@@ -1,8 +1,6 @@
 ---
 title: 'Cambridge University Botanic Garden: Travel Guide (4.7★)'
-description: >-
-  Cambridge University Botanic Garden covers 40 acres on Brookside in south
-  Cambridge. 4.7★ (7,745 reviews) — what visitors say, hours, and tips.
+description: Cambridge University Botanic Garden covers 40 acres on Brookside in south Cambridge. 4.7★ (7,745 reviews). What visitors say, hours, and tips.
 country: United Kingdom
 region: Cambridge
 category: attraction

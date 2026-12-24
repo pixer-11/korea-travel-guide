@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: ushuaia-cartel-ushuaia
-srcHash: '0ec90ef8480e'
+srcHash: 'cad92bb1b10b'
 title: 'Cartel de Ushuaia: guía de viaje (4.8★)'
 description: El Cartel de Ushuaia es un letrero al aire libre con el nombre de la ciudad, situado en la calle Luis Pedro Fique de Ushuaia (Tierra del Fuego), y la parada obligada para la foto del «fin del mundo». Tiene una valoración de 4.8★ (3,709 reseñas). Aquí encontrará qué opinan los visitantes, el horario y algunos consejos.
 quickAnswer: En la calle Luis Pedro Fique de Ushuaia (Tierra del Fuego) se alza el Cartel de Ushuaia, un letrero al aire libre que forma con grandes letras el nombre de la ciudad y que se ha convertido en la parada clásica para la foto del «fin del mundo». Según Google, está abierto las 24 horas, y fotografiarse frente a él no cuesta nada. Como suele haber que esperar un poco a que las letras queden libres, conviene reservarle entre 15 y 20 minutos y aprovechar para pasear junto a la bahía.

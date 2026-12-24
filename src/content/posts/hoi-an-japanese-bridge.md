@@ -43,42 +43,18 @@ place:
 tags:
   - hoi an
   - top attraction
-quickAnswer: >-
-  The Japanese Bridge (Chùa Cầu) is Hoi An's iconic 18th-century covered wooden
-  bridge spanning a small canal off Nguyễn Thị Minh Khai Street in the heart of
-  the Ancient Town. Visit right at opening (9am) or after sunset when lanterns
-  light up the structure (it stays open until 10pm), and budget 15-20 minutes to
-  see it plus the small shrine inside — entry requires the Hoi An Ancient Town
-  heritage ticket. Combine it with a walk along the riverfront and nearby
-  merchant houses since it sits right at the old town's western edge.
+quickAnswer: The Japanese Bridge (Chùa Cầu) is Hoi An's iconic 18th-century covered wooden bridge spanning a small canal off Nguyễn Thị Minh Khai Street in the heart of the Ancient Town. Visit right at opening (9am) or after sunset when lanterns light up the structure (it stays open until 10pm), and budget 15-20 minutes to see it plus the small shrine inside. Entry requires the Hoi An Ancient Town heritage ticket. Combine it with a walk along the riverfront and nearby merchant houses since it sits right at the old town's western edge.
 faq:
   - q: Do I need a ticket to see the Japanese Bridge?
-    a: >-
-      Yes — entry is included in Hoi An's Ancient Town heritage ticket, sold at
-      booths around the old town's edges. The same ticket covers several
-      historic houses and museums, so it's worth exploring more than just the
-      bridge.
+    a: Yes, entry is included in Hoi An's Ancient Town heritage ticket, sold at booths around the old town's edges. The same ticket covers several historic houses and museums, so it's worth exploring more than just the bridge.
   - q: How long should I spend at the bridge?
-    a: >-
-      Most visitors spend 15-20 minutes crossing it, viewing the small shrine,
-      and taking photos from the adjacent side street. It pairs naturally with a
-      longer 1-2 hour walk through the surrounding Ancient Town.
+    a: Most visitors spend 15-20 minutes crossing it, viewing the small shrine, and taking photos from the adjacent side street. It pairs naturally with a longer 1-2 hour walk through the surrounding Ancient Town.
   - q: What's the best time to visit to avoid crowds?
-    a: >-
-      Arrive right at opening (around 9am) or come after sunset when lanterns
-      are lit — the bridge stays open until 10pm. Midday and late afternoon see
-      heavy tour group traffic.
+    a: Arrive right at opening (around 9am) or come after sunset when lanterns are lit. The bridge stays open until 10pm. Midday and late afternoon see heavy tour group traffic.
   - q: How do I get to the Japanese Bridge?
-    a: >-
-      It's at the western edge of Hoi An's pedestrian Ancient Town on Nguyễn Thị
-      Minh Khai Street. Park a bicycle or scooter near the old town's perimeter
-      (cars and bikes are restricted inside) and walk in — it's about 5 minutes
-      from the riverside market.
+    a: It's at the western edge of Hoi An's pedestrian Ancient Town on Nguyễn Thị Minh Khai Street. Park a bicycle or scooter near the old town's perimeter (cars and bikes are restricted inside) and walk in. It's about 5 minutes from the riverside market.
   - q: What else is nearby?
-    a: >-
-      The Tan Ky House, Phung Hung House, riverside market, and several
-      well-known cao lầu noodle stalls are all within a five-minute walk, making
-      the bridge a good anchor point for an old town walking loop.
+    a: The Tan Ky House, Phung Hung House, riverside market, and several well-known cao lầu noodle stalls are all within a five-minute walk, making the bridge a good anchor point for an old town walking loop.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-06'

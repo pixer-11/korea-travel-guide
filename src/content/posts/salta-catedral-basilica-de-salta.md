@@ -1,9 +1,6 @@
 ---
 title: 'Catedral Basílica de Salta: Travel Guide (4.8★)'
-description: >-
-  The Catedral Basílica de Salta stands on the north side of Plaza 9 de Julio,
-  the main square of central Salta, at España 558. 4.8★ (9,211 reviews) — what
-  visitors say, hours, and tips.
+description: The Catedral Basílica de Salta stands on the north side of Plaza 9 de Julio, the main square of central Salta, at España 558. 4.8★ (9,211 reviews). What visitors say, hours, and tips.
 country: Argentina
 region: Salta
 category: attraction

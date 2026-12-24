@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: coloane-village-hac-sa-reservoir-barbecue-park
-srcHash: 'c22c329c5947'
+srcHash: 'aff801780e13'
 title: 'Parque de Barbacoas del Embalse de Hác Sá: guía de viaje de Hac Sa (4.3★)'
 description: 'En la Estrada de Hac Sa, en Coloane (Macao), a pocos pasos tierra adentro de la playa de Hac Sa, se encuentra el Parque de Barbacoas del Embalse de Hác Sá. Valoración de 4.3★ (165 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: El Parque de Barbacoas del Embalse de Hác Sá (Hác Sá Reservoir Barbecue Park) se encuentra en la Estrada de Hac Sa, en Coloane (Macao), a un corto paseo tierra adentro de la playa de Hac Sa. Ofrece barbacoas públicas, un sendero que rodea el embalse y un tobogán de cristal para niños. Según Google, abre las 24 horas, aunque se disfruta mucho más de día y con tiempo seco, entre octubre y diciembre.

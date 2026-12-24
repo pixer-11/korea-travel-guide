@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: new-york-the-channel-gardens
-srcHash: '459f93b0aef3'
+srcHash: '17ac0646af9a'
 title: 'Channel Gardens: Guía de viaje de Nueva York (4.7★)'
 description: 'Los Channel Gardens son el estrecho paseo de seis estanques que separa los edificios británico y francés del Rockefeller Center, y que conecta la Quinta Avenida con la plaza hundida y la pista de patinaje. 4.7★ (744 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: Los Channel Gardens son el estrecho paseo de seis estanques que separa los edificios británico y francés del Rockefeller Center, y que conecta la Quinta Avenida con la plaza hundida y la pista de patinaje. Se puede recorrer las 24 horas y de forma gratuita en cualquier momento; los tramos más tranquilos los fines de semana son de 7:00 a 8:00, de 9:00 a 13:00 y de 20:00 a 23:00, mientras que conviene evitar la franja de 17:00 a 18:00 si se quieren disfrutar los parterres sin gente alrededor. Basta con reservar entre 10 y 15 minutos para el paseo, más si uno se detiene a contemplar las plantaciones de temporada.

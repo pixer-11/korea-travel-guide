@@ -1,9 +1,9 @@
 ---
 lang: zh
 slug: siem-reap-dialogue-26-street-26-dining-strip
-srcHash: '6a5445a382ce'
+srcHash: 'fa166fcd4c84'
 title: Dialogue 26 暹粒旅行指南
-description: Dialogue 26 是柬埔寨暹粒 Street 26 美食街区里的一家新晋热门店，本文介绍它到底是什么、位于何处，以及该如何前往。
+description: Dialogue 26 坐落在暹粒（Siem Reap）瓦特波村（Wat Bo Village）的 Street 26 上，这条街近期被 Time Out 评为亚洲最酷街区之一。
 quickAnswer: Dialogue 26 坐落在暹粒（Siem Reap）瓦特波村（Wat Bo Village）的 Street 26 上，这条街近期被 Time Out 评为亚洲最酷街区之一。白天，这里是一家咖啡馆兼早午餐餐厅；入夜后，同一个地址就摇身一变成为地下酒吧风格的鸡尾酒吧。由于这里刚刚兴起不久，营业时间和是否需要预订都可能变动很快，出发前最好先确认清楚。
 faq:
   - q: Dialogue 26 在暹粒的具体位置在哪里？

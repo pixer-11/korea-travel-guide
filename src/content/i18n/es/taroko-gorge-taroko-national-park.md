@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: taroko-gorge-taroko-national-park
-srcHash: '727829cffda5'
+srcHash: 'df7ac45b78ba'
 title: 'Parque Nacional de Taroko: Guía de viaje del Desfiladero de Taroko (4.6★)'
 description: 'El Desfiladero de Taroko (Taroko Gorge), en el Parque Nacional de Taroko, en la costa este de Taiwán cerca de Hualien, es un cañón de mármol tallado por el río Liwu con senderos, templos y puentes colgantes. 4.6★ (24.797 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: 'El Desfiladero de Taroko (Taroko Gorge), en el Parque Nacional de Taroko, en la costa este de Taiwán cerca de Hualien, es un cañón de mármol tallado por el río Liwu con senderos, templos y puentes colgantes. Dedícale un día entero, aloja en la ciudad de Hualien e intenta ir a primera hora de la mañana o por la tarde-noche: los fines de semana se llena entre las 9:00 y las 17:00, mientras que de 18:00 a 23:00 se mantiene tranquilo. Alquila un scooter o únete a un tour en shuttle, ya que el transporte público dentro del desfiladero es limitado.'
@@ -36,11 +36,11 @@ Un coche de alquiler también funciona, pero ten en cuenta que algunos tramos de
 
 Empieza en el Centro de Visitantes del Desfiladero de Taroko (Taroko Gorge Visitor Center) para conseguir mapas de senderos y actualizaciones sobre cierres vigentes: los deslizamientos de tierra a veces cierran tramos tras tifones o terremotos.
 
-- **Sendero Shakadang (Shakadang Trail)** — un camino plano y fácil junto a un afluente de aguas turquesas, ideal para familias
-- **Gruta de las Golondrinas (Yanzikou / Swallow Grotto)** — un paseo estrecho por el acantilado, lleno de oquedades, una de las vistas emblemáticas del parque
-- **Santuario de la Primavera Eterna (Eternal Spring Shrine)** — un templo construido en el acantilado junto a una cascada, en memoria de los trabajadores que murieron construyendo la carretera
-- **Tianxiang** — el núcleo interior del desfiladero, con una pagoda, un puente colgante y puestos de comida
-- **Sendero de la Cascada Baiyang (Baiyang Waterfall Trail)** — incluye un paso por un túnel que termina en una cascada tipo cortina
+- **Sendero Shakadang (Shakadang Trail)**: un camino plano y fácil junto a un afluente de aguas turquesas, ideal para familias
+- **Gruta de las Golondrinas (Yanzikou / Swallow Grotto)**: un paseo estrecho por el acantilado, lleno de oquedades, una de las vistas emblemáticas del parque
+- **Santuario de la Primavera Eterna (Eternal Spring Shrine)**: un templo construido en el acantilado junto a una cascada, en memoria de los trabajadores que murieron construyendo la carretera
+- **Tianxiang**: el núcleo interior del desfiladero, con una pagoda, un puente colgante y puestos de comida
+- **Sendero de la Cascada Baiyang (Baiyang Waterfall Trail)**: incluye un paso por un túnel que termina en una cascada tipo cortina
 
 La mayoría de estos puntos se encuentran a lo largo de la Autopista Transversal Central (Central Cross-Island Highway), así que una excursión de un día puede encadenar cuatro o cinco paradas sin demasiados desvíos.
 

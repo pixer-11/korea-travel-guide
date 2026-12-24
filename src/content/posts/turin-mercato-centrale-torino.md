@@ -1,9 +1,6 @@
 ---
 title: 'Mercato Centrale Torino: Where to Eat in Turin'
-description: >-
-  Mercato Centrale Torino is a multi-stall food hall inside the historic Porta
-  Palazzo market building on Piazza della Repubblica — go stall-hopping for
-  Piedmontese classics, pizza, and vermouth.
+description: Mercato Centrale Torino is a multi-stall food hall inside the historic Porta Palazzo market building on Piazza della Repubblica. Go stall-hopping for Piedmontese classics, pizza, and vermouth.
 country: Italy
 region: Turin
 category: restaurant
@@ -39,12 +36,7 @@ place:
 tags:
   - turin
   - street food
-quickAnswer: >-
-  Mercato Centrale Torino is a multi-stall food hall inside the historic Porta
-  Palazzo market building on Piazza della Repubblica — go stall-hopping for
-  Piedmontese classics, pizza, and vermouth. It's open daily 8am–midnight, so
-  aim for a weekday afternoon lull between lunch and aperitivo to avoid the
-  Friday/Saturday evening crush.
+quickAnswer: Mercato Centrale Torino is a multi-stall food hall inside the historic Porta Palazzo market building on Piazza della Repubblica. Go stall-hopping for Piedmontese classics, pizza, and vermouth. It's open daily 8am–midnight, so aim for a weekday afternoon lull between lunch and aperitivo to avoid the Friday/Saturday evening crush.
 faq:
   - q: How do I get to Mercato Centrale Torino?
     a: >-

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kutaisi-colchis-fountain
-srcHash: '3eb34ecb8125'
+srcHash: '7f5d10a59378'
 title: 'Fuente de la Cólquida: guía de viaje de Kutaisi (4.7★)'
 description: 'En pleno centro de Kutaisi (Georgia), la Fuente de la Cólquida preside la plaza de David el Constructor. Valoración de 4.7★ con 4,326 reseñas: opiniones de visitantes, horarios y consejos.'
 quickAnswer: En pleno centro de Kutaisi (Georgia), la Fuente de la Cólquida preside la plaza de David el Constructor. Sus figuras doradas reproducen antiguos objetos colquídeos, en su mayoría hallados en el yacimiento arqueológico de Vani. Como la plaza está abierta a todas horas, puede acercarse gratis cuando quiera y completar la visita con el Puente Blanco y el Bazar Verde, ambos a pocos minutos a pie.

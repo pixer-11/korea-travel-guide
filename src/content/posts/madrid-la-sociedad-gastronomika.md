@@ -1,6 +1,6 @@
 ---
 title: 'La Sociedad Gastronomika: Where to Eat in Madrid'
-description: 'La Sociedad Gastronomika in Madrid, Spain — a new/trending spot: what it is, where it is, and how to visit.'
+description: La Sociedad Gastronomika is Eneko Atxa's new 12-seat tasting-counter concept in Madrid, paired with a 350-square-metre rooftop for cocktails and tapas.
 country: Spain
 region: Madrid
 category: restaurant
@@ -12,13 +12,13 @@ tags:
 quickAnswer: La Sociedad Gastronomika is Eneko Atxa's new 12-seat tasting-counter concept in Madrid, paired with a 350-square-metre rooftop for cocktails and tapas. It's one of the most talked-about openings of 2026, so reservations are essential and should be made as far ahead as possible. Confirm exact hours, seating times, and pricing directly with the restaurant before you go, since a room this small changes availability fast.
 faq:
   - q: Do I need a reservation?
-    a: Yes — with only 12 seats at the tasting counter, reservations are essential and should be made well in advance, especially given the buzz around its 2026 opening.
+    a: Yes, with only 12 seats at the tasting counter, reservations are essential and should be made well in advance, especially given the buzz around its 2026 opening.
   - q: Can I just visit the rooftop without booking the tasting menu?
     a: The 350-square-metre rooftop for cocktails and tapas appears to be a more flexible, separate space from the tasting counter, but confirm access and any booking requirements directly with the restaurant.
   - q: What kind of food does La Sociedad Gastronomika serve?
     a: It's led by Basque chef Eneko Atxa, known for Basque technique and Spanish produce; expect a tasting-menu format built around an open kitchen rather than a fixed à la carte menu.
   - q: How much does it cost?
-    a: Pricing hasn't been confirmed here since the restaurant is newly opened — check current pricing directly with the restaurant before booking.
+    a: Pricing hasn't been confirmed here since the restaurant is newly opened. Check current pricing directly with the restaurant before booking.
   - q: What's nearby if I want to combine the visit with sightseeing?
     a: Confirm the restaurant's exact address and nearest metro stop before you go, since central Madrid locations are typically walkable from major sights and metro lines.
 aiGenerated: true

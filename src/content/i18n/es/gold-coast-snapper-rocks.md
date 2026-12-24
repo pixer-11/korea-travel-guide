@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: gold-coast-snapper-rocks
-srcHash: '5807cc128411'
+srcHash: '11916c2f7547'
 title: 'Snapper Rocks: guía de viaje de la Gold Coast (4.8★)'
 description: 'En Coolangatta, en el extremo sur de la Gold Coast, el promontorio de roca negra de Snapper Rocks se asoma a la frontera entre Queensland y Nueva Gales del Sur, justo donde nace la rompiente del Superbank. 4.8★ (3,179 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En Coolangatta, en el extremo sur de la Gold Coast, el promontorio de roca negra de Snapper Rocks se asoma a la frontera entre Queensland y Nueva Gales del Sur, justo donde nace la rompiente del Superbank. Con la marea baja podrá asomarse a las pozas y recorrer el promontorio. Al amanecer, lo mejor es contemplar a los surfistas. Reserve una o dos horas para la visita y aproveche para conocer también Rainbow Bay y Point Danger, que quedan a pocos pasos.

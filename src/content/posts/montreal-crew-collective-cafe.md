@@ -1,6 +1,6 @@
 ---
 title: "Crew Collective & Cafe: Montreal Travel Guide (4.4★)"
-description: "Crew Collective & Cafe is a coffee bar and coworking space inside the old Royal Bank of Canada banking hall at 360 Rue Saint-Jacques in Old Montreal, a short walk from Square-Victoria–OACI metro. 4.4★ (6,393 reviews) — what visitors say, hours, and tips."
+description: Crew Collective & Cafe is a coffee bar and coworking space inside the old Royal Bank of Canada banking hall at 360 Rue Saint-Jacques in Old Montreal, a short walk from Square-Victoria–OACI metro. 4.4★ (6,393 reviews). What visitors say, hours, and tips.
 country: "Canada"
 region: "Montreal"
 category: "trendy"

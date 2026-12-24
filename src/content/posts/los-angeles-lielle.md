@@ -1,6 +1,6 @@
 ---
 title: 'Lielle: Where to Eat in Los Angeles'
-description: 'Lielle in Los Angeles, United States — a new/trending spot: what it is, where it is, and how to visit.'
+description: Lielle is chef Marcus Jernmark's first American restaurant, a small, four-course seasonal tasting spot serving what he calls "California bistronomy" — a lighter, produce-driven cousin of the tasting-menu cooking he did as culinary director of Stockholm's Frantzén.
 country: United States
 region: Los Angeles
 category: restaurant
@@ -11,13 +11,13 @@ tags:
 quickAnswer: Lielle is chef Marcus Jernmark's first American restaurant, a small, four-course seasonal tasting spot serving what he calls "California bistronomy" — a lighter, produce-driven cousin of the tasting-menu cooking he did as culinary director of Stockholm's Frantzén. It's newly opened and already named one of Robb Report's 10 Best New Restaurants in America for 2026, so book ahead and confirm hours before you go, since both are likely to shift as demand settles.
 faq:
   - q: Do I need a reservation for Lielle?
-    a: Yes — treat a reservation as essential. As a newly opened restaurant that just landed on Robb Report's 10 Best New Restaurants in America for 2026 list, tables are in high demand; book as early as the restaurant's system allows rather than trying to walk in.
+    a: Yes, treat a reservation as essential. As a newly opened restaurant that just landed on Robb Report's 10 Best New Restaurants in America for 2026 list, tables are in high demand; book as early as the restaurant's system allows rather than trying to walk in.
   - q: What kind of menu does Lielle serve?
     a: A tight, four-course tasting menu that changes seasonally, described by chef Marcus Jernmark as 'California bistronomy' — technically refined cooking served in a relaxed setting rather than a long à la carte list.
   - q: Who is the chef behind Lielle?
     a: Marcus Jernmark, formerly culinary director of Stockholm's three-Michelin-starred Frantzén. Lielle is his first restaurant in the United States.
   - q: Should I check hours before going?
-    a: Yes. Because Lielle is a recently opened restaurant, hours, service days, and the reservation window may still be settling — confirm directly on the restaurant's own site or reservation platform before you plan your visit.
+    a: Yes. Because Lielle is a recently opened restaurant, hours, service days, and the reservation window may still be settling. Confirm directly on the restaurant's own site or reservation platform before you plan your visit.
   - q: Is Lielle good for a special occasion?
     a: It suits one well given the multi-course format and current buzz, but plan for a full evening rather than a quick pre-show dinner, and mention any dietary restrictions when booking since the menu is set by the kitchen.
 aiGenerated: true

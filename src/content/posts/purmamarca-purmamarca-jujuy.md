@@ -1,9 +1,6 @@
 ---
 title: 'Purmamarca Jujuy: Travel Guide (4.8★)'
-description: >-
-  Purmamarca Jujuy is a small adobe village in Argentina's Quebrada de
-  Humahuaca, built right below the striped Cerro de los Siete Colores (Hill of
-  Seven Colours). 4.8★ (20,796 reviews) — what visitors say, hours, and tips.
+description: Purmamarca Jujuy is a small adobe village in Argentina's Quebrada de Humahuaca, built right below the striped Cerro de los Siete Colores (Hill of Seven Colours). 4.8★ (20,796 reviews). What visitors say, hours, and tips.
 country: Argentina
 region: Purmamarca
 category: attraction

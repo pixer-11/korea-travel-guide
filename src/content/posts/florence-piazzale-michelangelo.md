@@ -1,10 +1,6 @@
 ---
 title: 'Piazzale Michelangelo: Florence Travel Guide (4.8★)'
-description: >-
-  Piazzale Michelangelo is the hilltop viewing terrace in Florence's Oltrarno,
-  just above the San Niccolò neighbourhood, with the whole city laid out below:
-  the Duomo, Palazzo Vecchio and the Arno bridges. 4.8★ (115,456 reviews) — what
-  visitors say, hours, and tips.
+description: 'Piazzale Michelangelo is the hilltop viewing terrace in Florence''s Oltrarno, just above the San Niccolò neighbourhood, with the whole city laid out below: the Duomo, Palazzo Vecchio and the Arno bridges. 4.8★ (115,456 reviews). What visitors say, hours, and tips.'
 country: Italy
 region: Florence
 category: attraction

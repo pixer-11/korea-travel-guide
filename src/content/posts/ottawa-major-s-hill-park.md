@@ -1,6 +1,6 @@
 ---
 title: "Major's Hill Park: Ottawa Travel Guide (4.8★)"
-description: "Major's Hill Park sits on a bluff in central Ottawa, between the ByWard Market, the Rideau Canal locks and the Fairmont Château Laurier, with some of the best open views of Parliament Hill and the Ottawa River. 4.8★ (3,017 reviews) — what visitors say, hours, and tips."
+description: Major's Hill Park sits on a bluff in central Ottawa, between the ByWard Market, the Rideau Canal locks and the Fairmont Château Laurier, with some of the best open views of Parliament Hill and the Ottawa River. 4.8★ (3,017 reviews). What visitors say, hours, and tips.
 country: "Canada"
 region: "Ottawa"
 category: "attraction"

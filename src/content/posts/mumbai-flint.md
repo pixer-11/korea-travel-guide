@@ -1,6 +1,6 @@
 ---
 title: 'Flint: Mumbai Travel Guide'
-description: 'Flint in Mumbai, India — a new/trending spot: what it is, where it is, and how to visit.'
+description: Flint is chef Rahul Akerkar and Jaydeep Mukherjee's fire-and-smoke all-day café tucked inside the NCPA complex in Nariman Point, Mumbai.
 country: India
 region: Mumbai
 category: trendy
@@ -13,11 +13,11 @@ faq:
   - q: Where exactly is Flint located?
     a: Inside the NCPA (National Centre for the Performing Arts) complex at Nariman Point, South Mumbai, close to Marine Drive.
   - q: What's the signature dish to order?
-    a: The Flint Eggs Benny — poached eggs served on spicy crab cakes instead of a muffin — is the dish most people mention.
+    a: The Flint Eggs Benny (poached eggs served on spicy crab cakes instead of a muffin) is the dish most people mention.
   - q: Do I need a reservation?
     a: Booking policies weren't confirmed at the time of writing, but given it's a newly trending spot, it's safer to call ahead or check before arriving, especially around NCPA show times.
   - q: Can I combine a visit with an NCPA show?
-    a: Yes, that's one of the best reasons to go — Flint sits inside the same complex as the Tata Theatre and Jamshed Bhabha Theatre, so it works well as a pre- or post-show meal.
+    a: Yes, that's one of the best reasons to go. Flint sits inside the same complex as the Tata Theatre and Jamshed Bhabha Theatre, so it works well as a pre- or post-show meal.
   - q: How do I get there without a car?
     a: Churchgate railway station is the closest, a short auto or cab ride from NCPA's gates; Mumbai Central is the nearest long-distance rail hub.
 aiGenerated: true

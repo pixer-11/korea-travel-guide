@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: hurghada-saint-shenouda-coptic-orthodox-church
-srcHash: '223a87ad2a99'
+srcHash: '967605d24f85'
 title: 赫尔格达圣谢努达科普特东正教堂旅行指南
 description: 圣谢努达科普特东正教堂位于赫尔格达的El-Lewaa Salman Mazhar街，至今仍在日常使用。从度假酒店区打车过去不远，城市观光团常把它和米纳清真寺排在一起参观。评分4.6★（1,868条评价）。本文整理了游客评价、开放时间和参观建议。
 quickAnswer: 圣谢努达科普特东正教堂位于赫尔格达的El-Lewaa Salman Mazhar街，至今仍在日常使用。从度假酒店区打车过去不远，城市观光团常把它和米纳清真寺排在一起参观。教堂目前大多数日子早上7点开门，午夜关门，周四则中午12点就关门。参观预留30–45分钟即可。请穿着得体。想安安静静地看一看，最好避开礼拜时间。

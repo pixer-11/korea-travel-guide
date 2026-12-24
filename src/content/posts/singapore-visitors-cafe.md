@@ -1,6 +1,6 @@
 ---
 title: 'Visitors Cafe: Singapore Travel Guide'
-description: 'Visitors Cafe in Singapore, Singapore — a new/trending spot: what it is, where it is, and how to visit.'
+description: Visitors Cafe is a Korean-style all-day cafe in Tanjong Pagar Plaza, Singapore, run by the team behind Noci Pasta Bar, Seoul Noodle Shop, and Wonderful Bapsang.
 country: Singapore
 region: Singapore
 category: hidden-gem
@@ -8,7 +8,7 @@ pubDate: '2026-08-27'
 tags:
   - singapore
   - new & trending
-quickAnswer: Visitors Cafe is a Korean-style all-day cafe in Tanjong Pagar Plaza, Singapore, run by the team behind Noci Pasta Bar, Seoul Noodle Shop, and Wonderful Bapsang. It's gone viral for its stark white facade and Seongsu-district-style interior of white walls, warm timber, and low lamplight — go on a weekday morning if you want a table without a wait. Confirm current hours and whether reservations are accepted before you head over, since a spot this newly trending can change fast.
+quickAnswer: Visitors Cafe is a Korean-style all-day cafe in Tanjong Pagar Plaza, Singapore, run by the team behind Noci Pasta Bar, Seoul Noodle Shop, and Wonderful Bapsang. It's gone viral for its stark white facade and Seongsu-district-style interior of white walls, warm timber, and low lamplight. Go on a weekday morning if you want a table without a wait. Confirm current hours and whether reservations are accepted before you head over, since a spot this newly trending can change fast.
 faq:
   - q: Where exactly is Visitors Cafe located?
     a: It's in Tanjong Pagar Plaza, a mixed housing and retail block in Tanjong Pagar, Singapore — a short walk from Tanjong Pagar MRT station (East-West Line).
@@ -17,7 +17,7 @@ faq:
   - q: What's the best time to visit to avoid crowds?
     a: Weekday mid-mornings are your best bet. Weekend afternoons tend to draw the heaviest crowds once social media traffic picks up.
   - q: What makes Visitors Cafe worth a visit?
-    a: It's from the team behind Noci Pasta Bar, Seoul Noodle Shop, and Wonderful Bapsang, and its Seongsu-style interior — white walls, warm wood, soft lamps — is a design style rarely seen in this part of Singapore.
+    a: It's from the team behind Noci Pasta Bar, Seoul Noodle Shop, and Wonderful Bapsang, and its Seongsu-style interior (white walls, warm wood, soft lamps) is a design style rarely seen in this part of Singapore.
   - q: What else is nearby?
     a: Tanjong Pagar Plaza's own hawker centre is right there, and it's an easy walk to Duxton Hill and Ann Siang Road for more cafes and bars.
 aiGenerated: true

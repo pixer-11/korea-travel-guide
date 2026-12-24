@@ -1,10 +1,6 @@
 ---
 title: 'Fairchild Tropical Botanic Garden: Miami Travel Guide (4.8★)'
-description: >-
-  Fairchild Tropical Botanic Garden in Coral Gables, Miami, is open daily
-  10am–5pm, and the calmest visit on a weekday falls anywhere in that same
-  10am–5pm window since crowds stay light throughout. 4.8★ (5,258 reviews) —
-  what visitors say, hours, and tips.
+description: Fairchild Tropical Botanic Garden in Coral Gables, Miami, is open daily 10am–5pm, and the calmest visit on a weekday falls anywhere in that same 10am–5pm window since crowds stay light throughout. 4.8★ (5,258 reviews). What visitors say, hours, and tips.
 country: United States
 region: Miami
 category: attraction

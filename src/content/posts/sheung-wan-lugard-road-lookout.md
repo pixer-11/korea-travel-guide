@@ -1,6 +1,6 @@
 ---
 title: "Lugard Road Lookout: Sheung Wan Travel Guide (4.7★)"
-description: "Lugard Road Lookout is a railed viewpoint at about 1,300 ft on Victoria Peak, looking down over Sheung Wan, Central and the harbour. 4.7★ (2,494 reviews) — what visitors say, hours, and tips."
+description: Lugard Road Lookout is a railed viewpoint at about 1,300 ft on Victoria Peak, looking down over Sheung Wan, Central and the harbour. 4.7★ (2,494 reviews). What visitors say, hours, and tips.
 country: "Hong Kong"
 region: "Sheung Wan"
 category: "attraction"

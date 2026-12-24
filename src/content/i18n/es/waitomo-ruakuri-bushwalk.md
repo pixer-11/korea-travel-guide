@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: waitomo-ruakuri-bushwalk
-srcHash: '115f91ede481'
+srcHash: 'a156cccb2ee6'
 title: 'Ruakuri Bushwalk: guía de viaje de Waitomo (4.8★)'
 description: El Ruakuri Bushwalk es un breve circuito de Waitomo que arranca al final de Ruakuri Road y se recorre en unos 30–45 minutos entre túneles de caliza, bocas de cueva y bosque nativo sobre el arroyo Waitomo. Con 4.8★ (602 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: 'Al final de Ruakuri Road, en Waitomo, comienza el Ruakuri Bushwalk, un breve circuito de unos 30–45 minutos que discurre por túneles de caliza, bocas de cueva y bosque nativo sobre el arroyo Waitomo. Si quiere ver luciérnagas silvestres, venga de noche: lo más habitual es que haya poca gente entre las 22:00 y las 23:00. Es preferible evitar los fines de semana de 10:00 a 18:00, cuando el sendero registra más afluencia.'

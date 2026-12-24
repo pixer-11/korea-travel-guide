@@ -1,6 +1,6 @@
 ---
 title: "Ho Chi Minh Monument: Can Tho Travel Guide (4.7★)"
-description: "The Ho Chi Minh Monument stands on Ninh Kiều wharf at 24 Hai Bà Trưng in Ninh Kiều district, Can Tho, facing the Hậu River. 4.7★ (158 reviews) — what visitors say, hours, and tips."
+description: The Ho Chi Minh Monument stands on Ninh Kiều wharf at 24 Hai Bà Trưng in Ninh Kiều district, Can Tho, facing the Hậu River. 4.7★ (158 reviews). What visitors say, hours, and tips.
 country: "Vietnam"
 region: "Can Tho"
 category: "hidden-gem"

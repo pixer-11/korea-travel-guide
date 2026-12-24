@@ -34,7 +34,7 @@ faq:
   - q: How early should I arrive on the day?
     a: At Singapore arena shows, merch booths and doors typically open several hours before the listed set time, and fans after merch or a spot near the stage tend to turn up well ahead.
   - q: Is this ITZY's first time performing in Singapore?
-    a: No — the Singapore date on the 3rd World Tour was a return, following the group's earlier concert there.
+    a: No, the Singapore date on the 3rd World Tour was a return, following the group's earlier concert there.
 aiGenerated: true
 eventOffers:
   url: https://ticketmaster.sg/activity/detail/26sg_itzy

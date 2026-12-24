@@ -1,6 +1,6 @@
 ---
 title: "The Wharf Mooloolaba: Sunshine Coast Travel Guide (4.5★)"
-description: "The Wharf Mooloolaba is a riverside dining and attractions precinct at 123 Parkyn Parade, Mooloolaba, on the Sunshine Coast, where SEA LIFE Sunshine Coast, waterfront restaurants and harbour cruise departures share one boardwalk. 4.5★ (3,303 reviews) — what visitors say, hours, and tips."
+description: The Wharf Mooloolaba is a riverside dining and attractions precinct at 123 Parkyn Parade, Mooloolaba, on the Sunshine Coast, where SEA LIFE Sunshine Coast, waterfront restaurants and harbour cruise departures share one boardwalk. 4.5★ (3,303 reviews). What visitors say, hours, and tips.
 country: "Australia"
 region: "Sunshine Coast"
 category: "hidden-gem"

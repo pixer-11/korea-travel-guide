@@ -1,9 +1,6 @@
 ---
 title: 'Table Rock Welcome Centre: Niagara Falls Travel Guide (4.6★)'
-description: >-
-  Table Rock Welcome Centre sits on the Niagara River Parkway in Niagara Falls,
-  Ontario, right at the brink of the Horseshoe Falls. 4.6★ (2,541 reviews) —
-  what visitors say, hours, and tips.
+description: Table Rock Welcome Centre sits on the Niagara River Parkway in Niagara Falls, Ontario, right at the brink of the Horseshoe Falls. 4.6★ (2,541 reviews). What visitors say, hours, and tips.
 country: Canada
 region: Niagara Falls
 category: attraction

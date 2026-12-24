@@ -1,9 +1,6 @@
 ---
 title: 'Incheon Grand Park: Travel Guide (4.5★)'
-description: >-
-  Incheon Grand Park is a big, hilly city park in Namdong-gu combining a free
-  zoo, a botanical garden, ponds and wide lawns — worth two to four hours. 4.5★
-  (6,787 reviews) — what visitors say, hours, and tips.
+description: Incheon Grand Park is a big, hilly city park in Namdong-gu combining a free zoo, a botanical garden, ponds and wide lawns — worth two to four hours. 4.5★ (6,787 reviews). What visitors say, hours, and tips.
 country: South Korea
 region: Incheon
 category: attraction

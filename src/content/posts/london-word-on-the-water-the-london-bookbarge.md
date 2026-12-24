@@ -1,6 +1,6 @@
 ---
 title: "Word On The Water - The London Bookbarge: Travel Guide"
-description: "Word On The Water - The London Bookbarge is a bookshop on a canal barge moored on the Regent's Canal towpath at King's Cross (London N1C), a short walk from King's Cross St Pancras station by Granary Square. 4.8★ (1,606 reviews) — what visitors say, hours, and tips."
+description: Word On The Water - The London Bookbarge is a bookshop on a canal barge moored on the Regent's Canal towpath at King's Cross (London N1C), a short walk from King's Cross St Pancras station by Granary Square. 4.8★ (1,606 reviews). What visitors say, hours, and tips.
 country: "United Kingdom"
 region: "London"
 category: "hidden-gem"

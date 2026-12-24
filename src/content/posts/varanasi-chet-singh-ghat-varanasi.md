@@ -55,29 +55,15 @@ quickAnswer: >-
   up to the terrace and explore the fort's stairwells.
 faq:
   - q: How do I get to Chet Singh Ghat?
-    a: >-
-      Hire a rowboat from Assi, Shivala, or Dashashwamedh Ghat — most sunrise or
-      sunset river tours pass right by it. On foot, you can follow the riverside
-      path from Assi Ghat, though expect stairs and uneven stone underfoot.
+    a: Hire a rowboat from Assi, Shivala, or Dashashwamedh Ghat — most sunrise or sunset river tours pass right by it. On foot, you can follow the riverside path from Assi Ghat, though expect stairs and uneven stone underfoot.
   - q: Is there an entry fee?
-    a: >-
-      No formal ticket booth or fee — it's an open riverfront site accessible 24
-      hours a day. If you land and climb into the fort itself, be aware parts of
-      it are still inhabited, so move respectfully.
+    a: No formal ticket booth or fee. It's an open riverfront site accessible 24 hours a day. If you land and climb into the fort itself, be aware parts of it are still inhabited, so move respectfully.
   - q: What's the best time to visit?
-    a: >-
-      Early morning, around sunrise (roughly 5:30–7am), gives you the softest
-      light on the fort walls and the fewest other boats around. Sunset is the
-      second-best option for photography.
+    a: Early morning, around sunrise (roughly 5:30–7am), gives you the softest light on the fort walls and the fewest other boats around. Sunset is the second-best option for photography.
   - q: How long should I spend here?
-    a: >-
-      Most visitors see it as a 20–30 minute stop on a longer boat tour of the
-      ghats. If you climb up to the terrace and explore the fort's courtyards,
-      plan for closer to an hour.
+    a: Most visitors see it as a 20–30 minute stop on a longer boat tour of the ghats. If you climb up to the terrace and explore the fort's courtyards, plan for closer to an hour.
   - q: What else is nearby?
-    a: >-
-      Shivala Ghat and Dashashwamedh Ghat are a short boat ride away, and Assi
-      Ghat, a common starting point for hiring boats, sits just upstream.
+    a: Shivala Ghat and Dashashwamedh Ghat are a short boat ride away, and Assi Ghat, a common starting point for hiring boats, sits just upstream.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-20'

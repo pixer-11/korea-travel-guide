@@ -1,10 +1,6 @@
 ---
 title: Khao San Sek in Bangkok
-description: >-
-  Khao San Sek is a newly opened Bangkok restaurant led by Chef Pam that's
-  already generating buzz for putting Thailand's five foundational ingredients —
-  rice, chili, coconut, fish sauce, and palm sugar — at the center of every
-  dish.
+description: Khao San Sek is a newly opened Bangkok restaurant led by Chef Pam that's already generating buzz for putting Thailand's five foundational ingredients (rice, chili, coconut, fish sauce, and palm sugar) at the center of every dish.
 country: Thailand
 region: Bangkok
 category: restaurant
@@ -49,45 +45,18 @@ place:
 tags:
   - bangkok
   - new & trending
-quickAnswer: >-
-  Khao San Sek is a newly opened Bangkok restaurant led by Chef Pam that's
-  already generating buzz for putting Thailand's five foundational ingredients —
-  rice, chili, coconut, fish sauce, and palm sugar — at the center of every
-  dish. It landed on BK Magazine's Top Tables 2026 list as the most exciting new
-  opening, so expect demand for tables to be high; call or book online ahead
-  rather than walking in. Treat this as a destination meal rather than a quick
-  bite, and confirm current hours and reservation policy directly with the
-  restaurant before you go.
+quickAnswer: Khao San Sek is a newly opened Bangkok restaurant led by Chef Pam that's already generating buzz for putting Thailand's five foundational ingredients (rice, chili, coconut, fish sauce, and palm sugar) at the center of every dish. It landed on BK Magazine's Top Tables 2026 list as the most exciting new opening, so expect demand for tables to be high; call or book online ahead rather than walking in. Treat this as a destination meal rather than a quick bite, and confirm current hours and reservation policy directly with the restaurant before you go.
 faq:
   - q: Do I need a reservation at Khao San Sek?
-    a: >-
-      Given its recent recognition as BK Magazine's most exciting new opening
-      for 2026, tables are likely in high demand. Book ahead through the
-      restaurant's official channels or a reservation platform rather than
-      walking in, especially for weekend dinners.
+    a: Given its recent recognition as BK Magazine's most exciting new opening for 2026, tables are likely in high demand. Book ahead through the restaurant's official channels or a reservation platform rather than walking in, especially for weekend dinners.
   - q: What kind of food does Khao San Sek serve?
-    a: >-
-      It's a Thai restaurant led by Chef Pam built around five foundational
-      ingredients — rice, chili, coconut, fish sauce, and palm sugar — described
-      as a masterclass approach rather than a typical fusion or tourist-menu
-      concept.
+    a: It's a Thai restaurant led by Chef Pam built around five foundational ingredients — rice, chili, coconut, fish sauce, and palm sugar — described as a masterclass approach rather than a typical fusion or tourist-menu concept.
   - q: How much does a meal cost?
-    a: >-
-      Exact pricing hasn't been published widely yet since this is a new
-      opening. Expect pricing in line with a chef-driven concept restaurant
-      rather than casual street food, and confirm current menu pricing directly
-      before visiting.
+    a: Exact pricing hasn't been published widely yet since this is a new opening. Expect pricing in line with a chef-driven concept restaurant rather than casual street food, and confirm current menu pricing directly before visiting.
   - q: When is the best time to visit?
-    a: >-
-      Bangkok's cooler season, roughly November through February, is generally
-      the most comfortable time to dine out and explore the city, though as a
-      trending new restaurant, Khao San Sek may be busy year-round — reserve
-      regardless of season.
+    a: Bangkok's cooler season, roughly November through February, is generally the most comfortable time to dine out and explore the city, though as a trending new restaurant, Khao San Sek may be busy year-round. Reserve regardless of season.
   - q: How long should I plan for a meal here?
-    a: >-
-      If the format follows a tasting progression through its core ingredients,
-      plan for at least 90 minutes to two hours to enjoy the meal without
-      rushing.
+    a: If the format follows a tasting progression through its core ingredients, plan for at least 90 minutes to two hours to enjoy the meal without rushing.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-26'

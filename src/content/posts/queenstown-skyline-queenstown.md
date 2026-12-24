@@ -1,10 +1,6 @@
 ---
 title: 'Skyline: Queenstown Travel Guide (4.6★)'
-description: >-
-  Skyline Queenstown runs a gondola from 53 Brecon Street, a short walk uphill
-  from central Queenstown, up Bob's Peak to a restaurant, bar, viewing decks and
-  the luge tracks above Lake Wakatipu. 4.6★ (14,143 reviews) — what visitors
-  say, hours, and tips.
+description: Skyline Queenstown runs a gondola from 53 Brecon Street, a short walk uphill from central Queenstown, up Bob's Peak to a restaurant, bar, viewing decks and the luge tracks above Lake Wakatipu. 4.6★ (14,143 reviews). What visitors say, hours, and tips.
 country: New Zealand
 region: Queenstown
 category: attraction

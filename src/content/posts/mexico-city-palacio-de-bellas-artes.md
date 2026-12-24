@@ -1,9 +1,6 @@
 ---
 title: 'Palacio de Bellas Artes: Mexico City Travel Guide (4.8★)'
-description: >-
-  Palacio de Bellas Artes sits at the east end of the Alameda Central in Mexico
-  City's Centro Histórico. 4.8★ (195,914 reviews) — what visitors say, hours,
-  and tips.
+description: Palacio de Bellas Artes sits at the east end of the Alameda Central in Mexico City's Centro Histórico. 4.8★ (195,914 reviews). What visitors say, hours, and tips.
 country: Mexico
 region: Mexico City
 category: hidden-gem

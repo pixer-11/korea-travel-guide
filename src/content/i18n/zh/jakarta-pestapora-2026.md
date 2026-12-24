@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: jakarta-pestapora-2026
-srcHash: '97c3aa01df3d'
+srcHash: '70f68b787eb7'
 title: 2026年Pestapora音乐节（雅加达）：你需要知道的事
 description: 第五届Pestapora音乐节原定于2026年9月25日至27日在雅加达举办。
 quickAnswer: 2026年Pestapora音乐节原定于2026年9月25日至27日在雅加达举办，这是该音乐节的第五届。主办方Boss Creator将其定位为一场多日、多舞台的印尼音乐节，节目面向全印尼乃至整个东南亚地区的观众。

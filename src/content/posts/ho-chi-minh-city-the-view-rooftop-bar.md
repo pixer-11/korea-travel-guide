@@ -1,6 +1,6 @@
 ---
 title: "The View Rooftop Bar: Ho Chi Minh City Travel Guide (4.6★)"
-description: "The View Rooftop Bar is on the 9th floor of Duc Vuong Hotel at 195 Bùi Viện, in Ho Chi Minh City's Bến Thành ward (District 1), right above the backpacker street. 4.6★ (5,213 reviews) — what visitors say, hours, and tips."
+description: The View Rooftop Bar is on the 9th floor of Duc Vuong Hotel at 195 Bùi Viện, in Ho Chi Minh City's Bến Thành ward (District 1), right above the backpacker street. 4.6★ (5,213 reviews). What visitors say, hours, and tips.
 country: "Vietnam"
 region: "Ho Chi Minh City"
 category: "attraction"

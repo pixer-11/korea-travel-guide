@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: glasgow-category-is-books
-srcHash: '8a8cdf99bfe3'
+srcHash: '6cd0c818890e'
 title: 'Category Is Books: guía de viaje de Glasgow (5.0★)'
 description: En el número 34 de Allison Street, en el barrio de Govanhill, al sur de Glasgow (el llamado Southside), se encuentra Category Is Books, una librería queer independiente que queda a pocos minutos a pie de la estación de Queens Park. Con una valoración de 5.0★ (260 reseñas), aquí encontrará la opinión de los visitantes, el horario y algunos consejos.
 quickAnswer: En el número 34 de Allison Street, en el barrio de Govanhill, al sur de Glasgow (Southside), se encuentra Category Is Books, una librería queer independiente que queda a pocos minutos a pie de la estación de Queens Park. Por ahora solo abre de jueves a domingo, de 11am–5pm; de lunes a miércoles permanece cerrada. La visita se completa bien con un paseo por Queen's Park o una comida en la propia Allison Street.

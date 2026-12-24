@@ -1,9 +1,6 @@
 ---
 title: 'Central Park: Tashkent Travel Guide (4.7★)'
-description: >-
-  Central Park Tashkent (formerly the Mirzo Ulugbek/Telman park) is a leafy
-  amusement and recreation park on Movarounnahr Street, open daily 10am–11pm.
-  4.7★ (972 reviews) — what visitors say, hours, and tips.
+description: Central Park Tashkent (formerly the Mirzo Ulugbek/Telman park) is a leafy amusement and recreation park on Movarounnahr Street, open daily 10am–11pm. 4.7★ (972 reviews). What visitors say, hours, and tips.
 country: Uzbekistan
 region: Tashkent
 category: attraction
@@ -79,27 +76,15 @@ quickAnswer: >-
   evening stroll once the fountains light up.
 faq:
   - q: What are the opening hours for Central Park Tashkent?
-    a: >-
-      It's open daily from 10:00 AM to 11:00 PM, with no weekly closing day, so
-      evenings and mornings are both options.
+    a: It's open daily from 10:00 AM to 11:00 PM, with no weekly closing day, so evenings and mornings are both options.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekdays between 10am and 12pm are calmest, followed by weekend mornings
-      from 11am to 4pm. Avoid weekends from 2pm to 11pm, when it's busiest.
+    a: Weekdays between 10am and 12pm are calmest, followed by weekend mornings from 11am to 4pm. Avoid weekends from 2pm to 11pm, when it's busiest.
   - q: How do I get to Central Park Tashkent?
-    a: >-
-      It's located on Movarounnahr Street; the easiest way in is a taxi or
-      ride-hailing app like Yandex Go from central Tashkent, since exact fares
-      are shown upfront.
+    a: It's located on Movarounnahr Street; the easiest way in is a taxi or ride-hailing app like Yandex Go from central Tashkent, since exact fares are shown upfront.
   - q: How long should I spend there?
-    a: >-
-      Plan on two to three hours to cover a few rides, a lakeside walk or paddle
-      boat, and time to relax on the perimeter paths.
+    a: Plan on two to three hours to cover a few rides, a lakeside walk or paddle boat, and time to relax on the perimeter paths.
   - q: Is it worth visiting if I'm short on time in Tashkent?
-    a: >-
-      It's a good add-on rather than a must-see headline stop — best for
-      travelers who want a slower, greener side of the city away from the main
-      historic sites.
+    a: It's a good add-on rather than a must-see headline stop, best for travelers who want a slower, greener side of the city away from the main historic sites.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-25'

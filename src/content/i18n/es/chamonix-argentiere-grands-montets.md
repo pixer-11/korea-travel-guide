@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: chamonix-argentiere-grands-montets
-srcHash: '5b4b1343d93b'
+srcHash: '566637b4f4e0'
 title: 'Argentière - Grands Montets: guía de viaje de Chamonix (4.8★)'
 description: 'Sobre el pueblo de Argentière, a unos 10 km valle arriba del centro de Chamonix, se alza Argentière - Grands Montets, una montaña con remontes. Valoración de 4.8★ (101 opiniones): qué cuentan los visitantes, horarios y consejos.'
 quickAnswer: Argentière - Grands Montets es la montaña equipada con remontes que domina el pueblo de Argentière, a unos 10 km valle arriba del centro de Chamonix. Sus grandes atractivos son las vistas cercanas del glaciar de Argentière y de la Aiguille Verte, además de uno de los terrenos de freeride más empinados del macizo del Mont Blanc. Como el horario varía según la temporada, conviene consultar antes la web de la Compagnie du Mont-Blanc para saber qué tramos de remontes están en funcionamiento.

@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: sydney-australian-museum
-srcHash: '415ae26a2c9e'
+srcHash: '988b3f86178f'
 title: '호주 박물관: 시드니 여행 가이드 (4.6★)'
 description: 호주 박물관은 시드니 도심 하이드 파크 동쪽 가장자리, 달링허스트(Darlinghurst)의 1 William St에 있으며 매일 오전 10시부터 오후 5시까지 문을 엽니다. 13,825개 리뷰에서 4.6★를 받은 이곳의 방문객 후기와 운영 시간, 관람 팁을 정리했습니다.
 quickAnswer: 호주 박물관(Australian Museum)은 시드니 도심 하이드 파크(Hyde Park) 동쪽 가장자리, 달링허스트(Darlinghurst)의 1 William St에 있으며 매일 오전 10시부터 오후 5시까지 문을 엽니다. 평일에는 오전 10시부터 오후 5시까지 하루 종일 한산합니다. 주말에는 정오~오후 4시에 가장 붐비므로 이 시간대는 되도록 피하세요. 롱 갤러리와 공룡, 광물 전시까지 둘러보려면 두세 시간 정도 잡는 것이 좋습니다.

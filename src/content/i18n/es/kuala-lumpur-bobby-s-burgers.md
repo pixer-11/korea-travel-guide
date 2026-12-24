@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: kuala-lumpur-bobby-s-burgers
-srcHash: '9ab89f73ff34'
+srcHash: '2b742df556a3'
 title: 'Bobby''s Burgers: guía de viaje de Kuala Lumpur'
-description: 'Bobby''s Burgers en Kuala Lumpur, Malasia, es un local nuevo que está dando mucho de qué hablar: qué es, dónde está y cómo visitarlo.'
+description: Bobby's Burgers se encuentra dentro del centro comercial The Exchange TRX, en Kuala Lumpur, y es el primer local malasio del creador de contenido indonesio Bobby Saputra.
 quickAnswer: Bobby's Burgers se encuentra dentro del centro comercial The Exchange TRX, en Kuala Lumpur, y es el primer local malasio del creador de contenido indonesio Bobby Saputra. Todo gira en torno a un único plato estrella, la Bobby's Smash Burger de carne Angus, que desde su apertura atrae multitudes gracias únicamente al revuelo generado en redes sociales. Antes de ir, conviene confirmar el horario actual y si se aceptan reservas, ya que en una apertura tan mediática y reciente estos detalles pueden cambiar rápidamente.
 faq:
   - q: ¿Dónde está exactamente Bobby's Burgers en Kuala Lumpur?

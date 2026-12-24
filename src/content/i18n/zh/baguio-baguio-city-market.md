@@ -1,10 +1,10 @@
 ---
 lang: zh
 slug: baguio-baguio-city-market
-srcHash: 'ac4f8d24ab3c'
+srcHash: 'fa9bee0c4462'
 title: 碧瑶市场（Baguio City Market）旅行指南（4.3★）
-description: 碧瑶市场（Baguio City Market）沿马赛塞大道（Magsaysay Avenue）延伸，每天4:00–19:00开放，最佳游览时间是早上——工作日7点到9点、周末7点到8点最为清静。4.3★（11,851条评价）——看看游客怎么说，以及开放时间和实用建议。
-quickAnswer: 碧瑶市场（Baguio City Market）沿马赛塞大道（Magsaysay Avenue）延伸，每天4:00–19:00开放，最佳游览时间是早上——工作日7点到9点、周末7点到8点最为清静。周末中午到下午6点人最多，尽量避开。市场里有草莓、山地蔬菜、紫薯果酱（ube jam）、编织布料和本格特咖啡（Benguet coffee），逛完带顶棚的各区大约需要预留一到两个小时。
+description: 碧瑶市场（Baguio City Market）沿马赛塞大道（Magsaysay Avenue）延伸，每天4:00–19:00开放，最佳游览时间是早上。工作日7点到9点、周末7点到8点最为清静。4.3★（11,851条评价）。看看游客怎么说，以及开放时间和实用建议。
+quickAnswer: 碧瑶市场（Baguio City Market）沿马赛塞大道（Magsaysay Avenue）延伸，每天4:00–19:00开放，最佳游览时间是早上。工作日7点到9点、周末7点到8点最为清静。周末中午到下午6点人最多，尽量避开。市场里有草莓、山地蔬菜、紫薯果酱（ube jam）、编织布料和本格特咖啡（Benguet coffee），逛完带顶棚的各区大约需要预留一到两个小时。
 faq:
   - q: 碧瑶市场的营业时间是几点？
     a: 每天早上4:00开到晚上7:00，一周七天都开放，没有列明的休市日。
@@ -36,9 +36,9 @@ faq:
 
 除了吃的，还可以留意以下几类：
 
-- **紫薯果酱（ube jam）和草莓果酱** —— 碧瑶经典的可食用纪念品
+- **紫薯果酱（ube jam）和草莓果酱**：碧瑶经典的可食用纪念品
 - **阿拉比卡咖啡豆和本格特咖啡豆（Benguet coffee）**，通常是本地烘焙的
-- **依卡特织布（ikat-woven textiles）和科迪勒拉手工艺品（Cordillera handicrafts）** —— 包袋、桌旗、斗篷等
+- **依卡特织布（ikat-woven textiles）和科迪勒拉手工艺品（Cordillera handicrafts）**：包袋、桌旗、斗篷等
 - **芒果干、花生糖（peanut kisses）和米糕**
 - **湿货市场的鱼类和肉类区**，如果你想体验最原汁原味、不加修饰的市场氛围
 

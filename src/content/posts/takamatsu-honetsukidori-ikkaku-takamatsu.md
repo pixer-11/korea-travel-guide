@@ -1,6 +1,6 @@
 ---
 title: "Honetsukidori Ikkaku: Where to Eat in Takamatsu (4.1★)"
-description: "Honetsukidori Ikkaku Takamatsu is at 4-11 Kajiyamachi, a short walk from the Kotoden Kawaramachi and Kataharamachi stations in central Takamatsu. 4.1★ (4,033 reviews) — what visitors say, hours, and tips."
+description: Honetsukidori Ikkaku Takamatsu is at 4-11 Kajiyamachi, a short walk from the Kotoden Kawaramachi and Kataharamachi stations in central Takamatsu. 4.1★ (4,033 reviews). What visitors say, hours, and tips.
 country: "Japan"
 region: "Takamatsu"
 category: "restaurant"

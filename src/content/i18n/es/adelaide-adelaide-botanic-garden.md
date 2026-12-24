@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: adelaide-adelaide-botanic-garden
-srcHash: '1ddccd16bb2c'
+srcHash: 'cd7656d0ee36'
 title: 'Jardín Botánico de Adelaida: guía de viaje (4.7★)'
 description: En el extremo oriental del centro de Adelaida, sobre North Terrace, se encuentra el Jardín Botánico, a pocos minutos a pie o en tranvía de Rundle Mall. Con 4.7★ (10,832 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y consejos prácticos.
 quickAnswer: En el extremo oriental del centro de Adelaida, sobre North Terrace, se encuentra el Jardín Botánico (Adelaide Botanic Garden), al que se llega desde Rundle Mall con un breve trayecto en tranvía o dando un paseo. Conviene reservarle entre dos y tres horas para conocer la Casa de las Palmeras, el Conservatorio del Bicentenario, el pino de Wollemi y el Museo de Botánica Económica. Como el horario de apertura de las puertas varía según la estación, le recomendamos consultar la web oficial antes de ir.

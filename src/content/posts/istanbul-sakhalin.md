@@ -1,6 +1,6 @@
 ---
 title: 'Sakhalin: Istanbul Travel Guide'
-description: 'Sakhalin in Istanbul, Turkey — a new/trending spot: what it is, where it is, and how to visit.'
+description: Sakhalin in Istanbul is the second Turkish outpost of the Sakhalin seafood concept, located inside Zorlu Center on the European side.
 country: Turkey
 region: Istanbul
 category: trendy

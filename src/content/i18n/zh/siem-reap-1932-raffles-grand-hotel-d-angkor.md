@@ -1,9 +1,9 @@
 ---
 lang: zh
 slug: siem-reap-1932-raffles-grand-hotel-d-angkor
-srcHash: '95e7360dbc4a'
+srcHash: 'e4d6710af3dc'
 title: 1932餐厅（拉飞士吴哥大酒店）：暹粒美食去哪吃
-description: 柬埔寨暹粒的1932餐厅（拉飞士吴哥大酒店内）是当下热门新去处：这里介绍它是什么、位置在哪，以及如何前往用餐。
+description: 1932是拉飞士吴哥大酒店（Raffles Grand Hotel d'Angkor）的招牌餐厅，位于暹粒市中心，距吴哥国家博物馆不远，步行即可到达。
 quickAnswer: 1932是拉飞士吴哥大酒店（Raffles Grand Hotel d'Angkor）的招牌餐厅，位于暹粒市中心，距吴哥国家博物馆不远，步行即可到达。眼下值得预订的理由是餐厅新推出的四款高棉主题品鉴菜单。如果想体验完整的品鉴菜单形式，建议选择晚餐时段，并提前预订——酒店近期刚获得新的荣誉认可，订位速度比平常更快。出发前请直接向酒店确认最新的营业时间、开餐时段和菜单价格，因为这些信息可能会有变动。
 faq: []
 ---

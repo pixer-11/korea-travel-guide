@@ -1,9 +1,9 @@
 ---
 lang: zh
 slug: genting-highlands-genting-highlands-premium-outlets
-srcHash: 'd254bed39d94'
+srcHash: '903fe5aaf7d1'
 title: 云顶高原名牌折扣购物中心旅行指南（4.4星）
-description: 云顶高原名牌折扣购物中心（Genting Highlands Premium Outlets）是一座露天奥特莱斯，坐落于云顶半山第13公里处，紧邻云顶天空缆车（Awana SkyWay）站。4.4星（29,425条评价）——看看游客怎么说，附营业时间与实用建议。
+description: 云顶高原名牌折扣购物中心（Genting Highlands Premium Outlets）是一座露天奥特莱斯，坐落于云顶半山第13公里处，紧邻云顶天空缆车（Awana SkyWay）站。4.4星（29,425条评价）。看看游客怎么说，附营业时间与实用建议。
 quickAnswer: 云顶高原名牌折扣购物中心是一座露天奥特莱斯，位于云顶半山第13公里处，紧邻云顶天空缆车（Awana SkyWay）站。每天上午10点营业至晚上10点。工作日整天都比较清静，但周末中午12点到晚上8点是人流最密集的时段，建议选择工作日前往，或是周六、周日晚上9点以后再来。
 faq:
   - q: 什么时候去云顶高原名牌折扣购物中心人最少？

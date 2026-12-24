@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: victoria-art-gallery-of-greater-victoria
-srcHash: '231f159a2d9f'
+srcHash: '069c44bc627c'
 title: 그레이터 빅토리아 미술관 여행 가이드 (4.6★)
 description: 그레이터 빅토리아 미술관(Art Gallery of Greater Victoria)은 빅토리아 록랜드 지역의 1040 Moss St에 있습니다. 다운타운에서 언덕길을 따라 조금만 걸으면 닿고, 크레이그대로크 성과도 가깝습니다. 평점 4.6★(리뷰 692개)를 받은 이곳의 방문객 후기와 운영 시간, 관람 팁을 정리했습니다.
 quickAnswer: 그레이터 빅토리아 미술관(Art Gallery of Greater Victoria)은 빅토리아 록랜드(Rockland) 지역의 1040 Moss St에 있습니다. 다운타운에서 언덕길을 따라 조금만 걸으면 닿고, 크레이그대로크 성(Craigdarroch Castle)과도 가깝습니다. 캐나다 미술과 아시아 미술 컬렉션을 보고 일본 신토 신사가 있는 정원까지 둘러보려면 1.5–2시간 정도 잡는 것이 좋습니다. 가장 추천하는 때는 목요일 저녁입니다. 보통 오후 5시–6시에 가장 한산하고, 현재 오후 9시까지 문을 여는 날은 목요일뿐입니다.

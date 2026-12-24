@@ -1,8 +1,6 @@
 ---
 title: 'Kornmarkt: Heidelberg Travel Guide (4.7★)'
-description: >-
-  Kornmarkt is a small cobbled square in Heidelberg's Altstadt, a few steps east
-  of the Marktplatz. 4.7★ (393 reviews) — what visitors say, hours, and tips.
+description: Kornmarkt is a small cobbled square in Heidelberg's Altstadt, a few steps east of the Marktplatz. 4.7★ (393 reviews). What visitors say, hours, and tips.
 country: Germany
 region: Heidelberg
 category: hidden-gem

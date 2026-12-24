@@ -52,28 +52,15 @@ quickAnswer: >-
   by bus, taxi, or the Gyeongju/Singyeongju train + intercity bus combo.
 faq:
   - q: How do I get to Hwangnidan-gil from Seoul?
-    a: >-
-      Take the KTX to Singyeongju Station (about 2 hours from Seoul), then a
-      connecting bus or taxi (15–20 minutes) into central Gyeongju near
-      Daereungwon, from where Hwangnidan-gil is a short walk.
+    a: Take the KTX to Singyeongju Station (about 2 hours from Seoul), then a connecting bus or taxi (15–20 minutes) into central Gyeongju near Daereungwon, from where Hwangnidan-gil is a short walk.
   - q: Is there an entrance fee for Hwangnidan-gil?
-    a: >-
-      No — it's an open neighborhood of streets and shops, so there's no
-      admission fee. You only pay for what you eat, buy, or rent (like hanbok).
+    a: No, it's an open neighborhood of streets and shops, so there's no admission fee. You only pay for what you eat, buy, or rent (like hanbok).
   - q: How long should I spend there?
-    a: >-
-      Two to three hours covers the main lanes; combine it with nearby
-      Daereungwon and Cheomseongdae for a half-day outing.
+    a: Two to three hours covers the main lanes; combine it with nearby Daereungwon and Cheomseongdae for a half-day outing.
   - q: What's the best time of day or year to visit?
-    a: >-
-      Weekday mornings are quieter; weekends and peak spring/autumn foliage
-      seasons bring crowds. Evenings are worthwhile since many cafes stay open
-      after dark and the nearby tomb park is illuminated.
+    a: Weekday mornings are quieter; weekends and peak spring/autumn foliage seasons bring crowds. Evenings are worthwhile since many cafes stay open after dark and the nearby tomb park is illuminated.
   - q: What else is within walking distance?
-    a: >-
-      Daereungwon Tomb Complex and Cheomseongdae Observatory are both a short
-      walk away; Gyeongju National Museum and Wolji Pond (Anapji) are a quick
-      taxi ride further out.
+    a: Daereungwon Tomb Complex and Cheomseongdae Observatory are both a short walk away; Gyeongju National Museum and Wolji Pond (Anapji) are a quick taxi ride further out.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-05'

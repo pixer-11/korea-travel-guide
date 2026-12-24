@@ -1,9 +1,6 @@
 ---
 title: 'Bai Dinh Pagoda: Ninh Binh Travel Guide (4.8★)'
-description: >-
-  Bai Dinh Pagoda, on the edge of Ninh Binh's Hoa Lu district, is the largest
-  Buddhist complex in Vietnam — open daily 7am–5:30pm. 4.8★ (25,334 reviews) —
-  what visitors say, hours, and tips.
+description: Bai Dinh Pagoda, on the edge of Ninh Binh's Hoa Lu district, is the largest Buddhist complex in Vietnam — open daily 7am–5:30pm. 4.8★ (25,334 reviews). What visitors say, hours, and tips.
 country: Vietnam
 region: Ninh Binh
 category: attraction
@@ -56,27 +53,15 @@ quickAnswer: >-
   3pm to dodge the tour-bus crowds that pack the courtyards mid-morning.
 faq:
   - q: How much time should I budget for Bai Dinh Pagoda?
-    a: >-
-      Plan on at least 2 hours for the main halls and corridor, closer to 3 if
-      you also climb to the hilltop stupa for the valley view.
+    a: Plan on at least 2 hours for the main halls and corridor, closer to 3 if you also climb to the hilltop stupa for the valley view.
   - q: What's the quietest time to visit?
-    a: >-
-      Right at opening (7am) or after 3pm, before the tour buses that dominate
-      mid-morning and early afternoon.
+    a: Right at opening (7am) or after 3pm, before the tour buses that dominate mid-morning and early afternoon.
   - q: How do I get from Ninh Binh city to Bai Dinh?
-    a: >-
-      It's about a 25-minute drive or taxi ride (roughly 15km); most travelers
-      combine it with a trip to Trang An or Hoa Lu, both 10-15 minutes away.
+    a: It's about a 25-minute drive or taxi ride (roughly 15km); most travelers combine it with a trip to Trang An or Hoa Lu, both 10-15 minutes away.
   - q: Is there an entrance fee?
-    a: >-
-      Entry to the pagoda grounds is generally free, but there's usually a small
-      fee for the electric buggy that shuttles you up the hill — confirm current
-      pricing on arrival.
+    a: Entry to the pagoda grounds is generally free, but there's usually a small fee for the electric buggy that shuttles you up the hill. Confirm current pricing on arrival.
   - q: Should I avoid festival season?
-    a: >-
-      If you want a peaceful visit, yes — the period from Lunar New Year through
-      the third lunar month (roughly February–April) brings heavy pilgrim
-      crowds.
+    a: If you want a peaceful visit, yes — the period from Lunar New Year through the third lunar month (roughly February–April) brings heavy pilgrim crowds.
 aiGenerated: true
 draft: false
 updatedDate: '2026-09-27'

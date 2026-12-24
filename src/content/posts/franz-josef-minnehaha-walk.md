@@ -1,6 +1,6 @@
 ---
 title: "Minnehaha Walk: Franz Josef Travel Guide (4.8★)"
-description: "Minnehaha Walk is a short rainforest loop on the edge of Fox Glacier township, about 25 minutes' drive south of Franz Josef on State Highway 6, and it's best known for the glow-worms along its stream banks after dark. 4.8★ (235 reviews) — what visitors say, hours, and tips."
+description: Minnehaha Walk is a short rainforest loop on the edge of Fox Glacier township, about 25 minutes' drive south of Franz Josef on State Highway 6, and it's best known for the glow-worms along its stream banks after dark. 4.8★ (235 reviews). What visitors say, hours, and tips.
 country: "New Zealand"
 region: "Franz Josef"
 category: "attraction"

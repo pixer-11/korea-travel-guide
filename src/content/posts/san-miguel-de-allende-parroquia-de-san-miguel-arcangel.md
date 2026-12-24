@@ -1,9 +1,6 @@
 ---
 title: 'Parroquia de San Miguel Arcángel: San Miguel de Allende Travel Guide'
-description: >-
-  The Parroquia de San Miguel Arcángel stands on the south side of the Jardín
-  Allende in Zona Centro, San Miguel de Allende. 4.8★ (25,724 reviews) — what
-  visitors say, hours, and tips.
+description: The Parroquia de San Miguel Arcángel stands on the south side of the Jardín Allende in Zona Centro, San Miguel de Allende. 4.8★ (25,724 reviews). What visitors say, hours, and tips.
 country: Mexico
 region: San Miguel de Allende
 category: attraction

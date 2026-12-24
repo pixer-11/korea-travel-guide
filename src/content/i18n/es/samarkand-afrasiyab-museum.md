@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: samarkand-afrasiyab-museum
-srcHash: '0fcfc94d8c8d'
+srcHash: '5384144a53cf'
 title: 'Museo de Afrasiyab: Guía de viaje de Samarcanda (4.0★)'
 description: 'El Museo de Afrasiyab se encuentra en el extremo norte del antiguo montículo arqueológico de Samarcanda, abierto todos los días de 9:00 a 17:00, y alberga el célebre fresco sogdiano de palacio de los siglos VII-VIII con embajadores, elefantes y barcas. 4.0★ (1,059 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: El Museo de Afrasiyab se encuentra en el extremo norte del antiguo montículo arqueológico de Samarcanda, abierto todos los días de 9:00 a 17:00, y alberga el célebre fresco sogdiano de palacio de los siglos VII-VIII con embajadores, elefantes y barcas. Calcule entre 45 y 60 minutos para la visita. Lo mejor es ir justo a la apertura o antes de las 10:00 en día laborable, ya que las mañanas de fin de semana entre las 10:00 y las 13:00 son las de mayor afluencia.

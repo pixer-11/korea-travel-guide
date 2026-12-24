@@ -1,6 +1,6 @@
 ---
 title: 'Camoes Garden: Macau Peninsula Travel Guide (4.2★)'
-description: "Camoes Garden sits on the Macau Peninsula at Praça de Luís de Camões, about a 10-minute walk from the Ruins of St. Paul's. 4.2★ (515 reviews) — what visitors say, hours, and tips."
+description: Camoes Garden sits on the Macau Peninsula at Praça de Luís de Camões, about a 10-minute walk from the Ruins of St. Paul's. 4.2★ (515 reviews). What visitors say, hours, and tips.
 country: "Macau"
 region: Macau Peninsula
 category: "attraction"

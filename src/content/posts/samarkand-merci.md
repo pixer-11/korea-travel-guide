@@ -1,6 +1,6 @@
 ---
 title: 'Merci: Samarkand Travel Guide'
-description: 'Merci in Samarkand, Uzbekistan — a new/trending spot: what it is, where it is, and how to visit.'
+description: Merci is a European-Japanese fusion restaurant in Samarkand, Uzbekistan, best known for its blue-and-pink dining room and its sushi-meets-steak menu.
 country: Uzbekistan
 region: Samarkand
 category: trendy

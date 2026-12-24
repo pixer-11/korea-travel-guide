@@ -1,6 +1,6 @@
 ---
 title: "Puncak Waringin: Labuan Bajo Travel Guide (4.6★)"
-description: "Puncak Waringin is a hilltop viewpoint just above the harbour in Labuan Bajo, looking west over moored boats and the islands toward Komodo National Park. 4.6★ (1,452 reviews) — what visitors say, hours, and tips."
+description: Puncak Waringin is a hilltop viewpoint just above the harbour in Labuan Bajo, looking west over moored boats and the islands toward Komodo National Park. 4.6★ (1,452 reviews). What visitors say, hours, and tips.
 country: "Indonesia"
 region: "Labuan Bajo"
 category: "attraction"

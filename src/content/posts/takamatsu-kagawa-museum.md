@@ -1,6 +1,6 @@
 ---
 title: "Kagawa Museum: Takamatsu Travel Guide (4.1★)"
-description: "Kagawa Museum sits in Tamamochō, Takamatsu, next to Tamamo Park and the seawater moats of Takamatsu Castle. 4.1★ (805 reviews) — what visitors say, hours, and tips."
+description: Kagawa Museum sits in Tamamochō, Takamatsu, next to Tamamo Park and the seawater moats of Takamatsu Castle. 4.1★ (805 reviews). What visitors say, hours, and tips.
 country: "Japan"
 region: "Takamatsu"
 category: "hidden-gem"

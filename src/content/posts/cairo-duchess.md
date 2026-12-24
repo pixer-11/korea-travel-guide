@@ -1,6 +1,6 @@
 ---
 title: "Duchess: Where to Eat in Cairo (4.8★)"
-description: "Duchess is a mid-range breakfast restaurant on North Teseen (North 90th Street) in New Cairo, on Cairo's eastern edge, and at the moment it opens at 7:30am and stays open until 11:30pm every day this week. 4.8★ (1,362 reviews) — what visitors say, hours, and tips."
+description: Duchess is a mid-range breakfast restaurant on North Teseen (North 90th Street) in New Cairo, on Cairo's eastern edge, and at the moment it opens at 7:30am and stays open until 11:30pm every day this week. 4.8★ (1,362 reviews). What visitors say, hours, and tips.
 country: "Egypt"
 region: "Cairo"
 category: "restaurant"

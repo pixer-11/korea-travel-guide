@@ -52,13 +52,7 @@ place:
 tags:
   - sapporo
   - local restaurant
-quickAnswer: >-
-  GYUMON Sapporo is a basement yakiniku (Japanese-style grilled beef) restaurant
-  in the Susukino district of Chuo Ward, specializing in premium Hokkaido wagyu
-  and beef courses grilled tableside. It holds an unusually strong 4.9 rating
-  across more than 3,100 reviews, so reserve ahead — walk-ins on weekend nights
-  are a gamble. Budget at least 90 minutes to two hours for a proper
-  multi-course grilling experience.
+quickAnswer: GYUMON Sapporo is a basement yakiniku (Japanese-style grilled beef) restaurant in the Susukino district of Chuo Ward, specializing in premium Hokkaido wagyu and beef courses grilled tableside. It holds an unusually strong 4.9 rating across more than 3,100 reviews, so reserve ahead. Walk-ins on weekend nights are a gamble. Budget at least 90 minutes to two hours for a proper multi-course grilling experience.
 faq:
   - q: How do I get to GYUMON Sapporo by subway?
     a: >-

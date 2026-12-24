@@ -1,6 +1,6 @@
 ---
 title: 'Shavi Coffee Roasters: Tashkent Travel Guide'
-description: 'Shavi Coffee Roasters in Tashkent, Uzbekistan — a new/trending spot: what it is, where it is, and how to visit.'
+description: Shavi Coffee Roasters in Tashkent is the new outpost of the Tbilisi coffee chain on Bukhara Street, and it's already one of the busiest coffee counters in the city since opening.
 country: Uzbekistan
 region: Tashkent
 category: trendy

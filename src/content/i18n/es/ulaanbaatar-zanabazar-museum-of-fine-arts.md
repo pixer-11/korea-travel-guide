@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: ulaanbaatar-zanabazar-museum-of-fine-arts
-srcHash: '8b26d0867247'
+srcHash: '8c1043151331'
 title: 'Museo de Bellas Artes Zanabazar: guía de viaje de Ulán Bator'
 description: A pocos minutos a pie al oeste de la plaza Sükhbaatar, en pleno centro de Ulán Bator, se encuentra el Museo de Bellas Artes Zanabazar. Con una valoración de 4.4★ (480 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y consejos prácticos.
 quickAnswer: A pocos minutos a pie al oeste de la plaza Sükhbaatar, en el centro de Ulán Bator, el Museo de Bellas Artes Zanabazar custodia los budas y las taras de bronce dorado de Zanabazar, el monje escultor mongol del siglo XVII, además de un amplio recorrido por la pintura mongola y los thangkas. Lo ideal es acudir entre las 9am y las 11am entre semana, o entre las 9am y las 12pm el fin de semana. Conviene evitar las tardes del sábado y el domingo, de 1pm a 3pm, cuando registra la mayor afluencia.

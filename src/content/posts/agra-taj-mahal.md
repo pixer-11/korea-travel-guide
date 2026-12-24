@@ -1,8 +1,6 @@
 ---
 title: 'Taj Mahal: Agra Travel Guide (4.6★)'
-description: >-
-  The Taj Mahal in Agra sits in the Tajganj neighborhood, on the Yamuna River's
-  south bank. 4.6★ (253,866 reviews) — what visitors say, hours, and tips.
+description: The Taj Mahal in Agra sits in the Tajganj neighborhood, on the Yamuna River's south bank. 4.6★ (253,866 reviews). What visitors say, hours, and tips.
 country: India
 region: Agra
 category: attraction

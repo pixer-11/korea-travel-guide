@@ -1,6 +1,6 @@
 ---
 title: 'Chuan Chuan Jiu Bar: Seoul Travel Guide'
-description: 'Chuan Chuan Jiu Bar in Seoul, South Korea — a new/trending spot: what it is, where it is, and how to visit.'
+description: Chuan Chuan Jiu Bar is a Sichuan-style hot pot skewer bar in Seoul's Euljiro district, currently the city's buzziest address for "chuan chuan" dining.
 country: South Korea
 region: Seoul
 category: trendy

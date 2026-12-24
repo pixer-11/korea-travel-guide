@@ -1,9 +1,6 @@
 ---
 title: 'The Grand Egyptian Museum: Giza Travel Guide (4.7★)'
-description: >-
-  The Grand Egyptian Museum sits on the Cairo–Alexandria Desert Road in Giza,
-  about 2 km from the Pyramids plateau. 4.7★ (29,707 reviews) — what visitors
-  say, hours, and tips.
+description: The Grand Egyptian Museum sits on the Cairo–Alexandria Desert Road in Giza, about 2 km from the Pyramids plateau. 4.7★ (29,707 reviews). What visitors say, hours, and tips.
 country: Egypt
 region: Giza
 category: attraction

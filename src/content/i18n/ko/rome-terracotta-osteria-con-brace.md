@@ -1,9 +1,9 @@
 ---
 lang: ko
 slug: rome-terracotta-osteria-con-brace
-srcHash: 'f84db3e6df28'
+srcHash: '188bb507247b'
 title: '테라코타 오스테리아 콘 브라체: 로마 여행 가이드'
-description: 이탈리아 로마에서 요즘 뜨고 있는 새로운 맛집, 테라코타(Terracotta) – 오스테리아 콘 브라체(Osteria con Brace)를 소개합니다. 어떤 곳이고, 어디에 있으며, 어떻게 방문하면 되는지 알려드립니다.
+description: 테라코타 – 오스테리아 콘 브라체는 로마의 플라미니오/파리올리(Flaminio/Parioli) 지역, 아우디토리움 파르코 델라 무지카(Auditorium Parco della Musica) 근처에 자리한 새로운 장작구이 오스테리아로, 오스테리아 델라 파롤라(Osteria della Parola)와 칼리굴라(Caligola)를 만든 팀이 운영합니다.
 quickAnswer: 테라코타 – 오스테리아 콘 브라체는 로마의 플라미니오/파리올리(Flaminio/Parioli) 지역, 아우디토리움 파르코 델라 무지카(Auditorium Parco della Musica) 근처에 자리한 새로운 장작구이 오스테리아로, 오스테리아 델라 파롤라(Osteria della Parola)와 칼리굴라(Caligola)를 만든 팀이 운영합니다. 2026년에 실내 좌석 약 80석과 야외 테라스를 갖추고 문을 열었으며, 이미 단골손님이 많이 생겨서 주말 저녁에 테이블을 잡으려면 미리 예약해두는 것이 좋습니다. 아우디토리움에서 열리는 공연 전후로 들르는 저녁 식사 코스로 가장 잘 어울립니다.
 faq:
   - q: 테라코타 – 오스테리아 콘 브라체는 정확히 어디에 있나요?

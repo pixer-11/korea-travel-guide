@@ -1,10 +1,6 @@
 ---
 title: 'Fish Market Tsukiji Outer Market: Where to Eat in Tokyo'
-description: >-
-  Tsukiji Outer Market (Jonai-gai) in Chuo City is a compact grid of 400+ stalls
-  and small eateries near the old wholesale market — go on an empty stomach
-  between 8-10am for the best mix of fresh sashimi, grilled skewers, and
-  tamagoyaki, before crowds and lines peak midday.
+description: Tsukiji Outer Market (Jonai-gai) in Chuo City is a compact grid of 400+ stalls and small eateries near the old wholesale market. Go on an empty stomach between 8-10am for the best mix of fresh sashimi, grilled skewers, and tamagoyaki, before crowds and lines peak midday.
 country: Japan
 region: Tokyo
 category: restaurant
@@ -32,14 +28,7 @@ place:
 tags:
   - tokyo
   - Tsukiji Outer Market
-quickAnswer: >-
-  Tsukiji Outer Market (Jonai-gai) in Chuo City is a compact grid of 400+ stalls
-  and small eateries near the old wholesale market — go on an empty stomach
-  between 8-10am for the best mix of fresh sashimi, grilled skewers, and
-  tamagoyaki, before crowds and lines peak midday. The famous tuna auctions
-  moved to Toyosu in 2018, but the outer market's food stalls, knife shops, and
-  sit-down sushi counters remain the real draw. Budget 1.5-2 hours and cash for
-  small vendors.
+quickAnswer: Tsukiji Outer Market (Jonai-gai) in Chuo City is a compact grid of 400+ stalls and small eateries near the old wholesale market. Go on an empty stomach between 8-10am for the best mix of fresh sashimi, grilled skewers, and tamagoyaki, before crowds and lines peak midday. The famous tuna auctions moved to Toyosu in 2018, but the outer market's food stalls, knife shops, and sit-down sushi counters remain the real draw. Budget 1.5-2 hours and cash for small vendors.
 faq:
   - q: Is the Tsukiji tuna auction still held at the outer market?
     a: >-

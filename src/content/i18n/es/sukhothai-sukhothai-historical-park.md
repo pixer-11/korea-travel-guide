@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: sukhothai-sukhothai-historical-park
-srcHash: '9651c6d93844'
+srcHash: '81c0df998542'
 title: 'Parque Histórico de Sukhothai: Guía de viaje (4.7★)'
 description: 'El Parque Histórico de Sukhothai, en la zona de la Ciudad Vieja (Mueang Kao) a las afueras de la actual Sukhothai, fue la capital tailandesa del siglo XIII declarada Patrimonio de la Humanidad por la UNESCO, y abre a diario de 6:30 a 19:30. 4.7★ (18.745 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Parque Histórico de Sukhothai, en la zona de la Ciudad Vieja (Mueang Kao) a las afueras de la actual Sukhothai, fue la capital tailandesa del siglo XIII declarada Patrimonio de la Humanidad por la UNESCO, y abre a diario de 6:30 a 19:30. Es un lugar muy concurrido, así que conviene ir a primera hora de la mañana o en la última hora antes del cierre para contemplar los chedis de ladrillo y las imágenes de Buda sin aglomeraciones. Reserve medio día y alquile una bicicleta en la entrada, ya que solo la Zona Central abarca unas 70 hectáreas.
@@ -40,9 +40,9 @@ Comience por **Wat Mahathat**, el templo más grande e importante, cuyo chedi ce
 
 Otros lugares destacados que merecen el desplazamiento:
 
-- **Wat Sa Si** — un elegante templo situado en una isla en medio de un lago, uno de los rincones más fotografiados del parque
-- **Wat Si Chum** — alberga un imponente Buda sentado, Phra Achana, visible a través de una estrecha abertura en el muro que lo rodea
-- **Museo Nacional Ramkhamhaeng** — cerca de la entrada, ideal para situarse en contexto antes o después de recorrer las ruinas
+- **Wat Sa Si**: un elegante templo situado en una isla en medio de un lago, uno de los rincones más fotografiados del parque
+- **Wat Si Chum**: alberga un imponente Buda sentado, Phra Achana, visible a través de una estrecha abertura en el muro que lo rodea
+- **Museo Nacional Ramkhamhaeng**: cerca de la entrada, ideal para situarse en contexto antes o después de recorrer las ruinas
 
 Cada zona requiere una entrada independiente de bajo costo, así que conviene decidir de antemano si se desea visitar únicamente la Zona Central o el conjunto completo.
 

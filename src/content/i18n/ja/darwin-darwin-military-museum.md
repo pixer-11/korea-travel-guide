@@ -1,7 +1,7 @@
 ---
 lang: ja
 slug: darwin-darwin-military-museum
-srcHash: '6be1666e6244'
+srcHash: '8c359caf56a1'
 title: ダーウィン軍事博物館 旅行ガイド（4.6★）
 description: ダーウィン軍事博物館は、ダーウィン市街から車で北へすぐのイーストポイント岬にあります（5434 Alec Fong Lim Dr, East Point）。評価は4.6★（2,316件）で、訪れた人の声や開館時間、見学のコツをまとめました。
 quickAnswer: ダーウィン軍事博物館（Darwin Military Museum）は、ダーウィン市街から車で北へすぐのイーストポイント岬にあります（5434 Alec Fong Lim Dr, East Point）。見どころの中心は、1942年に日本軍が行ったダーウィン空襲を扱うマルチメディア展示「ディフェンス・オブ・ダーウィン・エクスペリエンス（Defence of Darwin Experience）」です。所要時間は2〜3時間を見ておきましょう。平日と土曜は午後3時–4時が最もすいています。ただし、週末の午前11時–午後2時は最も混み合いやすいので、この時間の到着はできるだけ避けてください。

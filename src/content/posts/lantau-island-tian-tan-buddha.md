@@ -1,9 +1,6 @@
 ---
 title: 'Tian Tan Buddha: Lantau Island Travel Guide (4.6★)'
-description: >-
-  Tian Tan Buddha sits atop Ngong Ping Plateau on Lantau Island, reached by
-  cable car or bus from Tung Chung MTR station. 4.6★ (19,986 reviews) — what
-  visitors say, hours, and tips.
+description: Tian Tan Buddha sits atop Ngong Ping Plateau on Lantau Island, reached by cable car or bus from Tung Chung MTR station. 4.6★ (19,986 reviews). What visitors say, hours, and tips.
 country: Hong Kong
 region: Lantau Island
 category: attraction
@@ -65,30 +62,15 @@ quickAnswer: >-
   next door.
 faq:
   - q: How do I get to Tian Tan Buddha from Hong Kong Island or Kowloon?
-    a: >-
-      Take the MTR to Tung Chung station (Tung Chung Line), then either ride the
-      Ngong Ping 360 cable car (about 25 minutes, scenic) or catch Bus 23 up the
-      mountain road (cheaper, no queue).
+    a: Take the MTR to Tung Chung station (Tung Chung Line), then either ride the Ngong Ping 360 cable car (about 25 minutes, scenic) or catch Bus 23 up the mountain road (cheaper, no queue).
   - q: What are the opening hours?
-    a: >-
-      The site is open daily from 10:00 AM to 5:30 PM, with no variation by day
-      of the week. Check official sources before visiting in case of holiday
-      changes.
+    a: The site is open daily from 10:00 AM to 5:30 PM, with no variation by day of the week. Check official sources before visiting in case of holiday changes.
   - q: When is the quietest time to visit?
-    a: >-
-      Between 10am and 11am, on both weekdays and weekends. Crowds build
-      steadily after 11am and stay heavy until around 4pm, especially on
-      weekends.
+    a: Between 10am and 11am, on both weekdays and weekends. Crowds build steadily after 11am and stay heavy until around 4pm, especially on weekends.
   - q: How long should I plan for the visit?
-    a: >-
-      Two to three hours covers the climb, the Buddha, the museum beneath it,
-      and Po Lin Monastery. Add an hour if you want to walk the Wisdom Path as
-      well.
+    a: Two to three hours covers the climb, the Buddha, the museum beneath it, and Po Lin Monastery. Add an hour if you want to walk the Wisdom Path as well.
   - q: Is it worth combining with other Lantau Island sights?
-    a: >-
-      Yes — Po Lin Monastery is right at the base of the steps, and the Wisdom
-      Path is a 15-minute walk from Ngong Ping Village, making it easy to see
-      all three in one trip.
+    a: Yes, Po Lin Monastery is right at the base of the steps, and the Wisdom Path is a 15-minute walk from Ngong Ping Village, making it easy to see all three in one trip.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-13'

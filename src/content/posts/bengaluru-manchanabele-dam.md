@@ -1,10 +1,6 @@
 ---
 title: 'Manchanabele Dam: Bengaluru Travel Guide (4.1★)'
-description: >-
-  Manchanabele Dam sits on the Arkavathy River about 40km southwest of
-  Bengaluru, a reservoir ringed by scrubby hills that's popular for sunset
-  views, weekend picnics and birdwatching. 4.1★ (3,020 reviews) — what visitors
-  say, hours, and tips.
+description: Manchanabele Dam sits on the Arkavathy River about 40km southwest of Bengaluru, a reservoir ringed by scrubby hills that's popular for sunset views, weekend picnics and birdwatching. 4.1★ (3,020 reviews). What visitors say, hours, and tips.
 country: India
 region: Bengaluru
 category: attraction
@@ -51,29 +47,15 @@ quickAnswer: >-
   public transport doesn't reach the dam itself.
 faq:
   - q: How do I get to Manchanabele Dam from Bengaluru?
-    a: >-
-      Drive via Magadi Road and Kumbalgodu to SH 85, roughly 40km and 1–1.5
-      hours from central Bengaluru. There's no direct public transport, so a
-      car, cab, or bike is the practical option.
+    a: Drive via Magadi Road and Kumbalgodu to SH 85, roughly 40km and 1–1.5 hours from central Bengaluru. There's no direct public transport, so a car, cab, or bike is the practical option.
   - q: Is there an entry fee or fixed timing?
-    a: >-
-      No formal ticket or gate — the site is open 24 hours daily. That also
-      means no lifeguards or facilities, so visit during daylight and bring your
-      own water and snacks.
+    a: No formal ticket or gate. The site is open 24 hours daily. That also means no lifeguards or facilities, so visit during daylight and bring your own water and snacks.
   - q: When is the best time to visit for views or birdwatching?
-    a: >-
-      Early morning (around 6:30–9am) or late afternoon toward sunset (5–6:30pm)
-      offer the best light and active birdlife. October to February brings
-      cooler, clearer weather overall.
+    a: Early morning (around 6:30–9am) or late afternoon toward sunset (5–6:30pm) offer the best light and active birdlife. October to February brings cooler, clearer weather overall.
   - q: How much time should I plan for the visit?
-    a: >-
-      Most people spend 2–3 hours at the dam itself, but budget a half day total
-      once you include the drive from Bengaluru.
+    a: Most people spend 2–3 hours at the dam itself, but budget a half day total once you include the drive from Bengaluru.
   - q: Is swimming allowed at the dam?
-    a: >-
-      It's not advisable — slippery rocks and currents near the reservoir have
-      led to accidents. Enjoy the view from solid ground rather than entering
-      the water.
+    a: It's not advisable. Slippery rocks and currents near the reservoir have led to accidents. Enjoy the view from solid ground rather than entering the water.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-28'

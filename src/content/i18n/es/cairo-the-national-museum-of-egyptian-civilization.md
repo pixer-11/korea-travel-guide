@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cairo-the-national-museum-of-egyptian-civilization
-srcHash: '786c58da76db'
+srcHash: 'a9f9d3635441'
 title: 'Museo Nacional de la Civilización Egipcia: guía de viaje de El Cairo'
 description: Junto al lago de Ain el-Sira, en Fustat (El Cairo Viejo), se alza el Museo Nacional de la Civilización Egipcia. Con una valoración de 4.7★ (30,801 reseñas), repasamos la opinión de los visitantes, el horario y algunos consejos prácticos.
 quickAnswer: Junto al lago de Ain el-Sira, en Fustat (El Cairo Viejo), se alza el Museo Nacional de la Civilización Egipcia. Alberga la Sala de las Momias Reales y una gran galería principal que recorre la historia de Egipto desde la prehistoria hasta la época moderna. Conviene dedicarle 2–3 horas y llegar temprano. La afluencia suele ser menor entre semana de 9am a 10am y los fines de semana de 9am a 11am. En cambio, es mejor evitar los fines de semana de 1pm a 3pm.

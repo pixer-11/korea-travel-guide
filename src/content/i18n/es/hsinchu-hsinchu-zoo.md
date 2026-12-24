@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hsinchu-hsinchu-zoo
-srcHash: 'de0744e7d67d'
+srcHash: 'd3fc50051dbd'
 title: 'Zoológico de Hsinchu: Guía de viaje (4.1★)'
 description: 'Dentro del Parque Hsinchu, en el Distrito Este, el Zoológico de Hsinchu es el más antiguo de Taiwán y se recorre en solo 90 minutos a 2 horas. 4.1★ (20.073 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: Dentro del Parque Hsinchu, en el Distrito Este, el Zoológico de Hsinchu es el más antiguo de Taiwán y se recorre en solo 90 minutos a 2 horas. Abre de 9:00 a 17:00 de martes a domingo (cerrado los lunes); los fines de semana, entre las 10:00 y las 17:00, es cuando más gente hay, así que lo más tranquilo es visitarlo temprano un martes o miércoles por la mañana. Combínalo con el vecino Parque Hsinchu y la Galería de Cristal para completar una media jornada de paseo.
@@ -63,8 +63,8 @@ La primavera y el otoño en Taiwán ofrecen temperaturas más suaves para pasear
 Esta es una atracción muy visitada y querida por la ciudad, no un hallazgo escondido, así que el verdadero truco está en elegir bien el momento.
 
 - **Llega a la apertura (9:00)** los fines de semana para adelantarte a la avalancha de 10:00 a 17:00; entre semana todo está más tranquilo en general.
-- **Paga con tarjeta o móvil siempre que puedas** — la mayoría de atracciones taiwanesas ya aceptan EasyCard o billeteras móviles habituales además de efectivo, aunque sigue siendo buena idea llevar algo de dinero en efectivo pequeño para tentempiés o vendedores del parque.
-- **No hace falta reservar con antelación** — no es una atracción solo por reserva, así que basta con presentarse dentro del horario de apertura.
+- **Paga con tarjeta o móvil siempre que puedas**: la mayoría de atracciones taiwanesas ya aceptan EasyCard o billeteras móviles habituales además de efectivo, aunque sigue siendo buena idea llevar algo de dinero en efectivo pequeño para tentempiés o vendedores del parque.
+- **No hace falta reservar con antelación**: no es una atracción solo por reserva, así que basta con presentarse dentro del horario de apertura.
 - **Combínalo con el Parque Hsinchu** en lugar de tratar el zoológico como una salida aparte; los locales suelen pasear por los estanques y la torre del reloj del parque antes o después de la visita.
-- **Evita por completo los lunes** — el zoológico está cerrado, y este es el error que más visitantes cometen.
-- Mantén la voz baja cerca de los recintos de los osos malayos y los macacos — estos animales reaccionan al ruido, y observarlos en silencio permite verlos mejor y durante más tiempo con su comportamiento natural.
+- **Evita por completo los lunes**: el zoológico está cerrado, y este es el error que más visitantes cometen.
+- Mantén la voz baja cerca de los recintos de los osos malayos y los macacos. Estos animales reaccionan al ruido, y observarlos en silencio permite verlos mejor y durante más tiempo con su comportamiento natural.

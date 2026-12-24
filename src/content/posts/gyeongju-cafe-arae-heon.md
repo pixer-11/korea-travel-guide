@@ -43,31 +43,15 @@ quickAnswer: >-
   Grotto since both are minutes away.
 faq:
   - q: How do I get to Cafe Arae Heon without a car?
-    a: >-
-      Take a bus or taxi toward the Bulguksa Temple area from downtown Gyeongju
-      or the bus terminal; the café is a short distance from Bulguksa on
-      Bobul-ro. Confirm current bus routes locally, as Gyeongju has no subway
-      and bus numbers can change.
+    a: Take a bus or taxi toward the Bulguksa Temple area from downtown Gyeongju or the bus terminal; the café is a short distance from Bulguksa on Bobul-ro. Confirm current bus routes locally, as Gyeongju has no subway and bus numbers can change.
   - q: How long should I plan to spend there?
-    a: >-
-      Budget 45 minutes to 1.5 hours, more if you arrive during a busy period
-      and need to wait for a table, since the window seats are the main appeal
-      and worth lingering over.
+    a: Budget 45 minutes to 1.5 hours, more if you arrive during a busy period and need to wait for a table, since the window seats are the main appeal and worth lingering over.
   - q: What's the best time of day to visit?
-    a: >-
-      Late morning on a weekday or the mid-afternoon lull (around 2–4pm) tends
-      to be calmest; weekends during cherry blossom season (April) and fall
-      foliage season (October–November) are the busiest.
+    a: Late morning on a weekday or the mid-afternoon lull (around 2–4pm) tends to be calmest; weekends during cherry blossom season (April) and fall foliage season (October–November) are the busiest.
   - q: Can I combine it with other Gyeongju sights?
-    a: >-
-      Yes — it's close to Bulguksa Temple and the road up to Seokguram Grotto,
-      both UNESCO World Heritage Sites, making it an easy add-on to a
-      temple-focused half-day itinerary.
+    a: Yes, it's close to Bulguksa Temple and the road up to Seokguram Grotto, both UNESCO World Heritage Sites, making it an easy add-on to a temple-focused half-day itinerary.
   - q: Do I need to book ahead or bring cash?
-    a: >-
-      No reservations are typically needed, but expect a wait-list system at
-      busy times. Card and mobile payment (Naver Pay/Kakao Pay) are standard in
-      Korea, so cash isn't essential, and tipping is not customary.
+    a: No reservations are typically needed, but expect a wait-list system at busy times. Card and mobile payment (Naver Pay/Kakao Pay) are standard in Korea, so cash isn't essential, and tipping is not customary.
 aiGenerated: true
 draft: false
 photoless: true

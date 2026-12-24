@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: adelaide-adelaide-botanic-garden
-srcHash: '1ddccd16bb2c'
+srcHash: 'cd7656d0ee36'
 title: 阿德莱德植物园旅行指南（4.7★）
 description: 阿德莱德植物园位于市中心东缘的北台街（North Terrace），从兰德尔购物中心（Rundle Mall）乘有轨电车或步行都不远。评分4.7★（10,832条评价），本文汇总游客评价、开放时间与游览建议。
 quickAnswer: 阿德莱德植物园（Adelaide Botanic Garden）坐落在阿德莱德市中心东缘的北台街（North Terrace）上，从兰德尔购物中心（Rundle Mall）乘有轨电车一小段或步行即可到达。园内的棕榈温室、两百周年温室、瓦勒迈杉和经济植物学博物馆都值得一看，建议预留两到三个小时。园门开放时间随季节调整，出发前请先查看官网。

@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: miami-miami-skyline-view
-srcHash: 'cbb3437fd7f6'
+srcHash: '71d9b3dd10f1'
 title: 迈阿密天际线观景点旅行指南（4.6★）
 description: 迈阿密天际线观景点（Miami Skyline View）是弗吉尼亚岛上一处临湾停车点，地址为3401 Rickenbacker Causeway。隔着比斯坎湾望去，迈阿密市中心与布里克尔的楼群一字排开。评分4.6★（284条评价），本文整理了游客评价、开放时间和游览建议。
 quickAnswer: 迈阿密天际线观景点（Miami Skyline View）是弗吉尼亚岛（Virginia Key）上一处临湾停车点，地址为3401 Rickenbacker Causeway。站在这里隔着比斯坎湾远眺，迈阿密市中心和布里克尔（Brickell）的楼群连成一线。观景点朝西，傍晚到日落最适合前往。从布里克尔开车过来约需10–15分钟。建议预留20–45分钟，还可以顺路去霍比海滩、迈阿密海洋体育场或克兰登公园。

@@ -1,9 +1,9 @@
 ---
 lang: ja
 slug: jakarta-skye-bar-restaurant
-srcHash: 'bc2a1c29c0db'
+srcHash: '734ede4b5c91'
 title: SKYE Bar & Restaurant:ジャカルタ旅行ガイド
-description: インドネシア・ジャカルタで話題の新スポット「SKYE Bar & Restaurant」について、その概要、アクセス方法、訪れる際のポイントをご紹介します。
+description: SKYE Bar & Restaurantは、ジャカルタのビジネス街「ゴールデン・トライアングル」(スディルマン/タムリン付近)にある屋上バー・レストランで、SNSで話題になった夕景と夜景で特に知られています。
 quickAnswer: SKYE Bar & Restaurantは、ジャカルタのビジネス街「ゴールデン・トライアングル」(スディルマン/タムリン付近)にある屋上バー・レストランで、SNSで話題になった夕景と夜景で特に知られています。ブンダランHI(Bundaran HI)駅またはドゥクアタス(Dukuh Atas)MRT駅から少し移動すればたどり着けますが、週末の夜は予約を強くおすすめします。ベストな光と手すり際の混雑を避けるには、日没の30〜45分前に到着するのがおすすめです。
 faq:
   - q: SKYE Bar & Restaurantは正確にはどこにありますか?

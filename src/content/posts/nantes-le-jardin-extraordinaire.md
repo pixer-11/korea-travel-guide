@@ -1,9 +1,6 @@
 ---
 title: 'Le Jardin Extraordinaire: Nantes Travel Guide (4.4★)'
-description: >-
-  Le Jardin Extraordinaire sits in the Malakoff district of Nantes, built into a
-  disused quarry with cliff walls, palms, banana trees and a man-made waterfall.
-  4.4★ (4,908 reviews) — what visitors say, hours, and tips.
+description: Le Jardin Extraordinaire sits in the Malakoff district of Nantes, built into a disused quarry with cliff walls, palms, banana trees and a man-made waterfall. 4.4★ (4,908 reviews). What visitors say, hours, and tips.
 country: France
 region: Nantes
 category: attraction

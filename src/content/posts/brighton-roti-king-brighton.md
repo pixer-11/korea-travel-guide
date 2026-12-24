@@ -1,9 +1,6 @@
 ---
 title: 'Roti King: Where to Eat in Brighton (4.8★)'
-description: >-
-  Roti King Brighton is a Malaysian restaurant at 57 Ship St, on the edge of The
-  Lanes and a short walk up from the seafront. 4.8★ (1,524 reviews) — what
-  visitors say, hours, and tips.
+description: Roti King Brighton is a Malaysian restaurant at 57 Ship St, on the edge of The Lanes and a short walk up from the seafront. 4.8★ (1,524 reviews). What visitors say, hours, and tips.
 country: United Kingdom
 region: Brighton
 category: restaurant

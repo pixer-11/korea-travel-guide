@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: lake-tekapo-dark-sky-project
-srcHash: 'cd060ae0d630'
+srcHash: 'aa1cd3ce3a4b'
 title: 'Dark Sky Project: guía de viaje de Lake Tekapo (4.5★)'
 description: 'En el 1 Motuariki Lane, a orillas del lago, en el pueblo de Lake Tekapo, se encuentra Dark Sky Project, punto de partida de visitas guiadas para observar las estrellas con telescopio dentro de la Reserva Internacional de Cielo Oscuro Aoraki Mackenzie. 4.5★ (2,483 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En el 1 Motuariki Lane, a orillas del lago, en el pueblo de Lake Tekapo, se encuentra Dark Sky Project, punto de partida de visitas guiadas para observar las estrellas con telescopio dentro de la Reserva Internacional de Cielo Oscuro Aoraki Mackenzie (Aoraki Mackenzie International Dark Sky Reserve). Conviene reservar con antelación la visita nocturna y consultar antes la fase lunar y la previsión de nubosidad. En cuanto al edificio, los momentos más tranquilos suelen ser de 9am a 10am entre semana y de 8pm a 11pm cualquier noche; los fines de semana, entre las 10am y las 5pm, es cuando más gente suele haber.

@@ -1,9 +1,6 @@
 ---
 title: 'Xiangde Temple: Taroko Gorge Travel Guide (4.5★)'
-description: >-
-  Xiangde Temple sits above Tianxiang village in Taroko Gorge, reached by a
-  steep 15-20 minute climb from the suspension bridge near the Catholic hostel.
-  4.5★ (1,310 reviews) — what visitors say, hours, and tips.
+description: Xiangde Temple sits above Tianxiang village in Taroko Gorge, reached by a steep 15-20 minute climb from the suspension bridge near the Catholic hostel. 4.5★ (1,310 reviews). What visitors say, hours, and tips.
 country: Taiwan
 region: Taroko Gorge
 category: attraction

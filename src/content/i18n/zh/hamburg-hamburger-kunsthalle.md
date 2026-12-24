@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: hamburg-hamburger-kunsthalle
-srcHash: 'dfde122d47c6'
+srcHash: '4aa864629e7d'
 title: 汉堡美术馆（Hamburger Kunsthalle）：汉堡旅行指南（4.6★）
 description: 汉堡美术馆位于汉堡老城区的Glockengießerwall，从中央火车站步行几分钟即到。评分4.6★（12,531条评价），本文汇总游客评价、开放时间和参观建议。
 quickAnswer: 汉堡美术馆（Hamburger Kunsthalle）位于汉堡老城区的Glockengießerwall，从中央火车站步行过去只要几分钟。馆内三栋建筑彼此相连，藏品跨度很大，从中世纪祭坛画一直到当代摄影都有，卡斯帕·大卫·弗里德里希的《雾海上的旅人》也收藏在这里。建议周四前往：这天开放到晚上9点，下午6点–晚上7点是一天中人最少的时段。周末上午11点到下午6点之间最好避开。

@@ -1,9 +1,9 @@
 ---
 lang: zh
 slug: bali-sana-uluwatu
-srcHash: 'b9ae8524a1e8'
+srcHash: 'c83f1cdc8715'
 title: 巴厘岛美食指南：SANA Uluwatu餐厅怎么吃
-description: SANA Uluwatu是印尼巴厘岛新晋人气餐厅——这里介绍它是什么、位于何处、以及该如何前往。
+description: SANA Uluwatu是位于巴厘岛Bingin区、Uluwatu新开业酒店NUJU内的全日制澳亚融合餐厅，堪称2026年巴厘岛最受热议的新店之一。
 quickAnswer: SANA Uluwatu是位于巴厘岛Bingin区、Uluwatu新开业酒店NUJU内的全日制澳亚融合餐厅，堪称2026年巴厘岛最受热议的新店之一。冲着它极具戏剧感的临街入口、跨文化菜单以及甜品系列前去打卡的人络绎不绝，建议提前订位，因为一座难求。出发前请务必直接向NUJU确认最新营业时间和订位政策。
 faq:
   - q: SANA Uluwatu具体在哪里？

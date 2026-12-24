@@ -1,9 +1,6 @@
 ---
 title: 'Alcázar de Toledo: Travel Guide (4.6★)'
-description: >-
-  The Alcázar de Toledo sits on the highest point of Toledo's old town, a
-  squared granite fortress that now holds the Museo del Ejército (Army Museum).
-  4.6★ (40,588 reviews) — what visitors say, hours, and tips.
+description: The Alcázar de Toledo sits on the highest point of Toledo's old town, a squared granite fortress that now holds the Museo del Ejército (Army Museum). 4.6★ (40,588 reviews). What visitors say, hours, and tips.
 country: Spain
 region: Toledo
 category: attraction

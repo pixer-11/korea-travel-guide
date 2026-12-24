@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hac-sa-hac-sa-beach
-srcHash: 'ee8114246359'
+srcHash: '00640a07fe69'
 title: 'Playa de Hac Sa: guía de viaje (4.1★)'
 description: En la costa sureste de Coloane, en Macao, se extiende la larga playa de arena oscura de Hac Sa, a la que se llega en autobús público en bastante menos de una hora desde la península de Macao o desde Taipa. Con 4.1★ (391 reseñas), reunimos aquí las opiniones de los visitantes, los horarios y algunos consejos.
 quickAnswer: En la costa sureste de Coloane, en Macao, se extiende la larga playa de arena oscura de Hac Sa (Hac Sa Beach). Desde la península de Macao o desde Taipa se llega en autobús público en bastante menos de una hora. Es ideal para pasar una tarde tranquila entre la arena, las barbacoas y una comida portuguesa en los alrededores. Antes de bañarse, conviene fijarse en las banderas de los socorristas.

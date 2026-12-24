@@ -1,10 +1,6 @@
 ---
 title: 'Zelve Open Air Museum: Cappadocia Travel Guide (4.7★)'
-description: >-
-  Zelve Open Air Museum, near Avanos in Cappadocia, is a sprawling abandoned
-  cave village of three valleys, occupied by mixed Christian and Muslim
-  communities until 1924. 4.7★ (10,472 reviews) — what visitors say, hours, and
-  tips.
+description: Zelve Open Air Museum, near Avanos in Cappadocia, is a sprawling abandoned cave village of three valleys, occupied by mixed Christian and Muslim communities until 1924. 4.7★ (10,472 reviews). What visitors say, hours, and tips.
 country: Turkey
 region: Cappadocia
 category: attraction
@@ -76,12 +72,7 @@ place:
 tags:
   - cappadocia
   - museum
-quickAnswer: >-
-  Zelve Open Air Museum, near Avanos in Cappadocia, is a sprawling abandoned
-  cave village of three valleys, occupied by mixed Christian and Muslim
-  communities until 1924. It's open daily 8am–8pm; weekends get packed 10am–5pm,
-  so aim for early morning or after 5pm for space to breathe. Budget 1.5–2 hours
-  and wear sturdy shoes — this is a scramble, not a stroll.
+quickAnswer: Zelve Open Air Museum, near Avanos in Cappadocia, is a sprawling abandoned cave village of three valleys, occupied by mixed Christian and Muslim communities until 1924. It's open daily 8am–8pm; weekends get packed 10am–5pm, so aim for early morning or after 5pm for space to breathe. Budget 1.5–2 hours and wear sturdy shoes. This is a scramble, not a stroll.
 faq:
   - q: How long should I spend at Zelve Open Air Museum?
     a: >-

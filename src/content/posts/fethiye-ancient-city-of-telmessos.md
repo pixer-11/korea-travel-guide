@@ -1,9 +1,6 @@
 ---
 title: 'Ancient City of Telmessos: Fethiye Travel Guide (4.5★)'
-description: >-
-  The rock tombs of Telmessos sit right above modern Fethiye, cut into the cliff
-  face above Kesikkapı — open daily 9am–7:30pm and easy to see in 30–45 minutes.
-  4.5★ (1,006 reviews) — what visitors say, hours, and tips.
+description: The rock tombs of Telmessos sit right above modern Fethiye, cut into the cliff face above Kesikkapı — open daily 9am–7:30pm and easy to see in 30–45 minutes. 4.5★ (1,006 reviews). What visitors say, hours, and tips.
 country: Turkey
 region: Fethiye
 category: attraction

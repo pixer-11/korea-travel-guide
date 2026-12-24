@@ -1,9 +1,6 @@
 ---
 title: 'Long Son Pagoda: Nha Trang Travel Guide (4.3★)'
-description: >-
-  Long Son Pagoda in Nha Trang sits on Đ. 23 Tháng 10 in the Tây Nha Trang area,
-  a short taxi or bike ride west of the city center. 4.3★ (15,590 reviews) —
-  what visitors say, hours, and tips.
+description: Long Son Pagoda in Nha Trang sits on Đ. 23 Tháng 10 in the Tây Nha Trang area, a short taxi or bike ride west of the city center. 4.3★ (15,590 reviews). What visitors say, hours, and tips.
 country: Vietnam
 region: Nha Trang
 category: attraction

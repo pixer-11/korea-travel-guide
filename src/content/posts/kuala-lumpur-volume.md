@@ -1,6 +1,6 @@
 ---
 title: 'Volume: Kuala Lumpur Travel Guide'
-description: 'Volume in Kuala Lumpur, Malaysia — a new/trending spot: what it is, where it is, and how to visit.'
+description: Volume is a listening bar and café in the Klang Valley, built around a wall of roughly 400 vinyl records and a DJ-curated soundtrack that runs from café hours into the night.
 country: Malaysia
 region: Kuala Lumpur
 category: trendy
@@ -14,18 +14,18 @@ gallery: []
 tags:
   - kuala lumpur
   - new & trending
-quickAnswer: Volume is a listening bar and café in the Klang Valley, built around a wall of roughly 400 vinyl records and a DJ-curated soundtrack that runs from café hours into the night. Go for the sound system and the record wall rather than a fixed menu — it's a place to sit with a coffee or a drink and actually listen. Confirm current hours and whether reservations are needed before you head over, since details on a newly opened spot like this shift fast.
+quickAnswer: Volume is a listening bar and café in the Klang Valley, built around a wall of roughly 400 vinyl records and a DJ-curated soundtrack that runs from café hours into the night. Go for the sound system and the record wall rather than a fixed menu. It's a place to sit with a coffee or a drink and actually listen. Confirm current hours and whether reservations are needed before you head over, since details on a newly opened spot like this shift fast.
 faq:
   - q: Where exactly is Volume located?
     a: It's in the Klang Valley (greater Kuala Lumpur), but since it's a newly opened venue, check its current listed address on Google Maps or its Instagram before heading out, as details on new KL bars can shift in the first few months.
   - q: Do I need a reservation?
-    a: This wasn't confirmed, so treat it as a walk-in venue unless you see a booking system mentioned on its social channels — message ahead if you're visiting on a weekend evening to be safe.
+    a: This wasn't confirmed, so treat it as a walk-in venue unless you see a booking system mentioned on its social channels. Message ahead if you're visiting on a weekend evening to be safe.
   - q: What's the vibe — bar or café?
     a: 'Both: it operates as a listening bar and café, so daytime is more coffee-and-conversation while evenings shift toward a fuller bar atmosphere with DJ sets.'
   - q: What should I expect to pay?
-    a: No menu or pricing was available at the time of writing — go in expecting café-to-bar pricing typical of a trendy KL concept venue, and check recent reviews for a current sense of cost.
+    a: No menu or pricing was available at the time of writing. Go in expecting café-to-bar pricing typical of a trendy KL concept venue, and check recent reviews for a current sense of cost.
   - q: Is there anything nearby to pair with a visit?
-    a: Since Volume sits within the Klang Valley's wider bar and café scene, it pairs naturally with an evening exploring other nearby music bars or cafés in the same neighborhood — worth checking what's within walking distance once you confirm its exact address.
+    a: Since Volume sits within the Klang Valley's wider bar and café scene, it pairs naturally with an evening exploring other nearby music bars or cafés in the same neighborhood. Worth checking what's within walking distance once you confirm its exact address.
 aiGenerated: true
 draft: true
 ---

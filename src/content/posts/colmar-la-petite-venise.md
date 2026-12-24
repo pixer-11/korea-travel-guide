@@ -1,9 +1,6 @@
 ---
 title: 'La Petite Venise: Colmar Travel Guide (4.7★)'
-description: >-
-  La Petite Venise is the canal-laced quarter of old Colmar, best seen on foot
-  along Quai de la Poissonnerie and by flat-bottomed boat tour. 4.7★ (58,465
-  reviews) — what visitors say, hours, and tips.
+description: La Petite Venise is the canal-laced quarter of old Colmar, best seen on foot along Quai de la Poissonnerie and by flat-bottomed boat tour. 4.7★ (58,465 reviews). What visitors say, hours, and tips.
 country: France
 region: Colmar
 category: attraction
@@ -45,34 +42,18 @@ place:
 tags:
   - colmar
   - top attraction
-quickAnswer: >-
-  La Petite Venise is the canal-laced quarter of old Colmar, best seen on foot
-  along Quai de la Poissonnerie and by flat-bottomed boat tour. It's open all
-  day, every day, with no ticket needed for the neighborhood itself — just
-  arrive early morning or after dinner to dodge the crowds that build midday.
+quickAnswer: La Petite Venise is the canal-laced quarter of old Colmar, best seen on foot along Quai de la Poissonnerie and by flat-bottomed boat tour. It's open all day, every day, with no ticket needed for the neighborhood itself. Just arrive early morning or after dinner to dodge the crowds that build midday.
 faq:
   - q: Is there an entrance fee for La Petite Venise?
-    a: >-
-      No — it's a public neighborhood, not a ticketed attraction. You only pay
-      if you take a boat tour or eat at a restaurant.
+    a: No, it's a public neighborhood, not a ticketed attraction. You only pay if you take a boat tour or eat at a restaurant.
   - q: What's the best time of day to visit?
-    a: >-
-      Early morning before 9am or evening after 7pm, when the quays are quiet.
-      Midday, especially on weekends, draws the heaviest foot traffic and boat
-      queues.
+    a: Early morning before 9am or evening after 7pm, when the quays are quiet. Midday, especially on weekends, draws the heaviest foot traffic and boat queues.
   - q: How long should I spend there?
-    a: >-
-      A slow walk along Quai de la Poissonnerie and the surrounding lanes takes
-      45 minutes to an hour. Add 20-30 minutes for a boat ride.
+    a: A slow walk along Quai de la Poissonnerie and the surrounding lanes takes 45 minutes to an hour. Add 20-30 minutes for a boat ride.
   - q: Do I need to book the boat tours in advance?
-    a: >-
-      It's not always required but recommended in peak season (spring through
-      summer weekends and December's Christmas markets), since queues form
-      quickly at midday.
+    a: It's not always required but recommended in peak season (spring through summer weekends and December's Christmas markets), since queues form quickly at midday.
   - q: What's nearby worth combining with a visit?
-    a: >-
-      Colmar's cathedral (Collégiale Saint-Martin), the Musée Unterlinden, and
-      the covered market (Marché Couvert) are all within a 10-15 minute walk.
+    a: Colmar's cathedral (Collégiale Saint-Martin), the Musée Unterlinden, and the covered market (Marché Couvert) are all within a 10-15 minute walk.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-01'

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: brisbane-the-commissariat-store-museum
-srcHash: '026e585db122'
+srcHash: 'b3779ab7f60a'
 title: 'Museo The Commissariat Store: guía de viaje de Brisbane (4.5★)'
 description: 'En el 115 de William St, en pleno centro de Brisbane, el Museo The Commissariat Store ocupa un almacén de piedra levantado por presidiarios en 1829. Valoración de 4.5★ (166 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En el 115 de William St, en pleno centro de Brisbane (Brisbane City), se encuentra el Museo The Commissariat Store, instalado en un almacén de piedra que levantaron presidiarios en 1829. Sus tres plantas recorren el pasado penal y colonial de la ciudad. Solo abre de martes a viernes, de 10am a 4pm. Conviene reservarle una hora en un día laborable y completar la visita con un paseo junto al río por North Quay.

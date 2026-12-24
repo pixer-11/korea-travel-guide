@@ -1,10 +1,6 @@
 ---
 title: 'Casa Batlló: Barcelona Travel Guide (4.7★)'
-description: >-
-  Casa Batlló, on Passeig de Gràcia in Barcelona's Eixample district, is open
-  daily 8:30am–10:30pm, and the calmest hours to walk its curving corridors are
-  right after opening, before the weekend crush that builds from midday to 8pm.
-  4.7★ (225,648 reviews) — what visitors say, hours, and tips.
+description: Casa Batlló, on Passeig de Gràcia in Barcelona's Eixample district, is open daily 8:30am–10:30pm, and the calmest hours to walk its curving corridors are right after opening, before the weekend crush that builds from midday to 8pm. 4.7★ (225,648 reviews). What visitors say, hours, and tips.
 country: Spain
 region: Barcelona
 category: attraction
@@ -63,13 +59,7 @@ place:
 tags:
   - barcelona
   - top attraction
-quickAnswer: >-
-  Casa Batlló, on Passeig de Gràcia in Barcelona's Eixample district, is open
-  daily 8:30am–10:30pm, and the calmest hours to walk its curving corridors are
-  right after opening, before the weekend crush that builds from midday to 8pm.
-  Book a timed-entry ticket online in advance — this is one of the most-visited
-  landmarks in the city, and same-day queues at the door are common. Give
-  yourself 1–1.5 hours inside, more if you linger on the rooftop.
+quickAnswer: Casa Batlló, on Passeig de Gràcia in Barcelona's Eixample district, is open daily 8:30am–10:30pm, and the calmest hours to walk its curving corridors are right after opening, before the weekend crush that builds from midday to 8pm. Book a timed-entry ticket online in advance. This is one of the most-visited landmarks in the city, and same-day queues at the door are common. Give yourself 1–1.5 hours inside, more if you linger on the rooftop.
 faq:
   - q: How long does a visit to Casa Batlló take?
     a: >-
@@ -108,7 +98,7 @@ Locals nicknamed it Casa dels Ossos, the House of Bones, and once you're standin
 
 ## Getting there
 
-Casa Batlló sits directly on Passeig de Gràcia, at number 43, in the Eixample (Barcelona's grid-planned 19th-century expansion district). The closest stop is Passeig de Gràcia station, served by metro lines L2, L3, and L4, just a couple of minutes' walk from the entrance. It's also an easy 10–15 minute stroll from Plaça Catalunya if you're coming from the Old Town, and the same boulevard leads you north toward Gaudí's other Eixample showpiece, Casa Milà (La Pedrera), about a seven-minute walk away—worth pairing the two in a single Modernisme-focused afternoon.
+Casa Batlló sits directly on Passeig de Gràcia, at number 43, in the Eixample (Barcelona's grid-planned 19th-century expansion district). The closest stop is Passeig de Gràcia station, served by metro lines L2, L3, and L4, just a couple of minutes' walk from the entrance. It's also an easy 10–15 minute stroll from Plaça Catalunya if you're coming from the Old Town, and the same boulevard leads you north toward Gaudí's other Eixample showpiece, Casa Milà (La Pedrera), about a seven-minute walk away. Worth pairing the two in a single Modernisme-focused afternoon.
 
 ## What to see inside
 

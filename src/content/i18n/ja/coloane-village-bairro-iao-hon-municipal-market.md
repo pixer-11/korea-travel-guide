@@ -1,7 +1,7 @@
 ---
 lang: ja
 slug: coloane-village-bairro-iao-hon-municipal-market
-srcHash: 'b3eec8a88c99'
+srcHash: 'f176c30e9815'
 title: 祐漢街市（Bairro Iao Hon Municipal Market）｜マカオ半島の旅行ガイド
 description: マカオ半島北部、祐漢市場街（Rua do Mercado de Iao Hon）にある祐漢街市。評価は4.2★（102件のレビュー）です。訪れた人の声や営業時間、訪問のコツをまとめました。
 quickAnswer: 祐漢街市は、マカオ半島北部の祐漢市場街（Rua do Mercado de Iao Hon）にあります。地元の人が日々の食材を買いに来る生鮮市場で、営業時間は毎日午前7時から午後8時までです。平日は週末に比べて全体的に落ち着いています。週末に訪れるなら午前7時から9時のあいだがおすすめで、午前10時から12時は避けたほうがよいでしょう。

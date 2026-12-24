@@ -1,6 +1,6 @@
 ---
 title: "Museum of Cambridge: Travel Guide (4.3★)"
-description: "The Museum of Cambridge is a small folk-life museum and tearoom in a 17th-century timber-framed former inn at 2-3 Castle St, Cambridge, at the top of the hill above Magdalene Bridge. 4.3★ (333 reviews) — what visitors say, hours, and tips."
+description: The Museum of Cambridge is a small folk-life museum and tearoom in a 17th-century timber-framed former inn at 2-3 Castle St, Cambridge, at the top of the hill above Magdalene Bridge. 4.3★ (333 reviews). What visitors say, hours, and tips.
 country: "United Kingdom"
 region: "Cambridge"
 category: "hidden-gem"

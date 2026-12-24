@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: altyn-emel-the-singing-dune
-srcHash: '2ecef15a3df1'
+srcHash: 'ac3ddd3b2468'
 title: 'La Duna Cantante: guía de viaje de Altyn-Emel (4.8★)'
 description: 'La Duna Cantante se encuentra en el Parque Nacional de Altyn-Emel, en la región kazaja de Almaty, a unas 4–5 horas en coche al noreste de Almaty. Antes de ir, hay que comprar un permiso en la oficina del parque en la aldea de Basshi. Valoración de 4.8★ (287 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: La Duna Cantante se encuentra en el Parque Nacional de Altyn-Emel, en la región kazaja de Almaty, a unas 4–5 horas en coche al noreste de Almaty. Antes de ir, hay que comprar un permiso en la oficina del parque en la aldea de Basshi. Lo ideal es elegir un día seco de primavera o de otoño. Conviene llegar a la duna poco después de que abra el parque, que actualmente lo hace a las 9am, y subir antes de que apriete el calor. Una vez en la cresta, basta con hacer resbalar la arena pendiente abajo para oír su zumbido.

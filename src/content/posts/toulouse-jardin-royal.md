@@ -1,9 +1,6 @@
 ---
 title: 'Jardin Royal: Toulouse Travel Guide (4.6★)'
-description: >-
-  Jardin Royal is Toulouse's oldest public garden, tucked at the corner of Rue
-  Ozenne and Allées Jules Guesde near the Grand Rond, open daily 8am to 9pm with
-  free entry. 4.6★ (2,121 reviews) — what visitors say, hours, and tips.
+description: Jardin Royal is Toulouse's oldest public garden, tucked at the corner of Rue Ozenne and Allées Jules Guesde near the Grand Rond, open daily 8am to 9pm with free entry. 4.6★ (2,121 reviews). What visitors say, hours, and tips.
 country: France
 region: Toulouse
 category: attraction

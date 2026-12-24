@@ -1,6 +1,6 @@
 ---
 title: "Laguna Esmeralda: Ushuaia Travel Guide (4.9★)"
-description: "Laguna Esmeralda is a glacial lake in the Tierra Mayor valley, roughly 20 km northeast of Ushuaia along Ruta Nacional 3. 4.9★ (5,268 reviews) — what visitors say, hours, and tips."
+description: Laguna Esmeralda is a glacial lake in the Tierra Mayor valley, roughly 20 km northeast of Ushuaia along Ruta Nacional 3. 4.9★ (5,268 reviews). What visitors say, hours, and tips.
 country: "Argentina"
 region: "Ushuaia"
 category: "attraction"

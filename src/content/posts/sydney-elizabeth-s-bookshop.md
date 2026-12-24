@@ -1,6 +1,6 @@
 ---
 title: "Elizabeth's Bookshop: Sydney Travel Guide (4.6★)"
-description: "Elizabeth's Bookshop sits at 257 King St in Newtown, Sydney, a short walk along King Street from Newtown station on the T2 Inner West line. 4.6★ (418 reviews) — what visitors say, hours, and tips."
+description: Elizabeth's Bookshop sits at 257 King St in Newtown, Sydney, a short walk along King Street from Newtown station on the T2 Inner West line. 4.6★ (418 reviews). What visitors say, hours, and tips.
 country: "Australia"
 region: "Sydney"
 category: "hidden-gem"

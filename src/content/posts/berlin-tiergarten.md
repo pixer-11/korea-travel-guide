@@ -1,6 +1,6 @@
 ---
 title: "Tiergarten: Berlin Travel Guide (4.6★)"
-description: "Tiergarten is Berlin's largest and oldest park, a forest of lakes, meadows and the Victory Column that runs from the Brandenburg Gate west to Zoologischer Garten in the Mitte and Tiergarten districts. 4.6★ (24,891 reviews) — what visitors say, hours, and tips."
+description: Tiergarten is Berlin's largest and oldest park, a forest of lakes, meadows and the Victory Column that runs from the Brandenburg Gate west to Zoologischer Garten in the Mitte and Tiergarten districts. 4.6★ (24,891 reviews). What visitors say, hours, and tips.
 country: "Germany"
 region: "Berlin"
 category: "attraction"

@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: byron-bay-fisherman-s-lookout
-srcHash: 'a89a9c7e592a'
+srcHash: '856a9db16416'
 title: 拜伦湾渔夫瞭望点（Fisherman's Lookout）旅行指南（4.7★）
 description: 拜伦湾的渔夫瞭望点是一处小小的岬角观景台，位于拜伦角步道上、帕斯（The Pass）正上方，可回望克拉克斯海滩和主海滩一路延伸至镇上。评分4.7★（257条评价），附游客评价、开放时间与游览贴士。
 quickAnswer: 渔夫瞭望点（Fisherman's Lookout）是拜伦湾一处小小的岬角观景台，坐落在拜伦角步道（Cape Byron Walking Track）上、帕斯（The Pass）正上方，从这里可以回望克拉克斯海滩和主海滩，一直望到镇上。来这里可以看冲浪者驾驭岬角浪，看海豚在浅水中嬉游，到了迁徙季还能看到座头鲸。周末上午9点至下午5点通常人最多，最好避开；工作日晚上10点至11点一般最清静。

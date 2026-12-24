@@ -1,9 +1,6 @@
 ---
 title: 'Bosphorus View Point: Istanbul Travel Guide (4.7★)'
-description: >-
-  Bosphorus View Point sits in Kuzguncuk, a quiet Asian-side neighbourhood of
-  Istanbul, on Bicanefendi Sokak just up from the waterfront. 4.7★ (169 reviews)
-  — what visitors say, hours, and tips.
+description: Bosphorus View Point sits in Kuzguncuk, a quiet Asian-side neighbourhood of Istanbul, on Bicanefendi Sokak just up from the waterfront. 4.7★ (169 reviews). What visitors say, hours, and tips.
 country: Turkey
 region: Istanbul
 category: attraction

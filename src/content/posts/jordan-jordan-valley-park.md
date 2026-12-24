@@ -1,9 +1,6 @@
 ---
 title: 'Jordan Valley Park: Hong Kong Travel Guide (4.3★)'
-description: >-
-  Jordan Valley Park sits off New Clear Water Bay Road in Cha Liu Au — despite
-  the name, it's a bus or taxi ride from Jordan proper, not walkable. 4.3★
-  (3,455 reviews) — what visitors say, hours, and tips.
+description: Jordan Valley Park sits off New Clear Water Bay Road in Cha Liu Au — despite the name, it's a bus or taxi ride from Jordan proper, not walkable. 4.3★ (3,455 reviews). What visitors say, hours, and tips.
 country: Hong Kong
 region: Hong Kong
 category: hidden-gem
@@ -53,27 +50,15 @@ quickAnswer: >-
   remote-control car hobbyists.
 faq:
   - q: Is Jordan Valley Park near Jordan MTR station?
-    a: >-
-      No — despite the shared name, the park is in Cha Liu Au off New Clear
-      Water Bay Road, a bus or taxi ride from Jordan. It's closer to Diamond
-      Hill and Ngau Chi Wan.
+    a: No, despite the shared name, the park is in Cha Liu Au off New Clear Water Bay Road, a bus or taxi ride from Jordan. It's closer to Diamond Hill and Ngau Chi Wan.
   - q: How much does it cost to enter?
-    a: >-
-      There's no admission fee. It's a public park with open access to the
-      gardens, maze, and model car track.
+    a: There's no admission fee. It's a public park with open access to the gardens, maze, and model car track.
   - q: How long should I plan to spend there?
-    a: >-
-      One to two hours covers the bougainvillea garden, maze, and a look at the
-      model-car track. Add time if you're picnicking or exploring nearby Diamond
-      Hill sights.
+    a: One to two hours covers the bougainvillea garden, maze, and a look at the model-car track. Add time if you're picnicking or exploring nearby Diamond Hill sights.
   - q: When is it quietest?
-    a: >-
-      Weekday mornings see the fewest visitors. Weekend afternoons draw families
-      and model-car hobbyists, so expect more activity then.
+    a: Weekday mornings see the fewest visitors. Weekend afternoons draw families and model-car hobbyists, so expect more activity then.
   - q: Can I bring my own remote-control car to the track?
-    a: >-
-      Yes, the track is open to hobbyists. It's informal — watch a few laps to
-      get a feel for the local etiquette before joining in.
+    a: Yes, the track is open to hobbyists. It's informal. Watch a few laps to get a feel for the local etiquette before joining in.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-09'

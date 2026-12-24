@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: christchurch-christchurch-tramway-restaurant
-srcHash: 'a4cffcb7a22f'
+srcHash: '8141970c0a63'
 title: '크라이스트처치 트램웨이 레스토랑: 달리는 트램에서 즐기는 저녁 식사 (4.7★)'
 description: 크라이스트처치 트램웨이 레스토랑은 크라이스트처치 도심의 111 Worcester Street에서 탑승하는 저녁 식사 트램입니다. 헤리티지 트램이 도심을 한 바퀴 도는 동안 파인 다이닝 코스를 선보입니다. 평점 4.7★(리뷰 177개)이며, 방문객 후기와 운영 시간, 이용 팁을 정리했습니다.
 quickAnswer: 크라이스트처치 트램웨이 레스토랑(Christchurch Tramway Restaurant)은 크라이스트처치 도심의 111 Worcester Street에서 탑승하는 저녁 식사 트램입니다. 헤리티지 트램이 도심을 순환하는 동안 파인 다이닝 코스가 나옵니다. 현재는 일주일 내내 매일 오후 7:30–10:00에 운행합니다. 크라이스트처치에서도 가격대가 높은 편에 속하는 곳입니다. 좌석이 트램 한 량뿐이라 미리 예약해야 합니다.

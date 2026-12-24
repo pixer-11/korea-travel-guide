@@ -1,6 +1,6 @@
 ---
 title: 'spaccie coffee: Taichung Travel Guide'
-description: 'spaccie coffee 間格咖啡 in Taichung, Taiwan — a new/trending spot: what it is, where it is, and how to visit.'
+description: Spaccie Coffee (間格咖啡) is a small, Korean-style café tucked beside Xiangshang Market in Taichung's West District, known for its hand-poured matcha latte and handmade chiffon cake.
 country: Taiwan
 region: Taichung
 category: hidden-gem

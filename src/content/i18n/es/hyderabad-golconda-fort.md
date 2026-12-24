@@ -1,19 +1,19 @@
 ---
 lang: es
 slug: hyderabad-golconda-fort
-srcHash: 'c9ae3f1f7ae0'
+srcHash: '28f591b07594'
 title: 'Fuerte de Golconda: Guía de viaje de Hyderabad'
 description: El Fuerte de Golconda es la ciudadela en lo alto de una colina de Hyderabad de la era Qutb Shahi, abierta todos los días de 9am a 5pm, con 87 baluartes, ruinas de palacios y un sistema acústico de aplauso y eco que asciende hasta el Baradari en la cima.
-quickAnswer: El Fuerte de Golconda es la ciudadela en lo alto de una colina de Hyderabad de la era Qutb Shahi, abierta todos los días de 9am a 5pm, con 87 baluartes, ruinas de palacios y un sistema acústico de aplauso y eco que asciende hasta el Baradari en la cima. Reserva de dos a tres horas, usa calzado adecuado para caminar por el granito en la subida, y llega lo más cerca posible de las 9am — este es uno de los monumentos más visitados de la ciudad y las rampas y escaleras se llenan rápido después de media mañana. Combínalo con el espectáculo nocturno de luces y sonido si quieres que te cuenten la historia del fuerte en la oscuridad.
+quickAnswer: El Fuerte de Golconda es la ciudadela en lo alto de una colina de Hyderabad de la era Qutb Shahi, abierta todos los días de 9am a 5pm, con 87 baluartes, ruinas de palacios y un sistema acústico de aplauso y eco que asciende hasta el Baradari en la cima. Reserva de dos a tres horas, usa calzado adecuado para caminar por el granito en la subida, y llega lo más cerca posible de las 9am. Este es uno de los monumentos más visitados de la ciudad y las rampas y escaleras se llenan rápido después de media mañana. Combínalo con el espectáculo nocturno de luces y sonido si quieres que te cuenten la historia del fuerte en la oscuridad.
 faq:
   - q: ¿Cuánto tiempo debo dedicar al Fuerte de Golconda?
     a: Planea entre dos y tres horas para caminar desde la entrada hasta el pabellón Baradari y volver, incluyendo paradas en el Rani Mahal, el arsenal y la demostración de la cúpula acústica.
   - q: ¿Cuál es el horario de apertura?
-    a: El Fuerte de Golconda abre todos los días de 9:00 AM a 5:00 PM, sin día de cierre semanal — procura entrar a media mañana para no tener que apresurar el descenso cerca del cierre.
+    a: El Fuerte de Golconda abre todos los días de 9:00 AM a 5:00 PM, sin día de cierre semanal. Procura entrar a media mañana para no tener que apresurar el descenso cerca del cierre.
   - q: ¿Cómo llego al Fuerte de Golconda desde el centro de Hyderabad?
     a: No hay una parada de metro directa, así que un auto-rickshaw o un taxi desde zonas como Ameerpet o Nampally es la ruta habitual, aproximadamente 30–40 minutos dependiendo del tráfico.
   - q: ¿Vale la pena combinar el Fuerte de Golconda con algo cercano?
-    a: Sí — las Tumbas Qutb Shahi, lugar de descanso de la dinastía que construyó el fuerte, están a un corto trayecto en coche y combinan de forma natural con una visita a Golconda.
+    a: Sí, las Tumbas Qutb Shahi, lugar de descanso de la dinastía que construyó el fuerte, están a un corto trayecto en coche y combinan de forma natural con una visita a Golconda.
   - q: ¿Hay mucha gente?
     a: Es uno de los monumentos más visitados de Hyderabad, así que hay que esperar aglomeraciones hacia el final de la mañana y los fines de semana; llegar cerca de la apertura a las 9am es la mejor forma de verlo con más espacio.
 ---
@@ -48,6 +48,6 @@ El fuerte mantiene un horario de visita diurno estándar, así que planifica tu 
 
 Dado lo muy visitado que es Golconda, la mejor estrategia es el momento del día: llega temprano por la mañana, antes de que converjan los autobuses turísticos y el calor del mediodía, ya que este es sistemáticamente uno de los monumentos más visitados de Hyderabad y las entradas y escaleras estrechas se congestionan rápido. Compra tu entrada en la taquilla cerca de Fateh Darwaza —generalmente se aceptan tanto efectivo como tarjeta, pero llevar billetes pequeños en efectivo facilita las cosas si el lector de tarjetas de alguna taquilla no funciona.
 
-Contratar a uno de los guías autorizados que se encuentran cerca de la entrada resulta realmente útil aquí, ya que la ingeniería del fuerte (drenaje, acústica, conductos de ventilación) no se explica por sí sola a partir de las ruinas, y negociar brevemente la tarifa de antemano evita confusiones más adelante. Usa calzado cerrado y con buen agarre —las sandalias sobre rampas de granito desgastado son el arrepentimiento más común que mencionan los visitantes.
+Contratar a uno de los guías autorizados que se encuentran cerca de la entrada resulta realmente útil aquí, ya que la ingeniería del fuerte (drenaje, acústica, conductos de ventilación) no se explica por sí sola a partir de las ruinas, y negociar brevemente la tarifa de antemano evita confusiones más adelante. Usa calzado cerrado y con buen agarre. Las sandalias sobre rampas de granito desgastado son el arrepentimiento más común que mencionan los visitantes.
 
 Y no te detengas en el primer o segundo baluarte: la verdadera recompensa está en la cima, así que organiza tu ritmo con pausas para beber agua y buscar sombra en lugar de darte la vuelta antes de tiempo.

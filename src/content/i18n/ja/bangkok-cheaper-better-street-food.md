@@ -1,7 +1,7 @@
 ---
 lang: ja
 slug: bangkok-cheaper-better-street-food
-srcHash: '69f4727ac5cd'
+srcHash: '4ed26b5408cd'
 title: 安くて美味しいストリートフード「Cheaper & Better Street Food」バンコクで食べるべき場所
 description: バンコク・バンラック地区、シーロム通り(Silom Road)から少し入ったランチタイム限定の細い路地「シーロム・ソイ20(Silom Soi 20)」には、屋台が集まっており、その中でも評価の高い「Cheaper & Better Street Food」が名物です。プラスチック製の椅子に座り、手頃な価格のワンプレート料理を、近隣のオフィスワーカーたちと一緒に楽しめます。
 quickAnswer: バンコク・バンラック地区にあるシーロム通り(Silom Road)から少し入った、ランチタイムだけ賑わう細い路地「シーロム・ソイ20(Silom Soi 20)」を訪れてみましょう。ここには屋台が集まっていて、評価の高い「Cheaper & Better Street Food」もその一つです。プラスチック製の椅子に座り、手頃な価格のワンプレート料理を食べる、地元のオフィスワーカーが中心の客層が特徴です。平日の12時から13時30分の間、路地が最も賑わい料理も一番新鮮な時間帯に訪れるのがおすすめで、小額紙幣を持っていくと便利です。最寄りはBTSサラデーン(Sala Daeng)駅、またはMRTシーロム(Silom)駅で、徒歩5～8分ほどでアクセスできます。

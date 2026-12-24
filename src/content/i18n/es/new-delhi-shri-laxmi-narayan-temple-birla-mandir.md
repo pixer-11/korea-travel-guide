@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: new-delhi-shri-laxmi-narayan-temple-birla-mandir
-srcHash: 'd2f0a1cb590b'
+srcHash: '1556ccee56ba'
 title: 'Templo Shri Laxmi Narayan (Birla Mandir): guía de viaje de Nueva Delhi'
 description: 'El Birla Mandir (templo Shri Laxmi Narayan) se encuentra en Mandir Marg, cerca de Gole Market, y abre a diario de 4:30 a 21:00 h, con un descanso al mediodía de 13:30 a 14:30 h. 4,6★ (18.429 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Birla Mandir (templo Shri Laxmi Narayan) se encuentra en Mandir Marg, cerca de Gole Market, y abre a diario de 4:30 a 21:00 h, con un descanso al mediodía de 13:30 a 14:30 h. El momento más tranquilo es entre semana por la mañana, de 7 a 9 h; los fines de semana, en cambio, hay mucho movimiento desde las 10 h hasta el cierre, así que conviene empezar temprano. Calcule entre 45 y 60 minutos de visita, use calzado fácil de quitar y tenga en cuenta que deberá dejarlo en un mostrador gratuito cerca de la entrada.

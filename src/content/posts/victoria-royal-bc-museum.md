@@ -1,6 +1,6 @@
 ---
 title: "Royal BC Museum: Victoria Travel Guide (4.5★)"
-description: "The Royal BC Museum sits on Belleville Street on Victoria's Inner Harbour, beside the BC Parliament Buildings and a short walk from the Fairmont Empress. 4.5★ (11,483 reviews) — what visitors say, hours, and tips."
+description: The Royal BC Museum sits on Belleville Street on Victoria's Inner Harbour, beside the BC Parliament Buildings and a short walk from the Fairmont Empress. 4.5★ (11,483 reviews). What visitors say, hours, and tips.
 country: "Canada"
 region: "Victoria"
 category: "attraction"

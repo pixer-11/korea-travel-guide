@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: hong-kong-fello
-srcHash: '01a6db8fe022'
+srcHash: '7c21f53f0184'
 title: 'Fello: guía de viaje de Hong Kong'
-description: 'Fello, en Hong Kong: qué es, dónde está y cómo visitar este local que se ha convertido en tendencia.'
+description: Fello es un bar de coctelería de dos plantas situado en Wyndham Street, en Central (Hong Kong), obra de la bartender Shelley Tai, de Mius (n.º 36 en la lista Asia's 50 Best Bars 2026).
 quickAnswer: Fello es un bar de coctelería de dos plantas situado en Wyndham Street, en Central (Hong Kong), obra de la bartender Shelley Tai, de Mius (n.º 36 en la lista Asia's 50 Best Bars 2026). La mejor hora para visitarlo es al principio de la noche, en un día de entre semana, antes de que se llene el ambiente de Soho, y merece la pena solo por probar cócteles de firma como el Gyokuro Melon Punch. Conviene reservar con antelación o llegar justo a la hora de apertura, porque esta dirección de Wyndham Street no se mantiene tranquila durante mucho tiempo.
 faq:
   - q: ¿Dónde está exactamente Fello?

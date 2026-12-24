@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: lombok-pura-lingsar
-srcHash: '702fa078f602'
+srcHash: '7e7f0028daef'
 title: 林萨尔神庙：龙目岛旅行指南（4.2★）
 description: 林萨尔神庙（Pura Lingsar）位于西龙目县（Lombok Barat）林萨尔区的巴图昆邦村（Batu Kumbung），始建于1741年，是龙目岛历史最悠久、地位最重要的共用神庙，巴厘印度教徒与信奉韦图特卢派（Wetu Telu）的萨萨克穆斯林都在此礼拜。评分4.2★（518条评价），这里汇集游客评价、开放时间与实用贴士。
 quickAnswer: 林萨尔神庙（Pura Lingsar）坐落在西龙目县（Lombok Barat）林萨尔区的巴图昆邦村（Batu Kumbung），建于1741年，是龙目岛最古老、也最重要的共用神庙，巴厘印度教徒和信奉韦图特卢派（Wetu Telu）的萨萨克穆斯林共同在这里礼拜。从马塔兰（Mataram）往东北方向开车约20-30分钟即到。平日里游人不多，两座庭院可以从容漫步，不必和人群挤在一起。想要最清静，就挑一个普通工作日的上午晚些时候前往；若想感受热闹，不妨赶上普加瓦里节（Pujawali）再来。

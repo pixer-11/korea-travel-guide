@@ -1,9 +1,9 @@
 ---
 lang: ko
 slug: bali-oryn
-srcHash: 'eb1d4283f065'
+srcHash: '9653bb6f8369'
 title: 'ORYn: 발리 맛집 탐방 가이드'
-description: 인도네시아 발리에 새롭게 떠오르는 곳, ORYn을 소개합니다 — 어떤 곳인지, 위치는 어디인지, 어떻게 방문하면 좋은지 정리했습니다.
+description: ORYn은 우붓(Ubud) 몽키 포레스트 로드(Monkey Forest Road)에 새로 문을 연 레스토랑 겸 바로, 오픈 파이어 키친을 중심으로 운영되며 전 CÉ LA VI 셰프 다니알 피트리 얍(Danial Fitri Yap)이 주방을 이끌고 있습니다.
 quickAnswer: ORYn은 우붓(Ubud) 몽키 포레스트 로드(Monkey Forest Road)에 새로 문을 연 레스토랑 겸 바로, 오픈 파이어 키친을 중심으로 운영되며 전 CÉ LA VI 셰프 다니알 피트리 얍(Danial Fitri Yap)이 주방을 이끌고 있습니다. 킹피시 세비체나 몽골리안 스타일 타이거 새우 같은 훈연·향신료 요리를 맛보러 가볼 만하며, 정확한 영업시간과 예약 정책이 아직 정착되는 중이니 방문 전에 반드시 직접 확인하고 예약해 두는 것이 좋습니다.
 faq:
   - q: ORYn은 정확히 어디에 있나요?

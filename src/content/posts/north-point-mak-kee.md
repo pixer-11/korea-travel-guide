@@ -1,6 +1,6 @@
 ---
 title: 'Mak Kee: Where to Eat in North Point (4.0★)'
-description: Mak Kee is a no-frills noodle counter on Fortress Street in North Point, best known for wonton noodles and shrimp roe noodles in a rich, dark broth. 4.0★ (721 reviews) — what visitors say, hours, and tips.
+description: Mak Kee is a no-frills noodle counter on Fortress Street in North Point, best known for wonton noodles and shrimp roe noodles in a rich, dark broth. 4.0★ (721 reviews). What visitors say, hours, and tips.
 country: Hong Kong
 region: North Point
 category: restaurant

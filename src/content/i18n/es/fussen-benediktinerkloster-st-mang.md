@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: fussen-benediktinerkloster-st-mang
-srcHash: '423c7f959f69'
+srcHash: 'b04936a97594'
 title: 'Monasterio benedictino de St. Mang: guía de viaje de Füssen (4.6★)'
 description: 'En el casco antiguo de Füssen, a pocos pasos del río Lech, el antiguo monasterio benedictino de St. Mang (Benediktinerkloster St. Mang) alberga hoy el museo municipal y su célebre colección de laúdes y violines históricos. Valoración de 4.6★ (747 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En el casco antiguo de Füssen, a pocos pasos del río Lech, se alza el antiguo monasterio benedictino de St. Mang (Benediktinerkloster St. Mang). Hoy acoge el museo municipal, famoso por su colección de laúdes y violines históricos. Abre de martes a domingo, de 10am a 5pm, y cierra los lunes. Conviene reservarle entre 1.5 y 2 horas y completar la visita con el Hohes Schloss, situado justo colina arriba.

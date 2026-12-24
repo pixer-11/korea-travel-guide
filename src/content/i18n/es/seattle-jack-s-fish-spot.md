@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: seattle-jack-s-fish-spot
-srcHash: '1c28fc0590c3'
+srcHash: 'd2b783decced'
 title: 'Jack''s Fish Spot: dónde comer en Seattle'
 description: Jack's Fish Spot es un puesto de marisco sin pretensiones dentro de Pike Place Market, ideal para un tazón rápido de chowder, un cóctel de cangrejo o un ostión al momento comido de pie en la barra de mármol.
 quickAnswer: Jack's Fish Spot es un puesto de marisco sin pretensiones dentro de Pike Place Market, ideal para un tazón rápido de chowder, un cóctel de cangrejo o un ostión al momento comido de pie en la barra de mármol. Abre todos los días (7:30am–6pm la mayoría de los días, 8am–5pm los domingos); ve entre las 8am y las 10am en día de semana para evitar las multitudes, ya que entre 11am y 4pm los fines de semana es cuando la fila se extiende hasta el pasillo del mercado.

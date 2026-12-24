@@ -1,9 +1,9 @@
 ---
 lang: zh
 slug: los-angeles-jacaranda
-srcHash: '778709d31ffe'
+srcHash: 'f8a5b006d136'
 title: Jacaranda：洛杉矶旅行指南
-description: 洛杉矶新晋热门餐厅Jacaranda全解析：它是什么、位于哪里，以及该如何预订前往。
+description: Jacaranda是洛杉矶梅尔罗斯大道（Melrose Ave）上新开的一家季节性餐厅，目前正登上Resy平台2026年9月热门榜单（Hit List），是当下热度最高的名字之一。
 quickAnswer: Jacaranda是洛杉矶梅尔罗斯大道（Melrose Ave）上新开的一家季节性餐厅，目前正登上Resy平台2026年9月热门榜单（Hit List），是当下热度最高的名字之一。这里走的是小型、轻松的家宴式风格，而非高调喧闹的大型俱乐部，趁着热度正盛，建议尽早订位，因为桌位很快就会订满。出发前请务必到Resy上确认最新营业时间和可订位时段。
 faq:
   - q: Jacaranda具体位于哪里？

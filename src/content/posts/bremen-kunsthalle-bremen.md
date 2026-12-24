@@ -1,9 +1,6 @@
 ---
 title: 'Kunsthalle: Bremen Travel Guide (4.6★)'
-description: >-
-  Kunsthalle Bremen is the city's main art museum, at Am Wall 207 on the old
-  rampart park between Bremen's Altstadt and the Ostertor quarter. 4.6★ (3,167
-  reviews) — what visitors say, hours, and tips.
+description: Kunsthalle Bremen is the city's main art museum, at Am Wall 207 on the old rampart park between Bremen's Altstadt and the Ostertor quarter. 4.6★ (3,167 reviews). What visitors say, hours, and tips.
 country: Germany
 region: Bremen
 category: attraction

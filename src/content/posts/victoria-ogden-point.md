@@ -1,6 +1,6 @@
 ---
 title: "Ogden Point: Victoria Travel Guide (4.6★)"
-description: "Ogden Point is the granite breakwater and waterfront at 211 Dallas Rd in Victoria's James Bay neighbourhood, with a walk out to a small lighthouse and an interactive sundial where your own body casts the shadow. 4.6★ (3,870 reviews) — what visitors say, hours, and tips."
+description: Ogden Point is the granite breakwater and waterfront at 211 Dallas Rd in Victoria's James Bay neighbourhood, with a walk out to a small lighthouse and an interactive sundial where your own body casts the shadow. 4.6★ (3,870 reviews). What visitors say, hours, and tips.
 country: "Canada"
 region: "Victoria"
 category: "attraction"

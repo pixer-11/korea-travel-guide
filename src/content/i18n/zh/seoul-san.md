@@ -1,9 +1,9 @@
 ---
 lang: zh
 slug: seoul-san
-srcHash: 'f8a94d26bcd6'
+srcHash: 'cb1789a21a27'
 title: San：首尔美食新去处
-description: San 位于韩国首尔，是当下备受关注的新晋餐厅——本文介绍它是什么、坐落何处，以及如何前往用餐。
+description: San 是一家位于首尔江南区地下层的现代韩式餐厅，主厨兼老板曹承贤（Jo Seung-hyun）曾在旧金山的 Benu 餐厅任职，如今这家店入选了"亚洲50最佳餐厅2026"的"值得关注新秀"（One to Watch）。
 quickAnswer: San 是一家位于首尔江南区地下层的现代韩式餐厅，主厨兼老板曹承贤（Jo Seung-hyun）曾在旧金山的 Benu 餐厅任职，如今这家店入选了"亚洲50最佳餐厅2026"的"值得关注新秀"（One to Watch）。这一荣誉让它一跃成为目前首尔最难订到位的餐厅之一，务必提前订位。用餐前也请做好心理准备：这里走的是慢节奏的品鉴菜单路线，而非快速用餐。
 faq: []
 ---

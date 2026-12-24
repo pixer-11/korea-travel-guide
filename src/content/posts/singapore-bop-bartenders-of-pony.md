@@ -1,6 +1,6 @@
 ---
 title: 'BOP (Bartenders of Pony): Singapore Travel Guide'
-description: 'BOP (Bartenders of Pony) in Singapore, Singapore — a new/trending spot: what it is, where it is, and how to visit.'
+description: BOP (Bartenders of Pony) is a Korean-style cocktail dining-bar from the team behind Jigger & Pony and bartender Uno Jang, set inside a converted shophouse on Tanjong Pagar's bar-heavy back streets.
 country: Singapore
 region: Singapore
 category: trendy

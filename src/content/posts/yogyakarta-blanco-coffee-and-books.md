@@ -65,13 +65,7 @@ place:
 tags:
   - yogyakarta
   - trendy cafe
-quickAnswer: >-
-  Blanco Coffee And Books is a light-filled, minimalist café on Jl. Kranggan in
-  Jetis, just north of Yogyakarta's old city walls near Tugu Jogja monument. Go
-  for well-sourced Indonesian single-origin coffee, a short menu of light bites,
-  and a calm reading-nook atmosphere — best enjoyed on a weekday morning before
-  the lunchtime crowd and Instagram traffic pick up. Budget roughly 45–90
-  minutes and expect a mid-range, price-level-2 bill for coffee and a snack.
+quickAnswer: Blanco Coffee And Books is a light-filled, minimalist café on Jl. Kranggan in Jetis, just north of Yogyakarta's old city walls near Tugu Jogja monument. Go for well-sourced Indonesian single-origin coffee, a short menu of light bites, and a calm reading-nook atmosphere, best enjoyed on a weekday morning before the lunchtime crowd and Instagram traffic pick up. Budget roughly 45–90 minutes and expect a mid-range, price-level-2 bill for coffee and a snack.
 faq:
   - q: How do I get to Blanco Coffee And Books?
     a: >-

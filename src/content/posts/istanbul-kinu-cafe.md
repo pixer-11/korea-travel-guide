@@ -1,6 +1,6 @@
 ---
 title: 'kinu café: Istanbul Travel Guide'
-description: 'kinu café in Istanbul, Turkey — a new/trending spot: what it is, where it is, and how to visit.'
+description: kinu café is a matcha-only café that opened in April 2026 in Beyoğlu, Istanbul, built around Japanese-minimalist interiors from design studio KUD.
 country: Turkey
 region: Istanbul
 category: trendy
@@ -8,7 +8,7 @@ pubDate: '2026-08-19'
 tags:
   - istanbul
   - new & trending
-quickAnswer: kinu café is a matcha-only café that opened in April 2026 in Beyoğlu, Istanbul, built around Japanese-minimalist interiors from design studio KUD. It's run by lifestyle platform Illusory Superiority and has quickly become a magnet for the city's growing matcha crowd — go on a weekday morning if you want a seat without a wait, and confirm current hours and whether reservations are needed before heading over.
+quickAnswer: kinu café is a matcha-only café that opened in April 2026 in Beyoğlu, Istanbul, built around Japanese-minimalist interiors from design studio KUD. It's run by lifestyle platform Illusory Superiority and has quickly become a magnet for the city's growing matcha crowd. Go on a weekday morning if you want a seat without a wait, and confirm current hours and whether reservations are needed before heading over.
 faq:
   - q: Where exactly is kinu café located?
     a: It's in Beyoğlu, on Istanbul's European side, a district known for galleries, vintage shops, and trendy cafés around İstiklal Avenue.
@@ -19,7 +19,7 @@ faq:
   - q: When is the best time to go to avoid crowds?
     a: As a newly buzzy spot, weekend afternoons and evenings are likely busiest. A weekday morning visit is your best bet for a calmer room.
   - q: Is it easy to combine with other sightseeing?
-    a: Yes — Beyoğlu is highly walkable, so you can easily pair a visit with a stroll down İstiklal Avenue or a broader café-hopping route through the neighborhood.
+    a: Yes, Beyoğlu is highly walkable, so you can easily pair a visit with a stroll down İstiklal Avenue or a broader café-hopping route through the neighborhood.
 aiGenerated: true
 heroImage:
   url: https://fastly.4sqi.net/img/general/original/1411129704_3GUW3N5OJckPOSdE10GjNoe3XtPdzqbmgzK1DinJvfY.jpg

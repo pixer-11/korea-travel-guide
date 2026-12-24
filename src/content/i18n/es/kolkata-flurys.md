@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kolkata-flurys
-srcHash: '39e5e4457054'
+srcHash: '31fb0faf280c'
 title: 'Flurys: guía de viaje de Calcuta (4.2★)'
 description: En pleno centro de Calcuta, el salón de té Flurys lleva desde 1927 sirviendo en Park Street tartas, pasteles y desayunos al estilo inglés. Con una valoración de 4.2★ (13,715 reseñas), le contamos qué opinan los visitantes, cuál es su horario y algunos consejos.
 quickAnswer: En pleno centro de Calcuta, el salón de té Flurys lleva desde 1927 sirviendo en Park Street tartas, pasteles y desayunos al estilo inglés. La franja más tranquila, tanto entre semana como los fines de semana, va de 7am a 10am. Procure no presentarse un fin de semana entre la 1pm y las 11pm, porque es entonces cuando más hay que esperar. Actualmente abre de 6am a 11pm, y la estación de metro Park Street, en la Línea 1, queda a pocos pasos.

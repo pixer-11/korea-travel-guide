@@ -53,30 +53,15 @@ quickAnswer: >-
   45–75 minutes to eat properly.
 faq:
   - q: How do I get to Lau Pa Sat by MRT?
-    a: >-
-      Take Raffles Place MRT (North-South/East-West lines), Exit G or H, and
-      walk about five minutes down Cross Street or Church Street. Downtown MRT
-      (Downtown Line), Exit A, is an equally short walk.
+    a: Take Raffles Place MRT (North-South/East-West lines), Exit G or H, and walk about five minutes down Cross Street or Church Street. Downtown MRT (Downtown Line), Exit A, is an equally short walk.
   - q: What's the best time to visit to avoid crowds?
-    a: >-
-      Avoid weekday lunch between 11:30am and 2pm, when the CBD empties out into
-      the hawker stalls. Go just before noon, mid-afternoon, or wait until after
-      the lunch rush clears.
+    a: Avoid weekday lunch between 11:30am and 2pm, when the CBD empties out into the hawker stalls. Go just before noon, mid-afternoon, or wait until after the lunch rush clears.
   - q: Is Satay Street part of Lau Pa Sat?
-    a: >-
-      It's the section of Boon Tat Street right alongside the market, closed to
-      traffic in the evenings (typically from around 7pm) so satay hawkers can
-      grill outdoors — a separate but adjoining experience to the indoor hall.
+    a: It's the section of Boon Tat Street right alongside the market, closed to traffic in the evenings (typically from around 7pm) so satay hawkers can grill outdoors — a separate but adjoining experience to the indoor hall.
   - q: How much time should I budget?
-    a: >-
-      45–75 minutes covers a proper meal with time to walk the stalls first and
-      decide. If you're doing both the indoor hall and Satay Street, allow
-      closer to two hours.
+    a: 45–75 minutes covers a proper meal with time to walk the stalls first and decide. If you're doing both the indoor hall and Satay Street, allow closer to two hours.
   - q: Can I pay by card?
-    a: >-
-      Many stalls now accept PayNow or card via QR code, but plenty are still
-      cash-preferred, especially smaller family-run stalls — carry some cash to
-      be safe.
+    a: Many stalls now accept PayNow or card via QR code, but plenty are still cash-preferred, especially smaller family-run stalls. Carry some cash to be safe.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-19'

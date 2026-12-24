@@ -1,9 +1,6 @@
 ---
 title: 'Central Market: Phnom Penh Travel Guide (4.4★)'
-description: >-
-  Central Market (Phsar Thmei) sits in central Phnom Penh on Street 51, a
-  five-minute walk from Sorya Mall, and it's calmest between 7am and 9am on any
-  day of the week. 4.4★ (911 reviews) — what visitors say, hours, and tips.
+description: Central Market (Phsar Thmei) sits in central Phnom Penh on Street 51, a five-minute walk from Sorya Mall, and it's calmest between 7am and 9am on any day of the week. 4.4★ (911 reviews). What visitors say, hours, and tips.
 country: Cambodia
 region: Phnom Penh
 category: hidden-gem

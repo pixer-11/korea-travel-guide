@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: adelaide-adelaide-gaol
-srcHash: '55d7ad63e489'
+srcHash: '3d898f1cf707'
 title: 阿德莱德监狱旅行指南（4.6★）
 description: 阿德莱德监狱位于阿德莱德公园绿地西缘的18 Gaol Rd，离市中心不远。评分4.6★（185条评价），本文汇总游客评价、开放时间和参观建议。
 quickAnswer: 阿德莱德监狱（Adelaide Gaol）坐落在阿德莱德公园绿地（Adelaide Park Lands）西缘，地址为18 Gaol Rd，从市中心过去路程很短。从1841年到1988年，这里一直关押着犯人，是澳大利亚持续运营时间最长的监狱之一。如今它已改为博物馆，提供历史导览和夜间幽灵导览。目前开放时间为上午10点–下午4点。建议预留约两小时，最晚下午2点到达，才能从容参观。

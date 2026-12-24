@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: gori-gori-fortress
-srcHash: '7079fabe3bdd'
+srcHash: 'f2f75d70191c'
 title: 'Fortaleza de Gori: guía de viaje (4.4★)'
 description: 'En pleno centro de Gori (Georgia), sobre una colina rocosa, se alza una fortaleza a la que se sube a pie desde la calle Arsen Marabdeli para disfrutar de una vista de 360 grados sobre la ciudad y la llanura de Shida Kartli. 4.4★ (2,233 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En pleno centro de Gori (Georgia), sobre una colina rocosa, se alza una fortaleza a la que se sube a pie desde la calle Arsen Marabdeli. Desde arriba se contempla en 360 grados la ciudad y la llanura de Shida Kartli. Al tratarse de un recinto abierto en lo alto de una colina, Google indica actualmente que está abierta las 24 horas. Conviene reservar entre 45 y 90 minutos y combinar la visita con el Museo de Stalin o con Uplistsije en una excursión de un día desde Tiflis.

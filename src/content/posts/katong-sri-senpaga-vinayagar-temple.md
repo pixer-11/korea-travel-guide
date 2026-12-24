@@ -1,9 +1,6 @@
 ---
 title: 'Sri Senpaga Vinayagar Temple: Katong Travel Guide (4.8★)'
-description: >-
-  Sri Senpaga Vinayagar Temple in Katong is a working Hindu shrine dedicated to
-  Lord Ganesha, tucked on Ceylon Road near Joo Chiat and the East Coast
-  shophouse streets. 4.8★ (2,107 reviews) — what visitors say, hours, and tips.
+description: Sri Senpaga Vinayagar Temple in Katong is a working Hindu shrine dedicated to Lord Ganesha, tucked on Ceylon Road near Joo Chiat and the East Coast shophouse streets. 4.8★ (2,107 reviews). What visitors say, hours, and tips.
 country: Singapore
 region: Katong
 category: attraction

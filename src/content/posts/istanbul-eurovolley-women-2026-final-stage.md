@@ -20,7 +20,7 @@ faq:
   - q: How far in advance should I buy tickets?
     a: Tickets were sold through official CEV and Turkish Volleyball Federation channels. Matches involving Turkey's national team historically sell out quickly, often long before match day, and unofficial resale prices tend to be heavily inflated.
   - q: Can I combine this with sightseeing in Istanbul?
-    a: Yes — the historic core (Hagia Sophia, Blue Mosque, Basilica Cistern) is about 30-40 minutes from the dome, making it easy to sightsee by day and head to Bakırköy for an evening match.
+    a: Yes, the historic core (Hagia Sophia, Blue Mosque, Basilica Cistern) is about 30-40 minutes from the dome, making it easy to sightsee by day and head to Bakırköy for an evening match.
   - q: What's the weather like in late August/early September?
     a: Hot and humid, typically in the high 20s to low 30s Celsius. Mornings and early evenings are the kinder hours for outdoor sightseeing, and the arena itself is air-conditioned.
 aiGenerated: true

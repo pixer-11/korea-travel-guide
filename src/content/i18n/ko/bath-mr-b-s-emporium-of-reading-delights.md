@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: bath-mr-b-s-emporium-of-reading-delights
-srcHash: '79200be91885'
+srcHash: '42bc3d929241'
 title: '미스터 비스 엠포리엄 오브 리딩 딜라이츠: 배스 여행 가이드'
 description: 미스터 비스 엠포리엄 오브 리딩 딜라이츠(Mr B's Emporium of Reading Delights)는 배스 중심가 14-15 John St에 있는 독립 서점입니다. 밀섬 스트리트와 퀸 스퀘어에서 걸어서 금방이며, 평점은 4.9★(리뷰 1,298개)입니다. 방문객 후기와 영업시간, 알아 두면 좋은 팁을 정리했습니다.
 quickAnswer: 미스터 비스 엠포리엄 오브 리딩 딜라이츠(Mr B's Emporium of Reading Delights)는 배스 중심가 14-15 John St에 자리한 독립 서점입니다. 밀섬 스트리트(Milsom Street)와 퀸 스퀘어(Queen Square)에서 조금만 걸으면 닿습니다. 이곳의 핵심은 서점 직원과 나누는 대화입니다. 최근에 정말 좋았던 책을 이야기하면 처음 들어 보는 책을 골라 건네줍니다. 현재 영업시간은 월요일부터 토요일까지 오전 9시 30분–오후 5시 30분, 일요일은 오전 11시–오후 5시입니다.

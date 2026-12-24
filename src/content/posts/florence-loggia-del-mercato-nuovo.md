@@ -1,6 +1,6 @@
 ---
 title: 'Loggia del Mercato Nuovo: Florence Travel Guide (4.3★)'
-description: The Loggia del Mercato Nuovo is a 16th-century covered market in central Florence, between Piazza della Repubblica and the Ponte Vecchio, and it is famous for the bronze boar fountain known as Il Porcellino. 4.3★ (4,581 reviews) — what visitors say, hours, and tips.
+description: The Loggia del Mercato Nuovo is a 16th-century covered market in central Florence, between Piazza della Repubblica and the Ponte Vecchio, and it is famous for the bronze boar fountain known as Il Porcellino. 4.3★ (4,581 reviews). What visitors say, hours, and tips.
 country: Italy
 region: Florence
 category: hidden-gem

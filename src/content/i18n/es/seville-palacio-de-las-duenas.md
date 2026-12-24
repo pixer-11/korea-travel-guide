@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: seville-palacio-de-las-duenas
-srcHash: '5478b7d28ad2'
+srcHash: '79b94bb3d90d'
 title: 'Palacio de las Dueñas: guía de viaje de Sevilla (4,4★)'
 description: 'El Palacio de las Dueñas es un palacio de propiedad privada del siglo XV situado en el Casco Antiguo de Sevilla, aún habitado en parte por la familia Alba, y abre todos los días de 10:00 a 19:00. 4,4★ (12.131 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: El Palacio de las Dueñas es un palacio de propiedad privada del siglo XV situado en el Casco Antiguo de Sevilla, aún habitado en parte por la familia Alba, y abre todos los días de 10:00 a 19:00. Es un lugar realmente popular, así que los fines de semana se llena entre las 11:00 y las 18:00; entre semana, el momento más tranquilo es la última hora antes del cierre, de 18:00 a 19:00. Conviene reservar entre 60 y 90 minutos para recorrer los patios, la capilla y las salas vinculadas al poeta Antonio Machado.

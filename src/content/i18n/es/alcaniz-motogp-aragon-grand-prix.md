@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: alcaniz-motogp-aragon-grand-prix
-srcHash: 'c6385cca54bd'
+srcHash: '3a845a2262da'
 title: 'Gran Premio de Aragón de MotoGP: guía esencial (Alcañiz)'
 description: El Gran Premio de Aragón de MotoGP tenía como fechas del 28 al 30 de agosto de 2026. La sede era MotorLand Aragón, un circuito construido para la competición a unos 6 km de Alcañiz, en la provincia de Teruel.
 quickAnswer: El Gran Premio de Aragón de MotoGP tenía como fechas del 28 al 30 de agosto de 2026. La sede era MotorLand Aragón, un circuito construido expresamente para la competición a unos 6 km de Alcañiz, en la provincia de Teruel. Cada año las entradas para las tres jornadas se venden por internet, y los horarios de carrera y las categorías de apoyo no suelen cerrarse hasta las últimas semanas. Durante el fin de semana, lo habitual es alojarse en Alcañiz y desplazarse cada día al trazado en coche o en autobús lanzadera, con un trayecto corto.

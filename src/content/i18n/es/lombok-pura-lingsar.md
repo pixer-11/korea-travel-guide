@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: lombok-pura-lingsar
-srcHash: '702fa078f602'
+srcHash: '7e7f0028daef'
 title: 'Pura Lingsar: guía de viaje de Lombok (4.2★)'
 description: Construido en 1741 en la aldea de Batu Kumbung (distrito de Lingsar, Lombok Barat), Pura Lingsar es el templo compartido más antiguo e importante de Lombok, donde rinden culto tanto los hindúes balineses como los musulmanes sasak de la corriente wetu telu. Con 4.2★ (518 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y consejos prácticos.
 quickAnswer: En la aldea de Batu Kumbung, dentro del distrito de Lingsar (Lombok Barat), se alza Pura Lingsar, el templo compartido más antiguo e importante de Lombok. Se construyó en 1741 para que en él pudieran rendir culto tanto los hindúes balineses como los musulmanes sasak de la corriente wetu telu. Desde Mataram se llega en coche en unos 20-30 minutos en dirección noreste, y la mayoría de los días hay tan poca gente que se pueden recorrer sus dos patios con total tranquilidad. Para una visita serena, lo ideal es acudir a media mañana de un día laborable cualquiera; si prefiere verlo lleno de vida, organice el viaje en torno al festival de Pujawali.

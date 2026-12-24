@@ -1,9 +1,6 @@
 ---
 title: 'Prambanan Temple: Yogyakarta Travel Guide (4.7★)'
-description: >-
-  Prambanan Temple, the 9th-century Hindu temple complex outside Yogyakarta,
-  opens daily from 6:00 AM to 4:30 PM. 4.7★ (110,977 reviews) — what visitors
-  say, hours, and tips.
+description: Prambanan Temple, the 9th-century Hindu temple complex outside Yogyakarta, opens daily from 6:00 AM to 4:30 PM. 4.7★ (110,977 reviews). What visitors say, hours, and tips.
 country: Indonesia
 region: Yogyakarta
 category: attraction
@@ -66,35 +63,18 @@ place:
 tags:
   - yogyakarta
   - historic site
-quickAnswer: >-
-  Prambanan Temple, the 9th-century Hindu temple complex outside Yogyakarta,
-  opens daily from 6:00 AM to 4:30 PM. It's calmest right at opening, 7am–9am on
-  weekdays or 7am–8am on weekends — arrive then to beat the crowds that build
-  from 9am to 4pm on weekends. Budget two to three hours to see the main
-  compound and climb the central Shiva shrine.
+quickAnswer: Prambanan Temple, the 9th-century Hindu temple complex outside Yogyakarta, opens daily from 6:00 AM to 4:30 PM. It's calmest right at opening, 7am–9am on weekdays or 7am–8am on weekends. Arrive then to beat the crowds that build from 9am to 4pm on weekends. Budget two to three hours to see the main compound and climb the central Shiva shrine.
 faq:
   - q: What are the opening hours for Prambanan Temple?
-    a: >-
-      Daily from 6:00 AM to 4:30 PM, with no variation across the week according
-      to current listings — but confirm before you go, since holiday hours can
-      shift.
+    a: Daily from 6:00 AM to 4:30 PM, with no variation across the week according to current listings, but confirm before you go, since holiday hours can shift.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekdays between 7am and 9am are calmest; on weekends the quiet window is
-      shorter, just 7am to 8am, before tour groups arrive.
+    a: Weekdays between 7am and 9am are calmest; on weekends the quiet window is shorter, just 7am to 8am, before tour groups arrive.
   - q: How do I get to Prambanan from Yogyakarta city center?
-    a: >-
-      It's about 17km east, roughly a 40-minute drive. Trans Jogja bus route 1A
-      runs directly there from Malioboro, or you can hire a car/scooter.
+    a: It's about 17km east, roughly a 40-minute drive. Trans Jogja bus route 1A runs directly there from Malioboro, or you can hire a car/scooter.
   - q: How long should I plan to spend at the temple complex?
-    a: >-
-      Two to three hours lets you see the three main shrines, climb into the
-      Shiva temple, and walk the outer courtyards without rushing.
+    a: Two to three hours lets you see the three main shrines, climb into the Shiva temple, and walk the outer courtyards without rushing.
   - q: Is there anything worth combining with a Prambanan visit?
-    a: >-
-      Ratu Boko, a hilltop palace ruin with strong sunset views, is a short
-      drive away, and the Ramayana Ballet stage sits within walking distance of
-      the main complex.
+    a: Ratu Boko, a hilltop palace ruin with strong sunset views, is a short drive away, and the Ramayana Ballet stage sits within walking distance of the main complex.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-25'

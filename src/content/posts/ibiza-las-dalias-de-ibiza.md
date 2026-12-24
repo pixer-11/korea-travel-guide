@@ -1,9 +1,6 @@
 ---
 title: 'Las Dalias de Ibiza: Travel Guide (4.2★)'
-description: >-
-  Las Dalias de Ibiza is a hippy craft market at Km 12 on the road into Sant
-  Carles de Peralta, in Ibiza's northeast. 4.2★ (12,949 reviews) — what visitors
-  say, hours, and tips.
+description: Las Dalias de Ibiza is a hippy craft market at Km 12 on the road into Sant Carles de Peralta, in Ibiza's northeast. 4.2★ (12,949 reviews). What visitors say, hours, and tips.
 country: Spain
 region: Ibiza
 category: hidden-gem

@@ -1,6 +1,6 @@
 ---
 title: "Okayama Prefectural Museum of Art: Travel Guide (4.1★)"
-description: "The Okayama Prefectural Museum of Art sits in Tenjinchō, Kita Ward, a short walk from Okayama Castle and Kōrakuen, and is the place to see art tied to the prefecture: ink painting by Sesshū and Miyamoto Musashi alongside later Japanese and Western-style work. 4.1★ (1,564 reviews) — what visitors say, hours, and tips."
+description: 'The Okayama Prefectural Museum of Art sits in Tenjinchō, Kita Ward, a short walk from Okayama Castle and Kōrakuen, and is the place to see art tied to the prefecture: ink painting by Sesshū and Miyamoto Musashi alongside later Japanese and Western-style work. 4.1★ (1,564 reviews). What visitors say, hours, and tips.'
 country: "Japan"
 region: "Okayama"
 category: "attraction"

@@ -1,9 +1,6 @@
 ---
 title: 'Sungai Lembing Museum: Kuantan Travel Guide (4.2★)'
-description: >-
-  Sungai Lembing Museum sits on Jalan Muzium in the old mining town of Sungai
-  Lembing, about 40 minutes inland from Kuantan. 4.2★ (1,461 reviews) — what
-  visitors say, hours, and tips.
+description: Sungai Lembing Museum sits on Jalan Muzium in the old mining town of Sungai Lembing, about 40 minutes inland from Kuantan. 4.2★ (1,461 reviews). What visitors say, hours, and tips.
 country: Malaysia
 region: Kuantan
 category: attraction

@@ -1,6 +1,6 @@
 ---
 title: "Waitangi Treaty Grounds: Paihia Travel Guide (4.7★)"
-description: "Waitangi Treaty Grounds is just north of Paihia in the Bay of Islands, about a 30-minute waterfront walk over the Waitangi River bridge. 4.7★ (4,217 reviews) — what visitors say, hours, and tips."
+description: Waitangi Treaty Grounds is just north of Paihia in the Bay of Islands, about a 30-minute waterfront walk over the Waitangi River bridge. 4.7★ (4,217 reviews). What visitors say, hours, and tips.
 country: "New Zealand"
 region: "Paihia"
 category: "attraction"

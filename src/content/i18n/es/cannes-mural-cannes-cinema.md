@@ -1,21 +1,21 @@
 ---
 lang: es
 slug: cannes-mural-cannes-cinema
-srcHash: 'de69b4d227b2'
+srcHash: '45edf7271d07'
 title: 'Mural del Cine de Cannes: Guía de viaje'
 description: El mural del Cine de Cannes se encuentra en el Quai Saint-Pierre, justo donde el puerto viejo se une con el Palais des Festivals, y es una parada de cinco minutos más que un destino en sí mismo.
 quickAnswer: El mural del Cine de Cannes se encuentra en el Quai Saint-Pierre, justo donde el puerto viejo se une con el Palais des Festivals, y es una parada de cinco minutos más que un destino en sí mismo — combínalo con un paseo por el muelle. Es realmente poco conocido, así que normalmente puedes conseguir una foto limpia sin pelearte por el espacio, incluso en temporada alta. Ve con la luz suave de la mañana o del atardecer para conseguir el mejor color en el muro.
 faq:
   - q: ¿Cuánto tiempo debo reservar para el mural?
-    a: De cinco a diez minutos para el mural en sí, pero lo mejor es incluirlo dentro de un paseo más largo por el Vieux Port, el Palais des Festivals y Le Suquet — una hora o dos en total.
+    a: 'De cinco a diez minutos para el mural en sí, pero lo mejor es incluirlo dentro de un paseo más largo por el Vieux Port, el Palais des Festivals y Le Suquet: una hora o dos en total.'
   - q: ¿Hay que pagar entrada?
-    a: No — es un mural público en la fachada de un edificio que da al puerto, visible en cualquier momento desde el muelle y sin coste alguno.
+    a: No, es un mural público en la fachada de un edificio que da al puerto, visible en cualquier momento desde el muelle y sin coste alguno.
   - q: ¿Cuál es el punto de referencia más cercano para orientarme?
     a: Se encuentra justo en el Quai Saint-Pierre, a un par de minutos a pie del Palais des Festivals et des Congrès, en el extremo oriental del Vieux Port.
   - q: ¿Cuál es el mejor momento para visitarlo y hacer fotos?
     a: La luz de la mañana temprano o de la tarde funciona mejor en la fachada junto al puerto; evita la quincena del Festival de Cine de Cannes en mayo si quieres el muelle tranquilo.
   - q: ¿Merece la pena visitarlo si no soy un gran cinéfilo?
-    a: Sí — tiene tanto que ver con el entorno (el puerto viejo, los barcos, el telón de fondo de Le Suquet) como con la obra en sí, y es una parada natural en el paseo entre la estación de tren y La Croisette.
+    a: Sí, tiene tanto que ver con el entorno (el puerto viejo, los barcos, el telón de fondo de Le Suquet) como con la obra en sí, y es una parada natural en el paseo entre la estación de tren y La Croisette.
 ---
 
 ## Por qué ir
@@ -38,16 +38,16 @@ El entorno también hace gran parte del trabajo — barcos que se mecen en el Vi
 
 ## Combinarlo con el barrio
 
-Como es una parada rápida, intégralo en un recorrido más largo en lugar de hacerlo como una excursión aparte. Desde el mural, hay un paseo llano de dos minutos hasta las escaleras de la alfombra roja del Palais des Festivals (que vale la pena ver incluso fuera de la temporada del festival, cuando está inquietantemente tranquilo), y desde allí La Croisette se despliega a lo largo del paseo marítimo con sus grandes hoteles — el Martinez, el Carlton.
+Como es una parada rápida, intégralo en un recorrido más largo en lugar de hacerlo como una excursión aparte. Desde el mural, hay un paseo llano de dos minutos hasta las escaleras de la alfombra roja del Palais des Festivals (que vale la pena ver incluso fuera de la temporada del festival, cuando está inquietantemente tranquilo), y desde allí La Croisette se despliega a lo largo del paseo marítimo con sus grandes hoteles: el Martinez, el Carlton.
 
 En la otra dirección, las empinadas callejuelas de Le Suquet llevan hasta el casco antiguo y Notre-Dame d'Espérance, con vistas de vuelta hacia el puerto que ponen en contexto el entorno portuario del mural. El Marché Forville, el mercado de productos y flores de Cannes, está a diez minutos a pie tierra adentro si quieres un descanso de las postales para ver la vida local de verdad.
 
 ## Cuándo ir
 
-La mañana temprano o las últimas horas antes del atardecer ofrecen la mejor luz para el muro — la fachada frente al puerto da a mar abierto, así que el sol del mediodía puede resultar duro y plano en las fotos. Fuera de las dos semanas del Festival de Cine de Cannes en mayo, cuando todo el muelle se convierte en un caos logístico de vallas y acreditaciones, la zona alrededor del mural se mantiene bastante tranquila durante todo el año, lo cual concuerda con su fama de ser uno de los rincones más apacibles de Cannes en lugar de un cuello de botella fotográfico.
+La mañana temprano o las últimas horas antes del atardecer ofrecen la mejor luz para el muro. La fachada frente al puerto da a mar abierto, así que el sol del mediodía puede resultar duro y plano en las fotos. Fuera de las dos semanas del Festival de Cine de Cannes en mayo, cuando todo el muelle se convierte en un caos logístico de vallas y acreditaciones, la zona alrededor del mural se mantiene bastante tranquila durante todo el año, lo cual concuerda con su fama de ser uno de los rincones más apacibles de Cannes en lugar de un cuello de botella fotográfico.
 
 ## Cómo visitarlo como un local
 
-No hay entrada, ni verja, ni horario fijo — es un muro de cara al público en un tramo activo del puerto, así que simplemente te acercas caminando. Como todavía es poco conocido en comparación con el Palais o La Croisette, normalmente puedes retroceder y componer una foto sin tener que esperar tu turno. La etiqueta aquí es la misma que en cualquier otro lugar del puerto viejo: es un muelle en activo con terrazas de restaurantes y barcos amarrados, así que mantente en el paseo en lugar de tratarlo únicamente como telón de fondo.
+No hay entrada, ni verja, ni horario fijo. Es un muro de cara al público en un tramo activo del puerto, así que simplemente te acercas caminando. Como todavía es poco conocido en comparación con el Palais o La Croisette, normalmente puedes retroceder y componer una foto sin tener que esperar tu turno. La etiqueta aquí es la misma que en cualquier otro lugar del puerto viejo: es un muelle en activo con terrazas de restaurantes y barcos amarrados, así que mantente en el paseo en lugar de tratarlo únicamente como telón de fondo.
 
 El error que cometen los visitantes es pasar de largo camino al Palais sin dedicarle una segunda mirada — tómate con calma los cinco minutos que merece, idealmente combinados con un café en una de las terrazas del muelle, desde donde puedes contemplar el mural a distancia mientras el tráfico del puerto pasa por delante.

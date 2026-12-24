@@ -1,6 +1,6 @@
 ---
 title: "Aswan Botanical Garden: Travel Guide (4.4★)"
-description: "Aswan Botanical Garden covers Kitchener's Island, which sits in the Nile just west of Elephantine Island in Aswan. 4.4★ (2,436 reviews) — what visitors say, hours, and tips."
+description: Aswan Botanical Garden covers Kitchener's Island, which sits in the Nile just west of Elephantine Island in Aswan. 4.4★ (2,436 reviews). What visitors say, hours, and tips.
 country: "Egypt"
 region: "Aswan"
 category: "hidden-gem"

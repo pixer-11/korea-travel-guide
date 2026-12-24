@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: paracas-islas-ballestas-paracas
-srcHash: 'edb5593bc405'
+srcHash: '24da17049e7d'
 title: 'Islas Ballestas: guía de viaje de Paracas (4.8★)'
 description: 'Las Islas Ballestas solo pueden verse en una excursión en lancha que sale del muelle El Chaco, en Paracas. El recorrido de ida y vuelta dura unas dos horas y no se permite desembarcar. 4.8★ (178 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: La única manera de ver las Islas Ballestas es en una excursión en lancha desde el muelle El Chaco, en Paracas. El trayecto de ida y vuelta dura unas dos horas y está prohibido desembarcar. Actualmente las salidas se programan entre las 8am y la 1pm. Como el viento arrecia a medida que avanza el día, el mar suele estar más tranquilo en la primera salida.

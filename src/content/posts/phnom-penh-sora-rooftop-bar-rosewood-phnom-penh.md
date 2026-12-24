@@ -1,6 +1,6 @@
 ---
 title: 'Sora Rooftop Bar (Rosewood Phnom Penh): Travel Guide'
-description: 'Sora Rooftop Bar (Rosewood Phnom Penh) in Phnom Penh, Cambodia — a new/trending spot: what it is, where it is, and how to visit.'
+description: Sora Rooftop Bar sits on the 37th floor of Rosewood Phnom Penh, the tallest hotel tower in the Cambodian capital, and it recently landed on the extended Asia's 50 Best Bars 2026 list, the only Phnom Penh venue to make it.
 country: Cambodia
 region: Phnom Penh
 category: trendy

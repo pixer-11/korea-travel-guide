@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: colmar-place-de-l-ancienne-douane
-srcHash: 'a62009894143'
+srcHash: '4652c7389834'
 title: 'Place de l''Ancienne Douane: guía de viaje de Colmar (4,8★)'
 description: 'La Place de l''Ancienne Douane es una plaza abierta en el casco antiguo de Colmar. 4,8★ (210 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: La Place de l'Ancienne Douane es una plaza abierta en el casco antiguo de Colmar, construida en torno al Koifhus (la antigua aduana de la ciudad, del siglo XV, con su tejado de tejas vidriadas) y a la Fuente Schwendi de Bartholdi. No cierra nunca, así que se puede entrar a cualquier hora, y queda a pocos minutos a pie de la Petite Venise. Conviene dedicarle entre 20 y 40 minutos y visitarla a primera hora de la mañana o al caer la noche, cuando las multitudes se han dispersado.

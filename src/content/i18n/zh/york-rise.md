@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: york-rise
-srcHash: 'c4d23968ff9b'
+srcHash: '73de76c4022f'
 title: Rise.：约克旅行指南（4.7★）
 description: Rise.是约克市中心的一家早午餐餐厅，位于福斯门街44号（44 Fossgate），步行不远就能到肉铺街和商人冒险家会馆。评分4.7★（1,044条评价），本文介绍游客评价、营业时间和实用建议。
 quickAnswer: Rise.是约克市中心的一家早午餐餐厅，位于福斯门街44号（44 Fossgate），步行不远就能到肉铺街（the Shambles）和商人冒险家会馆（Merchant Adventurers' Hall）。餐厅工作日上午8点开门，周末上午9点开门，每天下午5点打烊。想找安静的座位，最好在下午4点到5点之间去。周末上午9点到下午3点是一周里最忙的时候，尽量别挑这个时间。

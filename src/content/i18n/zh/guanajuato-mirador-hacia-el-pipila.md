@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: guanajuato-mirador-hacia-el-pipila
-srcHash: 'dfcfc37202fa'
+srcHash: 'e6b991271d24'
 title: 皮皮拉观景台（Mirador Hacia El Pipila）：瓜纳华托旅行指南（4.7★）
 description: 皮皮拉观景台位于瓜纳华托中心区（Zona Centro）上方的山坡上，独立英雄皮皮拉（El Pípila）的巨型石像正俯瞰着满城的彩色房屋与教堂圆顶。评分4.7★（876条评价），游客评价、开放时间和实用贴士都在这里。
 quickAnswer: 皮皮拉观景台位于瓜纳华托中心区（Zona Centro）上方的山坡上，独立英雄皮皮拉（El Pípila）的巨型石像正俯瞰着满城的彩色房屋与教堂圆顶。周末人最少的时段是7:00–9:00和15:00–16:00；9:00–13:00以及晚间19:00–20:00、22:00–23:00这两个高峰则最好避开。

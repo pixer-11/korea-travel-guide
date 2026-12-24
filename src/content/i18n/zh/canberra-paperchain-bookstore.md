@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: canberra-paperchain-bookstore
-srcHash: 'ca1f5a6f2102'
+srcHash: '6962ba637ee4'
 title: Paperchain书店：堪培拉旅行指南（4.7★）
 description: Paperchain书店（Paperchain Bookstore）是一家独立书店，位于堪培拉内南区马努卡（Manuka）购物街区，地址为34 Franklin St, Griffith，自1982年营业至今。评分4.7★（288条评价），本文汇总游客评价、营业时间和到访建议。
 quickAnswer: Paperchain书店（Paperchain Bookstore）位于堪培拉内南区的马努卡（Manuka）购物街区，地址为34 Franklin St, Griffith，是一家从1982年开到现在的独立书店。目前周一至周六上午9点至晚上7点营业，周日上午9点至下午5点营业。工作日中午12点至下午3点通常最清静；周末最好避开下午2点至3点，改在周六傍晚前后过来。

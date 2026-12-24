@@ -1,6 +1,6 @@
 ---
 title: "Fujairah Heritage Village: Travel Guide (4.5★)"
-description: "Fujairah Heritage Village is an open-air museum of traditional east-coast life in Al Sharyah, on the edge of Fujairah city. 4.5★ (179 reviews) — what visitors say, hours, and tips."
+description: Fujairah Heritage Village is an open-air museum of traditional east-coast life in Al Sharyah, on the edge of Fujairah city. 4.5★ (179 reviews). What visitors say, hours, and tips.
 country: "United Arab Emirates"
 region: "Fujairah"
 category: "hidden-gem"

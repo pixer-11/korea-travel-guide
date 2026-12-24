@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: busan-haeundae
-srcHash: 'b398f667452a'
+srcHash: '1240274bb3a1'
 title: Haeundae en Busan
 description: Haeundae Beach se encuentra al final de la Línea 2 del metro de Busan (Estación Haeundae, Salida 3 o 5, y luego una caminata de 10 a 15 minutos por Guemgangno o Haeundaehaebyeon-ro), con la franja de arena de 1,5 km, el paseo costero de la Isla Dongbaek y el Sea Life Busan Aquarium a solo 20 minutos a pie entre sí.
 quickAnswer: Haeundae Beach se encuentra al final de la Línea 2 del metro de Busan (Estación Haeundae, Salida 3 o 5, y luego una caminata de 10 a 15 minutos por Guemgangno o Haeundaehaebyeon-ro), con la franja de arena de 1,5 km, el paseo costero de la Isla Dongbaek y el Sea Life Busan Aquarium a solo 20 minutos a pie entre sí. Planifica medio día para la playa y el paseo marítimo, suma un par de horas más si te extiendes hacia el este hasta Cheongsapo o Dalmaji-gil, y ve al amanecer o después de las 5 p. m. en verano para evitar el peor calor y las multitudes.
@@ -32,7 +32,7 @@ Los taxis desde la Estación de Busan o Nampo-dong tardan entre 25 y 35 minutos 
 
 ## Qué ver y hacer
 
-La playa en sí es el gran atractivo: aproximadamente 1,5 km de arena, popular para nadar de junio a agosto, cuando se delimita una zona de baño vigilada por socorristas con boyas. Justo al este de la playa principal, Dongbaekseom (Isla Dongbaek) es un pequeño promontorio cubierto de pinos con un sendero costero pavimentado que lo rodea — un circuito de unos 30–40 minutos — que lleva hasta el Nurimaru APEC House, un salón con cúpula de vidrio construido para la cumbre APEC de 2005.
+La playa en sí es el gran atractivo: aproximadamente 1,5 km de arena, popular para nadar de junio a agosto, cuando se delimita una zona de baño vigilada por socorristas con boyas. Justo al este de la playa principal, Dongbaekseom (Isla Dongbaek) es un pequeño promontorio cubierto de pinos con un sendero costero pavimentado que lo rodea (un circuito de unos 30–40 minutos) que lleva hasta el Nurimaru APEC House, un salón con cúpula de vidrio construido para la cumbre APEC de 2005.
 
 Hacia el oeste a lo largo de la costa, el Haeundae SeaWalk es una plataforma elevada que se extiende sobre el agua hacia la Isla Dongbaek, ideal para fotos al amanecer o al atardecer.
 

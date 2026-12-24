@@ -21,7 +21,7 @@ tags:
 quickAnswer: David Byrne's "Who Is The Sky?" tour was set for The Star Theatre at The Star Performing Arts Centre on Singapore's Sentosa Gateway on August 7, 2026, with a 13-piece band of musicians, singers and dancers. Tickets went on sale ahead of the show, and the venue sits beside VivoCity mall, with plenty around it to fill an afternoon.
 faq:
   - q: How do I get to The Star Theatre?
-    a: Take the MRT to HarbourFront Station (North East Line NE1 or Circle Line CC29) — the theatre is a short walk through HarbourFront Centre and VivoCity mall. Parking is available nearby but can fill up on show nights.
+    a: Take the MRT to HarbourFront Station (North East Line NE1 or Circle Line CC29). The theatre is a short walk through HarbourFront Centre and VivoCity mall. Parking is available nearby but can fill up on show nights.
   - q: How much are tickets and where do I buy them?
     a: Exact pricing isn't recorded here. Ticket tiers and on-sale dates came from the David Byrne tour site and The Star Performing Arts Centre's box office, with tickets also sold through authorized resale channels.
   - q: What time should I arrive on the night?
@@ -29,7 +29,7 @@ faq:
   - q: How long is the show?
     a: This guide doesn't list an exact runtime. Byrne's comparable theatrical tours, like American Utopia, have typically run around 100-110 minutes without an opener.
   - q: What's nearby if I want to make a night of it?
-    a: VivoCity mall sits right next to the venue with dining and shopping, and Sentosa Island's attractions — beaches, Universal Studios Singapore, the cable car — are a short ride away.
+    a: VivoCity mall sits right next to the venue with dining and shopping, and Sentosa Island's attractions (beaches, Universal Studios Singapore, the cable car) are a short ride away.
 aiGenerated: true
 eventRecurring: false
 eventOrganizer:

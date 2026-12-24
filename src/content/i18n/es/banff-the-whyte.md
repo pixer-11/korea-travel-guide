@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: banff-the-whyte
-srcHash: '253c6eaf6d52'
+srcHash: '0ed10b032e2b'
 title: 'The Whyte: guía de viaje de Banff (4.4★)'
 description: 'En el centro de Banff, en el 111 de Bear St y a una manzana de Banff Avenue, el Whyte Museum of the Canadian Rockies (The Whyte) reúne pintura de paisaje de montaña, exposiciones sobre el patrimonio de las Rocosas y varias casas y cabañas de los primeros tiempos de Banff conservadas. 4.4★ (605 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En el centro de Banff, en el 111 de Bear St y a una manzana de Banff Avenue, el Whyte Museum of the Canadian Rockies (The Whyte) reúne pintura de paisaje de montaña, exposiciones sobre el patrimonio de las Rocosas y varias casas y cabañas de los primeros tiempos de Banff conservadas. Los momentos más tranquilos son de 10am a 12pm entre semana y de 10am a 11am el fin de semana. Conviene evitar las tardes del fin de semana, de 12pm a 5pm, cuando hay más afluencia. Calcule entre 1.5 y 2 horas de visita.

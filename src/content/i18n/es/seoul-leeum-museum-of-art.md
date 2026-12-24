@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: seoul-leeum-museum-of-art
-srcHash: '976bee537471'
+srcHash: '647376cf9035'
 title: 'Museo Leeum de Arte: Guía de viaje de Seúl (4,6★)'
 description: 'El Museo Leeum de Arte se encuentra en una ladera tranquila de Itaewon, en el distrito de Yongsan, repartido en tres edificios conectados diseñados por Mario Botta, Jean Nouvel y Rem Koolhaas. 4,6★ (3.177 reseñas): qué dicen los visitantes, horarios y consejos.'
 quickAnswer: El Museo Leeum de Arte se encuentra en una ladera tranquila de Itaewon, en el distrito de Yongsan, repartido en tres edificios conectados diseñados por Mario Botta, Jean Nouvel y Rem Koolhaas. Permanece cerrado los lunes y abre de 10:00 a 18:00 el resto de la semana; los fines de semana se llena entre las 11:00 y las 18:00, así que una visita temprana entre semana es la opción más tranquila. Conviene reservar entre dos y tres horas para recorrer la colección de arte tradicional, las galerías de arte contemporáneo y las zonas de escultura al aire libre.

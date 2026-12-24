@@ -1,10 +1,6 @@
 ---
 title: 'Daegu National Museum: Travel Guide (4.4★)'
-description: >-
-  Daegu National Museum, in Suseong District, is a free heritage museum covering
-  ancient Korean history, Buddhist stone pagodas, and traditional dome-shaped
-  houses from the region. 4.4★ (1,710 reviews) — what visitors say, hours, and
-  tips.
+description: Daegu National Museum, in Suseong District, is a free heritage museum covering ancient Korean history, Buddhist stone pagodas, and traditional dome-shaped houses from the region. 4.4★ (1,710 reviews). What visitors say, hours, and tips.
 country: South Korea
 region: Daegu
 category: attraction
@@ -71,27 +67,15 @@ quickAnswer: >-
   weekends, before the 10am–6pm crowd surge hits.
 faq:
   - q: What are the opening hours for Daegu National Museum?
-    a: >-
-      Tuesday to Saturday it's open 9am–6pm, Sunday 8am–6pm, and it's closed
-      Mondays.
+    a: Tuesday to Saturday it's open 9am–6pm, Sunday 8am–6pm, and it's closed Mondays.
   - q: Is there an entrance fee?
-    a: >-
-      Permanent exhibits are typically free to enter, though special exhibitions
-      may have a small charge — confirm current pricing on arrival.
+    a: Permanent exhibits are typically free to enter, though special exhibitions may have a small charge. Confirm current pricing on arrival.
   - q: When is the quietest time to visit?
-    a: >-
-      On weekends, arrive between 8am and 9am. Crowds build steadily after that
-      and stay heavy from 10am to closing.
+    a: On weekends, arrive between 8am and 9am. Crowds build steadily after that and stay heavy from 10am to closing.
   - q: How do I get to the museum without a car?
-    a: >-
-      It's not directly on the subway line, so most visitors take a bus that
-      stops near the grounds or a taxi from downtown Daegu, about 15–20 minutes
-      from areas like Dongseongno.
+    a: It's not directly on the subway line, so most visitors take a bus that stops near the grounds or a taxi from downtown Daegu, about 15–20 minutes from areas like Dongseongno.
   - q: How long should I plan for a visit?
-    a: >-
-      Around 90 minutes covers the main galleries; allow up to two hours if you
-      want to explore the outdoor stone pagoda garden and dome-house
-      reconstructions thoroughly.
+    a: Around 90 minutes covers the main galleries; allow up to two hours if you want to explore the outdoor stone pagoda garden and dome-house reconstructions thoroughly.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-02'

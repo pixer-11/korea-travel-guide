@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: canberra-national-museum-of-australia
-srcHash: 'c8446b37ff0a'
+srcHash: '21ebb614e32e'
 title: 'Museo Nacional de Australia: guía de viaje de Canberra (4.5★)'
 description: A orillas del lago Burley Griffin, en la península de Acton (Canberra), el Museo Nacional de Australia reúne en un solo edificio junto al agua 50,000 años de historia australiana. Con una valoración de 4.5★ (8,760 reseñas), aquí encontrará la opinión de los visitantes, los horarios y consejos prácticos.
 quickAnswer: A orillas del lago Burley Griffin, en la península de Acton (Canberra), el Museo Nacional de Australia reúne en un solo edificio junto al agua 50,000 años de historia australiana. Abre todos los días de 9am a 5pm. Entre semana el ambiente es tranquilo durante toda la jornada. Los fines de semana conviene llegar entre las 9am y las 10am, antes de la gran afluencia de 11am–5pm.

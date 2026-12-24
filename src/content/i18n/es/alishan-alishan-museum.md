@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: alishan-alishan-museum
-srcHash: '0aa4889feb05'
+srcHash: '4515d63129b0'
 title: 'Museo de Alishan: guía de viaje (4.4★)'
 description: 'En pleno Área Escénica Nacional de Alishan, este pequeño museo dedicado a la silvicultura y la cultura abre todos los días de 8:30am a 4:30pm. Sin aglomeraciones, ofrece una parada cómoda de 30-45 minutos entre el tren del amanecer y el paseo del Árbol Sagrado. Valoración de 4.4★ (571 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En pleno Área Escénica Nacional de Alishan, este pequeño museo dedicado a la silvicultura y la cultura abre todos los días de 8:30am a 4:30pm. Sin aglomeraciones, ofrece una parada cómoda de 30-45 minutos entre el tren del amanecer y el paseo del Árbol Sagrado. Incluso entre quienes ya se encuentran en Alishan pasa bastante desapercibido, de modo que no es raro tener las salas casi para uno solo.

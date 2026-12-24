@@ -1,9 +1,6 @@
 ---
 title: 'Kelpius Cave: Philadelphia Travel Guide (4.5★)'
-description: >-
-  Kelpius Cave sits in Philadelphia's Wissahickon Valley Park section of
-  Fairmount Park, tucked off Hermit Lane near the Wissahickon Creek. 4.5★ (220
-  reviews) — what visitors say, hours, and tips.
+description: Kelpius Cave sits in Philadelphia's Wissahickon Valley Park section of Fairmount Park, tucked off Hermit Lane near the Wissahickon Creek. 4.5★ (220 reviews). What visitors say, hours, and tips.
 country: United States
 region: Philadelphia
 category: hidden-gem

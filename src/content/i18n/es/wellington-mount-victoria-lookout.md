@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: wellington-mount-victoria-lookout
-srcHash: 'ed4b1e10e0aa'
+srcHash: '7ddfb8b04991'
 title: 'Mirador del monte Victoria: guía de viaje de Wellington (4.7★)'
 description: En lo alto de Lookout Road, en Hataitai (Wellington), el mirador del monte Victoria ofrece desde una única plataforma una vista de 360 grados sobre la ciudad, la bahía y la pista del aeropuerto. Con 4.7★ (6,450 reseñas), le contamos qué opinan los visitantes, los horarios y algunos consejos.
 quickAnswer: En lo alto de Lookout Road, en Hataitai (Wellington), el mirador del monte Victoria (Mount Victoria Lookout) ofrece desde una única plataforma una vista de 360 grados sobre la ciudad, la bahía y la pista del aeropuerto. Cualquier día de la semana, los momentos más tranquilos son de 7am–8am y de 10pm–11pm. Los fines de semana conviene no llegar entre las 9am y las 10pm, cuando el aparcamiento se llena y apenas queda sitio junto a las barandillas.

@@ -1,9 +1,6 @@
 ---
 title: 'Kai Bae Beach: Koh Chang Travel Guide (4.5★)'
-description: >-
-  Kai Bae Beach sits on Koh Chang's west coast, a long curve of pale sand split
-  by rocky outcrops into three distinct stretches. 4.5★ (1,432 reviews) — what
-  visitors say, hours, and tips.
+description: Kai Bae Beach sits on Koh Chang's west coast, a long curve of pale sand split by rocky outcrops into three distinct stretches. 4.5★ (1,432 reviews). What visitors say, hours, and tips.
 country: Thailand
 region: Koh Chang
 category: attraction
@@ -46,28 +43,15 @@ quickAnswer: >-
   daily.
 faq:
   - q: What are the opening hours for Kai Bae Beach?
-    a: >-
-      It's open daily from 5:00 AM to 6:00 PM. There's no night access, so plan
-      sunset visits to wrap up before 6pm.
+    a: It's open daily from 5:00 AM to 6:00 PM. There's no night access, so plan sunset visits to wrap up before 6pm.
   - q: How do you get to Kai Bae Beach from the ferry pier?
-    a: >-
-      From Ao Sapparot pier, it's about 15–20 minutes by songthaew (shared
-      pickup taxi) along the coastal road, or you can rent a scooter for more
-      flexibility.
+    a: From Ao Sapparot pier, it's about 15–20 minutes by songthaew (shared pickup taxi) along the coastal road, or you can rent a scooter for more flexibility.
   - q: When is the quietest time to visit Kai Bae Beach?
-    a: >-
-      Early morning, right after it opens at 5am, and late afternoon after 4pm
-      are both far calmer than midday, especially in high season
-      (November–March).
+    a: Early morning, right after it opens at 5am, and late afternoon after 4pm are both far calmer than midday, especially in high season (November–March).
   - q: Is Kai Bae Beach good for swimming?
-    a: >-
-      Yes — the northern cove near the resort cluster has a gentle, gradually
-      sloping seafloor that's calm for swimming most of the year.
+    a: Yes, the northern cove near the resort cluster has a gentle, gradually sloping seafloor that's calm for swimming most of the year.
   - q: What else is near Kai Bae Beach?
-    a: >-
-      Klong Prao Beach is just north and makes an easy half-day add-on, while
-      White Sand Beach further north has the island's main restaurant and
-      nightlife scene.
+    a: Klong Prao Beach is just north and makes an easy half-day add-on, while White Sand Beach further north has the island's main restaurant and nightlife scene.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-11'

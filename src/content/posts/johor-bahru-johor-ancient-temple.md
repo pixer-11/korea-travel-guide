@@ -1,9 +1,6 @@
 ---
 title: 'Johor Ancient Temple: Johor Bahru Travel Guide (4.5★)'
-description: >-
-  Johor Ancient Temple (Johor Old Temple) on Jalan Trus in downtown Johor Bahru
-  is open daily from 7:30am to 5:30pm and takes about 30–45 minutes to see
-  properly. 4.5★ (1,962 reviews) — what visitors say, hours, and tips.
+description: Johor Ancient Temple (Johor Old Temple) on Jalan Trus in downtown Johor Bahru is open daily from 7:30am to 5:30pm and takes about 30–45 minutes to see properly. 4.5★ (1,962 reviews). What visitors say, hours, and tips.
 country: Malaysia
 region: Johor Bahru
 category: attraction
@@ -70,25 +67,15 @@ quickAnswer: >-
   from 9am to 4pm.
 faq:
   - q: How much does it cost to enter?
-    a: >-
-      There's no admission fee — it's a working temple, though a donation box is
-      available near the entrance for those who wish to contribute.
+    a: There's no admission fee. It's a working temple, though a donation box is available near the entrance for those who wish to contribute.
   - q: What are the opening hours?
-    a: >-
-      The temple is open daily from 7:30am to 5:30pm, with no evening access, so
-      plan your visit within that window.
+    a: The temple is open daily from 7:30am to 5:30pm, with no evening access, so plan your visit within that window.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekdays between 8am and 9am are the calmest. Weekends stay busy from 9am
-      to 4pm, so avoid those hours if you want a peaceful look around.
+    a: Weekdays between 8am and 9am are the calmest. Weekends stay busy from 9am to 4pm, so avoid those hours if you want a peaceful look around.
   - q: How long should I spend there?
-    a: >-
-      Most visitors spend 30–45 minutes, enough time to walk the altars, admire
-      the carvings, and take in the roofline details.
+    a: Most visitors spend 30–45 minutes, enough time to walk the altars, admire the carvings, and take in the roofline details.
   - q: How do I get there from the Singapore-Johor border?
-    a: >-
-      From the Johor Bahru CIQ checkpoint, it's about a 15–20 minute walk, or a
-      quick e-hailing ride if you'd rather skip the heat.
+    a: From the Johor Bahru CIQ checkpoint, it's about a 15–20 minute walk, or a quick e-hailing ride if you'd rather skip the heat.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-09'

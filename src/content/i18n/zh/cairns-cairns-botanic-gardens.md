@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: cairns-cairns-botanic-gardens
-srcHash: '6139c87232fb'
+srcHash: 'c430e5e984d9'
 title: 凯恩斯植物园旅行指南（4.7★）
 description: 凯恩斯植物园位于埃奇希尔（Edge Hill）郊区，地址为78-96 Collins Ave，距凯恩斯市中心以北约4km，每天早上7:30至下午5:30开放。4.7★（5,513条评价），游客口碑、开放时间与游览贴士一览。
 quickAnswer: 凯恩斯植物园坐落于埃奇希尔（Edge Hill）郊区，地址为78-96 Collins Ave，在凯恩斯市中心以北约4km处，每天早上7:30至下午5:30开放。游览弗莱克花园（Flecker Garden），再沿木栈道走到百年湖（Centenary Lakes），有余力的话还可以爬一趟红箭步道（Red Arrow），整体建议预留两到三小时。周末上午8点至下午2点人最多，不妨改在周末下午或工作日前往。

@@ -1,10 +1,6 @@
 ---
 title: 'Afrasiyab Museum: Samarkand Travel Guide (4.0★)'
-description: >-
-  The Afrasiyab Museum sits on the northern edge of Samarkand's ancient mound
-  site, open daily 9am–5pm, and holds the famous 7th-8th century Sogdian palace
-  fresco showing envoys, elephants and boats. 4.0★ (1,059 reviews) — what visitors
-  say, hours, and tips.
+description: The Afrasiyab Museum sits on the northern edge of Samarkand's ancient mound site, open daily 9am–5pm, and holds the famous 7th-8th century Sogdian palace fresco showing envoys, elephants and boats. 4.0★ (1,059 reviews). What visitors say, hours, and tips.
 country: Uzbekistan
 region: Samarkand
 category: attraction
@@ -65,23 +61,15 @@ quickAnswer: >-
   draw the biggest crowds.
 faq:
   - q: How long should I spend at the Afrasiyab Museum?
-    a: >-
-      45-60 minutes is enough for most visitors — the collection is compact,
-      with the fresco room as the highlight.
+    a: 45-60 minutes is enough for most visitors. The collection is compact, with the fresco room as the highlight.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekdays between 9am and 10am, right at opening, before tour groups
-      arrive.
+    a: Weekdays between 9am and 10am, right at opening, before tour groups arrive.
   - q: What are the opening hours?
-    a: 'The museum is open daily from 9am to 5pm, with no weekly closure.'
+    a: The museum is open daily from 9am to 5pm, with no weekly closure.
   - q: What's the best time to avoid crowds on weekends?
-    a: >-
-      Try to avoid 10am to 1pm on weekends, when coach groups tend to cluster
-      around the fresco.
+    a: Try to avoid 10am to 1pm on weekends, when coach groups tend to cluster around the fresco.
   - q: What else is nearby?
-    a: >-
-      Bibi-Khanym Mosque and Shah-i-Zinda necropolis are both a short drive
-      away, and the Afrasiyab mound itself is right behind the museum.
+    a: Bibi-Khanym Mosque and Shah-i-Zinda necropolis are both a short drive away, and the Afrasiyab mound itself is right behind the museum.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-13'

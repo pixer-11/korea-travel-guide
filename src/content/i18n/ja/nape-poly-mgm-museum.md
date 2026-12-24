@@ -1,7 +1,7 @@
 ---
 lang: ja
 slug: nape-poly-mgm-museum
-srcHash: '492ba9860e87'
+srcHash: '53cddc449715'
 title: 保利美高梅博物館（POLY MGM MUSEUM）：新口岸の旅行ガイド（4.7★）
 description: 保利美高梅博物館（POLY MGM MUSEUM）は、マカオ半島・新口岸（NAPE）の孫逸仙大馬路（Avenida Dr. Sun Yat Sen）に建つMGMマカオのL2階にあります。評価は4.7★（136件）です。訪れた人の声や開館時間、見学のコツをまとめました。
 quickAnswer: 保利美高梅博物館（POLY MGM MUSEUM）は、マカオ半島・新口岸（NAPE）の孫逸仙大馬路（Avenida Dr. Sun Yat Sen）沿いにあるMGMマカオのL2階に入っています。中国美術の企画展を入れ替えながら紹介する小さな展示施設で、評価は安定して高めです。開館時間は平日が午前11時–午後7時、週末が午前10時–午後7時です。見学には1時間ほどを見込んでおくとよいでしょう。

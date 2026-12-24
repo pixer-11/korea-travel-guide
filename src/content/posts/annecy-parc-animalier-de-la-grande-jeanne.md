@@ -1,10 +1,6 @@
 ---
 title: 'Parc Animalier de la Grande Jeanne: Annecy Travel Guide'
-description: >-
-  Parc Animalier de la Grande Jeanne sits on the lower slopes of the Semnoz,
-  about 4km above Annecy, and it's free to get in, open around the clock, with
-  no ticket booth to slow you down. 4.2★ (1,349 reviews) — what visitors say,
-  hours, and tips.
+description: Parc Animalier de la Grande Jeanne sits on the lower slopes of the Semnoz, about 4km above Annecy, and it's free to get in, open around the clock, with no ticket booth to slow you down. 4.2★ (1,349 reviews). What visitors say, hours, and tips.
 country: France
 region: Annecy
 category: attraction

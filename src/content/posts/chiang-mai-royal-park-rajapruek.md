@@ -1,9 +1,6 @@
 ---
 title: 'Royal Park Rajapruek: Chiang Mai Travel Guide (4.6★)'
-description: >-
-  Royal Park Rajapruek sits in Tambon Mae Hia on the southwest edge of Chiang
-  Mai, open daily 8am to 6pm. 4.6★ (8,467 reviews) — what visitors say, hours,
-  and tips.
+description: Royal Park Rajapruek sits in Tambon Mae Hia on the southwest edge of Chiang Mai, open daily 8am to 6pm. 4.6★ (8,467 reviews). What visitors say, hours, and tips.
 country: Thailand
 region: Chiang Mai
 category: attraction

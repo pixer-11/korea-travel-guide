@@ -13,7 +13,7 @@ gallery: []
 tags:
   - sokcho
   - local restaurant
-quickAnswer: 'For genuine local eating in Sokcho, head to Sokcho Jungang Market or the alleys around Daepo Port and Sokcho Beach, where small family-run restaurants specialize in the city''s signature dishes: ojingeo sundae (squid stuffed with rice and vegetables), dak-galbi and makguksu (buckwheat noodles), and fresh raw fish from the East Sea. Go at lunchtime on a weekday to avoid the worst of the tourist crowds, and expect no English menus at the most authentic spots — pointing at what locals are eating works fine.'
+quickAnswer: 'For genuine local eating in Sokcho, head to Sokcho Jungang Market or the alleys around Daepo Port and Sokcho Beach, where small family-run restaurants specialize in the city''s signature dishes: ojingeo sundae (squid stuffed with rice and vegetables), dak-galbi and makguksu (buckwheat noodles), and fresh raw fish from the East Sea. Go at lunchtime on a weekday to avoid the worst of the tourist crowds, and expect no English menus at the most authentic spots. Pointing at what locals are eating works fine.'
 faq:
   - q: How do I get to Sokcho from Seoul without a car?
     a: Take an intercity or express bus from Dong Seoul Bus Terminal to Sokcho Express Bus Terminal; the ride takes about 2 to 2.5 hours depending on traffic and service type.
@@ -22,7 +22,7 @@ faq:
   - q: Is Abai Village worth the trip for food alone?
     a: Yes for the ferry crossing experience and abai sundae, a dish unique to the area's North Korean refugee history, though it's a short walk-through village rather than a full day out.
   - q: Do local restaurants in Sokcho have English menus?
-    a: Rarely at the smaller, most authentic spots — expect Korean-only menus, sometimes with photos, especially in the markets.
+    a: Rarely at the smaller, most authentic spots. Expect Korean-only menus, sometimes with photos, especially in the markets.
   - q: Best time of day and year to visit for food?
     a: Weekday lunchtime avoids crowds; late spring and autumn are less congested than the summer beach season and pair well with a Seoraksan hike.
 aiGenerated: true
@@ -34,7 +34,7 @@ country: South Korea
 
 Sokcho sits on Korea's northeastern coast, a former fishing town that's become a gateway to Seoraksan National Park and a weekend beach escape from Seoul. Its food identity is shaped by geography: cold East Sea waters bring in squid, pollock, and crab, while the region's mountain buckwheat fields gave rise to *makguksu*, a chewy cold noodle dish that Sokcho and neighboring Goseong claim as their own.
 
-Eating at a small, local restaurant here — rather than a chain or a hotel dining room — is the difference between tasting a menu item and tasting the actual place.
+Eating at a small, local restaurant here (rather than a chain or a hotel dining room) is the difference between tasting a menu item and tasting the actual place.
 
 ## Where the local spots cluster
 
@@ -56,7 +56,7 @@ Three areas do the heavy lifting for authentic food in Sokcho:
 
 Sokcho has no train station; the practical way in is by intercity or express bus from Seoul's Dong Seoul Bus Terminal (roughly 2 to 2.5 hours) to the Sokcho Express Bus Terminal, or by car via the Seoul-Yangyang Expressway. From the bus terminal, Jungang Market and the beach area are reachable by local bus or a 15–20 minute taxi ride.
 
-To reach Abai Village, take a bus or taxi to Sokcho Beach, then cross via the small manual ferry that locals still use daily — it costs a small fixed fare and takes only a minute or two.
+To reach Abai Village, take a bus or taxi to Sokcho Beach, then cross via the small manual ferry that locals still use daily. It costs a small fixed fare and takes only a minute or two.
 
 ## When to go and practical tips
 

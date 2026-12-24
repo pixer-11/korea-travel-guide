@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: el-chalten-el-chalten
-srcHash: 'd971bdb8388b'
+srcHash: '4596044729cb'
 title: 埃尔查尔滕旅行指南（4.8★）
 description: 埃尔查尔滕（El Chaltén）是阿根廷圣克鲁斯省的一座徒步小镇，主街为圣马丁大道（Avenida San Martín）。冰川国家公园内的菲茨罗伊峰和托雷峰徒步路线都从这里出发。小镇获评4.8★（2,447条评价），本文汇总游客评价、开放时间与实用贴士。
 quickAnswer: 埃尔查尔滕（El Chaltén）是阿根廷圣克鲁斯省的一座徒步小镇，坐落在圣马丁大道（Avenida San Martín）两侧。前往冰川国家公园的菲茨罗伊峰和托雷峰徒步，都要从这里起步。最佳季节是11月至次年3月，至少要留出两整天徒步。小镇位于埃尔卡拉法特（El Calafate）以北，走公路约需三小时。

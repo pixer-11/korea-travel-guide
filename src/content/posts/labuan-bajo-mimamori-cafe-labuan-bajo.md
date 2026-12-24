@@ -1,10 +1,6 @@
 ---
 title: 'MIMAMORI CAFE: Labuan Bajo Travel Guide'
-description: >-
-  Mimamori Cafe is a laid-back coffee shop on Jl. Soekarno Hatta in Labuan Bajo,
-  a short taxi or scooter ride from the harbor, worth a stop for a slow
-  breakfast, an espresso-based drink, and decent wifi before or after a Komodo
-  boat trip. 4.7★ (999 reviews) — what visitors say, hours, and tips.
+description: Mimamori Cafe is a laid-back coffee shop on Jl. Soekarno Hatta in Labuan Bajo, a short taxi or scooter ride from the harbor, worth a stop for a slow breakfast, an espresso-based drink, and decent wifi before or after a Komodo boat trip. 4.7★ (999 reviews). What visitors say, hours, and tips.
 country: Indonesia
 region: Labuan Bajo
 category: trendy
@@ -68,28 +64,15 @@ quickAnswer: >-
   snag a seat and enjoy it while it's still uncrowded.
 faq:
   - q: How do I get to Mimamori Cafe from the harbor or airport?
-    a: >-
-      It's on Jl. Soekarno Hatta, the main road linking the airport and harbor
-      area — a 10–15 minute taxi, ojek, or scooter ride from most points in
-      town.
+    a: It's on Jl. Soekarno Hatta, the main road linking the airport and harbor area — a 10–15 minute taxi, ojek, or scooter ride from most points in town.
   - q: What's the best time to visit to avoid crowds?
-    a: >-
-      Right at opening or during the 2–4pm lull, when most visitors are out on
-      Komodo National Park boat trips or gathered at harbor sunset spots.
+    a: Right at opening or during the 2–4pm lull, when most visitors are out on Komodo National Park boat trips or gathered at harbor sunset spots.
   - q: How long should I plan to stay?
-    a: >-
-      About an hour for coffee and a light bite; up to two hours if you're
-      working, waiting out midday heat, or having a full brunch.
-  - q: 'Can I pay by card, or should I bring cash?'
-    a: >-
-      Card and QRIS mobile payments are increasingly common in Labuan Bajo
-      cafes, but carry some rupiah cash as backup in case machines or
-      connectivity are down.
+    a: About an hour for coffee and a light bite; up to two hours if you're working, waiting out midday heat, or having a full brunch.
+  - q: Can I pay by card, or should I bring cash?
+    a: Card and QRIS mobile payments are increasingly common in Labuan Bajo cafes, but carry some rupiah cash as backup in case machines or connectivity are down.
   - q: Is it worth visiting before a Komodo National Park boat trip?
-    a: >-
-      Yes — its location on the main road makes it a convenient breakfast or
-      coffee stop before an early boat departure, or a calm spot to recharge
-      afterward.
+    a: Yes, its location on the main road makes it a convenient breakfast or coffee stop before an early boat departure, or a calm spot to recharge afterward.
 aiGenerated: true
 updatedDate: '2026-12-13'
 ---

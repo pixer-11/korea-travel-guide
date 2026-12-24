@@ -1,9 +1,6 @@
 ---
 title: 'HortPark: Tiong Bahru Travel Guide (4.5★)'
-description: >-
-  HortPark in Tiong Bahru is a free, 23-hectare gardening park just off
-  Alexandra Road, open daily from 6am to 11pm. 4.5★ (3,296 reviews) — what
-  visitors say, hours, and tips.
+description: HortPark in Tiong Bahru is a free, 23-hectare gardening park just off Alexandra Road, open daily from 6am to 11pm. 4.5★ (3,296 reviews). What visitors say, hours, and tips.
 country: Singapore
 region: Tiong Bahru
 category: attraction

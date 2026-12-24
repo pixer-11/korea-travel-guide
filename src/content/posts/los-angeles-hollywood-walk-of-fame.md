@@ -1,9 +1,6 @@
 ---
 title: 'Hollywood Walk of Fame: Los Angeles Travel Guide'
-description: >-
-  Walk Hollywood Boulevard between La Brea and Vine (with a detour down Vine to
-  Sunset) any time — it's open 24/7 — but go between 7am and 10am on weekdays or
-  7–9am on weekends to see the terrazzo stars without wading through crowds.
+description: Walk Hollywood Boulevard between La Brea and Vine (with a detour down Vine to Sunset) any time (it's open 24/7), but go between 7am and 10am on weekdays or 7–9am on weekends to see the terrazzo stars without wading through crowds.
 country: United States
 region: Los Angeles
 category: attraction
@@ -74,12 +71,7 @@ place:
 tags:
   - los angeles
   - top attraction
-quickAnswer: >-
-  Walk Hollywood Boulevard between La Brea and Vine (with a detour down Vine to
-  Sunset) any time — it's open 24/7 — but go between 7am and 10am on weekdays or
-  7–9am on weekends to see the terrazzo stars without wading through crowds.
-  Budget about 45–90 minutes, wear shoes you can scuff on concrete, and pair it
-  with the TCL Chinese Theatre forecourt and Dolby Theatre next door.
+quickAnswer: Walk Hollywood Boulevard between La Brea and Vine (with a detour down Vine to Sunset) any time (it's open 24/7), but go between 7am and 10am on weekdays or 7–9am on weekends to see the terrazzo stars without wading through crowds. Budget about 45–90 minutes, wear shoes you can scuff on concrete, and pair it with the TCL Chinese Theatre forecourt and Dolby Theatre next door.
 faq:
   - q: How long does it take to see the Hollywood Walk of Fame?
     a: >-

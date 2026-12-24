@@ -1,9 +1,6 @@
 ---
 title: 'MUSEUM 1: Busan Travel Guide (4.3★)'
-description: >-
-  MUSEUM 1 is a contemporary art and design space in Haeundae's Centum City,
-  best paired with a Shinsegae Centum City / BEXCO afternoon. 4.3★ (1,612
-  reviews) — what visitors say, hours, and tips.
+description: MUSEUM 1 is a contemporary art and design space in Haeundae's Centum City, best paired with a Shinsegae Centum City / BEXCO afternoon. 4.3★ (1,612 reviews). What visitors say, hours, and tips.
 country: South Korea
 region: Busan
 category: attraction
@@ -54,27 +51,15 @@ quickAnswer: >-
   Budget about 90 minutes to two hours to see the collection properly.
 faq:
   - q: How do I get to MUSEUM 1 without a car?
-    a: >-
-      Take Busan Metro Line 2 to Centum City Station; the underground concourse
-      connects directly to the Centum City complex, so you can walk there
-      indoors from the station.
+    a: Take Busan Metro Line 2 to Centum City Station; the underground concourse connects directly to the Centum City complex, so you can walk there indoors from the station.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekdays are calm across the whole 10am–7pm window. On weekends the museum
-      stays open until 8pm and is quietest in the morning or after 6pm — avoid
-      the noon-to-6pm stretch, when crowds peak.
+    a: Weekdays are calm across the whole 10am–7pm window. On weekends the museum stays open until 8pm and is quietest in the morning or after 6pm. Avoid the noon-to-6pm stretch, when crowds peak.
   - q: How long should I plan to spend there?
-    a: >-
-      Around 90 minutes to two hours is enough to see the current exhibitions
-      without rushing.
+    a: Around 90 minutes to two hours is enough to see the current exhibitions without rushing.
   - q: What's nearby if I want to make a half-day of it?
-    a: >-
-      Shinsegae Centum City Mall and BEXCO are both within walking distance, and
-      Haeundae Beach is a short metro or taxi ride away for dinner afterward.
+    a: Shinsegae Centum City Mall and BEXCO are both within walking distance, and Haeundae Beach is a short metro or taxi ride away for dinner afterward.
   - q: Is this a good rainy-day option in Busan?
-    a: >-
-      Yes — since it's accessible via underground metro concourse and connects
-      indoors to the mall, it's a solid choice when the weather turns.
+    a: Yes, since it's accessible via underground metro concourse and connects indoors to the mall, it's a solid choice when the weather turns.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-29'

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kaikoura-kaikoura-lookout
-srcHash: '20c0c6a7f14d'
+srcHash: '3940573befec'
 title: 'Kaikoura Lookout: guía de viaje (4.7★)'
 description: En la colina que domina Kaikōura, en el 274 de Scarborough Street (South Bay), se encuentra el mirador Kaikoura Lookout. Con una valoración de 4.7★ (628 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
 quickAnswer: El mirador Kaikoura Lookout se alza sobre la ciudad de Kaikōura, en el 274 de Scarborough Street, en South Bay. Desde un único punto se contemplan las dos bahías, la península de Kaikōura y la cordillera Seaward Kaikōura. Los fines de semana, la franja más tranquila es de 7am a 9am. Conviene evitar el tramo de 12pm a 11pm, que es cuando más gente acude.

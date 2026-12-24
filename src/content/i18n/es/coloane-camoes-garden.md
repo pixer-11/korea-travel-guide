@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: coloane-camoes-garden
-srcHash: 'd41b93513f4f'
+srcHash: 'b560ec302649'
 title: 'Jardín de Camões: guía de viaje de la península de Macao (4.2★)'
 description: 'En la península de Macao, junto a la Praça de Luís de Camões, se encuentra el Jardín de Camões, a unos 10 minutos a pie de las Ruinas de San Pablo. Valoración de 4.2★ (515 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: El Jardín de Camões se encuentra en la península de Macao, junto a la Praça de Luís de Camões, a unos 10 minutos a pie de las Ruinas de San Pablo. Abre todos los días de 6am a medianoche. Conviene ir temprano por la mañana, cuando la sombra es más fresca y se reúnen quienes acuden a hacer ejercicio. Reserve una hora para contemplar el busto de bronce de Camões y visitar también la vecina Casa Garden y el Antiguo Cementerio Protestante.

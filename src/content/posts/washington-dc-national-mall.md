@@ -69,33 +69,15 @@ quickAnswer: >-
   crowds and heat.
 faq:
   - q: How long does it take to see the whole National Mall?
-    a: >-
-      Walking end-to-end from the Capitol to the Lincoln Memorial covers about 2
-      miles; allow a half day just for the walk and monuments, or a full day if
-      you want to add one or two Smithsonian museums.
+    a: Walking end-to-end from the Capitol to the Lincoln Memorial covers about 2 miles; allow a half day just for the walk and monuments, or a full day if you want to add one or two Smithsonian museums.
   - q: What's the closest Metro station to the National Mall?
-    a: >-
-      Smithsonian station (Blue/Orange/Silver lines) puts you right in the
-      middle of the lawn; Foggy Bottom is closer for the Lincoln Memorial, and
-      Federal Triangle or Archives–Navy Memorial for the eastern museums.
+    a: Smithsonian station (Blue/Orange/Silver lines) puts you right in the middle of the lawn; Foggy Bottom is closer for the Lincoln Memorial, and Federal Triangle or Archives–Navy Memorial for the eastern museums.
   - q: Is the National Mall free to visit?
-    a: >-
-      Yes — the grounds, memorials, and all Smithsonian museums along it are
-      free. The only common exception is timed entry to the Washington
-      Monument's observation deck, also free but requiring a reserved ticket via
-      recreation.gov.
+    a: Yes, the grounds, memorials, and all Smithsonian museums along it are free. The only common exception is timed entry to the Washington Monument's observation deck, also free but requiring a reserved ticket via recreation.gov.
   - q: What's the best time of day or year to visit?
-    a: >-
-      Early morning or evening avoids both heat and crowds; the memorials are
-      lit and open 24 hours. Late March to early April brings cherry blossoms at
-      the Tidal Basin, while fall offers similar mild weather with smaller
-      crowds.
+    a: Early morning or evening avoids both heat and crowds; the memorials are lit and open 24 hours. Late March to early April brings cherry blossoms at the Tidal Basin, while fall offers similar mild weather with smaller crowds.
   - q: What else is nearby worth combining with a Mall visit?
-    a: >-
-      The Tidal Basin (cherry blossoms, MLK and FDR Memorials, Jefferson
-      Memorial) sits just south, and the Smithsonian museums lining the Mall's
-      edges — Natural History, American History, African American History and
-      Culture — can each easily fill a few extra hours.
+    a: The Tidal Basin (cherry blossoms, MLK and FDR Memorials, Jefferson Memorial) sits just south, and the Smithsonian museums lining the Mall's edges (Natural History, American History, African American History and Culture) can each easily fill a few extra hours.
 aiGenerated: true
 updatedDate: '2026-11-17'
 ---
@@ -104,7 +86,7 @@ updatedDate: '2026-11-17'
 
 Few public spaces pack in as much American history per square foot as the National Mall. Rated 4.8 by nearly 140,000 visitors, this is the ceremonial heart of Washington DC: a long, open lawn running roughly from the U.S. Capitol to the Lincoln Memorial, with the Washington Monument's 555-foot obelisk marking the center. Along the way you'll find memorials to Lincoln, FDR, Martin Luther King Jr., and the veterans of WWII and Vietnam, plus most of the free Smithsonian museums lining the sides.
 
-It's less a single "attraction" than an outdoor museum district — expect to walk a lot, and plan for at least half a day if you want to do it justice.
+It's less a single "attraction" than an outdoor museum district. Expect to walk a lot, and plan for at least half a day if you want to do it justice.
 
 ## Getting there
 

@@ -1,6 +1,6 @@
 ---
 title: "Prince's Island Park: Calgary Travel Guide (4.7★)"
-description: "Prince's Island Park is a car-free island in the Bow River on the northern edge of downtown Calgary, next to the Eau Claire neighbourhood, and you reach it on foot by pedestrian bridge. 4.7★ (9,121 reviews) — what visitors say, hours, and tips."
+description: Prince's Island Park is a car-free island in the Bow River on the northern edge of downtown Calgary, next to the Eau Claire neighbourhood, and you reach it on foot by pedestrian bridge. 4.7★ (9,121 reviews). What visitors say, hours, and tips.
 country: "Canada"
 region: "Calgary"
 category: "attraction"

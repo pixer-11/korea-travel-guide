@@ -1,6 +1,6 @@
 ---
 title: 'Fuglen Coffee Keyakidori: Fukuoka Travel Guide'
-description: 'Fuglen Coffee – Keyakidori in Fukuoka, Japan — a new/trending spot: what it is, where it is, and how to visit.'
+description: Fuglen Coffee's second Fukuoka outpost sits on a quiet backstreet near Keyakidori Avenue, in the leafy Chuo Ward district known for its boutiques and tree-lined promenade.
 country: Japan
 region: Fukuoka
 category: hidden-gem
@@ -15,7 +15,7 @@ faq:
   - q: Is this the same Fuglen as in Tokyo and Oslo?
     a: Yes, it's part of the same Oslo-founded specialty coffee brand that also operates in Tokyo, known for its day-café-to-night-bar format and mid-century Scandinavian interiors.
   - q: What are the opening hours?
-    a: Because this branch only opened in May 2026, hours aren't reliably documented yet — check Fuglen's official website or social channels shortly before you visit.
+    a: Because this branch only opened in May 2026, hours aren't reliably documented yet. Check Fuglen's official website or social channels shortly before you visit.
   - q: Do I need a reservation?
     a: It's not confirmed either way for this new location; for a small specialty café that turns into a bar at night, calling ahead for evening visits is a sensible precaution.
   - q: What else is nearby?

@@ -1,10 +1,6 @@
 ---
 title: 'Piazza del Plebiscito: Naples Travel Guide (4.7★)'
-description: >-
-  Piazza del Plebiscito is the largest square in Naples, set in the historic
-  centre between the Royal Palace and the domed Basilica of San Francesco di
-  Paola, a short walk from Municipio and Toledo stations on Metro Line 1. 4.7★
-  (92,038 reviews) — what visitors say, hours, and tips.
+description: Piazza del Plebiscito is the largest square in Naples, set in the historic centre between the Royal Palace and the domed Basilica of San Francesco di Paola, a short walk from Municipio and Toledo stations on Metro Line 1. 4.7★ (92,038 reviews). What visitors say, hours, and tips.
 country: Italy
 region: Naples
 category: hidden-gem

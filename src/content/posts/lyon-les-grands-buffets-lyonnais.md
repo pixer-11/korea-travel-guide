@@ -1,10 +1,6 @@
 ---
 title: 'Les Grands Buffets Lyonnais: Where to Eat in Lyon (4.3★)'
-description: >-
-  Les Grands Buffets Lyonnais, on Rue du Bœuf in Vieux Lyon, is a sprawling
-  all-you-can-eat spread of Lyonnais classics — charcuterie, quenelles, cheese,
-  roasts and desserts — at a set price. 4.3★ (5,825 reviews) — what visitors
-  say, hours, and tips.
+description: Les Grands Buffets Lyonnais, on Rue du Bœuf in Vieux Lyon, is a sprawling all-you-can-eat spread of Lyonnais classics (charcuterie, quenelles, cheese, roasts and desserts) at a set price. 4.3★ (5,825 reviews). What visitors say, hours, and tips.
 country: France
 region: Lyon
 category: restaurant
@@ -51,35 +47,18 @@ place:
 tags:
   - lyon
   - grill
-quickAnswer: >-
-  Les Grands Buffets Lyonnais, on Rue du Bœuf in Vieux Lyon, is a sprawling
-  all-you-can-eat spread of Lyonnais classics — charcuterie, quenelles, cheese,
-  roasts and desserts — at a set price. It's closed Monday and Tuesday, and open
-  for lunch and dinner Wednesday to Saturday, lunch-only on Sunday. Weekends run
-  busy from noon straight through to 10pm, so arrive right at opening for the
-  calmest seating.
+quickAnswer: Les Grands Buffets Lyonnais, on Rue du Bœuf in Vieux Lyon, is a sprawling all-you-can-eat spread of Lyonnais classics (charcuterie, quenelles, cheese, roasts and desserts) at a set price. It's closed Monday and Tuesday, and open for lunch and dinner Wednesday to Saturday, lunch-only on Sunday. Weekends run busy from noon straight through to 10pm, so arrive right at opening for the calmest seating.
 faq:
   - q: Do I need a reservation?
-    a: >-
-      It's strongly recommended, especially for weekend lunch or dinner. The
-      restaurant is well-known and fills up, particularly Friday through Sunday.
+    a: It's strongly recommended, especially for weekend lunch or dinner. The restaurant is well-known and fills up, particularly Friday through Sunday.
   - q: What are the opening hours?
-    a: >-
-      Wednesday to Saturday: noon–4pm and 7pm–midnight. Sunday: noon–4pm only.
-      Closed Monday and Tuesday.
+    a: 'Wednesday to Saturday: noon–4pm and 7pm–midnight. Sunday: noon–4pm only. Closed Monday and Tuesday.'
   - q: When is the quietest time to visit?
-    a: >-
-      Weekday lunch, or right at the noon/7pm opening, gives you the best shot
-      at avoiding a wait — weekends run busy from noon to 10pm.
+    a: Weekday lunch, or right at the noon/7pm opening, gives you the best shot at avoiding a wait. Weekends run busy from noon to 10pm.
   - q: How much does it cost?
-    a: >-
-      It sits in the mid-to-upper price range for Lyon dining (price level 3 of
-      4), a fixed buffet rate rather than à la carte — confirm current pricing
-      when booking.
+    a: It sits in the mid-to-upper price range for Lyon dining (price level 3 of 4), a fixed buffet rate rather than à la carte. Confirm current pricing when booking.
   - q: How do I get there without a car?
-    a: >-
-      Take metro Line D to Vieux Lyon–Cathédrale Saint-Jean station, then walk a
-      few minutes through the old town streets to Rue du Bœuf.
+    a: Take metro Line D to Vieux Lyon–Cathédrale Saint-Jean station, then walk a few minutes through the old town streets to Rue du Bœuf.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-14'

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cancun-interactive-aquarium-cancun
-srcHash: 'c58593878596'
+srcHash: 'c7e49808519d'
 title: 'Interactive Aquarium Cancún: guía de viaje de Cancún (4.3★)'
 description: 'En el centro comercial La Isla, en el km 12.5 del bulevar Kukulcán (Zona Hotelera de Cancún), se encuentra el Interactive Aquarium Cancún, que abre todos los días de 9:30am a 8pm. Con 4.3★ (8,169 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: El Interactive Aquarium Cancún se encuentra dentro del centro comercial La Isla, en el km 12.5 del bulevar Kukulcán, en plena Zona Hotelera de Cancún, y abre todos los días de 9:30am a 8pm. Para recorrer los acuarios y ver los espectáculos bastan una o dos horas; si reserva un programa dentro del agua, cuente con media jornada. Quien quiera ver las exhibiciones antes de que lleguen las familias debe presentarse justo a la apertura, a las 9:30am.

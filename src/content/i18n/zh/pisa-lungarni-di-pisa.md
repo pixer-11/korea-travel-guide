@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: pisa-lungarni-di-pisa
-srcHash: '3944e89dde55'
+srcHash: '3aea3b826ce9'
 title: 比萨阿诺河滨河大道（Lungarni di Pisa）旅行指南（4.7★）
 description: 比萨阿诺河滨河大道沿阿诺河两岸穿过比萨市中心，以中桥为中点，从比萨中央火车站步行约15分钟即到。综合评分4.7★（1,295条评价），这里汇总了游客评价、开放时间和实用建议。
 quickAnswer: 比萨阿诺河滨河大道（Lungarni di Pisa）是比萨市中心阿诺河两岸的沿河街道，中点是中桥（Ponte di Mezzo），从比萨中央火车站（Pisa Centrale）步行过来约需15分钟。这里全天开放，散步无需付费。据预测，周末下午5点到晚上11点人最多，所以最好挑工作日，从傍晚一直走到天黑。

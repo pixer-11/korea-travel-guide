@@ -1,9 +1,9 @@
 ---
 lang: zh
 slug: taipei-xiang-se
-srcHash: '308684de2ffb'
+srcHash: '66a1e0b19344'
 title: Xiang Se：台北旅行指南
-description: 台北新晋热门餐厅Xiang Se：它是一家怎样的餐厅、位于何处、如何前往，一文看懂。
+description: Xiang Se是一家当代料理餐厅，藏身于台北中正区的一条静谧街道。
 quickAnswer: Xiang Se是一家当代料理餐厅，藏身于台北中正区的一条静谧街道。主厨Steve Chiu曾在芝加哥的Alinea和墨尔本的Attica掌勺，在这里用欧式料理技法演绎台湾与客家食材。餐厅已入选2026台北餐厅周。这样规模的主厨餐厅可能随出餐安排调整营业时间，建议提前订位，出发前再确认一下最新营业时间。
 faq:
   - q: Xiang Se具体在哪里？

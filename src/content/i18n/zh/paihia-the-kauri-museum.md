@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: paihia-the-kauri-museum
-srcHash: 'b7941cc4ace6'
+srcHash: 'd6a048dabf45'
 title: 贝壳杉博物馆：派希亚旅行指南（4.8★）
 description: 贝壳杉博物馆其实不在派希亚。它位于凯帕拉地区马塔科赫（Matakohe）的5 Church Road，从岛屿湾往西南方向开车约两小时可到。博物馆评分4.8★（1,781条评价），本文汇总游客评价、开放时间和参观建议。
 quickAnswer: 贝壳杉博物馆其实不在派希亚。它位于凯帕拉地区马塔科赫的5 Church Road，从岛屿湾往西南方向开车约两小时可到。无论哪天，上午9点至10点和下午3点至5点人都最少。建议早点出发，赶在上午9点开门时入馆。馆内参观需要2–3小时。

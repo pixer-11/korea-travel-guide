@@ -1,6 +1,6 @@
 ---
 title: "Valley of the Five Lakes: Jasper Travel Guide (4.7★)"
-description: "Valley of the Five Lakes is a short, gently rolling loop hike just south of Jasper townsite on the Icefields Parkway (Highway 93). 4.7★ (114 reviews) — what visitors say, hours, and tips."
+description: Valley of the Five Lakes is a short, gently rolling loop hike just south of Jasper townsite on the Icefields Parkway (Highway 93). 4.7★ (114 reviews). What visitors say, hours, and tips.
 country: "Canada"
 region: "Jasper"
 category: "hidden-gem"

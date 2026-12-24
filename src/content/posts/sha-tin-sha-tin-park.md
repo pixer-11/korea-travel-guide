@@ -1,9 +1,6 @@
 ---
 title: 'Sha Tin Park: Travel Guide (4.2★)'
-description: >-
-  Sha Tin Park in Sha Tin, New Territories, is a riverside strip of gardens,
-  waterfalls and turtle ponds open daily from 6:30am to 11pm. 4.2★ (2,157
-  reviews) — what visitors say, hours, and tips.
+description: Sha Tin Park in Sha Tin, New Territories, is a riverside strip of gardens, waterfalls and turtle ponds open daily from 6:30am to 11pm. 4.2★ (2,157 reviews). What visitors say, hours, and tips.
 country: Hong Kong
 region: Sha Tin
 category: attraction

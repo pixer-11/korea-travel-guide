@@ -1,7 +1,7 @@
 ---
 lang: ja
 slug: monza-parrocchia-di-s-giovanni-battista-duomo-di-monza
-srcHash: '355544bddb4b'
+srcHash: 'f0fba0d659b3'
 title: モンツァ大聖堂(サン・ジョヴァンニ・バッティスタ教区教会)旅行ガイド
 description: 旧市街のドゥオモ広場に建つモンツァ大聖堂(Parrocchia di S. Giovanni Battista Duomo di Monza)は、ロンバルディアの鉄王冠を所蔵しています。モンツァ駅からは徒歩15分です。評価は4.7★(6,385件)。訪れた人の声や開館時間、見学のコツをまとめました。
 quickAnswer: モンツァ大聖堂(Parrocchia di S. Giovanni Battista Duomo di Monza)は、モンツァ旧市街のドゥオモ広場に建つ大聖堂です。モンツァ駅から歩いて15分ほどで、ロンバルディアの鉄王冠が納められていることで知られています。現在の開館時間は午前7:30〜12時と午後3時〜6時で、昼に一度閉まります。週末は午前9時〜12時と午後3時〜6時が特に混み合うため、土日に訪れるなら7:30の開門直後が比較的落ち着いています。

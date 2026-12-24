@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: whistler-peak-2-peak
-srcHash: 'b2a465f9d287'
+srcHash: '02cca8d3700f'
 title: 惠斯勒峰到峰缆车（Peak 2 Peak）旅行指南（4.8★）
 description: 峰到峰缆车（Peak 2 Peak）横跨加拿大不列颠哥伦比亚省惠斯勒村上空，把惠斯勒山和黑梳山连在一起。评分4.8★（3,982条评价），这里汇总了游客评价、开放时间和实用建议。
 quickAnswer: 峰到峰缆车（Peak 2 Peak）横跨加拿大不列颠哥伦比亚省惠斯勒村上空，把惠斯勒山和黑梳山连在一起。从圆屋小屋（Roundhouse Lodge）到朗德维小屋（Rendezvous Lodge），单程约11分钟。冬季凭缆车票即可乘坐，夏季则需购买观光票。上到起点还得另坐一段缆车，所以建议在山上预留半天到一整天。

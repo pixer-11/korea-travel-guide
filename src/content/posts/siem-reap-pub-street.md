@@ -1,9 +1,6 @@
 ---
 title: 'Pub Street: Siem Reap Travel Guide (4.4★)'
-description: >-
-  Pub Street in Siem Reap is the neon-lit strip of bars, clubs and pizzerias in
-  the Old Market (Psar Chas) quarter, open 24 hours every day. 4.4★ (7,681
-  reviews) — what visitors say, hours, and tips.
+description: Pub Street in Siem Reap is the neon-lit strip of bars, clubs and pizzerias in the Old Market (Psar Chas) quarter, open 24 hours every day. 4.4★ (7,681 reviews). What visitors say, hours, and tips.
 country: Cambodia
 region: Siem Reap
 category: attraction

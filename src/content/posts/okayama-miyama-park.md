@@ -1,9 +1,6 @@
 ---
 title: 'Miyama Park: Okayama Travel Guide (4.0★)'
-description: >-
-  Miyama Park is a large hillside park in Tai, Tamano, south of Okayama city,
-  with a duck pond, a playground and tree-lined walking paths. 4.0★ (1,600
-  reviews) — what visitors say, hours, and tips.
+description: Miyama Park is a large hillside park in Tai, Tamano, south of Okayama city, with a duck pond, a playground and tree-lined walking paths. 4.0★ (1,600 reviews). What visitors say, hours, and tips.
 country: Japan
 region: Okayama
 category: attraction

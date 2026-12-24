@@ -1,9 +1,6 @@
 ---
 title: 'Tin Hau Temple: Aberdeen Travel Guide (4.1★)'
-description: >-
-  Tin Hau Temple in Aberdeen sits on Aberdeen Main Road on Hong Kong Island's
-  south side, a short walk from the typhoon shelter and the wet market. 4.1★
-  (162 reviews) — what visitors say, hours, and tips.
+description: Tin Hau Temple in Aberdeen sits on Aberdeen Main Road on Hong Kong Island's south side, a short walk from the typhoon shelter and the wet market. 4.1★ (162 reviews). What visitors say, hours, and tips.
 country: Hong Kong
 region: Aberdeen
 category: attraction

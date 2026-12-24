@@ -1,6 +1,6 @@
 ---
 title: "Gergeti Tower: Stepantsminda Travel Guide (4.7★)"
-description: "Gergeti Tower is a medieval stone defensive tower in Gergeti village, across the Tergi (Terek) river from Stepantsminda in Georgia's Kazbegi area. 4.7★ (292 reviews) — what visitors say, hours, and tips."
+description: Gergeti Tower is a medieval stone defensive tower in Gergeti village, across the Tergi (Terek) river from Stepantsminda in Georgia's Kazbegi area. 4.7★ (292 reviews). What visitors say, hours, and tips.
 country: "Georgia"
 region: "Stepantsminda"
 category: "attraction"

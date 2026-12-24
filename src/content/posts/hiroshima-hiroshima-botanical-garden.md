@@ -1,9 +1,6 @@
 ---
 title: 'Hiroshima Botanical Garden: Travel Guide (4.2★)'
-description: >-
-  Hiroshima Botanical Garden in Saeki Ward is a large public garden built around
-  a tropical greenhouse, seasonal flower fields and an orchid collection. 4.2★
-  (1,830 reviews) — what visitors say, hours, and tips.
+description: Hiroshima Botanical Garden in Saeki Ward is a large public garden built around a tropical greenhouse, seasonal flower fields and an orchid collection. 4.2★ (1,830 reviews). What visitors say, hours, and tips.
 country: Japan
 region: Hiroshima
 category: attraction

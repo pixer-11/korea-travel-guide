@@ -1,6 +1,6 @@
 ---
 title: 'Restaurant by Anne-Sophie Pic at Fondation Cartier: Where to Eat in Paris'
-description: 'Restaurant by Anne-Sophie Pic at Fondation Cartier in Paris, France — a new/trending spot: what it is, where it is, and how to visit.'
+description: Anne-Sophie Pic (France's most decorated female chef, holder of multiple Michelin stars at Maison Pic in Valence) is opening a new restaurant inside the Fondation Cartier pour l'art contemporain's relocated home near the Louvre in central Paris in 2026.
 country: France
 region: Paris
 category: restaurant
@@ -9,7 +9,7 @@ gallery: []
 tags:
   - paris
   - new & trending
-quickAnswer: Anne-Sophie Pic — France's most decorated female chef, holder of multiple Michelin stars at Maison Pic in Valence — is opening a new restaurant inside the Fondation Cartier pour l'art contemporain's relocated home near the Louvre in central Paris in 2026. Details on hours, menu and reservations weren't public at the time of writing, so check the Fondation Cartier and Anne-Sophie Pic official channels before you plan a visit. Expect it to book up fast given her reputation and the building's profile.
+quickAnswer: Anne-Sophie Pic (France's most decorated female chef, holder of multiple Michelin stars at Maison Pic in Valence) is opening a new restaurant inside the Fondation Cartier pour l'art contemporain's relocated home near the Louvre in central Paris in 2026. Details on hours, menu and reservations weren't public at the time of writing, so check the Fondation Cartier and Anne-Sophie Pic official channels before you plan a visit. Expect it to book up fast given her reputation and the building's profile.
 faq:
   - q: Is the restaurant open yet?
     a: It's a 2026 opening inside the Fondation Cartier's new building in central Paris. Confirm current status and opening date on the Fondation Cartier or Anne-Sophie Pic's official channels before planning a visit.

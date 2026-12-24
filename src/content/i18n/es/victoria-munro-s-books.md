@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: victoria-munro-s-books
-srcHash: '02698978bf5f'
+srcHash: '64844a84c589'
 title: 'Munro''s Books: guía de viaje de Victoria (4.8★)'
 description: En pleno centro de Victoria, a poca distancia a pie al norte del puerto interior (Inner Harbour), la librería independiente Munro's Books ocupa un antiguo edificio bancario en 1108 Government St. Con una valoración de 4.8★ (1,854 reseñas), reunimos aquí opiniones de visitantes, horarios y consejos.
 quickAnswer: Munro's Books es una librería independiente del centro de Victoria que ocupa un antiguo edificio bancario en 1108 Government St, a pocos minutos a pie al norte del puerto interior (Inner Harbour). Jim y Alice Munro la fundaron en 1963. Actualmente abre todos los días a las 9:30am y los jueves y viernes cierra a las 7:30pm. Calcule entre 45 minutos y una hora de visita. Si quiere curiosear con holgura, llegue temprano o vaya un jueves o un viernes por la tarde.

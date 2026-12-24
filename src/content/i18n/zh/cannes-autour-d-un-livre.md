@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: cannes-autour-d-un-livre
-srcHash: 'dee415a27e73'
+srcHash: '0f5fcf6f1978'
 title: Autour d'un livre...：戛纳旅行指南（4.7★）
 description: Autour d'un livre...是戛纳市中心的一家独立书店，位于让·饶勒斯街17号（17 Rue Jean Jaures）。戛纳火车站就在同一条街上，书店往南隔一个街区便是昂蒂布街。评分4.7★（264条评价），本文汇总访客评价、营业时间和实用贴士。
 quickAnswer: Autour d'un livre...是戛纳市中心的一家独立书店，地址为让·饶勒斯街17号（17 Rue Jean Jaures）。戛纳火车站和它在同一条街上，往南隔一个街区就是昂蒂布街（Rue d'Antibes）。书店目前周二至周六营业，12:30至13:30午休；周一只开下午，周日店休。建议预留30–45分钟，逛完后往西步行，顺道去福维尔市场（Marché Forville）和絮凯老城（Le Suquet）走走。

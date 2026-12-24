@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: canberra-national-gallery-of-australia
-srcHash: '23f05cef06a3'
+srcHash: '5ce232394814'
 title: 澳大利亚国家美术馆：堪培拉旅行指南（4.6★）
 description: 澳大利亚国家美术馆位于堪培拉帕克斯区的 Parkes Place East，地处伯利·格里芬湖畔的议会三角区。评分4.6★（7,349条评价），游客口碑、开放时间与参观贴士一文读懂。
 quickAnswer: 澳大利亚国家美术馆坐落在堪培拉帕克斯区的 Parkes Place East，属于伯利·格里芬湖畔的议会三角区。馆内收藏澳大利亚本土及世界各地的艺术作品，原住民艺术收藏规模位居全球前列。常设展免费参观。无论哪天，人最少的时段通常是下午4点至5点；周末中午12点至下午4点最为拥挤，最好避开。

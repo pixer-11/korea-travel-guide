@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: makati-city-john-legend-an-evening-of-songs-stories
-srcHash: '168f213927b6'
+srcHash: '780b0d058ec9'
 title: 존 레전드 ‘노래와 이야기의 밤’ 마카티 공연 총정리
 description: 존 레전드의 ‘노래와 이야기의 밤(An Evening of Songs & Stories)’은 2026년 9월 3~4일 마카티시 프로시니엄 극장 일정이었습니다. 피아노를 중심으로 한 좌석제 공연이었습니다.
 quickAnswer: 존 레전드의 월드 투어 ‘노래와 이야기의 밤(An Evening of Songs & Stories)’은 가까운 거리에서 관객과 호흡하는 공연입니다. 마카티시(Makati City) 프로시니엄 극장(Proscenium Theater)에서 이틀 동안 무대에 오르는 일정이었고, 날짜는 2026년 9월 3~4일이었습니다. 스타디움급 볼거리를 내세우기보다 담백한 피아노 연주와 이야기를 중심으로 꾸민 좌석제 극장 공연이었습니다. 그래서 일반적인 아레나 콘서트보다 공간이 작고 분위기도 한층 격식 있었습니다. 정확한 공연 시간과 입장 시간은 투어 발표 내용에 포함되지 않았습니다.

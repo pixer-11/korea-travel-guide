@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: chiang-mai-three-kings-monument
-srcHash: 'a703f66b998a'
+srcHash: '5ffc4161127f'
 title: 'Monumento de los Tres Reyes: guía de viaje de Chiang Mai (4.3★)'
 description: 'El Monumento de los Tres Reyes se alza en la calle Prapokklao, en el centro del Casco Antiguo de Chiang Mai, frente al Centro de Artes y Cultura de Chiang Mai. 4.3★ (9.053 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: El Monumento de los Tres Reyes se alza en la calle Prapokklao, en el centro del Casco Antiguo de Chiang Mai, frente al Centro de Artes y Cultura de Chiang Mai. La entrada es gratuita, permanece abierto las 24 horas y la visita dura unos 15 minutos, o una hora si se añade el museo que hay detrás. Los fines de semana de 15:00 a 23:00 h son el momento de mayor afluencia, así que conviene ir entre semana o un fin de semana por la mañana.

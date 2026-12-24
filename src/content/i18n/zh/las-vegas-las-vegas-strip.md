@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: las-vegas-las-vegas-strip
-srcHash: 'fd9a67e0f2be'
+srcHash: '08d1c9203d40'
 title: 拉斯维加斯大道：旅行指南
 description: 拉斯维加斯大道（Las Vegas Strip）是拉斯维加斯大道南段（Las Vegas Boulevard South）中长4.2英里的一段，位于曼德勒海湾（Mandalay Bay）与撒哈拉/太空针塔（Sahara/Stratosphere）区域之间，汇集了这座城市最大的赌场度假村、演出，以及百乐宫喷泉（Bellagio Fountains）和弗里蒙特式霓虹灯这样的免费奇观。
 quickAnswer: 拉斯维加斯大道（Las Vegas Strip）是拉斯维加斯大道南段（Las Vegas Boulevard South）中长4.2英里的一段，位于曼德勒海湾（Mandalay Bay）与撒哈拉/太空针塔（Sahara/Stratosphere）区域之间，汇集了这座城市最大的赌场度假村、演出，以及百乐宫喷泉（Bellagio Fountains）和弗里蒙特式霓虹灯这样的免费奇观。建议分段步行，而不是从头走到尾，长距离移动可以搭乘单轨列车或网约车，并尽量安排在傍晚出行，此时灯光和人潮都达到高峰。安排两到四天时间，就足以游览主要度假村、看一场演出，再体验几个免费景点，不必太赶。
@@ -15,7 +15,7 @@ faq:
   - q: 最近的机场是哪一个，从那里怎么去大道？
     a: 哈里·里德国际机场（Harry Reid International Airport，LAS）距离大道南端曼德勒海湾（Mandalay Bay）附近约10-15分钟车程，可乘坐出租车、网约车，出租车、网约车和班车服务都可在路边搭乘。
   - q: 大道和弗里蒙特街是同一个地方吗？
-    a: 不是——弗里蒙特街体验区（Fremont Street Experience）位于拉斯维加斯市中心（Downtown Las Vegas），在大道以北约4-5英里处，那里是一个更古老、更紧凑的霓虹灯篷区，氛围也不同。这需要专门安排一趟行程，而不是从大道步行可及。
+    a: 不是，弗里蒙特街体验区（Fremont Street Experience）位于拉斯维加斯市中心（Downtown Las Vegas），在大道以北约4-5英里处，那里是一个更古老、更紧凑的霓虹灯篷区，氛围也不同。这需要专门安排一趟行程，而不是从大道步行可及。
 ---
 
 ## 为什么要去

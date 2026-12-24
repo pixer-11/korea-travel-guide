@@ -1,6 +1,6 @@
 ---
 title: "360 The Restaurant at the CN Tower: Toronto Travel Guide"
-description: "360 The Restaurant at the CN Tower is a revolving restaurant 350 metres above downtown Toronto, at 290 Bremner Blvd next to Union Station. 4.1★ (9,022 reviews) — what visitors say, hours, and tips."
+description: 360 The Restaurant at the CN Tower is a revolving restaurant 350 metres above downtown Toronto, at 290 Bremner Blvd next to Union Station. 4.1★ (9,022 reviews). What visitors say, hours, and tips.
 country: "Canada"
 region: "Toronto"
 category: "attraction"

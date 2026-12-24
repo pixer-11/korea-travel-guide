@@ -1,6 +1,6 @@
 ---
 title: "Monumen Bambu Runcing: Surabaya Travel Guide (4.7★)"
-description: "Monumen Bambu Runcing stands on Jalan Panglima Sudirman in Surabaya's central Genteng district: a cluster of giant concrete bamboo spears set among a fountain and flower beds. 4.7★ (6,195 reviews) — what visitors say, hours, and tips."
+description: 'Monumen Bambu Runcing stands on Jalan Panglima Sudirman in Surabaya''s central Genteng district: a cluster of giant concrete bamboo spears set among a fountain and flower beds. 4.7★ (6,195 reviews). What visitors say, hours, and tips.'
 country: "Indonesia"
 region: "Surabaya"
 category: "attraction"

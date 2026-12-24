@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: sukhothai-wat-si-chum
-srcHash: 'a05b24bde30a'
+srcHash: 'b70b197abfd5'
 title: 'Wat Si Chum: guía de viaje de Sukhothai (4,8★)'
 description: 'Wat Si Chum se encuentra en la zona exterior del Parque Histórico de Sukhothai, al noroeste de la ciudad amurallada, y abre todos los días de 7:30 a 17:00. 4,8★ (5.347 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: Wat Si Chum se encuentra en la zona exterior del Parque Histórico de Sukhothai, al noroeste de la ciudad amurallada, y abre todos los días de 7:30 a 17:00. La razón para visitarlo es el Buda sentado de 15 metros, Phra Achana, encajado dentro de un mondop de piedra sin techo, con una estrecha ranura que permite ver su rostro desde afuera. Como es una parada muy popular dentro del circuito norte del parque, conviene ir a primera hora de la mañana o al final de la tarde para evitar la aglomeración de grupos turísticos al mediodía.

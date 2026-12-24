@@ -1,10 +1,6 @@
 ---
 title: 'Ulster Museum: Belfast Travel Guide (4.7★)'
-description: >-
-  The Ulster Museum sits inside Botanic Gardens in south Belfast, a ten-minute
-  walk from Botanic railway station, and covers Irish art, natural history and
-  the story of Northern Ireland. 4.7★ (5,950 reviews) — what visitors say,
-  hours, and tips.
+description: The Ulster Museum sits inside Botanic Gardens in south Belfast, a ten-minute walk from Botanic railway station, and covers Irish art, natural history and the story of Northern Ireland. 4.7★ (5,950 reviews). What visitors say, hours, and tips.
 country: United Kingdom
 region: Belfast
 category: attraction

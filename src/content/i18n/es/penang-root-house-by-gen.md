@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: penang-root-house-by-gen
-srcHash: 'f019522311fe'
+srcHash: 'ea9638d274a7'
 title: Root House by Gēn en Penang
 description: 'Root House by Gēn en Penang, Malasia: un local nuevo y muy comentado. Qué es, dónde está y cómo visitarlo.'
 quickAnswer: Root House by Gēn es un refinado restaurante de cocina chino-malaya instalado dentro del restaurado 1926 Heritage Hotel, en George Town, Penang, y está a cargo del equipo detrás del aclamado restaurante Gēn. La mejor manera de conocerlo es con una cena tranquila que permita apreciar tanto la arquitectura patrimonial como la cocina moderna; y como se trata de un concepto recién inaugurado y muy comentado, conviene reservar con antelación y confirmar el horario vigente antes de ir.

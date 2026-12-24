@@ -47,28 +47,15 @@ quickAnswer: >-
   stretches of shoreline to yourself.
 faq:
   - q: How do I get to Taiping Lake Garden?
-    a: >-
-      It's on the edge of Taiping town, walkable from the old shophouse area and
-      clock tower, or a short taxi ride from the bus terminal. There's no fixed
-      entrance — you can enter from several points around the park's edge.
+    a: It's on the edge of Taiping town, walkable from the old shophouse area and clock tower, or a short taxi ride from the bus terminal. There's no fixed entrance. You can enter from several points around the park's edge.
   - q: Is there an entrance fee?
-    a: >-
-      No, the garden is free and open to the public year-round, as it's threaded
-      through with public roads and paths rather than gated off.
+    a: No, the garden is free and open to the public year-round, as it's threaded through with public roads and paths rather than gated off.
   - q: How long should I spend here?
-    a: >-
-      Plan on 1.5–2 hours for the main lakeside loop and bridges, longer if you
-      continue into adjoining Taiping Zoo.
+    a: Plan on 1.5–2 hours for the main lakeside loop and bridges, longer if you continue into adjoining Taiping Zoo.
   - q: When is the best time to visit?
-    a: >-
-      Early morning (around 7–9am) or late afternoon (after 4pm) for cooler
-      temperatures, better light, and more active birdlife. Midday sun and
-      sudden rain are the main things to plan around.
+    a: Early morning (around 7–9am) or late afternoon (after 4pm) for cooler temperatures, better light, and more active birdlife. Midday sun and sudden rain are the main things to plan around.
   - q: Is it crowded?
-    a: >-
-      It's genuinely under-the-radar and rarely busy, though weekend mornings
-      see local families arrive for picnics. Weekdays are the quietest time to
-      visit.
+    a: It's genuinely under-the-radar and rarely busy, though weekend mornings see local families arrive for picnics. Weekdays are the quietest time to visit.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-24'

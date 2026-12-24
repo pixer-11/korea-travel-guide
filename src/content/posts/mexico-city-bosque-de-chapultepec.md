@@ -1,9 +1,6 @@
 ---
 title: 'Bosque de Chapultepec: Mexico City Travel Guide (4.7★)'
-description: >-
-  Bosque de Chapultepec is a 686-hectare forest park in Mexico City's Miguel
-  Hidalgo borough, open Tuesday to Sunday from 5am to 6pm and closed on Mondays.
-  4.7★ (268,313 reviews) — what visitors say, hours, and tips.
+description: Bosque de Chapultepec is a 686-hectare forest park in Mexico City's Miguel Hidalgo borough, open Tuesday to Sunday from 5am to 6pm and closed on Mondays. 4.7★ (268,313 reviews). What visitors say, hours, and tips.
 country: Mexico
 region: Mexico City
 category: attraction

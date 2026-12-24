@@ -70,26 +70,15 @@ quickAnswer: >-
   Kowloon.
 faq:
   - q: How do I get to North Point Promenade by MTR?
-    a: >-
-      Take North Point Station on the Island Line or Tseung Kwan O Line, then
-      walk toward the ferry pier or Wan Fu Street — it's about five to ten
-      minutes to the water.
+    a: Take North Point Station on the Island Line or Tseung Kwan O Line, then walk toward the ferry pier or Wan Fu Street. It's about five to ten minutes to the water.
   - q: Is there an entrance fee?
-    a: >-
-      No. It's a free public waterfront walkway with open access 24 hours a day,
-      every day.
+    a: No. It's a free public waterfront walkway with open access 24 hours a day, every day.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekday mornings or weeknights are calmest. Weekends from 8am to 10pm are
-      the busiest window, so avoid that stretch if you want space to yourself.
+    a: Weekday mornings or weeknights are calmest. Weekends from 8am to 10pm are the busiest window, so avoid that stretch if you want space to yourself.
   - q: How long should I plan to spend there?
-    a: >-
-      Most visitors spend 30–45 minutes walking and taking in the view, longer
-      if you continue on toward Quarry Bay or stop to watch the harbour traffic.
+    a: Most visitors spend 30–45 minutes walking and taking in the view, longer if you continue on toward Quarry Bay or stop to watch the harbour traffic.
   - q: Is it worth combining with other North Point sights?
-    a: >-
-      Yes — pair it with the North Point wet market, local cha chaan tengs, or a
-      tram ride along King's Road for a fuller sense of the neighbourhood.
+    a: Yes, pair it with the North Point wet market, local cha chaan tengs, or a tram ride along King's Road for a fuller sense of the neighbourhood.
 aiGenerated: true
 draft: false
 updatedDate: '2026-09-27'

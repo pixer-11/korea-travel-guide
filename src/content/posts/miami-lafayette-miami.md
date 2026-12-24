@@ -51,28 +51,15 @@ quickAnswer: >-
   one.
 faq:
   - q: How do I get to Lafayette Miami without a car?
-    a: >-
-      There's no direct Metrorail or Metromover stop nearby, so a rideshare or
-      taxi from Brickell or downtown (about 5-10 minutes) is the most practical
-      option.
+    a: There's no direct Metrorail or Metromover stop nearby, so a rideshare or taxi from Brickell or downtown (about 5-10 minutes) is the most practical option.
   - q: Is Lafayette expensive?
-    a: >-
-      It sits in the mid-range bracket typical of a serious neighborhood
-      restaurant — not cheap, but well below Brickell's flashiest fine-dining
-      prices. Confirm current menu prices directly, as they can change.
+    a: It sits in the mid-range bracket typical of a serious neighborhood restaurant, not cheap, but well below Brickell's flashiest fine-dining prices. Confirm current menu prices directly, as they can change.
   - q: Do I need a reservation?
-    a: >-
-      Given its 4.9 rating from 800+ reviews, it's built a loyal following, so
-      booking ahead for weekend dinners is wise even though it's not a
-      mainstream tourist stop.
+    a: Given its 4.9 rating from 800+ reviews, it's built a loyal following, so booking ahead for weekend dinners is wise even though it's not a mainstream tourist stop.
   - q: What's the best time to visit to avoid a wait?
-    a: >-
-      Early evening on a weeknight, before Brickell's after-work crowd arrives,
-      is typically your calmest option. Weekend dinners are the busiest.
+    a: Early evening on a weeknight, before Brickell's after-work crowd arrives, is typically your calmest option. Weekend dinners are the busiest.
   - q: What's nearby if I want to make an evening of it?
-    a: >-
-      The Miami River and Brickell's riverfront paths are a short walk or drive
-      away, along with bars and lounges around South Miami Avenue.
+    a: The Miami River and Brickell's riverfront paths are a short walk or drive away, along with bars and lounges around South Miami Avenue.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-17'

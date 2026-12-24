@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: takamatsu-takamatsu-castle-park
-srcHash: '95d96553fe65'
+srcHash: '5adf1274a53a'
 title: 'Parque del Castillo de Takamatsu: guía de viaje (4.0★)'
 description: 'Junto a la estación Kotoden Takamatsu-Chikko, en pleno centro de Takamatsu y a unos cinco minutos a pie de la estación JR de Takamatsu, se encuentra el Parque del Castillo de Takamatsu. 4.0★ (4,130 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: El Parque del Castillo de Takamatsu está en el centro de la ciudad, pegado a la estación Kotoden Takamatsu-Chikko y a unos cinco minutos a pie de la estación JR de Takamatsu. En él se conservan las murallas de piedra, las torretas y el foso de agua de mar de un castillo terminado en 1590. Abre todos los días a las 7 a. m., y las horas más tranquilas van de las 7 a. m. a las 9 a. m. Conviene evitar las tardes de fin de semana, porque hay mucha gente desde las 10 a. m. hasta el cierre.

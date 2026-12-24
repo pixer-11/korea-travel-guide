@@ -1,9 +1,6 @@
 ---
 title: 'Ripley''s Believe It or Not!: Niagara Falls Travel Guide'
-description: >-
-  Ripley's Believe It or Not! sits at 4960 Clifton Hill, Niagara Falls, on the
-  tourist strip a short walk uphill from the river and the Falls. 4.4★ (3,312
-  reviews) — what visitors say, hours, and tips.
+description: Ripley's Believe It or Not! sits at 4960 Clifton Hill, Niagara Falls, on the tourist strip a short walk uphill from the river and the Falls. 4.4★ (3,312 reviews). What visitors say, hours, and tips.
 country: Canada
 region: Niagara Falls
 category: attraction

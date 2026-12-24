@@ -1,6 +1,6 @@
 ---
 title: "The Collective Markets: Brisbane Travel Guide (4.2★)"
-description: "The Collective Markets runs on Little Stanley Street in South Bank, South Brisbane, selling locally made crafts, jewellery, art, homewares and clothing on Friday 5–9pm, Saturday 10am–9pm and Sunday 9am–4pm. 4.2★ (1,270 reviews) — what visitors say, hours, and tips."
+description: The Collective Markets runs on Little Stanley Street in South Bank, South Brisbane, selling locally made crafts, jewellery, art, homewares and clothing on Friday 5–9pm, Saturday 10am–9pm and Sunday 9am–4pm. 4.2★ (1,270 reviews). What visitors say, hours, and tips.
 country: "Australia"
 region: "Brisbane"
 category: "hidden-gem"

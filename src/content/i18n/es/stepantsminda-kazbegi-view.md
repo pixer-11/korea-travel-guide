@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: stepantsminda-kazbegi-view
-srcHash: '393862ce5632'
+srcHash: '98f974fa7e0d'
 title: 'Kazbegi View: guía de viaje de Stepantsminda (4.3★)'
 description: 'En una calle sin nombre de Stepantsminda, la localidad de montaña georgiana a los pies del monte Kazbek y de la iglesia de la Trinidad de Gergeti, se encuentra Kazbegi View, un alojamiento pequeño y tranquilo. Valoración de 4.3★ (264 reseñas): opiniones de los visitantes, horario y consejos.'
 quickAnswer: 'En una calle sin nombre de Stepantsminda, la localidad de montaña georgiana a los pies del monte Kazbek y de la iglesia de la Trinidad de Gergeti, se encuentra Kazbegi View, un alojamiento pequeño y tranquilo. Lo ideal es usarlo como campamento base: suba a Gergeti a primera hora, ya sea a pie o en todoterreno 4x4, y consulte el estado de la carretera del paso de Jvari antes de salir de Tiflis.'

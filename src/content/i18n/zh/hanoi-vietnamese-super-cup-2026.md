@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: hanoi-vietnamese-super-cup-2026
-srcHash: '2af133ce7bfb'
+srcHash: '207a82741a16'
 title: 2026年越南超级杯观赛指南（河内）
 description: 2026年越南超级杯由越南足球甲级联赛（V.League 1）冠军对阵越南杯冠军，比赛日期为2026年8月30日，地点为河内市中心的行队体育场。
 quickAnswer: 2026年越南超级杯由越南足球甲级联赛（V.League 1）冠军迎战越南杯冠军，日程为2026年8月30日，比赛地点是河内市中心的行队体育场（Hàng Đẫy Stadium）。

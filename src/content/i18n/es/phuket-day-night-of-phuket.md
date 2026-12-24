@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: phuket-day-night-of-phuket
-srcHash: 'f61e2de9e450'
+srcHash: '9f8a74ae3eef'
 title: 'Day & Night Of Phuket: dónde comer'
 description: Day & Night Of Phuket es un restaurante tailandés informal y de mucho movimiento en Talat Yai, el casco antiguo de Phuket (Phuket Old Town), conocido sobre todo por sus platos del sur de Tailandia y de mariscos a precios moderados para la ciudad (nivel de precio 2 de Google).
 quickAnswer: Day & Night Of Phuket es un restaurante tailandés informal y de mucho movimiento en Talat Yai, el casco antiguo de Phuket, conocido sobre todo por sus platos del sur de Tailandia y de mariscos a precios moderados para la ciudad (nivel de precio 2 de Google). Con una calificación de 4.7 basada en más de 4,700 reseñas, es una opción confiable tanto para un almuerzo rápido después de recorrer las casas-tienda sino-portuguesas como para una cena más tranquila antes de acercarse al mercado nocturno. Conviene ir a media tarde-noche (entre las 5:30 y las 6:30 pm) para evitar la hora pico de la cena y aprovechar todavía la luz del día en las coloridas calles del casco antiguo.

@@ -1,6 +1,6 @@
 ---
 title: 'Illum: Shanghai Travel Guide'
-description: 'Illum in Shanghai, China — a new/trending spot: what it is, where it is, and how to visit.'
+description: Illum is one of the new underground clubs in the C-Park mall basement in Changning District, part of a fresh cluster of livehouses and dancefloors.
 country: China
 region: Shanghai
 category: trendy
@@ -9,16 +9,16 @@ gallery: []
 tags:
   - shanghai
   - new & trending
-quickAnswer: Illum is one of the new underground clubs in the C-Park mall basement in Changning District, part of a fresh cluster of livehouses and dancefloors (alongside Specters, Reactor and Sympathy Angel) that opened in early 2026 and has quickly become a magnet for Shanghai's young rave, punk and fashion crowd. Go late — this scene doesn't wake up until well after dinner — and confirm opening hours and any ticket or reservation system before you head out, since details are still shifting as the venues bed in.
+quickAnswer: Illum is one of the new underground clubs in the C-Park mall basement in Changning District, part of a fresh cluster of livehouses and dancefloors (alongside Specters, Reactor and Sympathy Angel) that opened in early 2026 and has quickly become a magnet for Shanghai's young rave, punk and fashion crowd. Go late (this scene doesn't wake up until well after dinner) and confirm opening hours and any ticket or reservation system before you head out, since details are still shifting as the venues bed in.
 faq:
   - q: Where exactly is Illum located?
     a: It's in the basement level of C-Park mall in Changning District, Shanghai, alongside fellow new venues Specters, Reactor and Sympathy Angel.
   - q: What time should I go?
     a: This is a late-night scene — basement clubs and livehouses of this kind typically don't fill up until after 10pm, with the peak stretching past midnight. Confirm the specific night's hours before heading out since the venue is still new.
   - q: Do I need a reservation or ticket?
-    a: Policies for entry, cover charges and any reservation system aren't yet firmly established since the venue only opened in early 2026 — check Illum's own social channels or the C-Park directory shortly before your visit.
+    a: Policies for entry, cover charges and any reservation system aren't yet firmly established since the venue only opened in early 2026. Check Illum's own social channels or the C-Park directory shortly before your visit.
   - q: Can I visit multiple clubs in one night?
-    a: Yes — that's part of the draw. Illum sits just steps from Specters, Reactor and Sympathy Angel in the same basement complex, so a crawl between venues in one night is easy and common.
+    a: Yes, that's part of the draw. Illum sits just steps from Specters, Reactor and Sympathy Angel in the same basement complex, so a crawl between venues in one night is easy and common.
   - q: How do I get to C-Park mall?
     a: Use a ride-hailing app or maps app to navigate directly to the mall's address in Changning District, since it's off the typical tourist route and the basement entrances have minimal street-level signage.
 aiGenerated: true

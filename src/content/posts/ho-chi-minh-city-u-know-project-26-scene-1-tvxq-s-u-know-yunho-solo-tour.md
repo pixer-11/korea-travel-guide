@@ -56,7 +56,7 @@ From District 1 or 3, the trip takes 30–45 minutes depending on traffic, more 
 
 ## Tickets, doors and what to expect
 
-Concert-day logistics — gate times, seating charts, bag policies — were not part of the initial announcement, and pricing for tours like this is usually settled only around the on-sale date. Arena K-pop shows in Southeast Asia generally mix standing/GA floor sections with numbered seating, merchandise booths often open hours before doors, and queues for both merch and entry are long.
+Concert-day logistics (gate times, seating charts, bag policies) were not part of the initial announcement, and pricing for tours like this is usually settled only around the on-sale date. Arena K-pop shows in Southeast Asia generally mix standing/GA floor sections with numbered seating, merchandise booths often open hours before doors, and queues for both merch and entry are long.
 
 Tickets for shows like this are issued as physical or mobile tickets by the official seller. Resale tickets bought outside authorized channels are a known risk at Vietnamese K-pop shows, where counterfeit or duplicated QR codes have burned fans before.
 

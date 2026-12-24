@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cozumel-margaritaville-cozumel
-srcHash: '12fe30398dbd'
+srcHash: 'b429f5569f8b'
 title: 'Margaritaville: dónde comer en Cozumel (4.4★)'
 description: Restaurante de estilo estadounidense situado en el km 4.5 de la Carretera Costera Sur, en la zona de terminales de cruceros al sur del centro de San Miguel. Con 4.4★ en 2,173 reseñas, le contamos qué opinan los visitantes, sus horarios y algunos consejos.
 quickAnswer: Margaritaville Cozumel es un restaurante de estilo estadounidense que se encuentra en el km 4.5 de la Carretera Costera Sur, dentro de la zona de terminales de cruceros, al sur del centro de San Miguel. Abre todos los días de 9am a 6pm, salvo los viernes, cuando cierra a las 8pm. Entre semana, el momento más tranquilo va de las 4pm hasta el cierre, y los fines de semana hay poca gente durante todo el día.

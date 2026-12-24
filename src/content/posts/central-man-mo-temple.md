@@ -1,10 +1,6 @@
 ---
 title: 'Man Mo Temple: Sheung Wan Travel Guide (4.3★)'
-description: >-
-  Man Mo Temple on Hollywood Road in Sheung Wan is open daily 8am–6pm, and the
-  calmest visit is right at opening on a weekend (8–9am) or really any weekday
-  hour, since crowds build fast between 11am and 4pm on Saturdays and Sundays.
-  4.3★ (7,314 reviews) — what visitors say, hours, and tips.
+description: Man Mo Temple on Hollywood Road in Sheung Wan is open daily 8am–6pm, and the calmest visit is right at opening on a weekend (8–9am) or really any weekday hour, since crowds build fast between 11am and 4pm on Saturdays and Sundays. 4.3★ (7,314 reviews). What visitors say, hours, and tips.
 country: Hong Kong
 region: Sheung Wan
 category: attraction

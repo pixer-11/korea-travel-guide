@@ -32,11 +32,11 @@ Desde la estación de tren, cruza el río Chao Phraya en un breve trayecto en fe
 
 ## Qué ver
 
-- **Wat Mahathat** — el rincón más fotografiado del parque, hogar de la cabeza de Buda de arenisca famosamente enredada entre las raíces de un árbol baniano (banyan). Llega temprano para fotografiarla sin una multitud de trípodes alrededor.
-- **Wat Ratchaburana** — justo enfrente de Wat Mahathat, destacado por su empinado prang (torre) de estilo jemer, que se puede subir, y sus murales en la cripta.
-- **Wat Phra Si Sanphet** — que formó parte de los terrenos del palacio real, sus tres icónicos chedis en forma de campana alineados son la silueta más reconocible de Ayutthaya, a menudo comparada con Wat Arun en Bangkok por su influencia estilística.
-- **Wat Phra Ram** y **Wat Chaiwatthanaram** — este último se encuentra justo fuera de la isla principal, al otro lado del río, y resulta especialmente impresionante al atardecer, con su prang central de inspiración de Angkor reflejado en el agua.
-- **Wihan Phra Mongkhon Bophit** — alberga una de las imágenes de Buda de bronce más grandes de Tailandia, un lugar de culto activo junto a las ruinas.
+- **Wat Mahathat**: el rincón más fotografiado del parque, hogar de la cabeza de Buda de arenisca famosamente enredada entre las raíces de un árbol baniano (banyan). Llega temprano para fotografiarla sin una multitud de trípodes alrededor.
+- **Wat Ratchaburana**: justo enfrente de Wat Mahathat, destacado por su empinado prang (torre) de estilo jemer, que se puede subir, y sus murales en la cripta.
+- **Wat Phra Si Sanphet**: que formó parte de los terrenos del palacio real, sus tres icónicos chedis en forma de campana alineados son la silueta más reconocible de Ayutthaya, a menudo comparada con Wat Arun en Bangkok por su influencia estilística.
+- **Wat Phra Ram** y **Wat Chaiwatthanaram**: este último se encuentra justo fuera de la isla principal, al otro lado del río, y resulta especialmente impresionante al atardecer, con su prang central de inspiración de Angkor reflejado en el agua.
+- **Wihan Phra Mongkhon Bophit**: alberga una de las imágenes de Buda de bronce más grandes de Tailandia, un lugar de culto activo junto a las ruinas.
 
 Destina al menos medio día para recorrer el conjunto principal (Mahathat, Ratchaburana, Phra Si Sanphet), y un día completo si sumas Chaiwatthanaram y los templos junto al río.
 

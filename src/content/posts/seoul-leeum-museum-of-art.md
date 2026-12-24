@@ -1,6 +1,6 @@
 ---
 title: "Leeum Museum of Art: Seoul Travel Guide (4.6★)"
-description: "Leeum Museum of Art sits on a quiet slope in Itaewon, Yongsan District, split across three connected buildings designed by Mario Botta, Jean Nouvel and Rem Koolhaas. 4.6★ (3,177 reviews) — what visitors say, hours, and tips."
+description: Leeum Museum of Art sits on a quiet slope in Itaewon, Yongsan District, split across three connected buildings designed by Mario Botta, Jean Nouvel and Rem Koolhaas. 4.6★ (3,177 reviews). What visitors say, hours, and tips.
 country: "South Korea"
 region: "Seoul"
 category: "attraction"

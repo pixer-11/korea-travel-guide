@@ -1,10 +1,6 @@
 ---
 title: 'Alishan Forest Railway Garage Park: Chiayi Travel Guide (4.3★)'
-description: >-
-  This is the historic rail yard beside Chiayi Station (East District), not the
-  mountain resort of Alishan itself — a green, walkable park of retired steam
-  and diesel locomotives, freight cars and old repair sheds. 4.3★ (8,707
-  reviews) — what visitors say, hours, and tips.
+description: This is the historic rail yard beside Chiayi Station (East District), not the mountain resort of Alishan itself — a green, walkable park of retired steam and diesel locomotives, freight cars and old repair sheds. 4.3★ (8,707 reviews). What visitors say, hours, and tips.
 country: Taiwan
 region: Chiayi
 category: attraction

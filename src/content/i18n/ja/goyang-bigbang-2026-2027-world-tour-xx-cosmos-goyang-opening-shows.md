@@ -1,7 +1,7 @@
 ---
 lang: ja
 slug: goyang-bigbang-2026-2027-world-tour-xx-cosmos-goyang-opening-shows
-srcHash: '3f7b85f50d40'
+srcHash: '40eb7dd43743'
 title: 'BIGBANG 2026-2027ワールドツアー「XX: COSMOS」高陽オープニング公演まとめ（高陽）'
 description: 'デビュー20周年を記念したワールドツアー「XX: COSMOS」の一環として、BIGBANGは高陽総合運動場（Goyang Stadium）で3日間のスタジアム公演を予定していました。日程は2026年8月21日〜23日でした。'
 quickAnswer: 'デビュー20周年を記念したワールドツアー「XX: COSMOS」の一環として、BIGBANGは高陽総合運動場（Goyang Stadium）で3日間のスタジアム公演を予定していました。日程は2026年8月21日〜23日でした。最寄り駅はソウル地下鉄3号線の元興（ウォンフン／Wonheung）駅です。'

@@ -1,6 +1,6 @@
 ---
 title: "Teshima Art Museum: Travel Guide (4.6★)"
-description: "Teshima Art Museum sits on Teshima island in the Karato district, a short ferry hop from Naoshima's Miyanoura port to Teshima's Ieura port, then a bus or e-bike ride uphill. 4.6★ (2,456 reviews) — what visitors say, hours, and tips."
+description: Teshima Art Museum sits on Teshima island in the Karato district, a short ferry hop from Naoshima's Miyanoura port to Teshima's Ieura port, then a bus or e-bike ride uphill. 4.6★ (2,456 reviews). What visitors say, hours, and tips.
 country: "Japan"
 region: "Teshima"
 category: "attraction"

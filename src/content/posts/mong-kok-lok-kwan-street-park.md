@@ -1,10 +1,6 @@
 ---
 title: 'Lok Kwan Street Park: Mong Kok Travel Guide (4.0★)'
-description: >-
-  Lok Kwan Street Park is a small, unglamorous neighbourhood park in Tai Kok
-  Tsui, a few minutes' walk from Mong Kok proper — good for a 20-30 minute
-  breather between markets, not a headline sight. 4.0★ (349 reviews) — what
-  visitors say, hours, and tips.
+description: Lok Kwan Street Park is a small, unglamorous neighbourhood park in Tai Kok Tsui, a few minutes' walk from Mong Kok proper — good for a 20-30 minute breather between markets, not a headline sight. 4.0★ (349 reviews). What visitors say, hours, and tips.
 country: Hong Kong
 region: Mong Kok
 category: attraction
@@ -64,27 +60,15 @@ quickAnswer: >-
   busy from 7am to 11pm.
 faq:
   - q: Is Lok Kwan Street Park worth visiting?
-    a: >-
-      Only as a short break between other Mong Kok or Tai Kok Tsui activities —
-      it's a modest neighbourhood park, not a standalone attraction, but it's a
-      genuinely quiet, uncrowded spot to rest for 10-20 minutes.
+    a: Only as a short break between other Mong Kok or Tai Kok Tsui activities. It's a modest neighbourhood park, not a standalone attraction, but it's a genuinely quiet, uncrowded spot to rest for 10-20 minutes.
   - q: How do I get to Lok Kwan Street Park?
-    a: >-
-      Walk about 10 minutes east from Olympic Station (Tung Chung Line) or about
-      15 minutes from Mong Kok Station (Tsuen Wan/Kwun Tong lines). The address
-      is 25 Lok Kwan Street, Tai Kok Tsui.
+    a: Walk about 10 minutes east from Olympic Station (Tung Chung Line) or about 15 minutes from Mong Kok Station (Tsuen Wan/Kwun Tong lines). The address is 25 Lok Kwan Street, Tai Kok Tsui.
   - q: What are the opening hours?
-    a: >-
-      It's open 24 hours every day, so there's no risk of arriving to a locked
-      gate.
+    a: It's open 24 hours every day, so there's no risk of arriving to a locked gate.
   - q: When is the quietest time to go?
-    a: >-
-      Weekends stay busy from 7am to 11pm, so aim for early weekday mornings if
-      you want it closer to empty.
+    a: Weekends stay busy from 7am to 11pm, so aim for early weekday mornings if you want it closer to empty.
   - q: Is there an entry fee?
-    a: >-
-      No — it's a free public park with open access from the surrounding
-      streets.
+    a: No, it's a free public park with open access from the surrounding streets.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-17'

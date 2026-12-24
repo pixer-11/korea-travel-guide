@@ -1,9 +1,6 @@
 ---
 title: 'Pórtico da Gloria: Santiago de Compostela Travel Guide'
-description: >-
-  The Pórtico da Gloria is the 12th-century carved stone entrance inside
-  Santiago de Compostela's cathedral, facing Praza do Obradoiro. 4.6★ (1,206
-  reviews) — what visitors say, hours, and tips.
+description: The Pórtico da Gloria is the 12th-century carved stone entrance inside Santiago de Compostela's cathedral, facing Praza do Obradoiro. 4.6★ (1,206 reviews). What visitors say, hours, and tips.
 country: Spain
 region: Santiago de Compostela
 category: attraction

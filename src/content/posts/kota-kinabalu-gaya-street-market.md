@@ -1,6 +1,6 @@
 ---
 title: "Gaya Street Market: Kota Kinabalu Travel Guide (4.4★)"
-description: "Gaya Street Market takes over Gaya Street (Jalan Gaya) in central Kota Kinabalu on three days only: Friday and Saturday evenings from 5pm to midnight, and Sunday from 5am to 12:45pm. 4.4★ (8,991 reviews) — what visitors say, hours, and tips."
+description: 'Gaya Street Market takes over Gaya Street (Jalan Gaya) in central Kota Kinabalu on three days only: Friday and Saturday evenings from 5pm to midnight, and Sunday from 5am to 12:45pm. 4.4★ (8,991 reviews). What visitors say, hours, and tips.'
 country: "Malaysia"
 region: "Kota Kinabalu"
 category: "hidden-gem"

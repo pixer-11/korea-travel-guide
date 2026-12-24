@@ -1,9 +1,6 @@
 ---
 title: 'Adelaide Central Market: Travel Guide (4.6★)'
-description: >-
-  Adelaide Central Market sits at 44/60 Gouger St in Adelaide's CBD, beside
-  Chinatown and a short walk from Victoria Square, with 80+ vendors under one
-  roof. 4.6★ (13,539 reviews) — what visitors say, hours, and tips.
+description: Adelaide Central Market sits at 44/60 Gouger St in Adelaide's CBD, beside Chinatown and a short walk from Victoria Square, with 80+ vendors under one roof. 4.6★ (13,539 reviews). What visitors say, hours, and tips.
 country: Australia
 region: Adelaide
 category: hidden-gem

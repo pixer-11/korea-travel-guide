@@ -1,9 +1,6 @@
 ---
 title: 'Jim Thompson House Museum: Bangkok Travel Guide (4.5★)'
-description: >-
-  Jim Thompson House Museum is a compound of traditional teak houses on Soi
-  Kasem San 2 in Bangkok's Pathum Wan district, a short walk from BTS National
-  Stadium (Exit 1). 4.5★ (17,765 reviews) — what visitors say, hours, and tips.
+description: Jim Thompson House Museum is a compound of traditional teak houses on Soi Kasem San 2 in Bangkok's Pathum Wan district, a short walk from BTS National Stadium (Exit 1). 4.5★ (17,765 reviews). What visitors say, hours, and tips.
 country: Thailand
 region: Bangkok
 category: attraction

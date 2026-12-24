@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: victoria-miniature-world
-srcHash: 'dd1fa8028d7a'
+srcHash: 'b2dbf9d6d13a'
 title: 维多利亚微缩世界（Miniature World）游玩指南（4.6★）
 description: 微缩世界是一座以手工微缩场景和模型铁路为主题的博物馆，坐落在维多利亚市中心内港旁的费尔蒙帝后酒店大楼内，地址为649 Humboldt St。评分4.6★（3,687条评价），本文汇总游客评价、开放时间与游玩建议。
 quickAnswer: 微缩世界（Miniature World）位于维多利亚市中心内港旁的费尔蒙帝后酒店（Fairmont Empress）大楼内，地址为649 Humboldt St，馆内展出的都是手工打造的微缩场景和模型铁路。游览一圈大约需要1–1.5小时。周末中午12点至下午5点人最多，建议尽量赶在目前的开门时间上午10点前后入场。

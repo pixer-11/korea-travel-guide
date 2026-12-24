@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cotai-teamlab-supernature-macao
-srcHash: '2f657747333c'
+srcHash: 'c67d5b064b8c'
 title: 'teamLab SuperNature Macao: guía de viaje de Cotai (4.5★)'
 description: En la planta 3 de The Venetian Macao, en Cotai, se encuentra teamLab SuperNature Macao, con una valoración de 4.5★ (694 reseñas). Le contamos qué opinan los visitantes, cuál es el horario y qué conviene saber antes de ir.
 quickAnswer: teamLab SuperNature Macao ocupa la planta 3 de The Venetian Macao, en Cotai. Se trata de un museo de arte digital en penumbra que se recorre a pie y cuyas proyecciones reaccionan al movimiento de los visitantes por las salas. Actualmente abre de 11am–6:15pm y cierra los miércoles. Calcule entre una y dos horas de visita y reserve franja horaria en la web oficial antes de ir.

@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: christchurch-scorpio-books
-srcHash: '911fc6f1d1b3'
+srcHash: 'e87df12419f1'
 title: Scorpio Books：基督城旅行指南（4.8★）
 description: Scorpio Books是一家独立书店，位于基督城中心城区赫里福德街（Hereford Street）120号，步行不远就能到大教堂广场和雅芳河。评分4.8★（1,275条评价），本文介绍游客评价、营业时间和到访建议。
 quickAnswer: Scorpio Books是基督城中心城区的一家独立书店，地址为赫里福德街（Hereford Street）120号，步行不远就能到大教堂广场和雅芳河。目前工作日营业时间为9:00–18:00，周末为10:00–17:00。想安安静静地逛，最好选工作日的9:00–10:00或16:00–18:00前往，周末12:00–16:00这段时间则尽量避开。

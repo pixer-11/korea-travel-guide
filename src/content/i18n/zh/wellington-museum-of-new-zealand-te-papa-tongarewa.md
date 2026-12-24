@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: wellington-museum-of-new-zealand-te-papa-tongarewa
-srcHash: '01f910095be0'
+srcHash: '41448fcc19c2'
 title: 新西兰蒂帕帕国家博物馆（Te Papa Tongarewa）：惠灵顿旅行指南
 description: 新西兰蒂帕帕国家博物馆位于惠灵顿海滨的蒂阿罗区（Te Aro）55 Cable Street，从惠灵顿火车站出发步行约15分钟，一路平坦。评分4.7★（26,440条评价），本文汇总游客评价、开放时间和参观建议。
 quickAnswer: 新西兰蒂帕帕国家博物馆（Museum of New Zealand Te Papa Tongarewa）坐落在惠灵顿海滨，地址为蒂阿罗区（Te Aro）55 Cable Street，从惠灵顿火车站步行过来约15分钟，全程是平路。目前开放时间为上午10点–下午6点。大王酸浆鱿、Rongomaraeroa毛利会堂和Toi Art艺术展厅都值得细看，建议预留三到四小时。出发前请上官网确认当月开放时间及收费情况。

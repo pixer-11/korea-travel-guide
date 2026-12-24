@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: sighnaghi-sighnaghi-wall
-srcHash: '50358dad3095'
+srcHash: '551a7170a9e9'
 title: 'Muralla de Signagui: guía de viaje (4.7★)'
 description: Construida en el siglo XVIII, la muralla defensiva de Signagui (Sighnaghi) rodea esta localidad encaramada en una colina de la región georgiana de Kajetia. Con 4.7★ (4,127 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y consejos prácticos.
 quickAnswer: En el siglo XVIII se levantó la muralla defensiva que todavía hoy rodea Signagui (Sighnaghi), una localidad situada en lo alto de una colina en la región georgiana de Kajetia. Pueden recorrerse a pie algunos de sus tramos y subir a varias torres, desde donde la vista se extiende sobre el valle del Alazani hasta el Gran Cáucaso. Aunque Google la indica actualmente como abierta las 24 horas, conviene visitarla de día, a ser posible a primera hora de la mañana o al final de la tarde, porque sus escaleras son empinadas e irregulares.

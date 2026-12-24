@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: paris-rue-mouffetard-market
-srcHash: '505ffc669507'
+srcHash: 'b1124c1d410f'
 title: 'Mercado de la Rue Mouffetard: Guía de Viaje de París (4.5★)'
 description: 'El mercado de la Rue Mouffetard se extiende por su calle empedrada en el distrito 5 de París, abierto de martes a domingo de 8:00 a 13:00 y cerrado los lunes. 4.5★ (2.148 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: 'El mercado de la Rue Mouffetard se extiende por su calle empedrada en el distrito 5 de París, abierto de martes a domingo de 8:00 a 13:00 y cerrado los lunes. Es un lugar muy conocido, no un hallazgo secreto, así que conviene llegar cerca de las 8:00 si se quiere moverse con libertad entre los puestos. Vaya con hambre: esta es una calle para comprar y picar algo, no un destino para sentarse a comer con calma.'

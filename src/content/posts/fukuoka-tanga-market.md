@@ -1,9 +1,6 @@
 ---
 title: 'Tanga Market: Fukuoka Travel Guide (4.0★)'
-description: >-
-  Tanga Market is a 100-plus-stall covered arcade in Kokurakita Ward, Kitakyushu
-  — Kyushu's answer to Osaka's Kuromon, minus the crowds of foreign package
-  tours. 4.0★ (5,881 reviews) — what visitors say, hours, and tips.
+description: Tanga Market is a 100-plus-stall covered arcade in Kokurakita Ward, Kitakyushu — Kyushu's answer to Osaka's Kuromon, minus the crowds of foreign package tours. 4.0★ (5,881 reviews). What visitors say, hours, and tips.
 country: Japan
 region: Fukuoka
 category: hidden-gem
@@ -68,36 +65,22 @@ quickAnswer: >-
   longer if you plan to graze your way down the aisle.
 faq:
   - q: How do I get to Tanga Market?
-    a: >-
-      It's about a 10–15 minute walk from JR Kokura Station in Kitakyushu, which
-      is on the Shinkansen line between Fukuoka/Hakata and Honshu. Head toward
-      the Murasaki River from the station's south side and follow the covered
-      arcade signs.
+    a: It's about a 10–15 minute walk from JR Kokura Station in Kitakyushu, which is on the Shinkansen line between Fukuoka/Hakata and Honshu. Head toward the Murasaki River from the station's south side and follow the covered arcade signs.
   - q: What are the opening hours?
-    a: >-
-      10am–5pm Monday through Saturday. It's closed all day Sunday, so avoid
-      planning a Sunday visit.
+    a: 10am–5pm Monday through Saturday. It's closed all day Sunday, so avoid planning a Sunday visit.
   - q: When is it quietest?
-    a: >-
-      Weekday mornings shortly after the 10am opening tend to be calmest.
-      Saturdays are busy across the entire 10am–5pm window, so avoid that day if
-      you want to browse without crowds.
+    a: Weekday mornings shortly after the 10am opening tend to be calmest. Saturdays are busy across the entire 10am–5pm window, so avoid that day if you want to browse without crowds.
   - q: How much time should I set aside?
-    a: >-
-      About an hour to walk the full arcade at a relaxed pace; longer if you
-      plan to eat at multiple food stalls along the way.
-  - q: 'Is it good for eating lunch, not just shopping?'
-    a: >-
-      Yes — plenty of stalls sell ready-to-eat sashimi, grilled seafood, and
-      skewers meant for eating on the spot. Just go earlier in the day, since
-      everything shuts by 5pm and there's no evening or dinner service.
+    a: About an hour to walk the full arcade at a relaxed pace; longer if you plan to eat at multiple food stalls along the way.
+  - q: Is it good for eating lunch, not just shopping?
+    a: Yes, plenty of stalls sell ready-to-eat sashimi, grilled seafood, and skewers meant for eating on the spot. Just go earlier in the day, since everything shuts by 5pm and there's no evening or dinner service.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-03'
 ---
 ## Why Tanga Market is worth the detour
 
-Kitakyushu doesn't get the tourist traffic that Fukuoka City or Hakata does, and that's precisely what makes Tanga Market feel different from the polished food halls you might already know. This is a working arcade—a long, low-roofed corridor of more than a hundred stalls that has supplied the city's kitchens for decades, nicknamed locally as "Kitakyushu's kitchen." The corrugated awnings, the hand-painted signboards, the styrofoam crates stacked waist-high with ice and fish scales—none of it has been redesigned for Instagram.
+Kitakyushu doesn't get the tourist traffic that Fukuoka City or Hakata does, and that's precisely what makes Tanga Market feel different from the polished food halls you might already know. This is a working arcade—a long, low-roofed corridor of more than a hundred stalls that has supplied the city's kitchens for decades, nicknamed locally as "Kitakyushu's kitchen." The corrugated awnings, the hand-painted signboards, the styrofoam crates stacked waist-high with ice and fish scales. None of it has been redesigned for Instagram.
 
 It's a place that still runs on the rhythm of restaurant buyers and neighborhood grandmothers doing their daily shop, and you're welcome to shop alongside them.
 
@@ -109,7 +92,7 @@ Prepared-food vendors sell skewers, sashimi cups, and grilled fish fillets meant
 
 ## Getting there
 
-Tanga Market sits in Kokurakita Ward, Kitakyushu, about a 10–15 minute walk from JR Kokura Station—the same station served by the Sanyo/Kyushu Shinkansen line, which makes it an easy stop if you're moving between Fukuoka City (Hakata), and Shimonoseki or Honshu. From Kokura Station's south side, head toward the Murasaki River and follow signs for the covered shopping streets; Tanga is one of several arcades that knit together in this part of downtown Kokura, so it's worth glancing at a map before you set off, since the entrances aren't dramatic—you can walk past one without realizing it.
+Tanga Market sits in Kokurakita Ward, Kitakyushu, about a 10–15 minute walk from JR Kokura Station—the same station served by the Sanyo/Kyushu Shinkansen line, which makes it an easy stop if you're moving between Fukuoka City (Hakata), and Shimonoseki or Honshu. From Kokura Station's south side, head toward the Murasaki River and follow signs for the covered shopping streets; Tanga is one of several arcades that knit together in this part of downtown Kokura, so it's worth glancing at a map before you set off, since the entrances aren't dramatic. You can walk past one without realizing it.
 
 ## When to go
 
@@ -119,6 +102,6 @@ Give yourself a solid hour to walk the whole arcade slowly, longer if you're sto
 
 ## How to visit like a local
 
-Come hungry and skip breakfast—the move here is to graze, not to sit down for one big meal. Most stalls deal in cash, and small bills help since you're often buying single portions or small bags of produce; card acceptance is inconsistent at the smaller vendors, so don't count on it. There's no ticketing or queueing system for the market itself, though popular food counters can form short lines around midday—that's your cue to circle back to a quieter stall and return later.
+Come hungry and skip breakfast. The move here is to graze, not to sit down for one big meal. Most stalls deal in cash, and small bills help since you're often buying single portions or small bags of produce; card acceptance is inconsistent at the smaller vendors, so don't count on it. There's no ticketing or queueing system for the market itself, though popular food counters can form short lines around midday. That's your cue to circle back to a quieter stall and return later.
 
 Because this is a genuinely well-known, well-reviewed market rather than an undiscovered spot, the real local trick is timing: a weekday morning gets you a working market with room to move, while Saturday afternoon gets you shoulder-to-shoulder browsing. Don't expect English menus at every stall, pointing and small numbers work fine, and vendors are used to it. The biggest mistake visitors make is treating it like a museum and not buying anything; vendors are running a business, so a small purchase, even just a skewer or a piece of fruit, is the polite way to look around.

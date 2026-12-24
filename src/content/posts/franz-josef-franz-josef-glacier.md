@@ -1,6 +1,6 @@
 ---
 title: "Franz Josef Glacier: Travel Guide (4.6★)"
-description: "Franz Josef Glacier sits about 5km south of Franz Josef township on New Zealand's West Coast. 4.6★ (547 reviews) — what visitors say, hours, and tips."
+description: Franz Josef Glacier sits about 5km south of Franz Josef township on New Zealand's West Coast. 4.6★ (547 reviews). What visitors say, hours, and tips.
 country: "New Zealand"
 region: "Franz Josef"
 category: "attraction"

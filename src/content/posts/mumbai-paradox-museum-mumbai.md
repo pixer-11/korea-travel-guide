@@ -1,10 +1,6 @@
 ---
 title: 'Paradox Museum: Mumbai Travel Guide (4.7★)'
-description: >-
-  Paradox Museum Mumbai sits in the Fort district, tucked behind Bombay Gymkhana
-  at Azad Maidan, and it's a well-visited stop for anyone chasing
-  optical-illusion photos on a Mumbai itinerary. 4.7★ (21,438 reviews) — what
-  visitors say, hours, and tips.
+description: Paradox Museum Mumbai sits in the Fort district, tucked behind Bombay Gymkhana at Azad Maidan, and it's a well-visited stop for anyone chasing optical-illusion photos on a Mumbai itinerary. 4.7★ (21,438 reviews). What visitors say, hours, and tips.
 country: India
 region: Mumbai
 category: attraction
@@ -64,33 +60,18 @@ place:
 tags:
   - mumbai
   - museum
-quickAnswer: >-
-  Paradox Museum Mumbai sits in the Fort district, tucked behind Bombay Gymkhana
-  at Azad Maidan, and it's a well-visited stop for anyone chasing
-  optical-illusion photos on a Mumbai itinerary. It's open daily from 11am, and
-  the calmest window is weekday afternoons or weekend mornings right at opening
-  — try to avoid the 2pm–7pm weekend crush. Budget 60–90 minutes to work through
-  all the rooms properly.
+quickAnswer: Paradox Museum Mumbai sits in the Fort district, tucked behind Bombay Gymkhana at Azad Maidan, and it's a well-visited stop for anyone chasing optical-illusion photos on a Mumbai itinerary. It's open daily from 11am, and the calmest window is weekday afternoons or weekend mornings right at opening. Try to avoid the 2pm–7pm weekend crush. Budget 60–90 minutes to work through all the rooms properly.
 faq:
   - q: Where exactly is Paradox Museum Mumbai located?
-    a: >-
-      It's in Shreeniwas House on H Somani Marg, Fort, behind Bombay Gymkhana
-      and near John Cathedral School at Azad Maidan — a short ride from both
-      Churchgate and CST stations.
+    a: It's in Shreeniwas House on H Somani Marg, Fort, behind Bombay Gymkhana and near John Cathedral School at Azad Maidan — a short ride from both Churchgate and CST stations.
   - q: What are the opening hours?
-    a: '11am–8pm Monday through Friday, and 11am–8:30pm on Saturday and Sunday.'
+    a: 11am–8pm Monday through Friday, and 11am–8:30pm on Saturday and Sunday.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekday afternoons are calm throughout the day. On weekends, go right at
-      opening between 11am and noon, and avoid 2pm–7pm when it gets busiest.
+    a: Weekday afternoons are calm throughout the day. On weekends, go right at opening between 11am and noon, and avoid 2pm–7pm when it gets busiest.
   - q: How long should I plan to spend there?
-    a: >-
-      Most visitors spend 60–90 minutes moving through the illusion rooms,
-      longer if you're stopping to get the perfect photo in each one.
+    a: Most visitors spend 60–90 minutes moving through the illusion rooms, longer if you're stopping to get the perfect photo in each one.
   - q: Should I book tickets in advance?
-    a: >-
-      Yes — it's a very popular attraction, so booking online ahead of time is
-      strongly recommended over walking in, especially on weekends.
+    a: Yes, it's a very popular attraction, so booking online ahead of time is strongly recommended over walking in, especially on weekends.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-19'

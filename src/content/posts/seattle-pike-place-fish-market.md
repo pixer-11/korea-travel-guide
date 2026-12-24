@@ -1,6 +1,6 @@
 ---
 title: "Pike Place Fish Market: Seattle Travel Guide (4.6★)"
-description: "Pike Place Fish Market sits just inside the main arcade of Pike Place Market in downtown Seattle, right at the corner of Pike St and Pike Place. 4.6★ (4,491 reviews) — what visitors say, hours, and tips."
+description: Pike Place Fish Market sits just inside the main arcade of Pike Place Market in downtown Seattle, right at the corner of Pike St and Pike Place. 4.6★ (4,491 reviews). What visitors say, hours, and tips.
 country: "United States"
 region: "Seattle"
 category: "hidden-gem"

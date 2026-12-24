@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: los-cabos-museum-of-natural-history-in-cabo-san-lucas
-srcHash: '972c600c3e71'
+srcHash: '7bb094095dd6'
 title: 卡波圣卢卡斯自然历史博物馆：洛斯卡沃斯旅行指南
 description: 卡波圣卢卡斯自然历史博物馆位于中心区（Centro）的阿梅利亚·威尔克斯广场（Plaza Amelia Wilkes）上，从码头往上坡走几步就到。评分4.3★（672条评价），本文汇总游客评价、开放时间与参观建议。
 quickAnswer: 卡波圣卢卡斯自然历史博物馆坐落在中心区（Centro）的阿梅利亚·威尔克斯广场（Plaza Amelia Wilkes）上，从码头沿上坡步行片刻即可抵达。馆舍不大，主要介绍南下加利福尼亚州的地质与考古，多数人不到一小时就能看完。博物馆周一至周六上午10点至下午3点开放，周日闭馆，建议安排在上午参观。

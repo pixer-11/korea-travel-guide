@@ -1,9 +1,6 @@
 ---
 title: 'Plaza Colón: Mar del Plata Travel Guide (4.4★)'
-description: >-
-  Plaza Colón is an open, palm-lined square near the seafront in central Mar del
-  Plata, a short walk from the Rambla and Playa Bristol. 4.4★ (42,569 reviews) —
-  what visitors say, hours, and tips.
+description: Plaza Colón is an open, palm-lined square near the seafront in central Mar del Plata, a short walk from the Rambla and Playa Bristol. 4.4★ (42,569 reviews). What visitors say, hours, and tips.
 country: Argentina
 region: Mar del Plata
 category: attraction

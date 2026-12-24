@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: monza-parrocchia-di-s-giovanni-battista-duomo-di-monza
-srcHash: '355544bddb4b'
+srcHash: 'f0fba0d659b3'
 title: 蒙扎主教座堂（Parrocchia di S. Giovanni Battista Duomo di Monza）旅行指南
 description: 蒙扎主教座堂位于老城中心的主教座堂广场，从蒙扎火车站步行约15分钟即到，伦巴第铁王冠就珍藏于此。4.7★（6,385条评价），本文汇总游客评价、开放时间与参观建议。
 quickAnswer: 蒙扎主教座堂（Parrocchia di S. Giovanni Battista Duomo di Monza）是蒙扎的主教座堂，坐落在老城中心的主教座堂广场（Piazza Duomo），从蒙扎火车站步行约15分钟可达，伦巴第铁王冠就供奉在这里。目前开放时间为上午7:30至中午12点、下午3点至6点，午间闭堂。周末上午9点至中午12点、下午3点至6点人最多，周六、周日不妨赶在早上7:30开门时前往，那时最清静。

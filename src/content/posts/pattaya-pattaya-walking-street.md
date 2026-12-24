@@ -1,9 +1,6 @@
 ---
 title: 'Pattaya Walking Street: Travel Guide (4.3★)'
-description: >-
-  Pattaya Walking Street is South Pattaya's pedestrian nightlife strip, closed
-  to traffic from 7pm to 3am every night between the Beach Road arch and Bali
-  Hai Pier. 4.3★ (53,612 reviews) — what visitors say, hours, and tips.
+description: Pattaya Walking Street is South Pattaya's pedestrian nightlife strip, closed to traffic from 7pm to 3am every night between the Beach Road arch and Bali Hai Pier. 4.3★ (53,612 reviews). What visitors say, hours, and tips.
 country: Thailand
 region: Pattaya
 category: hidden-gem

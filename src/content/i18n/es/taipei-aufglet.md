@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: taipei-aufglet
-srcHash: '3e88700c21d9'
+srcHash: '9d07ae37b309'
 title: 'AUFGLET: guía de viaje de Taipéi'
-description: 'AUFGLET en Taipéi, Taiwán: un local nuevo y de moda. Qué es, dónde está y cómo visitarlo.'
+description: AUFGLET es la primera sede en el extranjero de la marca surcoreana de cafés de postres, instalada en un local de planta baja en el distrito de Da'an, en Taipéi.
 quickAnswer: AUFGLET es la primera sede en el extranjero de la marca surcoreana de cafés de postres, instalada en un local de planta baja en el distrito de Da'an, en Taipéi. Se trata de una colaboración local con INVINCIBLE y The Antipodean/French Twist, y ya atrae a un público interesado en moda y gastronomía, así que conviene ir un día laborable por la mañana si se quiere conseguir mesa sin esperar. Antes de acercarse, conviene confirmar el horario vigente y si ya se aceptan reservas, ya que un local tan reciente todavía puede estar ajustando su funcionamiento.
 faq:
   - q: ¿Dónde está exactamente AUFGLET Taipéi?

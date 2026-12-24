@@ -1,9 +1,6 @@
 ---
 title: 'Tin Hau Temple, Joss House Bay: Sai Kung Travel Guide (4.3★)'
-description: >-
-  Tin Hau Temple, Joss House Bay, sits above Clear Water Bay in the Sai Kung
-  district and opens daily 8am–5pm. 4.3★ (179 reviews) — what visitors say,
-  hours, and tips.
+description: Tin Hau Temple, Joss House Bay, sits above Clear Water Bay in the Sai Kung district and opens daily 8am–5pm. 4.3★ (179 reviews). What visitors say, hours, and tips.
 country: Hong Kong
 region: Sai Kung
 category: attraction

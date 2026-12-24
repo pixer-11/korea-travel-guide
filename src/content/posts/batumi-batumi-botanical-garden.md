@@ -1,9 +1,6 @@
 ---
 title: 'Batumi Botanical Garden: Travel Guide (4.7★)'
-description: >-
-  Batumi Botanical Garden sits on Green Cape (Mtsvane Kontskhi), about 9 km
-  north of central Batumi, and runs down a steep hillside to the Black Sea. 4.7★
-  (20,677 reviews) — what visitors say, hours, and tips.
+description: Batumi Botanical Garden sits on Green Cape (Mtsvane Kontskhi), about 9 km north of central Batumi, and runs down a steep hillside to the Black Sea. 4.7★ (20,677 reviews). What visitors say, hours, and tips.
 country: Georgia
 region: Batumi
 category: attraction

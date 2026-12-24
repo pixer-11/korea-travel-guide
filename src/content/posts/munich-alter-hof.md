@@ -1,6 +1,6 @@
 ---
 title: "Alter Hof: Munich Travel Guide (4.4★)"
-description: "Alter Hof is the medieval former imperial residence of Emperor Louis IV, tucked into Munich's Altstadt a few minutes' walk north of Marienplatz. 4.4★ (1,020 reviews) — what visitors say, hours, and tips."
+description: Alter Hof is the medieval former imperial residence of Emperor Louis IV, tucked into Munich's Altstadt a few minutes' walk north of Marienplatz. 4.4★ (1,020 reviews). What visitors say, hours, and tips.
 country: "Germany"
 region: "Munich"
 category: "hidden-gem"

@@ -1,7 +1,7 @@
 ---
 lang: ja
 slug: matamata-hobbitontm-movie-set-tours
-srcHash: '50b200c53060'
+srcHash: '66cb57c11112'
 title: ホビット村 映画セットツアー：マタマタ旅行ガイド（4.8★）
 description: ニュージーランド・ワイカト地方のマタマタ郊外、501 Buckland Roadの現役の羊牧場にあるホビット村映画セットツアー。評価は4.8★（口コミ27,632件）です。訪れた人の声、営業時間、見学のコツをまとめました。
 quickAnswer: ホビット村映画セットツアー（Hobbiton Movie Set Tours）は、ニュージーランド・ワイカト地方のマタマタ（Matamata）郊外にあります。場所は501 Buckland Roadの、今も営まれている羊牧場の中です。見学はガイド付きツアーのみで、バスでの移動を含めて所要時間はおおむね2時間です。事前に予約し、最新の出発時刻は公式サイトで確かめておきましょう。

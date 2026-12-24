@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bukhara-kalan-minaret
-srcHash: '062f86a3f93c'
+srcHash: 'af3ec2975827'
 title: 'Minarete Kalan: guía de viaje de Bujará (4.9★)'
 description: Junto a la mezquita Kalan y la madrasa Mir-i-Arab, en Khakikat Str. 9, el minarete Kalan se alza 48 metros sobre la ciudad vieja de Bujará. Con 4.9★ (2,251 reseñas), le contamos qué opinan los visitantes, los horarios y algunos consejos.
 quickAnswer: 'En plena ciudad vieja de Bujará, en Khakikat Str. 9, el minarete Kalan se eleva 48 metros junto a la mezquita Kalan y la madrasa Mir-i-Arab. Como está al aire libre y abierto las 24 horas, lo ideal es acudir entre las 7am y las 10am, la franja más tranquila tanto entre semana como en fin de semana, antes de que los autobuses turísticos llenen la plaza a partir de la 1pm. Lleve un objetivo gran angular o, sencillamente, eche la cabeza hacia atrás: el minarete no se sube, sino que se admira desde abajo.'

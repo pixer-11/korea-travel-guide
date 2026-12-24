@@ -1,9 +1,9 @@
 ---
 lang: zh
 slug: singapore-bar-kap-house-of-tan-yeok-nee
-srcHash: '7361253ebc43'
+srcHash: 'b1a2d4804863'
 title: Bar Kap（陈旭年宅第）：新加坡旅行指南
-description: 新加坡新晋热门去处Bar Kap藏身于陈旭年宅第之中。本文介绍它是什么、在哪里，以及怎样前往。
+description: Bar Kap是一家新开的鸡尾酒吧，位于多美歌（Dhoby Ghaut）附近槟榔路（Penang Road）上的陈旭年宅第（House of Tan Yeok Nee）内。
 quickAnswer: Bar Kap是一家新开的鸡尾酒吧，位于多美歌（Dhoby Ghaut）附近槟榔路（Penang Road）上的陈旭年宅第（House of Tan Yeok Nee）内。这座19世纪潮州大宅经过修复，酒吧就设在里面。只要记得穿过大门往里走，就不难找到。宅内保留着原有的木雕和花纹瓷砖，一张Y形吧台摆在老建筑原有的历史横梁下方。酒吧所在建筑受文物保护，面积不大，建议提前订位，出发前也最好确认营业时间和预订方式。
 faq:
   - q: Bar Kap具体在哪里？

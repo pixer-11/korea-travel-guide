@@ -1,9 +1,6 @@
 ---
 title: 'El Pueblo de Los Ángeles Historical Monument: Los Angeles Travel Guide'
-description: >-
-  El Pueblo de Los Ángeles Historical Monument is the 44-acre birthplace of the
-  city, anchored by Olvera Street's market stalls, just steps from Union Station
-  in downtown LA. 4.5★ (1,536 reviews) — what visitors say, hours, and tips.
+description: El Pueblo de Los Ángeles Historical Monument is the 44-acre birthplace of the city, anchored by Olvera Street's market stalls, just steps from Union Station in downtown LA. 4.5★ (1,536 reviews). What visitors say, hours, and tips.
 country: United States
 region: Los Angeles
 category: hidden-gem

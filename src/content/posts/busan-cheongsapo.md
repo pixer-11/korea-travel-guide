@@ -34,7 +34,7 @@ faq:
   - q: What should I eat in Cheongsapo?
     a: Try mulhoe (cold spicy raw fish soup), sea squirt, sea cucumber, and sea urchin at the harborside hoetjip (raw fish restaurants), where you can pick live catch from tanks. Prices vary by season, so confirm before ordering.
   - q: Is the Daritdol Skywalk free?
-    a: Yes, walking out onto the observation platform is free, though hours can vary and it may close temporarily in bad weather — worth confirming locally on windy or stormy days.
+    a: Yes, walking out onto the observation platform is free, though hours can vary and it may close temporarily in bad weather. Worth confirming locally on windy or stormy days.
   - q: What's the best time of day to visit?
     a: Early evening for sunset, or early morning on a weekday to see the harbor before crowds arrive from Haeundae. Weekends and summer afternoons get busy along Dalmaji-gil and the skywalk.
 aiGenerated: true

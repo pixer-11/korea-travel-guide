@@ -73,33 +73,16 @@ quickAnswer: >-
   and a snack, longer if you order brunch; arrive before 10am or after 2pm to
   skip the busiest window.
 faq:
-  - q: >-
-      How do I get to Curio Espresso and Vintage Design Café from Kanazawa
-      Station?
-    a: >-
-      It's about a 15–20 minute walk from the station's east exit, or a short
-      ride on the Kanazawa Loop Bus to the Omicho Market stop followed by a few
-      minutes on foot into Yasuechō.
+  - q: How do I get to Curio Espresso and Vintage Design Café from Kanazawa Station?
+    a: It's about a 15–20 minute walk from the station's east exit, or a short ride on the Kanazawa Loop Bus to the Omicho Market stop followed by a few minutes on foot into Yasuechō.
   - q: How much does a coffee and snack cost?
-    a: >-
-      Prices are moderate for Kanazawa — coffee plus a light dish is mid-range
-      for the city, though exact menu prices can change, so check current
-      pricing on-site.
+    a: Prices are moderate for Kanazawa. Coffee plus a light dish is mid-range for the city, though exact menu prices can change, so check current pricing on-site.
   - q: How long should I plan to spend there?
-    a: >-
-      Budget 20–40 minutes for coffee and a pastry, or up to an hour if you
-      order a full brunch plate, since the space is small and seating can take
-      time during busy periods.
+    a: Budget 20–40 minutes for coffee and a pastry, or up to an hour if you order a full brunch plate, since the space is small and seating can take time during busy periods.
   - q: When is the best time to visit to avoid crowds?
-    a: >-
-      Go right at opening or after 2pm; late morning to early afternoon on
-      weekends is the busiest window given the café's popularity with both
-      locals and travelers.
+    a: Go right at opening or after 2pm; late morning to early afternoon on weekends is the busiest window given the café's popularity with both locals and travelers.
   - q: What's nearby if I want to combine this with sightseeing?
-    a: >-
-      Omicho Market is a couple of minutes away, and Higashi Chaya District,
-      Kanazawa Castle Park, and Kenroku-en Garden are all within a 10–25 minute
-      walk.
+    a: Omicho Market is a couple of minutes away, and Higashi Chaya District, Kanazawa Castle Park, and Kenroku-en Garden are all within a 10–25 minute walk.
 aiGenerated: true
 updatedDate: '2026-12-10'
 ---

@@ -1,9 +1,6 @@
 ---
 title: 'Kiwi Park: Queenstown Travel Guide (4.5★)'
-description: >-
-  Kiwi Park Queenstown sits at 51 Brecon Street, a short uphill walk from
-  Queenstown's town centre and next to the Skyline Gondola base. 4.5★ (2,125
-  reviews) — what visitors say, hours, and tips.
+description: Kiwi Park Queenstown sits at 51 Brecon Street, a short uphill walk from Queenstown's town centre and next to the Skyline Gondola base. 4.5★ (2,125 reviews). What visitors say, hours, and tips.
 country: New Zealand
 region: Queenstown
 category: attraction

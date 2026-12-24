@@ -1,10 +1,6 @@
 ---
 title: 'Alaaddin Hill Park: Konya Travel Guide (4.4★)'
-description: >-
-  Alaaddin Hill Park (Alaaddin Tepesi) is a mound-top park in the heart of
-  Konya's Selçuklu district, wrapped around the ruins of the Seljuk Alaaddin
-  Mosque and a stubby fragment of the old Seljuk palace. 4.4★ (26,597 reviews) —
-  what visitors say, hours, and tips.
+description: Alaaddin Hill Park (Alaaddin Tepesi) is a mound-top park in the heart of Konya's Selçuklu district, wrapped around the ruins of the Seljuk Alaaddin Mosque and a stubby fragment of the old Seljuk palace. 4.4★ (26,597 reviews). What visitors say, hours, and tips.
 country: Turkey
 region: Konya
 category: attraction
@@ -71,33 +67,18 @@ place:
 tags:
   - konya
   - historic site
-quickAnswer: >-
-  Alaaddin Hill Park (Alaaddin Tepesi) is a mound-top park in the heart of
-  Konya's Selçuklu district, wrapped around the ruins of the Seljuk Alaaddin
-  Mosque and a stubby fragment of the old Seljuk palace. It's open 24 hours,
-  free to walk into, and best visited early — weekend mornings between 7am and
-  10am are calmest, before the benches and paths fill up from noon onward. Give
-  it 30–60 minutes, ideally paired with a walk down to the Mevlana Museum
-  nearby.
+quickAnswer: Alaaddin Hill Park (Alaaddin Tepesi) is a mound-top park in the heart of Konya's Selçuklu district, wrapped around the ruins of the Seljuk Alaaddin Mosque and a stubby fragment of the old Seljuk palace. It's open 24 hours, free to walk into, and best visited early. Weekend mornings between 7am and 10am are calmest, before the benches and paths fill up from noon onward. Give it 30–60 minutes, ideally paired with a walk down to the Mevlana Museum nearby.
 faq:
   - q: Is there an entrance fee for Alaaddin Hill Park?
-    a: 'No — it''s a free, open public park with no ticket or gate.'
+    a: No, it's a free, open public park with no ticket or gate.
   - q: What are the opening hours?
-    a: >-
-      It's open 24 hours every day of the week, though the mosque on top keeps
-      its own limited access.
+    a: It's open 24 hours every day of the week, though the mosque on top keeps its own limited access.
   - q: When is it least crowded?
-    a: >-
-      Weekend mornings between 7am and 10am are the quietest; try to avoid noon
-      to 9pm on Saturdays and Sundays, when it's busiest.
+    a: Weekend mornings between 7am and 10am are the quietest; try to avoid noon to 9pm on Saturdays and Sundays, when it's busiest.
   - q: How long should I plan to spend there?
-    a: >-
-      Most visitors spend 30–60 minutes, usually combined with a walk to the
-      nearby Mevlana Museum.
+    a: Most visitors spend 30–60 minutes, usually combined with a walk to the nearby Mevlana Museum.
   - q: How do I get there without a car?
-    a: >-
-      Take the Konya tram to the Alaaddin stop, or walk about 10–15 minutes
-      uphill from the Mevlana Museum.
+    a: Take the Konya tram to the Alaaddin stop, or walk about 10–15 minutes uphill from the Mevlana Museum.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-12'

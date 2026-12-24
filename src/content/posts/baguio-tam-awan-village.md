@@ -1,9 +1,6 @@
 ---
 title: 'Tam-awan Village: Baguio Travel Guide (4.3★)'
-description: >-
-  Tam-awan Village is a reconstructed Ifugao-Kalinga hillside village in
-  northern Baguio, with thatched huts, cave-like art galleries, and viewpoints
-  over pine ridges. 4.3★ (2,732 reviews) — what visitors say, hours, and tips.
+description: Tam-awan Village is a reconstructed Ifugao-Kalinga hillside village in northern Baguio, with thatched huts, cave-like art galleries, and viewpoints over pine ridges. 4.3★ (2,732 reviews). What visitors say, hours, and tips.
 country: Philippines
 region: Baguio
 category: attraction

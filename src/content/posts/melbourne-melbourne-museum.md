@@ -1,9 +1,6 @@
 ---
 title: 'Melbourne Museum: Travel Guide (4.6★)'
-description: >-
-  Melbourne Museum sits in Carlton Gardens in Carlton, beside the World
-  Heritage-listed Royal Exhibition Building, and opens 9am to 5pm every day.
-  4.6★ (19,971 reviews) — what visitors say, hours, and tips.
+description: Melbourne Museum sits in Carlton Gardens in Carlton, beside the World Heritage-listed Royal Exhibition Building, and opens 9am to 5pm every day. 4.6★ (19,971 reviews). What visitors say, hours, and tips.
 country: Australia
 region: Melbourne
 category: hidden-gem

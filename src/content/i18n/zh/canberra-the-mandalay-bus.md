@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: canberra-the-mandalay-bus
-srcHash: '6b71acf2b03e'
+srcHash: '09a252c189d3'
 title: 曼德勒巴士：堪培拉宵夜好去处（4.7★）
 description: 曼德勒巴士（The Mandalay Bus）是一家平价深夜外卖小店，藏身于堪培拉布拉登（Braddon）朗斯代尔街的黑格公园停车场。评分4.7★（324条评价），本文汇总食客评价、营业时间与实用贴士。
 quickAnswer: 曼德勒巴士（The Mandalay Bus）是堪培拉布拉登一家价格亲民的深夜外卖小店，位于朗斯代尔街的黑格公园停车场内。它每周只营业四天：周三至周六晚上6点到凌晨1点，周日至周二休息。想吃宵夜，可以等朗斯代尔街的酒吧散场后再过去；想吃晚饭，就趁傍晚早点去。

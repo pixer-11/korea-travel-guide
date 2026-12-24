@@ -1,9 +1,6 @@
 ---
 title: 'Elamu: Where to Eat in Lombok (4.8★)'
-description: >-
-  Elamu Lombok is a Greek restaurant near Kuta Beach in South Lombok, a short
-  drive from the main strip of Jalan Pariwisata Pantai Kuta. 4.8★ (2,821
-  reviews) — what visitors say, hours, and tips.
+description: Elamu Lombok is a Greek restaurant near Kuta Beach in South Lombok, a short drive from the main strip of Jalan Pariwisata Pantai Kuta. 4.8★ (2,821 reviews). What visitors say, hours, and tips.
 country: Indonesia
 region: Lombok
 category: restaurant
@@ -74,13 +71,7 @@ place:
 tags:
   - lombok
   - local restaurant
-quickAnswer: >-
-  Elamu Lombok is a Greek restaurant near Kuta Beach in South Lombok, a short
-  drive from the main strip of Jalan Pariwisata Pantai Kuta. It's built a strong
-  reputation (4.8 stars from over 2,400 reviews) for Mediterranean plates —
-  think grilled meats, fresh salads, and dips — in a relaxed, tropical setting.
-  Go for an early dinner, book ahead in peak season, and pair it with a sunset
-  stop at Kuta Beach or Tanjung Aan just before.
+quickAnswer: Elamu Lombok is a Greek restaurant near Kuta Beach in South Lombok, a short drive from the main strip of Jalan Pariwisata Pantai Kuta. It's built a strong reputation (4.8 stars from over 2,400 reviews) for Mediterranean plates (think grilled meats, fresh salads, and dips) in a relaxed, tropical setting. Go for an early dinner, book ahead in peak season, and pair it with a sunset stop at Kuta Beach or Tanjung Aan just before.
 faq:
   - q: How do I get to Elamu Lombok without a car?
     a: >-

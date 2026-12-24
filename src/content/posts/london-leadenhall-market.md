@@ -1,9 +1,6 @@
 ---
 title: 'Leadenhall Market: London Travel Guide (4.4★)'
-description: >-
-  Leadenhall Market is a covered Victorian arcade off Gracechurch Street in the
-  City of London (EC3), a short walk from Bank and Monument stations. 4.4★
-  (24,006 reviews) — what visitors say, hours, and tips.
+description: Leadenhall Market is a covered Victorian arcade off Gracechurch Street in the City of London (EC3), a short walk from Bank and Monument stations. 4.4★ (24,006 reviews). What visitors say, hours, and tips.
 country: United Kingdom
 region: London
 category: hidden-gem

@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: dubai-richard-marx
-srcHash: '444ac438e165'
+srcHash: 'a710f867e81d'
 title: 理查德·马克斯迪拜演唱会：日期、门票与场馆
 description: 2026年10月3日，创作歌手理查德·马克斯（Richard Marx）登陆迪拜可口可乐竞技场。这是他在中东的首场演出。
 quickAnswer: 理查德·马克斯在迪拜可口可乐竞技场（Coca-Cola Arena）的演出日程为2026年10月3日，这是他生平第一次在中东登台。演出只有一晚，场馆位于City Walk街区。门票由可口可乐竞技场的授权票务合作方发售。资深创作歌手在这座场馆开个人专场，吸引来的观众往往年龄层广，而且忠实度高。

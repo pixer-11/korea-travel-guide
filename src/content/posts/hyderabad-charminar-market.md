@@ -1,6 +1,6 @@
 ---
 title: "CHARMINAR MARKET: Hyderabad Travel Guide (4.2★)"
-description: "CHARMINAR MARKET is a small, lightly reviewed market listing on Charminar Kaman Rd in Laad Bazar, the bangle lane of Hyderabad's Old City a short walk from the Charminar monument. 4.2★ (355 reviews) — what visitors say, hours, and tips."
+description: CHARMINAR MARKET is a small, lightly reviewed market listing on Charminar Kaman Rd in Laad Bazar, the bangle lane of Hyderabad's Old City a short walk from the Charminar monument. 4.2★ (355 reviews). What visitors say, hours, and tips.
 country: "India"
 region: "Hyderabad"
 category: "hidden-gem"

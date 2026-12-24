@@ -45,32 +45,15 @@ quickAnswer: >-
   Village itself.
 faq:
   - q: How do I get to Talbing-Go without a car?
-    a: >-
-      Take a local bus from Andong Bus Terminal or Andong Station toward Hahoe
-      Folk Village; the restaurant is right at the Hahoe Mask Museum near the
-      village entrance. Confirm current bus schedules locally, as rural routes
-      can change seasonally.
+    a: Take a local bus from Andong Bus Terminal or Andong Station toward Hahoe Folk Village; the restaurant is right at the Hahoe Mask Museum near the village entrance. Confirm current bus schedules locally, as rural routes can change seasonally.
   - q: How much does a meal cost?
-    a: >-
-      Talbing-Go sits at a moderate price level typical of casual Korean
-      restaurants in the area — expect a filling meal for a reasonable sum,
-      though exact menu prices should be confirmed on-site since they can shift
-      year to year.
+    a: Talbing-Go sits at a moderate price level typical of casual Korean restaurants in the area. Expect a filling meal for a reasonable sum, though exact menu prices should be confirmed on-site since they can shift year to year.
   - q: What's the best time of day to visit?
-    a: >-
-      Aim for an early (11:30 a.m.) or late (after 1:30 p.m.) lunch to avoid the
-      midday crush of tour groups visiting Hahoe Village, especially on weekends
-      and during spring and autumn foliage season.
+    a: Aim for an early (11:30 a.m.) or late (after 1:30 p.m.) lunch to avoid the midday crush of tour groups visiting Hahoe Village, especially on weekends and during spring and autumn foliage season.
   - q: How long should I plan for the meal and museum together?
-    a: >-
-      Budget about 45–60 minutes for a meal and another 30–45 minutes for the
-      Hahoe Mask Museum next door; pair both with 2–3 hours walking the village
-      itself.
+    a: Budget about 45–60 minutes for a meal and another 30–45 minutes for the Hahoe Mask Museum next door; pair both with 2–3 hours walking the village itself.
   - q: What should I order?
-    a: >-
-      Look for Andong jjimdak (braised soy chicken, usually ordered per table)
-      or Andong-sik heotjesatbap (ancestral-style mixed rice), both signature
-      dishes of the region.
+    a: Look for Andong jjimdak (braised soy chicken, usually ordered per table) or Andong-sik heotjesatbap (ancestral-style mixed rice), both signature dishes of the region.
 aiGenerated: true
 draft: false
 photoless: true

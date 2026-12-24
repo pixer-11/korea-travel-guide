@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: york-the-little-apple-bookshop
-srcHash: '0e67132184ec'
+srcHash: '3e8e59cf738e'
 title: 'The Little Apple Bookshop: guía de viaje de York (4.8★)'
 description: Pequeña librería independiente situada en el 13 de High Petergate, en pleno centro de York y a pocos minutos a pie de la catedral (York Minster) y de Bootham Bar. Con una valoración de 4.8★ en 195 reseñas, aquí encontrará la opinión de los visitantes, el horario y algunos consejos.
 quickAnswer: En el número 13 de High Petergate, en el centro de York, se encuentra The Little Apple Bookshop, una pequeña librería independiente a pocos minutos a pie de la catedral (York Minster) y de Bootham Bar. Además de libros para niños y adultos, vende artículos de regalo. Actualmente abre de lunes a sábado de 9am–5:30pm y los domingos de 10am–5pm. Conviene ir a primera hora, antes de que la calle que rodea la catedral se llene de gente.

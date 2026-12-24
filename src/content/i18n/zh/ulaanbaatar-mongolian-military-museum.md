@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: ulaanbaatar-mongolian-military-museum
-srcHash: 'fc1608b0e040'
+srcHash: 'bbab4b0a2b8c'
 title: 蒙古军事博物馆：乌兰巴托旅行指南（4.3★）
 description: 蒙古军事博物馆位于乌兰巴托东部的巴彦珠尔赫区，就在通往特日勒吉的出城路上。评分4.3★（223条评价），游客口碑、开放时间和实用贴士都在这里。
 quickAnswer: 蒙古军事博物馆位于乌兰巴托东部的巴彦珠尔赫区（Bayanzurkh），就在出城前往戈尔希-特日勒吉国家公园（Gorkhi-Terelj National Park）的路上。目前除周二外每天上午10点–下午5点开放，参观时间建议预留一到两小时。和市中心几座大型博物馆相比，这里要清静得多。

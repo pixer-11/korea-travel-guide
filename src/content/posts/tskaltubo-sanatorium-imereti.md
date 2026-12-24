@@ -1,6 +1,6 @@
 ---
 title: "Sanatorium Imereti: Tskaltubo Travel Guide (4.4★)"
-description: "Sanatorium Imereti is one of the abandoned Soviet-era spa sanatoriums on Sulkhan-Saba Street in Tskaltubo, the old radon-spring resort town about 20 minutes by road from Kutaisi. 4.4★ (191 reviews) — what visitors say, hours, and tips."
+description: Sanatorium Imereti is one of the abandoned Soviet-era spa sanatoriums on Sulkhan-Saba Street in Tskaltubo, the old radon-spring resort town about 20 minutes by road from Kutaisi. 4.4★ (191 reviews). What visitors say, hours, and tips.
 country: "Georgia"
 region: "Tskaltubo"
 category: "attraction"

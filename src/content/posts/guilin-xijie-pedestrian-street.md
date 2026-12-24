@@ -1,10 +1,6 @@
 ---
 title: 'Xijie Pedestrian Street: Guilin Travel Guide (4.1★)'
-description: >-
-  Xijie (West Street) is Yangshuo's old pedestrian core — a stone-flagged lane
-  of Ming and Qing-era shopfronts turned cafés, bars and craft stalls, wedged
-  between the Li River and the karst peaks. 4.1★ (259 reviews) — what visitors
-  say, hours, and tips.
+description: Xijie (West Street) is Yangshuo's old pedestrian core — a stone-flagged lane of Ming and Qing-era shopfronts turned cafés, bars and craft stalls, wedged between the Li River and the karst peaks. 4.1★ (259 reviews). What visitors say, hours, and tips.
 country: China
 region: Guilin
 category: hidden-gem
@@ -41,31 +37,15 @@ quickAnswer: >-
   Plan an easy 2-3 hours, more if you linger over a riverside beer at dusk.
 faq:
   - q: How do I get to Xijie from Guilin city?
-    a: >-
-      Take a bus from Guilin's long-distance bus station to Yangshuo (about
-      70-90 minutes), then walk or taxi 10-15 minutes to Xijie. Many visitors
-      instead arrive by Li River cruise, which docks a short walk from the
-      street.
+    a: Take a bus from Guilin's long-distance bus station to Yangshuo (about 70-90 minutes), then walk or taxi 10-15 minutes to Xijie. Many visitors instead arrive by Li River cruise, which docks a short walk from the street.
   - q: How much time should I budget for Xijie?
-    a: >-
-      Two to three hours covers a relaxed wander, some shopping and a meal. It
-      pairs naturally with a river cruise or a countryside bike ride rather than
-      filling a whole day.
+    a: Two to three hours covers a relaxed wander, some shopping and a meal. It pairs naturally with a river cruise or a countryside bike ride rather than filling a whole day.
   - q: When is Xijie quietest?
-    a: >-
-      Early morning, before tour groups arrive from Guilin. Late afternoon into
-      evening is livelier and prettier for photos, but also the most crowded
-      stretch of the day.
+    a: Early morning, before tour groups arrive from Guilin. Late afternoon into evening is livelier and prettier for photos, but also the most crowded stretch of the day.
   - q: What should I eat there?
-    a: >-
-      Beer fish (啤酒鱼) is the signature local dish — best ordered at a sit-down
-      restaurant to share. Stuffed rice noodles and riverside snack stalls are
-      good for something quicker.
+    a: Beer fish (啤酒鱼) is the signature local dish. Best ordered at a sit-down restaurant to share. Stuffed rice noodles and riverside snack stalls are good for something quicker.
   - q: Is Xijie worth visiting if I'm short on time in Guilin?
-    a: >-
-      Yes, if you're already heading to Yangshuo for the karst scenery or a
-      river cruise. It's not worth a special trip from Guilin city on its own
-      for a very tight itinerary.
+    a: Yes, if you're already heading to Yangshuo for the karst scenery or a river cruise. It's not worth a special trip from Guilin city on its own for a very tight itinerary.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-05'

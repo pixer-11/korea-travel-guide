@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: seoul-yeouido-park
-srcHash: 'f159d387a0ce'
+srcHash: 'c9641055b4f0'
 title: 'Parque de Yeouido: guía de viaje de Seúl (4.4★)'
 description: 'El Parque de Yeouido es un extenso corredor verde en la isla de Yeouido, al oeste de Seúl, célebre por su paseo de cerezos (la floración máxima suele darse en la primera semana de abril) y por sus praderas, estanques y sendas para bicicleta libres de tráfico. 4.4★ (6,245 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Parque de Yeouido es un extenso corredor verde en la isla de Yeouido, al oeste de Seúl, célebre por su paseo de cerezos (la floración máxima suele darse en la primera semana de abril) y por sus praderas, estanques y sendas para bicicleta libres de tráfico. Está abierto las 24 horas, la entrada es gratuita, y se llega más fácilmente por la Estación Yeouinaru (Línea 5, Salida 2 o 3). Conviene ir un día entre semana por la mañana o después de la puesta de sol para evitar las multitudes que lo llenan los fines de semana de primavera.

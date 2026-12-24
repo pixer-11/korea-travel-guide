@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: giza-orman-garden
-srcHash: 'db7a7049fd8c'
+srcHash: 'c83ffe3d2f33'
 title: 'Jardín Orman: guía de viaje de Guiza (4.2★)'
 description: 'Junto a la Universidad de El Cairo y frente al Zoológico de Guiza se extiende el Jardín Orman, un gran jardín botánico público. 4.2★ (13,204 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: El Jardín Orman es un gran jardín botánico público de Guiza que linda con la Universidad de El Cairo y queda al otro lado de la calzada del Zoológico de Guiza. La estación de metro más cercana es Universidad de El Cairo (Cairo University), en la Línea 2. Para recorrer los rosales, los cactus y el papiro bastan 1–2 horas. Conviene ir un día laborable por la mañana, porque los viernes y los festivos se llena de familias.

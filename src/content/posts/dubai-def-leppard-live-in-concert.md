@@ -28,7 +28,7 @@ faq:
   - q: Where can I buy tickets safely?
     a: Tickets for this single-date show were sold through Coca-Cola Arena's official website and its authorized ticketing partner for UAE concerts, rather than third-party resale sites.
   - q: Is there anything to do near the arena before the show?
-    a: Yes — City Walk, where the arena sits, has restaurants, cafes, and shopping, and Downtown Dubai (Burj Khalifa, Dubai Mall) is about a 10-15 minute drive away.
+    a: Yes, City Walk, where the arena sits, has restaurants, cafes, and shopping, and Downtown Dubai (Burj Khalifa, Dubai Mall) is about a 10-15 minute drive away.
   - q: What should I wear or bring given Dubai's August heat?
     a: Dubai's August temperatures routinely sit in the mid-40s Celsius outdoors, while the arena runs strong air conditioning inside, so light layers suit both. Larger bags are typically not allowed through security.
 aiGenerated: true

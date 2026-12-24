@@ -1,10 +1,6 @@
 ---
 title: 'Parque Arqueológico: Pisac Travel Guide (4.8★)'
-description: >-
-  Parque Arqueológico Pisac sits on the ridge directly above Pisac town in
-  Peru's Sacred Valley: Inca terraces, temples and a cliff cemetery spread along
-  a mountainside high over the Urubamba River. 4.8★ (10,264 reviews) — what
-  visitors say, hours, and tips.
+description: 'Parque Arqueológico Pisac sits on the ridge directly above Pisac town in Peru''s Sacred Valley: Inca terraces, temples and a cliff cemetery spread along a mountainside high over the Urubamba River. 4.8★ (10,264 reviews). What visitors say, hours, and tips.'
 country: Peru
 region: Pisac
 category: attraction

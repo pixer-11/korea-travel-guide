@@ -62,7 +62,7 @@ Several central streets close to traffic during peak hours, and the metro is unu
 
 The festival builds through the week and peaks on the weekend closest to September 24th, when the correfocs, main castellers exhibition, and closing fireworks over the harbor typically land. Daytime hours on the opening day or two are noticeably lighter: giant-figure parades and family-oriented activities dominate before dusk, while the fire runs and big-name concerts draw the largest crowds after dark.
 
-The full day-by-day program — specific stages, set times, exact processional routes — is typically settled only a few weeks out, so any schedule circulating in advance is provisional.
+The full day-by-day program (specific stages, set times, exact processional routes) is typically settled only a few weeks out, so any schedule circulating in advance is provisional.
 
 ## How to visit like a local
 

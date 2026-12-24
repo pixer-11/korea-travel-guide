@@ -1,9 +1,6 @@
 ---
 title: 'Legazpi Sunday Market: Manila Travel Guide (4.4★)'
-description: >-
-  Legazpi Sunday Market runs every Sunday, 7:30am–2pm, in Legazpi Village,
-  Makati — and only on Sundays, so plan around that. 4.4★ (2,238 reviews) — what
-  visitors say, hours, and tips.
+description: Legazpi Sunday Market runs every Sunday, 7:30am–2pm, in Legazpi Village, Makati, and only on Sundays, so plan around that. 4.4★ (2,238 reviews). What visitors say, hours, and tips.
 country: Philippines
 region: Manila
 category: hidden-gem
@@ -48,33 +45,18 @@ place:
 tags:
   - manila
   - local market
-quickAnswer: >-
-  Legazpi Sunday Market runs every Sunday, 7:30am–2pm, in Legazpi Village,
-  Makati — and only on Sundays, so plan around that. Arrive by 8:30am for the
-  best food stalls before the midday crowd and heat hit around 11am. Come
-  hungry, bring cash, and budget an hour or two to graze and browse.
+quickAnswer: Legazpi Sunday Market runs every Sunday, 7:30am–2pm, in Legazpi Village, Makati, and only on Sundays, so plan around that. Arrive by 8:30am for the best food stalls before the midday crowd and heat hit around 11am. Come hungry, bring cash, and budget an hour or two to graze and browse.
 faq:
   - q: What are the opening hours for Legazpi Sunday Market?
-    a: >-
-      It's open only on Sundays, from 7:30am to 2:00pm. It's closed every other
-      day of the week.
+    a: It's open only on Sundays, from 7:30am to 2:00pm. It's closed every other day of the week.
   - q: What's the quietest time to visit?
-    a: >-
-      Arrive right at or shortly after opening, around 7:30–8:30am, before the
-      late-morning crowd and heat build up.
+    a: Arrive right at or shortly after opening, around 7:30–8:30am, before the late-morning crowd and heat build up.
   - q: How do I get to Legazpi Sunday Market?
-    a: >-
-      It's located on Legazpi Street in Legazpi Village, Makati, near Washington
-      SyCip Park. A Grab ride or taxi from anywhere in Makati or Metro Manila is
-      the easiest option, as there's no nearby MRT station.
+    a: It's located on Legazpi Street in Legazpi Village, Makati, near Washington SyCip Park. A Grab ride or taxi from anywhere in Makati or Metro Manila is the easiest option, as there's no nearby MRT station.
   - q: How much time should I budget for a visit?
-    a: >-
-      Plan for 60 to 90 minutes to eat, graze multiple food stalls, and browse
-      the furniture and produce sections without rushing.
+    a: Plan for 60 to 90 minutes to eat, graze multiple food stalls, and browse the furniture and produce sections without rushing.
   - q: Do vendors accept cards?
-    a: >-
-      Mostly no — bring cash, since many small stalls are cash-only and exact
-      change helps move things along at busy counters.
+    a: Mostly no. Bring cash, since many small stalls are cash-only and exact change helps move things along at busy counters.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-16'

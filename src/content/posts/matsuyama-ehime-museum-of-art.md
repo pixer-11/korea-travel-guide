@@ -1,6 +1,6 @@
 ---
 title: "Ehime Museum of Art: Matsuyama Travel Guide (4.1★)"
-description: "The Ehime Museum of Art sits in Horinouchi Park in central Matsuyama, at the foot of the hill that Matsuyama Castle stands on, a short walk from the Minami-Horibata tram stop. 4.1★ (1,896 reviews) — what visitors say, hours, and tips."
+description: The Ehime Museum of Art sits in Horinouchi Park in central Matsuyama, at the foot of the hill that Matsuyama Castle stands on, a short walk from the Minami-Horibata tram stop. 4.1★ (1,896 reviews). What visitors say, hours, and tips.
 country: "Japan"
 region: "Matsuyama"
 category: "attraction"

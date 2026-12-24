@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: toronto-toronto-skyline-viewpoint
-srcHash: '94f53f3b4737'
+srcHash: '47433ab4a70c'
 title: 多伦多天际线观景点旅行指南（4.8★）
 description: 多伦多天际线观景点位于多伦多群岛的渡轮码头，与市中心隔内港相望，整条天际线尽收眼底，加拿大国家电视塔正居其中。评分4.8★（1,500条评价），游客口碑、开放时间与实用贴士一文看全。
 quickAnswer: 多伦多天际线观景点位于多伦多群岛的渡轮码头，与市中心隔内港相望，整条天际线一览无余，加拿大国家电视塔正居画面中央。从湾街（Bay Street）南端的杰克·莱顿渡轮码头（Jack Layton Ferry Terminal）搭乘市营渡轮即可前往，地铁1号线联合车站（Union Station）步行过去不远。最好傍晚出发，一直待到黄昏；出门前记得查一下当季的渡轮时刻表。

@@ -45,14 +45,7 @@ place:
 tags:
   - nagoya
   - hidden gem
-quickAnswer: >-
-  Noritake Garden is a redeveloped ceramics-factory site in Nishi Ward, about a
-  10-minute walk from Kamejima Station on the Higashiyama subway line, offering
-  a small museum, a working kiln chimney, craft workshops, gardens, and a shop
-  selling Noritake tableware. Budget about 1.5–2 hours, and go on a weekday
-  morning to see the studio artisans at work without crowds. Entry to the
-  gardens themselves is typically free or low-cost, with a separate small fee
-  for the museum/craft center — confirm current prices before you go.
+quickAnswer: Noritake Garden is a redeveloped ceramics-factory site in Nishi Ward, about a 10-minute walk from Kamejima Station on the Higashiyama subway line, offering a small museum, a working kiln chimney, craft workshops, gardens, and a shop selling Noritake tableware. Budget about 1.5–2 hours, and go on a weekday morning to see the studio artisans at work without crowds. Entry to the gardens themselves is typically free or low-cost, with a separate small fee for the museum/craft center. Confirm current prices before you go.
 faq:
   - q: How do I get to Noritake Garden from Nagoya Station?
     a: >-

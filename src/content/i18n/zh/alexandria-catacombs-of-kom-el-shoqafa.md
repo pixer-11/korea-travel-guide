@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: alexandria-catacombs-of-kom-el-shoqafa
-srcHash: '876147a760c9'
+srcHash: 'a22e3f8e4d1f'
 title: 孔姆舒卡法地下墓穴：亚历山大旅行指南（4.5★）
 description: 孔姆舒卡法地下墓穴位于亚历山大的卡尔穆兹区，步行不远就能到庞贝柱。这里获评4.5★（6,648条评价），本文整理了游客评价、开放时间和参观建议。
 quickAnswer: 孔姆舒卡法地下墓穴（Catacombs of Kom el Shoqafa）位于亚历山大的卡尔穆兹区（Karmouz），离庞贝柱只有几步路。这座罗马时代的墓葬群凿岩而建，年代可追溯到2世纪，里面的埃及神祇身披罗马铠甲。目前开放时间为上午9点至下午4点。参观约需一小时，最好开门就到，赶在开罗来的一日游团之前进去。

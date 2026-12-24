@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: toronto-royal-ontario-museum
-srcHash: '07eabc40ef89'
+srcHash: 'b8dc29ddf53e'
 title: 'Royal Ontario Museum: guía de viaje de Toronto (4.7★)'
 description: El Royal Ontario Museum se encuentra en la esquina de Bloor Street West y Queen's Park, en Toronto, junto a la estación Museum de la Línea 1. Con una valoración de 4.7★ (44,308 reseñas), le contamos qué opinan los visitantes, cuáles son sus horarios y algunos consejos útiles.
 quickAnswer: En la esquina de Bloor Street West y Queen's Park, en Toronto, se alza el Royal Ontario Museum, justo al lado de la estación Museum de la Línea 1. Es el gran museo canadiense de historia natural y culturas del mundo. Actualmente abre de martes a domingo, de 10am a 5:30pm, y cierra los lunes. Como los fines de semana se llena entre las 11am y las 5pm, conviene ir un día laborable o llegar a la puerta a las 10am, cuando abre.

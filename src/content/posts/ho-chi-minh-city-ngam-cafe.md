@@ -1,6 +1,6 @@
 ---
 title: 'Ngam Cafe: Ho Chi Minh City Travel Guide'
-description: 'Ngam Cafe in Ho Chi Minh City, Vietnam — a new/trending spot: what it is, where it is, and how to visit.'
+description: Ngam Cafe is a retro-styled coffee shop in Ho Chi Minh City that has been circulating hard on Vietnamese TikTok and Instagram for its vinyl-record walls and cluttered, nostalgic bookshelves.
 country: Vietnam
 region: Ho Chi Minh City
 category: trendy

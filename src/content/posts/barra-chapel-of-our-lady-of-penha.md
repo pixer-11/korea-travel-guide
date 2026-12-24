@@ -1,9 +1,6 @@
 ---
 title: 'Chapel of Our Lady of Penha: Barra Travel Guide (4.6★)'
-description: >-
-  The Chapel of Our Lady of Penha sits on the summit of Penha Hill in Barra, on
-  Macau's southern peninsula. 4.6★ (695 reviews) — what visitors say, hours, and
-  tips.
+description: The Chapel of Our Lady of Penha sits on the summit of Penha Hill in Barra, on Macau's southern peninsula. 4.6★ (695 reviews). What visitors say, hours, and tips.
 country: Macau
 region: Barra
 category: hidden-gem

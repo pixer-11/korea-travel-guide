@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: quebec-city-bistro-l-orygine
-srcHash: '4aec5b678c2b'
+srcHash: 'c42281658194'
 title: 'Bistro L''Orygine: dónde comer en la ciudad de Quebec (4.7★)'
 description: Bistro L'Orygine es un restaurante de cenas de estilo rústico chic en el 36 ½ Rue Saint-Pierre, en el Viejo Puerto (Ciudad Baja) de Quebec. Con 4.7★ (963 reseñas), le contamos qué opinan los visitantes, sus horarios y algunos consejos.
 quickAnswer: En el 36 ½ Rue Saint-Pierre, en pleno Viejo Puerto (Ciudad Baja) de Quebec, se encuentra Bistro L'Orygine, un restaurante de cenas con estética rústica chic. Su cocina es refinada, ecológica y basada en productos locales, y cuenta con terraza. Los precios son algo elevados y, por ahora, solo abre para cenar, de 5–10pm todos los días. Conviene reservar con antelación y bajar directamente desde el Château Frontenac en el funicular o por la Côte de la Montagne.

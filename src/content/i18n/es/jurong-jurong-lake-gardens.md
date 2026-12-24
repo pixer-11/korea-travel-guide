@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: jurong-jurong-lake-gardens
-srcHash: 'abe8e1f73a01'
+srcHash: '0b7f15b6b005'
 title: 'Jurong Lake Gardens: Guía de viaje (4,6★)'
 description: 'Jurong Lake Gardens es el parque más grande de Singapur fuera del centro de la ciudad y rodea el lago Jurong con un sendero elevado entre humedales, zonas de juego, un área para perros y kayak. 4,6★ (6.528 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: Jurong Lake Gardens es el parque más grande de Singapur fuera del centro de la ciudad y rodea el lago Jurong con un sendero elevado entre humedales, zonas de juego, un área para perros y kayak. Está abierto las 24 horas del día, así que la mejor opción para evitar las multitudes es ir temprano por la mañana (antes de las 8:00); los fines de semana se llena de 8:00 a 22:00. Calcule medio día para la visita y lleve calzado cerrado para recorrer el sendero del bosque pantanoso.

@@ -1,9 +1,6 @@
 ---
 title: 'Jurong Lake Gardens: Travel Guide (4.6★)'
-description: >-
-  Jurong Lake Gardens is Singapore's largest park outside the city centre,
-  wrapped around Jurong Lake with a wetland boardwalk, playgrounds, a dog run
-  and kayaking. 4.6★ (6,528 reviews) — what visitors say, hours, and tips.
+description: Jurong Lake Gardens is Singapore's largest park outside the city centre, wrapped around Jurong Lake with a wetland boardwalk, playgrounds, a dog run and kayaking. 4.6★ (6,528 reviews). What visitors say, hours, and tips.
 country: Singapore
 region: Jurong
 category: attraction
@@ -63,33 +60,18 @@ place:
 tags:
   - jurong
   - top attraction
-quickAnswer: >-
-  Jurong Lake Gardens is Singapore's largest park outside the city centre,
-  wrapped around Jurong Lake with a wetland boardwalk, playgrounds, a dog run
-  and kayaking. It's open 24 hours daily, so early morning (before 8am) is your
-  best bet to beat the crowds — weekends get busy from 8am to 10pm. Budget half
-  a day, and wear closed shoes for the swamp forest boardwalk.
+quickAnswer: Jurong Lake Gardens is Singapore's largest park outside the city centre, wrapped around Jurong Lake with a wetland boardwalk, playgrounds, a dog run and kayaking. It's open 24 hours daily, so early morning (before 8am) is your best bet to beat the crowds. Weekends get busy from 8am to 10pm. Budget half a day, and wear closed shoes for the swamp forest boardwalk.
 faq:
   - q: How do I get to Jurong Lake Gardens without a car?
-    a: >-
-      Take the East-West Line MRT to either Lakeside or Chinese Garden station —
-      both are about a 10-minute walk from the park's edges.
+    a: Take the East-West Line MRT to either Lakeside or Chinese Garden station — both are about a 10-minute walk from the park's edges.
   - q: What time is quietest to visit?
-    a: >-
-      Weekday mornings before 8am are calmest. Weekends stay busy from 8am to
-      10pm, so avoid that window if you want space to yourself.
+    a: Weekday mornings before 8am are calmest. Weekends stay busy from 8am to 10pm, so avoid that window if you want space to yourself.
   - q: How long should I spend there?
-    a: >-
-      Plan for two to three hours to cover the Grasslands and the Rasau
-      Boardwalk properly; add more if you want to try kayaking.
+    a: Plan for two to three hours to cover the Grasslands and the Rasau Boardwalk properly; add more if you want to try kayaking.
   - q: Is there an entry fee?
-    a: >-
-      No, the gardens are free and open 24 hours a day. Activities like kayaking
-      or dragon boating at Neram Streams may carry their own separate cost.
+    a: No, the gardens are free and open 24 hours a day. Activities like kayaking or dragon boating at Neram Streams may carry their own separate cost.
   - q: Is it worth combining with anything nearby?
-    a: >-
-      Yes — the Chinese Garden and Japanese Garden sit right next door and are
-      an easy add-on walk.
+    a: Yes, the Chinese Garden and Japanese Garden sit right next door and are an easy add-on walk.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-09'

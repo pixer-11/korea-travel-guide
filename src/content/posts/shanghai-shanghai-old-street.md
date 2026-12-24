@@ -1,6 +1,6 @@
 ---
 title: "Shanghai Old Street: Travel Guide (4.4★)"
-description: "Shanghai Old Street (上海老街) is a restored shopping lane along Fangbang Middle Road in Huangpu District, Shanghai. It runs west from the Yu Garden bazaar. 4.4★ (877 reviews) — what visitors say, hours, and tips."
+description: Shanghai Old Street (上海老街) is a restored shopping lane along Fangbang Middle Road in Huangpu District, Shanghai. It runs west from the Yu Garden bazaar. 4.4★ (877 reviews). What visitors say, hours, and tips.
 country: "China"
 region: "Shanghai"
 category: "hidden-gem"

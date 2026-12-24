@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: el-chalten-el-chalten
-srcHash: 'd971bdb8388b'
+srcHash: '4596044729cb'
 title: 'El Chaltén: guía de viaje (4.8★)'
 description: El Chaltén es un pequeño pueblo de trekking de Santa Cruz (Argentina) que se extiende sobre la Avenida San Martín. Desde él parten las caminatas al Fitz Roy y al Cerro Torre, en el Parque Nacional Los Glaciares. Con 4.8★ (2,447 reseñas), aquí encontrará la opinión de los visitantes, los horarios y consejos prácticos.
 quickAnswer: Sobre la Avenida San Martín, en Santa Cruz (Argentina), se extiende El Chaltén, un pequeño pueblo de trekking del que parten las caminatas al Fitz Roy y al Cerro Torre, en el Parque Nacional Los Glaciares. La mejor época para ir va de noviembre a marzo. Conviene reservar como mínimo dos días completos de caminata. Se llega por carretera desde El Calafate, situado unas tres horas al sur.

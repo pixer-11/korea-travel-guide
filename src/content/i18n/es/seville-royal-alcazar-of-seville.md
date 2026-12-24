@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: seville-royal-alcazar-of-seville
-srcHash: 'cd183a114cc3'
+srcHash: '7ed827ff15d3'
 title: 'Real Alcázar de Sevilla: Guía de viaje'
 description: El Real Alcázar de Sevilla es un palacio real todavía en funcionamiento situado en el Casco Antiguo, valorado por sus salas de palacio mudéjares, sus patios de azulejos y sus extensos jardines.
 quickAnswer: El Real Alcázar de Sevilla es un palacio real todavía en funcionamiento situado en el Casco Antiguo, valorado por sus salas de palacio mudéjares, sus patios de azulejos y sus extensos jardines. Planifica entre 2,5 y 3 horas y reserva las entradas con hora fija en línea con bastante antelación, ya que suelen agotarse. Ve justo a la apertura (normalmente a las 9:30h) para evitar el calor y las aglomeraciones, y combina la visita con la cercana Catedral de Sevilla y la Giralda, a dos minutos a pie.
@@ -35,10 +35,10 @@ Si llegas desde la estación de tren de Santa Justa, un taxi o el autobús C1/C2
 Compra las entradas en línea con antelación y con una franja horaria específica: este es el consejo práctico más importante, ya que las colas sin reserva en temporada alta pueden suponer esperas de una hora o más, y las entradas sí se agotan con días de antelación en primavera y otoño. Las franjas de la mañana (el palacio suele abrir alrededor de las 9:30h) son más frescas y tienen menos aglomeraciones que las del mediodía.
 
 En el interior, prioriza:
-- **Palacio de Don Pedro** — el corazón mudéjar del conjunto, que incluye el Patio de las Doncellas, con su jardín hundido y su arcada de doble altura añadida en el siglo XVI.
-- **Salón de Embajadores** — una sala ceremonial abovedada con una espectacular cúpula de madera en forma de media naranja.
+- **Palacio de Don Pedro**: el corazón mudéjar del conjunto, que incluye el Patio de las Doncellas, con su jardín hundido y su arcada de doble altura añadida en el siglo XVI.
+- **Salón de Embajadores**: una sala ceremonial abovedada con una espectacular cúpula de madera en forma de media naranja.
 - **Patio del Yeso**, una de las secciones más antiguas que se conservan, anterior a la reconstrucción de Pedro I.
-- **Los Jardines** — mucho más extensos de lo que la mayoría de los primerizos esperan; busca la Galería de Grutesco (una galería elevada a lo largo de una antigua muralla de la ciudad), el Estanque de Mercurio y el laberíntico Jardín de las Danzas.
+- **Los Jardines**: mucho más extensos de lo que la mayoría de los primerizos esperan; busca la Galería de Grutesco (una galería elevada a lo largo de una antigua muralla de la ciudad), el Estanque de Mercurio y el laberíntico Jardín de las Danzas.
 - **Los Cuartos Reales** (Cuarto Real Alto), una entrada opcional con coste adicional y horario independiente que muestra las estancias que la familia real sigue utilizando hoy en día; merece la pena para quienes tengan un interés especial en la presencia continuada de la monarquía en este lugar.
 
 Calcula un mínimo de 2,5 a 3 horas; los amantes de los jardines y los fotógrafos suelen quedarse cerca de 4.

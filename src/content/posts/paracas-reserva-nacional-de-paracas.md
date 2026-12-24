@@ -1,9 +1,6 @@
 ---
 title: 'Reserva Nacional de Paracas: Travel Guide (4.6★)'
-description: >-
-  Reserva Nacional de Paracas is the coastal desert reserve just south of
-  Paracas town on Peru's south coast. 4.6★ (7,451 reviews) — what visitors say,
-  hours, and tips.
+description: Reserva Nacional de Paracas is the coastal desert reserve just south of Paracas town on Peru's south coast. 4.6★ (7,451 reviews). What visitors say, hours, and tips.
 country: Peru
 region: Paracas
 category: attraction

@@ -1,10 +1,6 @@
 ---
 title: 'Tjong A Fie Mansion: Medan Travel Guide (4.6★)'
-description: >-
-  Tjong A Fie Mansion is a beautifully restored 1895 merchant's house in Medan's
-  old Kesawan district, open daily 9am–5pm with guided walk-throughs of its
-  courtyards, ballroom and family altar. 4.6★ (3,688 reviews) — what visitors
-  say, hours, and tips.
+description: Tjong A Fie Mansion is a beautifully restored 1895 merchant's house in Medan's old Kesawan district, open daily 9am–5pm with guided walk-throughs of its courtyards, ballroom and family altar. 4.6★ (3,688 reviews). What visitors say, hours, and tips.
 country: Indonesia
 region: Medan
 category: attraction
@@ -64,27 +60,15 @@ quickAnswer: >-
   minutes.
 faq:
   - q: What are the opening hours?
-    a: >-
-      Tjong A Fie Mansion is open every day of the week, 9:00 AM to 5:00 PM.
-      Confirm before visiting, as hours can shift around public holidays.
+    a: Tjong A Fie Mansion is open every day of the week, 9:00 AM to 5:00 PM. Confirm before visiting, as hours can shift around public holidays.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekday mornings between 9am and 10am are the calmest. On weekends, crowds
-      build steadily and stay busy from 11am to 4pm, so aim for the moment it
-      opens if you're going on a Saturday or Sunday.
+    a: Weekday mornings between 9am and 10am are the calmest. On weekends, crowds build steadily and stay busy from 11am to 4pm, so aim for the moment it opens if you're going on a Saturday or Sunday.
   - q: How long should I spend there?
-    a: >-
-      Plan for 45 minutes to an hour, including a guided walkthrough of the main
-      rooms, courtyard, and small document gallery.
+    a: Plan for 45 minutes to an hour, including a guided walkthrough of the main rooms, courtyard, and small document gallery.
   - q: How do I get there?
-    a: >-
-      It's in Kesawan on Jalan Jend. Ahmad Yani No.105, an easy walk from
-      Merdeka Walk and the old Medan train station. Most visitors arrive by
-      Grab, Gojek, or taxi, since street parking is limited.
+    a: It's in Kesawan on Jalan Jend. Ahmad Yani No.105, an easy walk from Merdeka Walk and the old Medan train station. Most visitors arrive by Grab, Gojek, or taxi, since street parking is limited.
   - q: Is it worth doing with other nearby sights?
-    a: >-
-      Yes — pair it with a stroll past Kesawan's colonial shophouses and the old
-      Medan train station, then finish at Merdeka Walk for food or coffee.
+    a: Yes, pair it with a stroll past Kesawan's colonial shophouses and the old Medan train station, then finish at Merdeka Walk for food or coffee.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-16'

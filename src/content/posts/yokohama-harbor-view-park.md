@@ -1,9 +1,6 @@
 ---
 title: 'Harbor View Park: Yokohama Travel Guide (4.4★)'
-description: >-
-  Harbor View Park (Minato no Mieru Oka Koen) sits on the Yamate bluff in Naka
-  Ward, Yokohama, above the Bashamichi and Motomachi districts. 4.4★ (1,939
-  reviews) — what visitors say, hours, and tips.
+description: Harbor View Park (Minato no Mieru Oka Koen) sits on the Yamate bluff in Naka Ward, Yokohama, above the Bashamichi and Motomachi districts. 4.4★ (1,939 reviews). What visitors say, hours, and tips.
 country: Japan
 region: Yokohama
 category: attraction

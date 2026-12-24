@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: tashkent-restaurant-caravan
-srcHash: '9dc35569eafa'
+srcHash: 'd8350dd2f3ff'
 title: 'Restaurant Caravan: dónde comer en Taskent'
-description: 'Restaurant Caravan, en Taskent (Uzbekistán), es uno de los locales de moda del momento: qué es, dónde está y cómo planear la visita.'
+description: Restaurant Caravan es un restaurante uzbeko de varias plantas en Taskent, conocido por servir dos estilos distintos de plov y por atraer a un público que incluye celebridades locales.
 quickAnswer: 'Restaurant Caravan es un restaurante uzbeko de varias plantas en Taskent, conocido por servir dos estilos distintos de plov y por atraer a un público que incluye celebridades locales. Conviene concebirlo como una comida formal, sentados a la mesa, más que como una parada rápida: cuenta con un comedor interior de madera oscura y una terraza de verano para los meses más cálidos. Si es posible, reserve con antelación y confirme el horario vigente antes de ir, ya que esta guía no puede garantizar un horario en tiempo real.'
 faq:
   - q: ¿Dónde está ubicado Restaurant Caravan?

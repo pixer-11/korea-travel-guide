@@ -69,32 +69,15 @@ quickAnswer: >-
   expect to share a table.
 faq:
   - q: How do I get to Chinatown Complex by MRT?
-    a: >-
-      Take the North-East Line or Downtown Line to Chinatown Station, use Exit
-      A, then walk about 5-8 minutes along Pagoda Street to Smith Street. Outram
-      Park Station is a bit further but works if you're coming from the
-      East-West or Thomson-East Coast lines.
+    a: Take the North-East Line or Downtown Line to Chinatown Station, use Exit A, then walk about 5-8 minutes along Pagoda Street to Smith Street. Outram Park Station is a bit further but works if you're coming from the East-West or Thomson-East Coast lines.
   - q: How much should I budget for a meal here?
-    a: >-
-      It's priced as a typical hawker centre (price level 2 of 4)—most
-      individual dishes are inexpensive, and a satisfying meal sampling two or
-      three stalls usually costs well under what you'd pay at a sit-down
-      restaurant. Exact prices vary by stall, so check the posted menu boards.
+    a: It's priced as a typical hawker centre (price level 2 of 4). Most individual dishes are inexpensive, and a satisfying meal sampling two or three stalls usually costs well under what you'd pay at a sit-down restaurant. Exact prices vary by stall, so check the posted menu boards.
   - q: What's the best time to visit to avoid crowds?
-    a: >-
-      Weekday mornings before 11am or mid-afternoon (2-4pm) are quietest. Avoid
-      weekday lunch (12-1:30pm) and weekend late mornings, when both the market
-      and food stalls are at their busiest.
+    a: Weekday mornings before 11am or mid-afternoon (2-4pm) are quietest. Avoid weekday lunch (12-1:30pm) and weekend late mornings, when both the market and food stalls are at their busiest.
   - q: How long should I plan to spend there?
-    a: >-
-      Budget 45-90 minutes for a meal, longer if you want to browse the
-      ground-floor wet market or queue for a Michelin-listed stall like the soya
-      sauce chicken rice counter.
+    a: Budget 45-90 minutes for a meal, longer if you want to browse the ground-floor wet market or queue for a Michelin-listed stall like the soya sauce chicken rice counter.
   - q: What else is nearby to combine with a meal?
-    a: >-
-      Buddha Tooth Relic Temple and Sri Mariamman Temple are both within easy
-      walking distance, and Amoy Street Food Centre offers a second hawker
-      option if you want to keep exploring Chinatown's food scene.
+    a: Buddha Tooth Relic Temple and Sri Mariamman Temple are both within easy walking distance, and Amoy Street Food Centre offers a second hawker option if you want to keep exploring Chinatown's food scene.
 aiGenerated: true
 updatedDate: '2026-12-01'
 ---

@@ -1,6 +1,6 @@
 ---
 title: "Adelaide Himeji Garden: Travel Guide (4.7★)"
-description: "Adelaide Himeji Garden is a small traditional Japanese garden on the corner of South Terrace and Glen Osmond Road, on the southern edge of Adelaide's city centre. 4.7★ (3,487 reviews) — what visitors say, hours, and tips."
+description: Adelaide Himeji Garden is a small traditional Japanese garden on the corner of South Terrace and Glen Osmond Road, on the southern edge of Adelaide's city centre. 4.7★ (3,487 reviews). What visitors say, hours, and tips.
 country: "Australia"
 region: "Adelaide"
 category: "hidden-gem"

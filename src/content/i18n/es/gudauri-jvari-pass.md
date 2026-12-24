@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: gudauri-jvari-pass
-srcHash: '3649528c3478'
+srcHash: 'd8f9e5cc72bf'
 title: 'Paso de Jvari: guía de viaje desde Gudauri (4.7★)'
 description: A unos 2,379 m de altitud, el Paso de Jvari es el punto más alto de la Carretera Militar Georgiana (E117) y queda a poca distancia al norte de la estación de esquí de Gudauri, camino de Stepantsminda (Kazbegi). Con una valoración de 4.7★ (580 reseñas), reunimos aquí las opiniones de los visitantes, los horarios y nuestros consejos.
 quickAnswer: A unos 2,379 m de altitud, el Paso de Jvari es el punto más alto de la Carretera Militar Georgiana (E117). Se encuentra a poca distancia en coche al norte de la estación de esquí de Gudauri, en dirección a Stepantsminda (Kazbegi). Basta con dedicarle una parada de 20–40 minutos para hacer fotos y estirar las piernas, idealmente con la luz limpia de la mañana y entre finales de primavera y otoño. En invierno conviene consultar el estado de la carretera antes de salir, ya que las avalanchas pueden obligar a cerrar el paso.

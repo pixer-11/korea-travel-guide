@@ -67,27 +67,15 @@ quickAnswer: >-
   the space rather than just snap photos.
 faq:
   - q: How do I get to XLIII Specialty Coffee from central Da Nang?
-    a: >-
-      Use Grab or a taxi for a straightforward 10–15 minute ride to Ngũ Hành Sơn
-      district; motorbike is also common if you're comfortable riding in
-      Vietnamese traffic.
+    a: Use Grab or a taxi for a straightforward 10–15 minute ride to Ngũ Hành Sơn district; motorbike is also common if you're comfortable riding in Vietnamese traffic.
   - q: Is XLIII Specialty Coffee expensive?
-    a: >-
-      It's priced above typical local cà phê stalls (moderate-to-higher price
-      level), reflecting its design, space, and specialty drink menu, but it's
-      still affordable by international café standards.
+    a: It's priced above typical local cà phê stalls (moderate-to-higher price level), reflecting its design, space, and specialty drink menu, but it's still affordable by international café standards.
   - q: How long should I plan to stay?
-    a: >-
-      At least an hour — the multi-level layout and garden seating are meant to
-      be explored and enjoyed, not rushed through.
+    a: At least an hour — the multi-level layout and garden seating are meant to be explored and enjoyed, not rushed through.
   - q: What should I order?
-    a: >-
-      Try a classic cà phê sữa đá or a specialty single-origin drink; the café's
-      name signals a focus on quality beans beyond basic instant coffee.
+    a: Try a classic cà phê sữa đá or a specialty single-origin drink; the café's name signals a focus on quality beans beyond basic instant coffee.
   - q: Can I combine this with other Da Nang attractions?
-    a: >-
-      Yes — it's close to the Marble Mountains and a short ride from My Khe
-      Beach, making it an easy midday stop between the two.
+    a: Yes, it's close to the Marble Mountains and a short ride from My Khe Beach, making it an easy midday stop between the two.
 aiGenerated: true
 updatedDate: '2026-12-02'
 draft: true

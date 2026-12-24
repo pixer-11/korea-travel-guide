@@ -1,9 +1,6 @@
 ---
 title: 'Flower Dome: Marina Bay Travel Guide (4.7★)'
-description: >-
-  Flower Dome at Gardens by the Bay is the world's largest columnless
-  glasshouse, located at 18 Marina Gardens Dr on the Bay South side in Marina
-  Bay. 4.7★ (27,028 reviews) — what visitors say, hours, and tips.
+description: Flower Dome at Gardens by the Bay is the world's largest columnless glasshouse, located at 18 Marina Gardens Dr on the Bay South side in Marina Bay. 4.7★ (27,028 reviews). What visitors say, hours, and tips.
 country: Singapore
 region: Marina Bay
 category: attraction

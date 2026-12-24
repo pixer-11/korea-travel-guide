@@ -1,9 +1,6 @@
 ---
 title: 'Japanese Garden: Jurong Travel Guide (4.5★)'
-description: >-
-  Japanese Garden in Jurong is a quiet, traditionally landscaped island park
-  with ponds, stone lanterns and arched bridges — open daily 5:30am to midnight.
-  4.5★ (927 reviews) — what visitors say, hours, and tips.
+description: Japanese Garden in Jurong is a quiet, traditionally landscaped island park with ponds, stone lanterns and arched bridges — open daily 5:30am to midnight. 4.5★ (927 reviews). What visitors say, hours, and tips.
 country: Singapore
 region: Jurong
 category: hidden-gem
@@ -60,26 +57,15 @@ quickAnswer: >-
   Chinese Garden for a fuller loop.
 faq:
   - q: How do I get to Japanese Garden in Jurong?
-    a: >-
-      Take the Jurong Region Line to Chinese Garden MRT station, then walk about
-      10–15 minutes through Jurong Lake Gardens to the causeway entrance on Yuan
-      Ching Rd.
+    a: Take the Jurong Region Line to Chinese Garden MRT station, then walk about 10–15 minutes through Jurong Lake Gardens to the causeway entrance on Yuan Ching Rd.
   - q: Is there an entrance fee?
-    a: >-
-      No, entry is free and there's no ticket booth — you can walk in anytime
-      during opening hours.
+    a: No, entry is free and there's no ticket booth. You can walk in anytime during opening hours.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekday mornings before 8am or evenings after 6pm are calmest. Weekends
-      get busier from 9am to 10pm, so avoid that window if you want solitude.
+    a: Weekday mornings before 8am or evenings after 6pm are calmest. Weekends get busier from 9am to 10pm, so avoid that window if you want solitude.
   - q: How long should I plan to spend there?
-    a: >-
-      Most visitors spend 45 minutes to an hour and a half, longer if you sit by
-      the pond or combine it with the adjacent Chinese Garden.
+    a: Most visitors spend 45 minutes to an hour and a half, longer if you sit by the pond or combine it with the adjacent Chinese Garden.
   - q: What's nearby if I want to extend the visit?
-    a: >-
-      The Chinese Garden sits right next door across the lake, and Jurong Lake
-      Gardens more broadly offers additional walking trails and picnic lawns.
+    a: The Chinese Garden sits right next door across the lake, and Jurong Lake Gardens more broadly offers additional walking trails and picnic lawns.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-09'

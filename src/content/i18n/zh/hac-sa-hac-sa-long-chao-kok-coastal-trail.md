@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: hac-sa-hac-sa-long-chao-kok-coastal-trail
-srcHash: '2e0249f077cb'
+srcHash: 'cc2208e8f35a'
 title: 黑沙龙爪角海岸径：澳门黑沙旅行指南
 description: 黑沙龙爪角海岸径是澳门路环的一条短途海岸步道，从黑沙海滩东端出发，沿花岗岩海岸一路走到龙爪角岬角。评分4.6★（171条评价），这里汇总了游客口碑、开放时间和实用贴士。
 quickAnswer: 黑沙龙爪角海岸径（Hac Sá Long Chao Kok Coastal Trail）位于澳门路环，是一条不长的海岸步道。步道从黑沙海滩东端起步，沿着花岗岩海岸一直通到龙爪角岬角。这条路全天开放，不过最理想的时间是10月至12月间干爽凉快的早晨。建议白天前往，记得带水。算上沿途歇脚，轻松走上一两个小时就够了。

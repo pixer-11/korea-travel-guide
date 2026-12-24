@@ -1,10 +1,6 @@
 ---
 title: 'Kaiserpfalz Kaiserswerth: Düsseldorf Travel Guide (4.6★)'
-description: >-
-  Kaiserpfalz Kaiserswerth is the ruin of a 12th-century imperial palace on the
-  Rhine in Düsseldorf's northern Kaiserswerth district, about half an hour from
-  the centre on the U79 Stadtbahn. 4.6★ (3,493 reviews) — what visitors say,
-  hours, and tips.
+description: Kaiserpfalz Kaiserswerth is the ruin of a 12th-century imperial palace on the Rhine in Düsseldorf's northern Kaiserswerth district, about half an hour from the centre on the U79 Stadtbahn. 4.6★ (3,493 reviews). What visitors say, hours, and tips.
 country: Germany
 region: Düsseldorf
 category: attraction

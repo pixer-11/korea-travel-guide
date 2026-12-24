@@ -1,9 +1,6 @@
 ---
 title: 'Independence Monument: Phnom Penh Travel Guide (4.5★)'
-description: >-
-  Independence Monument in Phnom Penh sits at the intersection of Norodom
-  Boulevard and Sihanouk Boulevard, right in the heart of the city's diplomatic
-  quarter. 4.5★ (5,386 reviews) — what visitors say, hours, and tips.
+description: Independence Monument in Phnom Penh sits at the intersection of Norodom Boulevard and Sihanouk Boulevard, right in the heart of the city's diplomatic quarter. 4.5★ (5,386 reviews). What visitors say, hours, and tips.
 country: Cambodia
 region: Phnom Penh
 category: hidden-gem
@@ -58,27 +55,15 @@ quickAnswer: >-
   riverside spots for a fuller evening.
 faq:
   - q: Where exactly is Independence Monument located?
-    a: >-
-      It stands at the roundabout where Norodom Boulevard meets Sihanouk
-      Boulevard in central Phnom Penh, a short walk south of the Royal Palace
-      and Wat Botum Park.
+    a: It stands at the roundabout where Norodom Boulevard meets Sihanouk Boulevard in central Phnom Penh, a short walk south of the Royal Palace and Wat Botum Park.
   - q: Is there an entrance fee or set opening hours?
-    a: >-
-      No — it's a public monument on a traffic circle, open 24 hours with no
-      ticket or entrance fee. You view it from outside rather than going in.
+    a: No, it's a public monument on a traffic circle, open 24 hours with no ticket or entrance fee. You view it from outside rather than going in.
   - q: What's the best time to visit for photos?
-    a: >-
-      Just after sunset, when floodlights turn the tower a deep orange-red.
-      Midday visits are hot, noisy, and less photogenic.
+    a: Just after sunset, when floodlights turn the tower a deep orange-red. Midday visits are hot, noisy, and less photogenic.
   - q: How much time should I plan for the visit?
-    a: >-
-      15-20 minutes is enough to walk around and photograph it, or longer if you
-      combine it with a stroll through adjacent Wat Botum Park.
+    a: 15-20 minutes is enough to walk around and photograph it, or longer if you combine it with a stroll through adjacent Wat Botum Park.
   - q: How do I get there without a car?
-    a: >-
-      Tuk-tuks and ride-hailing apps like Grab or PassApp are the easiest
-      options in Phnom Penh. Tell your driver "Vimean Ekareach," the Khmer name
-      for the monument.
+    a: Tuk-tuks and ride-hailing apps like Grab or PassApp are the easiest options in Phnom Penh. Tell your driver "Vimean Ekareach," the Khmer name for the monument.
 aiGenerated: true
 draft: false
 updatedDate: '2026-10-31'

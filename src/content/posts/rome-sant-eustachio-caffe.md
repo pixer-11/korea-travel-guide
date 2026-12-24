@@ -1,9 +1,6 @@
 ---
 title: 'Sant'' Eustachio Caffè: Rome Travel Guide'
-description: >-
-  Sant' Eustachio Caffè sits on Piazza di Sant'Eustachio, a five-minute walk
-  south of the Pantheon, and it's one of Rome's most famous historic coffee bars
-  — so go knowing it's busy, not undiscovered.
+description: Sant' Eustachio Caffè sits on Piazza di Sant'Eustachio, a five-minute walk south of the Pantheon, and it's one of Rome's most famous historic coffee bars, so go knowing it's busy, not undiscovered.
 country: Italy
 region: Rome
 category: trendy
@@ -44,42 +41,18 @@ place:
 tags:
   - rome
   - trendy cafe
-quickAnswer: >-
-  Sant' Eustachio Caffè sits on Piazza di Sant'Eustachio, a five-minute walk
-  south of the Pantheon, and it's one of Rome's most famous historic coffee bars
-  — so go knowing it's busy, not undiscovered. Order at the register first, then
-  hand your receipt to the bar staff and ask for "un caffè" (they'll assume you
-  want it sweetened unless you say "senza zucchero"). Stand at the counter like
-  everyone else, drink it in two sips, and budget 10-15 minutes, not a sit-down
-  brunch.
+quickAnswer: Sant' Eustachio Caffè sits on Piazza di Sant'Eustachio, a five-minute walk south of the Pantheon, and it's one of Rome's most famous historic coffee bars, so go knowing it's busy, not undiscovered. Order at the register first, then hand your receipt to the bar staff and ask for "un caffè" (they'll assume you want it sweetened unless you say "senza zucchero"). Stand at the counter like everyone else, drink it in two sips, and budget 10-15 minutes, not a sit-down brunch.
 faq:
   - q: How do I order at Sant' Eustachio Caffè?
-    a: >-
-      Pay at the register first, then take your receipt to the bar counter and
-      tell the barista what you want — say "un caffè" for standard espresso or
-      "un caffè speciale" for the sweetened house version. Say "senza zucchero"
-      if you don't want it sweetened, since sweet is the default here.
+    a: Pay at the register first, then take your receipt to the bar counter and tell the barista what you want — say "un caffè" for standard espresso or "un caffè speciale" for the sweetened house version. Say "senza zucchero" if you don't want it sweetened, since sweet is the default here.
   - q: Is Sant' Eustachio Caffè expensive?
-    a: >-
-      It's a mid-range coffee bar (price level 2), so a standing espresso costs
-      roughly the same as other central Rome bars, though sitting at a table, if
-      offered, typically adds a surcharge as is standard across Italy.
+    a: It's a mid-range coffee bar (price level 2), so a standing espresso costs roughly the same as other central Rome bars, though sitting at a table, if offered, typically adds a surcharge as is standard across Italy.
   - q: What's the best time to avoid crowds?
-    a: >-
-      It's a very popular, well-reviewed stop, so expect lines mid-morning
-      through early afternoon when visitors pass between the Pantheon and Piazza
-      Navona. Going right at opening or in the evening gets you closer to the
-      front of the counter.
+    a: It's a very popular, well-reviewed stop, so expect lines mid-morning through early afternoon when visitors pass between the Pantheon and Piazza Navona. Going right at opening or in the evening gets you closer to the front of the counter.
   - q: How close is it to the Pantheon?
-    a: >-
-      About a five-minute walk southwest through Via della Palombella and Via
-      degli Staderari — easily combined with a Pantheon visit or a stroll to
-      nearby Piazza Navona.
+    a: About a five-minute walk southwest through Via della Palombella and Via degli Staderari — easily combined with a Pantheon visit or a stroll to nearby Piazza Navona.
   - q: How long should I plan to spend there?
-    a: >-
-      Most visitors are in and out in 10-15 minutes, standing at the counter for
-      a quick espresso — it's a stop on a walking route through the historic
-      center, not a sit-down café.
+    a: Most visitors are in and out in 10-15 minutes, standing at the counter for a quick espresso. It's a stop on a walking route through the historic center, not a sit-down café.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-08'

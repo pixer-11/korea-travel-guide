@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: macau-peninsula-lin-fung-temple
-srcHash: '9604ea348702'
+srcHash: 'fe1807110311'
 title: 'Templo de Lin Fung: guía de viaje de la península de Macao (4.2★)'
 description: En la Avenida do Almirante Lacerda, al norte de la península de Macao y a pocos pasos del paso fronterizo de Portas do Cerco, el templo de Lin Fung abre todos los días de 7am a 5pm. Con una valoración de 4.2★ (142 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: El templo de Lin Fung se alza en la Avenida do Almirante Lacerda, al norte de la península de Macao, a pocos pasos del paso fronterizo de Portas do Cerco. Abre todos los días de 7am a 5pm. Entre semana, la hora más tranquila va de 7am a 8am; los fines de semana, de 7am a 9am. Calcule entre 45 minutos y una hora de visita, o algo más si incluye el memorial de Lin Zexu, que se encuentra justo al lado.

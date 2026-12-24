@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cairo-coptic-museum
-srcHash: '185c6970cdd7'
+srcHash: 'a721ec367bb6'
 title: 'Museo Copto: guía de viaje de El Cairo (4.5★)'
 description: En la calle Mari Gerges del Cairo Viejo (el Cairo copto), a pocos pasos de la estación de metro Mar Girgis de la línea 1, se encuentra el Museo Copto. Con 4.5★ (1,707 reseñas), le contamos qué opinan los visitantes, cuál es el horario y qué conviene saber.
 quickAnswer: 'En la calle Mari Gerges del Cairo Viejo (el Cairo copto), a pocos pasos de la estación de metro Mar Girgis de la línea 1, se encuentra el Museo Copto. Alberga la principal colección egipcia de la época cristiana: tejidos, iconos, piedra tallada y manuscritos. Para recorrerla hacen falta entre 1.5 y 2 horas. La hora más tranquila va de 9am a 10am, así que conviene llegar entonces; los fines de semana, en cambio, es mejor no ir entre las 12pm y las 3pm.'

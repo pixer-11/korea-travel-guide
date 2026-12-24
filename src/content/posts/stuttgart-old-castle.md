@@ -1,6 +1,6 @@
 ---
 title: "Old Castle: Stuttgart Travel Guide (4.7★)"
-description: "Old Castle (Altes Schloss) stands on Schillerplatz in central Stuttgart, a short walk from Charlottenplatz and Schlossplatz Stadtbahn stops, and houses part of the Württemberg State Museum. 4.7★ (2,064 reviews) — what visitors say, hours, and tips."
+description: Old Castle (Altes Schloss) stands on Schillerplatz in central Stuttgart, a short walk from Charlottenplatz and Schlossplatz Stadtbahn stops, and houses part of the Württemberg State Museum. 4.7★ (2,064 reviews). What visitors say, hours, and tips.
 country: "Germany"
 region: "Stuttgart"
 category: "hidden-gem"

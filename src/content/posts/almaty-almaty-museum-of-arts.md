@@ -1,6 +1,6 @@
 ---
 title: "Almaty Museum of Arts: Travel Guide (4.6★)"
-description: "Almaty Museum of Arts is on Al-Farabi Avenue in southern Almaty. It's currently open Tuesday to Sunday, 11am–9pm, and closed on Mondays. 4.6★ (535 reviews) — what visitors say, hours, and tips."
+description: Almaty Museum of Arts is on Al-Farabi Avenue in southern Almaty. It's currently open Tuesday to Sunday, 11am–9pm, and closed on Mondays. 4.6★ (535 reviews). What visitors say, hours, and tips.
 country: "Kazakhstan"
 region: "Almaty"
 category: "attraction"

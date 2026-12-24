@@ -1,6 +1,6 @@
 ---
 title: "Shinkeien: Kurashiki Travel Guide (4.4★)"
-description: "Shinkeien is a small Japanese garden and Meiji-era villa in Kurashiki's Bikan Historical Quarter. 4.4★ (240 reviews) — what visitors say, hours, and tips."
+description: Shinkeien is a small Japanese garden and Meiji-era villa in Kurashiki's Bikan Historical Quarter. 4.4★ (240 reviews). What visitors say, hours, and tips.
 country: "Japan"
 region: "Kurashiki"
 category: "hidden-gem"

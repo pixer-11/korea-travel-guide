@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: taupo-orakei-korako-geothermal-park-cave
-srcHash: '4c5b12605587'
+srcHash: '6311c3eb75c4'
 title: 奥拉凯科拉科地热公园与洞穴：陶波旅行指南
 description: 奥拉凯科拉科地热公园与洞穴位于奥哈库里湖畔，从陶波向北开车约半小时即到。评分4.7★（2,258条评价），这里汇总了游客评价、开放时间和实用建议。
 quickAnswer: 奥拉凯科拉科地热公园与洞穴（Orakei Korako Geothermal Park & Cave）位于奥哈库里湖（Lake Ohakuri）畔，从陶波（Taupō）向北开车约半小时即到。游客先乘船渡过湖面，再沿环形栈道步行，沿途可以看到硅华阶地、间歇泉、泥浆池和鲁阿塔普洞（Ruatapu Cave）。公园目前每天上午8点至下午4点开放。上午8点到10点人最少，周末上午11点至下午3点最好避开。

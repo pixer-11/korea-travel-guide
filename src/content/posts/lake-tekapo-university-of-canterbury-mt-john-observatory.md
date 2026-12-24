@@ -1,6 +1,6 @@
 ---
 title: "University of Canterbury Mt John Observatory: Lake Tekapo Travel Guide"
-description: "University of Canterbury Mt John Observatory sits on the summit of Mt John above Lake Tekapo village, in the Aoraki Mackenzie International Dark Sky Reserve. 4.7★ (1,933 reviews) — what visitors say, hours, and tips."
+description: University of Canterbury Mt John Observatory sits on the summit of Mt John above Lake Tekapo village, in the Aoraki Mackenzie International Dark Sky Reserve. 4.7★ (1,933 reviews). What visitors say, hours, and tips.
 country: "New Zealand"
 region: "Lake Tekapo"
 category: "attraction"

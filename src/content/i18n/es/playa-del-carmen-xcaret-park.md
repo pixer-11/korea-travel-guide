@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: playa-del-carmen-xcaret-park
-srcHash: '9037342bd276'
+srcHash: 'fbc3f034ee2f'
 title: 'Parque Xcaret: guía de viaje de Playa del Carmen (4.8★)'
 description: Junto a la costa, poco al sur de Playa del Carmen, se encuentra el Parque Xcaret, a cerca de una hora en coche desde Cancún por la carretera 307. Con 4.8★ (118,472 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: 'Poco al sur de Playa del Carmen, en plena costa, está el Parque Xcaret, a cerca de una hora en coche desde Cancún por la carretera 307. Abre todos los días de 8:30 AM a 10:00 PM y merece la jornada completa: llegue a la hora de apertura, recorra a nado los ríos subterráneos por la mañana y quédese al espectáculo de la noche. Compre la entrada por internet antes de ir y lleve únicamente protector solar biodegradable.'

@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: alice-springs-anzac-hill
-srcHash: 'c2620c11e150'
+srcHash: 'a9aff1b79f35'
 title: 艾丽斯斯普林斯澳新军团山（ANZAC Hill）旅行指南（4.6★）
 description: 澳新军团山位于艾丽斯斯普林斯市中心北端，是一处免费开放的山顶观景台。山顶的战争纪念碑于1934年澳新军团日首次揭幕。评分4.6★（1,206条评价），本文汇总游客评价、开放时间和游览建议。
 quickAnswer: 澳新军团山（ANZAC Hill）位于艾丽斯斯普林斯（Alice Springs）市中心北端，是一处免费开放的山顶观景台，山顶的战争纪念碑于1934年澳新军团日首次揭幕。这里全天24小时开放。日落时分最适合前来，可以欣赏麦克唐奈山脉（MacDonnell Ranges）被夕阳染色的景象。周末早上7点到9点人最少。上山可以自驾到山顶停车场，也可以从Wills Terrace出发，走陡峭的狮子会步道（Lions Walk）。

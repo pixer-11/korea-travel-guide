@@ -1,6 +1,6 @@
 ---
 title: "Karlsplatz: Stuttgart Travel Guide (4.5★)"
-description: "Karlsplatz is a compact, tree-lined square in central Stuttgart, tucked behind the Altes Schloss and a few minutes' walk from Schlossplatz and Charlottenplatz. 4.5★ (702 reviews) — what visitors say, hours, and tips."
+description: Karlsplatz is a compact, tree-lined square in central Stuttgart, tucked behind the Altes Schloss and a few minutes' walk from Schlossplatz and Charlottenplatz. 4.5★ (702 reviews). What visitors say, hours, and tips.
 country: "Germany"
 region: "Stuttgart"
 category: "hidden-gem"

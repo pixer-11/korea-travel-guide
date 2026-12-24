@@ -1,10 +1,6 @@
 ---
 title: 'Villa Rufolo: Amalfi Coast Travel Guide (4.6★)'
-description: >-
-  Villa Rufolo sits right on Ravello's Piazza Duomo, a 13th-century
-  Moorish-influenced villa whose terraced gardens frame one of the most
-  photographed sea views on the Amalfi Coast. 4.6★ (21,212 reviews) — what
-  visitors say, hours, and tips.
+description: Villa Rufolo sits right on Ravello's Piazza Duomo, a 13th-century Moorish-influenced villa whose terraced gardens frame one of the most photographed sea views on the Amalfi Coast. 4.6★ (21,212 reviews). What visitors say, hours, and tips.
 country: Italy
 region: Amalfi Coast
 category: attraction
@@ -75,29 +71,15 @@ quickAnswer: >-
   noon and 5pm are the busiest stretch, so aim either side of that window.
 faq:
   - q: How long should I spend at Villa Rufolo?
-    a: >-
-      Most visitors need 45 minutes to an hour to walk the cloister, tower and
-      terraced gardens down to the belvedere overlook.
+    a: Most visitors need 45 minutes to an hour to walk the cloister, tower and terraced gardens down to the belvedere overlook.
   - q: When is the quietest time to visit?
-    a: >-
-      Both on weekdays and weekends, the calmer hours run from 9am to 11am and
-      again in the evening (6pm to 8pm on weekdays, 7pm to 8pm on weekends); the
-      sharpest crowding hits on weekends between 12pm and 5pm, so book either
-      side of that if you can.
+    a: Both on weekdays and weekends, the calmer hours run from 9am to 11am and again in the evening (6pm to 8pm on weekdays, 7pm to 8pm on weekends); the sharpest crowding hits on weekends between 12pm and 5pm, so book either side of that if you can.
   - q: How do I get to Villa Rufolo without a car?
-    a: >-
-      Take a SITA bus or taxi up to Ravello from Amalfi or Minori (about 25–30
-      minutes); the villa entrance is right on Piazza Duomo beside Ravello's
-      cathedral.
+    a: Take a SITA bus or taxi up to Ravello from Amalfi or Minori (about 25–30 minutes); the villa entrance is right on Piazza Duomo beside Ravello's cathedral.
   - q: Is Villa Rufolo worth combining with anything else in Ravello?
-    a: >-
-      Yes — Villa Cimbrone and its famous Terrace of Infinity is roughly a
-      15-minute walk away, making for a natural half-day pairing.
+    a: Yes, Villa Cimbrone and its famous Terrace of Infinity is roughly a 15-minute walk away, making for a natural half-day pairing.
   - q: What's the best season to visit?
-    a: >-
-      Spring through early summer for the gardens in bloom, and June to
-      September if you want to catch a Ravello Festival concert staged on the
-      belvedere.
+    a: Spring through early summer for the gardens in bloom, and June to September if you want to catch a Ravello Festival concert staged on the belvedere.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-21'

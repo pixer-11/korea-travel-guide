@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: jeonju-local-restaurant
-srcHash: 'b9a2d93da1bd'
+srcHash: '63f63aa9e8af'
 title: Restaurantes locales en Jeonju
 description: 'Para comer como un local en Jeonju, dirígete a la zona de la Aldea Hanok (Hanok Village) y el Mercado Nambu, donde restaurantes familiares sirven los platos emblemáticos de la ciudad: bibimbap, kongnamul gukbap (sopa de brotes de soja) y makgeolli acompañado de una generosa tanda de guarniciones gratuitas.'
 quickAnswer: 'Para comer como un local en Jeonju, dirígete a la zona de la Aldea Hanok (Hanok Village) y el Mercado Nambu, donde restaurantes familiares sirven los platos emblemáticos de la ciudad: bibimbap, kongnamul gukbap (sopa de brotes de soja) y makgeolli acompañado de una generosa tanda de guarniciones gratuitas. Conviene ir temprano o tarde para evitar las aglomeraciones de grupos turísticos, y aprovechar la visita para pasear por los puestos de comida nocturnos del Mercado Nambu (viernes y sábados por la noche).'

@@ -1,9 +1,6 @@
 ---
 title: 'Lalbagh Botanical Garden: Bengaluru Travel Guide (4.4★)'
-description: >-
-  Lalbagh Botanical Garden is a 240-acre garden in south Bengaluru, open daily
-  5am–7pm, best visited on a weekday morning between 7am and 11am when it's
-  quietest. 4.4★ (179,895 reviews) — what visitors say, hours, and tips.
+description: Lalbagh Botanical Garden is a 240-acre garden in south Bengaluru, open daily 5am–7pm, best visited on a weekday morning between 7am and 11am when it's quietest. 4.4★ (179,895 reviews). What visitors say, hours, and tips.
 country: India
 region: Bengaluru
 category: attraction

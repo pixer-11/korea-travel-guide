@@ -1,10 +1,6 @@
 ---
 title: 'Maple Garden: Taichung Travel Guide (4.2★)'
-description: >-
-  Maple Garden (楓樹公園) is a large, well-shaded city park in Xitun District,
-  Taichung, built around a big pond with fish, turtles and waterbirds, plus a
-  paved nature trail looping the grounds. 4.2★ (25,128 reviews) — what visitors
-  say, hours, and tips.
+description: Maple Garden (楓樹公園) is a large, well-shaded city park in Xitun District, Taichung, built around a big pond with fish, turtles and waterbirds, plus a paved nature trail looping the grounds. 4.2★ (25,128 reviews). What visitors say, hours, and tips.
 country: Taiwan
 region: Taichung
 category: attraction

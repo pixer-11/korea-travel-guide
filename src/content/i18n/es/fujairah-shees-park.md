@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: fujairah-shees-park
-srcHash: '2673533671d5'
+srcHash: '5dac2a4749ee'
 title: 'Parque Shees (Shees Park): guía de viaje de Sharjah (4.5★)'
 description: Junto a la carretera de montaña Al Dhaid–Masafi, en la frontera entre Sharjah y Fujairah, el Parque Shees abre todos los días de 8am a 10pm. Con una valoración de 4.5★ (6,790 reseñas), reunimos aquí las opiniones de los visitantes, el horario y algunos consejos.
 quickAnswer: A un paso de la carretera de montaña Al Dhaid–Masafi, en la frontera entre Sharjah y Fujairah, se encuentra el Parque Shees, que abre todos los días de 8am a 10pm. Es un lugar muy concurrido por las familias y los fines de semana se llena enseguida, así que conviene ir una mañana entre semana o, si la noche es fresca, después de la puesta de sol. No olvide llevar comida para un pícnic, un calzado adecuado para recorrer las colinas de los alrededores y algo de efectivo para el aparcamiento o para comprar algo de picar.

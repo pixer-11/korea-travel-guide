@@ -62,32 +62,18 @@ place:
 tags:
   - iloilo
   - hidden gem
-quickAnswer: >-
-  Iloilo City Garden of Love is a small, under-the-radar park in La Paz, Iloilo
-  City, open daily 6:00 AM–9:30 PM. Go on a weekday morning between 7am and 8am
-  for near-total quiet, or a weekend late morning (10am–1pm) if you want the
-  space mostly to yourself. Budget 30–45 minutes — it's a pocket park, not a
-  half-day outing.
+quickAnswer: Iloilo City Garden of Love is a small, under-the-radar park in La Paz, Iloilo City, open daily 6:00 AM–9:30 PM. Go on a weekday morning between 7am and 8am for near-total quiet, or a weekend late morning (10am–1pm) if you want the space mostly to yourself. Budget 30–45 minutes. It's a pocket park, not a half-day outing.
 faq:
   - q: How do I get to Iloilo City Garden of Love?
-    a: >-
-      It's located at PH26+V3Q in La Paz, Iloilo City. The easiest way is by
-      tricycle or a ride-hailing app like Grab from central Iloilo City or the
-      Esplanade — it's a short, cheap trip.
+    a: It's located at PH26+V3Q in La Paz, Iloilo City. The easiest way is by tricycle or a ride-hailing app like Grab from central Iloilo City or the Esplanade. It's a short, cheap trip.
   - q: Is there an entrance fee?
-    a: 'No ticket booth or fee is required; it''s a free, open public park.'
+    a: No ticket booth or fee is required; it's a free, open public park.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekdays between 7am and 8am are calmest. On weekends, 10am–1pm is quieter
-      than the evening rush, which builds between 5pm and 9pm.
+    a: Weekdays between 7am and 8am are calmest. On weekends, 10am–1pm is quieter than the evening rush, which builds between 5pm and 9pm.
   - q: How long should I plan to spend there?
-    a: >-
-      30 to 45 minutes is enough — it's a small neighborhood garden, not a large
-      park, so most visitors treat it as a quick stop.
+    a: 30 to 45 minutes is enough. It's a small neighborhood garden, not a large park, so most visitors treat it as a quick stop.
   - q: What's nearby worth combining with a visit?
-    a: >-
-      La Paz Public Market and several original La Paz batchoy eateries are just
-      a few minutes away by tricycle, making a natural pairing with the garden.
+    a: La Paz Public Market and several original La Paz batchoy eateries are just a few minutes away by tricycle, making a natural pairing with the garden.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-07'

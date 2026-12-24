@@ -1,6 +1,6 @@
 ---
 title: "Old St Paul's: Wellington Travel Guide (4.7★)"
-description: "Old St Paul's is a timber Gothic Revival church from the 1860s at 34 Mulgrave Street in Pipitea, Wellington, a short walk from Parliament and Wellington Railway Station. 4.7★ (834 reviews) — what visitors say, hours, and tips."
+description: Old St Paul's is a timber Gothic Revival church from the 1860s at 34 Mulgrave Street in Pipitea, Wellington, a short walk from Parliament and Wellington Railway Station. 4.7★ (834 reviews). What visitors say, hours, and tips.
 country: "New Zealand"
 region: "Wellington"
 category: "attraction"

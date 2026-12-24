@@ -39,14 +39,7 @@ place:
 tags:
   - taiyuan
   - hidden gem
-quickAnswer: >-
-  Shanxi Museum sits on the west bank of the Fen River at 13 Bin He Xi Lu in
-  Wanbolin District, open Tuesday–Sunday 9am–5pm (closed Mondays). Give it two
-  to three hours to move through the bronze and Buddhist-art halls without
-  rushing, and go on a weekday morning if you can — this is one of Taiyuan's
-  least crowded major sights, so you'll often have entire galleries to yourself.
-  Last entry is typically an hour before closing, so aim to arrive by
-  early-to-mid afternoon at the latest.
+quickAnswer: Shanxi Museum sits on the west bank of the Fen River at 13 Bin He Xi Lu in Wanbolin District, open Tuesday–Sunday 9am–5pm (closed Mondays). Give it two to three hours to move through the bronze and Buddhist-art halls without rushing, and go on a weekday morning if you can. This is one of Taiyuan's least crowded major sights, so you'll often have entire galleries to yourself. Last entry is typically an hour before closing, so aim to arrive by early-to-mid afternoon at the latest.
 faq:
   - q: How much time should I set aside for Shanxi Museum?
     a: >-

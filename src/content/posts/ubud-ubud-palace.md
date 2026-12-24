@@ -1,9 +1,6 @@
 ---
 title: 'Ubud Palace: Travel Guide (4.3★)'
-description: >-
-  Ubud Palace (Puri Saren Agung) sits right on Jalan Raya Ubud, at the town's
-  main crossroads, and it's open daily from 7am to 5pm with free entry to the
-  outer courtyards. 4.3★ (21,217 reviews) — what visitors say, hours, and tips.
+description: Ubud Palace (Puri Saren Agung) sits right on Jalan Raya Ubud, at the town's main crossroads, and it's open daily from 7am to 5pm with free entry to the outer courtyards. 4.3★ (21,217 reviews). What visitors say, hours, and tips.
 country: Indonesia
 region: Ubud
 category: attraction

@@ -1,9 +1,6 @@
 ---
 title: 'Taqueria Arandas: Where to Eat in Mexico City (4.2★)'
-description: >-
-  Taqueria Arandas sits at Av. 5 de Mayo 46 in Mexico City's Centro Histórico, a
-  few blocks from the Zócalo, and it is open 24 hours every day. 4.2★ (11,604
-  reviews) — what visitors say, hours, and tips.
+description: Taqueria Arandas sits at Av. 5 de Mayo 46 in Mexico City's Centro Histórico, a few blocks from the Zócalo, and it is open 24 hours every day. 4.2★ (11,604 reviews). What visitors say, hours, and tips.
 country: Mexico
 region: Mexico City
 category: restaurant

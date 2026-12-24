@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: canberra-old-bus-depot-markets
-srcHash: '51393120d71c'
+srcHash: 'b6b62d8159d8'
 title: 'Old Bus Depot Markets: guía de viaje de Canberra (4.2★)'
 description: En una antigua cochera de autobuses situada en 21 Wentworth Ave, Kingston (Canberra), el Old Bus Depot Markets reúne cada domingo puestos de comida, ropa, regalos y arte. Tiene una valoración de 4.2★ con 2,983 reseñas; aquí encontrará qué opinan los visitantes, el horario y algunos consejos.
 quickAnswer: El Old Bus Depot Markets es un mercado dominical que ocupa una antigua cochera de autobuses en 21 Wentworth Ave, Kingston (Canberra), con puestos de comida, ropa, regalos y arte. Actualmente solo abre los domingos, de 9:30am a 2:30pm, así que conviene organizar el fin de semana en función de ese horario y consultar la web oficial antes de ir. Puede completar la visita con un paseo por el Kingston Foreshore o acercarse a Canberra Glassworks, a dos pasos de allí.

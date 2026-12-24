@@ -56,30 +56,15 @@ quickAnswer: >-
   opening or come in the early afternoon lull to avoid tour-bus crowds.
 faq:
   - q: How long should I spend at Mardi Gras World?
-    a: >-
-      Plan for 60-90 minutes: the guided tour itself runs about an hour, and
-      most visitors add extra time for photos, the costume try-on area, and the
-      gift shop.
+    a: 'Plan for 60-90 minutes: the guided tour itself runs about an hour, and most visitors add extra time for photos, the costume try-on area, and the gift shop.'
   - q: What are the opening hours?
-    a: >-
-      It's open every day of the week, 9:00 AM to 5:30 PM, with no weekly
-      closing day — tours run roughly hourly within that window.
+    a: It's open every day of the week, 9:00 AM to 5:30 PM, with no weekly closing day — tours run roughly hourly within that window.
   - q: When is the best time to visit to avoid crowds?
-    a: >-
-      Since it's a major stop for cruise passengers and tour groups, aim for
-      right at 9am opening or one of the final tours before 5:30pm closing for a
-      quieter walk-through.
+    a: Since it's a major stop for cruise passengers and tour groups, aim for right at 9am opening or one of the final tours before 5:30pm closing for a quieter walk-through.
   - q: How do I get there without a car?
-    a: >-
-      It's a flat 10-15 minute walk along the riverfront from the Convention
-      Center or Warehouse District, and a short rideshare from the French
-      Quarter; a shuttle from near Riverwalk/Spanish Plaza is also typically
-      available.
+    a: It's a flat 10-15 minute walk along the riverfront from the Convention Center or Warehouse District, and a short rideshare from the French Quarter; a shuttle from near Riverwalk/Spanish Plaza is also typically available.
   - q: Is Mardi Gras World only interesting during Carnival season?
-    a: >-
-      No — it's a year-round working studio, so floats are being built and
-      stored regardless of season, and you'll see genuine works-in-progress any
-      time you visit.
+    a: No, it's a year-round working studio, so floats are being built and stored regardless of season, and you'll see genuine works-in-progress any time you visit.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-23'

@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: genting-highlands-genting-skyworlds-theme-park
-srcHash: 'fdc697e61f26'
+srcHash: 'b09614e5a9fe'
 title: 'Genting SkyWorlds Theme Park: Guía de viaje a Genting Highlands'
-description: Genting SkyWorlds es un parque temático inspirado en Hollywood en lo alto de Genting Highlands, al que se llega en teleférico desde la estación Awana Skyway. 4.2★ (17,289 reseñas) — qué opinan los visitantes, horarios y consejos.
-quickAnswer: Genting SkyWorlds es un parque temático inspirado en Hollywood en lo alto de Genting Highlands, al que se llega en teleférico desde la estación Awana Skyway. Abre todos los días excepto los martes, de 10am a 6pm, y se llena muchísimo de 11am a 6pm los fines de semana — llega justo a la apertura o visítalo en día de semana para colas más cortas. Reserva un día completo (6-7 horas) para recorrer bien sus seis zonas temáticas.
+description: Genting SkyWorlds es un parque temático inspirado en Hollywood en lo alto de Genting Highlands, al que se llega en teleférico desde la estación Awana Skyway. 4.2★ (17,289 reseñas). Qué opinan los visitantes, horarios y consejos.
+quickAnswer: Genting SkyWorlds es un parque temático inspirado en Hollywood en lo alto de Genting Highlands, al que se llega en teleférico desde la estación Awana Skyway. Abre todos los días excepto los martes, de 10am a 6pm, y se llena muchísimo de 11am a 6pm los fines de semana. Llega justo a la apertura o visítalo en día de semana para colas más cortas. Reserva un día completo (6-7 horas) para recorrer bien sus seis zonas temáticas.
 faq:
   - q: ¿Cómo llego a Genting SkyWorlds desde Kuala Lumpur?
     a: Toma un autobús o conduce hasta la estación de teleférico Awana SkyWay, y luego sube en la góndola hasta Genting Highlands (unos 15-20 minutos). Los autobuses directos desde KL Sentral o Gombak suelen incluir el boleto del teleférico.
@@ -15,10 +15,10 @@ faq:
   - q: ¿Cuánto tiempo debo planear para la visita?
     a: Un día completo, entre 6 y 7 horas, es realista para recorrer las zonas temáticas del parque y sus atracciones principales sin apurarte.
   - q: ¿Genting SkyWorlds es bueno para niños pequeños?
-    a: Sí — además de las montañas rusas más grandes, hay recorridos aptos para toda la familia, como la zona de la selva de dinosaurios, y atracciones más suaves pensadas para los niños más pequeños.
+    a: Sí, además de las montañas rusas más grandes, hay recorridos aptos para toda la familia, como la zona de la selva de dinosaurios, y atracciones más suaves pensadas para los niños más pequeños.
 ---
 
-Las nubes son lo primero que se nota. Genting Highlands se eleva a unos 1,800 metros, y a medida que el teleférico asciende desde el dosel de la selva hacia el complejo turístico, suele verse la niebla desplazándose sobre la cresta de la montaña a tus pies. Cuando bajas en la cima, el aire tiene ese frescor húmedo de montaña — un contraste después del calor tropical de Kuala Lumpur, a hora y media de camino.
+Las nubes son lo primero que se nota. Genting Highlands se eleva a unos 1,800 metros, y a medida que el teleférico asciende desde el dosel de la selva hacia el complejo turístico, suele verse la niebla desplazándose sobre la cresta de la montaña a tus pies. Cuando bajas en la cima, el aire tiene ese frescor húmedo de montaña: un contraste después del calor tropical de Kuala Lumpur, a hora y media de camino.
 
 ## Cómo llegar
 
@@ -40,12 +40,12 @@ Al tratarse de un espacio híbrido interior-exterior en altura, hay que estar pr
 
 Algunas cosas que conviene priorizar:
 
-- La montaña rusa insignia de la zona de superhéroes — la atracción emblemática del parque, normalmente con la fila más larga
+- La montaña rusa insignia de la zona de superhéroes: la atracción emblemática del parque, normalmente con la fila más larga
 - El recorrido de la selva de dinosaurios, ideal para los más pequeños y para tomarse fotos sin prisas
-- Cualquier espectáculo temático programado ese día — revisa el mapa del parque cerca de la entrada para ver los horarios
+- Cualquier espectáculo temático programado ese día: revisa el mapa del parque cerca de la entrada para ver los horarios
 - La atracción acuática de la zona de aventuras de los años 1920, buena para refrescarse a mediodía, ya que el sol de montaña puede seguir quemando incluso con nubes finas
 
-La comida dentro del parque es la típica de un parque temático — hamburguesas, fideos, snacks — con precios algo elevados, algo habitual en una atracción de esta escala.
+La comida dentro del parque es la típica de un parque temático (hamburguesas, fideos, snacks) con precios algo elevados, algo habitual en una atracción de esta escala.
 
 ## Cuándo ir
 
@@ -53,16 +53,16 @@ El parque cierra todos los martes, así que no planees una visita ese día. El r
 
 Los fines de semana se llenan bastante, con la mayor concurrencia entre 11am y 6pm los sábados y domingos. Si solo puedes ir un fin de semana, llega justo a la apertura, a las 10am, para adelantarte una o dos horas a la multitud.
 
-Las visitas en días de semana son notablemente más tranquilas, y con más de 17,000 reseñas registradas para este parque, puedes contar con que las colas serán un factor real sin importar cuándo vayas — conviene planear el orden de las atracciones en lugar de ir sin rumbo.
+Las visitas en días de semana son notablemente más tranquilas, y con más de 17,000 reseñas registradas para este parque, puedes contar con que las colas serán un factor real sin importar cuándo vayas. Conviene planear el orden de las atracciones en lugar de ir sin rumbo.
 
 ## Cómo visitarlo como un local
 
-Genting SkyWorlds es claramente una atracción masiva y muy concurrida, no un lugar tranquilo y poco conocido — así que lo más inteligente es manejar la multitud en lugar de intentar evitarla.
+Genting SkyWorlds es claramente una atracción masiva y muy concurrida, no un lugar tranquilo y poco conocido, así que lo más inteligente es manejar la multitud en lugar de intentar evitarla.
 
 - Compra los boletos en línea con antelación siempre que puedas; las filas para comprar en taquilla suman bastante tiempo en días concurridos
 - Dirígete directamente a la montaña rusa insignia a primera hora; su fila crece más rápido justo después de la apertura
-- Los pagos en todo el complejo son mayoritariamente sin efectivo — las tarjetas y las billeteras electrónicas son lo habitual, el efectivo se usa menos en los kioscos
+- Los pagos en todo el complejo son mayoritariamente sin efectivo. Las tarjetas y las billeteras electrónicas son lo habitual, el efectivo se usa menos en los kioscos
 - Lleva una capa de ropa tanto para el calor como para el frío repentino de montaña; las condiciones cambian rápido a esta altitud
-- El error típico de los turistas es tratar esto como una visita de medio día — las zonas están muy repartidas, y apresurarse significa perderse áreas temáticas completas
+- El error típico de los turistas es tratar esto como una visita de medio día. Las zonas están muy repartidas, y apresurarse significa perderse áreas temáticas completas
 
 Las mañanas de días de semana, justo después de la apertura a las 10am, son tu mejor opción para filas cortas y fotos despejadas. Si un viaje de fin de semana es inevitable, reserva el día completo y espera hacer fila en las horas pico de la tarde, sin importar lo eficiente que seas para moverte.

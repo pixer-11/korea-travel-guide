@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: milan-nebbia
-srcHash: 'e2391c6b50f2'
+srcHash: '0aefd24fb89b'
 title: 'Nebbia: guía de viaje de Milán'
-description: 'Nebbia en Milán, Italia — un local nuevo y de moda: qué es, dónde está y cómo visitarlo.'
+description: Nebbia es una pequeña neo-trattoria escondida justo detrás del barrio del canal Navigli, en Milán, a poca distancia a pie del bullicio que se concentra junto al agua.
 quickAnswer: Nebbia es una pequeña neo-trattoria escondida justo detrás del barrio del canal Navigli, en Milán, a poca distancia a pie del bullicio que se concentra junto al agua. Es célebre por sus platos pequeños de temporada, muy ajustados en número, y en especial por un paté de hígado servido con manga sobre tostada, un plato que otras trattorias milanesas ya han empezado a copiar. Conviene ir entre semana si es posible, reservar con antelación y considerarlo una alternativa más tranquila frente a los bares que se alinean junto a los canales.
 faq:
   - q: ¿Dónde está exactamente Nebbia en Milán?

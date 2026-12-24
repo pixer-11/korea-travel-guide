@@ -1,10 +1,6 @@
 ---
 title: 'Stadtgeschichtliches Museum Leipzig, Altes Rathaus: Travel Guide'
-description: >-
-  The Stadtgeschichtliches Museum Leipzig, Altes Rathaus, is the city history
-  museum inside the Renaissance town hall on the Markt, Leipzig's central
-  square, and Leipzig Markt S-Bahn station is directly beneath it. 4.7★ (1,790
-  reviews) — what visitors say, hours, and tips.
+description: The Stadtgeschichtliches Museum Leipzig, Altes Rathaus, is the city history museum inside the Renaissance town hall on the Markt, Leipzig's central square, and Leipzig Markt S-Bahn station is directly beneath it. 4.7★ (1,790 reviews). What visitors say, hours, and tips.
 country: Germany
 region: Leipzig
 category: attraction

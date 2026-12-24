@@ -1,9 +1,6 @@
 ---
 title: 'Polynesian Spa: Rotorua Travel Guide (4.5★)'
-description: >-
-  Polynesian Spa sits at the lake end of Hinemoa Street in Rotorua's Lakeside
-  area, a short walk from the city centre. 4.5★ (8,997 reviews) — what visitors
-  say, hours, and tips.
+description: Polynesian Spa sits at the lake end of Hinemoa Street in Rotorua's Lakeside area, a short walk from the city centre. 4.5★ (8,997 reviews). What visitors say, hours, and tips.
 country: New Zealand
 region: Rotorua
 category: attraction

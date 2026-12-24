@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: nagoya-noritake-garden
-srcHash: 'ae2dca5a58f4'
+srcHash: 'fe1ebdd1e229'
 title: 'Noritake Garden: Guía de viaje de Nagoya'
 description: Noritake Garden es un antiguo terreno de fábrica de cerámica reconvertido en Nishi Ward, a unos 10 minutos a pie de la estación de Kamejima (Kamejima Station) en la línea de metro Higashiyama.
 quickAnswer: Noritake Garden es un antiguo terreno de fábrica de cerámica reconvertido en Nishi Ward, a unos 10 minutos a pie de la estación de Kamejima (Kamejima Station) en la línea de metro Higashiyama, con un pequeño museo, una chimenea de horno en funcionamiento, talleres artesanales, jardines y una tienda que vende vajilla Noritake. Calcula entre 1,5 y 2 horas, y ve una mañana entre semana para ver a los artesanos del taller trabajar sin aglomeraciones. La entrada a los jardines en sí suele ser gratuita o de bajo costo, con una pequeña tarifa aparte para el museo/centro de artesanía; confirma los precios vigentes antes de ir.
@@ -34,12 +34,12 @@ Como alternativa, la estación de Nagoya (Nagoya Station) —el principal centro
 
 Reserva al menos 90 minutos, más si quieres probar alguna actividad artesanal. Lo más destacado incluye:
 
-- **La antigua chimenea de ladrillo y los edificios de horno** — restos de la fábrica original de las eras Meiji y Taisho, conservados como pieza central del terreno.
-- **Noritake Museum** — exhibe la historia de la compañía y porcelana decorativa Old Noritake de principios de 1900 hasta la década de 1940, apreciada por los coleccionistas por sus motivos Art Déco y Art Nouveau pintados a mano.
-- **Craft Center** — áreas de taller con paredes de vidrio donde se puede observar a los artesanos pintar platos a mano y aplicar detalles en hoja de oro; varios mostradores ofrecen experiencias prácticas de pintura o decoración de cerámica por una tarifa modesta, ideales como actividad de una hora con niños o como plan para un día de lluvia.
-- **Jardines y estanques** — céspedes ajardinados, canteros de flores de temporada y pequeños estanques que conectan los edificios, agradables para un recorrido pausado incluso si te saltas las exhibiciones de pago.
-- **Tienda Noritake** — vende las líneas de vajilla actuales, además de piezas con imperfecciones a precio de outlet y diseños descontinuados; a menudo es la mejor razón por la que los locales la visitan, y vale la pena revisar las ofertas que no se encuentran en las tiendas departamentales.
-- **Café en el sitio** — un lugar relajado para tomar té o café, servido, como corresponde, en vajilla Noritake.
+- **La antigua chimenea de ladrillo y los edificios de horno**: restos de la fábrica original de las eras Meiji y Taisho, conservados como pieza central del terreno.
+- **Noritake Museum**: exhibe la historia de la compañía y porcelana decorativa Old Noritake de principios de 1900 hasta la década de 1940, apreciada por los coleccionistas por sus motivos Art Déco y Art Nouveau pintados a mano.
+- **Craft Center**: áreas de taller con paredes de vidrio donde se puede observar a los artesanos pintar platos a mano y aplicar detalles en hoja de oro; varios mostradores ofrecen experiencias prácticas de pintura o decoración de cerámica por una tarifa modesta, ideales como actividad de una hora con niños o como plan para un día de lluvia.
+- **Jardines y estanques**: céspedes ajardinados, canteros de flores de temporada y pequeños estanques que conectan los edificios, agradables para un recorrido pausado incluso si te saltas las exhibiciones de pago.
+- **Tienda Noritake**: vende las líneas de vajilla actuales, además de piezas con imperfecciones a precio de outlet y diseños descontinuados; a menudo es la mejor razón por la que los locales la visitan, y vale la pena revisar las ofertas que no se encuentran en las tiendas departamentales.
+- **Café en el sitio**: un lugar relajado para tomar té o café, servido, como corresponde, en vajilla Noritake.
 
 ## Cuándo ir
 

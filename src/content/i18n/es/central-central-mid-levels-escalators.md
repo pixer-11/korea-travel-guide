@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: central-central-mid-levels-escalators
-srcHash: '4686c4bbffbd'
+srcHash: 'beaba654d3dd'
 title: 'Escaleras Mecánicas Central-Mid-Levels: Guía de Viaje (4.1★)'
-description: 'Las Escaleras Mecánicas Central-Mid-Levels son el sistema de escaleras mecánicas cubiertas al aire libre más largo del mundo: 800 metros de escaleras y pasillos rodantes que suben desde Central, atraviesan Soho y llegan hasta Mid-Levels. 4.1★ (10,737 reseñas) — lo que dicen los visitantes, horarios y consejos.'
+description: 'Las Escaleras Mecánicas Central-Mid-Levels son el sistema de escaleras mecánicas cubiertas al aire libre más largo del mundo: 800 metros de escaleras y pasillos rodantes que suben desde Central, atraviesan Soho y llegan hasta Mid-Levels. 4.1★ (10,737 reseñas). Lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: 'Las Escaleras Mecánicas Central-Mid-Levels son el sistema de escaleras mecánicas cubiertas al aire libre más largo del mundo: 800 metros de escaleras y pasillos rodantes que suben desde Central, atraviesan Soho y llegan hasta Mid-Levels. Funcionan cuesta abajo de 6 a 10 a. m. y cuesta arriba de 10:20 a. m. a medianoche, son gratuitas y el recorrido completo dura unos 20 minutos. Los fines de semana de 10 a. m. a 8 p. m. concentran la mayor afluencia, así que un paseo temprano por la mañana o por la noche resulta más tranquilo.'
 faq:
   - q: ¿Cuánto cuesta subir a las escaleras mecánicas?
@@ -38,10 +38,10 @@ La señalización es mínima: solo sigue el pasillo cubierto y deja que las esca
 
 El recorrido es, en realidad, un corte transversal en movimiento de las capas sociales de la isla de Hong Kong, y vale la pena detenerse en algunos puntos en lugar de recorrerlo de un tirón.
 
-- **Central Market** — edificio Art Déco restaurado en la base, ideal para pasear antes o después
-- **Lan Kwai Fong** y **Soho** — bares, restaurantes y arte callejero que cruzan Hollywood Road
-- **Man Mo Temple** — un breve desvío desde Hollywood Road, con espirales de incienso colgando del techo
-- **Edificios residenciales de Mid-Levels** — el tramo superior, más tranquilo y frondoso, donde las multitudes se dispersan
+- **Central Market**: edificio Art Déco restaurado en la base, ideal para pasear antes o después
+- **Lan Kwai Fong** y **Soho**: bares, restaurantes y arte callejero que cruzan Hollywood Road
+- **Man Mo Temple**: un breve desvío desde Hollywood Road, con espirales de incienso colgando del techo
+- **Edificios residenciales de Mid-Levels**: el tramo superior, más tranquilo y frondoso, donde las multitudes se dispersan
 
 Cada tramo de escalera es corto, así que puedes bajarte en cualquier parada para explorar y luego continuar.
 

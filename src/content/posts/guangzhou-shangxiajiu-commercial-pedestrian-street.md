@@ -1,6 +1,6 @@
 ---
 title: "Shangxiajiu Commercial Pedestrian Street: Guangzhou Travel Guide"
-description: "Shangxiajiu Commercial Pedestrian Street is a car-free shopping street in Guangzhou's old Liwan District, lined with qilou arcade buildings, clothing shops, malls, Cantonese restaurants and traditional tea houses. 4.3★ (709 reviews) — what visitors say, hours, and tips."
+description: Shangxiajiu Commercial Pedestrian Street is a car-free shopping street in Guangzhou's old Liwan District, lined with qilou arcade buildings, clothing shops, malls, Cantonese restaurants and traditional tea houses. 4.3★ (709 reviews). What visitors say, hours, and tips.
 country: "China"
 region: "Guangzhou"
 category: "hidden-gem"

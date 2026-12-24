@@ -54,30 +54,15 @@ quickAnswer: >-
   inside vary and change seasonally.
 faq:
   - q: Is DDP free to enter?
-    a: >-
-      Yes — the building and outdoor plaza are free to walk through. Only
-      specific rotating exhibitions inside the Art Hall or Museum charge
-      admission, and that price varies by show.
+    a: Yes, the building and outdoor plaza are free to walk through. Only specific rotating exhibitions inside the Art Hall or Museum charge admission, and that price varies by show.
   - q: How do I get to DDP by subway?
-    a: >-
-      Take Line 2, 4, or 5 to Dongdaemun History & Culture Park Station. Exit 1
-      puts you near the Art Hall and Design Lab; exit 2 brings you up into the
-      sunken plaza and LED Rose Garden.
+    a: Take Line 2, 4, or 5 to Dongdaemun History & Culture Park Station. Exit 1 puts you near the Art Hall and Design Lab; exit 2 brings you up into the sunken plaza and LED Rose Garden.
   - q: How long should I plan to spend there?
-    a: >-
-      Budget 2-3 hours for a full loop of the plaza, Design Market, and one
-      exhibition. Add extra time if you plan to return after dark for the lit-up
-      Rose Garden.
+    a: Budget 2-3 hours for a full loop of the plaza, Design Market, and one exhibition. Add extra time if you plan to return after dark for the lit-up Rose Garden.
   - q: When is DDP least crowded?
-    a: >-
-      Weekday mornings are calmest. It's a very popular site overall, so weekend
-      afternoons and the after-dark hours around the lighting displays draw the
-      biggest crowds.
+    a: Weekday mornings are calmest. It's a very popular site overall, so weekend afternoons and the after-dark hours around the lighting displays draw the biggest crowds.
   - q: What else is nearby?
-    a: >-
-      Dongdaemun Market's wholesale fabric and clothing alleys are a short walk
-      away, and the Cheonggyecheon stream walking path starts just north of the
-      plaza.
+    a: Dongdaemun Market's wholesale fabric and clothing alleys are a short walk away, and the Cheonggyecheon stream walking path starts just north of the plaza.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-19'

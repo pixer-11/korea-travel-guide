@@ -53,15 +53,7 @@ place:
 tags:
   - taipei
   - street food
-quickAnswer: >-
-  This branch of Din Tai Fung sits in the basement of the City Hall Rd building
-  in Xinyi District, a few minutes' walk from Taipei 101 — making it the natural
-  lunch or dinner stop after the tower or the surrounding malls. It's open daily
-  10:45am–8:30pm, but go right at opening on a weekday (10:45am–12pm) or right
-  at Saturday/Sunday opening (10:45–11:45am) if you want to skip the queue,
-  since afternoons from 1pm through closing on weekends turn into a wait. Expect
-  a wait regardless of timing — this is one of the most consistently packed Din
-  Tai Fung locations in the city.
+quickAnswer: This branch of Din Tai Fung sits in the basement of the City Hall Rd building in Xinyi District, a few minutes' walk from Taipei 101 — making it the natural lunch or dinner stop after the tower or the surrounding malls. It's open daily 10:45am–8:30pm, but go right at opening on a weekday (10:45am–12pm) or right at Saturday/Sunday opening (10:45–11:45am) if you want to skip the queue, since afternoons from 1pm through closing on weekends turn into a wait. Expect a wait regardless of timing. This is one of the most consistently packed Din Tai Fung locations in the city.
 faq:
   - q: What are the opening hours for Din Tai Fung 101?
     a: >-

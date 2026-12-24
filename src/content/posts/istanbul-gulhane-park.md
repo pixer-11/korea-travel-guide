@@ -1,10 +1,6 @@
 ---
 title: 'Gülhane Park: Istanbul Travel Guide (4.7★)'
-description: >-
-  Gülhane Park in Istanbul's Fatih district, right outside Topkapı Palace's
-  outer walls, is open 24 hours and free to enter, making it an easy add-on
-  before or after the palace. 4.7★ (70,185 reviews) — what visitors say, hours,
-  and tips.
+description: Gülhane Park in Istanbul's Fatih district, right outside Topkapı Palace's outer walls, is open 24 hours and free to enter, making it an easy add-on before or after the palace. 4.7★ (70,185 reviews). What visitors say, hours, and tips.
 country: Turkey
 region: Istanbul
 category: attraction

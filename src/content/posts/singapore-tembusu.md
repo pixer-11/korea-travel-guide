@@ -1,6 +1,6 @@
 ---
 title: 'Tembusu: Singapore Travel Guide'
-description: 'Tembusu in Singapore, Singapore — a new/trending spot: what it is, where it is, and how to visit.'
+description: Tembusu is a Straits dining house inside the Ginger Garden section of the Singapore Botanic Gardens, serving Malay and Peranakan dishes like Nasi Lemak and Squid Ink Claypot Rice with garden-grown ingredients.
 country: Singapore
 region: Singapore
 category: hidden-gem

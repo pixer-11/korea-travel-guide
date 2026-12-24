@@ -1,9 +1,6 @@
 ---
 title: 'Museum Kunstpalast: Düsseldorf Travel Guide (4.6★)'
-description: >-
-  Museum Kunstpalast sits at Ehrenhof 4-5 in Düsseldorf's Pempelfort area, a
-  short walk north of the Altstadt beside the Rhine. 4.6★ (5,775 reviews) — what
-  visitors say, hours, and tips.
+description: Museum Kunstpalast sits at Ehrenhof 4-5 in Düsseldorf's Pempelfort area, a short walk north of the Altstadt beside the Rhine. 4.6★ (5,775 reviews). What visitors say, hours, and tips.
 country: Germany
 region: Düsseldorf
 category: attraction

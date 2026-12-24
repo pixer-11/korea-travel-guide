@@ -22,7 +22,7 @@ tags:
 quickAnswer: The Palio dell'Assunta was set for August 16, 2026, in Piazza del Campo, Siena — a 90-second bareback horse race between 10 of the city's 17 contrade (neighborhood districts), preceded by hours of pageantry and a slow historical procession. Free standing spots in the piazza's center open hours before the race and fill up fast; a seat on a balcony or in the temporary stands is arranged through a contrada, hotel, or authorized reseller well in advance.
 faq:
   - q: Do I need a ticket to watch the Palio?
-    a: Standing in the central area of Piazza del Campo is free, and people claim their space hours early. Seated views from bleachers or balconies are booked in advance through hotels, contrade, or authorized resellers — there is no official public box office.
+    a: Standing in the central area of Piazza del Campo is free, and people claim their space hours early. Seated views from bleachers or balconies are booked in advance through hotels, contrade, or authorized resellers. There is no official public box office.
   - q: How long does the actual race last?
     a: The race itself is extremely short, around 90 seconds for three laps of the Campo, but the surrounding procession (Corteo Storico) and pre-race ceremonies can take most of the afternoon and evening.
   - q: What's the best way to get to Siena for the event?

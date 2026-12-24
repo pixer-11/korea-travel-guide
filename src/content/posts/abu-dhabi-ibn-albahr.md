@@ -1,6 +1,6 @@
 ---
 title: 'Ibn AlBahr: Abu Dhabi Travel Guide'
-description: 'Ibn AlBahr in Abu Dhabi, United Arab Emirates — a new/trending spot: what it is, where it is, and how to visit.'
+description: Ibn AlBahr is a Lebanese seafood restaurant in Abu Dhabi's Makers District on Reem Island, right on the Arabian Gulf waterfront.
 country: United Arab Emirates
 region: Abu Dhabi
 category: trendy

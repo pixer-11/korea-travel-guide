@@ -10,7 +10,7 @@ eventEndDate: '2026-09-27'
 tags:
   - shenzhen
   - event
-quickAnswer: The Billie Jean King Cup Finals — the top international team event in women's tennis — was set for Shenzhen, China, September 22–27, 2026. Venue, session times and ticket on-sale details for the 2026 edition were not made public. The week covered both group-stage matches and the knockout rounds, so seeing both sides of the competition meant two to three days in Shenzhen.
+quickAnswer: The Billie Jean King Cup Finals (the top international team event in women's tennis) was set for Shenzhen, China, September 22–27, 2026. Venue, session times and ticket on-sale details for the 2026 edition were not made public. The week covered both group-stage matches and the knockout rounds, so seeing both sides of the competition meant two to three days in Shenzhen.
 faq:
   - q: What are the exact dates of the Billie Jean King Cup Finals in Shenzhen?
     a: The event was set for September 22–27, 2026. That was the announced window; exact daily schedules were never published.
@@ -21,7 +21,7 @@ faq:
   - q: How many days should I plan for?
     a: The competition was scheduled for September 22–27, with the final four not settled until midweek. Two to three days covers the more competitive knockout matches, while fans following one team through the draw tend to stay for most of the week.
   - q: What's the weather like in Shenzhen in late September?
-    a: Late September in Shenzhen is warm and humid with a chance of rain — the tail end of the subtropical wet season. Matches were scheduled indoors or under cover, so weather does not affect play.
+    a: Late September in Shenzhen is warm and humid with a chance of rain. The tail end of the subtropical wet season. Matches were scheduled indoors or under cover, so weather does not affect play.
 aiGenerated: true
 draft: false
 eventRecurring: true

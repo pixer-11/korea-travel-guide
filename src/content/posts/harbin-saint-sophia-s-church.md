@@ -1,6 +1,6 @@
 ---
 title: "Saint Sophia's Church: Harbin Travel Guide (4.5★)"
-description: "Saint Sophia's Church in Harbin's Daoli District, at 88 Toulong Street, is a neo-Byzantine Russian Orthodox church with roots in 1907, and today it holds a local history museum rather than services. 4.5★ (677 reviews) — what visitors say, hours, and tips."
+description: Saint Sophia's Church in Harbin's Daoli District, at 88 Toulong Street, is a neo-Byzantine Russian Orthodox church with roots in 1907, and today it holds a local history museum rather than services. 4.5★ (677 reviews). What visitors say, hours, and tips.
 country: "China"
 region: "Harbin"
 category: "attraction"

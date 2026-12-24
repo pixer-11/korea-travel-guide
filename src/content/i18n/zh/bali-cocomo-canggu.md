@@ -1,9 +1,9 @@
 ---
 lang: zh
 slug: bali-cocomo-canggu
-srcHash: '8a1cf509a935'
+srcHash: '67109d05016f'
 title: Cocomo Canggu巴厘岛旅行指南
-description: 印尼巴厘岛的Cocomo Canggu，正是眼下的热门去处——它是什么样的地方、位于哪里、又该怎么去，这篇指南一次说清楚。
+description: Cocomo Canggu是一家位于Jl. Pantai Pererenan（佩雷雷南海滩路）上的分享菜餐厅，门口那座巨大的火烈鸟雕塑让人一眼就能认出来。
 quickAnswer: Cocomo Canggu是一家位于Jl. Pantai Pererenan（佩雷雷南海滩路）上的分享菜餐厅，门口那座巨大的火烈鸟雕塑让人一眼就能认出来。这里更适合悠闲社交式的长餐，而非匆匆一顿快餐，所以最好提前订位，并且饿着肚子去，好留出胃口分一份黄油熟成安格斯牛里脊。如果不想久等，建议傍晚早些时候到——天一黑，佩雷雷南这一段路就会迅速热闹起来，座位很快就会订满。
 faq:
   - q: Cocomo Canggu具体在哪里？

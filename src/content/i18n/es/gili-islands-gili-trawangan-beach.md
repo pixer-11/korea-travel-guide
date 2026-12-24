@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: gili-islands-gili-trawangan-beach
-srcHash: '60e115c99f08'
+srcHash: '7d1a50001a67'
 title: 'Playa de Gili Trawangan: Guía de viaje de las islas Gili (4.6★)'
-description: La franja principal de playa de Gili Trawangan (Gili Trawangan) es mejor al amanecer (agua en calma, vacía y cristalina) o justo al atardecer sobre el volcán de Lombok — el sol del mediodía y las llegadas de barcos entre semana son las principales aglomeraciones que conviene evitar. 4.6★ (234 reseñas) — lo que dicen los visitantes, horarios y consejos.
-quickAnswer: La franja principal de playa de Gili Trawangan es mejor al amanecer (agua en calma, vacía y cristalina) o justo al atardecer sobre el volcán de Lombok — el sol del mediodía y las llegadas de barcos entre semana son las principales aglomeraciones que conviene evitar. En la isla no circulan vehículos (ni coches ni motos), así que hay que planear ir caminando, en bicicleta o en un carro tirado por caballos (cidomo) para llegar a los tramos más tranquilos al norte y al este del puerto.
+description: La franja principal de playa de Gili Trawangan (Gili Trawangan) es mejor al amanecer (agua en calma, vacía y cristalina) o justo al atardecer sobre el volcán de Lombok. El sol del mediodía y las llegadas de barcos entre semana son las principales aglomeraciones que conviene evitar. 4.6★ (234 reseñas). Lo que dicen los visitantes, horarios y consejos.
+quickAnswer: La franja principal de playa de Gili Trawangan es mejor al amanecer (agua en calma, vacía y cristalina) o justo al atardecer sobre el volcán de Lombok. El sol del mediodía y las llegadas de barcos entre semana son las principales aglomeraciones que conviene evitar. En la isla no circulan vehículos (ni coches ni motos), así que hay que planear ir caminando, en bicicleta o en un carro tirado por caballos (cidomo) para llegar a los tramos más tranquilos al norte y al este del puerto.
 faq:
   - q: ¿Cómo llego a la playa de Gili Trawangan?
     a: 'Solo en barco: los barcos rápidos desde Bali (Padang Bai o Serangan) tardan entre 1.5 y 2 horas, o los barcos públicos desde el puerto de Bangsal, cerca de Pemenang en Lombok, tardan menos de una hora. En la isla no hay coches ni motos, así que hay que planear ir a pie, en bicicleta o en un carro cidomo desde el puerto.'

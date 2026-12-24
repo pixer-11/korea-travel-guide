@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bremen-schnoor-bremen
-srcHash: '1e67483ce85b'
+srcHash: '103b83efbbb1'
 title: 'Schnoor: guía de viaje de Bremen (4.7★)'
 description: Entre la catedral y el Weser se apiña el Schnoor, el barrio más antiguo de Bremen, con sus casitas de frontón y sus callejuelas empedradas a pocos minutos a pie de la Marktplatz, en el casco antiguo (Altstadt). Tiene una valoración de 4.7★ (20,878 reseñas). Aquí encontrará lo que opinan los visitantes, los horarios y consejos prácticos.
 quickAnswer: El Schnoor es el barrio más antiguo de Bremen. Sus casitas de frontón y sus callejuelas empedradas se apiñan entre la catedral y el Weser, a pocos minutos a pie de la Marktplatz, en pleno casco antiguo (Altstadt). Se puede recorrer a cualquier hora del día o de la noche. Entre semana, el momento más tranquilo va de las 7 a. m. a las 8 a. m.; los fines de semana, de las 7 a. m. a las 9 a. m. o de las 10 p. m. a las 11 p. m. Conviene evitar los fines de semana entre las 11 a. m. y las 9 p. m., cuando se registra la mayor afluencia.

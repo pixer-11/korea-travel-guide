@@ -19,7 +19,7 @@ faq:
   - q: Who is headlining in 2026?
     a: The lineup announced The Cure, Nick Cave & The Bad Seeds and Tyler, the Creator at the top of the bill, with Deftones, Turnstile and other acts also confirmed.
   - q: Do I need to book accommodation in Saint-Cloud?
-    a: Not necessarily — Saint-Cloud is a short RER ride from central Paris, so most visitors stay in Paris and commute to the festival rather than booking locally.
+    a: Not necessarily. Saint-Cloud is a short RER ride from central Paris, so most visitors stay in Paris and commute to the festival rather than booking locally.
   - q: What should I pack for an outdoor festival in late August?
     a: Late August in Paris is usually warm by day and cooler after dark, with rain always possible, and the Domaine national de Saint-Cloud is an open-air venue with limited shelter.
 aiGenerated: true

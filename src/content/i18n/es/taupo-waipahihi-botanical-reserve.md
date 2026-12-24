@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: taupo-waipahihi-botanical-reserve
-srcHash: '2dcb1551b034'
+srcHash: 'a841841cc19a'
 title: 'Reserva Botánica de Waipahihi: guía de viaje de Taupō (4.6★)'
 description: En la ladera que domina Waipahihi, un barrio a orillas del lago situado a pocos minutos en coche al sur del centro de Taupō, se encuentra la Reserva Botánica de Waipahihi, en la esquina de Hyde Avenue con Shepherd Road. Tiene una valoración de 4.6★ (579 reseñas). Aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: La Reserva Botánica de Waipahihi ocupa la ladera que se alza sobre Waipahihi, un barrio junto al lago a pocos minutos en coche al sur del centro de Taupō, en la esquina de Hyde Avenue con Shepherd Road. La entrada funciona con donativo voluntario. El recinto ofrece senderos, mesas de pícnic y plantas con flor poco comunes, y la primavera es la mejor época para verlas florecidas. Conviene reservar entre una y dos horas para la visita y consultar el horario vigente antes de ir.

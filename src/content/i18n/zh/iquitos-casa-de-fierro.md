@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: iquitos-casa-de-fierro
-srcHash: '7353d330b26f'
+srcHash: '440513973c1e'
 title: 伊基托斯铁屋（Casa de Fierro）旅行指南（4.5★）
 description: 铁屋（Casa de Fierro）是一座预制铁皮建筑，位于伊基托斯市中心武器广场（Plaza de Armas）一角，地址为Jirón Putumayo 182，普遍认为出自古斯塔夫·埃菲尔之手。评分4.5★（1,191条评价），本文汇总游客评价、开放时间和实用建议。
 quickAnswer: 铁屋（Casa de Fierro）坐落在伊基托斯市中心武器广场（Plaza de Armas）的一角，地址为Jirón Putumayo 182。这座预制铁皮建筑普遍被认为出自古斯塔夫·埃菲尔之手。站在广场上，任何时候都能细看它用螺栓拼接而成的金属立面；楼内如今开着一家餐厅，目前周一至周六上午11点至晚上10点营业，周日休息。只看外观的话，留出20分钟就够了；若要上楼用餐，则需要更多时间。

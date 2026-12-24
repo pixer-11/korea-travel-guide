@@ -1,10 +1,6 @@
 ---
 title: 'Lodhi Garden: New Delhi Travel Guide (4.6★)'
-description: >-
-  Lodhi Garden is a 90-acre park in central Delhi scattered with 15th and
-  16th-century Sayyid and Lodhi-era tombs, best visited right at opening
-  (5am–8am) to beat the heat and the crowds. 4.6★ (59,138 reviews) — what
-  visitors say, hours, and tips.
+description: Lodhi Garden is a 90-acre park in central Delhi scattered with 15th and 16th-century Sayyid and Lodhi-era tombs, best visited right at opening (5am–8am) to beat the heat and the crowds. 4.6★ (59,138 reviews). What visitors say, hours, and tips.
 country: India
 region: New Delhi
 category: attraction
@@ -72,23 +68,15 @@ quickAnswer: >-
   fast after 1pm, so an early start is worth planning around.
 faq:
   - q: Is there an entry fee for Lodhi Garden?
-    a: 'No, entry is free and open to everyone during park hours.'
+    a: No, entry is free and open to everyone during park hours.
   - q: What are Lodhi Garden's opening hours?
-    a: >-
-      It's open daily from 5:00 AM to 8:00 PM, with no variation between
-      weekdays and weekends.
+    a: It's open daily from 5:00 AM to 8:00 PM, with no variation between weekdays and weekends.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekdays between 7am and 10am are calmest. On weekends, the quiet window
-      is shorter — only 7am to 8am — before crowds build through the afternoon.
+    a: Weekdays between 7am and 10am are calmest. On weekends, the quiet window is shorter (only 7am to 8am) before crowds build through the afternoon.
   - q: How do I get to Lodhi Garden by metro?
-    a: >-
-      Jorbagh station on the Yellow Line is closest, about a 15-20 minute walk,
-      followed by Khan Market station on the Violet Line.
+    a: Jorbagh station on the Yellow Line is closest, about a 15-20 minute walk, followed by Khan Market station on the Violet Line.
   - q: How much time should I plan for a visit?
-    a: >-
-      Around 1.5 to 2 hours is enough to see the main tombs, the rose garden,
-      the bonsai section and the lake at an unhurried pace.
+    a: Around 1.5 to 2 hours is enough to see the main tombs, the rose garden, the bonsai section and the lake at an unhurried pace.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-21'

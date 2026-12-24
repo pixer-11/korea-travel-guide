@@ -1,10 +1,6 @@
 ---
 title: 'Po Lin Monastery Restaurant: Where to Eat in Lantau Island'
-description: >-
-  Po Lin Monastery Restaurant serves an all-vegetarian, mostly set-menu lunch
-  inside the monastery grounds at Ngong Ping, right beside the Tian Tan Buddha,
-  daily from 11:30am to 5pm. 4.0★ (848 reviews) — what visitors say, hours, and
-  tips.
+description: Po Lin Monastery Restaurant serves an all-vegetarian, mostly set-menu lunch inside the monastery grounds at Ngong Ping, right beside the Tian Tan Buddha, daily from 11:30am to 5pm. 4.0★ (848 reviews). What visitors say, hours, and tips.
 country: Hong Kong
 region: Lantau Island
 category: restaurant
@@ -59,27 +55,15 @@ quickAnswer: >-
   monastery plus the meal.
 faq:
   - q: What are the opening hours for Po Lin Monastery Restaurant?
-    a: >-
-      It's open daily from 11:30am to 5:00pm, with no separate breakfast or
-      dinner service — the same schedule applies every day of the week.
+    a: It's open daily from 11:30am to 5:00pm, with no separate breakfast or dinner service. The same schedule applies every day of the week.
   - q: How do you get to Po Lin Monastery Restaurant?
-    a: >-
-      Take the MTR to Tung Chung, then ride the Ngong Ping 360 cable car (about
-      25 minutes) up to Ngong Ping Village, or catch a bus if you prefer to skip
-      the cable car.
-  - q: 'Is the food good, and what should I order?'
-    a: >-
-      It's a mostly set-menu vegetarian meal — mock meats, tofu, seasonal
-      greens, rice and soup, served family-style. It's simple, filling and
-      mid-range in price rather than a fine-dining experience.
+    a: Take the MTR to Tung Chung, then ride the Ngong Ping 360 cable car (about 25 minutes) up to Ngong Ping Village, or catch a bus if you prefer to skip the cable car.
+  - q: Is the food good, and what should I order?
+    a: It's a mostly set-menu vegetarian meal — mock meats, tofu, seasonal greens, rice and soup, served family-style. It's simple, filling and mid-range in price rather than a fine-dining experience.
   - q: When is the best time to visit to avoid crowds?
-    a: >-
-      Weekdays are quieter than weekends, and arriving in the late morning right
-      as the cable car opens tends to beat the midday tour-group rush.
+    a: Weekdays are quieter than weekends, and arriving in the late morning right as the cable car opens tends to beat the midday tour-group rush.
   - q: What else can I do nearby?
-    a: >-
-      Climb the 268 steps to the Tian Tan Buddha, walk the Wisdom Path's wooden
-      Heart Sutra pillars, and browse Ngong Ping Village for casual snacks.
+    a: Climb the 268 steps to the Tian Tan Buddha, walk the Wisdom Path's wooden Heart Sutra pillars, and browse Ngong Ping Village for casual snacks.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-13'

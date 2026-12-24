@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: mar-del-plata-catedral-mar-del-plata
-srcHash: 'b69b255d0228'
+srcHash: '451cdb6ab209'
 title: 马德普拉塔大教堂（Catedral）旅行指南（4.7★）
 description: 马德普拉塔大教堂全称圣彼得与圣塞西莉亚主教座堂，是一座新哥特式建筑。教堂坐落在市中心，正对圣马丁广场，从布里斯托尔海滩和海滨长廊往内陆步行片刻即到。4.7★（198条评价），本文汇总游客评价、开放时间与参观建议。
 quickAnswer: 马德普拉塔大教堂全称圣彼得与圣塞西莉亚主教座堂（Catedral de los Santos Pedro y Cecilia），是一座新哥特式教堂。它位于马德普拉塔市中心，正对圣马丁广场（Plaza San Martín），从布里斯托尔海滩（Playa Bristol）和海滨长廊（Rambla）往内陆走几步就到。参观安排20–40分钟即可。出发前最好查一下堂区的最新弥撒时间。想在中殿里随意走动的话，记得避开弥撒时段。

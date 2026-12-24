@@ -1,6 +1,6 @@
 ---
 title: "Fat Hippo: Where to Eat in York (4.6★)"
-description: "Fat Hippo York is a burger restaurant at 52 Low Petergate, in York city centre a few minutes' walk from York Minster and the Shambles. 4.6★ (3,621 reviews) — what visitors say, hours, and tips."
+description: Fat Hippo York is a burger restaurant at 52 Low Petergate, in York city centre a few minutes' walk from York Minster and the Shambles. 4.6★ (3,621 reviews). What visitors say, hours, and tips.
 country: "United Kingdom"
 region: "York"
 category: "restaurant"

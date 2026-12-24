@@ -1,6 +1,6 @@
 ---
 title: "Spectra - A Light & Water Show: Marina Bay Travel Guide"
-description: "Spectra - A Light & Water Show plays on the Event Plaza in front of Marina Bay Sands. 4.7★ (6,167 reviews) — what visitors say, hours, and tips."
+description: Spectra - A Light & Water Show plays on the Event Plaza in front of Marina Bay Sands. 4.7★ (6,167 reviews). What visitors say, hours, and tips.
 country: "Singapore"
 region: "Marina Bay"
 category: "attraction"

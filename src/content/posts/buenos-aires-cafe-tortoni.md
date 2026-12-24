@@ -1,9 +1,6 @@
 ---
 title: 'Café Tortoni: Buenos Aires Travel Guide (4.5★)'
-description: >-
-  Café Tortoni is at Av. de Mayo 825 in central Buenos Aires, a short walk from
-  Piedras station on Subte Line A, and it has been serving coffee since 1858.
-  4.5★ (40,926 reviews) — what visitors say, hours, and tips.
+description: Café Tortoni is at Av. de Mayo 825 in central Buenos Aires, a short walk from Piedras station on Subte Line A, and it has been serving coffee since 1858. 4.5★ (40,926 reviews). What visitors say, hours, and tips.
 country: Argentina
 region: Buenos Aires
 category: trendy

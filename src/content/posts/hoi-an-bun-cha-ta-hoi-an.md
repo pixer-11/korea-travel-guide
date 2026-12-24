@@ -63,29 +63,15 @@ quickAnswer: >-
   the grill is going strong.
 faq:
   - q: How do I get to Bun Cha Ta from the Old Town?
-    a: >-
-      It's about a 15-20 minute walk east on Nguyễn Duy Hiệu, or a quick 5-10
-      minute ride by taxi, Grab, bicycle, or motorbike.
+    a: It's about a 15-20 minute walk east on Nguyễn Duy Hiệu, or a quick 5-10 minute ride by taxi, Grab, bicycle, or motorbike.
   - q: How much does a meal cost?
-    a: >-
-      It's a budget, low-price-tier eatery — a full bowl of bun cha with
-      noodles, herbs, and a drink typically costs only a few dollars, though you
-      should treat exact figures as approximate and confirm on arrival.
+    a: It's a budget, low-price-tier eatery — a full bowl of bun cha with noodles, herbs, and a drink typically costs only a few dollars, though you should treat exact figures as approximate and confirm on arrival.
   - q: What's the best time to visit?
-    a: >-
-      Go during lunch, roughly 11am-1pm, when bun cha is traditionally eaten and
-      the grill is freshest; slightly before or after the peak hour can mean
-      less of a wait.
+    a: Go during lunch, roughly 11am-1pm, when bun cha is traditionally eaten and the grill is freshest; slightly before or after the peak hour can mean less of a wait.
   - q: What should I order?
-    a: >-
-      Start with the classic bun cha (grilled pork patties in fish sauce broth
-      with rice noodles and herbs), and add fried spring rolls (nem) if they're
-      on offer.
+    a: Start with the classic bun cha (grilled pork patties in fish sauce broth with rice noodles and herbs), and add fried spring rolls (nem) if they're on offer.
   - q: Is it tourist-friendly for non-Vietnamese speakers?
-    a: >-
-      Yes — it's popular enough with international visitors that ordering is
-      straightforward, though a simple point-and-order approach or a translation
-      app helps since menus and staff may be Vietnamese-first.
+    a: Yes, it's popular enough with international visitors that ordering is straightforward, though a simple point-and-order approach or a translation app helps since menus and staff may be Vietnamese-first.
 aiGenerated: true
 draft: true
 updatedDate: '2026-12-22'
@@ -99,13 +85,13 @@ It's a useful antidote to the tourist-priced restaurants clustered inside the Ol
 
 ## Getting there
 
-The address is 197 Nguyễn Duy Hiệu, which puts it just east of the Old Town, across the An Hoi peninsula area and past the Cam Nam side of the river. From the Japanese Covered Bridge or central Old Town, it's roughly a 15-20 minute walk, or about 5-10 minutes by bicycle, motorbike, or taxi/Grab — the latter is easiest given Hoi An's flat streets and cheap short rides.
+The address is 197 Nguyễn Duy Hiệu, which puts it just east of the Old Town, across the An Hoi peninsula area and past the Cam Nam side of the river. From the Japanese Covered Bridge or central Old Town, it's roughly a 15-20 minute walk, or about 5-10 minutes by bicycle, motorbike, or taxi/Grab. The latter is easiest given Hoi An's flat streets and cheap short rides.
 
 Nguyễn Duy Hiệu is a fairly major thoroughfare connecting the Old Town to the newer parts of the city toward An Bang, so it's easy for a driver or bike-taxi to find even if you don't speak Vietnamese; just have the address written down or pulled up on your phone.
 
 ## What to eat
 
-The namesake dish, bun cha, is the reason to come: grilled pork patties (often mixed with a bit of fat for char and flavor) served in a bowl of diluted fish sauce with pickled green papaya and carrot, alongside a plate of rice noodles and a basket of fresh herbs — perilla, mint, lettuce — for wrapping or mixing in.
+The namesake dish, bun cha, is the reason to come: grilled pork patties (often mixed with a bit of fat for char and flavor) served in a bowl of diluted fish sauce with pickled green papaya and carrot, alongside a plate of rice noodles and a basket of fresh herbs (perilla, mint, lettuce) for wrapping or mixing in.
 
 The format rewards building your own bite: dunk noodles and herbs into the broth, add pork, adjust with chili or extra lime if offered. Many similar bun cha spots in Vietnam also serve nem (fried spring rolls) as an add-on, which is worth ordering if available, since the crunch pairs well with the soft noodles. Portions are generous by most accounts, and given the price level, a full meal — noodles, pork, herbs, and a drink — typically runs a very small amount by international standards, often under the cost of a coffee back home.
 
@@ -113,7 +99,7 @@ As with any market-style or family-run eatery in Vietnam, exact prices can shift
 
 ## When to go and what to expect
 
-This is a lunch-hour destination more than a dinner one — bun cha in Vietnam is traditionally a midday dish, and the grill and broth are at their best when the kitchen is in full swing, generally late morning through early afternoon. Expect simple plastic stools or basic seating, an open-air or semi-open dining area, and a brisk, functional pace rather than lingering ambience — this is about the food, not the setting.
+This is a lunch-hour destination more than a dinner one. Bun cha in Vietnam is traditionally a midday dish, and the grill and broth are at their best when the kitchen is in full swing, generally late morning through early afternoon. Expect simple plastic stools or basic seating, an open-air or semi-open dining area, and a brisk, functional pace rather than lingering ambience. This is about the food, not the setting.
 
 Because it draws both locals and increasingly aware travelers, midday can mean a short wait or a bit of a squeeze for tables; going slightly before or after the core 12-1pm rush can smooth things out.
 

@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: wanaka-wanaka-willow-tree
-srcHash: '24932f28b95e'
+srcHash: '93fddfb5ff74'
 title: 瓦纳卡柳树：瓦纳卡旅行指南（4.4★）
 description: 瓦纳卡柳树（Wānaka Willow Tree）长在瓦纳卡罗伊斯湾（Roys Bay）的浅水中。从镇中心沿湖滨往西走一小段平路就到，阿斯派林山路（Mount Aspiring Road）的停车场离这里也只有几分钟路程。4.4★（7,132 条评价），这里汇总了游客口碑、开放时间和游览贴士。
 quickAnswer: 瓦纳卡柳树（Wānaka Willow Tree）长在瓦纳卡罗伊斯湾（Roys Bay）的浅水中。从镇中心沿湖滨往西走一小段平路就到，阿斯派林山路（Mount Aspiring Road）的停车场离这里也只有几分钟路程。湖岸完全开放，随时都能来。日出时光线柔和、湖面平静，历来是拍摄的最佳时段。不过这里是热门拍照点，无论清晨还是白天，身边都少不了其他游客。

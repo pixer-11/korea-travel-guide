@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: sokcho-sokcho-lighthouse
-srcHash: '83b864654f53'
+srcHash: '95207facb4cb'
 title: 束草灯塔旅行指南（4.3★）
 description: 束草灯塔位于束草永郎洞（Yeongnang-dong）的一座岩石山丘上，要爬一段陡峭的台阶才能到达山顶。4.3★（871条评价），本文汇总游客评价、开放时间和实用建议。
 quickAnswer: 束草灯塔位于束草永郎洞（Yeongnang-dong）的一座岩石山丘上，爬完一段陡峭的台阶就到了。站在山顶，一边能望见东海，另一边能看到雪岳山。灯塔每天上午9点至下午6点开放。这里比市区的海滩清静得多，建议留出1小时左右，再顺路去山脚下的灵琴亭（Yeonggeumjeong）看看。

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: palawan-secret-lagoon
-srcHash: 'e52edf068fc1'
+srcHash: 'adc091913fb5'
 title: 'Laguna Secreta: Guía de viaje de Palawan'
 description: La Laguna Secreta es una piscina diminuta escondida en una cueva cerca del pueblo de El Nido, a la que se accede agachándose por una abertura baja de piedra caliza (a veces solo se puede pasar nadando).
 quickAnswer: La Laguna Secreta es una piscina diminuta escondida en una cueva cerca del pueblo de El Nido, a la que se accede agachándose por una abertura baja de piedra caliza (a veces solo se puede pasar nadando, según la marea) hacia una cuenca quieta de color verde jade rodeada de acantilados. Está incluida en la mayoría de los itinerarios del "Tour A" de island-hopping de El Nido, así que conviene ir temprano o buscar un acceso privado/terrestre si se quiere tranquilidad — más de 1.382 visitantes la han calificado con 4.4, y lo mejor es considerarla una parada de 20-30 minutos en lugar de un día completo de playa.
@@ -44,7 +44,7 @@ Como también depende de la marea además del clima, pregúntale a tu botero ant
 
 ## Cómo visitarla como un local
 
-La Laguna Secreta es genuinamente conocida — es un punto fijo del circuito turístico estándar, no un hallazgo oculto, así que no esperes tenerla para ti solo. La jugada más inteligente es reservar el horario matutino más temprano posible, antes de que la ola de botes de media mañana converja aquí más o menos a la misma hora. Paga directamente a tu operador turístico por el paquete (el efectivo es lo habitual en El Nido, y las pequeñas propinas para la tripulación del bote son costumbre pero no obligatorias), y recuerda que El Nido cobra una tarifa aparte de desarrollo ecoturístico que se recauda al llegar al pueblo, la cual cubre el acceso a sitios protegidos como este; guarda el recibo, ya que puede ser revisado.
+La Laguna Secreta es genuinamente conocida. Es un punto fijo del circuito turístico estándar, no un hallazgo oculto, así que no esperes tenerla para ti solo. La jugada más inteligente es reservar el horario matutino más temprano posible, antes de que la ola de botes de media mañana converja aquí más o menos a la misma hora. Paga directamente a tu operador turístico por el paquete (el efectivo es lo habitual en El Nido, y las pequeñas propinas para la tripulación del bote son costumbre pero no obligatorias), y recuerda que El Nido cobra una tarifa aparte de desarrollo ecoturístico que se recauda al llegar al pueblo, la cual cubre el acceso a sitios protegidos como este; guarda el recibo, ya que puede ser revisado.
 
 Usa traje de baño debajo de la ropa y protector solar respetuoso con los arrecifes, ya que entrarás y saldrás del agua repetidamente a lo largo de las paradas del día. El error que cometen la mayoría de los primerizos es tratar esto como un destino para nadar y llevar equipo de esnórquel o flotadores; no hay nada que ver bajo el agua, y el equipo simplemente estorba en la entrada estrecha.
 

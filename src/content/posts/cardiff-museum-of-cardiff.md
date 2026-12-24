@@ -1,6 +1,6 @@
 ---
 title: "Museum of Cardiff: Travel Guide (4.4★)"
-description: "The Museum of Cardiff sits inside the Old Library on The Hayes in Cardiff city centre, a few minutes' walk from Cardiff Central station and directly opposite the St David's shopping streets. 4.4★ (912 reviews) — what visitors say, hours, and tips."
+description: The Museum of Cardiff sits inside the Old Library on The Hayes in Cardiff city centre, a few minutes' walk from Cardiff Central station and directly opposite the St David's shopping streets. 4.4★ (912 reviews). What visitors say, hours, and tips.
 country: "United Kingdom"
 region: "Cardiff"
 category: "hidden-gem"

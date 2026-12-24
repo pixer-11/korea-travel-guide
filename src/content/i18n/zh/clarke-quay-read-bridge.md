@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: clarke-quay-read-bridge
-srcHash: '46a648edf018'
+srcHash: 'ce58be1c8c06'
 title: 新加坡克拉码头李德桥（Read Bridge）游览指南（4.5★）
 description: 李德桥（Read Bridge）位于新加坡克拉码头，是一座横跨新加坡河的19世纪人行桥。本文汇总了游客评价（4.5★，318条评论）、开放时间和游览建议。
 quickAnswer: 李德桥（Read Bridge）位于新加坡克拉码头（Clarke Quay），是一座建于19世纪、横跨新加坡河的人行桥。桥的一头是克拉码头的老货仓，另一头通往河畔坊（Riverside Point），全天24小时开放。工作日上午9点–10点和上午11点–中午12点通常最清静；周末中午12点–下午2点和晚上9点–11点是河畔人流高峰，最好避开。

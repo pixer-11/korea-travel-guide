@@ -1,6 +1,6 @@
 ---
 title: 'Alphabetic Tower: Batumi Travel Guide (4.3★)'
-description: Alphabetic Tower stands in Miracle Park at the northern end of Batumi Boulevard, on the seafront in Batumi, Georgia. 4.3★ (5,404 reviews) — what visitors say, hours, and tips.
+description: Alphabetic Tower stands in Miracle Park at the northern end of Batumi Boulevard, on the seafront in Batumi, Georgia. 4.3★ (5,404 reviews). What visitors say, hours, and tips.
 country: Georgia
 region: Batumi
 category: attraction

@@ -1,6 +1,6 @@
 ---
 title: 'Hi Stranger: Singapore Travel Guide'
-description: 'Hi Stranger in Singapore, Singapore — a new/trending spot: what it is, where it is, and how to visit.'
+description: Hi Stranger is a newly opened cocktail bar in Singapore built around a molten, lava-like visual concept, with a suspended stainless-steel installation reflecting light across the room.
 country: Singapore
 region: Singapore
 category: trendy

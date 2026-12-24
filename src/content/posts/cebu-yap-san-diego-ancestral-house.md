@@ -1,6 +1,6 @@
 ---
 title: "Yap-San Diego Ancestral House: Cebu Travel Guide (4.4★)"
-description: "Yap-San Diego Ancestral House is a late-17th-century merchant's home at 155 Mabini St in Cebu City's Parian district, open daily 9am to 7pm. 4.4★ (2,022 reviews) — what visitors say, hours, and tips."
+description: Yap-San Diego Ancestral House is a late-17th-century merchant's home at 155 Mabini St in Cebu City's Parian district, open daily 9am to 7pm. 4.4★ (2,022 reviews). What visitors say, hours, and tips.
 country: "Philippines"
 region: "Cebu"
 category: "hidden-gem"

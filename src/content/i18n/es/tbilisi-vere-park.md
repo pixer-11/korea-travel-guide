@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tbilisi-vere-park
-srcHash: '5d1353bfb31b'
+srcHash: 'c1fc85391ba5'
 title: 'Parque Vere: guía de viaje de Tiflis (4.6★)'
 description: En pleno centro de Tiflis, el Parque Vere (Vere Park) ofrece un respiro verde en la calle Merab Kostava, a pocos minutos a pie de la avenida Rustaveli y de la plaza de los Héroes. Con 4.6★ (3,514 reseñas), reunimos aquí opiniones de visitantes, horarios y consejos.
 quickAnswer: En la calle Merab Kostava, en pleno centro de Tiflis (Tbilisi), se encuentra el Parque Vere (Vere Park), un espacio verde urbano a pocos minutos a pie de la avenida Rustaveli y de la plaza de los Héroes. Todos los días de la semana, la franja más tranquila va de las 7:00 a las 10:00. Los fines de semana, entre las 13:00 y las 23:00, se registra la mayor afluencia, así que conviene madrugar si se quiere disfrutar de los senderos en soledad.

@@ -1,6 +1,6 @@
 ---
 title: 'Li Lian: Where to Eat in Jakarta'
-description: 'Li Lian in Jakarta, Indonesia — a new/trending spot: what it is, where it is, and how to visit.'
+description: Li Lian is Park Hyatt Jakarta's first Chinese restaurant, on the hotel's 19th floor in the Thamrin/Menteng area of Central Jakarta, serving contemporary Chinese cuisine and refined dim sum with skyline views.
 country: Indonesia
 region: Jakarta
 category: restaurant
@@ -8,18 +8,18 @@ pubDate: '2026-08-05'
 tags:
   - jakarta
   - new & trending
-quickAnswer: Li Lian is Park Hyatt Jakarta's first Chinese restaurant, on the hotel's 19th floor in the Thamrin/Menteng area of Central Jakarta, serving contemporary Chinese cuisine and refined dim sum with skyline views. It's a newer, trending arrival, so book ahead and confirm current hours directly with the hotel before you go — this isn't a walk-in noodle counter, it's a dress-up, reserve-a-table occasion.
+quickAnswer: Li Lian is Park Hyatt Jakarta's first Chinese restaurant, on the hotel's 19th floor in the Thamrin/Menteng area of Central Jakarta, serving contemporary Chinese cuisine and refined dim sum with skyline views. It's a newer, trending arrival, so book ahead and confirm current hours directly with the hotel before you go. This isn't a walk-in noodle counter, it's a dress-up, reserve-a-table occasion.
 faq:
   - q: How do I get to Li Lian?
     a: It's on the 19th floor of Park Hyatt Jakarta on the Thamrin corridor in Central Jakarta, close to Bundaran HI Station on the Jakarta MRT and near Plaza Indonesia; a taxi or Grab/Gojek from most Central Jakarta hotels takes well under 20 minutes outside rush hour.
   - q: Do I need a reservation?
-    a: Yes — as a trending, recently-opened hotel restaurant with private dining rooms, Li Lian is best booked ahead, particularly for weekend evenings; call or book through Park Hyatt Jakarta directly.
+    a: Yes, as a trending, recently-opened hotel restaurant with private dining rooms, Li Lian is best booked ahead, particularly for weekend evenings; call or book through Park Hyatt Jakarta directly.
   - q: What kind of food does Li Lian serve?
     a: Contemporary Chinese cuisine with a strong dim sum program, served in a refined, plated style rather than trolley-cart dim sum service.
   - q: What's the best time to visit for the view?
     a: Aim for a sunset or early-evening seating to watch the Jakarta skyline shift from daylight haze to city lights; weekday evenings are likely quieter than weekends.
   - q: Should I check anything before I go?
-    a: Yes — since this is a newly opened restaurant, confirm current opening hours, menu details, and reservation policy directly with Park Hyatt Jakarta before visiting.
+    a: Yes, since this is a newly opened restaurant, confirm current opening hours, menu details, and reservation policy directly with Park Hyatt Jakarta before visiting.
 aiGenerated: true
 heroImage:
   url: https://fastly.4sqi.net/img/general/original/5230553_yWt2RCcryiMNpffjm8RXFF8UMtXgfLD_pXR8U3d8VN8.jpg

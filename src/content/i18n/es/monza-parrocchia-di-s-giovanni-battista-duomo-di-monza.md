@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: monza-parrocchia-di-s-giovanni-battista-duomo-di-monza
-srcHash: '355544bddb4b'
+srcHash: 'f0fba0d659b3'
 title: 'Parrocchia di S. Giovanni Battista Duomo di Monza: guía de viaje'
 description: 'Catedral de Monza, situada en la Piazza Duomo del casco antiguo y a 15 minutos a pie de la estación, la Parrocchia di S. Giovanni Battista Duomo di Monza custodia la Corona Férrea de Lombardía. Valoración de 4.7★ (6,385 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: La Parrocchia di S. Giovanni Battista Duomo di Monza es la catedral de Monza. Se alza en la Piazza Duomo, en pleno casco antiguo, a 15 minutos a pie de la estación, y en ella se conserva la Corona Férrea de Lombardía. Actualmente abre de 7:30am a 12pm y de 3pm a 6pm, con cierre a mediodía. Los fines de semana, las horas de mayor afluencia van de 9am a 12pm y de 3pm a 6pm; por eso, si va en sábado o domingo, lo más tranquilo es llegar a la apertura de las 7:30am.

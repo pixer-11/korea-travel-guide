@@ -1,6 +1,6 @@
 ---
 title: "State Department Store: Ulaanbaatar Travel Guide (4.3★)"
-description: "State Department Store in Ulaanbaatar is the city's best-known department store, on Peace Avenue in Chingeltei district, with a supermarket, clothing, electronics, homewares and a floor of cashmere and Mongolian souvenirs. 4.3★ (4,637 reviews) — what visitors say, hours, and tips."
+description: State Department Store in Ulaanbaatar is the city's best-known department store, on Peace Avenue in Chingeltei district, with a supermarket, clothing, electronics, homewares and a floor of cashmere and Mongolian souvenirs. 4.3★ (4,637 reviews). What visitors say, hours, and tips.
 country: "Mongolia"
 region: "Ulaanbaatar"
 category: "trendy"

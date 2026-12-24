@@ -1,10 +1,6 @@
 ---
 title: 'East Coast Boardwalk: Hong Kong Travel Guide (4.5★)'
-description: >-
-  East Coast Boardwalk is a waterfront path tucked beneath the Island Eastern
-  Corridor in Causeway Bay, popular with runners, cyclists and sunset-watchers
-  rather than tour groups. 4.5★ (169 reviews) — what visitors say, hours, and
-  tips.
+description: East Coast Boardwalk is a waterfront path tucked beneath the Island Eastern Corridor in Causeway Bay, popular with runners, cyclists and sunset-watchers rather than tour groups. 4.5★ (169 reviews). What visitors say, hours, and tips.
 country: Hong Kong
 region: Hong Kong
 category: attraction
@@ -77,26 +73,15 @@ quickAnswer: >-
   own water.
 faq:
   - q: How do I get to East Coast Boardwalk without a car?
-    a: >-
-      Take the MTR Island Line to Tin Hau or Fortress Hill station, then walk
-      downhill toward the harbour — it's about 5–10 minutes from either exit to
-      the waterfront path.
+    a: Take the MTR Island Line to Tin Hau or Fortress Hill station, then walk downhill toward the harbour. It's about 5–10 minutes from either exit to the waterfront path.
   - q: Is there an entry fee?
-    a: >-
-      No. It's an open public waterfront path with no ticket booth or gate,
-      accessible at any point along the Island Eastern Corridor's water side.
+    a: No. It's an open public waterfront path with no ticket booth or gate, accessible at any point along the Island Eastern Corridor's water side.
   - q: When is it quietest?
-    a: >-
-      Between 7am and 8am, on weekdays or weekends — after 11am on weekends it
-      gets steadily busy through to 10pm.
+    a: Between 7am and 8am, on weekdays or weekends — after 11am on weekends it gets steadily busy through to 10pm.
   - q: How long should I spend there?
-    a: >-
-      45 minutes to an hour for a walking stretch; longer if you rent a bike and
-      connect to the wider harbourfront cycle path.
+    a: 45 minutes to an hour for a walking stretch; longer if you rent a bike and connect to the wider harbourfront cycle path.
   - q: Are there food or drink options nearby?
-    a: >-
-      Not directly on the boardwalk — bring your own water. Causeway Bay and
-      North Point's streets, a short walk inland, have plenty of options.
+    a: Not directly on the boardwalk. Bring your own water. Causeway Bay and North Point's streets, a short walk inland, have plenty of options.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-06'

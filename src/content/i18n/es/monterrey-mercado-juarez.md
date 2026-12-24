@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: monterrey-mercado-juarez
-srcHash: '0acabbcd1e41'
+srcHash: 'e084a218dc8a'
 title: 'Mercado Juárez: guía de viaje de Monterrey (4.3★)'
 description: En pleno Centro de Monterrey, en la esquina de Calle Juárez y Calle Vicente Guerrero, se encuentra el Mercado Juárez, un mercado municipal tradicional. Con 4.3★ (18,218 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: En el Centro de Monterrey, en la esquina de Calle Juárez y Calle Vicente Guerrero, el Mercado Juárez es un mercado municipal tradicional. Resulta ideal para desayunar barato, recorrer los puestos de hierbas y remedios o comprar piñatas y artículos para fiestas. Actualmente abre todos los días de la semana de 7:30am a 7:30pm. Lleve pesos en billetes pequeños y calcule alrededor de una hora para la visita.

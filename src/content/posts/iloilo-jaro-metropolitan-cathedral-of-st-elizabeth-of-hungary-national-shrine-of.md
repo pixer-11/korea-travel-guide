@@ -2,9 +2,7 @@
 title: >-
   Jaro Metropolitan Cathedral of St. Elizabeth of Hungary & National Shrine of
   Our Lady of Candles: Iloilo Travel Guide
-description: >-
-  Jaro Metropolitan Cathedral sits in Jaro plaza, Iloilo City, and is free to
-  enter. 4.7★ (1,807 reviews) — what visitors say, hours, and tips.
+description: Jaro Metropolitan Cathedral sits in Jaro plaza, Iloilo City, and is free to enter. 4.7★ (1,807 reviews). What visitors say, hours, and tips.
 country: Philippines
 region: Iloilo
 category: attraction

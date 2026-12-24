@@ -1,9 +1,6 @@
 ---
 title: 'Quais de Saône à Lyon: Travel Guide (4.5★)'
-description: >-
-  The Quais de Saône are Lyon's riverside promenade along Quai Fulchiron in the
-  5th arrondissement, open around the clock and free to walk any time. 4.5★ (240
-  reviews) — what visitors say, hours, and tips.
+description: The Quais de Saône are Lyon's riverside promenade along Quai Fulchiron in the 5th arrondissement, open around the clock and free to walk any time. 4.5★ (240 reviews). What visitors say, hours, and tips.
 country: France
 region: Lyon
 category: attraction
@@ -66,12 +63,7 @@ place:
 tags:
   - lyon
   - waterfront
-quickAnswer: >-
-  The Quais de Saône are Lyon's riverside promenade along Quai Fulchiron in the
-  5th arrondissement, open around the clock and free to walk any time. Go early
-  — weekdays it's calmest between 7am and 8am, weekends between 8am and noon —
-  before joggers, cyclists and picnickers take over. Budget an hour or two for a
-  stroll between Vieux Lyon and the Saône's quieter southern stretch.
+quickAnswer: The Quais de Saône are Lyon's riverside promenade along Quai Fulchiron in the 5th arrondissement, open around the clock and free to walk any time. Go early (weekdays it's calmest between 7am and 8am, weekends between 8am and noon) before joggers, cyclists and picnickers take over. Budget an hour or two for a stroll between Vieux Lyon and the Saône's quieter southern stretch.
 faq:
   - q: How do I get to the Quais de Saône?
     a: >-

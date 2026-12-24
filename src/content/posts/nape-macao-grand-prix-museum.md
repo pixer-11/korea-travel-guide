@@ -1,9 +1,6 @@
 ---
 title: 'Macao Grand Prix Museum: NAPE Travel Guide (4.3★)'
-description: >-
-  The Macao Grand Prix Museum sits in NAPE, Macau, on Rua de Luís Gonzaga Gomes,
-  a short walk from the Outer Harbour Ferry Terminal and Fisherman's Wharf. 4.3★
-  (898 reviews) — what visitors say, hours, and tips.
+description: The Macao Grand Prix Museum sits in NAPE, Macau, on Rua de Luís Gonzaga Gomes, a short walk from the Outer Harbour Ferry Terminal and Fisherman's Wharf. 4.3★ (898 reviews). What visitors say, hours, and tips.
 country: Macau
 region: NAPE
 category: attraction

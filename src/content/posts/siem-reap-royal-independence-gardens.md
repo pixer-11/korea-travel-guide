@@ -1,9 +1,6 @@
 ---
 title: 'Royal Independence Gardens: Siem Reap Travel Guide (4.4★)'
-description: >-
-  Royal Independence Gardens is a public park on National Route 6 (Airport Road)
-  in Siem Reap, open 24 hours and free to enter. 4.4★ (2,990 reviews) — what
-  visitors say, hours, and tips.
+description: Royal Independence Gardens is a public park on National Route 6 (Airport Road) in Siem Reap, open 24 hours and free to enter. 4.4★ (2,990 reviews). What visitors say, hours, and tips.
 country: Cambodia
 region: Siem Reap
 category: attraction

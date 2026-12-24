@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: wellington-otari-wilton-s-bush
-srcHash: '2e160dcb49c5'
+srcHash: '669b569008d0'
 title: 'Otari-Wilton''s Bush: guía de viaje de Wellington (4.8★)'
 description: En el barrio de Wilton, en el 150 de Wilton Road, Otari-Wilton's Bush es un jardín botánico de bosque autóctono en Wellington. Con una valoración de 4.8★ (1,468 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
 quickAnswer: En el 150 de Wilton Road, dentro del barrio de Wilton (Wellington), se encuentra Otari-Wilton's Bush, un jardín botánico de bosque autóctono. A unos 10 minutos en coche del centro, es el lugar indicado para conocer el bosque antiguo de Nueva Zelanda y una colección de plantas nativas. Conviene dedicarle entre 1 y 2 horas y llevar un calzado adecuado para senderos húmedos. Antes de ir, consulte en la web del Ayuntamiento de Wellington (Wellington City Council) las condiciones de acceso vigentes y si hay algún sendero cerrado.

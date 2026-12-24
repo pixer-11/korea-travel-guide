@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: st-lazarus-quarter-s-francisco-garden
-srcHash: '8e71ffbd3a7e'
+srcHash: '95580503ef93'
 title: 加思栏花园：望德堂区旅游指南（4.2★）
 description: 加思栏花园（S. Francisco Garden）位于澳门望德堂区的 Estrada Nova，是一座小巧的公共花园，历史可追溯至16世纪，素有“澳门最古老花园”之称。评分4.2★（218条评价），本文汇总游客评价、开放时间与游览贴士。
 quickAnswer: 加思栏花园（S. Francisco Garden）是澳门望德堂区 Estrada Nova 上的一座小型公共花园，历史可追溯至16世纪，一般被认为是澳门最古老的花园。目前显示为24小时开放，免费入园。园内设有小型图书馆、酒吧和儿童游乐场，逛老城的间隙不妨来这里歇一歇，安排30–60分钟即可。

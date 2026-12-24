@@ -1,6 +1,6 @@
 ---
 title: "Eiffel Tower: Cotai Travel Guide (4.6★)"
-description: "The Eiffel Tower in Cotai, Macau is the half-scale replica outside The Parisian Macao on the Cotai Strip, with two observation platforms for views across the resort district. 4.6★ (1,534 reviews) — what visitors say, hours, and tips."
+description: The Eiffel Tower in Cotai, Macau is the half-scale replica outside The Parisian Macao on the Cotai Strip, with two observation platforms for views across the resort district. 4.6★ (1,534 reviews). What visitors say, hours, and tips.
 country: "Macau"
 region: "Cotai"
 category: "attraction"

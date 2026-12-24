@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hyderabad-charminar-market
-srcHash: '68f24b27b0b7'
+srcHash: '4bee722ed8cb'
 title: 'MERCADO DE CHARMINAR: guía de viaje de Hyderabad (4.2★)'
 description: 'CHARMINAR MARKET es un mercado pequeño y con pocas reseñas ubicado en Charminar Kaman Rd, en Laad Bazar, la calle de las pulseras del Casco Antiguo de Hyderabad, a poca distancia a pie del monumento Charminar. 4.2★ (355 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: CHARMINAR MARKET es un mercado pequeño y con pocas reseñas ubicado en Charminar Kaman Rd, en Laad Bazar, la calle de las pulseras del Casco Antiguo de Hyderabad, a poca distancia a pie del monumento Charminar. Abre todos los días de 9:00 a 22:30. Los fines de semana el momento más tranquilo es entre las 9:00 y las 19:00, así que conviene visitarlo de día y dejar las tardes-noches para el bullicio.

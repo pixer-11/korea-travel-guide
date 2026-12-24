@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: christchurch-ravenscar-house-museum
-srcHash: 'e9c6c98cd472'
+srcHash: 'fbfe62960951'
 title: 拉文斯卡之家博物馆：基督城旅行指南（4.6★）
 description: 拉文斯卡之家博物馆（Ravenscar House Museum）位于基督城中心城区52 Rolleston Avenue，与植物园隔街相望。评分4.6★（113条评价），游客口碑、开放时间和参观建议都在这里。
 quickAnswer: 拉文斯卡之家博物馆（Ravenscar House Museum）位于基督城中心城区52 Rolleston Avenue，就在植物园对面。馆内陈列的是一批私人收藏，涵盖新西兰艺术、设计和古代文物，按照日常居家的样子逐间布置。目前的开放时间为上午10点–下午5点。工作日上午10点–11点、午间中午12点–下午1点以及闭馆前最后一小时下午4点–5点，通常人最少。

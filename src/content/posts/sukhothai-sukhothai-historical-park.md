@@ -1,9 +1,6 @@
 ---
 title: 'Sukhothai Historical Park: Travel Guide (4.7★)'
-description: >-
-  Sukhothai Historical Park, in the Old City (Mueang Kao) area outside modern
-  Sukhothai town, is Thailand's UNESCO-listed 13th-century capital, open daily
-  6:30am–7:30pm. 4.7★ (18,745 reviews) — what visitors say, hours, and tips.
+description: Sukhothai Historical Park, in the Old City (Mueang Kao) area outside modern Sukhothai town, is Thailand's UNESCO-listed 13th-century capital, open daily 6:30am–7:30pm. 4.7★ (18,745 reviews). What visitors say, hours, and tips.
 country: Thailand
 region: Sukhothai
 category: hidden-gem
@@ -58,27 +55,15 @@ quickAnswer: >-
   about 70 hectares.
 faq:
   - q: How much time should I budget for Sukhothai Historical Park?
-    a: >-
-      Plan at least half a day (3–4 hours) to cover the Central Zone by bicycle,
-      or a full day if you want to see the North, West, and East Zones too.
+    a: Plan at least half a day (3–4 hours) to cover the Central Zone by bicycle, or a full day if you want to see the North, West, and East Zones too.
   - q: What's the best way to get around inside the park?
-    a: >-
-      Rent a bicycle right outside the Central Zone entrance — the ruins are
-      spread over roughly 70 hectares, too far to comfortably cover on foot in
-      one visit.
+    a: Rent a bicycle right outside the Central Zone entrance. The ruins are spread over roughly 70 hectares, too far to comfortably cover on foot in one visit.
   - q: When is the quietest time to visit?
-    a: >-
-      Go right at opening (6:30am) on a weekday or in the last hour before the
-      7:30pm close — mid-morning and weekends bring the heaviest tour bus
-      traffic.
+    a: Go right at opening (6:30am) on a weekday or in the last hour before the 7:30pm close — mid-morning and weekends bring the heaviest tour bus traffic.
   - q: Do I need separate tickets for each zone?
-    a: >-
-      Yes, the Central, North, West, and East Zones each require their own small
-      entry ticket, payable in cash at each zone's gate.
+    a: Yes, the Central, North, West, and East Zones each require their own small entry ticket, payable in cash at each zone's gate.
   - q: How do I get from Sukhothai town to the historical park?
-    a: >-
-      Shared songthaews run regularly from the new town's bus station to the
-      park entrance, about 12km away, for a low fare.
+    a: Shared songthaews run regularly from the new town's bus station to the park entrance, about 12km away, for a low fare.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-25'

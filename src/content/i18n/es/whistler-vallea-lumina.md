@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: whistler-vallea-lumina
-srcHash: 'd92a142b9e6a'
+srcHash: '2407d37b0b8d'
 title: 'Vallea Lumina: guía de viaje de Whistler (4.7★)'
 description: Vallea Lumina es un paseo nocturno guiado por la luz a través de un bosque primario, en la Sixteen Mile Creek Forest Service Road, a pocos minutos en coche al norte de Whistler Village y cerca de Green Lake. Con 4.7★ (2,488 reseñas), le contamos qué opinan los visitantes, los horarios y algunos consejos.
 quickAnswer: 'Al norte de Whistler Village, cerca de Green Lake y a pocos minutos en coche, se encuentra Vallea Lumina: un paseo nocturno por un bosque primario en el que la luz hace de guía, situado en la Sixteen Mile Creek Forest Service Road. Actualmente se puede entrar de 6:30 a 9:00 PM, aunque la temporada y los horarios varían a lo largo del año, de modo que conviene reservar antes un turno en la web oficial. El recorrido dura alrededor de una hora y es recomendable llevar ropa de abrigo.'

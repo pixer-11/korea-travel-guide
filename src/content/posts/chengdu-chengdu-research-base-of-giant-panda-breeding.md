@@ -56,31 +56,15 @@ quickAnswer: >-
   40–60 minute taxi or metro-plus-bus ride from central Chengdu.
 faq:
   - q: How do I get to the Chengdu Panda Base without a tour?
-    a: >-
-      Take Metro Line 3 to Panda Avenue Station, then a short taxi or shuttle to
-      the gate, or simply book a Didi (ride-hailing app) directly from your
-      hotel — it's usually the easiest option and inexpensive by international
-      standards.
+    a: Take Metro Line 3 to Panda Avenue Station, then a short taxi or shuttle to the gate, or simply book a Didi (ride-hailing app) directly from your hotel. It's usually the easiest option and inexpensive by international standards.
   - q: How much time should I budget for the visit?
-    a: >-
-      Plan for at least 2.5–3 hours to see the main panda gardens and nursery,
-      or up to half a day if you also want to explore the Red Panda Garden and
-      the panda museum without rushing.
+    a: Plan for at least 2.5–3 hours to see the main panda gardens and nursery, or up to half a day if you also want to explore the Red Panda Garden and the panda museum without rushing.
   - q: What's the best time of day to see pandas active?
-    a: >-
-      Go right at opening, around 7:30–8:30am. Pandas are most active in the
-      cooler morning hours and tend to rest through the afternoon, especially in
-      warmer months.
+    a: Go right at opening, around 7:30–8:30am. Pandas are most active in the cooler morning hours and tend to rest through the afternoon, especially in warmer months.
   - q: Is the panda base worth visiting if I've already seen pandas at a zoo?
-    a: >-
-      Yes — the scale (100+ pandas), the naturalistic enclosures, the nursery
-      viewing windows for cubs, and the on-site conservation museum offer a much
-      deeper experience than a typical zoo exhibit.
+    a: Yes, the scale (100+ pandas), the naturalistic enclosures, the nursery viewing windows for cubs, and the on-site conservation museum offer a much deeper experience than a typical zoo exhibit.
   - q: What else is nearby I can combine with the visit?
-    a: >-
-      The base is in Chenghua District on Chengdu's north side; many visitors
-      pair it with a return trip into central Chengdu to visit Wenshu Monastery
-      or Jinli Ancient Street later the same day.
+    a: The base is in Chenghua District on Chengdu's north side; many visitors pair it with a return trip into central Chengdu to visit Wenshu Monastery or Jinli Ancient Street later the same day.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-30'

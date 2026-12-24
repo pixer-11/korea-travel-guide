@@ -1,9 +1,6 @@
 ---
 title: 'Japanese Garden: Düsseldorf Travel Guide (4.4★)'
-description: >-
-  The Japanese Garden in Düsseldorf sits inside Nordpark in the city's northern
-  district (Stadtbezirk 5), at Kaiserswerther Str. 4.4★ (6,978 reviews) — what
-  visitors say, hours, and tips.
+description: The Japanese Garden in Düsseldorf sits inside Nordpark in the city's northern district (Stadtbezirk 5), at Kaiserswerther Str. 4.4★ (6,978 reviews). What visitors say, hours, and tips.
 country: Germany
 region: Düsseldorf
 category: attraction

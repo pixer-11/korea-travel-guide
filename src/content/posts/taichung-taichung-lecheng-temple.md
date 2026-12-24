@@ -1,10 +1,6 @@
 ---
 title: 'Taichung Lecheng Temple: Travel Guide (4.8★)'
-description: >-
-  Lecheng Temple sits on Hanxi Street in Taichung's East District, open daily
-  6:30am–10pm, and it's worth 30–45 minutes to see the carved beams, dragon
-  pillars, and layered shrine halls. 4.8★ (10,949 reviews) — what visitors say,
-  hours, and tips.
+description: Lecheng Temple sits on Hanxi Street in Taichung's East District, open daily 6:30am–10pm, and it's worth 30–45 minutes to see the carved beams, dragon pillars, and layered shrine halls. 4.8★ (10,949 reviews). What visitors say, hours, and tips.
 country: Taiwan
 region: Taichung
 category: attraction
@@ -69,12 +65,7 @@ place:
 tags:
   - taichung
   - historic site
-quickAnswer: >-
-  Lecheng Temple sits on Hanxi Street in Taichung's East District, open daily
-  6:30am–10pm, and it's worth 30–45 minutes to see the carved beams, dragon
-  pillars, and layered shrine halls. It's genuinely busy — try to arrive right
-  at opening or after 7pm to avoid the 9am–7pm weekend crush. No admission fee;
-  just bring small change for incense or offerings if you want to take part.
+quickAnswer: Lecheng Temple sits on Hanxi Street in Taichung's East District, open daily 6:30am–10pm, and it's worth 30–45 minutes to see the carved beams, dragon pillars, and layered shrine halls. It's genuinely busy. Try to arrive right at opening or after 7pm to avoid the 9am–7pm weekend crush. No admission fee; just bring small change for incense or offerings if you want to take part.
 faq:
   - q: How much does it cost to visit Lecheng Temple?
     a: >-

@@ -1,6 +1,6 @@
 ---
 title: "Ruins of Saint Paul's: St. Lazarus Quarter Travel Guide"
-description: "The Ruins of Saint Paul's sit at the top of a wide granite stairway on Calçada de São Paulo, in Macau's old town, a few minutes' walk from the St. Lazarus Quarter. 4.4★ (26,771 reviews) — what visitors say, hours, and tips."
+description: The Ruins of Saint Paul's sit at the top of a wide granite stairway on Calçada de São Paulo, in Macau's old town, a few minutes' walk from the St. Lazarus Quarter. 4.4★ (26,771 reviews). What visitors say, hours, and tips.
 country: "Macau"
 region: "St. Lazarus Quarter"
 category: "attraction"

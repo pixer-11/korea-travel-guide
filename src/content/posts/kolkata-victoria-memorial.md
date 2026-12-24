@@ -1,9 +1,6 @@
 ---
 title: 'Victoria Memorial: Kolkata Travel Guide (4.6★)'
-description: >-
-  Victoria Memorial is Kolkata's grand white-marble monument-turned-museum in
-  the Maidan, open Tuesday to Sunday, 10am–6pm (closed Monday). 4.6★ (93,423
-  reviews) — what visitors say, hours, and tips.
+description: Victoria Memorial is Kolkata's grand white-marble monument-turned-museum in the Maidan, open Tuesday to Sunday, 10am–6pm (closed Monday). 4.6★ (93,423 reviews). What visitors say, hours, and tips.
 country: India
 region: Kolkata
 category: hidden-gem
@@ -57,32 +54,18 @@ place:
 tags:
   - kolkata
   - hidden gem
-quickAnswer: >-
-  Victoria Memorial is Kolkata's grand white-marble monument-turned-museum in
-  the Maidan, open Tuesday to Sunday, 10am–6pm (closed Monday). It's genuinely
-  popular — not a secret — so aim for an early slot on a weekday morning and
-  skip weekend afternoons, when crowds peak from 11am to 6pm. Budget 1.5–2 hours
-  for the museum galleries plus a slow lap of the gardens.
+quickAnswer: Victoria Memorial is Kolkata's grand white-marble monument-turned-museum in the Maidan, open Tuesday to Sunday, 10am–6pm (closed Monday). It's genuinely popular (not a secret), so aim for an early slot on a weekday morning and skip weekend afternoons, when crowds peak from 11am to 6pm. Budget 1.5–2 hours for the museum galleries plus a slow lap of the gardens.
 faq:
   - q: What are the opening hours?
-    a: 'Open Tuesday to Sunday, 10am–6pm. Closed all day Monday.'
+    a: Open Tuesday to Sunday, 10am–6pm. Closed all day Monday.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekday mornings shortly after the 10am opening tend to be calmest. Avoid
-      weekends between 11am and 6pm, when crowds peak.
+    a: Weekday mornings shortly after the 10am opening tend to be calmest. Avoid weekends between 11am and 6pm, when crowds peak.
   - q: How do I get there by metro?
-    a: >-
-      Take the Kolkata Metro Blue Line (Line 1) to Maidan station, then walk
-      about 5–10 minutes. Rabindra Sadan station is a similar distance from the
-      southern entrance.
+    a: Take the Kolkata Metro Blue Line (Line 1) to Maidan station, then walk about 5–10 minutes. Rabindra Sadan station is a similar distance from the southern entrance.
   - q: How long should I plan to spend there?
-    a: >-
-      Around 1.5–2 hours for the main galleries and Calcutta Gallery, or 2–3
-      hours if you also walk the gardens.
+    a: Around 1.5–2 hours for the main galleries and Calcutta Gallery, or 2–3 hours if you also walk the gardens.
   - q: Is it worth combining with other sights?
-    a: >-
-      Yes — St. Paul's Cathedral and the Indian Museum are both within easy
-      walking or short-cab distance and pair well with a Maidan morning.
+    a: Yes, St. Paul's Cathedral and the Indian Museum are both within easy walking or short-cab distance and pair well with a Maidan morning.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-12'

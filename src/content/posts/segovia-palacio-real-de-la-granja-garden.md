@@ -1,9 +1,6 @@
 ---
 title: 'Palacio Real de la Granja Garden: Segovia Travel Guide'
-description: >-
-  The Palacio Real de la Granja Garden sits in Real Sitio de San Ildefonso,
-  about 11km southeast of Segovia city, open daily 10am–8pm. 4.6★ (2,013
-  reviews) — what visitors say, hours, and tips.
+description: The Palacio Real de la Granja Garden sits in Real Sitio de San Ildefonso, about 11km southeast of Segovia city, open daily 10am–8pm. 4.6★ (2,013 reviews). What visitors say, hours, and tips.
 country: Spain
 region: Segovia
 category: attraction

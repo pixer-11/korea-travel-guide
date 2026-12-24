@@ -1,7 +1,7 @@
 ---
 lang: ja
 slug: clarke-quay-home-dawn-cafe-clarke-quay
-srcHash: '1964ca0c6bca'
+srcHash: '484c066c13cb'
 title: クラークキー Home Dawn Cafe 旅行ガイド
 description: Home Dawn Cafe @ Clarke Quayは、クラークキーの繁華街のすぐ裏手、River Valley Road Block 3Aの上階にひっそりと佇む、落ち着いた雰囲気のリバーサイドカフェです。
 quickAnswer: Home Dawn Cafe @ Clarke Quayは、クラークキーの繁華街のすぐ裏手、River Valley Road Block 3Aの上階にひっそりと佇む、落ち着いた雰囲気のリバーサイドカフェです。平日の午前中か午後の中頃に訪れれば、川を眺めながら静かな席で過ごせます。クラークキーといえば賑やかなクラブ街のイメージがありますが、ここではそれとは対照的に、のんびりとしたブランチとコーヒーが楽しめます。Clarke Quay駅(NE5)からは徒歩5〜8分ほどとアクセスも良く、シンガポール川沿いの散策と組み合わせるのがおすすめです。

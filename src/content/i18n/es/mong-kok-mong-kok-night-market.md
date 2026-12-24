@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: mong-kok-mong-kok-night-market
-srcHash: 'cc37f672d81c'
+srcHash: 'f97a41f89883'
 title: 'Mercado Nocturno de Mong Kok: Guía de Viaje (4,1★)'
 description: 'El Mercado Nocturno de Mong Kok, en la calle Portland de Kowloon, abre a diario de 11:00 a 22:00, así que, pese a su nombre, es tanto un mercado vespertino como nocturno. 4,1★ (269 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: El Mercado Nocturno de Mong Kok, en la calle Portland de Kowloon, abre a diario de 11:00 a 22:00, así que, pese a su nombre, es tanto un mercado vespertino como nocturno. Se trata de una sencilla hilera de puestos que venden ropa, accesorios, electrónica y recuerdos, una versión más tranquila de las aglomeraciones cercanas de Temple Street y el Mercado de las Damas (Ladies' Market). Conviene ir un día entre semana por la tarde si se quiere tener espacio para mirar los puestos con calma.

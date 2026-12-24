@@ -1,6 +1,6 @@
 ---
 title: 'Le Grand Café: Paris Travel Guide'
-description: 'Le Grand Café in Paris, France — a new/trending spot: what it is, where it is, and how to visit.'
+description: Le Grand Café sits inside the newly renovated Grand Palais near the Louvre, and it's currently one of the hardest tables in Paris to land without planning ahead.
 country: France
 region: Paris
 category: trendy

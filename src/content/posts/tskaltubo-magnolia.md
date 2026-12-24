@@ -1,6 +1,6 @@
 ---
 title: 'Magnolia: Tskaltubo Travel Guide (4.3★)'
-description: Magnolia is a mid-range Eastern European restaurant at 1 Zakaria Paliashvili Street in Tskaltubo, the old Soviet spa town a short drive northwest of Kutaisi. 4.3★ (845 reviews) — what visitors say, hours, and tips.
+description: Magnolia is a mid-range Eastern European restaurant at 1 Zakaria Paliashvili Street in Tskaltubo, the old Soviet spa town a short drive northwest of Kutaisi. 4.3★ (845 reviews). What visitors say, hours, and tips.
 country: Georgia
 region: Tskaltubo
 category: trendy

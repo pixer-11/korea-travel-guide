@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: surabaya-pasar-ampel
-srcHash: 'bedb2a65a216'
+srcHash: '89028362f0fc'
 title: 'Pasar Ampel: guía de viaje de Surabaya (4,5★)'
 description: 'Pasar Ampel es el callejón de mercado que sale de Jalan Nyamplungan, en el distrito de Ampel, en Surabaya, justo al lado del complejo de la mezquita y la tumba de Sunan Ampel. 4,5★ (3.173 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: Pasar Ampel es el callejón de mercado que sale de Jalan Nyamplungan, en el distrito de Ampel, en Surabaya, justo al lado del complejo de la mezquita y la tumba de Sunan Ampel. Abre todos los días de 6 de la mañana a 4 de la tarde, así que conviene ir por la mañana, cuando los puestos están completamente abastecidos y los pasillos cubiertos se mantienen más frescos. Se trata de un mercado muy conocido, no de un secreto, así que hay que contar con bastante gente, sobre todo los viernes.

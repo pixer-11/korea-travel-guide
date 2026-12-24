@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: cusco-mercado-artesanal-de-cusco-peru
-srcHash: 'd197bb08efe5'
+srcHash: '36810d66f55a'
 title: 쿠스코 수공예 시장(MERCADO ARTESANAL DE CUSCO PERÚ) 여행 가이드 (4.4★)
 description: 쿠스코 수공예 시장(MERCADO ARTESANAL DE CUSCO PERÚ)은 쿠스코 엘솔 대로(Avenida El Sol) 아래쪽 끝자락의 Av. El Sol 1226에 있습니다. 아르마스 광장에서 내리막길로 걸어서 15~20분 거리입니다. 평점 4.4★(리뷰 552개)를 받은 이곳의 방문객 후기와 운영 시간, 이용 팁을 정리했습니다.
 quickAnswer: 쿠스코 수공예 시장(MERCADO ARTESANAL DE CUSCO PERÚ)은 쿠스코 엘솔 대로 아래쪽 끝자락의 Av. El Sol 1226에 자리한 공예품 시장입니다. 아르마스 광장에서 내리막길로 15~20분쯤 걸으면 닿습니다. 현재는 매일 오전 8시–오후 8시에 문을 열기 때문에 오전이나 늦은 오후에 가볍게 들르기 좋습니다. 중앙 광장 주변 상점들보다 한산해서 알파카 제품이나 직물, 기념품을 여유 있게 비교해 볼 수 있습니다.

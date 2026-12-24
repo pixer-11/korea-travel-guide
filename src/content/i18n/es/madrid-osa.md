@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: madrid-osa
-srcHash: '55c6f6b6b166'
+srcHash: '26f6a2418029'
 title: 'OSA: Dónde comer en Madrid'
-description: 'OSA en Madrid, España — un local nuevo y de moda: qué es, dónde está y cómo visitarlo.'
+description: OSA es el restaurante madrileño que los chefs Jorge Muñoz y Sara Peral abrieron tras años en Mugaritz, y hoy es una de las mesas más difíciles y comentadas de conseguir en la ciudad.
 quickAnswer: OSA es el restaurante madrileño que los chefs Jorge Muñoz y Sara Peral abrieron tras años en Mugaritz, y hoy es una de las mesas más difíciles y comentadas de conseguir en la ciudad. Reserva con toda la antelación que permita el sistema del restaurante y confirma de nuevo tu reserva y el horario vigente directamente con OSA antes de ir, ya que la demanda y los horarios cambian rápido en un restaurante tan solicitado.
 faq:
   - q: ¿Con cuánta antelación debo reservar en OSA?

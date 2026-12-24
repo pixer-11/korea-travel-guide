@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: hobart-salamanca-arts-centre
-srcHash: 'a65dd2cfb9d3'
+srcHash: '0f56cdd0e13c'
 title: '살라망카 아츠 센터: 호바트 여행 가이드 (4.6★)'
 description: 살라망카 아츠 센터는 호바트 배터리 포인트의 77 Salamanca Place에 자리한 19세기 사암 창고 건물입니다. 지금은 갤러리와 작가 작업실, 극장, 작은 상점이 들어서 있습니다. 평점 4.6★(리뷰 297개)를 받은 이곳의 방문객 후기와 운영 시간, 관람 팁을 정리했습니다.
 quickAnswer: 살라망카 아츠 센터(Salamanca Arts Centre)는 호바트 배터리 포인트(Battery Point)의 77 Salamanca Place에 있는 19세기 사암 창고 건물입니다. 지금은 갤러리와 작가 작업실, 극장, 작은 상점이 이 안을 채우고 있습니다. 현재 매일 오전 9시–오후 5시에 문을 여니 해가 있는 동안 한두 시간쯤 들러 보시기 바랍니다. 토요일에 바로 앞에서 열리는 살라망카 마켓을 함께 구경하거나, 켈리스 스텝스를 올라 배터리 포인트까지 걸어 보셔도 좋습니다.

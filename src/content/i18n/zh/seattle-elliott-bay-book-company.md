@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: seattle-elliott-bay-book-company
-srcHash: 'a559daacc0f4'
+srcHash: '8fa09a0b6fc6'
 title: 西雅图艾略特湾书店（Elliott Bay Book Company）旅行指南（4.9★）
 description: 艾略特湾书店是西雅图国会山（Capitol Hill）街区的一家大型独立书店，地址为1521 10th Ave，从国会山轻轨站步行过去很近。评分4.9★（5,005条评价）。本文汇总游客评价、营业时间和实用建议。
 quickAnswer: 艾略特湾书店（Elliott Bay Book Company）位于西雅图国会山（Capitol Hill）街区的1521 10th Ave，是一家大型独立书店，从国会山轻轨站步行几分钟即到。书店目前每天上午9点–晚上10点营业。工作日上午9点至中午12点、每晚9点至10点人最少，周末上午11点至晚上8点则最好避开。

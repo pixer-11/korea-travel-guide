@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: heidelberg-kulturbrauerei-heidelberg
-srcHash: '7177795d4caf'
+srcHash: '58b399ad3e58'
 title: 海德堡文化啤酒厂（Kulturbrauerei）：海德堡美食推荐（4.2★）
 description: 海德堡文化啤酒厂（Kulturbrauerei Heidelberg）位于海德堡老城的Leyergasse，集酒店、自酿啤酒坊、餐厅和啤酒花园酒馆于一身，步行几分钟就到老桥。评分4.2★（3,054条评价），这里汇总了游客评价、营业时间和实用贴士。
 quickAnswer: 海德堡文化啤酒厂（Kulturbrauerei Heidelberg）坐落在海德堡老城（Altstadt）的Leyergasse，集酒店、自酿啤酒坊、餐厅和啤酒花园酒馆于一身，离老桥（Alte Brücke）只有几分钟步行路程。每天中午12点开门，晚上11点打烊，只有周日提前到晚上9点关门。周末从下午1点到晚上11点一直人多，预测中没有特别清静的时段，最好中午12点一开门就去，赶在人潮到来之前。

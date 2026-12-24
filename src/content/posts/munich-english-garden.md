@@ -1,10 +1,6 @@
 ---
 title: 'English Garden: Munich Travel Guide (4.7★)'
-description: >-
-  The English Garden (Englischer Garten) is a huge 18th-century park running
-  north from Munich's old town between Schwabing and the Isar, with the Eisbach
-  surf wave, the Chinese Tower beer garden and the lakeside Seehaus all inside
-  it. 4.7★ (69,743 reviews) — what visitors say, hours, and tips.
+description: The English Garden (Englischer Garten) is a huge 18th-century park running north from Munich's old town between Schwabing and the Isar, with the Eisbach surf wave, the Chinese Tower beer garden and the lakeside Seehaus all inside it. 4.7★ (69,743 reviews). What visitors say, hours, and tips.
 country: Germany
 region: Munich
 category: attraction

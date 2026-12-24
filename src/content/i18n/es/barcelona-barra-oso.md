@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: barcelona-barra-oso
-srcHash: '46bab69b105d'
+srcHash: 'e82853263976'
 title: 'Barra Oso: Guía de viaje de Barcelona'
-description: 'Barra Oso en Barcelona, España — un local nuevo y de moda: qué es, dónde está y cómo visitarlo.'
-quickAnswer: Barra Oso es un bar-restaurante de la zona alta de Barcelona que se ha convertido en una de las mesas más candentes de la ciudad para 2026 — un local inspirado en "The Bear", con cocina abierta, vino natural y una energía nocturna cargada de DJ, conocido sobre todo por su crudo de pez limón (amberjack) y su steak tartar. Ve a cenar tarde en vez de temprano, y reserva con antelación, porque la noticia ha corrido rápido. Confirma los horarios y la política de reservas actuales directamente antes de ir, ya que los detalles cambian según la demanda.
+description: 'Barra Oso es un bar-restaurante de la zona alta de Barcelona que se ha convertido en una de las mesas más candentes de la ciudad para 2026: un local.'
+quickAnswer: 'Barra Oso es un bar-restaurante de la zona alta de Barcelona que se ha convertido en una de las mesas más candentes de la ciudad para 2026: un local inspirado en "The Bear", con cocina abierta, vino natural y una energía nocturna cargada de DJ, conocido sobre todo por su crudo de pez limón (amberjack) y su steak tartar. Ve a cenar tarde en vez de temprano, y reserva con antelación, porque la noticia ha corrido rápido. Confirma los horarios y la política de reservas actuales directamente antes de ir, ya que los detalles cambian según la demanda.'
 faq:
   - q: ¿Necesito reserva para ir a Barra Oso?
-    a: Sí — es una de las aperturas más comentadas de Barcelona en 2026, así que se recomienda encarecidamente reservar con antelación, sobre todo para las noches de fin de semana. Si no consigues mesa, pregunta por los asientos en la barra de la cocina abierta.
+    a: Sí, es una de las aperturas más comentadas de Barcelona en 2026, así que se recomienda encarecidamente reservar con antelación, sobre todo para las noches de fin de semana. Si no consigues mesa, pregunta por los asientos en la barra de la cocina abierta.
   - q: ¿Qué debería pedir?
     a: El crudo de pez limón (amberjack) y el steak tartar son los dos platos estrella por los que la gente vuelve. Acompáñalos con una copa de la carta de vinos naturales, y pregunta al personal qué más hay en el menú actualmente, ya que se trata de una cocina reciente y en evolución.
   - q: ¿Cuál es el ambiente — más restaurante o más vida nocturna?
@@ -20,7 +20,7 @@ faq:
 
 ## Por qué ir
 
-Lo sientes antes de ver la carta: un murmullo bajo de conversaciones superpuesto a una línea de bajo, cristalería que atrapa la luz sobre una plancha de acero, y en algún punto tras la barra, llamas que saltan cuando se voltea una sartén. Barra Oso lleva su referencia a "The Bear" con orgullo — el caos de cocina, la estética industrial-cool, la sensación de que cocinar aquí es un deporte de contacto y no un ritual silencioso.
+Lo sientes antes de ver la carta: un murmullo bajo de conversaciones superpuesto a una línea de bajo, cristalería que atrapa la luz sobre una plancha de acero, y en algún punto tras la barra, llamas que saltan cuando se voltea una sartén. Barra Oso lleva su referencia a "The Bear" con orgullo: el caos de cocina, la estética industrial-cool, la sensación de que cocinar aquí es un deporte de contacto y no un ritual silencioso.
 
 Pero esto no es un disfraz. Los platos que salen son serios: una lámina de crudo de pez limón (amberjack) cortada tan fina que atrapa la luz, aderezada con el cítrico y el aceite justos para que desaparezca en dos bocados; un steak tartar picado a mano, brillante y con carácter de pimienta, del tipo de plato que deja claro que la cocina no recorta esquinas solo porque la sala sea ruidosa y la iluminación tenue.
 
@@ -28,13 +28,13 @@ Esto es vida nocturna de la zona alta de Barcelona con columna vertebral de chef
 
 ## El ambiente
 
-Espera una cocina abierta colocada como si fuera un escenario, una barra larga pensada para el vino natural más que para cócteles de fórmula, y una banda sonora que cambia de marcha conforme avanza la noche — el groove de la hora de la cena da paso más tarde a un set de DJ en toda regla. El diseño se inclina hacia lo industrial con toques cálidos: superficies vistas, luz baja, mesas cercanas que empujan un poco a los desconocidos a compartir órbita, tal como ocurre siempre en las mejores salas nocturnas. Es ruidoso. Está pensado para serlo. La conversación ocurre en ráfagas entre bocado y bocado, no en susurros.
+Espera una cocina abierta colocada como si fuera un escenario, una barra larga pensada para el vino natural más que para cócteles de fórmula, y una banda sonora que cambia de marcha conforme avanza la noche. El groove de la hora de la cena da paso más tarde a un set de DJ en toda regla. El diseño se inclina hacia lo industrial con toques cálidos: superficies vistas, luz baja, mesas cercanas que empujan un poco a los desconocidos a compartir órbita, tal como ocurre siempre en las mejores salas nocturnas. Es ruidoso. Está pensado para serlo. La conversación ocurre en ráfagas entre bocado y bocado, no en susurros.
 
 ## Qué comer y beber
 
-Empieza con el crudo de pez limón (amberjack) — es el plato del que todo el mundo publica fotos, y con razón: limpio, luminoso, pensado para despertar el paladar antes de que lleguen los platos más contundentes. El steak tartar es la otra tarjeta de presentación, cortado a mano y sazonado con confianza, sin timidez. Más allá de estos dos, espera una cocina que trata el vino natural como un verdadero compañero de la comida y no como una moda añadida — llevar el ritmo de una cena aquí significa dejar que la copa te guíe desde los platos crudos y cítricos hacia otros más contundentes y tocados por el fuego a medida que avanza la noche.
+Empieza con el crudo de pez limón (amberjack). Es el plato del que todo el mundo publica fotos, y con razón: limpio, luminoso, pensado para despertar el paladar antes de que lleguen los platos más contundentes. El steak tartar es la otra tarjeta de presentación, cortado a mano y sazonado con confianza, sin timidez. Más allá de estos dos, espera una cocina que trata el vino natural como un verdadero compañero de la comida y no como una moda añadida — llevar el ritmo de una cena aquí significa dejar que la copa te guíe desde los platos crudos y cítricos hacia otros más contundentes y tocados por el fuego a medida que avanza la noche.
 
-Como se trata de una dirección recién abierta y en constante movimiento, considera que cualquier plato concreto más allá de estos dos emblemas puede cambiar con la temporada — pregunta al camarero qué hay de nuevo esa semana.
+Como se trata de una dirección recién abierta y en constante movimiento, considera que cualquier plato concreto más allá de estos dos emblemas puede cambiar con la temporada. Pregunta al camarero qué hay de nuevo esa semana.
 
 ## Cómo llegar
 
@@ -50,8 +50,8 @@ Como los horarios y días de apertura de los restaurantes nuevos y muy demandado
 
 ## Cómo visitarlo como un local
 
-Reserva con antelación — una sala tan comentada se llena rápido, y presentarse sin reserva un viernes o sábado por la noche es jugársela. Si no hay mesa disponible, pregunta por los asientos en la propia barra; en salas construidas alrededor de una cocina abierta como esta, la barra suele ser la mejor vista de la casa y es más fácil conseguirla de última hora.
+Reserva con antelación. Una sala tan comentada se llena rápido, y presentarse sin reserva un viernes o sábado por la noche es jugársela. Si no hay mesa disponible, pregunta por los asientos en la propia barra; en salas construidas alrededor de una cocina abierta como esta, la barra suele ser la mejor vista de la casa y es más fácil conseguirla de última hora.
 
-Marca el ritmo de tu pedido como lo hacen los habituales: empieza con el crudo y algo fresco para beber, y deja que el tartar y los platos más contundentes lleguen después, en vez de pedirlo todo de golpe. No esperes una cena tranquila y temprana — no es para eso que existe esta sala, y pedir una mesa apartada e íntima aquí no capta el sentido del lugar.
+Marca el ritmo de tu pedido como lo hacen los habituales: empieza con el crudo y algo fresco para beber, y deja que el tartar y los platos más contundentes lleguen después, en vez de pedirlo todo de golpe. No esperes una cena tranquila y temprana. No es para eso que existe esta sala, y pedir una mesa apartada e íntima aquí no capta el sentido del lugar.
 
 Paga con tarjeta, como es habitual en los restaurantes más nuevos de Barcelona, y deja propina modesta en vez de al estilo americano, tal como es costumbre local en España.

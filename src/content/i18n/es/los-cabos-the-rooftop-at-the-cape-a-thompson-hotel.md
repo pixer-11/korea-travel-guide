@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: los-cabos-the-rooftop-at-the-cape-a-thompson-hotel
-srcHash: '870037d1e6b6'
+srcHash: '47586ba1f901'
 title: 'The Rooftop at The Cape, a Thompson Hotel: guía de viaje de Los Cabos'
 description: En el km 5 del Corredor Turístico, a pocos minutos en coche al este del centro de Cabo San Lucas, The Rooftop at The Cape, a Thompson Hotel, es un restaurante y bar en azotea que solo abre por la tarde y la noche. Tiene 4.5★ (206 reseñas). Le contamos qué opinan los visitantes, sus horarios y algunos consejos.
 quickAnswer: En el km 5 del Corredor Turístico, a pocos minutos en coche al este del centro de Cabo San Lucas, se encuentra The Rooftop at The Cape, a Thompson Hotel, un restaurante y bar en azotea que solo abre por la tarde y la noche. Desde allí se contempla el Pacífico con las rocas de Finisterra (Land's End) al fondo. Actualmente abre todos los días a las 5pm; si quiere un buen sitio para ver el atardecer, llegue a la hora de apertura. Los precios son elevados.

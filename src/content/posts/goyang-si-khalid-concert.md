@@ -1,6 +1,6 @@
 ---
 title: 'Khalid Concert: Dates, Tickets & Venue (Goyang)'
-description: Khalid Concert in Goyang-si, South Korea — December 5, 2026. What it is, when and where, and how to plan around it.
+description: Khalid Concert is set for December 5, 2026, at Kintex in Goyang-si, South Korea, just northwest of Seoul.
 country: South Korea
 region: Goyang
 category: event

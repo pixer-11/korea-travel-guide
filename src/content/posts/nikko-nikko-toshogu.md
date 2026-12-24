@@ -1,9 +1,6 @@
 ---
 title: 'Nikkō Tōshōgū: Nikko Travel Guide (4.5★)'
-description: >-
-  Nikkō Tōshōgū is the lavishly gilded 17th-century shrine complex honoring
-  shogun Tokugawa Ieyasu, open daily 9am–4pm. 4.5★ (34,433 reviews) — what
-  visitors say, hours, and tips.
+description: Nikkō Tōshōgū is the lavishly gilded 17th-century shrine complex honoring shogun Tokugawa Ieyasu, open daily 9am–4pm. 4.5★ (34,433 reviews). What visitors say, hours, and tips.
 country: Japan
 region: Nikko
 category: attraction

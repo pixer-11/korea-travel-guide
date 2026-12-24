@@ -1,6 +1,6 @@
 ---
 title: "Preston Manor and Preston Park: Brighton Travel Guide (4.5★)"
-description: "Preston Manor and Preston Park sit on Preston Road in Brighton, roughly a mile and a half north of the seafront, and Preston Park railway station is a short walk away. 4.5★ (4,963 reviews) — what visitors say, hours, and tips."
+description: Preston Manor and Preston Park sit on Preston Road in Brighton, roughly a mile and a half north of the seafront, and Preston Park railway station is a short walk away. 4.5★ (4,963 reviews). What visitors say, hours, and tips.
 country: "United Kingdom"
 region: "Brighton"
 category: "attraction"

@@ -1,7 +1,7 @@
 ---
 lang: ja
 slug: mong-kok-book-punch
-srcHash: '8ee9ea8162c2'
+srcHash: 'a3abbadd4de3'
 title: 一拳書館 Book Punch：旺角（モンコック）旅行ガイド（4.7★）
 description: 一拳書館 Book Punchは、九龍・旺角（Mong Kok）の塘尾（Tong Mi）地区にある独立系の「樓上書店（2階以上の書店）」です。大南街（Tai Nan Street）169-171番地にある大南商業大廈の3階に入っています。評価は4.7★（216件）です。訪れた人の感想や営業時間、訪問のコツをまとめました。
 quickAnswer: 一拳書館 Book Punchは、九龍・旺角（Mong Kok）の塘尾（Tong Mi）地区にある独立系の書店です。大南街（Tai Nan Street）169-171番地の大南商業大廈（Tai Nan Commercial Building）3階にあります。MTR太子（Prince Edward）駅から歩いてすぐです。ここでは営業時間を掲載していないため、出かける前に確認してください。深水埗（Sham Shui Po）方面へ大南街を散策するルートと組み合わせるのがおすすめです。

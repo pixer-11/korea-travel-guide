@@ -1,9 +1,6 @@
 ---
 title: 'Nikko National Park: Travel Guide (4.4★)'
-description: >-
-  Nikko National Park sprawls far beyond the famous shrines, up into the
-  volcanic highlands around Lake Chuzenji, Kegon Falls, and the marshy plateau
-  of Senjogahara. 4.4★ (952 reviews) — what visitors say, hours, and tips.
+description: Nikko National Park sprawls far beyond the famous shrines, up into the volcanic highlands around Lake Chuzenji, Kegon Falls, and the marshy plateau of Senjogahara. 4.4★ (952 reviews). What visitors say, hours, and tips.
 country: Japan
 region: Nikko
 category: hidden-gem

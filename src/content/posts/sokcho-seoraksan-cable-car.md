@@ -53,29 +53,15 @@ quickAnswer: >-
   National Park and the East Sea.
 faq:
   - q: How long does the cable car ride take?
-    a: >-
-      The ascent takes about 6 minutes each way; including the short climb to
-      Gwongeumseong Fortress and time at the viewpoint, plan for 1 to 1.5 hours
-      round-trip.
+    a: The ascent takes about 6 minutes each way; including the short climb to Gwongeumseong Fortress and time at the viewpoint, plan for 1 to 1.5 hours round-trip.
   - q: How do I get to the cable car from downtown Sokcho?
-    a: >-
-      Take city bus 7 or 7-1 from Sokcho Intercity or Express Bus Terminal to
-      the Seoraksan park entrance, then walk about 5-10 minutes to the base
-      station; a taxi takes roughly 15-20 minutes.
+    a: Take city bus 7 or 7-1 from Sokcho Intercity or Express Bus Terminal to the Seoraksan park entrance, then walk about 5-10 minutes to the base station; a taxi takes roughly 15-20 minutes.
   - q: Is the cable car worth it if I'm not hiking Seoraksan?
-    a: >-
-      Yes — it's the main way for non-hikers to get high mountain views quickly,
-      and the short walk up to Gwongeumseong Fortress from the upper station
-      requires no serious hiking experience, just sturdy shoes.
+    a: Yes, it's the main way for non-hikers to get high mountain views quickly, and the short walk up to Gwongeumseong Fortress from the upper station requires no serious hiking experience, just sturdy shoes.
   - q: When should I visit to avoid crowds?
-    a: >-
-      Arrive before 9-10am on a weekday if possible; mid-to-late October (peak
-      fall foliage) draws the largest crowds and longest ticket lines.
+    a: Arrive before 9-10am on a weekday if possible; mid-to-late October (peak fall foliage) draws the largest crowds and longest ticket lines.
   - q: What else can I see nearby?
-    a: >-
-      Sinheungsa Temple is a 5-minute walk from the cable car entrance, and
-      Sogongwon Park with its ponds and pagoda sits right at the base — both
-      easily combined with the cable car visit.
+    a: Sinheungsa Temple is a 5-minute walk from the cable car entrance, and Sogongwon Park with its ponds and pagoda sits right at the base — both easily combined with the cable car visit.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-17'

@@ -1,7 +1,7 @@
 ---
 lang: ja
 slug: ollantaytambo-plaza-de-armas-de-ollantaytambo
-srcHash: '00f6e0d9f808'
+srcHash: '3bae56aeae15'
 title: オリャンタイタンボのアルマス広場 旅行ガイド(4.7★)
 description: オリャンタイタンボのアルマス広場(Plaza de Armas de Ollantaytambo)は、ペルー・聖なる谷の西端にあるインカ時代の町の中心広場です。誰でも出入りできる公共の広場なので、時間を問わず歩けます。評価は4.7★(2,833件)。訪れた人の声や開放時間、上手な回り方をまとめました。
 quickAnswer: オリャンタイタンボのアルマス広場(Plaza de Armas de Ollantaytambo)は、ペルー・聖なる谷の西端にあるオリャンタイタンボの中心広場です。インカの人々が築いたこの町の広場は公共の場所なので、時間を問わず自由に歩けます。滞在の目安は30〜60分です。そのあとは数分歩いてオリャンタイタンボ遺跡へ向かうか、坂を15分ほど下ってマチュピチュ行きの列車が出る駅へ向かいましょう。

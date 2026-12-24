@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: brisbane-brisbane-australia-temple
-srcHash: '16562c23d3cf'
+srcHash: '6c5aec71e315'
 title: 'Templo de Brisbane, Australia: guía de viaje (4.8★)'
 description: El Templo de Brisbane, Australia, se alza en el 200 de River Terrace, en Kangaroo Point. Con 4.8★ (271 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: En el 200 de River Terrace, en Kangaroo Point, se alza el Templo de Brisbane, Australia (Brisbane Australia Temple). Pertenece a la Iglesia de Jesucristo de los Santos de los Últimos Días. Cualquiera puede pasear por sus jardines y fotografiar su fachada blanca, que domina el río Brisbane, pero al interior solo acceden los miembros que tienen una recomendación para el templo. Permanece cerrado los domingos y los lunes. Como la mayor afluencia se concentra los sábados de 8am a 7pm, conviene ir entre semana.

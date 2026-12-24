@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: nara-nara-park
-srcHash: '87d9986e9b42'
+srcHash: '4e5d39bbbeee'
 title: 'Parque de Nara: Guía de viaje'
 description: 'El Parque de Nara es un extenso parque público en el centro de Nara, célebre por sus más de 1.000 ciervos sika que hacen reverencias en libertad y por los templos que lo rodean: Todai-ji, Kasuga Taisha y Kofuku-ji.'
 quickAnswer: 'El Parque de Nara es un extenso parque público en el centro de Nara, célebre por sus más de 1.000 ciervos sika que hacen reverencias en libertad y por los templos que lo rodean: Todai-ji, Kasuga Taisha y Kofuku-ji. Conviene reservar entre media jornada y un día completo para recorrerlo a pie, comprar varios shika senbei (galletas para ciervos), que son muy económicas, e ir a primera hora de la mañana para evitar las aglomeraciones de autobuses turísticos. Se llega en 5 minutos a pie desde la estación de Kintetsu Nara o en unos 20 minutos desde la estación de JR Nara.'

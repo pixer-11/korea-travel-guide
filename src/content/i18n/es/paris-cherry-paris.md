@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: paris-cherry-paris
-srcHash: 'ada0c5d683f0'
+srcHash: '06111b0f4e2c'
 title: 'Cherry: guía de viaje de París'
-description: 'Cherry Paris, en París (Francia), es uno de los locales de moda del momento: qué es, dónde está y cómo conseguir mesa.'
+description: Cherry Paris es la trattoria ítaloamericana que hoy en día figura entre las reservas más difíciles de conseguir en la ciudad, conocida por sus banquetas rojas brillantes, sus luces de neón retro y una energía de trattoria neoyorquina poco habitual en el mapa gastronómico parisino.
 quickAnswer: Cherry Paris es la trattoria ítaloamericana que hoy en día figura entre las reservas más difíciles de conseguir en la ciudad, conocida por sus banquetas rojas brillantes, sus luces de neón retro y una energía de trattoria neoyorquina poco habitual en el mapa gastronómico parisino. Vale la pena ir por la pasta fresca, la burrata y los cócteles al estilo neoyorquino, y conviene reservar con antelación porque el local está muy de moda en este momento. Antes de ir, confirma directamente el horario actual y la política de reservas, ya que ambos pueden cambiar a medida que aumenta la demanda.
 faq:
   - q: ¿Hace falta reservar en Cherry Paris?

@@ -1,6 +1,6 @@
 ---
 title: "Gudauri Ski Resort: Travel Guide (4.6★)"
-description: "Gudauri Ski Resort sits beside the Georgian Military Highway in Gudauri, roughly 120 km north of Tbilisi. 4.6★ (4,657 reviews) — what visitors say, hours, and tips."
+description: Gudauri Ski Resort sits beside the Georgian Military Highway in Gudauri, roughly 120 km north of Tbilisi. 4.6★ (4,657 reviews). What visitors say, hours, and tips.
 country: "Georgia"
 region: "Gudauri"
 category: "attraction"

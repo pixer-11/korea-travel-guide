@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: ho-chi-minh-city-pages-of-passion-bookstore
-srcHash: '68d2c7180137'
+srcHash: '7cbdc23a2536'
 title: 'Librería Pages of PASSION: guía de viaje de Ciudad Ho Chi Minh'
 description: 'La librería Pages of PASSION ocupa el sexto piso (Lầu 6) de un edificio de viviendas situado en 35 Nguyễn Văn Tráng, en el barrio de Bến Thành (Distrito 1 de Ciudad Ho Chi Minh), a poca distancia a pie del mercado Ben Thanh. 4.9★ (382 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: La librería Pages of PASSION ocupa el sexto piso (Lầu 6) de un edificio de viviendas situado en 35 Nguyễn Văn Tráng, en el barrio de Bến Thành (Distrito 1 de Ciudad Ho Chi Minh), a poca distancia a pie del mercado Ben Thanh. Actualmente abre todos los días de 9am–10pm. Entre semana, la franja más tranquila suele ser de 9am a 10am; los fines de semana conviene evitar las de 9am–10am, 12pm–2pm y 6pm–9pm.

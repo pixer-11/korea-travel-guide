@@ -1,9 +1,6 @@
 ---
 title: 'ArtScience Museum: Marina Bay Travel Guide (4.4★)'
-description: >-
-  ArtScience Museum sits at Marina Bay, beside Marina Bay Sands on the Bayfront
-  waterfront, and it's open daily 10am–7pm. 4.4★ (18,595 reviews) — what
-  visitors say, hours, and tips.
+description: ArtScience Museum sits at Marina Bay, beside Marina Bay Sands on the Bayfront waterfront, and it's open daily 10am–7pm. 4.4★ (18,595 reviews). What visitors say, hours, and tips.
 country: Singapore
 region: Marina Bay
 category: attraction
@@ -70,29 +67,15 @@ quickAnswer: >-
   technology exhibitions.
 faq:
   - q: How do I get to ArtScience Museum from Clarke Quay?
-    a: >-
-      It's about a 20-minute walk along the river promenade, or a quick taxi
-      ride. By MRT, take the Circle or Downtown Line to Bayfront Station, which
-      connects directly to the museum through Marina Bay Sands mall.
+    a: It's about a 20-minute walk along the river promenade, or a quick taxi ride. By MRT, take the Circle or Downtown Line to Bayfront Station, which connects directly to the museum through Marina Bay Sands mall.
   - q: What are the opening hours?
-    a: >-
-      ArtScience Museum is open daily from 10am to 7pm, with no variation across
-      the week. Last admission is usually an hour before closing, but confirm
-      this online for specific exhibitions.
+    a: ArtScience Museum is open daily from 10am to 7pm, with no variation across the week. Last admission is usually an hour before closing, but confirm this online for specific exhibitions.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekdays between 10am and noon are calmest. On weekends, the quiet window
-      is shorter — just 10am to 11am — before crowds build through the
-      afternoon.
+    a: Weekdays between 10am and noon are calmest. On weekends, the quiet window is shorter (just 10am to 11am) before crowds build through the afternoon.
   - q: How long should I spend there?
-    a: >-
-      Plan for two to three hours if you're seeing two exhibitions, including
-      the popular Future World digital-art gallery. Add extra time if a major
-      touring exhibition is on.
+    a: Plan for two to three hours if you're seeing two exhibitions, including the popular Future World digital-art gallery. Add extra time if a major touring exhibition is on.
   - q: What's nearby if I want to extend the visit?
-    a: >-
-      Marina Bay Sands, Gardens by the Bay's Supertree Grove, the Helix Bridge,
-      and Merlion Park are all within a 5-15 minute walk along the waterfront.
+    a: Marina Bay Sands, Gardens by the Bay's Supertree Grove, the Helix Bridge, and Merlion Park are all within a 5-15 minute walk along the waterfront.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-01'

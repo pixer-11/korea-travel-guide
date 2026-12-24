@@ -1,10 +1,6 @@
 ---
 title: 'Vietnam Military History Museum: Hanoi Travel Guide (4.5★)'
-description: >-
-  The Vietnam Military History Museum sits on the new Km6+500 site out toward
-  Xuân Phương, west of the Old Quarter, and is open Tuesday, Wednesday,
-  Thursday, Saturday and Sunday from 8am to 4:30pm — closed Monday and Friday.
-  4.5★ (13,268 reviews) — what visitors say, hours, and tips.
+description: The Vietnam Military History Museum sits on the new Km6+500 site out toward Xuân Phương, west of the Old Quarter, and is open Tuesday, Wednesday, Thursday, Saturday and Sunday from 8am to 4:30pm — closed Monday and Friday. 4.5★ (13,268 reviews). What visitors say, hours, and tips.
 country: Vietnam
 region: Hanoi
 category: attraction
@@ -51,34 +47,16 @@ quickAnswer: >-
   multi-floor galleries inside. It's genuinely popular, so aim for a morning
   slot right after opening to beat tour-bus crowds.
 faq:
-  - q: >-
-      How do I get to the Vietnam Military History Museum from Hanoi's Old
-      Quarter?
-    a: >-
-      It's about 30–40 minutes by taxi or Grab to the current site on CT03 in
-      Xuân Phương, Nam Tu Liem. Tell the driver 'Bảo tàng Lịch sử Quân sự Việt
-      Nam' — note this is a different, newer location than the old Dien Bien Phu
-      Street address.
+  - q: How do I get to the Vietnam Military History Museum from Hanoi's Old Quarter?
+    a: It's about 30–40 minutes by taxi or Grab to the current site on CT03 in Xuân Phương, Nam Tu Liem. Tell the driver 'Bảo tàng Lịch sử Quân sự Việt Nam'. Note this is a different, newer location than the old Dien Bien Phu Street address.
   - q: What are the opening hours?
-    a: >-
-      8am to 4:30pm on Tuesday, Wednesday, Thursday, Saturday and Sunday. The
-      museum is closed all day Monday and Friday, so check that against your
-      itinerary.
+    a: 8am to 4:30pm on Tuesday, Wednesday, Thursday, Saturday and Sunday. The museum is closed all day Monday and Friday, so check that against your itinerary.
   - q: How long should I plan to spend there?
-    a: >-
-      Two to three hours is realistic if you want to see both the outdoor
-      aircraft and tank yard and the indoor galleries properly.
+    a: Two to three hours is realistic if you want to see both the outdoor aircraft and tank yard and the indoor galleries properly.
   - q: When is it least crowded?
-    a: >-
-      Weekday mornings — Tuesday through Thursday, right at 8am opening — are
-      noticeably quieter than weekends, which draw heavy domestic tour group and
-      school traffic.
+    a: Weekday mornings (Tuesday through Thursday, right at 8am opening) are noticeably quieter than weekends, which draw heavy domestic tour group and school traffic.
   - q: What's the museum best known for?
-    a: >-
-      Its outdoor collection of tanks, artillery and aircraft, including a
-      MiG-21 and a striking pile of wreckage from downed French and American
-      planes, alongside indoor galleries covering Vietnam's military history
-      from ancient dynasties to the American War.
+    a: Its outdoor collection of tanks, artillery and aircraft, including a MiG-21 and a striking pile of wreckage from downed French and American planes, alongside indoor galleries covering Vietnam's military history from ancient dynasties to the American War.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-06'

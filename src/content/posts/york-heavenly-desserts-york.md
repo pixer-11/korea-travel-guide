@@ -1,6 +1,6 @@
 ---
 title: "Heavenly Desserts: York Travel Guide (4.7★)"
-description: "Heavenly Desserts York is an upmarket dessert café at 19-21 Blake St in York city centre, a short walk from York Minster and St Helen's Square, serving creative waffles, chocolate fondue and ice-cream sundaes. 4.7★ (2,781 reviews) — what visitors say, hours, and tips."
+description: Heavenly Desserts York is an upmarket dessert café at 19-21 Blake St in York city centre, a short walk from York Minster and St Helen's Square, serving creative waffles, chocolate fondue and ice-cream sundaes. 4.7★ (2,781 reviews). What visitors say, hours, and tips.
 country: "United Kingdom"
 region: "York"
 category: "trendy"

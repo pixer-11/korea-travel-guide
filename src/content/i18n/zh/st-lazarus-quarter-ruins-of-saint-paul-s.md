@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: st-lazarus-quarter-ruins-of-saint-paul-s
-srcHash: '7a925f7dafe1'
+srcHash: '378ab9db6530'
 title: 大三巴牌坊：望德堂区旅行指南
 description: 大三巴牌坊位于澳门旧城区的大三巴斜巷（Calçada de São Paulo），矗立在一道宽阔的花岗岩石阶顶端，步行几分钟即到望德堂区。4.4★（26,771条评价），为你整理游客评价、开放时间与实用贴士。
 quickAnswer: 大三巴牌坊位于澳门旧城区的大三巴斜巷（Calçada de São Paulo），矗立在一道宽阔的花岗岩石阶顶端，从望德堂区步行过来只需几分钟。牌坊立在开放的广场上，后方的墓室和宗教博物馆标注的开放时间为每天上午9点至下午6点。建议清早前往，赶在旅行团从议事亭前地上来之前到达。

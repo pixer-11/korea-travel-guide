@@ -1,6 +1,6 @@
 ---
 title: "Rua do Cunha: Taipa Village Travel Guide (4.2★)"
-description: "Rua do Cunha is the narrow pedestrian snack street of Taipa Village, Macau. 4.2★ (940 reviews) — what visitors say, hours, and tips."
+description: Rua do Cunha is the narrow pedestrian snack street of Taipa Village, Macau. 4.2★ (940 reviews). What visitors say, hours, and tips.
 country: "Macau"
 region: "Taipa Village"
 category: "hidden-gem"

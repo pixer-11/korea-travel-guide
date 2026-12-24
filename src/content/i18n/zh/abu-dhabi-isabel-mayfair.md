@@ -1,9 +1,9 @@
 ---
 lang: zh
 slug: abu-dhabi-isabel-mayfair
-srcHash: 'cb671e7f5d72'
+srcHash: '5432699ba23a'
 title: 阿布扎比 Isabel Mayfair 旅行指南
-description: 阿联酋阿布扎比新晋热门餐厅 Isabel Mayfair：餐厅概况、具体位置与到访攻略一文看懂。
+description: Isabel Mayfair 是伦敦同名餐厅首家海外分店，2026年4月在阿布扎比玛利亚岛（Al Maryah Island）的 The Galleria 开业。
 quickAnswer: Isabel Mayfair 是伦敦同名餐厅首家海外分店，2026年4月在阿布扎比玛利亚岛（Al Maryah Island）的 The Galleria 开业。餐厅以华丽的丝绒内饰和地中海高级料理闻名，来客多为盛装出席、专程庆祝的食客。建议提前订位，出发前直接向餐厅确认营业时间。周四、周五晚上人最多，想要安静一些的座位，最好选工作日傍晚早些时候前往。
 faq:
   - q: Isabel Mayfair 在阿布扎比的具体位置在哪里？

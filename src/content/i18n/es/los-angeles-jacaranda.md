@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: los-angeles-jacaranda
-srcHash: '778709d31ffe'
+srcHash: 'f8a5b006d136'
 title: 'Jacaranda: guía de viaje de Los Ángeles'
-description: 'Jacaranda, en Los Ángeles, Estados Unidos, es uno de los locales nuevos del momento: qué es, dónde queda y cómo visitarlo.'
+description: Jacaranda es un restaurante nuevo de temporada en Melrose Ave, en Los Ángeles, y actualmente es uno de los nombres más comentados del Hit List de Resy para septiembre de 2026.
 quickAnswer: Jacaranda es un restaurante nuevo de temporada en Melrose Ave, en Los Ángeles, y actualmente es uno de los nombres más comentados del Hit List de Resy para septiembre de 2026. Se trata de un local pequeño y relajado, con aire de cena entre amigos, no de un megaclub llamativo, así que conviene reservar con antelación porque las mesas vuelan mientras esté de moda. Conviene confirmar en Resy el horario vigente y la disponibilidad de reservas antes de ir.
 faq:
   - q: ¿Dónde está exactamente Jacaranda?

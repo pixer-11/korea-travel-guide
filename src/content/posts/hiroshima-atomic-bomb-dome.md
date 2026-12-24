@@ -1,9 +1,6 @@
 ---
 title: 'Atomic Bomb Dome: Hiroshima Travel Guide'
-description: >-
-  The Atomic Bomb Dome sits on the bank of the Motoyasu River in Naka Ward, a
-  two-minute walk from Peace Memorial Park — go early morning or just before
-  sunset for the smallest crowds and best light.
+description: The Atomic Bomb Dome sits on the bank of the Motoyasu River in Naka Ward, a two-minute walk from Peace Memorial Park. Go early morning or just before sunset for the smallest crowds and best light.
 country: Japan
 region: Hiroshima
 category: hidden-gem
@@ -73,13 +70,7 @@ place:
 tags:
   - hiroshima
   - hidden gem
-quickAnswer: >-
-  The Atomic Bomb Dome sits on the bank of the Motoyasu River in Naka Ward, a
-  two-minute walk from Peace Memorial Park — go early morning or just before
-  sunset for the smallest crowds and best light. It's free to view from outside
-  (there's no interior access), and most visitors spend 15-30 minutes at the
-  Dome itself before continuing into the Park and Peace Memorial Museum. Nearest
-  stop is the Genbaku Dome-mae tram stop, right across the river.
+quickAnswer: The Atomic Bomb Dome sits on the bank of the Motoyasu River in Naka Ward, a two-minute walk from Peace Memorial Park. Go early morning or just before sunset for the smallest crowds and best light. It's free to view from outside (there's no interior access), and most visitors spend 15-30 minutes at the Dome itself before continuing into the Park and Peace Memorial Museum. Nearest stop is the Genbaku Dome-mae tram stop, right across the river.
 faq:
   - q: Can you go inside the Atomic Bomb Dome?
     a: >-

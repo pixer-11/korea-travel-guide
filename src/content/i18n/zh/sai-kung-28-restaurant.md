@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: sai-kung-28-restaurant
-srcHash: '38ffee44e5c7'
+srcHash: '333f8d67c016'
 title: 28 Restaurant：西贡吃什么、去哪吃
 description: 28 Restaurant是一家评价不错的小型本地餐厅，坐落在宜春街(Yi Chun Street)的民意湾新村(Man Yee Wan San Tsuen)内，距离西贡海滨长廊步行不远。
 quickAnswer: 28 Restaurant是一家评价不错的小型本地餐厅，坐落在宜春街(Yi Chun Street)的民意湾新村(Man Yee Wan San Tsuen)内，距离西贡海滨长廊步行不远。这里主打中价位、偏海鲜口味的粤菜，拥有一批忠实顾客，如果想不用排队就有位子，建议选平日晚上前往。周末从下午1点到晚上9点都很繁忙；平日深夜10点到11点左右则最为清静。
@@ -15,7 +15,7 @@ faq:
   - q: 28 Restaurant贵吗？
     a: 它属于西贡海鲜餐厅中的中价位——比面档贵一些，但远低于那些专门招待旅行团的大型海滨海鲜酒家。
   - q: 应该点什么菜？
-    a: 清蒸全鱼、椒盐鱿鱼和避风塘炒蟹是这里的招牌菜——建议多点几款一起分享，人数最好三人以上。
+    a: 清蒸全鱼、椒盐鱿鱼和避风塘炒蟹是这里的招牌菜。建议多点几款一起分享，人数最好三人以上。
 ---
 
 ## 为什么28 Restaurant值得专程一去

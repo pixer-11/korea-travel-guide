@@ -70,30 +70,15 @@ quickAnswer: >-
   café sits close to the old city center.
 faq:
   - q: How do I get to Cafe Diaz without a car?
-    a: >-
-      Take the subway or KTX to Suwon Station, then a short taxi ride (roughly
-      10-15 minutes) into Paldal-gu/Ingye-dong. Use Naver Map or Kakao Map for
-      exact walking directions, since the café is on a small side lane.
+    a: Take the subway or KTX to Suwon Station, then a short taxi ride (roughly 10-15 minutes) into Paldal-gu/Ingye-dong. Use Naver Map or Kakao Map for exact walking directions, since the café is on a small side lane.
   - q: How much should I expect to spend?
-    a: >-
-      It falls in the mid-range price tier for Korean cafés — coffee plus a
-      dessert is a moderate spend rather than budget or splurge. Confirm current
-      menu prices on-site, as they can change seasonally.
+    a: It falls in the mid-range price tier for Korean cafés. Coffee plus a dessert is a moderate spend rather than budget or splurge. Confirm current menu prices on-site, as they can change seasonally.
   - q: What's the best time to visit to avoid crowds?
-    a: >-
-      Weekday late mornings, around 10:30-11:30am, offer the best balance of
-      availability and atmosphere. Weekend afternoons draw the biggest crowds
-      given the café's high review count and reputation.
+    a: Weekday late mornings, around 10:30-11:30am, offer the best balance of availability and atmosphere. Weekend afternoons draw the biggest crowds given the café's high review count and reputation.
   - q: How long should I plan to stay?
-    a: >-
-      Most visitors spend 45 minutes to 1.5 hours, treating it as a sit-down
-      break rather than a quick stop, especially given the size and
-      photo-friendly design of the interior.
+    a: Most visitors spend 45 minutes to 1.5 hours, treating it as a sit-down break rather than a quick stop, especially given the size and photo-friendly design of the interior.
   - q: What else can I see nearby?
-    a: >-
-      Cafe Diaz is close to Suwon Hwaseong Fortress, Hwaseong Haenggung Palace,
-      and the Paldalmun Gate market area, making it an easy add-on to a
-      fortress-focused day in Suwon.
+    a: Cafe Diaz is close to Suwon Hwaseong Fortress, Hwaseong Haenggung Palace, and the Paldalmun Gate market area, making it an easy add-on to a fortress-focused day in Suwon.
 aiGenerated: true
 draft: true
 updatedDate: '2026-11-17'

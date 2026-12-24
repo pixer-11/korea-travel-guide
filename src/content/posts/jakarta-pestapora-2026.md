@@ -46,7 +46,7 @@ eventFactsAsked: true
 
 Pestapora has grown into one of Indonesia's flagship multi-genre music festivals. The 2026 edition, its fifth year, was set for September 25, 26, and 27, 2026 in Jakarta. Unlike single-genre festivals, Pestapora typically spreads dozens of Indonesian and regional acts across multiple stages over a full weekend, covering pop, indie, hip-hop, punk, dangdut, and electronic sets side by side.
 
-It's organized by Boss Creator, an event company known for large-scale music productions in Indonesia. Beyond the dates, the specifics — venue, lineup, stage names, ticket prices — come out in phased announcements over the months leading up to the festival, first on Pestapora's Instagram and website.
+It's organized by Boss Creator, an event company known for large-scale music productions in Indonesia. Beyond the dates, the specifics (venue, lineup, stage names, ticket prices) come out in phased announcements over the months leading up to the festival, first on Pestapora's Instagram and website.
 
 ## Getting There
 
@@ -56,7 +56,7 @@ Once in the city, the MRT Jakarta (North-South Line) and TransJakarta busway net
 
 ## Tickets and Planning
 
-Past editions and comparable Indonesian festivals use tiered ticketing — single-day and full three-day passes — with early-bird prices that step up as the date approaches. Sales have historically opened several months before the event, through Pestapora's official ticketing partner.
+Past editions and comparable Indonesian festivals use tiered ticketing (single-day and full three-day passes) with early-bird prices that step up as the date approaches. Sales have historically opened several months before the event, through Pestapora's official ticketing partner.
 
 For international visitors, Indonesia's visa-on-arrival and e-visa rules vary by nationality, and the requirements can shift from year to year.
 

@@ -1,6 +1,6 @@
 ---
 title: 'Fort Rotterdam: Makassar Travel Guide (4.5★)'
-description: Fort Rotterdam is a 17th-century Dutch-Gowanese fort in central Makassar, open daily 8am–6pm, and easily covered in 1–2 hours. 4.5★ (14,465 reviews) — what visitors say, hours, and tips.
+description: Fort Rotterdam is a 17th-century Dutch-Gowanese fort in central Makassar, open daily 8am–6pm, and easily covered in 1–2 hours. 4.5★ (14,465 reviews). What visitors say, hours, and tips.
 country: Indonesia
 region: Makassar
 category: hidden-gem

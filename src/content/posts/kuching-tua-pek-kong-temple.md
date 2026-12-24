@@ -1,9 +1,6 @@
 ---
 title: 'Tua Pek Kong Temple: Kuching Travel Guide (4.5★)'
-description: >-
-  Tua Pek Kong Temple sits right on the Kuching waterfront at the foot of the
-  old Chinatown grid, open daily 6am–6pm, and takes about 20-30 minutes to see
-  properly. 4.5★ (652 reviews) — what visitors say, hours, and tips.
+description: Tua Pek Kong Temple sits right on the Kuching waterfront at the foot of the old Chinatown grid, open daily 6am–6pm, and takes about 20-30 minutes to see properly. 4.5★ (652 reviews). What visitors say, hours, and tips.
 country: Malaysia
 region: Kuching
 category: attraction
@@ -68,26 +65,15 @@ quickAnswer: >-
   calmest visit, go weekdays 5-6pm or weekends 3-6pm, right before closing.
 faq:
   - q: How do I get to Tua Pek Kong Temple?
-    a: >-
-      It's on Jalan Tunku Abdul Rahman right on the Kuching waterfront, an easy
-      walk from Chinatown and most riverside hotels. From further afield, take a
-      Grab or taxi — Kuching's bus network isn't tourist-friendly.
+    a: It's on Jalan Tunku Abdul Rahman right on the Kuching waterfront, an easy walk from Chinatown and most riverside hotels. From further afield, take a Grab or taxi. Kuching's bus network isn't tourist-friendly.
   - q: What are the opening hours?
-    a: >-
-      It's open daily from 6am to 6pm, with no evening access, so plan your
-      visit inside that window.
+    a: It's open daily from 6am to 6pm, with no evening access, so plan your visit inside that window.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekdays it's calmest between 5pm and 6pm; on weekends, the quiet stretch
-      runs from 3pm to 6pm.
+    a: Weekdays it's calmest between 5pm and 6pm; on weekends, the quiet stretch runs from 3pm to 6pm.
   - q: Is there an entrance fee?
-    a: >-
-      No formal ticket or fee — donations are welcome via boxes near the altar,
-      and cash is the standard way to give.
+    a: No formal ticket or fee. Donations are welcome via boxes near the altar, and cash is the standard way to give.
   - q: How long should I plan for the visit?
-    a: >-
-      Most people spend 15 to 30 minutes, a bit longer if you linger in the
-      courtyard to look at the roof carvings.
+    a: Most people spend 15 to 30 minutes, a bit longer if you linger in the courtyard to look at the roof carvings.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-13'

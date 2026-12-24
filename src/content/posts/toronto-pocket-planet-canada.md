@@ -1,6 +1,6 @@
 ---
 title: "Pocket Planet Canada: Toronto Travel Guide (4.9★)"
-description: "Pocket Planet Canada is an attraction at 10 Dundas St E, at the corner of Yonge and Dundas in downtown Toronto, a short walk from Dundas Station on Line 1. 4.9★ (4,024 reviews) — what visitors say, hours, and tips."
+description: Pocket Planet Canada is an attraction at 10 Dundas St E, at the corner of Yonge and Dundas in downtown Toronto, a short walk from Dundas Station on Line 1. 4.9★ (4,024 reviews). What visitors say, hours, and tips.
 country: "Canada"
 region: "Toronto"
 category: "hidden-gem"

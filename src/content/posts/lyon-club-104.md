@@ -1,6 +1,6 @@
 ---
 title: 'Club 104: Lyon Travel Guide'
-description: 'Club 104 in Lyon, France — a new/trending spot: what it is, where it is, and how to visit.'
+description: Club 104 is a coffee-shop-turned-bar in Lyon's 6th arrondissement that runs as a calm daytime workspace and coffee counter before flipping into a DJ-driven bar at night.
 country: France
 region: Lyon
 category: trendy

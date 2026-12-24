@@ -1,6 +1,6 @@
 ---
 title: "Manarola viewpoint: Cinque Terre Travel Guide (4.9★)"
-description: "The Manarola viewpoint on Via Belvedere in Manarola, Cinque Terre, is the curved headland path where you get the classic picture of the village's stacked pastel houses dropping into the harbour. 4.9★ (1,743 reviews) — what visitors say, hours, and tips."
+description: The Manarola viewpoint on Via Belvedere in Manarola, Cinque Terre, is the curved headland path where you get the classic picture of the village's stacked pastel houses dropping into the harbour. 4.9★ (1,743 reviews). What visitors say, hours, and tips.
 country: "Italy"
 region: "Cinque Terre"
 category: "attraction"

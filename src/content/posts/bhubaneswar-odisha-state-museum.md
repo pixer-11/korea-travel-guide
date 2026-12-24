@@ -1,9 +1,6 @@
 ---
 title: 'Odisha State Museum: Bhubaneswar Travel Guide (4.5★)'
-description: >-
-  Odisha State Museum in BJB Nagar, Bhubaneswar, holds palm-leaf manuscripts,
-  Buddhist and Jain stone sculpture, and a natural history wing across several
-  galleries. 4.5★ (15,765 reviews) — what visitors say, hours, and tips.
+description: Odisha State Museum in BJB Nagar, Bhubaneswar, holds palm-leaf manuscripts, Buddhist and Jain stone sculpture, and a natural history wing across several galleries. 4.5★ (15,765 reviews). What visitors say, hours, and tips.
 country: India
 region: Bhubaneswar
 category: attraction

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: pattaya-mini-siam
-srcHash: 'e67846d33821'
+srcHash: '9a08c33f1c11'
 title: 'Mini Siam: Guía de viaje de Pattaya'
 description: Mini Siam es un parque de miniaturas en Sukhumvit Road, en el extremo norte de Pattaya, que exhibe réplicas a escala de monumentos tailandeses (como Wat Arun y el Gran Palacio) y de monumentos del mundo (la Torre Eiffel, el Big Ben, Angkor Wat) distribuidas por terrenos abiertos.
 quickAnswer: Mini Siam es un parque de miniaturas en Sukhumvit Road, en el extremo norte de Pattaya, que exhibe réplicas a escala de monumentos tailandeses (como Wat Arun y el Gran Palacio) y de monumentos del mundo (la Torre Eiffel, el Big Ben, Angkor Wat) distribuidas por terrenos abiertos. Calcula entre 1,5 y 2 horas, ve a última hora de la tarde y comienzo del anochecer para aprovechar tanto las fotos con luz de día como el encendido de las luces, y combínalo con otras paradas del norte de Pattaya, ya que queda alejado de la franja de playa.
@@ -38,10 +38,10 @@ Como está sobre la carretera y no en una zona peatonal, conviene planearlo como
 
 Calcula entre 1,5 y 2 horas para recorrer el terreno con calma, más tiempo si viajas con niños que quieran subir a las plataformas de observación o tomarse fotos con cada maqueta. Lo más destacado que priorizar:
 
-- **Réplicas de Wat Arun y el Gran Palacio** — las más detalladas y fotogénicas de la sección tailandesa, útiles si aún no has visitado los originales en Bangkok.
-- **Maqueta del Puente sobre el Río Kwai** — un guiño al histórico puente ferroviario de Kanchanaburi.
-- **Conjunto de monumentos europeos** — la Torre Eiffel, la Torre Inclinada de Pisa y el Tower Bridge están muy próximos entre sí, ideales para una secuencia rápida de fotos de "vuelta al mundo".
-- **Réplica de Angkor Wat** — una de las maquetas más grandes y elaboradas, en representación de la vecina Camboya.
+- **Réplicas de Wat Arun y el Gran Palacio**: las más detalladas y fotogénicas de la sección tailandesa, útiles si aún no has visitado los originales en Bangkok.
+- **Maqueta del Puente sobre el Río Kwai**: un guiño al histórico puente ferroviario de Kanchanaburi.
+- **Conjunto de monumentos europeos**: la Torre Eiffel, la Torre Inclinada de Pisa y el Tower Bridge están muy próximos entre sí, ideales para una secuencia rápida de fotos de "vuelta al mundo".
+- **Réplica de Angkor Wat**: una de las maquetas más grandes y elaboradas, en representación de la vecina Camboya.
 
 El parque también cuenta con una cafetería en el propio recinto donde puedes hacer una pausa para tomar bebidas frías o algún snack, algo útil con el calor de Pattaya, ya que hay poca sombra entre los grupos de maquetas. Usa sombrero y protector solar, y lleva agua aunque exista la cafetería.
 

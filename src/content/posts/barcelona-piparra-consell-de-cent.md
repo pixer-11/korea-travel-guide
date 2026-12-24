@@ -1,6 +1,6 @@
 ---
 title: 'Piparra (Consell de Cent): Barcelona Travel Guide'
-description: 'Piparra (Consell de Cent) in Barcelona, Spain — a new/trending spot: what it is, where it is, and how to visit.'
+description: Piparra (Consell de Cent) is a newly opened Basque-Spanish tapas and pintxos bar in Eixample Dreta, a short walk from Passeig de Gràcia, best visited for a lively lunch or late-afternoon vermut rather than a quiet sit-down dinner.
 country: Spain
 region: Barcelona
 category: trendy
@@ -14,7 +14,7 @@ faq:
   - q: How do I get to Piparra (Consell de Cent)?
     a: It's in Eixample Dreta, roughly a 10-15 minute walk from Passeig de Gràcia metro (lines 2, 3, 4) or Girona station (line 4). No dedicated parking is noted, so metro or a short taxi/rideshare is simplest.
   - q: Do I need a reservation?
-    a: As a recently opened pintxo-style bar, walk-ins at the counter are likely the norm, but call ahead if you want a table or are visiting with a larger group — confirm current policy since this is a new opening.
+    a: As a recently opened pintxo-style bar, walk-ins at the counter are likely the norm, but call ahead if you want a table or are visiting with a larger group. Confirm current policy since this is a new opening.
   - q: What's the best time to visit?
     a: Either a working lunch or early vermut hour, roughly from 6-7pm onward, when the bar's stand-up pintxo rhythm is at its best. Arrive right as evening service starts if you want a spot at the counter before the after-work crowd.
   - q: What should I order?

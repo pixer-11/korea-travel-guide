@@ -1,6 +1,6 @@
 ---
 title: "Waipahihi Botanical Reserve: Taupo Travel Guide (4.6★)"
-description: "Waipahihi Botanical Reserve sits on the hillside above Waipahihi, a lakeside suburb a short drive south of central Taupō, at the corner of Hyde Avenue and Shepherd Road. 4.6★ (579 reviews) — what visitors say, hours, and tips."
+description: Waipahihi Botanical Reserve sits on the hillside above Waipahihi, a lakeside suburb a short drive south of central Taupō, at the corner of Hyde Avenue and Shepherd Road. 4.6★ (579 reviews). What visitors say, hours, and tips.
 country: "New Zealand"
 region: "Taupo"
 category: "attraction"

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bali-bajra-sandhi-monument
-srcHash: 'ca65a5330194'
+srcHash: '712d23ee56cf'
 title: 'Monumento Bajra Sandhi: Guía de Viaje de Bali (4.6★)'
 description: 'El Monumento Bajra Sandhi se alza en pleno centro de Renon, un distrito gubernamental de Denpasar Selatan, dentro de un amplio parque público que los habitantes locales usan para correr y volar cometas. 4.6★ (15.967 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Monumento Bajra Sandhi se alza en pleno centro de Renon, un distrito gubernamental de Denpasar Selatan, dentro de un amplio parque público que los habitantes locales usan para correr y volar cometas. Es un lugar popular, no un secreto, así que si vas un fin de semana, procura ir entre las 12:00 y las 15:00 para evitar la aglomeración que se forma entre las 10:00 y las 11:00. Calcula una hora para recorrer las salas de dioramas del interior más una vuelta por el césped circundante.

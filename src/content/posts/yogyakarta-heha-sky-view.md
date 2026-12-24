@@ -1,6 +1,6 @@
 ---
 title: "HeHa Sky View: Yogyakarta Travel Guide (4.5★)"
-description: "HeHa Sky View sits on the Bukit Patuk ridge in Patuk, Gunungkidul, roughly an hour's drive east of central Yogyakarta: a hillside complex of restaurant, café and street food stalls over three floors, looking down on the city and countryside. 4.5★ (36,593 reviews) — what visitors say, hours, and tips."
+description: 'HeHa Sky View sits on the Bukit Patuk ridge in Patuk, Gunungkidul, roughly an hour''s drive east of central Yogyakarta: a hillside complex of restaurant, café and street food stalls over three floors, looking down on the city and countryside. 4.5★ (36,593 reviews). What visitors say, hours, and tips.'
 country: "Indonesia"
 region: "Yogyakarta"
 category: "attraction"

@@ -1,9 +1,6 @@
 ---
 title: 'Museum of Fine Arts: Boston Travel Guide (4.8★)'
-description: >-
-  The Museum of Fine Arts, Boston sits at 465 Huntington Ave in the Fenway area,
-  next to the Longwood Medical district and a short walk from Symphony Hall.
-  4.8★ (20,402 reviews) — what visitors say, hours, and tips.
+description: The Museum of Fine Arts, Boston sits at 465 Huntington Ave in the Fenway area, next to the Longwood Medical district and a short walk from Symphony Hall. 4.8★ (20,402 reviews). What visitors say, hours, and tips.
 country: United States
 region: Boston
 category: attraction

@@ -1,6 +1,6 @@
 ---
 title: "Museum and Art Gallery of the Northern Territory: Darwin Travel Guide"
-description: "The Museum and Art Gallery of the Northern Territory sits at 19 Conacher St in The Gardens, Darwin, on the harbour-front strip between the city centre and Fannie Bay. 4.6★ (4,035 reviews) — what visitors say, hours, and tips."
+description: The Museum and Art Gallery of the Northern Territory sits at 19 Conacher St in The Gardens, Darwin, on the harbour-front strip between the city centre and Fannie Bay. 4.6★ (4,035 reviews). What visitors say, hours, and tips.
 country: "Australia"
 region: "Darwin"
 category: "attraction"

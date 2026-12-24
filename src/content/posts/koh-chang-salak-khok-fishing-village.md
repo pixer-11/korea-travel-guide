@@ -1,10 +1,6 @@
 ---
 title: 'Salak Khok Fishing Village: Koh Chang Travel Guide (4.3★)'
-description: >-
-  Salak Khok Fishing Village sits on the quieter southeast coast of Koh Chang: a
-  stilt-house community on a mangrove-lined bay, reached by a wooden boardwalk
-  and explored by kayak. 4.3★ (432 reviews) — what visitors say, hours, and
-  tips.
+description: 'Salak Khok Fishing Village sits on the quieter southeast coast of Koh Chang: a stilt-house community on a mangrove-lined bay, reached by a wooden boardwalk and explored by kayak. 4.3★ (432 reviews). What visitors say, hours, and tips.'
 country: Thailand
 region: Koh Chang
 category: hidden-gem

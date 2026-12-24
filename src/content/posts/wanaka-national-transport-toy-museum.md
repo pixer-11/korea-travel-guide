@@ -1,6 +1,6 @@
 ---
 title: "National Transport & Toy Museum: Wanaka Travel Guide (4.7★)"
-description: "The National Transport & Toy Museum sits at 891 Wanaka-Luggate Highway, a short drive east of Wānaka town near the airport, with more than 50,000 toys and vehicles under one set of roofs. 4.7★ (1,710 reviews) — what visitors say, hours, and tips."
+description: The National Transport & Toy Museum sits at 891 Wanaka-Luggate Highway, a short drive east of Wānaka town near the airport, with more than 50,000 toys and vehicles under one set of roofs. 4.7★ (1,710 reviews). What visitors say, hours, and tips.
 country: "New Zealand"
 region: "Wanaka"
 category: "attraction"

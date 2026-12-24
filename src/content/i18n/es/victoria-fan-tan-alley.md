@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: victoria-fan-tan-alley
-srcHash: 'd3c7051b15df'
+srcHash: '9a051c431f75'
 title: 'Fan Tan Alley: guía de viaje de Victoria (4.5★)'
 description: En pleno barrio chino de Victoria, el callejón de ladrillo Fan Tan Alley une Fisgard Street con Pandora Avenue y tiene fama de ser la calle más estrecha de Canadá. Con una valoración de 4.5★ (218 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
 quickAnswer: Entre muros de ladrillo, en pleno barrio chino de Victoria, Fan Tan Alley une Fisgard Street con Pandora Avenue y suele considerarse la calle más estrecha de Canadá. Recorrerlo lleva apenas dos minutos, aunque conviene reservar entre 20 y 30 para curiosear en las pequeñas tiendas encajadas en sus paredes. Según el horario publicado actualmente, abre de 8am a 8pm, salvo los miércoles, cuando lo hace a las 10am.

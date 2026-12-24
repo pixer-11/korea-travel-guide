@@ -1,6 +1,6 @@
 ---
 title: 'Eftalikus: Istanbul Travel Guide'
-description: 'Eftalikus in Istanbul, Turkey — a new/trending spot: what it is, where it is, and how to visit.'
+description: Eftalikus is a small café-and-wine-bar in Galata, Istanbul, on the tight grid of streets below the Galata Tower, and it's currently one of the names locals and visitors trade when asked where to drink well in the neighbourhood.
 country: Turkey
 region: Istanbul
 category: trendy

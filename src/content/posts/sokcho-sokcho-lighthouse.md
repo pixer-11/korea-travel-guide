@@ -1,6 +1,6 @@
 ---
 title: 'Sokcho Lighthouse: Travel Guide (4.3★)'
-description: Sokcho Lighthouse stands on a rocky hill in Yeongnang-dong, Sokcho, at the top of a steep staircase. 4.3★ (871 reviews) — what visitors say, hours, and tips.
+description: Sokcho Lighthouse stands on a rocky hill in Yeongnang-dong, Sokcho, at the top of a steep staircase. 4.3★ (871 reviews). What visitors say, hours, and tips.
 country: South Korea
 region: Sokcho
 category: hidden-gem

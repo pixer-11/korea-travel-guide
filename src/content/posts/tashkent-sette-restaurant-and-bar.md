@@ -1,6 +1,6 @@
 ---
 title: 'Sette Restaurant and Bar: Tashkent Travel Guide'
-description: 'Sette Restaurant and Bar in Tashkent, Uzbekistan — a new/trending spot: what it is, where it is, and how to visit.'
+description: Sette Restaurant and Bar is the rooftop restaurant and bar on the seventh floor of the Hyatt Regency Tashkent, right by Amir Timur Square in the city centre.
 country: Uzbekistan
 region: Tashkent
 category: trendy

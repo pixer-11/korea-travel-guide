@@ -1,9 +1,9 @@
 ---
 lang: zh
 slug: bangkok-etcha
-srcHash: 'da61e544e7a9'
+srcHash: '95d584598649'
 title: etcha：曼谷美食地图新去处
-description: 曼谷etcha餐厅指南：这是一家怎样的餐厅、位于何处，以及如何预订前往。
+description: Etcha是一家主打“无国界料理”的餐厅，坐落在昭披耶河（Chao Phraya）畔的Chatrium Grand Bangkok酒店七楼，靠近拍龙丰武里（Krung Thon Buri）站。
 quickAnswer: Etcha是一家主打“无国界料理”的餐厅，坐落在昭披耶河（Chao Phraya）畔的Chatrium Grand Bangkok酒店七楼，靠近拍龙丰武里（Krung Thon Buri）站。主厨贾科莫·普里曼特（Giacomo Primante）凭借以欧式技法演绎泰式食材的料理，在2026年摘得米其林一星。摘星之后订位往往很快满员，建议提前预订，并在出发前直接向酒店确认最新的用餐时段。最好订晚间时段，这样能在七楼一边用餐一边看着天色渐暗中的河景。
 faq:
   - q: Etcha具体在哪里？

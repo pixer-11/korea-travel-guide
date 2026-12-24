@@ -1,6 +1,6 @@
 ---
 title: "Orange Bay: El Gouna Travel Guide (4.4★)"
-description: "Orange Bay is a sand beach on Giftun Island, a boat ride off the coast between El Gouna and Hurghada, known for clear, shallow water, snorkeling and lunch on the sand. 4.4★ (14,310 reviews) — what visitors say, hours, and tips."
+description: Orange Bay is a sand beach on Giftun Island, a boat ride off the coast between El Gouna and Hurghada, known for clear, shallow water, snorkeling and lunch on the sand. 4.4★ (14,310 reviews). What visitors say, hours, and tips.
 country: "Egypt"
 region: "El Gouna"
 category: "hidden-gem"

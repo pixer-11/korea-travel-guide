@@ -25,7 +25,7 @@ faq:
   - q: What's the best time of year to visit?
     a: Spring (April) for cherry blossoms and autumn (late October to mid-November) for foliage are the most popular and scenic seasons, though also the busiest on weekends.
   - q: Are Bulguksa and Seokguram worth visiting together?
-    a: Yes — they're combined as a single UNESCO World Heritage listing and are close to each other on Mt. Tohamsan, so most visitors see both in one half-day trip via the same bus route.
+    a: Yes, they're combined as a single UNESCO World Heritage listing and are close to each other on Mt. Tohamsan, so most visitors see both in one half-day trip via the same bus route.
 aiGenerated: true
 draft: false
 ---

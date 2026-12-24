@@ -1,10 +1,6 @@
 ---
 title: 'Château des Baux-de-Provence: Travel Guide (4.6★)'
-description: >-
-  Château des Baux-de-Provence is the ruined medieval fortress at the top of the
-  hilltop village of Les Baux-de-Provence, in the Alpilles hills between Arles
-  and Saint-Rémy-de-Provence. 4.6★ (17,237 reviews) — what visitors say, hours,
-  and tips.
+description: Château des Baux-de-Provence is the ruined medieval fortress at the top of the hilltop village of Les Baux-de-Provence, in the Alpilles hills between Arles and Saint-Rémy-de-Provence. 4.6★ (17,237 reviews). What visitors say, hours, and tips.
 country: France
 region: Provence
 category: hidden-gem

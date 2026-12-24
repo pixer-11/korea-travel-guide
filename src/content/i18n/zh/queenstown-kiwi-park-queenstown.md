@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: queenstown-kiwi-park-queenstown
-srcHash: '2224a4232ba7'
+srcHash: '66d897b0281b'
 title: 皇后镇奇异鸟公园旅行指南（4.5★）
 description: 皇后镇奇异鸟公园位于51 Brecon Street，紧邻天空缆车山下站，从市中心沿坡步行几分钟即到。公园评分4.5★（2,125条评价），本文汇总游客评价、开放时间和游览建议。
 quickAnswer: 皇后镇奇异鸟公园（Kiwi Park Queenstown）位于51 Brecon Street，紧挨着天空缆车山下站，从皇后镇市中心往坡上走一小段就到。这是一座保护濒危本土物种的野生动物中心，游客可以在昏暗的夜行馆里看到活的奇异鸟。想避开人潮，工作日可选下午5点–6点，周末可选上午10点–11点；周末上午11点至下午3点之间人最多，最好别去。

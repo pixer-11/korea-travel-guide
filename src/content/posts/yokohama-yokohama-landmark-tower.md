@@ -1,6 +1,6 @@
 ---
 title: "Yokohama Landmark Tower: Travel Guide (4.2★)"
-description: "Yokohama Landmark Tower stands in Minato Mirai, Yokohama, a short covered walk from Sakuragichō Station. 4.2★ (30,803 reviews) — what visitors say, hours, and tips."
+description: Yokohama Landmark Tower stands in Minato Mirai, Yokohama, a short covered walk from Sakuragichō Station. 4.2★ (30,803 reviews). What visitors say, hours, and tips.
 country: "Japan"
 region: "Yokohama"
 category: "hidden-gem"

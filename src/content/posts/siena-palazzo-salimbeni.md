@@ -1,10 +1,6 @@
 ---
 title: 'Palazzo Salimbeni: Siena Travel Guide (4.6★)'
-description: >-
-  Palazzo Salimbeni sits on Piazza Salimbeni in Siena, a few minutes' walk north
-  of Piazza del Campo, and it's the historic headquarters of Monte dei Paschi di
-  Siena, the world's oldest surviving bank. 4.6★ (3,062 reviews) — what visitors
-  say, hours, and tips.
+description: Palazzo Salimbeni sits on Piazza Salimbeni in Siena, a few minutes' walk north of Piazza del Campo, and it's the historic headquarters of Monte dei Paschi di Siena, the world's oldest surviving bank. 4.6★ (3,062 reviews). What visitors say, hours, and tips.
 country: Italy
 region: Siena
 category: attraction

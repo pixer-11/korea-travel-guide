@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: brighton-preston-manor-and-preston-park
-srcHash: '20021e1bc0d4'
+srcHash: '883f3db570ea'
 title: 'Preston Manor y Preston Park: guía de viaje de Brighton (4.5★)'
 description: 'En Preston Road, a unos dos kilómetros y medio al norte del paseo marítimo de Brighton y a pocos minutos a pie de la estación de Preston Park, se encuentran Preston Manor y Preston Park. 4.5★ (4,963 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: Preston Manor y Preston Park se encuentran en Preston Road, en Brighton, a unos dos kilómetros y medio al norte del paseo marítimo. La estación de tren de Preston Park queda a un corto paseo. El parque abre las 24 horas, pero la mansión georgiana solo admite visitas en días mucho más contados. Antes de ir, consulte la web de Brighton & Hove Museums y reserve media jornada para recorrer la casa, el parque y The Rookery, que está al otro lado de la calle.

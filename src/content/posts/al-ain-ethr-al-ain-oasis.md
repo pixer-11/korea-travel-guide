@@ -61,14 +61,7 @@ place:
 tags:
   - al ain
   - trendy cafe
-quickAnswer: >-
-  Ethr is a modern coffee shop tucked inside the UNESCO-listed Al Ain Oasis, in
-  the Central District near the oasis's palm-shaded walking paths. Go in the
-  cooler morning hours (before 10am) to pair a specialty coffee with a quiet
-  stroll through the falaj-irrigated groves, and budget 45–90 minutes for coffee
-  plus a short walk. Rated 4.6 from over 1,200 reviews, it's earned its
-  reputation as a genuine stop rather than a hidden find — but it still feels
-  calm if you time it right.
+quickAnswer: Ethr is a modern coffee shop tucked inside the UNESCO-listed Al Ain Oasis, in the Central District near the oasis's palm-shaded walking paths. Go in the cooler morning hours (before 10am) to pair a specialty coffee with a quiet stroll through the falaj-irrigated groves, and budget 45–90 minutes for coffee plus a short walk. Rated 4.6 from over 1,200 reviews, it's earned its reputation as a genuine stop rather than a hidden find, but it still feels calm if you time it right.
 faq:
   - q: How do I get to Ethr — Al Ain Oasis without a car?
     a: >-

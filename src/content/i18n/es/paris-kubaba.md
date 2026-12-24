@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: paris-kubaba
-srcHash: '3e5241a67381'
+srcHash: '799bdc7ed14f'
 title: Kubaba en París
 description: Kubaba es un llamativo y nuevo restaurante levantino de Benjamin Cohen y Julien Casbas, del Dalia Group, instalado en una antigua carnicería de 360 metros cuadrados cerca de la Place du Marché Saint-Honoré, en el distrito 1.
 quickAnswer: 'Kubaba es un llamativo y nuevo restaurante levantino de Benjamin Cohen y Julien Casbas, del Dalia Group, instalado en una antigua carnicería de 360 metros cuadrados cerca de la Place du Marché Saint-Honoré, en el distrito 1. Vale la pena ir tanto por la puesta en escena —con alfombra de leopardo y motivos de tienda khaïma— como por platos como el pan malka con mantequilla de cardamomo y pistacho, o la ternera al estilo tanjia. Eso sí, conviene reservar con antelación: es una de las aperturas más comentadas de París en 2026 y las mesas escasean. Antes de ir, confirme directamente con el restaurante los horarios vigentes y su política de reservas.'

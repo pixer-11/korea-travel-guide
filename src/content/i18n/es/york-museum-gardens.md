@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: york-museum-gardens
-srcHash: '53a9567d9004'
+srcHash: '833283d0e602'
 title: 'Museum Gardens: guía de viaje de York (4,7★)'
 description: Situado en Museum Street, entre el puente de Lendal (Lendal Bridge) y el río Ouse, Museum Gardens es un parque botánico gratuito de York al que se llega en 10 minutos a pie desde la estación. Tiene una valoración de 4,7★ (9.388 reseñas). Aquí encontrará las opiniones de los visitantes, el horario y algunos consejos.
 quickAnswer: Museum Gardens es un parque botánico de acceso gratuito situado en Museum Street, en York. Se encuentra entre el puente de Lendal (Lendal Bridge) y el río Ouse, a 10 minutos a pie de la estación. En su recinto se conservan la torre romana Multangular (Multangular Tower) y las ruinas de la abadía de Santa María (St Mary's Abbey), y en él se alza también el Yorkshire Museum. Abre todos los días de 9am a 6pm. Para recorrer los jardines basta con una hora, aunque conviene reservar más tiempo si piensa entrar en el museo.

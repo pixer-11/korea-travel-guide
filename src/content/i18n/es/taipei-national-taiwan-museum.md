@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: taipei-national-taiwan-museum
-srcHash: '526242c9b126'
+srcHash: '14d6e5c9f600'
 title: 'Museo Nacional de Taiwán: guía de viaje de Taipéi (4,6★)'
 description: 'El Museo Nacional de Taiwán se encuentra en el Parque Conmemorativo de la Paz 228, a dos minutos a pie de la estación de metro NTU Hospital (Línea Roja, salida 1). 4,6★ (14.204 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Museo Nacional de Taiwán se encuentra en el Parque Conmemorativo de la Paz 228, a dos minutos a pie de la estación de metro NTU Hospital (Línea Roja, salida 1). Abre de martes a domingo, de 9:30 a 17:00, y cierra los lunes. Conviene reservar una o dos horas para recorrer el edificio de cúpula de 1915 y sus exposiciones de historia natural y cultura indígena formosana, e ir justo a la apertura o después de las 15:00 para evitar los grupos turísticos.

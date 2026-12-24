@@ -1,6 +1,6 @@
 ---
 title: 'Warehouse No.3: Shanghai Travel Guide'
-description: 'Warehouse No.3 in Shanghai, China — a new/trending spot: what it is, where it is, and how to visit.'
+description: Warehouse No.3 is one of Shanghai's hottest reservations right now, prized for its cavernous industrial-chic dining hall and photogenic plating.
 country: China
 region: Shanghai
 category: trendy
@@ -9,7 +9,7 @@ gallery: []
 tags:
   - shanghai
   - new & trending
-quickAnswer: Warehouse No.3 is one of Shanghai's hottest reservations right now, prized for its cavernous industrial-chic dining hall and photogenic plating. Expect waits of up to two hours at dinner and a fully app-based queue and ordering system — arrive early, or plan to join the digital line and wander nearby before you're seated. Confirm current hours and reservation options before you go, since a spot this in-demand tends to adjust its system often.
+quickAnswer: Warehouse No.3 is one of Shanghai's hottest reservations right now, prized for its cavernous industrial-chic dining hall and photogenic plating. Expect waits of up to two hours at dinner and a fully app-based queue and ordering system. Arrive early, or plan to join the digital line and wander nearby before you're seated. Confirm current hours and reservation options before you go, since a spot this in-demand tends to adjust its system often.
 faq:
   - q: Do I need a reservation for Warehouse No.3?
     a: The restaurant uses a fully digital seating and ordering system rather than traditional phone reservations. Check for an official app or QR-code queue system and join it as early as possible before your planned visit.
@@ -20,7 +20,7 @@ faq:
   - q: How do I pay at Warehouse No.3?
     a: Like most trendy Shanghai restaurants, expect mobile payment via Alipay or WeChat Pay to be the norm. Set one up in advance if you're visiting from abroad.
   - q: Should I confirm details before visiting?
-    a: Yes — because this is a fast-rising, recently popular spot, hours, address specifics, and the exact reservation process can change. Double-check through official channels shortly before you go.
+    a: Yes, because this is a fast-rising, recently popular spot, hours, address specifics, and the exact reservation process can change. Double-check through official channels shortly before you go.
 aiGenerated: true
 draft: true
 ---

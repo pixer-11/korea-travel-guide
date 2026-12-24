@@ -1,9 +1,6 @@
 ---
 title: 'Istana Park: Orchard Road Travel Guide (4.3★)'
-description: >-
-  Istana Park sits at the top of Orchard Road, right where Penang Road and
-  Penang Lane meet the shopping strip, just across from the Istana's main gates.
-  4.3★ (650 reviews) — what visitors say, hours, and tips.
+description: Istana Park sits at the top of Orchard Road, right where Penang Road and Penang Lane meet the shopping strip, just across from the Istana's main gates. 4.3★ (650 reviews). What visitors say, hours, and tips.
 country: Singapore
 region: Orchard Road
 category: attraction

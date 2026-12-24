@@ -1,6 +1,6 @@
 ---
 title: 'Xava Skybar: Singapore Travel Guide'
-description: 'Xava Skybar in Singapore, Singapore — a new/trending spot: what it is, where it is, and how to visit.'
+description: Xava Skybar sits atop the National Gallery Singapore, a 7,000-square-foot rooftop with unobstructed views over Marina Bay, indoor and open-air seating, and a menu that runs from Wagyu Tataki to signature cocktails.
 country: Singapore
 region: Singapore
 category: trendy
@@ -9,7 +9,7 @@ gallery: []
 tags:
   - singapore
   - new & trending
-quickAnswer: Xava Skybar sits atop the National Gallery Singapore, a 7,000-square-foot rooftop with unobstructed views over Marina Bay, indoor and open-air seating, and a menu that runs from Wagyu Tataki to signature cocktails. It officially opened August 1, 2026, so it's still very new — book ahead, arrive before sunset for a table with a clear skyline view, and confirm current hours and reservation policy directly with the venue before you go.
+quickAnswer: Xava Skybar sits atop the National Gallery Singapore, a 7,000-square-foot rooftop with unobstructed views over Marina Bay, indoor and open-air seating, and a menu that runs from Wagyu Tataki to signature cocktails. It officially opened August 1, 2026, so it's still very new. Book ahead, arrive before sunset for a table with a clear skyline view, and confirm current hours and reservation policy directly with the venue before you go.
 faq:
   - q: How do I get to Xava Skybar?
     a: It's on top of the National Gallery Singapore in the Civic District, an easy walk from City Hall MRT station (North-South and East-West lines) or Raffles Place MRT.

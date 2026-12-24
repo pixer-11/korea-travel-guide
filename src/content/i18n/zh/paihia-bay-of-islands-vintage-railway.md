@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: paihia-bay-of-islands-vintage-railway
-srcHash: '790d8718883b'
+srcHash: 'ae79aa771387'
 title: 岛屿湾古董铁路：派希亚旅行指南（4.6★）
 description: 岛屿湾古董铁路的车站位于卡瓦卡瓦（Kawakawa）102 Gillies Street，从派希亚往内陆开车不远即到。这里最出名的，是火车直接从小镇主街正中央穿过。4.6★（558条评价）：游客评价、开放时间和实用贴士都在这里。
 quickAnswer: 岛屿湾古董铁路（Bay of Islands Vintage Railway）的车站位于卡瓦卡瓦（Kawakawa）102 Gillies Street，从派希亚（Paihia）往内陆开车不远即到。这里最出名的，是火车直接从小镇主街正中央穿过。目前站点周一至周四上午8点至下午5点开放，周五至周日上午9:30至下午3:30开放。不过列车发车另有时刻表，开车前往之前请先上铁路官网查看。建议预留半天时间，顺道去几步之外的百水公厕看看。

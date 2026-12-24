@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: avignon-the-bridge-of-avignon
-srcHash: '657a86f51258'
+srcHash: '88c5c6dfea94'
 title: 'El Puente de Aviñón: guía de viaje (4.3★)'
 description: 'El Puente de Aviñón (Pont Saint-Bénézet) se alza sobre el Ródano, justo a los pies del Palacio de los Papas, y hoy solo conserva cuatro de sus arcos originales. 4.3★ (21,499 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: El Puente de Aviñón (Pont Saint-Bénézet) se alza sobre el Ródano, justo a los pies del Palacio de los Papas (Palais des Papes), y hoy solo conserva cuatro de sus arcos originales. Abre todos los días de 9:00 a 19:00. Para visitarlo con más calma, lo ideal es ir entre semana de 9:00 a 11:00, antes de que lleguen los grupos organizados. Calcule entre 30 y 45 minutos y, si también piensa ver el Palacio de los Papas, compre la entrada combinada.

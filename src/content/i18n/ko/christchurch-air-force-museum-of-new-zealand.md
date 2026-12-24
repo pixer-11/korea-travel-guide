@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: christchurch-air-force-museum-of-new-zealand
-srcHash: 'a46bb74adac0'
+srcHash: 'ff25e8ce8b25'
 title: '뉴질랜드 공군 박물관: 크라이스트처치 여행 가이드'
 description: 뉴질랜드 공군 박물관은 크라이스트처치 위그럼(Wigram)의 45 Harvard Avenue에 있습니다. 뉴질랜드 군 항공의 역사가 시작된 옛 비행장 자리입니다. 평점 4.7★(리뷰 2,418개)인 이곳의 방문객 후기와 운영 시간, 관람 요령을 정리했습니다.
 quickAnswer: 뉴질랜드 공군 박물관(Air Force Museum of New Zealand)은 크라이스트처치 위그럼(Wigram)의 45 Harvard Avenue에 있습니다. 뉴질랜드 군 항공이 처음 시작된 옛 비행장 자리입니다. 항공기 전시관을 둘러보고 비행 시뮬레이터까지 체험하려면 2~3시간은 잡으시는 것이 좋고, 가능하다면 비공개 구역 투어도 예약해 두시기 바랍니다. 현재 운영 시간은 오전 9시 30분–오후 4시 30분입니다. 개장 시간에 맞춰 도착하면 대개 단체 학생이나 가족 관람객보다 먼저 둘러볼 수 있습니다.

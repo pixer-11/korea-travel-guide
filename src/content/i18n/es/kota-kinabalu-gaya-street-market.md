@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kota-kinabalu-gaya-street-market
-srcHash: '24d646886580'
+srcHash: 'b65378ce9d33'
 title: 'Mercado de Gaya Street: guía de viaje de Kota Kinabalu (4,4★)'
 description: 'El mercado de Gaya Street ocupa Gaya Street (Jalan Gaya), en el centro de Kota Kinabalu, solo tres días: viernes y sábado por la tarde-noche, de 17:00 a 24:00, y domingo de 5:00 a 12:45. 4,4★ (8.991 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: 'El mercado de Gaya Street ocupa Gaya Street (Jalan Gaya), en el centro de Kota Kinabalu, solo tres días: viernes y sábado por la tarde-noche, de 17:00 a 24:00, y domingo de 5:00 a 12:45. Para vivir el mercado dominical clásico de productos frescos, plantas, artesanía y desayunos callejeros, conviene llegar poco después del amanecer, antes del calor y de las multitudes más densas. De lunes a jueves no hay mercado en absoluto.'

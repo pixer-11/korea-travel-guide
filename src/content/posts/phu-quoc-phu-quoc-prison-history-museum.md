@@ -1,9 +1,6 @@
 ---
 title: 'Phu Quoc Prison History Museum: Travel Guide (4.3★)'
-description: >-
-  Phu Quoc Prison History Museum (also called Coco Prison, at 350 Đ. Nguyễn Văn
-  Cừ) is open daily 7am–5pm, and admission is typically free. 4.3★ (9,889
-  reviews) — what visitors say, hours, and tips.
+description: Phu Quoc Prison History Museum (also called Coco Prison, at 350 Đ. Nguyễn Văn Cừ) is open daily 7am–5pm, and admission is typically free. 4.3★ (9,889 reviews). What visitors say, hours, and tips.
 country: Vietnam
 region: Phu Quoc
 category: attraction
@@ -70,26 +67,15 @@ quickAnswer: >-
   walk the compound and read the exhibits.
 faq:
   - q: How much does it cost to enter?
-    a: >-
-      Admission has typically been free, but confirm at the gate since this can
-      change — there's no official online booking to check in advance.
+    a: Admission has typically been free, but confirm at the gate since this can change. There's no official online booking to check in advance.
   - q: How long should I spend there?
-    a: >-
-      About an hour is enough to walk the compound and read the main exhibits;
-      add extra time if you want to read every information panel closely.
+    a: About an hour is enough to walk the compound and read the main exhibits; add extra time if you want to read every information panel closely.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekdays between 7am and 9am, or weekends between 7am and 8am. After that,
-      especially on weekends, it stays busy right through to the 5pm closing.
+    a: Weekdays between 7am and 9am, or weekends between 7am and 8am. After that, especially on weekends, it stays busy right through to the 5pm closing.
   - q: How do I get there without a car?
-    a: >-
-      There's no public bus or train on Phu Quoc, so most visitors arrive by
-      taxi, Grab, or rented scooter from Duong Dong town, about 20-30 minutes
-      away.
+    a: There's no public bus or train on Phu Quoc, so most visitors arrive by taxi, Grab, or rented scooter from Duong Dong town, about 20-30 minutes away.
   - q: Is it appropriate for kids?
-    a: >-
-      The mannequin displays depict graphic torture scenes, so it's worth
-      considering your children's age and sensitivity before bringing them.
+    a: The mannequin displays depict graphic torture scenes, so it's worth considering your children's age and sensitivity before bringing them.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-01'

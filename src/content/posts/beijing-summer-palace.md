@@ -1,9 +1,6 @@
 ---
 title: 'Summer Palace: Beijing Travel Guide'
-description: >-
-  Give the Summer Palace a full morning to early afternoon — enter at the East
-  Gate (Dongong Men), walk the Long Corridor, climb to the Tower of Buddhist
-  Incense on Longevity Hill, then loop back along Kunming Lake.
+description: Give the Summer Palace a full morning to early afternoon. Enter at the East Gate (Dongong Men), walk the Long Corridor, climb to the Tower of Buddhist Incense on Longevity Hill, then loop back along Kunming Lake.
 country: China
 region: Beijing
 category: attraction
@@ -46,38 +43,18 @@ place:
 tags:
   - beijing
   - Summer Palace
-quickAnswer: >-
-  Give the Summer Palace a full morning to early afternoon — enter at the East
-  Gate (Dongong Men), walk the Long Corridor, climb to the Tower of Buddhist
-  Incense on Longevity Hill, then loop back along Kunming Lake. It's a very
-  popular site (4.6 rating from nearly 10,000 reviews), so arrive right at
-  opening or after 3pm to avoid the worst crowds, and budget 3-4 hours minimum.
+quickAnswer: Give the Summer Palace a full morning to early afternoon. Enter at the East Gate (Dongong Men), walk the Long Corridor, climb to the Tower of Buddhist Incense on Longevity Hill, then loop back along Kunming Lake. It's a very popular site (4.6 rating from nearly 10,000 reviews), so arrive right at opening or after 3pm to avoid the worst crowds, and budget 3-4 hours minimum.
 faq:
   - q: How do I get to the Summer Palace by subway?
-    a: >-
-      Take Line 4 to Beigongmen Station for the North Palace Gate, or Xiyuan
-      Station for the New Summer Palace Gate. Both put you within a short walk
-      of an entrance.
+    a: Take Line 4 to Beigongmen Station for the North Palace Gate, or Xiyuan Station for the New Summer Palace Gate. Both put you within a short walk of an entrance.
   - q: How much time should I budget?
-    a: >-
-      Plan on 3-4 hours for the highlights (Long Corridor, Longevity Hill,
-      Kunming Lake), or a full day if you want to walk the entire lakeshore and
-      visit the smaller temples and gardens.
+    a: Plan on 3-4 hours for the highlights (Long Corridor, Longevity Hill, Kunming Lake), or a full day if you want to walk the entire lakeshore and visit the smaller temples and gardens.
   - q: When is the best time to visit to avoid crowds?
-    a: >-
-      Go right at opening in the morning or after 3pm. It's a very popular,
-      heavily-visited landmark, so midday and weekends see the heaviest traffic,
-      especially near the East Gate.
+    a: Go right at opening in the morning or after 3pm. It's a very popular, heavily-visited landmark, so midday and weekends see the heaviest traffic, especially near the East Gate.
   - q: Do I need to book tickets in advance?
-    a: >-
-      It's not strictly required but strongly recommended — book through the
-      official ticketing channel or a trusted app to skip the entrance queue,
-      especially in spring and autumn peak season.
+    a: It's not strictly required but strongly recommended. Book through the official ticketing channel or a trusted app to skip the entrance queue, especially in spring and autumn peak season.
   - q: What else is nearby?
-    a: >-
-      The Old Summer Palace (Yuanmingyuan) ruins are a short trip away and pair
-      well with a Summer Palace visit, and Peking University and Tsinghua
-      University campuses are both close by in Haidian District.
+    a: The Old Summer Palace (Yuanmingyuan) ruins are a short trip away and pair well with a Summer Palace visit, and Peking University and Tsinghua University campuses are both close by in Haidian District.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-27'

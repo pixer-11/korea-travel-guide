@@ -1,9 +1,6 @@
 ---
 title: 'Triveni Ghat: Rishikesh Travel Guide (4.6★)'
-description: >-
-  Triveni Ghat is Rishikesh's main bathing and cremation-free ghat on the
-  Ganges, best known for its nightly Ganga Aarti fire ceremony at dusk. 4.6★
-  (63,241 reviews) — what visitors say, hours, and tips.
+description: Triveni Ghat is Rishikesh's main bathing and cremation-free ghat on the Ganges, best known for its nightly Ganga Aarti fire ceremony at dusk. 4.6★ (63,241 reviews). What visitors say, hours, and tips.
 country: India
 region: Rishikesh
 category: hidden-gem
@@ -35,37 +32,18 @@ place:
 tags:
   - rishikesh
   - hidden gem
-quickAnswer: >-
-  Triveni Ghat is Rishikesh's main bathing and cremation-free ghat on the
-  Ganges, best known for its nightly Ganga Aarti fire ceremony at dusk. It's a
-  well-visited, non-secret spot — go early morning (around sunrise) for a quiet
-  dip and darshan, or arrive well before the aarti bell to claim ghat-side steps
-  rather than the back rows.
+quickAnswer: Triveni Ghat is Rishikesh's main bathing and cremation-free ghat on the Ganges, best known for its nightly Ganga Aarti fire ceremony at dusk. It's a well-visited, non-secret spot. Go early morning (around sunrise) for a quiet dip and darshan, or arrive well before the aarti bell to claim ghat-side steps rather than the back rows.
 faq:
   - q: Is there an entry fee for Triveni Ghat or the Ganga Aarti?
-    a: >-
-      No ticket is required to visit the ghat or watch the aarti. Priests accept
-      voluntary cash donations, and small extras like diyas or puja items cost
-      only a few rupees.
+    a: No ticket is required to visit the ghat or watch the aarti. Priests accept voluntary cash donations, and small extras like diyas or puja items cost only a few rupees.
   - q: What time is the Ganga Aarti at Triveni Ghat?
-    a: >-
-      It's held daily around sunset, so the exact time shifts with the season —
-      roughly 6pm in winter and closer to 7pm in summer. Ask locally or check
-      the time that morning to be sure.
+    a: It's held daily around sunset, so the exact time shifts with the season, roughly 6pm in winter and closer to 7pm in summer. Ask locally or check the time that morning to be sure.
   - q: How do I get to Triveni Ghat from central Rishikesh?
-    a: >-
-      It's about a 15–20 minute auto-rickshaw ride from Laxman Jhula or Ram
-      Jhula, and roughly 2km from Rishikesh Railway Station. The final approach
-      is on foot through a market lane.
+    a: It's about a 15–20 minute auto-rickshaw ride from Laxman Jhula or Ram Jhula, and roughly 2km from Rishikesh Railway Station. The final approach is on foot through a market lane.
   - q: When is Triveni Ghat least crowded?
-    a: >-
-      Early morning, around sunrise (roughly 6–7am), belongs mainly to local
-      bathers and pilgrims. Most tourists come for the evening aarti.
+    a: Early morning, around sunrise (roughly 6–7am), belongs mainly to local bathers and pilgrims. Most tourists come for the evening aarti.
   - q: How long should I plan to spend there?
-    a: >-
-      Allow 30–45 minutes for a sunrise visit, or closer to an hour in the
-      evening if you want to arrive early and watch the full Ganga Aarti
-      ceremony.
+    a: Allow 30–45 minutes for a sunrise visit, or closer to an hour in the evening if you want to arrive early and watch the full Ganga Aarti ceremony.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-08'

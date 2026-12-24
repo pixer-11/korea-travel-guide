@@ -1,9 +1,6 @@
 ---
 title: 'Nakanoshima Park: Osaka Travel Guide (4.2★)'
-description: >-
-  Nakanoshima Park sits on a narrow island in central Osaka, wedged between the
-  Dojima and Tosabori rivers in Kita Ward, and it's open 24 hours every day.
-  4.2★ (6,522 reviews) — what visitors say, hours, and tips.
+description: Nakanoshima Park sits on a narrow island in central Osaka, wedged between the Dojima and Tosabori rivers in Kita Ward, and it's open 24 hours every day. 4.2★ (6,522 reviews). What visitors say, hours, and tips.
 country: Japan
 region: Osaka
 category: attraction

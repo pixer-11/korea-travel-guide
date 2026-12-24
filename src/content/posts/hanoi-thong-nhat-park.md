@@ -1,9 +1,6 @@
 ---
 title: 'Thong Nhat Park: Hanoi Travel Guide (4.3★)'
-description: >-
-  Thong Nhat Park (also called Lenin Park) is Hanoi's biggest green space, built
-  around Bay Mau Lake with shaded paths, paddle boats, and fitness areas. 4.3★
-  (16,435 reviews) — what visitors say, hours, and tips.
+description: Thong Nhat Park (also called Lenin Park) is Hanoi's biggest green space, built around Bay Mau Lake with shaded paths, paddle boats, and fitness areas. 4.3★ (16,435 reviews). What visitors say, hours, and tips.
 country: Vietnam
 region: Hanoi
 category: attraction
@@ -65,12 +62,7 @@ place:
 tags:
   - hanoi
   - park
-quickAnswer: >-
-  Thong Nhat Park (also called Lenin Park) is Hanoi's biggest green space, built
-  around Bay Mau Lake with shaded paths, paddle boats, and fitness areas. It's
-  open daily 6am–10pm, best visited early — quietest 7am–8am — before the
-  afternoon and evening crowds fill it from 3pm onward on weekends. Entry is
-  inexpensive and it's an easy walk or short taxi ride south of the Old Quarter.
+quickAnswer: Thong Nhat Park (also called Lenin Park) is Hanoi's biggest green space, built around Bay Mau Lake with shaded paths, paddle boats, and fitness areas. It's open daily 6am–10pm, best visited early (quietest 7am–8am) before the afternoon and evening crowds fill it from 3pm onward on weekends. Entry is inexpensive and it's an easy walk or short taxi ride south of the Old Quarter.
 faq:
   - q: What are the opening hours for Thong Nhat Park?
     a: 'It''s open every day from 6:00 AM to 10:00 PM, with no midday closure.'

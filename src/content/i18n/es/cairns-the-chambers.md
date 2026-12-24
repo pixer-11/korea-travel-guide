@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cairns-the-chambers
-srcHash: 'ce2221ab888b'
+srcHash: '953ad2036525'
 title: 'The Chambers: guía de viaje de Cairns (4.6★)'
 description: En el 21 de Spence St, en pleno Cairns City y a pocos pasos del Reef Fleet Terminal, The Chambers es un café de brunch sin pretensiones y con terraza. Tiene 4.6★ (1,098 reseñas). Aquí encontrará lo que opinan los visitantes, el horario y algunos consejos.
 quickAnswer: A pocos minutos a pie del Reef Fleet Terminal, tierra adentro, se encuentra The Chambers, un café de brunch tranquilo y con terraza situado en el 21 de Spence St, en Cairns City. Abre todos los días de 7am a 2pm, así que conviene reservarlo para el desayuno o para un almuerzo temprano. Si va a tomar un barco hacia el arrecife, llegue pronto.

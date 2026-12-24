@@ -1,6 +1,6 @@
 ---
 title: "Cairns Museum: Travel Guide (4.5★)"
-description: "Cairns Museum sits on Lake Street in Cairns City, at the City Place corner with Shields Street, and tells the story of life in the tropics through objects, photographs and archival records. 4.5★ (703 reviews) — what visitors say, hours, and tips."
+description: Cairns Museum sits on Lake Street in Cairns City, at the City Place corner with Shields Street, and tells the story of life in the tropics through objects, photographs and archival records. 4.5★ (703 reviews). What visitors say, hours, and tips.
 country: "Australia"
 region: "Cairns"
 category: "attraction"

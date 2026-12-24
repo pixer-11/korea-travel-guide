@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: singapore-visitors-cafe
-srcHash: '41551d6c77f6'
+srcHash: 'a1cc74f8894a'
 title: 'Visitors Cafe: guía de viaje de Singapur'
-description: Visitors Cafe, en Singapur, es uno de los locales de moda de la ciudad. Le contamos qué es, dónde se encuentra y cómo visitarlo.
+description: Visitors Cafe es una cafetería de estilo coreano, abierta todo el día, situada en Tanjong Pagar Plaza (Singapur).
 quickAnswer: Visitors Cafe es una cafetería de estilo coreano, abierta todo el día, situada en Tanjong Pagar Plaza (Singapur). Está a cargo del mismo equipo que gestiona Noci Pasta Bar, Seoul Noodle Shop y Wonderful Bapsang. Se ha hecho viral gracias a su austera fachada blanca y a un interior inspirado en el barrio de Seongsu, con paredes blancas, madera cálida y lámparas de luz tenue y baja. Si quiere conseguir mesa sin esperar, vaya un día laborable por la mañana. Al tratarse de un local que acaba de ponerse de moda y cuyas condiciones pueden cambiar rápidamente, antes de ir conviene comprobar el horario vigente y si admite reservas.
 faq:
   - q: ¿Dónde se encuentra exactamente Visitors Cafe?

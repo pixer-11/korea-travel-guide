@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: tashkent-sette-restaurant-and-bar
-srcHash: 'c4ea573096e5'
+srcHash: '5c053c31112e'
 title: 'Sette Restaurant and Bar: guía de viaje de Taskent'
-description: Sette Restaurant and Bar, en Taskent (Uzbekistán), es uno de los lugares nuevos y de moda de la ciudad. Le contamos qué es, dónde se encuentra y cómo visitarlo.
+description: En la séptima planta del Hyatt Regency Tashkent, junto a la plaza de Amir Timur y en pleno centro, se encuentra Sette Restaurant and Bar, el restaurante y bar de azotea del hotel.
 quickAnswer: 'En la séptima planta del Hyatt Regency Tashkent, junto a la plaza de Amir Timur y en pleno centro, se encuentra Sette Restaurant and Bar, el restaurante y bar de azotea del hotel. Su fama se debe a tres cosas: el comedor interior, una terraza al aire libre desde la que se ven los atardeceres sobre Taskent y una carta de vinos con un marcado carácter internacional, más que regional. Lo ideal es ir a primera hora de la tarde, antes de que se ponga el sol, y reservar con antelación, porque es una de las azoteas más recientes y solicitadas de la ciudad.'
 faq:
   - q: ¿Dónde se encuentra exactamente Sette Restaurant and Bar?

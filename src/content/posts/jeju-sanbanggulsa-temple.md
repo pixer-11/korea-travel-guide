@@ -1,9 +1,6 @@
 ---
 title: 'Sanbanggulsa Temple: Jeju Travel Guide (4.2★)'
-description: >-
-  Sanbanggulsa is a small grotto temple built into a volcanic cliff on Jeju's
-  southwest coast, right beside Yongmeori Coast in Sagye-ri. 4.2★ (191 reviews)
-  — what visitors say, hours, and tips.
+description: Sanbanggulsa is a small grotto temple built into a volcanic cliff on Jeju's southwest coast, right beside Yongmeori Coast in Sagye-ri. 4.2★ (191 reviews). What visitors say, hours, and tips.
 country: South Korea
 region: Jeju
 category: attraction
@@ -30,36 +27,18 @@ place:
 tags:
   - jeju
   - historic site
-quickAnswer: >-
-  Sanbanggulsa is a small grotto temple built into a volcanic cliff on Jeju's
-  southwest coast, right beside Yongmeori Coast in Sagye-ri. Plan on 45 minutes
-  to an hour, including the short climb to the cave shrine — go early morning or
-  late afternoon to skip the tour-bus crowds and catch the coastal light. It
-  pairs naturally with a walk along Yongmeori's wave-cut rock shelf below.
+quickAnswer: Sanbanggulsa is a small grotto temple built into a volcanic cliff on Jeju's southwest coast, right beside Yongmeori Coast in Sagye-ri. Plan on 45 minutes to an hour, including the short climb to the cave shrine. Go early morning or late afternoon to skip the tour-bus crowds and catch the coastal light. It pairs naturally with a walk along Yongmeori's wave-cut rock shelf below.
 faq:
   - q: How long should I spend at Sanbanggulsa?
-    a: >-
-      About 45 minutes to an hour for the cave and climb, plus extra time if you
-      walk the adjacent Yongmeori Coast path.
+    a: About 45 minutes to an hour for the cave and climb, plus extra time if you walk the adjacent Yongmeori Coast path.
   - q: Is there an entrance fee?
-    a: >-
-      Yes, a small admission fee typically covers both Sanbanggulsa and the
-      Yongmeori Coast area — confirm the current price at the ticket booth since
-      fees can change.
+    a: Yes, a small admission fee typically covers both Sanbanggulsa and the Yongmeori Coast area. Confirm the current price at the ticket booth since fees can change.
   - q: What's the best time to visit to avoid crowds?
-    a: >-
-      Sanbanggulsa stays fairly quiet even on weekends since it's less
-      trafficked than Jeju's major sights, but early morning or late afternoon
-      avoids the tour buses heading to Yongmeori.
+    a: Sanbanggulsa stays fairly quiet even on weekends since it's less trafficked than Jeju's major sights, but early morning or late afternoon avoids the tour buses heading to Yongmeori.
   - q: How do I get to Sanbanggulsa without a car?
-    a: >-
-      Public buses run infrequently to this part of Jeju's southwest coast, so
-      most visitors arrive by rental car or taxi from Jeju City or Seogwipo.
+    a: Public buses run infrequently to this part of Jeju's southwest coast, so most visitors arrive by rental car or taxi from Jeju City or Seogwipo.
   - q: What else is nearby?
-    a: >-
-      Yongmeori Coast's volcanic rock shelf sits right below the temple, and
-      Sagye Beach and Songaksan are both a short drive away for a longer coastal
-      loop.
+    a: Yongmeori Coast's volcanic rock shelf sits right below the temple, and Sagye Beach and Songaksan are both a short drive away for a longer coastal loop.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-08'

@@ -1,6 +1,6 @@
 ---
 title: "Autour d'un livre...: Cannes Travel Guide (4.7★)"
-description: "Autour d'un livre... is an independent bookshop at 17 Rue Jean Jaures in central Cannes, on the same street as Cannes train station and one block north of Rue d'Antibes. 4.7★ (264 reviews) — what visitors say, hours, and tips."
+description: Autour d'un livre... is an independent bookshop at 17 Rue Jean Jaures in central Cannes, on the same street as Cannes train station and one block north of Rue d'Antibes. 4.7★ (264 reviews). What visitors say, hours, and tips.
 country: "France"
 region: "Cannes"
 category: "hidden-gem"

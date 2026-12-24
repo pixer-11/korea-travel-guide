@@ -1,6 +1,6 @@
 ---
 title: "Giza Necropolis: Travel Guide (4.6★)"
-description: Giza Necropolis is on the desert plateau above Al Haram, the Giza district at the far end of Pyramids Road, roughly 15–20 km southwest of central Cairo. 4.6★ (112,984 reviews) — what visitors say, hours, and tips.
+description: Giza Necropolis is on the desert plateau above Al Haram, the Giza district at the far end of Pyramids Road, roughly 15–20 km southwest of central Cairo. 4.6★ (112,984 reviews). What visitors say, hours, and tips.
 country: Egypt
 region: Giza
 category: attraction

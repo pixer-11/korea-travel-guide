@@ -1,9 +1,6 @@
 ---
 title: 'Paradise Cave: Phong Nha Travel Guide (4.7★)'
-description: >-
-  Paradise Cave (Động Thiên Đường) sits at Km 16 on the Ho Chi Minh Road's
-  western branch in Phong Nha, inside Phong Nha-Ke Bang National Park. 4.7★
-  (7,859 reviews) — what visitors say, hours, and tips.
+description: Paradise Cave (Động Thiên Đường) sits at Km 16 on the Ho Chi Minh Road's western branch in Phong Nha, inside Phong Nha-Ke Bang National Park. 4.7★ (7,859 reviews). What visitors say, hours, and tips.
 country: Vietnam
 region: Phong Nha
 category: attraction

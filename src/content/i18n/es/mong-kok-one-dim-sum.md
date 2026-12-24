@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: mong-kok-one-dim-sum
-srcHash: '7da33c2863db'
+srcHash: 'a53f70157531'
 title: 'One Dim Sum: dónde comer en Mong Kok (4.4★)'
 description: En Tung Choi Street, entre Mong Kok y Prince Edward, One Dim Sum sirve a precios asequibles un dim sum reconocido por Michelin. Tiene 4.4★ (7,539 reseñas); le contamos qué opinan los visitantes, su horario y algunos consejos.
 quickAnswer: Entre Mong Kok y Prince Edward, en Tung Choi Street, se encuentra One Dim Sum, donde se sirve a precios asequibles un dim sum reconocido por Michelin. Abre a las 9:30am entre semana y a las 9am los fines de semana. Para evitar la cola, conviene llegar justo a la hora de apertura o después de las 8pm, ya que los fines de semana la mayor afluencia se concentra entre las 11am y las 8pm. La carta es una hoja de papel en la que se marcan los platos, es preferible pagar en efectivo y no faltan clásicos como los bollos horneados de cerdo a la barbacoa o el har gow.

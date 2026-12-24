@@ -1,6 +1,6 @@
 ---
 title: "Boat Quay: Clarke Quay Travel Guide (4.5★)"
-description: "Boat Quay is a row of restored shophouses on the south bank of the Singapore River, a short walk downstream from Clarke Quay and right beside Raffles Place MRT. 4.5★ (5,169 reviews) — what visitors say, hours, and tips."
+description: Boat Quay is a row of restored shophouses on the south bank of the Singapore River, a short walk downstream from Clarke Quay and right beside Raffles Place MRT. 4.5★ (5,169 reviews). What visitors say, hours, and tips.
 country: "Singapore"
 region: "Clarke Quay"
 category: "hidden-gem"

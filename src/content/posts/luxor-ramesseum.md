@@ -1,8 +1,6 @@
 ---
 title: 'Ramesseum: Luxor Travel Guide (4.7★)'
-description: >-
-  The Ramesseum is the mortuary temple of Ramesses II at Al Qarna on Luxor's
-  West Bank. 4.7★ (969 reviews) — what visitors say, hours, and tips.
+description: The Ramesseum is the mortuary temple of Ramesses II at Al Qarna on Luxor's West Bank. 4.7★ (969 reviews). What visitors say, hours, and tips.
 country: Egypt
 region: Luxor
 category: hidden-gem

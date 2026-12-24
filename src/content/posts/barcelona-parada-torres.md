@@ -16,7 +16,7 @@ heroImage:
 tags:
   - barcelona
   - new & trending
-quickAnswer: Parada Torres is the new market-bar from Michelin-starred brothers Sergio and Javier Torres (of Cocina Hermanos Torres), tucked inside Mercat de Santa Caterina in Barcelona's Ciutat Vella. Go for a loose, counter-driven take on Catalan comfort food rather than a tasting-menu experience — expect a long bar, a small terrace, and views straight onto the market stalls. Confirm current hours and whether they're taking reservations before you go, since a spot this newly opened and this talked-about can change its rhythm fast.
+quickAnswer: Parada Torres is the new market-bar from Michelin-starred brothers Sergio and Javier Torres (of Cocina Hermanos Torres), tucked inside Mercat de Santa Caterina in Barcelona's Ciutat Vella. Go for a loose, counter-driven take on Catalan comfort food rather than a tasting-menu experience. Expect a long bar, a small terrace, and views straight onto the market stalls. Confirm current hours and whether they're taking reservations before you go, since a spot this newly opened and this talked-about can change its rhythm fast.
 faq:
   - q: How do I get to Parada Torres?
     a: It's inside Mercat de Santa Caterina in Ciutat Vella. The nearest metro is Jaume I on Line 4, roughly a 5-7 minute walk; it's also an easy stroll from Plaça Catalunya or El Born.

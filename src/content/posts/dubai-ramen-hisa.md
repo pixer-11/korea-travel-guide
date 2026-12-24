@@ -1,6 +1,6 @@
 ---
 title: 'Ramen Hisa: Where to Eat in Dubai'
-description: 'Ramen Hisa in Dubai, United Arab Emirates — a new/trending spot: what it is, where it is, and how to visit.'
+description: Ramen Hisa is a 28-seat Japanese noodle restaurant at Dubai Opera in Downtown Dubai, from the team behind TakaHisa.
 country: United Arab Emirates
 region: Dubai
 category: restaurant

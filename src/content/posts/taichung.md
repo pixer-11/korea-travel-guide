@@ -1,6 +1,6 @@
 ---
 title: '肉料理・福: Where to Eat in Taichung'
-description: '肉料理・福 in Taichung, Taiwan — a new/trending spot: what it is, where it is, and how to visit.'
+description: 肉料理・福 is a meat-focused izakaya in Taichung's West District, opened by Michelin-starred chef Sam Chung of Oretachi No Nikuya, built around Japanese wagyu, offal cuts, and Taiwanese beef.
 country: Taiwan
 region: Taichung
 category: restaurant

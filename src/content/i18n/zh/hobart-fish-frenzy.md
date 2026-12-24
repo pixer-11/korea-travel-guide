@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: hobart-fish-frenzy
-srcHash: '0dc4237e8a5b'
+srcHash: '644b20fb7b94'
 title: Fish Frenzy：霍巴特海边吃什么（4.3★）
 description: Fish Frenzy位于霍巴特海滨沙利文斯湾（Sullivans Cove）的伊丽莎白街码头。店面设在一座老仓库里，窗外就是码头，供应纸筒装薯条和炸、烤两种做法的海鲜拼盘。评分4.3★（2,295条评价），下文整理了食客评价、营业时间和实用建议。
 quickAnswer: Fish Frenzy位于霍巴特海滨沙利文斯湾（Sullivans Cove）的伊丽莎白街码头（Elizabeth Street Pier）。店面设在一座老仓库里，窗外就是码头，供应纸筒装薯条和炸、烤两种做法的海鲜拼盘。工作日下午3点至5点人最少。周末中午12点到晚上8点是高峰，最好避开。

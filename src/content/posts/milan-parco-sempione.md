@@ -1,9 +1,6 @@
 ---
 title: 'Parco Sempione: Milan Travel Guide (4.6★)'
-description: >-
-  Parco Sempione sits behind Sforza Castle in central Milan, open daily 6:30am
-  to midnight and free to enter. 4.6★ (86,880 reviews) — what visitors say,
-  hours, and tips.
+description: Parco Sempione sits behind Sforza Castle in central Milan, open daily 6:30am to midnight and free to enter. 4.6★ (86,880 reviews). What visitors say, hours, and tips.
 country: Italy
 region: Milan
 category: attraction

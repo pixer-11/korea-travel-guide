@@ -1,6 +1,6 @@
 ---
 title: "Kunstvilla Nürnberg: Nuremberg Travel Guide (4.5★)"
-description: "Kunstvilla Nürnberg is a small art museum at Blumenstraße 17 in Nuremberg, just south of the old town walls, showing regional art from 1900 to today plus events and workshops. 4.5★ (221 reviews) — what visitors say, hours, and tips."
+description: Kunstvilla Nürnberg is a small art museum at Blumenstraße 17 in Nuremberg, just south of the old town walls, showing regional art from 1900 to today plus events and workshops. 4.5★ (221 reviews). What visitors say, hours, and tips.
 country: "Germany"
 region: "Nuremberg"
 category: "attraction"

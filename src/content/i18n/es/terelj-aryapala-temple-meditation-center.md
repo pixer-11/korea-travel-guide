@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: terelj-aryapala-temple-meditation-center
-srcHash: '0e0a3ab38f0b'
+srcHash: '7802bc783d73'
 title: 'Centro de Meditación del Templo Aryapala: guía de viaje de Terelj'
 description: En una ladera rocosa del Parque Nacional Gorkhi-Terelj, a pocos minutos en coche de la Roca Tortuga y a unos 70 km del centro de Ulán Bator, se alza el Centro de Meditación del Templo Aryapala. Con 4.6★ (474 reseñas), reunimos aquí las opiniones de los visitantes, el horario y consejos prácticos.
 quickAnswer: En una ladera rocosa del Parque Nacional Gorkhi-Terelj, a pocos minutos en coche de la Roca Tortuga y a unos 70 km del centro de Ulán Bator, se alza el Centro de Meditación del Templo Aryapala. Actualmente abre todos los días de 9am a 6pm, aunque el horario del templo puede variar a lo largo del año, de modo que conviene comprobarlo antes de ir. Calcule entre 1 y 2 horas para la visita, incluidas la empinada subida y la bajada a pie.

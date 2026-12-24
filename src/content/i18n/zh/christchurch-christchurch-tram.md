@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: christchurch-christchurch-tram
-srcHash: '71903caa44b8'
+srcHash: '8d0155b1cbb5'
 title: 基督城有轨电车旅行指南（4.6★）
 description: 基督城有轨电车（Christchurch Tram）是一条环绕基督城中心城区的复古电车线路，全程配有讲解，可在伍斯特街109号（109 Worcester Street）等站点上车，凭票在大教堂广场、新摄政街、艺术中心等地标之间随上随下。4.6★（2,318条评价），这里汇总了游客评价、运营时间和实用建议。
 quickAnswer: 基督城有轨电车（Christchurch Tram）是一条环绕基督城中心城区的复古电车线路，全程配有讲解，可在伍斯特街109号（109 Worcester Street）等站点上车，凭票在大教堂广场、新摄政街、艺术中心等地标之间随上随下。目前运营时间为早上8:30–下午6:30。无论工作日还是周末，下午5点–6点都是人最少的时段；想抢到靠窗座位的话，周末上午10点–下午5点最好避开。

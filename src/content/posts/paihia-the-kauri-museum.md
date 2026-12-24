@@ -1,6 +1,6 @@
 ---
 title: "The Kauri Museum: Paihia Travel Guide (4.8★)"
-description: "The Kauri Museum is in Matakohe, not Paihia: it sits at 5 Church Road in the Kaipara district, roughly a two-hour drive south-west of the Bay of Islands. 4.8★ (1,781 reviews) — what visitors say, hours, and tips."
+description: 'The Kauri Museum is in Matakohe, not Paihia: it sits at 5 Church Road in the Kaipara district, roughly a two-hour drive south-west of the Bay of Islands. 4.8★ (1,781 reviews). What visitors say, hours, and tips.'
 country: "New Zealand"
 region: "Paihia"
 category: "attraction"

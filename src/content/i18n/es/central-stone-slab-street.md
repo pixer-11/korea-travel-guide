@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: central-stone-slab-street
-srcHash: 'f8ae541f93be'
+srcHash: '0ab3580f00ed'
 title: 'Calle de las Losas de Piedra (Stone Slab Street): guía de viaje de Central (4.2★)'
 description: En Central, Hong Kong, se llama Calle de las Losas de Piedra (Stone Slab Street) a Pottinger Street, un callejón empinado y escalonado de losas de granito irregulares. Está flanqueado por pequeños puestos y sube desde Queen's Road Central hacia Hollywood Road. Tiene 4.2★ (997 reseñas). Aquí encontrará las opiniones de los visitantes, los horarios y algunos consejos.
 quickAnswer: En Central, Hong Kong, se conoce como Calle de las Losas de Piedra (Stone Slab Street) a Pottinger Street. Es un callejón empinado y escalonado, pavimentado con losas de granito irregulares y bordeado de pequeños puestos, que sube desde Queen's Road Central hacia Hollywood Road. Al tratarse de una vía pública, está abierta las 24 horas, y recorrerla lleva entre 15 y 30 minutos. Tai Kwun, Graham Street y la escalera mecánica de Mid-Levels quedan a pocos minutos, así que conviene combinar la visita con cualquiera de ellos.

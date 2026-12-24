@@ -1,6 +1,6 @@
 ---
 title: "Kegon Falls Observation Deck (elevator fee applies): Nikko Travel Guide"
-description: "The Kegon Falls Observation Deck (elevator fee applies) in Nikko sits beside Lake Chuzenji in Chūgūshi, where an elevator drops you through the rock to a platform facing the base of the 97-metre falls. 4.5★ (1,087 reviews) — what visitors say, hours, and tips."
+description: The Kegon Falls Observation Deck (elevator fee applies) in Nikko sits beside Lake Chuzenji in Chūgūshi, where an elevator drops you through the rock to a platform facing the base of the 97-metre falls. 4.5★ (1,087 reviews). What visitors say, hours, and tips.
 country: "Japan"
 region: "Nikko"
 category: "attraction"

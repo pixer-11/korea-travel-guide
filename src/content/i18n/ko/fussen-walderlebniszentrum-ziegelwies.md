@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: fussen-walderlebniszentrum-ziegelwies
-srcHash: '78836373ee16'
+srcHash: 'c780aca1fca1'
 title: '치겔비스 숲 체험 센터: 퓌센 여행 가이드 (4.7★)'
 description: 퓌센의 치겔비스 숲 체험 센터는 바이에른과 티롤의 경계를 이루는 레흐강 변에 자리한 숲 교육 시설입니다. 4.7★(리뷰 4,682개)를 받은 이곳의 방문객 후기와 운영 시간, 여행 팁을 정리했습니다.
 quickAnswer: 퓌센의 치겔비스 숲 체험 센터(Walderlebniszentrum Ziegelwies)는 바이에른과 티롤의 경계에 있는 숲 교육 시설로, 레흐강 변에 자리하고 있습니다. 전시관과 모험 산책로가 있고, 국경을 넘어 오스트리아까지 이어지는 나무 꼭대기 산책로 바움크로넨베크(Baumkronenweg)도 있습니다. 야외 시설은 매일 오전 9시–오후 7시 30분에 운영하는 것으로 안내되어 있습니다. 두세 시간쯤 여유를 두고, 걸어서 금방인 레흐 폭포(Lechfall)와 함께 둘러보시기를 권합니다.

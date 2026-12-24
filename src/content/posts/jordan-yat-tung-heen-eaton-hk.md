@@ -1,9 +1,6 @@
 ---
 title: 'Yat Tung Heen - Eaton HK: Where to Eat in Jordan (4.2★)'
-description: >-
-  Yat Tung Heen is the acclaimed Cantonese restaurant tucked in the basement of
-  Eaton HK on Nathan Road, known for polished dim sum and slow-cooked classics
-  like roast goose. 4.2★ (2,278 reviews) — what visitors say, hours, and tips.
+description: Yat Tung Heen is the acclaimed Cantonese restaurant tucked in the basement of Eaton HK on Nathan Road, known for polished dim sum and slow-cooked classics like roast goose. 4.2★ (2,278 reviews). What visitors say, hours, and tips.
 country: Hong Kong
 region: Jordan
 category: restaurant
@@ -59,37 +56,18 @@ place:
 tags:
   - jordan
   - seafood
-quickAnswer: >-
-  Yat Tung Heen is the acclaimed Cantonese restaurant tucked in the basement of
-  Eaton HK on Nathan Road, known for polished dim sum and slow-cooked classics
-  like roast goose. It's well-known and busy, so aim for the weekend window
-  between 10am and 11am if you want a table without a wait — avoid rolling up
-  between noon and 10pm on Saturday or Sunday.
+quickAnswer: Yat Tung Heen is the acclaimed Cantonese restaurant tucked in the basement of Eaton HK on Nathan Road, known for polished dim sum and slow-cooked classics like roast goose. It's well-known and busy, so aim for the weekend window between 10am and 11am if you want a table without a wait. Avoid rolling up between noon and 10pm on Saturday or Sunday.
 faq:
   - q: Do I need a reservation?
-    a: >-
-      It's strongly recommended, especially for weekend lunch. This is a
-      well-known Cantonese restaurant inside a busy hotel, and walk-ins can face
-      long waits during peak hours.
+    a: It's strongly recommended, especially for weekend lunch. This is a well-known Cantonese restaurant inside a busy hotel, and walk-ins can face long waits during peak hours.
   - q: When is the quietest time to visit?
-    a: >-
-      On weekends, 10am to 11am right after opening is the calmest window. Try
-      to avoid noon to 10pm on Saturdays and Sundays, which is the busiest
-      stretch.
+    a: On weekends, 10am to 11am right after opening is the calmest window. Try to avoid noon to 10pm on Saturdays and Sundays, which is the busiest stretch.
   - q: How do I get there by MTR?
-    a: >-
-      Take the Tsuen Wan Line to Jordan Station and leave via Exit C2, which
-      puts you right by Eaton HK's entrance at 380 Nathan Road. The restaurant
-      is on Level B2.
+    a: Take the Tsuen Wan Line to Jordan Station and leave via Exit C2, which puts you right by Eaton HK's entrance at 380 Nathan Road. The restaurant is on Level B2.
   - q: How long should I plan for a meal here?
-    a: >-
-      Budget around two hours for a proper dim sum lunch, and longer for a
-      multi-course dinner, especially if you've ordered roast goose in advance.
+    a: Budget around two hours for a proper dim sum lunch, and longer for a multi-course dinner, especially if you've ordered roast goose in advance.
   - q: Is it expensive?
-    a: >-
-      It sits in the mid-range to pricier bracket for Cantonese dining in Hong
-      Kong, reflecting the quality of ingredients and the hotel setting — not a
-      budget dim sum spot, but not the city's most extravagant either.
+    a: It sits in the mid-range to pricier bracket for Cantonese dining in Hong Kong, reflecting the quality of ingredients and the hotel setting, not a budget dim sum spot, but not the city's most extravagant either.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-09'

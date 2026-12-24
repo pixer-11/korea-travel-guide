@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: mong-kok-beans-cafe
-srcHash: '47438d4ee436'
+srcHash: '56544202c315'
 title: 'Beans Cafe: Guía de viaje de Mong Kok (4.6★)'
 description: Beans Cafe es una pequeña cafetería bien valorada, escondida en el nivel 4A del centro comercial Langham Place, en Mong Kok, abierta todos los días de mediodía a 22:00.
 quickAnswer: 'Beans Cafe es una pequeña cafetería bien valorada, escondida en el nivel 4A del centro comercial Langham Place, en Mong Kok, abierta todos los días de mediodía a 22:00. Es un auténtico rincón tranquilo dentro de un centro comercial que suele estar repleto de compradores: conviene ir un día entre semana por la tarde (16:00–22:00) o, los fines de semana, después de las 21:00, para encontrarlo casi vacío. Los precios son asequibles a moderados, y resulta fácil de combinar con una visita de compras a Langham Place.'
@@ -52,9 +52,9 @@ El horario es de 12:00 a 22:00 todos los días de la semana, por lo que no es un
 
 El propio Langham Place puede ocupar una hora o dos: es un centro comercial vertical con cine, moda de tiendas conocidas y un atrio de diseño llamativo que vale la pena ver aunque no se compre nada. Una vez de vuelta a pie de calle, las calles de mercado de Mong Kok quedan a pocos minutos:
 
-- **Mercado de Damas (Ladies' Market)** — en la calle Tung Choi Street, con puestos que funcionan de día a noche
-- **Calle de las Zapatillas (Sneaker Street)** — en la calle Fa Yuen Street, dedicada a la cultura de las zapatillas deportivas
-- **Flower Market Road** y **Bird Garden (Jardín de los Pájaros)** — un breve paseo hacia el norte, con un ritmo completamente distinto
+- **Mercado de Damas (Ladies' Market)**: en la calle Tung Choi Street, con puestos que funcionan de día a noche
+- **Calle de las Zapatillas (Sneaker Street)**: en la calle Fa Yuen Street, dedicada a la cultura de las zapatillas deportivas
+- **Flower Market Road** y **Bird Garden (Jardín de los Pájaros)**: un breve paseo hacia el norte, con un ritmo completamente distinto
 
 Combinar Beans Cafe con cualquiera de estos lugares tiene sentido como parada de descanso: sentarse, desconectar del bullicio del mercado y luego seguir la ruta.
 

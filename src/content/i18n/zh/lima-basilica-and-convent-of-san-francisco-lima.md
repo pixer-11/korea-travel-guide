@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: lima-basilica-and-convent-of-san-francisco-lima
-srcHash: '5f23bfddd5aa'
+srcHash: '465f2c61dd5f'
 title: 利马圣方济各大教堂与修道院（Basílica and Convent of San Francisco）：利马旅行指南
 description: 利马圣方济各大教堂与修道院坐落在利马历史中心的兰帕街（Jirón Lampa）上，距武器广场约两个街区。评分4.6★（18,169条评价），本文汇总游客评价、开放时间与实用贴士。
 quickAnswer: 利马圣方济各大教堂与修道院坐落在利马历史中心的兰帕街（Jirón Lampa）上，距武器广场（Plaza Mayor）约两个街区。参观须跟随导览团，依次走过回廊、古老的图书馆和堆满白骨的地下墓穴。建议工作日上午9点至11点前往，周末则选在上午9点–10点。周末中午12点–下午6点是人流高峰，最好避开。

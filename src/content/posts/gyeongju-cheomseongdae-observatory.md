@@ -1,9 +1,6 @@
 ---
 title: 'Cheomseongdae Observatory: Gyeongju Travel Guide (4.5★)'
-description: >-
-  Cheomseongdae Observatory sits in Gyeongju's Wolseong district, inside the
-  flat parkland that connects Tumuli Park to the Donggung Palace and Wolji Pond
-  grounds. 4.5★ (20,773 reviews) — what visitors say, hours, and tips.
+description: Cheomseongdae Observatory sits in Gyeongju's Wolseong district, inside the flat parkland that connects Tumuli Park to the Donggung Palace and Wolji Pond grounds. 4.5★ (20,773 reviews). What visitors say, hours, and tips.
 country: South Korea
 region: Gyeongju
 category: attraction

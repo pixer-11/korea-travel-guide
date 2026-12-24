@@ -1,6 +1,6 @@
 ---
 title: "Lake Louise: Travel Guide (4.6★)"
-description: "Lake Louise sits in Banff National Park, 4 km uphill from Lake Louise village and about 45 minutes west of Banff along Highway 1. 4.6★ (1,215 reviews) — what visitors say, hours, and tips."
+description: Lake Louise sits in Banff National Park, 4 km uphill from Lake Louise village and about 45 minutes west of Banff along Highway 1. 4.6★ (1,215 reviews). What visitors say, hours, and tips.
 country: "Canada"
 region: "Lake Louise"
 category: "attraction"

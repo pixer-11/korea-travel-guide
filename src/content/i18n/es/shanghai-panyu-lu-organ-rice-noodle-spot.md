@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: shanghai-panyu-lu-organ-rice-noodle-spot
-srcHash: '1752fe934c64'
+srcHash: 'a031fc5ffa4c'
 title: 'Puesto de Fideos de Arroz con Casquería de Panyu Lu: Guía de Viaje de Shanghái'
-description: 'El Puesto de Fideos de Arroz con Casquería de Panyu Lu, en Shanghái, China, es uno de los lugares más comentados del momento: qué es, dónde está y cómo visitarlo.'
+description: El Puesto de Fideos de Arroz con Casquería de Panyu Lu es un pequeño local de fideos en la calle Panyu Lu, en el distrito de Changning, al oeste de Shanghái, convertido hoy en uno de los platos económicos más comentados de la ciudad.
 quickAnswer: El Puesto de Fideos de Arroz con Casquería de Panyu Lu es un pequeño local de fideos en la calle Panyu Lu, en el distrito de Changning, al oeste de Shanghái, convertido hoy en uno de los platos económicos más comentados de la ciudad. Es un sitio diminuto, donde se paga en efectivo y se hace fila, así que conviene ir fuera de las horas punta de comida y cena, y confirmar el horario vigente antes de acercarse. Hay que ir con ganas de probar unos fideos de arroz con casquería, de sabor intenso y penetrante, y no esperar un comedor elegante.
 faq:
   - q: ¿Dónde está exactamente el Puesto de Fideos de Arroz con Casquería de Panyu Lu?

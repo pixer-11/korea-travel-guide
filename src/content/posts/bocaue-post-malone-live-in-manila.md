@@ -15,7 +15,7 @@ faq:
   - q: What is the confirmed date for Post Malone's Manila-area show?
     a: The date was September 29, 2026, at the Philippine Arena in Bocaue, Bulacan.
   - q: Is the Philippine Arena actually in Manila?
-    a: No — it's in Bocaue, Bulacan, roughly 30-60 minutes north of Metro Manila depending on traffic and your starting point. It's marketed as a 'Manila' show but is technically outside the city.
+    a: No, it's in Bocaue, Bulacan, roughly 30-60 minutes north of Metro Manila depending on traffic and your starting point. It's marketed as a 'Manila' show but is technically outside the city.
   - q: How do I get to the venue without a car?
     a: Ride-hailing apps and taxis are the common options, and promoters planned shuttle buses from Metro Manila pickup points on show nights. Public transit direct to the Arena is limited, so private transport is what most attendees end up using.
   - q: Where should I stay if I'm traveling for this concert?

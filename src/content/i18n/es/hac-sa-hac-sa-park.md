@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hac-sa-hac-sa-park
-srcHash: '59bf13c9dcb8'
+srcHash: 'e1817c5e2cc0'
 title: 'Parque de Hac Sa: guía de viaje (4.2★)'
 description: Detrás de la playa de arena negra que da nombre a la zona, en la Estrada Nova de Hac Sa (Coloane, Macao), se extiende el Parque de Hac Sa. Con 4.2★ (139 reseñas), le contamos qué opinan los visitantes, sus horarios y algunos consejos.
 quickAnswer: El Parque de Hac Sa (Hac Sa Park) se encuentra en la Estrada Nova de Hac Sa, en Coloane (Macao), justo detrás de la playa de Hac Sa (Hac Sa Beach), cuya arena negra da nombre a toda la zona. Según la información disponible, el recinto permanece abierto las 24 horas. Para llegar, lo más sencillo es tomar un autobús público desde la península de Macao, Taipa o Cotai y bajarse en la parada de la playa de Hac Sa. Si piensa combinar el césped, la playa y una comida en los alrededores, reserve media jornada. Antes de ir, consulte por separado los horarios de la piscina y de las demás instalaciones.

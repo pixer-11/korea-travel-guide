@@ -1,10 +1,6 @@
 ---
 title: 'Fundidora Park: Monterrey Travel Guide (4.8★)'
-description: >-
-  Fundidora Park (Parque Fundidora) is a large public park on the grounds of
-  Monterrey's old steel foundry in the Obrera neighbourhood, open daily from
-  6:00 AM to 10:00 PM. 4.8★ (146,150 reviews) — what visitors say, hours, and
-  tips.
+description: Fundidora Park (Parque Fundidora) is a large public park on the grounds of Monterrey's old steel foundry in the Obrera neighbourhood, open daily from 6:00 AM to 10:00 PM. 4.8★ (146,150 reviews). What visitors say, hours, and tips.
 country: Mexico
 region: Monterrey
 category: attraction

@@ -1,8 +1,6 @@
 ---
 title: 'Cairo Tower: Travel Guide (4.3★)'
-description: >-
-  Cairo Tower stands on Gezira Island in Zamalek, a short walk from Opera metro
-  station (Line 2). 4.3★ (30,762 reviews) — what visitors say, hours, and tips.
+description: Cairo Tower stands on Gezira Island in Zamalek, a short walk from Opera metro station (Line 2). 4.3★ (30,762 reviews). What visitors say, hours, and tips.
 country: Egypt
 region: Cairo
 category: attraction

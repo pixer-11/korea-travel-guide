@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cordoba-mercado-victoria
-srcHash: 'a0cddcbc8cbc'
+srcHash: '1e6ef93be08f'
 title: 'Mercado Victoria: Guía de viaje de Córdoba (4,3★)'
 description: 'El Mercado Victoria es un mercado gastronómico situado en el Paseo de la Victoria, en el Centro de Córdoba, junto a los Jardines de la Victoria y a poca distancia de la Judería. 4,3★ (25.126 opiniones): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Mercado Victoria es un mercado gastronómico situado en el Paseo de la Victoria, en el Centro de Córdoba, junto a los Jardines de la Victoria y a poca distancia de la Judería. En sus puestos se sirven tapas andaluzas, platos de charcutería y vinos generosos, y abre todos los días de 9:00 a 1:00 (hasta las 2:00 los lunes, viernes y sábados). Es un lugar muy concurrido, así que conviene tener en cuenta los horarios españoles de comida si se quiere conseguir mesa.

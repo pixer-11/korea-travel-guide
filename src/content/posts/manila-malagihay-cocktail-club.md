@@ -1,6 +1,6 @@
 ---
 title: 'Malagihay Cocktail Club: Manila Travel Guide'
-description: 'Malagihay Cocktail Club in Manila, Philippines — a new/trending spot: what it is, where it is, and how to visit.'
+description: Malagihay Cocktail Club is a second-floor bar above a coffee shop in San Juan, Metro Manila, run by Ian Libang, built around Filipino spirits like sioktong worked into cocktail classics.
 country: Philippines
 region: Manila
 category: hidden-gem

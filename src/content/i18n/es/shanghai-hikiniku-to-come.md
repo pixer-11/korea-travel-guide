@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: shanghai-hikiniku-to-come
-srcHash: 'c9590d78dd13'
+srcHash: '23546a71a538'
 title: 'Hikiniku To Come: Guía de Viaje de Shanghai'
-description: 'Hikiniku To Come en Shanghai (China) — un lugar nuevo y de moda: qué es, dónde está y cómo visitarlo.'
+description: Hikiniku To Come es el especialista en hamburguesas de carne a la plancha (hambāgu) nacido en Tokio que aterrizó en el nuevo complejo FUFU de Shanghai, en Donghu Lu, y que ha estado generando colas desde el primer día.
 quickAnswer: 'Hikiniku To Come es el especialista en hamburguesas de carne a la plancha (hambāgu) nacido en Tokio que aterrizó en el nuevo complejo FUFU de Shanghai, en Donghu Lu, y que ha estado generando colas desde el primer día. El atractivo es sencillo: gruesas hamburguesas de wagyu a la parrilla de carbón, un huevo crudo que se rompe encima para darle cremosidad, y arroz que puedes rellenar tantas veces como quieras. Ve entre semana, llega antes de que abran las puertas y confirma el horario actual y si están tomando reservas antes de salir hacia allí.'
 faq:
   - q: ¿Dónde está exactamente Hikiniku To Come?
@@ -20,7 +20,7 @@ faq:
 
 ## Por qué todo el mundo habla de esto
 
-La escena gastronómica de Shanghai consume tendencias a gran velocidad, pero la cola frente a Hikiniku To Come se ha mantenido constante desde el día en que FUFU abrió sus puertas en Donghu Lu. El nombre se traduce aproximadamente como "la carne picada está llegando" — un guiño desenfadado a la tradición japonesa del hambāgu, hamburguesas de carne picada a la parrilla, distintas de la hamburguesa occidental pese a compartir cierto ADN.
+La escena gastronómica de Shanghai consume tendencias a gran velocidad, pero la cola frente a Hikiniku To Come se ha mantenido constante desde el día en que FUFU abrió sus puertas en Donghu Lu. El nombre se traduce aproximadamente como "la carne picada está llegando": un guiño desenfadado a la tradición japonesa del hambāgu, hamburguesas de carne picada a la parrilla, distintas de la hamburguesa occidental pese a compartir cierto ADN.
 
 Se trata de la sucursal en Shanghai de un concepto nacido en Tokio, y es el tipo de apertura que se fotografía y comparte incluso antes de que se seque la pintura del centro comercial que la rodea.
 

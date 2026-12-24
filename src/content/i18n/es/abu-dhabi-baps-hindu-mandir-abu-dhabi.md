@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: abu-dhabi-baps-hindu-mandir-abu-dhabi
-srcHash: '135a47d4d5e3'
+srcHash: '697eb0ce39e8'
 title: 'BAPS Hindu Mandir: Guía de viaje de Abu Dabi (4.5★)'
 description: 'El BAPS Hindu Mandir se encuentra junto a Al Taf Road, en Abu Mreikhah, en las afueras de la capital sobre la autopista que une Dubái con Abu Dabi. 4.5★ (8.083 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El BAPS Hindu Mandir se encuentra junto a Al Taf Road, en Abu Mreikhah, en las afueras de la capital sobre la autopista que une Dubái con Abu Dabi. Abre todos los días excepto los lunes, de 9:00 a 20:00, y es realmente una de las atracciones más visitadas del emirato, por lo que los fines de semana suelen estar concurridos durante toda la jornada. Conviene reservar entre 1,5 y 2 horas para la visita, vestir de forma modesta y contar con un control de seguridad antes de llegar al templo tallado en piedra arenisca.

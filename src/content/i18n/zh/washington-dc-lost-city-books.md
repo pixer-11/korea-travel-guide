@@ -1,9 +1,9 @@
 ---
 lang: zh
 slug: washington-dc-lost-city-books
-srcHash: 'bde7c713644c'
+srcHash: '13634ab78bcd'
 title: 迷城书店：华盛顿特区旅行指南（4.7★）
-description: 迷城书店（Lost City Books）是一家多层旧书与绝版书店，位于华盛顿特区亚当斯摩根（Adams Morgan）2467 18th St NW，每天10点开门（营业至晚上9点，周日至晚上8点）。4.7★（626条评价）——看看游客怎么说，附营业时间与实用小贴士。
+description: 迷城书店（Lost City Books）是一家多层旧书与绝版书店，位于华盛顿特区亚当斯摩根（Adams Morgan）2467 18th St NW，每天10点开门（营业至晚上9点，周日至晚上8点）。4.7★（626条评价）。看看游客怎么说，附营业时间与实用小贴士。
 quickAnswer: 迷城书店（Lost City Books）是一家多层旧书与绝版书店，位于华盛顿特区亚当斯摩根（Adams Morgan）2467 18th St NW，每天10点开门（营业至晚上9点，周日至晚上8点）。工作日全天客流都不多，周末则要避开中午12点到晚上7点这段最拥挤的时间。
 faq:
   - q: 什么时候去迷城书店最清静？

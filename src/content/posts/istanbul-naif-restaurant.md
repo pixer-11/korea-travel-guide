@@ -1,6 +1,6 @@
 ---
 title: 'Naif Restaurant: Istanbul Travel Guide'
-description: 'Naif Restaurant in Istanbul, Turkey — a new/trending spot: what it is, where it is, and how to visit.'
+description: Naif is a small, chef-driven restaurant in Karaköy, Istanbul, built around exclusively Turkish-sourced ingredients. Try the octopus orzo and the lamb shank over farmers' pasta.
 country: Turkey
 region: Istanbul
 category: hidden-gem
@@ -9,7 +9,7 @@ gallery: []
 tags:
   - istanbul
   - new & trending
-quickAnswer: Naif is a small, chef-driven restaurant in Karaköy, Istanbul, built around exclusively Turkish-sourced ingredients — try the octopus orzo and the lamb shank over farmers' pasta. It's a short walk from the Karaköy tram stop (T1 line) and the Galata Bridge; because it's a newer, in-demand opening, book ahead and confirm current hours before you go.
+quickAnswer: Naif is a small, chef-driven restaurant in Karaköy, Istanbul, built around exclusively Turkish-sourced ingredients. Try the octopus orzo and the lamb shank over farmers' pasta. It's a short walk from the Karaköy tram stop (T1 line) and the Galata Bridge; because it's a newer, in-demand opening, book ahead and confirm current hours before you go.
 faq:
   - q: How do I get to Naif Restaurant?
     a: Take the T1 tram to the Karaköy stop, or arrive by ferry at the Karaköy terminal — both put you within a few minutes' walk of the restaurant. The Tünel funicular also connects Karaköy to İstiklal Street/Beyoğlu if you're combining the visit with more of the city.

@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: ibiza-streetxo-ibiza
-srcHash: 'f9e0cd08f540'
+srcHash: '3fd91d31d85e'
 title: 스트리트엑스오 이비사(StreetXO Ibiza)
 description: 스트리트엑스오 이비사는 셰프 다비스 무뇨스(Dabiz Muñoz)가 디 언엑스펙티드 이비사 호텔(The Unexpected Ibiza Hotel) 안에 연 하이 콘셉트 스트리트 푸드 레스토랑입니다. 중앙 바와 오픈 키친을 중심으로 꾸며져 있습니다.
 quickAnswer: 스트리트엑스오 이비사(StreetXO Ibiza)는 셰프 다비스 무뇨스(Dabiz Muñoz)가 디 언엑스펙티드 이비사 호텔(The Unexpected Ibiza Hotel) 안에 선보인 하이 콘셉트 스트리트 푸드 레스토랑으로, 중앙 바와 오픈 키친을 중심으로 공간이 짜여 있습니다. 세계적인 순위에 오른 무뇨스의 디베르소(DiverXO)와 같은 계열인 스트리트엑스오 브랜드의 이비사 지점이므로, 가볍게 한 끼 때우는 곳이라기보다 연극적인 퓨전 스트리트 푸드를 즐기는 곳이라고 생각하시는 편이 좋습니다. 미리 예약하고 분위기에 맞게 차려입으시기 바랍니다. 새로 문을 연 시즌 매장은 세부 사항이 바뀔 수 있으니, 방문 전에 현재 영업시간과 예약 방침을 호텔에 직접 확인하시기 바랍니다.

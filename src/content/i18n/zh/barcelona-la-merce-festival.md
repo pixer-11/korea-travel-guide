@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: barcelona-la-merce-festival
-srcHash: '3e6c15779033'
+srcHash: '01feb8ea2766'
 title: 巴塞罗那圣梅尔塞节（La Mercè）须知
 description: 圣梅尔塞节是巴塞罗那规模最大的街头节庆，日程为2026年9月20日至24日。免费活动遍布几乎每个城区，有火焰奔跑、叠人塔、巨人偶巡游和露天音乐会。
 quickAnswer: 圣梅尔塞节是巴塞罗那规模最大的街头节庆，日程为2026年9月20日至24日。免费活动遍布几乎每个城区，有火焰奔跑（correfocs）、叠人塔（castellers）、巨人偶巡游和露天音乐会。节目单上的活动几乎全部免费，也几乎都在户外，代价是人潮十分密集。重头戏集中在圣若梅广场（Plaça Sant Jaume）和莱埃塔纳大街（Via Laietana）。

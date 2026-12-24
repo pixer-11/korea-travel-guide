@@ -1,10 +1,6 @@
 ---
 title: 'Old Parliament House: Canberra Travel Guide (4.6★)'
-description: >-
-  Old Parliament House in Parkes, Canberra, is the white 1927 building that held
-  Australia's Federal Parliament for 61 years and now houses the Museum of
-  Australian Democracy. 4.6★ (5,513 reviews) — what visitors say, hours, and
-  tips.
+description: Old Parliament House in Parkes, Canberra, is the white 1927 building that held Australia's Federal Parliament for 61 years and now houses the Museum of Australian Democracy. 4.6★ (5,513 reviews). What visitors say, hours, and tips.
 country: Australia
 region: Canberra
 category: attraction

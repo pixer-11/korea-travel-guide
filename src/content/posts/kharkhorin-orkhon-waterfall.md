@@ -1,6 +1,6 @@
 ---
 title: "Orkhon Waterfall: Kharkhorin Travel Guide (4.7★)"
-description: "Orkhon Waterfall (Ulaan Tsutgalan) is a basalt-gorge cascade in the upper Orkhon Valley, a long 4x4 drive southwest of Kharkhorin in Övörkhangai province. 4.7★ (317 reviews) — what visitors say, hours, and tips."
+description: Orkhon Waterfall (Ulaan Tsutgalan) is a basalt-gorge cascade in the upper Orkhon Valley, a long 4x4 drive southwest of Kharkhorin in Övörkhangai province. 4.7★ (317 reviews). What visitors say, hours, and tips.
 country: "Mongolia"
 region: "Kharkhorin"
 category: "attraction"

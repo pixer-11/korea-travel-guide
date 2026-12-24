@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: nuremberg-kunstvilla-nurnberg
-srcHash: '3f64d73ac870'
+srcHash: '67e1f9dc1dba'
 title: 'Kunstvilla Nürnberg: guía de viaje de Núremberg (4.5★)'
 description: Justo al sur de las murallas del casco antiguo de Núremberg, en Blumenstraße 17, el pequeño museo Kunstvilla Nürnberg reúne arte regional desde 1900 hasta hoy y organiza actividades y talleres. Con una valoración de 4.5★ (221 reseñas), aquí encontrará la opinión de los visitantes, los horarios y consejos prácticos.
 quickAnswer: Justo al sur de las murallas del casco antiguo de Núremberg, en Blumenstraße 17, se encuentra Kunstvilla Nürnberg, un pequeño museo dedicado al arte regional desde 1900 hasta nuestros días que también organiza actividades y talleres. Conviene reservar entre 1 y 1,5 horas para la visita. Actualmente cierra los lunes y los miércoles amplía su horario hasta las 8pm. Entre semana, la franja más tranquila suele ser de 6pm a 7pm, algo que solo puede aprovecharse el miércoles gracias a ese cierre más tardío.

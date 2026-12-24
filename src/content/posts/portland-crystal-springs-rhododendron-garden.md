@@ -1,9 +1,6 @@
 ---
 title: 'Crystal Springs Rhododendron Garden: Portland Travel Guide'
-description: >-
-  Crystal Springs Rhododendron Garden sits in Portland's Eastmoreland
-  neighborhood, at 5801 SE 28th Ave, and peak bloom runs mid-April through May.
-  4.8★ (2,625 reviews) — what visitors say, hours, and tips.
+description: Crystal Springs Rhododendron Garden sits in Portland's Eastmoreland neighborhood, at 5801 SE 28th Ave, and peak bloom runs mid-April through May. 4.8★ (2,625 reviews). What visitors say, hours, and tips.
 country: United States
 region: Portland
 category: attraction

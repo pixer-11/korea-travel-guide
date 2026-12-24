@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: sun-moon-lake-sun-moon-lake-national-scenic-area
-srcHash: 'b86086495339'
+srcHash: '63927c744723'
 title: 'Área Escénica Nacional del Lago del Sol y la Luna: guía de viaje (4.5★)'
 description: Para recorrer bien el Área Escénica Nacional del Lago del Sol y la Luna, en el municipio de Yuchi (condado de Nantou), conviene combinar los embarcaderos de Shuishe, Xuanguang e Ita Thao con el carril bici de la orilla y el teleférico. Con 4.5★ (10,432 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y consejos prácticos.
 quickAnswer: 'La mejor forma de conocer el Área Escénica Nacional del Lago del Sol y la Luna (Sun Moon Lake), en el municipio de Yuchi (condado de Nantou), es enlazar los embarcaderos de Shuishe, Xuanguang e Ita Thao con el carril bici que bordea el agua y con el teleférico. El lago puede recorrerse cualquier día de la semana. Otra cosa es la oficina de administración, situada en No. 599 Zhongshan Road: solo abre entre semana, de 9am a 5pm, y permanece cerrada sábados y domingos.'

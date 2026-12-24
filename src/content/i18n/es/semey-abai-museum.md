@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: semey-abai-museum
-srcHash: '5081a4738397'
+srcHash: '843b1c91c26d'
 title: 'Museo de Abái en Semey: guía de viaje (4.7★)'
 description: En Internatsionalnaya St 29, en la ciudad kazaja de Semey, el Museo de Abái recorre la vida de Abái Kunanbáyev, poeta y pensador del siglo XIX que dio forma al kazajo escrito. Con una valoración de 4.7★ (544 reseñas), aquí encontrará las opiniones de los visitantes, el horario y algunos consejos.
 quickAnswer: En Internatsionalnaya St 29, en la ciudad kazaja de Semey, el Museo de Abái recorre la vida de Abái Kunanbáyev, poeta y pensador del siglo XIX que dio forma al kazajo escrito. Actualmente abre de martes a domingo, de 10am–6pm, y cierra los lunes. Los fines de semana, la mayor afluencia se concentra entre las 11am y las 6pm, así que conviene ir entre semana o llegar a la apertura de las 10am.

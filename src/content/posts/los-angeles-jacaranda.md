@@ -1,6 +1,6 @@
 ---
 title: 'Jacaranda: Los Angeles Travel Guide'
-description: 'Jacaranda in Los Angeles, United States — a new/trending spot: what it is, where it is, and how to visit.'
+description: Jacaranda is a new seasonal restaurant on Melrose Ave in Los Angeles, currently one of the buzziest names on Resy's Hit List for September 2026.
 country: United States
 region: Los Angeles
 category: trendy

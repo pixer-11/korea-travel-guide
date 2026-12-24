@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kyoto-kiyomizu-dera
-srcHash: '76d669871d5f'
+srcHash: 'ff063a53e404'
 title: 'Kiyomizu-dera: Guía de Viaje de Kioto (4.6★)'
 description: 'Kiyomizu-dera, el templo de madera en el monte Otowa, en el distrito Higashiyama de Kioto, abre todos los días de 6 a 18 h, y llegar temprano tiene su recompensa. 4.6★ (76.308 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: Kiyomizu-dera, el templo de madera en el monte Otowa, en el distrito Higashiyama de Kioto, abre todos los días de 6 a 18 h, y llegar temprano tiene su recompensa. El momento de menos gente es entre las 7 y las 9 de la mañana, tanto en días de semana como en fines de semana; a partir de las 10 h los caminos de acceso y la terraza principal se llenan rápidamente, y así se mantiene hasta cerca de las 17 h. Calcula 90 minutos para el recinto del templo y una hora más si subes caminando por los callejones de Higashiyama.

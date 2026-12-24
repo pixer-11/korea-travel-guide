@@ -1,10 +1,6 @@
 ---
 title: 'Lee Kong Chian Natural History Museum, Singapore: Travel Guide'
-description: >-
-  The Lee Kong Chian Natural History Museum sits on the National University of
-  Singapore's Kent Ridge campus in the west of the island, so budget time for
-  the trip out from the city centre. 4.6★ (2,732 reviews) — what visitors say,
-  hours, and tips.
+description: The Lee Kong Chian Natural History Museum sits on the National University of Singapore's Kent Ridge campus in the west of the island, so budget time for the trip out from the city centre. 4.6★ (2,732 reviews). What visitors say, hours, and tips.
 country: Singapore
 region: Singapore
 category: attraction
@@ -72,28 +68,15 @@ quickAnswer: >-
   before 11am to beat the weekend crowds that build from 11am to 6pm.
 faq:
   - q: Where is the Lee Kong Chian Natural History Museum?
-    a: >-
-      On the NUS Kent Ridge campus at 2 Conservatory Drive, in the southwest of
-      the island — roughly a 30-minute journey from the city centre.
+    a: On the NUS Kent Ridge campus at 2 Conservatory Drive, in the southwest of the island, roughly a 30-minute journey from the city centre.
   - q: What's the best time to visit to avoid crowds?
-    a: >-
-      Aim for a weekday morning right at the 10am opening. Weekends get busy
-      from 11am to 6pm, so if you can only go on a Saturday or Sunday, arrive as
-      early as possible.
+    a: Aim for a weekday morning right at the 10am opening. Weekends get busy from 11am to 6pm, so if you can only go on a Saturday or Sunday, arrive as early as possible.
   - q: How do I get there without driving?
-    a: >-
-      Take the Circle Line MRT to Kent Ridge station, then use the free NUS
-      Internal Shuttle Bus (ISB) or walk about fifteen minutes uphill to the
-      campus. Paid on-campus parking is also available if driving.
+    a: Take the Circle Line MRT to Kent Ridge station, then use the free NUS Internal Shuttle Bus (ISB) or walk about fifteen minutes uphill to the campus. Paid on-campus parking is also available if driving.
   - q: How long should I spend at the museum?
-    a: >-
-      Most visitors need one and a half to two hours to see the dinosaur atrium
-      and main galleries without rushing. It's a compact museum, so it works
-      well as a half-day activity.
+    a: Most visitors need one and a half to two hours to see the dinosaur atrium and main galleries without rushing. It's a compact museum, so it works well as a half-day activity.
   - q: Is the museum open every day?
-    a: >-
-      It's closed on Mondays. Tuesday through Sunday it runs 10am to 6pm, with
-      last entry usually about an hour before closing.
+    a: It's closed on Mondays. Tuesday through Sunday it runs 10am to 6pm, with last entry usually about an hour before closing.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-02'

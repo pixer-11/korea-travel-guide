@@ -1,6 +1,6 @@
 ---
 title: 'Maritime Museum: Barra Travel Guide (4.3★)'
-description: "The Maritime Museum is at 1 Largo do Pagode da Barra, on the Barra waterfront facing A-Ma Temple. 4.3★ (249 reviews) — what visitors say, hours, and tips."
+description: The Maritime Museum is at 1 Largo do Pagode da Barra, on the Barra waterfront facing A-Ma Temple. 4.3★ (249 reviews). What visitors say, hours, and tips.
 country: "Macau"
 region: Barra
 category: "attraction"

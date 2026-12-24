@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: banff-banff-park-museum-national-historic-site
-srcHash: 'aa5c8918994f'
+srcHash: 'ba53105272c4'
 title: 밴프 공원 박물관 국립 사적지 여행 가이드
 description: 밴프 공원 박물관 국립 사적지는 밴프 시내 중심가가 강에 닿는 끝자락, 보강 다리(Bow River Bridge) 바로 옆인 91 Banff Ave에 있습니다. 평점 4.6★(리뷰 912개)를 받은 곳으로, 방문객 후기와 운영 시간, 관람 팁을 정리했습니다.
 quickAnswer: 밴프 공원 박물관 국립 사적지(Banff Park Museum National Historic Site)는 밴프 시내 91 Banff Ave에 있습니다. 중심가가 강에 닿는 끝자락, 보강 다리 바로 옆입니다. 1903년에 지은 목조 건물 안에 로키산맥 야생동물 박제가 전시된 작은 자연사 박물관으로, 한 시간 정도면 둘러볼 수 있습니다. 현재는 목요일부터 월요일까지 오전 9시 30분–오후 5시에 문을 열고 화요일과 수요일은 휴관합니다. 다만 캐나다 국립공원청(Parks Canada)이 시기별로 운영 시간을 바꾸므로 방문 전에 공식 사이트를 꼭 확인하시기 바랍니다.

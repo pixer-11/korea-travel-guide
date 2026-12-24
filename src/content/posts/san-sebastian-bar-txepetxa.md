@@ -42,34 +42,18 @@ place:
 tags:
   - san sebastian
   - San Sebastian Pintxos Bars
-quickAnswer: >-
-  Bar Txepetxa, on Arrandegi Kalea 5 in San Sebastián's Parte Vieja, is a
-  pintxos bar built around a single specialty: anchovies, served a dozen
-  different ways. Go early (1pm or 8pm) to grab counter space, order 3-4 anchovy
-  pintxos with a glass of txakoli, and expect to spend 20-30 minutes standing at
-  the bar — it's a stop on a pintxos crawl, not a sit-down meal.
+quickAnswer: 'Bar Txepetxa, on Arrandegi Kalea 5 in San Sebastián''s Parte Vieja, is a pintxos bar built around a single specialty: anchovies, served a dozen different ways. Go early (1pm or 8pm) to grab counter space, order 3-4 anchovy pintxos with a glass of txakoli, and expect to spend 20-30 minutes standing at the bar. It''s a stop on a pintxos crawl, not a sit-down meal.'
 faq:
   - q: Where exactly is Bar Txepetxa located?
-    a: >-
-      At Arrandegi Kalea 5, in the heart of San Sebastián's Parte Vieja (Old
-      Town), a short walk from Plaza de la Constitución.
+    a: At Arrandegi Kalea 5, in the heart of San Sebastián's Parte Vieja (Old Town), a short walk from Plaza de la Constitución.
   - q: What should I order?
-    a: >-
-      Anchovy pintxos are the whole point — try a mix of toppings like cream
-      cheese and seaweed, foie gras, or spider crab, paired with a glass of
-      txakoli.
+    a: Anchovy pintxos are the whole point. Try a mix of toppings like cream cheese and seaweed, foie gras, or spider crab, paired with a glass of txakoli.
   - q: How much does it cost?
-    a: >-
-      It's mid-range for the Old Town (price level 2 of 4) — not the cheapest
-      pintxos bar, but reasonable given the quality of the anchovies.
+    a: It's mid-range for the Old Town (price level 2 of 4), not the cheapest pintxos bar, but reasonable given the quality of the anchovies.
   - q: Is there seating?
-    a: >-
-      Mainly standing room at the bar; it's designed for a quick stop rather
-      than a long sit-down meal.
+    a: Mainly standing room at the bar; it's designed for a quick stop rather than a long sit-down meal.
   - q: What's the best time to visit?
-    a: >-
-      Arrive right at opening for lunch (around 1pm) or dinner (around 8pm) to
-      beat the crowds, since it fills up quickly with locals and visitors alike.
+    a: Arrive right at opening for lunch (around 1pm) or dinner (around 8pm) to beat the crowds, since it fills up quickly with locals and visitors alike.
 aiGenerated: true
 updatedDate: '2026-11-15'
 ---

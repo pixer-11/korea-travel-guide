@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: yellowknife-prince-of-wales-northern-heritage-centre
-srcHash: 'e36b99ef9059'
+srcHash: '6b86ed850f8d'
 title: '프린스 오브 웨일스 북부 유산 센터: 옐로나이프 여행 가이드'
 description: 프린스 오브 웨일스 북부 유산 센터는 노스웨스트 준주의 준주립 박물관입니다. 4.7★(리뷰 911개)를 받은 이곳의 방문객 후기와 운영 시간, 관람 팁을 정리했습니다.
 quickAnswer: 프린스 오브 웨일스 북부 유산 센터(Prince of Wales Northern Heritage Centre)는 노스웨스트 준주를 대표하는 준주립 박물관입니다. 주소는 4750 48 St이며, 프레임 호수(Frame Lake) 호숫가에 자리해 있습니다. 옐로나이프 시내에서 조금만 걸으면 닿고, 바로 옆에는 주의회 의사당이 있습니다. 관람에는 1.5–2시간 정도를 잡으면 됩니다. 월요일은 휴관하고 목요일에는 오후 8시 30분까지 문을 엽니다. 그래서 오로라를 보러 나가는 밤과 함께 일정을 짜기에는 목요일이 가장 편합니다.

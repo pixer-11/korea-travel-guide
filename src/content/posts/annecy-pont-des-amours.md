@@ -1,9 +1,6 @@
 ---
 title: 'Pont des Amours: Annecy Travel Guide (4.6★)'
-description: >-
-  Pont des Amours is a small white footbridge where the Vassé canal meets Lake
-  Annecy, framed by the Alps and the Jardins de l'Europe. 4.6★ (13,602 reviews)
-  — what visitors say, hours, and tips.
+description: Pont des Amours is a small white footbridge where the Vassé canal meets Lake Annecy, framed by the Alps and the Jardins de l'Europe. 4.6★ (13,602 reviews). What visitors say, hours, and tips.
 country: France
 region: Annecy
 category: hidden-gem
@@ -47,31 +44,18 @@ place:
 tags:
   - annecy
   - hidden gem
-quickAnswer: >-
-  Pont des Amours is a small white footbridge where the Vassé canal meets Lake
-  Annecy, framed by the Alps and the Jardins de l'Europe. It's open 24 hours and
-  free to visit — go at sunrise or after dark to actually enjoy it, since midday
-  and weekends bring heavy foot traffic. Budget 15-20 minutes, longer if you
-  linger by the water.
+quickAnswer: Pont des Amours is a small white footbridge where the Vassé canal meets Lake Annecy, framed by the Alps and the Jardins de l'Europe. It's open 24 hours and free to visit. Go at sunrise or after dark to actually enjoy it, since midday and weekends bring heavy foot traffic. Budget 15-20 minutes, longer if you linger by the water.
 faq:
   - q: Is Pont des Amours free to visit?
-    a: 'Yes — it''s a public footbridge with no entry fee, open 24 hours every day.'
+    a: Yes, it's a public footbridge with no entry fee, open 24 hours every day.
   - q: How long should I spend there?
-    a: >-
-      Most people spend 15-20 minutes crossing and taking photos; add extra time
-      if you continue into the Jardins de l'Europe or rent a paddleboat.
+    a: Most people spend 15-20 minutes crossing and taking photos; add extra time if you continue into the Jardins de l'Europe or rent a paddleboat.
   - q: When is it least crowded?
-    a: >-
-      Early morning around sunrise or after 7pm in the evening. Avoid weekend
-      midday, when it's consistently busiest.
+    a: Early morning around sunrise or after 7pm in the evening. Avoid weekend midday, when it's consistently busiest.
   - q: How do I get there from Annecy train station?
-    a: >-
-      It's about a 10-15 minute walk through the old town, following the Vassé
-      canal until it meets the lake.
+    a: It's about a 10-15 minute walk through the old town, following the Vassé canal until it meets the lake.
   - q: What's nearby worth combining with a visit?
-    a: >-
-      The Jardins de l'Europe right behind it, the old town's canals and Palais
-      de l'Isle, and paddleboat rentals along the lakeside dock.
+    a: The Jardins de l'Europe right behind it, the old town's canals and Palais de l'Isle, and paddleboat rentals along the lakeside dock.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-23'

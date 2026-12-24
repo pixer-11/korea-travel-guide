@@ -1,9 +1,6 @@
 ---
 title: 'Molo Plaza: Iloilo Travel Guide (4.5★)'
-description: >-
-  Molo Plaza is a small, marble-paved park in Iloilo City's Molo district, built
-  around a neoclassical rotunda and facing the striking twin-spired Molo Church.
-  4.5★ (1,204 reviews) — what visitors say, hours, and tips.
+description: Molo Plaza is a small, marble-paved park in Iloilo City's Molo district, built around a neoclassical rotunda and facing the striking twin-spired Molo Church. 4.5★ (1,204 reviews). What visitors say, hours, and tips.
 country: Philippines
 region: Iloilo
 category: attraction

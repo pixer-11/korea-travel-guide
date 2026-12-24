@@ -1,10 +1,6 @@
 ---
 title: 'Kom Ombo Temple: Travel Guide (4.7★)'
-description: >-
-  Kom Ombo Temple sits on a bend of the Nile at Kom Ombo, about 45km north of
-  Aswan, and it is the only major Egyptian temple built as two mirrored halves,
-  one for the crocodile god Sobek and one for the falcon god Haroeris. 4.7★
-  (6,123 reviews) — what visitors say, hours, and tips.
+description: Kom Ombo Temple sits on a bend of the Nile at Kom Ombo, about 45km north of Aswan, and it is the only major Egyptian temple built as two mirrored halves, one for the crocodile god Sobek and one for the falcon god Haroeris. 4.7★ (6,123 reviews). What visitors say, hours, and tips.
 country: Egypt
 region: Kom Ombo
 category: hidden-gem

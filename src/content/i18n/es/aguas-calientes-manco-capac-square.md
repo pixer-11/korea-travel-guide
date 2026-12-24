@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: aguas-calientes-manco-capac-square
-srcHash: 'e8680f6aca3a'
+srcHash: 'c2fce057244a'
 title: 'Plaza Manco Cápac: guía de viaje de Aguas Calientes (4.6★)'
 description: La Plaza Manco Cápac (Manco Capac Square) es la plaza principal de Aguas Calientes, cuyo nombre oficial es Machu Picchu Pueblo. Se encuentra en la Calle Collasuyo, a pocos minutos a pie de la estación de tren y de la parada de buses a Machu Picchu. Tiene una valoración de 4.6★ (4,725 reseñas). Aquí encontrará las opiniones de los visitantes, el horario y algunos consejos.
 quickAnswer: En la Calle Collasuyo se encuentra la Plaza Manco Cápac, plaza principal de Aguas Calientes (cuyo nombre oficial es Machu Picchu Pueblo). Desde la estación de tren y desde la parada de buses a Machu Picchu se llega caminando en pocos minutos. Según Google, el horario actual es de 7am–5pm. Bastan 20–30 minutos para ver la estatua y la iglesia y contemplar las montañas, aunque también puede servirle como punto de encuentro antes de subir a las ruinas.

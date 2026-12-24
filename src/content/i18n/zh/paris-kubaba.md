@@ -1,10 +1,10 @@
 ---
 lang: zh
 slug: paris-kubaba
-srcHash: '3e5241a67381'
+srcHash: '799bdc7ed14f'
 title: Kubaba 巴黎餐厅
 description: Kubaba 是由 Dalia Group 的 Benjamin Cohen 与 Julien Casbas 打造的新晋黎凡特风味餐厅，坐落在 Place du Marché Saint-Honoré 附近一间面积达 360 平方米的旧肉铺内。
-quickAnswer: Kubaba 是由 Dalia Group 的 Benjamin Cohen 与 Julien Casbas 打造的新晋黎凡特风味餐厅，坐落在第一区 Place du Marché Saint-Honoré 附近，占据一间面积达 360 平方米的旧肉铺。冲着豹纹地毯、khaïma 帐篷风的戏剧感装潢，以及诸如佐以豆蔻开心果黄油的 malka 面包、tanjia 风味小牛肉等菜品前来吧——这是 2026 年巴黎最受瞩目的开业之一，位子非常抢手，务必提前预订。前往之前请直接向餐厅确认最新营业时间及订位政策。
+quickAnswer: Kubaba 是由 Dalia Group 的 Benjamin Cohen 与 Julien Casbas 打造的新晋黎凡特风味餐厅，坐落在第一区 Place du Marché Saint-Honoré 附近，占据一间面积达 360 平方米的旧肉铺。冲着豹纹地毯、khaïma 帐篷风的戏剧感装潢，以及诸如佐以豆蔻开心果黄油的 malka 面包、tanjia 风味小牛肉等菜品前来吧。这是 2026 年巴黎最受瞩目的开业之一，位子非常抢手，务必提前预订。前往之前请直接向餐厅确认最新营业时间及订位政策。
 faq:
   - q: Kubaba 具体在什么位置？
     a: 它位于巴黎第一区，靠近 Place du Marché Saint-Honoré，占据一间旧肉铺，共分三层楼。
@@ -20,7 +20,7 @@ faq:
 
 ## 为什么要去
 
-Kubaba 正是巴黎每隔几年就会诞生的那类新开餐厅：由知名餐饮集团打造、设计感十足，把用餐变成一场舞台演出。此次操刀的是 Dalia Group 的 Benjamin Cohen 与 Julien Casbas，这对搭档此前已打造过城中数间颇具戏剧张力的餐厅，而这一次，他们大胆地融入了黎凡特风味料理与北非风情装潢。整个空间由设计师 Laleh Amir Assefi 重新构思，占据一间旧肉铺的三层楼、共 360 平方米，铺满豹纹地毯，处处点缀 khaïma 帐篷元素——这样的视觉效果，无论是用餐体验还是发朋友圈都恰到好处。
+Kubaba 正是巴黎每隔几年就会诞生的那类新开餐厅：由知名餐饮集团打造、设计感十足，把用餐变成一场舞台演出。此次操刀的是 Dalia Group 的 Benjamin Cohen 与 Julien Casbas，这对搭档此前已打造过城中数间颇具戏剧张力的餐厅，而这一次，他们大胆地融入了黎凡特风味料理与北非风情装潢。整个空间由设计师 Laleh Amir Assefi 重新构思，占据一间旧肉铺的三层楼、共 360 平方米，铺满豹纹地毯，处处点缀 khaïma 帐篷元素。这样的视觉效果，无论是用餐体验还是发朋友圈都恰到好处。
 
 全楼共设 140 个座位，规模足以撑起一整晚的社交活动，装潢又足够抢眼，使其已然跻身第一区 2026 年最受热议的餐厅开业之列。
 

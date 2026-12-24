@@ -1,9 +1,6 @@
 ---
 title: 'Punta Mesco: Cinque Terre Travel Guide (4.7★)'
-description: >-
-  Punta Mesco is the wooded headland at the western end of Monterosso al Mare in
-  the Cinque Terre. From the top you can see the coastline of all five villages.
-  4.7★ (319 reviews) — what visitors say, hours, and tips.
+description: Punta Mesco is the wooded headland at the western end of Monterosso al Mare in the Cinque Terre. From the top you can see the coastline of all five villages. 4.7★ (319 reviews). What visitors say, hours, and tips.
 country: Italy
 region: Cinque Terre
 category: hidden-gem

@@ -1,6 +1,6 @@
 ---
 title: 'Nebbia: Milan Travel Guide'
-description: 'Nebbia in Milan, Italy — a new/trending spot: what it is, where it is, and how to visit.'
+description: Nebbia is a small neo-trattoria tucked just off the Navigli canal district in Milan, a short walk from the crowds along the water.
 country: Italy
 region: Milan
 category: hidden-gem

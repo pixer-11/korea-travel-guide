@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: birmingham-lapworth-museum-of-geology
-srcHash: '955208338951'
+srcHash: '690566b06d28'
 title: 'Museo de Geología Lapworth: guía de viaje de Birmingham (4.7★)'
 description: En el edificio Aston Webb del campus de Edgbaston de la Universidad de Birmingham, a pocos minutos a pie de la estación University, se encuentra el Museo de Geología Lapworth. Con una valoración de 4.7★ (1,454 reseñas), aquí encontrará las opiniones de los visitantes, el horario y algunos consejos.
 quickAnswer: El Museo de Geología Lapworth (Lapworth Museum of Geology) ocupa parte del edificio Aston Webb, en el campus de Edgbaston de la Universidad de Birmingham, a pocos minutos a pie de la estación de tren University. Entre sus fondos destacan los fósiles silúricos de la caliza de Wenlock de Dudley, además de minerales, gemas y cristales. Para recorrerlo bastan una o dos horas. Abre de lunes a viernes de 10am a 4pm y los fines de semana de 12pm a 5pm. Toda la franja del fin de semana, de 12pm a 5pm, es el momento más tranquilo para visitarlo.

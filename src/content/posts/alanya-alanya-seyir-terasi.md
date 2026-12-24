@@ -1,6 +1,6 @@
 ---
 title: "ALANYA SEYİR TERASI: Travel Guide (4.6★)"
-description: "ALANYA SEYİR TERASI is a viewing terrace on Bektaş Caddesi in Alanya's Büyükhasbahçe neighbourhood, high on the hills behind the town. 4.6★ (321 reviews) — what visitors say, hours, and tips."
+description: ALANYA SEYİR TERASI is a viewing terrace on Bektaş Caddesi in Alanya's Büyükhasbahçe neighbourhood, high on the hills behind the town. 4.6★ (321 reviews). What visitors say, hours, and tips.
 country: "Turkey"
 region: "Alanya"
 category: "attraction"

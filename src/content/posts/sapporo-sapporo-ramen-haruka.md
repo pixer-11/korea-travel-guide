@@ -87,20 +87,20 @@ The appeal isn't decor (there isn't much) but the concentration of flavor: a por
 
 The restaurant is in Chuo Ward, Minami 5 Jonishi, 3-chome, inside the "元祖さっぽろラーメン横丁" (Ganso Sapporo Ramen Yokocho) alley — the original ramen alley, as distinct from a newer one that opened later near Sapporo Station. The nearest stop is Susukino Station on the Sapporo Municipal Subway Namboku Line; take Exit 3 and walk roughly 3-5 minutes south into the entertainment district.
 
-The alley entrance is marked by a narrow, lantern-lit lane easy to miss from the main street — look for a cluster of small illuminated signs and a covered passage rather than a storefront. If arriving from Odori Station, it's about a 10-12 minute walk south through Susukino.
+The alley entrance is marked by a narrow, lantern-lit lane easy to miss from the main street. Look for a cluster of small illuminated signs and a covered passage rather than a storefront. If arriving from Odori Station, it's about a 10-12 minute walk south through Susukino.
 
 ## What to see / eat
 
-Order the classic miso ramen first — it's the shop's reason for being and the dish the alley itself is famous for citywide. Ask for butter corn miso ramen if you want the full Hokkaido experience; the sweet corn and melting butter are regional signatures, not gimmicks. Portions are moderate, so pairing a half-order of gyoza is common practice among regulars.
+Order the classic miso ramen first. It's the shop's reason for being and the dish the alley itself is famous for citywide. Ask for butter corn miso ramen if you want the full Hokkaido experience; the sweet corn and melting butter are regional signatures, not gimmicks. Portions are moderate, so pairing a half-order of gyoza is common practice among regulars.
 
 Price level sits in the mid-range for ramen, though menu prices should be confirmed on-site since they shift year to year. Seating is limited to a single counter, so solo diners and pairs fit best; larger groups may need to split up or wait.
 
 ## When to go
 
-Lunch (11:30am-1:30pm) draws steady traffic from local office workers, but dinner is when the alley comes alive, especially after 9pm when Susukino's nightlife crowd filters through. If you want to avoid queueing, aim for an early dinner around 5:30-6pm before the after-work rush, or go late, closer to closing, when the crowd thins. Winter visits (December-February) pair especially well with ramen here — Sapporo's snow season makes a hot bowl of miso ramen feel like the whole point of the trip, and it's also peak season for the nearby Sapporo Snow Festival in early February, which fills the alley with visitors.
+Lunch (11:30am-1:30pm) draws steady traffic from local office workers, but dinner is when the alley comes alive, especially after 9pm when Susukino's nightlife crowd filters through. If you want to avoid queueing, aim for an early dinner around 5:30-6pm before the after-work rush, or go late, closer to closing, when the crowd thins. Winter visits (December-February) pair especially well with ramen here. Sapporo's snow season makes a hot bowl of miso ramen feel like the whole point of the trip, and it's also peak season for the nearby Sapporo Snow Festival in early February, which fills the alley with visitors.
 
 ## Nearby & tips
 
-Ramen Yokocho sits inside Susukino, Sapporo's largest entertainment and dining district, so pairing a bowl at Haruka with a stroll past the neon signage and izakaya rows afterward is the natural move. The Susukino ramen alley is compact — expect roughly a dozen or so competing shops packed into one narrow lane, so if there's a line at Haruka, it's worth noting the name and looping back rather than settling for a random alternative, given how much its reputation stands out from neighbors.
+Ramen Yokocho sits inside Susukino, Sapporo's largest entertainment and dining district, so pairing a bowl at Haruka with a stroll past the neon signage and izakaya rows afterward is the natural move. The Susukino ramen alley is compact. Expect roughly a dozen or so competing shops packed into one narrow lane, so if there's a line at Haruka, it's worth noting the name and looping back rather than settling for a random alternative, given how much its reputation stands out from neighbors.
 
 Cash is still commonly preferred at small counter shops like this even though card and IC-card payment has spread in recent years, so carry some yen as backup. Because seating is tight, solo travelers often have the easiest time getting a stool quickly.

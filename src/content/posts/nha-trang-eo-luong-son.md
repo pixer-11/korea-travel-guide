@@ -1,6 +1,6 @@
 ---
 title: "Đèo Lương Sơn: Nha Trang Travel Guide (4.7★)"
-description: "Đèo Lương Sơn is a coastal mountain pass on Phạm Văn Đồng road in Bắc Nha Trang. It sits roughly 30–40 minutes by motorbike north of the city's main beach. 4.7★ (979 reviews) — what visitors say, hours, and tips."
+description: Đèo Lương Sơn is a coastal mountain pass on Phạm Văn Đồng road in Bắc Nha Trang. It sits roughly 30–40 minutes by motorbike north of the city's main beach. 4.7★ (979 reviews). What visitors say, hours, and tips.
 country: "Vietnam"
 region: "Nha Trang"
 category: "attraction"

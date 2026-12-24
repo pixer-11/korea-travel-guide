@@ -1,9 +1,9 @@
 ---
 lang: ko
 slug: jakarta-erre-urrechu
-srcHash: 'fae283b23412'
+srcHash: 'c0ae970ef530'
 title: 'ERRE & URRECHU: 자카르타 맛집 탐방'
-description: 인도네시아 자카르타에 새로 문을 연 화제의 레스토랑 ERRE & URRECHU를 소개합니다 — 어떤 곳인지, 어디에 있는지, 어떻게 방문하면 되는지 알려드립니다.
+description: ERRE & URRECHU는 남자카르타 쿠닝안(Kuningan)에 위치한 그랜드 멜리아 자카르타(Gran Melia Jakarta) 안에 자리하고 있으며, 스페인 셰프 이니고 우레추(Iñigo Urrechu)의 라이브 파이어 그릴 콘셉트가 아시아에 처음 선보이는 매장입니다.
 quickAnswer: ERRE & URRECHU는 남자카르타 쿠닝안(Kuningan)에 위치한 그랜드 멜리아 자카르타(Gran Melia Jakarta) 안에 자리하고 있으며, 스페인 셰프 이니고 우레추(Iñigo Urrechu)의 라이브 파이어 그릴 콘셉트가 아시아에 처음 선보이는 매장입니다. 바스크식 아사도르(asador) 조리법과 스페인 CMV 건축사무소(CMV Architects Spain)가 설계한 유리 온실 다이닝룸을 보러 갈 만합니다. 최근에 문을 연 곳이니 방문 전 영업시간을 확인하고 미리 예약해두시기 바랍니다.
 faq:
   - q: ERRE & URRECHU는 정확히 어디에 있나요?

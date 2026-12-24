@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: lake-louise-lake-louise
-srcHash: 'e265757d4829'
+srcHash: 'd4c6988c7e51'
 title: 'Lago Louise: guía de viaje (4.6★)'
 description: En pleno Parque Nacional de Banff, el lago Louise queda 4 km cuesta arriba del pueblo de Lake Louise y a unos 45 minutos al oeste de Banff por la Highway 1. Con 4.6★ (1,215 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: En pleno Parque Nacional de Banff, el lago Louise queda 4 km cuesta arriba del pueblo de Lake Louise y a unos 45 minutos al oeste de Banff por la Highway 1. Puede visitarse a cualquier hora, las 24 horas del día. Como en verano el aparcamiento de la orilla se llena temprano, conviene llegar hacia el amanecer o reservar el autobús lanzadera de Parks Canada que sale del Park and Ride. Para recorrer la orilla bastan 1–2 horas, pero si piensa subir caminando a alguna de las casas de té, reserve casi el día entero.

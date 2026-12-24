@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bangkok-avenged-sevenfold-asia-tour-2026
-srcHash: '358c9296b23e'
+srcHash: '3ee153ad97ca'
 title: 'Gira asiática 2026 de Avenged Sevenfold: fechas, entradas y recinto (Bangkok)'
 description: Avenged Sevenfold anunció dos fechas en Bangkok, el 6 y el 7 de octubre de 2026, en el Thunder Dome de Nonthaburi. Eran sus primeros conciertos en Tailandia en once años.
 quickAnswer: La gira asiática 2026 de Avenged Sevenfold tenía programadas dos noches en Bangkok, el 6 y el 7 de octubre, en el Thunder Dome de Nonthaburi. Eran los primeros conciertos de la banda en Tailandia en once años. Las entradas se vendieron en los puntos de venta oficiales, y la otra vía eran las plataformas verificadas de reventa e intercambio. El Thunder Dome se encuentra dentro del complejo Muang Thong Thani, a unos 30-45 minutos del centro de la ciudad por carretera.

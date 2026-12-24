@@ -43,38 +43,18 @@ place:
 tags:
   - bandung
   - local restaurant
-quickAnswer: >-
-  Hummingbird Eatery & Space is a leafy, patio-filled all-day café on Jl. Progo
-  in Bandung's Citarum area, known for a menu that spans Indonesian classics,
-  Western mains, crepes, and fresh juices. With a 4.7 rating from nearly 13,000
-  reviews, it's a genuinely popular, well-visited spot — go on a weekday morning
-  or mid-afternoon to avoid the weekend crush, and expect mid-range pricing for
-  the city (price level 2).
+quickAnswer: Hummingbird Eatery & Space is a leafy, patio-filled all-day café on Jl. Progo in Bandung's Citarum area, known for a menu that spans Indonesian classics, Western mains, crepes, and fresh juices. With a 4.7 rating from nearly 13,000 reviews, it's a genuinely popular, well-visited spot. Go on a weekday morning or mid-afternoon to avoid the weekend crush, and expect mid-range pricing for the city (price level 2).
 faq:
   - q: How do I get to Hummingbird Eatery & Space without a car?
-    a: >-
-      Use Grab or Gojek (Indonesia's main ride-hailing apps) — the Citarum/Progo
-      area isn't served by rail or metro, so a short ride from Bandung Station
-      or nearby districts like Dago is the easiest option, typically 10–15
-      minutes.
+    a: Use Grab or Gojek (Indonesia's main ride-hailing apps) — the Citarum/Progo area isn't served by rail or metro, so a short ride from Bandung Station or nearby districts like Dago is the easiest option, typically 10–15 minutes.
   - q: How much does a meal cost?
-    a: >-
-      It's mid-range for Bandung (price level 2 on Google), so expect a casual
-      sit-down restaurant tab rather than street-food pricing — plan on multiple
-      courses or a shared crepe and juice for a light meal.
+    a: It's mid-range for Bandung (price level 2 on Google), so expect a casual sit-down restaurant tab rather than street-food pricing. Plan on multiple courses or a shared crepe and juice for a light meal.
   - q: What's the best time to visit to avoid crowds?
-    a: >-
-      Weekday mornings before 11 am or mid-afternoons around 2–4 pm are calmer;
-      weekend lunch and brunch hours (12–2 pm) see the heaviest crowds given its
-      popularity.
+    a: Weekday mornings before 11 am or mid-afternoons around 2–4 pm are calmer; weekend lunch and brunch hours (12–2 pm) see the heaviest crowds given its popularity.
   - q: How long should I plan to stay?
-    a: >-
-      Budget 45 minutes to over an hour — the garden patio and broad menu are
-      built for a relaxed sit-down meal rather than a quick bite.
+    a: Budget 45 minutes to over an hour. The garden patio and broad menu are built for a relaxed sit-down meal rather than a quick bite.
   - q: What should I order?
-    a: >-
-      Try one Indonesian classic like nasi goreng or rendang alongside a crepe
-      and a fresh juice to get a sense of the full menu range in one visit.
+    a: Try one Indonesian classic like nasi goreng or rendang alongside a crepe and a fresh juice to get a sense of the full menu range in one visit.
 aiGenerated: true
 updatedDate: '2026-11-26'
 ---

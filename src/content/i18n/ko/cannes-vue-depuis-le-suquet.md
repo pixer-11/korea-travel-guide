@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: cannes-vue-depuis-le-suquet
-srcHash: '9a31b1b25e77'
+srcHash: 'eb4b9f0f78ec'
 title: '르 쉬케 언덕에서 바라보는 풍경: 칸 여행 가이드'
 description: 칸의 옛 언덕 마을 르 쉬케(Le Suquet)에 오르면 라 카스트르 박물관(Musée de La Castre)과 그 옆 사각 탑 투르 뒤 쉬케(Tour du Suquet) 근처에서 칸 만(Baie de Cannes) 전체가 발아래 펼쳐지고, 라 크루아제트(La Croisette)가 물가를 따라 굽이치며, 레랭 제도(Îles de Lérins)가 바다 위에 떠 있고, 에스테렐 산군(Estérel)이 노을에 붉게 물드는 풍경을 만나게 됩니다.
 quickAnswer: 칸의 옛 언덕 마을 르 쉬케에 오르면 라 카스트르 박물관과 그 옆 사각 탑 투르 뒤 쉬케 근처에서 칸 만 전체가 발아래 펼쳐지고, 라 크루아제트가 물가를 따라 굽이치며, 레랭 제도가 바다 위에 떠 있고, 에스테렐 산군이 노을에 붉게 물드는 풍경을 만나게 됩니다. 무료이며 항구에서 걸어 올라가는 데 20~30분 정도 걸리고, 이른 아침이나 해 지기 한 시간 전이 가장 조용합니다.

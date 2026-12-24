@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: washington-dc-unconventional-diner
-srcHash: '9d4083540b65'
+srcHash: 'efd736fb8aa4'
 title: 'Unconventional Diner: dónde comer en Washington DC (4.7★)'
-description: Unconventional Diner está en la calle 9th Street NW, en Shaw, y sirve comida reconfortante de estilo elevado de 7am a 10pm todos los días. 4.7★ (9,902 reseñas) — qué dicen los visitantes, horarios y consejos.
+description: Unconventional Diner está en la calle 9th Street NW, en Shaw, y sirve comida reconfortante de estilo elevado de 7am a 10pm todos los días. 4.7★ (9,902 reseñas). Qué dicen los visitantes, horarios y consejos.
 quickAnswer: Unconventional Diner está en la calle 9th Street NW, en Shaw, y sirve comida reconfortante de estilo elevado de 7am a 10pm todos los días. Ve por los biscuits y las palomitas con grasa de tocino en el desayuno, o por el pollo frito y la hamburguesa más tarde. Las mañanas de días de semana antes de las 9am son tu mejor oportunidad de conseguir mesa sin esperar.
 faq:
   - q: ¿Necesito reservar en Unconventional Diner?
@@ -24,7 +24,7 @@ Unconventional Diner no intenta ser ni un diner grasoso ni un bistró de mantel 
 
 El local lo deja claro de inmediato: conductos de ventilación al descubierto, una larga barra con tablero de mármol, lámparas colgantes bajas sobre los reservados. Luego llega la carta con corn dogs de langosta junto a biscuits con salsa gravy. Esa tensión entre lo refinado y lo lúdico es precisamente la gracia del lugar.
 
-Con una calificación de 4.7 basada en miles de reseñas, este ya no es un rincón tranquilo de Shaw — hay que esperar una sala que suele estar animada.
+Con una calificación de 4.7 basada en miles de reseñas, este ya no es un rincón tranquilo de Shaw. Hay que esperar una sala que suele estar animada.
 
 ## Cómo llegar
 
@@ -38,7 +38,7 @@ Hay estacionamiento en la calle, pero es de pago y con alta demanda; también ha
 
 El desayuno y el brunch son la base de la reputación de este lugar. Los biscuits son hojaldrados, ligeramente dulces, y se sirven con mantequilla cultivada que se derrite en cada grieta.
 
-Pide las palomitas con grasa de tocino mientras esperas — son saladas, brillantes, y desaparecen antes de que llegue tu café. Para algo más contundente:
+Pide las palomitas con grasa de tocino mientras esperas. Son saladas, brillantes, y desaparecen antes de que llegue tu café. Para algo más contundente:
 
 - Sándwich de biscuit con pollo frito, con un toque de miel picante por encima
 - La hamburguesa, hecha a la plancha con un ligero tostado en los bordes
@@ -53,7 +53,7 @@ La cocina funciona en un solo tramo continuo, de 7am a 10pm, todos los días de 
 
 Las mañanas de días de semana antes de las 9am suelen ser más tranquilas, antes de que lleguen los oficinistas y los habituales del brunch. El brunch de fin de semana, especialmente entre las 11am y las 2pm, atrae a las multitudes más grandes y las esperas más largas.
 
-Si quieres tener el lugar casi para ti, una cena entre semana alrededor de las 5:30pm — justo después de que abren para el turno de la noche — es un buen momento. La noche avanzada, después de las 8:30pm, también se despeja bastante.
+Si quieres tener el lugar casi para ti, una cena entre semana alrededor de las 5:30pm (justo después de que abren para el turno de la noche) es un buen momento. La noche avanzada, después de las 8:30pm, también se despeja bastante.
 
 ## Cómo visitarlo como un local
 
@@ -63,7 +63,7 @@ Se aceptan reservas y vale la pena hacerlas para el brunch de fin de semana — 
 
 - Paga con tarjeta; es lo habitual aquí, aunque también aceptan efectivo
 - La propina sigue la norma usual de los restaurantes en EE. UU., alrededor del 18–20%
-- Se ordena en la mesa — esto no es servicio de mostrador a pesar del nombre "diner"
+- Se ordena en la mesa: esto no es servicio de mostrador a pesar del nombre "diner"
 - Pregunta por el sabor de biscuit del día, que cambia y no siempre aparece en la carta impresa
 
 El error más grande que cometen los visitantes es tratar este lugar como un diner de comida rápida y apurar la experiencia. La cocina atiende las mesas a un ritmo normal de restaurante, así que hay que reservar una hora, no quince minutos.

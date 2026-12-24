@@ -1,7 +1,7 @@
 ---
 lang: ja
 slug: frankfurt-bethmann-park
-srcHash: 'e74c28ebfcb6'
+srcHash: 'd78e2bdf1db3'
 title: ベートマン公園：フランクフルト観光ガイド（4.6★）
 description: ベートマン公園（Bethmannpark）は、フランクフルトの中心部がノルトエント地区とボルンハイム地区に接するあたり、Friedberger Landstraße 8にあります。評価は4.6★（口コミ5,228件）。訪れた人の声や開園時間、訪問のコツをまとめました。
 quickAnswer: ベートマン公園（Bethmannpark）は、フランクフルトの中心部がノルトエント地区とボルンハイム地区に接するあたり、Friedberger Landstraße 8にあります。柵で囲まれた3ヘクタールの公園で、いちばんの見どころは中国庭園です。池のほとりに東屋が建ち、いくつもの橋が架かっています。平日なら午前7時〜8時がもっとも静かです。週末は昼12時〜夜8時が混雑のピークなので、この時間帯は避けましょう。

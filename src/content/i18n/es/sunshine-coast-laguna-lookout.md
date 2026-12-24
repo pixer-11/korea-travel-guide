@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: sunshine-coast-laguna-lookout
-srcHash: '0877689c0f22'
+srcHash: '09bef3005516'
 title: 'Laguna Lookout: guía de viaje de la Sunshine Coast (4.6★)'
 description: En lo alto de Noosa Hill, en Noosa Heads (Sunshine Coast), se encuentra Laguna Lookout, en 5 Viewland Dr. Con una valoración de 4.6★ (1,081 reseñas), le contamos qué opinan los visitantes, cuál es su horario y algunos consejos prácticos.
 quickAnswer: En lo alto de Noosa Hill, en Noosa Heads (Sunshine Coast), se encuentra Laguna Lookout, en 5 Viewland Dr. Este mirador circular, rodeado de terreno de parque nacional, domina la costa y el río Noosa. Puede subir en coche por Viewland Drive o a pie desde Hastings Street por una cuesta empinada; calcule entre 20–40 minutos de visita. Si busca una luz rasante sobre el agua, el mejor momento es a última hora de la tarde.

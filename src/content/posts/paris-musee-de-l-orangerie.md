@@ -1,9 +1,6 @@
 ---
 title: 'Musée de l''Orangerie: Paris Travel Guide (4.6★)'
-description: >-
-  Musée de l'Orangerie sits at the western end of the Jardin des Tuileries in
-  central Paris, right by Place de la Concorde. 4.6★ (25,243 reviews) — what
-  visitors say, hours, and tips.
+description: Musée de l'Orangerie sits at the western end of the Jardin des Tuileries in central Paris, right by Place de la Concorde. 4.6★ (25,243 reviews). What visitors say, hours, and tips.
 country: France
 region: Paris
 category: attraction

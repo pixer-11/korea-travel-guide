@@ -1,10 +1,6 @@
 ---
 title: 'Oh My Gulay: Where to Eat in Baguio (4.4★)'
-description: >-
-  Oh My Gulay is a plant-heavy, art-filled restaurant on the 5th floor of 108
-  Session Road in Baguio, best reached by climbing (yes, climbing) a narrow
-  stairwell past murals and dangling sculptures. 4.4★ (1,063 reviews) — what
-  visitors say, hours, and tips.
+description: Oh My Gulay is a plant-heavy, art-filled restaurant on the 5th floor of 108 Session Road in Baguio, best reached by climbing (yes, climbing) a narrow stairwell past murals and dangling sculptures. 4.4★ (1,063 reviews). What visitors say, hours, and tips.
 country: Philippines
 region: Baguio
 category: restaurant
@@ -72,35 +68,18 @@ place:
 tags:
   - baguio
   - street food
-quickAnswer: >-
-  Oh My Gulay is a plant-heavy, art-filled restaurant on the 5th floor of 108
-  Session Road in Baguio, best reached by climbing (yes, climbing) a narrow
-  stairwell past murals and dangling sculptures. Go on a weekday between 7pm and
-  8pm for the emptiest tables, and skip Tuesdays — it's closed. It's
-  budget-friendly, vegetarian-leaning, and worth the walk up.
+quickAnswer: Oh My Gulay is a plant-heavy, art-filled restaurant on the 5th floor of 108 Session Road in Baguio, best reached by climbing (yes, climbing) a narrow stairwell past murals and dangling sculptures. Go on a weekday between 7pm and 8pm for the emptiest tables, and skip Tuesdays. It's closed. It's budget-friendly, vegetarian-leaning, and worth the walk up.
 faq:
   - q: How do I get to Oh My Gulay?
-    a: >-
-      It's on the 5th floor of 108 Session Rd in central Baguio, an easy walk
-      from Burnham Park. There's no elevator, so you'll take a stairwell
-      decorated with local art all the way up.
+    a: It's on the 5th floor of 108 Session Rd in central Baguio, an easy walk from Burnham Park. There's no elevator, so you'll take a stairwell decorated with local art all the way up.
   - q: What's the best time to visit to avoid crowds?
-    a: >-
-      Weekday evenings between 7pm and 8pm are the quietest. Weekends stay busy
-      from opening at 11am right through to closing at 8pm.
+    a: Weekday evenings between 7pm and 8pm are the quietest. Weekends stay busy from opening at 11am right through to closing at 8pm.
   - q: Is Oh My Gulay open every day?
-    a: >-
-      It's closed on Tuesdays. Monday, Wednesday, and Thursday hours are
-      11am–7pm, while Friday through Sunday it stays open until 8pm.
+    a: It's closed on Tuesdays. Monday, Wednesday, and Thursday hours are 11am–7pm, while Friday through Sunday it stays open until 8pm.
   - q: Is it expensive?
-    a: >-
-      No — it's a budget-friendly restaurant, with generous portions built for
-      sharing across a few vegetable-forward dishes.
+    a: No, it's a budget-friendly restaurant, with generous portions built for sharing across a few vegetable-forward dishes.
   - q: Is the food fully vegetarian?
-    a: >-
-      The menu is vegetarian-leaning and built around Cordillera-grown produce,
-      though it's worth confirming specific dish ingredients if you have strict
-      dietary needs.
+    a: The menu is vegetarian-leaning and built around Cordillera-grown produce, though it's worth confirming specific dish ingredients if you have strict dietary needs.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-26'

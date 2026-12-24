@@ -1,6 +1,6 @@
 ---
 title: "Aisha Bibi Mausoleum: Taraz Travel Guide (4.7★)"
-description: "Aisha Bibi Mausoleum sits in Aisha Bibi village, about 18 km west of central Taraz, and is easiest to reach by taxi. 4.7★ (1,300 reviews) — what visitors say, hours, and tips."
+description: Aisha Bibi Mausoleum sits in Aisha Bibi village, about 18 km west of central Taraz, and is easiest to reach by taxi. 4.7★ (1,300 reviews). What visitors say, hours, and tips.
 country: "Kazakhstan"
 region: "Taraz"
 category: "attraction"

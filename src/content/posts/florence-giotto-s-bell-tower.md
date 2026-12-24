@@ -1,6 +1,6 @@
 ---
 title: "Giotto's Bell Tower: Florence Travel Guide (4.8★)"
-description: "Giotto's Bell Tower stands on Piazza del Duomo in central Florence, right beside the cathedral, and its climb of 414 steps (no lift) ends on a terrace almost level with Brunelleschi's dome. 4.8★ (8,152 reviews) — what visitors say, hours, and tips."
+description: Giotto's Bell Tower stands on Piazza del Duomo in central Florence, right beside the cathedral, and its climb of 414 steps (no lift) ends on a terrace almost level with Brunelleschi's dome. 4.8★ (8,152 reviews). What visitors say, hours, and tips.
 country: "Italy"
 region: "Florence"
 category: "attraction"

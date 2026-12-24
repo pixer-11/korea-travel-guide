@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: gold-coast-best-of-all-lookout
-srcHash: 'e2d0b25369df'
+srcHash: '924cc4b73fee'
 title: 'Best of All Lookout: guía de viaje de Gold Coast (4.8★)'
 description: En el interior montañoso de Gold Coast, al final de Repeater Station Road, en el Parque Nacional Springbrook, se encuentra Best of All Lookout, a una hora o algo más en coche desde la costa. Con 4.8★ (1,456 reseñas), le contamos qué opinan los visitantes, los horarios y algunos consejos.
 quickAnswer: En el interior montañoso de Gold Coast, justo donde termina Repeater Station Road, en el Parque Nacional Springbrook, se encuentra Best of All Lookout. Desde la costa se llega en coche en una hora o algo más. Un breve paseo por la selva, de unos 600 metros entre ida y vuelta, pasa junto a centenarias hayas antárticas y desemboca en una plataforma con barandilla. Desde ella se contemplan el valle del Tweed, el Wollumbin (Mount Warning) y la costa en dirección a Byron Bay. Los fines de semana, entre las 9am y las 7pm, suele haber más gente, así que, si puede, vaya un día laborable por la mañana.

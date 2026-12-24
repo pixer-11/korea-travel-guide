@@ -1,9 +1,6 @@
 ---
 title: 'Mercato Pignasecca: Naples Travel Guide (4.4★)'
-description: >-
-  Mercato Pignasecca is Naples' oldest open-air market, tucked between the
-  Quartieri Spagnoli and Via Toledo in the Montesanto area. 4.4★ (321 reviews) —
-  what visitors say, hours, and tips.
+description: Mercato Pignasecca is Naples' oldest open-air market, tucked between the Quartieri Spagnoli and Via Toledo in the Montesanto area. 4.4★ (321 reviews). What visitors say, hours, and tips.
 country: Italy
 region: Naples
 category: hidden-gem

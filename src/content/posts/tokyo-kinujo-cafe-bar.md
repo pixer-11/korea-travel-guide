@@ -1,6 +1,6 @@
 ---
 title: 'Kinujo Cafe & Bar: Tokyo Travel Guide'
-description: 'Kinujo Cafe & Bar in Tokyo, Japan — a new/trending spot: what it is, where it is, and how to visit.'
+description: Kinujo Cafe & Bar is a new day-into-night spot in Ginza, Tokyo, opened September 2026 by haircare brand Kinujo, built around a copper-tube counter that anchors both its cafe and bar service.
 country: Japan
 region: Tokyo
 category: trendy

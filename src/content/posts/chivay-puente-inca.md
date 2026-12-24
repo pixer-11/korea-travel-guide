@@ -1,6 +1,6 @@
 ---
 title: "Puente Inca: Chivay Travel Guide (4.4★)"
-description: "Puente Inca in Chivay is an old stone bridge over the Río Colca on the edge of town, with water and canyon-wall views. Google lists it as open 24 hours. 4.4★ (158 reviews) — what visitors say, hours, and tips."
+description: Puente Inca in Chivay is an old stone bridge over the Río Colca on the edge of town, with water and canyon-wall views. Google lists it as open 24 hours. 4.4★ (158 reviews). What visitors say, hours, and tips.
 country: "Peru"
 region: "Chivay"
 category: "attraction"

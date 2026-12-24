@@ -1,6 +1,6 @@
 ---
 title: "The Three Graces: Liverpool Travel Guide (4.8★)"
-description: "The Three Graces are the Royal Liver Building, the Cunard Building and the Port of Liverpool Building, standing side by side at Pier Head on Liverpool's waterfront, a short walk from James Street Merseyrail station. 4.8★ (108 reviews) — what visitors say, hours, and tips."
+description: The Three Graces are the Royal Liver Building, the Cunard Building and the Port of Liverpool Building, standing side by side at Pier Head on Liverpool's waterfront, a short walk from James Street Merseyrail station. 4.8★ (108 reviews). What visitors say, hours, and tips.
 country: "United Kingdom"
 region: "Liverpool"
 category: "attraction"

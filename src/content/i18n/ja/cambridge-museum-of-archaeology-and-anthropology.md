@@ -1,7 +1,7 @@
 ---
 lang: ja
 slug: cambridge-museum-of-archaeology-and-anthropology
-srcHash: '38c8f0326ee8'
+srcHash: 'e74e03be24b6'
 title: ケンブリッジ考古学人類学博物館（MAA）ガイド
 description: ケンブリッジ中心部のダウニング・ストリートにある考古学人類学博物館は、グランド・アーケードやライオン・ヤードの商業施設から歩いて数分です。評価は4.7★（口コミ487件）。訪れた人の声、開館時間、見学のコツをご紹介します。
 quickAnswer: 考古学人類学博物館（Museum of Archaeology and Anthropology）は、ケンブリッジ中心部のダウニング・ストリート（Downing Street）にあります。グランド・アーケード（Grand Arcade）やライオン・ヤード（Lion Yard）の商業施設からは歩いて数分です。開館時間は火曜〜土曜が午前10時〜午後5時、日曜が午後12時〜午後5時で、月曜は休館です。見学には60〜90分を見込んでおきましょう。階段の吹き抜けにそびえるハイダ族のトーテムポールを軸に順路を組むのがおすすめです。

@@ -1,6 +1,6 @@
 ---
 title: 'Kobe City Museum: Travel Guide (4.2★)'
-description: Kobe City Museum sits in the Kyomachi district of Chuo Ward, in the old banking quarter near Sannomiya and Motomachi stations. 4.2★ (3,317 reviews) — what visitors say, hours, and tips.
+description: Kobe City Museum sits in the Kyomachi district of Chuo Ward, in the old banking quarter near Sannomiya and Motomachi stations. 4.2★ (3,317 reviews). What visitors say, hours, and tips.
 country: Japan
 region: Kobe
 category: attraction

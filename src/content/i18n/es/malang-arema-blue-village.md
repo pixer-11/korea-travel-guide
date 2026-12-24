@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: malang-arema-blue-village
-srcHash: '2b7dba360458'
+srcHash: '456df181ffda'
 title: 'Arema Blue Village: guía de viaje de Malang (4.4★)'
 description: 'En el barrio de Kiduldalem, en pleno centro de Malang, se esconde Arema Blue Village, un pequeño kampung de callejones donde cada pared, escalera y tejado luce un intenso azul cobalto en homenaje al club de fútbol local, el Arema FC. Valoración de 4.4★ (961 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En el barrio de Kiduldalem, en pleno centro de Malang, se esconde Arema Blue Village, un pequeño kampung de callejones donde cada pared, escalera y tejado luce un intenso azul cobalto en homenaje al club de fútbol local, el Arema FC. Para recorrerlo a pie bastan entre 30 y 45 minutos. Lo ideal es ir a media mañana de un día laborable, cuando los callejones están tranquilos y la luz favorece las fotos. La entrada es libre, aunque una pequeña aportación en la caja de donativos ayuda a los vecinos a mantener la pintura.

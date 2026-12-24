@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: istanbul-ateez-in-your-fantasy-world-tour
-srcHash: 'b79297b95850'
+srcHash: '8e05a0d228a7'
 title: ATEEZ「IN YOUR FANTASY」世界巡演须知（伊斯坦布尔站）
 description: ATEEZ「IN YOUR FANTASY」世界巡演原定于2026年8月16日在伊斯坦布尔举行，这是该组合官方公布的首个土耳其场次。
 quickAnswer: ATEEZ「IN YOUR FANTASY」世界巡演原定于2026年8月16日在伊斯坦布尔停留一站，这将是该组合在这座城市的首场演出。公告中并未随日期一同公布场馆、开场时间或票价档次，这些细节要靠ATEEZ官方社交媒体和KQ Entertainment的公告来发布。
@@ -11,7 +11,7 @@ faq:
   - q: 官方门票是通过什么渠道销售的？
     a: 门票通过ATEEZ方面或主办方认证渠道公布的官方票务合作平台进行销售。
   - q: ATEEZ以前在伊斯坦布尔演出过吗？
-    a: 没有——这一日期被官方宣布为该组合在这座城市的首次亮相，也是「IN YOUR FANTASY」世界巡演的一部分。
+    a: 没有，这一日期被官方宣布为该组合在这座城市的首次亮相，也是「IN YOUR FANTASY」世界巡演的一部分。
   - q: 去伊斯坦布尔看一场演唱会大概需要安排几天行程？
     a: 三到四天足以覆盖这样一趟行程：一天用于抵达，一天是演出当天（包括排队等环节），再留一到两天游览圣索菲亚大教堂、托普卡帕宫等伊斯坦布尔的主要景点。
   - q: 8月中旬伊斯坦布尔的天气如何？

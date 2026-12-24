@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: vancouver-granville-island-public-market
-srcHash: '170d786f5730'
+srcHash: '31a3f8b2f7a8'
 title: 'Mercado Público de Granville Island: guía de viaje de Vancouver'
 description: Bajo el extremo sur del puente de Granville Street, en Granville Island (Vancouver), se encuentra el Mercado Público, que actualmente abre todos los días de 9am a 6pm. Con una valoración de 4.6★ (25,377 reseñas), aquí encontrará la opinión de los visitantes, el horario y consejos prácticos.
 quickAnswer: Bajo el extremo sur del puente de Granville Street, en Granville Island (Vancouver), se encuentra el Mercado Público (Granville Island Public Market), que actualmente abre todos los días de la semana de 9am a 6pm. Lo más cómodo es llegar desde el centro en los pequeños transbordadores de False Creek. Calcule entre 1–2 horas para la visita. Al ser uno de los lugares más concurridos de la ciudad, conviene ir temprano y, si es posible, entre semana.

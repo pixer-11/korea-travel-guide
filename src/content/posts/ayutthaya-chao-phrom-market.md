@@ -1,6 +1,6 @@
 ---
 title: 'Chao Phrom Market: Ayutthaya Travel Guide (4.2★)'
-description: Chao Phrom Market sits on Thanon Uthong on the east bank of the Ayutthaya "island," a few minutes' walk from the ferry pier and the backpacker guesthouse strip. 4.2★ (4,710 reviews) — what visitors say, hours, and tips.
+description: Chao Phrom Market sits on Thanon Uthong on the east bank of the Ayutthaya "island," a few minutes' walk from the ferry pier and the backpacker guesthouse strip. 4.2★ (4,710 reviews). What visitors say, hours, and tips.
 country: Thailand
 region: Ayutthaya
 category: hidden-gem

@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: davao-museo-dabawenyo
-srcHash: '9fb5cde3e5a9'
+srcHash: 'bb5bfb19a290'
 title: 达沃 Museo Dabawenyo 博物馆游览指南（4.4★）
 description: Museo Dabawenyo 位于达沃市Poblacion区的马比尼街（Mabini Street），是一座小巧的城市博物馆，展示达沃的人、历史、艺术与文化。评分4.4★（545条评价），本文汇总游客评价、开放时间和参观建议。
 quickAnswer: Museo Dabawenyo 是达沃市Poblacion区马比尼街（Mabini Street）上的一座小型城市博物馆，介绍达沃的人、历史、艺术与文化。参观大约需要一小时左右。目前周一至周六上午9点至下午6点开放，周日闭馆。附近的圣佩德罗大教堂和人民公园步行可达，可以顺路一并游览。

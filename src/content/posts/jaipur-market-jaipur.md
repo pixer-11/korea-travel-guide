@@ -1,6 +1,6 @@
 ---
 title: "Market: Jaipur Travel Guide (4.4★)"
-description: "Market Jaipur is at D-13 Sansar Chandra Road in the Jalupura area of central Jaipur, a short ride from MI Road and the walled Pink City. 4.4★ (3,734 reviews) — what visitors say, hours, and tips."
+description: Market Jaipur is at D-13 Sansar Chandra Road in the Jalupura area of central Jaipur, a short ride from MI Road and the walled Pink City. 4.4★ (3,734 reviews). What visitors say, hours, and tips.
 country: "India"
 region: "Jaipur"
 category: "hidden-gem"

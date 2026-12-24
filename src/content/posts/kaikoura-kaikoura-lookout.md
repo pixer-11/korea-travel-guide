@@ -1,6 +1,6 @@
 ---
 title: 'Kaikoura Lookout: Travel Guide (4.7★)'
-description: Kaikoura Lookout sits at 274 Scarborough Street in South Bay, Kaikōura, on the hill above the town. 4.7★ (628 reviews) — what visitors say, hours, and tips.
+description: Kaikoura Lookout sits at 274 Scarborough Street in South Bay, Kaikōura, on the hill above the town. 4.7★ (628 reviews). What visitors say, hours, and tips.
 country: New Zealand
 region: Kaikoura
 category: attraction

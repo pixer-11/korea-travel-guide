@@ -1,10 +1,6 @@
 ---
 title: 'Amir Temur Xiyoboni: Tashkent Travel Guide (4.6★)'
-description: >-
-  Amir Temur Xiyoboni (Amir Timur Square) sits in central Tashkent where Sailgoh
-  Street, Sharaf Rashidov Street and Amir Temur Street converge, easy walking
-  distance from Amir Temur Xiyoboni metro station. 4.6★ (255 reviews) — what
-  visitors say, hours, and tips.
+description: Amir Temur Xiyoboni (Amir Timur Square) sits in central Tashkent where Sailgoh Street, Sharaf Rashidov Street and Amir Temur Street converge, easy walking distance from Amir Temur Xiyoboni metro station. 4.6★ (255 reviews). What visitors say, hours, and tips.
 country: Uzbekistan
 region: Tashkent
 category: hidden-gem

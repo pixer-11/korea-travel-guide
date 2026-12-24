@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: fremantle-south-mole-lighthouse
-srcHash: '8a7228fe80ec'
+srcHash: 'fc73bf3ae168'
 title: 弗里曼特尔南防波堤灯塔旅行指南（4.5★）
 description: 南防波堤灯塔（South Mole Lighthouse）位于弗里曼特尔港入口南侧，立在防波堤最远端。从弗里曼特尔西区的Fleet St出发，开车或步行都能抵达。评分4.5★（629条评价），这里汇总了游客评价、开放时间和实用贴士。
 quickAnswer: 南防波堤灯塔（South Mole Lighthouse）立在弗里曼特尔港入口南侧的防波堤尽头。从弗里曼特尔西区的Fleet St出发，开车或步行均可到达。周末通常中午12点至下午2点最清静。早上7点至9点、下午2点至晚上11点是防波堤上车流人流的高峰，建议避开。

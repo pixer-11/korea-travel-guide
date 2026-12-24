@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: gold-coast-cafe-gold-coast
-srcHash: 'ae0acff65987'
+srcHash: 'c2cddd665351'
 title: Cafe Gold Coast 旅行指南（4.6★）
 description: Cafe Gold Coast 位于黄金海岸布罗德沃特（Broadwater）一侧的拉布拉多（Labrador），地址为 Shop 12/300 Marine Parade，是一家木墙装潢的咖啡馆，主打早餐、三明治和汉堡。评分4.6★（640条评价），本文汇总食客评价、营业时间和实用贴士。
 quickAnswer: Cafe Gold Coast 是一家木墙装潢的咖啡馆，主打早餐、三明治和汉堡，位于黄金海岸布罗德沃特（Broadwater）一侧的拉布拉多（Labrador），地址为 Shop 12/300 Marine Parade。工作日早上5:30开门，周末早上6:00开门，每天下午2:30打烊。工作日下午1:00至2:00人最少；周末上午8:00至中午12:00是最忙的时段，最好避开。

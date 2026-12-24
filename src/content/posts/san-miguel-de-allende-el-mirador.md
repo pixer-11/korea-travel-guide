@@ -1,6 +1,6 @@
 ---
 title: "El Mirador: San Miguel de Allende Travel Guide (4.6★)"
-description: "El Mirador is the hillside lookout on Salida Real a Querétaro, above San Miguel de Allende's Zona Centro, with a view across the whole town to the pink spires of the Parroquia. 4.6★ (13,166 reviews) — what visitors say, hours, and tips."
+description: El Mirador is the hillside lookout on Salida Real a Querétaro, above San Miguel de Allende's Zona Centro, with a view across the whole town to the pink spires of the Parroquia. 4.6★ (13,166 reviews). What visitors say, hours, and tips.
 country: "Mexico"
 region: "San Miguel de Allende"
 category: "attraction"

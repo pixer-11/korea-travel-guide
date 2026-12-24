@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: purmamarca-pucara-de-tilcara
-srcHash: '34c80cc28b0a'
+srcHash: '0cfc2d707b2c'
 title: 蒂尔卡拉古堡：普尔马马卡旅行指南（4.7★）
 description: 蒂尔卡拉古堡（Pucará de Tilcara）是一座经过部分复建的前西班牙时期山顶古城，坐落在蒂尔卡拉镇边缘，位于胡胡伊省乌玛瓦卡峡谷，从普尔马马卡沿9号国道北行约25公里即到。评分4.7★（17,578条评价），本文汇总游客评价、开放时间和实用建议。
 quickAnswer: 蒂尔卡拉古堡（Pucará de Tilcara）位于胡胡伊省乌玛瓦卡峡谷（Quebrada de Humahuaca）中的蒂尔卡拉镇边缘，是一座经过部分复建的前西班牙时期山顶古城，从普尔马马卡（Purmamarca）沿9号国道（Ruta Nacional 9）北行约25公里即到。目前周二至周日上午9:00至下午6:30开放，周一闭馆。游览遗址和植物园需预留两小时左右，蒂尔卡拉主广场上的考古博物馆还要再花45分钟。

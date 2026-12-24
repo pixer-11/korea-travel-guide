@@ -1,9 +1,6 @@
 ---
 title: 'Snow Kingdom: Chennai Travel Guide (4.7★)'
-description: >-
-  Snow Kingdom is an indoor snow park on the East Coast Road in Injambakkam,
-  next to VGP Universal Kingdom, with real manmade snow, a sled slope and a
-  climbing mountain. 4.7★ (38,152 reviews) — what visitors say, hours, and tips.
+description: Snow Kingdom is an indoor snow park on the East Coast Road in Injambakkam, next to VGP Universal Kingdom, with real manmade snow, a sled slope and a climbing mountain. 4.7★ (38,152 reviews). What visitors say, hours, and tips.
 country: India
 region: Chennai
 category: hidden-gem

@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: toronto-cn-tower
-srcHash: '81b828099bf2'
+srcHash: '7b1f48a8504f'
 title: 加拿大国家电视塔（CN Tower）：多伦多旅行指南（4.6★）
 description: 加拿大国家电视塔坐落在多伦多市中心南端，地址为290 Bremner Blvd，从联合车站（Union Station）经SkyWalk有顶廊道步行片刻即到。评分4.6★（89,946条评价），本文汇总游客评价、开放时间与游览贴士。
 quickAnswer: 加拿大国家电视塔坐落在多伦多市中心南端，地址为290 Bremner Blvd，从联合车站经SkyWalk有顶廊道步行片刻即到。工作日上午9点至11点、周末上午9点至10点游客最少；周末中午12点到晚上9点则人潮拥挤。建议在官网预订分时段门票，游览时间预留90分钟到两小时。

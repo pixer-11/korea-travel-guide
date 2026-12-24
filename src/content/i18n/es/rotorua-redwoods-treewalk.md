@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: rotorua-redwoods-treewalk
-srcHash: '23350a69c9ca'
+srcHash: 'fb3de8c3cfad'
 title: 'Redwoods Treewalk: guía de viaje de Rotorua (4.6★)'
 description: A pocos minutos en coche del centro de Rotorua, en Whakarewarewa, el Redwoods Treewalk es una pasarela elevada de 28 puentes colgantes tendidos entre secuoyas de California de más de 120 años. Con una valoración de 4.6★ (14,666 reseñas), le contamos qué opinan los visitantes, los horarios y algunos consejos.
 quickAnswer: En Whakarewarewa, a pocos minutos en coche del centro de Rotorua, el Redwoods Treewalk recorre a gran altura 28 puentes colgantes tendidos entre secuoyas de California de más de 120 años. Actualmente abre de 9am a 11pm (los sábados, hasta las 11:30pm) y, al caer la noche, unos faroles iluminan el recorrido. Entre semana suele haber menos gente de 9am a 10am o de 9pm a 11pm; los fines de semana conviene evitar la franja de 10am a 8pm e ir a partir de las 8pm.

@@ -1,10 +1,6 @@
 ---
 title: 'Lantau South Country Park: Lantau Island Travel Guide (4.3★)'
-description: >-
-  Lantau South Country Park covers the mountainous southern spine of Lantau
-  Island, stretching from Mui Wo down toward Pui O, Shek Pik and Fan Lau, and
-  it's open 24 hours with no entry fee. 4.3★ (1,399 reviews) — what visitors
-  say, hours, and tips.
+description: Lantau South Country Park covers the mountainous southern spine of Lantau Island, stretching from Mui Wo down toward Pui O, Shek Pik and Fan Lau, and it's open 24 hours with no entry fee. 4.3★ (1,399 reviews). What visitors say, hours, and tips.
 country: Hong Kong
 region: Lantau Island
 category: attraction

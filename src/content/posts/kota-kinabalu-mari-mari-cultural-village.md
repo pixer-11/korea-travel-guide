@@ -47,44 +47,18 @@ place:
 tags:
   - kota kinabalu
   - top attraction
-quickAnswer: >-
-  Mari Mari Cultural Village, about 25 minutes inland from central Kota Kinabalu
-  in Inanam, is a half-day guided tour through five reconstructed ethnic
-  longhouses (Kadazan-Dusun, Bajau, Murut, Lundayu, Rungus) with fire-making,
-  tattoo, and blowpipe demos, a cooking session, and a tribal dance finale.
-  Rated 4.7 from nearly 4,000 reviews, it's the most popular way in the city to
-  get a compressed, sensory introduction to Sabah's indigenous cultures — book
-  the morning or afternoon tour slot in advance since it runs on fixed departure
-  times with hotel pickup. Budget three to four hours including transport, and
-  go in closed shoes since the village paths are dirt and wooden planks through
-  jungle terrain.
+quickAnswer: Mari Mari Cultural Village, about 25 minutes inland from central Kota Kinabalu in Inanam, is a half-day guided tour through five reconstructed ethnic longhouses (Kadazan-Dusun, Bajau, Murut, Lundayu, Rungus) with fire-making, tattoo, and blowpipe demos, a cooking session, and a tribal dance finale. Rated 4.7 from nearly 4,000 reviews, it's the most popular way in the city to get a compressed, sensory introduction to Sabah's indigenous cultures. Book the morning or afternoon tour slot in advance since it runs on fixed departure times with hotel pickup. Budget three to four hours including transport, and go in closed shoes since the village paths are dirt and wooden planks through jungle terrain.
 faq:
   - q: How do I get to Mari Mari Cultural Village from Kota Kinabalu city?
-    a: >-
-      It's about 25 minutes by road in Inanam. Almost all visitors go via a
-      booked tour that includes return hotel pickup, since public transport
-      doesn't run directly there and the final approach road is unpaved.
+    a: It's about 25 minutes by road in Inanam. Almost all visitors go via a booked tour that includes return hotel pickup, since public transport doesn't run directly there and the final approach road is unpaved.
   - q: How long does the visit take?
-    a: >-
-      Plan on three to four hours total — the guided walk-through and
-      demonstrations run around two hours, plus transport time and the closing
-      dance/meal segment.
+    a: Plan on three to four hours total. The guided walk-through and demonstrations run around two hours, plus transport time and the closing dance/meal segment.
   - q: Do I need to book in advance?
-    a: >-
-      Yes. Tours depart at fixed morning and afternoon times rather than
-      continuous walk-in entry, so reserve your slot and pickup time at least a
-      day or two ahead, especially in peak season.
+    a: Yes. Tours depart at fixed morning and afternoon times rather than continuous walk-in entry, so reserve your slot and pickup time at least a day or two ahead, especially in peak season.
   - q: What should I wear or bring?
-    a: >-
-      Closed shoes are best for the dirt paths and wooden platforms, plus light,
-      breathable clothing for the humidity. Bring small ringgit notes for
-      souvenir stalls, since card payment there is unreliable.
-  - q: 'Is the food included, and is it authentic?'
-    a: >-
-      Yes — tours typically include tasting food cooked in bamboo over open
-      fire, such as grilled chicken and glutinous rice, plus a sample of
-      traditional rice wine (lihing/tapai), all part of the standard package
-      price.
+    a: Closed shoes are best for the dirt paths and wooden platforms, plus light, breathable clothing for the humidity. Bring small ringgit notes for souvenir stalls, since card payment there is unreliable.
+  - q: Is the food included, and is it authentic?
+    a: Yes, tours typically include tasting food cooked in bamboo over open fire, such as grilled chicken and glutinous rice, plus a sample of traditional rice wine (lihing/tapai), all part of the standard package price.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-12'

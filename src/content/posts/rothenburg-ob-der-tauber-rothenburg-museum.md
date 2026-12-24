@@ -1,9 +1,6 @@
 ---
 title: 'Rothenburg Museum: Rothenburg ob der Tauber Travel Guide'
-description: >-
-  The Rothenburg Museum sits in a former Dominican convent at Klosterhof 5, a
-  few minutes' walk from the Marktplatz in Rothenburg ob der Tauber's old town.
-  4.7★ (477 reviews) — what visitors say, hours, and tips.
+description: The Rothenburg Museum sits in a former Dominican convent at Klosterhof 5, a few minutes' walk from the Marktplatz in Rothenburg ob der Tauber's old town. 4.7★ (477 reviews). What visitors say, hours, and tips.
 country: Germany
 region: Rothenburg ob der Tauber
 category: attraction

@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: wellington-otari-wilton-s-bush
-srcHash: '2e160dcb49c5'
+srcHash: '669b569008d0'
 title: 奥塔里-威尔顿丛林：惠灵顿旅行指南（4.8★）
 description: 奥塔里-威尔顿丛林（Otari-Wilton's Bush）是一座以原生森林为主体的植物园，位于惠灵顿威尔顿区150 Wilton Road。评分4.8★（1,468条评价），本文汇总游客评价、开放时间与游览建议。
 quickAnswer: 奥塔里-威尔顿丛林（Otari-Wilton's Bush）位于惠灵顿威尔顿区150 Wilton Road，是一座以原生森林为主体的植物园。从市中心开车约10分钟就能到，在这里可以看到新西兰的古老森林和成片的本土植物。建议安排1–2小时，穿一双不怕湿滑步道的鞋。出发前请先上惠灵顿市议会官网，查看最新开放情况及步道封闭信息。

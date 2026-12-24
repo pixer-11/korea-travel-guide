@@ -1,6 +1,6 @@
 ---
 title: "Category Is Books: Glasgow Travel Guide (5.0★)"
-description: "Category Is Books is an independent queer bookshop at 34 Allison Street in Govanhill, on Glasgow's Southside, a short walk from Queens Park station. 5.0★ (260 reviews) — what visitors say, hours, and tips."
+description: Category Is Books is an independent queer bookshop at 34 Allison Street in Govanhill, on Glasgow's Southside, a short walk from Queens Park station. 5.0★ (260 reviews). What visitors say, hours, and tips.
 country: "United Kingdom"
 region: "Glasgow"
 category: "hidden-gem"

@@ -1,6 +1,6 @@
 ---
 title: "Wellington Cable Car: Travel Guide (4.6★)"
-description: "The Wellington Cable Car leaves from Cable Car Lane off 280 Lambton Quay in Wellington Central and climbs to Kelburn in about five minutes. 4.6★ (7,586 reviews) — what visitors say, hours, and tips."
+description: The Wellington Cable Car leaves from Cable Car Lane off 280 Lambton Quay in Wellington Central and climbs to Kelburn in about five minutes. 4.6★ (7,586 reviews). What visitors say, hours, and tips.
 country: "New Zealand"
 region: "Wellington"
 category: "attraction"

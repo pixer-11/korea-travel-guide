@@ -1,6 +1,6 @@
 ---
 title: '403 Forbidden: Bengaluru Travel Guide'
-description: '403 Forbidden in Bengaluru, India — a new/trending spot: what it is, where it is, and how to visit.'
+description: 403 Forbidden is a stealth-themed cocktail bar in Bengaluru's Indiranagar district, the neighbourhood best known for its bar-hopping strip along 100 Feet Road and CMH Road.
 country: India
 region: Bengaluru
 category: trendy

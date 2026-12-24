@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: york-shambles-market
-srcHash: 'c568a063bddd'
+srcHash: '4c3203e783e2'
 title: 约克肉铺街市场（Shambles Market）旅行指南（4.6★）
 description: 肉铺街市场是约克市中心的一座露天市场，位于银街（Silver Street），紧挨着中世纪老街肉铺街（The Shambles）的背后。4.6★（15,083条评价），游客口碑、营业时间和实用贴士都在这里。
 quickAnswer: 肉铺街市场是约克市中心的一座露天市场，位于银街（Silver Street），就在中世纪老街肉铺街（The Shambles）的背后。市场全年无休，每天上午9点至下午5点营业，摊位上有新鲜蔬果、手工艺品、服装和街头小吃。逛一圈大约需要30到60分钟；想在摊位间走得宽松些，最好在上午9点开门前后就到。

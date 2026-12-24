@@ -1,6 +1,6 @@
 ---
 title: 'SushiSamba: Los Angeles Travel Guide'
-description: 'SushiSamba in Los Angeles, United States — a new/trending spot: what it is, where it is, and how to visit.'
+description: SushiSamba Los Angeles landed in West Hollywood in March 2026, its sprawling multi-level rooftop bringing Japanese-Peruvian-Brazilian fusion to the strip's newest reservation battleground.
 country: United States
 region: Los Angeles
 category: trendy

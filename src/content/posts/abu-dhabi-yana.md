@@ -1,6 +1,6 @@
 ---
 title: 'Yana: Abu Dhabi Travel Guide'
-description: 'Yana in Abu Dhabi, United Arab Emirates — a new/trending spot: what it is, where it is, and how to visit.'
+description: Yana is a pan-Asian-Peruvian restaurant on Saadiyat Island, Abu Dhabi, known for cobalt-and-gold interiors, a seaside setting, and dishes like ceviche and mango purée-infused hamachi crudo.
 country: United Arab Emirates
 region: Abu Dhabi
 category: trendy
@@ -17,7 +17,7 @@ tags:
 quickAnswer: Yana is a pan-Asian-Peruvian restaurant on Saadiyat Island, Abu Dhabi, known for cobalt-and-gold interiors, a seaside setting, and dishes like ceviche and mango purée-infused hamachi crudo. It's become one of the city's go-to date-night spots, so book ahead and aim for an early evening reservation before the dining room fills up. Confirm current hours and reservation details directly with the restaurant before you go, since trending venues like this can shift schedules seasonally.
 faq:
   - q: Do I need a reservation at Yana?
-    a: Yes — as a popular date-night spot, it's best to book a few days ahead, especially for weekend evenings, and reconfirm the same day since hours can shift.
+    a: Yes, as a popular date-night spot, it's best to book a few days ahead, especially for weekend evenings, and reconfirm the same day since hours can shift.
   - q: Where exactly is Yana located?
     a: On Saadiyat Island, Abu Dhabi, in the same area as Louvre Abu Dhabi and the island's public beaches and cultural district.
   - q: What should I order?
@@ -25,7 +25,7 @@ faq:
   - q: What's the best time to visit?
     a: Early evening, around sunset, lets you catch the seaside setting in daylight before the cobalt-and-gold interior takes over after dark; an early reservation also means a calmer room before the later dinner rush.
   - q: How do I get to Yana from central Abu Dhabi?
-    a: By car or taxi is easiest — the drive from downtown is typically under 30 minutes, since public transport to Saadiyat Island is limited.
+    a: By car or taxi is easiest. The drive from downtown is typically under 30 minutes, since public transport to Saadiyat Island is limited.
 aiGenerated: true
 draft: true
 ---

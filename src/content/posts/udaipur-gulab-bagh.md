@@ -1,9 +1,6 @@
 ---
 title: 'Gulab Bagh: Udaipur Travel Guide (4.4★)'
-description: >-
-  Gulab Bagh in Udaipur is a large 19th-century garden off Gulab Bagh Road,
-  walkable from the City Palace, open daily 10am to 6pm. 4.4★ (5,660 reviews) —
-  what visitors say, hours, and tips.
+description: Gulab Bagh in Udaipur is a large 19th-century garden off Gulab Bagh Road, walkable from the City Palace, open daily 10am to 6pm. 4.4★ (5,660 reviews). What visitors say, hours, and tips.
 country: India
 region: Udaipur
 category: attraction

@@ -1,6 +1,6 @@
 ---
 title: "Dulong Lookout: Sunshine Coast Travel Guide (4.6★)"
-description: "Dulong Lookout is a small roadside viewpoint on Dulong Road in Kureelpa, on the Blackall Range above Nambour in the Sunshine Coast hinterland. 4.6★ (420 reviews) — what visitors say, hours, and tips."
+description: Dulong Lookout is a small roadside viewpoint on Dulong Road in Kureelpa, on the Blackall Range above Nambour in the Sunshine Coast hinterland. 4.6★ (420 reviews). What visitors say, hours, and tips.
 country: "Australia"
 region: "Sunshine Coast"
 category: "attraction"

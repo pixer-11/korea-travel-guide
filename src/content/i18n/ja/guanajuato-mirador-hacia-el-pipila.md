@@ -1,7 +1,7 @@
 ---
 lang: ja
 slug: guanajuato-mirador-hacia-el-pipila
-srcHash: 'dfcfc37202fa'
+srcHash: 'e6b991271d24'
 title: ピピラ展望台（Mirador Hacia El Pipila）：グアナファト観光ガイド（4.7★）
 description: グアナファトのセントロ地区（Zona Centro）を見下ろす丘の中腹にあるピピラ展望台（Mirador Hacia El Pipila）。独立の英雄エル・ピピラの巨大な石像が、色とりどりの家々や教会のドームを真下に見下ろしています。評価は4.7★（876件のレビュー）。訪問者の声や営業時間、訪れる際のコツをご紹介します。
 quickAnswer: ピピラ展望台（Mirador Hacia El Pipila）は、グアナファトのセントロ地区（Zona Centro）を見下ろす丘の中腹にあります。独立の英雄エル・ピピラの巨大な石像が、色とりどりの家々や教会のドームを真下に見下ろしています。週末に比較的すいているのは午前7時〜午前9時と午後3時〜午後4時です。午前9時〜午後1時と、夜の混雑ピークにあたる午後7時〜午後8時、午後10時〜午後11時は避けたほうがよいでしょう。

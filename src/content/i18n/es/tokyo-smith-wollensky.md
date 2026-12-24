@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tokyo-smith-wollensky
-srcHash: '4c36356d8227'
+srcHash: '95652edd3811'
 title: Smith & Wollensky llega a Tokio
 description: 'Smith & Wollensky en Tokio, Japón —un local nuevo y muy comentado—: qué es, dónde está y cómo visitarlo.'
 quickAnswer: Smith & Wollensky, el legendario asador neoyorquino, ha abierto su primer local en Japón en Ginza, repartido en tres plantas, donde sirve steaks USDA Prime madurados en seco con la característica hospitalidad americana de la marca. Es un lugar de moda que conviene reservar con antelación, ideal para una cena entre semana o para un almuerzo de fin de semana más tranquilo. Reserva con tiempo y confirma el horario vigente antes de ir, ya que los detalles pueden cambiar en los primeros meses tras una apertura de esta envergadura.

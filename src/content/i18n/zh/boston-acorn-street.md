@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: boston-acorn-street
-srcHash: 'a49a4e064fe9'
+srcHash: 'fa287c081d8b'
 title: 波士顿橡子街旅行指南（4.7★）
 description: 橡子街（Acorn Street）是波士顿灯塔山上一条只有一个街区长的鹅卵石小巷，夹在西雪松街与柳树街之间。从地铁红线查尔斯/麻省总医院站出来，往山上走几步就到。4.7★（203条评价），这里汇总了游客评价、开放时间和游览建议。
 quickAnswer: 橡子街（Acorn Street）位于波士顿灯塔山（Beacon Hill），是一条只有一个街区长的鹅卵石小巷，两端分别连着西雪松街（West Cedar Street）和柳树街（Willow Street）。从地铁红线查尔斯/麻省总医院站（Charles/MGH）出来，往山上走一小段就到。想拍到没有行人的画面、赶上柔和的光线，最好清晨前往。单看这条街，15到20分钟足矣；也可以把它和灯塔山、路易斯堡广场、查尔斯街连在一起，花一两个小时慢慢逛。

@@ -1,10 +1,6 @@
 ---
 title: 'Umeda Sky Building: Osaka Travel Guide (4.4★)'
-description: >-
-  Umeda Sky Building in Osaka's Umeda district (Kita Ward) is two 40-storey
-  towers joined at the top by an observatory, with an open-air rooftop deck
-  about 10 minutes' walk from JR Osaka Station. 4.4★ (44,748 reviews) — what
-  visitors say, hours, and tips.
+description: Umeda Sky Building in Osaka's Umeda district (Kita Ward) is two 40-storey towers joined at the top by an observatory, with an open-air rooftop deck about 10 minutes' walk from JR Osaka Station. 4.4★ (44,748 reviews). What visitors say, hours, and tips.
 country: Japan
 region: Osaka
 category: attraction

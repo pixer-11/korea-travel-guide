@@ -1,10 +1,6 @@
 ---
 title: 'St. Augustine Tower: Goa Travel Guide (4.5★)'
-description: >-
-  St. Augustine Tower in Old Goa is the 46m laterite bell tower left standing
-  from an Augustinian church complex completed in 1602, on Holy Hill a short
-  walk from the Basilica of Bom Jesus. 4.5★ (4,290 reviews) — what visitors say,
-  hours, and tips.
+description: St. Augustine Tower in Old Goa is the 46m laterite bell tower left standing from an Augustinian church complex completed in 1602, on Holy Hill a short walk from the Basilica of Bom Jesus. 4.5★ (4,290 reviews). What visitors say, hours, and tips.
 country: India
 region: Goa
 category: hidden-gem

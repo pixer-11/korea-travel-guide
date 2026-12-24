@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: ho-chi-minh-city-the-view-rooftop-bar
-srcHash: 'fef82e35417b'
+srcHash: 'eb6dad3c3aa1'
 title: 'The View Rooftop Bar: guía de viaje de Ciudad Ho Chi Minh (4.6★)'
 description: En la novena planta del Duc Vuong Hotel (195 Bùi Viện), justo encima de la calle mochilera del barrio de Bến Thành (Distrito 1) de Ciudad Ho Chi Minh, se encuentra The View Rooftop Bar. Con 4.6★ y 5,213 reseñas, aquí encontrará la opinión de los visitantes, los horarios y algunos consejos.
 quickAnswer: The View Rooftop Bar ocupa la novena planta del Duc Vuong Hotel, en el 195 de Bùi Viện, justo encima de la calle mochilera del barrio de Bến Thành (Distrito 1), en Ciudad Ho Chi Minh. Los momentos más tranquilos suelen darse a diario entre las 7am y las 4pm. Si quiere una mesa junto a la barandilla, evite los fines de semana de 7pm a 11pm.

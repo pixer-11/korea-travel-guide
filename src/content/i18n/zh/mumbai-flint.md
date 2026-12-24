@@ -1,9 +1,9 @@
 ---
 lang: zh
 slug: mumbai-flint
-srcHash: '0556870bca34'
+srcHash: 'ab377a99661d'
 title: Flint：孟买旅行指南
-description: Flint 是孟买一家新兴热门餐厅——本文告诉你它是什么、坐落何处，以及该怎么去。
+description: Flint 是主厨拉胡尔·阿克卡尔（Rahul Akerkar）与杰迪普·慕克吉（Jaydeep Mukherjee）联手打造的一家以炭火烟熏为主题的全日餐厅，藏身于孟买那里曼点（Nariman Point）的 NCPA 综合体内。
 quickAnswer: Flint 是主厨拉胡尔·阿克卡尔（Rahul Akerkar）与杰迪普·慕克吉（Jaydeep Mukherjee）联手打造的一家以炭火烟熏为主题的全日餐厅，藏身于孟买那里曼点（Nariman Point）的 NCPA 综合体内。来这里，一定要试试用香辣蟹饼做底的 Flint 班尼迪克蛋，再配一杯用安巴达叶（ambada leaves）调制的 Picante 鸡尾酒。由于开业不久、热度正高，前往之前最好先确认营业时间并订好位子，如果还打算顺道看一场 NCPA 的演出，就更要提前安排。
 faq:
   - q: Flint 具体位于哪里？
@@ -13,7 +13,7 @@ faq:
   - q: 需要提前订位吗？
     a: 截至本文撰写时，餐厅的订位政策尚未完全确定。不过既然是新晋热门去处，最好还是提前打电话确认，尤其是在 NCPA 有演出的时间段前后，以免扑空。
   - q: 可以把用餐和观看 NCPA 演出结合起来吗？
-    a: 完全可以，这也是来 Flint 用餐的一大理由——它就坐落在塔塔剧院（Tata Theatre）和詹姆谢德·巴巴剧院（Jamshed Bhabha Theatre）所在的同一栋建筑内，适合作为观演前后的用餐地点。
+    a: 完全可以，这也是来 Flint 用餐的一大理由。它就坐落在塔塔剧院（Tata Theatre）和詹姆谢德·巴巴剧院（Jamshed Bhabha Theatre）所在的同一栋建筑内，适合作为观演前后的用餐地点。
   - q: 不开车该怎么过去？
     a: 最近的车站是丘吉门火车站（Churchgate），从那里打车或坐三轮摩的到 NCPA 门口很快；如果是从外地长途来，最近的长途火车枢纽则是孟买中央车站（Mumbai Central）。
 ---

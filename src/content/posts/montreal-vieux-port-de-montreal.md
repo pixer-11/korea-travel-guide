@@ -1,9 +1,6 @@
 ---
 title: 'Vieux-Port de Montréal: Montreal Travel Guide (4.7★)'
-description: >-
-  Vieux-Port de Montréal is the riverfront strip along Rue de la Commune in Old
-  Montreal, about 2 km of quays, promenades and attractions on the St. Lawrence.
-  4.7★ (53,366 reviews) — what visitors say, hours, and tips.
+description: Vieux-Port de Montréal is the riverfront strip along Rue de la Commune in Old Montreal, about 2 km of quays, promenades and attractions on the St. Lawrence. 4.7★ (53,366 reviews). What visitors say, hours, and tips.
 country: Canada
 region: Montreal
 category: attraction

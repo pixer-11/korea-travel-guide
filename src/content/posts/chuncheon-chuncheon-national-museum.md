@@ -1,9 +1,6 @@
 ---
 title: 'Chuncheon National Museum: Travel Guide (4.5★)'
-description: >-
-  Chuncheon National Museum, on Useok-ro in Chuncheon's Geunhwa-dong area, is a
-  free, well-regarded regional museum covering Gangwon-do's prehistoric to
-  Joseon-era history. 4.5★ (1,603 reviews) — what visitors say, hours, and tips.
+description: Chuncheon National Museum, on Useok-ro in Chuncheon's Geunhwa-dong area, is a free, well-regarded regional museum covering Gangwon-do's prehistoric to Joseon-era history. 4.5★ (1,603 reviews). What visitors say, hours, and tips.
 country: South Korea
 region: Chuncheon
 category: attraction

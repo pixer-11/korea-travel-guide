@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: iloilo-nelly-garden-mansion
-srcHash: '45da1fa8d5d2'
+srcHash: 'ac8df1a87009'
 title: 内莉花园宅邸：伊洛伊洛旅行指南（4.2★）
 description: 内莉花园宅邸是伊洛伊洛市哈罗区E. Lopez街上的一座布杂艺术风格宅第，1928年为政治家唐·维森特·洛佩斯而建，周一至周五上午9点至下午4点开放参观。评分4.2★（204条评价）。本文汇总游客评价、开放时间和实用贴士。
 quickAnswer: 内莉花园宅邸（Nelly Garden Mansion）位于伊洛伊洛市（Iloilo City）哈罗区（Jaro）的E. Lopez街（E. Lopez Street）。这座布杂艺术风格的宅第建于1928年，主人是政治家唐·维森特·洛佩斯（Don Vicente Lopez），周一至周五上午9点至下午4点接待参观。周六、周日闭馆，请安排在工作日前往，出发前务必先确认导览。参观约需一小时，结束后可以步行去哈罗广场，看看哈罗大教堂和钟楼。

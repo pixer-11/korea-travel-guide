@@ -1,10 +1,6 @@
 ---
 title: 'The Cardiff Market: Travel Guide (4.5★)'
-description: >-
-  The Cardiff Market is the covered Victorian market in Cardiff city centre,
-  running between St Mary Street and Trinity Street, about a five-minute walk
-  from Cardiff Castle. 4.5★ (6,678 reviews) — what visitors say, hours, and
-  tips.
+description: The Cardiff Market is the covered Victorian market in Cardiff city centre, running between St Mary Street and Trinity Street, about a five-minute walk from Cardiff Castle. 4.5★ (6,678 reviews). What visitors say, hours, and tips.
 country: United Kingdom
 region: Cardiff
 category: hidden-gem

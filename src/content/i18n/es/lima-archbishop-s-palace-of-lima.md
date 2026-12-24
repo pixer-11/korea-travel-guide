@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: lima-archbishop-s-palace-of-lima
-srcHash: '5b2671e9836d'
+srcHash: '706efdc73c76'
 title: 'Palacio Arzobispal de Lima: guía de viaje (4.6★)'
 description: Junto a la Catedral, en plena Plaza Mayor del Centro Histórico de Lima, se levanta el Palacio Arzobispal, con entrada principal por el Jirón Carabaya. Con una valoración de 4.6★ (383 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: Junto a la Catedral, en plena Plaza Mayor del Centro Histórico de Lima, se levanta el Palacio Arzobispal, cuya entrada principal da al Jirón Carabaya. Este palacio de estilo barroco alberga la sede del Arzobispado de Lima y abre al público varias salas de museo. La mayoría de los visitantes dedica entre 45 y 60 minutos a recorrerlo, y recibe mucha menos afluencia que la vecina Catedral. Como los horarios no están confirmados, conviene consultarlos antes de ir.

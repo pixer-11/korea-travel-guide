@@ -1,9 +1,6 @@
 ---
 title: 'Berlin Cathedral: Travel Guide (4.6★)'
-description: >-
-  Berlin Cathedral (Berliner Dom) stands on Museum Island in Berlin-Mitte, on
-  the Lustgarten next to the U5 Museumsinsel station. 4.6★ (47,952 reviews) —
-  what visitors say, hours, and tips.
+description: Berlin Cathedral (Berliner Dom) stands on Museum Island in Berlin-Mitte, on the Lustgarten next to the U5 Museumsinsel station. 4.6★ (47,952 reviews). What visitors say, hours, and tips.
 country: Germany
 region: Berlin
 category: attraction

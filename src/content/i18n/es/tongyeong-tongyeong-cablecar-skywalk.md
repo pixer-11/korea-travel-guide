@@ -32,7 +32,7 @@ Quienes viajen en coche pueden usar el estacionamiento del lugar, que se llena r
 
 ## Qué ver y hacer
 
-El teleférico en sí es el más largo de su tipo en Corea, con un recorrido de más de 1.9 km que asciende hasta cerca de la cima de 461 metros del monte Mireuksan en unos 10 minutos. Las cabinas circulan de forma continua, así que el tiempo de espera varía según la afluencia de gente y no sigue un horario fijo — conviene llegar temprano los fines de semana para evitar largas colas.
+El teleférico en sí es el más largo de su tipo en Corea, con un recorrido de más de 1.9 km que asciende hasta cerca de la cima de 461 metros del monte Mireuksan en unos 10 minutos. Las cabinas circulan de forma continua, así que el tiempo de espera varía según la afluencia de gente y no sigue un horario fijo. Conviene llegar temprano los fines de semana para evitar largas colas.
 
 En la estación superior, un breve sendero cuesta arriba (de 10 a 15 minutos, con tramos de escalones) conduce a la zona de la cima donde se encuentra el Skywalk. El Skywalk es una plataforma de suelo de cristal en forma de herradura, en voladizo sobre la cresta de la montaña, que permite a los visitantes mirar directamente hacia abajo a través de un cristal reforzado mientras contemplan la vista del Puerto de Tongyeong, la isla de Hansan (Hansan Island) y las islas del Parque Nacional Marino Hallyeohaesang.
 
@@ -42,7 +42,7 @@ Además del Skywalk, la zona de la cima cuenta con miradores adicionales y una p
 
 ## Cuándo ir
 
-La primavera (abril–mayo) y el otoño (octubre–noviembre) ofrecen los cielos más despejados y el clima más agradable para caminar. Las salidas temprano por la mañana (justo después de la apertura) o las últimas horas antes del cierre suelen tener menos multitudes y la mejor luz para fotos — el atardecer desde la cima, con el puerto iluminándose abajo, es un momento especialmente destacado en los meses más cálidos.
+La primavera (abril–mayo) y el otoño (octubre–noviembre) ofrecen los cielos más despejados y el clima más agradable para caminar. Las salidas temprano por la mañana (justo después de la apertura) o las últimas horas antes del cierre suelen tener menos multitudes y la mejor luz para fotos. El atardecer desde la cima, con el puerto iluminándose abajo, es un momento especialmente destacado en los meses más cálidos.
 
 El verano trae neblina y mayor humedad que puede reducir las vistas a larga distancia, mientras que el invierno ofrece un aire nítido y despejado, pero condiciones más frías y ventosas en la cima y la plataforma del Skywalk, ambas expuestas. Conviene revisar los horarios de operación y posibles cierres por clima (el teleférico a veces suspende su funcionamiento con vientos fuertes) antes de ir, ya que los horarios pueden cambiar según la temporada.
 
@@ -52,4 +52,4 @@ Calcula entre 2 y 3 horas en total: unos 20 minutos de trayecto en cada sentido 
 
 Normalmente se requieren cubrezapatos para caminar sobre la superficie de cristal del Skywalk, y es posible que no haya casilleros o guardaequipaje en la cima, así que conviene viajar ligero.
 
-Después de bajar, vale la pena combinar la visita al teleférico con el centro de Tongyeong — el Pueblo Mural de Dongpirang (Dongpirang Mural Village) y el Mercado Jungang (Jungang Market), conocido por sus mariscos frescos y el chungmu gimbap típico de la zona, están a poca distancia en coche, lo que permite armar un itinerario fácil de medio día o de un día completo que combine las vistas de montaña con un vistazo a la cultura portuaria y pesquera de la ciudad.
+Después de bajar, vale la pena combinar la visita al teleférico con el centro de Tongyeong. El Pueblo Mural de Dongpirang (Dongpirang Mural Village) y el Mercado Jungang (Jungang Market), conocido por sus mariscos frescos y el chungmu gimbap típico de la zona, están a poca distancia en coche, lo que permite armar un itinerario fácil de medio día o de un día completo que combine las vistas de montaña con un vistazo a la cultura portuaria y pesquera de la ciudad.

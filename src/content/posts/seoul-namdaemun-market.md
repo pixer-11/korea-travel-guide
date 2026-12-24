@@ -1,6 +1,6 @@
 ---
 title: "Namdaemun Market: Seoul Travel Guide (4.2★)"
-description: "Namdaemun Market in Jung District, central Seoul, is the city's oldest and largest traditional market, open daily 9am to 5pm except Sundays. 4.2★ (28,364 reviews) — what visitors say, hours, and tips."
+description: Namdaemun Market in Jung District, central Seoul, is the city's oldest and largest traditional market, open daily 9am to 5pm except Sundays. 4.2★ (28,364 reviews). What visitors say, hours, and tips.
 country: "South Korea"
 region: "Seoul"
 category: "hidden-gem"

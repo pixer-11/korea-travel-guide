@@ -31,43 +31,18 @@ place:
 tags:
   - seoul
   - new & trending
-quickAnswer: >-
-  Dallas Pizza is a reservation-only pizzeria tucked down a narrow alley beside
-  an active metal workshop in Mullae-dong, Seoul's old industrial district
-  that's now a magnet for artists and small creative businesses. Book ahead —
-  walk-ins are unreliable given demand — and confirm current hours before you
-  go, since the spot is new and details can shift. Pair the visit with a wander
-  through Mullae Art Village's mural-covered workshops for the full neighborhood
-  experience.
+quickAnswer: Dallas Pizza is a reservation-only pizzeria tucked down a narrow alley beside an active metal workshop in Mullae-dong, Seoul's old industrial district that's now a magnet for artists and small creative businesses. Book ahead (walk-ins are unreliable given demand) and confirm current hours before you go, since the spot is new and details can shift. Pair the visit with a wander through Mullae Art Village's mural-covered workshops for the full neighborhood experience.
 faq:
   - q: Do I need a reservation for Dallas Pizza?
-    a: >-
-      Yes — it operates as reservation-only, and given its buzz as one of
-      Mullae-dong's most talked-about openings, walk-ins are unreliable. Book
-      via the restaurant's own channel (likely Naver or Instagram) as far ahead
-      as possible.
+    a: Yes, it operates as reservation-only, and given its buzz as one of Mullae-dong's most talked-about openings, walk-ins are unreliable. Book via the restaurant's own channel (likely Naver or Instagram) as far ahead as possible.
   - q: How do I get to Dallas Pizza?
-    a: >-
-      Take Seoul Subway Line 2 to Mullae Station, then walk into the Mullae-dong
-      workshop district. The pizzeria sits down a narrow alley next to an active
-      metal workshop, so use Naver Map or Kakao Map for the final approach
-      rather than relying on street signage.
+    a: Take Seoul Subway Line 2 to Mullae Station, then walk into the Mullae-dong workshop district. The pizzeria sits down a narrow alley next to an active metal workshop, so use Naver Map or Kakao Map for the final approach rather than relying on street signage.
   - q: What should I expect to pay?
-    a: >-
-      Exact prices aren't published or stable enough to quote reliably — confirm
-      current menu and pricing through the restaurant's booking page or by
-      contacting them directly before your visit.
+    a: Exact prices aren't published or stable enough to quote reliably. Confirm current menu and pricing through the restaurant's booking page or by contacting them directly before your visit.
   - q: What else is worth doing nearby?
-    a: >-
-      Combine your meal with a walk through Mullae Art Village, the surrounding
-      cluster of artist studios, murals, and galleries built into former
-      metalworking spaces — it's the neighborhood context that makes Dallas
-      Pizza's setting make sense.
+    a: Combine your meal with a walk through Mullae Art Village, the surrounding cluster of artist studios, murals, and galleries built into former metalworking spaces. It's the neighborhood context that makes Dallas Pizza's setting make sense.
   - q: What's the best time to visit?
-    a: >-
-      Weekday early-evening reservations are generally easier to secure than
-      weekend slots, and visiting in late afternoon lets you see the workshop
-      district at its most atmospheric before dinner service gets busy.
+    a: Weekday early-evening reservations are generally easier to secure than weekend slots, and visiting in late afternoon lets you see the workshop district at its most atmospheric before dinner service gets busy.
 aiGenerated: true
 draft: false
 photoless: true

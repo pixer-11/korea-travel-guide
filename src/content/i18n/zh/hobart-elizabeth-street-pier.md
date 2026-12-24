@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: hobart-elizabeth-street-pier
-srcHash: 'a1ca10f55c1f'
+srcHash: '23bb15161390'
 title: 霍巴特伊丽莎白街码头旅行指南（4.5★）
 description: 伊丽莎白街码头位于霍巴特沙利文湾滨水区的富兰克林码头，评分4.5★（421条评价）。本文汇总游客评价、营业时间和实用贴士。
 quickAnswer: 伊丽莎白街码头（Elizabeth Street Pier）位于霍巴特沙利文湾（Sullivans Cove）滨水区的富兰克林码头（Franklin Wharf）。码头上是一栋狭长的建筑，底层是临水的餐厅和酒吧，楼上是住宿。从这里步行几分钟，就能到宪法码头、布鲁克街码头和萨拉曼卡广场。吃顿饭再沿码头走走，留出一小时左右就够了。各家店的营业时间不一样，出发前最好先查清楚。

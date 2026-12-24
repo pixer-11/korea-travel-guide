@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: florence-museo-nazionale-del-bargello
-srcHash: 'c02010227900'
+srcHash: 'bc43b11bb604'
 title: 巴杰罗国家博物馆：佛罗伦萨旅行指南（4.7★）
 description: 巴杰罗国家博物馆位于佛罗伦萨市中心的普罗孔索洛街（Via del Proconsolo），步行几分钟即可到达领主广场和圣母百花大教堂。评分4.7★（9,359条评价），本文汇总游客口碑、开放时间与参观建议。
 quickAnswer: 巴杰罗国家博物馆（Museo Nazionale del Bargello）位于佛罗伦萨市中心的普罗孔索洛街（Via del Proconsolo），距领主广场和圣母百花大教堂都只有几分钟步行路程。这座建于13世纪的宫殿收藏着全城最精彩的文艺复兴雕塑，米开朗基罗和多纳泰罗的作品都在其中。目前开放时间为周二至周日上午8:15至下午6:50，周一闭馆。周末上午10点至下午6点通常人最多，建议开门时就到，或者改在工作日前往。参观时间约需两小时。

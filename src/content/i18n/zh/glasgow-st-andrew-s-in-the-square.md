@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: glasgow-st-andrew-s-in-the-square
-srcHash: '4220cf12c2fa'
+srcHash: '2b0722f36e9e'
 title: 格拉斯哥广场圣安德鲁教堂旅行指南（4.6★）
 description: 广场圣安德鲁教堂（St Andrew's in the Square）位于格拉斯哥商人城，是一座修复后的18世纪教堂，从格拉斯哥十字步行几分钟即到。评分4.6★（266条评价），本文汇总游客评价、开放时间与实用建议。
 quickAnswer: 广场圣安德鲁教堂（St Andrew's in the Square）是一座经过修复的18世纪教堂，坐落在格拉斯哥商人城（Merchant City），从格拉斯哥十字（Glasgow Cross）步行几分钟就能到。如今这里已改作文化中心，经常举办音乐会、凯利舞会（ceilidh）和婚礼。目前的开放时间为周一至周五10:00–16:00，周末闭馆。想进去参观，最好安排在工作日白天；想听听这座大厅真正派上用场时的声音，就提前预订一场售票活动。

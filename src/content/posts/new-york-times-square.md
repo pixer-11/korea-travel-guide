@@ -1,10 +1,6 @@
 ---
 title: 'Times Square: New York Travel Guide (4.7★)'
-description: >-
-  Times Square is the neon-lit crossroads of Broadway and Seventh Avenue at
-  42nd–47th Streets in Manhattan's Theater District — come for the sheer sensory
-  overload of the screens, not for a quiet stroll. 4.7★ (248,068 reviews) — what
-  visitors say, hours, and tips.
+description: Times Square is the neon-lit crossroads of Broadway and Seventh Avenue at 42nd–47th Streets in Manhattan's Theater District. Come for the sheer sensory overload of the screens, not for a quiet stroll. 4.7★ (248,068 reviews). What visitors say, hours, and tips.
 country: United States
 region: New York
 category: attraction
@@ -64,39 +60,18 @@ place:
 tags:
   - new york
   - Times Square
-quickAnswer: >-
-  Times Square is the neon-lit crossroads of Broadway and Seventh Avenue at
-  42nd–47th Streets in Manhattan's Theater District — come for the sheer sensory
-  overload of the screens, not for a quiet stroll. It's one of the most visited
-  plazas on earth, so go between 7am and 10am if you want to actually see the
-  pavement; by 1pm on weekends it's shoulder-to-shoulder and stays that way past
-  11pm.
+quickAnswer: Times Square is the neon-lit crossroads of Broadway and Seventh Avenue at 42nd–47th Streets in Manhattan's Theater District. Come for the sheer sensory overload of the screens, not for a quiet stroll. It's one of the most visited plazas on earth, so go between 7am and 10am if you want to actually see the pavement; by 1pm on weekends it's shoulder-to-shoulder and stays that way past 11pm.
 faq:
   - q: What is the quietest time to visit Times Square?
-    a: >-
-      Both on weekdays and weekends, 7am–10am is the calmest window, before tour
-      groups and crowds build up. Weekend afternoons and evenings (1pm–11pm) are
-      the busiest and worth avoiding if you want breathing room.
+    a: Both on weekdays and weekends, 7am–10am is the calmest window, before tour groups and crowds build up. Weekend afternoons and evenings (1pm–11pm) are the busiest and worth avoiding if you want breathing room.
   - q: How do I get to Times Square by subway?
-    a: >-
-      Take the 1, 2, 3, 7, N, Q, R, W, or S train to the Times Sq–42nd St
-      station, which exits directly onto 42nd Street and Broadway.
+    a: Take the 1, 2, 3, 7, N, Q, R, W, or S train to the Times Sq–42nd St station, which exits directly onto 42nd Street and Broadway.
   - q: How long should I spend at Times Square?
-    a: >-
-      An hour is enough to take in the plaza and screens; budget 2–3 hours if
-      you also want to browse the flagship stores, catch street performers, or
-      walk into the surrounding Theater District.
+    a: An hour is enough to take in the plaza and screens; budget 2–3 hours if you also want to browse the flagship stores, catch street performers, or walk into the surrounding Theater District.
   - q: Is Times Square worth visiting if it's so crowded?
-    a: >-
-      Yes — it's genuinely one of the most-reviewed attractions in the country
-      and the visual scale of the screens is hard to replicate elsewhere. Just
-      time your visit for early morning or late evening to avoid the worst of
-      the crowds.
+    a: Yes, it's genuinely one of the most-reviewed attractions in the country and the visual scale of the screens is hard to replicate elsewhere. Just time your visit for early morning or late evening to avoid the worst of the crowds.
   - q: What else is near Times Square?
-    a: >-
-      Broadway theaters line the blocks to the north, Bryant Park is about six
-      blocks south, and Grand Central Terminal is reachable directly via the
-      shuttle train from the same station.
+    a: Broadway theaters line the blocks to the north, Bryant Park is about six blocks south, and Grand Central Terminal is reachable directly via the shuttle train from the same station.
 aiGenerated: true
 draft: false
 updatedDate: '2026-09-25'

@@ -1,6 +1,6 @@
 ---
 title: "Museo Nazionale del Bargello: Florence Travel Guide (4.7★)"
-description: "Museo Nazionale del Bargello stands on Via del Proconsolo in central Florence, a few minutes' walk from Piazza della Signoria and the Duomo. 4.7★ (9,359 reviews) — what visitors say, hours, and tips."
+description: Museo Nazionale del Bargello stands on Via del Proconsolo in central Florence, a few minutes' walk from Piazza della Signoria and the Duomo. 4.7★ (9,359 reviews). What visitors say, hours, and tips.
 country: "Italy"
 region: "Florence"
 category: "attraction"

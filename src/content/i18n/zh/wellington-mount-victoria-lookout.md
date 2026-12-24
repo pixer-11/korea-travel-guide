@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: wellington-mount-victoria-lookout
-srcHash: 'ed4b1e10e0aa'
+srcHash: '7ddfb8b04991'
 title: 维多利亚山观景台：惠灵顿旅行指南（4.7★）
 description: 维多利亚山观景台位于惠灵顿哈泰泰（Hataitai）的Lookout Road尽头。站上山顶平台，城市、海港和机场跑道尽收眼底。4.7★（6,450条评价）：游客评价、开放时间与游览贴士。
 quickAnswer: 维多利亚山观景台位于惠灵顿哈泰泰（Hataitai）的Lookout Road尽头。站上山顶平台环顾一圈，城市、海港和机场跑道都能看到。无论哪一天，早上7点至8点和晚上10点至11点人最少。周末上午9点至晚上10点停车场车位紧张，栏杆边也挤满了人，最好避开这个时段。

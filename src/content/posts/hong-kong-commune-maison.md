@@ -1,6 +1,6 @@
 ---
 title: 'Commune Maison: Hong Kong Travel Guide'
-description: 'Commune Maison in Hong Kong, China — a new/trending spot: what it is, where it is, and how to visit.'
+description: Commune Maison is a mainland Chinese all-day dining-and-bar import that just landed in Causeway Bay, taking a street-facing corner of Lee Garden Three.
 country: Hong Kong
 region: Hong Kong
 category: trendy

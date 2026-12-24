@@ -1,9 +1,6 @@
 ---
 title: 'Toqi Zargaron: Bukhara Travel Guide (4.6★)'
-description: >-
-  Toqi Zargaron, the "Dome of the Jewelers," is one of Bukhara's four surviving
-  domed trading arcades, tucked into the old city's covered bazaar circuit. 4.6★
-  (186 reviews) — what visitors say, hours, and tips.
+description: Toqi Zargaron, the "Dome of the Jewelers," is one of Bukhara's four surviving domed trading arcades, tucked into the old city's covered bazaar circuit. 4.6★ (186 reviews). What visitors say, hours, and tips.
 country: Uzbekistan
 region: Bukhara
 category: hidden-gem
@@ -61,13 +58,7 @@ place:
 tags:
   - bukhara
   - Toqi Zargaron Trading Dome
-quickAnswer: >-
-  Toqi Zargaron, the "Dome of the Jewelers," is one of Bukhara's four surviving
-  domed trading arcades, tucked into the old city's covered bazaar circuit. It's
-  open around the clock, but the real reward is going early — weekdays 8–9am or
-  weekends 8–11am — before the tour groups and jewelry stalls fully wake up.
-  Give it 15-20 minutes on its own, then let it pull you toward the nearby
-  Lyabi-Hauz and Kalyan Minaret.
+quickAnswer: Toqi Zargaron, the "Dome of the Jewelers," is one of Bukhara's four surviving domed trading arcades, tucked into the old city's covered bazaar circuit. It's open around the clock, but the real reward is going early (weekdays 8–9am or weekends 8–11am) before the tour groups and jewelry stalls fully wake up. Give it 15-20 minutes on its own, then let it pull you toward the nearby Lyabi-Hauz and Kalyan Minaret.
 faq:
   - q: How do I get to Toqi Zargaron?
     a: >-

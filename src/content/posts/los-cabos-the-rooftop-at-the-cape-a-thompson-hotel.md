@@ -1,6 +1,6 @@
 ---
 title: "The Rooftop at The Cape, a Thompson Hotel: Los Cabos Travel Guide"
-description: "The Rooftop at The Cape, a Thompson Hotel, is an evening-only rooftop restaurant and bar at Km 5 of the Tourist Corridor, a short drive east of central Cabo San Lucas. 4.5★ (206 reviews) — what visitors say, hours, and tips."
+description: The Rooftop at The Cape, a Thompson Hotel, is an evening-only rooftop restaurant and bar at Km 5 of the Tourist Corridor, a short drive east of central Cabo San Lucas. 4.5★ (206 reviews). What visitors say, hours, and tips.
 country: "Mexico"
 region: "Los Cabos"
 category: "attraction"

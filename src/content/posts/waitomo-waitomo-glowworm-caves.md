@@ -1,6 +1,6 @@
 ---
 title: "Waitomo Glowworm Caves: Travel Guide (4.5★)"
-description: "Waitomo Glowworm Caves are at 39 Waitomo Village Road in Waitomo village, roughly a three-hour drive south of Auckland. 4.5★ (13,766 reviews) — what visitors say, hours, and tips."
+description: Waitomo Glowworm Caves are at 39 Waitomo Village Road in Waitomo village, roughly a three-hour drive south of Auckland. 4.5★ (13,766 reviews). What visitors say, hours, and tips.
 country: "New Zealand"
 region: "Waitomo"
 category: "attraction"

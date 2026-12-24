@@ -1,9 +1,6 @@
 ---
 title: 'Puerto Princesa Subterranean River National Park: Palawan Travel Guide'
-description: >-
-  Book your Puerto Princesa Underground River tour through an accredited
-  operator or the Puerto Princesa tourism office before you go — same-day
-  permits are capped and often sell out.
+description: Book your Puerto Princesa Underground River tour through an accredited operator or the Puerto Princesa tourism office before you go. Same-day permits are capped and often sell out.
 country: Philippines
 region: Palawan
 category: attraction
@@ -36,41 +33,18 @@ place:
 tags:
   - palawan
   - top attraction
-quickAnswer: >-
-  Book your Puerto Princesa Underground River tour through an accredited
-  operator or the Puerto Princesa tourism office before you go — same-day
-  permits are capped and often sell out. Arrive at Sabang wharf as early as your
-  permit allows (ideally before 9am), take the 20–25 minute paddled boat ride
-  into the 5-mile limestone cave system, and budget half a day round-trip from
-  the city, including the roughly 1.5–2 hour van or jeepney transfer each way.
+quickAnswer: Book your Puerto Princesa Underground River tour through an accredited operator or the Puerto Princesa tourism office before you go. Same-day permits are capped and often sell out. Arrive at Sabang wharf as early as your permit allows (ideally before 9am), take the 20–25 minute paddled boat ride into the 5-mile limestone cave system, and budget half a day round-trip from the city, including the roughly 1.5–2 hour van or jeepney transfer each way.
 faq:
   - q: How do I get a permit for the Underground River tour?
-    a: >-
-      Arrange it in advance through the Puerto Princesa City tourism office or
-      an accredited tour operator — daily entries are capped and slots for a
-      specific time are assigned, so booking ahead (not on arrival) is what
-      secures your spot.
+    a: Arrange it in advance through the Puerto Princesa City tourism office or an accredited tour operator. Daily entries are capped and slots for a specific time are assigned, so booking ahead (not on arrival) is what secures your spot.
   - q: How long does the whole trip take from Puerto Princesa City?
-    a: >-
-      Plan on a half-day at minimum: about 1.5–2 hours each way by van or
-      jeepney to Sabang, plus a short boat crossing, then roughly 20–25 minutes
-      inside the cave on the paddled tour.
+    a: 'Plan on a half-day at minimum: about 1.5–2 hours each way by van or jeepney to Sabang, plus a short boat crossing, then roughly 20–25 minutes inside the cave on the paddled tour.'
   - q: What's the best time of day and year to visit?
-    a: >-
-      Go during dry season, November to May, for calmer boat crossings and fewer
-      weather-related closures, and aim for the earliest permitted morning slot
-      before midday tour groups arrive.
+    a: Go during dry season, November to May, for calmer boat crossings and fewer weather-related closures, and aim for the earliest permitted morning slot before midday tour groups arrive.
   - q: Is the underground river tour suitable for kids or non-swimmers?
-    a: >-
-      Yes — boats are paddled, not motored, life vests are provided and
-      mandatory, and you stay seated in the boat the entire time, so swimming
-      ability isn't required.
+    a: Yes, boats are paddled, not motored, life vests are provided and mandatory, and you stay seated in the boat the entire time, so swimming ability isn't required.
   - q: What else is there to do at Sabang besides the cave?
-    a: >-
-      The Monkey Trail, a short boardwalk near the park entrance through
-      mangrove and forest, is a common add-on where you'll likely spot
-      long-tailed macaques and monitor lizards, and Sabang beach is a good lunch
-      stop before heading back.
+    a: The Monkey Trail, a short boardwalk near the park entrance through mangrove and forest, is a common add-on where you'll likely spot long-tailed macaques and monitor lizards, and Sabang beach is a good lunch stop before heading back.
 aiGenerated: true
 draft: false
 updatedDate: '2026-10-18'

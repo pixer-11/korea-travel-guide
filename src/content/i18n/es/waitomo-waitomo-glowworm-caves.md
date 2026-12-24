@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: waitomo-waitomo-glowworm-caves
-srcHash: '4879aecb840e'
+srcHash: '093ea3bd2351'
 title: 'Cuevas de luciérnagas de Waitomo: guía de viaje (4.5★)'
 description: Las cuevas de luciérnagas de Waitomo (Waitomo Glowworm Caves) se encuentran en el 39 de Waitomo Village Road, en el pueblo de Waitomo, a unas tres horas en coche al sur de Auckland. Con 4.5★ (13,766 reseñas), le contamos qué opinan los visitantes, los horarios y algunos consejos.
 quickAnswer: Las cuevas de luciérnagas de Waitomo (Waitomo Glowworm Caves) están en el 39 de Waitomo Village Road, en el pueblo de Waitomo, a unas tres horas en coche al sur de Auckland. La visita guiada recorre varias salas de piedra caliza y culmina con un paseo en barca, en completo silencio, bajo un techo cubierto de luciérnagas. Conviene reservar en línea un horario concreto y elegir las primeras o las últimas horas del día para esquivar los autocares de excursiones desde Auckland. Calcule unos 45 minutos bajo tierra, más el tiempo que pase en el centro de visitantes.

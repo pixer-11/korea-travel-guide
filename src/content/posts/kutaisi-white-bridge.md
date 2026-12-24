@@ -1,6 +1,6 @@
 ---
 title: "White Bridge: Kutaisi Travel Guide (4.5★)"
-description: "White Bridge in Kutaisi is a short, pale metal footbridge over the Rioni River in the old centre, a few minutes' walk from Colchis Fountain and the Green Bazaar. 4.5★ (1,635 reviews) — what visitors say, hours, and tips."
+description: White Bridge in Kutaisi is a short, pale metal footbridge over the Rioni River in the old centre, a few minutes' walk from Colchis Fountain and the Green Bazaar. 4.5★ (1,635 reviews). What visitors say, hours, and tips.
 country: "Georgia"
 region: "Kutaisi"
 category: "attraction"

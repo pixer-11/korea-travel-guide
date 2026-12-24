@@ -1,6 +1,6 @@
 ---
 title: "Marina Beach: Chennai Travel Guide (4.4★)"
-description: "Marina Beach runs along Kamarajar Salai in Triplicane, Chennai. 4.4★ (24,567 reviews) — what visitors say, hours, and tips."
+description: Marina Beach runs along Kamarajar Salai in Triplicane, Chennai. 4.4★ (24,567 reviews). What visitors say, hours, and tips.
 country: "India"
 region: "Chennai"
 category: "attraction"

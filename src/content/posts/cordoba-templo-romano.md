@@ -1,10 +1,6 @@
 ---
 title: 'Templo Romano: Cordoba Travel Guide (4.2★)'
-description: >-
-  Templo Romano sits on Calle Capitulares in Cordoba's Centro district, right
-  behind the Ayuntamiento (city hall), and it's a free, view-from-the-street
-  site rather than a ticketed monument. 4.2★ (9,640 reviews) — what visitors
-  say, hours, and tips.
+description: Templo Romano sits on Calle Capitulares in Cordoba's Centro district, right behind the Ayuntamiento (city hall), and it's a free, view-from-the-street site rather than a ticketed monument. 4.2★ (9,640 reviews). What visitors say, hours, and tips.
 country: Spain
 region: Cordoba
 category: attraction

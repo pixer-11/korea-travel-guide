@@ -1,10 +1,6 @@
 ---
 title: 'Hahoe Mask Museum: Andong Travel Guide (4.2★)'
-description: >-
-  The Hahoe Mask Museum in Pungcheon-myeon, just outside Andong's Hahoe Folk
-  Village, is open daily 9:30am to 6pm and is best tackled on a weekday, when it
-  stays calm through the whole 10am–6pm stretch. 4.2★ (2,228 reviews) — what
-  visitors say, hours, and tips.
+description: The Hahoe Mask Museum in Pungcheon-myeon, just outside Andong's Hahoe Folk Village, is open daily 9:30am to 6pm and is best tackled on a weekday, when it stays calm through the whole 10am–6pm stretch. 4.2★ (2,228 reviews). What visitors say, hours, and tips.
 country: South Korea
 region: Andong
 category: attraction

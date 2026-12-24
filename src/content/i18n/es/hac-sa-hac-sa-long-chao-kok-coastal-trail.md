@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hac-sa-hac-sa-long-chao-kok-coastal-trail
-srcHash: '2e0249f077cb'
+srcHash: 'cc2208e8f35a'
 title: 'Sendero costero de Long Chao Kok en Hac Sá: guía de viaje de Hac Sa'
 description: 'Este breve paseo por el litoral de Coloane, en Macao, sale del extremo oriental de la playa de Hac Sa y bordea la costa de granito hasta el cabo de Long Chao Kok. 4.6★ (171 reseñas): opiniones de los visitantes, horario y consejos.'
 quickAnswer: El sendero costero de Long Chao Kok en Hac Sá (Hac Sá Long Chao Kok Coastal Trail) es una ruta corta que parte del extremo oriental de la playa de Hac Sa, en Coloane (Macao), y recorre la costa de granito hasta el cabo de Long Chao Kok. El camino está siempre abierto, aunque el mejor momento para recorrerlo es una mañana fresca y seca entre octubre y diciembre. Conviene ir de día y llevar agua. Con las paradas, calcule entre una y dos horas de paseo sin dificultad.

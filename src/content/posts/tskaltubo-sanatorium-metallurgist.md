@@ -1,6 +1,6 @@
 ---
 title: "Sanatorium Metallurgist: Tskaltubo Travel Guide (4.5★)"
-description: "Sanatorium Metallurgist is an abandoned Stalin-era spa building in Tskaltubo, the old Soviet resort town about 20 minutes by road from Kutaisi in western Georgia. 4.5★ (544 reviews) — what visitors say, hours, and tips."
+description: Sanatorium Metallurgist is an abandoned Stalin-era spa building in Tskaltubo, the old Soviet resort town about 20 minutes by road from Kutaisi in western Georgia. 4.5★ (544 reviews). What visitors say, hours, and tips.
 country: "Georgia"
 region: "Tskaltubo"
 category: "hidden-gem"

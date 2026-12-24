@@ -1,10 +1,6 @@
 ---
 title: 'Musée Granet: Provence Travel Guide (4.4★)'
-description: >-
-  Musée Granet sits on Place Saint-Jean de Malte in Aix-en-Provence, in a former
-  17th-century priory of the Knights of Malta, holding everything from Cézanne
-  canvases to a Rembrandt self-portrait. 4.4★ (5,030 reviews) — what visitors
-  say, hours, and tips.
+description: Musée Granet sits on Place Saint-Jean de Malte in Aix-en-Provence, in a former 17th-century priory of the Knights of Malta, holding everything from Cézanne canvases to a Rembrandt self-portrait. 4.4★ (5,030 reviews). What visitors say, hours, and tips.
 country: France
 region: Provence
 category: attraction

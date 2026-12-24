@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: fremantle-esplanade-park
-srcHash: 'e2fdcf00d1c5'
+srcHash: '4badec07efa1'
 title: 'Esplanade Park: guía de viaje de Fremantle (4.5★)'
 description: 'En Marine Terrace, entre el centro de Fremantle y Fishing Boat Harbour, Esplanade Park ofrece una gran explanada de césped a la sombra de altos pinos de la isla Norfolk, además de una noria panorámica, un parque infantil y una cafetería. 4.5★ (2,729 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En Marine Terrace, entre el centro de Fremantle y Fishing Boat Harbour, Esplanade Park ofrece una gran explanada de césped a la sombra de altos pinos de la isla Norfolk, además de una noria panorámica, un parque infantil y una cafetería. Según Google, el parque está abierto actualmente las 24 horas. Basta con dedicarle una hora, aunque conviene reservar más tiempo si se combina la visita con Bathers Beach y el puerto.

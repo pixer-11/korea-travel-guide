@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bengaluru-lalbagh-botanical-garden
-srcHash: '5679e5ffb74a'
+srcHash: '2687c96d3039'
 title: 'Jardín Botánico de Lalbagh: guía de viaje de Bengaluru (4.4★)'
 description: Situado en el sur de Bengaluru, el Jardín Botánico de Lalbagh ocupa 240 acres y abre a diario de 5am a 7pm; la mejor hora para recorrerlo es entre las 7am y las 11am de un día laborable, cuando hay menos gente. Con una valoración de 4.4★ (179,895 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: 'El Jardín Botánico de Lalbagh ocupa 240 acres en el sur de Bengaluru y abre todos los días de 5am a 7pm. Conviene visitarlo entre semana, de 7am a 11am, cuando reina la calma. Hay tres paradas imprescindibles: la Casa de Cristal, inspirada en el Crystal Palace de Londres; la roca de gneis peninsular, de 3,000 millones de años, y el jardín de topiaria. Como los fines de semana se llena a partir de la 1pm, es preferible ir a primera hora de la mañana.'

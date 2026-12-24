@@ -1,10 +1,6 @@
 ---
 title: 'The Painted Ladies: San Francisco Travel Guide (4.4★)'
-description: >-
-  The Painted Ladies are the row of seven Victorian houses on Steiner Street
-  facing Alamo Square Park, best known as the backdrop from "Full House" and
-  countless postcards. 4.4★ (28,665 reviews) — what visitors say, hours, and
-  tips.
+description: The Painted Ladies are the row of seven Victorian houses on Steiner Street facing Alamo Square Park, best known as the backdrop from "Full House" and countless postcards. 4.4★ (28,665 reviews). What visitors say, hours, and tips.
 country: United States
 region: San Francisco
 category: attraction
@@ -46,28 +42,15 @@ quickAnswer: >-
   hill and picnic in the park.
 faq:
   - q: How do I get to the Painted Ladies?
-    a: >-
-      Take the Muni 21-Hayes bus to a stop along Hayes Street near Alamo Square,
-      or walk up from the Lower Haight/Divisadero area in about 15 minutes.
-      Street parking nearby is limited, so transit, rideshare, or walking is
-      easier than driving.
+    a: Take the Muni 21-Hayes bus to a stop along Hayes Street near Alamo Square, or walk up from the Lower Haight/Divisadero area in about 15 minutes. Street parking nearby is limited, so transit, rideshare, or walking is easier than driving.
   - q: Is there an entrance fee?
-    a: >-
-      No. The houses are private residences viewed from the public sidewalk and
-      park, so there's no ticket or admission — it's free at any time.
+    a: No. The houses are private residences viewed from the public sidewalk and park, so there's no ticket or admission. It's free at any time.
   - q: What's the best time of day to photograph them?
-    a: >-
-      Late afternoon and early evening, when the light rakes across the house
-      facades from the west; mornings can leave the row slightly backlit.
+    a: Late afternoon and early evening, when the light rakes across the house facades from the west; mornings can leave the row slightly backlit.
   - q: How long should I plan to spend here?
-    a: >-
-      Most visitors spend 20-30 minutes getting the classic photo and walking
-      the park; allow longer if you want to picnic on the lawn or continue into
-      nearby Hayes Valley.
+    a: Most visitors spend 20-30 minutes getting the classic photo and walking the park; allow longer if you want to picnic on the lawn or continue into nearby Hayes Valley.
   - q: Can you go inside the houses?
-    a: >-
-      No, they are privately owned homes, not museums, so the visit is entirely
-      about the exterior view from Alamo Square.
+    a: No, they are privately owned homes, not museums, so the visit is entirely about the exterior view from Alamo Square.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-15'

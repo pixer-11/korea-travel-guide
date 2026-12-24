@@ -49,7 +49,7 @@ place:
 tags:
   - lyon
   - Vieux Lyon Old Town
-quickAnswer: 'Vieux Lyon is the Renaissance quarter on the west bank of the Saône, best explored on foot in a half-day: wander the traboules (hidden passageways), climb to Fourvière basilica by funicular, and finish with a bouchon dinner. Go on a weekday morning to avoid crowds, and wear flat shoes — the cobblestones and stairways are relentless.'
+quickAnswer: 'Vieux Lyon is the Renaissance quarter on the west bank of the Saône, best explored on foot in a half-day: wander the traboules (hidden passageways), climb to Fourvière basilica by funicular, and finish with a bouchon dinner. Go on a weekday morning to avoid crowds, and wear flat shoes. The cobblestones and stairways are relentless.'
 faq:
   - q: How do I get to Vieux Lyon?
     a: Take metro Line D to the Vieux Lyon station, or walk across the Saône from Bellecour/Presqu'île via Pont Bonaparte, about 5 minutes.

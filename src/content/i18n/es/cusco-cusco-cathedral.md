@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cusco-cusco-cathedral
-srcHash: '33097b1f5dcf'
+srcHash: '9caea87c076a'
 title: 'Catedral del Cusco: guía de viaje (4.6★)'
 description: En el lado noreste de la Plaza de Armas, en pleno centro del Cusco, se alza la catedral. Con una valoración de 4.6★ (2,214 reseñas), aquí encontrará la opinión de los visitantes, los horarios y consejos prácticos.
 quickAnswer: La Catedral del Cusco ocupa el lado noreste de la Plaza de Armas, en el centro de la ciudad. Se levantó entre los siglos XVI y XVII y alberga una enorme colección de pintura colonial. Por ahora, Google solo indica dos breves franjas matinales, de 6 a 7 y de 8 a 9 de la mañana, que parecen corresponder a los horarios de misa. Antes de ir, conviene consultar el horario oficial de visitas turísticas.

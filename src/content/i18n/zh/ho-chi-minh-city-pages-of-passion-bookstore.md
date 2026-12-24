@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: ho-chi-minh-city-pages-of-passion-bookstore
-srcHash: '68d2c7180137'
+srcHash: '7cbdc23a2536'
 title: 胡志明市Pages of PASSION书店旅行指南
 description: Pages of PASSION书店位于胡志明市第一郡滨城坊（Bến Thành）Nguyễn Văn Tráng街35号，在一栋公寓楼的六楼（Lầu 6），步行到滨城市场只需几分钟。评分4.9★（382条评价），本文汇总访客评价、营业时间和实用建议。
 quickAnswer: Pages of PASSION书店藏身于胡志明市第一郡滨城坊（Bến Thành）Nguyễn Văn Tráng街35号一栋公寓楼的六楼（Lầu 6），离滨城市场只有几分钟步行路程。目前每天上午9点至晚上10点营业。工作日一般上午9点到10点人最少；周末则尽量避开上午9点至10点、中午12点至下午2点，以及晚上6点至9点这几个时段。

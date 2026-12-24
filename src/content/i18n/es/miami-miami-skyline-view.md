@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: miami-miami-skyline-view
-srcHash: 'cbb3437fd7f6'
+srcHash: '71d9b3dd10f1'
 title: 'Miami Skyline View: guía de viaje (4.6★)'
 description: En el 3401 de Rickenbacker Causeway, en Virginia Key, este apartadero junto a la bahía ofrece una vista del centro de Miami y de Brickell al otro lado de la bahía de Biscayne. Con 4.6★ (284 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: En el 3401 de Rickenbacker Causeway, en Virginia Key, se encuentra Miami Skyline View, un apartadero a orillas de la bahía con el centro de Miami y Brickell alineados al otro lado de la bahía de Biscayne. Como mira al oeste, el mejor momento para ir es desde media tarde hasta la puesta de sol. Desde Brickell se llega en coche en unos 10–15 minutos. Calcule entre 20–45 minutos de visita, que puede combinar con Hobie Beach, el Miami Marine Stadium o Crandon Park.

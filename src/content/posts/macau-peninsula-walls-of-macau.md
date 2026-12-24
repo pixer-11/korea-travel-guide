@@ -1,6 +1,6 @@
 ---
 title: "Walls of Macau: Macau Peninsula Travel Guide (4.2★)"
-description: "Walls of Macau is a surviving stretch of the 16th-century city wall on the Macau Peninsula, a short walk behind the Ruins of St. Paul's and part of the Historic Centre of Macao. 4.2★ (101 reviews) — what visitors say, hours, and tips."
+description: Walls of Macau is a surviving stretch of the 16th-century city wall on the Macau Peninsula, a short walk behind the Ruins of St. Paul's and part of the Historic Centre of Macao. 4.2★ (101 reviews). What visitors say, hours, and tips.
 country: "Macau"
 region: "Macau Peninsula"
 category: "hidden-gem"

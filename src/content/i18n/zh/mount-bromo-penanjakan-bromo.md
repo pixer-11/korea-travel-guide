@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: mount-bromo-penanjakan-bromo
-srcHash: 'eef108a245ce'
+srcHash: 'abd970e45dd9'
 title: 佩南贾坎观景台：布罗莫火山旅行指南（4.8★）
 description: 佩南贾坎观景台（Penanjakan Bromo）位于东爪哇布罗莫火山的帕苏鲁安一侧，是俯瞰腾格尔破火山口、观赏日出的首选之地。最佳时间是旱季（约5月至10月）的黎明前。评分4.8★（8,546条评价），本文汇总游客评价、开放时间和实用贴士。
 quickAnswer: 佩南贾坎观景台（Penanjakan Bromo）位于东爪哇布罗莫火山的帕苏鲁安一侧，是俯瞰腾格尔破火山口、观赏日出的首选之地。最好在旱季（约5月至10月）赶在天亮之前到达。大多数游客凌晨从切莫罗拉旺（Cemoro Lawang）或托萨里（Tosari）乘四驱吉普车上山。一定要带足保暖衣物，也要做好人挤人的心理准备，因为这里是印度尼西亚游客最多的观景点之一。

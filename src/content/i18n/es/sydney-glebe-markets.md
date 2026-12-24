@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: sydney-glebe-markets
-srcHash: '83eccb0615a6'
+srcHash: '8e509a332b3b'
 title: 'Glebe Markets: guía de viaje de Sídney (4.3★)'
 description: Cada sábado, de 10am a 4pm, Glebe Markets ocupa Glebe Point Road, en el barrio de Glebe, al oeste del centro de Sídney. Este mercadillo ofrece ropa vintage, comida callejera y música acústica, y cuenta con una valoración de 4.3★ (2,749 reseñas). Aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: Glebe Markets es un mercadillo que solo abre los sábados, de 10am a 4pm. Se instala en Glebe Point Road, en Glebe, un barrio del oeste interior de Sídney, y en sus puestos hay ropa vintage, comida callejera y música acústica. El resto de la semana permanece cerrado, así que conviene organizar el sábado en torno a él. Si busca las mejores prendas, llegue temprano. Si le interesan sobre todo el almuerzo y la música en directo, acérquese a media mañana.

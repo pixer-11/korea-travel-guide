@@ -1,6 +1,6 @@
 ---
 title: "Piazza San Carlo: Turin Travel Guide (4.7★)"
-description: "Piazza San Carlo is the arcaded 17th-century baroque square on Via Roma in central Turin. 4.7★ (30,691 reviews) — what visitors say, hours, and tips."
+description: Piazza San Carlo is the arcaded 17th-century baroque square on Via Roma in central Turin. 4.7★ (30,691 reviews). What visitors say, hours, and tips.
 country: "Italy"
 region: "Turin"
 category: "hidden-gem"

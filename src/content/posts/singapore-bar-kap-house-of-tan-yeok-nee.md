@@ -1,6 +1,6 @@
 ---
 title: 'Bar Kap (House of Tan Yeok Nee): Singapore Travel Guide'
-description: 'Bar Kap (House of Tan Yeok Nee) in Singapore, Singapore — a new/trending spot: what it is, where it is, and how to visit.'
+description: Bar Kap is the new cocktail bar tucked inside the House of Tan Yeok Nee, the restored 19th-century Teochew mansion on Penang Road near Dhoby Ghaut.
 country: Singapore
 region: Singapore
 category: trendy

@@ -1,6 +1,6 @@
 ---
 title: 'YAPA: Milan Travel Guide'
-description: 'YAPA in Milan, Italy — a new/trending spot: what it is, where it is, and how to visit.'
+description: YAPA is a fusion restaurant-bar on Viale Monte Nero in Milan's Porta Romana/Corso di Porta Vittoria area, built around chef Matteo Pancetti's "Nomadic Soul" concept — Japanese robatayaki grilling meets South American flavors, paired with a globally-minded cocktail list.
 country: Italy
 region: Milan
 category: trendy
@@ -17,9 +17,9 @@ faq:
   - q: What's the concept — is it Japanese or South American food?
     a: 'Both, blended: chef Matteo Pancetti''s ''Nomadic Soul'' concept combines Japanese robatayaki grilling technique with South American flavor influences, plus a globally inspired cocktail list.'
   - q: What is 'Liquid Diaries'?
-    a: It's YAPA's ongoing collaboration series bringing in international guest bars — including New York's Double Chicken Please — to create limited-run cocktails, so the drink menu changes periodically.
+    a: It's YAPA's ongoing collaboration series bringing in international guest bars (including New York's Double Chicken Please) to create limited-run cocktails, so the drink menu changes periodically.
   - q: Is this a good spot for just drinks, or should I plan for a full dinner?
-    a: The room is designed for lingering over both the grill menu and cocktails, so it works best as a full evening out rather than a quick drink stop — confirm hours and booking policy directly before you go.
+    a: The room is designed for lingering over both the grill menu and cocktails, so it works best as a full evening out rather than a quick drink stop. Confirm hours and booking policy directly before you go.
 aiGenerated: true
 heroImage:
   url: https://fastly.4sqi.net/img/general/original/502352968_njTs29CK5JidGh00-YLX_V6IkLtv8qANKvwXSXnbaA8.jpg

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: glasgow-st-andrew-s-in-the-square
-srcHash: '4220cf12c2fa'
+srcHash: '2b0722f36e9e'
 title: 'St Andrew''s in the Square: guía de viaje de Glasgow (4.6★)'
 description: 'A pocos minutos a pie de Glasgow Cross, en la Merchant City, se alza St Andrew''s in the Square, una iglesia restaurada del siglo XVIII. 4.6★ (266 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: A pocos minutos a pie de Glasgow Cross, en plena Merchant City, se encuentra St Andrew's in the Square, una iglesia del siglo XVIII ya restaurada. Hoy funciona como centro cultural y acoge conciertos, ceilidhs y bodas. Actualmente abre de lunes a viernes de 10am–4pm y cierra los fines de semana. Lo más sensato, por tanto, es visitar el interior un día laborable durante el día y, si quiere oír la sala en acción, reservar entrada para alguno de sus eventos.

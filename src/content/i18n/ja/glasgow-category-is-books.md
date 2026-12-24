@@ -1,7 +1,7 @@
 ---
 lang: ja
 slug: glasgow-category-is-books
-srcHash: '8a8cdf99bfe3'
+srcHash: '6cd0c818890e'
 title: カテゴリー・イズ・ブックス：グラスゴー旅行ガイド（5.0★）
 description: カテゴリー・イズ・ブックス（Category Is Books）は、グラスゴーのサウスサイド、ゴヴァンヒル地区の34 Allison Streetにある独立系のクィア書店です。クイーンズ・パーク駅から歩いてすぐの場所にあり、評価は5.0★（260件）。訪れた人の声や営業時間、訪問のコツをまとめました。
 quickAnswer: カテゴリー・イズ・ブックス（Category Is Books）は、グラスゴーのサウスサイド、ゴヴァンヒル（Govanhill）地区の34 Allison Streetにある独立系のクィア書店です。クイーンズ・パーク（Queens Park）駅から少し歩けば着きます。現在の営業は木曜から日曜の午前11時–午後5時のみで、月曜から水曜は休業日です。クイーンズ・パークの散策や、アリソン・ストリートでの食事と組み合わせて訪れるのがおすすめです。

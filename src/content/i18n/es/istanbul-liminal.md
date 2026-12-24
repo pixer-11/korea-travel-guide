@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: istanbul-liminal
-srcHash: 'f957d433e1b5'
+srcHash: '5aba78f8746f'
 title: 'Liminal: guía de viaje de Estambul'
-description: 'Liminal, en Estambul, Turquía, es un local nuevo y muy comentado del momento: qué es, dónde está y cómo visitarlo.'
+description: Liminal es un bar de cócteles de Suadiye, en el lado asiático de Estambul, que abrió a principios de 2026 y se ha convertido rápidamente en uno de los temas de conversación del barrio.
 quickAnswer: Liminal es un bar de cócteles de Suadiye, en el lado asiático de Estambul, que abrió a principios de 2026 y se ha convertido rápidamente en uno de los temas de conversación del barrio. Su propuesta gira en torno a una carta de cócteles de autor dividida en tres partes, encabezada por "Another Perspective", una reinterpretación del Negroni. Conviene ir con calma, pensando en disfrutar de la velada en torno a la copa más que en una parada rápida, y confirmar antes el horario y la posibilidad de reservar, ya que se trata de un local recién inaugurado.
 faq:
   - q: ¿Dónde está exactamente Liminal?

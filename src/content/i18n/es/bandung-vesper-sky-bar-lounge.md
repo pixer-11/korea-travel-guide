@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bandung-vesper-sky-bar-lounge
-srcHash: '352c6595f354'
+srcHash: '534962a1f55a'
 title: 'Vesper Sky Bar & Lounge: guía de viaje de Bandung (4.5★)'
 description: Vesper Sky Bar & Lounge es un bar al aire libre situado en la azotea de un hotel de Jl. L. L. R.E. Martadinata. Con 4.5★ (383 reseñas), le contamos qué opinan los visitantes, sus horarios y algunos consejos.
 quickAnswer: En el distrito de Bandung Wetan, sobre Jl. L. L. R.E. Martadinata (la popular Jalan Riau), se encuentra Vesper Sky Bar & Lounge, un bar al aire libre en una azotea que ofrece tapas y picoteo a la parrilla con vistas a la ciudad. Actualmente abre todos los días de 3pm a medianoche. Los momentos más tranquilos suelen ser de 3pm–4pm entre semana y de 3pm–7pm los fines de semana; la mayor afluencia se concentra de 8pm–9pm los fines de semana.

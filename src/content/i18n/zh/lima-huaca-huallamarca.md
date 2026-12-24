@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: lima-huaca-huallamarca
-srcHash: '6cd27efded3f'
+srcHash: '8edb1b51efac'
 title: 瓦利亚马尔卡神庙（Huaca Huallamarca）：利马旅行指南（4.4★）
 description: 瓦利亚马尔卡神庙是一座经过修复的土坯金字塔，附设小型遗址博物馆，坐落在利马圣伊西德罗区 Avenida Nicolás de Ribera 与 Avenida El Rosario 的交叉口。评分4.4★（2,028条评价），这里汇总了游客评价、开放时间和参观建议。
 quickAnswer: 瓦利亚马尔卡神庙（Huaca Huallamarca）位于利马圣伊西德罗区（San Isidro）Avenida Nicolás de Ribera 与 Avenida El Rosario 的交叉口，是一座经过修复的土坯金字塔，旁边还有一座小型遗址博物馆。目前每周二至周六上午9点至下午5点开放，周日和周一闭馆。参观大约需要45分钟到1小时，看完可以顺路去附近的橄榄树公园（El Olivar）走走。

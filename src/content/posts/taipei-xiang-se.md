@@ -1,6 +1,6 @@
 ---
 title: 'Xiang Se: Taipei Travel Guide'
-description: 'Xiang Se in Taipei, Taiwan — a new/trending spot: what it is, where it is, and how to visit.'
+description: Xiang Se is a contemporary restaurant on a quiet street in Taipei's Zhongzheng District, run by chef Steve Chiu, a veteran of Chicago's Alinea and Melbourne's Attica.
 country: Taiwan
 region: Taipei
 category: hidden-gem

@@ -1,6 +1,6 @@
 ---
 title: "Christchurch Tramway Restaurant: Where to Eat (4.7★)"
-description: "Christchurch Tramway Restaurant is an evening dining tram that boards at 111 Worcester Street in Christchurch Central City, serving a fine-dining meal while the heritage tram loops the inner city. 4.7★ (177 reviews) — what visitors say, hours, and tips."
+description: Christchurch Tramway Restaurant is an evening dining tram that boards at 111 Worcester Street in Christchurch Central City, serving a fine-dining meal while the heritage tram loops the inner city. 4.7★ (177 reviews). What visitors say, hours, and tips.
 country: "New Zealand"
 region: "Christchurch"
 category: "restaurant"

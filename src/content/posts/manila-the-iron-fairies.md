@@ -1,6 +1,6 @@
 ---
 title: 'The Iron Fairies: Manila Travel Guide'
-description: 'The Iron Fairies in Manila, Philippines — a new/trending spot: what it is, where it is, and how to visit.'
+description: The Iron Fairies is Manila's outpost of a nightlife concept born in Bangkok and now scattered across cities like London and Ibiza — a bar sunk in blackened timber, rusted ironwork, and more than 30,000 hand-wired butterflies overhead.
 country: Philippines
 region: Manila
 category: trendy
@@ -18,7 +18,7 @@ faq:
   - q: What should I order?
     a: Start with the Old Balete Tree, the house cocktail named after the spirit-tree of Philippine folklore, and try the sisig tacos, a local twist on the classic Filipino dish.
   - q: Is there live music every night?
-    a: Yes, the venue features live music nightly, which picks up energy later in the evening — plan to arrive after dinner hour rather than right at opening.
+    a: Yes, the venue features live music nightly, which picks up energy later in the evening. Plan to arrive after dinner hour rather than right at opening.
   - q: How long should I plan to stay?
     a: Budget at least a couple of hours. The room and the live sets are designed for lingering, not a quick one-drink visit.
 aiGenerated: true

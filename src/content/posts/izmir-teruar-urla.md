@@ -1,6 +1,6 @@
 ---
 title: 'Teruar Urla: Where to Eat in Izmir'
-description: 'Teruar Urla in Izmir, Turkey — a new/trending spot: what it is, where it is, and how to visit.'
+description: Teruar Urla is a farm-to-table restaurant in the Urla wine region outside Izmir, newly awarded a MICHELIN star and a Green Star in the 2026 Türkiye guide.
 country: Turkey
 region: Izmir
 category: restaurant

@@ -1,10 +1,6 @@
 ---
 title: 'Magic City Park: Tashkent Travel Guide (4.6★)'
-description: >-
-  Magic City Park is Tashkent's fairytale-themed amusement park on Bobur Street
-  — a fantasy town of candy-colored buildings, a lit-up castle, rides, and
-  cafes, open daily from 10am to 11pm. 4.6★ (7,864 reviews) — what visitors say,
-  hours, and tips.
+description: Magic City Park is Tashkent's fairytale-themed amusement park on Bobur Street — a fantasy town of candy-colored buildings, a lit-up castle, rides, and cafes, open daily from 10am to 11pm. 4.6★ (7,864 reviews). What visitors say, hours, and tips.
 country: Uzbekistan
 region: Tashkent
 category: hidden-gem
@@ -52,26 +48,15 @@ quickAnswer: >-
   come on.
 faq:
   - q: What are the opening hours for Magic City Park?
-    a: >-
-      It's open every day of the week from 10:00 AM to 11:00 PM, with no shorter
-      days currently listed.
+    a: It's open every day of the week from 10:00 AM to 11:00 PM, with no shorter days currently listed.
   - q: How do I get to Magic City Park in Tashkent?
-    a: >-
-      It's located on Bobur Street. A taxi or ride-hailing app is the easiest
-      way in from central Tashkent; public buses also run along Bobur Street.
+    a: It's located on Bobur Street. A taxi or ride-hailing app is the easiest way in from central Tashkent; public buses also run along Bobur Street.
   - q: How long should I plan to spend there?
-    a: >-
-      Two to three hours covers a few rides plus time to wander the
-      colored-house town; add more if you have young kids wanting repeat rides.
+    a: Two to three hours covers a few rides plus time to wander the colored-house town; add more if you have young kids wanting repeat rides.
   - q: When is the best time to visit to avoid crowds?
-    a: >-
-      Weekday afternoons are calmer. Weekend evenings, especially after dinner,
-      draw the heaviest crowds since it's one of the city's most popular family
-      attractions.
+    a: Weekday afternoons are calmer. Weekend evenings, especially after dinner, draw the heaviest crowds since it's one of the city's most popular family attractions.
   - q: Is it worth visiting after dark?
-    a: >-
-      Yes — the castle and houses light up at dusk, which is the park's
-      signature look. Arrive before sunset and stay for the switch-on.
+    a: Yes, the castle and houses light up at dusk, which is the park's signature look. Arrive before sunset and stay for the switch-on.
 aiGenerated: true
 updatedDate: '2026-11-22'
 ---

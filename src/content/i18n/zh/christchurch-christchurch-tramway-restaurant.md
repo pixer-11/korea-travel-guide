@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: christchurch-christchurch-tramway-restaurant
-srcHash: 'a4cffcb7a22f'
+srcHash: '8141970c0a63'
 title: 基督城电车餐厅：在电车上吃一顿晚餐（4.7★）
 description: 基督城电车餐厅是一趟晚间餐车，上车点位于基督城中心城区的伍斯特街111号（111 Worcester Street）。老式电车绕市中心缓缓行驶，车上供应精致正餐。评分4.7★（177条评价），本文介绍游客评价、营业时间和实用贴士。
 quickAnswer: 基督城电车餐厅（Christchurch Tramway Restaurant）是一趟晚间餐车，上车点在基督城中心城区的伍斯特街111号（111 Worcester Street）。老式电车绕市中心环行，乘客在车上享用精致正餐。目前每晚7:30–10:00运营，一周七天不休。它在基督城属于价位偏高的餐厅。全车只有一节车厢可以用餐，所以一定要提前预订。

@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: kaikoura-whale-watch-kaikoura
-srcHash: '9152ccf1186d'
+srcHash: '742620260b37'
 title: 凯库拉观鲸（Whale Watch Kaikoura）旅行指南（4.7★）
 description: 凯库拉观鲸（Whale Watch Kaikoura）的出发点位于凯库拉（Kaikōura）的Whaleway Station Road，从基督城沿1号国道北上约两个半小时车程即到。4.7★（4,940条评价），游客口碑、营业时间与实用贴士一并奉上。
 quickAnswer: 凯库拉观鲸（Whale Watch Kaikoura）从凯库拉（Kaikōura）的Whaleway Station Road出发。从基督城沿1号国道向北开车，约两个半小时可到。双体船会驶到凯库拉海底峡谷上方寻找抹香鲸，途中还常能看到暗色斑纹海豚和海狗。建议提前预订，登船前先服晕船药，最好再空出一个上午，万一海况不好航班取消，还有机会补上。

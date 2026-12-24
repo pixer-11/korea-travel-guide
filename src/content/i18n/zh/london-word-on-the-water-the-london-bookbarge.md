@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: london-word-on-the-water-the-london-bookbarge
-srcHash: '6ae7cdaf4128'
+srcHash: '0039ffa9fed9'
 title: Word On The Water 伦敦书船（The London Bookbarge）旅行指南
 description: Word On The Water 伦敦书船是一家开在运河驳船上的书店，泊在国王十字（London N1C）摄政运河的纤道边，紧挨粮仓广场，从国王十字圣潘克拉斯站步行过去用不了多久。评分 4.8★（1,606 条评价），这里整理了游客口碑、营业时间和实用贴士。
 quickAnswer: Word On The Water 伦敦书船是一家开在运河驳船上的书店，泊在国王十字（London N1C）摄政运河（Regent's Canal）的纤道边，紧挨粮仓广场（Granary Square），从国王十字圣潘克拉斯站（King's Cross St Pancras）步行过去用不了多久。目前每天中午12点–晚上7点营业，一周七天无休，建议下午前往。留出 30–45 分钟慢慢翻书，之后可以沿运河继续散步。

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: paracas-candelabro-de-paracas
-srcHash: '34ca03ecbe4a'
+srcHash: '49572a9ff154'
 title: 'Candelabro de Paracas: guía de viaje (4.7★)'
 description: 'En una ladera arenosa del norte de la península de Paracas, frente a la bahía de Pisco, se encuentra trazado el Candelabro de Paracas, un geoglifo gigante que se aprecia mejor desde el mar. 4.7★ (1,000 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En una ladera arenosa del norte de la península de Paracas, frente a la bahía de Pisco, se encuentra trazado el Candelabro de Paracas, un geoglifo gigante que se aprecia mejor desde el mar. Casi todos los visitantes lo contemplan desde la lancha que zarpa por la mañana del muelle El Chaco, en el pueblo de Paracas, rumbo a las Islas Ballestas. Frente a la figura, la embarcación reduce la velocidad para que los pasajeros puedan tomar fotografías. Al tratarse de una ladera abierta, no hay entrada ni horario fijo, de modo que la visita se organiza en función de las salidas de las lanchas.

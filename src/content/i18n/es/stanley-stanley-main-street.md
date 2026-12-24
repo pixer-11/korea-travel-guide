@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: stanley-stanley-main-street
-srcHash: '3dd6d47d0736'
+srcHash: 'b862bccc324a'
 title: 'Stanley Main Street: Guía de viaje (4.2★)'
 description: 'Stanley Main Street es la franja de restaurantes junto al mar en Stanley, al sur de la isla de Hong Kong, donde restaurantes y bares dan directamente a la bahía de Stanley. 4.2★ (538 reseñas): qué dicen los visitantes, horarios y consejos.'
 quickAnswer: Stanley Main Street es la franja de restaurantes junto al mar en Stanley, al sur de la isla de Hong Kong, donde restaurantes y bares dan directamente a la bahía de Stanley. Figura como abierta de 11:00 a 22:00 todos los días. Los fines de semana la afluencia llega a su punto máximo entre la 1pm y las 8pm, así que conviene ir entre las 9pm y las 10pm si se busca una mesa tranquila junto al agua.

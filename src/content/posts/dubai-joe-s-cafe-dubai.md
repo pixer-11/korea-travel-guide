@@ -68,42 +68,18 @@ place:
 tags:
   - dubai
   - trendy cafe
-quickAnswer: >-
-  Joe's Café Dubai is a bright, plant-filled all-day café on the first floor of
-  Dubai Mall's Fashion Avenue extension, near the Star Atrium and Gate 6/Burj
-  Khalifa entrance. It's built for breakfast-through-dinner grazing — think eggs
-  benedict, avocado toast, pastas, and specialty coffee — and pulls a very
-  popular, near-constant crowd (4.9 rating from 25,000+ reviews), so go right at
-  opening or mid-afternoon to skip the wait. Budget 60–90 minutes and pair it
-  with a stroll past the Burj Khalifa fountains just outside.
+quickAnswer: Joe's Café Dubai is a bright, plant-filled all-day café on the first floor of Dubai Mall's Fashion Avenue extension, near the Star Atrium and Gate 6/Burj Khalifa entrance. It's built for breakfast-through-dinner grazing (think eggs benedict, avocado toast, pastas, and specialty coffee) and pulls a very popular, near-constant crowd (4.9 rating from 25,000+ reviews), so go right at opening or mid-afternoon to skip the wait. Budget 60–90 minutes and pair it with a stroll past the Burj Khalifa fountains just outside.
 faq:
   - q: How do I get to Joe's Café inside Dubai Mall?
-    a: >-
-      Take the metro Red Line to Burj Khalifa/Dubai Mall Station and follow
-      signs toward Fashion Avenue and the Burj Khalifa/Gate 6 entrance rather
-      than the aquarium side. By car or taxi, request drop-off at the Fashion
-      Avenue entrance for the shortest walk.
+    a: Take the metro Red Line to Burj Khalifa/Dubai Mall Station and follow signs toward Fashion Avenue and the Burj Khalifa/Gate 6 entrance rather than the aquarium side. By car or taxi, request drop-off at the Fashion Avenue entrance for the shortest walk.
   - q: Do I need a reservation?
-    a: >-
-      Walk-ins are common, but given its 4.9 rating and heavy review volume,
-      weekends and evenings can mean a wait. Calling ahead or arriving right at
-      opening or mid-afternoon (3–4pm) improves your odds of quick seating.
+    a: Walk-ins are common, but given its 4.9 rating and heavy review volume, weekends and evenings can mean a wait. Calling ahead or arriving right at opening or mid-afternoon (3–4pm) improves your odds of quick seating.
   - q: How much does a meal cost?
-    a: >-
-      Exact prices vary and change, so check the current menu on-site or via the
-      mall directory, but expect mid-range mall-café pricing typical of Fashion
-      Avenue's upscale positioning — budget for a full breakfast or brunch
-      rather than a quick coffee.
+    a: Exact prices vary and change, so check the current menu on-site or via the mall directory, but expect mid-range mall-café pricing typical of Fashion Avenue's upscale positioning. Budget for a full breakfast or brunch rather than a quick coffee.
   - q: How long should I plan to spend there?
-    a: >-
-      Most visits run 60–90 minutes given the all-day brunch-style menu and
-      typically busy seating. Pair it with a Burj Khalifa fountain viewing
-      afterward for a half-day Downtown itinerary.
+    a: Most visits run 60–90 minutes given the all-day brunch-style menu and typically busy seating. Pair it with a Burj Khalifa fountain viewing afterward for a half-day Downtown itinerary.
   - q: What's nearby if I want to extend the visit?
-    a: >-
-      The Burj Khalifa entrance, Dubai Fountain viewing areas, Dubai Aquarium &
-      Underwater Zoo, and Souk Al Bahar are all within a short walk, making it
-      easy to combine the café with sightseeing.
+    a: The Burj Khalifa entrance, Dubai Fountain viewing areas, Dubai Aquarium & Underwater Zoo, and Souk Al Bahar are all within a short walk, making it easy to combine the café with sightseeing.
 aiGenerated: true
 draft: true
 updatedDate: '2026-12-22'
@@ -135,8 +111,8 @@ Dubai Mall as a whole is at its most crowded on Thursday and Friday evenings (th
 
 This is a genuinely busy, well-reviewed restaurant rather than an under-the-radar spot, so the smart move is timing rather than assuming a quiet corner. Aim for a late breakfast around 9:30–10:30am on a weekday, or mid-afternoon (around 3–4pm) between the lunch and dinner rushes, when tables turn over faster. Weekend and evening waits can run long since walk-ins are common and the café doesn't always guarantee immediate seating for large groups; if you're set on a specific time, calling ahead or checking with mall staff on same-day availability is worth it.
 
-Payment is standard UAE mall practice — cards and tap-to-pay (Apple Pay/Google Pay) are widely accepted and preferred over cash, and a service charge may already be added to the bill, so check before adding an extra tip; rounding up or leaving 10% is customary if service isn't included. Dress is smart-casual, in keeping with the Fashion Avenue setting, and it's polite to vacate your table promptly during peak hours rather than lingering when a queue is visible — the most common visitor mistake here is treating it like a quiet neighborhood café rather than a high-turnover destination restaurant inside one of the world's busiest shopping malls.
+Payment is standard UAE mall practice — cards and tap-to-pay (Apple Pay/Google Pay) are widely accepted and preferred over cash, and a service charge may already be added to the bill, so check before adding an extra tip; rounding up or leaving 10% is customary if service isn't included. Dress is smart-casual, in keeping with the Fashion Avenue setting, and it's polite to vacate your table promptly during peak hours rather than lingering when a queue is visible. The most common visitor mistake here is treating it like a quiet neighborhood café rather than a high-turnover destination restaurant inside one of the world's busiest shopping malls.
 
 ## Nearby to pair with your visit
 
-Beyond the Burj Khalifa and Dubai Fountain, Fashion Avenue connects to the Dubai Aquarium & Underwater Zoo, the Dubai Mall Ice Rink, and the broader retail concourses — enough to fill a half-day easily. Souk Al Bahar, a short walk across the water feature, offers a quieter, lower-rise alternative for an evening drink with a different angle on the fountain and Burj Khalifa skyline.
+Beyond the Burj Khalifa and Dubai Fountain, Fashion Avenue connects to the Dubai Aquarium & Underwater Zoo, the Dubai Mall Ice Rink, and the broader retail concourses. Enough to fill a half-day easily. Souk Al Bahar, a short walk across the water feature, offers a quieter, lower-rise alternative for an evening drink with a different angle on the fountain and Burj Khalifa skyline.

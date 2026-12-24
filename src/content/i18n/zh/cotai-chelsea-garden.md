@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: cotai-chelsea-garden
-srcHash: '0321377ce8a4'
+srcHash: '75d3c4cae95c'
 title: 路氹美食推荐：Chelsea Garden（4.9★）
 description: Chelsea Garden位于路氹金光大道澳门伦敦人内的伦敦人御园（Londoner Grand）1楼，价位中档，评分4.9★（565条评价）。本文汇总食客评价、营业时间与实用贴士。
 quickAnswer: Chelsea Garden是一家中档餐厅，位于路氹金光大道澳门伦敦人内的伦敦人御园（Londoner Grand）1楼。餐厅全年无休、24小时营业，深夜抵达、看完演出想吃顿晚饭，或者倒时差早早醒来想吃早餐，都可以来这里。餐厅口碑一直不错，但在这么大的度假村里很容易错过，所以基本不用抢位。

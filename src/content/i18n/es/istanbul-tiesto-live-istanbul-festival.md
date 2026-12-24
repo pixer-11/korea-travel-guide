@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: istanbul-tiesto-live-istanbul-festival
-srcHash: '1d71691e4dbc'
+srcHash: '3fc4c90fa901'
 title: 'Tiësto en directo en el festival de Estambul: lo que conviene saber (Estambul)'
 description: Con Tiësto como cabeza de cartel, el festival tenía como fecha el 8 de agosto de 2026 en el parque de festivales de Yenikapı (Festival Alanı Yenikapı), situado a orillas del Mármara, en la Península Histórica.
 quickAnswer: El festival, con Tiësto como cabeza de cartel, estaba previsto para el 8 de agosto de 2026 en el parque de festivales de Yenikapı (Festival Alanı Yenikapı), situado a orillas del Mármara, en la Península Histórica. Yenikapı se asienta sobre uno de los mayores nudos de transporte de Estambul. El tranvía T1, las líneas de metro M1A/M1B y el ferrocarril Marmaray dejan al viajero a pocos minutos a pie del recinto. Nunca llegaron a hacerse públicos los tipos de entrada, el horario de apertura de puertas ni los detalles del escenario.

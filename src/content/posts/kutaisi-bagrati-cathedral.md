@@ -1,9 +1,6 @@
 ---
 title: 'Bagrati Cathedral: Kutaisi Travel Guide (4.7★)'
-description: >-
-  Bagrati Cathedral stands on Ukimerioni Hill above the Rioni River in Kutaisi,
-  a short uphill walk from the city centre. 4.7★ (6,102 reviews) — what visitors
-  say, hours, and tips.
+description: Bagrati Cathedral stands on Ukimerioni Hill above the Rioni River in Kutaisi, a short uphill walk from the city centre. 4.7★ (6,102 reviews). What visitors say, hours, and tips.
 country: Georgia
 region: Kutaisi
 category: attraction

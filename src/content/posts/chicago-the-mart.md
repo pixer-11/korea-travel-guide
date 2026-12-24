@@ -1,6 +1,6 @@
 ---
 title: "THE MART: Chicago Travel Guide (4.5★)"
-description: "THE MART in Chicago (formally the Merchandise Mart, on the river at 222 W Merchandise Mart Plaza) is the massive wholesale design building on the north bank of the Chicago River, best known for its trade-only furniture showrooms and public design events. 4.5★ (2,590 reviews) — what visitors say, hours, and tips."
+description: THE MART in Chicago (formally the Merchandise Mart, on the river at 222 W Merchandise Mart Plaza) is the massive wholesale design building on the north bank of the Chicago River, best known for its trade-only furniture showrooms and public design events. 4.5★ (2,590 reviews). What visitors say, hours, and tips.
 country: "United States"
 region: "Chicago"
 category: "hidden-gem"

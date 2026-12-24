@@ -1,9 +1,6 @@
 ---
 title: 'Víctor Montes: Where to Eat in Bilbao'
-description: >-
-  Víctor Montes sits on Plaza Nueva (Plaza Berria) in Bilbao's Casco Viejo, in a
-  handsome former market building with a painted facade—come for classic Basque
-  pintxos at the bar and a mid-range sit-down menu in back.
+description: Víctor Montes sits on Plaza Nueva (Plaza Berria) in Bilbao's Casco Viejo, in a handsome former market building with a painted facade. Come for classic Basque pintxos at the bar and a mid-range sit-down menu in back.
 country: Spain
 region: Bilbao
 category: restaurant
@@ -38,13 +35,7 @@ place:
 tags:
   - bilbao
   - local restaurant
-quickAnswer: >-
-  Víctor Montes sits on Plaza Nueva (Plaza Berria) in Bilbao's Casco Viejo, in a
-  handsome former market building with a painted facade—come for classic Basque
-  pintxos at the bar and a mid-range sit-down menu in back. It's genuinely
-  popular (4.4 stars, over 5,000 reviews), so aim for a weekday lunch around 1pm
-  or an early evening pintxo run before 8pm to dodge the crush. Pintxos at the
-  bar are budget-friendly; a seated meal costs more.
+quickAnswer: Víctor Montes sits on Plaza Nueva (Plaza Berria) in Bilbao's Casco Viejo, in a handsome former market building with a painted facade. Come for classic Basque pintxos at the bar and a mid-range sit-down menu in back. It's genuinely popular (4.4 stars, over 5,000 reviews), so aim for a weekday lunch around 1pm or an early evening pintxo run before 8pm to dodge the crush. Pintxos at the bar are budget-friendly; a seated meal costs more.
 faq:
   - q: How do I get to Víctor Montes?
     a: >-

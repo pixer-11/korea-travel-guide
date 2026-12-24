@@ -1,6 +1,6 @@
 ---
 title: "Hac Sa Park: Travel Guide (4.2★)"
-description: "Hac Sa Park sits on Estrada Nova de Hac Sa in Coloane, Macau, directly behind Hac Sa Beach, the black-sand beach that gives the area its name. 4.2★ (139 reviews) — what visitors say, hours, and tips."
+description: Hac Sa Park sits on Estrada Nova de Hac Sa in Coloane, Macau, directly behind Hac Sa Beach, the black-sand beach that gives the area its name. 4.2★ (139 reviews). What visitors say, hours, and tips.
 country: "Macau"
 region: "Hac Sa"
 category: "attraction"

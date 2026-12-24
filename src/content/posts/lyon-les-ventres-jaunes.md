@@ -1,10 +1,6 @@
 ---
 title: 'Les Ventres Jaunes: Where to Eat in Lyon (4.6★)'
-description: >-
-  Les Ventres Jaunes is a "bouchon"-style restaurant on Place Neuve Saint-Jean
-  in Vieux Lyon, serving generous homestyle French cooking (quenelles,
-  andouillette, gratins) in a rustic yellow-toned dining room with exposed
-  rafters. 4.6★ (4,151 reviews) — what visitors say, hours, and tips.
+description: Les Ventres Jaunes is a "bouchon"-style restaurant on Place Neuve Saint-Jean in Vieux Lyon, serving generous homestyle French cooking (quenelles, andouillette, gratins) in a rustic yellow-toned dining room with exposed rafters. 4.6★ (4,151 reviews). What visitors say, hours, and tips.
 country: France
 region: Lyon
 category: restaurant
@@ -66,27 +62,15 @@ quickAnswer: >-
   straight through to 10pm.
 faq:
   - q: Do I need a reservation?
-    a: >-
-      It's not strictly required but strongly recommended, especially for dinner
-      and weekends — this is a well-known spot in Vieux Lyon and tables fill
-      fast.
+    a: It's not strictly required but strongly recommended, especially for dinner and weekends. This is a well-known spot in Vieux Lyon and tables fill fast.
   - q: What's the best time to avoid a wait?
-    a: >-
-      Arrive right at opening — 11:30am for lunch or 6:30pm for dinner. Weekends
-      stay busy continuously from noon to 10pm, so there's no quiet lull to aim
-      for then.
+    a: Arrive right at opening — 11:30am for lunch or 6:30pm for dinner. Weekends stay busy continuously from noon to 10pm, so there's no quiet lull to aim for then.
   - q: How much should I expect to pay?
-    a: >-
-      It's mid-range for Lyon: not a budget bouchon, but reasonable given the
-      generous portions and quality of traditional cooking.
+    a: 'It''s mid-range for Lyon: not a budget bouchon, but reasonable given the generous portions and quality of traditional cooking.'
   - q: How do I get there by public transport?
-    a: >-
-      Take Metro Line D to Vieux Lyon–Cathédrale Saint-Jean station; the
-      restaurant is about a two-minute walk into the old town.
+    a: Take Metro Line D to Vieux Lyon–Cathédrale Saint-Jean station; the restaurant is about a two-minute walk into the old town.
   - q: What should I order?
-    a: >-
-      The quenelle de brochet in nantua sauce and the andouillette are the
-      signature choices, alongside a gratin dauphinois to share.
+    a: The quenelle de brochet in nantua sauce and the andouillette are the signature choices, alongside a gratin dauphinois to share.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-14'

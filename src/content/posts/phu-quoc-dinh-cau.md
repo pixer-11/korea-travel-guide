@@ -1,10 +1,6 @@
 ---
 title: 'Dinh Cậu: Phu Quoc Travel Guide (4.5★)'
-description: >-
-  Dinh Cậu is the small rock-perched shrine and blue-and-white striped
-  lighthouse at the mouth of Duong Dong River — a 10-minute stop that's best
-  done between 7am and 3pm, before the sunset crowds arrive. 4.5★ (3,814
-  reviews) — what visitors say, hours, and tips.
+description: Dinh Cậu is the small rock-perched shrine and blue-and-white striped lighthouse at the mouth of Duong Dong River — a 10-minute stop that's best done between 7am and 3pm, before the sunset crowds arrive. 4.5★ (3,814 reviews). What visitors say, hours, and tips.
 country: Vietnam
 region: Phu Quoc
 category: attraction
@@ -77,27 +73,15 @@ quickAnswer: >-
   to yourself.
 faq:
   - q: How much does it cost to visit Dinh Cậu?
-    a: >-
-      It's free. There's no ticket booth — you walk up the steps and explore the
-      shrine and lighthouse area at your own pace. Small cash donations are
-      welcome if you light incense.
+    a: It's free. There's no ticket booth — you walk up the steps and explore the shrine and lighthouse area at your own pace. Small cash donations are welcome if you light incense.
   - q: What are the opening hours?
-    a: >-
-      Dinh Cậu is open daily from 7am to 8:30pm, so it suits both a morning
-      visit and an evening sunset stop.
+    a: Dinh Cậu is open daily from 7am to 8:30pm, so it suits both a morning visit and an evening sunset stop.
   - q: When is the quietest time to visit?
-    a: >-
-      Between 7am and 3pm on any day of the week. Avoid 5pm to 8pm on weekends,
-      when it's busiest for sunset.
+    a: Between 7am and 3pm on any day of the week. Avoid 5pm to 8pm on weekends, when it's busiest for sunset.
   - q: How long should I spend here?
-    a: >-
-      Most visitors need 15–20 minutes. If you're staying for sunset or want to
-      linger by the harbor, plan for closer to an hour.
+    a: Most visitors need 15–20 minutes. If you're staying for sunset or want to linger by the harbor, plan for closer to an hour.
   - q: What's nearby?
-    a: >-
-      Duong Dong night market is a couple of minutes' walk away, along with the
-      town's fishing harbor and riverside restaurants — easy to combine into one
-      outing.
+    a: Duong Dong night market is a couple of minutes' walk away, along with the town's fishing harbor and riverside restaurants, easy to combine into one outing.
 aiGenerated: true
 draft: false
 updatedDate: '2026-10-31'

@@ -1,10 +1,6 @@
 ---
 title: 'Bell Church: Baguio Travel Guide (4.4★)'
-description: >-
-  Bell Church is a small Buddhist and Taoist temple complex in La Trinidad, just
-  north of Baguio, known for its tiered pagoda gates, dragon-carved balustrades,
-  and a lily pond ringed by hillside views. 4.4★ (2,278 reviews) — what visitors
-  say, hours, and tips.
+description: Bell Church is a small Buddhist and Taoist temple complex in La Trinidad, just north of Baguio, known for its tiered pagoda gates, dragon-carved balustrades, and a lily pond ringed by hillside views. 4.4★ (2,278 reviews). What visitors say, hours, and tips.
 country: Philippines
 region: Baguio
 category: attraction
@@ -48,25 +44,15 @@ quickAnswer: >-
   of the city. Go on a weekday morning if you want the courtyards to yourself.
 faq:
   - q: Is there an entrance fee for Bell Church?
-    a: >-
-      No official ticket — entry is free, though small donation boxes are placed
-      around the shrines and locals typically leave a few coins.
+    a: No official ticket. Entry is free, though small donation boxes are placed around the shrines and locals typically leave a few coins.
   - q: How do I get to Bell Church from central Baguio?
-    a: >-
-      Take a taxi or a La Trinidad-bound jeepney and ask for the Bell Church
-      Road turnoff; the ride takes about 15-20 minutes from Session Road.
+    a: Take a taxi or a La Trinidad-bound jeepney and ask for the Bell Church Road turnoff; the ride takes about 15-20 minutes from Session Road.
   - q: How much time should I set aside?
-    a: >-
-      Most visitors spend 30 to 45 minutes walking the shrine tiers and pond
-      area; longer if you want to sit and take in the valley view.
+    a: Most visitors spend 30 to 45 minutes walking the shrine tiers and pond area; longer if you want to sit and take in the valley view.
   - q: What's the best time of day to visit?
-    a: >-
-      Early morning, before mid-morning tour groups from Baguio arrive — weekend
-      afternoons get the most crowded on the stairways.
+    a: Early morning, before mid-morning tour groups from Baguio arrive. Weekend afternoons get the most crowded on the stairways.
   - q: What else is nearby?
-    a: >-
-      La Trinidad's strawberry farms and vegetable terraces are minutes away,
-      making Bell Church an easy add-on to a half-day valley trip.
+    a: La Trinidad's strawberry farms and vegetable terraces are minutes away, making Bell Church an easy add-on to a half-day valley trip.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-26'

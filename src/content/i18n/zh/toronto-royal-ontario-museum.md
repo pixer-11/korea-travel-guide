@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: toronto-royal-ontario-museum
-srcHash: '07eabc40ef89'
+srcHash: 'b8dc29ddf53e'
 title: 皇家安大略博物馆：多伦多旅行指南（4.7★）
 description: 皇家安大略博物馆位于多伦多布鲁尔西街与女王公园交汇处，紧邻地铁1号线博物馆站。评分4.7★（44,308条评价），这里汇总了游客评价、开放时间和参观建议。
 quickAnswer: 皇家安大略博物馆位于多伦多布鲁尔西街（Bloor Street West）与女王公园（Queen's Park）交汇处，紧邻地铁1号线博物馆站（Museum Station）。这是加拿大规模最大的自然历史与世界文化博物馆，目前周二至周日上午10:00至下午5:30开放，周一闭馆。周末上午11点到下午5点人最多，建议工作日前往，或者赶在上午10点开门时到达。

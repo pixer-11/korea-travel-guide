@@ -1,7 +1,7 @@
 ---
 lang: ja
 slug: abu-dhabi-middle-east-film-comic-con-mefcc-2026
-srcHash: 'b4a7beebf4e3'
+srcHash: '49f7b4247e6b'
 title: ミドル・イースト・フィルム＆コミコン（MEFCC）2026：会期・チケット・会場（アブダビ）
 description: 第14回となるミドル・イースト・フィルム＆コミコン（MEFCC）2026の会期は2026年9月11日〜13日、会場はアブダビのADNECセンター（ADNEC Centre Abu Dhabi）でした。
 quickAnswer: 中東を代表するポップカルチャーの祭典、ミドル・イースト・フィルム＆コミコン（MEFCC）は2026年が第14回でした。会期は2026年9月11日〜13日、会場はアブダビのADNECセンター（ADNEC Centre Abu Dhabi）です。ADNECの展示ホールでは、著名ゲストによるパネルトークやコスプレコンテスト、ゲームゾーン、アーティストアレイのブースなどが展開されるプログラムでした。チケットはMEFCC公式サイトで販売され、1日券と週末通し券の2種類が用意されていました。

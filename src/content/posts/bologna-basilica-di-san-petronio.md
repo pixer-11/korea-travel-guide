@@ -1,8 +1,6 @@
 ---
 title: 'Basilica di San Petronio: Bologna Travel Guide (4.5★)'
-description: >-
-  Basilica di San Petronio sits on Piazza Maggiore in central Bologna, open
-  daily 10am–6pm. 4.5★ (6,509 reviews) — what visitors say, hours, and tips.
+description: Basilica di San Petronio sits on Piazza Maggiore in central Bologna, open daily 10am–6pm. 4.5★ (6,509 reviews). What visitors say, hours, and tips.
 country: Italy
 region: Bologna
 category: attraction

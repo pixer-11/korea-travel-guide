@@ -1,9 +1,6 @@
 ---
 title: 'Pattaya Beach: Travel Guide (4.5★)'
-description: >-
-  Pattaya Beach is the long curved city beach along Beach Road in central
-  Pattaya, running from the North Pattaya end down to Walking Street and Bali
-  Hai Pier. 4.5★ (810 reviews) — what visitors say, hours, and tips.
+description: Pattaya Beach is the long curved city beach along Beach Road in central Pattaya, running from the North Pattaya end down to Walking Street and Bali Hai Pier. 4.5★ (810 reviews). What visitors say, hours, and tips.
 country: Thailand
 region: Pattaya
 category: attraction

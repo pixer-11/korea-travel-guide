@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: vancouver-international-buddhist-temple
-srcHash: 'f4c455a828f4'
+srcHash: '37152f9720f1'
 title: '국제불교사원: 밴쿠버 여행 가이드 (4.7★)'
 description: 국제불교사원(International Buddhist Temple)은 밴쿠버 다운타운에서 차로 남쪽으로 30분쯤 떨어진 리치먼드의 스티브스턴 하이웨이 9160번지(9160 Steveston Highway)에 있습니다. 평점 4.7★(리뷰 1,694개)을 받은 이곳의 방문객 후기와 운영 시간, 여행 팁을 정리했습니다.
 quickAnswer: 국제불교사원(International Buddhist Temple)은 리치먼드의 스티브스턴 하이웨이 9160번지(9160 Steveston Highway)에 있으며, 밴쿠버 다운타운에서 남쪽으로 차를 타고 30분쯤 가면 닿습니다. 중국 황실 양식으로 지은 사원으로 안뜰에 정원이 있고, 둘러보는 데 60~90분 정도 걸립니다. 현재 운영 시간은 오전 9시~오후 5시입니다. 가장 한적한 때는 평일 오전 9시~10시와 오후 4시~5시이며, 주말에는 오전 10시부터 오후 5시까지 내내 붐빕니다.

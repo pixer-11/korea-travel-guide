@@ -1,6 +1,6 @@
 ---
 title: "Cultural Pavilion of the Republic: Los Cabos Travel Guide"
-description: "The Cultural Pavilion of the Republic (Pabellón Cultural de la República) is a public cultural centre on Blvd. Paseo de la Marina in Centro, Cabo San Lucas, with a large auditorium for performances and space for exhibitions. 4.3★ (1,144 reviews) — what visitors say, hours, and tips."
+description: The Cultural Pavilion of the Republic (Pabellón Cultural de la República) is a public cultural centre on Blvd. Paseo de la Marina in Centro, Cabo San Lucas, with a large auditorium for performances and space for exhibitions. 4.3★ (1,144 reviews). What visitors say, hours, and tips.
 country: "Mexico"
 region: "Los Cabos"
 category: "attraction"

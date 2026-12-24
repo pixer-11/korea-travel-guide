@@ -1,9 +1,6 @@
 ---
 title: 'Bu Qtair Restaurant: Where to Eat in Jumeirah (4.2★)'
-description: >-
-  Bu Qtair is a no-frills, pick-your-fish shack near Umm Suqeim's fishing
-  harbour, known for fried and curried seafood eaten at plastic tables by the
-  water. 4.2★ (11,602 reviews) — what visitors say, hours, and tips.
+description: Bu Qtair is a no-frills, pick-your-fish shack near Umm Suqeim's fishing harbour, known for fried and curried seafood eaten at plastic tables by the water. 4.2★ (11,602 reviews). What visitors say, hours, and tips.
 country: United Arab Emirates
 region: Jumeirah
 category: restaurant
@@ -63,36 +60,18 @@ place:
 tags:
   - jumeirah
   - street food
-quickAnswer: >-
-  Bu Qtair is a no-frills, pick-your-fish shack near Umm Suqeim's fishing
-  harbour, known for fried and curried seafood eaten at plastic tables by the
-  water. It's well-visited, so aim for the calmer 10pm–11pm window on weekdays
-  or 12pm–1pm on weekends — avoid Saturday and Sunday afternoons, when it's
-  busiest from 1pm onward. Expect a mid-range bill, cash and card both fine, and
-  a 20–40 minute wait if you go at peak times.
+quickAnswer: Bu Qtair is a no-frills, pick-your-fish shack near Umm Suqeim's fishing harbour, known for fried and curried seafood eaten at plastic tables by the water. It's well-visited, so aim for the calmer 10pm–11pm window on weekdays or 12pm–1pm on weekends. Avoid Saturday and Sunday afternoons, when it's busiest from 1pm onward. Expect a mid-range bill, cash and card both fine, and a 20–40 minute wait if you go at peak times.
 faq:
   - q: How do I get to Bu Qtair without a car?
-    a: >-
-      There's no nearby metro stop, so the easiest way is a taxi or ride-hailing
-      app (Uber/Careem) directly to Old 32B Street in Umm Suqeim 2, behind the
-      fishing harbour.
+    a: There's no nearby metro stop, so the easiest way is a taxi or ride-hailing app (Uber/Careem) directly to Old 32B Street in Umm Suqeim 2, behind the fishing harbour.
   - q: What's the best time to avoid crowds?
-    a: >-
-      On weekdays, it's quietest between 10pm and 11pm. On weekends, aim for
-      12pm–1pm right at opening, and steer clear of 1pm onward when it gets
-      busiest.
+    a: On weekdays, it's quietest between 10pm and 11pm. On weekends, aim for 12pm–1pm right at opening, and steer clear of 1pm onward when it gets busiest.
   - q: How much does a meal cost?
-    a: >-
-      It's mid-range and priced by weight of fish/seafood chosen, so cost varies
-      with what and how much you order — not a fixed set menu.
+    a: It's mid-range and priced by weight of fish/seafood chosen, so cost varies with what and how much you order — not a fixed set menu.
   - q: Is Friday different from other days?
-    a: >-
-      Yes — Bu Qtair opens later on Friday, at 1pm instead of 11:30am, and
-      closes at the usual 11:30pm.
+    a: Yes, Bu Qtair opens later on Friday, at 1pm instead of 11:30am, and closes at the usual 11:30pm.
   - q: What should I order?
-    a: >-
-      Try the fried pomfret or kingfish, jumbo shrimp done curry-style, and
-      garlic naan to soak up the tamarind chili sauce.
+    a: Try the fried pomfret or kingfish, jumbo shrimp done curry-style, and garlic naan to soak up the tamarind chili sauce.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-09'

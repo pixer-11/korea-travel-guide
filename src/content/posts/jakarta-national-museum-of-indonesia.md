@@ -1,10 +1,6 @@
 ---
 title: 'National Museum of Indonesia: Jakarta Travel Guide (4.7★)'
-description: >-
-  The National Museum of Indonesia (often called Museum Gajah, the "Elephant
-  Museum," for the bronze elephant statue out front) sits on Jl. Medan Merdeka
-  Barat in Gambir, Central Jakarta, facing Merdeka Square. 4.7★ (21,228 reviews)
-  — what visitors say, hours, and tips.
+description: The National Museum of Indonesia (often called Museum Gajah, the "Elephant Museum," for the bronze elephant statue out front) sits on Jl. Medan Merdeka Barat in Gambir, Central Jakarta, facing Merdeka Square. 4.7★ (21,228 reviews). What visitors say, hours, and tips.
 country: Indonesia
 region: Jakarta
 category: attraction

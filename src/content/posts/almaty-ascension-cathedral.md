@@ -1,6 +1,6 @@
 ---
 title: "Ascension Cathedral: Almaty Travel Guide (4.8★)"
-description: "Ascension Cathedral stands in Panfilov Park in central Almaty: a wooden Russian Orthodox cathedral consecrated in 1907 that still holds regular services. 4.8★ (7,169 reviews) — what visitors say, hours, and tips."
+description: 'Ascension Cathedral stands in Panfilov Park in central Almaty: a wooden Russian Orthodox cathedral consecrated in 1907 that still holds regular services. 4.8★ (7,169 reviews). What visitors say, hours, and tips.'
 country: "Kazakhstan"
 region: "Almaty"
 category: "attraction"

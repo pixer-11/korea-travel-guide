@@ -1,6 +1,6 @@
 ---
 title: "Eastern Market: Washington DC Travel Guide (4.5★)"
-description: "Eastern Market in Washington DC's Capitol Hill neighborhood is the city's oldest continually operating public market, open Tuesday through Sunday (closed Monday) at 225 7th St SE. 4.5★ (4,468 reviews) — what visitors say, hours, and tips."
+description: Eastern Market in Washington DC's Capitol Hill neighborhood is the city's oldest continually operating public market, open Tuesday through Sunday (closed Monday) at 225 7th St SE. 4.5★ (4,468 reviews). What visitors say, hours, and tips.
 country: "United States"
 region: "Washington DC"
 category: "hidden-gem"

@@ -1,10 +1,6 @@
 ---
 title: 'Janpath Market: New Delhi Travel Guide (4.2★)'
-description: >-
-  Janpath Market is an open-air shopping street on Janpath Road in Connaught
-  Place, New Delhi, lined with stalls selling clothing, home accessories,
-  Tibetan and Kashmiri crafts, and souvenirs. 4.2★ (74,661 reviews) — what
-  visitors say, hours, and tips.
+description: Janpath Market is an open-air shopping street on Janpath Road in Connaught Place, New Delhi, lined with stalls selling clothing, home accessories, Tibetan and Kashmiri crafts, and souvenirs. 4.2★ (74,661 reviews). What visitors say, hours, and tips.
 country: India
 region: New Delhi
 category: hidden-gem

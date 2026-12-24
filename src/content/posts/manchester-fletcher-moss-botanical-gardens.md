@@ -1,9 +1,6 @@
 ---
 title: 'Fletcher Moss Botanical Gardens: Manchester Travel Guide'
-description: >-
-  Fletcher Moss Botanical Gardens is a free public garden on Stenner Lane in
-  Didsbury, south Manchester, open 7am to 8:30pm every day. 4.7★ (3,702 reviews)
-  — what visitors say, hours, and tips.
+description: Fletcher Moss Botanical Gardens is a free public garden on Stenner Lane in Didsbury, south Manchester, open 7am to 8:30pm every day. 4.7★ (3,702 reviews). What visitors say, hours, and tips.
 country: United Kingdom
 region: Manchester
 category: hidden-gem

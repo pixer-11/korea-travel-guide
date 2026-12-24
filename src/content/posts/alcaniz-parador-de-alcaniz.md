@@ -54,27 +54,15 @@ quickAnswer: >-
   region, and the hilltop location means you'll want a car.
 faq:
   - q: How do I get to Parador de Alcañiz without a car?
-    a: >-
-      It's difficult — the hotel sits on a hill outside town, so if you arrive
-      by bus in central Alcañiz, take a short taxi ride up rather than walking
-      with luggage.
+    a: It's difficult. The hotel sits on a hill outside town, so if you arrive by bus in central Alcañiz, take a short taxi ride up rather than walking with luggage.
   - q: Is it worth visiting if I'm not staying overnight?
-    a: >-
-      Yes — non-guests can walk the exterior grounds and ramparts, and the bar
-      and restaurant are open to visitors, though a table is best booked ahead.
+    a: Yes, non-guests can walk the exterior grounds and ramparts, and the bar and restaurant are open to visitors, though a table is best booked ahead.
   - q: What's the best time of day to visit?
-    a: >-
-      Late afternoon into sunset, when the stone tower catches the light and the
-      valley view from the terrace is at its best.
+    a: Late afternoon into sunset, when the stone tower catches the light and the valley view from the terrace is at its best.
   - q: How far is it from Zaragoza or the coast?
-    a: >-
-      About 90 minutes' drive from Zaragoza and a similar distance from the
-      Tarragona coastline, making it a natural stopover between the two.
+    a: About 90 minutes' drive from Zaragoza and a similar distance from the Tarragona coastline, making it a natural stopover between the two.
   - q: What else is nearby worth combining with a stay?
-    a: >-
-      The old town of Alcañiz, a 15–20 minute walk or short drive downhill, has
-      the Plaza de España, the Lonja exchange building, and the Ayuntamiento
-      worth an hour or two of exploring.
+    a: The old town of Alcañiz, a 15–20 minute walk or short drive downhill, has the Plaza de España, the Lonja exchange building, and the Ayuntamiento worth an hour or two of exploring.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-21'

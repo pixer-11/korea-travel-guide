@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: auckland-auckland-museum
-srcHash: '08abb2801c29'
+srcHash: 'e82b753637f0'
 title: 'Museo de Auckland (Auckland Museum): guía de viaje (4.7★)'
 description: En lo alto de la colina del Auckland Domain, en Parnell, se alza el Museo de Auckland, a unos 15 minutos a pie de las estaciones de tren de Grafton y Parnell. Con una valoración de 4.7★ (14,969 reseñas), aquí encontrará la opinión de los visitantes, los horarios y consejos prácticos.
 quickAnswer: En lo alto de la colina del Auckland Domain, en Parnell, se alza el Museo de Auckland, a unos 15 minutos a pie de las estaciones de tren de Grafton y Parnell. Para recorrer con calma las salas maoríes y del Pacífico, la exposición sobre volcanes y las salas conmemorativas de la guerra, conviene reservar entre 2–3 horas. Actualmente abre de 10am–5pm entre semana, amplía su horario hasta las 8:30pm los martes y los fines de semana abre ya a las 9am. Como los horarios varían a lo largo del año, consulte la web oficial antes de ir.

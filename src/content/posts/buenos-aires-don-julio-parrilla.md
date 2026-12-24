@@ -1,9 +1,6 @@
 ---
 title: 'Don Julio Parrilla: Where to Eat in Buenos Aires (4.4★)'
-description: >-
-  Don Julio Parrilla is a high-end steakhouse at Guatemala 4699, on the corner
-  of Gurruchaga in Palermo Soho, Buenos Aires. 4.4★ (20,019 reviews) — what
-  visitors say, hours, and tips.
+description: Don Julio Parrilla is a high-end steakhouse at Guatemala 4699, on the corner of Gurruchaga in Palermo Soho, Buenos Aires. 4.4★ (20,019 reviews). What visitors say, hours, and tips.
 country: Argentina
 region: Buenos Aires
 category: restaurant

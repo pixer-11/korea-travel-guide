@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bremen-burgerpark-bremen
-srcHash: 'd726fe30adba'
+srcHash: '01592be4b5ed'
 title: 'Bürgerpark: guía de viaje de Bremen (4.8★)'
 description: 'El Bürgerpark es el gran parque paisajístico decimonónico de Bremen. Se llega a pie desde la Hauptbahnhof en unos diez minutos: basta cruzar hacia el norte la explanada de la Bürgerweide. Valoración de 4.8★ (2,711 reseñas), con opiniones de visitantes, horarios y consejos.'
 quickAnswer: El Bürgerpark es el gran parque paisajístico que Bremen creó en el siglo XIX. Desde la Hauptbahnhof se llega en unos diez minutos a pie, cruzando hacia el norte la explanada de la Bürgerweide. Según Google, permanece abierto las 24 horas. Para recorrer el Emmasee, la Meierei y el Hollersee bastan dos o tres horas. Si quiere adentrarse también en el Stadtwald, cuente con media jornada.

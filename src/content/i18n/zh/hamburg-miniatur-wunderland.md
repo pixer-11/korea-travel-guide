@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: hamburg-miniatur-wunderland
-srcHash: 'c506e89a0e60'
+srcHash: '61a520f564da'
 title: 微缩景观世界：汉堡旅行指南（4.8★）
 description: 微缩景观世界（Miniatur Wunderland）是全球最大的模型铁路，坐落在汉堡仓库城Kehrwieder 2的一座红砖仓库里，占了好几层楼，从地铁Baumwall站（U3）步行过去不远。评分4.8★（115,062条评价），本文汇总游客口碑、开放时间和参观贴士。
 quickAnswer: 微缩景观世界（Miniatur Wunderland）是全球最大的模型铁路，位于汉堡仓库城（Speicherstadt）Kehrwieder 2，整整占据一座红砖仓库的好几层，从地铁Baumwall站（U3）步行很快就到。建议提前在网上预订分时段门票，并留出三到四小时。周末上午晚些时候至傍晚人最多，尽量避开；最清静的时段是周六早上8点刚开门时，以及周五最后一小时，即下午6点–晚上7点。

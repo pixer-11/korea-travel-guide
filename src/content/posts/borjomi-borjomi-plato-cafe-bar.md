@@ -1,6 +1,6 @@
 ---
 title: "Borjomi Plato Cafe&Bar: Travel Guide (4.4★)"
-description: "Borjomi Plato Cafe&Bar is a mid-range bar and grill in Borjomi, the Georgian spa town known for its mineral water. 4.4★ (190 reviews) — what visitors say, hours, and tips."
+description: Borjomi Plato Cafe&Bar is a mid-range bar and grill in Borjomi, the Georgian spa town known for its mineral water. 4.4★ (190 reviews). What visitors say, hours, and tips.
 country: "Georgia"
 region: "Borjomi"
 category: "attraction"

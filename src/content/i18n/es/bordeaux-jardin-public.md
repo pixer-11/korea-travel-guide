@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bordeaux-jardin-public
-srcHash: '454af530afb5'
+srcHash: '34f2ebc9650c'
 title: 'Jardin public: Guía de viaje de Burdeos (4,6★)'
 description: 'El Jardin public es el gran parque de estilo inglés de Burdeos, situado en el extremo norte del barrio de Chartrons, abierto todos los días de 7:00 a 20:00. 4,6★ (14.726 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Jardin public es el gran parque de estilo inglés de Burdeos, situado en el extremo norte del barrio de Chartrons, abierto todos los días de 7:00 a 20:00. Se trata de un lugar muy visitado, así que las mañanas resultan más tranquilas que las tardes de fin de semana. Merece la pena acercarse por el lago, los senderos del arboreto y el museo de historia natural que alberga, y conviene reservar una hora o dos para la visita.

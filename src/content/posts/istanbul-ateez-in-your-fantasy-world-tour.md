@@ -26,7 +26,7 @@ faq:
   - q: How were official tickets sold?
     a: Tickets were sold through the official ticketing partner announced via ATEEZ's or the promoter's verified channels.
   - q: Has ATEEZ performed in Istanbul before?
-    a: No — the date was announced as the group's first appearance in the city, part of the IN YOUR FANTASY World Tour.
+    a: No, the date was announced as the group's first appearance in the city, part of the IN YOUR FANTASY World Tour.
   - q: How many days does a concert trip to Istanbul take?
     a: 'Three to four days covers a trip like this: one for arrival, one for the concert day including queueing, and one or two for Istanbul''s major sights such as Hagia Sophia and Topkapi Palace.'
   - q: What's the weather like in Istanbul in mid-August?

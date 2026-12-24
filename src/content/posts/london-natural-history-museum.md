@@ -1,9 +1,6 @@
 ---
 title: 'Natural History Museum: London Travel Guide (4.6★)'
-description: >-
-  The Natural History Museum in South Kensington, London, opens daily from
-  10:00am to 5:50pm, and general admission is free. 4.6★ (39,624 reviews) — what
-  visitors say, hours, and tips.
+description: The Natural History Museum in South Kensington, London, opens daily from 10:00am to 5:50pm, and general admission is free. 4.6★ (39,624 reviews). What visitors say, hours, and tips.
 country: United Kingdom
 region: London
 category: attraction

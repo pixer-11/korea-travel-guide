@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: teshima-teshima-yokoo-house
-srcHash: '430853a1c5a2'
+srcHash: 'c79840db009e'
 title: 'Casa Yokoo de Teshima (Teshima Yokoo House): guía de viaje (4.2★)'
 description: 'En Ieura, el pueblo portuario de Teshima, una antigua vivienda particular se ha convertido en galería dedicada al artista Tadanori Yokoo: es la Casa Yokoo de Teshima. 4.2★ (573 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: La Casa Yokoo de Teshima ocupa una antigua vivienda particular de Ieura, el pueblo portuario de Teshima, reconvertida en galería dedicada al artista Tadanori Yokoo. Se llega en pocos minutos a pie desde el puerto de Ieura y la visita dura alrededor de una hora. Actualmente abre de 10am a 4pm y cierra los martes. Como el horario varía a lo largo del año, conviene consultar la página oficial de Benesse Art Site antes de reservar el ferri.

@@ -1,9 +1,6 @@
 ---
 title: 'Selamat Datang Monument: Jakarta Travel Guide (4.7★)'
-description: >-
-  The Selamat Datang Monument (Welcome Monument) sits at the heart of Bundaran
-  HI, Jakarta's famous traffic roundabout in Menteng, Central Jakarta. 4.7★
-  (8,663 reviews) — what visitors say, hours, and tips.
+description: The Selamat Datang Monument (Welcome Monument) sits at the heart of Bundaran HI, Jakarta's famous traffic roundabout in Menteng, Central Jakarta. 4.7★ (8,663 reviews). What visitors say, hours, and tips.
 country: Indonesia
 region: Jakarta
 category: attraction
@@ -49,30 +46,15 @@ quickAnswer: >-
   rather than walking up to the statue itself.
 faq:
   - q: Is there an entrance fee for the Selamat Datang Monument?
-    a: >-
-      No. It sits in the middle of a public roundabout (Bundaran HI), so you
-      view it from surrounding pavements and bridges for free — there's no
-      ticket or gate.
+    a: No. It sits in the middle of a public roundabout (Bundaran HI), so you view it from surrounding pavements and bridges for free. There's no ticket or gate.
   - q: How do I get to Bundaran HI / the Selamat Datang Monument?
-    a: >-
-      Take the MRT to Bundaran HI Station, the line's northern terminus, or a
-      TransJakarta bus to the Bundaran HI shelter. Both are a short walk from
-      the monument.
+    a: Take the MRT to Bundaran HI Station, the line's northern terminus, or a TransJakarta bus to the Bundaran HI shelter. Both are a short walk from the monument.
   - q: What's the best time to visit?
-    a: >-
-      Late afternoon to early evening for golden light and fountain
-      illumination, or Sunday morning before 9am during Car Free Day when Jalan
-      Thamrin closes to traffic.
+    a: Late afternoon to early evening for golden light and fountain illumination, or Sunday morning before 9am during Car Free Day when Jalan Thamrin closes to traffic.
   - q: How long should I spend here?
-    a: >-
-      Ten to fifteen minutes is enough for the monument itself. Most visitors
-      combine it with a walk toward Grand Indonesia or Plaza Indonesia malls
-      nearby.
+    a: Ten to fifteen minutes is enough for the monument itself. Most visitors combine it with a walk toward Grand Indonesia or Plaza Indonesia malls nearby.
   - q: Can I walk right up to the statue?
-    a: >-
-      No — it stands inside an active fountain surrounded by traffic. View it
-      from the pedestrian bridge near Bundaran HI MRT station or the roadside
-      plazas instead.
+    a: No, it stands inside an active fountain surrounded by traffic. View it from the pedestrian bridge near Bundaran HI MRT station or the roadside plazas instead.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-08'

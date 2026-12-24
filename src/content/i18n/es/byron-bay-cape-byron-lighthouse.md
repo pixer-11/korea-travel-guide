@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: byron-bay-cape-byron-lighthouse
-srcHash: 'c2cdfdf570a9'
+srcHash: '1aae150912fe'
 title: 'Faro de Cabo Byron: guía de viaje de Byron Bay (4.7★)'
 description: En el extremo de Lighthouse Rd, a unos 3 km del centro de Byron Bay, el Faro de Cabo Byron (Cape Byron Lighthouse) corona el promontorio que marca el punto más oriental de la Australia continental. Con una valoración de 4.7★ (9,601 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: A unos 3 km del centro de Byron Bay, en el extremo de Lighthouse Rd, el Faro de Cabo Byron (Cape Byron Lighthouse) se alza sobre el promontorio que constituye el punto más oriental de la Australia continental. Para subir, lo mejor es recorrer el circuito del Cape Byron Walking Track desde Clarkes Beach o The Pass. Calcule entre dos y tres horas para completar el sendero y visitar el faro, e intente llegar al amanecer o durante la migración de ballenas, de junio a noviembre.

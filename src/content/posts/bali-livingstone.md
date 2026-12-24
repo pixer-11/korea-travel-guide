@@ -72,29 +72,15 @@ quickAnswer: >-
   for dinner or weekends.
 faq:
   - q: Do I need a reservation at Livingstone?
-    a: >-
-      It's not always required for small groups at off-peak hours, but given its
-      popularity (4.8 rating, 14,000+ reviews), booking ahead is strongly
-      recommended for dinner, weekends, and larger parties.
+    a: It's not always required for small groups at off-peak hours, but given its popularity (4.8 rating, 14,000+ reviews), booking ahead is strongly recommended for dinner, weekends, and larger parties.
   - q: How much does a meal cost?
-    a: >-
-      It sits at a moderate price level for Bali — expect mid-range prices for
-      mains and slightly higher for cocktails. Exact prices shift, so check the
-      current menu on-site or via their listed contact channels.
+    a: It sits at a moderate price level for Bali. Expect mid-range prices for mains and slightly higher for cocktails. Exact prices shift, so check the current menu on-site or via their listed contact channels.
   - q: What's the best time to visit to avoid crowds?
-    a: >-
-      Weekday mornings around opening time or the 3–5pm gap between lunch and
-      dinner tend to be quieter than weekend brunch or evening hours.
+    a: Weekday mornings around opening time or the 3–5pm gap between lunch and dinner tend to be quieter than weekend brunch or evening hours.
   - q: How do I get to Livingstone without a car?
-    a: >-
-      Ride-hailing apps like Gojek or Grab cover the area, though you may need
-      to walk a short distance to a designated pickup point on Jl. Petitenget.
-      Scooter rental is the most flexible option for getting around Kerobokan.
+    a: Ride-hailing apps like Gojek or Grab cover the area, though you may need to walk a short distance to a designated pickup point on Jl. Petitenget. Scooter rental is the most flexible option for getting around Kerobokan.
   - q: What's nearby if I want to make a half-day of it?
-    a: >-
-      Petitenget Beach, several beach clubs, and Seminyak's main shopping
-      streets are all a short drive or scooter ride from Livingstone, making it
-      easy to pair with a beach or shopping stop.
+    a: Petitenget Beach, several beach clubs, and Seminyak's main shopping streets are all a short drive or scooter ride from Livingstone, making it easy to pair with a beach or shopping stop.
 aiGenerated: true
 updatedDate: '2026-11-26'
 ---

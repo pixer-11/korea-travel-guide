@@ -54,31 +54,15 @@ quickAnswer: >-
   from the main marina/bus station along the harbor front — no car needed.
 faq:
   - q: How much time should I budget for Bodrum Castle?
-    a: >-
-      Plan on 2-3 hours if you want to properly see the Museum of Underwater
-      Archaeology, including the Uluburun Shipwreck Hall, rather than just
-      walking the exterior walls.
+    a: Plan on 2-3 hours if you want to properly see the Museum of Underwater Archaeology, including the Uluburun Shipwreck Hall, rather than just walking the exterior walls.
   - q: How do I get to Bodrum Castle without a car?
-    a: >-
-      It's a 10-15 minute walk along the harbor promenade from the otogar (bus
-      station) or marina area — just follow the waterfront with the sea on one
-      side. Dolmuş minibuses from other peninsula towns also drop nearby.
+    a: It's a 10-15 minute walk along the harbor promenade from the otogar (bus station) or marina area. Just follow the waterfront with the sea on one side. Dolmuş minibuses from other peninsula towns also drop nearby.
   - q: When is the best time to visit to avoid crowds?
-    a: >-
-      Go right at opening or in the last couple of hours before closing.
-      Mid-morning to early afternoon is when cruise-ship groups tend to arrive,
-      so those hours get busiest.
+    a: Go right at opening or in the last couple of hours before closing. Mid-morning to early afternoon is when cruise-ship groups tend to arrive, so those hours get busiest.
   - q: Is Bodrum Castle worth visiting if I'm not into museums?
-    a: >-
-      Yes — even a walk around the ramparts and towers gives sweeping views over
-      both of Bodrum's harbor bays and, on clear days, toward the Greek island
-      of Kos, plus visible carved stones reused from the ancient Mausoleum at
-      Halicarnassus.
+    a: Yes, even a walk around the ramparts and towers gives sweeping views over both of Bodrum's harbor bays and, on clear days, toward the Greek island of Kos, plus visible carved stones reused from the ancient Mausoleum at Halicarnassus.
   - q: What's nearby after visiting the castle?
-    a: >-
-      The Bodrum bazaar and the café-lined harbor promenade are immediately
-      adjacent, making it easy to combine the castle with a stroll through the
-      old town.
+    a: The Bodrum bazaar and the café-lined harbor promenade are immediately adjacent, making it easy to combine the castle with a stroll through the old town.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-28'

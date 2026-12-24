@@ -1,7 +1,7 @@
 ---
 lang: ja
 slug: vancouver-international-buddhist-temple
-srcHash: 'f4c455a828f4'
+srcHash: '37152f9720f1'
 title: 国際仏教寺院：バンクーバー旅行ガイド（4.7★）
 description: 国際仏教寺院（International Buddhist Temple）は、バンクーバー中心部から車で南へ約30分のリッチモンド、9160 Steveston Highwayにあります。評価は4.7★（1,694件のレビュー）です。訪れた人の声や開門時間、見学のコツをまとめました。
 quickAnswer: 国際仏教寺院（International Buddhist Temple）があるのは、リッチモンドの9160 Steveston Highwayです。バンクーバー中心部からは車で南へ30分ほどかかります。中国の宮廷様式で建てられた寺院で、中庭には庭園があり、見学の所要時間は60〜90分が目安です。現在の開門時間は午前9時〜午後5時です。平日なら午前9時〜10時と午後4時〜5時が比較的静かです。週末は午前10時〜午後5時まで混雑が続きます。

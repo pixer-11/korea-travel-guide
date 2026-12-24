@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: mexico-city-museo-nacional-de-antropologia
-srcHash: '41b9ec8a19e4'
+srcHash: 'af05c2d9c4fa'
 title: '국립인류학박물관: 멕시코시티 여행 가이드'
 description: 국립인류학박물관은 멕시코시티 폴랑코 끝자락, 차풀테펙 숲 안의 레포르마 대로변에 있습니다. 평점 4.8★(리뷰 92,473건)을 받은 이곳의 방문객 후기와 운영 시간, 관람 팁을 소개합니다.
 quickAnswer: 국립인류학박물관(Museo Nacional de Antropología)은 멕시코시티 폴랑코(Polanco) 끝자락, 차풀테펙 숲(Bosque de Chapultepec) 안의 레포르마 대로(Paseo de la Reforma)변에 있습니다. 아스테카의 태양의 돌과 올멕 거석 두상을 비롯해 멕시코 최고의 스페인 정복 이전 미술품을 소장하고 있습니다. 화요일부터 일요일까지 오전 9시~오후 5시에 문을 열고, 월요일은 휴관입니다. 주말에는 오전 10시부터 오후 5시까지 관람객이 몰리므로 평일에 가거나 오전 9시에 맞춰 도착하는 편이 좋습니다.

@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: bocaue-post-malone-live-in-manila
-srcHash: '857fdae9c03e'
+srcHash: '5066786909c5'
 title: 波兹·马龙马尼拉演唱会须知（保卡韦）
 description: 波兹·马龙（Post Malone）的演出日程为2026年9月29日，地点是马尼拉大都会以北、布拉干省保卡韦的菲律宾体育馆。
 quickAnswer: 作为最新一轮世界巡演中的一站，波兹·马龙（Post Malone）在布拉干省保卡韦（Bocaue）菲律宾体育馆（Philippine Arena）的演出日程为2026年9月29日。入场时间和演出时间始终没有对外公布，这场演出唯一明确的就是日期。

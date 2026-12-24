@@ -1,6 +1,6 @@
 ---
 title: "Mirador de Sán Cristobal: Cusco Travel Guide (4.7★)"
-description: "Mirador de Sán Cristobal is a free-standing viewpoint on the San Cristóbal hillside of Cusco (address F2PC+J52, Don Bosco), looking down over the red tile roofs to the Plaza de Armas. 4.7★ (787 reviews) — what visitors say, hours, and tips."
+description: Mirador de Sán Cristobal is a free-standing viewpoint on the San Cristóbal hillside of Cusco (address F2PC+J52, Don Bosco), looking down over the red tile roofs to the Plaza de Armas. 4.7★ (787 reviews). What visitors say, hours, and tips.
 country: "Peru"
 region: "Cusco"
 category: "attraction"

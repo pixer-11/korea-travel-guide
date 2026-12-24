@@ -1,9 +1,6 @@
 ---
 title: 'Banteay Srei Temple: Siem Reap Travel Guide (4.8★)'
-description: >-
-  Banteay Srei Temple sits about 25–30km northeast of central Siem Reap, inside
-  the wider Angkor Archaeological Park, and is open daily from 7:30am to 5:30pm.
-  4.8★ (2,161 reviews) — what visitors say, hours, and tips.
+description: Banteay Srei Temple sits about 25–30km northeast of central Siem Reap, inside the wider Angkor Archaeological Park, and is open daily from 7:30am to 5:30pm. 4.8★ (2,161 reviews). What visitors say, hours, and tips.
 country: Cambodia
 region: Siem Reap
 category: attraction
@@ -63,14 +60,7 @@ place:
 tags:
   - siem reap
   - Banteay Srei
-quickAnswer: >-
-  Banteay Srei Temple sits about 25–30km northeast of central Siem Reap, inside
-  the wider Angkor Archaeological Park, and is open daily from 7:30am to 5:30pm.
-  It's busiest on weekends between 9am and 4pm, so aim for a weekday visit — the
-  whole site is quietest from 8am to 9am and 4pm to 5pm on weekdays, and busiest
-  from 10am to 12pm. Budget 45 minutes to an hour for the carvings alone, and
-  pair it with a stop at Banteay Samre or the Cambodia Landmine Museum on the
-  same drive.
+quickAnswer: Banteay Srei Temple sits about 25–30km northeast of central Siem Reap, inside the wider Angkor Archaeological Park, and is open daily from 7:30am to 5:30pm. It's busiest on weekends between 9am and 4pm, so aim for a weekday visit. The whole site is quietest from 8am to 9am and 4pm to 5pm on weekdays, and busiest from 10am to 12pm. Budget 45 minutes to an hour for the carvings alone, and pair it with a stop at Banteay Samre or the Cambodia Landmine Museum on the same drive.
 faq:
   - q: How do I get to Banteay Srei Temple from Siem Reap?
     a: >-

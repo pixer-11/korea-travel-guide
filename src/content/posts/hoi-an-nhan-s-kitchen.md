@@ -62,39 +62,18 @@ place:
 tags:
   - hoi an
   - local restaurant
-quickAnswer: >-
-  Nhan's Kitchen is a budget-friendly, locally run restaurant at 167 Trần Nhân
-  Tông in Hoi An, prized for cheap, home-style Vietnamese and Hoi An specialty
-  dishes (cao lầu, white rose dumplings, bánh xèo) served fast and fresh. With a
-  4.9 rating from over 5,600 reviews, it's one of the most consistently praised
-  budget eats in town — go for lunch or early dinner and expect a short wait
-  during peak season.
+quickAnswer: Nhan's Kitchen is a budget-friendly, locally run restaurant at 167 Trần Nhân Tông in Hoi An, prized for cheap, home-style Vietnamese and Hoi An specialty dishes (cao lầu, white rose dumplings, bánh xèo) served fast and fresh. With a 4.9 rating from over 5,600 reviews, it's one of the most consistently praised budget eats in town. Go for lunch or early dinner and expect a short wait during peak season.
 faq:
   - q: Is Nhan's Kitchen inside the Old Town walking zone?
-    a: >-
-      No — the address (167 Trần Nhân Tông, Hội An Đông) is just outside the
-      pedestrian Ancient Town core, so plan a short bike ride, walk, or
-      taxi/Grab rather than expecting to pass it on a stroll through the lantern
-      streets.
+    a: No, the address (167 Trần Nhân Tông, Hội An Đông) is just outside the pedestrian Ancient Town core, so plan a short bike ride, walk, or taxi/Grab rather than expecting to pass it on a stroll through the lantern streets.
   - q: What should I order?
-    a: >-
-      Start with cao lầu and white rose dumplings, both Hoi An specialties, then
-      add bánh xèo (crispy pancake) and spring rolls to share across the table.
+    a: Start with cao lầu and white rose dumplings, both Hoi An specialties, then add bánh xèo (crispy pancake) and spring rolls to share across the table.
   - q: How much does a meal cost?
-    a: >-
-      It's listed at the lowest price tier, meaning a full meal typically runs
-      cheap by international standards — expect casual local-restaurant pricing
-      rather than tourist-menu markups, but confirm current prices on-site.
+    a: It's listed at the lowest price tier, meaning a full meal typically runs cheap by international standards. Expect casual local-restaurant pricing rather than tourist-menu markups, but confirm current prices on-site.
   - q: When is the best time to visit to avoid crowds?
-    a: >-
-      Aim for lunch around 11:30am–1pm or dinner before 6pm; the dry season
-      (Feb–July) is busiest, so arriving right at opening helps avoid a wait
-      given its popularity.
+    a: Aim for lunch around 11:30am–1pm or dinner before 6pm; the dry season (Feb–July) is busiest, so arriving right at opening helps avoid a wait given its popularity.
   - q: Do I need a reservation?
-    a: >-
-      It's a casual, high-turnover local kitchen, so reservations aren't typical
-      — just be prepared for a short queue at peak meal times given its strong
-      reputation.
+    a: It's a casual, high-turnover local kitchen, so reservations aren't typical — just be prepared for a short queue at peak meal times given its strong reputation.
 aiGenerated: true
 updatedDate: '2026-12-06'
 ---

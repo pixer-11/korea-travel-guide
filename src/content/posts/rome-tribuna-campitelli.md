@@ -1,6 +1,6 @@
 ---
 title: 'Tribuna Campitelli: Rome Travel Guide'
-description: 'Tribuna Campitelli in Rome, Italy — a new/trending spot: what it is, where it is, and how to visit.'
+description: Tribuna Campitelli is a newly opened restaurant inside a 16th-century palazzo just off Piazza d'Aracoeli, at the edge of Rome's Jewish Ghetto, and it's one of the buzziest tables to open in the city in 2025–2026.
 country: Italy
 region: Rome
 category: trendy
@@ -8,14 +8,14 @@ pubDate: '2026-08-05'
 tags:
   - rome
   - new & trending
-quickAnswer: Tribuna Campitelli is a newly opened restaurant inside a 16th-century palazzo just off Piazza d'Aracoeli, at the edge of Rome's Jewish Ghetto, and it's one of the buzziest tables to open in the city in 2025–2026. Go for the setting as much as the food — a restored historic interior a few steps from the Capitoline Hill — but book ahead, since it's already drawing crowds, and confirm current hours before you go.
+quickAnswer: Tribuna Campitelli is a newly opened restaurant inside a 16th-century palazzo just off Piazza d'Aracoeli, at the edge of Rome's Jewish Ghetto, and it's one of the buzziest tables to open in the city in 2025–2026. Go for the setting as much as the food (a restored historic interior a few steps from the Capitoline Hill), but book ahead, since it's already drawing crowds, and confirm current hours before you go.
 faq:
   - q: Where exactly is Tribuna Campitelli?
     a: It's inside a 16th-century palazzo just off Piazza d'Aracoeli, on the edge of Rome's Jewish Ghetto, within walking distance of the Capitoline Hill and the Roman Forum.
   - q: Do I need a reservation?
-    a: Yes — as one of the most talked-about openings of 2025–2026 in Rome, tables are in demand. Book ahead directly with the restaurant and reconfirm on the day of your visit.
+    a: Yes, as one of the most talked-about openings of 2025–2026 in Rome, tables are in demand. Book ahead directly with the restaurant and reconfirm on the day of your visit.
   - q: How do I get there without a car?
-    a: Walk from Piazza Venezia or Largo di Torre Argentina (both a few minutes away and served by multiple bus and tram lines), or take a taxi/rideshare to Piazza Venezia — the metro doesn't reach this part of the historic center.
+    a: Walk from Piazza Venezia or Largo di Torre Argentina (both a few minutes away and served by multiple bus and tram lines), or take a taxi/rideshare to Piazza Venezia. The metro doesn't reach this part of the historic center.
   - q: What are the opening hours and prices?
     a: These aren't yet firmly established public information given how recently the restaurant opened, so check directly with Tribuna Campitelli or its official booking channels shortly before you visit rather than relying on secondhand listings.
   - q: What else is nearby to combine with a visit?

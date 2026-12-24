@@ -1,6 +1,6 @@
 ---
 title: "Craters of the Moon: Taupo Travel Guide (4.3★)"
-description: "Craters of the Moon is a geothermal walk at Wairakei, a short drive north of Taupō town off State Highway 1, where boardwalks loop past steam vents and bubbling craters. 4.3★ (3,733 reviews) — what visitors say, hours, and tips."
+description: Craters of the Moon is a geothermal walk at Wairakei, a short drive north of Taupō town off State Highway 1, where boardwalks loop past steam vents and bubbling craters. 4.3★ (3,733 reviews). What visitors say, hours, and tips.
 country: "New Zealand"
 region: "Taupo"
 category: "attraction"

@@ -1,9 +1,6 @@
 ---
 title: 'Palace of Holyroodhouse: Edinburgh Travel Guide (4.6★)'
-description: >-
-  The Palace of Holyroodhouse is the monarch's official residence in Scotland,
-  at the bottom of the Royal Mile on Canongate in Edinburgh's Old Town. 4.6★
-  (23,629 reviews) — what visitors say, hours, and tips.
+description: The Palace of Holyroodhouse is the monarch's official residence in Scotland, at the bottom of the Royal Mile on Canongate in Edinburgh's Old Town. 4.6★ (23,629 reviews). What visitors say, hours, and tips.
 country: United Kingdom
 region: Edinburgh
 category: attraction

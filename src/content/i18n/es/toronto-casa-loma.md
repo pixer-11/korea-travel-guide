@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: toronto-casa-loma
-srcHash: '551231c4f9bf'
+srcHash: '950d1ea8f3a5'
 title: 'Casa Loma: guía de viaje de Toronto (4.5★)'
 description: 'En lo alto de la colina que domina el barrio de The Annex, en Toronto, se alza Casa Loma, un castillo de 1914 situado en 1 Austin Terrace. Desde la estación Dupont de la Línea 1 se llega con un breve paseo y la subida por las escaleras Baldwin (Baldwin Steps). Valoración de 4.5★ (34,893 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En lo alto de la colina que domina The Annex, en Toronto, se encuentra Casa Loma, un castillo de 1914 con dirección en 1 Austin Terrace. Para llegar basta con un breve paseo desde la estación Dupont de la Línea 1 y una subida por las escaleras Baldwin (Baldwin Steps). Recorrer las salas, las torres, el túnel y las caballerizas lleva entre 2 y 3 horas. Lo habitual es que haya más tranquilidad de 10am a 11am. Conviene evitar las tardes del fin de semana, de 12pm a 5pm.

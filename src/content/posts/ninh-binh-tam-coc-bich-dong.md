@@ -1,10 +1,6 @@
 ---
 title: 'Tam Coc - Bich Dong: Ninh Binh Travel Guide (4.5★)'
-description: >-
-  Tam Coc - Bich Dong is a limestone-karst river system south of Ninh Binh city
-  where a rowboat carries you through rice paddies and three low cave tunnels;
-  add the Bich Dong pagoda complex carved into a nearby cliff. 4.5★ (18,292
-  reviews) — what visitors say, hours, and tips.
+description: Tam Coc - Bich Dong is a limestone-karst river system south of Ninh Binh city where a rowboat carries you through rice paddies and three low cave tunnels; add the Bich Dong pagoda complex carved into a nearby cliff. 4.5★ (18,292 reviews). What visitors say, hours, and tips.
 country: Vietnam
 region: Ninh Binh
 category: attraction
@@ -53,25 +49,15 @@ quickAnswer: >-
   Dong.
 faq:
   - q: How long does the Tam Coc boat ride take?
-    a: >-
-      Around two hours for the full round trip, covering about 7km and passing
-      through all three cave tunnels.
+    a: Around two hours for the full round trip, covering about 7km and passing through all three cave tunnels.
   - q: What's the best time of day to avoid crowds?
-    a: >-
-      Go right at opening, 7:30am, or after 3pm. Midday and weekends see the
-      longest queues at the dock and cave entrances.
+    a: Go right at opening, 7:30am, or after 3pm. Midday and weekends see the longest queues at the dock and cave entrances.
   - q: How do I get to Tam Coc from Hanoi or Ninh Binh city?
-    a: >-
-      It's about 100km from Hanoi (roughly 2 hours by car or bus) and 7km from
-      Ninh Binh city, an easy taxi or scooter ride.
+    a: It's about 100km from Hanoi (roughly 2 hours by car or bus) and 7km from Ninh Binh city, an easy taxi or scooter ride.
   - q: Should I visit Bich Dong Pagoda too?
-    a: >-
-      Yes — it's a short trip from the Tam Coc dock and adds a cliffside temple
-      complex with a cave shrine. Budget an extra hour or two.
+    a: Yes, it's a short trip from the Tam Coc dock and adds a cliffside temple complex with a cave shrine. Budget an extra hour or two.
   - q: What's the best season to visit?
-    a: >-
-      May–June for golden ripening rice paddies, or spring and autumn for cooler
-      weather. The site is open year-round, 7:30am–5pm daily.
+    a: May–June for golden ripening rice paddies, or spring and autumn for cooler weather. The site is open year-round, 7:30am–5pm daily.
 aiGenerated: true
 draft: false
 updatedDate: '2026-09-27'

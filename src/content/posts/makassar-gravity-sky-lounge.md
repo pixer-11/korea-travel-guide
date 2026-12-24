@@ -1,6 +1,6 @@
 ---
 title: "Gravity Sky Lounge: Makassar Travel Guide (4.6★)"
-description: "Gravity Sky Lounge is a lounge bar on Jl. Ujung Pandang in central Makassar, a short walk from Fort Rotterdam and the Losari Beach waterfront. 4.6★ (972 reviews) — what visitors say, hours, and tips."
+description: Gravity Sky Lounge is a lounge bar on Jl. Ujung Pandang in central Makassar, a short walk from Fort Rotterdam and the Losari Beach waterfront. 4.6★ (972 reviews). What visitors say, hours, and tips.
 country: "Indonesia"
 region: "Makassar"
 category: "attraction"

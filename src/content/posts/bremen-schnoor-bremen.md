@@ -1,6 +1,6 @@
 ---
 title: "Schnoor: Bremen Travel Guide (4.7★)"
-description: "Schnoor is Bremen's oldest quarter: a tight knot of small gabled houses and cobbled lanes between the cathedral and the Weser, a few minutes' walk from the Marktplatz in Bremen's Altstadt. 4.7★ (20,878 reviews) — what visitors say, hours, and tips."
+description: 'Schnoor is Bremen''s oldest quarter: a tight knot of small gabled houses and cobbled lanes between the cathedral and the Weser, a few minutes'' walk from the Marktplatz in Bremen''s Altstadt. 4.7★ (20,878 reviews). What visitors say, hours, and tips.'
 country: "Germany"
 region: "Bremen"
 category: "attraction"

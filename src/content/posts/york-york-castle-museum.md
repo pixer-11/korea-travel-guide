@@ -1,6 +1,6 @@
 ---
 title: "York Castle Museum: Travel Guide (4.6★)"
-description: "York Castle Museum sits on Tower Street in York, beside Clifford's Tower, inside two 18th-century prison buildings, and is best known for Kirkgate, its recreated indoor Victorian street. 4.6★ (7,527 reviews) — what visitors say, hours, and tips."
+description: York Castle Museum sits on Tower Street in York, beside Clifford's Tower, inside two 18th-century prison buildings, and is best known for Kirkgate, its recreated indoor Victorian street. 4.6★ (7,527 reviews). What visitors say, hours, and tips.
 country: "United Kingdom"
 region: "York"
 category: "attraction"

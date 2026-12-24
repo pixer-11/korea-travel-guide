@@ -1,9 +1,6 @@
 ---
 title: 'Tashkent City Park: Travel Guide (4.7★)'
-description: >-
-  Tashkent City Park is the capital's modern green centerpiece, open daily from
-  11am to 11pm, best visited at dusk when the fountains and sculptures light up.
-  4.7★ (3,454 reviews) — what visitors say, hours, and tips.
+description: Tashkent City Park is the capital's modern green centerpiece, open daily from 11am to 11pm, best visited at dusk when the fountains and sculptures light up. 4.7★ (3,454 reviews). What visitors say, hours, and tips.
 country: Uzbekistan
 region: Tashkent
 category: attraction

@@ -1,9 +1,6 @@
 ---
 title: 'Lycian Civilization Museum: Kas Travel Guide (4.7★)'
-description: >-
-  The Lycian Civilization Museum sits in Büyükkum, just outside Demre (about an
-  hour from Kas), and is open daily 8:30am–7:00pm. 4.7★ (1,985 reviews) — what
-  visitors say, hours, and tips.
+description: The Lycian Civilization Museum sits in Büyükkum, just outside Demre (about an hour from Kas), and is open daily 8:30am–7:00pm. 4.7★ (1,985 reviews). What visitors say, hours, and tips.
 country: Turkey
 region: Kas
 category: attraction
@@ -50,25 +47,15 @@ quickAnswer: >-
   St. Nicholas Church arrive.
 faq:
   - q: How far is the Lycian Civilization Museum from Kas?
-    a: >-
-      About 45 minutes to an hour by car or dolmuş, since the museum is in
-      Büyükkum on the edge of Demre, east of Kas along the coast road.
+    a: About 45 minutes to an hour by car or dolmuş, since the museum is in Büyükkum on the edge of Demre, east of Kas along the coast road.
   - q: How long should I plan to spend there?
-    a: >-
-      Most visitors need 45 minutes to an hour — it's a compact museum, not a
-      sprawling one.
+    a: Most visitors need 45 minutes to an hour. It's a compact museum, not a sprawling one.
   - q: What are the opening hours?
-    a: >-
-      It's open daily, including weekends, from 8:30am to 7:00pm, with no weekly
-      closure day.
+    a: It's open daily, including weekends, from 8:30am to 7:00pm, with no weekly closure day.
   - q: When is the best time to visit to avoid crowds?
-    a: >-
-      Go in the first hour or two after opening, before coach tours from Kas and
-      Kalkan arrive for the combined Myra–church–museum circuit.
+    a: Go in the first hour or two after opening, before coach tours from Kas and Kalkan arrive for the combined Myra–church–museum circuit.
   - q: Can I combine it with other sites nearby?
-    a: >-
-      Yes — Myra's rock tombs are about 5 minutes away and St. Nicholas Church
-      is in central Demre, making a natural half-day loop.
+    a: Yes, Myra's rock tombs are about 5 minutes away and St. Nicholas Church is in central Demre, making a natural half-day loop.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-10'

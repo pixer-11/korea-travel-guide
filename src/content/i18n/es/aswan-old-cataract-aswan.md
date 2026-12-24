@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: aswan-old-cataract-aswan
-srcHash: 'c8f569f91bfd'
+srcHash: '96f7641a3180'
 title: 'Old Cataract: guía de viaje de Asuán (4.9★)'
 description: En el extremo sur de la Corniche de Asuán, sobre la calle Abtal Al Tahrir, se alza el Old Cataract, un palacio victoriano convertido en hotel cuya terraza mira de frente a la isla Elefantina, al otro lado del Nilo. Con 4.9★ (9,951 reseñas), le contamos qué opinan los visitantes, los horarios y algunos consejos.
 quickAnswer: En el extremo sur de la Corniche de Asuán, sobre la calle Abtal Al Tahrir, se alza el Old Cataract, un palacio victoriano convertido en hotel cuya terraza mira de frente a la isla Elefantina, al otro lado del Nilo. Conviene reservar habitación o mesa en la terraza con mucha antelación y llegar a última hora de la tarde, cuando el sol se oculta tras las dunas de la orilla occidental.

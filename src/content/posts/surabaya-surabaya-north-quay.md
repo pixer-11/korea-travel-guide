@@ -57,30 +57,15 @@ quickAnswer: >-
   and holidays.
 faq:
   - q: How do I get to Surabaya North Quay without a car?
-    a: >-
-      Public transit doesn't reach the Tanjung Perak port area well, so use
-      Gojek, Grab, or a taxi. It's roughly 20–40 minutes from central Surabaya
-      depending on traffic near the port gates.
+    a: Public transit doesn't reach the Tanjung Perak port area well, so use Gojek, Grab, or a taxi. It's roughly 20–40 minutes from central Surabaya depending on traffic near the port gates.
   - q: How much time should I plan for a visit?
-    a: >-
-      Most visitors spend 1 to 1.5 hours, enough to settle in, order a drink or
-      snack, and watch the ship traffic and sunset rather than just snapping
-      quick photos.
+    a: Most visitors spend 1 to 1.5 hours, enough to settle in, order a drink or snack, and watch the ship traffic and sunset rather than just snapping quick photos.
   - q: What's the best time of day to visit?
-    a: >-
-      Late afternoon through sunset is most popular for the light and cooler
-      temperatures; mornings are quieter but hazier. Dry season (April–October)
-      gives the clearest skyline views.
+    a: Late afternoon through sunset is most popular for the light and cooler temperatures; mornings are quieter but hazier. Dry season (April–October) gives the clearest skyline views.
   - q: Is it crowded?
-    a: >-
-      Yes — it's a very popular attraction with over 23,000 reviews, so weekends
-      and holidays draw large crowds. Weekday late afternoons are a calmer
-      alternative for a good rail-side spot.
+    a: Yes, it's a very popular attraction with over 23,000 reviews, so weekends and holidays draw large crowds. Weekday late afternoons are a calmer alternative for a good rail-side spot.
   - q: What else is nearby?
-    a: >-
-      It pairs well with Surabaya's Old Town sights, including the House of
-      Sampoerna museum and the historic Jembatan Merah bridge, both a short
-      drive south.
+    a: It pairs well with Surabaya's Old Town sights, including the House of Sampoerna museum and the historic Jembatan Merah bridge, both a short drive south.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-18'

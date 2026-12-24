@@ -1,9 +1,9 @@
 ---
 lang: ja
 slug: taipei-nobuo
-srcHash: 'b7e31eafb479'
+srcHash: '271d41e46672'
 title: NOBUO:台北で今食べるべき店
-description: 台湾・台北のNOBUOは今注目を集める話題の店です。どんな店なのか、どこにあるのか、どうすれば訪れられるのかをご紹介します。
+description: NOBUOは、台北の齊東街（Qidong Street）と台湾文学基地（Taiwan Literature Base）の近くにあるファインダイニングレストランです。
 quickAnswer: NOBUOは、台北の齊東街（Qidong Street）と台湾文学基地（Taiwan Literature Base）の近くにあるファインダイニングレストランです。2026年版ミシュランガイド台湾で1つ星から2つ星へ昇格したばかりで、今では台北の文化エリアの中でも最も予約が取りにくい店の一つとなっています。予約は早めに手配しておく必要があります。訪問を計画する前に、営業時間や予約方法は必ず直接確認してください。
 faq:
   - q: NOBUOは正確にはどこにありますか？

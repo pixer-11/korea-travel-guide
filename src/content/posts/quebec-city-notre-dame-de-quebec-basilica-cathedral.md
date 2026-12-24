@@ -1,6 +1,6 @@
 ---
 title: "Notre-Dame de Québec Basilica-Cathedral: Quebec City Travel Guide"
-description: "Notre-Dame de Québec Basilica-Cathedral stands at 16 Rue De Buade in Old Québec's Upper Town, a two-minute walk from the Château Frontenac. 4.7★ (4,663 reviews) — what visitors say, hours, and tips."
+description: Notre-Dame de Québec Basilica-Cathedral stands at 16 Rue De Buade in Old Québec's Upper Town, a two-minute walk from the Château Frontenac. 4.7★ (4,663 reviews). What visitors say, hours, and tips.
 country: "Canada"
 region: "Quebec City"
 category: "attraction"

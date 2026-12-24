@@ -1,9 +1,6 @@
 ---
 title: 'Maharana Pratap Museum: Udaipur Travel Guide (4.5★)'
-description: >-
-  The Maharana Pratap Museum sits at Haldighati, about an hour's drive north of
-  Udaipur, marking the site of the 1576 battle between Maharana Pratap and
-  Akbar's forces. 4.5★ (19,588 reviews) — what visitors say, hours, and tips.
+description: The Maharana Pratap Museum sits at Haldighati, about an hour's drive north of Udaipur, marking the site of the 1576 battle between Maharana Pratap and Akbar's forces. 4.5★ (19,588 reviews). What visitors say, hours, and tips.
 country: India
 region: Udaipur
 category: attraction

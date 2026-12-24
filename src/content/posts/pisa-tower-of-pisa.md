@@ -1,9 +1,6 @@
 ---
 title: 'Tower of Pisa: Travel Guide (4.7★)'
-description: >-
-  The Leaning Tower is open daily from 9am to 8pm, and it's genuinely worth
-  climbing, not just photographing. 4.7★ (204,354 reviews) — what visitors say,
-  hours, and tips.
+description: The Leaning Tower is open daily from 9am to 8pm, and it's genuinely worth climbing, not just photographing. 4.7★ (204,354 reviews). What visitors say, hours, and tips.
 country: Italy
 region: Pisa
 category: attraction
@@ -64,38 +61,18 @@ place:
 tags:
   - pisa
   - top attraction
-quickAnswer: >-
-  The Leaning Tower is open daily from 9am to 8pm, and it's genuinely worth
-  climbing, not just photographing. Book your timed-entry ticket online in
-  advance for a specific climb slot, and aim for the first hour after opening or
-  the last before closing — weekends between 11am and 5pm are when the Piazza
-  dei Miracoli gets packed.
+quickAnswer: The Leaning Tower is open daily from 9am to 8pm, and it's genuinely worth climbing, not just photographing. Book your timed-entry ticket online in advance for a specific climb slot, and aim for the first hour after opening or the last before closing. Weekends between 11am and 5pm are when the Piazza dei Miracoli gets packed.
 faq:
   - q: Do I need to book tickets in advance?
-    a: >-
-      Yes. Entry to the tower is by timed slot, and climb tickets frequently
-      sell out days ahead in spring and summer. Book online through the official
-      Opera della Primaziale Pisana site rather than relying on walk-up
-      availability.
+    a: Yes. Entry to the tower is by timed slot, and climb tickets frequently sell out days ahead in spring and summer. Book online through the official Opera della Primaziale Pisana site rather than relying on walk-up availability.
   - q: When is the quietest time to visit?
-    a: >-
-      The piazza sees its heaviest crowds on weekends between 11am and 5pm. For
-      a calmer visit, arrive right at the 9am opening or head over in the couple
-      of hours before the 8pm close, any day of the week.
+    a: The piazza sees its heaviest crowds on weekends between 11am and 5pm. For a calmer visit, arrive right at the 9am opening or head over in the couple of hours before the 8pm close, any day of the week.
   - q: How long does the tower visit take?
-    a: >-
-      The climb itself is about 30 minutes round trip up and down 251 steps, but
-      budget closer to 45 minutes to an hour with queuing. Add another hour or
-      so if you also want to see the Duomo and Baptistery.
+    a: The climb itself is about 30 minutes round trip up and down 251 steps, but budget closer to 45 minutes to an hour with queuing. Add another hour or so if you also want to see the Duomo and Baptistery.
   - q: Can young children climb the tower?
-    a: >-
-      Children under 8 are not permitted on the climb for safety reasons, and
-      anyone climbing should be comfortable with narrow, uneven spiral stairs.
+    a: Children under 8 are not permitted on the climb for safety reasons, and anyone climbing should be comfortable with narrow, uneven spiral stairs.
   - q: What else is nearby worth seeing?
-    a: >-
-      The Duomo, Baptistery, and Camposanto monumental cemetery all sit within
-      the same Piazza del Duomo complex — combined tickets covering multiple
-      sites are usually better value than the tower alone.
+    a: The Duomo, Baptistery, and Camposanto monumental cemetery all sit within the same Piazza del Duomo complex. Combined tickets covering multiple sites are usually better value than the tower alone.
 aiGenerated: true
 updatedDate: '2026-11-02'
 ---

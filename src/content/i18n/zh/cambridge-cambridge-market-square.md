@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: cambridge-cambridge-market-square
-srcHash: '34efc499319c'
+srcHash: 'ffdac5272820'
 title: 剑桥集市广场旅行指南（4.5★）
 description: 剑桥集市广场位于剑桥市中心的Market Hill，紧挨大圣玛丽教堂，步行几分钟即到国王学院，摊位目前每天上午10点至下午4点营业。4.5★（4,052条评价），本文汇总游客评价、营业时间和实用建议。
 quickAnswer: 剑桥集市广场位于剑桥市中心的Market Hill，紧挨大圣玛丽教堂，步行几分钟即到国王学院，摊位目前每天上午10点至下午4点营业。工作日上午10点到11点人最少。周末上午11点到下午4点广场最拥挤，尽量避开这个时段。

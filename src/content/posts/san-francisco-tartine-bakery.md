@@ -1,10 +1,6 @@
 ---
 title: 'Tartine Bakery: San Francisco Travel Guide (4.5★)'
-description: >-
-  Tartine Bakery, at the corner of Guerrero and 18th in the Mission District, is
-  one of San Francisco's most-visited bakeries — go right at opening (7:30am) to
-  beat the line, especially on weekends when 9am–5pm gets packed. 4.5★ (5,994
-  reviews) — what visitors say, hours, and tips.
+description: Tartine Bakery, at the corner of Guerrero and 18th in the Mission District, is one of San Francisco's most-visited bakeries. Go right at opening (7:30am) to beat the line, especially on weekends when 9am–5pm gets packed. 4.5★ (5,994 reviews). What visitors say, hours, and tips.
 country: United States
 region: San Francisco
 category: trendy
@@ -62,13 +58,7 @@ place:
 tags:
   - san francisco
   - bakery
-quickAnswer: >-
-  Tartine Bakery, at the corner of Guerrero and 18th in the Mission District, is
-  one of San Francisco's most-visited bakeries — go right at opening (7:30am) to
-  beat the line, especially on weekends when 9am–5pm gets packed. Come for the
-  morning bun and country loaf, expect to stand and wait, and budget a mid-range
-  tab for pastries and a hot pressed sandwich. It's open daily 7:30am–6pm, with
-  the calmest weekend window being that first hour after opening.
+quickAnswer: Tartine Bakery, at the corner of Guerrero and 18th in the Mission District, is one of San Francisco's most-visited bakeries. Go right at opening (7:30am) to beat the line, especially on weekends when 9am–5pm gets packed. Come for the morning bun and country loaf, expect to stand and wait, and budget a mid-range tab for pastries and a hot pressed sandwich. It's open daily 7:30am–6pm, with the calmest weekend window being that first hour after opening.
 faq:
   - q: What's the best time to visit to avoid crowds?
     a: >-

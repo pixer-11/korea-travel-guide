@@ -1,6 +1,6 @@
 ---
 title: "Brock's Monument: Niagara Falls Travel Guide (4.7★)"
-description: "Brock's Monument stands on Queenston Heights in Niagara-on-the-Lake, about a 15-minute drive north of the Falls along the Niagara River Parkway. 4.7★ (608 reviews) — what visitors say, hours, and tips."
+description: Brock's Monument stands on Queenston Heights in Niagara-on-the-Lake, about a 15-minute drive north of the Falls along the Niagara River Parkway. 4.7★ (608 reviews). What visitors say, hours, and tips.
 country: "Canada"
 region: "Niagara Falls"
 category: "attraction"

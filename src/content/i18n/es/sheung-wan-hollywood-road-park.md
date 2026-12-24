@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: sheung-wan-hollywood-road-park
-srcHash: '021d0830499b'
+srcHash: 'b6b0ec3e1ccb'
 title: 'Hollywood Road Park: guía de viaje de Sheung Wan (4.0★)'
-description: Hollywood Road Park es un pequeño rincón escalonado de calma justo debajo del Templo Man Mo en Sheung Wan, construido alrededor de estanques ornamentales, un pabellón chino de columnas rojas y una tradicional puerta luna. 4.0★ (853 reseñas) — lo que dicen los visitantes, horarios y consejos.
+description: Hollywood Road Park es un pequeño rincón escalonado de calma justo debajo del Templo Man Mo en Sheung Wan, construido alrededor de estanques ornamentales, un pabellón chino de columnas rojas y una tradicional puerta luna. 4.0★ (853 reseñas). Lo que dicen los visitantes, horarios y consejos.
 quickAnswer: Hollywood Road Park es un pequeño rincón escalonado de calma justo debajo del Templo Man Mo (Man Mo Temple) en Sheung Wan, construido alrededor de estanques ornamentales, un pabellón chino de columnas rojas y una tradicional puerta luna. Está abierto las 24 horas, y es más tranquilo entre las 7:00 y las 8:00 —tanto en días de semana como fines de semana— antes de que lleguen los grupos de tai chi y los visitantes del fin de semana a media mañana. Dedícale entre 20 y 30 minutos en tu camino entre el Templo Man Mo y las tiendas de antigüedades de Sheung Wan.
 faq:
   - q: ¿Cómo llego a Hollywood Road Park?
@@ -71,9 +71,9 @@ El error que cometen los visitantes es tratarlo como una parada para fotos y pas
 
 Combina el parque con un breve recorrido por Sheung Wan en lugar de visitarlo por separado.
 
-- **Templo Man Mo (Man Mo Temple)** — justo al lado, el templo lleno de incienso más evocador de Hong Kong
-- **Tiendas de antigüedades de Hollywood Road** — porcelana, curiosidades y recuerdos de la era de Mao a lo largo de la calle, más abajo
-- **Ladder Street** — la histórica calle escalonada que conecta Sheung Wan con Central
-- **PMQ** — antiguos alojamientos de policías casados convertidos en un espacio de diseño y artesanía, a 10 minutos a pie
+- **Templo Man Mo (Man Mo Temple)**: justo al lado, el templo lleno de incienso más evocador de Hong Kong
+- **Tiendas de antigüedades de Hollywood Road**: porcelana, curiosidades y recuerdos de la era de Mao a lo largo de la calle, más abajo
+- **Ladder Street**: la histórica calle escalonada que conecta Sheung Wan con Central
+- **PMQ**: antiguos alojamientos de policías casados convertidos en un espacio de diseño y artesanía, a 10 minutos a pie
 
 Juntos forman una ruta de medio día que combina templo, mercado, historia y un respiro genuino a mitad de camino.

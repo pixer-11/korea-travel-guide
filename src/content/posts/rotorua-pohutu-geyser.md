@@ -1,9 +1,6 @@
 ---
 title: 'Pohutu Geyser: Rotorua Travel Guide (4.6★)'
-description: >-
-  Pohutu Geyser sits inside Te Puia at 20 Hemo Road in Rotorua's Whakarewarewa
-  geothermal valley, about 3km south of the city centre. 4.6★ (1,261 reviews) —
-  what visitors say, hours, and tips.
+description: Pohutu Geyser sits inside Te Puia at 20 Hemo Road in Rotorua's Whakarewarewa geothermal valley, about 3km south of the city centre. 4.6★ (1,261 reviews). What visitors say, hours, and tips.
 country: New Zealand
 region: Rotorua
 category: attraction

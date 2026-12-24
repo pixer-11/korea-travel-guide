@@ -1,7 +1,7 @@
 ---
 lang: ja
 slug: jordan-sky-corridor-sightseeing-deck
-srcHash: 'f1a662b2c2ca'
+srcHash: 'c1bbefea6663'
 title: 佐敦エリアのスカイコリドー＆展望デッキ（Sky Corridor & Sightseeing Deck）観光ガイド（4.5★）
 description: 西九龍の柯士甸道西（Austin Road West）にあるスカイコリドー＆展望デッキは、半島の佐敦（ジョーダン）側に位置し、高速鉄道ターミナルの高層階からヴィクトリア・ハーバーを見渡せます。評価は4.5★（101件）。訪れた人の声や営業時間、楽しみ方のコツをまとめました。
 quickAnswer: 西九龍の柯士甸道西（Austin Road West）にあるスカイコリドー＆展望デッキ（Sky Corridor & Sightseeing Deck）は、半島の佐敦（ジョーダン）側に位置し、高速鉄道ターミナルの高層階からヴィクトリア・ハーバーを見渡せます。比較的すいているのは、平日なら午前7時〜8時、週末なら午前9時〜10時と午後3時〜5時です。現在の営業時間は午前7時〜午後10時です。

@@ -1,6 +1,6 @@
 ---
 title: "Regional Museum of Guadalajara: Travel Guide (4.5★)"
-description: "The Regional Museum of Guadalajara sits at Calle Liceo 60 in the Zona Centro, a short walk from the Cathedral. 4.5★ (2,790 reviews) — what visitors say, hours, and tips."
+description: The Regional Museum of Guadalajara sits at Calle Liceo 60 in the Zona Centro, a short walk from the Cathedral. 4.5★ (2,790 reviews). What visitors say, hours, and tips.
 country: "Mexico"
 region: "Guadalajara"
 category: "attraction"

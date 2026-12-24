@@ -1,10 +1,6 @@
 ---
 title: 'Bugis Street: Travel Guide (4.4★)'
-description: >-
-  Bugis Street is Singapore's biggest street-level shopping market — hundreds of
-  stalls selling clothes, phone cases, souvenirs and street food packed into a
-  few covered lanes just off Victoria Street. 4.4★ (22,034 reviews) — what
-  visitors say, hours, and tips.
+description: Bugis Street is Singapore's biggest street-level shopping market — hundreds of stalls selling clothes, phone cases, souvenirs and street food packed into a few covered lanes just off Victoria Street. 4.4★ (22,034 reviews). What visitors say, hours, and tips.
 country: Singapore
 region: Bugis
 category: hidden-gem
@@ -66,25 +62,15 @@ quickAnswer: >-
   MRT is Bugis (EW12/DT14), Exit C.
 faq:
   - q: How do I get to Bugis Street by MRT?
-    a: >-
-      Take the East-West Line or Downtown Line to Bugis Station and exit via
-      Exit C — it leads almost directly into the market.
+    a: Take the East-West Line or Downtown Line to Bugis Station and exit via Exit C — it leads almost directly into the market.
   - q: What are the opening hours?
-    a: >-
-      Bugis Street is open daily from 10am to 10pm, with the same hours every
-      day of the week.
+    a: Bugis Street is open daily from 10am to 10pm, with the same hours every day of the week.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekday mornings between 10am and 12pm are calmest. On weekends, the
-      market only stays quiet briefly, from 10 to 11am, before filling up fast.
+    a: Weekday mornings between 10am and 12pm are calmest. On weekends, the market only stays quiet briefly, from 10 to 11am, before filling up fast.
   - q: When should I avoid going?
-    a: >-
-      Try not to arrive on a weekend afternoon — the market is busiest from 12pm
-      to 9pm on Saturdays and Sundays, with crowded, narrow aisles.
+    a: Try not to arrive on a weekend afternoon. The market is busiest from 12pm to 9pm on Saturdays and Sundays, with crowded, narrow aisles.
   - q: How long should I spend there?
-    a: >-
-      Most visitors spend 1 to 2 hours browsing; add extra time if you plan to
-      eat at the food stalls or explore nearby Kampong Glam.
+    a: Most visitors spend 1 to 2 hours browsing; add extra time if you plan to eat at the food stalls or explore nearby Kampong Glam.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-28'

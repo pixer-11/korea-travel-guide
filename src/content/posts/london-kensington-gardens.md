@@ -1,10 +1,6 @@
 ---
 title: 'Kensington Gardens: London Travel Guide (4.7★)'
-description: >-
-  Kensington Gardens is a royal park in Kensington, west London, open 6am–9:30pm
-  every day, with Kensington Palace, the Albert Memorial, the Peter Pan statue
-  and the Diana, Princess of Wales Memorial Playground all inside it. 4.7★
-  (30,812 reviews) — what visitors say, hours, and tips.
+description: Kensington Gardens is a royal park in Kensington, west London, open 6am–9:30pm every day, with Kensington Palace, the Albert Memorial, the Peter Pan statue and the Diana, Princess of Wales Memorial Playground all inside it. 4.7★ (30,812 reviews). What visitors say, hours, and tips.
 country: United Kingdom
 region: London
 category: attraction

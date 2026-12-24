@@ -1,6 +1,6 @@
 ---
 title: 'Ayutthaya Royal Palace: Travel Guide (4.5★)'
-description: Ayutthaya Royal Palace sits on Khlong Tho Road in Ayutthaya's island old city, right beside Wat Phra Si Sanphet. 4.5★ (290 reviews) — what visitors say, hours, and tips.
+description: Ayutthaya Royal Palace sits on Khlong Tho Road in Ayutthaya's island old city, right beside Wat Phra Si Sanphet. 4.5★ (290 reviews). What visitors say, hours, and tips.
 country: Thailand
 region: Ayutthaya
 category: hidden-gem

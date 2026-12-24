@@ -70,28 +70,15 @@ quickAnswer: >-
   from 2,400+ reviews).
 faq:
   - q: How do I get to LiLo Coffee Roasters by train?
-    a: >-
-      Walk from Shinsaibashi Station (Midosuji Line, about 7–8 minutes) or
-      Yotsubashi Station (Yotsubashi Line, about 5–7 minutes). Both are in
-      central Osaka's Minami district.
+    a: Walk from Shinsaibashi Station (Midosuji Line, about 7–8 minutes) or Yotsubashi Station (Yotsubashi Line, about 5–7 minutes). Both are in central Osaka's Minami district.
   - q: How much does a coffee cost there?
-    a: >-
-      Prices sit in the moderate range for specialty coffee in Japan, though the
-      menu can shift with seasonal bean availability — worth confirming prices
-      on-site.
+    a: Prices sit in the moderate range for specialty coffee in Japan, though the menu can shift with seasonal bean availability. Worth confirming prices on-site.
   - q: How long should I plan to spend at LiLo?
-    a: >-
-      The space is small and cosy, so 20–40 minutes is typical for a sit-down
-      coffee; grab-and-go visits can be quicker.
+    a: The space is small and cosy, so 20–40 minutes is typical for a sit-down coffee; grab-and-go visits can be quicker.
   - q: What's the best time to visit to avoid crowds?
-    a: >-
-      Weekday late mornings (around 10:30–11:30am) tend to be calmer than
-      weekend afternoons, when nearby Amerikamura and Shinsaibashi draw heavy
-      foot traffic.
+    a: Weekday late mornings (around 10:30–11:30am) tend to be calmer than weekend afternoons, when nearby Amerikamura and Shinsaibashi draw heavy foot traffic.
   - q: What else is nearby worth combining with a visit?
-    a: >-
-      Amerikamura's shops are a short walk northwest, and the Shinsaibashi-suji
-      arcade and Dotonbori canal area are about 10–15 minutes away on foot.
+    a: Amerikamura's shops are a short walk northwest, and the Shinsaibashi-suji arcade and Dotonbori canal area are about 10–15 minutes away on foot.
 aiGenerated: true
 updatedDate: '2026-10-16'
 ---

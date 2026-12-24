@@ -1,9 +1,6 @@
 ---
 title: 'Erawan National Park: Kanchanaburi Travel Guide (4.6★)'
-description: >-
-  Erawan National Park, about two hours from Kanchanaburi town, is famous for
-  its seven-tier turquoise waterfall and swimming pools cut into the limestone
-  forest. 4.6★ (17,037 reviews) — what visitors say, hours, and tips.
+description: Erawan National Park, about two hours from Kanchanaburi town, is famous for its seven-tier turquoise waterfall and swimming pools cut into the limestone forest. 4.6★ (17,037 reviews). What visitors say, hours, and tips.
 country: Thailand
 region: Kanchanaburi
 category: attraction
@@ -60,12 +57,7 @@ place:
 tags:
   - kanchanaburi
   - top attraction
-quickAnswer: >-
-  Erawan National Park, about two hours from Kanchanaburi town, is famous for
-  its seven-tier turquoise waterfall and swimming pools cut into the limestone
-  forest. Arrive right at 8am opening — it's quietest between 8am and 10am, and
-  by mid-morning on weekends (11am–4pm) the lower tiers fill with crowds. Budget
-  a full day: 3-4 hours minimum if you want to hike all seven tiers and swim.
+quickAnswer: 'Erawan National Park, about two hours from Kanchanaburi town, is famous for its seven-tier turquoise waterfall and swimming pools cut into the limestone forest. Arrive right at 8am opening. It''s quietest between 8am and 10am, and by mid-morning on weekends (11am–4pm) the lower tiers fill with crowds. Budget a full day: 3-4 hours minimum if you want to hike all seven tiers and swim.'
 faq:
   - q: How do I get to Erawan National Park from Kanchanaburi town?
     a: >-

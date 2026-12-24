@@ -53,39 +53,18 @@ place:
 tags:
   - san francisco
   - local restaurant
-quickAnswer: >-
-  Rich Table, on Gough Street at the edge of Hayes Valley, is a dinner-only,
-  reservation-worthy spot for inventive Californian cooking (think porcini
-  doughnuts and sardine chips) in a warm, barn-wood dining room with a view into
-  the open kitchen. It's open nightly from 5 to 10pm; go right at 5pm on a
-  weekday if you want the room to yourself, and steer clear of the 7-9pm weekend
-  crush. Expect a mid-to-upper price tier and book ahead — this place is
-  well-known, not a secret.
+quickAnswer: Rich Table, on Gough Street at the edge of Hayes Valley, is a dinner-only, reservation-worthy spot for inventive Californian cooking (think porcini doughnuts and sardine chips) in a warm, barn-wood dining room with a view into the open kitchen. It's open nightly from 5 to 10pm; go right at 5pm on a weekday if you want the room to yourself, and steer clear of the 7-9pm weekend crush. Expect a mid-to-upper price tier and book ahead. This place is well-known, not a secret.
 faq:
   - q: Do I need a reservation at Rich Table?
-    a: >-
-      Yes, strongly recommended. It's a well-known dinner destination in Hayes
-      Valley, and walk-in availability is unreliable, especially Friday and
-      Saturday nights.
+    a: Yes, strongly recommended. It's a well-known dinner destination in Hayes Valley, and walk-in availability is unreliable, especially Friday and Saturday nights.
   - q: What are the quietest times to visit?
-    a: >-
-      Weekdays between 5pm and 6pm, right at opening, are the calmest. Weekends
-      stay busier throughout the whole 5-10pm window, so if you want a relaxed
-      meal, aim for an early weeknight.
+    a: Weekdays between 5pm and 6pm, right at opening, are the calmest. Weekends stay busier throughout the whole 5-10pm window, so if you want a relaxed meal, aim for an early weeknight.
   - q: What time should I avoid on weekends?
-    a: >-
-      Try not to arrive between 7pm and 9pm on Friday or Saturday — that's the
-      busiest stretch, with the longest waits for tables and bar seats.
+    a: Try not to arrive between 7pm and 9pm on Friday or Saturday. That's the busiest stretch, with the longest waits for tables and bar seats.
   - q: How do I get to Rich Table without a car?
-    a: >-
-      Take BART or Muni Metro to Civic Center station and walk about 12-15
-      minutes northwest up Gough Street, or take the 21-Hayes bus, which stops
-      within a block of the restaurant at 199 Gough St.
+    a: Take BART or Muni Metro to Civic Center station and walk about 12-15 minutes northwest up Gough Street, or take the 21-Hayes bus, which stops within a block of the restaurant at 199 Gough St.
   - q: How much should I expect to spend?
-    a: >-
-      It sits in the mid-to-upper price range for San Francisco dining — not the
-      most expensive tasting-menu spot in town, but plan for a full dinner with
-      shared plates rather than a casual, cheap meal.
+    a: It sits in the mid-to-upper price range for San Francisco dining, not the most expensive tasting-menu spot in town, but plan for a full dinner with shared plates rather than a casual, cheap meal.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-15'

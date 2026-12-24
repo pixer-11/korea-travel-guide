@@ -1,9 +1,6 @@
 ---
 title: 'Perge Ancient City: Antalya Travel Guide (4.7★)'
-description: >-
-  Perge is a sprawling Greco-Roman city about 18km east of Antalya, open daily
-  8am–8pm, and easily worth two to three hours. 4.7★ (8,653 reviews) — what
-  visitors say, hours, and tips.
+description: Perge is a sprawling Greco-Roman city about 18km east of Antalya, open daily 8am–8pm, and easily worth two to three hours. 4.7★ (8,653 reviews). What visitors say, hours, and tips.
 country: Turkey
 region: Antalya
 category: attraction
@@ -48,36 +45,18 @@ place:
 tags:
   - antalya
   - historic site
-quickAnswer: >-
-  Perge is a sprawling Greco-Roman city about 18km east of Antalya, open daily
-  8am–8pm, and easily worth two to three hours. Go right at opening or after 5pm
-  to dodge tour buses and the worst of the heat — the site has almost no shade.
-  Wear real shoes: the colonnaded street's marble slabs are uneven and slick
-  after rain.
+quickAnswer: 'Perge is a sprawling Greco-Roman city about 18km east of Antalya, open daily 8am–8pm, and easily worth two to three hours. Go right at opening or after 5pm to dodge tour buses and the worst of the heat. The site has almost no shade. Wear real shoes: the colonnaded street''s marble slabs are uneven and slick after rain.'
 faq:
   - q: How much time should I budget for Perge?
-    a: >-
-      Plan on two to three hours to walk the colonnaded street, baths, agora,
-      and stadium at an unrushed pace, more if you climb up toward the acropolis
-      mound.
+    a: Plan on two to three hours to walk the colonnaded street, baths, agora, and stadium at an unrushed pace, more if you climb up toward the acropolis mound.
   - q: When is the quietest time to visit?
-    a: >-
-      Right at opening (8am) or after 5pm, before the site closes at 8pm —
-      mid-morning to early afternoon is when tour buses from Antalya hotels
-      arrive.
+    a: Right at opening (8am) or after 5pm, before the site closes at 8pm. Mid-morning to early afternoon is when tour buses from Antalya hotels arrive.
   - q: How do I get to Perge without a car?
-    a: >-
-      Take a public bus from Antalya toward Aksu, then a short taxi or walk to
-      the entrance, or book a half-day tour that includes transport, since the
-      site isn't served by a direct city tram or metro line.
+    a: Take a public bus from Antalya toward Aksu, then a short taxi or walk to the entrance, or book a half-day tour that includes transport, since the site isn't served by a direct city tram or metro line.
   - q: Is there shade or anywhere to eat on site?
-    a: >-
-      No — Perge is largely open ground with minimal shade and no cafés inside,
-      so bring water, a hat, and sun protection, especially in summer.
+    a: No, Perge is largely open ground with minimal shade and no cafés inside, so bring water, a hat, and sun protection, especially in summer.
   - q: Can I combine Perge with other sites in one day?
-    a: >-
-      Yes, Aspendos and its Roman theater are about 40 minutes further east and
-      commonly paired with Perge on Antalya day tours.
+    a: Yes, Aspendos and its Roman theater are about 40 minutes further east and commonly paired with Perge on Antalya day tours.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-25'

@@ -1,6 +1,6 @@
 ---
 title: "Neill-Cochran House Museum: Austin Travel Guide (4.6★)"
-description: "The Neill-Cochran House Museum is an 1855 Greek Revival mansion at 2310 San Gabriel St in Austin's West Campus neighbourhood, a few blocks west of the University of Texas. 4.6★ (238 reviews) — what visitors say, hours, and tips."
+description: The Neill-Cochran House Museum is an 1855 Greek Revival mansion at 2310 San Gabriel St in Austin's West Campus neighbourhood, a few blocks west of the University of Texas. 4.6★ (238 reviews). What visitors say, hours, and tips.
 country: "United States"
 region: "Austin"
 category: "hidden-gem"

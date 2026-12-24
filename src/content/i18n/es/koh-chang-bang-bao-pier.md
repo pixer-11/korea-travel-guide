@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: koh-chang-bang-bao-pier
-srcHash: '509f6f4fee7d'
+srcHash: 'e8c1e98e88c4'
 title: 'Muelle de Bang Bao: Guía de viaje de Koh Chang (4,3★)'
 description: 'El muelle de Bang Bao es un largo embarcadero en la punta sur de Koh Chang, flanqueado por puestos de recuerdos, restaurantes de marisco y mostradores donde se reservan salidas de esnórquel y excursiones entre islas. 4,3★ (5.421 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El muelle de Bang Bao es un largo embarcadero en la punta sur de Koh Chang, flanqueado por puestos de recuerdos, restaurantes de marisco y mostradores donde se reservan salidas de esnórquel y excursiones entre islas. El mejor momento para visitarlo es a última hora de la tarde y hasta la cena, cuando ya han regresado las embarcaciones del día y se puede ver caer la noche sobre la bahía mientras se come. El muelle en sí nunca cierra, aunque cada tienda y restaurante tiene su propio horario.

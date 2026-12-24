@@ -1,9 +1,6 @@
 ---
 title: 'Government Museum: Chennai Travel Guide (4.3★)'
-description: >-
-  The Government Museum in Egmore is Chennai's best repository of Chola bronzes,
-  stone sculpture and natural history, and it's open daily 10:30am–6:30pm except
-  Fridays. 4.3★ (20,375 reviews) — what visitors say, hours, and tips.
+description: The Government Museum in Egmore is Chennai's best repository of Chola bronzes, stone sculpture and natural history, and it's open daily 10:30am–6:30pm except Fridays. 4.3★ (20,375 reviews). What visitors say, hours, and tips.
 country: India
 region: Chennai
 category: attraction
@@ -61,37 +58,18 @@ place:
 tags:
   - chennai
   - top attraction
-quickAnswer: >-
-  The Government Museum in Egmore is Chennai's best repository of Chola bronzes,
-  stone sculpture and natural history, and it's open daily 10:30am–6:30pm except
-  Fridays. Aim for the last hour before closing (5–6pm) when it's quietest —
-  weekends get packed from 11am to 5pm. Budget two to three hours to cover the
-  bronze gallery, the main Bronze/Sculpture galleries in the Pantheon Road
-  complex, and the National Art Gallery next door.
+quickAnswer: The Government Museum in Egmore is Chennai's best repository of Chola bronzes, stone sculpture and natural history, and it's open daily 10:30am–6:30pm except Fridays. Aim for the last hour before closing (5–6pm) when it's quietest. Weekends get packed from 11am to 5pm. Budget two to three hours to cover the bronze gallery, the main Bronze/Sculpture galleries in the Pantheon Road complex, and the National Art Gallery next door.
 faq:
   - q: What are the opening hours?
-    a: >-
-      10:30am–6:30pm every day except Friday, when the museum is closed
-      entirely.
+    a: 10:30am–6:30pm every day except Friday, when the museum is closed entirely.
   - q: When is the quietest time to visit?
-    a: >-
-      Between 5pm and 6pm, on both weekdays and weekends, right before closing.
-      Weekends from 11am to 5pm are the busiest and worth avoiding if you can.
+    a: Between 5pm and 6pm, on both weekdays and weekends, right before closing. Weekends from 11am to 5pm are the busiest and worth avoiding if you can.
   - q: How long should I spend there?
-    a: >-
-      Two to three hours covers the highlights — the Bronze Gallery, Sculpture
-      Gallery, and National Art Gallery next door. Serious museum-goers can
-      easily spend half a day across all the buildings.
+    a: Two to three hours covers the highlights — the Bronze Gallery, Sculpture Gallery, and National Art Gallery next door. Serious museum-goers can easily spend half a day across all the buildings.
   - q: How do I get there by public transport?
-    a: >-
-      Take the Chennai Metro Green Line to Egmore station, then walk 10–15
-      minutes to Pantheon Road, or catch a short auto-rickshaw from Egmore
-      Railway Station, about 1.5km away.
+    a: Take the Chennai Metro Green Line to Egmore station, then walk 10–15 minutes to Pantheon Road, or catch a short auto-rickshaw from Egmore Railway Station, about 1.5km away.
   - q: Is it worth visiting if I'm only in Chennai briefly?
-    a: >-
-      Yes — the bronze gallery alone is considered one of the best collections
-      of Chola-era bronzes anywhere, and it pairs easily with a stop at nearby
-      Egmore's colonial-era railway station architecture.
+    a: Yes, the bronze gallery alone is considered one of the best collections of Chola-era bronzes anywhere, and it pairs easily with a stop at nearby Egmore's colonial-era railway station architecture.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-30'

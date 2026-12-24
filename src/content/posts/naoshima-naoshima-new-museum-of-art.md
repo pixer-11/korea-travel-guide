@@ -1,8 +1,6 @@
 ---
 title: 'Naoshima New Museum of Art: Travel Guide (4.5★)'
-description: >-
-  The Naoshima New Museum of Art sits in the Honmura district of Naoshima. 4.5★
-  (557 reviews) — what visitors say, hours, and tips.
+description: The Naoshima New Museum of Art sits in the Honmura district of Naoshima. 4.5★ (557 reviews). What visitors say, hours, and tips.
 country: Japan
 region: Naoshima
 category: hidden-gem

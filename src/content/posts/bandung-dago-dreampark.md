@@ -70,31 +70,15 @@ quickAnswer: >-
   add-ons since the base entry ticket doesn't cover most rides.
 faq:
   - q: How do I get to Dago Dreampark without a car?
-    a: >-
-      Use Gojek or Grab from central Bandung (about 20-30 minutes to Lembang,
-      longer in weekend traffic), or arrange a chartered car/driver through your
-      hotel — there's no direct public bus or rail link.
+    a: Use Gojek or Grab from central Bandung (about 20-30 minutes to Lembang, longer in weekend traffic), or arrange a chartered car/driver through your hotel. There's no direct public bus or rail link.
   - q: How much does it cost to visit?
-    a: >-
-      There's a base entrance fee, but ATV rides, paintball, and most photo-prop
-      zones are charged separately per activity. Costs vary seasonally, so
-      confirm current pricing on-site or via the park's official channels before
-      budgeting your visit.
+    a: There's a base entrance fee, but ATV rides, paintball, and most photo-prop zones are charged separately per activity. Costs vary seasonally, so confirm current pricing on-site or via the park's official channels before budgeting your visit.
   - q: How long should I plan to stay?
-    a: >-
-      Most visitors spend 2-4 hours, longer if doing ATV riding and paintball
-      plus a full circuit of the photo spots.
+    a: Most visitors spend 2-4 hours, longer if doing ATV riding and paintball plus a full circuit of the photo spots.
   - q: When is it least crowded?
-    a: >-
-      Weekday mornings shortly after opening. Weekends and public holidays are
-      significantly busier since the park is often paired with other Lembang
-      attractions in one day trip.
+    a: Weekday mornings shortly after opening. Weekends and public holidays are significantly busier since the park is often paired with other Lembang attractions in one day trip.
   - q: What else is nearby?
-    a: >-
-      The park sits along the Dago-Lembang corridor near Tebing Keraton, Dago
-      Pakar, and Lembang's cluster of family attractions like Farmhouse Susu
-      Lembang and the Floating Market, making it easy to combine into a single
-      day out.
+    a: The park sits along the Dago-Lembang corridor near Tebing Keraton, Dago Pakar, and Lembang's cluster of family attractions like Farmhouse Susu Lembang and the Floating Market, making it easy to combine into a single day out.
 aiGenerated: true
 updatedDate: '2026-11-26'
 ---

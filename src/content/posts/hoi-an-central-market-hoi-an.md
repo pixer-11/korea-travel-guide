@@ -1,6 +1,6 @@
 ---
 title: "Central Market Hội An: Hoi An Travel Guide (4.9★)"
-description: Central Market Hội An sits at 49 Nguyễn Phúc Tần, on the riverside edge of An Hội near the Cẩm Nam bridge, and it's a quieter alternative to the produce market across the river. 4.9★ (379 reviews) — what visitors say, hours, and tips.
+description: Central Market Hội An sits at 49 Nguyễn Phúc Tần, on the riverside edge of An Hội near the Cẩm Nam bridge, and it's a quieter alternative to the produce market across the river. 4.9★ (379 reviews). What visitors say, hours, and tips.
 country: Vietnam
 region: Hoi An
 category: hidden-gem

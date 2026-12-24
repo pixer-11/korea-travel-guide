@@ -1,10 +1,6 @@
 ---
 title: 'The Grand Garden of Dresden: Travel Guide (4.8★)'
-description: >-
-  The Grand Garden of Dresden (Großer Garten) is a large baroque park in
-  Dresden-Altstadt, a short walk southeast of the old town, with a 17th-century
-  summer palace at its centre. 4.8★ (16,810 reviews) — what visitors say, hours,
-  and tips.
+description: The Grand Garden of Dresden (Großer Garten) is a large baroque park in Dresden-Altstadt, a short walk southeast of the old town, with a 17th-century summer palace at its centre. 4.8★ (16,810 reviews). What visitors say, hours, and tips.
 country: Germany
 region: Dresden
 category: attraction

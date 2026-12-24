@@ -1,9 +1,6 @@
 ---
 title: 'Fushan Botanical Garden: Yilan Travel Guide (4.7★)'
-description: >-
-  Fushan Botanical Garden is a reservation-only reserve deep in the Yuanshan
-  Township hills, open 9am–3pm every day except Tuesday. 4.7★ (4,508 reviews) —
-  what visitors say, hours, and tips.
+description: Fushan Botanical Garden is a reservation-only reserve deep in the Yuanshan Township hills, open 9am–3pm every day except Tuesday. 4.7★ (4,508 reviews). What visitors say, hours, and tips.
 country: Taiwan
 region: Yilan
 category: attraction
@@ -59,12 +56,7 @@ place:
 tags:
   - yilan
   - park
-quickAnswer: >-
-  Fushan Botanical Garden is a reservation-only reserve deep in the Yuanshan
-  Township hills, open 9am–3pm every day except Tuesday. You must apply for an
-  entry permit online in advance — walk-ins aren't accepted — and numbers are
-  capped daily, so weekends fill fast, especially 9am–1pm. Plan a full morning,
-  wear closed-toe shoes for wet trails, and bring your permit printout plus ID.
+quickAnswer: Fushan Botanical Garden is a reservation-only reserve deep in the Yuanshan Township hills, open 9am–3pm every day except Tuesday. You must apply for an entry permit online in advance (walk-ins aren't accepted) and numbers are capped daily, so weekends fill fast, especially 9am–1pm. Plan a full morning, wear closed-toe shoes for wet trails, and bring your permit printout plus ID.
 faq:
   - q: Do I need a reservation to visit Fushan Botanical Garden?
     a: >-

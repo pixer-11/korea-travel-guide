@@ -1,9 +1,6 @@
 ---
 title: 'Yuexiu Park: Guangzhou Travel Guide (4.6★)'
-description: >-
-  Yuexiu Park is Guangzhou's largest green space — a hilly sprawl of lakes, old
-  city walls, and the landmark Five Rams statue, best explored on foot in the
-  early morning. 4.6★ (1,135 reviews) — what visitors say, hours, and tips.
+description: Yuexiu Park is Guangzhou's largest green space — a hilly sprawl of lakes, old city walls, and the landmark Five Rams statue, best explored on foot in the early morning. 4.6★ (1,135 reviews). What visitors say, hours, and tips.
 country: China
 region: Guangzhou
 category: attraction
@@ -49,26 +46,15 @@ quickAnswer: >-
   inside charge separate admission.
 faq:
   - q: Is Yuexiu Park free to enter?
-    a: >-
-      Yes, the park grounds are free. Zhenhai Tower and its museum, along with a
-      couple of smaller sights inside, charge separate admission — confirm
-      current fees before you go.
+    a: Yes, the park grounds are free. Zhenhai Tower and its museum, along with a couple of smaller sights inside, charge separate admission. Confirm current fees before you go.
   - q: How do I get to Yuexiu Park by metro?
-    a: >-
-      Take Metro Line 2 to Yuexiu Park Station and leave via Exit B1, which puts
-      you right at one of the main gates.
+    a: Take Metro Line 2 to Yuexiu Park Station and leave via Exit B1, which puts you right at one of the main gates.
   - q: How much time should I set aside?
-    a: >-
-      Two to three hours covers the highlights — the Five Rams statue, Zhenhai
-      Tower, and a loop around at least one of the three lakes.
+    a: Two to three hours covers the highlights — the Five Rams statue, Zhenhai Tower, and a loop around at least one of the three lakes.
   - q: When is the park quietest?
-    a: >-
-      Before 9am, when mist still hangs over Beixiu Lake and only the local tai
-      chi groups are out. It fills up by late morning, especially on weekends.
+    a: Before 9am, when mist still hangs over Beixiu Lake and only the local tai chi groups are out. It fills up by late morning, especially on weekends.
   - q: What else is nearby?
-    a: >-
-      The Guangzhou Museum of Art and several other park entrances sit close by,
-      and the area is a short metro ride from Canton Tower and Shamian Island.
+    a: The Guangzhou Museum of Art and several other park entrances sit close by, and the area is a short metro ride from Canton Tower and Shamian Island.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-05'

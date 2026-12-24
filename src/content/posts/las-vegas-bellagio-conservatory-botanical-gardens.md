@@ -1,11 +1,6 @@
 ---
 title: 'Bellagio Conservatory & Botanical Gardens: Las Vegas Travel Guide'
-description: >-
-  The Bellagio Conservatory & Botanical Gardens sits just past the front lobby
-  of the Bellagio on the Las Vegas Strip, and it's free and open 24 hours,
-  though the display itself is only worth seeing during daylight or evening
-  hours when the skylights and lighting do their work. 4.8★ (42,531 reviews) —
-  what visitors say, hours, and tips.
+description: The Bellagio Conservatory & Botanical Gardens sits just past the front lobby of the Bellagio on the Las Vegas Strip, and it's free and open 24 hours, though the display itself is only worth seeing during daylight or evening hours when the skylights and lighting do their work. 4.8★ (42,531 reviews). What visitors say, hours, and tips.
 country: United States
 region: Las Vegas
 category: attraction

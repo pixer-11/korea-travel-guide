@@ -1,6 +1,6 @@
 ---
 title: "The Bealey: Christchurch Travel Guide (4.1★)"
-description: "The Bealey is a casual eatery and bar at 263 Bealey Avenue, on the northern edge of Christchurch Central City, serving pasta, steak and New Zealand mains with sport on the screens. 4.1★ (1,558 reviews) — what visitors say, hours, and tips."
+description: The Bealey is a casual eatery and bar at 263 Bealey Avenue, on the northern edge of Christchurch Central City, serving pasta, steak and New Zealand mains with sport on the screens. 4.1★ (1,558 reviews). What visitors say, hours, and tips.
 country: "New Zealand"
 region: "Christchurch"
 category: "hidden-gem"

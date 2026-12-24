@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: ollantaytambo-chocomuseo-ollantaytambo
-srcHash: 'c5d0e52a0862'
+srcHash: '4e450ecef831'
 title: 奥扬泰坦博 ChocoMuseo 巧克力店旅行指南（4.2★）
 description: 大多数开往马丘比丘的火车都从圣谷小镇奥扬泰坦博出发，ChocoMuseo 巧克力店就开在这里。店铺评分4.2★（125条评价）。本文汇总游客评价、营业时间和实用建议。
 quickAnswer: 大多数开往马丘比丘的火车都从圣谷小镇奥扬泰坦博出发，ChocoMuseo 巧克力店就开在这里。目前除周三闭店外，每天上午9点–下午6点营业。如果只是逛逛，留出20–30分钟就够了。ChocoMuseo 这个品牌以巧克力制作工坊出名，要是报名参加，就得多留些时间。

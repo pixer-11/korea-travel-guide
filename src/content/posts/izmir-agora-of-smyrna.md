@@ -48,32 +48,15 @@ quickAnswer: >-
   Bazaar and Kadifekale for a full half-day loop through old Izmir.
 faq:
   - q: How do I get to the Agora of Smyrna without a car?
-    a: >-
-      Take the İZBAN or metro to Konak station, then walk about 15–20 minutes
-      uphill through the edge of Kemeraltı Bazaar toward Namazgah; taxis and
-      dolmuş minibuses also serve the area if you'd rather skip the walk.
+    a: Take the İZBAN or metro to Konak station, then walk about 15–20 minutes uphill through the edge of Kemeraltı Bazaar toward Namazgah; taxis and dolmuş minibuses also serve the area if you'd rather skip the walk.
   - q: How long should I plan to spend there?
-    a: >-
-      Most visitors spend 45 minutes to an hour, longer if you read the on-site
-      information panels and explore the underground vaulted galleries in
-      detail.
+    a: Most visitors spend 45 minutes to an hour, longer if you read the on-site information panels and explore the underground vaulted galleries in detail.
   - q: What's the best time of day to visit?
-    a: >-
-      Go in the morning, around 9–11am — the site has almost no shade, and
-      mornings are cooler and less crowded than midday, when cruise and tour
-      groups tend to arrive.
+    a: Go in the morning, around 9–11am. The site has almost no shade, and mornings are cooler and less crowded than midday, when cruise and tour groups tend to arrive.
   - q: Is there an entrance fee and how do I pay?
-    a: >-
-      Yes, there's a ticketed entrance fee typical of Turkish state/municipal
-      heritage sites; carry some cash as a backup alongside a card, since
-      payment options can vary, and confirm current pricing before you go since
-      it changes periodically.
+    a: Yes, there's a ticketed entrance fee typical of Turkish state/municipal heritage sites; carry some cash as a backup alongside a card, since payment options can vary, and confirm current pricing before you go since it changes periodically.
   - q: What else is nearby worth combining with this visit?
-    a: >-
-      Kemeraltı Bazaar is a short walk downhill for shopping and tea, the Izmir
-      History and Art Museum holds statues excavated from this agora, and
-      Kadifekale fortress overlooks the city from the hill above — all fit into
-      a half-day loop.
+    a: Kemeraltı Bazaar is a short walk downhill for shopping and tea, the Izmir History and Art Museum holds statues excavated from this agora, and Kadifekale fortress overlooks the city from the hill above — all fit into a half-day loop.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-08'

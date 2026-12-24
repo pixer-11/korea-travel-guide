@@ -1,10 +1,6 @@
 ---
 title: 'Puerta de Alcalá: Madrid Travel Guide (4.7★)'
-description: >-
-  The Puerta de Alcalá is a neoclassical triumphal arch in the middle of the
-  Plaza de la Independencia roundabout in Madrid's Retiro district, right beside
-  the main gate of Parque del Buen Retiro. 4.7★ (63,841 reviews) — what visitors
-  say, hours, and tips.
+description: The Puerta de Alcalá is a neoclassical triumphal arch in the middle of the Plaza de la Independencia roundabout in Madrid's Retiro district, right beside the main gate of Parque del Buen Retiro. 4.7★ (63,841 reviews). What visitors say, hours, and tips.
 country: Spain
 region: Madrid
 category: hidden-gem

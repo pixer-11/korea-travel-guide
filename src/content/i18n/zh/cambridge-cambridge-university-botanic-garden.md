@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: cambridge-cambridge-university-botanic-garden
-srcHash: 'eff2e2f70a13'
+srcHash: '8ec12e9a1a93'
 title: 剑桥大学植物园旅行指南（4.7★）
 description: 剑桥大学植物园位于剑桥南部的布鲁克赛德（Brookside），占地40英亩，评分4.7★（7,745条评价）。本文汇总游客评价、开放时间与游览建议。
 quickAnswer: 剑桥大学植物园坐落在剑桥南部的布鲁克赛德（Brookside），占地40英亩。从剑桥火车站步行过去约10–15分钟。园内有温室、湖泊和咖啡馆。目前开放时间为上午10点至下午5点。工作日上午10点到11点游客最少，周末上午11点到下午5点人最多，最好避开。

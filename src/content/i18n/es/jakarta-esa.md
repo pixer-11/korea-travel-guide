@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: jakarta-esa
-srcHash: 'def04702fb8f'
+srcHash: 'f5bbf3ef8c18'
 title: 'Esa: dónde comer en Yakarta'
-description: 'Esa, en Yakarta (Indonesia), es uno de los locales del momento: qué propone, dónde está y cómo reservar.'
+description: Esa es un restaurante de menú degustación en Yakarta que gira en torno a la "Nueva Cocina de Yakarta", una propuesta que reinterpreta los platos tradicionales betawi con la mirada de la alta cocina europea.
 quickAnswer: 'Esa es un restaurante de menú degustación en Yakarta que gira en torno a la "Nueva Cocina de Yakarta", una propuesta que reinterpreta los platos tradicionales betawi con la mirada de la alta cocina europea. Fundado por los chefs Aditya Muskita, Jessica Eveline y Kevindra Soemantri, figura entre los 20 Mejores Restaurantes de Indonesia 2026 de Tatler. Conviene reservar con antelación: las plazas para el menú degustación son limitadas, y tanto el horario como el precio del menú actual deben confirmarse directamente con el restaurante antes de ir.'
 faq:
   - q: ¿Qué tipo de comida sirve Esa?

@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: ho-chi-minh-city-ngam-cafe
-srcHash: '423d210581d1'
+srcHash: '7ab4cd01e559'
 title: 'Ngam Cafe: guía de viaje de Ciudad Ho Chi Minh'
-description: 'Ngam Cafe, en Ciudad Ho Chi Minh (Vietnam), es uno de esos lugares nuevos y de moda: qué es, dónde está y cómo planear la visita.'
+description: Ngam Cafe es una cafetería de estilo retro en Ciudad Ho Chi Minh que se ha vuelto viral en el TikTok e Instagram vietnamitas gracias a sus paredes cubiertas de vinilos y sus estanterías abarrotadas y nostálgicas.
 quickAnswer: Ngam Cafe es una cafetería de estilo retro en Ciudad Ho Chi Minh que se ha vuelto viral en el TikTok e Instagram vietnamitas gracias a sus paredes cubiertas de vinilos y sus estanterías abarrotadas y nostálgicas. Aquí no hay un punto de referencia céntrico único que la ubique con claridad, así que conviene confirmar la dirección exacta y el horario en sus redes sociales antes de ir. Es normal encontrar cola si se llega en horas punta de la tarde-noche, ya que las multitudes no han dejado de crecer desde que el lugar se hizo viral.
 faq:
   - q: ¿Dónde está exactamente Ngam Cafe?

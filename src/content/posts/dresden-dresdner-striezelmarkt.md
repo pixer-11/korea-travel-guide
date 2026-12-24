@@ -1,6 +1,6 @@
 ---
 title: "Dresdner Striezelmarkt: Dresden Travel Guide (4.7★)"
-description: "The Dresdner Striezelmarkt fills the Altmarkt square in Dresden's old town every Advent. 4.7★ (4,701 reviews) — what visitors say, hours, and tips."
+description: The Dresdner Striezelmarkt fills the Altmarkt square in Dresden's old town every Advent. 4.7★ (4,701 reviews). What visitors say, hours, and tips.
 country: "Germany"
 region: "Dresden"
 category: "hidden-gem"

@@ -1,9 +1,6 @@
 ---
 title: 'Río Secreto: Playa del Carmen Travel Guide (4.7★)'
-description: >-
-  Río Secreto is a guided underground-river tour just south of Playa del Carmen,
-  at Km 283.5 on the federal highway toward Tulum. 4.7★ (8,566 reviews) — what
-  visitors say, hours, and tips.
+description: Río Secreto is a guided underground-river tour just south of Playa del Carmen, at Km 283.5 on the federal highway toward Tulum. 4.7★ (8,566 reviews). What visitors say, hours, and tips.
 country: Mexico
 region: Playa del Carmen
 category: hidden-gem

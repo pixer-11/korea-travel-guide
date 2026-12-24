@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: nuremberg-kunstvilla-nurnberg
-srcHash: '3f64d73ac870'
+srcHash: '67e1f9dc1dba'
 title: 纽伦堡艺术别墅（Kunstvilla Nürnberg）：纽伦堡旅行指南（4.5★）
 description: 纽伦堡艺术别墅（Kunstvilla Nürnberg）是一座小型美术馆，位于纽伦堡老城城墙以南不远处的 Blumenstraße 17，展出1900年至今的本地区艺术作品，也举办各类活动和工作坊。评分4.5★（221条评价）。本文汇总游客评价、开放时间和参观建议。
 quickAnswer: 纽伦堡艺术别墅（Kunstvilla Nürnberg）是一座小型美术馆，就在纽伦堡老城城墙南侧，地址为 Blumenstraße 17。馆内展出1900年至今的本地区艺术作品，也举办各类活动和工作坊。参观建议预留1–1.5小时。目前该馆周一闭馆，周三开放至20:00。工作日人最少的时段通常是18:00–19:00，不过只有周三延时开放时才赶得上。

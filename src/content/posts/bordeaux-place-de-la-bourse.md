@@ -1,10 +1,6 @@
 ---
 title: 'Place de la Bourse: Bordeaux Travel Guide (4.7★)'
-description: >-
-  Place de la Bourse is Bordeaux's showpiece 18th-century square on the Garonne,
-  best known for the Miroir d'Eau, the vast reflecting pool that turns the
-  facade into a mirror. 4.7★ (20,563 reviews) — what visitors say, hours, and
-  tips.
+description: Place de la Bourse is Bordeaux's showpiece 18th-century square on the Garonne, best known for the Miroir d'Eau, the vast reflecting pool that turns the facade into a mirror. 4.7★ (20,563 reviews). What visitors say, hours, and tips.
 country: France
 region: Bordeaux
 category: hidden-gem

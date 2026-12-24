@@ -1,9 +1,6 @@
 ---
 title: 'Museo per la Memoria di Ustica: Bologna Travel Guide (4.8★)'
-description: >-
-  Museo per la Memoria di Ustica sits in the Bolognina district of Bologna,
-  inside a converted former tram depot on Via di Saliceto. 4.8★ (1,849 reviews)
-  — what visitors say, hours, and tips.
+description: Museo per la Memoria di Ustica sits in the Bolognina district of Bologna, inside a converted former tram depot on Via di Saliceto. 4.8★ (1,849 reviews). What visitors say, hours, and tips.
 country: Italy
 region: Bologna
 category: attraction

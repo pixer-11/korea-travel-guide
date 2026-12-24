@@ -1,6 +1,6 @@
 ---
 title: "Kok-Tobe Hill: Almaty Travel Guide (4.6★)"
-description: "Kok-Tobe Hill in Almaty is the city's lookout hill, about 1,100 metres above sea level, reached by cable car from Dostyk Avenue beside the Palace of the Republic. 4.6★ (18,337 reviews) — what visitors say, hours, and tips."
+description: Kok-Tobe Hill in Almaty is the city's lookout hill, about 1,100 metres above sea level, reached by cable car from Dostyk Avenue beside the Palace of the Republic. 4.6★ (18,337 reviews). What visitors say, hours, and tips.
 country: "Kazakhstan"
 region: "Almaty"
 category: "attraction"

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: milan-duomo-di-milano
-srcHash: '63b017d56566'
+srcHash: 'f1191f0f0ea1'
 title: 'Duomo di Milán: guía de viaje de Milán'
 description: El Duomo di Milano, la catedral gótica de Milán situada en la Piazza del Duomo, se visita mejor a primera hora de la mañana (antes de las 9:30h) para evitar aglomeraciones; conviene añadir una entrada a la terraza para disfrutar de vistas de los Alpes en días despejados.
 quickAnswer: 'El Duomo di Milano, la catedral gótica de Milán situada en la Piazza del Duomo, se visita mejor a primera hora de la mañana (antes de las 9:30h) para evitar aglomeraciones; conviene añadir una entrada a la terraza para disfrutar de vistas de los Alpes en días despejados. Calcule entre 1,5 y 2 horas para la catedral y la azotea, más tiempo si añade el Museo del Duomo. Reserve las entradas por internet con antelación: se trata de uno de los lugares más visitados de Italia y las colas para comprar la entrada en el momento pueden superar la hora de espera.'

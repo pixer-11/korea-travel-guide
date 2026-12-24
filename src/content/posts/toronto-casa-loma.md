@@ -1,6 +1,6 @@
 ---
 title: "Casa Loma: Toronto Travel Guide (4.5★)"
-description: "Casa Loma is a 1914 castle on the hill above Toronto's Annex, at 1 Austin Terrace, a short walk and a climb up the Baldwin Steps from Dupont Station on Line 1. 4.5★ (34,893 reviews) — what visitors say, hours, and tips."
+description: Casa Loma is a 1914 castle on the hill above Toronto's Annex, at 1 Austin Terrace, a short walk and a climb up the Baldwin Steps from Dupont Station on Line 1. 4.5★ (34,893 reviews). What visitors say, hours, and tips.
 country: "Canada"
 region: "Toronto"
 category: "attraction"

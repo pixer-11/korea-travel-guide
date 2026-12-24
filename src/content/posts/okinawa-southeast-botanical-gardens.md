@@ -72,31 +72,15 @@ quickAnswer: >-
   different, lantern-lit version of the same gardens.
 faq:
   - q: How do I get to Southeast Botanical Gardens without a car?
-    a: >-
-      It's difficult — the Yui Rail monorail doesn't reach this far, and buses
-      from Naha require transfers. A rental car (about 30–40 minutes from Naha
-      via the Okinawa Expressway) or a hotel/tour shuttle is the most reliable
-      option.
+    a: It's difficult. The Yui Rail monorail doesn't reach this far, and buses from Naha require transfers. A rental car (about 30–40 minutes from Naha via the Okinawa Expressway) or a hotel/tour shuttle is the most reliable option.
   - q: How long should I plan to spend there?
-    a: >-
-      At least two to three hours to walk the main garden areas, orchid house,
-      and lake paths; longer if you eat on-site or visit during an illumination
-      event.
+    a: At least two to three hours to walk the main garden areas, orchid house, and lake paths; longer if you eat on-site or visit during an illumination event.
   - q: What is the garden known for besides plants?
-    a: >-
-      Alongside subtropical and imported flora, it features small animal
-      encounter zones (species rotate, historically including flamingos and
-      capybaras) and occasional seasonal workshops, plus a lantern illumination
-      event in cooler months.
+    a: Alongside subtropical and imported flora, it features small animal encounter zones (species rotate, historically including flamingos and capybaras) and occasional seasonal workshops, plus a lantern illumination event in cooler months.
   - q: What's the best time of year to visit?
-    a: >-
-      Spring and late autumn offer the most comfortable temperatures and good
-      blooms; summer visits are best done early morning to avoid heat and
-      humidity. Check separately if the winter illumination event is running.
+    a: Spring and late autumn offer the most comfortable temperatures and good blooms; summer visits are best done early morning to avoid heat and humidity. Check separately if the winter illumination event is running.
   - q: Is there food available on-site?
-    a: >-
-      Yes, there's an on-site restaurant/cafe, which is convenient since the
-      garden's inland location makes a nearby town lunch detour impractical.
+    a: Yes, there's an on-site restaurant/cafe, which is convenient since the garden's inland location makes a nearby town lunch detour impractical.
 aiGenerated: true
 updatedDate: '2026-10-15'
 ---

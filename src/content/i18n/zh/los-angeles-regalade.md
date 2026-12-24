@@ -1,10 +1,10 @@
 ---
 lang: zh
 slug: los-angeles-regalade
-srcHash: '4541784b568b'
+srcHash: '75080cb48c2f'
 title: Régalade：洛杉矶旅行指南
-description: Régalade 位于美国洛杉矶——一家新晋热门餐厅：它是什么、坐落何处，以及如何前往用餐。
-quickAnswer: Régalade 是 Beverly Grove 街区新开的一家巴黎风格小酒馆（bistro），由附近颇受欢迎的意大利餐厅 Oste 的团队打造，主打不花哨、地道的法式经典料理，午晚餐皆有供应。它已经吸引了西好莱坞（West Hollywood）周边一带热闹的食客人群，所以出发前请务必提前订位，并确认最新营业时间——毕竟餐厅刚开业，各项细节仍在磨合调整中。
+description: Régalade 是 Beverly Grove 街区新开的一家巴黎风格小酒馆（bistro），由附近颇受欢迎的意大利餐厅 Oste 的团队打造，主打不花哨、地道的法式经典料理，午晚餐皆有供应。
+quickAnswer: Régalade 是 Beverly Grove 街区新开的一家巴黎风格小酒馆（bistro），由附近颇受欢迎的意大利餐厅 Oste 的团队打造，主打不花哨、地道的法式经典料理，午晚餐皆有供应。它已经吸引了西好莱坞（West Hollywood）周边一带热闹的食客人群，所以出发前请务必提前订位，并确认最新营业时间。毕竟餐厅刚开业，各项细节仍在磨合调整中。
 faq:
   - q: 在 Régalade 用餐需要预约吗？
     a: 这是一家刚开业、人气正旺的餐厅，因此强烈建议提前预约，尤其是周末晚餐时段。如果可以的话，最好提前几天直接通过餐厅订位。

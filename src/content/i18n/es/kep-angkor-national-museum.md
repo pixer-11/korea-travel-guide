@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kep-angkor-national-museum
-srcHash: '8c602cd0edf5'
+srcHash: '1d189aedfb7c'
 title: 'Museo Nacional de Angkor: guía de viaje de Siem Reap (4.5★)'
 description: El Museo Nacional de Angkor se encuentra en Siem Reap, en la Vithei Preah Sihanouk Ave, a un corto paseo o trayecto en tuk-tuk del centro, y abre todos los días de 8:30am–6pm. Con una valoración de 4.5★ (6,574 reseñas), aquí encontrará la opinión de los visitantes, los horarios y consejos útiles.
 quickAnswer: El Museo Nacional de Angkor se encuentra en Siem Reap, en la Vithei Preah Sihanouk Ave. Desde el centro se llega con un corto paseo o en tuk-tuk, y abre todos los días de 8:30am–6pm. El momento más tranquilo es justo después de la apertura, entre las 9am y las 10am, antes de que lleguen los autobuses de excursiones; los fines de semana conviene evitar la franja de 1pm–6pm, cuando la afluencia alcanza su punto máximo. Reserve unas dos horas y visítelo antes del Parque Arqueológico de Angkor, no después.

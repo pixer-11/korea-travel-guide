@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: tokyo-teamlab-planets-tokyo-dmm
-srcHash: 'd3c358105d0a'
+srcHash: 'a543374c7df5'
 title: 'teamLab Planets TOKYO DMM: Guía de viaje'
-description: teamLab Planets es un museo de arte digital descalzo, con agua y luz, en Toyosu, Koto City — reserva una entrada con horario en línea con antelación, usa pantalones cortos o ropa que puedas arremangar (vadearás agua), y calcula entre 90 minutos y 2 horas.
-quickAnswer: teamLab Planets es un museo de arte digital descalzo, con agua y luz, en Toyosu, Koto City — reserva una entrada con horario en línea con antelación, usa pantalones cortos o ropa que puedas arremangar (vadearás agua), y calcula entre 90 minutos y 2 horas. Está a poca distancia a pie de la estación de Toyosu (Toyosu Station) en la línea Yurikamome o la línea Yurakucho del Metro de Tokio, y suele atraer multitudes enormes, así que las mañanas entre semana son las más tranquilas.
+description: teamLab Planets es un museo de arte digital descalzo, con agua y luz, en Toyosu, Koto City. Reserva una entrada con horario en línea con antelación, usa pantalones cortos o ropa que puedas arremangar (vadearás agua), y calcula entre 90 minutos y 2 horas.
+quickAnswer: teamLab Planets es un museo de arte digital descalzo, con agua y luz, en Toyosu, Koto City. Reserva una entrada con horario en línea con antelación, usa pantalones cortos o ropa que puedas arremangar (vadearás agua), y calcula entre 90 minutos y 2 horas. Está a poca distancia a pie de la estación de Toyosu (Toyosu Station) en la línea Yurikamome o la línea Yurakucho del Metro de Tokio, y suele atraer multitudes enormes, así que las mañanas entre semana son las más tranquilas.
 faq:
   - q: ¿Cómo llego a teamLab Planets TOKYO DMM?
     a: Toma la línea Yurikamome o la línea Yurakucho del Metro de Tokio hasta la estación de Toyosu (Toyosu Station) y luego camina entre 5 y 10 minutos hasta la zona costera de Toyosu, en 6-chōme-1-16 Toyosu, Koto City.

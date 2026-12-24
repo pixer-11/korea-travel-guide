@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: gold-coast-natural-bridge-springbrook-national-park
-srcHash: 'c75f5252355d'
+srcHash: '99197ca96427'
 title: '스프링브룩 국립공원 내추럴 브리지: 골드코스트 여행 가이드'
 description: 스프링브룩 국립공원의 내추럴 브리지는 골드코스트에서 내륙으로 차를 타고 1시간쯤 들어간 누민바 밸리의 베이커스 로드(Bakers Rd) 옆에 있습니다. 평점 4.8★(리뷰 4,439개)을 받은 곳으로, 방문객 후기와 운영 시간, 여행 팁을 정리했습니다.
 quickAnswer: 스프링브룩 국립공원의 내추럴 브리지(Natural Bridge)는 골드코스트에서 내륙으로 차를 타고 1시간쯤 들어간 누민바 밸리(Numinbah Valley)의 베이커스 로드(Bakers Rd) 옆에 있습니다. 가장 한산한 시간은 평일과 주말 모두 오전 7시–8시이라 이때 방문하시길 권합니다. 저녁 반딧불이 관람객까지 몰리는 주말이 가장 붐빕니다.

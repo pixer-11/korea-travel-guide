@@ -1,10 +1,6 @@
 ---
 title: 'Bali Bird Park: Ubud Travel Guide (4.6★)'
-description: >-
-  Bali Bird Park, in Batubulan on the road between Ubud and Denpasar, is a
-  walk-through aviary zoo with over 1,000 birds from Indonesia, Africa and South
-  America, plus a reptile park next door. 4.6★ (14,731 reviews) — what visitors
-  say, hours, and tips.
+description: Bali Bird Park, in Batubulan on the road between Ubud and Denpasar, is a walk-through aviary zoo with over 1,000 birds from Indonesia, Africa and South America, plus a reptile park next door. 4.6★ (14,731 reviews). What visitors say, hours, and tips.
 country: Indonesia
 region: Ubud
 category: attraction

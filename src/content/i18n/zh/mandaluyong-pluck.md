@@ -1,9 +1,9 @@
 ---
 lang: zh
 slug: mandaluyong-pluck
-srcHash: '7c081921df94'
+srcHash: '5dec8982588f'
 title: Pluck：曼达卢永（Mandaluyong）觅食好去处
-description: 菲律宾曼达卢永新晋人气餐厅Pluck：这家店有什么特色、具体在哪儿、怎么去，一文读懂。
+description: Pluck是曼达卢永NBS Park里的一家烤鸡餐厅，招牌是米曲腌制的烤鸡，另配一份精选酒单。餐厅开业不久，人气却涨得很快。
 quickAnswer: Pluck是曼达卢永NBS Park里的一家烤鸡餐厅，招牌是米曲腌制的烤鸡，另配一份精选酒单。餐厅开业不久，人气却涨得很快。它不是快餐式的烤鸡店，更适合享用一顿轻松又讲究的晚餐。新店开业头几个月营业时间常有变动，建议尽量提前订位，出发前也最好确认一下最新营业时间。
 faq:
   - q: Pluck具体在哪儿？

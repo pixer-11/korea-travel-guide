@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: istanbul-little-pika
-srcHash: '4dacc82026bf'
+srcHash: 'c8f07c54e08e'
 title: 'Little Pika: guía de viaje de Estambul'
-description: 'Little Pika en Estambul, Turquía: qué es, dónde está y cómo visitarlo, uno de los locales más comentados de la ciudad.'
+description: Little Pika es un bar de tapas japonés en Suadiye, en el lado asiático de Estambul, que reinterpreta el formato español de platos pequeños para compartir con ingredientes japoneses.
 quickAnswer: Little Pika es un bar de tapas japonés en Suadiye, en el lado asiático de Estambul, que reinterpreta el formato español de platos pequeños para compartir con ingredientes japoneses. Es una de las aperturas más comentadas de la ciudad en 2026, así que conviene reservar en lugar de presentarse sin aviso. Conviene ir a primera hora de la tarde si se quiere mesa sin una espera larga.
 faq:
   - q: ¿Dónde está exactamente Little Pika?

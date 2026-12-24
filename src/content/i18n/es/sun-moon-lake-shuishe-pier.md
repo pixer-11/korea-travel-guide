@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: sun-moon-lake-shuishe-pier
-srcHash: '2e15670a184a'
+srcHash: '0ac6023eeef5'
 title: 'Muelle de Shuishe: guía de viaje del lago Sun Moon (4,4★)'
 description: 'El muelle de Shuishe es el embarcadero principal del pueblo de Shuishe, en la orilla oeste del lago Sun Moon. 4,4★ (15.023 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: El muelle de Shuishe es el embarcadero principal del pueblo de Shuishe, en la orilla oeste del lago Sun Moon. Desde aquí la mayoría de los visitantes inicia el recorrido en barco hacia los muelles de Xuanguang e Ita Thao, y cerca de aquí empieza también la ruta ciclista de Xiangshan. El muelle en sí permanece abierto las 24 horas, y la mañana temprano es el mejor momento para ver el lago antes de que lleguen los autobuses de excursionistas de un día.

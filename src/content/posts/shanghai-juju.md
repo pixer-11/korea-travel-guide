@@ -1,6 +1,6 @@
 ---
 title: 'JUJU: Shanghai Travel Guide'
-description: 'JUJU in Shanghai, China — a new/trending spot: what it is, where it is, and how to visit.'
+description: JUJU is a newly opened Korean barbecue restaurant on the Bund in Shanghai, occupying the former Cannery space, and it's already one of the hardest reservations in that stretch of riverfront dining.
 country: China
 region: Shanghai
 category: trendy

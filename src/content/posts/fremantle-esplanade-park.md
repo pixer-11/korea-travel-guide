@@ -1,6 +1,6 @@
 ---
 title: 'Esplanade Park: Fremantle Travel Guide (4.5★)'
-description: Esplanade Park sits on Marine Terrace in Fremantle, a big lawn shaded by tall Norfolk Island pines between the town centre and Fishing Boat Harbour, with an observation wheel, a playground and a cafe. 4.5★ (2,729 reviews) — what visitors say, hours, and tips.
+description: Esplanade Park sits on Marine Terrace in Fremantle, a big lawn shaded by tall Norfolk Island pines between the town centre and Fishing Boat Harbour, with an observation wheel, a playground and a cafe. 4.5★ (2,729 reviews). What visitors say, hours, and tips.
 country: Australia
 region: Fremantle
 category: attraction

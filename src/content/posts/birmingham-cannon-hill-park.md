@@ -1,6 +1,6 @@
 ---
 title: "Cannon Hill Park: Birmingham Travel Guide (4.6★)"
-description: "Cannon Hill Park sits on the Moseley and Edgbaston border in Birmingham, about two miles south of the city centre. 4.6★ (11,677 reviews) — what visitors say, hours, and tips."
+description: Cannon Hill Park sits on the Moseley and Edgbaston border in Birmingham, about two miles south of the city centre. 4.6★ (11,677 reviews). What visitors say, hours, and tips.
 country: "United Kingdom"
 region: "Birmingham"
 category: "attraction"

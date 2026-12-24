@@ -1,6 +1,6 @@
 ---
 title: "Wānaka Willow Tree: Wanaka Travel Guide (4.4★)"
-description: "The Wānaka Willow Tree stands in the shallows of Roys Bay in Wānaka, a short flat walk west along the lakefront from the town centre, with Mount Aspiring Road parking a few minutes away. 4.4★ (7,132 reviews) — what visitors say, hours, and tips."
+description: The Wānaka Willow Tree stands in the shallows of Roys Bay in Wānaka, a short flat walk west along the lakefront from the town centre, with Mount Aspiring Road parking a few minutes away. 4.4★ (7,132 reviews). What visitors say, hours, and tips.
 country: "New Zealand"
 region: "Wanaka"
 category: "attraction"

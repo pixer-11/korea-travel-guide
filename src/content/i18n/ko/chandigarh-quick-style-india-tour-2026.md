@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: chandigarh-quick-style-india-tour-2026
-srcHash: 'e5bc193d54c2'
+srcHash: '921b0a32e3f5'
 title: 퀵 스타일 2026 인도 투어 찬디가르 공연 정리
 description: 소셜미디어에서 화제가 된 스트리트 스타일 안무로 유명한 노르웨이 댄스 트리오 퀵 스타일(Quick Style)의 2026 인도 투어는 델리, 뭄바이, 벵갈루루를 거쳐 2026년 8월 29일 찬디가르(Chandigarh)로 이어질 예정이었습니다.
 quickAnswer: 소셜미디어에서 화제가 된 스트리트 스타일 안무로 유명한 노르웨이 댄스 트리오 퀵 스타일(Quick Style)의 2026 인도 투어는 델리, 뭄바이, 벵갈루루를 거쳐 2026년 8월 29일 찬디가르(Chandigarh)로 이어질 예정이었습니다.

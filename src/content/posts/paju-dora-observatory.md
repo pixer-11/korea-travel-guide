@@ -1,6 +1,6 @@
 ---
 title: "Dora Observatory: Paju Travel Guide (4.5★)"
-description: "Dora Observatory in Paju is a hilltop viewing post inside the Civilian Control Zone that looks across the DMZ into North Korea. 4.5★ (4,594 reviews) — what visitors say, hours, and tips."
+description: Dora Observatory in Paju is a hilltop viewing post inside the Civilian Control Zone that looks across the DMZ into North Korea. 4.5★ (4,594 reviews). What visitors say, hours, and tips.
 country: "South Korea"
 region: "Paju"
 category: "attraction"

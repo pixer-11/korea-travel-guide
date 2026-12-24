@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: bandung-vesper-sky-bar-lounge
-srcHash: '352c6595f354'
+srcHash: '534962a1f55a'
 title: 반둥 베스퍼 스카이 바 앤 라운지 여행 가이드 (4.5★)
 description: 베스퍼 스카이 바 앤 라운지(Vesper Sky Bar & Lounge)는 반둥 Jl. L. L. R.E. 마르타디나타 거리에 있는 야외 루프톱 바입니다. 평점 4.5★(리뷰 383개)를 받은 이곳의 방문객 후기와 영업시간, 방문 팁을 소개합니다.
 quickAnswer: 베스퍼 스카이 바 앤 라운지(Vesper Sky Bar & Lounge)는 반둥 반둥 웨탄(Bandung Wetan) 지구의 Jl. L. L. R.E. 마르타디나타 거리, 흔히 잘란 리아우(Jalan Riau)라고 부르는 길에 있는 야외 루프톱 바입니다. 도시 전망을 바라보며 타파스와 그릴 안주를 즐길 수 있습니다. 현재 영업시간은 매일 오후 3시부터 자정까지입니다. 평일에는 오후 3시~4시, 주말에는 오후 3시~7시가 가장 한산하고, 가장 붐비는 때는 주말 오후 8시~9시입니다.

@@ -1,6 +1,6 @@
 ---
 title: 'Cafe Sarang Semut: Jakarta Travel Guide'
-description: 'Cafe Sarang Semut in Jakarta, Indonesia — a new/trending spot: what it is, where it is, and how to visit.'
+description: Cafe Sarang Semut ("Anthill Cafe") is a cave-inspired coffee shop tucked into the Blok M district of Kebayoran Baru, South Jakarta, best known for the pockmarked, termite-mound-like plaster walls that have made it a social-media magnet since it went viral in 2026.
 country: Indonesia
 region: Jakarta
 category: hidden-gem

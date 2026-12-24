@@ -1,10 +1,6 @@
 ---
 title: 'Wilmington Waterfront Park: Los Angeles Travel Guide (4.4★)'
-description: >-
-  Wilmington Waterfront Park is a 30-acre green space along the Wilmington
-  waterfront, open daily 5am–11pm, best visited in the early morning or late
-  afternoon when the light softens the industrial skyline and the playgrounds
-  are quieter. 4.4★ (1,584 reviews) — what visitors say, hours, and tips.
+description: Wilmington Waterfront Park is a 30-acre green space along the Wilmington waterfront, open daily 5am–11pm, best visited in the early morning or late afternoon when the light softens the industrial skyline and the playgrounds are quieter. 4.4★ (1,584 reviews). What visitors say, hours, and tips.
 country: United States
 region: Los Angeles
 category: attraction
@@ -40,13 +36,7 @@ place:
 tags:
   - los angeles
   - waterfront
-quickAnswer: >-
-  Wilmington Waterfront Park is a 30-acre green space along the Wilmington
-  waterfront, open daily 5am–11pm, best visited in the early morning or late
-  afternoon when the light softens the industrial skyline and the playgrounds
-  are quieter. It's a straightforward stop if you're near the Port of Los
-  Angeles — allow 45 minutes to an hour to walk the length of it and cross its
-  landmark bridge.
+quickAnswer: Wilmington Waterfront Park is a 30-acre green space along the Wilmington waterfront, open daily 5am–11pm, best visited in the early morning or late afternoon when the light softens the industrial skyline and the playgrounds are quieter. It's a straightforward stop if you're near the Port of Los Angeles. Allow 45 minutes to an hour to walk the length of it and cross its landmark bridge.
 faq:
   - q: How long should I spend at Wilmington Waterfront Park?
     a: >-

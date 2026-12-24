@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: hong-kong-hong-kong-park
-srcHash: '8bdb64403efc'
+srcHash: 'e9d1a5e36034'
 title: 'Hong Kong Park: Guía de viaje (4.5★)'
-description: Hong Kong Park es un rincón verde gratuito y siempre abierto en Central, conocido sobre todo por su pajarera, el paseo de la cascada y el invernadero Edward Youde. 4.5★ (2,408 reseñas) — qué dicen los visitantes, horarios y consejos.
+description: Hong Kong Park es un rincón verde gratuito y siempre abierto en Central, conocido sobre todo por su pajarera, el paseo de la cascada y el invernadero Edward Youde. 4.5★ (2,408 reseñas). Qué dicen los visitantes, horarios y consejos.
 quickAnswer: 'Hong Kong Park es un rincón verde gratuito y siempre abierto en Central, conocido sobre todo por su pajarera, el paseo de la cascada y el invernadero Edward Youde. Si puedes, ve un día entre semana por la mañana: el parque abre de 6am a 11pm todos los días y es más tranquilo por la mañana y por la tarde-noche, mientras que los fines de semana se llena rápido entre las 10am y las 5pm.'
 faq:
   - q: ¿Cómo llego a Hong Kong Park en MTR?
     a: Toma el MTR hasta la estación de Admiralty (Admiralty Station) y usa la Salida C1, siguiendo las señales a través del centro comercial Pacific Place, o accede directamente desde Cotton Tree Drive.
   - q: ¿Hay que pagar entrada?
-    a: No, la entrada a Hong Kong Park es gratuita. Solo algunas instalaciones dentro del parque, como las pistas de squash, pueden tener un costo aparte — consulta los detalles actuales antes de visitar.
+    a: No, la entrada a Hong Kong Park es gratuita. Solo algunas instalaciones dentro del parque, como las pistas de squash, pueden tener un costo aparte. Consulta los detalles actuales antes de visitar.
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
     a: Las mañanas y tardes-noche entre semana son las más tranquilas, y aun los fines de semana el parque se mantiene manejable fuera del tramo de 10am a 5pm, que es el más concurrido.
   - q: ¿Cuánto tiempo debo planear para la visita?
@@ -28,7 +28,7 @@ Hong Kong Park es lo que ocurre cuando un antiguo recinto militar de la época c
 
 El parque se encuentra justo encima de la estación de MTR de Admiralty (Admiralty Station), una de las paradas más fáciles de alcanzar en toda la red.
 
-- **MTR**: Estación de Admiralty, Salida C1 — sigue las señales y escaleras mecánicas hacia arriba a través del centro comercial Pacific Place, o toma la entrada directa por Cotton Tree Drive
+- **MTR**: Estación de Admiralty, Salida C1. Sigue las señales y escaleras mecánicas hacia arriba a través del centro comercial Pacific Place, o toma la entrada directa por Cotton Tree Drive
 - **A pie**: unos 10 minutos cuesta arriba desde Central, pasando el antiguo edificio del Bank of China
 - **Punto de referencia**: la entrada está junto a Justice Place y la antigua explanada de los Victoria Barracks
 
@@ -38,9 +38,9 @@ Como está integrado en una ladera, hay que esperar escaleras y pendientes en lu
 
 Comienza en el **Invernadero Forsgate (Forsgate Conservatory)**, un conjunto de invernaderos divididos en zonas seca y húmeda, con abundantes cactus en un lado y follaje tropical goteante en el otro. Es uno de los pocos lugares en Central donde sentirás humedad real bajo techo, y de forma intencional.
 
-Desde ahí, sigue el camino hacia abajo hasta la **cascada y el arroyo artificiales**, construidos en concreto en bruto que con los años se ha vuelto verde y musgoso — los locales suelen llamarlo simplemente "la rocalla" ("the rockery"). Desemboca en un estanque con carpas koi y tortugas.
+Desde ahí, sigue el camino hacia abajo hasta la **cascada y el arroyo artificiales**, construidos en concreto en bruto que con los años se ha vuelto verde y musgoso. Los locales suelen llamarlo simplemente "la rocalla" ("the rockery"). Desemboca en un estanque con carpas koi y tortugas.
 
-No te pierdas la **Pajarera Edward Youde (Edward Youde Aviary)**, un pasillo cubierto con malla suspendido sobre un bosque de tierras bajas recreado, hogar de una gran variedad de especies de aves. Se camina por ella a la altura de las copas de los árboles, que es justamente la idea — las aves pasan tan cerca que puedes oír el aleteo.
+No te pierdas la **Pajarera Edward Youde (Edward Youde Aviary)**, un pasillo cubierto con malla suspendido sobre un bosque de tierras bajas recreado, hogar de una gran variedad de especies de aves. Se camina por ella a la altura de las copas de los árboles, que es justamente la idea. Las aves pasan tan cerca que puedes oír el aleteo.
 
 Otros rincones que vale la pena buscar:
 
@@ -62,7 +62,7 @@ La entrada es gratuita y no hay una puerta donde hacer fila, así que no hace fa
 
 Los habituales lo tratan como un atajo y un espacio para respirar más que como una atracción única, entrando entre reuniones en Admiralty o después de ir de compras a Pacific Place. Sigue ese ejemplo: no intentes "hacer" todo el parque en un solo recorrido decidido.
 
-- Lleva algo de efectivo o tu tarjeta Octopus solo si planeas visitar el museo de utensilios de té o los cafés cercanos — el parque en sí no cobra nada
+- Lleva algo de efectivo o tu tarjeta Octopus solo si planeas visitar el museo de utensilios de té o los cafés cercanos: el parque en sí no cobra nada
 - Baja la voz cerca de la pajarera; es un espacio de conservación en funcionamiento, no solo un telón de fondo para fotos
 - El error más grande que cometen los visitantes es saltarse las escaleras hacia el nivel de la cascada, asumiendo que el invernadero es todo el parque — no lo es
 - Si vas a combinar atracciones, complementa esta visita con una caminata hasta la cercana estación baja del Peak Tram, a unos 15 minutos a pie

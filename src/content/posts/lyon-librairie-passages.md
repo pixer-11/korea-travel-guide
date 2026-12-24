@@ -1,9 +1,6 @@
 ---
 title: 'Librairie Passages: Lyon Travel Guide (4.8★)'
-description: >-
-  Librairie Passages is an independent bookshop at 11 Rue de Brest in Lyon's 2nd
-  arrondissement, open Tuesday to Saturday, closed Sunday and Monday. 4.8★ (838
-  reviews) — what visitors say, hours, and tips.
+description: Librairie Passages is an independent bookshop at 11 Rue de Brest in Lyon's 2nd arrondissement, open Tuesday to Saturday, closed Sunday and Monday. 4.8★ (838 reviews). What visitors say, hours, and tips.
 country: France
 region: Lyon
 category: hidden-gem
@@ -47,29 +44,15 @@ quickAnswer: >-
   if you like to dig through the shelves.
 faq:
   - q: How do I get to Librairie Passages?
-    a: >-
-      It's at 11 Rue de Brest in Lyon's 2nd arrondissement, an easy walk from
-      the Bellecour or Ampère – Victor Hugo stops on tram/metro Line A. From
-      Vieux Lyon it's about a 15-minute walk across the Saône.
+    a: It's at 11 Rue de Brest in Lyon's 2nd arrondissement, an easy walk from the Bellecour or Ampère – Victor Hugo stops on tram/metro Line A. From Vieux Lyon it's about a 15-minute walk across the Saône.
   - q: What are the opening hours?
-    a: >-
-      Tuesday to Saturday, 10am–1pm and 2–7pm, with a midday closure for lunch.
-      It's closed all day Sunday and Monday, so plan your visit around those
-      hours.
+    a: Tuesday to Saturday, 10am–1pm and 2–7pm, with a midday closure for lunch. It's closed all day Sunday and Monday, so plan your visit around those hours.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekday mornings shortly after the 10am opening, particularly Tuesday or
-      Wednesday, tend to be calmest before locals stop in after work or on
-      Saturday errands.
+    a: Weekday mornings shortly after the 10am opening, particularly Tuesday or Wednesday, tend to be calmest before locals stop in after work or on Saturday errands.
   - q: How much time should I set aside?
-    a: >-
-      30 to 45 minutes covers a proper browse of the main sections. Add extra
-      time if you like digging through the secondhand and used-book shelves.
+    a: 30 to 45 minutes covers a proper browse of the main sections. Add extra time if you like digging through the secondhand and used-book shelves.
   - q: Do they carry English-language books?
-    a: >-
-      Not much — this is primarily a French-language independent bookshop. If
-      your French is limited, ask staff for illustrated books, graphic novels,
-      or photography titles.
+    a: Not much. This is primarily a French-language independent bookshop. If your French is limited, ask staff for illustrated books, graphic novels, or photography titles.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-14'

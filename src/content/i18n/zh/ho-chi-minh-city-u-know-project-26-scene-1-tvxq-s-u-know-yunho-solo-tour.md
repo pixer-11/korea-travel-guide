@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: ho-chi-minh-city-u-know-project-26-scene-1-tvxq-s-u-know-yunho-solo-tour
-srcHash: 'a706716b3102'
+srcHash: 'c0da44422f85'
 title: 'U-KNOW Project 26: SCENE#1（东方神起U-Know允浩个人巡演）胡志明市站须知'
 description: U-Know允浩个人巡演“SCENE#1”胡志明市站的日程为2026年9月19日，地点为新平郡的第七军区室内体育馆。
 quickAnswer: U-Know允浩个人巡演“SCENE#1”胡志明市站的日程为2026年9月19日，地点为新平郡的第七军区室内体育馆。场馆不在第一郡市中心一带，一般乘Grab汽车或打表出租车前往。在胡志明市，演唱会当晚堵车、网约车加价都很常见。

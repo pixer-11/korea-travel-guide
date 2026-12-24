@@ -1,10 +1,6 @@
 ---
 title: 'Museo Histórico Casa de Allende: San Miguel de Allende Travel Guide'
-description: >-
-  Museo Histórico Casa de Allende is the birthplace of independence leader
-  Ignacio Allende, on the corner of the Jardín in San Miguel de Allende's Zona
-  Centro, beside the Parroquia. 4.5★ (1,154 reviews) — what visitors say, hours,
-  and tips.
+description: Museo Histórico Casa de Allende is the birthplace of independence leader Ignacio Allende, on the corner of the Jardín in San Miguel de Allende's Zona Centro, beside the Parroquia. 4.5★ (1,154 reviews). What visitors say, hours, and tips.
 country: Mexico
 region: San Miguel de Allende
 category: attraction

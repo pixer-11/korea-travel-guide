@@ -1,9 +1,6 @@
 ---
 title: 'San Diego Natural History Museum: Travel Guide (4.6★)'
-description: >-
-  The San Diego Natural History Museum, known locally as "the Nat," sits at 1788
-  El Prado in Balboa Park, right among the park's other museums and gardens.
-  4.6★ (3,576 reviews) — what visitors say, hours, and tips.
+description: The San Diego Natural History Museum, known locally as "the Nat," sits at 1788 El Prado in Balboa Park, right among the park's other museums and gardens. 4.6★ (3,576 reviews). What visitors say, hours, and tips.
 country: United States
 region: San Diego
 category: attraction

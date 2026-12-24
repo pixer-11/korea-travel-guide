@@ -1,9 +1,6 @@
 ---
 title: 'National Museum of Fine Arts: Manila Travel Guide (4.7★)'
-description: >-
-  The National Museum of Fine Arts sits in Rizal Park's museum row in Ermita,
-  open daily 9am–6pm, and it's free to enter. 4.7★ (9,855 reviews) — what
-  visitors say, hours, and tips.
+description: The National Museum of Fine Arts sits in Rizal Park's museum row in Ermita, open daily 9am–6pm, and it's free to enter. 4.7★ (9,855 reviews). What visitors say, hours, and tips.
 country: Philippines
 region: Manila
 category: attraction
@@ -58,38 +55,18 @@ place:
 tags:
   - manila
   - museum
-quickAnswer: >-
-  The National Museum of Fine Arts sits in Rizal Park's museum row in Ermita,
-  open daily 9am–6pm, and it's free to enter. Go right at opening on a weekday —
-  foot traffic is lowest between 9am and 11am — and budget at least two hours
-  for the Spoliarium hall and the upper galleries alone. Weekend afternoons from
-  1pm to 5pm get noticeably busier, so plan around that window if you can.
+quickAnswer: The National Museum of Fine Arts sits in Rizal Park's museum row in Ermita, open daily 9am–6pm, and it's free to enter. Go right at opening on a weekday (foot traffic is lowest between 9am and 11am) and budget at least two hours for the Spoliarium hall and the upper galleries alone. Weekend afternoons from 1pm to 5pm get noticeably busier, so plan around that window if you can.
 faq:
   - q: How much does it cost to enter the National Museum of Fine Arts?
-    a: >-
-      Entry has historically been free at Philippine national museums, but
-      policies can change, so confirm current admission on the museum's official
-      channels before visiting.
+    a: Entry has historically been free at Philippine national museums, but policies can change, so confirm current admission on the museum's official channels before visiting.
   - q: What is the quietest time to visit?
-    a: >-
-      Foot-traffic data shows 9am–11am is calmest, both on weekdays and
-      weekends. Weekend afternoons from 1pm to 5pm are the busiest stretch, so
-      avoid that window if you want breathing room.
+    a: Foot-traffic data shows 9am–11am is calmest, both on weekdays and weekends. Weekend afternoons from 1pm to 5pm are the busiest stretch, so avoid that window if you want breathing room.
   - q: How long should I spend at the museum?
-    a: >-
-      Plan on at least two hours to see the main Filipino art galleries and the
-      Spoliarium hall properly. Add another hour or more if you want to cover
-      the natural history and archaeology sections too.
+    a: Plan on at least two hours to see the main Filipino art galleries and the Spoliarium hall properly. Add another hour or more if you want to cover the natural history and archaeology sections too.
   - q: How do I get there by public transport?
-    a: >-
-      Take LRT Line 1 to United Nations Avenue Station and walk about ten
-      minutes north to P. Burgos Avenue in Ermita, right at the edge of Rizal
-      Park.
+    a: Take LRT Line 1 to United Nations Avenue Station and walk about ten minutes north to P. Burgos Avenue in Ermita, right at the edge of Rizal Park.
   - q: Is it worth visiting the other museums nearby?
-    a: >-
-      Yes — the National Museum of Anthropology and National Museum of Natural
-      History sit in the same complex, but each deserves its own visit rather
-      than rushing all three in one day.
+    a: Yes, the National Museum of Anthropology and National Museum of Natural History sit in the same complex, but each deserves its own visit rather than rushing all three in one day.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-16'

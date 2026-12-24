@@ -1,10 +1,6 @@
 ---
 title: 'Mother''s Restaurant: Where to Eat in New Orleans (4.2★)'
-description: >-
-  Mother's Restaurant, at 401 Poydras St in the Central Business District, is a
-  cafeteria-style institution open daily 7am–10pm, famous for its "Ferdi
-  Special" po' boy piled with debris (shredded roast beef and ham) and its baked
-  ham. 4.2★ (17,652 reviews) — what visitors say, hours, and tips.
+description: Mother's Restaurant, at 401 Poydras St in the Central Business District, is a cafeteria-style institution open daily 7am–10pm, famous for its "Ferdi Special" po' boy piled with debris (shredded roast beef and ham) and its baked ham. 4.2★ (17,652 reviews). What visitors say, hours, and tips.
 country: United States
 region: New Orleans
 category: restaurant
@@ -81,29 +77,15 @@ quickAnswer: >-
   11am to 9pm draw the longest lines out the door.
 faq:
   - q: What is Mother's Restaurant known for?
-    a: >-
-      It's known for its po' boys, especially the 'Ferdi Special' loaded with
-      debris (shredded roast beef and ham) and gravy, plus its house-baked ham
-      and red beans and rice — a New Orleans institution since 1938.
+    a: It's known for its po' boys, especially the 'Ferdi Special' loaded with debris (shredded roast beef and ham) and gravy, plus its house-baked ham and red beans and rice — a New Orleans institution since 1938.
   - q: How do I get to Mother's Restaurant?
-    a: >-
-      It's at 401 Poydras St in the Central Business District, walkable from the
-      French Quarter (about 15–20 minutes) or reachable via the Canal or
-      Riverfront streetcar lines.
+    a: It's at 401 Poydras St in the Central Business District, walkable from the French Quarter (about 15–20 minutes) or reachable via the Canal or Riverfront streetcar lines.
   - q: When is the quietest time to visit?
-    a: >-
-      Early mornings right after the 7am opening and weekday off-peak hours are
-      calmest. Avoid weekends between 11am and 9pm, when lines regularly stretch
-      out the door.
+    a: Early mornings right after the 7am opening and weekday off-peak hours are calmest. Avoid weekends between 11am and 9pm, when lines regularly stretch out the door.
   - q: Do I need a reservation?
-    a: >-
-      No — it's counter/cafeteria-style ordering with no reservations. You queue
-      at the steam table, order, and carry your own tray to a seat.
+    a: No, it's counter/cafeteria-style ordering with no reservations. You queue at the steam table, order, and carry your own tray to a seat.
   - q: How much does a meal cost?
-    a: >-
-      Prices are mid-range for New Orleans dining — expect a casual, moderately
-      priced po' boy-and-sides meal rather than fine-dining prices, though you
-      should confirm current menu prices on-site.
+    a: Prices are mid-range for New Orleans dining. Expect a casual, moderately priced po' boy-and-sides meal rather than fine-dining prices, though you should confirm current menu prices on-site.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-23'

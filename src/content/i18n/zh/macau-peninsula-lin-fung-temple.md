@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: macau-peninsula-lin-fung-temple
-srcHash: '9604ea348702'
+srcHash: 'fe1807110311'
 title: 莲峰庙：澳门半岛旅行指南（4.2★）
 description: 莲峰庙位于澳门半岛北部的罅些喇提督大马路，步行到关闸只需几分钟，每天早上7点至下午5点开放。评分4.2★（142条评价），这里整理了游客评价、开放时间和参观贴士。
 quickAnswer: 莲峰庙位于澳门半岛北部的罅些喇提督大马路（Avenida do Almirante Lacerda），离关闸（Portas do Cerco）只有几分钟步程，每天早上7点至下午5点开放。工作日早上7点到8点、周末早上7点到9点人最少。参观一般需要45分钟到1小时，如果顺道看看隔壁的林则徐纪念馆，就要多留些时间。

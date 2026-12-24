@@ -1,6 +1,6 @@
 ---
 title: 'Mish Delicatessen: Los Angeles Travel Guide'
-description: 'Mish Delicatessen in Los Angeles, United States — a new/trending spot: what it is, where it is, and how to visit.'
+description: Mish Delicatessen is a modern Jewish deli near Melrose and La Brea in Hollywood, Los Angeles, set inside a light-filled mid-century building with a full bar and an upstairs listening lounge.
 country: United States
 region: Los Angeles
 category: trendy

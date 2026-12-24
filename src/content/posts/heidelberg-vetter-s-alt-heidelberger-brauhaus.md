@@ -1,10 +1,6 @@
 ---
 title: 'Vetter''s Alt Heidelberger Brauhaus: Where to Eat in Heidelberg'
-description: >-
-  Vetter's Alt Heidelberger Brauhaus is a traditional beer hall at Steingasse 9
-  in Heidelberg's Altstadt, a few steps from the Old Bridge, serving its own
-  draft beers with sausages, schnitzels and pretzels at mid-range prices. 4.6★
-  (6,676 reviews) — what visitors say, hours, and tips.
+description: Vetter's Alt Heidelberger Brauhaus is a traditional beer hall at Steingasse 9 in Heidelberg's Altstadt, a few steps from the Old Bridge, serving its own draft beers with sausages, schnitzels and pretzels at mid-range prices. 4.6★ (6,676 reviews). What visitors say, hours, and tips.
 country: Germany
 region: Heidelberg
 category: restaurant

@@ -1,9 +1,9 @@
 ---
 lang: zh
 slug: mumbai-ammakai
-srcHash: '723e043335e4'
+srcHash: 'ccaa037ab560'
 title: Ammakai：孟买旅行指南
-description: 孟买（Mumbai）新晋热门餐厅 Ammakai 攻略：它是什么、位于何处、怎么去。
+description: Ammakai 是一家新开业的芒格洛尔（Mangalorean）家常菜餐厅，位于孟买巴德拉西区（Bandra West）的卡尔（Khar），出自 Bastian Hospitality 团队之手。
 quickAnswer: Ammakai 是一家新开业的芒格洛尔（Mangalorean）家常菜餐厅，位于孟买巴德拉西区（Bandra West）的卡尔（Khar），出自 Bastian Hospitality 团队之手。这里将卡纳塔克邦沿海风味的菜肴与带有地域特色的鸡尾酒搭配在一起，整体空间的设计初衷是让人感觉像走进一户人家，而非置身于普通餐厅。由于是新开业不久、正处于热度上升期的餐厅，建议提前订位；出发前也请务必与餐厅确认最新营业时间和订位政策。
 faq:
   - q: Ammakai 具体在什么位置？

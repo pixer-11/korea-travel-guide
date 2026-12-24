@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bangkok-national-museum-bangkok
-srcHash: 'f092e5eb1d54'
+srcHash: 'ff7884349e5a'
 title: 'Museo Nacional: Guía de viaje de Bangkok (4,7★)'
 description: 'El Museo Nacional de Bangkok, justo al norte de Sanam Luang y cerca del Gran Palacio, es el museo más grande del sudeste asiático y el mejor lugar del país para ver insignias reales, carrozas funerarias y arte budista bajo un mismo techo. 4,7★ (10.120 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Museo Nacional de Bangkok, justo al norte de Sanam Luang y cerca del Gran Palacio, es el museo más grande del sudeste asiático y el mejor lugar del país para ver insignias reales, carrozas funerarias y arte budista bajo un mismo techo. Dedícale entre dos y tres horas, viste algo que cubra hombros y rodillas, y si puedes coincidir con el horario, participa en una visita guiada gratuita en inglés (se ofrecen en días determinados). Procura ir en la mañana de un día de semana para evitar las multitudes de los buses turísticos y el calor más intenso.

@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: bangkok-etcha
-srcHash: 'da61e544e7a9'
+srcHash: '95d584598649'
 title: 'Etcha: dónde comer en Bangkok'
-description: 'Etcha, en Bangkok (Tailandia), es uno de los locales del momento: qué es, dónde está y cómo reservar.'
+description: Etcha es el restaurante de "cocina sin fronteras" instalado en la séptima planta del Chatrium Grand Bangkok, a orillas del río Chao Phraya, cerca de Krung.
 quickAnswer: Etcha es el restaurante de "cocina sin fronteras" instalado en la séptima planta del Chatrium Grand Bangkok, a orillas del río Chao Phraya, cerca de Krung Thon Buri, donde el chef Giacomo Primante obtuvo en 2026 su primera Estrella Michelin por una cocina que aplica técnica europea a producto tailandés. Conviene reservar con antelación, ya que una estrella recién concedida suele llenar la sala rápido, y confirmar directamente con el hotel los horarios de servicio vigentes. Lo ideal es reservar para la cena, de modo que se pueda disfrutar de la vista al río desde la séptima planta según cae la luz.
 faq:
   - q: ¿Dónde está exactamente Etcha?

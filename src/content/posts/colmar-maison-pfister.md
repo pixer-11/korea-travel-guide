@@ -1,9 +1,6 @@
 ---
 title: 'Maison Pfister: Colmar Travel Guide (4.7★)'
-description: >-
-  Maison Pfister is a painted Renaissance house from 1537 at 11 Rue des
-  Marchands in Colmar's old town, a few minutes' walk from the Collégiale
-  Saint-Martin. 4.7★ (868 reviews) — what visitors say, hours, and tips.
+description: Maison Pfister is a painted Renaissance house from 1537 at 11 Rue des Marchands in Colmar's old town, a few minutes' walk from the Collégiale Saint-Martin. 4.7★ (868 reviews). What visitors say, hours, and tips.
 country: France
 region: Colmar
 category: hidden-gem

@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: oxford-oxford-botanic-garden
-srcHash: '8df58d5e8603'
+srcHash: 'a207c2e9e980'
 title: 牛津植物园旅行指南（4.5★）
 description: 牛津植物园位于牛津高街东端的玫瑰巷（Rose Lane），紧邻莫德林桥。评分4.5★（5,774条评价），本文汇总游客评价、开放时间与游览建议。
 quickAnswer: 牛津植物园（Oxford Botanic Garden）坐落在牛津高街（High Street）东端的玫瑰巷（Rose Lane），就在莫德林桥（Magdalen Bridge）旁边。这是英国历史最悠久的植物园，每天上午10点至下午5点开放。建议无论哪天都在上午10点开门时入园：上午10点–11点是一天中人最少的时段，而周末中午12点至下午5点最为拥挤。

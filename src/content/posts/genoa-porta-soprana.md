@@ -1,9 +1,6 @@
 ---
 title: 'Porta Soprana: Genoa Travel Guide (4.6★)'
-description: >-
-  Porta Soprana is the twin-towered medieval gate standing at the edge of
-  Genoa's old town, a five-minute walk uphill from Piazza De Ferrari. 4.6★
-  (1,324 reviews) — what visitors say, hours, and tips.
+description: Porta Soprana is the twin-towered medieval gate standing at the edge of Genoa's old town, a five-minute walk uphill from Piazza De Ferrari. 4.6★ (1,324 reviews). What visitors say, hours, and tips.
 country: Italy
 region: Genoa
 category: attraction

@@ -1,6 +1,6 @@
 ---
 title: "Fisherman's Lookout: Byron Bay Travel Guide (4.7★)"
-description: "Fisherman's Lookout in Byron Bay is a small headland viewpoint above The Pass on the Cape Byron Walking Track, looking back along Clarkes and Main beaches toward town. 4.7★ (257 reviews) — what visitors say, hours, and tips."
+description: Fisherman's Lookout in Byron Bay is a small headland viewpoint above The Pass on the Cape Byron Walking Track, looking back along Clarkes and Main beaches toward town. 4.7★ (257 reviews). What visitors say, hours, and tips.
 country: "Australia"
 region: "Byron Bay"
 category: "attraction"

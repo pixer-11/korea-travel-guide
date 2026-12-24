@@ -1,10 +1,6 @@
 ---
 title: 'A Famosa: Malacca Travel Guide'
-description: >-
-  A Famosa's surviving Porta de Santiago gate sits on Jalan Kota in Banda Hilir,
-  right beside St Paul's Hill — it's a five-minute walk from the Stadthuys and
-  Christ Church, so pair it with those rather than treating it as a standalone
-  stop.
+description: A Famosa's surviving Porta de Santiago gate sits on Jalan Kota in Banda Hilir, right beside St Paul's Hill. It's a five-minute walk from the Stadthuys and Christ Church, so pair it with those rather than treating it as a standalone stop.
 country: Malaysia
 region: Malacca
 category: hidden-gem
@@ -38,38 +34,18 @@ place:
 tags:
   - malacca
   - hidden gem
-quickAnswer: >-
-  A Famosa's surviving Porta de Santiago gate sits on Jalan Kota in Banda Hilir,
-  right beside St Paul's Hill — it's a five-minute walk from the Stadthuys and
-  Christ Church, so pair it with those rather than treating it as a standalone
-  stop. With 19,500+ reviews and a 4.4 rating, it's one of Melaka's most-visited
-  sights, so go at opening time or late afternoon to avoid the worst of the
-  tour-bus crush and the midday heat. Fifteen to twenty minutes is enough at the
-  ruin itself; budget half a day if you're climbing the hill and touring the
-  museums around it.
+quickAnswer: A Famosa's surviving Porta de Santiago gate sits on Jalan Kota in Banda Hilir, right beside St Paul's Hill. It's a five-minute walk from the Stadthuys and Christ Church, so pair it with those rather than treating it as a standalone stop. With 19,500+ reviews and a 4.4 rating, it's one of Melaka's most-visited sights, so go at opening time or late afternoon to avoid the worst of the tour-bus crush and the midday heat. Fifteen to twenty minutes is enough at the ruin itself; budget half a day if you're climbing the hill and touring the museums around it.
 faq:
   - q: How do I get to A Famosa from Jonker Street?
-    a: >-
-      It's about a 15-20 minute walk along the Malacca River, or a 5-minute Grab
-      ride if you'd rather skip the heat.
+    a: It's about a 15-20 minute walk along the Malacca River, or a 5-minute Grab ride if you'd rather skip the heat.
   - q: Is there an entrance fee?
-    a: >-
-      No, the Porta de Santiago gate is an open-air ruin with free public access
-      at any time; there's no ticket booth at the site itself.
+    a: No, the Porta de Santiago gate is an open-air ruin with free public access at any time; there's no ticket booth at the site itself.
   - q: How long should I spend there?
-    a: >-
-      The gate alone takes 15-20 minutes, but pair it with the climb up St
-      Paul's Hill and it's easily a 1-1.5 hour stop, or half a day with the
-      Stadthuys and Christ Church added.
+    a: The gate alone takes 15-20 minutes, but pair it with the climb up St Paul's Hill and it's easily a 1-1.5 hour stop, or half a day with the Stadthuys and Christ Church added.
   - q: What's the best time to visit to avoid crowds?
-    a: >-
-      Go right at opening in the morning or after 5pm — weekends and school
-      holidays draw the heaviest tour-bus and day-tripper traffic.
+    a: Go right at opening in the morning or after 5pm. Weekends and school holidays draw the heaviest tour-bus and day-tripper traffic.
   - q: What else is nearby?
-    a: >-
-      St Paul's Church sits directly on the hill behind the gate, and the
-      Stadthuys, Christ Church, and Jonker Street are all within a 10-minute
-      walk.
+    a: St Paul's Church sits directly on the hill behind the gate, and the Stadthuys, Christ Church, and Jonker Street are all within a 10-minute walk.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-15'

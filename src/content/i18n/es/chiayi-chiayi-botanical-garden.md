@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: chiayi-chiayi-botanical-garden
-srcHash: 'b3e02d118d63'
+srcHash: 'a93aea5bcea5'
 title: 'Jardín Botánico de Chiayi: Guía de viaje (4.6★)'
 description: 'El Jardín Botánico de Chiayi se encuentra en el extremo este de la ciudad de Chiayi, en el distrito Este, cerca de Dongchuan Village, y permanece abierto las 24 horas todos los días, sin puerta de acceso ni control de entrada. 4.6★ (1.343 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Jardín Botánico de Chiayi se encuentra en el extremo este de la ciudad de Chiayi, en el distrito Este, cerca de Dongchuan Village, y permanece abierto las 24 horas todos los días, sin puerta de acceso ni control de entrada. La mejor hora para visitarlo es temprano por la mañana o al final de la tarde, cuando la copa de las caobas filtra la luz y la humedad aún no ha alcanzado su punto máximo. Si vas de paso, basta con dedicarle entre 45 minutos y una hora; si piensas recorrer todo el circuito hasta el vecino Parque de Chiayi, necesitarás más tiempo.

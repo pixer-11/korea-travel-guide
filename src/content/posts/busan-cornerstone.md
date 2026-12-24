@@ -1,6 +1,6 @@
 ---
 title: 'Cornerstone: Busan Travel Guide'
-description: 'Cornerstone in Busan, South Korea — a new/trending spot: what it is, where it is, and how to visit.'
+description: Cornerstone is a sensory cocktail bar on the ground floor of the Seacloud Hotel in Haeundae, Busan. Reach it via Haeundae Station (Line 2) and a short walk to the beachfront strip.
 country: South Korea
 region: Busan
 category: trendy
@@ -9,7 +9,7 @@ gallery: []
 tags:
   - busan
   - new & trending
-quickAnswer: Cornerstone is a sensory cocktail bar on the ground floor of the Seacloud Hotel in Haeundae, Busan — reach it via Haeundae Station (Line 2) and a short walk to the beachfront strip. It's best visited on a weeknight evening when the room is calmer; confirm current hours and reservations with the hotel before heading out.
+quickAnswer: Cornerstone is a sensory cocktail bar on the ground floor of the Seacloud Hotel in Haeundae, Busan. Reach it via Haeundae Station (Line 2) and a short walk to the beachfront strip. It's best visited on a weeknight evening when the room is calmer; confirm current hours and reservations with the hotel before heading out.
 faq:
   - q: How do I get to Cornerstone?
     a: Take Busan Metro Line 2 to Haeundae Station, then walk toward the beachfront strip to the Seacloud Hotel — Cornerstone occupies its ground floor.

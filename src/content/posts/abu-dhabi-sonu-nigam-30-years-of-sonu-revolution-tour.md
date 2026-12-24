@@ -22,7 +22,7 @@ faq:
   - q: How were tickets sold?
     a: Ticket pricing and on-sale dates weren't part of the announcement for this show. Etihad Arena tickets are sold through the arena's official site and authorized ticketing partners, and presale windows are common for high-demand tour launches.
   - q: Does Etihad Arena pair well with other Abu Dhabi sightseeing?
-    a: Yes — Yas Island alone has Ferrari World, Warner Bros. World, and Yas Marina Circuit, and it's a short drive from Sheikh Zayed Grand Mosque and the Corniche if you stay a few extra days.
+    a: Yes, Yas Island alone has Ferrari World, Warner Bros. World, and Yas Marina Circuit, and it's a short drive from Sheikh Zayed Grand Mosque and the Corniche if you stay a few extra days.
 aiGenerated: true
 draft: false
 heroImage:

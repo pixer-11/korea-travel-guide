@@ -1,9 +1,6 @@
 ---
 title: 'Córdoba Synagogue: Cordoba Travel Guide (4.3★)'
-description: >-
-  The Córdoba Synagogue sits at Calle Judíos 20 in Córdoba's Judería (the old
-  Jewish quarter), a few minutes' walk from the Mezquita-Catedral. 4.3★ (4,857
-  reviews) — what visitors say, hours, and tips.
+description: The Córdoba Synagogue sits at Calle Judíos 20 in Córdoba's Judería (the old Jewish quarter), a few minutes' walk from the Mezquita-Catedral. 4.3★ (4,857 reviews). What visitors say, hours, and tips.
 country: Spain
 region: Cordoba
 category: hidden-gem

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: jaipur-market-jaipur
-srcHash: '9f16cbad84a9'
+srcHash: '32eac146a6b3'
 title: 'Market: Guía de Viaje de Jaipur (4,4★)'
 description: 'Market Jaipur se encuentra en D-13 Sansar Chandra Road, en la zona de Jalupura, en pleno centro de Jaipur, a poca distancia de MI Road y de la amurallada Ciudad Rosa. 4,4★ (3.734 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: Market Jaipur se encuentra en D-13 Sansar Chandra Road, en la zona de Jalupura, en pleno centro de Jaipur, a poca distancia de MI Road y de la amurallada Ciudad Rosa. Abre todos los días de 11:00 a 22:30, así que puede encajarlo tras una mañana en los bazares de la ciudad vieja o visitarlo al anochecer, cuando ya haya pasado el calor de la tarde.

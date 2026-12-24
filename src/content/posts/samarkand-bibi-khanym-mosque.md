@@ -1,9 +1,6 @@
 ---
 title: 'Bibi-Khanym Mosque: Samarkand Travel Guide (4.6★)'
-description: >-
-  Bibi-Khanym Mosque is Samarkand's monumental 14th-century Timurid mosque, a
-  five-minute walk northeast of the Siab Bazaar and Registan. 4.6★ (3,180
-  reviews) — what visitors say, hours, and tips.
+description: Bibi-Khanym Mosque is Samarkand's monumental 14th-century Timurid mosque, a five-minute walk northeast of the Siab Bazaar and Registan. 4.6★ (3,180 reviews). What visitors say, hours, and tips.
 country: Uzbekistan
 region: Samarkand
 category: attraction
@@ -81,23 +78,15 @@ quickAnswer: >-
   noon and 6pm. Budget 45–60 minutes.
 faq:
   - q: What are the opening hours?
-    a: '7am–10pm Monday through Friday, and 9am–10pm on Saturday and Sunday.'
+    a: 7am–10pm Monday through Friday, and 9am–10pm on Saturday and Sunday.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekday mornings shortly after 7am opening are calmest. On weekends,
-      arrive right at the 9am opening rather than midday.
+    a: Weekday mornings shortly after 7am opening are calmest. On weekends, arrive right at the 9am opening rather than midday.
   - q: How long should I plan to spend there?
-    a: >-
-      Most visitors spend 45 minutes to an hour walking the courtyard and
-      sanctuary.
+    a: Most visitors spend 45 minutes to an hour walking the courtyard and sanctuary.
   - q: How do I get there from the Registan?
-    a: >-
-      It's about a 10-15 minute walk north, or a short, inexpensive taxi ride if
-      you'd rather skip the walk.
+    a: It's about a 10-15 minute walk north, or a short, inexpensive taxi ride if you'd rather skip the walk.
   - q: What should I avoid?
-    a: >-
-      Avoid weekends between 12pm and 6pm, when crowds peak — that's the busiest
-      window all week.
+    a: Avoid weekends between 12pm and 6pm, when crowds peak. That's the busiest window all week.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-13'

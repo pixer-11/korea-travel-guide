@@ -1,6 +1,6 @@
 ---
 title: 'Elizabeth Street Pier: Hobart Travel Guide (4.5★)'
-description: Elizabeth Street Pier sits on Franklin Wharf on Hobart's Sullivans Cove waterfront. 4.5★ (421 reviews) — what visitors say, hours, and tips.
+description: Elizabeth Street Pier sits on Franklin Wharf on Hobart's Sullivans Cove waterfront. 4.5★ (421 reviews). What visitors say, hours, and tips.
 country: Australia
 region: Hobart
 category: attraction

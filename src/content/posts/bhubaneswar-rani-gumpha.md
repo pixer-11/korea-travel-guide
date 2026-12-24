@@ -1,6 +1,6 @@
 ---
 title: "Rani Gumpha: Bhubaneswar Travel Guide (4.5★)"
-description: "Rani Gumpha is the largest and most richly carved of the Udayagiri caves in Khandagiri, on the western edge of Bhubaneswar: a two-storey Jain monastery cut into sandstone about 2,000 years ago. 4.5★ (853 reviews) — what visitors say, hours, and tips."
+description: 'Rani Gumpha is the largest and most richly carved of the Udayagiri caves in Khandagiri, on the western edge of Bhubaneswar: a two-storey Jain monastery cut into sandstone about 2,000 years ago. 4.5★ (853 reviews). What visitors say, hours, and tips.'
 country: "India"
 region: "Bhubaneswar"
 category: "hidden-gem"

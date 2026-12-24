@@ -1,6 +1,6 @@
 ---
 title: "Kazbegi View: Stepantsminda Travel Guide (4.3★)"
-description: "Kazbegi View is a small, low-key place to stay on an unnamed road in Stepantsminda, the Georgian mountain town below Mount Kazbek and Gergeti Trinity Church. 4.3★ (264 reviews) — what visitors say, hours, and tips."
+description: Kazbegi View is a small, low-key place to stay on an unnamed road in Stepantsminda, the Georgian mountain town below Mount Kazbek and Gergeti Trinity Church. 4.3★ (264 reviews). What visitors say, hours, and tips.
 country: "Georgia"
 region: "Stepantsminda"
 category: "attraction"

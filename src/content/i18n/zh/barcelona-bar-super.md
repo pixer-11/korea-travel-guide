@@ -1,9 +1,9 @@
 ---
 lang: zh
 slug: barcelona-bar-super
-srcHash: 'b8e7f15bba1e'
+srcHash: 'e6538c109fb9'
 title: Bar Super：巴塞罗那旅行指南
-description: 巴塞罗那 Bar Super——一个正在走红的新去处：它是什么、在哪里、怎么去。
+description: Bar Super是一家自然酒吧，位于巴塞罗那El Born区，紧邻圣卡特琳娜市场（Santa Caterina），主打低干预自然酒，搭配意大利—加泰罗尼亚风味小食。
 quickAnswer: Bar Super是一家自然酒吧，位于巴塞罗那El Born区，紧邻圣卡特琳娜市场（Santa Caterina），主打低干预自然酒，搭配意大利—加泰罗尼亚风味小食。这里空间不大，开业不久，却已经聚集了一批忠实的本地常客，所以最好早点去或提前预订，别赶在晚餐高峰时段前来。比较适合当作晚餐前的小酌，或是深夜不慌不忙地坐一坐，不适合匆匆一顿。
 faq: []
 ---

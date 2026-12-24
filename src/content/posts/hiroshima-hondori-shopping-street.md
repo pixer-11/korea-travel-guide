@@ -1,6 +1,6 @@
 ---
 title: "Hondori Shopping Street: Hiroshima Travel Guide (4.4★)"
-description: "Hondori Shopping Street is a covered, roughly 600-metre pedestrian arcade in Naka Ward, Hiroshima, running between Hondori Station and the Peace Park area. 4.4★ (189 reviews) — what visitors say, hours, and tips."
+description: Hondori Shopping Street is a covered, roughly 600-metre pedestrian arcade in Naka Ward, Hiroshima, running between Hondori Station and the Peace Park area. 4.4★ (189 reviews). What visitors say, hours, and tips.
 country: "Japan"
 region: "Hiroshima"
 category: "hidden-gem"

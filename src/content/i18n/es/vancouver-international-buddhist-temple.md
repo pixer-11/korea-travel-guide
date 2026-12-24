@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: vancouver-international-buddhist-temple
-srcHash: 'f4c455a828f4'
+srcHash: '37152f9720f1'
 title: 'Templo Budista Internacional: guía de viaje de Vancouver (4.7★)'
 description: En el 9160 de Steveston Highway, en Richmond, a una media hora en coche al sur del centro de Vancouver, se alza el Templo Budista Internacional. Tiene una valoración de 4.7★ (1,694 reseñas); aquí encontrará la opinión de los visitantes, el horario y algunos consejos.
 quickAnswer: En el 9160 de Steveston Highway, en Richmond, a una media hora en coche al sur del centro de Vancouver, se encuentra el Templo Budista Internacional (International Buddhist Temple). Construido al estilo imperial chino, cuenta con un patio ajardinado, y su visita lleva entre 60 y 90 minutos. Actualmente abre de 9am–5pm. Los momentos más tranquilos son los días laborables, entre las 9am y las 10am o entre las 4pm y las 5pm. Los fines de semana hay mucha afluencia desde las 10am hasta las 5pm.

@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: new-orleans-new-orleans-botanical-garden
-srcHash: '84ea83d0ff55'
+srcHash: '485202c9ee83'
 title: 'Jardín Botánico de Nueva Orleans: Guía de viaje (4.7★)'
-description: El Jardín Botánico de Nueva Orleans (New Orleans Botanical Garden) se encuentra dentro de City Park, en 5 Victory Ave, abierto de martes a domingo de 10:00 a 16:30 (cerrado los lunes). 4.7★ (1,602 reseñas) — qué dicen los visitantes, horarios y consejos.
+description: El Jardín Botánico de Nueva Orleans (New Orleans Botanical Garden) se encuentra dentro de City Park, en 5 Victory Ave, abierto de martes a domingo de 10:00 a 16:30 (cerrado los lunes). 4.7★ (1,602 reseñas). Qué dicen los visitantes, horarios y consejos.
 quickAnswer: El Jardín Botánico de Nueva Orleans (New Orleans Botanical Garden) se encuentra dentro de City Park, en 5 Victory Ave, abierto de martes a domingo de 10:00 a 16:30 (cerrado los lunes). Reserva entre 90 minutos y dos horas para recorrer los senderos Art Deco, el invernadero de orquídeas y la colección de cactus. Los fines de semana entre las 10:00 y las 16:00 son los momentos de mayor afluencia, así que intenta ir un día de semana por la mañana si puedes.
 faq:
   - q: ¿Cuáles son los horarios de apertura?
@@ -15,7 +15,7 @@ faq:
   - q: ¿Cómo llego sin coche?
     a: Toma el tranvía de Canal Street (línea Cemeteries) hasta City Park, y luego camina unos 10-15 minutos por el parque hasta la entrada del jardín en 5 Victory Ave.
   - q: ¿Vale la pena combinarlo con otras atracciones de City Park?
-    a: Sí — el Museo de Arte de Nueva Orleans (New Orleans Museum of Art) está justo al lado, y los senderos bordeados de robles y el Train Garden de City Park son un complemento fácil para la misma visita.
+    a: Sí, el Museo de Arte de Nueva Orleans (New Orleans Museum of Art) está justo al lado, y los senderos bordeados de robles y el Train Garden de City Park son un complemento fácil para la misma visita.
 ---
 
 ## Por qué ir

@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: mexico-city-taqueria-arandas
-srcHash: '8c1974d20122'
+srcHash: '50e71673e817'
 title: 阿兰达斯塔可店（Taqueria Arandas）：墨西哥城觅食好去处（4.2★）
 description: 阿兰达斯塔可店位于墨西哥城历史中心区的Av. 5 de Mayo 46，离宪法广场只有几个街区，每天24小时营业。评分4.2★（11,604条评价），食客评价、营业时间和实用贴士都在这里。
 quickAnswer: 阿兰达斯塔可店（Taqueria Arandas）地处墨西哥城历史中心区（Centro Histórico），地址是Av. 5 de Mayo 46，步行几个街区就到宪法广场（Zócalo），每天24小时营业。想少排队，不论哪天，早上7点至10点之间去最合适。周末中午12点至晚上11点是客流高峰，最好错开。

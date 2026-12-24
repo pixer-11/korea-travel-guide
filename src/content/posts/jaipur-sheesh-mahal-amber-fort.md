@@ -1,8 +1,6 @@
 ---
 title: 'Sheesh Mahal, Amber Fort: Jaipur Travel Guide (4.6★)'
-description: >-
-  Sheesh Mahal sits inside Amber Fort's private royal quarters, open daily
-  8am–5:30pm. 4.6★ (6,398 reviews) — what visitors say, hours, and tips.
+description: Sheesh Mahal sits inside Amber Fort's private royal quarters, open daily 8am–5:30pm. 4.6★ (6,398 reviews). What visitors say, hours, and tips.
 country: India
 region: Jaipur
 category: attraction
@@ -54,28 +52,15 @@ quickAnswer: >-
   torch to see the mirrorwork glitter properly.
 faq:
   - q: What are the opening hours for Sheesh Mahal at Amber Fort?
-    a: >-
-      Amber Fort, including Sheesh Mahal, is open daily from 8:00 AM to 5:30 PM.
-      There are no separate hours for the mirror palace itself since it's part
-      of the main fort complex.
+    a: Amber Fort, including Sheesh Mahal, is open daily from 8:00 AM to 5:30 PM. There are no separate hours for the mirror palace itself since it's part of the main fort complex.
   - q: When is the quietest time to visit?
-    a: >-
-      Arrive right at 8am opening or after 3:30pm. Midday, especially 11am–2pm,
-      sees the heaviest tour-bus crowds and the longest queue to step inside the
-      mirrored hall.
+    a: Arrive right at 8am opening or after 3:30pm. Midday, especially 11am–2pm, sees the heaviest tour-bus crowds and the longest queue to step inside the mirrored hall.
   - q: How do I get to Amber Fort from Jaipur city?
-    a: >-
-      It's about 11 km north of central Jaipur, roughly a 25–40 minute ride by
-      taxi, auto-rickshaw, or city bus from near Hawa Mahal.
+    a: It's about 11 km north of central Jaipur, roughly a 25–40 minute ride by taxi, auto-rickshaw, or city bus from near Hawa Mahal.
   - q: How much time should I set aside?
-    a: >-
-      Plan two to three hours for the full fort complex, including the walk to
-      Sheesh Mahal through the Diwan-i-Aam and Ganesh Pol gateway.
+    a: Plan two to three hours for the full fort complex, including the walk to Sheesh Mahal through the Diwan-i-Aam and Ganesh Pol gateway.
   - q: Is Sheesh Mahal worth seeing beyond photos?
-    a: >-
-      Yes — bring a phone torch or lighter and hold it near the mirrored wall.
-      The tiny glass fragments flare into hundreds of points of light, the
-      effect the room was originally designed to create with candlelight.
+    a: Yes, bring a phone torch or lighter and hold it near the mirrored wall. The tiny glass fragments flare into hundreds of points of light, the effect the room was originally designed to create with candlelight.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-08'

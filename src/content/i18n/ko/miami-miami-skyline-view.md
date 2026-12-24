@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: miami-miami-skyline-view
-srcHash: 'cbb3437fd7f6'
+srcHash: '71d9b3dd10f1'
 title: 마이애미 스카이라인 뷰 여행 가이드 (4.6★)
 description: 마이애미 스카이라인 뷰(Miami Skyline View)는 버지니아 키의 3401 Rickenbacker Causeway에 있는 바닷가 정차 공간입니다. 비스케인만 건너편으로 마이애미 다운타운과 브리켈이 나란히 보입니다. 평점 4.6★(리뷰 284개)를 받은 이곳의 방문객 평가와 운영 시간, 여행 팁을 정리했습니다.
 quickAnswer: 마이애미 스카이라인 뷰(Miami Skyline View)는 버지니아 키(Virginia Key)의 3401 Rickenbacker Causeway에 있는 바닷가 정차 공간입니다. 이곳에서는 비스케인만(Biscayne Bay) 건너편으로 마이애미 다운타운과 브리켈(Brickell)이 한눈에 펼쳐집니다. 서쪽을 바라보는 자리라 늦은 오후부터 해 질 녘까지가 가장 좋으며, 브리켈에서 차로 10–15분 정도 걸립니다. 머무는 시간은 20–45분이면 충분하고, 호비 비치(Hobie Beach)나 마이애미 마린 스타디움(Miami Marine Stadium), 크랜던 파크(Crandon Park)와 함께 둘러보시기를 권합니다.

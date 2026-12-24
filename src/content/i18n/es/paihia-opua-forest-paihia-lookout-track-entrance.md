@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: paihia-opua-forest-paihia-lookout-track-entrance
-srcHash: 'c6bc56ffe0a3'
+srcHash: 'f824cf613e04'
 title: 'Entrada al sendero del mirador de Paihia en el bosque de Opua: guía de viaje'
 description: La entrada al sendero del mirador de Paihia, en el bosque de Opua (Opua Forest), se encuentra en el 76 de School Road, a un paseo cómodo cuesta arriba desde el paseo marítimo de la bahía de las Islas (Bay of Islands). Con una valoración de 4.5★ (187 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y algunos consejos.
 quickAnswer: La entrada al sendero del mirador de Paihia, en el bosque de Opua (Opua Forest), está en el 76 de School Road, en Paihia, y se llega a pie sin esfuerzo subiendo desde el paseo marítimo de la bahía de las Islas (Bay of Islands). Desde aquí parte la subida a un mirador con vistas sobre Paihia, Waitangi y la bahía. También puede seguir el sendero de la cresta, que llega hasta Oromahoe Road tras unos 6 km. La luz es más suave a primera o a última hora del día. Antes de empezar, limpie bien el calzado en la estación habilitada al inicio del sendero para proteger los kauris.

@@ -1,10 +1,6 @@
 ---
 title: 'Farglory Ocean Park: Hualien Travel Guide (4.4★)'
-description: >-
-  Farglory Ocean Park, in Shoufeng Township just north of Hualien City, is a
-  combined aquarium, animal-show theme park and gondola ride built around a mock
-  19th-century British pier. 4.4★ (28,483 reviews) — what visitors say, hours,
-  and tips.
+description: Farglory Ocean Park, in Shoufeng Township just north of Hualien City, is a combined aquarium, animal-show theme park and gondola ride built around a mock 19th-century British pier. 4.4★ (28,483 reviews). What visitors say, hours, and tips.
 country: Taiwan
 region: Hualien
 category: attraction

@@ -1,6 +1,6 @@
 ---
 title: "Manco Capac Square: Aguas Calientes Travel Guide (4.6★)"
-description: "Manco Capac Square is the main plaza of Aguas Calientes (officially Machu Picchu Pueblo), on Calle Collasuyo, a few minutes' walk from the train station and the Machu Picchu bus stop. 4.6★ (4,725 reviews) — what visitors say, hours, and tips."
+description: Manco Capac Square is the main plaza of Aguas Calientes (officially Machu Picchu Pueblo), on Calle Collasuyo, a few minutes' walk from the train station and the Machu Picchu bus stop. 4.6★ (4,725 reviews). What visitors say, hours, and tips.
 country: "Peru"
 region: "Aguas Calientes"
 category: "attraction"

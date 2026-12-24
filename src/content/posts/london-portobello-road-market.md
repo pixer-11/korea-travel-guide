@@ -1,8 +1,6 @@
 ---
 title: 'Portobello Road Market: London Travel Guide (4.5★)'
-description: >-
-  Portobello Road Market runs north through Notting Hill, London W11. 4.5★
-  (29,338 reviews) — what visitors say, hours, and tips.
+description: Portobello Road Market runs north through Notting Hill, London W11. 4.5★ (29,338 reviews). What visitors say, hours, and tips.
 country: United Kingdom
 region: London
 category: hidden-gem

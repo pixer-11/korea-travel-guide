@@ -1,6 +1,6 @@
 ---
 title: "Plaza de Armas de Ollantaytambo: Travel Guide (4.7★)"
-description: "Plaza de Armas de Ollantaytambo is the main square of Ollantaytambo, the Inca-built town at the western end of Peru's Sacred Valley, and it is an open public square you can walk through at any hour. 4.7★ (2,833 reviews) — what visitors say, hours, and tips."
+description: Plaza de Armas de Ollantaytambo is the main square of Ollantaytambo, the Inca-built town at the western end of Peru's Sacred Valley, and it is an open public square you can walk through at any hour. 4.7★ (2,833 reviews). What visitors say, hours, and tips.
 country: "Peru"
 region: "Ollantaytambo"
 category: "hidden-gem"

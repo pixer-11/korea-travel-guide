@@ -1,10 +1,6 @@
 ---
 title: 'Montréal Underground City: Montreal Travel Guide (4.4★)'
-description: >-
-  Montréal Underground City (the RESO) is the tunnel network under downtown
-  Montreal, and this listed entry is 747 Rue du Square-Victoria, at the World
-  Trade Centre Montréal next to Square-Victoria–OACI metro on the Orange Line.
-  4.4★ (6,160 reviews) — what visitors say, hours, and tips.
+description: Montréal Underground City (the RESO) is the tunnel network under downtown Montreal, and this listed entry is 747 Rue du Square-Victoria, at the World Trade Centre Montréal next to Square-Victoria–OACI metro on the Orange Line. 4.4★ (6,160 reviews). What visitors say, hours, and tips.
 country: Canada
 region: Montreal
 category: hidden-gem

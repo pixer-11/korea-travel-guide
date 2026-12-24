@@ -1,9 +1,6 @@
 ---
 title: 'Macroplaza: Monterrey Travel Guide (4.7★)'
-description: >-
-  Macroplaza in Centro, Monterrey is a huge public square that runs from the
-  Palacio de Gobierno down to MARCO. 4.7★ (91,260 reviews) — what visitors say,
-  hours, and tips.
+description: Macroplaza in Centro, Monterrey is a huge public square that runs from the Palacio de Gobierno down to MARCO. 4.7★ (91,260 reviews). What visitors say, hours, and tips.
 country: Mexico
 region: Monterrey
 category: attraction

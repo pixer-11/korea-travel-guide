@@ -1,8 +1,6 @@
 ---
 title: 'Nagoya Castle: Travel Guide (4.2★)'
-description: >-
-  Nagoya Castle sits in Naka Ward, Nagoya, a short walk from Nagoya-jo Station
-  on the Meijo Line. 4.2★ (45,755 reviews) — what visitors say, hours, and tips.
+description: Nagoya Castle sits in Naka Ward, Nagoya, a short walk from Nagoya-jo Station on the Meijo Line. 4.2★ (45,755 reviews). What visitors say, hours, and tips.
 country: Japan
 region: Nagoya
 category: hidden-gem

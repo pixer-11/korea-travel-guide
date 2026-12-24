@@ -1,9 +1,6 @@
 ---
 title: 'Plaza de la Constitución: San Sebastian Travel Guide (4.5★)'
-description: >-
-  Plaza de la Constitución is the arcaded main square of San Sebastian's Parte
-  Vieja (Old Town), a few steps north of the Alameda del Boulevard. 4.5★ (147
-  reviews) — what visitors say, hours, and tips.
+description: Plaza de la Constitución is the arcaded main square of San Sebastian's Parte Vieja (Old Town), a few steps north of the Alameda del Boulevard. 4.5★ (147 reviews). What visitors say, hours, and tips.
 country: Spain
 region: San Sebastian
 category: hidden-gem

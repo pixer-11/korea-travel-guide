@@ -1,6 +1,6 @@
 ---
 title: 'Riverlight Rooftop Bar: Phnom Penh Travel Guide'
-description: 'Riverlight Rooftop Bar in Phnom Penh, Cambodia — a new/trending spot: what it is, where it is, and how to visit.'
+description: Riverlight Rooftop Bar sits in the Koh Norea area of Phnom Penh, on the far bank of the Tonle Bassac across from the city's downtown skyline, and it's become one of the fastest-buzzing sunset spots on Cambodian social media.
 country: Cambodia
 region: Phnom Penh
 category: trendy

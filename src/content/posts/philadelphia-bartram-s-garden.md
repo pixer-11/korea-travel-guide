@@ -1,9 +1,6 @@
 ---
 title: 'Bartram''s Garden: Philadelphia Travel Guide (4.6★)'
-description: >-
-  Bartram's Garden, on the Schuylkill River in Southwest Philadelphia, is a
-  45-acre National Historic Landmark that's free to walk through daily from 9am
-  to 4pm. 4.6★ (2,261 reviews) — what visitors say, hours, and tips.
+description: Bartram's Garden, on the Schuylkill River in Southwest Philadelphia, is a 45-acre National Historic Landmark that's free to walk through daily from 9am to 4pm. 4.6★ (2,261 reviews). What visitors say, hours, and tips.
 country: United States
 region: Philadelphia
 category: attraction

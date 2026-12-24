@@ -1,6 +1,6 @@
 ---
 title: "Cypress Lookout: Vancouver Travel Guide (4.8★)"
-description: "Cypress Lookout sits on Cypress Bowl Road in West Vancouver, a roadside pullout on the way up to Cypress Mountain with a wide view over Vancouver, Burrard Inlet and the Lions Gate Bridge. 4.8★ (2,707 reviews) — what visitors say, hours, and tips."
+description: Cypress Lookout sits on Cypress Bowl Road in West Vancouver, a roadside pullout on the way up to Cypress Mountain with a wide view over Vancouver, Burrard Inlet and the Lions Gate Bridge. 4.8★ (2,707 reviews). What visitors say, hours, and tips.
 country: "Canada"
 region: "Vancouver"
 category: "attraction"

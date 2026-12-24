@@ -1,9 +1,6 @@
 ---
 title: 'Catedral de Segovia: Travel Guide (4.7★)'
-description: >-
-  The Catedral de Segovia sits at the top of Segovia's old town on Plaza Mayor,
-  its honey-colored spires visible from most approach roads into the city. 4.7★
-  (27,046 reviews) — what visitors say, hours, and tips.
+description: The Catedral de Segovia sits at the top of Segovia's old town on Plaza Mayor, its honey-colored spires visible from most approach roads into the city. 4.7★ (27,046 reviews). What visitors say, hours, and tips.
 country: Spain
 region: Segovia
 category: attraction

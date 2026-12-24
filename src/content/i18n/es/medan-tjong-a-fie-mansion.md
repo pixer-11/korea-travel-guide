@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: medan-tjong-a-fie-mansion
-srcHash: '4e33f12cfc4d'
+srcHash: 'cd4721fb2d90'
 title: 'Casa Tjong A Fie: Guía de Viaje de Medan (4.6★)'
-description: La Casa Tjong A Fie es la mansión de un comerciante de 1895 bellamente restaurada en el antiguo distrito de Kesawan de Medan, abierta todos los días de 9am a 5pm con recorridos guiados por sus patios, salón de baile y altar familiar. 4.6★ (3,688 reseñas) — lo que dicen los visitantes, horarios y consejos.
+description: La Casa Tjong A Fie es la mansión de un comerciante de 1895 bellamente restaurada en el antiguo distrito de Kesawan de Medan, abierta todos los días de 9am a 5pm con recorridos guiados por sus patios, salón de baile y altar familiar. 4.6★ (3,688 reseñas). Lo que dicen los visitantes, horarios y consejos.
 quickAnswer: La Casa Tjong A Fie es la mansión de un comerciante de 1895 bellamente restaurada en el antiguo distrito de Kesawan de Medan, abierta todos los días de 9am a 5pm con recorridos guiados por sus patios, salón de baile y altar familiar. Es más tranquila justo a la apertura entre semana (9–10am); los fines de semana se mantiene concurrida de 11am a 4pm. Calcula entre 45 y 60 minutos.
 faq:
   - q: ¿Cuál es el horario de apertura?
@@ -15,7 +15,7 @@ faq:
   - q: ¿Cómo llego hasta allí?
     a: Está en Kesawan, en Jalan Jend. Ahmad Yani No.105, a poca distancia a pie de Merdeka Walk y de la antigua estación de tren de Medan. La mayoría de los visitantes llegan en Grab, Gojek o taxi, ya que el estacionamiento en la calle es limitado.
   - q: ¿Vale la pena combinarlo con otros lugares cercanos?
-    a: Sí — combínalo con un paseo por las casas-tienda coloniales de Kesawan y la antigua estación de tren de Medan, y termina en Merdeka Walk para comer o tomar un café.
+    a: Sí, combínalo con un paseo por las casas-tienda coloniales de Kesawan y la antigua estación de tren de Medan, y termina en Merdeka Walk para comer o tomar un café.
 ---
 
 ## Por qué ir

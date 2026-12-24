@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: victoria-the-butchart-gardens
-srcHash: 'c93b94d375b1'
+srcHash: '7c866930b97d'
 title: 维多利亚布查特花园（The Butchart Gardens）旅行指南（4.8★）
 description: 布查特花园位于萨尼奇半岛布伦特伍德湾（Brentwood Bay）的800 Benvenuto Ave，距维多利亚市中心以北约20公里。评分4.8★（29,782条评价），这里汇总了游客评价、开放时间和游览贴士。
 quickAnswer: 布查特花园位于萨尼奇半岛（Saanich Peninsula）布伦特伍德湾的800 Benvenuto Ave，在维多利亚市中心以北约20公里处。园区占地22公顷，各主题花园围绕一座废弃的石灰石采石场而建。想走得清静些，建议选工作日上午10点至11点入园；周末上午11点至下午4点通常是高峰，最好避开。

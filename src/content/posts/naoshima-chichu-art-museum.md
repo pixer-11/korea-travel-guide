@@ -1,9 +1,6 @@
 ---
 title: 'Chichu Art Museum: Naoshima Travel Guide (4.4★)'
-description: >-
-  Chichu Art Museum sits on Naoshima, the art island a ferry ride from
-  Takamatsu, and you need a timed ticket booked online in advance. 4.4★ (4,752
-  reviews) — what visitors say, hours, and tips.
+description: Chichu Art Museum sits on Naoshima, the art island a ferry ride from Takamatsu, and you need a timed ticket booked online in advance. 4.4★ (4,752 reviews). What visitors say, hours, and tips.
 country: Japan
 region: Naoshima
 category: attraction

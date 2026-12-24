@@ -1,6 +1,6 @@
 ---
 title: "Jahangir Palace: Agra Travel Guide (4.5★)"
-description: "Jahangir Palace (Jahangiri Mahal) is the large red sandstone residence inside Agra Fort, in the Rakabganj area of Agra, and it is reached with your Agra Fort ticket through the Amar Singh Gate. 4.5★ (453 reviews) — what visitors say, hours, and tips."
+description: Jahangir Palace (Jahangiri Mahal) is the large red sandstone residence inside Agra Fort, in the Rakabganj area of Agra, and it is reached with your Agra Fort ticket through the Amar Singh Gate. 4.5★ (453 reviews). What visitors say, hours, and tips.
 country: "India"
 region: "Agra"
 category: "hidden-gem"

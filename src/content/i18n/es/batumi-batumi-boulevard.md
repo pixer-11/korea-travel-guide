@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: batumi-batumi-boulevard
-srcHash: '59eb96a96d79'
+srcHash: 'c2043db936b9'
 title: 'Bulevar de Batumi: guía de viaje (4.8★)'
 description: El Bulevar de Batumi es el largo parque que bordea la orilla del mar Negro en Batumi. Con una valoración de 4.8★ (15,643 reseñas), le contamos qué opinan los visitantes, sus horarios y algunos consejos.
 quickAnswer: El Bulevar de Batumi es el largo parque que bordea la orilla del mar Negro en Batumi. Arranca en el casco antiguo, cerca de la calle Nikoloz Baratashvili, y se prolonga más allá de la Torre del Alfabeto y de la escultura de Alí y Nino. Las horas más tranquilas suelen ser de 7am a 9am entre semana y de 7am a 10am los fines de semana. Conviene evitar las horas centrales del día durante el fin de semana, porque es cuando los paseos se llenan por completo.

@@ -1,6 +1,6 @@
 ---
 title: "Down to Earth Gallery: Yellowknife Travel Guide (4.6★)"
-description: "Down to Earth Gallery is a small art gallery at 5007 Bryson Drive in Yellowknife's Old Town, a short drive or downhill walk from downtown along Franklin Avenue. 4.6★ (190 reviews) — what visitors say, hours, and tips."
+description: Down to Earth Gallery is a small art gallery at 5007 Bryson Drive in Yellowknife's Old Town, a short drive or downhill walk from downtown along Franklin Avenue. 4.6★ (190 reviews). What visitors say, hours, and tips.
 country: "Canada"
 region: "Yellowknife"
 category: "attraction"

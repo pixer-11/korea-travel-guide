@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: stuttgart-chinese-garden-stuttgart
-srcHash: '527fe5954da6'
+srcHash: '6ef3afe02240'
 title: 斯图加特中国园旅行指南（4.0★）
 description: 斯图加特中国园位于斯图加特北部山坡的Birkenwaldstraße 65，从市中心往上走一小段就到，每天早上7点至晚上8点开放。评分4.0★（3,424条评价），这里汇总了游客评价、开放时间和游览建议。
 quickAnswer: 斯图加特中国园坐落在斯图加特北部山坡的Birkenwaldstraße 65，从市中心稍爬一段坡即可抵达，每天早上7点至晚上8点开放。想独享园中小径，无论哪天都建议早上7点至9点之间前往。周末中午12点至晚上7点是人最多的时段，最好避开。

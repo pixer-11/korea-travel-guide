@@ -65,28 +65,15 @@ quickAnswer: >-
   trip with a walk through nearby Chinatown or Ann Siang Hill.
 faq:
   - q: Is Maxwell Food Centre actually on Orchard Road?
-    a: >-
-      No — it's in Chinatown, about 15-20 minutes from Orchard Road by MRT
-      (Orchard to Chinatown station, Exit A or E).
+    a: No, it's in Chinatown, about 15-20 minutes from Orchard Road by MRT (Orchard to Chinatown station, Exit A or E).
   - q: How much does a meal cost?
-    a: >-
-      It's a budget hawker centre (low price tier), so most dishes run at
-      typical Singapore hawker prices — expect to spend modestly per person for
-      a full meal of two to three dishes.
+    a: It's a budget hawker centre (low price tier), so most dishes run at typical Singapore hawker prices. Expect to spend modestly per person for a full meal of two to three dishes.
   - q: What's the must-try dish?
-    a: >-
-      Tian Tian Hainanese Chicken Rice is the best-known stall, but the centre
-      also has strong options for dim sum, char kway teow, fish soup, and
-      popiah.
+    a: Tian Tian Hainanese Chicken Rice is the best-known stall, but the centre also has strong options for dim sum, char kway teow, fish soup, and popiah.
   - q: How long should I plan to spend there?
-    a: >-
-      Allow 45-60 minutes for queuing and eating, longer if you want to sample
-      multiple stalls or if you visit during peak lunch hours.
+    a: Allow 45-60 minutes for queuing and eating, longer if you want to sample multiple stalls or if you visit during peak lunch hours.
   - q: What's nearby if I want to extend the trip?
-    a: >-
-      Sri Mariamman Temple, Ann Siang Hill, and the Chinatown street markets are
-      all within a short walk, making it easy to build a half-day itinerary
-      around the visit.
+    a: Sri Mariamman Temple, Ann Siang Hill, and the Chinatown street markets are all within a short walk, making it easy to build a half-day itinerary around the visit.
 aiGenerated: true
 updatedDate: '2026-10-16'
 ---

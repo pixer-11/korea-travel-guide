@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: frankfurt-kaffeehaus-goldene-waage
-srcHash: '09aad82cb738'
+srcHash: 'a527695ee460'
 title: 'Kaffeehaus Goldene Waage: guía de viaje de Fráncfort (4.6★)'
 description: En Markt 5, dentro de una casa renacentista de entramado de madera frente a la catedral, se encuentra Kaffeehaus Goldene Waage, un café de precio medio en el reconstruido casco antiguo de Fráncfort (Neue Altstadt). Con una valoración de 4.6★ en 1,927 reseñas, le contamos qué opinan los visitantes, su horario y algunos consejos.
 quickAnswer: En el reconstruido casco antiguo de Fráncfort (Neue Altstadt), en Markt 5, se halla Kaffeehaus Goldene Waage, un café de precio medio instalado en una casa renacentista de entramado de madera frente a la catedral. Abre todos los días a las 11am y cierra a las 7pm; los sábados, a las 7:30pm. Los fines de semana, la franja más tranquila va de 11am a 12pm, mientras que de 12pm a 7pm hay mucha afluencia. Si quiere conseguir mesa sin esperar, conviene llegar a la hora de apertura.

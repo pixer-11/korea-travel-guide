@@ -1,9 +1,6 @@
 ---
 title: 'Manchester Museum: Travel Guide (4.7★)'
-description: >-
-  Manchester Museum sits on Oxford Road in the University of Manchester campus,
-  a short walk south of the city centre. 4.7★ (10,907 reviews) — what visitors
-  say, hours, and tips.
+description: Manchester Museum sits on Oxford Road in the University of Manchester campus, a short walk south of the city centre. 4.7★ (10,907 reviews). What visitors say, hours, and tips.
 country: United Kingdom
 region: Manchester
 category: attraction

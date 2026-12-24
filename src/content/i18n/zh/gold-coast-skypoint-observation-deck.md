@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: gold-coast-skypoint-observation-deck
-srcHash: 'd20950cd347c'
+srcHash: 'd5b07c95e9e1'
 title: SkyPoint观景台：黄金海岸旅行指南（4.5★）
 description: SkyPoint观景台位于冲浪者天堂Q1大厦77层，距地面约230米，可俯瞰整个黄金海岸。台内设有咖啡馆和酒吧，周末还有夜生活。评分4.5★（13,325条评价），游客口碑、开放时间和实用贴士都在这里。
 quickAnswer: SkyPoint观景台位于冲浪者天堂Q1大厦77层，离地约230米，黄金海岸尽收眼底。台内设有咖啡馆和酒吧，周末还有夜生活。工作日早上8点至9点人最少；周末从上午11点到晚上9点一直人多。想在玻璃窗前占个好位置，最好挑工作日早点去。

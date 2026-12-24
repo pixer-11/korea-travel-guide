@@ -1,6 +1,6 @@
 ---
 title: "Danang Fine Arts Museum: Da Nang Travel Guide (4.5★)"
-description: "Danang Fine Arts Museum sits at 78 Lê Duẩn in Hải Châu, central Da Nang, a short walk from the Han River and the city's pink cathedral. 4.5★ (1,727 reviews) — what visitors say, hours, and tips."
+description: Danang Fine Arts Museum sits at 78 Lê Duẩn in Hải Châu, central Da Nang, a short walk from the Han River and the city's pink cathedral. 4.5★ (1,727 reviews). What visitors say, hours, and tips.
 country: "Vietnam"
 region: "Da Nang"
 category: "attraction"

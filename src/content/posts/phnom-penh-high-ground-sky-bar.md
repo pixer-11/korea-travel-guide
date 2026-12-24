@@ -1,6 +1,6 @@
 ---
 title: 'High Ground Sky Bar: Phnom Penh Travel Guide'
-description: 'High Ground Sky Bar in Phnom Penh, Cambodia — a new/trending spot: what it is, where it is, and how to visit.'
+description: High Ground Sky Bar sits on the 25th and 26th floors of a BKK1 tower in Phnom Penh, split between an air-conditioned indoor bar and an open-air terrace with 360-degree views.
 country: Cambodia
 region: Phnom Penh
 category: trendy

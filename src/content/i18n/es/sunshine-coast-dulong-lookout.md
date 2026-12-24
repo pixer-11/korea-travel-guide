@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: sunshine-coast-dulong-lookout
-srcHash: 'c7e98e87a12e'
+srcHash: '9534981dd8b5'
 title: 'Mirador de Dulong (Dulong Lookout): guía de viaje por la Sunshine Coast (4.6★)'
 description: El mirador de Dulong es un pequeño balcón junto a Dulong Road, en Kureelpa, sobre la cordillera Blackall que domina Nambour, en el interior de la Sunshine Coast. Con 4.6★ (420 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
 quickAnswer: En Dulong Road, en Kureelpa, se encuentra el mirador de Dulong (Dulong Lookout), un pequeño balcón de carretera situado en la cordillera Blackall, sobre Nambour, en el interior de la Sunshine Coast. Desde allí la vista se abre hacia el este, sobre tierras de cultivo y la llanura de Maroochy, hasta llegar a la costa; por eso conviene acudir a primera hora para disfrutar de la luz del amanecer. Calcule entre 15 y 30 minutos de visita. Necesitará coche, ya que ningún transporte público sube a la cordillera.

@@ -1,6 +1,6 @@
 ---
 title: "South Mole Lighthouse: Fremantle Travel Guide (4.5★)"
-description: "South Mole Lighthouse sits at the far end of the breakwater on the south side of Fremantle Harbour's entrance, reached from Fleet St in Fremantle's West End by car or on foot. 4.5★ (629 reviews) — what visitors say, hours, and tips."
+description: South Mole Lighthouse sits at the far end of the breakwater on the south side of Fremantle Harbour's entrance, reached from Fleet St in Fremantle's West End by car or on foot. 4.5★ (629 reviews). What visitors say, hours, and tips.
 country: "Australia"
 region: "Fremantle"
 category: "attraction"

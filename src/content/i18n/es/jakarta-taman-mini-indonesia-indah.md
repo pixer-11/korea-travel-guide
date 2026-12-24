@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: jakarta-taman-mini-indonesia-indah
-srcHash: 'c77c8fa318cd'
+srcHash: '410f428a7d0d'
 title: 'Taman Mini Indonesia Indah: Guía de viaje de Yakarta'
 description: Taman Mini Indonesia Indah (TMII) es un extenso parque cultural en Yakarta Oriental donde las 34 provincias de Indonesia están representadas mediante casas tradicionales a tamaño real, además de museos, jardines, un teleférico y un cine tipo IMAX.
 quickAnswer: Taman Mini Indonesia Indah (TMII) es un extenso parque cultural en Yakarta Oriental donde las 34 provincias de Indonesia están representadas mediante casas tradicionales a tamaño real, además de museos, jardines, un teleférico y un cine tipo IMAX. Calcula al menos medio día —un día completo si quieres subir al teleférico y visitar dos o tres museos— y ve entre semana para evitar las multitudes que abarrotan el parque los fines de semana y días festivos.
@@ -32,7 +32,7 @@ Conducir es sencillo por la autopista de peaje Jagorawi (salida Taman Mini/TMII)
 
 ## Qué ver y hacer
 
-El corazón del parque es el Anjungan Daerah, un circuito de casas tradicionales a tamaño real que representan cada una de las provincias de Indonesia, a veces atendidas con artesanías y bocadillos regionales. No te pierdas el lago artificial en el centro, con forma de mapa en miniatura del archipiélago, que se aprecia mejor desde el teleférico (Skylift) que lo cruza —una buena manera de orientarse y descansar los pies.
+El corazón del parque es el Anjungan Daerah, un circuito de casas tradicionales a tamaño real que representan cada una de las provincias de Indonesia, a veces atendidas con artesanías y bocadillos regionales. No te pierdas el lago artificial en el centro, con forma de mapa en miniatura del archipiélago, que se aprecia mejor desde el teleférico (Skylift) que lo cruza: una buena manera de orientarse y descansar los pies.
 
 Quienes gusten de recorrer museos deberían priorizar el Museum Indonesia (un edificio de estilo balinés con exhibiciones etnográficas), el Museum Purna Bhakti Pertiwi y el Keong Emas IMAX Theatre, que proyecta documentales sobre Indonesia en un edificio gigante con forma de caracol. Las familias suelen gravitar hacia el Parque de Aves (Taman Burung), los jardines de orquídeas y cactus, y Snow Bay, un parque acuático con nieve artificial que es uno de los favoritos de los niños para refrescarse.
 
@@ -46,6 +46,6 @@ Planea al menos 4–5 horas para ver las principales casas del anjungan, la zona
 
 ## Alrededores y consejos prácticos
 
-Los puestos de comida y pequeños restaurantes dentro del parque sirven platos regionales indonesios vinculados a los pabellones provinciales, por lo que es un buen lugar para probar comida de islas que quizás no visites de otra manera. Lleva efectivo en billetes pequeños, ya que los museos individuales, el teleférico y Snow Bay suelen cobrar entradas separadas además de la admisión general al parque —confirma los precios actuales en la entrada, ya que se ajustan periódicamente.
+Los puestos de comida y pequeños restaurantes dentro del parque sirven platos regionales indonesios vinculados a los pabellones provinciales, por lo que es un buen lugar para probar comida de islas que quizás no visites de otra manera. Lleva efectivo en billetes pequeños, ya que los museos individuales, el teleférico y Snow Bay suelen cobrar entradas separadas además de la admisión general al parque. Confirma los precios actuales en la entrada, ya que se ajustan periódicamente.
 
 Dado el tamaño del parque, el calzado cómodo y la protección solar importan aquí más que en la mayoría de las atracciones de un solo edificio. Si estás combinando sitios, TMII encaja de forma natural con un día más amplio en Yakarta Oriental que podría incluir el cercano Jakarta Islamic Centre o un regreso vía la terminal de autobuses de Kampung Rambutan.

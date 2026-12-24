@@ -1,9 +1,6 @@
 ---
 title: 'Rue Mouffetard Market: Paris Travel Guide (4.5★)'
-description: >-
-  Rue Mouffetard Market runs down its cobbled street in Paris's 5th
-  arrondissement, open Tuesday through Sunday from 8am to 1pm and closed
-  Mondays. 4.5★ (2,148 reviews) — what visitors say, hours, and tips.
+description: Rue Mouffetard Market runs down its cobbled street in Paris's 5th arrondissement, open Tuesday through Sunday from 8am to 1pm and closed Mondays. 4.5★ (2,148 reviews). What visitors say, hours, and tips.
 country: France
 region: Paris
 category: hidden-gem

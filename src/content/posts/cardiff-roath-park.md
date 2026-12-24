@@ -1,6 +1,6 @@
 ---
 title: "Roath Park: Cardiff Travel Guide (4.7★)"
-description: "Roath Park in Cardiff is a large Victorian park in the north of the city, built around a long boating lake with the Scott Memorial Lighthouse at its southern end, plus a botanic garden, rose garden, playground and café. 4.7★ (6,323 reviews) — what visitors say, hours, and tips."
+description: Roath Park in Cardiff is a large Victorian park in the north of the city, built around a long boating lake with the Scott Memorial Lighthouse at its southern end, plus a botanic garden, rose garden, playground and café. 4.7★ (6,323 reviews). What visitors say, hours, and tips.
 country: "United Kingdom"
 region: "Cardiff"
 category: "attraction"

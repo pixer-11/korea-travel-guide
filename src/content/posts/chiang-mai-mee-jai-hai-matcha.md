@@ -1,6 +1,6 @@
 ---
 title: 'Mee Jai Hai Matcha: Chiang Mai Travel Guide'
-description: 'Mee Jai Hai Matcha in Chiang Mai, Thailand — a new/trending spot: what it is, where it is, and how to visit.'
+description: Mee Jai Hai Matcha is a trending matcha café in Chiang Mai that's been popping up in 2026 spot-check lists for the city's matcha craze.
 country: Thailand
 region: Chiang Mai
 category: trendy

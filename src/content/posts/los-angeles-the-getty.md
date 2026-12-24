@@ -1,9 +1,6 @@
 ---
 title: 'The Getty: Los Angeles Travel Guide (4.8★)'
-description: >-
-  The Getty Center in Brentwood is free to enter (you only pay for parking),
-  open Tuesday–Sunday, and best tackled in a half to full day. 4.8★ (38,003
-  reviews) — what visitors say, hours, and tips.
+description: The Getty Center in Brentwood is free to enter (you only pay for parking), open Tuesday–Sunday, and best tackled in a half to full day. 4.8★ (38,003 reviews). What visitors say, hours, and tips.
 country: United States
 region: Los Angeles
 category: attraction
@@ -54,36 +51,18 @@ place:
 tags:
   - los angeles
   - museum
-quickAnswer: >-
-  The Getty Center in Brentwood is free to enter (you only pay for parking),
-  open Tuesday–Sunday, and best tackled in a half to full day. Ride the
-  driverless tram up the hill, start with the gardens or a single pavilion
-  before the crowds thicken, and if you're going on a weekend aim for after 6pm
-  — foot traffic is heaviest 11am–7pm and quietest around 8–9pm, while weekdays
-  calm down between 6 and 6:30pm.
+quickAnswer: The Getty Center in Brentwood is free to enter (you only pay for parking), open Tuesday–Sunday, and best tackled in a half to full day. Ride the driverless tram up the hill, start with the gardens or a single pavilion before the crowds thicken, and if you're going on a weekend aim for after 6pm. Foot traffic is heaviest 11am–7pm and quietest around 8–9pm, while weekdays calm down between 6 and 6:30pm.
 faq:
   - q: Is the Getty Center free to visit?
-    a: >-
-      Yes, general admission is free. The only cost is parking, paid at the
-      entrance gate.
+    a: Yes, general admission is free. The only cost is parking, paid at the entrance gate.
   - q: How do I get up to the museum from the parking area?
-    a: >-
-      A driverless electric tram runs from the parking garage on Sepulveda
-      Boulevard up to the museum plaza, taking about five minutes; you can also
-      walk up via a hillside path.
+    a: A driverless electric tram runs from the parking garage on Sepulveda Boulevard up to the museum plaza, taking about five minutes; you can also walk up via a hillside path.
   - q: When is the quietest time to visit?
-    a: >-
-      On weekdays, it's calmest between 6pm and 6:30pm, just before closing. On
-      weekends, the quietest hour is later, around 8pm–9pm — avoid the 11am–7pm
-      stretch on weekends if you want to skip crowds.
+    a: On weekdays, it's calmest between 6pm and 6:30pm, just before closing. On weekends, the quietest hour is later, around 8pm–9pm. Avoid the 11am–7pm stretch on weekends if you want to skip crowds.
   - q: How long should I plan to spend there?
-    a: >-
-      Half a day is enough to see one or two pavilions and the gardens properly;
-      art and architecture enthusiasts often spend a full day.
+    a: Half a day is enough to see one or two pavilions and the gardens properly; art and architecture enthusiasts often spend a full day.
   - q: What's nearby if I want to combine a visit?
-    a: >-
-      The Getty Center sits in Brentwood near the 405 Freeway, making it easy to
-      pair with stops in Westwood or Santa Monica on the same day.
+    a: The Getty Center sits in Brentwood near the 405 Freeway, making it easy to pair with stops in Westwood or Santa Monica on the same day.
 aiGenerated: true
 updatedDate: '2026-12-14'
 ---

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: marina-bay-marina-bay-sands-singapore
-srcHash: '1184b2a89d22'
+srcHash: 'dddf0ba38b2d'
 title: 'Marina Bay Sands Singapur: Guía de Viaje (4,7★)'
 description: 'En el distrito de Marina Bay, el Marina Bay Sands es el hotel de tres torres coronado por el SkyPark y su famosa piscina infinita, célebre por las postales del perfil de Singapur. 4,7★ (65.732 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En el distrito de Marina Bay, el Marina Bay Sands es el hotel de tres torres coronado por el SkyPark y su famosa piscina infinita, célebre por las postales del perfil de Singapur. El acceso a la piscina de la azotea está reservado a los huéspedes del hotel, aunque el Observatorio del SkyPark vende entradas independientes para todo el público. Conviene ir al atardecer para disfrutar de la mejor luz sobre el perfil de Marina Bay y encontrar menos gente junto a la baranda del mirador.

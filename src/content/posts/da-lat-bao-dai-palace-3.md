@@ -1,6 +1,6 @@
 ---
 title: "Bao Dai Palace 3: Da Lat Travel Guide (4.2★)"
-description: "Bao Dai Palace 3 is the last Vietnamese emperor's summer residence, completed in 1938, on a pine-covered hill at 1 Triệu Việt Vương in Da Lat, a short ride southwest of Xuan Huong Lake. 4.2★ (9,726 reviews) — what visitors say, hours, and tips."
+description: Bao Dai Palace 3 is the last Vietnamese emperor's summer residence, completed in 1938, on a pine-covered hill at 1 Triệu Việt Vương in Da Lat, a short ride southwest of Xuan Huong Lake. 4.2★ (9,726 reviews). What visitors say, hours, and tips.
 country: "Vietnam"
 region: "Da Lat"
 category: "hidden-gem"

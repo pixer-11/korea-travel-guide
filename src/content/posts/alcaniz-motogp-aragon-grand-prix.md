@@ -30,7 +30,7 @@ faq:
   - q: Where's the nearest airport or big city?
     a: Zaragoza is the closest city with an airport, roughly 100 km and about 1.5 hours by car from Alcañiz. Barcelona and Madrid are farther but offer more flight options for international arrivals.
   - q: Is Alcañiz worth visiting beyond the race?
-    a: Yes — the old town has a 12th-century castle-parador, a historic plaza, and regional Aragonese food worth a stop even outside race weekend.
+    a: Yes, the old town has a 12th-century castle-parador, a historic plaza, and regional Aragonese food worth a stop even outside race weekend.
 aiGenerated: true
 draft: false
 eventRecurring: true

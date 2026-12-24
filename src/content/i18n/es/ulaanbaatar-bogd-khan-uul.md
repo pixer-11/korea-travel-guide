@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: ulaanbaatar-bogd-khan-uul
-srcHash: '2a492ff6fb56'
+srcHash: 'b374e360478c'
 title: 'Bogd Khan Uul: guía de viaje de Ulán Bator (4.7★)'
 description: En el límite sur de Ulán Bator se alza Bogd Khan Uul, una cordillera cubierta de bosque. Con 4.7★ (922 reseñas), reunimos las opiniones de los visitantes, los horarios y consejos prácticos.
 quickAnswer: En el límite sur de Ulán Bator (Ulaanbaatar) se alza Bogd Khan Uul, una cordillera boscosa que figura entre los espacios protegidos más antiguos del mundo. Puede adentrarse en ella a pie desde la zona de Zaisan o bien empezar por la vertiente opuesta, en el monasterio de Manzushir, cerca de Zuunmod. Entre semana, las horas más tranquilas van de 7am a 10am. Los fines de semana conviene no ir a partir de la 1pm, que es cuando se concentra la gente.

@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: cambridge-museum-of-archaeology-and-anthropology
-srcHash: '38c8f0326ee8'
+srcHash: 'e74e03be24b6'
 title: 剑桥考古与人类学博物馆旅行指南
 description: 剑桥考古与人类学博物馆位于剑桥市中心的唐宁街（Downing Street），步行几分钟就能到大拱廊（Grand Arcade）和狮子院（Lion Yard）购物中心。4.7★（487条评价），这里汇总了游客评价、开放时间和参观建议。
 quickAnswer: 剑桥考古与人类学博物馆位于剑桥市中心的唐宁街（Downing Street），离大拱廊（Grand Arcade）和狮子院（Lion Yard）购物中心只有几分钟步行路程。博物馆周二至周六上午10点到下午5点开放，周日中午12点到下午5点开放，每周一闭馆。参观建议预留60到90分钟。楼梯间里有一根穿过多层楼的海达族高大图腾柱，参观路线不妨围绕它来安排。

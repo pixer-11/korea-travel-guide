@@ -61,14 +61,7 @@ place:
 tags:
   - jeonju
   - street food
-quickAnswer: >-
-  Head to the Jeonju Hanok Village (Wansan-gu) for the city's signature dish,
-  bibimbap, along with makgeolli (rice wine) and kongnamul-gukbap (bean-sprout
-  soup with rice). One address to anchor a visit is 31 Taejo-ro, Wansan-gu — a
-  hanok-village restaurant rated 4.1 from 315 reviews — but treat it as a
-  starting point and plan on grazing across several stalls and small dining
-  rooms nearby rather than eating just one meal. Budget 2-3 hours to eat and
-  wander the surrounding alleys.
+quickAnswer: Head to the Jeonju Hanok Village (Wansan-gu) for the city's signature dish, bibimbap, along with makgeolli (rice wine) and kongnamul-gukbap (bean-sprout soup with rice). One address to anchor a visit is 31 Taejo-ro, Wansan-gu (a hanok-village restaurant rated 4.1 from 315 reviews), but treat it as a starting point and plan on grazing across several stalls and small dining rooms nearby rather than eating just one meal. Budget 2-3 hours to eat and wander the surrounding alleys.
 faq:
   - q: How do I get to the Jeonju Hanok Village restaurant area?
     a: >-

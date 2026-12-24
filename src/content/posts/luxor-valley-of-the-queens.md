@@ -1,9 +1,6 @@
 ---
 title: 'Valley of the Queens: Luxor Travel Guide (4.5★)'
-description: >-
-  The Valley of the Queens sits on Luxor's West Bank, at the southern end of the
-  Theban Necropolis, a short drive past the Colossi of Memnon. 4.5★ (2,414
-  reviews) — what visitors say, hours, and tips.
+description: The Valley of the Queens sits on Luxor's West Bank, at the southern end of the Theban Necropolis, a short drive past the Colossi of Memnon. 4.5★ (2,414 reviews). What visitors say, hours, and tips.
 country: Egypt
 region: Luxor
 category: attraction

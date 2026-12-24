@@ -1,6 +1,6 @@
 ---
 title: 'Bom Kitchen: Ho Chi Minh City Travel Guide'
-description: 'Bom Kitchen in Ho Chi Minh City, Vietnam — a new/trending spot: what it is, where it is, and how to visit.'
+description: Bom Kitchen is a modern Vietnamese fine-dining restaurant on Vo Thi Sau Street in District 3, Ho Chi Minh City, and it's one of the more talked-about tables of 2026 for its French-technique cooking and Scandinavian-style minimalist dining room.
 country: Vietnam
 region: Ho Chi Minh City
 category: trendy

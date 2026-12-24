@@ -1,9 +1,6 @@
 ---
 title: 'Washington Park Arboretum: Seattle Travel Guide (4.8★)'
-description: >-
-  Washington Park Arboretum in Seattle's Madison Valley/Montlake area is open
-  daily from 8am to 8pm and free to walk any time during those hours. 4.8★
-  (8,374 reviews) — what visitors say, hours, and tips.
+description: Washington Park Arboretum in Seattle's Madison Valley/Montlake area is open daily from 8am to 8pm and free to walk any time during those hours. 4.8★ (8,374 reviews). What visitors say, hours, and tips.
 country: United States
 region: Seattle
 category: attraction

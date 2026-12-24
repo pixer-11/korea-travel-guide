@@ -68,28 +68,15 @@ quickAnswer: >-
   all six viewpoints from Anguk Station (Line 3) to Jaedong Elementary School.
 faq:
   - q: How do I get to Bukchon Yukgyeong by subway?
-    a: >-
-      Take Line 3 to Anguk Station, Exit 2, then walk uphill about 10-15 minutes
-      into Gahoe-dong. Jongno 3-ga Station (Lines 1, 3, 5) is a nearby
-      alternative.
+    a: Take Line 3 to Anguk Station, Exit 2, then walk uphill about 10-15 minutes into Gahoe-dong. Jongno 3-ga Station (Lines 1, 3, 5) is a nearby alternative.
   - q: Is there an entrance fee?
-    a: >-
-      No — it's an open residential neighborhood with a walking route marked by
-      numbered signposts, not a ticketed attraction. Nearby sites like Gahoe
-      Museum or hanbok rentals charge separately.
+    a: No, it's an open residential neighborhood with a walking route marked by numbered signposts, not a ticketed attraction. Nearby sites like Gahoe Museum or hanbok rentals charge separately.
   - q: How long does it take to see all six views?
-    a: >-
-      Plan on 1-2 hours at a relaxed pace, including photo stops; add extra time
-      if you rent hanbok or visit a tea house along the way.
+    a: Plan on 1-2 hours at a relaxed pace, including photo stops; add extra time if you rent hanbok or visit a tea house along the way.
   - q: What's the best time to visit for photos?
-    a: >-
-      Right at opening, 10am, on a weekday for the quietest alleys and soft
-      light, or October-November and April for the best weather; weekends and
-      midday get crowded.
+    a: Right at opening, 10am, on a weekday for the quietest alleys and soft light, or October-November and April for the best weather; weekends and midday get crowded.
   - q: What else is nearby?
-    a: >-
-      Changdeokgung and Gyeongbokgung palaces are both within a 15-20 minute
-      walk, and Insadong's shopping streets are a short taxi or walk away.
+    a: Changdeokgung and Gyeongbokgung palaces are both within a 15-20 minute walk, and Insadong's shopping streets are a short taxi or walk away.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-18'

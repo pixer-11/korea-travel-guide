@@ -1,6 +1,6 @@
 ---
 title: "Ongi Monastery: Dalanzadgad Travel Guide (4.2★)"
-description: "Ongi Monastery sits on the Ongi River in Saikhan-Ovoo district, Dundgovi Province, and is a regular overnight stop on Gobi tours going to or from Dalanzadgad. 4.2★ (113 reviews) — what visitors say, hours, and tips."
+description: Ongi Monastery sits on the Ongi River in Saikhan-Ovoo district, Dundgovi Province, and is a regular overnight stop on Gobi tours going to or from Dalanzadgad. 4.2★ (113 reviews). What visitors say, hours, and tips.
 country: "Mongolia"
 region: "Dalanzadgad"
 category: "attraction"

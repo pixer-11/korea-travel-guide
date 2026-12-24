@@ -1,7 +1,7 @@
 ---
 lang: ja
 slug: seoul-stray-kids-concert
-srcHash: '6adff06240e8'
+srcHash: 'e5a849c19591'
 title: Stray Kidsソウル公演の基本情報
 description: Stray Kidsは夏のコンサートシリーズの一環として、2026年8月1日〜2日にソウル・オリンピック公園内のKSPOドーム（KSPO Dome）で公演を行う予定でした。
 quickAnswer: Stray Kidsは夏のコンサートシリーズの一環として、2026年8月1日〜2日にソウル・オリンピック公園内のKSPOドーム（KSPO Dome）で公演を行う予定でした。チケット販売の詳細や正確な開演時間、出演者やサポートアクトについての公式発表はありませんでした。ソウル公演の日程は、Stray KidsとJYPエンターテインメントの公式チャンネルで告知されていました。

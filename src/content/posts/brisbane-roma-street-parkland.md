@@ -1,9 +1,6 @@
 ---
 title: 'Roma Street Parkland: Brisbane Travel Guide (4.7★)'
-description: >-
-  Roma Street Parkland is a free, large subtropical garden on the northern edge
-  of the Brisbane City centre, a short walk from Roma Street Station. 4.7★
-  (11,004 reviews) — what visitors say, hours, and tips.
+description: Roma Street Parkland is a free, large subtropical garden on the northern edge of the Brisbane City centre, a short walk from Roma Street Station. 4.7★ (11,004 reviews). What visitors say, hours, and tips.
 country: Australia
 region: Brisbane
 category: attraction

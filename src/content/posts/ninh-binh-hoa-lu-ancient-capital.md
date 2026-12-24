@@ -1,10 +1,6 @@
 ---
 title: 'Hoa Lu Ancient Capital: Ninh Binh Travel Guide (4.3★)'
-description: >-
-  Hoa Lu Ancient Capital, about 12km northwest of Ninh Binh city, is the
-  10th-century seat of Vietnam's first independent dynasties, with two rebuilt
-  temples (Dinh Tien Hoang and Le Dai Hanh) set against limestone karsts. 4.3★
-  (12,402 reviews) — what visitors say, hours, and tips.
+description: Hoa Lu Ancient Capital, about 12km northwest of Ninh Binh city, is the 10th-century seat of Vietnam's first independent dynasties, with two rebuilt temples (Dinh Tien Hoang and Le Dai Hanh) set against limestone karsts. 4.3★ (12,402 reviews). What visitors say, hours, and tips.
 country: Vietnam
 region: Ninh Binh
 category: attraction
@@ -72,25 +68,15 @@ quickAnswer: >-
   Coc boat ride the same day.
 faq:
   - q: How long should I spend at Hoa Lu Ancient Capital?
-    a: >-
-      Plan for 1 to 1.5 hours to see both main temples and the citadel remains;
-      add 30–45 minutes if you climb to the Yen Ngua Mountain viewpoint.
+    a: Plan for 1 to 1.5 hours to see both main temples and the citadel remains; add 30–45 minutes if you climb to the Yen Ngua Mountain viewpoint.
   - q: What's the quietest time to visit?
-    a: >-
-      Weekdays are calm 7am–9am and 4pm–5pm. On weekends, go right at opening,
-      7am–8am, before tour buses arrive between 9am and 2pm.
+    a: Weekdays are calm 7am–9am and 4pm–5pm. On weekends, go right at opening, 7am–8am, before tour buses arrive between 9am and 2pm.
   - q: How do I get to Hoa Lu from Ninh Binh city?
-    a: >-
-      It's about 12km northwest, roughly a 20-minute drive by scooter, private
-      car, or organized day tour — there's no direct public bus or train.
+    a: It's about 12km northwest, roughly a 20-minute drive by scooter, private car, or organized day tour. There's no direct public bus or train.
   - q: Can I combine Hoa Lu with other Ninh Binh sights in one day?
-    a: >-
-      Yes — it's commonly paired with Trang An or Tam Coc boat tours, both a
-      short drive away, making for a full but manageable day trip.
+    a: Yes, it's commonly paired with Trang An or Tam Coc boat tours, both a short drive away, making for a full but manageable day trip.
   - q: Is there an entrance fee?
-    a: >-
-      There's typically a modest entrance and parking fee payable in cash
-      (Vietnamese dong); confirm the current amount locally as it can change.
+    a: There's typically a modest entrance and parking fee payable in cash (Vietnamese dong); confirm the current amount locally as it can change.
 aiGenerated: true
 draft: false
 updatedDate: '2026-09-27'

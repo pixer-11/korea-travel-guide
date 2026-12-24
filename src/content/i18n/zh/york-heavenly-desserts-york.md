@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: york-heavenly-desserts-york
-srcHash: 'fba4448e0fd6'
+srcHash: '43e536225d33'
 title: Heavenly Desserts：约克甜品店旅行指南（4.7★）
 description: Heavenly Desserts约克店是一家高档甜品咖啡馆，位于约克市中心19-21 Blake St，离约克大教堂和圣海伦广场都只有几步路，主打创意华夫饼、巧克力火锅和冰淇淋圣代。评分4.7★（2,781条评价）。本文汇总了顾客评价、营业时间和到访建议。
 quickAnswer: Heavenly Desserts约克店是一家高档甜品咖啡馆，位于约克市中心19-21 Blake St，步行不远就能到约克大教堂和圣海伦广场，主打创意华夫饼、巧克力火锅和冰淇淋圣代。工作日上午10点至11点、周末晚上9点至11点人最少。周末上午10点至下午2点和下午5点至晚上9点是高峰时段，最好错开。

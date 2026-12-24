@@ -1,9 +1,6 @@
 ---
 title: 'Ikuta Shrine: Kobe Travel Guide (4.3★)'
-description: >-
-  Ikuta Shrine sits at 1-chōme-2-1 Shimoyamatedōri in Chuo Ward, a five-minute
-  walk north of Sannomiya Station, Kobe's main downtown hub. 4.3★ (12,896
-  reviews) — what visitors say, hours, and tips.
+description: Ikuta Shrine sits at 1-chōme-2-1 Shimoyamatedōri in Chuo Ward, a five-minute walk north of Sannomiya Station, Kobe's main downtown hub. 4.3★ (12,896 reviews). What visitors say, hours, and tips.
 country: Japan
 region: Kobe
 category: attraction

@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: jakarta-li-lian
-srcHash: 'e15f87e3f302'
+srcHash: '3c6913eaffd9'
 title: 'Li Lian: dónde comer en Yakarta'
-description: 'Li Lian en Yakarta, Indonesia — un lugar nuevo y en auge: qué es, dónde está y cómo visitarlo.'
+description: Li Lian es el primer restaurante chino del Park Hyatt Jakarta, ubicado en el piso 19 del hotel, en la zona de Thamrin/Menteng, en Yakarta Central, y sirve cocina china contemporánea y dim sum refinado con vistas al skyline.
 quickAnswer: Li Lian es el primer restaurante chino del Park Hyatt Jakarta, ubicado en el piso 19 del hotel, en la zona de Thamrin/Menteng, en Yakarta Central, y sirve cocina china contemporánea y dim sum refinado con vistas al skyline. Es una apertura reciente y en auge, así que reserva con antelación y confirma el horario actual directamente con el hotel antes de ir — esto no es un puesto de fideos al paso, sino una ocasión para vestirse elegante y reservar mesa.
 faq:
   - q: ¿Cómo llego a Li Lian?
@@ -29,7 +29,7 @@ El ambiente es deliberadamente dual: lo bastante lujoso para una celebración, p
 
 ## Cómo llegar
 
-Li Lian está dentro del Park Hyatt Jakarta, en el corredor de Thamrin, en Yakarta Central —la misma zona general que Plaza Indonesia y la Bundaran HI (la rotonda de Hotel Indonesia), uno de los hitos más reconocibles de la ciudad. Si usas el MRT de Yakarta, la estación Bundaran HI, en la línea norte-sur, te deja a poca distancia a pie de este conjunto de hoteles y centros comerciales; un taxi o una app de transporte (Grab o Gojek) desde la mayoría de los hoteles de Yakarta Central debería tardar bastante menos de 20 minutos fuera de las horas punta.
+Li Lian está dentro del Park Hyatt Jakarta, en el corredor de Thamrin, en Yakarta Central: la misma zona general que Plaza Indonesia y la Bundaran HI (la rotonda de Hotel Indonesia), uno de los hitos más reconocibles de la ciudad. Si usas el MRT de Yakarta, la estación Bundaran HI, en la línea norte-sur, te deja a poca distancia a pie de este conjunto de hoteles y centros comerciales; un taxi o una app de transporte (Grab o Gojek) desde la mayoría de los hoteles de Yakarta Central debería tardar bastante menos de 20 minutos fuera de las horas punta.
 
 Dado que el hotel es un rascacielos y el restaurante está en el piso 19, calcula unos minutos adicionales para el check-in en el lobby y el acceso por ascensor, en comparación con un restaurante a pie de calle.
 

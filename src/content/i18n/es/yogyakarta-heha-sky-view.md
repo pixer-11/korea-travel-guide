@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: yogyakarta-heha-sky-view
-srcHash: 'ffb0ac53c0e0'
+srcHash: 'c83dd2fc767b'
 title: 'HeHa Sky View: guía de viaje de Yogyakarta (4.5★)'
 description: 'En la cresta de Bukit Patuk, en Patuk (Gunungkidul) y a una hora en coche al este del centro de Yogyakarta, HeHa Sky View reúne en tres plantas un restaurante, una cafetería y puestos de comida callejera con vistas a la ciudad y al campo. Valoración de 4.5★ (36,593 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En la cresta de Bukit Patuk, en Patuk (Gunungkidul) y a una hora en coche aproximadamente al este del centro de Yogyakarta, HeHa Sky View es un complejo escalonado en la ladera con restaurante, cafetería y puestos de comida callejera repartidos en tres plantas, desde donde se domina la ciudad y el campo. En la actualidad abre de 10am a 9pm entre semana y de 8am a 9pm los fines de semana. Conviene llegar a última hora de la tarde para ver la llanura con luz natural y quedarse hasta que se enciendan las luces de la ciudad. Antes de subir, deje organizado cómo volverá.

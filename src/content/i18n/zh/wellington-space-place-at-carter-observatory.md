@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: wellington-space-place-at-carter-observatory
-srcHash: '248bf76d1eb5'
+srcHash: 'e4b2f01e75f7'
 title: 卡特天文台太空馆（Space Place）：惠灵顿旅行指南
 description: 卡特天文台太空馆坐落在凯尔本（Kelburn）的惠灵顿植物园最高处，从惠灵顿缆车山顶站步行片刻即到。4.6★（1,720条评价），本文汇总游客评价、开放时间与实用建议。
 quickAnswer: 卡特天文台太空馆（Space Place at Carter Observatory）坐落在凯尔本（Kelburn）的惠灵顿植物园最高处，从惠灵顿缆车山顶站步行片刻即到。馆内有天象厅节目和互动展览，还能用望远镜仰望南半球星空。建议周二、周三或周四晚上前往。周末上午10点至晚上8点是人最多的时段，最好避开。

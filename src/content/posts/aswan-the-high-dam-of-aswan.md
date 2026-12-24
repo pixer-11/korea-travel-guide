@@ -1,8 +1,6 @@
 ---
 title: 'The High Dam Of Aswan: Travel Guide (4.4★)'
-description: >-
-  The High Dam Of Aswan sits about 13 km south of Aswan city in Egypt. 4.4★
-  (6,699 reviews) — what visitors say, hours, and tips.
+description: The High Dam Of Aswan sits about 13 km south of Aswan city in Egypt. 4.4★ (6,699 reviews). What visitors say, hours, and tips.
 country: Egypt
 region: Aswan
 category: attraction

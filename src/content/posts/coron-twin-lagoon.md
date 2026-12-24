@@ -1,10 +1,6 @@
 ---
 title: 'Twin Lagoon: Coron Travel Guide (4.8★)'
-description: >-
-  Twin Lagoon is a pair of limestone-walled saltwater pools near Coron Island,
-  reached only by boat, where you can swim or snorkel between a shallow
-  turquoise basin and a deeper, cooler lagoon through a narrow rock channel.
-  4.8★ (1,001 reviews) — what visitors say, hours, and tips.
+description: Twin Lagoon is a pair of limestone-walled saltwater pools near Coron Island, reached only by boat, where you can swim or snorkel between a shallow turquoise basin and a deeper, cooler lagoon through a narrow rock channel. 4.8★ (1,001 reviews). What visitors say, hours, and tips.
 country: Philippines
 region: Coron
 category: hidden-gem
@@ -45,27 +41,15 @@ quickAnswer: >-
   ladder.
 faq:
   - q: How do I get to Twin Lagoon?
-    a: >-
-      You can't visit independently in practice — it's reached only by boat as
-      part of the Coron Island Hopping Tour A, which departs from Coron town and
-      also usually visits Kayangan Lake and Barracuda Lake.
+    a: You can't visit independently in practice. It's reached only by boat as part of the Coron Island Hopping Tour A, which departs from Coron town and also usually visits Kayangan Lake and Barracuda Lake.
   - q: Is there an entrance fee?
-    a: >-
-      Yes, a separate Tagbanua indigenous community environmental fee is
-      collected at the island, on top of your tour price. Bring small cash.
+    a: Yes, a separate Tagbanua indigenous community environmental fee is collected at the island, on top of your tour price. Bring small cash.
   - q: When is the best time to visit to avoid crowds?
-    a: >-
-      Go before 9am if you can arrange your tour order — boats cluster at Twin
-      Lagoon's small ladder entrance through mid-morning.
+    a: Go before 9am if you can arrange your tour order — boats cluster at Twin Lagoon's small ladder entrance through mid-morning.
   - q: Can non-swimmers still enjoy it?
-    a: >-
-      Yes — the outer lagoon is shallow and calm. Reaching the deeper inner
-      lagoon requires swimming a short channel, so weaker swimmers may want a
-      life vest.
+    a: Yes, the outer lagoon is shallow and calm. Reaching the deeper inner lagoon requires swimming a short channel, so weaker swimmers may want a life vest.
   - q: What season has the clearest water?
-    a: >-
-      Dry season, roughly November to May, gives the calmest seas and best
-      visibility. June to October is rainier with rougher boat crossings.
+    a: Dry season, roughly November to May, gives the calmest seas and best visibility. June to October is rainier with rougher boat crossings.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-02'

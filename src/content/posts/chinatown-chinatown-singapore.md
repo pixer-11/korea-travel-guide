@@ -1,9 +1,6 @@
 ---
 title: 'Chinatown Singapore: Travel Guide (4.4★)'
-description: >-
-  Chinatown Singapore sits at 75 Pagoda St in the heart of Chinatown, a short
-  walk or one MRT stop from the bay's skyline. 4.4★ (8,365 reviews) — what
-  visitors say, hours, and tips.
+description: Chinatown Singapore sits at 75 Pagoda St in the heart of Chinatown, a short walk or one MRT stop from the bay's skyline. 4.4★ (8,365 reviews). What visitors say, hours, and tips.
 country: Singapore
 region: Chinatown
 category: hidden-gem

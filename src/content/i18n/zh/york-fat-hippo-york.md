@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: york-fat-hippo-york
-srcHash: 'f984e49c75ed'
+srcHash: 'f8e58fa25962'
 title: 约克美食推荐：Fat Hippo汉堡店（4.6★）
 description: Fat Hippo约克店是一家汉堡餐厅，位于约克市中心的52 Low Petergate，步行几分钟即可到达约克大教堂和肉铺街。评分4.6★（3,621条评价），本文整理了食客评价、营业时间和实用建议。
 quickAnswer: Fat Hippo约克店是一家汉堡餐厅，地址为52 Low Petergate，地处约克市中心，离约克大教堂和肉铺街都只有几分钟步行路程。餐厅价位中等，口碑一向稳定。每天上午11点开门，周日至周四营业到晚上9:30，周五、周六营业到晚上10:30。周末晚上用餐最好提前订位。

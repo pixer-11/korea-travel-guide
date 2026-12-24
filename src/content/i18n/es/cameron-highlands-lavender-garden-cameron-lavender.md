@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cameron-highlands-lavender-garden-cameron-lavender
-srcHash: 'ec0a759e334e'
+srcHash: '79e0e057c302'
 title: 'Lavender Garden (Cameron Lavender): Guía de viaje de las Cameron Highlands'
 description: 'Cameron Lavender (también llamado Lavender Garden), en Brinchang, es un jardín compacto en ladera con hileras de lavanda, túneles florales y rincones fotogénicos, abierto todos los días de 9:00 a 18:00. 4.1★ (12,118 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: 'Cameron Lavender (también llamado Lavender Garden), en Brinchang, es un jardín compacto en ladera con hileras de lavanda, túneles florales y rincones fotogénicos, abierto todos los días de 9:00 a 18:00. La afluencia de público es real: los fines de semana se llena de gente entre las 10:00 y las 17:00, así que conviene ir un día laborable o aprovechar la última hora antes del cierre (17:00–18:00) los fines de semana. Calcule entre 1 y 1.5 horas, incluyendo la cafetería y la tienda de regalos.'
@@ -26,7 +26,7 @@ Además de la lavanda, el jardín combina hortensias, rosas y otras flores propi
 
 ## Qué encontrará realmente
 
-El diseño es sencillo: bancales escalonados de lavanda ascienden hacia una estructura mirador, con una cafetería y una tienda de regalos integradas en la visita, no como un añadido posterior. Puede esperar una cafetería de temática lavanda, con comidas y bebidas inspiradas en la flor —un punto algo artificioso, pero que forma parte de la gracia del lugar.
+El diseño es sencillo: bancales escalonados de lavanda ascienden hacia una estructura mirador, con una cafetería y una tienda de regalos integradas en la visita, no como un añadido posterior. Puede esperar una cafetería de temática lavanda, con comidas y bebidas inspiradas en la flor: un punto algo artificioso, pero que forma parte de la gracia del lugar.
 
 La tienda de regalos vende manojos de lavanda seca, sachets, jabones y aceites, cultivados en su mayoría en el propio jardín o en otras zonas de las Highlands. Los rincones fotogénicos están pensados como parte del diseño —arcos, columpios, algunos elementos decorativos de gran tamaño—, así que no se sorprenda si otros visitantes posan justo en los mismos sitios que usted.
 

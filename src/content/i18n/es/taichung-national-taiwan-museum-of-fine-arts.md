@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: taichung-national-taiwan-museum-of-fine-arts
-srcHash: '8f44007613c2'
+srcHash: 'c94c16553e8a'
 title: 'Museo Nacional de Bellas Artes de Taiwán: guía de viaje de Taichung'
 description: 'El Museo Nacional de Bellas Artes de Taiwán se encuentra en Wuquan W Rd, en el distrito West de Taichung, y abre de martes a domingo (cerrado los lunes), con entrada gratuita a las galerías permanentes. 4.6★ (26.203 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Museo Nacional de Bellas Artes de Taiwán se encuentra en Wuquan W Rd, en el distrito West de Taichung, y abre de martes a domingo (cerrado los lunes), con entrada gratuita a las galerías permanentes. Si puede, vaya un día laborable por la mañana, ya que los fines de semana de 10:00 a 18:00 son el tramo de mayor afluencia. Calcule entre dos y tres horas para recorrer las galerías y el parque de esculturas al aire libre.

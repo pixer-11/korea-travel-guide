@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hoi-an-bun-cha-ta-hoi-an
-srcHash: '163988f18096'
+srcHash: 'f8d8fc7328af'
 title: 'Bun Cha Ta: dónde comer en Hoi An'
 description: Bun Cha Ta es un local sencillo y muy querido por los vecinos, situado en 197 Nguyễn Duy Hiệu, a 15-20 minutos caminando (o 5 minutos en taxi o moto) al este del Casco Antiguo de Hoi An.
 quickAnswer: Bun Cha Ta es un local sencillo y muy querido por los vecinos, situado en 197 Nguyễn Duy Hiệu, a 15-20 minutos caminando (o 5 minutos en taxi o moto) al este del Casco Antiguo de Hoi An. Lo suyo son las albóndigas de cerdo a la parrilla sobre fideos de arroz con un caldo agridulce de salsa de pescado; conviene calcular una comida económica y llegar a la hora del almuerzo (entre las 11:00 y las 13:00), que es cuando el lugar está más animado y la parrilla funciona a pleno rendimiento.

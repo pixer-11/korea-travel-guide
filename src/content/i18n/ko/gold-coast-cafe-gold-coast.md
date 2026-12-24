@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: gold-coast-cafe-gold-coast
-srcHash: 'ae0acff65987'
+srcHash: 'c2cddd665351'
 title: 카페 골드코스트 여행 가이드 (4.6★)
 description: 카페 골드코스트(Cafe Gold Coast)는 골드코스트 브로드워터 쪽 래브라도의 Shop 12/300 Marine Parade에 있습니다. 나무 벽으로 꾸민 이곳에서는 아침 식사와 샌드위치, 버거를 냅니다. 평점 4.6★(리뷰 640개)을 받은 이곳의 방문객 후기와 영업시간, 방문 팁을 정리했습니다.
 quickAnswer: 카페 골드코스트(Cafe Gold Coast)는 골드코스트 브로드워터 쪽 래브라도(Labrador)의 Shop 12/300 Marine Parade에 있는 카페입니다. 나무 벽으로 꾸민 실내에서 아침 식사와 샌드위치, 버거를 즐길 수 있습니다. 평일에는 오전 5:30, 주말에는 오전 6:00에 문을 열고, 문 닫는 시간은 매일 오후 2:30입니다. 가장 한산한 때는 평일 오후 1시부터 2시 사이입니다. 가장 붐비는 주말 오전 8시부터 낮 12시 사이는 피하는 편이 좋습니다.

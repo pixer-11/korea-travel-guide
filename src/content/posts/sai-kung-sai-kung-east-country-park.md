@@ -1,10 +1,6 @@
 ---
 title: 'Sai Kung East Country Park: Travel Guide (4.5★)'
-description: >-
-  Sai Kung East Country Park is a mountainous swath of the New Territories east
-  of Sai Kung town, covering the High Island Reservoir, the hexagonal volcanic
-  columns of the Sai Kung Volcanic Rock Region, and beaches like Long Ke and Tai
-  Long Wan. 4.5★ (2,194 reviews) — what visitors say, hours, and tips.
+description: Sai Kung East Country Park is a mountainous swath of the New Territories east of Sai Kung town, covering the High Island Reservoir, the hexagonal volcanic columns of the Sai Kung Volcanic Rock Region, and beaches like Long Ke and Tai Long Wan. 4.5★ (2,194 reviews). What visitors say, hours, and tips.
 country: Hong Kong
 region: Sai Kung
 category: attraction

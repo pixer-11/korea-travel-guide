@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: macau-peninsula-lou-kau-mansion
-srcHash: '9c1bd6f5cd20'
+srcHash: 'cad5b2a4f8d9'
 title: 'Mansión de Lou Kau: guía de viaje de la península de Macao (4.1★)'
 description: 'En el número 7 de la Travessa da Sé, a pocos pasos del Largo del Senado, en la península de Macao, se conserva la casa de un comerciante chino construida hacia 1889: la Mansión de Lou Kau. Con una valoración de 4.1★ (674 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.'
 quickAnswer: A pocos pasos del Largo del Senado, en la península de Macao, la Mansión de Lou Kau (Lou Kau Mansion) es la casa de un comerciante chino construida hacia 1889 que ha llegado intacta hasta hoy. Se encuentra en el número 7 de la Travessa da Sé. Abre de martes a domingo, de 10:00 a 18:00, y cierra los lunes. La visita requiere entre 30 y 45 minutos. Si va en fin de semana, procure llegar entre las 10:00 y las 11:00, ya que de 11:00 a 18:00 se concentra la mayor afluencia.

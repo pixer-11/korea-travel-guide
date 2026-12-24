@@ -1,9 +1,6 @@
 ---
 title: 'Peace Wall: Belfast Travel Guide (4.5★)'
-description: >-
-  Peace Wall Belfast runs along Cupar Way in west Belfast, between the Shankill
-  Road and the Falls Road, and the listed hours are 7am to 7pm every day. 4.5★
-  (4,007 reviews) — what visitors say, hours, and tips.
+description: Peace Wall Belfast runs along Cupar Way in west Belfast, between the Shankill Road and the Falls Road, and the listed hours are 7am to 7pm every day. 4.5★ (4,007 reviews). What visitors say, hours, and tips.
 country: United Kingdom
 region: Belfast
 category: attraction

@@ -1,10 +1,6 @@
 ---
 title: 'Victoria Harbour: Hong Kong Travel Guide (4.6★)'
-description: >-
-  Victoria Harbour is Hong Kong's waterfront centerpiece, best seen from the
-  Tsim Sha Tsui Promenade or the Central/Admiralty side around sunset, when the
-  skyline lights up and the Symphony of Lights show runs nightly at 8pm. 4.6★
-  (5,967 reviews) — what visitors say, hours, and tips.
+description: Victoria Harbour is Hong Kong's waterfront centerpiece, best seen from the Tsim Sha Tsui Promenade or the Central/Admiralty side around sunset, when the skyline lights up and the Symphony of Lights show runs nightly at 8pm. 4.6★ (5,967 reviews). What visitors say, hours, and tips.
 country: Hong Kong
 region: Hong Kong
 category: attraction
@@ -46,30 +42,15 @@ quickAnswer: >-
   so arrive before 7:30pm to get a clear railing spot for the light show.
 faq:
   - q: What's the best time of day to visit Victoria Harbour?
-    a: >-
-      Late afternoon into early evening, so you see the skyline in daylight and
-      then catch it lit up for the 8pm Symphony of Lights show without having to
-      move.
+    a: Late afternoon into early evening, so you see the skyline in daylight and then catch it lit up for the 8pm Symphony of Lights show without having to move.
   - q: How do I get to the harbour by public transport?
-    a: >-
-      Take the MTR to East Tsim Sha Tsui Station (Exit J) for the Kowloon side,
-      or Admiralty Station (Exit F) / Central Station (Exit A) for the Hong Kong
-      Island side.
+    a: Take the MTR to East Tsim Sha Tsui Station (Exit J) for the Kowloon side, or Admiralty Station (Exit F) / Central Station (Exit A) for the Hong Kong Island side.
   - q: Is the Star Ferry worth doing?
-    a: >-
-      Yes — it's a short, inexpensive crossing between Tsim Sha Tsui and Central
-      that gives you a completely different, on-the-water perspective of the
-      skyline.
+    a: Yes, it's a short, inexpensive crossing between Tsim Sha Tsui and Central that gives you a completely different, on-the-water perspective of the skyline.
   - q: How long should I spend at Victoria Harbour?
-    a: >-
-      At least an hour for a proper walk along one promenade; add another 30-60
-      minutes if you're doing the Star Ferry crossing or watching the light
-      show.
+    a: At least an hour for a proper walk along one promenade; add another 30-60 minutes if you're doing the Star Ferry crossing or watching the light show.
   - q: How can I avoid the biggest crowds?
-    a: >-
-      Avoid arriving right before the 8pm light show, especially on weekends —
-      mid-morning or early afternoon on the Central/Admiralty side is noticeably
-      calmer.
+    a: Avoid arriving right before the 8pm light show, especially on weekends — mid-morning or early afternoon on the Central/Admiralty side is noticeably calmer.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-07'

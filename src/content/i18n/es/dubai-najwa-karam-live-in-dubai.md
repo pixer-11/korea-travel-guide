@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: dubai-najwa-karam-live-in-dubai
-srcHash: 'a9497b8d45ef'
+srcHash: 'db47892275e1'
 title: 'Najwa Karam en vivo en Dubái: fecha, entradas y recinto (Dubái)'
 description: 'Najwa Karam en vivo en Dubái: el 2 de octubre de 2026, en el Coca-Cola Arena de City Walk (Dubái). Las entradas se vendieron a través de la plataforma oficial de venta del recinto.'
 quickAnswer: 'La fecha anunciada para Najwa Karam en vivo en Dubái era el 2 de octubre de 2026, con la gran estrella libanesa sobre el escenario del Coca-Cola Arena. El recinto se encuentra dentro de City Walk. Desde el centro de Dubái se llega con un trayecto corto en taxi o combinando el metro con un paseo. Las entradas se vendieron a través de la plataforma oficial de venta del recinto, con varias categorías de asientos: desde el nivel superior hasta las zonas preferentes junto al escenario.'

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: jasper-jasper-park-information-centre
-srcHash: '2d32ab83c5c2'
+srcHash: '3404947f640b'
 title: 'Centro de Información del Parque de Jasper: guía de viaje (4.6★)'
 description: En el centro de Jasper (Alberta), en el número 500 de Connaught Drive, se alza un edificio de piedra y madera donde el personal de Parques de Canadá y de la oficina de turismo local informa sobre el estado de los senderos y entrega mapas y pases para el Parque Nacional de Jasper. Con una valoración de 4.6★ (3,066 reseñas), le contamos qué opinan los visitantes, cuáles son los horarios y algunos consejos prácticos.
 quickAnswer: En el centro de Jasper (Alberta), en el número 500 de Connaught Drive, se encuentra el Centro de Información del Parque de Jasper (Jasper Park Information Centre). En este edificio de piedra y madera, el personal de Parques de Canadá y de la oficina de turismo local informa sobre el estado de los senderos y proporciona mapas y pases para el Parque Nacional de Jasper. Tanto entre semana como en fin de semana, la franja más tranquila va de 9am a 10am, mientras que conviene evitar las tardes de los fines de semana, de 12pm a 5pm. Actualmente abre de 9am–5pm, aunque el horario varía según la temporada, así que le recomendamos consultar el sitio oficial de Parques de Canadá antes de ir.

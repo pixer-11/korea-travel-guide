@@ -1,9 +1,6 @@
 ---
 title: 'Yangshuo Park: Guilin Travel Guide (4.5★)'
-description: >-
-  Yangshuo Park sits on Diecui Lu on the edge of Yangshuo town, and it's free
-  and open 24 hours, so there's no ticket line to plan around. 4.5★ (1,317
-  reviews) — what visitors say, hours, and tips.
+description: Yangshuo Park sits on Diecui Lu on the edge of Yangshuo town, and it's free and open 24 hours, so there's no ticket line to plan around. 4.5★ (1,317 reviews). What visitors say, hours, and tips.
 country: China
 region: Guilin
 category: attraction

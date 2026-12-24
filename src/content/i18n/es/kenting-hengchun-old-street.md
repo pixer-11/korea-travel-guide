@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kenting-hengchun-old-street
-srcHash: '205226ca1720'
+srcHash: '915bed12d0e5'
 title: 'Calle Vieja de Hengchun: guía de viaje de Kenting (4,2★)'
 description: 'La Calle Vieja de Hengchun es la hilera de puestos de comida que recorre la calle Zhongshan, dentro del casco amurallado de Hengchun, unos 20 minutos en coche al norte de la calle principal de Kenting. 4,2★ (4.666 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: La Calle Vieja de Hengchun es la hilera de puestos de comida que recorre la calle Zhongshan, dentro del casco amurallado de Hengchun, unos 20 minutos en coche al norte de la calle principal de Kenting. La calle abre todos los días de 8:00 a 22:00. Conviene ir a probar bocados callejeros y a pasear hasta las puertas de la muralla de la era Qing; si además se quiere aprovechar el mercado nocturno cercano, lo mejor es planear la visita para un domingo por la noche.

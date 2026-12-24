@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: dubai-richard-marx
-srcHash: '444ac438e165'
+srcHash: 'a710f867e81d'
 title: 'Richard Marx en Dubái: fecha, entradas y recinto'
 description: El 3 de octubre de 2026, el Coca-Cola Arena de Dubái iba a acoger el primer concierto de la historia del cantautor Richard Marx en Oriente Medio.
 quickAnswer: El concierto de Richard Marx en el Coca-Cola Arena de Dubái estaba programado para el 3 de octubre de 2026. Iba a ser su primera actuación en Oriente Medio. Se trataba de una única noche en el distrito de City Walk, y las entradas se vendieron a través de los distribuidores oficiales del Coca-Cola Arena. Cuando un cantautor veterano da un concierto en solitario en este recinto, suele reunir a un público amplio y fiel.

@@ -1,6 +1,6 @@
 ---
 title: "Wonderland Sculpture: Calgary Travel Guide (4.6★)"
-description: "Wonderland Sculpture stands on the plaza of The Bow tower at 110 6 Ave SE in downtown Calgary. 4.6★ (1,321 reviews) — what visitors say, hours, and tips."
+description: Wonderland Sculpture stands on the plaza of The Bow tower at 110 6 Ave SE in downtown Calgary. 4.6★ (1,321 reviews). What visitors say, hours, and tips.
 country: "Canada"
 region: "Calgary"
 category: "hidden-gem"

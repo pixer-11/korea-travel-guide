@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: busan-seafood
-srcHash: '265c839c2a0b'
+srcHash: '1fbdeb5b236a'
 title: Mariscos en Busan
 description: La escena marisquera de Busan gira en torno al Mercado Jagalchi (Jagalchi Market), el mercado de pescado más grande de Corea, donde eliges una captura fresca y te la sirven a la parrilla o como hoe crudo en el piso de arriba.
 quickAnswer: La escena marisquera de Busan gira en torno al Mercado Jagalchi (Jagalchi Market), el mercado de pescado más grande de Corea, donde eliges una captura fresca y te la sirven a la parrilla o como hoe crudo en el piso de arriba. Ve por la mañana para vivir el bullicio, combínalo con la comida callejera del cercano Mercado Gukje (Gukje Market) y toma la Línea 1 del metro de Busan hasta la estación Jagalchi (salida 10).
@@ -32,7 +32,7 @@ Este sistema de "comprar abajo, comer arriba" es la experiencia clásica de Jaga
 
 ## Más allá de Jagalchi: dónde comen realmente los locales
 
-A poca distancia de Jagalchi, vale la pena recorrer **BIFF Square** y los callejones circundantes de Nampo-dong en busca de mariscos de comida callejera como calamar a la parrilla y pasteles de pescado (eomuk), una especialidad de Busan por derecho propio — busca las brochetas de eomuk servidas en caldo caliente, que se venden en pequeños locales cerca del Mercado Bupyeong (Bupyeong Market).
+A poca distancia de Jagalchi, vale la pena recorrer **BIFF Square** y los callejones circundantes de Nampo-dong en busca de mariscos de comida callejera como calamar a la parrilla y pasteles de pescado (eomuk), una especialidad de Busan por derecho propio. Busca las brochetas de eomuk servidas en caldo caliente, que se venden en pequeños locales cerca del Mercado Bupyeong (Bupyeong Market).
 
 Para una escena marisquera completamente distinta, dirígete al **Parque Millak Waterside** (Millak Waterside Park), en Suyeong-gu, cerca de la Playa Gwangalli (Gwangalli Beach). Esta hilera de restaurantes de pescado crudo mira hacia el Puente Gwangan (Gwangan Bridge), y en muchos locales los comensales pueden elegir pescado vivo de los tanques con el puerto como telón de fondo — posiblemente una alternativa más pintoresca (aunque algo más cara) que Jagalchi.
 
@@ -46,6 +46,6 @@ Las mañanas entre semana ofrecen un ambiente de mercado más tranquilo y autén
 
 ## Consejos prácticos para pedir
 
-En los restaurantes tipo mercado, los precios suelen fijarse por peso o por tanque, y es práctica habitual preguntar el precio antes de elegir tu pescado — una frase como "eolmayeyo?" (¿cuánto cuesta?) ayuda mucho incluso sin dominar el coreano. La tarifa de cocción/servicio que cobran los restaurantes del piso de arriba en Jagalchi es independiente del precio del pescado en sí, así que presupuesta ambas cosas por separado.
+En los restaurantes tipo mercado, los precios suelen fijarse por peso o por tanque, y es práctica habitual preguntar el precio antes de elegir tu pescado. Una frase como "eolmayeyo?" (¿cuánto cuesta?) ayuda mucho incluso sin dominar el coreano. La tarifa de cocción/servicio que cobran los restaurantes del piso de arriba en Jagalchi es independiente del precio del pescado en sí, así que presupuesta ambas cosas por separado.
 
 Los menús en los lugares más turísticos suelen tener opciones en inglés o con fotos, pero los puestos familiares más pequeños pueden no tenerlas, así que señalar el tanque funciona perfectamente. Tanto el efectivo como la tarjeta se aceptan ampliamente en los restaurantes establecidos del mercado, aunque los puestos callejeros más pequeños pueden preferir efectivo. Prevé al menos 90 minutos para recorrer bien Jagalchi y comer, y combina la visita con un paseo hasta el cercano **Mercado Gukje** (Gukje Market) o la zona de la **Torre de Busan** (Busan Tower) en el Parque Yongdusan (Yongdusan Park), ambos a poca distancia a pie de Nampo-dong.

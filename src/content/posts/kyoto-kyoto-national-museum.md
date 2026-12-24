@@ -1,10 +1,6 @@
 ---
 title: 'Kyoto National Museum: Travel Guide (4.2★)'
-description: >-
-  Kyoto National Museum sits in Higashiyama Ward, a short walk from
-  Sanjusangendo and the Toyokuni Shrine, and holds one of Japan's major
-  collections of Buddhist sculpture, calligraphy and metalwork. 4.2★ (8,526
-  reviews) — what visitors say, hours, and tips.
+description: Kyoto National Museum sits in Higashiyama Ward, a short walk from Sanjusangendo and the Toyokuni Shrine, and holds one of Japan's major collections of Buddhist sculpture, calligraphy and metalwork. 4.2★ (8,526 reviews). What visitors say, hours, and tips.
 country: Japan
 region: Kyoto
 category: attraction

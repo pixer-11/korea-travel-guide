@@ -1,6 +1,6 @@
 ---
 title: 'Fabula: Where to Eat in Shanghai'
-description: 'Fabula in Shanghai, China — a new/trending spot: what it is, where it is, and how to visit.'
+description: Fabula is a Michelin one-starred fine dining restaurant in Jing'an, Shanghai, run by chef Zee Zheng, formerly of Taian Table.
 country: China
 region: Shanghai
 category: restaurant

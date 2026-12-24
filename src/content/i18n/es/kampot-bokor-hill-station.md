@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kampot-bokor-hill-station
-srcHash: '5801e145b71b'
+srcHash: '0e58150801ba'
 title: 'Bokor Hill Station: guía de viaje de Kampot (4,3★)'
 description: 'Bokor Hill Station se alza en lo alto de la montaña Bokor, a una hora en coche desde la ciudad de Kampot, dentro del Parque Nacional Preah Monivong (Bokor). 4,3★ (3.004 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: Bokor Hill Station se alza en lo alto de la montaña Bokor, a una hora en coche desde la ciudad de Kampot, dentro del Parque Nacional Preah Monivong (Bokor). Merece la pena ir por las ruinas envueltas en niebla de la antigua estación colonial francesa, por el abandonado Bokor Palace Hotel y por las amplias vistas sobre el golfo de Tailandia. Conviene reservar medio día o un día completo, y llegar temprano antes de que las nubes cubran el paisaje.
@@ -36,9 +36,9 @@ Caminando unos minutos más se llega al Palacio Negro, la residencia en ruinas q
 
 Otras paradas que vale la pena incluir en la visita:
 
-- **La cascada Popokvil** — a poca distancia de la carretera principal, en un pequeño desvío; se ve en su mejor momento en temporada de lluvias (aproximadamente de junio a octubre), cuando realmente lleva agua
-- **Wat Sampov Pram** — una pagoda en lo alto de la colina con estatuas budistas y vistas panorámicas
-- **El nuevo complejo con casino Thansur Bokor** — moderno y algo discordante junto a las ruinas, pero que merece un vistazo precisamente por ese contraste
+- **La cascada Popokvil**: a poca distancia de la carretera principal, en un pequeño desvío; se ve en su mejor momento en temporada de lluvias (aproximadamente de junio a octubre), cuando realmente lleva agua
+- **Wat Sampov Pram**: una pagoda en lo alto de la colina con estatuas budistas y vistas panorámicas
+- **El nuevo complejo con casino Thansur Bokor**: moderno y algo discordante junto a las ruinas, pero que merece un vistazo precisamente por ese contraste
 
 Conviene reservar al menos medio día para recorrer las principales ruinas y miradores; con un día completo se puede añadir la cascada y la pagoda sin tener que apresurarse.
 

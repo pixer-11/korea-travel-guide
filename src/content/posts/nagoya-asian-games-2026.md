@@ -23,7 +23,7 @@ faq:
   - q: How do I get to Nagoya from Tokyo or Osaka?
     a: The Tokaido Shinkansen connects Tokyo to Nagoya in about 100 minutes and Osaka to Nagoya in about 50 minutes.
   - q: Are all events held in Nagoya itself?
-    a: No — venues were spread across Aichi Prefecture, including satellite cities like Toyota and Okazaki, which adds travel time to those sessions.
+    a: No, venues were spread across Aichi Prefecture, including satellite cities like Toyota and Okazaki, which adds travel time to those sessions.
   - q: What's the best way to get around during the Games?
     a: IC cards (Manaca, Suica, or Pasmo) work on the subway and buses; the Higashiyama and Sakura-dori lines cover most central Nagoya venues.
 aiGenerated: true

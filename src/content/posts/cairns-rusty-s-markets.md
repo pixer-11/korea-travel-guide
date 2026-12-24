@@ -1,6 +1,6 @@
 ---
 title: "Rusty's Markets: Cairns Travel Guide (4.5★)"
-description: "Rusty's Markets is a covered weekend market on Grafton Street in Cairns City, selling tropical produce, flowers, clothing and gifts, and it has been trading since 1975. 4.5★ (3,539 reviews) — what visitors say, hours, and tips."
+description: Rusty's Markets is a covered weekend market on Grafton Street in Cairns City, selling tropical produce, flowers, clothing and gifts, and it has been trading since 1975. 4.5★ (3,539 reviews). What visitors say, hours, and tips.
 country: "Australia"
 region: "Cairns"
 category: "hidden-gem"

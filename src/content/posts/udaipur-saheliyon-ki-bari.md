@@ -46,27 +46,15 @@ quickAnswer: >-
   with a walk along nearby Fateh Sagar Lake.
 faq:
   - q: How long should I spend at Saheliyon ki Bari?
-    a: >-
-      45 minutes to an hour is enough for the pools, fountains, and small
-      museum. It's a compact garden, not a half-day site.
+    a: 45 minutes to an hour is enough for the pools, fountains, and small museum. It's a compact garden, not a half-day site.
   - q: What's the best time to avoid crowds?
-    a: >-
-      Go right at opening in the early morning, or in the last hour before
-      sunset. Late morning through afternoon draws the heaviest tour-group
-      traffic.
+    a: Go right at opening in the early morning, or in the last hour before sunset. Late morning through afternoon draws the heaviest tour-group traffic.
   - q: How do I get there from the City Palace or Lake Pichola?
-    a: >-
-      It's about a 15-20 minute walk or a short auto-rickshaw/taxi ride north
-      into the Panchwati area; most drivers recognize the name directly.
+    a: It's about a 15-20 minute walk or a short auto-rickshaw/taxi ride north into the Panchwati area; most drivers recognize the name directly.
   - q: Is there an entry fee?
-    a: >-
-      Yes, a small ticket fee applies at the gate, typically with a higher rate
-      for foreign visitors and an extra charge for cameras — bring cash as card
-      payment isn't always available.
+    a: Yes, a small ticket fee applies at the gate, typically with a higher rate for foreign visitors and an extra charge for cameras. Bring cash as card payment isn't always available.
   - q: What else is nearby to combine with this visit?
-    a: >-
-      Fateh Sagar Lake is an easy walk away, and it pairs well in one loop with
-      Bagore ki Haveli and the City Palace for a fuller half-day itinerary.
+    a: Fateh Sagar Lake is an easy walk away, and it pairs well in one loop with Bagore ki Haveli and the City Palace for a fuller half-day itinerary.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-19'

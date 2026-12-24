@@ -1,9 +1,6 @@
 ---
 title: 'Two Temple Place: London Travel Guide (4.6★)'
-description: >-
-  Two Temple Place is a neo-Gothic Victorian mansion on the Victoria Embankment
-  in Temple, London, a short walk from Temple Underground station. 4.6★ (1,216
-  reviews) — what visitors say, hours, and tips.
+description: Two Temple Place is a neo-Gothic Victorian mansion on the Victoria Embankment in Temple, London, a short walk from Temple Underground station. 4.6★ (1,216 reviews). What visitors say, hours, and tips.
 country: United Kingdom
 region: London
 category: attraction

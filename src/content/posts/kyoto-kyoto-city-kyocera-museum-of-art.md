@@ -1,10 +1,6 @@
 ---
 title: 'Kyoto City KYOCERA Museum of Art: Travel Guide (4.4★)'
-description: >-
-  Kyoto City KYOCERA Museum of Art sits in Okazaki Park in Sakyo Ward, facing
-  the giant vermilion torii of Heian Shrine, about a 10-minute walk from
-  Higashiyama Station on the Tozai Line. 4.4★ (7,570 reviews) — what visitors
-  say, hours, and tips.
+description: Kyoto City KYOCERA Museum of Art sits in Okazaki Park in Sakyo Ward, facing the giant vermilion torii of Heian Shrine, about a 10-minute walk from Higashiyama Station on the Tozai Line. 4.4★ (7,570 reviews). What visitors say, hours, and tips.
 country: Japan
 region: Kyoto
 category: attraction

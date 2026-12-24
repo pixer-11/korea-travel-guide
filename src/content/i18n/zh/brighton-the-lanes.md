@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: brighton-the-lanes
-srcHash: 'c50ad00d79e3'
+srcHash: 'd05c9359f9f9'
 title: 布莱顿老巷区（The Lanes）旅行指南（4.6★）
 description: 老巷区位于布莱顿市中心，夹在北街与海滨之间，由一条条被称作“twitten”的窄巷交织而成。4.6★（119条评价），游客口碑、开放时间与游览贴士一网打尽。
 quickAnswer: 老巷区（The Lanes）位于布莱顿市中心，北起北街（North Street），南抵海滨，是一片由窄巷交织而成的街区，当地人把这种窄巷叫作“twitten”。街巷格局沿袭了古老渔镇布赖特赫尔姆斯通（Brighthelmstone）的规划，小巧的布莱顿广场（Brighton Square）就坐落在它的中心。步行游览安排一到两个小时即可。从布莱顿火车站一路下坡步行10到15分钟就能到达，英皇阁（Royal Pavilion）和海滩也都只有几分钟路程。

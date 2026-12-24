@@ -45,12 +45,7 @@ place:
 tags:
   - fukuoka
   - top attraction
-quickAnswer: >-
-  Ohori Park (大濠公園) is a large lakeside park in Fukuoka's Chuo Ward, built
-  around a lagoon-like lake modeled on China's West Lake in Hangzhou. Come for a
-  1.5-2km loop walk or jog around the water, a paddleboat ride, and a stop at
-  the adjoining Ohori Park Japanese Garden or Fukuoka Art Museum next door —
-  allow 1.5-2 hours, more if you linger at the lakeside café.
+quickAnswer: Ohori Park (大濠公園) is a large lakeside park in Fukuoka's Chuo Ward, built around a lagoon-like lake modeled on China's West Lake in Hangzhou. Come for a 1.5-2km loop walk or jog around the water, a paddleboat ride, and a stop at the adjoining Ohori Park Japanese Garden or Fukuoka Art Museum next door. Allow 1.5-2 hours, more if you linger at the lakeside café.
 faq:
   - q: How do I get to Ohori Park from central Fukuoka?
     a: >-

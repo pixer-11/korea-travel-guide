@@ -1,6 +1,6 @@
 ---
 title: 'TATE Dining Room: Where to Eat in Hong Kong'
-description: 'TATE Dining Room in Hong Kong, Hong Kong — a new/trending spot: what it is, where it is, and how to visit.'
+description: TATE Dining Room, Chef Vicky Lau's two-Michelin-starred restaurant blending French technique with Chinese flavors, has relocated to a new permanent home in Sheung Wan, with reservations for the space opening August 14, 2026.
 country: Hong Kong
 region: Hong Kong
 category: restaurant
@@ -13,7 +13,7 @@ faq:
   - q: Where exactly is TATE Dining Room located?
     a: It's in Sheung Wan, on Hong Kong Island, an easy walk from Sheung Wan MTR station on the Island Line. Confirm the precise street address when booking, since this is a new permanent location.
   - q: Do I need a reservation?
-    a: Yes — this is a two-Michelin-starred tasting-menu restaurant, so tables are booked well in advance. Reserve through TATE's official website as early as possible, especially for weekend evenings.
+    a: Yes, this is a two-Michelin-starred tasting-menu restaurant, so tables are booked well in advance. Reserve through TATE's official website as early as possible, especially for weekend evenings.
   - q: How much does a meal cost?
     a: Pricing wasn't confirmed for the new location at time of writing. Check TATE's official site for current tasting menu and wine-pairing prices before booking.
   - q: How long should I plan for dinner?

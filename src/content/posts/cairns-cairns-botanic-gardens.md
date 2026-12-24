@@ -1,6 +1,6 @@
 ---
 title: "Cairns Botanic Gardens: Travel Guide (4.7★)"
-description: "Cairns Botanic Gardens is in the suburb of Edge Hill, about 4km north of the Cairns city centre at 78-96 Collins Ave, and it's open daily from 7:30am to 5:30pm. 4.7★ (5,513 reviews) — what visitors say, hours, and tips."
+description: Cairns Botanic Gardens is in the suburb of Edge Hill, about 4km north of the Cairns city centre at 78-96 Collins Ave, and it's open daily from 7:30am to 5:30pm. 4.7★ (5,513 reviews). What visitors say, hours, and tips.
 country: "Australia"
 region: "Cairns"
 category: "attraction"

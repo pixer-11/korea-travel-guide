@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: tulum-taqueria-honorio
-srcHash: '3a3a2a1d7a16'
+srcHash: 'c327561e7ed3'
 title: 图卢姆美食推荐：Taqueria Honorio 塔可店（4.7★）
 description: Taqueria Honorio 位于图卢姆市区（Tulum Centro）的 Satélite Sur 街，从清晨营业到午后。这里是小镇的街区，不在海滨酒店区。店铺评分4.7★（3,682条评价），本文汇总了食客评价、营业时间和实用贴士。
 quickAnswer: Taqueria Honorio 是图卢姆市区（Tulum Centro）Satélite Sur 街上的一家塔可店，从清晨营业到午后。它在小镇的街区里，不在海滨酒店区。店铺每天早上6:30开门，下午3:00打烊，周二全天休息。建议来吃早餐或早一点的午餐，记得带上比索现金。

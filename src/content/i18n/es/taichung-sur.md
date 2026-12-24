@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: taichung-sur
-srcHash: '9db76eb75a1e'
+srcHash: '74cf7f5376fc'
 title: 'Sur: guía de viaje de Taichung'
-description: 'Sur, en Taichung (Taiwán), es un local nuevo y en boga: qué es, dónde está y cómo visitarlo.'
+description: Sur es un restaurante de Taichung, Taiwán, centrado en la sostenibilidad, que acaba de recibir una Estrella Verde MICHELIN en la guía 2026 por su enfoque medioambiental de la alta cocina.
 quickAnswer: Sur es un restaurante de Taichung, Taiwán, centrado en la sostenibilidad, que acaba de recibir una Estrella Verde MICHELIN en la guía 2026 por su enfoque medioambiental de la alta cocina. Se trata de un espacio pequeño en el que reservar es prácticamente obligatorio, así que conviene hacerlo con antelación y confirmar directamente con el restaurante el horario vigente antes de planear el viaje. Lo mejor es reservar una noche entera libre, en lugar de intentar encajar la visita entre otras paradas de Taichung.
 faq:
   - q: ¿Por qué es conocido Sur en Taichung?

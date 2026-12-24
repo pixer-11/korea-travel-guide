@@ -1,8 +1,6 @@
 ---
 title: 'Purana Qila: New Delhi Travel Guide (4.2★)'
-description: >-
-  Purana Qila sits on Mathura Road in Pragati Maidan, New Delhi, next to Delhi
-  Zoo. 4.2★ (33,521 reviews) — what visitors say, hours, and tips.
+description: Purana Qila sits on Mathura Road in Pragati Maidan, New Delhi, next to Delhi Zoo. 4.2★ (33,521 reviews). What visitors say, hours, and tips.
 country: India
 region: New Delhi
 category: hidden-gem

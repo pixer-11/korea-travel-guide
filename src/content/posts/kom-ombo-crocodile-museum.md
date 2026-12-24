@@ -1,10 +1,6 @@
 ---
 title: 'Crocodile Museum: Kom Ombo Travel Guide (4.3★)'
-description: >-
-  The Crocodile Museum in Kom Ombo sits beside the Temple of Kom Ombo on the
-  Nile's east bank, about 45 km north of Aswan, and holds mummified crocodiles
-  linked to the temple's god Sobek. 4.3★ (617 reviews) — what visitors say,
-  hours, and tips.
+description: The Crocodile Museum in Kom Ombo sits beside the Temple of Kom Ombo on the Nile's east bank, about 45 km north of Aswan, and holds mummified crocodiles linked to the temple's god Sobek. 4.3★ (617 reviews). What visitors say, hours, and tips.
 country: Egypt
 region: Kom Ombo
 category: attraction

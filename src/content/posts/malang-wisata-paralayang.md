@@ -1,6 +1,6 @@
 ---
 title: "Wisata paralayang: Malang Travel Guide (4.7★)"
-description: "Wisata paralayang is the paragliding launch hill in Pujon, on the western edge of Batu in Malang regency. 4.7★ (9,138 reviews) — what visitors say, hours, and tips."
+description: Wisata paralayang is the paragliding launch hill in Pujon, on the western edge of Batu in Malang regency. 4.7★ (9,138 reviews). What visitors say, hours, and tips.
 country: "Indonesia"
 region: "Malang"
 category: "attraction"

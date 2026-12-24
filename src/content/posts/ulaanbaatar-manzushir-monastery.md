@@ -1,6 +1,6 @@
 ---
 title: "Manzushir Monastery: Ulaanbaatar Travel Guide (4.6★)"
-description: "Manzushir Monastery is a ruined 18th-century Buddhist monastery on the southern slope of Bogd Khan Uul, a short drive above Zuunmod and roughly 45 km south of central Ulaanbaatar. 4.6★ (467 reviews) — what visitors say, hours, and tips."
+description: Manzushir Monastery is a ruined 18th-century Buddhist monastery on the southern slope of Bogd Khan Uul, a short drive above Zuunmod and roughly 45 km south of central Ulaanbaatar. 4.6★ (467 reviews). What visitors say, hours, and tips.
 country: "Mongolia"
 region: "Ulaanbaatar"
 category: "hidden-gem"

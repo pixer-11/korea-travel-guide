@@ -1,9 +1,6 @@
 ---
 title: 'Thien Mu Pagoda: Hue Travel Guide (4.6★)'
-description: >-
-  Thien Mu Pagoda sits on the north bank of the Perfume River in Kim Long, about
-  5km west of Hue's Imperial City, and it's open daily 7am–5:30pm. 4.6★ (20,642
-  reviews) — what visitors say, hours, and tips.
+description: Thien Mu Pagoda sits on the north bank of the Perfume River in Kim Long, about 5km west of Hue's Imperial City, and it's open daily 7am–5:30pm. 4.6★ (20,642 reviews). What visitors say, hours, and tips.
 country: Vietnam
 region: Hue
 category: attraction

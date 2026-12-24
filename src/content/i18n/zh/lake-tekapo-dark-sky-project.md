@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: lake-tekapo-dark-sky-project
-srcHash: 'cd060ae0d630'
+srcHash: 'aa1cd3ce3a4b'
 title: 特卡波湖暗空项目（Dark Sky Project）旅行指南（4.5★）
 description: 暗空项目（Dark Sky Project）位于特卡波湖小镇湖畔的1 Motuariki Lane，是奥拉基麦肯齐国际暗夜保护区内参加星空导览和望远镜观星的大本营。评分4.5★（2,483条评价），本文汇总游客评价、开放时间和实用贴士。
 quickAnswer: 暗空项目（Dark Sky Project）坐落在特卡波湖小镇湖畔的1 Motuariki Lane，是奥拉基麦肯齐国际暗夜保护区内星空导览和望远镜观星活动的大本营。夜间团务必提前预订，出发前先查好月相和云量预报。如果只是参观场馆本身，工作日上午9点至10点以及每晚8点至11点通常最清静，周末上午10点至下午5点则一般最拥挤。

@@ -1,10 +1,6 @@
 ---
 title: 'Eggslut: Where to Eat in Los Angeles (4.4★)'
-description: >-
-  Eggslut is the egg-sandwich stall inside Grand Central Market at 317 S
-  Broadway in Downtown LA, open daily 8am–2pm only — this is breakfast/brunch,
-  not an all-day option. 4.4★ (4,788 reviews) — what visitors say, hours, and
-  tips.
+description: Eggslut is the egg-sandwich stall inside Grand Central Market at 317 S Broadway in Downtown LA, open daily 8am–2pm only. This is breakfast/brunch, not an all-day option. 4.4★ (4,788 reviews). What visitors say, hours, and tips.
 country: United States
 region: Los Angeles
 category: restaurant
@@ -55,13 +51,7 @@ place:
 tags:
   - los angeles
   - street food
-quickAnswer: >-
-  Eggslut is the egg-sandwich stall inside Grand Central Market at 317 S
-  Broadway in Downtown LA, open daily 8am–2pm only — this is breakfast/brunch,
-  not an all-day option. Go right at 8am (quietest window on weekdays 8–10am,
-  weekends 8–9am) and avoid the 10am–2pm weekend crush when the line snakes past
-  the neighboring stalls. Order the signature Slut or Fairfax sandwich, grab a
-  market stool, and budget 20-40 minutes total including the queue.
+quickAnswer: Eggslut is the egg-sandwich stall inside Grand Central Market at 317 S Broadway in Downtown LA, open daily 8am–2pm only. This is breakfast/brunch, not an all-day option. Go right at 8am (quietest window on weekdays 8–10am, weekends 8–9am) and avoid the 10am–2pm weekend crush when the line snakes past the neighboring stalls. Order the signature Slut or Fairfax sandwich, grab a market stool, and budget 20-40 minutes total including the queue.
 faq:
   - q: What are Eggslut's hours?
     a: >-

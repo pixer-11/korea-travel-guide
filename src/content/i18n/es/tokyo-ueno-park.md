@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tokyo-ueno-park
-srcHash: 'c70b62a52318'
+srcHash: '4f05063266d6'
 title: 'Parque de Ueno: guía de viaje de Tokio (4,4★)'
 description: 'El parque de Ueno, en el distrito de Taito (Tokio), abre todos los días de 5:00 a 23:00 y reúne en un solo espacio verde la mayor concentración de museos de la ciudad, un zoológico y un estanque con alquiler de barcas. 4,4★ (34.828 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El parque de Ueno, en el distrito de Taito (Tokio), abre todos los días de 5:00 a 23:00 y reúne en un solo espacio verde la mayor concentración de museos de la ciudad, un zoológico y un estanque con alquiler de barcas. Las horas más tranquilas son las primeras de la mañana, hasta eso de las 7:00, tanto entre semana como en fin de semana; la afluencia de fin de semana se concentra entre las 10:00 y las 18:00, sobre todo bajo los cerezos a finales de marzo y principios de abril. Calcule medio día si combina el parque con la visita a un solo museo, y un día completo si además quiere ver el zoológico.

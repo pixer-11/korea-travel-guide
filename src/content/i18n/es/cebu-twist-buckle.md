@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: cebu-twist-buckle
-srcHash: 'a398c7b02f23'
+srcHash: '7554bfaf8b5e'
 title: 'Twist & Buckle: guía de viaje para Cebú'
-description: 'Twist & Buckle en Cebú, Filipinas: qué es, dónde está y cómo visitar este nuevo local que ya es tendencia en la ciudad.'
+description: Twist & Buckle es la marca de churros y comfort food nacida en Manila y reconocida por la Guía Michelin que acaba de abrir su primera sucursal en Cebú, dentro de un local de SM Supermalls.
 quickAnswer: Twist & Buckle es la marca de churros y comfort food nacida en Manila y reconocida por la Guía Michelin que acaba de abrir su primera sucursal en Cebú, dentro de un local de SM Supermalls. Es conocida por sus churros hechos a mano y sus platos de comfort food contundentes, muy por encima de la oferta típica de un food court de centro comercial, y ya se ha convertido en una de las aperturas más comentadas de la ciudad. Antes de ir, conviene confirmar la sucursal exacta de SM, el horario y si aceptan reservas, ya que los detalles operativos de un local recién abierto pueden cambiar durante sus primeros meses.
 faq:
   - q: ¿Dónde está exactamente Twist & Buckle en Cebú?

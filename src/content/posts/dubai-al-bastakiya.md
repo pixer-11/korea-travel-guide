@@ -1,6 +1,6 @@
 ---
 title: "Al Bastakiya: Dubai Travel Guide (4.6★)"
-description: "Al Bastakiya is the old wind-tower quarter of Al Fahidi in Bur Dubai, a few minutes' walk from Al Fahidi Metro Station on the Green Line. 4.6★ (260 reviews) — what visitors say, hours, and tips."
+description: Al Bastakiya is the old wind-tower quarter of Al Fahidi in Bur Dubai, a few minutes' walk from Al Fahidi Metro Station on the Green Line. 4.6★ (260 reviews). What visitors say, hours, and tips.
 country: "United Arab Emirates"
 region: "Dubai"
 category: "hidden-gem"

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: surabaya-alun-alun-surabaya
-srcHash: '8a538f8cc0e3'
+srcHash: 'bbe5da11e650'
 title: 'Alun - Alun: guía de viaje de Surabaya (4.8★)'
 description: 'Alun - Alun Surabaya es la plaza pública de la ciudad. Se encuentra en Jl. Gubernur Suryo, en Embong Kaliasin (Genteng), en pleno centro de Surabaya, junto al edificio colonial Balai Pemuda y a pocos pasos de Jalan Tunjungan. 4.8★ (12,582 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: Alun - Alun Surabaya es la plaza pública de la ciudad. Se encuentra en Jl. Gubernur Suryo, en Embong Kaliasin (Genteng), en pleno centro de Surabaya, junto al edificio colonial Balai Pemuda y a pocos pasos de Jalan Tunjungan. Como es un lugar muy conocido y concurrido, conviene ir al anochecer, cuando el calor afloja, y combinar la visita con Tunjungan y Gedung Negara Grahadi. Antes de salir, consulte los horarios y la programación vigentes.

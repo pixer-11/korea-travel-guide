@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bologna-museo-per-la-memoria-di-ustica
-srcHash: '9fd5521ea385'
+srcHash: '69a7a072fc2f'
 title: 'Museo per la Memoria di Ustica: Guía de Viaje de Bolonia (4.8★)'
 description: 'El Museo per la Memoria di Ustica se encuentra en el barrio de la Bolognina, en Bolonia, dentro de un antiguo depósito de tranvías reconvertido en la Via di Saliceto. 4.8★ (1.849 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Museo per la Memoria di Ustica se encuentra en el barrio de la Bolognina, en Bolonia, dentro de un antiguo depósito de tranvías reconvertido en la Via di Saliceto. Solo abre viernes, sábado y domingo, de 17:00 a 20:00, así que conviene organizar la visita en torno a esa franja horaria tan limitada en lugar de intentar ir un día laborable. Basta con dedicarle entre 45 minutos y una hora, ya que el fuselaje reconstruido y la instalación sonora y lumínica de Christian Boltanski son el verdadero motivo de la visita.

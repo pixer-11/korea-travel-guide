@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: wanaka-wanaka-willow-tree
-srcHash: '24932f28b95e'
+srcHash: '93fddfb5ff74'
 title: 'El sauce de Wānaka (Wānaka Willow Tree): guía de viaje de Wanaka (4,4★)'
 description: 'En las aguas poco profundas de Roys Bay, en Wānaka, se alza el famoso sauce, a un breve paseo llano hacia el oeste por la orilla del lago desde el centro y a pocos minutos del aparcamiento de Mount Aspiring Road. 4,4★ (7,132 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: 'En las aguas poco profundas de Roys Bay, en Wānaka, se alza el famoso sauce, a un breve paseo llano hacia el oeste por la orilla del lago desde el centro y a pocos minutos del aparcamiento de Mount Aspiring Road. Al tratarse de una orilla abierta, puede visitarse en cualquier momento. El amanecer es la hora clásica por su luz suave y el agua en calma, aunque conviene saber que es una parada fotográfica muy concurrida: habrá gente tanto al alba como durante el resto del día.'

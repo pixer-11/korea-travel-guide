@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: luxor-luxor-bridge
-srcHash: '114f588236dd'
+srcHash: '8b8e64d11b40'
 title: 'Puente de Luxor: guía de viaje (4.4★)'
 description: 'En el extremo sur de Luxor, el Puente de Luxor cruza el Nilo por carretera y une la ciudad de la orilla oriental con la orilla occidental, cerca de El-Boghdady y Al Qarna. 4.4★ (162 reseñas): opiniones de los visitantes, horario y consejos.'
 quickAnswer: En el extremo sur de Luxor, el Puente de Luxor cruza el Nilo por carretera y une la ciudad de la orilla oriental con la orilla occidental, cerca de El-Boghdady y Al Qarna. La mayoría de los visitantes lo atraviesan en taxi o en la furgoneta de una excursión, de camino a los Colosos de Memnón y al Valle de los Reyes. Conviene cruzarlo cuando el sol está bajo, porque es entonces cuando el río y las colinas tebanas lucen mejor desde la ventanilla.

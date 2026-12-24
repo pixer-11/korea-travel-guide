@@ -1,9 +1,6 @@
 ---
 title: 'Tomb of Akbar: Agra Travel Guide (4.4★)'
-description: >-
-  The Tomb of Akbar sits in Sikandra, on the northwestern edge of Agra, about
-  10-13 km from the Taj Mahal and Agra Fort. 4.4★ (6,452 reviews) — what
-  visitors say, hours, and tips.
+description: The Tomb of Akbar sits in Sikandra, on the northwestern edge of Agra, about 10-13 km from the Taj Mahal and Agra Fort. 4.4★ (6,452 reviews). What visitors say, hours, and tips.
 country: India
 region: Agra
 category: attraction

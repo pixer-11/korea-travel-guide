@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: new-orleans-oak-alley-plantation
-srcHash: '0cd4a0c33032'
+srcHash: 'a14067ce2900'
 title: 'Oak Alley Plantation: Guía de viaje de Nueva Orleans (4.6★)'
-description: Oak Alley Plantation está a una hora al oeste de Nueva Orleans, en la LA-18, en Vacherie, conocida por su túnel de un cuarto de milla formado por robles centenarios de 300 años que conduce a una mansión de estilo Greek Revival. 4.6★ (10,792 reseñas) — lo que dicen los visitantes, horarios y consejos.
+description: Oak Alley Plantation está a una hora al oeste de Nueva Orleans, en la LA-18, en Vacherie, conocida por su túnel de un cuarto de milla formado por robles centenarios de 300 años que conduce a una mansión de estilo Greek Revival. 4.6★ (10,792 reseñas). Lo que dicen los visitantes, horarios y consejos.
 quickAnswer: Oak Alley Plantation está a una hora al oeste de Nueva Orleans, en la LA-18, en Vacherie, conocida por su túnel de un cuarto de milla formado por robles centenarios de 300 años que conduce a una mansión de estilo Greek Revival. Abre todos los días de 8:30am a 4:45pm; llega justo a la apertura (de 8:30am a 10am es cuando hay menos gente) para evitar los autobuses turísticos que llegan en masa antes del mediodía. Reserva medio día, incluyendo el trayecto en coche, y combínalo con Whitney Plantation, cerca de allí, para tener una visión más completa de la historia de la región.
 faq:
   - q: ¿Cuánto tiempo dura la visita?
@@ -20,13 +20,13 @@ faq:
 
 ## Por qué ir
 
-Vienes aquí primero por los árboles, y luego por la historia — aunque es la historia la razón por la que los árboles importan tanto. Veintiocho robles vivos, plantados a principios del siglo XVIII, forman un dosel tan denso que la luz del sol se filtra en monedas móviles sobre el camino de tierra debajo de ellos. Al final de esa avenida se alza una mansión de columnas blancas que se ha convertido en uno de los edificios más fotografiados de Luisiana.
+Vienes aquí primero por los árboles, y luego por la historia, aunque es la historia la razón por la que los árboles importan tanto. Veintiocho robles vivos, plantados a principios del siglo XVIII, forman un dosel tan denso que la luz del sol se filtra en monedas móviles sobre el camino de tierra debajo de ellos. Al final de esa avenida se alza una mansión de columnas blancas que se ha convertido en uno de los edificios más fotografiados de Luisiana.
 
 Pero Oak Alley es también un memorial vivo de la esclavitud. Las cabañas de esclavos restauradas cerca de la mansión albergan exhibiciones sobre los trabajadores esclavizados que despejaron esta tierra y llevaron adelante su producción de caña de azúcar. Caminar desde el gran porche principal hasta esas cabañas, a solo unos cientos de metros, es precisamente el punto de la visita.
 
 ## Cómo llegar
 
-Oak Alley Plantation se encuentra en 3645 LA-18, en Vacherie, aproximadamente a una hora en coche al oeste del centro de Nueva Orleans, siguiendo la River Road junto al río Misisipi. La mayoría de los visitantes alquila un coche o reserva un tour guiado en furgoneta — no hay una opción práctica de transporte público a esta distancia de la ciudad.
+Oak Alley Plantation se encuentra en 3645 LA-18, en Vacherie, aproximadamente a una hora en coche al oeste del centro de Nueva Orleans, siguiendo la River Road junto al río Misisipi. La mayoría de los visitantes alquila un coche o reserva un tour guiado en furgoneta. No hay una opción práctica de transporte público a esta distancia de la ciudad.
 
 Si vas en coche, la River Road en sí misma forma parte de la experiencia: campos de caña de azúcar, pequeños pueblos ribereños y diques que ocultan el agua hasta que los cruzas. El estacionamiento en el sitio es gratuito y fácil.
 
@@ -47,17 +47,17 @@ También hay un restaurante en el sitio que sirve comida tradicional de Luisiana
 
 Oak Alley abre todos los días, sin día de cierre durante la semana. Los datos habituales de tráfico peatonal muestran que la franja más tranquila es de 8:30am a 10am, tanto en días de semana como en fines de semana.
 
-Evita llegar entre el mediodía y las 3pm los fines de semana — es cuando los autobuses turísticos y las multitudes de excursionistas de un día alcanzan su punto máximo, y la fila para el recorrido de la mansión se hace más larga más rápido. La primavera y el otoño traen temperaturas más suaves que el calor intenso del verano en Luisiana, aunque los robles se ven imponentes en cualquier estación.
+Evita llegar entre el mediodía y las 3pm los fines de semana. Es cuando los autobuses turísticos y las multitudes de excursionistas de un día alcanzan su punto máximo, y la fila para el recorrido de la mansión se hace más larga más rápido. La primavera y el otoño traen temperaturas más suaves que el calor intenso del verano en Luisiana, aunque los robles se ven imponentes en cualquier estación.
 
 ## Cómo visitarla como un local
 
 Esta es una parada muy visitada dentro del circuito de plantaciones, no un lugar tranquilo y poco conocido, así que el momento en que llegues importa más que casi cualquier otra cosa que hagas aquí.
 
 - Llega a la hora de apertura o cerca de ella (8:30am) para recorrer la avenida antes de que lleguen los primeros autobuses turísticos
-- Compra las entradas en línea con anticipación — el recorrido de la mansión funciona con horarios fijos, y los cupos sin reserva pueden agotarse los fines de semana
+- Compra las entradas en línea con anticipación: el recorrido de la mansión funciona con horarios fijos, y los cupos sin reserva pueden agotarse los fines de semana
 - Lleva efectivo o tarjeta para el restaurante y la tienda de regalos; ambos aceptan medios de pago estándar
 - Usa zapatos cerrados para los caminos de grava y el césped alrededor de las cabañas
-- Da propina a los guías si el recorrido realmente enriquece tu visita — se agradece, aunque no se espera
+- Da propina a los guías si el recorrido realmente enriquece tu visita. Se agradece, aunque no se espera
 
 El error que cometen la mayoría de los visitantes por primera vez es tratar este lugar como una simple parada fotográfica en la avenida de robles y saltarse por completo las exhibiciones de las cabañas de esclavos. Dedica el mismo tiempo a las dos partes de la propiedad; la mansión cuenta una historia, y las cabañas cuentan la otra, la más completa.
 

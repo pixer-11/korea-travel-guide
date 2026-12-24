@@ -1,6 +1,6 @@
 ---
 title: 'Cherry: Paris Travel Guide'
-description: 'Cherry Paris in Paris, France — a new/trending spot: what it is, where it is, and how to visit.'
+description: Cherry Paris is the Italian-American trattoria that's currently one of the hardest reservations in the city, known for glossy red banquettes, retro neon and a Manhattan-trattoria energy rare on the Paris restaurant map.
 country: France
 region: Paris
 category: trendy

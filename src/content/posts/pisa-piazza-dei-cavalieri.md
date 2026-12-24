@@ -1,10 +1,6 @@
 ---
 title: 'Piazza dei Cavalieri: Pisa Travel Guide (4.6★)'
-description: >-
-  Piazza dei Cavalieri is Pisa's second square, a five-minute walk from the
-  Leaning Tower, and it's calmest between 7am and 9am on weekdays (7am–10am
-  weekends) before tour groups arrive. 4.6★ (12,311 reviews) — what visitors
-  say, hours, and tips.
+description: Piazza dei Cavalieri is Pisa's second square, a five-minute walk from the Leaning Tower, and it's calmest between 7am and 9am on weekdays (7am–10am weekends) before tour groups arrive. 4.6★ (12,311 reviews). What visitors say, hours, and tips.
 country: Italy
 region: Pisa
 category: hidden-gem
@@ -85,27 +81,15 @@ quickAnswer: >-
   coffee at the edge of the piazza.
 faq:
   - q: How do I get to Piazza dei Cavalieri from the Leaning Tower?
-    a: >-
-      It's about a 5-minute walk south, roughly 400 meters via Via Santa Maria
-      or Via dei Mille — no bus or taxi needed.
+    a: It's about a 5-minute walk south, roughly 400 meters via Via Santa Maria or Via dei Mille — no bus or taxi needed.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekdays 7am–9am and weekends 7am–10am are the calmest windows; avoid
-      weekends between 11am and 9pm, when day-trippers pack the square.
+    a: Weekdays 7am–9am and weekends 7am–10am are the calmest windows; avoid weekends between 11am and 9pm, when day-trippers pack the square.
   - q: Is there an entrance fee?
-    a: >-
-      No, the piazza itself is a free public square open 24 hours. Nearby
-      buildings like Santo Stefano church may have separate visiting hours and
-      possible fees — check locally before you go.
+    a: No, the piazza itself is a free public square open 24 hours. Nearby buildings like Santo Stefano church may have separate visiting hours and possible fees. Check locally before you go.
   - q: How long should I spend here?
-    a: >-
-      20–30 minutes covers the highlights, though an hour lets you linger over
-      coffee and take in the Vasari facade properly.
+    a: 20–30 minutes covers the highlights, though an hour lets you linger over coffee and take in the Vasari facade properly.
   - q: What else is nearby?
-    a: >-
-      The Botanical Garden of Pisa, one of Europe's oldest, is a short walk
-      away, along with student cafés and trattorias serving local dishes like
-      cecina.
+    a: The Botanical Garden of Pisa, one of Europe's oldest, is a short walk away, along with student cafés and trattorias serving local dishes like cecina.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-02'

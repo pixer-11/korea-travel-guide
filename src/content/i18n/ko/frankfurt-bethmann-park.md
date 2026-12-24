@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: frankfurt-bethmann-park
-srcHash: 'e74c28ebfcb6'
+srcHash: 'd78e2bdf1db3'
 title: 프랑크푸르트 베트만 공원 여행 가이드 (4.6★)
 description: 베트만 공원(Bethmann Park)은 프랑크푸르트 도심과 노르트엔트, 보른하임이 만나는 프리트베르거 란트슈트라세 8(Friedberger Landstraße 8)에 있습니다. 평점 4.6★(리뷰 5,228개)를 받은 이곳의 방문 후기와 운영 시간, 그리고 알아 두면 좋은 정보를 소개합니다.
 quickAnswer: 베트만 공원(Bethmann Park)은 프랑크푸르트의 인넨슈타트(Innenstadt)가 노르트엔트(Nordend), 보른하임(Bornheim)과 맞닿는 프리트베르거 란트슈트라세 8(Friedberger Landstraße 8)에 있습니다. 울타리로 둘러싸인 3헥타르 규모의 공원이며, 가장 큰 볼거리는 물가의 정자와 다리를 갖춘 중국 정원입니다. 평일에는 오전 7시~8시가 가장 한적합니다. 주말에는 가장 붐비는 낮 12시~저녁 8시를 피하는 것이 좋습니다.

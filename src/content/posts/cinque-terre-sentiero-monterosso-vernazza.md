@@ -1,10 +1,6 @@
 ---
 title: 'Sentiero Monterosso - Vernazza: Cinque Terre Travel Guide'
-description: >-
-  The Monterosso–Vernazza leg is the classic first stretch of the Sentiero
-  Azzurro (Blue Trail): about 3.3km, 1.5–2 hours of climbing and descending
-  between vineyards and cliffside sea views. 4.5★ (1,468 reviews) — what
-  visitors say, hours, and tips.
+description: 'The Monterosso–Vernazza leg is the classic first stretch of the Sentiero Azzurro (Blue Trail): about 3.3km, 1.5–2 hours of climbing and descending between vineyards and cliffside sea views. 4.5★ (1,468 reviews). What visitors say, hours, and tips.'
 country: Italy
 region: Cinque Terre
 category: hidden-gem
@@ -70,37 +66,18 @@ place:
 tags:
   - cinque terre
   - hidden gem
-quickAnswer: >-
-  The Monterosso–Vernazza leg is the classic first stretch of the Sentiero
-  Azzurro (Blue Trail): about 3.3km, 1.5–2 hours of climbing and descending
-  between vineyards and cliffside sea views. It's open 24 hours with no gate,
-  but go early morning or after 4pm on weekdays to avoid the crush. A trail pass
-  (Cinque Terre Card) is usually required in peak season — check current rules
-  before you set out.
+quickAnswer: 'The Monterosso–Vernazza leg is the classic first stretch of the Sentiero Azzurro (Blue Trail): about 3.3km, 1.5–2 hours of climbing and descending between vineyards and cliffside sea views. It''s open 24 hours with no gate, but go early morning or after 4pm on weekdays to avoid the crush. A trail pass (Cinque Terre Card) is usually required in peak season. Check current rules before you set out.'
 faq:
   - q: How long does the Monterosso to Vernazza hike take?
-    a: >-
-      Around 1.5 to 2 hours for the roughly 3.3km trail, depending on your pace
-      and how often you stop for views.
+    a: Around 1.5 to 2 hours for the roughly 3.3km trail, depending on your pace and how often you stop for views.
   - q: Do I need a ticket or pass for this trail?
-    a: >-
-      In peak season, sections of the Sentiero Azzurro typically require a paid
-      Cinque Terre Trekking Card, checked at posts along the route. Rules and
-      prices change, so confirm on the official Cinque Terre park site before
-      you go.
+    a: In peak season, sections of the Sentiero Azzurro typically require a paid Cinque Terre Trekking Card, checked at posts along the route. Rules and prices change, so confirm on the official Cinque Terre park site before you go.
   - q: When is the trail least crowded?
-    a: >-
-      Weekdays between 4pm and 5pm are noticeably quieter. On weekends, it stays
-      busy from 7am to 11pm, so an early start before 8am is your best bet then.
+    a: Weekdays between 4pm and 5pm are noticeably quieter. On weekends, it stays busy from 7am to 11pm, so an early start before 8am is your best bet then.
   - q: Is the trail difficult or suitable for kids?
-    a: >-
-      It's steeper and rockier than other Cinque Terre paths, with narrow
-      cliffside sections and uneven stone steps. Doable for reasonably fit kids
-      and adults, but not stroller- or flip-flop-friendly.
+    a: It's steeper and rockier than other Cinque Terre paths, with narrow cliffside sections and uneven stone steps. Doable for reasonably fit kids and adults, but not stroller- or flip-flop-friendly.
   - q: Can I do this hike in one direction and take the train back?
-    a: >-
-      Yes — that's how most people do it. Trains between Monterosso and Vernazza
-      run frequently and take about 4 minutes, making a one-way hike easy.
+    a: Yes, that's how most people do it. Trains between Monterosso and Vernazza run frequently and take about 4 minutes, making a one-way hike easy.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-01'

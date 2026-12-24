@@ -1,10 +1,6 @@
 ---
 title: 'Katong Park: Travel Guide (4.1★)'
-description: >-
-  Katong Park is a small, leafy neighborhood park on Fort Road in Katong, open
-  24 hours, built around the last visible remnant of old Fort Tomahawk and a
-  quiet stretch of park connector. 4.1★ (291 reviews) — what visitors say,
-  hours, and tips.
+description: Katong Park is a small, leafy neighborhood park on Fort Road in Katong, open 24 hours, built around the last visible remnant of old Fort Tomahawk and a quiet stretch of park connector. 4.1★ (291 reviews). What visitors say, hours, and tips.
 country: Singapore
 region: Katong
 category: hidden-gem

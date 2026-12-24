@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: rome-saint-peter-s-basilica
-srcHash: '94b03db2be70'
+srcHash: 'e3db761d77fa'
 title: 'Basílica de San Pedro: guía de viaje de Roma (4.8★)'
-description: Ve justo a las 7 de la mañana cuando abren las puertas, o después de las 17:00 — la basílica mantiene el mismo horario de 7:00 a 19:10 todos los días, y la avalancha de grupos turísticos se dispara rápido entre las 10:00 y las 14:00 los fines de semana. 4.8★ (185,844 reseñas) — lo que dicen los visitantes, horarios y consejos.
-quickAnswer: Ve justo a las 7 de la mañana cuando abren las puertas, o después de las 17:00 — la basílica mantiene el mismo horario de 7:00 a 19:10 todos los días, y la avalancha de grupos turísticos se dispara rápido entre las 10:00 y las 14:00 los fines de semana. La entrada a la iglesia en sí es gratuita, el control de seguridad es el verdadero cuello de botella, y deberías reservar entre 1.5 y 2 horas solo para la basílica (más si subes a la cúpula).
+description: Ve justo a las 7 de la mañana cuando abren las puertas, o después de las 17:00. La basílica mantiene el mismo horario de 7:00 a 19:10 todos los días, y la avalancha de grupos turísticos se dispara rápido entre las 10:00 y las 14:00 los fines de semana. 4.8★ (185,844 reseñas). Lo que dicen los visitantes, horarios y consejos.
+quickAnswer: Ve justo a las 7 de la mañana cuando abren las puertas, o después de las 17:00. La basílica mantiene el mismo horario de 7:00 a 19:10 todos los días, y la avalancha de grupos turísticos se dispara rápido entre las 10:00 y las 14:00 los fines de semana. La entrada a la iglesia en sí es gratuita, el control de seguridad es el verdadero cuello de botella, y deberías reservar entre 1.5 y 2 horas solo para la basílica (más si subes a la cúpula).
 faq:
   - q: ¿Cuánto cuesta entrar a la Basílica de San Pedro?
-    a: La entrada a la basílica en sí es gratuita. La subida a la cúpula y el acceso a los Museos Vaticanos/Capilla Sixtina son entradas de pago independientes — confirma los precios actuales en el sitio web oficial del Vaticano antes de ir, ya que cambian periódicamente.
+    a: La entrada a la basílica en sí es gratuita. La subida a la cúpula y el acceso a los Museos Vaticanos/Capilla Sixtina son entradas de pago independientes. Confirma los precios actuales en el sitio web oficial del Vaticano antes de ir, ya que cambian periódicamente.
   - q: ¿Cuál es el momento más tranquilo para visitarla?
     a: Justo a la apertura, a las 7 de la mañana, cualquier día de la semana suele ser lo más tranquilo. Evita el horario de 10:00 a 14:00 los fines de semana, cuando el tráfico peatonal alcanza su punto máximo con grupos turísticos y visitantes de un día.
   - q: ¿Cómo llego a la Basílica de San Pedro en transporte público?
@@ -32,11 +32,11 @@ A un lado, protegida por un cristal antibalas desde 1972, está la Pietà de Mig
 
 La basílica se encuentra en Piazza San Pietro, 00120 Ciudad del Vaticano, en la orilla oeste del Tíber. La forma más fácil de llegar es tomar la Línea A del metro hasta Ottaviano–San Pietro, y luego caminar 10 minutos por Via Ottaviano hacia la columnata. La estación Cipro, en la misma línea, también funciona, un poco más lejos pero con menos aglomeración en las salidas.
 
-Varias líneas de autobús (40, 64, 62) paran cerca de la plaza, aunque la línea 64 es conocida por los carteristas — mantén las bolsas cerradas y frente a ti.
+Varias líneas de autobús (40, 64, 62) paran cerca de la plaza, aunque la línea 64 es conocida por los carteristas. Mantén las bolsas cerradas y frente a ti.
 
 ## Qué ver por dentro
 
-Una vez que pasas el control de seguridad, el volumen de la nave se apodera de la escena — 187 metros de largo, con incrustaciones de mármol en el suelo que marcan cómo encajarían otras catedrales famosas si se colocaran una tras otra en su interior. Dirígete primero hacia la Pietà, justo a la derecha nada más entrar, y luego avanza hacia el crucero para ver el baldaquino de Bernini y la estatua de bronce de San Pedro, cuyo pie ha quedado pulido por siglos de peregrinos que lo tocan.
+Una vez que pasas el control de seguridad, el volumen de la nave se apodera de la escena: 187 metros de largo, con incrustaciones de mármol en el suelo que marcan cómo encajarían otras catedrales famosas si se colocaran una tras otra en su interior. Dirígete primero hacia la Pietà, justo a la derecha nada más entrar, y luego avanza hacia el crucero para ver el baldaquino de Bernini y la estatua de bronce de San Pedro, cuyo pie ha quedado pulido por siglos de peregrinos que lo tocan.
 
 La subida a la cúpula (unos 320 escalones si prescindes del ascensor, más si no lo haces) recompensa con una vista sobre los tejados de Roma que vale la pena a pesar de la angosta escalera de caracol cerca de la cima. Abajo, las Grutas Vaticanas albergan las tumbas de antiguos papas, incluido Juan Pablo II.
 
@@ -50,4 +50,4 @@ Si solo puedes elegir un momento, llegar a las 7 de la mañana entre semana te p
 
 La entrada a la basílica es gratuita, y no existe un sistema de reserva anticipada para la iglesia en sí, así que la fila funciona realmente por orden de llegada — presentarte antes de las 7 de la mañana, o después de las 17:00, reduce drásticamente tu espera en comparación con el mediodía. El control de seguridad (detectores de metales, revisión de bolsos) es la parte lenta, no la venta de entradas, así que viaja ligero.
 
-El código de vestimenta se aplica en la puerta: hombros y rodillas cubiertos para todos, sin excepciones, sin importar cuán lejos hayas viajado. La subida a la cúpula y los Museos Vaticanos/Capilla Sixtina requieren entradas separadas de la basílica en sí — no supongas que una incluye la otra. El error que cometen la mayoría de los visitantes es tratar la Plaza de San Pedro y la basílica como una simple parada fotográfica de 20 minutos; date al menos una hora y media de verdad, más si subes a la cúpula, y resiste la tentación de saltarte las Grutas solo porque no se ven desde la planta principal.
+El código de vestimenta se aplica en la puerta: hombros y rodillas cubiertos para todos, sin excepciones, sin importar cuán lejos hayas viajado. La subida a la cúpula y los Museos Vaticanos/Capilla Sixtina requieren entradas separadas de la basílica en sí. No supongas que una incluye la otra. El error que cometen la mayoría de los visitantes es tratar la Plaza de San Pedro y la basílica como una simple parada fotográfica de 20 minutos; date al menos una hora y media de verdad, más si subes a la cúpula, y resiste la tentación de saltarte las Grutas solo porque no se ven desde la planta principal.

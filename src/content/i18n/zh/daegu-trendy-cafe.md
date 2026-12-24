@@ -1,10 +1,10 @@
 ---
 lang: zh
 slug: daegu-trendy-cafe
-srcHash: '88138970a1c1'
+srcHash: 'a1861df39334'
 title: 大邱潮流咖啡馆指南
 description: 想找大邱最潮的咖啡馆，可以去中央路站（Jungangno Station，1号线）附近的东城路（Dongseong-ro）／金光石路（Kim Kwang-seok Street）一带，或是更为清静的笔巷文化街（Bongsan Culture Street）；若想体验真正的“咖啡街”氛围，则要去寿城池（Suseongmot / Suseong Lake）沿岸的寿城路咖啡街（Suseong-ro Cafe Street）。
-quickAnswer: 想找大邱最潮的咖啡馆，可以去中央路站（Jungangno Station，1号线）附近的东城路（Dongseong-ro）／金光石路（Kim Kwang-seok Street）一带，或是更为清静的笔巷文化街（Bongsan Culture Street）；若想体验真正的“咖啡街”氛围，则要去寿城池（Suseongmot / Suseong Lake）沿岸的寿城路咖啡街（Suseong-ro Cafe Street）。这里既有由韩屋改造的咖啡馆，也有工业风仓库烘焙坊，还有临湖露台——建议安排2-3小时，把喝咖啡和散步结合起来逛一圈。最好选在平日上午或傍晚前往，以避开周末人潮，尤其是寿城池一带。
+quickAnswer: 想找大邱最潮的咖啡馆，可以去中央路站（Jungangno Station，1号线）附近的东城路（Dongseong-ro）／金光石路（Kim Kwang-seok Street）一带，或是更为清静的笔巷文化街（Bongsan Culture Street）；若想体验真正的“咖啡街”氛围，则要去寿城池（Suseongmot / Suseong Lake）沿岸的寿城路咖啡街（Suseong-ro Cafe Street）。这里既有由韩屋改造的咖啡馆，也有工业风仓库烘焙坊，还有临湖露台。建议安排2-3小时，把喝咖啡和散步结合起来逛一圈。最好选在平日上午或傍晚前往，以避开周末人潮，尤其是寿城池一带。
 faq:
   - q: 去大邱潮流咖啡馆，最方便的地铁站是哪个？
     a: 若要去东城路／笔巷文化街一带，可搭乘1号线在中央路站（Jungangno Station，2号或4号出口）下车；若想去寿城池咖啡街，可搭乘3号线到寿城市场站（Suseong Market Station），或搭乘2号线到寿城站（Suseong Station）。
@@ -20,14 +20,14 @@ faq:
 
 ## 大邱咖啡馆文化为何与众不同
 
-大邱不像首尔或釜山那样备受国际瞩目，但它悄悄发展出了韩国最有意思的咖啡馆文化之一。一方面，这座城市有着深厚的咖啡烘焙传统，常被认为是精品咖啡烘焙的重镇；另一方面，年轻创业者们把老韩屋、仓库和民宅改造成了极具设计感的咖啡馆，而非连锁品牌门店。因此，这里的咖啡馆氛围比首尔那些以Instagram打卡为主的咖啡馆更具本地气息、更少商业化，同时依然拥有精致的室内设计和精心制作的饮品甜点——这正是韩国"潮流"咖啡馆文化的标志。
+大邱不像首尔或釜山那样备受国际瞩目，但它悄悄发展出了韩国最有意思的咖啡馆文化之一。一方面，这座城市有着深厚的咖啡烘焙传统，常被认为是精品咖啡烘焙的重镇；另一方面，年轻创业者们把老韩屋、仓库和民宅改造成了极具设计感的咖啡馆，而非连锁品牌门店。因此，这里的咖啡馆氛围比首尔那些以Instagram打卡为主的咖啡馆更具本地气息、更少商业化，同时依然拥有精致的室内设计和精心制作的饮品甜点。这正是韩国"潮流"咖啡馆文化的标志。
 
 ## 交通指南
 
 两个核心区域都可以轻松乘坐地铁到达：
 
 - **市中心／东城路（Dongseong-ro）一带**：乘坐大邱地铁1号线到**中央路站（Jungangno Station）**，从2号或4号出口出站。从这里步行即可抵达东城路购物街、金光石路（Kim Kwang-seok Street，一条为纪念已故歌手而建、布满壁画的小巷），以及笔巷文化街（Bongsan Culture Street）——一个画廊与古董店云集的街区，近年来陆续开出了不少设在改造后的韩屋和低层砖楼里的极简风咖啡馆。
-- **寿城路咖啡街（Suseong-ro Cafe Street）**：乘坐3号线到**寿城市场站（Suseong Market Station）**，或乘坐2号线到**寿城站（Suseong Station）**，然后步行前往**寿城池（Suseongmot / Suseong Lake）**。环绕湖泊的这条路，常被称作寿城路或寿城池咖啡街，沿途分布着多层咖啡馆，设有临湖露台和落地窗——这里是大邱本地人周末喝咖啡、散步的热门去处。
+- **寿城路咖啡街（Suseong-ro Cafe Street）**：乘坐3号线到**寿城市场站（Suseong Market Station）**，或乘坐2号线到**寿城站（Suseong Station）**，然后步行前往**寿城池（Suseongmot / Suseong Lake）**。环绕湖泊的这条路，常被称作寿城路或寿城池咖啡街，沿途分布着多层咖啡馆，设有临湖露台和落地窗。这里是大邱本地人周末喝咖啡、散步的热门去处。
 
 这两个区域也可以搭乘市内公交前往，但对不熟悉当地路线的游客来说，地铁会更方便可靠。
 

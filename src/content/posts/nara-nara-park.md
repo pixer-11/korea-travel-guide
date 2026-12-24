@@ -84,29 +84,15 @@ quickAnswer: >-
   Station or about 20 minutes from JR Nara Station.
 faq:
   - q: How do I get to Nara Park?
-    a: >-
-      Walk about 5 minutes east from Kintetsu Nara Station, or about 20 minutes
-      from JR Nara Station (buses also run along the main park routes). From
-      Kyoto or Osaka, it's roughly 40-50 minutes by train.
+    a: Walk about 5 minutes east from Kintetsu Nara Station, or about 20 minutes from JR Nara Station (buses also run along the main park routes). From Kyoto or Osaka, it's roughly 40-50 minutes by train.
   - q: Is Nara Park free to enter?
-    a: >-
-      Yes, the park itself is free and open at all hours. Individual sites
-      inside it, like Todai-ji's Great Buddha Hall and the Nara National Museum,
-      charge separate admission.
+    a: Yes, the park itself is free and open at all hours. Individual sites inside it, like Todai-ji's Great Buddha Hall and the Nara National Museum, charge separate admission.
   - q: How long should I spend there?
-    a: >-
-      A half day covers the deer areas and Todai-ji; a full day lets you add
-      Kasuga Taisha, Kofuku-ji, the National Museum, and a walk through nearby
-      Naramachi.
+    a: A half day covers the deer areas and Todai-ji; a full day lets you add Kasuga Taisha, Kofuku-ji, the National Museum, and a walk through nearby Naramachi.
   - q: Are the deer safe to approach?
-    a: >-
-      Generally yes — they're accustomed to people and will bow for crackers —
-      but they can nip, push, or headbutt if you're holding food and hesitate,
-      so hand crackers over promptly and keep other food out of sight.
+    a: Generally yes (they're accustomed to people and will bow for crackers), but they can nip, push, or headbutt if you're holding food and hesitate, so hand crackers over promptly and keep other food out of sight.
   - q: When is the best time to visit?
-    a: >-
-      Early morning for fewer crowds; November for autumn foliage around
-      Todai-ji and Kasuga Taisha; late March-early April for cherry blossoms.
+    a: Early morning for fewer crowds; November for autumn foliage around Todai-ji and Kasuga Taisha; late March-early April for cherry blossoms.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-21'

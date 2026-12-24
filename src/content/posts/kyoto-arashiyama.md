@@ -1,10 +1,6 @@
 ---
 title: 'Arashiyama: Kyoto Travel Guide (4.5★)'
-description: >-
-  Arashiyama is Kyoto's riverside district in western Ukyo Ward, known for the
-  Sagano bamboo grove, Tenryu-ji temple, Togetsukyo Bridge and the wild macaques
-  of Iwatayama Monkey Park. 4.5★ (7,771 reviews) — what visitors say, hours, and
-  tips.
+description: Arashiyama is Kyoto's riverside district in western Ukyo Ward, known for the Sagano bamboo grove, Tenryu-ji temple, Togetsukyo Bridge and the wild macaques of Iwatayama Monkey Park. 4.5★ (7,771 reviews). What visitors say, hours, and tips.
 country: Japan
 region: Kyoto
 category: attraction

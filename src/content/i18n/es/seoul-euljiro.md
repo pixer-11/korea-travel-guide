@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: seoul-euljiro
-srcHash: '030f250e7ad4'
+srcHash: 'd0bbca2e7280'
 title: Euljiro en Seúl
 description: Euljiro (을지로) es el antiguo barrio de imprentas y ferreterías del centro de Seúl, ahora famoso por sus bares y cafés retro "newtro" escondidos sobre talleres metalúrgicos.
 quickAnswer: Euljiro (을지로) es el antiguo barrio de imprentas y ferreterías del centro de Seúl, ahora famoso por sus bares y cafés retro "newtro" escondidos sobre talleres metalúrgicos. Instálate cerca de la estación Euljiro 3-ga (líneas 2 y 3) o de la estación Euljiro 4-ga (líneas 2 y 5), recorre los estrechos callejones detrás de la calle principal, y ve a primera hora de la tarde-noche, cuando los talleres están cerrando y los letreros de los bares empiezan a encenderse.
@@ -28,9 +28,9 @@ Los locales llaman a este fenómeno "newtro" (new + retro): una escalera de ceme
 
 El barrio se extiende a lo largo de Euljiro-ro, aproximadamente entre Euljiro 1-ga y Euljiro 4-ga. Los accesos de metro más útiles son:
 
-- **Estación Euljiro 3-ga** (líneas 2 y 3) — las salidas 3, 4 y 8 te dejan más cerca de la zona con más concentración de bares y callejones de talleres, incluida el área que los locales apodan "Hip-jiro".
-- **Estación Euljiro 4-ga** (líneas 2 y 5) — ideal para llegar a los mercados de herramientas y ferretería, y a las calles de imprentas más al este.
-- **Estación Eulji-ro 1-ga** (línea 2) — más cerca de la entrada de Euljiro que da hacia Myeongdong y City Hall, útil si combinas la visita con esas zonas.
+- **Estación Euljiro 3-ga** (líneas 2 y 3): las salidas 3, 4 y 8 te dejan más cerca de la zona con más concentración de bares y callejones de talleres, incluida el área que los locales apodan "Hip-jiro".
+- **Estación Euljiro 4-ga** (líneas 2 y 5): ideal para llegar a los mercados de herramientas y ferretería, y a las calles de imprentas más al este.
+- **Estación Eulji-ro 1-ga** (línea 2): más cerca de la entrada de Euljiro que da hacia Myeongdong y City Hall, útil si combinas la visita con esas zonas.
 
 Como lo más interesante de Euljiro está en los estrechos callejones laterales que salen de la calle principal, conviene marcar en el mapa la salida del metro en lugar de una dirección específica, y luego caminar buscando escaleras con letreros pintados a mano.
 

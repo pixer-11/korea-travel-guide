@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: london-word-on-the-water-the-london-bookbarge
-srcHash: '6ae7cdaf4128'
+srcHash: '0039ffa9fed9'
 title: 'Word On The Water - The London Bookbarge: guía de viaje'
 description: Word On The Water - The London Bookbarge es una librería instalada en una barcaza amarrada junto al camino de sirga del Regent's Canal, en King's Cross (London N1C), cerca de Granary Square y a pocos minutos a pie de la estación King's Cross St Pancras. Con una valoración de 4.8★ (1,606 reseñas), reunimos aquí opiniones de visitantes, horarios y consejos.
 quickAnswer: Word On The Water - The London Bookbarge es una librería instalada en una barcaza amarrada junto al camino de sirga del Regent's Canal, en King's Cross (London N1C), cerca de Granary Square y a pocos minutos a pie de la estación King's Cross St Pancras. Actualmente abre todos los días de la semana en horario de 12pm–7pm, así que conviene reservarle una tarde. Calcule entre 30 y 45 minutos para curiosear entre los libros y después siga paseando junto al canal.

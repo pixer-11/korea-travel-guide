@@ -1,9 +1,6 @@
 ---
 title: 'Chinatown Street Market: Travel Guide (4.4★)'
-description: >-
-  Chinatown Street Market runs along Smith Street and the surrounding shophouse
-  lanes in Singapore's Chinatown, open daily 9am–10pm. 4.4★ (2,649 reviews) —
-  what visitors say, hours, and tips.
+description: Chinatown Street Market runs along Smith Street and the surrounding shophouse lanes in Singapore's Chinatown, open daily 9am–10pm. 4.4★ (2,649 reviews). What visitors say, hours, and tips.
 country: Singapore
 region: Chinatown
 category: hidden-gem

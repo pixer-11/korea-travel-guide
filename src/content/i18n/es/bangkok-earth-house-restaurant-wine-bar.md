@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: bangkok-earth-house-restaurant-wine-bar
-srcHash: 'dc89e5ea0c7a'
+srcHash: 'ef28b8f9b89e'
 title: 'Earth House | Restaurante | Bar de Vinos: Dónde Comer en Bangkok'
-description: Earth House es un restaurante y bar de vinos centrado en cocina vegetal, escondido en Soi Sukhumvit 53, en Watthana, a poca distancia del BTS Thong Lo. 4.8★ (459 reseñas) — lo que dicen los visitantes, horarios y consejos.
+description: Earth House es un restaurante y bar de vinos centrado en cocina vegetal, escondido en Soi Sukhumvit 53, en Watthana, a poca distancia del BTS Thong Lo. 4.8★ (459 reseñas). Lo que dicen los visitantes, horarios y consejos.
 quickAnswer: Earth House es un restaurante y bar de vinos centrado en cocina vegetal, escondido en Soi Sukhumvit 53, en Watthana, a poca distancia del BTS Thong Lo. Ve una mañana de fin de semana para el menú de brunch, antes del tramo concurrido que va del mediodía al cierre, o entre semana después del pico de 8–9pm; la previsión no marca ninguna franja tranquila. Cierra los lunes, y entre semana el servicio no empieza hasta las 1:30pm.
 faq:
   - q: ¿Cómo llego a Earth House desde el BTS?
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuál es el momento más tranquilo para visitar?
     a: Los fines de semana, la previsión no marca ninguna franja tranquila, así que ve por la mañana, antes del mediodía. El tramo más concurrido es desde el mediodía hasta el cierre los sábados y domingos, así que evita llegar sin avisar cerca de la hora del almuerzo.
   - q: ¿Earth House es bueno para vegetarianos y veganos?
-    a: Sí — está construido alrededor de la cocina a base de plantas, con bowls de granos, panes planos horneados a la leña y un menú centrado en vinos pensado para vegetarianos y veganos, no como algo secundario.
+    a: Sí, está construido alrededor de la cocina a base de plantas, con bowls de granos, panes planos horneados a la leña y un menú centrado en vinos pensado para vegetarianos y veganos, no como algo secundario.
   - q: ¿Cuánto debería esperar gastar?
     a: Es de rango medio para Bangkok — más caro que una comida de puesto de comida callejera, pero razonable para un bar de vinos con cocina completa. Planea pedir dos o tres platos para compartir más vino.
 ---

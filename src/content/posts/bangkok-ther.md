@@ -1,6 +1,6 @@
 ---
 title: 'ÆTHER: Bangkok Travel Guide'
-description: 'ÆTHER in Bangkok, Thailand — a new/trending spot: what it is, where it is, and how to visit.'
+description: ÆTHER is a rooftop cocktail bar on the 44th floor of Dusit Central Park, the new mixed-use tower on Silom/Rama IV where the old Dusit Thani used to stand.
 country: Thailand
 region: Bangkok
 category: trendy

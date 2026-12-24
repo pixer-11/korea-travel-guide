@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: singapore-bop-bartenders-of-pony
-srcHash: 'a5e0b1c0c79e'
+srcHash: '4a7e1d0609d1'
 title: 'BOP (Bartenders of Pony): Guía de viaje de Singapur'
-description: 'BOP (Bartenders of Pony) en Singapur, Singapur — un lugar nuevo y de moda: qué es, dónde está y cómo visitarlo.'
+description: BOP (Bartenders of Pony) es un bar de cócteles y comida al estilo coreano creado por el equipo detrás de Jigger & Pony y el bartender Uno Jang, instalado en una shophouse reconvertida en las concurridas calles traseras de bares de Tanjong Pagar.
 quickAnswer: BOP (Bartenders of Pony) es un bar de cócteles y comida al estilo coreano creado por el equipo detrás de Jigger & Pony y el bartender Uno Jang, instalado en una shophouse reconvertida en las concurridas calles traseras de bares de Tanjong Pagar. Abrió el 31 de enero de 2026, y se divide entre una animada barra delantera y unas salas de estar más tranquilas en la parte de atrás, pensadas para beber y comer en grupo al estilo coreano. Es un lugar recién inaugurado que está ganando popularidad rápidamente, así que reserva con antelación y confirma el horario actual antes de ir.
 faq:
   - q: ¿Cómo se llega a BOP?

@@ -1,10 +1,6 @@
 ---
 title: 'Kerala Folklore Museum: Kochi Travel Guide (4.3★)'
-description: >-
-  Kerala Folklore Museum in Thevara, Kochi, is a privately built three-storey
-  museum assembled from salvaged temple and palace woodwork, packed with
-  antiques, masks and folk art. 4.3★ (12,509 reviews) — what visitors say,
-  hours, and tips.
+description: Kerala Folklore Museum in Thevara, Kochi, is a privately built three-storey museum assembled from salvaged temple and palace woodwork, packed with antiques, masks and folk art. 4.3★ (12,509 reviews). What visitors say, hours, and tips.
 country: India
 region: Kochi
 category: attraction

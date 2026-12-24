@@ -73,30 +73,15 @@ quickAnswer: >-
   hours before visiting since roasters occasionally close for roasting days.
 faq:
   - q: How do I get to CHAMI from central Nara?
-    a: >-
-      Walk about 15-20 minutes from Kintetsu Nara Station through the Naramachi
-      old town, or use Yanagi-Chaya Station on the Kintetsu line, which sits a
-      bit closer to the address at 6-2 Tsunofurishinyachō.
+    a: Walk about 15-20 minutes from Kintetsu Nara Station through the Naramachi old town, or use Yanagi-Chaya Station on the Kintetsu line, which sits a bit closer to the address at 6-2 Tsunofurishinyachō.
   - q: How much time should I budget for a visit?
-    a: >-
-      Around 30-45 minutes if you're sitting down for a pour-over and chatting
-      about bean origins; 10-15 minutes if you're grabbing an espresso to go or
-      just buying roasted beans.
+    a: Around 30-45 minutes if you're sitting down for a pour-over and chatting about bean origins; 10-15 minutes if you're grabbing an espresso to go or just buying roasted beans.
   - q: Is CHAMI easy to combine with temple sightseeing?
-    a: >-
-      Yes — it's within a 20-30 minute walk of Nara Park, Todai-ji, and Kasuga
-      Taisha, so it works well as a coffee break before or after a temple loop.
+    a: Yes, it's within a 20-30 minute walk of Nara Park, Todai-ji, and Kasuga Taisha, so it works well as a coffee break before or after a temple loop.
   - q: What's the best time to visit to avoid crowds?
-    a: >-
-      Weekday mornings, ideally right after opening. Weekends and the cherry
-      blossom (late March-early April) and autumn foliage (November) seasons
-      bring the heaviest crowds to nearby Nara Park, which spills into Naramachi
-      cafes.
+    a: Weekday mornings, ideally right after opening. Weekends and the cherry blossom (late March-early April) and autumn foliage (November) seasons bring the heaviest crowds to nearby Nara Park, which spills into Naramachi cafes.
   - q: Can I buy the coffee beans to take home?
-    a: >-
-      As a roaster, CHAMI typically sells bagged beans of its rotating
-      single-origin selection, making it a good spot to pick up a distinctive
-      souvenir — bring a bag or tote if you plan to buy some.
+    a: As a roaster, CHAMI typically sells bagged beans of its rotating single-origin selection, making it a good spot to pick up a distinctive souvenir. Bring a bag or tote if you plan to buy some.
 aiGenerated: true
 updatedDate: '2026-12-21'
 ---

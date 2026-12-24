@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bali-museum-pasifika-bali
-srcHash: '525f32c3d967'
+srcHash: 'ffd91aff7557'
 title: 'Museo Pasifika: Guía de viaje de Bali (4,6★)'
 description: 'El Museo Pasifika Bali se encuentra dentro del complejo turístico de Nusa Dua (zona BTDC/ITDC), en Benoa, South Kuta, y abre todos los días de 10:00 a 18:00. 4,6★ (859 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Museo Pasifika Bali se encuentra dentro del complejo turístico de Nusa Dua (zona BTDC/ITDC), en Benoa, South Kuta, y abre todos los días de 10:00 a 18:00. Los momentos de menor afluencia son los días laborables entre las 17:00 y las 18:00, o las mañanas de fin de semana entre las 10:00 y las 11:00; conviene evitar las tardes de fin de semana entre las 15:00 y las 17:00, cuando se llena. Conviene reservar entre 1,5 y 2 horas para recorrer sus 11 pabellones de arte asiático-pacífico.
@@ -42,7 +42,7 @@ Conviene tener en cuenta los patrones de afluencia:
 
 - **Menos concurrido entre semana:** de 17:00 a 18:00
 - **Menos concurrido en fin de semana:** de 10:00 a 11:00, justo a la apertura
-- **Más concurrido en fin de semana:** de 15:00 a 17:00 — conviene evitar esta franja si se busca disfrutar de las salas en soledad
+- **Más concurrido en fin de semana:** de 15:00 a 17:00. Conviene evitar esta franja si se busca disfrutar de las salas en soledad
 
 Como todavía es un lugar poco conocido en comparación con los beach clubs y templos de Bali, incluso sus horas de mayor afluencia resultan tranquilas para los estándares habituales de otros museos.
 

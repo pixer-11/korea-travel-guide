@@ -1,9 +1,6 @@
 ---
 title: 'Tophane Clock Tower: Bursa Travel Guide (4.7★)'
-description: >-
-  Tophane Clock Tower sits in Tophane Park on the edge of Bursa's old citadel, a
-  15-meter neoclassical tower rebuilt in 1905 that's free to visit any hour, day
-  or night. 4.7★ (27,128 reviews) — what visitors say, hours, and tips.
+description: Tophane Clock Tower sits in Tophane Park on the edge of Bursa's old citadel, a 15-meter neoclassical tower rebuilt in 1905 that's free to visit any hour, day or night. 4.7★ (27,128 reviews). What visitors say, hours, and tips.
 country: Turkey
 region: Bursa
 category: attraction
@@ -75,26 +72,15 @@ quickAnswer: >-
   sunset views over the Nilüfer Valley.
 faq:
   - q: Is there an entry fee for Tophane Clock Tower?
-    a: >-
-      No, it's a free public park and viewpoint with no ticket or gate — it's
-      open 24 hours every day.
+    a: No, it's a free public park and viewpoint with no ticket or gate. It's open 24 hours every day.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekdays between 7am and 10am, or weekends between 7am and 9am. Weekend
-      afternoons and evenings, roughly 11am to 11pm, get the busiest.
+    a: Weekdays between 7am and 10am, or weekends between 7am and 9am. Weekend afternoons and evenings, roughly 11am to 11pm, get the busiest.
   - q: How long should I plan to spend here?
-    a: >-
-      Most visitors spend 30–45 minutes, longer if you sit at one of the tea
-      gardens along the viewpoint or extend the visit to the nearby tombs of
-      Osman and Orhan Gazi.
+    a: Most visitors spend 30–45 minutes, longer if you sit at one of the tea gardens along the viewpoint or extend the visit to the nearby tombs of Osman and Orhan Gazi.
   - q: How do I get there without a car?
-    a: >-
-      Take the T1 Bursaray tram to Şehreküstü and walk up into the citadel, or
-      walk 10–15 minutes uphill from central Bursa near Heykel.
+    a: Take the T1 Bursaray tram to Şehreküstü and walk up into the citadel, or walk 10–15 minutes uphill from central Bursa near Heykel.
   - q: What else is nearby worth combining with this stop?
-    a: >-
-      The tombs of the first two Ottoman sultans are a two-minute walk, and Ulu
-      Cami plus the Koza Han bazaar are about 15–20 minutes downhill.
+    a: The tombs of the first two Ottoman sultans are a two-minute walk, and Ulu Cami plus the Koza Han bazaar are about 15–20 minutes downhill.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-29'

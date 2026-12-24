@@ -51,30 +51,15 @@ quickAnswer: >-
   thickest crowds.
 faq:
   - q: How long should I spend at Anping Old Street?
-    a: >-
-      Plan on 1.5–2 hours for the street and its alleys alone; budget a half-day
-      if you're combining it with Fort Zeelandia (Anping Old Fort), the Anping
-      Tree House, and Anping Matsu Temple, all within walking distance.
+    a: Plan on 1.5–2 hours for the street and its alleys alone; budget a half-day if you're combining it with Fort Zeelandia (Anping Old Fort), the Anping Tree House, and Anping Matsu Temple, all within walking distance.
   - q: How do I get to Anping Old Street from Tainan Railway Station?
-    a: >-
-      There's no direct rail link — take city bus route 2 or the Anping Taijiang
-      Culture Bus (route 88), or grab a taxi, which takes about 15–20 minutes
-      depending on traffic.
+    a: There's no direct rail link. Take city bus route 2 or the Anping Taijiang Culture Bus (route 88), or grab a taxi, which takes about 15–20 minutes depending on traffic.
   - q: When is Anping Old Street least crowded?
-    a: >-
-      Arrive before 10am on a weekday, or return in the evening after dinner
-      once day-trip tour groups have cleared out. Weekend afternoons are the
-      busiest and most cramped time to visit.
+    a: Arrive before 10am on a weekday, or return in the evening after dinner once day-trip tour groups have cleared out. Weekend afternoons are the busiest and most cramped time to visit.
   - q: Do I need cash?
-    a: >-
-      Yes, mostly. Small food stalls typically expect cash, so carry small NT
-      dollar notes; larger shops are more likely to accept cards or mobile
-      payment.
+    a: Yes, mostly. Small food stalls typically expect cash, so carry small NT dollar notes; larger shops are more likely to accept cards or mobile payment.
   - q: What's nearby worth combining with a visit?
-    a: >-
-      Fort Zeelandia (Anping Old Fort), the banyan-root-covered Anping Tree
-      House, and Anping Matsu Temple are all a short walk away and pair
-      naturally with the Old Street.
+    a: Fort Zeelandia (Anping Old Fort), the banyan-root-covered Anping Tree House, and Anping Matsu Temple are all a short walk away and pair naturally with the Old Street.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-19'

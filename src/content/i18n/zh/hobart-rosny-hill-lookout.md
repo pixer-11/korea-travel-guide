@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: hobart-rosny-hill-lookout
-srcHash: 'f3c1a18822fc'
+srcHash: '850fd600570b'
 title: 罗斯尼山观景台：霍巴特旅行指南（4.5★）
 description: 罗斯尼山观景台（Rosny Hill Lookout）位于霍巴特东岸的罗斯尼（Rosny），是一处可免费随意游览的山顶。从这里向西眺望，德文特河对岸的市区、塔斯曼大桥和kunanyi/惠灵顿山尽收眼底。评分4.5★（1,091条评价），本文汇总游客评价、开放时间和实用贴士。
 quickAnswer: 罗斯尼山观景台（Rosny Hill Lookout）位于霍巴特东岸的罗斯尼（Rosny），是一处可免费随意游览的山顶。站在山上向西望去，德文特河对岸的市区、塔斯曼大桥和kunanyi/惠灵顿山一览无余。Google目前显示这里24小时开放。工作日上午7点–8点、周末上午7点–11点通常人最少；周末从上午11点到晚上11点一般比较热闹。

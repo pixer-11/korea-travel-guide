@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: jordan-sky-corridor-sightseeing-deck
-srcHash: 'f1a662b2c2ca'
+srcHash: 'c1bbefea6663'
 title: 'Sky Corridor & Sightseeing Deck: guía de viaje de Jordan (4.5★)'
 description: 'En lo alto de la terminal ferroviaria de Austin Road West, en Kowloon Oeste y del lado de Jordan en la península, el Sky Corridor & Sightseeing Deck se asoma al puerto Victoria. Valoración de 4.5★ (101 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En lo alto de la terminal ferroviaria de Austin Road West, en Kowloon Oeste y del lado de Jordan en la península, el Sky Corridor & Sightseeing Deck se asoma al puerto Victoria (Victoria Harbour). Los momentos más tranquilos son entre las 7am y las 8am entre semana y, los fines de semana, de 9am–10am y de 3pm–5pm. Actualmente abre de 7am–10pm.

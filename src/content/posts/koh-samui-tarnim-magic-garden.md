@@ -73,29 +73,15 @@ quickAnswer: >-
   off Route 4169.
 faq:
   - q: How do I get to Tarnim Magic Garden without a rental scooter?
-    a: >-
-      Book a taxi or ask your hotel to arrange a driver; there's no dedicated
-      tourist bus route, and the final approach road is steep enough that many
-      visitors prefer being driven.
+    a: Book a taxi or ask your hotel to arrange a driver; there's no dedicated tourist bus route, and the final approach road is steep enough that many visitors prefer being driven.
   - q: How much time should I budget?
-    a: >-
-      45 minutes to 1.5 hours is typical — enough to walk the statue paths and
-      take photos without rushing, but it isn't a full-day attraction on its
-      own.
+    a: 45 minutes to 1.5 hours is typical. Enough to walk the statue paths and take photos without rushing, but it isn't a full-day attraction on its own.
   - q: Is there an entrance fee?
-    a: >-
-      Yes, there's usually a small admission charge collected at the site, but
-      exact prices can change, so confirm current rates locally or with your
-      accommodation before visiting.
+    a: Yes, there's usually a small admission charge collected at the site, but exact prices can change, so confirm current rates locally or with your accommodation before visiting.
   - q: What should I wear?
-    a: >-
-      Modest clothing covering shoulders and knees is appropriate given the
-      Buddhist statuary, and shoes with grip help on the stone paths, especially
-      if it's rained recently.
+    a: Modest clothing covering shoulders and knees is appropriate given the Buddhist statuary, and shoes with grip help on the stone paths, especially if it's rained recently.
   - q: Can I combine it with other attractions nearby?
-    a: >-
-      Yes — the Na Mueang Waterfalls (Na Mueang 1 and 2) are close by in the
-      same Na Mueang area and pair well as a half-day inland loop.
+    a: Yes, the Na Mueang Waterfalls (Na Mueang 1 and 2) are close by in the same Na Mueang area and pair well as a half-day inland loop.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-11'

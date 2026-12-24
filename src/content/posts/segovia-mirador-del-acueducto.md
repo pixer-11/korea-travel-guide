@@ -1,6 +1,6 @@
 ---
 title: "Mirador del Acueducto: Segovia Travel Guide (4.8★)"
-description: "Mirador del Acueducto is a small viewpoint on Calle San Juan in Segovia's old town. 4.8★ (232 reviews) — what visitors say, hours, and tips."
+description: Mirador del Acueducto is a small viewpoint on Calle San Juan in Segovia's old town. 4.8★ (232 reviews). What visitors say, hours, and tips.
 country: "Spain"
 region: "Segovia"
 category: "attraction"

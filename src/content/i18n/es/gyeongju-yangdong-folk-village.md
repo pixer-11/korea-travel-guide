@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: gyeongju-yangdong-folk-village
-srcHash: 'feb44f5d7d97'
+srcHash: 'b0aed2087538'
 title: 'Aldea Folclórica de Yangdong: Guía de Viaje de Gyeongju (4.1★)'
 description: 'La Aldea Folclórica de Yangdong es una aldea de clanes de 500 años de antigüedad, aún habitada, situada a unos 16 km al noreste de Gyeongju, abierta todos los días de 9am a 5pm. 4.1★ (3.314 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: 'La Aldea Folclórica de Yangdong es una aldea de clanes de 500 años de antigüedad, aún habitada, situada a unos 16 km al noreste de Gyeongju, abierta todos los días de 9am a 5pm. Calcula entre 2 y 3 horas para recorrer los senderos de la cresta entre las casas de campo con techo de paja y las mansiones yangban de tejas. Si puedes, ve un día de semana por la mañana: los autobuses turísticos suelen llegar a partir de primera hora de la tarde.'
@@ -40,10 +40,10 @@ La aldea sube por una loma baja con forma del carácter chino para "montaña" o 
 
 Estructuras clave que buscar:
 
-- **Gwangajeong** — una casa de estilo pabellón con una vista imponente de la colina, uno de los edificios más antiguos y fotografiados de la aldea
-- **Hyangdan** — una residencia de tejas bien conservada con un enrejado de madera distintivo
-- **Seobaekdang** — el lugar de nacimiento de un famoso erudito confuciano de la era Joseon, Yi Eon-jeok
-- **Numerosas casas de techo de paja** — aún techadas a mano, aún habitadas
+- **Gwangajeong**: una casa de estilo pabellón con una vista imponente de la colina, uno de los edificios más antiguos y fotografiados de la aldea
+- **Hyangdan**: una residencia de tejas bien conservada con un enrejado de madera distintivo
+- **Seobaekdang**: el lugar de nacimiento de un famoso erudito confuciano de la era Joseon, Yi Eon-jeok
+- **Numerosas casas de techo de paja**: aún techadas a mano, aún habitadas
 
 Los caminos son de tierra y gravilla sin pavimentar, con pendientes en algunos tramos, así que usa calzado que no te importe ensuciar. No hay una única "calle principal": se recorre una red de senderos entre los recintos, la mayoría de los cuales son viviendas privadas que se observan desde fuera en lugar de entrar en ellas.
 
@@ -61,7 +61,7 @@ Ve un día de semana por la mañana en lugar de un fin de semana: esta es una pa
 
 Algunas notas prácticas:
 
-- La entrada tiene una tarifa pequeña y separada en la puerta —lleva efectivo, ya que la aceptación de tarjetas en las taquillas rurales puede ser irregular.
+- La entrada tiene una tarifa pequeña y separada en la puerta. Lleva efectivo, ya que la aceptación de tarjetas en las taquillas rurales puede ser irregular.
 - A veces hay un carrito lanzadera que va desde la entrada hasta los principales miradores; pregunta en el centro de visitantes si recorrer todo el circuito a pie no es para ti.
 - Recuerda que aquí vive gente de verdad: mantente en los senderos marcados, no mires por las puertas abiertas y baja la voz cerca de las viviendas.
 - Vale la pena conocer el nombre de la aldea, 양동마을 (Yangdong-maeul), por si necesitas pedir indicaciones a conductores de autobús o de taxi.

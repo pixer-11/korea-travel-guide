@@ -1,7 +1,7 @@
 ---
 lang: ja
 slug: adelaide-adelaide-himeji-garden
-srcHash: '56543bf190b9'
+srcHash: 'c646e6061281'
 title: アデレード姫路庭園 旅行ガイド（4.7★）
 description: アデレード姫路庭園（Adelaide Himeji Garden）は、アデレード中心部の南端、サウス・テラスとグレン・オズモンド・ロードの角にある小さな日本庭園です。評価は4.7★（3,487件のレビュー）。訪れた人の声や開園時間、上手な回り方をまとめました。
 quickAnswer: アデレード姫路庭園（Adelaide Himeji Garden）は、アデレード中心部の南端、サウス・テラス（South Terrace）とグレン・オズモンド・ロード（Glen Osmond Road）の角にある小さな日本庭園です。開園時間は毎日午前8時から午後5時30分までです。週末は午前10時から午後5時まで混み合います。平日なら午前8時〜10時、週末なら午前8時〜9時に訪れるのがおすすめです。

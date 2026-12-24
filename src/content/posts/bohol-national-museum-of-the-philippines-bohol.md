@@ -1,9 +1,6 @@
 ---
 title: 'National Museum of the Philippines: Bohol Travel Guide'
-description: >-
-  The National Museum of the Philippines – Bohol occupies the old Capitol
-  building in Poblacion, Tagbilaran City, open daily 9am–6pm. 4.6★ (432 reviews)
-  — what visitors say, hours, and tips.
+description: The National Museum of the Philippines – Bohol occupies the old Capitol building in Poblacion, Tagbilaran City, open daily 9am–6pm. 4.6★ (432 reviews). What visitors say, hours, and tips.
 country: Philippines
 region: Bohol
 category: attraction
@@ -54,12 +51,7 @@ place:
 tags:
   - bohol
   - museum
-quickAnswer: >-
-  The National Museum of the Philippines – Bohol occupies the old Capitol
-  building in Poblacion, Tagbilaran City, open daily 9am–6pm. It's a compact,
-  well-curated stop covering Bohol's archaeology, ethnography and art — plan on
-  an hour or so. Weekends are calmest 9am–10am and 1pm–3pm, so avoid the 3–5pm
-  crush if you can.
+quickAnswer: The National Museum of the Philippines – Bohol occupies the old Capitol building in Poblacion, Tagbilaran City, open daily 9am–6pm. It's a compact, well-curated stop covering Bohol's archaeology, ethnography and art. Plan on an hour or so. Weekends are calmest 9am–10am and 1pm–3pm, so avoid the 3–5pm crush if you can.
 faq:
   - q: How much does it cost to enter?
     a: >-

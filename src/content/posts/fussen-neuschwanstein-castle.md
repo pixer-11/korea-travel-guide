@@ -1,9 +1,6 @@
 ---
 title: 'Neuschwanstein Castle: Füssen Travel Guide (4.6★)'
-description: >-
-  Neuschwanstein Castle sits on a crag above the village of Hohenschwangau in
-  Schwangau, about 10 minutes by bus from Füssen. 4.6★ (117,305 reviews) — what
-  visitors say, hours, and tips.
+description: Neuschwanstein Castle sits on a crag above the village of Hohenschwangau in Schwangau, about 10 minutes by bus from Füssen. 4.6★ (117,305 reviews). What visitors say, hours, and tips.
 country: Germany
 region: Füssen
 category: hidden-gem

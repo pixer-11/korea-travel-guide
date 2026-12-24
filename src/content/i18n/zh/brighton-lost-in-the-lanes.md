@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: brighton-lost-in-the-lanes
-srcHash: '20a8e669333e'
+srcHash: '557b9e7470b2'
 title: 布莱顿美食推荐：Lost in the Lanes（4.6★）
 description: Lost in the Lanes是一家风格简约、价位中等的咖啡馆，位于布莱顿巷区（The Lanes）的尼罗街（Nile Street），每天上午9点开门，供应健康的早餐、午餐和外带餐食。评分4.6★（1,342条评价），这里汇总了食客评价、营业时间和到访建议。
 quickAnswer: Lost in the Lanes是布莱顿巷区（The Lanes）尼罗街（Nile Street）上的一家咖啡馆，装修简约，价位中等，每天上午9点开门，供应健康的早餐、午餐和外带餐食。周四至周六营业到晚上11点。工作日想避开人流，最好在周四、周五晚上5点到6点之间前往。周末上午11点到晚上9点人多，建议9点一开门就去吃早餐。

@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: istanbul-naif-restaurant
-srcHash: 'b19f4693ef9c'
+srcHash: '41a1504505f5'
 title: 'Naif Restaurant: Guía de viaje de Estambul'
-description: 'Naif Restaurant en Estambul, Turquía — un lugar nuevo y de moda: qué es, dónde está y cómo visitarlo.'
-quickAnswer: Naif es un pequeño restaurante de autor en Karaköy, Estambul, construido en torno a ingredientes exclusivamente de origen turco — prueba el orzo de pulpo y el codillo de cordero sobre pasta de campesinos. Está a poca distancia a pie de la parada de tranvía de Karaköy (línea T1) y del puente de Gálata; al ser una apertura reciente y muy solicitada, conviene reservar con antelación y confirmar el horario actual antes de ir.
+description: Naif es un pequeño restaurante de autor en Karaköy, Estambul, construido en torno a ingredientes exclusivamente de origen turco. Prueba el orzo de pulpo y el codillo de cordero sobre pasta de campesinos.
+quickAnswer: Naif es un pequeño restaurante de autor en Karaköy, Estambul, construido en torno a ingredientes exclusivamente de origen turco. Prueba el orzo de pulpo y el codillo de cordero sobre pasta de campesinos. Está a poca distancia a pie de la parada de tranvía de Karaköy (línea T1) y del puente de Gálata; al ser una apertura reciente y muy solicitada, conviene reservar con antelación y confirmar el horario actual antes de ir.
 faq:
   - q: ¿Cómo se llega al Naif Restaurant?
     a: Toma el tranvía T1 hasta la parada de Karaköy, o llega en ferry a la terminal de Karaköy — ambas opciones te dejan a pocos minutos a pie del restaurante. El funicular de Tünel también conecta Karaköy con la calle İstiklal/Beyoğlu si quieres combinar la visita con más lugares de la ciudad.
@@ -42,7 +42,7 @@ Como Naif es una apertura reciente y muy comentada, y no una institución consol
 
 ## Qué esperar en la mesa
 
-Dado el tamaño del local y su enfoque en platos cuidados y centrados en el ingrediente, esto se plantea como un lugar para una comida sentada como es debido, no para un bocado rápido — reserva más tiempo del que dedicarías a un puesto de kebap. Se posiciona en la gama media-alta de la restauración en Estambul, en línea con otros locales de autor de Karaköy, aunque no conviene dar por fijos los precios concretos: los menús de los restaurantes recién abiertos cambian.
+Dado el tamaño del local y su enfoque en platos cuidados y centrados en el ingrediente, esto se plantea como un lugar para una comida sentada como es debido, no para un bocado rápido. Reserva más tiempo del que dedicarías a un puesto de kebap. Se posiciona en la gama media-alta de la restauración en Estambul, en línea con otros locales de autor de Karaköy, aunque no conviene dar por fijos los precios concretos: los menús de los restaurantes recién abiertos cambian.
 
 Ve con hambre suficiente para compartir un par de platos, ya que tanto el orzo de pulpo como el codillo de cordero se disfrutan más si se prueban junto a algo más ligero.
 
@@ -50,8 +50,8 @@ Ve con hambre suficiente para compartir un par de platos, ya que tanto el orzo d
 
 Los comensales de Estambul suelen cenar más tarde de lo que muchos visitantes occidentales esperan — una reserva a las 21:00 no es nada inusual, e ir temprano puede significar un comedor más tranquilo si prefieres conversar en lugar de alzar la voz por encima del bullicio. Como Naif es una cocina pequeña y recientemente de moda, considera la reserva casi imprescindible más que opcional; presentarse sin reserva un sábado por la noche es el error clásico del turista en la escena gastronómica actual de Karaköy.
 
-Las tarjetas se aceptan prácticamente en todas partes en esta zona de la ciudad, aunque todavía es costumbre llevar algo de efectivo para la propina — los locales suelen redondear la cuenta o dejar alrededor del 10%, más si el servicio fue realmente atento. Si quieres comer como quien vive aquí, combina la cena con un paseo previo por el malecón de Karaköy al atardecer, cuando los barcos de pesca y el llamado a la oración desde las mezquitas al otro lado del agua convierten el trayecto hasta el restaurante en parte de la experiencia, y no solo en un desplazamiento hasta la mesa.
+Las tarjetas se aceptan prácticamente en todas partes en esta zona de la ciudad, aunque todavía es costumbre llevar algo de efectivo para la propina. Los locales suelen redondear la cuenta o dejar alrededor del 10%, más si el servicio fue realmente atento. Si quieres comer como quien vive aquí, combina la cena con un paseo previo por el malecón de Karaköy al atardecer, cuando los barcos de pesca y el llamado a la oración desde las mezquitas al otro lado del agua convierten el trayecto hasta el restaurante en parte de la experiencia, y no solo en un desplazamiento hasta la mesa.
 
 ## Antes de ir
 
-Confirma directamente con el restaurante los días de apertura, el horario y la política de reservas cerca de la fecha de tu visita — los locales de moda y recién abiertos en Estambul pueden ajustar sus horarios y sistemas de reserva a medida que se asienta la demanda. Trata cualquier detalle de la carta que leas en otro sitio, incluido este, como una instantánea y no como una oferta fija.
+Confirma directamente con el restaurante los días de apertura, el horario y la política de reservas cerca de la fecha de tu visita. Los locales de moda y recién abiertos en Estambul pueden ajustar sus horarios y sistemas de reserva a medida que se asienta la demanda. Trata cualquier detalle de la carta que leas en otro sitio, incluido este, como una instantánea y no como una oferta fija.

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cairns-rusty-s-markets
-srcHash: '4dc3a486728f'
+srcHash: '1e4c511240a1'
 title: 'Rusty''s Markets: guía de viaje de Cairns (4.5★)'
 description: 'En Grafton Street, en pleno Cairns City, el mercado cubierto Rusty''s Markets abre los fines de semana desde 1975 con frutas tropicales, flores, ropa y regalos. 4.5★ (3,539 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En Grafton Street, en pleno Cairns City, se encuentra Rusty's Markets, un mercado cubierto de fin de semana que vende frutas tropicales, flores, ropa y regalos desde 1975. Actualmente abre viernes y sábados de 5am–4pm y domingos de 5am–3pm, mientras que de lunes a jueves permanece cerrado. Si madruga, encontrará la mejor fruta y el ambiente más fresco.

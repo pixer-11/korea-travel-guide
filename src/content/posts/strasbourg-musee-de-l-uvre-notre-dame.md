@@ -47,32 +47,15 @@ quickAnswer: >-
   cathedral and its astronomical clock next door.
 faq:
   - q: How do I get to the Musée de l'Œuvre-Notre-Dame?
-    a: >-
-      It's at 3 Place du Château, right behind Strasbourg Cathedral in the
-      Grande Île old town. Take tram A, C, or D to Langstross–Grand'Rue or
-      Broglie, then walk about 10 minutes, or walk roughly 20 minutes from the
-      train station.
+    a: It's at 3 Place du Château, right behind Strasbourg Cathedral in the Grande Île old town. Take tram A, C, or D to Langstross–Grand'Rue or Broglie, then walk about 10 minutes, or walk roughly 20 minutes from the train station.
   - q: How long should I spend there?
-    a: >-
-      Budget 90 minutes for the highlights — original cathedral sculpture and
-      the stained-glass rooms — or up to two hours if you want to read through
-      the history of Strasbourg's guilds and Revolution-era exhibits in detail.
+    a: Budget 90 minutes for the highlights (original cathedral sculpture and the stained-glass rooms) or up to two hours if you want to read through the history of Strasbourg's guilds and Revolution-era exhibits in detail.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekday mornings soon after opening are calmest, before cathedral tour
-      groups spread into the surrounding square. It's a genuinely
-      under-the-radar stop compared to the cathedral, so it rarely feels crowded
-      even in high season.
+    a: Weekday mornings soon after opening are calmest, before cathedral tour groups spread into the surrounding square. It's a genuinely under-the-radar stop compared to the cathedral, so it rarely feels crowded even in high season.
   - q: Is it worth visiting if I'm already seeing the cathedral?
-    a: >-
-      Yes — many of the cathedral's original medieval statues, removed for
-      preservation, are displayed here at eye level, and the stained glass
-      predates much of what's currently in the cathedral. Visiting beforehand
-      gives helpful context.
+    a: Yes, many of the cathedral's original medieval statues, removed for preservation, are displayed here at eye level, and the stained glass predates much of what's currently in the cathedral. Visiting beforehand gives helpful context.
   - q: Do I need to book tickets in advance?
-    a: >-
-      No advance booking is necessary; it doesn't draw the queues the cathedral
-      does, so you can typically buy tickets at the door and walk straight in.
+    a: No advance booking is necessary; it doesn't draw the queues the cathedral does, so you can typically buy tickets at the door and walk straight in.
 aiGenerated: true
 draft: false
 heroImage:

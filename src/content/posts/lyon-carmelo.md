@@ -65,33 +65,15 @@ quickAnswer: >-
   afternoons and evenings.
 faq:
   - q: Do I need a reservation at Carmelo?
-    a: >-
-      It's highly recommended, especially for dinner and any weekend slot — the
-      restaurant runs busy through both its lunch and dinner service, and
-      walk-ins may face a wait, particularly from midday onward on Saturdays and
-      Sundays.
+    a: It's highly recommended, especially for dinner and any weekend slot. The restaurant runs busy through both its lunch and dinner service, and walk-ins may face a wait, particularly from midday onward on Saturdays and Sundays.
   - q: What's the closest metro station to Carmelo?
-    a: >-
-      Hôtel de Ville - Louis Pradel on Line A is about a 5-minute walk;
-      Cordeliers (Lines A and C) is a similarly short walk if you're coming from
-      the south end of the Presqu'île.
+    a: Hôtel de Ville - Louis Pradel on Line A is about a 5-minute walk; Cordeliers (Lines A and C) is a similarly short walk if you're coming from the south end of the Presqu'île.
   - q: Is there ever a quiet time to visit?
-    a: >-
-      Not really — the restaurant stays busy through both of its service
-      windows, lunch (11:45am–2pm, or until 3:15pm on weekends) and dinner
-      (6:15–10:15pm, later on Fridays and Saturdays). Your best bet for a
-      shorter wait is arriving right at opening, 11:45am, rather than hoping for
-      a lull later.
+    a: Not really. The restaurant stays busy through both of its service windows, lunch (11:45am–2pm, or until 3:15pm on weekends) and dinner (6:15–10:15pm, later on Fridays and Saturdays). Your best bet for a shorter wait is arriving right at opening, 11:45am, rather than hoping for a lull later.
   - q: How much should I budget for a meal?
-    a: >-
-      It's mid-range for Lyon — not cheap, but not a splurge either. Expect to
-      pay for shared starters and generous mains rather than small plates;
-      portions mean you may not need dessert or extra sides.
+    a: It's mid-range for Lyon, not cheap, but not a splurge either. Expect to pay for shared starters and generous mains rather than small plates; portions mean you may not need dessert or extra sides.
   - q: What should I order?
-    a: >-
-      Go for the classic Italian staples it's known for — burrata, hearty pasta
-      dishes like tagliatelle or gnocchi, thin-crust pizza, and tiramisu to
-      finish, ideally shared given the portion sizes.
+    a: Go for the classic Italian staples it's known for — burrata, hearty pasta dishes like tagliatelle or gnocchi, thin-crust pizza, and tiramisu to finish, ideally shared given the portion sizes.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-14'

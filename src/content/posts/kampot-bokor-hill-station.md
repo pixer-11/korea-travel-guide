@@ -1,9 +1,6 @@
 ---
 title: 'Bokor Hill Station: Kampot Travel Guide (4.3★)'
-description: >-
-  Bokor Hill Station sits atop Bokor Mountain, about an hour's drive from Kampot
-  town inside Preah Monivong (Bokor) National Park. 4.3★ (3,004 reviews) — what
-  visitors say, hours, and tips.
+description: Bokor Hill Station sits atop Bokor Mountain, about an hour's drive from Kampot town inside Preah Monivong (Bokor) National Park. 4.3★ (3,004 reviews). What visitors say, hours, and tips.
 country: Cambodia
 region: Kampot
 category: attraction
@@ -37,12 +34,7 @@ place:
 tags:
   - kampot
   - Bokor Hill Station
-quickAnswer: >-
-  Bokor Hill Station sits atop Bokor Mountain, about an hour's drive from Kampot
-  town inside Preah Monivong (Bokor) National Park. Go for the fog-wrapped ruins
-  of the old French colonial hill station, the abandoned Bokor Palace Hotel, and
-  sweeping views over the Gulf of Thailand — plan a half or full day, and go
-  early before cloud rolls in and obscures the views.
+quickAnswer: Bokor Hill Station sits atop Bokor Mountain, about an hour's drive from Kampot town inside Preah Monivong (Bokor) National Park. Go for the fog-wrapped ruins of the old French colonial hill station, the abandoned Bokor Palace Hotel, and sweeping views over the Gulf of Thailand. Plan a half or full day, and go early before cloud rolls in and obscures the views.
 faq:
   - q: How do I get to Bokor Hill Station from Kampot?
     a: >-

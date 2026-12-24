@@ -1,9 +1,6 @@
 ---
 title: 'Al-Bithnah Fort: Fujairah Travel Guide (4.3★)'
-description: >-
-  Al-Bithnah Fort is a small 18th-century stone-and-mud-brick fort about 20
-  minutes inland from Fujairah city, open daily 8am–4pm. 4.3★ (332 reviews) —
-  what visitors say, hours, and tips.
+description: Al-Bithnah Fort is a small 18th-century stone-and-mud-brick fort about 20 minutes inland from Fujairah city, open daily 8am–4pm. 4.3★ (332 reviews). What visitors say, hours, and tips.
 country: United Arab Emirates
 region: Fujairah
 category: attraction
@@ -37,38 +34,18 @@ place:
 tags:
   - fujairah
   - historic site
-quickAnswer: >-
-  Al-Bithnah Fort is a small 18th-century stone-and-mud-brick fort about 20
-  minutes inland from Fujairah city, open daily 8am–4pm. It takes only 20-30
-  minutes to see, and since it's rarely crowded, any time in that window works —
-  early morning is best if you want the light and heat on your side. Pair it
-  with the nearby Bithnah archaeological tomb site for a fuller half-day trip.
+quickAnswer: Al-Bithnah Fort is a small 18th-century stone-and-mud-brick fort about 20 minutes inland from Fujairah city, open daily 8am–4pm. It takes only 20-30 minutes to see, and since it's rarely crowded, any time in that window works. Early morning is best if you want the light and heat on your side. Pair it with the nearby Bithnah archaeological tomb site for a fuller half-day trip.
 faq:
   - q: How long should I spend at Al-Bithnah Fort?
-    a: >-
-      About 20 to 30 minutes is enough to walk the exterior, climb the tower,
-      and take in the wadi views. It's a compact site, not a half-day
-      destination on its own.
+    a: About 20 to 30 minutes is enough to walk the exterior, climb the tower, and take in the wadi views. It's a compact site, not a half-day destination on its own.
   - q: What are the opening hours?
-    a: >-
-      The fort is open every day of the week, 8:00 AM to 4:00 PM. Hours are
-      consistent across all seven days, but it's worth confirming before you
-      drive out since schedules can change.
+    a: The fort is open every day of the week, 8:00 AM to 4:00 PM. Hours are consistent across all seven days, but it's worth confirming before you drive out since schedules can change.
   - q: How do I get to Al-Bithnah Fort from Fujairah city?
-    a: >-
-      It's about a 20-minute drive inland along the Wadi Ham road. There's no
-      direct public transit, so a rental car or taxi is the most practical way
-      to get there.
+    a: It's about a 20-minute drive inland along the Wadi Ham road. There's no direct public transit, so a rental car or taxi is the most practical way to get there.
   - q: Is Al-Bithnah Fort crowded?
-    a: >-
-      No — it's an under-the-radar site with light foot traffic, so you can
-      visit comfortably at almost any point during opening hours without dealing
-      with crowds.
+    a: No, it's an under-the-radar site with light foot traffic, so you can visit comfortably at almost any point during opening hours without dealing with crowds.
   - q: What else is nearby worth visiting?
-    a: >-
-      The Bithnah archaeological site, home to one of the oldest known tombs in
-      the UAE, is close by and pairs well with the fort for a combined half-day
-      trip.
+    a: The Bithnah archaeological site, home to one of the oldest known tombs in the UAE, is close by and pairs well with the fort for a combined half-day trip.
 aiGenerated: true
 draft: false
 heroImage:

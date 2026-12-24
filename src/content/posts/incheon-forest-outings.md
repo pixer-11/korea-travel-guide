@@ -69,30 +69,15 @@ quickAnswer: >-
   plus dessert, and set aside 1.5–2 hours to eat and explore the greenery.
 faq:
   - q: How do I get to Forest Outings from central Incheon or the airport?
-    a: >-
-      The address is 145 Cheongnyang-ro, Yeonsu-gu. Taxi or rideshare is the
-      simplest option (roughly 30–40 minutes from Incheon International Airport
-      depending on traffic); check Naver Map or Kakao Map for the closest subway
-      stop on the Incheon Line 1 corridor before you go.
+    a: The address is 145 Cheongnyang-ro, Yeonsu-gu. Taxi or rideshare is the simplest option (roughly 30–40 minutes from Incheon International Airport depending on traffic); check Naver Map or Kakao Map for the closest subway stop on the Incheon Line 1 corridor before you go.
   - q: How much should I budget?
-    a: >-
-      It's priced at a mid-to-upper level (₩₩₩), so expect to pay more like a
-      sit-down restaurant meal than a casual coffee stop — plan for a full
-      brunch or lunch plus dessert and drinks.
+    a: It's priced at a mid-to-upper level (₩₩₩), so expect to pay more like a sit-down restaurant meal than a casual coffee stop. Plan for a full brunch or lunch plus dessert and drinks.
   - q: How long should I plan to stay?
-    a: >-
-      Most visitors spend 1.5–2 hours: enough time to order food, eat at a
-      relaxed pace, and walk through the plant-filled zones for photos.
+    a: 'Most visitors spend 1.5–2 hours: enough time to order food, eat at a relaxed pace, and walk through the plant-filled zones for photos.'
   - q: When is the best time to visit to avoid crowds?
-    a: >-
-      Weekday late mornings to early afternoon (around 11am–1pm) are typically
-      quieter. Weekends, especially Saturday afternoons, draw long waits given
-      its 4.4-star rating and 2,000+ reviews.
+    a: Weekday late mornings to early afternoon (around 11am–1pm) are typically quieter. Weekends, especially Saturday afternoons, draw long waits given its 4.4-star rating and 2,000+ reviews.
   - q: Is it good for photos?
-    a: >-
-      Yes — the greenhouse-style glass sections and dense indoor plantings are
-      the main visual draw, and photograph best on bright, sunny days when
-      natural light fills the space.
+    a: Yes, the greenhouse-style glass sections and dense indoor plantings are the main visual draw, and photograph best on bright, sunny days when natural light fills the space.
 aiGenerated: true
 updatedDate: '2026-12-07'
 ---

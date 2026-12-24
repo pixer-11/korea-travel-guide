@@ -1,9 +1,6 @@
 ---
 title: 'Sha Tin Che Kung Temple: Travel Guide (4.5★)'
-description: >-
-  Sha Tin Che Kung Temple is a working Chinese temple in Sha Tin, New
-  Territories, best reached via Che Kung Temple MTR Station on the East Rail
-  Line. 4.5★ (5,830 reviews) — what visitors say, hours, and tips.
+description: Sha Tin Che Kung Temple is a working Chinese temple in Sha Tin, New Territories, best reached via Che Kung Temple MTR Station on the East Rail Line. 4.5★ (5,830 reviews). What visitors say, hours, and tips.
 country: Hong Kong
 region: Sha Tin
 category: attraction
@@ -74,25 +71,15 @@ quickAnswer: >-
   River.
 faq:
   - q: How do I get to Sha Tin Che Kung Temple by MTR?
-    a: >-
-      Take the East Rail Line to Che Kung Temple Station and leave via Exit B —
-      the temple is a five-minute walk from there.
+    a: Take the East Rail Line to Che Kung Temple Station and leave via Exit B. The temple is a five-minute walk from there.
   - q: What is the quietest time to visit?
-    a: >-
-      Weekdays are calm throughout the 8am–6pm opening hours. On weekends, go
-      right at 8am–9am before crowds build; avoid 10am–5pm when it's busiest.
+    a: Weekdays are calm throughout the 8am–6pm opening hours. On weekends, go right at 8am–9am before crowds build; avoid 10am–5pm when it's busiest.
   - q: How long should I spend at the temple?
-    a: >-
-      Most visitors spend 30–45 minutes, enough time to see the main hall, spin
-      the giant windmill, and browse the pinwheel stalls outside.
+    a: Most visitors spend 30–45 minutes, enough time to see the main hall, spin the giant windmill, and browse the pinwheel stalls outside.
   - q: Is there an entrance fee?
-    a: >-
-      No, entry is free. Bring small cash for incense, offerings, or a pinwheel
-      souvenir from the outdoor stalls.
+    a: No, entry is free. Bring small cash for incense, offerings, or a pinwheel souvenir from the outdoor stalls.
   - q: What else can I do nearby?
-    a: >-
-      The Shing Mun River promenade is a scenic 15-minute walk away, and Sha
-      Tin's town centre and shopping malls are easily combined with the visit.
+    a: The Shing Mun River promenade is a scenic 15-minute walk away, and Sha Tin's town centre and shopping malls are easily combined with the visit.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-25'

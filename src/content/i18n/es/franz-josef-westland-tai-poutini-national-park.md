@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: franz-josef-westland-tai-poutini-national-park
-srcHash: 'acb5806618cd'
+srcHash: 'ecf09ca9ca8a'
 title: 'Parque Nacional Westland Tai Poutini: guía de viaje de Franz Josef'
 description: 'El Parque Nacional Westland Tai Poutini rodea las localidades de Franz Josef y Fox Glacier, en la Costa Oeste de Nueva Zelanda, y las caminatas por los valles glaciares comienzan a pocos minutos en coche de cada una. Valoración de 4.7★ (954 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En la Costa Oeste de Nueva Zelanda, el Parque Nacional Westland Tai Poutini rodea las localidades de Franz Josef y Fox Glacier. Desde cada una de ellas se llega en pocos minutos de coche al inicio de las caminatas por los valles glaciares. Si va en fin de semana, procure llegar entre las 8am y las 9am o entre las 4pm y las 5pm, porque la mayor afluencia se concentra de 9am a 4pm. Conviene dedicar un día completo a los dos valles glaciares y al lago Matheson, y reservar otro día de margen por si la lluvia o las nubes obligan a cancelar un vuelo en helicóptero.

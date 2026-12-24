@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: yokohama-yokohama-landmark-tower
-srcHash: 'ab825c8048f1'
+srcHash: '7a1fbb64767b'
 title: 'Yokohama Landmark Tower: guía de viaje (4.2★)'
 description: La Yokohama Landmark Tower se alza en Minato Mirai (Yokohama), a un breve paseo cubierto de la estación de Sakuragichō. Con 4.2★ (30,803 reseñas), le contamos qué opinan los visitantes, qué horario tiene y algunos consejos útiles.
 quickAnswer: La Yokohama Landmark Tower se alza en Minato Mirai (Yokohama), a un breve paseo cubierto de la estación de Sakuragichō. Desde su mirador Sky Garden, en la planta 69, se domina la bahía en 360 grados y, en los días despejados, se divisa incluso el monte Fuji. Según Google, abre todos los días de 11am a 8pm. Si sube a última hora de la tarde, verá la bahía con luz natural y también cuando se ilumina.

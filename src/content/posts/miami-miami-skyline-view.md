@@ -1,6 +1,6 @@
 ---
 title: "Miami Skyline View: Travel Guide (4.6★)"
-description: "Miami Skyline View sits at 3401 Rickenbacker Causeway on Virginia Key, a bayside pull-off where downtown Miami and Brickell line up across Biscayne Bay. 4.6★ (284 reviews) — what visitors say, hours, and tips."
+description: Miami Skyline View sits at 3401 Rickenbacker Causeway on Virginia Key, a bayside pull-off where downtown Miami and Brickell line up across Biscayne Bay. 4.6★ (284 reviews). What visitors say, hours, and tips.
 country: "United States"
 region: "Miami"
 category: "attraction"

@@ -1,6 +1,6 @@
 ---
 title: "Newsham Park & Garden: Liverpool Travel Guide (4.4★)"
-description: "Newsham Park & Garden is a Victorian park in Liverpool's Tuebrook and Fairfield area, about two miles east of the city centre, founded in 1868 and built around a fishing lake, wide lawns and big old buildings along its edges. 4.4★ (2,385 reviews) — what visitors say, hours, and tips."
+description: Newsham Park & Garden is a Victorian park in Liverpool's Tuebrook and Fairfield area, about two miles east of the city centre, founded in 1868 and built around a fishing lake, wide lawns and big old buildings along its edges. 4.4★ (2,385 reviews). What visitors say, hours, and tips.
 country: "United Kingdom"
 region: "Liverpool"
 category: "attraction"

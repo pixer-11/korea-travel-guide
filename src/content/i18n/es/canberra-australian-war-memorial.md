@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: canberra-australian-war-memorial
-srcHash: 'e2122c2ea661'
+srcHash: '77e7b109f851'
 title: 'Memorial de Guerra Australiano (Australian War Memorial): guía de viaje de Canberra (4.8★)'
 description: 'En lo alto de Anzac Parade, en el barrio de Campbell (Canberra), el Memorial de Guerra Australiano reúne un santuario nacional y uno de los mayores museos del país, con entrada general gratuita. 4.8★ (14,612 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En lo alto de Anzac Parade, en el barrio de Campbell (Canberra), el Memorial de Guerra Australiano (Australian War Memorial) reúne un santuario nacional y uno de los mayores museos del país, con entrada general gratuita. Los días laborables entre las 10am y las 4pm son los más tranquilos; los fines de semana conviene evitar la franja de 11am–3pm, cuando hay más afluencia. Reserve al menos tres horas para la visita y quédese hasta el final de la jornada para asistir a la ceremonia del Last Post.

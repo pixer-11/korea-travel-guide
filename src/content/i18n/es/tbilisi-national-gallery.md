@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tbilisi-national-gallery
-srcHash: '43f761c67562'
+srcHash: 'f81f099f46bb'
 title: 'Galería Nacional: guía de viaje de Tiflis (4.3★)'
 description: En el número 11 de la avenida Shota Rustaveli, en pleno centro de Tiflis y junto a la iglesia de Kashveti, se encuentra la Galería Nacional. Con 4.3★ (1,663 reseñas), le contamos qué opinan los visitantes, cuál es su horario y algunos consejos útiles.
 quickAnswer: En el número 11 de la avenida Shota Rustaveli, en pleno centro de Tiflis, la Galería Nacional ocupa el edificio contiguo a la iglesia de Kashveti. Es el lugar idóneo para descubrir en una sola visita a Niko Pirosmani y a los pintores georgianos del siglo XX. Actualmente abre de martes a domingo, de 10am–6pm, y cierra los lunes. Como los fines de semana la mayor afluencia se concentra entre las 12pm y las 6pm, resulta más cómodo acudir una mañana entre semana.

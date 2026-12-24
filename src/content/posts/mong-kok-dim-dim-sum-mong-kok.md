@@ -1,9 +1,6 @@
 ---
 title: 'Dim Dim Sum: Where to Eat in Mong Kok (4.0★)'
-description: >-
-  Dim Dim Sum on Tung Choi Street is a mid-range, all-day dim sum spot in the
-  thick of Mong Kok, open 10am–midnight daily. 4.0★ (3,545 reviews) — what
-  visitors say, hours, and tips.
+description: Dim Dim Sum on Tung Choi Street is a mid-range, all-day dim sum spot in the thick of Mong Kok, open 10am–midnight daily. 4.0★ (3,545 reviews). What visitors say, hours, and tips.
 country: Hong Kong
 region: Mong Kok
 category: restaurant
@@ -80,28 +77,15 @@ quickAnswer: >-
   signature baked pork buns, ordered off a tick-sheet.
 faq:
   - q: What's the best time to visit to avoid crowds?
-    a: >-
-      Weekdays between 10am and 1pm are quietest. On weekends, arrive before
-      noon — the restaurant gets busy from 3pm to 10pm on Saturdays and Sundays.
+    a: Weekdays between 10am and 1pm are quietest. On weekends, arrive before noon. The restaurant gets busy from 3pm to 10pm on Saturdays and Sundays.
   - q: How do I get to Dim Dim Sum in Mong Kok?
-    a: >-
-      It's on Tung Choi Street, a short walk from Mong Kok MTR station, which
-      serves the Tsuen Wan, Kwun Tong and East Rail lines. The street is also
-      home to the Ladies' Market.
+    a: It's on Tung Choi Street, a short walk from Mong Kok MTR station, which serves the Tsuen Wan, Kwun Tong and East Rail lines. The street is also home to the Ladies' Market.
   - q: How much should I expect to spend?
-    a: >-
-      It's mid-range for dim sum — not the cheapest cha chaan teng option, but
-      well below hotel dim sum prices. A shared meal of 4-5 dishes for two
-      people is a reasonable order to start.
+    a: It's mid-range for dim sum, not the cheapest cha chaan teng option, but well below hotel dim sum prices. A shared meal of 4-5 dishes for two people is a reasonable order to start.
   - q: How long should I plan to stay?
-    a: >-
-      Most visits run 45 minutes to an hour, since it's a quick-turnover,
-      order-by-checklist format rather than a leisurely trolley service.
+    a: Most visits run 45 minutes to an hour, since it's a quick-turnover, order-by-checklist format rather than a leisurely trolley service.
   - q: Is it good for solo diners or just groups?
-    a: >-
-      It works well for solo diners too — dishes come in small portions, so you
-      can order two or three items without excess, though it's most efficient
-      for sharing among 2-3 people.
+    a: It works well for solo diners too. Dishes come in small portions, so you can order two or three items without excess, though it's most efficient for sharing among 2-3 people.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-17'

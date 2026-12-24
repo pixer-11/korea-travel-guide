@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: orchard-road-sri-temasek
-srcHash: 'ebbdfeab3c4b'
+srcHash: '22f89e000c24'
 title: 'Sri Temasek: Guía de viaje de Orchard Road (4,4★)'
 description: Sri Temasek se encuentra dentro de los terrenos del Istana, en Orchard Road, y solo abre al público unos pocos días al año, coincidiendo normalmente con festivos como el Hari Raya, el Deepavali o el Año Nuevo Chino. Descubre aquí la valoración de 4,4★ (311 reseñas), qué opinan los visitantes, los horarios y algunos consejos prácticos.
 quickAnswer: 'Sri Temasek se encuentra dentro de los terrenos del Istana, en Orchard Road, y solo abre al público unos pocos días señalados cada año, normalmente coincidiendo con festivos como el Hari Raya, el Deepavali o el Año Nuevo Chino. Fuera de esas fechas no se puede entrar sin más: conviene consultar con antelación los anuncios oficiales del Istana para conocer las fechas exactas de puertas abiertas y el proceso para conseguir las entradas gratuitas con horario asignado. La forma más sencilla de evitar las colas más largas en los controles de seguridad es llegar temprano dentro de la franja de visita.'

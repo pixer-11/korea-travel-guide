@@ -1,6 +1,6 @@
 ---
 title: "Wellington Botanic Garden: Travel Guide (4.6★)"
-description: "Wellington Botanic Garden spreads across 61 acres of hillside in Kelburn, Wellington, between the top of the Wellington Cable Car and Thorndon. 4.6★ (10,400 reviews) — what visitors say, hours, and tips."
+description: Wellington Botanic Garden spreads across 61 acres of hillside in Kelburn, Wellington, between the top of the Wellington Cable Car and Thorndon. 4.6★ (10,400 reviews). What visitors say, hours, and tips.
 country: "New Zealand"
 region: "Wellington"
 category: "attraction"

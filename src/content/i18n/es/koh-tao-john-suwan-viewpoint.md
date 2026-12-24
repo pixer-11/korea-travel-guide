@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: koh-tao-john-suwan-viewpoint
-srcHash: 'f1a8b939abdd'
+srcHash: 'e5fa27125eb4'
 title: 'Mirador John-Suwan: guía de viaje de Koh Tao (4.7★)'
 description: En el extremo sur de Koh Tao, por encima de Chalok Baan Kao, se alza el mirador John-Suwan. Con 4.7★ (3,585 reseñas), le contamos qué opinan los visitantes, los horarios y algunos consejos prácticos.
 quickAnswer: El mirador John-Suwan se encuentra en el extremo sur de Koh Tao, por encima de Chalok Baan Kao. Tras una subida corta y empinada entre rocas de granito, se llega a un punto desde el que se contemplan dos bahías a la vez. Cualquier día de la semana, la hora más tranquila es de 7am–9am. Los fines de semana conviene evitar la franja de 11am–7pm, cuando las rocas de la cima se llenan de gente.

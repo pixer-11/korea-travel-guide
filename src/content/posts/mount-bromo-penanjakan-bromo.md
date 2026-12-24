@@ -1,6 +1,6 @@
 ---
 title: "Penanjakan Bromo: Mount Bromo Travel Guide (4.8★)"
-description: "Penanjakan Bromo is the main sunrise viewpoint above the Tengger caldera on the Pasuruan side of Mount Bromo, East Java, and the best time to be there is before dawn in the dry season, roughly May to October. 4.8★ (8,546 reviews) — what visitors say, hours, and tips."
+description: Penanjakan Bromo is the main sunrise viewpoint above the Tengger caldera on the Pasuruan side of Mount Bromo, East Java, and the best time to be there is before dawn in the dry season, roughly May to October. 4.8★ (8,546 reviews). What visitors say, hours, and tips.
 country: "Indonesia"
 region: "Mount Bromo"
 category: "hidden-gem"

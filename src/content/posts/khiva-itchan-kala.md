@@ -1,10 +1,6 @@
 ---
 title: 'Itchan Kala: Khiva Travel Guide (4.7★)'
-description: >-
-  Itchan Kala, Khiva's walled inner city, is open daily 9am–7pm and is best
-  explored early — between 9am and 11am is the calmest window, even on weekends,
-  before tour groups fill the lanes from noon onward. 4.7★ (4,235 reviews) —
-  what visitors say, hours, and tips.
+description: Itchan Kala, Khiva's walled inner city, is open daily 9am–7pm and is best explored early — between 9am and 11am is the calmest window, even on weekends, before tour groups fill the lanes from noon onward. 4.7★ (4,235 reviews). What visitors say, hours, and tips.
 country: Uzbekistan
 region: Khiva
 category: attraction
@@ -71,29 +67,15 @@ quickAnswer: >-
   rather than paying per site.
 faq:
   - q: How much time do I need at Itchan Kala?
-    a: >-
-      Plan on at least half a day to see the main monuments — Kalta Minor,
-      Kunya-Ark, Tosh Hovli, and Islom Hoja minaret. A full day lets you explore
-      smaller madrasas and museums inside the walls without rushing.
+    a: Plan on at least half a day to see the main monuments — Kalta Minor, Kunya-Ark, Tosh Hovli, and Islom Hoja minaret. A full day lets you explore smaller madrasas and museums inside the walls without rushing.
   - q: When is the quietest time to visit?
-    a: >-
-      Between 9am and 11am, on both weekdays and weekends. Weekend afternoons
-      from noon to 7pm are the busiest, as tour groups arrive in waves.
+    a: Between 9am and 11am, on both weekdays and weekends. Weekend afternoons from noon to 7pm are the busiest, as tour groups arrive in waves.
   - q: How do I get to Itchan Kala from outside Khiva?
-    a: >-
-      Most travelers fly or take a train to Urgench, then drive about 35 minutes
-      to Khiva. From central Khiva, the walled city is walkable, with taxis
-      dropping passengers at the main gates.
+    a: Most travelers fly or take a train to Urgench, then drive about 35 minutes to Khiva. From central Khiva, the walled city is walkable, with taxis dropping passengers at the main gates.
   - q: Do I need to buy separate tickets for each monument?
-    a: >-
-      No — a combined entry ticket sold at the gates covers most major sites
-      inside Itchan Kala. Keep your ticket stub, as some individual monuments
-      check it on entry.
+    a: No, a combined entry ticket sold at the gates covers most major sites inside Itchan Kala. Keep your ticket stub, as some individual monuments check it on entry.
   - q: What should I wear inside Itchan Kala?
-    a: >-
-      Modest clothing covering shoulders and knees, especially near mosques and
-      mausoleums. Comfortable, grippy shoes help for climbing the narrow stairs
-      of the Islom Hoja minaret.
+    a: Modest clothing covering shoulders and knees, especially near mosques and mausoleums. Comfortable, grippy shoes help for climbing the narrow stairs of the Islom Hoja minaret.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-11'

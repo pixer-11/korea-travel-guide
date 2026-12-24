@@ -1,10 +1,10 @@
 ---
 lang: zh
 slug: hanoi-run-fun-the-eating-room
-srcHash: '76c366e7b446'
+srcHash: '91bf4b8c0ac0'
 title: Run Fun – The Eating Room 河内探店指南
-description: Run Fun – The Eating Room 位于越南河内，是一家新晋热门餐厅——本文介绍它是什么、位于何处，以及如何前往用餐。
-quickAnswer: Run Fun – The Eating Room 是名厨 Hoang Tung 继他备受赞誉的 T.U.N.G Dining 和 Å by TUNG 之后推出的又一力作，风格轻松随性、活力十足，将他那种充满创意、以食材为核心的越南料理理念带入了一个不铺白桌布的休闲空间。这里最适合那些想尝试创意料理、又不想被套餐（tasting menu）束缚的旅行者——建议约上三五好友一起前往，空腹而来，出发前务必确认营业时间以及是否需要预订，毕竟这是一家刚开业、人气正在迅速攀升的新店。
+description: Run Fun – The Eating Room 是名厨 Hoang Tung 继他备受赞誉的 T.U.N.
+quickAnswer: Run Fun – The Eating Room 是名厨 Hoang Tung 继他备受赞誉的 T.U.N.G Dining 和 Å by TUNG 之后推出的又一力作，风格轻松随性、活力十足，将他那种充满创意、以食材为核心的越南料理理念带入了一个不铺白桌布的休闲空间。这里最适合那些想尝试创意料理、又不想被套餐（tasting menu）束缚的旅行者。建议约上三五好友一起前往，空腹而来，出发前务必确认营业时间以及是否需要预订，毕竟这是一家刚开业、人气正在迅速攀升的新店。
 faq:
   - q: Run Fun – The Eating Room 位于哪里？
     a: 它位于越南河内，是名厨 Hoang Tung 旗下餐厅集团的一员，与 T.U.N.G Dining 和 Å by TUNG 同属一个体系。由于是新开业的场所，出发前请务必确认具体地址和所在街区。
@@ -40,7 +40,7 @@ faq:
 
 这里不适合追求安静浪漫套餐体验的食客——那是 Tung 另外两家餐厅的定位。Run Fun 更适合想要一顿令人难忘、略带戏剧感却又不失轻松的用餐体验的旅行者：对这座城市主厨驱动的餐饮场景感兴趣的独行食客、想要分享拼盘的小团体，或是想在非特殊场合、非高预算的工作日晚上，也能尝到高概念越南料理的人。
 
-这里也更适合带着几分好奇心前来的食客——不要期待原汁原味的河粉（pho）或烤肉米线（bun cha），而是要敞开心扉去接受那些对熟悉越南风味的全新演绎。
+这里也更适合带着几分好奇心前来的食客。不要期待原汁原味的河粉（pho）或烤肉米线（bun cha），而是要敞开心扉去接受那些对熟悉越南风味的全新演绎。
 
 ## 如何像本地人一样前往用餐
 

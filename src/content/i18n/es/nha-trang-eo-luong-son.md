@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: nha-trang-eo-luong-son
-srcHash: '9c24ad023f9b'
+srcHash: '153f9b856467'
 title: 'Đèo Lương Sơn: guía de viaje de Nha Trang (4.7★)'
 description: En Bắc Nha Trang, sobre la carretera Phạm Văn Đồng, el Đèo Lương Sơn es un puerto de montaña que bordea la costa a unos 30–40 minutos en moto al norte de la playa principal de la ciudad. Con una valoración de 4.7★ (979 reseñas), le contamos qué opinan los visitantes, cuál es el horario y qué conviene saber.
 quickAnswer: 'En Bắc Nha Trang, sobre la carretera Phạm Văn Đồng, el Đèo Lương Sơn es un puerto de montaña que bordea la costa a unos 30–40 minutos en moto al norte de la playa principal de la ciudad. Como la carretera está abierta a todas horas, lo ideal es subir al amanecer: la luz cae sobre el mar y apenas hay tráfico. Para detenerse, utilice únicamente los apartaderos amplios.'

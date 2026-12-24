@@ -1,10 +1,6 @@
 ---
 title: 'Sultanahmet Square: Istanbul Travel Guide (4.7★)'
-description: >-
-  Sultanahmet Square sits in Istanbul's Sultanahmet neighbourhood in the Fatih
-  district, on the site of the ancient Hippodrome, between the Blue Mosque and
-  the Museum of Turkish and Islamic Arts. 4.7★ (36,801 reviews) — what visitors
-  say, hours, and tips.
+description: Sultanahmet Square sits in Istanbul's Sultanahmet neighbourhood in the Fatih district, on the site of the ancient Hippodrome, between the Blue Mosque and the Museum of Turkish and Islamic Arts. 4.7★ (36,801 reviews). What visitors say, hours, and tips.
 country: Turkey
 region: Istanbul
 category: hidden-gem

@@ -1,10 +1,6 @@
 ---
 title: 'Clock Tower of İzmir: Izmir Travel Guide'
-description: >-
-  The Clock Tower (Saat Kulesi) sits in the middle of Konak Square in Izmir,
-  right by the waterfront and the Konak Pier tram/ferry hub — it's a five-minute
-  stop, best folded into a longer walk along the seafront rather than a
-  destination on its own.
+description: The Clock Tower (Saat Kulesi) sits in the middle of Konak Square in Izmir, right by the waterfront and the Konak Pier tram/ferry hub. It's a five-minute stop, best folded into a longer walk along the seafront rather than a destination on its own.
 country: Turkey
 region: Izmir
 category: attraction
@@ -44,37 +40,18 @@ place:
 tags:
   - izmir
   - top attraction
-quickAnswer: >-
-  The Clock Tower (Saat Kulesi) sits in the middle of Konak Square in Izmir,
-  right by the waterfront and the Konak Pier tram/ferry hub — it's a five-minute
-  stop, best folded into a longer walk along the seafront rather than a
-  destination on its own. Go early morning or after sunset when the square
-  empties out and the tower is lit up; midday and weekend afternoons bring the
-  heaviest tour groups and photo lines.
+quickAnswer: The Clock Tower (Saat Kulesi) sits in the middle of Konak Square in Izmir, right by the waterfront and the Konak Pier tram/ferry hub. It's a five-minute stop, best folded into a longer walk along the seafront rather than a destination on its own. Go early morning or after sunset when the square empties out and the tower is lit up; midday and weekend afternoons bring the heaviest tour groups and photo lines.
 faq:
   - q: How do I get to the Clock Tower of İzmir?
-    a: >-
-      Take the İzmir Tramway to the Konak stop, or arrive by ferry at Konak
-      İskelesi — both drop you within a couple minutes' walk. The İzmir Metro
-      also connects nearby.
+    a: Take the İzmir Tramway to the Konak stop, or arrive by ferry at Konak İskelesi — both drop you within a couple minutes' walk. The İzmir Metro also connects nearby.
   - q: Is there an entrance fee?
-    a: >-
-      No — it stands in the open, public Konak Square and can be viewed and
-      photographed at any time, free of charge.
+    a: No, it stands in the open, public Konak Square and can be viewed and photographed at any time, free of charge.
   - q: When is the best time to visit to avoid crowds?
-    a: >-
-      Go before 9am or after sunset. Midday and weekend afternoons draw the
-      heaviest tour groups and photo queues since it's one of Izmir's
-      most-visited landmarks.
+    a: Go before 9am or after sunset. Midday and weekend afternoons draw the heaviest tour groups and photo queues since it's one of Izmir's most-visited landmarks.
   - q: How long should I spend there?
-    a: >-
-      About 15–20 minutes at the tower itself is enough; most visitors combine
-      it with an hour or two exploring nearby Kemeraltı Bazaar or the Kordon
-      waterfront.
+    a: About 15–20 minutes at the tower itself is enough; most visitors combine it with an hour or two exploring nearby Kemeraltı Bazaar or the Kordon waterfront.
   - q: What else is nearby worth seeing?
-    a: >-
-      The tile-covered Konak Yalı Mosque sits right beside the tower, and
-      Kemeraltı Bazaar and the Kordon promenade are both a short walk away.
+    a: The tile-covered Konak Yalı Mosque sits right beside the tower, and Kemeraltı Bazaar and the Kordon promenade are both a short walk away.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-08'

@@ -1,6 +1,6 @@
 ---
 title: "Cerro Catedral: Bariloche Travel Guide (4.5★)"
-description: "Cerro Catedral is the ski mountain about 20 km southwest of downtown Bariloche, reached in roughly half an hour by car or on the city's line 55 bus. 4.5★ (3,434 reviews) — what visitors say, hours, and tips."
+description: Cerro Catedral is the ski mountain about 20 km southwest of downtown Bariloche, reached in roughly half an hour by car or on the city's line 55 bus. 4.5★ (3,434 reviews). What visitors say, hours, and tips.
 country: "Argentina"
 region: "Bariloche"
 category: "attraction"

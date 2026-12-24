@@ -1,6 +1,6 @@
 ---
 title: 'Lou Lim Ioc Garden: Macau Peninsula Travel Guide (4.4★)'
-description: "Lou Lim Ioc Garden stands at 10 Estrada de Adolfo Loureiro on the Macau peninsula, a short walk from Tap Seac Square. 4.4★ (729 reviews) — what visitors say, hours, and tips."
+description: Lou Lim Ioc Garden stands at 10 Estrada de Adolfo Loureiro on the Macau peninsula, a short walk from Tap Seac Square. 4.4★ (729 reviews). What visitors say, hours, and tips.
 country: "Macau"
 region: Macau Peninsula
 category: "attraction"

@@ -60,34 +60,15 @@ quickAnswer: >-
   city.
 faq:
   - q: How do I get to Hidden Bangkok Tours from central Bangkok?
-    a: >-
-      Take the BTS to Wongwian Yai station, then a short taxi into the Bangkok
-      Yai sois, or ride the Chao Phraya Express Boat to Wat Arun pier (N8) and
-      continue on foot or by motorbike taxi. Confirm the exact meeting point
-      with the operator, as it's in a residential alley near Wat Arun, not on a
-      main road.
+    a: Take the BTS to Wongwian Yai station, then a short taxi into the Bangkok Yai sois, or ride the Chao Phraya Express Boat to Wat Arun pier (N8) and continue on foot or by motorbike taxi. Confirm the exact meeting point with the operator, as it's in a residential alley near Wat Arun, not on a main road.
   - q: How long does the tour take?
-    a: >-
-      Plan for roughly 3-4 hours, typical for small-group neighborhood walking
-      tours covering temples, markets, and canal-side streets. Confirm the exact
-      duration when booking.
+    a: Plan for roughly 3-4 hours, typical for small-group neighborhood walking tours covering temples, markets, and canal-side streets. Confirm the exact duration when booking.
   - q: What's the best time of day and year to do this tour?
-    a: >-
-      Early morning or late afternoon avoids the worst heat, and
-      November-February is Bangkok's coolest, driest season. Midday in the
-      March-May hot season is best avoided on foot in exposed alleys.
-  - q: >-
-      Is this tour worth it if I've already visited the Grand Palace and Wat
-      Pho?
-    a: >-
-      Yes — it covers Thonburi/Bangkok Yai on the river's west bank, a historic
-      but far less-visited district with local temples, canal communities, and
-      markets rather than major monuments.
+    a: Early morning or late afternoon avoids the worst heat, and November-February is Bangkok's coolest, driest season. Midday in the March-May hot season is best avoided on foot in exposed alleys.
+  - q: Is this tour worth it if I've already visited the Grand Palace and Wat Pho?
+    a: Yes, it covers Thonburi/Bangkok Yai on the river's west bank, a historic but far less-visited district with local temples, canal communities, and markets rather than major monuments.
   - q: What should I bring or wear?
-    a: >-
-      Closed, comfortable shoes for uneven pavement and temple visits, small
-      baht bills for street food and market stalls, and sun protection given the
-      limited shade in the back sois.
+    a: Closed, comfortable shoes for uneven pavement and temple visits, small baht bills for street food and market stalls, and sun protection given the limited shade in the back sois.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-26'

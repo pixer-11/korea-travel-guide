@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: xi-an-bell-tower-of-xi-an
-srcHash: '4664b1a918eb'
+srcHash: '40939907c582'
 title: 'Torre de la Campana de Xi''an: Guía de Viaje (4.5★)'
 description: 'La Torre de la Campana de Xi''an se alza en el centro exacto de la ciudad amurallada, en el cruce de Beiyuanmen, Xi Dajie, Dong Dajie y Nan Dajie, y se llega a ella por un paso subterráneo peatonal con salidas sincronizadas con los semáforos. 4.5★ (829 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: La Torre de la Campana de Xi'an se alza en el centro exacto de la ciudad amurallada, en el cruce de Beiyuanmen, Xi Dajie, Dong Dajie y Nan Dajie, y se llega a ella por un paso subterráneo peatonal con salidas sincronizadas con los semáforos. Construida en 1384 durante la dinastía Ming, es más pequeña de lo que sugiere el bullicio del cercano Barrio Musulmán, y está realmente poco visitada teniendo en cuenta su ubicación. Basta con dedicarle entre 30 y 45 minutos, y se puede combinar con la Torre del Tambor, a cinco minutos a pie hacia el noroeste.

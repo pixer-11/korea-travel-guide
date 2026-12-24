@@ -1,6 +1,6 @@
 ---
 title: 'Unabridged Bookstore: Chicago Travel Guide (4.9★)'
-description: Unabridged Bookstore is a longtime independent shop on North Broadway in Chicago's Lakeview neighborhood, a short walk from the Belmont Red/Brown/Purple Line stop. 4.9★ (1,237 reviews) — what visitors say, hours, and tips.
+description: Unabridged Bookstore is a longtime independent shop on North Broadway in Chicago's Lakeview neighborhood, a short walk from the Belmont Red/Brown/Purple Line stop. 4.9★ (1,237 reviews). What visitors say, hours, and tips.
 country: United States
 region: Chicago
 category: hidden-gem

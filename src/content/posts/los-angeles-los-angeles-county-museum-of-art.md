@@ -1,9 +1,6 @@
 ---
 title: 'Los Angeles County Museum of Art: Travel Guide (4.6★)'
-description: >-
-  LACMA sprawls across 20 acres on Wilshire Boulevard, anchored by the Broad
-  Contemporary Art Museum and the iconic Urban Light lamppost installation out.
-  4.6★ (21,406 reviews) — what visitors say, hours, and tips.
+description: LACMA sprawls across 20 acres on Wilshire Boulevard, anchored by the Broad Contemporary Art Museum and the iconic Urban Light lamppost installation out. 4.6★ (21,406 reviews). What visitors say, hours, and tips.
 country: United States
 region: Los Angeles
 category: attraction
@@ -53,35 +50,18 @@ place:
 tags:
   - los angeles
   - art gallery
-quickAnswer: >-
-  LACMA sprawls across 20 acres on Wilshire Boulevard, anchored by the Broad
-  Contemporary Art Museum and the iconic Urban Light lamppost installation out
-  front. It's open daily except Wednesday, with the calmest weekday hours
-  between 6pm and 7pm — weekends stay busy from noon straight through closing,
-  so aim for a morning visit instead. Give yourself at least three hours to
-  cover even a fraction of the permanent collection.
+quickAnswer: LACMA sprawls across 20 acres on Wilshire Boulevard, anchored by the Broad Contemporary Art Museum and the iconic Urban Light lamppost installation out front. It's open daily except Wednesday, with the calmest weekday hours between 6pm and 7pm. Weekends stay busy from noon straight through closing, so aim for a morning visit instead. Give yourself at least three hours to cover even a fraction of the permanent collection.
 faq:
   - q: How much time should I budget for a visit?
-    a: >-
-      Plan for at least three hours if you want to see more than one or two
-      wings — the campus spans several separate buildings across 20 acres.
+    a: Plan for at least three hours if you want to see more than one or two wings — the campus spans several separate buildings across 20 acres.
   - q: What's the quietest time to visit?
-    a: >-
-      Weekday evenings between 6pm and 7pm are the calmest window, right before
-      closing on Monday, Tuesday, and Thursday.
+    a: Weekday evenings between 6pm and 7pm are the calmest window, right before closing on Monday, Tuesday, and Thursday.
   - q: Is LACMA closed on any day?
-    a: >-
-      Yes, it's closed all day Wednesday. Friday hours run latest, until 8pm,
-      while weekends open earlier at 10am.
+    a: Yes, it's closed all day Wednesday. Friday hours run latest, until 8pm, while weekends open earlier at 10am.
   - q: How do I get there without driving?
-    a: >-
-      Take the D Line (Purple Metro) to Wilshire/Fairfax station, or the Metro
-      20 or 720 bus, both of which stop right on Wilshire Blvd outside the
-      museum.
+    a: Take the D Line (Purple Metro) to Wilshire/Fairfax station, or the Metro 20 or 720 bus, both of which stop right on Wilshire Blvd outside the museum.
   - q: Do I need a ticket to see Urban Light?
-    a: >-
-      No — the lamppost installation sits outside the paid galleries, right
-      along Wilshire Boulevard, and is visible and free to walk through anytime.
+    a: No, the lamppost installation sits outside the paid galleries, right along Wilshire Boulevard, and is visible and free to walk through anytime.
 aiGenerated: true
 updatedDate: '2026-12-14'
 ---

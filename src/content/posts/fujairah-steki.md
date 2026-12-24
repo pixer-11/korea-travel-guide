@@ -74,29 +74,15 @@ quickAnswer: >-
   ahead or arrive right at opening since seating is limited.
 faq:
   - q: How do I get to Steki without a car?
-    a: >-
-      Taxi or a ride-hailing app is the most reliable option, since Fujairah has
-      no metro or extensive bus network. Ask for Al Faseel Road (E99) near
-      Umbrella Beach.
+    a: Taxi or a ride-hailing app is the most reliable option, since Fujairah has no metro or extensive bus network. Ask for Al Faseel Road (E99) near Umbrella Beach.
   - q: How much does a meal at Steki cost?
-    a: >-
-      It sits at a moderate price level — expect mid-range pricing for a full
-      Greek meal with shared starters and mains, more than a quick snack but
-      well short of fine dining. Confirm current menu prices on-site since they
-      can shift.
+    a: It sits at a moderate price level. Expect mid-range pricing for a full Greek meal with shared starters and mains, more than a quick snack but well short of fine dining. Confirm current menu prices on-site since they can shift.
   - q: Do I need a reservation?
-    a: >-
-      It's wise to book ahead or call for large groups, especially for Thursday
-      or Friday evening dinner, since beachfront seating tends to be limited.
+    a: It's wise to book ahead or call for large groups, especially for Thursday or Friday evening dinner, since beachfront seating tends to be limited.
   - q: What's the best time of year to visit?
-    a: >-
-      October through April offers the most comfortable weather for enjoying the
-      beachfront setting; summer months (June-September) are very hot and humid.
+    a: October through April offers the most comfortable weather for enjoying the beachfront setting; summer months (June-September) are very hot and humid.
   - q: What else can I do nearby?
-    a: >-
-      Combine your meal with a walk on Umbrella Beach, and consider visiting
-      Fujairah Fort, Al Bidyah Mosque, or Fujairah Museum, all a short drive
-      away.
+    a: Combine your meal with a walk on Umbrella Beach, and consider visiting Fujairah Fort, Al Bidyah Mosque, or Fujairah Museum, all a short drive away.
 aiGenerated: true
 updatedDate: '2026-12-03'
 ---

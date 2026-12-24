@@ -1,10 +1,6 @@
 ---
 title: 'Mui Ne Fishing Village: Travel Guide (4.0★)'
-description: >-
-  Mui Ne Fishing Village is a working harbor where hundreds of round, blue
-  basket boats bob at anchor and the day's catch gets hauled ashore, sorted, and
-  sold right on the sand. 4.0★ (3,620 reviews) — what visitors say, hours, and
-  tips.
+description: Mui Ne Fishing Village is a working harbor where hundreds of round, blue basket boats bob at anchor and the day's catch gets hauled ashore, sorted, and sold right on the sand. 4.0★ (3,620 reviews). What visitors say, hours, and tips.
 country: Vietnam
 region: Mui Ne
 category: hidden-gem

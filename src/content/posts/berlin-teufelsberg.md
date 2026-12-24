@@ -1,9 +1,6 @@
 ---
 title: 'Teufelsberg: Berlin Travel Guide (4.4★)'
-description: >-
-  Teufelsberg is a former US and British listening station on a rubble hill in
-  Berlin's Grunewald forest, and it's open daily from 11am to 7pm. 4.4★ (7,112
-  reviews) — what visitors say, hours, and tips.
+description: Teufelsberg is a former US and British listening station on a rubble hill in Berlin's Grunewald forest, and it's open daily from 11am to 7pm. 4.4★ (7,112 reviews). What visitors say, hours, and tips.
 country: Germany
 region: Berlin
 category: hidden-gem

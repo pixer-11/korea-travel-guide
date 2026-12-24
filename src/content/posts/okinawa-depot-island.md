@@ -1,10 +1,6 @@
 ---
 title: 'Depot Island: Okinawa Travel Guide (4.3★)'
-description: >-
-  Depot Island is the pastel-painted shopping and dining block on the seawall of
-  Mihama American Village in Chatan, Okinawa, about 45–60 minutes north of Naha
-  by bus along Route 58. 4.3★ (6,830 reviews) — what visitors say, hours, and
-  tips.
+description: Depot Island is the pastel-painted shopping and dining block on the seawall of Mihama American Village in Chatan, Okinawa, about 45–60 minutes north of Naha by bus along Route 58. 4.3★ (6,830 reviews). What visitors say, hours, and tips.
 country: Japan
 region: Okinawa
 category: attraction

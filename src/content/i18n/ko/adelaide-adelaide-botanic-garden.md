@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: adelaide-adelaide-botanic-garden
-srcHash: '1ddccd16bb2c'
+srcHash: 'cd7656d0ee36'
 title: 애들레이드 식물원 여행 가이드 (4.7★)
 description: 애들레이드 식물원은 도심 동쪽 끝 노스 테라스에 있으며, 런들 몰에서 트램으로 잠깐이면 닿고 걸어가기에도 가깝습니다. 평점 4.7★(리뷰 10,832개)을 받은 이곳의 방문객 후기와 운영 시간, 여행 팁을 정리했습니다.
 quickAnswer: 애들레이드 식물원(Adelaide Botanic Garden)은 애들레이드 도심 동쪽 끝의 노스 테라스(North Terrace)에 있습니다. 런들 몰(Rundle Mall)에서 트램을 타면 금방이고, 걸어가도 멀지 않습니다. 팜 하우스와 바이센테니얼 온실, 월레미 소나무, 경제식물학 박물관까지 둘러보려면 두세 시간 정도 잡는 것이 좋습니다. 개장 시간은 계절에 따라 바뀌므로 방문 전에 공식 웹사이트를 꼭 확인하시기 바랍니다.

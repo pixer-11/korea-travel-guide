@@ -67,29 +67,15 @@ quickAnswer: >-
   evolving art project by artist Chalermchai Kositpipat, not an ancient ruin.
 faq:
   - q: How do I get to Wat Rong Khun from Chiang Rai city?
-    a: >-
-      It's about 13 km south of central Chiang Rai off Highway 1, roughly 20–25
-      minutes by taxi, Grab, songthaew, or rented scooter.
+    a: It's about 13 km south of central Chiang Rai off Highway 1, roughly 20–25 minutes by taxi, Grab, songthaew, or rented scooter.
   - q: How much time should I plan for the visit?
-    a: >-
-      Most visitors spend 60–90 minutes covering the entrance bridge, the main
-      Ubosot hall, the gold restroom pavilion, and the gift gallery.
+    a: Most visitors spend 60–90 minutes covering the entrance bridge, the main Ubosot hall, the gold restroom pavilion, and the gift gallery.
   - q: Is there an entrance fee?
-    a: >-
-      Yes, there's typically a small entrance fee for foreign visitors (often
-      just a token amount, with an extra charge if you want to enter the Ubosot
-      itself). Fees can change, so confirm current pricing on arrival or via the
-      temple's official channels.
+    a: Yes, there's typically a small entrance fee for foreign visitors (often just a token amount, with an extra charge if you want to enter the Ubosot itself). Fees can change, so confirm current pricing on arrival or via the temple's official channels.
   - q: What should I wear?
-    a: >-
-      Modest clothing is required — shoulders and knees covered, nothing sheer
-      or sleeveless. Bring a light scarf or shawl as backup in case you need
-      extra coverage.
+    a: Modest clothing is required — shoulders and knees covered, nothing sheer or sleeveless. Bring a light scarf or shawl as backup in case you need extra coverage.
   - q: Can I combine it with other sights nearby?
-    a: >-
-      Yes — the Blue Temple (Wat Rong Suea Ten) and the Black House (Baan Dam
-      Museum) are both in the Chiang Rai area and pair naturally with Wat Rong
-      Khun for a full day of the city's modern temple art.
+    a: Yes, the Blue Temple (Wat Rong Suea Ten) and the Black House (Baan Dam Museum) are both in the Chiang Rai area and pair naturally with Wat Rong Khun for a full day of the city's modern temple art.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-01'

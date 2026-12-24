@@ -1,7 +1,7 @@
 ---
 heldFinal: "2026-09-16: no photo exists to find. The venue patrol gave up after seven nights (Foursquare has none, Commons returns 17th-century manuscripts for the name), and a named restaurant may not publish photoless — that policy is events-only. Nothing for a tool to retry."
 title: 'Jo''s Burger: Where to Eat in Marseille'
-description: 'Jo''s Burger in Marseille, France — a new/trending spot: what it is, where it is, and how to visit.'
+description: Jo's Burger is a newly opened gourmet burger spot on rue Sainte, in Marseille's fashionable dining strip just south of the Vieux-Port, run by a self-declared world burger champion.
 country: France
 region: Marseille
 category: restaurant
@@ -9,7 +9,7 @@ pubDate: '2026-08-05'
 tags:
   - marseille
   - new & trending
-quickAnswer: Jo's Burger is a newly opened gourmet burger spot on rue Sainte, in Marseille's fashionable dining strip just south of the Vieux-Port, run by a self-declared world burger champion. It's already generating buzz among locals, so expect a wait at peak times — go right when service starts or later in the evening, and confirm current hours and whether reservations are accepted before heading over.
+quickAnswer: Jo's Burger is a newly opened gourmet burger spot on rue Sainte, in Marseille's fashionable dining strip just south of the Vieux-Port, run by a self-declared world burger champion. It's already generating buzz among locals, so expect a wait at peak times. Go right when service starts or later in the evening, and confirm current hours and whether reservations are accepted before heading over.
 faq:
   - q: Where exactly is Jo's Burger?
     a: It's on rue Sainte, a lively restaurant street just south of Marseille's Vieux-Port, within easy walking distance of Vieux-Port–Hôtel de Ville metro station (M1/M2).
@@ -20,7 +20,7 @@ faq:
   - q: What's the best time to go to avoid a wait?
     a: Early evening, right as dinner service starts on a weekday, is your best bet before the rue Sainte crowd builds later at night.
   - q: Should I check prices and hours before visiting?
-    a: Yes — as a very recent opening, its hours and menu are still settling in, so confirm both directly (by phone or their official channels) on the day you plan to visit.
+    a: Yes, as a very recent opening, its hours and menu are still settling in, so confirm both directly (by phone or their official channels) on the day you plan to visit.
 aiGenerated: true
 draft: true
 heldReason: wrong-venue-photo

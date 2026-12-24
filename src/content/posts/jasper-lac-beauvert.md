@@ -1,6 +1,6 @@
 ---
 title: "Lac Beauvert: Jasper Travel Guide (4.8★)"
-description: "Lac Beauvert is a small glacier-green lake a short drive east of the Jasper townsite, along Old Fort Point Road, with the Fairmont Jasper Park Lodge on its shore. 4.8★ (286 reviews) — what visitors say, hours, and tips."
+description: Lac Beauvert is a small glacier-green lake a short drive east of the Jasper townsite, along Old Fort Point Road, with the Fairmont Jasper Park Lodge on its shore. 4.8★ (286 reviews). What visitors say, hours, and tips.
 country: "Canada"
 region: "Jasper"
 category: "attraction"

@@ -4,7 +4,7 @@ slug: cappelle-la-grande-cappelle-la-grande-international-open-chess
 srcHash: '3d0325aec564'
 title: 卡佩勒拉格朗德国际象棋公开赛：日期、门票与场地（卡佩勒拉格朗德）
 description: 第43届卡佩勒拉格朗德国际象棋公开赛日程为2027年2月27日（星期六）至3月5日（星期五），比赛地点是敦刻尔克以南小镇卡佩勒拉格朗德的艺术宫（Palais des Arts）。
-quickAnswer: 第43届卡佩勒拉格朗德国际象棋公开赛日程为2027年2月27日（星期六）至3月5日（星期五），比赛地点是卡佩勒拉格朗德（Cappelle-la-Grande）的艺术宫（Palais des Arts）。这座小镇紧邻敦刻尔克南侧。报名、入场及各轮赛程均由主办方——当地棋会 L'Échiquier Cappellois 负责。大多数访客乘火车抵达敦刻尔克站，并在敦刻尔克住宿。
+quickAnswer: 第43届卡佩勒拉格朗德国际象棋公开赛日程为2027年2月27日（星期六）至3月5日（星期五），比赛地点是卡佩勒拉格朗德（Cappelle-la-Grande）的艺术宫（Palais des Arts）。这座小镇紧邻敦刻尔克南侧。报名、入场及各轮赛程均由主办方。当地棋会 L'Échiquier Cappellois 负责。大多数访客乘火车抵达敦刻尔克站，并在敦刻尔克住宿。
 faq:
   - q: 2027年卡佩勒拉格朗德国际公开赛在什么时候举行？
     a: 第43届比赛的日程为2027年2月27日（星期六）至3月5日（星期五）。每天的轮次安排由主办方 L'Échiquier Cappellois 公布。

@@ -1,9 +1,6 @@
 ---
 title: 'Douves du Château: Nantes Travel Guide (4.5★)'
-description: >-
-  The Douves du Château are the grassy moats ringing the Château des Ducs de
-  Bretagne in central Nantes, open daily 8:30 AM–7:00 PM and free to walk. 4.5★
-  (374 reviews) — what visitors say, hours, and tips.
+description: The Douves du Château are the grassy moats ringing the Château des Ducs de Bretagne in central Nantes, open daily 8:30 AM–7:00 PM and free to walk. 4.5★ (374 reviews). What visitors say, hours, and tips.
 country: France
 region: Nantes
 category: hidden-gem
@@ -57,26 +54,15 @@ quickAnswer: >-
   Give it 20-30 minutes as a loop, or longer if you linger on the grass.
 faq:
   - q: Is it free to visit the Douves du Château?
-    a: >-
-      Yes. The moat itself is open public space with no admission fee — only the
-      château's interior museum and towers require a ticket.
+    a: Yes. The moat itself is open public space with no admission fee. Only the château's interior museum and towers require a ticket.
   - q: What are the opening hours?
-    a: >-
-      The Douves du Château are open daily from 8:30 AM to 7:00 PM, matching the
-      château grounds' schedule.
+    a: The Douves du Château are open daily from 8:30 AM to 7:00 PM, matching the château grounds' schedule.
   - q: How do I get to Douves du Château?
-    a: >-
-      The entrance is at 4 Place Marc Elder in central Nantes, an easy walk from
-      Place du Commerce and reachable by tram into the city centre.
+    a: The entrance is at 4 Place Marc Elder in central Nantes, an easy walk from Place du Commerce and reachable by tram into the city centre.
   - q: How long should I spend there?
-    a: >-
-      A full loop of the moat paths takes about 20-30 minutes; allow longer if
-      you plan to sit on the lawns or combine it with the château courtyard.
+    a: A full loop of the moat paths takes about 20-30 minutes; allow longer if you plan to sit on the lawns or combine it with the château courtyard.
   - q: When is the best time to avoid crowds?
-    a: >-
-      Weekday mornings, shortly after the 8:30 AM opening, are the quietest —
-      weekend afternoons see the most visitors around the courtyard and main
-      paths.
+    a: Weekday mornings, shortly after the 8:30 AM opening, are the quietest — weekend afternoons see the most visitors around the courtyard and main paths.
 aiGenerated: true
 draft: false
 updatedDate: '2026-09-15'

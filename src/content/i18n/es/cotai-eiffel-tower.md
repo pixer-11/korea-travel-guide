@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cotai-eiffel-tower
-srcHash: '6a2dae40c30b'
+srcHash: '995dc70148f7'
 title: 'Torre Eiffel de Cotai: guía de viaje (4.6★)'
 description: Frente a The Parisian Macao, en el Cotai Strip de Macao, se alza una réplica de la Torre Eiffel a mitad de escala. Sus dos miradores dominan todo el distrito de resorts. Con una valoración de 4.6★ (1,534 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: La Torre Eiffel de Cotai es una réplica a mitad de escala del monumento parisino. Se levanta ante The Parisian Macao, en pleno Cotai Strip de Macao, y sus dos miradores ofrecen vistas de todo el distrito de resorts. Actualmente abre a diario de 12:00–9:15 PM. Como el horario varía a lo largo del año, conviene consultar antes la web oficial de The Parisian. Si quiere disfrutar de las vistas con luz natural y ver después la torre iluminada, vaya a última hora de la tarde.

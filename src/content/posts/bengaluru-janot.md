@@ -1,6 +1,6 @@
 ---
 title: 'Janot: Where to Eat in Bengaluru'
-description: 'Janot in Bengaluru, India — a new/trending spot: what it is, where it is, and how to visit.'
+description: Janot in Bengaluru is the first outpost outside Goa for chef Avinash Martins' celebrated coastal Goan restaurant, and it's currently one of the city's most talked-about tables.
 country: India
 region: Bengaluru
 category: restaurant
@@ -9,12 +9,12 @@ gallery: []
 tags:
   - bengaluru
   - new & trending
-quickAnswer: Janot in Bengaluru is the first outpost outside Goa for chef Avinash Martins' celebrated coastal Goan restaurant, and it's currently one of the city's most talked-about tables. Expect Goan-rooted plates built on Martins' reputation for reworking home-style recipes from that coast, served in a setting designed to echo Goa's sun and spice. Book ahead — demand has been high since opening — and confirm current hours and menu directly with the restaurant before you go.
+quickAnswer: Janot in Bengaluru is the first outpost outside Goa for chef Avinash Martins' celebrated coastal Goan restaurant, and it's currently one of the city's most talked-about tables. Expect Goan-rooted plates built on Martins' reputation for reworking home-style recipes from that coast, served in a setting designed to echo Goa's sun and spice. Book ahead (demand has been high since opening) and confirm current hours and menu directly with the restaurant before you go.
 faq:
   - q: Where exactly is Janot located in Bengaluru?
     a: Janot is a newly opened outpost in Bengaluru, marking chef Avinash Martins' first expansion of his Goa restaurant outside that state. Confirm the exact address and nearest metro station via the restaurant's official listing before visiting, as details for new openings can change.
   - q: Do I need a reservation at Janot?
-    a: Yes — as a newly opened, high-buzz restaurant from a well-known chef, Janot is likely to be busy, especially on weekends. Book ahead online or by phone rather than planning a walk-in.
+    a: Yes, as a newly opened, high-buzz restaurant from a well-known chef, Janot is likely to be busy, especially on weekends. Book ahead online or by phone rather than planning a walk-in.
   - q: What kind of food does Janot serve?
     a: Janot serves coastal Goan cuisine rooted in chef Avinash Martins' home-style and traditional recipes, going beyond the fish curry and vindaloo most visitors expect. Exact dishes may vary, so check the current menu before you go.
   - q: How much does a meal at Janot cost?

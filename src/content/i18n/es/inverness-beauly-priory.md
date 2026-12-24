@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: inverness-beauly-priory
-srcHash: 'b0000e2d6fab'
+srcHash: '848f0d04af6d'
 title: 'Priorato de Beauly: guía de viaje de Inverness (4.4★)'
 description: En el pueblo de Beauly, a unas 12 millas al oeste de Inverness y a pocos minutos a pie de la estación de tren, se conservan las ruinas sin techo de una iglesia del siglo XIII rodeadas de su cementerio. Con una valoración de 4.4★ (1,509 reseñas), recogemos las opiniones de los visitantes, el horario y algunos consejos.
 quickAnswer: El priorato de Beauly (Beauly Priory) es una iglesia del siglo XIII en ruinas y sin techo, rodeada de su cementerio. Se encuentra en el pueblo de Beauly, a unas 12 millas al oeste de Inverness y a pocos minutos a pie de la estación de tren. Según Google, el recinto está abierto las 24 horas. Para encontrarlo tranquilo, lo mejor es ir cualquier día entre las 7am–8am o a partir de las 7pm. La franja de mayor afluencia son los fines de semana entre las 10am y las 6pm.

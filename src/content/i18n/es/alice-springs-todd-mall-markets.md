@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: alice-springs-todd-mall-markets
-srcHash: '1f613fac8899'
+srcHash: 'fb925d17bb6c'
 title: 'Todd Mall Markets: guía de viaje de Alice Springs (4.1★)'
 description: Los domingos por la mañana, la calle peatonal Todd Mall de Alice Springs acoge el mercado callejero Todd Mall Markets, que de forma provisional se monta en los Council Lawns. Con una valoración de 4.1★ (110 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: Todd Mall Markets es un mercado callejero que se celebra los domingos por la mañana en Todd Mall, la calle peatonal de Alice Springs. Mientras dure su ubicación provisional, se instala en los Council Lawns. Por ahora solo abre los domingos, de 9am a 1pm, así que conviene organizar el fin de semana en función de ese horario y consultar el calendario de los organizadores antes de ir. Con una hora suele bastar. Después puede acercarse a pie a las galerías de arte aborigen y a Adelaide House, que quedan a pocos pasos.

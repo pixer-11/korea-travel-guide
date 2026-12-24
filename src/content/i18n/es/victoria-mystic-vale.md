@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: victoria-mystic-vale
-srcHash: 'f00237139a2a'
+srcHash: '9542db599244'
 title: 'Mystic Vale: guía de viaje de Victoria (4.8★)'
 description: En el extremo oriental del campus de la Universidad de Victoria, en Victoria (Saanich), se esconde Mystic Vale, un pequeño barranco boscoso al que se llega por el Alumni Chip Trail. Con una valoración de 4.8★ (168 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: En el extremo oriental del campus de la Universidad de Victoria, en Victoria (Saanich), se encuentra Mystic Vale, un pequeño barranco boscoso al que se accede por el Alumni Chip Trail. Para bajar hasta el arroyo Hobbs (Hobbs Creek) y volver, calcule entre 30–60 minutos. Conviene ir de día y con un calzado que aguante el barro.

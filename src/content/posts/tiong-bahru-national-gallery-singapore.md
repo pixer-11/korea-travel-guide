@@ -1,9 +1,6 @@
 ---
 title: 'National Gallery Singapore: Civic District Travel Guide (4.6★)'
-description: >-
-  National Gallery Singapore, the twin restored former City Hall and Supreme
-  Court buildings in the Civic District, opens daily 10am–7pm. 4.6★ (17,143
-  reviews) — what visitors say, hours, and tips.
+description: National Gallery Singapore, the twin restored former City Hall and Supreme Court buildings in the Civic District, opens daily 10am–7pm. 4.6★ (17,143 reviews). What visitors say, hours, and tips.
 country: Singapore
 region: Civic District
 category: attraction
@@ -53,31 +50,18 @@ place:
 tags:
   - civic district
   - museum
-quickAnswer: >-
-  National Gallery Singapore, the twin restored former City Hall and Supreme
-  Court buildings in the Civic District, opens daily 10am–7pm. Go right at
-  opening — the museum is quietest 10am–11am on both weekdays and weekends — and
-  avoid the noon–6pm weekend crush. Budget two to three hours to see the
-  highlights of its Southeast Asian art collection without rushing.
+quickAnswer: National Gallery Singapore, the twin restored former City Hall and Supreme Court buildings in the Civic District, opens daily 10am–7pm. Go right at opening (the museum is quietest 10am–11am on both weekdays and weekends) and avoid the noon–6pm weekend crush. Budget two to three hours to see the highlights of its Southeast Asian art collection without rushing.
 faq:
   - q: What are the opening hours?
-    a: '10am to 7pm, every day of the week, with no variation by day.'
+    a: 10am to 7pm, every day of the week, with no variation by day.
   - q: When is the quietest time to visit?
-    a: >-
-      Between 10am and 11am, on both weekdays and weekends — arrive right at
-      opening for the shortest lines.
+    a: Between 10am and 11am, on both weekdays and weekends. Arrive right at opening for the shortest lines.
   - q: How do I get there by MRT?
-    a: >-
-      Take City Hall MRT station (East-West Line or North-South Line) and use
-      Exit B, which brings you out right by the entrance.
+    a: Take City Hall MRT station (East-West Line or North-South Line) and use Exit B, which brings you out right by the entrance.
   - q: How long should I plan to spend inside?
-    a: >-
-      Two to three hours is realistic given the two connected historic buildings
-      and multiple floors of permanent collections.
+    a: Two to three hours is realistic given the two connected historic buildings and multiple floors of permanent collections.
   - q: What's nearby if I want to extend the visit?
-    a: >-
-      The Padang, Esplanade, and Merlion Park are all within a 10-15 minute
-      walk, making a Civic District half-day easy to plan.
+    a: The Padang, Esplanade, and Merlion Park are all within a 10-15 minute walk, making a Civic District half-day easy to plan.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-22'

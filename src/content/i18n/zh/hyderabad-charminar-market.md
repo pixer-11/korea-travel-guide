@@ -1,9 +1,9 @@
 ---
 lang: zh
 slug: hyderabad-charminar-market
-srcHash: '68f24b27b0b7'
+srcHash: '4bee722ed8cb'
 title: 查尔米纳尔市场（CHARMINAR MARKET）：海得拉巴旅行指南（4.2★）
-description: 查尔米纳尔市场是一处规模不大、评论稀少的市场，位于海得拉巴老城拉德巴扎（Laad Bazar，手镯一条街）的查尔米纳尔卡曼路（Charminar Kaman Rd），距查尔米纳尔（Charminar）地标古迹步行即到。4.2★（355条评论）——看看游客怎么说、营业时间和实用贴士。
+description: 查尔米纳尔市场是一处规模不大、评论稀少的市场，位于海得拉巴老城拉德巴扎（Laad Bazar，手镯一条街）的查尔米纳尔卡曼路（Charminar Kaman Rd），距查尔米纳尔（Charminar）地标古迹步行即到。4.2★（355条评论）。看看游客怎么说、营业时间和实用贴士。
 quickAnswer: 查尔米纳尔市场是一处规模不大、评论稀少的市场，位于海得拉巴老城拉德巴扎（手镯一条街）的查尔米纳尔卡曼路上，距查尔米纳尔地标古迹步行即到。这里每天上午9点开到晚上10点半。周末最清静的时段是上午9点到晚上7点，建议白天前来，把热闹的傍晚时段留给人潮。
 faq:
   - q: 什么时候去查尔米纳尔市场人最少？

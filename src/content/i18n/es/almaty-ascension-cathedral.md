@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: almaty-ascension-cathedral
-srcHash: '171343837f19'
+srcHash: '40e20a929d41'
 title: 'Catedral de la Ascensión: guía de viaje de Almaty (4.8★)'
 description: En pleno centro de Almaty, dentro del Parque Panfilov, se alza la Catedral de la Ascensión, un templo ortodoxo ruso de madera consagrado en 1907 donde todavía se celebran oficios con regularidad. Con 4.8★ (7,169 reseñas), reunimos aquí las opiniones de los visitantes, los horarios y varios consejos prácticos.
 quickAnswer: En pleno centro de Almaty, dentro del Parque Panfilov, se alza la Catedral de la Ascensión, un templo ortodoxo ruso de madera consagrado en 1907 en el que todavía se celebran oficios con regularidad. Entre el interior y los alrededores del parque bastan 30–45 minutos. Los momentos más tranquilos son de 10am–11am entre semana y de 7am–10am el fin de semana. Conviene evitar la franja de 3pm–6pm del sábado y el domingo, cuando hay más gente.

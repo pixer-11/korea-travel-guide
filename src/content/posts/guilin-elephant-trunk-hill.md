@@ -1,9 +1,6 @@
 ---
 title: 'Elephant Trunk Hill: Guilin Travel Guide (4.3★)'
-description: >-
-  Elephant Trunk Hill sits where the Li River and Taohua (Peach Blossom) River
-  meet in central Guilin, a short taxi or bike ride from most downtown hotels.
-  4.3★ (401 reviews) — what visitors say, hours, and tips.
+description: Elephant Trunk Hill sits where the Li River and Taohua (Peach Blossom) River meet in central Guilin, a short taxi or bike ride from most downtown hotels. 4.3★ (401 reviews). What visitors say, hours, and tips.
 country: China
 region: Guilin
 category: attraction

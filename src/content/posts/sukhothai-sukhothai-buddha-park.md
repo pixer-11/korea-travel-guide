@@ -1,10 +1,6 @@
 ---
 title: 'Sukhothai Buddha Park: Travel Guide (4.5★)'
-description: >-
-  Sukhothai Buddha Park is a quiet, gently overgrown compound of Buddha statues
-  on Soi Si Sukho, open daily 6am–6pm, that most visitors pair with a bike ride
-  around the nearby Sukhothai Historical Park. 4.5★ (167 reviews) — what
-  visitors say, hours, and tips.
+description: Sukhothai Buddha Park is a quiet, gently overgrown compound of Buddha statues on Soi Si Sukho, open daily 6am–6pm, that most visitors pair with a bike ride around the nearby Sukhothai Historical Park. 4.5★ (167 reviews). What visitors say, hours, and tips.
 country: Thailand
 region: Sukhothai
 category: attraction
@@ -63,26 +59,15 @@ quickAnswer: >-
   minutes to an hour, and bring water since shade is limited.
 faq:
   - q: How do I get to Sukhothai Buddha Park?
-    a: >-
-      It's a short scooter or bicycle ride from Sukhothai's old town at 30 Soi
-      Si Sukho, Tambon Thani. There's no train station nearby; most travelers
-      arrive in Sukhothai by bus from Bangkok, Chiang Mai, or Phitsanulok.
+    a: It's a short scooter or bicycle ride from Sukhothai's old town at 30 Soi Si Sukho, Tambon Thani. There's no train station nearby; most travelers arrive in Sukhothai by bus from Bangkok, Chiang Mai, or Phitsanulok.
   - q: What are the opening hours?
-    a: >-
-      The park is open daily from 6:00 AM to 6:00 PM, with no closing days
-      listed.
+    a: The park is open daily from 6:00 AM to 6:00 PM, with no closing days listed.
   - q: When is the quietest time to visit?
-    a: >-
-      On weekdays it's calmest between 11am and 3pm. On weekends, go between 2pm
-      and 6pm — weekend mornings from 7am to noon are the busiest.
+    a: On weekdays it's calmest between 11am and 3pm. On weekends, go between 2pm and 6pm. Weekend mornings from 7am to noon are the busiest.
   - q: How long should I spend there?
-    a: >-
-      Most visitors spend 45 minutes to an hour walking the grounds at an
-      unhurried pace.
+    a: Most visitors spend 45 minutes to an hour walking the grounds at an unhurried pace.
   - q: What else is nearby?
-    a: >-
-      Sukhothai Historical Park, a UNESCO World Heritage Site with the city's
-      famous temple ruins, is close enough to combine into the same day trip.
+    a: Sukhothai Historical Park, a UNESCO World Heritage Site with the city's famous temple ruins, is close enough to combine into the same day trip.
 aiGenerated: true
 draft: false
 photoless: true

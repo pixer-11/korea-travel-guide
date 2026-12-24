@@ -1,6 +1,6 @@
 ---
 title: "Hatley Castle: Victoria Travel Guide (4.6★)"
-description: "Hatley Castle sits on the Royal Roads University campus in Colwood, about a 25-minute drive west of downtown Victoria, with formal gardens, a small museum and guided castle tours. 4.6★ (4,381 reviews) — what visitors say, hours, and tips."
+description: Hatley Castle sits on the Royal Roads University campus in Colwood, about a 25-minute drive west of downtown Victoria, with formal gardens, a small museum and guided castle tours. 4.6★ (4,381 reviews). What visitors say, hours, and tips.
 country: "Canada"
 region: "Victoria"
 category: "attraction"

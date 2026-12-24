@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: kep-angkor-national-museum
-srcHash: '8c602cd0edf5'
+srcHash: '1d189aedfb7c'
 title: 暹粒吴哥国家博物馆旅行指南（4.5★）
 description: 吴哥国家博物馆位于暹粒的西哈努克大道（Vithei Preah Sihanouk Ave），从市中心步行或乘嘟嘟车很快就到，每天早上8:30–下午6:00开放。评分4.5★（6,574条评价），本文汇总游客评价、开放时间和参观建议。
 quickAnswer: 吴哥国家博物馆位于暹粒的西哈努克大道（Vithei Preah Sihanouk Ave），从市中心步行或乘嘟嘟车很快就到，每天早上8:30–下午6:00开放。刚开门后的上午9点至10点之间旅游大巴还没到，馆内最清静；周末下午1点–6点人流最多，最好避开。参观大约需要两小时，建议先看博物馆，再去吴哥考古公园，别反过来。

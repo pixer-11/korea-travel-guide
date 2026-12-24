@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: oxford-turf-tavern
-srcHash: 'f0ed7bd639ed'
+srcHash: '2b2d148e76e8'
 title: 牛津特夫酒馆（Turf Tavern）旅行指南（4.5★）
 description: 特夫酒馆位于牛津市中心4 Bath Place，从叹息桥附近的霍利韦尔街和新学院巷拐进窄巷即可到达。评分4.5★（7,340条评价），本文汇总游客评价、营业时间和实用建议。
 quickAnswer: 特夫酒馆是牛津市中心的一家老酒馆，地址为4 Bath Place。从叹息桥附近的霍利韦尔街（Holywell Street）或新学院巷（New College Lane）拐进窄巷，就能走到这里。酒馆自1831年起供应真麦酒和经典酒馆餐，啤酒花园就在古城墙脚下。工作日上午11点至下午2点以及晚上10点以后人最少。周末下午1点至晚上9点最拥挤，尽量避开这个时段。

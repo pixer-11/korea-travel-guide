@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: chennai-arulmigu-marundeeswarar-temple
-srcHash: '9917d167cdbd'
+srcHash: 'b27db2ee057a'
 title: 'Templo Arulmigu Marundeeswarar: Guía de viaje de Chennai (4.8★)'
 description: 'El templo Arulmigu Marundeeswarar, en Thiruvanmiyur, al sur de Chennai, es un templo de Shiva célebre por sus propiedades curativas, abierto todos los días de 5:30 a 12:00 y de 16:00 a 21:00. 4.8★ (15.268 reseñas): qué opinan los visitantes, horarios y consejos.'
 quickAnswer: El templo Arulmigu Marundeeswarar, en Thiruvanmiyur, al sur de Chennai, es un templo de Shiva célebre por sus propiedades curativas, abierto todos los días de 5:30 a 12:00 y de 16:00 a 21:00. Los fines de semana hay mucha afluencia de 8:00 a 12:00 y de 17:00 a 21:00, así que una mañana entre semana justo a la apertura, mucho antes del tramo concurrido de 17:00 a 21:00 entre semana, es la mejor forma de evitar aglomeraciones. Conviene reservar entre 45 minutos y una hora, más si se va un lunes por la tarde, cuando crece la afluencia de fieles de Shiva.

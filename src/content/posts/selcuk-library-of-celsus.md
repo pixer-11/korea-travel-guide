@@ -1,10 +1,6 @@
 ---
 title: 'Library of Celsus: Selcuk Travel Guide (4.8★)'
-description: >-
-  The Library of Celsus is the two-story marble facade at the heart of Ephesus,
-  and it's worth timing your visit around: aim for opening at 8am, or weekends
-  before 10am, to see it before the tour buses fill the terrace. 4.8★ (11,067
-  reviews) — what visitors say, hours, and tips.
+description: 'The Library of Celsus is the two-story marble facade at the heart of Ephesus, and it''s worth timing your visit around: aim for opening at 8am, or weekends before 10am, to see it before the tour buses fill the terrace. 4.8★ (11,067 reviews). What visitors say, hours, and tips.'
 country: Turkey
 region: Selcuk
 category: attraction
@@ -60,38 +56,18 @@ place:
 tags:
   - selcuk
   - museum
-quickAnswer: >-
-  The Library of Celsus is the two-story marble facade at the heart of Ephesus,
-  and it's worth timing your visit around: aim for opening at 8am, or weekends
-  before 10am, to see it before the tour buses fill the terrace. Enter from
-  either the upper (Magnesian Gate) or lower (Harbor Street) entrance and allow
-  a full half-day for the whole Ephesus site. Weekends get slammed between 11am
-  and 5pm — avoid that window if you can.
+quickAnswer: 'The Library of Celsus is the two-story marble facade at the heart of Ephesus, and it''s worth timing your visit around: aim for opening at 8am, or weekends before 10am, to see it before the tour buses fill the terrace. Enter from either the upper (Magnesian Gate) or lower (Harbor Street) entrance and allow a full half-day for the whole Ephesus site. Weekends get slammed between 11am and 5pm. Avoid that window if you can.'
 faq:
   - q: What are the opening hours for the Library of Celsus?
-    a: >-
-      The Ephesus site, including the Library of Celsus, is open daily from 8:00
-      AM to 6:00 PM year-round, with no midday closure.
+    a: The Ephesus site, including the Library of Celsus, is open daily from 8:00 AM to 6:00 PM year-round, with no midday closure.
   - q: When is the quietest time to visit?
-    a: >-
-      On weekdays the crowd stays fairly steady across the full 8am–6pm window.
-      On weekends, arrive between 8am and 10am — the busiest stretch is 11am to
-      5pm, and it's worth avoiding.
+    a: On weekdays the crowd stays fairly steady across the full 8am–6pm window. On weekends, arrive between 8am and 10am. The busiest stretch is 11am to 5pm, and it's worth avoiding.
   - q: How do I get to the Library of Celsus from Selçuk?
-    a: >-
-      It's about 3km from central Selçuk. Taxis and dolmuş minibuses run
-      frequently, and most hotels can arrange transport or a guided tour
-      directly to the Ephesus entrance gates.
+    a: It's about 3km from central Selçuk. Taxis and dolmuş minibuses run frequently, and most hotels can arrange transport or a guided tour directly to the Ephesus entrance gates.
   - q: How long should I plan to spend there?
-    a: >-
-      Budget three to four hours for the full Ephesus site at a relaxed pace;
-      the Library of Celsus itself is a highlight you'll reach roughly
-      two-thirds through the standard walking route from the upper entrance.
+    a: Budget three to four hours for the full Ephesus site at a relaxed pace; the Library of Celsus itself is a highlight you'll reach roughly two-thirds through the standard walking route from the upper entrance.
   - q: Is the facade original or reconstructed?
-    a: >-
-      Much of what you see today is a 1970s anastylosis — original marble
-      fragments reassembled after an earlier earthquake collapse — rather than
-      an untouched ancient structure.
+    a: Much of what you see today is a 1970s anastylosis — original marble fragments reassembled after an earlier earthquake collapse — rather than an untouched ancient structure.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-23'

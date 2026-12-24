@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: adelaide-adelaide-himeji-garden
-srcHash: '56543bf190b9'
+srcHash: 'c646e6061281'
 title: 'Jardín Himeji de Adelaida: guía de viaje (4.7★)'
 description: 'En la esquina de South Terrace con Glen Osmond Road, en el límite sur del centro de Adelaida, se encuentra el Jardín Himeji, un pequeño jardín japonés tradicional. 4.7★ (3,487 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En la esquina de South Terrace con Glen Osmond Road, en el límite sur del centro de Adelaida, se encuentra el Jardín Himeji (Adelaide Himeji Garden), un pequeño jardín japonés tradicional. Abre todos los días de 8am a 5:30pm. Lo ideal es ir entre las 8am y las 10am entre semana, o de 8am a 9am los fines de semana, ya que los sábados y domingos se llena de 10am a 5pm.

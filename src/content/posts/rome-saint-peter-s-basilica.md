@@ -1,10 +1,6 @@
 ---
 title: 'Saint Peter s Basilica: Rome Travel Guide (4.8★)'
-description: >-
-  Go right at 7am when the doors open, or after 5pm — the basilica keeps the
-  same 7:00 AM–7:10 PM hours daily, and the crush of tour groups builds fast
-  between 10am and 2pm on weekends. 4.8★ (185,844 reviews) — what visitors say,
-  hours, and tips.
+description: Go right at 7am when the doors open, or after 5pm — the basilica keeps the same 7:00 AM–7:10 PM hours daily, and the crush of tour groups builds fast between 10am and 2pm on weekends. 4.8★ (185,844 reviews). What visitors say, hours, and tips.
 country: Italy
 region: Rome
 category: attraction
@@ -73,30 +69,15 @@ quickAnswer: >-
   basilica alone (more if you're climbing the dome).
 faq:
   - q: How much does it cost to enter Saint Peter's Basilica?
-    a: >-
-      Entry to the basilica itself is free. The dome climb and access to the
-      Vatican Museums/Sistine Chapel are separate paid tickets — confirm current
-      prices at the official Vatican website before you go, as these change
-      periodically.
+    a: Entry to the basilica itself is free. The dome climb and access to the Vatican Museums/Sistine Chapel are separate paid tickets. Confirm current prices at the official Vatican website before you go, as these change periodically.
   - q: What's the quietest time to visit?
-    a: >-
-      Right at opening, 7am, on any day of the week tends to be calmest. Avoid
-      10am–2pm on weekends, when foot traffic peaks with tour groups and
-      day-trippers.
+    a: Right at opening, 7am, on any day of the week tends to be calmest. Avoid 10am–2pm on weekends, when foot traffic peaks with tour groups and day-trippers.
   - q: How do I get to Saint Peter's Basilica by public transport?
-    a: >-
-      Take Metro Line A to Ottaviano–San Pietro station, then walk about 10
-      minutes down Via Ottaviano to the colonnade. Bus lines 40, 62, and 64 also
-      stop nearby.
+    a: Take Metro Line A to Ottaviano–San Pietro station, then walk about 10 minutes down Via Ottaviano to the colonnade. Bus lines 40, 62, and 64 also stop nearby.
   - q: How long should I plan to spend there?
-    a: >-
-      Budget 1.5–2 hours for the basilica interior alone, including the Pietà,
-      the baldachin, and the Grottoes. Add another hour or more if you're
-      climbing the dome.
+    a: Budget 1.5–2 hours for the basilica interior alone, including the Pietà, the baldachin, and the Grottoes. Add another hour or more if you're climbing the dome.
   - q: Is there a dress code?
-    a: >-
-      Yes, strictly enforced: shoulders and knees must be covered for all
-      visitors, regardless of weather or how far you've traveled to get there.
+    a: 'Yes, strictly enforced: shoulders and knees must be covered for all visitors, regardless of weather or how far you''ve traveled to get there.'
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-08'

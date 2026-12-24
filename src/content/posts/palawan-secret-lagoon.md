@@ -41,29 +41,15 @@ quickAnswer: >-
   rather than a full beach day.
 faq:
   - q: How do you get into Secret Lagoon?
-    a: >-
-      You can only enter by swimming through a narrow, partially submerged
-      opening in the limestone cliff — there's no walking path or land entrance.
-      Boat crews will tell you if the tide makes it passable that day.
+    a: You can only enter by swimming through a narrow, partially submerged opening in the limestone cliff. There's no walking path or land entrance. Boat crews will tell you if the tide makes it passable that day.
   - q: Is Secret Lagoon included in El Nido island-hopping tours?
-    a: >-
-      Yes, it's typically one of four to five stops on the standard 'Tour A'
-      boat circuit, alongside Big Lagoon, Small Lagoon, and Shimizu Island,
-      bookable through resorts or tour operators in El Nido town.
+    a: Yes, it's typically one of four to five stops on the standard 'Tour A' boat circuit, alongside Big Lagoon, Small Lagoon, and Shimizu Island, bookable through resorts or tour operators in El Nido town.
   - q: How long do you spend at Secret Lagoon?
-    a: >-
-      Most visits last around 20-30 minutes, since it's a small enclosed pool
-      rather than a beach to linger on — groups are cycled through due to the
-      tight cave entrance.
+    a: Most visits last around 20-30 minutes, since it's a small enclosed pool rather than a beach to linger on. Groups are cycled through due to the tight cave entrance.
   - q: When is the best time to visit to avoid crowds?
-    a: >-
-      Book the first morning tour departure out of El Nido; the lagoon gets
-      busier as more boats arrive mid-morning through midday.
+    a: Book the first morning tour departure out of El Nido; the lagoon gets busier as more boats arrive mid-morning through midday.
   - q: What's the best season to visit?
-    a: >-
-      November through May (dry season) offers calmer seas and a more reliable
-      swim-through entrance; June to October's wetter, choppier conditions can
-      sometimes force operators to skip this stop entirely.
+    a: November through May (dry season) offers calmer seas and a more reliable swim-through entrance; June to October's wetter, choppier conditions can sometimes force operators to skip this stop entirely.
 aiGenerated: true
 draft: false
 updatedDate: '2026-10-18'

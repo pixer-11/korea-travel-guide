@@ -1,9 +1,6 @@
 ---
 title: 'Lama Temple: Beijing Travel Guide (4.7★)'
-description: >-
-  Lama Temple (Yonghegong) sits on Yonghegong Dajie in northeastern Dongcheng,
-  right by its own subway stop of the same name. 4.7★ (1,317 reviews) — what
-  visitors say, hours, and tips.
+description: Lama Temple (Yonghegong) sits on Yonghegong Dajie in northeastern Dongcheng, right by its own subway stop of the same name. 4.7★ (1,317 reviews). What visitors say, hours, and tips.
 country: China
 region: Beijing
 category: attraction

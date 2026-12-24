@@ -1,6 +1,6 @@
 ---
 title: "Old Cataract: Aswan Travel Guide (4.9★)"
-description: "The Old Cataract in Aswan is the Victorian palace hotel on Abtal Al Tahrir street at the southern end of the Corniche, with a terrace looking straight across the Nile to Elephantine Island. 4.9★ (9,951 reviews) — what visitors say, hours, and tips."
+description: The Old Cataract in Aswan is the Victorian palace hotel on Abtal Al Tahrir street at the southern end of the Corniche, with a terrace looking straight across the Nile to Elephantine Island. 4.9★ (9,951 reviews). What visitors say, hours, and tips.
 country: "Egypt"
 region: "Aswan"
 category: "hidden-gem"

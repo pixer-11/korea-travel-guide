@@ -1,9 +1,6 @@
 ---
 title: 'Lakshman Jhula: Rishikesh Travel Guide (4.5★)'
-description: >-
-  Lakshman Jhula is the iron suspension bridge over the Ganges at Tapovan and
-  Jonk, about 5 km upstream of central Rishikesh. 4.5★ (6,677 reviews) — what
-  visitors say, hours, and tips.
+description: Lakshman Jhula is the iron suspension bridge over the Ganges at Tapovan and Jonk, about 5 km upstream of central Rishikesh. 4.5★ (6,677 reviews). What visitors say, hours, and tips.
 country: India
 region: Rishikesh
 category: hidden-gem

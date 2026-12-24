@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: kaikoura-kaikoura-lookout
-srcHash: '20c0c6a7f14d'
+srcHash: '3940573befec'
 title: 凯库拉观景台旅行指南（4.7★）
 description: 凯库拉观景台位于凯库拉南湾的274 Scarborough Street，地处小镇上方的山坡。评分4.7★（628条评价），本文汇总游客评价、开放时间与实用贴士。
 quickAnswer: 凯库拉观景台位于凯库拉南湾的274 Scarborough Street，地处小镇上方的山坡。站在这里，南北两湾、凯库拉半岛和西沃德凯库拉山脉（Seaward Kaikōura Range）尽收眼底。周末早上7点到9点人最少；中午12点到晚上11点是高峰时段，最好避开。

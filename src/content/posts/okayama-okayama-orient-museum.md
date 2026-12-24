@@ -1,9 +1,6 @@
 ---
 title: 'Okayama Orient Museum: Travel Guide (4.3★)'
-description: >-
-  Okayama Orient Museum sits in Tenjinchō, Kita Ward, a short walk from the
-  Shiroshita tram stop and on the same street as the Okayama Prefectural Museum
-  of Art. 4.3★ (623 reviews) — what visitors say, hours, and tips.
+description: Okayama Orient Museum sits in Tenjinchō, Kita Ward, a short walk from the Shiroshita tram stop and on the same street as the Okayama Prefectural Museum of Art. 4.3★ (623 reviews). What visitors say, hours, and tips.
 country: Japan
 region: Okayama
 category: attraction

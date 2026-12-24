@@ -1,11 +1,6 @@
 ---
 title: 'View Rooftop: Bangkok Travel Guide (4.8★)'
-description: >-
-  View Rooftop sits on the 9th floor of the Novotel Bangkok Platinum Pratunam, a
-  low-key perch (not one of the 60-plus-floor giants) that trades altitude for
-  value — cold drinks, a pool-bar setting, and a wraparound skyline view over
-  the Pratunam garment district. 4.8★ (2,421 reviews) — what visitors say,
-  hours, and tips.
+description: View Rooftop sits on the 9th floor of the Novotel Bangkok Platinum Pratunam, a low-key perch (not one of the 60-plus-floor giants) that trades altitude for value — cold drinks, a pool-bar setting, and a wraparound skyline view over the Pratunam garment district. 4.8★ (2,421 reviews). What visitors say, hours, and tips.
 country: Thailand
 region: Bangkok
 category: trendy
@@ -47,30 +42,15 @@ quickAnswer: >-
   heading up.
 faq:
   - q: How do I get to View Rooftop?
-    a: >-
-      It's on the 9th floor of the Novotel Bangkok Platinum Pratunam on Thanon
-      Phetchaburi. The nearest BTS stations are Chit Lom and Phaya Thai, but a
-      Grab or taxi directly to the hotel is usually the easiest route given
-      Bangkok traffic.
+    a: It's on the 9th floor of the Novotel Bangkok Platinum Pratunam on Thanon Phetchaburi. The nearest BTS stations are Chit Lom and Phaya Thai, but a Grab or taxi directly to the hotel is usually the easiest route given Bangkok traffic.
   - q: What's the best time to visit?
-    a: >-
-      Aim for the hour before sunset so you catch the light change over the
-      skyline, then stay as it lights up in the evening. Weeknights are
-      generally quieter than Friday and Saturday nights.
+    a: Aim for the hour before sunset so you catch the light change over the skyline, then stay as it lights up in the evening. Weeknights are generally quieter than Friday and Saturday nights.
   - q: How much does it cost?
-    a: >-
-      There's no cover charge to know of, but expect to pay mid-range hotel-bar
-      prices for cocktails, wine, or beer. It's priced as a drinks-and-snacks
-      spot rather than a full dinner venue.
+    a: There's no cover charge to know of, but expect to pay mid-range hotel-bar prices for cocktails, wine, or beer. It's priced as a drinks-and-snacks spot rather than a full dinner venue.
   - q: How long should I plan to stay?
-    a: >-
-      Most visitors spend one to two hours here — enough time for a couple of
-      drinks and the sunset transition — before heading elsewhere for dinner.
+    a: Most visitors spend one to two hours here (enough time for a couple of drinks and the sunset transition) before heading elsewhere for dinner.
   - q: What's nearby?
-    a: >-
-      Platinum Fashion Mall is right next door, making this a convenient rest
-      stop during a shopping trip, and Pratunam Market and the Baiyoke Sky Tower
-      area are both within easy reach.
+    a: Platinum Fashion Mall is right next door, making this a convenient rest stop during a shopping trip, and Pratunam Market and the Baiyoke Sky Tower area are both within easy reach.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-27'

@@ -1,9 +1,9 @@
 ---
 lang: zh
 slug: washington-dc-unconventional-diner
-srcHash: '9d4083540b65'
+srcHash: 'efd736fb8aa4'
 title: Unconventional Diner:华盛顿DC美食推荐(4.7★)
-description: Unconventional Diner位于Shaw区9th Street NW,每天早7点到晚10点供应高档美式家常菜。4.7★(9,902条评价)——游客评价、营业时间与实用建议。
+description: Unconventional Diner位于Shaw区9th Street NW,每天早7点到晚10点供应高档美式家常菜。4.7★(9,902条评价)。游客评价、营业时间与实用建议。
 quickAnswer: Unconventional Diner位于Shaw区9th Street NW,每天早7点到晚10点供应高档美式家常菜。早餐时段可以点比司吉(biscuits)和培根油爆米花，晚一些则推荐炸鸡和汉堡。工作日上午9点前是避开排队、顺利拿到座位的最佳时机。
 faq:
   - q: 在Unconventional Diner用餐需要预订吗?
@@ -63,7 +63,7 @@ Unconventional Diner并不想做成一家油腻腻的路边餐馆，也不想变
 
 - 刷卡支付很常见，现金也可以使用
 - 小费遵循美国餐厅一般惯例，约为18%至20%
-- 请在桌边点餐——尽管店名带有"diner"(快餐店)字样，但这里并非柜台自取式服务
+- 请在桌边点餐：尽管店名带有"diner"(快餐店)字样，但这里并非柜台自取式服务
 - 可以问一下当天的比司吉口味，口味每天都会变化，菜单上并不一定会印出来
 
 游客最容易犯的错误，就是把这里当成快速用餐的路边小馆，匆匆吃完就走。厨房出餐的节奏和普通正式餐厅相当，所以最好预留一个小时，而不是十五分钟。
@@ -72,4 +72,4 @@ Unconventional Diner并不想做成一家油腻腻的路边餐馆，也不想变
 
 Shaw区值得多花些时间慢慢逛。Blagden Alley一带聚集的酒吧区，往南步行不远即可到达；而在Shaw/Howard University地铁站沿线一带，也有几家值得专程一去的咖啡烘焙店。
 
-如果还有余力,Convention Center离这里也不远，足以把行程延伸一下，顺路看看DC一些著名的壁画和街头艺术作品——这些作品主要集中在此处以北和以西的几个街区。
+如果还有余力,Convention Center离这里也不远，足以把行程延伸一下，顺路看看DC一些著名的壁画和街头艺术作品。这些作品主要集中在此处以北和以西的几个街区。

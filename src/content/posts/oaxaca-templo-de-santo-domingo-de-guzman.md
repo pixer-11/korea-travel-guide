@@ -1,9 +1,6 @@
 ---
 title: 'Templo de Santo Domingo de Guzmán: Oaxaca Travel Guide'
-description: >-
-  Templo de Santo Domingo de Guzmán stands at the top of the pedestrian Andador
-  Macedonio Alcalá in Oaxaca's Centro, about a 10-minute walk north of the
-  Zócalo. 4.8★ (19,302 reviews) — what visitors say, hours, and tips.
+description: Templo de Santo Domingo de Guzmán stands at the top of the pedestrian Andador Macedonio Alcalá in Oaxaca's Centro, about a 10-minute walk north of the Zócalo. 4.8★ (19,302 reviews). What visitors say, hours, and tips.
 country: Mexico
 region: Oaxaca
 category: attraction

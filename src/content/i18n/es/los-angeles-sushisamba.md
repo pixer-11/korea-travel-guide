@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: los-angeles-sushisamba
-srcHash: '993be59bc022'
+srcHash: '1a8118bdbd6d'
 title: 'SushiSamba: guía de viaje de Los Ángeles'
-description: 'Todo sobre SushiSamba, la nueva sensación de Los Ángeles (Estados Unidos): qué es, dónde se encuentra y cómo organizar la visita.'
+description: En marzo de 2026, SushiSamba abrió sus puertas en West Hollywood.
 quickAnswer: En marzo de 2026, SushiSamba abrió sus puertas en West Hollywood. Su enorme azotea de varios niveles trae la fusión japonesa, peruana y brasileña a la zona del Strip, donde hoy se libra la batalla más reciente por conseguir mesa. No deje de probar el atún picante Kari Kari ni el tiradito de toro con trufa negra. Conviene reservar con mucha antelación, porque se trata de una de las aperturas más comentadas del año en la ciudad. Antes de ir, consulte directamente con el restaurante los horarios vigentes y los plazos de reserva.
 faq:
   - q: ¿Dónde se encuentra exactamente SushiSamba Los Ángeles?

@@ -1,6 +1,6 @@
 ---
 title: "National Museum of Australia: Canberra Travel Guide (4.5★)"
-description: "The National Museum of Australia sits on the Acton Peninsula in Canberra, on the shore of Lake Burley Griffin, and covers 50,000 years of Australian history in one riverside building. 4.5★ (8,760 reviews) — what visitors say, hours, and tips."
+description: The National Museum of Australia sits on the Acton Peninsula in Canberra, on the shore of Lake Burley Griffin, and covers 50,000 years of Australian history in one riverside building. 4.5★ (8,760 reviews). What visitors say, hours, and tips.
 country: "Australia"
 region: "Canberra"
 category: "attraction"

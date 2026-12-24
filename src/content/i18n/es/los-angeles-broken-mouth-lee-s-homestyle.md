@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: los-angeles-broken-mouth-lee-s-homestyle
-srcHash: 'b52179348b3d'
+srcHash: '6af7446d378d'
 title: 'Broken Mouth: Lee''s Homestyle: guía de viaje de Los Ángeles'
-description: 'Broken Mouth: Lee''s Homestyle en Los Ángeles, Estados Unidos, es un local nuevo y en pleno auge: qué es, dónde está y cómo visitarlo.'
+description: 'Broken Mouth: Lee''s Homestyle es un puesto hawaiano-coreano escondido dentro de un food court del centro de Los Ángeles (Downtown Los Angeles), dirigido por Tim Lee y famoso por el LA Meat Jun original y por sus camarones al ajillo.'
 quickAnswer: 'Broken Mouth: Lee''s Homestyle es un puesto hawaiano-coreano escondido dentro de un food court del centro de Los Ángeles (Downtown Los Angeles), dirigido por Tim Lee y famoso por el LA Meat Jun original y por sus camarones al ajillo. Saltó a la fama nacional al ocupar el puesto #7 en la lista Top 100 de Yelp de 2026 para restaurantes de Estados Unidos, por lo que las filas pueden formarse rápido a la hora del almuerzo. Conviene confirmar el horario vigente antes de ir, ya que los puestos dentro de food courts suelen manejar horarios más ajustados o cambiantes que los restaurantes independientes.'
 faq:
   - q: '¿Dónde está exactamente Broken Mouth: Lee''s Homestyle?'

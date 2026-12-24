@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: adelaide-art-gallery-of-south-australia
-srcHash: 'b8dc6a6ba6c3'
+srcHash: 'ccbf3dc25153'
 title: 'Galería de Arte de Australia Meridional: guía de viaje de Adelaida (4.7★)'
 description: 'En el 490 de North Terrace, en pleno centro de Adelaida, la Galería de Arte de Australia Meridional (Art Gallery of South Australia) comparte manzana con el Museo de Australia Meridional y queda a pocos pasos del Jardín Botánico. Valoración de 4.7★ (4,645 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: La Galería de Arte de Australia Meridional (Art Gallery of South Australia) se encuentra en el 490 de North Terrace, en el centro de Adelaida. Tiene al lado el Museo de Australia Meridional (South Australian Museum), y el Jardín Botánico queda a un corto paseo. Actualmente abre todos los días de 10am–5pm. Las franjas más tranquilas suelen ser de 10am–11am y de 4pm–5pm, así que conviene evitar los fines de semana entre las 12pm y las 3pm. Para recorrer las colecciones australiana y aborigen, calcule entre dos y tres horas.

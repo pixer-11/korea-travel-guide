@@ -1,9 +1,6 @@
 ---
 title: 'Lingaraj Temple: Bhubaneswar Travel Guide (4.7★)'
-description: >-
-  Lingaraj Temple in Old Town, Bhubaneswar is open daily from 6:30am to 7:30pm,
-  and the calmest window to visit is 7am–8am, any day of the week. 4.7★ (45,531
-  reviews) — what visitors say, hours, and tips.
+description: Lingaraj Temple in Old Town, Bhubaneswar is open daily from 6:30am to 7:30pm, and the calmest window to visit is 7am–8am, any day of the week. 4.7★ (45,531 reviews). What visitors say, hours, and tips.
 country: India
 region: Bhubaneswar
 category: attraction

@@ -1,6 +1,6 @@
 ---
 title: "Gudauri View Point: Travel Guide (4.8★)"
-description: "Gudauri View Point sits on the Georgian Military Road just north of Gudauri, where the painted concrete Russia–Georgia Friendship Monument curves over a deep valley of the Greater Caucasus. 4.8★ (10,460 reviews) — what visitors say, hours, and tips."
+description: Gudauri View Point sits on the Georgian Military Road just north of Gudauri, where the painted concrete Russia–Georgia Friendship Monument curves over a deep valley of the Greater Caucasus. 4.8★ (10,460 reviews). What visitors say, hours, and tips.
 country: "Georgia"
 region: "Gudauri"
 category: "attraction"

@@ -1,6 +1,6 @@
 ---
 title: 'Maison Bar à Vins: Washington DC Travel Guide'
-description: 'Maison Bar à Vins in Washington DC, United States — a new/trending spot: what it is, where it is, and how to visit.'
+description: Maison Bar à Vins is a European-style wine bar in Adams Morgan, Washington, D.C., set inside a three-story historic brownstone on the neighborhood's residential edge.
 country: United States
 region: Washington DC
 category: trendy

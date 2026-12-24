@@ -1,6 +1,6 @@
 ---
 title: 'SaltoBar: Where to Eat in Paris'
-description: 'SaltoBar in Paris, France — a new/trending spot: what it is, where it is, and how to visit.'
+description: SaltoBar is Diego Alary's debut solo restaurant in Paris's 11th arrondissement, serving fire-cooked, contemporary Iberian food inspired by Spain and Portugal.
 country: France
 region: Paris
 category: restaurant

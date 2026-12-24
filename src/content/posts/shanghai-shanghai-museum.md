@@ -1,10 +1,6 @@
 ---
 title: 'Shanghai Museum: Travel Guide (4.3★)'
-description: >-
-  Shanghai Museum, on the south side of People's Square, is a free, world-class
-  collection of Chinese bronzes, ceramics, jade, painting and calligraphy —
-  easily worth 2-3 hours. 4.3★ (1,344 reviews) — what visitors say, hours, and
-  tips.
+description: Shanghai Museum, on the south side of People's Square, is a free, world-class collection of Chinese bronzes, ceramics, jade, painting and calligraphy — easily worth 2-3 hours. 4.3★ (1,344 reviews). What visitors say, hours, and tips.
 country: China
 region: Shanghai
 category: attraction

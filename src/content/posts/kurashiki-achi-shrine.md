@@ -1,9 +1,6 @@
 ---
 title: 'Achi Shrine: Kurashiki Travel Guide (4.4★)'
-description: >-
-  Achi Shrine sits on Tsurugatayama hill above the Bikan Historical Quarter in
-  Kurashiki, a steep stone-stair climb from the canal streets of Honmachi. 4.4★
-  (2,513 reviews) — what visitors say, hours, and tips.
+description: Achi Shrine sits on Tsurugatayama hill above the Bikan Historical Quarter in Kurashiki, a steep stone-stair climb from the canal streets of Honmachi. 4.4★ (2,513 reviews). What visitors say, hours, and tips.
 country: Japan
 region: Kurashiki
 category: attraction

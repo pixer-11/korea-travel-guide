@@ -1,10 +1,6 @@
 ---
 title: 'Arema Blue Village: Malang Travel Guide (4.4★)'
-description: >-
-  Arema Blue Village is a small painted-alley kampung in central Malang's
-  Kiduldalem neighborhood, every wall, staircase and rooftop washed in cobalt
-  blue as a tribute to local football club Arema FC. 4.4★ (961 reviews) — what
-  visitors say, hours, and tips.
+description: Arema Blue Village is a small painted-alley kampung in central Malang's Kiduldalem neighborhood, every wall, staircase and rooftop washed in cobalt blue as a tribute to local football club Arema FC. 4.4★ (961 reviews). What visitors say, hours, and tips.
 country: Indonesia
 region: Malang
 category: attraction
@@ -45,30 +41,15 @@ quickAnswer: >-
   residents maintain the paint.
 faq:
   - q: How much does it cost to visit Arema Blue Village?
-    a: >-
-      There's no entrance fee — it's a public residential kampung you walk
-      through freely. A small voluntary donation toward the village's paint
-      upkeep is appreciated but not required.
+    a: There's no entrance fee. It's a public residential kampung you walk through freely. A small voluntary donation toward the village's paint upkeep is appreciated but not required.
   - q: How do I get to Arema Blue Village from central Malang?
-    a: >-
-      It's in Kiduldalem, Klojen district, an easy ojek or Gojek/Grab ride from
-      Alun-Alun Malang square. The alleys themselves are walk-in only, with no
-      vehicle access inside.
+    a: It's in Kiduldalem, Klojen district, an easy ojek or Gojek/Grab ride from Alun-Alun Malang square. The alleys themselves are walk-in only, with no vehicle access inside.
   - q: How long should I spend there?
-    a: >-
-      Most visitors need 30-45 minutes to wander the lanes and take photos,
-      since the village is compact and made up of narrow interconnected alleys
-      rather than one long street.
+    a: Most visitors need 30-45 minutes to wander the lanes and take photos, since the village is compact and made up of narrow interconnected alleys rather than one long street.
   - q: Is Arema Blue Village crowded?
-    a: >-
-      It's still under-the-radar compared to Malang's famous Jodipan rainbow
-      village, so weekday mornings are typically calm. Weekend afternoons see
-      more day-trippers from Surabaya and Batu.
+    a: It's still under-the-radar compared to Malang's famous Jodipan rainbow village, so weekday mornings are typically calm. Weekend afternoons see more day-trippers from Surabaya and Batu.
   - q: Can I combine it with other sights nearby?
-    a: >-
-      Yes — Jodipan rainbow village, the Alun-Alun Malang square, and the
-      colonial buildings on Jalan Ijen are all a short ride away, making it easy
-      to build a half-day walking loop.
+    a: Yes, Jodipan rainbow village, the Alun-Alun Malang square, and the colonial buildings on Jalan Ijen are all a short ride away, making it easy to build a half-day walking loop.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-16'

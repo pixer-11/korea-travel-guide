@@ -66,31 +66,15 @@ quickAnswer: >-
   11am–4pm on weekends is when the line backs up into the market aisle.
 faq:
   - q: What's the best time to visit Jack's Fish Spot?
-    a: >-
-      Go between 8am and 10am, or from 5pm to 6pm on weekdays and Saturday. The
-      forecast flags no standout busy hour on weekdays, but weekends between
-      11am and 4pm see the longest lines, so avoid that stretch if you can.
+    a: Go between 8am and 10am, or from 5pm to 6pm on weekdays and Saturday. The forecast flags no standout busy hour on weekdays, but weekends between 11am and 4pm see the longest lines, so avoid that stretch if you can.
   - q: How do I get there by public transit?
-    a: >-
-      The nearest major stop is Westlake Station on Link light rail, about a
-      10-minute walk through downtown to Pike Place Market. The stall is at 1514
-      Pike Pl, inside the main market arcade.
+    a: The nearest major stop is Westlake Station on Link light rail, about a 10-minute walk through downtown to Pike Place Market. The stall is at 1514 Pike Pl, inside the main market arcade.
   - q: Is it expensive?
-    a: >-
-      No — it's a budget-friendly market counter, priced for a quick lunch
-      rather than a sit-down seafood dinner. A cup of chowder or a crab cocktail
-      won't break the bank, though whole live crab and geoduck cost more by
-      weight.
+    a: No, it's a budget-friendly market counter, priced for a quick lunch rather than a sit-down seafood dinner. A cup of chowder or a crab cocktail won't break the bank, though whole live crab and geoduck cost more by weight.
   - q: How long should I plan to spend there?
-    a: >-
-      Most people are in and out in 15–20 minutes since there's no seating —
-      order, then eat standing at the market rail or a nearby bench. Budget more
-      time if you're visiting during the 11am–4pm weekend rush.
+    a: Most people are in and out in 15–20 minutes since there's no seating. Order, then eat standing at the market rail or a nearby bench. Budget more time if you're visiting during the 11am–4pm weekend rush.
   - q: What should I order if I only get one thing?
-    a: >-
-      The clam chowder is the signature order, but a fresh crab cocktail or a
-      dozen oysters shucked to order are the better choice if you want to taste
-      what's actually fresh that day.
+    a: The clam chowder is the signature order, but a fresh crab cocktail or a dozen oysters shucked to order are the better choice if you want to taste what's actually fresh that day.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-20'

@@ -1,9 +1,6 @@
 ---
 title: 'Fort Siloso: Sentosa Travel Guide (4.6★)'
-description: >-
-  Fort Siloso, Sentosa's restored World War II coastal fort, sits at the western
-  tip of Siloso Road and is open daily from 9am to 6pm. 4.6★ (2,672 reviews) —
-  what visitors say, hours, and tips.
+description: Fort Siloso, Sentosa's restored World War II coastal fort, sits at the western tip of Siloso Road and is open daily from 9am to 6pm. 4.6★ (2,672 reviews). What visitors say, hours, and tips.
 country: Singapore
 region: Sentosa
 category: attraction

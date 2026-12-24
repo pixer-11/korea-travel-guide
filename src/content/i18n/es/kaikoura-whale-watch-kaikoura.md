@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kaikoura-whale-watch-kaikoura
-srcHash: '9152ccf1186d'
+srcHash: '742620260b37'
 title: 'Whale Watch Kaikoura: guía de viaje (4.7★)'
 description: Whale Watch Kaikoura zarpa desde Whaleway Station Road, en Kaikōura, a unas dos horas y media en coche al norte de Christchurch por la State Highway 1. Con una valoración de 4.7★ (4,940 reseñas), aquí encontrará opiniones de los visitantes, horarios y consejos.
 quickAnswer: Whale Watch Kaikoura zarpa desde Whaleway Station Road, en Kaikōura, a unas dos horas y media en coche al norte de Christchurch por la State Highway 1. Sus catamaranes se adentran sobre el cañón de Kaikōura en busca de cachalotes, y no es raro avistar también delfines oscuros y lobos marinos. Conviene reservar con antelación, tomar una pastilla contra el mareo antes de embarcar y dejar libre otra mañana por si el estado del mar obliga a cancelar la salida.

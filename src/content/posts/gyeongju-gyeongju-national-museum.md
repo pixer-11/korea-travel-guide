@@ -1,10 +1,6 @@
 ---
 title: 'Gyeongju National Museum: Travel Guide (4.6★)'
-description: >-
-  Gyeongju National Museum, on Iljeong-ro just southeast of the Wolseong Palace
-  site, is the single best place to understand the Silla Kingdom's thousand-year
-  run as a royal capital — plan on two to three hours for the main halls and
-  outdoor grounds. 4.6★ (13,520 reviews) — what visitors say, hours, and tips.
+description: Gyeongju National Museum, on Iljeong-ro just southeast of the Wolseong Palace site, is the single best place to understand the Silla Kingdom's thousand-year run as a royal capital. Plan on two to three hours for the main halls and outdoor grounds. 4.6★ (13,520 reviews). What visitors say, hours, and tips.
 country: South Korea
 region: Gyeongju
 category: attraction
@@ -62,39 +58,18 @@ place:
 tags:
   - gyeongju
   - museum
-quickAnswer: >-
-  Gyeongju National Museum, on Iljeong-ro just southeast of the Wolseong Palace
-  site, is the single best place to understand the Silla Kingdom's thousand-year
-  run as a royal capital — plan on two to three hours for the main halls and
-  outdoor grounds. Weekdays between 10am and 7pm are the calmest window; if
-  you're only free on a weekend, go after 6pm rather than fighting the 11am–6pm
-  crush.
+quickAnswer: Gyeongju National Museum, on Iljeong-ro just southeast of the Wolseong Palace site, is the single best place to understand the Silla Kingdom's thousand-year run as a royal capital. Plan on two to three hours for the main halls and outdoor grounds. Weekdays between 10am and 7pm are the calmest window; if you're only free on a weekend, go after 6pm rather than fighting the 11am–6pm crush.
 faq:
   - q: How much time should I budget for the museum?
-    a: >-
-      Two to three hours covers the main indoor galleries and the outdoor
-      lapidary yard at a comfortable pace; add more if you want to watch the
-      docent tours or linger over the gold crown displays.
+    a: Two to three hours covers the main indoor galleries and the outdoor lapidary yard at a comfortable pace; add more if you want to watch the docent tours or linger over the gold crown displays.
   - q: When is it quietest?
-    a: >-
-      Weekdays from 10am to 7pm are consistently calmer. On weekends, avoid
-      11am–6pm when day-trippers and tour groups peak, and aim instead for after
-      6pm.
+    a: Weekdays from 10am to 7pm are consistently calmer. On weekends, avoid 11am–6pm when day-trippers and tour groups peak, and aim instead for after 6pm.
   - q: Is admission free?
-    a: >-
-      The permanent collection has traditionally been free to enter, though
-      special or touring exhibitions sometimes charge separately — check the
-      entrance signage or official notices on the day.
+    a: The permanent collection has traditionally been free to enter, though special or touring exhibitions sometimes charge separately. Check the entrance signage or official notices on the day.
   - q: How do I get there without a car?
-    a: >-
-      Base yourself in the Hwangnam-dong area near Daereungwon tomb park; the
-      museum is an easy walk from there, or a short local bus ride from Gyeongju
-      or Singyeongju train stations.
+    a: Base yourself in the Hwangnam-dong area near Daereungwon tomb park; the museum is an easy walk from there, or a short local bus ride from Gyeongju or Singyeongju train stations.
   - q: What else is nearby to combine with a visit?
-    a: >-
-      Daereungwon tomb complex, Cheomseongdae observatory, and Donggung
-      Palace/Wolji pond are all within walking distance, making a natural
-      half-day loop with the museum.
+    a: Daereungwon tomb complex, Cheomseongdae observatory, and Donggung Palace/Wolji pond are all within walking distance, making a natural half-day loop with the museum.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-05'

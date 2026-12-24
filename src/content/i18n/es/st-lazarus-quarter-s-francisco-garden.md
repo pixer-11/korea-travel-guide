@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: st-lazarus-quarter-s-francisco-garden
-srcHash: '8e71ffbd3a7e'
+srcHash: '95580503ef93'
 title: 'Jardín de San Francisco: guía de viaje por el barrio de San Lázaro (4.2★)'
 description: En la Estrada Nova, dentro del barrio de San Lázaro de Macao, se encuentra el Jardín de San Francisco, un pequeño jardín público que suele considerarse el más antiguo de la ciudad y cuyos orígenes se remontan al siglo XVI. Con una valoración de 4.2★ (218 reseñas), aquí encontrará la opinión de los visitantes, los horarios y consejos prácticos.
 quickAnswer: En la Estrada Nova, dentro del barrio de San Lázaro de Macao, se encuentra el Jardín de San Francisco (Jardim de S. Francisco), un pequeño jardín público. Suele considerarse el más antiguo de la ciudad, y sus orígenes se remontan al siglo XVI. Según la información actual, abre las 24 horas y la entrada es gratuita. Cuenta con una pequeña biblioteca, un bar y un parque infantil. Calcule entre 30 y 60 minutos para hacer allí una pausa tranquila entre las visitas del casco antiguo.

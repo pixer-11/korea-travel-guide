@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: segovia-palacio-real-de-la-granja-garden
-srcHash: '7e4d4d2a6f59'
+srcHash: '7b5354ebe569'
 title: 'Jardín del Palacio Real de La Granja: Guía de viaje de Segovia'
 description: 'El Jardín del Palacio Real de La Granja se encuentra en el Real Sitio de San Ildefonso, a unos 11 km al sureste de la ciudad de Segovia, y abre todos los días de 10:00 a 20:00. 4,6★ (2.013 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Jardín del Palacio Real de La Granja se encuentra en el Real Sitio de San Ildefonso, a unos 11 km al sureste de la ciudad de Segovia, y abre todos los días de 10:00 a 20:00. Conviene ir por los espectáculos de fuentes, que suelen celebrarse ciertas tardes de verano, y hay que reservar entre dos y tres horas para recorrer los parterres y las arboledas. Es un lugar muy conocido y concurrido los días de espectáculo, así que si se quieren los caminos tranquilos conviene llegar a la apertura.

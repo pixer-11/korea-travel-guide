@@ -1,10 +1,6 @@
 ---
 title: 'Puerto de Mar del Plata: Travel Guide (4.4★)'
-description: >-
-  Puerto de Mar del Plata is the working fishing port on the south side of Mar
-  del Plata, where you can watch the yellow fishing boats at the Banquina de
-  Pescadores, see the sea lion colony and eat fried squid at the seafood
-  cantinas. 4.4★ (25,168 reviews) — what visitors say, hours, and tips.
+description: Puerto de Mar del Plata is the working fishing port on the south side of Mar del Plata, where you can watch the yellow fishing boats at the Banquina de Pescadores, see the sea lion colony and eat fried squid at the seafood cantinas. 4.4★ (25,168 reviews). What visitors say, hours, and tips.
 country: Argentina
 region: Mar del Plata
 category: hidden-gem

@@ -67,31 +67,15 @@ quickAnswer: >-
   Wetland Reserve on the same day.
 faq:
   - q: How do I get to Nagan Eupseong Folk Village without a car?
-    a: >-
-      Take a train or bus to Suncheon Station or Suncheon's intercity bus
-      terminal, then transfer to a regional bus heading to Nagan-myeon (limited
-      daily departures), or take a taxi, which takes about 25–30 minutes from
-      the station.
+    a: Take a train or bus to Suncheon Station or Suncheon's intercity bus terminal, then transfer to a regional bus heading to Nagan-myeon (limited daily departures), or take a taxi, which takes about 25–30 minutes from the station.
   - q: How much time should I budget for a visit?
-    a: >-
-      Plan on 1.5–2 hours to walk the fortress wall and main lanes; allow half a
-      day if you want to try a craft demonstration, eat locally, or catch a
-      scheduled folk performance.
+    a: Plan on 1.5–2 hours to walk the fortress wall and main lanes; allow half a day if you want to try a craft demonstration, eat locally, or catch a scheduled folk performance.
   - q: Is there an entrance fee?
-    a: >-
-      There is typically a modest admission fee to enter the walled village,
-      though exact pricing changes over time — confirm current rates locally or
-      via Suncheon's official tourism resources before visiting.
+    a: There is typically a modest admission fee to enter the walled village, though exact pricing changes over time. Confirm current rates locally or via Suncheon's official tourism resources before visiting.
   - q: What's the best time of year to visit?
-    a: >-
-      Spring and autumn offer the mildest weather and best light for photos;
-      summer is humid and busier with domestic visitors, while winter is quiet
-      but colder with fewer active craft demonstrations.
+    a: Spring and autumn offer the mildest weather and best light for photos; summer is humid and busier with domestic visitors, while winter is quiet but colder with fewer active craft demonstrations.
   - q: What else can I combine with this trip in Suncheon?
-    a: >-
-      Suncheon Bay Wetland Reserve and Suncheon Bay National Garden are both
-      about 30–40 minutes away by car and make for a natural full-day itinerary
-      alongside the folk village.
+    a: Suncheon Bay Wetland Reserve and Suncheon Bay National Garden are both about 30–40 minutes away by car and make for a natural full-day itinerary alongside the folk village.
 aiGenerated: true
 draft: false
 country: South Korea

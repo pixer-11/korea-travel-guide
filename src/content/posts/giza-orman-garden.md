@@ -1,6 +1,6 @@
 ---
 title: "Orman Garden: Giza Travel Guide (4.2★)"
-description: "Orman Garden in Giza is a large public botanical garden beside Cairo University and across the road from the Giza Zoo. 4.2★ (13,204 reviews) — what visitors say, hours, and tips."
+description: Orman Garden in Giza is a large public botanical garden beside Cairo University and across the road from the Giza Zoo. 4.2★ (13,204 reviews). What visitors say, hours, and tips.
 country: "Egypt"
 region: "Giza"
 category: "attraction"

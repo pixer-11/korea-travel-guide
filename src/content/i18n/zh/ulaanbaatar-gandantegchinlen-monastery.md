@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: ulaanbaatar-gandantegchinlen-monastery
-srcHash: '611c58577306'
+srcHash: '6e04bb88612b'
 title: 甘丹寺：乌兰巴托旅行指南（4.4★）
 description: 甘丹寺（Gandantegchinlen）坐落在乌兰巴托巴音高勒区的一座矮丘上，距苏赫巴托广场以西约2公里，最大的看点是高25米的鎏金观音立像。4.4★（3,587条评价），这里汇总了游客评价、开放时间和参观建议。
 quickAnswer: 甘丹寺（Gandantegchinlen Monastery）坐落在乌兰巴托巴音高勒区（Bayangol）的一座矮丘上，距苏赫巴托广场以西约2公里，最大的看点是高25米的鎏金观音立像（Megjid Janraisig）。工作日上午9点至11点、周末上午9点至10点游客最少。参观大约需要1–1.5小时。寺院的作息全年会有调整，出发前请先查看官方公布的开放时间。

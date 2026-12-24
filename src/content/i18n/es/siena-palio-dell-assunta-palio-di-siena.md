@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: siena-palio-dell-assunta-palio-di-siena
-srcHash: 'c14a97cb6d9e'
+srcHash: 'b23fb62c09aa'
 title: 'Palio dell''Assunta (Palio de Siena): lo esencial (Siena)'
 description: El Palio dell'Assunta estaba previsto para el 16 de agosto de 2026 en la Piazza del Campo de Siena. Tras horas de ceremonias y un pausado desfile histórico, 10 de las 17 contrade (barrios históricos) de la ciudad se disputaban una carrera de caballos a pelo de apenas 90 segundos.
 quickAnswer: Para el 16 de agosto de 2026 estaba programado el Palio dell'Assunta en la Piazza del Campo de Siena. Tras horas de ceremonias y un pausado desfile histórico, 10 de las 17 contrade (barrios históricos) de la ciudad se disputaban una carrera de caballos a pelo de apenas 90 segundos. Los espacios gratuitos para ver la carrera de pie, en el centro de la plaza, se abrían horas antes y se llenaban enseguida. Los asientos en balcones o en las gradas provisionales se gestionaban con mucha antelación a través de una contrada, de un hotel o de un revendedor autorizado.

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: nara-yoshikien-garden
-srcHash: '27c084d9e0ea'
+srcHash: '758ce0426ab4'
 title: 'Jardín Yoshikien: Guía de viaje de Nara (4.6★)'
 description: 'El jardín Yoshikien es un tranquilo jardín de paseo "tres en uno" justo al lado de Nara Park, abierto todos los días de 9:00 a 17:00, y está realmente infravalorado en comparación con sus famosos vecinos Todai-ji e Isuien. 4.6★ (1.330 reseñas): qué dicen los visitantes, horarios y consejos.'
 quickAnswer: El jardín Yoshikien es un tranquilo jardín de paseo "tres en uno" justo al lado de Nara Park, abierto todos los días de 9:00 a 17:00, y está realmente infravalorado en comparación con sus famosos vecinos Todai-ji e Isuien. Los visitantes extranjeros actualmente entran gratis. Los fines de semana, el momento más tranquilo es entre las 16:00 y las 17:00, y el más concurrido de mediodía a las 15:00, así que lo ideal es ir a última hora de la tarde.
@@ -36,10 +36,10 @@ Yoshikien se encuentra en 60-1 Noboriōjichō, a poca distancia a pie del centro
 
 La mayoría de los visitantes lo combinan a pie con otros lugares cercanos:
 
-- Salón del Gran Buda de Todai-ji — 5-10 minutos
-- Jardín Isuien — justo al lado
-- Kasuga Taisha — 15-20 minutos más adelante
-- Los prados de los ciervos de Nara Park — rodeando todo el recorrido
+- Salón del Gran Buda de Todai-ji: 5-10 minutos
+- Jardín Isuien: justo al lado
+- Kasuga Taisha: 15-20 minutos más adelante
+- Los prados de los ciervos de Nara Park: rodeando todo el recorrido
 
 No hay ninguna estación de tren directamente en el jardín, así que conviene incluir la caminata en el plan del día en lugar de depender del transporte hasta la propia puerta.
 

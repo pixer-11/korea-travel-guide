@@ -1,9 +1,6 @@
 ---
 title: 'Ernakulam Shiva Temple: Kochi Travel Guide (4.8★)'
-description: >-
-  Ernakulam Shiva Temple sits on Durbar Hall Road near Marine Drive in Kochi,
-  open daily 3:30–11:00 AM and 4:00–8:00 PM. 4.8★ (6,498 reviews) — what
-  visitors say, hours, and tips.
+description: Ernakulam Shiva Temple sits on Durbar Hall Road near Marine Drive in Kochi, open daily 3:30–11:00 AM and 4:00–8:00 PM. 4.8★ (6,498 reviews). What visitors say, hours, and tips.
 country: India
 region: Kochi
 category: attraction

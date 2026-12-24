@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: rome-luna
-srcHash: '7712a16359b1'
+srcHash: 'bfdd92feb252'
 title: 罗马 Luna 咖啡馆
 description: Luna 是 2025 年在巴尔贝里尼广场（Piazza Barberini）附近开业的精品咖啡早午餐店，主理团队同时经营着 Faro 和 Aliena Coffee Roasters。店里的意式浓缩相当讲究，配有自家烘焙坊，菜单则以太空为主题，带着几分俏皮。
 quickAnswer: Luna 是 2025 年在巴尔贝里尼广场（Piazza Barberini）附近开业的精品咖啡早午餐店，主理团队同时经营着 Faro 和 Aliena Coffee Roasters。店里的意式浓缩相当讲究，配有自家烘焙坊，菜单则以太空为主题，带着几分俏皮。逛罗马市中心时，不妨把这里安排成上午十点前后的歇脚点，或者周末来吃顿早午餐。到店时间别卡得太死。新店开业头一年常会调整营业时间，出发前最好先确认一下。

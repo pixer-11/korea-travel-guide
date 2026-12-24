@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: sharm-el-sheikh-al-sahaba-mosque
-srcHash: '174419228f7a'
+srcHash: '57ca0ef7abab'
 title: 'Mezquita Al-Sahaba: guía de viaje de Sharm el-Sheij (4.8★)'
 description: Junto al Mercado Viejo, en el distrito de Sharm El Maya, se alza la mezquita Al-Sahaba, cuyas cúpulas de piedra clara y sus dos minaretes son el gran emblema del Sharm antiguo. Con 4.8★ (4,634 reseñas), reunimos aquí las opiniones de los visitantes, el horario y varios consejos.
 quickAnswer: En el distrito de Sharm El Maya, pegada al Mercado Viejo, se levanta la mezquita Al-Sahaba, cuyas cúpulas de piedra clara y sus dos minaretes son la principal referencia del Sharm antiguo. Según la información actual, abre de 10am–10pm. Las franjas más tranquilas suelen ser de 10am–2pm y de 9pm–10pm. Los fines de semana conviene evitar el intervalo de 6pm–9pm, que es cuando más gente acude.

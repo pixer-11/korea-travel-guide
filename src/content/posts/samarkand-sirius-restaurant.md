@@ -1,6 +1,6 @@
 ---
 title: 'Sirius Restaurant: Samarkand Travel Guide'
-description: 'Sirius Restaurant in Samarkand, Uzbekistan — a new/trending spot: what it is, where it is, and how to visit.'
+description: Sirius Restaurant is a rooftop dining spot in Samarkand that has built a fast, strong reputation since opening, mainly on English-speaking service and terrace atmosphere.
 country: Uzbekistan
 region: Samarkand
 category: trendy

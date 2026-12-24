@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: jakarta-social-house-grand-indonesia
-srcHash: 'd78c8019eaf3'
+srcHash: '6fbe392b418c'
 title: 雅加达大印尼商场Social House：市中心的美食去处
 description: Social House Grand Indonesia坐落于中雅加达文登（Menteng）大印尼商场东区（East Mall Grand Indonesia）一楼，是一家绿植环绕、全天营业的餐厅兼酒吧，最佳到达方式是乘坐MRT至Bundaran HI站（1/2号出口，经有顶人行天桥直达）。
 quickAnswer: Social House Grand Indonesia坐落于中雅加达文登区大印尼商场东区一楼，是一家绿植环绕、全天营业的餐厅兼酒吧，最佳到达方式是乘坐MRT至Bundaran HI站（1/2号出口，经有顶人行天桥直达）。这里的国际化菜单选择丰富，葡萄酒品类多达约300款，可单杯或整瓶点单，价格在雅加达属于中高档水平。由于人气很旺，建议选在早一点的午餐时段，或工作日晚上7点前用餐，以避开排队。

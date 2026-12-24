@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: sydney-elizabeth-s-bookshop
-srcHash: '8548e41a54a5'
+srcHash: '1437157b12e3'
 title: 'Elizabeth''s Bookshop: guía de viaje de Sídney (4.6★)'
 description: En el 257 de King St, en Newtown (Sídney), se encuentra Elizabeth's Bookshop, a un corto paseo por King Street desde la estación de Newtown, en la línea T2 Inner West. Con 4.6★ (418 reseñas), aquí encontrará las opiniones de los visitantes, el horario y algunos consejos.
 quickAnswer: Elizabeth's Bookshop se encuentra en el 257 de King St, en Newtown (Sídney). Desde la estación de Newtown, en la línea T2 Inner West, se llega con un corto paseo por King Street. Actualmente cierra a las 10:30pm todas las noches, así que puede curiosear entre sus estantes después de cenar. Los fines de semana, la franja más tranquila suele ser la de 3pm a 6pm, y las de mayor afluencia, de 10am–12pm y de 2pm–3pm.

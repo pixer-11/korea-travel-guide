@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: london-aux-pains-de-papy
-srcHash: '70bbc879ee11'
+srcHash: '68f7d4060746'
 title: Aux pains de papy：伦敦旅行指南（4.7★）
 description: Aux pains de papy是伦敦国王十字（King's Cross）一带的一家小型平价法式面包店，地址为279 Gray's Inn Road，从国王十字圣潘克拉斯站往南步行即到。评分4.7★（1,292条评价），本文汇总游客评价、营业时间信息与实用贴士。
 quickAnswer: Aux pains de papy是伦敦国王十字一带的一家小型平价法式面包店，地址为279 Gray's Inn Road，从国王十字圣潘克拉斯站往南走几步就到。店面不大，座位极少，主要售卖烘焙点心、甜品和三明治，建议打包带走。本文未列出营业时间，出发前请先确认。

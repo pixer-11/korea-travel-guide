@@ -45,28 +45,15 @@ quickAnswer: >-
   a newly opened venue can shift quickly.
 faq:
   - q: Where exactly is Barrafina Dubai located?
-    a: >-
-      It's in DIFC (Dubai International Financial Centre), the district known
-      for finance, galleries, and upscale dining just off Sheikh Zayed Road.
+    a: It's in DIFC (Dubai International Financial Centre), the district known for finance, galleries, and upscale dining just off Sheikh Zayed Road.
   - q: How do I get there by metro?
-    a: >-
-      Take the Red Line to Emirates Towers or Financial Centre station, then
-      walk into DIFC — allow 5-10 minutes on foot depending on the exact
-      entrance.
+    a: Take the Red Line to Emirates Towers or Financial Centre station, then walk into DIFC. Allow 5-10 minutes on foot depending on the exact entrance.
   - q: Do I need a reservation?
-    a: >-
-      This depends on current policy, which may mirror London's counter-only,
-      no-large-booking approach. Confirm directly with the restaurant before
-      visiting, since it only opened in late January 2026.
+    a: This depends on current policy, which may mirror London's counter-only, no-large-booking approach. Confirm directly with the restaurant before visiting, since it only opened in late January 2026.
   - q: What should I order?
-    a: >-
-      Signature dishes carried over from London include croquetas, grilled
-      prawns, and tortilla española — classic Barrafina small plates meant to be
-      shared course by course rather than all at once.
+    a: Signature dishes carried over from London include croquetas, grilled prawns, and tortilla española — classic Barrafina small plates meant to be shared course by course rather than all at once.
   - q: What's the best time to visit to avoid a wait?
-    a: >-
-      Early lunch or an early dinner, before the after-work DIFC crowd arrives,
-      tends to offer the best shot at counter seating.
+    a: Early lunch or an early dinner, before the after-work DIFC crowd arrives, tends to offer the best shot at counter seating.
 aiGenerated: true
 photoless: true
 draft: true

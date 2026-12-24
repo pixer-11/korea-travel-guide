@@ -1,6 +1,6 @@
 ---
 title: "Old Bus Depot Markets: Canberra Travel Guide (4.2★)"
-description: "Old Bus Depot Markets is a Sunday market inside a former bus depot at 21 Wentworth Ave, Kingston, Canberra, with stalls selling food, clothing, gifts and art. 4.2★ (2,983 reviews) — what visitors say, hours, and tips."
+description: Old Bus Depot Markets is a Sunday market inside a former bus depot at 21 Wentworth Ave, Kingston, Canberra, with stalls selling food, clothing, gifts and art. 4.2★ (2,983 reviews). What visitors say, hours, and tips.
 country: "Australia"
 region: "Canberra"
 category: "hidden-gem"

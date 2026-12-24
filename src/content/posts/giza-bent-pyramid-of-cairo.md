@@ -1,9 +1,6 @@
 ---
 title: 'Bent Pyramid of Cairo: Giza Travel Guide (4.8★)'
-description: >-
-  The Bent Pyramid of Cairo stands in the desert at Dahshur, in Badrshein
-  district of Giza Governorate, roughly 40 km south of central Cairo. 4.8★
-  (2,256 reviews) — what visitors say, hours, and tips.
+description: The Bent Pyramid of Cairo stands in the desert at Dahshur, in Badrshein district of Giza Governorate, roughly 40 km south of central Cairo. 4.8★ (2,256 reviews). What visitors say, hours, and tips.
 country: Egypt
 region: Giza
 category: hidden-gem

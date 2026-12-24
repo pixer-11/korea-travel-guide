@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: coloane-village-bairro-iao-hon-municipal-market
-srcHash: 'b3eec8a88c99'
+srcHash: 'f176c30e9815'
 title: 祐汉街市：澳门半岛旅行指南
 description: 祐汉街市位于澳门半岛北区的祐汉街市街（Rua do Mercado de Iao Hon），评分4.2★（102条评价）。本文汇总游客评价、营业时间和实用贴士。
 quickAnswer: 祐汉街市位于澳门半岛北区的祐汉街市街（Rua do Mercado de Iao Hon），是一座服务街坊的菜市场，每天早上7点至晚上8点营业。工作日人一般比周末少；周末最好在早上7点到9点之间去，上午10点到12点尽量避开。

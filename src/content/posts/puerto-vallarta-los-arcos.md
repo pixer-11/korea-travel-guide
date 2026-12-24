@@ -1,6 +1,6 @@
 ---
 title: 'Los Arcos: Puerto Vallarta Travel Guide (4.7★)'
-description: Los Arcos is a row of four stone arches on the Malecón in Centro, Puerto Vallarta, with an open-air amphitheater facing the Bay of Banderas. 4.7★ (6,044 reviews) — what visitors say, hours, and tips.
+description: Los Arcos is a row of four stone arches on the Malecón in Centro, Puerto Vallarta, with an open-air amphitheater facing the Bay of Banderas. 4.7★ (6,044 reviews). What visitors say, hours, and tips.
 country: Mexico
 region: Puerto Vallarta
 category: attraction

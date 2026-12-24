@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: khustai-national-park-khustain-nuruu-national-park
-srcHash: '3b275030e352'
+srcHash: '50b40ba014fa'
 title: 'Parque Nacional Khustain Nuruu (Khustai): guía de viaje'
 description: 'A unas dos horas en coche al oeste de Ulán Bator, en la provincia de Töv, el Parque Nacional Khustain Nuruu (Khustai) es el lugar más conocido de Mongolia para ver caballos de Przewalski, o takhi, en libertad. 4.5★ (156 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: A unas dos horas en coche al oeste de Ulán Bator, en la provincia de Töv, se encuentra el Parque Nacional Khustain Nuruu (Khustai), el lugar más conocido de Mongolia para ver en libertad caballos de Przewalski, también llamados takhi. Actualmente, su centro de visitantes abre de lunes a viernes, de 8:30 a 17:30, y cierra los fines de semana. Conviene, por tanto, organizar la excursión en un día laborable y confirmar el horario antes de salir.

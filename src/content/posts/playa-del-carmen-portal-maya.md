@@ -1,9 +1,6 @@
 ---
 title: 'Portal Maya: Playa del Carmen Travel Guide (4.7★)'
-description: >-
-  Portal Maya stands in Parque Fundadores, at the beach end of Avenida Juárez in
-  Centro, Playa del Carmen. It is a free public sculpture, open 24 hours. 4.7★
-  (15,590 reviews) — what visitors say, hours, and tips.
+description: Portal Maya stands in Parque Fundadores, at the beach end of Avenida Juárez in Centro, Playa del Carmen. It is a free public sculpture, open 24 hours. 4.7★ (15,590 reviews). What visitors say, hours, and tips.
 country: Mexico
 region: Playa del Carmen
 category: attraction

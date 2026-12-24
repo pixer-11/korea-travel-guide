@@ -1,9 +1,6 @@
 ---
 title: 'Phnom Bakheng Temple: Siem Reap Travel Guide (4.6★)'
-description: >-
-  Phnom Bakheng Temple is the hilltop pyramid shrine in Angkor Archaeological
-  Park, Siem Reap, famous as the park's main sunset viewpoint. 4.6★ (4,481
-  reviews) — what visitors say, hours, and tips.
+description: Phnom Bakheng Temple is the hilltop pyramid shrine in Angkor Archaeological Park, Siem Reap, famous as the park's main sunset viewpoint. 4.6★ (4,481 reviews). What visitors say, hours, and tips.
 country: Cambodia
 region: Siem Reap
 category: attraction

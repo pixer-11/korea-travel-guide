@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: seville-setas-de-sevilla
-srcHash: '3ac2244f4dcf'
+srcHash: 'aaaa56267975'
 title: 塞维利亚都市阳伞（Setas de Sevilla）旅行指南（4.4★）
 description: 塞维利亚老城区（Casco Antiguo）的恩卡纳西翁广场上，撑着一座巨大的木构阳伞，这就是都市阳伞（Setas de Sevilla）。评分4.4★（114,094条评价），本文整理了游客评价、开放时间和实用贴士。
 quickAnswer: 在塞维利亚老城区（Casco Antiguo）的恩卡纳西翁广场（Plaza de la Encarnación）上，一座巨大的木构阳伞凌空撑开，这就是都市阳伞（Setas de Sevilla）。阳伞地下保存着古罗马和摩尔时期的遗址，顶部有一条蜿蜒的空中步道，可以俯瞰整个老城。无论哪天，上午10点至中午12点通常最清静；周末下午3点至晚上11点排队的人多，最好避开。

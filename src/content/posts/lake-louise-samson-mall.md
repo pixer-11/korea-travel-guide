@@ -1,6 +1,6 @@
 ---
 title: "Samson Mall: Lake Louise Travel Guide (4.4★)"
-description: "Samson Mall is the small shopping centre in Lake Louise village at 101 Lake Louise Dr, the hamlet's main place for groceries, coffee, baked goods, books and outdoor gear before you head up to the lake or north on the Icefields Parkway. 4.4★ (369 reviews) — what visitors say, hours, and tips."
+description: Samson Mall is the small shopping centre in Lake Louise village at 101 Lake Louise Dr, the hamlet's main place for groceries, coffee, baked goods, books and outdoor gear before you head up to the lake or north on the Icefields Parkway. 4.4★ (369 reviews). What visitors say, hours, and tips.
 country: "Canada"
 region: "Lake Louise"
 category: "hidden-gem"

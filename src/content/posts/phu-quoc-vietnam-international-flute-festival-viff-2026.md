@@ -10,12 +10,12 @@ eventEndDate: '2026-07-28'
 tags:
   - phu quoc
   - event
-quickAnswer: The Vietnam International Flute Festival (VIFF) 2026 was set for July 23–28, 2026 in Phu Quoc, bringing together more than 40 flute artists from 12 countries — including Grammy-winning flutist Erin Bouriakov — as the island's first international flute festival and competition. Organizers announced the dates and the roster, but no ticket prices or venue-by-venue timetable. Phu Quoc itself is the main logistical hub for lodging and transport, and the festival sat alongside the island's beaches, reefs, and Long Beach sunsets.
+quickAnswer: The Vietnam International Flute Festival (VIFF) 2026 was set for July 23–28, 2026 in Phu Quoc, bringing together more than 40 flute artists from 12 countries (including Grammy-winning flutist Erin Bouriakov) as the island's first international flute festival and competition. Organizers announced the dates and the roster, but no ticket prices or venue-by-venue timetable. Phu Quoc itself is the main logistical hub for lodging and transport, and the festival sat alongside the island's beaches, reefs, and Long Beach sunsets.
 faq:
   - q: What are the exact dates of VIFF 2026?
     a: The festival was set for July 23–28, 2026 in Phu Quoc. The announced run covered six days, from Thursday July 23 through Tuesday July 28.
   - q: How do I get to Phu Quoc for the festival?
-    a: Phu Quoc International Airport (PQC) takes direct flights from Ho Chi Minh City, Hanoi, and several regional hubs. There is no road or rail bridge to the mainland, so flying — or a slower ferry from Ha Tien or Rach Gia — are the only ways in.
+    a: Phu Quoc International Airport (PQC) takes direct flights from Ho Chi Minh City, Hanoi, and several regional hubs. There is no road or rail bridge to the mainland, so flying (or a slower ferry from Ha Tien or Rach Gia) are the only ways in.
   - q: Who is performing at VIFF 2026?
     a: Organizers cited over 40 flute artists from 12 countries, including Grammy-winning flutist Erin Bouriakov, principal flutist of the New York Philharmonic. A detailed artist-by-artist schedule was never published.
   - q: How much do tickets cost?

@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: phuket-hug-street-food-kata-phuket
-srcHash: '2d32789f3d1f'
+srcHash: '397a144b7c18'
 title: '卡塔海滩美食推荐：Hug Street Food，普吉岛街头小吃好去处'
 description: 'Hug Street Food 是卡塔（Karon 分区）一家评分很高的街头小吃摊，规模不大，走的是家常路线，位置就在卡塔海滩（Kata Beach）主街道旁的 Thanon Kake Kwan 路上。'
 quickAnswer: Hug Street Food 是卡塔（Karon 分区）一家评分很高的街头小吃摊，规模不大，走的是家常路线，位置就在卡塔海滩主街道旁的 Thanon Kake Kwan 路上。这里主打泰式经典小吃——泰式炒河粉、青木瓜沙拉、烤肉串、咖喱——现做现卖，价格实惠，最适合赶在日落人潮涌向海滩路之前，早早来吃一顿晚饭。凭借 421 条以上评论积累出的 4.8 分好评，这里更适合当作一站式的快速美食体验，而非正襟危坐的奢华大餐，建议饿着肚子过来，并做好和别人拼桌或坐高脚凳的准备。
@@ -26,7 +26,7 @@ faq:
 
 ## 交通方式
 
-Hug Street Food 位于 1 Thanon Kake Kwan, Tambon Karon，地处普吉市区（Mueang Phuket）卡塔海滩一带，行政区划上其实属于 Karon 分区，尽管地址上写的是"卡塔海滩"——这是因为卡塔和卡伦两片海滩紧挨着，同处一条沿海道路上。普吉岛没有轨道交通或地铁系统，因此想到这里，要么租辆摩托车，要么叫一辆 Grab 网约车；如果住在卡塔海滩路（Kata Beach Road）附近扎堆的酒店或民宿，步行过去也不远。
+Hug Street Food 位于 1 Thanon Kake Kwan, Tambon Karon，地处普吉市区（Mueang Phuket）卡塔海滩一带，行政区划上其实属于 Karon 分区，尽管地址上写的是"卡塔海滩"。这是因为卡塔和卡伦两片海滩紧挨着，同处一条沿海道路上。普吉岛没有轨道交通或地铁系统，因此想到这里，要么租辆摩托车，要么叫一辆 Grab 网约车；如果住在卡塔海滩路（Kata Beach Road）附近扎堆的酒店或民宿，步行过去也不远。
 
 如果从卡伦海滩（Karon Beach）出发，沿海岸路向南开大约 10 到 15 分钟车程即可到达；从普吉老城（Phuket Old Town）出发，经过差龙（Chalong）一带，视路况需要 40 分钟到一小时。由于卡塔附近有几条名字相近的小巷，建议让酒店前台帮忙明确指出 Thanon Kake Kwan 这条路，以免走错。
 

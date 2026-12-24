@@ -1,9 +1,6 @@
 ---
 title: 'Museum of Art & Photography (MAP): Bengaluru Travel Guide'
-description: >-
-  MAP (Museum of Art & Photography) sits on Kasturba Road near Cubbon Park, an
-  easy walk from MG Road, and is closed Mondays. 4.5★ (2,854 reviews) — what
-  visitors say, hours, and tips.
+description: MAP (Museum of Art & Photography) sits on Kasturba Road near Cubbon Park, an easy walk from MG Road, and is closed Mondays. 4.5★ (2,854 reviews). What visitors say, hours, and tips.
 country: India
 region: Bengaluru
 category: attraction
@@ -75,26 +72,15 @@ quickAnswer: >-
   three hours for the five floors of galleries.
 faq:
   - q: What are MAP's opening hours?
-    a: >-
-      Closed Mondays. Tuesday–Friday it's open 10am–6:30pm, and on Saturday and
-      Sunday it stays open later, until 7:30pm.
+    a: Closed Mondays. Tuesday–Friday it's open 10am–6:30pm, and on Saturday and Sunday it stays open later, until 7:30pm.
   - q: When is the quietest time to visit?
-    a: >-
-      On weekends, arrive between 10am and 11am right at opening — the museum
-      fills up steadily from noon through closing.
+    a: On weekends, arrive between 10am and 11am right at opening. The museum fills up steadily from noon through closing.
   - q: How do I get to MAP by metro?
-    a: >-
-      Take the Purple Line to Vidhana Soudha or MG Road station, then walk about
-      10–15 minutes, or grab a short auto ride to Kasturba Road.
+    a: Take the Purple Line to Vidhana Soudha or MG Road station, then walk about 10–15 minutes, or grab a short auto ride to Kasturba Road.
   - q: How long should I plan to spend there?
-    a: >-
-      Budget two to three hours to see the photography, textiles, and modern art
-      galleries properly across its five floors.
+    a: Budget two to three hours to see the photography, textiles, and modern art galleries properly across its five floors.
   - q: What's nearby if I want to make a day of it?
-    a: >-
-      Cubbon Park is right next door for a walk before or after, and the
-      Karnataka Chitrakala Parishath is a short ride away for more traditional
-      art.
+    a: Cubbon Park is right next door for a walk before or after, and the Karnataka Chitrakala Parishath is a short ride away for more traditional art.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-28'

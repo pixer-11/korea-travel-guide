@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tbilisi-dry-bridge-market
-srcHash: '29216a9d9529'
+srcHash: '1d35e3fda2c8'
 title: 'Mercado del Puente Seco: guía de viaje de Tiflis (4.4★)'
 description: El mercado del Puente Seco (Dry Bridge Market) es el rastro al aire libre de Tiflis. Ocupa el propio Puente Seco (Mshrali Khidi), sus alrededores y el parque Dedaena, a pocos minutos a pie de la plaza de la Libertad. Tiene una valoración de 4.4★ con 10,424 reseñas. Aquí encontrará la opinión de los visitantes, el horario y consejos prácticos.
 quickAnswer: El mercado del Puente Seco (Dry Bridge Market) es el rastro al aire libre de Tiflis. Los puestos se reparten por el Puente Seco (Mshrali Khidi), sus alrededores y el parque Dedaena, a pocos minutos a pie de la plaza de la Libertad. Actualmente abre todos los días de 11:00 AM–6:00 PM. Entre las 11am y las 12pm hay menos gente, mientras que los fines de semana de 1pm a 6pm se concentra la mayor afluencia. Lo mejor es llegar a la hora de apertura.

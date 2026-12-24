@@ -1,6 +1,6 @@
 ---
 title: "Burleigh Head National Park: Gold Coast Travel Guide (4.8★)"
-description: "Burleigh Head National Park sits on the headland at the southern end of Burleigh Heads on the Gold Coast, reached from Goodwin Terrace. 4.8★ (4,008 reviews) — what visitors say, hours, and tips."
+description: Burleigh Head National Park sits on the headland at the southern end of Burleigh Heads on the Gold Coast, reached from Goodwin Terrace. 4.8★ (4,008 reviews). What visitors say, hours, and tips.
 country: "Australia"
 region: "Gold Coast"
 category: "attraction"

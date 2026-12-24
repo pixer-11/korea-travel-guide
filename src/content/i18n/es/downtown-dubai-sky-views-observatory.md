@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: downtown-dubai-sky-views-observatory
-srcHash: 'f6a6a1413571'
+srcHash: '4ad7402209dd'
 title: 'Mirador Sky Views: guía de viaje de Downtown Dubai (4.5★)'
 description: En lo alto de las torres Address Sky View de Downtown Dubai, a pocos pasos del Dubai Mall y de la estación de metro Burj Khalifa/Dubai Mall (línea Roja), se encuentra el mirador Sky Views. Con 4.5★ (3,951 reseñas), aquí tiene las opiniones de los visitantes, el horario y consejos prácticos.
 quickAnswer: El mirador Sky Views ocupa la parte más alta de las torres Address Sky View, en Downtown Dubai, a poca distancia a pie del Dubai Mall y de la estación de metro Burj Khalifa/Dubai Mall, en la línea Roja. Los momentos más tranquilos son de 10am a 11am entre semana y de 10am a 2pm los fines de semana. Conviene evitar los fines de semana entre las 4pm y las 8pm, cuando hay más afluencia.

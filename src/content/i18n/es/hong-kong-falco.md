@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: hong-kong-falco
-srcHash: '40dc0f3de630'
+srcHash: '5a0147519a9f'
 title: 'Falco: guía de viaje de Hong Kong'
-description: Falco, en Hong Kong, es uno de los locales nuevos de los que más se habla. Le contamos qué es, dónde se encuentra y cómo visitarlo.
+description: Escondido en Wa Lane, en el barrio de Sheung Wan (Hong Kong), Falco sirve café durante el día y cócteles por la noche.
 quickAnswer: Escondido en Wa Lane, en el barrio de Sheung Wan (Hong Kong), Falco sirve café durante el día y cócteles por la noche. Merece la pena buscarlo por sus chuletas de cordero con costra de harissa y por su gin-tonic de sandía y tomate cherry. No es un local grande, sino un sitio pequeño que está de moda, así que, si quiere sentarse sin esperar, le conviene ir entre semana y a primera hora de la tarde-noche. Antes de ir, compruebe el horario vigente y si admiten reservas, porque un local tan joven y concurrido puede cambiar sus horarios.
 faq:
   - q: ¿Dónde se encuentra exactamente Falco?

@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: rotorua-pohutu-geyser
-srcHash: 'cb8af71f8a08'
+srcHash: '4af71b6bd7fe'
 title: 罗托鲁瓦波胡图间歇泉旅行指南（4.6★）
 description: 波胡图间歇泉位于罗托鲁瓦法卡雷瓦雷瓦地热谷的蒂普亚（Te Puia）园区内，地址为20 Hemo Road，距市中心以南约3km。评分4.6★（1,261条评价），本文汇总游客评价、开放时间和游览建议。
 quickAnswer: 波胡图间歇泉位于罗托鲁瓦法卡雷瓦雷瓦（Whakarewarewa）地热谷的蒂普亚（Te Puia）园区内，地址为20 Hemo Road，距市中心以南约3km。它是新西兰最大的间歇泉，每天喷发多次。在观景台上待满一小时，基本都能看到喷发。目前开放时间为上午9点–下午4点，但全年会有调整，出发前请到蒂普亚官网查询当月时间。

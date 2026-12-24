@@ -1,10 +1,6 @@
 ---
 title: 'Museum of European and Mediterranean Civilisations: Marseille Travel Guide'
-description: >-
-  Go to MuCEM (Musée des Civilisations de l'Europe et de la Méditerranée) at the
-  Vieux-Port entrance to the J4 esplanade, and aim for the late-afternoon slot
-  from 5pm–7pm, right up to closing, that's the quietest window on both weekdays
-  and weekends. 4.4★ (24,943 reviews) — what visitors say, hours, and tips.
+description: Go to MuCEM (Musée des Civilisations de l'Europe et de la Méditerranée) at the Vieux-Port entrance to the J4 esplanade, and aim for the late-afternoon slot from 5pm–7pm, right up to closing, that's the quietest window on both weekdays and weekends. 4.4★ (24,943 reviews). What visitors say, hours, and tips.
 country: France
 region: Marseille
 category: attraction
@@ -74,32 +70,15 @@ quickAnswer: >-
   footbridge to Fort Saint-Jean.
 faq:
   - q: How do I get to MuCEM from central Marseille?
-    a: >-
-      Take metro line 1 or 2 to Vieux-Port station, then walk about 10–15
-      minutes along the harbor and past the Cathédrale de la Major to the J4
-      esplanade. Tram line 2 (Sadi Carnot or République stops) also gets you
-      close.
+    a: Take metro line 1 or 2 to Vieux-Port station, then walk about 10–15 minutes along the harbor and past the Cathédrale de la Major to the J4 esplanade. Tram line 2 (Sadi Carnot or République stops) also gets you close.
   - q: When is MuCEM least crowded?
-    a: >-
-      Both on weekdays and weekends, the 5pm–7pm window, right up to closing, is
-      the quietest time to visit. Weekends from 11am to 6pm are the busiest, so
-      if that's your only option, arrive right at opening. Note the museum is
-      closed on Tuesdays.
+    a: Both on weekdays and weekends, the 5pm–7pm window, right up to closing, is the quietest time to visit. Weekends from 11am to 6pm are the busiest, so if that's your only option, arrive right at opening. Note the museum is closed on Tuesdays.
   - q: How long should I spend at MuCEM?
-    a: >-
-      Plan on two to three hours to see the permanent galleries, cross the
-      footbridge to Fort Saint-Jean, and walk the fort's gardens and towers. Add
-      extra time if a temporary exhibition interests you.
+    a: Plan on two to three hours to see the permanent galleries, cross the footbridge to Fort Saint-Jean, and walk the fort's gardens and towers. Add extra time if a temporary exhibition interests you.
   - q: Is Fort Saint-Jean part of the museum?
-    a: >-
-      Yes — it's connected to the main J4 building by a footbridge and is
-      generally included with a MuCEM ticket. It's worth crossing even if you're
-      short on time, for the views alone.
+    a: Yes, it's connected to the main J4 building by a footbridge and is generally included with a MuCEM ticket. It's worth crossing even if you're short on time, for the views alone.
   - q: What's nearby if I want to extend the visit?
-    a: >-
-      The Vieux-Port is right next door with its fish market and boat trips to
-      the Frioul islands, and the Panier district, Marseille's oldest quarter,
-      is a short walk north.
+    a: The Vieux-Port is right next door with its fish market and boat trips to the Frioul islands, and the Panier district, Marseille's oldest quarter, is a short walk north.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-16'

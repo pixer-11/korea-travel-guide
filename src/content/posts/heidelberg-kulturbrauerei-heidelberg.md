@@ -1,6 +1,6 @@
 ---
 title: "Kulturbrauerei: Where to Eat in Heidelberg (4.2★)"
-description: "Kulturbrauerei Heidelberg is a hotel with its own brewery, restaurant and beer-garden pub on Leyergasse in Heidelberg's Altstadt, a few minutes' walk from the Alte Brücke. 4.2★ (3,054 reviews) — what visitors say, hours, and tips."
+description: Kulturbrauerei Heidelberg is a hotel with its own brewery, restaurant and beer-garden pub on Leyergasse in Heidelberg's Altstadt, a few minutes' walk from the Alte Brücke. 4.2★ (3,054 reviews). What visitors say, hours, and tips.
 country: "Germany"
 region: "Heidelberg"
 category: "restaurant"

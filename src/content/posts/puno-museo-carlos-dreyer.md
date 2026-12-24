@@ -1,6 +1,6 @@
 ---
 title: "Museo Carlos Dreyer: Puno Travel Guide (4.5★)"
-description: "Museo Carlos Dreyer is a small museum on Conde de Lemos, a few steps from the Plaza de Armas in central Puno. 4.5★ (291 reviews) — what visitors say, hours, and tips."
+description: Museo Carlos Dreyer is a small museum on Conde de Lemos, a few steps from the Plaza de Armas in central Puno. 4.5★ (291 reviews). What visitors say, hours, and tips.
 country: "Peru"
 region: "Puno"
 category: "attraction"

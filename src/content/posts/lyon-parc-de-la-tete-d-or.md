@@ -61,13 +61,7 @@ place:
 tags:
   - lyon
   - hidden gem
-quickAnswer: >-
-  Parc de la Tête d'Or is Lyon's 117-hectare green lung in the 6th
-  arrondissement, free to enter daily from 6:30am to 10:30pm, with a lake,
-  botanical garden, rose garden and free zoo. It's genuinely popular with over
-  60,000 reviews, so aim for a morning visit — weekends stay calm from 7am but
-  fill up hard between 1pm and 8pm. Budget two to three hours to loop the lake,
-  wander the rose garden, and see the animals.
+quickAnswer: Parc de la Tête d'Or is Lyon's 117-hectare green lung in the 6th arrondissement, free to enter daily from 6:30am to 10:30pm, with a lake, botanical garden, rose garden and free zoo. It's genuinely popular with over 60,000 reviews, so aim for a morning visit. Weekends stay calm from 7am but fill up hard between 1pm and 8pm. Budget two to three hours to loop the lake, wander the rose garden, and see the animals.
 faq:
   - q: Is Parc de la Tête d'Or free to visit?
     a: >-

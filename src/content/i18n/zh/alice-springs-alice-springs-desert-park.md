@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: alice-springs-alice-springs-desert-park
-srcHash: 'c6fdbf43d630'
+srcHash: '2e88f65bbfc5'
 title: 爱丽斯泉沙漠公园旅行指南（4.6★）
 description: 爱丽斯泉沙漠公园位于拉拉平塔路（Larapinta Drive）旁，西麦克唐奈山脉脚下，距爱丽斯泉市中心以西约7公里。评分4.6★（1,935条评价），本文整理了游客评价、开放时间和游览建议。
 quickAnswer: 爱丽斯泉沙漠公园坐落在西麦克唐奈山脉脚下的拉拉平塔路（Larapinta Drive）旁，距爱丽斯泉市中心以西约7公里。园内有一条环形步道，串起三种沙漠栖息地，还有夜行动物馆和猛禽放飞表演，建议预留3–4小时。公园目前早上7:30开门，最好开门时就到，赶在暑热来临前走完。

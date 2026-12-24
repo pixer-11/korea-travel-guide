@@ -1,9 +1,6 @@
 ---
 title: 'Con Market: Da Nang Travel Guide (4.3★)'
-description: >-
-  Con Market (Chợ Cồn) is the big covered market in Hải Châu district, central
-  Da Nang, at 90 Hùng Vương, open daily 7am to 7pm. 4.3★ (23,071 reviews) — what
-  visitors say, hours, and tips.
+description: Con Market (Chợ Cồn) is the big covered market in Hải Châu district, central Da Nang, at 90 Hùng Vương, open daily 7am to 7pm. 4.3★ (23,071 reviews). What visitors say, hours, and tips.
 country: Vietnam
 region: Da Nang
 category: hidden-gem

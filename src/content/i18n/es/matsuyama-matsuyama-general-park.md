@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: matsuyama-matsuyama-general-park
-srcHash: '7f12de834d4a'
+srcHash: '3e8fcbb336bd'
 title: 'Parque General de Matsuyama: guía de viaje (4.2★)'
 description: 'En el barrio de Asahigaoka, al oeste de Matsuyama (Ehime), se extiende sobre una colina el amplio Parque General de Matsuyama. Valoración de 4.2★ (1,121 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En el barrio de Asahigaoka, al oeste de Matsuyama (Ehime), se extiende sobre una colina el amplio Parque General de Matsuyama. Cuenta con una torre mirador desde la que se domina la ciudad, una gran zona de juegos infantiles y una arboleda de cerezos. Abre todos los días de 9:00 AM a 5:00 PM. Entre semana reina la calma durante toda la jornada; si busca tranquilidad, evite los fines de semana entre las 10am y las 4pm.

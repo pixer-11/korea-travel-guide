@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: yogyakarta-keraton-ngayogyakarta-hadiningrat
-srcHash: 'ef803c0bdad7'
+srcHash: '036440eca68d'
 title: 'Keraton Ngayogyakarta Hadiningrat: guía de viaje de Yogyakarta'
 description: El Keraton Ngayogyakarta Hadiningrat, palacio del sultán, se encuentra en el distrito de Kraton, en pleno centro de Yogyakarta. Abre de martes a domingo de 9:00 a 15:00 y cierra los lunes. Tiene una valoración de 4.7★ (39,589 reseñas). Aquí encontrará las opiniones de los visitantes, los horarios y algunos consejos.
 quickAnswer: El Keraton Ngayogyakarta Hadiningrat es el palacio del sultán y está en el distrito de Kraton, en el centro de Yogyakarta. Abre de martes a domingo de 9:00 a 15:00 y permanece cerrado los lunes. Los fines de semana hay mucha gente durante todo el horario de apertura (9:00–15:00), así que conviene ir una mañana entre semana, poco después de las 9:00. Calcule entre 1,5 y 2 horas de visita y, al terminar, acérquese a pie hasta Taman Sari.

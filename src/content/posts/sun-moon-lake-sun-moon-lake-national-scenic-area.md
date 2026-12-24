@@ -1,6 +1,6 @@
 ---
 title: "Sun Moon Lake National Scenic Area: Travel Guide (4.5★)"
-description: "Sun Moon Lake National Scenic Area in Yuchi Township, Nantou County, is best seen by linking the ferry piers at Shuishe, Xuanguang and Ita Thao with the lakeshore bike path and the ropeway. 4.5★ (10,432 reviews) — what visitors say, hours, and tips."
+description: Sun Moon Lake National Scenic Area in Yuchi Township, Nantou County, is best seen by linking the ferry piers at Shuishe, Xuanguang and Ita Thao with the lakeshore bike path and the ropeway. 4.5★ (10,432 reviews). What visitors say, hours, and tips.
 country: "Taiwan"
 region: "Sun Moon Lake"
 category: "hidden-gem"

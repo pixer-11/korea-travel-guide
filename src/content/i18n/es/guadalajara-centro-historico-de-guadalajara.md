@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: guadalajara-centro-historico-de-guadalajara
-srcHash: '758ae3391b9c'
+srcHash: 'c385093dd863'
 title: 'Centro Histórico de Guadalajara: guía de viaje (4.7★)'
 description: El Centro Histórico es el casco antiguo de la Zona Centro de Guadalajara y se recorre cómodamente a pie. Gira en torno a la catedral de las dos torres y a una sucesión de plazas que se extiende hacia el este hasta el Hospicio Cabañas y el Mercado San Juan de Dios. Tiene una valoración de 4.7★ (2,663 reseñas); aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: 'El Centro Histórico es el casco antiguo de la Zona Centro de Guadalajara y se recorre cómodamente a pie. Su eje es la catedral de las dos torres, de la que parte hacia el este una sucesión de plazas que termina en el Hospicio Cabañas y el Mercado San Juan de Dios. Conviene dedicarle un día entero. Si puede, adelántese a las noches de fin de semana: sábados y domingos, la franja de 6pm–11pm es la de mayor afluencia.'

@@ -1,9 +1,6 @@
 ---
 title: 'Bengaluru Fort: Travel Guide (4.0★)'
-description: >-
-  Bengaluru Fort's surviving gateway sits on Krishna Rajendra Road in New
-  Tharagupet, near Bengaluru City Market, and is open daily 8:30am–5:30pm. 4.0★
-  (27,028 reviews) — what visitors say, hours, and tips.
+description: Bengaluru Fort's surviving gateway sits on Krishna Rajendra Road in New Tharagupet, near Bengaluru City Market, and is open daily 8:30am–5:30pm. 4.0★ (27,028 reviews). What visitors say, hours, and tips.
 country: India
 region: Bengaluru
 category: attraction
@@ -55,37 +52,18 @@ place:
 tags:
   - bengaluru
   - historic site
-quickAnswer: >-
-  Bengaluru Fort's surviving gateway sits on Krishna Rajendra Road in New
-  Tharagupet, near Bengaluru City Market, and is open daily 8:30am–5:30pm. Go
-  right at opening — it's quietest 9am–10am on both weekdays and weekends — and
-  avoid the 11am–4pm weekend crush. Give it 20-30 minutes; it pairs naturally
-  with a longer wander through the surrounding market district.
+quickAnswer: Bengaluru Fort's surviving gateway sits on Krishna Rajendra Road in New Tharagupet, near Bengaluru City Market, and is open daily 8:30am–5:30pm. Go right at opening (it's quietest 9am–10am on both weekdays and weekends) and avoid the 11am–4pm weekend crush. Give it 20-30 minutes; it pairs naturally with a longer wander through the surrounding market district.
 faq:
   - q: How much time do I need at Bengaluru Fort?
-    a: >-
-      20 to 30 minutes is enough — it's a single surviving gateway, not a full
-      fort complex, so most visitors treat it as a quick stop rather than a
-      lengthy excursion.
+    a: 20 to 30 minutes is enough. It's a single surviving gateway, not a full fort complex, so most visitors treat it as a quick stop rather than a lengthy excursion.
   - q: What are the opening hours?
-    a: >-
-      The gate is open daily from 8:30am to 5:30pm, with no variation by day of
-      the week. Plan your visit within those hours.
+    a: The gate is open daily from 8:30am to 5:30pm, with no variation by day of the week. Plan your visit within those hours.
   - q: When is the quietest time to visit?
-    a: >-
-      Both weekdays and weekends are calmest between 9am and 10am. Avoid
-      Saturday and Sunday afternoons from 11am to 4pm, when it gets genuinely
-      crowded.
+    a: Both weekdays and weekends are calmest between 9am and 10am. Avoid Saturday and Sunday afternoons from 11am to 4pm, when it gets genuinely crowded.
   - q: How do I get to Bengaluru Fort?
-    a: >-
-      It's on Krishna Rajendra Road in New Tharagupet, right by Bengaluru City
-      Market (KR Market). The nearest metro stop is Krishna Rajendra Market on
-      the Green Line; autorickshaw drivers usually recognize it by the market
-      rather than the fort's name.
+    a: It's on Krishna Rajendra Road in New Tharagupet, right by Bengaluru City Market (KR Market). The nearest metro stop is Krishna Rajendra Market on the Green Line; autorickshaw drivers usually recognize it by the market rather than the fort's name.
   - q: Is there an entrance fee?
-    a: >-
-      No ticket counter or entry fee — you simply walk up to the gate. Confirm
-      current details locally since minor changes can happen over time.
+    a: No ticket counter or entry fee — you simply walk up to the gate. Confirm current details locally since minor changes can happen over time.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-27'

@@ -75,30 +75,15 @@ quickAnswer: >-
   rush and to still catch daylight on Old Town's colorful streets.
 faq:
   - q: Where exactly is Day & Night Of Phuket located?
-    a: >-
-      It's in Talat Yai, within Mueang Phuket District — the neighborhood
-      commonly called Phuket Old Town, known for Sino-Portuguese shophouses and
-      the Sunday Lard Yai walking street.
+    a: It's in Talat Yai, within Mueang Phuket District — the neighborhood commonly called Phuket Old Town, known for Sino-Portuguese shophouses and the Sunday Lard Yai walking street.
   - q: How do I get there without a car?
-    a: >-
-      Grab (ride-hailing) or metered taxi are the easiest options since Phuket
-      has no metro or train system. From Patong expect about 30–45 minutes; from
-      the airport, closer to an hour.
+    a: Grab (ride-hailing) or metered taxi are the easiest options since Phuket has no metro or train system. From Patong expect about 30–45 minutes; from the airport, closer to an hour.
   - q: How much does a meal cost?
-    a: >-
-      It sits at Google's price level 2, meaning moderate pricing — expect a
-      mid-range Thai restaurant bill rather than street-stall or fine-dining
-      prices. Confirm current menu prices on-site since they can change.
+    a: It sits at Google's price level 2, meaning moderate pricing. Expect a mid-range Thai restaurant bill rather than street-stall or fine-dining prices. Confirm current menu prices on-site since they can change.
   - q: What's the best time to visit?
-    a: >-
-      Lunch around 12:00–1:30 pm or dinner around 5:30–6:30 pm avoids peak
-      crowds. November to February offers the coolest, driest weather for
-      combining the meal with a walk through Old Town.
+    a: Lunch around 12:00–1:30 pm or dinner around 5:30–6:30 pm avoids peak crowds. November to February offers the coolest, driest weather for combining the meal with a walk through Old Town.
   - q: What should I do nearby afterward?
-    a: >-
-      Walk Thalang Road and Soi Rommani for Old Town architecture and street
-      art, visit Chinpracha House, or time your visit for Sunday evening to
-      catch Lard Yai Walking Street a short stroll away.
+    a: Walk Thalang Road and Soi Rommani for Old Town architecture and street art, visit Chinpracha House, or time your visit for Sunday evening to catch Lard Yai Walking Street a short stroll away.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-01'

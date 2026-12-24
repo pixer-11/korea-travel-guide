@@ -1,9 +1,6 @@
 ---
 title: 'Cai Rang Market: Can Tho Travel Guide (4.4★)'
-description: >-
-  Cai Rang floating market runs daily from roughly 5am to 8am, before the Mekong
-  sun gets brutal and before the wholesale boats thin out. 4.4★ (831 reviews) —
-  what visitors say, hours, and tips.
+description: Cai Rang floating market runs daily from roughly 5am to 8am, before the Mekong sun gets brutal and before the wholesale boats thin out. 4.4★ (831 reviews). What visitors say, hours, and tips.
 country: Vietnam
 region: Can Tho
 category: hidden-gem
@@ -53,31 +50,15 @@ quickAnswer: >-
   advertising cargo, and a bowl of noodles cooked right on the water.
 faq:
   - q: What time should I arrive at Cai Rang floating market?
-    a: >-
-      Aim to be on the water by 6am. The market technically opens at 2am for
-      wholesale trading, but the lively boat-to-boat commerce visitors come for
-      is best between roughly 5am and 8am, before vendors start heading home.
+    a: Aim to be on the water by 6am. The market technically opens at 2am for wholesale trading, but the lively boat-to-boat commerce visitors come for is best between roughly 5am and 8am, before vendors start heading home.
   - q: How do I get to Cai Rang from Can Tho city center?
-    a: >-
-      Take a boat from Ninh Kieu wharf, about a 30-45 minute ride downstream on
-      the Hau River. Hotels and homestays typically arrange this the night
-      before; independent travelers can also negotiate directly with boatmen at
-      the wharf.
+    a: Take a boat from Ninh Kieu wharf, about a 30-45 minute ride downstream on the Hau River. Hotels and homestays typically arrange this the night before; independent travelers can also negotiate directly with boatmen at the wharf.
   - q: How much does a boat trip cost?
-    a: >-
-      Prices vary by boat size, group size, and negotiation, so there's no fixed
-      rate — agree on the price with your boatman or tour operator before
-      setting off rather than after boarding.
+    a: Prices vary by boat size, group size, and negotiation, so there's no fixed rate. Agree on the price with your boatman or tour operator before setting off rather than after boarding.
   - q: How long should I spend at the market?
-    a: >-
-      Budget 2-3 hours round trip from Ninh Kieu wharf, including time drifting
-      through the market itself. Many trips also add a short detour into
-      narrower canals for a quieter, slower contrast.
+    a: Budget 2-3 hours round trip from Ninh Kieu wharf, including time drifting through the market itself. Many trips also add a short detour into narrower canals for a quieter, slower contrast.
   - q: Is Cai Rang crowded with tourists?
-    a: >-
-      It stays relatively under-the-radar compared to markets nearer Ho Chi Minh
-      City, and is still primarily a working wholesale market. Weekdays are
-      calmer than weekends, when more group tours arrive.
+    a: It stays relatively under-the-radar compared to markets nearer Ho Chi Minh City, and is still primarily a working wholesale market. Weekdays are calmer than weekends, when more group tours arrive.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-29'

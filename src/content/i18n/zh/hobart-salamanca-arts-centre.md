@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: hobart-salamanca-arts-centre
-srcHash: 'a65dd2cfb9d3'
+srcHash: '0f56cdd0e13c'
 title: 霍巴特萨拉曼卡艺术中心旅行指南（4.6★）
 description: 萨拉曼卡艺术中心（Salamanca Arts Centre）位于霍巴特炮台角的77 Salamanca Place，由一排19世纪砂岩仓库改建而成，如今汇集了画廊、艺术家工作室、剧场和小店。4.6★（297条评价），这里整理了游客评价、开放时间和游览贴士。
 quickAnswer: 萨拉曼卡艺术中心（Salamanca Arts Centre）位于霍巴特炮台角（Battery Point）的77 Salamanca Place，由一排19世纪砂岩仓库改建而成，如今里面是画廊、艺术家工作室、剧场和小店。目前每天上午9点–下午5点开放，建议趁白天留出一两个小时。周六可以顺道逛逛门外的萨拉曼卡市集，也可以沿凯利阶梯（Kelly's Steps）上行，走进炮台角老街区。

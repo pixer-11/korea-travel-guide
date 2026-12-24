@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tskaltubo-prometheus-cave-natural-monument
-srcHash: '5a82396215f2'
+srcHash: '0b74c6eb53ca'
 title: 'Monumento Natural Cueva de Prometeo: guía de viaje de Tskaltubo'
 description: Junto a la aldea de Kumistavi, a pocos minutos en coche de Tskaltubo y a unos 20 km al noroeste de Kutaisi, se encuentra el Monumento Natural Cueva de Prometeo. Con una valoración de 4.6★ (13,898 reseñas), le contamos qué opinan los visitantes, el horario y algunos consejos.
 quickAnswer: 'El Monumento Natural Cueva de Prometeo se encuentra junto a la aldea de Kumistavi, a pocos minutos en coche de Tskaltubo y a unos 20 km al noroeste de Kutaisi. Solo se accede con visita guiada: durante aproximadamente una hora se recorren senderos iluminados y escaleras entre estalactitas, estalagmitas y grandes salas bañadas por luces LED de colores. Actualmente abre de 10am a 5pm. Como el horario varía según la temporada, conviene consultar la web oficial y apuntarse a las primeras visitas del día para adelantarse a los grupos que llegan en autocar.'

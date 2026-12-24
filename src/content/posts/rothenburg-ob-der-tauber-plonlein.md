@@ -1,10 +1,6 @@
 ---
 title: 'Plönlein: Rothenburg ob der Tauber Travel Guide (4.7★)'
-description: >-
-  Plönlein is the forked street corner in Rothenburg ob der Tauber's old town,
-  where a narrow yellow half-timbered house sits between two lanes, one climbing
-  to the Siebersturm and one dropping to the Kobolzeller Tor. 4.7★ (6,563
-  reviews) — what visitors say, hours, and tips.
+description: Plönlein is the forked street corner in Rothenburg ob der Tauber's old town, where a narrow yellow half-timbered house sits between two lanes, one climbing to the Siebersturm and one dropping to the Kobolzeller Tor. 4.7★ (6,563 reviews). What visitors say, hours, and tips.
 country: Germany
 region: Rothenburg ob der Tauber
 category: attraction

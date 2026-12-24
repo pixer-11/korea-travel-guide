@@ -1,6 +1,6 @@
 ---
 title: "Nelly Garden Mansion: Iloilo Travel Guide (4.2★)"
-description: "Nelly Garden Mansion is a 1928 beaux-arts house on E. Lopez Street in Jaro, Iloilo City, built for the statesman Don Vicente Lopez and open for tours Monday to Friday, 9am to 4pm. 4.2★ (204 reviews) — what visitors say, hours, and tips."
+description: Nelly Garden Mansion is a 1928 beaux-arts house on E. Lopez Street in Jaro, Iloilo City, built for the statesman Don Vicente Lopez and open for tours Monday to Friday, 9am to 4pm. 4.2★ (204 reviews). What visitors say, hours, and tips.
 country: "Philippines"
 region: "Iloilo"
 category: "hidden-gem"

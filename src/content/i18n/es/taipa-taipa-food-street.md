@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: taipa-taipa-food-street
-srcHash: '80a62c636d9d'
+srcHash: '537d439b27e0'
 title: 'Calle de la Comida de Taipa: guía de viaje (4.4★)'
 description: 'La Calle de la Comida de Taipa es en realidad la Rua do Cunha, un breve callejón peatonal de la Vila de Taipa, en Macao, repleto de mostradores donde se venden bocadillos de chuleta de cerdo, galletas de almendra, cecina y postres macaenses. 4.4★ (308 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: La Calle de la Comida de Taipa (Taipa Food Street) es en realidad la Rua do Cunha, un breve callejón peatonal de la Vila de Taipa, en Macao. A ambos lados se suceden mostradores de bocadillos de chuleta de cerdo, galletas de almendra, cecina y postres macaenses. Reserve entre 1 y 2 horas, llegue con más apetito que planes y aproveche para visitar las Casas-Museo de Taipa, a pocos minutos a pie. Cada tienda tiene su propio horario, así que conviene consultarlo antes de ir.

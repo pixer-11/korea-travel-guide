@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: dusseldorf-stadtgraben-konigsallee
-srcHash: '750ded507d92'
+srcHash: 'd21c6a9568ce'
 title: 'Stadtgraben: guía de viaje de Düsseldorf (4.7★)'
 description: 'El Stadtgraben recorre de punta a punta el centro de la Königsallee de Düsseldorf. Este largo canal bordeado de árboles separa la orilla este, repleta de boutiques, de la oeste, más tranquila y ocupada por bancos. 4.7★ (104 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: Por el centro de la Königsallee de Düsseldorf discurre el Stadtgraben, un largo canal flanqueado de árboles. A un lado queda la orilla este, llena de boutiques, y al otro la oeste, más tranquila, donde predominan los bancos. Se puede visitar a cualquier hora y pasear por él no cuesta nada. Lo más práctico es tomar el U-Bahn hasta Steinstraße/Königsallee y reservar entre 30 y 60 minutos para recorrerlo entero hasta la fuente de Tritón, junto al Hofgarten.

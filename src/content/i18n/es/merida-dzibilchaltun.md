@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: merida-dzibilchaltun
-srcHash: 'd766c9054aa1'
+srcHash: 'dafbc214e03d'
 title: 'Dzibilchaltún: guía de viaje de Mérida (4.6★)'
 description: A unos 15 km al norte del centro de Mérida, junto a la carretera a Progreso, se encuentra la zona arqueológica maya de Dzibilchaltún, abierta todos los días de 8:00 AM a 4:00 PM. Con 4.6★ (7,605 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: A unos 15 km al norte del centro de Mérida, muy cerca de la carretera a Progreso, se encuentra la zona arqueológica maya de Dzibilchaltún, que abre todos los días de 8:00 AM a 4:00 PM. Conviene reservar entre dos y tres horas para recorrer el Templo de las Siete Muñecas, el cenote Xlacah y el museo del sitio. Si llega a las 8:00 AM, se adelantará tanto al calor como a los grupos organizados.

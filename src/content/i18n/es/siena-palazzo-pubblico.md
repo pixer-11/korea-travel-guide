@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: siena-palazzo-pubblico
-srcHash: '3bfdf30026fc'
+srcHash: '36d7b5a2906f'
 title: 'Palazzo Pubblico: guía de viaje de Siena (4.7★)'
 description: En la parte baja de la Piazza del Campo se alza el Palazzo Pubblico, el ayuntamiento gótico de Siena, que alberga el Museo Civico y la Torre del Mangia. Con una valoración de 4.7★ (2,179 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y algunos consejos.
 quickAnswer: 'En la parte baja de la Piazza del Campo se alza el Palazzo Pubblico, el ayuntamiento gótico de Siena, sede del Museo Civico y de la Torre del Mangia. Conviene reservarle entre 1.5 y 2 horas: primero los frescos de Lorenzetti y de Simone Martini en las plantas superiores y, si tiene turno reservado, la subida a la torre. Actualmente abre de 10am a 6pm, aunque el horario cambia a lo largo del año, así que le recomendamos consultar la web oficial antes de ir.'

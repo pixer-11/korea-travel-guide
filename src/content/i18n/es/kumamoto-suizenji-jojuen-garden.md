@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kumamoto-suizenji-jojuen-garden
-srcHash: '261e63c4a712'
+srcHash: '56a10513b460'
 title: 'Jardín Suizenji Jojuen: guía de viaje de Kumamoto (4,4★)'
 description: 'El jardín Suizenji Jojuen se encuentra en Suizenji Kōen, en el distrito de Chuo, Kumamoto, y abre todos los días de 8:30 a 17:00. 4,4★ (7.806 opiniones): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El jardín Suizenji Jojuen se encuentra en Suizenji Kōen, en el distrito de Chuo, Kumamoto, y abre todos los días de 8:30 a 17:00. Los días de semana son más tranquilos que los fines de semana, cuando los senderos alrededor del monte Fuji en miniatura se llenan entre las 10:00 y las 16:00; si visitas un día de semana, cualquier hora a partir de las 9:00 suele ser manejable. Reserva entre 60 y 90 minutos para recorrer el circuito completo, o más si te detienes a tomar té en la casa de té con vistas al estanque.

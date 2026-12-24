@@ -14,7 +14,7 @@ gallery: []
 tags:
   - bangkok
   - new & trending
-quickAnswer: Bo.bkk is a bagel-and-coffee café tucked beneath an apartment building in Sathorn, near Lumphini Park, run by the team behind Meep Meep Run Club. It's less a destination for a sit-down meal and more a community hub — go for coffee and a bagel, and if you're around on a weekend morning, join (or watch) the group run that gathers there. Confirm current hours, menu, and whether reservations are needed before heading over, as details can shift quickly for a newly opened spot.
+quickAnswer: Bo.bkk is a bagel-and-coffee café tucked beneath an apartment building in Sathorn, near Lumphini Park, run by the team behind Meep Meep Run Club. It's less a destination for a sit-down meal and more a community hub. Go for coffee and a bagel, and if you're around on a weekend morning, join (or watch) the group run that gathers there. Confirm current hours, menu, and whether reservations are needed before heading over, as details can shift quickly for a newly opened spot.
 faq:
   - q: Where exactly is Bo.bkk located?
     a: It's in Bangkok's Sathorn district, on the ground floor of an apartment building near Lumphini Park. Because it's inside a residential building rather than a street-facing shop, it's best to navigate using a map pin rather than looking for storefront signage.
@@ -23,9 +23,9 @@ faq:
   - q: What does Bo.bkk serve?
     a: The core offering is bagels and coffee. It's a small, focused menu rather than a full brunch or lunch spread, so it's best suited for a coffee-and-a-bite visit rather than a big meal.
   - q: What is the Meep Meep Run Club connection?
-    a: Bo.bkk was created by the founders of Meep Meep Run Club, a Bangkok running community. The café hosts weekend group runs, making it as much a social meeting point as a coffee shop — worth timing your visit around if you want to see it at its liveliest.
+    a: Bo.bkk was created by the founders of Meep Meep Run Club, a Bangkok running community. The café hosts weekend group runs, making it as much a social meeting point as a coffee shop. Worth timing your visit around if you want to see it at its liveliest.
   - q: Do I need a reservation or should I check hours first?
-    a: Yes — as a newly opened, trending spot, hours, run schedules, and reservation policies can change. Confirm current opening times and whether the weekend run or seating requires booking ahead before you go.
+    a: Yes, as a newly opened, trending spot, hours, run schedules, and reservation policies can change. Confirm current opening times and whether the weekend run or seating requires booking ahead before you go.
 aiGenerated: true
 draft: true
 ---

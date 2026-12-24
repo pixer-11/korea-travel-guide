@@ -53,34 +53,18 @@ place:
 tags:
   - jordan
   - local restaurant
-quickAnswer: >-
-  Spicy Salt HK is a late-night, no-frills spot in Yau Ma Tei/Jordan for
-  salt-and-pepper style fried plates and cold beer, open 4pm to 4am (5am on
-  weekends). It's quiet and roomy from 4pm–7pm on weekends — go then to skip the
-  7pm–11pm crowd. Cash or a local mobile pay app is the norm; expect no English
-  menu translations for every item, so point and ask.
+quickAnswer: Spicy Salt HK is a late-night, no-frills spot in Yau Ma Tei/Jordan for salt-and-pepper style fried plates and cold beer, open 4pm to 4am (5am on weekends). It's quiet and roomy from 4pm–7pm on weekends. Go then to skip the 7pm–11pm crowd. Cash or a local mobile pay app is the norm; expect no English menu translations for every item, so point and ask.
 faq:
   - q: What's the best time to visit to avoid crowds?
-    a: >-
-      Weekend afternoons between 4pm and 7pm are the quietest window in the
-      forecast. Weekend evenings from 7pm to 11pm are the busiest — try to avoid
-      arriving then.
+    a: Weekend afternoons between 4pm and 7pm are the quietest window in the forecast. Weekend evenings from 7pm to 11pm are the busiest. Try to avoid arriving then.
   - q: How do I get to Spicy Salt HK?
-    a: >-
-      It's at 31 Wai Ching St in Yau Ma Tei, a short walk from Jordan MTR
-      Station (Tsuen Wan line), Exit A.
+    a: It's at 31 Wai Ching St in Yau Ma Tei, a short walk from Jordan MTR Station (Tsuen Wan line), Exit A.
   - q: What should I order?
-    a: >-
-      Salt-and-pepper squid, bone-in fried pork chop, and chicken cartilage or
-      wings are the signature style, alongside stir-fried greens and cold beer.
+    a: Salt-and-pepper squid, bone-in fried pork chop, and chicken cartilage or wings are the signature style, alongside stir-fried greens and cold beer.
   - q: How late is it open?
-    a: >-
-      4pm to 4am Sunday through Thursday, and 4pm to 5am on Friday and Saturday
-      — genuinely late-night hours.
+    a: 4pm to 4am Sunday through Thursday, and 4pm to 5am on Friday and Saturday — genuinely late-night hours.
   - q: Is this a tourist spot or a local place?
-    a: >-
-      It's under-the-radar even within Jordan, drawing a mostly local,
-      late-night crowd rather than tour groups.
+    a: It's under-the-radar even within Jordan, drawing a mostly local, late-night crowd rather than tour groups.
 aiGenerated: true
 updatedDate: '2026-12-09'
 ---

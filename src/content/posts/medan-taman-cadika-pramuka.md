@@ -1,10 +1,6 @@
 ---
 title: 'Taman Cadika Pramuka: Medan Travel Guide (4.4★)'
-description: >-
-  Taman Cadika Pramuka is a large public park in Medan Johor, on Jalan Karya
-  Wisata near Pangkalan Masyhur, popular with families for its lake, deer
-  enclosure and picnic lawns. 4.4★ (6,042 reviews) — what visitors say, hours,
-  and tips.
+description: Taman Cadika Pramuka is a large public park in Medan Johor, on Jalan Karya Wisata near Pangkalan Masyhur, popular with families for its lake, deer enclosure and picnic lawns. 4.4★ (6,042 reviews). What visitors say, hours, and tips.
 country: Indonesia
 region: Medan
 category: attraction
@@ -48,34 +44,22 @@ quickAnswer: >-
   rather than a full-day destination.
 faq:
   - q: Where exactly is Taman Cadika Pramuka?
-    a: >-
-      It's in Pangkalan Masyhur, Medan Johor district, North Sumatra, roughly
-      20-30 minutes by car from central Medan, depending on traffic.
+    a: It's in Pangkalan Masyhur, Medan Johor district, North Sumatra, roughly 20-30 minutes by car from central Medan, depending on traffic.
   - q: How do I get there without a car?
-    a: >-
-      Ride-hailing apps like Grab and Gojek are the most practical option, since
-      Medan has no metro system serving this area.
+    a: Ride-hailing apps like Grab and Gojek are the most practical option, since Medan has no metro system serving this area.
   - q: Is there an entrance fee?
-    a: >-
-      No — the city runs it as a free public park and does not charge admission
-      at the gate.
+    a: No, the city runs it as a free public park and does not charge admission at the gate.
   - q: When is the best time to visit to avoid crowds?
-    a: >-
-      Weekday mornings are noticeably calmer; weekend afternoons draw the
-      biggest crowds of local families.
+    a: Weekday mornings are noticeably calmer; weekend afternoons draw the biggest crowds of local families.
   - q: How long should I plan to spend there?
-    a: >-
-      One to two hours is enough for a walk around the ponds and playgrounds,
-      longer if you're settling in for a picnic.
+    a: One to two hours is enough for a walk around the ponds and playgrounds, longer if you're settling in for a picnic.
   - q: What's nearby if I want to combine it with other stops?
-    a: >-
-      It's most easily combined with other spots in Medan Johor or paired with a
-      drive back toward central Medan landmarks like Merdeka Walk.
+    a: It's most easily combined with other spots in Medan Johor or paired with a drive back toward central Medan landmarks like Merdeka Walk.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-23'
 ---
-Taman Cadika Pramuka sits on a stretch of flat, tree-lined land in Medan Johor, a short drive south of downtown Medan. The sign at the gate reads Taman Hutan Kota Cadika, the city-forest name, and locals mostly just say Taman Cadika. It doubles as the camping ground for Medan's scouting branch and as one of the city's largest public green spaces — around 25 hectares, roughly nine of it left as woodland — run by the city's youth and sports agency.
+Taman Cadika Pramuka sits on a stretch of flat, tree-lined land in Medan Johor, a short drive south of downtown Medan. The sign at the gate reads Taman Hutan Kota Cadika, the city-forest name, and locals mostly just say Taman Cadika. It doubles as the camping ground for Medan's scouting branch and as one of the city's largest public green spaces (around 25 hectares, roughly nine of it left as woodland) run by the city's youth and sports agency.
 
 The layout is simple: paths loop around Paya Badau, a two-hectare man-made lake crossed by a wooden bridge, then run past picnic lawns shaded by acacia and mahogany trees, with playgrounds and sports courts scattered along the way. It reads less like a manicured city garden and more like a large communal ground, which is exactly its appeal for Medan families needing outdoor space.
 
@@ -87,7 +71,7 @@ Don't expect manicured flowerbeds or curated attractions. This is a working publ
 - A deer enclosure
 - A jogging track, a basketball court, a roller-skating rink and a climbing wall
 - Horse-riding and archery areas
-- Open lawns used for picnics, kite flying and casual football — the football pitch itself opens only for official matches
+- Open lawns used for picnics, kite flying and casual football. The football pitch itself opens only for official matches
 - Playgrounds with basic equipment, aimed at younger kids
 - Food carts and small stalls near the entrance selling snacks and drinks
 

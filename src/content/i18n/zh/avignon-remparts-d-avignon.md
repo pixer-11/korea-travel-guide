@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: avignon-remparts-d-avignon
-srcHash: '136fbbe6fc3e'
+srcHash: '7a42d9d7a1c2'
 title: 阿维尼翁城墙（Remparts d'Avignon）旅行指南（4.5★）
 description: 阿维尼翁城墙是环绕老城的14世纪石砌城墙，评分4.5★（526条评价）。本文汇总游客评价、开放时间与实用贴士。
 quickAnswer: 阿维尼翁城墙是14世纪用石块砌成的城墙，将阿维尼翁老城团团围住。城墙全长约4.3公里，沿途有多座城门，其中共和国门（Porte de la République）就在阿维尼翁中央站（Avignon-Centre）正对面。在街上随时都能看到城墙。登城开放时间为周一至周六上午9点至下午6点，周日关闭。最适合步行游览的一段位于圣贝内泽桥（Pont Saint-Bénézet）与多姆岩（Rocher des Doms）之间，脚下便是罗讷河。

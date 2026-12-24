@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cotai-galaxy-macau
-srcHash: 'a03dee71d6a4'
+srcHash: '46753b81d531'
 title: 'GALAXY MACAU: guía de viaje por Cotai (4.5★)'
 description: Bajo una misma silueta de cúpulas doradas, GALAXY MACAU reúne en Cotai (Macao) varias marcas hoteleras, un casino, galerías comerciales, un spa y el parque acuático Grand Resort Deck. Con 4.5★ (15,112 reseñas), le contamos qué opinan los visitantes, los horarios y algunos consejos.
 quickAnswer: 'GALAXY MACAU es un gran complejo turístico integrado de Cotai, en Macao, que reúne bajo una misma silueta de cúpulas doradas varias marcas hoteleras, un casino, galerías comerciales, un spa y el parque acuático Grand Resort Deck. Para recorrer las zonas públicas basta con media jornada, y no conviene perderse el espectáculo del Fortune Diamond en el vestíbulo principal. Si le interesa la piscina de olas, reserve habitación: la terraza suele estar reservada a los huéspedes del hotel.'

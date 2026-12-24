@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: oxford-turf-tavern
-srcHash: 'f0ed7bd639ed'
+srcHash: '2b2d148e76e8'
 title: 'Turf Tavern: guía de viaje de Oxford (4.5★)'
 description: En pleno centro de Oxford, en el 4 Bath Place, se esconde el pub Turf Tavern, al que se llega por estrechos callejones que parten de Holywell Street y New College Lane, junto al Puente de los Suspiros. Con 4.5★ (7,340 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
 quickAnswer: En pleno centro de Oxford, en el 4 Bath Place, se esconde el pub Turf Tavern, al que se llega por estrechos callejones que parten de Holywell Street y New College Lane, junto al Puente de los Suspiros. Desde 1831 sirve cerveza tradicional de barril y los platos clásicos de taberna, y su jardín se extiende al pie de la antigua muralla de la ciudad. Los momentos más tranquilos son los días laborables de 11am–2pm y a partir de las 10pm. Conviene evitar los fines de semana entre la 1pm y las 9pm, cuando registra la mayor afluencia.

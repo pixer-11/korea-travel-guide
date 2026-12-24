@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: makassar-gravity-sky-lounge
-srcHash: '4b8c3f4da41b'
+srcHash: 'be65d57e68b9'
 title: 望加锡 Gravity Sky Lounge 旅行指南（4.6★）
 description: Gravity Sky Lounge 是望加锡市中心 Jl. Ujung Pandang 上的一家酒廊，步行不远就是鹿特丹堡和洛萨里海滩（Losari Beach）海滨。评分4.6★（972条评价），这里汇总了游客评价、营业时间和实用建议。
 quickAnswer: Gravity Sky Lounge 是一家酒廊，位于望加锡市中心的 Jl. Ujung Pandang，鹿特丹堡和洛萨里海滩（Losari Beach）海滨都在步行范围内。目前每天下午3点营业至凌晨1点。下午3点到5点最清静，这时过来，日落前就能轻松找到座位；周末晚上7点到11点人最多，最好避开。

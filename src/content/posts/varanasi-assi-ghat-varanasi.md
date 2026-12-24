@@ -1,6 +1,6 @@
 ---
 title: "Assi Ghat: Varanasi Travel Guide (4.6★)"
-description: "Assi Ghat sits at the southern end of Varanasi's riverfront in Shivala. It is open around the clock and is busiest for the dawn ritual and the evening aarti. 4.6★ (77,414 reviews) — what visitors say, hours, and tips."
+description: Assi Ghat sits at the southern end of Varanasi's riverfront in Shivala. It is open around the clock and is busiest for the dawn ritual and the evening aarti. 4.6★ (77,414 reviews). What visitors say, hours, and tips.
 country: "India"
 region: "Varanasi"
 category: "attraction"

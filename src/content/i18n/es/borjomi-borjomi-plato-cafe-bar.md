@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: borjomi-borjomi-plato-cafe-bar
-srcHash: '4dafe8c2974b'
+srcHash: '47f082b58874'
 title: 'Borjomi Plato Cafe&Bar: guía de viaje (4.4★)'
 description: En Borjomi, la ciudad balneario georgiana famosa por su agua mineral, Borjomi Plato Cafe&Bar ofrece bar y parrilla a precios moderados. Con 4.4★ (190 reseñas), repasamos qué opinan los visitantes, el horario y algunos consejos.
 quickAnswer: Borjomi Plato Cafe&Bar es un bar con parrilla de precio medio situado en Borjomi, la ciudad balneario de Georgia conocida por su agua mineral. Esta semana abre todos los días de 10am a 10pm. Según las previsiones, la franja de mayor afluencia son las noches del fin de semana, de 7pm a 9pm. Si almuerza tarde o cena temprano, conseguirá mesa con menos espera.

@@ -1,6 +1,6 @@
 ---
 title: "Abai Museum: Semey Travel Guide (4.7★)"
-description: "The Abai Museum in Semey, Kazakhstan, sits at Internatsionalnaya St 29 and tells the story of Abai Kunanbayev, the 19th-century poet and thinker who shaped written Kazakh. 4.7★ (544 reviews) — what visitors say, hours, and tips."
+description: The Abai Museum in Semey, Kazakhstan, sits at Internatsionalnaya St 29 and tells the story of Abai Kunanbayev, the 19th-century poet and thinker who shaped written Kazakh. 4.7★ (544 reviews). What visitors say, hours, and tips.
 country: "Kazakhstan"
 region: "Semey"
 category: "attraction"

@@ -1,10 +1,6 @@
 ---
 title: 'Radha Madhav Dham: Austin Travel Guide (4.7★)'
-description: >-
-  Radha Madhav Dham, also known as Barsana Dham, sits off Barsana Road in the
-  Hill Country southwest of Austin, and it's open only during set daily windows
-  rather than all day. 4.7★ (1,486 reviews) — what visitors say, hours, and
-  tips.
+description: Radha Madhav Dham, also known as Barsana Dham, sits off Barsana Road in the Hill Country southwest of Austin, and it's open only during set daily windows rather than all day. 4.7★ (1,486 reviews). What visitors say, hours, and tips.
 country: United States
 region: Austin
 category: attraction

@@ -1,6 +1,6 @@
 ---
 title: "Hohes Schloss: Füssen Travel Guide (4.5★)"
-description: "Hohes Schloss is the late Gothic hilltop castle above Füssen's old town, a short uphill walk from Füssen station, with painted courtyard walls, a gallery of regional 1500s art and a tower view over the Lech and the Alps. 4.5★ (2,752 reviews) — what visitors say, hours, and tips."
+description: Hohes Schloss is the late Gothic hilltop castle above Füssen's old town, a short uphill walk from Füssen station, with painted courtyard walls, a gallery of regional 1500s art and a tower view over the Lech and the Alps. 4.5★ (2,752 reviews). What visitors say, hours, and tips.
 country: "Germany"
 region: "Füssen"
 category: "attraction"

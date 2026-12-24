@@ -1,9 +1,6 @@
 ---
 title: 'Goa Market: Travel Guide (4.1★)'
-description: >-
-  Goa Market — better known locally as the Municipal Market — is Panaji's
-  everyday produce, spice, and fish market just off Rua Heliodoro Salgado in the
-  city centre. 4.1★ (488 reviews) — what visitors say, hours, and tips.
+description: Goa Market (better known locally as the Municipal Market) is Panaji's everyday produce, spice, and fish market just off Rua Heliodoro Salgado in the city centre. 4.1★ (488 reviews). What visitors say, hours, and tips.
 country: India
 region: Goa
 category: hidden-gem
@@ -54,13 +51,7 @@ place:
 tags:
   - goa
   - local market
-quickAnswer: >-
-  Goa Market — better known locally as the Municipal Market — is Panaji's
-  everyday produce, spice, and fish market just off Rua Heliodoro Salgado in the
-  city centre. It's open daily 9am–9pm, and the calmest visit is on a weekday
-  between 9am and 11am, well before the 5pm–8pm evening rush. Give it 45 minutes
-  to an hour, and go on foot — the surrounding lanes are narrow and parking is
-  tight.
+quickAnswer: Goa Market (better known locally as the Municipal Market) is Panaji's everyday produce, spice, and fish market just off Rua Heliodoro Salgado in the city centre. It's open daily 9am–9pm, and the calmest visit is on a weekday between 9am and 11am, well before the 5pm–8pm evening rush. Give it 45 minutes to an hour, and go on foot. The surrounding lanes are narrow and parking is tight.
 faq:
   - q: How do I get to Goa Market in Panaji?
     a: >-
@@ -133,4 +124,4 @@ Prices aren't fixed the way they are in tourist shops, so a little polite bargai
 
 The mistake most visitors make is treating it like a tourist bazaar and expecting English signage or set prices everywhere. This is a genuine city market, not curated for you. Move slowly, let vendors finish serving locals ahead of you, and don't block the narrow walkways for photos.
 
-If you want fish, go early (the best cuts sell out by late morning). If you want the atmosphere, the golden hour before closing brings out the full crowd, though it's Panaji's everyday shopping rush rather than a tourist spectacle. Either way, wear shoes you don't mind getting a bit wet or muddy near the fish stalls, and carry a cloth bag — plastic bags aren't always offered.
+If you want fish, go early (the best cuts sell out by late morning). If you want the atmosphere, the golden hour before closing brings out the full crowd, though it's Panaji's everyday shopping rush rather than a tourist spectacle. Either way, wear shoes you don't mind getting a bit wet or muddy near the fish stalls, and carry a cloth bag. Plastic bags aren't always offered.

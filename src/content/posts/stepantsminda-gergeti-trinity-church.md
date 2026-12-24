@@ -1,6 +1,6 @@
 ---
 title: "Gergeti Trinity Church: Stepantsminda Travel Guide (4.8★)"
-description: "Gergeti Trinity Church stands on a grassy ridge about 2,170 metres up, above the town of Stepantsminda (Kazbegi) in northern Georgia. 4.8★ (10,519 reviews) — what visitors say, hours, and tips."
+description: Gergeti Trinity Church stands on a grassy ridge about 2,170 metres up, above the town of Stepantsminda (Kazbegi) in northern Georgia. 4.8★ (10,519 reviews). What visitors say, hours, and tips.
 country: "Georgia"
 region: "Stepantsminda"
 category: "attraction"

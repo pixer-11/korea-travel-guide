@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: christchurch-christchurch-tramway-restaurant
-srcHash: 'a4cffcb7a22f'
+srcHash: '8141970c0a63'
 title: 'Christchurch Tramway Restaurant: dónde comer (4.7★)'
 description: El Christchurch Tramway Restaurant es un tranvía histórico que ofrece cenas de alta cocina mientras recorre en circuito el centro de Christchurch. El embarque se hace en 111 Worcester Street, en el Christchurch Central City. Con una valoración de 4.7★ (177 reseñas), aquí encontrará la opinión de los visitantes, el horario y consejos prácticos.
 quickAnswer: En el Christchurch Tramway Restaurant se cena de noche a bordo de un tranvía histórico. Mientras el vehículo recorre en circuito el centro de la ciudad, se sirve un menú de alta cocina. El embarque se hace en 111 Worcester Street, en el Christchurch Central City. Actualmente funciona todas las noches de la semana, de 7:30–10:00 PM, y figura entre las opciones más caras de Christchurch. Conviene reservar con antelación, ya que todas las mesas caben en un único vagón.

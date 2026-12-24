@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: shanghai-goodbai-cafe
-srcHash: '518e81c18697'
+srcHash: '4fdf8adac93e'
 title: 上海 Goodbai Cafe 探店指南
 description: Goodbai Cafe 是演员白敬亭在上海静安区开设的一家设计感十足的咖啡概念店，凭借出片的空间设计和招牌的 Goodbai 拿铁，在小红书上迅速走红。
 quickAnswer: Goodbai Cafe 是演员白敬亭在上海静安区开设的一家设计感十足的咖啡概念店，凭借出片的空间设计和招牌的 Goodbai 拿铁，在小红书上迅速走红。这里常常需要排队，极简风的空间十分出片，比起单纯喝咖啡，更像是逛一家概念买手店。如果想少排点队，建议工作日上午前往；出发前也记得确认最新营业时间，看看是否需要预约。

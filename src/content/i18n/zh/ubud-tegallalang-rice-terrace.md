@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: ubud-tegallalang-rice-terrace
-srcHash: '4dec4f7dc12a'
+srcHash: 'f0b38eaf0c42'
 title: 德格拉朗梯田：乌布旅行指南（4.4★）
 description: 德格拉朗梯田（Tegallalang Rice Terrace）位于 Jl. Raya Tegallalang，从乌布市中心往北开车约20–30分钟。每天8:00–10:00人最少，是最佳游览时段。4.4★（55,725条评价），这里汇总了游客评价、开放时间和实用贴士。
 quickAnswer: 德格拉朗梯田（Tegallalang Rice Terrace）位于 Jl. Raya Tegallalang，从乌布市中心往北开车约20–30分钟。不论哪天，8:00–10:00都是人最少的时候，最适合前往。周末11:00–16:00通常是人流高峰，最好避开。走到谷底再爬回来，预留1.5–2小时比较合适。

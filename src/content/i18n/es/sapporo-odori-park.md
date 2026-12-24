@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: sapporo-odori-park
-srcHash: '745572f7557c'
+srcHash: '76c98d6e9bb3'
 title: 'Parque Odori: Guía de Viaje de Sapporo (4,5★)'
 description: 'El parque Odori es la larga franja verde que divide el centro de Sapporo en norte y sur, extendiéndose desde la estación Odori hasta la Torre de Televisión, en Nishi 1-chome. 4,5★ (4.079 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El parque Odori es la larga franja verde que divide el centro de Sapporo en norte y sur, y se extiende desde la estación Odori hasta la Torre de Televisión, en Nishi 1-chome. Se puede recorrer a pie las 24 horas del día, todos los días del año, sin coste alguno. El mejor momento para visitarlo es temprano por la mañana, cuando los bancos están vacíos, o en febrero, si no le importan las multitudes que atrae el famoso Festival de la Nieve.

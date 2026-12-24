@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: bangkok-cheaper-better-street-food
-srcHash: '69f4727ac5cd'
+srcHash: '4ed26b5408cd'
 title: '더 싸고 더 맛있는 길거리 음식: 방콕 맛집 탐방'
 description: 방락(Bang Rak) 지역 실롬 로드(Silom Road)에서 갈라져 나온 좁은 점심 골목, 소이 실롬 20(Soi Silom 20, 실롬 소이 20)으로 가보세요. 평점 높은 "Cheaper & Better Street Food"를 비롯한 노점들이 모여 있으며, 플라스틱 의자, 가격이 착한 한 그릇 메뉴, 그리고 대부분 현지 직장인으로 이루어진 손님층을 만날 수 있습니다.
 quickAnswer: 방락(Bang Rak) 지역 실롬 로드(Silom Road)에서 갈라져 나온 좁은 점심 골목, 소이 실롬 20(Soi Silom 20, 실롬 소이 20)으로 가보세요. 평점 높은 "Cheaper & Better Street Food"를 비롯한 노점들이 모여 있으며, 플라스틱 의자, 가격이 착한 한 그릇 메뉴, 그리고 대부분 현지 직장인으로 이루어진 손님층을 만날 수 있습니다. 골목이 가장 붐비고 음식이 가장 신선한 평일 낮 12시부터 오후 1시 30분 사이에 방문하시고, 잔돈을 챙겨 가세요. 가장 가까운 역은 BTS 살라댕(Sala Daeng)역이나 MRT 실롬(Silom)역으로, 도보 약 5~8분 거리입니다.

@@ -1,6 +1,6 @@
 ---
 title: "Wat Mahathat: Sukhothai Travel Guide (4.8★)"
-description: "Wat Mahathat is the largest temple in the Central Zone of Sukhothai Historical Park, in Old Sukhothai (Mueang Kao), about 12 km west of the modern town. 4.8★ (3,847 reviews) — what visitors say, hours, and tips."
+description: Wat Mahathat is the largest temple in the Central Zone of Sukhothai Historical Park, in Old Sukhothai (Mueang Kao), about 12 km west of the modern town. 4.8★ (3,847 reviews). What visitors say, hours, and tips.
 country: "Thailand"
 region: "Sukhothai"
 category: "hidden-gem"

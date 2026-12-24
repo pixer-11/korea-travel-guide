@@ -65,33 +65,15 @@ quickAnswer: >-
   weekday evening to avoid the weekend cable-car crowds passing through.
 faq:
   - q: Is there an entrance fee for Sentosa Sensoryscape?
-    a: >-
-      No separate ticket is needed — it's an open-air public
-      walkway/installation you can enter at multiple points along the path
-      between Siloso Beach and Beach Station. Note that Sentosa Island itself
-      may charge a general admission fee depending on how you enter, so check
-      current island entry terms before you go.
+    a: No separate ticket is needed. It's an open-air public walkway/installation you can enter at multiple points along the path between Siloso Beach and Beach Station. Note that Sentosa Island itself may charge a general admission fee depending on how you enter, so check current island entry terms before you go.
   - q: How do I get to Sentosa Sensoryscape from mainland Singapore?
-    a: >-
-      Take the MRT to HarbourFront (Circle Line or North East Line), then either
-      walk across Sentosa Boardwalk (15–20 minutes) or ride the Sentosa Express
-      monorail to Beach Station. The Sensoryscape connects directly to Siloso
-      Beach from there.
+    a: Take the MRT to HarbourFront (Circle Line or North East Line), then either walk across Sentosa Boardwalk (15–20 minutes) or ride the Sentosa Express monorail to Beach Station. The Sensoryscape connects directly to Siloso Beach from there.
   - q: How long should I spend here?
-    a: >-
-      Plan for 45–60 minutes to walk through unhurried, longer if you stop to
-      enjoy the seating areas and interactive water features or take photos once
-      the lights turn on.
+    a: Plan for 45–60 minutes to walk through unhurried, longer if you stop to enjoy the seating areas and interactive water features or take photos once the lights turn on.
   - q: What's the best time of day to visit?
-    a: >-
-      Early evening, roughly 30 minutes before to an hour after sunset, is ideal
-      — you get daylight garden views first, then the full lighting display
-      without the midday heat.
+    a: Early evening, roughly 30 minutes before to an hour after sunset, is ideal. You get daylight garden views first, then the full lighting display without the midday heat.
   - q: What else is nearby?
-    a: >-
-      Siloso Beach, Fort Siloso, the Skyline Luge, and the Sentosa cable car
-      station are all within a short walk, making it easy to combine with a
-      half-day or full-day Sentosa itinerary.
+    a: Siloso Beach, Fort Siloso, the Skyline Luge, and the Sentosa cable car station are all within a short walk, making it easy to combine with a half-day or full-day Sentosa itinerary.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-18'

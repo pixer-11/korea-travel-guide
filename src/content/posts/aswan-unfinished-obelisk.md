@@ -1,6 +1,6 @@
 ---
 title: "Unfinished Obelisk: Aswan Travel Guide (4.3★)"
-description: "The Unfinished Obelisk lies in Aswan's ancient Northern Quarries, a short taxi ride south of the city centre near the Fatimid Cemetery and the Nubian Museum. 4.3★ (5,788 reviews) — what visitors say, hours, and tips."
+description: The Unfinished Obelisk lies in Aswan's ancient Northern Quarries, a short taxi ride south of the city centre near the Fatimid Cemetery and the Nubian Museum. 4.3★ (5,788 reviews). What visitors say, hours, and tips.
 country: "Egypt"
 region: "Aswan"
 category: "attraction"

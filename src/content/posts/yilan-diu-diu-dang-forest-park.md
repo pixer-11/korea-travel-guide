@@ -1,10 +1,6 @@
 ---
 title: 'Diu Diu Dang Forest Park: Yilan Travel Guide (4.2★)'
-description: >-
-  Diu Diu Dang Forest Park is a free, open-24-hours plaza right by Yilan Train
-  Station, built around a canopy of steel "trees" and a suspended toy train that
-  pays tribute to Yilan-born picture-book artist Jimmy Liao. 4.2★ (2,365
-  reviews) — what visitors say, hours, and tips.
+description: Diu Diu Dang Forest Park is a free, open-24-hours plaza right by Yilan Train Station, built around a canopy of steel "trees" and a suspended toy train that pays tribute to Yilan-born picture-book artist Jimmy Liao. 4.2★ (2,365 reviews). What visitors say, hours, and tips.
 country: Taiwan
 region: Yilan
 category: attraction
@@ -56,36 +52,18 @@ place:
 tags:
   - yilan
   - top attraction
-quickAnswer: >-
-  Diu Diu Dang Forest Park is a free, open-24-hours plaza right by Yilan Train
-  Station, built around a canopy of steel "trees" and a suspended toy train that
-  pays tribute to Yilan-born picture-book artist Jimmy Liao. Give it 20-30
-  minutes on your way in or out of the station — it's busiest on weekends
-  between 7am and 6pm, so an early morning or evening pass gets you the space to
-  yourself.
+quickAnswer: Diu Diu Dang Forest Park is a free, open-24-hours plaza right by Yilan Train Station, built around a canopy of steel "trees" and a suspended toy train that pays tribute to Yilan-born picture-book artist Jimmy Liao. Give it 20-30 minutes on your way in or out of the station. It's busiest on weekends between 7am and 6pm, so an early morning or evening pass gets you the space to yourself.
 faq:
   - q: How do I get to Diu Diu Dang Forest Park?
-    a: >-
-      It's right outside the front plaza of Yilan Train Station on Yixing Road,
-      so if you arrive by train from Taipei (about 1.5-2 hours) you'll see it
-      within a minute of exiting.
+    a: It's right outside the front plaza of Yilan Train Station on Yixing Road, so if you arrive by train from Taipei (about 1.5-2 hours) you'll see it within a minute of exiting.
   - q: Is there an entrance fee?
-    a: 'No, it''s a free, unticketed public plaza that''s open 24 hours every day.'
+    a: No, it's a free, unticketed public plaza that's open 24 hours every day.
   - q: How long should I spend there?
-    a: >-
-      Most visitors spend 15-30 minutes — it's a photo stop and walkthrough
-      rather than a full attraction, best paired with Yilan's old streets or
-      night market nearby.
+    a: Most visitors spend 15-30 minutes. It's a photo stop and walkthrough rather than a full attraction, best paired with Yilan's old streets or night market nearby.
   - q: When is it least crowded?
-    a: >-
-      Weekends see heavy foot traffic between 7am and 6pm as day-trippers pass
-      through the station. A weekday visit or an evening stop after 6pm is
-      noticeably quieter.
+    a: Weekends see heavy foot traffic between 7am and 6pm as day-trippers pass through the station. A weekday visit or an evening stop after 6pm is noticeably quieter.
   - q: What's nearby if I want to make a half-day of it?
-    a: >-
-      Yilan's covered old street markets and night market are an easy walk from
-      the station, making it simple to combine with the park before or after a
-      train.
+    a: Yilan's covered old street markets and night market are an easy walk from the station, making it simple to combine with the park before or after a train.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-21'

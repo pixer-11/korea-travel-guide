@@ -56,27 +56,15 @@ quickAnswer: >-
   from 1pm to 9pm; late weekday evenings, around 10-11pm, are calmest.
 faq:
   - q: Do I need a reservation at 28 Restaurant?
-    a: >-
-      It's not essential on weekday evenings, but booking ahead is smart for
-      weekend dinners, since the dining room is small and fills fast between 1pm
-      and 9pm.
+    a: It's not essential on weekday evenings, but booking ahead is smart for weekend dinners, since the dining room is small and fills fast between 1pm and 9pm.
   - q: How do I get to 28 Restaurant without a car?
-    a: >-
-      Take the MTR to Hang Hau, then green minibus 1A or 101M into central Sai
-      Kung (about 15 minutes), and walk inland one block to Yi Chun Street.
+    a: Take the MTR to Hang Hau, then green minibus 1A or 101M into central Sai Kung (about 15 minutes), and walk inland one block to Yi Chun Street.
   - q: When is 28 Restaurant quietest?
-    a: >-
-      Late weekday evenings, roughly 10pm to 11pm, are the calmest window.
-      Weekends stay busy from 1pm through 9pm.
+    a: Late weekday evenings, roughly 10pm to 11pm, are the calmest window. Weekends stay busy from 1pm through 9pm.
   - q: Is 28 Restaurant expensive?
-    a: >-
-      It sits in the mid-range price bracket for Sai Kung seafood — pricier than
-      a noodle shop but well below the big waterfront seafood restaurants aimed
-      at tour groups.
+    a: It sits in the mid-range price bracket for Sai Kung seafood — pricier than a noodle shop but well below the big waterfront seafood restaurants aimed at tour groups.
   - q: What should I order?
-    a: >-
-      Steamed whole fish, salt-and-pepper squid, and typhoon shelter crab are
-      the standouts — order a mix and share across at least three people.
+    a: Steamed whole fish, salt-and-pepper squid, and typhoon shelter crab are the standouts. Order a mix and share across at least three people.
 aiGenerated: true
 draft: true
 updatedDate: '2026-11-12'

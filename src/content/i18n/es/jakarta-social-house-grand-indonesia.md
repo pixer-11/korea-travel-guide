@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: jakarta-social-house-grand-indonesia
-srcHash: 'd78c8019eaf3'
+srcHash: '6fbe392b418c'
 title: 'Social House Grand Indonesia: dónde comer en Yakarta'
 description: Social House Grand Indonesia es un restaurante y bar de vinos abierto todo el día, lleno de vegetación, ubicado en la planta baja de East Mall Grand Indonesia, en Menteng, Yakarta Central. Se llega mejor a través de la estación de MRT Bundaran HI (salida 1/2, conectada por un puente peatonal cubierto).
 quickAnswer: Social House Grand Indonesia es un restaurante y bar de vinos abierto todo el día, lleno de vegetación, ubicado en la planta baja de East Mall Grand Indonesia, en Menteng, Yakarta Central. Se llega mejor a través de la estación de MRT Bundaran HI (salida 1/2, conectada por un puente peatonal cubierto). El menú internacional es amplio, hay unas 300 etiquetas de vino por copa o botella, y los precios están entre los más altos de la ciudad. Es un lugar genuinamente popular, así que conviene ir a almorzar temprano o cenar entre semana antes de las 7 de la tarde para evitar la espera.

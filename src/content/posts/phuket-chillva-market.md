@@ -1,10 +1,6 @@
 ---
 title: 'Chillva Market: Phuket Travel Guide (4.4★)'
-description: >-
-  Chillva Market in Ratsada, Phuket Town, is a nightly open-air food and craft
-  market built from stacked shipping containers, open Monday to Saturday 5–11pm
-  and closed Sundays. 4.4★ (10,390 reviews) — what visitors say, hours, and
-  tips.
+description: Chillva Market in Ratsada, Phuket Town, is a nightly open-air food and craft market built from stacked shipping containers, open Monday to Saturday 5–11pm and closed Sundays. 4.4★ (10,390 reviews). What visitors say, hours, and tips.
 country: Thailand
 region: Phuket
 category: hidden-gem

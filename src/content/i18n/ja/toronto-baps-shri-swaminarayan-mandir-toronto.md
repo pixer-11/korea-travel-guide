@@ -1,7 +1,7 @@
 ---
 lang: ja
 slug: toronto-baps-shri-swaminarayan-mandir-toronto
-srcHash: '0eb49c6453ac'
+srcHash: '03f2d121fa4c'
 title: BAPSシュリ・スワミナラヤン寺院：トロント旅行ガイド（4.8★）
 description: BAPSシュリ・スワミナラヤン寺院（BAPS Shri Swaminarayan Mandir, Toronto）は、トロント北西部にあるエトビコの61 Claireville Drにあります。ハイウェイ427のすぐそばです。Googleでは現在、営業時間は午前9時–午後7時と表示されています。評価は4.8★（8,740件のレビュー）で、訪れた人の声や開館時間、訪問のコツをまとめました。
 quickAnswer: BAPSシュリ・スワミナラヤン寺院（BAPS Shri Swaminarayan Mandir, Toronto）は、トロント北西部にあるエトビコの61 Claireville Drにあります。ハイウェイ427のすぐそばです。Googleでは現在、営業時間は午前9時–午後7時と表示されています。いちばん混み合うのは週末の午後2時から7時にかけての午後です。訪れるなら平日か、週末の午前中がおすすめです。肩と膝が隠れる服装で行きましょう。靴を脱ぐ必要もあります。

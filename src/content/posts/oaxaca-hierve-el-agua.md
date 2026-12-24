@@ -1,6 +1,6 @@
 ---
 title: 'Hierve el Agua: Oaxaca Travel Guide (4.6★)'
-description: Hierve el Agua is a petrified waterfall and spring-fed mineral pools on a cliff edge, about 70 km east of Oaxaca city in the hills above Mitla. 4.6★ (23,785 reviews) — what visitors say, hours, and tips.
+description: Hierve el Agua is a petrified waterfall and spring-fed mineral pools on a cliff edge, about 70 km east of Oaxaca city in the hills above Mitla. 4.6★ (23,785 reviews). What visitors say, hours, and tips.
 country: Mexico
 region: Oaxaca
 category: hidden-gem

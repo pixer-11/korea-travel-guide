@@ -18,7 +18,7 @@ faq:
     a: La playa y la bahía de Port de Sant Miquel están justo debajo de la cueva, lo que facilita combinar la visita con un baño; la cafetería y la tienda de recuerdos de la entrada son ideales para un café rápido o un tentempié.
 ---
 
-Para llegar a Cova de Can Marçà hay que conducir a través de las colinas cubiertas de pinos que dominan Port de Sant Miquel, en la costa norte de Ibiza, hasta que la carretera termina cerca de la bahía. Desde el aparcamiento, un camino tallado en la roca conduce hasta la boca de la cueva — y ya se nota cómo baja la temperatura y se oye el goteo de agua en algún lugar más abajo.
+Para llegar a Cova de Can Marçà hay que conducir a través de las colinas cubiertas de pinos que dominan Port de Sant Miquel, en la costa norte de Ibiza, hasta que la carretera termina cerca de la bahía. Desde el aparcamiento, un camino tallado en la roca conduce hasta la boca de la cueva, y ya se nota cómo baja la temperatura y se oye el goteo de agua en algún lugar más abajo.
 
 No se trata de una cueva turística en el sentido pulido y artificial; es un antiguo escondite de contrabandistas auténtico, y esa historia está presente en cada rincón del recorrido.
 
@@ -30,9 +30,9 @@ Las formaciones de piedra caliza tardaron cientos de miles de años en formarse,
 
 ## En qué consiste realmente la visita
 
-Solo se puede entrar mediante visita guiada — no está permitido recorrer la cueva por libre. Los grupos avanzan por una pasarela pavimentada y con barandillas, con escalones, descendiendo a través de una serie de cámaras cuyos nombres hacen referencia a sus formas (formaciones en «ala de murciélago», cortinas de calcita a modo de drapeado) hasta llegar a la sala final.
+Solo se puede entrar mediante visita guiada. No está permitido recorrer la cueva por libre. Los grupos avanzan por una pasarela pavimentada y con barandillas, con escalones, descendiendo a través de una serie de cámaras cuyos nombres hacen referencia a sus formas (formaciones en «ala de murciélago», cortinas de calcita a modo de drapeado) hasta llegar a la sala final.
 
-Ahí es donde la cueva muestra su gran atractivo: una pequeña cascada se ilumina con colores cambiantes al ritmo de la música, un momento genuinamente teatral tras el recorrido más silencioso y goteante de los pasajes anteriores. El circuito completo, incluida la entrada y la salida, dura entre 45 minutos y una hora aproximadamente. Los caminos están húmedos, son irregulares en algunos tramos e incluyen escaleras, por lo que no es ideal para carritos de bebé ni para personas con paso inestable — un calzado plano y cerrado marca una verdadera diferencia aquí.
+Ahí es donde la cueva muestra su gran atractivo: una pequeña cascada se ilumina con colores cambiantes al ritmo de la música, un momento genuinamente teatral tras el recorrido más silencioso y goteante de los pasajes anteriores. El circuito completo, incluida la entrada y la salida, dura entre 45 minutos y una hora aproximadamente. Los caminos están húmedos, son irregulares en algunos tramos e incluyen escaleras, por lo que no es ideal para carritos de bebé ni para personas con paso inestable. Un calzado plano y cerrado marca una verdadera diferencia aquí.
 
 ## Más allá de la cueva
 
@@ -50,6 +50,6 @@ Lo mejor es apuntar a los primeros pases tras la apertura o a los últimos de la
 
 Llega a la hora de apertura o en las últimas dos horas antes del cierre — así compartirás la pasarela con mucha menos gente, en lugar de avanzar detrás de un grupo de autocar al completo. Confirma el horario de apertura y los precios de las entradas del día antes de salir, ya que ambos pueden variar según la temporada y conviene comprobarlos ese mismo día.
 
-En el mostrador de entradas y en la cafetería suelen aceptarse tanto efectivo como tarjeta, pero es recomendable llevar algo de efectivo pequeño para la tienda de recuerdos. Usa calzado con buen agarre, no sandalias — los escalones de piedra se vuelven resbaladizos por la condensación durante todo el año. Lleva una capa ligera incluso en verano, ya que el interior de la cueva se mantiene notablemente más fresco que la costa exterior.
+En el mostrador de entradas y en la cafetería suelen aceptarse tanto efectivo como tarjeta, pero es recomendable llevar algo de efectivo pequeño para la tienda de recuerdos. Usa calzado con buen agarre, no sandalias. Los escalones de piedra se vuelven resbaladizos por la condensación durante todo el año. Lleva una capa ligera incluso en verano, ya que el interior de la cueva se mantiene notablemente más fresco que la costa exterior.
 
 El error que cometen la mayoría de los visitantes es tratar esto como una parada de fotos de cinco minutos y apresurarse por la pasarela; conviene detenerse en los puntos de almacenamiento de los contrabandistas y prestar atención a los comentarios del guía, ya que esa historia es lo que distingue a esta cueva de una puramente escénica. Combina la visita con aparcar temprano en Port de Sant Miquel, ya que el pequeño aparcamiento cerca de la entrada de la cueva se llena rápido en cuanto llegan los primeros autocares.

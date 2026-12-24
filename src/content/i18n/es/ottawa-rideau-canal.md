@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: ottawa-rideau-canal
-srcHash: 'bc00f25ca5a4'
+srcHash: '8c9c4c8c1f22'
 title: 'Canal Rideau: guía de viaje de Ottawa (4.7★)'
 description: 'El Canal Rideau atraviesa el centro de Ottawa desde las esclusas situadas al pie de la Colina del Parlamento hasta Dows Lake, y la mejor época para visitarlo depende de lo que se busque. 4.7★ (778 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: El Canal Rideau cruza el centro de Ottawa de norte a sur, desde las esclusas de Ottawa, al pie de la Colina del Parlamento, hasta Dows Lake. La mejor época para visitarlo depende de lo que se busque. Entre la primavera y el otoño pueden verse las embarcaciones pasar por las esclusas, accionadas a mano, y recorrerse los senderos de ambas orillas. En pleno invierno, en cambio, el tramo urbano se congela y se convierte en la pista de patinaje del Canal Rideau (Rideau Canal Skateway). Lo ideal es empezar por la escalera de ocho esclusas, próxima a las estaciones Rideau y Parliament del O-Train, y reservar entre dos y tres horas para el tramo céntrico.

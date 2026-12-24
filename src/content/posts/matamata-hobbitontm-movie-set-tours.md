@@ -1,9 +1,6 @@
 ---
 title: 'Hobbiton Movie Set Tours: Matamata Travel Guide (4.8★)'
-description: >-
-  Hobbiton Movie Set Tours sits on a working sheep farm at 501 Buckland Road,
-  just outside Matamata in New Zealand's Waikato region. 4.8★ (27,632 reviews) —
-  what visitors say, hours, and tips.
+description: Hobbiton Movie Set Tours sits on a working sheep farm at 501 Buckland Road, just outside Matamata in New Zealand's Waikato region. 4.8★ (27,632 reviews). What visitors say, hours, and tips.
 country: New Zealand
 region: Matamata
 category: attraction

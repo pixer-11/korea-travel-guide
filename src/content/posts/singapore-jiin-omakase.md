@@ -1,6 +1,6 @@
 ---
 title: 'Jiin Omakase: Where to Eat in Singapore'
-description: 'Jiin Omakase in Singapore, Singapore — a new/trending spot: what it is, where it is, and how to visit.'
+description: Jiin Omakase is a Japanese counter restaurant at Shaw Centre on Orchard Road, opened in May 2026 by the Les Amis Group.
 country: Singapore
 region: Singapore
 category: restaurant

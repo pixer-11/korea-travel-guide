@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: guadalajara-plaza-de-la-liberacion
-srcHash: 'ccb813e7697e'
+srcHash: 'cb18465611dd'
 title: '리베라시온 광장: 과달라하라 여행 가이드 (4.7★)'
 description: 리베라시온 광장은 과달라하라 소나 센트로에 있는 넓은 석조 광장으로, 대성당 뒤편에서 데고야도 극장의 열주 정면까지 이어집니다. 4.7★(리뷰 14,440건)을 받은 이곳의 방문객 후기와 운영 시간, 여행 팁을 정리했습니다.
 quickAnswer: 리베라시온 광장(Plaza de la Liberación)은 과달라하라 소나 센트로(Zona Centro)의 넓은 석조 광장입니다. 대성당(Catedral) 뒤편에서 시작해 열주가 늘어선 데고야도 극장(Teatro Degollado) 정면까지 이어집니다. 누구나 드나들 수 있는 공공 광장이라 24시간 개방되며 입장료도 없습니다. 광장만 둘러본다면 30분에서 60분이면 충분합니다. 정부 청사(Palacio de Gobierno)의 오로스코 벽화를 보고 오스피시오 카바냐스(Hospicio Cabañas)까지 걸어갈 계획이라면 반나절 정도 잡으시기 바랍니다.

@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: kuala-lumpur-sabato-s-kimpton-naluria-kl
-srcHash: '8e9aa5c0a658'
+srcHash: 'f63ec89bcea0'
 title: 'Sabato''s (Kimpton Naluria KL): guía de viaje de Kuala Lumpur'
-description: Qué es, dónde está y cómo visitar Sabato's, el local de moda del Kimpton Naluria KL, en Kuala Lumpur (Malasia).
+description: Dentro del Kimpton Naluria KL, en Tun Razak Exchange, ha abierto Sabato's, un nuevo restaurante italoamericano.
 quickAnswer: Dentro del Kimpton Naluria KL, en Tun Razak Exchange, ha abierto Sabato's, un nuevo restaurante italoamericano. Su decoración recrea una discoteca neoyorquina de los años setenta, y en la mesa mandan los platos abundantes para compartir y los clásicos con salsa de tomate. Se llega desde la estación TRX del MRT, en la línea Putrajaya. Conviene reservar, porque su popularidad crece deprisa y las cenas del fin de semana se llenan. Antes de ir, consulte directamente con el hotel el horario, la política de reservas y los precios de la carta.
 faq:
   - q: ¿Cómo se llega a Sabato's?

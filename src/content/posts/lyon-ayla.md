@@ -1,6 +1,6 @@
 ---
 title: 'Ayla: Lyon Travel Guide'
-description: 'Ayla in Lyon, France — a new/trending spot: what it is, where it is, and how to visit.'
+description: Ayla is a vegetarian-focused fusion restaurant in Lyon's 3rd arrondissement, sitting directly across from Les Halles de Lyon Paul Bocuse, the city's famous covered food market.
 country: France
 region: Lyon
 category: trendy
@@ -8,18 +8,18 @@ pubDate: '2026-08-27'
 tags:
   - lyon
   - new & trending
-quickAnswer: Ayla is a vegetarian-focused fusion restaurant in Lyon's 3rd arrondissement, sitting directly across from Les Halles de Lyon Paul Bocuse, the city's famous covered food market. It's become one of the most talked-about tables in Lyon in 2026 precisely because it breaks from the meat-heavy bouchon tradition. Book ahead — demand has outpaced its small dining room since word spread.
+quickAnswer: Ayla is a vegetarian-focused fusion restaurant in Lyon's 3rd arrondissement, sitting directly across from Les Halles de Lyon Paul Bocuse, the city's famous covered food market. It's become one of the most talked-about tables in Lyon in 2026 precisely because it breaks from the meat-heavy bouchon tradition. Book ahead. Demand has outpaced its small dining room since word spread.
 faq:
   - q: Where exactly is Ayla located?
     a: It's in Lyon's 3rd arrondissement, directly across from Les Halles de Lyon Paul Bocuse, the city's famous covered food market near the Part-Dieu district.
   - q: Do I need a reservation?
-    a: Yes — Ayla has become one of Lyon's most talked-about tables in 2026, and its small dining room fills quickly. Book ahead by phone or online rather than walking in.
+    a: Yes, Ayla has become one of Lyon's most talked-about tables in 2026, and its small dining room fills quickly. Book ahead by phone or online rather than walking in.
   - q: Is Ayla fully vegetarian?
     a: It's a vegetarian-focused fusion restaurant, notable for standing out in a city built on meat-heavy bouchon cooking. Confirm current menu details directly with the restaurant since they may evolve.
   - q: What's the best time to visit to avoid crowds?
     a: Weekday lunch (if served — verify when booking) is likely calmer than Friday-Saturday dinner or weekend lunch, when market visitors tend to pack the room.
   - q: Can I combine it with visiting Les Halles market?
-    a: Yes — pairing a walk through Les Halles de Lyon Paul Bocuse with a meal at Ayla is a natural way to spend a few hours, since the restaurant sits right opposite the market entrance.
+    a: Yes, pairing a walk through Les Halles de Lyon Paul Bocuse with a meal at Ayla is a natural way to spend a few hours, since the restaurant sits right opposite the market entrance.
 aiGenerated: true
 heroImage:
   url: https://fastly.4sqi.net/img/general/original/36586_cccPMIefbRlsxaAfqrmvYLsEnO8oYxWso1Q4bcLq2AA.jpg

@@ -1,6 +1,6 @@
 ---
 title: "The Chambers: Cairns Travel Guide (4.6★)"
-description: "The Chambers is an easygoing brunch café with a terrace at 21 Spence St in Cairns City, a short walk inland from the Reef Fleet Terminal. 4.6★ (1,098 reviews) — what visitors say, hours, and tips."
+description: The Chambers is an easygoing brunch café with a terrace at 21 Spence St in Cairns City, a short walk inland from the Reef Fleet Terminal. 4.6★ (1,098 reviews). What visitors say, hours, and tips.
 country: "Australia"
 region: "Cairns"
 category: "trendy"

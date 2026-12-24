@@ -1,6 +1,6 @@
 ---
 title: "Bremen Cathedral: Travel Guide (4.7★)"
-description: "Bremen Cathedral (St. Petri Dom) stands on the Marktplatz in Bremen's old town, right beside the Town Hall and the Roland statue, and it's a two-minute walk from the Domsheide tram stop. 4.7★ (4,121 reviews) — what visitors say, hours, and tips."
+description: Bremen Cathedral (St. Petri Dom) stands on the Marktplatz in Bremen's old town, right beside the Town Hall and the Roland statue, and it's a two-minute walk from the Domsheide tram stop. 4.7★ (4,121 reviews). What visitors say, hours, and tips.
 country: "Germany"
 region: "Bremen"
 category: "attraction"

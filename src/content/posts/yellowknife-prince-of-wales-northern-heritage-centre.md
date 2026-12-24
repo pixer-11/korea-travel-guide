@@ -1,6 +1,6 @@
 ---
 title: "Prince of Wales Northern Heritage Centre: Yellowknife Travel Guide"
-description: "The Prince of Wales Northern Heritage Centre is the territorial museum of the Northwest Territories. 4.7★ (911 reviews) — what visitors say, hours, and tips."
+description: The Prince of Wales Northern Heritage Centre is the territorial museum of the Northwest Territories. 4.7★ (911 reviews). What visitors say, hours, and tips.
 country: "Canada"
 region: "Yellowknife"
 category: "attraction"

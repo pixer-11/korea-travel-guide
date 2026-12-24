@@ -1,9 +1,6 @@
 ---
 title: Nobu (One Za'abeel) in Dubai
-description: >-
-  Nobu's newest Dubai outpost sits inside The Link, the sky-bridge connecting
-  the two towers of One Za'abeel, roughly 230 metres above the city — making it
-  arguably the highest-altitude Nobu on the planet.
+description: Nobu's newest Dubai outpost sits inside The Link, the sky-bridge connecting the two towers of One Za'abeel, roughly 230 metres above the city, making it arguably the highest-altitude Nobu on the planet.
 country: United Arab Emirates
 region: Dubai
 category: restaurant
@@ -40,40 +37,18 @@ place:
 tags:
   - dubai
   - new & trending
-quickAnswer: >-
-  Nobu's newest Dubai outpost sits inside The Link, the sky-bridge connecting
-  the two towers of One Za'abeel, roughly 230 metres above the city — making it
-  arguably the highest-altitude Nobu on the planet. Opened January 17, 2026, it
-  serves the brand's familiar Japanese-Peruvian repertoire (black cod miso,
-  yellowtail jalapeño) against a full-height Dubai skyline backdrop. Book well
-  ahead — as one of the city's hardest reservations right now, this is not a
-  walk-in spot.
+quickAnswer: Nobu's newest Dubai outpost sits inside The Link, the sky-bridge connecting the two towers of One Za'abeel, roughly 230 metres above the city, making it arguably the highest-altitude Nobu on the planet. Opened January 17, 2026, it serves the brand's familiar Japanese-Peruvian repertoire (black cod miso, yellowtail jalapeño) against a full-height Dubai skyline backdrop. Book well ahead. As one of the city's hardest reservations right now, this is not a walk-in spot.
 faq:
   - q: How do I get to Nobu at One Za'abeel?
-    a: >-
-      Take the Red Line Metro to World Trade Centre Station, then a short taxi
-      or rideshare to One Za'abeel, since The Link sits back from the street.
-      Arrive 15–20 minutes early to allow for lobby check-in and elevator access
-      up to The Link.
+    a: Take the Red Line Metro to World Trade Centre Station, then a short taxi or rideshare to One Za'abeel, since The Link sits back from the street. Arrive 15–20 minutes early to allow for lobby check-in and elevator access up to The Link.
   - q: Do I need a reservation?
-    a: >-
-      Yes — this is one of Dubai's most in-demand tables since its January 2026
-      opening. Book as far ahead as possible, especially for Thursday–Saturday
-      evenings and sunset slots.
+    a: Yes, this is one of Dubai's most in-demand tables since its January 2026 opening. Book as far ahead as possible, especially for Thursday–Saturday evenings and sunset slots.
   - q: What should I order?
-    a: >-
-      Start with the two Nobu signatures: black cod with miso and yellowtail
-      jalapeño. Beyond that, expect the brand's usual Japanese-Peruvian mix of
-      tiraditos, robata grills, and sushi.
+    a: 'Start with the two Nobu signatures: black cod with miso and yellowtail jalapeño. Beyond that, expect the brand''s usual Japanese-Peruvian mix of tiraditos, robata grills, and sushi.'
   - q: What's the best time to visit for views?
-    a: >-
-      Aim for the last hour before sunset so you see the skyline transition from
-      daylight to night illumination without changing tables.
+    a: Aim for the last hour before sunset so you see the skyline transition from daylight to night illumination without changing tables.
   - q: Is it walkable from Downtown Dubai?
-    a: >-
-      Not comfortably — it's a short taxi ride rather than a walk. Many visitors
-      pair a Dubai Mall/Burj Khalifa afternoon with a Nobu dinner reservation
-      the same evening.
+    a: Not comfortably. It's a short taxi ride rather than a walk. Many visitors pair a Dubai Mall/Burj Khalifa afternoon with a Nobu dinner reservation the same evening.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-02'

@@ -1,9 +1,6 @@
 ---
 title: 'Kuğulu Park: Ankara Travel Guide (4.5★)'
-description: >-
-  Kuğulu Park is a small, leafy square in the heart of Çankaya where swans and
-  ducks glide across a central pond ringed by walking paths and tea gardens.
-  4.5★ (28,450 reviews) — what visitors say, hours, and tips.
+description: Kuğulu Park is a small, leafy square in the heart of Çankaya where swans and ducks glide across a central pond ringed by walking paths and tea gardens. 4.5★ (28,450 reviews). What visitors say, hours, and tips.
 country: Turkey
 region: Ankara
 category: attraction
@@ -84,25 +81,15 @@ quickAnswer: >-
   minutes, longer if you linger over tea at one of the surrounding cafés.
 faq:
   - q: How much does it cost to visit Kuğulu Park?
-    a: >-
-      It's free to enter, with no tickets or gates — you walk in directly from
-      Tunalı Hilmi Caddesi.
+    a: It's free to enter, with no tickets or gates — you walk in directly from Tunalı Hilmi Caddesi.
   - q: What's the best time to visit to avoid crowds?
-    a: >-
-      Weekday mornings between 7am and 9am are quietest; on weekends, arrive
-      between 7am and 11am before it fills up.
+    a: Weekday mornings between 7am and 9am are quietest; on weekends, arrive between 7am and 11am before it fills up.
   - q: How do I get to Kuğulu Park by public transport?
-    a: >-
-      Take the metro to Kızılay station (M1/M2/M3/A1), then walk 15–20 minutes
-      up Tunalı Hilmi Caddesi, or catch a bus that stops along the same street.
+    a: Take the metro to Kızılay station (M1/M2/M3/A1), then walk 15–20 minutes up Tunalı Hilmi Caddesi, or catch a bus that stops along the same street.
   - q: How long should I spend there?
-    a: >-
-      Most visitors spend 30–45 minutes walking the pond loop; longer if you
-      stop at a nearby café.
+    a: Most visitors spend 30–45 minutes walking the pond loop; longer if you stop at a nearby café.
   - q: Is Kuğulu Park good for kids?
-    a: >-
-      Yes — there's a small children's playground alongside the pond, and the
-      swans and ducks are a draw for families.
+    a: Yes, there's a small children's playground alongside the pond, and the swans and ducks are a draw for families.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-24'

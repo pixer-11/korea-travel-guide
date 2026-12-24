@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: mount-bromo-mount-bromo
-srcHash: 'fccf9b28a5cb'
+srcHash: '1ff94b481229'
 title: 'Monte Bromo: guía de viaje (4.7★)'
 description: En el Parque Nacional de Bromo Tengger Semeru, en Java Oriental, se alza el monte Bromo, un volcán activo. Con una valoración de 4.7★ en 13,823 reseñas, repasamos las opiniones de los visitantes, los horarios y algunos consejos prácticos.
 quickAnswer: 'El monte Bromo es un volcán activo situado en el Parque Nacional de Bromo Tengger Semeru, en Java Oriental. La mayoría de los viajeros se aloja en Cemoro Lawang, una aldea asomada al borde de la caldera por el lado de Probolinggo. La excursión clásica empieza antes del alba: un todoterreno lleva al mirador de Penanjakan para ver amanecer y, después, se cruza el Mar de Arena y se suben las escaleras hasta el cráter. Entre mayo y octubre, aproximadamente, la estación seca ofrece más posibilidades de cielo despejado. Antes de ir, consulte siempre el nivel de alerta vigente del volcán.'

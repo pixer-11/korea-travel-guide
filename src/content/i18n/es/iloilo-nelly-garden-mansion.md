@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: iloilo-nelly-garden-mansion
-srcHash: '45da1fa8d5d2'
+srcHash: 'ac8df1a87009'
 title: 'Nelly Garden Mansion: guía de viaje de Iloílo (4.2★)'
 description: En la calle E. Lopez de Jaro, en Iloílo, se alza Nelly Garden Mansion, una casa de estilo beaux arts construida en 1928 para el estadista Don Vicente Lopez que admite visitas de lunes a viernes, de 9am a 4pm. Con 4.2★ (204 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y algunos consejos.
 quickAnswer: Nelly Garden Mansion es una casa de estilo beaux arts levantada en 1928 en la calle E. Lopez de Jaro, en la ciudad de Iloílo. Se construyó para el estadista Don Vicente Lopez y abre a las visitas de lunes a viernes, de 9am a 4pm. Como sábados y domingos permanece cerrada, conviene elegir un día laborable y confirmar la visita antes de desplazarse. Reserve alrededor de una hora y, al terminar, acérquese a pie hasta la catedral de Jaro y su campanario, situados en la plaza de Jaro.

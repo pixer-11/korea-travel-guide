@@ -1,9 +1,6 @@
 ---
 title: 'Kyoto Botanical Gardens: Travel Guide (4.4★)'
-description: >-
-  Kyoto Botanical Gardens sits in Shimogamo, Sakyo Ward, a short walk from the
-  Kamo River, and it's open daily from 9am to 5pm year-round. 4.4★ (7,722
-  reviews) — what visitors say, hours, and tips.
+description: Kyoto Botanical Gardens sits in Shimogamo, Sakyo Ward, a short walk from the Kamo River, and it's open daily from 9am to 5pm year-round. 4.4★ (7,722 reviews). What visitors say, hours, and tips.
 country: Japan
 region: Kyoto
 category: attraction

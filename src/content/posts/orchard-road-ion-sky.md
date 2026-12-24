@@ -57,14 +57,7 @@ place:
 tags:
   - orchard road
   - top attraction
-quickAnswer: >-
-  ION Sky is the free-to-access (with mall spend or registration) observation
-  deck on the 56th floor of ION Orchard mall, giving a 360-degree view over
-  Orchard Road, the Botanic Gardens, and the downtown skyline. Go on a clear
-  late afternoon to catch sunset sliding into the city lights, and budget 30–45
-  minutes since it's compact. Access is via a dedicated lift lobby inside the
-  mall — check current entry requirements before you go, as ION periodically
-  changes the redemption process.
+quickAnswer: ION Sky is the free-to-access (with mall spend or registration) observation deck on the 56th floor of ION Orchard mall, giving a 360-degree view over Orchard Road, the Botanic Gardens, and the downtown skyline. Go on a clear late afternoon to catch sunset sliding into the city lights, and budget 30–45 minutes since it's compact. Access is via a dedicated lift lobby inside the mall. Check current entry requirements before you go, as ION periodically changes the redemption process.
 faq:
   - q: How do I get to ION Sky?
     a: >-

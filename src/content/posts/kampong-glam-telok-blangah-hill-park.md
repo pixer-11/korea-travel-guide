@@ -1,10 +1,6 @@
 ---
 title: 'Telok Blangah Hill Park: Singapore Travel Guide (4.6★)'
-description: >-
-  Telok Blangah Hill Park sits on Singapore's southern ridge near Mount Faber
-  and HarbourFront, and it's a worthwhile detour if you want city and harbour
-  views without the crowds of Sentosa. 4.6★ (2,590 reviews) — what visitors say,
-  hours, and tips.
+description: Telok Blangah Hill Park sits on Singapore's southern ridge near Mount Faber and HarbourFront, and it's a worthwhile detour if you want city and harbour views without the crowds of Sentosa. 4.6★ (2,590 reviews). What visitors say, hours, and tips.
 country: Singapore
 region: Singapore
 category: attraction

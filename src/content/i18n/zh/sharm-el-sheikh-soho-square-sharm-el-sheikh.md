@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: sharm-el-sheikh-soho-square-sharm-el-sheikh
-srcHash: 'e340ca0cf9dd'
+srcHash: '3711f9b81cdf'
 title: 沙姆沙伊赫SOHO广场旅行指南（4.5★）
 description: 沙姆沙伊赫SOHO广场（SOHO Square）是一座露天娱乐广场，坐落在纳马湾以北的酒店带上，离机场不远，喷泉、餐厅、休闲酒廊和溜冰场都集中在这里。评分4.5★（45,619条评价）。本文汇总游客评价、营业时间和实用建议。
 quickAnswer: 沙姆沙伊赫SOHO广场（SOHO Square）是纳马湾以北酒店带上的一座露天娱乐广场，离机场不远，里面有喷泉、餐厅、休闲酒廊和溜冰场。本周每天营业时间均为下午1点–凌晨3点。日落以后最值得来，那时喷泉亮起，餐厅露台也点上了灯。建议预留两到三小时，打车或者坐酒店班车前往。

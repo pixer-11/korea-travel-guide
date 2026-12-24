@@ -1,9 +1,6 @@
 ---
 title: 'Palmengarten: Frankfurt Travel Guide (4.7★)'
-description: >-
-  Palmengarten Frankfurt is a 19th-century botanical garden on Siesmayerstraße
-  in the Westend, a short walk from Westend U-Bahn station (U6, U7). 4.7★
-  (23,847 reviews) — what visitors say, hours, and tips.
+description: Palmengarten Frankfurt is a 19th-century botanical garden on Siesmayerstraße in the Westend, a short walk from Westend U-Bahn station (U6, U7). 4.7★ (23,847 reviews). What visitors say, hours, and tips.
 country: Germany
 region: Frankfurt
 category: hidden-gem

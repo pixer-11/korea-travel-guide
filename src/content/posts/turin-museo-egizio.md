@@ -55,30 +55,15 @@ quickAnswer: >-
   aside two to three hours to do it justice.
 faq:
   - q: How long should I spend at Museo Egizio?
-    a: >-
-      Plan on two to three hours for a proper visit; enthusiasts of Egyptology
-      can easily fill half a day given the depth of the papyrus and tomb
-      collections.
+    a: Plan on two to three hours for a proper visit; enthusiasts of Egyptology can easily fill half a day given the depth of the papyrus and tomb collections.
   - q: Do I need to book tickets in advance?
-    a: >-
-      Yes — booking a timed-entry slot online is strongly recommended given how
-      popular the museum is; it lets you bypass the walk-up ticket queue.
+    a: Yes, booking a timed-entry slot online is strongly recommended given how popular the museum is; it lets you bypass the walk-up ticket queue.
   - q: What is the best time of day to avoid crowds?
-    a: >-
-      Aim for right at opening on a weekday morning or the last couple of hours
-      before closing; late morning through mid-afternoon, especially on
-      weekends, is when it's busiest.
+    a: Aim for right at opening on a weekday morning or the last couple of hours before closing; late morning through mid-afternoon, especially on weekends, is when it's busiest.
   - q: Is Museo Egizio closed on any particular day?
-    a: >-
-      No — Museo Egizio is open every day of the week, including Mondays. Monday
-      hours are shorter than the rest of the week (9am–2pm rather than into the
-      evening), so plan accordingly, and always confirm current hours on the
-      official website before your trip since they can change seasonally.
+    a: No, Museo Egizio is open every day of the week, including Mondays. Monday hours are shorter than the rest of the week (9am–2pm rather than into the evening), so plan accordingly, and always confirm current hours on the official website before your trip since they can change seasonally.
   - q: How do I get to Museo Egizio from the train station?
-    a: >-
-      It's about a 15-20 minute walk from either Porta Nuova or Porta Susa
-      station, or a short ride on the GTT bus network into the historic centre
-      near Piazza Castello.
+    a: It's about a 15-20 minute walk from either Porta Nuova or Porta Susa station, or a short ride on the GTT bus network into the historic centre near Piazza Castello.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-19'

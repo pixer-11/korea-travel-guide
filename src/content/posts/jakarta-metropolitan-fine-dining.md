@@ -1,6 +1,6 @@
 ---
 title: Metropolitan Fine Dining in Jakarta
-description: 'Metropolitan Fine Dining in Jakarta, Indonesia — a new/trending spot: what it is, where it is, and how to visit.'
+description: Metropolitan Fine Dining is a brand-new Modern European restaurant in Jakarta's SCBD (Sudirman Central Business District), known for marble interiors, floor-to-ceiling skyline views, and a fast-growing following among the city's executive crowd since opening in early July 2026.
 country: Indonesia
 region: Jakarta
 category: trendy
@@ -14,14 +14,14 @@ gallery: []
 tags:
   - jakarta
   - new & trending
-quickAnswer: Metropolitan Fine Dining is a brand-new Modern European restaurant in Jakarta's SCBD (Sudirman Central Business District), known for marble interiors, floor-to-ceiling skyline views, and a fast-growing following among the city's executive crowd since opening in early July 2026. It's best visited for a dressed-up dinner or client lunch, with reservations booked ahead — confirm current hours and menu directly before you go, since details are still settling in as a newly opened venue.
+quickAnswer: Metropolitan Fine Dining is a brand-new Modern European restaurant in Jakarta's SCBD (Sudirman Central Business District), known for marble interiors, floor-to-ceiling skyline views, and a fast-growing following among the city's executive crowd since opening in early July 2026. It's best visited for a dressed-up dinner or client lunch, with reservations booked ahead. Confirm current hours and menu directly before you go, since details are still settling in as a newly opened venue.
 faq:
   - q: Where exactly is Metropolitan Fine Dining located?
-    a: It's in SCBD (Sudirman Central Business District) in South Jakarta, along the Jalan Jenderal Sudirman corridor — confirm the exact tower or address when booking.
+    a: It's in SCBD (Sudirman Central Business District) in South Jakarta, along the Jalan Jenderal Sudirman corridor. Confirm the exact tower or address when booking.
   - q: How do I get there without a car?
     a: Take the Jakarta MRT to ASEAN or Senayan station on the North-South Line, then walk or take a short ride-share into SCBD; this avoids the area's heavy rush-hour traffic.
   - q: Do I need a reservation?
-    a: Yes — as a newly opened, trending spot among Jakarta's executive crowd, evening tables are likely to book up fast, so reserve ahead rather than walking in.
+    a: Yes, as a newly opened, trending spot among Jakarta's executive crowd, evening tables are likely to book up fast, so reserve ahead rather than walking in.
   - q: What should I wear and how much should I expect to pay?
     a: Smart-casual to formal is the safe bet given the marble, skyline-view fine-dining setting. Exact pricing hasn't settled publicly since the restaurant only opened in July 2026, so check current menu pricing directly with the restaurant.
   - q: What's nearby if I want to combine my visit with other things?

@@ -1,9 +1,6 @@
 ---
 title: 'Fitzroy Gardens: Melbourne Travel Guide (4.7★)'
-description: >-
-  Fitzroy Gardens is a 26-hectare historic park on Wellington Parade in East
-  Melbourne, a short walk from Parliament Station and open 24 hours. 4.7★ (7,135
-  reviews) — what visitors say, hours, and tips.
+description: Fitzroy Gardens is a 26-hectare historic park on Wellington Parade in East Melbourne, a short walk from Parliament Station and open 24 hours. 4.7★ (7,135 reviews). What visitors say, hours, and tips.
 country: Australia
 region: Melbourne
 category: attraction

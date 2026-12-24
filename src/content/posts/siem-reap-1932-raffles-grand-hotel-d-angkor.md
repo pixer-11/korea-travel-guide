@@ -1,6 +1,6 @@
 ---
 title: '1932 (Raffles Grand Hotel d''Angkor): Where to Eat in Siem Reap'
-description: '1932 (Raffles Grand Hotel d''Angkor) in Siem Reap, Cambodia — a new/trending spot: what it is, where it is, and how to visit.'
+description: 1932 (Raffles Grand Hotel d'Angkor) is the signature restaurant inside the Raffles Grand Hotel d'Angkor, a short walk from Angkor National Museum in central Siem Reap, and it's currently the one to book for its four new Khmer tasting menus.
 country: Cambodia
 region: Siem Reap
 category: restaurant

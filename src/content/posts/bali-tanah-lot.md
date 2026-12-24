@@ -52,31 +52,15 @@ quickAnswer: >-
   though the inner temple is reserved for Hindu worshippers.
 faq:
   - q: How do I get to Tanah Lot from Seminyak or Ubud?
-    a: >-
-      It's about 45-60 minutes by car from Seminyak/Canggu (roughly 20 km) and
-      slightly longer from Ubud. Most visitors go by private driver, rented
-      scooter, or as part of an organized day tour, since there's no direct
-      public bus.
+    a: It's about 45-60 minutes by car from Seminyak/Canggu (roughly 20 km) and slightly longer from Ubud. Most visitors go by private driver, rented scooter, or as part of an organized day tour, since there's no direct public bus.
   - q: What is the best time to visit for sunset?
-    a: >-
-      Arrive by mid-afternoon (2-3pm) to explore before the crowds build, then
-      stay for sunset around 5:30-6:30pm depending on the season. Dry season
-      (April-October) offers more reliable clear skies.
+    a: Arrive by mid-afternoon (2-3pm) to explore before the crowds build, then stay for sunset around 5:30-6:30pm depending on the season. Dry season (April-October) offers more reliable clear skies.
   - q: Can visitors go inside the temple?
-    a: >-
-      No — the inner sanctum is reserved for Hindu worshippers. Visitors can
-      walk around the base of the rock at low tide and explore the surrounding
-      cliffs, shrines, and Pura Batu Bolong nearby.
+    a: No, the inner sanctum is reserved for Hindu worshippers. Visitors can walk around the base of the rock at low tide and explore the surrounding cliffs, shrines, and Pura Batu Bolong nearby.
   - q: How much time should I plan for the visit?
-    a: >-
-      Plan on 1.5 to 2.5 hours, including the walk from the parking area through
-      the market strip, time at both the main temple and Batu Bolong, and
-      waiting for sunset if that's your goal.
+    a: Plan on 1.5 to 2.5 hours, including the walk from the parking area through the market strip, time at both the main temple and Batu Bolong, and waiting for sunset if that's your goal.
   - q: What else is nearby worth combining with Tanah Lot?
-    a: >-
-      Tanah Lot Beach's black sand shoreline is right there, and the Jatiluwih
-      rice terraces (a UNESCO World Heritage site) are about 45 minutes further
-      inland for a fuller day trip.
+    a: Tanah Lot Beach's black sand shoreline is right there, and the Jatiluwih rice terraces (a UNESCO World Heritage site) are about 45 minutes further inland for a fuller day trip.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-26'

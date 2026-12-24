@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: sighnaghi-monastery-of-st-nino-at-bodbe
-srcHash: '85a62caacd6f'
+srcHash: '0d05ddf9e9f8'
 title: 'Monasterio de Santa Nino de Bodbe: guía de viaje de Signagui'
 description: 'A unos 2 km al sur de Signagui (Sighnaghi), en la región georgiana de Kajetia, el Monasterio de Santa Nino de Bodbe se asienta en una ladera y alberga la tumba de la santa que llevó el cristianismo a Georgia. 4.8★ (7,232 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En una ladera situada a unos 2 km al sur de Signagui (Sighnaghi), en la región georgiana de Kajetia, se alza el Monasterio de Santa Nino de Bodbe, donde reposa la santa que llevó el cristianismo a Georgia. Conviene reservar entre 1 y 2 horas para recorrer la iglesia y los jardines, contemplar el valle del Alazani y bajar la larga escalinata que conduce al manantial de Santa Nino. Actualmente abre de 10am a 6pm. Al ser un lugar muy concurrido, lo mejor suele ser llegar a la hora de apertura un día laborable, antes que los grupos organizados.

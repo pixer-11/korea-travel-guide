@@ -1,9 +1,6 @@
 ---
 title: 'Svetitskhoveli Cathedral: Mtskheta Travel Guide (4.8★)'
-description: >-
-  Svetitskhoveli Cathedral stands in the old centre of Mtskheta, Georgia's
-  ancient capital, about 20 km north of Tbilisi. 4.8★ (15,704 reviews) — what
-  visitors say, hours, and tips.
+description: Svetitskhoveli Cathedral stands in the old centre of Mtskheta, Georgia's ancient capital, about 20 km north of Tbilisi. 4.8★ (15,704 reviews). What visitors say, hours, and tips.
 country: Georgia
 region: Mtskheta
 category: attraction

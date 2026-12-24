@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cologne-shrine-of-the-three-kings
-srcHash: '8e3c90f32707'
+srcHash: '0ce98f63a14a'
 title: 'Relicario de los Reyes Magos: guía de viaje de Colonia (4.8★)'
 description: Tras el altar mayor de la catedral de Colonia, a pocos pasos de la estación Köln Hauptbahnhof, se encuentra el Relicario de los Reyes Magos, que puede contemplarse sin entrada desde la girola. Con una valoración de 4.8★ (392 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y consejos prácticos.
 quickAnswer: El Relicario de los Reyes Magos se halla detrás del altar mayor de la catedral de Colonia, a poca distancia a pie de la estación Köln Hauptbahnhof. Puede verse desde la girola sin necesidad de entrada. Según el horario publicado, abre de lunes a sábado de 10 a. m. a 7 p. m., y los domingos de 11 a. m. a 7 p. m. Reserve entre 20 y 30 minutos para el relicario, y algo más si también quiere ver la Cruz de Gero y el retablo de Lochner, que están muy cerca.

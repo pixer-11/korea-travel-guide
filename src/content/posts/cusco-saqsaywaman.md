@@ -1,10 +1,6 @@
 ---
 title: 'Saqsaywaman: Cusco Travel Guide (4.7★)'
-description: >-
-  Saqsaywaman sits on the hill directly above Cusco's Plaza de Armas, about a
-  20–30 minute uphill walk, and entry is on the Boleto Turístico del Cusco
-  rather than a separate ticket. 4.7★ (20,580 reviews) — what visitors say,
-  hours, and tips.
+description: Saqsaywaman sits on the hill directly above Cusco's Plaza de Armas, about a 20–30 minute uphill walk, and entry is on the Boleto Turístico del Cusco rather than a separate ticket. 4.7★ (20,580 reviews). What visitors say, hours, and tips.
 country: Peru
 region: Cusco
 category: attraction

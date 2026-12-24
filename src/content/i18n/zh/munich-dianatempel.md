@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: munich-dianatempel
-srcHash: 'ccddf85b6ef9'
+srcHash: '885ac14f5432'
 title: 慕尼黑狄安娜神殿旅行指南（4.7★）
 description: 狄安娜神殿（Dianatempel）是一座带穹顶的文艺复兴式凉亭，坐落在慕尼黑老城-莱黑尔区宫廷花园的正中央，从地铁音乐厅广场站步行两分钟即到。4.7★（733条评价），游客口碑、开放时间和游览贴士都在这里。
 quickAnswer: 狄安娜神殿（Dianatempel）是慕尼黑老城-莱黑尔区宫廷花园（Hofgarten）中心的一座文艺复兴式穹顶凉亭，从地铁音乐厅广场站（Odeonsplatz）步行两分钟即到。花园每天早上7点至晚上10点开放。工作日上午11点至下午1点、周末早上7点至8点游人最少；周末上午10点至晚上9点则最为热闹。

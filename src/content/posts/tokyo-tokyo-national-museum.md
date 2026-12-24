@@ -1,9 +1,6 @@
 ---
 title: 'Tokyo National Museum: Travel Guide (4.5★)'
-description: >-
-  Tokyo National Museum sits inside Ueno Park in Taito City, a five-building
-  complex holding Japan's largest collection of Japanese art and antiquities.
-  4.5★ (32,410 reviews) — what visitors say, hours, and tips.
+description: Tokyo National Museum sits inside Ueno Park in Taito City, a five-building complex holding Japan's largest collection of Japanese art and antiquities. 4.5★ (32,410 reviews). What visitors say, hours, and tips.
 country: Japan
 region: Tokyo
 category: attraction

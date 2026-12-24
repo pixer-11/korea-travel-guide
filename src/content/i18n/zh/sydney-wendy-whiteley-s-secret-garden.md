@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: sydney-wendy-whiteley-s-secret-garden
-srcHash: 'bc3cfaf593d9'
+srcHash: '90c071da05cd'
 title: 悉尼温迪·怀特利秘密花园旅行指南（4.8★）
 description: 温迪·怀特利秘密花园位于北悉尼薰衣草湾，紧邻月神公园，免费开放且全天无休。从米尔森斯角站步行约10分钟即到。评分4.8★（3,711条评价），本文汇总游客评价、开放时间与游览建议。
 quickAnswer: 温迪·怀特利秘密花园（Wendy Whiteley's Secret Garden）是北悉尼薰衣草湾（Lavender Bay）的一座公共花园，紧邻月神公园（Luna Park）。这里免费开放，全天无休，从米尔森斯角站（Milsons Point Station）步行约10分钟即到。周末上午9点至下午6点游人最多。如果改在工作日来，或者周末趁早、趁晚来，长椅和海港风光基本可以独享。游览一圈需要45分钟到1小时，带野餐的话可以多留一会儿。

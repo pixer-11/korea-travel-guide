@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: milan-sogni
-srcHash: '0317ad8f1f62'
+srcHash: '14df365ff64b'
 title: 'Sogni: guía de viaje de Milán'
-description: Sogni, en Milán (Italia), es un local nuevo y de moda. Le contamos qué es, dónde se encuentra y cómo visitarlo.
+description: Sogni es un restaurante y bar de cócteles de horario nocturno escondido en una callejuela oscura de Milán.
 quickAnswer: Sogni es un restaurante y bar de cócteles de horario nocturno escondido en una callejuela oscura de Milán. No tiene ningún letrero que lo anuncie y hay personal de seguridad apostado en la puerta. Más que para una cena temprana, merece la pena por su carta de cócteles de inspiración internacional y por el ambiente animado que se forma ya entrada la noche. Conviene reservar con antelación y comprobar el horario directamente con el local, porque los sitios de este tipo rara vez publican un horario fijo en internet.
 faq:
   - q: ¿Cómo se encuentra Sogni si no tiene letrero?

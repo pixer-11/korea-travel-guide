@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: coloane-camoes-garden
-srcHash: 'd41b93513f4f'
+srcHash: 'b560ec302649'
 title: 白鸽巢公园：澳门半岛旅行指南（4.2★）
 description: 白鸽巢公园位于澳门半岛的白鸽巢前地（Praça de Luís de Camões），从大三巴牌坊步行过去约10分钟。评分4.2★（515条评价），游客口碑、开放时间和游览建议都在这里。
 quickAnswer: 白鸽巢公园位于澳门半岛的白鸽巢前地（Praça de Luís de Camões），从大三巴牌坊步行约10分钟即到。公园每天早上6点至午夜开放。建议清晨前往，这时林荫最凉爽，晨练的人也多。游览可预留一小时左右，看看贾梅士青铜半身像，再顺路去隔壁的东方基金会会址（Casa Garden）和基督教坟场。

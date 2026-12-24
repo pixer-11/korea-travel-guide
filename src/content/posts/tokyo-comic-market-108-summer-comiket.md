@@ -15,7 +15,7 @@ faq:
   - q: How do I get to Comiket 108 at Tokyo Big Sight?
     a: Take the Yurikamome line to Kokusai-Tenjijo-Seimon Station, which arrives right at the venue's main entrance, or the Rinkai Line to Kokusai-Tenjijo Station for a short walk. Both stations get extremely crowded during morning arrival hours, and station staff actively manage the queues.
   - q: Do I need a ticket in advance?
-    a: Comiket has used different entry systems in past events — wristbands, timed tickets, or catalog-linked passes — and the method is set fresh for each edition rather than fixed from year to year. The official Comiket website is where the organisers announce the entry procedure for a given edition.
+    a: Comiket has used different entry systems in past events (wristbands, timed tickets, or catalog-linked passes) and the method is set fresh for each edition rather than fixed from year to year. The official Comiket website is where the organisers announce the entry procedure for a given edition.
   - q: What's the best time to arrive?
     a: Popular circles sell out fast, and dedicated buyers turn up well before doors open, often over an hour early. For browsing and the cosplay scene, mid-morning to early afternoon is the more comfortable and less crowded stretch of the day.
   - q: How many days should I attend?

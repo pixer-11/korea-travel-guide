@@ -1,8 +1,6 @@
 ---
 title: 'Fremantle Prison: Travel Guide (4.7★)'
-description: >-
-  Fremantle Prison sits at 1 The Terrace, on the hill above central Fremantle.
-  4.7★ (4,296 reviews) — what visitors say, hours, and tips.
+description: Fremantle Prison sits at 1 The Terrace, on the hill above central Fremantle. 4.7★ (4,296 reviews). What visitors say, hours, and tips.
 country: Australia
 region: Fremantle
 category: hidden-gem

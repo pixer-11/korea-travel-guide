@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: calgary-wonderland-sculpture
-srcHash: 'b36954e58238'
+srcHash: 'f575a36c0dc6'
 title: 卡尔加里《仙境》雕塑旅行指南（4.6★）
 description: 《仙境》雕塑位于卡尔加里市中心弓塔（The Bow）前的广场上，地址为110 6 Ave SE。评分4.6★（1,321条评价），本文汇总游客评价、开放时间和参观建议。
 quickAnswer: 《仙境》雕塑坐落在卡尔加里市中心弓塔（The Bow）前的广场上，地址为110 6 Ave SE。这座少女头像出自乔玛·帕兰萨（Jaume Plensa）之手，高12米，由钢丝网构成，置于露天。目前显示为24小时开放，不设围栏，也无需门票。周末早上7点–11点人最少，下午4点–晚上11点人最多。

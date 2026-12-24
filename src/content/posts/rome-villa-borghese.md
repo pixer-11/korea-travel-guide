@@ -1,9 +1,6 @@
 ---
 title: 'Villa Borghese: Rome Travel Guide (4.6★)'
-description: >-
-  Villa Borghese is Rome's big central park, spread across the ridge between the
-  Spanish Steps and Piazza del Popolo on one side and the Borghese Gallery and
-  zoo on the other. 4.6★ (96,807 reviews) — what visitors say, hours, and tips.
+description: Villa Borghese is Rome's big central park, spread across the ridge between the Spanish Steps and Piazza del Popolo on one side and the Borghese Gallery and zoo on the other. 4.6★ (96,807 reviews). What visitors say, hours, and tips.
 country: Italy
 region: Rome
 category: attraction

@@ -46,31 +46,15 @@ quickAnswer: >-
   the brickwork, and walk the perimeter's porticoes.
 faq:
   - q: Is Piazza Maggiore free to visit?
-    a: >-
-      Yes, the square is always open and free. Entry to Basilica di San
-      Petronio's main nave is also free, though the museum, crypt, or tower
-      access (when open) may carry a small separate fee — confirm current
-      details on site.
+    a: Yes, the square is always open and free. Entry to Basilica di San Petronio's main nave is also free, though the museum, crypt, or tower access (when open) may carry a small separate fee. Confirm current details on site.
   - q: What's the quietest time to visit?
-    a: >-
-      Early morning, before the cafés and shops fully open, and again after
-      dinner. Midday through early evening is consistently the busiest stretch,
-      given the square's heavy year-round foot traffic.
+    a: Early morning, before the cafés and shops fully open, and again after dinner. Midday through early evening is consistently the busiest stretch, given the square's heavy year-round foot traffic.
   - q: How do I get to Piazza Maggiore from Bologna Centrale station?
-    a: >-
-      It's about a 15–20 minute walk straight down via dell'Indipendenza, mostly
-      under porticoes. Several city buses also stop within a couple of minutes'
-      walk if you'd rather ride.
+    a: It's about a 15–20 minute walk straight down via dell'Indipendenza, mostly under porticoes. Several city buses also stop within a couple of minutes' walk if you'd rather ride.
   - q: How long should I spend at Piazza Maggiore?
-    a: >-
-      45 minutes to an hour covers the square, a look inside San Petronio, and a
-      walk through to see the Neptune fountain. Add more time if you want to sit
-      with a coffee or explore the Archiginnasio nearby.
+    a: 45 minutes to an hour covers the square, a look inside San Petronio, and a walk through to see the Neptune fountain. Add more time if you want to sit with a coffee or explore the Archiginnasio nearby.
   - q: What else is close by?
-    a: >-
-      The Due Torri towers (10-minute walk), the Archiginnasio and its
-      Anatomical Theatre (2 minutes), and the Quadrilatero food market district
-      are all within easy walking distance.
+    a: The Due Torri towers (10-minute walk), the Archiginnasio and its Anatomical Theatre (2 minutes), and the Quadrilatero food market district are all within easy walking distance.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-28'

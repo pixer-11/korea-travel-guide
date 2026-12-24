@@ -1,6 +1,6 @@
 ---
 title: 'Pluck: Where to Eat in Mandaluyong'
-description: 'Pluck in Mandaluyong, Philippines — a new/trending spot: what it is, where it is, and how to visit.'
+description: Pluck is a rotisserie chicken restaurant in NBS Park, Mandaluyong, built around koji-marinated chicken and a curated wine list.
 country: Philippines
 region: Mandaluyong
 category: restaurant

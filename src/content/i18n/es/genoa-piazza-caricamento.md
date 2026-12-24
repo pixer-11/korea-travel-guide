@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: genoa-piazza-caricamento
-srcHash: '7a900d30b3e4'
+srcHash: '68db7f71baa1'
 title: 'Piazza Caricamento: guía de viaje de Génova (4.2★)'
 description: 'Piazza Caricamento es la plaza abierta del antiguo frente portuario de Génova, donde el Porto Antico se encuentra con el centro histórico medieval, a poca distancia a pie de la estación de metro San Giorgio. 4.2★ (331 reseñas): qué dicen los visitantes, horarios y consejos.'
 quickAnswer: Piazza Caricamento es la plaza abierta del antiguo frente portuario de Génova, donde el Porto Antico se encuentra con el centro histórico medieval, a poca distancia a pie de la estación de metro San Giorgio. Es un espacio público abierto las 24 horas. Dedícale entre 30 y 60 minutos para ver el Palazzo San Giorgio, los soportales de Sottoripa y probar un cucurucho de pescado frito, y luego sigue camino hacia el Acuario o sube por Via San Lorenzo hasta la catedral.

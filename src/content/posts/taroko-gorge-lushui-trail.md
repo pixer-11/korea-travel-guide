@@ -1,9 +1,6 @@
 ---
 title: 'Lushui Trail: Taroko Gorge Travel Guide (4.4★)'
-description: >-
-  Lushui Trail is a short cliffside walk in Taroko Gorge, Xiulin Township,
-  Hualien County, following an old Japanese-era police patrol road above the
-  Liwu River. 4.4★ (1,482 reviews) — what visitors say, hours, and tips.
+description: Lushui Trail is a short cliffside walk in Taroko Gorge, Xiulin Township, Hualien County, following an old Japanese-era police patrol road above the Liwu River. 4.4★ (1,482 reviews). What visitors say, hours, and tips.
 country: Taiwan
 region: Taroko Gorge
 category: attraction

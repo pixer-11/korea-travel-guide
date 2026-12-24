@@ -1,6 +1,6 @@
 ---
 title: "Taipa Food Street: Travel Guide (4.4★)"
-description: "Taipa Food Street is Rua do Cunha, a short pedestrian lane in Taipa Village, Macau, lined with snack counters selling pork chop buns, almond cookies, jerky and Macanese desserts. 4.4★ (308 reviews) — what visitors say, hours, and tips."
+description: Taipa Food Street is Rua do Cunha, a short pedestrian lane in Taipa Village, Macau, lined with snack counters selling pork chop buns, almond cookies, jerky and Macanese desserts. 4.4★ (308 reviews). What visitors say, hours, and tips.
 country: "Macau"
 region: "Taipa"
 category: "hidden-gem"

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: jeju-black-pork
-srcHash: 'c0dfefe4e34a'
+srcHash: '828c72a2728f'
 title: Cerdo negro en Jeju
 description: El cerdo negro de Jeju (heuk-dwaeji) se disfruta mejor a la parrilla, cortado grueso y asado en la mesa, en las calles del "cerdo negro" de la ciudad de Jeju (cerca de la rotonda de Jungang y Gwandeokjeong) o en las zonas de Jungmun y Seogwi-dong, en Seogwipo.
 quickAnswer: El cerdo negro de Jeju (heuk-dwaeji) se disfruta mejor a la parrilla, cortado grueso y asado en la mesa, en las calles del "cerdo negro" de la ciudad de Jeju (cerca de la rotonda de Jungang y Gwandeokjeong) o en las zonas de Jungmun y Seogwi-dong, en Seogwipo. Conviene buscar restaurantes que especifiquen "Jeju heuk-dwaeji" (y no simplemente "dwaeji-gogi") y que muestren un sello de certificación o una foto del cerdo negro, ya que el auténtico cerdo negro de Jeju es un producto protegido y más caro, distinto del cerdo común. Hay que contar con un precio algo elevado por la carne asada y los acompañamientos, y lo ideal es ir a cenar, cuando las parrillas están en pleno uso.

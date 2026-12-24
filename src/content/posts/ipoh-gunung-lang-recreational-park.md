@@ -43,38 +43,18 @@ place:
 tags:
   - ipoh
   - top attraction
-quickAnswer: >-
-  Gunung Lang Recreational Park is a limestone-hill lake park on Jalan Damai in
-  northern Ipoh, best visited early morning (before 9am) or late afternoon
-  (after 5pm) when the light softens the karst cliffs and the heat breaks. Come
-  for a slow paddle-boat or pedal-boat ride across the still lake, a walk over
-  the suspension bridge, and a view of the man-made waterfall — plan on 1.5 to 2
-  hours. It's a well-loved, well-visited park (not a hidden find), so weekends
-  and public holidays get crowded fast.
+quickAnswer: Gunung Lang Recreational Park is a limestone-hill lake park on Jalan Damai in northern Ipoh, best visited early morning (before 9am) or late afternoon (after 5pm) when the light softens the karst cliffs and the heat breaks. Come for a slow paddle-boat or pedal-boat ride across the still lake, a walk over the suspension bridge, and a view of the man-made waterfall. Plan on 1.5 to 2 hours. It's a well-loved, well-visited park (not a hidden find), so weekends and public holidays get crowded fast.
 faq:
   - q: How do I get to Gunung Lang Recreational Park without a car?
-    a: >-
-      Take a Grab (ride-hailing) from central Ipoh or the old town — it's
-      roughly a 10–15 minute drive. There's no train or bus line that serves the
-      park directly, so a taxi or ride-share is the most practical option.
+    a: Take a Grab (ride-hailing) from central Ipoh or the old town. It's roughly a 10–15 minute drive. There's no train or bus line that serves the park directly, so a taxi or ride-share is the most practical option.
   - q: How much time should I plan for a visit?
-    a: >-
-      About 1.5 to 2 hours covers a boat ride, a walk across the suspension
-      bridge, and a loop past the man-made waterfall without feeling rushed.
+    a: About 1.5 to 2 hours covers a boat ride, a walk across the suspension bridge, and a loop past the man-made waterfall without feeling rushed.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekday mornings before around 9am are calmest, with shorter boat-rental
-      queues and empty stretches of the lake path. Avoid weekends and public
-      holidays, when the park is at its busiest and lines form at the boat dock.
+    a: Weekday mornings before around 9am are calmest, with shorter boat-rental queues and empty stretches of the lake path. Avoid weekends and public holidays, when the park is at its busiest and lines form at the boat dock.
   - q: Do I need to book the boat rides in advance?
-    a: >-
-      No — boat rentals work on a pay-on-the-spot, first-come basis at the
-      rental counter, so bring small cash and expect a wait during busy periods.
+    a: No, boat rentals work on a pay-on-the-spot, first-come basis at the rental counter, so bring small cash and expect a wait during busy periods.
   - q: What else can I see near the park?
-    a: >-
-      The cave temples Perak Tong and Kek Look Tong are a short drive away and
-      make a natural pairing with Gunung Lang for a half-day itinerary around
-      Ipoh's limestone hills.
+    a: The cave temples Perak Tong and Kek Look Tong are a short drive away and make a natural pairing with Gunung Lang for a half-day itinerary around Ipoh's limestone hills.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-07'

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: london-the-view-from-the-shard
-srcHash: '1731bad71ea4'
+srcHash: '07773024b13f'
 title: 'The View from The Shard: guía de viaje de Londres (4.6★)'
 description: The View from The Shard es el mirador de los pisos 68–72 del Shard, junto a la estación de London Bridge, en Southwark; en días despejados, la vista alcanza hasta 40 millas. Con 4.6★ (8,332 reseñas), recogemos la opinión de los visitantes, los horarios y nuestros consejos.
 quickAnswer: The View from The Shard es el mirador que ocupa los pisos 68–72 del Shard, en Southwark, junto a la estación de London Bridge. En días despejados se ve hasta a 40 millas de distancia. Conviene reservar una entrada con hora fija. Las franjas más tranquilas son de 11am a 2pm entre semana y de 10am a 12pm los fines de semana. Actualmente cierra los lunes y los martes, y los sábados permanece abierto hasta las 10pm.

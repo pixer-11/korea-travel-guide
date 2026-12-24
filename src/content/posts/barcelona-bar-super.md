@@ -1,6 +1,6 @@
 ---
 title: 'Bar Super: Barcelona Travel Guide'
-description: 'Bar Super in Barcelona, Spain — a new/trending spot: what it is, where it is, and how to visit.'
+description: Bar Super is a natural-wine bar in Barcelona's El Born neighbourhood, tucked right by the Santa Caterina market, pairing low-intervention wines with Italian-Catalan small plates.
 country: Spain
 region: Barcelona
 category: hidden-gem

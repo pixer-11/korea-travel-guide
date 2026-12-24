@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: toronto-casa-loma
-srcHash: '551231c4f9bf'
+srcHash: '950d1ea8f3a5'
 title: 卡萨罗马城堡：多伦多旅行指南（4.5★）
 description: 卡萨罗马城堡建于1914年，坐落在多伦多安妮克斯区（Annex）上方的山坡上，地址为1 Austin Terrace。从1号线杜邦站出发，步行一小段路，再登上鲍德温台阶即可到达。评分4.5★（34,893条评价），本文汇总游客评价、开放时间和游览建议。
 quickAnswer: 卡萨罗马城堡建于1914年，坐落在多伦多安妮克斯区（Annex）上方的山坡上，地址为1 Austin Terrace。从1号线杜邦站（Dupont Station）出发，步行一小段路，再登上鲍德温台阶（Baldwin Steps）就到了。房间、塔楼、地道和马厩全部看完，大约需要2到3小时。上午10点到11点通常人最少，周末中午12点到下午5点人最多，最好错开。

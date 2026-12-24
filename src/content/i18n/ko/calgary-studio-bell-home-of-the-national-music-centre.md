@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: calgary-studio-bell-home-of-the-national-music-centre
-srcHash: '2ba2cf15a6df'
+srcHash: 'f04827757a88'
 title: '국립음악센터의 보금자리, 스튜디오 벨: 캘거리 여행 가이드'
 description: 국립음악센터가 자리한 스튜디오 벨은 캘거리 이스트 빌리지의 850 4 St. SE에 있습니다. 평점 4.6★(리뷰 3,271개)를 받은 이곳의 방문객 후기와 운영 시간, 관람 팁을 정리했습니다.
 quickAnswer: 국립음악센터(National Music Centre)가 들어선 스튜디오 벨(Studio Bell)은 캘거리 이스트 빌리지(East Village)의 850 4 St. SE에 있습니다. 캐나다 음악을 다루는 박물관으로, 소장품을 눈으로 보는 데서 그치지 않고 직접 연주해 볼 수도 있습니다. 현재는 매일 오전 10시–오후 5시에 문을 엽니다. 다만 박물관 운영 시간은 바뀔 수 있으니 방문 전에 공식 사이트를 꼭 확인하시기 바랍니다. 관람 시간은 2~3시간 정도로 잡으면 됩니다.

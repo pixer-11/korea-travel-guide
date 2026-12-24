@@ -57,27 +57,15 @@ quickAnswer: >-
   groups in your frame.
 faq:
   - q: How do I get to Dataran Lang from the ferry terminal?
-    a: >-
-      It's about a 10-15 minute walk from Kuah jetty, or a couple of minutes by
-      taxi along Persiaran Putera.
+    a: It's about a 10-15 minute walk from Kuah jetty, or a couple of minutes by taxi along Persiaran Putera.
   - q: Is there an entrance fee?
-    a: >-
-      No, the plaza and eagle statue are free and open to the public to walk
-      around.
+    a: No, the plaza and eagle statue are free and open to the public to walk around.
   - q: How long should I spend there?
-    a: >-
-      Most visitors spend 30-45 minutes taking photos and walking the plaza; add
-      more time if you continue to the adjacent Legenda Langkawi park or the
-      Kuah waterfront.
+    a: Most visitors spend 30-45 minutes taking photos and walking the plaza; add more time if you continue to the adjacent Legenda Langkawi park or the Kuah waterfront.
   - q: When is the best time to visit to avoid crowds?
-    a: >-
-      Go right at opening in the early morning or in the last hour before sunset
-      — mid-morning through early afternoon is when tour buses and coach groups
-      tend to arrive in waves.
+    a: Go right at opening in the early morning or in the last hour before sunset. Mid-morning through early afternoon is when tour buses and coach groups tend to arrive in waves.
   - q: What else is nearby?
-    a: >-
-      Kuah's duty-free shopping strip is directly across the road, and the Kuah
-      jetty with its waterfront cafes is a short walk away.
+    a: Kuah's duty-free shopping strip is directly across the road, and the Kuah jetty with its waterfront cafes is a short walk away.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-13'

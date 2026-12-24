@@ -1,9 +1,6 @@
 ---
 title: 'Cardboard Cathedral: Christchurch Travel Guide (4.4★)'
-description: >-
-  The Cardboard Cathedral sits on Hereford Street in Christchurch Central City,
-  on the edge of Latimer Square, a short walk east of Cathedral Square. 4.4★
-  (2,207 reviews) — what visitors say, hours, and tips.
+description: The Cardboard Cathedral sits on Hereford Street in Christchurch Central City, on the edge of Latimer Square, a short walk east of Cathedral Square. 4.4★ (2,207 reviews). What visitors say, hours, and tips.
 country: New Zealand
 region: Christchurch
 category: attraction

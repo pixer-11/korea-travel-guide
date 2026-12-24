@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hoi-an-central-market-hoi-an
-srcHash: '5bbc86cce412'
+srcHash: 'ff920cf27efd'
 title: 'Mercado Central de Hội An: Guía de viaje (4.9★)'
 description: 'El Mercado Central de Hội An se encuentra en el número 49 de Nguyễn Phúc Tần, a orillas del río en el extremo de An Hội, cerca del puente de Cẩm Nam, y es una alternativa más tranquila al mercado de productos frescos que está al otro lado del río. 4.9★ (379 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Mercado Central de Hội An se encuentra en el número 49 de Nguyễn Phúc Tần, a orillas del río en el extremo de An Hội, cerca del puente de Cẩm Nam, y es una alternativa más tranquila al mercado de productos frescos que está al otro lado del río. Conviene ir entre las 9:00 y las 11:00 si se quiere que los vendedores tengan tiempo de conversar, ya que el horario, similar al de una tienda, va de 9:00 a 21:00 todos los días. Entre los locales tiene fama de parada casi perfecta, aunque todavía pasa desapercibida para la mayoría de los turistas.

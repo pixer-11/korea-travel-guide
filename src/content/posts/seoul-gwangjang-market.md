@@ -1,10 +1,6 @@
 ---
 title: 'Gwangjang Market: Seoul Travel Guide'
-description: >-
-  Gwangjang Market in Jongno-gu is Seoul's oldest traditional market (opened
-  1905) and a legendary street food destination — head straight for the food
-  alley for bindaetteok (mung bean pancakes), mayak gimbap ("drug" gimbap), and
-  yukhoe (Korean beef tartare).
+description: Gwangjang Market in Jongno-gu is Seoul's oldest traditional market (opened 1905) and a legendary street food destination. Head straight for the food alley for bindaetteok (mung bean pancakes), mayak gimbap ("drug" gimbap), and yukhoe (Korean beef tartare).
 region: Seoul
 country: South Korea
 category: hidden-gem
@@ -78,14 +74,7 @@ tags:
   - street food
   - market
   - budget
-quickAnswer: >-
-  Gwangjang Market in Jongno-gu is Seoul's oldest traditional market (opened
-  1905) and a legendary street food destination — head straight for the food
-  alley for bindaetteok (mung bean pancakes), mayak gimbap ("drug" gimbap), and
-  yukhoe (Korean beef tartare). Go via Jongno 5(o)-ga Station (Line 1, Exit 8)
-  and arrive by late morning to beat both lunch crowds and dinner tour groups.
-  Budget 1-2 hours for a full tasting circuit, which is mid-range for the city;
-  cash-friendly but most stalls now take cards.
+quickAnswer: Gwangjang Market in Jongno-gu is Seoul's oldest traditional market (opened 1905) and a legendary street food destination. Head straight for the food alley for bindaetteok (mung bean pancakes), mayak gimbap ("drug" gimbap), and yukhoe (Korean beef tartare). Go via Jongno 5(o)-ga Station (Line 1, Exit 8) and arrive by late morning to beat both lunch crowds and dinner tour groups. Budget 1-2 hours for a full tasting circuit, which is mid-range for the city; cash-friendly but most stalls now take cards.
 faq:
   - q: How do I get to Gwangjang Market by subway?
     a: >-

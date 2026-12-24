@@ -1,6 +1,6 @@
 ---
 title: 'San Damian: Los Angeles Travel Guide'
-description: 'San Damian in Los Angeles, United States — a new/trending spot: what it is, where it is, and how to visit.'
+description: San Damian is chef Enrique Olvera's new Mexican restaurant on Abbott Kinney Boulevard in Venice, Los Angeles, set in the sunlit space that formerly housed ATLA.
 country: United States
 region: Los Angeles
 category: trendy
@@ -20,7 +20,7 @@ faq:
   - q: Where should I park nearby?
     a: Street parking directly on Abbott Kinney is limited and metered; try side streets like Westminster or California Avenue, or walk over from Venice Beach.
   - q: How long should I plan to spend there?
-    a: Treat it as part of a longer Abbott Kinney visit — pair a meal with browsing the boulevard's shops and galleries rather than rushing in and out.
+    a: Treat it as part of a longer Abbott Kinney visit. Pair a meal with browsing the boulevard's shops and galleries rather than rushing in and out.
 aiGenerated: true
 draft: true
 ---

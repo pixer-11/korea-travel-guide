@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: bhubaneswar-world-athletics-continental-tour-silver-meet-indian-open
-srcHash: 'f81ff2ec055b'
+srcHash: 'f3b271757b5d'
 title: 世界田联洲际巡回赛银牌赛（印度公开赛）观赛须知（布巴内斯瓦尔）
 description: 印度公开赛是印度首站世界田联洲际巡回赛银牌赛，比赛地点为布巴内斯瓦尔的卡林加体育场，日程为2026年8月22日。该体育场2025年曾举办铜牌级赛事，这次级别有所提升。
 quickAnswer: 印度公开赛是印度首站世界田联洲际巡回赛银牌赛，比赛地点为布巴内斯瓦尔（Bhubaneswar）的卡林加体育场（Kalinga Stadium），日程为2026年8月22日。2025年，这里办过一站铜牌级赛事，这次级别有所提升。主办方公布的赛程为期一天，是一场国际田径赛事，重头戏集中在晚间。门票、入场时间和完整赛程均由世界田联及奥里萨邦体育部门的官方渠道发布。

@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: verona-arena-di-verona-opera-festival
-srcHash: 'cb131f3bdc28'
+srcHash: 'efc6d1cc003d'
 title: 维罗纳圆形竞技场歌剧节（Arena di Verona Opera Festival）：看前须知（维罗纳）
 description: 第103届维罗纳圆形竞技场歌剧节的日程为2026年6月12日至9月12日，举办地是布拉广场（Piazza Bra）上那座已有2000年历史的古罗马圆形竞技场。
 quickAnswer: 第103届维罗纳圆形竞技场歌剧节的日程为2026年6月12日至9月12日，举办地是布拉广场（Piazza Bra）上那座已有2000年历史的古罗马圆形竞技场。按照公布的节目单，《阿依达》《图兰朵》《纳布科》《茶花女》等大制作在露天上演，整个夏季按日期轮换剧目。门票分为多个档次，从不对号的石阶座位到舞台附近的对号座椅都有。

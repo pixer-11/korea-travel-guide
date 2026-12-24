@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: xian-emperor-qinshihuang-s-mausoleum-site-museum
-srcHash: '93854a5c349c'
+srcHash: 'b2735efdb868'
 title: 'Museo del Sitio del Mausoleo del Emperador Qin Shi Huang: Guía de viaje de Xi''an'
 description: El Museo del Sitio del Mausoleo del Emperador Qin Shi Huang —más conocido como el Ejército de Terracota— se encuentra en el distrito de Lintong, a unas 1.5 horas (40km) al este del centro de Xi'an.
 quickAnswer: 'El Museo del Sitio del Mausoleo del Emperador Qin Shi Huang —más conocido como el Ejército de Terracota— se encuentra en el distrito de Lintong, a unas 1.5 horas (40km) al este del centro de Xi''an. Planea medio día: 2.5–3.5 horas para ver las tres fosas de excavación y la sala de las carrozas de bronce. Ve temprano en un día laborable, contrata a un guía oficial o una audioguía en la entrada, y deja la Fosa 1 para el final para disfrutar del impacto visual completo del ejército en formación.'
@@ -11,9 +11,9 @@ faq:
   - q: ¿Cuánto tiempo debo destinar a la visita?
     a: Planea entre 2.5 y 3.5 horas para ver las tres fosas y la sala de exhibición de las carrozas de bronce sin prisas; añade tiempo extra si también visitas el montículo funerario del emperador, cercano al sitio.
   - q: ¿Qué fosa debería ver primero?
-    a: Ve primero las Fosas 2 y 3 para tener contexto sobre la excavación y la formación, y termina con la Fosa 1 — la más grande y visualmente impactante, con más de 6,000 guerreros en formación.
+    a: 'Ve primero las Fosas 2 y 3 para tener contexto sobre la excavación y la formación, y termina con la Fosa 1: la más grande y visualmente impactante, con más de 6,000 guerreros en formación.'
   - q: ¿Vale la pena contratar un guía?
-    a: Sí — la señalización en el sitio es limitada dada la importancia del lugar, y un guía autorizado o una audioguía explican detalles como el desvanecimiento de la pintura original y por qué la tumba principal permanece sin excavar.
+    a: Sí, la señalización en el sitio es limitada dada la importancia del lugar, y un guía autorizado o una audioguía explican detalles como el desvanecimiento de la pintura original y por qué la tumba principal permanece sin excavar.
   - q: ¿Cuál es la mejor época del año y del día para visitar?
     a: Ve temprano en un día laborable durante la primavera (abril–mayo) o el otoño (septiembre–octubre) para evitar las multitudes de grupos turísticos y el calor extremo del verano.
 ---
@@ -26,7 +26,7 @@ Con una calificación de 4.6 en más de 8,000 reseñas, se ubica constantemente 
 
 ## Cómo llegar
 
-El museo se encuentra en el distrito de Lintong, a unos 40km (aproximadamente 1.5 horas por carretera) al noreste del centro de Xi'an. La opción económica más confiable es la Línea de Autobús Turístico 5 (también señalizada como You You 5 o Bus 306), que sale de la plaza este de la Estación de Tren de Xi'an (Xi'an Railway Station) y te deja cerca de la entrada del museo por una tarifa fija baja — busca la señalización oficial verde y blanca del autobús turístico para evitar a conductores no autorizados que ofrecen viajes "directos".
+El museo se encuentra en el distrito de Lintong, a unos 40km (aproximadamente 1.5 horas por carretera) al noreste del centro de Xi'an. La opción económica más confiable es la Línea de Autobús Turístico 5 (también señalizada como You You 5 o Bus 306), que sale de la plaza este de la Estación de Tren de Xi'an (Xi'an Railway Station) y te deja cerca de la entrada del museo por una tarifa fija baja. Busca la señalización oficial verde y blanca del autobús turístico para evitar a conductores no autorizados que ofrecen viajes "directos".
 
 Un taxi o un servicio de transporte privado (Didi) cuesta más pero tarda aproximadamente lo mismo, según el tráfico. Muchos visitantes prefieren reservar un tour de medio día que incluye transporte y guía, lo cual vale la pena aquí, ya que la señalización en el sitio explica menos de lo que se esperaría para un lugar de esta importancia.
 
@@ -34,7 +34,7 @@ Un taxi o un servicio de transporte privado (Didi) cuesta más pero tarda aproxi
 
 Hay tres fosas más una sala de exhibición, y el orden importa:
 
-- La **Fosa 1** es el evento principal — una excavación del tamaño de un hangar con más de 6,000 guerreros dispuestos en formación de batalla, con columnas de infantería a los lados. Déjala para el final si quieres el mayor impacto visual, ya que es la más grande y la más restaurada.
+- La **Fosa 1** es el evento principal: una excavación del tamaño de un hangar con más de 6,000 guerreros dispuestos en formación de batalla, con columnas de infantería a los lados. Déjala para el final si quieres el mayor impacto visual, ya que es la más grande y la más restaurada.
 - La **Fosa 2** muestra caballería, arqueros y oficiales en distintas etapas de excavación, incluyendo algunos guerreros aún parcialmente cubiertos de tierra — útil para entender cómo se realiza realmente la excavación.
 - La **Fosa 3** es más pequeña, y se cree que fue un puesto de mando, con menos figuras pero una lógica de formación de batalla más intacta.
 - La **Sala de Exhibición** muestra dos carrozas de bronce con caballos, exquisitamente detalladas, junto con guerreros individuales lo suficientemente cerca como para ver las uñas, los peinados y las armaduras que indican rango.

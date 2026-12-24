@@ -1,9 +1,6 @@
 ---
 title: 'Seattle Washington Temple: Travel Guide (4.9★)'
-description: >-
-  The Seattle Washington Temple sits in Bellevue at 2808 148th Ave SE, not in
-  Seattle proper, so plan your drive or rideshare accordingly. 4.9★ (1,803
-  reviews) — what visitors say, hours, and tips.
+description: The Seattle Washington Temple sits in Bellevue at 2808 148th Ave SE, not in Seattle proper, so plan your drive or rideshare accordingly. 4.9★ (1,803 reviews). What visitors say, hours, and tips.
 country: United States
 region: Seattle
 category: attraction

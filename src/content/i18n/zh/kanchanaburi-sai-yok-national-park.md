@@ -1,9 +1,9 @@
 ---
 lang: zh
 slug: kanchanaburi-sai-yok-national-park
-srcHash: 'ab5b2091d512'
+srcHash: 'e9d35fbdd848'
 title: 赛约国家公园（Sai Yok National Park）：北碧府（Kanchanaburi）旅行指南（4.4★）
-description: 赛约国家公园位于北碧府城约100公里的西北方向，沿奎河（Khwae Noi River）而建，靠近缅甸边境。4.4★（2,613条评价）——游客怎么说、开放时间与实用建议，一次看懂。
+description: 赛约国家公园位于北碧府城约100公里的西北方向，沿奎河（Khwae Noi River）而建，靠近缅甸边境。4.4★（2,613条评价）。游客怎么说、开放时间与实用建议，一次看懂。
 quickAnswer: 赛约国家公园位于北碧府城西北约100公里处，沿奎河而建，靠近缅甸边境。公园每天7:00至17:00开放，最大看点是直接跌入河中的赛约大瀑布（Sai Yok Yai）、道瓦端洞（Daowadueng Cave），以及可供过夜的水上竹筏屋。如果只是看瀑布和洞穴，安排半天时间即可；若想避开旅行团人潮、在河上过夜体验清晨景色，也是不错的选择。
 faq:
   - q: 从北碧府城到赛约国家公园怎么去？

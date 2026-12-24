@@ -1,10 +1,6 @@
 ---
 title: 'Alanya Archaeological Museum: Travel Guide (4.6★)'
-description: >-
-  Alanya Archaeological Museum, near the harbor at İsmet Hilmi Balcı Caddesi, is
-  a compact but rewarding stop for Roman-era statuary, mosaics and jewelry
-  pulled from sites across the region. 4.6★ (2,269 reviews) — what visitors say,
-  hours, and tips.
+description: Alanya Archaeological Museum, near the harbor at İsmet Hilmi Balcı Caddesi, is a compact but rewarding stop for Roman-era statuary, mosaics and jewelry pulled from sites across the region. 4.6★ (2,269 reviews). What visitors say, hours, and tips.
 country: Turkey
 region: Alanya
 category: attraction

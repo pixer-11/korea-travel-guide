@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: sokcho-manseok-dakgangjeong-deep-fried-and-braised-chicken
-srcHash: 'f179c89bf17b'
+srcHash: '111ae02daec1'
 title: 束草美食推荐：万石炸鸡（Manseok Dakgangjeong），地道韩式甜辣炸鸡块
 description: 万石炸鸡是束草的老字号。招牌鸡强精是一口一块的炸鸡，裹满甜、辣、蒜香兼具的酱汁。店就开在束草青草湖一带。
 quickAnswer: 万石炸鸡（Manseok Dakgangjeong）是束草的老字号，专做鸡强精。这道菜把鸡肉炸成一口大小的小块，再裹上甜辣带蒜香的酱汁。店就在束草青草湖一带，环境随意，价位中等（价格等级2），2,300多条评价的平均分约为4.0，饭点去难免要排队。建议点一整份几个人分着吃，拿不定主意的话可以要"半辣半原味"。配米饭当正餐吃不错，配冰啤酒当下酒菜也很合适。

@@ -1,9 +1,6 @@
 ---
 title: 'La Alcaicería: Granada Travel Guide (4.5★)'
-description: >-
-  La Alcaicería is the old Moorish silk-market quarter in Granada's Centro, a
-  few narrow lanes off Calle Reyes Católicos squeezed against the Cathedral and
-  Capilla Real. 4.5★ (659 reviews) — what visitors say, hours, and tips.
+description: La Alcaicería is the old Moorish silk-market quarter in Granada's Centro, a few narrow lanes off Calle Reyes Católicos squeezed against the Cathedral and Capilla Real. 4.5★ (659 reviews). What visitors say, hours, and tips.
 country: Spain
 region: Granada
 category: hidden-gem

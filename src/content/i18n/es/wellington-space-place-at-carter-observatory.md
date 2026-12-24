@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: wellington-space-place-at-carter-observatory
-srcHash: '248bf76d1eb5'
+srcHash: 'e4b2f01e75f7'
 title: 'Space Place en el Observatorio Carter: guía de viaje de Wellington'
 description: En lo alto del Jardín Botánico de Wellington, en el barrio de Kelburn y a pocos pasos de la estación superior del funicular, se encuentra Space Place en el Observatorio Carter. Con 4.6★ (1,720 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: En lo alto del Jardín Botánico de Wellington, en Kelburn, se encuentra Space Place en el Observatorio Carter (Space Place at Carter Observatory), a pocos minutos a pie de la estación superior del funicular de Wellington (Wellington Cable Car). Ofrece sesiones de planetario, exposiciones interactivas y observación con telescopio bajo el cielo austral. Lo más recomendable es ir un martes, miércoles o jueves por la noche. Conviene evitar los fines de semana entre las 10am y las 8pm, que es cuando más gente hay.

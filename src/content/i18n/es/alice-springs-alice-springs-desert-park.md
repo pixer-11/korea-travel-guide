@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: alice-springs-alice-springs-desert-park
-srcHash: 'c6fdbf43d630'
+srcHash: '2e88f65bbfc5'
 title: 'Alice Springs Desert Park: guía de viaje (4.6★)'
 description: Al pie de los montes MacDonnell Occidentales y a unos 7 km al oeste del centro de Alice Springs, el Alice Springs Desert Park se encuentra en Larapinta Drive. Con una valoración de 4.6★ (1,935 reseñas), aquí encontrará qué opinan los visitantes, los horarios y consejos útiles.
 quickAnswer: El Alice Springs Desert Park se encuentra en Larapinta Drive, al pie de los montes MacDonnell Occidentales y a unos 7 km al oeste del centro de Alice Springs. Conviene reservar entre 3 y 4 horas para recorrer el circuito a pie por sus tres hábitats desérticos, visitar la Casa Nocturna y asistir a la exhibición de aves en vuelo libre. Lo ideal es llegar en torno a la hora de apertura, actualmente las 7:30am, para caminar antes de que apriete el calor.

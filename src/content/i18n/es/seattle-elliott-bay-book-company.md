@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: seattle-elliott-bay-book-company
-srcHash: 'a559daacc0f4'
+srcHash: '8fa09a0b6fc6'
 title: 'Elliott Bay Book Company: guía de viaje de Seattle (4.9★)'
 description: En el barrio de Capitol Hill, en Seattle, a pocos minutos a pie de la estación de tren ligero Capitol Hill, se encuentra Elliott Bay Book Company, una gran librería independiente situada en 1521 10th Ave. Tiene una valoración de 4.9★ (5,005 reseñas). Aquí encontrará las opiniones de los visitantes, el horario y algunos consejos.
 quickAnswer: Elliott Bay Book Company es una gran librería independiente situada en 1521 10th Ave, en el barrio de Capitol Hill (Seattle). Se llega a pie en pocos minutos desde la estación de tren ligero Capitol Hill. Actualmente abre todos los días de 9 a. m. a 10 p. m. Los momentos más tranquilos son las mañanas de entre semana, de 9 a. m. a 12 p. m., y cualquier noche de 9 p. m. a 10 p. m. Conviene evitar los fines de semana entre las 11 a. m. y las 8 p. m.

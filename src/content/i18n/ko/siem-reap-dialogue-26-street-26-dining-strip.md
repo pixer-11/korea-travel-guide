@@ -1,9 +1,9 @@
 ---
 lang: ko
 slug: siem-reap-dialogue-26-street-26-dining-strip
-srcHash: '6a5445a382ce'
+srcHash: 'fa166fcd4c84'
 title: 다이얼로그 26(Dialogue 26) 씨엠립 여행 가이드
-description: 캄보디아 씨엠립(Siem Reap)에서 요즘 뜨는 스트리트 26(Street 26) 다이닝 거리의 다이얼로그 26(Dialogue 26)을 소개합니다. 어떤 곳인지, 어디에 있는지, 어떻게 찾아가면 되는지 정리했습니다.
+description: 다이얼로그 26은 씨엠립 왓보 빌리지(Wat Bo Village)의 스트리트 26에 자리하고 있으며, 이 거리는 최근 타임아웃(Time Out)이 아시아에서 가장 힙한 동네 중 하나로 꼽은 곳입니다.
 quickAnswer: 다이얼로그 26은 씨엠립 왓보 빌리지(Wat Bo Village)의 스트리트 26에 자리하고 있으며, 이 거리는 최근 타임아웃(Time Out)이 아시아에서 가장 힙한 동네 중 하나로 꼽은 곳입니다. 낮에는 카페 겸 브런치 공간으로 운영되다가 해가 지면 같은 자리가 스피크이지(speakeasy) 스타일의 칵테일 바로 변신합니다. 워낙 새로 뜬 곳이라 운영 시간이 자주 바뀔 수 있으니, 방문 전 최신 영업시간과 예약 필요 여부를 꼭 확인하시기 바랍니다.
 faq:
   - q: 씨엠립에서 다이얼로그 26은 정확히 어디에 있나요?

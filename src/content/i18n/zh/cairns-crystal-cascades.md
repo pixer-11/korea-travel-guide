@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: cairns-crystal-cascades
-srcHash: '8f23c2c3245d'
+srcHash: '3638e25893b8'
 title: 凯恩斯水晶瀑布（Crystal Cascades）旅行指南（4.7★）
 description: 水晶瀑布位于雷德林奇（Redlynch）的淡水溪（Freshwater Creek）上，由一连串雨林小瀑布和淡水泳池组成。从凯恩斯市中心开车约20分钟，在Redlynch Intake Road尽头的停车场下车，沿铺装小路走一小段即可抵达。评分4.7★（1,948条评价），本文汇总游客评价、开放时间和实用建议。
 quickAnswer: 水晶瀑布（Crystal Cascades）位于雷德林奇（Redlynch）的淡水溪（Freshwater Creek）上，由一连串雨林小瀑布和淡水泳池组成。从凯恩斯市中心开车约20分钟，把车停在Redlynch Intake Road尽头的停车场，再沿铺装小路步行一小段就到了。周末上午9点至下午6点人最多。数据显示，周末唯一清静的时段是晚上8点至10点，但那时天已经黑了。想游泳的话，最好选工作日去，或者赶在周末白天高峰之前到达。

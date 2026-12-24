@@ -1,9 +1,9 @@
 ---
 lang: ko
 slug: singapore-house-of-tan-yeok-nee
-srcHash: 'a81b131d6aae'
+srcHash: '3fa924e0d3ef'
 title: '탄욕니 저택(House of Tan Yeok Nee): 싱가포르 여행 가이드'
-description: 싱가포르에서 새롭게 떠오르는 명소, 탄욕니 저택(House of Tan Yeok Nee)을 소개합니다. 무엇을 볼 수 있는지, 어디에 있는지, 어떻게 방문하면 좋은지 안내합니다.
+description: 탄욕니 저택은 싱가포르 페낭 로드(Penang Road)에 자리한 19세기 조주(Teochew) 양식 저택을 복원한 곳으로, 지금은 원래의 안뜰 공간 안에 바 캡(Bar Kap)과 징 스튜디오(Jing Studio)를 비롯한 여러 식음료 공간이 들어서 있습니다.
 quickAnswer: 탄욕니 저택은 싱가포르 페낭 로드(Penang Road)에 자리한 19세기 조주(Teochew) 양식 저택을 복원한 곳으로, 지금은 원래의 안뜰 공간 안에 바 캡(Bar Kap)과 징 스튜디오(Jing Studio)를 비롯한 여러 식음료 공간이 들어서 있습니다. 퇴근 후 손님들이 바 좌석을 채우기 전인 평일 이른 저녁에 방문하는 것이 가장 좋습니다. 가능하면 미리 예약하시고, 내부 매장들이 각자 다른 일정으로 운영되므로 현재 영업시간을 반드시 확인하시기 바랍니다.
 faq:
   - q: 탄욕니 저택은 정확히 어디에 있나요?

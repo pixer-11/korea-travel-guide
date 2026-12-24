@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: sunshine-coast-laguna-lookout
-srcHash: '0877689c0f22'
+srcHash: '09bef3005516'
 title: 拉古纳观景台：阳光海岸旅行指南（4.6★）
 description: 拉古纳观景台位于阳光海岸努沙角的努沙山上，地址为5 Viewland Dr。评分4.6★（1,081条评价），本文汇总游客评价、开放时间和实用贴士。
 quickAnswer: 拉古纳观景台（Laguna Lookout）位于阳光海岸努沙角（Noosa Heads）的努沙山上，地址为5 Viewland Dr。这座环形观景台坐落在国家公园林地中，可以俯瞰海岸线和努沙河。上山可以沿Viewland Drive开车，也可以从黑斯廷斯街（Hastings Street）步行，坡比较陡。建议在这里停留20–40分钟。想看低角度的光线洒在水面上，傍晚前来最合适。

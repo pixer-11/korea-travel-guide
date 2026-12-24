@@ -21,7 +21,7 @@ faq:
   - q: What's the best way to avoid crowds?
     a: 'At Yenikapı festivals the crush comes twice: right as the headline set starts, and in the ten minutes after the last song. People who enter during the support sets move through the gates faster, and the exits toward the tram stop stay congested for a while once a big show ends.'
   - q: Can I combine this with sightseeing?
-    a: Yes — Yenikapı sits on Istanbul's Historic Peninsula, a short tram ride from the Blue Mosque, Hagia Sophia, and Topkapı Palace, so it's easy to pair the concert with a day of sightseeing.
+    a: Yes, Yenikapı sits on Istanbul's Historic Peninsula, a short tram ride from the Blue Mosque, Hagia Sophia, and Topkapı Palace, so it's easy to pair the concert with a day of sightseeing.
 aiGenerated: true
 eventRecurring: false
 heroImage:

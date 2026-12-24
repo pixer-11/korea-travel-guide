@@ -1,6 +1,6 @@
 ---
 title: "International Buddhist Temple: Vancouver Travel Guide (4.7★)"
-description: "The International Buddhist Temple sits at 9160 Steveston Highway in Richmond, about a half-hour drive south of downtown Vancouver. 4.7★ (1,694 reviews) — what visitors say, hours, and tips."
+description: The International Buddhist Temple sits at 9160 Steveston Highway in Richmond, about a half-hour drive south of downtown Vancouver. 4.7★ (1,694 reviews). What visitors say, hours, and tips.
 country: "Canada"
 region: "Vancouver"
 category: "attraction"

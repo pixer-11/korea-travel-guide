@@ -1,9 +1,6 @@
 ---
 title: 'Saladin Citadel: Cairo Travel Guide (4.6★)'
-description: >-
-  Saladin Citadel sits on a spur of the Muqattam Hills in Cairo's El Khalifa
-  district, above Islamic Cairo. It currently opens 8am–5pm. 4.6★ (37,092
-  reviews) — what visitors say, hours, and tips.
+description: Saladin Citadel sits on a spur of the Muqattam Hills in Cairo's El Khalifa district, above Islamic Cairo. It currently opens 8am–5pm. 4.6★ (37,092 reviews). What visitors say, hours, and tips.
 country: Egypt
 region: Cairo
 category: attraction

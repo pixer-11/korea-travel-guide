@@ -1,7 +1,7 @@
 ---
 lang: ja
 slug: rothenburg-ob-der-tauber-stadtmauer-rothenburg
-srcHash: '909866e8a545'
+srcHash: 'adf87e01ff6a'
 title: ローテンブルクの城壁（Stadtmauer）：ローテンブルク・オプ・デア・タウバー旅行ガイド
 description: ローテンブルク・オプ・デア・タウバーの旧市街をぐるりと囲む中世の城壁です。評価は4.8★（835件のレビュー）。訪れた人の声や開放時間、歩き方のコツをまとめました。
 quickAnswer: ローテンブルクの城壁（Stadtmauer Rothenburg）は、ローテンブルク・オプ・デア・タウバーの旧市街を取り囲む中世の市壁です。屋根付きの木造通路の大部分を、時間を問わず無料で歩けます。いちばん上りやすいのは、レーダーシュット（Röderschütt）にあるレーダー門（Rödertor）脇の階段です。週末なら人の少ない午前9時〜正午12時がおすすめで、混み合う午後2時〜午後10時は避けたほうがよいでしょう。

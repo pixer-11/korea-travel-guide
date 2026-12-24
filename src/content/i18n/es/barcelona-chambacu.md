@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: barcelona-chambacu
-srcHash: '40a049f60f70'
+srcHash: '7c6f8e113ddf'
 title: 'Chambacú: dónde comer en Barcelona'
-description: 'Chambacú en Barcelona, España: un local nuevo y de moda. Qué es, dónde está y cómo visitarlo.'
+description: Chambacú es un restaurante latinoamericano de raíz colombiana situado en la calle Muntaner, en el distrito del Eixample de Barcelona, obra del chef Santiago Sánchez Arango.
 quickAnswer: Chambacú es un restaurante latinoamericano de raíz colombiana situado en la calle Muntaner, en el distrito del Eixample de Barcelona, obra del chef Santiago Sánchez Arango. El local se reparte en un patio, una barra de cócteles y una sala independiente dedicada al menú degustación, con propuestas que beben de las cocinas colombiana, peruana, mexicana y venezolana. Al tratarse de una apertura reciente que ya genera mucho interés, conviene confirmar el horario vigente y reservar con antelación.
 faq:
   - q: ¿Dónde está exactamente Chambacú?

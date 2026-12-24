@@ -1,6 +1,6 @@
 ---
 title: Saladaeng in Bangkok
-description: 'Saladaeng in Bangkok, Thailand — a new/trending spot: what it is, where it is, and how to visit.'
+description: Saladaeng is a rooftop social club and bar on the 42nd floor of the Dusit Central Park office tower in Bangkok, split into four themed zones with skyline views and over 100 Fritz Hansen furniture pieces.
 country: Thailand
 region: Bangkok
 category: trendy

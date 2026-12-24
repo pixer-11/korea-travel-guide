@@ -1,6 +1,6 @@
 ---
 title: "Perth Makers Market: Travel Guide (4.6★)"
-description: "Perth Makers Market is a small handmade-goods market at 58 Duncraig Rd in Applecross, on the south side of the Swan River about 15–20 minutes' drive from the Perth CBD. 4.6★ (194 reviews) — what visitors say, hours, and tips."
+description: Perth Makers Market is a small handmade-goods market at 58 Duncraig Rd in Applecross, on the south side of the Swan River about 15–20 minutes' drive from the Perth CBD. 4.6★ (194 reviews). What visitors say, hours, and tips.
 country: "Australia"
 region: "Perth"
 category: "hidden-gem"

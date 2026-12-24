@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: zhangjiajie-zhangjiajie-glass-bridge
-srcHash: '261e3804c2eb'
+srcHash: 'eb5d7bc9deac'
 title: 'Puente de Cristal de Zhangjiajie: Guía de viaje (4.6★)'
-description: El Puente de Cristal de Zhangjiajie (Zhangjiajie Glass Bridge) atraviesa el Gran Cañón de Zhangjiajie en el distrito de Wulingyuan, suspendido a unos 300 metros sobre el fondo del cañón con una pasarela transparente de cristal. 4.6★ (3.178 reseñas) — qué dicen los visitantes, horarios y consejos.
+description: El Puente de Cristal de Zhangjiajie (Zhangjiajie Glass Bridge) atraviesa el Gran Cañón de Zhangjiajie en el distrito de Wulingyuan, suspendido a unos 300 metros sobre el fondo del cañón con una pasarela transparente de cristal. 4.6★ (3.178 reseñas). Qué dicen los visitantes, horarios y consejos.
 quickAnswer: El Puente de Cristal de Zhangjiajie (Zhangjiajie Glass Bridge) atraviesa el Gran Cañón de Zhangjiajie en el distrito de Wulingyuan, suspendido a unos 300 metros sobre el fondo del cañón con una pasarela transparente de cristal. Planifica una visita de medio día combinando el puente con los senderos del cañón que hay debajo, y reserva tu entrada con horario fijo por internet con antelación, ya que el número de visitantes diarios está limitado. Ve un día de semana por la mañana para evitar lo peor de las aglomeraciones que se forman en esta conocida atracción.
 faq:
   - q: ¿Cómo consigo entradas para el Puente de Cristal de Zhangjiajie?
@@ -51,7 +51,7 @@ Esta es una atracción muy conocida, no un hallazgo secreto, y la gestión de la
 - **Paga de forma digital cuando puedas.** WeChat Pay y Alipay dominan en los puestos de comida y tiendas cercanas; lleva algo de efectivo como respaldo, ya que no todos los vendedores aceptan tarjetas extranjeras.
 - **Ponte las fundas para los zapatos.** El personal suele exigir cubrir el calzado con fundas de tela antes de pisar el cristal, tanto por agarre como para mantener los paneles sin rayaduras.
 - **No te saltes el cañón.** La mayoría de los turistas fotografían el puente y se marchan. Los senderos y pasarelas del desfiladero de abajo están mucho menos concurridos y ofrecen la clásica vista del puente desde debajo.
-- **El error más común:** tratar esto como una parada rápida. Entre las colas para la lanzadera, los controles de seguridad y el propio paseo, una visita apresurada sale mal — reserva al menos medio día.
+- **El error más común:** tratar esto como una parada rápida. Entre las colas para la lanzadera, los controles de seguridad y el propio paseo, una visita apresurada sale mal. Reserva al menos medio día.
 
 ## Notas prácticas y qué hay cerca
 

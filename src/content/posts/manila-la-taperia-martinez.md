@@ -1,6 +1,6 @@
 ---
 title: 'La Taperia Martínez: Where to Eat in Manila'
-description: 'La Taperia Martínez in Manila, Philippines — a new/trending spot: what it is, where it is, and how to visit.'
+description: La Taperia Martínez is a new Spanish tapas restaurant in Manila from the Valencian chef behind Terraza Martinez and Alma, built around a sprawling 45-item menu that runs from charcoal-grilled Black Onyx beef to seafood ravioli in Carabinero prawn oil.
 country: Philippines
 region: Manila
 category: restaurant

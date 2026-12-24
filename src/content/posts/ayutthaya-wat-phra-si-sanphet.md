@@ -1,10 +1,6 @@
 ---
 title: 'Wat Phra Si Sanphet: Ayutthaya Travel Guide (4.7★)'
-description: >-
-  Wat Phra Si Sanphet is the three-chedi silhouette you've likely already seen
-  in every Ayutthaya photo — the ceremonial heart of the old royal palace, now a
-  wide field of brick ruins on the edge of Ayutthaya's historic island. 4.7★
-  (13,880 reviews) — what visitors say, hours, and tips.
+description: Wat Phra Si Sanphet is the three-chedi silhouette you've likely already seen in every Ayutthaya photo — the ceremonial heart of the old royal palace, now a wide field of brick ruins on the edge of Ayutthaya's historic island. 4.7★ (13,880 reviews). What visitors say, hours, and tips.
 country: Thailand
 region: Ayutthaya
 category: attraction
@@ -74,31 +70,15 @@ quickAnswer: >-
   though the site technically runs 8am to 6:30pm daily.
 faq:
   - q: How much time should I budget for Wat Phra Si Sanphet?
-    a: >-
-      Plan on 45–60 minutes to walk the platform, view all three chedis from
-      multiple angles, and read the site markers. Add extra time if you're
-      combining it with the adjacent Wihan Phra Mongkhon Bophit.
+    a: Plan on 45–60 minutes to walk the platform, view all three chedis from multiple angles, and read the site markers. Add extra time if you're combining it with the adjacent Wihan Phra Mongkhon Bophit.
   - q: When is the quietest time to visit?
-    a: >-
-      The site is calmer throughout its 8am–6:30pm hours on both weekdays and
-      weekends compared to the 10am–5pm weekend window, when day-trip crowds
-      from Bangkok peak. Arriving near opening or after 5pm on weekends is your
-      best bet for space to yourself.
+    a: The site is calmer throughout its 8am–6:30pm hours on both weekdays and weekends compared to the 10am–5pm weekend window, when day-trip crowds from Bangkok peak. Arriving near opening or after 5pm on weekends is your best bet for space to yourself.
   - q: How do I get to Wat Phra Si Sanphet from Bangkok?
-    a: >-
-      Take a train or minivan to Ayutthaya (about 75–90 minutes), then a tuk-tuk
-      or rented bicycle across to the historic island where the temple sits, a
-      15–20 minute ride from the town center near the train station.
+    a: Take a train or minivan to Ayutthaya (about 75–90 minutes), then a tuk-tuk or rented bicycle across to the historic island where the temple sits, a 15–20 minute ride from the town center near the train station.
   - q: What should I wear?
-    a: >-
-      Cover your shoulders and knees — this was a royal temple site and modest
-      dress is expected. Wear shoes that slip off easily, as some areas may
-      require bare feet.
+    a: Cover your shoulders and knees. This was a royal temple site and modest dress is expected. Wear shoes that slip off easily, as some areas may require bare feet.
   - q: What else is nearby worth combining with this visit?
-    a: >-
-      Wihan Phra Mongkhon Bophit sits right next door with a large seated
-      Buddha, and Wat Mahathat and Wat Ratchaburana are both a short bike or
-      tuk-tuk ride away within Ayutthaya Historic Park.
+    a: Wihan Phra Mongkhon Bophit sits right next door with a large seated Buddha, and Wat Mahathat and Wat Ratchaburana are both a short bike or tuk-tuk ride away within Ayutthaya Historic Park.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-25'

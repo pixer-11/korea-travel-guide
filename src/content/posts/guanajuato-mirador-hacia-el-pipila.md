@@ -1,6 +1,6 @@
 ---
 title: "Mirador Hacia El Pipila: Guanajuato Travel Guide (4.7★)"
-description: "Mirador Hacia El Pipila sits on the hillside above Zona Centro in Guanajuato, where a giant stone statue of the independence hero El Pípila looks straight down on the city's coloured houses and domes. 4.7★ (876 reviews) — what visitors say, hours, and tips."
+description: Mirador Hacia El Pipila sits on the hillside above Zona Centro in Guanajuato, where a giant stone statue of the independence hero El Pípila looks straight down on the city's coloured houses and domes. 4.7★ (876 reviews). What visitors say, hours, and tips.
 country: "Mexico"
 region: "Guanajuato"
 category: "attraction"

@@ -1,6 +1,6 @@
 ---
 title: 'Burger & Lobster: George Town Travel Guide'
-description: 'Burger & Lobster in George Town, Malaysia — a new/trending spot: what it is, where it is, and how to visit.'
+description: Burger & Lobster in George Town occupies a restored shoplot on Lebuh Kimberley, in the heart of the George Town UNESCO heritage core.
 country: Malaysia
 region: George Town
 category: trendy

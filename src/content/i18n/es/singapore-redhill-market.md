@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: singapore-redhill-market
-srcHash: 'bde896c4e526'
+srcHash: '9bf439864111'
 title: 'Redhill Market: guía de viaje de Singapur (4,2★)'
 description: 'Redhill Market está en 79 Redhill Lane, en el distrito de Bukit Merah de Singapur, a poca distancia a pie de la estación de MRT Redhill, en la línea East-West. 4,2★ (3.648 reseñas): qué opinan los visitantes, horarios y consejos.'
 quickAnswer: Redhill Market está en 79 Redhill Lane, en el distrito de Bukit Merah de Singapur, a poca distancia a pie de la estación de MRT Redhill, en la línea East-West. Es un mercado húmedo en pleno funcionamiento, donde se vende carne, pescado, verduras y fruta, además de puestos de comida preparada. Conviene ir por la mañana para ver el mercado en plena actividad. El edificio figura como abierto las 24 horas, aunque cada puesto tiene su propio horario.

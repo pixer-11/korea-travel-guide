@@ -1,9 +1,6 @@
 ---
 title: 'Dosan Seowon: Andong Travel Guide (4.5★)'
-description: >-
-  Dosan Seowon sits above the Nakdong River in Dosan-myeon, about a 40-minute
-  drive north of central Andong, and it's open daily from 9am to 6pm. 4.5★
-  (3,756 reviews) — what visitors say, hours, and tips.
+description: Dosan Seowon sits above the Nakdong River in Dosan-myeon, about a 40-minute drive north of central Andong, and it's open daily from 9am to 6pm. 4.5★ (3,756 reviews). What visitors say, hours, and tips.
 country: South Korea
 region: Andong
 category: attraction

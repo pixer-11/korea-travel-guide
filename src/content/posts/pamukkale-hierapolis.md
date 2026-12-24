@@ -53,30 +53,15 @@ quickAnswer: >-
   Plutonium, and the rest for the necropolis and museum.
 faq:
   - q: How do I get to Hierapolis and Pamukkale without a tour?
-    a: >-
-      Fly or bus to Denizli, then take a dolmuş minibus (runs roughly every 30
-      minutes) 20km north to Pamukkale village, where the site's north and south
-      gates are both walkable from the village center.
+    a: Fly or bus to Denizli, then take a dolmuş minibus (runs roughly every 30 minutes) 20km north to Pamukkale village, where the site's north and south gates are both walkable from the village center.
   - q: Is one ticket enough for both the terraces and the ruins?
-    a: >-
-      Yes — the travertine terraces and the Hierapolis archaeological site are
-      covered by a single admission ticket; swimming in the Antique Pool
-      (Cleopatra's Pool) usually costs extra.
+    a: Yes, the travertine terraces and the Hierapolis archaeological site are covered by a single admission ticket; swimming in the Antique Pool (Cleopatra's Pool) usually costs extra.
   - q: How long should I spend there?
-    a: >-
-      Plan three to four hours minimum: about an hour on the terraces, an hour
-      at the theatre and Plutonium, and the remainder for the necropolis and
-      museum.
+    a: 'Plan three to four hours minimum: about an hour on the terraces, an hour at the theatre and Plutonium, and the remainder for the necropolis and museum.'
   - q: When is it least crowded?
-    a: >-
-      Right at opening (around 8am) or in the final two hours before closing are
-      calmest; midday, especially in summer, brings both peak heat and peak
-      tour-bus traffic.
+    a: Right at opening (around 8am) or in the final two hours before closing are calmest; midday, especially in summer, brings both peak heat and peak tour-bus traffic.
   - q: Do I need to take my shoes off?
-    a: >-
-      Yes, walking on the white travertine terraces barefoot is required to
-      protect the mineral surface, so bring a bag to carry your shoes and a
-      swimsuit if you plan to wade in the pools.
+    a: Yes, walking on the white travertine terraces barefoot is required to protect the mineral surface, so bring a bag to carry your shoes and a swimsuit if you plan to wade in the pools.
 aiGenerated: true
 draft: false
 updatedDate: '2026-10-25'

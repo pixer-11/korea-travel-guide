@@ -1,6 +1,6 @@
 ---
 title: "Mercado Juárez: Monterrey Travel Guide (4.3★)"
-description: "Mercado Juárez is a traditional municipal market in Centro, Monterrey, at Calle Juárez and Calle Vicente Guerrero. 4.3★ (18,218 reviews) — what visitors say, hours, and tips."
+description: Mercado Juárez is a traditional municipal market in Centro, Monterrey, at Calle Juárez and Calle Vicente Guerrero. 4.3★ (18,218 reviews). What visitors say, hours, and tips.
 country: "Mexico"
 region: "Monterrey"
 category: "hidden-gem"

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bath-museum-of-bath-at-work
-srcHash: '396753828aab'
+srcHash: 'c52f7587a4d3'
 title: 'Museo del Trabajo de Bath: guía de viaje (4.6★)'
 description: 'En Julian Road, en la parte alta de Bath y a pocos minutos a pie al norte del Royal Crescent y del Circus, el Museo del Trabajo de Bath ocupa una antigua cancha de tenis real construida en 1777. Valoración de 4.6★ (242 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En Julian Road, en la parte alta de Bath y a pocos minutos a pie al norte del Royal Crescent y del Circus, el Museo del Trabajo de Bath (Museum of Bath at Work) ocupa una antigua cancha de tenis real construida en 1777. En su interior se conservan una fábrica victoriana de refrescos reconstruida, el taller de un ebanista y un automóvil fabricado en la propia ciudad. Según Google, abre todos los días de 10:30am a 5pm. Calcule unos 90 minutos de visita y consulte la web oficial antes de ir.

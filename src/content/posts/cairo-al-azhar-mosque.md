@@ -1,6 +1,6 @@
 ---
 title: "Al-Azhar Mosque: Cairo Travel Guide (4.8★)"
-description: "Al-Azhar Mosque stands in El Gamaliya in Islamic Cairo, just across Al-Azhar Street from the Khan el-Khalili bazaar. 4.8★ (21,124 reviews) — what visitors say, hours, and tips."
+description: Al-Azhar Mosque stands in El Gamaliya in Islamic Cairo, just across Al-Azhar Street from the Khan el-Khalili bazaar. 4.8★ (21,124 reviews). What visitors say, hours, and tips.
 country: "Egypt"
 region: "Cairo"
 category: "attraction"

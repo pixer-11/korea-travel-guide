@@ -1,6 +1,6 @@
 ---
 title: "Glebe Markets: Sydney Travel Guide (4.3★)"
-description: "Glebe Markets is a Saturday-only flea market on Glebe Point Road in the inner-west suburb of Glebe, Sydney, open 10am to 4pm, with vintage clothes, street food and acoustic music. 4.3★ (2,749 reviews) — what visitors say, hours, and tips."
+description: Glebe Markets is a Saturday-only flea market on Glebe Point Road in the inner-west suburb of Glebe, Sydney, open 10am to 4pm, with vintage clothes, street food and acoustic music. 4.3★ (2,749 reviews). What visitors say, hours, and tips.
 country: "Australia"
 region: "Sydney"
 category: "hidden-gem"

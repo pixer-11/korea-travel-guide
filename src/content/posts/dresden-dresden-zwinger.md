@@ -1,10 +1,6 @@
 ---
 title: 'Dresden Zwinger: Travel Guide (4.7★)'
-description: >-
-  The Dresden Zwinger is a Baroque palace complex on Sophienstraße in Dresden's
-  Altstadt, beside Theaterplatz and the Semperoper, and its courtyard is open
-  daily from 6am to 10pm. 4.7★ (57,245 reviews) — what visitors say, hours, and
-  tips.
+description: The Dresden Zwinger is a Baroque palace complex on Sophienstraße in Dresden's Altstadt, beside Theaterplatz and the Semperoper, and its courtyard is open daily from 6am to 10pm. 4.7★ (57,245 reviews). What visitors say, hours, and tips.
 country: Germany
 region: Dresden
 category: attraction

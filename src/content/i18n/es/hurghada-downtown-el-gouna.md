@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hurghada-downtown-el-gouna
-srcHash: 'd3932d3d319e'
+srcHash: '7fcd53d630bc'
 title: 'Downtown El Gouna: guía de viaje de Hurghada (4.6★)'
 description: 'A unos 25 km al norte del centro de Hurghada, el centro peatonal de El Gouna reúne edificios con cúpulas en tonos tierra, cafés y restaurantes de precio medio. 4.6★ (797 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: Downtown El Gouna es el centro peatonal de El Gouna, una localidad turística construida sobre lagunas a unos 25 km al norte del centro de Hurghada. Sus calles están llenas de edificios con cúpulas en tonos tierra, cafés y restaurantes de precio medio. Al tratarse de un barrio público y no de un local concreto, Google indica que está abierto las 24 horas. Por lo general, el mejor momento para pasear y cenar es la noche, después de la puesta de sol.

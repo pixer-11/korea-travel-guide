@@ -37,27 +37,15 @@ quickAnswer: >-
   travelers who seek it out rather than stumble onto it.
 faq:
   - q: How do I get to Boracay from the nearest airport?
-    a: >-
-      Fly into Caticlan (Godofredo P. Ramos Airport, MPH) or Kalibo
-      International Airport, then take a short van/tricycle ride to the Caticlan
-      jetty port and a 5-10 minute boat crossing to Cagban or Tabon jetty on
-      Boracay.
+    a: Fly into Caticlan (Godofredo P. Ramos Airport, MPH) or Kalibo International Airport, then take a short van/tricycle ride to the Caticlan jetty port and a 5-10 minute boat crossing to Cagban or Tabon jetty on Boracay.
   - q: How much time should I set aside for the 'I Love Boracay' sign?
-    a: >-
-      About 20-30 minutes is enough — it's a photo/viewpoint stop, not a full
-      attraction with exhibits or facilities.
+    a: About 20-30 minutes is enough. It's a photo/viewpoint stop, not a full attraction with exhibits or facilities.
   - q: Is it crowded?
-    a: >-
-      No — it's an under-the-radar spot compared to White Beach, so you can
-      generally visit without queuing for a photo, especially outside midday.
+    a: No, it's an under-the-radar spot compared to White Beach, so you can generally visit without queuing for a photo, especially outside midday.
   - q: What's the best time of year to visit Boracay overall?
-    a: >-
-      November through May is dry season; December to February has the coolest,
-      most comfortable weather. Avoid the June-October wet season if you can.
+    a: November through May is dry season; December to February has the coolest, most comfortable weather. Avoid the June-October wet season if you can.
   - q: What else is nearby?
-    a: >-
-      White Beach, D'Mall (dining and shopping), and Bulabog Beach
-      (kiteboarding, best November-April) are all a short tricycle ride away.
+    a: White Beach, D'Mall (dining and shopping), and Bulabog Beach (kiteboarding, best November-April) are all a short tricycle ride away.
 aiGenerated: true
 updatedDate: '2026-11-28'
 ---

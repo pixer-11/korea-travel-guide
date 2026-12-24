@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kurashiki-shinkeien
-srcHash: '854965f469fe'
+srcHash: '5719eb4840ab'
 title: 'Shinkeien: guía de viaje de Kurashiki (4.4★)'
 description: En pleno barrio histórico de Bikan, en Kurashiki, Shinkeien reúne un pequeño jardín japonés y una villa de la era Meiji. Con una valoración de 4.4★ (240 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
 quickAnswer: Shinkeien es un pequeño jardín japonés con una villa de la era Meiji, situado en el barrio histórico de Bikan, en Kurashiki. Está justo al lado del Museo de Arte Ohara (Ohara Museum of Art), a unos 15 minutos a pie de la estación JR de Kurashiki. Actualmente abre todos los días de 9:00 AM–5:15 PM y basta con 20–40 minutos para recorrerlo. Por eso resulta un respiro fácil y tranquilo lejos del gentío del canal.

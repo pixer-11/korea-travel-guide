@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kaikoura-point-kean-viewpoint
-srcHash: '1a30708fa779'
+srcHash: '4b13da00f46c'
 title: 'Mirador de Point Kean: guía de viaje de Kaikoura (4.7★)'
 description: En el extremo de Fyffe Quay, en la península de Kaikōura y a unos 4km del pueblo, se encuentra el mirador de Point Kean. Con una valoración de 4.7★ (1,373 reseñas), le contamos qué opinan los visitantes, sus horarios y algunos consejos.
 quickAnswer: El mirador de Point Kean se encuentra en el extremo de Fyffe Quay, en la península de Kaikōura, a unos 4km del pueblo de Kaikōura. Allí están el aparcamiento, la plataforma rocosa y la colonia de lobos marinos, y allí comienza también el sendero de la península (Peninsula Walkway). Entre semana, la franja más tranquila suele ser de 7am a 8am; los fines de semana, la mayor afluencia se concentra de 9am a 6pm, así que conviene ir temprano o a última hora.

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: york-york-minster
-srcHash: '3d414e56d709'
+srcHash: 'b9e51a3f2b66'
 title: 'Catedral de York (York Minster): guía de viaje (4.7★)'
 description: En pleno centro de la ciudad amurallada de York, sobre la calle Deangate, la catedral recibe a los turistas de lunes a sábado de 9:30am a 4pm, y el domingo solo de 12:45pm a 3:15pm. Con 4.7★ y 24,771 reseñas, aquí encontrará las opiniones de los visitantes, los horarios y consejos prácticos.
 quickAnswer: La catedral de York (York Minster) se alza sobre la calle Deangate, en el corazón de la ciudad amurallada. Las visitas turísticas son posibles de lunes a sábado de 9:30am a 4pm; el domingo, el horario se reduce a la franja de 12:45pm a 3:15pm. Para encontrarla más tranquila, conviene ir entre semana de 10am a 11am. Los fines de semana, entre las 11am y las 4pm, se registra la mayor afluencia, así que es mejor evitarlos.

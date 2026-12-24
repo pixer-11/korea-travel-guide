@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: bohol-national-museum-of-the-philippines-bohol
-srcHash: 'e3efba2cd71c'
+srcHash: 'c5dfe92e2717'
 title: 菲律宾国家博物馆薄荷岛分馆：旅行指南
 description: 菲律宾国家博物馆薄荷岛分馆设在塔比拉兰市波布拉西翁（Poblacion）的旧省议会大楼内，每天上午9点至下午6点开放。4.6★（432条评价）。这里汇总了游客评价、开放时间和参观建议。
 quickAnswer: 菲律宾国家博物馆薄荷岛分馆位于塔比拉兰市（Tagbilaran City）波布拉西翁（Poblacion）的旧省议会大楼内，每天上午9点至下午6点开放。馆内展览涵盖薄荷岛的考古、民族志和艺术。展馆不大，策展却相当用心，留出一个小时左右就够了。周末上午9点至10点、下午1点至3点人最少，如果可以，尽量避开下午3点到5点的高峰。

@@ -1,8 +1,6 @@
 ---
 title: 'Naoshima Island: Travel Guide (4.4★)'
-description: >-
-  Naoshima Island is a small island in Kagawa's Seto Inland Sea. 4.4★ (380
-  reviews) — what visitors say, hours, and tips.
+description: Naoshima Island is a small island in Kagawa's Seto Inland Sea. 4.4★ (380 reviews). What visitors say, hours, and tips.
 country: Japan
 region: Naoshima
 category: hidden-gem

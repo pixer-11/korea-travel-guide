@@ -1,10 +1,6 @@
 ---
 title: 'Parque Ecológico: Puebla Travel Guide (4.6★)'
-description: >-
-  Parque Ecológico in Puebla is a 58-hectare city park on Calle 24 Sur in the
-  Azcarate neighbourhood, with bike trails, sports facilities, playgrounds, an
-  aviary and botanical gardens. 4.6★ (30,275 reviews) — what visitors say,
-  hours, and tips.
+description: Parque Ecológico in Puebla is a 58-hectare city park on Calle 24 Sur in the Azcarate neighbourhood, with bike trails, sports facilities, playgrounds, an aviary and botanical gardens. 4.6★ (30,275 reviews). What visitors say, hours, and tips.
 country: Mexico
 region: Puebla
 category: attraction

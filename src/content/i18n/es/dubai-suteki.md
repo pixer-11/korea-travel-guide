@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: dubai-suteki
-srcHash: '51f9ed3aedcb'
+srcHash: 'fc4a0d3b6ff7'
 title: 'Sutēki: dónde comer en Dubái'
-description: 'Sutēki, en Dubái, Emiratos Árabes Unidos, es un local nuevo que está dando de qué hablar: qué es, dónde se encuentra y cómo planear la visita.'
+description: Sutēki es un steakhouse japonés centrado en el wagyu, ubicado en Harbour House, dentro de Dubai Harbour.
 quickAnswer: Sutēki es un steakhouse japonés centrado en el wagyu, ubicado en Harbour House, dentro de Dubai Harbour. Lo abrió AlphaMind Group como una versión inspirada en Tokio del formato de teppanyaki o barra de carnes. Conviene tratarlo como un plan de cena que se reserva con antelación y no como una visita improvisada, tanto por el entorno junto al puerto deportivo como por su concepto de carne premium. Antes de ir, confirme directamente con el restaurante los horarios vigentes, la carta y la política de reservas, ya que todavía no aparecen de forma fiable en los listados públicos.
 faq:
   - q: ¿Dónde está exactamente Sutēki?

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: luxor-avenue-of-the-rams
-srcHash: '2a4fa84ded1b'
+srcHash: '166d11f7127e'
 title: 'Avenida de los Carneros: guía de viaje de Luxor (4.8★)'
 description: Flanqueada de esfinges, la Avenida de los Carneros es la antigua vía procesional de Luxor que recorre unos 2,7 km de la ciudad moderna, entre el templo de Luxor y el de Karnak. Con 4.8★ (371 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: Flanqueada de esfinges, la Avenida de los Carneros es la antigua vía procesional de Luxor que atraviesa la ciudad moderna a lo largo de unos 2,7 km, entre el templo de Luxor y el de Karnak. Actualmente abre de 6:00 AM–5:00 PM. Conviene recorrerla nada más abrir, antes de que el calor apriete sobre una piedra que casi no ofrece sombra.

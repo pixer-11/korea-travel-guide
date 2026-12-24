@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: kuala-lumpur-muljil
-srcHash: 'fae349b19d69'
+srcHash: 'ad0b99c45430'
 title: 쿠알라룸푸르 MULJIL(물질)
 description: MULJIL은 쿠알라룸푸르 다만사라 하이츠(Damansara Heights)의 더 파이브(The Five)에 새로 문을 연 한식 해산물 레스토랑으로, 말지로(Maljiro)와 탄 코리안 스테이크하우스(Taan Korean Steakhouse)의 협업으로 탄생했습니다.
 quickAnswer: MULJIL은 쿠알라룸푸르 다만사라 하이츠의 더 파이브에 새로 문을 연 한식 해산물 레스토랑으로, 말지로와 탄 코리안 스테이크하우스가 손잡고 만든 곳입니다. 바비큐나 치킨을 넘어선 한식을 원한다면 가볼 만한데, 디자인에 신경 쓴 공간에서 해산물과 해안 지역풍 요리를 맛볼 수 있습니다. 새로 문을 연 화제의 콘셉트인 만큼 미리 예약하고, 방문 전 영업시간을 다시 확인하시는 것이 좋습니다.

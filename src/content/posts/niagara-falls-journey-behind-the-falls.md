@@ -1,10 +1,6 @@
 ---
 title: 'Journey Behind the Falls: Niagara Falls Travel Guide (4.5★)'
-description: >-
-  Journey Behind the Falls in Niagara Falls, Ontario, takes you by elevator down
-  through the rock beside Horseshoe Falls, into tunnels with portals behind the
-  water and out to observation decks at its base. 4.5★ (17,161 reviews) — what
-  visitors say, hours, and tips.
+description: Journey Behind the Falls in Niagara Falls, Ontario, takes you by elevator down through the rock beside Horseshoe Falls, into tunnels with portals behind the water and out to observation decks at its base. 4.5★ (17,161 reviews). What visitors say, hours, and tips.
 country: Canada
 region: Niagara Falls
 category: attraction

@@ -1,10 +1,6 @@
 ---
 title: 'Thean Hou Temple: Kuala Lumpur Travel Guide (4.6★)'
-description: >-
-  Thean Hou Temple is a six-tiered Buddhist-Taoist temple on Robson Heights,
-  open daily 8am–8pm, best visited on a weekday or right at 8am on weekends
-  before the 10am–8pm crowd surge hits. 4.6★ (17,420 reviews) — what visitors
-  say, hours, and tips.
+description: Thean Hou Temple is a six-tiered Buddhist-Taoist temple on Robson Heights, open daily 8am–8pm, best visited on a weekday or right at 8am on weekends before the 10am–8pm crowd surge hits. 4.6★ (17,420 reviews). What visitors say, hours, and tips.
 country: Malaysia
 region: Kuala Lumpur
 category: attraction
@@ -79,27 +75,15 @@ quickAnswer: >-
   are expected at the altars.
 faq:
   - q: Is there an entrance fee for Thean Hou Temple?
-    a: >-
-      No, entry is free. Small voluntary donations at the altars are customary
-      but not required.
+    a: No, entry is free. Small voluntary donations at the altars are customary but not required.
   - q: What's the quietest time to visit?
-    a: >-
-      Weekdays stay fairly calm from 8am right through to 7pm. On weekends, go
-      right at 8am — crowds build fast after 10am and stay heavy until the 8pm
-      closing time.
+    a: Weekdays stay fairly calm from 8am right through to 7pm. On weekends, go right at 8am. Crowds build fast after 10am and stay heavy until the 8pm closing time.
   - q: How do I get to Thean Hou Temple without a car?
-    a: >-
-      Take the rail network to Awan Besar or Bukit Jalil station, then a short
-      Grab or taxi ride up the hill. The final approach is steep and not
-      walkable.
+    a: Take the rail network to Awan Besar or Bukit Jalil station, then a short Grab or taxi ride up the hill. The final approach is steep and not walkable.
   - q: How long should I spend there?
-    a: >-
-      About 45 minutes covers the highlights; allow up to 90 minutes if you want
-      to sit in the gardens by the turtle pond and enjoy the skyline view.
+    a: About 45 minutes covers the highlights; allow up to 90 minutes if you want to sit in the gardens by the turtle pond and enjoy the skyline view.
   - q: What should I wear?
-    a: >-
-      Modest clothing covering shoulders and knees, since it's an active place
-      of worship, and remove hats before entering the main prayer hall.
+    a: Modest clothing covering shoulders and knees, since it's an active place of worship, and remove hats before entering the main prayer hall.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-12'

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: london-borough-market
-srcHash: 'ab099fd26eb3'
+srcHash: '4c9216e7bed2'
 title: 'Borough Market: dónde comer en Londres (4.6★)'
 description: Bajo los viaductos ferroviarios contiguos a la estación de London Bridge, en Southwark (SE1 9AH), se encuentra Borough Market, el mercado gastronómico más conocido de Londres. Con 4.6★ (131,361 reseñas), repasamos qué opinan los visitantes, su horario y algunos consejos.
 quickAnswer: Borough Market, el mercado gastronómico más conocido de Londres, ocupa el espacio bajo los viaductos ferroviarios contiguos a la estación de London Bridge, en Southwark (SE1 9AH). Abre de martes a domingo y cierra los lunes. La mayoría de la gente come de pie lo que compra en los puestos de comida caliente. Lo ideal es ir una mañana entre semana. El fin de semana conviene evitar la franja de 11am–5pm; si no queda otro remedio, la previsión no marca ninguna franja tranquila, así que llegue el sábado a la apertura de las 9am.

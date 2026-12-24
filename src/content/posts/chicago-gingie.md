@@ -1,6 +1,6 @@
 ---
 title: 'Gingie: Chicago Travel Guide'
-description: 'Gingie in Chicago, United States — a new/trending spot: what it is, where it is, and how to visit.'
+description: Gingie is a buzzy new River North restaurant from chef Brian Lockwood, backed by James Beard-winning restaurateurs Kevin Boehm and Rob Katz.
 country: United States
 region: Chicago
 category: trendy
@@ -8,14 +8,14 @@ pubDate: '2026-08-19'
 tags:
   - chicago
   - new & trending
-quickAnswer: Gingie is a buzzy new River North restaurant from chef Brian Lockwood, backed by James Beard-winning restaurateurs Kevin Boehm and Rob Katz. It's Lockwood's first solo brick-and-mortar, so expect a packed room and a wait unless you book ahead — confirm hours and reservations before you go, since details are still evolving post-opening.
+quickAnswer: Gingie is a buzzy new River North restaurant from chef Brian Lockwood, backed by James Beard-winning restaurateurs Kevin Boehm and Rob Katz. It's Lockwood's first solo brick-and-mortar, so expect a packed room and a wait unless you book ahead. Confirm hours and reservations before you go, since details are still evolving post-opening.
 faq:
   - q: Where exactly is Gingie located?
     a: It's in River North, Chicago's dense restaurant and nightlife district just north of the Loop, within easy walking distance of the CTA Red Line's Grand stop.
   - q: Do I need a reservation?
     a: Given the buzz around this debut from chef Brian Lockwood and backers Kevin Boehm and Rob Katz, booking ahead is strongly recommended, especially for weekend dinners.
   - q: What is Gingie known for?
-    a: It's the first solo brick-and-mortar restaurant from chef Brian Lockwood, backed by James Beard Award-winning restaurateurs Kevin Boehm and Rob Katz — the pedigree alone has made it one of River North's most talked-about new openings.
+    a: It's the first solo brick-and-mortar restaurant from chef Brian Lockwood, backed by James Beard Award-winning restaurateurs Kevin Boehm and Rob Katz. The pedigree alone has made it one of River North's most talked-about new openings.
   - q: When is the best time to visit to avoid crowds?
     a: A weeknight dinner will generally be calmer than Friday or Saturday night, when new, buzzy River North spots tend to fill up fastest.
   - q: How do I get to Gingie without a car?

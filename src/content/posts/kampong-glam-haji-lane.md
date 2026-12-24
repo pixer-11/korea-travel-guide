@@ -1,6 +1,6 @@
 ---
 title: "Haji Lane: Kampong Glam Travel Guide (4.6★)"
-description: "Haji Lane is a narrow, mural-covered lane of two-storey shophouses in Kampong Glam, Singapore, a short walk from Bugis MRT and one block from Sultan Mosque. 4.6★ (626 reviews) — what visitors say, hours, and tips."
+description: Haji Lane is a narrow, mural-covered lane of two-storey shophouses in Kampong Glam, Singapore, a short walk from Bugis MRT and one block from Sultan Mosque. 4.6★ (626 reviews). What visitors say, hours, and tips.
 country: "Singapore"
 region: "Kampong Glam"
 category: "hidden-gem"

@@ -1,6 +1,6 @@
 ---
 title: "Australian Museum: Sydney Travel Guide (4.6★)"
-description: "The Australian Museum sits at 1 William St in Darlinghurst, on the eastern edge of Hyde Park in central Sydney, and it's open daily from 10am to 5pm. 4.6★ (13,825 reviews) — what visitors say, hours, and tips."
+description: The Australian Museum sits at 1 William St in Darlinghurst, on the eastern edge of Hyde Park in central Sydney, and it's open daily from 10am to 5pm. 4.6★ (13,825 reviews). What visitors say, hours, and tips.
 country: "Australia"
 region: "Sydney"
 category: "attraction"

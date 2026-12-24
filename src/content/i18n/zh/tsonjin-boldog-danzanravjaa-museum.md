@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: tsonjin-boldog-danzanravjaa-museum
-srcHash: '539389368814'
+srcHash: '7e71c50c96cb'
 title: 丹赞拉布杰博物馆：并不在宗津博尔多格的旅行指南（4.7★）
 description: 丹赞拉布杰博物馆位于东戈壁的东戈壁省首府赛音山达。评分4.7★（142条评价），本文汇总游客评价、开放时间和参观建议。
 quickAnswer: 丹赞拉布杰博物馆（Danzanravjaa Museum）位于东戈壁的东戈壁省首府赛音山达（Sainshand）。乌兰巴托郊外宗津博尔多格（Tsonjin Boldog）有座成吉思汗雕像，博物馆离那里并不近。馆内陈列的是19世纪喇嘛、诗人丹赞拉布杰留存下来的遗物。目前博物馆周一至周五上午11点–下午6点开放，周末闭馆。行程最好安排在工作日，参观约需一小时。

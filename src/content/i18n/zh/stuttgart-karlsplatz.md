@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: stuttgart-karlsplatz
-srcHash: '8ce92aa0b5e9'
+srcHash: '1b0e7108901f'
 title: 卡尔广场（Karlsplatz）：斯图加特旅行指南（4.5★）
 description: 卡尔广场位于斯图加特市中心，紧挨着老王宫背面。广场不大，绿树成荫，步行几分钟就能到王宫广场和夏洛特广场。评分4.5★（702条评价），这里汇总了游客评价、开放时间和实用建议。
 quickAnswer: 卡尔广场（Karlsplatz）位于斯图加特市中心，就藏在老王宫（Altes Schloss）背面。广场不大，绿树成荫，从王宫广场（Schlossplatz）或夏洛特广场（Charlottenplatz）步行过来只需几分钟。想逛跳蚤市场，就挑周六去；工作日去则清静得多，可以先在德皇威廉一世像旁坐上半小时，再去隔壁的王宫博物馆或市场大厅（Markthalle）逛逛。

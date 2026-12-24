@@ -71,28 +71,15 @@ quickAnswer: >-
   wander the grounds for photos.
 faq:
   - q: How do I get to Sheeva Cafe from central Pattaya?
-    a: >-
-      The easiest way is Grab or a metered taxi to 146/167 Sukhumvit-Pattaya 75
-      — roughly a 15-25 minute ride from Central Pattaya Road or Jomtien. If
-      self-driving, the café has on-site parking off Soi 75.
+    a: The easiest way is Grab or a metered taxi to 146/167 Sukhumvit-Pattaya 75 — roughly a 15-25 minute ride from Central Pattaya Road or Jomtien. If self-driving, the café has on-site parking off Soi 75.
   - q: How much does a meal cost at Sheeva Cafe?
-    a: >-
-      It's mid-range (priceLevel 2 on Google) — expect standard Thai and
-      international café-restaurant pricing, not a luxury splurge. Confirm
-      current menu prices on-site or via delivery apps, as they can shift.
+    a: It's mid-range (priceLevel 2 on Google). Expect standard Thai and international café-restaurant pricing, not a luxury splurge. Confirm current menu prices on-site or via delivery apps, as they can shift.
   - q: What's the best time to visit for photos?
-    a: >-
-      Late morning to mid-afternoon gives the best natural light through the
-      jungle canopy. Early evening adds atmosphere but some shaded corners get
-      dim for photos.
+    a: Late morning to mid-afternoon gives the best natural light through the jungle canopy. Early evening adds atmosphere but some shaded corners get dim for photos.
   - q: How long should I plan to spend there?
-    a: >-
-      Budget 1.5-2 hours: enough time for a full meal plus a walk through the
-      multi-level, plant-covered seating areas and water features.
+    a: 'Budget 1.5-2 hours: enough time for a full meal plus a walk through the multi-level, plant-covered seating areas and water features.'
   - q: Is Sheeva Cafe near the beach or Walking Street?
-    a: >-
-      No — it's inland on Sukhumvit-Pattaya 75, off Sukhumvit Road, so plan it
-      as a separate trip rather than pairing it with a beach outing.
+    a: No, it's inland on Sukhumvit-Pattaya 75, off Sukhumvit Road, so plan it as a separate trip rather than pairing it with a beach outing.
 aiGenerated: true
 updatedDate: '2026-10-29'
 ---

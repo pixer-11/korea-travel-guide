@@ -1,10 +1,6 @@
 ---
 title: 'Aberdeen Promenade: Travel Guide (4.0★)'
-description: >-
-  Aberdeen Promenade is a tree-lined boardwalk along Aberdeen Praya Road on Hong
-  Kong Island's south side, good for an easy hour watching the floating fishing
-  village and harbour traffic. 4.0★ (2,770 reviews) — what visitors say, hours,
-  and tips.
+description: Aberdeen Promenade is a tree-lined boardwalk along Aberdeen Praya Road on Hong Kong Island's south side, good for an easy hour watching the floating fishing village and harbour traffic. 4.0★ (2,770 reviews). What visitors say, hours, and tips.
 country: Hong Kong
 region: Aberdeen
 category: hidden-gem
@@ -39,34 +35,18 @@ place:
 tags:
   - aberdeen
   - hidden gem
-quickAnswer: >-
-  Aberdeen Promenade is a tree-lined boardwalk along Aberdeen Praya Road on Hong
-  Kong Island's south side, good for an easy hour watching the floating fishing
-  village and harbour traffic. It's calmest in the early morning before the heat
-  sets in, or right at sunset when the sampans head back in. No ticket, no set
-  hours — it's an open waterfront park, so just walk down and see what's
-  happening on the water.
+quickAnswer: Aberdeen Promenade is a tree-lined boardwalk along Aberdeen Praya Road on Hong Kong Island's south side, good for an easy hour watching the floating fishing village and harbour traffic. It's calmest in the early morning before the heat sets in, or right at sunset when the sampans head back in. No ticket, no set hours. It's an open waterfront park, so just walk down and see what's happening on the water.
 faq:
   - q: How long should I spend at Aberdeen Promenade?
-    a: >-
-      About an hour is enough for the walk itself; add more time if you take a
-      sampan ride or continue to Ap Lei Chau or Ocean Park.
+    a: About an hour is enough for the walk itself; add more time if you take a sampan ride or continue to Ap Lei Chau or Ocean Park.
   - q: Is there an entrance fee?
-    a: >-
-      No, it's a free public waterfront park with no gate or set hours — just
-      walk in anytime.
+    a: No, it's a free public waterfront park with no gate or set hours. Just walk in anytime.
   - q: What's the best time to avoid crowds and heat?
-    a: >-
-      Early morning before 9am or late afternoon near sunset; midday gets hot
-      with little shade, especially in summer.
+    a: Early morning before 9am or late afternoon near sunset; midday gets hot with little shade, especially in summer.
   - q: How do I get to Aberdeen Promenade from Central?
-    a: >-
-      Take a direct bus from Exchange Square (about 20-30 minutes) or a taxi
-      (15-20 minutes); there's no MTR station right in Aberdeen.
+    a: Take a direct bus from Exchange Square (about 20-30 minutes) or a taxi (15-20 minutes); there's no MTR station right in Aberdeen.
   - q: Can I take a boat ride while I'm there?
-    a: >-
-      Yes, sampans ferry passengers across the harbour to Ap Lei Chau for a
-      small cash fare, a good way to see the fishing boats up close.
+    a: Yes, sampans ferry passengers across the harbour to Ap Lei Chau for a small cash fare, a good way to see the fishing boats up close.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-22'

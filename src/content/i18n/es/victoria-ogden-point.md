@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: victoria-ogden-point
-srcHash: '12d9b09d1b89'
+srcHash: '47947f776661'
 title: 'Ogden Point: guía de viaje de Victoria (4.6★)'
 description: En el barrio de James Bay, en Victoria, Ogden Point reúne un rompeolas de granito y un paseo marítimo en 211 Dallas Rd. Desde allí se camina hasta un pequeño faro y hay un reloj de sol interactivo en el que la sombra la proyecta su propio cuerpo. Con 4.6★ (3,870 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: En el barrio de James Bay, en Victoria, Ogden Point reúne un rompeolas de granito y un paseo marítimo en 211 Dallas Rd. Desde allí se camina hasta un pequeño faro y hay un reloj de sol interactivo en el que la sombra la proyecta su propio cuerpo. Abre las 24 horas. Suele haber menos gente entre las 7am–9am los días laborables y entre las 7am–8am los fines de semana. Conviene evitar la franja de 10am–11pm de los fines de semana, que es cuando más se llena.

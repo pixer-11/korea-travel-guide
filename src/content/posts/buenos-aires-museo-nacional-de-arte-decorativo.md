@@ -1,9 +1,6 @@
 ---
 title: 'Museo Nacional de Arte Decorativo: Buenos Aires Travel Guide'
-description: >-
-  The Museo Nacional de Arte Decorativo sits at Av. del Libertador 1902 in
-  Buenos Aires, where Recoleta meets Palermo Chico, inside the French-style
-  Palacio Errázuriz. 4.7★ (16,934 reviews) — what visitors say, hours, and tips.
+description: The Museo Nacional de Arte Decorativo sits at Av. del Libertador 1902 in Buenos Aires, where Recoleta meets Palermo Chico, inside the French-style Palacio Errázuriz. 4.7★ (16,934 reviews). What visitors say, hours, and tips.
 country: Argentina
 region: Buenos Aires
 category: attraction

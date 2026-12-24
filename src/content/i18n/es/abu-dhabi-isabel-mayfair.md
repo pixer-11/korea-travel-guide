@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: abu-dhabi-isabel-mayfair
-srcHash: 'cb671e7f5d72'
+srcHash: '5432699ba23a'
 title: 'Isabel Mayfair: guía de viaje de Abu Dabi'
-description: Isabel Mayfair, en Abu Dabi (Emiratos Árabes Unidos), es un local nuevo que está dando que hablar. Le contamos qué es, dónde se encuentra y cómo visitarlo.
+description: Isabel Mayfair Abu Dabi es la primera sede internacional del restaurante londinense.
 quickAnswer: Isabel Mayfair Abu Dabi es la primera sede internacional del restaurante londinense. Abrió en abril de 2026 en The Galleria, en la isla de Al Maryah (Al Maryah Island). Destaca por sus mullidos interiores de terciopelo y por su alta cocina mediterránea. Su clientela suele acudir bien vestida y con motivo de alguna celebración, así que conviene reservar con antelación y confirmar el horario directamente con el restaurante antes de ir. Los jueves y viernes por la noche son los días de mayor afluencia. Si busca una mesa más tranquila, lo más recomendable es ir temprano entre semana.
 faq:
   - q: ¿Dónde se encuentra exactamente Isabel Mayfair en Abu Dabi?

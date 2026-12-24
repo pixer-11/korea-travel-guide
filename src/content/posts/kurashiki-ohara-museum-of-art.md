@@ -1,10 +1,6 @@
 ---
 title: 'Ōhara Museum of Art: Kurashiki Travel Guide (4.4★)'
-description: >-
-  The Ōhara Museum of Art sits in Kurashiki's Bikan Historical Quarter, about a
-  15-minute walk from JR Kurashiki Station, and it was Japan's first private
-  museum centred on Western art, open since 1930. 4.4★ (3,382 reviews) — what
-  visitors say, hours, and tips.
+description: The Ōhara Museum of Art sits in Kurashiki's Bikan Historical Quarter, about a 15-minute walk from JR Kurashiki Station, and it was Japan's first private museum centred on Western art, open since 1930. 4.4★ (3,382 reviews). What visitors say, hours, and tips.
 country: Japan
 region: Kurashiki
 category: hidden-gem

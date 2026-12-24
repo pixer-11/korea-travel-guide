@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: seoul-sema-seoul-museum-of-art
-srcHash: 'aacb25b898b2'
+srcHash: '59ee5adefef7'
 title: 'SeMA - Museo de Arte de Seúl: Guía de Viaje (4.6★)'
 description: 'El SeMA, el Museo de Arte de Seúl, se encuentra en Deoksugung-gil, en el distrito de Jung, justo cuesta arriba del sendero junto al muro de piedra del Palacio Deoksugung. 4.6★ (2.280 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El SeMA, el Museo de Arte de Seúl, se encuentra en Deoksugung-gil, en el distrito de Jung, justo cuesta arriba del sendero junto al muro de piedra del Palacio Deoksugung. Cierra los lunes, abre hasta las 20:00 la mayoría de los días entre semana y hasta las 21:00 los viernes, y el momento más tranquilo es entre las 20:00 y las 21:00 en días de semana. Las tardes de fin de semana entre la 13:00 y las 17:00 concentran la mayor afluencia, así que conviene reservar una franja matinal en su lugar.

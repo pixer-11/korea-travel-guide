@@ -43,13 +43,7 @@ place:
 tags:
   - valencia
   - top attraction
-quickAnswer: >-
-  La Lonja de la Seda, Valencia's UNESCO-listed former silk exchange, sits in
-  Ciutat Vella at C/ de la Llotja, 2, right across from the Mercado Central.
-  Give it 45–60 minutes, focus on the twisting Corinthian-like columns of the
-  Sala de Contratación and the coffered ceiling of the Consulado del Mar, and go
-  early on a weekday morning to avoid the crush — this is a very popular stop
-  and lines build fast once tour groups arrive.
+quickAnswer: La Lonja de la Seda, Valencia's UNESCO-listed former silk exchange, sits in Ciutat Vella at C/ de la Llotja, 2, right across from the Mercado Central. Give it 45–60 minutes, focus on the twisting Corinthian-like columns of the Sala de Contratación and the coffered ceiling of the Consulado del Mar, and go early on a weekday morning to avoid the crush. This is a very popular stop and lines build fast once tour groups arrive.
 faq:
   - q: How much time should I budget for La Lonja de la Seda?
     a: >-

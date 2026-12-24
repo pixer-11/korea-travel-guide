@@ -1,9 +1,6 @@
 ---
 title: 'Royal Palace of Madrid: Travel Guide'
-description: >-
-  Arrive right at 10am opening on a weekday to beat the crowds at the Royal
-  Palace of Madrid — that's the quietest window (10–11am), while weekend
-  afternoons from 1–6pm draw the thickest lines.
+description: Arrive right at 10am opening on a weekday to beat the crowds at the Royal Palace of Madrid. That's the quietest window (10–11am), while weekend afternoons from 1–6pm draw the thickest lines.
 country: Spain
 region: Madrid
 category: attraction
@@ -61,36 +58,18 @@ place:
 tags:
   - madrid
   - Royal Palace of Madrid
-quickAnswer: >-
-  Arrive right at 10am opening on a weekday to beat the crowds at the Royal
-  Palace of Madrid — that's the quietest window (10–11am), while weekend
-  afternoons from 1–6pm draw the thickest lines. Budget two to three hours for
-  the state rooms, armory, and pharmacy, book timed tickets online in advance,
-  and note Sundays close early at 3pm.
+quickAnswer: Arrive right at 10am opening on a weekday to beat the crowds at the Royal Palace of Madrid. That's the quietest window (10–11am), while weekend afternoons from 1–6pm draw the thickest lines. Budget two to three hours for the state rooms, armory, and pharmacy, book timed tickets online in advance, and note Sundays close early at 3pm.
 faq:
   - q: What is the best time of day to visit the Royal Palace of Madrid?
-    a: >-
-      Weekday mornings between 10am and 11am, right at opening, are the quietest
-      window in the forecast. Avoid weekend afternoons from 1pm to 6pm, which
-      are consistently the busiest.
+    a: Weekday mornings between 10am and 11am, right at opening, are the quietest window in the forecast. Avoid weekend afternoons from 1pm to 6pm, which are consistently the busiest.
   - q: How long should I plan to spend there?
-    a: >-
-      Two to three hours if you want to properly see the state rooms, the Royal
-      Armory, and the Royal Pharmacy rather than rushing through.
+    a: Two to three hours if you want to properly see the state rooms, the Royal Armory, and the Royal Pharmacy rather than rushing through.
   - q: What's the nearest metro station?
-    a: >-
-      Ópera, served by Lines 2, 5, and R, is about a five-minute walk through
-      Plaza de Oriente. Príncipe Pío (Lines 6, 10, R, plus Cercanías) is a
-      slightly longer alternative.
+    a: Ópera, served by Lines 2, 5, and R, is about a five-minute walk through Plaza de Oriente. Príncipe Pío (Lines 6, 10, R, plus Cercanías) is a slightly longer alternative.
   - q: Is the palace open on Sundays?
-    a: >-
-      Yes, but with shorter hours than the rest of the week — 10am to 3pm on
-      Sundays, versus 10am to 6pm Monday through Saturday.
+    a: Yes, but with shorter hours than the rest of the week — 10am to 3pm on Sundays, versus 10am to 6pm Monday through Saturday.
   - q: Should I book tickets in advance?
-    a: >-
-      Yes — it's one of the most-visited sites in Madrid, and booking a
-      timed-entry ticket online avoids a potentially long walk-up line at the
-      ticket counter.
+    a: Yes, it's one of the most-visited sites in Madrid, and booking a timed-entry ticket online avoids a potentially long walk-up line at the ticket counter.
 aiGenerated: true
 updatedDate: '2026-12-15'
 ---

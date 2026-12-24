@@ -1,10 +1,6 @@
 ---
 title: 'Gedung Sate: Bandung Travel Guide (4.7★)'
-description: >-
-  Gedung Sate in Bandung's Citarum area (Bandung Wetan district) is the grand
-  Dutch colonial building on Jl. Diponegoro that now serves as West Java's
-  provincial government house. 4.7★ (9,187 reviews) — what visitors say, hours,
-  and tips.
+description: Gedung Sate in Bandung's Citarum area (Bandung Wetan district) is the grand Dutch colonial building on Jl. Diponegoro that now serves as West Java's provincial government house. 4.7★ (9,187 reviews). What visitors say, hours, and tips.
 country: Indonesia
 region: Bandung
 category: attraction

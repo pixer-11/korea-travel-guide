@@ -1,9 +1,6 @@
 ---
 title: 'Time Out Market Montréal: Where to Eat in Montreal (4.3★)'
-description: >-
-  Time Out Market Montréal is a food hall inside Centre Eaton at 705 Rue
-  Sainte-Catherine Ouest, downtown Montreal, a few steps from McGill metro
-  station. 4.3★ (5,173 reviews) — what visitors say, hours, and tips.
+description: Time Out Market Montréal is a food hall inside Centre Eaton at 705 Rue Sainte-Catherine Ouest, downtown Montreal, a few steps from McGill metro station. 4.3★ (5,173 reviews). What visitors say, hours, and tips.
 country: Canada
 region: Montreal
 category: restaurant

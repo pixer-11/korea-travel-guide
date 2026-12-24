@@ -1,6 +1,6 @@
 ---
 title: "Charyn Canyon: Travel Guide (4.8★)"
-description: "Charyn Canyon sits in the Almaty Region of Kazakhstan, roughly 200 km east of Almaty. 4.8★ (355 reviews) — what visitors say, hours, and tips."
+description: Charyn Canyon sits in the Almaty Region of Kazakhstan, roughly 200 km east of Almaty. 4.8★ (355 reviews). What visitors say, hours, and tips.
 country: "Kazakhstan"
 region: "Charyn"
 category: "attraction"

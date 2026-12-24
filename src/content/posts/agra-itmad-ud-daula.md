@@ -55,30 +55,15 @@ quickAnswer: >-
   your visit matters more than finding it.
 faq:
   - q: How do I get to Itmad-ud-Daula from central Agra?
-    a: >-
-      It's on the east bank of the Yamuna in Moti Bagh. An auto-rickshaw, taxi,
-      or app-based cab from Sadar Bazaar, Agra Cantonment station, or Taj East
-      Gate takes roughly 20-25 minutes depending on traffic.
+    a: It's on the east bank of the Yamuna in Moti Bagh. An auto-rickshaw, taxi, or app-based cab from Sadar Bazaar, Agra Cantonment station, or Taj East Gate takes roughly 20-25 minutes depending on traffic.
   - q: How much time should I plan for the visit?
-    a: >-
-      Most visitors need 45 minutes to 1.5 hours to see the garden, exterior
-      inlay work, and the marble-screened burial chamber at a comfortable pace.
+    a: Most visitors need 45 minutes to 1.5 hours to see the garden, exterior inlay work, and the marble-screened burial chamber at a comfortable pace.
   - q: When is the best time to visit to avoid crowds?
-    a: >-
-      Arrive right at opening in the early morning. Tour groups tend to funnel
-      over from the Taj Mahal side later in the morning, so the first hour is
-      consistently calmer.
+    a: Arrive right at opening in the early morning. Tour groups tend to funnel over from the Taj Mahal side later in the morning, so the first hour is consistently calmer.
   - q: Is Itmad-ud-Daula worth visiting if I'm already seeing the Taj Mahal?
-    a: >-
-      Yes — it's the architectural precursor to the Taj, known for pioneering
-      white marble construction and pietra dura inlay, and its smaller scale
-      lets you study the stonework up close in a way the Taj's crowds rarely
-      allow.
+    a: Yes, it's the architectural precursor to the Taj, known for pioneering white marble construction and pietra dura inlay, and its smaller scale lets you study the stonework up close in a way the Taj's crowds rarely allow.
   - q: What else is nearby?
-    a: >-
-      Chini ka Rauza and Mehtab Bagh are both a short ride further along the
-      same eastern riverbank and pair well with Itmad-ud-Daula for a half-day
-      itinerary away from the busier west-bank sites.
+    a: Chini ka Rauza and Mehtab Bagh are both a short ride further along the same eastern riverbank and pair well with Itmad-ud-Daula for a half-day itinerary away from the busier west-bank sites.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-21'

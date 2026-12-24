@@ -1,6 +1,6 @@
 ---
 title: 'Chinese Garden: Stuttgart Travel Guide (4.0★)'
-description: Chinese Garden Stuttgart sits at Birkenwaldstraße 65 on the northern hillside of Stuttgart, a short climb above the city centre, and is open daily from 7am to 8pm. 4.0★ (3,424 reviews) — what visitors say, hours, and tips.
+description: Chinese Garden Stuttgart sits at Birkenwaldstraße 65 on the northern hillside of Stuttgart, a short climb above the city centre, and is open daily from 7am to 8pm. 4.0★ (3,424 reviews). What visitors say, hours, and tips.
 country: Germany
 region: Stuttgart
 category: attraction

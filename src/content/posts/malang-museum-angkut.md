@@ -1,10 +1,6 @@
 ---
 title: 'Museum Angkut: Malang Travel Guide (4.7★)'
-description: >-
-  Museum Angkut in Batu, near Malang, is a transport-and-movie-set theme museum
-  where classic cars, tanks and mopeds sit inside full-scale Hollywood, European
-  and Las Vegas-style backdrops. 4.7★ (58,706 reviews) — what visitors say,
-  hours, and tips.
+description: Museum Angkut in Batu, near Malang, is a transport-and-movie-set theme museum where classic cars, tanks and mopeds sit inside full-scale Hollywood, European and Las Vegas-style backdrops. 4.7★ (58,706 reviews). What visitors say, hours, and tips.
 country: Indonesia
 region: Malang
 category: attraction

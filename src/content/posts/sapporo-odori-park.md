@@ -1,9 +1,6 @@
 ---
 title: 'Odori Park: Sapporo Travel Guide (4.5★)'
-description: >-
-  Odori Park is the long green spine that splits central Sapporo into north and
-  south, running from Odori Station out to the TV Tower at Nishi 1-chome. 4.5★
-  (4,079 reviews) — what visitors say, hours, and tips.
+description: Odori Park is the long green spine that splits central Sapporo into north and south, running from Odori Station out to the TV Tower at Nishi 1-chome. 4.5★ (4,079 reviews). What visitors say, hours, and tips.
 country: Japan
 region: Sapporo
 category: attraction

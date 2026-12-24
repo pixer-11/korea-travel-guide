@@ -1,6 +1,6 @@
 ---
 title: "Montaza Palace: Alexandria Travel Guide (4.5★)"
-description: "Montaza Palace sits at the far eastern end of Alexandria's Corniche, in the Montaza district. 4.5★ (19,147 reviews) — what visitors say, hours, and tips."
+description: Montaza Palace sits at the far eastern end of Alexandria's Corniche, in the Montaza district. 4.5★ (19,147 reviews). What visitors say, hours, and tips.
 country: "Egypt"
 region: "Alexandria"
 category: "attraction"

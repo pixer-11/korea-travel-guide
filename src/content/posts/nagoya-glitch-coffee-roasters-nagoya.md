@@ -64,32 +64,15 @@ quickAnswer: >-
   serious coffee stops in central Nagoya.
 faq:
   - q: How do I get to GLITCH COFFEE & ROASTERS Nagoya from the station?
-    a: >-
-      It's in Meieki, Nakamura Ward, about a 5-10 minute walk from Nagoya
-      Station's central or Sakura-dori exits. The station is served by JR,
-      Meitetsu, Kintetsu, and the Nagoya Municipal Subway (Higashiyama and
-      Sakura-dori lines).
+    a: It's in Meieki, Nakamura Ward, about a 5-10 minute walk from Nagoya Station's central or Sakura-dori exits. The station is served by JR, Meitetsu, Kintetsu, and the Nagoya Municipal Subway (Higashiyama and Sakura-dori lines).
   - q: How much time should I plan for a visit?
-    a: >-
-      20-40 minutes is typical: a few minutes choosing a single-origin pour-over
-      or espresso drink, then time to actually drink it at the counter. It's not
-      really set up for long laptop sessions.
+    a: '20-40 minutes is typical: a few minutes choosing a single-origin pour-over or espresso drink, then time to actually drink it at the counter. It''s not really set up for long laptop sessions.'
   - q: What should I order if I've never had specialty coffee?
-    a: >-
-      Ask the barista for a recommendation from the day's single-origin list —
-      they're used to explaining origin and flavor notes to newcomers. If you
-      prefer milk drinks, a flat white or cappuccino is a safer starting point
-      than a straight pour-over.
+    a: Ask the barista for a recommendation from the day's single-origin list. They're used to explaining origin and flavor notes to newcomers. If you prefer milk drinks, a flat white or cappuccino is a safer starting point than a straight pour-over.
   - q: Is it good for a Shinkansen layover?
-    a: >-
-      Yes, given the short walk from Nagoya Station, it fits well into a 45-60
-      minute gap between trains, though allow extra buffer time on weekends when
-      seating is limited.
+    a: Yes, given the short walk from Nagoya Station, it fits well into a 45-60 minute gap between trains, though allow extra buffer time on weekends when seating is limited.
   - q: What's nearby if I want to combine it with other sightseeing?
-    a: >-
-      The Meieki district has Takashimaya and Meitetsu department stores,
-      izakaya-lined side streets, and Midland Square's Sky Promenade observation
-      deck, all within easy walking distance.
+    a: The Meieki district has Takashimaya and Meitetsu department stores, izakaya-lined side streets, and Midland Square's Sky Promenade observation deck, all within easy walking distance.
 aiGenerated: true
 updatedDate: '2026-12-19'
 ---

@@ -1,10 +1,6 @@
 ---
 title: 'Basilica of Santa Maria Novella: Florence Travel Guide'
-description: >-
-  The Basilica of Santa Maria Novella sits on its own piazza in Florence, a
-  short walk from Santa Maria Novella train station, and is best visited right
-  at opening on a weekday, between 9am and 10am, before tour groups arrive. 4.7★
-  (33,115 reviews) — what visitors say, hours, and tips.
+description: The Basilica of Santa Maria Novella sits on its own piazza in Florence, a short walk from Santa Maria Novella train station, and is best visited right at opening on a weekday, between 9am and 10am, before tour groups arrive. 4.7★ (33,115 reviews). What visitors say, hours, and tips.
 country: Italy
 region: Florence
 category: attraction

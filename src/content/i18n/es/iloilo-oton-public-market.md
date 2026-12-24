@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: iloilo-oton-public-market
-srcHash: 'd10c8d963622'
+srcHash: '3cdc9d2f71b5'
 title: 'Mercado Público de Oton: Guía de Viaje de Iloilo (4,2★)'
 description: 'El Mercado Público de Oton está en la calle Mabini, en el centro del municipio de Oton, Iloilo, a un corto viaje en jeepney al oeste de la ciudad de Iloilo. 4,2★ (610 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Mercado Público de Oton está en la calle Mabini, en el centro del municipio de Oton, Iloilo, a un corto viaje en jeepney al oeste de la ciudad de Iloilo. Abre todos los días de 5:00 a. m. a 6:00 p. m., y las primeras horas tras la apertura son cuando el pescado y los productos frescos están en su mejor momento. Calcule entre 45 minutos y una hora para la visita, lleve billetes pequeños y, después, camine hasta la plaza y la iglesia del pueblo.

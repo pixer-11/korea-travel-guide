@@ -1,9 +1,9 @@
 ---
 lang: zh
 slug: madrid-mercado-de-san-miguel
-srcHash: 'ac1f78f0b84b'
+srcHash: 'ee5836448714'
 title: 圣米格尔市场：马德里旅行指南（4.4★）
-description: 圣米格尔市场（Mercado de San Miguel）位于马德里中心区（Centro）的圣米格尔广场（Plaza de San Miguel），距马约尔广场（Plaza Mayor）步行仅两分钟。4.4★（164,644条评价）——看看游客怎么说，附开放时间与实用建议。
+description: 圣米格尔市场（Mercado de San Miguel）位于马德里中心区（Centro）的圣米格尔广场（Plaza de San Miguel），距马约尔广场（Plaza Mayor）步行仅两分钟。4.4★（164,644条评价）。看看游客怎么说，附开放时间与实用建议。
 quickAnswer: 圣米格尔市场坐落在马德里中心区（Centro）的圣米格尔广场（Plaza de San Miguel）上，距马约尔广场（Plaza Mayor）步行只要两分钟。这里评价数超过164,000条，人气很旺，周末从中午到晚上11点都是人潮最密集的时段，反倒是刚开门的10点到11点这段时间最为清静。想在人群涌入前从容逛遍这座铁艺玻璃大厅，就挑这个时间去。
 faq:
   - q: 圣米格尔市场具体在哪里？最近的地铁站是哪个？

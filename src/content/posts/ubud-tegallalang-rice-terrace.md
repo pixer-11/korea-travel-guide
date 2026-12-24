@@ -1,6 +1,6 @@
 ---
 title: "Tegallalang Rice Terrace: Ubud Travel Guide (4.4★)"
-description: "Tegallalang Rice Terrace sits on Jl. Raya Tegallalang, roughly a 20–30 minute drive north of central Ubud, and the best time to go is 8am–10am, its quietest window every day of the week. 4.4★ (55,725 reviews) — what visitors say, hours, and tips."
+description: Tegallalang Rice Terrace sits on Jl. Raya Tegallalang, roughly a 20–30 minute drive north of central Ubud, and the best time to go is 8am–10am, its quietest window every day of the week. 4.4★ (55,725 reviews). What visitors say, hours, and tips.
 country: "Indonesia"
 region: "Ubud"
 category: "attraction"

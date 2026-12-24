@@ -1,9 +1,6 @@
 ---
 title: 'Chiayi Cheng Huang Temple: Travel Guide (4.7★)'
-description: >-
-  Chiayi Cheng Huang Temple, a nationally recognized historic shrine on Wufeng
-  North Road in Chiayi City's East District, is open daily from 7am to 9pm and
-  free to enter. 4.7★ (2,959 reviews) — what visitors say, hours, and tips.
+description: Chiayi Cheng Huang Temple, a nationally recognized historic shrine on Wufeng North Road in Chiayi City's East District, is open daily from 7am to 9pm and free to enter. 4.7★ (2,959 reviews). What visitors say, hours, and tips.
 country: Taiwan
 region: Chiayi
 category: attraction

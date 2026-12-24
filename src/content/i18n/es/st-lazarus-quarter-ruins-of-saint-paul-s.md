@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: st-lazarus-quarter-ruins-of-saint-paul-s
-srcHash: '7a925f7dafe1'
+srcHash: '378ab9db6530'
 title: 'Ruinas de San Pablo: guía de viaje del Barrio de San Lázaro'
 description: En lo alto de una amplia escalinata de granito de la Calçada de São Paulo, en el casco antiguo de Macao, se alzan las Ruinas de San Pablo, a pocos minutos a pie del Barrio de San Lázaro. Con una valoración de 4.4★ (26,771 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y consejos prácticos.
 quickAnswer: Las Ruinas de San Pablo (Ruínas de São Paulo) coronan una amplia escalinata de granito en la Calçada de São Paulo. Se encuentran en el casco antiguo de Macao, a pocos minutos a pie del Barrio de San Lázaro. La fachada se levanta en una plaza abierta, y tras ella están la cripta y el museo de arte sacro, cuyo horario oficial es de 9:00 AM a 6:00 PM todos los días. Lo mejor es ir a primera hora de la mañana, antes de que suban los grupos organizados desde la Plaza del Senado.

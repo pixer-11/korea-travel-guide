@@ -1,6 +1,6 @@
 ---
 title: 'Vagabond: Jakarta Travel Guide'
-description: 'Vagabond in Jakarta, Indonesia — a new/trending spot: what it is, where it is, and how to visit.'
+description: Vagabond is a rooftop-adjacent cocktail bar on the 25th floor of Multivision Tower in Kuningan, South Jakarta, currently one of the city's buzziest after-dark spots for creative mixology and curated music.
 country: Indonesia
 region: Jakarta
 category: trendy
@@ -14,7 +14,7 @@ gallery: []
 tags:
   - jakarta
   - new & trending
-quickAnswer: Vagabond is a rooftop-adjacent cocktail bar on the 25th floor of Multivision Tower in Kuningan, South Jakarta, currently one of the city's buzziest after-dark spots for creative mixology and curated music. Go on a weeknight if you want to actually talk to your date, or embrace the crowd on Friday/Saturday when it hits full stride. Book ahead — this is not a walk-in kind of place right now.
+quickAnswer: Vagabond is a rooftop-adjacent cocktail bar on the 25th floor of Multivision Tower in Kuningan, South Jakarta, currently one of the city's buzziest after-dark spots for creative mixology and curated music. Go on a weeknight if you want to actually talk to your date, or embrace the crowd on Friday/Saturday when it hits full stride. Book ahead. This is not a walk-in kind of place right now.
 faq:
   - q: Where exactly is Vagabond located?
     a: On the 25th floor of Multivision Tower in Kuningan, South Jakarta — a business district easily reached by Transjakarta busway or ride-hail apps like Grab and Gojek.
@@ -25,7 +25,7 @@ faq:
   - q: What should I wear?
     a: Smart-casual to elevated smart-casual. Kuningan's glass-tower bar scene tends to have an implicit dress expectation even without a strict formal door policy.
   - q: Are there other bars nearby if I want to make a night of it?
-    a: Yes — Kuningan and neighboring SCBD have a dense concentration of bars and restaurants, so Vagabond pairs easily with dinner or other stops in the same district.
+    a: Yes, Kuningan and neighboring SCBD have a dense concentration of bars and restaurants, so Vagabond pairs easily with dinner or other stops in the same district.
 aiGenerated: true
 draft: true
 ---

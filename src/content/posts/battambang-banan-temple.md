@@ -1,10 +1,6 @@
 ---
 title: 'Banan Temple: Battambang Travel Guide (4.7★)'
-description: >-
-  Banan Temple, a hilltop Angkor-era ruin about 25km south of Battambang town,
-  is open daily from 6am to 6pm and stays refreshingly under-the-radar compared
-  to Angkor's big sites. 4.7★ (173 reviews) — what visitors say, hours, and
-  tips.
+description: Banan Temple, a hilltop Angkor-era ruin about 25km south of Battambang town, is open daily from 6am to 6pm and stays refreshingly under-the-radar compared to Angkor's big sites. 4.7★ (173 reviews). What visitors say, hours, and tips.
 country: Cambodia
 region: Battambang
 category: attraction
@@ -57,25 +53,15 @@ quickAnswer: >-
   easiest way to reach it.
 faq:
   - q: How do I get to Banan Temple from Battambang?
-    a: >-
-      Hire a tuk-tuk in Battambang town for around 45 minutes each way; most
-      drivers offer a half-day rate that includes waiting time and a stop at
-      Phnom Sampov.
+    a: Hire a tuk-tuk in Battambang town for around 45 minutes each way; most drivers offer a half-day rate that includes waiting time and a stop at Phnom Sampov.
   - q: How many steps are there to climb?
-    a: >-
-      358 stone steps lead up the hillside to the towers, with no shade for most
-      of the climb, so pace yourself and bring water.
+    a: 358 stone steps lead up the hillside to the towers, with no shade for most of the climb, so pace yourself and bring water.
   - q: What are the opening hours?
-    a: 'Banan Temple is open daily from 6am to 6pm, including weekends.'
+    a: Banan Temple is open daily from 6am to 6pm, including weekends.
   - q: When is the best time to visit to avoid heat and crowds?
-    a: >-
-      Go early morning (by 7-8am) or about two hours before closing in the late
-      afternoon; midday between 11am and 2pm is the hottest, least comfortable
-      window.
+    a: Go early morning (by 7-8am) or about two hours before closing in the late afternoon; midday between 11am and 2pm is the hottest, least comfortable window.
   - q: Is Banan Temple worth combining with other stops?
-    a: >-
-      Yes — it's commonly paired with the Phnom Sampov caves and killing caves
-      on the same half-day trip from Battambang.
+    a: Yes, it's commonly paired with the Phnom Sampov caves and killing caves on the same half-day trip from Battambang.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-27'

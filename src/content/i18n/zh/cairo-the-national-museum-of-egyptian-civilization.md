@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: cairo-the-national-museum-of-egyptian-civilization
-srcHash: '786c58da76db'
+srcHash: 'a9f9d3635441'
 title: 埃及文明国家博物馆：开罗旅行指南
 description: 埃及文明国家博物馆坐落在老开罗的福斯塔特，就在艾因西拉湖（Ain el-Sira）畔。评分4.7★（30,801条评价）。本文汇总游客评价、开放时间和参观建议。
 quickAnswer: 埃及文明国家博物馆坐落在老开罗的福斯塔特，就在艾因西拉湖（Ain el-Sira）畔。皇家木乃伊馆就设在这里。主展厅则带你从史前一路走到近现代，看遍埃及历史。参观建议预留2–3小时，而且最好早点到。工作日上午9点至10点、周末上午9点至11点通常人最少，周末下午1点至3点最好避开。

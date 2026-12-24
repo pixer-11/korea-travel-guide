@@ -1,8 +1,6 @@
 ---
 title: 'Jakarta Old Town: Travel Guide (4.1★)'
-description: >-
-  Jakarta Old Town sits on Jalan Kali Besar Timur in Pinangsia, Taman Sari, West
-  Jakarta. 4.1★ (184 reviews) — what visitors say, hours, and tips.
+description: Jakarta Old Town sits on Jalan Kali Besar Timur in Pinangsia, Taman Sari, West Jakarta. 4.1★ (184 reviews). What visitors say, hours, and tips.
 country: Indonesia
 region: Jakarta
 category: hidden-gem

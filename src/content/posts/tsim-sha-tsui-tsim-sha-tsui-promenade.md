@@ -1,10 +1,6 @@
 ---
 title: 'Tsim Sha Tsui Promenade: Travel Guide (4.5★)'
-description: >-
-  The Tsim Sha Tsui Promenade is the waterfront path along Victoria Harbour,
-  facing the Hong Kong Island skyline — free, open 24 hours, and calmest in the
-  early morning before the tour buses arrive. 4.5★ (125 reviews) — what visitors
-  say, hours, and tips.
+description: The Tsim Sha Tsui Promenade is the waterfront path along Victoria Harbour, facing the Hong Kong Island skyline — free, open 24 hours, and calmest in the early morning before the tour buses arrive. 4.5★ (125 reviews). What visitors say, hours, and tips.
 country: Hong Kong
 region: Tsim Sha Tsui
 category: hidden-gem

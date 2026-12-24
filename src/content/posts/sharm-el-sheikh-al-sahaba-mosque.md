@@ -1,6 +1,6 @@
 ---
 title: "Al-Sahaba Mosque: Sharm El Sheikh Travel Guide (4.8★)"
-description: "Al-Sahaba Mosque stands beside the Old Market in Sharm El Sheikh's Sharm El Maya district, and its pale stone domes and twin minarets are the main landmark of Old Sharm. 4.8★ (4,634 reviews) — what visitors say, hours, and tips."
+description: Al-Sahaba Mosque stands beside the Old Market in Sharm El Sheikh's Sharm El Maya district, and its pale stone domes and twin minarets are the main landmark of Old Sharm. 4.8★ (4,634 reviews). What visitors say, hours, and tips.
 country: "Egypt"
 region: "Sharm El Sheikh"
 category: "hidden-gem"

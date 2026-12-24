@@ -1,6 +1,6 @@
 ---
 title: 'AUFGLET: Taipei Travel Guide'
-description: 'AUFGLET in Taipei, Taiwan — a new/trending spot: what it is, where it is, and how to visit.'
+description: AUFGLET is the Seoul dessert-café brand's first overseas outpost, tucked into a ground-floor space in Taipei's Da'an district.
 country: Taiwan
 region: Taipei
 category: trendy

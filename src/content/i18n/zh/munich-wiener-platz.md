@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: munich-wiener-platz
-srcHash: 'c44b90d4332c'
+srcHash: '53847da893e0'
 title: 慕尼黑维也纳广场（Wiener Platz）旅行指南（4.6★）
 description: 维也纳广场是慕尼黑伊萨尔河东岸海德豪森区的一座小巧集市广场，评分4.6★（2,771条评价）。本文汇总游客评价、开放时间和实用贴士。
 quickAnswer: 维也纳广场（Wiener Platz）是一座小巧的集市广场，位于慕尼黑伊萨尔河东岸的海德豪森区（Haidhausen）。广场上的摊位全年营业，喷泉和隔壁的夏季啤酒花园也颇有名气。可乘15路或25路有轨电车到维也纳广场站，也可以在马克斯-韦伯广场（Max-Weber-Platz）地铁站（U4/U5）下车，步行几分钟即到。建议留出1小时左右；天气暖和的傍晚，不妨多待一会儿。

@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: vancouver-bloedel-conservatory
-srcHash: '4cb140c2741d'
+srcHash: '6db5396def60'
 title: '블로델 온실(Bloedel Conservatory): 밴쿠버 여행 가이드 (4.6★)'
 description: 블로델 온실은 밴쿠버 캠비 스트리트(Cambie Street)에 있는 퀸 엘리자베스 공원 꼭대기에 자리하고 있습니다. 평점 4.6★(리뷰 8,998개)를 받은 이곳의 방문객 후기와 운영 시간, 관람 팁을 정리했습니다.
 quickAnswer: 블로델 온실은 밴쿠버 캠비 스트리트(Cambie Street)에 있는 퀸 엘리자베스 공원(Queen Elizabeth Park) 정상에 자리하고 있습니다. 돔 지붕 안에서는 200마리가 넘는 이국적인 새들이 자유롭게 날아다니고, 500종이 넘는 식물이 자랍니다. 현재 운영 시간은 오전 10시부터 오후 4시까지입니다. 평일 오전 10시~오후 1시가 가장 한산하니 주말 오후 12시~4시는 피하시는 것이 좋습니다.

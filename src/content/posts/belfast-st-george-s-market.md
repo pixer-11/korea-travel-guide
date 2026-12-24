@@ -1,9 +1,6 @@
 ---
 title: 'St George''s Market: Belfast Travel Guide (4.6★)'
-description: >-
-  St George's Market sits on East Bridge Street in Belfast city centre, a few
-  minutes' walk from Lanyon Place station. 4.6★ (14,122 reviews) — what visitors
-  say, hours, and tips.
+description: St George's Market sits on East Bridge Street in Belfast city centre, a few minutes' walk from Lanyon Place station. 4.6★ (14,122 reviews). What visitors say, hours, and tips.
 country: United Kingdom
 region: Belfast
 category: hidden-gem

@@ -65,13 +65,7 @@ place:
 tags:
   - jakarta
   - top attraction
-quickAnswer: >-
-  Taman Mini Indonesia Indah (TMII) is a sprawling culture park in East Jakarta
-  where all 34 Indonesian provinces are represented by full-scale traditional
-  houses, plus museums, gardens, a cable car and an IMAX-style theater. Budget
-  at least half a day — a full day if you want to ride the cable car and visit
-  two or three museums — and go on a weekday to avoid the crowds that pack the
-  park on weekends and public holidays.
+quickAnswer: Taman Mini Indonesia Indah (TMII) is a sprawling culture park in East Jakarta where all 34 Indonesian provinces are represented by full-scale traditional houses, plus museums, gardens, a cable car and an IMAX-style theater. Budget at least half a day (a full day if you want to ride the cable car and visit two or three museums) and go on a weekday to avoid the crowds that pack the park on weekends and public holidays.
 faq:
   - q: How do I get to Taman Mini Indonesia Indah without a car?
     a: >-

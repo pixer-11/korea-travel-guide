@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: york-museum-gardens
-srcHash: '53a9567d9004'
+srcHash: '833283d0e602'
 title: 约克博物馆花园旅行指南（4.7★）
 description: 约克博物馆花园位于博物馆街（Museum Street），夹在伦德尔桥与乌斯河之间，是一座免费开放的植物园，从约克火车站步行约10分钟即到。评分4.7★（9,388条评价），本文汇总游客评价、开放时间与游览建议。
 quickAnswer: 约克博物馆花园（Museum Gardens）是一座免费开放的植物园，位于博物馆街（Museum Street），夹在伦德尔桥（Lendal Bridge）与乌斯河（River Ouse）之间，从约克火车站步行约10分钟即到。园内有古罗马多角塔、圣玛丽修道院遗址和约克郡博物馆。花园每天上午9点至下午6点开放，只逛花园一小时足够；如果还要参观博物馆，就得多留些时间。

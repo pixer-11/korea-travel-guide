@@ -31,40 +31,18 @@ place:
 tags:
   - new taipei
   - top attraction
-quickAnswer: >-
-  Yangmingshan National Park sits just north of central Taipei, reachable by bus
-  in under an hour, and is best visited on a weekday morning when the sulfur
-  vents at Xiaoyoukeng are still wreathed in mist and the crowds haven't
-  arrived. Come for the dormant volcano crater at Qixing Mountain, the steaming
-  fumaroles, and (in season) hot springs and cherry blossoms — plan on a half or
-  full day. Weekends and the spring flower season pack the shuttle buses and
-  viewing platforms, so go early or midweek if you can.
+quickAnswer: Yangmingshan National Park sits just north of central Taipei, reachable by bus in under an hour, and is best visited on a weekday morning when the sulfur vents at Xiaoyoukeng are still wreathed in mist and the crowds haven't arrived. Come for the dormant volcano crater at Qixing Mountain, the steaming fumaroles, and (in season) hot springs and cherry blossoms. Plan on a half or full day. Weekends and the spring flower season pack the shuttle buses and viewing platforms, so go early or midweek if you can.
 faq:
   - q: How do I get to Yangmingshan without a car?
-    a: >-
-      Take the MRT Red Line to Jiantan or Shilin Station and transfer to bus S15
-      or 260 up into the park, or go via Xin Beitou Station if you're heading
-      for the hot springs area first.
+    a: Take the MRT Red Line to Jiantan or Shilin Station and transfer to bus S15 or 260 up into the park, or go via Xin Beitou Station if you're heading for the hot springs area first.
   - q: How long should I plan to spend there?
-    a: >-
-      A half day covers Xiaoyoukeng's fumaroles and a short walk; a full day
-      lets you add the Qixing Mountain summit hike (2-3 hours round trip) and a
-      hot spring soak in Beitou afterward.
+    a: A half day covers Xiaoyoukeng's fumaroles and a short walk; a full day lets you add the Qixing Mountain summit hike (2-3 hours round trip) and a hot spring soak in Beitou afterward.
   - q: When is the best time to visit to avoid crowds?
-    a: >-
-      Weekday mornings are calmest. Weekends and the March-April flower season
-      bring the heaviest crowds and full shuttle buses, so arrive early or pick
-      a weekday if possible.
+    a: Weekday mornings are calmest. Weekends and the March-April flower season bring the heaviest crowds and full shuttle buses, so arrive early or pick a weekday if possible.
   - q: Is there an entrance fee?
-    a: >-
-      The park itself is generally free to enter, though some individual hot
-      spring facilities and specific attractions charge their own admission —
-      check current prices locally before visiting.
+    a: The park itself is generally free to enter, though some individual hot spring facilities and specific attractions charge their own admission. Check current prices locally before visiting.
   - q: What else is nearby worth combining with the visit?
-    a: >-
-      Beitou's hot spring district sits just south of the park and is easily
-      combined with a hike, along with the Beitou Thermal Valley and hot spring
-      museum a short walk from Xin Beitou Station.
+    a: Beitou's hot spring district sits just south of the park and is easily combined with a hike, along with the Beitou Thermal Valley and hot spring museum a short walk from Xin Beitou Station.
 aiGenerated: true
 draft: false
 updatedDate: '2026-09-23'

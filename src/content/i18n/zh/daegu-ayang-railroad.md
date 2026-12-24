@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: daegu-ayang-railroad
-srcHash: '3201e91eb5d2'
+srcHash: '63fc157bee65'
 title: 峨洋铁路桥：大邱旅行指南（4.1★）
 description: 峨洋铁路桥（Ayang railroad）位于大邱东区 Jijeo-dong，原本是横跨琴湖江的铁路桥，如今已改成步行桥。评分4.1★（1,285条评价），游客口碑、开放时间和实用贴士都在这里。
 quickAnswer: 峨洋铁路桥（Ayang railroad）位于大邱东区 Jijeo-dong，原本是横跨琴湖江的铁路桥，如今已改成步行桥。不论工作日还是周末，早上7点到9点人最少；周末下午3点到晚上11点最拥挤，尽量避开。逛一趟大约需要30–60分钟，如果还想沿江边散步，就多留些时间。

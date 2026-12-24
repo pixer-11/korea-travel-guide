@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: hong-kong-ankoma
-srcHash: '9de0b08ea361'
+srcHash: '18b65ab8f13f'
 title: 'Ankôma: dónde comer en Hong Kong'
-description: 'Ankôma, en Hong Kong, es un local nuevo y de moda: en qué consiste, dónde está y cómo reservar.'
+description: Ankôma es un restaurante de menú degustación en Hong Kong dirigido por Frankie Wong, ganador del Premio Michelin al Joven Chef 2025, que ahora ofrece un nuevo menú de 10 tiempos donde la técnica francesa se cruza con ingredientes japoneses y la memoria cantonesa.
 quickAnswer: 'Ankôma es un restaurante de menú degustación en Hong Kong dirigido por Frankie Wong, ganador del Premio Michelin al Joven Chef 2025, que ahora ofrece un nuevo menú de 10 tiempos donde la técnica francesa se cruza con ingredientes japoneses y la memoria cantonesa. El plato estrella es una bola de pescado al curry reinventada con mero en lugar del habitual pescado procesado, y hay además un nuevo programa de postres a cargo de la chef pastelera Tina Lam. Conviene reservar con antelación: un chef recién galardonado por Michelin y un menú recién lanzado son la combinación perfecta para agotar mesas rápido, y Ankôma aún no tiene un historial largo de disponibilidad que consultar.'
 faq:
   - q: ¿Dónde está ubicado Ankôma?

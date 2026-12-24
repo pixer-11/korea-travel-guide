@@ -1,9 +1,9 @@
 ---
 lang: zh
 slug: cebu-twist-buckle
-srcHash: 'a398c7b02f23'
+srcHash: '7554bfaf8b5e'
 title: Twist & Buckle 宿务旅行指南
-description: Twist & Buckle 是菲律宾宿务近期的热门新店：它是什么、开在哪里、怎么去打卡，这里一次说清楚。
+description: Twist & Buckle 发源于马尼拉，是一家获得米其林指南认可的吉拿棒（churro）与暖心美食品牌，如今在宿务开出了第一家分店，就藏在一家 SM Supermalls 商场里。
 quickAnswer: Twist & Buckle 发源于马尼拉，是一家获得米其林指南认可的吉拿棒（churro）与暖心美食品牌，如今在宿务开出了第一家分店，就藏在一家 SM Supermalls 商场里。这里主打手工现挤吉拿棒和分量十足的暖心菜品，完全不同于一般商场美食广场的水准，开业至今已经成为全城热议的话题。不过出发前最好先确认具体是哪家 SM 分店、营业时间以及是否接受预订，毕竟新店开业头几个月，这些细节都可能随时调整。
 faq:
   - q: Twist & Buckle 在宿务的具体位置在哪里？

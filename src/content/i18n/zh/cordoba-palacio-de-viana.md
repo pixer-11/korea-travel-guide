@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: cordoba-palacio-de-viana
-srcHash: '833b4ff3fa6b'
+srcHash: '75e9d99ed525'
 title: 科尔多瓦维亚纳宫（Palacio de Viana）游览指南（4.5★）
 description: 维亚纳宫是一座文艺复兴风格的宫殿，坐落在科尔多瓦大清真寺以北圣玛丽娜区的唐戈梅广场上，以十二座庭院和一座规整花园闻名。评分4.5★（15,203条评价），本文汇总游客评价、开放时间和游览建议。
 quickAnswer: 维亚纳宫（Palacio de Viana）位于科尔多瓦大清真寺（Mezquita）以北的圣玛丽娜区（Santa Marina），就在唐戈梅广场（Plaza de Don Gome）上。这座文艺复兴风格的宫殿以十二座庭院和一座规整花园闻名。建议预留1.5–2小时。工作日10:00–11:00游客最少；周末尽量避开11:00–15:00这段时间。宫殿周一闭馆，周日目前15:00就关门。

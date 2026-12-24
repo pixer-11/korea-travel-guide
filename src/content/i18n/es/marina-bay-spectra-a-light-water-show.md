@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: marina-bay-spectra-a-light-water-show
-srcHash: '1ac9cda5d205'
+srcHash: 'e0e390738980'
 title: 'Spectra - A Light & Water Show: guía de viaje de Marina Bay'
 description: Frente al Marina Bay Sands, en la Event Plaza, se representa Spectra - A Light & Water Show. Con 4.7★ (6,167 reseñas), reunimos aquí opiniones de visitantes, horarios y consejos.
 quickAnswer: Spectra - A Light & Water Show se representa en la Event Plaza, situada frente al Marina Bay Sands. Por ahora hay funciones todas las noches a las 8 p. m. y a las 9 p. m., y los viernes y sábados se añade una tercera a las 10 p. m. Cada una dura unos 15 minutos. Para llegar, tome el MRT hasta Bayfront (líneas Circle y Downtown), cruce The Shoppes hasta las gradas junto al agua y, si quiere sentarse en primera fila, llegue con 20–30 minutos de antelación.

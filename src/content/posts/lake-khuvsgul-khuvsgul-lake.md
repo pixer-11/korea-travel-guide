@@ -1,6 +1,6 @@
 ---
 title: 'Khuvsgul Lake: Lake Khuvsgul Travel Guide (4.8★)'
-description: Khuvsgul Lake is in Khövsgöl province in far northern Mongolia, and the usual way in is through Khatgal, a village at its southern tip about 100km from the provincial capital Mörön. 4.8★ (280 reviews) — what visitors say, hours, and tips.
+description: Khuvsgul Lake is in Khövsgöl province in far northern Mongolia, and the usual way in is through Khatgal, a village at its southern tip about 100km from the provincial capital Mörön. 4.8★ (280 reviews). What visitors say, hours, and tips.
 country: Mongolia
 region: Lake Khuvsgul
 category: attraction

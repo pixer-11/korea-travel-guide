@@ -1,9 +1,9 @@
 ---
 lang: ja
 slug: phnom-penh-iza-rosewood-phnom-penh
-srcHash: 'daf81d3246ff'
+srcHash: 'd1aa02d8dc2d'
 title: Iza(ローズウッド・プノンペン):どこで食べるか
-description: カンボジア・プノンペンで今注目のIza(ローズウッド・プノンペン)について、どんな店で、どこにあり、どう訪れればよいかをご紹介します。
+description: Izaは、モニボン大通り(Monivong Boulevard)沿いにそびえるヴァタナック・キャピタル・タワー(Vattanac Capital Tower)の高層階、ローズウッド・プノンペン内にある日本料理のファインダイニングです。
 quickAnswer: Izaは、モニボン大通り(Monivong Boulevard)沿いにそびえるヴァタナック・キャピタル・タワー(Vattanac Capital Tower)の高層階、ローズウッド・プノンペン内にある日本料理のファインダイニングです。確かな技術を持つシェフを軸に据えた店で、気軽に立ち寄れる場所というより、首都を代表する高級店のひとつに数えられる存在になっています。予約はホテルを通じて事前に行い、ローズウッド系列のファインダイニングは季節によって営業時間や席の状況が変わるため、訪れる前に最新情報を確認してください。
 faq:
   - q: Izaの予約はどうすればよいですか?

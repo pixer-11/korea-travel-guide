@@ -1,10 +1,6 @@
 ---
 title: 'Portico of Octavia: Rome Travel Guide (4.7★)'
-description: >-
-  The Portico of Octavia stands at the entrance to Rome's Jewish Ghetto on Via
-  del Portico d'Ottavia, a short walk from Largo di Torre Argentina and the
-  Theatre of Marcellus. 4.7★ (2,903 reviews) — what visitors say, hours, and
-  tips.
+description: The Portico of Octavia stands at the entrance to Rome's Jewish Ghetto on Via del Portico d'Ottavia, a short walk from Largo di Torre Argentina and the Theatre of Marcellus. 4.7★ (2,903 reviews). What visitors say, hours, and tips.
 country: Italy
 region: Rome
 category: hidden-gem

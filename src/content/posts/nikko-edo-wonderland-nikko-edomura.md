@@ -1,9 +1,6 @@
 ---
 title: 'Edo Wonderland Nikko Edomura: Travel Guide (4.3★)'
-description: >-
-  Edo Wonderland Nikko Edomura is an Edo-period theme park in Karakura, Nikko, a
-  short hop from Kinugawa Onsen. 4.3★ (6,877 reviews) — what visitors say,
-  hours, and tips.
+description: Edo Wonderland Nikko Edomura is an Edo-period theme park in Karakura, Nikko, a short hop from Kinugawa Onsen. 4.3★ (6,877 reviews). What visitors say, hours, and tips.
 country: Japan
 region: Nikko
 category: hidden-gem

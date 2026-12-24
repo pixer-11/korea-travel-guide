@@ -1,10 +1,6 @@
 ---
 title: 'Tamaudun: Okinawa Travel Guide (4.1★)'
-description: >-
-  Tamaudun is the royal mausoleum of the Second Shō Dynasty in Shuri, Naha, a
-  short walk west of Shuri Castle and about 15 minutes on foot from Shuri
-  Station on the Yui Rail monorail. 4.1★ (1,677 reviews) — what visitors say,
-  hours, and tips.
+description: Tamaudun is the royal mausoleum of the Second Shō Dynasty in Shuri, Naha, a short walk west of Shuri Castle and about 15 minutes on foot from Shuri Station on the Yui Rail monorail. 4.1★ (1,677 reviews). What visitors say, hours, and tips.
 country: Japan
 region: Okinawa
 category: hidden-gem

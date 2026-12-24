@@ -1,6 +1,6 @@
 ---
 title: "Gran Cenote: Tulum Travel Guide (4.3★)"
-description: "Gran Cenote sits about 4 km west of Tulum town on the Tulum–Cobá highway. 4.3★ (8,298 reviews) — what visitors say, hours, and tips."
+description: Gran Cenote sits about 4 km west of Tulum town on the Tulum–Cobá highway. 4.3★ (8,298 reviews). What visitors say, hours, and tips.
 country: "Mexico"
 region: "Tulum"
 category: "hidden-gem"

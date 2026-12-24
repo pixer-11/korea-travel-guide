@@ -1,9 +1,6 @@
 ---
 title: 'Chilehaus: Hamburg Travel Guide (4.6★)'
-description: >-
-  Chilehaus is a 1920s brick office block in Hamburg's Kontorhausviertel
-  (Altstadt), a short walk from Meßberg U-Bahn station on the U1. 4.6★ (4,043
-  reviews) — what visitors say, hours, and tips.
+description: Chilehaus is a 1920s brick office block in Hamburg's Kontorhausviertel (Altstadt), a short walk from Meßberg U-Bahn station on the U1. 4.6★ (4,043 reviews). What visitors say, hours, and tips.
 country: Germany
 region: Hamburg
 category: hidden-gem

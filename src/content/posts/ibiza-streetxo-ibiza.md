@@ -53,32 +53,15 @@ quickAnswer: >-
   details for a new seasonal opening can shift.
 faq:
   - q: Where exactly is StreetXO Ibiza located?
-    a: >-
-      It's housed inside The Unexpected Ibiza Hotel. Confirm the exact address
-      and any entrance details when you book, since hotel-based restaurants
-      sometimes have a separate entrance from the main hotel lobby.
+    a: It's housed inside The Unexpected Ibiza Hotel. Confirm the exact address and any entrance details when you book, since hotel-based restaurants sometimes have a separate entrance from the main hotel lobby.
   - q: Do I need a reservation?
-    a: >-
-      Yes — given chef Dabiz Muñoz's profile (DiverXO, World's 50 Best), tables
-      are likely to book up quickly during summer. Reserve as early as possible
-      through the hotel's official booking channels.
+    a: Yes, given chef Dabiz Muñoz's profile (DiverXO, World's 50 Best), tables are likely to book up quickly during summer. Reserve as early as possible through the hotel's official booking channels.
   - q: What kind of food does StreetXO serve?
-    a: >-
-      It's a high-end take on global street food, fusing influences from Asian,
-      Latin American, and Mediterranean cuisines with fine-dining technique,
-      served around a central bar and open kitchen. Exact dishes and prices
-      weren't confirmed at the time of writing, so check current offerings
-      directly.
+    a: It's a high-end take on global street food, fusing influences from Asian, Latin American, and Mediterranean cuisines with fine-dining technique, served around a central bar and open kitchen. Exact dishes and prices weren't confirmed at the time of writing, so check current offerings directly.
   - q: When is it open?
-    a: >-
-      It's positioned as a summer concept tied to Ibiza's high season (roughly
-      May–October). Specific opening hours and days should be confirmed with the
-      hotel close to your travel dates, since this is a newly launched venue.
+    a: It's positioned as a summer concept tied to Ibiza's high season (roughly May–October). Specific opening hours and days should be confirmed with the hotel close to your travel dates, since this is a newly launched venue.
   - q: How do I get there at night?
-    a: >-
-      Pre-book a taxi or car service rather than hailing one on the spot —
-      Ibiza's taxi availability tightens considerably during peak summer
-      evenings, particularly around dinner and club hours.
+    a: Pre-book a taxi or car service rather than hailing one on the spot — Ibiza's taxi availability tightens considerably during peak summer evenings, particularly around dinner and club hours.
 aiGenerated: true
 updatedDate: '2026-12-07'
 draft: true

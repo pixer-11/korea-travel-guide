@@ -1,6 +1,6 @@
 ---
 title: 'Calcifer: Paris Travel Guide'
-description: 'Calcifer in Paris, France — a new/trending spot: what it is, where it is, and how to visit.'
+description: Calcifer is the ember-cooking restaurant that's taken over the old Istr space in Paris's 3rd arrondissement, part of the city's 2026 "braise" wave of live-fire dining.
 country: France
 region: Paris
 category: trendy

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: sukhothai-ramkhamhaeng-national-park
-srcHash: '0084cfadece3'
+srcHash: 'f943d878cc37'
 title: 'Parque Nacional Ramkhamhaeng: guía de viaje de Sukhothai (4.7★)'
 description: 'El Parque Nacional Ramkhamhaeng se encuentra en la cordillera de Khao Luang, unos 25-30 km al oeste del casco histórico de Sukhothai, y sigue siendo lo bastante tranquilo como para considerarse una excursión de un día poco conocida. 4.7★ (1.476 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Parque Nacional Ramkhamhaeng se encuentra en la cordillera de Khao Luang, unos 25-30 km al oeste del casco histórico de Sukhothai, y sigue siendo lo bastante tranquilo como para considerarse una excursión de un día poco conocida. Las puertas abren a las 7:00 los días de semana y a las 6:00 los fines de semana, pero todo cierra a las 14:00, así que se trata de una salida matinal, no de una tarde entera. Conviene llevar vehículo propio o contratar un conductor, ya que no hay transporte público que suba por la carretera de montaña.

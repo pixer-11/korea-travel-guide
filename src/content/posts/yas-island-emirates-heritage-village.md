@@ -1,6 +1,6 @@
 ---
 title: 'Emirates Heritage Village: Abu Dhabi Travel Guide (4.3★)'
-description: Emirates Heritage Village sits on the Breakwater beside Marina Mall on the Abu Dhabi Corniche. 4.3★ (12,689 reviews) — what visitors say, hours, and tips.
+description: Emirates Heritage Village sits on the Breakwater beside Marina Mall on the Abu Dhabi Corniche. 4.3★ (12,689 reviews). What visitors say, hours, and tips.
 country: "United Arab Emirates"
 region: Abu Dhabi
 category: "hidden-gem"

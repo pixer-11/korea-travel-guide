@@ -11,7 +11,7 @@ eventEndDate: '2026-09-10'
 tags:
   - tokyo
   - event
-quickAnswer: 'Tyler, the Creator brings Chromakopia: The World Tour to Tokyo''s Ariake Arena on September 9–10, 2026, his first Japan shows in eight years. Doors and set times haven''t been officially published yet, so confirm dates, ticket tiers, and gate times on Tyler''s official tour site or the Ariake Arena listing before booking flights or hotels. Expect the venue to be busy both nights — plan transit and dinner around Ariake''s limited food options.'
+quickAnswer: 'Tyler, the Creator brings Chromakopia: The World Tour to Tokyo''s Ariake Arena on September 9–10, 2026, his first Japan shows in eight years. Doors and set times haven''t been officially published yet, so confirm dates, ticket tiers, and gate times on Tyler''s official tour site or the Ariake Arena listing before booking flights or hotels. Expect the venue to be busy both nights. Plan transit and dinner around Ariake''s limited food options.'
 faq:
   - q: What are the confirmed dates for Tyler, the Creator in Tokyo?
     a: September 9 and 10, 2026, at Ariake Arena — but always double-check the official tour site or venue listing closer to the date, since arena tour schedules can shift.

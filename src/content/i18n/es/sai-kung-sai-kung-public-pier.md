@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: sai-kung-sai-kung-public-pier
-srcHash: '672fbd48da59'
+srcHash: 'aa0bbebbb796'
 title: 'Muelle Público de Sai Kung: guía de viaje (4.2★)'
 description: En el Muelle Público de Sai Kung, corazón del frente marítimo de la localidad, sampanes y lanchas rápidas llevan a los visitantes a islas y playas cercanas, mientras los viveros de marisco vivo se alinean a lo largo del paseo. Con 4.2★ (9,519 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y consejos prácticos.
 quickAnswer: El Muelle Público de Sai Kung (Sai Kung Public Pier) es el centro neurálgico del frente marítimo de Sai Kung. Desde aquí, los sampanes y las lanchas rápidas trasladan a los visitantes a islas y playas cercanas, y a lo largo del paseo se suceden los viveros de marisco vivo. Aunque permanece abierto a todas horas, conviene ir a media mañana en un día laborable, antes de que las embarcaciones se llenen con el gentío del fin de semana. Calcule entre 15 y 30 minutos para recorrer el muelle, a lo que habrá que sumar la duración de la excursión en barco o de la cena de marisco.

@@ -51,31 +51,15 @@ quickAnswer: >-
   Hajar Mountains.
 faq:
   - q: How do I get to Dhayah Fort without a car?
-    a: >-
-      There's no public transit directly to the fort, so a rental car, taxi, or
-      organized RAK day tour is the practical way to reach it — it's about 30-40
-      km north of Ras Al Khaimah city near Ar Rams.
+    a: There's no public transit directly to the fort, so a rental car, taxi, or organized RAK day tour is the practical way to reach it. It's about 30-40 km north of Ras Al Khaimah city near Ar Rams.
   - q: Is there an entry fee for Dhayah Fort?
-    a: >-
-      The site is generally open access with no formal ticket booth, though it's
-      worth confirming current arrangements locally since site management
-      occasionally changes.
+    a: The site is generally open access with no formal ticket booth, though it's worth confirming current arrangements locally since site management occasionally changes.
   - q: How long does a visit take?
-    a: >-
-      Plan for 30-45 minutes total: about 10-15 minutes to climb the stone
-      staircase, 15-20 minutes at the summit for the view, and a similar time
-      back down.
+    a: 'Plan for 30-45 minutes total: about 10-15 minutes to climb the stone staircase, 15-20 minutes at the summit for the view, and a similar time back down.'
   - q: What's the best time of day and year to visit?
-    a: >-
-      Late afternoon, roughly an hour or two before sunset, is ideal for cooler
-      temperatures and good light. Winter (November-March) is the most
-      comfortable season; avoid summer midday visits due to sun exposure on the
-      open staircase.
+    a: Late afternoon, roughly an hour or two before sunset, is ideal for cooler temperatures and good light. Winter (November-March) is the most comfortable season; avoid summer midday visits due to sun exposure on the open staircase.
   - q: What should I wear or bring?
-    a: >-
-      Closed, grippy shoes are essential for the uneven stone steps, and bring
-      your own water since there's no shade or vendors along the path or at the
-      top.
+    a: Closed, grippy shoes are essential for the uneven stone steps, and bring your own water since there's no shade or vendors along the path or at the top.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-07'

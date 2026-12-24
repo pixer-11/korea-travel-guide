@@ -1,6 +1,6 @@
 ---
 title: "Bloedel Conservatory: Vancouver Travel Guide (4.6★)"
-description: "Bloedel Conservatory sits at the top of Queen Elizabeth Park in Vancouver, on Cambie Street. 4.6★ (8,998 reviews) — what visitors say, hours, and tips."
+description: Bloedel Conservatory sits at the top of Queen Elizabeth Park in Vancouver, on Cambie Street. 4.6★ (8,998 reviews). What visitors say, hours, and tips.
 country: "Canada"
 region: "Vancouver"
 category: "attraction"

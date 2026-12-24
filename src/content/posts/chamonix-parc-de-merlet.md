@@ -1,6 +1,6 @@
 ---
 title: 'Parc de Merlet: Chamonix Travel Guide (4.6★)'
-description: Parc de Merlet is a hillside animal park and hiking reserve above Les Houches, on the Chamonix valley's south side, open Tuesday to Sunday from 10am to 6pm (closed Mondays). 4.6★ (4,101 reviews) — what visitors say, hours, and tips.
+description: Parc de Merlet is a hillside animal park and hiking reserve above Les Houches, on the Chamonix valley's south side, open Tuesday to Sunday from 10am to 6pm (closed Mondays). 4.6★ (4,101 reviews). What visitors say, hours, and tips.
 country: France
 region: Chamonix
 category: attraction

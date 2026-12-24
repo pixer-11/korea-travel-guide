@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kampong-glam-haji-lane
-srcHash: '2fd9a6ec4d90'
+srcHash: 'd77a10573574'
 title: 'Haji Lane: guía de viaje de Kampong Glam (4.6★)'
 description: 'En Kampong Glam (Singapur), a poca distancia a pie de la estación de MRT de Bugis y a una manzana de la Mezquita del Sultán, se encuentra Haji Lane, un estrecho callejón de casas-tienda de dos plantas cubiertas de murales. Valoración de 4.6★ (626 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En Kampong Glam (Singapur), a poca distancia a pie de la estación de MRT de Bugis y a una manzana de la Mezquita del Sultán, se encuentra Haji Lane, un estrecho callejón de casas-tienda de dos plantas cubiertas de murales. Aunque la calle está abierta las 24 horas, conviene llegar a media mañana para recorrer las tiendas y hacer fotos, y regresar de noche para tomar algo en los bares. Basta una hora para verla; si además quiere conocer Arab Street, Bussorah Street y la mezquita, resérvele media jornada.

@@ -1,10 +1,6 @@
 ---
 title: 'Larco Museum: Lima Travel Guide (4.8★)'
-description: >-
-  The Larco Museum (Museo Larco) is in Pueblo Libre, Lima. It is an 18th-century
-  mansion holding one of Peru's best-known private collections of pre-Columbian
-  art, including its famous gallery of erotic ceramics. 4.8★ (18,055 reviews) —
-  what visitors say, hours, and tips.
+description: The Larco Museum (Museo Larco) is in Pueblo Libre, Lima. It is an 18th-century mansion holding one of Peru's best-known private collections of pre-Columbian art, including its famous gallery of erotic ceramics. 4.8★ (18,055 reviews). What visitors say, hours, and tips.
 country: Peru
 region: Lima
 category: attraction

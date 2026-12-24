@@ -1,9 +1,6 @@
 ---
 title: 'Siyob Bozori: Samarkand Travel Guide (4.5★)'
-description: >-
-  Siyob Bozori sprawls right behind the Bibi-Khanym Mosque in Samarkand, open
-  Tuesday to Sunday from 7am to 7pm (closed Mondays). 4.5★ (4,611 reviews) —
-  what visitors say, hours, and tips.
+description: Siyob Bozori sprawls right behind the Bibi-Khanym Mosque in Samarkand, open Tuesday to Sunday from 7am to 7pm (closed Mondays). 4.5★ (4,611 reviews). What visitors say, hours, and tips.
 country: Uzbekistan
 region: Samarkand
 category: hidden-gem

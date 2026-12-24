@@ -1,9 +1,6 @@
 ---
 title: 'Wat Bo: Siem Reap Travel Guide (4.5★)'
-description: >-
-  Wat Bo is a working Buddhist temple in the Wat Bo neighbourhood of Siem Reap,
-  a short walk or tuk-tuk ride east of the river and Pub Street area. 4.5★
-  (1,116 reviews) — what visitors say, hours, and tips.
+description: Wat Bo is a working Buddhist temple in the Wat Bo neighbourhood of Siem Reap, a short walk or tuk-tuk ride east of the river and Pub Street area. 4.5★ (1,116 reviews). What visitors say, hours, and tips.
 country: Cambodia
 region: Siem Reap
 category: hidden-gem
@@ -48,27 +45,15 @@ quickAnswer: >-
   monastery, not a museum.
 faq:
   - q: How much does it cost to visit Wat Bo?
-    a: >-
-      There's no official entry ticket. A small voluntary donation toward the
-      temple's upkeep is the norm, usually left in a box near the entrance.
+    a: There's no official entry ticket. A small voluntary donation toward the temple's upkeep is the norm, usually left in a box near the entrance.
   - q: How do I get to Wat Bo from central Siem Reap?
-    a: >-
-      It's on Street 22 in the Wat Bo neighbourhood, about a 15–20 minute walk
-      or a short, inexpensive tuk-tuk ride from Pub Street and the Old Market.
+    a: It's on Street 22 in the Wat Bo neighbourhood, about a 15–20 minute walk or a short, inexpensive tuk-tuk ride from Pub Street and the Old Market.
   - q: How long should I spend at Wat Bo?
-    a: >-
-      Most visitors need 30–45 minutes to see the murals in the ordination hall
-      and walk the grounds.
+    a: Most visitors need 30–45 minutes to see the murals in the ordination hall and walk the grounds.
   - q: When is the best time to visit?
-    a: >-
-      Early morning (around 7–9am) or late afternoon after 4pm, when the light
-      is softer and the heat has eased. It stays quiet most of the day since
-      it's off the main Angkor tourist circuit.
+    a: Early morning (around 7–9am) or late afternoon after 4pm, when the light is softer and the heat has eased. It stays quiet most of the day since it's off the main Angkor tourist circuit.
   - q: What should I wear or know before entering?
-    a: >-
-      Dress modestly with shoulders and knees covered, remove your shoes before
-      entering the vihara, and keep noise down — it's an active monastery, not a
-      tourist site.
+    a: Dress modestly with shoulders and knees covered, remove your shoes before entering the vihara, and keep noise down. It's an active monastery, not a tourist site.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-25'

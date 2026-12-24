@@ -1,9 +1,9 @@
 ---
 lang: zh
 slug: jakarta-li-lian
-srcHash: 'e15f87e3f302'
+srcHash: '3c6913eaffd9'
 title: 雅加达觅食：Li Lian 餐厅
-description: 印度尼西亚雅加达新晋人气餐厅 Li Lian：餐厅特色、具体位置和到访攻略。
+description: Li Lian 是雅加达柏悦酒店（Park Hyatt Jakarta）开设的首家中餐厅，位于酒店19楼，地处雅加达中区的坦林（Thamrin）与门腾（Menteng）一带。
 quickAnswer: Li Lian 是雅加达柏悦酒店（Park Hyatt Jakarta）开设的首家中餐厅，位于酒店19楼，地处雅加达中区的坦林（Thamrin）与门腾（Menteng）一带。餐厅主打新派中餐和精致点心，用餐时还能俯瞰城市天际线。这里开业不久，人气正旺，建议提前订位，出发前也最好直接向酒店确认最新营业时间。这里可不是随到随吃的面档，而是值得盛装出席、提前订座的正式场合。
 faq:
   - q: 怎么去 Li Lian？

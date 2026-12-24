@@ -1,9 +1,6 @@
 ---
 title: 'Kuantan 188: Travel Guide (4.5★)'
-description: >-
-  Kuantan 188 is the observation tower and riverside leisure hub on Jalan Besar,
-  right by the Kuantan River in Pahang's state capital. 4.5★ (3,563 reviews) —
-  what visitors say, hours, and tips.
+description: Kuantan 188 is the observation tower and riverside leisure hub on Jalan Besar, right by the Kuantan River in Pahang's state capital. 4.5★ (3,563 reviews). What visitors say, hours, and tips.
 country: Malaysia
 region: Kuantan
 category: attraction
@@ -58,38 +55,18 @@ place:
 tags:
   - kuantan
   - top attraction
-quickAnswer: >-
-  Kuantan 188 is the observation tower and riverside leisure hub on Jalan Besar,
-  right by the Kuantan River in Pahang's state capital. Go on a weekday for the
-  calmest visit — foot traffic stays low from opening at 10am through to 11pm —
-  and save weekend evenings between 6pm and 11pm for when it's busiest. Budget
-  an hour or two, more if you stay for dinner by the water.
+quickAnswer: Kuantan 188 is the observation tower and riverside leisure hub on Jalan Besar, right by the Kuantan River in Pahang's state capital. Go on a weekday for the calmest visit (foot traffic stays low from opening at 10am through to 11pm) and save weekend evenings between 6pm and 11pm for when it's busiest. Budget an hour or two, more if you stay for dinner by the water.
 faq:
   - q: How do I get to Kuantan 188?
-    a: >-
-      It's on Jalan Besar in central Kuantan. Grab or taxi is easiest — about
-      10–15 minutes from Kuantan Sentral bus terminal — or walk if you're
-      already staying near the riverfront.
+    a: It's on Jalan Besar in central Kuantan. Grab or taxi is easiest (about 10–15 minutes from Kuantan Sentral bus terminal) or walk if you're already staying near the riverfront.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekdays are consistently calm, with light foot traffic from the 10am
-      opening through to 11pm. Weekend evenings between 6pm and 11pm are the
-      busiest, so avoid that window if you want space.
+    a: Weekdays are consistently calm, with light foot traffic from the 10am opening through to 11pm. Weekend evenings between 6pm and 11pm are the busiest, so avoid that window if you want space.
   - q: How long should I spend there?
-    a: >-
-      An hour or two covers the tower view and a walk along the riverside
-      promenade. Add extra time if you plan to eat dinner at one of the
-      riverside stalls or restaurants.
+    a: An hour or two covers the tower view and a walk along the riverside promenade. Add extra time if you plan to eat dinner at one of the riverside stalls or restaurants.
   - q: What are the opening hours?
-    a: >-
-      10am–10pm Monday to Thursday, and 10am–midnight Friday through Sunday.
-      Always worth double-checking hours before a special visit, as venues
-      occasionally adjust them.
+    a: 10am–10pm Monday to Thursday, and 10am–midnight Friday through Sunday. Always worth double-checking hours before a special visit, as venues occasionally adjust them.
   - q: Is Kuantan 188 good for kids or families?
-    a: >-
-      Yes — the open plazas, riverside seating, and casual food stalls make it
-      an easy, low-key stop for families, especially in the cooler evening
-      hours.
+    a: Yes, the open plazas, riverside seating, and casual food stalls make it an easy, low-key stop for families, especially in the cooler evening hours.
 aiGenerated: true
 updatedDate: '2026-12-12'
 ---

@@ -1,6 +1,6 @@
 ---
 title: "Bharatiya Mandir Hindu Temple: Auckland Travel Guide (4.8★)"
-description: "Bharatiya Mandir Hindu Temple is a working Hindu temple at 254 Balmoral Road in Sandringham, Auckland. Visitors are welcome during worship hours. 4.8★ (1,361 reviews) — what visitors say, hours, and tips."
+description: Bharatiya Mandir Hindu Temple is a working Hindu temple at 254 Balmoral Road in Sandringham, Auckland. Visitors are welcome during worship hours. 4.8★ (1,361 reviews). What visitors say, hours, and tips.
 country: "New Zealand"
 region: "Auckland"
 category: "attraction"

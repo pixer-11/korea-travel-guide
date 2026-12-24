@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hac-sa-lou-lim-ioc-garden
-srcHash: '30d940ab4b4f'
+srcHash: '5d4bd7db1fbd'
 title: 'Jardín de Lou Lim Ioc: guía de viaje de la península de Macao (4.4★)'
 description: El Jardín de Lou Lim Ioc (Lou Lim Ioc Garden) se encuentra en el 10 de la Estrada de Adolfo Loureiro, en la península de Macao, a poca distancia a pie de la plaza de Tap Seac. Con 4.4★ (729 reseñas), le contamos qué opinan los visitantes, el horario y consejos prácticos.
 quickAnswer: El Jardín de Lou Lim Ioc (Lou Lim Ioc Garden) se encuentra en el 10 de la Estrada de Adolfo Loureiro, en la península de Macao, a pocos minutos a pie de la plaza de Tap Seac. Se trata de un pequeño jardín amurallado al estilo de Suzhou, con pabellones, un puente en zigzag y un estanque de lotos. Abre todos los días de 6am a medianoche. Calcule entre 45 minutos y una hora de visita; si busca tranquilidad, lo ideal es ir a primera hora de la mañana o ya de noche.

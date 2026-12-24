@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: milan-colonne-di-san-lorenzo
-srcHash: '7c4e79fc361f'
+srcHash: '5cb4f93c8805'
 title: 'Colonne di San Lorenzo: guía de viaje de Milán (4.4★)'
 description: 'En pleno Corso di Porta Ticinese, justo delante de la basílica de Sant''Eustorgio, se alzan las Colonne di San Lorenzo: 16 columnas romanas de mármol que forman un monumento al aire libre y pueden visitarse a cualquier hora. Con una valoración de 4.4★ (738 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y varios consejos.'
 quickAnswer: Las Colonne di San Lorenzo son 16 columnas romanas de mármol situadas en el Corso di Porta Ticinese, justo delante de la basílica de Sant'Eustorgio. Al tratarse de un monumento al aire libre en plena calle, pueden visitarse a cualquier hora del día o de la noche. Bastan entre 15 y 20 minutos para contemplarlas, fotografiarlas y leer las placas. Después conviene seguir paseando por el barrio de Ticinese en dirección a los canales del Navigli. Hay menos gente a primera hora de la mañana o por la tarde entre semana, antes de que el público del aperitivo ocupe los escalones.

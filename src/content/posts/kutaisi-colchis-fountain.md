@@ -1,6 +1,6 @@
 ---
 title: "Colchis Fountain: Kutaisi Travel Guide (4.7★)"
-description: "Colchis Fountain stands on David the Builder Square in central Kutaisi, Georgia. 4.7★ (4,326 reviews) — what visitors say, hours, and tips."
+description: Colchis Fountain stands on David the Builder Square in central Kutaisi, Georgia. 4.7★ (4,326 reviews). What visitors say, hours, and tips.
 country: "Georgia"
 region: "Kutaisi"
 category: "attraction"

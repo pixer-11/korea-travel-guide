@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: christchurch-christchurch-botanic-gardens
-srcHash: 'cb53483717b3'
+srcHash: 'f9d4343c40fa'
 title: 'Jardines Botánicos de Christchurch: guía de viaje (4.7★)'
 description: En pleno centro de Christchurch (Christchurch Central City), sobre Rolleston Avenue, los Jardines Botánicos ocupan un rincón de Hagley Park que el río Avon rodea por tres de sus lados. Con una valoración de 4.7★ (15,030 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y consejos prácticos.
 quickAnswer: En pleno centro de Christchurch (Christchurch Central City), sobre Rolleston Avenue, los Jardines Botánicos ocupan un rincón de Hagley Park que el río Avon rodea por tres de sus lados. No se paga entrada. Para recorrer la rosaleda, la sección de flora autóctona y el invernadero de Cuningham House conviene reservar entre dos y tres horas. Las puertas abren ahora a las 7am, aunque el horario varía según la estación; consulte la web del ayuntamiento para saber a qué hora cierran este mes.

@@ -1,6 +1,6 @@
 ---
 title: "Museo Maximo Laura: Cusco Travel Guide (4.9★)"
-description: "Museo Maximo Laura is a small museum of contemporary Peruvian woven wall hangings at Santa Catalina Ancha 304 in central Cusco, a short walk from the Plaza de Armas. 4.9★ (309 reviews) — what visitors say, hours, and tips."
+description: Museo Maximo Laura is a small museum of contemporary Peruvian woven wall hangings at Santa Catalina Ancha 304 in central Cusco, a short walk from the Plaza de Armas. 4.9★ (309 reviews). What visitors say, hours, and tips.
 country: "Peru"
 region: "Cusco"
 category: "attraction"

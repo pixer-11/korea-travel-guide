@@ -1,6 +1,6 @@
 ---
 title: "Hill of Content Bookshop: Melbourne Travel Guide (4.8★)"
-description: "Hill of Content Bookshop is a traditional general bookshop at Shop 1/32 Bourke St at the quiet eastern top end of Melbourne's CBD, a short walk from Parliament Station and the Princess Theatre. 4.8★ (415 reviews) — what visitors say, hours, and tips."
+description: Hill of Content Bookshop is a traditional general bookshop at Shop 1/32 Bourke St at the quiet eastern top end of Melbourne's CBD, a short walk from Parliament Station and the Princess Theatre. 4.8★ (415 reviews). What visitors say, hours, and tips.
 country: "Australia"
 region: "Melbourne"
 category: "hidden-gem"

@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: lake-tekapo-the-church-of-the-good-shepherd
-srcHash: 'c3b97c9c271e'
+srcHash: '7b84b3c2533b'
 title: 特卡波湖好牧羊人教堂旅行指南
 description: 好牧羊人教堂位于特卡波湖小镇边缘的Pioneer Drive上，从8号国道（State Highway 8）旁的商店步行过去只要几分钟。评分4.6★（6,537条评价），游客口碑、开放时间与参观贴士一文看全。
 quickAnswer: 好牧羊人教堂（Church of the Good Shepherd）坐落在特卡波湖小镇边缘的Pioneer Drive上，从8号国道旁的商店走过去只需几分钟。教堂内部目前的开放时间为上午9点–下午5点，无论哪天，上午9点–10点都是人最少的时段。周末上午11点–中午12点和下午3点–5点旅游大巴扎堆抵达，最好避开。

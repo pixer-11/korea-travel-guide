@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: ho-chi-minh-city-u-know-project-26-scene-1-tvxq-s-u-know-yunho-solo-tour
-srcHash: 'a706716b3102'
+srcHash: 'c0da44422f85'
 title: 'U-KNOW Project 26: SCENE#1 (gira en solitario de U-Know Yunho, de TVXQ): lo esencial (Ciudad Ho Chi Minh)'
 description: La gira en solitario «SCENE#1» de U-Know Yunho tenía fecha en Ciudad Ho Chi Minh el 19 de septiembre de 2026, en el Estadio Cubierto de la Zona Militar 7 (Military Zone 7 Indoor Stadium), situado en el distrito de Tan Binh.
 quickAnswer: La gira en solitario «SCENE#1» de U-Know Yunho tenía fecha en Ciudad Ho Chi Minh el 19 de septiembre de 2026, en el Estadio Cubierto de la Zona Militar 7 (Military Zone 7 Indoor Stadium), situado en el distrito de Tan Binh. El pabellón queda fuera del céntrico Distrito 1. Lo habitual para llegar eran los coches de Grab y los taxis con taxímetro. En esta ciudad, los atascos y las tarifas dinámicas son lo normal en las noches de concierto.

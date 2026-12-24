@@ -1,9 +1,6 @@
 ---
 title: 'Shifen Waterfall: Pingxi Travel Guide (4.5★)'
-description: >-
-  Shifen Waterfall — Taiwan's widest waterfall at 40 metres — is a 20-minute
-  walk from Shifen Station on the Pingxi branch line, open daily 9am–5:30pm.
-  4.5★ (29,608 reviews) — what visitors say, hours, and tips.
+description: Shifen Waterfall (Taiwan's widest waterfall at 40 metres) is a 20-minute walk from Shifen Station on the Pingxi branch line, open daily 9am–5:30pm. 4.5★ (29,608 reviews). What visitors say, hours, and tips.
 country: Taiwan
 region: Pingxi
 category: attraction
@@ -61,35 +58,18 @@ place:
 tags:
   - pingxi
   - top attraction
-quickAnswer: >-
-  Shifen Waterfall — Taiwan's widest waterfall at 40 metres — is a 20-minute
-  walk from Shifen Station on the Pingxi branch line, open daily 9am–5:30pm. Go
-  on a weekday between 9am and 11am, or before 10am on weekends, to avoid the
-  1pm–4pm weekend crush. Budget 45 minutes to an hour for the loop trail and
-  viewing platforms.
+quickAnswer: Shifen Waterfall (Taiwan's widest waterfall at 40 metres) is a 20-minute walk from Shifen Station on the Pingxi branch line, open daily 9am–5:30pm. Go on a weekday between 9am and 11am, or before 10am on weekends, to avoid the 1pm–4pm weekend crush. Budget 45 minutes to an hour for the loop trail and viewing platforms.
 faq:
   - q: How do I get to Shifen Waterfall from Taipei?
-    a: >-
-      Take TRA from Taipei Main Station to Ruifang (under an hour), transfer to
-      the Pingxi branch line to Shifen Station, then walk about 20 minutes along
-      the riverside path to the falls.
+    a: Take TRA from Taipei Main Station to Ruifang (under an hour), transfer to the Pingxi branch line to Shifen Station, then walk about 20 minutes along the riverside path to the falls.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekdays between 9am and 11am are calmest. On weekends, arrive between 9am
-      and 10am — crowds build fast and peak between 1pm and 4pm.
+    a: Weekdays between 9am and 11am are calmest. On weekends, arrive between 9am and 10am — crowds build fast and peak between 1pm and 4pm.
   - q: How long should I spend at the waterfall?
-    a: >-
-      Plan on 45 minutes to an hour, including the loop trail, the suspension
-      bridge crossing, and time on the lower viewing platform.
+    a: Plan on 45 minutes to an hour, including the loop trail, the suspension bridge crossing, and time on the lower viewing platform.
   - q: Can I combine it with Pingxi's sky lanterns in one day?
-    a: >-
-      Yes — Shifen Station itself has lantern releasing on the old tracks, and
-      Pingxi Old Street is a short ride further up the same branch line.
+    a: Yes, Shifen Station itself has lantern releasing on the old tracks, and Pingxi Old Street is a short ride further up the same branch line.
   - q: Is the walk to the falls difficult?
-    a: >-
-      No, it's flat and paved for most of the way, making it manageable for most
-      fitness levels and fine for strollers, though shoes with grip help near
-      the misty platform.
+    a: No, it's flat and paved for most of the way, making it manageable for most fitness levels and fine for strollers, though shoes with grip help near the misty platform.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-02'

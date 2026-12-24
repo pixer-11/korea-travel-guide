@@ -1,6 +1,6 @@
 ---
 title: 'Putra Perdana Park: Putrajaya Travel Guide (4.5★)'
-description: Putra Perdana Park in Presint 1, Putrajaya, is a large hillside green space best known for its skywalk canopy bridge, botanical trails and views over the government precinct. 4.5★ (3,401 reviews) — what visitors say, hours, and tips.
+description: Putra Perdana Park in Presint 1, Putrajaya, is a large hillside green space best known for its skywalk canopy bridge, botanical trails and views over the government precinct. 4.5★ (3,401 reviews). What visitors say, hours, and tips.
 country: Malaysia
 region: Putrajaya
 category: attraction

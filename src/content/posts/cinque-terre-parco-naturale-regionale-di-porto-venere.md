@@ -1,10 +1,6 @@
 ---
 title: 'Parco Naturale Regionale di Porto Venere: Cinque Terre Travel Guide'
-description: >-
-  Parco Naturale Regionale di Porto Venere covers the headland, coastline and
-  islands around Porto Venere village, just south of the Cinque Terre, and it's
-  open 24 hours every day with no ticket gate at the entrance. 4.7★ (9,824
-  reviews) — what visitors say, hours, and tips.
+description: Parco Naturale Regionale di Porto Venere covers the headland, coastline and islands around Porto Venere village, just south of the Cinque Terre, and it's open 24 hours every day with no ticket gate at the entrance. 4.7★ (9,824 reviews). What visitors say, hours, and tips.
 country: Italy
 region: Cinque Terre
 category: attraction

@@ -1,9 +1,6 @@
 ---
 title: 'Alte Pinakothek: Munich Travel Guide (4.7★)'
-description: >-
-  The Alte Pinakothek is Munich's Old Masters gallery on Barer Straße in the
-  Maxvorstadt museum quarter, with about 900 paintings on show from Dürer to
-  Rubens. 4.7★ (13,526 reviews) — what visitors say, hours, and tips.
+description: The Alte Pinakothek is Munich's Old Masters gallery on Barer Straße in the Maxvorstadt museum quarter, with about 900 paintings on show from Dürer to Rubens. 4.7★ (13,526 reviews). What visitors say, hours, and tips.
 country: Germany
 region: Munich
 category: attraction

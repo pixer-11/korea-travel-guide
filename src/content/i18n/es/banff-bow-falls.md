@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: banff-bow-falls
-srcHash: '39a421bce26b'
+srcHash: '5119780ff988'
 title: 'Cataratas Bow (Bow Falls): guía de viaje de Banff (4.7★)'
 description: A las afueras de Banff y a un breve paseo del centro por la orilla del río Bow se encuentran las cataratas Bow. Con una valoración de 4.7★ (662 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: Las cataratas Bow (Bow Falls) se encuentran a las afueras de Banff, a un breve paseo del centro siguiendo el río Bow. Lo habitual es combinar el sendero ribereño con el aparcamiento situado bajo el Fairmont Banff Springs. Se trata de un salto de agua ancho y de poca altura. A pie, cuente con 1–2 horas entre ida y vuelta; en coche bastan 20–30 minutos. La mejor época es el final de la primavera o el comienzo del verano, cuando el deshielo hace que el agua ruja con más fuerza.

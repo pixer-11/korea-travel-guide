@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: da-nang-the-roof-da-nang
-srcHash: 'd651b7a4ae59'
+srcHash: 'ba32fb607790'
 title: 'The Roof: guía de viaje de Da Nang (4.8★)'
 description: The Roof - Da Nang es un bar de cócteles de precio medio situado en 1a Võ Nguyên Giáp, en An Hải, sobre la avenida de playa que bordea el mar del Este. Con 4.8★ (2,091 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: The Roof - Da Nang es un bar de cócteles de precio medio situado en 1a Võ Nguyên Giáp, en An Hải, sobre la avenida de playa que bordea el mar del Este. Tanto entre semana como en fin de semana, la franja más tranquila va de 2pm a 5pm. Conviene evitar los fines de semana de 8pm a 11pm, que es cuando hay más afluencia.

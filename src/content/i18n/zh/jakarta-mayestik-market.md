@@ -1,9 +1,9 @@
 ---
 lang: zh
 slug: jakarta-mayestik-market
-srcHash: '517affedff60'
+srcHash: 'ec575a22694c'
 title: 玛耶斯蒂布市场：雅加达旅行指南（4.5★）
-description: 玛耶斯蒂布市场（Mayestik Market）坐落在南雅加达（South Jakarta）克巴约兰巴鲁（Kebayoran Baru），是一栋十层的室内市场，以布料闻名：蜡染布、蕾丝、织锦以及按米出售的素色布匹。4.5星（33,951条评价）——看看游客怎么说、营业时间和实用贴士。
+description: 玛耶斯蒂布市场（Mayestik Market）坐落在南雅加达（South Jakarta）克巴约兰巴鲁（Kebayoran Baru），是一栋十层的室内市场，以布料闻名：蜡染布、蕾丝、织锦以及按米出售的素色布匹。4.5星（33,951条评价）。看看游客怎么说、营业时间和实用贴士。
 quickAnswer: 玛耶斯蒂布市场是一栋十层的室内市场，坐落在南雅加达克巴约兰巴鲁，以布料闻名：蜡染布、蕾丝、织锦以及按米出售的素色布匹。每天上午9点到下午6点营业。建议早上到访，这样既有时间货比多家，又能当天把布料送到裁缝那里加工。
 faq:
   - q: Mayestik Market的营业时间是几点？

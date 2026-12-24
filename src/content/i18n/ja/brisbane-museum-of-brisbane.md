@@ -1,7 +1,7 @@
 ---
 lang: ja
 slug: brisbane-museum-of-brisbane
-srcHash: 'a3922d91843a'
+srcHash: '8996f05c1407'
 title: ミュージアム・オブ・ブリスベン旅行ガイド（4.5★）
 description: ミュージアム・オブ・ブリスベン（Museum of Brisbane）は、ブリスベン中心部のキング・ジョージ・スクエアに面したブリスベン市庁舎（64 Adelaide St）の3階にあり、毎日午前10時から午後5時まで開館しています。評価は4.5★（口コミ3,540件）です。訪れた人の声、開館時間、見学のコツをまとめました。
 quickAnswer: ミュージアム・オブ・ブリスベン（Museum of Brisbane）があるのは、ブリスベン中心部（CBD）のキング・ジョージ・スクエア（King George Square）に面したブリスベン市庁舎（Brisbane City Hall、64 Adelaide St）の3階です。開館は毎日午前10時から午後5時までです。週末に最も空いているのは午前10時から11時で、時計塔ツアーの枠を押さえるのにもこの時間帯がいちばんです。

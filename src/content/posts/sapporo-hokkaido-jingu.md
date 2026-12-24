@@ -1,9 +1,6 @@
 ---
 title: 'Hokkaido Jingu: Sapporo Travel Guide (4.6★)'
-description: >-
-  Hokkaido Jingu is a Shinto shrine in Maruyama, central Sapporo, set inside the
-  forested grounds of Maruyama Park. 4.6★ (17,068 reviews) — what visitors say,
-  hours, and tips.
+description: Hokkaido Jingu is a Shinto shrine in Maruyama, central Sapporo, set inside the forested grounds of Maruyama Park. 4.6★ (17,068 reviews). What visitors say, hours, and tips.
 country: Japan
 region: Sapporo
 category: attraction

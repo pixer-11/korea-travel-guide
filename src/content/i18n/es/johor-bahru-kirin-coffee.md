@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: johor-bahru-kirin-coffee
-srcHash: '964d28d7436b'
+srcHash: '00e9a95b5889'
 title: 'Kirin Coffee: Guía de viaje de Johor Bahru'
-description: 'Kirin Coffee en Johor Bahru, Malasia — un lugar nuevo y de moda: qué es, dónde queda y cómo visitarlo.'
+description: 'Kirin Coffee es una cafetería maximalista de dos plantas cerca de Mount Austin, en Johor Bahru, pensada tanto para las fotos como para el café: bloques de color saturados, objetos insólitos en cada pared y postres divertidos como su viral pastel inspirado en el plátano pegado con cinta adhesiva.'
 quickAnswer: 'Kirin Coffee es una cafetería maximalista de dos plantas cerca de Mount Austin, en Johor Bahru, pensada tanto para las fotos como para el café: bloques de color saturados, objetos insólitos en cada pared y postres divertidos como su viral pastel inspirado en el plátano pegado con cinta adhesiva. Ve un día de semana si puedes, ya que los fines de semana suele haber espera, y confirma antes de ir el horario actual y si aceptan reservas, porque las cafeterías de moda como esta suelen cambiar su configuración con frecuencia.'
 faq:
   - q: ¿Dónde está exactamente Kirin Coffee?
@@ -28,7 +28,7 @@ La cafetería se distribuye en dos plantas, y esa disposición vertical es parte
 
 ## Qué ver y comer
 
-El plato estrella que circula en internet es el pastel de Kirin inspirado en el plátano pegado con cinta adhesiva —un guiño visual y descarado a la famosa obra de arte del "plátano pegado a la pared", reinventado como algo que realmente puedes comer. Más allá de ese postre insignia, espera una selección rotativa de bebidas y dulces divertidos que siguen la misma filosofía visual que la decoración: el tipo de platos diseñados para verse tan inusuales en tu mesa como se ve la sala a tu alrededor.
+El plato estrella que circula en internet es el pastel de Kirin inspirado en el plátano pegado con cinta adhesiva: un guiño visual y descarado a la famosa obra de arte del "plátano pegado a la pared", reinventado como algo que realmente puedes comer. Más allá de ese postre insignia, espera una selección rotativa de bebidas y dulces divertidos que siguen la misma filosofía visual que la decoración: el tipo de platos diseñados para verse tan inusuales en tu mesa como se ve la sala a tu alrededor.
 
 Como los menús en cafeterías de moda como esta cambian con frecuencia, no te fijes en un plato específico antes de ir; trata el pastel de cinta adhesiva como lo único que vale la pena preguntar por adelantado, y mantente abierto a lo que sea que ofrezcan esa semana.
 

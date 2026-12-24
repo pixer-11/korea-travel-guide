@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: agra-jahangir-palace
-srcHash: 'af73337ba06f'
+srcHash: '64c35388f51a'
 title: 贾汉吉尔宫：阿格拉旅行指南（4.5★）
 description: 贾汉吉尔宫（Jahangiri Mahal）位于阿格拉拉卡布甘杰（Rakabganj）一带的阿格拉堡内，是一座宏大的红砂岩宫殿，持阿格拉堡门票经阿马尔·辛格门即可入内。评分4.5★（453条评价），游客口碑、开放时间与游览贴士一网打尽。
 quickAnswer: 贾汉吉尔宫（Jahangiri Mahal）坐落在阿格拉拉卡布甘杰（Rakabganj）一带的阿格拉堡内，是堡中一座宏大的红砂岩宫殿。凭阿格拉堡门票从阿马尔·辛格门（Amar Singh Gate）进入即可参观，建议预留30至45分钟。公布的开放时间为早上7点至下午6点，周五闭馆。想让庭院几乎只属于自己，清晨是最好的时段。

@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: mumbai-mokai
-srcHash: '410520877cd6'
+srcHash: '404731e2a04e'
 title: 'Mokai: guía de viaje de Mumbai'
-description: 'Mokai, en Mumbai, India, es uno de los locales nuevos del momento: qué es, dónde está y cómo visitarlo.'
+description: Mokai es un local nuevo a medio camino entre cafetería y galería de arte en Pali Hill, Mumbai, construido en torno a una escultura de origami de casi tres metros con forma de ola y al primer bar de matcha "flotante" de India.
 quickAnswer: Mokai es un local nuevo a medio camino entre cafetería y galería de arte en Pali Hill, Mumbai, construido en torno a una escultura de origami de casi tres metros con forma de ola y al primer bar de matcha "flotante" de India. Se ha convertido en una de las aperturas más fotografiadas de la ciudad, así que las mañanas entre semana o las primeras horas de la tarde son el mejor momento para visitarlo con más tranquilidad. Al tratarse de una apertura reciente, conviene llamar antes o consultar sus redes sociales para confirmar el horario actual y si hace falta reservar mesa.
 faq:
   - q: ¿Dónde está exactamente Mokai?

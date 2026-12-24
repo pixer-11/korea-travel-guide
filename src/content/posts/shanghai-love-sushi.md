@@ -1,7 +1,7 @@
 ---
 heldFinal: "2026-09-16: no photo exists to find. Seven nights of venue-photo search and a Commons search both come back empty, and a named restaurant may not publish photoless — that policy is events-only."
 title: 'Love Sushi: Where to Eat in Shanghai'
-description: 'Love Sushi in Shanghai, China — a new/trending spot: what it is, where it is, and how to visit.'
+description: Love Sushi is a ten-seat omakase counter inside Plaza 66 on Nanjing Xi Lu, run by longtime kaiseki chef Ma Shifu under the same group behind Ochiyo and Sushi Brother.
 country: China
 region: Shanghai
 category: restaurant
@@ -14,11 +14,11 @@ faq:
   - q: How do I get to Love Sushi?
     a: It's inside Plaza 66 on Nanjing Xi Lu in Jing'an district. The closest metro stop is Nanjing West Road, served by Lines 2 and 12, within easy walking distance.
   - q: Do I need a reservation?
-    a: Yes — the counter seats only about ten people, so booking ahead is essential. Confirm the current reservation process directly with the restaurant since policies at small omakase counters can change.
+    a: Yes, the counter seats only about ten people, so booking ahead is essential. Confirm the current reservation process directly with the restaurant since policies at small omakase counters can change.
   - q: What kind of meal should I expect?
     a: A seasonal omakase sequence led by chef Ma Shifu, whose background is in kaiseki cooking rather than sushi alone, so expect a paced, course-by-course meal rather than a static menu.
   - q: How much does it cost?
-    a: Exact pricing wasn't confirmed for this guide and can shift with the seasonal menu — check directly with the restaurant when booking, and expect it to sit at the pricier end given the format and location.
+    a: Exact pricing wasn't confirmed for this guide and can shift with the seasonal menu. Check directly with the restaurant when booking, and expect it to sit at the pricier end given the format and location.
   - q: What else is nearby?
     a: Plaza 66 sits on Nanjing Xi Lu, close to Jing'an Temple and the Nanjing Road shopping district, making it easy to combine dinner with an afternoon exploring that part of Shanghai.
 aiGenerated: true

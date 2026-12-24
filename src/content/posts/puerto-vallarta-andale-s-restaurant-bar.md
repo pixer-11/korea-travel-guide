@@ -1,9 +1,6 @@
 ---
 title: 'Andale''s Restaurant & Bar: Where to Eat in Puerto Vallarta'
-description: >-
-  Andale's Restaurant & Bar is a longtime bar and grill at Olas Altas 425 in
-  Puerto Vallarta's Zona Romántica. 4.6★ (3,476 reviews) — what visitors say,
-  hours, and tips.
+description: Andale's Restaurant & Bar is a longtime bar and grill at Olas Altas 425 in Puerto Vallarta's Zona Romántica. 4.6★ (3,476 reviews). What visitors say, hours, and tips.
 country: Mexico
 region: Puerto Vallarta
 category: restaurant

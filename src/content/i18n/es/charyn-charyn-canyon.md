@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: charyn-charyn-canyon
-srcHash: 'fbc4009a28da'
+srcHash: '0aa71e98dc0b'
 title: 'Cañón de Charyn: guía de viaje (4.8★)'
 description: A unos 200 km al este de Almaty, en la región de Almaty (Kazajistán), se encuentra el cañón de Charyn. Con una valoración de 4.8★ (355 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
 quickAnswer: El cañón de Charyn se encuentra en la región de Almaty, en Kazajistán, a unos 200 km al este de la ciudad de Almaty. Conviene visitarlo en primavera o en otoño, cuando el calor del verano no impide bajar a pie por el Valle de los Castillos hasta el río Charyn. Desde Almaty, la excursión ocupa un día entero. Actualmente el parque abre de 9am–6pm, aunque el horario varía según la temporada, de modo que es aconsejable confirmarlo antes de salir.

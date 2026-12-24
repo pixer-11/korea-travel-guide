@@ -1,6 +1,6 @@
 ---
 title: "Turtle Rock: Ulaanbaatar Travel Guide (4.5★)"
-description: "Turtle Rock (Melkhii Khad) is a granite outcrop shaped like a giant turtle inside Gorkhi-Terelj National Park, a day trip northeast of central Ulaanbaatar. 4.5★ (656 reviews) — what visitors say, hours, and tips."
+description: Turtle Rock (Melkhii Khad) is a granite outcrop shaped like a giant turtle inside Gorkhi-Terelj National Park, a day trip northeast of central Ulaanbaatar. 4.5★ (656 reviews). What visitors say, hours, and tips.
 country: "Mongolia"
 region: "Ulaanbaatar"
 category: "attraction"

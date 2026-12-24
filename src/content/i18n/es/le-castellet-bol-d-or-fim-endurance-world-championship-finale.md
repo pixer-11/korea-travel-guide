@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: le-castellet-bol-d-or-fim-endurance-world-championship-finale
-srcHash: '508d4e8e999d'
+srcHash: '070ddcd2c130'
 title: 'Bol d''Or (final del Campeonato del Mundo de Resistencia FIM): lo que hay que saber (Le Castellet)'
 description: El Bol d'Or estaba previsto en el Circuit Paul Ricard, en Le Castellet, Francia, del 17 al 20 de septiembre de 2026. Era la prueba final de 24 horas de la temporada del Campeonato del Mundo de Resistencia FIM.
 quickAnswer: 'El Bol d''Or, la carrera de resistencia de 24 horas que cierra la temporada del Campeonato del Mundo de Resistencia FIM, estaba programado para el 17 al 20 de septiembre de 2026 en el Circuit Paul Ricard, cerca de Le Castellet, en la Provenza. El programa se extendía a lo largo de un fin de semana largo: los entrenamientos y la clasificación se desarrollaban el jueves y el viernes, mientras que la carrera transcurría durante toda la noche, desde la tarde del sábado hasta el domingo. Las entradas por niveles, los horarios de apertura de puertas y los tiempos de las sesiones procedían de los organizadores del Bol d''Or y del Campeonato del Mundo de Resistencia FIM.'

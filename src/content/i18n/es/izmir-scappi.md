@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: izmir-scappi
-srcHash: '5e08a04cfa30'
+srcHash: '6417a257ebca'
 title: 'Scappi: dónde comer en Esmirna'
-description: 'Scappi, en Esmirna (Turquía), es el local nuevo del momento: qué es, dónde está y cómo reservar mesa.'
+description: Scappi es el nuevo restaurante italiano instalado en el noveno piso del Swissotel Büyük Efes, en Esmirna, y antes de reservar conviene saber que el gran atractivo no es tanto un menú fijo como las vistas a la bahía a la hora del atardecer.
 quickAnswer: Scappi es el nuevo restaurante italiano instalado en el noveno piso del Swissotel Büyük Efes, en Esmirna, y antes de reservar conviene saber que el gran atractivo no es tanto un menú fijo como las vistas a la bahía a la hora del atardecer. Ya se ha convertido en una de las reservas más comentadas de la ciudad para cenar viendo la puesta de sol, así que lo mejor es llamar con antelación en lugar de presentarse sin avisar. Conviene confirmar directamente con el hotel el horario vigente y la disponibilidad de mesas, ya que ambas cosas todavía se están asentando en un local tan reciente.
 faq:
   - q: ¿Dónde está exactamente Scappi en Esmirna?

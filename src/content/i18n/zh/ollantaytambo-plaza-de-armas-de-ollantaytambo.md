@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: ollantaytambo-plaza-de-armas-de-ollantaytambo
-srcHash: '00f6e0d9f808'
+srcHash: '3bae56aeae15'
 title: 奥扬泰坦博武器广场（Plaza de Armas de Ollantaytambo）旅行指南（4.7★）
 description: 奥扬泰坦博是一座由印加人建造的小镇，位于秘鲁圣谷西端，武器广场就是镇上的中心广场。广场对公众开放，任何时候都能进去走走。评分4.7★（2,833条评价），本文汇总游客评价、开放时间和实用建议。
 quickAnswer: 奥扬泰坦博位于秘鲁圣谷西端，是一座由印加人建造的小镇，武器广场就是镇中心的主广场。这里是开放的公共空间，全天任何时候都能自由穿行。在广场逛上30–60分钟就够了。之后步行几分钟可到奥扬泰坦博遗址，往山下走约15分钟则是开往马丘比丘的火车站。

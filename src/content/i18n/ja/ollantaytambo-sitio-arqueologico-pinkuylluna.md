@@ -1,7 +1,7 @@
 ---
 lang: ja
 slug: ollantaytambo-sitio-arqueologico-pinkuylluna
-srcHash: '6eaea135e405'
+srcHash: '9bfe38eb6eb4'
 title: ピンクイユナ遺跡：オリャンタイタンボ旅行ガイド
 description: ピンクイユナ遺跡（Sitio arqueológico Pinkuylluna）は、オリャンタイタンボの町のすぐ上にそびえる山に残るインカの貯蔵庫跡です。中央広場近くのラレス通りから急な石の道を登って向かいます。4.7★（862件のレビュー）。訪れた人の声や開場時間、訪問のコツをまとめました。
 quickAnswer: ピンクイユナ遺跡（Sitio arqueológico Pinkuylluna）は、オリャンタイタンボの町のすぐ上にそびえる山に残るインカの貯蔵庫跡です。中央広場近くのラレス通り（Calle Lares）から延びる急な石の道を登って向かいます。現在の開場時間は午前7時30分–午後4時30分なので、遅くとも午後の半ばまでには登り始めてください。登って対岸の要塞を眺め、また下りてくるまで、往復で1–2時間を見ておきましょう。

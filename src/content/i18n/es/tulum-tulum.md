@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tulum-tulum
-srcHash: 'bdd4de976112'
+srcHash: '3c9054ca9c8a'
 title: 'Tulum: guía de viaje (4.7★)'
 description: 'Sobre un acantilado de piedra caliza frente al Caribe, en el extremo norte de la Zona Hotelera, se alzan las ruinas de Tulum. Conviene llegar a las 8:00 AM, cuando abren, antes de que lleguen los autobuses de excursión desde Cancún y Playa del Carmen. 4.7★ (71,898 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: Sobre un acantilado de piedra caliza frente al Caribe, en el extremo norte de la Zona Hotelera de Tulum, se alzan las ruinas mayas. El mejor momento para visitarlas es justo a la apertura, a las 8:00 AM, antes de que lleguen los autobuses de excursión desde Cancún y Playa del Carmen. El sitio abre todos los días de 8:00 AM a 5:00 PM. Calcule entre 1.5 y 2 horas de visita y lleve traje de baño por si está abierta la escalera que baja a la playa.

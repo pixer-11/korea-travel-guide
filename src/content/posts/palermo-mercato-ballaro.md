@@ -1,9 +1,6 @@
 ---
 title: 'Mercato Ballarò: Palermo Travel Guide (4.3★)'
-description: >-
-  Mercato Ballarò is Palermo's oldest street market, sprawling through the
-  Albergheria district behind Piazza Ballarò. 4.3★ (4,009 reviews) — what
-  visitors say, hours, and tips.
+description: Mercato Ballarò is Palermo's oldest street market, sprawling through the Albergheria district behind Piazza Ballarò. 4.3★ (4,009 reviews). What visitors say, hours, and tips.
 country: Italy
 region: Palermo
 category: hidden-gem

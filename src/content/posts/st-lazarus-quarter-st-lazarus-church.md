@@ -1,6 +1,6 @@
 ---
 title: "St. Lazarus' Church: St. Lazarus Quarter Travel Guide (4.3★)"
-description: "St. Lazarus' Church stands on the Adro de São Lazaro in Macau's St. Lazarus Quarter. 4.3★ (205 reviews) — what visitors say, hours, and tips."
+description: St. Lazarus' Church stands on the Adro de São Lazaro in Macau's St. Lazarus Quarter. 4.3★ (205 reviews). What visitors say, hours, and tips.
 country: "Macau"
 region: "St. Lazarus Quarter"
 category: "hidden-gem"

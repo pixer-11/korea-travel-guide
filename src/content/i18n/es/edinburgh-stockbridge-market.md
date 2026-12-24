@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: edinburgh-stockbridge-market
-srcHash: '5fa7120304bc'
+srcHash: '31aa24894c02'
 title: 'Mercado de Stockbridge: guía de viaje de Edimburgo (4.5★)'
 description: 'Al aire libre y solo los domingos, el mercado gastronómico de Stockbridge se instala en Saunders Street, en el barrio edimburgués del mismo nombre, a pocos minutos cuesta abajo desde la Ciudad Nueva (New Town). Valoración de 4.5★ (3,757 reseñas): opiniones de los visitantes, horario y consejos.'
 quickAnswer: En Saunders Street, en pleno barrio de Stockbridge (Edimburgo), se celebra cada domingo un mercado gastronómico al aire libre, a un corto paseo cuesta abajo desde la Ciudad Nueva (New Town). Abre únicamente los domingos, de 10am a 4pm, y el resto de la semana permanece cerrado. Allí conviven los productores locales con puestos de comida callejera de todo el mundo, así que conviene llegar con apetito y completar la visita con un paseo junto al río Water of Leith.

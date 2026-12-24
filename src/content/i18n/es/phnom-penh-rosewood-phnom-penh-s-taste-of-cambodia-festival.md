@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: phnom-penh-rosewood-phnom-penh-s-taste-of-cambodia-festival
-srcHash: '4e43d9d83d65'
+srcHash: '2fc876eb1acb'
 title: 'Festival Taste of Cambodia del Rosewood Phnom Penh: guía de viaje'
-description: 'El festival Taste of Cambodia del Rosewood Phnom Penh, en Phnom Penh (Camboya), es una propuesta nueva y en auge: qué es, dónde se celebra y cómo visitarlo.'
+description: El festival Taste of Cambodia del Rosewood Phnom Penh es un evento culinario de varios días que se celebra en la torre hotelera del Rosewood Phnom Penh, en los pisos superiores de Vattanac Capital, y que gira en torno a la cocina camboyana en lugar de ofrecer un bufé internacional genérico.
 quickAnswer: 'El festival Taste of Cambodia del Rosewood Phnom Penh es un evento culinario de varios días que se celebra en la torre hotelera del Rosewood Phnom Penh, en los pisos superiores de Vattanac Capital, y que gira en torno a la cocina camboyana en lugar de ofrecer un bufé internacional genérico. Se trata de una incorporación reciente al calendario gastronómico de la ciudad, así que conviene tratar las fechas y el formato como algo estacional: confirme directamente con el hotel la edición vigente y la política de reservas antes de planear la visita. Vaya con hambre, con curiosidad por la cocina regional jemer y reserve con antelación, ya que los cupos para este tipo de eventos gastronómicos en hoteles suelen ser limitados.'
 faq:
   - q: ¿Cómo reservo una mesa para el festival Taste of Cambodia?

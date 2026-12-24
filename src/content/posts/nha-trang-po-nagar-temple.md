@@ -66,28 +66,15 @@ quickAnswer: >-
   and Vietnamese visitors.
 faq:
   - q: How much time should I plan for Po Nagar?
-    a: >-
-      45–60 minutes covers the main towers; add 20–30 minutes if you want to
-      browse the small museum exhibits or catch a Cham dance performance near
-      the entrance.
+    a: 45–60 minutes covers the main towers; add 20–30 minutes if you want to browse the small museum exhibits or catch a Cham dance performance near the entrance.
   - q: What's the best way to get there from central Nha Trang?
-    a: >-
-      A taxi or Grab ride takes about 10–15 minutes from the Tran Phu
-      beachfront; it's also a walkable or bikeable 20–25 minutes across Xom Bong
-      Bridge along the Cai River.
+    a: A taxi or Grab ride takes about 10–15 minutes from the Tran Phu beachfront; it's also a walkable or bikeable 20–25 minutes across Xom Bong Bridge along the Cai River.
   - q: Is there an entrance fee?
-    a: >-
-      Yes, a modest ticket fee is charged at the gate — bring small Vietnamese
-      dong notes, as prices can change and are best confirmed on arrival.
+    a: Yes, a modest ticket fee is charged at the gate. Bring small Vietnamese dong notes, as prices can change and are best confirmed on arrival.
   - q: What's the best time of day or year to visit?
-    a: >-
-      Early morning or late afternoon avoids both the heat and tour-bus crowds;
-      the dry season (roughly January–August) offers the most reliable weather.
+    a: Early morning or late afternoon avoids both the heat and tour-bus crowds; the dry season (roughly January–August) offers the most reliable weather.
   - q: What should I wear or know before visiting?
-    a: >-
-      Po Nagar is an active place of worship for Cham and Vietnamese visitors,
-      so dress modestly (shoulders and knees covered) and keep noise respectful
-      near the main tower where incense and offerings take place.
+    a: Po Nagar is an active place of worship for Cham and Vietnamese visitors, so dress modestly (shoulders and knees covered) and keep noise respectful near the main tower where incense and offerings take place.
 aiGenerated: true
 draft: false
 updatedDate: '2026-09-26'

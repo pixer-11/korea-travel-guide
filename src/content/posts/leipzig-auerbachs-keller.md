@@ -1,9 +1,6 @@
 ---
 title: 'Auerbachs Keller: Where to Eat in Leipzig (4.4★)'
-description: >-
-  Auerbachs Keller is a Saxon cellar restaurant under the Mädler-Passage on
-  Grimmaische Straße in central Leipzig, a few steps from the Markt. 4.4★
-  (10,164 reviews) — what visitors say, hours, and tips.
+description: Auerbachs Keller is a Saxon cellar restaurant under the Mädler-Passage on Grimmaische Straße in central Leipzig, a few steps from the Markt. 4.4★ (10,164 reviews). What visitors say, hours, and tips.
 country: Germany
 region: Leipzig
 category: restaurant

@@ -1,10 +1,6 @@
 ---
 title: 'Jardín Botánico Carlos Thays: Buenos Aires Travel Guide'
-description: >-
-  Jardín Botánico Carlos Thays sits on Av. Santa Fe 3957 in Palermo, Buenos
-  Aires, right next to Plaza Italia station on Subte Line D. On weekends it's
-  calmest between 10am and 11am, and it gets busiest from 2pm to 6pm. 4.6★
-  (67,059 reviews) — what visitors say, hours, and tips.
+description: Jardín Botánico Carlos Thays sits on Av. Santa Fe 3957 in Palermo, Buenos Aires, right next to Plaza Italia station on Subte Line D. On weekends it's calmest between 10am and 11am, and it gets busiest from 2pm to 6pm. 4.6★ (67,059 reviews). What visitors say, hours, and tips.
 country: Argentina
 region: Buenos Aires
 category: hidden-gem

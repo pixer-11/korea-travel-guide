@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: dubai-dubai-summer-surprises-dss-2026
-srcHash: '2bd8325b07eb'
+srcHash: '63add569c76f'
 title: 'Dubai Summer Surprises (DSS) 2026: lo esencial (Dubái)'
 description: Las fechas anunciadas de Dubai Summer Surprises (DSS) 2026 eran del 3 de julio al 30 de agosto de 2026, con promociones comerciales en los centros comerciales, sorteos y entretenimiento familiar repartidos por toda Dubái.
 quickAnswer: 'Las fechas anunciadas de Dubai Summer Surprises (DSS) 2026 eran del 3 de julio al 30 de agosto de 2026. Durante ese periodo, toda la ciudad de Dubái acogía promociones comerciales en los centros comerciales, sorteos y entretenimiento familiar. La organización corría a cargo de la Dubai Festivals and Retail Establishment. El festival no se concentraba en un único recinto con entrada: el programa anunciado abarcaba los grandes centros comerciales y las principales atracciones familiares, y cada atracción tenía sus propias fechas y precios.'

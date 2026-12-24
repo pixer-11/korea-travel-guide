@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: seoul-san
-srcHash: 'f8a94d26bcd6'
+srcHash: 'cb1789a21a27'
 title: 'San: dónde comer en Seúl'
-description: 'San, en Seúl, Corea del Sur, es un local nuevo y en pleno auge: qué es, dónde está y cómo conseguir mesa.'
+description: San es un restaurante de cocina coreana moderna instalado en un sótano del distrito de Gangnam, en Seúl.
 quickAnswer: San es un restaurante de cocina coreana moderna instalado en un sótano del distrito de Gangnam, en Seúl. Lo dirige el chef y propietario Jo Seung-hyun, exalumno de Benu (San Francisco), y fue nombrado "One to Watch" en la lista Asia's 50 Best Restaurants 2026. Conviene reservar con antelación, ya que ese reconocimiento lo ha convertido en una de las mesas más difíciles de conseguir en la ciudad. Hay que ir con la mentalidad de un menú degustación pausado, no de una comida rápida.
 faq: []
 ---

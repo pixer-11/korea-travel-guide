@@ -70,29 +70,15 @@ quickAnswer: >-
   or arrive right at opening for a walk-in shot.
 faq:
   - q: Do I need a reservation at The Pink Door?
-    a: >-
-      It's strongly recommended, especially for Friday and Saturday dinner when
-      the cabaret show runs and tables turn slowly. Walk-ins are possible at the
-      bar or terrace but not guaranteed.
+    a: It's strongly recommended, especially for Friday and Saturday dinner when the cabaret show runs and tables turn slowly. Walk-ins are possible at the bar or terrace but not guaranteed.
   - q: What days is The Pink Door open?
-    a: >-
-      Tuesday through Saturday, 11:30am to 11:30pm. It's closed both Sunday and
-      Monday, so don't plan a visit around those days.
+    a: Tuesday through Saturday, 11:30am to 11:30pm. It's closed both Sunday and Monday, so don't plan a visit around those days.
   - q: How do I find it if there's no sign?
-    a: >-
-      Look for a faded pink handprint on an unmarked door in Post Alley, the
-      narrow lane behind Pike Place Market's main arcade, near the Gum Wall and
-      Pike Place Fish Market.
+    a: Look for a faded pink handprint on an unmarked door in Post Alley, the narrow lane behind Pike Place Market's main arcade, near the Gum Wall and Pike Place Fish Market.
   - q: When is it least crowded?
-    a: >-
-      Weekends stay busy roughly 11:30am to 9pm, so aim for right at the 11:30am
-      opening or the mid-afternoon lull between lunch and dinner, around
-      2–4:30pm, for the best shot at a quiet table.
+    a: Weekends stay busy roughly 11:30am to 9pm, so aim for right at the 11:30am opening or the mid-afternoon lull between lunch and dinner, around 2–4:30pm, for the best shot at a quiet table.
   - q: Is it worth it just for the view or the show?
-    a: >-
-      Yes — the back terrace overlooks Elliott Bay and is a destination in
-      itself, and the nightly cabaret/trapeze acts over the dining room are part
-      of what makes this place distinct from a typical Italian restaurant.
+    a: Yes, the back terrace overlooks Elliott Bay and is a destination in itself, and the nightly cabaret/trapeze acts over the dining room are part of what makes this place distinct from a typical Italian restaurant.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-20'

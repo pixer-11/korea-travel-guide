@@ -1,6 +1,6 @@
 ---
 title: "Rahmat International Wildlife Museum & Gallery: Medan Travel Guide"
-description: "Rahmat International Wildlife Museum & Gallery is on Jl. S. Parman in Petisah Hulu, Medan Baru, a short ride from central Medan. 4.6★ (3,052 reviews) — what visitors say, hours, and tips."
+description: Rahmat International Wildlife Museum & Gallery is on Jl. S. Parman in Petisah Hulu, Medan Baru, a short ride from central Medan. 4.6★ (3,052 reviews). What visitors say, hours, and tips.
 country: "Indonesia"
 region: "Medan"
 category: "attraction"

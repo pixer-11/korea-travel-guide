@@ -1,10 +1,6 @@
 ---
 title: 'Hong Kong Observation Wheel: Travel Guide (4.3★)'
-description: >-
-  The Hong Kong Observation Wheel sits right on the Central waterfront near the
-  Star Ferry Pier, offering 20-minute rides in enclosed, air-conditioned cabins
-  with harbour and skyline views. 4.3★ (14,692 reviews) — what visitors say,
-  hours, and tips.
+description: The Hong Kong Observation Wheel sits right on the Central waterfront near the Star Ferry Pier, offering 20-minute rides in enclosed, air-conditioned cabins with harbour and skyline views. 4.3★ (14,692 reviews). What visitors say, hours, and tips.
 country: Hong Kong
 region: Hong Kong
 category: attraction
@@ -74,26 +70,15 @@ quickAnswer: >-
   afterward.
 faq:
   - q: How long does the ride last?
-    a: >-
-      Each rotation takes about 20 minutes, giving you a couple of full loops
-      over the harbour.
+    a: Each rotation takes about 20 minutes, giving you a couple of full loops over the harbour.
   - q: What's the quietest time to visit?
-    a: >-
-      Weekdays from 12pm to 10pm are calmer, and on weekends the window from
-      11am to 1pm sees fewer crowds than the afternoon rush.
+    a: Weekdays from 12pm to 10pm are calmer, and on weekends the window from 11am to 1pm sees fewer crowds than the afternoon rush.
   - q: When should I avoid going?
-    a: >-
-      Skip Saturday and Sunday between 1pm and 9pm — that's the busiest stretch,
-      with the longest queues.
+    a: Skip Saturday and Sunday between 1pm and 9pm. That's the busiest stretch, with the longest queues.
   - q: How do I get there by MTR?
-    a: >-
-      Take Hong Kong Station (Tung Chung or Airport Express line), Exit A2, and
-      follow signs to the Star Ferry Pier waterfront — it's a short walk from
-      there.
+    a: Take Hong Kong Station (Tung Chung or Airport Express line), Exit A2, and follow signs to the Star Ferry Pier waterfront. It's a short walk from there.
   - q: Is it worth combining with anything else nearby?
-    a: >-
-      Yes — it sits right by the Star Ferry Pier and Central Harbourfront, and
-      lines up well with the nightly Symphony of Lights show at 8pm.
+    a: Yes, it sits right by the Star Ferry Pier and Central Harbourfront, and lines up well with the nightly Symphony of Lights show at 8pm.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-06'

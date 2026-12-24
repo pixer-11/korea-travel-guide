@@ -1,10 +1,6 @@
 ---
 title: 'The Piper''s Rest: Where to Eat in Edinburgh (4.6★)'
-description: >-
-  The Piper's Rest is a mid-range pub at 3 Hunter Square in Edinburgh's Old
-  Town, just off the Royal Mile beside the Tron Kirk, serving pub plates,
-  Scottish craft beer and cocktails from 10am to 1am every day. 4.6★ (3,775
-  reviews) — what visitors say, hours, and tips.
+description: The Piper's Rest is a mid-range pub at 3 Hunter Square in Edinburgh's Old Town, just off the Royal Mile beside the Tron Kirk, serving pub plates, Scottish craft beer and cocktails from 10am to 1am every day. 4.6★ (3,775 reviews). What visitors say, hours, and tips.
 country: United Kingdom
 region: Edinburgh
 category: restaurant

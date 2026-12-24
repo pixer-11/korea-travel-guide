@@ -1,6 +1,6 @@
 ---
 title: "Bow Falls: Banff Travel Guide (4.7★)"
-description: "Bow Falls sits on the edge of Banff town, a short walk from downtown along the Bow River. 4.7★ (662 reviews) — what visitors say, hours, and tips."
+description: Bow Falls sits on the edge of Banff town, a short walk from downtown along the Bow River. 4.7★ (662 reviews). What visitors say, hours, and tips.
 country: "Canada"
 region: "Banff"
 category: "hidden-gem"

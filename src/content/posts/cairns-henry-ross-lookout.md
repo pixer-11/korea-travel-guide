@@ -1,6 +1,6 @@
 ---
 title: "Henry Ross Lookout: Cairns Travel Guide (4.5★)"
-description: "Henry Ross Lookout is a roadside viewpoint on the Kennedy Highway as it climbs the Macalister Range between Smithfield, on Cairns' northern edge, and Kuranda. 4.5★ (357 reviews) — what visitors say, hours, and tips."
+description: Henry Ross Lookout is a roadside viewpoint on the Kennedy Highway as it climbs the Macalister Range between Smithfield, on Cairns' northern edge, and Kuranda. 4.5★ (357 reviews). What visitors say, hours, and tips.
 country: "Australia"
 region: "Cairns"
 category: "attraction"

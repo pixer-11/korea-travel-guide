@@ -1,6 +1,6 @@
 ---
 title: "Nidec Kyoto Tower: Travel Guide (4.2★)"
-description: "Nidec Kyoto Tower stands directly across from Kyoto Station in Shimogyo Ward, and its observation deck at 100 metres is the quickest way to see the whole Kyoto basin in one sweep. 4.2★ (18,629 reviews) — what visitors say, hours, and tips."
+description: Nidec Kyoto Tower stands directly across from Kyoto Station in Shimogyo Ward, and its observation deck at 100 metres is the quickest way to see the whole Kyoto basin in one sweep. 4.2★ (18,629 reviews). What visitors say, hours, and tips.
 country: "Japan"
 region: "Kyoto"
 category: "attraction"

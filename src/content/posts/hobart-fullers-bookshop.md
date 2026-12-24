@@ -1,6 +1,6 @@
 ---
 title: "Fullers Bookshop: Hobart Travel Guide (4.7★)"
-description: "Fullers Bookshop sits at 131 Collins St in Hobart's CBD, a short walk from Franklin Square and the Elizabeth Street Mall. 4.7★ (843 reviews) — what visitors say, hours, and tips."
+description: Fullers Bookshop sits at 131 Collins St in Hobart's CBD, a short walk from Franklin Square and the Elizabeth Street Mall. 4.7★ (843 reviews). What visitors say, hours, and tips.
 country: "Australia"
 region: "Hobart"
 category: "hidden-gem"

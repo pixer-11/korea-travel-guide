@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: glasgow-category-is-books
-srcHash: '8a8cdf99bfe3'
+srcHash: '6cd0c818890e'
 title: Category Is Books：格拉斯哥旅行指南（5.0★）
 description: Category Is Books 是一家独立酷儿书店，位于格拉斯哥南区戈文希尔（Govanhill）的 34 Allison Street，从女王公园站（Queens Park）步行过去不远。评分5.0★（260条评价），本文汇总访客评价、营业时间和实用贴士。
 quickAnswer: Category Is Books 是格拉斯哥南区戈文希尔（Govanhill）的一家独立酷儿书店，地址为 34 Allison Street，离女王公园站（Queens Park）只有几步路。书店目前仅在周四至周日营业，时间为上午11点–下午5点，周一至周三不开门。逛完书店，可以顺路去女王公园散散步，或者在艾莉森街上吃顿饭。

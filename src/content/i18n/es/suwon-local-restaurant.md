@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: suwon-local-restaurant
-srcHash: '1e0e16b38bd3'
+srcHash: 'ec681f8f3751'
 title: Restaurantes locales en Suwon
 description: El plato insignia de Suwon es el wang-galbi, costillas de res de tamaño gigante, que se disfrutan mejor cerca de la Puerta Paldalmun (Paldalmun Gate) y el Mercado Yeongdong, en el casco histórico.
 quickAnswer: El plato insignia de Suwon es el wang-galbi, costillas de res de tamaño gigante, que se disfrutan mejor cerca de la Puerta Paldalmun (Paldalmun Gate) y el Mercado Yeongdong, en el casco histórico. Ve con hambre por la noche, combínalo con un paseo por la Fortaleza Hwaseong (Hwaseong Fortress), y llega a la zona a través de la Estación de Suwon (Suwon Station, Línea 1) y luego un breve trayecto en taxi o autobús.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cómo llego al distrito de restaurantes de Suwon desde Seúl?
     a: Toma la Línea 1 del metro hasta la Estación de Suwon (Suwon Station) (entre 1 y 1,5 horas desde el centro de Seúl) o un tren KTX/ITX (aproximadamente 30-45 minutos), y luego un breve trayecto en autobús o taxi (10-15 minutos) hasta la Puerta Paldalmun (Paldalmun Gate), el centro de la zona gastronómica histórica.
   - q: ¿Cuál es el plato imprescindible en Suwon?
-    a: El galbi de Suwon — costillas de res gruesas a la parrilla — es el plato insignia de la ciudad, y se encuentra mejor en los restaurantes agrupados cerca de la Puerta Paldalmun y el Mercado Yeongdong de Suwon.
+    a: El galbi de Suwon (costillas de res gruesas a la parrilla) es el plato insignia de la ciudad, y se encuentra mejor en los restaurantes agrupados cerca de la Puerta Paldalmun y el Mercado Yeongdong de Suwon.
   - q: ¿Cuánto cuesta normalmente una comida de galbi de Suwon?
     a: Los precios varían según el restaurante y el corte, y cambian con el tiempo, así que lo mejor es consultar los menús actuales en el lugar o a través de Naver Map/KakaoMap en lugar de basarse en cifras fijas.
   - q: ¿Cuánto tiempo debo planear para una visita combinando comida y turismo?
@@ -33,7 +33,7 @@ Muchos visitantes optan por bajarse en la **Estación de Suwon, Línea 1**, y ha
 ## Qué comer y dónde buscar
 
 - **Galbi de Suwon**: Busca los restaurantes agrupados a lo largo de las calles que se extienden desde Paldalmun, particularmente hacia la zona históricamente conocida como "la Calle del Galbi" (Galbi Street), cerca del Mercado Yeongdong de Suwon. Estos lugares se especializan en costillas de res gruesas, marinadas o sin marinar, asadas en la mesa, generalmente servidas con una ligera sopa de rábano (galbitang) como acompañamiento o plato aparte.
-- **Mercado Yeongdong y Mercado Jidong de Suwon**: Mercados tradicionales a poca distancia a pie de la Puerta Paldalmun, ideales para bocadillos callejeros — prueba el **tteokbokki**, el **sundae** (embutido coreano de sangre) y productos de temporada. Estos mercados destacan tanto por su ambiente como por su comida, con puestos de generaciones que en muchos casos siguen siendo administrados por las familias originales.
+- **Mercado Yeongdong y Mercado Jidong de Suwon**: Mercados tradicionales a poca distancia a pie de la Puerta Paldalmun, ideales para bocadillos callejeros. Prueba el **tteokbokki**, el **sundae** (embutido coreano de sangre) y productos de temporada. Estos mercados destacan tanto por su ambiente como por su comida, con puestos de generaciones que en muchos casos siguen siendo administrados por las familias originales.
 - **Mercado nocturno de la Puerta Paldalmun**: En años anteriores, Suwon ha organizado eventos de mercado nocturno cerca de la puerta con food trucks y pequeños vendedores; conviene verificar los horarios vigentes localmente, ya que son estacionales y no siempre están en funcionamiento.
 - **Zonas de Hwaseomun y Janganmun**: Las puertas norte y oeste de la fortaleza tienen sus propios grupos más pequeños de restaurantes, generalmente más tranquilos y locales que el lado de Paldalmun, que vale la pena explorar si se recorre toda la muralla de la fortaleza (unos 5,7 km, 2-3 horas a pie).
 
@@ -45,7 +45,7 @@ Si visitas el fin de semana, llegar antes del mediodía o después de las 2 p.m.
 
 ## Cerca de allí y consejos prácticos
 
-- El **Palacio Hwaseong Haenggung (Hwaseong Haenggung Palace)**, el antiguo palacio temporal del rey Jeongjo, está a 5-10 minutos a pie de Paldalmun y combina naturalmente con una comida — muchos visitantes hacen palacio, luego mercado y luego galbi en un recorrido de una tarde.
+- El **Palacio Hwaseong Haenggung (Hwaseong Haenggung Palace)**, el antiguo palacio temporal del rey Jeongjo, está a 5-10 minutos a pie de Paldalmun y combina naturalmente con una comida. Muchos visitantes hacen palacio, luego mercado y luego galbi en un recorrido de una tarde.
 - Los restaurantes de galbi de Suwon suelen exigir un pedido mínimo (por lo general dos porciones) para el asado en la mesa, así que los viajeros que van solos quizás quieran consultar las políticas antes de sentarse, o buscar galbitang (sopa) en su lugar, que normalmente se sirve de manera individual.
 - El efectivo todavía es preferido en algunos puestos de mercado más pequeños, aunque el pago con tarjeta es habitual en los restaurantes con servicio de mesa.
 - Confirma los horarios de apertura y los precios actuales directamente en cada restaurante o a través de una aplicación de mapas coreana (Naver Map o KakaoMap), ya que las reseñas en inglés de los locales más pequeños suelen estar desactualizadas.

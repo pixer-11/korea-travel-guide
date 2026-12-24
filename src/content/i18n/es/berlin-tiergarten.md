@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: berlin-tiergarten
-srcHash: '10d5c3ce6e37'
+srcHash: '31167bb778c4'
 title: 'Tiergarten: guía de viaje de Berlín (4.6★)'
 description: 'El Tiergarten, el parque más grande y antiguo de Berlín, es un bosque de lagos y praderas que se extiende desde la Puerta de Brandeburgo hacia el oeste, hasta Zoologischer Garten, entre los distritos de Mitte y Tiergarten, con la Columna de la Victoria en su centro. 4.6★ (24,891 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: El Tiergarten es el parque más grande y antiguo de Berlín. Entre los distritos de Mitte y Tiergarten, este bosque de lagos y praderas se extiende desde la Puerta de Brandeburgo hacia el oeste hasta Zoologischer Garten, con la Columna de la Victoria en su centro. Abre las 24 horas. Los fines de semana conviene ir de 7am–9am, ya que de 10am–8pm los caminos y el césped se llenan de gente.

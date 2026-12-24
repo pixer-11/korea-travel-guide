@@ -1,10 +1,6 @@
 ---
 title: 'People''s Park: Chengdu Travel Guide (4.5★)'
-description: >-
-  People's Park is Chengdu's classic slice of everyday life — a shaded,
-  pond-side park in Qing Yang District best known for the Heming Teahouse,
-  ear-cleaners, and locals playing mahjong under the trees. 4.5★ (1,214 reviews)
-  — what visitors say, hours, and tips.
+description: People's Park is Chengdu's classic slice of everyday life — a shaded, pond-side park in Qing Yang District best known for the Heming Teahouse, ear-cleaners, and locals playing mahjong under the trees. 4.5★ (1,214 reviews). What visitors say, hours, and tips.
 country: China
 region: Chengdu
 category: attraction

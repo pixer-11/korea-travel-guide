@@ -1,10 +1,6 @@
 ---
 title: 'Hanging Garden: Mumbai Travel Guide (4.2★)'
-description: >-
-  Hanging Garden (also called Pherozeshah Mehta Gardens) sits atop Malabar Hill
-  in Mumbai, open daily 5am–9pm, and it's best visited early morning or right
-  after sunrise for cool air and clear Arabian Sea views. 4.2★ (38,142 reviews)
-  — what visitors say, hours, and tips.
+description: Hanging Garden (also called Pherozeshah Mehta Gardens) sits atop Malabar Hill in Mumbai, open daily 5am–9pm, and it's best visited early morning or right after sunrise for cool air and clear Arabian Sea views. 4.2★ (38,142 reviews). What visitors say, hours, and tips.
 country: India
 region: Mumbai
 category: attraction
@@ -69,25 +65,15 @@ quickAnswer: >-
   about 45 minutes to an hour.
 faq:
   - q: What are Hanging Garden's opening hours?
-    a: >-
-      It's open every day from 5:00 AM to 9:00 PM, so both sunrise and sunset
-      visits are possible.
+    a: It's open every day from 5:00 AM to 9:00 PM, so both sunrise and sunset visits are possible.
   - q: Is there an entry fee?
-    a: >-
-      Entry has generally been free, though small charges for parking or cameras
-      can apply — confirm at the gate since these details can change.
+    a: Entry has generally been free, though small charges for parking or cameras can apply. Confirm at the gate since these details can change.
   - q: When is the quietest time to visit?
-    a: >-
-      Early morning right after opening is calmest. Avoid weekend afternoons
-      between 3pm and 9pm, when crowds are heaviest.
+    a: Early morning right after opening is calmest. Avoid weekend afternoons between 3pm and 9pm, when crowds are heaviest.
   - q: How long should I plan to spend there?
-    a: >-
-      Most visitors spend 45 minutes to an hour, longer if you pair it with
-      Kamala Nehru Park just across the road.
+    a: Most visitors spend 45 minutes to an hour, longer if you pair it with Kamala Nehru Park just across the road.
   - q: How do I get to Hanging Garden?
-    a: >-
-      There's no direct train station — take a taxi or app-cab up Malabar Hill's
-      Ridge Road, since autorickshaws aren't permitted on this stretch.
+    a: There's no direct train station. Take a taxi or app-cab up Malabar Hill's Ridge Road, since autorickshaws aren't permitted on this stretch.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-19'

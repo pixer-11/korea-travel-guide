@@ -1,6 +1,6 @@
 ---
 title: "Mirador El Condor: Puno Travel Guide (4.3★)"
-description: "Mirador El Condor sits above Puno at kilómetro 6 on the road to Laraqueri, with a wide view over the city and the Bay of Puno on Lake Titicaca. 4.3★ (1,247 reviews) — what visitors say, hours, and tips."
+description: Mirador El Condor sits above Puno at kilómetro 6 on the road to Laraqueri, with a wide view over the city and the Bay of Puno on Lake Titicaca. 4.3★ (1,247 reviews). What visitors say, hours, and tips.
 country: "Peru"
 region: "Puno"
 category: "attraction"

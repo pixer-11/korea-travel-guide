@@ -14,14 +14,14 @@ gallery: []
 tags:
   - kuala lumpur
   - new & trending
-quickAnswer: Sabato's is a buzzy Italian-American restaurant inside Kimpton Naluria at Tun Razak Exchange (TRX) in Kuala Lumpur, built around a 1970s New York disco theme and hearty red-sauce classics. It's best for a lively dinner with a group rather than a quiet meal — go on a weeknight if you want a shot at walking in, otherwise book ahead. Pair it with a stroll through TRX's park and mall, and confirm current hours/reservation policy directly with the hotel before heading over.
+quickAnswer: Sabato's is a buzzy Italian-American restaurant inside Kimpton Naluria at Tun Razak Exchange (TRX) in Kuala Lumpur, built around a 1970s New York disco theme and hearty red-sauce classics. It's best for a lively dinner with a group rather than a quiet meal. Go on a weeknight if you want a shot at walking in, otherwise book ahead. Pair it with a stroll through TRX's park and mall, and confirm current hours/reservation policy directly with the hotel before heading over.
 faq:
   - q: Where exactly is Sabato's located?
     a: It's inside Kimpton Naluria hotel in Tun Razak Exchange (TRX), Kuala Lumpur's newer financial and lifestyle district.
   - q: How do I get there without a car?
     a: Take the MRT Kajang Line (or Circle Line) to TRX station, then walk via the development's covered walkways directly to the TRX complex and Kimpton Naluria.
   - q: Do I need a reservation?
-    a: Yes, it's advisable — as a newly opened, trending restaurant it draws strong demand, especially on weekend evenings, so book ahead through the hotel rather than relying on a walk-in table.
+    a: Yes, it's advisable. As a newly opened, trending restaurant it draws strong demand, especially on weekend evenings, so book ahead through the hotel rather than relying on a walk-in table.
   - q: What kind of food does Sabato's serve?
     a: Italian-American red-sauce classics in generous, shareable portions, styled around a 1970s New York restaurant concept rather than modern fine dining.
   - q: What's the best time to visit?
@@ -42,13 +42,13 @@ TRX is one of Kuala Lumpur's newest business and lifestyle districts, purpose-bu
 
 If arriving by car or e-hailing (Grab is the standard app locally), the hotel has porte-cochère drop-off, and TRX has multiple paid parking structures tied to the mall.
 
-Because Sabato's sits within a hotel in a still-developing district, it's worth confirming the exact entrance and whether the restaurant is accessed from the hotel lobby or a separate street-level entry — signage in newer KL developments can lag behind opening buzz.
+Because Sabato's sits within a hotel in a still-developing district, it's worth confirming the exact entrance and whether the restaurant is accessed from the hotel lobby or a separate street-level entry. Signage in newer KL developments can lag behind opening buzz.
 
 ## What to expect at the table
 
 The menu draws on Italian-American red-sauce classics — the genre that made Sabato's-style restaurants a staple of old-school New York dining: think generous portions, family-style pastas, and comfort-forward dishes rather than delicate small plates. The restaurant's identity is built around abundance and nostalgia rather than austere fine dining, so come hungry and ready to share rather than expecting a tasting-menu pace.
 
-Given its status as a newly opened, trending spot, exact menu items and prices aren't fixed points to rely on here — treat the specific dishes and price range as something to check via the restaurant's own channels or the Kimpton Naluria website closer to your visit, since new openings often adjust their menus in the first months.
+Given its status as a newly opened, trending spot, exact menu items and prices aren't fixed points to rely on here. Treat the specific dishes and price range as something to check via the restaurant's own channels or the Kimpton Naluria website closer to your visit, since new openings often adjust their menus in the first months.
 
 ## When to go and how to plan
 

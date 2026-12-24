@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: macau-red-market
-srcHash: '5d13aa8df512'
+srcHash: 'bc074f271a53'
 title: 'Mercado Rojo: guía de viaje de Macao (4.0★)'
 description: 'El Mercado Rojo (紅街市) es un mercado de abastos art déco de 1936 que sigue en plena actividad. Se encuentra en el 125 de la Avenida do Almirante Lacerda, en el norte de la península de Macao, a pocos pasos del barrio de las Tres Lámparas. 4.0★ (449 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En el 125 de la Avenida do Almirante Lacerda, en el norte de la península de Macao y a pocos pasos del barrio de las Tres Lámparas, se alza el Mercado Rojo (紅街市), un mercado de abastos art déco construido en 1936 que nunca ha dejado de funcionar. Abre todos los días de 6:00 AM a 7:00 PM. Tanto entre semana como en fin de semana, la franja más tranquila va de 7am a 9am. Conviene evitar los fines de semana entre las 11am y las 7pm, cuando el mercado registra su mayor afluencia.

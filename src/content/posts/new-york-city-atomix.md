@@ -1,6 +1,6 @@
 ---
 title: 'Atomix: Where to Eat in New York City'
-description: 'Atomix in New York City, United States — a new/trending spot: what it is, where it is, and how to visit.'
+description: Atomix is the two-Michelin-starred Korean tasting-menu restaurant from Junghyun "JP" and Ellia Park, tucked into the Koreatown-adjacent stretch near Madison Square Park — currently No.7 on North America's 50 Best Restaurants 2026 list.
 country: United States
 region: "New York"
 category: restaurant
@@ -19,9 +19,9 @@ tags:
 quickAnswer: Atomix is the two-Michelin-starred Korean tasting-menu restaurant from Junghyun "JP" and Ellia Park, tucked into the Koreatown-adjacent stretch near Madison Square Park — currently No.7 on North America's 50 Best Restaurants 2026 list. It's a 12-course, hours-long, book-well-ahead experience rather than a walk-in dinner, so reserve as early as the system allows and confirm current hours, seating times, and pricing directly with the restaurant before you plan around it.
 faq:
   - q: Do I need a reservation for Atomix?
-    a: Yes — it's booking-only, no walk-ins, and given its No.7 North America's 50 Best ranking, tables go fast once released. Book as early as the reservation platform allows.
+    a: Yes, it's booking-only, no walk-ins, and given its No.7 North America's 50 Best ranking, tables go fast once released. Book as early as the reservation platform allows.
   - q: How long does the meal take?
-    a: It's a 12-course tasting menu, so plan for a multi-hour seating rather than a quick dinner — arrive with an open evening, not a tight schedule.
+    a: It's a 12-course tasting menu, so plan for a multi-hour seating rather than a quick dinner. Arrive with an open evening, not a tight schedule.
   - q: What's the closest subway station?
     a: The restaurant is in the NoMad/Koreatown-adjacent area near Madison Square Park, served by the N/Q/R/W and 6 trains at nearby 23rd Street and 28th Street stations.
   - q: How much does dinner cost?

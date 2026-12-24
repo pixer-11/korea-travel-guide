@@ -1,6 +1,6 @@
 ---
 title: "Museo del Fin del Mundo: Ushuaia Travel Guide (4.3★)"
-description: "Museo del Fin del Mundo is a compact history and natural-history museum on Av. Maipú 173, on Ushuaia's waterfront across from the tourist pier. 4.3★ (4,247 reviews) — what visitors say, hours, and tips."
+description: Museo del Fin del Mundo is a compact history and natural-history museum on Av. Maipú 173, on Ushuaia's waterfront across from the tourist pier. 4.3★ (4,247 reviews). What visitors say, hours, and tips.
 country: "Argentina"
 region: "Ushuaia"
 category: "attraction"

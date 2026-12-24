@@ -1,6 +1,6 @@
 ---
 title: "El Chaltén: El Chalten Travel Guide (4.8★)"
-description: "El Chaltén is a small trekking village on Avenida San Martín in Santa Cruz, Argentina, and the trailhead town for the Fitz Roy and Cerro Torre hikes in Los Glaciares National Park. 4.8★ (2,447 reviews) — what visitors say, hours, and tips."
+description: El Chaltén is a small trekking village on Avenida San Martín in Santa Cruz, Argentina, and the trailhead town for the Fitz Roy and Cerro Torre hikes in Los Glaciares National Park. 4.8★ (2,447 reviews). What visitors say, hours, and tips.
 country: "Argentina"
 region: "El Chalten"
 category: "attraction"

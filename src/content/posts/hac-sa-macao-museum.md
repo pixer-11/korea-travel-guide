@@ -1,6 +1,6 @@
 ---
 title: 'Macao Museum: Macau Peninsula Travel Guide (4.3★)'
-description: "The Macao Museum sits inside Mount Fortress (Fortaleza do Monte) on the Macau Peninsula, right above the Ruins of St. Paul's. 4.3★ (717 reviews) — what visitors say, hours, and tips."
+description: The Macao Museum sits inside Mount Fortress (Fortaleza do Monte) on the Macau Peninsula, right above the Ruins of St. Paul's. 4.3★ (717 reviews). What visitors say, hours, and tips.
 country: "Macau"
 region: Macau Peninsula
 category: "attraction"

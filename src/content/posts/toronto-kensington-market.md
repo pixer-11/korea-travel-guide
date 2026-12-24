@@ -1,6 +1,6 @@
 ---
 title: "Kensington Market: Toronto Travel Guide (4.5★)"
-description: "Kensington Market is a compact grid of narrow market streets in downtown Toronto, tucked between Spadina Avenue, Bathurst Street, College Street and Dundas Street West, right beside Chinatown. 4.5★ (426 reviews) — what visitors say, hours, and tips."
+description: Kensington Market is a compact grid of narrow market streets in downtown Toronto, tucked between Spadina Avenue, Bathurst Street, College Street and Dundas Street West, right beside Chinatown. 4.5★ (426 reviews). What visitors say, hours, and tips.
 country: "Canada"
 region: "Toronto"
 category: "hidden-gem"

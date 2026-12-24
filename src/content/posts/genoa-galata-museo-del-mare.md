@@ -1,10 +1,6 @@
 ---
 title: 'Galata Museo del Mare: Genoa Travel Guide (4.5★)'
-description: >-
-  Galata Museo del Mare, in Genoa's old port district, is Italy's largest
-  maritime museum: five floors of reconstructed galleys, a moored real
-  submarine, and Genoa's emigration history. 4.5★ (11,218 reviews) — what
-  visitors say, hours, and tips.
+description: 'Galata Museo del Mare, in Genoa''s old port district, is Italy''s largest maritime museum: five floors of reconstructed galleys, a moored real submarine, and Genoa''s emigration history. 4.5★ (11,218 reviews). What visitors say, hours, and tips.'
 country: Italy
 region: Genoa
 category: attraction

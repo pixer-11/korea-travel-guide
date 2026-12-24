@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tulum-gran-cenote
-srcHash: 'd4f5ff623dcb'
+srcHash: '4ea651cb6eb9'
 title: 'Gran Cenote: guía de viaje de Tulum (4.3★)'
 description: A unos 4 km al oeste del pueblo de Tulum, sobre la carretera Tulum–Cobá, se encuentra el Gran Cenote. Con 4.3★ (8,298 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: A unos 4 km al oeste del pueblo de Tulum, junto a la carretera Tulum–Cobá, se halla el Gran Cenote. Se trata de un cenote con caverna de roca caliza que cuenta con zonas de esnórquel, alquiler de equipo y pasarelas de madera. Calcule entre una y dos horas de visita y procure llegar a la hora de apertura para adelantarse a las camionetas de excursiones. Antes de ir, confirme el horario y el precio de entrada vigentes en la taquilla o en la ficha oficial.

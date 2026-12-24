@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bengaluru-bengaluru-palace
-srcHash: '99241adbff15'
+srcHash: 'c0bb75e92763'
 title: 'Palacio de Bengaluru: guía de viaje'
 description: El Palacio de Bengaluru, en Palace Road, en pleno centro de la ciudad, es una residencia real de estilo Tudor construida en la década de 1880 e inspirada en el castillo de Windsor, en Inglaterra.
 quickAnswer: El Palacio de Bengaluru, en Palace Road, en pleno centro de la ciudad, es una residencia real de estilo Tudor construida en la década de 1880 e inspirada en el castillo de Windsor (Windsor Castle), en Inglaterra, con torreones fortificados, interiores de madera tallada y jardines cuidados que hoy albergan conciertos y eventos. Reserva entre 60 y 90 minutos para el recorrido interior con audioguía, más tiempo extra si quieres pasear por los jardines. Es una parada muy popular, así que conviene ir en la primera hora tras la apertura un día de semana para evitar las tandas de grupos turísticos que llegan a media mañana.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cómo se llega al Palacio de Bengaluru en transporte público?
     a: Toma la línea verde (Green Line) del Namma Metro hasta la estación Mantri Square Sampige Road y luego camina o toma un breve trayecto en auto-rickshaw (unos 15-20 minutos a pie) hasta el palacio, en Palace Road.
   - q: ¿Se permite fotografiar dentro del palacio?
-    a: Sí, normalmente pagando una tarifa extra por cámara en la puerta, junto con la entrada — lleva algo de efectivo, ya que las tarifas y normas pueden cambiar.
+    a: Sí, normalmente pagando una tarifa extra por cámara en la puerta, junto con la entrada. Lleva algo de efectivo, ya que las tarifas y normas pueden cambiar.
   - q: ¿Hay otras cosas que hacer en el recinto además del recorrido por el palacio?
     a: 'Sí: los jardines incluyen un parque de atracciones con juegos y actividades como karting, y el césped acoge con regularidad grandes conciertos y eventos al aire libre, así que conviene comprobarlo antes de ir por si parte del recinto está cerrado por un evento privado.'
 ---

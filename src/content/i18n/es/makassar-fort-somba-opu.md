@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: makassar-fort-somba-opu
-srcHash: '4f6ab49c7f4a'
+srcHash: 'b9957ec3ef0d'
 title: 'Fuerte Somba Opu: Guía de viaje de Makassar (4,3★)'
 description: 'El Fuerte Somba Opu se encuentra en Barombong, al suroeste de Makassar: una reconstrucción de un fuerte del siglo XVI que fue sede del Sultanato de Gowa. 4,3★ (1.020 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: 'El Fuerte Somba Opu se encuentra en Barombong, al suroeste de Makassar: una reconstrucción de un fuerte del siglo XVI que fue sede del Sultanato de Gowa. Pasa bastante desapercibido en comparación con el Fuerte Rotterdam. Abre todos los días desde las 9:00 (hasta las 22:00 la mayoría de las noches, y hasta medianoche los sábados), y las horas más tranquilas son las mañanas de días laborables, entre las 9:00 y el mediodía. Conviene reservar entre una hora y una hora y media para recorrer las murallas y los terrenos.'

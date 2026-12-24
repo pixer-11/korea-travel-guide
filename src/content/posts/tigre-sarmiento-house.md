@@ -1,6 +1,6 @@
 ---
 title: "Sarmiento House: Tigre Travel Guide (4.5★)"
-description: "Sarmiento House is a small museum on an island in the Tigre Delta. 4.5★ (1,378 reviews) — what visitors say, hours, and tips."
+description: Sarmiento House is a small museum on an island in the Tigre Delta. 4.5★ (1,378 reviews). What visitors say, hours, and tips.
 country: "Argentina"
 region: "Tigre"
 category: "attraction"

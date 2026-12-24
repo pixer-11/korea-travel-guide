@@ -1,6 +1,6 @@
 ---
 title: "Best of All Lookout: Gold Coast Travel Guide (4.8★)"
-description: "Best of All Lookout sits at the very end of Repeater Station Road in Springbrook National Park, in the Gold Coast hinterland, about an hour or more by car from the coast. 4.8★ (1,456 reviews) — what visitors say, hours, and tips."
+description: Best of All Lookout sits at the very end of Repeater Station Road in Springbrook National Park, in the Gold Coast hinterland, about an hour or more by car from the coast. 4.8★ (1,456 reviews). What visitors say, hours, and tips.
 country: "Australia"
 region: "Gold Coast"
 category: "attraction"

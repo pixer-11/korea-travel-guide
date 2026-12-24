@@ -56,30 +56,15 @@ quickAnswer: >-
   want a proper sit-down meal away from Sentosa's tourist strip.
 faq:
   - q: How do I get to Fiamma without a car?
-    a: >-
-      Take the Sentosa Express monorail from VivoCity to Waterfront Station,
-      then a taxi, ride-hail, or Sentosa shuttle to Capella Singapore at 1 The
-      Knolls — it's on the island's quieter eastern side, away from the main
-      monorail stops.
+    a: Take the Sentosa Express monorail from VivoCity to Waterfront Station, then a taxi, ride-hail, or Sentosa shuttle to Capella Singapore at 1 The Knolls. It's on the island's quieter eastern side, away from the main monorail stops.
   - q: Do I need a reservation?
-    a: >-
-      Yes. As a hotel restaurant inside Capella Singapore, Fiamma is best booked
-      in advance directly through the hotel rather than relying on a walk-in
-      table.
+    a: Yes. As a hotel restaurant inside Capella Singapore, Fiamma is best booked in advance directly through the hotel rather than relying on a walk-in table.
   - q: What kind of food does Fiamma serve?
-    a: >-
-      Modern Italian cuisine — handmade pasta, seafood, wood-fired or grilled
-      mains, and a wine-focused pairing menu, geared toward a multi-course
-      dinner rather than a quick meal.
+    a: Modern Italian cuisine — handmade pasta, seafood, wood-fired or grilled mains, and a wine-focused pairing menu, geared toward a multi-course dinner rather than a quick meal.
   - q: How long should I plan for a meal here?
-    a: >-
-      Budget 90 minutes to two hours for a full dinner with multiple courses,
-      plus extra time before or after to enjoy Capella's grounds.
+    a: Budget 90 minutes to two hours for a full dinner with multiple courses, plus extra time before or after to enjoy Capella's grounds.
   - q: What else is nearby if I want to make a day of it?
-    a: >-
-      Tanjong Beach and Sentosa's eastern boardwalk trails are both close by and
-      make a good calmer pairing with dinner, away from the busier western
-      attractions like Siloso Beach and Universal Studios.
+    a: Tanjong Beach and Sentosa's eastern boardwalk trails are both close by and make a good calmer pairing with dinner, away from the busier western attractions like Siloso Beach and Universal Studios.
 aiGenerated: true
 galleryAddedOn: '2026-11-08'
 updatedDate: '2026-11-18'

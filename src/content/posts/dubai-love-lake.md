@@ -42,13 +42,7 @@ place:
 tags:
   - dubai
   - hidden gem
-quickAnswer: >-
-  Love Lake is a pair of heart-shaped, man-made lakes in the Al Qudra desert
-  area (Saih Al Salam), part of Dubai's Al Qudra Lakes chain, best visited at
-  sunrise or sunset for cooler temperatures and better light. It's a car-only
-  destination — bring your own vehicle or a taxi/rental — with a viewing deck,
-  walking trails, and picnic spots, and it's free to enter. Expect crowds; this
-  is a well-known, heavily photographed attraction, not a secret escape.
+quickAnswer: Love Lake is a pair of heart-shaped, man-made lakes in the Al Qudra desert area (Saih Al Salam), part of Dubai's Al Qudra Lakes chain, best visited at sunrise or sunset for cooler temperatures and better light. It's a car-only destination (bring your own vehicle or a taxi/rental) with a viewing deck, walking trails, and picnic spots, and it's free to enter. Expect crowds; this is a well-known, heavily photographed attraction, not a secret escape.
 faq:
   - q: How do I get to Love Lake without a car?
     a: >-

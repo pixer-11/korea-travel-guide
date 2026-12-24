@@ -1,6 +1,6 @@
 ---
 title: "Firth Tower Reserve and Museum: Matamata Travel Guide (4.6★)"
-description: "Firth Tower Reserve and Museum is on Tower Road, about 3km northeast of central Matamata. 4.6★ (409 reviews) — what visitors say, hours, and tips."
+description: Firth Tower Reserve and Museum is on Tower Road, about 3km northeast of central Matamata. 4.6★ (409 reviews). What visitors say, hours, and tips.
 country: "New Zealand"
 region: "Matamata"
 category: "attraction"

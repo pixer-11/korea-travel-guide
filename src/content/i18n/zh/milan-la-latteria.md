@@ -1,9 +1,9 @@
 ---
 lang: zh
 slug: milan-la-latteria
-srcHash: 'e1ce315935dc'
+srcHash: 'a29633c8e2bf'
 title: 米兰La Latteria旅行指南
-description: 意大利米兰新晋人气餐馆La Latteria：这是一家什么样的店、位于何处、如何前往品尝，一文说清。
+description: La Latteria是米兰一家小小的意面家常馆，不接受预订。
 quickAnswer: La Latteria是米兰一家小小的意面家常馆，不接受预订。2023年，原店主玛丽亚和阿图罗被迫关门歇业；2025年，维多利亚·洛罗·皮亚纳（Vittoria Loro Piana）出手相助，这家店才免于永久关张。它没有官网，没有社交媒体账号，也没有订座电话：想吃就得亲自上门排队，再挤进屈指可数的几张餐桌之一。如果不想久等又想吃上一顿，最好挑工作日早点去。
 faq:
   - q: 去La Latteria需要预订吗？

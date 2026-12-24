@@ -1,9 +1,6 @@
 ---
 title: 'Okayama Castle: Travel Guide (4.3★)'
-description: >-
-  Okayama Castle sits in Marunouchi, Kita Ward, across the Asahi River from
-  Korakuen Garden in central Okayama. It's a short tram ride from JR Okayama
-  Station. 4.3★ (10,595 reviews) — what visitors say, hours, and tips.
+description: Okayama Castle sits in Marunouchi, Kita Ward, across the Asahi River from Korakuen Garden in central Okayama. It's a short tram ride from JR Okayama Station. 4.3★ (10,595 reviews). What visitors say, hours, and tips.
 country: Japan
 region: Okayama
 category: attraction

@@ -1,9 +1,6 @@
 ---
 title: 'Palacio de las Dueñas: Seville Travel Guide (4.4★)'
-description: >-
-  Palacio de las Dueñas is a privately owned 15th-century palace in Seville's
-  Casco Antiguo, still part-occupied by the Alba family, open daily 10am to 7pm.
-  4.4★ (12,131 reviews) — what visitors say, hours, and tips.
+description: Palacio de las Dueñas is a privately owned 15th-century palace in Seville's Casco Antiguo, still part-occupied by the Alba family, open daily 10am to 7pm. 4.4★ (12,131 reviews). What visitors say, hours, and tips.
 country: Spain
 region: Seville
 category: attraction

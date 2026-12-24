@@ -1,6 +1,6 @@
 ---
 title: 'Chipotle Gangnam: Seoul Travel Guide'
-description: 'Chipotle Gangnam in Seoul, South Korea — a new/trending spot: what it is, where it is, and how to visit.'
+description: Chipotle Gangnam is the chain's first restaurant in Asia, opened in early September 2026 in Seoul's Gangnam district.
 country: South Korea
 region: Seoul
 category: trendy

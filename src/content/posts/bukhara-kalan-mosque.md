@@ -1,9 +1,6 @@
 ---
 title: 'Kalan Mosque: Bukhara Travel Guide (4.8★)'
-description: >-
-  Kalan Mosque sits at the heart of the Po-i-Kalyan complex in central Bukhara,
-  right beside the Kalyan Minaret and the Mir-i-Arab Madrasa. 4.8★ (1,657
-  reviews) — what visitors say, hours, and tips.
+description: Kalan Mosque sits at the heart of the Po-i-Kalyan complex in central Bukhara, right beside the Kalyan Minaret and the Mir-i-Arab Madrasa. 4.8★ (1,657 reviews). What visitors say, hours, and tips.
 country: Uzbekistan
 region: Bukhara
 category: attraction

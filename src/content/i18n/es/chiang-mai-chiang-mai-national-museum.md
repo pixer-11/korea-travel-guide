@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: chiang-mai-chiang-mai-national-museum
-srcHash: '766339e1bbdf'
+srcHash: '03a9bc19f2b9'
 title: 'Museo Nacional de Chiang Mai: Guía de viaje (4.2★)'
-description: El Museo Nacional de Chiang Mai (Chiang Mai National Museum), en el límite norte de la ciudad antigua cerca de Wat Jet Yot, es la mejor parada única para comprender la historia lanna, el arte budista y la cultura del norte de Tailandia antes o después de explorar los templos. 4.2★ (989 reseñas) — qué dicen los visitantes, horarios y consejos.
+description: El Museo Nacional de Chiang Mai (Chiang Mai National Museum), en el límite norte de la ciudad antigua cerca de Wat Jet Yot, es la mejor parada única para comprender la historia lanna, el arte budista y la cultura del norte de Tailandia antes o después de explorar los templos. 4.2★ (989 reseñas). Qué dicen los visitantes, horarios y consejos.
 quickAnswer: El Museo Nacional de Chiang Mai (Chiang Mai National Museum), en el límite norte de la ciudad antigua cerca de Wat Jet Yot, es la mejor parada única para comprender la historia lanna, el arte budista y la cultura del norte de Tailandia antes o después de explorar los templos. Calcula entre 1.5 y 2 horas, ve en las horas más frescas de la mañana para recorrer el terreno cómodamente, y combínalo con el vecino Wat Jet Yot para una excursión de medio día. Verifica el horario de apertura actual y cualquier tarifa de entrada antes de ir, ya que pueden cambiar.
 faq:
   - q: ¿Cuánto tiempo debería pasar en el Museo Nacional de Chiang Mai?
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuál es el mejor momento del día para visitarlo?
     a: Las mañanas son las más tranquilas, antes de que lleguen los grupos de turistas del circuito de templos de la ciudad antigua al vecino Wat Jet Yot. Los meses más frescos (noviembre–febrero) también hacen que el patio exterior resulte más agradable.
   - q: ¿Puedo combinarlo con otra atracción cercana?
-    a: Sí — Wat Jet Yot, el templo de siete chedis del siglo XV, está justo al lado del museo, lo que lo convierte en una combinación natural para medio día.
+    a: Sí, Wat Jet Yot, el templo de siete chedis del siglo XV, está justo al lado del museo, lo que lo convierte en una combinación natural para medio día.
   - q: ¿Necesito reservar entradas con antelación?
     a: No, normalmente no hay tanta afluencia como para requerir reserva. Lleva efectivo para la entrada y verifica el horario y el precio actuales antes de ir, ya que pueden cambiar.
 ---

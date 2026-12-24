@@ -1,9 +1,6 @@
 ---
 title: 'Cadlao Lagoon: El Nido Travel Guide (4.8★)'
-description: >-
-  Cadlao Lagoon is a quiet, jade-green pocket of water tucked against Cadlao
-  Island's cliffs, reachable only by boat from El Nido town. 4.8★ (232 reviews)
-  — what visitors say, hours, and tips.
+description: Cadlao Lagoon is a quiet, jade-green pocket of water tucked against Cadlao Island's cliffs, reachable only by boat from El Nido town. 4.8★ (232 reviews). What visitors say, hours, and tips.
 country: Philippines
 region: El Nido
 category: attraction

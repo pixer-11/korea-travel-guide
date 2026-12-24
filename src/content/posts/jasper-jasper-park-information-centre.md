@@ -1,6 +1,6 @@
 ---
 title: "Jasper Park Information Centre: Travel Guide (4.6★)"
-description: "The Jasper Park Information Centre is the stone-and-timber building at 500 Connaught Drive in downtown Jasper, Alberta, where Parks Canada and local tourism staff give out trail conditions, maps and passes for Jasper National Park. 4.6★ (3,066 reviews) — what visitors say, hours, and tips."
+description: The Jasper Park Information Centre is the stone-and-timber building at 500 Connaught Drive in downtown Jasper, Alberta, where Parks Canada and local tourism staff give out trail conditions, maps and passes for Jasper National Park. 4.6★ (3,066 reviews). What visitors say, hours, and tips.
 country: "Canada"
 region: "Jasper"
 category: "hidden-gem"

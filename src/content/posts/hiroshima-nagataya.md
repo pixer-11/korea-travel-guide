@@ -1,10 +1,6 @@
 ---
 title: 'Nagataya: Where to Eat in Hiroshima'
-description: >-
-  Nagataya is a long-running okonomiyaki counter-and-teppan restaurant in
-  Otemachi, Naka Ward, a short walk from the Peace Memorial Park — order the
-  classic Hiroshima-style "soba-iri" okonomiyaki with pork and egg, or ask about
-  the vegan/vegetarian version.
+description: Nagataya is a long-running okonomiyaki counter-and-teppan restaurant in Otemachi, Naka Ward, a short walk from the Peace Memorial Park. Order the classic Hiroshima-style "soba-iri" okonomiyaki with pork and egg, or ask about the vegan/vegetarian version.
 country: Japan
 region: Hiroshima
 category: restaurant
@@ -62,39 +58,18 @@ place:
 tags:
   - hiroshima
   - street food
-quickAnswer: >-
-  Nagataya is a long-running okonomiyaki counter-and-teppan restaurant in
-  Otemachi, Naka Ward, a short walk from the Peace Memorial Park — order the
-  classic Hiroshima-style "soba-iri" okonomiyaki with pork and egg, or ask about
-  the vegan/vegetarian version. Expect a modest, no-frills room with a hot iron
-  griddle in front of you, cash-friendly pricing (¥¥ range), and a wait at peak
-  lunch and dinner hours since it holds a 4.4 rating across more than 3,300
-  reviews.
+quickAnswer: Nagataya is a long-running okonomiyaki counter-and-teppan restaurant in Otemachi, Naka Ward, a short walk from the Peace Memorial Park. Order the classic Hiroshima-style "soba-iri" okonomiyaki with pork and egg, or ask about the vegan/vegetarian version. Expect a modest, no-frills room with a hot iron griddle in front of you, cash-friendly pricing (¥¥ range), and a wait at peak lunch and dinner hours since it holds a 4.4 rating across more than 3,300 reviews.
 faq:
   - q: How do I get to Nagataya without a car?
-    a: >-
-      Take the Hiroshima streetcar (tram) to Chuden-mae or Fukuromachi station
-      and walk a few minutes to Otemachi 1-chome; from Hiroshima Station it's
-      about a 15-20 minute tram ride.
+    a: Take the Hiroshima streetcar (tram) to Chuden-mae or Fukuromachi station and walk a few minutes to Otemachi 1-chome; from Hiroshima Station it's about a 15-20 minute tram ride.
   - q: Does Nagataya have vegan or vegetarian options?
-    a: >-
-      Yes — it's known for offering a vegan/vegetarian version of okonomiyaki,
-      typically swapping out the pork and adjusting the sauce. Confirm specifics
-      with staff when ordering.
+    a: Yes, it's known for offering a vegan/vegetarian version of okonomiyaki, typically swapping out the pork and adjusting the sauce. Confirm specifics with staff when ordering.
   - q: How much does a meal cost?
-    a: >-
-      It falls in the moderate price range (price level 2 out of 4), roughly
-      comparable to a casual sit-down lunch in central Hiroshima. Confirm
-      current menu prices on-site since they can change.
+    a: It falls in the moderate price range (price level 2 out of 4), roughly comparable to a casual sit-down lunch in central Hiroshima. Confirm current menu prices on-site since they can change.
   - q: How long should I plan to spend there?
-    a: >-
-      Budget 45 minutes to an hour for a counter meal, plus potential wait time
-      during lunch or dinner peak hours given its popularity.
+    a: Budget 45 minutes to an hour for a counter meal, plus potential wait time during lunch or dinner peak hours given its popularity.
   - q: What else is nearby?
-    a: >-
-      The Peace Memorial Park and A-Bomb Dome are about a 10-minute walk away,
-      and the Hondori shopping arcade is close by, making it easy to combine
-      with sightseeing.
+    a: The Peace Memorial Park and A-Bomb Dome are about a 10-minute walk away, and the Hondori shopping arcade is close by, making it easy to combine with sightseeing.
 aiGenerated: true
 updatedDate: '2026-12-22'
 ---
@@ -113,13 +88,13 @@ If arriving from Hiroshima Station, take any tram bound for Hiroshima Port or Eb
 
 ## What to eat
 
-Start with the standard "Hiroshima-yaki" (sometimes just listed as okonomiyaki) with pork and soba noodles — it's the benchmark dish and the one the restaurant is best known for. Many regulars add a squeeze of extra sauce and a shake of the dried seaweed or bonito flakes provided at the counter. If you're vegetarian or vegan, ask specifically for the plant-based version; Nagataya is noted for accommodating this, though portion and ingredient details can vary, so confirm with staff what's swapped out (usually the pork and sometimes the sauce base).
+Start with the standard "Hiroshima-yaki" (sometimes just listed as okonomiyaki) with pork and soba noodles. It's the benchmark dish and the one the restaurant is best known for. Many regulars add a squeeze of extra sauce and a shake of the dried seaweed or bonito flakes provided at the counter. If you're vegetarian or vegan, ask specifically for the plant-based version; Nagataya is noted for accommodating this, though portion and ingredient details can vary, so confirm with staff what's swapped out (usually the pork and sometimes the sauce base).
 
 Portions are generous enough that one okonomiyaki per person is usually plenty, though it's common to order a side of edamame or a cold beer to go with it. Seating is typically at a counter facing the teppan, so you can watch the cook build each layer — part of the appeal of eating okonomiyaki in Hiroshima rather than ordering it elsewhere.
 
 ## When to go
 
-Lunchtime (roughly 11:30am–1:30pm) and early evening tend to draw the heaviest local crowds, especially on weekends, so arriving right at opening or in the mid-afternoon lull can mean a shorter wait. As with most small, popular Hiroshima okonomiyaki counters, seating is limited, and the restaurant doesn't always take reservations for walk-in-style counter dining — check current hours and whether reservations are accepted before making a special trip, since hours can shift seasonally or around holidays.
+Lunchtime (roughly 11:30am–1:30pm) and early evening tend to draw the heaviest local crowds, especially on weekends, so arriving right at opening or in the mid-afternoon lull can mean a shorter wait. As with most small, popular Hiroshima okonomiyaki counters, seating is limited, and the restaurant doesn't always take reservations for walk-in-style counter dining. Check current hours and whether reservations are accepted before making a special trip, since hours can shift seasonally or around holidays.
 
 ## Nearby & tips
 

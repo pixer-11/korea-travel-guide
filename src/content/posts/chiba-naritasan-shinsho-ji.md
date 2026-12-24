@@ -1,10 +1,6 @@
 ---
 title: 'Naritasan Shinsho-ji: Chiba Travel Guide (4.5★)'
-description: >-
-  Naritasan Shinsho-ji, in the town of Narita, Chiba, is a sprawling
-  10th-century Shingon Buddhist temple complex famous for its three-story
-  pagoda, Great Main Hall, and the traditional shopping street leading up to it.
-  4.5★ (20,560 reviews) — what visitors say, hours, and tips.
+description: Naritasan Shinsho-ji, in the town of Narita, Chiba, is a sprawling 10th-century Shingon Buddhist temple complex famous for its three-story pagoda, Great Main Hall, and the traditional shopping street leading up to it. 4.5★ (20,560 reviews). What visitors say, hours, and tips.
 country: Japan
 region: Chiba
 category: attraction

@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: hanoi-hanoi-old-quarter
-srcHash: '938dfe24ddf5'
+srcHash: '1de00866b90c'
 title: 'Casco Antiguo de Hanói: Guía de viaje'
-description: El Casco Antiguo de Hanói (Hanoi Old Quarter) es el entramado de 36 antiguas calles gremiales justo al norte del lago Hoan Kiem — ven a recorrer las calles "Hang" (cada una llamada antes según el oficio que vendía), comer en los puestos callejeros y curiosear en el mercado nocturno de fin de semana.
-quickAnswer: El Casco Antiguo de Hanói (Hanoi Old Quarter) es el entramado de 36 antiguas calles gremiales justo al norte del lago Hoan Kiem — ven a recorrer las calles "Hang" (cada una llamada antes según el oficio que vendía), comer en los puestos callejeros y curiosear en el mercado nocturno de fin de semana. Aloja tu base cerca de Hang Bac o Ma May, reserva desde medio día hasta una noche completa, y ve entre viernes y domingo por la noche para vivir el mercado peatonal en pleno apogeo.
+description: El Casco Antiguo de Hanói (Hanoi Old Quarter) es el entramado de 36 antiguas calles gremiales justo al norte del lago Hoan Kiem. Ven a recorrer las calles "Hang" (cada una llamada antes según el oficio que vendía), comer en los puestos callejeros y curiosear en el mercado nocturno de fin de semana.
+quickAnswer: El Casco Antiguo de Hanói (Hanoi Old Quarter) es el entramado de 36 antiguas calles gremiales justo al norte del lago Hoan Kiem. Ven a recorrer las calles "Hang" (cada una llamada antes según el oficio que vendía), comer en los puestos callejeros y curiosear en el mercado nocturno de fin de semana. Aloja tu base cerca de Hang Bac o Ma May, reserva desde medio día hasta una noche completa, y ve entre viernes y domingo por la noche para vivir el mercado peatonal en pleno apogeo.
 faq:
   - q: ¿Cómo llego al Casco Antiguo desde el centro de Hanói?
     a: Es un corto trayecto en taxi o Grab, o una caminata de 15-20 minutos desde los hoteles alrededor del lago Hoan Kiem o el Barrio Francés. Todavía no hay ninguna estación de metro que dé servicio directo a la zona.
@@ -22,7 +22,7 @@ faq:
 
 El Casco Antiguo es el corazón comercial original de Hanói, con una historia de casi 1.000 años, desde que los artesanos y comerciantes de la dinastía Ly se organizaron en gremios junto al lago Hoan Kiem. Cada gremio ocupó una calle llamada "Hang" (que significa "mercancía") seguida de su especialidad — Hang Bac para los plateros, Hang Ma para el papel votivo y, hoy en día, las decoraciones festivas, Hang Gai para la seda.
 
-Muchas de estas calles todavía venden aproximadamente lo mismo que hace siglos, entremezclado ahora con talleres de motos, cafeterías y bares para mochileros. Con una calificación de 4.6 basada en casi 10.000 reseñas, se le considera de forma constante el barrio más esencial de Hanói para recorrer a pie en lugar de simplemente contemplar — el atractivo está en el ambiente y la densidad, no en un único sitio con entrada.
+Muchas de estas calles todavía venden aproximadamente lo mismo que hace siglos, entremezclado ahora con talleres de motos, cafeterías y bares para mochileros. Con una calificación de 4.6 basada en casi 10.000 reseñas, se le considera de forma constante el barrio más esencial de Hanói para recorrer a pie en lugar de simplemente contemplar. El atractivo está en el ambiente y la densidad, no en un único sitio con entrada.
 
 ## Cómo llegar
 
@@ -32,9 +32,9 @@ Si te alojas en el Barrio Francés o cerca de la Ópera de Hanói (Hanoi Opera H
 
 ## Qué ver y comer
 
-Comienza en el extremo norte del lago Hoan Kiem y adéntrate en Hang Dao, que se convierte en Hang Ngang — la dirección que da nombre a todo este distrito. Serpentea por Hang Bac (plata), Hang Ma (faroles de papel y decoraciones de colores, especialmente vistosos antes del Festival del Medio Otoño y el Tet) y Ma May, sede de la bien conservada Casa Antigua (Ancient House) en el 87 de Ma May, una casa-tubo comercial del siglo XIX restaurada, abierta con una pequeña entrada, que ilustra la característica arquitectura de "casa tubo" por la que es conocido el distrito — edificios largos y estrechos construidos para minimizar el impuesto sobre la fachada a la calle.
+Comienza en el extremo norte del lago Hoan Kiem y adéntrate en Hang Dao, que se convierte en Hang Ngang: la dirección que da nombre a todo este distrito. Serpentea por Hang Bac (plata), Hang Ma (faroles de papel y decoraciones de colores, especialmente vistosos antes del Festival del Medio Otoño y el Tet) y Ma May, sede de la bien conservada Casa Antigua (Ancient House) en el 87 de Ma May, una casa-tubo comercial del siglo XIX restaurada, abierta con una pequeña entrada, que ilustra la característica arquitectura de "casa tubo" por la que es conocido el distrito — edificios largos y estrechos construidos para minimizar el impuesto sobre la fachada a la calle.
 
-En cuanto a comida, busca el bun cha (cerdo a la parrilla con fideos) por Hang Manh, el banh mi y el café de huevo en pequeños taburetes escondidos en los callejones, y los amplios puestos ambulantes de Hang Buom y Ta Hien al caer la noche. La "Esquina de la Cerveza" de Ta Hien (Bia Hoi Corner), en el cruce con Luong Ngoc Quyen, es el lugar de referencia para tomar cerveza de barril barata en pequeños taburetes de plástico — llega temprano por la tarde-noche para conseguir sitio.
+En cuanto a comida, busca el bun cha (cerdo a la parrilla con fideos) por Hang Manh, el banh mi y el café de huevo en pequeños taburetes escondidos en los callejones, y los amplios puestos ambulantes de Hang Buom y Ta Hien al caer la noche. La "Esquina de la Cerveza" de Ta Hien (Bia Hoi Corner), en el cruce con Luong Ngoc Quyen, es el lugar de referencia para tomar cerveza de barril barata en pequeños taburetes de plástico. Llega temprano por la tarde-noche para conseguir sitio.
 
 No te pierdas el mercado Dong Xuan (Dong Xuan Market), en el extremo norte del barrio, el mercado cubierto más grande de Hanói para textiles, artículos del hogar y productos secos.
 

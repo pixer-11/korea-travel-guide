@@ -1,9 +1,6 @@
 ---
 title: 'Giardino Garibaldi: Palermo Travel Guide (4.5★)'
-description: >-
-  Giardino Garibaldi is the small fenced park on Piazza Marina in Palermo's
-  Kalsa district, open daily 7am to 8pm and free to enter. 4.5★ (5,925 reviews)
-  — what visitors say, hours, and tips.
+description: Giardino Garibaldi is the small fenced park on Piazza Marina in Palermo's Kalsa district, open daily 7am to 8pm and free to enter. 4.5★ (5,925 reviews). What visitors say, hours, and tips.
 country: Italy
 region: Palermo
 category: attraction

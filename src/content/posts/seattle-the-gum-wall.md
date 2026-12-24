@@ -51,27 +51,15 @@ quickAnswer: >-
   to add to it, and expect a strong, sweet, slightly sour smell up close.
 faq:
   - q: Is the Gum Wall free to visit?
-    a: >-
-      Yes, it's an open public alley with no admission fee — you can walk up and
-      see it anytime the market area is accessible.
+    a: Yes, it's an open public alley with no admission fee. You can walk up and see it anytime the market area is accessible.
   - q: How long should I spend there?
-    a: >-
-      Most visitors spend 10-15 minutes; it's a quick photo-and-gum stop rather
-      than a lingering attraction.
+    a: Most visitors spend 10-15 minutes; it's a quick photo-and-gum stop rather than a lingering attraction.
   - q: What's the quietest time to visit?
-    a: >-
-      Right at Pike Place Market's opening in the morning, before tour groups
-      and cruise-ship crowds arrive later in the day; weekday mornings are
-      calmer than any weekend.
+    a: Right at Pike Place Market's opening in the morning, before tour groups and cruise-ship crowds arrive later in the day; weekday mornings are calmer than any weekend.
   - q: How do I get to the Gum Wall from downtown Seattle?
-    a: >-
-      Walk to Pike Place Market via Pike Street or First Avenue, then head down
-      toward the Market Theater entrance to find Post Alley; it's about a
-      10-minute walk from Westlake Station.
+    a: Walk to Pike Place Market via Pike Street or First Avenue, then head down toward the Market Theater entrance to find Post Alley; it's about a 10-minute walk from Westlake Station.
   - q: What else is nearby?
-    a: >-
-      The original Starbucks store, Pike Place Fish Market, Victor Steinbrueck
-      Park, and the Elliott Bay waterfront are all within a few minutes' walk.
+    a: The original Starbucks store, Pike Place Fish Market, Victor Steinbrueck Park, and the Elliott Bay waterfront are all within a few minutes' walk.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-19'

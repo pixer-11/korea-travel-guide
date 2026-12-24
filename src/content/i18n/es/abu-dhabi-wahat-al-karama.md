@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: abu-dhabi-wahat-al-karama
-srcHash: 'ea93065d748e'
+srcHash: '1bb2bb1c17fd'
 title: 'Wahat Al Karama: guía de viaje de Abu Dabi (4.7★)'
 description: 'Frente a la Gran Mezquita Sheikh Zayed, en Al Rawdah, se alza Wahat Al Karama, el memorial nacional a los caídos de Abu Dabi; conviene visitarlo al caer la tarde, cuando la mezquita se ilumina al otro lado del estanque. 4.7★ (2,342 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: Wahat Al Karama, el memorial nacional a los caídos de Abu Dabi, se encuentra en Al Rawdah, justo enfrente de la Gran Mezquita Sheikh Zayed. El mejor momento para visitarlo es al caer la tarde, cuando la mezquita se ilumina más allá del estanque. Actualmente abre todos los días de 9am a 10:45pm, aunque el horario puede variar, así que le recomendamos consultar la web oficial antes de ir. Calcule entre 45 y 60 minutos y combine la visita con la de la mezquita.

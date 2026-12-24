@@ -1,10 +1,6 @@
 ---
 title: 'National Museum: New Delhi Travel Guide (4.6★)'
-description: >-
-  The National Museum on Janpath is open 10am–6pm every day except Monday, and
-  it's worth a full two to three hours to cover the Harappan seals, Central
-  Asian antiquities, and Mughal miniatures without rushing. 4.6★ (21,552
-  reviews) — what visitors say, hours, and tips.
+description: The National Museum on Janpath is open 10am–6pm every day except Monday, and it's worth a full two to three hours to cover the Harappan seals, Central Asian antiquities, and Mughal miniatures without rushing. 4.6★ (21,552 reviews). What visitors say, hours, and tips.
 country: India
 region: New Delhi
 category: attraction
@@ -77,23 +73,15 @@ quickAnswer: >-
   short walk away.
 faq:
   - q: What are the National Museum's opening hours?
-    a: '10am to 6pm every day except Monday, when it''s closed.'
+    a: 10am to 6pm every day except Monday, when it's closed.
   - q: How do I get to the National Museum by metro?
-    a: >-
-      Take the Yellow or Violet Line to Central Secretariat station; the museum
-      is a short walk from there on Janpath Road.
+    a: Take the Yellow or Violet Line to Central Secretariat station; the museum is a short walk from there on Janpath Road.
   - q: How long should I plan for a visit?
-    a: >-
-      Budget two to three hours to see the main galleries properly; half a day
-      if you want to explore in depth.
+    a: Budget two to three hours to see the main galleries properly; half a day if you want to explore in depth.
   - q: When is it least crowded?
-    a: >-
-      Weekday mornings are calmest. Weekend afternoons between 11am and 6pm see
-      the heaviest crowds, so avoid that window if you can.
+    a: Weekday mornings are calmest. Weekend afternoons between 11am and 6pm see the heaviest crowds, so avoid that window if you can.
   - q: Is photography allowed inside?
-    a: >-
-      Generally yes in most galleries, though some sections restrict it — look
-      for posted signage on entry.
+    a: Generally yes in most galleries, though some sections restrict it. Look for posted signage on entry.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-21'

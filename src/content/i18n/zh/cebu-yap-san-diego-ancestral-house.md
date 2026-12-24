@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: cebu-yap-san-diego-ancestral-house
-srcHash: 'a3dc6584d8a9'
+srcHash: 'f9aa24410e51'
 title: 叶氏-圣迭戈古宅：宿务旅行指南（4.4★）
 description: 叶氏-圣迭戈古宅建于17世纪末，原为商人宅邸，坐落于宿务市帕里安区155 Mabini St，每天上午9点至晚上7点开放。评分4.4★（2,022条评价），本文汇总游客评价、开放时间与参观建议。
 quickAnswer: 叶氏-圣迭戈古宅（Yap-San Diego Ancestral House）是一座17世纪末的商人宅邸，位于宿务市帕里安区155 Mabini St，每天上午9点至晚上7点开放。参观约需45分钟到1小时。建议工作日上午9点开门时到达；周末上午11点至下午4点人最多，最好避开。

@@ -1,9 +1,6 @@
 ---
 title: 'Siniawan Night Market: Kuching Travel Guide (4.3★)'
-description: >-
-  Siniawan Night Market is a weekend-only hawker street in the old town of
-  Siniawan, near Bau, about a 30-minute drive southwest of Kuching. 4.3★ (3,497
-  reviews) — what visitors say, hours, and tips.
+description: Siniawan Night Market is a weekend-only hawker street in the old town of Siniawan, near Bau, about a 30-minute drive southwest of Kuching. 4.3★ (3,497 reviews). What visitors say, hours, and tips.
 country: Malaysia
 region: Kuching
 category: hidden-gem

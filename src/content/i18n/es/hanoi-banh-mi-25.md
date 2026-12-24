@@ -1,5 +1,5 @@
 ---
-srcHash: '07c2d9b0bea6'
+srcHash: 'f47066825043'
 lang: es
 slug: hanoi-banh-mi-25
 title: 'Banh Mi 25: dónde comer en Hanói'

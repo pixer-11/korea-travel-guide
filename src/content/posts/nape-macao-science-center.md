@@ -1,6 +1,6 @@
 ---
 title: "Macao Science Center: NAPE Travel Guide (4.3★)"
-description: "Macao Science Center sits on the waterfront of Avenida Dr. Sun Yat-sen in NAPE, Macau: a slanted silver cone designed by I.M. 4.3★ (1,321 reviews) — what visitors say, hours, and tips."
+description: 'Macao Science Center sits on the waterfront of Avenida Dr. Sun Yat-sen in NAPE, Macau: a slanted silver cone designed by I.M. 4.3★ (1,321 reviews). What visitors say, hours, and tips.'
 country: "Macau"
 region: "NAPE"
 category: "attraction"

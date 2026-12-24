@@ -14,7 +14,7 @@ faq:
   - q: How do I get to Gangneung's local restaurant areas from Seoul?
     a: Take the KTX Gangneung Line from Seoul Station or Cheongnyangni Station (about 2 hours), then taxi or bus to Jungang Market, Chodang Village, or the Gyeongpo/Gangmun area.
   - q: What dish is Gangneung most famous for?
-    a: Chodang sundubu — soft tofu coagulated with seawater — is the city's signature dish, best sampled in Chodang Village near Gyeongpo Beach.
+    a: Chodang sundubu (soft tofu coagulated with seawater) is the city's signature dish, best sampled in Chodang Village near Gyeongpo Beach.
   - q: How much should I budget for a meal?
     a: Expect a mid-range cost for two people at a typical sundubu or seafood restaurant; market stalls are cheaper. Prices vary, so confirm menus on-site.
   - q: How long should I spend exploring the food scene?

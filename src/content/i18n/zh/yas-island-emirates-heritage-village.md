@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: yas-island-emirates-heritage-village
-srcHash: '85f6d3819628'
+srcHash: 'cb85ce5598e2'
 title: 阿布扎比阿联酋传统文化村旅行指南（4.3★）
 description: 阿联酋传统文化村坐落在阿布扎比滨海大道的防波堤上，紧邻滨海购物中心。评分4.3★（12,689条评价），这里汇总了游客评价、开放时间和游览贴士。
 quickAnswer: 阿联酋传统文化村（Emirates Heritage Village）位于阿布扎比滨海大道（Corniche）西端的防波堤（Breakwater）上，就在滨海购物中心（Marina Mall）旁边。村子按原样重建了传统沙漠村落，园内有展览，也常办活动，大多数游客会在这里待上一两个小时。除周五外，每天开放时间为上午9点至下午4点；周五分两段开放，分别是早上7:30至中午12:00和下午3点至晚上9点。建议上午前往，或者挑周五晚上去。

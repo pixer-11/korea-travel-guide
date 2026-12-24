@@ -23,7 +23,7 @@ faq:
   - q: How early should I arrive?
     a: For high-demand international friendlies at Seoul World Cup Stadium, security lines move slower than at routine league fixtures, and most fans reach the grounds around 90 minutes before kickoff to clear entry and find their section.
   - q: Is there anything to do near the stadium before or after the match?
-    a: Yes — the adjacent Sangam World Cup Park offers walking trails and green space, and a nearby mall complex has restaurants and a cinema for pre- or post-match time.
+    a: Yes, the adjacent Sangam World Cup Park offers walking trails and green space, and a nearby mall complex has restaurants and a cinema for pre- or post-match time.
 aiGenerated: true
 eventRecurring: true
 ---

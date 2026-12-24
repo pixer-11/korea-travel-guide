@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: montreal-mount-royal-park
-srcHash: 'bd781a6698ee'
+srcHash: '4f3c4fdc64a7'
 title: 'Parque del Monte Real: guía de viaje de Montreal (4.8★)'
 description: El Parque del Monte Real (Parc du Mont-Royal) es la montaña boscosa que domina el centro de Montreal; se sube a pie por la escalera de la calle Peel o en el autobús 11 desde la estación de metro Mont-Royal (línea naranja). Con 4.8★ (26,717 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: Sobre el centro de Montreal se alza el Parque del Monte Real (Parc du Mont-Royal), una montaña cubierta de bosque a la que se llega a pie por la escalera de la calle Peel o en el autobús 11 desde la estación de metro Mont-Royal (línea naranja). Cualquier día de la semana, la mayor tranquilidad se da entre las 7am y las 9am. Los fines de semana conviene no llegar entre las 11am y las 9pm, que es cuando los miradores y el lago de los Castores reciben más gente.

@@ -1,6 +1,6 @@
 ---
 title: "Casa de Aliaga: Lima Travel Guide (4.4★)"
-description: "Casa de Aliaga is a colonial mansion at Jr. de la Unión 224 in Lima's historic centre, half a block from the Plaza de Armas, on a plot Francisco Pizarro granted in 1535. 4.4★ (832 reviews) — what visitors say, hours, and tips."
+description: Casa de Aliaga is a colonial mansion at Jr. de la Unión 224 in Lima's historic centre, half a block from the Plaza de Armas, on a plot Francisco Pizarro granted in 1535. 4.4★ (832 reviews). What visitors say, hours, and tips.
 country: "Peru"
 region: "Lima"
 category: "hidden-gem"

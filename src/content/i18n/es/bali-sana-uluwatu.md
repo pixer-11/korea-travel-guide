@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: bali-sana-uluwatu
-srcHash: 'b9ae8524a1e8'
+srcHash: 'c83f1cdc8715'
 title: 'SANA Uluwatu: dónde comer en Bali'
-description: 'SANA Uluwatu, en Bali, Indonesia, es uno de los locales nuevos y de moda del momento: qué es, dónde se encuentra y cómo visitarlo.'
+description: SANA Uluwatu es el restaurante australiano-asiático de servicio todo el día que funciona dentro del nuevo hotel NUJU, en Bingin, Uluwatu, y es una de las aperturas más comentadas de Bali en 2026.
 quickAnswer: SANA Uluwatu es el restaurante australiano-asiático de servicio todo el día que funciona dentro del nuevo hotel NUJU, en Bingin, Uluwatu, y es una de las aperturas más comentadas de Bali en 2026. Vale la pena ir por la teatral entrada junto a la carretera, por su carta que mezcla culturas y por la propuesta de postres; conviene reservar con antelación, ya que las mesas son muy solicitadas. Antes de ir, confirma directamente con NUJU los horarios vigentes y la política de reservas.
 faq:
   - q: ¿Dónde está exactamente SANA Uluwatu?

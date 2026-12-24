@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hue-hue-festival-2026-autumn-festival
-srcHash: '868246e4cba7'
+srcHash: '3ac409a1be5e'
 title: 'Festival de Hue 2026 - Festival de Otoño: lo que conviene saber (Hue)'
 description: El Festival de Otoño del Festival de Hue 2026, en Hue (Vietnam), tenía como fechas del 1 de agosto al 30 de septiembre de 2026, con el Festival Deportivo de Hue ocupando todo el mes de agosto.
 quickAnswer: Las fechas anunciadas para el Festival de Otoño de Hue eran del 1 de agosto al 30 de septiembre de 2026. Se trataba del tercer capítulo estacional del Festival de Hue 2026, que abarcaba el año entero. Durante dos meses, el programa reunía espectáculos de patrimonio, música y, a lo largo de todo agosto, el Festival Deportivo de Hue, con la Ciudad Imperial y otros enclaves históricos de la ciudad como escenario.

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: jeonju-deokjin-park
-srcHash: '1d9e5c36a4c8'
+srcHash: '3fb25db6b355'
 title: 'Parque Deokjin: guía de viaje de Jeonju (4.2★)'
 description: 'El Parque Deokjin, en el distrito de Deokjin-gu de Jeonju, es célebre por su lago cubierto de lotos, atravesado por un largo puente de madera que conduce a un pabellón en forma de pagoda. 4.2★ (4,177 reseñas): lo que opinan los visitantes, horarios y consejos.'
 quickAnswer: El Parque Deokjin, en el distrito de Deokjin-gu de Jeonju, es célebre por su lago cubierto de lotos, atravesado por un largo puente de madera que conduce a un pabellón en forma de pagoda. Permanece abierto las 24 horas, y el momento más tranquilo para visitarlo es temprano por la mañana, entre las 7 y las 9 de la mañana los fines de semana, bastante antes de que se formen las aglomeraciones del fin de semana entre las 11am y las 11pm. La floración máxima de los lotos ocurre entre mediados de julio y agosto.

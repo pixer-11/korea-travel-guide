@@ -1,9 +1,6 @@
 ---
 title: 'Vieille ville de Colmar: Travel Guide (4.8★)'
-description: >-
-  Vieille ville de Colmar, the old town centered around Rue des Tanneurs and the
-  "Petite Venise" canals, is Colmar's main draw and easily worth a half or full
-  day on foot. 4.8★ (2,819 reviews) — what visitors say, hours, and tips.
+description: Vieille ville de Colmar, the old town centered around Rue des Tanneurs and the "Petite Venise" canals, is Colmar's main draw and easily worth a half or full day on foot. 4.8★ (2,819 reviews). What visitors say, hours, and tips.
 country: France
 region: Colmar
 category: attraction

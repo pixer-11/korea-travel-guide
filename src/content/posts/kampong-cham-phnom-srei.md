@@ -1,10 +1,6 @@
 ---
 title: 'Phnom Srei: Kampong Cham Travel Guide (4.3★)'
-description: >-
-  Phnom Srei ("Woman's Mountain") is a modest hilltop temple in Kampong Siem
-  District, just outside Kampong Cham town in Cambodia, best visited early
-  morning or late afternoon when the heat and glare ease off. 4.3★ (302 reviews)
-  — what visitors say, hours, and tips.
+description: Phnom Srei ("Woman's Mountain") is a modest hilltop temple in Kampong Siem District, just outside Kampong Cham town in Cambodia, best visited early morning or late afternoon when the heat and glare ease off. 4.3★ (302 reviews). What visitors say, hours, and tips.
 country: Cambodia
 region: Kampong Cham
 category: hidden-gem
@@ -50,28 +46,15 @@ quickAnswer: >-
   half-day loop from town.
 faq:
   - q: How do I get to Phnom Srei from Kampong Cham town?
-    a: >-
-      It's about a 15-20 minute ride by tuk-tuk, moto, or bicycle in Kampong
-      Siem District. There's no direct public bus, so hiring a tuk-tuk driver
-      for a half-day loop with Phnom Pros is the easiest option.
+    a: It's about a 15-20 minute ride by tuk-tuk, moto, or bicycle in Kampong Siem District. There's no direct public bus, so hiring a tuk-tuk driver for a half-day loop with Phnom Pros is the easiest option.
   - q: How much time should I budget for a visit?
-    a: >-
-      About 45 minutes to an hour covers the staircase climb, the pagoda
-      grounds, and the viewpoint. Most people combine it with nearby Phnom Pros
-      for a half-day outing.
+    a: About 45 minutes to an hour covers the staircase climb, the pagoda grounds, and the viewpoint. Most people combine it with nearby Phnom Pros for a half-day outing.
   - q: Is there an entrance fee?
-    a: >-
-      There's no formal ticket booth, but a small donation at the pagoda is
-      customary. Bring some small riel or dollar bills.
+    a: There's no formal ticket booth, but a small donation at the pagoda is customary. Bring some small riel or dollar bills.
   - q: When is the best time to visit?
-    a: >-
-      Early morning or the couple of hours before sunset, especially in the dry
-      season from November to March, when the heat and glare are lowest and the
-      staircase is dry.
+    a: Early morning or the couple of hours before sunset, especially in the dry season from November to March, when the heat and glare are lowest and the staircase is dry.
   - q: Is Phnom Srei worth visiting if I've already seen Phnom Pros?
-    a: >-
-      Yes — it's smaller and quieter than Phnom Pros, with fewer visitors and a
-      calmer atmosphere, making it a good contrast rather than a repeat.
+    a: Yes, it's smaller and quieter than Phnom Pros, with fewer visitors and a calmer atmosphere, making it a good contrast rather than a repeat.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-09'

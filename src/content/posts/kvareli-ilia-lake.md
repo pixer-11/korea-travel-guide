@@ -1,6 +1,6 @@
 ---
 title: "Ilia Lake: Kvareli Travel Guide (4.6★)"
-description: "Ilia Lake is a mountain-backed reservoir just north of Kvareli town in Georgia's Kakheti wine region. 4.6★ (235 reviews) — what visitors say, hours, and tips."
+description: Ilia Lake is a mountain-backed reservoir just north of Kvareli town in Georgia's Kakheti wine region. 4.6★ (235 reviews). What visitors say, hours, and tips.
 country: "Georgia"
 region: "Kvareli"
 category: "attraction"

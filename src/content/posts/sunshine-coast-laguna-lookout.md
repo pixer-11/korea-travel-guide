@@ -1,6 +1,6 @@
 ---
 title: "Laguna Lookout: Sunshine Coast Travel Guide (4.6★)"
-description: "Laguna Lookout sits at 5 Viewland Dr on Noosa Hill in Noosa Heads, on the Sunshine Coast. 4.6★ (1,081 reviews) — what visitors say, hours, and tips."
+description: Laguna Lookout sits at 5 Viewland Dr on Noosa Hill in Noosa Heads, on the Sunshine Coast. 4.6★ (1,081 reviews). What visitors say, hours, and tips.
 country: "Australia"
 region: "Sunshine Coast"
 category: "attraction"

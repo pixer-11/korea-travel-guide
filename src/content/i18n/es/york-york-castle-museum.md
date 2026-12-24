@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: york-york-castle-museum
-srcHash: 'aa3ebfbda161'
+srcHash: '99f5174f070e'
 title: 'Museo del Castillo de York: guía de viaje (4.6★)'
 description: Instalado en dos edificios penitenciarios del siglo XVIII de Tower Street, junto a la Torre de Clifford, el Museo del Castillo de York debe su fama a Kirkgate, una calle victoriana recreada a cubierto. Con una valoración de 4.6★ (7,527 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
 quickAnswer: El Museo del Castillo de York (York Castle Museum) ocupa dos antiguos edificios penitenciarios del siglo XVIII en Tower Street, junto a la Torre de Clifford (Clifford's Tower). Su gran atractivo es Kirkgate, una calle victoriana reconstruida en el interior. Entre semana hay poca gente a cualquier hora entre las 10am y las 5pm; los fines de semana conviene evitar la franja de 12pm–4pm. Calcule entre dos y tres horas de visita y tenga presente que los lunes no abre a las 10am, sino a las 11am.

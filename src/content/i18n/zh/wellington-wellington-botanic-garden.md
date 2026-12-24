@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: wellington-wellington-botanic-garden
-srcHash: '92c4543cc1ae'
+srcHash: '608724c87c4f'
 title: 惠灵顿植物园旅行指南（4.6★）
 description: 惠灵顿植物园坐落在惠灵顿凯尔本（Kelburn）的山坡上，占地61英亩，上接惠灵顿缆车顶站，下连索恩登（Thorndon）。评分4.6★（10,400条评价）。本文汇总游客评价、开放时间和游览建议。
 quickAnswer: 惠灵顿植物园坐落在惠灵顿凯尔本（Kelburn）的山坡上，占地61英亩，上接惠灵顿缆车顶站，下连索恩登（Thorndon）。无论工作日还是周末，早上7点至8点游人最少。周末上午10点至晚上10点通常最热闹，尽量避开这个时段。推荐先乘缆车上山，再沿园内小路一路往下走。

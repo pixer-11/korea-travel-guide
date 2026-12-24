@@ -1,9 +1,6 @@
 ---
 title: 'Taraw Cliff: El Nido Travel Guide (4.5★)'
-description: >-
-  Taraw Cliff is El Nido's limestone karst climb rising straight out of Buena
-  Suerte, best tackled at sunrise or mid-morning before the heat and haze set
-  in. 4.5★ (371 reviews) — what visitors say, hours, and tips.
+description: Taraw Cliff is El Nido's limestone karst climb rising straight out of Buena Suerte, best tackled at sunrise or mid-morning before the heat and haze set in. 4.5★ (371 reviews). What visitors say, hours, and tips.
 country: Philippines
 region: El Nido
 category: attraction
@@ -63,26 +60,15 @@ quickAnswer: >-
   aim earlier in the day.
 faq:
   - q: How long does the Taraw Cliff hike take?
-    a: >-
-      Around 30–45 minutes up, and a similar time back down. Budget 1.5–2 hours
-      total including time at the summit.
+    a: Around 30–45 minutes up, and a similar time back down. Budget 1.5–2 hours total including time at the summit.
   - q: Is there an entrance fee?
-    a: >-
-      No official fee or ticket booth as of now — it's a public trail. If a
-      local guide leads you, tipping is customary.
+    a: No official fee or ticket booth as of now. It's a public trail. If a local guide leads you, tipping is customary.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekday mornings are calmest. Avoid weekend afternoons between 4pm and
-      11pm, when foot traffic peaks.
+    a: Weekday mornings are calmest. Avoid weekend afternoons between 4pm and 11pm, when foot traffic peaks.
   - q: Do I need a guide?
-    a: >-
-      Not strictly, but the trail is unmarked in places and steep enough that a
-      local guide adds safety and context, especially for a sunrise climb.
+    a: Not strictly, but the trail is unmarked in places and steep enough that a local guide adds safety and context, especially for a sunrise climb.
   - q: Is it safe for kids or people afraid of heights?
-    a: >-
-      The climb involves rope-assisted scrambling, a suspension bridge, and an
-      unfenced summit ledge — better suited to older kids and confident hikers
-      than young children or anyone uneasy with exposed heights.
+    a: The climb involves rope-assisted scrambling, a suspension bridge, and an unfenced summit ledge, better suited to older kids and confident hikers than young children or anyone uneasy with exposed heights.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-03'

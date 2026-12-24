@@ -1,10 +1,6 @@
 ---
 title: 'Gion Corner: Kyoto Travel Guide (4.2★)'
-description: >-
-  Gion Corner is a small theatre on Hanamikoji Street in Kyoto's Gion district
-  that squeezes seven traditional Japanese performing arts, including maiko
-  dance, bunraku puppetry and kyogen comedy, into one short evening programme.
-  4.2★ (2,853 reviews) — what visitors say, hours, and tips.
+description: Gion Corner is a small theatre on Hanamikoji Street in Kyoto's Gion district that squeezes seven traditional Japanese performing arts, including maiko dance, bunraku puppetry and kyogen comedy, into one short evening programme. 4.2★ (2,853 reviews). What visitors say, hours, and tips.
 country: Japan
 region: Kyoto
 category: hidden-gem

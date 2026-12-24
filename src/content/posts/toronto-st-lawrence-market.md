@@ -1,6 +1,6 @@
 ---
 title: "St. Lawrence Market: Toronto Travel Guide (4.6★)"
-description: "St. Lawrence Market is Toronto's big historic food hall on Front Street East at Jarvis Street, in the Old Town/St. 4.6★ (44,194 reviews) — what visitors say, hours, and tips."
+description: St. Lawrence Market is Toronto's big historic food hall on Front Street East at Jarvis Street, in the Old Town/St. 4.6★ (44,194 reviews). What visitors say, hours, and tips.
 country: "Canada"
 region: "Toronto"
 category: "attraction"

@@ -1,6 +1,6 @@
 ---
 title: 'Grand Green Osaka South Building dining district: Travel Guide'
-description: 'Grand Green Osaka South Building dining district in Osaka, Japan — a new/trending spot: what it is, where it is, and how to visit.'
+description: Grand Green Osaka South Building dining district sits right beside JR Osaka Station, overlooking the new Umekita Park, and is the city's buzziest new food destination.
 country: Japan
 region: Osaka
 category: trendy
@@ -18,7 +18,7 @@ faq:
   - q: What's the best time to visit?
     a: Early evening is ideal for terrace views over Umekita Park at golden hour. Weekday evenings before 7pm tend to be calmer than weekend nights.
   - q: What should I order here?
-    a: Try the oyster and Italian pairings at Skai, French bistro classics at Sacrée Fleur, or A5-grade wagyu at Yakiniku Ushigoro — exact menus and prices should be confirmed directly with each restaurant.
+    a: Try the oyster and Italian pairings at Skai, French bistro classics at Sacrée Fleur, or A5-grade wagyu at Yakiniku Ushigoro. Exact menus and prices should be confirmed directly with each restaurant.
   - q: Is this place still under construction?
     a: As a very recently opened complex, some surrounding areas of Umekita Park may still be developing. Confirm current hours and restaurant availability before you go.
 aiGenerated: true

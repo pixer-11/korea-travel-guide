@@ -1,9 +1,6 @@
 ---
 title: 'Marché Saint-Antoine: Lyon Travel Guide (4.6★)'
-description: >-
-  Marché Saint-Antoine is the open-air riverside market that runs along the Quai
-  des Célestins in Lyon's Presqu'île, a working food market rather than. 4.6★
-  (335 reviews) — what visitors say, hours, and tips.
+description: Marché Saint-Antoine is the open-air riverside market that runs along the Quai des Célestins in Lyon's Presqu'île, a working food market rather than. 4.6★ (335 reviews). What visitors say, hours, and tips.
 country: France
 region: Lyon
 category: hidden-gem
@@ -43,36 +40,18 @@ place:
 tags:
   - lyon
   - local market
-quickAnswer: >-
-  Marché Saint-Antoine is the open-air riverside market that runs along the Quai
-  des Célestins in Lyon's Presqu'île, a working food market rather than a
-  tourist attraction — go early on Sunday morning for the widest stalls and the
-  best light on the Saône, and skip Monday, Wednesday and Friday entirely, as
-  it's closed those days. Bring a canvas bag and small change, and plan on 45
-  minutes to an hour browsing before breakfast or a picnic.
+quickAnswer: Marché Saint-Antoine is the open-air riverside market that runs along the Quai des Célestins in Lyon's Presqu'île, a working food market rather than a tourist attraction. Go early on Sunday morning for the widest stalls and the best light on the Saône, and skip Monday, Wednesday and Friday entirely, as it's closed those days. Bring a canvas bag and small change, and plan on 45 minutes to an hour browsing before breakfast or a picnic.
 faq:
   - q: What days is Marché Saint-Antoine open?
-    a: >-
-      Tuesday, Thursday, Saturday and Sunday mornings only. It's closed Monday,
-      Wednesday and Friday.
+    a: Tuesday, Thursday, Saturday and Sunday mornings only. It's closed Monday, Wednesday and Friday.
   - q: What are the exact hours?
-    a: >-
-      Tuesday and Thursday 6:00 AM–1:00 PM, Saturday 6:00 AM–1:30 PM, and Sunday
-      6:00 AM–2:00 PM, the longest session of the week.
+    a: Tuesday and Thursday 6:00 AM–1:00 PM, Saturday 6:00 AM–1:30 PM, and Sunday 6:00 AM–2:00 PM, the longest session of the week.
   - q: How do I get there by metro?
-    a: >-
-      The closest stop is Vieux Lyon on Line D, about a 10-minute walk across
-      the Saône; alternatively take Line A or D to Bellecour and walk down to
-      the Quai des Célestins.
+    a: The closest stop is Vieux Lyon on Line D, about a 10-minute walk across the Saône; alternatively take Line A or D to Bellecour and walk down to the Quai des Célestins.
   - q: How long should I spend there?
-    a: >-
-      Most visitors need 45 minutes to an hour to walk the full stretch of
-      stalls, sample a hot snack, and pick up produce or cheese.
+    a: Most visitors need 45 minutes to an hour to walk the full stretch of stalls, sample a hot snack, and pick up produce or cheese.
   - q: Should I pay by card or cash?
-    a: >-
-      Carry some cash and small change — several smaller producer stalls are
-      cash-preferred, especially at opening, though larger stalls often take
-      cards.
+    a: Carry some cash and small change. Several smaller producer stalls are cash-preferred, especially at opening, though larger stalls often take cards.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-15'

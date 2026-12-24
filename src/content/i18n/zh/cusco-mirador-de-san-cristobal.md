@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: cusco-mirador-de-san-cristobal
-srcHash: '7b8a83586a56'
+srcHash: '89a511a6c712'
 title: 圣克里斯托瓦尔观景台：库斯科旅行指南（4.7★）
 description: 圣克里斯托瓦尔观景台（Mirador de Sán Cristobal）位于库斯科的圣克里斯托瓦尔山坡上，是一处独立的露天观景点（地址：F2PC+J52, Don Bosco）。从这里可以越过片片红瓦屋顶，俯瞰武器广场。评分4.7★（787条评价）。本文汇总游客评价、开放时间和实用贴士。
 quickAnswer: 圣克里斯托瓦尔观景台（Mirador de Sán Cristobal）坐落在库斯科的圣克里斯托瓦尔山坡上（地址：F2PC+J52, Don Bosco），是一处独立的露天观景点，可以越过成片的红瓦屋顶俯瞰武器广场。谷歌地图目前显示这里24小时开放。无论工作日还是周末，早上7点至8点都是人最少的时段；周末上午晚些时候到午后游客最多，最好避开。

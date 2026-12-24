@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: mong-kok-book-punch
-srcHash: '8ee9ea8162c2'
+srcHash: 'a3abbadd4de3'
 title: 'Book Punch: guía de viaje de Mong Kok (4.7★)'
 description: En la tercera planta del Tai Nan Commercial Building, en el número 169-171 de Tai Nan Street, se esconde 一拳書館 Book Punch, una librería independiente del rincón de Tong Mi, en Mong Kok (Kowloon). Tiene una valoración de 4.7★ (216 reseñas). Aquí encontrará qué opinan los visitantes, información sobre el horario y consejos prácticos.
 quickAnswer: En el rincón de Tong Mi, en Mong Kok (Kowloon), la librería independiente 一拳書館 Book Punch ocupa la tercera planta del Tai Nan Commercial Building, en el número 169-171 de Tai Nan Street. Se llega en un breve paseo desde la estación de MTR de Prince Edward. Como aquí no figura su horario, conviene consultarlo antes de ir. La visita puede completarse con un paseo por Tai Nan Street en dirección a Sham Shui Po.

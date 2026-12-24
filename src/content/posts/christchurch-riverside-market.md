@@ -1,9 +1,6 @@
 ---
 title: 'Riverside Market: Christchurch Travel Guide (4.7★)'
-description: >-
-  Riverside Market sits at 96 Oxford Terrace in Christchurch Central City, an
-  indoor market of local food stalls, restaurants, cafes and bars on the bank of
-  the Avon River. 4.7★ (7,693 reviews) — what visitors say, hours, and tips.
+description: Riverside Market sits at 96 Oxford Terrace in Christchurch Central City, an indoor market of local food stalls, restaurants, cafes and bars on the bank of the Avon River. 4.7★ (7,693 reviews). What visitors say, hours, and tips.
 country: New Zealand
 region: Christchurch
 category: hidden-gem

@@ -1,10 +1,6 @@
 ---
 title: 'Monumento Al Pipila: Guanajuato Travel Guide (4.7★)'
-description: >-
-  Monumento Al Pipila stands on Cerro de San Miguel above central Guanajuato and
-  is the city's main panoramic viewpoint, reached by the funicular behind Teatro
-  Juárez or by a steep 15 to 20 minute climb up stone alleys. 4.7★ (39,146
-  reviews) — what visitors say, hours, and tips.
+description: Monumento Al Pipila stands on Cerro de San Miguel above central Guanajuato and is the city's main panoramic viewpoint, reached by the funicular behind Teatro Juárez or by a steep 15 to 20 minute climb up stone alleys. 4.7★ (39,146 reviews). What visitors say, hours, and tips.
 country: Mexico
 region: Guanajuato
 category: attraction

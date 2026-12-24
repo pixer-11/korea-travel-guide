@@ -37,29 +37,15 @@ quickAnswer: >-
   Bisbe toward Plaça Sant Jaume.
 faq:
   - q: How do I get to Plaça Nova?
-    a: >-
-      Take Metro Line 4 to Jaume I (about a 5-minute walk) or Line 3 to Liceu
-      (8–10 minutes on foot). It's fully pedestrian once you arrive, right in
-      front of Barcelona Cathedral.
+    a: Take Metro Line 4 to Jaume I (about a 5-minute walk) or Line 3 to Liceu (8–10 minutes on foot). It's fully pedestrian once you arrive, right in front of Barcelona Cathedral.
   - q: How much time should I spend at Plaça Nova?
-    a: >-
-      15–20 minutes is enough to see the Roman towers, the Picasso frieze, and
-      the Cathedral façade. Linger longer if you want photos without crowds or
-      plan to continue down Carrer del Bisbe.
+    a: 15–20 minutes is enough to see the Roman towers, the Picasso frieze, and the Cathedral façade. Linger longer if you want photos without crowds or plan to continue down Carrer del Bisbe.
   - q: When is the best time to visit?
-    a: >-
-      Go before 10am to catch soft light and avoid tour groups gathering for
-      Cathedral photos. Midday in high season brings heat, glare, and
-      cruise-ship crowds.
+    a: Go before 10am to catch soft light and avoid tour groups gathering for Cathedral photos. Midday in high season brings heat, glare, and cruise-ship crowds.
   - q: Is there an entrance fee?
-    a: >-
-      No — Plaça Nova is an open public square with no ticket required. Entering
-      the Cathedral itself, if you continue on, does have separate admission.
+    a: No, Plaça Nova is an open public square with no ticket required. Entering the Cathedral itself, if you continue on, does have separate admission.
   - q: What's nearby worth combining with a visit?
-    a: >-
-      Walk down Carrer del Bisbe toward Plaça Sant Jaume for more Gothic Quarter
-      architecture, or step into Barcelona Cathedral, whose main entrance faces
-      directly onto the square.
+    a: Walk down Carrer del Bisbe toward Plaça Sant Jaume for more Gothic Quarter architecture, or step into Barcelona Cathedral, whose main entrance faces directly onto the square.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-27'

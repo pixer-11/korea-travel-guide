@@ -1,9 +1,9 @@
 ---
 lang: zh
 slug: tashkent-socials
-srcHash: '4e3c05fb0558'
+srcHash: '1b65d80c75c4'
 title: Socials：塔什干旅行指南
-description: 塔什干（Tashkent，乌兹别克斯坦）的Socials——一家正当红的新去处：它是什么、位于何处、以及怎么去。
+description: Socials是塔什干一家全天营业的咖啡馆，颜值和口味几乎并重，正餐做得扎实，甜点更是做得花样百出，常年刷屏当地的Instagram。
 quickAnswer: Socials是塔什干一家全天营业的咖啡馆，颜值和口味几乎并重，正餐做得扎实，甜点更是做得花样百出，常年刷屏当地的Instagram。这里聚集的既有本地常客，也有专程来社交打卡的游客，大家来这儿图的是氛围而不是速战速决喝杯咖啡。想不排队拿到座位，工作日的午餐或甜点时段是最佳选择；出发前记得确认最新营业时间，并问清楚是否接受预订。
 faq:
   - q: Socials在塔什干的什么位置？

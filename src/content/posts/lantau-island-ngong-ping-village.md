@@ -1,6 +1,6 @@
 ---
 title: "Ngong Ping Village: Lantau Island Travel Guide (4.3★)"
-description: "Ngong Ping Village sits on the Ngong Ping plateau of Lantau Island, Hong Kong, at the top station of the Ngong Ping 360 cable car from Tung Chung. 4.3★ (2,879 reviews) — what visitors say, hours, and tips."
+description: Ngong Ping Village sits on the Ngong Ping plateau of Lantau Island, Hong Kong, at the top station of the Ngong Ping 360 cable car from Tung Chung. 4.3★ (2,879 reviews). What visitors say, hours, and tips.
 country: "Hong Kong"
 region: "Lantau Island"
 category: "hidden-gem"

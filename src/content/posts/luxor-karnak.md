@@ -1,10 +1,6 @@
 ---
 title: 'Karnak: Luxor Travel Guide (4.8★)'
-description: >-
-  Karnak, on the east bank of Luxor about 3 km north of Luxor Temple, is a huge
-  temple complex: more than 200 structures grouped around the Temple of Amun-Ra
-  and its Great Hypostyle Hall. 4.8★ (31,442 reviews) — what visitors say,
-  hours, and tips.
+description: 'Karnak, on the east bank of Luxor about 3 km north of Luxor Temple, is a huge temple complex: more than 200 structures grouped around the Temple of Amun-Ra and its Great Hypostyle Hall. 4.8★ (31,442 reviews). What visitors say, hours, and tips.'
 country: Egypt
 region: Luxor
 category: attraction

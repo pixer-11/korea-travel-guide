@@ -59,14 +59,7 @@ place:
 tags:
   - osaka
   - Osaka Castle
-quickAnswer: >-
-  Osaka Castle is best visited in the morning (gates open around 9am) to beat
-  crowds and heat, with 2-3 hours enough for the park, the museum inside the
-  main tower, and the moats and stone walls. The closest stations are
-  Osakajokoen (JR Osaka Loop Line) and Tanimachi 4-chome (Chuo/Tanimachi subway
-  lines), both roughly a 10-15 minute walk to the tower. Admission to the castle
-  grounds is free; only the main keep (museum) charges a small, budget-friendly
-  fee — confirm current pricing before you go.
+quickAnswer: Osaka Castle is best visited in the morning (gates open around 9am) to beat crowds and heat, with 2-3 hours enough for the park, the museum inside the main tower, and the moats and stone walls. The closest stations are Osakajokoen (JR Osaka Loop Line) and Tanimachi 4-chome (Chuo/Tanimachi subway lines), both roughly a 10-15 minute walk to the tower. Admission to the castle grounds is free; only the main keep (museum) charges a small, budget-friendly fee. Confirm current pricing before you go.
 faq:
   - q: How do I get to Osaka Castle by train?
     a: >-

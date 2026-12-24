@@ -1,9 +1,6 @@
 ---
 title: 'Oxford University Museum of Natural History: Travel Guide'
-description: >-
-  The Oxford University Museum of Natural History sits on Parks Road in central
-  Oxford, next to the University Parks and a short walk north of Broad Street.
-  4.8★ (11,549 reviews) — what visitors say, hours, and tips.
+description: The Oxford University Museum of Natural History sits on Parks Road in central Oxford, next to the University Parks and a short walk north of Broad Street. 4.8★ (11,549 reviews). What visitors say, hours, and tips.
 country: United Kingdom
 region: Oxford
 category: hidden-gem

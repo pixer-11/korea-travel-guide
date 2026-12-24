@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: bali-cocomo-canggu
-srcHash: '8a1cf509a935'
+srcHash: '67109d05016f'
 title: 'Cocomo Canggu: guía de viaje de Bali'
-description: 'Cocomo Canggu, en Bali, Indonesia, es uno de los locales de moda del momento: qué es, dónde está y cómo visitarlo.'
+description: Cocomo Canggu es un restaurante de platos para compartir en Jl. Pantai Pererenan, en Bali, y resulta inconfundible por la enorme estatua de flamenco que tiene a la entrada.
 quickAnswer: Cocomo Canggu es un restaurante de platos para compartir en Jl. Pantai Pererenan, en Bali, y resulta inconfundible por la enorme estatua de flamenco que tiene a la entrada. Está pensado para una cena larga y social, no para una comida rápida, así que conviene reservar con antelación e ir con hambre suficiente para compartir el lomo Angus madurado en mantequilla. Lo mejor es llegar a primera hora de la noche si se quiere mesa sin esperar demasiado, ya que este tramo de Pererenan se llena rápido en cuanto cae la noche.
 faq:
   - q: ¿Dónde está exactamente Cocomo Canggu?

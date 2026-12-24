@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: auckland-bharatiya-mandir-hindu-temple
-srcHash: '2fffeefedadc'
+srcHash: 'f30ac6cc4837'
 title: 'Templo hindú Bharatiya Mandir: guía de viaje de Auckland (4.8★)'
 description: En el número 254 de Balmoral Road, en el barrio de Sandringham (Auckland), se encuentra el Bharatiya Mandir, un templo hindú en pleno funcionamiento que recibe visitantes durante las horas de culto. Con una valoración de 4.8★ (1,361 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: En el número 254 de Balmoral Road, en el barrio de Sandringham (Auckland), se encuentra el Bharatiya Mandir, un templo hindú en pleno funcionamiento que recibe visitantes durante las horas de culto. Actualmente abre entre semana de 8am a 1pm y de 4pm a 8:30pm, mientras que los fines de semana lo hace sin interrupción de 8am a 8:30pm. Por eso conviene no planear una visita en una tarde laborable antes de las 4pm. Hay que descalzarse en la entrada y vestir con recato. Calcule entre 30 y 45 minutos para la visita.

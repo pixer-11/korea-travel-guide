@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: brighton-noodles-street
-srcHash: 'e911b4134451'
+srcHash: 'b752315f364d'
 title: 'Noodles Street: dónde comer en Brighton (4.9★)'
 description: En el número 14 de London Road, en el extremo sur de la calle y cerca de The Level y de la iglesia de St Peter, Noodles Street sirve fideos a precios moderados. Con 4.9★ (290 reseñas), le contamos qué opinan los visitantes, sus horarios y algunos consejos.
 quickAnswer: En el número 14 de London Road, en Brighton, se encuentra Noodles Street, un local de fideos de precios moderados situado en el extremo sur de la calle, muy cerca de The Level y de la iglesia de St Peter. Abre todos los días de la semana de 10:30am a 10pm, de modo que resulta igual de práctico para almorzar temprano, tomar un cuenco a media tarde o cenar tarde. Aunque todavía pasa bastante desapercibido, las reseñas le otorgan de forma constante muy buenas valoraciones.

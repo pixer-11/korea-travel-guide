@@ -1,6 +1,6 @@
 ---
 title: "The Glasgow Necropolis: Travel Guide (4.7★)"
-description: "The Glasgow Necropolis is a Victorian hillside cemetery on Castle Street, directly east of Glasgow Cathedral in the city's old East End, reached by crossing the Bridge of Sighs from Cathedral Square. 4.7★ (1,330 reviews) — what visitors say, hours, and tips."
+description: The Glasgow Necropolis is a Victorian hillside cemetery on Castle Street, directly east of Glasgow Cathedral in the city's old East End, reached by crossing the Bridge of Sighs from Cathedral Square. 4.7★ (1,330 reviews). What visitors say, hours, and tips.
 country: "United Kingdom"
 region: "Glasgow"
 category: "attraction"

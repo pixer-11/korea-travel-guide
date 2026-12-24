@@ -1,6 +1,6 @@
 ---
 title: "Mystic Vale: Victoria Travel Guide (4.8★)"
-description: "Mystic Vale is a small forested ravine on the eastern edge of the University of Victoria campus in Victoria (Saanich), reached from the Alumni Chip Trail. 4.8★ (168 reviews) — what visitors say, hours, and tips."
+description: Mystic Vale is a small forested ravine on the eastern edge of the University of Victoria campus in Victoria (Saanich), reached from the Alumni Chip Trail. 4.8★ (168 reviews). What visitors say, hours, and tips.
 country: "Canada"
 region: "Victoria"
 category: "hidden-gem"

@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: christchurch-air-force-museum-of-new-zealand
-srcHash: 'a46bb74adac0'
+srcHash: 'ff25e8ce8b25'
 title: 新西兰空军博物馆：基督城旅行指南
 description: 新西兰空军博物馆位于基督城威格拉姆（Wigram）45 Harvard Avenue，所在的老机场正是新西兰军事航空的起点。4.7★（2,418 条评价），这里整理了游客评价、开放时间和参观建议。
 quickAnswer: 新西兰空军博物馆位于基督城威格拉姆（Wigram）45 Harvard Avenue，坐落在新西兰军事航空起步的老机场上。参观飞机展厅、体验飞行模拟器，留出两到三个小时比较合适。条件允许的话，最好预约一场幕后导览。目前开放时间为上午9:30–下午4:30，开门时就到，一般能赶在学校团体和家庭游客前面。

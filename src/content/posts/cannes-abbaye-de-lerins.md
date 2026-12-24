@@ -1,9 +1,6 @@
 ---
 title: 'Abbaye de Lérins: Cannes Travel Guide (4.7★)'
-description: >-
-  Abbaye de Lérins sits on Île Saint-Honorat, the smaller of Cannes' two Lérins
-  islands, reachable only by a 15-20 minute ferry from Cannes' Vieux Port. 4.7★
-  (1,426 reviews) — what visitors say, hours, and tips.
+description: Abbaye de Lérins sits on Île Saint-Honorat, the smaller of Cannes' two Lérins islands, reachable only by a 15-20 minute ferry from Cannes' Vieux Port. 4.7★ (1,426 reviews). What visitors say, hours, and tips.
 country: France
 region: Cannes
 category: attraction

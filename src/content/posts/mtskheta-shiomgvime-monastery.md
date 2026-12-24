@@ -1,9 +1,6 @@
 ---
 title: 'Shiomgvime Monastery: Mtskheta Travel Guide (4.9★)'
-description: >-
-  Shiomgvime Monastery sits in a limestone gorge above the Mtkvari River near
-  Dzegvi, roughly a half-hour drive from Mtskheta. 4.9★ (1,537 reviews) — what
-  visitors say, hours, and tips.
+description: Shiomgvime Monastery sits in a limestone gorge above the Mtkvari River near Dzegvi, roughly a half-hour drive from Mtskheta. 4.9★ (1,537 reviews). What visitors say, hours, and tips.
 country: Georgia
 region: Mtskheta
 category: attraction

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: portland-powell-s-city-of-books
-srcHash: '62d37796638c'
+srcHash: '411519a666fc'
 title: 'Powell''s City of Books: guía de viaje de Portland (4.9★)'
 description: En el número 1005 de W Burnside St, donde el centro de Portland se encuentra con el Pearl District, Powell's City of Books ocupa una manzana entera y reúne libros nuevos y usados en las mismas estanterías. Con 4.9★ (39,524 reseñas), aquí encontrará qué opinan los visitantes, el horario y consejos prácticos.
 quickAnswer: En el número 1005 de W Burnside St, donde el centro de Portland se encuentra con el Pearl District, Powell's City of Books ocupa una manzana entera y reúne libros nuevos y usados en las mismas estanterías. En la actualidad abre todos los días de 10am–9pm. Entre semana, las franjas más tranquilas son de 10am–11am y de 8pm–9pm; el fin de semana, la de 8pm–9pm. Conviene evitar los sábados y domingos entre las 11am y las 7pm, que es cuando más gente hay.

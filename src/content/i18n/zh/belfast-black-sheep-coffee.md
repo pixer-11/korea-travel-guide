@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: belfast-black-sheep-coffee
-srcHash: 'd23d6bfc6b76'
+srcHash: '0ad1e458e8ef'
 title: 贝尔法斯特黑羊咖啡（Black Sheep Coffee）旅行指南（4.3★）
 description: 黑羊咖啡（Black Sheep Coffee）安街店位于贝尔法斯特市中心，在康马基特（Cornmarket）与阿尔伯特纪念钟楼之间，评分4.3★（144条评价）。本文汇总游客评价、营业时间和实用贴士。
 quickAnswer: 黑羊咖啡（Black Sheep Coffee）安街（Ann Street）店位于贝尔法斯特市中心，在康马基特（Cornmarket）与阿尔伯特纪念钟楼之间。这家连锁咖啡店价格亲民。大多数精品咖啡馆只用阿拉比卡豆，它却以供应罗布斯塔豆出名。周末早上7点到9点店里最清静；上午11点到中午12点和下午1点到6点逛街人潮涌入，最好避开。

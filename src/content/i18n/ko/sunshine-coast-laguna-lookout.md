@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: sunshine-coast-laguna-lookout
-srcHash: '0877689c0f22'
+srcHash: '09bef3005516'
 title: 선샤인 코스트 라구나 전망대 여행 가이드 (4.6★)
 description: 라구나 전망대는 선샤인 코스트 누사 헤즈의 누사 힐, 5 Viewland Dr에 있습니다. 평점 4.6★(리뷰 1,081개)를 받은 이곳의 방문객 후기와 운영 시간, 여행 팁을 정리했습니다.
 quickAnswer: 라구나 전망대(Laguna Lookout)는 선샤인 코스트 누사 헤즈(Noosa Heads)의 누사 힐(Noosa Hill), 5 Viewland Dr에 있습니다. 국립공원 숲속에 자리한 원형 전망대로, 해안과 누사강이 한눈에 내려다보입니다. 뷰랜드 드라이브(Viewland Drive)를 따라 차로 올라가거나 헤이스팅스 스트리트(Hastings Street)에서 가파른 오르막을 걸어 올라갈 수 있으며, 머무는 시간은 20–40분 정도로 잡으면 됩니다. 물 위로 낮게 깔리는 빛을 보고 싶다면 늦은 오후에 방문하시는 것이 가장 좋습니다.

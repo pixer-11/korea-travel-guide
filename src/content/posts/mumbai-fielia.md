@@ -50,12 +50,12 @@ This is a notable departure from the reclaimed-industrial bars that have become 
 
 ## Exclusivity, Access, and What to Expect
 
-The single most important practical fact about Fielia is that it is invite-only. This is not a soft "reservations recommended" situation — access is genuinely restricted, which is part of why it has become one of the buzziest openings of the year. Prospective visitors should not expect to find open online booking or walk-in service. Realistic paths in typically include a personal or professional connection to the venue, a concierge request through a luxury hotel in Mumbai, or invitations tied to launch events and media previews.
+The single most important practical fact about Fielia is that it is invite-only. This is not a soft "reservations recommended" situation. Access is genuinely restricted, which is part of why it has become one of the buzziest openings of the year. Prospective visitors should not expect to find open online booking or walk-in service. Realistic paths in typically include a personal or professional connection to the venue, a concierge request through a luxury hotel in Mumbai, or invitations tied to launch events and media previews.
 
 Because policies on exclusivity often loosen somewhat after a launch period, it's worth checking current status before assuming the door is permanently closed.
 
 ## Practical Tips Before You Go
 
-Do not rely on assumptions about hours, dress code, or pricing — none of these have been reliably published, and volatile details like this change quickly for a new, high-demand venue. Instead, verify directly through official channels (the venue's own social media or a hotel concierge in Mumbai) before making any firm plans. If access proves impossible, treat a visit to Mahalaxmi Race Course itself, especially on a race day or during a quiet-morning walk, as a worthwhile alternative to experience the same setting Fielia inhabits.
+Do not rely on assumptions about hours, dress code, or pricing. None of these have been reliably published, and volatile details like this change quickly for a new, high-demand venue. Instead, verify directly through official channels (the venue's own social media or a hotel concierge in Mumbai) before making any firm plans. If access proves impossible, treat a visit to Mahalaxmi Race Course itself, especially on a race day or during a quiet-morning walk, as a worthwhile alternative to experience the same setting Fielia inhabits.
 
 Evening is the presumed best time to appreciate the cinematic lighting design, though this should also be confirmed rather than assumed.

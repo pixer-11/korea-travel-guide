@@ -1,9 +1,6 @@
 ---
 title: 'Ci''en Pagoda: Sun Moon Lake Travel Guide (4.6★)'
-description: >-
-  Ci'en Pagoda sits on Sun Moon Lake's southern shore, a nine-story octagonal
-  tower built in 1971 that Chiang Kai-shek commissioned in memory of his mother.
-  4.6★ (4,266 reviews) — what visitors say, hours, and tips.
+description: Ci'en Pagoda sits on Sun Moon Lake's southern shore, a nine-story octagonal tower built in 1971 that Chiang Kai-shek commissioned in memory of his mother. 4.6★ (4,266 reviews). What visitors say, hours, and tips.
 country: Taiwan
 region: Sun Moon Lake
 category: hidden-gem
@@ -47,36 +44,18 @@ place:
 tags:
   - sun moon lake
   - hidden gem
-quickAnswer: >-
-  Ci'en Pagoda sits on Sun Moon Lake's southern shore, a nine-story octagonal
-  tower built in 1971 that Chiang Kai-shek commissioned in memory of his mother.
-  Open daily 9am–4:30pm, it's a steep but short climb rewarded with the best
-  panoramic lake view around — arrive early or late in the opening window to
-  beat tour-bus crowds. Budget 45–75 minutes including the trail up.
+quickAnswer: Ci'en Pagoda sits on Sun Moon Lake's southern shore, a nine-story octagonal tower built in 1971 that Chiang Kai-shek commissioned in memory of his mother. Open daily 9am–4:30pm, it's a steep but short climb rewarded with the best panoramic lake view around. Arrive early or late in the opening window to beat tour-bus crowds. Budget 45–75 minutes including the trail up.
 faq:
   - q: How long should I spend at Ci'en Pagoda?
-    a: >-
-      Plan for 45–75 minutes total, including the 15–20 minute uphill walk, the
-      climb through all nine stories, and time at the top viewing platform.
+    a: Plan for 45–75 minutes total, including the 15–20 minute uphill walk, the climb through all nine stories, and time at the top viewing platform.
   - q: What are the opening hours?
-    a: >-
-      Ci'en Pagoda is open every day, including weekends, from 9:00am to 4:30pm,
-      with no variation by day of the week.
+    a: Ci'en Pagoda is open every day, including weekends, from 9:00am to 4:30pm, with no variation by day of the week.
   - q: When is the quietest time to visit?
-    a: >-
-      Aim for right at 9:00am opening or the final hour before 4:30pm closing.
-      Mid-morning to early afternoon tends to bring the heaviest tour-bus
-      traffic.
+    a: Aim for right at 9:00am opening or the final hour before 4:30pm closing. Mid-morning to early afternoon tends to bring the heaviest tour-bus traffic.
   - q: How do I get to Ci'en Pagoda without a car?
-    a: >-
-      Take the Sun Moon Lake round-the-lake shuttle bus to the Ci'en Pagoda
-      stop, or cycle the lakeside path from Shuishe village, which also passes
-      Xuanguang Temple.
+    a: Take the Sun Moon Lake round-the-lake shuttle bus to the Ci'en Pagoda stop, or cycle the lakeside path from Shuishe village, which also passes Xuanguang Temple.
   - q: Is there anything else to see nearby?
-    a: >-
-      Yes — Xuanguang Temple is a short walk downhill with lake views and food
-      stalls, and Xuanzang Temple further along houses relics of the Tang
-      dynasty monk Xuanzang.
+    a: Yes, Xuanguang Temple is a short walk downhill with lake views and food stalls, and Xuanzang Temple further along houses relics of the Tang dynasty monk Xuanzang.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-22'

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: gudauri-gudauri-view-point
-srcHash: 'e423e8ea39fb'
+srcHash: 'a84025eb557f'
 title: 'Mirador de Gudauri: guía de viaje (4.8★)'
 description: 'Junto a la Carretera Militar Georgiana, poco al norte de Gudauri, el Monumento a la Amistad Ruso-Georgiana despliega su arco de hormigón pintado sobre un profundo valle del Gran Cáucaso. 4.8★ (10,460 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: Poco al norte de Gudauri, junto a la Carretera Militar Georgiana, se encuentra el mirador de Gudauri. Allí el Monumento a la Amistad Ruso-Georgiana, de hormigón pintado, traza su curva sobre un profundo valle del Gran Cáucaso. Al tratarse de un mirador al aire libre, puede visitarse a cualquier hora, aunque el momento más tranquilo suele ser de 7am a 8am. Conviene evitar los fines de semana entre las 11am y las 6pm, cuando las furgonetas de excursiones y el tráfico que va a Kazbegi abarrotan el apartadero.

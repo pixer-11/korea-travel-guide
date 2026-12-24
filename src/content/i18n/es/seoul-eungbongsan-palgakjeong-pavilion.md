@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: seoul-eungbongsan-palgakjeong-pavilion
-srcHash: '51a56b5439d2'
+srcHash: '8aba567f4788'
 title: 'Pabellón Palgakjeong de Eungbongsan: guía de viaje de Seúl (4.6★)'
 description: En lo alto de Eungbongsan, una pequeña colina rocosa de Geumho-dong (Seongdong-gu, Seúl), se alza el pabellón Palgakjeong, una estructura octogonal de madera que ofrece una de las mejores vistas nocturnas gratuitas del río Han. Con 4.6★ (1,544 reseñas), aquí encontrará opiniones de los visitantes, horarios y consejos.
 quickAnswer: En lo alto de Eungbongsan, una pequeña colina rocosa de Geumho-dong, en el distrito de Seongdong-gu (Seúl), se alza el pabellón Palgakjeong. Esta estructura octogonal de madera es uno de los mejores lugares gratuitos de la ciudad para contemplar el río Han de noche. Para llegar, tome la línea Gyeongui–Jungang hasta la estación Eungbong y suba a pie durante unos 15 minutos. Lo ideal es llegar poco antes de la puesta de sol, para ver el paisaje con luz natural y después iluminado, o bien a comienzos de abril, cuando la forsitia tiñe de amarillo toda la colina.

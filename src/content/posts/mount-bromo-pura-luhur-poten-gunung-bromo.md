@@ -1,9 +1,6 @@
 ---
 title: 'Pura Luhur Poten Gunung Bromo: Mount Bromo Travel Guide'
-description: >-
-  Pura Luhur Poten Gunung Bromo is the Hindu temple sitting alone on the Sea of
-  Sand at the foot of Mount Bromo, in Ngadisari, Probolinggo, East Java. 4.7★
-  (738 reviews) — what visitors say, hours, and tips.
+description: Pura Luhur Poten Gunung Bromo is the Hindu temple sitting alone on the Sea of Sand at the foot of Mount Bromo, in Ngadisari, Probolinggo, East Java. 4.7★ (738 reviews). What visitors say, hours, and tips.
 country: Indonesia
 region: Mount Bromo
 category: attraction

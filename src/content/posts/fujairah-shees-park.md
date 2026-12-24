@@ -1,9 +1,6 @@
 ---
 title: 'Shees Park: Sharjah Travel Guide (4.5★)'
-description: >-
-  Shees Park sits just off the Al Dhaid–Masafi mountain road, on the
-  Sharjah/Fujairah border, and it's open daily from 8am to 10pm. 4.5★ (6,790
-  reviews) — what visitors say, hours, and tips.
+description: Shees Park sits just off the Al Dhaid–Masafi mountain road, on the Sharjah/Fujairah border, and it's open daily from 8am to 10pm. 4.5★ (6,790 reviews). What visitors say, hours, and tips.
 country: United Arab Emirates
 region: Sharjah
 category: attraction
@@ -47,36 +44,18 @@ place:
 tags:
   - sharjah
   - park
-quickAnswer: >-
-  Shees Park sits just off the Al Dhaid–Masafi mountain road, on the
-  Sharjah/Fujairah border, and it's open daily from 8am to 10pm. Go on a weekday
-  morning or after sunset on a cooler evening — this is a very popular spot with
-  families and weekend crowds build fast. Bring a picnic, good shoes for the
-  surrounding hills, and cash for parking or snacks.
+quickAnswer: Shees Park sits just off the Al Dhaid–Masafi mountain road, on the Sharjah/Fujairah border, and it's open daily from 8am to 10pm. Go on a weekday morning or after sunset on a cooler evening. This is a very popular spot with families and weekend crowds build fast. Bring a picnic, good shoes for the surrounding hills, and cash for parking or snacks.
 faq:
   - q: How do I get to Shees Park without a car?
-    a: >-
-      There's no direct public transit; nearly everyone arrives by private car
-      or taxi along Al Dhaid Road. It's about a 40-50 minute drive from Fujairah
-      city.
+    a: There's no direct public transit; nearly everyone arrives by private car or taxi along Al Dhaid Road. It's about a 40-50 minute drive from Fujairah city.
   - q: What are the opening hours?
-    a: >-
-      Shees Park is open every day of the week from 8:00 AM to 10:00 PM, with no
-      listed closing day.
+    a: Shees Park is open every day of the week from 8:00 AM to 10:00 PM, with no listed closing day.
   - q: When is it least crowded?
-    a: >-
-      Weekday mornings shortly after the 8am opening tend to be quietest.
-      Weekend afternoons and evenings draw the biggest family crowds, so plan
-      around those if you want space.
+    a: Weekday mornings shortly after the 8am opening tend to be quietest. Weekend afternoons and evenings draw the biggest family crowds, so plan around those if you want space.
   - q: Is Shees Park good for kids?
-    a: >-
-      Yes — there are dedicated play areas, open lawns for running around, and
-      shaded picnic spots, making it a popular family stop on the
-      Sharjah-Fujairah mountain road.
+    a: Yes, there are dedicated play areas, open lawns for running around, and shaded picnic spots, making it a popular family stop on the Sharjah-Fujairah mountain road.
   - q: How long should I plan to stay?
-    a: >-
-      Given the drive out, most visitors spend at least 1-2 hours here to make
-      use of the lawns, walking paths, and picnic or barbecue areas.
+    a: Given the drive out, most visitors spend at least 1-2 hours here to make use of the lawns, walking paths, and picnic or barbecue areas.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-03'

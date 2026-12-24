@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: puno-mirador-el-condor
-srcHash: 'ae0ea9af81f6'
+srcHash: 'b4b9e36ecda0'
 title: 'Mirador El Cóndor: guía de viaje de Puno (4.3★)'
 description: 'En el kilómetro 6 de la carretera a Laraqueri, el Mirador El Cóndor domina Puno y ofrece una amplia vista de la ciudad y de la bahía de Puno, en el lago Titicaca. 4.3★ (1,247 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En el kilómetro 6 de la carretera a Laraqueri, por encima de Puno, el Mirador El Cóndor ofrece una amplia vista de la ciudad y de la bahía de Puno, en el lago Titicaca. Según Google, actualmente abre las 24 horas. Suele haber más calma entre semana, de 9am a 1pm. Conviene evitar las noches de fin de semana, de 7pm a 11pm, cuando se concentra más gente.

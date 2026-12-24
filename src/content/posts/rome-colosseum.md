@@ -66,30 +66,15 @@ quickAnswer: >-
   entrance.
 faq:
   - q: How do I get to the Colosseum by public transport?
-    a: >-
-      Take Metro Line B to the Colosseo stop — it exits directly onto the piazza
-      facing the amphitheater. Tram 3 and buses 51, 75, and 85 also stop nearby.
+    a: Take Metro Line B to the Colosseo stop — it exits directly onto the piazza facing the amphitheater. Tram 3 and buses 51, 75, and 85 also stop nearby.
   - q: How much time should I budget?
-    a: >-
-      Plan around 2 hours for the Colosseum alone. If you're doing the combined
-      ticket with the Roman Forum and Palatine Hill, allow a half day (4–5 hours
-      total).
+    a: Plan around 2 hours for the Colosseum alone. If you're doing the combined ticket with the Roman Forum and Palatine Hill, allow a half day (4–5 hours total).
   - q: Do I need to book tickets in advance?
-    a: >-
-      Yes — timed-entry tickets are required and arena floor or underground
-      tours often sell out days ahead in peak season (spring through summer).
-      Book on the official Parco Archeologico del Colosseo site.
+    a: Yes, timed-entry tickets are required and arena floor or underground tours often sell out days ahead in peak season (spring through summer). Book on the official Parco Archeologico del Colosseo site.
   - q: What's the best time of day to visit?
-    a: >-
-      First entry in the morning or the last slots before closing have the
-      smallest crowds and best light. Avoid midday in June–August, when heat and
-      lines both peak.
+    a: First entry in the morning or the last slots before closing have the smallest crowds and best light. Avoid midday in June–August, when heat and lines both peak.
   - q: What else is close by?
-    a: >-
-      The Roman Forum and Palatine Hill are immediately adjacent and covered by
-      the same combo ticket. The Arch of Constantine is a short walk away, and
-      the Monti district just north has better food options than the immediate
-      piazza.
+    a: The Roman Forum and Palatine Hill are immediately adjacent and covered by the same combo ticket. The Arch of Constantine is a short walk away, and the Monti district just north has better food options than the immediate piazza.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-08'

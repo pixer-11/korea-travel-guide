@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: medan-rahmat-international-wildlife-museum-gallery
-srcHash: 'b73b2f419dd4'
+srcHash: '858b8290e2d8'
 title: 'Rahmat International Wildlife Museum & Gallery: guía de viaje de Medan'
 description: El Rahmat International Wildlife Museum & Gallery se encuentra en Jl. S. Parman, en Petisah Hulu (Medan Baru), a poca distancia del centro de Medan. Con una valoración de 4.6★ (3,052 reseñas), le contamos qué opinan los visitantes, sus horarios y algunos consejos.
 quickAnswer: El Rahmat International Wildlife Museum & Gallery se encuentra en Jl. S. Parman, en Petisah Hulu (Medan Baru), a poca distancia del centro de Medan. Alberga una amplia colección de animales disecados que se exhiben en dioramas que recrean su hábitat, y cuenta además con cafetería y tienda de recuerdos. En la actualidad abre de 9am a 5pm. Los fines de semana conviene llegar entre las 9am y las 10am, ya que la franja de 10am a 1pm suele ser la de mayor afluencia.

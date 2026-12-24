@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: chiayi-taiping-old-street
-srcHash: 'ad6db4a653fd'
+srcHash: '4039ed722d24'
 title: 'Calle Vieja de Taiping (Taiping Old Street): guía de viaje de Chiayi (4.2★)'
 description: 'En lo alto del municipio de Meishan, entre las colinas del condado de Chiayi, la aldea de Taiping alberga su célebre Calle Vieja, a la que se sube desde Meishan por la famosa carretera de las 36 Curvas. 4.2★ (10,002 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: La Calle Vieja de Taiping se encuentra en la aldea del mismo nombre, en lo alto del municipio de Meishan, entre las colinas del condado de Chiayi. Se llega por la famosa carretera de las 36 Curvas, que asciende desde Meishan. Este breve callejón de edificios de la época colonial japonesa y puestos de comida se complementa de forma natural con el cercano Puente Colgante de Taiping, así que conviene reservar media jornada para la excursión completa. Recibe muchos visitantes, sobre todo los fines de semana, por lo que lo mejor es llegar temprano y conducir con prudencia por la carretera de montaña.

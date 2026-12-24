@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: wanaka-new-world-wanaka
-srcHash: '37e7a704eab6'
+srcHash: '93a23f16bb7b'
 title: 'New World Wānaka: guía de viaje de Wanaka (4.1★)'
 description: En pleno centro de Wanaka, a pocos pasos del paseo del lago Wānaka, New World Wānaka es el gran supermercado completo de 20 Dunmore Street. Con 4.1★ (2,049 reseñas), le contamos qué opinan los visitantes, su horario y algunos consejos.
 quickAnswer: En el número 20 de Dunmore Street, en pleno centro de Wanaka y a un corto paseo cuesta arriba desde la orilla del lago Wānaka, se encuentra New World Wānaka, el gran supermercado completo del pueblo. Actualmente abre de 7am a 10pm, y todos los días hay menos gente entre las 7am y las 10am y de nuevo entre las 8pm y las 10pm. Los fines de semana conviene no ir entre las 11am y las 6pm, que es cuando más se llena.

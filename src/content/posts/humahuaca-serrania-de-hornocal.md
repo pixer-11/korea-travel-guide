@@ -1,6 +1,6 @@
 ---
 title: "Serranía de Hornocal: Humahuaca Travel Guide (4.9★)"
-description: "Serranía de Hornocal is a ridge of zigzag-striped limestone about 25 km east of Humahuaca in Argentina's Jujuy Province, reached by the gravel Ruta Provincial 73. 4.9★ (1,608 reviews) — what visitors say, hours, and tips."
+description: Serranía de Hornocal is a ridge of zigzag-striped limestone about 25 km east of Humahuaca in Argentina's Jujuy Province, reached by the gravel Ruta Provincial 73. 4.9★ (1,608 reviews). What visitors say, hours, and tips.
 country: "Argentina"
 region: "Humahuaca"
 category: "hidden-gem"

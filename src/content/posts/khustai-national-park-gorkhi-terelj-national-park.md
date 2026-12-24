@@ -1,8 +1,6 @@
 ---
 title: 'Gorkhi Terelj National Park: Khustai National Park Travel Guide'
-description: >-
-  Gorkhi Terelj National Park sits in the granite hills northeast of
-  Ulaanbaatar. 4.6★ (2,321 reviews) — what visitors say, hours, and tips.
+description: Gorkhi Terelj National Park sits in the granite hills northeast of Ulaanbaatar. 4.6★ (2,321 reviews). What visitors say, hours, and tips.
 country: Mongolia
 region: Khustai National Park
 category: hidden-gem

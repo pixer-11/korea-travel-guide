@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: ubud-bali-bird-park
-srcHash: '278852f662ee'
+srcHash: '59c2b34aa09f'
 title: 'Bali Bird Park: guía de viaje de Ubud (4,6★)'
 description: 'Bali Bird Park, en Batubulan, sobre la carretera entre Ubud y Denpasar, es un parque de aves de recorrido libre con más de 1.000 ejemplares procedentes de Indonesia, África y Sudamérica, además de un parque de reptiles contiguo. 4,6★ (14.731 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: Bali Bird Park, en Batubulan, sobre la carretera entre Ubud y Denpasar, es un parque de aves de recorrido libre con más de 1.000 ejemplares procedentes de Indonesia, África y Sudamérica, además de un parque de reptiles contiguo. Abre todos los días de 8:30 a 17:30 y se llena de grupos turísticos entre las 9:00 y las 13:00 los fines de semana, así que conviene apuntar a la franja de 15:00 a 17:00 si se busca recorrer los senderos con más tranquilidad. Conviene reservar entre dos y tres horas, más si se coincide con una sesión de alimentación o con el espectáculo de vuelo libre.

@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: stuttgart-mercedes-benz-museum
-srcHash: 'bce7f4be684e'
+srcHash: '017e9b490bbd'
 title: 斯图加特梅赛德斯-奔驰博物馆旅行指南（4.8★）
 description: 梅赛德斯-奔驰博物馆位于斯图加特巴特坎施塔特区（Stuttgart-Bad Cannstatt）的Mercedesstraße 100，与梅赛德斯-奔驰竞技场相邻，每周二至周日上午9点至下午6点开放。博物馆评分4.8★，共有57,134条评价。本文汇总游客口碑、开放时间和参观建议。
 quickAnswer: 梅赛德斯-奔驰博物馆位于斯图加特巴特坎施塔特区（Stuttgart-Bad Cannstatt）的Mercedesstraße 100，就在梅赛德斯-奔驰竞技场旁边。开放时间为周二至周日上午9点至下午6点，周一闭馆。周末上午11点至下午5点人最多。如果周六或周日去，最好9点开门就到；也可以改在工作日前往，留出三到四个小时参观。

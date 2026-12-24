@@ -1,10 +1,6 @@
 ---
 title: 'Guangzhou TV Tower: Travel Guide (4.6★)'
-description: >-
-  The Guangzhou TV Tower — nicknamed "Canton Tower" and known locally for its
-  hourglass silhouette — sits on the south bank of the Pearl River in Haizhu,
-  facing Yuexiu District across the water. 4.6★ (123 reviews) — what visitors
-  say, hours, and tips.
+description: The Guangzhou TV Tower (nicknamed "Canton Tower" and known locally for its hourglass silhouette) sits on the south bank of the Pearl River in Haizhu, facing Yuexiu District across the water. 4.6★ (123 reviews). What visitors say, hours, and tips.
 country: China
 region: Guangzhou
 category: attraction
@@ -34,35 +30,18 @@ place:
 tags:
   - guangzhou
   - viewpoint
-quickAnswer: >-
-  The Guangzhou TV Tower — nicknamed "Canton Tower" and known locally for its
-  hourglass silhouette — sits on the south bank of the Pearl River in Haizhu,
-  facing Yuexiu District across the water. Go for sunset into blue hour so you
-  catch the skyline lit up and the tower's own light show. It's still under the
-  radar compared with Shanghai or Shenzhen's towers, so you rarely fight real
-  crowds even on weekends.
+quickAnswer: The Guangzhou TV Tower (nicknamed "Canton Tower" and known locally for its hourglass silhouette) sits on the south bank of the Pearl River in Haizhu, facing Yuexiu District across the water. Go for sunset into blue hour so you catch the skyline lit up and the tower's own light show. It's still under the radar compared with Shanghai or Shenzhen's towers, so you rarely fight real crowds even on weekends.
 faq:
   - q: How do I get to the Guangzhou TV Tower by metro?
-    a: >-
-      Take Metro Line 3 or Line APM to Canton Tower Station — it exits directly
-      onto the tower's plaza.
+    a: Take Metro Line 3 or Line APM to Canton Tower Station — it exits directly onto the tower's plaza.
   - q: How long should I spend there?
-    a: >-
-      Plan for about two hours to go up, explore the observation decks, and
-      enjoy the view; longer if you want both daylight and night lighting.
+    a: Plan for about two hours to go up, explore the observation decks, and enjoy the view; longer if you want both daylight and night lighting.
   - q: What's the best time of day to visit?
-    a: >-
-      Late afternoon into sunset and early evening, so you see the city in
-      daylight and then watch the skyline and tower light up after dark.
+    a: Late afternoon into sunset and early evening, so you see the city in daylight and then watch the skyline and tower light up after dark.
   - q: Is it crowded?
-    a: >-
-      It's still relatively under the radar compared to other major towers in
-      China, so lines are generally manageable even on weekends — weekday
-      evenings are calmest.
+    a: It's still relatively under the radar compared to other major towers in China, so lines are generally manageable even on weekends. Weekday evenings are calmest.
   - q: What else is nearby?
-    a: >-
-      Pearl River evening cruise piers are a short walk from the tower's base,
-      and Yuexiu District's older streets sit just across the river.
+    a: Pearl River evening cruise piers are a short walk from the tower's base, and Yuexiu District's older streets sit just across the river.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-04'

@@ -1,6 +1,6 @@
 ---
 title: 'Cafe Gold Coast: Travel Guide (4.6★)'
-description: Cafe Gold Coast is a timber-walled breakfast, sandwich and burger café at Shop 12/300 Marine Parade in Labrador, on the Broadwater side of the Gold Coast. 4.6★ (640 reviews) — what visitors say, hours, and tips.
+description: Cafe Gold Coast is a timber-walled breakfast, sandwich and burger café at Shop 12/300 Marine Parade in Labrador, on the Broadwater side of the Gold Coast. 4.6★ (640 reviews). What visitors say, hours, and tips.
 country: Australia
 region: Gold Coast
 category: trendy

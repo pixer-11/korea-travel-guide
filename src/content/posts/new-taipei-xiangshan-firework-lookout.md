@@ -1,6 +1,6 @@
 ---
 title: "Xiangshan Firework Lookout: New Taipei Travel Guide (4.7★)"
-description: "Xiangshan Firework Lookout is an open-air viewpoint on Xiangshan (Elephant Mountain) in Taipei's Xinyi District, looking straight at Taipei 101. 4.7★ (262 reviews) — what visitors say, hours, and tips."
+description: Xiangshan Firework Lookout is an open-air viewpoint on Xiangshan (Elephant Mountain) in Taipei's Xinyi District, looking straight at Taipei 101. 4.7★ (262 reviews). What visitors say, hours, and tips.
 country: "Taiwan"
 region: "New Taipei"
 category: "attraction"

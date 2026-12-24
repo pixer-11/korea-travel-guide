@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: dresden-the-grand-garden-of-dresden
-srcHash: 'c334c135f3e3'
+srcHash: '0d8febedda7f'
 title: 德累斯顿大花园旅行指南（4.8★）
 description: 德累斯顿大花园（Großer Garten）是一座规模宏大的巴洛克式公园，位于德累斯顿老城区，从老城往东南步行不远即到，园子正中坐落着一座17世纪的夏宫。评分4.8★（16,810条评价），本文整理了游客评价、开放时间和游览建议。
 quickAnswer: 德累斯顿大花园（Großer Garten）位于德累斯顿老城区（Dresden-Altstadt），从老城往东南步行不远即到。这座巴洛克式公园占地广阔，中心矗立着一座17世纪的夏宫。公园全天24小时开放。周末早上7点至8点游人最少，上午11点至晚上8点则是人流高峰。

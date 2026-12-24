@@ -1,6 +1,6 @@
 ---
 title: "Lado Gudiashvili Exhibition Hall: Tbilisi Travel Guide"
-description: "Lado Gudiashvili Exhibition Hall is a small art gallery at 11 Lado Gudiashvili Street in Old Tbilisi, a short walk downhill from Freedom Square and Liberty Square metro station. 4.8★ (100 reviews) — what visitors say, hours, and tips."
+description: Lado Gudiashvili Exhibition Hall is a small art gallery at 11 Lado Gudiashvili Street in Old Tbilisi, a short walk downhill from Freedom Square and Liberty Square metro station. 4.8★ (100 reviews). What visitors say, hours, and tips.
 country: "Georgia"
 region: "Tbilisi"
 category: "attraction"

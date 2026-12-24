@@ -56,31 +56,15 @@ quickAnswer: >-
   Zorah mangroves.
 faq:
   - q: How do I get to Ajman Secret Beach without a car?
-    a: >-
-      There's no metro or bus service directly to Al Zorah's coastline, so a
-      taxi or ride-hailing app (Careem or Uber) is the most reliable option;
-      confirm the driver can navigate using GPS coordinates since the site isn't
-      well signposted.
+    a: There's no metro or bus service directly to Al Zorah's coastline, so a taxi or ride-hailing app (Careem or Uber) is the most reliable option; confirm the driver can navigate using GPS coordinates since the site isn't well signposted.
   - q: Is there an entry fee?
-    a: >-
-      As an informal, undeveloped stretch of coastline, it's not run as a paid
-      attraction, but check current local signage or ask your driver on arrival
-      since access arrangements can change.
+    a: As an informal, undeveloped stretch of coastline, it's not run as a paid attraction, but check current local signage or ask your driver on arrival since access arrangements can change.
   - q: How long should I plan to stay?
-    a: >-
-      Most visitors spend 1.5 to 3 hours — enough time to swim, walk the
-      shoreline, and catch sunrise or sunset light, especially if combining it
-      with the nearby Al Zorah mangroves.
+    a: Most visitors spend 1.5 to 3 hours — enough time to swim, walk the shoreline, and catch sunrise or sunset light, especially if combining it with the nearby Al Zorah mangroves.
   - q: What's the best time of year and day to visit?
-    a: >-
-      November through March offers the most comfortable temperatures; within
-      any season, early morning or the hour before sunset avoids peak heat and
-      gives the best light.
+    a: November through March offers the most comfortable temperatures; within any season, early morning or the hour before sunset avoids peak heat and gives the best light.
   - q: Are there facilities like restrooms or food stalls?
-    a: >-
-      No — this is an unserviced natural beach, so bring your own water, shade,
-      and snacks, and plan to use facilities in the Al Zorah marina or Ajman
-      corniche area beforehand or afterward.
+    a: No, this is an unserviced natural beach, so bring your own water, shade, and snacks, and plan to use facilities in the Al Zorah marina or Ajman corniche area beforehand or afterward.
 aiGenerated: true
 draft: true
 updatedDate: '2026-11-21'

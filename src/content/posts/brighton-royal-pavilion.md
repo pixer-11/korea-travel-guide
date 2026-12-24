@@ -1,6 +1,6 @@
 ---
 title: "Royal Pavilion: Brighton Travel Guide (4.6★)"
-description: "The Royal Pavilion in Brighton is a Regency seaside palace built for King George IV, with onion domes and minarets outside and dragon-filled Chinese-style rooms inside. 4.6★ (13,676 reviews) — what visitors say, hours, and tips."
+description: The Royal Pavilion in Brighton is a Regency seaside palace built for King George IV, with onion domes and minarets outside and dragon-filled Chinese-style rooms inside. 4.6★ (13,676 reviews). What visitors say, hours, and tips.
 country: "United Kingdom"
 region: "Brighton"
 category: "attraction"

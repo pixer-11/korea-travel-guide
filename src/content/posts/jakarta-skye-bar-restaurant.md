@@ -1,6 +1,6 @@
 ---
 title: 'SKYE Bar & Restaurant: Jakarta Travel Guide'
-description: 'SKYE Bar & Restaurant in Jakarta, Indonesia — a new/trending spot: what it is, where it is, and how to visit.'
+description: SKYE Bar & Restaurant is a rooftop bar and restaurant in Jakarta's Golden Triangle business district (near Sudirman/Thamrin), best known for viral sunset and night skyline views.
 country: Indonesia
 region: Jakarta
 category: trendy
@@ -13,7 +13,7 @@ faq:
   - q: Where exactly is SKYE Bar & Restaurant located?
     a: It's on a high floor of a tower in Jakarta's central business district (Golden Triangle area), close to Sudirman and Thamrin. Confirm the exact building with the venue or your ride-hailing app before heading out.
   - q: Do I need a reservation?
-    a: Yes, especially for weekend evenings and sunset time slots — it's a high-demand, trending rooftop and view-side tables fill fast.
+    a: Yes, especially for weekend evenings and sunset time slots. It's a high-demand, trending rooftop and view-side tables fill fast.
   - q: How do I get there from central Jakarta?
     a: Take the MRT to Bundaran HI or Dukuh Atas, then a short Gojek or Grab ride to the tower. Driving yourself means budgeting extra time for CBD traffic.
   - q: What's the best time to visit?

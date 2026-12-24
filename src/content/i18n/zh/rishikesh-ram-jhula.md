@@ -1,9 +1,9 @@
 ---
 lang: zh
 slug: rishikesh-ram-jhula
-srcHash: 'df55f5f32455'
+srcHash: 'be322a17271d'
 title: 恒河吊桥（Ram Jhula）：瑞诗凯诗旅行指南（4.6★）
-description: 恒河吊桥（Ram Jhula）是瑞诗凯诗（Rishikesh）横跨恒河、连接斯瓦嘉修道院区（Swarg Ashram）与希瓦南达讷格尔（Shivananda Nagar）的铁索吊桥，全天24小时开放，过桥免费。4.6星评分（34,132条评价）——游客怎么说、开放时间与实用建议，一并奉上。
+description: 恒河吊桥（Ram Jhula）是瑞诗凯诗（Rishikesh）横跨恒河、连接斯瓦嘉修道院区（Swarg Ashram）与希瓦南达讷格尔（Shivananda Nagar）的铁索吊桥，全天24小时开放，过桥免费。4.6星评分（34,132条评价）。游客怎么说、开放时间与实用建议，一并奉上。
 quickAnswer: 恒河吊桥（Ram Jhula）是瑞诗凯诗横跨恒河、连接斯瓦嘉修道院区（Swarg Ashram）与希瓦南达讷格尔（Shivananda Nagar）的铁索吊桥，全天24小时开放，过桥不收费。桥面到了中午会挤满行人、摩托车和牛，想避开人流建议日出前（早上7点前）或晚上8点以后再来。慢慢过桥、逛逛河坛（ghat），再顺路看看附近傍晚的恒河夜祭（Ganga Aarti），整个行程预留45分钟到1小时比较合适。
 faq:
   - q: 怎么去恒河吊桥？

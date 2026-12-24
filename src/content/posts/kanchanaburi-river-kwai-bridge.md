@@ -1,9 +1,6 @@
 ---
 title: 'RIVER KWAI BRIDGE: Kanchanaburi Travel Guide (4.6★)'
-description: >-
-  RIVER KWAI BRIDGE sits on Maenamkwai Road at the northern edge of Kanchanaburi
-  town, about 3 km from the War Cemetery, and you can walk across it at any
-  hour. 4.6★ (15,153 reviews) — what visitors say, hours, and tips.
+description: RIVER KWAI BRIDGE sits on Maenamkwai Road at the northern edge of Kanchanaburi town, about 3 km from the War Cemetery, and you can walk across it at any hour. 4.6★ (15,153 reviews). What visitors say, hours, and tips.
 country: Thailand
 region: Kanchanaburi
 category: hidden-gem

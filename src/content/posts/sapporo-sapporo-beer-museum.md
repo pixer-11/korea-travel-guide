@@ -1,9 +1,6 @@
 ---
 title: 'Sapporo Beer Museum: Travel Guide (4.3★)'
-description: >-
-  The Sapporo Beer Museum in Sapporo's Higashi Ward is Japan's only beer museum,
-  housed in a red-brick former brewery near Sapporo Garden Park. 4.3★ (19,156
-  reviews) — what visitors say, hours, and tips.
+description: The Sapporo Beer Museum in Sapporo's Higashi Ward is Japan's only beer museum, housed in a red-brick former brewery near Sapporo Garden Park. 4.3★ (19,156 reviews). What visitors say, hours, and tips.
 country: Japan
 region: Sapporo
 category: attraction

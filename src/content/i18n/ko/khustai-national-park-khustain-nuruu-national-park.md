@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: khustai-national-park-khustain-nuruu-national-park
-srcHash: '3b275030e352'
+srcHash: '50b40ba014fa'
 title: 후스타이 국립공원(Khustain Nuruu National Park) 여행 가이드
 description: 투브 아이막에 있는 후스타이 국립공원은 울란바토르에서 서쪽으로 차를 타고 2시간쯤 가면 닿습니다. 야생 프르제발스키말, 곧 타히를 보러 가는 몽골의 대표 명소입니다. 4.5★(리뷰 156개). 방문객 후기와 운영 시간, 여행 팁을 정리했습니다.
 quickAnswer: 후스타인 누루 국립공원(Khustain Nuruu National Park)은 흔히 후스타이 국립공원이라고 부릅니다. 투브 아이막(Töv)에 있으며 울란바토르에서 서쪽으로 차로 2시간 남짓 걸립니다. 몽골에서 야생 프르제발스키말, 곧 타히를 보기에 가장 이름난 곳입니다. 현재 방문자 센터는 월요일부터 금요일까지 오전 8:30–오후 5:30에 문을 열고 주말에는 쉽니다. 평일로 일정을 잡으시고, 떠나기 전에 운영 여부를 꼭 확인하시기 바랍니다.

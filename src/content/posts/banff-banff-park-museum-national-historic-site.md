@@ -1,6 +1,6 @@
 ---
 title: "Banff Park Museum National Historic Site: Travel Guide"
-description: "Banff Park Museum National Historic Site stands at 91 Banff Ave in downtown Banff, at the river end of the main street next to the Bow River Bridge. 4.6★ (912 reviews) — what visitors say, hours, and tips."
+description: Banff Park Museum National Historic Site stands at 91 Banff Ave in downtown Banff, at the river end of the main street next to the Bow River Bridge. 4.6★ (912 reviews). What visitors say, hours, and tips.
 country: "Canada"
 region: "Banff"
 category: "attraction"

@@ -1,9 +1,6 @@
 ---
 title: 'Naval Aviation Museum: Goa Travel Guide (4.6★)'
-description: >-
-  The Naval Aviation Museum sits on Bogmalo Road near Dabolim, a short hop from
-  Goa's airport, and is the only museum of its kind in Asia. 4.6★ (7,705
-  reviews) — what visitors say, hours, and tips.
+description: The Naval Aviation Museum sits on Bogmalo Road near Dabolim, a short hop from Goa's airport, and is the only museum of its kind in Asia. 4.6★ (7,705 reviews). What visitors say, hours, and tips.
 country: India
 region: Goa
 category: attraction
@@ -64,26 +61,15 @@ quickAnswer: >-
   for a weekday morning right after the 9:30am opening.
 faq:
   - q: How much time should I plan for the visit?
-    a: >-
-      About 90 minutes to two hours covers both the outdoor aircraft park and
-      the indoor gallery at a comfortable pace.
+    a: About 90 minutes to two hours covers both the outdoor aircraft park and the indoor gallery at a comfortable pace.
   - q: What days and hours is it open?
-    a: >-
-      Tuesday to Sunday, 9:30am to 5:30pm. It's closed all day Monday, so don't
-      plan a Monday visit.
+    a: Tuesday to Sunday, 9:30am to 5:30pm. It's closed all day Monday, so don't plan a Monday visit.
   - q: When is the quietest time to go?
-    a: >-
-      Weekday mornings soon after the 9:30am opening are calmest. Weekends get
-      busy between 11am and 5pm, so avoid that window if you want space to look
-      around.
+    a: Weekday mornings soon after the 9:30am opening are calmest. Weekends get busy between 11am and 5pm, so avoid that window if you want space to look around.
   - q: How do I get there from Goa's airport?
-    a: >-
-      It's roughly a 10-15 minute taxi ride from Dabolim Airport, making it an
-      easy first or last stop on a Goa trip.
+    a: It's roughly a 10-15 minute taxi ride from Dabolim Airport, making it an easy first or last stop on a Goa trip.
   - q: Is it worth combining with anything nearby?
-    a: >-
-      Yes — Bogmalo Beach is just down the road and pairs well with a morning
-      museum visit followed by an afternoon at the beach.
+    a: Yes, Bogmalo Beach is just down the road and pairs well with a morning museum visit followed by an afternoon at the beach.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-04'

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: saty-black-canyon
-srcHash: 'f37dc2b2efa5'
+srcHash: '769be3a8142c'
 title: 'Cañón Negro (Black canyon): guía de viaje de Saty (4.6★)'
 description: 'Cerca de Aktogay, en la carretera entre Charyn y Saty, al sureste de Kazajistán, el Cañón Negro es un tramo de paredes oscuras de la garganta del río Charyn que recibe muchos menos visitantes que el Valle de los Castillos, situado aguas arriba. 4.6★ (354 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: Cerca de Aktogay, en la carretera entre Charyn y Saty, al sureste de Kazajistán, se encuentra el Cañón Negro (Black canyon), un tramo de paredes oscuras de la garganta del río Charyn al que llegan muchos menos visitantes que al Valle de los Castillos, situado aguas arriba. Al tratarse de terreno abierto, no tiene horario de acceso. Los momentos más tranquilos suelen ser de 7am a 8am entre semana y de 7pm a 11pm cualquier día. Conviene evitar los fines de semana entre las 9am y las 5pm.

@@ -1,10 +1,6 @@
 ---
 title: 'Parco Nazionale delle Cinque Terre: Travel Guide (4.7★)'
-description: >-
-  Cinque Terre National Park is five cliffside villages — Monterosso, Vernazza,
-  Corniglia, Manarola, Riomaggiore — linked by hiking trails, trains and boats
-  along Liguria's protected coast. 4.7★ (46,787 reviews) — what visitors say,
-  hours, and tips.
+description: Cinque Terre National Park is five cliffside villages — Monterosso, Vernazza, Corniglia, Manarola, Riomaggiore — linked by hiking trails, trains and boats along Liguria's protected coast. 4.7★ (46,787 reviews). What visitors say, hours, and tips.
 country: Italy
 region: Cinque Terre
 category: attraction
@@ -69,31 +65,15 @@ quickAnswer: >-
   want to actually walk the trails.
 faq:
   - q: How do I get to Cinque Terre and around the five villages?
-    a: >-
-      Fly or train into La Spezia or Levanto, then use the local regional train
-      — it connects all five villages in a few minutes each and is far easier
-      than driving, since car access into village centers is restricted.
+    a: Fly or train into La Spezia or Levanto, then use the local regional train — it connects all five villages in a few minutes each and is far easier than driving, since car access into village centers is restricted.
   - q: How much does it cost to visit?
-    a: >-
-      The park itself is free and open 24 hours, but a Cinque Terre card (sold
-      at train stations) covers trail access fees and unlimited train travel
-      between villages for the day — check current pricing at the station before
-      you go.
+    a: The park itself is free and open 24 hours, but a Cinque Terre card (sold at train stations) covers trail access fees and unlimited train travel between villages for the day. Check current pricing at the station before you go.
   - q: When is the quietest time to visit?
-    a: >-
-      On weekends, it stays calm from 7am to 10am; the crowds build hard at
-      1pm–2pm, 4pm–6pm and 9pm–11pm as day-trippers pour in, so aim for an early
-      start.
+    a: On weekends, it stays calm from 7am to 10am; the crowds build hard at 1pm–2pm, 4pm–6pm and 9pm–11pm as day-trippers pour in, so aim for an early start.
   - q: How long should I spend in Cinque Terre?
-    a: >-
-      A single day lets you see two or three villages comfortably by train; two
-      days gives you time to actually hike sections of the coastal trail and
-      linger over a sunset in Manarola or Vernazza.
+    a: A single day lets you see two or three villages comfortably by train; two days gives you time to actually hike sections of the coastal trail and linger over a sunset in Manarola or Vernazza.
   - q: Are the coastal hiking trails open?
-    a: >-
-      Parts of the Sentiero Azzurro (Blue Trail) have closed periodically due to
-      landslides — the Manarola–Riomaggiore stretch (Via dell'Amore) is usually
-      the first to reopen. Check official park trail status before setting out.
+    a: Parts of the Sentiero Azzurro (Blue Trail) have closed periodically due to landslides — the Manarola–Riomaggiore stretch (Via dell'Amore) is usually the first to reopen. Check official park trail status before setting out.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-01'

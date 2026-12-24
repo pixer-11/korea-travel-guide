@@ -1,9 +1,6 @@
 ---
 title: 'Perak Cave Temple: Ipoh Travel Guide (4.4★)'
-description: >-
-  Perak Cave Temple (Perak Tong) sits on Jalan Kuala Kangsar just north of
-  central Ipoh, open daily 8am–4:30pm. 4.4★ (3,971 reviews) — what visitors say,
-  hours, and tips.
+description: Perak Cave Temple (Perak Tong) sits on Jalan Kuala Kangsar just north of central Ipoh, open daily 8am–4:30pm. 4.4★ (3,971 reviews). What visitors say, hours, and tips.
 country: Malaysia
 region: Ipoh
 category: attraction
@@ -65,37 +62,18 @@ place:
 tags:
   - ipoh
   - historic site
-quickAnswer: >-
-  Perak Cave Temple (Perak Tong) sits on Jalan Kuala Kangsar just north of
-  central Ipoh, open daily 8am–4:30pm. Go early — it's calmest on weekdays
-  between 8am and 10am, and on weekends only the 8–9am slot stays quiet before
-  crowds build through the afternoon. Budget 45–60 minutes for the cave shrine
-  and the steep climb up top for the hilltop view over Ipoh's limestone valley.
+quickAnswer: Perak Cave Temple (Perak Tong) sits on Jalan Kuala Kangsar just north of central Ipoh, open daily 8am–4:30pm. Go early. It's calmest on weekdays between 8am and 10am, and on weekends only the 8–9am slot stays quiet before crowds build through the afternoon. Budget 45–60 minutes for the cave shrine and the steep climb up top for the hilltop view over Ipoh's limestone valley.
 faq:
   - q: How do I get to Perak Cave Temple from Ipoh city centre?
-    a: >-
-      It's about a 10–15 minute drive north on Jalan Kuala Kangsar. Grab
-      (ride-hailing), taxi, or a rental car are the practical options since
-      there's no direct rail or bus line.
+    a: It's about a 10–15 minute drive north on Jalan Kuala Kangsar. Grab (ride-hailing), taxi, or a rental car are the practical options since there's no direct rail or bus line.
   - q: What time is quietest to visit?
-    a: >-
-      Weekdays between 8am and 10am are calmest. On weekends only the 8am–9am
-      slot stays quiet; from 10am onward crowds build and stay heavy until
-      closing.
+    a: Weekdays between 8am and 10am are calmest. On weekends only the 8am–9am slot stays quiet; from 10am onward crowds build and stay heavy until closing.
   - q: How much time should I set aside?
-    a: >-
-      Plan 45–60 minutes: 20 minutes for the main cave hall and murals, plus
-      time for the roughly 300-step climb to the hilltop pavilion if you want
-      the view.
+    a: 'Plan 45–60 minutes: 20 minutes for the main cave hall and murals, plus time for the roughly 300-step climb to the hilltop pavilion if you want the view.'
   - q: Is there an entrance fee?
-    a: >-
-      Entry is by donation rather than a fixed ticket price. Bring small ringgit
-      notes for the donation box at the entrance.
+    a: Entry is by donation rather than a fixed ticket price. Bring small ringgit notes for the donation box at the entrance.
   - q: Can I combine this with other sights nearby?
-    a: >-
-      Yes — Sam Poh Tong and Kek Lok Tong, two other cave temples, are a short
-      drive away, making it easy to see three of Ipoh's limestone temples in one
-      half-day.
+    a: Yes, Sam Poh Tong and Kek Lok Tong, two other cave temples, are a short drive away, making it easy to see three of Ipoh's limestone temples in one half-day.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-07'

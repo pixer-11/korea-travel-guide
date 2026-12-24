@@ -1,6 +1,6 @@
 ---
 title: "The Singing Dune: Altyn-Emel Travel Guide (4.8★)"
-description: "The Singing Dune sits inside Altyn-Emel National Park in Kazakhstan's Almaty Region, roughly 4–5 hours' drive northeast of Almaty, and you need a park permit from the office in Basshi village before you go. 4.8★ (287 reviews) — what visitors say, hours, and tips."
+description: The Singing Dune sits inside Altyn-Emel National Park in Kazakhstan's Almaty Region, roughly 4–5 hours' drive northeast of Almaty, and you need a park permit from the office in Basshi village before you go. 4.8★ (287 reviews). What visitors say, hours, and tips.
 country: "Kazakhstan"
 region: "Altyn-Emel"
 category: "hidden-gem"

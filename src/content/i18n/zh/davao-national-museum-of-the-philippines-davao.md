@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: davao-national-museum-of-the-philippines-davao
-srcHash: 'f9bd7d020f6e'
+srcHash: '6fb55aa3bee1'
 title: 菲律宾国家博物馆达沃分馆旅行指南
 description: 菲律宾国家博物馆达沃分馆位于达沃市波夫拉西翁区（Poblacion District）的帕尔马吉尔街（Palma Gil Street），步行不远即可到达人民公园和圣佩德罗大教堂。评分4.8★（238条评价），本文汇总游客评价、开放时间和参观建议。
 quickAnswer: 菲律宾国家博物馆达沃分馆位于达沃市波夫拉西翁区（Poblacion District）的帕尔马吉尔街（Palma Gil Street），从人民公园和圣佩德罗大教堂步行过去都不远。目前每天9:00–17:00开放。工作日9:00–10:00人最少；周末最好避开10:00–15:00，16:00–17:00人流回落，更适合前往。

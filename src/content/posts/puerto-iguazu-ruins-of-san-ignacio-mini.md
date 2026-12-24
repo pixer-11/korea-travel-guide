@@ -1,8 +1,6 @@
 ---
 title: 'Ruins of San Ignacio Miní: Puerto Iguazu Travel Guide (4.6★)'
-description: >-
-  The Ruins of San Ignacio Miní are the best-preserved Jesuit mission ruins in
-  Argentina. 4.6★ (36,389 reviews) — what visitors say, hours, and tips.
+description: The Ruins of San Ignacio Miní are the best-preserved Jesuit mission ruins in Argentina. 4.6★ (36,389 reviews). What visitors say, hours, and tips.
 country: Argentina
 region: Puerto Iguazu
 category: attraction

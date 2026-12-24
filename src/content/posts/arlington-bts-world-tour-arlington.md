@@ -1,6 +1,6 @@
 ---
 title: 'BTS World Tour – Arlington: What to Know (Arlington)'
-description: BTS's fourth world tour was set for AT&T Stadium in Arlington, Texas on August 15-16, 2026 — the first stadium run since the members completed South Korea's mandatory military service.
+description: BTS's fourth world tour was set for AT&T Stadium in Arlington, Texas on August 15-16, 2026. The first stadium run since the members completed South Korea's mandatory military service.
 country: United States
 region: Arlington
 category: event
@@ -10,7 +10,7 @@ eventEndDate: '2026-08-16'
 tags:
   - arlington
   - event
-quickAnswer: BTS's fourth world tour was set for AT&T Stadium in Arlington, Texas on August 15-16, 2026 — the first stadium run since the members completed South Korea's mandatory military service. Tickets were sold only through the official BTS/Big Hit Music tour channels and Ticketmaster/AT&T Stadium's verified box office.
+quickAnswer: BTS's fourth world tour was set for AT&T Stadium in Arlington, Texas on August 15-16, 2026. The first stadium run since the members completed South Korea's mandatory military service. Tickets were sold only through the official BTS/Big Hit Music tour channels and Ticketmaster/AT&T Stadium's verified box office.
 faq:
   - q: What are the exact dates and times for BTS in Arlington?
     a: The dates were August 15-16, 2026 at AT&T Stadium. Exact gate and set times were not published with the tour announcement; ticket confirmations and the official tour app carried that information.

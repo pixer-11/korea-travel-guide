@@ -65,14 +65,7 @@ place:
 tags:
   - chiang mai
   - Chiang Mai Old City Temples
-quickAnswer: >-
-  Wat Chedi Luang, in the heart of Chiang Mai's Old City on Prapokklao Road, is
-  a must-see for its massive partially-ruined 15th-century chedi and the city
-  pillar (lak mueang) shrine in its grounds. Plan 45–90 minutes, go early
-  morning or late afternoon to avoid heat and crowds, and combine it with a walk
-  to nearby Wat Phra Singh or the Sunday Walking Street market. Entry is a
-  modest, cash-only fee at the gate — bring small bills and shoulders/knees
-  covered.
+quickAnswer: Wat Chedi Luang, in the heart of Chiang Mai's Old City on Prapokklao Road, is a must-see for its massive partially-ruined 15th-century chedi and the city pillar (lak mueang) shrine in its grounds. Plan 45–90 minutes, go early morning or late afternoon to avoid heat and crowds, and combine it with a walk to nearby Wat Phra Singh or the Sunday Walking Street market. Entry is a modest, cash-only fee at the gate. Bring small bills and shoulders/knees covered.
 faq:
   - q: How much does it cost to enter Wat Chedi Luang?
     a: >-

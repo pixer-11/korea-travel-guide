@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: madrid-evanescence-madrid-2026
-srcHash: '1f796aa488f2'
+srcHash: '523f8cc1f8b9'
 title: '에반에센스 마드리드 2026: 일정, 티켓, 공연장 안내 (마드리드)'
 description: 에반에센스의 마드리드 공연 일정은 2026년 10월 2일, 장소는 팔라시오 비스타알레그레 아레나(Palacio Vistalegre Arena)였습니다. 오프닝 게스트로는 포피(Poppy)와 노바 트윈스(Nova Twins)가 발표되었습니다.
 quickAnswer: 에반에센스의 마드리드 공연 일정은 2026년 10월 2일이었고, 장소는 팔라시오 비스타알레그레 아레나(Palacio Vistalegre Arena)였습니다. 오프닝 게스트로는 포피(Poppy)와 노바 트윈스(Nova Twins)가 발표되었습니다. 비스타알레그레는 카라반첼(Carabanchel) 지구에 있으며, 지하철 5호선 비스타 알레그레(Vista Alegre)역에서 조금만 걸으면 닿습니다. 그래서 공연장 가는 길은 시내 중심이 아니라 이 역을 기준으로 잡았습니다. 티켓은 공식 투어 예매 링크와 공연장 예매 링크에서 판매되었습니다.

@@ -34,7 +34,7 @@ faq:
   - q: When is the best time to visit Positano?
     a: Late May–June and mid-September–early October offer warm sea temperatures with fewer crowds than peak summer. July–August is hottest and busiest; November–March/April sees many businesses closed.
   - q: Is Positano walkable, and should I drive there?
-    a: It's walkable but very steep, built almost entirely as staircases down a cliff. Driving is not recommended — the coastal road is narrow and parking is limited and costly; most visitors leave cars in Sorrento or Naples and use buses or ferries.
+    a: It's walkable but very steep, built almost entirely as staircases down a cliff. Driving is not recommended. The coastal road is narrow and parking is limited and costly; most visitors leave cars in Sorrento or Naples and use buses or ferries.
   - q: What's the best beach in Positano?
     a: Spiaggia Grande is the main beach right in town, with cafés and beach clubs; Spiaggia di Fornillo, a short walk or boat ride west, is smaller and less crowded.
 aiGenerated: true

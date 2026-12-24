@@ -1,8 +1,6 @@
 ---
 title: 'National Museum of Singapore: Civic District Travel Guide (4.5★)'
-description: >-
-  The National Museum of Singapore, at 93 Stamford Rd, is open daily 10am–7pm.
-  4.5★ (16,880 reviews) — what visitors say, hours, and tips.
+description: The National Museum of Singapore, at 93 Stamford Rd, is open daily 10am–7pm. 4.5★ (16,880 reviews). What visitors say, hours, and tips.
 country: Singapore
 region: Civic District
 category: attraction
@@ -53,11 +51,7 @@ place:
 tags:
   - civic district
   - museum
-quickAnswer: >-
-  The National Museum of Singapore, at 93 Stamford Rd, is open daily 10am–7pm.
-  It's calmest on weekdays, while weekends between 11am and 6pm draw the
-  heaviest crowds — aim for a weekday morning and set aside two to three hours.
-  It's an easy walk from Bras Basah or Dhoby Ghaut MRT.
+quickAnswer: The National Museum of Singapore, at 93 Stamford Rd, is open daily 10am–7pm. It's calmest on weekdays, while weekends between 11am and 6pm draw the heaviest crowds. Aim for a weekday morning and set aside two to three hours. It's an easy walk from Bras Basah or Dhoby Ghaut MRT.
 faq:
   - q: What are the opening hours?
     a: >-

@@ -1,10 +1,6 @@
 ---
 title: 'Long Beach: Koh Rong Travel Guide (4.7★)'
-description: >-
-  Long Beach (also called Sok San Beach) is the seven-kilometre stretch of white
-  sand on Koh Rong's western side, reached by boat to Sok San village or a bumpy
-  tuk-tuk/motorbike track across the island. 4.7★ (231 reviews) — what visitors
-  say, hours, and tips.
+description: Long Beach (also called Sok San Beach) is the seven-kilometre stretch of white sand on Koh Rong's western side, reached by boat to Sok San village or a bumpy tuk-tuk/motorbike track across the island. 4.7★ (231 reviews). What visitors say, hours, and tips.
 country: Cambodia
 region: Koh Rong
 category: attraction
@@ -33,37 +29,18 @@ place:
 tags:
   - koh rong
   - Long Set Beach
-quickAnswer: >-
-  Long Beach (also called Sok San Beach) is the seven-kilometre stretch of white
-  sand on Koh Rong's western side, reached by boat to Sok San village or a bumpy
-  tuk-tuk/motorbike track across the island. It's quieter and far less developed
-  than the pier-side beaches near Koh Touch, so go for the walk, the sunset and
-  the near-empty sand rather than nightlife. Give it a half or full day, and
-  bring cash, water and shade — there's little infrastructure once you're past
-  the first stretch.
+quickAnswer: Long Beach (also called Sok San Beach) is the seven-kilometre stretch of white sand on Koh Rong's western side, reached by boat to Sok San village or a bumpy tuk-tuk/motorbike track across the island. It's quieter and far less developed than the pier-side beaches near Koh Touch, so go for the walk, the sunset and the near-empty sand rather than nightlife. Give it a half or full day, and bring cash, water and shade. There's little infrastructure once you're past the first stretch.
 faq:
   - q: How do I get to Long Beach from Sihanoukville?
-    a: >-
-      Take a speedboat from Sihanoukville port to Koh Rong, then transfer by
-      boat or motorbike track to Sok San village on the island's west side,
-      where Long Beach is located.
+    a: Take a speedboat from Sihanoukville port to Koh Rong, then transfer by boat or motorbike track to Sok San village on the island's west side, where Long Beach is located.
   - q: Is Long Beach the same as Sok San Beach?
-    a: >-
-      Yes — locals and guesthouses use both names for the same seven-kilometre
-      stretch of sand facing Sok San village.
+    a: Yes, locals and guesthouses use both names for the same seven-kilometre stretch of sand facing Sok San village.
   - q: How much time should I plan for Long Beach?
-    a: >-
-      A half day is enough to walk the beach and swim, but a full day or
-      overnight stay lets you catch both sunrise-lit and sunset-lit ends of the
-      sand.
+    a: A half day is enough to walk the beach and swim, but a full day or overnight stay lets you catch both sunrise-lit and sunset-lit ends of the sand.
   - q: Is Long Beach crowded?
-    a: >-
-      No — it stays quiet even in high season compared to Koh Touch. Weekday
-      mornings and late afternoons are especially calm.
+    a: No, it stays quiet even in high season compared to Koh Touch. Weekday mornings and late afternoons are especially calm.
   - q: Are there ATMs or shops near Long Beach?
-    a: >-
-      No, bring cash from Sihanoukville or Koh Touch, as Sok San village has
-      very limited banking or retail infrastructure.
+    a: No, bring cash from Sihanoukville or Koh Touch, as Sok San village has very limited banking or retail infrastructure.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-11'

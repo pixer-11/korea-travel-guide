@@ -1,6 +1,6 @@
 ---
 title: 'Twist & Buckle: Cebu Travel Guide'
-description: 'Twist & Buckle in Cebu, Philippines — a new/trending spot: what it is, where it is, and how to visit.'
+description: Twist & Buckle is the Manila-born, Michelin Guide-recognized churro and comfort-food brand that has just opened its first Cebu branch inside an SM Supermalls location.
 country: Philippines
 region: Cebu
 category: trendy

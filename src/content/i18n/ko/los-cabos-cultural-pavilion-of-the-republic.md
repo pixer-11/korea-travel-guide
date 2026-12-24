@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: los-cabos-cultural-pavilion-of-the-republic
-srcHash: '1a1d8388de11'
+srcHash: '4fc69b91c601'
 title: '공화국 문화관: 로스카보스 여행 가이드'
 description: 공화국 문화관(Pabellón Cultural de la República)은 카보산루카스 센트로의 파세오 데 라 마리나 대로(Blvd. Paseo de la Marina)에 있는 공공 문화 센터입니다. 공연용 대형 강당과 전시 공간을 갖추고 있습니다. 평점 4.3★(리뷰 1,144개)를 받은 이곳의 방문객 후기와 운영 시간, 방문 팁을 정리했습니다.
 quickAnswer: 공화국 문화관(Pabellón Cultural de la République)은 카보산루카스 센트로의 파세오 데 라 마리나 대로(Blvd. Paseo de la Marina)에 있는 공공 문화 센터입니다. 공연을 위한 대형 강당과 전시 공간을 갖추고 있으며, 매일 오전 8시부터 오후 11시까지 문을 엽니다. 마리나 산책과 함께 둘러보시면 좋습니다. 프로그램이 주마다 바뀌니 출발 전에 행사 일정을 꼭 확인하시기 바랍니다.

@@ -1,10 +1,6 @@
 ---
 title: 'Musée-Château d''Annecy: Travel Guide (4.1★)'
-description: >-
-  The Musée-Château d'Annecy sits on the hill above the old town, an easy
-  10-minute walk from Annecy's canals, and holds regional art, sculpture, and
-  rotating contemporary exhibitions inside a genuinely restored medieval castle.
-  4.1★ (5,939 reviews) — what visitors say, hours, and tips.
+description: The Musée-Château d'Annecy sits on the hill above the old town, an easy 10-minute walk from Annecy's canals, and holds regional art, sculpture, and rotating contemporary exhibitions inside a genuinely restored medieval castle. 4.1★ (5,939 reviews). What visitors say, hours, and tips.
 country: France
 region: Annecy
 category: attraction

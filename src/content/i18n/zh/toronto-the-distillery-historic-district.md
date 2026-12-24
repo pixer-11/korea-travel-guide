@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: toronto-the-distillery-historic-district
-srcHash: 'f71c732a5476'
+srcHash: '47a585ced8e2'
 title: 多伦多酿酒厂历史区（The Distillery Historic District）旅行指南
 description: 多伦多酿酒厂历史区位于市中心以东的55 Mill St，维多利亚时代的红砖仓库纵横排列，整片街区禁止机动车通行。评分4.6★（26,898条评价）。本文汇总游客评价、开放时间和实用贴士。
 quickAnswer: 多伦多酿酒厂历史区地址为55 Mill St，位于市中心以东。这里禁止机动车通行，一栋栋维多利亚时代的红砖仓库纵横排列，里面开着画廊、精品店、咖啡馆和餐厅。工作日人最少的时段是上午10点至11点，周四、周五晚上8点至9点也比较清静。周末下午1点到晚上9点巷子里最拥挤，最好避开。

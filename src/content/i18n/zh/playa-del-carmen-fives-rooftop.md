@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: playa-del-carmen-fives-rooftop
-srcHash: '12f829a9f5e8'
+srcHash: 'a83668c2bccb'
 title: Fives Rooftop：卡门海滩旅行指南（4.5★）
 description: Fives Rooftop是卡门海滩（Playa del Carmen）市中心区10 Avenida Norte上的一家露天屋顶餐厅，与步行街第五大道（Quinta Avenida）相隔一个街区。评分4.5★（422条评价）。本文介绍游客评价、营业时间和实用贴士。
 quickAnswer: Fives Rooftop是一家露天屋顶餐厅，位于卡门海滩市中心区（Centro）的10 Avenida Norte，从步行街第五大道往内陆方向走一个街区就到。工作日晚7点至9点通常最清静，不过周二至周五目前晚8点就打烊，所以想安安静静坐一会儿，最方便的是周一晚上，这天营业到晚11点。周末下午1点至5点人最多，尽量避开。

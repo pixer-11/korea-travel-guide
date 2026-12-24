@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: los-cabos-cultural-pavilion-of-the-republic
-srcHash: '1a1d8388de11'
+srcHash: '4fc69b91c601'
 title: 'Pabellón Cultural de la República: guía de viaje de Los Cabos'
 description: 'El Pabellón Cultural de la República es un centro cultural público situado en el Blvd. Paseo de la Marina, en el Centro de Cabo San Lucas. Cuenta con un gran auditorio para espectáculos y con espacios de exposición. 4.3★ (1,144 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En el Blvd. Paseo de la Marina, en el Centro de Cabo San Lucas, se encuentra el Pabellón Cultural de la República, un centro cultural público con un gran auditorio para espectáculos y espacios de exposición. Abre todos los días de 8:00 AM a 11:00 PM. Conviene combinar la visita con un paseo por la marina y consultar antes la cartelera, ya que la programación cambia cada semana.

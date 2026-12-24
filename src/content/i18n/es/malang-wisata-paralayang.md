@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: malang-wisata-paralayang
-srcHash: '51c588d4984e'
+srcHash: '8dc554c6a458'
 title: 'Wisata paralayang: guía de viaje de Malang (4.7★)'
 description: En Pujon, en el extremo occidental de Batu (regencia de Malang), se alza Wisata paralayang, la colina desde la que despegan los parapentes. Con 4.7★ y 9,138 reseñas, reunimos opiniones de visitantes, horarios y consejos.
 quickAnswer: Wisata paralayang es la colina de despegue de parapente de Pujon, situada en el extremo occidental de Batu, dentro de la regencia de Malang. Desde lo alto se dominan Batu, la cuenca de Malang y los volcanes que la rodean. Para una visita tranquila, lo ideal es ir un día laborable entre las 7am y las 9am; conviene evitar los fines de semana a partir de las 12pm, cuando la cima se llena de gente.

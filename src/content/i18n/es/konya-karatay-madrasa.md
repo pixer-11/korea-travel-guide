@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: konya-karatay-madrasa
-srcHash: '209af73503eb'
+srcHash: 'bae379037949'
 title: 'Madrasa de Karatay: guía de viaje de Konya (4.6★)'
 description: 'En el barrio de Ferhuniye, al pie de la colina de Alaeddin, se alza la madrasa de Karatay, un colegio selyúcida del siglo XIII que hoy acoge un museo de cerámica histórica. 4.6★ (2,391 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En el barrio de Ferhuniye de Konya, al pie de la colina de Alaeddin, se alza la madrasa de Karatay (Karatay Medresesi), un colegio selyúcida del siglo XIII convertido hoy en museo de cerámica histórica. Actualmente abre de 9am a 4:40pm (los lunes, desde las 10am), y basta con dedicarle entre 45 minutos y una hora. Conviene combinar la visita con la mezquita de Alaeddin, situada justo enfrente, y con la madrasa de İnce Minareli, en la otra ladera de la colina.

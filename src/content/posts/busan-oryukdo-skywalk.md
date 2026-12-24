@@ -1,9 +1,6 @@
 ---
 title: 'Oryukdo Skywalk: Busan Travel Guide (4.3★)'
-description: >-
-  Oryukdo Skywalk is a free glass-floored cantilever platform in Nam-gu, Busan,
-  jutting 11 meters out over the sea toward Oryukdo island. 4.3★ (11,310
-  reviews) — what visitors say, hours, and tips.
+description: Oryukdo Skywalk is a free glass-floored cantilever platform in Nam-gu, Busan, jutting 11 meters out over the sea toward Oryukdo island. 4.3★ (11,310 reviews). What visitors say, hours, and tips.
 country: South Korea
 region: Busan
 category: attraction
@@ -68,30 +65,15 @@ quickAnswer: >-
   it with a walk along the nearby coastal trail.
 faq:
   - q: How much does it cost to visit Oryukdo Skywalk?
-    a: >-
-      Admission is free. There's no ticket booth or reservation system — you
-      just arrive, remove your shoes for the provided slippers, and walk onto
-      the deck.
+    a: Admission is free. There's no ticket booth or reservation system. You just arrive, remove your shoes for the provided slippers, and walk onto the deck.
   - q: What's the quietest time to visit?
-    a: >-
-      Weekday mornings, especially close to the 9am opening, are calmest.
-      Weekends between 10am and 6pm are the busiest window, so avoid that
-      stretch if you want space on the glass floor.
+    a: Weekday mornings, especially close to the 9am opening, are calmest. Weekends between 10am and 6pm are the busiest window, so avoid that stretch if you want space on the glass floor.
   - q: How do I get to Oryukdo Skywalk without a car?
-    a: >-
-      There's no direct subway stop. Take a bus (routes like 27 or 24) from
-      Kyungsung University/Pukyong National University Station on Line 2, a
-      roughly 15–20 minute ride plus a short walk, or grab a taxi from Haeundae
-      or Gwangalli.
+    a: There's no direct subway stop. Take a bus (routes like 27 or 24) from Kyungsung University/Pukyong National University Station on Line 2, a roughly 15–20 minute ride plus a short walk, or grab a taxi from Haeundae or Gwangalli.
   - q: How long should I plan to spend there?
-    a: >-
-      The Skywalk itself only takes 5–10 minutes to walk, but with the
-      surrounding SkyPark and boardwalk, plan on 30–45 minutes total.
+    a: The Skywalk itself only takes 5–10 minutes to walk, but with the surrounding SkyPark and boardwalk, plan on 30–45 minutes total.
   - q: What else is nearby?
-    a: >-
-      Igidae Park's coastal cliff trail is right alongside the Skywalk, and
-      Oryukdo SkyPark with its lighthouse-shaped observatory is a short walk
-      away — both make good add-ons to the visit.
+    a: Igidae Park's coastal cliff trail is right alongside the Skywalk, and Oryukdo SkyPark with its lighthouse-shaped observatory is a short walk away — both make good add-ons to the visit.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-29'

@@ -1,6 +1,6 @@
 ---
 title: "Kibble Palace: Glasgow Travel Guide (4.8★)"
-description: "Kibble Palace is the domed Victorian glasshouse inside Glasgow Botanic Gardens in the West End, a short walk from Hillhead subway station. 4.8★ (873 reviews) — what visitors say, hours, and tips."
+description: Kibble Palace is the domed Victorian glasshouse inside Glasgow Botanic Gardens in the West End, a short walk from Hillhead subway station. 4.8★ (873 reviews). What visitors say, hours, and tips.
 country: "United Kingdom"
 region: "Glasgow"
 category: "hidden-gem"

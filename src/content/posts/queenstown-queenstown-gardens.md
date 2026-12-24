@@ -1,10 +1,6 @@
 ---
 title: 'Queenstown Gardens: Travel Guide (4.8★)'
-description: >-
-  Queenstown Gardens fills the small peninsula at the edge of central
-  Queenstown, a few minutes' walk from the waterfront along Marine Parade, with
-  Lake Wakatipu on three sides. 4.8★ (1,667 reviews) — what visitors say, hours,
-  and tips.
+description: Queenstown Gardens fills the small peninsula at the edge of central Queenstown, a few minutes' walk from the waterfront along Marine Parade, with Lake Wakatipu on three sides. 4.8★ (1,667 reviews). What visitors say, hours, and tips.
 country: New Zealand
 region: Queenstown
 category: attraction

@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: koh-phi-phi-viking-cave
-srcHash: '72e6aa8803de'
+srcHash: 'b7836819b0e4'
 title: 维京洞：皮皮岛旅行指南（4.3★）
 description: 皮皮岛的维京洞位于小皮皮岛（Phi Phi Leh）一处石灰岩峭壁脚下。小皮皮岛面积较小，无人居住，就在通赛村（Tonsai）以南。维京洞评分4.3★（2,610条评价），本文汇总游客评价、开放时间与实用贴士。
 quickAnswer: 皮皮岛的维京洞（Viking Cave）藏在小皮皮岛（Phi Phi Leh）一处石灰岩峭壁的脚下。小皮皮岛比大岛小，岛上无人居住，位于通赛村（Tonsai）以南。游客不能登岸，只能乘长尾船或快艇在海上观看。这类行程通常还会去皮蕾湾（Pileh Lagoon）和玛雅湾。船只一般只是放慢速度从洞前驶过，前后几分钟而已。出行最好选在海况较平稳的旱季，大约是11月至次年4月。

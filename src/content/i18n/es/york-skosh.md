@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: york-skosh
-srcHash: '89cb5706f84e'
+srcHash: '42dd187a807f'
 title: 'Skosh: dónde comer en York (4.8★)'
 description: Skosh, en el 98 de Micklegate, es un restaurante de platos pequeños situado dentro de las murallas de York y a pocos minutos a pie de la estación de tren. Tiene una valoración de 4.8★ con 1,061 reseñas. Aquí encontrará la opinión de los visitantes, el horario y algunos consejos.
 quickAnswer: En el número 98 de Micklegate, dentro de las murallas de York y a un corto paseo de la estación de tren, se encuentra Skosh, un restaurante de platos pequeños. Abre de miércoles a sábado, de 12pm a 10pm. Como cierra domingos, lunes y martes, conviene organizar la visita en torno a esos cuatro días. Ofrece platos creativos para compartir, cócteles de temporada y una carta de vinos muy cuidada. Los precios son algo elevados y es recomendable reservar con antelación.

@@ -1,9 +1,6 @@
 ---
 title: 'Horti Leonini: Siena Travel Guide (4.4★)'
-description: >-
-  Horti Leonini is a small Renaissance garden in San Quirico d'Orcia, on the Via
-  Francigena between Siena and Montalcino, open daily 8am to 7pm and free to
-  enter. 4.4★ (1,134 reviews) — what visitors say, hours, and tips.
+description: Horti Leonini is a small Renaissance garden in San Quirico d'Orcia, on the Via Francigena between Siena and Montalcino, open daily 8am to 7pm and free to enter. 4.4★ (1,134 reviews). What visitors say, hours, and tips.
 country: Italy
 region: Siena
 category: attraction

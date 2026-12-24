@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: shanghai-shanghai-old-street
-srcHash: '16b5469ae8e4'
+srcHash: '15f7405ce32e'
 title: 'Calle Antigua de Shanghái: guía de viaje (4.4★)'
 description: La Calle Antigua de Shanghái (上海老街) es una calle comercial restaurada del distrito de Huangpu que recorre la calle Fangbang Zhong hacia el oeste desde el bazar del Jardín Yuyuan. Con 4.4★ (877 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y consejos prácticos.
 quickAnswer: La Calle Antigua de Shanghái (上海老街) es una calle comercial restaurada del distrito de Huangpu, en Shanghái. Discurre por la calle Fangbang Zhong (Fangbang Middle Road) y parte del bazar del Jardín Yuyuan en dirección oeste. Para llegar, tome las líneas 10 o 14 del metro hasta la estación Jardín Yuyuan (Yuyuan Garden Station). Calcule entre una y dos horas para recorrerla de punta a punta, antes o después de visitar el jardín.

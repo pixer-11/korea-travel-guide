@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: jakarta-giyanti-coffee-roastery
-srcHash: 'cfce93d4a1b7'
+srcHash: '54c4637c7c5f'
 title: Giyanti Coffee Roastery：雅加达旅行指南
 description: Giyanti Coffee Roastery 是位于 Jl. Surabaya 的一家精品咖啡馆兼烘焙工坊。
 quickAnswer: Giyanti Coffee Roastery 是位于中雅加达（Central Jakarta）美娜地（Menteng）Jl. Surabaya 上的一家精品咖啡馆兼烘焙工坊，以印尼单一产地咖啡豆（Gayo、Toraja、Flores、Kintamani）和现场烘焙闻名。建议工作日上午前往以避开人潮，预留一到两个小时，喝完咖啡后不妨顺道逛逛门外的古董市集。
@@ -46,4 +46,4 @@ Giyanti Coffee Roastery 的名声建立在一件事上：专注采购和烘焙�
 
 ## 附近可顺路游览的地方
 
-除了门口的古董市集，美娜地（Menteng）绿树成荫的街道也值得稍作步行——这一街区保留了雅加达数一数二完好的殖民时期建筑，是喝完咖啡前后闲逛的好去处。
+除了门口的古董市集，美娜地（Menteng）绿树成荫的街道也值得稍作步行。这一街区保留了雅加达数一数二完好的殖民时期建筑，是喝完咖啡前后闲逛的好去处。

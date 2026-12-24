@@ -1,9 +1,6 @@
 ---
 title: 'Hozenji Yokocho: Osaka Travel Guide (4.4★)'
-description: >-
-  Hozenji Yokocho is a narrow, stone-paved alley in Namba, Osaka, tucked one
-  short block south of the Dotonbori canal and about a ten-minute walk from
-  Namba Station. 4.4★ (550 reviews) — what visitors say, hours, and tips.
+description: Hozenji Yokocho is a narrow, stone-paved alley in Namba, Osaka, tucked one short block south of the Dotonbori canal and about a ten-minute walk from Namba Station. 4.4★ (550 reviews). What visitors say, hours, and tips.
 country: Japan
 region: Osaka
 category: hidden-gem

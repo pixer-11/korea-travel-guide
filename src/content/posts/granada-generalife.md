@@ -67,30 +67,15 @@ quickAnswer: >-
   minutes for the gardens alone, more if you linger by the water staircase.
 faq:
   - q: How do I get tickets to the Generalife?
-    a: >-
-      Generalife access is included in the general Alhambra admission ticket,
-      not sold separately. Book online in advance through the official Alhambra
-      ticketing site, as daily entries are capped and popular dates sell out
-      days or weeks ahead.
+    a: Generalife access is included in the general Alhambra admission ticket, not sold separately. Book online in advance through the official Alhambra ticketing site, as daily entries are capped and popular dates sell out days or weeks ahead.
   - q: How long should I spend at the Generalife?
-    a: >-
-      Plan on 45–60 minutes to walk the gardens, courtyards, and Water Staircase
-      at an unhurried pace; add extra time if you want to sit by the Patio de la
-      Acequia.
+    a: Plan on 45–60 minutes to walk the gardens, courtyards, and Water Staircase at an unhurried pace; add extra time if you want to sit by the Patio de la Acequia.
   - q: What's the quietest time to visit?
-    a: >-
-      Foot-traffic data shows conditions stay manageable across the full
-      8:30am–8pm opening hours, but weekends get busiest between 11am and 2pm —
-      aim for right after opening or later in the afternoon instead.
+    a: Foot-traffic data shows conditions stay manageable across the full 8:30am–8pm opening hours, but weekends get busiest between 11am and 2pm. Aim for right after opening or later in the afternoon instead.
   - q: Is the Generalife within walking distance of central Granada?
-    a: >-
-      Yes, it's a steep 20–25 minute uphill walk from Plaza Nueva, or you can
-      take the C3 minibus from Plaza Nueva up to the Alhambra entrance area.
+    a: Yes, it's a steep 20–25 minute uphill walk from Plaza Nueva, or you can take the C3 minibus from Plaza Nueva up to the Alhambra entrance area.
   - q: What else is nearby?
-    a: >-
-      The Generalife is part of the wider Alhambra complex, alongside the Nazrid
-      Palaces and the Alcazaba fortress, and overlooks the Albaicín quarter
-      across the valley — easily combined into a half-day visit.
+    a: The Generalife is part of the wider Alhambra complex, alongside the Nazrid Palaces and the Alcazaba fortress, and overlooks the Albaicín quarter across the valley — easily combined into a half-day visit.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-04'

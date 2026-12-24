@@ -1,9 +1,6 @@
 ---
 title: 'Melbourne Skydeck: Travel Guide (4.5★)'
-description: >-
-  Melbourne Skydeck is the observation deck on the 88th floor of Eureka Tower at
-  7 Riverside Quay, Southbank, and it has the highest public view in the city.
-  4.5★ (17,602 reviews) — what visitors say, hours, and tips.
+description: Melbourne Skydeck is the observation deck on the 88th floor of Eureka Tower at 7 Riverside Quay, Southbank, and it has the highest public view in the city. 4.5★ (17,602 reviews). What visitors say, hours, and tips.
 country: Australia
 region: Melbourne
 category: attraction

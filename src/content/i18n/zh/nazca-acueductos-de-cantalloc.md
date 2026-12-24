@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: nazca-acueductos-de-cantalloc
-srcHash: 'c5961bb40eae'
+srcHash: 'f216a45c50de'
 title: 坎塔约克引水渠：纳斯卡旅行指南（4.6★）
 description: 坎塔约克引水渠（Acueductos de Cantalloc）是位于纳斯卡城以东约4公里的考古遗址。数十个螺旋形石砌竖井由此通往纳斯卡文化修建的地下水渠。遗址评分4.6★（956条评价），本文汇总游客评价、开放时间与游览建议。
 quickAnswer: 坎塔约克引水渠（Acueductos de Cantalloc）是纳斯卡城以东约4公里的一处考古遗址。数十个螺旋形石砌竖井从地面向下延伸，连通纳斯卡文化修建的地下水渠。游览约需1小时，建议早去。工作日8:00–10:00、周末8:00–9:00游客最少，周末下午13:00–18:00人最多。

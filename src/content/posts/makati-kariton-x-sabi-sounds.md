@@ -1,6 +1,6 @@
 ---
 title: 'Kariton x Sabi Sounds: Makati Travel Guide'
-description: 'Kariton x Sabi Sounds in Makati, Philippines — a new/trending spot: what it is, where it is, and how to visit.'
+description: Kariton x Sabi Sounds is a new all-day café, gelateria and listening bar in Salcedo Village, Makati, pairing Erwan Heussaff's Kariton gelato with Melbourne import Sabi Sounds' vinyl-and-cocktail concept.
 country: Philippines
 region: Makati
 category: trendy

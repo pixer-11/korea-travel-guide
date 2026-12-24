@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: brisbane-museum-of-brisbane
-srcHash: 'a3922d91843a'
+srcHash: '8996f05c1407'
 title: 'Museo de Brisbane: guía de viaje (4.5★)'
 description: El Museo de Brisbane ocupa la planta 3 del Ayuntamiento de Brisbane, en 64 Adelaide St, frente a King George Square, en pleno centro de la ciudad, y abre todos los días de 10am a 5pm. Con una valoración de 4.5★ en 3,540 reseñas, aquí encontrará las opiniones de los visitantes, los horarios y consejos prácticos.
 quickAnswer: El Museo de Brisbane (Museum of Brisbane) se encuentra en la planta 3 del Ayuntamiento de Brisbane (Brisbane City Hall), en 64 Adelaide St, frente a King George Square y en el corazón del distrito central de negocios (CBD). Abre todos los días de 10am a 5pm. Los fines de semana, la franja más tranquila va de 10am a 11am, y es también el mejor momento para conseguir plaza en la visita a la torre del reloj.

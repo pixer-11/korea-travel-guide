@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hobart-fish-frenzy
-srcHash: '0dc4237e8a5b'
+srcHash: '644b20fb7b94'
 title: 'Fish Frenzy: dónde comer en Hobart (4.3★)'
 description: 'En el muelle de Elizabeth Street (Elizabeth Street Pier), dentro de Sullivans Cove, el frente marítimo de Hobart, Fish Frenzy ocupa un antiguo almacén asomado al muelle y sirve patatas fritas en cucurucho y platos de marisco y pescado, rebozados o a la plancha. 4.3★ (2,295 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En el muelle de Elizabeth Street (Elizabeth Street Pier), dentro de Sullivans Cove, el frente marítimo de Hobart, Fish Frenzy ocupa un antiguo almacén asomado al muelle y sirve patatas fritas en cucurucho y platos de marisco y pescado, rebozados o a la plancha. Entre semana, de 3pm a 5pm, es cuando hay menos gente. Los fines de semana conviene evitar la franja de 12pm a 8pm, que es la de mayor afluencia.

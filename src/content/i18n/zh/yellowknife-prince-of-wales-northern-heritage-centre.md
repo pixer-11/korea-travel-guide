@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: yellowknife-prince-of-wales-northern-heritage-centre
-srcHash: 'e36b99ef9059'
+srcHash: '6b86ed850f8d'
 title: 威尔士亲王北方遗产中心：黄刀镇旅行指南
 description: 威尔士亲王北方遗产中心是西北地区的地区级博物馆。评分4.7★（911条评价），本文汇总游客评价、开放时间与参观贴士。
 quickAnswer: 威尔士亲王北方遗产中心（Prince of Wales Northern Heritage Centre）是西北地区的地区级博物馆，地址为4750 48 St。博物馆坐落在弗雷姆湖（Frame Lake）畔，紧邻立法议会，从黄刀镇（Yellowknife）市中心步行过去用不了多久。参观建议预留1.5–2小时。馆方周一闭馆，周四则延长开放至晚上8:30。如果晚上打算去追极光，周四最方便顺路安排。

@@ -1,7 +1,7 @@
 ---
 lang: ja
 slug: london-word-on-the-water-the-london-bookbarge
-srcHash: '6ae7cdaf4128'
+srcHash: '0039ffa9fed9'
 title: ワード・オン・ザ・ウォーター（Word On The Water - The London Bookbarge）旅行ガイド
 description: キングス・クロス（London N1C）のリージェンツ運河の曳舟道に係留された、運河船の古書店「ワード・オン・ザ・ウォーター」。グラナリー・スクエアのそばにあり、キングス・クロス・セント・パンクラス駅から歩いてすぐです。評価は4.8★（1,606件のレビュー）。訪れた人の声や営業時間、楽しみ方のコツをまとめました。
 quickAnswer: ワード・オン・ザ・ウォーター（Word On The Water - The London Bookbarge）は、キングス・クロス（London N1C）のリージェンツ運河沿いの曳舟道に係留された運河船の本屋です。グラナリー・スクエアのすぐそばにあり、キングス・クロス・セント・パンクラス駅から歩いてすぐの距離です。現在の営業時間は毎日正午–午後7時なので、午後に訪れるよう計画しましょう。30–45分ほど本を眺めたら、そのまま運河沿いの散策を続けるのがおすすめです。

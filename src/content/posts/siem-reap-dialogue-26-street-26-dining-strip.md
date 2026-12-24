@@ -1,6 +1,6 @@
 ---
 title: 'Dialogue 26: Siem Reap Travel Guide'
-description: 'Dialogue 26 / Street 26 dining strip in Siem Reap, Cambodia — a new/trending spot: what it is, where it is, and how to visit.'
+description: Dialogue 26 sits on Street 26 in Wat Bo Village, Siem Reap, the strip Time Out recently tagged as one of Asia's coolest neighbourhoods.
 country: Cambodia
 region: Siem Reap
 category: trendy

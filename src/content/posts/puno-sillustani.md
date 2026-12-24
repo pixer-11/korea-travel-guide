@@ -1,9 +1,6 @@
 ---
 title: 'Sillustani: Puno Travel Guide (4.7★)'
-description: >-
-  Sillustani is a pre-Inca burial site of stone funerary towers (chullpas) on a
-  peninsula in Lake Umayo, about 34 km northwest of Puno. 4.7★ (2,138 reviews) —
-  what visitors say, hours, and tips.
+description: Sillustani is a pre-Inca burial site of stone funerary towers (chullpas) on a peninsula in Lake Umayo, about 34 km northwest of Puno. 4.7★ (2,138 reviews). What visitors say, hours, and tips.
 country: Peru
 region: Puno
 category: hidden-gem

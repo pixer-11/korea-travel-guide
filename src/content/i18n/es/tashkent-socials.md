@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: tashkent-socials
-srcHash: '4e3c05fb0558'
+srcHash: '1b65d80c75c4'
 title: 'Socials: guía de viaje de Taskent'
-description: 'Socials en Taskent, Uzbekistán, es un local nuevo y muy popular del momento: qué es, dónde está y cómo visitarlo.'
+description: Socials es una cafetería de Taskent abierta todo el día, pensada tanto para la cámara como para el apetito, célebre por sus platos completos y sus elaborados postres que circulan sin parar por el Instagram local.
 quickAnswer: Socials es una cafetería de Taskent abierta todo el día, pensada tanto para la cámara como para el apetito, célebre por sus platos completos y sus elaborados postres que circulan sin parar por el Instagram local. Atrae a una mezcla de habituales de Taskent y viajeros de paso que buscan un lugar de encuentro social más que un café rápido. Conviene ir a almorzar o a tomar postre entre semana si se quiere mesa sin espera; antes de acudir, conviene confirmar el horario actual y si se aceptan reservas.
 faq:
   - q: ¿Dónde está Socials en Taskent?

@@ -1,6 +1,6 @@
 ---
 title: "Westland Tai Poutini National Park: Franz Josef Travel Guide"
-description: "Westland Tai Poutini National Park wraps around Franz Josef and Fox Glacier townships on New Zealand's West Coast, with the glacier valley walks starting a few minutes' drive from each. 4.7★ (954 reviews) — what visitors say, hours, and tips."
+description: Westland Tai Poutini National Park wraps around Franz Josef and Fox Glacier townships on New Zealand's West Coast, with the glacier valley walks starting a few minutes' drive from each. 4.7★ (954 reviews). What visitors say, hours, and tips.
 country: "New Zealand"
 region: "Franz Josef"
 category: "attraction"

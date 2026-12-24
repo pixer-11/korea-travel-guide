@@ -1,10 +1,6 @@
 ---
 title: 'Fremantle Markets: Travel Guide (4.4★)'
-description: >-
-  Fremantle Markets sits on the corner of South Terrace and Henderson Street in
-  Fremantle, a 10-minute walk from Fremantle Station, inside a market hall that
-  has stood since 1897. 4.4★ (17,841 reviews) — what visitors say, hours, and
-  tips.
+description: Fremantle Markets sits on the corner of South Terrace and Henderson Street in Fremantle, a 10-minute walk from Fremantle Station, inside a market hall that has stood since 1897. 4.4★ (17,841 reviews). What visitors say, hours, and tips.
 country: Australia
 region: Fremantle
 category: hidden-gem

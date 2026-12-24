@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: quebec-city-notre-dame-de-quebec-basilica-cathedral
-srcHash: 'e07591b8db74'
+srcHash: '57dcc49e0f95'
 title: '노트르담 드 퀘벡 대성당: 퀘벡시티 여행 가이드'
 description: 노트르담 드 퀘벡 대성당은 올드 퀘벡 어퍼 타운의 16 Rue De Buade에 있으며, 샤토 프롱트낙에서 걸어서 2분 거리입니다. 평점 4.7★(리뷰 4,663개)를 받은 이곳의 방문객 후기와 운영 시간, 여행 팁을 정리했습니다.
 quickAnswer: 노트르담 드 퀘벡 대성당(Notre-Dame de Québec Basilica-Cathedral)은 올드 퀘벡 어퍼 타운의 16 Rue De Buade에 있습니다. 샤토 프롱트낙(Château Frontenac)에서 걸어서 2분이면 닿습니다. 금빛으로 장식된 신랑과 누벨프랑스 주교·총독들이 잠든 지하 묘소까지 둘러보려면 30~60분 정도 잡으시면 됩니다. 현재는 평일과 토요일에 오전 7:30, 일요일에 오전 8:00에 문을 엽니다. 운영 시간은 계절에 따라 바뀌므로 방문 전에 공식 웹사이트를 꼭 확인하시기 바랍니다.

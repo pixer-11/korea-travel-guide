@@ -1,10 +1,6 @@
 ---
 title: 'Banff Gondola: Travel Guide (4.7★)'
-description: >-
-  The Banff Gondola lifts you from 100 Mountain Avenue, a short ride south of
-  downtown Banff, to the summit ridge of Sulphur Mountain in about eight
-  minutes, with a boardwalk, restaurants and an interpretive museum at the top.
-  4.7★ (17,404 reviews) — what visitors say, hours, and tips.
+description: The Banff Gondola lifts you from 100 Mountain Avenue, a short ride south of downtown Banff, to the summit ridge of Sulphur Mountain in about eight minutes, with a boardwalk, restaurants and an interpretive museum at the top. 4.7★ (17,404 reviews). What visitors say, hours, and tips.
 country: Canada
 region: Banff
 category: attraction

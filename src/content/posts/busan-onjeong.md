@@ -1,6 +1,6 @@
 ---
 title: 'Onjeong: Busan Travel Guide'
-description: 'Onjeong in Busan, South Korea — a new/trending spot: what it is, where it is, and how to visit.'
+description: Onjeong is a yakitori bar in Jeonpo-dong, Busan's buzzy dining strip near Seomyeon, known for grilling nothing but chicken skewers with quick, no-frills service.
 country: South Korea
 region: Busan
 category: trendy

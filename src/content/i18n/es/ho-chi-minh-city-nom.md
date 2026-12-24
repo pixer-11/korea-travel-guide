@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: ho-chi-minh-city-nom
-srcHash: 'acda664acb8b'
+srcHash: 'f37d9d4e3b55'
 title: 'NÔM: Dónde comer en Ho Chi Minh City'
-description: 'NÔM en Ho Chi Minh City (Ciudad Ho Chi Minh), Vietnam — un lugar nuevo y de moda: qué es, dónde está y cómo visitarlo.'
+description: NÔM es un restaurante Michelin Selected en Ho Chi Minh City dirigido por el chef Chris Fong, nombrado Apertura del Año en la Guía MICHELIN Vietnam 2026.
 quickAnswer: NÔM es un restaurante Michelin Selected en Ho Chi Minh City dirigido por el chef Chris Fong, nombrado Apertura del Año en la Guía MICHELIN Vietnam 2026. Es un destino serio que exige reserva previa, dedicado a la cocina vietnamita moderna, más que una parada informal de comida callejera, así que reserva con antelación y confirma el horario actual antes de ir.
 faq:
   - q: ¿Necesito reserva para ir a NÔM?
-    a: Sí — al ser la Apertura del Año de la Guía MICHELIN Vietnam 2026, las mesas tienen mucha demanda. Reserva con la mayor antelación posible y reconfirma cerca de la fecha de tu visita.
+    a: Sí, al ser la Apertura del Año de la Guía MICHELIN Vietnam 2026, las mesas tienen mucha demanda. Reserva con la mayor antelación posible y reconfirma cerca de la fecha de tu visita.
   - q: ¿Qué tipo de comida sirve NÔM?
     a: Cocina vietnamita moderna bajo la dirección del chef Chris Fong. Los platos concretos y los precios aún no son información pública fija, así que consulta el menú actual directamente con el restaurante.
   - q: ¿Cómo se llega a NÔM en Ho Chi Minh City?
@@ -46,8 +46,8 @@ En una ciudad donde un galardón Michelin reciente puede significar que un resta
 
 Viste un punto más elegante que el atuendo callejero típico de Saigón; un local con este tipo de reconocimiento suele atraer un público nocturno que hace lo mismo. El pago en los locales de alta cocina contemporánea y con reconocimiento Michelin en toda la ciudad es casi siempre con tarjeta, y a veces el cargo por servicio ya está incluido, así que conviene preguntar al reservar si se espera una propina adicional o si no es necesaria.
 
-Y si quieres tener la imagen más completa de lo que hace especial a NÔM, ve con curiosidad en lugar de una idea fija de lo que es la comida vietnamita "auténtica" — esta es una cocina que se celebra precisamente por ir más allá de esa expectativa.
+Y si quieres tener la imagen más completa de lo que hace especial a NÔM, ve con curiosidad en lugar de una idea fija de lo que es la comida vietnamita "auténtica". Esta es una cocina que se celebra precisamente por ir más allá de esa expectativa.
 
 ## Cerca, antes o después
 
-Combina una cena en NÔM con un paseo por el distrito central en el que se encuentre —el centro de Ho Chi Minh City recompensa una caminata sin prisas entre arquitectura de la era colonial, bares en azoteas y la cultura de cafés nocturnos. Como las calles exactas de los alrededores dependen de la dirección actual de NÔM, revisa un mapa una vez que hayas confirmado la reserva para poder planear un café antes de la cena o una copa después, a poca distancia a pie.
+Combina una cena en NÔM con un paseo por el distrito central en el que se encuentre. El centro de Ho Chi Minh City recompensa una caminata sin prisas entre arquitectura de la era colonial, bares en azoteas y la cultura de cafés nocturnos. Como las calles exactas de los alrededores dependen de la dirección actual de NÔM, revisa un mapa una vez que hayas confirmado la reserva para poder planear un café antes de la cena o una copa después, a poca distancia a pie.

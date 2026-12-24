@@ -69,30 +69,15 @@ quickAnswer: >-
   tickets online in advance.
 faq:
   - q: How do I get to Vizcaya Museum & Gardens without a car?
-    a: >-
-      Take Metrorail's Orange or Green Line to Vizcaya Station, then walk about
-      5–10 minutes east toward Biscayne Bay to the entrance gate on S Miami Ave.
+    a: Take Metrorail's Orange or Green Line to Vizcaya Station, then walk about 5–10 minutes east toward Biscayne Bay to the entrance gate on S Miami Ave.
   - q: How long should I plan to spend there?
-    a: >-
-      Most visitors need 2 to 3 hours to tour the mansion's furnished rooms and
-      walk the formal gardens, grotto, and Village outbuildings at an unhurried
-      pace.
+    a: Most visitors need 2 to 3 hours to tour the mansion's furnished rooms and walk the formal gardens, grotto, and Village outbuildings at an unhurried pace.
   - q: When is the best time to visit?
-    a: >-
-      Weekday mornings during the dry season (November–April) offer the coolest
-      temperatures and smallest crowds; weekends and summer afternoons are
-      busier and hotter, with a higher chance of thunderstorms.
+    a: Weekday mornings during the dry season (November–April) offer the coolest temperatures and smallest crowds; weekends and summer afternoons are busier and hotter, with a higher chance of thunderstorms.
   - q: Is Vizcaya good for kids or accessibility needs?
-    a: >-
-      The gardens are stroller- and wheelchair-friendly on main paths, though
-      some grotto and hammock areas have uneven stone; the mansion has stairs
-      but also accessible routes — check current accessibility info before
-      visiting.
+    a: The gardens are stroller- and wheelchair-friendly on main paths, though some grotto and hammock areas have uneven stone; the mansion has stairs but also accessible routes. Check current accessibility info before visiting.
   - q: What's nearby if I want to extend the trip?
-    a: >-
-      Coconut Grove's restaurants and shops and the Brickell financial
-      district's waterfront are both a short drive or Metrorail ride from
-      Vizcaya, making it easy to combine with a half-day itinerary.
+    a: Coconut Grove's restaurants and shops and the Brickell financial district's waterfront are both a short drive or Metrorail ride from Vizcaya, making it easy to combine with a half-day itinerary.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-17'

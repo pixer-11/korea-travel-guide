@@ -1,10 +1,6 @@
 ---
 title: 'Tsim Sha Tsui Waterfront Park: Travel Guide (4.4★)'
-description: >-
-  Tsim Sha Tsui Waterfront Park is the promenade stretch along Victoria Harbour
-  where you get the postcard view of Hong Kong Island's skyline, especially at
-  dusk when the Symphony of Lights kicks in around 8pm. 4.4★ (2,150 reviews) —
-  what visitors say, hours, and tips.
+description: Tsim Sha Tsui Waterfront Park is the promenade stretch along Victoria Harbour where you get the postcard view of Hong Kong Island's skyline, especially at dusk when the Symphony of Lights kicks in around 8pm. 4.4★ (2,150 reviews). What visitors say, hours, and tips.
 country: Hong Kong
 region: Tsim Sha Tsui
 category: attraction
@@ -69,12 +65,7 @@ place:
 tags:
   - tsim sha tsui
   - top attraction
-quickAnswer: >-
-  Tsim Sha Tsui Waterfront Park is the promenade stretch along Victoria Harbour
-  where you get the postcard view of Hong Kong Island's skyline, especially at
-  dusk when the Symphony of Lights kicks in around 8pm. It's open 24 hours and
-  free. Go early — 7am to 9am on weekdays, 7am to 10am on weekends — to have the
-  railing to yourself; avoid 4pm to 11pm on weekends when it's packed.
+quickAnswer: Tsim Sha Tsui Waterfront Park is the promenade stretch along Victoria Harbour where you get the postcard view of Hong Kong Island's skyline, especially at dusk when the Symphony of Lights kicks in around 8pm. It's open 24 hours and free. Go early (7am to 9am on weekdays, 7am to 10am on weekends) to have the railing to yourself; avoid 4pm to 11pm on weekends when it's packed.
 faq:
   - q: Is Tsim Sha Tsui Waterfront Park free to visit?
     a: 'Yes, it''s a public park with no entry fee, open 24 hours every day.'

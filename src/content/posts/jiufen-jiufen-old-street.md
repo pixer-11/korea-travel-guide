@@ -46,38 +46,18 @@ place:
 tags:
   - jiufen
   - top attraction
-quickAnswer: >-
-  Jiufen Old Street is a steep, lantern-lined maze of tea houses, food stalls,
-  and mountain-sea viewpoints in Ruifang District, about 45–60 minutes from
-  Taipei. It's extremely popular, so go on a weekday morning or catch the
-  early-evening lantern glow after 5pm on a weekday — weekend afternoons are
-  packed shoulder-to-shoulder. Plan for 2–3 hours, mostly on foot, with cash for
-  the stalls.
+quickAnswer: Jiufen Old Street is a steep, lantern-lined maze of tea houses, food stalls, and mountain-sea viewpoints in Ruifang District, about 45–60 minutes from Taipei. It's extremely popular, so go on a weekday morning or catch the early-evening lantern glow after 5pm on a weekday. Weekend afternoons are packed shoulder-to-shoulder. Plan for 2–3 hours, mostly on foot, with cash for the stalls.
 faq:
   - q: How do I get to Jiufen from Taipei?
-    a: >-
-      Take the direct 1062 bus from Taipei City Hall Bus Station (about an
-      hour), or ride the train to Ruifang Station and transfer to a local bus or
-      taxi for the final 15-20 minutes uphill.
+    a: Take the direct 1062 bus from Taipei City Hall Bus Station (about an hour), or ride the train to Ruifang Station and transfer to a local bus or taxi for the final 15-20 minutes uphill.
   - q: How much time should I budget for Jiufen Old Street?
-    a: >-
-      Plan for at least 2-3 hours given the steep stairs, narrow lanes, and
-      crowds — it takes longer than the small size of the street suggests.
+    a: Plan for at least 2-3 hours given the steep stairs, narrow lanes, and crowds. It takes longer than the small size of the street suggests.
   - q: When is Jiufen least crowded?
-    a: >-
-      Weekday mornings right at opening are quietest. Avoid Saturday and Sunday
-      afternoons, when tour buses arrive in waves and the main street slows to a
-      shuffle.
+    a: Weekday mornings right at opening are quietest. Avoid Saturday and Sunday afternoons, when tour buses arrive in waves and the main street slows to a shuffle.
   - q: Is Jiufen actually the inspiration for Spirited Away?
-    a: >-
-      This is a popular but unverified claim; Studio Ghibli never confirmed it.
-      The town's fame really took off after the 1989 film 'A City of Sadness'
-      was set there.
+    a: This is a popular but unverified claim; Studio Ghibli never confirmed it. The town's fame really took off after the 1989 film 'A City of Sadness' was set there.
   - q: Can I combine Jiufen with other sights nearby?
-    a: >-
-      Yes — many visitors pair it in one day with Shifen (sky lanterns) and
-      Houtong (cat village), both reachable via the same rail line or by joining
-      a day-tour minivan from Taipei.
+    a: Yes, many visitors pair it in one day with Shifen (sky lanterns) and Houtong (cat village), both reachable via the same rail line or by joining a day-tour minivan from Taipei.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-09'

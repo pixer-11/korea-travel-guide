@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: abu-dhabi-third-street
-srcHash: '1d16d1794396'
+srcHash: 'a4e75e9a57f0'
 title: 'Third Street: dónde comer en Abu Dabi'
-description: Third Street es un food court en Mohamed Bin Zayed City (MBZ City), Zona Z4, bien al sur del corredor turístico del centro de Abu Dabi — vale la pena el desvío si buscas
-quickAnswer: Third Street es un food court en Mohamed Bin Zayed City (MBZ City), Zona Z4, bien al sur del corredor turístico del centro de Abu Dabi — vale la pena el desvío si buscas una muestra honesta y sin pretensiones de la cultura gastronómica cotidiana del barrio, en lugar de un restaurante con vistas a la marina. Tiene una sólida calificación de 4.7 con poco más de 100 reseñas, señal de una pequeña pero verdaderamente fiel base de seguidores locales. Ve con hambre, lleva efectivo y cambio a mano, y planea picar en varios puestos en lugar de sentarte a una única gran comida.
+description: Third Street es un food court en Mohamed Bin Zayed City (MBZ City), Zona Z4, bien al sur del corredor turístico del centro de Abu Dabi. Vale la pena el desvío si buscas
+quickAnswer: Third Street es un food court en Mohamed Bin Zayed City (MBZ City), Zona Z4, bien al sur del corredor turístico del centro de Abu Dabi. Vale la pena el desvío si buscas una muestra honesta y sin pretensiones de la cultura gastronómica cotidiana del barrio, en lugar de un restaurante con vistas a la marina. Tiene una sólida calificación de 4.7 con poco más de 100 reseñas, señal de una pequeña pero verdaderamente fiel base de seguidores locales. Ve con hambre, lleva efectivo y cambio a mano, y planea picar en varios puestos en lugar de sentarte a una única gran comida.
 faq:
   - q: ¿Cómo llego al food court Third Street desde el centro de Abu Dabi?
     a: Está a unos 25–30 minutos en auto desde la Corniche o Al Maryah Island. Usa un taxi o una app de transporte y busca la dirección con plus-code (9H85+4Q9, Mohamed Bin Zayed City, Z4), ya que la numeración de las calles sigue un sistema de cuadrícula.
   - q: ¿Qué tipo de comida se sirve en Third Street?
-    a: Es un food court con varios puestos independientes, que suelen ofrecer cocina del sur de Asia, filipina y árabe, además de opciones de comida rápida — espera variedad más que un único menú fijo.
+    a: Es un food court con varios puestos independientes, que suelen ofrecer cocina del sur de Asia, filipina y árabe, además de opciones de comida rápida. Espera variedad más que un único menú fijo.
   - q: ¿Third Street está lleno de gente o es un hallazgo poco conocido?
     a: Pasa bastante desapercibido, con una base de reseñas pequeña pero muy positiva (4.7 con unas 100 reseñas). No está desbordado de visitantes, así que no hace falta llegar a la hora de apertura para evitar multitudes.
   - q: ¿Cuánto debo presupuestar y cómo se paga?

@@ -1,9 +1,6 @@
 ---
 title: 'Dendera Temple of Hathor: Travel Guide (4.9★)'
-description: >-
-  Dendera Temple of Hathor stands on the west bank of the Nile opposite Qena,
-  roughly 1.5 hours' drive north of Luxor. 4.9★ (4,021 reviews) — what visitors
-  say, hours, and tips.
+description: Dendera Temple of Hathor stands on the west bank of the Nile opposite Qena, roughly 1.5 hours' drive north of Luxor. 4.9★ (4,021 reviews). What visitors say, hours, and tips.
 country: Egypt
 region: Dendera
 category: hidden-gem

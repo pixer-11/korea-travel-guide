@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: nha-trang-tram-huong-tower
-srcHash: '884046c28f7a'
+srcHash: 'f8257174cf99'
 title: 'Torre Tram Huong: guía de viaje de Nha Trang (4.5★)'
 description: En pleno paseo marítimo de Tran Phu, en el centro de Nha Trang, la Torre Tram Huong se alza sobre la Plaza 2/4 (Quảng trường 2 tháng 4), frente a la playa principal de la ciudad. Con 4.5★ (13,453 reseñas), le contamos qué opinan los visitantes, el horario y algunos consejos.
 quickAnswer: En pleno paseo marítimo de Tran Phu, en el centro de Nha Trang, la Torre Tram Huong se alza sobre la Plaza 2/4 (Quảng trường 2 tháng 4), justo frente a la playa principal de la ciudad. Al tratarse de una plaza pública, figura actualmente como abierta las 24 horas. La franja más tranquila es entre semana de 7am a 8am; la de mayor afluencia, los fines de semana de 4pm a 11pm.

@@ -1,10 +1,6 @@
 ---
 title: 'Kordon Alsancak İzmir: Izmir Travel Guide (4.5★)'
-description: >-
-  Kordon in Alsancak is Izmir's long waterfront promenade along the Gulf of
-  Izmir — free, open 24 hours, and best walked in the early morning (7–10am
-  weekdays, 7–11am weekends) before the crowds and café crowds arrive. 4.5★
-  (27,109 reviews) — what visitors say, hours, and tips.
+description: Kordon in Alsancak is Izmir's long waterfront promenade along the Gulf of Izmir — free, open 24 hours, and best walked in the early morning (7–10am weekdays, 7–11am weekends) before the crowds and café crowds arrive. 4.5★ (27,109 reviews). What visitors say, hours, and tips.
 country: Turkey
 region: Izmir
 category: attraction
@@ -85,27 +81,15 @@ quickAnswer: >-
   when it's packed shoulder-to-shoulder.
 faq:
   - q: Is there an entrance fee for Kordon?
-    a: >-
-      No — it's a public waterfront promenade, free and open 24 hours a day,
-      every day of the week.
+    a: No, it's a public waterfront promenade, free and open 24 hours a day, every day of the week.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekdays it's calmest from 7am to 10am, and on weekends from 7am to 11am —
-      good windows for a peaceful walk or photos.
+    a: Weekdays it's calmest from 7am to 10am, and on weekends from 7am to 11am — good windows for a peaceful walk or photos.
   - q: What's the best time for sunset?
-    a: >-
-      Spring and early autumn evenings offer the clearest skies and comfortable
-      temperatures; arrive about 20 minutes before sunset to get a good spot on
-      a bench or at a tea garden.
+    a: Spring and early autumn evenings offer the clearest skies and comfortable temperatures; arrive about 20 minutes before sunset to get a good spot on a bench or at a tea garden.
   - q: How do I get to Kordon without a car?
-    a: >-
-      Take the İZBAN suburban rail to Alsancak station, or the tram/bus lines
-      running along the Konak–Alsancak coast road. From central Konak Square
-      it's a flat 20–30 minute walk along the water.
+    a: Take the İZBAN suburban rail to Alsancak station, or the tram/bus lines running along the Konak–Alsancak coast road. From central Konak Square it's a flat 20–30 minute walk along the water.
   - q: How long should I plan to spend there?
-    a: >-
-      A quick walk takes 30–45 minutes; allow 1–2 hours if you want to stop at a
-      tea garden or linger for sunset.
+    a: A quick walk takes 30–45 minutes; allow 1–2 hours if you want to stop at a tea garden or linger for sunset.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-08'

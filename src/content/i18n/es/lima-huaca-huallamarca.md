@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: lima-huaca-huallamarca
-srcHash: '6cd27efded3f'
+srcHash: '8edb1b51efac'
 title: 'Huaca Huallamarca: guía de viaje de Lima (4.4★)'
 description: En la esquina de la Avenida Nicolás de Ribera con la Avenida El Rosario, en San Isidro (Lima), se alza Huaca Huallamarca, una pirámide de adobe restaurada que alberga un pequeño museo de sitio. Con una valoración de 4.4★ (2,028 reseñas), aquí encontrará la opinión de los visitantes, los horarios y consejos prácticos.
 quickAnswer: 'En la esquina de la Avenida Nicolás de Ribera con la Avenida El Rosario, en el distrito limeño de San Isidro, se encuentra Huaca Huallamarca: una pirámide de adobe restaurada que cuenta con un pequeño museo de sitio. Actualmente abre de martes a sábado, de 9am a 5pm, y cierra domingos y lunes. La visita lleva entre 45 minutos y una hora, y combina muy bien con un paseo por el cercano olivar de El Olivar.'

@@ -1,10 +1,6 @@
 ---
 title: 'Eco Park: Kolkata Travel Guide (4.5★)'
-description: >-
-  Eco Park (officially Prakriti Tirtha) in New Town is Kolkata's biggest urban
-  park — a 480-acre spread of lakes, gardens, boating and cycling trails, plus
-  mini replicas of world landmarks. 4.5★ (183,410 reviews) — what visitors say,
-  hours, and tips.
+description: Eco Park (officially Prakriti Tirtha) in New Town is Kolkata's biggest urban park — a 480-acre spread of lakes, gardens, boating and cycling trails, plus mini replicas of world landmarks. 4.5★ (183,410 reviews). What visitors say, hours, and tips.
 country: India
 region: Kolkata
 category: attraction

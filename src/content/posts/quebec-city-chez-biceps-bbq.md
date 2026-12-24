@@ -1,6 +1,6 @@
 ---
 title: "Chez Biceps BBQ: Where to Eat in Quebec City (4.8★)"
-description: "Chez Biceps BBQ is a wood-panelled barbecue restaurant on Boulevard Henri-Bourassa in Quebec City's Charlesbourg area, serving down-home barbecue plates with microbrews and a long whisky list. 4.8★ (2,351 reviews) — what visitors say, hours, and tips."
+description: Chez Biceps BBQ is a wood-panelled barbecue restaurant on Boulevard Henri-Bourassa in Quebec City's Charlesbourg area, serving down-home barbecue plates with microbrews and a long whisky list. 4.8★ (2,351 reviews). What visitors say, hours, and tips.
 country: "Canada"
 region: "Quebec City"
 category: "restaurant"

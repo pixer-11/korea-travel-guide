@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: dubai-def-leppard-live-in-concert
-srcHash: '04576a1d9a7f'
+srcHash: '4bd1ea731607'
 title: 'Def Leppard en concierto en Dubái: lo que hay que saber'
 description: Def Leppard tenía previsto actuar el 2 de agosto de 2026 en el Coca-Cola Arena de Dubái, en una única noche.
 quickAnswer: Def Leppard tenía previsto actuar el 2 de agosto de 2026 en el Coca-Cola Arena de Dubái, en una única noche. Las entradas se vendían en la web oficial del recinto y en Ticketmaster UAE, donde también figuraban los horarios de las actuaciones. El pabellón se encuentra dentro de City Walk, junto a Al Wasl Road. Como ninguna línea de metro llega hasta allí, la mayoría del público acudía en taxi o en vehículo con conductor, y la plaza de los alrededores se llenaba durante la hora anterior a la apertura de puertas.

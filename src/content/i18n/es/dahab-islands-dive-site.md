@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: dahab-islands-dive-site
-srcHash: 'c85a645053bd'
+srcHash: '6b1daa3656a6'
 title: 'Punto de buceo The Islands: guía de viaje de Dahab (4.9★)'
 description: 'Frente a la costa sur de Dahab, el punto de buceo The Islands forma un laberinto de coral poco profundo en el que se nada por canales de arena entre grandes bloques de coral duro. 4.9★ (125 reseñas): opiniones de visitantes, horarios y consejos.'
 quickAnswer: En la costa sur de Dahab se encuentra The Islands, un laberinto de coral poco profundo en el que se nada por canales de arena entre grandes bloques de coral duro. Como la entrada se hace desde la orilla, la mayoría lo bucea en una excursión de media jornada con algún centro de buceo de Dahab. Es adecuado tanto para principiantes como para buceadores experimentados y recibe mucha menos atención que el Blue Hole.

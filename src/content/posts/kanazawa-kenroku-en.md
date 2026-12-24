@@ -72,32 +72,15 @@ quickAnswer: >-
   park.
 faq:
   - q: How do I get to Kenroku-en from Kanazawa Station?
-    a: >-
-      Take the Kanazawa Loop Bus or Kenrokuen Shuttle Bus from the station's
-      east exit bus terminal; it's about a 10-15 minute ride to the
-      Kenrokuen-shita/Kanko Center stop right at the garden entrance. Walking
-      takes about 25-30 minutes.
+    a: Take the Kanazawa Loop Bus or Kenrokuen Shuttle Bus from the station's east exit bus terminal; it's about a 10-15 minute ride to the Kenrokuen-shita/Kanko Center stop right at the garden entrance. Walking takes about 25-30 minutes.
   - q: How much time should I plan for a visit?
-    a: >-
-      Most visitors spend 60-90 minutes walking the main loop; add 30 minutes if
-      you want to stop for matcha at Shigure-tei teahouse or continue on into
-      adjacent Kanazawa Castle Park.
+    a: Most visitors spend 60-90 minutes walking the main loop; add 30 minutes if you want to stop for matcha at Shigure-tei teahouse or continue on into adjacent Kanazawa Castle Park.
   - q: What is the best time of year to visit?
-    a: >-
-      Cherry blossoms in late March/April, irises in early summer, red maples in
-      mid-to-late November, and rope-tied 'yukizuri' pines from roughly November
-      through March are the four signature seasonal sights — each gives the
-      garden a different character.
+    a: Cherry blossoms in late March/April, irises in early summer, red maples in mid-to-late November, and rope-tied 'yukizuri' pines from roughly November through March are the four signature seasonal sights — each gives the garden a different character.
   - q: What's the one thing I shouldn't miss?
-    a: >-
-      The Kotoji-toro stone lantern at Kasumigaike Pond, the garden's most
-      iconic and photographed feature, paired with the centuries-old Karasaki
-      Pine behind it.
+    a: The Kotoji-toro stone lantern at Kasumigaike Pond, the garden's most iconic and photographed feature, paired with the centuries-old Karasaki Pine behind it.
   - q: Is Kenroku-en near other attractions?
-    a: >-
-      Yes — it directly connects to Kanazawa Castle Park via the Ishikawa-mon
-      Gate, and it's a short walk to the Ishikawa Prefectural Museum of Art and
-      the D.T. Suzuki Museum.
+    a: Yes, it directly connects to Kanazawa Castle Park via the Ishikawa-mon Gate, and it's a short walk to the Ishikawa Prefectural Museum of Art and the D.T. Suzuki Museum.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-10'

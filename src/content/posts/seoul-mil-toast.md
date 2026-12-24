@@ -19,29 +19,15 @@ quickAnswer: >-
   you want to avoid the worst of the line.
 faq:
   - q: Do I need a reservation for Mil Toast?
-    a: >-
-      That depends on current policy, which can change as a café's popularity
-      spikes — check its Instagram or Naver Map listing the same day you plan to
-      visit to see whether it's taking bookings or walk-ins only.
+    a: That depends on current policy, which can change as a café's popularity spikes. Check its Instagram or Naver Map listing the same day you plan to visit to see whether it's taking bookings or walk-ins only.
   - q: How long is the wait really?
-    a: >-
-      Reports point to hour-long waits on weekend mornings, and that may be
-      typical rather than a worst case given how viral the spot has become. A
-      weekday visit right at opening is your best bet for a shorter line.
+    a: Reports point to hour-long waits on weekend mornings, and that may be typical rather than a worst case given how viral the spot has become. A weekday visit right at opening is your best bet for a shorter line.
   - q: What's the signature dish?
-    a: >-
-      The soufflé French toast — an airy, custardy take on French toast that's
-      the reason the café blew up on TikTok in the first place. Treat everything
-      else on the menu as unconfirmed until you see it in person.
+    a: The soufflé French toast — an airy, custardy take on French toast that's the reason the café blew up on TikTok in the first place. Treat everything else on the menu as unconfirmed until you see it in person.
   - q: How do I find the exact location?
-    a: >-
-      Search for it on Naver Map or Kakao Map rather than international map
-      apps, which often lag on new Seoul openings. Cross-check the pin against
-      recent posts geotagged at the café before you head out.
-  - q: 'How should I pay, and is tipping expected?'
-    a: >-
-      Card or mobile pay (Naver Pay, Kakao Pay) is standard at Seoul cafés, and
-      tipping isn't customary anywhere in Korea, including here.
+    a: Search for it on Naver Map or Kakao Map rather than international map apps, which often lag on new Seoul openings. Cross-check the pin against recent posts geotagged at the café before you head out.
+  - q: How should I pay, and is tipping expected?
+    a: Card or mobile pay (Naver Pay, Kakao Pay) is standard at Seoul cafés, and tipping isn't customary anywhere in Korea, including here.
 aiGenerated: true
 heroImage:
   url: >-

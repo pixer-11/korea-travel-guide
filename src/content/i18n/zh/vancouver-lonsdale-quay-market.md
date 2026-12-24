@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: vancouver-lonsdale-quay-market
-srcHash: '8d6cd00b602c'
+srcHash: '9ffec224767e'
 title: 朗斯代尔码头市场：温哥华旅行指南（4.4★）
 description: 朗斯代尔码头市场（Lonsdale Quay Market）位于北温哥华海滨，紧邻朗斯代尔码头海上巴士（SeaBus）站。从市中心的海滨站（Waterfront Station）乘渡轮横渡布拉德湾（Burrard Inlet），很快就能到。评分4.4★（7,841条评价），这里汇总了游客评价、营业时间和游览建议。
 quickAnswer: 朗斯代尔码头市场（Lonsdale Quay Market）位于北温哥华海滨，紧邻朗斯代尔码头海上巴士（SeaBus）站。从市中心的海滨站（Waterfront Station）乘渡轮横渡布拉德湾（Burrard Inlet），很快就能到。市场目前每天9:00–19:00营业。9:00–11:00通常人最少，最适合前往；周末12:00–19:00人流最多，最好避开。

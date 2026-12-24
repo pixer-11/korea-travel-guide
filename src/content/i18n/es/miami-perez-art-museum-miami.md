@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: miami-perez-art-museum-miami
-srcHash: '153e57181230'
+srcHash: 'fa0dd322166c'
 title: 'Museo de Arte Pérez: Guía de viaje de Miami (4.5★)'
 description: 'El Museo de Arte Pérez de Miami (PAMM) se encuentra frente a la bahía de Biscayne, en el 1103 Biscayne Blvd, junto a Museum Park, en el centro de Miami. 4.5★ (8,060 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Museo de Arte Pérez de Miami (PAMM) se encuentra frente a la bahía de Biscayne, en el 1103 Biscayne Blvd, junto a Museum Park, en el centro de Miami. Cierra los martes y miércoles, abre hasta las 9pm los jueves para una visita nocturna más tranquila, y los fines de semana suele haber mucha gente entre las 11am y las 6pm. Conviene reservar entre 90 minutos y dos horas para recorrer las galerías y los jardines colgantes.

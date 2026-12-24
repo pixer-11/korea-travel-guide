@@ -1,9 +1,6 @@
 ---
 title: 'Paseo Santa Lucía: Monterrey Travel Guide (4.8★)'
-description: >-
-  Paseo Santa Lucía is a 2.5 km man-made river walk in Centro, Monterrey,
-  running from the Macroplaza museums east to Parque Fundidora. 4.8★ (1,106
-  reviews) — what visitors say, hours, and tips.
+description: Paseo Santa Lucía is a 2.5 km man-made river walk in Centro, Monterrey, running from the Macroplaza museums east to Parque Fundidora. 4.8★ (1,106 reviews). What visitors say, hours, and tips.
 country: Mexico
 region: Monterrey
 category: hidden-gem

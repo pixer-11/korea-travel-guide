@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: gori-uplistsikhe
-srcHash: 'c38a1e359c7d'
+srcHash: '78cad3c2b870'
 title: 'Uplistsije: guía de viaje desde Gori (4.7★)'
 description: 'Sobre el río Mtkvari, a unos 10–15 km al este de Gori (Georgia), se alza Uplistsije, una ciudad excavada en la roca y uno de los yacimientos arqueológicos más conocidos del país. 4.7★ (12,415 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: Uplistsije es una ciudad troglodita excavada en la roca sobre el río Mtkvari, a unos 10–15 km al este de Gori (Georgia), y figura entre los yacimientos arqueológicos más conocidos del país. Actualmente abre todos los días de 10am a 7pm, aunque el horario varía según la temporada, por lo que conviene consultar la web oficial antes de ir. Calcule entre 1.5 y 2 horas de visita y procure llegar poco después de la apertura para adelantarse a las furgonetas de excursiones que vienen de Tiflis.

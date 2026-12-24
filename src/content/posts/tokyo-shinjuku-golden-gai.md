@@ -1,6 +1,6 @@
 ---
 title: "Shinjuku Golden-Gai: Tokyo Travel Guide (4.3★)"
-description: "Shinjuku Golden-Gai is the maze of six narrow alleys packed with roughly 200 tiny bars just northeast of Kabukicho in Tokyo's Shinjuku district. 4.3★ (13,104 reviews) — what visitors say, hours, and tips."
+description: Shinjuku Golden-Gai is the maze of six narrow alleys packed with roughly 200 tiny bars just northeast of Kabukicho in Tokyo's Shinjuku district. 4.3★ (13,104 reviews). What visitors say, hours, and tips.
 country: "Japan"
 region: "Tokyo"
 category: "hidden-gem"

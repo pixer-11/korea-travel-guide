@@ -1,10 +1,6 @@
 ---
 title: 'Royal Victoria Park: Bath Travel Guide (4.6★)'
-description: >-
-  Royal Victoria Park in Bath is a large Victorian park on Marlborough Lane,
-  just below the Royal Crescent, with open lawns, a botanical garden, a skate
-  park, playgrounds, a boating pond and tennis courts. 4.6★ (8,534 reviews) —
-  what visitors say, hours, and tips.
+description: Royal Victoria Park in Bath is a large Victorian park on Marlborough Lane, just below the Royal Crescent, with open lawns, a botanical garden, a skate park, playgrounds, a boating pond and tennis courts. 4.6★ (8,534 reviews). What visitors say, hours, and tips.
 country: United Kingdom
 region: Bath
 category: attraction

@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: surabaya-monumen-bambu-runcing
-srcHash: 'ff6efd97687a'
+srcHash: '4c3eb8394e03'
 title: 竹矛纪念碑（Monumen Bambu Runcing）：泗水旅游指南（4.7★）
 description: 竹矛纪念碑位于泗水市中心Genteng区的苏迪曼将军大街（Jalan Panglima Sudirman）上。一簇巨大的混凝土竹矛矗立在喷泉与花坛之间。评分4.7★（6,195条评价），本文介绍游客评价、开放时间和游览建议。
 quickAnswer: 竹矛纪念碑（Monumen Bambu Runcing）坐落在泗水市中心Genteng区的苏迪曼将军大街（Jalan Panglima Sudirman）上。一簇巨大的混凝土竹矛矗立在喷泉与花坛之间。目前显示园区24小时开放，无需门票。挑清晨或傍晚凉快的时候去，逛20–30分钟就够了。还可以顺路去英雄纪念碑（Tugu Pahlawan）和十一月十日博物馆，用半天时间了解泗水的独立斗争史。

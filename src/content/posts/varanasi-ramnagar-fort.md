@@ -1,6 +1,6 @@
 ---
 title: "Ramnagar Fort: Varanasi Travel Guide (4.2★)"
-description: "Ramnagar Fort sits in Ramnagar, on the east bank of the Ganges across the river from central Varanasi. 4.2★ (37,678 reviews) — what visitors say, hours, and tips."
+description: Ramnagar Fort sits in Ramnagar, on the east bank of the Ganges across the river from central Varanasi. 4.2★ (37,678 reviews). What visitors say, hours, and tips.
 country: "India"
 region: "Varanasi"
 category: "hidden-gem"

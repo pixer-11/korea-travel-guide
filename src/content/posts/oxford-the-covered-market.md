@@ -1,10 +1,6 @@
 ---
 title: 'The Covered Market: Oxford Travel Guide (4.5★)'
-description: >-
-  The Covered Market in Oxford is a Georgian indoor market on Market Street,
-  between the High Street and Cornmarket, with butchers, bakers, cafés and small
-  shops under one roof. 4.5★ (11,942 reviews) — what visitors say, hours, and
-  tips.
+description: The Covered Market in Oxford is a Georgian indoor market on Market Street, between the High Street and Cornmarket, with butchers, bakers, cafés and small shops under one roof. 4.5★ (11,942 reviews). What visitors say, hours, and tips.
 country: United Kingdom
 region: Oxford
 category: hidden-gem

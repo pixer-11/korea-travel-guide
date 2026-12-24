@@ -72,28 +72,15 @@ quickAnswer: >-
   minutes for a counter meal, longer if you're settling in with margaritas.
 faq:
   - q: What are the best hours to avoid a wait?
-    a: >-
-      Weekdays from 7am to 9am are quietest, and weekends stay calm from about
-      7am until 1pm. Try to steer clear of Saturday and Sunday between 4pm and
-      11pm, when lines and full tables are most likely.
+    a: Weekdays from 7am to 9am are quietest, and weekends stay calm from about 7am until 1pm. Try to steer clear of Saturday and Sunday between 4pm and 11pm, when lines and full tables are most likely.
   - q: How do I get to Surfside Taco Stand by Metro?
-    a: >-
-      Take the Red Line to Dupont Circle station and use the Q Street exit; it's
-      roughly a 5-8 minute walk east to 1800 N St NW. Farragut North on the Red
-      Line also works via a short walk down Connecticut Avenue.
+    a: Take the Red Line to Dupont Circle station and use the Q Street exit; it's roughly a 5-8 minute walk east to 1800 N St NW. Farragut North on the Red Line also works via a short walk down Connecticut Avenue.
   - q: Is it a sit-down restaurant?
-    a: >-
-      No — it's cafeteria-style. You order and pay at the counter, then find
-      your own seat among the surf-themed decor, so expect quick service rather
-      than table service.
+    a: No, it's cafeteria-style. You order and pay at the counter, then find your own seat among the surf-themed decor, so expect quick service rather than table service.
   - q: Is it expensive?
-    a: >-
-      It's on the budget-friendly end for DC, making it an easy option for a
-      casual taco meal or a pre- or post-night-out stop without a big bill.
+    a: It's on the budget-friendly end for DC, making it an easy option for a casual taco meal or a pre- or post-night-out stop without a big bill.
   - q: Is it open late at night?
-    a: >-
-      Yes, it runs 24 hours every day, which makes it one of the few reliable
-      late-night food (and margarita) options in Dupont Circle.
+    a: Yes, it runs 24 hours every day, which makes it one of the few reliable late-night food (and margarita) options in Dupont Circle.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-20'

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: guadalajara-regional-museum-of-guadalajara
-srcHash: 'ca90b62096d3'
+srcHash: 'fea037b7ca91'
 title: 'Museo Regional de Guadalajara: guía de viaje (4.5★)'
 description: A pocos pasos de la Catedral, en Calle Liceo 60 (Zona Centro), se encuentra el Museo Regional de Guadalajara. Con 4.5★ en 2,790 reseñas, reunimos aquí las opiniones de los visitantes, el horario y varios consejos útiles.
 quickAnswer: El Museo Regional de Guadalajara ocupa un antiguo seminario del siglo XVIII en Calle Liceo 60, en la Zona Centro, a pocos pasos de la Catedral. Entre sus muros se reúnen piezas arqueológicas del occidente de México, el esqueleto de un mamut y pintura colonial. Abre de martes a sábado de 9am a 6pm y los domingos de 9am a 4pm; los lunes permanece cerrado. Durante el fin de semana, la hora más tranquila es el sábado de 4pm a 5pm, y conviene evitar la franja de 11am a 2pm.

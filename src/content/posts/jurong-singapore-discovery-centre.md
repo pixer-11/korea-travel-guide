@@ -1,10 +1,6 @@
 ---
 title: 'Singapore Discovery Centre: Jurong Travel Guide (4.7★)'
-description: >-
-  Singapore Discovery Centre in Jurong opens weekdays noon–6pm and weekends
-  11am–7pm, and it's calmest on weekday afternoons between 5pm and 6pm or on
-  weekend mornings between 11am and 1pm. 4.7★ (9,214 reviews) — what visitors
-  say, hours, and tips.
+description: Singapore Discovery Centre in Jurong opens weekdays noon–6pm and weekends 11am–7pm, and it's calmest on weekday afternoons between 5pm and 6pm or on weekend mornings between 11am and 1pm. 4.7★ (9,214 reviews). What visitors say, hours, and tips.
 country: Singapore
 region: Jurong
 category: attraction

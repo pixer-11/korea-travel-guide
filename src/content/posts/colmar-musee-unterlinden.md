@@ -1,9 +1,6 @@
 ---
 title: 'Musée Unterlinden: Colmar Travel Guide (4.6★)'
-description: >-
-  Musée Unterlinden in Colmar is the city's big art and history museum, built
-  into a 13th-century Dominican convent just off Place des Unterlinden in the
-  town centre. 4.6★ (5,496 reviews) — what visitors say, hours, and tips.
+description: Musée Unterlinden in Colmar is the city's big art and history museum, built into a 13th-century Dominican convent just off Place des Unterlinden in the town centre. 4.6★ (5,496 reviews). What visitors say, hours, and tips.
 country: France
 region: Colmar
 category: attraction

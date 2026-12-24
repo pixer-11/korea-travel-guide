@@ -1,9 +1,6 @@
 ---
 title: 'Brighton Palace Pier: Travel Guide (4.4★)'
-description: >-
-  Brighton Palace Pier stretches out from Madeira Drive at the bottom of Old
-  Steine, about a 15 to 20 minute walk down from Brighton station to the
-  seafront. 4.4★ (37,519 reviews) — what visitors say, hours, and tips.
+description: Brighton Palace Pier stretches out from Madeira Drive at the bottom of Old Steine, about a 15 to 20 minute walk down from Brighton station to the seafront. 4.4★ (37,519 reviews). What visitors say, hours, and tips.
 country: United Kingdom
 region: Brighton
 category: attraction

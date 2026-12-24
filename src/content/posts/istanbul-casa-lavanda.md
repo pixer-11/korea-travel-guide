@@ -1,6 +1,6 @@
 ---
 title: 'Casa Lavanda: Istanbul Travel Guide'
-description: 'Casa Lavanda in Istanbul, Turkey — a new/trending spot: what it is, where it is, and how to visit.'
+description: Casa Lavanda is a farm-to-table restaurant in Ulupelit village, up in the forested hills of Şile on Istanbul's Black Sea coast — roughly a 90-minute drive from the city center.
 country: Turkey
 region: Istanbul
 category: hidden-gem
@@ -19,7 +19,7 @@ faq:
   - q: How do I get to Casa Lavanda from central Istanbul?
     a: There's no direct public transit — most visitors drive or hire a car for the day. Expect roughly 70–90 km and well over an hour each way from central Istanbul out to Ulupelit village in Şile.
   - q: Do I need a reservation?
-    a: Yes. As a restaurant holding both a Michelin Green Star and Red Star, seating is limited, so book ahead and reconfirm before making the drive — don't arrive unannounced.
+    a: Yes. As a restaurant holding both a Michelin Green Star and Red Star, seating is limited, so book ahead and reconfirm before making the drive. Don't arrive unannounced.
   - q: What kind of food does Casa Lavanda serve?
     a: Farm-to-table cooking led by chef Emre Şen, with around 80% of vegetables coming from the restaurant's own organic garden. The menu follows the harvest, so expect it to change seasonally rather than looking up a fixed menu in advance.
   - q: How long should I plan for the visit?

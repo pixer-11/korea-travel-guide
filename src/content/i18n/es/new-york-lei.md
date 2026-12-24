@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: new-york-lei
-srcHash: '601c03a348b6'
+srcHash: 'acd7e4b16514'
 title: 'Lei: Guía de viaje de Nueva York'
-description: 'Lei, en el barrio chino de Nueva York (Chinatown), es uno de los locales de moda del momento: qué es, dónde está y cómo visitarlo.'
+description: Lei es un bar de vinos con cocina casera china en el Chinatown de Manhattan que se llevó un premio James Beard y un lugar entre los mejores restaurantes nuevos de 2026 según Bon Appétit, así que cada vez es más difícil conseguir mesa.
 quickAnswer: Lei es un bar de vinos con cocina casera china en el Chinatown de Manhattan que se llevó un premio James Beard y un lugar entre los mejores restaurantes nuevos de 2026 según Bon Appétit, así que cada vez es más difícil conseguir mesa. Es un local pequeño, todavía poco conocido entre los turistas si se compara con las grandes instituciones del barrio chino, por lo que conviene ir con reserva o con la idea de esperar en la barra. Vale la pena por la carta de vinos, pensada para acompañar platos que parecen salidos de la cocina de una abuela china antes que de un menú para llevar.
 faq:
   - q: ¿Dónde está exactamente Lei?

@@ -1,6 +1,6 @@
 ---
 title: 'The Magic Table (Hyatt Regency Phnom Penh): Travel Guide'
-description: 'The Magic Table (Hyatt Regency Phnom Penh) in Phnom Penh, Cambodia — a new/trending spot: what it is, where it is, and how to visit.'
+description: The Magic Table at Hyatt Regency Phnom Penh is a dinner-and-illusion show where your table itself becomes a stage, thanks to ceiling-mounted projection mapping synced to a live magic act.
 country: Cambodia
 region: Phnom Penh
 category: trendy

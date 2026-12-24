@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: borjomi-borjomi-plato-cafe-bar
-srcHash: '4dafe8c2974b'
+srcHash: '47f082b58874'
 title: Borjomi Plato Cafe&Bar 旅行指南（4.4★）
 description: Borjomi Plato Cafe&Bar 是一家中等价位的酒吧烧烤店，位于以矿泉水闻名的格鲁吉亚温泉小镇博尔若米。评分4.4★（190条评价），本文汇总游客评价、营业时间和实用建议。
 quickAnswer: 格鲁吉亚温泉小镇博尔若米以矿泉水闻名，Borjomi Plato Cafe&Bar 是镇上一家中等价位的酒吧烧烤店。本周每天营业，时间为上午10点至晚上10点。据预测，周末晚上7点至9点人最多，想少排队的话，可以晚一点吃午饭，或者早一点吃晚饭。

@@ -1,10 +1,6 @@
 ---
 title: 'Resorts World Genting: Genting Highlands Travel Guide (4.5★)'
-description: >-
-  Resorts World Genting is Malaysia's cloud-level casino-and-theme-park resort
-  atop the Genting Highlands, reached by a 10-minute cable car (the Genting
-  SkyWay) from Genting Skyway Station near Gohtong Jaya. 4.5★ (74,993 reviews) —
-  what visitors say, hours, and tips.
+description: Resorts World Genting is Malaysia's cloud-level casino-and-theme-park resort atop the Genting Highlands, reached by a 10-minute cable car (the Genting SkyWay) from Genting Skyway Station near Gohtong Jaya. 4.5★ (74,993 reviews). What visitors say, hours, and tips.
 country: Malaysia
 region: Genting Highlands
 category: attraction
@@ -37,13 +33,7 @@ place:
 tags:
   - genting highlands
   - top attraction
-quickAnswer: >-
-  Resorts World Genting is Malaysia's cloud-level casino-and-theme-park resort
-  atop the Genting Highlands, reached by a 10-minute cable car (the Genting
-  SkyWay) from Genting Skyway Station near Gohtong Jaya. Plan a full day to a
-  two-day/one-night trip: ride the SkyWay early, hit the outdoor and indoor
-  theme parks before midday crowds build, and dress warmly — it's noticeably
-  cooler up here than in Kuala Lumpur.
+quickAnswer: 'Resorts World Genting is Malaysia''s cloud-level casino-and-theme-park resort atop the Genting Highlands, reached by a 10-minute cable car (the Genting SkyWay) from Genting Skyway Station near Gohtong Jaya. Plan a full day to a two-day/one-night trip: ride the SkyWay early, hit the outdoor and indoor theme parks before midday crowds build, and dress warmly. It''s noticeably cooler up here than in Kuala Lumpur.'
 faq:
   - q: How do you get to Resorts World Genting?
     a: >-

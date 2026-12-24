@@ -1,10 +1,6 @@
 ---
 title: 'People''s Park: Shanghai Travel Guide (4.4★)'
-description: >-
-  People's Park is a genuinely restful green pocket in the middle of People's
-  Square, wedged between the Shanghai Museum, the Shanghai Urban Planning
-  Exhibition Center, and a wall of skyscrapers on Nanjing Xi Lu. 4.4★ (938
-  reviews) — what visitors say, hours, and tips.
+description: People's Park is a genuinely restful green pocket in the middle of People's Square, wedged between the Shanghai Museum, the Shanghai Urban Planning Exhibition Center, and a wall of skyscrapers on Nanjing Xi Lu. 4.4★ (938 reviews). What visitors say, hours, and tips.
 country: China
 region: Shanghai
 category: hidden-gem
@@ -79,28 +75,15 @@ quickAnswer: >-
   pond, the wooded paths, and a coffee at the Barbarossa lakeside cafe.
 faq:
   - q: How do I get to People's Park?
-    a: >-
-      Take Metro Lines 1, 2, or 8 to People's Square Station — several exits
-      open directly onto the park. It's also an easy 15–20 minute walk west from
-      the Bund along Nanjing Road.
+    a: Take Metro Lines 1, 2, or 8 to People's Square Station. Several exits open directly onto the park. It's also an easy 15–20 minute walk west from the Bund along Nanjing Road.
   - q: What is the quietest time to visit?
-    a: >-
-      Weekdays between 7am and 8am, or weekends between 7am and 9am, based on
-      typical foot-traffic data. Weekend crowds build steadily and stay busy
-      from about 10am until 11pm.
+    a: Weekdays between 7am and 8am, or weekends between 7am and 9am, based on typical foot-traffic data. Weekend crowds build steadily and stay busy from about 10am until 11pm.
   - q: How much time should I plan for a visit?
-    a: >-
-      About 45 minutes to an hour for a full loop of the pond and wooded paths;
-      add another 30–45 minutes if you stop at the Barbarossa lakeside cafe.
+    a: About 45 minutes to an hour for a full loop of the pond and wooded paths; add another 30–45 minutes if you stop at the Barbarossa lakeside cafe.
   - q: Is there an entrance fee?
-    a: >-
-      No, the park itself is free and open to walk into from any of its gates
-      around People's Square.
+    a: No, the park itself is free and open to walk into from any of its gates around People's Square.
   - q: What else is nearby?
-    a: >-
-      The Shanghai Museum, the Shanghai Urban Planning Exhibition Center, MOCA
-      Shanghai (inside the park's grounds), and the Nanjing Road pedestrian
-      shopping street are all within a few minutes' walk.
+    a: The Shanghai Museum, the Shanghai Urban Planning Exhibition Center, MOCA Shanghai (inside the park's grounds), and the Nanjing Road pedestrian shopping street are all within a few minutes' walk.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-20'

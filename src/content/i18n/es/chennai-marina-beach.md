@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: chennai-marina-beach
-srcHash: 'a16f83698ee1'
+srcHash: 'b5b2125ce6c1'
 title: 'Playa Marina: guía de viaje de Chennai (4.4★)'
 description: La playa Marina (Marina Beach) se extiende a lo largo de Kamarajar Salai, en el barrio de Triplicane, en Chennai. Con una valoración de 4.4★ (24,567 reseñas), aquí encontrará las opiniones de los visitantes, el horario y varios consejos.
 quickAnswer: La playa Marina (Marina Beach) se extiende a lo largo de Kamarajar Salai, en el barrio de Triplicane, en Chennai. Es un arenal amplio y llano junto al golfo de Bengala. La gente no acude a bañarse, sino a disfrutar de la brisa marina, de los carritos de comida y de los monumentos conmemorativos del paseo. Según Google, el horario actual es de 7am–7pm, así que lo ideal es venir en las primeras horas tras la apertura, cuando hace más fresco, o a última hora de la tarde. No se meta en el agua, porque aquí las corrientes son muy fuertes.

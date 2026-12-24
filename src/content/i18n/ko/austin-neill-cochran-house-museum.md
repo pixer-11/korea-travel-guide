@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: austin-neill-cochran-house-museum
-srcHash: '4f508dc82875'
+srcHash: 'eaee58ccca06'
 title: '닐-코크런 하우스 뮤지엄: 오스틴 여행 가이드 (4.6★)'
 description: 닐-코크런 하우스 뮤지엄(Neill-Cochran House Museum)은 오스틴 웨스트 캠퍼스의 2310 San Gabriel St에 자리한 1855년 그리스 부흥 양식 저택으로, 텍사스 대학교에서 서쪽으로 몇 블록 떨어져 있습니다. 평점 4.6★(리뷰 238개)을 받은 이곳의 방문 후기와 운영 시간, 방문 팁을 정리했습니다.
 quickAnswer: 닐-코크런 하우스 뮤지엄(Neill-Cochran House Museum)은 1855년에 지어진 그리스 부흥 양식 저택입니다. 주소는 오스틴 웨스트 캠퍼스(West Campus)의 2310 San Gabriel St이며, 텍사스 대학교에서 서쪽으로 몇 블록 거리에 있습니다. 수요일부터 일요일까지 오전 11시~오후 4시에 문을 열고, 월요일과 화요일은 휴관합니다. 관람에는 1시간 정도 잡으면 되고, 투어와 입장료 정보는 방문 전에 박물관 공식 웹사이트에서 확인하시기 바랍니다.

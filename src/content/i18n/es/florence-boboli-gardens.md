@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: florence-boboli-gardens
-srcHash: '2a6b04ce43c7'
+srcHash: '07ca90d70611'
 title: 'Jardín de Bóboli: guía de viaje de Florencia (4.1★)'
 description: Detrás del Palacio Pitti, en el Oltrarno florentino, se extiende el Jardín de Bóboli, abierto todos los días de 8:15 a 19:10. Con 4.1★ (31,425 reseñas), reunimos la opinión de los visitantes, los horarios y consejos prácticos.
 quickAnswer: El Jardín de Bóboli se encuentra detrás del Palacio Pitti, en el Oltrarno de Florencia, y abre a diario de 8:15 a 19:10. Entre semana, la franja más tranquila va de 17:00 a 19:00. Los fines de semana la afluencia es más uniforme a lo largo del día, aunque las mayores aglomeraciones se concentran entre las 11:00 y las 17:00. Para subir sin prisas hasta las terrazas superiores y la Kaffeehaus, conviene reservar al menos 90 minutos.

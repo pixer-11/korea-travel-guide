@@ -1,6 +1,6 @@
 ---
 title: 'Sutēki: Where to Eat in Dubai'
-description: 'Sutēki in Dubai, United Arab Emirates — a new/trending spot: what it is, where it is, and how to visit.'
+description: Sutēki is a wagyu-focused Japanese steakhouse at Harbour House in Dubai Harbour, opened by AlphaMind Group as a Tokyo-inspired take on the teppanyaki/steak-counter format.
 country: United Arab Emirates
 region: Dubai
 category: restaurant

@@ -1,11 +1,6 @@
 ---
 title: 'Templo Mayor Museum: Mexico City Travel Guide (4.8★)'
-description: >-
-  The Templo Mayor Museum sits on Seminario street in Mexico City's Centro
-  Histórico, right beside the Zócalo and the Metropolitan Cathedral, and one
-  visit covers both the excavated ruins of the Aztec Great Temple and the museum
-  that holds its finds. 4.8★ (35,119 reviews) — what visitors say, hours, and
-  tips.
+description: The Templo Mayor Museum sits on Seminario street in Mexico City's Centro Histórico, right beside the Zócalo and the Metropolitan Cathedral, and one visit covers both the excavated ruins of the Aztec Great Temple and the museum that holds its finds. 4.8★ (35,119 reviews). What visitors say, hours, and tips.
 country: Mexico
 region: Mexico City
 category: hidden-gem

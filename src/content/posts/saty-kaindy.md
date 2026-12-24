@@ -1,6 +1,6 @@
 ---
 title: "Kaindy: Saty Travel Guide (4.8★)"
-description: "Kaindy is a cold, turquoise mountain lake above Saty, Kazakhstan, where pale spruce trunks rise straight out of the water from a forest drowned after the 1911 earthquake. 4.8★ (618 reviews) — what visitors say, hours, and tips."
+description: Kaindy is a cold, turquoise mountain lake above Saty, Kazakhstan, where pale spruce trunks rise straight out of the water from a forest drowned after the 1911 earthquake. 4.8★ (618 reviews). What visitors say, hours, and tips.
 country: "Kazakhstan"
 region: "Saty"
 category: "attraction"

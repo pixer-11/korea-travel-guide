@@ -1,6 +1,6 @@
 ---
 title: "Scorpio Books: Christchurch Travel Guide (4.8★)"
-description: "Scorpio Books is an independent bookshop at 120 Hereford Street in Christchurch Central City, a short walk from Cathedral Square and the Avon River. 4.8★ (1,275 reviews) — what visitors say, hours, and tips."
+description: Scorpio Books is an independent bookshop at 120 Hereford Street in Christchurch Central City, a short walk from Cathedral Square and the Avon River. 4.8★ (1,275 reviews). What visitors say, hours, and tips.
 country: "New Zealand"
 region: "Christchurch"
 category: "hidden-gem"

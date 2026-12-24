@@ -1,11 +1,6 @@
 ---
 title: 'Classical Gardens of Suzhou: Travel Guide'
-description: >-
-  The "Classical Gardens of Suzhou" is a UNESCO World Heritage designation
-  covering nine separate historic gardens scattered around the old city, not one
-  single site — the most visit-worthy are the Humble Administrator's Garden
-  (Zhuozheng Yuan), Lingering Garden (Liu Yuan), and Master of the Nets Garden
-  (Wangshi Yuan).
+description: The "Classical Gardens of Suzhou" is a UNESCO World Heritage designation covering nine separate historic gardens scattered around the old city, not one single site. The most visit-worthy are the Humble Administrator's Garden (Zhuozheng Yuan), Lingering Garden (Liu Yuan), and Master of the Nets Garden (Wangshi Yuan).
 country: China
 region: Suzhou
 category: attraction
@@ -59,42 +54,18 @@ place:
 tags:
   - suzhou
   - Suzhou Classical Gardens
-quickAnswer: >-
-  The "Classical Gardens of Suzhou" is a UNESCO World Heritage designation
-  covering nine separate historic gardens scattered around the old city, not one
-  single site — the most visit-worthy are the Humble Administrator's Garden
-  (Zhuozheng Yuan), Lingering Garden (Liu Yuan), and Master of the Nets Garden
-  (Wangshi Yuan). Plan on visiting two or three in a day rather than trying to
-  see all nine, budget 1–1.5 hours per garden, and go early morning on a weekday
-  to beat tour groups. Most are open year-round, but spring (March–May) and
-  autumn (September–November) show off the pavilions and rockeries at their
-  best.
+quickAnswer: The "Classical Gardens of Suzhou" is a UNESCO World Heritage designation covering nine separate historic gardens scattered around the old city, not one single site. The most visit-worthy are the Humble Administrator's Garden (Zhuozheng Yuan), Lingering Garden (Liu Yuan), and Master of the Nets Garden (Wangshi Yuan). Plan on visiting two or three in a day rather than trying to see all nine, budget 1–1.5 hours per garden, and go early morning on a weekday to beat tour groups. Most are open year-round, but spring (March–May) and autumn (September–November) show off the pavilions and rockeries at their best.
 faq:
   - q: Is the "Classical Gardens of Suzhou" one ticketed site?
-    a: >-
-      No — it's a UNESCO World Heritage designation covering nine separate
-      gardens around Suzhou. Each has its own entrance and ticket; there's no
-      single combined pass covering all of them.
+    a: No, it's a UNESCO World Heritage designation covering nine separate gardens around Suzhou. Each has its own entrance and ticket; there's no single combined pass covering all of them.
   - q: Which gardens should a first-time visitor prioritize?
-    a: >-
-      The Humble Administrator's Garden, the Lingering Garden, and the Master of
-      the Nets Garden are the three most celebrated and are the best use of
-      limited time.
+    a: The Humble Administrator's Garden, the Lingering Garden, and the Master of the Nets Garden are the three most celebrated and are the best use of limited time.
   - q: How do I get between the different gardens?
-    a: >-
-      Suzhou Metro Lines 2 and 4 get you close to some gardens, but the old
-      city's gardens are spread out enough that taxis or ride-hailing apps
-      between sites are usually more efficient than transit alone.
+    a: Suzhou Metro Lines 2 and 4 get you close to some gardens, but the old city's gardens are spread out enough that taxis or ride-hailing apps between sites are usually more efficient than transit alone.
   - q: How much time should I budget?
-    a: >-
-      Plan 1–1.5 hours per garden. Visiting two or three gardens in a single
-      day, combined with a nearby museum or street, makes for a full but
-      manageable day.
+    a: Plan 1–1.5 hours per garden. Visiting two or three gardens in a single day, combined with a nearby museum or street, makes for a full but manageable day.
   - q: What's the best season to visit?
-    a: >-
-      Spring (March–May) and autumn (September–November) offer the most pleasant
-      weather and best scenery; go on weekday mornings to avoid the heaviest
-      tour-group crowds.
+    a: Spring (March–May) and autumn (September–November) offer the most pleasant weather and best scenery; go on weekday mornings to avoid the heaviest tour-group crowds.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-17'

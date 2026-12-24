@@ -1,6 +1,6 @@
 ---
 title: 'aMaze: Where to Eat in Taipei'
-description: 'aMaze in Taipei, Taiwan — a new/trending spot: what it is, where it is, and how to visit.'
+description: aMaze is Chef Jim Yang's Michelin-starred dining room in Taipei, known for reworking regional Chinese cuisines (think Sichuan, Cantonese, and Taiwanese techniques folded into a single tasting narrative) into something that feels neither retro nor gimmicky.
 country: Taiwan
 region: Taipei
 category: restaurant
@@ -14,14 +14,14 @@ gallery: []
 tags:
   - taipei
   - new & trending
-quickAnswer: aMaze is Chef Jim Yang's Michelin-starred dining room in Taipei, known for reworking regional Chinese cuisines — think Sichuan, Cantonese, and Taiwanese techniques folded into a single tasting narrative — into something that feels neither retro nor gimmicky. It earned its star within months of opening, so book well ahead and confirm the current seating times and menu format directly with the restaurant before you go, since both are still evolving as the kitchen finds its rhythm.
+quickAnswer: aMaze is Chef Jim Yang's Michelin-starred dining room in Taipei, known for reworking regional Chinese cuisines (think Sichuan, Cantonese, and Taiwanese techniques folded into a single tasting narrative) into something that feels neither retro nor gimmicky. It earned its star within months of opening, so book well ahead and confirm the current seating times and menu format directly with the restaurant before you go, since both are still evolving as the kitchen finds its rhythm.
 faq:
   - q: Do I need a reservation for aMaze?
-    a: Yes — as a newly Michelin-starred restaurant, tables are in high demand. Book through the restaurant's official reservation channel as far in advance as possible and reconfirm closer to your visit.
+    a: Yes, as a newly Michelin-starred restaurant, tables are in high demand. Book through the restaurant's official reservation channel as far in advance as possible and reconfirm closer to your visit.
   - q: How much does a meal at aMaze cost?
     a: Exact pricing isn't published here since tasting-menu pricing at newly opened restaurants can shift; check the restaurant's official site or a current listing before booking so you know the price point going in.
   - q: What kind of food does aMaze serve?
-    a: Chef Jim Yang's tasting menu reimagines regional Chinese cuisines — drawing on Sichuan, Cantonese, and other traditions — into a single modern, technique-driven dining experience rather than sticking to one regional style.
+    a: Chef Jim Yang's tasting menu reimagines regional Chinese cuisines (drawing on Sichuan, Cantonese, and other traditions) into a single modern, technique-driven dining experience rather than sticking to one regional style.
   - q: How long does a meal take?
     a: Tasting menus of this style typically run two to three hours; plan your evening so you're not rushing to another commitment afterward.
   - q: Is aMaze easy to reach by public transit?

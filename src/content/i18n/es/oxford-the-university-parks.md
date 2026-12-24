@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: oxford-the-university-parks
-srcHash: '27adcfbd3cc3'
+srcHash: '5d2d2238891d'
 title: 'University Parks: guía de viaje de Oxford (4.7★)'
 description: Junto al río y a poca distancia a pie del centro de Oxford, en dirección nordeste, los University Parks ocupan 70 acres en South Parks Road, justo detrás del Museo de Historia Natural. Con una valoración de 4.7★ (1,829 reseñas), aquí encontrará las opiniones de los visitantes, el horario y algunos consejos.
 quickAnswer: 'A poca distancia a pie del centro de Oxford, en dirección nordeste, y justo detrás del Museo de Historia Natural, se extienden los University Parks: 70 acres de parque a orillas del río, con entrada por South Parks Road. Reserve una o dos horas para dar una vuelta hasta el río Cherwell, echar un vistazo al campo de críquet y recorrer los parterres ajardinados. Las puertas se cierran al anochecer y la hora de cierre cambia a lo largo del año, de modo que conviene consultar el aviso de la entrada antes de empezar el paseo.'

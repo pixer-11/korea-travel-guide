@@ -1,6 +1,6 @@
 ---
 title: "Viking Cave: Koh Phi Phi Travel Guide (4.3★)"
-description: "Viking Cave on Koh Phi Phi sits at the foot of a limestone cliff on Phi Phi Leh, the smaller, uninhabited island south of Tonsai village. 4.3★ (2,610 reviews) — what visitors say, hours, and tips."
+description: Viking Cave on Koh Phi Phi sits at the foot of a limestone cliff on Phi Phi Leh, the smaller, uninhabited island south of Tonsai village. 4.3★ (2,610 reviews). What visitors say, hours, and tips.
 country: "Thailand"
 region: "Koh Phi Phi"
 category: "hidden-gem"

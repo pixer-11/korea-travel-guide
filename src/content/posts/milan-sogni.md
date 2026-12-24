@@ -1,6 +1,6 @@
 ---
 title: 'Sogni: Milan Travel Guide'
-description: 'Sogni in Milan, Italy — a new/trending spot: what it is, where it is, and how to visit.'
+description: Sogni is a late-night restaurant and cocktail bar tucked down a darkened side street in Milan, with security posted outside and no sign announcing it.
 country: Italy
 region: Milan
 category: trendy

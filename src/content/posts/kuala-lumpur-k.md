@@ -1,6 +1,6 @@
 ---
 title: 'K 圭: Where to Eat in Kuala Lumpur'
-description: 'K 圭 in Kuala Lumpur, Malaysia — a new/trending spot: what it is, where it is, and how to visit.'
+description: K 圭 (pronounced "Kei") is a kaiseki-inspired Japanese restaurant inside ILHAM Tower on Jalan Binjai in Kuala Lumpur's KLCC/Ampang financial district, led by chef Hidemichi Seki.
 country: Malaysia
 region: Kuala Lumpur
 category: restaurant
@@ -9,16 +9,16 @@ gallery: []
 tags:
   - kuala lumpur
   - new & trending
-quickAnswer: K 圭 (pronounced "Kei") is a kaiseki-inspired Japanese restaurant inside ILHAM Tower on Jalan Binjai in Kuala Lumpur's KLCC/Ampang financial district, led by chef Hidemichi Seki. It was named Tatler's Best New Restaurant for 2026 for its refined, locally-foraged take on Japanese fine dining — book ahead, dress smart-casual, and confirm current hours and seating times directly with the restaurant before you go, since a tasting-menu format like this typically runs limited, timed sittings.
+quickAnswer: K 圭 (pronounced "Kei") is a kaiseki-inspired Japanese restaurant inside ILHAM Tower on Jalan Binjai in Kuala Lumpur's KLCC/Ampang financial district, led by chef Hidemichi Seki. It was named Tatler's Best New Restaurant for 2026 for its refined, locally-foraged take on Japanese fine dining. Book ahead, dress smart-casual, and confirm current hours and seating times directly with the restaurant before you go, since a tasting-menu format like this typically runs limited, timed sittings.
 faq:
   - q: Where exactly is K 圭 located?
-    a: Inside ILHAM Tower on Jalan Binjai, in the KLCC/Ampang area of central Kuala Lumpur — close to the Petronas Twin Towers and a short walk from KLCC and Ampang Park LRT stations.
+    a: Inside ILHAM Tower on Jalan Binjai, in the KLCC/Ampang area of central Kuala Lumpur. Close to the Petronas Twin Towers and a short walk from KLCC and Ampang Park LRT stations.
   - q: Do I need a reservation?
-    a: Yes. As a kaiseki-format restaurant that just won Tatler's Best New Restaurant for 2026, tables are in high demand — book as far in advance as possible and confirm your seating time directly with the restaurant.
+    a: Yes. As a kaiseki-format restaurant that just won Tatler's Best New Restaurant for 2026, tables are in high demand. Book as far in advance as possible and confirm your seating time directly with the restaurant.
   - q: What kind of food does it serve?
     a: A kaiseki-inspired multi-course Japanese menu by chef Hidemichi Seki, distinguished by its use of Malaysian foraged and market ingredients alongside traditional Japanese technique. Exact dishes change seasonally, so ask the restaurant about the current menu when booking.
   - q: How much does it cost?
-    a: Pricing isn't published here since it's likely to shift with the seasonal tasting menu — check directly with the restaurant when reserving so you know the current set-menu price before you go.
+    a: Pricing isn't published here since it's likely to shift with the seasonal tasting menu. Check directly with the restaurant when reserving so you know the current set-menu price before you go.
   - q: What should I do nearby before or after dinner?
     a: Visit ILHAM Gallery in the same tower, or take a pre-dinner stroll through KLCC Park to see the Petronas Towers and the fountain show at dusk.
 aiGenerated: true

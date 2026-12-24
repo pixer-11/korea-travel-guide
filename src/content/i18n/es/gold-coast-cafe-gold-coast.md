@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: gold-coast-cafe-gold-coast
-srcHash: 'ae0acff65987'
+srcHash: 'c2cddd665351'
 title: 'Cafe Gold Coast: guía de viaje (4.6★)'
 description: En Shop 12/300 Marine Parade, en Labrador, del lado del Broadwater de la Gold Coast, Cafe Gold Coast sirve desayunos, sándwiches y hamburguesas entre paredes revestidas de madera. Tiene 4.6★ (640 reseñas). Aquí encontrará la opinión de los visitantes, el horario y algunos consejos.
 quickAnswer: En Shop 12/300 Marine Parade, en Labrador, del lado del Broadwater de la Gold Coast, se encuentra Cafe Gold Coast, una cafetería con paredes de madera especializada en desayunos, sándwiches y hamburguesas. Abre a las 5:30am entre semana y a las 6am los fines de semana, y cierra todos los días a las 2:30pm. El momento más tranquilo es de 1pm a 2pm entre semana. Conviene evitar los fines de semana de 8am a 12pm, cuando se llena al máximo.

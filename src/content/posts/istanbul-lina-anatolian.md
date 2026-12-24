@@ -1,6 +1,6 @@
 ---
 title: 'Lina Anatolian: Istanbul Travel Guide'
-description: 'Lina Anatolian in Istanbul, Turkey — a new/trending spot: what it is, where it is, and how to visit.'
+description: Lina Anatolian is a newly opened restaurant in Karaköy, Istanbul, serving modern reinterpretations of Anatolian cooking with a Bosphorus view.
 country: Turkey
 region: Istanbul
 category: trendy

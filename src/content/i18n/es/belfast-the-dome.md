@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: belfast-the-dome
-srcHash: 'd41885692fea'
+srcHash: 'da0b3ead1790'
 title: 'The Dome: guía de viaje de Belfast (4.0★)'
 description: 'En lo alto del centro comercial Victoria Square, en pleno centro de Belfast (BT1 4QL), The Dome es un mirador acristalado con vistas de 360 grados sobre la ciudad, desde Cave Hill hasta las grúas de Harland & Wolff. Valoración de 4.0★ (124 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En lo alto del centro comercial Victoria Square, en pleno centro de Belfast (BT1 4QL), The Dome es un mirador acristalado que ofrece vistas de 360 grados sobre la ciudad, desde Cave Hill hasta las grúas de Harland & Wolff. Abre de lunes a sábado de 10am a 6pm, y los domingos de 1pm a 6pm. Calcule entre 20 y 30 minutos para la visita, que puede combinar con la torre del reloj Albert Memorial (Albert Memorial Clock) o con St George's Market, ambos a pocos minutos a pie.

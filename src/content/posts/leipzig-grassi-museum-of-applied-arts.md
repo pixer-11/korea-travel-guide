@@ -1,10 +1,6 @@
 ---
 title: 'Grassi Museum of Applied Arts: Leipzig Travel Guide (4.6★)'
-description: >-
-  The Grassi Museum of Applied Arts sits on Johannisplatz in Leipzig, a short
-  walk east of the old town, and holds ceramics, porcelain, furniture and silver
-  from antiquity to contemporary design. 4.6★ (2,309 reviews) — what visitors
-  say, hours, and tips.
+description: The Grassi Museum of Applied Arts sits on Johannisplatz in Leipzig, a short walk east of the old town, and holds ceramics, porcelain, furniture and silver from antiquity to contemporary design. 4.6★ (2,309 reviews). What visitors say, hours, and tips.
 country: Germany
 region: Leipzig
 category: attraction

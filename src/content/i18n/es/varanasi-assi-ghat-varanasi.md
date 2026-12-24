@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: varanasi-assi-ghat-varanasi
-srcHash: '5a1346566ca8'
+srcHash: 'bc1f703f4e04'
 title: 'Assi Ghat: guía de viaje de Varanasi (4.6★)'
 description: 'En el barrio de Shivala, al extremo sur de la ribera de Varanasi, se encuentra Assi Ghat. Abre a todas horas y alcanza su mayor afluencia con el ritual del amanecer y el aarti vespertino. 4.6★ (77,414 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En el barrio de Shivala, al extremo sur de la ribera de Varanasi, se encuentra Assi Ghat. Abre a todas horas y alcanza su mayor afluencia con el ritual del amanecer y el aarti vespertino. Si prefiere tener las escalinatas casi para usted, acuda un día laborable entre las 10am y las 2pm. Los fines de semana conviene evitar la franja de 5pm a 11pm, cuando se concentra el mayor gentío.

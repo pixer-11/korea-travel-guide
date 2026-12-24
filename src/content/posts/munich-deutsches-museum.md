@@ -1,9 +1,6 @@
 ---
 title: 'Deutsches Museum: Munich Travel Guide (4.5★)'
-description: >-
-  Deutsches Museum stands on Museumsinsel, a gravel-banked island in the Isar
-  river in central Munich, about a ten-minute walk from Isartor S-Bahn station.
-  4.5★ (44,167 reviews) — what visitors say, hours, and tips.
+description: Deutsches Museum stands on Museumsinsel, a gravel-banked island in the Isar river in central Munich, about a ten-minute walk from Isartor S-Bahn station. 4.5★ (44,167 reviews). What visitors say, hours, and tips.
 country: Germany
 region: Munich
 category: hidden-gem

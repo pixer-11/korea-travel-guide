@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: washington-dc-founding-farmers-dc
-srcHash: '1d49406959ea'
+srcHash: 'b97cd45fa5dd'
 title: 'Founding Farmers DC: dónde comer en Washington DC'
 description: 'Founding Farmers DC, en 1924 Pennsylvania Ave NW cerca de Foggy Bottom/George Washington University, es un local americano de la granja a la mesa conocido por sus bizcochos de buttermilk, el chicken and waffles y su brunch de todo el día — cuenta con esperar, ya que es uno de los restaurantes con más reseñas de la ciudad (más de 23,000 reseñas, 4.5 estrellas).'
 quickAnswer: Founding Farmers DC, en 1924 Pennsylvania Ave NW cerca de Foggy Bottom/George Washington University, es un local americano de la granja a la mesa conocido por sus bizcochos de buttermilk, el chicken and waffles y su brunch de todo el día — cuenta con esperar, ya que es uno de los restaurantes con más reseñas de la ciudad (más de 23,000 reseñas, 4.5 estrellas). Ve entre semana antes del mediodía o después de las 2pm para evitar lo peor de las multitudes, y reserva con anticipación para el brunch de fin de semana.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Qué debería pedir?
     a: La canasta de pan y el chicken and waffles son los platos insignia, junto con el pot roast y el mac and cheese para el almuerzo o la cena. Los platos de brunch se sirven todo el día, no solo por las mañanas.
   - q: ¿Cuánto cuesta?
-    a: Es de precio medio para DC — los platos principales tienen un precio moderado más que económico, y un brunch o cena completos con una bebida suelen caer en el rango de precio medio, más que en el económico o el de lujo.
+    a: Es de precio medio para DC. Los platos principales tienen un precio moderado más que económico, y un brunch o cena completos con una bebida suelen caer en el rango de precio medio, más que en el económico o el de lujo.
   - q: ¿Qué hay cerca si tengo que esperar mesa?
     a: La terraza junto al río del Kennedy Center y el complejo Watergate están ambos a poca distancia caminando, lo que permite dar un paseo tranquilo mientras esperas el mensaje de que tu mesa está lista.
 ---
@@ -24,7 +24,7 @@ El comedor es grande, ruidoso y en constante movimiento, con meseros que serpent
 
 ## Por qué ir
 
-Este no es un hallazgo tranquilo y secreto — es uno de los restaurantes con más reseñas de Washington, con más de 23,000 reseñas y un promedio de 4.5 estrellas, y se gana ese volumen siendo constantemente bueno más que llamativo. El concepto, respaldado por una cooperativa de granjeros familiares estadounidenses, se inclina hacia una identidad de la granja a la mesa sin pretensiones: la comida es cocina americana reconfortante — bizcochos, mac and cheese, pot roast, cócteles de brunch fuertes — hecha con ingredientes mejores que el promedio y una consistencia genuina.
+Este no es un hallazgo tranquilo y secreto. Es uno de los restaurantes con más reseñas de Washington, con más de 23,000 reseñas y un promedio de 4.5 estrellas, y se gana ese volumen siendo constantemente bueno más que llamativo. El concepto, respaldado por una cooperativa de granjeros familiares estadounidenses, se inclina hacia una identidad de la granja a la mesa sin pretensiones: la comida es cocina americana reconfortante — bizcochos, mac and cheese, pot roast, cócteles de brunch fuertes — hecha con ingredientes mejores que el promedio y una consistencia genuina.
 
 Es una opción sólida de precio medio, ni barata ni de lujo, y funciona igual de bien para un desayuno de negocios, un brunch de fin de semana en grupo o una cena tardía después del Kennedy Center.
 
@@ -36,20 +36,20 @@ El estacionamiento en la calle es escaso y con parquímetro; hay un garaje en el
 
 ## Qué comer
 
-El desayuno y el brunch son la razón por la que la mayoría de la gente viene, y se sirven todo el día — el chicken and waffles, la strata y el "farmers breakfast" (huevos, papas, tocino, pan tostado) aparecen en las mesas a cualquier hora. La canasta de pan, horneada en el local, llega sin que la pidas y vale la pena pedir una segunda por sí sola.
+El desayuno y el brunch son la razón por la que la mayoría de la gente viene, y se sirven todo el día. El chicken and waffles, la strata y el "farmers breakfast" (huevos, papas, tocino, pan tostado) aparecen en las mesas a cualquier hora. La canasta de pan, horneada en el local, llega sin que la pidas y vale la pena pedir una segunda por sí sola.
 
 Para el almuerzo o la cena, el pot roast, el meatloaf y el mac and cheese (hay varias versiones) se inclinan fuerte hacia la comida reconfortante americana, mientras que la barra ofrece una lista respetable de cócteles a base de bourbon y una selección rotativa de cervezas de barril. Las porciones son generosas, y el menú es lo suficientemente extenso como para que una mesa de cuatro pida de varias categorías y comparta.
 
 ## Cuándo ir
 
-Las mañanas de fin de semana, especialmente sábado y domingo entre aproximadamente las 10am y la 1pm, son cuando la espera es más larga — se forman grupos en el vestíbulo y pueden extenderse de 30 a 45 minutos sin reserva. Las mañanas entre semana antes de la hora pico laboral, o el tramo después de las 2pm y antes de que se reacomode la clientela de la cena alrededor de las 6pm, son notablemente más tranquilas y una mejor opción si quieres una mesa sin hacer fila.
+Las mañanas de fin de semana, especialmente sábado y domingo entre aproximadamente las 10am y la 1pm, son cuando la espera es más larga. Se forman grupos en el vestíbulo y pueden extenderse de 30 a 45 minutos sin reserva. Las mañanas entre semana antes de la hora pico laboral, o el tramo después de las 2pm y antes de que se reacomode la clientela de la cena alrededor de las 6pm, son notablemente más tranquilas y una mejor opción si quieres una mesa sin hacer fila.
 
 Dada su ubicación cerca de GWU y de varios edificios de oficinas importantes, el almuerzo entre semana (mediodía a 1:30pm) también se llena con la gente de oficinas de la zona.
 
 ## Cómo visitarlo como un local
 
-Reserva con anticipación para el brunch, especialmente de viernes a domingo — el restaurante acepta reservas y las mesas sin reserva llenan la lista de espera rápido dado lo conocido que es. Si no consigues un horario, anota tu nombre y da un paseo por el cercano complejo Watergate o por la terraza junto al río del Kennedy Center mientras esperas; te avisarán por mensaje de texto cuando tu mesa esté lista.
+Reserva con anticipación para el brunch, especialmente de viernes a domingo. El restaurante acepta reservas y las mesas sin reserva llenan la lista de espera rápido dado lo conocido que es. Si no consigues un horario, anota tu nombre y da un paseo por el cercano complejo Watergate o por la terraza junto al río del Kennedy Center mientras esperas; te avisarán por mensaje de texto cuando tu mesa esté lista.
 
-Pide la canasta de pan de inmediato, antes de que llegue tu plato principal, ya que se hornea al momento y es mejor caliente. El pago sigue el estilo estándar de los restaurantes estadounidenses — se aceptan tarjetas y pagos móviles, la propina es del 18-20% sobre el total antes de impuestos, y la cuenta llega como un solo recibo a menos que pidas que la dividan.
+Pide la canasta de pan de inmediato, antes de que llegue tu plato principal, ya que se hornea al momento y es mejor caliente. El pago sigue el estilo estándar de los restaurantes estadounidenses. Se aceptan tarjetas y pagos móviles, la propina es del 18-20% sobre el total antes de impuestos, y la cuenta llega como un solo recibo a menos que pidas que la dividan.
 
 El error que cometen los primerizos es tratarlo como una comida rápida: las porciones y el ritmo están pensados para quedarse un buen rato, así que reserva más tiempo del que esperarías para un lugar de desayuno "casual". Si vas solo o no quieres esperar, los asientos de la barra suelen rotar más rápido que el comedor y sirven el menú completo.

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hobart-elizabeth-street-pier
-srcHash: 'a1ca10f55c1f'
+srcHash: '23bb15161390'
 title: 'Elizabeth Street Pier: guía de viaje de Hobart (4.5★)'
 description: El muelle de Elizabeth Street (Elizabeth Street Pier) se encuentra en Franklin Wharf, en el frente marítimo de Sullivans Cove, en Hobart. Con una valoración de 4.5★ (421 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y algunos consejos.
 quickAnswer: 'El muelle de Elizabeth Street (Elizabeth Street Pier) se encuentra en Franklin Wharf, en el frente marítimo de Sullivans Cove, en Hobart. Sobre él se levanta un edificio alargado: en la planta baja hay restaurantes y bares junto al agua, y en la superior, alojamiento. Constitution Dock, Brooke Street Pier y Salamanca Place quedan a pocos minutos a pie. Calcule una hora para comer y pasear por los muelles, y consulte el horario de cada local antes de ir.'

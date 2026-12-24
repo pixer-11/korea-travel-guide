@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: saty-kaindy
-srcHash: '7a2e7905ded8'
+srcHash: '41425c2b8ede'
 title: 'Kaindy: guía de viaje desde Saty (4.8★)'
 description: Sobre Saty (Kazajistán) se esconde Kaindy, un lago de montaña frío y turquesa. De sus aguas emergen los troncos claros de un bosque de píceas que quedó sumergido tras el terremoto de 1911. Con una valoración de 4.8★ (618 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: Por encima de Saty, en Kazajistán, se encuentra Kaindy, un lago de montaña de aguas frías y turquesas. De ellas surgen en vertical los troncos pálidos de un bosque de píceas que quedó anegado tras el terremoto de 1911. Desde Saty se sube en 4x4 o a caballo por una pista accidentada que remonta el desfiladero, y el último tramo hasta la orilla se baja a pie. Conviene ir entre junio y septiembre, salir de Saty temprano y reservar media jornada.

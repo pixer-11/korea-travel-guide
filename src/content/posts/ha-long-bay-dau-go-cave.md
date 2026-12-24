@@ -1,6 +1,6 @@
 ---
 title: "Dau Go Cave: Ha Long Bay Travel Guide (4.6★)"
-description: "Dau Go Cave is a limestone cave on Dau Go Island in Ha Long Bay, reached by boat from the Bai Chay side of Ha Long City and usually visited alongside Thien Cung Cave on the same stop. 4.6★ (1,564 reviews) — what visitors say, hours, and tips."
+description: Dau Go Cave is a limestone cave on Dau Go Island in Ha Long Bay, reached by boat from the Bai Chay side of Ha Long City and usually visited alongside Thien Cung Cave on the same stop. 4.6★ (1,564 reviews). What visitors say, hours, and tips.
 country: "Vietnam"
 region: "Ha Long Bay"
 category: "hidden-gem"

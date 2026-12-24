@@ -1,8 +1,6 @@
 ---
 title: 'Speicherstadt: Hamburg Travel Guide (4.8★)'
-description: >-
-  Speicherstadt is Hamburg's red-brick warehouse district, between the Altstadt
-  and HafenCity. 4.8★ (3,088 reviews) — what visitors say, hours, and tips.
+description: Speicherstadt is Hamburg's red-brick warehouse district, between the Altstadt and HafenCity. 4.8★ (3,088 reviews). What visitors say, hours, and tips.
 country: Germany
 region: Hamburg
 category: hidden-gem

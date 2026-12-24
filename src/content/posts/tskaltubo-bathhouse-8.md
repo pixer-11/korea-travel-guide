@@ -1,6 +1,6 @@
 ---
 title: "Bathhouse 8: Tskaltubo Travel Guide (4.8★)"
-description: "Bathhouse 8 is a disused Soviet-era spa building in Tskaltubo, the old radon-spring resort town about 10 km northwest of Kutaisi in western Georgia. 4.8★ (150 reviews) — what visitors say, hours, and tips."
+description: Bathhouse 8 is a disused Soviet-era spa building in Tskaltubo, the old radon-spring resort town about 10 km northwest of Kutaisi in western Georgia. 4.8★ (150 reviews). What visitors say, hours, and tips.
 country: "Georgia"
 region: "Tskaltubo"
 category: "attraction"

@@ -1,6 +1,6 @@
 ---
 title: "Karatay Madrasa: Konya Travel Guide (4.6★)"
-description: "Karatay Madrasa is a 13th-century Seljuk college in Konya's Ferhuniye quarter, at the foot of Alaeddin Hill, and today it is a museum of historic ceramics. 4.6★ (2,391 reviews) — what visitors say, hours, and tips."
+description: Karatay Madrasa is a 13th-century Seljuk college in Konya's Ferhuniye quarter, at the foot of Alaeddin Hill, and today it is a museum of historic ceramics. 4.6★ (2,391 reviews). What visitors say, hours, and tips.
 country: "Turkey"
 region: "Konya"
 category: "hidden-gem"

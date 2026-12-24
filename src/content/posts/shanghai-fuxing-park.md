@@ -1,9 +1,6 @@
 ---
 title: 'Fuxing Park: Shanghai Travel Guide (4.5★)'
-description: >-
-  Fuxing Park sits in the former French Concession on Fu Xing Zhong Lu in
-  Huangpu District, Shanghai, a short walk from Xintiandi. 4.5★ (409 reviews) —
-  what visitors say, hours, and tips.
+description: Fuxing Park sits in the former French Concession on Fu Xing Zhong Lu in Huangpu District, Shanghai, a short walk from Xintiandi. 4.5★ (409 reviews). What visitors say, hours, and tips.
 country: China
 region: Shanghai
 category: attraction

@@ -1,10 +1,6 @@
 ---
 title: 'Smithsonian National Museum of Natural History: Washington DC Travel Guide'
-description: >-
-  The Smithsonian National Museum of Natural History sits on the National Mall
-  at 10th Street and Constitution Avenue NW in Washington DC, and it's free to
-  enter every day from 10am to 5:30pm. 4.8★ (59,362 reviews) — what visitors
-  say, hours, and tips.
+description: The Smithsonian National Museum of Natural History sits on the National Mall at 10th Street and Constitution Avenue NW in Washington DC, and it's free to enter every day from 10am to 5:30pm. 4.8★ (59,362 reviews). What visitors say, hours, and tips.
 country: United States
 region: Washington DC
 category: attraction
@@ -71,30 +67,15 @@ quickAnswer: >-
   cover the dinosaurs, the Hope Diamond, and the Ocean Hall without rushing.
 faq:
   - q: Is the Smithsonian National Museum of Natural History free?
-    a: >-
-      Yes, general admission is free every day. Some special exhibits, like the
-      Butterfly Pavilion on non-Tuesday days, may have a small separate ticket —
-      check at the info desk.
+    a: Yes, general admission is free every day. Some special exhibits, like the Butterfly Pavilion on non-Tuesday days, may have a small separate ticket. Check at the info desk.
   - q: What time is the museum least crowded?
-    a: >-
-      Data shows 10am–11am is the quietest window, both on weekdays and
-      weekends. Avoid weekend afternoons from noon to 5pm, which are
-      consistently the busiest.
+    a: Data shows 10am–11am is the quietest window, both on weekdays and weekends. Avoid weekend afternoons from noon to 5pm, which are consistently the busiest.
   - q: How do I get there by Metro?
-    a: >-
-      Take the Blue, Orange, or Silver line to Smithsonian station and walk
-      about ten minutes east, or to Federal Triangle station, a block closer to
-      the museum entrance on Constitution Avenue.
+    a: Take the Blue, Orange, or Silver line to Smithsonian station and walk about ten minutes east, or to Federal Triangle station, a block closer to the museum entrance on Constitution Avenue.
   - q: How long should I plan to spend inside?
-    a: >-
-      Budget two to three hours for the highlights — Fossil Hall, Hope Diamond,
-      and Ocean Hall. Families or those wanting a full look at every wing should
-      allow four hours or more.
+    a: Budget two to three hours for the highlights — Fossil Hall, Hope Diamond, and Ocean Hall. Families or those wanting a full look at every wing should allow four hours or more.
   - q: What's nearby if I want to combine museums?
-    a: >-
-      The National Museum of American History and the National Gallery of Art's
-      Sculpture Garden are both immediate neighbors on the Mall, easy to add to
-      the same day.
+    a: The National Museum of American History and the National Gallery of Art's Sculpture Garden are both immediate neighbors on the Mall, easy to add to the same day.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-25'

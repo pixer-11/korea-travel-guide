@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: birmingham-victoria-square
-srcHash: '351f40c5daf1'
+srcHash: '4d205fd0519b'
 title: 维多利亚广场：伯明翰旅行指南（4.7★）
 description: 维多利亚广场（Victoria Square）位于伯明翰市中心（B1 1BD）新街（New Street）的坡顶，是一座免费开放的市政广场。维多利亚时代的市政厅和带柱廊的市政音乐厅分立广场两侧。广场评分4.7★（151条评价），下文汇总游客评价、开放时间和游览建议。
 quickAnswer: 维多利亚广场（Victoria Square）地处伯明翰市中心（B1 1BD）新街坡顶，是一座免费开放的市政广场。广场一侧是维多利亚时代的市政厅（Council House），另一侧是带柱廊的市政音乐厅（Town Hall）。游客一般花20–40分钟看看“浴缸里的轻佻女郎”雕塑、维多利亚女王像和周边建筑立面，然后步行去张伯伦广场。电车Town Hall站就在广场旁边，从伯明翰新街火车站往坡上走几步就到。

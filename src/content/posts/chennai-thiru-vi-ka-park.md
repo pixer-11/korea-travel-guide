@@ -1,9 +1,6 @@
 ---
 title: 'Thiru Vi Ka Park: Chennai Travel Guide (4.5★)'
-description: >-
-  Thiru Vi Ka Park in Shenoy Nagar, Chennai, is a fenced neighbourhood park open
-  only during two windows: 5–9am and 5–9pm daily. 4.5★ (2,212 reviews) — what
-  visitors say, hours, and tips.
+description: 'Thiru Vi Ka Park in Shenoy Nagar, Chennai, is a fenced neighbourhood park open only during two windows: 5–9am and 5–9pm daily. 4.5★ (2,212 reviews). What visitors say, hours, and tips.'
 country: India
 region: Chennai
 category: attraction

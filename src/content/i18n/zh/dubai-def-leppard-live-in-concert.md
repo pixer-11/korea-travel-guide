@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: dubai-def-leppard-live-in-concert
-srcHash: '04576a1d9a7f'
+srcHash: '4bd1ea731607'
 title: 威豹乐队（Def Leppard）迪拜演唱会须知
 description: 威豹乐队（Def Leppard）迪拜站的演出日程为2026年8月2日，地点为可口可乐竞技场（Coca-Cola Arena），仅此一晚。
 quickAnswer: 威豹乐队（Def Leppard）迪拜站的演出日程为2026年8月2日，地点为可口可乐竞技场（Coca-Cola Arena），仅演一场。门票通过场馆官网和Ticketmaster UAE发售，演出时间表也在这两个平台公布。场馆位于瓦斯尔路（Al Wasl Road）旁的城市漫步（City Walk）街区内，没有地铁线路直达，大多数观众都是打车或用网约车前往。开门前一小时左右，场馆周边的广场就会挤满人。

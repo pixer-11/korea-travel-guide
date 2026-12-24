@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hanoi-vietnamese-super-cup-2026
-srcHash: '2af133ce7bfb'
+srcHash: '207a82741a16'
 title: 'Supercopa de Vietnam 2026: lo esencial (Hanói)'
 description: La Supercopa de Vietnam 2026 enfrentaba al campeón de la V.League 1 con el ganador de la Copa de Vietnam. La fecha anunciada era el 30 de agosto de 2026, en el estadio Hàng Đẫy, en el centro de Hanói.
 quickAnswer: La Supercopa de Vietnam 2026 enfrentaba al campeón de la V.League 1 con el ganador de la Copa de Vietnam. La fecha anunciada era el 30 de agosto de 2026, en el estadio Hàng Đẫy, en el centro de Hanói.

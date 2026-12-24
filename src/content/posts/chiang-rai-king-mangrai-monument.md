@@ -1,10 +1,6 @@
 ---
 title: 'King Mangrai Monument: Chiang Rai Travel Guide (4.7★)'
-description: >-
-  The King Mangrai Monument is a small but locally significant shrine in central
-  Chiang Rai honoring the Lanna king who founded the city in 1262 — worth a
-  15-20 minute stop on your way between the Clock Tower and the night bazaar.
-  4.7★ (3,560 reviews) — what visitors say, hours, and tips.
+description: The King Mangrai Monument is a small but locally significant shrine in central Chiang Rai honoring the Lanna king who founded the city in 1262 — worth a 15-20 minute stop on your way between the Clock Tower and the night bazaar. 4.7★ (3,560 reviews). What visitors say, hours, and tips.
 country: Thailand
 region: Chiang Rai
 category: attraction
@@ -71,29 +67,15 @@ quickAnswer: >-
   evening on weekends.
 faq:
   - q: How much time should I spend at the King Mangrai Monument?
-    a: >-
-      Most visitors spend 10-20 minutes here — it's a compact statue and plaza,
-      best combined with a longer walk through downtown Chiang Rai rather than
-      visited on its own.
+    a: Most visitors spend 10-20 minutes here. It's a compact statue and plaza, best combined with a longer walk through downtown Chiang Rai rather than visited on its own.
   - q: What is the quietest time to visit?
-    a: >-
-      Both weekdays and weekends are quietest between 7am and 8am. On weekends,
-      crowds and traffic stay heavy from 10am until as late as 10pm, so avoid
-      that window if you want a calmer visit.
+    a: Both weekdays and weekends are quietest between 7am and 8am. On weekends, crowds and traffic stay heavy from 10am until as late as 10pm, so avoid that window if you want a calmer visit.
   - q: Is there an entrance fee?
-    a: >-
-      No, the monument is a public shrine at an open traffic junction with no
-      ticket booth or admission charge.
+    a: No, the monument is a public shrine at an open traffic junction with no ticket booth or admission charge.
   - q: How do I get there without a car?
-    a: >-
-      It's centrally located in Chiang Rai's old city near the Clock Tower,
-      reachable on foot from most downtown hotels, or by scooter or songthaew
-      (shared red truck) if you're staying further out.
+    a: It's centrally located in Chiang Rai's old city near the Clock Tower, reachable on foot from most downtown hotels, or by scooter or songthaew (shared red truck) if you're staying further out.
   - q: What else is nearby?
-    a: >-
-      The Chiang Rai Clock Tower and the night bazaar/walking street area are
-      both within easy walking distance, making it simple to combine with an
-      evening stroll.
+    a: The Chiang Rai Clock Tower and the night bazaar/walking street area are both within easy walking distance, making it simple to combine with an evening stroll.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-01'

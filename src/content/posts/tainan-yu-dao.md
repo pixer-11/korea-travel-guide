@@ -1,6 +1,6 @@
 ---
 title: 'Yu Dao: Where to Eat in Tainan'
-description: 'Yu Dao in Tainan, Taiwan — a new/trending spot: what it is, where it is, and how to visit.'
+description: Yu Dao, chef Nick Yang's homecoming restaurant in Tainan, made history as the city's first Michelin-starred restaurant and was named Michelin Guide Taiwan 2026's Opening of the Year.
 country: Taiwan
 region: Tainan
 category: restaurant
@@ -16,7 +16,7 @@ faq:
   - q: How far ahead should I book a table?
     a: Book as early as the reservation system allows. Since winning Michelin Guide Taiwan 2026's Opening of the Year and Tainan's first-ever star, demand has risen sharply.
   - q: Is Yu Dao the only Michelin-starred restaurant in Tainan?
-    a: Yes — it made history as Tainan's first Michelin-starred restaurant, a notable milestone for a city better known for street food than fine dining.
+    a: Yes, it made history as Tainan's first Michelin-starred restaurant, a notable milestone for a city better known for street food than fine dining.
   - q: What kind of food does Yu Dao serve?
     a: It's chef Nick Yang's homecoming restaurant, blending fine-dining technique with a personal take on Tainan's culinary heritage. Confirm current menu details directly with the restaurant, as specifics weren't independently verified here.
   - q: What else should I do near Tainan while visiting?

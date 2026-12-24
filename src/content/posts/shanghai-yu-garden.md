@@ -1,10 +1,6 @@
 ---
 title: 'Yu Garden: Shanghai Travel Guide (4.5★)'
-description: >-
-  Yu Garden is a 5-acre Ming-dynasty garden (built in 1577) in Shanghai's Old
-  City, packed with rockeries, koi ponds, zigzag bridges, and carved pavilions —
-  open Tuesday to Sunday, 9:00 AM–4:30 PM (closed Mondays). 4.5★ (5,796 reviews)
-  — what visitors say, hours, and tips.
+description: Yu Garden is a 5-acre Ming-dynasty garden (built in 1577) in Shanghai's Old City, packed with rockeries, koi ponds, zigzag bridges, and carved pavilions — open Tuesday to Sunday, 9:00 AM–4:30 PM (closed Mondays). 4.5★ (5,796 reviews). What visitors say, hours, and tips.
 country: China
 region: Shanghai
 category: attraction
@@ -49,30 +45,15 @@ quickAnswer: >-
   get lost in the surrounding bazaar.
 faq:
   - q: How much time should I budget for Yu Garden?
-    a: >-
-      Plan on 60–90 minutes inside the garden itself. If you also want to
-      explore the surrounding Yuyuan Bazaar with its shops and snack stalls, add
-      another 1–2 hours.
+    a: Plan on 60–90 minutes inside the garden itself. If you also want to explore the surrounding Yuyuan Bazaar with its shops and snack stalls, add another 1–2 hours.
   - q: What's the best time of day to visit to avoid crowds?
-    a: >-
-      Go right at opening, 9:00 AM. Yu Garden is one of Shanghai's most-visited
-      sights, and the narrow rockery paths and bridges get congested with tour
-      groups by mid-morning and stay busy through the afternoon, especially on
-      weekends.
+    a: Go right at opening, 9:00 AM. Yu Garden is one of Shanghai's most-visited sights, and the narrow rockery paths and bridges get congested with tour groups by mid-morning and stay busy through the afternoon, especially on weekends.
   - q: How do I get to Yu Garden by metro?
-    a: >-
-      Take Metro Line 10 to Yuyuan Garden Station; the garden and bazaar are a
-      short walk from the exits. It's also a 10–15 minute walk west from the
-      Bund.
+    a: Take Metro Line 10 to Yuyuan Garden Station; the garden and bazaar are a short walk from the exits. It's also a 10–15 minute walk west from the Bund.
   - q: Is Yu Garden open every day?
-    a: >-
-      No — it's closed on Mondays. It's open Tuesday through Sunday, 9:00 AM to
-      4:30 PM.
+    a: No, it's closed on Mondays. It's open Tuesday through Sunday, 9:00 AM to 4:30 PM.
   - q: Are the garden and the Yuyuan Bazaar the same thing?
-    a: >-
-      No. Yu Garden is the ticketed Ming-dynasty garden itself; Yuyuan Bazaar is
-      the free-to-enter maze of shops, teahouses, and food stalls surrounding
-      it. Many visitors only realize the distinction once they arrive.
+    a: No. Yu Garden is the ticketed Ming-dynasty garden itself; Yuyuan Bazaar is the free-to-enter maze of shops, teahouses, and food stalls surrounding it. Many visitors only realize the distinction once they arrive.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-20'

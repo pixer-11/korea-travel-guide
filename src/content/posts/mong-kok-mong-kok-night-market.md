@@ -1,6 +1,6 @@
 ---
 title: "Mong Kok Night Market: Travel Guide (4.1★)"
-description: "Mong Kok Night Market on Portland Street in Kowloon runs daily from 11am to 10pm, so despite the name it's as much an afternoon market as a night one. 4.1★ (269 reviews) — what visitors say, hours, and tips."
+description: Mong Kok Night Market on Portland Street in Kowloon runs daily from 11am to 10pm, so despite the name it's as much an afternoon market as a night one. 4.1★ (269 reviews). What visitors say, hours, and tips.
 country: "Hong Kong"
 region: "Mong Kok"
 category: "hidden-gem"

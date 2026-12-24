@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: bilbao-victor-montes
-srcHash: 'd44663d7c9f8'
+srcHash: 'dccabca6820c'
 title: 维克多·蒙特斯（Víctor Montes）：毕尔巴鄂觅食指南
 description: 维克多·蒙特斯坐落在毕尔巴鄂旧城区（Casco Viejo）的新广场（Plaza Nueva，当地人称Plaza Berria）上，占据一栋外墙彩绘、原是市场建筑的漂亮老宅。来这里，吧台前吃经典巴斯克小吃（pintxos），后厅还有中等价位的正餐可选。
 quickAnswer: 维克多·蒙特斯坐落在毕尔巴鄂旧城区（Casco Viejo）的新广场（Plaza Nueva，当地人称Plaza Berria）上，占据一栋外墙彩绘、原是市场建筑的漂亮老宅。来这里，吧台前吃经典巴斯克小吃（pintxos），后厅还有中等价位的正餐可选。这里人气实打实地高（4.4星，超过5000条点评），想避开人潮，最好选在工作日下午1点左右的午餐时段，或是晚上8点前的傍晚小吃时段前来。吧台小吃价格亲民，坐下来正式用餐则花费更高。

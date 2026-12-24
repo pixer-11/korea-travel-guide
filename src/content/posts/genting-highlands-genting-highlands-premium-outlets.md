@@ -1,9 +1,6 @@
 ---
 title: 'Genting Highlands Premium Outlets: Travel Guide (4.4★)'
-description: >-
-  Genting Highlands Premium Outlets is an open-air outlet mall halfway up the
-  mountain at KM13, Genting Highlands, next to the Awana SkyWay cable car
-  station. 4.4★ (29,425 reviews) — what visitors say, hours, and tips.
+description: Genting Highlands Premium Outlets is an open-air outlet mall halfway up the mountain at KM13, Genting Highlands, next to the Awana SkyWay cable car station. 4.4★ (29,425 reviews). What visitors say, hours, and tips.
 country: Malaysia
 region: Genting Highlands
 category: hidden-gem

@@ -1,6 +1,6 @@
 ---
 title: "Akhaltsikhe (Rabati) Castle: Travel Guide (4.7★)"
-description: "Akhaltsikhe (Rabati) Castle sits on a hill above the Potskhovi River in Akhaltsikhe, southern Georgia, and you need 2–3 hours to cover the walls, the gilded-dome mosque and the history museum inside. 4.7★ (8,232 reviews) — what visitors say, hours, and tips."
+description: Akhaltsikhe (Rabati) Castle sits on a hill above the Potskhovi River in Akhaltsikhe, southern Georgia, and you need 2–3 hours to cover the walls, the gilded-dome mosque and the history museum inside. 4.7★ (8,232 reviews). What visitors say, hours, and tips.
 country: "Georgia"
 region: "Akhaltsikhe"
 category: "attraction"

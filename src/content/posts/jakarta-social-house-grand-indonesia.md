@@ -1,10 +1,6 @@
 ---
 title: 'Social House Grand Indonesia: Where to Eat in Jakarta'
-description: >-
-  Social House Grand Indonesia is a lush, greenery-filled all-day restaurant and
-  wine bar on the ground floor of East Mall Grand Indonesia in Menteng, Central
-  Jakarta — best reached via Bundaran HI MRT Station (Exit 1/2, connected by a
-  covered pedestrian bridge).
+description: Social House Grand Indonesia is a lush, greenery-filled all-day restaurant and wine bar on the ground floor of East Mall Grand Indonesia in Menteng, Central Jakarta, best reached via Bundaran HI MRT Station (Exit 1/2, connected by a covered pedestrian bridge).
 country: Indonesia
 region: Jakarta
 category: restaurant
@@ -66,14 +62,7 @@ place:
 tags:
   - jakarta
   - local restaurant
-quickAnswer: >-
-  Social House Grand Indonesia is a lush, greenery-filled all-day restaurant and
-  wine bar on the ground floor of East Mall Grand Indonesia in Menteng, Central
-  Jakarta — best reached via Bundaran HI MRT Station (Exit 1/2, connected by a
-  covered pedestrian bridge). Expect an extensive international menu, roughly
-  300 wine labels by the glass or bottle, and prices on the pricier side for the
-  city. It's genuinely popular, so aim for an early lunch or a weeknight dinner
-  before 7pm to skip the wait.
+quickAnswer: Social House Grand Indonesia is a lush, greenery-filled all-day restaurant and wine bar on the ground floor of East Mall Grand Indonesia in Menteng, Central Jakarta, best reached via Bundaran HI MRT Station (Exit 1/2, connected by a covered pedestrian bridge). Expect an extensive international menu, roughly 300 wine labels by the glass or bottle, and prices on the pricier side for the city. It's genuinely popular, so aim for an early lunch or a weeknight dinner before 7pm to skip the wait.
 faq:
   - q: How do I get to Social House Grand Indonesia by public transport?
     a: >-

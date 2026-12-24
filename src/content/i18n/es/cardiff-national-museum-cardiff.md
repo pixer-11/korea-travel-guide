@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cardiff-national-museum-cardiff
-srcHash: 'b608d54a862c'
+srcHash: 'd85f5a52f771'
 title: 'Museo Nacional de Cardiff: guía de viaje (4.6★)'
 description: El Museo Nacional de Cardiff (National Museum Cardiff) se levanta en Cathays Park, el centro cívico de la ciudad, junto al Ayuntamiento y a pocos pasos al norte del castillo de Cardiff. La entrada general es gratuita. Con una valoración de 4.6★ (10,810 reseñas), reunimos aquí opiniones de los visitantes, horarios y consejos.
 quickAnswer: 'El Museo Nacional de Cardiff (National Museum Cardiff) se levanta en Cathays Park, el centro cívico de la ciudad, junto al Ayuntamiento y a pocos pasos al norte del castillo de Cardiff. La entrada general es gratuita. Conviene reservarle entre dos y tres horas: en la planta superior aguardan los cuadros impresionistas y, en la inferior, las salas de historia natural de la Evolución de Gales. En la actualidad abre de martes a domingo, de 10am–5pm, y cierra los lunes. Aun así, antes de ir consulte la web oficial de Amgueddfa Cymru, porque los horarios varían en torno a los días festivos.'

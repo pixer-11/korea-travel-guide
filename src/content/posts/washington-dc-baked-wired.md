@@ -1,6 +1,6 @@
 ---
 title: "Baked & Wired: Washington DC Travel Guide (4.5★)"
-description: "Baked & Wired is a bakery and coffeehouse on Thomas Jefferson Street NW in Georgetown, Washington DC, known for oversized cupcakes and signature granola. 4.5★ (3,826 reviews) — what visitors say, hours, and tips."
+description: Baked & Wired is a bakery and coffeehouse on Thomas Jefferson Street NW in Georgetown, Washington DC, known for oversized cupcakes and signature granola. 4.5★ (3,826 reviews). What visitors say, hours, and tips.
 country: "United States"
 region: "Washington DC"
 category: "trendy"

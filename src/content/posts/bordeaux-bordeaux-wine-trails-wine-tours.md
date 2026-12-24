@@ -41,13 +41,7 @@ place:
 tags:
   - bordeaux
   - Bordeaux Wine Region
-quickAnswer: >-
-  Bordeaux Wine Trails runs small-group day trips from the city center out to
-  the surrounding vineyards (Saint-Émilion, Médoc, Sauternes and Graves are the
-  classic circuits), pairing château visits with tastings and usually lunch.
-  Book at least a few weeks ahead — it's a 4.9-star operation with nearly 750
-  reviews, so popular dates fill fast — and plan for a full day (roughly
-  9am–5pm) rather than a quick afternoon outing.
+quickAnswer: Bordeaux Wine Trails runs small-group day trips from the city center out to the surrounding vineyards (Saint-Émilion, Médoc, Sauternes and Graves are the classic circuits), pairing château visits with tastings and usually lunch. Book at least a few weeks ahead (it's a 4.9-star operation with nearly 750 reviews, so popular dates fill fast) and plan for a full day (roughly 9am–5pm) rather than a quick afternoon outing.
 faq:
   - q: How long does a Bordeaux Wine Trails tour take?
     a: >-

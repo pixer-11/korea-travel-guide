@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: chamonix-argentiere-grands-montets
-srcHash: '5b4b1343d93b'
+srcHash: '566637b4f4e0'
 title: 阿让蒂耶尔-大蒙泰（Argentière - Grands Montets）：霞慕尼旅行指南（4.8★）
 description: 阿让蒂耶尔-大蒙泰位于阿让蒂耶尔村上方，从霞慕尼市中心沿山谷上行约 10 km 即到，乘缆车可直达山上。综合评分 4.8★（101 条评价），本文汇总游客口碑、开放时间和实用贴士。
 quickAnswer: 阿让蒂耶尔-大蒙泰位于阿让蒂耶尔村上方，从霞慕尼市中心沿山谷上行约 10 km 即到，乘缆车可直达山上。这里最大的看点有两处：一是能近距离观赏阿让蒂耶尔冰川和绿针峰，二是坐拥勃朗峰山脉中数一数二陡峭的自由滑雪地形。缆车时刻表随季节调整，出发前请先上勃朗峰公司（Compagnie du Mont-Blanc）官网，查看哪些区段正在运行。

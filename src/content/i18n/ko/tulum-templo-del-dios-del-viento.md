@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: tulum-templo-del-dios-del-viento
-srcHash: '0b12c8087762'
+srcHash: '960e5dd9cdb3'
 title: '바람의 신 신전(Templo del Dios del Viento): 툴룸 여행 가이드 (4.6★)'
 description: 툴룸 소나 오텔레라(Zona Hotelera)의 툴룸 유적지 안에는 바람의 신을 모신 작은 신전이 있습니다. 엘 카스티요 옆 작은 만을 내려다보는 바위 언덕 위에 자리한 이 신전의 평점은 4.6★(리뷰 109개)이며, 방문객 후기와 운영 시간, 여행 팁을 한데 정리했습니다.
 quickAnswer: 바람의 신 신전(Templo del Dios del Viento)은 툴룸 소나 오텔레라(Zona Hotelera)의 툴룸 유적지 안에 있는 작은 신전입니다. 엘 카스티요(El Castillo) 옆 작은 만 위로 솟은 바위 언덕에 서 있습니다. 사람이 적을 때 좋은 사진을 남기고 싶다면 칸쿤(Cancún)과 플라야 델 카르멘(Playa del Carmen)에서 오는 당일 투어 버스보다 먼저, 개장 시각에 맞춰 유적지 입구에 도착하는 것이 좋습니다. 유적지 전체를 둘러보는 데는 1.5–2시간 정도 걸립니다. 운영 시간이 자주 바뀌므로 출발 전에 멕시코 국립인류학역사연구소(INAH)의 공식 안내를 꼭 확인하시기 바랍니다.

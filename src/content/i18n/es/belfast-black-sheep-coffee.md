@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: belfast-black-sheep-coffee
-srcHash: 'd23d6bfc6b76'
+srcHash: '0ad1e458e8ef'
 title: 'Black Sheep Coffee: guía de viaje de Belfast (4.3★)'
 description: En pleno centro de Belfast, entre Cornmarket y el Albert Memorial Clock, se encuentra el Black Sheep Coffee de Ann Street. Con una valoración de 4.3★ (144 reseñas), le contamos qué opinan los visitantes, además de su horario y algunos consejos.
 quickAnswer: El Black Sheep Coffee de Ann Street está en el centro de Belfast, entre Cornmarket y el Albert Memorial Clock. Esta cadena de precios asequibles destaca por servir robusta, cuando la mayoría de las cafeterías de especialidad solo trabajan con arábica. Los fines de semana, la franja más tranquila va de 7am a 9am. Conviene evitarla de 11am a 12pm y de 1pm a 6pm, cuando llega el aluvión de gente que sale de compras.

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: lake-tekapo-lake-tekapo
-srcHash: '544ec64c3c67'
+srcHash: 'f047834f84c5'
 title: 'Lago Tekapo: guía de viaje (4.8★)'
 description: Junto al pueblo de Tekapo, en la cuenca de Mackenzie (Nueva Zelanda), se extiende el lago Tekapo, alimentado por glaciares y a unas tres horas en coche de Christchurch por la State Highway 8. Con una valoración de 4.8★ (350 reseñas), recogemos aquí las opiniones de los visitantes, los horarios y consejos prácticos.
 quickAnswer: 'El lago Tekapo, de origen glaciar, se encuentra junto al pueblo del mismo nombre, en la cuenca de Mackenzie (Nueva Zelanda), a unas tres horas en coche de Christchurch por la State Highway 8. Por la mañana el agua luce su turquesa más nítido, y es también el mejor momento para visitar la iglesia de piedra del Buen Pastor (Church of the Good Shepherd). Conviene, además, pasar allí la noche: el lago forma parte de la Reserva Internacional de Cielo Oscuro Aoraki Mackenzie, y el verdadero espectáculo son las estrellas.'

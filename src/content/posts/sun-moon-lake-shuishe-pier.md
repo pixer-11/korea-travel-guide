@@ -1,6 +1,6 @@
 ---
 title: "Shuishe Pier: Sun Moon Lake Travel Guide (4.4★)"
-description: "Shuishe Pier is the main ferry dock in Shuishe Village, Sun Moon Lake, on the lake's west shore. 4.4★ (15,023 reviews) — what visitors say, hours, and tips."
+description: Shuishe Pier is the main ferry dock in Shuishe Village, Sun Moon Lake, on the lake's west shore. 4.4★ (15,023 reviews). What visitors say, hours, and tips.
 country: "Taiwan"
 region: "Sun Moon Lake"
 category: "hidden-gem"

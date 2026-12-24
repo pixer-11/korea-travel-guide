@@ -1,10 +1,6 @@
 ---
 title: 'Museum of Contemporary Art (MOCA): Taipei Travel Guide'
-description: >-
-  The Museum of Contemporary Art Taipei (MOCA Taipei) sits in Datong District at
-  No. 39, Chang'an W Rd, in a red-brick former school building dating to the
-  early 1900s, a few minutes' walk from Zhongshan MRT. 4.4★ (7,473 reviews) —
-  what visitors say, hours, and tips.
+description: The Museum of Contemporary Art Taipei (MOCA Taipei) sits in Datong District at No. 39, Chang'an W Rd, in a red-brick former school building dating to the early 1900s, a few minutes' walk from Zhongshan MRT. 4.4★ (7,473 reviews). What visitors say, hours, and tips.
 country: Taiwan
 region: Taipei
 category: attraction

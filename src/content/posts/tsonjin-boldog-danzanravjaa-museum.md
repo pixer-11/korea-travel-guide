@@ -1,6 +1,6 @@
 ---
 title: "Danzanravjaa Museum: Tsonjin Boldog Travel Guide (4.7★)"
-description: "The Danzanravjaa Museum is in Sainshand, the capital of Dornogovi province in the eastern Gobi. 4.7★ (142 reviews) — what visitors say, hours, and tips."
+description: The Danzanravjaa Museum is in Sainshand, the capital of Dornogovi province in the eastern Gobi. 4.7★ (142 reviews). What visitors say, hours, and tips.
 country: "Mongolia"
 region: "Tsonjin Boldog"
 category: "attraction"

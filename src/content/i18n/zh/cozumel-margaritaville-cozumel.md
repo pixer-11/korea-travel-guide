@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: cozumel-margaritaville-cozumel
-srcHash: '12fe30398dbd'
+srcHash: 'b429f5569f8b'
 title: 科苏梅尔美食推荐：玛格丽塔维尔餐厅（4.4★）
 description: 玛格丽塔维尔（Margaritaville）是一家美式餐厅，位于圣米格尔市中心以南的邮轮码头区，地址在南滨海公路（Carretera Costera Sur）4.5公里处。评分4.4★（2,173条评价）。本文汇总游客评价、营业时间和实用建议。
 quickAnswer: 科苏梅尔的玛格丽塔维尔（Margaritaville Cozumel）是一家美式餐厅，坐落在圣米格尔（San Miguel）市中心以南的邮轮码头区，地址为南滨海公路（Carretera Costera Sur）4.5公里处。餐厅每天上午9点至下午6点营业，周五延长到晚上8点。工作日下午4点到打烊这段时间人最少，周末则全天都不算拥挤。

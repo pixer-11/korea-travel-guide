@@ -1,9 +1,6 @@
 ---
 title: 'Malaysia-China Friendship Park: Kuching Travel Guide (4.6★)'
-description: >-
-  Malaysia-China Friendship Park is a riverside green space in Tabuan Heights,
-  Kuching, open daily from 5am to 10pm. 4.6★ (4,999 reviews) — what visitors
-  say, hours, and tips.
+description: Malaysia-China Friendship Park is a riverside green space in Tabuan Heights, Kuching, open daily from 5am to 10pm. 4.6★ (4,999 reviews). What visitors say, hours, and tips.
 country: Malaysia
 region: Kuching
 category: attraction
@@ -76,12 +73,7 @@ place:
 tags:
   - kuching
   - park
-quickAnswer: >-
-  Malaysia-China Friendship Park is a riverside green space in Tabuan Heights,
-  Kuching, open daily from 5am to 10pm. Go on a weekday morning (7am–3pm) or
-  early weekend (7am–11am) for a quiet stroll — avoid weekend afternoons and
-  evenings (4pm–10pm) when it fills up. It's best treated as a free, easy 45-60
-  minute stop for a walk, a jog, or golden-hour photos over the Sarawak River.
+quickAnswer: Malaysia-China Friendship Park is a riverside green space in Tabuan Heights, Kuching, open daily from 5am to 10pm. Go on a weekday morning (7am–3pm) or early weekend (7am–11am) for a quiet stroll. Avoid weekend afternoons and evenings (4pm–10pm) when it fills up. It's best treated as a free, easy 45-60 minute stop for a walk, a jog, or golden-hour photos over the Sarawak River.
 faq:
   - q: How do I get to Malaysia-China Friendship Park from central Kuching?
     a: >-

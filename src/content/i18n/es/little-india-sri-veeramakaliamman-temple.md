@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: little-india-sri-veeramakaliamman-temple
-srcHash: '75e76afe7ff2'
+srcHash: 'c1f31c23ba8b'
 title: 'Templo Sri Veeramakaliamman: guía de viaje de Little India'
 description: 'El templo Sri Veeramakaliamman se alza en Serangoon Road, en Little India, con una torre gopuram repleta de figuras pintadas de Kali y su feroz séquito, visibles desde la calle. 4,6★ (9.176 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El templo Sri Veeramakaliamman se alza en Serangoon Road, en Little India, con una torre gopuram repleta de figuras pintadas de Kali y su feroz séquito, visibles desde la calle. Abre a diario de 5:30 a 12:00 y de 17:00 a 21:00; los fines de semana, entre las 9:00 y las 21:00, se registra la mayor afluencia, así que una visita en horario matutino entre semana es la mejor opción para disfrutarlo con más calma. La entrada es gratuita, hay que dejar el calzado en los estantes junto a la entrada, y con veinte o treinta minutos basta para una primera visita.

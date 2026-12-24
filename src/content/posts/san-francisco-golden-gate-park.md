@@ -1,11 +1,6 @@
 ---
 title: 'Golden Gate Park: San Francisco Travel Guide (4.8★)'
-description: >-
-  Golden Gate Park in San Francisco is a 1,017-acre stretch running from the
-  Haight straight to the Pacific, and it's big enough that "best time" depends
-  on what you're chasing: weekday mornings for quiet trails, Sunday for the
-  car-free JFK Drive scene. 4.8★ (44,860 reviews) — what visitors say, hours,
-  and tips.
+description: 'Golden Gate Park in San Francisco is a 1,017-acre stretch running from the Haight straight to the Pacific, and it''s big enough that "best time" depends on what you''re chasing: weekday mornings for quiet trails, Sunday for the car-free JFK Drive scene. 4.8★ (44,860 reviews). What visitors say, hours, and tips.'
 country: United States
 region: San Francisco
 category: attraction

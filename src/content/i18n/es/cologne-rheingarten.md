@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cologne-rheingarten
-srcHash: '030c0177c57e'
+srcHash: 'fd03a3459759'
 title: 'Rheingarten: guía de viaje de Colonia (4.5★)'
 description: 'El Rheingarten es una franja de parque junto al río, en el Rheinpromenade del casco antiguo de Colonia (Altstadt), que se extiende a orillas del Rin entre el puente Hohenzollern y el barrio situado bajo Groß St. 4.5★ (8,242 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: A orillas del Rin, en el Rheinpromenade del casco antiguo de Colonia (Altstadt), el Rheingarten es una franja de parque que va desde el puente Hohenzollern hasta el barrio antiguo que se extiende a los pies de Groß St. Martin. Está abierto las 24 horas y pasear por él es gratis. Los momentos más tranquilos son de 7am a 10am entre semana y de 7am a 9am los fines de semana. Si quiere encontrar sitio en el césped, procure no llegar un fin de semana entre las 11am y las 11pm.

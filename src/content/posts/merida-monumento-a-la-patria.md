@@ -1,10 +1,6 @@
 ---
 title: 'Monumento a La Patria: Merida Travel Guide (4.8★)'
-description: >-
-  Monumento a La Patria stands in a traffic circle on Paseo de Montejo in
-  Mérida's Centro, a carved stone homage to Mexican history by Colombian
-  sculptor Rómulo Rozo. 4.8★ (12,997 reviews) — what visitors say, hours, and
-  tips.
+description: Monumento a La Patria stands in a traffic circle on Paseo de Montejo in Mérida's Centro, a carved stone homage to Mexican history by Colombian sculptor Rómulo Rozo. 4.8★ (12,997 reviews). What visitors say, hours, and tips.
 country: Mexico
 region: Merida
 category: attraction

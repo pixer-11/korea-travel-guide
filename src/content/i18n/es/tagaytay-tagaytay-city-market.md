@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tagaytay-tagaytay-city-market
-srcHash: 'ecf3501af133'
+srcHash: '61b31c04dca1'
 title: 'Mercado Público de Tagaytay: Guía de viaje (4.3★)'
 description: 'El Mercado Público de Tagaytay (Tagaytay City Market) es el palengke municipal ubicado en Santa Rosa–Tagaytay Road, en la ciudad de Tagaytay, Cavite, abierto todos los días de 5:00 a 20:00. 4.3★ (1,632 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Mercado Público de Tagaytay es el palengke municipal de la ciudad, situado en Santa Rosa–Tagaytay Road, en Tagaytay, Cavite, y abre todos los días de 5:00 a 20:00. El momento más tranquilo para visitarlo es entre las 7:00 y las 8:00, tanto entre semana como los fines de semana. Los fines de semana se mantiene concurrido de 8:00 a 19:00, así que conviene llegar temprano para conseguir buenos productos frescos, pescado del lago Taal y pasalubong.

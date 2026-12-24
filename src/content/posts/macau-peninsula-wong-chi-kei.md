@@ -1,6 +1,6 @@
 ---
 title: "Wong Chi Kei: Where to Eat in Macau Peninsula (4.1★)"
-description: "Wong Chi Kei on Rua de Cinco de Outubro is a budget-friendly Cantonese noodle shop on Macau Peninsula. 4.1★ (285 reviews) — what visitors say, hours, and tips."
+description: Wong Chi Kei on Rua de Cinco de Outubro is a budget-friendly Cantonese noodle shop on Macau Peninsula. 4.1★ (285 reviews). What visitors say, hours, and tips.
 country: "Macau"
 region: "Macau Peninsula"
 category: "restaurant"

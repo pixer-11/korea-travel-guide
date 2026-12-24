@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: boston-brattle-book-shop
-srcHash: '17928d752c90'
+srcHash: 'db1e8af8bf78'
 title: 'Brattle Book Shop: guía de viaje de Boston (4.7★)'
 description: En el número 9 de West St, en pleno Downtown Crossing de Boston, la Brattle Book Shop reúne en tres plantas libros usados y ejemplares raros, a pocos minutos a pie de las estaciones de metro Downtown Crossing y Park Street. Con una valoración de 4.7★ (1,598 reseñas), aquí encontrará qué opinan los visitantes, los horarios y algunos consejos.
 quickAnswer: En el número 9 de West St, en el barrio de Downtown Crossing, la Brattle Book Shop ocupa tres plantas dedicadas al libro usado y raro. Se llega en pocos minutos a pie desde las estaciones de metro (el «T») Downtown Crossing y Park Street. Actualmente abre de lunes a sábado de 9am a 5:30pm y cierra los domingos. Como los sábados suele haber mucha gente desde media mañana hasta bien entrada la tarde, conviene ir entre semana o llegar el sábado a las 9am para recorrer las estanterías con más calma.

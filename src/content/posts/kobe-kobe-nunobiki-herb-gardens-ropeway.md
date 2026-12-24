@@ -1,9 +1,6 @@
 ---
 title: 'Kobe Nunobiki Herb Gardens & Ropeway: Travel Guide (4.5★)'
-description: >-
-  Kobe Nunobiki Herb Gardens & Ropeway sits on the slopes of Mt. Rokko above
-  Shin-Kobe Station, reached by a ropeway gondola that climbs in about ten
-  minutes. 4.5★ (7,566 reviews) — what visitors say, hours, and tips.
+description: Kobe Nunobiki Herb Gardens & Ropeway sits on the slopes of Mt. Rokko above Shin-Kobe Station, reached by a ropeway gondola that climbs in about ten minutes. 4.5★ (7,566 reviews). What visitors say, hours, and tips.
 country: Japan
 region: Kobe
 category: attraction

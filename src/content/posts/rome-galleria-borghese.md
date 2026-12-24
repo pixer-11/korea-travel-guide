@@ -1,10 +1,6 @@
 ---
 title: 'Galleria Borghese: Rome Travel Guide (4.6★)'
-description: >-
-  Galleria Borghese, in the Villa Borghese park in Rome, is a timed-entry
-  museum: every visit runs on a two-hour slot and booking ahead is not optional,
-  since walk-up tickets almost never exist. 4.6★ (30,936 reviews) — what
-  visitors say, hours, and tips.
+description: 'Galleria Borghese, in the Villa Borghese park in Rome, is a timed-entry museum: every visit runs on a two-hour slot and booking ahead is not optional, since walk-up tickets almost never exist. 4.6★ (30,936 reviews). What visitors say, hours, and tips.'
 country: Italy
 region: Rome
 category: attraction

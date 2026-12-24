@@ -1,10 +1,6 @@
 ---
 title: 'The Citadelle of Québec: Quebec City Travel Guide (4.6★)'
-description: >-
-  The Citadelle of Québec is the star-shaped, still-active military fort on Cap
-  Diamant, the highest point of Old Québec in Quebec City, and you see its
-  interior on a guided tour. 4.6★ (9,802 reviews) — what visitors say, hours,
-  and tips.
+description: The Citadelle of Québec is the star-shaped, still-active military fort on Cap Diamant, the highest point of Old Québec in Quebec City, and you see its interior on a guided tour. 4.6★ (9,802 reviews). What visitors say, hours, and tips.
 country: Canada
 region: Quebec City
 category: hidden-gem

@@ -41,28 +41,15 @@ quickAnswer: >-
   than a destination in itself.
 faq:
   - q: How do I get to Chiba Park from Tokyo?
-    a: >-
-      Take the JR Sobu Rapid Line from Tokyo Station to Chiba Station (about 40
-      minutes), then walk 15-20 minutes or hop on a local bus or the Chiba
-      Monorail to the Chiba Koen stop.
+    a: Take the JR Sobu Rapid Line from Tokyo Station to Chiba Station (about 40 minutes), then walk 15-20 minutes or hop on a local bus or the Chiba Monorail to the Chiba Koen stop.
   - q: Is there an entrance fee?
-    a: >-
-      No, the park itself is free to enter. Optional extras like rowboat or
-      pedal-boat rentals are paid on the spot, usually in cash.
+    a: No, the park itself is free to enter. Optional extras like rowboat or pedal-boat rentals are paid on the spot, usually in cash.
   - q: When is the best time to visit?
-    a: >-
-      Late March to early April for cherry blossoms, and July-August for the
-      lotus pond — visit before 9am in summer to catch the lotus flowers fully
-      open before they close for the day.
+    a: Late March to early April for cherry blossoms, and July-August for the lotus pond. Visit before 9am in summer to catch the lotus flowers fully open before they close for the day.
   - q: How long should I spend there?
-    a: >-
-      An hour or two covers a relaxed walk around the pond and grounds; add
-      extra time if you rent a boat or plan to visit the nearby Chiba Zoological
-      Park or Chiba Shrine.
+    a: An hour or two covers a relaxed walk around the pond and grounds; add extra time if you rent a boat or plan to visit the nearby Chiba Zoological Park or Chiba Shrine.
   - q: What's nearby if I want to make a day of it?
-    a: >-
-      Chiba Shrine is just outside the park, and Chiba Zoological Park is a
-      short trip away, making them easy to combine with a park visit.
+    a: Chiba Shrine is just outside the park, and Chiba Zoological Park is a short trip away, making them easy to combine with a park visit.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-01'

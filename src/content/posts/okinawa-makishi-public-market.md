@@ -1,9 +1,6 @@
 ---
 title: 'Makishi Public Market: Okinawa Travel Guide (4.1★)'
-description: >-
-  Makishi Public Market sits in Naha's Matsuo district, one block off Kokusai
-  Street, open daily 8am to 10pm. 4.1★ (3,241 reviews) — what visitors say,
-  hours, and tips.
+description: Makishi Public Market sits in Naha's Matsuo district, one block off Kokusai Street, open daily 8am to 10pm. 4.1★ (3,241 reviews). What visitors say, hours, and tips.
 country: Japan
 region: Okinawa
 category: hidden-gem

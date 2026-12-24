@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: milan-la-latteria
-srcHash: 'e1ce315935dc'
+srcHash: 'a29633c8e2bf'
 title: 'La Latteria: guía de viaje de Milán'
-description: La Latteria, en Milán (Italia), es uno de los locales de moda de la ciudad. Le contamos qué es, dónde se encuentra y cómo visitarlo.
+description: La Latteria es una diminuta trattoria de pasta de Milán que no admite reservas.
 quickAnswer: 'La Latteria es una diminuta trattoria de pasta de Milán que no admite reservas. Sus dueños de siempre, Maria y Arturo, se vieron obligados a cerrarla en 2023, y en 2025 Vittoria Loro Piana la salvó del cierre definitivo. No tiene página web, ni redes sociales, ni teléfono para reservar: se presenta usted allí, espera su turno y se acomoda como puede en alguna de sus contadas mesas. Si quiere tener alguna posibilidad de sentarse sin esperar demasiado, vaya temprano y entre semana.'
 faq:
   - q: ¿Hace falta reservar en La Latteria?

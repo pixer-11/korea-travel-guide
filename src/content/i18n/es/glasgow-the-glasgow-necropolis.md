@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: glasgow-the-glasgow-necropolis
-srcHash: 'fd71de08547f'
+srcHash: '8052599aa9d3'
 title: 'Necrópolis de Glasgow: guía de viaje (4.7★)'
 description: En Castle Street, justo al este de la catedral de Glasgow y en pleno East End histórico, se alza la Necrópolis de Glasgow, un cementerio victoriano sobre una colina al que se llega cruzando el Puente de los Suspiros desde la plaza de la Catedral. Con 4.7★ (1,330 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
 quickAnswer: 'En Castle Street, justo al este de la catedral de Glasgow y en pleno East End histórico, se alza la Necrópolis de Glasgow, un cementerio victoriano sobre una colina. Se accede a ella cruzando el Puente de los Suspiros (Bridge of Sighs) desde la plaza de la Catedral (Cathedral Square). Calcule entre 1–2 horas de visita y lleve calzado con buen agarre, porque los senderos son empinados. Lo ideal es ir por la mañana: según Google, abre de 7am–4:30pm, pero el horario del cementerio puede variar a lo largo del año, así que conviene confirmarlo si piensa ir por la tarde.'

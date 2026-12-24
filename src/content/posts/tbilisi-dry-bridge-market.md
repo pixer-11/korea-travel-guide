@@ -1,6 +1,6 @@
 ---
 title: "Dry Bridge Market: Tbilisi Travel Guide (4.4★)"
-description: "Dry Bridge Market is Tbilisi's open-air flea market, laid out on and around the Dry Bridge (Mshrali Khidi) and in Dedaena Park, a short walk from Liberty Square. 4.4★ (10,424 reviews) — what visitors say, hours, and tips."
+description: Dry Bridge Market is Tbilisi's open-air flea market, laid out on and around the Dry Bridge (Mshrali Khidi) and in Dedaena Park, a short walk from Liberty Square. 4.4★ (10,424 reviews). What visitors say, hours, and tips.
 country: "Georgia"
 region: "Tbilisi"
 category: "hidden-gem"

@@ -1,6 +1,6 @@
 ---
 title: "Little India Arcade: Travel Guide (4.3★)"
-description: "Little India Arcade is a covered market of small shops on Serangoon Road in Little India, Singapore, open daily from 9am to 10pm. 4.3★ (2,308 reviews) — what visitors say, hours, and tips."
+description: Little India Arcade is a covered market of small shops on Serangoon Road in Little India, Singapore, open daily from 9am to 10pm. 4.3★ (2,308 reviews). What visitors say, hours, and tips.
 country: "Singapore"
 region: "Little India"
 category: "hidden-gem"

@@ -71,30 +71,15 @@ quickAnswer: >-
   Soetomo/Darmo area's colonial-era streets.
 faq:
   - q: How do I get to Blue Doors Surabaya without a car?
-    a: >-
-      Use Gojek or Grab (Indonesia's main ride-hailing apps) to Jl. Imam Bonjol
-      No. 21 in Tegalsari — it's a well-known street, so drivers recognize it
-      easily. A metered taxi works just as well.
+    a: Use Gojek or Grab (Indonesia's main ride-hailing apps) to Jl. Imam Bonjol No. 21 in Tegalsari — it's a well-known street, so drivers recognize it easily. A metered taxi works just as well.
   - q: How much does it cost and how do I pay?
-    a: >-
-      Prices aren't published here since menus change, but expect standard
-      specialty-café pricing for Surabaya. Cash, cards, and QRIS mobile payment
-      are all typically accepted; confirm current prices on the menu when you
-      arrive.
+    a: Prices aren't published here since menus change, but expect standard specialty-café pricing for Surabaya. Cash, cards, and QRIS mobile payment are all typically accepted; confirm current prices on the menu when you arrive.
   - q: What's the best time to visit to avoid crowds?
-    a: >-
-      Weekday mornings shortly after opening, or the mid-afternoon lull, are
-      quietest. Weekend afternoons and evenings draw the biggest crowds for
-      photos and brunch.
+    a: Weekday mornings shortly after opening, or the mid-afternoon lull, are quietest. Weekend afternoons and evenings draw the biggest crowds for photos and brunch.
   - q: How long should I plan to stay?
-    a: >-
-      About 60–90 minutes for coffee and photos, or up to two hours if you're
-      having brunch or working from a table.
+    a: About 60–90 minutes for coffee and photos, or up to two hours if you're having brunch or working from a table.
   - q: Is Blue Doors good for photos?
-    a: >-
-      Yes — its blue-shuttered white facade and plant-filled courtyard are the
-      main draw, with a 4.7 rating from nearly 1,200 reviewers reflecting its
-      popularity as a photogenic café.
+    a: Yes, its blue-shuttered white facade and plant-filled courtyard are the main draw, with a 4.7 rating from nearly 1,200 reviewers reflecting its popularity as a photogenic café.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-18'

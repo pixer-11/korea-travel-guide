@@ -1,9 +1,6 @@
 ---
 title: 'Panthéon: Paris Travel Guide (4.6★)'
-description: >-
-  The Panthéon sits at the top of the Latin Quarter on Place du Panthéon in
-  Paris's 5th arrondissement. 4.6★ (70,497 reviews) — what visitors say, hours,
-  and tips.
+description: The Panthéon sits at the top of the Latin Quarter on Place du Panthéon in Paris's 5th arrondissement. 4.6★ (70,497 reviews). What visitors say, hours, and tips.
 country: France
 region: Paris
 category: hidden-gem

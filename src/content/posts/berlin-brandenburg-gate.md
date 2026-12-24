@@ -1,8 +1,6 @@
 ---
 title: 'Brandenburg Gate: Berlin Travel Guide (4.7★)'
-description: >-
-  The Brandenburg Gate stands on Pariser Platz in Berlin's Mitte district. 4.7★
-  (190,364 reviews) — what visitors say, hours, and tips.
+description: The Brandenburg Gate stands on Pariser Platz in Berlin's Mitte district. 4.7★ (190,364 reviews). What visitors say, hours, and tips.
 country: Germany
 region: Berlin
 category: attraction

@@ -54,28 +54,15 @@ quickAnswer: >-
   morning.
 faq:
   - q: How much does it cost to visit Hadrian's Gate?
-    a: >-
-      It's free and always accessible — the gate is an open street arch, not a
-      ticketed monument, so you simply walk through it.
+    a: It's free and always accessible. The gate is an open street arch, not a ticketed monument, so you simply walk through it.
   - q: How long should I spend there?
-    a: >-
-      15–20 minutes to see the gate and towers properly, though most visitors
-      continue straight on into Kaleiçi's old-town lanes, turning it into a
-      longer walk.
+    a: 15–20 minutes to see the gate and towers properly, though most visitors continue straight on into Kaleiçi's old-town lanes, turning it into a longer walk.
   - q: When is the quietest time to visit?
-    a: >-
-      Early morning right after sunrise or after sunset is calmest; tour groups
-      and coach parties fill the gate from mid-morning through late afternoon,
-      so try to avoid that window.
+    a: Early morning right after sunrise or after sunset is calmest; tour groups and coach parties fill the gate from mid-morning through late afternoon, so try to avoid that window.
   - q: How do I get there from central Antalya?
-    a: >-
-      Take the Antray tram to the Kalekapısı stop, which lets out right at the
-      arches, or walk along Atatürk Caddesi from the marina or Konyaaltı area.
+    a: Take the Antray tram to the Kalekapısı stop, which lets out right at the arches, or walk along Atatürk Caddesi from the marina or Konyaaltı area.
   - q: What else is nearby?
-    a: >-
-      Kaleiçi's old harbor, Hıdırlık Tower, the clock tower (Saat Kulesi), and
-      the Antalya Archaeological Museum are all within easy reach on foot or a
-      short tram ride.
+    a: Kaleiçi's old harbor, Hıdırlık Tower, the clock tower (Saat Kulesi), and the Antalya Archaeological Museum are all within easy reach on foot or a short tram ride.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-23'

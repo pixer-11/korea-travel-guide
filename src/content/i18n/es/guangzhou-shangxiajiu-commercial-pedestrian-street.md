@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: guangzhou-shangxiajiu-commercial-pedestrian-street
-srcHash: '0183a7c52bad'
+srcHash: '268d33c758c6'
 title: 'Calle peatonal comercial de Shangxiajiu: guía de viaje de Cantón'
 description: 'En el antiguo distrito de Liwan, en Cantón, la calle peatonal de Shangxiajiu reúne edificios porticados de tipo qilou, tiendas de ropa, centros comerciales, restaurantes cantoneses y casas de té tradicionales, todo ello sin coches. 4.3★ (709 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En pleno casco antiguo de Cantón, dentro del distrito de Liwan, la calle de Shangxiajiu es una vía comercial cerrada al tráfico. A lo largo de sus soportales qilou se suceden tiendas de ropa, centros comerciales, restaurantes cantoneses y casas de té tradicionales. Para llegar, tome la línea 1 del metro hasta la estación Changshou Lu y camine unos minutos hacia el sur. Conviene reservarle entre dos y tres horas y, a ser posible, combinar la visita con la isla de Shamian o con los callejones de Xiguan que rodean la calle Enning (Enning Road).

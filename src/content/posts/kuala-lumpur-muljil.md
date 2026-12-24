@@ -17,11 +17,11 @@ tags:
 quickAnswer: MULJIL is a new Korean coastal-cuisine restaurant at The Five in Damansara Heights, Kuala Lumpur, born from a collaboration between Maljiro and Taan Korean Steakhouse. It's worth a visit if you want Korean food beyond barbecue and fried chicken — think seafood- and coastal-region-inspired dishes in a design-forward setting. Book ahead, as it's a newly-opened, buzzy concept, and confirm current hours before heading over.
 faq:
   - q: Where exactly is MULJIL located?
-    a: It's inside The Five, a dining building in Damansara Heights, Kuala Lumpur — a car or e-hail ride is the easiest way to reach it, as the area isn't directly served by LRT/MRT.
+    a: It's inside The Five, a dining building in Damansara Heights, Kuala Lumpur. A car or e-hail ride is the easiest way to reach it, as the area isn't directly served by LRT/MRT.
   - q: What kind of food does MULJIL serve?
     a: It focuses on Korean coastal and seafood-driven cuisine, moving away from the typical Korean barbecue or fried chicken format found elsewhere in KL.
   - q: Do I need a reservation?
-    a: As a newly-opened, buzzed-about concept, booking ahead is recommended — check the restaurant's social media or a reservation platform for availability.
+    a: As a newly-opened, buzzed-about concept, booking ahead is recommended. Check the restaurant's social media or a reservation platform for availability.
   - q: How much does a meal cost?
     a: Specific prices weren't confirmed at the time of writing; since it's a new opening, it's best to check current menu pricing directly with the restaurant before visiting.
   - q: What's a good way to combine this with other plans?

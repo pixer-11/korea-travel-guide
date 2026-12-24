@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: yellowknife-down-to-earth-gallery
-srcHash: 'b292ec15289e'
+srcHash: '4c9e25beaa22'
 title: 耶洛奈夫 Down to Earth Gallery 游玩指南（4.6★）
 description: Down to Earth Gallery 是耶洛奈夫（Yellowknife）老城里的一家小型艺廊，地址为 5007 Bryson Drive。从市中心沿富兰克林大道（Franklin Avenue）下坡步行或开车，很快就能到。评分 4.6★（190 条评价），本文汇总游客评价、开放时间和参观建议。
 quickAnswer: Down to Earth Gallery 是一家小型艺廊，位于耶洛奈夫老城 5007 Bryson Drive。从市中心沿富兰克林大道（Franklin Avenue）一路下坡，步行或开车都不远。目前的开放时间为：工作日中午12点–下午5点，周六上午11点–下午5点，周日中午12点–下午4点。建议下午前往，顺便去附近的丛林飞行员纪念碑（Pilot's Monument）和老城湖滨走走。

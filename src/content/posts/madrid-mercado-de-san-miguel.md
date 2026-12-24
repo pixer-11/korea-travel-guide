@@ -1,9 +1,6 @@
 ---
 title: 'Mercado de San Miguel: Madrid Travel Guide (4.4★)'
-description: >-
-  Mercado de San Miguel sits on Plaza de San Miguel in Madrid's Centro district,
-  a two-minute walk from Plaza Mayor. 4.4★ (164,644 reviews) — what visitors
-  say, hours, and tips.
+description: Mercado de San Miguel sits on Plaza de San Miguel in Madrid's Centro district, a two-minute walk from Plaza Mayor. 4.4★ (164,644 reviews). What visitors say, hours, and tips.
 country: Spain
 region: Madrid
 category: hidden-gem

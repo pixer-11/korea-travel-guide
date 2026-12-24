@@ -1,9 +1,6 @@
 ---
 title: 'Queen Victoria Market: Melbourne Travel Guide (4.5★)'
-description: >-
-  Queen Victoria Market sits on Queen St at the northern edge of Melbourne's
-  CBD, inside the Free Tram Zone. 4.5★ (61,035 reviews) — what visitors say,
-  hours, and tips.
+description: Queen Victoria Market sits on Queen St at the northern edge of Melbourne's CBD, inside the Free Tram Zone. 4.5★ (61,035 reviews). What visitors say, hours, and tips.
 country: Australia
 region: Melbourne
 category: hidden-gem

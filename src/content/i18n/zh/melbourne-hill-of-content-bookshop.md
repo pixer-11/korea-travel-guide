@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: melbourne-hill-of-content-bookshop
-srcHash: '2920ec42429f'
+srcHash: 'b2f0a0c8c4c8'
 title: Hill of Content书店：墨尔本旅行指南（4.8★）
 description: Hill of Content书店位于墨尔本中央商务区东端一处清静的街角，地址为Shop 1/32 Bourke St，是一家老派综合书店，从议会站（Parliament Station）和公主剧院（Princess Theatre）步行过去都很近。评分4.8★（415条评价），本文汇总了游客评价、营业时间和实用贴士。
 quickAnswer: Hill of Content书店位于墨尔本中央商务区东端一处清静的街角，地址为Shop 1/32 Bourke St，是一家老派综合书店，从议会站（Parliament Station）和公主剧院（Princess Theatre）步行过去都很近。各类图书一应俱全，店员对书如数家珍，这正是值得专程一去的理由。目前周四至周六营业到晚上8点，看演出或吃晚饭之前不妨先来逛逛。

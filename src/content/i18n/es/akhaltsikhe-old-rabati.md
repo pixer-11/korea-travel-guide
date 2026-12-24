@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: akhaltsikhe-old-rabati
-srcHash: '6b0849dccc74'
+srcHash: '83fbbb0287ec'
 title: 'Old Rabati: guía de viaje de Ajaltsije (4.7★)'
 description: Old Rabati es un restaurante situado en Tsikhisdziri 6, en el barrio de Rabati de Ajaltsije (Akhaltsikhe), en la calle que bordea el pie de la fortaleza de Rabati. Con 4.7★ (636 reseñas), le contamos qué opinan los visitantes, el horario y algunos consejos.
 quickAnswer: En el barrio de Rabati de Ajaltsije (Akhaltsikhe), en Tsikhisdziri 6, se encuentra el restaurante Old Rabati, en plena calle que recorre el pie de la fortaleza de Rabati. Actualmente abre todos los días de 8am a medianoche, de modo que puede comer allí antes o después de visitar el castillo. Lo ideal es combinarlo con un paseo por la fortaleza. Para conocer los platos disponibles y los precios vigentes, consulte la carta en el propio local.

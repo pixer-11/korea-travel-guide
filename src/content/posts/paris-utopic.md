@@ -1,6 +1,6 @@
 ---
 title: 'Utopic: Paris Travel Guide'
-description: 'Utopic in Paris, France — a new/trending spot: what it is, where it is, and how to visit.'
+description: Utopic is the new cocktail bar from chef Anne-Sophie Pic, tucked inside the Fondation Cartier building in Paris, and it's the place to go right now if you want a preview of her long-awaited return to the city before her full restaurant opens in the same address.
 country: France
 region: Paris
 category: trendy

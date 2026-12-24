@@ -1,6 +1,6 @@
 ---
 title: "Palacio de Viana: Cordoba Travel Guide (4.5★)"
-description: "Palacio de Viana is a Renaissance palace on Plaza de Don Gome in Córdoba's Santa Marina area, north of the Mezquita, and it is known for its twelve courtyards and a formal garden. 4.5★ (15,203 reviews) — what visitors say, hours, and tips."
+description: Palacio de Viana is a Renaissance palace on Plaza de Don Gome in Córdoba's Santa Marina area, north of the Mezquita, and it is known for its twelve courtyards and a formal garden. 4.5★ (15,203 reviews). What visitors say, hours, and tips.
 country: "Spain"
 region: "Cordoba"
 category: "attraction"

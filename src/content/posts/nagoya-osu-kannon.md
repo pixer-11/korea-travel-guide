@@ -1,9 +1,6 @@
 ---
 title: 'Osu Kannon: Nagoya Travel Guide (4.2★)'
-description: >-
-  Osu Kannon is a rebuilt 14th-century Buddhist temple in the Osu neighborhood
-  of Naka Ward, Nagoya, right at the edge of the Osu Shopping District arcade.
-  4.2★ (12,507 reviews) — what visitors say, hours, and tips.
+description: Osu Kannon is a rebuilt 14th-century Buddhist temple in the Osu neighborhood of Naka Ward, Nagoya, right at the edge of the Osu Shopping District arcade. 4.2★ (12,507 reviews). What visitors say, hours, and tips.
 country: Japan
 region: Nagoya
 category: attraction

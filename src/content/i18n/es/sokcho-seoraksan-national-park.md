@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: sokcho-seoraksan-national-park
-srcHash: '1de788381346'
+srcHash: '54020f723592'
 title: 'Parque Nacional de Seoraksan: Guía de Viaje de Sokcho (4,5★)'
 description: 'El Parque Nacional de Seoraksan, en Sokcho, es la tercera cadena montañosa más alta de Corea, célebre por sus picos de granito, sus cascadas y su follaje otoñal, que alcanza su esplendor a mediados y finales de octubre. 4,5★ (1.295 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: El Parque Nacional de Seoraksan, en Sokcho, es la tercera cadena montañosa más alta de Corea, célebre por sus picos de granito, sus cascadas y su follaje otoñal, que alcanza su esplendor a mediados y finales de octubre. Las puertas abren de 9:00 a 18:00 todos los días; el teleférico hasta la Fortaleza de Gwongeumseong es la forma más sencilla de contemplar los riscos de granito sin hacer una caminata completa. Conviene llegar un día de semana por la mañana si se quiere disfrutar de los senderos sin las multitudes de los autobuses turísticos.

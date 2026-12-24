@@ -1,10 +1,6 @@
 ---
 title: 'Place Royale: Nantes Travel Guide (4.6★)'
-description: >-
-  Place Royale is a pedestrian square in central Nantes, a short walk from the
-  Bouffay district and Passage Pommeraye, built around a stone fountain that
-  personifies the Loire and its tributaries. 4.6★ (2,753 reviews) — what
-  visitors say, hours, and tips.
+description: Place Royale is a pedestrian square in central Nantes, a short walk from the Bouffay district and Passage Pommeraye, built around a stone fountain that personifies the Loire and its tributaries. 4.6★ (2,753 reviews). What visitors say, hours, and tips.
 country: France
 region: Nantes
 category: attraction

@@ -1,9 +1,6 @@
 ---
 title: 'Porta dei Vacca: Genoa Travel Guide (4.3★)'
-description: >-
-  Porta dei Vacca is a 12th-century city gate at the western end of Via del
-  Campo in Genoa's old town, a short walk from Porto Antico and Genova Principe
-  station. 4.3★ (281 reviews) — what visitors say, hours, and tips.
+description: Porta dei Vacca is a 12th-century city gate at the western end of Via del Campo in Genoa's old town, a short walk from Porto Antico and Genova Principe station. 4.3★ (281 reviews). What visitors say, hours, and tips.
 country: Italy
 region: Genoa
 category: hidden-gem

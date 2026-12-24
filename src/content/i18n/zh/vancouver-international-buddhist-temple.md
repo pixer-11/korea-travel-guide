@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: vancouver-international-buddhist-temple
-srcHash: 'f4c455a828f4'
+srcHash: '37152f9720f1'
 title: 温哥华国际佛教观音寺旅行指南（4.7★）
 description: 国际佛教观音寺位于列治文 9160 Steveston Highway，从温哥华市中心向南开车约半小时即到。4.7★（1,694 条评价），本文汇总游客评价、开放时间和参观建议。
 quickAnswer: 国际佛教观音寺（International Buddhist Temple）位于列治文（Richmond）9160 Steveston Highway，从温哥华市中心向南开车约半小时即到。寺院是中国宫殿式建筑，中间有一座庭院花园，参观一趟需要60–90分钟。目前开放时间为上午9点至下午5点。工作日上午9点到10点、下午4点到5点游客最少；周末从上午10点到下午5点人都很多。

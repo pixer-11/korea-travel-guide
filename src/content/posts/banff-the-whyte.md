@@ -1,6 +1,6 @@
 ---
 title: "The Whyte: Banff Travel Guide (4.4★)"
-description: "The Whyte, the Whyte Museum of the Canadian Rockies at 111 Bear St in downtown Banff, pairs mountain landscape painting and Rockies heritage exhibits with preserved early Banff homes and cabins, one block off Banff Avenue. 4.4★ (605 reviews) — what visitors say, hours, and tips."
+description: The Whyte, the Whyte Museum of the Canadian Rockies at 111 Bear St in downtown Banff, pairs mountain landscape painting and Rockies heritage exhibits with preserved early Banff homes and cabins, one block off Banff Avenue. 4.4★ (605 reviews). What visitors say, hours, and tips.
 country: "Canada"
 region: "Banff"
 category: "attraction"

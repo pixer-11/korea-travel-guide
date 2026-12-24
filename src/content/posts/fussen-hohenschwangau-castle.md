@@ -1,8 +1,6 @@
 ---
 title: 'Hohenschwangau Castle: Füssen Travel Guide (4.6★)'
-description: >-
-  Hohenschwangau Castle sits in the village of Hohenschwangau, about 4 km from
-  Füssen. 4.6★ (38,482 reviews) — what visitors say, hours, and tips.
+description: Hohenschwangau Castle sits in the village of Hohenschwangau, about 4 km from Füssen. 4.6★ (38,482 reviews). What visitors say, hours, and tips.
 country: Germany
 region: Füssen
 category: attraction

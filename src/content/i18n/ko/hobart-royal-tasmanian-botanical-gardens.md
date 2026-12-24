@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: hobart-royal-tasmanian-botanical-gardens
-srcHash: 'ffb347db834b'
+srcHash: '3a6a3a329624'
 title: '로열 태즈메이니아 식물원: 호바트 여행 가이드'
 description: 로열 태즈메이니아 식물원은 호바트 시내 중심가에서 약 2km 떨어진 퀸스 도메인의 로어 도메인 로드에 있으며, 매일 오전 8시부터 오후 5시까지 문을 엽니다. 평점 4.7★(리뷰 7,810개)를 받은 이곳의 방문객 후기와 운영 시간, 여행 팁을 정리했습니다.
 quickAnswer: 로열 태즈메이니아 식물원(Royal Tasmanian Botanical Gardens)은 호바트 퀸스 도메인(Queens Domain)에 자리하고 있습니다. 시내 중심가에서 약 2km 떨어진 로어 도메인 로드(Lower Domain Road)에 있으며, 매일 오전 8시부터 오후 5시까지 운영합니다. 평일은 대체로 더 한산한 편입니다. 주말에는 오전 8시~10시가 가장 조용하고, 오전 11시~오후 4시가 가장 붐빕니다.

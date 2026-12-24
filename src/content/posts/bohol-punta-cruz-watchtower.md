@@ -1,6 +1,6 @@
 ---
 title: "Punta Cruz Watchtower: Bohol Travel Guide (4.4★)"
-description: "Punta Cruz Watchtower is a triangular coral-stone tower from 1796, on the point at Maribojoc, Bohol, about a 30–40 minute drive up the west coast from Tagbilaran City. 4.4★ (241 reviews) — what visitors say, hours, and tips."
+description: Punta Cruz Watchtower is a triangular coral-stone tower from 1796, on the point at Maribojoc, Bohol, about a 30–40 minute drive up the west coast from Tagbilaran City. 4.4★ (241 reviews). What visitors say, hours, and tips.
 country: "Philippines"
 region: "Bohol"
 category: "hidden-gem"

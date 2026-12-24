@@ -1,6 +1,6 @@
 ---
 title: 'ARUÉ: Where to Eat in Jakarta'
-description: 'ARUÉ in Jakarta, Indonesia — a new/trending spot: what it is, where it is, and how to visit.'
+description: ARUÉ is a newly opened restaurant in Blok M, South Jakarta, near The Trunojoyo, that's become one of the city's buzziest 2026 hangout spots for coffee, catching up, or a comforting bowl of Thai beef noodle.
 country: Indonesia
 region: Jakarta
 category: restaurant
@@ -18,7 +18,7 @@ faq:
   - q: What's the signature dish?
     a: The Thai beef noodle is the dish most regulars order first, part of ARUÉ's broader comforting, Indonesian-inspired menu.
   - q: Do I need a reservation?
-    a: As a newly opened, buzzy spot, tables can fill up on weekend evenings — check with the restaurant directly for current reservation policy and hours before heading over.
+    a: As a newly opened, buzzy spot, tables can fill up on weekend evenings. Check with the restaurant directly for current reservation policy and hours before heading over.
   - q: When is the best time to visit for a quiet meal?
     a: Early evening on weekdays tends to be calmer, before the after-work and weekend crowds settle in for longer hangouts.
 aiGenerated: true

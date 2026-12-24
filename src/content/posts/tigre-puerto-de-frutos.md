@@ -1,6 +1,6 @@
 ---
 title: "Puerto de Frutos: Tigre Travel Guide (4.5★)"
-description: "Puerto de Frutos in Tigre is a large waterfront craft and home-goods market on the Río Luján at Sarmiento 160, about an hour north of Buenos Aires by the Mitre train. 4.5★ (104,554 reviews) — what visitors say, hours, and tips."
+description: Puerto de Frutos in Tigre is a large waterfront craft and home-goods market on the Río Luján at Sarmiento 160, about an hour north of Buenos Aires by the Mitre train. 4.5★ (104,554 reviews). What visitors say, hours, and tips.
 country: "Argentina"
 region: "Tigre"
 category: "attraction"

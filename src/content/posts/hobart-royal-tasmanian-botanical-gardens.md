@@ -1,9 +1,6 @@
 ---
 title: 'Royal Tasmanian Botanical Gardens: Hobart Travel Guide'
-description: >-
-  The Royal Tasmanian Botanical Gardens sits on the Queens Domain in Hobart, on
-  Lower Domain Road about 2 km from the CBD. It is open 8am to 5pm every day.
-  4.7★ (7,810 reviews) — what visitors say, hours, and tips.
+description: The Royal Tasmanian Botanical Gardens sits on the Queens Domain in Hobart, on Lower Domain Road about 2 km from the CBD. It is open 8am to 5pm every day. 4.7★ (7,810 reviews). What visitors say, hours, and tips.
 country: Australia
 region: Hobart
 category: attraction

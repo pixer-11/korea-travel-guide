@@ -46,30 +46,15 @@ quickAnswer: >-
   minutes to two hours, longer if you linger over the garden courtyard.
 faq:
   - q: Do I need to pay to enter Suzhou Museum?
-    a: >-
-      No, admission is free, but you need to reserve a timed-entry slot in
-      advance online (or at the gate if slots remain) and bring your passport
-      for ID verification.
+    a: No, admission is free, but you need to reserve a timed-entry slot in advance online (or at the gate if slots remain) and bring your passport for ID verification.
   - q: How do I get to Suzhou Museum by public transport?
-    a: >-
-      Take Metro Line 4 to Lindun Road Station and walk about 15–20 minutes
-      north into the old city, or take a short taxi ride directly to 204 Dongbei
-      Jie in Gusu District.
+    a: Take Metro Line 4 to Lindun Road Station and walk about 15–20 minutes north into the old city, or take a short taxi ride directly to 204 Dongbei Jie in Gusu District.
   - q: How much time should I budget?
-    a: >-
-      Plan on 90 minutes for a focused visit; allow closer to two hours if you
-      want to linger in the courtyard garden and read through the calligraphy
-      and ceramics galleries.
+    a: Plan on 90 minutes for a focused visit; allow closer to two hours if you want to linger in the courtyard garden and read through the calligraphy and ceramics galleries.
   - q: When is the best time to visit to avoid crowds?
-    a: >-
-      Go on a weekday morning as close to opening time as possible — crowds
-      build steadily by mid-morning and stay heavy through the afternoon,
-      especially on weekends and Chinese public holidays.
+    a: Go on a weekday morning as close to opening time as possible. Crowds build steadily by mid-morning and stay heavy through the afternoon, especially on weekends and Chinese public holidays.
   - q: What else is nearby?
-    a: >-
-      The Humble Administrator's Garden sits right next door, the Prince Zhong's
-      Mansion backs onto the museum, and Guanqian Street's shops and Pingjiang
-      Road's canal-side teahouses are both a short walk away.
+    a: The Humble Administrator's Garden sits right next door, the Prince Zhong's Mansion backs onto the museum, and Guanqian Street's shops and Pingjiang Road's canal-side teahouses are both a short walk away.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-20'

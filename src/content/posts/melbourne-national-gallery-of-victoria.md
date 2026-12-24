@@ -1,6 +1,6 @@
 ---
 title: 'National Gallery of Victoria: Melbourne Travel Guide (4.7★)'
-description: The National Gallery of Victoria is on St Kilda Road in Southbank, Melbourne, about a 10-minute walk south of Flinders Street Station over Princes Bridge. 4.7★ (26,308 reviews) — what visitors say, hours, and tips.
+description: The National Gallery of Victoria is on St Kilda Road in Southbank, Melbourne, about a 10-minute walk south of Flinders Street Station over Princes Bridge. 4.7★ (26,308 reviews). What visitors say, hours, and tips.
 country: Australia
 region: Melbourne
 category: attraction

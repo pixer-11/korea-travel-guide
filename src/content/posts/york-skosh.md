@@ -1,6 +1,6 @@
 ---
 title: "Skosh: Where to Eat in York (4.8★)"
-description: "Skosh is a small-plates restaurant at 98 Micklegate in York, a short walk inside the city walls from York railway station. 4.8★ (1,061 reviews) — what visitors say, hours, and tips."
+description: Skosh is a small-plates restaurant at 98 Micklegate in York, a short walk inside the city walls from York railway station. 4.8★ (1,061 reviews). What visitors say, hours, and tips.
 country: "United Kingdom"
 region: "York"
 category: "restaurant"

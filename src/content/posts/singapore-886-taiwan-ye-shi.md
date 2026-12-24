@@ -1,6 +1,6 @@
 ---
 title: '886 Taiwan Yè Shì: Where to Eat in Singapore'
-description: '886 Taiwan Yè Shì in Singapore, Singapore — a new/trending spot: what it is, where it is, and how to visit.'
+description: 886 Taiwan Yè Shì is a Taiwanese night-market-themed restaurant inside Changi Airport Terminal 3, built around a replica Shifen train cabin with sky lanterns and railway tracks, serving hand-pulled la mian and Taiwanese fried chicken.
 country: Singapore
 region: Singapore
 category: restaurant
@@ -14,7 +14,7 @@ faq:
   - q: Where exactly is 886 Taiwan Yè Shì located?
     a: Inside Changi Airport Terminal 3, accessible only to passengers departing or transiting through T3 (or those who can reach T3 via the free inter-terminal Skytrain and pass through security).
   - q: Do I need a boarding pass to eat there?
-    a: Yes — since it sits within the terminal's transit area, you'll need a valid boarding pass and to clear security/immigration as applicable for your flight.
+    a: Yes, since it sits within the terminal's transit area, you'll need a valid boarding pass and to clear security/immigration as applicable for your flight.
   - q: What should I order?
     a: The signature items are hand-pulled la mian noodles and Taiwanese-style fried chicken, both staples of Taipei's famous night markets like Shilin and Raohe.
   - q: How long should I plan to spend there?

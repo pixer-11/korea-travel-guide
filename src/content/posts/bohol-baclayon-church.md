@@ -1,9 +1,6 @@
 ---
 title: 'Baclayon Church: Bohol Travel Guide (4.4★)'
-description: >-
-  Baclayon Church, about 8km east of Tagbilaran, is one of the oldest stone
-  churches in the Philippines, built by Jesuits from coral blocks in the
-  1590s-1727 period. 4.4★ (2,801 reviews) — what visitors say, hours, and tips.
+description: Baclayon Church, about 8km east of Tagbilaran, is one of the oldest stone churches in the Philippines, built by Jesuits from coral blocks in the 1590s-1727 period. 4.4★ (2,801 reviews). What visitors say, hours, and tips.
 country: Philippines
 region: Bohol
 category: attraction
@@ -42,38 +39,18 @@ place:
 tags:
   - bohol
   - historic site
-quickAnswer: >-
-  Baclayon Church, about 8km east of Tagbilaran, is one of the oldest stone
-  churches in the Philippines, built by Jesuits from coral blocks in the
-  1590s-1727 period. Visit Wednesday to Saturday morning (8:30–11:30am) or
-  afternoon (1:30–4:30pm) — it's shut Sundays and Tuesdays, so plan around that.
-  Pair it with the Baclayon Church Museum next door for a fuller sense of the
-  relics and vestments inside.
+quickAnswer: Baclayon Church, about 8km east of Tagbilaran, is one of the oldest stone churches in the Philippines, built by Jesuits from coral blocks in the 1590s-1727 period. Visit Wednesday to Saturday morning (8:30–11:30am) or afternoon (1:30–4:30pm). It's shut Sundays and Tuesdays, so plan around that. Pair it with the Baclayon Church Museum next door for a fuller sense of the relics and vestments inside.
 faq:
   - q: How do I get to Baclayon Church from Tagbilaran?
-    a: >-
-      It's about 8km east of Tagbilaran City — roughly 15-20 minutes by
-      tricycle, habal-habal, or private car along the coastal road. Most Bohol
-      countryside tours include it as a stop.
+    a: It's about 8km east of Tagbilaran City, roughly 15-20 minutes by tricycle, habal-habal, or private car along the coastal road. Most Bohol countryside tours include it as a stop.
   - q: What are the opening hours?
-    a: >-
-      Wednesday through Saturday and Monday, it's open 8:30–11:30am and
-      1:30–4:30pm. It's closed all day Tuesday and Sunday, so avoid planning a
-      visit those days.
+    a: Wednesday through Saturday and Monday, it's open 8:30–11:30am and 1:30–4:30pm. It's closed all day Tuesday and Sunday, so avoid planning a visit those days.
   - q: Is there an entrance fee?
-    a: >-
-      The church itself is generally free to enter, but the adjoining museum
-      with religious relics usually charges a small separate admission — bring
-      cash in pesos.
+    a: The church itself is generally free to enter, but the adjoining museum with religious relics usually charges a small separate admission. Bring cash in pesos.
   - q: How much time should I set aside?
-    a: >-
-      Plan for about 45 minutes total: 15-20 minutes in the church itself and
-      20-30 minutes in the museum next door if it's open.
+    a: 'Plan for about 45 minutes total: 15-20 minutes in the church itself and 20-30 minutes in the museum next door if it''s open.'
   - q: What else can I combine this with nearby?
-    a: >-
-      The Blood Compact Shrine, Panglao Island's beaches, and the Loboc River
-      cruise are all a short drive away, making Baclayon Church an easy add-on
-      to a fuller Bohol countryside itinerary.
+    a: The Blood Compact Shrine, Panglao Island's beaches, and the Loboc River cruise are all a short drive away, making Baclayon Church an easy add-on to a fuller Bohol countryside itinerary.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-28'

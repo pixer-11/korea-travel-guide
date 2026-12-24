@@ -1,6 +1,6 @@
 ---
 title: "South Australian Museum: Adelaide Travel Guide (4.6★)"
-description: "The South Australian Museum sits on North Terrace in central Adelaide, beside the Art Gallery of South Australia and the State Library. 4.6★ (5,436 reviews) — what visitors say, hours, and tips."
+description: The South Australian Museum sits on North Terrace in central Adelaide, beside the Art Gallery of South Australia and the State Library. 4.6★ (5,436 reviews). What visitors say, hours, and tips.
 country: "Australia"
 region: "Adelaide"
 category: "attraction"

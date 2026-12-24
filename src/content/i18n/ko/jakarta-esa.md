@@ -1,9 +1,9 @@
 ---
 lang: ko
 slug: jakarta-esa
-srcHash: 'def04702fb8f'
+srcHash: 'f5bbf3ef8c18'
 title: '에사(Esa): 자카르타에서 꼭 가 볼 만한 레스토랑'
-description: 요즘 주목받는 인도네시아 자카르타의 신상 레스토랑 에사(Esa)를 소개합니다. 어떤 곳인지, 어디에 있는지, 어떻게 방문하면 되는지 정리했습니다.
+description: 에사(Esa)는 '뉴 자카르타 퀴진(New Jakarta Cuisine)'을 내세우는 자카르타의 디귀스테이션 레스토랑입니다.
 quickAnswer: 에사(Esa)는 '뉴 자카르타 퀴진(New Jakarta Cuisine)'을 내세우는 자카르타의 디귀스테이션 레스토랑입니다. 브타위 전통 음식을 유럽식 파인다이닝 관점에서 새롭게 재해석한 메뉴를 선보입니다. 아디티야 무스키타(Aditya Muskita), 제시카 에블린(Jessica Eveline), 케빈드라 수만트리(Kevindra Soemantri) 세 셰프가 함께 문을 열었으며, 태틀러(Tatler)가 뽑은 '2026 인도네시아 베스트 레스토랑 20'에 이름을 올렸습니다. 테이스팅 메뉴 좌석이 많지 않으니 미리 예약하시기 바랍니다. 정확한 영업시간과 현재 메뉴 가격도 방문 전에 레스토랑에 직접 확인하시는 것이 좋습니다.
 faq:
   - q: 에사에서는 어떤 음식을 내나요?

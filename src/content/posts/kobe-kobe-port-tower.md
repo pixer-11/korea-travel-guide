@@ -1,9 +1,6 @@
 ---
 title: 'Kobe Port Tower: Travel Guide (4.2★)'
-description: >-
-  Kobe Port Tower is the red, hourglass-shaped landmark on Naka Pier in Kobe's
-  Meriken Park, open daily 9am–11pm with an observation deck around 90–100m up.
-  4.2★ (12,343 reviews) — what visitors say, hours, and tips.
+description: Kobe Port Tower is the red, hourglass-shaped landmark on Naka Pier in Kobe's Meriken Park, open daily 9am–11pm with an observation deck around 90–100m up. 4.2★ (12,343 reviews). What visitors say, hours, and tips.
 country: Japan
 region: Kobe
 category: attraction
@@ -72,28 +69,15 @@ quickAnswer: >-
   walk the harbor promenade to the Kobe Maritime Museum next door.
 faq:
   - q: What are the opening hours?
-    a: >-
-      Kobe Port Tower is open daily from 9:00 AM to 11:00 PM, with no closing
-      days listed — check official sources before a special-occasion visit in
-      case of maintenance closures.
+    a: Kobe Port Tower is open daily from 9:00 AM to 11:00 PM, with no closing days listed. Check official sources before a special-occasion visit in case of maintenance closures.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekday or weekend mornings right after the 9am opening are calmest.
-      Weekends get busy from 11am to 8pm, so avoid that window if you dislike
-      crowds.
+    a: Weekday or weekend mornings right after the 9am opening are calmest. Weekends get busy from 11am to 8pm, so avoid that window if you dislike crowds.
   - q: How do I get there by train?
-    a: >-
-      Take the JR Kobe Line to Motomachi Station (about a 15-minute walk) or the
-      Kobe Municipal Subway Kaigan Line to Minato-motomachi Station (5–8 minutes
-      on foot).
+    a: Take the JR Kobe Line to Motomachi Station (about a 15-minute walk) or the Kobe Municipal Subway Kaigan Line to Minato-motomachi Station (5–8 minutes on foot).
   - q: How long should I spend there?
-    a: >-
-      Plan for 45–60 minutes to ride up, take in the view, and stop at the café
-      level. Add more time if you visit at sunset.
+    a: Plan for 45–60 minutes to ride up, take in the view, and stop at the café level. Add more time if you visit at sunset.
   - q: What else is nearby?
-    a: >-
-      The Kobe Maritime Museum sits right beside the tower, and Harborland's
-      restaurants and shops are a 10–15 minute walk west along the waterfront.
+    a: The Kobe Maritime Museum sits right beside the tower, and Harborland's restaurants and shops are a 10–15 minute walk west along the waterfront.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-11'

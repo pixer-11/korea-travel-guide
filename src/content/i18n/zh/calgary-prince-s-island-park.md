@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: calgary-prince-s-island-park
-srcHash: '066127e7d930'
+srcHash: '0a0982f84ad2'
 title: 王子岛公园：卡尔加里旅行指南（4.7★）
 description: 王子岛公园（Prince's Island Park）是弓河上一座禁止机动车通行的小岛，紧邻奥克莱尔街区，位于卡尔加里市中心北缘，只能经人行桥步行上岛。评分4.7★（9,121条评价），本文汇总游客评价、开放时间和实用贴士。
 quickAnswer: 王子岛公园（Prince's Island Park）位于卡尔加里市中心北缘，紧挨奥克莱尔（Eau Claire）街区。这座弓河上的小岛不通机动车，只能经人行桥步行上岛。想走最清静的小路，每天早上7点到9点去最合适。周末11点到22点尽量别去，这段时间草坪、桥和步道上人最多。

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: almaty-shymbulak
-srcHash: '98eb43ede8b5'
+srcHash: '34fb6f7ff862'
 title: 'Shymbulak: guía de viaje de Almaty (4.8★)'
 description: 'A unos 25 km por encima de Almaty, en el Alatau Transilí, se encuentra Shymbulak, la estación de esquí de la ciudad, a la que se sube en telecabina desde la pista de patinaje de Medeu. Valoración de 4.8★ (20,292 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: A unos 25 km por encima de Almaty, en el Alatau Transilí, se encuentra Shymbulak, la estación de esquí de la ciudad, a la que se sube en telecabina desde la pista de patinaje de Medeu. En la actualidad abre de 9:00am a 5:30pm. Hay menos gente entre semana de 9am–11am y los fines de semana de 9am–10am; conviene, por tanto, evitar la franja de 11am–4pm los sábados y domingos.

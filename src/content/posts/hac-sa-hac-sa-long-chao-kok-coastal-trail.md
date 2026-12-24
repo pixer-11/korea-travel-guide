@@ -1,6 +1,6 @@
 ---
 title: "Hac Sá Long Chao Kok Coastal Trail: Hac Sa Travel Guide"
-description: "The Hac Sá Long Chao Kok Coastal Trail is a short shoreline hike that starts at the eastern end of Hac Sa beach on Coloane, Macau, and follows the granite coast out to the Long Chao Kok headland. 4.6★ (171 reviews) — what visitors say, hours, and tips."
+description: The Hac Sá Long Chao Kok Coastal Trail is a short shoreline hike that starts at the eastern end of Hac Sa beach on Coloane, Macau, and follows the granite coast out to the Long Chao Kok headland. 4.6★ (171 reviews). What visitors say, hours, and tips.
 country: "Macau"
 region: "Hac Sa"
 category: "hidden-gem"

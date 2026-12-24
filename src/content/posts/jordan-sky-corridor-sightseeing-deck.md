@@ -1,6 +1,6 @@
 ---
 title: "Sky Corridor & Sightseeing Deck: Jordan Travel Guide (4.5★)"
-description: "Sky Corridor & Sightseeing Deck sits on Austin Road West in West Kowloon, on the Jordan side of the peninsula, and looks out over Victoria Harbour from high on the rail terminus. 4.5★ (101 reviews) — what visitors say, hours, and tips."
+description: Sky Corridor & Sightseeing Deck sits on Austin Road West in West Kowloon, on the Jordan side of the peninsula, and looks out over Victoria Harbour from high on the rail terminus. 4.5★ (101 reviews). What visitors say, hours, and tips.
 country: "Hong Kong"
 region: "Jordan"
 category: "attraction"

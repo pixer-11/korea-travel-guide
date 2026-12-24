@@ -1,9 +1,6 @@
 ---
 title: 'National Arboretum: Canberra Travel Guide (4.7★)'
-description: >-
-  National Arboretum Canberra sits on Forest Drive in the western part of
-  Canberra, a short drive from the city centre, and its listed hours are 9am to
-  4pm every day. 4.7★ (8,169 reviews) — what visitors say, hours, and tips.
+description: National Arboretum Canberra sits on Forest Drive in the western part of Canberra, a short drive from the city centre, and its listed hours are 9am to 4pm every day. 4.7★ (8,169 reviews). What visitors say, hours, and tips.
 country: Australia
 region: Canberra
 category: attraction

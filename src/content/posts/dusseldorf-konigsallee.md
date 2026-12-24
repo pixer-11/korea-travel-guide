@@ -1,8 +1,6 @@
 ---
 title: 'Königsallee: Düsseldorf Travel Guide (4.6★)'
-description: >-
-  Königsallee, the "Kö", is Düsseldorf's city-centre shopping boulevard. 4.6★
-  (3,348 reviews) — what visitors say, hours, and tips.
+description: Königsallee, the "Kö", is Düsseldorf's city-centre shopping boulevard. 4.6★ (3,348 reviews). What visitors say, hours, and tips.
 country: Germany
 region: Düsseldorf
 category: hidden-gem

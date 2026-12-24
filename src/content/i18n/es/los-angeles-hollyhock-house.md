@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: los-angeles-hollyhock-house
-srcHash: '0b95a3eeda6d'
+srcHash: '74e23c28c212'
 title: 'Hollyhock House: guía de viaje de Los Ángeles (4.6★)'
 description: En lo alto del Barnsdall Art Park, en East Hollywood, se alza la Hollyhock House, la residencia que Frank Lloyd Wright terminó en 1921 para la empresaria petrolera Aline Barnsdall; solo abre de jueves a sábado, de 11am a 4pm. Con 4.6★ (686 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: En lo alto del Barnsdall Art Park, en East Hollywood, se encuentra la Hollyhock House, la residencia que Frank Lloyd Wright concluyó en 1921 para la empresaria petrolera Aline Barnsdall. Solo abre de jueves a sábado, de 11am a 4pm. Calcule entre 45 y 60 minutos para recorrer la casa por libre y, después, pasee entre los olivares y las terrazas que la rodean para disfrutar de la vista del perfil urbano. Recibe todavía pocas visitas en comparación con otros monumentos de Los Ángeles, de modo que reservar a primera hora un jueves o un viernes es la mejor manera de tener las estancias casi para usted solo.

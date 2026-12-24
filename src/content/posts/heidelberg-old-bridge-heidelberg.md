@@ -1,6 +1,6 @@
 ---
 title: 'Old Bridge: Heidelberg Travel Guide (4.8★)'
-description: The Old Bridge in Heidelberg links the Altstadt to Neuenheim across the Neckar. 4.8★ (18,517 reviews) — what visitors say, hours, and tips.
+description: The Old Bridge in Heidelberg links the Altstadt to Neuenheim across the Neckar. 4.8★ (18,517 reviews). What visitors say, hours, and tips.
 country: Germany
 region: Heidelberg
 category: attraction

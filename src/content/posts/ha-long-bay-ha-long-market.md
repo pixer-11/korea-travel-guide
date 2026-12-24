@@ -1,6 +1,6 @@
 ---
 title: "Ha Long Market: Ha Long Bay Travel Guide (4.1★)"
-description: "Ha Long Market in Hong Gai, Ha Long Bay, is a working seafood-and-produce market, not a tourist stall setup: think tanks of live crab, squid, and shrimp next to flower and fruit vendors. 4.1★ (3,797 reviews) — what visitors say, hours, and tips."
+description: 'Ha Long Market in Hong Gai, Ha Long Bay, is a working seafood-and-produce market, not a tourist stall setup: think tanks of live crab, squid, and shrimp next to flower and fruit vendors. 4.1★ (3,797 reviews). What visitors say, hours, and tips.'
 country: "Vietnam"
 region: "Ha Long Bay"
 category: "hidden-gem"

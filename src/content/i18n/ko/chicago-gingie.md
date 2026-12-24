@@ -1,9 +1,9 @@
 ---
 lang: ko
 slug: chicago-gingie
-srcHash: 'd324d003ca8e'
+srcHash: '84e0c7c940b2'
 title: '깅기(Gingie): 시카고 여행 가이드'
-description: 미국 시카고에 새로 문을 열어 화제가 되고 있는 깅기(Gingie)를 소개합니다. 어떤 곳인지, 위치는 어디인지, 어떻게 방문하면 좋은지 정리했습니다.
+description: 깅기(Gingie)는 리버 노스(River North)에 새로 문을 열어 요즘 가장 화제가 되고 있는 레스토랑입니다.
 quickAnswer: 깅기(Gingie)는 리버 노스(River North)에 새로 문을 열어 요즘 가장 화제가 되고 있는 레스토랑입니다. 셰프 브라이언 록우드(Brian Lockwood)가 이끌고, 제임스 비어드 상을 받은 레스토랑 경영자 케빈 뵘(Kevin Boehm)과 롭 카츠(Rob Katz)가 후원합니다. 록우드가 처음으로 혼자 여는 오프라인 매장이라 늘 손님으로 북적이므로, 미리 예약하지 않으면 기다릴 각오를 해야 합니다. 개업한 지 얼마 되지 않아 운영 방식이 아직 바뀌고 있으니, 방문 전에 영업시간과 예약 방법을 꼭 확인하시기 바랍니다.
 faq:
   - q: 깅기는 정확히 어디에 있나요?

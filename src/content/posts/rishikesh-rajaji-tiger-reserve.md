@@ -1,10 +1,6 @@
 ---
 title: 'Rajaji Tiger Reserve: Rishikesh Travel Guide (4.3★)'
-description: >-
-  Rajaji Tiger Reserve near Rishikesh is a 820-square-kilometre forest
-  straddling the Shivalik foothills, best visited on an early-morning or
-  late-afternoon jeep safari through the Chilla or Motichur gates. 4.3★ (23,879
-  reviews) — what visitors say, hours, and tips.
+description: Rajaji Tiger Reserve near Rishikesh is a 820-square-kilometre forest straddling the Shivalik foothills, best visited on an early-morning or late-afternoon jeep safari through the Chilla or Motichur gates. 4.3★ (23,879 reviews). What visitors say, hours, and tips.
 country: India
 region: Rishikesh
 category: attraction

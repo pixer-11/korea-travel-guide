@@ -1,6 +1,6 @@
 ---
 title: "Hac Sa Beach: Travel Guide (4.1★)"
-description: "Hac Sa Beach is the long, dark-sanded beach on the southeast shore of Coloane, Macau, reached in well under an hour by public bus from the Macau peninsula or Taipa. 4.1★ (391 reviews) — what visitors say, hours, and tips."
+description: Hac Sa Beach is the long, dark-sanded beach on the southeast shore of Coloane, Macau, reached in well under an hour by public bus from the Macau peninsula or Taipa. 4.1★ (391 reviews). What visitors say, hours, and tips.
 country: "Macau"
 region: "Hac Sa"
 category: "attraction"

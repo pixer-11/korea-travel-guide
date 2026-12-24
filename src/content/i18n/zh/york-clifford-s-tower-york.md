@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: york-clifford-s-tower-york
-srcHash: '8753e1136cc2'
+srcHash: '0ace8ffcff9a'
 title: 约克克利福德塔旅行指南（4.3★）
 description: 克利福德塔（Clifford's Tower）是一座建于13世纪的石砌城堡主塔，矗立在约克塔街（Tower Street）旁的绿草土丘上，步行几分钟即可到达肉铺街（The Shambles）和约维克维京中心（Jorvik）。评分4.3★（6,178条评价），本文汇总游客评价、开放时间和游览贴士。
 quickAnswer: 克利福德塔（Clifford's Tower）是一座建于13世纪的石砌城堡主塔，矗立在约克塔街（Tower Street）旁的绿草土丘上，步行几分钟即可到达肉铺街（The Shambles）和约维克维京中心（Jorvik）。这里每天上午10点至下午5点开放，工作日上午10点至11点人最少。周末中午12点到下午5点是高峰时段，最好避开。登上土丘、参观塔内，再到屋顶平台俯瞰全城，大约需要一个小时。

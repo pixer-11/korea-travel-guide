@@ -1,6 +1,6 @@
 ---
 title: "Mercato delle Erbe: Bologna Travel Guide (4.3★)"
-description: "Mercato delle Erbe is Bologna's covered food market at Via Ugo Bassi 25, a short walk west of Piazza Maggiore, with stalls selling produce, cured meats and cheeses, plus places to eat. 4.3★ (14,492 reviews) — what visitors say, hours, and tips."
+description: Mercato delle Erbe is Bologna's covered food market at Via Ugo Bassi 25, a short walk west of Piazza Maggiore, with stalls selling produce, cured meats and cheeses, plus places to eat. 4.3★ (14,492 reviews). What visitors say, hours, and tips.
 country: "Italy"
 region: "Bologna"
 category: "hidden-gem"

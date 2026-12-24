@@ -48,29 +48,15 @@ quickAnswer: >-
   groups if you want the wide-open ocean view to yourself.
 faq:
   - q: How long does it take to walk Paseo de La Concha?
-    a: >-
-      The full curve from the Old Town/harbor end to Ondarreta beach is about 2
-      km and takes 30-45 minutes at a steady walk, or an hour-plus if you stop
-      to swim, sit, or detour to Isla de Santa Clara views.
+    a: The full curve from the Old Town/harbor end to Ondarreta beach is about 2 km and takes 30-45 minutes at a steady walk, or an hour-plus if you stop to swim, sit, or detour to Isla de Santa Clara views.
   - q: Is there an entrance fee?
-    a: >-
-      No — it's a free, open public promenade accessible 24 hours a day, with no
-      gates or tickets.
+    a: No, it's a free, open public promenade accessible 24 hours a day, with no gates or tickets.
   - q: When is the best time to visit to avoid crowds?
-    a: >-
-      Early morning before 9am is quietest, especially outside peak summer
-      months. Midday in July and August is the busiest stretch, so aim for early
-      morning or after sunset if you want more open space.
+    a: Early morning before 9am is quietest, especially outside peak summer months. Midday in July and August is the busiest stretch, so aim for early morning or after sunset if you want more open space.
   - q: How do I get to Paseo de La Concha from the city center?
-    a: >-
-      It's roughly a 5-10 minute walk from the Old Town via Alderdi Eder
-      gardens, or about 20 minutes on foot from the main bus and train stations;
-      taxis and local buses also stop nearby.
+    a: It's roughly a 5-10 minute walk from the Old Town via Alderdi Eder gardens, or about 20 minutes on foot from the main bus and train stations; taxis and local buses also stop nearby.
   - q: What else is nearby worth combining with the walk?
-    a: >-
-      Monte Urgull and its castle at the eastern end, Isla de Santa Clara just
-      offshore, Ondarreta beach and the Peine del Viento sculptures at the
-      western end, and the funicular up Monte Igueldo beyond that.
+    a: Monte Urgull and its castle at the eastern end, Isla de Santa Clara just offshore, Ondarreta beach and the Peine del Viento sculptures at the western end, and the funicular up Monte Igueldo beyond that.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-16'

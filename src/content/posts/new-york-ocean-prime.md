@@ -1,6 +1,6 @@
 ---
 title: 'Ocean Prime: Where to Eat in New York (4.6★)'
-description: Ocean Prime on West 52nd Street is a polished steak-and-seafood dining room a few steps from Sixth Avenue, best tackled at lunch on a weekday between 11:30am and noon when the room is nearly empty, or on a weekend after 4pm before the 5–9pm dinner rush hits. 4.6★ (2,657 reviews) — what visitors say, hours, and tips.
+description: Ocean Prime on West 52nd Street is a polished steak-and-seafood dining room a few steps from Sixth Avenue, best tackled at lunch on a weekday between 11:30am and noon when the room is nearly empty, or on a weekend after 4pm before the 5–9pm dinner rush hits. 4.6★ (2,657 reviews). What visitors say, hours, and tips.
 country: United States
 region: New York
 category: restaurant
@@ -43,16 +43,16 @@ place:
 tags:
   - new york
   - seafood
-quickAnswer: Ocean Prime on West 52nd Street is a polished steak-and-seafood dining room a few steps from Sixth Avenue, best tackled at lunch on a weekday between 11:30am and noon when the room is nearly empty, or on a weekend after 4pm before the 5–9pm dinner rush hits. It's a splurge — think prime steaks, chilled shellfish towers, and a deep wine list — so book ahead, especially for Friday and Saturday dinner.
+quickAnswer: Ocean Prime on West 52nd Street is a polished steak-and-seafood dining room a few steps from Sixth Avenue, best tackled at lunch on a weekday between 11:30am and noon when the room is nearly empty, or on a weekend after 4pm before the 5–9pm dinner rush hits. It's a splurge (think prime steaks, chilled shellfish towers, and a deep wine list), so book ahead, especially for Friday and Saturday dinner.
 faq:
   - q: Do I need a reservation at Ocean Prime?
     a: Not strictly, but it's strongly recommended, especially for weekend dinner between 5–9pm when the room is busiest. Weekday lunch is far easier to walk into.
   - q: What's the quietest time to visit?
     a: Weekdays between 11:30am and noon, right after the 11:30am opening, is the calmest window. On weekends, going right at the 4pm opening beats the 5–9pm rush.
   - q: How do I get there by subway?
-    a: Take the 1 train to 50th Street — it's about a two-minute walk. The B/D/E at 7th Ave–53rd St and N/Q/R/W at 49th Street are also close, roughly five to six minutes on foot.
+    a: Take the 1 train to 50th Street. It's about a two-minute walk. The B/D/E at 7th Ave–53rd St and N/Q/R/W at 49th Street are also close, roughly five to six minutes on foot.
   - q: Is it expensive?
-    a: Yes — it's an upscale steak-and-seafood restaurant with prices to match (think premium cuts, raw bar towers, and a deep wine list), so budget for a special-occasion price point rather than a casual meal.
+    a: Yes, it's an upscale steak-and-seafood restaurant with prices to match (think premium cuts, raw bar towers, and a deep wine list), so budget for a special-occasion price point rather than a casual meal.
   - q: What are the hours?
     a: Monday–Friday it's open 11:30am–10pm for lunch and dinner. Saturday it's dinner-only, 4pm–10pm, and Sunday 4pm–9pm.
 aiGenerated: true

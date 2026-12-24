@@ -1,9 +1,6 @@
 ---
 title: 'Mrigadayavan Palace: Hua Hin Travel Guide (4.3★)'
-description: >-
-  Mrigadayavan Palace, the golden teak "Palace of Love and Hope" between Hua Hin
-  and Cha-am, is open Friday through Sunday only, 9am to 4pm. 4.3★ (4,037
-  reviews) — what visitors say, hours, and tips.
+description: Mrigadayavan Palace, the golden teak "Palace of Love and Hope" between Hua Hin and Cha-am, is open Friday through Sunday only, 9am to 4pm. 4.3★ (4,037 reviews). What visitors say, hours, and tips.
 country: Thailand
 region: Hua Hin
 category: attraction

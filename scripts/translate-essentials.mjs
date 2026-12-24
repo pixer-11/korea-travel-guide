@@ -17,6 +17,7 @@ import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import yaml from 'js-yaml';
 import { fixCjkBold } from './lib/cjk-bold.mjs';
+import { dashBody, dashLine } from './lib/dash-prose.mjs';
 import { findToolSpill } from './lib/tool-spill.mjs';
 import { latinDrops } from './lib/latin-drop.mjs';
 import { srcHashOfSourceFile, storedHashIn, stampSrcHash } from './lib/src-hash.mjs';
@@ -126,7 +127,7 @@ async function translateOne(langCode, slug, data, hash, reply = null) {
     slug,
     srcHash: hash,
     title: out.title,
-    description: out.description || out.title,
+    description: dashLine(out.description || out.title, langCode),
   };
   // CJK range tildes ("4~5월") are markdown strikethrough markers — escape in the
   // BODY (same fix as translate-posts.mjs; frontmatter renders as plain text).
@@ -135,7 +136,7 @@ async function translateOne(langCode, slug, data, hash, reply = null) {
   // (Hong Kong, 08-13) shipped ja/zh essentials with literal ** in the visa
   // section — the exact defect the shared fixer exists to stop. Same pipeline,
   // same guards, or the gap just moves to whichever writer was forgotten.
-  const safeBody = fixCjkBold(out.body.trim().replace(/(?<!\\)~/g, '\\~'));
+  const safeBody = dashBody(fixCjkBold(out.body.trim().replace(/(?<!\\)~/g, '\\~')), langCode);
   const file = `---\n${yaml.dump(fm, { lineWidth: -1 })}---\n\n${safeBody}\n`;
   const dir = join(OUT, langCode);
   await mkdir(dir, { recursive: true });

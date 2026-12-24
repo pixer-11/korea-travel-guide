@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: london-aux-pains-de-papy
-srcHash: '70bbc879ee11'
+srcHash: '68f7d4060746'
 title: 'Aux pains de papy: guía de viaje de Londres (4.7★)'
 description: 'En el 279 de Gray''s Inn Road, en King''s Cross (Londres), a un paseo al sur de la estación de King''s Cross St Pancras, se encuentra Aux pains de papy, una pequeña panadería francesa de precios económicos. 4.7★ (1,292 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En el 279 de Gray's Inn Road, en King's Cross (Londres), se encuentra Aux pains de papy, una pequeña panadería francesa de precios económicos a la que se llega fácilmente a pie desde la estación de King's Cross St Pancras, situada al norte. En su reducido local se venden bollería, dulces y bocadillos, pero apenas hay asientos, así que lo más sensato es pedir para llevar. Como aquí no figuran los horarios, conviene consultarlos antes de ir.

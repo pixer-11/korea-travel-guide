@@ -1,6 +1,6 @@
 ---
 title: 'ERRE & URRECHU: Where to Eat in Jakarta'
-description: 'ERRE & URRECHU in Jakarta, Indonesia — a new/trending spot: what it is, where it is, and how to visit.'
+description: ERRE & URRECHU sits inside Gran Melia Jakarta in Kuningan, South Jakarta, and it's the first Asian outpost of Spanish chef Iñigo Urrechu's live-fire grill concept.
 country: Indonesia
 region: Jakarta
 category: restaurant

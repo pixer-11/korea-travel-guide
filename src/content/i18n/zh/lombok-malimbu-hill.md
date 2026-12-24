@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: lombok-malimbu-hill
-srcHash: 'b2b00693dcc6'
+srcHash: 'bfc3bfce58f5'
 title: 马林布山：龙目岛旅行指南（4.6★）
 description: 马林布山（Malimbu Hill）是北龙目圣吉吉（Senggigi）至Pemenang沿海公路边的一处天然观景点，北望吉利三岛，西眺海峡对岸的巴厘岛。评分4.6★（1,310 条评价），游客评价、开放时间与实用贴士一文看懂。
 quickAnswer: 马林布山（Malimbu Hill）位于北龙目圣吉吉（Senggigi）与Pemenang之间的沿海公路旁，是一处没有任何设施门槛的路边观景点：向北可俯瞰吉利三岛，向西隔着海峡遥望巴厘岛。想看日落，最好挑工作日前往。周末8:00–10:00和15:00–20:00人最多，深夜22:00–23:00最清静。除去车程，留出30–60分钟即可。

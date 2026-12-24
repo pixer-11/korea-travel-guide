@@ -74,29 +74,15 @@ quickAnswer: >-
   an hour to 90 minutes for a proper sit-down grilled meal.
 faq:
   - q: How do I get to The Grill Barcelona?
-    a: >-
-      Take the metro to Drassanes (L3), a two-minute walk down La Rambla toward
-      the harbor, or walk from Barceloneta (L4), about 10–15 minutes along the
-      waterfront.
+    a: Take the metro to Drassanes (L3), a two-minute walk down La Rambla toward the harbor, or walk from Barceloneta (L4), about 10–15 minutes along the waterfront.
   - q: When is the quietest time to visit?
-    a: >-
-      Foot traffic is lowest at 10am–12pm and 9pm–11pm on weekdays, and at
-      10am–11am and 9pm–11pm on weekends — avoid 1pm–8pm on Saturdays and
-      Sundays, which is the busiest stretch in the forecast.
+    a: Foot traffic is lowest at 10am–12pm and 9pm–11pm on weekdays, and at 10am–11am and 9pm–11pm on weekends. Avoid 1pm–8pm on Saturdays and Sundays, which is the busiest stretch in the forecast.
   - q: Do I need a reservation?
-    a: >-
-      It's not strictly required, but with a 4.8 rating and heavy weekend
-      traffic, booking ahead or arriving right at the 10am opening is a safer
-      bet than walking in during peak afternoon hours.
+    a: It's not strictly required, but with a 4.8 rating and heavy weekend traffic, booking ahead or arriving right at the 10am opening is a safer bet than walking in during peak afternoon hours.
   - q: How much does a meal cost?
-    a: >-
-      It's mid-range for Barcelona — pricier than a casual tapas bar but well
-      below fine-dining rates, despite the prime location by the Columbus
-      Monument.
+    a: It's mid-range for Barcelona — pricier than a casual tapas bar but well below fine-dining rates, despite the prime location by the Columbus Monument.
   - q: What's nearby to combine with a visit?
-    a: >-
-      The Columbus Monument, the start of La Rambla, Port Vell's marina, and the
-      Museu Marítim are all within a few minutes' walk.
+    a: The Columbus Monument, the start of La Rambla, Port Vell's marina, and the Museu Marítim are all within a few minutes' walk.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-27'

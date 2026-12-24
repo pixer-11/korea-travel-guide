@@ -1,9 +1,6 @@
 ---
 title: 'Hiroshima Peace Memorial Museum: Travel Guide (4.6★)'
-description: >-
-  Set aside 90 minutes to two hours for the Hiroshima Peace Memorial Museum,
-  located in Peace Memorial Park in Naka Ward, a short walk or streetcar ride
-  from downtown. 4.6★ (31,627 reviews) — what visitors say, hours, and tips.
+description: Set aside 90 minutes to two hours for the Hiroshima Peace Memorial Museum, located in Peace Memorial Park in Naka Ward, a short walk or streetcar ride from downtown. 4.6★ (31,627 reviews). What visitors say, hours, and tips.
 country: Japan
 region: Hiroshima
 category: attraction
@@ -39,14 +36,7 @@ place:
 tags:
   - hiroshima
   - museum
-quickAnswer: >-
-  Set aside 90 minutes to two hours for the Hiroshima Peace Memorial Museum,
-  located in Peace Memorial Park in Naka Ward, a short walk or streetcar ride
-  from downtown. Go early on a weekday morning if you can — the exhibits are
-  emotionally heavy and you'll want unhurried time with the East and Main
-  Buildings before tour groups thicken the halls by midday. Combine it with a
-  walk to the Atomic Bomb Dome and the Cenotaph, both a few minutes away on
-  foot.
+quickAnswer: Set aside 90 minutes to two hours for the Hiroshima Peace Memorial Museum, located in Peace Memorial Park in Naka Ward, a short walk or streetcar ride from downtown. Go early on a weekday morning if you can. The exhibits are emotionally heavy and you'll want unhurried time with the East and Main Buildings before tour groups thicken the halls by midday. Combine it with a walk to the Atomic Bomb Dome and the Cenotaph, both a few minutes away on foot.
 faq:
   - q: How long should I spend at the museum?
     a: >-

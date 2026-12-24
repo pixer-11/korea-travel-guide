@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: okayama-miyama-park
-srcHash: '80560ca4847e'
+srcHash: 'd20402a42245'
 title: 'Parque Miyama: guía de viaje de Okayama (4.0★)'
 description: 'En una ladera de Tai, en Tamano, al sur de la ciudad de Okayama, se extiende el amplio parque Miyama, con su estanque de patos, su zona infantil y sus senderos arbolados. 4.0★ (1,600 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En una ladera de Tai, en Tamano, al sur de la ciudad de Okayama, se extiende el amplio parque Miyama, que cuenta con un estanque de patos, una zona infantil y senderos arbolados. Actualmente el recinto abre las 24 horas. Como los fines de semana hay mucha afluencia de 8am a 5pm, para pasear de día con más calma conviene ir entre semana.

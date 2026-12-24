@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hsinchu-green-world-ecological-farm
-srcHash: 'be0bc6700afb'
+srcHash: '2e33538a0aec'
 title: 'Granja Ecológica Green World: guía de viaje de Hsinchu (4.5★)'
 description: En el municipio de Beipu, a unos 40–50 minutos en coche de la ciudad de Hsinchu, la Granja Ecológica Green World combina un amplio parque de fauna al aire libre con un jardín botánico. Con 4.5★ (31,145 reseñas), le contamos qué opinan los visitantes, sus horarios y algunos consejos.
 quickAnswer: A unos 40–50 minutos en coche de la ciudad de Hsinchu, en el municipio de Beipu, se extiende la Granja Ecológica Green World (Green World Ecological Farm), un amplio parque de fauna al aire libre que es también jardín botánico. Para ver los espectáculos con animales, recorrer los aviarios transitables y pasear por los senderos junto al lago conviene reservar entre 3 y 4 horas. Entre semana, de 9am a 5pm, el ambiente es bastante más tranquilo que los fines de semana, cuando la afluencia no deja de crecer a partir de las 10am.

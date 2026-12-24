@@ -1,6 +1,6 @@
 ---
 title: "Olympic Rings: Whistler Travel Guide (4.7★)"
-description: "The Olympic Rings in Whistler stand in Whistler Olympic Plaza at 4163 Village Stroll, a short walk from the Village and Blackcomb gondolas. 4.7★ (642 reviews) — what visitors say, hours, and tips."
+description: The Olympic Rings in Whistler stand in Whistler Olympic Plaza at 4163 Village Stroll, a short walk from the Village and Blackcomb gondolas. 4.7★ (642 reviews). What visitors say, hours, and tips.
 country: "Canada"
 region: "Whistler"
 category: "attraction"

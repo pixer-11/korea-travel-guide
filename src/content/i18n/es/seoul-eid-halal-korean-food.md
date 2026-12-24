@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: seoul-eid-halal-korean-food
-srcHash: '0a4ae517d9f2'
+srcHash: 'e27d88de706d'
 title: 'EID Halal Korean Food: dónde comer en Seúl'
 description: EID Halal Korean Food es un restaurante pequeño y sin pretensiones en la zona de Usadan-ro, en Itaewon (cerca de la Mezquita Central de Seúl), donde se sirven platos coreanos certificados como halal, entre ellos bulgogi halal, dak-galbi y pollo frito coreano.
 quickAnswer: EID Halal Korean Food es un restaurante pequeño y sin pretensiones en la zona de Usadan-ro, en Itaewon (cerca de la Mezquita Central de Seúl), donde se sirven platos coreanos certificados como halal, entre ellos bulgogi halal, dak-galbi y pollo frito coreano. Conviene ir a la hora de comer o a media tarde para cenar temprano; hay que contar con una pequeña espera dada su reputación de 4,5 estrellas en casi 1.200 reseñas. Merece la pena combinar la comida con un paseo hasta la mezquita y la calle del mercado de Islam Central Masjid. Es un local de precio medio para la ciudad (nivel de precio 2).

@@ -1,9 +1,6 @@
 ---
 title: 'Old Market: Siem Reap Travel Guide (4.2★)'
-description: >-
-  Psar Chas, the Old Market, sits right by the river in central Siem Reap and
-  runs daily from 7am to 9pm. 4.2★ (2,108 reviews) — what visitors say, hours,
-  and tips.
+description: Psar Chas, the Old Market, sits right by the river in central Siem Reap and runs daily from 7am to 9pm. 4.2★ (2,108 reviews). What visitors say, hours, and tips.
 country: Cambodia
 region: Siem Reap
 category: hidden-gem

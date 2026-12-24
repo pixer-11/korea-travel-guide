@@ -1,6 +1,6 @@
 ---
 title: 'ANZAC Hill: Alice Springs Travel Guide (4.6★)'
-description: ANZAC Hill in Alice Springs is a free hilltop lookout at the north end of the town centre, crowned by a war memorial first unveiled on Anzac Day 1934. 4.6★ (1,206 reviews) — what visitors say, hours, and tips.
+description: ANZAC Hill in Alice Springs is a free hilltop lookout at the north end of the town centre, crowned by a war memorial first unveiled on Anzac Day 1934. 4.6★ (1,206 reviews). What visitors say, hours, and tips.
 country: Australia
 region: Alice Springs
 category: attraction

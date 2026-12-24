@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: inverness-urquhart-castle
-srcHash: 'd8baa08aa0e1'
+srcHash: 'f1fed608d409'
 title: 'Castillo de Urquhart: guía de viaje de Inverness (4.5★)'
 description: A orillas del lago Ness, justo al sur de Drumnadrochit, se alza el castillo de Urquhart. Desde Inverness se llega en unos 25 minutos en coche por la A82, y abre todos los días de 9:30am a 4:30pm. Con 4.5★ (29,272 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
 quickAnswer: A orillas del lago Ness, justo al sur de Drumnadrochit, se alza el castillo de Urquhart. Desde Inverness se llega en unos 25 minutos en coche por la A82, y abre todos los días de 9:30am a 4:30pm. Los fines de semana, la hora más tranquila va de 10am a 11am. Entre la 1pm y las 4pm se concentra la mayor afluencia, así que conviene reservar una entrada con horario y llegar temprano. Para ver la película, recorrer las ruinas y bajar a la orilla hacen falta unas dos horas.

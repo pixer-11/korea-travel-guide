@@ -1,9 +1,6 @@
 ---
 title: 'Ashmolean Museum: Oxford Travel Guide (4.7★)'
-description: >-
-  The Ashmolean Museum sits on Beaumont Street in central Oxford, a short walk
-  from the railway station and Gloucester Green bus station, and general
-  admission is free. 4.7★ (12,236 reviews) — what visitors say, hours, and tips.
+description: The Ashmolean Museum sits on Beaumont Street in central Oxford, a short walk from the railway station and Gloucester Green bus station, and general admission is free. 4.7★ (12,236 reviews). What visitors say, hours, and tips.
 country: United Kingdom
 region: Oxford
 category: attraction

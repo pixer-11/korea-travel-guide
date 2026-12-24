@@ -67,13 +67,7 @@ place:
 tags:
   - pattaya
   - local restaurant
-quickAnswer: >-
-  The Collective Pattaya is the all-day dining hall inside the Holiday Inn
-  Pattaya on Beach Road, best known for its sprawling international buffet
-  spreads (seafood, sushi, curries, live cooking stations) alongside an à la
-  carte menu. With a 4.8 rating across 2,173+ reviews, it's a reliable pick for
-  families and groups who want variety without leaving the beachfront strip — go
-  for lunch or the dinner buffet, and book ahead on weekends.
+quickAnswer: The Collective Pattaya is the all-day dining hall inside the Holiday Inn Pattaya on Beach Road, best known for its sprawling international buffet spreads (seafood, sushi, curries, live cooking stations) alongside an à la carte menu. With a 4.8 rating across 2,173+ reviews, it's a reliable pick for families and groups who want variety without leaving the beachfront strip. Go for lunch or the dinner buffet, and book ahead on weekends.
 faq:
   - q: Where exactly is The Collective Pattaya located?
     a: >-

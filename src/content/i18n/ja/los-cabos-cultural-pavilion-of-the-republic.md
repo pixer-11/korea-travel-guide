@@ -1,7 +1,7 @@
 ---
 lang: ja
 slug: los-cabos-cultural-pavilion-of-the-republic
-srcHash: '1a1d8388de11'
+srcHash: '4fc69b91c601'
 title: 共和国文化パビリオン：ロス・カボス旅行ガイド
 description: カボ・サン・ルーカスのセントロ地区、マリーナ通り（Blvd. Paseo de la Marina）にある公共の文化施設が共和国文化パビリオン（Pabellón Cultural de la República）です。公演用の大きなホールと展示スペースを備えています。評価は4.3★（1,144件のレビュー）。訪れた人の声や開館時間、訪問のコツをまとめました。
 quickAnswer: 共和国文化パビリオン（Pabellón Cultural de la República）は、カボ・サン・ルーカスのセントロ地区、マリーナ通り（Blvd. Paseo de la Marina）沿いにある公共の文化施設です。公演用の大ホールと展示スペースがあり、毎日午前8時から午後11時まで開いています。催しの内容は週ごとに変わるため、出かける前にイベント情報を確認しておきましょう。マリーナの散策と組み合わせて訪れるのがおすすめです。

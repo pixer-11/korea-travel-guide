@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: dresden-dresdner-striezelmarkt
-srcHash: 'b66de1be7f47'
+srcHash: '348c0d16b030'
 title: 'Dresdner Striezelmarkt: guía de viaje de Dresde (4.7★)'
 description: Cada Adviento, el Dresdner Striezelmarkt llena la plaza del Altmarkt, en el casco antiguo de Dresde. Con 4.7★ (4,701 reseñas), reunimos aquí las opiniones de los visitantes, los horarios y algunos consejos prácticos.
 quickAnswer: Todos los años, durante el Adviento, el Dresdner Striezelmarkt ocupa la plaza del Altmarkt, en pleno casco antiguo de Dresde. Documentado por primera vez en 1434, figura entre los mercados navideños más antiguos de Alemania. Es el sitio ideal para comprar el Dresdner Stollen y la artesanía en madera de los Montes Metálicos (Erzgebirge), y también para tomar vino caliente. A la plaza se puede entrar a cualquier hora, pero los puestos solo funcionan en las semanas previas a la Navidad. Antes de ir, conviene consultar en la web oficial de la ciudad las fechas y los horarios de este año.

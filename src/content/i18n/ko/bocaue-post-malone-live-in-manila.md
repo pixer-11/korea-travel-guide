@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: bocaue-post-malone-live-in-manila
-srcHash: '857fdae9c03e'
+srcHash: '5066786909c5'
 title: 포스트 말론 마닐라 공연 안내 (보카우에)
 description: 포스트 말론의 공연 일정은 2026년 9월 29일, 장소는 메트로 마닐라 북쪽 불라칸주 보카우에(Bocaue, Bulacan)의 필리핀 아레나(Philippine Arena)였습니다.
 quickAnswer: 포스트 말론의 최신 월드 투어 가운데 필리핀 공연은 2026년 9월 29일 일정이었고, 장소는 불라칸주 보카우에의 필리핀 아레나였습니다. 입장 시간과 공연 시작 시간은 끝내 공개되지 않았기 때문에 이 공연의 기준은 날짜 하나였습니다.

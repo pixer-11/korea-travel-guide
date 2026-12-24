@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: victoria-fairmont-empress
-srcHash: 'fdb6ebd6a74a'
+srcHash: '11e3467c7c07'
 title: 费尔蒙帝后酒店：维多利亚旅行指南（4.6★）
 description: 费尔蒙帝后酒店（Fairmont Empress）位于维多利亚市中心 721 Government St，正对内港。即使不住店，也可以逛逛对外开放的大堂、享用下午茶，或者给城堡式外立面拍照。4.6★（6,828 条评价）：这里汇总了游客评价、开放时间和实用贴士。
 quickAnswer: 费尔蒙帝后酒店（Fairmont Empress）坐落在维多利亚市中心 721 Government St，正对内港。不住店也能进去：对外开放的大堂可以随意参观，可以喝下午茶，也可以拍拍城堡式的外立面。建议安排一到两个小时：先在港边堤道上拍照，再进酒店看看，然后去皇家卑诗博物馆和卑诗省议会大厦，两处都只需步行几分钟。这里是全城游客最多的地标之一，下午茶务必提早预订。

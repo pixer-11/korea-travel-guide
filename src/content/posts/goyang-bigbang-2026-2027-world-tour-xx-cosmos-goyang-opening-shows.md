@@ -22,7 +22,7 @@ faq:
   - q: Where can I buy tickets?
     a: No ticketing platform or price was named in the announcement. Tours of this scale in Korea sell through a major Korean ticketing platform, with fan-club presale phases ahead of general sales.
   - q: Is this really the full BIGBANG lineup?
-    a: Yes — G-Dragon, Taeyang, and Daesung were confirmed for this tour, their first full-group world tour in nine years, timed to their 20th anniversary.
+    a: Yes, G-Dragon, Taeyang, and Daesung were confirmed for this tour, their first full-group world tour in nine years, timed to their 20th anniversary.
   - q: How long should I plan to be at the venue?
     a: A stadium night here fills an entire evening. Merchandise and lightstick pickup draw fans to the plaza hours before doors, and a venue of this size empties slowly, so the exit is crowded and unhurried.
 aiGenerated: true

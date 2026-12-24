@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tulum-taqueria-honorio
-srcHash: '3a3a2a1d7a16'
+srcHash: 'c327561e7ed3'
 title: 'Taquería Honorio: dónde comer en Tulum (4.7★)'
 description: En la calle Satélite Sur de Tulum Centro, es decir, en el pueblo y no en la Zona Hotelera de la playa, la Taquería Honorio abre desde temprano hasta media tarde. Tiene 4.7★ (3,682 reseñas); aquí encontrará la opinión de los visitantes, el horario y algunos consejos.
 quickAnswer: La Taquería Honorio, en la calle Satélite Sur de Tulum Centro, abre desde la mañana hasta media tarde. Se encuentra en la cuadrícula urbana del pueblo, no en la Zona Hotelera de la playa. Su horario es de 6:30am a 3pm todos los días salvo el martes, cuando permanece cerrada. Lo ideal es ir a desayunar o a comer temprano, y conviene llevar pesos.

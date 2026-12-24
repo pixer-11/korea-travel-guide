@@ -1,6 +1,6 @@
 ---
 title: "Black Wheat Club: Where to Eat in York (4.9★)"
-description: "Black Wheat Club is a mid-range restaurant at 52 Fossgate, one of York's best streets for independent places to eat, a few minutes' walk from the Shambles. 4.9★ (344 reviews) — what visitors say, hours, and tips."
+description: Black Wheat Club is a mid-range restaurant at 52 Fossgate, one of York's best streets for independent places to eat, a few minutes' walk from the Shambles. 4.9★ (344 reviews). What visitors say, hours, and tips.
 country: "United Kingdom"
 region: "York"
 category: "restaurant"

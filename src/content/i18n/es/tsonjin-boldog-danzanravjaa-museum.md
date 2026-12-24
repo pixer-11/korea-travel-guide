@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tsonjin-boldog-danzanravjaa-museum
-srcHash: '539389368814'
+srcHash: '7e71c50c96cb'
 title: 'Museo Danzanravjaa: guía de viaje de Tsonjin Boldog (4.7★)'
 description: El Museo Danzanravjaa se encuentra en Sainshand, capital de la provincia de Dornogovi, en el Gobi oriental. Con 4.7★ (142 reseñas), aquí tiene las opiniones de los visitantes, el horario y consejos prácticos.
 quickAnswer: El Museo Danzanravjaa está en Sainshand, capital de la provincia de Dornogovi, en el Gobi oriental, y no cerca de la estatua de Gengis Kan de Tsonjin Boldog, a las afueras de Ulán Bator. En sus salas se exponen los objetos que han llegado hasta nuestros días del lama y poeta Danzanravjaa, figura del siglo XIX. Actualmente abre de lunes a viernes, de 11am–6pm, y permanece cerrado los fines de semana. Conviene, por tanto, organizar el viaje para llegar entre semana y reservar alrededor de una hora para la visita.

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kanazawa-curio-espresso-and-vintage-design-cafe
-srcHash: '5f6877fe480e'
+srcHash: 'd73a714fab82'
 title: 'Curio Espresso and Vintage Design Café: guía de viaje de Kanazawa'
 description: Curio Espresso and Vintage Design Café es un pequeño café de estética cuidada situado en el barrio de Yasue-chō, en Kanazawa, a poca distancia a pie del mercado de Omicho y de la estación de Kanazawa.
 quickAnswer: Curio Espresso and Vintage Design Café es un pequeño café de estética cuidada situado en el barrio de Yasue-chō, en Kanazawa, a poca distancia a pie del mercado de Omicho y de la estación de Kanazawa. Es buena opción para tomar espresso de especialidad, café de filtro y contundentes platos de brunch —huevos al estilo shakshuka, granola casera, tostadas gruesas— servidos en vajilla vintage de piezas distintas dentro de una sala de estilo midcentury. Calcule entre 20 y 40 minutos si solo toma café y algo ligero, más tiempo si pide brunch; llegue antes de las 10:00 o después de las 14:00 para evitar el momento de mayor afluencia.

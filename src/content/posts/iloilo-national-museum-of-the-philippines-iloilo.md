@@ -1,9 +1,6 @@
 ---
 title: 'National Museum of the Philippines: Iloilo Travel Guide'
-description: >-
-  The National Museum of the Philippines - Iloilo occupies the old Iloilo
-  customs house on Bonifacio Drive, right along the river esplanade. 4.7★ (182
-  reviews) — what visitors say, hours, and tips.
+description: The National Museum of the Philippines - Iloilo occupies the old Iloilo customs house on Bonifacio Drive, right along the river esplanade. 4.7★ (182 reviews). What visitors say, hours, and tips.
 country: Philippines
 region: Iloilo
 category: attraction
@@ -48,36 +45,18 @@ place:
 tags:
   - iloilo
   - museum
-quickAnswer: >-
-  The National Museum of the Philippines - Iloilo occupies the old Iloilo
-  customs house on Bonifacio Drive, right along the river esplanade. It's open
-  daily 9am–5pm, admission is free, and you can comfortably see everything in
-  1.5–2 hours. Go on a weekday morning if you want the galleries to yourself —
-  this is still a quiet, under-the-radar stop even by Iloilo standards.
+quickAnswer: The National Museum of the Philippines - Iloilo occupies the old Iloilo customs house on Bonifacio Drive, right along the river esplanade. It's open daily 9am–5pm, admission is free, and you can comfortably see everything in 1.5–2 hours. Go on a weekday morning if you want the galleries to yourself. This is still a quiet, under-the-radar stop even by Iloilo standards.
 faq:
   - q: Is there an entrance fee?
-    a: >-
-      National Museum branches in the Philippines have historically been free to
-      enter; bring ID in case you need to sign a visitor log at the door, but
-      confirm current policy before you go.
+    a: National Museum branches in the Philippines have historically been free to enter; bring ID in case you need to sign a visitor log at the door, but confirm current policy before you go.
   - q: How long should I spend there?
-    a: >-
-      Most visitors need 1.5 to 2 hours to see both floors properly; you can do
-      a quicker pass in under an hour if pressed for time.
+    a: Most visitors need 1.5 to 2 hours to see both floors properly; you can do a quicker pass in under an hour if pressed for time.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekday mornings shortly after the 9am opening are calmest — the museum
-      stays under-the-radar even on weekends, but midday can draw a few student
-      groups.
+    a: Weekday mornings shortly after the 9am opening are calmest. The museum stays under-the-radar even on weekends, but midday can draw a few student groups.
   - q: What's nearby if I want to make a half-day of it?
-    a: >-
-      It sits right along the Iloilo River Esplanade, within walking distance of
-      Calle Real's heritage buildings and a short ride from Jaro Cathedral and
-      Molo Church.
+    a: It sits right along the Iloilo River Esplanade, within walking distance of Calle Real's heritage buildings and a short ride from Jaro Cathedral and Molo Church.
   - q: Is it open on weekends?
-    a: >-
-      Yes, it keeps the same 9am–5pm hours every day of the week, including
-      Saturday and Sunday.
+    a: Yes, it keeps the same 9am–5pm hours every day of the week, including Saturday and Sunday.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-07'

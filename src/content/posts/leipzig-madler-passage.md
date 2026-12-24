@@ -1,6 +1,6 @@
 ---
 title: "Mädler-Passage: Leipzig Travel Guide (4.7★)"
-description: "Mädler-Passage is Leipzig's grandest covered shopping arcade, running from Grimmaische Straße to Neumarkt in the old town, with Auerbachs Keller from Goethe's Faust in its basement. 4.7★ (4,414 reviews) — what visitors say, hours, and tips."
+description: Mädler-Passage is Leipzig's grandest covered shopping arcade, running from Grimmaische Straße to Neumarkt in the old town, with Auerbachs Keller from Goethe's Faust in its basement. 4.7★ (4,414 reviews). What visitors say, hours, and tips.
 country: "Germany"
 region: "Leipzig"
 category: "hidden-gem"

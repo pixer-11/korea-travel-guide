@@ -1,10 +1,6 @@
 ---
 title: 'Lan Kwai Fong: Central Travel Guide (4.2★)'
-description: >-
-  Lan Kwai Fong is Central's densest nightlife block, a short walk east of
-  Sheung Wan, where a sloping L-shaped lane and neighbouring D'Aguilar Street
-  are packed with bars, clubs and restaurants. 4.2★ (10,381 reviews) — what
-  visitors say, hours, and tips.
+description: Lan Kwai Fong is Central's densest nightlife block, a short walk east of Sheung Wan, where a sloping L-shaped lane and neighbouring D'Aguilar Street are packed with bars, clubs and restaurants. 4.2★ (10,381 reviews). What visitors say, hours, and tips.
 country: Hong Kong
 region: Central
 category: hidden-gem

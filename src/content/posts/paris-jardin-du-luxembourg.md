@@ -1,10 +1,6 @@
 ---
 title: 'Jardin du Luxembourg: Paris Travel Guide (4.7★)'
-description: >-
-  Jardin du Luxembourg sits in the 6th arrondissement of Paris, between
-  Saint-Germain-des-Prés and the Latin Quarter, and it's open daily from 7:30am
-  to as late as 9:30pm in summer. 4.7★ (130,239 reviews) — what visitors say,
-  hours, and tips.
+description: Jardin du Luxembourg sits in the 6th arrondissement of Paris, between Saint-Germain-des-Prés and the Latin Quarter, and it's open daily from 7:30am to as late as 9:30pm in summer. 4.7★ (130,239 reviews). What visitors say, hours, and tips.
 country: France
 region: Paris
 category: attraction

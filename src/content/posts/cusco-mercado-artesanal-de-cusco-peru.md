@@ -1,10 +1,6 @@
 ---
 title: 'MERCADO ARTESANAL DE CUSCO PERÚ: Travel Guide (4.4★)'
-description: >-
-  MERCADO ARTESANAL DE CUSCO PERÚ is a crafts market at Av. El Sol 1226, near
-  the lower end of Avenida El Sol in Cusco, about a 15–20 minute walk downhill
-  from the Plaza de Armas. 4.4★ (552 reviews) — what visitors say, hours, and
-  tips.
+description: MERCADO ARTESANAL DE CUSCO PERÚ is a crafts market at Av. El Sol 1226, near the lower end of Avenida El Sol in Cusco, about a 15–20 minute walk downhill from the Plaza de Armas. 4.4★ (552 reviews). What visitors say, hours, and tips.
 country: Peru
 region: Cusco
 category: hidden-gem

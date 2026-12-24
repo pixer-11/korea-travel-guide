@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cancun-yamil-lu-um
-srcHash: 'bb94305bd1b3'
+srcHash: '597e5b2b6e42'
 title: 'Yamil Lu''um: guía de viaje de Cancún (4.6★)'
 description: 'En la Zona Hotelera de Cancún, sobre una pequeña loma frente al mar en el Km 12.5 del Blvd. Kukulcán, se encuentra Yamil Lu''um, un modesto conjunto de templos mayas del siglo XIII. 4.6★ (331 reseñas): opiniones de los visitantes, horario y consejos.'
 quickAnswer: En la Zona Hotelera de Cancún, sobre una pequeña loma frente al mar en el Km 12.5 del Blvd. Kukulcán, se encuentra Yamil Lu'um, un modesto conjunto de templos mayas del siglo XIII. Pocas ruinas de Cancún son tan tranquilas como esta. La mayoría de los visitantes llega caminando por la arena, y con 20 a 30 minutos basta para recorrerla. Conviene ir de día, mejor por la mañana, y completar la visita con el Museo Maya y San Miguelito, situados unos kilómetros más al sur.

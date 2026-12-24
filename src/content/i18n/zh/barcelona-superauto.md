@@ -1,9 +1,9 @@
 ---
 lang: zh
 slug: barcelona-superauto
-srcHash: '4ebae47109f9'
+srcHash: '80aa90bb94e5'
 title: Superauto：巴塞罗那旅行指南
-description: Superauto是西班牙巴塞罗那新晋走红的餐厅。本文介绍它是什么样的地方、位于哪里，以及前往用餐的方法。
+description: Superauto是巴塞罗那左扩展区（Eixample Esquerra）的一家全天候餐厅，开在昔日的Auto Rosellón汽车修理厂里。
 quickAnswer: Superauto是巴塞罗那左扩展区（Eixample Esquerra）的一家全天候餐厅，开在昔日的Auto Rosellón汽车修理厂里。主厨罗妮特·斯特恩（Ronit Stern）和拉斐尔·坎波斯（Rafael Campos）掌勺，菜单随性自由，融合世界各地风味，并搭配自然酒，从别出心裁的早餐一路供应到晚餐。餐厅开业以来人气上涨很快，出发前请先确认最新营业时间，并提前订位。
 faq:
   - q: Superauto具体在什么位置？

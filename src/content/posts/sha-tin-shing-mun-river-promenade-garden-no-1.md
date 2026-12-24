@@ -1,9 +1,6 @@
 ---
 title: 'Shing Mun River Promenade Garden No. 1: Sha Tin Travel Guide'
-description: >-
-  Shing Mun River Promenade Garden No. 1 is a stretch of riverside park on Tai
-  Chung Kiu Road in Sha Tin, open around the clock, with no entry fee. 4.1★ (194
-  reviews) — what visitors say, hours, and tips.
+description: Shing Mun River Promenade Garden No. 1 is a stretch of riverside park on Tai Chung Kiu Road in Sha Tin, open around the clock, with no entry fee. 4.1★ (194 reviews). What visitors say, hours, and tips.
 country: Hong Kong
 region: Sha Tin
 category: attraction
@@ -70,13 +67,7 @@ place:
 tags:
   - sha tin
   - top attraction
-quickAnswer: >-
-  Shing Mun River Promenade Garden No. 1 is a stretch of riverside park on Tai
-  Chung Kiu Road in Sha Tin, open around the clock, with no entry fee. It's best
-  used as a leg-stretch between Sha Tin's malls and the river cycle track rather
-  than a headline destination — allow 20-40 minutes. Weekends between 9am and
-  9pm draw the most joggers, cyclists and families, so early morning or after
-  dark is calmer.
+quickAnswer: Shing Mun River Promenade Garden No. 1 is a stretch of riverside park on Tai Chung Kiu Road in Sha Tin, open around the clock, with no entry fee. It's best used as a leg-stretch between Sha Tin's malls and the river cycle track rather than a headline destination. Allow 20-40 minutes. Weekends between 9am and 9pm draw the most joggers, cyclists and families, so early morning or after dark is calmer.
 faq:
   - q: How do I get to Shing Mun River Promenade Garden No. 1?
     a: >-

@@ -1,6 +1,6 @@
 ---
 title: 'Loca Niru & Bar Kap (House of Tan Yeok Nee): Singapore Travel Guide'
-description: 'Loca Niru & Bar Kap (House of Tan Yeok Nee) in Singapore, Singapore — a new/trending spot: what it is, where it is, and how to visit.'
+description: Loca Niru & Bar Kap sits inside the House of Tan Yeok Nee, a restored 19th-century Teochew mansion on Penang Road in Singapore's Museum district.
 country: Singapore
 region: Singapore
 category: hidden-gem

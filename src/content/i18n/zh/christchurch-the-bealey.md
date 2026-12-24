@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: christchurch-the-bealey
-srcHash: '16471f209f0a'
+srcHash: 'a8bfd1732e26'
 title: The Bealey：基督城旅行指南（4.1★）
 description: The Bealey位于基督城中央城区北缘的比利大道（Bealey Avenue）263号，是一家休闲餐吧，主打意面、牛排和新西兰家常主菜，店里的屏幕上一直播着体育比赛。评分4.1★（1,558条评价），本文汇总食客评价、营业时间和实用贴士。
 quickAnswer: The Bealey是一家休闲餐吧，位于基督城中央城区北缘的比利大道（Bealey Avenue）263号，供应意面、牛排和新西兰家常主菜，店里的屏幕上一直播着体育比赛。目前每天7:00–23:00营业。工作日7:00–12:00通常最清静；周末15:00–22:00一般是最忙的时候，最好错开。

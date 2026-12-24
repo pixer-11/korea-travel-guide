@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: victoria-the-butchart-gardens
-srcHash: 'c93b94d375b1'
+srcHash: '7c866930b97d'
 title: '부차트 가든(The Butchart Gardens): 빅토리아 여행 가이드 (4.8★)'
 description: 부차트 가든은 빅토리아 도심에서 북쪽으로 약 20 km 떨어진 사닉 반도의 브렌트우드 베이(800 Benvenuto Ave)에 있습니다. 4.8★(리뷰 29,782개)를 받은 이곳의 방문객 후기와 운영 시간, 방문 팁을 정리했습니다.
 quickAnswer: 부차트 가든은 사닉 반도(Saanich Peninsula)의 브렌트우드 베이(Brentwood Bay), 800 Benvenuto Ave에 있습니다. 빅토리아 도심에서 북쪽으로 약 20 km 거리입니다. 옛 석회암 채석장을 중심으로 22헥타르에 걸쳐 테마 정원이 조성되어 있습니다. 산책로가 가장 한산한 시간은 평일 오전 10시에서 11시 사이입니다. 주말 오전 11시부터 오후 4시까지는 대개 가장 붐비므로 피하는 것이 좋습니다.

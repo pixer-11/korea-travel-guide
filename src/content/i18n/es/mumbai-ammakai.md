@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: mumbai-ammakai
-srcHash: '723e043335e4'
+srcHash: 'ccaa037ab560'
 title: 'Ammakai: guía de viaje de Mumbai'
-description: 'Ammakai en Mumbai, India: un local nuevo y muy comentado. Qué es, dónde está y cómo visitarlo.'
+description: Ammakai es un nuevo restaurante de cocina casera mangaloreana en Khar/Bandra West, Mumbai, obra del equipo detrás de Bastian Hospitality.
 quickAnswer: Ammakai es un nuevo restaurante de cocina casera mangaloreana en Khar/Bandra West, Mumbai, obra del equipo detrás de Bastian Hospitality. Combina platos de la costa de Karnataka con cócteles de inspiración regional, en un ambiente pensado para sentirse más como una casa que como un restaurante. Al tratarse de una apertura reciente que ya genera bastante expectación, conviene reservar con antelación; confirme el horario actual y la política de reservas antes de ir.
 faq:
   - q: ¿Dónde está exactamente Ammakai?

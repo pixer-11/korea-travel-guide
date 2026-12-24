@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: yogyakarta-heha-sky-view
-srcHash: 'ffb0ac53c0e0'
+srcHash: 'c83dd2fc767b'
 title: HeHa Sky View：日惹旅行指南（4.5★）
 description: HeHa Sky View位于古农基杜尔县（Gunungkidul）帕图克（Patuk）的帕图克山（Bukit Patuk）山脊上，从日惹市中心向东开车约一小时可到。这座依山而建的观景综合体共三层，汇集了餐厅、咖啡馆和街头小吃摊，城市与田园风光尽收眼底。评分4.5★（36,593条评价），本文整理了游客口碑、营业时间和实用建议。
 quickAnswer: HeHa Sky View位于古农基杜尔县（Gunungkidul）帕图克（Patuk）的帕图克山（Bukit Patuk）山脊上，从日惹市中心向东开车约一小时可到。这座依山而建的观景综合体共三层，汇集了餐厅、咖啡馆和街头小吃摊，城市与田园风光尽收眼底。目前工作日营业时间为上午10点–晚上9点，周末为早上8点–晚上9点。建议傍晚前后上山，先趁天亮看平原景色，再等城市灯火亮起。上山之前，记得先把回程的车安排好。

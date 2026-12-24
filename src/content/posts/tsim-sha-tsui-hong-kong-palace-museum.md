@@ -1,9 +1,6 @@
 ---
 title: 'Hong Kong Palace Museum: Tsim Sha Tsui Travel Guide (4.4★)'
-description: >-
-  The Hong Kong Palace Museum sits in the West Kowloon Cultural District, a
-  short walk from Kowloon Station or the Star Ferry pier. 4.4★ (5,356 reviews) —
-  what visitors say, hours, and tips.
+description: The Hong Kong Palace Museum sits in the West Kowloon Cultural District, a short walk from Kowloon Station or the Star Ferry pier. 4.4★ (5,356 reviews). What visitors say, hours, and tips.
 country: Hong Kong
 region: Tsim Sha Tsui
 category: attraction

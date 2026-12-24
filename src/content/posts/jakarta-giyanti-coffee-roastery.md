@@ -76,30 +76,15 @@ quickAnswer: >-
   cup with the antiques street market right outside the door.
 faq:
   - q: How do I get to Giyanti Coffee Roastery without a car?
-    a: >-
-      The easiest way is a ride-hailing app like Gojek or Grab, since it's not
-      directly on an MRT line. The nearest MRT station, Dukuh Atas BNI, is about
-      a 15–20 minute drive away depending on traffic.
+    a: The easiest way is a ride-hailing app like Gojek or Grab, since it's not directly on an MRT line. The nearest MRT station, Dukuh Atas BNI, is about a 15–20 minute drive away depending on traffic.
   - q: How much does coffee cost there?
-    a: >-
-      It sits at a moderate price level for Jakarta specialty cafes — not cheap
-      street-side coffee, but not high-luxury pricing either. Exact menu prices
-      change, so check current pricing on-site or via their social channels
-      before visiting.
+    a: It sits at a moderate price level for Jakarta specialty cafes, not cheap street-side coffee, but not high-luxury pricing either. Exact menu prices change, so check current pricing on-site or via their social channels before visiting.
   - q: What's the best time to visit to avoid crowds?
-    a: >-
-      Weekday mornings between roughly 9 and 11am are calmest. Weekends get busy
-      because the Jl. Surabaya antiques market outside draws additional foot
-      traffic.
+    a: Weekday mornings between roughly 9 and 11am are calmest. Weekends get busy because the Jl. Surabaya antiques market outside draws additional foot traffic.
   - q: How long should I plan to stay?
-    a: >-
-      Most visitors spend around 1–2 hours, especially if pairing a coffee with
-      browsing the antiques market right outside.
+    a: Most visitors spend around 1–2 hours, especially if pairing a coffee with browsing the antiques market right outside.
   - q: What's nearby worth combining with this visit?
-    a: >-
-      The Jl. Surabaya antiques and curio market is directly outside, and the
-      broader Menteng neighborhood offers colonial-era architecture worth a
-      short walk.
+    a: The Jl. Surabaya antiques and curio market is directly outside, and the broader Menteng neighborhood offers colonial-era architecture worth a short walk.
 aiGenerated: true
 updatedDate: '2026-12-08'
 ---

@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: vancouver-bloedel-conservatory
-srcHash: '4cb140c2741d'
+srcHash: '6db5396def60'
 title: 温哥华布勒德尔温室植物园（Bloedel Conservatory）游玩指南（4.6★）
 description: 布勒德尔温室植物园坐落在温哥华伊丽莎白女王公园的山顶，紧邻坎比街（Cambie Street）。评分4.6★（8,998条评价），本文汇总游客评价、开放时间和游览贴士。
 quickAnswer: 布勒德尔温室植物园坐落在温哥华伊丽莎白女王公园（Queen Elizabeth Park）的山顶，紧邻坎比街（Cambie Street）。圆顶之下有200多只自由飞翔的异国鸟类，还种着500多种植物。目前开放时间为上午10点–下午4点。工作日上午10点至下午1点之间人最少，周末中午12点至下午4点的下午时段最好避开。

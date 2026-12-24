@@ -1,6 +1,6 @@
 ---
 title: "Elephantine: Aswan Travel Guide (4.6★)"
-description: "Elephantine is a small island in the Nile directly opposite Aswan's Corniche, reached by a short public ferry or a felucca. 4.6★ (180 reviews) — what visitors say, hours, and tips."
+description: Elephantine is a small island in the Nile directly opposite Aswan's Corniche, reached by a short public ferry or a felucca. 4.6★ (180 reviews). What visitors say, hours, and tips.
 country: "Egypt"
 region: "Aswan"
 category: "hidden-gem"

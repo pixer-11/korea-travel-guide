@@ -1,9 +1,6 @@
 ---
 title: 'Quan Cong Temple: Hoi An Travel Guide (4.4★)'
-description: >-
-  Quan Cong Temple is a small 17th-century Chinese temple on Trần Phú Street in
-  Hoi An's Old Town, dedicated to the revered general Quan Cong. 4.4★ (217
-  reviews) — what visitors say, hours, and tips.
+description: Quan Cong Temple is a small 17th-century Chinese temple on Trần Phú Street in Hoi An's Old Town, dedicated to the revered general Quan Cong. 4.4★ (217 reviews). What visitors say, hours, and tips.
 country: Vietnam
 region: Hoi An
 category: attraction
@@ -55,27 +52,15 @@ quickAnswer: >-
   minutes away on foot.
 faq:
   - q: How much time should I budget for Quan Cong Temple?
-    a: >-
-      15 to 20 minutes is enough to see the main altar, the courtyard, and the
-      carved details, unless you linger for photos.
+    a: 15 to 20 minutes is enough to see the main altar, the courtyard, and the carved details, unless you linger for photos.
   - q: What are the opening hours?
-    a: >-
-      7:30am–3:30pm daily, except Thursdays when it stays open until 5:30pm.
-      It's closed by mid-afternoon, so plan a morning visit.
+    a: 7:30am–3:30pm daily, except Thursdays when it stays open until 5:30pm. It's closed by mid-afternoon, so plan a morning visit.
   - q: Is there an entrance fee?
-    a: >-
-      There's no standalone ticket for the temple, though Hoi An's Old Town
-      heritage zone sometimes runs a general admission scheme covering several
-      sites — check at a tourist information booth for the current setup.
+    a: There's no standalone ticket for the temple, though Hoi An's Old Town heritage zone sometimes runs a general admission scheme covering several sites. Check at a tourist information booth for the current setup.
   - q: When is the quietest time to visit?
-    a: >-
-      Morning, ideally before 10am. The temple is under-the-radar compared to
-      nearby sights, so it rarely feels crowded, but early hours still give you
-      the calmest, best-lit experience.
+    a: Morning, ideally before 10am. The temple is under-the-radar compared to nearby sights, so it rarely feels crowded, but early hours still give you the calmest, best-lit experience.
   - q: What's nearby?
-    a: >-
-      The Japanese Covered Bridge is about 5 minutes away on foot, and Hoi An's
-      Central Market is a short walk further along Trần Phú Street.
+    a: The Japanese Covered Bridge is about 5 minutes away on foot, and Hoi An's Central Market is a short walk further along Trần Phú Street.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-06'

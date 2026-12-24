@@ -1,9 +1,6 @@
 ---
 title: 'Kuhna Ark: Khiva Travel Guide (4.6★)'
-description: >-
-  Kuhna Ark sits at the western end of Khiva's Ichan Qala, right by the West
-  Gate, and is open daily 9am–5pm. 4.6★ (364 reviews) — what visitors say,
-  hours, and tips.
+description: Kuhna Ark sits at the western end of Khiva's Ichan Qala, right by the West Gate, and is open daily 9am–5pm. 4.6★ (364 reviews). What visitors say, hours, and tips.
 country: Uzbekistan
 region: Khiva
 category: attraction
@@ -54,28 +51,15 @@ quickAnswer: >-
   mornings right after opening are calm and easy.
 faq:
   - q: What are Kuhna Ark's opening hours?
-    a: >-
-      It's open every day of the week from 9:00 AM to 5:00 PM, with no
-      late-night access, so plan your visit inside that window.
+    a: It's open every day of the week from 9:00 AM to 5:00 PM, with no late-night access, so plan your visit inside that window.
   - q: How long should I spend at Kuhna Ark?
-    a: >-
-      Budget 45–60 minutes to cover the throne room, summer mosque, harem
-      quarters, mint museum and the watchtower climb.
+    a: Budget 45–60 minutes to cover the throne room, summer mosque, harem quarters, mint museum and the watchtower climb.
   - q: When is the quietest time to visit?
-    a: >-
-      Right after the 9am opening tends to be calmest, since Kuhna Ark is still
-      under-the-radar next to Khiva's bigger draws like Kalta Minor, and
-      day-trip groups from Urgench arrive later in the morning.
+    a: Right after the 9am opening tends to be calmest, since Kuhna Ark is still under-the-radar next to Khiva's bigger draws like Kalta Minor, and day-trip groups from Urgench arrive later in the morning.
   - q: How do I get to Kuhna Ark?
-    a: >-
-      It's inside the western wall of Ichan Qala, walkable from anywhere in
-      Khiva's old town. From Urgench airport or train station, it's about a
-      35-minute taxi or shared van ride to the West Gate.
+    a: It's inside the western wall of Ichan Qala, walkable from anywhere in Khiva's old town. From Urgench airport or train station, it's about a 35-minute taxi or shared van ride to the West Gate.
   - q: Is admission combined with other Khiva sites?
-    a: >-
-      Khiva frequently sells combined tickets covering several Ichan Qala
-      monuments — ask at the entrance desk, since this can save money if you're
-      visiting multiple sites the same day.
+    a: Khiva frequently sells combined tickets covering several Ichan Qala monuments. Ask at the entrance desk, since this can save money if you're visiting multiple sites the same day.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-11'

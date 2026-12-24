@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: vancouver-bloedel-conservatory
-srcHash: '4cb140c2741d'
+srcHash: '6db5396def60'
 title: 'Bloedel Conservatory: guía de viaje de Vancouver (4.6★)'
 description: En lo alto de Queen Elizabeth Park, junto a Cambie Street, se encuentra el Bloedel Conservatory de Vancouver. Con 4.6★ (8,998 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: En la cima de Queen Elizabeth Park, junto a Cambie Street, se alza el Bloedel Conservatory de Vancouver. Bajo su cúpula conviven más de 200 aves exóticas en vuelo libre y más de 500 especies de plantas. Actualmente abre de 10am a 4pm. Los días laborables entre las 10am y la 1pm son los más tranquilos, así que conviene evitar las tardes de fin de semana, de 12pm a 4pm.

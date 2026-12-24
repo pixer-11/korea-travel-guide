@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: nape-flora-garden
-srcHash: 'd1739c03f21e'
+srcHash: '56b67721fa59'
 title: '플로라 가든: NAPE 여행 가이드 (4.2★)'
 description: 플로라 가든(Jardim da Flora)은 마카오 NAPE 지역 목록에 오른 공원으로, 기아 언덕 기슭의 시도니오 파이스 대로(Avenida de Sidónio Pais)에 있으며 누구나 무료로 둘러볼 수 있습니다. 아주 작은 기아 케이블카의 출발점으로 가장 잘 알려져 있습니다. 평점 4.2★(리뷰 597개)를 받은 이곳의 방문객 평가와 운영 시간, 여행 팁을 정리했습니다.
 quickAnswer: 플로라 가든(Jardim da Flora)은 마카오 NAPE 지역 목록에 오른 공원입니다. 기아 언덕 기슭의 시도니오 파이스 대로(Avenida de Sidónio Pais)에 있고 누구나 무료로 둘러볼 수 있으며, 아주 작은 기아 케이블카의 출발점으로 가장 잘 알려져 있습니다. 공원은 24시간 개방합니다. 주말에는 오전 7시~오전 8시가 가장 한산하고, 오전 10시부터 오후 9시까지가 가장 붐빕니다.

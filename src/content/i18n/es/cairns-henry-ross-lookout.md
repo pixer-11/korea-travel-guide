@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cairns-henry-ross-lookout
-srcHash: '36cfc5e3a9cf'
+srcHash: 'b9924ac7defc'
 title: 'Mirador Henry Ross (Henry Ross Lookout): guía de viaje de Cairns (4.5★)'
 description: El mirador Henry Ross se encuentra junto a la Kennedy Highway, en el tramo en que esta asciende por la cordillera Macalister entre Smithfield, en el extremo norte de Cairns, y Kuranda. Con 4.5★ (357 reseñas), reunimos aquí las opiniones de los visitantes, el horario y algunos consejos.
 quickAnswer: Junto a la Kennedy Highway, allí donde la carretera remonta la cordillera Macalister entre Smithfield (en el extremo norte de Cairns) y Kuranda, se encuentra el mirador Henry Ross. Basta con una parada breve de 10–20 minutos. Está abierto a cualquier hora, aunque lo ideal es visitarlo con luz natural en una mañana despejada de la estación seca. Más que dedicarle una excursión propia, conviene detenerse en él durante la subida a Kuranda.

@@ -63,40 +63,18 @@ place:
 tags:
   - bangkok
   - Wat Arun
-quickAnswer: >-
-  Wat Arun ("Temple of Dawn") sits on the Thonburi bank of the Chao Phraya
-  River, best reached by cross-river ferry from Tha Tien pier near the Grand
-  Palace. Plan on 60-90 minutes to climb the central prang, admire the
-  porcelain-and-seashell mosaics, and photograph the classic river view — go in
-  late afternoon for softer light or just before closing for silhouette shots,
-  and confirm current admission and boat schedules before you go, since both
-  change periodically.
+quickAnswer: Wat Arun ("Temple of Dawn") sits on the Thonburi bank of the Chao Phraya River, best reached by cross-river ferry from Tha Tien pier near the Grand Palace. Plan on 60-90 minutes to climb the central prang, admire the porcelain-and-seashell mosaics, and photograph the classic river view. Go in late afternoon for softer light or just before closing for silhouette shots, and confirm current admission and boat schedules before you go, since both change periodically.
 faq:
   - q: How do I get to Wat Arun from central Bangkok?
-    a: >-
-      Take the BTS to Saphan Taksin, ride a Chao Phraya Express Boat north to
-      Tha Tien pier, then cross the river on the short cross-river ferry. A taxi
-      or Grab direct to the temple's own riverside entrance also works.
+    a: Take the BTS to Saphan Taksin, ride a Chao Phraya Express Boat north to Tha Tien pier, then cross the river on the short cross-river ferry. A taxi or Grab direct to the temple's own riverside entrance also works.
   - q: How much time should I plan for a visit?
-    a: >-
-      Most visitors spend 60-90 minutes: climbing the central prang's terraces,
-      viewing the mosaics up close, and visiting the ordination hall with its
-      Buddha image and murals.
+    a: 'Most visitors spend 60-90 minutes: climbing the central prang''s terraces, viewing the mosaics up close, and visiting the ordination hall with its Buddha image and murals.'
   - q: Is it worth combining with other sights?
-    a: >-
-      Yes — Wat Pho and the Grand Palace sit a short walk apart on the opposite
-      riverbank, so many visitors do all three in one morning using the Tha Tien
-      pier as a hub.
+    a: Yes, Wat Pho and the Grand Palace sit a short walk apart on the opposite riverbank, so many visitors do all three in one morning using the Tha Tien pier as a hub.
   - q: What's the best time of day to visit?
-    a: >-
-      Early morning for cooler temperatures and fewer crowds, or late afternoon
-      for warm light on the mosaics; sunset views of the illuminated prang are
-      best seen from across the river at Tha Tien.
+    a: Early morning for cooler temperatures and fewer crowds, or late afternoon for warm light on the mosaics; sunset views of the illuminated prang are best seen from across the river at Tha Tien.
   - q: Is there a dress code?
-    a: >-
-      Yes, shoulders and knees must be covered, standard for active Buddhist
-      temples in Thailand; sarongs are typically available to borrow or rent
-      near the entrance if you arrive underdressed.
+    a: Yes, shoulders and knees must be covered, standard for active Buddhist temples in Thailand; sarongs are typically available to borrow or rent near the entrance if you arrive underdressed.
 aiGenerated: true
 updatedDate: '2026-11-27'
 ---

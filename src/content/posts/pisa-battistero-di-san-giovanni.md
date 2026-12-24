@@ -1,10 +1,6 @@
 ---
 title: 'Battistero di San Giovanni: Pisa Travel Guide (4.7★)'
-description: >-
-  The Battistero di San Giovanni in Pisa's Piazza del Duomo is the round,
-  marble-clad building standing between the Leaning Tower and the Cathedral,
-  open daily 9:00 AM to 10:30 PM. 4.7★ (4,463 reviews) — what visitors say,
-  hours, and tips.
+description: The Battistero di San Giovanni in Pisa's Piazza del Duomo is the round, marble-clad building standing between the Leaning Tower and the Cathedral, open daily 9:00 AM to 10:30 PM. 4.7★ (4,463 reviews). What visitors say, hours, and tips.
 country: Italy
 region: Pisa
 category: attraction

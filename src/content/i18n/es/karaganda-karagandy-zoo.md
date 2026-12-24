@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: karaganda-karagandy-zoo
-srcHash: 'da24c13ee52a'
+srcHash: 'd01670ec7eac'
 title: 'Zoológico de Karagandá (Karagandy Zoo): guía de viaje de Karagandá (4.1★)'
 description: El Zoológico de Karagandá, en el centro de Kazajistán, abre esta semana todos los días de 10am a 7pm, aunque el horario puede variar según la temporada. Con una valoración de 4.1★ (3,156 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y algunos consejos prácticos.
 quickAnswer: Esta semana, el Zoológico de Karagandá, en el centro de Kazajistán, abre todos los días de 10am a 7pm, aunque el horario puede variar según la temporada. Entre semana, la franja más tranquila es la última hora, de 6pm a 7pm. Los fines de semana conviene no llegar entre la 1pm y las 6pm, que es cuando suele concentrarse el mayor número de familias.

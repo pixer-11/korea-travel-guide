@@ -68,7 +68,7 @@ The official channels matter here, since Arabic-music concerts in Dubai attract 
 
 Her catalogue spans romantic ballads, upbeat dabke and mijana-style tracks, and the kind of anthemic choruses that a Gulf-based Lebanese and Syrian audience sings along to without needing a lyric screen. Her tours use a live band rather than a backing track, often with strings and percussion sections that stretch songs well beyond their studio length.
 
-Audiences at her shows in the Gulf tend to skew toward families and multi-generational groups rather than a strictly young crowd, and dressing up is part of the evening for many attendees. For anyone who doesn't speak Arabic, the emotional register of the music — romantic longing, celebration, nostalgia for home — carries even when the lyrics don't.
+Audiences at her shows in the Gulf tend to skew toward families and multi-generational groups rather than a strictly young crowd, and dressing up is part of the evening for many attendees. For anyone who doesn't speak Arabic, the emotional register of the music (romantic longing, celebration, nostalgia for home) carries even when the lyrics don't.
 
 ## Eating around City Walk before the show
 

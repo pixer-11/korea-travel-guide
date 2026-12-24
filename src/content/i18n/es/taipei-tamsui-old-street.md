@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: taipei-tamsui-old-street
-srcHash: 'f856d4b29dff'
+srcHash: '4f1bd4bf396c'
 title: 'Calle Vieja de Tamsui: guía de viaje por Taipéi (4.4★)'
 description: En el distrito de Tamsui, en Nuevo Taipéi, la Calle Vieja es un breve tramo peatonal con puestos de comida, tiendas y artistas callejeros. Se llega en pocos minutos a pie desde la estación de metro de Tamsui, última parada de la línea roja Tamsui-Xinyi. Con una valoración de 4.4★ (34,433 reseñas), le contamos qué opinan los visitantes, los horarios y algunos consejos.
 quickAnswer: En el distrito de Tamsui, en Nuevo Taipéi, la Calle Vieja es un breve tramo peatonal con puestos de comida, tiendas y artistas callejeros. Queda a pocos minutos a pie de la estación de metro de Tamsui, donde termina la línea roja Tamsui-Xinyi. Lo ideal es llegar a última hora de la tarde, ir picando de puesto en puesto por la calle Zhongzheng y bajar después a la orilla del río para ver cómo se pone el sol tras el monte Guanyin. Como atrae a muchísima gente, entre semana resulta mucho más cómoda que en fin de semana.

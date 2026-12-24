@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: takamatsu-kagawa-museum
-srcHash: 'b054eb592030'
+srcHash: 'ba721065847f'
 title: 'Museo de Kagawa: guía de viaje de Takamatsu (4.1★)'
 description: El Museo de Kagawa (Kagawa Museum) se encuentra en Tamamochō, en Takamatsu, junto al parque Tamamo y los fosos de agua de mar del castillo de Takamatsu. Con 4.1★ (805 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
 quickAnswer: El Museo de Kagawa (Kagawa Museum) se encuentra en Tamamochō, en Takamatsu, junto al parque Tamamo (Tamamo Park) y los fosos de agua de mar del castillo de Takamatsu. Es el museo prefectural dedicado a la historia, el arte y la cultura de la región, y se llega cómodamente a pie desde la estación JR de Takamatsu y desde la estación Takamatsu-Chikkō de la línea Kotoden. Abre de martes a domingo de 9am–5pm y cierra los lunes. Los fines de semana hay mucha gente durante toda la jornada, así que, si puede, conviene ir entre martes y viernes.

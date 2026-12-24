@@ -1,6 +1,6 @@
 ---
 title: "Castle Mound: Cambridge Travel Guide (4.2★)"
-description: "Castle Mound is a grassy hill with steps on Castle St in Cambridge, just north of the River Cam, and it gives you a wide view over the city's spires in about 15 minutes. 4.2★ (715 reviews) — what visitors say, hours, and tips."
+description: Castle Mound is a grassy hill with steps on Castle St in Cambridge, just north of the River Cam, and it gives you a wide view over the city's spires in about 15 minutes. 4.2★ (715 reviews). What visitors say, hours, and tips.
 country: "United Kingdom"
 region: "Cambridge"
 category: "attraction"

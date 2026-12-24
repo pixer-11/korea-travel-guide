@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: ushuaia-cartel-ushuaia
-srcHash: '0ec90ef8480e'
+srcHash: 'cad92bb1b10b'
 title: 乌斯怀亚地标字牌（Cartel）旅行指南（4.8★）
 description: 乌斯怀亚地标字牌（Cartel Ushuaia）是一座拼出城名的露天字牌，位于火地岛乌斯怀亚的Luis Pedro Fique，来“世界尽头”打卡拍照基本都会到这里。评分4.8★（3,709条评价），本文汇总游客评价、开放时间和实用建议。
 quickAnswer: 乌斯怀亚地标字牌（Cartel Ushuaia）是一座拼出城名的露天字牌，位于火地岛乌斯怀亚的Luis Pedro Fique，来“世界尽头”的游客几乎都会到这里拍照留念。据谷歌目前的信息，这里24小时开放，在字牌前拍照不收任何费用。想拍到没有旁人的画面，通常要稍等片刻，建议预留15–20分钟，拍完再顺路去海湾边走一走。

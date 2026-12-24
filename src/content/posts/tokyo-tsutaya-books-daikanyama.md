@@ -1,6 +1,6 @@
 ---
 title: "Tsutaya Books Daikanyama: Tokyo Travel Guide (4.5★)"
-description: "Tsutaya Books Daikanyama is a three-building bookshop and café complex in Daikanyama, Shibuya, about a five-minute walk from Daikanyama Station on the Tokyu Toyoko Line. 4.5★ (10,041 reviews) — what visitors say, hours, and tips."
+description: Tsutaya Books Daikanyama is a three-building bookshop and café complex in Daikanyama, Shibuya, about a five-minute walk from Daikanyama Station on the Tokyu Toyoko Line. 4.5★ (10,041 reviews). What visitors say, hours, and tips.
 country: "Japan"
 region: "Tokyo"
 category: "hidden-gem"

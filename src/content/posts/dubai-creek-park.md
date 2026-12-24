@@ -1,9 +1,6 @@
 ---
 title: 'Creek Park: Dubai Travel Guide (4.5★)'
-description: >-
-  Creek Park is a large green stretch along Dubai Creek in Umm Hurair, best
-  known for its cable car, kids' play areas, botanical trails, and creek-side
-  dining. 4.5★ (16,035 reviews) — what visitors say, hours, and tips.
+description: Creek Park is a large green stretch along Dubai Creek in Umm Hurair, best known for its cable car, kids' play areas, botanical trails, and creek-side dining. 4.5★ (16,035 reviews). What visitors say, hours, and tips.
 country: United Arab Emirates
 region: Dubai
 category: attraction

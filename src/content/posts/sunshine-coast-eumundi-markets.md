@@ -1,6 +1,6 @@
 ---
 title: "Eumundi Markets: Sunshine Coast Travel Guide (4.5★)"
-description: "Eumundi Markets runs on Memorial Drive in Eumundi, the Sunshine Coast hinterland town about 20 minutes inland from Noosa, and it currently trades only on Wednesdays and Saturdays, 7:30am–2pm. 4.5★ (12,595 reviews) — what visitors say, hours, and tips."
+description: Eumundi Markets runs on Memorial Drive in Eumundi, the Sunshine Coast hinterland town about 20 minutes inland from Noosa, and it currently trades only on Wednesdays and Saturdays, 7:30am–2pm. 4.5★ (12,595 reviews). What visitors say, hours, and tips.
 country: "Australia"
 region: "Sunshine Coast"
 category: "hidden-gem"

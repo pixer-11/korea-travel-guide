@@ -1,9 +1,6 @@
 ---
 title: 'Royal Palace Park: Phnom Penh Travel Guide (4.5★)'
-description: >-
-  Royal Palace Park is the riverside strip of lawns and shade trees running
-  along Sothearos Boulevard in Phnom Penh, right outside the walls of the Royal
-  Palace. 4.5★ (5,653 reviews) — what visitors say, hours, and tips.
+description: Royal Palace Park is the riverside strip of lawns and shade trees running along Sothearos Boulevard in Phnom Penh, right outside the walls of the Royal Palace. 4.5★ (5,653 reviews). What visitors say, hours, and tips.
 country: Cambodia
 region: Phnom Penh
 category: attraction

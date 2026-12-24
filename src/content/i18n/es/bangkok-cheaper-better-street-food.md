@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bangkok-cheaper-better-street-food
-srcHash: '69f4727ac5cd'
+srcHash: '4ed26b5408cd'
 title: 'Comida de calle más barata y mejor: dónde comer en Bangkok'
 description: Diríjase a Soi Silom 20 (Silom Soi 20), un estrecho callejón de almuerzo que sale de Silom Road en Bang Rak, donde encontrará un grupo de puestos que incluye el muy valorado "Cheaper & Better Street Food". Allí le esperan banquitos de plástico, platos únicos económicos y una clientela mayoritariamente formada por oficinistas locales.
 quickAnswer: Diríjase a Soi Silom 20 (Silom Soi 20), un estrecho callejón de almuerzo que sale de Silom Road en Bang Rak, donde encontrará un grupo de puestos que incluye el muy valorado "Cheaper & Better Street Food". Allí le esperan banquitos de plástico, platos únicos económicos y una clientela mayoritariamente formada por oficinistas locales. Vaya entre las 12:00 y las 13:30 en un día de semana, que es cuando el callejón está más animado y la comida más fresca, y lleve billetes pequeños. El acceso más cercano es la estación Sala Daeng del BTS o la estación Silom del MRT, a unos 5-8 minutos a pie.

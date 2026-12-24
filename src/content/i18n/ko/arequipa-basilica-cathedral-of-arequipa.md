@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: arequipa-basilica-cathedral-of-arequipa
-srcHash: 'ac75a477f5ea'
+srcHash: '840d1685e027'
 title: 아레키파 대성당 여행 가이드 (4.7★)
 description: 아레키파 구시가지 아르마스 광장의 북쪽 면 전체를 차지하는 대성당입니다. 4.7★(리뷰 2,035개)를 받은 이곳의 방문객 후기와 운영 시간, 관람 요령을 소개합니다.
 quickAnswer: 아레키파 대성당(Basílica Catedral de Arequipa)은 아레키파 구시가지에 있는 아르마스 광장(Plaza de Armas)의 북쪽 면을 통째로 차지하고 있습니다. 현재 성당 문은 오전 7:00~10:00와 오후 5:00~6:00에 열립니다. 이 시간에 맞춰 일정을 잡으시고, 박물관과 옥상 투어는 시간이 따로 정해져 있으니 출발 전에 입구에서 꼭 확인하시기 바랍니다.

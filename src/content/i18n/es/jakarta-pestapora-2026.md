@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: jakarta-pestapora-2026
-srcHash: '97c3aa01df3d'
+srcHash: '70f68b787eb7'
 title: 'Pestapora 2026: lo esencial del festival de Yakarta'
 description: La quinta edición de Pestapora estaba prevista en Yakarta del 25 al 27 de septiembre de 2026.
 quickAnswer: La quinta edición de Pestapora estaba prevista en Yakarta del 25 al 27 de septiembre de 2026. Boss Creator lo organizó como un festival de música indonesia de varios días y varios escenarios. Su programación se dirigía a un público procedente de toda Indonesia y del resto del Sudeste Asiático.

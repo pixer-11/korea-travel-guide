@@ -1,6 +1,6 @@
 ---
 title: 'Bina Bar: Istanbul Travel Guide'
-description: 'Bina Bar in Istanbul, Turkey — a new/trending spot: what it is, where it is, and how to visit.'
+description: Bina Bar is a three-story nightlife spot in Kadıköy, on Istanbul's Asian side, known for the theatrical entrance garden you cross before you even reach the door — a lit pool with a lion statue standing guard.
 country: Turkey
 region: Istanbul
 category: trendy

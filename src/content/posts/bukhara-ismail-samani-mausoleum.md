@@ -1,9 +1,6 @@
 ---
 title: 'Ismail Samani Mausoleum: Bukhara Travel Guide (4.7★)'
-description: >-
-  The Ismail Samani Mausoleum sits in Bukhara's Samanid Park, open daily
-  8am–6pm, and takes only 20–30 minutes to see properly. 4.7★ (1,737 reviews) —
-  what visitors say, hours, and tips.
+description: The Ismail Samani Mausoleum sits in Bukhara's Samanid Park, open daily 8am–6pm, and takes only 20–30 minutes to see properly. 4.7★ (1,737 reviews). What visitors say, hours, and tips.
 country: Uzbekistan
 region: Bukhara
 category: attraction
@@ -61,13 +58,7 @@ place:
 tags:
   - bukhara
   - Ismail Samani Mausoleum
-quickAnswer: >-
-  The Ismail Samani Mausoleum sits in Bukhara's Samanid Park, open daily
-  8am–6pm, and takes only 20–30 minutes to see properly. Go right at opening —
-  quietest on weekdays 8–9am and weekends 8–10am — before tour buses arrive and
-  the terracotta brickwork gets crowded with cameras. It's free to wander the
-  park grounds around it, making this one of Bukhara's easiest world-class
-  sights to fit into a morning.
+quickAnswer: The Ismail Samani Mausoleum sits in Bukhara's Samanid Park, open daily 8am–6pm, and takes only 20–30 minutes to see properly. Go right at opening (quietest on weekdays 8–9am and weekends 8–10am) before tour buses arrive and the terracotta brickwork gets crowded with cameras. It's free to wander the park grounds around it, making this one of Bukhara's easiest world-class sights to fit into a morning.
 faq:
   - q: How much time do I need at the Ismail Samani Mausoleum?
     a: >-

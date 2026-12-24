@@ -1,9 +1,9 @@
 ---
 lang: zh
 slug: dubai-nobu-the-link-one-za-abeel
-srcHash: '3268d718d48a'
+srcHash: '0786ee5ae9af'
 title: Nobu（One Za'abeel The Link 空中连廊店）：迪拜旅行指南
-description: Nobu 在阿联酋迪拜 One Za'abeel The Link 的新店——一处正当红的新去处：这里是什么、位于何处，以及如何前往游览。
+description: Nobu 在 One Za'abeel The Link 开出的这家新店，是这个日本秘鲁融合料理名牌在迪拜的第三家、也是最新一家分店，坐落于连接 One Za'abeel 双塔、创下吉尼斯世界纪录的悬臂式空中连廊之中，悬于地面 230 米高空。
 quickAnswer: Nobu 在 One Za'abeel The Link 开出的这家新店，是这个日本秘鲁融合料理名牌在迪拜的第三家、也是最新一家分店，坐落于连接 One Za'abeel 双塔、创下吉尼斯世界纪录的悬臂式空中连廊之中，悬于地面 230 米高空。餐厅于 2026 年 1 月开业，凭借俯瞰迪拜市中心（Downtown Dubai）与迪拜国际金融中心（DIFC）的落地窗景观，很快就成了全城最难订到位的餐厅之一。建议尽早预订，着装以商务休闲到精致为宜，并选在日落时分前往，此时光线为城市天际线增色最多。
 faq:
   - q: Nobu（One Za'abeel The Link 店）具体位于哪里？
@@ -20,7 +20,7 @@ faq:
 
 ## 这家 Nobu 有何不同
 
-迪拜此前已有两家 Nobu 餐厅，但都不曾悬于半空。这家新店坐落在 The Link 之中——这条贯穿 One Za'abeel 的空中连廊，正是吉尼斯世界纪录认证的全球最长悬臂式建筑结构。在这里用餐，吃的不只是 Nobu 招牌的黑鳕鱼，更是在 Za'abeel 上空 230 米、悬于两座塔楼之间、仅一层玻璃相隔于城市之外的独特体验。
+迪拜此前已有两家 Nobu 餐厅，但都不曾悬于半空。这家新店坐落在 The Link 之中。这条贯穿 One Za'abeel 的空中连廊，正是吉尼斯世界纪录认证的全球最长悬臂式建筑结构。在这里用餐，吃的不只是 Nobu 招牌的黑鳕鱼，更是在 Za'abeel 上空 230 米、悬于两座塔楼之间、仅一层玻璃相隔于城市之外的独特体验。
 
 这份场景本身就是这家店的全部看点。松久信幸（Nobuyuki Matsuhisa）凭借日本秘鲁融合料理打响了 Nobu 的全球名号，但在这里，建筑本身与杏子酸酒（anzu sour）、酸橘汁腌鱼（ceviche）同样是卖点。这是一家坐落在已然闻名遐迩的工程奇迹之内的目的地餐厅。
 

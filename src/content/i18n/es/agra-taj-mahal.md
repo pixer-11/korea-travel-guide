@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: agra-taj-mahal
-srcHash: '2237fff83668'
+srcHash: '819ac31eb687'
 title: 'Taj Mahal: guía de viaje de Agra (4,6★)'
 description: 'El Taj Mahal se encuentra en Agra, en el barrio de Tajganj, en la orilla sur del río Yamuna. 4,6★ (253.866 opiniones): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Taj Mahal se encuentra en Agra, en el barrio de Tajganj, en la orilla sur del río Yamuna. Se trata de un monumento muy visitado, así que conviene reservar las entradas con horario fijo por internet y elegir el turno del amanecer para evitar tanto el calor como las aglomeraciones. Calcule entre dos y tres horas de visita, más si hace cola para entrar a la cámara interior del mausoleo.

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: guadalajara-jardin-hidalgo
-srcHash: 'f747fb535921'
+srcHash: '1d56d62ca2d6'
 title: 'Jardín Hidalgo: guía de viaje de Guadalajara (4.7★)'
 description: En pleno San Pedro Tlaquepaque, el pueblo artesano de la zona metropolitana de Guadalajara, el Jardín Hidalgo es la plaza principal y reúne una estatua de Miguel Hidalgo, una fuente y bancas a la sombra. Con 4.7★ (12,278 reseñas), aquí encontrará la opinión de los visitantes, el horario y consejos prácticos.
 quickAnswer: En San Pedro Tlaquepaque, el pueblo artesano de la zona metropolitana de Guadalajara, la plaza principal es el Jardín Hidalgo, con una estatua de Miguel Hidalgo, una fuente y bancas a la sombra. Abre las 24 horas y recorrerlo no cuesta nada. Los fines de semana, de 11am a 11pm, hay más gente que nunca; si quiere conseguir una banca, vaya entre semana o un sábado o domingo por la mañana.

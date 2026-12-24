@@ -1,9 +1,6 @@
 ---
 title: 'SkyPoint Observation Deck: Gold Coast Travel Guide (4.5★)'
-description: >-
-  SkyPoint Observation Deck sits on Level 77 of the Q1 building in Surfers
-  Paradise, about 230m above the Gold Coast, with a café and bar inside and
-  weekend nightlife. 4.5★ (13,325 reviews) — what visitors say, hours, and tips.
+description: SkyPoint Observation Deck sits on Level 77 of the Q1 building in Surfers Paradise, about 230m above the Gold Coast, with a café and bar inside and weekend nightlife. 4.5★ (13,325 reviews). What visitors say, hours, and tips.
 country: Australia
 region: Gold Coast
 category: hidden-gem

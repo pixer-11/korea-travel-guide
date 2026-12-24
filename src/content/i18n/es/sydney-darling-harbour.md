@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: sydney-darling-harbour
-srcHash: '4bf41df506ec'
+srcHash: '18519cae072a'
 title: 'Darling Harbour: guía de viaje de Sídney (4.7★)'
 description: Darling Harbour es el recinto portuario situado en el borde occidental del centro financiero de Sídney. Con una valoración de 4.7★ (65,380 reseñas), aquí encontrará qué opinan los visitantes, los horarios y consejos prácticos.
 quickAnswer: Darling Harbour es el recinto portuario que se extiende por el borde occidental del centro financiero (CBD) de Sídney. Desde la estación de Town Hall se llega en unos 10 minutos a pie, y el tren ligero L1 para justo en su lado oeste. Conviene reservar media jornada para recorrer el paseo marítimo y el puente de Pyrmont y visitar alguna de sus grandes atracciones, como el acuario SEA LIFE Sydney o el Museo Marítimo Nacional de Australia. El mejor momento es a última hora de la tarde, cuando anochece y se iluminan las torres de oficinas al otro lado de Cockle Bay.

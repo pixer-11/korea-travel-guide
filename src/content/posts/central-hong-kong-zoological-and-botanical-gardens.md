@@ -1,10 +1,6 @@
 ---
 title: 'Hong Kong Zoological and Botanical Gardens: Central Travel Guide'
-description: >-
-  The Hong Kong Zoological and Botanical Gardens in Central are free and open
-  daily from 6am to 7pm, split into an eastern zoo section and a western
-  greenhouse-and-fountain terrace. 4.3★ (604 reviews) — what visitors say,
-  hours, and tips.
+description: The Hong Kong Zoological and Botanical Gardens in Central are free and open daily from 6am to 7pm, split into an eastern zoo section and a western greenhouse-and-fountain terrace. 4.3★ (604 reviews). What visitors say, hours, and tips.
 country: Hong Kong
 region: Central
 category: attraction
@@ -58,25 +54,15 @@ quickAnswer: >-
   to Hong Kong Park.
 faq:
   - q: Is the Hong Kong Zoological and Botanical Gardens free?
-    a: >-
-      Yes, entry is free and there's no ticket or booking required — just walk
-      in during opening hours.
+    a: Yes, entry is free and there's no ticket or booking required. Just walk in during opening hours.
   - q: What are the opening hours?
-    a: >-
-      The gardens are open daily from 6:00 AM to 7:00 PM, with no difference
-      between weekdays and weekends.
+    a: The gardens are open daily from 6:00 AM to 7:00 PM, with no difference between weekdays and weekends.
   - q: How do I get there from Central MTR station?
-    a: >-
-      Take Exit J2 and walk uphill along Garden Road for about 10–15 minutes;
-      Admiralty Station's Exit C1 is a similar distance.
+    a: Take Exit J2 and walk uphill along Garden Road for about 10–15 minutes; Admiralty Station's Exit C1 is a similar distance.
   - q: How long should I spend here?
-    a: >-
-      Most visitors need 45 minutes to an hour to cover both the zoo section and
-      the botanical/fountain terrace.
+    a: Most visitors need 45 minutes to an hour to cover both the zoo section and the botanical/fountain terrace.
   - q: When is the best time to visit to avoid crowds?
-    a: >-
-      Early morning on a weekday is quietest, when tai chi practitioners and
-      joggers use the grounds before tour groups arrive later in the day.
+    a: Early morning on a weekday is quietest, when tai chi practitioners and joggers use the grounds before tour groups arrive later in the day.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-30'

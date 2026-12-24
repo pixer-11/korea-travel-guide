@@ -1,10 +1,6 @@
 ---
 title: 'Chiang Mai National Museum: Travel Guide (4.2★)'
-description: >-
-  The Chiang Mai National Museum, on the northern edge of the old city near Wat
-  Jet Yot, is the best single stop for understanding Lanna history, Buddhist
-  art, and northern Thai culture before or after exploring the temples. 4.2★
-  (989 reviews) — what visitors say, hours, and tips.
+description: The Chiang Mai National Museum, on the northern edge of the old city near Wat Jet Yot, is the best single stop for understanding Lanna history, Buddhist art, and northern Thai culture before or after exploring the temples. 4.2★ (989 reviews). What visitors say, hours, and tips.
 country: Thailand
 region: Chiang Mai
 category: attraction
@@ -51,28 +47,15 @@ quickAnswer: >-
   change.
 faq:
   - q: How long should I spend at the Chiang Mai National Museum?
-    a: >-
-      Plan on 1.5 to 2 hours to read through the galleries properly, or about an
-      hour if you're only hitting the highlights on the upper floor.
+    a: Plan on 1.5 to 2 hours to read through the galleries properly, or about an hour if you're only hitting the highlights on the upper floor.
   - q: How do I get to the museum from the old city?
-    a: >-
-      It's a short songthaew, Grab, or tuk-tuk ride (roughly 10–15 minutes)
-      north to Chang Phueak, just outside the old city moat and right next to
-      Wat Jet Yot temple.
+    a: It's a short songthaew, Grab, or tuk-tuk ride (roughly 10–15 minutes) north to Chang Phueak, just outside the old city moat and right next to Wat Jet Yot temple.
   - q: What's the best time of day to visit?
-    a: >-
-      Mornings are calmest, before old-city temple tour groups arrive at
-      neighboring Wat Jet Yot. The cooler months (November–February) also make
-      the outdoor courtyard more comfortable.
+    a: Mornings are calmest, before old-city temple tour groups arrive at neighboring Wat Jet Yot. The cooler months (November–February) also make the outdoor courtyard more comfortable.
   - q: Can I combine it with another attraction nearby?
-    a: >-
-      Yes — Wat Jet Yot, the 15th-century seven-spired temple, sits right next
-      to the museum, making it a natural half-day pairing.
+    a: Yes, Wat Jet Yot, the 15th-century seven-spired temple, sits right next to the museum, making it a natural half-day pairing.
   - q: Do I need to book tickets in advance?
-    a: >-
-      No, it's not typically busy enough to require booking. Bring cash for the
-      entrance fee and check current hours and pricing before you go, as these
-      can change.
+    a: No, it's not typically busy enough to require booking. Bring cash for the entrance fee and check current hours and pricing before you go, as these can change.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-30'

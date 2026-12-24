@@ -1,10 +1,6 @@
 ---
 title: 'Otres Beach: Sihanoukville Travel Guide (4.1★)'
-description: >-
-  Otres Beach is Sihanoukville's calmer alternative to the casino-lined main
-  beach — a long stretch of white sand shaded by tamarisk and casuarina trees,
-  backed by low-key beach bars rather than high-rises. 4.1★ (886 reviews) — what
-  visitors say, hours, and tips.
+description: Otres Beach is Sihanoukville's calmer alternative to the casino-lined main beach — a long stretch of white sand shaded by tamarisk and casuarina trees, backed by low-key beach bars rather than high-rises. 4.1★ (886 reviews). What visitors say, hours, and tips.
 country: Cambodia
 region: Sihanoukville
 category: attraction
@@ -63,26 +59,15 @@ quickAnswer: >-
   hours with family.
 faq:
   - q: How do I get to Otres Beach from Sihanoukville?
-    a: >-
-      It's about 6-7 km southeast of the city center. A tuk-tuk takes 15-20
-      minutes; agree the fare beforehand or book through Grab/PassApp for a
-      fixed price.
+    a: It's about 6-7 km southeast of the city center. A tuk-tuk takes 15-20 minutes; agree the fare beforehand or book through Grab/PassApp for a fixed price.
   - q: What's the difference between Otres 1 and Otres 2?
-    a: >-
-      Otres 1 has more bars, guesthouses, and nightlife; Otres 2 is quieter and
-      better for long walks or a calmer swim.
+    a: Otres 1 has more bars, guesthouses, and nightlife; Otres 2 is quieter and better for long walks or a calmer swim.
   - q: When is the best time to visit Otres Beach?
-    a: >-
-      Dry season, November to April, gives the most reliable weather. For fewer
-      crowds, go before 9am or after 4pm any day of the week.
+    a: Dry season, November to April, gives the most reliable weather. For fewer crowds, go before 9am or after 4pm any day of the week.
   - q: Is Otres Beach good for swimming?
-    a: >-
-      Yes — the water is generally calm and shallow near shore for a good
-      stretch, making it manageable for casual swimmers and families.
+    a: Yes, the water is generally calm and shallow near shore for a good stretch, making it manageable for casual swimmers and families.
   - q: Can I visit nearby islands from Otres Beach?
-    a: >-
-      Yes, several operators run boat and kayak trips from Otres out to Koh Ta
-      Kiev and other nearby islands, usually as a half-day trip.
+    a: Yes, several operators run boat and kayak trips from Otres out to Koh Ta Kiev and other nearby islands, usually as a half-day trip.
 aiGenerated: true
 draft: false
 firsthandOn: '2026-11-01'

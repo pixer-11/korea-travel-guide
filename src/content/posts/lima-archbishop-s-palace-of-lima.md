@@ -1,6 +1,6 @@
 ---
 title: "Archbishop's Palace of Lima: Travel Guide (4.6★)"
-description: "The Archbishop's Palace of Lima stands on the Plaza Mayor in Lima's Historic Centre, right beside the Cathedral, and its main entrance is on Jirón Carabaya. 4.6★ (383 reviews) — what visitors say, hours, and tips."
+description: The Archbishop's Palace of Lima stands on the Plaza Mayor in Lima's Historic Centre, right beside the Cathedral, and its main entrance is on Jirón Carabaya. 4.6★ (383 reviews). What visitors say, hours, and tips.
 country: "Peru"
 region: "Lima"
 category: "hidden-gem"

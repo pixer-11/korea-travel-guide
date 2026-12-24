@@ -1,6 +1,6 @@
 ---
 title: "Trajan Fountain: Selcuk Travel Guide (4.8★)"
-description: "Trajan Fountain stands on Curetes Street inside the ancient city of Ephesus, a few kilometres outside Selçuk town. 4.8★ (277 reviews) — what visitors say, hours, and tips."
+description: Trajan Fountain stands on Curetes Street inside the ancient city of Ephesus, a few kilometres outside Selçuk town. 4.8★ (277 reviews). What visitors say, hours, and tips.
 country: "Turkey"
 region: "Selcuk"
 category: "hidden-gem"

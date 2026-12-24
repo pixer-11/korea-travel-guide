@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: taupo-lake-taupo-scenic-lookout
-srcHash: '05ae48db6ee9'
+srcHash: '0738edf768c2'
 title: 陶波湖观景台旅行指南（4.5★）
 description: 陶波湖观景台（Lake Taupo Scenic Lookout）位于陶波南缘的Wharewaka，隔着新西兰第一大湖遥望汤加里罗国家公园的群峰。4.5★（290条评价），汇总游客评价、开放时间和实用贴士。
 quickAnswer: 陶波湖观景台（Lake Taupo Scenic Lookout）位于陶波（Taupō）南缘的Wharewaka，从这里越过新西兰第一大湖，可以望见汤加里罗国家公园的几座火山。观景台全天24小时开放。工作日一般上午10点–11点人最少，周末则是早上7点–9点和晚上8点–11点最清静。停留15–30分钟就够了；如果想等山峰从云后露出来，就多留些时间。

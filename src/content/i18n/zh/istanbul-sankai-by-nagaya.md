@@ -1,9 +1,9 @@
 ---
 lang: zh
 slug: istanbul-sankai-by-nagaya
-srcHash: 'def826a0a503'
+srcHash: '191e4853616b'
 title: Sankai by Nagaya伊斯坦布尔旅行指南
-description: Sankai by Nagaya坐落在土耳其伊斯坦布尔，是一处新兴热门去处——这里介绍它是什么、位于何处，以及如何前往品鉴。
+description: Sankai by Nagaya是一家藏身于Bebek Hotel by The Stay内部的日式主厨精选料理（omakase）餐厅，坐落在伊斯坦布尔博斯普鲁斯海峡沿岸的贝贝克（Bebek）街区，主理人是米其林星级主厨永山佳纯（Yoshizumi Nagaya）。
 quickAnswer: Sankai by Nagaya是一家藏身于Bebek Hotel by The Stay内部的日式主厨精选料理（omakase）餐厅，坐落在伊斯坦布尔博斯普鲁斯海峡沿岸的贝贝克（Bebek）街区，主理人是米其林星级主厨永山佳纯（Yoshizumi Nagaya）。这里走的是精雕细琢的小型用餐路线，并非随到随吃的餐馆，需要提前预约。由于这一概念仍在磨合完善中，具体营业时间和用餐时段请务必出发前直接向酒店确认。
 faq:
   - q: Sankai by Nagaya具体位于哪里？

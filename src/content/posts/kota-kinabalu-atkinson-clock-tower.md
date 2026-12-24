@@ -1,10 +1,6 @@
 ---
 title: 'Atkinson Clock Tower: Kota Kinabalu Travel Guide (4.3★)'
-description: >-
-  Atkinson Clock Tower is a small 1905 wooden landmark on Signal Hill Road in
-  downtown Kota Kinabalu, worth a 10–15 minute stop on your way up to the Signal
-  Hill Observatory Platform. 4.3★ (1,660 reviews) — what visitors say, hours,
-  and tips.
+description: Atkinson Clock Tower is a small 1905 wooden landmark on Signal Hill Road in downtown Kota Kinabalu, worth a 10–15 minute stop on your way up to the Signal Hill Observatory Platform. 4.3★ (1,660 reviews). What visitors say, hours, and tips.
 country: Malaysia
 region: Kota Kinabalu
 category: attraction
@@ -80,29 +76,15 @@ quickAnswer: >-
   hour, since crowd data shows weekends stay calm all day.
 faq:
   - q: How much time should I budget for the Atkinson Clock Tower?
-    a: >-
-      About 10–15 minutes for the tower itself. Most visitors combine it with
-      the nearby Signal Hill Observatory Platform for a half-hour to an hour
-      total.
+    a: About 10–15 minutes for the tower itself. Most visitors combine it with the nearby Signal Hill Observatory Platform for a half-hour to an hour total.
   - q: Is there an entrance fee?
-    a: >-
-      No, it's free to view from the street and surrounding grounds — there's no
-      ticket booth or gate.
+    a: No, it's free to view from the street and surrounding grounds. There's no ticket booth or gate.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekdays between 12pm and 1pm are the calmest. On weekends, crowds stay
-      fairly steady all day (7am–7pm), with the busiest hours generally 9am to
-      12pm and 1pm to 6pm.
+    a: Weekdays between 12pm and 1pm are the calmest. On weekends, crowds stay fairly steady all day (7am–7pm), with the busiest hours generally 9am to 12pm and 1pm to 6pm.
   - q: How do I get there from downtown Kota Kinabalu?
-    a: >-
-      It's an easy 10-minute walk from the Gaya Street/Atkinson roundabout area
-      up Jalan Bukit Bendera (Signal Hill Road), or a short Grab/taxi ride from
-      most hotels.
+    a: It's an easy 10-minute walk from the Gaya Street/Atkinson roundabout area up Jalan Bukit Bendera (Signal Hill Road), or a short Grab/taxi ride from most hotels.
   - q: What else is nearby?
-    a: >-
-      The Signal Hill Observatory Platform is a few minutes further uphill, and
-      Gaya Street's market area is an easy walk away — both pair well with a
-      clock tower visit.
+    a: The Signal Hill Observatory Platform is a few minutes further uphill, and Gaya Street's market area is an easy walk away — both pair well with a clock tower visit.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-12'

@@ -1,10 +1,6 @@
 ---
 title: 'Senado Square: Macau Peninsula Travel Guide (4.3★)'
-description: >-
-  Senado Square (Largo do Senado) is the open-24-hours main square of the Macau
-  Peninsula, at the heart of the UNESCO-listed Historic Centre of Macao, just
-  off Avenida de Almeida Ribeiro. 4.3★ (15,589 reviews) — what visitors say,
-  hours, and tips.
+description: Senado Square (Largo do Senado) is the open-24-hours main square of the Macau Peninsula, at the heart of the UNESCO-listed Historic Centre of Macao, just off Avenida de Almeida Ribeiro. 4.3★ (15,589 reviews). What visitors say, hours, and tips.
 country: Macau
 region: Macau Peninsula
 category: attraction

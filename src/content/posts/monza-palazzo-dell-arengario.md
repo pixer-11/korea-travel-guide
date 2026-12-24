@@ -1,6 +1,6 @@
 ---
 title: 'Palazzo dell''Arengario: Monza Travel Guide (4.4★)'
-description: Palazzo dell'Arengario is Monza's medieval former town hall on Piazza Roma, right where Via Italia meets the historic centre. 4.4★ (3,130 reviews) — what visitors say, hours, and tips.
+description: Palazzo dell'Arengario is Monza's medieval former town hall on Piazza Roma, right where Via Italia meets the historic centre. 4.4★ (3,130 reviews). What visitors say, hours, and tips.
 country: Italy
 region: Monza
 category: attraction

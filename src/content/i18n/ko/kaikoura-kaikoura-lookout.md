@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: kaikoura-kaikoura-lookout
-srcHash: '20c0c6a7f14d'
+srcHash: '3940573befec'
 title: 카이코우라 전망대 여행 가이드 (4.7★)
 description: 카이코우라 전망대는 카이코우라 사우스 베이의 274 Scarborough Street, 마을 위 언덕에 있습니다. 평점 4.7★(리뷰 628개)를 받은 이곳의 방문객 후기와 운영 시간, 방문 팁을 정리했습니다.
 quickAnswer: 카이코우라 전망대(Kaikoura Lookout)는 카이코우라 사우스 베이의 마을 위 언덕에 있으며, 주소는 274 Scarborough Street입니다. 이곳에서는 두 만과 카이코우라 반도, 시워드 카이코우라 산맥이 한자리에서 모두 내려다보입니다. 주말에는 오전 7시~9시가 가장 한산합니다. 낮 12시부터 밤 11시까지는 사람이 몰리는 시간대이니 되도록 피하는 것이 좋습니다.

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: ollantaytambo-plaza-de-armas-de-ollantaytambo
-srcHash: '00f6e0d9f808'
+srcHash: '3bae56aeae15'
 title: 'Plaza de Armas de Ollantaytambo: guía de viaje (4.7★)'
 description: 'En el extremo occidental del Valle Sagrado del Perú se alza Ollantaytambo, un pueblo de trazado inca cuya plaza principal es la Plaza de Armas, un espacio público y abierto por el que se puede pasear a cualquier hora. 4.7★ (2,833 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: La Plaza de Armas es la plaza principal de Ollantaytambo, el pueblo de trazado inca situado en el extremo occidental del Valle Sagrado del Perú. Al tratarse de un espacio público y abierto, se puede recorrer a cualquier hora. Bastan entre 30–60 minutos para conocerla. Desde allí, las ruinas de Ollantaytambo quedan a pocos minutos a pie, y la estación de tren hacia Machu Picchu, a unos 15 minutos cuesta abajo.

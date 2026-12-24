@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bhubaneswar-world-athletics-continental-tour-silver-meet-indian-open
-srcHash: 'f81ff2ec055b'
+srcHash: 'f3b271757b5d'
 title: 'Mitin Plata del World Athletics Continental Tour (Indian Open) en Bhubaneswar: lo esencial'
 description: El Indian Open, primer mitin de categoría Plata del World Athletics Continental Tour celebrado en la India, tenía como fecha el 22 de agosto de 2026 en el Estadio Kalinga de Bhubaneswar. Supuso un ascenso respecto al mitin de categoría Bronce que la ciudad acogió en 2025.
 quickAnswer: El Indian Open, primer mitin de categoría Plata del World Athletics Continental Tour en la India, tenía como fecha el 22 de agosto de 2026 en el Estadio Kalinga de Bhubaneswar. Supuso un ascenso respecto al mitin de categoría Bronce que acogió el mismo estadio en 2025. Los organizadores anunciaron una sola jornada de atletismo internacional, con el grueso de las pruebas por la tarde-noche. Las entradas, los horarios de apertura de puertas y el programa completo se dieron a conocer a través de los canales oficiales de World Athletics y de los organismos deportivos de Odisha.

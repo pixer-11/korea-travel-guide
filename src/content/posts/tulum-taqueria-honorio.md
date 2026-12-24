@@ -1,6 +1,6 @@
 ---
 title: "Taqueria Honorio: Where to Eat in Tulum (4.7★)"
-description: "Taqueria Honorio is a morning-to-mid-afternoon taquería on Satélite Sur in Tulum Centro, the town grid rather than the beach Hotel Zone. 4.7★ (3,682 reviews) — what visitors say, hours, and tips."
+description: Taqueria Honorio is a morning-to-mid-afternoon taquería on Satélite Sur in Tulum Centro, the town grid rather than the beach Hotel Zone. 4.7★ (3,682 reviews). What visitors say, hours, and tips.
 country: "Mexico"
 region: "Tulum"
 category: "restaurant"

@@ -1,10 +1,6 @@
 ---
 title: 'Busan Tower: Travel Guide (4.2★)'
-description: >-
-  Busan Tower sits atop Yongdusan Park in Jung-gu, giving you a 360-degree view
-  over the harbor, Nampo-dong rooftops, and the hills beyond for the price of a
-  short elevator ride. 4.2★ (9,998 reviews) — what visitors say, hours, and
-  tips.
+description: Busan Tower sits atop Yongdusan Park in Jung-gu, giving you a 360-degree view over the harbor, Nampo-dong rooftops, and the hills beyond for the price of a short elevator ride. 4.2★ (9,998 reviews). What visitors say, hours, and tips.
 country: South Korea
 region: Busan
 category: attraction
@@ -51,13 +47,7 @@ place:
 tags:
   - busan
   - viewpoint
-quickAnswer: >-
-  Busan Tower sits atop Yongdusan Park in Jung-gu, giving you a 360-degree view
-  over the harbor, Nampo-dong rooftops, and the hills beyond for the price of a
-  short elevator ride. It's open daily 10am–10pm and gets packed on weekend
-  afternoons — go on a weekday, or after 9pm on weekends, when the crowds have
-  thinned but the tower's still lit up. Budget an hour, including the walk up
-  through the park.
+quickAnswer: Busan Tower sits atop Yongdusan Park in Jung-gu, giving you a 360-degree view over the harbor, Nampo-dong rooftops, and the hills beyond for the price of a short elevator ride. It's open daily 10am–10pm and gets packed on weekend afternoons. Go on a weekday, or after 9pm on weekends, when the crowds have thinned but the tower's still lit up. Budget an hour, including the walk up through the park.
 faq:
   - q: What are Busan Tower's opening hours?
     a: 'It''s open every day from 10am to 10pm, with no midday closure.'

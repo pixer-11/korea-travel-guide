@@ -1,6 +1,6 @@
 ---
 title: "Miniature World: Victoria Travel Guide (4.6★)"
-description: "Miniature World is a museum of hand-built dioramas and model railways at 649 Humboldt St, set in the Fairmont Empress building on Victoria's Inner Harbour in downtown Victoria. 4.6★ (3,687 reviews) — what visitors say, hours, and tips."
+description: Miniature World is a museum of hand-built dioramas and model railways at 649 Humboldt St, set in the Fairmont Empress building on Victoria's Inner Harbour in downtown Victoria. 4.6★ (3,687 reviews). What visitors say, hours, and tips.
 country: "Canada"
 region: "Victoria"
 category: "attraction"

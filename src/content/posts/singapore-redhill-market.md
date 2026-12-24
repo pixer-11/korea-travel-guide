@@ -1,6 +1,6 @@
 ---
 title: "Redhill Market: Singapore Travel Guide (4.2★)"
-description: "Redhill Market sits at 79 Redhill Lane in Singapore's Bukit Merah district, a short walk from Redhill MRT on the East-West Line. 4.2★ (3,648 reviews) — what visitors say, hours, and tips."
+description: Redhill Market sits at 79 Redhill Lane in Singapore's Bukit Merah district, a short walk from Redhill MRT on the East-West Line. 4.2★ (3,648 reviews). What visitors say, hours, and tips.
 country: "Singapore"
 region: "Singapore"
 category: "hidden-gem"

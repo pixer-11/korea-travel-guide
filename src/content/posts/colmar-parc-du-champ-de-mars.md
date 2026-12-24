@@ -1,9 +1,6 @@
 ---
 title: 'Parc du Champ de Mars: Colmar Travel Guide (4.5★)'
-description: >-
-  Parc du Champ de Mars is Colmar's main green space, a few minutes' walk east
-  of the Old Town on Avenue de la République, open around the clock. 4.5★ (7,450
-  reviews) — what visitors say, hours, and tips.
+description: Parc du Champ de Mars is Colmar's main green space, a few minutes' walk east of the Old Town on Avenue de la République, open around the clock. 4.5★ (7,450 reviews). What visitors say, hours, and tips.
 country: France
 region: Colmar
 category: hidden-gem

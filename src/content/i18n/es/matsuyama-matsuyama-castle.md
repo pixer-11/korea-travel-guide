@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: matsuyama-matsuyama-castle
-srcHash: '9470dba8e4c7'
+srcHash: 'd99302a2bc2b'
 title: 'Castillo de Matsuyama: guía de viaje (4.5★)'
 description: 'En pleno centro de Matsuyama (Ehime), el castillo corona el monte Katsuyama y se sube en telesilla, en teleférico o a pie en 20–30 minutos desde la calle comercial de Okaido. 4.5★ (17,272 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En pleno centro de Matsuyama (Ehime), el castillo corona el monte Katsuyama. Para llegar hasta él puede tomar el telesilla o el teleférico, o bien subir a pie en 20–30 minutos desde la calle comercial de Okaido. La torre del homenaje abre todos los días del año de 9:00 AM a 4:30 PM. Entre semana, la franja más tranquila va de 9am a 10am; los fines de semana conviene evitar el intervalo de 11am a 3pm, cuando se concentra más gente.

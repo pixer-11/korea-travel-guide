@@ -1,6 +1,6 @@
 ---
 title: "Mirador de Rataquenua: Huaraz Travel Guide (4.3★)"
-description: "Mirador de Rataquenua is a hilltop viewpoint on the southeast edge of Huaraz, marked by a large cross. 4.3★ (980 reviews) — what visitors say, hours, and tips."
+description: Mirador de Rataquenua is a hilltop viewpoint on the southeast edge of Huaraz, marked by a large cross. 4.3★ (980 reviews). What visitors say, hours, and tips.
 country: "Peru"
 region: "Huaraz"
 category: "attraction"

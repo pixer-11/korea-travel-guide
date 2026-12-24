@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: wan-chai-wan-chai-pak-tai-temple
-srcHash: '84f60fde997f'
+srcHash: '5b2d70075e1e'
 title: 'Templo Pak Tai de Wan Chai: guía de viaje (4,5★)'
 description: 'El templo Pak Tai de Wan Chai se encuentra en Lung On Street, a pocos minutos a pie de la salida del metro (MTR) de Tin Hau, y abre todos los días de 8:00 a 17:00. 4,5★ (421 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El templo Pak Tai de Wan Chai se encuentra en Lung On Street, a pocos minutos a pie de la salida del metro (MTR) de Tin Hau, y abre todos los días de 8:00 a 17:00. El momento de mayor calma es entre las 8:00 y las 10:00, tanto entre semana como los fines de semana, así que una visita temprana permite disfrutar del humo del incienso y del patio en silencio sin la afluencia de público que hay entre las 14:00 y las 16:00 entre semana y entre las 11:00 y las 16:00 los fines de semana. Calcule entre 20 y 30 minutos, salvo que se detenga a observar a los encargados del templo en su trabajo.

@@ -1,6 +1,6 @@
 ---
 title: "Acorn Street: Boston Travel Guide (4.7★)"
-description: "Acorn Street is a single-block cobblestone lane on Beacon Hill in Boston, running between West Cedar Street and Willow Street, a short walk uphill from Charles/MGH station on the Red Line. 4.7★ (203 reviews) — what visitors say, hours, and tips."
+description: Acorn Street is a single-block cobblestone lane on Beacon Hill in Boston, running between West Cedar Street and Willow Street, a short walk uphill from Charles/MGH station on the Red Line. 4.7★ (203 reviews). What visitors say, hours, and tips.
 country: "United States"
 region: "Boston"
 category: "hidden-gem"

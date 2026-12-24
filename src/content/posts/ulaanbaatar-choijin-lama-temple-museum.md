@@ -1,6 +1,6 @@
 ---
 title: "Choijin Lama Temple Museum: Ulaanbaatar Travel Guide (4.4★)"
-description: "Choijin Lama Temple Museum is on Genden St in central Ulaanbaatar's Sükhbaatar district, a few minutes' walk south of Sükhbaatar Square. 4.4★ (867 reviews) — what visitors say, hours, and tips."
+description: Choijin Lama Temple Museum is on Genden St in central Ulaanbaatar's Sükhbaatar district, a few minutes' walk south of Sükhbaatar Square. 4.4★ (867 reviews). What visitors say, hours, and tips.
 country: "Mongolia"
 region: "Ulaanbaatar"
 category: "attraction"

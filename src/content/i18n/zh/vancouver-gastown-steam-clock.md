@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: vancouver-gastown-steam-clock
-srcHash: '0628d3e51ac6'
+srcHash: '8467708f0120'
 title: 煤气镇蒸汽钟：温哥华旅行指南（4.5★）
 description: 煤气镇蒸汽钟位于温哥华煤气镇305 Water St，从海滨站（Waterfront Station）往东步行片刻即到。评分4.5★（29,313条评价），游客口碑、开放时间和参观贴士都在这里。
 quickAnswer: 煤气镇蒸汽钟位于温哥华煤气镇305 Water St，从海滨站（Waterfront Station）往东走几步就到。它就立在街边，全天24小时都能观赏，每15分钟鸣响一次。工作日早上7点至8点、晚上10点至11点人最少；周末上午11点至晚上9点街角挤满游客，最好避开。

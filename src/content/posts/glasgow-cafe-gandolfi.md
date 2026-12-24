@@ -1,6 +1,6 @@
 ---
 title: "Cafe Gandolfi: Glasgow Travel Guide (4.6★)"
-description: "Cafe Gandolfi is a well-known bistro at 64 Albion Street in Glasgow's Merchant City. 4.6★ (1,785 reviews) — what visitors say, hours, and tips."
+description: Cafe Gandolfi is a well-known bistro at 64 Albion Street in Glasgow's Merchant City. 4.6★ (1,785 reviews). What visitors say, hours, and tips.
 country: "United Kingdom"
 region: "Glasgow"
 category: "trendy"

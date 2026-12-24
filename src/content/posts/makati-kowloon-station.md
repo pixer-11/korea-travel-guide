@@ -1,6 +1,6 @@
 ---
 title: 'Kowloon Station: Where to Eat in Makati'
-description: 'Kowloon Station in Makati, Philippines — a new/trending spot: what it is, where it is, and how to visit.'
+description: Kowloon Station is the new dimsum-and-roasts concept from the family behind Hai Shin Lou, one of Makati's long-established Cantonese houses, and it's already one of the most talked-about openings in the neighborhood in 2026.
 country: Philippines
 region: Makati
 category: restaurant
@@ -16,10 +16,10 @@ heroImage:
 tags:
   - makati
   - new & trending
-quickAnswer: Kowloon Station is the new dimsum-and-roasts concept from the family behind Hai Shin Lou, one of Makati's long-established Cantonese houses, and it's already one of the most talked-about openings in the neighborhood in 2026. Go for steamer baskets of dimsum and glossy roasted meats — but call ahead or check their booking channel first, since exact hours and reservation policy can shift as a new restaurant settles in. Expect a wait if you arrive at peak lunch or dinner without a reservation.
+quickAnswer: Kowloon Station is the new dimsum-and-roasts concept from the family behind Hai Shin Lou, one of Makati's long-established Cantonese houses, and it's already one of the most talked-about openings in the neighborhood in 2026. Go for steamer baskets of dimsum and glossy roasted meats, but call ahead or check their booking channel first, since exact hours and reservation policy can shift as a new restaurant settles in. Expect a wait if you arrive at peak lunch or dinner without a reservation.
 faq:
   - q: Is Kowloon Station related to Hai Shin Lou?
-    a: Yes — it's a new concept opened by the next generation of the family behind Hai Shin Lou, one of Makati's established Cantonese restaurants, focused specifically on dimsum and roasted meats.
+    a: Yes, it's a new concept opened by the next generation of the family behind Hai Shin Lou, one of Makati's established Cantonese restaurants, focused specifically on dimsum and roasted meats.
   - q: Do I need a reservation?
     a: Given the buzz around its 2026 opening, booking ahead is strongly recommended, especially for weekend dinners and weekday lunch peaks. Confirm the restaurant's current reservation process before heading over, as this can change in a new restaurant's early months.
   - q: What should I order?

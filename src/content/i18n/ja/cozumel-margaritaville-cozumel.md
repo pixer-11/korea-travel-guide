@@ -1,7 +1,7 @@
 ---
 lang: ja
 slug: cozumel-margaritaville-cozumel
-srcHash: '12fe30398dbd'
+srcHash: 'b429f5569f8b'
 title: マルガリータヴィル：コスメルで食事をするなら（4.4★）
 description: マルガリータヴィル・コスメル（Margaritaville Cozumel）は、サン・ミゲル中心部から南へ下ったクルーズターミナル地区にあるアメリカ料理のレストランです。場所はカレテラ・コステラ・スル（Carretera Costera Sur）のkm 4.5で、評価は4.4★（2,173件）。口コミの傾向、営業時間、訪れる際のコツをまとめました。
 quickAnswer: マルガリータヴィル・コスメル（Margaritaville Cozumel）は、カレテラ・コステラ・スル（Carretera Costera Sur）のkm 4.5に店を構えるアメリカ料理のレストランです。サン・ミゲル（San Miguel）中心部の南に広がるクルーズターミナル地区にあります。営業時間は毎日午前9時から午後6時までで、金曜日だけは午後8時まで開いています。平日は午後4時から閉店までがもっとも落ち着いており、週末は一日を通して空いています。

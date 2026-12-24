@@ -1,10 +1,6 @@
 ---
 title: 'Centro Cívico: Bariloche Travel Guide (4.6★)'
-description: >-
-  Centro Cívico Bariloche is the stone-and-timber main square of San Carlos de
-  Bariloche, at Libertad 56 on the edge of Lake Nahuel Huapi, and the square
-  itself is open around the clock. 4.6★ (12,348 reviews) — what visitors say,
-  hours, and tips.
+description: Centro Cívico Bariloche is the stone-and-timber main square of San Carlos de Bariloche, at Libertad 56 on the edge of Lake Nahuel Huapi, and the square itself is open around the clock. 4.6★ (12,348 reviews). What visitors say, hours, and tips.
 country: Argentina
 region: Bariloche
 category: attraction

@@ -1,9 +1,6 @@
 ---
 title: 'Phong Nha Cave: Travel Guide (4.7★)'
-description: >-
-  Phong Nha Cave is the show cave inside Phong Nha-Ke Bang National Park,
-  reached by a short boat ride up the Son River from Phong Nha town. 4.7★ (2,981
-  reviews) — what visitors say, hours, and tips.
+description: Phong Nha Cave is the show cave inside Phong Nha-Ke Bang National Park, reached by a short boat ride up the Son River from Phong Nha town. 4.7★ (2,981 reviews). What visitors say, hours, and tips.
 country: Vietnam
 region: Phong Nha
 category: attraction
@@ -44,30 +41,15 @@ quickAnswer: >-
   build by mid-morning.
 faq:
   - q: How do I get to Phong Nha Cave?
-    a: >-
-      Take a boat from the pier in Phong Nha town up the Son River — about a
-      30-minute ride to the cave entrance. Most travelers base themselves in
-      Phong Nha town, reachable by road from Đồng Hới, the nearest city with an
-      airport and train station.
+    a: Take a boat from the pier in Phong Nha town up the Son River — about a 30-minute ride to the cave entrance. Most travelers base themselves in Phong Nha town, reachable by road from Đồng Hới, the nearest city with an airport and train station.
   - q: How long should I spend at Phong Nha Cave?
-    a: >-
-      Plan for half a day including the boat ride there and back. The cave
-      portion itself, from entrance to exit, takes roughly an hour.
+    a: Plan for half a day including the boat ride there and back. The cave portion itself, from entrance to exit, takes roughly an hour.
   - q: What's the best time to visit?
-    a: >-
-      Go in the dry season, roughly February to August, when river levels keep
-      the full cave accessible. Arrive early morning on weekdays to avoid
-      tour-bus crowds that build by mid-morning.
+    a: Go in the dry season, roughly February to August, when river levels keep the full cave accessible. Arrive early morning on weekdays to avoid tour-bus crowds that build by mid-morning.
   - q: Is Phong Nha Cave worth visiting compared to Paradise Cave?
-    a: >-
-      They're different experiences — Phong Nha is a river cave you enter by
-      boat, while Paradise Cave is a dry cave you walk through. Many visitors do
-      both in one trip since they're about 30 minutes apart.
+    a: They're different experiences. Phong Nha is a river cave you enter by boat, while Paradise Cave is a dry cave you walk through. Many visitors do both in one trip since they're about 30 minutes apart.
   - q: Do I need to book a boat in advance?
-    a: >-
-      It's usually possible to arrange a boat on arrival at the pier, priced per
-      boat rather than per person, so it helps to team up with other travelers
-      to share the cost.
+    a: It's usually possible to arrange a boat on arrival at the pier, priced per boat rather than per person, so it helps to team up with other travelers to share the cost.
 aiGenerated: true
 draft: false
 updatedDate: '2026-10-31'

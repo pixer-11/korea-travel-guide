@@ -1,6 +1,6 @@
 ---
 title: "Piazza delle Erbe: Verona Travel Guide (4.7★)"
-description: "Piazza delle Erbe is Verona's oldest square, a long market plaza in the historic centre built on the site of the Roman forum. 4.7★ (21,207 reviews) — what visitors say, hours, and tips."
+description: Piazza delle Erbe is Verona's oldest square, a long market plaza in the historic centre built on the site of the Roman forum. 4.7★ (21,207 reviews). What visitors say, hours, and tips.
 country: "Italy"
 region: "Verona"
 category: "hidden-gem"

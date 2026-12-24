@@ -39,30 +39,15 @@ quickAnswer: >-
   weekday to beat both the heat and the crowds.
 faq:
   - q: How do I get to Batu Caves from central Kuala Lumpur?
-    a: >-
-      Take the KTM Komuter train from KL Sentral toward Batu Caves — it's
-      roughly a 30-minute ride and the station is right at the base of the
-      steps. Grab/taxi takes 25–40 minutes depending on traffic and costs more.
+    a: Take the KTM Komuter train from KL Sentral toward Batu Caves. It's roughly a 30-minute ride and the station is right at the base of the steps. Grab/taxi takes 25–40 minutes depending on traffic and costs more.
   - q: How much does it cost to enter Batu Caves?
-    a: >-
-      The main Temple Cave and staircase are free to visit as an open shrine.
-      The Dark Cave guided walk and any museum add-ons charge a separate small
-      fee, which can change, so confirm current pricing at the ticket booths on
-      arrival.
+    a: The main Temple Cave and staircase are free to visit as an open shrine. The Dark Cave guided walk and any museum add-ons charge a separate small fee, which can change, so confirm current pricing at the ticket booths on arrival.
   - q: How long should I plan to spend there?
-    a: >-
-      Budget 1.5–2 hours for the stairs, Temple Cave, and surrounding shrines;
-      add 45 minutes to an hour if you're doing the Dark Cave guided tour.
+    a: Budget 1.5–2 hours for the stairs, Temple Cave, and surrounding shrines; add 45 minutes to an hour if you're doing the Dark Cave guided tour.
   - q: What's the best time of day to visit?
-    a: >-
-      Go early, ideally before 9am on a weekday, to avoid both the midday heat
-      on the exposed staircase and the thickest crowds, which build through late
-      morning and on weekends.
+    a: Go early, ideally before 9am on a weekday, to avoid both the midday heat on the exposed staircase and the thickest crowds, which build through late morning and on weekends.
   - q: Is Batu Caves suitable for kids or people with mobility issues?
-    a: >-
-      The 272 open-air steps have no elevator alternative, so it's a genuine
-      climb — manageable for most fit visitors and kids, but difficult for
-      anyone with mobility limitations.
+    a: The 272 open-air steps have no elevator alternative, so it's a genuine climb — manageable for most fit visitors and kids, but difficult for anyone with mobility limitations.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-12'

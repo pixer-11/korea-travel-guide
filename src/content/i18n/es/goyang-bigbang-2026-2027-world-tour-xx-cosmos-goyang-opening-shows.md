@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: goyang-bigbang-2026-2027-world-tour-xx-cosmos-goyang-opening-shows
-srcHash: '3f7b85f50d40'
+srcHash: '40eb7dd43743'
 title: 'BIGBANG, gira mundial 2026-2027 «XX: COSMOS»: claves de los conciertos inaugurales en Goyang (Goyang)'
 description: 'BIGBANG tenía previsto ofrecer tres conciertos en el Estadio de Goyang del 21 al 23 de agosto de 2026. Formaban parte de su gira mundial «XX: COSMOS», con la que el grupo celebraba 20 años desde su debut.'
 quickAnswer: 'BIGBANG tenía previsto ofrecer tres conciertos en el Estadio de Goyang (Goyang Stadium) del 21 al 23 de agosto de 2026. Formaban parte de su gira mundial «XX: COSMOS», con la que el grupo celebraba 20 años desde su debut. El acceso más cercano es la estación de Wonheung (Wonheung Station), en la línea 3 del metro de Seúl.'

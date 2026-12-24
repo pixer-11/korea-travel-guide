@@ -1,9 +1,9 @@
 ---
 lang: zh
 slug: kuala-lumpur-bobby-s-burgers
-srcHash: '9ab89f73ff34'
+srcHash: '2b742df556a3'
 title: Bobby's Burgers 吉隆坡旅行指南
-description: Bobby's Burgers 开在马来西亚吉隆坡，是眼下正当红的新去处：这篇指南告诉你它到底是什么、位置在哪里，以及该怎么去。
+description: Bobby's Burgers 位于吉隆坡 The Exchange TRX 商场内，是印尼社交媒体红人 Bobby Saputra 在马来西亚开出的首家分店。
 quickAnswer: Bobby's Burgers 位于吉隆坡 The Exchange TRX 商场内，是印尼社交媒体红人 Bobby Saputra 在马来西亚开出的首家分店。招牌只认一款：安格斯牛肉打造的 Bobby's Smash Burger（招牌牛肉煎堡），单凭线上话题热度，开业以来就一直人气爆棚。出发前最好先确认一下当天的营业时间，以及是否可以预约——像这种刚开业就自带流量的新店，情况说变就变。
 faq:
   - q: Bobby's Burgers 在吉隆坡具体位于哪里？
@@ -20,7 +20,7 @@ faq:
 
 ## Bobby's Burgers 到底是什么
 
-Bobby's Burgers 是吉隆坡的分店，源自印尼社交媒体红人 Bobby Saputra 打造的概念品牌，他在整个东南亚地区都拥有庞大的粉丝群。品牌的招牌是 Bobby's Smash Burger：选用安格斯牛肉，在铁板上用力压扁煎制，煎出焦脆的花边口感。这家店还没等大多数人尝过第一口牛肉饼，就已经靠网络热度提前造势登陆吉隆坡——如今这种开业前的话题声量，往往比开业后的口碑传播来得更快更猛。
+Bobby's Burgers 是吉隆坡的分店，源自印尼社交媒体红人 Bobby Saputra 打造的概念品牌，他在整个东南亚地区都拥有庞大的粉丝群。品牌的招牌是 Bobby's Smash Burger：选用安格斯牛肉，在铁板上用力压扁煎制，煎出焦脆的花边口感。这家店还没等大多数人尝过第一口牛肉饼，就已经靠网络热度提前造势登陆吉隆坡。如今这种开业前的话题声量，往往比开业后的口碑传播来得更快更猛。
 
 ## 如何找到它：藏身 The Exchange TRX 商场内
 

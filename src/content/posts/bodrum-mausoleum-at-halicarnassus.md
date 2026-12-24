@@ -49,30 +49,15 @@ quickAnswer: >-
   the site has almost no shade and gets hot and crowded by midday in summer.
 faq:
   - q: How long should I spend at the Mausoleum at Halicarnassus?
-    a: >-
-      About 30–45 minutes is enough — it's a compact excavation site with
-      foundation ruins, a vaulted chamber, and interpretive panels rather than a
-      large complex.
-  - q: 'Is there much to actually see, since it''s a ruin?'
-    a: >-
-      The standing remains are modest — foundation blocks, column sections, and
-      an underground vault — because most of the original marble and sculpture
-      was quarried into Bodrum Castle in the 15th century. Seeing the castle's
-      recycled blocks alongside the site adds context.
+    a: About 30–45 minutes is enough. It's a compact excavation site with foundation ruins, a vaulted chamber, and interpretive panels rather than a large complex.
+  - q: Is there much to actually see, since it's a ruin?
+    a: The standing remains are modest (foundation blocks, column sections, and an underground vault) because most of the original marble and sculpture was quarried into Bodrum Castle in the 15th century. Seeing the castle's recycled blocks alongside the site adds context.
   - q: How do I get there from Bodrum town center?
-    a: >-
-      It's about a 10–15 minute walk uphill from the marina into the Tepecik
-      district at Turgut Reis Cd. No:93, or a short taxi/dolmuş ride if you're
-      staying further out.
+    a: It's about a 10–15 minute walk uphill from the marina into the Tepecik district at Turgut Reis Cd. No:93, or a short taxi/dolmuş ride if you're staying further out.
   - q: What's the best time of day to visit?
-    a: >-
-      Go in the morning before 11am or in the late afternoon before closing —
-      the site has little shade and gets hot and busier around midday,
-      especially in summer.
+    a: Go in the morning before 11am or in the late afternoon before closing. The site has little shade and gets hot and busier around midday, especially in summer.
   - q: What else is nearby worth combining with this visit?
-    a: >-
-      Bodrum Castle (Castle of St. Peter), the ancient theatre of Halicarnassus,
-      and the old town bazaar and harbor are all within a short walk.
+    a: Bodrum Castle (Castle of St. Peter), the ancient theatre of Halicarnassus, and the old town bazaar and harbor are all within a short walk.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-28'

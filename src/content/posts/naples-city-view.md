@@ -1,10 +1,6 @@
 ---
 title: 'City view: Naples Travel Guide (4.8★)'
-description: >-
-  "City view" is a small, little-visited lookout point on Via Tito Angelini in
-  the Vomero district, up on the hill behind the Castel Sant'Elmo and San
-  Martino monastery complex. 4.8★ (221 reviews) — what visitors say, hours, and
-  tips.
+description: '"City view" is a small, little-visited lookout point on Via Tito Angelini in the Vomero district, up on the hill behind the Castel Sant''Elmo and San Martino monastery complex. 4.8★ (221 reviews). What visitors say, hours, and tips.'
 country: Italy
 region: Naples
 category: attraction
@@ -32,39 +28,18 @@ place:
 tags:
   - naples
   - viewpoint
-quickAnswer: >-
-  "City view" is a small, little-visited lookout point on Via Tito Angelini in
-  the Vomero district, up on the hill behind the Castel Sant'Elmo and San
-  Martino monastery complex. It rewards a short uphill walk (or a quick
-  funicular ride) with an open, uncluttered panorama over the rooftops of Naples
-  to the bay and Vesuvius — best at golden hour when the light softens and the
-  crowds from the monastery terraces have thinned. Budget 20-30 minutes, bring
-  no expectations of facilities, and pair it with a wander through Vomero.
+quickAnswer: '"City view" is a small, little-visited lookout point on Via Tito Angelini in the Vomero district, up on the hill behind the Castel Sant''Elmo and San Martino monastery complex. It rewards a short uphill walk (or a quick funicular ride) with an open, uncluttered panorama over the rooftops of Naples to the bay and Vesuvius, best at golden hour when the light softens and the crowds from the monastery terraces have thinned. Budget 20-30 minutes, bring no expectations of facilities, and pair it with a wander through Vomero.'
 faq:
   - q: How do I get to City view in Naples?
-    a: >-
-      Take the Montesanto or Centrale funicular up to Vomero, then walk 5-10
-      minutes uphill to Via Tito Angelini, near Castel Sant'Elmo's main
-      entrance. There's no direct bus stop, so the last stretch is on foot.
+    a: Take the Montesanto or Centrale funicular up to Vomero, then walk 5-10 minutes uphill to Via Tito Angelini, near Castel Sant'Elmo's main entrance. There's no direct bus stop, so the last stretch is on foot.
   - q: Is there an entrance fee?
-    a: >-
-      No — it's an open roadside viewpoint with no ticket, gate, or set opening
-      hours, unlike the paid terraces at Castel Sant'Elmo or San Martino nearby.
+    a: No, it's an open roadside viewpoint with no ticket, gate, or set opening hours, unlike the paid terraces at Castel Sant'Elmo or San Martino nearby.
   - q: What's the best time of day to go?
-    a: >-
-      Late afternoon, an hour or two before sunset, when the haze over the bay
-      tends to clear and the light turns the rooftops golden. Midday can be
-      hazier and there's little shade.
+    a: Late afternoon, an hour or two before sunset, when the haze over the bay tends to clear and the light turns the rooftops golden. Midday can be hazier and there's little shade.
   - q: How long should I spend here?
-    a: >-
-      20-30 minutes is enough for the view itself; most visitors combine it with
-      a longer stop at Castel Sant'Elmo, the Certosa di San Martino, or a walk
-      through Vomero's cafés and shops.
+    a: 20-30 minutes is enough for the view itself; most visitors combine it with a longer stop at Castel Sant'Elmo, the Certosa di San Martino, or a walk through Vomero's cafés and shops.
   - q: Is it worth it if I've already seen the view from Castel Sant'Elmo?
-    a: >-
-      Yes if you want the same panorama without the ticket line or crowds — it's
-      a genuinely under-visited alternative just a few minutes' walk from the
-      fortress.
+    a: Yes if you want the same panorama without the ticket line or crowds. It's a genuinely under-visited alternative just a few minutes' walk from the fortress.
 aiGenerated: true
 updatedDate: '2026-12-20'
 heroImage:

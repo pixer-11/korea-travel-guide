@@ -1,7 +1,7 @@
 ---
 lang: ja
 slug: hac-sa-lou-lim-ioc-garden
-srcHash: '30d940ab4b4f'
+srcHash: '5d4bd7db1fbd'
 title: マカオ半島・盧廉若公園（Lou Lim Ioc Garden）観光ガイド（4.4★）
 description: 盧廉若公園はマカオ半島の10 Estrada de Adolfo Loureiroにあり、塔石広場から歩いてすぐです。評価は4.4★（口コミ729件）。訪れた人の声や開園時間、楽しみ方のコツをご紹介します。
 quickAnswer: 盧廉若公園（Lou Lim Ioc Garden）はマカオ半島の10 Estrada de Adolfo Loureiroにあり、塔石広場から歩いてすぐの場所です。塀に囲まれたこぢんまりとした蘇州式庭園で、園内には東屋やジグザグの橋、蓮池があります。開園時間は毎日朝6時から深夜0時までです。所要時間は45分〜1時間ほどを見ておきましょう。静かに過ごしたいなら、早朝か日が暮れてからの訪問がおすすめです。

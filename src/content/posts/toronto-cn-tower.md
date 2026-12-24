@@ -1,6 +1,6 @@
 ---
 title: "CN Tower: Toronto Travel Guide (4.6★)"
-description: "The CN Tower stands at the foot of downtown Toronto at 290 Bremner Blvd, a short covered walk from Union Station via the SkyWalk. 4.6★ (89,946 reviews) — what visitors say, hours, and tips."
+description: The CN Tower stands at the foot of downtown Toronto at 290 Bremner Blvd, a short covered walk from Union Station via the SkyWalk. 4.6★ (89,946 reviews). What visitors say, hours, and tips.
 country: "Canada"
 region: "Toronto"
 category: "attraction"

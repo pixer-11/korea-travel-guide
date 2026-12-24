@@ -1,6 +1,6 @@
 ---
 title: "Dufferin Terrace: Quebec City Travel Guide (4.8★)"
-description: "Dufferin Terrace is the long wooden boardwalk along the cliff edge in Old Quebec, Quebec City, running past the Château Frontenac with views over the St. Lawrence River. 4.8★ (2,565 reviews) — what visitors say, hours, and tips."
+description: Dufferin Terrace is the long wooden boardwalk along the cliff edge in Old Quebec, Quebec City, running past the Château Frontenac with views over the St. Lawrence River. 4.8★ (2,565 reviews). What visitors say, hours, and tips.
 country: "Canada"
 region: "Quebec City"
 category: "attraction"

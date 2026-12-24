@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: downtown-dubai-sky-views-observatory
-srcHash: 'f6a6a1413571'
+srcHash: '4ad7402209dd'
 title: 迪拜天空之景观景台（Sky Views Observatory）：迪拜市中心旅行指南（4.5★）
 description: 天空之景观景台位于迪拜市中心Address天景酒店（Address Sky View）双塔顶部，从迪拜购物中心或地铁红线哈利法塔/迪拜购物中心站步行过去都不远。评分4.5★（3,951条评价）。本文汇总游客评价、开放时间和游玩贴士。
 quickAnswer: 天空之景观景台（Sky Views Observatory）位于迪拜市中心Address天景酒店（Address Sky View）双塔顶部，从迪拜购物中心或地铁红线哈利法塔/迪拜购物中心站（Burj Khalifa/Dubai Mall）步行过去都不远。工作日上午10点–11点、周末上午10点–下午2点人最少；周末下午4点–晚上8点最拥挤，建议避开。

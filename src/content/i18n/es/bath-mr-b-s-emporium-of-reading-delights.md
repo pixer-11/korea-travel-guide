@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bath-mr-b-s-emporium-of-reading-delights
-srcHash: '79200be91885'
+srcHash: '42bc3d929241'
 title: 'Mr B''s Emporium of Reading Delights: guía de viaje de Bath'
 description: En el número 14-15 de John St, en pleno centro de Bath y a pocos pasos de Milsom Street y Queen Square, se encuentra Mr B's Emporium of Reading Delights, una librería independiente con 4.9★ (1,298 reseñas). Descubra qué opinan los visitantes, los horarios y algunos consejos para su visita.
 quickAnswer: 'Mr B''s Emporium of Reading Delights es una librería independiente del centro de Bath, situada en el 14-15 de John St, a pocos pasos de Milsom Street y Queen Square. Lo que de verdad merece la pena es conversar con los libreros: cuénteles cuál fue el último libro que le encantó y le pondrán en las manos alguno del que nunca había oído hablar. En la actualidad abre de lunes a sábado de 9:30am a 5:30pm y los domingos de 11am a 5pm.'

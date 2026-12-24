@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: nape-flora-garden
-srcHash: 'd1739c03f21e'
+srcHash: '56b67721fa59'
 title: 'Jardín de Flora: guía de viaje por NAPE (4.2★)'
 description: Al pie de la colina de Guia, en la avenida de Sidónio Pais, el Jardín de Flora (Jardim da Flora) es un parque de acceso libre de la zona de NAPE, en Macao, conocido sobre todo por albergar la base del diminuto teleférico de Guia. Con una valoración de 4.2★ (597 reseñas), aquí encontrará opiniones de los visitantes, horarios y consejos.
 quickAnswer: Al pie de la colina de Guia, en la avenida de Sidónio Pais, el Jardín de Flora (Jardim da Flora) es un parque de acceso libre de la zona de NAPE, en Macao, conocido sobre todo por albergar la base del diminuto teleférico de Guia. El recinto permanece abierto las 24 horas. Los fines de semana, la franja más tranquila va de 7am a 8am, mientras que de 10am a 9pm se llena de gente.

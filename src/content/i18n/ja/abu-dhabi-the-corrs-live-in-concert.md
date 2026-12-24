@@ -1,7 +1,7 @@
 ---
 lang: ja
 slug: abu-dhabi-the-corrs-live-in-concert
-srcHash: 'e95be28411d7'
+srcHash: '060f843e5953'
 title: ザ・コアーズ来日ならぬアブダビ公演の基本情報（エティハド・アリーナ）
 description: ザ・コアーズのアブダビ公演は一夜限りで、日程は2026年9月27日、会場はヤス島のエティハド・アリーナと発表されていました。
 quickAnswer: ザ・コアーズのアブダビ公演は一夜限りのもので、公演日は2026年9月27日、会場はヤス島（Yas Island）のエティハド・アリーナ（Etihad Arena）でした。

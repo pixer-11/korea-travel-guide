@@ -1,10 +1,6 @@
 ---
 title: 'Angkor Wat: Siem Reap Travel Guide (4.8★)'
-description: >-
-  Angkor Wat rewards an early start: arrive before sunrise (gates open at 5am)
-  to beat both the heat and the tour-bus crowds, and budget at least half a day
-  inside the complex. 4.8★ (44,238 reviews) — what visitors say, hours, and
-  tips.
+description: 'Angkor Wat rewards an early start: arrive before sunrise (gates open at 5am) to beat both the heat and the tour-bus crowds, and budget at least half a day inside the complex. 4.8★ (44,238 reviews). What visitors say, hours, and tips.'
 country: Cambodia
 region: Siem Reap
 category: attraction
@@ -48,30 +44,15 @@ quickAnswer: >-
   expecting solitude.
 faq:
   - q: How much does it cost to visit Angkor Wat?
-    a: >-
-      Tickets are sold as passes: a one-day pass, a three-day pass, or a
-      seven-day pass, priced in USD. Prices have changed over the years, so
-      confirm current rates at the official Angkor Enterprise ticket office
-      before you go.
+    a: 'Tickets are sold as passes: a one-day pass, a three-day pass, or a seven-day pass, priced in USD. Prices have changed over the years, so confirm current rates at the official Angkor Enterprise ticket office before you go.'
   - q: How long should I spend at Angkor Wat?
-    a: >-
-      Plan at least half a day for the temple itself, longer if you also want to
-      see Bayon and Ta Prohm the same day. Many visitors return over two or
-      three days using a multi-day pass.
+    a: Plan at least half a day for the temple itself, longer if you also want to see Bayon and Ta Prohm the same day. Many visitors return over two or three days using a multi-day pass.
   - q: What's the best time of day to avoid crowds?
-    a: >-
-      Sunrise is the most crowded window since everyone aims for the same
-      reflecting-pool shot. Arriving mid-to-late afternoon, after 4pm, tends to
-      be noticeably quieter.
+    a: Sunrise is the most crowded window since everyone aims for the same reflecting-pool shot. Arriving mid-to-late afternoon, after 4pm, tends to be noticeably quieter.
   - q: How do I get from Siem Reap to Angkor Wat?
-    a: >-
-      It's about a 15-20 minute tuk-tuk ride from central Siem Reap. Most
-      travelers hire a driver for the full day rather than arranging one-way
-      trips.
+    a: It's about a 15-20 minute tuk-tuk ride from central Siem Reap. Most travelers hire a driver for the full day rather than arranging one-way trips.
   - q: Is there a dress code?
-    a: >-
-      Yes — shoulders and knees must be covered, especially to climb to the
-      upper central sanctuary, and guards do enforce it at the stairs.
+    a: Yes, shoulders and knees must be covered, especially to climb to the upper central sanctuary, and guards do enforce it at the stairs.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-24'

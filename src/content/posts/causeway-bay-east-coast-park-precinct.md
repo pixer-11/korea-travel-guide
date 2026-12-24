@@ -1,9 +1,6 @@
 ---
 title: 'East Coast Park Precinct: Causeway Bay Travel Guide (4.4★)'
-description: >-
-  East Coast Park Precinct in Causeway Bay is a slim waterfront strip along
-  Watson Rd on Hong Kong Island's north shore, open 24 hours and free to enter.
-  4.4★ (817 reviews) — what visitors say, hours, and tips.
+description: East Coast Park Precinct in Causeway Bay is a slim waterfront strip along Watson Rd on Hong Kong Island's north shore, open 24 hours and free to enter. 4.4★ (817 reviews). What visitors say, hours, and tips.
 country: Hong Kong
 region: Causeway Bay
 category: attraction

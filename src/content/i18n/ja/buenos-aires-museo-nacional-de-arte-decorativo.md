@@ -1,7 +1,7 @@
 ---
 lang: ja
 slug: buenos-aires-museo-nacional-de-arte-decorativo
-srcHash: '967567a350b7'
+srcHash: '28f26d686a0f'
 title: 国立装飾美術館（Museo Nacional de Arte Decorativo）：ブエノスアイレス旅行ガイド
 description: 国立装飾美術館は、ブエノスアイレスのレコレータとパレルモ・チコの境目、Av. del Libertador 1902に建つフランス様式のエラスリス宮殿の中にあります。評価は4.7★（16,934件のレビュー）です。訪れた人の声や開館時間、見学のコツをご紹介します。
 quickAnswer: 国立装飾美術館は、ブエノスアイレスのレコレータとパレルモ・チコが接するあたり、Av. del Libertador 1902にあります。建物はフランス様式のエラスリス宮殿（Palacio Errázuriz）です。現在の開館日は水曜から日曜で、時間は午後1時〜7時です。月曜と火曜は休館しています。週末は午後1時〜7時の開館中ずっと混み合うので、できれば水曜から金曜に訪れることをおすすめします。

@@ -1,9 +1,6 @@
 ---
 title: 'Badut Temple: Malang Travel Guide (4.6★)'
-description: >-
-  Badut Temple sits in Karangwidoro village, Dau district, about 20 minutes west
-  of central Malang, Java. 4.6★ (1,787 reviews) — what visitors say, hours, and
-  tips.
+description: Badut Temple sits in Karangwidoro village, Dau district, about 20 minutes west of central Malang, Java. 4.6★ (1,787 reviews). What visitors say, hours, and tips.
 country: Indonesia
 region: Malang
 category: attraction

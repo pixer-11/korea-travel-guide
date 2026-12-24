@@ -1,9 +1,6 @@
 ---
 title: 'Sharjah Museum of Islamic Civilization: Travel Guide (4.6★)'
-description: >-
-  The Sharjah Museum of Islamic Civilization sits on the Corniche in Al
-  Mujarrah, near the Blue Souk, and is open daily 8am–8pm (Fridays 4–8pm only).
-  4.6★ (6,575 reviews) — what visitors say, hours, and tips.
+description: The Sharjah Museum of Islamic Civilization sits on the Corniche in Al Mujarrah, near the Blue Souk, and is open daily 8am–8pm (Fridays 4–8pm only). 4.6★ (6,575 reviews). What visitors say, hours, and tips.
 country: United Arab Emirates
 region: Sharjah
 category: attraction
@@ -58,26 +55,15 @@ quickAnswer: >-
   morning right at opening to beat tour-bus groups.
 faq:
   - q: How long should I spend at the Sharjah Museum of Islamic Civilization?
-    a: >-
-      Plan on 1.5 to 2 hours to comfortably see both galleries and the central
-      dome hall without rushing.
+    a: Plan on 1.5 to 2 hours to comfortably see both galleries and the central dome hall without rushing.
   - q: What are the opening hours?
-    a: >-
-      It's open 8am–8pm Monday through Thursday, Saturday and Sunday. On Fridays
-      it opens later, from 4pm to 8pm only.
+    a: It's open 8am–8pm Monday through Thursday, Saturday and Sunday. On Fridays it opens later, from 4pm to 8pm only.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekday mornings soon after the 8am opening (Sunday–Thursday) are
-      typically calmest, before tour groups from Dubai arrive.
+    a: Weekday mornings soon after the 8am opening (Sunday–Thursday) are typically calmest, before tour groups from Dubai arrive.
   - q: How do I get there from Dubai?
-    a: >-
-      Taxi or rideshare takes roughly 30-45 minutes depending on traffic.
-      Alternatively, take a bus to Sharjah's Al Jubail station and taxi the rest
-      of the way.
+    a: Taxi or rideshare takes roughly 30-45 minutes depending on traffic. Alternatively, take a bus to Sharjah's Al Jubail station and taxi the rest of the way.
   - q: Is there anything nearby worth combining with the visit?
-    a: >-
-      Yes — the Blue Souk (Souk Al Markazi) and the Sharjah Corniche waterfront
-      are both within easy walking distance.
+    a: Yes, the Blue Souk (Souk Al Markazi) and the Sharjah Corniche waterfront are both within easy walking distance.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-23'

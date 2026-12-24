@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bariloche-parque-nacional-nahuel-huapi
-srcHash: '96bf72e44305'
+srcHash: '472adec9a7f1'
 title: 'Parque Nacional Nahuel Huapi: guía de viaje de Bariloche (4.8★)'
 description: Bariloche está rodeada por completo por el Parque Nacional Nahuel Huapi, cuya intendencia se encuentra en Av. San Martín 24, a pocos pasos del Centro Cívico. Con 4.8★ (39,652 reseñas), reunimos aquí opiniones de visitantes, horarios y consejos.
 quickAnswer: Bariloche está rodeada por completo por el Parque Nacional Nahuel Huapi, cuya intendencia se encuentra en Av. San Martín 24, a pocos pasos del Centro Cívico. Conviene dedicarle al menos tres días. El primero puede reservarse para recorrer la orilla del lago por el Circuito Chico, el segundo para una caminata desde Villa Catedral y el tercero para el largo viaje en coche hasta el cerro Tronador. Para hacer senderismo, la mejor época va de diciembre a marzo; para esquiar, de junio a septiembre.

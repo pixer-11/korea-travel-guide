@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: nape-macao-science-center
-srcHash: '7e5251de4128'
+srcHash: '89cd35d57cbe'
 title: 'Centro de Ciencia de Macao: guía de viaje por NAPE (4.3★)'
 description: A orillas de la Avenida Dr. Sun Yat-sen, en el barrio de NAPE (Macao), se alza el Centro de Ciencia de Macao, un cono plateado e inclinado obra del estudio de I.M. Pei. Con una valoración de 4.3★ (1,321 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: El Centro de Ciencia de Macao (Macao Science Center) se levanta junto al agua, en la Avenida Dr. Sun Yat-sen del barrio de NAPE. Este cono plateado e inclinado, proyectado por el estudio de I.M. Pei, alberga salas de exposición interactivas y un planetario bajo cúpula. Abre todos los días de 10am a 6pm, salvo los jueves, cuando permanece cerrado. Calcule entre dos y tres horas de visita y compre antes que nada la entrada al planetario, ya que las proyecciones siguen un horario fijo.

@@ -60,13 +60,7 @@ place:
 tags:
   - labuan bajo
   - street food
-quickAnswer: >-
-  Taman Laut Handayani is a large, harborside seafood restaurant on Jl. Ande
-  Bole in central Labuan Bajo, known for pick-your-own fresh catch grilled to
-  order and sunset views over the bay. It's a very popular, mid-priced spot (4.6
-  stars, over 5,700 reviews) — go right at opening or well before typical dinner
-  rush to avoid a wait, and budget an hour to 90 minutes for a full seafood
-  meal.
+quickAnswer: Taman Laut Handayani is a large, harborside seafood restaurant on Jl. Ande Bole in central Labuan Bajo, known for pick-your-own fresh catch grilled to order and sunset views over the bay. It's a very popular, mid-priced spot (4.6 stars, over 5,700 reviews). Go right at opening or well before typical dinner rush to avoid a wait, and budget an hour to 90 minutes for a full seafood meal.
 faq:
   - q: How much does a meal at Taman Laut Handayani cost?
     a: >-

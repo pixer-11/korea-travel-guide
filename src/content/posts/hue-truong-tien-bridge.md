@@ -1,6 +1,6 @@
 ---
 title: "Truong Tien Bridge: Hue Travel Guide (4.7★)"
-description: "Truong Tien Bridge in Phu Xuan, Hue, is the 1890s steel bridge that crosses the Perfume River between the Citadel side and the southern new town. 4.7★ (759 reviews) — what visitors say, hours, and tips."
+description: Truong Tien Bridge in Phu Xuan, Hue, is the 1890s steel bridge that crosses the Perfume River between the Citadel side and the southern new town. 4.7★ (759 reviews). What visitors say, hours, and tips.
 country: "Vietnam"
 region: "Hue"
 category: "attraction"

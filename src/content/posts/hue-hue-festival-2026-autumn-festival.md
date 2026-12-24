@@ -73,4 +73,4 @@ Cash still dominates for street vendors and small stalls around festival grounds
 
 ## Dates, venues and tickets
 
-The pieces that matter most for logistics — exact event dates within the window, specific venues, and ticket prices — were the ones still unsettled when the two-month window was announced. What the announcement did fix was the span, August 1 to September 30, 2026, the Hue Sports Festival through August, and the Imperial City and Perfume River area as the heart of the programme, with the Hue Festival organizers and Thua Thien Hue tourism bodies behind it.
+The pieces that matter most for logistics (exact event dates within the window, specific venues, and ticket prices) were the ones still unsettled when the two-month window was announced. What the announcement did fix was the span, August 1 to September 30, 2026, the Hue Sports Festival through August, and the Imperial City and Perfume River area as the heart of the programme, with the Hue Festival organizers and Thua Thien Hue tourism bodies behind it.

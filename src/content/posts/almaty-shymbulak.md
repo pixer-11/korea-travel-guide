@@ -1,6 +1,6 @@
 ---
 title: "Shymbulak: Almaty Travel Guide (4.8★)"
-description: "Shymbulak is Almaty's ski resort, about 25 km above the city in the Trans-Ili Alatau, and you reach it by gondola from the Medeu skating rink. 4.8★ (20,292 reviews) — what visitors say, hours, and tips."
+description: Shymbulak is Almaty's ski resort, about 25 km above the city in the Trans-Ili Alatau, and you reach it by gondola from the Medeu skating rink. 4.8★ (20,292 reviews). What visitors say, hours, and tips.
 country: "Kazakhstan"
 region: "Almaty"
 category: "attraction"

@@ -1,10 +1,6 @@
 ---
 title: 'Walker''s Country Market: Niagara Falls Travel Guide (4.6★)'
-description: >-
-  Walker's Country Market is a longtime fruit, bakery and sandwich shop at 15796
-  Niagara River Parkway in Niagara-on-the-Lake, a scenic drive north of Niagara
-  Falls along the river. 4.6★ (1,828 reviews) — what visitors say, hours, and
-  tips.
+description: Walker's Country Market is a longtime fruit, bakery and sandwich shop at 15796 Niagara River Parkway in Niagara-on-the-Lake, a scenic drive north of Niagara Falls along the river. 4.6★ (1,828 reviews). What visitors say, hours, and tips.
 country: Canada
 region: Niagara Falls
 category: hidden-gem

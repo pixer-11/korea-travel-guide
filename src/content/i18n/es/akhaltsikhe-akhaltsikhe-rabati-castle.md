@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: akhaltsikhe-akhaltsikhe-rabati-castle
-srcHash: 'ce60283f35d8'
+srcHash: '6a0a88e67b18'
 title: 'Castillo de Ajaltsije (Rabati): guía de viaje (4.7★)'
 description: 'En lo alto de una colina sobre el río Potskhovi, en Ajaltsije (sur de Georgia), el castillo de Rabati merece entre 2 y 3 horas para recorrer sus murallas, la mezquita de cúpula dorada y el museo de historia. Valoración de 4.7★ (8,232 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En lo alto de una colina sobre el río Potskhovi, en Ajaltsije (sur de Georgia), se alza el castillo de Rabati. Para recorrer con calma las murallas, la mezquita de cúpula dorada y el museo de historia que alberga, conviene reservar entre 2 y 3 horas. Actualmente abre todos los días de 9am a 8pm, aunque el horario varía a lo largo del año, por lo que es recomendable consultar la web oficial antes de ir. Si llega poco después de la apertura, normalmente se adelantará a los grupos de excursionistas que continúan luego hacia Vardzia.

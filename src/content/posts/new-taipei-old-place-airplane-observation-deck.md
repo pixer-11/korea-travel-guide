@@ -1,10 +1,6 @@
 ---
 title: 'Old Place Airplane Observation Deck: New Taipei Travel Guide'
-description: >-
-  The Old Place Airplane Observation Deck (老地方看飛機觀景台) sits above Jiantan on the
-  Jiantanshan Hiking Trail in Taipei's Zhongshan District, technically outside
-  central New Taipei but a natural day-trip pairing with it. 4.6★ (4,741
-  reviews) — what visitors say, hours, and tips.
+description: The Old Place Airplane Observation Deck (老地方看飛機觀景台) sits above Jiantan on the Jiantanshan Hiking Trail in Taipei's Zhongshan District, technically outside central New Taipei but a natural day-trip pairing with it. 4.6★ (4,741 reviews). What visitors say, hours, and tips.
 country: Taiwan
 region: New Taipei
 category: attraction
@@ -66,13 +62,7 @@ place:
 tags:
   - new taipei
   - viewpoint
-quickAnswer: >-
-  The Old Place Airplane Observation Deck (老地方看飛機觀景台) sits above Jiantan on the
-  Jiantanshan Hiking Trail in Taipei's Zhongshan District, technically outside
-  central New Taipei but a natural day-trip pairing with it. It's open 24 hours,
-  but the payoff — planes descending toward Songshan Airport with Taipei 101
-  glowing behind them — is best at golden hour or after dark. Weekends get
-  packed from 7am to 6pm, so aim for a weekday evening climb instead.
+quickAnswer: The Old Place Airplane Observation Deck (老地方看飛機觀景台) sits above Jiantan on the Jiantanshan Hiking Trail in Taipei's Zhongshan District, technically outside central New Taipei but a natural day-trip pairing with it. It's open 24 hours, but the payoff (planes descending toward Songshan Airport with Taipei 101 glowing behind them) is best at golden hour or after dark. Weekends get packed from 7am to 6pm, so aim for a weekday evening climb instead.
 faq:
   - q: How do I get to the Old Place Airplane Observation Deck?
     a: >-

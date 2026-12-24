@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: calgary-prince-s-island-park
-srcHash: '066127e7d930'
+srcHash: '0a0982f84ad2'
 title: 'Prince''s Island Park: guía de viaje de Calgary (4.7★)'
 description: 'En el límite norte del centro de Calgary, junto al barrio de Eau Claire, Prince''s Island Park es una isla del río Bow libre de coches a la que solo se llega a pie, por pasarelas peatonales. 4.7★ (9,121 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En el límite norte del centro de Calgary, junto al barrio de Eau Claire, se encuentra Prince's Island Park. Es una isla del río Bow donde no entran coches y a la que se accede a pie por pasarelas peatonales. Los senderos están más tranquilos entre las 7am y las 9am, cualquier día de la semana. Conviene evitar los fines de semana de 11am a 10pm, cuando el césped, los puentes y el paseo registran la mayor afluencia.

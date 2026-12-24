@@ -1,6 +1,6 @@
 ---
 title: "Taipa Houses: Taipa Village Travel Guide (4.2★)"
-description: "Taipa Houses is a row of five mint-green colonial homes on Avenida da Praia in Taipa Village, Macau. 4.2★ (2,072 reviews) — what visitors say, hours, and tips."
+description: Taipa Houses is a row of five mint-green colonial homes on Avenida da Praia in Taipa Village, Macau. 4.2★ (2,072 reviews). What visitors say, hours, and tips.
 country: "Macau"
 region: "Taipa Village"
 category: "attraction"

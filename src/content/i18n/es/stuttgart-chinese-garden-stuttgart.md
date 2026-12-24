@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: stuttgart-chinese-garden-stuttgart
-srcHash: '527fe5954da6'
+srcHash: '6ef3afe02240'
 title: 'Jardín Chino de Stuttgart: guía de viaje (4.0★)'
 description: En la ladera norte de Stuttgart, a poca subida del centro, el Jardín Chino (Chinesischer Garten) ocupa el número 65 de Birkenwaldstraße y abre todos los días de 7:00 a 20:00. Con 4.0★ (3,424 reseñas), aquí encontrará las opiniones de los visitantes, el horario y varios consejos.
 quickAnswer: En la ladera norte de Stuttgart, a poca subida del centro, el Jardín Chino (Chinesischer Garten) ocupa el número 65 de Birkenwaldstraße y abre todos los días de 7:00 a 20:00. Si quiere recorrer sus senderos casi vacíos, vaya cualquier día entre las 7:00 y las 9:00. Los fines de semana conviene evitar la franja de 12:00 a 19:00, cuando se concentra la mayor afluencia.

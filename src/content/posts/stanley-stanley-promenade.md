@@ -1,10 +1,6 @@
 ---
 title: 'Stanley Promenade: Travel Guide (4.3★)'
-description: >-
-  Stanley Promenade is a tree-shaded waterfront boardwalk in Stanley, on Hong
-  Kong's southern coast, lined with al fresco cafés, benches, and views across
-  Stanley Bay to the old police station and Murray House. 4.3★ (749 reviews) —
-  what visitors say, hours, and tips.
+description: Stanley Promenade is a tree-shaded waterfront boardwalk in Stanley, on Hong Kong's southern coast, lined with al fresco cafés, benches, and views across Stanley Bay to the old police station and Murray House. 4.3★ (749 reviews). What visitors say, hours, and tips.
 country: Hong Kong
 region: Stanley
 category: attraction
@@ -61,13 +57,7 @@ place:
 tags:
   - stanley
   - top attraction
-quickAnswer: >-
-  Stanley Promenade is a tree-shaded waterfront boardwalk in Stanley, on Hong
-  Kong's southern coast, lined with al fresco cafés, benches, and views across
-  Stanley Bay to the old police station and Murray House. It's open 24 hours and
-  never feels overrun — weekends are calmest from 7am to 8am and 3pm to 5pm,
-  before evening crowds build. Give it 45 minutes to an hour, ideally paired
-  with Stanley Market and Murray House just steps away.
+quickAnswer: Stanley Promenade is a tree-shaded waterfront boardwalk in Stanley, on Hong Kong's southern coast, lined with al fresco cafés, benches, and views across Stanley Bay to the old police station and Murray House. It's open 24 hours and never feels overrun. Weekends are calmest from 7am to 8am and 3pm to 5pm, before evening crowds build. Give it 45 minutes to an hour, ideally paired with Stanley Market and Murray House just steps away.
 faq:
   - q: How do I get to Stanley Promenade from Central Hong Kong?
     a: >-

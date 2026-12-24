@@ -1,6 +1,6 @@
 ---
 title: '3Fils: Abu Dhabi Travel Guide'
-description: '3Fils Abu Dhabi in Abu Dhabi, United Arab Emirates — a new/trending spot: what it is, where it is, and how to visit.'
+description: 3Fils Abu Dhabi is the new sister outpost of Dubai's globally ranked 3Fils, tucked inside The Abu Dhabi Edition hotel on Al Maryah Island.
 country: United Arab Emirates
 region: Abu Dhabi
 category: trendy
@@ -16,7 +16,7 @@ heroImage:
 tags:
   - abu dhabi
   - new & trending
-quickAnswer: 3Fils Abu Dhabi is the new sister outpost of Dubai's globally ranked 3Fils, tucked inside The Abu Dhabi Edition hotel on Al Maryah Island. Expect a Japanese-leaning menu built around indulgent touches like foie gras and truffle, paired with a serious cocktail program, in a room designed for a stylish night out rather than a quick bite. Book ahead, dress the part, and go for dinner rather than lunch — this is an evening destination.
+quickAnswer: 3Fils Abu Dhabi is the new sister outpost of Dubai's globally ranked 3Fils, tucked inside The Abu Dhabi Edition hotel on Al Maryah Island. Expect a Japanese-leaning menu built around indulgent touches like foie gras and truffle, paired with a serious cocktail program, in a room designed for a stylish night out rather than a quick bite. Book ahead, dress the part, and go for dinner rather than lunch. This is an evening destination.
 faq:
   - q: Where exactly is 3Fils Abu Dhabi located?
     a: It's inside The Abu Dhabi Edition hotel on Al Maryah Island, the same island as The Galleria mall, a short drive from the Corniche and central Abu Dhabi.

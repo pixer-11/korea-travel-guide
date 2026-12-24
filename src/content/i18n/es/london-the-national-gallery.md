@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: london-the-national-gallery
-srcHash: 'e27f19b07245'
+srcHash: '4d52dbdc9002'
 title: 'National Gallery de Londres: guía de viaje (4.8★)'
 description: 'En el lado norte de Trafalgar Square, en pleno centro de Londres y a pocos minutos a pie de la estación de Charing Cross, se encuentra la National Gallery. Valoración de 4.8★ (64,690 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: La National Gallery ocupa el lado norte de Trafalgar Square, en el centro de Londres, a pocos minutos a pie de la estación de Charing Cross. La entrada a la colección permanente es gratuita. Los momentos más tranquilos son de 10am a 11am y, entre semana, de nuevo a partir de las 5pm. Conviene evitar los fines de semana entre las 12pm y las 5pm, cuando se registra la mayor afluencia.

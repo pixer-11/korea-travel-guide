@@ -86,29 +86,15 @@ quickAnswer: >-
   café table facing the palace.
 faq:
   - q: Is there an entrance fee for Place du Palais?
-    a: >-
-      No — it's an open public square with no ticket or gate. You only pay if
-      you go inside the Palais des Papes, the cathedral treasury, or the Petit
-      Palais museum.
+    a: No, it's an open public square with no ticket or gate. You only pay if you go inside the Palais des Papes, the cathedral treasury, or the Petit Palais museum.
   - q: How long should I spend at the square?
-    a: >-
-      20–30 minutes to walk it, take photos, and look at all three buildings.
-      Add extra time if you sit at a café or plan to queue for the palace
-      itself.
+    a: 20–30 minutes to walk it, take photos, and look at all three buildings. Add extra time if you sit at a café or plan to queue for the palace itself.
   - q: What's the best time to avoid crowds?
-    a: >-
-      Early morning before the palace opens, or after dinner once the palace
-      facade is floodlit — midday is when tour groups and ticket queues peak.
+    a: Early morning before the palace opens, or after dinner once the palace facade is floodlit. Midday is when tour groups and ticket queues peak.
   - q: How do I get to Place du Palais from the train station?
-    a: >-
-      From Avignon Centre station it's a flat 15-minute walk up Rue de la
-      République through Place de l'Horloge. From Avignon TGV station, take the
-      shuttle bus or a taxi into the walled centre first.
+    a: From Avignon Centre station it's a flat 15-minute walk up Rue de la République through Place de l'Horloge. From Avignon TGV station, take the shuttle bus or a taxi into the walled centre first.
   - q: What else is nearby?
-    a: >-
-      Place de l'Horloge with its cafés and carousel is a five-minute walk away,
-      and the Pont Saint-Bénézet (Pont d'Avignon) and river ramparts are just
-      below the palace on the Rhône side.
+    a: Place de l'Horloge with its cafés and carousel is a five-minute walk away, and the Pont Saint-Bénézet (Pont d'Avignon) and river ramparts are just below the palace on the Rhône side.
 aiGenerated: true
 updatedDate: '2026-11-25'
 ---

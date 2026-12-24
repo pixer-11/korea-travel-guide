@@ -1,6 +1,6 @@
 ---
 title: "Bibliotheca Alexandrina: Alexandria Travel Guide (4.7★)"
-description: "Bibliotheca Alexandrina sits on the Corniche in Shatby, Alexandria, facing the Eastern Harbour. 4.7★ (10,905 reviews) — what visitors say, hours, and tips."
+description: Bibliotheca Alexandrina sits on the Corniche in Shatby, Alexandria, facing the Eastern Harbour. 4.7★ (10,905 reviews). What visitors say, hours, and tips.
 country: "Egypt"
 region: "Alexandria"
 category: "attraction"

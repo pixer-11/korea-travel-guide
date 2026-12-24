@@ -1,10 +1,6 @@
 ---
 title: 'Gangmun Sotdae Bridge: Gangneung Travel Guide (4.3★)'
-description: >-
-  Gangmun Sotdae Bridge is a pedestrian footbridge over Gangmun stream near
-  Gyeongpo Beach in Gangneung, lined with tall wooden sotdae poles topped with
-  carved birds — a quiet, free stop best paired with a beach walk. 4.3★ (574
-  reviews) — what visitors say, hours, and tips.
+description: Gangmun Sotdae Bridge is a pedestrian footbridge over Gangmun stream near Gyeongpo Beach in Gangneung, lined with tall wooden sotdae poles topped with carved birds — a quiet, free stop best paired with a beach walk. 4.3★ (574 reviews). What visitors say, hours, and tips.
 country: South Korea
 region: Gangneung
 category: attraction

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tsim-sha-tsui-former-kowloon-canton-railway-clock-tower
-srcHash: 'f1b794dc1830'
+srcHash: '7d04fe64b520'
 title: 'Torre del Reloj del antiguo Ferrocarril Kowloon-Cantón: guía de viaje de Tsim Sha Tsui'
 description: Junto al muelle del Star Ferry y al Centro Cultural de Hong Kong, en el paseo marítimo de Tsim Sha Tsui (10 Salisbury Road, Kowloon), se alza la Torre del Reloj del antiguo Ferrocarril Kowloon-Cantón. Con 4.4★ (5,495 reseñas), le contamos qué opinan los visitantes, sus horarios y algunos consejos.
 quickAnswer: En pleno paseo marítimo de Tsim Sha Tsui, en el 10 de Salisbury Road (Kowloon), se levanta la Torre del Reloj del antiguo Ferrocarril Kowloon-Cantón, flanqueada por el muelle del Star Ferry y el Centro Cultural de Hong Kong. Al tratarse de un monumento al aire libre que Google indica actualmente como abierto las 24 horas, puede acercarse a verla a cualquier hora. Los fines de semana, la franja más tranquila suele ser de 7am–8am, mientras que entre las 3pm–11pm se registra la mayor afluencia.

@@ -1,6 +1,6 @@
 ---
 title: 'q.d.c.: Seoul Travel Guide'
-description: 'q.d.c. in Seoul, South Korea — a new/trending spot: what it is, where it is, and how to visit.'
+description: q.d.c. is a specialty coffee café in Seoul that opened in February 2026, one of the latest entries in the city's fast-moving café scene.
 country: South Korea
 region: Seoul
 category: trendy

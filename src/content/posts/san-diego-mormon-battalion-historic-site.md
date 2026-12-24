@@ -1,9 +1,6 @@
 ---
 title: 'Mormon Battalion Historic Site: San Diego Travel Guide'
-description: >-
-  The Mormon Battalion Historic Site sits on Juan St in San Diego's Old Town,
-  right along the walkable historic park district, and admission is free. 4.9★
-  (2,926 reviews) — what visitors say, hours, and tips.
+description: The Mormon Battalion Historic Site sits on Juan St in San Diego's Old Town, right along the walkable historic park district, and admission is free. 4.9★ (2,926 reviews). What visitors say, hours, and tips.
 country: United States
 region: San Diego
 category: attraction

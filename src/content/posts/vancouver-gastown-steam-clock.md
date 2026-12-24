@@ -1,6 +1,6 @@
 ---
 title: "Gastown Steam Clock: Vancouver Travel Guide (4.5★)"
-description: "The Gastown Steam Clock stands at 305 Water St in Gastown, Vancouver, a short walk east of Waterfront Station. 4.5★ (29,313 reviews) — what visitors say, hours, and tips."
+description: The Gastown Steam Clock stands at 305 Water St in Gastown, Vancouver, a short walk east of Waterfront Station. 4.5★ (29,313 reviews). What visitors say, hours, and tips.
 country: "Canada"
 region: "Vancouver"
 category: "hidden-gem"

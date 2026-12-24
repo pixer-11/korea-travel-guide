@@ -1,9 +1,6 @@
 ---
 title: 'Valle Encantado: Salta Travel Guide (4.8★)'
-description: >-
-  Valle Encantado is a small high valley just off RP33 near the top of the
-  Cuesta del Obispo, on the road from Salta city to Cachi. 4.8★ (222 reviews) —
-  what visitors say, hours, and tips.
+description: Valle Encantado is a small high valley just off RP33 near the top of the Cuesta del Obispo, on the road from Salta city to Cachi. 4.8★ (222 reviews). What visitors say, hours, and tips.
 country: Argentina
 region: Salta
 category: hidden-gem

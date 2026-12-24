@@ -1,6 +1,6 @@
 ---
 title: "N Seoul Tower: Travel Guide (4.5★)"
-description: "N Seoul Tower sits atop Namsan Mountain in Yongsan District, Seoul, reachable by cable car or hiking trail from Myeong-dong. 4.5★ (68,168 reviews) — what visitors say, hours, and tips."
+description: N Seoul Tower sits atop Namsan Mountain in Yongsan District, Seoul, reachable by cable car or hiking trail from Myeong-dong. 4.5★ (68,168 reviews). What visitors say, hours, and tips.
 country: "South Korea"
 region: "Seoul"
 category: "attraction"

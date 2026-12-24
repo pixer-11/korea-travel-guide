@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kumamoto-hanaokayama-park
-srcHash: '2a910f8a4e3b'
+srcHash: 'e7ebd635ccf5'
 title: 'Parque Hanaokayama: guía de viaje de Kumamoto (4.2★)'
 description: 'Justo detrás de la estación de Kumamoto, en el barrio de Kasuga (distrito de Nishi), se alza la colina del Parque Hanaokayama. Una empinada subida desde el lado oeste de la estación conduce hasta una estupa budista blanca con amplias vistas de la ciudad hacia el este. 4.2★ (431 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: El Parque Hanaokayama ocupa la colina que se levanta justo detrás de la estación de Kumamoto, en el barrio de Kasuga (distrito de Nishi). Desde el lado oeste de la estación, una empinada subida lleva hasta una estupa budista blanca con amplias vistas de la ciudad hacia el este. Entre semana, la franja más tranquila es de 7am–8am. Los fines de semana conviene evitar las horas de mayor afluencia, que suelen ser de 9am–11am, 1pm–2pm, 3pm–7pm y 8pm–9pm.

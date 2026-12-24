@@ -1,9 +1,6 @@
 ---
 title: 'Birmingham Museum & Art Gallery: Travel Guide (4.5★)'
-description: >-
-  Birmingham Museum & Art Gallery sits on Chamberlain Square in Birmingham city
-  centre, about a 10-minute walk from Birmingham New Street station. 4.5★
-  (10,841 reviews) — what visitors say, hours, and tips.
+description: Birmingham Museum & Art Gallery sits on Chamberlain Square in Birmingham city centre, about a 10-minute walk from Birmingham New Street station. 4.5★ (10,841 reviews). What visitors say, hours, and tips.
 country: United Kingdom
 region: Birmingham
 category: attraction

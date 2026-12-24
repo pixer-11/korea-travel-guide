@@ -58,30 +58,15 @@ quickAnswer: >-
   ticket.
 faq:
   - q: How do I get to Cloud Forest by MRT?
-    a: >-
-      Take the Circle or Downtown Line to Bayfront station and use Exit B, which
-      connects via an underground link directly into Gardens by the Bay's
-      ticketing area.
+    a: Take the Circle or Downtown Line to Bayfront station and use Exit B, which connects via an underground link directly into Gardens by the Bay's ticketing area.
   - q: How long should I spend at Cloud Forest?
-    a: >-
-      Plan on 45 minutes to an hour for the full mountain walkway loop, or up to
-      90 minutes if you're reading the ecology displays and taking photos at the
-      waterfall.
+    a: Plan on 45 minutes to an hour for the full mountain walkway loop, or up to 90 minutes if you're reading the ecology displays and taking photos at the waterfall.
   - q: What's the best time to avoid crowds?
-    a: >-
-      Arrive right at opening (around 9am) on a weekday. Mid-morning through the
-      afternoon, especially on weekends and holidays, brings the biggest crowds
-      and lift queues.
+    a: Arrive right at opening (around 9am) on a weekday. Mid-morning through the afternoon, especially on weekends and holidays, brings the biggest crowds and lift queues.
   - q: Should I visit Cloud Forest or Flower Dome first?
-    a: >-
-      Either order works since they're adjacent, but many visitors do Flower
-      Dome first for its brighter, drier atmosphere, then finish with Cloud
-      Forest's waterfall and mist as the more dramatic closer.
+    a: Either order works since they're adjacent, but many visitors do Flower Dome first for its brighter, drier atmosphere, then finish with Cloud Forest's waterfall and mist as the more dramatic closer.
   - q: Is Cloud Forest worth it if it's raining outside?
-    a: >-
-      Yes — it's fully indoors and climate-controlled, making it one of the best
-      rainy-day options in Singapore compared to outdoor Gardens attractions
-      like the Supertree Grove.
+    a: Yes, it's fully indoors and climate-controlled, making it one of the best rainy-day options in Singapore compared to outdoor Gardens attractions like the Supertree Grove.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-19'

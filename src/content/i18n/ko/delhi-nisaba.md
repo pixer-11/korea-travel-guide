@@ -1,9 +1,9 @@
 ---
 lang: ko
 slug: delhi-nisaba
-srcHash: 'b8f2d7ef6525'
+srcHash: '7a52870db418'
 title: 델리 맛집, 니사바(NISABA)
-description: 인도 델리에서 요즘 화제가 되고 있는 새 레스토랑 니사바(NISABA)를 소개합니다. 어떤 곳인지, 어디에 있는지, 어떻게 방문하면 좋은지 정리했습니다.
+description: 니사바(NISABA)는 마니시 메로트라 셰프가 인디언 액센트(Indian Accent)를 떠난 뒤 처음으로 독립해 연 레스토랑입니다.
 quickAnswer: 니사바(NISABA)는 마니시 메로트라 셰프가 인디언 액센트(Indian Accent)를 떠난 뒤 처음으로 독립해 연 레스토랑입니다. 2026년 1월 17일 델리의 순더 너서리(Sunder Nursery)·후마윤 묘(Humayun's Tomb) 단지 안에 문을 열었습니다. 곡물을 중심에 두고 인도의 일상적인 길거리 음식과 다바 요리를 세련되게 풀어내는 것이 이곳의 콘셉트입니다. 막 문을 연 곳인 데다 유적 정원 단지 안에 있으므로, 미리 예약하시고 출발 전에 현재 영업시간과 예약 정책도 꼭 확인하시기 바랍니다.
 faq:
   - q: 니사바는 정확히 어디에 있습니까?

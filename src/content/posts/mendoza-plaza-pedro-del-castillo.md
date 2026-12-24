@@ -1,6 +1,6 @@
 ---
 title: "Plaza Pedro del Castillo: Mendoza Travel Guide (4.5★)"
-description: "Plaza Pedro del Castillo sits on Ituzaingó in Mendoza's old Área Fundacional (Ciudad Vieja), the square where the city was founded in 1561 and flattened by the 1861 earthquake. 4.5★ (5,120 reviews) — what visitors say, hours, and tips."
+description: Plaza Pedro del Castillo sits on Ituzaingó in Mendoza's old Área Fundacional (Ciudad Vieja), the square where the city was founded in 1561 and flattened by the 1861 earthquake. 4.5★ (5,120 reviews). What visitors say, hours, and tips.
 country: "Argentina"
 region: "Mendoza"
 category: "hidden-gem"

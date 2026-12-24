@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hobart-mawson-s-huts-replica-museum
-srcHash: '38a88801cbde'
+srcHash: '99a6c6bde733'
 title: 'Museo Réplica de las Cabañas de Mawson: guía de viaje de Hobart (4.7★)'
 description: En pleno puerto de Hobart, en la esquina de Morrison Street y Argyle Street, se encuentra el Museo Réplica de las Cabañas de Mawson. Con 4.7★ (670 reseñas), le contamos qué opinan los visitantes, cuál es el horario y le damos algunos consejos.
 quickAnswer: En pleno puerto de Hobart, en la esquina de Morrison Street y Argyle Street, se encuentra el Museo Réplica de las Cabañas de Mawson (Mawson's Huts Replica Museum). Reproduce a escala real la cabaña donde vivieron los miembros de la expedición antártica de Douglas Mawson entre 1911 y 1914, y abre todos los días de 10am a 5pm. Basta con dedicarle entre 45 minutos y una hora. Después puede seguir a pie hasta Constitution Dock o Salamanca Place.

@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: bangkok-kodaline-farewell-tour
-srcHash: '267f2e52efb9'
+srcHash: '6b2dfe3fd9c4'
 title: 코다라인 고별 투어 방콕 공연 안내
 description: 아일랜드 밴드 코다라인의 고별 투어 방콕 공연 일정은 2026년 8월 28~29일 이틀이었고, 장소는 수쿰윗 엠스피어(EmSphere) 안의 UOB 라이브였습니다.
 quickAnswer: 아일랜드 밴드 코다라인의 고별 투어 방콕 공연 일정은 2026년 8월 28~29일 이틀이었습니다. 무대는 수쿰윗 로드의 엠스피어(EmSphere) 안에 있는 UOB 라이브(UOB Live)였습니다. 이번 투어는 밴드의 마지막 동남아시아 순회공연으로 소개되었습니다. '올 아이 원트', '하이 호프스' 같은 노래와 함께한 10년 넘는 여정을 마무리하는 무대였습니다. UOB 라이브는 공연 전용으로 지은 아레나이며, 프롬퐁(Phrom Phong) BTS역에서 스카이워크로 바로 연결됩니다.

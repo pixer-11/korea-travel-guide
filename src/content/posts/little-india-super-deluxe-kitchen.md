@@ -61,40 +61,18 @@ place:
 tags:
   - little india
   - local restaurant
-quickAnswer: >-
-  Super Deluxe Kitchen (29 Upper Weld Rd, Singapore 207386) is a well-reviewed
-  Indian restaurant tucked in the backstreets of Little India, a short walk from
-  Jalan Besar and Farrer Park MRT stations. Go for North and South Indian
-  classics — think biryani, curries, and tandoor-fired breads — and expect a
-  genuinely busy dining room, so arrive slightly off peak (early lunch or after
-  8:30pm) if you want a table without a wait.
+quickAnswer: Super Deluxe Kitchen (29 Upper Weld Rd, Singapore 207386) is a well-reviewed Indian restaurant tucked in the backstreets of Little India, a short walk from Jalan Besar and Farrer Park MRT stations. Go for North and South Indian classics (think biryani, curries, and tandoor-fired breads) and expect a genuinely busy dining room, so arrive slightly off peak (early lunch or after 8:30pm) if you want a table without a wait.
 faq:
   - q: How do I get to Super Deluxe Kitchen by MRT?
-    a: >-
-      The nearest stations are Farrer Park (North East Line) and Jalan Besar
-      (Downtown Line), both about a 5–8 minute walk. Little India MRT (North
-      East Line/Downtown Line) is about 10 minutes on foot if you want to walk
-      through the neighborhood first.
+    a: The nearest stations are Farrer Park (North East Line) and Jalan Besar (Downtown Line), both about a 5–8 minute walk. Little India MRT (North East Line/Downtown Line) is about 10 minutes on foot if you want to walk through the neighborhood first.
   - q: Is Super Deluxe Kitchen good for vegetarians?
-    a: >-
-      Yes — like most Indian restaurants in Little India, it typically offers a
-      solid range of vegetarian curries and breads alongside its meat and
-      tandoor dishes, making it workable for mixed groups.
+    a: Yes, like most Indian restaurants in Little India, it typically offers a solid range of vegetarian curries and breads alongside its meat and tandoor dishes, making it workable for mixed groups.
   - q: What's the best time to visit to avoid crowds?
-    a: >-
-      Given its high review count and popularity, weekend dinner hours (roughly
-      7–8:30pm) tend to be busiest. An early lunch or a dinner after 8:30pm
-      generally means a shorter wait.
+    a: Given its high review count and popularity, weekend dinner hours (roughly 7–8:30pm) tend to be busiest. An early lunch or a dinner after 8:30pm generally means a shorter wait.
   - q: How long should I plan for a meal here?
-    a: >-
-      Budget at least 45 minutes to an hour, more if you're sharing several
-      dishes — it's a popular spot so service can take its own pace, especially
-      at peak times.
+    a: Budget at least 45 minutes to an hour, more if you're sharing several dishes. It's a popular spot so service can take its own pace, especially at peak times.
   - q: What else is worth seeing near the restaurant?
-    a: >-
-      Tekka Centre (wet market and hawker food) and Sri Veeramakaliamman Temple
-      are both a short walk away, along with the shophouse-lined lanes of Dunlop
-      Street and Campbell Lane.
+    a: Tekka Centre (wet market and hawker food) and Sri Veeramakaliamman Temple are both a short walk away, along with the shophouse-lined lanes of Dunlop Street and Campbell Lane.
 aiGenerated: true
 updatedDate: '2026-12-13'
 ---

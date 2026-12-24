@@ -1,6 +1,6 @@
 ---
 title: 'Manam at the Triangle: Where to Eat in Manila'
-description: 'Manam at the Triangle in Manila, Philippines — a new/trending spot: what it is, where it is, and how to visit.'
+description: Manam at the Triangle is the Quezon City branch of Manila's well-known modern Filipino chain, located inside the Triangle Park / Ayala area of North Triangle, and it's the branch that helped earn Manam a Bib Gourmand in the Philippines' first-ever MICHELIN Guide selection.
 country: Philippines
 region: Manila
 category: restaurant

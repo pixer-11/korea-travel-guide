@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: manchester-manchester-museum
-srcHash: '8426dd17eccf'
+srcHash: '19b7830bfa51'
 title: 曼彻斯特博物馆旅行指南（4.7★）
 description: 曼彻斯特博物馆位于曼彻斯特大学校园内的牛津路上，从市中心往南步行不远即到。4.7★（10,907条评价），为你汇总游客评价、开放时间与参观贴士。
 quickAnswer: 曼彻斯特博物馆（Manchester Museum）位于曼彻斯特大学校园内的牛津路（Oxford Road）上，从市中心往南步行不远即到。博物馆免费开放，馆内有恐龙、埃及木乃伊和世界各地文化展品。人最少的时段是周六早上8点至10点，以及周三下午5点至6点。周末中午12点至下午5点最好避开。另外别忘了，周一闭馆。

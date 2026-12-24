@@ -1,10 +1,6 @@
 ---
 title: 'Donghwasa: Daegu Travel Guide (4.4★)'
-description: >-
-  Donghwasa is a large Buddhist temple complex on the slopes of Palgongsan, in
-  Dong-gu on the northern edge of Daegu, best known for its 30-metre
-  Seokjoyaksayeoraebulsang (stone Buddha statue). 4.4★ (2,435 reviews) — what
-  visitors say, hours, and tips.
+description: Donghwasa is a large Buddhist temple complex on the slopes of Palgongsan, in Dong-gu on the northern edge of Daegu, best known for its 30-metre Seokjoyaksayeoraebulsang (stone Buddha statue). 4.4★ (2,435 reviews). What visitors say, hours, and tips.
 country: South Korea
 region: Daegu
 category: attraction

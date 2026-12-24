@@ -1,8 +1,6 @@
 ---
 title: 'Alanya Lighthouse: Travel Guide (4.7★)'
-description: >-
-  Alanya Lighthouse stands on the rocky western tip of the castle peninsula in
-  Alanya. 4.7★ (1,623 reviews) — what visitors say, hours, and tips.
+description: Alanya Lighthouse stands on the rocky western tip of the castle peninsula in Alanya. 4.7★ (1,623 reviews). What visitors say, hours, and tips.
 country: Turkey
 region: Alanya
 category: hidden-gem

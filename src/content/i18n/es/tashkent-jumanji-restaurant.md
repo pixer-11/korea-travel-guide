@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: tashkent-jumanji-restaurant
-srcHash: '4d636b068a02'
+srcHash: '953c797fb2a8'
 title: 'Restaurante Jumanji: dónde comer en Taskent'
-description: El restaurante Jumanji, en Taskent (Uzbekistán), es uno de los locales nuevos de los que más se habla. Le contamos qué ofrece, dónde se encuentra y cómo organizar la visita.
+description: El restaurante Jumanji de Taskent es un local de cocina fusión ambientado en la selva.
 quickAnswer: El restaurante Jumanji de Taskent es un local de cocina fusión ambientado en la selva. Destaca por su interiorismo de bambú, por la espesa vegetación que rodea las mesas y por el pescado Jumanji, el plato insignia en torno al cual gira su carta de inspiración oriental y europea. Encaja mejor con una cena sin prisas que con un almuerzo rápido. Como es un nombre reciente y de moda en la ciudad, conviene llamar antes para confirmar el horario y reservar mesa. El comedor no es un espacio sereno y minimalista, sino un ambiente envolvente repleto de plantas.
 faq:
   - q: ¿Por qué es conocido el restaurante Jumanji de Taskent?

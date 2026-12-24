@@ -48,31 +48,15 @@ quickAnswer: >-
   openings shift fast.
 faq:
   - q: Where exactly is kinu located?
-    a: >-
-      It's in Beyoğlu, Istanbul's central arts and nightlife district, within
-      walking distance of İstiklal Avenue — easily reached from Taksim Square
-      via the M2 metro line.
+    a: It's in Beyoğlu, Istanbul's central arts and nightlife district, within walking distance of İstiklal Avenue — easily reached from Taksim Square via the M2 metro line.
   - q: What makes kinu different from a regular Istanbul café?
-    a: >-
-      It's a dedicated matcha bar rather than a general café, with a
-      Japanese-minimalist interior of stainless steel, timber, and concrete,
-      built by lifestyle platform Illusory Superiority specifically around
-      matcha culture.
+    a: It's a dedicated matcha bar rather than a general café, with a Japanese-minimalist interior of stainless steel, timber, and concrete, built by lifestyle platform Illusory Superiority specifically around matcha culture.
   - q: Do I need a reservation?
-    a: >-
-      This isn't confirmed publicly yet since kinu is a recent opening — check
-      their current social media or call ahead to confirm whether they take
-      reservations or operate walk-in only.
+    a: This isn't confirmed publicly yet since kinu is a recent opening. Check their current social media or call ahead to confirm whether they take reservations or operate walk-in only.
   - q: When is the best time to visit to avoid crowds?
-    a: >-
-      Weekday mornings or early afternoons are typically calmer than late
-      afternoon and evening, when Beyoğlu's café crowd peaks.
-  - q: 'How much should I budget, and what''s on the menu?'
-    a: >-
-      Exact prices and menu items aren't fixed public information yet for this
-      newly opened spot — expect matcha-focused drinks and likely light bites,
-      and confirm current offerings and pricing on site or through kinu's
-      official channels before visiting.
+    a: Weekday mornings or early afternoons are typically calmer than late afternoon and evening, when Beyoğlu's café crowd peaks.
+  - q: How much should I budget, and what's on the menu?
+    a: Exact prices and menu items aren't fixed public information yet for this newly opened spot. Expect matcha-focused drinks and likely light bites, and confirm current offerings and pricing on site or through kinu's official channels before visiting.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-08'

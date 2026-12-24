@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: auckland-auckland-art-gallery
-srcHash: '785036bf285b'
+srcHash: 'c33b34a57032'
 title: 'Auckland Art Gallery: guía de viaje (4.6★)'
 description: En la calle Kitchener del centro de Auckland, junto a Albert Park, se encuentra la Auckland Art Gallery (Toi o Tāmaki). Con una valoración de 4.6★ (6,776 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y consejos prácticos.
 quickAnswer: La Auckland Art Gallery (Toi o Tāmaki) se alza en Kitchener Street, en el centro de Auckland, en el límite de Albert Park. Alberga la mayor colección pública de arte de Nueva Zelanda, con una destacada muestra de retratos maoríes, y actualmente abre de 10am–5pm. Para no coincidir con la afluencia del fin de semana, que se concentra entre las 12pm y las 4pm, conviene llegar de 10am–11am cualquier día o de 4pm–5pm entre semana.

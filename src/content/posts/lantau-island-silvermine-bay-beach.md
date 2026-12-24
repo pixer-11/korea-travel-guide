@@ -1,10 +1,6 @@
 ---
 title: 'Silvermine Bay Beach: Lantau Island Travel Guide (4.1★)'
-description: >-
-  Silvermine Bay Beach (Mui Wo) is a relaxed, sandy stretch on Lantau Island,
-  easily reached by ferry from Central Hong Kong, good for a half-day of
-  swimming, walking the waterfront promenade, and grabbing a meal in Mui Wo
-  village afterward. 4.1★ (1,688 reviews) — what visitors say, hours, and tips.
+description: Silvermine Bay Beach (Mui Wo) is a relaxed, sandy stretch on Lantau Island, easily reached by ferry from Central Hong Kong, good for a half-day of swimming, walking the waterfront promenade, and grabbing a meal in Mui Wo village afterward. 4.1★ (1,688 reviews). What visitors say, hours, and tips.
 country: Hong Kong
 region: Lantau Island
 category: hidden-gem
@@ -72,30 +68,15 @@ quickAnswer: >-
   weekends stay busy from 1pm right through to 11pm.
 faq:
   - q: How do I get to Silvermine Bay Beach from Hong Kong Island?
-    a: >-
-      Take the ferry from Central Pier 6 to Mui Wo (about 35–55 minutes), then
-      walk roughly 10–15 minutes south along Tung Wan Tau Road to the beach.
+    a: Take the ferry from Central Pier 6 to Mui Wo (about 35–55 minutes), then walk roughly 10–15 minutes south along Tung Wan Tau Road to the beach.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekday mornings between 7am and 8am are the calmest, based on typical
-      foot traffic. Weekends stay busy from 1pm until as late as 11pm, so avoid
-      that window if you want space on the sand.
+    a: Weekday mornings between 7am and 8am are the calmest, based on typical foot traffic. Weekends stay busy from 1pm until as late as 11pm, so avoid that window if you want space on the sand.
   - q: Is swimming safe at Silvermine Bay Beach?
-    a: >-
-      Yes — the bay is shallow and calm, with a netted swimming area and
-      lifeguards on duty during the official beach season (roughly June to
-      October). Confirm current dates before you go, as they can shift year to
-      year.
+    a: Yes, the bay is shallow and calm, with a netted swimming area and lifeguards on duty during the official beach season (roughly June to October). Confirm current dates before you go, as they can shift year to year.
   - q: How long should I spend here?
-    a: >-
-      A half-day works well: a few hours on the beach or promenade, plus time in
-      Mui Wo village for a meal. It also pairs easily with a bike ride along the
-      coastal roads.
+    a: 'A half-day works well: a few hours on the beach or promenade, plus time in Mui Wo village for a meal. It also pairs easily with a bike ride along the coastal roads.'
   - q: Are there restaurants near the beach?
-    a: >-
-      Yes — Mui Wo village, a short walk from the sand, has casual Cantonese
-      seafood spots, noodle shops, and cafés geared toward cyclists and hikers,
-      generally budget-friendly to mid-range.
+    a: Yes, Mui Wo village, a short walk from the sand, has casual Cantonese seafood spots, noodle shops, and cafés geared toward cyclists and hikers, generally budget-friendly to mid-range.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-13'

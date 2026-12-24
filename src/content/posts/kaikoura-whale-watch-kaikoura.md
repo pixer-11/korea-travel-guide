@@ -1,6 +1,6 @@
 ---
 title: "Whale Watch: Kaikoura Travel Guide (4.7★)"
-description: "Whale Watch Kaikoura leaves from Whaleway Station Road in Kaikōura, about two and a half hours' drive north of Christchurch on State Highway 1. 4.7★ (4,940 reviews) — what visitors say, hours, and tips."
+description: Whale Watch Kaikoura leaves from Whaleway Station Road in Kaikōura, about two and a half hours' drive north of Christchurch on State Highway 1. 4.7★ (4,940 reviews). What visitors say, hours, and tips.
 country: "New Zealand"
 region: "Kaikoura"
 category: "attraction"

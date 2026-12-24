@@ -1,9 +1,6 @@
 ---
 title: 'Broken Beach: Nusa Penida Travel Guide (4.6★)'
-description: >-
-  Broken Beach (Pasih Uug) is a natural rock arch on Nusa Penida's west coast
-  where the sea has punched through limestone cliffs into a turquoise lagoon.
-  4.6★ (8,236 reviews) — what visitors say, hours, and tips.
+description: Broken Beach (Pasih Uug) is a natural rock arch on Nusa Penida's west coast where the sea has punched through limestone cliffs into a turquoise lagoon. 4.6★ (8,236 reviews). What visitors say, hours, and tips.
 country: Indonesia
 region: Nusa Penida
 category: hidden-gem
@@ -38,34 +35,18 @@ place:
 tags:
   - nusa penida
   - hidden gem
-quickAnswer: >-
-  Broken Beach (Pasih Uug) is a natural rock arch on Nusa Penida's west coast
-  where the sea has punched through limestone cliffs into a turquoise lagoon.
-  It's one of the island's most-photographed stops, so aim for early morning,
-  before 9am, to beat the tour-bus crowds. Bring sturdy shoes — there's no beach
-  access, just cliff-edge viewing.
+quickAnswer: Broken Beach (Pasih Uug) is a natural rock arch on Nusa Penida's west coast where the sea has punched through limestone cliffs into a turquoise lagoon. It's one of the island's most-photographed stops, so aim for early morning, before 9am, to beat the tour-bus crowds. Bring sturdy shoes. There's no beach access, just cliff-edge viewing.
 faq:
   - q: How do I get to Broken Beach from Bali?
-    a: >-
-      Take a fast boat from Sanur, Padang Bai, or Kusamba to Nusa Penida (30–45
-      minutes), then rent a scooter or hire a driver to reach the west coast,
-      near Sakti village.
+    a: Take a fast boat from Sanur, Padang Bai, or Kusamba to Nusa Penida (30–45 minutes), then rent a scooter or hire a driver to reach the west coast, near Sakti village.
   - q: Can you swim at Broken Beach?
-    a: >-
-      No — the lagoon is fenced off from direct access and the currents through
-      the arch are dangerous. Viewing is from the cliff-top path only.
+    a: No, the lagoon is fenced off from direct access and the currents through the arch are dangerous. Viewing is from the cliff-top path only.
   - q: What's the best time to visit to avoid crowds?
-    a: >-
-      Arrive before 9am. Broken Beach is a fixed stop on nearly every Nusa
-      Penida day-trip itinerary, so it fills up fast by mid-morning.
+    a: Arrive before 9am. Broken Beach is a fixed stop on nearly every Nusa Penida day-trip itinerary, so it fills up fast by mid-morning.
   - q: How much time should I plan for?
-    a: >-
-      30 to 45 minutes is typical, more if you want to walk the full cliff rim
-      or combine it with Angel's Billabong nearby.
+    a: 30 to 45 minutes is typical, more if you want to walk the full cliff rim or combine it with Angel's Billabong nearby.
   - q: Is there an entrance fee?
-    a: >-
-      Yes, a small parking/access fee is usually collected in cash at the site.
-      Amounts can change, so bring small bills and don't expect card payment.
+    a: Yes, a small parking/access fee is usually collected in cash at the site. Amounts can change, so bring small bills and don't expect card payment.
 aiGenerated: true
 draft: false
 updatedDate: '2026-09-27'

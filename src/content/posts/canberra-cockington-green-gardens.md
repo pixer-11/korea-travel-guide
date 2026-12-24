@@ -1,6 +1,6 @@
 ---
 title: "Cockington Green Gardens: Canberra Travel Guide (4.4★)"
-description: Cockington Green Gardens is a long-running miniature village and landscaped park at 11 Gold Creek Rd in Nicholls, Canberra's northern Gold Creek precinct. 4.4★ (4,222 reviews) — what visitors say, hours, and tips.
+description: Cockington Green Gardens is a long-running miniature village and landscaped park at 11 Gold Creek Rd in Nicholls, Canberra's northern Gold Creek precinct. 4.4★ (4,222 reviews). What visitors say, hours, and tips.
 country: Australia
 region: Canberra
 category: hidden-gem

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: victoria-royal-bc-museum
-srcHash: '53509478b543'
+srcHash: 'd62506882086'
 title: 'Royal BC Museum: guía de viaje de Victoria (4.5★)'
 description: En la calle Belleville (Belleville Street), junto al Inner Harbour de Victoria, se alza el Royal BC Museum, vecino de los edificios del Parlamento de la Columbia Británica y a pocos pasos del Fairmont Empress. Con una valoración de 4.5★ en 11,483 reseñas, aquí encontrará la opinión de los visitantes, el horario y consejos prácticos.
 quickAnswer: El Royal BC Museum se encuentra en la calle Belleville (Belleville Street), a orillas del Inner Harbour de Victoria. Tiene al lado los edificios del Parlamento de la Columbia Británica (BC Parliament Buildings) y queda a un corto paseo del Fairmont Empress. Tanto entre semana como en fin de semana, la franja más tranquila es de 10am a 11am. Los fines de semana conviene no llegar entre las 12pm y las 4pm, porque es cuando más gente hay en las salas y en el vestíbulo del IMAX.

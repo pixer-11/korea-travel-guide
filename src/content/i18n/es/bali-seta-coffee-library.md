@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: bali-seta-coffee-library
-srcHash: 'ef814084826e'
+srcHash: '67c1c877036d'
 title: 'Seta Coffee Library: guía de viaje de Bali'
-description: 'Seta Coffee Library en Bali, Indonesia: un local nuevo y de moda del que conviene saber qué es, dónde queda y cómo visitarlo.'
+description: Seta Coffee Library es una cafetería de especialidad rodeada de estanterías de libros, ubicada en Jl. Raya Pengosekan, en el centro de Ubud, a poca distancia a pie o en moto del Monkey Forest y de la calle principal de Ubud.
 quickAnswer: Seta Coffee Library es una cafetería de especialidad rodeada de estanterías de libros, ubicada en Jl. Raya Pengosekan, en el centro de Ubud, a poca distancia a pie o en moto del Monkey Forest y de la calle principal de Ubud. Es la segunda sede del equipo detrás de Seta Coffee Studio en Sanur, así que puede esperarse el mismo cuidado en la preparación del café, aunque aquí en un ambiente más tranquilo, tipo sala de lectura. Al tratarse de una apertura reciente, conviene confirmar el horario vigente y si se requiere reserva antes de ir.
 faq:
   - q: ¿Dónde queda exactamente Seta Coffee Library?

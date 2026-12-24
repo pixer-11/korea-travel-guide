@@ -1,6 +1,6 @@
 ---
 title: "Otorohanga Kiwi House: Waitomo Travel Guide (4.3★)"
-description: "Otorohanga Kiwi House sits at 20 Alex Telfer Drive in Ōtorohanga, the town on State Highway 3 about 15 minutes' drive north of the Waitomo Caves. 4.3★ (2,293 reviews) — what visitors say, hours, and tips."
+description: Otorohanga Kiwi House sits at 20 Alex Telfer Drive in Ōtorohanga, the town on State Highway 3 about 15 minutes' drive north of the Waitomo Caves. 4.3★ (2,293 reviews). What visitors say, hours, and tips.
 country: "New Zealand"
 region: "Waitomo"
 category: "attraction"

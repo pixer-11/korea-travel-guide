@@ -1,6 +1,6 @@
 ---
 title: "Clifford's Tower: York Travel Guide (4.3★)"
-description: "Clifford's Tower is the 13th-century stone keep on a grassy mound by Tower Street, York, a few minutes' walk from the Shambles and Jorvik. 4.3★ (6,178 reviews) — what visitors say, hours, and tips."
+description: Clifford's Tower is the 13th-century stone keep on a grassy mound by Tower Street, York, a few minutes' walk from the Shambles and Jorvik. 4.3★ (6,178 reviews). What visitors say, hours, and tips.
 country: "United Kingdom"
 region: "York"
 category: "attraction"

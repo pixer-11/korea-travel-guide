@@ -29,7 +29,7 @@ faq:
   - q: How many days should I plan for?
     a: Three to four days covers Main Street, a concert or two, and a scenic Black Hills ride; hardcore attendees stay the full ten-day run.
   - q: Is Mount Rushmore worth combining with the rally?
-    a: Yes — it's roughly an hour's ride south of Sturgis and a common day trip for rally attendees already touring the Black Hills.
+    a: Yes, it's roughly an hour's ride south of Sturgis and a common day trip for rally attendees already touring the Black Hills.
 aiGenerated: true
 draft: false
 eventRecurring: true

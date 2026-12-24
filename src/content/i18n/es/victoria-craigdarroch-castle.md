@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: victoria-craigdarroch-castle
-srcHash: 'eb33ede77b2d'
+srcHash: 'ab20dde87df0'
 title: 'Castillo de Craigdarroch: guía de viaje de Victoria (4.5★)'
 description: En el barrio de Rockland, en Victoria, se alza el castillo de Craigdarroch, una mansión victoriana que el magnate del carbón Robert Dunsmuir mandó construir entre 1887 y 1890 y que hoy se recorre por libre. Con una valoración de 4.5★ (6,779 reseñas), aquí encontrará las opiniones de los visitantes, el horario y varios consejos prácticos.
 quickAnswer: En el barrio de Rockland, en Victoria, se alza el castillo de Craigdarroch, una mansión victoriana que el magnate del carbón Robert Dunsmuir mandó construir entre 1887 y 1890 y que hoy se recorre por libre. Actualmente abre de miércoles a domingo, de 10am a 4:30pm, y cierra lunes y martes. Los fines de semana hay mucha gente durante toda la jornada, de 10am a 4pm, así que conviene ir de miércoles a viernes siempre que sea posible. Calcule unos 90 minutos para la visita.

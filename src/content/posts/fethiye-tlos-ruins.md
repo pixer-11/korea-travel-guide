@@ -1,9 +1,6 @@
 ---
 title: 'Tlos Ruins: Fethiye Travel Guide (4.6★)'
-description: >-
-  Tlos is a sprawling Lycian hilltop city about 45 minutes inland from Fethiye,
-  near Saklıkent Gorge, open daily 8:30am–7:30pm. 4.6★ (5,026 reviews) — what
-  visitors say, hours, and tips.
+description: Tlos is a sprawling Lycian hilltop city about 45 minutes inland from Fethiye, near Saklıkent Gorge, open daily 8:30am–7:30pm. 4.6★ (5,026 reviews). What visitors say, hours, and tips.
 country: Turkey
 region: Fethiye
 category: attraction
@@ -49,28 +46,15 @@ quickAnswer: >-
   Valley. Go early morning or after 5pm to avoid the heat and tour-bus crowds.
 faq:
   - q: How long should I spend at Tlos Ruins?
-    a: >-
-      Plan for 1.5 to 2 hours to walk from the entrance up to the acropolis and
-      back down, more if you linger at the theatre or take photos at the rock
-      tombs.
+    a: Plan for 1.5 to 2 hours to walk from the entrance up to the acropolis and back down, more if you linger at the theatre or take photos at the rock tombs.
   - q: What are the opening hours?
-    a: >-
-      Tlos is open daily from 8:30am to 7:30pm year-round. Arriving in the first
-      couple of hours after opening or the last two before closing avoids both
-      heat and crowds.
+    a: Tlos is open daily from 8:30am to 7:30pm year-round. Arriving in the first couple of hours after opening or the last two before closing avoids both heat and crowds.
   - q: How do I get to Tlos from Fethiye without a car?
-    a: >-
-      A dolmuş (local minibus) toward Kınık or Seydikemer gets you close, but
-      connections are infrequent. A rental car, taxi, or an organized day tour
-      combining Tlos with Saklıkent Gorge is more reliable.
+    a: A dolmuş (local minibus) toward Kınık or Seydikemer gets you close, but connections are infrequent. A rental car, taxi, or an organized day tour combining Tlos with Saklıkent Gorge is more reliable.
   - q: Can I visit Tlos and Saklıkent Gorge in one day?
-    a: >-
-      Yes — they sit about 15 minutes apart on the same inland road and are
-      commonly combined into a single half-day trip from Fethiye.
+    a: Yes, they sit about 15 minutes apart on the same inland road and are commonly combined into a single half-day trip from Fethiye.
   - q: Is there shade or facilities on site?
-    a: >-
-      Shade is limited, especially near the acropolis, and there's no shop past
-      the entrance kiosk, so bring water, a hat, and sun protection.
+    a: Shade is limited, especially near the acropolis, and there's no shop past the entrance kiosk, so bring water, a hat, and sun protection.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-03'

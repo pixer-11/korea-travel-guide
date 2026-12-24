@@ -1,9 +1,9 @@
 ---
 lang: zh
 slug: kolkata-new-market-kolkata
-srcHash: '04f8ca3af4e4'
+srcHash: 'fb1326c30b5c'
 title: 加尔各答新市场（New Market）旅行指南（4.4★）
-description: 加尔各答新市场是位于达尔马塔拉（Dharmatala）地区林赛街（Lindsay Street）上的维多利亚式有顶集市，从艾斯普拉纳德（Esplanade）地铁站步行约十分钟可达。4.4★（44,082条评价）——游客怎么说、营业时间与实用贴士，一并奉上。
+description: 加尔各答新市场是位于达尔马塔拉（Dharmatala）地区林赛街（Lindsay Street）上的维多利亚式有顶集市，从艾斯普拉纳德（Esplanade）地铁站步行约十分钟可达。4.4★（44,082条评价）。游客怎么说、营业时间与实用贴士，一并奉上。
 quickAnswer: 加尔各答新市场是位于达尔马塔拉地区林赛街上的维多利亚式有顶集市，从艾斯普拉纳德地铁站步行约十分钟即到。每天上午10:30开门，晚上8:30打烊。想避开人潮，最好选在工作日上午11点到12点之间前往；周末下午2点到晚上8点是全天最拥挤的时段，尽量别在这时候来。
 faq:
   - q: 坐地铁怎么去加尔各答新市场？

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: davao-malagos-garden-resort
-srcHash: 'ad8b9e7b1eee'
+srcHash: '06b298ed1200'
 title: 'Malagos Garden Resort: Guía de viaje de Davao (4.4★)'
 description: 'Malagos Garden Resort se encuentra en el distrito de Baguio, en las colinas sobre Calinan, a unos 40 minutos o una hora del centro de Davao, y abre todos los días de 6:00 a 21:00. 4.4★ (1,903 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: Malagos Garden Resort se encuentra en el distrito de Baguio, en las colinas sobre Calinan, a unos 40 minutos o una hora del centro de Davao, y abre todos los días de 6:00 a 21:00. Vale la pena visitarlo por el santuario de mariposas, el zoológico de contacto, el museo del chocolate y el aire fresco de montaña; conviene planear medio día o el día completo en lugar de una visita rápida. Las mañanas de días laborables, justo después de la apertura, son el mejor momento para recorrer las zonas de animales antes de que lleguen los grupos turísticos y las familias del fin de semana.

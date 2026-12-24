@@ -1,9 +1,6 @@
 ---
 title: 'Labi Hovuz: Bukhara Travel Guide (4.6★)'
-description: >-
-  Labi Hovuz is Bukhara's old stone pool plaza, ringed by mulberry trees, a
-  16th-century madrasah, and the Nadir Divan-Beghi khanaka. 4.6★ (1,170 reviews) —
-  what visitors say, hours, and tips.
+description: Labi Hovuz is Bukhara's old stone pool plaza, ringed by mulberry trees, a 16th-century madrasah, and the Nadir Divan-Beghi khanaka. 4.6★ (1,170 reviews). What visitors say, hours, and tips.
 country: Uzbekistan
 region: Bukhara
 category: attraction

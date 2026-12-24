@@ -1,6 +1,6 @@
 ---
 title: "The Mandalay Bus: Where to Eat in Canberra (4.7★)"
-description: "The Mandalay Bus is a budget-friendly late-night takeaway in Haig Park Carpark on Lonsdale Street, Braddon, Canberra. 4.7★ (324 reviews) — what visitors say, hours, and tips."
+description: The Mandalay Bus is a budget-friendly late-night takeaway in Haig Park Carpark on Lonsdale Street, Braddon, Canberra. 4.7★ (324 reviews). What visitors say, hours, and tips.
 country: "Australia"
 region: "Canberra"
 category: "restaurant"

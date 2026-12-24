@@ -1,6 +1,6 @@
 ---
 title: "Templo del Dios del Viento: Tulum Travel Guide (4.6★)"
-description: "Templo del Dios del Viento is the small Temple of the Wind God inside the Tulum archaeological site in the Zona Hotelera of Tulum, set on a rocky outcrop above the cove beside El Castillo. 4.6★ (109 reviews) — what visitors say, hours, and tips."
+description: Templo del Dios del Viento is the small Temple of the Wind God inside the Tulum archaeological site in the Zona Hotelera of Tulum, set on a rocky outcrop above the cove beside El Castillo. 4.6★ (109 reviews). What visitors say, hours, and tips.
 country: "Mexico"
 region: "Tulum"
 category: "hidden-gem"

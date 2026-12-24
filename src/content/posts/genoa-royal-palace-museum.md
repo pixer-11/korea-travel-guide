@@ -1,9 +1,6 @@
 ---
 title: 'Royal Palace Museum: Genoa Travel Guide (4.5★)'
-description: >-
-  Palazzo Reale sits on Via Balbi in Genoa's old university district, just a few
-  minutes from Genova Piazza Principe station. 4.5★ (4,164 reviews) — what
-  visitors say, hours, and tips.
+description: Palazzo Reale sits on Via Balbi in Genoa's old university district, just a few minutes from Genova Piazza Principe station. 4.5★ (4,164 reviews). What visitors say, hours, and tips.
 country: Italy
 region: Genoa
 category: attraction

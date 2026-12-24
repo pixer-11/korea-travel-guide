@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: toronto-baps-shri-swaminarayan-mandir-toronto
-srcHash: '0eb49c6453ac'
+srcHash: '03f2d121fa4c'
 title: 'BAPS Shri Swaminarayan Mandir: guía de viaje de Toronto (4.8★)'
 description: El BAPS Shri Swaminarayan Mandir de Toronto se encuentra en 61 Claireville Dr, en Etobicoke, junto a la autopista 427, en el extremo noroeste de la ciudad. Según Google, abre de 9am a 7pm. Con 4.8★ (8,740 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
 quickAnswer: En el extremo noroeste de Toronto, junto a la autopista 427, se alza el BAPS Shri Swaminarayan Mandir, en 61 Claireville Dr (Etobicoke). Google indica actualmente un horario de 9am a 7pm. Como las tardes de fin de semana, de 2pm a 7pm, suelen ser las de mayor afluencia, conviene ir entre semana o una mañana de sábado o domingo. Hay que llevar hombros y rodillas cubiertos, y lo habitual es descalzarse.

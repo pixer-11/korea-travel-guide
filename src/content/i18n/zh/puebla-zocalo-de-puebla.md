@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: puebla-zocalo-de-puebla
-srcHash: '733d497adf0f'
+srcHash: '5131c4baf880'
 title: 普埃布拉索卡洛广场旅行指南（4.7★）
 description: 索卡洛广场（Zócalo de Puebla）是普埃布拉历史中心的主广场。广场南侧是城市主教座堂，其余三面环绕着拱廊。广场获评4.7★（110,044条评价），本文汇总了游客评价、开放时间和实用贴士。
 quickAnswer: 索卡洛广场（Zócalo de Puebla）是普埃布拉历史中心（Centro Histórico）的主广场。广场南侧是城市主教座堂，其余三面环绕着拱廊。广场全天24小时开放，进入无需付费。想避开人群，最好早上7点至9点前往。周末中午12点至晚上11点游客最多，尽量别在这个时段去。

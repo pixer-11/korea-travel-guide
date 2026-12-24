@@ -1,10 +1,6 @@
 ---
 title: 'Hong Kong Museum of History: Travel Guide (4.3★)'
-description: >-
-  The Hong Kong Museum of History in Tsim Sha Tsui is the city's best
-  introduction to how a fishing village became a global metropolis, anchored by
-  "The Hong Kong Story" walk-through exhibit. 4.3★ (9,307 reviews) — what
-  visitors say, hours, and tips.
+description: The Hong Kong Museum of History in Tsim Sha Tsui is the city's best introduction to how a fishing village became a global metropolis, anchored by "The Hong Kong Story" walk-through exhibit. 4.3★ (9,307 reviews). What visitors say, hours, and tips.
 country: Hong Kong
 region: Hong Kong
 category: attraction

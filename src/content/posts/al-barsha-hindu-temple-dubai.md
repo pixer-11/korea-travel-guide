@@ -1,9 +1,6 @@
 ---
 title: 'Hindu Temple, Dubai: Travel Guide (4.8★)'
-description: >-
-  This is Dubai's newer Hindu temple complex in Jebel Ali, open daily
-  6am–8:30pm, and it draws steady crowds all day on weekends. 4.8★ (6,707
-  reviews) — what visitors say, hours, and tips.
+description: This is Dubai's newer Hindu temple complex in Jebel Ali, open daily 6am–8:30pm, and it draws steady crowds all day on weekends. 4.8★ (6,707 reviews). What visitors say, hours, and tips.
 country: United Arab Emirates
 region: Dubai
 category: attraction

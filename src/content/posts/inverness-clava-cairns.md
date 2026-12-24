@@ -1,9 +1,6 @@
 ---
 title: 'Clava Cairns: Inverness Travel Guide (4.7★)'
-description: >-
-  Clava Cairns is a Bronze Age burial site about 6 miles east of Inverness, a
-  short drive from Culloden Battlefield. 4.7★ (5,290 reviews) — what visitors
-  say, hours, and tips.
+description: Clava Cairns is a Bronze Age burial site about 6 miles east of Inverness, a short drive from Culloden Battlefield. 4.7★ (5,290 reviews). What visitors say, hours, and tips.
 country: United Kingdom
 region: Inverness
 category: attraction

@@ -1,9 +1,6 @@
 ---
 title: 'Al Jahili Fort: Al Ain Travel Guide (4.5★)'
-description: >-
-  Al Jahili Fort is open daily 9am–7pm, and the best time to go is soon after
-  opening or in the last hour before sunset, when the light turns the mudbrick
-  walls gold. 4.5★ (2,692 reviews) — what visitors say, hours, and tips.
+description: Al Jahili Fort is open daily 9am–7pm, and the best time to go is soon after opening or in the last hour before sunset, when the light turns the mudbrick walls gold. 4.5★ (2,692 reviews). What visitors say, hours, and tips.
 country: United Arab Emirates
 region: Al Ain
 category: attraction

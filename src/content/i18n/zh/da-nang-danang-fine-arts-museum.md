@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: da-nang-danang-fine-arts-museum
-srcHash: '5caa64be0a15'
+srcHash: '695d9ebd5373'
 title: 岘港美术馆（Danang Fine Arts Museum）：岘港旅行指南（4.5★）
 description: 岘港美术馆位于岘港市中心海洲郡（Hải Châu）的78 Lê Duẩn，从韩江和城里的粉红教堂步行过去都不远。4.5★（1,727条评价），游客评价、开放时间和游览贴士都在这里。
 quickAnswer: 岘港美术馆位于岘港市中心海洲郡（Hải Châu）的78 Lê Duẩn，离韩江和城里的粉红教堂都只有几步路。馆舍是一栋现代建筑，内设咖啡馆，展品有绘画、雕塑和陶瓷。工作日早上8点到9点通常最清静；周末则尽量避开上午9点至12点和下午2点至5点这两个时段。

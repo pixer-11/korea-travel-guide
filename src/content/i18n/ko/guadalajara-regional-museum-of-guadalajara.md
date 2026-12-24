@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: guadalajara-regional-museum-of-guadalajara
-srcHash: 'ca90b62096d3'
+srcHash: 'fea037b7ca91'
 title: 과달라하라 지역 박물관 여행 가이드 (4.5★)
 description: 과달라하라 지역 박물관(Museo Regional de Guadalajara)은 대성당에서 걸어서 금방인 센트로 지구(Zona Centro)의 Calle Liceo 60에 있습니다. 리뷰 2,790건에서 4.5★를 받은 이곳의 방문객 평가와 운영 시간, 관람 팁을 정리했습니다.
 quickAnswer: 과달라하라 지역 박물관(Museo Regional de Guadalajara)은 센트로 지구(Zona Centro)의 Calle Liceo 60에 있으며, 대성당에서 걸어서 금방입니다. 18세기에 지어진 옛 신학교 건물 안에 멕시코 서부의 고고학 유물과 매머드 골격, 식민지 시대 회화가 전시되어 있습니다. 운영 시간은 화요일부터 토요일까지 오전 9시~오후 6시, 일요일은 오전 9시~오후 4시이고 월요일은 휴관합니다. 주말에 가장 한산한 때는 토요일 오후 4시~5시이며, 오전 11시~오후 2시는 피하는 것이 좋습니다.

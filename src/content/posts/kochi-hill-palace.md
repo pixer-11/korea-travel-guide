@@ -1,10 +1,6 @@
 ---
 title: 'Hill Palace: Kochi Travel Guide (4.4★)'
-description: >-
-  Hill Palace in Thrippunithura, Kochi, is the former seat of the Cochin royal
-  family and now Kerala's largest archaeological museum, with galleries and
-  landscaped grounds on a hilltop. 4.4★ (22,318 reviews) — what visitors say,
-  hours, and tips.
+description: Hill Palace in Thrippunithura, Kochi, is the former seat of the Cochin royal family and now Kerala's largest archaeological museum, with galleries and landscaped grounds on a hilltop. 4.4★ (22,318 reviews). What visitors say, hours, and tips.
 country: India
 region: Kochi
 category: hidden-gem

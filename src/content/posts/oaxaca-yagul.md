@@ -1,6 +1,6 @@
 ---
 title: "Yagul: Oaxaca Travel Guide (4.6★)"
-description: "Yagul is a Zapotec archaeological zone in the Tlacolula Valley, roughly 35 km southeast of Oaxaca city off Highway 190, with a huge ball court, a maze-like palace and a hilltop fortress. 4.6★ (851 reviews) — what visitors say, hours, and tips."
+description: Yagul is a Zapotec archaeological zone in the Tlacolula Valley, roughly 35 km southeast of Oaxaca city off Highway 190, with a huge ball court, a maze-like palace and a hilltop fortress. 4.6★ (851 reviews). What visitors say, hours, and tips.
 country: "Mexico"
 region: "Oaxaca"
 category: "hidden-gem"

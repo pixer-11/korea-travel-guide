@@ -1,9 +1,6 @@
 ---
 title: 'German Hygiene Museum: Dresden Travel Guide (4.5★)'
-description: >-
-  The German Hygiene Museum stands on Lingnerplatz in Dresden-Altstadt, beside
-  the Großer Garten, and opens Tuesday to Sunday from 10am to 5pm. 4.5★ (10,321
-  reviews) — what visitors say, hours, and tips.
+description: The German Hygiene Museum stands on Lingnerplatz in Dresden-Altstadt, beside the Großer Garten, and opens Tuesday to Sunday from 10am to 5pm. 4.5★ (10,321 reviews). What visitors say, hours, and tips.
 country: Germany
 region: Dresden
 category: attraction

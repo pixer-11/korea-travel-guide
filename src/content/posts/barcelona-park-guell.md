@@ -1,9 +1,6 @@
 ---
 title: 'Park Güell: Barcelona Travel Guide (4.4★)'
-description: >-
-  Park Güell is Gaudí's hilltop fantasy of tiled dragons, wavy benches, and
-  stone colonnades in the Gràcia district, open daily 9am–7:30pm. 4.4★ (246,189
-  reviews) — what visitors say, hours, and tips.
+description: Park Güell is Gaudí's hilltop fantasy of tiled dragons, wavy benches, and stone colonnades in the Gràcia district, open daily 9am–7:30pm. 4.4★ (246,189 reviews). What visitors say, hours, and tips.
 country: Spain
 region: Barcelona
 category: attraction
@@ -60,31 +57,15 @@ quickAnswer: >-
   tour groups clog the main terrace.
 faq:
   - q: Do I need a ticket for Park Güell?
-    a: >-
-      The wider park and woodland paths are free to enter, but the Monumental
-      Zone (the mosaic terrace, dragon fountain, and columned hall) requires a
-      paid, timed-entry ticket booked online in advance — it regularly sells
-      out, especially in peak season.
+    a: The wider park and woodland paths are free to enter, but the Monumental Zone (the mosaic terrace, dragon fountain, and columned hall) requires a paid, timed-entry ticket booked online in advance. It regularly sells out, especially in peak season.
   - q: What time should I go to avoid crowds?
-    a: >-
-      Foot-traffic data shows weekends are busiest 11am–3pm, so aim for the
-      9–10am opening window on weekends. Weekdays stay comparatively calm
-      throughout the day.
+    a: Foot-traffic data shows weekends are busiest 11am–3pm, so aim for the 9–10am opening window on weekends. Weekdays stay comparatively calm throughout the day.
   - q: How do I get to Park Güell by metro?
-    a: >-
-      Take Line 3 (green) to Lesseps or Vallcarca station, then walk 15–20
-      minutes uphill; Vallcarca's outdoor escalators help with the climb. No
-      vehicles enter the park itself.
+    a: Take Line 3 (green) to Lesseps or Vallcarca station, then walk 15–20 minutes uphill; Vallcarca's outdoor escalators help with the climb. No vehicles enter the park itself.
   - q: How long should I plan to spend there?
-    a: >-
-      Budget 1.5–2 hours for the Monumental Zone plus a walk through the free
-      park areas; add extra time if you also want to visit the separate Gaudí
-      House Museum.
+    a: Budget 1.5–2 hours for the Monumental Zone plus a walk through the free park areas; add extra time if you also want to visit the separate Gaudí House Museum.
   - q: What are the opening hours?
-    a: >-
-      Park Güell is open daily from 9:00 AM to 7:30 PM, with no variation by day
-      of the week — but always confirm current hours before you go, as they can
-      shift seasonally.
+    a: Park Güell is open daily from 9:00 AM to 7:30 PM, with no variation by day of the week, but always confirm current hours before you go, as they can shift seasonally.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-27'

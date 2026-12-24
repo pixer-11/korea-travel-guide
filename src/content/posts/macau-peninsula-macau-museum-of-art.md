@@ -1,6 +1,6 @@
 ---
 title: "Macau Museum of Art: Macau Peninsula Travel Guide (4.3★)"
-description: "The Macau Museum of Art sits inside the Macao Cultural Centre on Avenida Xian Xing Hai, in the NAPE waterfront district of the Macau Peninsula. 4.3★ (323 reviews) — what visitors say, hours, and tips."
+description: The Macau Museum of Art sits inside the Macao Cultural Centre on Avenida Xian Xing Hai, in the NAPE waterfront district of the Macau Peninsula. 4.3★ (323 reviews). What visitors say, hours, and tips.
 country: "Macau"
 region: "Macau Peninsula"
 category: "attraction"

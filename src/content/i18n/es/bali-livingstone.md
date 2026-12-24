@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bali-livingstone
-srcHash: 'f1f721ddddad'
+srcHash: '43ce7630797a'
 title: 'Livingstone: Guía de viaje de Bali'
 description: Livingstone es un amplio café-restaurante lleno de plantas en Jl. Petitenget, en Kerobokan, uno de los locales más concurridos de todo el día en el corredor Seminyak-Canggu (4.8 estrellas, más de 14.000 reseñas).
 quickAnswer: Livingstone es un amplio café-restaurante lleno de plantas en Jl. Petitenget, en Kerobokan, uno de los locales más concurridos de todo el día en el corredor Seminyak-Canggu (4.8 estrellas, más de 14.000 reseñas). Conviene ir un día de semana por la mañana si se quiere conseguir mesa sin esperar, los precios son de rango medio y para cenar o los fines de semana es recomendable reservar con antelación.

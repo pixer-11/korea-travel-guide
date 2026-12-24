@@ -50,29 +50,15 @@ quickAnswer: >-
   pier area for a half-day of Spanish-colonial history.
 faq:
   - q: How long should I spend at Fort San Pedro?
-    a: >-
-      Most visitors spend 30–45 minutes: about 20 minutes for the small museum
-      rooms and the rest walking the ramparts and courtyard garden.
+    a: 'Most visitors spend 30–45 minutes: about 20 minutes for the small museum rooms and the rest walking the ramparts and courtyard garden.'
   - q: How do I get to Fort San Pedro?
-    a: >-
-      It's on Plaza Independencia in downtown Cebu City, right beside the pier.
-      A Grab car or taxi from the Ayala/IT Park area takes roughly 15–25
-      minutes; if you're arriving by ferry, it's a short walk from the port.
+    a: It's on Plaza Independencia in downtown Cebu City, right beside the pier. A Grab car or taxi from the Ayala/IT Park area takes roughly 15–25 minutes; if you're arriving by ferry, it's a short walk from the port.
   - q: Is there an entrance fee?
-    a: >-
-      Yes, there's a modest entrance fee payable in cash pesos at the gate
-      booth. Prices can change, so it's worth confirming the current fee locally
-      before you go.
+    a: Yes, there's a modest entrance fee payable in cash pesos at the gate booth. Prices can change, so it's worth confirming the current fee locally before you go.
   - q: What else is nearby?
-    a: >-
-      Malacañang sa Sugbo is a short walk away, and Magellan's Cross and the
-      Basilica Minore del Santo Niño are about a 10–15 minute walk north, making
-      it easy to combine into one heritage-focused morning.
+    a: Malacañang sa Sugbo is a short walk away, and Magellan's Cross and the Basilica Minore del Santo Niño are about a 10–15 minute walk north, making it easy to combine into one heritage-focused morning.
   - q: What's the best time to visit to avoid crowds?
-    a: >-
-      Go shortly after opening in the morning or later in the afternoon —
-      mid-morning through early afternoon tends to draw tour groups and school
-      trips since this is one of Cebu's most-visited landmarks.
+    a: Go shortly after opening in the morning or later in the afternoon. Mid-morning through early afternoon tends to draw tour groups and school trips since this is one of Cebu's most-visited landmarks.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-30'

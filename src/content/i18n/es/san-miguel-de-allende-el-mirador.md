@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: san-miguel-de-allende-el-mirador
-srcHash: '7b1ea1f8c353'
+srcHash: 'ec825c6814be'
 title: 'El Mirador: guía de viaje de San Miguel de Allende (4.6★)'
 description: En la Salida Real a Querétaro, sobre la Zona Centro de San Miguel de Allende, El Mirador ofrece una vista de todo el pueblo hasta las torres rosadas de la Parroquia. Con 4.6★ (13,166 reseñas), reunimos las opiniones de los visitantes, el horario y algunos consejos.
 quickAnswer: Desde lo alto de la Salida Real a Querétaro, por encima de la Zona Centro de San Miguel de Allende, El Mirador abarca todo el pueblo hasta las torres rosadas de la Parroquia. Actualmente figura como abierto las 24 horas, y la franja más tranquila suele ser de 7am a 8am, cualquier día de la semana. Conviene evitar los fines de semana entre las 11am y las 10pm, cuando registra mayor afluencia.

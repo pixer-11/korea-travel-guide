@@ -45,39 +45,18 @@ place:
 tags:
   - pattaya
   - street food
-quickAnswer: >-
-  Mamamia Pattaya Street Noodles is a small, high-rated street-side noodle
-  stall/restaurant in Muang Pattaya (Bang Lamung, Chon Buri) known for quick,
-  cheap Thai-Chinese noodle bowls served in classic street-food style. With a
-  4.9 rating across 450 reviews, it's best visited for a casual lunch or
-  late-afternoon meal rather than a formal sit-down dinner — expect plastic
-  stools, an open kitchen, and fast turnover. Budget 20-40 minutes, go outside
-  the noon rush (11:30am-1pm) or during the dinner peak (7-8:30pm), and bring
-  small baht notes since street kitchens like this typically run cash-first.
+quickAnswer: Mamamia Pattaya Street Noodles is a small, high-rated street-side noodle stall/restaurant in Muang Pattaya (Bang Lamung, Chon Buri) known for quick, cheap Thai-Chinese noodle bowls served in classic street-food style. With a 4.9 rating across 450 reviews, it's best visited for a casual lunch or late-afternoon meal rather than a formal sit-down dinner. Expect plastic stools, an open kitchen, and fast turnover. Budget 20-40 minutes, go outside the noon rush (11:30am-1pm) or during the dinner peak (7-8:30pm), and bring small baht notes since street kitchens like this typically run cash-first.
 faq:
   - q: How do I get to Mamamia Pattaya Street Noodles without a car?
-    a: >-
-      Use Grab ride-hail for a direct drop-off, or take a baht bus (songthaew)
-      along Pattaya's main roads and walk the last stretch. Taxis from Beach
-      Road or Walking Street typically take under 15 minutes.
+    a: Use Grab ride-hail for a direct drop-off, or take a baht bus (songthaew) along Pattaya's main roads and walk the last stretch. Taxis from Beach Road or Walking Street typically take under 15 minutes.
   - q: How much does a meal cost?
-    a: >-
-      As a street-style noodle kitchen, prices are generally in the budget range
-      typical of Thai street food — expect to pay well under what a beachfront
-      restaurant charges. Confirm current prices on-site since street stalls
-      often skip printed menus with fixed pricing.
+    a: As a street-style noodle kitchen, prices are generally in the budget range typical of Thai street food. Expect to pay well under what a beachfront restaurant charges. Confirm current prices on-site since street stalls often skip printed menus with fixed pricing.
   - q: What's the best time to visit to avoid a wait?
-    a: >-
-      Go early for lunch around 11-11:30am or after 8:30pm for dinner. Peak
-      crowd times are 12-1pm and 7-8:30pm when it's busiest with local diners.
+    a: Go early for lunch around 11-11:30am or after 8:30pm for dinner. Peak crowd times are 12-1pm and 7-8:30pm when it's busiest with local diners.
   - q: How long should I plan to spend there?
-    a: >-
-      Most visitors are in and out within 20-40 minutes — it's a fast-turnover
-      noodle stop, not a leisurely multi-course dinner.
+    a: Most visitors are in and out within 20-40 minutes. It's a fast-turnover noodle stop, not a leisurely multi-course dinner.
   - q: Is it cash-only?
-    a: >-
-      Street-food-style kitchens like this typically prefer or require cash, so
-      carry small baht notes to keep the transaction quick.
+    a: Street-food-style kitchens like this typically prefer or require cash, so carry small baht notes to keep the transaction quick.
 aiGenerated: true
 draft: false
 updatedDate: '2026-10-28'

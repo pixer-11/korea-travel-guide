@@ -1,10 +1,6 @@
 ---
 title: 'Billy Goat Tavern (The Original): Where to Eat in Chicago'
-description: >-
-  Head to the original Billy Goat Tavern below Michigan Avenue on a weekday
-  morning between 7am and 10am, when the grill is just firing up and the famous
-  underground room is nearly empty. 4.5★ (6,327 reviews) — what visitors say,
-  hours, and tips.
+description: Head to the original Billy Goat Tavern below Michigan Avenue on a weekday morning between 7am and 10am, when the grill is just firing up and the famous underground room is nearly empty. 4.5★ (6,327 reviews). What visitors say, hours, and tips.
 country: United States
 region: Chicago
 category: restaurant
@@ -73,39 +69,18 @@ place:
 tags:
   - chicago
   - street food
-quickAnswer: >-
-  Head to the original Billy Goat Tavern below Michigan Avenue on a weekday
-  morning between 7am and 10am, when the grill is just firing up and the famous
-  underground room is nearly empty. Order a "cheezborger" (or two), a bag of
-  chips, and a Coke — cash or card both work, it's cash-friendly but not
-  cash-only, and the whole visit costs less than a sit-down lunch elsewhere in
-  the Loop. Budget 30–45 minutes; it's a stand-and-eat counter experience, not a
-  leisurely sit-down meal.
+quickAnswer: Head to the original Billy Goat Tavern below Michigan Avenue on a weekday morning between 7am and 10am, when the grill is just firing up and the famous underground room is nearly empty. Order a "cheezborger" (or two), a bag of chips, and a Coke. Cash or card both work, it's cash-friendly but not cash-only, and the whole visit costs less than a sit-down lunch elsewhere in the Loop. Budget 30–45 minutes; it's a stand-and-eat counter experience, not a leisurely sit-down meal.
 faq:
   - q: What's the best time to visit to avoid crowds?
-    a: >-
-      Weekday mornings between 7am and 10am are the quietest window based on
-      typical foot traffic. Weekends stay busy most of the day, with the
-      heaviest crowds from noon to 10pm.
+    a: Weekday mornings between 7am and 10am are the quietest window based on typical foot traffic. Weekends stay busy most of the day, with the heaviest crowds from noon to 10pm.
   - q: How do I get to the original Billy Goat Tavern?
-    a: >-
-      It's on the lower level of North Michigan Avenue near the Wrigley Building
-      and Michigan Avenue Bridge — look for a stairwell marked for Lower
-      Michigan Avenue. The Grand and Chicago CTA Red/Brown/Purple Line stops are
-      each about a 10-12 minute walk.
+    a: It's on the lower level of North Michigan Avenue near the Wrigley Building and Michigan Avenue Bridge. Look for a stairwell marked for Lower Michigan Avenue. The Grand and Chicago CTA Red/Brown/Purple Line stops are each about a 10-12 minute walk.
   - q: What should I order?
-    a: >-
-      The double cheeseburger ('cheezborger') with a side of chips and a soda is
-      the classic order. There are no french fries on the menu, only chips.
+    a: The double cheeseburger ('cheezborger') with a side of chips and a soda is the classic order. There are no french fries on the menu, only chips.
   - q: How much does it cost and how do I pay?
-    a: >-
-      It's a budget-friendly, fast-food-style counter — expect to pay well under
-      what a sit-down burger place charges. Both cash and card are accepted.
+    a: It's a budget-friendly, fast-food-style counter. Expect to pay well under what a sit-down burger place charges. Both cash and card are accepted.
   - q: How long should I plan to stay?
-    a: >-
-      Most visits run 30-45 minutes — it's a stand-and-eat or quick-table
-      counter, not a lingering sit-down meal, and it's a popular stop so tables
-      turn over fast.
+    a: Most visits run 30-45 minutes. It's a stand-and-eat or quick-table counter, not a lingering sit-down meal, and it's a popular stop so tables turn over fast.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-01'

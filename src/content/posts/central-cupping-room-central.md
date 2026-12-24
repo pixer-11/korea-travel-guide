@@ -1,9 +1,6 @@
 ---
 title: 'Cupping Room (Central): Travel Guide (4.0★)'
-description: >-
-  Cupping Room on Hollywood Road is a specialty coffee shop on the first floor
-  of Hilltop Plaza in Central, open daily from 8am (9am weekends) to 6pm. 4.0★
-  (1,145 reviews) — what visitors say, hours, and tips.
+description: Cupping Room on Hollywood Road is a specialty coffee shop on the first floor of Hilltop Plaza in Central, open daily from 8am (9am weekends) to 6pm. 4.0★ (1,145 reviews). What visitors say, hours, and tips.
 country: Hong Kong
 region: Central
 category: trendy
@@ -71,30 +68,15 @@ quickAnswer: >-
   brunch menu.
 faq:
   - q: What are the best hours to avoid crowds at Cupping Room?
-    a: >-
-      Go on a weekday between 8am and 9am, right after opening — that's the
-      quietest window in the forecast. Weekend afternoons from noon to 5pm are
-      the busiest, so avoid arriving then if you want a table without waiting.
+    a: Go on a weekday between 8am and 9am, right after opening. That's the quietest window in the forecast. Weekend afternoons from noon to 5pm are the busiest, so avoid arriving then if you want a table without waiting.
   - q: How do I get to Cupping Room in Central?
-    a: >-
-      The address is 1/F, Hilltop Plaza, 49 Hollywood Rd, Central. Walk about
-      10-15 minutes uphill from Central or Sheung Wan MTR stations through the
-      PoHo and Hollywood Road antiques district.
+    a: The address is 1/F, Hilltop Plaza, 49 Hollywood Rd, Central. Walk about 10-15 minutes uphill from Central or Sheung Wan MTR stations through the PoHo and Hollywood Road antiques district.
   - q: What time does Cupping Room open and close?
-    a: >-
-      It opens at 8am Monday to Friday and 9am on Saturday and Sunday, closing
-      at 6pm every day. There's no evening service, so plan a daytime visit.
+    a: It opens at 8am Monday to Friday and 9am on Saturday and Sunday, closing at 6pm every day. There's no evening service, so plan a daytime visit.
   - q: Is Cupping Room expensive?
-    a: >-
-      It sits at a mid-range price point for Hong Kong — not a budget
-      grab-and-go, but not high-end either. Expect to pay a bit more for
-      specialty single-origin coffee and a full brunch plate than at a standard
-      café.
+    a: It sits at a mid-range price point for Hong Kong, not a budget grab-and-go, but not high-end either. Expect to pay a bit more for specialty single-origin coffee and a full brunch plate than at a standard café.
   - q: What's nearby if I want to make a morning of it?
-    a: >-
-      Man Mo Temple is a short walk away, along with the small galleries,
-      antique dealers, and vintage shops that line Hollywood Road and the PoHo
-      pocket around it.
+    a: Man Mo Temple is a short walk away, along with the small galleries, antique dealers, and vintage shops that line Hollywood Road and the PoHo pocket around it.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-30'

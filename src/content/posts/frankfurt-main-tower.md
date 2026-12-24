@@ -1,6 +1,6 @@
 ---
 title: 'MAIN TOWER: Frankfurt Travel Guide (4.6★)'
-description: MAIN TOWER is the 200-metre skyscraper on Neue Mainzer Straße in Frankfurt's banking district, and the only high-rise in the city with a public open-air observation deck on its roof. 4.6★ (7,571 reviews) — what visitors say, hours, and tips.
+description: MAIN TOWER is the 200-metre skyscraper on Neue Mainzer Straße in Frankfurt's banking district, and the only high-rise in the city with a public open-air observation deck on its roof. 4.6★ (7,571 reviews). What visitors say, hours, and tips.
 country: Germany
 region: Frankfurt
 category: attraction

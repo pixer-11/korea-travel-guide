@@ -1,10 +1,6 @@
 ---
 title: 'Jade Buddha Temple: Shanghai Travel Guide (4.7★)'
-description: >-
-  Jade Buddha Temple sits on An Yuan Lu in the Putuo/Jing'an area of Shanghai, a
-  working monastery rather than a museum piece, and it stays under the radar
-  compared to the city's bigger sights. 4.7★ (1,111 reviews) — what visitors
-  say, hours, and tips.
+description: Jade Buddha Temple sits on An Yuan Lu in the Putuo/Jing'an area of Shanghai, a working monastery rather than a museum piece, and it stays under the radar compared to the city's bigger sights. 4.7★ (1,111 reviews). What visitors say, hours, and tips.
 country: China
 region: Shanghai
 category: attraction

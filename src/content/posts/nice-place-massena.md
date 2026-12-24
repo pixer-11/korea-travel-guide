@@ -1,9 +1,6 @@
 ---
 title: 'Place Masséna: Nice Travel Guide (4.6★)'
-description: >-
-  Place Masséna is Nice's grand red-ochre square, linking the Old Town to the
-  Promenade du Paillasson and the sea. 4.6★ (12,112 reviews) — what visitors
-  say, hours, and tips.
+description: Place Masséna is Nice's grand red-ochre square, linking the Old Town to the Promenade du Paillasson and the sea. 4.6★ (12,112 reviews). What visitors say, hours, and tips.
 country: France
 region: Nice
 category: attraction

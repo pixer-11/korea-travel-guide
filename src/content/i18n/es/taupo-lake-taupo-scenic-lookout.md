@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: taupo-lake-taupo-scenic-lookout
-srcHash: '05ae48db6ee9'
+srcHash: '0738edf768c2'
 title: 'Lake Taupo Scenic Lookout: guía de viaje (4.5★)'
 description: El mirador Lake Taupo Scenic Lookout se encuentra en Wharewaka, en el extremo sur de Taupō, y ofrece vistas sobre el mayor lago de Nueva Zelanda, con los volcanes del Parque Nacional de Tongariro al fondo. Tiene una valoración de 4.5★ (290 reseñas). Aquí encontrará las opiniones de los visitantes, el horario y algunos consejos.
 quickAnswer: En Wharewaka, en el extremo sur de Taupō, el mirador Lake Taupo Scenic Lookout se asoma al mayor lago de Nueva Zelanda, con los volcanes del Parque Nacional de Tongariro al fondo. Está abierto las 24 horas. Entre semana suele haber menos gente de 10am a 11am, y los fines de semana, de 7am a 9am o de 8pm a 11pm. La visita dura entre 15 y 30 minutos, aunque puede alargarse si decide esperar a que las nubes dejen ver las cumbres.

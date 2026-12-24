@@ -74,31 +74,15 @@ quickAnswer: >-
   moment here, so arrive at least 45–60 minutes early to claim wall space.
 faq:
   - q: What is the best time of day to visit Mirador de San Nicolás?
-    a: >-
-      For a quiet visit, go between 7am and 10am, the quietest window in the
-      forecast on both weekdays and weekends. For the famous view, sunset is
-      spectacular but also the busiest stretch of the day — arrive 45–60 minutes
-      early to get a spot.
+    a: For a quiet visit, go between 7am and 10am, the quietest window in the forecast on both weekdays and weekends. For the famous view, sunset is spectacular but also the busiest stretch of the day. Arrive 45–60 minutes early to get a spot.
   - q: How do I get to the Mirador de San Nicolás?
-    a: >-
-      It's a 20–25 minute uphill walk from Plaza Nueva through the Albaicín via
-      Carrera del Darro and Cuesta del Chapiz. Alternatively, take the C1
-      minibus from Plaza Nueva, which is built for the neighborhood's narrow
-      streets and stops a short walk from the square.
+    a: It's a 20–25 minute uphill walk from Plaza Nueva through the Albaicín via Carrera del Darro and Cuesta del Chapiz. Alternatively, take the C1 minibus from Plaza Nueva, which is built for the neighborhood's narrow streets and stops a short walk from the square.
   - q: Is there an entrance fee?
-    a: >-
-      No — it's a public square, open 24 hours every day, with no ticket or
-      booking required.
+    a: No, it's a public square, open 24 hours every day, with no ticket or booking required.
   - q: How long should I spend there?
-    a: >-
-      Most visitors spend 30–60 minutes at the viewpoint itself, but budget
-      extra time to wander the surrounding Albaicín lanes, teterías, and the
-      Paseo de los Tristes below.
+    a: Most visitors spend 30–60 minutes at the viewpoint itself, but budget extra time to wander the surrounding Albaicín lanes, teterías, and the Paseo de los Tristes below.
   - q: Is it worth going if I want to avoid crowds?
-    a: >-
-      It's genuinely one of Granada's most popular spots, so expect company,
-      especially from noon to 11pm on weekends. Going in the early morning is
-      your best bet for a calmer visit.
+    a: It's genuinely one of Granada's most popular spots, so expect company, especially from noon to 11pm on weekends. Going in the early morning is your best bet for a calmer visit.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-04'

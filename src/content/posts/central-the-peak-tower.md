@@ -1,6 +1,6 @@
 ---
 title: "The Peak Tower: Central Travel Guide (4.4★)"
-description: "The Peak Tower sits at the top of Victoria Peak, above Central on Hong Kong Island, and holds the upper Peak Tram terminus, shops, Madame Tussauds and the Sky Terrace 428 viewing deck. 4.4★ (32,077 reviews) — what visitors say, hours, and tips."
+description: The Peak Tower sits at the top of Victoria Peak, above Central on Hong Kong Island, and holds the upper Peak Tram terminus, shops, Madame Tussauds and the Sky Terrace 428 viewing deck. 4.4★ (32,077 reviews). What visitors say, hours, and tips.
 country: "Hong Kong"
 region: "Central"
 category: "attraction"

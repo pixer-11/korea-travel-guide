@@ -1,6 +1,6 @@
 ---
 title: "Buffalo Nations Museum: Banff Travel Guide (4.4★)"
-description: "Buffalo Nations Museum sits at 1 Birch Ave in Banff, just across the Bow River Bridge from the south end of Banff Avenue. 4.4★ (622 reviews) — what visitors say, hours, and tips."
+description: Buffalo Nations Museum sits at 1 Birch Ave in Banff, just across the Bow River Bridge from the south end of Banff Avenue. 4.4★ (622 reviews). What visitors say, hours, and tips.
 country: "Canada"
 region: "Banff"
 category: "attraction"

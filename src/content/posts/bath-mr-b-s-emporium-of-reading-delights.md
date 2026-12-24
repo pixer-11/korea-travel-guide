@@ -1,6 +1,6 @@
 ---
 title: "Mr B's Emporium of Reading Delights: Bath Travel Guide"
-description: "Mr B's Emporium of Reading Delights is an independent bookshop at 14-15 John St in central Bath, a short walk from Milsom Street and Queen Square. 4.9★ (1,298 reviews) — what visitors say, hours, and tips."
+description: Mr B's Emporium of Reading Delights is an independent bookshop at 14-15 John St in central Bath, a short walk from Milsom Street and Queen Square. 4.9★ (1,298 reviews). What visitors say, hours, and tips.
 country: "United Kingdom"
 region: "Bath"
 category: "hidden-gem"

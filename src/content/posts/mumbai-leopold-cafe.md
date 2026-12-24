@@ -1,10 +1,6 @@
 ---
 title: 'Leopold Cafe: Mumbai Travel Guide (4.2★)'
-description: >-
-  Leopold Cafe is the landmark 1871 bar-restaurant on Colaba Causeway, open
-  daily 7:30am–12:30am, serving everything from omelettes to butter chicken to
-  cold beer under slow ceiling fans and mirrored walls. 4.2★ (33,226 reviews) —
-  what visitors say, hours, and tips.
+description: Leopold Cafe is the landmark 1871 bar-restaurant on Colaba Causeway, open daily 7:30am–12:30am, serving everything from omelettes to butter chicken to cold beer under slow ceiling fans and mirrored walls. 4.2★ (33,226 reviews). What visitors say, hours, and tips.
 country: India
 region: Mumbai
 category: trendy
@@ -76,31 +72,15 @@ quickAnswer: >-
   watch the Causeway go by.
 faq:
   - q: How do I get to Leopold Cafe from Mumbai's train stations?
-    a: >-
-      It's about a 15–20 minute taxi or auto-rickshaw ride from both Churchgate
-      and CST stations, since Colaba itself isn't on the suburban rail network.
-      It's a short walk from the Gateway of India and Taj Mahal Palace hotel.
+    a: It's about a 15–20 minute taxi or auto-rickshaw ride from both Churchgate and CST stations, since Colaba itself isn't on the suburban rail network. It's a short walk from the Gateway of India and Taj Mahal Palace hotel.
   - q: When is the quietest time to visit?
-    a: >-
-      Between 7:30am and 12pm, whether on a weekday or weekend, based on typical
-      foot-traffic patterns. Avoid weekend afternoons and evenings, roughly 3pm
-      to 11pm, when it's consistently busiest.
+    a: Between 7:30am and 12pm, whether on a weekday or weekend, based on typical foot-traffic patterns. Avoid weekend afternoons and evenings, roughly 3pm to 11pm, when it's consistently busiest.
   - q: How much time should I plan for a visit?
-    a: >-
-      Budget 45–90 minutes for a meal or drinks. It works well as a breakfast
-      stop, a lunch break mid-sightseeing, or a longer evening sit with
-      cocktails.
+    a: Budget 45–90 minutes for a meal or drinks. It works well as a breakfast stop, a lunch break mid-sightseeing, or a longer evening sit with cocktails.
   - q: What's nearby that I can combine with a visit?
-    a: >-
-      The Gateway of India, the Taj Mahal Palace hotel, the CSMVS (Prince of
-      Wales) Museum, and the shops and market stalls along Colaba Causeway are
-      all within a five- to ten-minute walk.
+    a: The Gateway of India, the Taj Mahal Palace hotel, the CSMVS (Prince of Wales) Museum, and the shops and market stalls along Colaba Causeway are all within a five- to ten-minute walk.
   - q: Is Leopold Cafe expensive?
-    a: >-
-      It sits in the mid-range to slightly pricier bracket for Mumbai dining,
-      reflecting its location and history rather than being a budget eatery —
-      expect to pay more than at a local dhaba but less than at a five-star
-      hotel restaurant.
+    a: It sits in the mid-range to slightly pricier bracket for Mumbai dining, reflecting its location and history rather than being a budget eatery. Expect to pay more than at a local dhaba but less than at a five-star hotel restaurant.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-19'

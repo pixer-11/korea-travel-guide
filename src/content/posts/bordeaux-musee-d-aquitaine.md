@@ -1,9 +1,6 @@
 ---
 title: 'Musée d''Aquitaine: Bordeaux Travel Guide (4.5★)'
-description: >-
-  Musée d'Aquitaine sits on Cours Pasteur in Bordeaux, on the university side of
-  the city centre near the botanical garden. 4.5★ (4,946 reviews) — what
-  visitors say, hours, and tips.
+description: Musée d'Aquitaine sits on Cours Pasteur in Bordeaux, on the university side of the city centre near the botanical garden. 4.5★ (4,946 reviews). What visitors say, hours, and tips.
 country: France
 region: Bordeaux
 category: attraction

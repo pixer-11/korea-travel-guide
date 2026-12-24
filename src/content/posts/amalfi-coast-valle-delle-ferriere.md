@@ -1,11 +1,6 @@
 ---
 title: 'Valle delle Ferriere: Amalfi Coast Travel Guide (4.7★)'
-description: >-
-  Valle delle Ferriere is a shaded nature reserve in the hills above Amalfi,
-  reachable on foot from Amalfi town or from the village of Scala/Pontone,
-  following an old paper-mill valley past waterfalls, fern-draped ruins and
-  pockets of relict subtropical vegetation. 4.7★ (732 reviews) — what visitors
-  say, hours, and tips.
+description: Valle delle Ferriere is a shaded nature reserve in the hills above Amalfi, reachable on foot from Amalfi town or from the village of Scala/Pontone, following an old paper-mill valley past waterfalls, fern-draped ruins and pockets of relict subtropical vegetation. 4.7★ (732 reviews). What visitors say, hours, and tips.
 country: Italy
 region: Amalfi Coast
 category: attraction
@@ -42,32 +37,15 @@ quickAnswer: >-
   back down in Amalfi.
 faq:
   - q: How do I get to Valle delle Ferriere?
-    a: >-
-      Walk up from the back streets of Amalfi town, past the Museo della Carta,
-      following signs for Pontone/Valle delle Ferriere — it's about a 20-minute
-      walk to the trailhead and then a further hike into the gorge.
-      Alternatively, take a local bus up to Pontone or Scala and walk down into
-      the valley instead.
+    a: Walk up from the back streets of Amalfi town, past the Museo della Carta, following signs for Pontone/Valle delle Ferriere. It's about a 20-minute walk to the trailhead and then a further hike into the gorge. Alternatively, take a local bus up to Pontone or Scala and walk down into the valley instead.
   - q: How long does the walk take?
-    a: >-
-      Plan on 2.5 to 4 hours round trip for the main waterfall and mill-ruins
-      section, depending on pace and how far you go before turning back.
+    a: Plan on 2.5 to 4 hours round trip for the main waterfall and mill-ruins section, depending on pace and how far you go before turning back.
   - q: What should I wear or bring?
-    a: >-
-      Wear hiking shoes or trail runners rather than sandals — the path is rocky
-      and often wet from waterfall spray. Bring water, as there are no shops
-      inside the reserve, and cash in case of a small fee at any staffed points.
+    a: Wear hiking shoes or trail runners rather than sandals. The path is rocky and often wet from waterfall spray. Bring water, as there are no shops inside the reserve, and cash in case of a small fee at any staffed points.
   - q: When is the best time to visit?
-    a: >-
-      Spring and early autumn offer the fullest waterfalls and greenest ferns.
-      Go in the morning if possible, both to beat the heat under tree cover and
-      to avoid the busier midday crowds passing through Amalfi.
+    a: Spring and early autumn offer the fullest waterfalls and greenest ferns. Go in the morning if possible, both to beat the heat under tree cover and to avoid the busier midday crowds passing through Amalfi.
   - q: Can I access the full nature reserve?
-    a: >-
-      The lower and middle trail with the main waterfalls and mill ruins is open
-      to independent walkers. The stricter core protected zone, home to the
-      rarest relict plant species, generally requires a permit or a licensed
-      local guide.
+    a: The lower and middle trail with the main waterfalls and mill ruins is open to independent walkers. The stricter core protected zone, home to the rarest relict plant species, generally requires a permit or a licensed local guide.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-21'

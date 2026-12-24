@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: wanaka-national-transport-toy-museum
-srcHash: 'bb793110eeab'
+srcHash: '902f63993700'
 title: 'National Transport & Toy Museum: guía de viaje de Wanaka (4.7★)'
 description: A pocos minutos en coche al este de Wānaka, junto al aeropuerto, el National Transport & Toy Museum (891 Wanaka-Luggate Highway) reúne bajo sus techos más de 50.000 juguetes y vehículos. Con 4.7★ (1,710 reseñas), le contamos qué opinan los visitantes, cuál es el horario y algunos consejos útiles.
 quickAnswer: A pocos minutos en coche al este de Wānaka, cerca del aeropuerto, se encuentra el National Transport & Toy Museum (891 Wanaka-Luggate Highway), con más de 50.000 juguetes y vehículos reunidos en varios edificios. Entre semana, los momentos más tranquilos son de 9am a 10am y de 4pm a 5pm. Conviene evitar los fines de semana entre las 10am y las 5pm, cuando hay más afluencia. Reserve al menos dos horas para la visita.

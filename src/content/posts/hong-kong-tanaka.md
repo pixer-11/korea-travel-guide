@@ -1,6 +1,6 @@
 ---
 title: 'TANAKA: Where to Eat in Hong Kong'
-description: 'TANAKA in Hong Kong, Hong Kong — a new/trending spot: what it is, where it is, and how to visit.'
+description: TANAKA is an eight-seat Wagyu omakase counter on Wellington Street in Central, Hong Kong, run by Tokyo-trained chef Satoru and built entirely around rare Matsusaka beef from virgin female Japanese black cattle.
 country: Hong Kong
 region: Hong Kong
 category: restaurant

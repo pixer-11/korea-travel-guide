@@ -9,7 +9,7 @@ faq:
   - q: ¿Cómo llego a las zonas de restaurantes locales de Gangneung desde Seúl?
     a: Toma el KTX línea Gangneung desde la Estación de Seúl (Seoul Station) o la Estación de Cheongnyangni (Cheongnyangni Station) (unas 2 horas), y luego un taxi o autobús hasta el Mercado Jungang, Chodang Village o la zona de Gyeongpo/Gangmun.
   - q: ¿Cuál es el plato más famoso de Gangneung?
-    a: El chodang sundubu — tofu suave cuajado con agua de mar — es el plato emblemático de la ciudad, y se degusta mejor en Chodang Village, cerca de la Playa Gyeongpo.
+    a: El chodang sundubu (tofu suave cuajado con agua de mar) es el plato emblemático de la ciudad, y se degusta mejor en Chodang Village, cerca de la Playa Gyeongpo.
   - q: ¿Cuánto debería presupuestar para una comida?
     a: Calcula entre 40.000 y 60.000 KRW para dos personas en un restaurante típico de sundubu o de marisco; los puestos del mercado son más económicos. Los precios varían, así que confirma los menús en el lugar.
   - q: ¿Cuánto tiempo debería dedicar a explorar la escena gastronómica?
@@ -26,7 +26,7 @@ Comer aquí tiene menos que ver con el espectáculo y más con probar un lugar c
 
 ## Cómo llegar
 
-Se puede llegar a Gangneung desde Seúl en el tren de alta velocidad KTX (línea Gangneung), con un trayecto de unas dos horas desde la Estación de Seúl (Seoul Station) o la Estación de Cheongnyangni (Cheongnyangni Station) — una de las excursiones de un día más sencillas a la costa desde la capital. Desde la Estación de Gangneung (Gangneung Station), la mayoría de los barrios gastronómicos que vale la pena visitar quedan a un corto trayecto en taxi o autobús, más que a pie:
+Se puede llegar a Gangneung desde Seúl en el tren de alta velocidad KTX (línea Gangneung), con un trayecto de unas dos horas desde la Estación de Seúl (Seoul Station) o la Estación de Cheongnyangni (Cheongnyangni Station): una de las excursiones de un día más sencillas a la costa desde la capital. Desde la Estación de Gangneung (Gangneung Station), la mayoría de los barrios gastronómicos que vale la pena visitar quedan a un corto trayecto en taxi o autobús, más que a pie:
 
 - **Mercado Jungang (Jungang-dong)**: unos 15–20 minutos a pie, o un breve trayecto en taxi, desde la Estación de Gangneung. Este mercado y sus callejones aledaños concentran la mayor densidad de restaurantes tradicionales de la ciudad.
 - **Chodang Sundubu Village**: unos 15 minutos en taxi desde la estación, o se puede llegar en autobús urbano en dirección a la Playa Gyeongpo. Este es el lugar de origen del tofu al estilo Gangneung, con un grupo de restaurantes de tofu a lo largo de una misma calle.
@@ -41,7 +41,7 @@ Se puede llegar a Gangneung desde Seúl en el tren de alta velocidad KTX (línea
 
 ## Cuándo ir
 
-De media mañana a primera hora de la tarde (11:00–13:00) es cuando los puestos de comida del Mercado Jungang y los restaurantes de los alrededores están más animados y los platos son más frescos, especialmente el marisco que llega esa misma mañana. Evita los días festivos coreanos como Seollal y Chuseok, cuando muchos negocios familiares cierran por completo. El otoño y el invierno traen el mejor abadejo y pescado de aguas frías, mientras que el verano atrae multitudes a los restaurantes de la Playa Gyeongpo — espera esperas más largas entre julio y agosto.
+De media mañana a primera hora de la tarde (11:00–13:00) es cuando los puestos de comida del Mercado Jungang y los restaurantes de los alrededores están más animados y los platos son más frescos, especialmente el marisco que llega esa misma mañana. Evita los días festivos coreanos como Seollal y Chuseok, cuando muchos negocios familiares cierran por completo. El otoño y el invierno traen el mejor abadejo y pescado de aguas frías, mientras que el verano atrae multitudes a los restaurantes de la Playa Gyeongpo. Espera esperas más largas entre julio y agosto.
 
 ## Alrededores y consejos prácticos
 

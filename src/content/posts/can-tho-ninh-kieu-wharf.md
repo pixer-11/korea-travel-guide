@@ -1,9 +1,6 @@
 ---
 title: 'Ninh Kieu Wharf: Can Tho Travel Guide (4.4★)'
-description: >-
-  Ninh Kieu Wharf is Can Tho's riverside promenade on the Hau River, open 24
-  hours, best visited at sunrise or right before sunset for cooler air and river
-  light. 4.4★ (15,960 reviews) — what visitors say, hours, and tips.
+description: Ninh Kieu Wharf is Can Tho's riverside promenade on the Hau River, open 24 hours, best visited at sunrise or right before sunset for cooler air and river light. 4.4★ (15,960 reviews). What visitors say, hours, and tips.
 country: Vietnam
 region: Can Tho
 category: attraction

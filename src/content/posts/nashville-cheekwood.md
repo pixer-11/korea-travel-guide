@@ -1,9 +1,6 @@
 ---
 title: 'Cheekwood: Nashville Travel Guide (4.7★)'
-description: >-
-  Cheekwood, the 1930s estate and botanical garden in the Forest Hills area of
-  Nashville, is open Tuesday through Sunday, 9am to 5pm, and closed Mondays.
-  4.7★ (6,269 reviews) — what visitors say, hours, and tips.
+description: Cheekwood, the 1930s estate and botanical garden in the Forest Hills area of Nashville, is open Tuesday through Sunday, 9am to 5pm, and closed Mondays. 4.7★ (6,269 reviews). What visitors say, hours, and tips.
 country: United States
 region: Nashville
 category: attraction

@@ -1,9 +1,9 @@
 ---
 lang: zh
 slug: ho-chi-minh-city-pot-au-pho-2-0
-srcHash: 'f077c42446f5'
+srcHash: 'a584b2f672a0'
 title: Pot au Phở 2.0：胡志明市旅行指南
-description: 胡志明市新晋人气餐厅Pot au Phở 2.0：这家店有什么特别、开在哪里、怎么去吃，一文说清。
+description: Pot au Phở 2.0是主厨彼得·库昂·富兰克林（Peter Cuong Franklin）在胡志明市新开的餐厅，主打他用高级料理技法重新演绎的越南河粉。
 quickAnswer: Pot au Phở 2.0是主厨彼得·库昂·富兰克林（Peter Cuong Franklin）在胡志明市新开的餐厅，主打他用高级料理技法重新演绎的越南河粉。他之前推出的奢华河粉曾在全球爆红，还上过国际新闻头条，这家店就是那个概念的延续。眼下热度正高，能不能吃上，关键看有没有提前订位。这类新店的情况变得快，出发前最好直接向餐厅确认最新营业时间和订位情况。
 faq:
   - q: Pot au Phở 2.0以什么闻名？

@@ -1,6 +1,6 @@
 ---
 title: 'El Castillo: Merida Travel Guide (4.9★)'
-description: El Castillo is the step pyramid at the centre of Chichén Itzá in Tinum, Yucatán, a day trip of roughly two and a half to three hours by road from Playa del Carmen. 4.9★ (25,245 reviews) — what visitors say, hours, and tips.
+description: El Castillo is the step pyramid at the centre of Chichén Itzá in Tinum, Yucatán, a day trip of roughly two and a half to three hours by road from Playa del Carmen. 4.9★ (25,245 reviews). What visitors say, hours, and tips.
 country: Mexico
 region: Merida
 category: attraction

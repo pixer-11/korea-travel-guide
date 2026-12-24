@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: san-sebastian-haizearen-orrazia
-srcHash: '13c7d95fd7ff'
+srcHash: 'd88b6676f3ed'
 title: 'Haizearen Orrazia: Guía de viaje de San Sebastián'
 description: Haizearen Orrazia ("El Peine del Viento") se encuentra en el extremo occidental de la playa de Ondarreta, donde el paseo marítimo termina en las rocas bajo el Monte Igueldo.
 quickAnswer: 'Haizearen Orrazia ("El Peine del Viento") se encuentra en el extremo occidental de la playa de Ondarreta, donde el paseo marítimo termina en las rocas bajo el Monte Igueldo. Es gratuito, no tiene personal y está abierto todo el día y toda la noche, así que el verdadero truco está en el momento: ve al amanecer o justo antes de la puesta de sol en un día de semana para tener las garras de hierro y el oleaje casi para ti solo, ya que el mediodía y los fines de semana atraen a las multitudes más grandes. Calcula entre 20 y 30 minutos allí, más si caminas todo el recorrido de La Concha y Ondarreta para llegar hasta él.'
@@ -28,7 +28,7 @@ Chillida, el escultor más famoso de San Sebastián, terminó la obra en 1977 tr
 
 ## Cómo llegar
 
-La escultura se encuentra justo en el Paseo Eduardo Chillida (Eduardo Chillida Pasealekua), en el extremo occidental de la playa de Ondarreta, debajo de la estación del funicular del Monte Igueldo. La forma más sencilla de llegar es a pie: desde el Casco Viejo o La Concha, sigue el paseo marítimo todo el trayecto —es un paseo llano y panorámico de unos 30-40 minutos desde el centro de la ciudad, pasando por los jardines del Palacio de Miramar y toda la extensión de la playa de Ondarreta.
+La escultura se encuentra justo en el Paseo Eduardo Chillida (Eduardo Chillida Pasealekua), en el extremo occidental de la playa de Ondarreta, debajo de la estación del funicular del Monte Igueldo. La forma más sencilla de llegar es a pie: desde el Casco Viejo o La Concha, sigue el paseo marítimo todo el trayecto. Es un paseo llano y panorámico de unos 30-40 minutos desde el centro de la ciudad, pasando por los jardines del Palacio de Miramar y toda la extensión de la playa de Ondarreta.
 
 Si prefieres no caminar de ida y vuelta, los autobuses urbanos que recorren el paseo marítimo (líneas hacia Ondarreta/Igueldo) te dejan a pocos minutos a pie, y hay aparcamiento limitado en la calle cerca, aunque se llena rápido los fines de semana. Muchos visitantes combinan la caminata con un viaje en el funicular del Monte Igueldo, cuya estación base está a dos minutos a pie.
 

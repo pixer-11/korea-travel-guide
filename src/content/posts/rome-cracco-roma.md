@@ -1,6 +1,6 @@
 ---
 title: 'Cracco Roma: Where to Eat in Rome'
-description: 'Cracco Roma in Rome, Italy — a new/trending spot: what it is, where it is, and how to visit.'
+description: Cracco Roma is Carlo Cracco's first Rome restaurant, tucked inside the new Corinthia Rome hotel near Via Veneto, and it landed a Michelin star within months of opening in February 2026.
 country: Italy
 region: Rome
 category: restaurant

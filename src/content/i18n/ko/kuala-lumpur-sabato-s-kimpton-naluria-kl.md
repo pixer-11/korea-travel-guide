@@ -1,9 +1,9 @@
 ---
 lang: ko
 slug: kuala-lumpur-sabato-s-kimpton-naluria-kl
-srcHash: '8e9aa5c0a658'
+srcHash: 'f63ec89bcea0'
 title: '사바토스(킴튼 날루리아 쿠알라룸푸르): 쿠알라룸푸르 여행 가이드'
-description: 말레이시아 쿠알라룸푸르에서 요즘 뜨고 있는 신상 레스토랑 사바토스(킴튼 날루리아 쿠알라룸푸르)를 소개합니다. 어떤 곳인지, 위치는 어디인지, 어떻게 방문하면 좋은지 정리했습니다.
+description: 사바토스(Sabato's)는 툰 라작 익스체인지(Tun Razak Exchange)의 킴튼 날루리아 쿠알라룸푸르(Kimpton Naluria KL) 안에 새로 문을 연 이탈리안 아메리칸 레스토랑입니다.
 quickAnswer: 사바토스(Sabato's)는 툰 라작 익스체인지(Tun Razak Exchange)의 킴튼 날루리아 쿠알라룸푸르(Kimpton Naluria KL) 안에 새로 문을 연 이탈리안 아메리칸 레스토랑입니다. 1970년대 뉴욕 디스코장을 옮겨 놓은 듯한 레트로 공간에서 푸짐한 셰어 메뉴와 토마토소스 클래식 요리를 즐길 수 있습니다. MRT 푸트라자야선 TRX역에서 가깝습니다. 인기가 빠르게 오르고 있어 주말 저녁은 금방 자리가 차니 미리 예약하시기 바랍니다. 방문 전에는 현재 영업시간과 예약 규정, 메뉴 가격을 호텔에 직접 확인하시는 것이 좋습니다.
 faq:
   - q: 사바토스에는 어떻게 가나요?

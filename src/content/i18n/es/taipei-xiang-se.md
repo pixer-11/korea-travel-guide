@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: taipei-xiang-se
-srcHash: '308684de2ffb'
+srcHash: '66a1e0b19344'
 title: 'Xiang Se: guía de viaje de Taipéi'
-description: Xiang Se, en Taipéi (Taiwán), es uno de los locales nuevos que más interés despiertan. Le contamos qué es, dónde se encuentra y cómo visitarlo.
+description: Xiang Se es un restaurante de cocina contemporánea situado en una calle tranquila del distrito de Zhongzheng, en Taipéi.
 quickAnswer: Xiang Se es un restaurante de cocina contemporánea situado en una calle tranquila del distrito de Zhongzheng, en Taipéi. Al frente está el chef Steve Chiu, que antes trabajó en Alinea (Chicago) y en Attica (Melbourne). Su propuesta aplica la técnica europea a ingredientes taiwaneses y hakka, y forma parte de la programación de la Semana de los Restaurantes de Taipéi 2026. Conviene reservar con antelación y comprobar el horario vigente antes de ir, porque un local de autor de este tamaño puede modificar su calendario en función del servicio.
 faq:
   - q: ¿Dónde se encuentra exactamente Xiang Se?

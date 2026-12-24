@@ -1,6 +1,6 @@
 ---
 title: "Historical Village of Hokkaido: Sapporo Travel Guide (4.4★)"
-description: "The Historical Village of Hokkaido is an open-air museum in Atsubetsu Ward, Sapporo, where more than 60 wood and stone buildings from the island's 19th-century settlement era have been rebuilt across a forested site. 4.4★ (3,838 reviews) — what visitors say, hours, and tips."
+description: The Historical Village of Hokkaido is an open-air museum in Atsubetsu Ward, Sapporo, where more than 60 wood and stone buildings from the island's 19th-century settlement era have been rebuilt across a forested site. 4.4★ (3,838 reviews). What visitors say, hours, and tips.
 country: "Japan"
 region: "Sapporo"
 category: "hidden-gem"

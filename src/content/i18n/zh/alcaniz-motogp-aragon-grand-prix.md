@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: alcaniz-motogp-aragon-grand-prix
-srcHash: 'c6385cca54bd'
+srcHash: '3a845a2262da'
 title: MotoGP阿拉贡大奖赛看点（阿尔卡尼斯）
 description: MotoGP阿拉贡大奖赛的日程为2026年8月28日至30日，比赛地点是西班牙特鲁埃尔省的阿拉贡汽车城赛道（MotorLand Aragón）。这是一座专门修建的赛道，距阿尔卡尼斯（Alcañiz）约6公里。
 quickAnswer: MotoGP阿拉贡大奖赛的日程为2026年8月28日至30日，比赛地点在阿拉贡汽车城赛道（MotorLand Aragón）。这座专门修建的赛道位于西班牙特鲁埃尔省，离阿尔卡尼斯（Alcañiz）约6公里。三天的门票每年都在网上发售，正赛时间和各支持组别的安排通常要到最后几周才会敲定。比赛周末，观众一般住在阿尔卡尼斯镇上，每天开车或乘接驳车去赛道，路程不长。

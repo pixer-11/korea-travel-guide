@@ -1,10 +1,6 @@
 ---
 title: 'Year of Steps at Wenwu Temple: Sun Moon Lake Travel Guide'
-description: >-
-  Wenwu Temple sits on a bluff on the north shore of Sun Moon Lake, its
-  red-and-gold gates stacked above a long flight of steps with lake views behind
-  you the whole climb. 4.5★ (3,640 reviews) — what visitors say, hours, and
-  tips.
+description: Wenwu Temple sits on a bluff on the north shore of Sun Moon Lake, its red-and-gold gates stacked above a long flight of steps with lake views behind you the whole climb. 4.5★ (3,640 reviews). What visitors say, hours, and tips.
 country: Taiwan
 region: Sun Moon Lake
 category: attraction
@@ -72,13 +68,7 @@ place:
 tags:
   - sun moon lake
   - top attraction
-quickAnswer: >-
-  Wenwu Temple sits on a bluff on the north shore of Sun Moon Lake, its
-  red-and-gold gates stacked above a long flight of steps with lake views behind
-  you the whole climb. It's open 24 hours, but for calm go on a weekday between
-  7am and 8am or 7pm and 11pm — weekends get busy from 9am to 6pm, quieting only
-  after 8pm. Budget 45–60 minutes, and pair it with a bike ride or boat stop
-  nearby.
+quickAnswer: Wenwu Temple sits on a bluff on the north shore of Sun Moon Lake, its red-and-gold gates stacked above a long flight of steps with lake views behind you the whole climb. It's open 24 hours, but for calm go on a weekday between 7am and 8am or 7pm and 11pm. Weekends get busy from 9am to 6pm, quieting only after 8pm. Budget 45–60 minutes, and pair it with a bike ride or boat stop nearby.
 faq:
   - q: How do I get to Wenwu Temple at Sun Moon Lake?
     a: >-

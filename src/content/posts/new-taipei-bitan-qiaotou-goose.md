@@ -1,6 +1,6 @@
 ---
 title: 'Bitan Qiaotou Goose: New Taipei Travel Guide'
-description: 'Bitan Qiaotou Goose in New Taipei, Taiwan — a new/trending spot: what it is, where it is, and how to visit.'
+description: Bitan Qiaotou Goose, at the Bitan riverside area of Xindian in New Taipei, is a smoked-goose stall that opens for roughly four hours a day and regularly sells out before 1 p.m.
 country: Taiwan
 region: New Taipei
 category: hidden-gem

@@ -29,27 +29,15 @@ quickAnswer: >-
   weekday morning if you want the square entirely to yourself.
 faq:
   - q: How do I get to Al-Farg'oniy haykali from Fergana city?
-    a: >-
-      Take a shared taxi or marshrutka from Fergana's main bus station toward
-      Quva, about 40-50km east; the trip takes roughly an hour. A private taxi
-      is faster but agree the fare upfront, as meters aren't standard.
+    a: Take a shared taxi or marshrutka from Fergana's main bus station toward Quva, about 40-50km east; the trip takes roughly an hour. A private taxi is faster but agree the fare upfront, as meters aren't standard.
   - q: Is there an entrance fee?
-    a: >-
-      No. It's a public monument in an open town square, accessible at any time
-      with no ticket or gate.
+    a: No. It's a public monument in an open town square, accessible at any time with no ticket or gate.
   - q: How much time should I set aside?
-    a: >-
-      20-30 minutes is enough for the statue and square itself. Add extra time
-      if you want tea at a nearby chaikhana or a wander through Quva.
+    a: 20-30 minutes is enough for the statue and square itself. Add extra time if you want tea at a nearby chaikhana or a wander through Quva.
   - q: What's the best time of year to visit?
-    a: >-
-      Spring and autumn, when the Fergana Valley's heat is manageable. Summer
-      temperatures often exceed 35°C with little shade at the plaza.
+    a: Spring and autumn, when the Fergana Valley's heat is manageable. Summer temperatures often exceed 35°C with little shade at the plaza.
   - q: Is this a well-known tourist attraction?
-    a: >-
-      No — it's genuinely under-the-radar, more meaningful to history
-      enthusiasts tracing al-Farghani's legacy than a mainstream stop. Expect to
-      have the square largely to yourself.
+    a: No, it's genuinely under-the-radar, more meaningful to history enthusiasts tracing al-Farghani's legacy than a mainstream stop. Expect to have the square largely to yourself.
 aiGenerated: true
 photoless: true
 updatedDate: '2026-12-03'

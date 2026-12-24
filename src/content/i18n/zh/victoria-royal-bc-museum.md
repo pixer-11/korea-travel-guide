@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: victoria-royal-bc-museum
-srcHash: '53509478b543'
+srcHash: 'd62506882086'
 title: 皇家卑诗博物馆：维多利亚旅游指南（4.5★）
 description: 皇家卑诗博物馆位于维多利亚内港的贝尔维尔街（Belleville Street），与卑诗省议会大厦比邻，步行不远就到费尔蒙帝后酒店。评分4.5★（11,483条评价）。本文汇总游客评价、开放时间和参观建议。
 quickAnswer: 皇家卑诗博物馆（Royal BC Museum）位于维多利亚内港的贝尔维尔街（Belleville Street），紧挨卑诗省议会大厦，步行不远就到费尔蒙帝后酒店（Fairmont Empress）。无论工作日还是周末，上午10点至11点都是人最少的时候。周末中午12点至下午4点展厅和IMAX大厅最拥挤，尽量避开这个时段。

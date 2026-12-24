@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: jakarta-bartiga
-srcHash: '46051583b1f9'
+srcHash: '716e9f5c18f2'
 title: 'Bartiga: Guía de viaje de Yakarta'
-description: 'Bartiga en Yakarta, Indonesia — un lugar nuevo y en auge: qué es, dónde está y cómo visitarlo.'
-quickAnswer: Bartiga es un pequeño listening bar (bar centrado en el sonido) escondido en el nivel del sótano de The Darmawangsa Square, en la zona de Kebayoran Baru, en el sur de Yakarta — el tipo de lugar al que vas para escuchar realmente la música, no para gritar por encima de ella. Acaba de abrir y está generando expectación entre el público noctámbulo de Yakarta, así que conviene reservar con antelación o llegar temprano los fines de semana. Confirma los horarios actuales y la política de reservas antes de ir, ya que los detalles todavía se están definiendo mientras el local encuentra su ritmo.
+description: 'Bartiga es un pequeño listening bar (bar centrado en el sonido) escondido en el nivel del sótano de The Darmawangsa Square, en la zona de Kebayoran Baru, en el sur de Yakarta: el tipo de lugar al que vas para escuchar realmente la música, no para gritar por encima de ella.'
+quickAnswer: 'Bartiga es un pequeño listening bar (bar centrado en el sonido) escondido en el nivel del sótano de The Darmawangsa Square, en la zona de Kebayoran Baru, en el sur de Yakarta: el tipo de lugar al que vas para escuchar realmente la música, no para gritar por encima de ella. Acaba de abrir y está generando expectación entre el público noctámbulo de Yakarta, así que conviene reservar con antelación o llegar temprano los fines de semana. Confirma los horarios actuales y la política de reservas antes de ir, ya que los detalles todavía se están definiendo mientras el local encuentra su ritmo.'
 faq:
   - q: ¿Dónde está exactamente Bartiga?
     a: En el nivel del sótano de The Darmawangsa Square, un complejo comercial y gastronómico en Kebayoran Baru, en el sur de Yakarta.

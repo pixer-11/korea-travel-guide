@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: portland-japanese-american-historical-plaza
-srcHash: '8945cbb6bb9f'
+srcHash: '42a85a4107be'
 title: 波特兰日裔美国人历史广场旅行指南
 description: 波特兰日裔美国人历史广场位于汤姆·麦考尔滨水公园北端，紧邻威拉米特河，离钢桥不远。4.6★（258 条评价），游客评价、开放时间和参观建议都在这里。
 quickAnswer: 波特兰日裔美国人历史广场（Japanese American Historical Plaza）位于汤姆·麦考尔滨水公园（Tom McCall Waterfront Park）北端，紧邻威拉米特河，离钢桥（Steel Bridge）不远。广场是开放的公共空间，每天早上5点至午夜开放。工作日早上7点至11点、周末早上7点至9点，以及每天晚上10点至11点人最少，周末上午11点至晚上8点则尽量避开。想看樱花盛开，就选在3月下旬或4月上旬前往。

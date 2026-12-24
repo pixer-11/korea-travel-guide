@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: glasgow-gallery-of-modern-art
-srcHash: '3f4363d4b441'
+srcHash: '80805f75fb49'
 title: 'Galería de Arte Moderno (GoMA): guía de viaje de Glasgow (4.0★)'
 description: En pleno centro de Glasgow, la Galería de Arte Moderno ocupa un edificio de Royal Exchange Square, a poca distancia a pie del metro de Buchanan Street y de la estación de Queen Street. Con una valoración de 4.0★ (1,561 reseñas), reunimos aquí las opiniones de los visitantes, el horario y algunos consejos.
 quickAnswer: En pleno centro de Glasgow, la Galería de Arte Moderno (Gallery of Modern Art) ocupa un edificio de Royal Exchange Square, a poca distancia a pie del metro de Buchanan Street y de la estación de Queen Street. Los momentos más tranquilos son los días laborables de 10am–11am y de 4pm–5pm. Conviene evitar los fines de semana de 12pm–4pm, la franja en la que suele haber más gente. Para recorrerla hacen falta entre una hora y 90 minutos.

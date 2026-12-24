@@ -1,6 +1,6 @@
 ---
 title: "Downtown El gouna: Hurghada Travel Guide (4.6★)"
-description: "Downtown El gouna is the walkable centre of El Gouna, the lagoon resort town about 25 km north of central Hurghada, packed with domed, earth-toned buildings, cafés and mid-range restaurants. 4.6★ (797 reviews) — what visitors say, hours, and tips."
+description: Downtown El gouna is the walkable centre of El Gouna, the lagoon resort town about 25 km north of central Hurghada, packed with domed, earth-toned buildings, cafés and mid-range restaurants. 4.6★ (797 reviews). What visitors say, hours, and tips.
 country: "Egypt"
 region: "Hurghada"
 category: "hidden-gem"

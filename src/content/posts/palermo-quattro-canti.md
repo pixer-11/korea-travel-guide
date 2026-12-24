@@ -1,10 +1,6 @@
 ---
 title: 'Quattro Canti: Palermo Travel Guide (4.7★)'
-description: >-
-  Quattro Canti sits at the exact crossing of Palermo's two oldest main streets,
-  Via Maqueda and Via Vittorio Emanuele, right where the four historic quarters
-  of the old city meet. 4.7★ (31,746 reviews) — what visitors say, hours, and
-  tips.
+description: Quattro Canti sits at the exact crossing of Palermo's two oldest main streets, Via Maqueda and Via Vittorio Emanuele, right where the four historic quarters of the old city meet. 4.7★ (31,746 reviews). What visitors say, hours, and tips.
 country: Italy
 region: Palermo
 category: attraction

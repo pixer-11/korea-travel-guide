@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: xi-an-giant-wild-goose-pagoda
-srcHash: 'f0088804fcb8'
+srcHash: 'ac2113fd8186'
 title: 'Gran Pagoda de la Oca Salvaje: guía de viaje de Xi''an (4.5★)'
 description: En el distrito de Yanta, en Xi'an, la Gran Pagoda de la Oca Salvaje se alza dentro del templo Da Ci'en, a pocos pasos de la estación Dayanta (líneas 3 y 4 del metro). Con 4.5★ (1,098 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y consejos prácticos.
 quickAnswer: 'La Gran Pagoda de la Oca Salvaje se encuentra dentro del templo Da Ci''en, en el distrito de Yanta de Xi''an, a poca distancia a pie de la estación Dayanta, por donde pasan las líneas 3 y 4 del metro. Para recorrer los patios del templo y subir a la pagoda conviene reservar entre 1.5 y 2 horas. Merece la pena quedarse hasta el anochecer: en la Plaza Norte hay un espectáculo de fuentes y, hacia el sur, se extiende un paseo peatonal que se ilumina por la noche.'

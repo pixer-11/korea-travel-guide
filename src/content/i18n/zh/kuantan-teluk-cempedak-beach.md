@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: kuantan-teluk-cempedak-beach
-srcHash: 'a0b58d100d0e'
+srcHash: '01b0512edb14'
 title: Teluk Cempedak海滩：关丹旅行指南（4.6★）
 description: Teluk Cempedak海滩位于关丹市中心以东，是离城区最近的海滩，自驾或搭Grab很快就能到，海滩北端的岬角还环绕着一条丛林木栈道。评分4.6★（2,137条评价），游客评价、开放时间和实用贴士都在这里。
 quickAnswer: Teluk Cempedak海滩位于关丹市中心以东，是离城区最近的海滩，自驾或搭Grab很快就能到，海滩北端的岬角还环绕着一条丛林木栈道。海滩朝东，清晨可以看南海日出，是一天中最适合来的时候。两次东北季风之间的平静月份（大约4月至10月）最适合下海游泳。

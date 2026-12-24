@@ -49,38 +49,18 @@ place:
 tags:
   - provence
   - top attraction
-quickAnswer: >-
-  The Palais des Papes sits at Place du Palais in the heart of old Avignon, a
-  five-minute walk from the Pont Saint-Bénézet and the train station via Porte
-  de la République. Go right at opening (usually 9am) or in the last two hours
-  before closing to dodge the tour-bus crush, and budget 90 minutes to two hours
-  for the 25 rooms open to visitors. It's the world's largest Gothic palace,
-  rated 4.5 from over 52,000 reviews, so expect real crowds — plan around them
-  rather than hoping to avoid them entirely.
+quickAnswer: The Palais des Papes sits at Place du Palais in the heart of old Avignon, a five-minute walk from the Pont Saint-Bénézet and the train station via Porte de la République. Go right at opening (usually 9am) or in the last two hours before closing to dodge the tour-bus crush, and budget 90 minutes to two hours for the 25 rooms open to visitors. It's the world's largest Gothic palace, rated 4.5 from over 52,000 reviews, so expect real crowds. Plan around them rather than hoping to avoid them entirely.
 faq:
   - q: How long should I spend at the Palais des Papes?
-    a: >-
-      Plan on 90 minutes to two hours to walk the 25 open rooms at a comfortable
-      pace with the audio guide.
+    a: Plan on 90 minutes to two hours to walk the 25 open rooms at a comfortable pace with the audio guide.
   - q: What's the quietest time to visit?
-    a: >-
-      Right at opening (typically 9am) or in the last two hours before closing
-      tend to be calmest; midday and weekends see the heaviest tour-group
-      traffic.
+    a: Right at opening (typically 9am) or in the last two hours before closing tend to be calmest; midday and weekends see the heaviest tour-group traffic.
   - q: How do I get there from the train station?
-    a: >-
-      From Avignon Centre station it's about a 15-minute walk up Rue de la
-      République to Place du Palais. From Avignon TGV station, take a shuttle
-      bus or short taxi into the walled town first.
+    a: From Avignon Centre station it's about a 15-minute walk up Rue de la République to Place du Palais. From Avignon TGV station, take a shuttle bus or short taxi into the walled town first.
   - q: Should I book tickets in advance?
-    a: >-
-      Yes — booking online skips the ticket-counter queue, which can run 30-45
-      minutes during peak summer months.
+    a: Yes, booking online skips the ticket-counter queue, which can run 30-45 minutes during peak summer months.
   - q: What else is nearby worth combining with the visit?
-    a: >-
-      The Pont Saint-Bénézet (Pont d'Avignon), the Rocher des Doms garden, and
-      the Petit Palais museum are all within a five-minute walk and pair well
-      with the palace.
+    a: The Pont Saint-Bénézet (Pont d'Avignon), the Rocher des Doms garden, and the Petit Palais museum are all within a five-minute walk and pair well with the palace.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-05'

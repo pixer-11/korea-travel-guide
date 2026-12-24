@@ -13,7 +13,7 @@ gallery: []
 tags:
   - jeju
   - Aewol cafes
-quickAnswer: Aewol's café strip runs along the coastal road (Aewollo/Haean-ro) on Jeju's northwest coast, roughly a 30–40 minute drive or bus ride from Jeju City. Base yourself around Gwakji Beach and Hansu-ri, where two- and three-story cafes with rooftop terraces and floor-to-ceiling windows face the ocean — go on a weekday morning or right before sunset to avoid the worst crowds and parking chaos.
+quickAnswer: Aewol's café strip runs along the coastal road (Aewollo/Haean-ro) on Jeju's northwest coast, roughly a 30–40 minute drive or bus ride from Jeju City. Base yourself around Gwakji Beach and Hansu-ri, where two- and three-story cafes with rooftop terraces and floor-to-ceiling windows face the ocean. Go on a weekday morning or right before sunset to avoid the worst crowds and parking chaos.
 faq:
   - q: How do I get to Aewol without a car?
     a: Take city bus 202 or 302 from Jeju City or the airport along the coastal road; the ride takes roughly 40–50 minutes to Aewol Port or Gwakji Beach stops.

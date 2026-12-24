@@ -1,9 +1,6 @@
 ---
 title: 'City Lights Booksellers & Publishers: San Francisco Travel Guide'
-description: >-
-  City Lights Booksellers & Publishers is the three-level independent bookstore
-  at 261 Columbus Ave in North Beach, San Francisco, where the Beat poets were
-  first published. 4.7★ (4,462 reviews) — what visitors say, hours, and tips.
+description: City Lights Booksellers & Publishers is the three-level independent bookstore at 261 Columbus Ave in North Beach, San Francisco, where the Beat poets were first published. 4.7★ (4,462 reviews). What visitors say, hours, and tips.
 country: United States
 region: San Francisco
 category: hidden-gem

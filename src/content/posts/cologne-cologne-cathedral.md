@@ -1,9 +1,6 @@
 ---
 title: 'Cologne Cathedral: Travel Guide (4.7★)'
-description: >-
-  Cologne Cathedral stands on the Domplatte in Cologne's Altstadt, directly
-  beside Köln Hauptbahnhof, and it's open daily from 6am to 8pm. 4.7★ (5,422
-  reviews) — what visitors say, hours, and tips.
+description: Cologne Cathedral stands on the Domplatte in Cologne's Altstadt, directly beside Köln Hauptbahnhof, and it's open daily from 6am to 8pm. 4.7★ (5,422 reviews). What visitors say, hours, and tips.
 country: Germany
 region: Cologne
 category: attraction

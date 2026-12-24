@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: purmamarca-cerro-de-los-siete-colores
-srcHash: '72e2c19d3930'
+srcHash: '42f5713fae4c'
 title: 七色山（Cerro de los Siete Colores）：普尔马马尔卡旅行指南（4.8★）
 description: 七色山是胡胡伊省乌马瓦卡峡谷中一座彩色条纹山丘，紧挨在普尔马马尔卡村后面。评分4.8★（1,784条评价），本文汇总游客评价、游览时间和实用贴士。
 quickAnswer: 七色山位于胡胡伊省乌马瓦卡峡谷，是一座布满彩色条纹的山丘，就在普尔马马尔卡村的正后方。上午阳光从东边照来，正好打亮山体正面，是最佳观赏时间。建议预留2–3小时：先登上小小的十字架山，欣赏最经典的角度，再沿红岩步道绕村走一圈。

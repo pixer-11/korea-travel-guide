@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: stepantsminda-gigantic-sculptures-by-merab-phiranishvili
-srcHash: '98f91b113ddc'
+srcHash: '6194cac767ca'
 title: 'Esculturas gigantes de Merab Phiranishvili: guía de viaje de Stepantsminda'
 description: 'En Sno, una pequeña aldea situada a pocos kilómetros al sur de Stepantsminda por la carretera de Juta, un prado al aire libre reúne las Esculturas gigantes de Merab Phiranishvili: enormes cabezas talladas en piedra. Con una valoración de 4.4★ (670 reseñas), aquí encontrará las opiniones de los visitantes, información sobre horarios y consejos prácticos.'
 quickAnswer: Las Esculturas gigantes de Merab Phiranishvili son un conjunto de enormes cabezas talladas en piedra que se alzan en pleno prado, al aire libre, en Sno. Esta pequeña aldea se encuentra a pocos kilómetros al sur de Stepantsminda, en la carretera que lleva a Juta. La mayoría de los viajeros les dedica entre 20 y 40 minutos, aprovechando el trayecto de ida o de vuelta al valle de Juta. Como el lugar recibe muchas menos visitas que la iglesia de la Trinidad de Guergueti, es habitual tener las cabezas casi en exclusiva.

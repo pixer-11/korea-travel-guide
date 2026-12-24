@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: los-angeles-wilmington-waterfront-park
-srcHash: '90dbefef12ee'
+srcHash: '2d73c419b1e2'
 title: 'Wilmington Waterfront Park: Guía de viaje de Los Ángeles (4.4★)'
-description: Wilmington Waterfront Park es un espacio verde de 30 acres a lo largo del muelle de Wilmington, abierto todos los días de 5am a 11pm, ideal para visitar temprano por la mañana o al final de la tarde, cuando la luz suaviza el horizonte industrial y los parques infantiles están más tranquilos. 4.4★ (1,584 reseñas) — lo que dicen los visitantes, horarios y consejos.
-quickAnswer: Wilmington Waterfront Park es un espacio verde de 30 acres a lo largo del muelle de Wilmington, abierto todos los días de 5am a 11pm, ideal para visitar temprano por la mañana o al final de la tarde, cuando la luz suaviza el horizonte industrial y los parques infantiles están más tranquilos. Es una parada sencilla si estás cerca del Puerto de Los Ángeles (Port of Los Angeles) — reserva entre 45 minutos y una hora para recorrerlo de punta a punta y cruzar su emblemático puente.
+description: Wilmington Waterfront Park es un espacio verde de 30 acres a lo largo del muelle de Wilmington, abierto todos los días de 5am a 11pm, ideal para visitar temprano por la mañana o al final de la tarde, cuando la luz suaviza el horizonte industrial y los parques infantiles están más tranquilos. 4.4★ (1,584 reseñas). Lo que dicen los visitantes, horarios y consejos.
+quickAnswer: Wilmington Waterfront Park es un espacio verde de 30 acres a lo largo del muelle de Wilmington, abierto todos los días de 5am a 11pm, ideal para visitar temprano por la mañana o al final de la tarde, cuando la luz suaviza el horizonte industrial y los parques infantiles están más tranquilos. Es una parada sencilla si estás cerca del Puerto de Los Ángeles (Port of Los Angeles). Reserva entre 45 minutos y una hora para recorrerlo de punta a punta y cruzar su emblemático puente.
 faq:
   - q: ¿Cuánto tiempo debería pasar en Wilmington Waterfront Park?
     a: Entre 45 minutos y una hora es suficiente para el circuito pavimentado principal, cruzar el puente y recorrer las áreas verdes junto al agua. Añade más tiempo si los niños quieren usar el splash pad o las estructuras de juego.
@@ -49,7 +49,7 @@ Combina la visita con el cercano Banning's Landing Community Center o con el mue
 
 El parque abre todos los días de 5am a 11pm, lo que te da un amplio margen tanto si eres de los que caminan temprano como si prefieres un paseo nocturno cuando se encienden las luces del puente. Las mañanas suelen ser más tranquilas, antes de que lleguen las familias a las áreas de juego.
 
-El sol del mediodía aquí es directo —hay poca sombra de árboles, así que una tarde calurosa del sur de California puede sentirse más intensa que en un parque arbolado. El final de la tarde, cuando la luz se vuelve dorada sobre el agua, es el momento más fotogénico del día.
+El sol del mediodía aquí es directo. Hay poca sombra de árboles, así que una tarde calurosa del sur de California puede sentirse más intensa que en un parque arbolado. El final de la tarde, cuando la luz se vuelve dorada sobre el agua, es el momento más fotogénico del día.
 
 Los fines de semana traen más afluencia, especialmente alrededor del splash pad y las áreas verdes, así que una visita en día de semana es tu mejor opción para tener espacio libre.
 

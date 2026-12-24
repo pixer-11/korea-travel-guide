@@ -1,10 +1,6 @@
 ---
 title: 'Parc national du Mercantour: Nice Travel Guide (4.7★)'
-description: >-
-  Parc national du Mercantour spans 67,900 hectares of valleys along the Italian
-  border north of Nice, and the administrative office at 23 Rue d'Italie in Nice
-  is where to start for maps and trail advice, not the park itself. 4.7★ (12,866
-  reviews) — what visitors say, hours, and tips.
+description: Parc national du Mercantour spans 67,900 hectares of valleys along the Italian border north of Nice, and the administrative office at 23 Rue d'Italie in Nice is where to start for maps and trail advice, not the park itself. 4.7★ (12,866 reviews). What visitors say, hours, and tips.
 country: France
 region: Nice
 category: attraction

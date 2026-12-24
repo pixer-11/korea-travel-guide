@@ -1,11 +1,6 @@
 ---
 title: 'National Museum of Archaeology: Madrid Travel Guide (4.7★)'
-description: >-
-  Madrid's National Archaeological Museum (Museo Arqueológico Nacional, MAN)
-  sits on Calle de Serrano in the Salamanca district, next to the National
-  Library, and packs in everything from Iberian sculpture and Roman mosaics to
-  Islamic pottery and a full-scale replica of the Altamira cave. 4.7★ (29,282
-  reviews) — what visitors say, hours, and tips.
+description: Madrid's National Archaeological Museum (Museo Arqueológico Nacional, MAN) sits on Calle de Serrano in the Salamanca district, next to the National Library, and packs in everything from Iberian sculpture and Roman mosaics to Islamic pottery and a full-scale replica of the Altamira cave. 4.7★ (29,282 reviews). What visitors say, hours, and tips.
 country: Spain
 region: Madrid
 category: attraction
@@ -71,31 +66,15 @@ quickAnswer: >-
   with Retiro park or the Golden Triangle museums, all within walking distance.
 faq:
   - q: How much time should I budget for the National Archaeological Museum?
-    a: >-
-      Plan on two to three hours for the highlights (Dama de Elche, Roman
-      mosaics, Altamira replica, Islamic pottery); history enthusiasts can
-      easily spend half a day.
+    a: Plan on two to three hours for the highlights (Dama de Elche, Roman mosaics, Altamira replica, Islamic pottery); history enthusiasts can easily spend half a day.
   - q: What's the closest metro station?
-    a: >-
-      Serrano on Line 4 is closest, just a couple of minutes' walk. Retiro on
-      Line 2 is about 10-12 minutes away through the park.
+    a: Serrano on Line 4 is closest, just a couple of minutes' walk. Retiro on Line 2 is about 10-12 minutes away through the park.
   - q: When is the museum quietest?
-    a: >-
-      Weekday evenings between 6pm and 8pm see the fewest visitors. Weekends,
-      especially Saturday between 10am and 8pm, are the busiest window, so aim
-      for opening time (9:30am) or later afternoon if visiting on a Saturday; on
-      Sundays the museum closes at 3pm, so an early visit is best.
+    a: Weekday evenings between 6pm and 8pm see the fewest visitors. Weekends, especially Saturday between 10am and 8pm, are the busiest window, so aim for opening time (9:30am) or later afternoon if visiting on a Saturday; on Sundays the museum closes at 3pm, so an early visit is best.
   - q: Can I combine this with other Madrid museums in one day?
-    a: >-
-      Yes — the Prado, Thyssen-Bornemisza, and Reina Sofía are all within a
-      15-20 minute walk down Paseo del Prado, and Retiro park is five to ten
-      minutes away for a break in between.
+    a: Yes, the Prado, Thyssen-Bornemisza, and Reina Sofía are all within a 15-20 minute walk down Paseo del Prado, and Retiro park is five to ten minutes away for a break in between.
   - q: Is the famous Altamira cave art the real thing?
-    a: >-
-      No, it's a full-scale, faithful replica in the museum's basement. The
-      actual Altamira cave in Cantabria is closed to general public visits to
-      preserve the paintings, so this is the most accessible way to see them up
-      close.
+    a: No, it's a full-scale, faithful replica in the museum's basement. The actual Altamira cave in Cantabria is closed to general public visits to preserve the paintings, so this is the most accessible way to see them up close.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-15'

@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: edinburgh-one-o-clock-gun
-srcHash: 'c7579427e2b6'
+srcHash: 'd9b21ce300e5'
 title: 爱丁堡一点钟礼炮旅行指南（4.6★）
 description: 爱丁堡老城皇家一英里大道的顶端是爱丁堡城堡，一点钟礼炮就在城堡内的米尔斯山炮台（Mills Mount Battery）鸣放。除周日、耶稣受难日和圣诞节外，每天下午1点准时开炮。评分4.6★（239条评价），这里汇总了游客评价、开放时间和参观建议。
 quickAnswer: 一点钟礼炮（One O'Clock Gun）设在爱丁堡城堡内的米尔斯山炮台（Mills Mount Battery），城堡位于爱丁堡老城皇家一英里大道（Royal Mile）的顶端。除周日、耶稣受难日和圣诞节外，礼炮每天下午1点鸣放。想亲眼看开炮，就得买票进城堡。不到一点，炮台边的城墙就会站满人，所以最好早点过去。如果只想听听炮声，在城堡下方的王子街花园（Princes Street Gardens）就能听到，不花一分钱。

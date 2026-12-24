@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: koh-tao-john-suwan-viewpoint
-srcHash: 'f1a8b939abdd'
+srcHash: 'e5fa27125eb4'
 title: 涛岛约翰-苏万观景台旅行指南（4.7★）
 description: 约翰-苏万观景台位于涛岛最南端，俯瞰查洛班考湾。评分4.7★（3,585条评价），这里汇总了游客评价、开放时间和实用贴士。
 quickAnswer: 约翰-苏万观景台（John-Suwan Viewpoint）位于涛岛（Koh Tao）最南端，下方就是查洛班考（Chalok Baan Kao）。沿着花岗岩巨石手脚并用往上爬，路虽短却很陡，登顶后两片海湾尽收眼底。每天早上7点–9点人最少；周末上午11点–晚上7点顶上的巨石挤满了人，最好避开。

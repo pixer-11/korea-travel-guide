@@ -1,9 +1,6 @@
 ---
 title: 'Pittock Mansion: Portland Travel Guide (4.7★)'
-description: >-
-  Pittock Mansion is a 1914 French Renaissance-style estate perched in the West
-  Hills, open daily 9am–5pm (Tuesdays it opens at noon). 4.7★ (8,521 reviews) —
-  what visitors say, hours, and tips.
+description: Pittock Mansion is a 1914 French Renaissance-style estate perched in the West Hills, open daily 9am–5pm (Tuesdays it opens at noon). 4.7★ (8,521 reviews). What visitors say, hours, and tips.
 country: United States
 region: Portland
 category: attraction

@@ -1,9 +1,6 @@
 ---
 title: 'Southern Branch of the National Palace Museum: Chiayi Travel Guide'
-description: >-
-  The Southern Branch of the National Palace Museum sits in Taibao City, Chiayi
-  County, about a 15-minute drive or free shuttle ride from Chiayi High Speed
-  Rail Station. 4.3★ (42,371 reviews) — what visitors say, hours, and tips.
+description: The Southern Branch of the National Palace Museum sits in Taibao City, Chiayi County, about a 15-minute drive or free shuttle ride from Chiayi High Speed Rail Station. 4.3★ (42,371 reviews). What visitors say, hours, and tips.
 country: Taiwan
 region: Chiayi
 category: attraction

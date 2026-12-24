@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: monterrey-mercado-juarez
-srcHash: '0acabbcd1e41'
+srcHash: 'e084a218dc8a'
 title: 蒙特雷华雷斯市场（Mercado Juárez）旅行指南（4.3★）
 description: 华雷斯市场是蒙特雷市中心的一座传统市政市场，坐落在华雷斯街与比森特·格雷罗街交汇处。评分4.3★（18,218条评价），本文汇总游客评价、营业时间和实用贴士。
 quickAnswer: 华雷斯市场（Mercado Juárez）位于蒙特雷（Monterrey）市中心（Centro），地处华雷斯街（Calle Juárez）与比森特·格雷罗街（Calle Vicente Guerrero）交汇处，是一座传统市政市场。在这里可以吃一顿便宜的市场早餐，逛逛草药和民间偏方摊，还能买到皮纳塔彩罐和各种派对用品。目前市场每周七天营业，时间为早上7:30至晚上7:30。建议多备些小面额比索，留出一小时左右的时间。

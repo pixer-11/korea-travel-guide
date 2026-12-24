@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: waitomo-otorohanga-kiwi-house
-srcHash: 'a1889a86505e'
+srcHash: 'c2ff3990ff9a'
 title: 奥托罗杭阿几维鸟馆：怀托摩旅行指南（4.3★）
 description: 奥托罗杭阿几维鸟馆位于奥托罗杭阿（Ōtorohanga）的20 Alex Telfer Drive。小镇在3号国道旁，从怀托摩溶洞往北开车约15分钟就到。评分4.3★（2,293条评价），这里汇总了游客评价、开放时间和参观建议。
 quickAnswer: 奥托罗杭阿几维鸟馆（Otorohanga Kiwi House）位于奥托罗杭阿（Ōtorohanga）的20 Alex Telfer Drive。小镇在3号国道旁，从怀托摩溶洞往北开车约15分钟。馆内有几维鸟夜行馆和一座可以走进去的大型鸟舍，鸟舍周围小径环绕、池塘点缀，白天还会安排多场讲解和喂食。建议留出一到两小时。目前开放时间为上午9点–下午5点，出发前最好再上官网确认一下。

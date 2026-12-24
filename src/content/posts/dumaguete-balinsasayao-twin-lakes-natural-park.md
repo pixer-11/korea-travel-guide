@@ -1,10 +1,6 @@
 ---
 title: 'Balinsasayao Twin Lakes Natural Park: Dumaguete Travel Guide'
-description: >-
-  Balinsasayao Twin Lakes Natural Park, in the mountains above Sibulan near
-  Dumaguete, is open daily from 8am to 4pm, and it's still quiet enough that you
-  won't be jostling for space at the viewpoints. 4.5★ (603 reviews) — what
-  visitors say, hours, and tips.
+description: Balinsasayao Twin Lakes Natural Park, in the mountains above Sibulan near Dumaguete, is open daily from 8am to 4pm, and it's still quiet enough that you won't be jostling for space at the viewpoints. 4.5★ (603 reviews). What visitors say, hours, and tips.
 country: Philippines
 region: Dumaguete
 category: attraction

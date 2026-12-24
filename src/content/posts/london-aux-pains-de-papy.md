@@ -1,6 +1,6 @@
 ---
 title: "Aux pains de papy: London Travel Guide (4.7★)"
-description: "Aux pains de papy is a small, budget-friendly French bakery at 279 Gray's Inn Road in King's Cross, London, an easy walk south of King's Cross St Pancras station. 4.7★ (1,292 reviews) — what visitors say, hours, and tips."
+description: Aux pains de papy is a small, budget-friendly French bakery at 279 Gray's Inn Road in King's Cross, London, an easy walk south of King's Cross St Pancras station. 4.7★ (1,292 reviews). What visitors say, hours, and tips.
 country: "United Kingdom"
 region: "London"
 category: "trendy"

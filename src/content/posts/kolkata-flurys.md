@@ -1,6 +1,6 @@
 ---
 title: "Flurys: Kolkata Travel Guide (4.2★)"
-description: "Flurys is the Park Street tearoom in central Kolkata that has served cakes, pastries and English-style breakfasts since 1927. 4.2★ (13,715 reviews) — what visitors say, hours, and tips."
+description: Flurys is the Park Street tearoom in central Kolkata that has served cakes, pastries and English-style breakfasts since 1927. 4.2★ (13,715 reviews). What visitors say, hours, and tips.
 country: "India"
 region: "Kolkata"
 category: "trendy"

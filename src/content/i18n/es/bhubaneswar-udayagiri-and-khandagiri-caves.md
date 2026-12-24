@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bhubaneswar-udayagiri-and-khandagiri-caves
-srcHash: '03c78b99c04c'
+srcHash: '03138ef8266c'
 title: 'Cuevas de Udayagiri y Khandagiri: Guía de viaje de Bhubaneswar'
 description: Udayagiri y Khandagiri son dos colinas gemelas excavadas en roca en el extremo occidental de Bhubaneswar, repletas de cuevas monásticas jainas del siglo I a. C. y coronadas por un templo jainista activo del siglo XVIII.
 quickAnswer: Udayagiri y Khandagiri son dos colinas gemelas excavadas en roca en el extremo occidental de Bhubaneswar, repletas de cuevas monásticas jainas del siglo I a. C. y coronadas por un templo jainista activo del siglo XVIII. Abierto todos los días de 6:30am a 7:30pm, el sitio está tranquilo entre semana de 7am a 10am y de 5pm a 7pm, pero se llena entre las 12pm y las 5pm los fines de semana, así que conviene ir a primera hora o al final de la tarde. Calcula entre 90 minutos y dos horas, concentrándote en Rani Gumpha y Hathi Gumpha en Udayagiri, y luego cruza la carretera hacia el más tranquilo Khandagiri, coronado por un templo.

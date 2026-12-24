@@ -1,9 +1,6 @@
 ---
 title: 'Deoksugung Palace: Seoul Travel Guide (4.6★)'
-description: >-
-  Deoksugung Palace sits on Sejong-daero in Jung District, Seoul, right across
-  from City Hall, and it's open 9am–9pm every day except Monday. 4.6★ (20,656
-  reviews) — what visitors say, hours, and tips.
+description: Deoksugung Palace sits on Sejong-daero in Jung District, Seoul, right across from City Hall, and it's open 9am–9pm every day except Monday. 4.6★ (20,656 reviews). What visitors say, hours, and tips.
 country: South Korea
 region: Seoul
 category: attraction

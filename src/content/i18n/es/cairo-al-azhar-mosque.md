@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cairo-al-azhar-mosque
-srcHash: '4419279b924e'
+srcHash: '6ac72a6476b6'
 title: 'Mezquita de al-Azhar: guía de viaje de El Cairo (4.8★)'
 description: En pleno barrio de El Gamaliya, en El Cairo islámico, la mezquita de al-Azhar se alza frente al bazar de Jan el-Jalili, al otro lado de la calle al-Azhar. Con una valoración de 4.8★ (21,124 reseñas), le contamos qué opinan los visitantes, su horario y algunos consejos.
 quickAnswer: En pleno barrio de El Gamaliya, en El Cairo islámico, la mezquita de al-Azhar se alza frente al bazar de Jan el-Jalili (Khan el-Khalili), al otro lado de la calle al-Azhar. Según Google, por ahora solo abre los viernes, de 11:00 AM – 7:00 PM, así que conviene comprobar el horario antes de ir y llegar cuando haya terminado la oración del mediodía del viernes. Calcule entre 45–60 minutos de visita, lleve hombros y rodillas cubiertos y cuente con dejar el calzado en la entrada.

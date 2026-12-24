@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cardiff-roath-park
-srcHash: '2d76fb5749fd'
+srcHash: '6a4b502c6696'
 title: 'Roath Park: guía de viaje de Cardiff (4.7★)'
 description: 'En el norte de Cardiff se extiende Roath Park, un gran parque victoriano que rodea un largo lago navegable y cuenta con el faro del Scott Memorial en su extremo sur, además de jardín botánico, rosaleda, zona de juegos infantiles y cafetería. 4.7★ (6,323 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En el norte de Cardiff se extiende Roath Park, un gran parque victoriano que rodea un largo lago navegable. En su extremo sur se alza el faro del Scott Memorial, y el recinto cuenta además con jardín botánico, rosaleda, zona de juegos infantiles y cafetería. Según la información actual, las puertas abren de 6am–10pm, aunque el horario puede variar a lo largo del año; si piensa ir muy temprano o a última hora, consulte antes la web del Ayuntamiento de Cardiff (Cardiff Council). Para recorrer el contorno del lago y los jardines conviene reservar dos horas. Los fines de semana soleados, quien quiera encontrar sitio en el paseo junto al agua hará bien en llegar pronto.

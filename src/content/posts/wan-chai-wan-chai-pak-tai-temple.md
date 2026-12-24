@@ -1,9 +1,6 @@
 ---
 title: 'Wan Chai Pak Tai Temple: Travel Guide (4.5★)'
-description: >-
-  Wan Chai Pak Tai Temple sits on Lung On Street in Wan Chai, a few minutes'
-  walk from Tin Hau MTR exit, and it's open daily from 8am to 5pm. 4.5★ (421
-  reviews) — what visitors say, hours, and tips.
+description: Wan Chai Pak Tai Temple sits on Lung On Street in Wan Chai, a few minutes' walk from Tin Hau MTR exit, and it's open daily from 8am to 5pm. 4.5★ (421 reviews). What visitors say, hours, and tips.
 country: Hong Kong
 region: Wan Chai
 category: attraction

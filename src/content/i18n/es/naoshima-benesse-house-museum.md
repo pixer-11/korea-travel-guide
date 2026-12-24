@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: naoshima-benesse-house-museum
-srcHash: 'ead32a56898a'
+srcHash: '0a60ce7966bb'
 title: 'Benesse House Museum: guía de viaje de Naoshima (4.3★)'
 description: 'En una ladera de la costa sur de Naoshima se alza el Benesse House Museum, el museo de arte contemporáneo de Tadao Ando, a un breve trayecto en lanzadera gratuita desde la parada de Tsutsuji-so y a unos veinte minutos en autobús o bicicleta del puerto de Miyanoura. 4.3★ (2,684 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En una ladera de la costa sur de Naoshima se alza el Benesse House Museum, el museo de arte contemporáneo de Tadao Ando. Se llega con un breve trayecto en lanzadera gratuita desde la parada de Tsutsuji-so, y desde el puerto de Miyanoura se tarda unos veinte minutos en autobús o en bicicleta. Según la información actual, esta semana abre todos los días de 8am–9pm, lo que lo convierte en el gran museo de Naoshima más fácil de encajar entre los horarios del ferri. Conviene reservar entre una y dos horas para el interior, además del tiempo necesario para recorrer las obras al aire libre junto a la costa.

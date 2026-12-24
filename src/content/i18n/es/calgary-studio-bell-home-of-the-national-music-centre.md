@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: calgary-studio-bell-home-of-the-national-music-centre
-srcHash: '2ba2cf15a6df'
+srcHash: 'f04827757a88'
 title: 'Studio Bell, sede del National Music Centre: guía de viaje de Calgary'
 description: 'En el número 850 4 St. SE del East Village de Calgary se alza Studio Bell, sede del National Music Centre. Valoración de 4.6★ (3,271 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En el número 850 4 St. SE, dentro del East Village de Calgary, se alza Studio Bell, la sede del National Music Centre. Este museo dedicado a la música canadiense reúne colecciones que no solo se contemplan, sino que también pueden tocarse. Hoy abre todos los días de 10am–5pm. Como los horarios de los museos cambian, conviene consultar el sitio oficial antes de ir. Calcule entre dos y tres horas para la visita.

@@ -1,9 +1,6 @@
 ---
 title: 'Luxor Temple: Travel Guide (4.8★)'
-description: >-
-  Luxor Temple sits on the Corniche in central Luxor on the Nile's east bank, a
-  short walk from most city hotels and the train station. 4.8★ (35,392 reviews)
-  — what visitors say, hours, and tips.
+description: Luxor Temple sits on the Corniche in central Luxor on the Nile's east bank, a short walk from most city hotels and the train station. 4.8★ (35,392 reviews). What visitors say, hours, and tips.
 country: Egypt
 region: Luxor
 category: attraction

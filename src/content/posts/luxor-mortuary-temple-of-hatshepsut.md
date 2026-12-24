@@ -1,9 +1,6 @@
 ---
 title: 'Mortuary Temple of Hatshepsut: Luxor Travel Guide (4.7★)'
-description: >-
-  The Mortuary Temple of Hatshepsut stands at Deir el-Bahari on Luxor's West
-  Bank, three stacked colonnaded terraces built against a sheer limestone cliff.
-  4.7★ (24,123 reviews) — what visitors say, hours, and tips.
+description: The Mortuary Temple of Hatshepsut stands at Deir el-Bahari on Luxor's West Bank, three stacked colonnaded terraces built against a sheer limestone cliff. 4.7★ (24,123 reviews). What visitors say, hours, and tips.
 country: Egypt
 region: Luxor
 category: attraction

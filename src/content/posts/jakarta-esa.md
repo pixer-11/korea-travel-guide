@@ -1,6 +1,6 @@
 ---
 title: 'Esa: Where to Eat in Jakarta'
-description: 'Esa in Jakarta, Indonesia — a new/trending spot: what it is, where it is, and how to visit.'
+description: Esa is a degustation restaurant in Jakarta built around "New Jakarta Cuisine," a menu that reworks Betawi staples through a European fine-dining lens.
 country: Indonesia
 region: Jakarta
 category: restaurant

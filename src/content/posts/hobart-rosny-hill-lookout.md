@@ -1,6 +1,6 @@
 ---
 title: "Rosny Hill Lookout: Hobart Travel Guide (4.5★)"
-description: "Rosny Hill Lookout is a free-to-roam hilltop on Hobart's eastern shore in Rosny, looking west across the Derwent River to the city, the Tasman Bridge and kunanyi/Mount Wellington. 4.5★ (1,091 reviews) — what visitors say, hours, and tips."
+description: Rosny Hill Lookout is a free-to-roam hilltop on Hobart's eastern shore in Rosny, looking west across the Derwent River to the city, the Tasman Bridge and kunanyi/Mount Wellington. 4.5★ (1,091 reviews). What visitors say, hours, and tips.
 country: "Australia"
 region: "Hobart"
 category: "attraction"

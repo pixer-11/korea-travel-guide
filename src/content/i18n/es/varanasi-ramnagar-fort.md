@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: varanasi-ramnagar-fort
-srcHash: '45bd6cda51d8'
+srcHash: '7f26ebb900fc'
 title: 'Fuerte de Ramnagar: guía de viaje de Varanasi (4.2★)'
 description: El Fuerte de Ramnagar se alza en Ramnagar, en la orilla oriental del Ganges, frente al centro de Varanasi. Con una valoración de 4.2★ (37,678 reseñas), le contamos qué opinan los visitantes, cuáles son sus horarios y algunos consejos prácticos.
 quickAnswer: En la orilla oriental del Ganges, justo enfrente del centro de Varanasi, se encuentra Ramnagar, y allí se alza su fuerte. Esta fortaleza de arenisca del siglo XVIII sigue siendo la residencia familiar del maharajá de Benarés, y en su museo se exponen automóviles antiguos, trajes reales y una armería. Actualmente abre de 10:00 AM a 5:00 PM. Conviene dedicarle entre 1.5 y 2 horas y llegar por la mañana para recorrer con calma tanto el museo como las murallas que dan al río.

@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: toronto-baps-shri-swaminarayan-mandir-toronto
-srcHash: '0eb49c6453ac'
+srcHash: '03f2d121fa4c'
 title: 多伦多BAPS斯瓦米纳拉扬神庙（BAPS Shri Swaminarayan Mandir）旅行指南（4.8★）
 description: 多伦多BAPS斯瓦米纳拉扬神庙位于多伦多西北角的怡陶碧谷（Etobicoke），地址为61 Claireville Dr，紧邻427号高速公路。Google目前显示开放时间为上午9点至晚上7点。神庙评分4.8★（8,740条评价），本文整理了游客评价、开放时间和参观建议。
 quickAnswer: 多伦多BAPS斯瓦米纳拉扬神庙位于多伦多西北角的怡陶碧谷（Etobicoke），地址为61 Claireville Dr，紧邻427号高速公路。Google目前显示开放时间为上午9点至晚上7点。周末下午2点到晚上7点通常人最多，建议改在工作日或周末上午前往。参观时须遮住肩膀和膝盖，进殿前还要脱鞋。

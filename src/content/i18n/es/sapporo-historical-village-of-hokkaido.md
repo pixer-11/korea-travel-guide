@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: sapporo-historical-village-of-hokkaido
-srcHash: 'cc8702daa8df'
+srcHash: 'd3d368d83b0b'
 title: 'Aldea Histórica de Hokkaido: guía de viaje de Sapporo (4.4★)'
 description: En pleno bosque del distrito de Atsubetsu, en Sapporo, este museo al aire libre reúne más de 60 edificios de madera y piedra reconstruidos, todos de la época de colonización de la isla en el siglo XIX. Con 4.4★ (3,838 reseñas), repasamos las opiniones de los visitantes, el horario y varios consejos prácticos.
 quickAnswer: La Aldea Histórica de Hokkaido (Historical Village of Hokkaido) es un museo al aire libre situado en el distrito de Atsubetsu, en Sapporo. En un terreno boscoso se han reconstruido más de 60 edificios de madera y piedra de la época en que se colonizó la isla, en el siglo XIX. Abre todos los días de 9:00am a 4:30pm, y la visita requiere unas tres horas. Los fines de semana hay mucha gente de 10am a 4pm, así que conviene llegar a las 9am, a la hora de apertura, o ir entre semana.

@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: niagara-falls-brock-s-monument
-srcHash: 'eecce59c3474'
+srcHash: '24a0ae3afa42'
 title: 布罗克纪念碑：尼亚加拉瀑布旅行指南（4.7★）
 description: 布罗克纪念碑坐落在尼亚加拉湖滨小镇（Niagara-on-the-Lake）的昆斯顿高地上。从瀑布出发，沿尼亚加拉河景观大道向北开车约15分钟即到。这里获评4.7★（608条评价），本文汇总游客评价、开放时间和游览贴士。
 quickAnswer: 布罗克纪念碑坐落在尼亚加拉湖滨小镇的昆斯顿高地（Queenston Heights）上。从瀑布出发，沿尼亚加拉河景观大道（Niagara River Parkway）向北开车约15分钟即到。碑柱内有一道狭窄的螺旋楼梯，登顶后是一处俯瞰河谷的小观景台。算上在古战场走一走，建议预留60至90分钟。谷歌目前显示的开放时间为上午10点至下午5点，但开放时间随季节调整，出发前请先查看加拿大国家公园管理局（Parks Canada）的官方信息。

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cannes-autour-d-un-livre
-srcHash: 'dee415a27e73'
+srcHash: '0f5fcf6f1978'
 title: 'Autour d''un livre...: guía de viaje de Cannes (4.7★)'
 description: En pleno centro de Cannes, en el 17 de la Rue Jean Jaures, se encuentra la librería independiente Autour d'un livre..., en la misma calle que la estación de tren y a una manzana al norte de la Rue d'Antibes. Con una valoración de 4.7★ (264 reseñas), aquí encontrará las opiniones de los visitantes, el horario y algunos consejos.
 quickAnswer: Autour d'un livre... es una librería independiente situada en el 17 de la Rue Jean Jaures, en el centro de Cannes. Está en la misma calle que la estación de tren, una manzana al norte de la Rue d'Antibes. Actualmente abre de martes a sábado con una pausa al mediodía de 12:30 a 13:30; los lunes solo abre por la tarde y los domingos permanece cerrada. Calcule entre 30–45 minutos para la visita y aprovéchela para pasear después hacia el oeste, en dirección al Marché Forville y Le Suquet.

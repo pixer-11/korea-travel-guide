@@ -28,14 +28,14 @@ place:
 tags:
   - seoul
   - Ikseon-dong
-quickAnswer: Ikseon-dong is a small pocket of early-20th-century hanok (traditional Korean houses) tucked behind Jongno 3-ga, now packed with hidden-courtyard cafes, cocktail bars, and modern-Korean restaurants. Get off at Jongno 3-ga Station (Lines 1, 3, or 5), exit 6, and just walk the narrow alleyways for 1.5–2 hours — the fun is in wandering, not hitting a checklist. Go on a weekday morning or early evening to dodge the worst crowds.
+quickAnswer: Ikseon-dong is a small pocket of early-20th-century hanok (traditional Korean houses) tucked behind Jongno 3-ga, now packed with hidden-courtyard cafes, cocktail bars, and modern-Korean restaurants. Get off at Jongno 3-ga Station (Lines 1, 3, or 5), exit 6, and just walk the narrow alleyways for 1.5–2 hours. The fun is in wandering, not hitting a checklist. Go on a weekday morning or early evening to dodge the worst crowds.
 faq:
   - q: What subway station is closest to Ikseon-dong?
     a: Jongno 3-ga Station (Lines 1, 3, and 5), exit 6 or exit 4, puts you right at the edge of the alleys within a few minutes' walk.
   - q: How much time should I budget for a visit?
     a: Plan on 1.5–2 hours to wander and grab a coffee; add an hour or more if you're having a full meal or staying for evening drinks.
   - q: Is Ikseon-dong expensive?
-    a: Cafes and restaurants here tend to be pricier than average Seoul spots due to the atmosphere and small, converted hanok spaces — treat it as a mid-range to splurge outing rather than a budget stop.
+    a: Cafes and restaurants here tend to be pricier than average Seoul spots due to the atmosphere and small, converted hanok spaces. Treat it as a mid-range to splurge outing rather than a budget stop.
   - q: What's nearby if I want to make a full day of it?
     a: Changdeokgung Palace and Jongmyo Shrine are a short walk away, and Insadong's gallery and tea house district is about 15–20 minutes on foot, making an easy combined itinerary.
   - q: When is the best time to visit to avoid crowds?

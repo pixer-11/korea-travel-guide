@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: istanbul-tiesto-live-istanbul-festival
-srcHash: '1d71691e4dbc'
+srcHash: '3fc4c90fa901'
 title: 티에스토 라이브 – 이스탄불 페스티벌 알아두기 (이스탄불)
 description: 티에스토가 헤드라이너로 이름을 올린 이 페스티벌의 일정은 2026년 8월 8일, 장소는 역사 반도의 마르마라해 연안에 자리한 예니카프 축제 공원(Festival Alanı Yenikapı)이었습니다.
 quickAnswer: 티에스토가 헤드라이너로 이름을 올린 이 페스티벌의 일정은 2026년 8월 8일, 장소는 역사 반도의 마르마라해 연안에 자리한 예니카프 축제 공원(Festival Alanı Yenikapı)이었습니다. 예니카프는 이스탄불에서 손꼽히는 대형 환승 거점 바로 위에 있습니다. T1 트램과 M1A/M1B 지하철, 마르마라이(Marmaray) 철도가 모두 이곳에 닿기 때문에 조금만 걸으면 축제장에 도착합니다. 티켓 등급이나 입장 시간, 무대 관련 세부 정보는 끝내 공개되지 않았습니다.

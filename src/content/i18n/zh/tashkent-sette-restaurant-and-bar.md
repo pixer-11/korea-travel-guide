@@ -1,9 +1,9 @@
 ---
 lang: zh
 slug: tashkent-sette-restaurant-and-bar
-srcHash: 'c4ea573096e5'
+srcHash: '5c053c31112e'
 title: Sette餐厅酒吧：塔什干旅行指南
-description: Sette餐厅酒吧是乌兹别克斯坦塔什干的人气新店。本文介绍它的特色、位置和前往方式。
+description: Sette餐厅酒吧位于塔什干凯悦酒店（Hyatt Regency Tashkent）7楼，紧邻市中心的阿米尔·帖木儿广场（Amir Timur Square），是一家屋顶餐厅酒吧。
 quickAnswer: Sette餐厅酒吧位于塔什干凯悦酒店（Hyatt Regency Tashkent）7楼，紧邻市中心的阿米尔·帖木儿广场（Amir Timur Square），是一家屋顶餐厅酒吧。店里有室内餐厅，也有露天平台，可以眺望塔什干的日落。酒单以国际酒款为主，本地及周边产区的酒并不多。建议傍晚太阳落山前到达。这里是城中新晋的屋顶热门去处，最好提前订位。
 faq:
   - q: Sette餐厅酒吧具体在哪里？

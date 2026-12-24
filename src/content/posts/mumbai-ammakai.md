@@ -1,6 +1,6 @@
 ---
 title: 'Ammakai: Mumbai Travel Guide'
-description: 'Ammakai in Mumbai, India — a new/trending spot: what it is, where it is, and how to visit.'
+description: Ammakai is a new Mangalorean home-cooking restaurant in Khar/Bandra West, Mumbai, from the team behind Bastian Hospitality.
 country: India
 region: Mumbai
 category: hidden-gem

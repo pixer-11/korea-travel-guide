@@ -1,6 +1,6 @@
 ---
 title: "Clock Tower: Taiping Travel Guide (4.3★)"
-description: "The Clock Tower in Taiping, Perak, is a colonial landmark dating to 1890 that once served as a police station and now houses a visitor information centre in the old town. 4.3★ (200 reviews) — what visitors say, hours, and tips."
+description: The Clock Tower in Taiping, Perak, is a colonial landmark dating to 1890 that once served as a police station and now houses a visitor information centre in the old town. 4.3★ (200 reviews). What visitors say, hours, and tips.
 country: "Malaysia"
 region: "Taiping"
 category: "hidden-gem"

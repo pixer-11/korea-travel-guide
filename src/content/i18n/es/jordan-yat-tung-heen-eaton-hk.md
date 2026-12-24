@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: jordan-yat-tung-heen-eaton-hk
-srcHash: 'c13e1e53e395'
+srcHash: 'b8cb021f6620'
 title: 'Yat Tung Heen - Eaton HK: dónde comer en Jordan (4.2★)'
 description: En el sótano del hotel Eaton HK, sobre Nathan Road, se esconde Yat Tung Heen, un aclamado restaurante cantonés célebre por su refinado dim sum y por clásicos de cocción lenta como el ganso asado. Con 4.2★ (2,278 reseñas), aquí encontrará la opinión de los visitantes, el horario y algunos consejos.
 quickAnswer: En el sótano del hotel Eaton HK, sobre Nathan Road, se esconde Yat Tung Heen, un aclamado restaurante cantonés célebre por su refinado dim sum y por clásicos de cocción lenta como el ganso asado. Es muy conocido y suele estar lleno, así que, si quiere conseguir mesa sin esperar, lo ideal es ir el fin de semana entre las 10am y las 11am. Los sábados y domingos conviene no presentarse entre el mediodía y las 10pm.

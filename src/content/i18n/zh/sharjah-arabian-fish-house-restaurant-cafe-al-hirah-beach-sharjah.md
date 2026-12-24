@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: sharjah-arabian-fish-house-restaurant-cafe-al-hirah-beach-sharjah
-srcHash: 'a8cfe8ef548c'
+srcHash: '6a4b67a1cb44'
 title: Arabian Fish House 海鲜餐厅与咖啡馆 - Al Hirah 海滩：沙迦美食推荐
 description: Arabian Fish House 位于 Al Hirah（Al Heera）海滩，是一家轻松惬意的滨海海鲜餐厅，以按重量出售的整条烤鱼闻名，价格中等（消费等级 2）。
 quickAnswer: Arabian Fish House 位于 Al Hirah（Al Heera）海滩，是一家轻松惬意的滨海海鲜餐厅，以按重量出售的整条烤鱼闻名，价格中等（消费等级 2），近 8,000 条评价给出了高达 4.9 分的超高评分。这里人气很旺，建议尽量选择较早的晚餐时段（7点前）或工作日午餐时间前往，以避开排队；同时最好空腹前来——丰盛的分量和滨海环境正是这里的魅力所在。
@@ -30,7 +30,7 @@ Arabian Fish House 坐落在沙迦 Al Fisht/Alheera Suburb 区域的 Al Hirah（
 
 这里的招牌是新鲜整鱼——常见的有石斑鱼（hammour）、马鲛鱼（kingfish，chanad）和虾——陈列在冰上按重量出售，再按你的喜好烹制：烧烤、油炸，或做成带香料的马萨拉风味酱汁。如果想尝试经典的海湾风味，可以点"Sayadieh"式做法，即鱼配香料饭；如果想更纯粹地品尝鱼肉本身的味道，也可以要求简单地用柠檬和大蒜烤制。配菜通常包括法图什（fattoush）或塔布勒沙拉（tabbouleh）、蒜蓉酱和阿拉伯面包，很多桌客人会共享一份什锦拼盘，而不是各自单点。
 
-由于定价取决于当天鱼的重量和市场行情，任何提前听到的价格都只能作为大致参考——建议在鱼下锅烹制前，先请工作人员确认每公斤的价格，这在海湾地区按重量计价的海鲜餐厅中是通行做法。
+由于定价取决于当天鱼的重量和市场行情，任何提前听到的价格都只能作为大致参考。建议在鱼下锅烹制前，先请工作人员确认每公斤的价格，这在海湾地区按重量计价的海鲜餐厅中是通行做法。
 
 ## 用餐环境
 

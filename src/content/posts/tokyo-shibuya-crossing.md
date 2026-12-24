@@ -45,31 +45,15 @@ quickAnswer: >-
   for elevated viewpoints.
 faq:
   - q: How do I get to Shibuya Crossing?
-    a: >-
-      Exit Shibuya Station via the Hachiko Exit — it opens directly onto the
-      intersection. The station is served by the JR Yamanote Line, Ginza,
-      Hanzomon, and Fukutoshin subway lines, and the Keio and Tokyu lines.
+    a: Exit Shibuya Station via the Hachiko Exit. It opens directly onto the intersection. The station is served by the JR Yamanote Line, Ginza, Hanzomon, and Fukutoshin subway lines, and the Keio and Tokyu lines.
   - q: Is there an entrance fee for Shibuya Crossing?
-    a: >-
-      No, it's a public street intersection and free to visit at any hour. Paid
-      viewpoints like Shibuya Sky or the Magnet rooftop charge separate
-      admission if you want an elevated view.
+    a: No, it's a public street intersection and free to visit at any hour. Paid viewpoints like Shibuya Sky or the Magnet rooftop charge separate admission if you want an elevated view.
   - q: What's the best time to see Shibuya Crossing?
-    a: >-
-      Dusk to early evening offers the best balance of visible daylight and
-      glowing neon signage. Weekday afternoons are quieter; weekend nights and
-      holidays like Halloween are the most crowded.
+    a: Dusk to early evening offers the best balance of visible daylight and glowing neon signage. Weekday afternoons are quieter; weekend nights and holidays like Halloween are the most crowded.
   - q: Where's the best spot to photograph the crossing?
-    a: >-
-      The Starbucks on the 2nd floor of Shibuya Tsutaya offers a classic window
-      view, while Shibuya Sky (Shibuya Scramble Square) gives a full rooftop
-      panorama. Street-level photos work well from the corner near the Hachiko
-      statue.
+    a: The Starbucks on the 2nd floor of Shibuya Tsutaya offers a classic window view, while Shibuya Sky (Shibuya Scramble Square) gives a full rooftop panorama. Street-level photos work well from the corner near the Hachiko statue.
   - q: How much time should I plan for?
-    a: >-
-      20-30 minutes is enough to cross a few times and take photos at street
-      level; add 45-60 minutes if you want to queue for an elevated viewpoint
-      like Shibuya Sky.
+    a: 20-30 minutes is enough to cross a few times and take photos at street level; add 45-60 minutes if you want to queue for an elevated viewpoint like Shibuya Sky.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-17'

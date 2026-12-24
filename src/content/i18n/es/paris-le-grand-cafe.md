@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: paris-le-grand-cafe
-srcHash: 'f57a6a6e9838'
+srcHash: '1304402111bf'
 title: 'Le Grand Café: guía de viaje de París'
-description: 'Le Grand Café en París, Francia: un local nuevo y de moda del que conviene saber qué es, dónde está y cómo visitarlo.'
+description: Le Grand Café se encuentra dentro del recién renovado Grand Palais, cerca del Louvre, y hoy por hoy es una de las mesas más difíciles de conseguir en París sin reservar con antelación.
 quickAnswer: Le Grand Café se encuentra dentro del recién renovado Grand Palais, cerca del Louvre, y hoy por hoy es una de las mesas más difíciles de conseguir en París sin reservar con antelación. Lo dirige Paris Society, el grupo detrás de Loulou, Girafe y Perruche, y combina un comedor pensado para ver y dejarse ver con un bar de cócteles ideal para alargar la noche. Conviene reservar con tiempo, vestir elegante y confirmar el horario directamente, ya que un local tan nuevo puede cambiar de esquema con facilidad.
 faq:
   - q: ¿Dónde está exactamente Le Grand Café?

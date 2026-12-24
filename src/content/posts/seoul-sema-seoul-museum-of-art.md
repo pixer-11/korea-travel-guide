@@ -1,9 +1,6 @@
 ---
 title: 'SeMA - Seoul Museum of Art: Travel Guide (4.6★)'
-description: >-
-  SeMA, the Seoul Museum of Art, sits on Deoksugung-gil in Jung District, just
-  uphill from Deoksugung Palace's stone wall walkway. 4.6★ (2,280 reviews) —
-  what visitors say, hours, and tips.
+description: SeMA, the Seoul Museum of Art, sits on Deoksugung-gil in Jung District, just uphill from Deoksugung Palace's stone wall walkway. 4.6★ (2,280 reviews). What visitors say, hours, and tips.
 country: South Korea
 region: Seoul
 category: attraction

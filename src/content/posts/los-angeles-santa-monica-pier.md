@@ -69,37 +69,18 @@ place:
 tags:
   - los angeles
   - Santa Monica Pier
-quickAnswer: >-
-  Santa Monica Pier is the wooden landmark at the western end of Route 66, home
-  to Pacific Park's Ferris wheel, an arcade, a small aquarium, and a strip of
-  sea-facing snack stands. It's free to walk (rides and aquarium cost extra),
-  and on weekends it's genuinely packed after noon — arrive before 11am to see
-  it as locals do, in the quieter early hours before the crowds roll in.
+quickAnswer: Santa Monica Pier is the wooden landmark at the western end of Route 66, home to Pacific Park's Ferris wheel, an arcade, a small aquarium, and a strip of sea-facing snack stands. It's free to walk (rides and aquarium cost extra), and on weekends it's genuinely packed after noon. Arrive before 11am to see it as locals do, in the quieter early hours before the crowds roll in.
 faq:
   - q: Is Santa Monica Pier free to visit?
-    a: >-
-      Yes, walking onto the pier and browsing its shops is free. You only pay
-      for individual rides at Pacific Park, arcade games, and admission to the
-      small aquarium under the deck.
+    a: Yes, walking onto the pier and browsing its shops is free. You only pay for individual rides at Pacific Park, arcade games, and admission to the small aquarium under the deck.
   - q: What's the quietest time to visit?
-    a: >-
-      Foot traffic data shows the calmest window is 7am to 11am, on both
-      weekdays and weekends, before the midday crowds build. Weekends get
-      especially busy from noon to 10pm.
+    a: Foot traffic data shows the calmest window is 7am to 11am, on both weekdays and weekends, before the midday crowds build. Weekends get especially busy from noon to 10pm.
   - q: How do I get there without a car?
-    a: >-
-      Take the Metro E Line to Downtown Santa Monica station, then walk about
-      10–15 minutes downhill west toward the ocean, or use one of several Big
-      Blue Bus routes that stop near the Third Street Promenade.
+    a: Take the Metro E Line to Downtown Santa Monica station, then walk about 10–15 minutes downhill west toward the ocean, or use one of several Big Blue Bus routes that stop near the Third Street Promenade.
   - q: How much time should I plan for?
-    a: >-
-      An hour covers a walk-through with photos and a snack; add 30–45 minutes
-      for the aquarium and more if you want rides at Pacific Park, especially on
-      a busy day when lines form.
+    a: An hour covers a walk-through with photos and a snack; add 30–45 minutes for the aquarium and more if you want rides at Pacific Park, especially on a busy day when lines form.
   - q: Do I need a license to fish off the pier?
-    a: >-
-      No — California law exempts public piers like this one from requiring a
-      fishing license, so you can cast a line off the end rail for free.
+    a: No, California law exempts public piers like this one from requiring a fishing license, so you can cast a line off the end rail for free.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-14'

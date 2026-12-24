@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: calgary-studio-bell-home-of-the-national-music-centre
-srcHash: '2ba2cf15a6df'
+srcHash: 'f04827757a88'
 title: 国家音乐中心所在地 Studio Bell：卡尔加里旅行指南
 description: 国家音乐中心（National Music Centre）的所在地 Studio Bell 位于卡尔加里东村，地址为 850 4 St. SE。评分 4.6★（3,271 条评价），本文汇总游客评价、开放时间和参观建议。
 quickAnswer: Studio Bell 位于卡尔加里东村（East Village）的 850 4 St. SE，是国家音乐中心（National Music Centre）的所在地。这座博物馆专门展示加拿大音乐，馆里的藏品不仅能看，有些还能亲手弹奏。目前每天上午10点–下午5点开放。博物馆的开放时间时有调整，出发前最好先查一下官网。参观大约需要两到三个小时。

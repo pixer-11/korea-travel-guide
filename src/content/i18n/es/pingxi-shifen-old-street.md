@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: pingxi-shifen-old-street
-srcHash: '5b865ec23849'
+srcHash: '9592769d6965'
 title: 'Calle Antigua de Shifen: Guía de viaje de Pingxi (4,3★)'
 description: 'La Calle Antigua de Shifen (Shifen Old Street) es un callejón estrecho en el distrito de Pingxi donde la línea ferroviaria Pingxi pasa justo entre hileras de tiendas, y donde los visitantes escriben deseos en enormes linternas de papel y las liberan hacia el cielo. 4,3★ (52.872 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: 'La Calle Antigua de Shifen (Shifen Old Street) es un callejón estrecho en el distrito de Pingxi donde la línea ferroviaria Pingxi pasa justo entre hileras de tiendas, y donde los visitantes escriben deseos en enormes linternas de papel y las liberan hacia el cielo. Toma el tren desde la estación de Ruifang (Ruifang Station) en la línea Pingxi y bájate en Shifen: la calle está justo al lado del andén. Ve un día de semana por la mañana si puedes; los fines de semana y las tardes de días festivos traen muchas multitudes que se agolpan justo en las vías para tomar fotos.'
@@ -40,10 +40,10 @@ Pintas tu deseo con tinta negra, los vendedores encienden la base, y tú y tu gr
 
 Más allá de las linternas:
 
-- **Cascada de Shifen (Shifen Waterfall)** — a 20 minutos a pie hacia el sur, la cascada más ancha de Taiwán, a menudo llamada una mini Niágara
-- **Puente Colgante de Jingan (Jingan Suspension Bridge)** — un puente oscilante corto y fotogénico cerca de la calle antigua
-- **Comida de calle** — calamar a la parrilla, tofu fermentado (stinky tofu) y bolas de camote dulce que se venden en estrechos mostradores de tienda
-- **Edificios de la era japonesa** — fachadas desgastadas de madera y tejas escondidas entre tiendas más nuevas
+- **Cascada de Shifen (Shifen Waterfall)**: a 20 minutos a pie hacia el sur, la cascada más ancha de Taiwán, a menudo llamada una mini Niágara
+- **Puente Colgante de Jingan (Jingan Suspension Bridge)**: un puente oscilante corto y fotogénico cerca de la calle antigua
+- **Comida de calle**: calamar a la parrilla, tofu fermentado (stinky tofu) y bolas de camote dulce que se venden en estrechos mostradores de tienda
+- **Edificios de la era japonesa**: fachadas desgastadas de madera y tejas escondidas entre tiendas más nuevas
 
 Dedica 20 minutos al ritual de la linterna, y luego una hora o dos paseando, comiendo y caminando hasta la cascada si tus piernas lo permiten.
 

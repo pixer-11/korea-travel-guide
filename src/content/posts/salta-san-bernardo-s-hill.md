@@ -1,10 +1,6 @@
 ---
 title: 'San Bernardo''s Hill: Salta Travel Guide (4.7★)'
-description: >-
-  San Bernardo's Hill (Cerro San Bernardo) rises straight out of eastern Salta,
-  and you can reach the summit viewpoint by cable car from Parque San Martín or
-  by a long stone stairway that starts behind the Güemes Monument. 4.7★ (53,283
-  reviews) — what visitors say, hours, and tips.
+description: San Bernardo's Hill (Cerro San Bernardo) rises straight out of eastern Salta, and you can reach the summit viewpoint by cable car from Parque San Martín or by a long stone stairway that starts behind the Güemes Monument. 4.7★ (53,283 reviews). What visitors say, hours, and tips.
 country: Argentina
 region: Salta
 category: attraction

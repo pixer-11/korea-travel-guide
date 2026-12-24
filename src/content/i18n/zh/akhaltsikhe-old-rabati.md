@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: akhaltsikhe-old-rabati
-srcHash: '6b0849dccc74'
+srcHash: '83fbbb0287ec'
 title: 老拉巴蒂（Old Rabati）：阿哈尔齐赫旅行指南（4.7★）
 description: 老拉巴蒂（Old Rabati）是阿哈尔齐赫拉巴蒂老城区的一家餐厅，地址为Tsikhisdziri 6，就在拉巴蒂城堡脚下的街道上。评分4.7★（636条评价），这里汇总了游客评价、营业时间和实用建议。
 quickAnswer: 老拉巴蒂（Old Rabati）位于阿哈尔齐赫的拉巴蒂老城区，地址为Tsikhisdziri 6。门前这条街紧贴拉巴蒂城堡的山脚。餐厅目前每天从早上8点营业到午夜，参观城堡前后都能来吃一顿，不妨和城堡游览安排在一起。具体供应哪些菜品、价格多少，请到店查看菜单。

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: stuttgart-old-castle
-srcHash: 'e4ccd76fa739'
+srcHash: '953277112ed7'
 title: 'Castillo Viejo: guía de viaje de Stuttgart (4.7★)'
 description: En plena Schillerplatz, en el corazón de Stuttgart, se alza el Castillo Viejo (Altes Schloss), que alberga parte del Museo Estatal de Wurtemberg y queda a pocos minutos a pie de las paradas de Stadtbahn de Charlottenplatz y Schlossplatz. Con una valoración de 4.7★ (2,064 reseñas), aquí encontrará las opiniones de los visitantes, el horario y algunos consejos.
 quickAnswer: En plena Schillerplatz, en el corazón de Stuttgart, se alza el Castillo Viejo (Altes Schloss), que alberga parte del Museo Estatal de Wurtemberg y queda a pocos minutos a pie de las paradas de Stadtbahn de Charlottenplatz y Schlossplatz. Abre de martes a domingo, de 11am a 5pm, y cierra los lunes. Como los fines de semana hay mucha afluencia durante todo el horario de 11am–5pm, conviene ir entre semana siempre que sea posible.

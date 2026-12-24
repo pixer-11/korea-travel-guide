@@ -1,6 +1,6 @@
 ---
 title: "PMQ: Central Travel Guide (4.2★)"
-description: "PMQ is a design and craft hub on Aberdeen Street in Central, Hong Kong, set in two former police quarters blocks between Hollywood Road and Staunton Street. 4.2★ (5,313 reviews) — what visitors say, hours, and tips."
+description: PMQ is a design and craft hub on Aberdeen Street in Central, Hong Kong, set in two former police quarters blocks between Hollywood Road and Staunton Street. 4.2★ (5,313 reviews). What visitors say, hours, and tips.
 country: "Hong Kong"
 region: "Central"
 category: "attraction"

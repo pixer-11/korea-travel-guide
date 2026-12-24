@@ -1,10 +1,6 @@
 ---
 title: 'Hiroshima Orizuru Tower: Travel Guide (4.0★)'
-description: >-
-  Hiroshima Orizuru Tower stands on Aioi-dori in Ōtemachi, Naka Ward, directly
-  beside the Atomic Bomb Dome, and its open-air rooftop deck looks straight down
-  onto the Dome and Peace Memorial Park. 4.0★ (4,638 reviews) — what visitors
-  say, hours, and tips.
+description: Hiroshima Orizuru Tower stands on Aioi-dori in Ōtemachi, Naka Ward, directly beside the Atomic Bomb Dome, and its open-air rooftop deck looks straight down onto the Dome and Peace Memorial Park. 4.0★ (4,638 reviews). What visitors say, hours, and tips.
 country: Japan
 region: Hiroshima
 category: attraction

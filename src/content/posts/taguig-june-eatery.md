@@ -1,6 +1,6 @@
 ---
 title: 'June Eatery: Where to Eat in Taguig'
-description: 'June Eatery in Taguig, Philippines — a new/trending spot: what it is, where it is, and how to visit.'
+description: June Eatery is a new all-day restaurant in BGC (Bonifacio Global City), Taguig, from the team behind Bibio, with executive chef Kier Ibañez running a globally-influenced, shareable menu that moves from breakfast plates to evening dishes without missing a beat.
 country: Philippines
 region: Taguig
 category: restaurant
@@ -16,7 +16,7 @@ faq:
   - q: How do I get to BGC without a car?
     a: There's no MRT/LRT station directly in BGC, so most visitors arrive by taxi, ride-hailing app, or the BGC Bus shuttle service connecting to Makati and other parts of the metro.
   - q: Do I need a reservation?
-    a: Given it's a newly opened, trending restaurant from the Bibio team, booking ahead if reservations are offered is the safer bet, especially for evening slots — check directly with the restaurant before you go.
+    a: Given it's a newly opened, trending restaurant from the Bibio team, booking ahead if reservations are offered is the safer bet, especially for evening slots. Check directly with the restaurant before you go.
   - q: What kind of food does June Eatery serve?
     a: A globally-influenced, shareable menu led by executive chef Kier Ibañez, designed to work across breakfast, lunch, and dinner rather than a single fixed meal period.
   - q: What should I confirm before visiting?

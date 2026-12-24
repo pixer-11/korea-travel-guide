@@ -46,37 +46,18 @@ place:
 tags:
   - seville
   - Seville Cathedral and Giralda
-quickAnswer: >-
-  Seville's Catedral is the largest Gothic cathedral in the world, built atop
-  the old Almohad mosque, and it's worth a full morning: climb the Giralda for
-  rooftop-and-city views, then find Columbus's tomb held aloft by four bronze
-  kings. Book a timed-entry ticket online in advance — this is one of Seville's
-  most visited sites, with 59,000+ Google reviews and a 4.8 rating, so arriving
-  right at opening or in the last two hours before closing makes a real
-  difference.
+quickAnswer: 'Seville''s Catedral is the largest Gothic cathedral in the world, built atop the old Almohad mosque, and it''s worth a full morning: climb the Giralda for rooftop-and-city views, then find Columbus''s tomb held aloft by four bronze kings. Book a timed-entry ticket online in advance. This is one of Seville''s most visited sites, with 59,000+ Google reviews and a 4.8 rating, so arriving right at opening or in the last two hours before closing makes a real difference.'
 faq:
   - q: How much time should I plan for the visit?
-    a: >-
-      Budget 1.5–2 hours for the cathedral and around 30–45 minutes for the
-      Giralda tower climb if you want to linger at the viewing gallery.
+    a: Budget 1.5–2 hours for the cathedral and around 30–45 minutes for the Giralda tower climb if you want to linger at the viewing gallery.
   - q: When is the quietest time to visit?
-    a: >-
-      Right at opening in the morning is calmest; the last two hours before
-      closing are the other reliable low-crowd window. Midday, especially
-      May–October, is busiest.
+    a: Right at opening in the morning is calmest; the last two hours before closing are the other reliable low-crowd window. Midday, especially May–October, is busiest.
   - q: How do I get to the cathedral by public transport?
-    a: >-
-      Take the T1 tram to Puerta de Jerez or Prado de San Sebastián, both about
-      a 5–10 minute walk away, or walk roughly 25 minutes from Santa Justa train
-      station.
+    a: Take the T1 tram to Puerta de Jerez or Prado de San Sebastián, both about a 5–10 minute walk away, or walk roughly 25 minutes from Santa Justa train station.
   - q: Do I need to book tickets in advance?
-    a: >-
-      Yes — buying a timed-entry ticket online is strongly recommended to skip
-      the walk-up line, since this is one of Spain's most-visited attractions.
+    a: Yes, buying a timed-entry ticket online is strongly recommended to skip the walk-up line, since this is one of Spain's most-visited attractions.
   - q: What else is nearby?
-    a: >-
-      The Real Alcázar, Archivo de Indias, and Plaza de España are all within
-      easy walking distance, making this area a natural full-day itinerary.
+    a: The Real Alcázar, Archivo de Indias, and Plaza de España are all within easy walking distance, making this area a natural full-day itinerary.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-19'

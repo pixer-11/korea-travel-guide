@@ -1,10 +1,6 @@
 ---
 title: 'Kharakhorum Museum: Kharkhorin Travel Guide (4.5★)'
-description: >-
-  Kharakhorum Museum in Kharkhorin, Övörkhangai, is the compact modern museum
-  that shows you what the Mongol Empire's 13th-century capital looked like,
-  through excavated finds and a large scale model of the walled city. 4.5★ (741
-  reviews) — what visitors say, hours, and tips.
+description: Kharakhorum Museum in Kharkhorin, Övörkhangai, is the compact modern museum that shows you what the Mongol Empire's 13th-century capital looked like, through excavated finds and a large scale model of the walled city. 4.5★ (741 reviews). What visitors say, hours, and tips.
 country: Mongolia
 region: Kharkhorin
 category: attraction

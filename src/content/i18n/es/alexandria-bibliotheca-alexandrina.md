@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: alexandria-bibliotheca-alexandrina
-srcHash: '5b130503fd84'
+srcHash: '95a7a277d429'
 title: 'Biblioteca Alejandrina: guía de viaje de Alejandría (4.7★)'
 description: En la Corniche de Shatby, frente al Puerto Este de Alejandría, se alza la Biblioteca Alejandrina. Con 4.7★ (10,905 reseñas), aquí encontrará la opinión de los visitantes, los horarios y consejos prácticos.
 quickAnswer: La Biblioteca Alejandrina (Bibliotheca Alexandrina) se levanta en la Corniche de Shatby, en Alejandría, de cara al Puerto Este. Su horario actual es de 10am–7pm de domingo a jueves y de 10am–2pm los sábados. Los viernes permanece cerrada. Entre semana, la franja más tranquila suele ser de 6pm–7pm. En fin de semana lo es de 2pm–7pm, aunque, como el sábado cierra a las 2pm, eso se traduce en la tarde del domingo. Para la sala de lectura y un museo conviene reservar entre 2–3 horas.

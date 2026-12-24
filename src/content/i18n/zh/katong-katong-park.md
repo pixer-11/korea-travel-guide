@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: katong-katong-park
-srcHash: 'd7fb8cfa2f13'
+srcHash: '48b39c1f8fb0'
 title: 加东公园旅行指南（4.1★）
 description: 加东公园位于加东炮台路（Fort Road），是一座绿树成荫的小型社区公园，24小时开放。园内保留着昔日Tomahawk炮台（Fort Tomahawk）仅存的可见遗迹，还有一段幽静的公园连道。4.1★（291条评价），游客评价、开放时间与实用贴士一览。
 quickAnswer: 加东公园位于加东炮台路（Fort Road），是一座绿树成荫的小型社区公园，24小时开放。公园围绕昔日Tomahawk炮台（Fort Tomahawk）仅存的可见遗迹而建，旁边还有一段幽静的公园连道。周末早上7点至8点最为清静，这时晨跑的人和带孩子的家庭都还没到。从加东的店屋街区一路走向东海岸时，不妨在这里逗留30–45分钟。

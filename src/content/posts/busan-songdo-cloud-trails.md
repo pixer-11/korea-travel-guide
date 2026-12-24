@@ -1,10 +1,6 @@
 ---
 title: 'Songdo Cloud Trails: Busan Travel Guide (4.4★)'
-description: >-
-  Songdo Cloud Trails (송도구름산책로) is a winding wooden-and-steel walkway skimming
-  the rocks along Songdo Beach in Busan's Seo-gu district, with the Songdo cable
-  car gliding overhead and a red-and-white lighthouse at its far end. 4.4★
-  (6,307 reviews) — what visitors say, hours, and tips.
+description: Songdo Cloud Trails (송도구름산책로) is a winding wooden-and-steel walkway skimming the rocks along Songdo Beach in Busan's Seo-gu district, with the Songdo cable car gliding overhead and a red-and-white lighthouse at its far end. 4.4★ (6,307 reviews). What visitors say, hours, and tips.
 country: South Korea
 region: Busan
 category: attraction
@@ -55,25 +51,15 @@ quickAnswer: >-
   weekends.
 faq:
   - q: How long does it take to walk Songdo Cloud Trails?
-    a: >-
-      Most people spend 30–45 minutes walking out to the lighthouse and back,
-      longer if you continue onto the Amnam Park coastal trail.
+    a: Most people spend 30–45 minutes walking out to the lighthouse and back, longer if you continue onto the Amnam Park coastal trail.
   - q: Is there an entrance fee?
-    a: >-
-      No, the walkway itself is free. You only pay if you ride the adjacent
-      Songdo Cable Car.
+    a: No, the walkway itself is free. You only pay if you ride the adjacent Songdo Cable Car.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekday mornings shortly after the 6am opening, or after 8pm, are
-      noticeably calmer than midday and weekend afternoons.
+    a: Weekday mornings shortly after the 6am opening, or after 8pm, are noticeably calmer than midday and weekend afternoons.
   - q: How do I get there without a car?
-    a: >-
-      Take Busan Subway Line 1 to Nampo Station, then a bus (6, 7, 30, or 71)
-      toward Songdo Beach, or a 10–15 minute taxi from Nampo-dong.
+    a: Take Busan Subway Line 1 to Nampo Station, then a bus (6, 7, 30, or 71) toward Songdo Beach, or a 10–15 minute taxi from Nampo-dong.
   - q: Can I combine it with other nearby attractions?
-    a: >-
-      Yes — the Songdo Cable Car station is right at the trailhead, and the
-      walkway connects on to Amnam Park's coastal trails.
+    a: Yes, the Songdo Cable Car station is right at the trailhead, and the walkway connects on to Amnam Park's coastal trails.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-29'

@@ -1,6 +1,6 @@
 ---
 title: 'Guidicelli: Where to Eat in Manila'
-description: 'Guidicelli in Manila, Philippines — a new/trending spot: what it is, where it is, and how to visit.'
+description: Guidicelli is the new Italian fine-dining project from actor Matteo Guidicelli and his father Gianluca, serving elevated plates like escargot with guanciale and Wagyu bistecca alla Fiorentina in Manila.
 country: Philippines
 region: Manila
 category: restaurant

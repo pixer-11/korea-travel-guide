@@ -47,27 +47,15 @@ quickAnswer: >-
   dinner rush; expect a line most other times, especially weekend mornings.
 faq:
   - q: What are the hours at Cafe Du Monde?
-    a: >-
-      It opens daily at 7:15am and closes at 11pm Sunday through Thursday,
-      staying open until midnight on Friday and Saturday.
+    a: It opens daily at 7:15am and closes at 11pm Sunday through Thursday, staying open until midnight on Friday and Saturday.
   - q: What's the best time to avoid the crowds?
-    a: >-
-      Go right at opening on a weekday, or during the mid-afternoon lull between
-      lunch and dinner. Weekend mornings, especially around brunch hours, bring
-      the longest lines.
+    a: Go right at opening on a weekday, or during the mid-afternoon lull between lunch and dinner. Weekend mornings, especially around brunch hours, bring the longest lines.
   - q: How much does it cost?
-    a: >-
-      It's budget-friendly — an order of beignets and a coffee is inexpensive by
-      any standard, though exact prices change, so treat any figure you've read
-      online as approximate.
+    a: It's budget-friendly. An order of beignets and a coffee is inexpensive by any standard, though exact prices change, so treat any figure you've read online as approximate.
   - q: Is it walkable from the main French Quarter sights?
-    a: >-
-      Yes — it's directly across from Jackson Square and a short walk from St.
-      Louis Cathedral, the French Market, and the riverfront.
+    a: Yes, it's directly across from Jackson Square and a short walk from St. Louis Cathedral, the French Market, and the riverfront.
   - q: Do I need a reservation?
-    a: >-
-      No reservations are taken; it's first-come, first-served, so expect to
-      queue during peak hours.
+    a: No reservations are taken; it's first-come, first-served, so expect to queue during peak hours.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-23'

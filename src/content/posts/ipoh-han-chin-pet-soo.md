@@ -47,30 +47,15 @@ quickAnswer: >-
   buildings.
 faq:
   - q: How do I get to Han Chin Pet Soo?
-    a: >-
-      It's on Jalan Bijeh Timah in Ipoh's old town, an easy 15-20 minute walk
-      from Ipoh railway station, or a few minutes' walk from the mural lanes and
-      Padang area. Grab (ride-hailing) is cheap and easy if you'd rather skip
-      the walk.
+    a: It's on Jalan Bijeh Timah in Ipoh's old town, an easy 15-20 minute walk from Ipoh railway station, or a few minutes' walk from the mural lanes and Padang area. Grab (ride-hailing) is cheap and easy if you'd rather skip the walk.
   - q: Do I need to book ahead?
-    a: >-
-      It's best to check or reserve ahead, since the museum operates on set
-      guided-tour time slots rather than continuous walk-in entry. Turning up
-      between sessions is the most common visitor mistake.
+    a: It's best to check or reserve ahead, since the museum operates on set guided-tour time slots rather than continuous walk-in entry. Turning up between sessions is the most common visitor mistake.
   - q: How long should I plan to spend there?
-    a: >-
-      Around 45 minutes to an hour, most of it on the guided walkthrough of the
-      clubhouse rooms.
+    a: Around 45 minutes to an hour, most of it on the guided walkthrough of the clubhouse rooms.
   - q: Is it worth visiting if I'm not a history buff?
-    a: >-
-      Yes — the mahjong tables, opium den reconstruction, and old photographs
-      make the Hakka tin-mining history feel tangible rather than academic, even
-      for casual visitors.
+    a: Yes, the mahjong tables, opium den reconstruction, and old photographs make the Hakka tin-mining history feel tangible rather than academic, even for casual visitors.
   - q: What else is nearby?
-    a: >-
-      Ipoh's old town heritage shophouses, Concubine Lane and the mural streets,
-      and the colonial-era Ipoh railway station are all within easy walking
-      distance for a combined half-day out.
+    a: Ipoh's old town heritage shophouses, Concubine Lane and the mural streets, and the colonial-era Ipoh railway station are all within easy walking distance for a combined half-day out.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-07'

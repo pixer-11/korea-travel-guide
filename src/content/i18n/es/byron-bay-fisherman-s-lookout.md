@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: byron-bay-fisherman-s-lookout
-srcHash: 'a89a9c7e592a'
+srcHash: '856a9db16416'
 title: 'Fisherman''s Lookout: guía de viaje de Byron Bay (4.7★)'
 description: 'En Byron Bay, el Fisherman''s Lookout es un pequeño mirador en el promontorio que domina The Pass, sobre el sendero Cape Byron Walking Track, con vistas a las playas Clarkes y Main y, al fondo, el pueblo. Valoración de 4.7★ (257 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En Byron Bay, el Fisherman's Lookout es un pequeño mirador en el promontorio que domina The Pass, sobre el sendero Cape Byron Walking Track. Desde allí, la vista recorre las playas Clarkes y Main hasta el pueblo. Merece la pena por los surfistas que cabalgan la ola de punta, los delfines en las aguas poco profundas y, en temporada de migración, las ballenas jorobadas. Los fines de semana, entre las 9am y las 5pm, suele haber más gente, así que conviene evitar esa franja; los momentos más tranquilos acostumbran a ser las noches entre semana, de 10pm a 11pm.

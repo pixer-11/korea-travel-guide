@@ -27,7 +27,7 @@ faq:
   - q: How do I get tickets?
     a: Tickets were sold through Coca-Cola Arena's authorized ticketing partners. Arena shows in Dubai use a small number of verified platforms, and fake listings circulate around high-demand announcements.
   - q: Is the Dubai Metro the best way to reach the venue?
-    a: No — the Metro doesn't run directly to City Walk, so the final stretch is by taxi, ride-hailing app or car.
+    a: No, the Metro doesn't run directly to City Walk, so the final stretch is by taxi, ride-hailing app or car.
   - q: How long should I expect the show to run?
     a: Singer-songwriter shows of this style commonly run 90 minutes to two hours, often without a support act.
 aiGenerated: true

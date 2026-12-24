@@ -1,6 +1,6 @@
 ---
 title: 'Panaderya Toyo 2.0: Manila Travel Guide'
-description: 'Panaderya Toyo 2.0 in Manila, Philippines — a new/trending spot: what it is, where it is, and how to visit.'
+description: Panaderya Toyo 2.0 is the reborn neighbourhood bakery from Toyo Eatery, serving a leaner, grab-and-go menu of Filipino staples — think pan de sal with a tinapa tobiko spread and pan de coco — alongside coffee.
 country: Philippines
 region: Manila
 category: hidden-gem
@@ -12,7 +12,7 @@ tags:
 quickAnswer: Panaderya Toyo 2.0 is the reborn neighbourhood bakery from Toyo Eatery, serving a leaner, grab-and-go menu of Filipino staples — think pan de sal with a tinapa tobiko spread and pan de coco — alongside coffee. It's a quick stop, not a sit-down meal, so go with cash or card ready and a plan to eat on the move. Confirm current hours and whether they take reservations before heading over, since this is a newly reopened operation still settling into its rhythm.
 faq:
   - q: Do I need a reservation for Panaderya Toyo 2.0?
-    a: It's a grab-and-go bakery format, so reservations typically aren't needed — but since it's newly reopened, confirm directly before visiting in case that changes.
+    a: It's a grab-and-go bakery format, so reservations typically aren't needed, but since it's newly reopened, confirm directly before visiting in case that changes.
   - q: What should I order first?
     a: Start with the pan de sal served with tinapa tobiko spread, the standout item, and try the pan de coco alongside a coffee to go.
   - q: Is this the same as Toyo Eatery?
@@ -20,7 +20,7 @@ faq:
   - q: What's the best time to visit?
     a: Mornings are generally best at grab-and-go bakeries for freshest stock, though you should verify current hours since the schedule is still settling after the relaunch.
   - q: How long should I plan to spend there?
-    a: This is designed as a quick stop — expect to be in and out within minutes rather than settling in for a meal.
+    a: This is designed as a quick stop. Expect to be in and out within minutes rather than settling in for a meal.
 aiGenerated: true
 draft: true
 ---

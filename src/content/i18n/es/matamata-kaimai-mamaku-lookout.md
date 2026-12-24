@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: matamata-kaimai-mamaku-lookout
-srcHash: '08e364427c9b'
+srcHash: '839687fb3dcd'
 title: 'Mirador Kaimai Mamaku: guía de viaje de Matamata (4.5★)'
 description: El mirador Kaimai Mamaku es un punto panorámico gratuito junto a la carretera, en 3159 State Highway 29, Lower Kaimai. Se encuentra en la vertiente de Bahía de Plenty de la cordillera que separa Matamata de Tauranga. Tiene una valoración de 4.5★ (334 reseñas) y aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: En 3159 State Highway 29, en Lower Kaimai, se encuentra el mirador Kaimai Mamaku, un punto panorámico gratuito junto a la carretera. Está en la vertiente de Bahía de Plenty de la cordillera que separa Matamata de Tauranga. Es una buena parada de 10–20 minutos durante el cruce de los Kaimai y, según la información actual, permanece abierto las 24 horas. Los fines de semana suele haber mucha gente de 10am a 9pm. Si para entre semana, o un sábado o domingo antes de las 10am, normalmente tendrá más sitio junto a la barandilla.

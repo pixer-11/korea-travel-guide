@@ -1,9 +1,6 @@
 ---
 title: 'Da Nang Museum of Cham Sculpture: Travel Guide (4.2★)'
-description: >-
-  The Da Nang Museum of Cham Sculpture sits at 02 Đ. 2 Tháng 9 in Hải Châu,
-  right by the Han River, and is open daily 7am–5pm. 4.2★ (8,402 reviews) — what
-  visitors say, hours, and tips.
+description: The Da Nang Museum of Cham Sculpture sits at 02 Đ. 2 Tháng 9 in Hải Châu, right by the Han River, and is open daily 7am–5pm. 4.2★ (8,402 reviews). What visitors say, hours, and tips.
 country: Vietnam
 region: Da Nang
 category: attraction
@@ -58,11 +55,7 @@ place:
 tags:
   - da nang
   - museum
-quickAnswer: >-
-  The Da Nang Museum of Cham Sculpture sits at 02 Đ. 2 Tháng 9 in Hải Châu,
-  right by the Han River, and is open daily 7am–5pm. It's compact — plan on 45
-  minutes to an hour and a half. Arrive between 7am and 9am to see the sandstone
-  galleries before the tour buses fill them up.
+quickAnswer: The Da Nang Museum of Cham Sculpture sits at 02 Đ. 2 Tháng 9 in Hải Châu, right by the Han River, and is open daily 7am–5pm. It's compact. Plan on 45 minutes to an hour and a half. Arrive between 7am and 9am to see the sandstone galleries before the tour buses fill them up.
 faq:
   - q: What are the opening hours?
     a: >-

@@ -1,6 +1,6 @@
 ---
 title: 'WA Shipwrecks Museum: Fremantle Travel Guide (4.7★)'
-description: The WA Shipwrecks Museum sits at 47 Cliff St in Fremantle's West End, a short walk from Fremantle train station, and it opens daily from 9:30am to 5pm. 4.7★ (2,679 reviews) — what visitors say, hours, and tips.
+description: The WA Shipwrecks Museum sits at 47 Cliff St in Fremantle's West End, a short walk from Fremantle train station, and it opens daily from 9:30am to 5pm. 4.7★ (2,679 reviews). What visitors say, hours, and tips.
 country: Australia
 region: Fremantle
 category: attraction

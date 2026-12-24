@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: tokyo-fish-market-tsukiji-outer-market
-srcHash: '53a5ccf320a9'
+srcHash: 'b777aa8ac727'
 title: 'Mercado Exterior de Tsukiji: Dónde comer en Tokio'
-description: El Mercado Exterior de Tsukiji (Jonai-gai), en Chuo City, es una compacta cuadrícula de más de 400 puestos y pequeños locales cerca del antiguo mercado mayorista — ve con hambre.
-quickAnswer: El Mercado Exterior de Tsukiji (Jonai-gai), en Chuo City, es una compacta cuadrícula de más de 400 puestos y pequeños locales cerca del antiguo mercado mayorista — ve con el estómago vacío entre las 8 y las 10 de la mañana para disfrutar de la mejor combinación de sashimi fresco, brochetas a la parrilla y tamagoyaki, antes de que las multitudes y las colas alcancen su punto máximo a mediodía. Las famosas subastas de atún se trasladaron a Toyosu en 2018, pero los puestos de comida, las tiendas de cuchillos y las barras de sushi para sentarse del mercado exterior siguen siendo el gran atractivo. Calcula entre 1,5 y 2 horas, y lleva efectivo para los pequeños vendedores.
+description: El Mercado Exterior de Tsukiji (Jonai-gai), en Chuo City, es una compacta cuadrícula de más de 400 puestos y pequeños locales cerca del antiguo mercado mayorista. Ve con hambre.
+quickAnswer: El Mercado Exterior de Tsukiji (Jonai-gai), en Chuo City, es una compacta cuadrícula de más de 400 puestos y pequeños locales cerca del antiguo mercado mayorista. Ve con el estómago vacío entre las 8 y las 10 de la mañana para disfrutar de la mejor combinación de sashimi fresco, brochetas a la parrilla y tamagoyaki, antes de que las multitudes y las colas alcancen su punto máximo a mediodía. Las famosas subastas de atún se trasladaron a Toyosu en 2018, pero los puestos de comida, las tiendas de cuchillos y las barras de sushi para sentarse del mercado exterior siguen siendo el gran atractivo. Calcula entre 1,5 y 2 horas, y lleva efectivo para los pequeños vendedores.
 faq:
   - q: ¿Todavía se celebra la subasta de atún de Tsukiji en el mercado exterior?
     a: No. La subasta de atún y el comercio mayorista se trasladaron al Mercado de Toyosu en octubre de 2018. El mercado exterior conserva sus puestos de comida y tiendas, pero no la subasta en sí.
@@ -34,12 +34,12 @@ Busca la zona techada del santuario Namiyoke Inari (Namiyoke Inari Shrine) como 
 
 El mercado está organizado en una especie de cuadrícula de puestos (que localmente se conoce como Jonai-gai), y entre las especialidades que vale la pena buscar están:
 
-- **Sashimi fresco y kaisen-don (cuencos de arroz con marisco)** — pequeños puestos venden brochetas individuales de atún, erizo de mar (uni) o vieira junto con cuencos completos; las porciones están pensadas para ir picando, no para una gran comida sentada.
-- **Tamagoyaki (tortilla enrollada japonesa)** — varios puestos se especializan únicamente en esto, a menudo servido en un palito para comerlo fácilmente mientras caminas.
-- **Unagi y anago (anguila) a la parrilla** — ahumados y asados al momento en el propio puesto.
+- **Sashimi fresco y kaisen-don (cuencos de arroz con marisco)**: pequeños puestos venden brochetas individuales de atún, erizo de mar (uni) o vieira junto con cuencos completos; las porciones están pensadas para ir picando, no para una gran comida sentada.
+- **Tamagoyaki (tortilla enrollada japonesa)**: varios puestos se especializan únicamente en esto, a menudo servido en un palito para comerlo fácilmente mientras caminas.
+- **Unagi y anago (anguila) a la parrilla**: ahumados y asados al momento en el propio puesto.
 - **Uni (erizo de mar)** servido directamente de la concha, y vieiras asadas al momento.
-- **Tiendas de dashi y bonito seco (katsuobushi)** — no se comen ahí mismo, pero merece la pena curiosear para llevarte un recuerdo; varias tiendas te dejan probar las virutas.
-- **Barras de sushi** — un puñado de locales de sushi con mesa de larga trayectoria dentro y alrededor del mercado ofrecen desayunos fijos; espera cola, sobre todo los fines de semana, y ten en cuenta que muchos solo aceptan efectivo.
+- **Tiendas de dashi y bonito seco (katsuobushi)**: no se comen ahí mismo, pero merece la pena curiosear para llevarte un recuerdo; varias tiendas te dejan probar las virutas.
+- **Barras de sushi**: un puñado de locales de sushi con mesa de larga trayectoria dentro y alrededor del mercado ofrecen desayunos fijos; espera cola, sobre todo los fines de semana, y ten en cuenta que muchos solo aceptan efectivo.
 
 Las porciones en los puestos son deliberadamente pequeñas y económicas, para que puedas probar cinco o seis cosas distintas en lugar de llenarte en un solo lugar. Comer mientras caminas es algo normal y esperado aquí, a diferencia de la mayor parte de Tokio.
 

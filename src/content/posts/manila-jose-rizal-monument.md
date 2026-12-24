@@ -1,10 +1,6 @@
 ---
 title: 'José Rizal Monument: Manila Travel Guide (4.6★)'
-description: >-
-  The José Rizal Monument sits at the Roxas Boulevard end of Rizal Park in
-  Ermita, Manila, and it's open 24 hours, though the changing of the guard and
-  best light happen in the early morning or around sunset. 4.6★ (3,252 reviews)
-  — what visitors say, hours, and tips.
+description: The José Rizal Monument sits at the Roxas Boulevard end of Rizal Park in Ermita, Manila, and it's open 24 hours, though the changing of the guard and best light happen in the early morning or around sunset. 4.6★ (3,252 reviews). What visitors say, hours, and tips.
 country: Philippines
 region: Manila
 category: attraction
@@ -68,13 +64,7 @@ place:
 tags:
   - manila
   - historic site
-quickAnswer: >-
-  The José Rizal Monument sits at the Roxas Boulevard end of Rizal Park in
-  Ermita, Manila, and it's open 24 hours, though the changing of the guard and
-  best light happen in the early morning or around sunset. It's a well-known
-  landmark, so weekends from 7am to 11pm draw the biggest crowds — aim for a
-  weekday morning instead. Budget 30-45 minutes for the monument itself, longer
-  if you explore the surrounding park.
+quickAnswer: The José Rizal Monument sits at the Roxas Boulevard end of Rizal Park in Ermita, Manila, and it's open 24 hours, though the changing of the guard and best light happen in the early morning or around sunset. It's a well-known landmark, so weekends from 7am to 11pm draw the biggest crowds. Aim for a weekday morning instead. Budget 30-45 minutes for the monument itself, longer if you explore the surrounding park.
 faq:
   - q: How much does it cost to visit the José Rizal Monument?
     a: >-

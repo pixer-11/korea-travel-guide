@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: quebec-city-chez-biceps-bbq
-srcHash: '08ec1252236e'
+srcHash: 'ce3c32dee725'
 title: 'Chez Biceps BBQ: dónde comer en Quebec (4.8★)'
 description: 'En el bulevar Henri-Bourassa, en la zona de Charlesbourg de Quebec, Chez Biceps BBQ sirve barbacoa casera en un comedor revestido de madera, con cervezas artesanales y una extensa carta de whiskies. 4.8★ (2,351 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En el bulevar Henri-Bourassa, en la zona de Charlesbourg de Quebec, Chez Biceps BBQ sirve platos de barbacoa casera en un acogedor comedor revestido de madera, acompañados de cervezas artesanales y una extensa carta de whiskies. Por ahora solo abre para cenar, de miércoles a sábado, de 5pm a 10pm. Como los sábados hay mucha gente durante todo el servicio de 5pm–10pm, conviene ir un miércoles o un jueves si es posible.

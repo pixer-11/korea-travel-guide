@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tigre-puerto-de-frutos
-srcHash: '4eed3d6eff88'
+srcHash: '8cb430bb5025'
 title: 'Puerto de Frutos: guía de viaje de Tigre (4.5★)'
 description: 'A orillas del Río Luján, en Sarmiento 160, el Puerto de Frutos de Tigre es un gran mercado de artesanías y artículos para el hogar situado a una hora al norte de Buenos Aires en el tren Mitre. 4.5★ (104,554 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: A orillas del Río Luján, en Sarmiento 160, el Puerto de Frutos de Tigre es un gran mercado de artesanías y artículos para el hogar situado a una hora al norte de Buenos Aires en el tren Mitre. Actualmente abre de 10am–6pm entre semana y de 10am–8pm los fines de semana. Lo ideal es acudir un día laborable entre las 10am y las 12pm, ya que los fines de semana, de 12pm a 8pm, se llena por completo.

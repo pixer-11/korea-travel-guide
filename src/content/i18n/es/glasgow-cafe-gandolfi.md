@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: glasgow-cafe-gandolfi
-srcHash: 'ff44299b8a39'
+srcHash: '7c12c7cd64c9'
 title: 'Cafe Gandolfi: guía de viaje de Glasgow (4.6★)'
 description: En el 64 de Albion Street, en la Merchant City de Glasgow, se encuentra Cafe Gandolfi, un bistró de larga fama. Con 4.6★ (1,785 reseñas), aquí encontrará la opinión de los visitantes, el horario y algunos consejos.
 quickAnswer: En el 64 de Albion Street, en plena Merchant City de Glasgow, se encuentra Cafe Gandolfi, un bistró de larga fama. De martes a sábado sirve desde el desayuno hasta la cena tardía. Los lunes y los domingos cierra a las 4pm. Si va en fin de semana, tenga en cuenta que la previsión no marca ninguna franja tranquila y que conviene evitar el tramo de 2pm a 10pm.

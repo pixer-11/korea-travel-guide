@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: new-york-american-museum-of-natural-history
-srcHash: 'a8decc474b27'
+srcHash: 'cb7ce20fe7c4'
 title: 'Museo Americano de Historia Natural: guía de viaje de Nueva York'
 description: 'El Museo Americano de Historia Natural está en Central Park West con la calle 79, frente al parque, y conviene visitarlo entre semana, cuando hay menos gente, o justo a la apertura si solo puedes ir en fin de semana. 4.6★ (26.855 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: El Museo Americano de Historia Natural está en Central Park West con la calle 79, frente al parque. Lo mejor es visitarlo entre semana, cuando está más tranquilo, o justo a la apertura si solo dispones de un fin de semana. Calcula al menos tres horas, o media jornada si quieres recorrer con calma el Rose Center for Earth and Space y las salas de dinosaurios. Las tardes de fin de semana, entre el mediodía y las 5 de la tarde, son el momento de más aglomeración y conviene evitarlas; en cambio, las mañanas de fin de semana, justo a la apertura a las 10 de la mañana, son mucho más tranquilas.

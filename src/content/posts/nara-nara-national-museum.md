@@ -1,10 +1,6 @@
 ---
 title: 'Nara National Museum: Travel Guide (4.4★)'
-description: >-
-  Visit the Nara National Museum for its Buddhist sculpture collection,
-  especially the atmospheric basement gallery of gilt-bronze and wooden Buddhas
-  in the Nara Buddhist Sculpture Hall. 4.4★ (5,688 reviews) — what visitors say,
-  hours, and tips.
+description: Visit the Nara National Museum for its Buddhist sculpture collection, especially the atmospheric basement gallery of gilt-bronze and wooden Buddhas in the Nara Buddhist Sculpture Hall. 4.4★ (5,688 reviews). What visitors say, hours, and tips.
 country: Japan
 region: Nara
 category: attraction
@@ -69,30 +65,15 @@ quickAnswer: >-
   (4pm–5pm) for the calmest visit.
 faq:
   - q: How do I get to the Nara National Museum?
-    a: >-
-      It's about a 5–10 minute walk from Kintetsu Nara Station through Nara
-      Park, or roughly 20 minutes on foot (or a short bus ride) from JR Nara
-      Station.
+    a: It's about a 5–10 minute walk from Kintetsu Nara Station through Nara Park, or roughly 20 minutes on foot (or a short bus ride) from JR Nara Station.
   - q: How long should I spend at the museum?
-    a: >-
-      Plan on 90 minutes to two hours for a proper visit, or about an hour if
-      you're focusing only on the Buddhist Sculpture Hall.
+    a: Plan on 90 minutes to two hours for a proper visit, or about an hour if you're focusing only on the Buddhist Sculpture Hall.
   - q: When is the quietest time to visit?
-    a: >-
-      Both weekdays and weekends are calmest between 4pm and 5pm, right before
-      closing. Try to avoid 11am–4pm on weekends, when the museum sees its
-      heaviest foot traffic.
+    a: Both weekdays and weekends are calmest between 4pm and 5pm, right before closing. Try to avoid 11am–4pm on weekends, when the museum sees its heaviest foot traffic.
   - q: Can I combine this with other Nara Park sights?
-    a: >-
-      Yes — Todai-ji's Great Buddha Hall and Kasuga Taisha are both roughly a
-      10-minute walk away, making a natural half- to full-day loop through the
-      park.
+    a: Yes, Todai-ji's Great Buddha Hall and Kasuga Taisha are both roughly a 10-minute walk away, making a natural half- to full-day loop through the park.
   - q: Are there special exhibitions worth planning around?
-    a: >-
-      The museum typically runs special loan exhibitions of Buddhist art in
-      spring and autumn; these can be crowded and may temporarily change which
-      permanent galleries are accessible, so check the museum's schedule before
-      visiting.
+    a: The museum typically runs special loan exhibitions of Buddhist art in spring and autumn; these can be crowded and may temporarily change which permanent galleries are accessible, so check the museum's schedule before visiting.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-21'

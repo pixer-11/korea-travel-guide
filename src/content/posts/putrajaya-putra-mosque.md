@@ -1,10 +1,6 @@
 ---
 title: 'Putra Mosque: Putrajaya Travel Guide (4.7★)'
-description: >-
-  Putra Mosque in Putrajaya's Precinct 1 is the pink-domed landmark that sits
-  right on the edge of Putrajaya Lake, and it's open to non-Muslim visitors most
-  days from 9am to 6pm (Fridays it only opens 3–6pm for visitors, since midday
-  is prayer time). 4.7★ (25,153 reviews) — what visitors say, hours, and tips.
+description: Putra Mosque in Putrajaya's Precinct 1 is the pink-domed landmark that sits right on the edge of Putrajaya Lake, and it's open to non-Muslim visitors most days from 9am to 6pm (Fridays it only opens 3–6pm for visitors, since midday is prayer time). 4.7★ (25,153 reviews). What visitors say, hours, and tips.
 country: Malaysia
 region: Putrajaya
 category: attraction

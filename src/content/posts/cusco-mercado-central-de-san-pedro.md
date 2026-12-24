@@ -1,9 +1,6 @@
 ---
 title: 'Mercado Central de San Pedro: Cusco Travel Guide (4.3★)'
-description: >-
-  Mercado Central de San Pedro is Cusco's main covered market, a 10-minute walk
-  southwest of the Plaza de Armas. 4.3★ (46,014 reviews) — what visitors say,
-  hours, and tips.
+description: Mercado Central de San Pedro is Cusco's main covered market, a 10-minute walk southwest of the Plaza de Armas. 4.3★ (46,014 reviews). What visitors say, hours, and tips.
 country: Peru
 region: Cusco
 category: hidden-gem

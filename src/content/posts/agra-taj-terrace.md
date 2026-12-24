@@ -1,9 +1,6 @@
 ---
 title: 'Taj Terrace: Where to Eat in Agra'
-description: >-
-  Taj Terrace is a rooftop restaurant at Hotel Taj Resorts, right by the Eastern
-  Gate of the Taj Mahal in Tajganj, Agra — go for the candlelit tables, live
-  music, and a straight-on view of the marble dome at sunset or after dark.
+description: Taj Terrace is a rooftop restaurant at Hotel Taj Resorts, right by the Eastern Gate of the Taj Mahal in Tajganj, Agra. Go for the candlelit tables, live music, and a straight-on view of the marble dome at sunset or after dark.
 country: India
 region: Agra
 category: restaurant
@@ -40,41 +37,18 @@ place:
 tags:
   - agra
   - local restaurant
-quickAnswer: >-
-  Taj Terrace is a rooftop restaurant at Hotel Taj Resorts, right by the Eastern
-  Gate of the Taj Mahal in Tajganj, Agra — go for the candlelit tables, live
-  music, and a straight-on view of the marble dome at sunset or after dark. It's
-  a fine-dining spot (rated 4.8 from over 1,150 reviews) that stays relatively
-  calm even though it sits steps from Agra's biggest monument, so book an
-  evening table and arrive before the post-sunset rush of Taj visitors filters
-  into Tajganj's restaurants.
+quickAnswer: Taj Terrace is a rooftop restaurant at Hotel Taj Resorts, right by the Eastern Gate of the Taj Mahal in Tajganj, Agra. Go for the candlelit tables, live music, and a straight-on view of the marble dome at sunset or after dark. It's a fine-dining spot (rated 4.8 from over 1,150 reviews) that stays relatively calm even though it sits steps from Agra's biggest monument, so book an evening table and arrive before the post-sunset rush of Taj visitors filters into Tajganj's restaurants.
 faq:
   - q: How do I get to Taj Terrace from the Taj Mahal?
-    a: >-
-      It's a short walk from the Eastern Gate of the Taj Mahal, near the
-      Shilpgram crafts village in Tajganj — most visitors walk over after their
-      monument visit or take a quick auto-rickshaw if coming from further in the
-      city.
+    a: It's a short walk from the Eastern Gate of the Taj Mahal, near the Shilpgram crafts village in Tajganj — most visitors walk over after their monument visit or take a quick auto-rickshaw if coming from further in the city.
   - q: Do I need a reservation?
-    a: >-
-      It's a fine-dining rooftop restaurant with live music, so booking ahead —
-      directly or through your hotel — is recommended, especially for sunset and
-      evening tables with a Taj Mahal view.
+    a: It's a fine-dining rooftop restaurant with live music, so booking ahead (directly or through your hotel) is recommended, especially for sunset and evening tables with a Taj Mahal view.
   - q: What kind of food does Taj Terrace serve?
-    a: >-
-      The menu is global rather than strictly regional Indian, mixing Indian
-      classics with continental dishes, served on a candlelit rooftop with live
-      acoustic music.
+    a: The menu is global rather than strictly regional Indian, mixing Indian classics with continental dishes, served on a candlelit rooftop with live acoustic music.
   - q: When is the best time to visit?
-    a: >-
-      Early evening around sunset for the light and view, or slightly later once
-      the Taj Mahal has closed for the day and the surrounding Tajganj lanes
-      have quieted down from the day-tripper crowd.
+    a: Early evening around sunset for the light and view, or slightly later once the Taj Mahal has closed for the day and the surrounding Tajganj lanes have quieted down from the day-tripper crowd.
   - q: Is Taj Terrace easy to combine with a Taj Mahal visit?
-    a: >-
-      Yes — its location right by the Eastern Gate makes it a natural stop for
-      dinner right after touring the Taj Mahal, without needing to travel
-      elsewhere in Agra.
+    a: Yes, its location right by the Eastern Gate makes it a natural stop for dinner right after touring the Taj Mahal, without needing to travel elsewhere in Agra.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-21'
@@ -101,7 +75,7 @@ The kitchen leans international rather than strictly Mughlai, so expect a menu t
 
 ## When to go
 
-Sunset is the obvious answer — arrive as the light goes gold over the sandstone walls of the Eastern Gate complex, and stay as the sky darkens and the monument's silhouette takes over. Because Tajganj empties out fast once the Taj Mahal itself closes to visitors in the late afternoon (it typically shuts around sunset, with exact times shifting seasonally; confirm before you go), a slightly later dinner reservation lets you dodge the crowd of day-trippers still finishing their monument visit and settling into nearby restaurants at once.
+Sunset is the obvious answer. Arrive as the light goes gold over the sandstone walls of the Eastern Gate complex, and stay as the sky darkens and the monument's silhouette takes over. Because Tajganj empties out fast once the Taj Mahal itself closes to visitors in the late afternoon (it typically shuts around sunset, with exact times shifting seasonally; confirm before you go), a slightly later dinner reservation lets you dodge the crowd of day-trippers still finishing their monument visit and settling into nearby restaurants at once.
 
 ## How to visit like a local
 

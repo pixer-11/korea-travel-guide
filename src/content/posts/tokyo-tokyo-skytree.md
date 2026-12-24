@@ -1,6 +1,6 @@
 ---
 title: "Tokyo Skytree: Travel Guide (4.4★)"
-description: "Tokyo Skytree in Sumida City is the 634-meter broadcasting tower with two observation decks, the Tembo Deck at 350m and the Tembo Galleria at 450m. 4.4★ (119,715 reviews) — what visitors say, hours, and tips."
+description: Tokyo Skytree in Sumida City is the 634-meter broadcasting tower with two observation decks, the Tembo Deck at 350m and the Tembo Galleria at 450m. 4.4★ (119,715 reviews). What visitors say, hours, and tips.
 country: "Japan"
 region: "Tokyo"
 category: "attraction"

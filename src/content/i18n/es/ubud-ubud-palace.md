@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: ubud-ubud-palace
-srcHash: '7542b5fc47c2'
+srcHash: '922c75b67a9f'
 title: 'Palacio de Ubud: Guía de Viaje (4,3★)'
 description: 'El Palacio de Ubud (Puri Saren Agung) se encuentra en plena Jalan Raya Ubud, en el cruce principal de la ciudad, y abre todos los días de 7:00 a 17:00 con entrada gratuita a los patios exteriores. 4,3★ (21.217 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: El Palacio de Ubud (Puri Saren Agung) se encuentra en plena Jalan Raya Ubud, en el cruce principal de la ciudad, y abre todos los días de 7:00 a 17:00 con entrada gratuita a los patios exteriores. Es uno de los lugares más visitados de Bali, así que conviene llegar justo a las 7:00 o después de las 16:00 para ver las portadas talladas sin que un grupo turístico aparezca en cada foto. Por la tarde se celebran en el patio espectáculos de danza balinesa con entrada, que suelen comenzar alrededor de las 16:00.

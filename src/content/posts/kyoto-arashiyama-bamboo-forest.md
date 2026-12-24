@@ -1,10 +1,6 @@
 ---
 title: 'Arashiyama Bamboo Forest: Kyoto Travel Guide'
-description: >-
-  The Arashiyama Bamboo Grove is a free, open-air path through towering bamboo
-  in western Kyoto's Ukyo Ward — arrive by 8am to beat crowds, spend 15-20
-  minutes walking the main path, then extend your visit to Tenryu-ji Temple and
-  the Togetsukyo Bridge nearby.
+description: The Arashiyama Bamboo Grove is a free, open-air path through towering bamboo in western Kyoto's Ukyo Ward. Arrive by 8am to beat crowds, spend 15-20 minutes walking the main path, then extend your visit to Tenryu-ji Temple and the Togetsukyo Bridge nearby.
 country: Japan
 region: Kyoto
 category: attraction
@@ -75,13 +71,7 @@ place:
 tags:
   - kyoto
   - Arashiyama Bamboo Grove
-quickAnswer: >-
-  The Arashiyama Bamboo Grove is a free, open-air path through towering bamboo
-  in western Kyoto's Ukyo Ward — arrive by 8am to beat crowds, spend 15-20
-  minutes walking the main path, then extend your visit to Tenryu-ji Temple and
-  the Togetsukyo Bridge nearby. It's most atmospheric at dawn or on a slightly
-  overcast day, and it pairs naturally with a morning in Arashiyama before the
-  area fills up with tour groups by mid-morning.
+quickAnswer: The Arashiyama Bamboo Grove is a free, open-air path through towering bamboo in western Kyoto's Ukyo Ward. Arrive by 8am to beat crowds, spend 15-20 minutes walking the main path, then extend your visit to Tenryu-ji Temple and the Togetsukyo Bridge nearby. It's most atmospheric at dawn or on a slightly overcast day, and it pairs naturally with a morning in Arashiyama before the area fills up with tour groups by mid-morning.
 faq:
   - q: Is there an entrance fee for the Bamboo Forest?
     a: >-

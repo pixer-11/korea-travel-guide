@@ -1,6 +1,6 @@
 ---
 title: "Auckland Art Gallery: Travel Guide (4.6★)"
-description: "Auckland Art Gallery (Toi o Tāmaki) sits on Kitchener Street in Auckland CBD, at the edge of Albert Park. 4.6★ (6,776 reviews) — what visitors say, hours, and tips."
+description: Auckland Art Gallery (Toi o Tāmaki) sits on Kitchener Street in Auckland CBD, at the edge of Albert Park. 4.6★ (6,776 reviews). What visitors say, hours, and tips.
 country: "New Zealand"
 region: "Auckland"
 category: "attraction"

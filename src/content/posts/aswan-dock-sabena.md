@@ -1,6 +1,6 @@
 ---
 title: "Dock Sabena: Aswan Travel Guide (4.4★)"
-description: "Dock Sabena is a small Nile marina in Abu al-Rish Qibli, on the east bank just south of central Aswan, and Google lists it as open 24 hours. 4.4★ (159 reviews) — what visitors say, hours, and tips."
+description: Dock Sabena is a small Nile marina in Abu al-Rish Qibli, on the east bank just south of central Aswan, and Google lists it as open 24 hours. 4.4★ (159 reviews). What visitors say, hours, and tips.
 country: "Egypt"
 region: "Aswan"
 category: "attraction"

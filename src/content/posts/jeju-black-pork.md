@@ -44,7 +44,7 @@ Two areas anchor the black pork scene:
 - **Jeju City's "Heuk-dwaeji Geori" (Black Pork Street)**, a cluster of specialty grill houses near Jungang Rotary and Gwandeokjeong, within walking distance of Jeju Mokgwana (the restored provincial government office) and the Dongmun Market area. This strip has operated for decades and remains the most concentrated place to compare restaurants.
 - **Seogwipo**, particularly around Seogwi-dong and near Jungmun Tourist Complex, where many grill houses cater to visitors staying near Jungmun Saekdal Beach, the Yakcheonsa Temple area, or Cheonjiyeon Waterfall. This side of the island suits travelers based in the south rather than trekking back to Jeju City.
 
-Since Jeju has no subway system, getting to either area means taxi, rental car, or Jeju's intercity bus network — Jeju City's black pork street is a short taxi ride from Jeju International Airport, roughly 10–15 minutes depending on traffic.
+Since Jeju has no subway system, getting to either area means taxi, rental car, or Jeju's intercity bus network. Jeju City's black pork street is a short taxi ride from Jeju International Airport, roughly 10–15 minutes depending on traffic.
 
 ## What to Order
 
@@ -56,11 +56,11 @@ Since Jeju has no subway system, getting to either area means taxi, rental car, 
 
 ## When to Go and How Long to Stay
 
-Dinner is the natural time — most black pork restaurants come alive from around 6–9pm, and grilling is inherently a slower, social meal, so budget 60–90 minutes minimum for a full course with sides. Lunch service exists but menus and portions are sometimes scaled down. Weekday evenings are easier for walk-ins; weekend dinner slots in the Jeju City black pork street can mean a wait, so arriving right at opening or making a reservation where possible is worth it in peak travel seasons (summer and around Korean holidays like Chuseok).
+Dinner is the natural time. Most black pork restaurants come alive from around 6–9pm, and grilling is inherently a slower, social meal, so budget 60–90 minutes minimum for a full course with sides. Lunch service exists but menus and portions are sometimes scaled down. Weekday evenings are easier for walk-ins; weekend dinner slots in the Jeju City black pork street can mean a wait, so arriving right at opening or making a reservation where possible is worth it in peak travel seasons (summer and around Korean holidays like Chuseok).
 
 ## Practical Tips
 
-- Look for a certification sticker or sign referencing "Jeju heuk-dwaeji" authentication — the island has a formal grading/certification system for genuine black pig meat, and reputable restaurants display this.
+- Look for a certification sticker or sign referencing "Jeju heuk-dwaeji" authentication. The island has a formal grading/certification system for genuine black pig meat, and reputable restaurants display this.
 - Portions are usually sold by weight (200g or 300g units) rather than fixed set menus, so ask your server for a recommended amount per person if unsure — two to three people typically order 600g–900g of meat total plus sides.
 - Side dishes (banchan) and the lettuce/perilla wraps are usually free and refillable; it's normal to ask for more.
 - If you don't have a car, pair a black pork meal in Jeju City with a walk through nearby Chilseong-ro shopping street or Dongmun Traditional Market before or after dinner.

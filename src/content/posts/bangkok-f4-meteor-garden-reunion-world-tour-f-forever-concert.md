@@ -11,7 +11,7 @@ gallery: []
 tags:
   - bangkok
   - event
-quickAnswer: F4 — Jerry Yan, Vanness Wu, and Vic Chou, the trio that made Meteor Garden a pan-Asian phenomenon in the early 2000s — were set for two nights at IMPACT Arena in Bangkok, August 1–2, 2026, with Mayday's Ashin as a special guest. It was the first stop of their reunion world tour, a draw for fans across Southeast Asia, Taiwan, and China. Exact showtimes, ticket tiers, and on-sale dates were never announced.
+quickAnswer: F4 (Jerry Yan, Vanness Wu, and Vic Chou, the trio that made Meteor Garden a pan-Asian phenomenon in the early 2000s) were set for two nights at IMPACT Arena in Bangkok, August 1–2, 2026, with Mayday's Ashin as a special guest. It was the first stop of their reunion world tour, a draw for fans across Southeast Asia, Taiwan, and China. Exact showtimes, ticket tiers, and on-sale dates were never announced.
 faq:
   - q: Where exactly is the concert held?
     a: IMPACT Arena, part of the IMPACT Muang Thong Thani complex north of central Bangkok. It does not sit directly on the BTS or MRT lines.

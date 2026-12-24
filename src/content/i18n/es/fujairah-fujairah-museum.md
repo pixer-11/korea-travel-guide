@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: fujairah-fujairah-museum
-srcHash: '1b9e73c833b7'
+srcHash: '168970580ff7'
 title: 'Museo de Fujairah: guía de viaje (4.4★)'
 description: 'Junto al Fuerte de Fujairah se encuentra el Museo de Fujairah, un pequeño museo del patrimonio muy bien organizado que abre todos los días de 9:00 a 17:00 y merece aproximadamente una hora de visita. 4.4★ (797 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: Muy cerca del Fuerte de Fujairah, el Museo de Fujairah es un pequeño museo del patrimonio, muy bien organizado, que abre a diario de 9:00 a 17:00. Basta con dedicarle aproximadamente una hora. Es una parada cómoda y tranquila en la que se descubre la historia del emirato anterior al petróleo a través de herramientas halladas en excavaciones, armas y testimonios de la antigua vida costera. Después puede seguir hacia la playa o hacia el fuerte, que queda justo al lado.

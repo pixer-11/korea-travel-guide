@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: nazca-plaza-de-armas-de-nasca
-srcHash: 'f89f0cfe727b'
+srcHash: 'e136c7c4ceac'
 title: 'Plaza de Armas de Nasca: guía de viaje de Nazca (4.3★)'
 description: La Plaza de Armas de Nasca es la plaza principal de la ciudad de Nazca y está en la zona de La Cultura. Tiene 4.3★ con 4,762 reseñas. Aquí encontrará la opinión de los visitantes, los horarios y algunos consejos.
 quickAnswer: La Plaza de Armas de Nasca es la plaza principal de la ciudad de Nazca y se encuentra en la zona de La Cultura. Es un espacio público y gratuito que nunca cierra. Por eso le servirá como punto de encuentro, como lugar de descanso entre una excursión y otra a las Líneas de Nazca y como destino del paseo vespertino. La hora más tranquila es de 7am a 8am, todos los días. Los fines de semana se llena de gente, así que conviene evitar las franjas de 10am–3pm y de 4pm–11pm.

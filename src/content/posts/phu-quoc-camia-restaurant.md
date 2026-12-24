@@ -54,31 +54,15 @@ quickAnswer: >-
   a table right by the water.
 faq:
   - q: How do I get to Camia Restaurant without a car?
-    a: >-
-      Book a Grab car or motorbike through the app from anywhere in Duong Dong
-      or Long Beach — it's about 15-20 minutes to Ong Lang. Arrange your return
-      ride before dinner, as availability thins out after dark on this quieter
-      stretch of coast.
+    a: Book a Grab car or motorbike through the app from anywhere in Duong Dong or Long Beach. It's about 15-20 minutes to Ong Lang. Arrange your return ride before dinner, as availability thins out after dark on this quieter stretch of coast.
   - q: What's the best time of day to visit?
-    a: >-
-      Aim for 5:30-6:30pm during the dry season (November to April) to catch
-      sunset over the water while you eat. It's a west-facing beach, so the
-      light is dramatic right through dinner.
+    a: Aim for 5:30-6:30pm during the dry season (November to April) to catch sunset over the water while you eat. It's a west-facing beach, so the light is dramatic right through dinner.
   - q: Is it expensive?
-    a: >-
-      Seafood is typically priced by weight and varies with the day's catch, so
-      ask for the per-kilo rate before ordering whole fish, crab, or lobster.
-      Vegetable and rice dishes are generally inexpensive by comparison.
+    a: Seafood is typically priced by weight and varies with the day's catch, so ask for the per-kilo rate before ordering whole fish, crab, or lobster. Vegetable and rice dishes are generally inexpensive by comparison.
   - q: Do I need a reservation?
-    a: >-
-      With a 4.8 rating and thousands of reviews, beachfront tables can fill up
-      on weekends and during peak season (Nov-Apr). Calling ahead or arriving
-      right at opening is a safe bet.
+    a: With a 4.8 rating and thousands of reviews, beachfront tables can fill up on weekends and during peak season (Nov-Apr). Calling ahead or arriving right at opening is a safe bet.
   - q: What's nearby if I want to make a night of it?
-    a: >-
-      Ong Lang Beach itself is worth a pre-dinner walk, and several small
-      resorts and bungalow stays line the same road, making it easy to combine
-      dinner with a sunset stroll without much travel.
+    a: Ong Lang Beach itself is worth a pre-dinner walk, and several small resorts and bungalow stays line the same road, making it easy to combine dinner with a sunset stroll without much travel.
 aiGenerated: true
 updatedDate: '2026-10-31'
 ---

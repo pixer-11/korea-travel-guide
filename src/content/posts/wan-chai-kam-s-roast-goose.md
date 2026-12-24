@@ -1,10 +1,6 @@
 ---
 title: 'Kam''s Roast Goose: Where to Eat in Wan Chai (4.1★)'
-description: >-
-  Kam's Roast Goose on Hennessy Road is the Wan Chai address for
-  Michelin-honored roast goose — the skin blistered and mahogany-dark, the meat
-  still juicy underneath. 4.1★ (6,459 reviews) — what visitors say, hours, and
-  tips.
+description: Kam's Roast Goose on Hennessy Road is the Wan Chai address for Michelin-honored roast goose — the skin blistered and mahogany-dark, the meat still juicy underneath. 4.1★ (6,459 reviews). What visitors say, hours, and tips.
 country: Hong Kong
 region: Wan Chai
 category: restaurant
@@ -59,28 +55,15 @@ quickAnswer: >-
   tables, and a queue that moves quicker than it looks.
 faq:
   - q: How do I get to Kam's Roast Goose?
-    a: >-
-      It's on Hennessy Road in Wan Chai, about a 5-minute walk from Wan Chai MTR
-      Station (Island Line), Exit A3. It's also walkable from Causeway Bay.
+    a: It's on Hennessy Road in Wan Chai, about a 5-minute walk from Wan Chai MTR Station (Island Line), Exit A3. It's also walkable from Causeway Bay.
   - q: What's the best thing to order?
-    a: >-
-      The roast goose is the signature dish, sold by portion (quarter, half, or
-      whole). For a solo meal, order the roast goose noodles or rice; the char
-      siu (BBQ pork) is also excellent.
+    a: The roast goose is the signature dish, sold by portion (quarter, half, or whole). For a solo meal, order the roast goose noodles or rice; the char siu (BBQ pork) is also excellent.
   - q: When is it quietest?
-    a: >-
-      On weekends, the calmest stretch runs from noon to 9pm rather than a sharp
-      lunch-only rush. On any day, arriving right at 11:30am opening or after
-      2:30pm tends to mean shorter waits.
+    a: On weekends, the calmest stretch runs from noon to 9pm rather than a sharp lunch-only rush. On any day, arriving right at 11:30am opening or after 2:30pm tends to mean shorter waits.
   - q: How much does it cost?
-    a: >-
-      It's mid-range for Hong Kong dining — not cheap street food, but far less
-      than a formal sit-down restaurant. A half goose portion with rice or
-      noodles comfortably feeds two.
+    a: It's mid-range for Hong Kong dining, not cheap street food, but far less than a formal sit-down restaurant. A half goose portion with rice or noodles comfortably feeds two.
   - q: Do I need a reservation?
-    a: >-
-      Kam's operates on a walk-in, queue-based system typical of Cantonese roast
-      shops. Turnover is fast, so even a visible line usually moves quickly.
+    a: Kam's operates on a walk-in, queue-based system typical of Cantonese roast shops. Turnover is fast, so even a visible line usually moves quickly.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-22'

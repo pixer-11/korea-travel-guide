@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: seattle-olympic-sculpture-park
-srcHash: '519227d93084'
+srcHash: '8f58d5f4eab5'
 title: 西雅图奥林匹克雕塑公园旅行指南（4.5★）
 description: 奥林匹克雕塑公园（Olympic Sculpture Park）位于西雅图贝尔敦（Belltown）街区，地址是2901 Western Ave。这座占地9英亩的露天园区隶属西雅图艺术博物馆，一路呈之字形延伸到艾略特湾岸边。公园评分4.5★（9,549条评价），本文汇总游客评价、开放时间和游览建议。
 quickAnswer: 奥林匹克雕塑公园（Olympic Sculpture Park）位于西雅图贝尔敦（Belltown）街区，地址是2901 Western Ave。这座占地9英亩的露天园区是西雅图艺术博物馆的户外分馆，园内步道呈之字形，一直通到艾略特湾（Elliott Bay）岸边。无论哪天，早上7点至9点游人都最少，是最佳游览时段。周末上午11点至晚上10点人最多，最好避开。游览一圈约需一小时；如果还想沿海岸继续往北走，就要多留些时间。

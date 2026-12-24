@@ -1,6 +1,6 @@
 ---
 title: "Marina El Gouna: Hurghada Travel Guide (4.7★)"
-description: "Marina El Gouna is the yacht harbour of El Gouna, the lagoon resort town on the Red Sea coast north of Hurghada, and the town's main place to eat, stroll and board boat trips. 4.7★ (1,544 reviews) — what visitors say, hours, and tips."
+description: Marina El Gouna is the yacht harbour of El Gouna, the lagoon resort town on the Red Sea coast north of Hurghada, and the town's main place to eat, stroll and board boat trips. 4.7★ (1,544 reviews). What visitors say, hours, and tips.
 country: "Egypt"
 region: "Hurghada"
 category: "attraction"

@@ -28,7 +28,7 @@ faq:
   - q: How much are tickets?
     a: Prices were never released. It was a single-night arena show, and the organisers' guidance was to buy only through official or verified sellers.
   - q: How do I get to Etihad Arena from Dubai or central Abu Dhabi?
-    a: By car or taxi/ride-hail — roughly 45–60 minutes from Dubai, 20–30 minutes from central Abu Dhabi. There's no metro link to Yas Island, so driving or ride-hailing is the practical option.
+    a: By car or taxi/ride-hail, roughly 45–60 minutes from Dubai, 20–30 minutes from central Abu Dhabi. There's no metro link to Yas Island, so driving or ride-hailing is the practical option.
   - q: What else can I do nearby before or after the show?
     a: Yas Island has Yas Mall, Ferrari World, Warner Bros. World, and Yas Marina's waterfront restaurants, all within a short drive of the arena and open through the evening.
 aiGenerated: true

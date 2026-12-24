@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: jordan-yaumatei-tin-hau-temple
-srcHash: 'b6e3c5ba5375'
+srcHash: '827a42a49df3'
 title: 'Templo de Tin Hau de Yaumatei: Guía de Viaje de Jordan (4.2★)'
-description: El Templo de Tin Hau de Yaumatei es un conjunto de cinco salas conectadas entre sí sobre una plaza elevada justo al lado de Temple Street, en Jordan, dedicado principalmente a la diosa del mar Tin Hau. 4.2★ (1,839 reseñas) — qué dicen los visitantes, horarios y consejos.
+description: El Templo de Tin Hau de Yaumatei es un conjunto de cinco salas conectadas entre sí sobre una plaza elevada justo al lado de Temple Street, en Jordan, dedicado principalmente a la diosa del mar Tin Hau. 4.2★ (1,839 reseñas). Qué dicen los visitantes, horarios y consejos.
 quickAnswer: El Templo de Tin Hau de Yaumatei es un conjunto de cinco salas conectadas entre sí sobre una plaza elevada justo al lado de Temple Street, en Jordan, dedicado principalmente a la diosa del mar Tin Hau. Abre de 8am a 5pm todos los días (desde las 9am los domingos), la entrada es gratuita y vale la pena dedicarle entre 20 y 30 minutos de camino al mercado nocturno de Temple Street. Ve por la mañana para disfrutar de las salas tranquilas iluminadas por incienso y de mejor luz para las fotos.
 faq:
   - q: ¿Cuánto tiempo debería dedicarle a la visita?
@@ -15,7 +15,7 @@ faq:
   - q: ¿Cómo llego en MTR?
     a: Toma la línea Tsuen Wan hasta la estación de Yau Ma Tei, usa la Salida C y camina hacia el norte unos cinco minutos. La estación de Jordan, en la misma línea, queda a una distancia similar caminando desde el sur.
   - q: ¿Puedo combinar esta visita con otros lugares cercanos?
-    a: Sí — se encuentra justo en la parte alta del mercado nocturno de Temple Street, cerca del Mercado de Jade (Jade Market) y de las antiguas tiendas de Shanghai Street, por lo que se integra naturalmente en una ruta a pie por Yau Ma Tei.
+    a: Sí, se encuentra justo en la parte alta del mercado nocturno de Temple Street, cerca del Mercado de Jade (Jade Market) y de las antiguas tiendas de Shanghai Street, por lo que se integra naturalmente en una ruta a pie por Yau Ma Tei.
 ---
 
 ## Por qué ir
@@ -28,7 +28,7 @@ Cinco salas del templo se alzan una junto a otra bajo techos curvos de tejas gri
 
 El templo se encuentra en el 56-58 de Temple Street, justo en la parte alta del mercado que lleva el mismo nombre.
 
-La parada de MTR más cercana es la estación de Yau Ma Tei, en la línea Tsuen Wan — toma la Salida C y camina hacia el norte unos cinco minutos. La estación de Jordan, en la misma línea, también sirve, apenas unos minutos más al sur.
+La parada de MTR más cercana es la estación de Yau Ma Tei, en la línea Tsuen Wan. Toma la Salida C y camina hacia el norte unos cinco minutos. La estación de Jordan, en la misma línea, también sirve, apenas unos minutos más al sur.
 
 Es probable que pases por el templo de forma natural si estás explorando las manzanas circundantes:
 - El mercado nocturno de Temple Street (los puestos se instalan desde última hora de la tarde)
@@ -41,7 +41,7 @@ El humo se eleva en espirales desde gruesas espirales de incienso que cuelgan de
 
 Fieles de edad avanzada se arrodillan ante altares bajos, agitando manojos de varillas de la fortuna en tazas de bambú antes de colocarlas a los pies de Tin Hau. El aire huele a sándalo y cera fundida.
 
-Afuera, bajo los antiguos banianos que bordean la plaza, todavía se instalan algunos adivinos con pequeñas mesas y toldos de tela — una tradición ligada a este lugar desde hace décadas. No es necesario que te detengas, pero vale la pena observar durante unos minutos.
+Afuera, bajo los antiguos banianos que bordean la plaza, todavía se instalan algunos adivinos con pequeñas mesas y toldos de tela. Una tradición ligada a este lugar desde hace décadas. No es necesario que te detengas, pero vale la pena observar durante unos minutos.
 
 ## Cuándo ir
 
@@ -55,9 +55,9 @@ Hacia última hora de la tarde, Temple Street empieza a montar sus puestos justo
 
 Este es un lugar de culto activo, no un museo, así que muévete y habla en voz baja dentro de las salas.
 
-- Vístete de forma modesta — una buena regla es cubrir hombros y rodillas.
+- Vístete de forma modesta: una buena regla es cubrir hombros y rodillas.
 - No apuntes la cámara directamente a personas mientras rezan; hazte a un lado para tomar fotos.
-- Si quieres encender incienso tú mismo, normalmente hay manojos pequeños disponibles cerca de la entrada a cambio de una donación modesta — sigue lo que hacen otros visitantes en lugar de improvisar el ritual.
+- Si quieres encender incienso tú mismo, normalmente hay manojos pequeños disponibles cerca de la entrada a cambio de una donación modesta. Sigue lo que hacen otros visitantes en lugar de improvisar el ritual.
 - Camina en el sentido de las agujas del reloj por las salas, la dirección habitual en los templos chinos.
 
 El error que comete la mayoría de los visitantes es tratarlo como una parada fotográfica de dos minutos entre los puestos del mercado. En vez de eso, tómate tu tiempo. Siéntate en los bancos de piedra bajo los banianos durante unos minutos y observa cómo la plaza funciona igual que lo ha hecho durante generaciones — fieles, adivinos y humo de incienso, todos siguiendo la misma rutina mucho después de que los puestos del mercado lleguen cada tarde.

@@ -1,6 +1,6 @@
 ---
 title: "Shaanxi History Museum: Xi'an Travel Guide (4.3★)"
-description: "The Shaanxi History Museum sits on Xiaozhai East Road in Xi'an's Yanta District, a short walk north of the Big Wild Goose Pagoda. 4.3★ (611 reviews) — what visitors say, hours, and tips."
+description: The Shaanxi History Museum sits on Xiaozhai East Road in Xi'an's Yanta District, a short walk north of the Big Wild Goose Pagoda. 4.3★ (611 reviews). What visitors say, hours, and tips.
 country: "China"
 region: "Xi'an"
 category: "attraction"

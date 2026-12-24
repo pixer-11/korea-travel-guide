@@ -1,10 +1,6 @@
 ---
 title: 'Love Park: Lima Travel Guide (4.5★)'
-description: >-
-  Love Park (Parque del Amor) is a free clifftop park on the Malecón Cisneros in
-  Miraflores, Lima, known for Víctor Delfín's giant kissing sculpture and
-  Gaudí-style mosaic benches above the Pacific. 4.5★ (30,925 reviews) — what
-  visitors say, hours, and tips.
+description: Love Park (Parque del Amor) is a free clifftop park on the Malecón Cisneros in Miraflores, Lima, known for Víctor Delfín's giant kissing sculpture and Gaudí-style mosaic benches above the Pacific. 4.5★ (30,925 reviews). What visitors say, hours, and tips.
 country: Peru
 region: Lima
 category: attraction

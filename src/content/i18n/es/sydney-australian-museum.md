@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: sydney-australian-museum
-srcHash: '415ae26a2c9e'
+srcHash: '988b3f86178f'
 title: 'Australian Museum: guía de viaje de Sídney (4.6★)'
 description: 'En el 1 William St, en Darlinghurst, junto al extremo oriental de Hyde Park y en pleno centro de Sídney, se encuentra el Australian Museum, que abre todos los días de 10am a 5pm. Tiene una valoración de 4.6★ (13,825 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En el 1 William St, en Darlinghurst, junto al extremo oriental de Hyde Park y en pleno centro de Sídney, se encuentra el Australian Museum, que abre todos los días de 10am a 5pm. Entre semana hay poca gente durante toda la jornada, de 10am a 5pm. Los fines de semana, en cambio, conviene evitar la franja de 12pm a 4pm, cuando las aglomeraciones son mayores. Para recorrer la Long Gallery, los dinosaurios y los minerales, reserve entre dos y tres horas.

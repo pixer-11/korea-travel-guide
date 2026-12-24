@@ -1,9 +1,6 @@
 ---
 title: 'Dutch Square (Red Square) Melaka: Malacca Travel Guide'
-description: >-
-  Dutch Square (Red Square) Melaka sits in Banda Hilir, at the edge of the
-  Melaka River opposite Jonker Street, and it is open to walk through 24 hours a
-  day. 4.4★ (4,411 reviews) — what visitors say, hours, and tips.
+description: Dutch Square (Red Square) Melaka sits in Banda Hilir, at the edge of the Melaka River opposite Jonker Street, and it is open to walk through 24 hours a day. 4.4★ (4,411 reviews). What visitors say, hours, and tips.
 country: Malaysia
 region: Malacca
 category: hidden-gem

@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: arequipa-basilica-cathedral-of-arequipa
-srcHash: 'ac75a477f5ea'
+srcHash: '840d1685e027'
 title: 阿雷基帕圣殿主教座堂旅行指南（4.7★）
 description: 阿雷基帕圣殿主教座堂位于阿雷基帕老城区，整座教堂占满了武器广场的北侧。评分4.7★（2,035条评价），这里汇总了游客评价、开放时间和参观建议。
 quickAnswer: 阿雷基帕圣殿主教座堂（Basilica Cathedral of Arequipa）坐落在阿雷基帕老城区，武器广场（Plaza de Armas）的整个北侧都被它占满。教堂目前的开放时间为上午7:00–10:00和下午5:00–6:00，建议在这两个时段内安排参观。博物馆和屋顶导览另有时间安排，出发前请先到入口处确认。

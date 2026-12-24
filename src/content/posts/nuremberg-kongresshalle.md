@@ -1,11 +1,6 @@
 ---
 title: 'Kongresshalle: Nuremberg Travel Guide (4.4★)'
-description: >-
-  The Kongresshalle in Nuremberg's southeastern Rally Grounds, on Bayernstraße
-  beside the Dutzendteich lake, is the largest surviving Nazi-era building in
-  Germany: a roofless, unfinished granite horseshoe that the Documentation
-  Center now uses to explain how the regime staged its power. 4.4★ (6,877
-  reviews) — what visitors say, hours, and tips.
+description: 'The Kongresshalle in Nuremberg''s southeastern Rally Grounds, on Bayernstraße beside the Dutzendteich lake, is the largest surviving Nazi-era building in Germany: a roofless, unfinished granite horseshoe that the Documentation Center now uses to explain how the regime staged its power. 4.4★ (6,877 reviews). What visitors say, hours, and tips.'
 country: Germany
 region: Nuremberg
 category: attraction

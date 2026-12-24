@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: medan-rahmat-international-wildlife-museum-gallery
-srcHash: 'b73b2f419dd4'
+srcHash: '858b8290e2d8'
 title: '라흐맛 국제 야생동물 박물관 & 갤러리: 메단 여행 가이드'
 description: 라흐맛 국제 야생동물 박물관 & 갤러리는 메단 바루 페티사 훌루의 Jl. S. Parman에 있으며, 메단 중심가에서 차로 금방입니다. 평점 4.6★(리뷰 3,052개)인 이곳의 방문객 후기와 운영 시간, 관람 팁을 정리했습니다.
 quickAnswer: 라흐맛 국제 야생동물 박물관 & 갤러리(Rahmat International Wildlife Museum & Gallery)는 메단 바루(Medan Baru) 페티사 훌루(Petisah Hulu)의 Jl. S. Parman에 있으며, 메단 중심가에서 차로 금방입니다. 박제 동물을 서식지 디오라마로 꾸며 대규모로 전시하는 곳이며, 카페와 기념품점도 갖추고 있습니다. 현재 운영 시간은 오전 9시–오후 5시입니다. 주말에는 보통 오전 10시–오후 1시에 가장 붐비므로 오전 9시에서 10시 사이에 도착하시기 바랍니다.

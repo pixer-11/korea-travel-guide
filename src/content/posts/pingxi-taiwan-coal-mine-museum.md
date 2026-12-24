@@ -1,9 +1,6 @@
 ---
 title: 'Taiwan Coal Mine Museum: Pingxi Travel Guide (4.3★)'
-description: >-
-  The Taiwan Coal Mine Museum in Pingxi sits above Xinping Creek in Xinliao
-  Village, a short uphill walk or shuttle ride from Jingtong Old Street. 4.3★
-  (1,518 reviews) — what visitors say, hours, and tips.
+description: The Taiwan Coal Mine Museum in Pingxi sits above Xinping Creek in Xinliao Village, a short uphill walk or shuttle ride from Jingtong Old Street. 4.3★ (1,518 reviews). What visitors say, hours, and tips.
 country: Taiwan
 region: Pingxi
 category: attraction

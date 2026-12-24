@@ -1,6 +1,6 @@
 ---
 title: Hakusi in Seoul
-description: 'Hakusi in Seoul, South Korea — a new/trending spot: what it is, where it is, and how to visit.'
+description: Hakusi is a Japanese-influenced fine-dining restaurant in Cheongdam-dong, Seoul, recently reopened in a striking new space designed to look like a living still-life painting.
 country: South Korea
 region: Seoul
 category: restaurant
@@ -17,10 +17,10 @@ gallery: []
 tags:
   - seoul
   - new & trending
-quickAnswer: Hakusi is a Japanese-influenced fine-dining restaurant in Cheongdam-dong, Seoul, recently reopened in a striking new space designed to look like a living still-life painting. It earned fresh Michelin recognition for 2026 for dishes such as unagi paired with sansho and basil. Reservations are essential and should be made well ahead — confirm current hours, seating policy, and pricing directly with the restaurant before you go.
+quickAnswer: Hakusi is a Japanese-influenced fine-dining restaurant in Cheongdam-dong, Seoul, recently reopened in a striking new space designed to look like a living still-life painting. It earned fresh Michelin recognition for 2026 for dishes such as unagi paired with sansho and basil. Reservations are essential and should be made well ahead. Confirm current hours, seating policy, and pricing directly with the restaurant before you go.
 faq:
   - q: Do I need a reservation for Hakusi?
-    a: Yes — as a Michelin-recognized tasting-menu restaurant, Hakusi should be treated as reservation-only. Book as far ahead as the restaurant's system allows and reconfirm shortly before your visit.
+    a: Yes, as a Michelin-recognized tasting-menu restaurant, Hakusi should be treated as reservation-only. Book as far ahead as the restaurant's system allows and reconfirm shortly before your visit.
   - q: How do I get to Hakusi in Cheongdam-dong?
     a: The closest subway stop is Cheongdam Station on Line 7; Apgujeong Rodeo Station on the Bundang Line is another walkable option. Taxis and ride-hailing apps are convenient if you're coming from elsewhere in Seoul.
   - q: What kind of food does Hakusi serve?

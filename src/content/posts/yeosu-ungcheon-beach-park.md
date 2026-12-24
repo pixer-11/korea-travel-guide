@@ -1,10 +1,6 @@
 ---
 title: 'Ungcheon Beach Park: Yeosu Travel Guide (4.4★)'
-description: >-
-  Ungcheon Beach Park in Yeosu's Sijeon-dong neighborhood is a long, open
-  waterfront strip best visited in the early morning, when it's calmest between
-  7am and 8am on both weekdays and weekends. 4.4★ (2,094 reviews) — what
-  visitors say, hours, and tips.
+description: Ungcheon Beach Park in Yeosu's Sijeon-dong neighborhood is a long, open waterfront strip best visited in the early morning, when it's calmest between 7am and 8am on both weekdays and weekends. 4.4★ (2,094 reviews). What visitors say, hours, and tips.
 country: South Korea
 region: Yeosu
 category: attraction

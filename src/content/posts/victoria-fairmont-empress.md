@@ -1,6 +1,6 @@
 ---
 title: "Fairmont Empress: Victoria Travel Guide (4.6★)"
-description: "The Fairmont Empress stands at 721 Government St in downtown Victoria, facing the Inner Harbour, and you don't need to be a guest to walk its public lobby, take afternoon tea or photograph the château facade. 4.6★ (6,828 reviews) — what visitors say, hours, and tips."
+description: The Fairmont Empress stands at 721 Government St in downtown Victoria, facing the Inner Harbour, and you don't need to be a guest to walk its public lobby, take afternoon tea or photograph the château facade. 4.6★ (6,828 reviews). What visitors say, hours, and tips.
 country: "Canada"
 region: "Victoria"
 category: "attraction"

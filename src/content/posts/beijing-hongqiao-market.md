@@ -1,6 +1,6 @@
 ---
 title: "Hongqiao Market: Beijing Travel Guide (4.1★)"
-description: "Hongqiao Market is a multi-storey indoor market in Dongcheng, Beijing, directly across Tiantan Donglu from the east gate of the Temple of Heaven, and it is best known for pearls. 4.1★ (722 reviews) — what visitors say, hours, and tips."
+description: Hongqiao Market is a multi-storey indoor market in Dongcheng, Beijing, directly across Tiantan Donglu from the east gate of the Temple of Heaven, and it is best known for pearls. 4.1★ (722 reviews). What visitors say, hours, and tips.
 country: "China"
 region: "Beijing"
 category: "hidden-gem"

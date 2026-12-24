@@ -1,6 +1,6 @@
 ---
 title: 'TATEL: Where to Eat in Marbella'
-description: 'TATEL Marbella in Marbella, Spain — a new/trending spot: what it is, where it is, and how to visit.'
+description: TATEL Marbella is the celebrity-backed Spanish restaurant now occupying the former Villa Tiberio estate on the Golden Mile, the road linking Marbella town to Puerto Banús.
 country: Spain
 region: Marbella
 category: restaurant

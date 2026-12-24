@@ -1,9 +1,6 @@
 ---
 title: 'Melaka Botanical Garden: Malacca Travel Guide (4.4★)'
-description: >-
-  Melaka Botanical Garden in Ayer Keroh is a sprawling green space for jogging,
-  cycling, picnicking and spotting long-tailed macaques, open 24 hours daily.
-  4.4★ (2,575 reviews) — what visitors say, hours, and tips.
+description: Melaka Botanical Garden in Ayer Keroh is a sprawling green space for jogging, cycling, picnicking and spotting long-tailed macaques, open 24 hours daily. 4.4★ (2,575 reviews). What visitors say, hours, and tips.
 country: Malaysia
 region: Malacca
 category: attraction

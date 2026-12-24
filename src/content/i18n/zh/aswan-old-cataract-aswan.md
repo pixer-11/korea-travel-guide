@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: aswan-old-cataract-aswan
-srcHash: 'c8f569f91bfd'
+srcHash: '96f7641a3180'
 title: 阿斯旺老瀑布酒店（Old Cataract）旅行指南（4.9★）
 description: 阿斯旺老瀑布酒店是一座维多利亚式宫殿酒店，位于滨河大道南端的Abtal Al Tahrir街，从露台隔着尼罗河就能望见象岛。评分4.9★（9,951条评价），本文汇总游客评价、开放时间和实用贴士。
 quickAnswer: 阿斯旺老瀑布酒店（Old Cataract）是一座维多利亚式宫殿酒店，坐落在滨河大道（Corniche）南端的Abtal Al Tahrir街。从酒店露台望出去，尼罗河对岸就是象岛。无论订房还是订露台座位，都要尽早预约。最好傍晚前往，可以看夕阳沉到西岸沙丘后面。

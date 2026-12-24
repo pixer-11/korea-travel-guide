@@ -1,6 +1,6 @@
 ---
 title: "Uplistsikhe: Gori Travel Guide (4.7★)"
-description: "Uplistsikhe is a rock-cut cave town above the Mtkvari River, roughly 10–15 km east of Gori, Georgia, and one of the country's best-known archaeological sites. 4.7★ (12,415 reviews) — what visitors say, hours, and tips."
+description: Uplistsikhe is a rock-cut cave town above the Mtkvari River, roughly 10–15 km east of Gori, Georgia, and one of the country's best-known archaeological sites. 4.7★ (12,415 reviews). What visitors say, hours, and tips.
 country: "Georgia"
 region: "Gori"
 category: "attraction"

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: wellington-old-st-paul-s
-srcHash: '97030195515a'
+srcHash: '0a64f1c7e825'
 title: 'Old St Paul''s: guía de viaje de Wellington (4.7★)'
 description: 'En el número 34 de Mulgrave Street, en el barrio de Pipitea (Wellington), se alza Old St Paul''s, una iglesia neogótica de madera de la década de 1860, a pocos pasos del Parlamento y de la estación de ferrocarril. Valoración de 4.7★ (834 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: Old St Paul's es una iglesia neogótica de madera levantada en la década de 1860. Se encuentra en el 34 de Mulgrave Street, en el barrio de Pipitea (Wellington), a poca distancia a pie del Parlamento y de la estación de ferrocarril de Wellington (Wellington Railway Station). Actualmente abre de 10am–4pm y, los fines de semana, la franja más tranquila va de las 10am a la 1pm. Calcule entre 30 y 60 minutos de visita, algo más si se suma a una visita guiada.

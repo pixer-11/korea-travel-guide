@@ -1,9 +1,6 @@
 ---
 title: 'Cheng Hoon Teng Temple: Malacca Travel Guide (4.5★)'
-description: >-
-  Cheng Hoon Teng Temple, on Jalan Tokong in Malacca's old town, is Malaysia's
-  oldest functioning Chinese temple, open daily 7am–6:30pm. 4.5★ (2,892 reviews)
-  — what visitors say, hours, and tips.
+description: Cheng Hoon Teng Temple, on Jalan Tokong in Malacca's old town, is Malaysia's oldest functioning Chinese temple, open daily 7am–6:30pm. 4.5★ (2,892 reviews). What visitors say, hours, and tips.
 country: Malaysia
 region: Malacca
 category: attraction

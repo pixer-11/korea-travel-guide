@@ -1,9 +1,9 @@
 ---
 lang: zh
 slug: los-angeles-sushisamba
-srcHash: '993be59bc022'
+srcHash: '1a8118bdbd6d'
 title: SushiSamba：洛杉矶旅行指南
-description: 美国洛杉矶新晋热门餐厅SushiSamba：这是一家什么样的店，开在哪里，怎样去吃。
+description: 2026年3月，SushiSamba在西好莱坞（West Hollywood）开出了洛杉矶分店。
 quickAnswer: 2026年3月，SushiSamba在西好莱坞（West Hollywood）开出了洛杉矶分店。餐厅占据一整栋多层屋顶空间，主打日本、秘鲁、巴西三国融合菜，一开业就成了日落大道上最新的订位必争之地。招牌菜Kari Kari辣味金枪鱼和黑松露Toro鱼腩tiradito值得专程去尝。这是全城今年话题度最高的新店之一，一定要尽早订位。营业时间和可预订时段请出发前直接向餐厅确认。
 faq:
   - q: SushiSamba洛杉矶店具体在哪里？

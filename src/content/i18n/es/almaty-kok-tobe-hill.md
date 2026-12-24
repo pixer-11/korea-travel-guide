@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: almaty-kok-tobe-hill
-srcHash: '15f5014b2d99'
+srcHash: 'c028dda4500c'
 title: 'Colina de Kok-Tobe: guía de viaje de Almaty (4,6★)'
 description: A unos 1100 metros sobre el nivel del mar, la colina de Kok-Tobe es el gran mirador de Almaty. Se sube en teleférico desde la avenida Dostyk, junto al Palacio de la República. Con una valoración de 4,6★ (18.337 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y consejos prácticos.
 quickAnswer: La colina de Kok-Tobe, a unos 1100 metros sobre el nivel del mar, es el gran mirador de Almaty. Se accede en teleférico desde la avenida Dostyk, junto al Palacio de la República. Para evitar las colas, conviene ir entre semana de 10 a. m. a 2 p. m., o bien de 10 a. m. a 1 p. m. si es fin de semana. Los sábados y domingos, la franja de 4 p. m. a 10 p. m. es cuando más gente se concentra en la cima, así que es mejor no ir a esas horas.

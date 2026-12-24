@@ -42,40 +42,18 @@ place:
 tags:
   - tokyo
   - new & trending
-quickAnswer: >-
-  Lenox House is a handmade-pasta Italian restaurant near Sangubashi Station in
-  Yoyogi, opened by the crew behind cult burger spot The Great Burger. It's
-  known for regional Italian cooking built around seasonal Japanese produce,
-  served in a vintage-meets-modern dining room. Reserve ahead if you can, and
-  confirm current hours before heading over — this is a newer, trending opening
-  and details can shift.
+quickAnswer: Lenox House is a handmade-pasta Italian restaurant near Sangubashi Station in Yoyogi, opened by the crew behind cult burger spot The Great Burger. It's known for regional Italian cooking built around seasonal Japanese produce, served in a vintage-meets-modern dining room. Reserve ahead if you can, and confirm current hours before heading over. This is a newer, trending opening and details can shift.
 faq:
   - q: How do I get to Lenox House?
-    a: >-
-      Take the Odakyu Odawara Line to Sangubashi Station — it's a short one- or
-      two-stop ride from Shinjuku — then walk a few minutes into Yoyogi; confirm
-      the exact walking route from the station before you go.
+    a: Take the Odakyu Odawara Line to Sangubashi Station (it's a short one- or two-stop ride from Shinjuku), then walk a few minutes into Yoyogi; confirm the exact walking route from the station before you go.
   - q: Do I need a reservation?
-    a: >-
-      It's strongly recommended. As a trending opening from the team behind The
-      Great Burger, tables can fill quickly, especially on weekend evenings, so
-      check for a booking option online or by phone ahead of time.
+    a: It's strongly recommended. As a trending opening from the team behind The Great Burger, tables can fill quickly, especially on weekend evenings, so check for a booking option online or by phone ahead of time.
   - q: What kind of food does it serve?
-    a: >-
-      Handmade pasta and regional Italian dishes made with seasonal Japanese
-      ingredients. Specific dishes rotate with the season and weren't published
-      at the time of writing, so check current offerings directly with the
-      restaurant.
+    a: Handmade pasta and regional Italian dishes made with seasonal Japanese ingredients. Specific dishes rotate with the season and weren't published at the time of writing, so check current offerings directly with the restaurant.
   - q: What are the hours and prices?
-    a: >-
-      Not confirmed for this guide — as a recently opened, trending spot, hours
-      and pricing may still be settling or subject to change, so verify directly
-      with the restaurant or its official channels before visiting.
+    a: Not confirmed for this guide — as a recently opened, trending spot, hours and pricing may still be settling or subject to change, so verify directly with the restaurant or its official channels before visiting.
   - q: What else can I see nearby?
-    a: >-
-      Sangubashi Station is close to the northern entrance of Yoyogi Park and
-      near National Yoyogi Stadium, making it easy to pair a park walk or event
-      with dinner at Lenox House.
+    a: Sangubashi Station is close to the northern entrance of Yoyogi Park and near National Yoyogi Stadium, making it easy to pair a park walk or event with dinner at Lenox House.
 aiGenerated: true
 draft: true
 updatedDate: '2026-11-18'

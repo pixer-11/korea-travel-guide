@@ -57,28 +57,15 @@ quickAnswer: >-
   is required for entry to the DMZ zone.
 faq:
   - q: Can I visit the Third Tunnel on my own without a tour?
-    a: >-
-      No. It sits inside the Civilian Control Zone near the DMZ, so access is
-      restricted to registered tour operators or official shuttle/train programs
-      — independent entry isn't permitted.
+    a: No. It sits inside the Civilian Control Zone near the DMZ, so access is restricted to registered tour operators or official shuttle/train programs. Independent entry isn't permitted.
   - q: Do I need my passport?
-    a: >-
-      Yes, a passport (not just a copy) is required at security checkpoints;
-      entry is refused without it.
+    a: Yes, a passport (not just a copy) is required at security checkpoints; entry is refused without it.
   - q: How long should I budget for the visit?
-    a: >-
-      About 1.5–2 hours for the tunnel itself, but most people join a half- or
-      full-day DMZ tour (6–8 hours) that also covers Dora Observatory and
-      Dorasan Station.
+    a: About 1.5–2 hours for the tunnel itself, but most people join a half- or full-day DMZ tour (6–8 hours) that also covers Dora Observatory and Dorasan Station.
   - q: Is the tunnel walk physically demanding?
-    a: >-
-      It involves a steep monorail or a long sloped walkway down and back up,
-      plus a low-ceilinged underground walk — hard hats are mandatory and
-      helpful, as head bumps are common.
+    a: It involves a steep monorail or a long sloped walkway down and back up, plus a low-ceilinged underground walk. Hard hats are mandatory and helpful, as head bumps are common.
   - q: Can I take photos inside the tunnel?
-    a: >-
-      No, photography underground is prohibited; cameras and phones can
-      generally be used at the visitor center and outdoor viewpoints instead.
+    a: No, photography underground is prohibited; cameras and phones can generally be used at the visitor center and outdoor viewpoints instead.
 aiGenerated: true
 draft: false
 country: South Korea

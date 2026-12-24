@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: los-angeles-el-pueblo-de-los-angeles-historical-monument
-srcHash: 'f5bc199695c4'
+srcHash: '7442cac6bd94'
 title: 'Monumento Histórico El Pueblo de Los Ángeles: Guía de viaje de Los Ángeles'
-description: El Monumento Histórico El Pueblo de Los Ángeles es el lugar de nacimiento de la ciudad, con sus 44 acres anclados por los puestos de mercado de la calle Olvera (Olvera Street), a solo unos pasos de Union Station en el centro de Los Ángeles. 4.5★ (1,536 reseñas) — lo que dicen los visitantes, horarios y consejos.
+description: El Monumento Histórico El Pueblo de Los Ángeles es el lugar de nacimiento de la ciudad, con sus 44 acres anclados por los puestos de mercado de la calle Olvera (Olvera Street), a solo unos pasos de Union Station en el centro de Los Ángeles. 4.5★ (1,536 reseñas). Lo que dicen los visitantes, horarios y consejos.
 quickAnswer: El Monumento Histórico El Pueblo de Los Ángeles es el lugar de nacimiento de la ciudad, con sus 44 acres anclados por los puestos de mercado de la calle Olvera (Olvera Street), a solo unos pasos de Union Station en el centro de Los Ángeles. Está abierto todos los días de 8am a 10pm y es gratuito recorrerlo. Ve un día de semana entre las 8am y las 9am para disfrutar de los caminos de ladrillo casi vacíos, y evita las multitudes de mediodía a noche los fines de semana.
 faq:
   - q: ¿Cuáles son los horarios de apertura?
@@ -34,11 +34,11 @@ Si vas en auto, prepárate para buscar estacionamiento en el centro; hay varios 
 
 Empieza en la Old Plaza misma, un claro circular de ladrillo con sombra gracias a un enorme árbol Moreton Bay fig plantado en la década de 1870. Desde ahí, todo lo demás se despliega alrededor.
 
-- **Calle Olvera (Olvera Street)** — un mercado angosto y colorido lleno de puestos que venden artículos de cuero, cerámica pintada a mano y churros
-- **Avila Adobe** — la casa más antigua que sobrevive en Los Ángeles, construida en 1818, hoy un pequeño museo gratuito que se recorre en diez minutos
-- **Plaza Firehouse No. 1** — un cuartel de bomberos de 1884 con equipo de época en exhibición
-- **Museo Chino-Americano (Chinese American Museum)** — ubicado en el último edificio que queda del Chinatown original de Los Ángeles
-- **Iglesia de la Plaza (La Placita)** — una parroquia católica activa que data de 1861 y todavía celebra misa diaria
+- **Calle Olvera (Olvera Street)**: un mercado angosto y colorido lleno de puestos que venden artículos de cuero, cerámica pintada a mano y churros
+- **Avila Adobe**: la casa más antigua que sobrevive en Los Ángeles, construida en 1818, hoy un pequeño museo gratuito que se recorre en diez minutos
+- **Plaza Firehouse No. 1**: un cuartel de bomberos de 1884 con equipo de época en exhibición
+- **Museo Chino-Americano (Chinese American Museum)**: ubicado en el último edificio que queda del Chinatown original de Los Ángeles
+- **Iglesia de la Plaza (La Placita)**: una parroquia católica activa que data de 1861 y todavía celebra misa diaria
 
 Reserva entre 90 minutos y dos horas para ver la plaza, recorrer la calle Olvera y visitar dos o tres de los pequeños museos.
 

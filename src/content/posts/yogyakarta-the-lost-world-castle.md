@@ -63,41 +63,18 @@ place:
 tags:
   - yogyakarta
   - hidden gem
-quickAnswer: >-
-  The Lost World Castle is a medieval-fort-styled viewpoint and geology visitor
-  center on the slopes of Mount Merapi in Cangkringan, Sleman, about 25-30km
-  north of central Yogyakarta. Go early (before 9am) or late afternoon for
-  cooler weather, clearer volcano views, and thinner crowds — it's a very
-  popular stop, especially on weekends and holidays, so expect lots of visitors
-  year-round. Budget 1.5–2 hours, and pair it with the nearby Merapi lava tour
-  jeep circuit or Kaliadem/Bunker Kaliadem since you're already on the volcano's
-  flank.
+quickAnswer: The Lost World Castle is a medieval-fort-styled viewpoint and geology visitor center on the slopes of Mount Merapi in Cangkringan, Sleman, about 25-30km north of central Yogyakarta. Go early (before 9am) or late afternoon for cooler weather, clearer volcano views, and thinner crowds. It's a very popular stop, especially on weekends and holidays, so expect lots of visitors year-round. Budget 1.5–2 hours, and pair it with the nearby Merapi lava tour jeep circuit or Kaliadem/Bunker Kaliadem since you're already on the volcano's flank.
 faq:
   - q: How do I get to The Lost World Castle from Yogyakarta city?
-    a: >-
-      It's about 25-30km north in Cangkringan, Sleman — roughly 45-60 minutes by
-      car, motorbike, or ride-hailing app. Many visitors join a Merapi jeep tour
-      package that includes transport and combines it with other volcano-slope
-      stops.
+    a: It's about 25-30km north in Cangkringan, Sleman, roughly 45-60 minutes by car, motorbike, or ride-hailing app. Many visitors join a Merapi jeep tour package that includes transport and combines it with other volcano-slope stops.
   - q: How much time should I plan for a visit?
-    a: >-
-      1.5 to 2 hours is typically enough to walk the fort terraces, photo spots,
-      and geology exhibits without rushing.
+    a: 1.5 to 2 hours is typically enough to walk the fort terraces, photo spots, and geology exhibits without rushing.
   - q: What's the best time of day to visit for volcano views?
-    a: >-
-      Early morning, shortly after opening, offers the clearest views of
-      Merapi's summit before clouds build up, especially during dry season
-      (April–October).
-  - q: 'Is it crowded, and how can I avoid the busiest times?'
-    a: >-
-      Yes, it's a very popular attraction with over 22,000 reviews. Weekday
-      mornings are far calmer than weekends and Indonesian public holidays, when
-      domestic tour groups fill the site.
+    a: Early morning, shortly after opening, offers the clearest views of Merapi's summit before clouds build up, especially during dry season (April–October).
+  - q: Is it crowded, and how can I avoid the busiest times?
+    a: Yes, it's a very popular attraction with over 22,000 reviews. Weekday mornings are far calmer than weekends and Indonesian public holidays, when domestic tour groups fill the site.
   - q: What else can I see nearby?
-    a: >-
-      It pairs well with the Merapi Volcano Jeep Tour, the Kaliadem bunker, and
-      Museum Sisa Hartaku, all on the same volcanic slope and easy to combine
-      into one half-day trip.
+    a: It pairs well with the Merapi Volcano Jeep Tour, the Kaliadem bunker, and Museum Sisa Hartaku, all on the same volcanic slope and easy to combine into one half-day trip.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-18'

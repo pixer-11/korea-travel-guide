@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: brisbane-the-commissariat-store-museum
-srcHash: '026e585db122'
+srcHash: 'b3779ab7f60a'
 title: 布里斯班军需仓库博物馆旅行指南（4.5★）
 description: 军需仓库博物馆位于布里斯班市中心115 William St，馆舍是一座1829年由囚犯建成的石砌仓库。评分4.5★（166条评价），本文汇总游客评价、开放时间与参观贴士。
 quickAnswer: 军需仓库博物馆（The Commissariat Store Museum）位于布里斯班市中心115 William St，馆舍是一座1829年由囚犯亲手砌成的石头仓库。博物馆共三层，讲述布里斯班的流放地岁月与殖民历史，仅在周二至周五上午10点至下午4点开放。建议挑个工作日，留出一小时参观，之后再去北码头（North Quay）一带沿河散散步。

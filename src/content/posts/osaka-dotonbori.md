@@ -48,28 +48,15 @@ quickAnswer: >-
   than sitting for one meal, and expect crowds year-round.
 faq:
   - q: What's the nearest station to Dotonbori?
-    a: >-
-      Namba Station (Midosuji, Yotsubashi, Sennichimae subway lines, plus
-      Nankai/Kintetsu) is closest — use exit 14 or 25 and walk about 5 minutes
-      north to the canal.
+    a: Namba Station (Midosuji, Yotsubashi, Sennichimae subway lines, plus Nankai/Kintetsu) is closest. Use exit 14 or 25 and walk about 5 minutes north to the canal.
   - q: How much time should I budget?
-    a: >-
-      Plan on 2–3 hours to walk the strip and graze at multiple stalls; it's
-      designed for sampling several dishes rather than one long sit-down meal.
+    a: Plan on 2–3 hours to walk the strip and graze at multiple stalls; it's designed for sampling several dishes rather than one long sit-down meal.
   - q: What food is Dotonbori known for?
-    a: >-
-      Takoyaki, okonomiyaki/modanyaki, kushikatsu, and Osaka-style ramen are the
-      signature dishes; the giant mechanical crab and Glico Running Man signs
-      mark well-known spots.
+    a: Takoyaki, okonomiyaki/modanyaki, kushikatsu, and Osaka-style ramen are the signature dishes; the giant mechanical crab and Glico Running Man signs mark well-known spots.
   - q: Is Dotonbori expensive?
-    a: >-
-      Street food like takoyaki and skewers is inexpensive (a few hundred yen
-      per item), making it easy to eat well on a modest budget; sit-down
-      restaurants cost more but rarely reach high-end pricing.
+    a: Street food like takoyaki and skewers is inexpensive (a few hundred yen per item), making it easy to eat well on a modest budget; sit-down restaurants cost more but rarely reach high-end pricing.
   - q: When is the best time to visit for photos without heavy crowds?
-    a: >-
-      Arrive around 4:30–5pm as the billboards light up but before the peak
-      dinner crowd, or visit on a weekday for a comparatively calmer walk.
+    a: Arrive around 4:30–5pm as the billboards light up but before the peak dinner crowd, or visit on a weekday for a comparatively calmer walk.
 aiGenerated: true
 updatedDate: '2026-10-16'
 ---

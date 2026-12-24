@@ -1,6 +1,6 @@
 ---
 title: "Lost in the Lanes: Where to Eat in Brighton (4.6★)"
-description: "Lost in the Lanes is a minimalist, mid-range café on Nile Street in Brighton's Lanes, serving wholesome breakfasts, lunches and take-outs from 9am every day. 4.6★ (1,342 reviews) — what visitors say, hours, and tips."
+description: Lost in the Lanes is a minimalist, mid-range café on Nile Street in Brighton's Lanes, serving wholesome breakfasts, lunches and take-outs from 9am every day. 4.6★ (1,342 reviews). What visitors say, hours, and tips.
 country: "United Kingdom"
 region: "Brighton"
 category: "restaurant"

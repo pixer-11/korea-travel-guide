@@ -1,9 +1,6 @@
 ---
 title: 'At The Top, Burj Khalifa: Downtown Dubai Travel Guide (4.2★)'
-description: >-
-  At The Top, Burj Khalifa is open daily from 10am to 8pm, with entry to Level
-  124 and 125 (and Level 148 on premium tickets). 4.2★ (6,062 reviews) — what
-  visitors say, hours, and tips.
+description: At The Top, Burj Khalifa is open daily from 10am to 8pm, with entry to Level 124 and 125 (and Level 148 on premium tickets). 4.2★ (6,062 reviews). What visitors say, hours, and tips.
 country: United Arab Emirates
 region: Downtown Dubai
 category: attraction
@@ -47,38 +44,18 @@ place:
 tags:
   - downtown dubai
   - top attraction
-quickAnswer: >-
-  At The Top, Burj Khalifa is open daily from 10am to 8pm, with entry to Level
-  124 and 125 (and Level 148 on premium tickets). Book a timed slot online in
-  advance — sunset slots sell out fastest — and aim for the first entry window
-  or a weekday mid-afternoon slot to skip the worst crowds. Give yourself 60-90
-  minutes for the whole visit, including the lift ride and gift shop exit.
+quickAnswer: At The Top, Burj Khalifa is open daily from 10am to 8pm, with entry to Level 124 and 125 (and Level 148 on premium tickets). Book a timed slot online in advance (sunset slots sell out fastest) and aim for the first entry window or a weekday mid-afternoon slot to skip the worst crowds. Give yourself 60-90 minutes for the whole visit, including the lift ride and gift shop exit.
 faq:
-  - q: 'What are the opening hours for At The Top, Burj Khalifa?'
-    a: >-
-      It's open daily from 10:00 AM to 8:00 PM, with the last entry typically an
-      hour or so before closing — confirm your exact slot when booking.
+  - q: What are the opening hours for At The Top, Burj Khalifa?
+    a: It's open daily from 10:00 AM to 8:00 PM, with the last entry typically an hour or so before closing. Confirm your exact slot when booking.
   - q: How much does it cost and how do I book?
-    a: >-
-      Prices vary by time slot (standard hours are cheaper than sunset) and by
-      level — Level 124/125 versus the premium Level 148 add-on. Book online in
-      advance through the official Burj Khalifa/Emaar site rather than at the
-      counter.
+    a: Prices vary by time slot (standard hours are cheaper than sunset) and by level — Level 124/125 versus the premium Level 148 add-on. Book online in advance through the official Burj Khalifa/Emaar site rather than at the counter.
   - q: When is the best time to visit to avoid crowds?
-    a: >-
-      Weekday mornings shortly after the 10am opening or a mid-afternoon slot
-      tend to be calmest. Sunset slots are the most popular and sell out first,
-      especially on weekends.
+    a: Weekday mornings shortly after the 10am opening or a mid-afternoon slot tend to be calmest. Sunset slots are the most popular and sell out first, especially on weekends.
   - q: How long should I plan for the visit?
-    a: >-
-      Budget 60-90 minutes total, including security screening, the walk from
-      Dubai Mall, the multimedia intro corridor, and time on the observation
-      decks.
+    a: Budget 60-90 minutes total, including security screening, the walk from Dubai Mall, the multimedia intro corridor, and time on the observation decks.
   - q: How do I get there by metro?
-    a: >-
-      Take the Dubai Metro Red Line to Burj Khalifa/Dubai Mall Station, then
-      follow the covered walkway into Dubai Mall (about 10 minutes) toward the
-      Burj Khalifa entrance on the lower ground floor.
+    a: Take the Dubai Metro Red Line to Burj Khalifa/Dubai Mall Station, then follow the covered walkway into Dubai Mall (about 10 minutes) toward the Burj Khalifa entrance on the lower ground floor.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-02'

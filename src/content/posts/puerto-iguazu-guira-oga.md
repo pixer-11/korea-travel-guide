@@ -1,9 +1,6 @@
 ---
 title: 'Güirá Oga: Puerto Iguazu Travel Guide (4.6★)'
-description: >-
-  Güirá Oga is a wildlife rescue refuge on Ruta Nacional 12 in Puerto Iguazú,
-  between the town and the Iguazú Falls national park. 4.6★ (15,874 reviews) —
-  what visitors say, hours, and tips.
+description: Güirá Oga is a wildlife rescue refuge on Ruta Nacional 12 in Puerto Iguazú, between the town and the Iguazú Falls national park. 4.6★ (15,874 reviews). What visitors say, hours, and tips.
 country: Argentina
 region: Puerto Iguazu
 category: hidden-gem

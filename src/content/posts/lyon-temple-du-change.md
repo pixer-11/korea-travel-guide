@@ -1,10 +1,6 @@
 ---
 title: 'Temple du Change: Lyon Travel Guide (4.7★)'
-description: >-
-  Temple du Change is a former 18th-century stock exchange turned Protestant
-  church in the heart of Vieux Lyon, open only Saturday afternoons (3–6pm) and
-  Sunday mornings (10am–12:30pm). 4.7★ (436 reviews) — what visitors say, hours,
-  and tips.
+description: Temple du Change is a former 18th-century stock exchange turned Protestant church in the heart of Vieux Lyon, open only Saturday afternoons (3–6pm) and Sunday mornings (10am–12:30pm). 4.7★ (436 reviews). What visitors say, hours, and tips.
 country: France
 region: Lyon
 category: attraction
@@ -39,36 +35,18 @@ place:
 tags:
   - lyon
   - historic site
-quickAnswer: >-
-  Temple du Change is a former 18th-century stock exchange turned Protestant
-  church in the heart of Vieux Lyon, open only Saturday afternoons (3–6pm) and
-  Sunday mornings (10am–12:30pm). Its neoclassical facade and galleried,
-  light-filled interior reward the short detour — and because so few visitors
-  time it right, you'll often have the place nearly to yourself. Budget 15–20
-  minutes, and pair it with a wander through Place du Change and the surrounding
-  Renaissance lanes.
+quickAnswer: Temple du Change is a former 18th-century stock exchange turned Protestant church in the heart of Vieux Lyon, open only Saturday afternoons (3–6pm) and Sunday mornings (10am–12:30pm). Its neoclassical facade and galleried, light-filled interior reward the short detour, and because so few visitors time it right, you'll often have the place nearly to yourself. Budget 15–20 minutes, and pair it with a wander through Place du Change and the surrounding Renaissance lanes.
 faq:
   - q: What are the opening hours for Temple du Change?
-    a: >-
-      It's open only Saturday 3:00–6:00 PM and Sunday 10:00 AM–12:30 PM. It's
-      closed Monday through Friday, so plan your visit around the weekend.
+    a: It's open only Saturday 3:00–6:00 PM and Sunday 10:00 AM–12:30 PM. It's closed Monday through Friday, so plan your visit around the weekend.
   - q: Is there an entry fee?
-    a: >-
-      There's typically no admission charge since it functions as an active
-      Protestant church, though a small donation is welcome if a box is out.
+    a: There's typically no admission charge since it functions as an active Protestant church, though a small donation is welcome if a box is out.
   - q: How do I get to Temple du Change?
-    a: >-
-      Take Metro Line D to Vieux Lyon station, then walk about five minutes
-      through the old town's narrow streets to Place du Change.
+    a: Take Metro Line D to Vieux Lyon station, then walk about five minutes through the old town's narrow streets to Place du Change.
   - q: How long should I spend there?
-    a: >-
-      Most visitors spend 15 to 20 minutes taking in the interior and reading
-      the historical panels — it's a small, focused stop.
+    a: Most visitors spend 15 to 20 minutes taking in the interior and reading the historical panels. It's a small, focused stop.
   - q: Is it crowded?
-    a: >-
-      No — it stays under the radar even with its narrow opening hours, so
-      you'll usually have a peaceful visit compared to nearby Vieux Lyon
-      landmarks.
+    a: No, it stays under the radar even with its narrow opening hours, so you'll usually have a peaceful visit compared to nearby Vieux Lyon landmarks.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-15'

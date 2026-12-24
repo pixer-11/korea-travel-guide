@@ -1,9 +1,6 @@
 ---
 title: 'Fairmont Le Château Frontenac: Quebec City Travel Guide'
-description: >-
-  Fairmont Le Château Frontenac stands on the cliff edge of Upper Town in Old
-  Quebec, at 1 Rue des Carrières beside Place d'Armes and Dufferin Terrace. 4.7★
-  (27,751 reviews) — what visitors say, hours, and tips.
+description: Fairmont Le Château Frontenac stands on the cliff edge of Upper Town in Old Quebec, at 1 Rue des Carrières beside Place d'Armes and Dufferin Terrace. 4.7★ (27,751 reviews). What visitors say, hours, and tips.
 country: Canada
 region: Quebec City
 category: attraction

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: strasbourg-parc-de-l-orangerie
-srcHash: '27e71c989611'
+srcHash: 'a63860f09803'
 title: 'Parc de l''Orangerie: Guía de viaje de Estrasburgo (4,6★)'
 description: 'El Parc de l''Orangerie es el parque urbano más grandioso de Estrasburgo, situado en el extremo noreste del barrio europeo, cerca del Parlamento Europeo. 4,6★ (19.899 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: El Parc de l'Orangerie es el parque urbano más grandioso de Estrasburgo, situado en el extremo noreste del barrio europeo, cerca del Parlamento Europeo. Abre todos los días de 7:00 a 20:00, y el momento más tranquilo es de 7:00 a 11:00 tanto entre semana como los fines de semana, antes de la avalancha del fin de semana entre las 13:00 y las 19:00. Vale la pena venir por las cigüeñas, el lago de botes y el trazado del siglo XVII; conviene reservar entre 90 minutos y medio día para la visita.

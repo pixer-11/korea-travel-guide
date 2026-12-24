@@ -1,9 +1,6 @@
 ---
 title: 'Marktplatz: Leipzig Travel Guide (4.6★)'
-description: >-
-  Marktplatz Leipzig is the city's main square in the Altstadt, framed by the
-  Renaissance Old Town Hall and sitting directly above Leipzig Markt S-Bahn
-  station. 4.6★ (22,872 reviews) — what visitors say, hours, and tips.
+description: Marktplatz Leipzig is the city's main square in the Altstadt, framed by the Renaissance Old Town Hall and sitting directly above Leipzig Markt S-Bahn station. 4.6★ (22,872 reviews). What visitors say, hours, and tips.
 country: Germany
 region: Leipzig
 category: attraction

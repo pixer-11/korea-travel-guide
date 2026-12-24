@@ -16,7 +16,7 @@ heroImage:
 tags:
   - paris
   - new & trending
-quickAnswer: Kubaba is a splashy new Levantine restaurant from Dalia Group's Benjamin Cohen and Julien Casbas, occupying a 360-square-metre former butcher's shop near Place du Marché Saint-Honoré in the 1st arrondissement. Go for the leopard-carpet, khaïma-tent theatrics and dishes like malka bread with cardamom-pistachio butter and tanjia-style veal, but book ahead — this is one of Paris's loudest 2026 openings and tables are scarce. Confirm current hours and reservation policy directly with the restaurant before visiting.
+quickAnswer: Kubaba is a splashy new Levantine restaurant from Dalia Group's Benjamin Cohen and Julien Casbas, occupying a 360-square-metre former butcher's shop near Place du Marché Saint-Honoré in the 1st arrondissement. Go for the leopard-carpet, khaïma-tent theatrics and dishes like malka bread with cardamom-pistachio butter and tanjia-style veal, but book ahead. This is one of Paris's loudest 2026 openings and tables are scarce. Confirm current hours and reservation policy directly with the restaurant before visiting.
 faq:
   - q: Where exactly is Kubaba located?
     a: It's in the 1st arrondissement of Paris, near Place du Marché Saint-Honoré, occupying a former butcher's shop across three floors.
@@ -55,4 +55,4 @@ New Parisian openings from established groups like Dalia typically book up fast 
 
 ## Nearby & tips
 
-Pair a visit with a stroll through Place du Marché Saint-Honoré itself, a good spot for coffee or an aperitif before or after your meal. The Louvre's Richelieu wing entrance and the Tuileries gardens are both within a 10–15 minute walk, making Kubaba a logical dinner landing point after a museum day. Given the leopard-and-tent decor's popularity on social media, expect the space to be busiest — and loudest — on weekend evenings; if you're after conversation over spectacle, aim for an earlier seating.
+Pair a visit with a stroll through Place du Marché Saint-Honoré itself, a good spot for coffee or an aperitif before or after your meal. The Louvre's Richelieu wing entrance and the Tuileries gardens are both within a 10–15 minute walk, making Kubaba a logical dinner landing point after a museum day. Given the leopard-and-tent decor's popularity on social media, expect the space to be busiest (and loudest) on weekend evenings; if you're after conversation over spectacle, aim for an earlier seating.

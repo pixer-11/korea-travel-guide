@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bukit-timah-former-ford-factory
-srcHash: 'c086a9dd25b9'
+srcHash: '0ec6ebd28944'
 title: 'Former Ford Factory: guía de viaje de Bukit Timah (4,5★)'
 description: 'El Former Ford Factory, en Bukit Timah, es el edificio art déco donde los británicos rindieron Singapur a Japón el 15 de febrero de 1942, hoy convertido en un museo compacto gestionado por el Archivo Nacional. 4,5★ (1.494 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: El Former Ford Factory, en Bukit Timah, es el edificio art déco donde los británicos rindieron Singapur a Japón el 15 de febrero de 1942, hoy convertido en un museo compacto gestionado por el Archivo Nacional. Abre de martes a domingo, de 9:00 a 17:30, y cierra los lunes; conviene reservar entre 45 y 60 minutos para la visita. Pasa bastante desapercibido frente a la afluencia de la vecina reserva natural de Bukit Timah, así que las mañanas entre semana están casi vacías.

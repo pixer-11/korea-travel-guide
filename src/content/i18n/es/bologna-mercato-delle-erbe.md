@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bologna-mercato-delle-erbe
-srcHash: 'a55c78bd0ff2'
+srcHash: '4ed294d2ebca'
 title: 'Mercato delle Erbe: Guía de viaje de Bolonia (4,3★)'
 description: 'El Mercato delle Erbe es el mercado cubierto de Bolonia, situado en Via Ugo Bassi 25, a pocos minutos a pie al oeste de la Piazza Maggiore, con puestos de fruta y verdura, embutidos y quesos, además de sitios donde comer. 4,3★ (14.492 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: El Mercato delle Erbe es el mercado cubierto de Bolonia, situado en Via Ugo Bassi 25, a pocos minutos a pie al oeste de la Piazza Maggiore, con puestos de fruta y verdura, embutidos y quesos, además de sitios donde comer. Abre de lunes a sábado de 7:00 a 19:30 y cierra los domingos. Conviene ir entre las 7:00 y las 9:00 para encontrar los pasillos más tranquilos, y evitar el sábado de 11:00 a 19:00, que es cuando hay más gente.

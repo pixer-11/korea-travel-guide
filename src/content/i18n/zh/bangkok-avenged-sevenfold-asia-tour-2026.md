@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: bangkok-avenged-sevenfold-asia-tour-2026
-srcHash: '358c9296b23e'
+srcHash: '3ee153ad97ca'
 title: 七级炼狱2026亚洲巡演：曼谷站日期、门票与场馆
 description: 七级炼狱（Avenged Sevenfold）2026亚洲巡演曼谷站：2026年10月6日至7日，地点为暖武里的Thunder Dome。这是乐队时隔十一年再次来泰国演出。
 quickAnswer: 七级炼狱（Avenged Sevenfold）2026亚洲巡演曼谷站的日程为2026年10月6日至7日，共演两晚，地点在暖武里的Thunder Dome。这是乐队十一年来第一次在泰国开唱。门票通过官方渠道发售，此外也可以通过经认证的转售平台和票务交换平台购买。Thunder Dome位于蒙通他尼（Muang Thong Thani）综合区内，从市中心驱车前往约需30-45分钟。

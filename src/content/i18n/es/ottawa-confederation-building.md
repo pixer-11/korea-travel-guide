@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: ottawa-confederation-building
-srcHash: '55057408995e'
+srcHash: '2f1eb87cfbdd'
 title: 'Edificio de la Confederación: guía de viaje de Ottawa (4.7★)'
 description: En el 229 Wellington Street, en pleno centro de Ottawa, se alza el Edificio de la Confederación, que marca el extremo occidental del recinto parlamentario. Con una valoración de 4.7★ (356 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y consejos prácticos.
 quickAnswer: En el 229 Wellington Street, en pleno centro de Ottawa, se alza el Edificio de la Confederación (Confederation Building), que marca el extremo occidental del recinto parlamentario. Este bloque de oficinas para los diputados se construyó entre 1927 y 1931 en estilo Château. Se contempla desde la calle a cualquier hora, y bastan 15–20 minutos para verlo, salvo que lo incluya en un paseo por la calle Wellington.

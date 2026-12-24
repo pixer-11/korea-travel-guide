@@ -1,6 +1,6 @@
 ---
 title: 'SEVA Dining: Where to Eat in Manila'
-description: 'SEVA Dining in Manila, Philippines — a new/trending spot: what it is, where it is, and how to visit.'
+description: SEVA Dining is a Michelin-Selected "New American" restaurant in Manila, tucked into a speakeasy-style room with global fusion plates like Spicy Vodka Rigatoni with Burrata and Octopus with Chermoula and Longganisa.
 country: Philippines
 region: Manila
 category: restaurant
@@ -14,13 +14,13 @@ faq:
   - q: Where exactly is SEVA Dining located?
     a: It's in Manila, Philippines. Because it's a newer, buzzy opening, confirm the precise address and entrance details when you book, as speakeasy-style venues often have a discreet, easy-to-miss door.
   - q: Do I need a reservation?
-    a: Yes — strongly recommended. With Michelin Selected recognition and growing buzz, this small, intimate room fills up fast, so book ahead rather than planning a walk-in visit.
+    a: Yes, strongly recommended. With Michelin Selected recognition and growing buzz, this small, intimate room fills up fast, so book ahead rather than planning a walk-in visit.
   - q: What should I order?
     a: Two standout dishes to try are the Spicy Vodka Rigatoni with Burrata and the Octopus with Chermoula and Longganisa, both signature examples of the kitchen's global fusion style.
   - q: What's the best time to visit?
     a: A weeknight dinner is your best bet for both availability and a calmer atmosphere, since intimate, speakeasy-format rooms tend to book out fastest on weekends.
   - q: Is SEVA Dining expensive?
-    a: Expect mid-range to pricier pricing in line with a Michelin-Selected tasting-style menu, though exact prices aren't published here — confirm current pricing when you reserve.
+    a: Expect mid-range to pricier pricing in line with a Michelin-Selected tasting-style menu, though exact prices aren't published here. Confirm current pricing when you reserve.
 aiGenerated: true
 draft: true
 ---

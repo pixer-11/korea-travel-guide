@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: fussen-restaurant-madame-plusch
-srcHash: 'c83b6090ad66'
+srcHash: '334c11697172'
 title: Madame Plüsch 餐厅：菲森老城美食推荐（4.6★）
 description: Madame Plüsch 餐厅是一家传统德国菜馆，坐落在菲森老城的 Drehergasse 48，招牌是施佩茨勒面、烟熏香肠和酸菜拼成的分享大拼盘。评分 4.6★（1,362 条评价），食客口碑、营业时间和用餐建议都在这里。
 quickAnswer: Madame Plüsch 餐厅是菲森老城里一家传统德国菜馆，地址在 Drehergasse 48，最出名的是施佩茨勒面、烟熏香肠和酸菜拼成的分享大拼盘。每周四至周一营业，午市中午12点至下午4点，晚市下午5点至晚上11点；每周二、周三店休。晚餐最好提前订位。去城堡游玩的那天，要么赶在下午4点前到店，要么等到下午5点以后再来。

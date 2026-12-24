@@ -1,6 +1,6 @@
 ---
 title: "Rideau Canal: Ottawa Travel Guide (4.7★)"
-description: "The Rideau Canal runs through downtown Ottawa from the Ottawa Locks below Parliament Hill south to Dows Lake, and the best time to go depends on what you want. 4.7★ (778 reviews) — what visitors say, hours, and tips."
+description: The Rideau Canal runs through downtown Ottawa from the Ottawa Locks below Parliament Hill south to Dows Lake, and the best time to go depends on what you want. 4.7★ (778 reviews). What visitors say, hours, and tips.
 country: "Canada"
 region: "Ottawa"
 category: "attraction"

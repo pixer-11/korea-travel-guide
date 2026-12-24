@@ -78,28 +78,15 @@ quickAnswer: >-
   across the water and to beat afternoon tour-bus crowds.
 faq:
   - q: How do I get to Olle Course 1-1?
-    a: >-
-      Take a ferry from Seongsan Port on Jeju's northeast coast to Udo island
-      (about 15 minutes); the Olle 1-1 trail loops the island itself. Seongsan
-      Port is roughly 40–50 minutes from Jeju City by car or bus.
+    a: Take a ferry from Seongsan Port on Jeju's northeast coast to Udo island (about 15 minutes); the Olle 1-1 trail loops the island itself. Seongsan Port is roughly 40–50 minutes from Jeju City by car or bus.
   - q: How long does the trail take?
-    a: >-
-      The full loop is about 11.5km. Walking it takes 4–5 hours with stops; most
-      visitors instead rent a bicycle or electric scooter on Udo and complete it
-      in 2–3 hours.
+    a: The full loop is about 11.5km. Walking it takes 4–5 hours with stops; most visitors instead rent a bicycle or electric scooter on Udo and complete it in 2–3 hours.
   - q: What's the best time of day and year to go?
-    a: >-
-      Aim for an early ferry (before 10am) to avoid midday tour crowds. Late
-      spring and autumn offer the most comfortable temperatures and clearest
-      views.
+    a: Aim for an early ferry (before 10am) to avoid midday tour crowds. Late spring and autumn offer the most comfortable temperatures and clearest views.
   - q: Do I need to bring my own bike or car?
-    a: >-
-      No — most visitors leave cars on the mainland and rent bicycles, electric
-      scooters, or small carts near Udo's ferry terminal.
+    a: No, most visitors leave cars on the mainland and rent bicycles, electric scooters, or small carts near Udo's ferry terminal.
   - q: What else is nearby worth combining with this trip?
-    a: >-
-      Seongsan Ilchulbong, the tuff-cone volcanic peak visible from Udo, is a
-      short drive from the ferry port and pairs well as a same-day add-on.
+    a: Seongsan Ilchulbong, the tuff-cone volcanic peak visible from Udo, is a short drive from the ferry port and pairs well as a same-day add-on.
 aiGenerated: true
 draft: true
 updatedDate: '2026-12-08'

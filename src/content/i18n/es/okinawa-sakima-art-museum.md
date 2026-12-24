@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: okinawa-sakima-art-museum
-srcHash: 'dce976f8f964'
+srcHash: '5b8d266efb47'
 title: 'Museo de Arte Sakima: guía de viaje de Okinawa (4.4★)'
 description: 'En Uehara (Ginowan), en el centro de Okinawa, el pequeño Museo de Arte Sakima es de titularidad privada y ocupa unos terrenos devueltos del borde de la Estación Aérea del Cuerpo de Marines de Estados Unidos en Futenma. 4.4★ (344 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En Uehara (Ginowan), en el centro de Okinawa, se encuentra el Museo de Arte Sakima, un pequeño museo privado levantado sobre terrenos devueltos del borde de la Estación Aérea del Cuerpo de Marines de Estados Unidos en Futenma. Allí se conserva el enorme mural sobre la Batalla de Okinawa pintado por el matrimonio Maruki. Conviene reservar entre 1 y 1,5 horas para la visita. Tenga en cuenta que actualmente cierra los martes y que el resto de los días abre de 9:30am a 5pm.

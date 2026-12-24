@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hamburg-fischmarkt
-srcHash: '982c91859f8d'
+srcHash: '5905b4df7f44'
 title: 'Fischmarkt de Hamburgo: guía de viaje (4.5★)'
 description: El Fischmarkt, a orillas del río en Altona-St. Pauli (Hamburgo), solo abre los domingos por la mañana, actualmente de 5:00 a 9:30, y permanece cerrado el resto de la semana. Con 4.5★ (2,542 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y consejos prácticos.
 quickAnswer: El Fischmarkt de Hamburgo, a orillas del río en Altona-St. Pauli, solo abre los domingos por la mañana, actualmente de 5:00 a 9:30, y permanece cerrado el resto de la semana. Conviene llegar antes de las 7:00. Así le dará tiempo a comerse un bocadillo de pescado, recorrer los puestos y ver por dentro la nave de subastas de ladrillo, y luego podrá pasear junto al Elba antes de que los vendedores recojan.

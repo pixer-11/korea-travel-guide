@@ -1,10 +1,6 @@
 ---
 title: 'Independence Hall: Philadelphia Travel Guide (4.7★)'
-description: >-
-  Independence Hall in Philadelphia's Old City sits at 520 Chestnut St, open
-  daily 9am to 5pm, and it's the single most-visited stop on the Independence
-  National Historical Park mall. 4.7★ (8,325 reviews) — what visitors say,
-  hours, and tips.
+description: Independence Hall in Philadelphia's Old City sits at 520 Chestnut St, open daily 9am to 5pm, and it's the single most-visited stop on the Independence National Historical Park mall. 4.7★ (8,325 reviews). What visitors say, hours, and tips.
 country: United States
 region: Philadelphia
 category: attraction

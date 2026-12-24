@@ -1,10 +1,6 @@
 ---
 title: 'Mehtab Bagh: Agra Travel Guide (4.2★)'
-description: >-
-  Mehtab Bagh is a riverside Mughal garden on the Yamuna's opposite bank from
-  the Taj Mahal in Agra, open daily 6am–6pm, and it's the spot for the classic
-  straight-on Taj view at sunrise or sunset. 4.2★ (7,382 reviews) — what
-  visitors say, hours, and tips.
+description: Mehtab Bagh is a riverside Mughal garden on the Yamuna's opposite bank from the Taj Mahal in Agra, open daily 6am–6pm, and it's the spot for the classic straight-on Taj view at sunrise or sunset. 4.2★ (7,382 reviews). What visitors say, hours, and tips.
 country: India
 region: Agra
 category: attraction

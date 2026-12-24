@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: victoria-mystic-vale
-srcHash: 'f00237139a2a'
+srcHash: '9542db599244'
 title: Mystic Vale：维多利亚旅行指南（4.8★）
 description: Mystic Vale是维多利亚（萨尼奇）维多利亚大学校园东缘的一条林间小峡谷，可经Alumni Chip Trail进入。评分4.8★（168条评价），游客口碑、开放时间与实用贴士一览。
 quickAnswer: Mystic Vale位于维多利亚（萨尼奇）维多利亚大学校园东缘，是一条森林覆盖的小峡谷，从Alumni Chip Trail即可进入。下到霍布斯溪（Hobbs Creek）再折返，绕一圈需要30–60分钟。建议白天前往，并穿一双不怕泥泞的鞋。

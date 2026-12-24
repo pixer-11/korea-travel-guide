@@ -1,6 +1,6 @@
 ---
 title: "Lake Wakatipu Viewpoint: Queenstown Travel Guide (4.8★)"
-description: "Lake Wakatipu Viewpoint in Queenstown is a free, open-air roadside lookout on Hensman Road, on the hill above town, with a wide view across the lake to Cecil Peak and Walter Peak. 4.8★ (583 reviews) — what visitors say, hours, and tips."
+description: Lake Wakatipu Viewpoint in Queenstown is a free, open-air roadside lookout on Hensman Road, on the hill above town, with a wide view across the lake to Cecil Peak and Walter Peak. 4.8★ (583 reviews). What visitors say, hours, and tips.
 country: "New Zealand"
 region: "Queenstown"
 category: "attraction"

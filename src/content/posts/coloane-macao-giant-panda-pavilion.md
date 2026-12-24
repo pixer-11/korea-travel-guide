@@ -1,9 +1,6 @@
 ---
 title: 'Macao Giant Panda Pavilion: Coloane Travel Guide (4.5★)'
-description: >-
-  The Macao Giant Panda Pavilion sits inside Seac Pai Van Park on Estrada de
-  Seac Pai Van in Coloane, a short bus ride south of the Cotai casino strip.
-  4.5★ (2,051 reviews) — what visitors say, hours, and tips.
+description: The Macao Giant Panda Pavilion sits inside Seac Pai Van Park on Estrada de Seac Pai Van in Coloane, a short bus ride south of the Cotai casino strip. 4.5★ (2,051 reviews). What visitors say, hours, and tips.
 country: Macau
 region: Coloane
 category: attraction

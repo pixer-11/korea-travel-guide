@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: adelaide-imprints-booksellers
-srcHash: '67e41a1734f1'
+srcHash: '227e013546f7'
 title: Imprints Booksellers：阿德莱德旅行指南（4.7★）
 description: Imprints Booksellers是一家独立书店，位于阿德莱德西区的欣德利街107号（107 Hindley St），从兰德尔购物中心和威廉国王街往西步行几分钟即到。评分4.7★（130条评价），本文汇总游客评价、营业时间和实用建议。
 quickAnswer: Imprints Booksellers是阿德莱德西区的一家独立书店，地址为欣德利街107号（107 Hindley St），从兰德尔购物中心（Rundle Mall）和威廉国王街（King William Street）往西走几分钟就到。书店目前周一至周六上午10:00至下午5:30营业，周日不开门，最好安排在白天前往。建议预留30至60分钟，可以和北台街（North Terrace）上的州立图书馆或美术馆排在同一天游览。

@@ -1,9 +1,9 @@
 ---
 lang: zh
 slug: phnom-penh-rosewood-phnom-penh-s-taste-of-cambodia-festival
-srcHash: '4e43d9d83d65'
+srcHash: '2fc876eb1acb'
 title: 罗斯伍德金边酒店"品味柬埔寨美食节"旅行指南
-description: 罗斯伍德金边酒店（Rosewood Phnom Penh）"品味柬埔寨美食节"位于柬埔寨金边，是当地一处新兴热点：这篇指南告诉你它是什么、在哪里、怎么去。
+description: 罗斯伍德金边酒店"品味柬埔寨美食节"是一场为期数天的美食活动，举办地点在万豪凯发大厦（Vattanac Capital）高层的罗斯伍德金边酒店内。
 quickAnswer: 罗斯伍德金边酒店"品味柬埔寨美食节"是一场为期数天的美食活动，举办地点在万豪凯发大厦（Vattanac Capital）高层的罗斯伍德金边酒店内。与其说是一份泛泛而谈的国际自助餐，不如说它是一场专门展示柬埔寨烹饪的盛会。由于这是酒店餐饮日历上新加入的项目，具体日期和形式都带有季节性，计划出行前务必直接向酒店确认最新场次和预订政策。带着食欲和对高棉地方菜系的好奇心前往，并提前预订——酒店餐饮活动的座位通常十分有限。
 faq:
   - q: 如何预订柬埔寨风味节（Taste of Cambodia Festival）的餐位？

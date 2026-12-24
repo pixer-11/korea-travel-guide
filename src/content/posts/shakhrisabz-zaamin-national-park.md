@@ -1,9 +1,6 @@
 ---
 title: 'Zaamin National Park: Shakhrisabz Travel Guide (4.7★)'
-description: >-
-  Zaamin National Park is a mountain reserve of juniper forest and alpine
-  meadows in the Jizzakh region, roughly a half-day trip from Shakhrisabz. 4.7★
-  (327 reviews) — what visitors say, hours, and tips.
+description: Zaamin National Park is a mountain reserve of juniper forest and alpine meadows in the Jizzakh region, roughly a half-day trip from Shakhrisabz. 4.7★ (327 reviews). What visitors say, hours, and tips.
 country: Uzbekistan
 region: Shakhrisabz
 category: attraction

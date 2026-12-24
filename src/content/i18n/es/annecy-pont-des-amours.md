@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: annecy-pont-des-amours
-srcHash: 'e2d14b7e6972'
+srcHash: '4cb867ffc897'
 title: 'Pont des Amours: Guía de viaje de Annecy (4,6★)'
 description: 'El Pont des Amours es una pequeña pasarela blanca donde el canal Vassé desemboca en el lago de Annecy, con los Alpes y los Jardines de Europa como telón de fondo. 4,6★ (13.602 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: El Pont des Amours es una pequeña pasarela blanca donde el canal Vassé desemboca en el lago de Annecy, enmarcada por los Alpes y los Jardines de Europa. Se puede visitar las 24 horas y de forma gratuita, aunque conviene ir al amanecer o después del anochecer para disfrutarlo de verdad, ya que al mediodía y los fines de semana hay mucha afluencia de gente. Calcule entre 15 y 20 minutos, más si se queda un rato junto al agua.

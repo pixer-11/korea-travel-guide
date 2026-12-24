@@ -1,9 +1,6 @@
 ---
 title: 'A-Ma Cultural Village: Coloane Travel Guide (4.4★)'
-description: >-
-  A-Ma Cultural Village sits near the top of Coloane Hill, on Estrada do Alto de
-  Coloane in southern Macau. 4.4★ (325 reviews) — what visitors say, hours, and
-  tips.
+description: A-Ma Cultural Village sits near the top of Coloane Hill, on Estrada do Alto de Coloane in southern Macau. 4.4★ (325 reviews). What visitors say, hours, and tips.
 country: Macau
 region: Coloane
 category: attraction

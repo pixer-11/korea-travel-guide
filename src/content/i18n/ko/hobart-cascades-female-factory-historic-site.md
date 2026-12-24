@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: hobart-cascades-female-factory-historic-site
-srcHash: 'f10fc84d47eb'
+srcHash: '85057b23c644'
 title: '캐스케이드 여성 공장 유적지(Cascades Female Factory Historic Site): 호바트 여행 가이드'
 description: 사우스호바트의 캐스케이드 여성 공장 유적지는 세계유산에 등재된 옛 여성 죄수 노역장으로, 16 Degraves St에 있으며 매일 오전 9:30부터 오후 4:30까지 문을 엽니다. 4.4★(리뷰 1,666개)를 받은 이곳의 방문 후기와 운영 시간, 관람 팁을 정리했습니다.
 quickAnswer: 사우스호바트(South Hobart)에 자리한 캐스케이드 여성 공장 유적지는 여성 죄수들이 노역하던 곳으로, 세계유산에 등재되어 있습니다. 주소는 16 Degraves St이며 매일 오전 9:30부터 오후 4:30까지 운영합니다. 담장으로 둘러싸인 마당과 전시를 둘러보고 연극형 투어까지 참여하려면 1~2시간 정도 잡는 것이 좋습니다. 시내에서는 호바트 리벌릿 트랙(Hobart Rivulet track)을 따라 걸어서 갈 수 있습니다.

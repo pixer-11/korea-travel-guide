@@ -1,6 +1,6 @@
 ---
 title: 'Mizue: Where to Eat in Taipei'
-description: 'Mizue in Taipei, Taiwan — a new/trending spot: what it is, where it is, and how to visit.'
+description: Mizue is the two-Michelin-star Japanese sushi counter in Taipei that jumped straight into the 2026 Michelin Guide, and it's now one of the hardest reservations in the city.
 country: Taiwan
 region: Taipei
 category: restaurant
@@ -9,10 +9,10 @@ gallery: []
 tags:
   - taipei
   - new & trending
-quickAnswer: Mizue is the two-Michelin-star Japanese sushi counter in Taipei that jumped straight into the 2026 Michelin Guide, and it's now one of the hardest reservations in the city. Seating is limited to a small counter, so book well ahead through the restaurant's official channels and reconfirm your slot before you go. There's no walk-in culture here — this is an occasion meal, not a casual drop-in.
+quickAnswer: Mizue is the two-Michelin-star Japanese sushi counter in Taipei that jumped straight into the 2026 Michelin Guide, and it's now one of the hardest reservations in the city. Seating is limited to a small counter, so book well ahead through the restaurant's official channels and reconfirm your slot before you go. There's no walk-in culture here. This is an occasion meal, not a casual drop-in.
 faq:
   - q: How do I get a reservation at Mizue?
-    a: Book directly through Mizue's official reservation channel as early as possible — since its 2026 Michelin two-star debut, seats have been in very high demand. Reconfirm close to your date.
+    a: Book directly through Mizue's official reservation channel as early as possible. Since its 2026 Michelin two-star debut, seats have been in very high demand. Reconfirm close to your date.
   - q: What kind of food does Mizue serve?
     a: It's a Japanese sushi restaurant known for refined, seasonal omakase-style sushi served at a small counter, in the Edomae tradition of building courses around what's freshest that day.
   - q: How much does dinner at Mizue cost?

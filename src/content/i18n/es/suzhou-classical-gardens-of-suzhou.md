@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: suzhou-classical-gardens-of-suzhou
-srcHash: '2d3f761b658d'
+srcHash: '61097ee40ea2'
 title: 'Jardines Clásicos de Suzhou: guía de viaje'
 description: Los "Jardines Clásicos de Suzhou" son una designación de Patrimonio Mundial de la UNESCO que abarca nueve jardines históricos independientes repartidos por la ciudad vieja, no un único sitio. Los más recomendables son el Jardín del Administrador Humilde (Zhuozheng Yuan), el Jardín de la Permanencia (Liu Yuan) y el Jardín del Maestro de las Redes (Wangshi Yuan).
 quickAnswer: Los "Jardines Clásicos de Suzhou" son una designación de Patrimonio Mundial de la UNESCO que abarca nueve jardines históricos independientes repartidos por la ciudad vieja, no un único sitio. Los más recomendables son el Jardín del Administrador Humilde (Zhuozheng Yuan), el Jardín de la Permanencia (Liu Yuan) y el Jardín del Maestro de las Redes (Wangshi Yuan). Lo mejor es planear la visita de dos o tres en un mismo día, en lugar de intentar ver los nueve, calcular entre 1 y 1,5 horas por jardín, e ir a primera hora de la mañana en día de semana para evitar los grupos de turistas. La mayoría permanecen abiertos todo el año, pero la primavera (marzo-mayo) y el otoño (septiembre-noviembre) son las estaciones en que los pabellones y las rocallas lucen mejor.

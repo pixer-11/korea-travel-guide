@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: washington-dc-national-mall
-srcHash: '1065a8660729'
+srcHash: '360b6ca28f41'
 title: 国家广场（National Mall）：华盛顿特区旅游指南
 description: 国家广场是美国国会大厦与林肯纪念堂之间长达2英里的绿地长廊。
 quickAnswer: 国家广场（National Mall）是美国国会大厦（U.S. Capitol）与林肯纪念堂（Lincoln Memorial）之间长达2英里的绿地长廊，华盛顿纪念碑（Washington Monument）坐落其中，两侧分布着史密森尼博物馆群（Smithsonian museums）以及二战、朝鲜战争、越战老兵、马丁·路德·金（MLK）和富兰克林·罗斯福（FDR）纪念园。这里免费开放，全天24小时不打烊，最适合花半天或一整天时间步行或骑行游览。建议一大早从林肯纪念堂或国会大厦一端出发，以避开人流和高温。
@@ -11,7 +11,7 @@ faq:
   - q: 离国家广场最近的地铁站是哪个？
     a: 史密森尼站（Smithsonian station，蓝线/橙线/银线）正好位于草坪中央；福吉谷站（Foggy Bottom）离林肯纪念堂更近，而联邦三角站（Federal Triangle）或档案馆-海军纪念馆站（Archives–Navy Memorial）则更靠近东侧的博物馆区。
   - q: 参观国家广场需要门票吗？
-    a: 不需要——广场本身、各处纪念园以及沿线所有史密森尼博物馆都是免费的。唯一常见的例外是华盛顿纪念碑观景台的预约参观，同样免费，但需要通过recreation.gov预约取票。
+    a: 不需要，广场本身、各处纪念园以及沿线所有史密森尼博物馆都是免费的。唯一常见的例外是华盛顿纪念碑观景台的预约参观，同样免费，但需要通过recreation.gov预约取票。
   - q: 一天或一年中什么时段最适合游览？
     a: 清晨或傍晚可以避开高温和人潮；各处纪念园都设有照明，全天24小时开放。3月下旬到4月初，潮汐湖（Tidal Basin）畔樱花盛开，而秋季气候同样宜人，游客也相对较少。
   - q: 附近还有哪些地方适合和国家广场一起游览？

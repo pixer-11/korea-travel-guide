@@ -1,10 +1,6 @@
 ---
 title: 'Memorium Nuremberg Trials: Travel Guide (4.6★)'
-description: >-
-  Memorium Nuremberg Trials is the exhibition and visitor entrance for Courtroom
-  600 in Nuremberg's Palace of Justice, at Bärenschanzstraße 72 in the city's
-  western Gostenhof/Bärenschanze area, a short walk from Bärenschanze U-Bahn
-  station (U1). 4.6★ (6,509 reviews) — what visitors say, hours, and tips.
+description: Memorium Nuremberg Trials is the exhibition and visitor entrance for Courtroom 600 in Nuremberg's Palace of Justice, at Bärenschanzstraße 72 in the city's western Gostenhof/Bärenschanze area, a short walk from Bärenschanze U-Bahn station (U1). 4.6★ (6,509 reviews). What visitors say, hours, and tips.
 country: Germany
 region: Nuremberg
 category: hidden-gem

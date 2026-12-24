@@ -1,6 +1,6 @@
 ---
 title: "Mongolian Military Museum: Ulaanbaatar Travel Guide (4.3★)"
-description: "The Mongolian Military Museum is in Bayanzurkh District on the east side of Ulaanbaatar, on the road out toward Terelj. 4.3★ (223 reviews) — what visitors say, hours, and tips."
+description: The Mongolian Military Museum is in Bayanzurkh District on the east side of Ulaanbaatar, on the road out toward Terelj. 4.3★ (223 reviews). What visitors say, hours, and tips.
 country: "Mongolia"
 region: "Ulaanbaatar"
 category: "attraction"

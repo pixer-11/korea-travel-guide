@@ -39,29 +39,15 @@ quickAnswer: >-
   corners nearly to yourself.
 faq:
   - q: How do I get to Jinci from central Taiyuan?
-    a: >-
-      It's about 25 km southwest of downtown Taiyuan, roughly a 45-minute to
-      hour-long taxi or rideshare ride, or you can take a local bus toward Jinci
-      Park (confirm the current route with your hotel, as numbers change).
+    a: It's about 25 km southwest of downtown Taiyuan, roughly a 45-minute to hour-long taxi or rideshare ride, or you can take a local bus toward Jinci Park (confirm the current route with your hotel, as numbers change).
   - q: How long should I spend at Jinci?
-    a: >-
-      Plan on two to three hours to see the main halls, the ancient cypress, and
-      the spring gardens; history enthusiasts could spend half a day exploring
-      the smaller side courtyards too.
+    a: Plan on two to three hours to see the main halls, the ancient cypress, and the spring gardens; history enthusiasts could spend half a day exploring the smaller side courtyards too.
   - q: When is the best time to visit?
-    a: >-
-      Spring and autumn offer the most comfortable weather. Since Jinci draws
-      lighter crowds than China's major temple sites, a weekday morning shortly
-      after opening is usually quiet.
+    a: Spring and autumn offer the most comfortable weather. Since Jinci draws lighter crowds than China's major temple sites, a weekday morning shortly after opening is usually quiet.
   - q: What's the most famous thing to see there?
-    a: >-
-      The Song-dynasty Shengmu Hall with its 43 painted clay statues, and the
-      roughly 3,000-year-old leaning cypress tree standing just in front of it.
+    a: The Song-dynasty Shengmu Hall with its 43 painted clay statues, and the roughly 3,000-year-old leaning cypress tree standing just in front of it.
   - q: Do I need to book tickets in advance?
-    a: >-
-      No, Jinci isn't a timed-entry site — buy your ticket at the gate. Just
-      confirm current opening hours and admission price before you go, as these
-      can change seasonally.
+    a: No, Jinci isn't a timed-entry site. Buy your ticket at the gate. Just confirm current opening hours and admission price before you go, as these can change seasonally.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-19'

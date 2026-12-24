@@ -1,10 +1,6 @@
 ---
 title: 'Vardzia: Akhaltsikhe Travel Guide (4.8★)'
-description: >-
-  Vardzia is a 12th-century cave monastery cut into the cliffs of Erusheti
-  Mountain above the Mtkvari River, roughly 1–1.5 hours' drive south of
-  Akhaltsikhe via Aspindza. 4.8★ (8,382 reviews) — what visitors say, hours, and
-  tips.
+description: Vardzia is a 12th-century cave monastery cut into the cliffs of Erusheti Mountain above the Mtkvari River, roughly 1–1.5 hours' drive south of Akhaltsikhe via Aspindza. 4.8★ (8,382 reviews). What visitors say, hours, and tips.
 country: Georgia
 region: Akhaltsikhe
 category: attraction

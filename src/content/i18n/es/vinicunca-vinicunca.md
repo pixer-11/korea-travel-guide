@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: vinicunca-vinicunca
-srcHash: '621fac34548a'
+srcHash: 'b0e2a249e7a6'
 title: 'Vinicunca: guía de viaje (4.7★)'
 description: 'La mejor época para conocer Vinicunca, la Montaña de Siete Colores de la región del Cusco, es la temporada seca, de mayo a septiembre, en una excursión de un día con salida desde Cusco hacia las 4am. 4.7★ (1,221 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: La mejor época para conocer Vinicunca, la Montaña de Siete Colores de la región del Cusco, es la temporada seca, de mayo a septiembre. Se visita en una excursión de un día que sale de Cusco hacia las 4am. Tras unas tres horas de carretera le espera una caminata empinada de entre 1.5 y 2 horas, aproximadamente, hasta un mirador situado en una cresta a más de 5,000 metros. Por eso conviene pasar antes unos días en Cusco para aclimatarse.

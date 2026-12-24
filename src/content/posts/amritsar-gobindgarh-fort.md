@@ -1,10 +1,6 @@
 ---
 title: 'Gobindgarh Fort: Amritsar Travel Guide (4.3★)'
-description: >-
-  Gobindgarh Fort in Amritsar is an 18th-century brick fortress on Old Cantt
-  Road, a short e-rickshaw ride from the Golden Temple, with a war museum, live
-  performances and Punjabi food carts inside its walls. 4.3★ (15,558 reviews) —
-  what visitors say, hours, and tips.
+description: Gobindgarh Fort in Amritsar is an 18th-century brick fortress on Old Cantt Road, a short e-rickshaw ride from the Golden Temple, with a war museum, live performances and Punjabi food carts inside its walls. 4.3★ (15,558 reviews). What visitors say, hours, and tips.
 country: India
 region: Amritsar
 category: hidden-gem

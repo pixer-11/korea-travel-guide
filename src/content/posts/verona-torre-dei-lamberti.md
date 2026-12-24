@@ -1,9 +1,6 @@
 ---
 title: 'Torre dei Lamberti: Verona Travel Guide (4.5★)'
-description: >-
-  Torre dei Lamberti is Verona's tallest medieval tower, just off Piazza delle
-  Erbe, with a lift and stairs up to two viewing levels over the terracotta
-  rooftops. 4.5★ (4,090 reviews) — what visitors say, hours, and tips.
+description: Torre dei Lamberti is Verona's tallest medieval tower, just off Piazza delle Erbe, with a lift and stairs up to two viewing levels over the terracotta rooftops. 4.5★ (4,090 reviews). What visitors say, hours, and tips.
 country: Italy
 region: Verona
 category: attraction

@@ -1,19 +1,19 @@
 ---
 lang: es
 slug: jordan-spicy-salt-hk
-srcHash: '70cd5a49f2e3'
+srcHash: 'e72e5acf6fee'
 title: 'Spicy Salt HK: Dónde comer en Jordan'
 description: Spicy Salt HK es un local nocturno y sin pretensiones en Yau Ma Tei/Jordan, especializado en platos fritos estilo sal y pimienta y cerveza fría, abierto de 4pm a 4am (5am los fines de semana).
-quickAnswer: Spicy Salt HK es un local nocturno y sin pretensiones en Yau Ma Tei/Jordan, especializado en platos fritos estilo sal y pimienta y cerveza fría, abierto de 4pm a 4am (5am los fines de semana). Está tranquilo y con espacio de sobra de 4pm a 7pm los fines de semana — ve en ese horario para evitar la multitud de 7pm a 11pm. Lo normal es pagar en efectivo o con una app local de pago móvil; no esperes traducciones al inglés de todos los platos del menú, así que señala y pregunta.
+quickAnswer: Spicy Salt HK es un local nocturno y sin pretensiones en Yau Ma Tei/Jordan, especializado en platos fritos estilo sal y pimienta y cerveza fría, abierto de 4pm a 4am (5am los fines de semana). Está tranquilo y con espacio de sobra de 4pm a 7pm los fines de semana. Ve en ese horario para evitar la multitud de 7pm a 11pm. Lo normal es pagar en efectivo o con una app local de pago móvil; no esperes traducciones al inglés de todos los platos del menú, así que señala y pregunta.
 faq:
   - q: ¿Cuál es el mejor momento para ir y evitar las multitudes?
-    a: Las tardes de fin de semana entre las 4pm y las 7pm son la franja más tranquila según la previsión. Las noches de fin de semana de 7pm a 11pm son las más concurridas — trata de evitar llegar en ese horario.
+    a: Las tardes de fin de semana entre las 4pm y las 7pm son la franja más tranquila según la previsión. Las noches de fin de semana de 7pm a 11pm son las más concurridas. Trata de evitar llegar en ese horario.
   - q: ¿Cómo llego a Spicy Salt HK?
     a: Está en 31 Wai Ching St, en Yau Ma Tei, a poca distancia a pie de la estación de metro Jordan (MTR, línea Tsuen Wan), Salida A.
   - q: ¿Qué debería pedir?
     a: El calamar sal y pimienta, la chuleta de cerdo frita con hueso, y el cartílago o las alitas de pollo son los platos estrella de la casa, junto con verduras salteadas y cerveza fría.
   - q: ¿Hasta qué hora está abierto?
-    a: De 4pm a 4am de domingo a jueves, y de 4pm a 5am los viernes y sábados — un horario verdaderamente trasnochado.
+    a: 'De 4pm a 4am de domingo a jueves, y de 4pm a 5am los viernes y sábados: un horario verdaderamente trasnochado.'
   - q: ¿Es un sitio turístico o un lugar de locales?
     a: Es un local poco conocido incluso dentro de Jordan, que atrae a un público mayormente local y trasnochador en lugar de grupos turísticos.
 ---
@@ -46,7 +46,7 @@ Las porciones están pensadas para compartir en la mesa, no para comer en solita
 
 ## Cuándo ir
 
-Esta cocina funciona de 4pm a 4am la mayoría de las noches, y hasta las 5am los viernes y sábados —un horario genuinamente trasnochado, pensado para trabajadores de turno nocturno, gente que sale de fiesta y cualquiera que tenga hambre después de que el MTR deje de circular.
+Esta cocina funciona de 4pm a 4am la mayoría de las noches, y hasta las 5am los viernes y sábados: un horario genuinamente trasnochado, pensado para trabajadores de turno nocturno, gente que sale de fiesta y cualquiera que tenga hambre después de que el MTR deje de circular.
 
 Las noches de fin de semana se llenan rápido. La franja tranquila prevista es de 4pm a 7pm los fines de semana, y los datos de afluencia marcan de 7pm a 11pm como el pico que conviene evitar si quieres mesa sin espera.
 
@@ -62,12 +62,12 @@ Eso es parte del atractivo. Comes donde come el barrio, a las horas en las que e
 
 ## Cómo visitarlo como un local
 
-Evita, si puedes, el bloque de hora punta de la tarde-noche —de 7pm a 11pm los fines de semana es cuando se llena, según la previsión de afluencia. Las tardes de fin de semana, de 4pm a 7pm, son notablemente más tranquilas.
+Evita, si puedes, el bloque de hora punta de la tarde-noche. De 7pm a 11pm los fines de semana es cuando se llena, según la previsión de afluencia. Las tardes de fin de semana, de 4pm a 7pm, son notablemente más tranquilas.
 
 - **Pago**: lo más seguro es llevar efectivo a mano; algunas cocinas pequeñas de Yau Ma Tei aún no se han pasado del todo a tarjeta o pago móvil, así que no confíes solo en Apple Pay.
-- **Pedir**: señala lo que te apetezca si el menú no está traducido —los platos sal y pimienta suelen estar identificados con la claridad suficiente para reconocerlos por el estilo de fritura.
+- **Pedir**: señala lo que te apetezca si el menú no está traducido. Los platos sal y pimienta suelen estar identificados con la claridad suficiente para reconocerlos por el estilo de fritura.
 - **Asientos**: en sitios así no hay sistema formal de reservas; llegas y esperas si está lleno, igual que todos los demás.
-- **Etiqueta**: compartir platos es la norma —pide unos cuantos platos para la mesa en lugar de uno por persona.
+- **Etiqueta**: compartir platos es la norma. Pide unos cuantos platos para la mesa en lugar de uno por persona.
 - **Error típico de turista**: presentarse justo a la hora de la cena (7–9pm) esperando una comida tranquila. Este lugar funciona mejor justo después de abrir o bien entrada la noche, más cerca de la 1 o las 2am.
 
 Ve con hambre, ve tarde, y trae ganas de pimienta.

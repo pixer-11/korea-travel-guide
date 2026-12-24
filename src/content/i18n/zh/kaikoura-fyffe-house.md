@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: kaikoura-fyffe-house
-srcHash: '7def8cac3716'
+srcHash: '1c4913824360'
 title: 凯库拉费夫故居（Fyffe House）旅行指南（4.5★）
 description: 费夫故居是凯库拉现存最古老的建筑。这座捕鲸时代的小木屋位于通往凯库拉半岛的路边，地址为62 Avoca Street，现由新西兰遗产保护机构作为博物馆运营。评分4.5★（302条评价），本文介绍游客评价、开放时间和参观建议。
 quickAnswer: 费夫故居（Fyffe House）是凯库拉（Kaikōura）现存最古老的建筑。这座捕鲸时代留下的小木屋坐落在通往凯库拉半岛的路边，地址为62 Avoca Street，现由新西兰遗产保护机构（Heritage New Zealand）作为博物馆运营。目前每周三至周日上午10点–下午5点开放，周一、周二闭馆。周末整个开放时段都是人最多的时候，周三到周五前往，屋里会清静不少。

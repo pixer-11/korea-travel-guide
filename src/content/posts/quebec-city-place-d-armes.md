@@ -1,6 +1,6 @@
 ---
 title: "Place d'Armes: Quebec City Travel Guide (4.6★)"
-description: "Place d'Armes is the small leafy square directly in front of the Château Frontenac in Old Québec's Upper Town, and it's free to walk into. 4.6★ (984 reviews) — what visitors say, hours, and tips."
+description: Place d'Armes is the small leafy square directly in front of the Château Frontenac in Old Québec's Upper Town, and it's free to walk into. 4.6★ (984 reviews). What visitors say, hours, and tips.
 country: "Canada"
 region: "Quebec City"
 category: "hidden-gem"

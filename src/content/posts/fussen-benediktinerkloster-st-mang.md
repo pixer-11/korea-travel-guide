@@ -1,6 +1,6 @@
 ---
 title: "Benediktinerkloster St. Mang: Füssen Travel Guide (4.6★)"
-description: "Benediktinerkloster St. Mang is a former Benedictine monastery in Füssen's old town, a short walk from the Lech River, and it now houses the town museum with a well-known collection of historic lutes and violins. 4.6★ (747 reviews) — what visitors say, hours, and tips."
+description: Benediktinerkloster St. Mang is a former Benedictine monastery in Füssen's old town, a short walk from the Lech River, and it now houses the town museum with a well-known collection of historic lutes and violins. 4.6★ (747 reviews). What visitors say, hours, and tips.
 country: "Germany"
 region: "Füssen"
 category: "attraction"

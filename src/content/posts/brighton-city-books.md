@@ -1,6 +1,6 @@
 ---
 title: "City Books: Brighton Travel Guide (4.8★)"
-description: "City Books is an independent bookshop at 23 Western Road in Hove, just west of the Brighton boundary and a two-minute walk from Brunswick Square and the seafront lawns. 4.8★ (255 reviews) — what visitors say, hours, and tips."
+description: City Books is an independent bookshop at 23 Western Road in Hove, just west of the Brighton boundary and a two-minute walk from Brunswick Square and the seafront lawns. 4.8★ (255 reviews). What visitors say, hours, and tips.
 country: "United Kingdom"
 region: "Brighton"
 category: "hidden-gem"

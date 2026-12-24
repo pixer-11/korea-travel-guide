@@ -1,9 +1,9 @@
 ---
 lang: zh
 slug: bali-seta-coffee-library
-srcHash: 'ef814084826e'
+srcHash: '67c1c877036d'
 title: Seta Coffee Library：巴厘岛旅行指南
-description: 印度尼西亚巴厘岛的Seta Coffee Library——一处新晋热门去处：它是什么、位于哪里、该如何前往游览。
+description: Seta Coffee Library是一家藏书环绕的精品咖啡馆，坐落在乌布（Ubud）中心的Jl.
 quickAnswer: Seta Coffee Library是一家藏书环绕的精品咖啡馆，坐落在乌布（Ubud）中心的Jl. Raya Pengosekan路上，从猴林（Monkey Forest）或乌布主街步行或骑摩托车过去都不远。它是Sanur（沙努尔）那家Seta Coffee Studio团队开出的第二家分店，因此可以预期同样注重咖啡冲煮工艺，只是氛围更安静，更像一间阅读室。由于是新近开业的店，前往之前最好先确认一下当前营业时间，以及是否需要预约。
 faq:
   - q: Seta Coffee Library具体位于哪里？

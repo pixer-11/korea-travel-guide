@@ -1,9 +1,6 @@
 ---
 title: 'Plaza San Blas: Cusco Travel Guide (4.5★)'
-description: >-
-  Plaza San Blas is a small sloping square at the top of Cuesta de San Blas in
-  Cusco's San Blas artisan neighbourhood, a steep 10–15 minute walk uphill from
-  the Plaza de Armas. 4.5★ (3,225 reviews) — what visitors say, hours, and tips.
+description: Plaza San Blas is a small sloping square at the top of Cuesta de San Blas in Cusco's San Blas artisan neighbourhood, a steep 10–15 minute walk uphill from the Plaza de Armas. 4.5★ (3,225 reviews). What visitors say, hours, and tips.
 country: Peru
 region: Cusco
 category: hidden-gem

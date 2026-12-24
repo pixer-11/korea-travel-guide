@@ -1,6 +1,6 @@
 ---
 title: "Schlossgarten: Heidelberg Travel Guide (4.7★)"
-description: "The Schlossgarten Heidelberg is the terraced garden on the hillside around Heidelberg Castle, above the Altstadt. 4.7★ (1,477 reviews) — what visitors say, hours, and tips."
+description: The Schlossgarten Heidelberg is the terraced garden on the hillside around Heidelberg Castle, above the Altstadt. 4.7★ (1,477 reviews). What visitors say, hours, and tips.
 country: "Germany"
 region: "Heidelberg"
 category: "attraction"

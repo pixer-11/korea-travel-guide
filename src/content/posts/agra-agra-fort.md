@@ -1,10 +1,6 @@
 ---
 title: 'Agra Fort: Travel Guide'
-description: >-
-  Agra Fort is the red-sandstone Mughal citadel on the Yamuna River, about 2.5km
-  from the Taj Mahal — plan 2 to 2.5 hours, go right at opening to beat both
-  heat and tour-bus crowds, and enter through the Amar Singh Gate (the only
-  public entrance).
+description: Agra Fort is the red-sandstone Mughal citadel on the Yamuna River, about 2.5km from the Taj Mahal. Plan 2 to 2.5 hours, go right at opening to beat both heat and tour-bus crowds, and enter through the Amar Singh Gate (the only public entrance).
 country: India
 region: Agra
 category: hidden-gem
@@ -36,35 +32,18 @@ place:
 tags:
   - agra
   - hidden gem
-quickAnswer: >-
-  Agra Fort is the red-sandstone Mughal citadel on the Yamuna River, about 2.5km
-  from the Taj Mahal — plan 2 to 2.5 hours, go right at opening to beat both
-  heat and tour-bus crowds, and enter through the Amar Singh Gate (the only
-  public entrance). It's one of Agra's most-visited monuments, so arriving early
-  or late afternoon makes a real difference.
+quickAnswer: Agra Fort is the red-sandstone Mughal citadel on the Yamuna River, about 2.5km from the Taj Mahal. Plan 2 to 2.5 hours, go right at opening to beat both heat and tour-bus crowds, and enter through the Amar Singh Gate (the only public entrance). It's one of Agra's most-visited monuments, so arriving early or late afternoon makes a real difference.
 faq:
   - q: How much time should I budget for Agra Fort?
-    a: >-
-      Plan on roughly 2 to 2.5 hours to see the main courtyards, palaces, and
-      the Yamuna-facing terraces without rushing.
+    a: Plan on roughly 2 to 2.5 hours to see the main courtyards, palaces, and the Yamuna-facing terraces without rushing.
   - q: What's the best time of day to avoid crowds?
-    a: >-
-      Go right at opening in the morning, or in the last hour or two before
-      closing — mid-morning to early afternoon is when tour groups and crowds
-      peak.
+    a: Go right at opening in the morning, or in the last hour or two before closing. Mid-morning to early afternoon is when tour groups and crowds peak.
   - q: How do I get from Agra Fort to the Taj Mahal?
-    a: >-
-      They're about 2.5km apart; an auto-rickshaw or taxi takes around 10
-      minutes, and it's a common pairing on the same day.
+    a: They're about 2.5km apart; an auto-rickshaw or taxi takes around 10 minutes, and it's a common pairing on the same day.
   - q: Which entrance do I use?
-    a: >-
-      The Amar Singh Gate on the south side is the only entrance open to
-      visitors; other gates are for staff or ceremonial use only.
+    a: The Amar Singh Gate on the south side is the only entrance open to visitors; other gates are for staff or ceremonial use only.
   - q: Do foreign visitors pay a different price than Indian nationals?
-    a: >-
-      Yes, foreign tourists pay a higher entry fee than Indian citizens — check
-      current rates online or at the counter before visiting, since prices are
-      updated periodically.
+    a: Yes, foreign tourists pay a higher entry fee than Indian citizens. Check current rates online or at the counter before visiting, since prices are updated periodically.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-21'

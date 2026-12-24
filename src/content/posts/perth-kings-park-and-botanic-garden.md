@@ -1,10 +1,6 @@
 ---
 title: 'Kings Park and Botanic Garden: Perth Travel Guide (4.8★)'
-description: >-
-  Kings Park and Botanic Garden in Perth sits on Mount Eliza, just west of the
-  CBD at Fraser Ave, with views over the Swan River, the State War Memorial and
-  the Western Australian Botanic Garden. 4.8★ (28,586 reviews) — what visitors
-  say, hours, and tips.
+description: Kings Park and Botanic Garden in Perth sits on Mount Eliza, just west of the CBD at Fraser Ave, with views over the Swan River, the State War Memorial and the Western Australian Botanic Garden. 4.8★ (28,586 reviews). What visitors say, hours, and tips.
 country: Australia
 region: Perth
 category: attraction

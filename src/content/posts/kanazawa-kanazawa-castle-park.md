@@ -1,9 +1,6 @@
 ---
 title: 'Kanazawa Castle Park: Travel Guide (4.3★)'
-description: >-
-  Kanazawa Castle Park sits right next to Kenrokuen Garden in central Kanazawa,
-  open daily 7am–6pm. 4.3★ (12,183 reviews) — what visitors say, hours, and
-  tips.
+description: Kanazawa Castle Park sits right next to Kenrokuen Garden in central Kanazawa, open daily 7am–6pm. 4.3★ (12,183 reviews). What visitors say, hours, and tips.
 country: Japan
 region: Kanazawa
 category: attraction

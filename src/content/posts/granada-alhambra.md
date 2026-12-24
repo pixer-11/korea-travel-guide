@@ -1,10 +1,6 @@
 ---
 title: 'Alhambra: Granada Travel Guide'
-description: >-
-  Book Alhambra tickets online weeks (in high season, months) ahead at the
-  official site tickets.alhambra-patronato.es, choosing a specific entry slot
-  for the Nasrid Palaces — this is the one part of the visit that's timed and
-  non-negotiable.
+description: Book Alhambra tickets online weeks (in high season, months) ahead at the official site tickets.alhambra-patronato.es, choosing a specific entry slot for the Nasrid Palaces. This is the one part of the visit that's timed and non-negotiable.
 country: Spain
 region: Granada
 category: attraction
@@ -61,13 +57,7 @@ place:
 tags:
   - granada
   - Alhambra
-quickAnswer: >-
-  Book Alhambra tickets online weeks (in high season, months) ahead at the
-  official site tickets.alhambra-patronato.es, choosing a specific entry slot
-  for the Nasrid Palaces — this is the one part of the visit that's timed and
-  non-negotiable. Plan on 3-4 hours minimum to cover the Nasrid Palaces,
-  Alcazaba fortress, and Generalife gardens, and arrive at least 30 minutes
-  before your palace slot since latecomers are turned away.
+quickAnswer: Book Alhambra tickets online weeks (in high season, months) ahead at the official site tickets.alhambra-patronato.es, choosing a specific entry slot for the Nasrid Palaces. This is the one part of the visit that's timed and non-negotiable. Plan on 3-4 hours minimum to cover the Nasrid Palaces, Alcazaba fortress, and Generalife gardens, and arrive at least 30 minutes before your palace slot since latecomers are turned away.
 faq:
   - q: How do I get Alhambra tickets and how far ahead should I book?
     a: >-

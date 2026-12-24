@@ -1,9 +1,6 @@
 ---
 title: 'Parque de María Luisa: Seville Travel Guide (4.8★)'
-description: >-
-  Parque de María Luisa is Seville's grand 19th-century park just south of the
-  city centre, best explored on foot or by rented bike in the early morning.
-  4.8★ (42,947 reviews) — what visitors say, hours, and tips.
+description: Parque de María Luisa is Seville's grand 19th-century park just south of the city centre, best explored on foot or by rented bike in the early morning. 4.8★ (42,947 reviews). What visitors say, hours, and tips.
 country: Spain
 region: Seville
 category: hidden-gem
@@ -61,14 +58,7 @@ place:
 tags:
   - seville
   - hidden gem
-quickAnswer: >-
-  Parque de María Luisa is Seville's grand 19th-century park just south of the
-  city centre, best explored on foot or by rented bike in the early morning.
-  With over 42,000 reviews and a 4.8 rating, it's firmly on the tourist trail
-  (not a hidden secret), so aim for opening time — 8am on weekdays is calmest,
-  and on weekends the window before 10am beats the 11am–6pm crush. Budget two to
-  three hours to cover Plaza de España, Plaza de América, and the shaded avenues
-  in between.
+quickAnswer: Parque de María Luisa is Seville's grand 19th-century park just south of the city centre, best explored on foot or by rented bike in the early morning. With over 42,000 reviews and a 4.8 rating, it's firmly on the tourist trail (not a hidden secret), so aim for opening time. 8am on weekdays is calmest, and on weekends the window before 10am beats the 11am–6pm crush. Budget two to three hours to cover Plaza de España, Plaza de América, and the shaded avenues in between.
 faq:
   - q: How do I get to Parque de María Luisa from central Seville?
     a: >-

@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: oaxaca-mercado-benito-juarez
-srcHash: 'be6d5ed939d5'
+srcHash: '5403235d43b3'
 title: 瓦哈卡贝尼托·华雷斯市场旅行指南（4.5★）
 description: 贝尼托·华雷斯市场（Mercado Benito Juárez）是瓦哈卡老城区最主要的室内市场，就在宪法广场（Zócalo）以南一个街区的拉斯卡萨斯街（Calle Las Casas）上。这里卖果蔬、莫莱酱、巧克力、炸蚱蜢、梅斯卡尔酒、织物和手工艺品。评分4.5★（33,173条评价），本文汇总游客口碑、营业时间和实用贴士。
 quickAnswer: 贝尼托·华雷斯市场（Mercado Benito Juárez）是瓦哈卡老城区最主要的室内市场，就在宪法广场（Zócalo）以南一个街区的拉斯卡萨斯街（Calle Las Casas）上。这里卖果蔬、莫莱酱、巧克力、炸蚱蜢、梅斯卡尔酒、织物和手工艺品。谷歌地图目前显示的营业时间是周一至周五上午9点至下午5点，周末休息，打算周六去的话最好先确认一下。逛上一小时左右，再穿过马路，到对面的11月20日市场（Mercado 20 de Noviembre）吃烤肉。

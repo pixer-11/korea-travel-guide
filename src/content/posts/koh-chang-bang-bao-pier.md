@@ -1,6 +1,6 @@
 ---
 title: "Bang Bao Pier: Koh Chang Travel Guide (4.3★)"
-description: "Bang Bao Pier is a long wharf on the southern tip of Koh Chang, lined with souvenir stalls, seafood restaurants and the booking desks for snorkelling and island-hopping boats. 4.3★ (5,421 reviews) — what visitors say, hours, and tips."
+description: Bang Bao Pier is a long wharf on the southern tip of Koh Chang, lined with souvenir stalls, seafood restaurants and the booking desks for snorkelling and island-hopping boats. 4.3★ (5,421 reviews). What visitors say, hours, and tips.
 country: "Thailand"
 region: "Koh Chang"
 category: "hidden-gem"

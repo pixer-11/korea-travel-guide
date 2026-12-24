@@ -1,6 +1,6 @@
 ---
 title: "Monte Urgull: San Sebastian Travel Guide (4.7★)"
-description: "Monte Urgull is the wooded hill at the edge of San Sebastián's Old Town (Parte Vieja). 4.7★ (714 reviews) — what visitors say, hours, and tips."
+description: Monte Urgull is the wooded hill at the edge of San Sebastián's Old Town (Parte Vieja). 4.7★ (714 reviews). What visitors say, hours, and tips.
 country: "Spain"
 region: "San Sebastian"
 category: "attraction"

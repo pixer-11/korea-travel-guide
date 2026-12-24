@@ -1,9 +1,6 @@
 ---
 title: 'American Museum & Gardens: Bath Travel Guide (4.5★)'
-description: >-
-  The American Museum & Gardens sits at Claverton Manor on Claverton Down, about
-  2.5 miles southeast of central Bath, above the Limpley Stoke valley. 4.5★
-  (1,343 reviews) — what visitors say, hours, and tips.
+description: The American Museum & Gardens sits at Claverton Manor on Claverton Down, about 2.5 miles southeast of central Bath, above the Limpley Stoke valley. 4.5★ (1,343 reviews). What visitors say, hours, and tips.
 country: United Kingdom
 region: Bath
 category: attraction

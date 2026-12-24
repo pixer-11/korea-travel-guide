@@ -76,30 +76,15 @@ quickAnswer: >-
   thousands of reviews.
 faq:
   - q: How do I get to Chivit Thamma Da from central Chiang Rai?
-    a: >-
-      It's on the north bank of the Kok River in Rim Kok, about 10-15 minutes by
-      tuk-tuk, Grab, or scooter from the Chiang Rai Clock Tower, crossing the
-      Mae Fah Luang Bridge. There's no direct public songthaew route, so use a
-      ride-hailing app or share the map pin with a driver.
+    a: It's on the north bank of the Kok River in Rim Kok, about 10-15 minutes by tuk-tuk, Grab, or scooter from the Chiang Rai Clock Tower, crossing the Mae Fah Luang Bridge. There's no direct public songthaew route, so use a ride-hailing app or share the map pin with a driver.
   - q: What's the price range?
-    a: >-
-      It sits at a mid-range price level (2 out of 4) — coffee and pastries are
-      inexpensive, while pasta, steaks, and cocktails push the bill higher.
-      Exact prices vary seasonally, so confirm current menu pricing on-site.
+    a: It sits at a mid-range price level (2 out of 4). Coffee and pastries are inexpensive, while pasta, steaks, and cocktails push the bill higher. Exact prices vary seasonally, so confirm current menu pricing on-site.
   - q: What's the best time of day to visit?
-    a: >-
-      Late afternoon through sunset is ideal for riverside garden seating and a
-      bar-to-dinner transition. Mornings are quieter for a relaxed brunch with
-      fewer crowds.
+    a: Late afternoon through sunset is ideal for riverside garden seating and a bar-to-dinner transition. Mornings are quieter for a relaxed brunch with fewer crowds.
   - q: How long should I plan to stay?
-    a: >-
-      Budget at least 1.5–2 hours if you're having a full meal, longer if you
-      want to linger in the garden or catch the sunset over the river.
+    a: Budget at least 1.5–2 hours if you're having a full meal, longer if you want to linger in the garden or catch the sunset over the river.
   - q: What's nearby to combine with a visit?
-    a: >-
-      Wat Rong Khun (White Temple) and Baan Dam Museum (Black House) are both
-      within a reasonable drive north of the city, making a natural half-day
-      loop that ends with a meal here.
+    a: Wat Rong Khun (White Temple) and Baan Dam Museum (Black House) are both within a reasonable drive north of the city, making a natural half-day loop that ends with a meal here.
 aiGenerated: true
 updatedDate: '2026-12-01'
 draft: true

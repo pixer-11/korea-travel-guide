@@ -1,9 +1,6 @@
 ---
 title: 'Pichola Lake: Udaipur Travel Guide (4.7★)'
-description: >-
-  Lake Pichola is Udaipur's centerpiece — an artificial lake from 1362 ringed by
-  ghats, palaces, and the Aravalli hills, best seen at sunset from a boat or a
-  rooftop café. 4.7★ (3,315 reviews) — what visitors say, hours, and tips.
+description: Lake Pichola is Udaipur's centerpiece — an artificial lake from 1362 ringed by ghats, palaces, and the Aravalli hills, best seen at sunset from a boat or a rooftop café. 4.7★ (3,315 reviews). What visitors say, hours, and tips.
 country: India
 region: Udaipur
 category: attraction

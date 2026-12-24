@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: sydney-chinatown-sydney
-srcHash: '3dabb545bfe5'
+srcHash: 'abf1d1028984'
 title: 'Barrio chino de Sídney: guía de viaje (4.3★)'
 description: 'El barrio chino de Sídney gira en torno a Dixon Street, en Haymarket: una calle peatonal flanqueada por arcos paifang, con restaurantes, panaderías y tiendas, a pocos pasos de Central Station y Darling Harbour. 4.3★ (7,926 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: 'El barrio chino de Sídney gira en torno a Dixon Street, en Haymarket: una calle peatonal flanqueada por arcos paifang, con restaurantes, panaderías y tiendas, a pocos pasos de Central Station y Darling Harbour. La calle está abierta las 24 horas. Todos los días, la franja más tranquila es de 7am–9am; los fines de semana conviene evitar el horario de 12pm–11pm, cuando se concentra la mayor afluencia.'

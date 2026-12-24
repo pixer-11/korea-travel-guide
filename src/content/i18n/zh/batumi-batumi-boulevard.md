@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: batumi-batumi-boulevard
-srcHash: '59eb96a96d79'
+srcHash: 'c2043db936b9'
 title: 巴统海滨大道旅行指南（4.8★）
 description: 巴统海滨大道是沿黑海岸边延伸的狭长滨海公园，评分4.8★（15,643条评价）。本文汇总游客评价、开放时间和实用贴士。
 quickAnswer: 巴统海滨大道是一条沿巴统黑海岸边延伸的狭长滨海公园。它从老城的尼科洛兹·巴拉塔什维利街（Nikoloz Baratashvili Street）一带起步，经过字母塔和阿里与尼诺雕塑，继续向前延伸。人最少的时段，工作日一般是早上7点至9点，周末是早上7点至10点。周末中午前后步道上最拥挤，最好避开。

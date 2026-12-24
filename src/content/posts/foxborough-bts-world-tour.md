@@ -30,7 +30,7 @@ faq:
   - q: How early should I arrive on show day?
     a: For concerts of this scale, Gillette's gates typically open a few hours before the announced set time, and security screening and merchandise lines for major tours move slowly. Exact gate times were not part of the announcement.
   - q: Is this the same tour stopping elsewhere in the US?
-    a: Yes — after Foxborough, the tour was booked into AT&T Stadium in Arlington, Texas on August 15–16, 2026, as part of the same 79-date global run.
+    a: Yes, after Foxborough, the tour was booked into AT&T Stadium in Arlington, Texas on August 15–16, 2026, as part of the same 79-date global run.
 aiGenerated: true
 draft: false
 eventRecurring: false

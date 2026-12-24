@@ -1,6 +1,6 @@
 ---
 title: 'DDUCKPIN: Mumbai Travel Guide'
-description: 'DDUCKPIN in Mumbai, India — a new/trending spot: what it is, where it is, and how to visit.'
+description: DDUCKPIN, inside Infiniti Mall in Malad, is India's first duckpin bowling bistro, a compact-lane bowling concept from North America paired with a café, bar and karaoke rooms.
 country: India
 region: Mumbai
 category: trendy

@@ -79,30 +79,15 @@ quickAnswer: >-
   the dinner rush, and expect to share tables or wait if you arrive after 8pm.
 faq:
   - q: Do I need a reservation at Flavors Grill Abu Dhabi?
-    a: >-
-      It's typically a walk-in restaurant rather than one requiring formal
-      bookings, but given its high review volume, arriving right at opening for
-      lunch or dinner improves your chance of quick seating.
+    a: It's typically a walk-in restaurant rather than one requiring formal bookings, but given its high review volume, arriving right at opening for lunch or dinner improves your chance of quick seating.
   - q: How much does a meal cost?
-    a: >-
-      The listed price level is mid-range (roughly level 3 out of 4), suggesting
-      a full platter meal is moderately priced rather than budget or luxury —
-      confirm current menu prices on the day since these change.
+    a: The listed price level is mid-range (roughly level 3 out of 4), suggesting a full platter meal is moderately priced rather than budget or luxury. Confirm current menu prices on the day since these change.
   - q: How do I get to Mina Street / Mina Zayed without a car?
-    a: >-
-      Abu Dhabi has no metro, so taxis or ride-hailing apps like Careem and Uber
-      are the most practical way to reach the port district from downtown or the
-      Corniche, typically 15–25 minutes.
+    a: Abu Dhabi has no metro, so taxis or ride-hailing apps like Careem and Uber are the most practical way to reach the port district from downtown or the Corniche, typically 15–25 minutes.
   - q: What's the best time to avoid crowds?
-    a: >-
-      Weekday afternoons (Tuesday–Wednesday, 1–3pm) are calmer than
-      Thursday–Saturday evenings, which are the busiest slots for a restaurant
-      this popular.
+    a: Weekday afternoons (Tuesday–Wednesday, 1–3pm) are calmer than Thursday–Saturday evenings, which are the busiest slots for a restaurant this popular.
   - q: What should I order?
-    a: >-
-      Charcoal-grilled staples like mixed grill platters, shish tawook, lamb
-      chops, and kofta served with garlic sauce, hummus, and flatbread are the
-      core of this style of grill house.
+    a: Charcoal-grilled staples like mixed grill platters, shish tawook, lamb chops, and kofta served with garlic sauce, hummus, and flatbread are the core of this style of grill house.
 aiGenerated: true
 updatedDate: '2026-11-21'
 ---

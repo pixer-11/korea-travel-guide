@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: paju-dora-observatory
-srcHash: 'ac73b1f4cf7d'
+srcHash: '6ce449d20788'
 title: 'Observatorio de Dora: guía de viaje de Paju (4.5★)'
 description: 'En lo alto de una colina de Paju, dentro de la Zona de Control Civil, el Observatorio de Dora permite asomarse a Corea del Norte por encima de la DMZ. 4.5★ (4,594 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En lo alto de una colina de Paju, dentro de la Zona de Control Civil, el Observatorio de Dora permite asomarse a Corea del Norte por encima de la DMZ. Solo se llega en una visita de seguridad organizada a la DMZ desde Imjingak, y es imprescindible llevar el pasaporte. Actualmente abre de martes a domingo de 9am a 5pm y cierra los lunes. La franja más tranquila suele ser la de 9am a 10am; los fines de semana, entre las 11am y las 4pm, hay más afluencia.

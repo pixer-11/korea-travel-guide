@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: matsuyama-dogo-onsen-main-building
-srcHash: '681057430afc'
+srcHash: 'd0634b8b4c20'
 title: 'Edificio principal de Dogo Onsen: guía de viaje de Matsuyama (4.2★)'
 description: En el barrio de Dogo, en Matsuyama, se alza el edificio principal de Dogo Onsen, una casa de baños de madera de tres plantas construida en 1894. Abre todos los días de 6:00am a 11:00pm y se encuentra a pocos pasos de la estación de tranvía Dogo Onsen. Con una valoración de 4.2★ (16,763 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: El edificio principal de Dogo Onsen es una casa de baños de madera de tres plantas que data de 1894 y se encuentra en el barrio de Dogo, en Matsuyama. Abre a diario de 6:00am a 11:00pm y queda a un breve paseo de la estación de tranvía Dogo Onsen. Según la afluencia habitual, las franjas más tranquilas son de 7am a 10am y de 10pm a 11pm entre semana, y de 7am a 9am y de 10pm a 11pm en fin de semana. Los sábados y domingos, la mayor aglomeración se concentra entre las 12pm y las 9pm, de modo que conviene acudir a primera hora de la mañana o ya entrada la noche.

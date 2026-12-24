@@ -1,9 +1,6 @@
 ---
 title: 'Puy du Fou España: Toledo Travel Guide (4.5★)'
-description: >-
-  Puy du Fou España is a historical theme park just outside Toledo, off the
-  CM-40 at exit 13, built around big outdoor stage shows rather than rides. 4.5★
-  (35,576 reviews) — what visitors say, hours, and tips.
+description: Puy du Fou España is a historical theme park just outside Toledo, off the CM-40 at exit 13, built around big outdoor stage shows rather than rides. 4.5★ (35,576 reviews). What visitors say, hours, and tips.
 country: Spain
 region: Toledo
 category: attraction

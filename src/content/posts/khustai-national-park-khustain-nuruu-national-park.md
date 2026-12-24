@@ -1,6 +1,6 @@
 ---
 title: "Khustain Nuruu National Park: Khustai National Park Travel Guide"
-description: "Khustain Nuruu National Park (Khustai National Park) is in Töv Province, roughly a two-hour drive west of Ulaanbaatar, and it's the best-known place in Mongolia to see wild Przewalski's horses, or takhi. 4.5★ (156 reviews) — what visitors say, hours, and tips."
+description: Khustain Nuruu National Park (Khustai National Park) is in Töv Province, roughly a two-hour drive west of Ulaanbaatar, and it's the best-known place in Mongolia to see wild Przewalski's horses, or takhi. 4.5★ (156 reviews). What visitors say, hours, and tips.
 country: "Mongolia"
 region: "Khustai National Park"
 category: "attraction"

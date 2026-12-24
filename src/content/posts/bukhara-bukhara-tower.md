@@ -1,10 +1,6 @@
 ---
 title: 'Bukhara Tower: Travel Guide (4.1★)'
-description: >-
-  Bukhara Tower is a modern observation/water tower on the edge of the old city,
-  open daily 8am–10pm, and it's the easiest way to see Bukhara's mud-brick
-  skyline and desert horizon from above. 4.1★ (228 reviews) — what visitors say,
-  hours, and tips.
+description: Bukhara Tower is a modern observation/water tower on the edge of the old city, open daily 8am–10pm, and it's the easiest way to see Bukhara's mud-brick skyline and desert horizon from above. 4.1★ (228 reviews). What visitors say, hours, and tips.
 country: Uzbekistan
 region: Bukhara
 category: hidden-gem
@@ -60,12 +56,7 @@ place:
 tags:
   - bukhara
   - hidden gem
-quickAnswer: >-
-  Bukhara Tower is a modern observation/water tower on the edge of the old city,
-  open daily 8am–10pm, and it's the easiest way to see Bukhara's mud-brick
-  skyline and desert horizon from above. Go early — weekends stay calmest from
-  8–9am, before the 9–11am and 4–5pm crowd windows fill in. Budget 45–60 minutes
-  including the ride up and a slow lap of the deck.
+quickAnswer: Bukhara Tower is a modern observation/water tower on the edge of the old city, open daily 8am–10pm, and it's the easiest way to see Bukhara's mud-brick skyline and desert horizon from above. Go early. Weekends stay calmest from 8–9am, before the 9–11am and 4–5pm crowd windows fill in. Budget 45–60 minutes including the ride up and a slow lap of the deck.
 faq:
   - q: What are the opening hours for Bukhara Tower?
     a: >-

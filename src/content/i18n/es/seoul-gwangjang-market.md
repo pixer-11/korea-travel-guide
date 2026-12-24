@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: seoul-gwangjang-market
-srcHash: '2992826037e8'
+srcHash: '7f741d031083'
 title: 'Mercado de Gwangjang: guía de viaje de Seúl'
 description: 'El mercado de Gwangjang, en Jongno-gu, es el mercado tradicional más antiguo de Seúl (abierto en 1905) y todo un referente de la comida callejera: hay que ir directo al callejón gastronómico a probar el bindaetteok (panqueque de judía mungo), el mayak gimbap (el "gimbap adictivo") y el yukhoe (tartar de ternera al estilo coreano).'
 quickAnswer: 'El mercado de Gwangjang, en Jongno-gu, es el mercado tradicional más antiguo de Seúl (abierto en 1905) y todo un referente de la comida callejera: hay que ir directo al callejón gastronómico a probar el bindaetteok (panqueque de judía mungo), el mayak gimbap (el "gimbap adictivo") y el yukhoe (tartar de ternera al estilo coreano). Para llegar, la mejor opción es la estación de Jongno 5(o)-ga (Línea 1, salida 8); conviene ir a media mañana para esquivar tanto la avalancha del almuerzo como los grupos turísticos de la noche. Conviene reservar entre 1 y 2 horas para completar un recorrido de degustación, cuyo coste resulta medio para la ciudad; se puede pagar en efectivo, aunque hoy en día la mayoría de los puestos también acepta tarjeta.'

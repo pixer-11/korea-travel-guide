@@ -47,28 +47,15 @@ quickAnswer: >-
   exits toward the river.
 faq:
   - q: Is there an entrance fee for the Bund?
-    a: >-
-      No — it's a free, open public promenade accessible 24 hours a day. Only
-      side attractions like the Bund Sightseeing Tunnel or river cruises charge
-      separately.
+    a: No, it's a free, open public promenade accessible 24 hours a day. Only side attractions like the Bund Sightseeing Tunnel or river cruises charge separately.
   - q: What's the nearest metro station?
-    a: >-
-      East Nanjing Road Station on Metro Lines 2 and 10, then a 10–15 minute
-      walk east along Nanjing Road toward the river.
+    a: East Nanjing Road Station on Metro Lines 2 and 10, then a 10–15 minute walk east along Nanjing Road toward the river.
   - q: How long should I plan to spend there?
-    a: >-
-      Most visitors spend 1–2 hours walking the full 1,500-meter promenade and
-      taking photos; add extra time if combining with a river cruise or a
-      rooftop bar visit at the Peace Hotel.
+    a: Most visitors spend 1–2 hours walking the full 1,500-meter promenade and taking photos; add extra time if combining with a river cruise or a rooftop bar visit at the Peace Hotel.
   - q: What's the best time of day to visit?
-    a: >-
-      Just before and after sunset, when the colonial buildings and Pudong's
-      skyline are both illuminated; early morning is the quietest alternative.
+    a: Just before and after sunset, when the colonial buildings and Pudong's skyline are both illuminated; early morning is the quietest alternative.
   - q: What else is nearby?
-    a: >-
-      Nanjing Road Pedestrian Street connects directly to the Bund, and Yuyuan
-      Garden and the Old City God Temple area are a short taxi ride to the
-      south.
+    a: Nanjing Road Pedestrian Street connects directly to the Bund, and Yuyuan Garden and the Old City God Temple area are a short taxi ride to the south.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-17'

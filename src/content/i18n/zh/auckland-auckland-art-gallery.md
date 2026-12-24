@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: auckland-auckland-art-gallery
-srcHash: '785036bf285b'
+srcHash: 'c33b34a57032'
 title: 奥克兰美术馆旅行指南（4.6★）
 description: 奥克兰美术馆（Toi o Tāmaki）坐落在奥克兰市中心的基奇纳街（Kitchener Street），紧挨着艾伯特公园。评分4.6★（6,776条评价），本文汇总游客评价、开放时间和参观建议。
 quickAnswer: 奥克兰美术馆（Toi o Tāmaki）坐落在奥克兰市中心的基奇纳街（Kitchener Street），紧挨着艾伯特公园。这里拥有新西兰规模最大的公共艺术收藏，其中包括重要的毛利人肖像画作，目前开放时间为10:00–17:00。周末12:00–16:00人最多。想避开人潮，可以选在任意一天的10:00–11:00到馆，工作日也可以16:00–17:00再来。

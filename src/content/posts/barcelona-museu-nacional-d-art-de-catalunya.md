@@ -1,10 +1,6 @@
 ---
 title: 'Museu Nacional d''Art de Catalunya: Barcelona Travel Guide'
-description: >-
-  The MNAC sits inside the Palau Nacional on Montjuïc, and the single best
-  reason to go is its Romanesque collection — a set of 11th- and 12th-century
-  Pyrenean church murals unlike anything else in the world. 4.7★ (40,218
-  reviews) — what visitors say, hours, and tips.
+description: The MNAC sits inside the Palau Nacional on Montjuïc, and the single best reason to go is its Romanesque collection — a set of 11th- and 12th-century Pyrenean church murals unlike anything else in the world. 4.7★ (40,218 reviews). What visitors say, hours, and tips.
 country: Spain
 region: Barcelona
 category: attraction
@@ -55,32 +51,15 @@ quickAnswer: >-
   keeps shorter hours on Sundays.
 faq:
   - q: How do I get to the MNAC by metro?
-    a: >-
-      Take Metro Line 1 or Line 3 to Plaça Espanya, then walk about 15 minutes
-      uphill through the Fira gardens and fountains to the Palau Nacional. Buses
-      150 and 55 stop closer to the entrance if you'd rather avoid the climb.
+    a: Take Metro Line 1 or Line 3 to Plaça Espanya, then walk about 15 minutes uphill through the Fira gardens and fountains to the Palau Nacional. Buses 150 and 55 stop closer to the entrance if you'd rather avoid the climb.
   - q: How long should I spend at the museum?
-    a: >-
-      Budget two to three hours for a proper visit, prioritizing the Romanesque
-      murals and the Modernisme rooms. Add extra time if you also want to see
-      the temporary exhibitions or linger on the terrace for the view.
+    a: Budget two to three hours for a proper visit, prioritizing the Romanesque murals and the Modernisme rooms. Add extra time if you also want to see the temporary exhibitions or linger on the terrace for the view.
   - q: What is the museum most famous for?
-    a: >-
-      Its Romanesque collection — 11th- and 12th-century murals removed intact
-      from small Pyrenean churches and reassembled in replica apses — is
-      considered one of the finest of its kind in the world. The Catalan
-      Modernisme galleries are its other major draw.
+    a: Its Romanesque collection (11th- and 12th-century murals removed intact from small Pyrenean churches and reassembled in replica apses) is considered one of the finest of its kind in the world. The Catalan Modernisme galleries are its other major draw.
   - q: When is the best time to go to avoid crowds?
-    a: >-
-      Aim to arrive in the late afternoon, roughly two hours before closing,
-      when tour groups have thinned out. The museum is closed on Mondays, and
-      Sunday hours tend to be shorter than other days, so confirm the current
-      schedule before you go.
+    a: Aim to arrive in the late afternoon, roughly two hours before closing, when tour groups have thinned out. The museum is closed on Mondays, and Sunday hours tend to be shorter than other days, so confirm the current schedule before you go.
   - q: What else is nearby on Montjuïc?
-    a: >-
-      The Fundació Joan Miró, the Olympic Stadium, and the cable car to Montjuïc
-      Castle are all within easy walking distance, and the Font Màgica fountain
-      show runs on the terraces below the museum on weekend evenings.
+    a: The Fundació Joan Miró, the Olympic Stadium, and the cable car to Montjuïc Castle are all within easy walking distance, and the Font Màgica fountain show runs on the terraces below the museum on weekend evenings.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-27'

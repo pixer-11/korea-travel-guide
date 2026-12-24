@@ -1,6 +1,6 @@
 ---
 title: "Sky Garden: London Travel Guide (4.6★)"
-description: "Sky Garden sits at the top of the Walkie Talkie tower at 1 Sky Garden Walk in the City of London, a short walk from Monument station, and entry to the public garden works on free timed tickets booked ahead on the official website. 4.6★ (79,363 reviews) — what visitors say, hours, and tips."
+description: Sky Garden sits at the top of the Walkie Talkie tower at 1 Sky Garden Walk in the City of London, a short walk from Monument station, and entry to the public garden works on free timed tickets booked ahead on the official website. 4.6★ (79,363 reviews). What visitors say, hours, and tips.
 country: "United Kingdom"
 region: "London"
 category: "attraction"

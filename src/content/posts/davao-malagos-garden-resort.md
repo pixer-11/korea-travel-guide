@@ -1,10 +1,6 @@
 ---
 title: 'Malagos Garden Resort: Davao Travel Guide (4.4★)'
-description: >-
-  Malagos Garden Resort sits in the Baguio District up in the hills above
-  Calinan, about 40 minutes to an hour from downtown Davao City, and it's open
-  daily from 6am to 9pm. 4.4★ (1,903 reviews) — what visitors say, hours, and
-  tips.
+description: Malagos Garden Resort sits in the Baguio District up in the hills above Calinan, about 40 minutes to an hour from downtown Davao City, and it's open daily from 6am to 9pm. 4.4★ (1,903 reviews). What visitors say, hours, and tips.
 country: Philippines
 region: Davao
 category: attraction

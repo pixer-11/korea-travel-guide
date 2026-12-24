@@ -1,9 +1,6 @@
 ---
 title: 'Bonsecours Market: Montreal Travel Guide (4.1★)'
-description: >-
-  Bonsecours Market sits at 350 Rue Saint-Paul East in Old Montreal, a domed
-  1840s market hall now filled with Quebec design boutiques, art galleries and
-  restaurants. 4.1★ (8,553 reviews) — what visitors say, hours, and tips.
+description: Bonsecours Market sits at 350 Rue Saint-Paul East in Old Montreal, a domed 1840s market hall now filled with Quebec design boutiques, art galleries and restaurants. 4.1★ (8,553 reviews). What visitors say, hours, and tips.
 country: Canada
 region: Montreal
 category: hidden-gem

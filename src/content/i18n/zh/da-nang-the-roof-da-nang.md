@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: da-nang-the-roof-da-nang
-srcHash: 'd651b7a4ae59'
+srcHash: 'ba32fb607790'
 title: 岘港 The Roof 旅行指南（4.8★）
 description: The Roof - Da Nang 是一家中等价位的鸡尾酒吧，位于安海坊（An Hải）1a Võ Nguyên Giáp，就在濒临南海的滨海大道上。评分4.8★（2,091条评价），本文汇总游客评价、营业时间和实用建议。
 quickAnswer: The Roof - Da Nang 是一家中等价位的鸡尾酒吧，坐落在安海坊（An Hải）濒临南海的滨海大道上，地址为1a Võ Nguyên Giáp。无论工作日还是周末，下午2点至5点都是店里最清静的时段。周末晚上8点至11点客人最多，最好避开。

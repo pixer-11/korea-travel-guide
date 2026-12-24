@@ -1,6 +1,6 @@
 ---
 title: "Wynn Palace: Cotai Travel Guide (4.6★)"
-description: "Wynn Palace in Cotai, Macau is a resort-casino on Avenida da Nave Desportiva. 4.6★ (9,207 reviews) — what visitors say, hours, and tips."
+description: Wynn Palace in Cotai, Macau is a resort-casino on Avenida da Nave Desportiva. 4.6★ (9,207 reviews). What visitors say, hours, and tips.
 country: "Macau"
 region: "Cotai"
 category: "trendy"

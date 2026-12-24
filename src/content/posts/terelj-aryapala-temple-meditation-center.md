@@ -1,6 +1,6 @@
 ---
 title: "Aryapala Temple Meditation Center: Terelj Travel Guide"
-description: "Aryapala Temple Meditation Center sits on a rocky hillside in Gorkhi-Terelj National Park, a short drive past Turtle Rock and roughly 70 km from central Ulaanbaatar. 4.6★ (474 reviews) — what visitors say, hours, and tips."
+description: Aryapala Temple Meditation Center sits on a rocky hillside in Gorkhi-Terelj National Park, a short drive past Turtle Rock and roughly 70 km from central Ulaanbaatar. 4.6★ (474 reviews). What visitors say, hours, and tips.
 country: "Mongolia"
 region: "Terelj"
 category: "attraction"

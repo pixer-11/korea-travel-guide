@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: madrid-mache
-srcHash: '96ea347a2338'
+srcHash: '608155a6fbc0'
 title: 'Maché: guía de viaje de Madrid'
-description: 'Maché, en el Barrio de las Letras de Madrid, es uno de los locales de moda del momento: qué es, dónde está y cómo planear la visita.'
+description: Maché es un restaurante y coctelería del Barrio de las Letras de Madrid que combina raíces de la cocina española con sabores internacionales y que, las noches de fin de semana, se transforma en un bar con música en vivo.
 quickAnswer: Maché es un restaurante y coctelería del Barrio de las Letras de Madrid que combina raíces de la cocina española con sabores internacionales y que, las noches de fin de semana, se transforma en un bar con música en vivo. Conviene plantearlo como un plan que empieza con la cena y deriva en copas, más que como una comida rápida; si se quiere mesa antes de que el local se llene para la música, es mejor reservar con antelación. Antes de ir, conviene confirmar directamente con Maché el horario y la política de reservas vigentes, ya que ambos pueden variar según la temporada.
 faq:
   - q: ¿Dónde está exactamente Maché?

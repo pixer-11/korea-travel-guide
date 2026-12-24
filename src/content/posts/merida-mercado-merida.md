@@ -1,9 +1,6 @@
 ---
 title: 'Mercado Mérida: Merida Travel Guide (4.4★)'
-description: >-
-  Mercado Mérida is a well-reviewed market in Centro, Mérida, open 7:00 AM to
-  7:30 PM Monday to Saturday and 7:00 AM to 4:00 PM on Sunday. 4.4★ (1,600
-  reviews) — what visitors say, hours, and tips.
+description: Mercado Mérida is a well-reviewed market in Centro, Mérida, open 7:00 AM to 7:30 PM Monday to Saturday and 7:00 AM to 4:00 PM on Sunday. 4.4★ (1,600 reviews). What visitors say, hours, and tips.
 country: Mexico
 region: Merida
 category: hidden-gem

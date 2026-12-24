@@ -1,6 +1,6 @@
 ---
 title: "Central Plaza: Wan Chai Travel Guide (4.0★)"
-description: "Central Plaza in Wan Chai is a 374m, 78-floor skyscraper at 18 Harbour Road, reached on covered footbridges from Wan Chai MTR Station on the Island Line. 4.0★ (3,116 reviews) — what visitors say, hours, and tips."
+description: Central Plaza in Wan Chai is a 374m, 78-floor skyscraper at 18 Harbour Road, reached on covered footbridges from Wan Chai MTR Station on the Island Line. 4.0★ (3,116 reviews). What visitors say, hours, and tips.
 country: "Hong Kong"
 region: "Wan Chai"
 category: "hidden-gem"

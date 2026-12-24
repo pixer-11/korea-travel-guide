@@ -1,10 +1,6 @@
 ---
 title: 'Monkey Bay: Koh Phi Phi Travel Guide (4.2★)'
-description: >-
-  Monkey Bay is a small, cliff-hemmed cove off Koh Phi Phi Don, reachable only
-  by longtail boat, speedboat, or a rough overland trail — famous for the troop
-  of long-tailed macaques that patrols its narrow strip of sand. 4.2★ (1,767
-  reviews) — what visitors say, hours, and tips.
+description: Monkey Bay is a small, cliff-hemmed cove off Koh Phi Phi Don, reachable only by longtail boat, speedboat, or a rough overland trail — famous for the troop of long-tailed macaques that patrols its narrow strip of sand. 4.2★ (1,767 reviews). What visitors say, hours, and tips.
 country: Thailand
 region: Koh Phi Phi
 category: attraction

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: marina-bay-satay-by-the-bay
-srcHash: 'e8d93e694076'
+srcHash: '6671692178d6'
 title: 'Satay by the Bay: dónde comer en Marina Bay'
 description: 'Satay by the Bay es un food court al aire libre, al estilo de los puestos callejeros (hawker), dentro de Gardens by the Bay (18 Marina Gardens Dr, #01-19), célebre por su satay a la parrilla, aunque también reúne puestos de comida china, malaya, india y occidental.'
 quickAnswer: 'Satay by the Bay es un food court al aire libre, al estilo de los puestos callejeros (hawker), dentro de Gardens by the Bay (18 Marina Gardens Dr, #01-19), célebre por su satay a la parrilla, aunque también reúne puestos de comida china, malaya, india y occidental. Conviene ir a cenar temprano (entre las 17:30 y las 18:30) para adelantarse a las multitudes que llegan para el espectáculo de luces de Supertree Grove; los precios son los típicos de un puesto callejero, ideales para una comida abundante e informal en un entorno de jardín.'

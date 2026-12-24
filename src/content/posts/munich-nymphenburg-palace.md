@@ -1,9 +1,6 @@
 ---
 title: 'Nymphenburg Palace: Munich Travel Guide (4.6★)'
-description: >-
-  Nymphenburg Palace sits in Munich's Neuhausen-Nymphenburg district, about 20
-  minutes west of the centre on Tram 17. 4.6★ (40,690 reviews) — what visitors
-  say, hours, and tips.
+description: Nymphenburg Palace sits in Munich's Neuhausen-Nymphenburg district, about 20 minutes west of the centre on Tram 17. 4.6★ (40,690 reviews). What visitors say, hours, and tips.
 country: Germany
 region: Munich
 category: attraction

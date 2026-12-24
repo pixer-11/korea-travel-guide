@@ -1,10 +1,6 @@
 ---
 title: 'Diamond Beach: Nusa Penida Travel Guide (4.7★)'
-description: >-
-  Diamond Beach sits on Nusa Penida's southeast coast near Pejukutan village,
-  reached via a steep staircase (roughly 300+ steps) carved into the cliffside
-  down to white sand and turquoise water. 4.7★ (9,815 reviews) — what visitors
-  say, hours, and tips.
+description: Diamond Beach sits on Nusa Penida's southeast coast near Pejukutan village, reached via a steep staircase (roughly 300+ steps) carved into the cliffside down to white sand and turquoise water. 4.7★ (9,815 reviews). What visitors say, hours, and tips.
 country: Indonesia
 region: Nusa Penida
 category: attraction
@@ -77,30 +73,15 @@ quickAnswer: >-
   once you factor in the descent, the beach itself, and the climb back up.
 faq:
   - q: How many steps are there to Diamond Beach?
-    a: >-
-      The staircase runs several hundred steps down the cliff — plan on 15-20
-      minutes descending and closer to 30 minutes climbing back, longer with
-      rest stops in the heat.
+    a: The staircase runs several hundred steps down the cliff. Plan on 15-20 minutes descending and closer to 30 minutes climbing back, longer with rest stops in the heat.
   - q: When is the quietest time to visit?
-    a: >-
-      The beach stays calm 7am–9am and 4pm–6pm on both weekdays and weekends;
-      the windows to avoid are 10am–2pm on weekdays and 10am–3pm on weekends,
-      when tour groups peak.
+    a: The beach stays calm 7am–9am and 4pm–6pm on both weekdays and weekends; the windows to avoid are 10am–2pm on weekdays and 10am–3pm on weekends, when tour groups peak.
   - q: Can you swim at Diamond Beach?
-    a: >-
-      Wading near shore is fine on calm days, but currents are strong — this
-      isn't considered a safe swimming beach, so stay shallow and skip it if the
-      surf looks rough.
+    a: Wading near shore is fine on calm days, but currents are strong. This isn't considered a safe swimming beach, so stay shallow and skip it if the surf looks rough.
   - q: How do I get to Diamond Beach without a car?
-    a: >-
-      There's no public transit on Nusa Penida; rent a scooter or hire a driver
-      from Sampalan or Toyapakeh harbor, roughly 45-60 minutes with some unpaved
-      road near the end.
+    a: There's no public transit on Nusa Penida; rent a scooter or hire a driver from Sampalan or Toyapakeh harbor, roughly 45-60 minutes with some unpaved road near the end.
   - q: What else is nearby?
-    a: >-
-      Atuh Beach and the Thousand Islands viewpoint are close by and often
-      visited in the same trip since they share the same general access road and
-      parking area.
+    a: Atuh Beach and the Thousand Islands viewpoint are close by and often visited in the same trip since they share the same general access road and parking area.
 aiGenerated: true
 draft: false
 updatedDate: '2026-10-13'

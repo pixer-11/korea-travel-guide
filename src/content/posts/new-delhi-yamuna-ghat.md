@@ -1,10 +1,6 @@
 ---
 title: 'Yamuna Ghat: New Delhi Travel Guide (4.1★)'
-description: >-
-  Yamuna Ghat, near Kashmere Gate, is the riverside staircase where Delhi comes
-  to feed thousands of migratory seagulls at sunrise and where priests perform
-  daily aarti along the water. 4.1★ (6,027 reviews) — what visitors say, hours,
-  and tips.
+description: Yamuna Ghat, near Kashmere Gate, is the riverside staircase where Delhi comes to feed thousands of migratory seagulls at sunrise and where priests perform daily aarti along the water. 4.1★ (6,027 reviews). What visitors say, hours, and tips.
 country: India
 region: New Delhi
 category: attraction
@@ -72,28 +68,15 @@ quickAnswer: >-
   unglamorous stretch of the Yamuna itself.
 faq:
   - q: What's the best time to see the seagulls at Yamuna Ghat?
-    a: >-
-      Winter mornings, roughly November through February, right around sunrise,
-      when thousands of migratory gulls flock to feed. Bring bread or puffed
-      rice to feed them.
+    a: Winter mornings, roughly November through February, right around sunrise, when thousands of migratory gulls flock to feed. Bring bread or puffed rice to feed them.
   - q: How do I get to Yamuna Ghat?
-    a: >-
-      Take the metro to Kashmere Gate station (Red, Yellow, or Violet Line),
-      then a short auto-rickshaw ride to the ghat — drivers recognize it as
-      'Yamuna Ghat' or 'Seagull Point.'
+    a: Take the metro to Kashmere Gate station (Red, Yellow, or Violet Line), then a short auto-rickshaw ride to the ghat — drivers recognize it as 'Yamuna Ghat' or 'Seagull Point.'
   - q: When is Yamuna Ghat least crowded?
-    a: >-
-      Weekends are busy from 7am to 10pm. The forecast flags no quiet hour on
-      weekends, and a late-evening visit misses the gulls and daylight anyway.
+    a: Weekends are busy from 7am to 10pm. The forecast flags no quiet hour on weekends, and a late-evening visit misses the gulls and daylight anyway.
   - q: Is Yamuna Ghat open 24 hours?
-    a: >-
-      Most days, yes, but hours vary — Thursday it's open 1:30am–8pm, and
-      Friday–Saturday 7am–9pm. Check the current schedule before a late-night or
-      early visit.
+    a: Most days, yes, but hours vary. Thursday it's open 1:30am–8pm, and Friday–Saturday 7am–9pm. Check the current schedule before a late-night or early visit.
   - q: Is the river itself clean or swimmable?
-    a: >-
-      No — this stretch of the Yamuna is heavily polluted. Visitors come for the
-      seagull spectacle and religious ceremonies, not for the water quality.
+    a: No, this stretch of the Yamuna is heavily polluted. Visitors come for the seagull spectacle and religious ceremonies, not for the water quality.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-22'

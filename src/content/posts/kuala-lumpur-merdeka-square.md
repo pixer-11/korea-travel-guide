@@ -66,32 +66,15 @@ quickAnswer: >-
   Abdul Samad Building and Masjid Jamek, both a short walk away.
 faq:
   - q: How do I get to Merdeka Square by public transport?
-    a: >-
-      Take the LRT to Masjid Jamek station (Kelana Jaya or Ampang/Sri Petaling
-      lines) and follow signs to Dataran Merdeka — it's a 2-minute walk from the
-      exit. Pasar Seni LRT station also works and is about 10 minutes on foot.
+    a: Take the LRT to Masjid Jamek station (Kelana Jaya or Ampang/Sri Petaling lines) and follow signs to Dataran Merdeka. It's a 2-minute walk from the exit. Pasar Seni LRT station also works and is about 10 minutes on foot.
   - q: Is there an entrance fee?
-    a: >-
-      No, the square itself is free and open 24 hours a day, with no gates or
-      tickets. Some nearby attractions, like the City Gallery, may charge a
-      small admission fee separately.
+    a: No, the square itself is free and open 24 hours a day, with no gates or tickets. Some nearby attractions, like the City Gallery, may charge a small admission fee separately.
   - q: When is Merdeka Square least crowded?
-    a: >-
-      Weekdays it's quietest between 7am and 8am, and on weekends between 7am
-      and 9am. Avoid weekend afternoons and evenings, especially 4pm to 11pm,
-      when it's at its busiest.
+    a: Weekdays it's quietest between 7am and 8am, and on weekends between 7am and 9am. Avoid weekend afternoons and evenings, especially 4pm to 11pm, when it's at its busiest.
   - q: How much time should I plan for a visit?
-    a: >-
-      Most people spend 20–40 minutes at the square itself, longer if you linger
-      for photos of the Sultan Abdul Samad Building or catch a flag ceremony.
-      Combine it with Masjid Jamek or the river confluence nearby for a half-day
-      outing.
+    a: Most people spend 20–40 minutes at the square itself, longer if you linger for photos of the Sultan Abdul Samad Building or catch a flag ceremony. Combine it with Masjid Jamek or the river confluence nearby for a half-day outing.
   - q: What else is within walking distance?
-    a: >-
-      The Sultan Abdul Samad Building and Royal Selangor Club border the square
-      directly, Masjid Jamek and the Klang-Gombak river confluence are a few
-      minutes north, and central shophouse streets with food stalls lie just to
-      the east.
+    a: The Sultan Abdul Samad Building and Royal Selangor Club border the square directly, Masjid Jamek and the Klang-Gombak river confluence are a few minutes north, and central shophouse streets with food stalls lie just to the east.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-12'

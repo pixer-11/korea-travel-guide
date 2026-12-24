@@ -1,6 +1,6 @@
 ---
 title: "Shree Swaminarayan Temple: Cardiff Travel Guide (4.7★)"
-description: "Shree Swaminarayan Temple in Cardiff sits at 4 Merches Place in the Grangetown and Riverside area, a short walk south of Cardiff Central station. 4.7★ (233 reviews) — what visitors say, hours, and tips."
+description: Shree Swaminarayan Temple in Cardiff sits at 4 Merches Place in the Grangetown and Riverside area, a short walk south of Cardiff Central station. 4.7★ (233 reviews). What visitors say, hours, and tips.
 country: "United Kingdom"
 region: "Cardiff"
 category: "attraction"

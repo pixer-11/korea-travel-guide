@@ -1,9 +1,6 @@
 ---
 title: 'Hofgarten: Düsseldorf Travel Guide (4.6★)'
-description: >-
-  The Hofgarten is Düsseldorf's central park, a long green strip linking the
-  Altstadt and Königsallee to Schloss Jägerhof in Stadtbezirk 1, and it is open
-  24 hours. 4.6★ (7,373 reviews) — what visitors say, hours, and tips.
+description: The Hofgarten is Düsseldorf's central park, a long green strip linking the Altstadt and Königsallee to Schloss Jägerhof in Stadtbezirk 1, and it is open 24 hours. 4.6★ (7,373 reviews). What visitors say, hours, and tips.
 country: Germany
 region: Düsseldorf
 category: attraction

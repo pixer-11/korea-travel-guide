@@ -1,9 +1,6 @@
 ---
 title: 'Edfu Temple: Travel Guide (4.8★)'
-description: >-
-  Edfu Temple, the Ptolemaic Temple of Horus in the town of Edfu between Luxor
-  and Aswan, is the most complete ancient Egyptian temple still standing. 4.8★
-  (7,543 reviews) — what visitors say, hours, and tips.
+description: Edfu Temple, the Ptolemaic Temple of Horus in the town of Edfu between Luxor and Aswan, is the most complete ancient Egyptian temple still standing. 4.8★ (7,543 reviews). What visitors say, hours, and tips.
 country: Egypt
 region: Edfu
 category: hidden-gem

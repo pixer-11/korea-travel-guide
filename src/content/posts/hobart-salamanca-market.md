@@ -1,9 +1,6 @@
 ---
 title: 'Salamanca Market: Hobart Travel Guide (4.5★)'
-description: >-
-  Salamanca Market runs on Salamanca Place in Hobart every Saturday from 8:30am
-  to 3pm, and it is closed every other day of the week. 4.5★ (13,600 reviews) —
-  what visitors say, hours, and tips.
+description: Salamanca Market runs on Salamanca Place in Hobart every Saturday from 8:30am to 3pm, and it is closed every other day of the week. 4.5★ (13,600 reviews). What visitors say, hours, and tips.
 country: Australia
 region: Hobart
 category: hidden-gem

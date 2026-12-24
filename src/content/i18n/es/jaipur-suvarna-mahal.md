@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: jaipur-suvarna-mahal
-srcHash: '89114b440c38'
+srcHash: '16158e71a4a4'
 title: 'Suvarna Mahal: dónde comer en Jaipur'
 description: Suvarna Mahal es el comedor insignia dentro del Rambagh Palace (antigua residencia del maharajá, hoy un hotel Taj) en Bhawani Singh Road, en Jaipur — ideal para una cena tranquila de platos degustación de la cocina real rajastaní y del norte de la India, en un salón dorado iluminado por candelabros.
 quickAnswer: Suvarna Mahal es el comedor insignia dentro del Rambagh Palace (antigua residencia del maharajá, hoy un hotel Taj) en Bhawani Singh Road, en Jaipur — ideal para una cena tranquila de platos degustación de la cocina real rajastaní y del norte de la India, en un salón dorado iluminado por candelabros. Reserva mesa con al menos unos días de antelación, viste de manera elegante-informal o más formal, y reserva entre dos y tres horas; esto es un lujo ocasional, no una comida rápida.
 faq:
   - q: ¿Necesito reserva en Suvarna Mahal?
-    a: Sí — reserva con antelación, idealmente unos días antes, y con más margen aún durante la temporada alta de invierno en Jaipur (noviembre-febrero) o la temporada de bodas, ya que es un comedor muy conocido dentro de un concurrido hotel palacio.
+    a: Sí, reserva con antelación, idealmente unos días antes, y con más margen aún durante la temporada alta de invierno en Jaipur (noviembre-febrero) o la temporada de bodas, ya que es un comedor muy conocido dentro de un concurrido hotel palacio.
   - q: ¿Qué debo vestir?
     a: Se espera un atuendo elegante-informal a formal — camisas con cuello para los hombres, nada de shorts ni chanclas. Es un comedor palaciego formal, no un local casual.
   - q: ¿Cuánto cuesta la cena?
@@ -30,7 +30,7 @@ El menú se inclina hacia la "cocina real" —platos con raíces en las cocinas 
 
 ## Cómo llegar
 
-Suvarna Mahal está dentro del Rambagh Palace, en Bhawani Singh Road, en la zona de Rambagh al sur de la ciudad vieja amurallada, a unos 15-20 minutos en taxi o autorickshaw desde el Hawa Mahal y el City Palace. La mayoría de los visitantes llega en coche del hotel, taxi por aplicación o un autorickshaw reservado con antelación —no hay una parada de metro o autobús directa que valga la pena para una cena tan formal como esta.
+Suvarna Mahal está dentro del Rambagh Palace, en Bhawani Singh Road, en la zona de Rambagh al sur de la ciudad vieja amurallada, a unos 15-20 minutos en taxi o autorickshaw desde el Hawa Mahal y el City Palace. La mayoría de los visitantes llega en coche del hotel, taxi por aplicación o un autorickshaw reservado con antelación. No hay una parada de metro o autobús directa que valga la pena para una cena tan formal como esta.
 
 La seguridad en la entrada es la habitual en los hoteles de cinco estrellas de Jaipur: tu bolso pasa por un escáner y el vehículo es revisado antes de que te dejen subir por el camino de entrada. Calcula un margen de 10-15 minutos para esto al llegar, especialmente si tienes una hora de reserva concreta.
 
@@ -42,15 +42,15 @@ Las porciones están pensadas para un ritmo pausado, no para la rapidez; los pla
 
 ## El salón en sí
 
-Tómate unos minutos antes de que llegue la comida para observar bien el entorno. El trabajo del techo, los retratos enmarcados y el mobiliario restaurado forman parte de las salas de estado originales del Rambagh, y el personal está acostumbrado a que los huéspedes pregunten sobre la historia del lugar —no dudes en hacerlo. Si visitas Jaipur por sus palacios y havelis, este comedor es posiblemente uno de los interiores mejor conservados en los que podrás sentarte durante un buen rato, en lugar de simplemente recorrerlo en una visita guiada con entrada.
+Tómate unos minutos antes de que llegue la comida para observar bien el entorno. El trabajo del techo, los retratos enmarcados y el mobiliario restaurado forman parte de las salas de estado originales del Rambagh, y el personal está acostumbrado a que los huéspedes pregunten sobre la historia del lugar. No dudes en hacerlo. Si visitas Jaipur por sus palacios y havelis, este comedor es posiblemente uno de los interiores mejor conservados en los que podrás sentarte durante un buen rato, en lugar de simplemente recorrerlo en una visita guiada con entrada.
 
 ## Cómo visitarlo como un local
 
 Suvarna Mahal es conocido mucho más allá de Jaipur —atrae a huéspedes del hotel, dignatarios visitantes y viajeros que han leído sobre él mucho antes de llegar a Rajasthan, así que no esperes descubrir un lugar oculto; espera un salón pulido y popular que recompensa la planificación. Reserva tu mesa con antelación, idealmente unos días antes, y con más margen aún para fines de semana o la temporada de bodas (octubre a marzo), en lugar de llegar sin reserva.
 
-Viste de manera elegante: camisas con cuello o equivalente para los hombres y ropa de noche elegante son la norma, y los shorts o las chanclas se sentirán fuera de lugar. El pago se hace normalmente con tarjeta en este nivel de establecimiento —no es necesario llevar efectivo. A menudo el cargo por servicio ya está incluido en la cuenta, así que dar propina adicional es un gesto personal más que una expectativa; pregunta a tu mesero si tienes dudas.
+Viste de manera elegante: camisas con cuello o equivalente para los hombres y ropa de noche elegante son la norma, y los shorts o las chanclas se sentirán fuera de lugar. El pago se hace normalmente con tarjeta en este nivel de establecimiento. No es necesario llevar efectivo. A menudo el cargo por servicio ya está incluido en la cuenta, así que dar propina adicional es un gesto personal más que una expectativa; pregunta a tu mesero si tienes dudas.
 
-El error más común de los visitantes es tratar esto como una parada turística rápida entre paseos —llega relajado, planea entre dos y tres horas, y deja que los platos lleguen a su propio ritmo en lugar de apurar a la cocina.
+El error más común de los visitantes es tratar esto como una parada turística rápida entre paseos. Llega relajado, planea entre dos y tres horas, y deja que los platos lleguen a su propio ritmo en lugar de apurar a la cocina.
 
 ## Cuándo ir
 

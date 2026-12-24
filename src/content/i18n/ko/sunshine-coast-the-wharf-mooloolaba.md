@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: sunshine-coast-the-wharf-mooloolaba
-srcHash: '2bd170a8729b'
+srcHash: '43e2b831af1b'
 title: '더 워프 물룰라바: 선샤인 코스트 여행 가이드 (4.5★)'
 description: 더 워프 물룰라바(The Wharf Mooloolaba)는 선샤인 코스트 물룰라바의 파킨 퍼레이드 123번지(123 Parkyn Parade, Mooloolaba)에 있는 강변 미식·관광 지구입니다. 씨 라이프 선샤인 코스트와 물가 레스토랑, 항구 크루즈 출발지가 산책로 하나를 따라 모여 있습니다. 평점 4.5★(리뷰 3,303개)를 받은 이곳의 방문객 후기와 운영 시간, 여행 팁을 정리했습니다.
 quickAnswer: 더 워프 물룰라바(The Wharf Mooloolaba)는 선샤인 코스트 물룰라바의 파킨 퍼레이드 123번지(123 Parkyn Parade, Mooloolaba)에 있는 강변 미식·관광 지구입니다. 산책로 하나를 따라 씨 라이프 선샤인 코스트(SEA LIFE Sunshine Coast)와 물가 레스토랑, 항구 크루즈 출발지가 모여 있습니다. 현재 이번 주에는 매일 오전 6:30부터 오후 11시까지 문을 여는 것으로 안내되어 있지만, 실제 영업시간은 매장마다 따로 정합니다. 이른 아침 산책로에서 커피를 마시거나 해 질 녘에 저녁 식사를 하기 좋은 곳입니다. 아쿠아리움까지 둘러볼 계획이라면 2~4시간은 잡아 두시기 바랍니다.

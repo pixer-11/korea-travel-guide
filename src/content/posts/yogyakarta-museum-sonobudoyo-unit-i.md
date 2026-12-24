@@ -1,10 +1,6 @@
 ---
 title: 'Museum Sonobudoyo Unit I: Yogyakarta Travel Guide (4.8★)'
-description: >-
-  Museum Sonobudoyo Unit I sits on the north side of Yogyakarta's Alun-Alun
-  Utara, right beside the Kraton (Sultan's Palace) complex, and it's open
-  Tuesday–Sunday from 8am to 9pm (closed Mondays). 4.8★ (10,646 reviews) — what
-  visitors say, hours, and tips.
+description: Museum Sonobudoyo Unit I sits on the north side of Yogyakarta's Alun-Alun Utara, right beside the Kraton (Sultan's Palace) complex, and it's open Tuesday–Sunday from 8am to 9pm (closed Mondays). 4.8★ (10,646 reviews). What visitors say, hours, and tips.
 country: Indonesia
 region: Yogyakarta
 category: attraction

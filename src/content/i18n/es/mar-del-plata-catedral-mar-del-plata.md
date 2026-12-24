@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: mar-del-plata-catedral-mar-del-plata
-srcHash: 'b69b255d0228'
+srcHash: '451cdb6ab209'
 title: 'Catedral de Mar del Plata: guía de viaje (4.7★)'
 description: Frente a la Plaza San Martín, en pleno centro de Mar del Plata, se alza la neogótica Catedral de los Santos Pedro y Cecilia, a pocas cuadras de Playa Bristol y la Rambla. Con 4.7★ (198 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: En pleno centro de Mar del Plata, frente a la Plaza San Martín y a pocas cuadras de Playa Bristol y la Rambla, se encuentra la Catedral de los Santos Pedro y Cecilia, de estilo neogótico. Bastan entre 20 y 40 minutos para recorrerla. Antes de ir, conviene consultar los horarios vigentes de la parroquia. Si quiere moverse con libertad por la nave, procure visitarla cuando no haya misa.

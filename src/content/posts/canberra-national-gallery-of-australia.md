@@ -1,6 +1,6 @@
 ---
 title: "National Gallery of Australia: Canberra Travel Guide (4.6★)"
-description: "The National Gallery of Australia sits on Parkes Place East in Parkes, Canberra's Parliamentary Triangle beside Lake Burley Griffin. 4.6★ (7,349 reviews) — what visitors say, hours, and tips."
+description: The National Gallery of Australia sits on Parkes Place East in Parkes, Canberra's Parliamentary Triangle beside Lake Burley Griffin. 4.6★ (7,349 reviews). What visitors say, hours, and tips.
 country: "Australia"
 region: "Canberra"
 category: "attraction"

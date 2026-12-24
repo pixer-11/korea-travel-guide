@@ -35,7 +35,7 @@ faq:
   - q: How long should I spend in the French Quarter?
     a: A full day covers the highlights (Jackson Square, Royal Street, a meal), but two days lets you catch live music on Frenchmen Street and explore courtyards and side streets at a slower pace.
   - q: Is the French Quarter walkable?
-    a: Yes — it's only about 13 blocks by 6 blocks, and nearly everything worth seeing is within a 15–20 minute walk of Jackson Square. Driving inside the Quarter is discouraged.
+    a: Yes, it's only about 13 blocks by 6 blocks, and nearly everything worth seeing is within a 15–20 minute walk of Jackson Square. Driving inside the Quarter is discouraged.
   - q: What's the best time of year to visit?
     a: Spring and fall offer the most comfortable weather. Mardi Gras and French Quarter Fest are highlights but bring heavy crowds; summer is very hot and humid.
   - q: What should I eat in the French Quarter?

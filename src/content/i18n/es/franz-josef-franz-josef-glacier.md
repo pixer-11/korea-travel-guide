@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: franz-josef-franz-josef-glacier
-srcHash: '434b9089c95d'
+srcHash: '6928f37ae8af'
 title: 'Glaciar Franz Josef: guía de viaje (4.6★)'
 description: A unos 5km al sur del pueblo de Franz Josef, en la Costa Oeste de Nueva Zelanda, se encuentra el glaciar Franz Josef. Con 4.6★ (547 reseñas), le contamos qué opinan los visitantes, cuáles son los horarios y qué conviene saber.
 quickAnswer: El glaciar Franz Josef se encuentra a unos 5km al sur del pueblo del mismo nombre, en la Costa Oeste de Nueva Zelanda. Puede contemplarse a pie por el Glacier Valley Walk, un sendero de ida y vuelta de aproximadamente 1.5 horas que parte del aparcamiento de Glacier Access Road. Quien prefiera pisar el hielo debe contratar una excursión guiada con traslado en helicóptero (heli-hike). Lo ideal es ir temprano, ya que a primera hora es menos probable que las nubes hayan cubierto los Alpes del Sur.

@@ -1,10 +1,6 @@
 ---
 title: 'The Victorian Market: Inverness Travel Guide (4.1★)'
-description: >-
-  The Victorian Market in Inverness is a covered 19th-century arcade on Academy
-  Street, a two-minute walk from Inverness railway station, full of small
-  independent shops and a food hall. 4.1★ (4,760 reviews) — what visitors say,
-  hours, and tips.
+description: The Victorian Market in Inverness is a covered 19th-century arcade on Academy Street, a two-minute walk from Inverness railway station, full of small independent shops and a food hall. 4.1★ (4,760 reviews). What visitors say, hours, and tips.
 country: United Kingdom
 region: Inverness
 category: hidden-gem

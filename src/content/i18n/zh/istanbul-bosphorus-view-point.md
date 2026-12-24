@@ -1,9 +1,9 @@
 ---
 lang: zh
 slug: istanbul-bosphorus-view-point
-srcHash: 'b34f40ed7e04'
+srcHash: '9833fb737ebc'
 title: 博斯普鲁斯观景点：伊斯坦布尔旅行指南（4.7星）
-description: 博斯普鲁斯观景点位于库祖库克（Kuzguncuk），是伊斯坦布尔亚洲区一处安静的社区，坐落在比坚内芬迪街（Bicanefendi Sokak）上，从海边往上走即可到达。4.7星（169条点评）——看看游客怎么说，附开放时间和实用建议。
+description: 博斯普鲁斯观景点位于库祖库克（Kuzguncuk），是伊斯坦布尔亚洲区一处安静的社区，坐落在比坚内芬迪街（Bicanefendi Sokak）上，从海边往上走即可到达。4.7星（169条点评）。看看游客怎么说，附开放时间和实用建议。
 quickAnswer: 博斯普鲁斯观景点位于库祖库克（Kuzguncuk），是伊斯坦布尔亚洲区一处安静的社区，坐落在比坚内芬迪街（Bicanefendi Sokak）上，从海边往上走即可到达。与正式的观光地标不同，这里是一处小巧、少人问津的眺望点，最好是先在库祖库克的巷弄里逛一逛，再步行前往。建议傍晚时分前去，光线洒在水面上格外好看，之后可以顺道去社区主街伊贾迪耶街（İcadiye Caddesi）散散步。
 faq:
   - q: 博斯普鲁斯观景点具体在哪里？

@@ -1,6 +1,6 @@
 ---
 title: "Puzzling World: Wanaka Travel Guide (4.5★)"
-description: "Puzzling World in Wanaka is a puzzle and illusion attraction about 2 km east of the town centre on the Wanaka-Luggate Highway. 4.5★ (6,135 reviews) — what visitors say, hours, and tips."
+description: Puzzling World in Wanaka is a puzzle and illusion attraction about 2 km east of the town centre on the Wanaka-Luggate Highway. 4.5★ (6,135 reviews). What visitors say, hours, and tips.
 country: "New Zealand"
 region: "Wanaka"
 category: "attraction"

@@ -1,6 +1,6 @@
 ---
 title: 'Sato San: Bangkok Travel Guide'
-description: 'Sato San in Bangkok, Thailand — a new/trending spot: what it is, where it is, and how to visit.'
+description: Sato San is a new rooftop bar on the 32nd floor of the Moxy Bangkok hotel in Ratchaprasong, mixing Thai-Isaan dishes like som tam with Japanese izakaya touches — sake flights and yuzu cocktails — against full skyline views.
 country: Thailand
 region: Bangkok
 category: trendy

@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: new-orleans-the-national-wwii-museum
-srcHash: '3dd7ed1399c5'
+srcHash: '12d6b46136b3'
 title: 'El Museo Nacional de la Segunda Guerra Mundial: Guía de viaje de Nueva Orleans (4.8★)'
-description: El Museo Nacional de la Segunda Guerra Mundial (The National WWII Museum) se encuentra en el Warehouse District de Nueva Orleans, en 945 Magazine St, abierto todos los días de 9am a 5pm. 4.8★ (30,478 reseñas) — lo que dicen los visitantes, horarios y consejos.
+description: El Museo Nacional de la Segunda Guerra Mundial (The National WWII Museum) se encuentra en el Warehouse District de Nueva Orleans, en 945 Magazine St, abierto todos los días de 9am a 5pm. 4.8★ (30,478 reseñas). Lo que dicen los visitantes, horarios y consejos.
 quickAnswer: El Museo Nacional de la Segunda Guerra Mundial se encuentra en el Warehouse District de Nueva Orleans, en 945 Magazine St, abierto todos los días de 9am a 5pm. Reserva medio día completo (4-5 horas) para recorrer bien todos los pabellones, y ve justo a las 9am o después de las 3pm para evitar la aglomeración de mediodía en los fines de semana (el horario más concurrido es de 12pm a 3pm). Se trata de un museo muy popular y con gran afluencia de visitantes, así que reserva entradas con horario asignado en línea antes de ir.
 faq: []
 ---
@@ -24,9 +24,9 @@ Si vas en auto, hay un estacionamiento de pago en el propio predio, aunque tambi
 
 Empieza por el Louisiana Memorial Pavilion para orientarte, y luego avanza hacia las galerías Road to Berlin y Road to Tokyo, que dividen la guerra en dos recorridos inmersivos. No te pierdas:
 
-- **La experiencia del submarino** — una recreación para recorrer a pie, con pasillos angostos y pings de sonar, que te sumerge en la claustrofobia de la guerra submarina
-- **Los aviones restaurados del Boeing Center** — un B-17 y un Zero japonés suspendidos en ángulos que hacen que el hangar cobre vida
-- **Beyond All Boundaries** — el teatro 4-D con asientos que vibran y nieve que cae del techo durante la secuencia de la Batalla de las Ardenas
+- **La experiencia del submarino**: una recreación para recorrer a pie, con pasillos angostos y pings de sonar, que te sumerge en la claustrofobia de la guerra submarina
+- **Los aviones restaurados del Boeing Center**: un B-17 y un Zero japonés suspendidos en ángulos que hacen que el hangar cobre vida
+- **Beyond All Boundaries**: el teatro 4-D con asientos que vibran y nieve que cae del techo durante la secuencia de la Batalla de las Ardenas
 
 En la planta baja, el restaurante American Sector y el Soda Shop resuelven el almuerzo si no quieres salir del recinto. Ninguno es alta cocina, pero ambos son lo bastante prácticos como para mantener el ritmo durante un día completo de exhibiciones.
 

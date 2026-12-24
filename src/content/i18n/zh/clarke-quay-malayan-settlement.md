@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: clarke-quay-malayan-settlement
-srcHash: '9c4be1e4378b'
+srcHash: '79e95804b6c9'
 title: Malayan Settlement：克拉码头觅食指南
 description: 'Malayan Settlement 是一家隐藏在克拉码头（Clarke Quay）B座（3 River Valley Rd, #1-03）的娘惹－西式融合餐厅，从克拉码头地铁站步行仅需几分钟。'
 quickAnswer: 'Malayan Settlement 是一家隐藏在克拉码头（Clarke Quay）B座（3 River Valley Rd, #1-03）的娘惹－西式融合餐厅，从克拉码头地铁站（Clarke Quay MRT，NEW/NE Line，E出口）步行几分钟即达。它在超过1,300条评价中获得4.8分的高评分，以将马来－娘惹风味——想想仁当（rendang）、参巴（sambal）和椰糖（gula melaka）——融入牛排、意面和分享拼盘而闻名。建议工作日晚上7点前前往，可免于长时间排队；若是周五或周六晚上前来，建议提前订位。'
@@ -15,7 +15,7 @@ faq:
   - q: 应该点些什么？
     a: 建议先点一份带有仁当或参巴风味的烧烤主菜，再加一份意面或米饭类菜品以对比融合风格的呈现方式，最后以椰糖（gula melaka）甜点收尾——这是这里的招牌风味。
   - q: 从这里步行能到克拉码头的其他景点吗？
-    a: 可以——新加坡河河滨长廊、加文桥（Read Bridge）以及福康宁公园（Fort Canning Park）都在步行5-10分钟的范围内，非常适合搭配一段傍晚的河畔漫步。
+    a: 可以，新加坡河河滨长廊、加文桥（Read Bridge）以及福康宁公园（Fort Canning Park）都在步行5-10分钟的范围内，非常适合搭配一段傍晚的河畔漫步。
 ---
 
 ## 为什么值得一去
@@ -24,7 +24,7 @@ faq:
 
 ## 交通方式
 
-餐厅位于3 River Valley Road，B座，#1-03，坐落在新加坡河北岸的克拉码头餐饮娱乐综合体内。最近的车站是克拉码头地铁站（Clarke Quay MRT，东北线/North East Line），E出口直通克拉码头园区，从出口步行五分钟即可到达B座。如果你从福康宁（Fort Canning）或牛车水（Chinatown）方向过来，沿河滨长廊步行10-15分钟即可轻松抵达——傍晚时分店屋区域灯光亮起，这段路走起来相当惬意。出租车和网约车可直接在紧邻园区边缘的Merchant Road下车，非常方便，尤其适合结伴同行或在别处用餐后再来的情况。
+餐厅位于3 River Valley Road，B座，#1-03，坐落在新加坡河北岸的克拉码头餐饮娱乐综合体内。最近的车站是克拉码头地铁站（Clarke Quay MRT，东北线/North East Line），E出口直通克拉码头园区，从出口步行五分钟即可到达B座。如果你从福康宁（Fort Canning）或牛车水（Chinatown）方向过来，沿河滨长廊步行10-15分钟即可轻松抵达。傍晚时分店屋区域灯光亮起，这段路走起来相当惬意。出租车和网约车可直接在紧邻园区边缘的Merchant Road下车，非常方便，尤其适合结伴同行或在别处用餐后再来的情况。
 
 ## 该吃什么
 

@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: mong-kok-book-punch
-srcHash: '8ee9ea8162c2'
+srcHash: 'a3abbadd4de3'
 title: 一拳书馆（Book Punch）：旺角旅行指南（4.7★）
 description: 一拳书馆（Book Punch）是一家独立楼上书店，位于九龙旺角塘尾一带大南街169-171号大南商业大厦3楼。评分4.7★（216条评价）。本文汇总访客评价、营业时间与游览建议。
 quickAnswer: 一拳书馆（Book Punch）是一家独立楼上书店，位于九龙旺角塘尾一带，地址为大南街169-171号大南商业大厦3楼，从港铁太子站步行过去不远。本文暂无营业时间信息，出发前请先查询。逛完书店，不妨沿大南街一路往深水埗方向走走。

@@ -1,9 +1,6 @@
 ---
 title: 'WA Maritime Museum: Fremantle Travel Guide (4.5★)'
-description: >-
-  The WA Maritime Museum sits on Victoria Quay at the mouth of the Swan River in
-  Fremantle, a short walk from Fremantle train station. 4.5★ (3,628 reviews) —
-  what visitors say, hours, and tips.
+description: The WA Maritime Museum sits on Victoria Quay at the mouth of the Swan River in Fremantle, a short walk from Fremantle train station. 4.5★ (3,628 reviews). What visitors say, hours, and tips.
 country: Australia
 region: Fremantle
 category: attraction

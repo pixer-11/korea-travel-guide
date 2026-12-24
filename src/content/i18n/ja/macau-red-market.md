@@ -1,7 +1,7 @@
 ---
 lang: ja
 slug: macau-red-market
-srcHash: '5d13aa8df512'
+srcHash: 'bc074f271a53'
 title: 紅街市（レッドマーケット）：マカオ観光ガイド（4.0★）
 description: 紅街市（Red Market）は、マカオ半島北部の125 Avenida do Almirante Lacerdaにある1936年築のアール・デコ様式の市場で、今も現役で営業しています。三盞燈（Three Lamps）エリアからも歩いてすぐです。評価は4.0★（449件のレビュー）。訪れた人の声や営業時間、訪問のコツをまとめました。
 quickAnswer: 紅街市（Red Market）は、マカオ半島北部の125 Avenida do Almirante Lacerdaにある市場です。1936年に建てられたアール・デコ様式の建物で、今も生鮮市場として営業を続けています。三盞燈（Three Lamps）エリアからは歩いてすぐの距離です。営業時間は毎日午前6時から午後7時までで、平日・週末を問わず午前7時–9時がもっとも空いています。午前11時から午後7時までの週末はいちばん混み合うので、避けたほうがよいでしょう。

@@ -1,10 +1,6 @@
 ---
 title: 'Yongyeon Suspension Bridge: Jeju Travel Guide'
-description: >-
-  Yongyeon Suspension Bridge is a small red arched footbridge over a narrow,
-  cliff-lined inlet in Yongdam-dong, Jeju City — best visited at dusk or after
-  dark when the bridge, pavilion, and cliff walls are lit up and reflected in
-  the still water.
+description: Yongyeon Suspension Bridge is a small red arched footbridge over a narrow, cliff-lined inlet in Yongdam-dong, Jeju City, best visited at dusk or after dark when the bridge, pavilion, and cliff walls are lit up and reflected in the still water.
 country: South Korea
 region: Jeju
 category: hidden-gem
@@ -43,38 +39,18 @@ place:
 tags:
   - jeju
   - hidden gem
-quickAnswer: >-
-  Yongyeon Suspension Bridge is a small red arched footbridge over a narrow,
-  cliff-lined inlet in Yongdam-dong, Jeju City — best visited at dusk or after
-  dark when the bridge, pavilion, and cliff walls are lit up and reflected in
-  the still water. Budget 20–30 minutes, pair it with nearby Yongduam Rock (a
-  10-minute walk) and Dragon Head Coastal Road, and go on foot rather than by
-  car since parking nearby is limited.
+quickAnswer: Yongyeon Suspension Bridge is a small red arched footbridge over a narrow, cliff-lined inlet in Yongdam-dong, Jeju City, best visited at dusk or after dark when the bridge, pavilion, and cliff walls are lit up and reflected in the still water. Budget 20–30 minutes, pair it with nearby Yongduam Rock (a 10-minute walk) and Dragon Head Coastal Road, and go on foot rather than by car since parking nearby is limited.
 faq:
   - q: How do I get to Yongyeon Suspension Bridge from Jeju Airport?
-    a: >-
-      It's about a 10–15 minute taxi ride from Jeju International Airport, or a
-      similar drive/bus ride if arriving from downtown Jeju City. Tell your
-      driver "Yongyeon" (용연) to avoid confusion with the nearby Yongduam Rock.
+    a: It's about a 10–15 minute taxi ride from Jeju International Airport, or a similar drive/bus ride if arriving from downtown Jeju City. Tell your driver "Yongyeon" (용연) to avoid confusion with the nearby Yongduam Rock.
   - q: Is there an entrance fee?
-    a: >-
-      No, the bridge and viewing platforms are free and open to the public with
-      no ticket booth, though you should confirm current access hours locally
-      since they can change seasonally.
+    a: No, the bridge and viewing platforms are free and open to the public with no ticket booth, though you should confirm current access hours locally since they can change seasonally.
   - q: How much time should I plan for a visit?
-    a: >-
-      20–30 minutes is enough for the bridge and pavilion; add another 20–30
-      minutes if you walk the coastal path to Yongduam Rock as well.
+    a: 20–30 minutes is enough for the bridge and pavilion; add another 20–30 minutes if you walk the coastal path to Yongduam Rock as well.
   - q: What's the best time of day to visit?
-    a: >-
-      Sunset into early evening, when the bridge and pavilion are lit up and
-      reflected in the calm inlet water — this is also when crowds from daytime
-      tours have thinned out.
+    a: Sunset into early evening, when the bridge and pavilion are lit up and reflected in the calm inlet water. This is also when crowds from daytime tours have thinned out.
   - q: What else is nearby?
-    a: >-
-      Yongduam (Dragon Head) Rock is a 10-minute walk along the coast, and
-      central Jeju City with Dongmun Market and Chilsipni Food Street is about a
-      10–15 minute drive.
+    a: Yongduam (Dragon Head) Rock is a 10-minute walk along the coast, and central Jeju City with Dongmun Market and Chilsipni Food Street is about a 10–15 minute drive.
 aiGenerated: true
 updatedDate: '2026-12-08'
 ---

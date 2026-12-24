@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: aberdeen-stubbs-road-lookout
-srcHash: '5c67a277fc9e'
+srcHash: '929166350649'
 title: 'Mirador de Stubbs Road: guía de viaje de Aberdeen (4.3★)'
 description: En lo alto de la ladera que domina Happy Valley, junto a Stubbs Road, se encuentra este mirador gratuito al borde de la carretera. Con una valoración de 4.3★ (424 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos prácticos.
 quickAnswer: El mirador de Stubbs Road (Stubbs Road Lookout) es una plataforma gratuita situada al borde de Stubbs Road, en lo alto de la ladera que domina Happy Valley. Aunque suele incluirse en la zona de Aberdeen y el Peak, su vista cae directamente sobre el hipódromo, Causeway Bay y el puerto Victoria (Victoria Harbour), hasta las colinas de Kowloon. Lo ideal es acudir entre semana de 7am a 8am o, para ver el skyline iluminado, los fines de semana de 8pm–9pm. Conviene evitar las tardes del fin de semana, de 1pm a 7pm.

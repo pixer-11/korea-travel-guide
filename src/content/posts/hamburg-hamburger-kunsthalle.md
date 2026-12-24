@@ -1,9 +1,6 @@
 ---
 title: 'Hamburger Kunsthalle: Hamburg Travel Guide (4.6★)'
-description: >-
-  The Hamburger Kunsthalle sits on Glockengießerwall in Hamburg's Altstadt, a
-  short walk from the Hauptbahnhof. 4.6★ (12,531 reviews) — what visitors say,
-  hours, and tips.
+description: The Hamburger Kunsthalle sits on Glockengießerwall in Hamburg's Altstadt, a short walk from the Hauptbahnhof. 4.6★ (12,531 reviews). What visitors say, hours, and tips.
 country: Germany
 region: Hamburg
 category: attraction

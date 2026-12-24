@@ -32,9 +32,9 @@ Grab, Gojek o un conductor de hotel son las opciones más sencillas; el estacion
 
 ## Qué comer
 
-Empieza con un nasi campur para compartir y así probar varios platos a la vez — normalmente llega con arroz, una proteína, lawar y algunos acompañamientos de verduras y sambal. El babi guling es el plato a pedir si comes cerdo; es una especialidad ceremonial balinesa de cerdo asado lentamente y relleno de especias, y prepararlo bien es todo un arte.
+Empieza con un nasi campur para compartir y así probar varios platos a la vez. Normalmente llega con arroz, una proteína, lawar y algunos acompañamientos de verduras y sambal. El babi guling es el plato a pedir si comes cerdo; es una especialidad ceremonial balinesa de cerdo asado lentamente y relleno de especias, y prepararlo bien es todo un arte.
 
-Para una opción más ligera, busca el pescado a la parrilla o el sate lilit de pollo, satay de carne picada prensada sobre pinchos (a menudo tallos de citronela) y a la parrilla. Deja espacio para el postre — este es uno de los pocos restaurantes de Ubud que trata los dulces balineses como un plato real y no como una idea de último momento: el dadar gulung, el klepon (bolitas de harina de arroz con centro de azúcar de palma) y el bubur injin vale la pena probarlos si están disponibles.
+Para una opción más ligera, busca el pescado a la parrilla o el sate lilit de pollo, satay de carne picada prensada sobre pinchos (a menudo tallos de citronela) y a la parrilla. Deja espacio para el postre. Este es uno de los pocos restaurantes de Ubud que trata los dulces balineses como un plato real y no como una idea de último momento: el dadar gulung, el klepon (bolitas de harina de arroz con centro de azúcar de palma) y el bubur injin vale la pena probarlos si están disponibles.
 
 Los precios son de rango medio para Ubud, así que una comida completa con postre y bebida sigue siendo razonable según estándares internacionales, aunque conviene revisar los precios exactos del menú en el lugar o en el menú en línea actualizado, ya que pueden variar.
 
@@ -46,7 +46,7 @@ Los fines de semana y los días de ceremonias balinesas también pueden traer m�
 
 ## Cómo visitarlo como un local
 
-Este restaurante está firmemente en el radar turístico — no es un lugar por descubrir, así que hay que considerar la espera como parte del plan y no como una sorpresa. La mejor manera de evitar una fila es cuidar el horario: ir a almorzar temprano o comer a última hora de la tarde en lugar de en las horas punta.
+Este restaurante está firmemente en el radar turístico. No es un lugar por descubrir, así que hay que considerar la espera como parte del plan y no como una sorpresa. La mejor manera de evitar una fila es cuidar el horario: ir a almorzar temprano o comer a última hora de la tarde en lugar de en las horas punta.
 
 La mayoría de los comensales pide una selección de platos para compartir en lugar de platos individuales, lo cual se ajusta bien al formato del nasi campur y permite que un grupo pruebe tanto un plato salado como un postre sin pedir de más. Tanto el efectivo como las tarjetas se aceptan comúnmente en restaurantes de este tamaño en Ubud, pero sigue siendo sensato llevar algo de efectivo en rupias por si hay fallos en el sistema, que ocurren de vez en cuando.
 

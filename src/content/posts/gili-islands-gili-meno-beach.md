@@ -1,9 +1,6 @@
 ---
 title: 'Gili Meno beach: Gili Islands Travel Guide (4.7★)'
-description: >-
-  Gili Meno beach is the quietest of the three Gili Islands' shorelines —
-  powdery white sand, turquoise water, and none of the nightlife crowds of Gili
-  Trawangan. 4.7★ (226 reviews) — what visitors say, hours, and tips.
+description: Gili Meno beach is the quietest of the three Gili Islands' shorelines — powdery white sand, turquoise water, and none of the nightlife crowds of Gili Trawangan. 4.7★ (226 reviews). What visitors say, hours, and tips.
 country: Indonesia
 region: Gili Islands
 category: attraction

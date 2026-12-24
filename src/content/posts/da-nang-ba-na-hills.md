@@ -1,10 +1,6 @@
 ---
 title: 'Ba Na Hills: Da Nang Travel Guide (4.4★)'
-description: >-
-  Ba Na Hills is a French colonial-style hill station and theme park above Da
-  Nang, reached by one of the world's longest single-track cable cars, famous
-  for the Golden Bridge held up by giant stone hands. 4.4★ (100,080 reviews) —
-  what visitors say, hours, and tips.
+description: Ba Na Hills is a French colonial-style hill station and theme park above Da Nang, reached by one of the world's longest single-track cable cars, famous for the Golden Bridge held up by giant stone hands. 4.4★ (100,080 reviews). What visitors say, hours, and tips.
 country: Vietnam
 region: Da Nang
 category: attraction

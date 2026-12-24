@@ -1,9 +1,6 @@
 ---
 title: 'Hagia Sophia Grand Mosque: Istanbul Travel Guide (4.8★)'
-description: >-
-  Hagia Sophia Grand Mosque sits in Istanbul's Sultanahmet district, and it's
-  open 24 hours daily, though prayer times restrict tourist access to certain
-  windows. 4.8★ (136,509 reviews) — what visitors say, hours, and tips.
+description: Hagia Sophia Grand Mosque sits in Istanbul's Sultanahmet district, and it's open 24 hours daily, though prayer times restrict tourist access to certain windows. 4.8★ (136,509 reviews). What visitors say, hours, and tips.
 country: Turkey
 region: Istanbul
 category: attraction

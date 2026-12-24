@@ -1,6 +1,6 @@
 ---
 title: 'Calcutta Riverside: Kolkata Travel Guide (4.2★)'
-description: Calcutta Riverside is a riverside heritage-and-leisure complex in Batanagar, on the Hooghly's edge south of central Kolkata, built around restored colonial-era architecture, gardens and river-view dining. 4.2★ (656 reviews) — what visitors say, hours, and tips.
+description: Calcutta Riverside is a riverside heritage-and-leisure complex in Batanagar, on the Hooghly's edge south of central Kolkata, built around restored colonial-era architecture, gardens and river-view dining. 4.2★ (656 reviews). What visitors say, hours, and tips.
 country: India
 region: Kolkata
 category: attraction
@@ -45,7 +45,7 @@ faq:
   - q: How much time should I plan for a visit?
     a: Allow at least half a day once you include travel time, longer if you plan to eat at the riverside restaurant or explore the heritage buildings and gardens fully.
   - q: Is it crowded?
-    a: No — it's an under-the-radar spot rather than a mainstream tourist stop, so it stays uncrowded even on weekends, though the riverside restaurant can get busy on weekend evenings.
+    a: No, it's an under-the-radar spot rather than a mainstream tourist stop, so it stays uncrowded even on weekends, though the riverside restaurant can get busy on weekend evenings.
   - q: Is there somewhere to stay nearby?
     a: Yes, the complex includes a boutique heritage hotel, so you can extend your visit into an overnight stay rather than a single-day trip.
 aiGenerated: true

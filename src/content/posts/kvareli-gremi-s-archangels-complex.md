@@ -1,9 +1,6 @@
 ---
 title: 'Gremi''s Archangels'' Complex: Kvareli Travel Guide (4.8★)'
-description: >-
-  Gremi's Archangels' Complex sits on a hill beside the Telavi–Kvareli road in
-  Kvareli municipality, Kakheti. 4.8★ (1,511 reviews) — what visitors say,
-  hours, and tips.
+description: Gremi's Archangels' Complex sits on a hill beside the Telavi–Kvareli road in Kvareli municipality, Kakheti. 4.8★ (1,511 reviews). What visitors say, hours, and tips.
 country: Georgia
 region: Kvareli
 category: hidden-gem

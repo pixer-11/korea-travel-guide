@@ -1,9 +1,6 @@
 ---
 title: 'Riverside Museum: Glasgow Travel Guide (4.7★)'
-description: >-
-  Riverside Museum sits on Pointhouse Quay in Glasgow's Partick area, where the
-  River Kelvin meets the Clyde, about a 10 to 15 minute walk from Partick
-  Station. 4.7★ (21,209 reviews) — what visitors say, hours, and tips.
+description: Riverside Museum sits on Pointhouse Quay in Glasgow's Partick area, where the River Kelvin meets the Clyde, about a 10 to 15 minute walk from Partick Station. 4.7★ (21,209 reviews). What visitors say, hours, and tips.
 country: United Kingdom
 region: Glasgow
 category: attraction

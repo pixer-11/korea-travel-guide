@@ -1,9 +1,6 @@
 ---
 title: 'Pattaya Park Night Market: Travel Guide (4.4★)'
-description: >-
-  Pattaya Park Night Market sits on Jomtien-facing Pattaya City in Bang Lamung
-  District, open daily from noon to 1am. 4.4★ (7,834 reviews) — what visitors
-  say, hours, and tips.
+description: Pattaya Park Night Market sits on Jomtien-facing Pattaya City in Bang Lamung District, open daily from noon to 1am. 4.4★ (7,834 reviews). What visitors say, hours, and tips.
 country: Thailand
 region: Pattaya
 category: hidden-gem

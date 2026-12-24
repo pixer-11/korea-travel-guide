@@ -1,10 +1,6 @@
 ---
 title: 'Golden Bauhinia Square: Wan Chai Travel Guide (4.1★)'
-description: >-
-  Golden Bauhinia Square sits on the Wan Chai waterfront beside the Hong Kong
-  Convention and Exhibition Centre, open 24 hours, and it's worth 20-30 minutes
-  for the harbour views and the gilded flower statue marking the 1997 handover.
-  4.1★ (1,649 reviews) — what visitors say, hours, and tips.
+description: Golden Bauhinia Square sits on the Wan Chai waterfront beside the Hong Kong Convention and Exhibition Centre, open 24 hours, and it's worth 20-30 minutes for the harbour views and the gilded flower statue marking the 1997 handover. 4.1★ (1,649 reviews). What visitors say, hours, and tips.
 country: Hong Kong
 region: Wan Chai
 category: attraction
@@ -71,13 +67,7 @@ place:
 tags:
   - wan chai
   - top attraction
-quickAnswer: >-
-  Golden Bauhinia Square sits on the Wan Chai waterfront beside the Hong Kong
-  Convention and Exhibition Centre, open 24 hours, and it's worth 20-30 minutes
-  for the harbour views and the gilded flower statue marking the 1997 handover.
-  Go early — weekends are quietest from 7am to 8am, before the crowds build
-  steadily from 11am through to 10pm. Time it for the flag-raising ceremony at
-  8am if you want the full ritual.
+quickAnswer: Golden Bauhinia Square sits on the Wan Chai waterfront beside the Hong Kong Convention and Exhibition Centre, open 24 hours, and it's worth 20-30 minutes for the harbour views and the gilded flower statue marking the 1997 handover. Go early. Weekends are quietest from 7am to 8am, before the crowds build steadily from 11am through to 10pm. Time it for the flag-raising ceremony at 8am if you want the full ritual.
 faq:
   - q: How long should I spend at Golden Bauhinia Square?
     a: >-

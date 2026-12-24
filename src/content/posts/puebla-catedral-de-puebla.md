@@ -1,10 +1,6 @@
 ---
 title: 'Catedral de Puebla: Travel Guide (4.8★)'
-description: >-
-  Catedral de Puebla stands on the south side of the Zócalo in Puebla's Centro
-  Histórico, and it is free to walk in when no service is running; give it 45
-  minutes to an hour. 4.8★ (19,604 reviews) — what visitors say, hours, and
-  tips.
+description: Catedral de Puebla stands on the south side of the Zócalo in Puebla's Centro Histórico, and it is free to walk in when no service is running; give it 45 minutes to an hour. 4.8★ (19,604 reviews). What visitors say, hours, and tips.
 country: Mexico
 region: Puebla
 category: attraction

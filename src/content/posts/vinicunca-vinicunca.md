@@ -1,6 +1,6 @@
 ---
 title: "Vinicunca: Travel Guide (4.7★)"
-description: "Vinicunca, Peru's Rainbow Mountain in the Cusco region, is best visited in the dry season from May to September, on a day trip that leaves Cusco around 4am. 4.7★ (1,221 reviews) — what visitors say, hours, and tips."
+description: Vinicunca, Peru's Rainbow Mountain in the Cusco region, is best visited in the dry season from May to September, on a day trip that leaves Cusco around 4am. 4.7★ (1,221 reviews). What visitors say, hours, and tips.
 country: "Peru"
 region: "Vinicunca"
 category: "attraction"

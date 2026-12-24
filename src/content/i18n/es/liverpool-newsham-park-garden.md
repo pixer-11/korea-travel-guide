@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: liverpool-newsham-park-garden
-srcHash: 'ff665199de5a'
+srcHash: 'b1b1c649dfea'
 title: 'Newsham Park & Garden: guía de viaje de Liverpool (4.4★)'
 description: 'Fundado en 1868, Newsham Park & Garden es un parque victoriano situado en la zona de Tuebrook y Fairfield, a unas dos millas al este del centro de Liverpool. Lo articulan un lago de pesca, amplias praderas de césped y grandes edificios antiguos que lo bordean. Valoración de 4.4★ (2,385 reseñas): opiniones de los visitantes, horario y consejos.'
 quickAnswer: Fundado en 1868, Newsham Park & Garden es un parque victoriano situado en la zona de Tuebrook y Fairfield, a unas dos millas al este del centro de Liverpool. Lo articulan un lago de pesca, amplias praderas de césped y grandes edificios antiguos que lo bordean. Para dar la vuelta al lago y recorrer los senderos conviene reservar entre una y dos horas. Su horario actual figura como 7am–10pm, aunque puede variar a lo largo del año, de modo que le recomendamos comprobarlo si piensa ir a última hora.

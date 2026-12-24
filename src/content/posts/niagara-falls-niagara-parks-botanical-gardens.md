@@ -1,9 +1,6 @@
 ---
 title: 'Niagara Parks Botanical Gardens: Niagara Falls Travel Guide'
-description: >-
-  Niagara Parks Botanical Gardens sits on the Niagara River Parkway in Niagara
-  Falls, Ontario, about 9 km north of the Horseshoe Falls. 4.7★ (8,035 reviews)
-  — what visitors say, hours, and tips.
+description: Niagara Parks Botanical Gardens sits on the Niagara River Parkway in Niagara Falls, Ontario, about 9 km north of the Horseshoe Falls. 4.7★ (8,035 reviews). What visitors say, hours, and tips.
 country: Canada
 region: Niagara Falls
 category: attraction

@@ -1,10 +1,6 @@
 ---
 title: 'Windmill Viewpoint: Phuket Travel Guide (4.7★)'
-description: >-
-  Windmill Viewpoint sits on the ridge above Ya Nui Beach in Rawai, on Phuket's
-  southern tip, between Nai Harn and Promthep Cape, and it is one of the
-  island's favourite free sunset spots. 4.7★ (6,535 reviews) — what visitors
-  say, hours, and tips.
+description: Windmill Viewpoint sits on the ridge above Ya Nui Beach in Rawai, on Phuket's southern tip, between Nai Harn and Promthep Cape, and it is one of the island's favourite free sunset spots. 4.7★ (6,535 reviews). What visitors say, hours, and tips.
 country: Thailand
 region: Phuket
 category: attraction

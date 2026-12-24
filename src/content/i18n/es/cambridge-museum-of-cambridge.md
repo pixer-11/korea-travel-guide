@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cambridge-museum-of-cambridge
-srcHash: 'e204597ea001'
+srcHash: 'd3061f0f7b0d'
 title: 'Museo de Cambridge (Museum of Cambridge): guía de viaje (4.3★)'
 description: 'En lo alto de la cuesta que sube desde el puente de Magdalene, una antigua posada del siglo XVII con entramado de madera, en 2-3 Castle St, Cambridge, alberga hoy el Museo de Cambridge, un pequeño museo de costumbres populares con salón de té. Valoración de 4.3★ (333 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: El Museo de Cambridge (Museum of Cambridge) es un pequeño museo de costumbres populares con salón de té. Ocupa una antigua posada del siglo XVII con entramado de madera, en 2-3 Castle St, Cambridge, en lo alto de la cuesta que sube desde el puente de Magdalene (Magdalene Bridge). Actualmente abre lunes, viernes y sábado de 10am–5pm y domingo de 11am–5pm, y cierra de martes a jueves. La visita dura alrededor de una hora y combina bien con Kettle's Yard y Castle Mound, a pocos pasos calle arriba.

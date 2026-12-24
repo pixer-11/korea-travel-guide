@@ -1,6 +1,6 @@
 ---
 title: "Malimbu Hill: Lombok Travel Guide (4.6★)"
-description: "Malimbu Hill is a free-standing roadside viewpoint on the coast road between Senggigi and Pemenang in North Lombok, looking north over the three Gili islands and west across the strait towards Bali. 4.6★ (1,310 reviews) — what visitors say, hours, and tips."
+description: Malimbu Hill is a free-standing roadside viewpoint on the coast road between Senggigi and Pemenang in North Lombok, looking north over the three Gili islands and west across the strait towards Bali. 4.6★ (1,310 reviews). What visitors say, hours, and tips.
 country: "Indonesia"
 region: "Lombok"
 category: "attraction"

@@ -1,6 +1,6 @@
 ---
 title: 'Botka Meyhane: Ankara Travel Guide'
-description: 'Botka Meyhane in Ankara, Turkey — a new/trending spot: what it is, where it is, and how to visit.'
+description: Botka Meyhane is a newly opened meyhane in Beytepe, on Ankara's southwestern edge near Bilkent and Hacettepe University, and it's already being talked about as one of the capital's trendiest openings for 2026.
 country: Turkey
 region: Ankara
 category: trendy

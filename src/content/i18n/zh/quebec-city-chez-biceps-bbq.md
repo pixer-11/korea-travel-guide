@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: quebec-city-chez-biceps-bbq
-srcHash: '08ec1252236e'
+srcHash: 'ce3c32dee725'
 title: Chez Biceps BBQ：魁北克城觅食好去处（4.8★）
 description: Chez Biceps BBQ位于魁北克城沙尔布尔（Charlesbourg）一带的亨利-布拉萨大道（Boulevard Henri-Bourassa），是一家木质装潢的烧烤餐厅，主打家常风味烧烤拼盘，还有精酿啤酒和品类丰富的威士忌酒单。评分4.8★（2,351条评价），食客评价、营业时间与实用贴士一文看懂。
 quickAnswer: 在魁北克城北部的沙尔布尔（Charlesbourg）一带，亨利-布拉萨大道（Boulevard Henri-Bourassa）上有一家木质装潢的烧烤餐厅，名叫Chez Biceps BBQ。店里供应家常风味的烧烤拼盘，配有精酿啤酒和一份长长的威士忌酒单。餐厅目前只做晚市，营业时间为周三至周六下午5点至晚上10点。周六整个晚市都很拥挤，条件允许的话，最好挑周三或周四去。

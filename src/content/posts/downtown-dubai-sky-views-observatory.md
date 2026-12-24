@@ -1,6 +1,6 @@
 ---
 title: "Sky Views Observatory: Downtown Dubai Travel Guide (4.5★)"
-description: "Sky Views Observatory sits at the top of the Address Sky View towers in Downtown Dubai, a short walk from Dubai Mall and Burj Khalifa/Dubai Mall Metro Station on the Red Line. 4.5★ (3,951 reviews) — what visitors say, hours, and tips."
+description: Sky Views Observatory sits at the top of the Address Sky View towers in Downtown Dubai, a short walk from Dubai Mall and Burj Khalifa/Dubai Mall Metro Station on the Red Line. 4.5★ (3,951 reviews). What visitors say, hours, and tips.
 country: "United Arab Emirates"
 region: "Downtown Dubai"
 category: "attraction"

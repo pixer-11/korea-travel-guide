@@ -1,6 +1,6 @@
 ---
 title: "Pages of PASSION Bookstore: Ho Chi Minh City Travel Guide"
-description: "Pages of PASSION Bookstore is on the sixth floor (Lầu 6) of an apartment building at 35 Nguyễn Văn Tráng in Bến Thành ward, District 1 of Ho Chi Minh City, a short walk from Ben Thanh Market. 4.9★ (382 reviews) — what visitors say, hours, and tips."
+description: Pages of PASSION Bookstore is on the sixth floor (Lầu 6) of an apartment building at 35 Nguyễn Văn Tráng in Bến Thành ward, District 1 of Ho Chi Minh City, a short walk from Ben Thanh Market. 4.9★ (382 reviews). What visitors say, hours, and tips.
 country: "Vietnam"
 region: "Ho Chi Minh City"
 category: "hidden-gem"

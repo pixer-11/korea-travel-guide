@@ -1,6 +1,6 @@
 ---
 title: 'Floating Market Lembang: Bandung Travel Guide (4.5★)'
-description: Floating Market Lembang sits on Jl. Grand Hotel in Lembang, just north of Bandung city, and it's built around a small lake where vendors sell food from wooden boats instead of stalls. 4.5★ (56,329 reviews) — what visitors say, hours, and tips.
+description: Floating Market Lembang sits on Jl. Grand Hotel in Lembang, just north of Bandung city, and it's built around a small lake where vendors sell food from wooden boats instead of stalls. 4.5★ (56,329 reviews). What visitors say, hours, and tips.
 country: Indonesia
 region: Bandung
 category: hidden-gem

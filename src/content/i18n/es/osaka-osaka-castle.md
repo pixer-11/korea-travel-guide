@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: osaka-osaka-castle
-srcHash: 'bde97f1c08c4'
+srcHash: '15ce4b35110d'
 title: 'Castillo de Osaka: Guía de viaje'
 description: Lo mejor es visitar el Castillo de Osaka por la mañana (las puertas abren alrededor de las 9:00) para evitar el calor y las multitudes; con 2-3 horas es suficiente para recorrer el parque, el museo de la torre principal y los fosos y muros de piedra.
 quickAnswer: Lo mejor es visitar el Castillo de Osaka por la mañana (las puertas abren alrededor de las 9:00) para evitar el calor y las multitudes; con 2-3 horas es suficiente para recorrer el parque, el museo de la torre principal y los fosos y muros de piedra. Las estaciones más cercanas son Osakajokoen (línea circular JR Osaka Loop Line) y Tanimachi 4-chome (líneas de metro Chuo/Tanimachi), ambas a unos 10-15 minutos a pie de la torre. La entrada al recinto del castillo es gratuita; solo la torre principal (donde está el museo) cobra una tarifa reducida y accesible, así que conviene confirmar el precio actual antes de ir.

@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: toronto-360-the-restaurant-at-the-cn-tower
-srcHash: 'f0c21226b233'
+srcHash: '7e1f00362270'
 title: 加拿大国家电视塔360旋转餐厅：多伦多旅行指南
 description: 360旋转餐厅位于加拿大国家电视塔（CN Tower）350米高处，俯瞰多伦多市中心，地址为290 Bremner Blvd，紧邻联合车站。评分4.1★（9,022条评价），本文汇总游客评价、营业时间与实用建议。
 quickAnswer: 360旋转餐厅（360 The Restaurant）位于加拿大国家电视塔350米高处，可俯瞰多伦多市中心，地址为290 Bremner Blvd，紧邻联合车站。餐厅主打加拿大本地风味，目前营业时间为上午11:30至晚上10:30。建议提前订位；想避开人潮，可选工作日中午12点至下午4点前往。

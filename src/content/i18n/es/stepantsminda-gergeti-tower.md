@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: stepantsminda-gergeti-tower
-srcHash: '6687f90242be'
+srcHash: '7cb574fa28e1'
 title: 'Torre de Gergeti: guía de viaje de Stepantsminda (4.7★)'
 description: 'En la aldea de Gergeti, frente a Stepantsminda y al otro lado del río Tergi (Terek), en la región georgiana de Kazbegi, se alza una torre defensiva medieval de piedra: la torre de Gergeti. Valoración de 4.7★ (292 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: La torre de Gergeti es una torre defensiva medieval de piedra situada en la aldea de Gergeti, en la región georgiana de Kazbegi, en la orilla del río Tergi (Terek) opuesta a Stepantsminda. Para llegar, basta con cruzar el puente desde el centro de Stepantsminda y subir por las callejuelas del pueblo. La visita encaja sin esfuerzo en la caminata matinal hacia la iglesia de la Trinidad de Gergeti. Por sí sola requiere entre 30 y 60 minutos. Como no hay horarios oficiales publicados, conviene informarse en el lugar sobre el acceso antes de ir.

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: malacca-jonker-street-night-market
-srcHash: '69ee4d1bf2be'
+srcHash: '5331aa17cc21'
 title: 'Mercado Nocturno de Jonker Street: Guía de Viaje de Malaca (4.3★)'
 description: 'Cada viernes, sábado y domingo, de 6 de la tarde a medianoche, el mercado nocturno de Jonker Street toma la calle Jalan Hang Jebat, en el casco antiguo chino de Malaca; permanece cerrado de lunes a jueves. 4.3★ (31.800 reseñas): opiniones de los visitantes, horarios y consejos prácticos.'
 quickAnswer: Cada viernes, sábado y domingo, de 6 de la tarde a medianoche, el mercado nocturno de Jonker Street toma la calle Jalan Hang Jebat, en el casco antiguo chino de Malaca; permanece cerrado de lunes a jueves. Conviene llegar con hambre, para probar las bolas de arroz con pollo, el cendol y los kuih nyonya. Para moverse con más espacio, lo mejor es llegar cerca de las 6 de la tarde o elegir el viernes en vez del sábado.

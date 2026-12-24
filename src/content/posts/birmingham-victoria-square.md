@@ -1,6 +1,6 @@
 ---
 title: "Victoria Square: Birmingham Travel Guide (4.7★)"
-description: "Victoria Square in Birmingham city centre (B1 1BD) is a free, open-access civic plaza at the top of New Street, framed by the Victorian Council House and the colonnaded Town Hall. 4.7★ (151 reviews) — what visitors say, hours, and tips."
+description: Victoria Square in Birmingham city centre (B1 1BD) is a free, open-access civic plaza at the top of New Street, framed by the Victorian Council House and the colonnaded Town Hall. 4.7★ (151 reviews). What visitors say, hours, and tips.
 country: "United Kingdom"
 region: "Birmingham"
 category: "hidden-gem"

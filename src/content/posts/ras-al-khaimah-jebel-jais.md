@@ -47,26 +47,15 @@ quickAnswer: >-
   booking the zip line or an overnight camp.
 faq:
   - q: How do I get to Jebel Jais without a car?
-    a: >-
-      There's no public transit up the mountain, so options are a rental car,
-      taxi, or a booked day-tour transfer from Dubai or Ras Al Khaimah city.
+    a: There's no public transit up the mountain, so options are a rental car, taxi, or a booked day-tour transfer from Dubai or Ras Al Khaimah city.
   - q: How much time should I set aside?
-    a: >-
-      Allow at least half a day for the drive and viewpoints; a full day if
-      you're doing the zip line, toboggan, or overnight camping in Wadi Shehah.
+    a: Allow at least half a day for the drive and viewpoints; a full day if you're doing the zip line, toboggan, or overnight camping in Wadi Shehah.
   - q: Do I need to book the zip line in advance?
-    a: >-
-      Yes — book the Jais Sky Tour online ahead of time, especially for
-      weekends, UAE holidays, and the cooler winter season, as slots sell out.
+    a: Yes, book the Jais Sky Tour online ahead of time, especially for weekends, UAE holidays, and the cooler winter season, as slots sell out.
   - q: What's the best time of year and day to visit?
-    a: >-
-      October through April for comfortable temperatures, and weekday mornings
-      to avoid the heaviest crowds and peak afternoon heat in summer months.
+    a: October through April for comfortable temperatures, and weekday mornings to avoid the heaviest crowds and peak afternoon heat in summer months.
   - q: What else is nearby?
-    a: >-
-      Ras Al Khaimah city (old fort museum, corniche) is about 45 minutes away,
-      and the emirate's beach resorts pair well for a two-day mountain-and-coast
-      trip.
+    a: Ras Al Khaimah city (old fort museum, corniche) is about 45 minutes away, and the emirate's beach resorts pair well for a two-day mountain-and-coast trip.
 aiGenerated: true
 updatedDate: '2026-11-07'
 ---

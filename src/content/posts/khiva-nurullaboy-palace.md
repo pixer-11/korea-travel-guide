@@ -1,9 +1,6 @@
 ---
 title: 'Nurullaboy Palace: Khiva Travel Guide (4.3★)'
-description: >-
-  Nurullaboy Palace sits just outside Khiva's walled old town, Itchan Kala, a
-  short walk north of the Palvan Darvoza gate. 4.3★ (340 reviews) — what
-  visitors say, hours, and tips.
+description: Nurullaboy Palace sits just outside Khiva's walled old town, Itchan Kala, a short walk north of the Palvan Darvoza gate. 4.3★ (340 reviews). What visitors say, hours, and tips.
 country: Uzbekistan
 region: Khiva
 category: attraction

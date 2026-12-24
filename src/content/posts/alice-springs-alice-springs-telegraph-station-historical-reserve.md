@@ -1,6 +1,6 @@
 ---
 title: "Alice Springs Telegraph Station Historical Reserve: Travel Guide"
-description: "Alice Springs Telegraph Station Historical Reserve sits about 4 km north of the Alice Springs town centre in Stuart, NT. 4.5★ (1,640 reviews) — what visitors say, hours, and tips."
+description: Alice Springs Telegraph Station Historical Reserve sits about 4 km north of the Alice Springs town centre in Stuart, NT. 4.5★ (1,640 reviews). What visitors say, hours, and tips.
 country: "Australia"
 region: "Alice Springs"
 category: "hidden-gem"

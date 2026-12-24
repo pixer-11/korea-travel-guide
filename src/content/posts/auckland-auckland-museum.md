@@ -1,6 +1,6 @@
 ---
 title: "Auckland Museum: Travel Guide (4.7★)"
-description: "Auckland Museum sits on the hilltop of the Auckland Domain in Parnell, about a 15-minute walk from Grafton or Parnell train stations. 4.7★ (14,969 reviews) — what visitors say, hours, and tips."
+description: Auckland Museum sits on the hilltop of the Auckland Domain in Parnell, about a 15-minute walk from Grafton or Parnell train stations. 4.7★ (14,969 reviews). What visitors say, hours, and tips.
 country: "New Zealand"
 region: "Auckland"
 category: "attraction"

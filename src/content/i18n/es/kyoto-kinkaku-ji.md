@@ -34,7 +34,7 @@ No hay ninguna estación de metro a distancia caminable, pero algunos viajeros q
 
 La visita sigue un único camino de sentido único por el jardín —no se puede retroceder, así que administra bien el ritmo—. La vista clásica aparece casi inmediatamente después de la entrada: el pabellón al otro lado del estanque, con el islote Fujishima y otros pequeños islotes en el agua, y pinos que enmarcan la toma desde el área de observación cercana a la entrada.
 
-Si sigues avanzando, el camino asciende pasando por la cascada Ryumon, el estanque Anmintaku y un pequeño santuario dedicado a Fudo Myo-o, antes de llegar a una casa de té (Sekkatei) añadida en el período Edo. Todo el recorrido, incluidas las paradas para fotos, toma entre 30 y 45 minutos para la mayoría de los visitantes; no hay acceso al interior del pabellón —la visita es exclusivamente exterior, desde los senderos del jardín que lo rodean.
+Si sigues avanzando, el camino asciende pasando por la cascada Ryumon, el estanque Anmintaku y un pequeño santuario dedicado a Fudo Myo-o, antes de llegar a una casa de té (Sekkatei) añadida en el período Edo. Todo el recorrido, incluidas las paradas para fotos, toma entre 30 y 45 minutos para la mayoría de los visitantes; no hay acceso al interior del pabellón. La visita es exclusivamente exterior, desde los senderos del jardín que lo rodean.
 
 ## Cuándo ir
 
@@ -48,4 +48,4 @@ Confirma los horarios de apertura y las tarifas de entrada vigentes en el sitio 
 
 Combina la visita con Ryoan-ji, famoso por su jardín de rocas, y con Ninna-ji, ambos a un corto trayecto en autobús o taxi, para armar un recorrido de medio día por el conjunto de templos del noroeste de Kioto. La entrada se vende únicamente en la puerta de acceso, en forma de un boleto tipo amuleto de madera que también funciona como recuerdo —históricamente no ha sido necesario reservar en línea con antelación, aunque conviene verificar el procedimiento actual—.
 
-No hay asientos dentro del recinto más allá de la zona de la casa de té, y las opciones de comida en el lugar se limitan a una pequeña tienda cerca de la salida que vende helado suave de matcha y algunos aperitivos, así que come antes si necesitas una comida completa. Se permite y se anima a hacer fotografías en el mirador principal, pero el uso de trípodes y drones suele estar restringido —revisa la señalización disponible al llegar.
+No hay asientos dentro del recinto más allá de la zona de la casa de té, y las opciones de comida en el lugar se limitan a una pequeña tienda cerca de la salida que vende helado suave de matcha y algunos aperitivos, así que come antes si necesitas una comida completa. Se permite y se anima a hacer fotografías en el mirador principal, pero el uso de trípodes y drones suele estar restringido. Revisa la señalización disponible al llegar.

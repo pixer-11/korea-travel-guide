@@ -1,9 +1,6 @@
 ---
 title: 'Kondiaronk Belvedere: Montreal Travel Guide (4.8★)'
-description: >-
-  Kondiaronk Belvedere is the wide stone terrace in front of the Mount Royal
-  Chalet in Montreal, looking straight down onto downtown and out to the St.
-  Lawrence River. 4.8★ (13,468 reviews) — what visitors say, hours, and tips.
+description: Kondiaronk Belvedere is the wide stone terrace in front of the Mount Royal Chalet in Montreal, looking straight down onto downtown and out to the St. Lawrence River. 4.8★ (13,468 reviews). What visitors say, hours, and tips.
 country: Canada
 region: Montreal
 category: attraction

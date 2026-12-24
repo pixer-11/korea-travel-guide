@@ -1,10 +1,6 @@
 ---
 title: 'Abra Dubai: Deira Travel Guide (4.7★)'
-description: >-
-  The Deira abra crossing over Dubai Creek runs 24 hours and costs a
-  budget-friendly fare, taking about five to ten minutes to reach Al Seef or Al
-  Fahidi on the Bur Dubai side. 4.7★ (613 reviews) — what visitors say, hours,
-  and tips.
+description: The Deira abra crossing over Dubai Creek runs 24 hours and costs a budget-friendly fare, taking about five to ten minutes to reach Al Seef or Al Fahidi on the Bur Dubai side. 4.7★ (613 reviews). What visitors say, hours, and tips.
 country: United Arab Emirates
 region: Deira
 category: attraction

@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: bandung-sudirman-street-day-and-night-market
-srcHash: '353fdeaf0225'
+srcHash: '991db1f2421a'
 title: '수디르만 거리 낮과 밤의 시장: 반둥 맛집 탐방'
 description: 수디르만 거리 낮과 밤의 시장(Jl. Sudirman No.107, Karanganyar, Astanaanyar)은 반둥 서부에 자리한 대형 인기 푸드코트로, 중국-인도네시아식 길거리 간식과 할랄 노점이 나란히 늘어서 있습니다.
 quickAnswer: 수디르만 거리 낮과 밤의 시장(Jl. Sudirman No.107, Karanganyar, Astanaanyar)은 반둥 서부에 자리한 대형 인기 푸드코트로, 중국-인도네시아식 길거리 간식과 할랄 노점이 나란히 늘어서 있습니다. 주말의 인파를 피하려면 평일 오후 5시~7시쯤 방문하는 것이 좋고, 소액 현금을 챙겨 가시기 바랍니다. 한 자리에서 큰 한 끼를 먹기보다는 여러 노점을 옮겨 다니며 조금씩 맛보는 것이 이곳을 즐기는 포인트입니다. 1시간에서 1시간 30분 정도 시간을 잡으시고, 방문 전에 수디르만 거리의 오래된 상가 거리를 한번 둘러보시는 것도 좋습니다.

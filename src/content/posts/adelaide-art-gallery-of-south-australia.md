@@ -1,6 +1,6 @@
 ---
 title: "Art Gallery of South Australia: Adelaide Travel Guide (4.7★)"
-description: "The Art Gallery of South Australia sits at 490 North Terrace in Adelaide's city centre, beside the South Australian Museum and a short walk from the Botanic Garden. 4.7★ (4,645 reviews) — what visitors say, hours, and tips."
+description: The Art Gallery of South Australia sits at 490 North Terrace in Adelaide's city centre, beside the South Australian Museum and a short walk from the Botanic Garden. 4.7★ (4,645 reviews). What visitors say, hours, and tips.
 country: "Australia"
 region: "Adelaide"
 category: "attraction"

@@ -1,9 +1,6 @@
 ---
 title: 'Cañada de la Virgen: San Miguel de Allende Travel Guide'
-description: >-
-  Cañada de la Virgen is a 7th-century pyramid complex in the dry hills
-  southwest of San Miguel de Allende, reached by the San Miguel–Guanajuato
-  highway at Km 9.5. 4.7★ (1,503 reviews) — what visitors say, hours, and tips.
+description: Cañada de la Virgen is a 7th-century pyramid complex in the dry hills southwest of San Miguel de Allende, reached by the San Miguel–Guanajuato highway at Km 9.5. 4.7★ (1,503 reviews). What visitors say, hours, and tips.
 country: Mexico
 region: San Miguel de Allende
 category: attraction

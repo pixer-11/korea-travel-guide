@@ -1,10 +1,6 @@
 ---
 title: 'Nan Lian Garden: Hong Kong Travel Guide (4.6★)'
-description: >-
-  Nan Lian Garden, next to Chi Lin Nunnery in Diamond Hill, is a Tang
-  Dynasty-style park of gold-hued halls, black timber pavilions and a
-  waterfall-fed lotus pond — free to enter and open daily 7am–9pm. 4.6★ (2,860
-  reviews) — what visitors say, hours, and tips.
+description: Nan Lian Garden, next to Chi Lin Nunnery in Diamond Hill, is a Tang Dynasty-style park of gold-hued halls, black timber pavilions and a waterfall-fed lotus pond — free to enter and open daily 7am–9pm. 4.6★ (2,860 reviews). What visitors say, hours, and tips.
 country: Hong Kong
 region: Hong Kong
 category: hidden-gem
@@ -75,27 +71,15 @@ quickAnswer: >-
   into the adjoining nunnery.
 faq:
   - q: How much does it cost to enter Nan Lian Garden?
-    a: >-
-      Entry is free. There's no ticket booth or booking required — you just walk
-      in during opening hours.
+    a: Entry is free. There's no ticket booth or booking required. You just walk in during opening hours.
   - q: What's the quietest time to visit?
-    a: >-
-      Weekday mornings right at the 7am opening are calmest. On weekends, arrive
-      before 10am or after 6pm, since 10am–6pm is the busiest stretch.
+    a: Weekday mornings right at the 7am opening are calmest. On weekends, arrive before 10am or after 6pm, since 10am–6pm is the busiest stretch.
   - q: How do I get to Nan Lian Garden by MTR?
-    a: >-
-      Take the Kwun Tong Line to Diamond Hill Station and leave via Exit C2,
-      which connects to a walkway leading directly to the garden — about a
-      10-minute walk.
+    a: Take the Kwun Tong Line to Diamond Hill Station and leave via Exit C2, which connects to a walkway leading directly to the garden — about a 10-minute walk.
   - q: How long should I spend there?
-    a: >-
-      About an hour for the garden alone, or 90 minutes to also walk through the
-      adjoining Chi Lin Nunnery.
+    a: About an hour for the garden alone, or 90 minutes to also walk through the adjoining Chi Lin Nunnery.
   - q: Is Nan Lian Garden worth combining with anything else nearby?
-    a: >-
-      Yes — it's directly connected to Chi Lin Nunnery, another Tang
-      Dynasty-style site with its own lotus ponds, and most visitors see both in
-      one trip.
+    a: Yes, it's directly connected to Chi Lin Nunnery, another Tang Dynasty-style site with its own lotus ponds, and most visitors see both in one trip.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-06'

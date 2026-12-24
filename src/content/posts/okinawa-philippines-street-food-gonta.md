@@ -1,9 +1,6 @@
 ---
 title: 'Philippines Street Food Gonta: Where to Eat in Okinawa'
-description: >-
-  Philippines Street Food Gonta is a small Filipino streetfood counter in
-  Chatan, on the American Village side of Okinawa's west coast — the go-to spot
-  for barbecue skewers, lumpia, and halo-halo late at night.
+description: Philippines Street Food Gonta is a small Filipino streetfood counter in Chatan, on the American Village side of Okinawa's west coast. The go-to spot for barbecue skewers, lumpia, and halo-halo late at night.
 country: Japan
 region: Okinawa
 category: restaurant
@@ -40,38 +37,18 @@ place:
 tags:
   - okinawa
   - street food
-quickAnswer: >-
-  Philippines Street Food Gonta is a small Filipino streetfood counter in
-  Chatan, on the American Village side of Okinawa's west coast — the go-to spot
-  for barbecue skewers, lumpia, and halo-halo late at night. Rated 4.5 from 64
-  reviews, it's best treated as a casual, cash-friendly stop before or after a
-  night out near Sunset Beach. Budget 20–40 minutes, and go hungry enough for a
-  few small plates rather than one big meal.
+quickAnswer: Philippines Street Food Gonta is a small Filipino streetfood counter in Chatan, on the American Village side of Okinawa's west coast. The go-to spot for barbecue skewers, lumpia, and halo-halo late at night. Rated 4.5 from 64 reviews, it's best treated as a casual, cash-friendly stop before or after a night out near Sunset Beach. Budget 20–40 minutes, and go hungry enough for a few small plates rather than one big meal.
 faq:
   - q: How do I get to Philippines Street Food Gonta without a car?
-    a: >-
-      There's no monorail or train to Chatan, so take a taxi or bus from Naha
-      (about 30–40 minutes) — a rental car is the most flexible option since
-      American Village has ample parking.
+    a: There's no monorail or train to Chatan, so take a taxi or bus from Naha (about 30–40 minutes). A rental car is the most flexible option since American Village has ample parking.
   - q: What's the best time to visit?
-    a: >-
-      Evenings and nights, since it operates as a streetfood counter in
-      Okinawa's nightlife district; weeknights are calmer, while Friday–Saturday
-      nights draw the biggest crowds.
+    a: Evenings and nights, since it operates as a streetfood counter in Okinawa's nightlife district; weeknights are calmer, while Friday–Saturday nights draw the biggest crowds.
   - q: How long should I plan to spend there?
-    a: >-
-      20–40 minutes is typical for ordering and eating a few shared items,
-      though many visitors linger longer if combining it with a walk around
-      American Village or Sunset Beach.
+    a: 20–40 minutes is typical for ordering and eating a few shared items, though many visitors linger longer if combining it with a walk around American Village or Sunset Beach.
   - q: What should I order first?
-    a: >-
-      Start with the grilled skewers and lumpia, then finish with halo-halo for
-      dessert — ordering a few small items to share works better than one large
-      order.
+    a: Start with the grilled skewers and lumpia, then finish with halo-halo for dessert. Ordering a few small items to share works better than one large order.
   - q: Is it within walking distance of other attractions?
-    a: >-
-      Yes — it's near American Village's Ferris wheel and shops, and Sunset
-      Beach is just a couple of minutes away on foot.
+    a: Yes, it's near American Village's Ferris wheel and shops, and Sunset Beach is just a couple of minutes away on foot.
 aiGenerated: true
 draft: true
 updatedDate: '2026-10-15'

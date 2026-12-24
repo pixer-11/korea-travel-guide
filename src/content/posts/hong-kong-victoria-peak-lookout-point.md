@@ -38,37 +38,18 @@ place:
 tags:
   - hong kong
   - viewpoint
-quickAnswer: >-
-  Victoria Peak Lookout Point is open 24 hours, so you can catch sunset, the
-  night skyline, or a quiet sunrise view over Hong Kong harbour without worrying
-  about closing times. Skip the crowded Sky Terrace ticket booths and head
-  instead to this open-air viewpoint near the top — it's calmer, free, and just
-  as dramatic. Go on a clear evening, roughly 30-45 minutes before dusk, for the
-  best light on the skyscrapers.
+quickAnswer: Victoria Peak Lookout Point is open 24 hours, so you can catch sunset, the night skyline, or a quiet sunrise view over Hong Kong harbour without worrying about closing times. Skip the crowded Sky Terrace ticket booths and head instead to this open-air viewpoint near the top. It's calmer, free, and just as dramatic. Go on a clear evening, roughly 30-45 minutes before dusk, for the best light on the skyscrapers.
 faq:
   - q: Is Victoria Peak Lookout Point the same as Sky Terrace 428?
-    a: >-
-      No. Sky Terrace 428 is a ticketed observation deck at Peak Tower; the
-      Lookout Point is a free, open-air viewpoint along the Lugard Road/Harlech
-      Road loop nearby.
+    a: No. Sky Terrace 428 is a ticketed observation deck at Peak Tower; the Lookout Point is a free, open-air viewpoint along the Lugard Road/Harlech Road loop nearby.
   - q: What's the best time of day to visit?
-    a: >-
-      Aim for 30-45 minutes before sunset so you catch daylight views
-      transitioning into the city lights, or go early morning for clearer air
-      and fewer people.
+    a: Aim for 30-45 minutes before sunset so you catch daylight views transitioning into the city lights, or go early morning for clearer air and fewer people.
   - q: How do I get to the lookout point?
-    a: >-
-      Take the Peak Tram from Garden Road in Central to the upper terminus, then
-      follow Lugard Road on foot — it's a short, mostly flat walk from the tram
-      exit.
+    a: Take the Peak Tram from Garden Road in Central to the upper terminus, then follow Lugard Road on foot. It's a short, mostly flat walk from the tram exit.
   - q: Is there an entrance fee?
-    a: >-
-      No, the lookout point itself is free and open 24 hours; you only pay for
-      transport such as the Peak Tram, bus, or taxi to reach the Peak.
+    a: No, the lookout point itself is free and open 24 hours; you only pay for transport such as the Peak Tram, bus, or taxi to reach the Peak.
   - q: How long should I spend there?
-    a: >-
-      Budget about an hour if you walk the full Lugard Road/Harlech Road loop,
-      or 15-20 minutes for a quick look at the main viewpoint.
+    a: Budget about an hour if you walk the full Lugard Road/Harlech Road loop, or 15-20 minutes for a quick look at the main viewpoint.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-07'

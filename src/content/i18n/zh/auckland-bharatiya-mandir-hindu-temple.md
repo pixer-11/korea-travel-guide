@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: auckland-bharatiya-mandir-hindu-temple
-srcHash: '2fffeefedadc'
+srcHash: 'f30ac6cc4837'
 title: 奥克兰印度庙（Bharatiya Mandir Hindu Temple）旅行指南（4.8★）
 description: 印度庙（Bharatiya Mandir Hindu Temple）位于奥克兰桑德灵厄姆（Sandringham）254 Balmoral Road，是一座日常举行礼拜的印度教寺庙，礼拜时段欢迎访客入内。评分4.8★（1,361条评价），本文汇总游客评价、开放时间与参观建议。
 quickAnswer: 印度庙（Bharatiya Mandir Hindu Temple）位于奥克兰桑德灵厄姆（Sandringham）254 Balmoral Road，是一座仍在日常使用的印度教寺庙，礼拜时段欢迎访客参观。目前工作日开放时间为早上8点–下午1点和下午4:00–晚上8:30，周末则早上8:00–晚上8:30全天开放，因此工作日下午4点前不要前往。进门须脱鞋，衣着要得体，参观时间预留30–45分钟即可。

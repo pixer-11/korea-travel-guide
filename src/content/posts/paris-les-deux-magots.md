@@ -1,11 +1,6 @@
 ---
 title: 'Les Deux Magots: Paris Travel Guide (4.2★)'
-description: >-
-  Les Deux Magots is the legendary Saint-Germain-des-Prés café-brasserie (open
-  daily 7:30am–1am) famous for its literary past and prime people-watching
-  terrace. It's on the pricier side and always busy, so aim for early morning or
-  after 9pm — weekends get packed from noon to 9pm. 4.2★ (12,433 reviews) — what
-  visitors say, hours, and tips.
+description: Les Deux Magots is the legendary Saint-Germain-des-Prés café-brasserie (open daily 7:30am–1am) famous for its literary past and prime people-watching terrace. It's on the pricier side and always busy, so aim for early morning or after 9pm. Weekends get packed from noon to 9pm. 4.2★ (12,433 reviews). What visitors say, hours, and tips.
 country: France
 region: Paris
 category: trendy
@@ -69,35 +64,18 @@ place:
 tags:
   - paris
   - trendy cafe
-quickAnswer: >-
-  Les Deux Magots is the legendary Saint-Germain-des-Prés café-brasserie (open
-  daily 7:30am–1am) famous for its literary past and prime people-watching
-  terrace. It's on the pricier side and always busy, so aim for early morning or
-  after 9pm — weekends get packed from noon to 9pm. Budget 45–90 minutes for a
-  coffee or full meal.
+quickAnswer: Les Deux Magots is the legendary Saint-Germain-des-Prés café-brasserie (open daily 7:30am–1am) famous for its literary past and prime people-watching terrace. It's on the pricier side and always busy, so aim for early morning or after 9pm. Weekends get packed from noon to 9pm. Budget 45–90 minutes for a coffee or full meal.
 faq:
   - q: What's the nearest metro station?
-    a: >-
-      Saint-Germain-des-Prés on Line 4, about a 2-minute walk from the café's
-      front terrace.
+    a: Saint-Germain-des-Prés on Line 4, about a 2-minute walk from the café's front terrace.
   - q: How much should I budget?
-    a: >-
-      It's on the pricier side for Paris cafés — a coffee costs noticeably more
-      than a neighborhood bistro, and a full meal with wine can run into the
-      higher end of brasserie pricing. You're paying partly for the address and
-      history.
+    a: It's on the pricier side for Paris cafés. A coffee costs noticeably more than a neighborhood bistro, and a full meal with wine can run into the higher end of brasserie pricing. You're paying partly for the address and history.
   - q: When is it quietest?
-    a: >-
-      Early morning, roughly 7:30am to 11am, on both weekdays and weekends.
-      After 9pm also tends to be calmer than midday.
+    a: Early morning, roughly 7:30am to 11am, on both weekdays and weekends. After 9pm also tends to be calmer than midday.
   - q: What time should I avoid?
-    a: >-
-      Weekends from noon to 9pm are the busiest stretch, with the terrace often
-      full and short waits for a table.
+    a: Weekends from noon to 9pm are the busiest stretch, with the terrace often full and short waits for a table.
   - q: How long should I plan to stay?
-    a: >-
-      A coffee or hot chocolate takes about 30–45 minutes; a full sit-down meal
-      is closer to 90 minutes given the leisurely brasserie pace.
+    a: A coffee or hot chocolate takes about 30–45 minutes; a full sit-down meal is closer to 90 minutes given the leisurely brasserie pace.
 aiGenerated: true
 draft: false
 updatedDate: '2026-10-27'

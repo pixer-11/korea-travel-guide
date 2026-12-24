@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: koh-phi-phi-viking-cave
-srcHash: '72e6aa8803de'
+srcHash: 'b7836819b0e4'
 title: 'Cueva Vikinga (Viking Cave): guía de viaje de Koh Phi Phi (4.3★)'
 description: Al pie de un acantilado de piedra caliza de Phi Phi Leh, la isla más pequeña y deshabitada que queda al sur del pueblo de Tonsai, se encuentra la cueva Vikinga de Koh Phi Phi. Con una valoración de 4.3★ (2,610 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
 quickAnswer: La cueva Vikinga (Viking Cave) de Koh Phi Phi se abre al pie de un acantilado de piedra caliza en Phi Phi Leh, la isla más pequeña y deshabitada, situada al sur del pueblo de Tonsai. Como no está permitido desembarcar, solo puede contemplarse desde el agua durante una excursión en barca de cola larga (longtail) o en lancha rápida, que suele incluir también la laguna de Pileh y la bahía Maya. Cuente con un paso lento de apenas unos minutos y, a ser posible, organice la visita en los meses más tranquilos de la estación seca, aproximadamente de noviembre a abril.

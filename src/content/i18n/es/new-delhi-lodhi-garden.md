@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: new-delhi-lodhi-garden
-srcHash: '85ffd467550a'
+srcHash: 'dcd5c96353a9'
 title: 'Jardín Lodhi: guía de viaje de Nueva Delhi (4.6★)'
 description: 'En pleno centro de Delhi, el Jardín Lodhi ocupa 90 acres salpicados de tumbas de las épocas sayyid y lodhi, levantadas en los siglos XV y XVI. Conviene ir nada más abrir (5am–8am), antes de que lleguen el calor y la gente. 4.6★ (59,138 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En pleno centro de Delhi, el Jardín Lodhi ocupa 90 acres salpicados de tumbas de las épocas sayyid y lodhi, levantadas en los siglos XV y XVI. Lo ideal es llegar nada más abrir (5am–8am), antes de que aprieten el calor y las multitudes. Abre todos los días de 5am a 8pm y la entrada es gratuita. Entre semana, la franja más tranquila va de 7am a 10am. Los fines de semana se llena enseguida a partir de la 1pm, así que merece la pena organizarse para madrugar.

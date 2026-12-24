@@ -1,10 +1,6 @@
 ---
 title: 'Etihad Museum: Dubai Travel Guide (4.6★)'
-description: >-
-  The Etihad Museum sits on Jumeira Street where the UAE's founding fathers
-  signed the 1971 union agreement, and its swooping white "manuscript" roofline
-  is worth seeing even before you step inside. 4.6★ (3,382 reviews) — what
-  visitors say, hours, and tips.
+description: The Etihad Museum sits on Jumeira Street where the UAE's founding fathers signed the 1971 union agreement, and its swooping white "manuscript" roofline is worth seeing even before you step inside. 4.6★ (3,382 reviews). What visitors say, hours, and tips.
 country: United Arab Emirates
 region: Dubai
 category: attraction
@@ -62,26 +58,15 @@ quickAnswer: >-
   documents. On weekends it's calmest between 10am and 11am, right at opening.
 faq:
   - q: How long should I spend at the Etihad Museum?
-    a: >-
-      Plan for 60–90 minutes to cover the main galleries properly, plus extra
-      time if you want to sit in the library or walk the outdoor grounds.
+    a: Plan for 60–90 minutes to cover the main galleries properly, plus extra time if you want to sit in the library or walk the outdoor grounds.
   - q: What's the quietest time to visit?
-    a: >-
-      On weekends, the calmest window is 10am–11am, right when the museum opens.
-      It fills up more as the day goes on.
+    a: On weekends, the calmest window is 10am–11am, right when the museum opens. It fills up more as the day goes on.
   - q: Is the Etihad Museum open every day?
-    a: >-
-      Yes, it's open daily from 10am to 8pm, including weekends, so you don't
-      need to work around a closing day.
+    a: Yes, it's open daily from 10am to 8pm, including weekends, so you don't need to work around a closing day.
   - q: How do I get there without a car?
-    a: >-
-      There's no direct metro station, so a taxi or ride-hail app from central
-      Dubai is the most straightforward option. It's in Al Mina, Jumeira First,
-      near the Jumeirah Mosque.
+    a: There's no direct metro station, so a taxi or ride-hail app from central Dubai is the most straightforward option. It's in Al Mina, Jumeira First, near the Jumeirah Mosque.
   - q: Is it worth combining with other sights?
-    a: >-
-      Yes — the Jumeirah Mosque and Jumeirah Beach/La Mer are both close by,
-      making it easy to build a half-day around this part of Jumeira.
+    a: Yes, the Jumeirah Mosque and Jumeirah Beach/La Mer are both close by, making it easy to build a half-day around this part of Jumeira.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-02'

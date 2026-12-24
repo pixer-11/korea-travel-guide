@@ -1,6 +1,6 @@
 ---
 title: "Georgian National Museum: Tbilisi Travel Guide (4.4★)"
-description: "The Georgian National Museum sits at 3 Shota Rustaveli Ave in central Tbilisi, a short walk from Liberty Square metro (Line 1). 4.4★ (6,338 reviews) — what visitors say, hours, and tips."
+description: The Georgian National Museum sits at 3 Shota Rustaveli Ave in central Tbilisi, a short walk from Liberty Square metro (Line 1). 4.4★ (6,338 reviews). What visitors say, hours, and tips.
 country: "Georgia"
 region: "Tbilisi"
 category: "attraction"

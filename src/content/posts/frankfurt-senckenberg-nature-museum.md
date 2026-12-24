@@ -1,10 +1,6 @@
 ---
 title: 'Senckenberg Nature Museum: Frankfurt Travel Guide (4.6★)'
-description: >-
-  The Senckenberg Nature Museum sits at Senckenberganlage 25 in Frankfurt,
-  beside Bockenheimer Warte U-Bahn station, and its big draws are the dinosaur
-  skeletons and a giant anaconda. 4.6★ (4,831 reviews) — what visitors say,
-  hours, and tips.
+description: The Senckenberg Nature Museum sits at Senckenberganlage 25 in Frankfurt, beside Bockenheimer Warte U-Bahn station, and its big draws are the dinosaur skeletons and a giant anaconda. 4.6★ (4,831 reviews). What visitors say, hours, and tips.
 country: Germany
 region: Frankfurt
 category: attraction

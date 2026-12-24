@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: toronto-cn-tower
-srcHash: '81b828099bf2'
+srcHash: '7b1f48a8504f'
 title: 'Torre CN: guía de viaje de Toronto (4.6★)'
 description: La Torre CN se alza en el extremo sur del centro de Toronto, en 290 Bremner Blvd, a pocos minutos a pie de Union Station por la pasarela cubierta SkyWalk. Con 4.6★ (89,946 reseñas), aquí encontrará lo que opinan los visitantes, el horario y consejos prácticos.
 quickAnswer: La Torre CN se alza en el extremo sur del centro de Toronto, en 290 Bremner Blvd, y se llega desde Union Station en un breve paseo a cubierto por la pasarela SkyWalk. Los momentos más tranquilos son de 9am a 11am entre semana y de 9am a 10am los fines de semana. En cambio, los sábados y domingos de 12pm a 9pm suele haber mucha gente. Lo recomendable es reservar una entrada con hora en la web oficial y calcular entre 90 minutos y dos horas de visita.

@@ -1,9 +1,6 @@
 ---
 title: 'Toyota Commemorative Museum of Industry and Technology: Nagoya Travel Guide'
-description: >-
-  The Toyota Commemorative Museum of Industry and Technology sits in Nagoya's
-  Nishi Ward, inside a red-brick former Toyoda spinning mill near Sako Station.
-  4.6★ (14,527 reviews) — what visitors say, hours, and tips.
+description: The Toyota Commemorative Museum of Industry and Technology sits in Nagoya's Nishi Ward, inside a red-brick former Toyoda spinning mill near Sako Station. 4.6★ (14,527 reviews). What visitors say, hours, and tips.
 country: Japan
 region: Nagoya
 category: attraction
@@ -105,7 +102,7 @@ updatedDate: '2026-12-19'
 
 This isn't a car showroom with shiny concept vehicles under spotlights. It's a working history lesson, housed in the actual red-brick factory where Sakichi Toyoda built automatic looms before his son Kiichiro pivoted the family business into cars.
 
-You come for the machines themselves—dozens of them, still running. Staff demonstrate century-old power looms clattering at full speed, shuttles snapping back and forth so fast you flinch the first time. The noise, the oil smell, the vibration in the floorboards—this is industrial heritage you feel, not just read about.
+You come for the machines themselves—dozens of them, still running. Staff demonstrate century-old power looms clattering at full speed, shuttles snapping back and forth so fast you flinch the first time. The noise, the oil smell, the vibration in the floorboards. This is industrial heritage you feel, not just read about.
 
 ## Getting there
 

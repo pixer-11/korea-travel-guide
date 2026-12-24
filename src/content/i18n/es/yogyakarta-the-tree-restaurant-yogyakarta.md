@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: yogyakarta-the-tree-restaurant-yogyakarta
-srcHash: '07d93a30d4bc'
+srcHash: '9aff486bb515'
 title: 'The Tree Restaurant: dónde comer en Yogyakarta'
 description: The Tree Restaurant Yogyakarta es un tranquilo rincón gastronómico entre jardines en la aldea de Sambirejo, distrito de Prambanan, a unos 25-30 minutos en coche al este del centro de Yogyakarta y a pocos minutos del Templo de Prambanan.
 quickAnswer: The Tree Restaurant Yogyakarta es un tranquilo rincón gastronómico entre jardines en la aldea de Sambirejo, distrito de Prambanan, a unos 25-30 minutos en coche al este del centro de Yogyakarta y a pocos minutos del Templo de Prambanan. Lo mejor es verlo como una parada relajada para almorzar antes o después de visitar el complejo del templo, no como un destino en sí mismo, ya que queda bastante alejado del centro de la ciudad. Con una calificación de 4.8 basada en más de 130 reseñas, premia a los viajeros dispuestos a desviarse un poco de la ruta típica de templo y taxi.
@@ -9,7 +9,7 @@ faq:
   - q: ¿A qué distancia está The Tree Restaurant Yogyakarta del centro de la ciudad?
     a: A unos 17-18 km al este del centro de Yogyakarta, en la aldea de Sambirejo cerca de Prambanan — aproximadamente 25-40 minutos en coche dependiendo del tráfico.
   - q: ¿Puedo combinarlo con una visita al Templo de Prambanan?
-    a: Sí — está a solo unos minutos en coche del Templo de Prambanan, lo que lo convierte en una parada natural para almorzar antes o después de explorar el complejo del templo.
+    a: Sí, está a solo unos minutos en coche del Templo de Prambanan, lo que lo convierte en una parada natural para almorzar antes o después de explorar el complejo del templo.
   - q: ¿Se puede llegar en transporte público?
     a: No directamente. No hay parada de tren ni de Trans Jogja justo en la puerta, así que las opciones prácticas son aplicaciones de transporte (Gojek/Grab), un coche contratado o una motocicleta.
   - q: ¿Cuál es el mejor momento para visitarlo?
@@ -26,19 +26,19 @@ Con una calificación de 4.8 sobre 133 reseñas, se ha ganado una sólida reputa
 
 ## Cómo llegar
 
-La dirección — Dawangsari 02/03 No.45, Sambirejo, Kec. Prambanan, Sleman — lo sitúa de lleno en el corredor de Prambanan, a unos 17-18 km al este del centro de la ciudad de Yogyakarta y de la zona de Malioboro. Calcula entre 25 y 40 minutos en coche según el tráfico y el punto de partida. No hay parada de tren ni de autobús Trans Jogja justo en la puerta, así que las opciones prácticas son:
+La dirección — Dawangsari 02/03 No.45, Sambirejo, Kec. Prambanan, Sleman: lo sitúa de lleno en el corredor de Prambanan, a unos 17-18 km al este del centro de la ciudad de Yogyakarta y de la zona de Malioboro. Calcula entre 25 y 40 minutos en coche según el tráfico y el punto de partida. No hay parada de tren ni de autobús Trans Jogja justo en la puerta, así que las opciones prácticas son:
 
 - **Alquiler de coche o motocicleta** desde la ciudad de Yogyakarta, siguiendo la carretera hacia el Templo de Prambanan y luego desviándose por las carreteras más pequeñas de la aldea de Sambirejo.
-- **Aplicaciones de transporte** (Gojek o Grab) funcionan en esta zona, aunque recogerte en una dirección rural puede tomar unos minutos extra — confirma la ubicación exacta con el conductor antes de reservar.
+- **Aplicaciones de transporte** (Gojek o Grab) funcionan en esta zona, aunque recogerte en una dirección rural puede tomar unos minutos extra. Confirma la ubicación exacta con el conductor antes de reservar.
 - **Combinarlo con el Templo de Prambanan**: dado que el complejo del templo está a solo unos minutos en coche, la mayoría de los visitantes incorporan el restaurante en una excursión de un día al templo en lugar de hacer un viaje exclusivo desde la ciudad.
 
 Como está ubicado entre calles de la aldea y no sobre una carretera principal, es mejor ingresar la dirección exacta en Google Maps en lugar de fiarse de la señalización, y conviene dejar tiempo de margen si se llega cerca del atardecer, cuando las carreteras rurales pierden luz rápidamente.
 
 ## Qué ver y comer
 
-Espera comida casera indonesia y javanesa servida en un ambiente de jardín o pabellón abierto — este tipo de restaurante campestre en la zona de Prambanan suele ofrecer pollo o pescado a la parrilla, guisos parecidos al gudeg, platos de verduras frescas y arroz servido al estilo familiar, aunque el menú y los platos exactos pueden variar según la temporada.
+Espera comida casera indonesia y javanesa servida en un ambiente de jardín o pabellón abierto. Este tipo de restaurante campestre en la zona de Prambanan suele ofrecer pollo o pescado a la parrilla, guisos parecidos al gudeg, platos de verduras frescas y arroz servido al estilo familiar, aunque el menú y los platos exactos pueden variar según la temporada.
 
-El valor aquí es tanto ambiental como culinario: asientos a la sombra bajo los árboles, aire más fresco que en el centro de la ciudad, y una vista que cambia el ruido del tráfico por arrozales o vegetación de jardín. Considéralo una parada de 60 a 90 minutos — suficiente para comer con calma y disfrutar del entorno sin restar tiempo a la visita del templo.
+El valor aquí es tanto ambiental como culinario: asientos a la sombra bajo los árboles, aire más fresco que en el centro de la ciudad, y una vista que cambia el ruido del tráfico por arrozales o vegetación de jardín. Considéralo una parada de 60 a 90 minutos: suficiente para comer con calma y disfrutar del entorno sin restar tiempo a la visita del templo.
 
 Combínalo de forma natural con una visita al Templo de Prambanan: muchos viajeros recorren el complejo del templo por la mañana, antes de que el calor se intensifique, y luego se dirigen a un lugar como este para un almuerzo tardío y a la sombra. Ratu Boko, las ruinas de un palacio en la cima de una colina conocido por sus vistas del atardecer, también se encuentra en la misma zona de Prambanan y puede completar una ruta de medio día si el tiempo lo permite.
 
@@ -50,7 +50,7 @@ Evita llegar justo en los días festivos indonesios en la zona de Prambanan, cua
 
 ## Cómo visitarlo como un local
 
-Al tratarse de un restaurante ubicado en una aldea y no de una cadena del centro de la ciudad, la mayoría de los comensales paga en efectivo o mediante pago móvil por código QR (algo común en toda Indonesia a través de sistemas vinculados a GoPay/OVO) — es sensato llevar algo de efectivo en rupias como respaldo por si no hay datáfonos disponibles tan lejos de la ciudad.
+Al tratarse de un restaurante ubicado en una aldea y no de una cadena del centro de la ciudad, la mayoría de los comensales paga en efectivo o mediante pago móvil por código QR (algo común en toda Indonesia a través de sistemas vinculados a GoPay/OVO). Es sensato llevar algo de efectivo en rupias como respaldo por si no hay datáfonos disponibles tan lejos de la ciudad.
 
 Dar propina no es una costumbre estricta en la gastronomía indonesia; redondear la cuenta o dejar el cambio suelto se aprecia, pero no se espera. Reservar con antelación no suele ser necesario dado su perfil discreto y poco conocido, pero vale la pena llamar para confirmar el horario antes de hacer el viaje, ya que los restaurantes rurales de la zona de Prambanan a veces ajustan sus horarios según la temporada o los días de eventos en el templo.
 

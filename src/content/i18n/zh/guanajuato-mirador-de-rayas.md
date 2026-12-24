@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: guanajuato-mirador-de-rayas
-srcHash: '1aebac0f8f11'
+srcHash: '15cbd1e2f940'
 title: 拉亚斯观景台：瓜纳华托旅行指南（4.7★）
 description: 拉亚斯观景台位于瓜纳华托城区上方的全景公路旁，地处昔日的梅利亚多矿区。从这里俯瞰，峡谷里挤满了色彩缤纷的房屋。评分4.7★（1,386条评价），本文汇总游客评价、开放时间与实用贴士。
 quickAnswer: 拉亚斯观景台（Mirador de Rayas）位于瓜纳华托城区上方的全景公路（Carretera Panorámica）旁，地处昔日的梅利亚多（Mellado）矿区，脚下峡谷里层层叠叠全是彩色房屋。观景台标注为24小时开放，但周末上午11点至晚上11点是人最多的时段。建议工作日前往，周末则赶在上午11点之前到达。上山最好打车，不要从市中心步行爬上去。

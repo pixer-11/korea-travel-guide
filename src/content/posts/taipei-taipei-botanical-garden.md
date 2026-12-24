@@ -1,9 +1,6 @@
 ---
 title: 'Taipei Botanical Garden: Travel Guide (4.6★)'
-description: >-
-  Taipei Botanical Garden is a free, open-air escape in Zhongzheng District,
-  best entered near Xiaonanmen Station (MRT Songshan-Xindian Line) and open
-  daily 5:30am–9pm. 4.6★ (12,224 reviews) — what visitors say, hours, and tips.
+description: Taipei Botanical Garden is a free, open-air escape in Zhongzheng District, best entered near Xiaonanmen Station (MRT Songshan-Xindian Line) and open daily 5:30am–9pm. 4.6★ (12,224 reviews). What visitors say, hours, and tips.
 country: Taiwan
 region: Taipei
 category: attraction

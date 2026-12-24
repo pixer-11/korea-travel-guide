@@ -1,9 +1,6 @@
 ---
 title: 'Rifle Range Nature Park: Bukit Timah Travel Guide (4.7★)'
-description: >-
-  Rifle Range Nature Park sits off Rifle Range Road in Bukit Timah, tucked
-  against the western edge of Bukit Timah Nature Reserve, open daily from 7am to
-  7pm. 4.7★ (1,085 reviews) — what visitors say, hours, and tips.
+description: Rifle Range Nature Park sits off Rifle Range Road in Bukit Timah, tucked against the western edge of Bukit Timah Nature Reserve, open daily from 7am to 7pm. 4.7★ (1,085 reviews). What visitors say, hours, and tips.
 country: Singapore
 region: Bukit Timah
 category: attraction

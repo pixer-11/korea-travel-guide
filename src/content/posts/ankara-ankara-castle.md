@@ -1,10 +1,6 @@
 ---
 title: 'Ankara Castle: Travel Guide'
-description: >-
-  Ankara Castle (Ankara Kalesi) crowns the old Kale district on a rocky hill
-  above the city center — climb up in the late afternoon for panoramic views
-  over Ankara's rooftops and minarets, and budget about 1.5–2 hours to wander
-  the walls, towers, and narrow lanes of the historic neighborhood inside.
+description: Ankara Castle (Ankara Kalesi) crowns the old Kale district on a rocky hill above the city center. Climb up in the late afternoon for panoramic views over Ankara's rooftops and minarets, and budget about 1.5–2 hours to wander the walls, towers, and narrow lanes of the historic neighborhood inside.
 country: Turkey
 region: Ankara
 category: attraction
@@ -44,14 +40,7 @@ place:
 tags:
   - ankara
   - top attraction
-quickAnswer: >-
-  Ankara Castle (Ankara Kalesi) crowns the old Kale district on a rocky hill
-  above the city center — climb up in the late afternoon for panoramic views
-  over Ankara's rooftops and minarets, and budget about 1.5–2 hours to wander
-  the walls, towers, and narrow lanes of the historic neighborhood inside. Entry
-  to the walls and streets is free (some tower viewpoints may charge a small
-  fee), and it's a well-visited site, so weekday mornings are calmer than
-  weekend afternoons.
+quickAnswer: Ankara Castle (Ankara Kalesi) crowns the old Kale district on a rocky hill above the city center. Climb up in the late afternoon for panoramic views over Ankara's rooftops and minarets, and budget about 1.5–2 hours to wander the walls, towers, and narrow lanes of the historic neighborhood inside. Entry to the walls and streets is free (some tower viewpoints may charge a small fee), and it's a well-visited site, so weekday mornings are calmer than weekend afternoons.
 faq:
   - q: How do I get to Ankara Castle from the city center?
     a: >-

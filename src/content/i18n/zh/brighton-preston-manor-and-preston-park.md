@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: brighton-preston-manor-and-preston-park
-srcHash: '20021e1bc0d4'
+srcHash: '883f3db570ea'
 title: 布莱顿普雷斯顿庄园与普雷斯顿公园旅行指南（4.5★）
 description: 普雷斯顿庄园与普雷斯顿公园位于布莱顿的普雷斯顿路（Preston Road）上，距海滨以北约1.5英里，步行不远即到普雷斯顿公园火车站。评分4.5★（4,963条评价），本文汇总游客评价、开放时间和游览建议。
 quickAnswer: 普雷斯顿庄园（Preston Manor）与普雷斯顿公园（Preston Park）都在布莱顿的普雷斯顿路（Preston Road）上，距海滨以北约1.5英里，从普雷斯顿公园火车站步行过去只要几分钟。公园24小时开放，这座乔治王时代的庄园开放日却少得多。出发前请先上布莱顿与霍夫博物馆（Brighton & Hove Museums）官网查询。庄园、公园和马路对面的鲁克里岩石园（The Rookery）连起来逛，最好留出半天时间。

@@ -1,10 +1,6 @@
 ---
 title: 'Sri Temasek: Orchard Road Travel Guide (4.4★)'
-description: >-
-  Sri Temasek sits inside the Istana grounds on Orchard Road, and it's only ever
-  open to the public on a handful of designated open-house days each year,
-  usually tied to public holidays like Hari Raya, Deepavali or Chinese New Year.
-  4.4★ (311 reviews) — what visitors say, hours, and tips.
+description: Sri Temasek sits inside the Istana grounds on Orchard Road, and it's only ever open to the public on a handful of designated open-house days each year, usually tied to public holidays like Hari Raya, Deepavali or Chinese New Year. 4.4★ (311 reviews). What visitors say, hours, and tips.
 country: Singapore
 region: Orchard Road
 category: attraction

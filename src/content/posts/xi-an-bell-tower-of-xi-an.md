@@ -1,10 +1,6 @@
 ---
 title: 'Bell Tower of Xi''an: Travel Guide (4.5★)'
-description: >-
-  The Bell Tower of Xi'an sits at the dead center of the old city walls, where
-  Beiyuanmen, Xi Dajie, Dong Dajie and Nan Dajie meet, and you reach it via a
-  pedestrian underpass with exits timed to traffic lights. 4.5★ (829 reviews) —
-  what visitors say, hours, and tips.
+description: The Bell Tower of Xi'an sits at the dead center of the old city walls, where Beiyuanmen, Xi Dajie, Dong Dajie and Nan Dajie meet, and you reach it via a pedestrian underpass with exits timed to traffic lights. 4.5★ (829 reviews). What visitors say, hours, and tips.
 country: China
 region: Xi'an
 category: attraction

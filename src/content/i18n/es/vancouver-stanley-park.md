@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: vancouver-stanley-park
-srcHash: '6e3d25bc920a'
+srcHash: '42d559cc009f'
 title: 'Stanley Park: guía de viaje de Vancouver (4.8★)'
 description: En el extremo de la península del centro, más allá del West End, se encuentra Stanley Park, el mayor parque urbano de Vancouver, rodeado por completo por un paseo marítimo de unos 9 km. Con una valoración de 4.8★ (49,000 reseñas), le contamos qué opinan los visitantes, cuál es su horario y algunos consejos.
 quickAnswer: En el extremo de la península del centro, más allá del West End, se encuentra Stanley Park, el mayor parque urbano de Vancouver, rodeado por completo por un paseo marítimo de unos 9 km. Si quiere tener el camino casi para usted solo, vaya entre semana de 7am a 10am o el fin de semana de 7am a 9am. Conviene evitar las tardes del fin de semana, de 11am a 8pm.

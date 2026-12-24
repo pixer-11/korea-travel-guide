@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: madrid-chocolateria-san-gines
-srcHash: '1db53ea87ad5'
+srcHash: '49dc2956dfbc'
 title: 'Chocolatería San Ginés: dónde comer en Madrid (4,3★)'
 description: 'La Chocolatería San Ginés, escondida en un estrecho pasadizo junto a la Calle Mayor cerca de la Puerta del Sol, sirve chocolate caliente espeso y churros recién hechos las 24 horas del día, todos los días. 4,3★ (74.826 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: La Chocolatería San Ginés, escondida en un estrecho pasadizo junto a la Calle Mayor cerca de la Puerta del Sol, sirve chocolate caliente espeso y churros recién hechos las 24 horas del día, todos los días. Es una de las paradas gastronómicas más visitadas del centro de Madrid, así que conviene ir a media mañana entre semana o bien pasada la medianoche (su clásico papel de parada post-fiesta) para evitar las peores aglomeraciones. Cuenta con pasar entre 20 y 30 minutos disfrutando de un plato de churros y una taza de chocolate tan espeso que casi se sostiene la cuchara de pie.

@@ -1,10 +1,6 @@
 ---
 title: 'Monasterio de San Juan de los Reyes: Toledo Travel Guide'
-description: >-
-  San Juan de los Reyes is Toledo's Gothic-Flemish showpiece, built by Isabella
-  and Ferdinand in the old Jewish quarter, famous for its two-tiered cloister
-  and the chains hung on its facade. 4.7★ (9,753 reviews) — what visitors say,
-  hours, and tips.
+description: San Juan de los Reyes is Toledo's Gothic-Flemish showpiece, built by Isabella and Ferdinand in the old Jewish quarter, famous for its two-tiered cloister and the chains hung on its facade. 4.7★ (9,753 reviews). What visitors say, hours, and tips.
 country: Spain
 region: Toledo
 category: attraction
@@ -58,12 +54,7 @@ place:
 tags:
   - toledo
   - top attraction
-quickAnswer: >-
-  San Juan de los Reyes is Toledo's Gothic-Flemish showpiece, built by Isabella
-  and Ferdinand in the old Jewish quarter, famous for its two-tiered cloister
-  and the chains hung on its facade. It's open daily, 10am–6:45pm. Go right at
-  opening, between 10am and 11am on weekdays, to beat the crowds — weekends fill
-  up from noon to 6pm.
+quickAnswer: San Juan de los Reyes is Toledo's Gothic-Flemish showpiece, built by Isabella and Ferdinand in the old Jewish quarter, famous for its two-tiered cloister and the chains hung on its facade. It's open daily, 10am–6:45pm. Go right at opening, between 10am and 11am on weekdays, to beat the crowds. Weekends fill up from noon to 6pm.
 faq:
   - q: What are the opening hours?
     a: >-

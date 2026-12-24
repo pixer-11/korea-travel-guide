@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: beijing-jingshan-park
-srcHash: '1a0305f521b2'
+srcHash: 'e04b04ae2b44'
 title: 'Parque Jingshan: Guía de viaje de Pekín (4,6★)'
 description: 'El parque Jingshan se encuentra justo al norte de la Ciudad Prohibida, en el distrito de Xicheng, Pekín, y su colina central ofrece el mejor mirador sobre los tejados dorados del palacio. 4,6★ (1.631 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El parque Jingshan se encuentra justo al norte de la Ciudad Prohibida, en el distrito de Xicheng, Pekín, y su colina central ofrece el mejor mirador sobre los tejados dorados del palacio. El momento más tranquilo es entre las 7:00 y las 11:00, tanto entre semana como los fines de semana; los fines de semana conviene evitar la franja que va desde media mañana hasta el final de la tarde, cuando los senderos se llenan de gente. Conviene reservar entre 45 y 60 minutos para la subida y el pabellón mirador.

@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: tulum-gran-cenote
-srcHash: 'd4f5ff623dcb'
+srcHash: '4ea651cb6eb9'
 title: 图卢姆大天然井（Gran Cenote）旅行指南（4.3★）
 description: 大天然井（Gran Cenote）位于图卢姆—科巴公路旁，距图卢姆镇以西约4 km。评分4.3★（8,298条评价），这里汇总了游客评价、开放时间和实用贴士。
 quickAnswer: 大天然井（Gran Cenote）位于图卢姆—科巴公路旁，距图卢姆镇以西约4 km。这是一处石灰岩天然井，井下连着溶洞，设有浮潜区和装备租赁点，四周铺有木栈道。游览时间一般在一到两小时。最好赶在开门时到达，这样能抢在旅行团的面包车之前入场。出发前，请到入口处或官方页面确认最新的开放时间和门票价格。

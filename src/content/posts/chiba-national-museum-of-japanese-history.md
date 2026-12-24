@@ -1,10 +1,6 @@
 ---
 title: 'National Museum of Japanese History: Chiba Travel Guide'
-description: >-
-  The National Museum of Japanese History in Sakura, Chiba, covers Japanese
-  history from the Jōmon period to the 20th century across six permanent
-  galleries, plus a large botanical garden. 4.4★ (4,118 reviews) — what visitors
-  say, hours, and tips.
+description: The National Museum of Japanese History in Sakura, Chiba, covers Japanese history from the Jōmon period to the 20th century across six permanent galleries, plus a large botanical garden. 4.4★ (4,118 reviews). What visitors say, hours, and tips.
 country: Japan
 region: Chiba
 category: attraction

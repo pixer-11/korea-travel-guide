@@ -1,9 +1,6 @@
 ---
 title: 'Museo Nacional de Antropología: Mexico City Travel Guide'
-description: >-
-  The Museo Nacional de Antropología sits on Paseo de la Reforma inside Bosque
-  de Chapultepec, on the edge of Polanco in Mexico City. 4.8★ (92,473 reviews) —
-  what visitors say, hours, and tips.
+description: The Museo Nacional de Antropología sits on Paseo de la Reforma inside Bosque de Chapultepec, on the edge of Polanco in Mexico City. 4.8★ (92,473 reviews). What visitors say, hours, and tips.
 country: Mexico
 region: Mexico City
 category: attraction

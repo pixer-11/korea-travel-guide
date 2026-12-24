@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bangkok-khlong-toei-market
-srcHash: '6a64016f2d2d'
+srcHash: '32fe8a275a4d'
 title: 'Mercado de Khlong Toei: guía de viaje de Bangkok (4.1★)'
 description: 'El mercado de Khlong Toei (Talat Khlong Toei) es el mayor mercado mayorista y minorista de productos frescos de Bangkok. Abre las 24 horas, todos los días, y la mejor experiencia se vive a primera hora (aproximadamente de 5 a 8 de la mañana), cuando el género está más fresco y por los pasillos se trabaja sin aglomeraciones. 4.1★ (12,834 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: 'El mercado de Khlong Toei (Talat Khlong Toei) es el mayor mercado mayorista y minorista de productos frescos de Bangkok y abre las 24 horas, todos los días. Conviene visitarlo a primera hora (aproximadamente de 5 a 8 de la mañana): es cuando el género está más fresco y en los pasillos reina la actividad, no el gentío. Los fines de semana, procure no llegar entre las 4 de la tarde y las 11 de la noche, que es cuando se concentra más público. Como está junto a la estación de MRT Khlong Toei, se puede llegar a pie sin tener que lidiar con taxis.'

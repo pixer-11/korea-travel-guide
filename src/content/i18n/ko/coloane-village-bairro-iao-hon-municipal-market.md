@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: coloane-village-bairro-iao-hon-municipal-market
-srcHash: 'b3eec8a88c99'
+srcHash: 'f176c30e9815'
 title: '이아오혼 시립시장: 마카오 반도 여행 가이드'
 description: 이아오혼 시립시장은 마카오 반도 북부의 이아오혼 시장 거리(Rua do Mercado de Iao Hon)에 있습니다. 평점 4.2★(리뷰 102개)를 받은 이곳의 방문객 후기와 운영 시간, 방문 팁을 정리했습니다.
 quickAnswer: 이아오혼 시립시장(Bairro Iao Hon Municipal Market)은 마카오 반도 북부의 이아오혼 시장 거리(Rua do Mercado de Iao Hon)에 있습니다. 동네 주민들이 찾는 재래시장이며 매일 오전 7시부터 오후 8시까지 문을 엽니다. 평일에는 대체로 주말보다 한산합니다. 주말에는 오전 7시에서 9시 사이에 가는 것이 좋고, 오전 10시부터 12시까지는 피하시기 바랍니다.

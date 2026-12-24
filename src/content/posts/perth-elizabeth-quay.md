@@ -1,10 +1,6 @@
 ---
 title: 'Elizabeth Quay: Perth Travel Guide (4.6★)'
-description: >-
-  Elizabeth Quay is a waterfront precinct on the Swan River at the southern edge
-  of the Perth CBD, reached from Elizabeth Quay train station, the Transperth
-  ferry jetty or a short walk down Barrack or William Street. 4.6★ (22,169
-  reviews) — what visitors say, hours, and tips.
+description: Elizabeth Quay is a waterfront precinct on the Swan River at the southern edge of the Perth CBD, reached from Elizabeth Quay train station, the Transperth ferry jetty or a short walk down Barrack or William Street. 4.6★ (22,169 reviews). What visitors say, hours, and tips.
 country: Australia
 region: Perth
 category: attraction

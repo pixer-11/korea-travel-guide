@@ -1,9 +1,6 @@
 ---
 title: 'Blue Moon Valley: Lijiang Travel Guide (4.6★)'
-description: >-
-  Blue Moon Valley (蓝月谷) sits at the base of Jade Dragon Snow Mountain in Yulong
-  Naxi Autonomous County, a short ride from central Lijiang. 4.6★ (573 reviews)
-  — what visitors say, hours, and tips.
+description: Blue Moon Valley (蓝月谷) sits at the base of Jade Dragon Snow Mountain in Yulong Naxi Autonomous County, a short ride from central Lijiang. 4.6★ (573 reviews). What visitors say, hours, and tips.
 country: China
 region: Lijiang
 category: attraction

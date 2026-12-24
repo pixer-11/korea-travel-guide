@@ -1,9 +1,6 @@
 ---
 title: 'Snoopers Paradise: Brighton Travel Guide (4.5★)'
-description: >-
-  Snoopers Paradise is a large indoor vintage and flea market at 7/8 Kensington
-  Gardens in Brighton's North Laine, about a 10-minute walk downhill from
-  Brighton station. 4.5★ (1,092 reviews) — what visitors say, hours, and tips.
+description: Snoopers Paradise is a large indoor vintage and flea market at 7/8 Kensington Gardens in Brighton's North Laine, about a 10-minute walk downhill from Brighton station. 4.5★ (1,092 reviews). What visitors say, hours, and tips.
 country: United Kingdom
 region: Brighton
 category: hidden-gem

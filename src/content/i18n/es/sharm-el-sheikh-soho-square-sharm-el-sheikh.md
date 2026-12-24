@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: sharm-el-sheikh-soho-square-sharm-el-sheikh
-srcHash: 'e340ca0cf9dd'
+srcHash: '3711f9b81cdf'
 title: 'SOHO Square: guía de viaje de Sharm el-Sheij (4.5★)'
 description: 'SOHO Square es una plaza de ocio al aire libre de Sharm el-Sheij con fuentes, restaurantes, lounges y una pista de hielo. Está en la franja hotelera al norte de la bahía de Naama, cerca del aeropuerto. 4.5★ (45,619 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: SOHO Square es una plaza de ocio al aire libre de Sharm el-Sheij, situada en la franja hotelera al norte de la bahía de Naama y cerca del aeropuerto. Reúne fuentes, restaurantes, lounges y una pista de hielo. Esta semana abre todos los días de 1pm a 3am. Donde más luce es al caer el sol, cuando las fuentes y las terrazas iluminadas de los restaurantes se convierten en protagonistas. Calcule entre dos y tres horas de visita y llegue en taxi o en el autobús de su hotel.

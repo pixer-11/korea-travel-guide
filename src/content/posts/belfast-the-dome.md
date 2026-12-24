@@ -1,6 +1,6 @@
 ---
 title: 'The Dome: Belfast Travel Guide (4.0★)'
-description: The Dome is the glass viewing gallery on top of Victoria Square shopping centre in Belfast City Centre (BT1 4QL), with 360-degree views across the city to Cave Hill and the Harland & Wolff cranes. 4.0★ (124 reviews) — what visitors say, hours, and tips.
+description: The Dome is the glass viewing gallery on top of Victoria Square shopping centre in Belfast City Centre (BT1 4QL), with 360-degree views across the city to Cave Hill and the Harland & Wolff cranes. 4.0★ (124 reviews). What visitors say, hours, and tips.
 country: United Kingdom
 region: Belfast
 category: hidden-gem

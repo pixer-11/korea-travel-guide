@@ -24,6 +24,7 @@ import { readFrontmatter, editFrontmatter, splitFrontmatter, DELETE } from './li
 import { bracketsBalanced, endsInAbbreviation } from '../src/lib/sentence-boundary.mjs';
 import { verifyPrompt, parseVerdict, applyVerdict, humanDate } from './lib/event-verify.mjs';
 import { recheckAction, isDue, needsSecondLook, secondLook, ticketToStore } from './lib/event-recheck.mjs';
+import { checkLink } from './lib/official-link.mjs';
 import { EVENT_GUIDANCE } from './lib/event-guidance.mjs';
 import { nextEditionTitle } from './lib/event-refresh.mjs';
 import { runBatch } from './lib/claude-batch.mjs';
@@ -115,6 +116,8 @@ await Promise.all(Array.from({ length: 6 }, async () => {
 }));
 
 const file = (slug) => join(POSTS, `${slug}.md`);
+// The ticket page a reply named, unless nothing is there any more.
+const standing = async (url) => (url && await checkLink(url) !== 'dead' ? url : null);
 async function rewrite({ g, verdict, act, applied }) {
   const raw = readFileSync(file(g.slug), 'utf8');
   const title = nextEditionTitle(g.data.title, g.claim.startDate, act.startDate);
@@ -136,7 +139,7 @@ async function rewrite({ g, verdict, act, applied }) {
   const qaClip = clip(String(quickAnswer).trim().replace(/\s+/g, ' '));
   const description = qaClip && /[.!?…](['"”’)\]]*)?$/.test(qaClip) && bracketsBalanced(qaClip) && !endsInAbbreviation(qaClip)
     ? qaClip
-    : `${g.claim.name} in ${g.data.region}, ${g.data.country} — ${date}. What it is, when and where, and how to plan around it.`;
+    : `${g.claim.name} in ${g.data.region}, ${g.data.country}, ${date}. What it is, when and where, and how to plan around it.`;
   const changes = { title, eventStartDate: act.startDate, eventEndDate: act.endDate, quickAnswer, faq, description, updatedDate: today, eventVerifiedOn: today };
   if (act.venue) changes.eventVenue = String(act.venue).slice(0, 120);
   // A move into another year is another edition: last year's ticket page,
@@ -146,8 +149,9 @@ async function rewrite({ g, verdict, act, applied }) {
     Object.assign(changes, { eventOffers: DELETE, eventOrganizer: DELETE, eventPerformer: DELETE });
   }
   // The ticket page this check saw belongs to the dates being written.
-  const ticketUrl = ticketToStore({ applied, startDate: act.startDate, endDate: act.endDate, has: !!g.data.eventOffers, newEdition });
-  if (ticketUrl) changes.eventOffers = { url: ticketUrl };
+  const ticketUrl = await standing(ticketToStore({ applied, startDate: act.startDate, endDate: act.endDate, has: !!g.data.eventOffers?.url, newEdition }));
+  // "Free entry" without a page keeps its fact when a page turns up.
+  if (ticketUrl) changes.eventOffers = { ...(newEdition ? {} : g.data.eventOffers), url: ticketUrl };
   let out = editFrontmatter(raw, changes);
   const { body: oldBody } = splitFrontmatter(out);
   const front = out.slice(0, out.length - oldBody.length);
@@ -179,11 +183,11 @@ for (const r of results) {
     if (act.action === 'stamp') {
       // A reply about other dates may link that other night's sale: only a
       // ticket page for the dates the guide keeps is stored.
-      const ticketUrl = ticketToStore({ applied: r.applied, startDate: g.claim.startDate, endDate: g.claim.endDate, has: !!g.data.eventOffers });
+      const ticketUrl = await standing(ticketToStore({ applied: r.applied, startDate: g.claim.startDate, endDate: g.claim.endDate, has: !!g.data.eventOffers?.url }));
       writeFileSync(file(g.slug), editFrontmatter(readFileSync(file(g.slug), 'utf8'), {
         eventVerifiedOn: today,
         // Added only where the guide has none; one it already carries is kept.
-        ...(ticketUrl && { eventOffers: { url: ticketUrl } }),
+        ...(ticketUrl && { eventOffers: { ...g.data.eventOffers, url: ticketUrl } }),
       }));
       if (ticketUrl) { tickets++; console.log(`  🎫  ${g.slug} — ${ticketUrl}`); }
     } else if (act.action === 'hold') {

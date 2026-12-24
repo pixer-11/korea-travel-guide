@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: glasgow-category-is-books
-srcHash: '8a8cdf99bfe3'
+srcHash: '6cd0c818890e'
 title: '카테고리 이즈 북스: 글래스고 여행 가이드 (5.0★)'
 description: 카테고리 이즈 북스는 글래스고 사우스사이드 거번힐의 34 Allison Street에 자리한 독립 퀴어 서점으로, 퀸스 파크 역에서 걸어서 금방입니다. 평점 5.0★(리뷰 260개)를 받은 이곳의 방문객 후기와 영업시간, 방문 팁을 정리했습니다.
 quickAnswer: 카테고리 이즈 북스(Category Is Books)는 글래스고 사우스사이드의 거번힐(Govanhill), 34 Allison Street에 있는 독립 퀴어 서점입니다. 퀸스 파크 역(Queens Park)에서 조금만 걸으면 닿습니다. 현재는 목요일부터 일요일까지만 오전 11시~오후 5시에 문을 열며, 월요일부터 수요일까지는 쉽니다. 퀸스 파크를 함께 산책하거나 앨리슨 스트리트에서 식사를 곁들이면 좋습니다.

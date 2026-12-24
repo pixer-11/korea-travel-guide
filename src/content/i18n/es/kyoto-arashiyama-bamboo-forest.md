@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: kyoto-arashiyama-bamboo-forest
-srcHash: '92bbf6d32eb1'
+srcHash: '2472fa897b74'
 title: 'Bosque de Bambú de Arashiyama: Guía de Viaje de Kioto'
-description: El Bosque de Bambú de Arashiyama (Arashiyama Bamboo Grove) es un sendero al aire libre y gratuito entre bambúes imponentes en el barrio de Ukyo, en el oeste de Kioto — llega antes de las 8 de la mañana para evitar las multitudes, dedica de 15 a 20 minutos a recorrer el sendero principal y luego amplía tu visita al Templo Tenryu-ji y al Puente Togetsukyo, muy cerca de allí.
-quickAnswer: El Bosque de Bambú de Arashiyama (Arashiyama Bamboo Grove) es un sendero al aire libre y gratuito entre bambúes imponentes en el barrio de Ukyo, en el oeste de Kioto — llega antes de las 8 de la mañana para evitar las multitudes, dedica de 15 a 20 minutos a recorrer el sendero principal y luego amplía tu visita al Templo Tenryu-ji y al Puente Togetsukyo, muy cerca de allí. Es más atmosférico al amanecer o en un día ligeramente nublado, y combina de forma natural con una mañana en Arashiyama antes de que la zona se llene de grupos turísticos a media mañana.
+description: El Bosque de Bambú de Arashiyama (Arashiyama Bamboo Grove) es un sendero al aire libre y gratuito entre bambúes imponentes en el barrio de Ukyo, en el oeste de Kioto. Llega antes de las 8 de la mañana para evitar las multitudes, dedica de 15 a 20 minutos a recorrer el sendero principal y luego amplía tu visita al Templo Tenryu-ji y al Puente Togetsukyo, muy cerca de allí.
+quickAnswer: El Bosque de Bambú de Arashiyama (Arashiyama Bamboo Grove) es un sendero al aire libre y gratuito entre bambúes imponentes en el barrio de Ukyo, en el oeste de Kioto. Llega antes de las 8 de la mañana para evitar las multitudes, dedica de 15 a 20 minutos a recorrer el sendero principal y luego amplía tu visita al Templo Tenryu-ji y al Puente Togetsukyo, muy cerca de allí. Es más atmosférico al amanecer o en un día ligeramente nublado, y combina de forma natural con una mañana en Arashiyama antes de que la zona se llene de grupos turísticos a media mañana.
 faq:
   - q: ¿Hay que pagar entrada para el Bosque de Bambú?
     a: No, el sendero principal es una vía pública y el acceso es gratuito. Las atracciones cercanas, como el Templo Tenryu-ji y la Villa Okochi Sanso, cobran entrada por separado.
@@ -32,7 +32,7 @@ La línea Hankyu Arashiyama, con conexión en la estación de Katsura (Katsura S
 
 ## Qué ver y hacer
 
-El sendero principal es corto —recorrerlo de punta a punta lleva solo 10-15 minutos—, pero la densidad de los tallos y la forma en que la luz se filtra entre ellos invitan a caminar despacio. No hay que pagar entrada para recorrerlo, ya que es un camino público, aunque las atracciones cercanas cobran por separado. En el extremo superior, cerca de la Villa Okochi Sanso, una pequeña entrada da acceso a una finca con jardín privado construida por un actor de cine mudo en los años 1930, con vistas desde su casa de té sobre las colinas de Kioto — una buena opción si buscas tranquilidad después de las multitudes del bosque.
+El sendero principal es corto —recorrerlo de punta a punta lleva solo 10-15 minutos—, pero la densidad de los tallos y la forma en que la luz se filtra entre ellos invitan a caminar despacio. No hay que pagar entrada para recorrerlo, ya que es un camino público, aunque las atracciones cercanas cobran por separado. En el extremo superior, cerca de la Villa Okochi Sanso, una pequeña entrada da acceso a una finca con jardín privado construida por un actor de cine mudo en los años 1930, con vistas desde su casa de té sobre las colinas de Kioto: una buena opción si buscas tranquilidad después de las multitudes del bosque.
 
 Justo al sur del bambú se encuentra el Templo Tenryu-ji (declarado Patrimonio de la Humanidad por la UNESCO), con un célebre jardín zen diseñado por Muso Soseki; su jardín de rocas y su estanque merecen entre 30 y 45 minutos. Si sigues cuesta abajo hacia el río Katsura, llegarás al Puente Togetsukyo (Togetsukyo Bridge), un buen lugar para contemplar el río y, en otoño, enmarcado por arces rojos.
 
@@ -48,4 +48,4 @@ El verano trae tallos de un verde exuberante, pero también calor y humedad; el 
 
 Reserva al menos medio día para Arashiyama más allá del propio bosque: el Tenryu-ji, la Villa Okochi Sanso, el puente sobre el río y el Parque de los Monos de Arashiyama (Arashiyama Monkey Park, una subida empinada con vistas panorámicas) están todos a 15-20 minutos a pie entre sí. Las calles cercanas a la estación de Arashiyama tienen tiendas donde venden helado suave de matcha, yatsuhashi (dulces de mochi con canela) y dango a la parrilla — ideales para un tentempié rápido entre visita y visita.
 
-El sendero en sí tiene poca señalización y no cuenta con instalaciones formales, así que utiliza los baños y las taquillas (coin lockers) cerca de las estaciones antes de entrar. Al tratarse de un camino abierto y no de una atracción con entrada, no existe forma de "saltarse la fila" — la única estrategia real es planificar la visita a primera hora de la mañana o en temporada baja.
+El sendero en sí tiene poca señalización y no cuenta con instalaciones formales, así que utiliza los baños y las taquillas (coin lockers) cerca de las estaciones antes de entrar. Al tratarse de un camino abierto y no de una atracción con entrada, no existe forma de "saltarse la fila". La única estrategia real es planificar la visita a primera hora de la mañana o en temporada baja.

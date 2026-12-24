@@ -1,9 +1,6 @@
 ---
 title: 'Town of Banff: Travel Guide (4.7★)'
-description: >-
-  Town of Banff is the town hall at 110 Bear St in downtown Banff, Alberta: the
-  headquarters of the only incorporated municipality inside Banff National Park.
-  4.7★ (338 reviews) — what visitors say, hours, and tips.
+description: 'Town of Banff is the town hall at 110 Bear St in downtown Banff, Alberta: the headquarters of the only incorporated municipality inside Banff National Park. 4.7★ (338 reviews). What visitors say, hours, and tips.'
 country: Canada
 region: Banff
 category: hidden-gem

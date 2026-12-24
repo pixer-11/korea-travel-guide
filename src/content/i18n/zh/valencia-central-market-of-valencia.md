@@ -1,9 +1,9 @@
 ---
 lang: zh
 slug: valencia-central-market-of-valencia
-srcHash: '238e837f422e'
+srcHash: '867e8efb40a8'
 title: 瓦伦西亚中央市场旅行指南（4.7★）
-description: 瓦伦西亚中央市场（Mercado Central）坐落在老城区（Ciutat Vella）帕拉福克斯街（C/ de Palafox），正对丝绸交易所（Lonja de la Seda），周一至周六早上7:30至下午3点营业，周日休市。4.7星评分（96,922条评价）——看看游客怎么说，附营业时间与实用贴士。
+description: 瓦伦西亚中央市场（Mercado Central）坐落在老城区（Ciutat Vella）帕拉福克斯街（C/ de Palafox），正对丝绸交易所（Lonja de la Seda），周一至周六早上7:30至下午3点营业，周日休市。4.7星评分（96,922条评价）。看看游客怎么说，附营业时间与实用贴士。
 quickAnswer: 瓦伦西亚中央市场（Mercado Central）坐落在老城区（Ciutat Vella）帕拉福克斯街（C/ de Palafox），正对丝绸交易所（Lonja de la Seda），周一至周六早上7:30至下午3点营业，周日全天休市。这里是热门景点，人潮众多，想避开周末上午10点到下午3点的拥挤高峰，最好一开门就到。逛摊位加上站着吃点东西，预留一小时差不多够用。
 faq:
   - q: 瓦伦西亚中央市场的营业时间是几点到几点？

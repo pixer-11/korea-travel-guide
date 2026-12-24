@@ -1,9 +1,6 @@
 ---
 title: 'BAPS Hindu Mandir: Abu Dhabi Travel Guide (4.5★)'
-description: >-
-  BAPS Hindu Mandir sits off Al Taf Road in Abu Mreikhah, on the Dubai–Abu Dhabi
-  highway outskirts of the capital. 4.5★ (8,083 reviews) — what visitors say,
-  hours, and tips.
+description: BAPS Hindu Mandir sits off Al Taf Road in Abu Mreikhah, on the Dubai–Abu Dhabi highway outskirts of the capital. 4.5★ (8,083 reviews). What visitors say, hours, and tips.
 country: United Arab Emirates
 region: Abu Dhabi
 category: attraction

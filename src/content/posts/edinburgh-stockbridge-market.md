@@ -1,6 +1,6 @@
 ---
 title: "Stockbridge Market: Edinburgh Travel Guide (4.5★)"
-description: "Stockbridge Market is an open-air Sunday food market on Saunders Street in Stockbridge, Edinburgh, a short walk downhill from the New Town. 4.5★ (3,757 reviews) — what visitors say, hours, and tips."
+description: Stockbridge Market is an open-air Sunday food market on Saunders Street in Stockbridge, Edinburgh, a short walk downhill from the New Town. 4.5★ (3,757 reviews). What visitors say, hours, and tips.
 country: "United Kingdom"
 region: "Edinburgh"
 category: "hidden-gem"

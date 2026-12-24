@@ -1,6 +1,6 @@
 ---
 title: "Gandantegchinlen Monastery: Ulaanbaatar Travel Guide (4.4★)"
-description: "Gandantegchinlen Monastery (Gandan) sits on a low hill in Ulaanbaatar's Bayangol district, about 2km west of Sükhbaatar Square, and its main draw is the 25-metre gilded Megjid Janraisig statue. 4.4★ (3,587 reviews) — what visitors say, hours, and tips."
+description: Gandantegchinlen Monastery (Gandan) sits on a low hill in Ulaanbaatar's Bayangol district, about 2km west of Sükhbaatar Square, and its main draw is the 25-metre gilded Megjid Janraisig statue. 4.4★ (3,587 reviews). What visitors say, hours, and tips.
 country: "Mongolia"
 region: "Ulaanbaatar"
 category: "attraction"

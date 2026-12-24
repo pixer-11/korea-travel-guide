@@ -1,10 +1,6 @@
 ---
 title: 'Pucará de Tilcara: Purmamarca Travel Guide (4.7★)'
-description: >-
-  Pucará de Tilcara is a partly rebuilt pre-Hispanic hilltop town on the edge of
-  Tilcara, about 25 km north of Purmamarca on Ruta Nacional 9 in Jujuy's
-  Quebrada de Humahuaca. 4.7★ (17,578 reviews) — what visitors say, hours, and
-  tips.
+description: Pucará de Tilcara is a partly rebuilt pre-Hispanic hilltop town on the edge of Tilcara, about 25 km north of Purmamarca on Ruta Nacional 9 in Jujuy's Quebrada de Humahuaca. 4.7★ (17,578 reviews). What visitors say, hours, and tips.
 country: Argentina
 region: Purmamarca
 category: attraction

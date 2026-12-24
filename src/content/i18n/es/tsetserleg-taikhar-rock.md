@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tsetserleg-taikhar-rock
-srcHash: '8e81b82fca46'
+srcHash: 'f1f3e71ec9bd'
 title: 'Roca de Taikhar: guía de viaje de Tsetserleg (4.3★)'
 description: 'A orillas del río Khoid Tamir, en el distrito de Ikh Tamir (Arkhangai), se alza la Roca de Taikhar (Taikhar Chuluu), un peñasco solitario de granito situado a poca distancia en coche al oeste de Tsetserleg. Valoración de 4.3★ (233 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: A orillas del río Khoid Tamir, en el distrito de Ikh Tamir (Arkhangai), se alza la Roca de Taikhar (Taikhar Chuluu), un peñasco solitario de granito situado a poca distancia en coche al oeste de Tsetserleg. Conviene reservar entre 45 y 90 minutos para la visita. Lo ideal es detenerse aquí durante el trayecto entre Tsetserleg y el lago Terkhiin Tsagaan, y la época más cómoda para ir es el verano (de junio a septiembre).

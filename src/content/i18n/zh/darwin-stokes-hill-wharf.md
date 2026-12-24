@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: darwin-stokes-hill-wharf
-srcHash: 'b86d08834297'
+srcHash: 'f6d14aba4360'
 title: 斯托克斯山码头：达尔文旅行指南（4.4★）
 description: 斯托克斯山码头位于达尔文市区的达尔文滨水区，地址为 45 Stokes Hill Rd。评分4.4★（3,212条评价），本文汇总游客评价、开放时间和实用贴士。
 quickAnswer: 斯托克斯山码头（Stokes Hill Wharf）位于达尔文市区的达尔文滨水区（Darwin Waterfront），地址为 45 Stokes Hill Rd。这座仍在使用的历史码头上设有钓鱼平台、休闲餐馆和一处旅游展馆，还能尽览开阔的港湾景色。目前开放时间为上午11点–晚上9点。想清静一些，最好选工作日上午11点至中午12点前往；周末傍晚 5点至9点人最多，尽量避开。

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: orchard-road-din-tai-fung
-srcHash: 'a85bb9e52d76'
+srcHash: '45d61669c5af'
 title: 'Din Tai Fung: dónde comer en Orchard Road (4.4★)'
 description: 'Esta sucursal de Din Tai Fung está en el sótano del centro comercial Paragon, en 290 Orchard Road, abierta todos los días de 11am a 9pm (9:15pm vie-sáb). 4.4★ (2,059 reseñas): qué dicen los visitantes, horarios y consejos.'
 quickAnswer: 'Esta sucursal de Din Tai Fung está en el sótano del centro comercial Paragon, en 290 Orchard Road, abierta todos los días de 11am a 9pm (9:15pm vie-sáb). Ven por los xiao long bao, con su masa finísima y sus pliegues exactos, no por una comida tranquila: es cuando más gente hay entre las 12pm y las 7pm los fines de semana. Apunta a las 8-9pm en día de semana, cuando el comedor realmente se vacía.'
@@ -34,11 +34,11 @@ Si vienes desde Somerset Station, en la misma línea, son diez minutos caminando
 
 Los xiao long bao son la razón por la que estás aquí: dumplings al vapor rellenos de caldo, que llegan ocho por canasta, con una masa tan fina que se ve el caldo moviéndose adentro.
 
-- Xiao long bao original de cerdo — el pedido de referencia
-- Xiao long bao de cangrejo y cerdo — más intenso, ligeramente dulce, vale la pena
-- Sopa de fideos de res braseada — caldo profundo y con pimienta, con fideos hechos a mano
-- Wontons de camarón y cerdo en salsa picante — buen contraste con los platos al vapor
-- Arroz frito con camarones — una buena opción sin caldo si están compartiendo entre varios
+- Xiao long bao original de cerdo: el pedido de referencia
+- Xiao long bao de cangrejo y cerdo: más intenso, ligeramente dulce, vale la pena
+- Sopa de fideos de res braseada: caldo profundo y con pimienta, con fideos hechos a mano
+- Wontons de camarón y cerdo en salsa picante: buen contraste con los platos al vapor
+- Arroz frito con camarones: una buena opción sin caldo si están compartiendo entre varios
 
 Moja los dumplings ligeramente en el vinagre negro con jengibre que te dan, en lugar de solo salsa de soya: corta la untuosidad sin opacar el sabor del cerdo.
 

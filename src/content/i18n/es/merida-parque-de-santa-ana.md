@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: merida-parque-de-santa-ana
-srcHash: '44e48b628c43'
+srcHash: '983256326d50'
 title: 'Parque de Santa Ana: guía de viaje de Mérida (4.6★)'
 description: 'En el Centro de Mérida, en la esquina de la Calle 60 con la Calle 45, el Parque de Santa Ana es una plaza con sombra situada frente a la Iglesia de Santa Ana, del siglo XVIII, y junto a las cocinas del mercado de Santa Ana. 4.6★ (13,068 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En el Centro de Mérida, en la esquina de la Calle 60 con la Calle 45, el Parque de Santa Ana es una plaza con sombra situada frente a la Iglesia de Santa Ana, del siglo XVIII, y junto a las cocinas del mercado de Santa Ana. Está abierto las 24 horas y la entrada es gratuita. Los fines de semana hay mucha gente de 9am a 11pm. Si quiere sentarse en una banca sin tener que buscarla, conviene ir entre semana.

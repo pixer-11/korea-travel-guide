@@ -1,9 +1,6 @@
 ---
 title: 'Suizenji Jojuen Garden: Kumamoto Travel Guide (4.4★)'
-description: >-
-  Suizenji Jojuen Garden sits on Suizenji Kōen in Chuo Ward, Kumamoto, and it's
-  open daily 8:30am to 5pm. 4.4★ (7,806 reviews) — what visitors say, hours, and
-  tips.
+description: Suizenji Jojuen Garden sits on Suizenji Kōen in Chuo Ward, Kumamoto, and it's open daily 8:30am to 5pm. 4.4★ (7,806 reviews). What visitors say, hours, and tips.
 country: Japan
 region: Kumamoto
 category: attraction

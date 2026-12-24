@@ -1,9 +1,6 @@
 ---
 title: 'Brunch Club: Where to Eat in Hong Kong (4.1★)'
-description: >-
-  Brunch Club is a laid-back all-day café on Peel Street in Central, best known
-  for eggs Benedict, avocado toast and strong coffee in a compact, plant-filled
-  room. 4.1★ (471 reviews) — what visitors say, hours, and tips.
+description: Brunch Club is a laid-back all-day café on Peel Street in Central, best known for eggs Benedict, avocado toast and strong coffee in a compact, plant-filled room. 4.1★ (471 reviews). What visitors say, hours, and tips.
 country: Hong Kong
 region: Hong Kong
 category: restaurant
@@ -80,27 +77,15 @@ quickAnswer: >-
   Sunday hours run only until 5pm.
 faq:
   - q: What time should I go to avoid a wait?
-    a: >-
-      Aim for 5pm–9pm any day — that's the quietest window on both weekdays and
-      weekends. Weekend mornings from 10am to 4pm are the busiest and worth
-      avoiding if you dislike queuing.
+    a: Aim for 5pm–9pm any day. That's the quietest window on both weekdays and weekends. Weekend mornings from 10am to 4pm are the busiest and worth avoiding if you dislike queuing.
   - q: How do I get to Brunch Club without a car?
-    a: >-
-      Take the MTR to Central Station, then walk roughly 10–15 minutes uphill
-      through SoHo, or ride the Central–Mid-Levels Escalator partway and walk
-      the rest. Taxis are also easy given the steep streets.
+    a: Take the MTR to Central Station, then walk roughly 10–15 minutes uphill through SoHo, or ride the Central–Mid-Levels Escalator partway and walk the rest. Taxis are also easy given the steep streets.
   - q: Is Brunch Club open on Sundays?
-    a: >-
-      Yes, but only from 8am to 5pm — shorter than every other day of the week,
-      so don't plan a late Sunday visit.
+    a: Yes, but only from 8am to 5pm — shorter than every other day of the week, so don't plan a late Sunday visit.
   - q: How much should I expect to pay?
-    a: >-
-      It's mid-range for Central, in line with the neighbourhood's café pricing
-      rather than a budget option or high-end splurge.
+    a: It's mid-range for Central, in line with the neighbourhood's café pricing rather than a budget option or high-end splurge.
   - q: What's within walking distance afterward?
-    a: >-
-      PMQ, the Central–Mid-Levels Escalator, and Man Mo Temple are all a short
-      walk away, making it easy to build a half-day SoHo route around the meal.
+    a: PMQ, the Central–Mid-Levels Escalator, and Man Mo Temple are all a short walk away, making it easy to build a half-day SoHo route around the meal.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-06'

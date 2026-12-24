@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: daegu-seomun-market
-srcHash: 'fb7ce04bdf30'
+srcHash: '859864597ffc'
 title: 'Mercado Seomun: Guía de viaje de Daegu (4.2★)'
 description: 'El mercado Seomun, en Jung-gu, Daegu, es el mercado tradicional más grande de la ciudad: un laberinto de puestos cubiertos durante el día y una calle de comida nocturna independiente. 4.2★ (18.645 opiniones): qué dicen los visitantes, horarios y consejos.'
 quickAnswer: 'El mercado Seomun, en Jung-gu, Daegu, es el mercado tradicional más grande de la ciudad: un laberinto de puestos cubiertos durante el día y una calle de comida nocturna independiente. Es muy popular, así que los fines de semana se llena rápido entre las 11:00 y las 17:00; ir justo a la apertura, a las 9:00, en un día de semana, es la opción más tranquila. Conviene reservar al menos dos o tres horas si se quiere recorrer tanto las secciones diurnas de telas y artículos como los puestos de comida de la noche.'

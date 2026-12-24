@@ -1,6 +1,6 @@
 ---
 title: 'Bastian Hospitality''s Beach Club: Mumbai Travel Guide'
-description: 'Bastian Hospitality''s Beach Club in Mumbai, India — a new/trending spot: what it is, where it is, and how to visit.'
+description: Bastian Hospitality's Beach Club is a poolside venue in Juhu, Mumbai, from restaurateur Ranjit Bindra and actress Shilpa Shetty, built around a central pool and an Ibiza-and-Mykonos-leaning design by Minal Chopra.
 country: India
 region: Mumbai
 category: trendy

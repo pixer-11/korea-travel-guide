@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: san-sebastian-monte-urgull
-srcHash: '54a53701e492'
+srcHash: '9f8816f2b744'
 title: 乌尔古尔山：圣塞巴斯蒂安旅行指南（4.7★）
 description: 乌尔古尔山（Monte Urgull）是紧挨圣塞巴斯蒂安老城（Parte Vieja）的一座林木葱郁的小山，评分4.7★（714条评价）。本文汇总游客评价、开放时间与实用贴士。
 quickAnswer: 乌尔古尔山（Monte Urgull）就在圣塞巴斯蒂安老城（Parte Vieja）边上，满山绿树。山顶有古堡城墙和圣心像，从那里可以俯瞰贝壳湾（La Concha）、港口和圣克拉拉岛（Isla Santa Clara）。上山可从三一广场（Plaza de la Trinidad）或港口出发，步行登顶约需20–30分钟，若想把整座山逛遍，留出1.5–2小时即可。公园开放时间随季节调整，打算清早或傍晚前往的话，最好先查看市政府官网。

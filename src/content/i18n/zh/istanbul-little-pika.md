@@ -1,9 +1,9 @@
 ---
 lang: zh
 slug: istanbul-little-pika
-srcHash: '4dacc82026bf'
+srcHash: 'c8f07c54e08e'
 title: Little Pika伊斯坦布尔旅行指南
-description: Little Pika坐落于土耳其伊斯坦布尔——这是一处新晋热门去处：它是什么、在哪里、该怎么去，本文一一道来。
+description: Little Pika是一家位于伊斯坦布尔亚洲区苏阿迪耶（Suadiye）的日式塔帕斯酒吧，把西班牙风格的小份共享菜肴与日本食材结合在了一起。
 quickAnswer: Little Pika是一家位于伊斯坦布尔亚洲区苏阿迪耶（Suadiye）的日式塔帕斯酒吧，把西班牙风格的小份共享菜肴与日本食材结合在了一起。作为2026年城中最受关注的新店之一，最好提前预订，不要指望直接上门就有位子。若想少排队，建议傍晚早些时候前往。
 faq:
   - q: Little Pika具体在哪里？

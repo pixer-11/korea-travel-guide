@@ -1,6 +1,6 @@
 ---
 title: "Tram Huong Tower: Nha Trang Travel Guide (4.5★)"
-description: "Tram Huong Tower stands on the Tran Phu beachfront in central Nha Trang, rising from the 2/4 Square (Quảng trường 2 tháng 4) opposite the main city beach. 4.5★ (13,453 reviews) — what visitors say, hours, and tips."
+description: Tram Huong Tower stands on the Tran Phu beachfront in central Nha Trang, rising from the 2/4 Square (Quảng trường 2 tháng 4) opposite the main city beach. 4.5★ (13,453 reviews). What visitors say, hours, and tips.
 country: "Vietnam"
 region: "Nha Trang"
 category: "attraction"

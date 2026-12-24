@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: singapore-hi-stranger
-srcHash: 'd70962c7c097'
+srcHash: '96e2c8aa710d'
 title: 'Hi Stranger: guía de viaje de Singapur'
-description: 'Hi Stranger, en Singapur, es un local nuevo que ya está en boca de todos: qué es, dónde está y cómo visitarlo.'
+description: Hi Stranger es un bar de cócteles recién inaugurado en Singapur que gira en torno a un concepto visual de lava fundida, con una instalación suspendida de acero inoxidable que refleja la luz por toda la sala.
 quickAnswer: Hi Stranger es un bar de cócteles recién inaugurado en Singapur que gira en torno a un concepto visual de lava fundida, con una instalación suspendida de acero inoxidable que refleja la luz por toda la sala. Su popularidad crece rápido, así que conviene reservar con antelación y confirmar el horario vigente antes de ir. Lo mejor es acudir un día entre semana si se quiere apreciar el diseño sin tener que alzar la voz por encima de la multitud.
 faq:
   - q: ¿Hace falta reserva para ir a Hi Stranger?

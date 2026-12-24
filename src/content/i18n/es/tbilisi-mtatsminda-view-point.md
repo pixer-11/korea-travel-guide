@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tbilisi-mtatsminda-view-point
-srcHash: 'b044b9f445eb'
+srcHash: '883d33c3023e'
 title: 'Mirador de Mtatsminda: guía de viaje de Tiflis (4.8★)'
 description: En lo alto del monte sagrado de Tiflis, sobre la meseta de Mtatsminda y en la calle Kakutsa Cholokashvili, este mirador domina por completo el casco antiguo, la fortaleza de Narikala y el río Mtkvari. Con 4.8★ (238 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y consejos prácticos.
 quickAnswer: En la calle Kakutsa Cholokashvili, sobre la meseta de Mtatsminda, el mirador corona el monte sagrado de Tiflis y ofrece a sus pies todo el casco antiguo, la fortaleza de Narikala y el río Mtkvari. Puede subir en el funicular desde la calle Chonkadze o en taxi por la carretera de la meseta. Lo ideal es llegar a última hora de la tarde y quedarse hasta que se enciendan las luces de la ciudad. Como recibe menos visitantes que el parque de atracciones contiguo, casi siempre queda sitio junto a la barandilla.

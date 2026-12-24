@@ -1,6 +1,6 @@
 ---
 title: "Centro Histórico de Guadalajara: Travel Guide (4.7★)"
-description: "Centro Histórico de Guadalajara is the walkable old core of Guadalajara's Zona Centro, built around the twin-spired cathedral and a chain of plazas running east to Hospicio Cabañas and Mercado San Juan de Dios. 4.7★ (2,663 reviews) — what visitors say, hours, and tips."
+description: Centro Histórico de Guadalajara is the walkable old core of Guadalajara's Zona Centro, built around the twin-spired cathedral and a chain of plazas running east to Hospicio Cabañas and Mercado San Juan de Dios. 4.7★ (2,663 reviews). What visitors say, hours, and tips.
 country: "Mexico"
 region: "Guadalajara"
 category: "hidden-gem"

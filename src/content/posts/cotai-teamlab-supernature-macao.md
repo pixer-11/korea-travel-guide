@@ -1,6 +1,6 @@
 ---
 title: "teamLab SuperNature Macao: Cotai Travel Guide (4.5★)"
-description: "teamLab SuperNature Macao sits on level 3 of The Venetian Macao in Cotai. 4.5★ (694 reviews) — what visitors say, hours, and tips."
+description: teamLab SuperNature Macao sits on level 3 of The Venetian Macao in Cotai. 4.5★ (694 reviews). What visitors say, hours, and tips.
 country: "Macau"
 region: "Cotai"
 category: "attraction"

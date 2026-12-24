@@ -1,10 +1,6 @@
 ---
 title: 'Red Sand Dunes: Mui Ne Travel Guide (4.1★)'
-description: >-
-  The Red Sand Dunes (Đồi Cát Đỏ) sit just off ĐT716 near Hòn Rơm, a rippled
-  orange-red landscape best seen at sunrise or the hour before sunset when the
-  light turns the sand almost crimson. 4.1★ (7,193 reviews) — what visitors say,
-  hours, and tips.
+description: The Red Sand Dunes (Đồi Cát Đỏ) sit just off ĐT716 near Hòn Rơm, a rippled orange-red landscape best seen at sunrise or the hour before sunset when the light turns the sand almost crimson. 4.1★ (7,193 reviews). What visitors say, hours, and tips.
 country: Vietnam
 region: Mui Ne
 category: attraction

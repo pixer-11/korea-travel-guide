@@ -1,6 +1,6 @@
 ---
 title: "Devonian Gardens: Calgary Travel Guide (4.6★)"
-description: "Devonian Gardens is an indoor tropical garden on the fourth floor of CORE Shopping Centre in downtown Calgary, at 317 7 Ave SW, with palms, fishponds and a children's play area under a glass roof. 4.6★ (4,049 reviews) — what visitors say, hours, and tips."
+description: Devonian Gardens is an indoor tropical garden on the fourth floor of CORE Shopping Centre in downtown Calgary, at 317 7 Ave SW, with palms, fishponds and a children's play area under a glass roof. 4.6★ (4,049 reviews). What visitors say, hours, and tips.
 country: "Canada"
 region: "Calgary"
 category: "attraction"

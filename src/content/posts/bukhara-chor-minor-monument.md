@@ -1,9 +1,6 @@
 ---
 title: 'Chor Minor Monument: Bukhara Travel Guide (4.6★)'
-description: >-
-  Chor Minor is a small, four-turreted gatehouse tucked in a residential lane a
-  few minutes' walk east of Bukhara's Lyabi-Hauz. 4.6★ (2,556 reviews) — what
-  visitors say, hours, and tips.
+description: Chor Minor is a small, four-turreted gatehouse tucked in a residential lane a few minutes' walk east of Bukhara's Lyabi-Hauz. 4.6★ (2,556 reviews). What visitors say, hours, and tips.
 country: Uzbekistan
 region: Bukhara
 category: attraction

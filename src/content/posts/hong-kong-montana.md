@@ -1,6 +1,6 @@
 ---
 title: 'Montana: Hong Kong Travel Guide'
-description: 'Montana in Hong Kong, Hong Kong — a new/trending spot: what it is, where it is, and how to visit.'
+description: Montana is the new cocktail bar on Hollywood Road in Hong Kong's Sheung Wan/Central stretch, opened as the sister project to Bar Leone by Lorenzo Antinori and Simone Caporale, the pair behind Barcelona's Sips.
 country: Hong Kong
 region: Hong Kong
 category: trendy
@@ -8,7 +8,7 @@ pubDate: '2026-08-27'
 tags:
   - hong kong
   - new & trending
-quickAnswer: Montana is the new cocktail bar on Hollywood Road in Hong Kong's Sheung Wan/Central stretch, opened as the sister project to Bar Leone by Lorenzo Antinori and Simone Caporale, the pair behind Barcelona's Sips. If you're searching for tickets or a table, know that reservations move fast — book ahead or try walking in right at opening on a weeknight. Best time to go is early evening before the after-work crowd from Central spills up the hill.
+quickAnswer: Montana is the new cocktail bar on Hollywood Road in Hong Kong's Sheung Wan/Central stretch, opened as the sister project to Bar Leone by Lorenzo Antinori and Simone Caporale, the pair behind Barcelona's Sips. If you're searching for tickets or a table, know that reservations move fast. Book ahead or try walking in right at opening on a weeknight. Best time to go is early evening before the after-work crowd from Central spills up the hill.
 faq:
   - q: Where exactly is Montana located?
     a: On Hollywood Road in Hong Kong, in the stretch connecting Central and Sheung Wan, walkable from either MTR station in about 10-15 minutes.

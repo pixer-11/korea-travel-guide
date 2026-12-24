@@ -1,10 +1,6 @@
 ---
 title: 'Natural History Museum of the University of Pisa: Travel Guide'
-description: >-
-  The Natural History Museum of the University of Pisa sits inside the former
-  Certosa di Calci, a 14th-century Carthusian monastery about 8km east of Pisa
-  proper, open daily 9am to 7pm. 4.7★ (6,700 reviews) — what visitors say,
-  hours, and tips.
+description: The Natural History Museum of the University of Pisa sits inside the former Certosa di Calci, a 14th-century Carthusian monastery about 8km east of Pisa proper, open daily 9am to 7pm. 4.7★ (6,700 reviews). What visitors say, hours, and tips.
 country: Italy
 region: Pisa
 category: attraction

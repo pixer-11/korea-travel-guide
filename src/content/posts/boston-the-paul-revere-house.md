@@ -1,9 +1,6 @@
 ---
 title: 'The Paul Revere House: Boston Travel Guide (4.5★)'
-description: >-
-  The Paul Revere House sits at 19 N Square in Boston's North End, on the
-  Freedom Trail a few minutes' walk from Faneuil Hall. 4.5★ (5,161 reviews) —
-  what visitors say, hours, and tips.
+description: The Paul Revere House sits at 19 N Square in Boston's North End, on the Freedom Trail a few minutes' walk from Faneuil Hall. 4.5★ (5,161 reviews). What visitors say, hours, and tips.
 country: United States
 region: Boston
 category: attraction

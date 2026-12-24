@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: genoa-villa-durazzo-pallavicini
-srcHash: 'c8be1f912b47'
+srcHash: 'bdc9b88f591a'
 title: 'Villa Durazzo-Pallavicini: guía de viaje de Génova (4,6★)'
 description: 'La Villa Durazzo-Pallavicini, en el distrito de Pegli en Génova, es un parque romántico del siglo XIX concebido como un recorrido teatral entre falsas ruinas, un lago y un pequeño jardín botánico, con el museo de la villa como eje central. 4,6★ (3.271 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: La Villa Durazzo-Pallavicini, en el distrito de Pegli en Génova, es un parque romántico del siglo XIX concebido como un recorrido teatral entre falsas ruinas, un lago y un pequeño jardín botánico, con el museo de la villa como eje central. Abre de martes a domingo (cierra los lunes), de 9:30 a 19:00 los días de semana y un poco más los fines de semana; precisamente el tramo de fin de semana de 10:00 a 19:00 es el más concurrido, así que conviene ir un día de semana por la mañana si es posible. Conviene reservar entre dos y tres horas para recorrer todo el jardín y visitar el museo.

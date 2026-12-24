@@ -1,9 +1,6 @@
 ---
 title: 'Eco Park: Tashkent Travel Guide (4.6★)'
-description: >-
-  Eco Park is Tashkent's leafy city park — bike lanes, badminton courts, a
-  lakeside pavilion with movie nights, and a cafe for tea and shade. 4.6★ (1,074
-  reviews) — what visitors say, hours, and tips.
+description: Eco Park is Tashkent's leafy city park — bike lanes, badminton courts, a lakeside pavilion with movie nights, and a cafe for tea and shade. 4.6★ (1,074 reviews). What visitors say, hours, and tips.
 country: Uzbekistan
 region: Tashkent
 category: attraction

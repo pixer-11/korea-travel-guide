@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: barcelona-romo
-srcHash: 'e4b2d9dce3e7'
+srcHash: '6a3cd05f9cb8'
 title: 'Romo: dónde comer en Barcelona'
-description: 'Romo, en Barcelona, es uno de esos locales nuevos que ya dan que hablar: qué es, dónde está y cómo planear la visita.'
+description: Romo es una pizzería de estilo romano en Eixample Esquerra, Barcelona, obra del equipo de Sartorial Panatieri, conocida por su masa de fermentación lenta elaborada con harinas ecológicas.
 quickAnswer: Romo es una pizzería de estilo romano en Eixample Esquerra, Barcelona, obra del equipo de Sartorial Panatieri, conocida por su masa de fermentación lenta elaborada con harinas ecológicas. Es un local de apertura reciente que ya se ha ganado una clientela fiel, así que conviene reservar con antelación o contar con esperar si se llega en horas punta de la cena. Antes de ir, confirma el horario y la política de reservas vigentes, ya que en un sitio joven y de moda estos detalles pueden cambiar rápido.
 faq:
   - q: ¿Dónde está exactamente Romo?

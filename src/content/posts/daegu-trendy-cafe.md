@@ -8,7 +8,7 @@ pubDate: 2026-07-20T00:00:00.000Z
 tags:
   - daegu
   - trendy cafe
-quickAnswer: For Daegu's best trendy cafes, head to Dongseong-ro / Kim Kwang-seok Street area near Jungangno Station (Line 1) or the quieter Bongsan Culture Street, and for the true "cafe district" experience go to Suseong-ro Cafe Street along Suseongmot (Suseong Lake). Expect renovated hanok cafes, industrial-warehouse roasteries, and lakeside terraces—plan a 2-3 hour loop combining a coffee stop with a walk. Go on a weekday morning or late afternoon to avoid weekend queues, especially around Suseong Lake.
+quickAnswer: For Daegu's best trendy cafes, head to Dongseong-ro / Kim Kwang-seok Street area near Jungangno Station (Line 1) or the quieter Bongsan Culture Street, and for the true "cafe district" experience go to Suseong-ro Cafe Street along Suseongmot (Suseong Lake). Expect renovated hanok cafes, industrial-warehouse roasteries, and lakeside terraces. Plan a 2-3 hour loop combining a coffee stop with a walk. Go on a weekday morning or late afternoon to avoid weekend queues, especially around Suseong Lake.
 faq:
   - q: What's the best subway station for Daegu's trendy cafes?
     a: Jungangno Station (Line 1, exits 2 or 4) for the Dongseong-ro/Bongsan Culture Street area; Suseong Market Station (Line 3) or Suseong Station (Line 2) for the Suseong Lake cafe strip.

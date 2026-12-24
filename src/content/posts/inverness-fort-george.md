@@ -1,10 +1,6 @@
 ---
 title: 'Fort George: Inverness Travel Guide (4.6★)'
-description: >-
-  Fort George is an 18th-century artillery fortress on a spit of land in the
-  Moray Firth near Ardersier, about 11 miles northeast of Inverness, and it is
-  still a working army barracks with the Highlanders' Museum inside. 4.6★ (4,709
-  reviews) — what visitors say, hours, and tips.
+description: Fort George is an 18th-century artillery fortress on a spit of land in the Moray Firth near Ardersier, about 11 miles northeast of Inverness, and it is still a working army barracks with the Highlanders' Museum inside. 4.6★ (4,709 reviews). What visitors say, hours, and tips.
 country: United Kingdom
 region: Inverness
 category: attraction

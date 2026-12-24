@@ -1,9 +1,6 @@
 ---
 title: 'Tainan Confucius Temple: Travel Guide (4.4★)'
-description: >-
-  Tainan Confucius Temple, in West Central District near Fucheng Road and Nanmen
-  Road, is Taiwan's oldest Confucian temple, built in 1665. 4.4★ (12,984
-  reviews) — what visitors say, hours, and tips.
+description: Tainan Confucius Temple, in West Central District near Fucheng Road and Nanmen Road, is Taiwan's oldest Confucian temple, built in 1665. 4.4★ (12,984 reviews). What visitors say, hours, and tips.
 country: Taiwan
 region: Tainan
 category: attraction

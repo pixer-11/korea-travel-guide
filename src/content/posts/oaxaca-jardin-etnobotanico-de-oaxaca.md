@@ -1,9 +1,6 @@
 ---
 title: 'Jardín Etnobotánico de Oaxaca: Travel Guide (4.4★)'
-description: >-
-  The Jardín Etnobotánico de Oaxaca sits in Centro, Oaxaca de Juárez, behind the
-  Templo de Santo Domingo. 4.4★ (5,916 reviews) — what visitors say, hours, and
-  tips.
+description: The Jardín Etnobotánico de Oaxaca sits in Centro, Oaxaca de Juárez, behind the Templo de Santo Domingo. 4.4★ (5,916 reviews). What visitors say, hours, and tips.
 country: Mexico
 region: Oaxaca
 category: attraction

@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: los-cabos-the-rooftop-at-the-cape-a-thompson-hotel
-srcHash: '870037d1e6b6'
+srcHash: '47586ba1f901'
 title: The Rooftop at The Cape（汤普森酒店）：洛斯卡沃斯旅行指南
 description: The Rooftop at The Cape坐落在汤普森酒店旗下的The Cape楼顶，是一家只在傍晚以后营业的屋顶餐厅兼酒吧。它位于旅游走廊5公里处（Km 5），从卡波圣卢卡斯市中心往东开车很快就到。评分4.5★（206条评价）。本文汇总游客评价、营业时间和实用贴士。
 quickAnswer: The Rooftop at The Cape是汤普森酒店旗下The Cape楼顶的餐厅兼酒吧，只在傍晚以后营业。它位于旅游走廊5公里处（Km 5），从卡波圣卢卡斯市中心往东开车很快就到。坐在这里，可以越过太平洋望见天涯海角（Land's End）的礁岩。目前每天17:00（下午5点）开门，想坐着看日落，最好开门时就到。这里的价格偏高，需要有心理准备。

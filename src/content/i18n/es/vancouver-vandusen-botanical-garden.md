@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: vancouver-vandusen-botanical-garden
-srcHash: 'dcae659b6fb2'
+srcHash: '2dc46c71991f'
 title: 'Jardín Botánico VanDusen: guía de viaje de Vancouver (4.7★)'
 description: El Jardín Botánico VanDusen se encuentra en 5251 Oak St, en el barrio de Shaughnessy (Vancouver). Queda a unos 15–20 minutos a pie de la estación Oakridge–41st Avenue de la Canada Line, y el autobús de Oak Street para justo al lado. Tiene una valoración de 4.7★ (13,989 reseñas); aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: El Jardín Botánico VanDusen se encuentra en 5251 Oak St, en el barrio de Shaughnessy (Vancouver). Se llega en unos 15–20 minutos a pie desde la estación Oakridge–41st Avenue de la Canada Line, aunque el autobús de Oak Street para justo al lado. En este momento abre todos los días de 10am a 2pm. Lo más tranquilo suele ser ir entre semana de 10am a 11am. Conviene evitar los fines de semana entre las 11am y las 2pm, cuando se registra la mayor afluencia.

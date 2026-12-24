@@ -1,9 +1,6 @@
 ---
 title: 'Temple Of Literature: Hanoi Travel Guide (4.6★)'
-description: >-
-  The Temple of Literature, Vietnam's first national university, is open daily
-  8am–5pm at 58 Quốc Tử Giám, Đống Đa district. 4.6★ (27,221 reviews) — what
-  visitors say, hours, and tips.
+description: The Temple of Literature, Vietnam's first national university, is open daily 8am–5pm at 58 Quốc Tử Giám, Đống Đa district. 4.6★ (27,221 reviews). What visitors say, hours, and tips.
 country: Vietnam
 region: Hanoi
 category: attraction
@@ -64,33 +61,18 @@ place:
 tags:
   - hanoi
   - historic site
-quickAnswer: >-
-  The Temple of Literature, Vietnam's first national university, is open daily
-  8am–5pm at 58 Quốc Tử Giám, Đống Đa district. Budget 60–90 minutes to walk its
-  five courtyards, and go early — weekends get busy from 10am to 4pm, but
-  8am–9am is calm. Weekdays are quieter throughout.
+quickAnswer: The Temple of Literature, Vietnam's first national university, is open daily 8am–5pm at 58 Quốc Tử Giám, Đống Đa district. Budget 60–90 minutes to walk its five courtyards, and go early. Weekends get busy from 10am to 4pm, but 8am–9am is calm. Weekdays are quieter throughout.
 faq:
   - q: What are the opening hours?
-    a: >-
-      The Temple of Literature is open daily from 8:00 AM to 5:00 PM, including
-      weekends.
+    a: The Temple of Literature is open daily from 8:00 AM to 5:00 PM, including weekends.
   - q: When is it quietest?
-    a: >-
-      On weekends, arrive between 8am and 9am to beat the crowds — it's busiest
-      from 10am to 4pm. Weekdays stay relatively calm throughout the full
-      8am–5pm window.
+    a: On weekends, arrive between 8am and 9am to beat the crowds. It's busiest from 10am to 4pm. Weekdays stay relatively calm throughout the full 8am–5pm window.
   - q: How long should I plan to spend there?
-    a: >-
-      Most visitors need 60–90 minutes to see all five courtyards; history
-      enthusiasts reading every stelae inscription can spend over two hours.
+    a: Most visitors need 60–90 minutes to see all five courtyards; history enthusiasts reading every stelae inscription can spend over two hours.
   - q: How do I get there from the Old Quarter?
-    a: >-
-      It's about 2km southwest of Hoan Kiem Lake — a 10–15 minute taxi or Grab
-      ride, or a flat, walkable/cyclable route if you prefer to go on foot.
+    a: It's about 2km southwest of Hoan Kiem Lake — a 10–15 minute taxi or Grab ride, or a flat, walkable/cyclable route if you prefer to go on foot.
   - q: Is there a dress code?
-    a: >-
-      Yes — as an active place of worship, shoulders and knees should be covered
-      when visiting.
+    a: Yes, as an active place of worship, shoulders and knees should be covered when visiting.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-05'

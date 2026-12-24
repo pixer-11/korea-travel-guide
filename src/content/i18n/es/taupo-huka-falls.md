@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: taupo-huka-falls
-srcHash: '12d9b6db5181'
+srcHash: '66634abcc32f'
 title: 'Cataratas Huka: guía de viaje de Taupō (4.8★)'
 description: 'Las cataratas Huka (Huka Falls) se encuentran en Wairakei, muy cerca de Taupō por el norte. Una pasarela atraviesa el desfiladero en el que se estrecha el río Waikato, que precipita hasta 220.000 litros de agua por segundo. Valoración de 4.8★ (13,106 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: Las cataratas Huka (Huka Falls) se encuentran en Wairakei, muy cerca de Taupō por el norte. Una pasarela atraviesa el desfiladero en el que se estrecha el río Waikato, que precipita hasta 220.000 litros de agua por segundo. Desde el aparcamiento bastan entre 30 y 45 minutos para recorrerlas. También puede llegar a pie por la orilla del río desde Spa Thermal Park. Conviene ir temprano, antes de que lleguen los autocares turísticos.

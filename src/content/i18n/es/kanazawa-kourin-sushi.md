@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kanazawa-kourin-sushi
-srcHash: 'bc940a8c734c'
+srcHash: 'ab8db182db53'
 title: 'Kourin Sushi: dónde comer en Kanazawa'
 description: Kourin Sushi (光琳寿司) es una barra de sushi bien valorada y de precio moderado en Bakuromachi, a poca distancia a pie del mercado Omicho (Omicho Market), el principal mercado de pescado de Kanazawa y origen de buena parte de lo que llega a su cinta transportadora o mostrador.
 quickAnswer: Kourin Sushi (光琳寿司) es una barra de sushi bien valorada y de precio moderado en Bakuromachi, a poca distancia a pie del mercado Omicho (Omicho Market), el principal mercado de pescado de Kanazawa y origen de buena parte de lo que llega a su cinta transportadora o mostrador. Con una calificación de 4.7 sobre más de 1,400 reseñas, es una opción fiable para probar mariscos de la región de Kaga (nodoguro, kanburi, cangrejo kobako de temporada) sin la espera ni el precio de los sushi-ya de mesa del mercado. Ve a almorzar en día de semana para evitar colas, y espera una experiencia informal y de ritmo rápido, al estilo kaiten-zushi (cinta transportadora).
@@ -9,7 +9,7 @@ faq:
   - q: ¿Necesito reserva en Kourin Sushi?
     a: Por lo general, no — es un restaurante informal de kaiten-zushi (cinta transportadora), así que llegar sin reserva es lo habitual. Llega antes del mediodía en días de semana para minimizar la espera, ya que normalmente no acepta reservas para grupos pequeños.
   - q: ¿Cuánto cuesta una comida?
-    a: Se ubica en el rango de precio moderado para el sushi en Kanazawa — los platos tienen precio individual, así que una comida completa de varios platos más sopa suele costar notablemente menos que en un sushi-ya formal de mostrador cerca del mercado Omicho.
+    a: Se ubica en el rango de precio moderado para el sushi en Kanazawa. Los platos tienen precio individual, así que una comida completa de varios platos más sopa suele costar notablemente menos que en un sushi-ya formal de mostrador cerca del mercado Omicho.
   - q: ¿Cómo llego a Kourin Sushi desde la estación de Kanazawa (Kanazawa Station)?
     a: Son unos 15-20 minutos caminando hacia el sur desde la estación en dirección al mercado Omicho, o un breve trayecto en el Kanazawa Loop Bus hasta la parada de Omicho Market seguido de 5 minutos a pie hacia el norte, hacia Bakuromachi. Un taxi tarda aproximadamente 5 minutos.
   - q: ¿Cuál es la mejor época del año para ir por los mariscos?
@@ -24,13 +24,13 @@ La reputación de Kanazawa como destino del sushi se basa en los peces de aguas 
 
 Es el tipo de lugar al que los locales llevan a familiares que los visitan cuando quieren buen sushi sin necesidad de reserva ni el precio de un menú formal de varios tiempos.
 
-Las corrientes frías de la región de Kaga producen pescado de textura más firme y mayor contenido de grasa en invierno — el kanburi (pez amarillo de invierno), el nodoguro (pez perca de garganta negra) y el cangrejo kobako (una pequeña cangreja de las nieves hembra, de temporada aproximadamente de noviembre a diciembre) son platos por los que los locales cruzan la ciudad.
+Las corrientes frías de la región de Kaga producen pescado de textura más firme y mayor contenido de grasa en invierno. El kanburi (pez amarillo de invierno), el nodoguro (pez perca de garganta negra) y el cangrejo kobako (una pequeña cangreja de las nieves hembra, de temporada aproximadamente de noviembre a diciembre) son platos por los que los locales cruzan la ciudad.
 
 El menú de Kourin Sushi se apoya en estas especialidades de temporada junto con los clásicos de nigiri, así que lo que circula por la cinta en enero se ve distinto de lo que hay en julio.
 
 ## Cómo llegar
 
-Kourin Sushi está ubicado en 79 Bakuromachi, Kanazawa — un barrio compacto y fácil de recorrer a pie, justo al norte del mercado Omicho y a aproximadamente 15-20 minutos caminando desde la salida este de la estación de Kanazawa (Kanazawa Station). Si vas caminando desde la estación, dirígete hacia el sur en dirección al castillo/Kenrokuen y atraviesa las galerías cubiertas cerca de Omicho; el restaurante está ubicado en las calles más tranquilas justo detrás del borde norte del mercado.
+Kourin Sushi está ubicado en 79 Bakuromachi, Kanazawa: un barrio compacto y fácil de recorrer a pie, justo al norte del mercado Omicho y a aproximadamente 15-20 minutos caminando desde la salida este de la estación de Kanazawa (Kanazawa Station). Si vas caminando desde la estación, dirígete hacia el sur en dirección al castillo/Kenrokuen y atraviesa las galerías cubiertas cerca de Omicho; el restaurante está ubicado en las calles más tranquilas justo detrás del borde norte del mercado.
 
 Alternativamente, el Kanazawa Loop Bus (tanto la ruta en sentido horario como la antihoraria salen con frecuencia desde la estación) tiene una parada cerca del mercado Omicho — bájate ahí y camina cinco minutos hacia el norte hasta Bakuromachi. Los taxis desde la estación tardan unos cinco minutos y son económicos para grupos de dos o más personas. Como el restaurante se encuentra dentro del antiguo barrio comerciante, ten en cuenta que las calles son estrechas y de un solo sentido; si vas en auto, es mejor estacionar en uno de los estacionamientos de pago cerca del mercado Omicho en lugar de buscar sitio en la calle.
 
@@ -46,10 +46,10 @@ Al ser de estilo cinta transportadora, no dejes de aprovechar el wasabi fresco y
 
 El almuerzo en día de semana es el momento más sencillo para conseguir sitio sin una larga espera, sobre todo si llegas antes del mediodía. Los fines de semana y las horas de cena atraen tanto a turistas que visitan el mercado Omicho como a locales, así que espera cola, especialmente cerca de la Golden Week (finales de abril-principios de mayo) y las fiestas de Año Nuevo, cuando Kanazawa registra un aumento del turismo nacional.
 
-El invierno (diciembre-febrero) es la temporada alta para el mejor marisco — el kanburi y el cangrejo están en su punto más sabroso — pero por esa misma razón también es la temporada turística más concurrida, así que conviene prever una breve espera incluso en días de semana.
+El invierno (diciembre-febrero) es la temporada alta para el mejor marisco (el kanburi y el cangrejo están en su punto más sabroso), pero por esa misma razón también es la temporada turística más concurrida, así que conviene prever una breve espera incluso en días de semana.
 
 ## Alrededores y consejos
 
-El propio mercado Omicho merece una hora antes o después de la comida — vale la pena recorrer los puestos aunque no compres nada, ya que ver los ingredientes crudos aporta contexto a lo que tienes en el plato. El Parque del Castillo de Kanazawa (Kanazawa Castle Park) y el Jardín Kenrokuen (Kenrokuen Garden), uno de los "tres grandes jardines" de Japón, están a unos 15-20 minutos a pie hacia el este, lo que convierte a Kourin Sushi en una parada de almuerzo sensata antes de una tarde de turismo.
+El propio mercado Omicho merece una hora antes o después de la comida. Vale la pena recorrer los puestos aunque no compres nada, ya que ver los ingredientes crudos aporta contexto a lo que tienes en el plato. El Parque del Castillo de Kanazawa (Kanazawa Castle Park) y el Jardín Kenrokuen (Kenrokuen Garden), uno de los "tres grandes jardines" de Japón, están a unos 15-20 minutos a pie hacia el este, lo que convierte a Kourin Sushi en una parada de almuerzo sensata antes de una tarde de turismo.
 
 El barrio de geishas de Higashi Chaya, conocido por su arquitectura de casas de té bien conservada, está 10-15 minutos más a pie o a un breve trayecto en taxi, y combina bien con un almuerzo tardío aquí seguido de un paseo al atardecer.

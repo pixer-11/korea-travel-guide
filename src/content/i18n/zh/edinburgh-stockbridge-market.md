@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: edinburgh-stockbridge-market
-srcHash: '5fa7120304bc'
+srcHash: '31aa24894c02'
 title: 斯托克布里奇市集：爱丁堡旅行指南（4.5★）
 description: 斯托克布里奇市集（Stockbridge Market）位于爱丁堡斯托克布里奇区的桑德斯街，是一个只在周日开张的露天美食市集，从新城沿坡往下走几分钟就到。评分4.5★（3,757条评价），本文汇总游客评价、营业时间与实用贴士。
 quickAnswer: 斯托克布里奇市集（Stockbridge Market）是爱丁堡斯托克布里奇区的露天美食市集，就在桑德斯街（Saunders Street），从新城下坡步行不远即到。市集每周只开周日一天，时间为上午10点至下午4点，其余日子一律不营业。这里既有本地生产者的摊位，也有来自世界各地的街头小吃，最好空着肚子来，逛完再顺着利斯河（Water of Leith）散散步。

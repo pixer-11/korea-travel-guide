@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: washington-dc-lincoln-memorial
-srcHash: 'c91baa70ca6e'
+srcHash: '7c30135ee4b2'
 title: 'Lincoln Memorial: Guía de viaje de Washington DC (4.8★)'
 description: 'El Lincoln Memorial, en Washington DC, se alza en el extremo oeste del National Mall, frente al Reflecting Pool y al Washington Monument. 4.8★ (54.287 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Lincoln Memorial, en Washington DC, se alza en el extremo oeste del National Mall, frente al Reflecting Pool y al Washington Monument. Permanece abierto las 24 horas del día y la entrada es gratuita; el momento más tranquilo para visitarlo es entre las 7 y las 9 de la mañana, tanto entre semana como los fines de semana, mientras que de 10am a 10pm los fines de semana hay mucha afluencia. Conviene reservar entre 45 y 60 minutos para subir las escalinatas, contemplar la estatua y leer los discursos grabados en piedra.

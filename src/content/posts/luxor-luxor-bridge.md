@@ -1,6 +1,6 @@
 ---
 title: "Luxor Bridge: Travel Guide (4.4★)"
-description: "Luxor Bridge is the road bridge over the Nile on the southern edge of Luxor, linking the East Bank city to the West Bank near El-Boghdady and Al Qarna. 4.4★ (162 reviews) — what visitors say, hours, and tips."
+description: Luxor Bridge is the road bridge over the Nile on the southern edge of Luxor, linking the East Bank city to the West Bank near El-Boghdady and Al Qarna. 4.4★ (162 reviews). What visitors say, hours, and tips.
 country: "Egypt"
 region: "Luxor"
 category: "attraction"

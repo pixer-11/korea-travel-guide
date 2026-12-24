@@ -1,9 +1,6 @@
 ---
 title: 'Glasgow Botanic Gardens: Travel Guide (4.7★)'
-description: >-
-  Glasgow Botanic Gardens sits on Great Western Road in Glasgow's West End, a
-  short walk from Hillhead subway station, and the grounds are free to walk
-  around. 4.7★ (15,381 reviews) — what visitors say, hours, and tips.
+description: Glasgow Botanic Gardens sits on Great Western Road in Glasgow's West End, a short walk from Hillhead subway station, and the grounds are free to walk around. 4.7★ (15,381 reviews). What visitors say, hours, and tips.
 country: United Kingdom
 region: Glasgow
 category: attraction

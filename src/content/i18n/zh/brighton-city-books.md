@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: brighton-city-books
-srcHash: 'd20313066989'
+srcHash: '252628a18804'
 title: City Books：布莱顿旅行指南（4.8★）
 description: City Books是一家独立书店，位于霍夫西路23号（23 Western Road），紧挨布莱顿边界西侧，步行两分钟即可到达不伦瑞克广场（Brunswick Square）和海滨草坪。评分4.8★（255条评价），本文汇总游客评价、营业时间与实用贴士。
 quickAnswer: City Books是一家独立书店，位于霍夫西路23号（23 Western Road），紧挨布莱顿边界西侧，步行两分钟即可到达不伦瑞克广场（Brunswick Square）和海滨草坪。目前的营业时间为：周一至周六上午9:30–下午5:30，周日上午11:00–下午4:30。不妨在店里慢慢逛上半小时，再顺路走到霍夫海滨步道散散步。

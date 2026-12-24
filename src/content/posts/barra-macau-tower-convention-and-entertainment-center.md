@@ -1,6 +1,6 @@
 ---
 title: "Macau Tower Convention and Entertainment Center: Barra Travel Guide"
-description: "Macau Tower Convention and Entertainment Center stands on the Sai Van Lake waterfront in Barra, at the southern tip of the Macau peninsula, and its 338-metre tower is the city's highest viewpoint. 4.4★ (8,492 reviews) — what visitors say, hours, and tips."
+description: Macau Tower Convention and Entertainment Center stands on the Sai Van Lake waterfront in Barra, at the southern tip of the Macau peninsula, and its 338-metre tower is the city's highest viewpoint. 4.4★ (8,492 reviews). What visitors say, hours, and tips.
 country: "Macau"
 region: "Barra"
 category: "attraction"

@@ -1,10 +1,6 @@
 ---
 title: 'Addiction Aquatic Development: Where to Eat in Taipei (4.0★)'
-description: >-
-  Addiction Aquatic Development (地下海鮮 / 上引水產) is a sprawling seafood
-  market-cum-restaurant in Zhongshan District, open daily 7am–10:30pm, where you
-  grab a tray at the sushi bar, self-serve grilled seafood, or sit down for a
-  full meal. 4.0★ (13,492 reviews) — what visitors say, hours, and tips.
+description: Addiction Aquatic Development (地下海鮮 / 上引水產) is a sprawling seafood market-cum-restaurant in Zhongshan District, open daily 7am–10:30pm, where you grab a tray at the sushi bar, self-serve grilled seafood, or sit down for a full meal. 4.0★ (13,492 reviews). What visitors say, hours, and tips.
 country: Taiwan
 region: Taipei
 category: restaurant
@@ -67,40 +63,18 @@ place:
 tags:
   - taipei
   - seafood
-quickAnswer: >-
-  Addiction Aquatic Development (地下海鮮 / 上引水產) is a sprawling seafood
-  market-cum-restaurant in Zhongshan District, open daily 7am–10:30pm, where you
-  grab a tray at the sushi bar, self-serve grilled seafood, or sit down for a
-  full meal. It's genuinely busy — weekends from 9am–3pm see the longest lines —
-  so aim for a weekday morning or after 9pm to move through quickly. It's
-  mid-range for the city, depending on how much fresh sashimi and seafood you
-  pile on.
+quickAnswer: Addiction Aquatic Development (地下海鮮 / 上引水產) is a sprawling seafood market-cum-restaurant in Zhongshan District, open daily 7am–10:30pm, where you grab a tray at the sushi bar, self-serve grilled seafood, or sit down for a full meal. It's genuinely busy (weekends from 9am–3pm see the longest lines), so aim for a weekday morning or after 9pm to move through quickly. It's mid-range for the city, depending on how much fresh sashimi and seafood you pile on.
 faq:
   - q: How do I get to Addiction Aquatic Development without a car?
-    a: >-
-      Take the MRT to Zhongshan or Minquan W. Road station (Red or Green line),
-      then a short taxi ride of about 10–15 minutes — the market is down a lane
-      off Minzu E Road and isn't a direct walk from either station.
+    a: Take the MRT to Zhongshan or Minquan W. Road station (Red or Green line), then a short taxi ride of about 10–15 minutes. The market is down a lane off Minzu E Road and isn't a direct walk from either station.
   - q: What's the best time to go to avoid crowds?
-    a: >-
-      Weekday mornings are calmest all day. If you can only go on a weekend, aim
-      for 9pm–10pm before the 10:30pm close — busiest weekend hours run from 9am
-      to 3pm.
+    a: Weekday mornings are calmest all day. If you can only go on a weekend, aim for 9pm–10pm before the 10:30pm close. Busiest weekend hours run from 9am to 3pm.
   - q: How much does a meal cost?
-    a: >-
-      It's mid-range and pay-as-you-go: you buy from each counter separately, so
-      a satisfying spread of sashimi, grilled seafood, and an oyster or two adds
-      up per person depending on what you choose.
+    a: 'It''s mid-range and pay-as-you-go: you buy from each counter separately, so a satisfying spread of sashimi, grilled seafood, and an oyster or two adds up per person depending on what you choose.'
   - q: Do I need a reservation?
-    a: >-
-      No reservations for the market counters (sushi bar, grill, oyster bar) —
-      you queue on the spot. The sit-down restaurant section may take groups,
-      but the counters are first-come, first-served.
+    a: No reservations for the market counters (sushi bar, grill, oyster bar) — you queue on the spot. The sit-down restaurant section may take groups, but the counters are first-come, first-served.
   - q: How long should I plan to spend there?
-    a: >-
-      Most visits run 45 minutes to 1.5 hours, depending on how many stations
-      you visit and whether you sit down for a full meal versus grazing standing
-      up.
+    a: Most visits run 45 minutes to 1.5 hours, depending on how many stations you visit and whether you sit down for a full meal versus grazing standing up.
 aiGenerated: true
 updatedDate: '2026-11-21'
 ---

@@ -82,33 +82,15 @@ quickAnswer: >-
   evening illumination or event.
 faq:
   - q: Is Oasis 21 free to visit?
-    a: >-
-      Yes. Walking onto the rooftop 'Water Spaceship' deck and through the
-      sunken plaza is free. Occasional special exhibits or events inside the
-      complex may charge a separate fee, so check on arrival if something
-      specific is on.
+    a: Yes. Walking onto the rooftop 'Water Spaceship' deck and through the sunken plaza is free. Occasional special exhibits or events inside the complex may charge a separate fee, so check on arrival if something specific is on.
   - q: How do I get to Oasis 21?
-    a: >-
-      Take the Nagoya Municipal Subway (Higashiyama or Meijo Line) to Sakae
-      Station and use Exit 3 or 4, which lead directly into the complex. It's
-      also reachable from Sakae Station on the Meitetsu Seto Line, and the
-      ground floor is a bus terminal.
+    a: Take the Nagoya Municipal Subway (Higashiyama or Meijo Line) to Sakae Station and use Exit 3 or 4, which lead directly into the complex. It's also reachable from Sakae Station on the Meitetsu Seto Line, and the ground floor is a bus terminal.
   - q: How long should I spend there?
-    a: >-
-      About 45–90 minutes covers the rooftop deck, plaza, and a look at the
-      shops and food options below. Add extra time if visiting during an evening
-      illumination or a market/event in the plaza.
+    a: About 45–90 minutes covers the rooftop deck, plaza, and a look at the shops and food options below. Add extra time if visiting during an evening illumination or a market/event in the plaza.
   - q: What's the best time of day to visit?
-    a: >-
-      Just before and after sunset, when the glass roof's water layer is lit
-      with LEDs and the nearby Nagoya TV Tower is illuminated — this is the
-      classic photo window.
+    a: Just before and after sunset, when the glass roof's water layer is lit with LEDs and the nearby Nagoya TV Tower is illuminated. This is the classic photo window.
   - q: What else is nearby?
-    a: >-
-      Nagoya TV Tower and Hisaya-odori Park are a 5–10 minute walk away, and the
-      Aichi Arts Center and Nagoya City Science Museum are within about 10
-      minutes on foot. Sakae's underground shopping arcades connect directly to
-      the same station.
+    a: Nagoya TV Tower and Hisaya-odori Park are a 5–10 minute walk away, and the Aichi Arts Center and Nagoya City Science Museum are within about 10 minutes on foot. Sakae's underground shopping arcades connect directly to the same station.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-19'

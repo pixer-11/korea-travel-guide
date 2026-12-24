@@ -1,9 +1,6 @@
 ---
 title: 'Botanical Gardens: Penang Travel Guide (4.5★)'
-description: >-
-  Penang Botanical Gardens (locals call it "Waterfall Gardens" after the spring
-  inside) is open daily 7am–7pm and free to enter. 4.5★ (8,487 reviews) — what
-  visitors say, hours, and tips.
+description: Penang Botanical Gardens (locals call it "Waterfall Gardens" after the spring inside) is open daily 7am–7pm and free to enter. 4.5★ (8,487 reviews). What visitors say, hours, and tips.
 country: Malaysia
 region: Penang
 category: attraction

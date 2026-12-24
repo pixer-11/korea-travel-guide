@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: wellington-wellington-museum
-srcHash: 'b03aaafada1f'
+srcHash: 'bbd12b4f2baa'
 title: 'Museo de Wellington: guía de viaje (4.6★)'
 description: El Museo de Wellington ocupa el antiguo Bond Store de 1892, en el 3 Jervois Quay, junto al paseo marítimo de Wellington Central y a la entrada de Queens Wharf. Con una valoración de 4.6★ (2,712 reseñas), aquí encontrará la opinión de los visitantes, el horario y consejos prácticos.
 quickAnswer: En pleno paseo marítimo de Wellington Central, en el 3 Jervois Quay, el Museo de Wellington (Wellington Museum) ocupa el antiguo Bond Store de 1892, a la entrada de Queens Wharf. Sus varias plantas recorren la historia de la ciudad y de su puerto, y la mayoría de los visitantes dedica a la visita entre 1–2 horas. Entre semana, la franja más tranquila es la de 4pm–5pm. Conviene evitar los fines de semana entre las 11am y las 4pm, cuando el museo registra mayor afluencia.

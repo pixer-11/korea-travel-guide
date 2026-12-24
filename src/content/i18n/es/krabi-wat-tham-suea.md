@@ -34,7 +34,7 @@ Algunos operadores turísticos de Krabi también incluyen Wat Tham Suea como par
 
 Empieza a nivel del suelo, donde el complejo monástico en funcionamiento incluye un gran salón de ordenación, varios santuarios excavados en cuevas de la pared rocosa, y terrenos con sombra de árboles de caucho y árboles de lluvia; la presencia de monjes residentes hace de este un lugar de culto activo, no solo un sitio turístico. Busca la cueva que da nombre al templo, donde se dice que se encontró la huella de la pata de un tigre, junto con estatuas y relieves escondidos en grietas de roca a lo largo de los senderos del bosque.
 
-Sin embargo, el mayor atractivo es la escalinata hacia la cima. La subida es empinada, irregular en algunos tramos y en gran parte sin sombra cerca de la cima, pero la recompensa es un Buda sentado dorado y un pequeño chedi asentado en el borde del acantilado con una vista de 360 grados de la jungla y la topografía kárstica de Krabi —una imagen realmente impactante y uno de los mejores miradores panorámicos de la provincia.
+Sin embargo, el mayor atractivo es la escalinata hacia la cima. La subida es empinada, irregular en algunos tramos y en gran parte sin sombra cerca de la cima, pero la recompensa es un Buda sentado dorado y un pequeño chedi asentado en el borde del acantilado con una vista de 360 grados de la jungla y la topografía kárstica de Krabi: una imagen realmente impactante y uno de los mejores miradores panorámicos de la provincia.
 
 Cuenta con que la subida tome entre 45 y 90 minutos según el estado físico y la frecuencia de las paradas; el descenso es más rápido pero castiga las rodillas, así que unos bastones de trekking o un ritmo lento y cuidadoso ayudan.
 

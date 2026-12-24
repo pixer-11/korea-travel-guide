@@ -1,10 +1,6 @@
 ---
 title: 'Baan Dam Museum: Chiang Rai Travel Guide (4.1★)'
-description: >-
-  Baan Dam Museum (the "Black House") sits about 13km north of Chiang Rai city
-  in Nang Lae, and is best tackled first thing after opening rather than early
-  afternoon, when weekend crowds peak between 1pm and 4pm. 4.1★ (14,121 reviews)
-  — what visitors say, hours, and tips.
+description: Baan Dam Museum (the "Black House") sits about 13km north of Chiang Rai city in Nang Lae, and is best tackled first thing after opening rather than early afternoon, when weekend crowds peak between 1pm and 4pm. 4.1★ (14,121 reviews). What visitors say, hours, and tips.
 country: Thailand
 region: Chiang Rai
 category: attraction
@@ -65,26 +61,15 @@ quickAnswer: >-
   Temple) on the same road for a full half-day loop.
 faq:
   - q: How long should I spend at Baan Dam Museum?
-    a: >-
-      Plan on 1.5 to 2 hours to walk through the roughly 40 buildings at a
-      comfortable pace; photographers may want longer.
+    a: Plan on 1.5 to 2 hours to walk through the roughly 40 buildings at a comfortable pace; photographers may want longer.
   - q: When is the quietest time to visit?
-    a: >-
-      The forecast shows it's calmest between 9am and 11am on both weekdays and
-      weekends. On weekends specifically, avoid 1pm–4pm, when crowds peak.
+    a: The forecast shows it's calmest between 9am and 11am on both weekdays and weekends. On weekends specifically, avoid 1pm–4pm, when crowds peak.
   - q: How do I get to Baan Dam from Chiang Rai city?
-    a: >-
-      It's about a 20–25 minute drive north in Nang Lae. Most visitors go by
-      rented scooter, car, or a hired driver/tour, often combined with the White
-      Temple and Blue Temple.
+    a: It's about a 20–25 minute drive north in Nang Lae. Most visitors go by rented scooter, car, or a hired driver/tour, often combined with the White Temple and Blue Temple.
   - q: Is Baan Dam Museum worth visiting alongside the White Temple?
-    a: >-
-      Yes — both are on the northern side of Chiang Rai and are commonly
-      combined into a half-day loop with the Blue Temple (Wat Rong Suea Ten).
+    a: Yes, both are on the northern side of Chiang Rai and are commonly combined into a half-day loop with the Blue Temple (Wat Rong Suea Ten).
   - q: Do I need to book tickets in advance?
-    a: >-
-      No advance booking is needed; entry is paid at the gate on arrival. Carry
-      cash in case card payment isn't available.
+    a: No advance booking is needed; entry is paid at the gate on arrival. Carry cash in case card payment isn't available.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-01'

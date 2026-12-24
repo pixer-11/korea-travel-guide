@@ -1,6 +1,6 @@
 ---
 title: 'Ekamra Haat: Bhubaneswar Travel Guide (4.3★)'
-description: Ekamra Haat in Bhubaneswar is a permanent open-air crafts bazaar on Madhusudan Marg in Unit 3, Ekamra Vihar, where artisan stalls sell Odisha's handloom textiles, paintings and metalwork. 4.3★ (9,257 reviews) — what visitors say, hours, and tips.
+description: Ekamra Haat in Bhubaneswar is a permanent open-air crafts bazaar on Madhusudan Marg in Unit 3, Ekamra Vihar, where artisan stalls sell Odisha's handloom textiles, paintings and metalwork. 4.3★ (9,257 reviews). What visitors say, hours, and tips.
 country: India
 region: Bhubaneswar
 category: hidden-gem

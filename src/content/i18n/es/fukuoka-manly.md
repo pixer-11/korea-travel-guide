@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: fukuoka-manly
-srcHash: 'c74490575b7e'
+srcHash: '0cfe3b5edd41'
 title: 'Manly: Guía de viaje de Fukuoka'
 description: Manly es una cafetería de estilo australiano abierta todo el día en Imaizumi, a poca distancia a pie al sur de Tenjin, célebre por sus esponjosos hotcakes de ricotta, sus platos de desayuno disponibles a cualquier hora y sus meat pies.
 quickAnswer: Manly es una cafetería de estilo australiano abierta todo el día en Imaizumi, a poca distancia a pie al sur de Tenjin, célebre por sus esponjosos hotcakes de ricotta, sus platos de desayuno disponibles a cualquier hora y sus meat pies. Conviene ir un día entre semana por la mañana o a media tarde para conseguir una de las pequeñas mesas exteriores y evitar la cola del brunch de fin de semana. Los precios son medios para la ciudad, y hay que contar entre 45 y 75 minutos para una comida tranquila y sin prisas.

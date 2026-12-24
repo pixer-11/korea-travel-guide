@@ -1,7 +1,7 @@
 ---
 lang: ja
 slug: philadelphia-independence-national-historical-park
-srcHash: '8ef33d4d7836'
+srcHash: 'ef572c11c053'
 title: 独立国立歴史公園:フィラデルフィア旅行ガイド
 description: 独立国立歴史公園は、独立記念館(Independence Hall)や自由の鐘センター(Liberty Bell Center)、アメリカ建国の歴史をたどる博物館群が集まる、フィラデルフィア旧市街(Old City)の20ブロックにわたるエリアです。4.7★(26,870件のレビュー)をもとに、訪問者の声や開館時間、訪問のコツをまとめました。
 quickAnswer: 独立国立歴史公園は、独立記念館や自由の鐘センター、アメリカ建国の歴史をたどる博物館群が集まる、フィラデルフィア旧市街の20ブロックにわたるエリアです。最低でも半日、独立記念館を見学してフランクリン・コート(Franklin Court)でゆっくり過ごしたいなら丸一日は見ておきましょう。観光バスが押し寄せる前に、開館直後か午後3時以降に訪れるのがおすすめです。

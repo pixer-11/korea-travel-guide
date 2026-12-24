@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: san-sebastian-monte-urgull
-srcHash: '54a53701e492'
+srcHash: '9f8816f2b744'
 title: 'Monte Urgull: guía de viaje de San Sebastián (4.7★)'
 description: Al borde de la Parte Vieja de San Sebastián se alza el Monte Urgull, una colina cubierta de bosque. Con 4.7★ (714 reseñas), le contamos qué opinan los visitantes, cuál es su horario y algunos consejos prácticos.
 quickAnswer: Al borde de la Parte Vieja de San Sebastián se alza el Monte Urgull, una colina cubierta de bosque. Desde lo alto, las murallas del castillo y la estatua del Sagrado Corazón dominan la bahía de La Concha, el puerto y la Isla Santa Clara. Se sube a pie desde la Plaza de la Trinidad o desde el puerto. Hasta la cima se tarda unos 20–30 minutos, y para recorrer toda la colina conviene reservar 1.5–2 horas. Como el horario del parque varía a lo largo del año, consulte la web oficial del ayuntamiento si piensa ir a primera o a última hora.

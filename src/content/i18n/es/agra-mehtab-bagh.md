@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: agra-mehtab-bagh
-srcHash: '0eb68b9463c9'
+srcHash: 'b5921c55ff70'
 title: 'Mehtab Bagh: guía de viaje de Agra (4,2★)'
 description: 'Mehtab Bagh es un jardín mogol junto al río, situado en la orilla opuesta del Yamuna frente al Taj Mahal en Agra, abierto todos los días de 6:00 a 18:00. Es el lugar ideal para la clásica vista frontal del Taj al amanecer o al atardecer. 4,2★ (7.382 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: Mehtab Bagh es un jardín mogol junto al río, situado en la orilla opuesta del Yamuna frente al Taj Mahal en Agra, abierto todos los días de 6:00 a 18:00. Es el lugar ideal para la clásica vista frontal del Taj al amanecer o al atardecer. Hoy en día es un sitio muy visitado, ya no un secreto, así que conviene llegar cerca de la apertura para adelantarse a los grupos turísticos. Calcule una hora en el lugar, más el tiempo dedicado a las fotos.

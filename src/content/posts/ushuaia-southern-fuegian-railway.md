@@ -1,6 +1,6 @@
 ---
 title: "Southern Fuegian Railway: Ushuaia Travel Guide (4.5★)"
-description: "The Southern Fuegian Railway (Tren del Fin del Mundo) starts from its own station on RN3, about 8 km west of central Ushuaia, and runs a 1.5-hour ride on a narrow-gauge line into Tierra del Fuego National Park. 4.5★ (29,378 reviews) — what visitors say, hours, and tips."
+description: The Southern Fuegian Railway (Tren del Fin del Mundo) starts from its own station on RN3, about 8 km west of central Ushuaia, and runs a 1.5-hour ride on a narrow-gauge line into Tierra del Fuego National Park. 4.5★ (29,378 reviews). What visitors say, hours, and tips.
 country: "Argentina"
 region: "Ushuaia"
 category: "attraction"

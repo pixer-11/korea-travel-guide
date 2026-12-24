@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: abu-dhabi-flavors-grill-abu-dhabi
-srcHash: 'f5060c3d0fdf'
+srcHash: '11f20b2a8030'
 title: 风味烤肉店：阿布扎比美食推荐（4.9星）
 description: 风味烤肉店（Flavors Grill）位于阿布扎比米纳扎耶德（Mina Zayed）自贸区二区（Free Zone 2）的米纳街（Mina Street）上，靠近港口，是一家生意火爆、口碑极佳的烤肉餐厅（4.9星，超过39,000条评价），以炭烤肉类和综合烤肉拼盘闻名，价格中等（价位约为3档）。
 quickAnswer: 风味烤肉店（Flavors Grill）位于阿布扎比米纳扎耶德（Mina Zayed）自贸区二区（Free Zone 2）的米纳街（Mina Street）上，靠近港口，是一家生意火爆、口碑极佳的烤肉餐厅（4.9星，超过39,000条评价），以炭烤肉类和综合烤肉拼盘闻名，价格中等（价位约为3档）。建议选在工作日开门时段或下午中段前往，可以避开晚餐高峰；如果晚上8点以后到店，多半要拼桌或排队等位。

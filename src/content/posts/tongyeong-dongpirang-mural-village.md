@@ -55,28 +55,15 @@ quickAnswer: >-
   stop at Jungang Market and a ride on the Tongyeong cable car.
 faq:
   - q: Is there an entrance fee for Dongpirang?
-    a: >-
-      No, the village is a public residential neighborhood and free to walk
-      through at any time; only a few individual cafés or small exhibits inside
-      may charge separately.
+    a: No, the village is a public residential neighborhood and free to walk through at any time; only a few individual cafés or small exhibits inside may charge separately.
   - q: How long does a visit take?
-    a: >-
-      Plan on 1 to 1.5 hours to wander the alleys and murals, plus 20–30 minutes
-      more if you climb to the hilltop pavilion for the harbor view.
+    a: Plan on 1 to 1.5 hours to wander the alleys and murals, plus 20–30 minutes more if you climb to the hilltop pavilion for the harbor view.
   - q: How do I get to Tongyeong without a car?
-    a: >-
-      Take an intercity bus to Tongyeong Bus Terminal (frequent buses from
-      Busan, roughly 1.5–2 hours) then a short taxi ride to Jungang Market, from
-      which Dongpirang's stair-alleys begin.
+    a: Take an intercity bus to Tongyeong Bus Terminal (frequent buses from Busan, roughly 1.5–2 hours) then a short taxi ride to Jungang Market, from which Dongpirang's stair-alleys begin.
   - q: What's the best time of day to visit?
-    a: >-
-      Early morning or after 4 p.m. on weekdays avoids the tour-group crowds;
-      sunset from the hilltop pavilion is especially popular.
+    a: Early morning or after 4 p.m. on weekdays avoids the tour-group crowds; sunset from the hilltop pavilion is especially popular.
   - q: What should I eat nearby?
-    a: >-
-      Try chungmu gimbap and fresh seafood at adjoining Jungang Market — it's
-      Tongyeong's best-known local dish and sold throughout the market stalls at
-      the base of the hill.
+    a: Try chungmu gimbap and fresh seafood at adjoining Jungang Market. It's Tongyeong's best-known local dish and sold throughout the market stalls at the base of the hill.
 aiGenerated: true
 draft: false
 country: South Korea

@@ -67,14 +67,7 @@ place:
 tags:
   - hoi an
   - trendy cafe
-quickAnswer: >-
-  Mê Hội An Rooftop Coffee & Kitchen sits at 166 Trần Phú in the heart of Hoi
-  An's Old Town, a short walk from the Japanese Covered Bridge, and is best
-  visited in the late afternoon (around 4:30–6pm) to snag a rooftop table before
-  sunset and the evening lantern glow. Come for the panoramic view over the
-  terracotta rooftops of the ancient town, not for a rushed meal — budget 1–1.5
-  hours and expect a queue or a wait for the top-floor tables during peak season
-  (Feb–Aug) and Hoi An's monthly full-moon Lantern Festival nights.
+quickAnswer: Mê Hội An Rooftop Coffee & Kitchen sits at 166 Trần Phú in the heart of Hoi An's Old Town, a short walk from the Japanese Covered Bridge, and is best visited in the late afternoon (around 4:30–6pm) to snag a rooftop table before sunset and the evening lantern glow. Come for the panoramic view over the terracotta rooftops of the ancient town, not for a rushed meal. Budget 1–1.5 hours and expect a queue or a wait for the top-floor tables during peak season (Feb–Aug) and Hoi An's monthly full-moon Lantern Festival nights.
 faq:
   - q: Where exactly is Mê Hội An Rooftop Coffee & Kitchen?
     a: >-

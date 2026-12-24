@@ -1,6 +1,6 @@
 ---
 title: 'Sabòr Cocina Y Tapas: Where to Eat in Singapore'
-description: 'Sabòr Cocina Y Tapas in Singapore, Singapore — a new/trending spot: what it is, where it is, and how to visit.'
+description: Sabòr Cocina Y Tapas is a Spanish tapas restaurant in the Chijmes courtyard in Singapore's Civic District, seating around 100 people between an indoor dining room and an alfresco terrace under the old chapel's arches.
 country: Singapore
 region: Singapore
 category: restaurant

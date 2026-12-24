@@ -1,9 +1,6 @@
 ---
 title: 'Philae Temple: Aswan Travel Guide (4.8★)'
-description: >-
-  Philae Temple in Aswan sits on Agilkia Island, south of the city near the Old
-  Aswan Dam, and you reach it by motorboat from the Shellal marina. 4.8★ (15,046
-  reviews) — what visitors say, hours, and tips.
+description: Philae Temple in Aswan sits on Agilkia Island, south of the city near the Old Aswan Dam, and you reach it by motorboat from the Shellal marina. 4.8★ (15,046 reviews). What visitors say, hours, and tips.
 country: Egypt
 region: Aswan
 category: attraction

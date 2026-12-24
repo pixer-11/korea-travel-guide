@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: abu-dhabi-middle-east-film-comic-con-mefcc-2026
-srcHash: 'b4a7beebf4e3'
+srcHash: '49f7b4247e6b'
 title: 中东电影漫画展（MEFCC）2026：日期、门票与场地（阿布扎比）
 description: 中东电影漫画展（MEFCC）2026原定于2026年9月11日至13日在阿布扎比国家展览中心（ADNEC Centre）举行，是这项大会的第14届。
 quickAnswer: 中东电影漫画展（MEFCC）2026原定于2026年9月11日至13日在阿布扎比国家展览中心（ADNEC Centre Abu Dhabi）举办，是这个流行文化展会的第14届。整个活动涵盖明星嘉宾座谈、角色扮演比赛、游戏专区以及分布在ADNEC各展馆内的画师摊位。门票通过MEFCC官方网站销售，分为单日票和周末通票两种档位。

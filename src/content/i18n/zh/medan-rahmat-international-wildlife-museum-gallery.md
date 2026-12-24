@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: medan-rahmat-international-wildlife-museum-gallery
-srcHash: 'b73b2f419dd4'
+srcHash: '858b8290e2d8'
 title: 棉兰拉赫马特国际野生动物博物馆暨美术馆旅行指南
 description: 拉赫马特国际野生动物博物馆暨美术馆位于新棉兰区（Medan Baru）Petisah Hulu的Jl. S. Parman，从棉兰市中心过去车程很短。评分4.6★（3,052条评价）。本文汇总游客评价、开放时间和实用贴士。
 quickAnswer: 拉赫马特国际野生动物博物馆暨美术馆（Rahmat International Wildlife Museum & Gallery）位于新棉兰区（Medan Baru）Petisah Hulu的Jl. S. Parman，从棉兰市中心打车过去不远。馆内收藏了大量动物标本，并以栖息地场景的形式陈列，另设咖啡馆和礼品店。目前开放时间为上午9点–下午5点。周末通常上午10点–下午1点人最多，建议上午9点至10点之间到。

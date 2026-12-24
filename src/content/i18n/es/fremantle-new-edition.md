@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: fremantle-new-edition
-srcHash: '3795d4c89f54'
+srcHash: '4a4ae4869737'
 title: 'New Edition: guía de viaje de Fremantle (4.8★)'
 description: 'En el número 41 de High St, en el West End de Fremantle, se encuentra la librería independiente New Edition, a pocos minutos a pie de la estación de tren y de la Round House. Valoración de 4.8★ (569 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En el número 41 de High St, en pleno West End de Fremantle, se encuentra New Edition, una librería independiente situada a pocos minutos a pie de la estación de tren de Fremantle y de la Round House. Actualmente abre todos los días de 9am–9pm, de modo que se puede visitar tanto de día como después de cenar. Conviene confirmar el horario antes de acudir a última hora y reservar entre 30 y 60 minutos para recorrerla con calma.

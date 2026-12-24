@@ -1,9 +1,6 @@
 ---
 title: 'Kaş: Kas Travel Guide (4.8★)'
-description: >-
-  Kaş is a whitewashed harbor town on Turkey's Turquoise Coast, built on a rocky
-  peninsula facing the Greek island of Meis (Kastellorizo). 4.8★ (211 reviews) —
-  what visitors say, hours, and tips.
+description: Kaş is a whitewashed harbor town on Turkey's Turquoise Coast, built on a rocky peninsula facing the Greek island of Meis (Kastellorizo). 4.8★ (211 reviews). What visitors say, hours, and tips.
 country: Turkey
 region: Kas
 category: attraction
@@ -49,27 +46,15 @@ quickAnswer: >-
   1–5pm, closed weekends) is actually open.
 faq:
   - q: How do you get to Kaş from Antalya?
-    a: >-
-      By car or intercity bus/dolmuş along the coastal highway, roughly 1.5
-      hours. There's no train or airport in Kaş itself — fly into Antalya first.
+    a: By car or intercity bus/dolmuş along the coastal highway, roughly 1.5 hours. There's no train or airport in Kaş itself — fly into Antalya first.
   - q: What are the opening hours for the municipal office on Atatürk Bulvarı?
-    a: >-
-      Weekdays 9:00 AM–12:30 PM and 1:00–5:00 PM. It's closed Saturday and
-      Sunday, so plan any official visit for a weekday.
+    a: Weekdays 9:00 AM–12:30 PM and 1:00–5:00 PM. It's closed Saturday and Sunday, so plan any official visit for a weekday.
   - q: Is Kaş good for beaches?
-    a: >-
-      There's no sandy beach in town — swimming is off smooth limestone
-      platforms at spots like Küçük Çakıl and Büyükçakıl, a short walk from the
-      harbor.
+    a: There's no sandy beach in town. Swimming is off smooth limestone platforms at spots like Küçük Çakıl and Büyükçakıl, a short walk from the harbor.
   - q: When is Kaş least crowded?
-    a: >-
-      Weekday mornings, and shoulder-season months like May, June, and
-      September, avoid both the midsummer heat and the peak day-tripper crowds.
+    a: Weekday mornings, and shoulder-season months like May, June, and September, avoid both the midsummer heat and the peak day-tripper crowds.
   - q: How long should I spend in Kaş?
-    a: >-
-      At least two nights. It's a slow, walkable town, and a single-night
-      stopover doesn't give you time for a Kekova boat trip or the quieter
-      evening pace.
+    a: At least two nights. It's a slow, walkable town, and a single-night stopover doesn't give you time for a Kekova boat trip or the quieter evening pace.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-10'

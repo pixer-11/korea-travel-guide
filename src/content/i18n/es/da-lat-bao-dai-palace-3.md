@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: da-lat-bao-dai-palace-3
-srcHash: '50276910c888'
+srcHash: '8ec9db7c7cc2'
 title: 'Palacio de Bao Dai III: guía de viaje de Da Lat (4.2★)'
 description: En lo alto de una colina cubierta de pinos, en el 1 de Triệu Việt Vương, se alza el Palacio de Bao Dai III, residencia de verano del último emperador de Vietnam, terminada en 1938 y situada a poca distancia al suroeste del lago Xuan Huong, en Da Lat. Con 4.2★ (9,726 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
 quickAnswer: Terminado en 1938, el Palacio de Bao Dai III fue la residencia de verano del último emperador de Vietnam. Se encuentra en una colina poblada de pinos, en el 1 de Triệu Việt Vương, a un breve trayecto al suroeste del lago Xuan Huong, en Da Lat. Para recorrer con calma las estancias de sus dos plantas y los jardines, calcule entre 60 y 90 minutos. Actualmente abre de 7:00am–5:30pm, y la visita más tranquila es a primera hora de la mañana, antes de que lleguen los autocares turísticos.

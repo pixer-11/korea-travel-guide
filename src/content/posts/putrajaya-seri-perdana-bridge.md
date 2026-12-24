@@ -1,6 +1,6 @@
 ---
 title: "Seri Perdana Bridge: Putrajaya Travel Guide (4.6★)"
-description: "Seri Perdana Bridge carries Lebuh Perdana Barat across Putrajaya Lake in Presint 1, Putrajaya's government core. 4.6★ (110 reviews) — what visitors say, hours, and tips."
+description: Seri Perdana Bridge carries Lebuh Perdana Barat across Putrajaya Lake in Presint 1, Putrajaya's government core. 4.6★ (110 reviews). What visitors say, hours, and tips.
 country: "Malaysia"
 region: "Putrajaya"
 category: "attraction"

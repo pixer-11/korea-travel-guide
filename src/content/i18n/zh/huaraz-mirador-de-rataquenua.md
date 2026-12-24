@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: huaraz-mirador-de-rataquenua
-srcHash: 'da450d5bc9fa'
+srcHash: 'a1ae3df880b1'
 title: 拉塔克努阿观景台（Mirador de Rataquenua）：瓦拉斯旅行指南（4.3★）
 description: 拉塔克努阿观景台位于瓦拉斯东南边缘的山顶上，以一座大十字架为标志。评分4.3★（980条评价），这里汇总了游客评价、开放时间和实用贴士。
 quickAnswer: 拉塔克努阿观景台（Mirador de Rataquenua）坐落在瓦拉斯东南边缘的山顶上，一座大十字架是它的标志。站在这里，整座城市尽收眼底，远处就是冰川覆盖的布兰卡山脉。不妨挑个晴朗的早晨徒步上山，顺便适应海拔，也可以打车沿公路上去。无论哪种方式，都要白天去，并且结伴同行。

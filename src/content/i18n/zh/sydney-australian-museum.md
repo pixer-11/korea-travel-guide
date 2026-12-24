@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: sydney-australian-museum
-srcHash: '415ae26a2c9e'
+srcHash: '988b3f86178f'
 title: 澳大利亚博物馆：悉尼旅行指南（4.6★）
 description: 澳大利亚博物馆位于悉尼市中心达令赫斯特（Darlinghurst）1 William St，紧邻海德公园东缘，每天上午10点至下午5点开放。4.6★（13,825条评价），为你汇总游客评价、开放时间与参观贴士。
 quickAnswer: 澳大利亚博物馆坐落在悉尼市中心达令赫斯特（Darlinghurst）的1 William St，就在海德公园东侧边上，每天上午10点至下午5点开放。工作日从上午10点到下午5点全天都比较清静；周末中午12点至下午4点人最多，最好避开。长廊展厅、恐龙和矿物几个展区看下来，建议预留两到三个小时。

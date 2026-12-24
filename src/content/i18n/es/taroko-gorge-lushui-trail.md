@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: taroko-gorge-lushui-trail
-srcHash: 'b84e21206734'
+srcHash: '5b6dbbb0d75c'
 title: 'Sendero Lushui: Guía de viaje por la Garganta de Taroko (4,4★)'
 description: 'El sendero Lushui es una breve caminata junto a un acantilado en la Garganta de Taroko, municipio de Xiulin, condado de Hualien, que recorre una antigua vía de patrulla policial de la era japonesa sobre el río Liwu. 4,4★ (1.482 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El sendero Lushui es una breve caminata junto a un acantilado en la Garganta de Taroko, municipio de Xiulin, condado de Hualien, que recorre una antigua vía de patrulla policial de la era japonesa sobre el río Liwu. Está abierto las 24 horas todos los días y la mayoría de la gente tarda entre 40 y 60 minutos de ida hasta el tramo Lushui-Wenshan, por lo que es fácil añadirlo a una excursión de un día a Taroko. Conviene ir temprano por la mañana o a última hora de la tarde para evitar los grupos de autobuses turísticos, sin necesidad de consultar datos específicos de afluencia.

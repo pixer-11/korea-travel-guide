@@ -1,6 +1,6 @@
 ---
 title: "ChocoMuseo: Ollantaytambo Travel Guide (4.2★)"
-description: "ChocoMuseo Ollantaytambo is a chocolate shop in Ollantaytambo, the Sacred Valley town where most Machu Picchu trains begin. 4.2★ (125 reviews) — what visitors say, hours, and tips."
+description: ChocoMuseo Ollantaytambo is a chocolate shop in Ollantaytambo, the Sacred Valley town where most Machu Picchu trains begin. 4.2★ (125 reviews). What visitors say, hours, and tips.
 country: "Peru"
 region: "Ollantaytambo"
 category: "trendy"

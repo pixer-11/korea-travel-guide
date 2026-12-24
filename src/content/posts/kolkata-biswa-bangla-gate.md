@@ -1,10 +1,6 @@
 ---
 title: 'Biswa Bangla Gate: Kolkata Travel Guide (4.5★)'
-description: >-
-  Biswa Bangla Gate is Newtown's giant illuminated arch-tower in Action Area 1D,
-  best known as a photo landmark with an elevated viewing deck and a rooftop
-  restaurant serving Bengali, Chinese and Italian food. 4.5★ (40,386 reviews) —
-  what visitors say, hours, and tips.
+description: Biswa Bangla Gate is Newtown's giant illuminated arch-tower in Action Area 1D, best known as a photo landmark with an elevated viewing deck and a rooftop restaurant serving Bengali, Chinese and Italian food. 4.5★ (40,386 reviews). What visitors say, hours, and tips.
 country: India
 region: Kolkata
 category: attraction
@@ -57,27 +53,15 @@ quickAnswer: >-
   dinner and the structure lights up against the dusk sky.
 faq:
   - q: What are the opening hours of Biswa Bangla Gate?
-    a: >-
-      It's open Tuesday to Sunday, 12:00–4:00 PM and 7:00–10:00 PM, and closed
-      all day Monday.
+    a: It's open Tuesday to Sunday, 12:00–4:00 PM and 7:00–10:00 PM, and closed all day Monday.
   - q: How do I get to Biswa Bangla Gate from central Kolkata?
-    a: >-
-      It's in Newtown, Action Area 1D, about 30–40 minutes by car or app-cab
-      from Salt Lake or Park Street. Check the latest metro extension for the
-      nearest station before you travel.
+    a: It's in Newtown, Action Area 1D, about 30–40 minutes by car or app-cab from Salt Lake or Park Street. Check the latest metro extension for the nearest station before you travel.
   - q: What's the best time to visit to avoid crowds?
-    a: >-
-      Weekday afternoons (12–4pm) come before the evening crowd the lit-up gate
-      draws. If you want the lit-up night look with fewer crowds, arrive right
-      at the 7pm reopening on a weekday rather than the weekend.
+    a: Weekday afternoons (12–4pm) come before the evening crowd the lit-up gate draws. If you want the lit-up night look with fewer crowds, arrive right at the 7pm reopening on a weekday rather than the weekend.
   - q: Is it worth eating at the restaurant inside?
-    a: >-
-      The food (Bengali, Chinese and Italian) is decent but the real draw is the
-      setting and view — book ahead on weekends since walk-in waits can be long.
+    a: The food (Bengali, Chinese and Italian) is decent but the real draw is the setting and view. Book ahead on weekends since walk-in waits can be long.
   - q: What else can I combine with a visit?
-    a: >-
-      Eco Park (Prakriti Tirtha) is nearby and pairs well as an afternoon stop
-      before heading to the gate for its evening light display.
+    a: Eco Park (Prakriti Tirtha) is nearby and pairs well as an afternoon stop before heading to the gate for its evening light display.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-11'

@@ -55,31 +55,15 @@ quickAnswer: >-
   protected-park schedule.
 faq:
   - q: Can you stay overnight on Phi Phi Lee?
-    a: >-
-      No — there's no accommodation on the island. All visits are day trips or
-      sunset tours from Phi Phi Don, Phuket, or Krabi, and you head back before
-      dark.
+    a: No, there's no accommodation on the island. All visits are day trips or sunset tours from Phi Phi Don, Phuket, or Krabi, and you head back before dark.
   - q: How do you get from Phi Phi Don to Phi Phi Lee?
-    a: >-
-      Charter a longtail boat from Tonsai Pier (about 20-30 minutes) or join a
-      half-day speedboat tour. Phuket and Krabi also run direct day trips that
-      bypass Phi Phi Don.
+    a: Charter a longtail boat from Tonsai Pier (about 20-30 minutes) or join a half-day speedboat tour. Phuket and Krabi also run direct day trips that bypass Phi Phi Don.
   - q: Is Maya Bay still open to visitors?
-    a: >-
-      Yes, but under restricted hours and rules set by the national park —
-      swimming and boat mooring right off the beach are banned, and access is
-      via a rear pontoon. Confirm current hours before booking, as they've
-      changed periodically.
+    a: Yes, but under restricted hours and rules set by the national park — swimming and boat mooring right off the beach are banned, and access is via a rear pontoon. Confirm current hours before booking, as they've changed periodically.
   - q: What's the best time of day to avoid the crowds?
-    a: >-
-      Aim for early morning departures around 7-8am from Phi Phi Don, or ask
-      about sunset trips to Pileh Lagoon. Try to avoid the 11am-2pm stretch when
-      Phuket and Krabi boats arrive en masse.
+    a: Aim for early morning departures around 7-8am from Phi Phi Don, or ask about sunset trips to Pileh Lagoon. Try to avoid the 11am-2pm stretch when Phuket and Krabi boats arrive en masse.
   - q: What should I bring for a Phi Phi Lee trip?
-    a: >-
-      Reef-safe sunscreen, water shoes for coral-rubble shorelines, cash in Thai
-      baht for longtail charters, and a dry bag if you're snorkeling at Pileh
-      Lagoon or Loh Samah Bay.
+    a: Reef-safe sunscreen, water shoes for coral-rubble shorelines, cash in Thai baht for longtail charters, and a dry bag if you're snorkeling at Pileh Lagoon or Loh Samah Bay.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-11'

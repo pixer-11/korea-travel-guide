@@ -1,6 +1,6 @@
 ---
 title: "Nature Museum: Burabay Travel Guide (4.4★)"
-description: "The Nature Museum in Burabay village, on the shore of Lake Burabay in Akmola Region, is the national park's museum of local wildlife and landscape, and it works best as a one-hour stop before you head out to the lakes. 4.4★ (2,892 reviews) — what visitors say, hours, and tips."
+description: The Nature Museum in Burabay village, on the shore of Lake Burabay in Akmola Region, is the national park's museum of local wildlife and landscape, and it works best as a one-hour stop before you head out to the lakes. 4.4★ (2,892 reviews). What visitors say, hours, and tips.
 country: "Kazakhstan"
 region: "Burabay"
 category: "attraction"

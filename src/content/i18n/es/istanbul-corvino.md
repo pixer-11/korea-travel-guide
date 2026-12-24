@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: istanbul-corvino
-srcHash: '25f12ad1c53c'
+srcHash: '45666e6c8ce3'
 title: 'Corvino: dónde comer en Estambul'
-description: 'Corvino, en Estambul (Turquía), es uno de los locales del momento: qué es, dónde se encuentra y cómo planear la visita.'
+description: Corvino es un restaurante italiano de reciente apertura en Suadiye, en el lado asiático de Estambul, construido en torno a una panadería propia que cada día elabora su pan, su tiramisú y sus cannoli.
 quickAnswer: Corvino es un restaurante italiano de reciente apertura en Suadiye, en el lado asiático de Estambul, construido en torno a una panadería propia que cada día elabora su pan, su tiramisú y sus cannoli. Conviene plantearlo como una cena o un brunch de fin de semana antes que como un almuerzo rápido, ya que la cocina se apoya en clásicos de cocción lenta junto con platos de autor. Conviene confirmar el horario vigente y reservar con antelación, pues el local todavía está encontrando su ritmo tras la apertura.
 faq:
   - q: ¿Dónde está exactamente Corvino?

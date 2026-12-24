@@ -1,6 +1,6 @@
 ---
 title: "Otari-Wilton's Bush: Wellington Travel Guide (4.8★)"
-description: "Otari-Wilton's Bush is a native-forest botanic garden at 150 Wilton Road in the Wilton suburb of Wellington. 4.8★ (1,468 reviews) — what visitors say, hours, and tips."
+description: Otari-Wilton's Bush is a native-forest botanic garden at 150 Wilton Road in the Wilton suburb of Wellington. 4.8★ (1,468 reviews). What visitors say, hours, and tips.
 country: "New Zealand"
 region: "Wellington"
 category: "hidden-gem"

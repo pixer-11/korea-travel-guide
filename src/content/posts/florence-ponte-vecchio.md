@@ -1,9 +1,6 @@
 ---
 title: 'Ponte Vecchio: Florence Travel Guide (4.7★)'
-description: >-
-  Ponte Vecchio is Florence's oldest bridge over the Arno, a medieval stone
-  crossing lined with jewellers' shops that links the Uffizi side of the city to
-  the Oltrarno. 4.7★ (154,425 reviews) — what visitors say, hours, and tips.
+description: Ponte Vecchio is Florence's oldest bridge over the Arno, a medieval stone crossing lined with jewellers' shops that links the Uffizi side of the city to the Oltrarno. 4.7★ (154,425 reviews). What visitors say, hours, and tips.
 country: Italy
 region: Florence
 category: hidden-gem

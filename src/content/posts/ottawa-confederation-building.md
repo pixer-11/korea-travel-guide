@@ -1,6 +1,6 @@
 ---
 title: "Confederation Building: Ottawa Travel Guide (4.7★)"
-description: "The Confederation Building stands at 229 Wellington Street in downtown Ottawa, at the western edge of the Parliamentary Precinct. 4.7★ (356 reviews) — what visitors say, hours, and tips."
+description: The Confederation Building stands at 229 Wellington Street in downtown Ottawa, at the western edge of the Parliamentary Precinct. 4.7★ (356 reviews). What visitors say, hours, and tips.
 country: "Canada"
 region: "Ottawa"
 category: "attraction"

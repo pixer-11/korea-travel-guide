@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: munich-alter-hof
-srcHash: 'f43a3a2bb832'
+srcHash: '79dc3454115f'
 title: 'Alter Hof: guía de viaje de Múnich (4.4★)'
 description: En pleno casco antiguo de Múnich, a pocos minutos a pie al norte de Marienplatz, se esconde el Alter Hof, la antigua residencia imperial medieval del emperador Luis IV. Con una valoración de 4.4★ (1,020 reseñas), aquí encontrará lo que opinan los visitantes, los horarios y consejos prácticos.
 quickAnswer: En pleno casco antiguo (Altstadt) de Múnich, a pocos minutos a pie al norte de Marienplatz, se esconde el Alter Hof, la antigua residencia imperial medieval del emperador Luis IV. Sus cinco alas rodean un patio tranquilo. La bodega abovedada abre actualmente de lunes a sábado, 10am–6pm, y cierra los domingos. Calcule entre 30–45 minutos para la visita y aprovéchela para conocer también la Hofbräuhaus y la Alte Münze, que quedan a la vuelta de la esquina.

@@ -1,6 +1,6 @@
 ---
 title: "Matsuyama General Park: Travel Guide (4.2★)"
-description: Matsuyama General Park is a large hillside park in the Asahigaoka district of western Matsuyama, Ehime. 4.2★ (1,121 reviews) — what visitors say, hours, and tips.
+description: Matsuyama General Park is a large hillside park in the Asahigaoka district of western Matsuyama, Ehime. 4.2★ (1,121 reviews). What visitors say, hours, and tips.
 country: Japan
 region: Matsuyama
 category: attraction

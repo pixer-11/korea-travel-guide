@@ -1,9 +1,6 @@
 ---
 title: 'Bamboo Train: Battambang Travel Guide (4.0★)'
-description: >-
-  The Bamboo Train (norry) runs daily 7:30am–5:30pm on a stretch of old rail
-  line just outside Battambang. 4.0★ (1,059 reviews) — what visitors say, hours,
-  and tips.
+description: The Bamboo Train (norry) runs daily 7:30am–5:30pm on a stretch of old rail line just outside Battambang. 4.0★ (1,059 reviews). What visitors say, hours, and tips.
 country: Cambodia
 region: Battambang
 category: attraction
@@ -56,26 +53,15 @@ quickAnswer: >-
   crowd magnet.
 faq:
   - q: What are the opening hours for the Bamboo Train?
-    a: >-
-      It runs daily from 7:30am to 5:30pm, with no weekly closing day. Morning
-      visits are best to avoid the midday heat on the open-air platform.
+    a: It runs daily from 7:30am to 5:30pm, with no weekly closing day. Morning visits are best to avoid the midday heat on the open-air platform.
   - q: How do I get to the Bamboo Train from Battambang town?
-    a: >-
-      It's a few kilometers outside the center, typically reached by tuk-tuk,
-      rented motorbike, or as part of a half-day tour that also stops at Phnom
-      Sampov.
+    a: It's a few kilometers outside the center, typically reached by tuk-tuk, rented motorbike, or as part of a half-day tour that also stops at Phnom Sampov.
   - q: How long does the ride take?
-    a: >-
-      Plan on roughly an hour to 90 minutes total, including the ride out, a
-      short stop at the souvenir stalls at the far end, and the ride back.
+    a: Plan on roughly an hour to 90 minutes total, including the ride out, a short stop at the souvenir stalls at the far end, and the ride back.
   - q: Do I need to book in advance?
-    a: >-
-      No booking is needed. You pay cash on arrival and depart when your cart is
-      ready — it's a walk-up, pay-per-person system.
+    a: No booking is needed. You pay cash on arrival and depart when your cart is ready. It's a walk-up, pay-per-person system.
   - q: Is it worth combining with anything else nearby?
-    a: >-
-      Yes — most visitors pair it with Phnom Sampov, home to a bat cave and the
-      killing caves, since both are along the same road out of town.
+    a: Yes, most visitors pair it with Phnom Sampov, home to a bat cave and the killing caves, since both are along the same road out of town.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-27'

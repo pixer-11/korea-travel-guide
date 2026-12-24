@@ -1,6 +1,6 @@
 ---
 title: "Kowloon Park: Tsim Sha Tsui Travel Guide (4.4★)"
-description: "Kowloon Park in Tsim Sha Tsui is the green break behind Nathan Road, a short walk from Tsim Sha Tsui MTR Exit A1, open daily from 5am to midnight. 4.4★ (1,822 reviews) — what visitors say, hours, and tips."
+description: Kowloon Park in Tsim Sha Tsui is the green break behind Nathan Road, a short walk from Tsim Sha Tsui MTR Exit A1, open daily from 5am to midnight. 4.4★ (1,822 reviews). What visitors say, hours, and tips.
 country: "Hong Kong"
 region: "Tsim Sha Tsui"
 category: "attraction"

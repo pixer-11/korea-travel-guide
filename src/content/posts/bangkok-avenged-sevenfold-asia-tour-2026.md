@@ -30,9 +30,9 @@ faq:
   - q: How do I get to Thunder Dome from central Bangkok?
     a: Taxi or ride-hailing apps like Grab are easiest, taking roughly 30-45 minutes depending on traffic. The venue is inside the Muang Thong Thani complex in Nonthaburi.
   - q: Is this Avenged Sevenfold's first time back in Thailand in a while?
-    a: Yes — the two Bangkok nights were billed as the band's first Thai shows in eleven years, an eleven-year gap since their last appearance in the country.
+    a: Yes, the two Bangkok nights were billed as the band's first Thai shows in eleven years, an eleven-year gap since their last appearance in the country.
   - q: What should I bring to the show?
-    a: A valid ID, some cash for food and merch stalls, and earplugs if you're sensitive to loud volume — metal shows at Thunder Dome are loud.
+    a: A valid ID, some cash for food and merch stalls, and earplugs if you're sensitive to loud volume. Metal shows at Thunder Dome are loud.
 aiGenerated: true
 draft: false
 heroImage:
@@ -58,7 +58,7 @@ Thunder Dome sits inside the Muang Thong Thani complex in Nonthaburi, just north
 
 Getting there from central Bangkok generally means a taxi, a ride-hailing app, or a shuttle bus service when one is arranged for a show. Traffic around Muang Thong Thani gets heavy on event nights.
 
-- Central Bangkok neighbourhoods — Sukhumvit, Silom, Ari — sit close to transit and nightlife
+- Central Bangkok neighbourhoods: Sukhumvit, Silom, Ari. Sit close to transit and nightlife
 - Travel time from the city centre to Nonthaburi is 30-45 minutes, more in heavy traffic
 - Ride-hailing apps like Grab are the simplest way to reach the venue if you're not driving
 

@@ -1,6 +1,6 @@
 ---
 title: "Mausoleum of Khoja Ahmed Yasawi: Turkistan Travel Guide"
-description: "The Mausoleum of Khoja Ahmed Yasawi in Turkistan, Kazakhstan, is an unfinished 14th-century Timurid shrine to a 12th-century Sufi poet, and Central Asia's most important pilgrimage site. 4.8★ (11,713 reviews) — what visitors say, hours, and tips."
+description: The Mausoleum of Khoja Ahmed Yasawi in Turkistan, Kazakhstan, is an unfinished 14th-century Timurid shrine to a 12th-century Sufi poet, and Central Asia's most important pilgrimage site. 4.8★ (11,713 reviews). What visitors say, hours, and tips.
 country: "Kazakhstan"
 region: "Turkistan"
 category: "attraction"

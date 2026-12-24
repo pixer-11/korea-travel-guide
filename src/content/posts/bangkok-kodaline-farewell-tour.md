@@ -30,7 +30,7 @@ faq:
   - q: Is this really Kodaline's last tour?
     a: It was billed as the band's official farewell tour, closing out over a decade of hits, with a career-spanning setlist across both Bangkok nights.
   - q: Where should I stay for two nights of shows?
-    a: Sukhumvit — Phrom Phong or Thong Lo — sits a few BTS stops from the venue and puts you near plenty of restaurants for the days between shows.
+    a: Sukhumvit (Phrom Phong or Thong Lo) sits a few BTS stops from the venue and puts you near plenty of restaurants for the days between shows.
 aiGenerated: true
 draft: false
 eventRecurring: false

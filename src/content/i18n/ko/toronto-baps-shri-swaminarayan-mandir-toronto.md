@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: toronto-baps-shri-swaminarayan-mandir-toronto
-srcHash: '0eb49c6453ac'
+srcHash: '03f2d121fa4c'
 title: 'BAPS 슈리 스와미나라얀 만디르: 토론토 여행 가이드 (4.8★)'
 description: 토론토 북서쪽 끝 에토비코크(Etobicoke)의 427번 고속도로 옆, 61 Claireville Dr에 자리한 BAPS 슈리 스와미나라얀 만디르입니다. 현재 구글에 표시된 운영 시간은 오전 9시~오후 7시입니다. 평점 4.8★(리뷰 8,740개)를 받은 이곳의 방문객 후기와 운영 시간, 방문 팁을 정리했습니다.
 quickAnswer: BAPS 슈리 스와미나라얀 만디르는 토론토 북서쪽 끝 에토비코크(Etobicoke)의 427번 고속도로 옆, 61 Claireville Dr에 있습니다. 현재 구글에 표시된 운영 시간은 오전 9시~오후 7시입니다. 가장 붐비는 때는 대개 주말 오후 2시부터 7시까지이므로 평일이나 주말 오전에 방문하시는 편이 좋습니다. 어깨와 무릎은 가려야 하며, 신발을 벗어야 한다는 점도 알아 두십시오.

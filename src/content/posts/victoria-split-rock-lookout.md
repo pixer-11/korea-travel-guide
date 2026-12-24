@@ -1,6 +1,6 @@
 ---
 title: "Split Rock Lookout: Victoria Travel Guide (4.7★)"
-description: "Split Rock Lookout is a rocky viewpoint in the Cowichan Valley, north of Victoria. 4.7★ (565 reviews) — what visitors say, hours, and tips."
+description: Split Rock Lookout is a rocky viewpoint in the Cowichan Valley, north of Victoria. 4.7★ (565 reviews). What visitors say, hours, and tips.
 country: "Canada"
 region: "Victoria"
 category: "attraction"

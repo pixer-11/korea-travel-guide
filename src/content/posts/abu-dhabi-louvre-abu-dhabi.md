@@ -1,9 +1,6 @@
 ---
 title: 'Louvre: Abu Dhabi Travel Guide (4.7★)'
-description: >-
-  Louvre Abu Dhabi, on Saadiyat Island, is worth a full half-day: 2-3 hours for
-  the galleries plus time to walk the dome and waterfront. 4.7★ (40,583 reviews)
-  — what visitors say, hours, and tips.
+description: 'Louvre Abu Dhabi, on Saadiyat Island, is worth a full half-day: 2-3 hours for the galleries plus time to walk the dome and waterfront. 4.7★ (40,583 reviews). What visitors say, hours, and tips.'
 country: United Arab Emirates
 region: Abu Dhabi
 category: attraction
@@ -79,30 +76,15 @@ quickAnswer: >-
   aim for the stretch after 7pm, before the 8:30pm close.
 faq:
   - q: How much time should I budget for Louvre Abu Dhabi?
-    a: >-
-      Plan on two to three hours minimum for the permanent galleries, and closer
-      to half a day if you also want to see a special exhibition, walk the
-      waterfront promenade, or grab a meal on-site.
+    a: Plan on two to three hours minimum for the permanent galleries, and closer to half a day if you also want to see a special exhibition, walk the waterfront promenade, or grab a meal on-site.
   - q: What's the quietest time to visit?
-    a: >-
-      On weekends, the forecast flags no standout quiet hour based on typical
-      foot traffic. Weekend crowds build steadily and stay heavy from opening
-      until around 7pm, so arriving after 7pm, before the 8:30pm close, is your
-      best bet.
+    a: On weekends, the forecast flags no standout quiet hour based on typical foot traffic. Weekend crowds build steadily and stay heavy from opening until around 7pm, so arriving after 7pm, before the 8:30pm close, is your best bet.
   - q: Is Louvre Abu Dhabi closed any days?
-    a: >-
-      Yes, it's closed all day Monday. It's open 10am–6:30pm Tuesday through
-      Thursday, and 10am–8:30pm Friday through Sunday.
+    a: Yes, it's closed all day Monday. It's open 10am–6:30pm Tuesday through Thursday, and 10am–8:30pm Friday through Sunday.
   - q: How do I get to Saadiyat Island without a car?
-    a: >-
-      There's no direct metro to Saadiyat Island, so most visitors take a taxi,
-      rideshare, or an organized shuttle. It's about 20-30 minutes from central
-      Abu Dhabi.
+    a: There's no direct metro to Saadiyat Island, so most visitors take a taxi, rideshare, or an organized shuttle. It's about 20-30 minutes from central Abu Dhabi.
   - q: Should I book tickets in advance?
-    a: >-
-      Yes — booking a timed-entry ticket online ahead of your visit is standard
-      practice and lets you skip the walk-up ticket line, which can be long on
-      weekends.
+    a: Yes, booking a timed-entry ticket online ahead of your visit is standard practice and lets you skip the walk-up ticket line, which can be long on weekends.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-24'

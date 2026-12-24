@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bugis-bugis-street
-srcHash: '07f4d65da821'
+srcHash: '314e3f9f5f28'
 title: 'Bugis Street: Guía de viaje (4,4★)'
 description: 'Bugis Street es el mercado callejero más grande de Singapur: cientos de puestos que venden ropa, fundas de celular, souvenirs y comida callejera, todo concentrado en unos pocos pasillos techados junto a Victoria Street. 4,4★ (22.034 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: 'Bugis Street es el mercado callejero más grande de Singapur: cientos de puestos que venden ropa, fundas de celular, souvenirs y comida callejera, todo concentrado en unos pocos pasillos techados junto a Victoria Street. Abre todos los días de 10am a 10pm; ve justo a la apertura en día de semana (10am–12pm) para ver el lugar sin aglomeraciones. La estación de MRT más cercana es Bugis (EW12/DT14), Salida C.'

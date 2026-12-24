@@ -1,9 +1,6 @@
 ---
 title: 'Boulangerie Du Palais: Lyon Travel Guide (4.3★)'
-description: >-
-  Boulangerie Du Palais is a budget-friendly, all-day bakery in Lyon's Vieux
-  Lyon district, on Rue du Palais de Justice, open daily 7am–7pm. 4.3★ (1,746
-  reviews) — what visitors say, hours, and tips.
+description: Boulangerie Du Palais is a budget-friendly, all-day bakery in Lyon's Vieux Lyon district, on Rue du Palais de Justice, open daily 7am–7pm. 4.3★ (1,746 reviews). What visitors say, hours, and tips.
 country: France
 region: Lyon
 category: trendy
@@ -55,35 +52,18 @@ place:
 tags:
   - lyon
   - bakery
-quickAnswer: >-
-  Boulangerie Du Palais is a budget-friendly, all-day bakery in Lyon's Vieux
-  Lyon district, on Rue du Palais de Justice, open daily 7am–7pm. Go right at
-  opening (7–8am) on a weekday for the quietest visit, or after 5pm on weekends
-  — avoid the 10am–4pm weekend rush when queues stack up. Expect pastries,
-  tarts, loaves, pizza slices and sandwiches, all easy to grab and eat
-  riverside.
+quickAnswer: Boulangerie Du Palais is a budget-friendly, all-day bakery in Lyon's Vieux Lyon district, on Rue du Palais de Justice, open daily 7am–7pm. Go right at opening (7–8am) on a weekday for the quietest visit, or after 5pm on weekends. Avoid the 10am–4pm weekend rush when queues stack up. Expect pastries, tarts, loaves, pizza slices and sandwiches, all easy to grab and eat riverside.
 faq:
   - q: What are the opening hours?
-    a: >-
-      Boulangerie Du Palais is open every day of the week, 7:00 AM to 7:00 PM,
-      with no weekly closing day.
+    a: Boulangerie Du Palais is open every day of the week, 7:00 AM to 7:00 PM, with no weekly closing day.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekdays between 7am and 8am are calmest. On weekends, aim for 5pm–7pm;
-      avoid 10am–4pm on Saturday and Sunday when it's busiest.
+    a: Weekdays between 7am and 8am are calmest. On weekends, aim for 5pm–7pm; avoid 10am–4pm on Saturday and Sunday when it's busiest.
   - q: How do I get there by metro?
-    a: >-
-      Take Line D to Vieux Lyon station; the bakery is a short walk from the
-      exit at 8 Rue du Palais de Justice.
-  - q: 'Is it good for a quick lunch, not just pastries?'
-    a: >-
-      Yes — alongside croissants and tarts, it sells pizza slices, sandwiches
-      and loaves, making it a practical lunch stop, not just a dessert shop.
+    a: Take Line D to Vieux Lyon station; the bakery is a short walk from the exit at 8 Rue du Palais de Justice.
+  - q: Is it good for a quick lunch, not just pastries?
+    a: Yes, alongside croissants and tarts, it sells pizza slices, sandwiches and loaves, making it a practical lunch stop, not just a dessert shop.
   - q: What's nearby if I want to make a morning of it?
-    a: >-
-      Cathédrale Saint-Jean is a five-minute walk, and the Basilica of
-      Notre-Dame de Fourvière is reachable via the funicular from Vieux Lyon
-      station.
+    a: Cathédrale Saint-Jean is a five-minute walk, and the Basilica of Notre-Dame de Fourvière is reachable via the funicular from Vieux Lyon station.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-14'

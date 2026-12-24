@@ -1,9 +1,6 @@
 ---
 title: 'ByWard Market: Ottawa Travel Guide (4.4★)'
-description: >-
-  ByWard Market is Ottawa's oldest public market, trading since 1826 in
-  Lowertown a short walk from Rideau Station on the O-Train Line 1. 4.4★ (8,653
-  reviews) — what visitors say, hours, and tips.
+description: ByWard Market is Ottawa's oldest public market, trading since 1826 in Lowertown a short walk from Rideau Station on the O-Train Line 1. 4.4★ (8,653 reviews). What visitors say, hours, and tips.
 country: Canada
 region: Ottawa
 category: hidden-gem

@@ -1,9 +1,6 @@
 ---
 title: 'Mosteiro de San Martiño Pinario: Santiago de Compostela Travel Guide'
-description: >-
-  Mosteiro de San Martiño Pinario sits just steps from Santiago de Compostela's
-  Cathedral, on Plaza de San Martiño, yet most pilgrims walk straight past it.
-  4.6★ (988 reviews) — what visitors say, hours, and tips.
+description: Mosteiro de San Martiño Pinario sits just steps from Santiago de Compostela's Cathedral, on Plaza de San Martiño, yet most pilgrims walk straight past it. 4.6★ (988 reviews). What visitors say, hours, and tips.
 country: Spain
 region: Santiago de Compostela
 category: attraction

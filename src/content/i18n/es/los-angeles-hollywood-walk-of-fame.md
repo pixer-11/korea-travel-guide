@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: los-angeles-hollywood-walk-of-fame
-srcHash: '57d6101c01ff'
+srcHash: '0fa4905b652b'
 title: 'Paseo de la Fama de Hollywood: Guía de viaje de Los Ángeles'
-description: Camina por Hollywood Boulevard entre La Brea y Vine (con una desviación por Vine hasta Sunset) a cualquier hora — está abierto las 24 horas — pero ve entre las 7 y las 10 de la mañana entre semana o de 7 a 9 de la mañana los fines de semana para ver las estrellas de terrazo sin abrirte paso entre la multitud.
-quickAnswer: Camina por Hollywood Boulevard entre La Brea y Vine (con una desviación por Vine hasta Sunset) a cualquier hora — está abierto las 24 horas — pero ve entre las 7 y las 10 de la mañana entre semana o de 7 a 9 de la mañana los fines de semana para ver las estrellas de terrazo sin abrirte paso entre la multitud. Calcula unos 45–90 minutos, ponte zapatos que no te importe rozar contra el concreto, y combínalo con el atrio del TCL Chinese Theatre y el Dolby Theatre, justo al lado.
+description: Camina por Hollywood Boulevard entre La Brea y Vine (con una desviación por Vine hasta Sunset) a cualquier hora (está abierto las 24 horas), pero ve entre las 7 y las 10 de la mañana entre semana o de 7 a 9 de la mañana los fines de semana para ver las estrellas de terrazo sin abrirte paso entre la multitud.
+quickAnswer: Camina por Hollywood Boulevard entre La Brea y Vine (con una desviación por Vine hasta Sunset) a cualquier hora (está abierto las 24 horas), pero ve entre las 7 y las 10 de la mañana entre semana o de 7 a 9 de la mañana los fines de semana para ver las estrellas de terrazo sin abrirte paso entre la multitud. Calcula unos 45–90 minutos, ponte zapatos que no te importe rozar contra el concreto, y combínalo con el atrio del TCL Chinese Theatre y el Dolby Theatre, justo al lado.
 faq:
   - q: ¿Cuánto tiempo se tarda en recorrer el Paseo de la Fama de Hollywood?
     a: La mayoría de los visitantes dedica entre 45 y 90 minutos a caminar el tramo principal entre Gower Street y La Brea Avenue, además del tiempo en el atrio del TCL Chinese Theatre.
@@ -34,7 +34,7 @@ El Paseo recorre Hollywood Boulevard aproximadamente desde Gower Street hasta La
 
 ## Qué ver
 
-Organiza tu recorrido en torno al TCL Chinese Theatre, con su atrio de huellas de manos y pies en cemento dejadas por décadas de estrellas — es, sin duda, la mejor parada para fotos del bulevar. A una o dos cuadras, el Dolby Theatre (sede de los Premios de la Academia) y el El Capitan Theatre completan el clásico conjunto de palacios de cine.
+Organiza tu recorrido en torno al TCL Chinese Theatre, con su atrio de huellas de manos y pies en cemento dejadas por décadas de estrellas. Es, sin duda, la mejor parada para fotos del bulevar. A una o dos cuadras, el Dolby Theatre (sede de los Premios de la Academia) y el El Capitan Theatre completan el clásico conjunto de palacios de cine.
 
 Busca las estrellas que atraen las mayores multitudes de cámaras de celular: Michael Jackson, Marilyn Monroe cerca del Hotel Roosevelt, y la intersección de Hollywood & Vine, históricamente el corazón simbólico del distrito. El Hollywood Wax Museum y Madame Tussauds se encuentran en el mismo tramo, por si buscas un descanso con aire acondicionado.
 

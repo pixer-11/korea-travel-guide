@@ -1,9 +1,6 @@
 ---
 title: 'Istanbul Archaeological Museums: Travel Guide (4.6★)'
-description: >-
-  The Istanbul Archaeological Museums sit in Cankurtaran, tucked into the outer
-  gardens of Topkapı Palace in Fatih, and are open daily from 9am to 9pm. 4.6★
-  (22,131 reviews) — what visitors say, hours, and tips.
+description: The Istanbul Archaeological Museums sit in Cankurtaran, tucked into the outer gardens of Topkapı Palace in Fatih, and are open daily from 9am to 9pm. 4.6★ (22,131 reviews). What visitors say, hours, and tips.
 country: Turkey
 region: Istanbul
 category: attraction

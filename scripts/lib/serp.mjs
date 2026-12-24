@@ -67,5 +67,5 @@ export function withRatingSignal(desc, place) {
   // "…district (8 Pl. 4.7★ (2,109 reviews) — …" reached production. The clip
   // above no longer produces one, but a description can also arrive from an
   // older post, and the badge must not make an existing fault unreadable.
-  return `${closeDanglingBracket(desc)} ${badge} — what visitors say, hours, and tips.`;
+  return `${closeDanglingBracket(desc)} ${badge}. What visitors say, hours, and tips.`;
 }

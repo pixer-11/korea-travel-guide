@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: seoul-stray-kids-concert
-srcHash: '6adff06240e8'
+srcHash: 'e5a849c19591'
 title: 'Concierto de Stray Kids en Seúl: lo esencial'
 description: Stray Kids tenían anunciados dos conciertos en el KSPO Dome, dentro del Parque Olímpico de Seúl, el 1–2 de agosto de 2026, como parte de su gira de verano.
 quickAnswer: Las fechas anunciadas para los conciertos de Stray Kids en el KSPO Dome, situado en el Parque Olímpico de Seúl, eran el 1–2 de agosto de 2026, dentro de su gira de verano. No se comunicaron oficialmente ni la venta de entradas ni los horarios exactos, como tampoco el cartel o posibles teloneros. Las fechas de Seúl se difundieron a través de los canales oficiales de Stray Kids y de JYP Entertainment.

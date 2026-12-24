@@ -1,9 +1,9 @@
 ---
 lang: zh
 slug: paris-cherry-paris
-srcHash: 'ada0c5d683f0'
+srcHash: '06111b0f4e2c'
 title: Cherry：巴黎旅行指南
-description: Cherry Paris 位于法国巴黎，是当下最受关注的新晋餐厅之一——本文带你了解它是什么、位于何处，以及如何前往用餐。
+description: Cherry Paris 是一家意式美式风格的特拉托利亚餐厅，如今是巴黎城中最难订到位的餐厅之一。
 quickAnswer: Cherry Paris 是一家意式美式风格的特拉托利亚餐厅，如今是巴黎城中最难订到位的餐厅之一。它以锃亮的红色卡座、复古霓虹灯招牌著称，散发出一种曼哈顿式特拉托利亚的气息，这在巴黎的餐厅版图上颇为少见。来这里可以品尝新鲜手工面、奶油布拉塔芝士，以及纽约风味鸡尾酒，由于目前人气正旺，建议提前订位。前往之前请务必直接确认最新的营业时间和订位政策，因为随着热度上升，这两项都可能随时调整。
 faq:
   - q: 去 Cherry Paris 需要提前订位吗？

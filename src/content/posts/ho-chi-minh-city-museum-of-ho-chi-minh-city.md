@@ -1,9 +1,6 @@
 ---
 title: 'Museum of Ho Chi Minh City: Travel Guide (4.2★)'
-description: >-
-  The Museum of Ho Chi Minh City occupies a pale-yellow French colonial building
-  at 65 Lý Tự Trọng in District 1, open daily 8am–5pm. 4.2★ (3,374 reviews) —
-  what visitors say, hours, and tips.
+description: The Museum of Ho Chi Minh City occupies a pale-yellow French colonial building at 65 Lý Tự Trọng in District 1, open daily 8am–5pm. 4.2★ (3,374 reviews). What visitors say, hours, and tips.
 country: Vietnam
 region: Ho Chi Minh City
 category: attraction
@@ -63,27 +60,15 @@ quickAnswer: >-
   Sunday for the calmest visit.
 faq:
   - q: How much time should I budget for the Museum of Ho Chi Minh City?
-    a: >-
-      Plan for 60 to 90 minutes to see both floors and the outdoor garden of
-      military vehicles without rushing.
+    a: Plan for 60 to 90 minutes to see both floors and the outdoor garden of military vehicles without rushing.
   - q: What are the opening hours?
-    a: >-
-      The museum is open daily from 8am to 5pm. Confirm on an official source
-      before visiting, especially around public holidays.
+    a: The museum is open daily from 8am to 5pm. Confirm on an official source before visiting, especially around public holidays.
   - q: When is the quietest time to visit?
-    a: >-
-      On weekdays it stays fairly steady throughout the day. On weekends, go
-      right at opening between 8am and 9am — crowds build fast and peak from 9am
-      to 1pm.
+    a: On weekdays it stays fairly steady throughout the day. On weekends, go right at opening between 8am and 9am — crowds build fast and peak from 9am to 1pm.
   - q: How do I get there from the main sights in District 1?
-    a: >-
-      It's an easy 10-15 minute walk from Notre-Dame Cathedral, the
-      Reunification Palace, and Bến Thành Market. Grab or a metered taxi works
-      well from further away.
+    a: It's an easy 10-15 minute walk from Notre-Dame Cathedral, the Reunification Palace, and Bến Thành Market. Grab or a metered taxi works well from further away.
   - q: Should I combine this with other nearby attractions?
-    a: >-
-      Yes — most visitors pair it with the Reunification Palace and Notre-Dame
-      Cathedral for a half-day loop through the colonial core of District 1.
+    a: Yes, most visitors pair it with the Reunification Palace and Notre-Dame Cathedral for a half-day loop through the colonial core of District 1.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-06'

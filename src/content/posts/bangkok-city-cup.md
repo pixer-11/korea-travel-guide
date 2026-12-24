@@ -1,6 +1,6 @@
 ---
 title: 'City Cup: Bangkok Travel Guide'
-description: 'City Cup in Bangkok, Thailand — a new/trending spot: what it is, where it is, and how to visit.'
+description: City Cup is a small café on the 11th floor of SSP Tower 2 in Khlong Toei, Bangkok — reached via an unmarked office-building lift rather than a street-level storefront — prized for a skyline view that most visitors to the city never stumble onto.
 country: Thailand
 region: Bangkok
 category: hidden-gem
@@ -23,9 +23,9 @@ faq:
   - q: What are the opening hours?
     a: Specific hours aren't published or confirmed, so check directly (via phone, map listing, or the building directory) before you visit — office-tower cafés often follow the building's own operating schedule rather than typical café hours.
   - q: What's the best time of day to go?
-    a: Aim for the hour before sunset through early evening, so you can watch the skyline shift from daylight to the city lights coming on — the view is the main reason to visit.
+    a: Aim for the hour before sunset through early evening, so you can watch the skyline shift from daylight to the city lights coming on. The view is the main reason to visit.
   - q: Is City Cup touristy or crowded?
-    a: No — it's inside a working office building rather than a tourist zone, so it draws far fewer visitors than Bangkok's well-known rooftop bars, though seating is limited simply because the space itself is small.
+    a: No, it's inside a working office building rather than a tourist zone, so it draws far fewer visitors than Bangkok's well-known rooftop bars, though seating is limited simply because the space itself is small.
 aiGenerated: true
 draft: true
 ---

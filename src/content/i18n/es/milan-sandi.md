@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: milan-sandi
-srcHash: '0bc0f815a30a'
+srcHash: '383554bae2b7'
 title: 'Sandì: guía de viaje de Milán'
-description: 'Sandì, en Milán (Italia), es uno de los locales nuevos que más está dando de qué hablar: qué es, dónde está y cómo visitarlo.'
+description: Sandì es un restaurante familiar instalado en lo que antes fue una panadería de los años sesenta, donde se reinterpretan los clásicos italianos en una sala vestida con granito marino verde y madera oscura que recuerda a los bares milaneses de los noventa.
 quickAnswer: Sandì es un restaurante familiar instalado en lo que antes fue una panadería de los años sesenta, donde se reinterpretan los clásicos italianos en una sala vestida con granito marino verde y madera oscura que recuerda a los bares milaneses de los noventa. Es una de las aperturas más comentadas de la ciudad de cara a los Juegos Olímpicos de Invierno de 2026, así que conviene reservar con antelación y confirmar el horario vigente antes de ir.
 faq:
   - q: ¿Hace falta reserva para ir a Sandì?

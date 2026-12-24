@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: toronto-pocket-planet-canada
-srcHash: '43386d8c24df'
+srcHash: '09bd033f65f5'
 title: 'Pocket Planet Canada: guía de viaje de Toronto (4.9★)'
 description: Pocket Planet Canada es una atracción situada en 10 Dundas St E, en la esquina de Yonge con Dundas, en pleno centro de Toronto y a pocos pasos de la estación Dundas de la Línea 1. Con 4.9★ (4,024 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y algunos consejos prácticos.
 quickAnswer: Pocket Planet Canada es una atracción situada en 10 Dundas St E, en la esquina de Yonge con Dundas, en pleno centro de Toronto y a pocos pasos de la estación Dundas de la Línea 1. Entre semana, la franja más tranquila suele ser de 10am a 12pm. Conviene evitar los fines de semana entre las 12pm y las 6pm, que es cuando más gente acude. Actualmente cierra a las 9pm de jueves a sábado.

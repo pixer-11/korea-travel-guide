@@ -1,9 +1,6 @@
 ---
 title: 'Giardini Margherita: Bologna Travel Guide (4.6★)'
-description: >-
-  Giardini Margherita is Bologna's largest public park, spread across the
-  southeastern edge of the city center near Porta Santo Stefano and Porta
-  Castiglione. 4.6★ (18,078 reviews) — what visitors say, hours, and tips.
+description: Giardini Margherita is Bologna's largest public park, spread across the southeastern edge of the city center near Porta Santo Stefano and Porta Castiglione. 4.6★ (18,078 reviews). What visitors say, hours, and tips.
 country: Italy
 region: Bologna
 category: attraction

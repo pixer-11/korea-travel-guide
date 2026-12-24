@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: hua-hin-mrigadayavan-palace
-srcHash: '9bca9b925625'
+srcHash: 'dbf45bd6fc0d'
 title: 华欣象城水晶宫：Mrigadayavan Palace 旅行指南（4.3★）
 description: Mrigadayavan Palace 是位于华欣与华欣（Cha-am）之间的金色柚木宫殿，人称"爱与希望之宫"，仅在每周五至周日的上午9点到下午4点开放。这篇指南整理了4.3星（4,037条评价）的游客反馈、开放时间与实用小贴士。
 quickAnswer: Mrigadayavan Palace 是坐落在华欣（Hua Hin）与华欣（Cha-am）之间的金色柚木宫殿，被称为"爱与希望之宫"，只在每周五、六、日的上午9点到下午4点对外开放。周末整个开放时段人都很多，建议早上9点开门就到，才能享受空无一人的回廊和不受旅行团打扰的海风。走完架空的栈道并拍完御座厅的照片，大约需要预留1.5到2小时。

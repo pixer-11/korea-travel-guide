@@ -28,13 +28,13 @@ El entorno también cuenta. El comedor está decorado en una llamativa paleta ro
 
 ## Cómo llegar
 
-Dempsey Hill se encuentra dentro del corredor de los Central Nature Parks, encajado entre Holland Village y los Botanic Gardens, y no cuenta con una estación de MRT que lo sirva directamente — es uno de los pocos distritos gastronómicos conocidos de Singapur donde tomar un taxi, una app de transporte privado o un autobús es realmente la opción más sencilla.
+Dempsey Hill se encuentra dentro del corredor de los Central Nature Parks, encajado entre Holland Village y los Botanic Gardens, y no cuenta con una estación de MRT que lo sirva directamente. Es uno de los pocos distritos gastronómicos conocidos de Singapur donde tomar un taxi, una app de transporte privado o un autobús es realmente la opción más sencilla.
 
 Las estaciones de MRT más cercanas son Napier (línea Thomson-East Coast) y Botanic Gardens (línea Circle/línea Downtown), ambas a unos 10-15 minutos a pie o a un corto trayecto en autobús. Dado el trazado montañoso y poco denso de Dempsey, y su iluminación limitada por la noche, la mayoría de los visitantes llega en coche o con servicios de transporte privado en lugar de caminando, especialmente para la cena.
 
 ## Qué esperar en el plato
 
-Al tratarse de un menú recién estrenado y en evolución, los platos y precios exactos no están fijados por mucho tiempo — pero el formato es claro: pequeños platos de inspiración española pensados para compartir en la mesa, siguiendo la tradición de los bares de tapas, en lugar de platos principales servidos individualmente. Se puede esperar que la cocina se apoye en clásicos españoles como embutidos y carnes curadas, mariscos, y platos a base de arroz o pan, reinterpretados con fermentados y pastas de chile propios de la despensa hawker de Singapur.
+Al tratarse de un menú recién estrenado y en evolución, los platos y precios exactos no están fijados por mucho tiempo, pero el formato es claro: pequeños platos de inspiración española pensados para compartir en la mesa, siguiendo la tradición de los bares de tapas, en lugar de platos principales servidos individualmente. Se puede esperar que la cocina se apoye en clásicos españoles como embutidos y carnes curadas, mariscos, y platos a base de arroz o pan, reinterpretados con fermentados y pastas de chile propios de la despensa hawker de Singapur.
 
 Esto encaja plenamente con el proyecto culinario de larga trayectoria de Willin Low de dignificar los sabores locales dentro de un vocabulario de alta cocina global, establecido por primera vez en su restaurante Wild Rocket.
 
@@ -46,11 +46,11 @@ Las cenas entre semana o un almuerzo temprano de fin de semana son alternativas 
 
 ## Cómo visitarlo como un local
 
-Reserva con antelación en lugar de presentarte sin avisar — las aperturas nuevas y de moda en la escena gastronómica de Singapur agotan rápido sus horarios de reserva, especialmente los fines de semana, y el trazado disperso de Dempsey hace que haya poco tránsito peatonal como para conseguir una mesa sin reserva. Ve con tres personas o más si es posible: los menús de platos para compartir están pensados para pedir ampliamente entre categorías, y una mesa más grande te permite probar más de esa fusión hispano-singapurense sin pedir de más para solo dos personas.
+Reserva con antelación en lugar de presentarte sin avisar. Las aperturas nuevas y de moda en la escena gastronómica de Singapur agotan rápido sus horarios de reserva, especialmente los fines de semana, y el trazado disperso de Dempsey hace que haya poco tránsito peatonal como para conseguir una mesa sin reserva. Ve con tres personas o más si es posible: los menús de platos para compartir están pensados para pedir ampliamente entre categorías, y una mesa más grande te permite probar más de esa fusión hispano-singapurense sin pedir de más para solo dos personas.
 
-El pago en la escena gastronómica de gama media-alta de Singapur es prácticamente siempre sin efectivo — espera pagar con tarjeta o billetera móvil, y ten en cuenta que el cargo por servicio y el GST normalmente ya están incluidos en la cuenta, por lo que no se espera ni es necesaria una propina adicional. El código de vestimenta en los locales de Dempsey tiende hacia lo smart-casual en lugar de ropa de playa o chanclas, aunque el entorno sea frondoso y relajado.
+El pago en la escena gastronómica de gama media-alta de Singapur es prácticamente siempre sin efectivo. Espera pagar con tarjeta o billetera móvil, y ten en cuenta que el cargo por servicio y el GST normalmente ya están incluidos en la cuenta, por lo que no se espera ni es necesaria una propina adicional. El código de vestimenta en los locales de Dempsey tiende hacia lo smart-casual en lugar de ropa de playa o chanclas, aunque el entorno sea frondoso y relajado.
 
-Al tratarse de un restaurante recién inaugurado que está viviendo una ola de cobertura mediática local, trata cualquier información sobre menú, precios u horarios que encuentres en línea — incluida esta guía — como un punto de partida, y confirma los detalles actuales directamente con el restaurante antes de ir.
+Al tratarse de un restaurante recién inaugurado que está viviendo una ola de cobertura mediática local, trata cualquier información sobre menú, precios u horarios que encuentres en línea (incluida esta guía) como un punto de partida, y confirma los detalles actuales directamente con el restaurante antes de ir.
 
 ## Lugares cercanos para combinar con tu visita
 

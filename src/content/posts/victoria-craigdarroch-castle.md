@@ -1,6 +1,6 @@
 ---
 title: "Craigdarroch Castle: Victoria Travel Guide (4.5★)"
-description: "Craigdarroch Castle is a Victorian mansion in Victoria's Rockland neighbourhood, built for coal baron Robert Dunsmuir between 1887 and 1890 and now toured at your own pace. 4.5★ (6,779 reviews) — what visitors say, hours, and tips."
+description: Craigdarroch Castle is a Victorian mansion in Victoria's Rockland neighbourhood, built for coal baron Robert Dunsmuir between 1887 and 1890 and now toured at your own pace. 4.5★ (6,779 reviews). What visitors say, hours, and tips.
 country: "Canada"
 region: "Victoria"
 category: "attraction"

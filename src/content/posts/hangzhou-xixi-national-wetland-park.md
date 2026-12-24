@@ -1,9 +1,6 @@
 ---
 title: 'Xixi National Wetland Park: Hangzhou Travel Guide (4.5★)'
-description: >-
-  Xixi National Wetland Park is a sprawling network of canals, reed-lined ponds
-  and old fishing villages on Hangzhou's western edge — open daily
-  7:30am–6:30pm. 4.5★ (221 reviews) — what visitors say, hours, and tips.
+description: Xixi National Wetland Park is a sprawling network of canals, reed-lined ponds and old fishing villages on Hangzhou's western edge — open daily 7:30am–6:30pm. 4.5★ (221 reviews). What visitors say, hours, and tips.
 country: China
 region: Hangzhou
 category: attraction
@@ -48,31 +45,15 @@ quickAnswer: >-
   here.
 faq:
   - q: How do I get to Xixi National Wetland Park from central Hangzhou?
-    a: >-
-      Taxi or ride-hail to the Main Gate (Zhengmen) on Tianmushan Road takes
-      roughly 25–40 minutes from West Lake depending on traffic. Local buses
-      also run along Tianmushan Road, but confirm the current route with your
-      hotel before heading out.
+    a: Taxi or ride-hail to the Main Gate (Zhengmen) on Tianmushan Road takes roughly 25–40 minutes from West Lake depending on traffic. Local buses also run along Tianmushan Road, but confirm the current route with your hotel before heading out.
   - q: How long should I spend at Xixi?
-    a: >-
-      A half-day covers the highlights via boat and boardwalk; a full day lets
-      you add the Wetland Museum, a teahouse stop, and a slower loop through
-      Qiushui'an without rushing.
+    a: A half-day covers the highlights via boat and boardwalk; a full day lets you add the Wetland Museum, a teahouse stop, and a slower loop through Qiushui'an without rushing.
   - q: What are the opening hours?
-    a: >-
-      The park is open daily from 7:30am to 6:30pm, with no variation by day of
-      the week — good for planning either an early morning or a late-afternoon
-      visit.
+    a: The park is open daily from 7:30am to 6:30pm, with no variation by day of the week — good for planning either an early morning or a late-afternoon visit.
   - q: When is the best time to avoid crowds?
-    a: >-
-      Early morning right at the 7:30am opening is calmest, especially on
-      weekdays outside Chinese public holidays. Weekends and holiday periods
-      bring noticeably more visitors to the boat docks and main boardwalks.
+    a: Early morning right at the 7:30am opening is calmest, especially on weekdays outside Chinese public holidays. Weekends and holiday periods bring noticeably more visitors to the boat docks and main boardwalks.
   - q: Is Xixi worth visiting if I've already seen West Lake?
-    a: >-
-      Yes — it's a genuinely different experience: quieter, wilder, and centered
-      on canals and fishing villages rather than lake views, and it remains far
-      less visited than West Lake despite its size and rating.
+    a: 'Yes, it''s a genuinely different experience: quieter, wilder, and centered on canals and fishing villages rather than lake views, and it remains far less visited than West Lake despite its size and rating.'
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-05'

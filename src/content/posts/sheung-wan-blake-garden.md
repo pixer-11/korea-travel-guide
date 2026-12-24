@@ -1,9 +1,6 @@
 ---
 title: 'Blake Garden: Sheung Wan Travel Guide (4.0★)'
-description: >-
-  Blake Garden in Sheung Wan is a small neighbourhood park tucked between Kui In
-  Fong and Po Hing Fong, open daily from 7:30am to 10pm. 4.0★ (528 reviews) —
-  what visitors say, hours, and tips.
+description: Blake Garden in Sheung Wan is a small neighbourhood park tucked between Kui In Fong and Po Hing Fong, open daily from 7:30am to 10pm. 4.0★ (528 reviews). What visitors say, hours, and tips.
 country: Hong Kong
 region: Sheung Wan
 category: attraction

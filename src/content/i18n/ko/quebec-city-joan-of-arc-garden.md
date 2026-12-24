@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: quebec-city-joan-of-arc-garden
-srcHash: 'db0a2e3d9931'
+srcHash: 'b60b5d1b5ecd'
 title: '잔다르크 정원: 퀘벡시티 여행 가이드 (4.7★)'
 description: 잔다르크 정원(Jardin Jeanne-d'Arc)은 퀘벡시티 그랑드 알레(Grande Allée)에서 살짝 들어간 아브라함 평원(Plains of Abraham) 가장자리에 있는 정형식 꽃 정원입니다. 구시가지 성곽의 생루이 문에서 걸어서 15분 정도 걸립니다. 평점 4.7★(리뷰 871개)를 받은 이곳의 방문객 후기와 운영 시간, 여행 팁을 정리했습니다.
 quickAnswer: 잔다르크 정원(Jardin Jeanne-d'Arc)은 퀘벡시티 그랑드 알레(Grande Allée)에서 살짝 들어간 아브라함 평원(Plains of Abraham) 가장자리에 있는 정형식 꽃 정원입니다. 구시가지 성곽의 생루이 문에서 걸어서 15분 정도 걸립니다. 주말에는 오전 9시부터 오전 11시까지가 가장 한산하고, 오전 11시부터 오후 3시까지가 가장 붐빕니다. 둘러보는 데는 20~40분이면 충분하며, 전쟁터 공원까지 산책을 이어 간다면 시간을 더 넉넉히 잡으시기 바랍니다.

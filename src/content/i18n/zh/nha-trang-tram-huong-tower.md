@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: nha-trang-tram-huong-tower
-srcHash: '884046c28f7a'
+srcHash: 'f8257174cf99'
 title: 芽庄沉香塔旅行指南（4.5★）
 description: 沉香塔坐落在芽庄市中心的陈富路（Trần Phú）海滨，从4月2日广场（Quảng trường 2 tháng 4）拔地而起，正对市区主海滩。评分4.5★（13,453条评价），本文汇总游客评价、开放时间和实用贴士。
 quickAnswer: 沉香塔坐落在芽庄市中心的陈富路（Trần Phú）海滨，从4月2日广场（Quảng trường 2 tháng 4）拔地而起，正对市区主海滩。这里是公共广场，目前标注为24小时开放。工作日早上7点到8点人最少，周末下午4点到晚上11点则最热闹。

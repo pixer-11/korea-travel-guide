@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: leipzig-madler-passage
-srcHash: 'e9a65c0e8b04'
+srcHash: 'abb15edce382'
 title: 'Mädler-Passage: guía de viaje de Leipzig (4.7★)'
 description: En pleno casco antiguo de Leipzig, entre la Grimmaische Straße y el Neumarkt, se extiende la Mädler-Passage, la galería comercial cubierta más majestuosa de la ciudad, en cuyo sótano se encuentra la Auerbachs Keller del Fausto de Goethe. Con una valoración de 4.7★ (4,414 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y algunos consejos.
 quickAnswer: En pleno casco antiguo de Leipzig, entre la Grimmaische Straße y el Neumarkt, se extiende la Mädler-Passage, la galería comercial cubierta más majestuosa de la ciudad. En su sótano se encuentra la Auerbachs Keller, la taberna que aparece en el Fausto de Goethe. Actualmente las tiendas abren de 10am a 7pm entre semana y de 10am a 6pm los sábados; los domingos permanecen cerradas. La mayor afluencia se concentra los sábados entre las 11am y las 6pm, de modo que, si le es posible, conviene ir un día laborable.

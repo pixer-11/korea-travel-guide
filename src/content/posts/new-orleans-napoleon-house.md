@@ -58,39 +58,18 @@ place:
 tags:
   - new orleans
   - local restaurant
-quickAnswer: >-
-  Napoleon House, at 500 Chartres St in the French Quarter, is the spot for a
-  muffaletta and a Pimm's Cup in a crumbling, sepia-toned courtyard that's been
-  serving since 1914. It's open daily (11am–9pm most nights, till 10pm Fri–Sat),
-  and since it's genuinely busy, aim for an early lunch on a weekday rather than
-  the 3pm–8pm weekend crush. Budget an hour to linger — this is a place you sit
-  in, not just eat at.
+quickAnswer: Napoleon House, at 500 Chartres St in the French Quarter, is the spot for a muffaletta and a Pimm's Cup in a crumbling, sepia-toned courtyard that's been serving since 1914. It's open daily (11am–9pm most nights, till 10pm Fri–Sat), and since it's genuinely busy, aim for an early lunch on a weekday rather than the 3pm–8pm weekend crush. Budget an hour to linger. This is a place you sit in, not just eat at.
 faq:
   - q: What's the best time to visit to avoid crowds?
-    a: >-
-      Go right at opening (11am) any day, or in the early evening on a weekday.
-      The busiest window is 3pm–8pm on weekends, so steer clear of that stretch
-      if you want a courtyard table.
+    a: Go right at opening (11am) any day, or in the early evening on a weekday. The busiest window is 3pm–8pm on weekends, so steer clear of that stretch if you want a courtyard table.
   - q: Do I need a reservation?
-    a: >-
-      No — Napoleon House operates mainly as a walk-in restaurant. If there's a
-      wait for the courtyard, you can put your name down and explore the block
-      while you wait.
+    a: No, Napoleon House operates mainly as a walk-in restaurant. If there's a wait for the courtyard, you can put your name down and explore the block while you wait.
   - q: What should I order?
-    a: >-
-      The muffaletta (warm, if possible) and a Pimm's Cup are the two things to
-      get. The traditional po'boys and gumbo are reliable if you want something
-      beyond the signature sandwich.
+    a: The muffaletta (warm, if possible) and a Pimm's Cup are the two things to get. The traditional po'boys and gumbo are reliable if you want something beyond the signature sandwich.
   - q: How long should I plan to stay?
-    a: >-
-      Budget at least an hour. The appeal is as much the courtyard and the
-      building as the food, so it's worth treating as a sit-down stop rather
-      than a quick bite.
+    a: Budget at least an hour. The appeal is as much the courtyard and the building as the food, so it's worth treating as a sit-down stop rather than a quick bite.
   - q: How do I get there without a car?
-    a: >-
-      It's at 500 Chartres St, about a 10-minute walk from Jackson Square and
-      the French Market, so most visitors simply walk in from elsewhere in the
-      French Quarter.
+    a: It's at 500 Chartres St, about a 10-minute walk from Jackson Square and the French Market, so most visitors simply walk in from elsewhere in the French Quarter.
 aiGenerated: true
 draft: false
 updatedDate: '2026-09-21'

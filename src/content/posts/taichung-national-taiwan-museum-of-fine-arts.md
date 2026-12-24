@@ -1,10 +1,6 @@
 ---
 title: 'National Taiwan Museum of Fine Arts: Taichung Travel Guide'
-description: >-
-  The National Taiwan Museum of Fine Arts sits on Wuquan W Rd in Taichung's West
-  District, open Tuesday–Sunday (closed Monday), with free admission to the
-  permanent galleries. 4.6★ (26,203 reviews) — what visitors say, hours, and
-  tips.
+description: The National Taiwan Museum of Fine Arts sits on Wuquan W Rd in Taichung's West District, open Tuesday–Sunday (closed Monday), with free admission to the permanent galleries. 4.6★ (26,203 reviews). What visitors say, hours, and tips.
 country: Taiwan
 region: Taichung
 category: attraction
@@ -60,35 +56,18 @@ place:
 tags:
   - taichung
   - museum
-quickAnswer: >-
-  The National Taiwan Museum of Fine Arts sits on Wuquan W Rd in Taichung's West
-  District, open Tuesday–Sunday (closed Monday), with free admission to the
-  permanent galleries. Go on a weekday morning if you can — weekends from 10am
-  to 6pm are the busiest stretch. Budget two to three hours for the galleries
-  plus the outdoor sculpture park.
+quickAnswer: The National Taiwan Museum of Fine Arts sits on Wuquan W Rd in Taichung's West District, open Tuesday–Sunday (closed Monday), with free admission to the permanent galleries. Go on a weekday morning if you can. Weekends from 10am to 6pm are the busiest stretch. Budget two to three hours for the galleries plus the outdoor sculpture park.
 faq:
   - q: Is the National Taiwan Museum of Fine Arts free to enter?
-    a: >-
-      Yes, the permanent collection is free. Some special ticketed exhibitions
-      may charge a separate admission — check entrance signage on arrival.
+    a: Yes, the permanent collection is free. Some special ticketed exhibitions may charge a separate admission. Check entrance signage on arrival.
   - q: What are the opening hours?
-    a: >-
-      The museum is closed Mondays. Tuesday to Friday it's open 9am–5pm, and on
-      Saturday and Sunday it stays open later, from 9am to 6pm.
+    a: The museum is closed Mondays. Tuesday to Friday it's open 9am–5pm, and on Saturday and Sunday it stays open later, from 9am to 6pm.
   - q: When is the best time to visit to avoid crowds?
-    a: >-
-      Weekday mornings right at the 9am opening are calmest. Weekends from 10am
-      to 6pm are the busiest stretch, so avoid that window if you can.
+    a: Weekday mornings right at the 9am opening are calmest. Weekends from 10am to 6pm are the busiest stretch, so avoid that window if you can.
   - q: How do I get there without the MRT?
-    a: >-
-      Taichung has no MRT yet, so take a bus, taxi, or rideshare to Wuquan W
-      Road in the West District, or walk in from the nearby Calligraphy Greenway
-      area if you're staying downtown.
+    a: Taichung has no MRT yet, so take a bus, taxi, or rideshare to Wuquan W Road in the West District, or walk in from the nearby Calligraphy Greenway area if you're staying downtown.
   - q: How long should I plan to spend there?
-    a: >-
-      Budget two to three hours: about ninety minutes for the permanent
-      galleries and special exhibitions, plus time to walk the outdoor sculpture
-      park.
+    a: 'Budget two to three hours: about ninety minutes for the permanent galleries and special exhibitions, plus time to walk the outdoor sculpture park.'
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-23'

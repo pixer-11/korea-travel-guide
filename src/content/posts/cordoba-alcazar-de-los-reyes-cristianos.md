@@ -1,10 +1,6 @@
 ---
 title: 'Alcázar de los Reyes Cristianos: Cordoba Travel Guide (4.5★)'
-description: >-
-  The Alcázar de los Reyes Cristianos is a 14th-century Mudéjar fortress-palace
-  in central Córdoba, famous for its Roman mosaics, sarcophagus and terraced
-  gardens with reflecting pools. 4.5★ (36,757 reviews) — what visitors say,
-  hours, and tips.
+description: The Alcázar de los Reyes Cristianos is a 14th-century Mudéjar fortress-palace in central Córdoba, famous for its Roman mosaics, sarcophagus and terraced gardens with reflecting pools. 4.5★ (36,757 reviews). What visitors say, hours, and tips.
 country: Spain
 region: Cordoba
 category: hidden-gem
@@ -53,25 +49,15 @@ quickAnswer: >-
   including a climb up the towers for rooftop views.
 faq:
   - q: How long should I spend at the Alcázar de los Reyes Cristianos?
-    a: >-
-      Plan on 1.5 to 2 hours to see the mosaics, sarcophagus, towers, and
-      gardens without rushing.
+    a: Plan on 1.5 to 2 hours to see the mosaics, sarcophagus, towers, and gardens without rushing.
   - q: What are the best hours to avoid crowds?
-    a: >-
-      Arrive right at opening on a weekday (8:00 AM Tuesday–Friday); tour groups
-      tend to arrive mid-morning.
+    a: Arrive right at opening on a weekday (8:00 AM Tuesday–Friday); tour groups tend to arrive mid-morning.
   - q: Is the Alcázar closed on Mondays?
-    a: >-
-      Yes, it's closed all day Monday. Sunday hours are also shorter, 8:00 AM to
-      3:00 PM only.
+    a: Yes, it's closed all day Monday. Sunday hours are also shorter, 8:00 AM to 3:00 PM only.
   - q: How do I get there from the Mezquita-Catedral?
-    a: >-
-      It's an easy 5-10 minute walk south through the Jewish Quarter to Calle
-      Caballerizas Reales.
+    a: It's an easy 5-10 minute walk south through the Jewish Quarter to Calle Caballerizas Reales.
   - q: Is it worth climbing the towers?
-    a: >-
-      Yes — the Torre del Homenaje and Torre de los Leones give rooftop views
-      over the gardens, river, and the Mezquita's bell tower.
+    a: Yes, the Torre del Homenaje and Torre de los Leones give rooftop views over the gardens, river, and the Mezquita's bell tower.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-02'

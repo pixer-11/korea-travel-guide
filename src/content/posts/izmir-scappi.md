@@ -1,6 +1,6 @@
 ---
 title: 'Scappi: Where to Eat in Izmir'
-description: 'Scappi in Izmir, Turkey — a new/trending spot: what it is, where it is, and how to visit.'
+description: Scappi is the new Italian restaurant on the ninth floor of the Swissotel Büyük Efes in Izmir, and the thing to know before booking is that it's less about a set menu and more about the bay view at golden hour.
 country: Turkey
 region: Izmir
 category: restaurant

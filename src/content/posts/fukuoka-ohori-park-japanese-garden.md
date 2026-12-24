@@ -1,9 +1,6 @@
 ---
 title: 'Ohori Park Japanese Garden: Fukuoka Travel Guide (4.5★)'
-description: >-
-  Ohori Park Japanese Garden is a small, walled 1.2-acre garden tucked inside
-  Fukuoka's larger Ohori Park in Chuo Ward, open Tuesday to Sunday 9am–6pm
-  (closed Mondays). 4.5★ (1,353 reviews) — what visitors say, hours, and tips.
+description: Ohori Park Japanese Garden is a small, walled 1.2-acre garden tucked inside Fukuoka's larger Ohori Park in Chuo Ward, open Tuesday to Sunday 9am–6pm (closed Mondays). 4.5★ (1,353 reviews). What visitors say, hours, and tips.
 country: Japan
 region: Fukuoka
 category: attraction

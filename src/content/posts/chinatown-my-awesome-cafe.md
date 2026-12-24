@@ -62,30 +62,15 @@ quickAnswer: >-
   food stalls.
 faq:
   - q: How do I get to My Awesome Cafe by MRT?
-    a: >-
-      Telok Ayer MRT station (Downtown Line) is closest, about a 5-minute walk
-      via Exit A along Telok Ayer Street. Tanjong Pagar MRT (East-West Line) is
-      a 10-minute walk from the other side via Amoy Street.
+    a: Telok Ayer MRT station (Downtown Line) is closest, about a 5-minute walk via Exit A along Telok Ayer Street. Tanjong Pagar MRT (East-West Line) is a 10-minute walk from the other side via Amoy Street.
   - q: Do I need a reservation?
-    a: >-
-      It's not typically required for a cafe of this type, but given its 4.7
-      rating and high review count, weekend and peak lunch/dinner slots can mean
-      a wait. Arriving at opening or in the early-afternoon lull (2:30-5pm) is
-      the easiest way to skip a queue.
+    a: It's not typically required for a cafe of this type, but given its 4.7 rating and high review count, weekend and peak lunch/dinner slots can mean a wait. Arriving at opening or in the early-afternoon lull (2:30-5pm) is the easiest way to skip a queue.
   - q: How much does a meal cost?
-    a: >-
-      It's listed at a moderate price level (roughly mid-range for Singapore
-      cafes) — expect to pay more than hawker food but less than a full
-      fine-dining meal, with salads, sandwiches, and wine or cocktails on offer.
+    a: It's listed at a moderate price level (roughly mid-range for Singapore cafes). Expect to pay more than hawker food but less than a full fine-dining meal, with salads, sandwiches, and wine or cocktails on offer.
   - q: How long should I plan for the visit?
-    a: >-
-      Budget 45 minutes to just over an hour for a proper sit-down meal, plus
-      extra buffer time if visiting during a busy period.
+    a: Budget 45 minutes to just over an hour for a proper sit-down meal, plus extra buffer time if visiting during a busy period.
   - q: What else is nearby?
-    a: >-
-      The cafe is steps from Thian Hock Keng Temple, Nagore Dargah, and the Amoy
-      Street hawker food stalls, making it easy to combine with a heritage walk
-      through Chinatown's Telok Ayer conservation district.
+    a: The cafe is steps from Thian Hock Keng Temple, Nagore Dargah, and the Amoy Street hawker food stalls, making it easy to combine with a heritage walk through Chinatown's Telok Ayer conservation district.
 aiGenerated: true
 updatedDate: '2026-12-01'
 ---

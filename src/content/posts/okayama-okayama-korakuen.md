@@ -1,9 +1,6 @@
 ---
 title: 'Okayama Korakuen: Travel Guide (4.4★)'
-description: >-
-  Okayama Korakuen is a stroll garden in Kita Ward, Okayama, a short tram ride
-  and walk from JR Okayama Station, and it ranks among Japan's Three Great
-  Gardens. 4.4★ (17,008 reviews) — what visitors say, hours, and tips.
+description: Okayama Korakuen is a stroll garden in Kita Ward, Okayama, a short tram ride and walk from JR Okayama Station, and it ranks among Japan's Three Great Gardens. 4.4★ (17,008 reviews). What visitors say, hours, and tips.
 country: Japan
 region: Okayama
 category: attraction

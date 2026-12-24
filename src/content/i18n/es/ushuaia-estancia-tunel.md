@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: ushuaia-estancia-tunel
-srcHash: '6d9269c4faff'
+srcHash: '06135fc7507b'
 title: 'Estancia Túnel: guía de viaje de Ushuaia (4.8★)'
 description: 'A orillas del canal Beagle, muy cerca del extremo oriental de Ushuaia, se levanta la Estancia Túnel, un establecimiento rural histórico al que conviene llegar a pie por el sendero costero que parte de Playa Larga. Valoración de 4.8★ (410 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: A orillas del canal Beagle, muy cerca del extremo oriental de Ushuaia, se levanta la Estancia Túnel, un establecimiento rural histórico al que conviene llegar a pie por el sendero costero que parte de Playa Larga. Reserve media jornada para la excursión y calce botas impermeables. Como los terrenos que la rodean son privados, consulte en la ciudad si el acceso está permitido antes de ponerse en marcha.

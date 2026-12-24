@@ -1,9 +1,6 @@
 ---
 title: 'Ark of Bukhara: Travel Guide (4.6★)'
-description: >-
-  The Ark of Bukhara is open daily from 9am to 6pm, and the calmest time to
-  explore its dusty ramparts is right at opening, between 9am and 10am. 4.6★
-  (5,285 reviews) — what visitors say, hours, and tips.
+description: The Ark of Bukhara is open daily from 9am to 6pm, and the calmest time to explore its dusty ramparts is right at opening, between 9am and 10am. 4.6★ (5,285 reviews). What visitors say, hours, and tips.
 country: Uzbekistan
 region: Bukhara
 category: attraction
@@ -61,29 +58,15 @@ quickAnswer: >-
   groups bunch up before closing.
 faq:
   - q: How much time should I plan for the Ark of Bukhara?
-    a: >-
-      Budget 1.5 to 2 hours to walk the ramparts, courtyard, and small museums
-      inside — the paths and stairs are uneven, so it's slower than the compact
-      size suggests.
+    a: Budget 1.5 to 2 hours to walk the ramparts, courtyard, and small museums inside. The paths and stairs are uneven, so it's slower than the compact size suggests.
   - q: What are the opening hours?
-    a: >-
-      It's open daily from 9am to 6pm. Hours can shift around local holidays, so
-      confirm locally if visiting during a festival period.
+    a: It's open daily from 9am to 6pm. Hours can shift around local holidays, so confirm locally if visiting during a festival period.
   - q: When is the quietest time to visit?
-    a: >-
-      Between 9am and 10am, on both weekdays and weekends, based on typical
-      foot-traffic patterns. Try to avoid 5pm–6pm on weekends, when it's busiest
-      before closing.
+    a: Between 9am and 10am, on both weekdays and weekends, based on typical foot-traffic patterns. Try to avoid 5pm–6pm on weekends, when it's busiest before closing.
   - q: How do I get to the Ark from Bukhara's old town?
-    a: >-
-      It's a 15–20 minute walk from Lyabi-Hauz and the covered bazaars along
-      Afrosiab Street. Taxis and ride-hail apps also know it as "Ark Fortress"
-      or "Ark qal'asi."
+    a: It's a 15–20 minute walk from Lyabi-Hauz and the covered bazaars along Afrosiab Street. Taxis and ride-hail apps also know it as "Ark Fortress" or "Ark qal'asi."
   - q: What else is nearby?
-    a: >-
-      The Bolo Hauz Mosque sits directly across the square, and the Kalyan
-      Minaret and old town bazaars are within a 15–20 minute walk, making it
-      easy to combine into one half-day route.
+    a: The Bolo Hauz Mosque sits directly across the square, and the Kalyan Minaret and old town bazaars are within a 15–20 minute walk, making it easy to combine into one half-day route.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-28'

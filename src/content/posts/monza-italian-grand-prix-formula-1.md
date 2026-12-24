@@ -21,7 +21,7 @@ faq:
   - q: How many days should I plan for the event?
     a: 'Most fans attend the full three-day format: Friday practice, Saturday qualifying, and Sunday''s race. For those with less time, Sunday is the main draw but also the hardest day to get tickets for.'
   - q: Is Monza walkable from other attractions?
-    a: Yes — the circuit sits inside Parco di Monza, near the Villa Reale di Monza, and Monza's historic Duomo (home to the Iron Crown of Lombardy) is a short trip into town, making it easy to combine race days with sightseeing.
+    a: Yes, the circuit sits inside Parco di Monza, near the Villa Reale di Monza, and Monza's historic Duomo (home to the Iron Crown of Lombardy) is a short trip into town, making it easy to combine race days with sightseeing.
 aiGenerated: true
 eventRecurring: true
 eventOrganizer:

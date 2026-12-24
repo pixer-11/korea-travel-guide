@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hiroshima-hiroshima-botanical-garden
-srcHash: 'eb20d1efdd4f'
+srcHash: 'daaec0f36add'
 title: 'Jardín Botánico de Hiroshima: Guía de viaje (4.2★)'
 description: 'El Jardín Botánico de Hiroshima, en el distrito de Saeki, es un extenso parque público articulado en torno a un invernadero tropical, campos de flores de temporada y una colección de orquídeas. 4.2★ (1.830 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: El Jardín Botánico de Hiroshima, en el distrito de Saeki, es un extenso parque público articulado en torno a un invernadero tropical, campos de flores de temporada y una colección de orquídeas. Abre todos los días de 9:00 a 16:30, excepto los viernes, que permanece cerrado. Los fines de semana se llena entre las 10:00 y las 16:00, así que una visita temprano por la mañana o entre semana permite recorrer los senderos sin aglomeraciones.

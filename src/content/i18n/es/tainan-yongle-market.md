@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tainan-yongle-market
-srcHash: '936147be8359'
+srcHash: 'e0a1fd59163f'
 title: 'Mercado YongLe: Guía de viaje de Tainán (4,3★)'
 description: 'El mercado YongLe se encuentra en la calle Guohua, en el distrito de West Central de Tainán: un mercado cubierto que es, además, una de las calles de comida callejera más conocidas de la ciudad, con puestos que venden bocados típicos de Tainán, cuencos de fideos y platos de arroz. 4,3★ (11.724 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: 'El mercado YongLe se encuentra en la calle Guohua, en el distrito de West Central de Tainán: un mercado cubierto que es, además, una de las calles de comida callejera más conocidas de la ciudad, con puestos que venden bocados típicos de Tainán, cuencos de fideos y platos de arroz. Es muy concurrido, así que conviene llegar temprano o fuera de las horas punta, llevar efectivo en billetes pequeños y planear una ruta de bocados por varios puestos de la calle Guohua en lugar de sentarse a una sola comida completa.'

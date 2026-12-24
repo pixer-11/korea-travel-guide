@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: adelaide-south-australian-museum
-srcHash: 'ac850d5cc9f2'
+srcHash: 'c4adce5b6eba'
 title: 'Museo de Australia Meridional: guía de viaje de Adelaida (4.6★)'
 description: En pleno centro de Adelaida, sobre North Terrace, el Museo de Australia Meridional comparte manzana con la Galería de Arte de Australia Meridional y la Biblioteca Estatal. Con 4.6★ y 5,436 reseñas, aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
 quickAnswer: El Museo de Australia Meridional (South Australian Museum) se levanta sobre North Terrace, en el centro de Adelaida, junto a la Galería de Arte de Australia Meridional y la Biblioteca Estatal. Abre todos los días de 10am a 5pm y, desde hace mucho tiempo, la entrada general a las salas permanentes es gratuita. Conviene reservar entre dos y tres horas para la visita. Las salas están más tranquilas entre semana de 3pm a 5pm, mientras que los fines de semana de 12pm a 4pm se registra la mayor afluencia, por lo que es mejor evitar esa franja.

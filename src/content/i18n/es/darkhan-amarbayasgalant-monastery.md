@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: darkhan-amarbayasgalant-monastery
-srcHash: '1f289b9a33b7'
+srcHash: 'aabbbcdbd17f'
 title: 'Monasterio de Amarbayasgalant: guía de viaje desde Darjan (4.6★)'
 description: 'Fundado en 1727, en plena dinastía Qing, el monasterio budista de Amarbayasgalant se alza en el remoto valle del Iven, en la provincia de Selenge, y se suele llegar a él por carretera desde Darjan (Darkhan). 4.6★ (296 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: Fundado en 1727, en plena dinastía Qing, el monasterio budista de Amarbayasgalant se alza en el remoto valle del Iven, en la provincia de Selenge, y lo habitual es llegar por carretera desde Darjan (Darkhan). Conviene reservarle un día entero o incluso pasar allí la noche, ya que el último tramo del camino no está asfaltado y los patios se encuentran más vacíos a primera y a última hora. Aquí no figura ningún horario de apertura ni de ceremonias, así que infórmese sobre el terreno antes de ir.

@@ -1,6 +1,6 @@
 ---
 title: 'Fon-Ce: Where to Eat in Taipei'
-description: 'Fon-Ce in Taipei, Taiwan — a new/trending spot: what it is, where it is, and how to visit.'
+description: Fon-Ce is a Latin American-inspired restaurant in Taipei that landed on the MICHELIN Guide Taiwan's February 2026 new-addition list, best known for a chickpea-donut riff on buñuelos.
 country: Taiwan
 region: Taipei
 category: restaurant
@@ -21,11 +21,11 @@ faq:
   - q: What is Fon-Ce known for?
     a: A reinterpreted buñuelo made with chickpea is its signature dish, part of a broader menu that reworks Latin American classics with local Taiwanese ingredients and technique.
   - q: Are the hours and prices confirmed?
-    a: No specific hours or prices are published in reliable, stable form yet given how recently the restaurant opened — check the current MICHELIN Guide Taiwan listing or the restaurant's own channels before you go.
+    a: No specific hours or prices are published in reliable, stable form yet given how recently the restaurant opened. Check the current MICHELIN Guide Taiwan listing or the restaurant's own channels before you go.
   - q: How long should I plan for a meal here?
     a: Budget roughly one-and-a-half to two hours, especially if the menu is structured around shared or multi-course dining, which is common at newly opened concept restaurants like this.
   - q: Is Fon-Ce good for a special occasion?
-    a: The terracotta-and-cactus dining room and its recent MICHELIN recognition make it a strong pick for an anchor dinner rather than a quick meal — plan your evening around it.
+    a: The terracotta-and-cactus dining room and its recent MICHELIN recognition make it a strong pick for an anchor dinner rather than a quick meal. Plan your evening around it.
 aiGenerated: true
 draft: true
 ---

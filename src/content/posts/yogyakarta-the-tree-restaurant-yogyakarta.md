@@ -65,28 +65,15 @@ quickAnswer: >-
   standard temple-and-taxi loop.
 faq:
   - q: How far is The Tree Restaurant Yogyakarta from the city center?
-    a: >-
-      About 17-18 km east of central Yogyakarta, in Sambirejo village near
-      Prambanan — roughly a 25-40 minute drive depending on traffic.
+    a: About 17-18 km east of central Yogyakarta, in Sambirejo village near Prambanan — roughly a 25-40 minute drive depending on traffic.
   - q: Can I combine it with visiting Prambanan Temple?
-    a: >-
-      Yes — it's only a few minutes' drive from Prambanan Temple, making it a
-      natural lunch stop before or after exploring the temple complex.
+    a: Yes, it's only a few minutes' drive from Prambanan Temple, making it a natural lunch stop before or after exploring the temple complex.
   - q: Is it accessible by public transport?
-    a: >-
-      Not directly. There's no train or Trans Jogja stop at the door, so
-      ride-hailing apps (Gojek/Grab), a hired car, or motorbike are the
-      practical options.
+    a: Not directly. There's no train or Trans Jogja stop at the door, so ride-hailing apps (Gojek/Grab), a hired car, or motorbike are the practical options.
   - q: What's the best time to visit?
-    a: >-
-      Late morning to early afternoon (around 11:30am-2pm) works well after a
-      morning temple visit, and the dry season (May-September) offers the most
-      comfortable outdoor dining weather.
+    a: Late morning to early afternoon (around 11:30am-2pm) works well after a morning temple visit, and the dry season (May-September) offers the most comfortable outdoor dining weather.
   - q: Do I need to book ahead?
-    a: >-
-      It's not typically necessary given its quieter, under-the-radar status,
-      but calling ahead to confirm current hours is wise since it's a rural
-      setting outside the main city.
+    a: It's not typically necessary given its quieter, under-the-radar status, but calling ahead to confirm current hours is wise since it's a rural setting outside the main city.
 aiGenerated: true
 draft: true
 updatedDate: '2026-11-18'

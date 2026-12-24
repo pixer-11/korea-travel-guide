@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: mong-kok-lingnan-garden
-srcHash: '5bc1c6c94f44'
+srcHash: 'ebb86f89607d'
 title: 'Jardín de Lingnan: guía de viaje de Mong Kok (4.3★)'
 description: A poca distancia del centro de Mong Kok, en Lai Chi Kok, el Jardín de Lingnan no es un templo ni un mercado, sino un jardín público con un estanque de lotos, pabellones y una pequeña cascada. Con 4.3★ (2,347 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: 'A poca distancia del centro de Mong Kok, en Lai Chi Kok, se encuentra el Jardín de Lingnan (Lingnan Garden). No es un templo ni un mercado, sino un jardín público con un estanque de lotos, varios pabellones y una pequeña cascada. Abre todos los días de 7am a 11pm. La afluencia más intensa se concentra entre las 11am y las 7pm, de modo que los momentos más tranquilos llegan mucho después: de 8pm a 11pm entre semana y de 9pm a 11pm los fines de semana. La entrada es gratuita y bastan entre 30 y 45 minutos para recorrerlo.'

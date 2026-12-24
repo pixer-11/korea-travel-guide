@@ -1,9 +1,6 @@
 ---
 title: 'United States Botanic Garden: Washington DC Travel Guide'
-description: >-
-  The United States Botanic Garden sits on Maryland Avenue SW at the foot of
-  Capitol Hill, and it's free to enter every day from 10am to 5pm. 4.8★ (18,897
-  reviews) — what visitors say, hours, and tips.
+description: The United States Botanic Garden sits on Maryland Avenue SW at the foot of Capitol Hill, and it's free to enter every day from 10am to 5pm. 4.8★ (18,897 reviews). What visitors say, hours, and tips.
 country: United States
 region: Washington DC
 category: attraction

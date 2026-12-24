@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: tbilisi-georgian-national-museum
-srcHash: 'b1f8a09234f5'
+srcHash: 'e99db9f5276e'
 title: 第比利斯格鲁吉亚国家博物馆游览指南（4.4★）
 description: 格鲁吉亚国家博物馆位于第比利斯市中心的3 Shota Rustaveli Ave，从地铁1号线自由广场站步行几分钟即到。评分4.4★（6,338条评价），本文汇总游客评价、开放时间和参观建议。
 quickAnswer: 格鲁吉亚国家博物馆位于第比利斯市中心的3 Shota Rustaveli Ave，从地铁1号线自由广场站步行几分钟即到。考古珍宝馆的古代金器、德马尼西古人类化石和苏联占领展厅是馆内三大看点，建议预留两到三个小时。博物馆目前周二至周日上午10点至下午6点开放，周一闭馆。

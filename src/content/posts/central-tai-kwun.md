@@ -1,9 +1,6 @@
 ---
 title: 'Tai Kwun: Central Travel Guide (4.4★)'
-description: >-
-  Tai Kwun, the former Central Police Station compound on Hollywood Road, is
-  open daily 8am–11pm and free to wander. 4.4★ (14,045 reviews) — what visitors
-  say, hours, and tips.
+description: Tai Kwun, the former Central Police Station compound on Hollywood Road, is open daily 8am–11pm and free to wander. 4.4★ (14,045 reviews). What visitors say, hours, and tips.
 country: Hong Kong
 region: Central
 category: attraction
@@ -67,37 +64,18 @@ place:
 tags:
   - central
   - museum
-quickAnswer: >-
-  Tai Kwun, the former Central Police Station compound on Hollywood Road, is
-  open daily 8am–11pm and free to wander. It's very popular, so come right at
-  8am or after 7pm to see the granite courtyards and cellblocks without crowds —
-  weekends fill up fast between noon and 7pm. Budget 2–3 hours for the heritage
-  buildings, JC Contemporary art space, and the bars tucked into the old
-  barracks.
+quickAnswer: Tai Kwun, the former Central Police Station compound on Hollywood Road, is open daily 8am–11pm and free to wander. It's very popular, so come right at 8am or after 7pm to see the granite courtyards and cellblocks without crowds. Weekends fill up fast between noon and 7pm. Budget 2–3 hours for the heritage buildings, JC Contemporary art space, and the bars tucked into the old barracks.
 faq:
   - q: Is entry to Tai Kwun free?
-    a: >-
-      Yes, general access to the heritage buildings, courtyards, and most
-      exhibitions is free. Only occasional special ticketed exhibitions charge
-      admission — check signage at the entrance on the day.
+    a: Yes, general access to the heritage buildings, courtyards, and most exhibitions is free. Only occasional special ticketed exhibitions charge admission. Check signage at the entrance on the day.
   - q: What's the nearest MTR station to Tai Kwun?
-    a: >-
-      Central Station (Exit D1) or Sheung Wan Station, both roughly a 10-minute
-      uphill walk. The Central–Mid-Levels Escalator to Hollywood Road is another
-      easy route.
+    a: Central Station (Exit D1) or Sheung Wan Station, both roughly a 10-minute uphill walk. The Central–Mid-Levels Escalator to Hollywood Road is another easy route.
   - q: When is Tai Kwun least crowded?
-    a: >-
-      Right at opening (8am) or after 7pm, on both weekdays and weekends. Avoid
-      the noon–7pm window on weekends, when crowds peak.
+    a: Right at opening (8am) or after 7pm, on both weekdays and weekends. Avoid the noon–7pm window on weekends, when crowds peak.
   - q: How long should I spend at Tai Kwun?
-    a: >-
-      Plan on two to three hours to see the Parade Ground, a couple of
-      exhibitions, and the cellblocks, plus time for a coffee or drink.
+    a: Plan on two to three hours to see the Parade Ground, a couple of exhibitions, and the cellblocks, plus time for a coffee or drink.
   - q: What's nearby if I want to extend the visit?
-    a: >-
-      Upper Lascar Row (Cat Street) antique market and PMQ design center are
-      both about a five-minute walk away, making an easy combined Central
-      heritage route.
+    a: Upper Lascar Row (Cat Street) antique market and PMQ design center are both about a five-minute walk away, making an easy combined Central heritage route.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-30'

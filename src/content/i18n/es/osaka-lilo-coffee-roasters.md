@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: osaka-lilo-coffee-roasters
-srcHash: 'c656e2230e80'
+srcHash: 'fe8d0ce9ee2d'
 title: 'LiLo Coffee Roasters: guía de viaje de Osaka'
 description: LiLo Coffee Roasters es una pequeña cafetería de especialidad muy bien valorada en Nishishinsaibashi, distrito de Chuo, a unos 5-8 minutos a pie de las estaciones de Shinsaibashi o Yotsubashi.
 quickAnswer: LiLo Coffee Roasters es una pequeña cafetería de especialidad muy bien valorada en Nishishinsaibashi, distrito de Chuo, a unos 5-8 minutos a pie de las estaciones de Shinsaibashi o Yotsubashi. Lo recomendable es pedir un café de origen único preparado en V60 o su latte característico. Los precios se mueven en el rango moderado para el café de especialidad en Japón (conviene consultar la carta en el propio local), y conviene reservar entre 20 y 40 minutos, ya que se trata de un espacio compacto, pensado para tomar algo de pie o en la barra, con una clientela local muy fiel (valoración de 4.8 sobre más de 2400 reseñas).

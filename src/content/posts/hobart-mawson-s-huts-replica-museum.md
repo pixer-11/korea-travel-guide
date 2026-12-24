@@ -1,6 +1,6 @@
 ---
 title: "Mawson's Huts Replica Museum: Hobart Travel Guide (4.7★)"
-description: "Mawson's Huts Replica Museum sits on the Hobart waterfront at the corner of Morrison and Argyle Streets. 4.7★ (670 reviews) — what visitors say, hours, and tips."
+description: Mawson's Huts Replica Museum sits on the Hobart waterfront at the corner of Morrison and Argyle Streets. 4.7★ (670 reviews). What visitors say, hours, and tips.
 country: "Australia"
 region: "Hobart"
 category: "attraction"

@@ -1,10 +1,6 @@
 ---
 title: 'Virachey National Park: Banlung Travel Guide (4.3★)'
-description: >-
-  Virachey National Park, northeast of Banlung in Ratanakiri province, is one of
-  Cambodia's largest and wildest protected areas, spanning jungle, grassy
-  lowlands and upland savannah toward the Laos border. 4.3★ (200 reviews) — what
-  visitors say, hours, and tips.
+description: Virachey National Park, northeast of Banlung in Ratanakiri province, is one of Cambodia's largest and wildest protected areas, spanning jungle, grassy lowlands and upland savannah toward the Laos border. 4.3★ (200 reviews). What visitors say, hours, and tips.
 country: Cambodia
 region: Banlung
 category: attraction

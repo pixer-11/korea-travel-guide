@@ -1,10 +1,6 @@
 ---
 title: 'HIDDEN Singapore: Tiong Bahru Travel Guide (4.9★)'
-description: >-
-  HIDDEN Singapore sits at 1092 Lower Delta Rd, a short taxi or bus ride from
-  the Tiong Bahru estate rather than inside its usual shophouse cluster — check
-  the address before you go, since it's easy to assume it's on Yong Siak Street.
-  4.9★ (140 reviews) — what visitors say, hours, and tips.
+description: HIDDEN Singapore sits at 1092 Lower Delta Rd, a short taxi or bus ride from the Tiong Bahru estate rather than inside its usual shophouse cluster. Check the address before you go, since it's easy to assume it's on Yong Siak Street. 4.9★ (140 reviews). What visitors say, hours, and tips.
 country: Singapore
 region: Tiong Bahru
 category: hidden-gem
@@ -34,37 +30,18 @@ place:
 tags:
   - tiong bahru
   - hidden gem
-quickAnswer: >-
-  HIDDEN Singapore sits at 1092 Lower Delta Rd, a short taxi or bus ride from
-  the Tiong Bahru estate rather than inside its usual shophouse cluster — check
-  the address before you go, since it's easy to assume it's on Yong Siak Street.
-  It's open daily from 9am to 5pm, and with only 140 reviews behind its 4.9
-  rating, it's still genuinely under-the-radar. Plan an hour, go on a weekday
-  morning, and pair it with a wander through Tiong Bahru's Art Deco blocks
-  afterward.
+quickAnswer: HIDDEN Singapore sits at 1092 Lower Delta Rd, a short taxi or bus ride from the Tiong Bahru estate rather than inside its usual shophouse cluster. Check the address before you go, since it's easy to assume it's on Yong Siak Street. It's open daily from 9am to 5pm, and with only 140 reviews behind its 4.9 rating, it's still genuinely under-the-radar. Plan an hour, go on a weekday morning, and pair it with a wander through Tiong Bahru's Art Deco blocks afterward.
 faq:
   - q: How do I get to HIDDEN Singapore from Tiong Bahru MRT?
-    a: >-
-      It's not walkable from the estate — take a taxi or ride-hail from Tiong
-      Bahru Station (East-West Line), about 10–15 minutes depending on traffic,
-      to 1092 Lower Delta Rd.
+    a: It's not walkable from the estate. Take a taxi or ride-hail from Tiong Bahru Station (East-West Line), about 10–15 minutes depending on traffic, to 1092 Lower Delta Rd.
   - q: What are the opening hours?
-    a: >-
-      It's open daily, including weekends, from 9:00 AM to 5:00 PM. There's no
-      rest day to plan around.
+    a: It's open daily, including weekends, from 9:00 AM to 5:00 PM. There's no rest day to plan around.
   - q: How long should I spend there?
-    a: >-
-      Around an hour is enough for a proper visit, plus travel time to and from
-      the main Tiong Bahru estate.
+    a: Around an hour is enough for a proper visit, plus travel time to and from the main Tiong Bahru estate.
   - q: Is it busy or a hidden find?
-    a: >-
-      It's genuinely under-the-radar, with just 140 reviews despite a 4.9
-      rating, so expect a quiet, unhurried experience.
+    a: It's genuinely under-the-radar, with just 140 reviews despite a 4.9 rating, so expect a quiet, unhurried experience.
   - q: What else is nearby to combine with a visit?
-    a: >-
-      Pair it with Tiong Bahru Market for hawker food and a stroll along Yong
-      Siak Street through the neighborhood's Art Deco blocks, all a short ride
-      away.
+    a: Pair it with Tiong Bahru Market for hawker food and a stroll along Yong Siak Street through the neighborhood's Art Deco blocks, all a short ride away.
 aiGenerated: true
 draft: true
 updatedDate: '2026-11-22'

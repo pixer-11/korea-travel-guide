@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: cusco-museo-maximo-laura
-srcHash: '087ce7259ea2'
+srcHash: '21565d177884'
 title: 马克西莫·劳拉博物馆（Museo Maximo Laura）：库斯科旅行指南（4.9★）
 description: 马克西莫·劳拉博物馆是一座小型博物馆，专门展出秘鲁当代编织挂毯。博物馆位于库斯科市中心的Santa Catalina Ancha 304，从武器广场（Plaza de Armas）步行过去只要几分钟。这里评分4.9★（309条评价），本文整理了游客评价、开放时间和参观建议。
 quickAnswer: 马克西莫·劳拉博物馆是一座小型博物馆，专门展出秘鲁当代编织挂毯。博物馆位于库斯科市中心的Santa Catalina Ancha 304，离武器广场只有几分钟路程。13:00–14:00和18:00–19:00人最少。周末尽量别在14:00–18:00之间前往。大多数人会在馆内待45分钟到1小时。目前周一至周六营业到20:00。

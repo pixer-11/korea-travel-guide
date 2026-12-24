@@ -1,6 +1,6 @@
 ---
 title: "MUMMA Rooftop Bar: Cancun Travel Guide (4.6★)"
-description: "MUMMA Rooftop Bar is a mid-range rooftop bar and grill on the third floor of Nomads Hotel, Hostel & Rooftop Pool on Avenida Carlos Nader in downtown Cancún (El Centro), well away from the Hotel Zone. 4.6★ (1,250 reviews) — what visitors say, hours, and tips."
+description: MUMMA Rooftop Bar is a mid-range rooftop bar and grill on the third floor of Nomads Hotel, Hostel & Rooftop Pool on Avenida Carlos Nader in downtown Cancún (El Centro), well away from the Hotel Zone. 4.6★ (1,250 reviews). What visitors say, hours, and tips.
 country: "Mexico"
 region: "Cancun"
 category: "attraction"

@@ -1,10 +1,6 @@
 ---
 title: 'Cambridge Market Square: Travel Guide (4.5★)'
-description: >-
-  Cambridge Market Square sits on Market Hill in central Cambridge, beside Great
-  St Mary's Church and a few minutes' walk from King's College, with stalls
-  currently trading 10am–4pm every day. 4.5★ (4,052 reviews) — what visitors
-  say, hours, and tips.
+description: Cambridge Market Square sits on Market Hill in central Cambridge, beside Great St Mary's Church and a few minutes' walk from King's College, with stalls currently trading 10am–4pm every day. 4.5★ (4,052 reviews). What visitors say, hours, and tips.
 country: United Kingdom
 region: Cambridge
 category: hidden-gem

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: da-nang-danang-fine-arts-museum
-srcHash: '5caa64be0a15'
+srcHash: '695d9ebd5373'
 title: 'Museo de Bellas Artes de Da Nang: guía de viaje de Da Nang (4.5★)'
 description: En el número 78 de Lê Duẩn, en el distrito de Hải Châu, el Museo de Bellas Artes de Da Nang queda a pocos minutos a pie del río Han y de la catedral rosa de la ciudad. Con 4.5★ (1,727 reseñas), le contamos qué opinan los visitantes, cuál es su horario y algunos consejos útiles.
 quickAnswer: En el número 78 de Lê Duẩn, en pleno centro de Da Nang (distrito de Hải Châu), se encuentra el Museo de Bellas Artes de Da Nang (Danang Fine Arts Museum), a pocos minutos a pie del río Han y de la catedral rosa de la ciudad. Sus pinturas, esculturas y cerámicas se exponen en un edificio moderno que cuenta con cafetería. Entre semana, la franja de 8am a 9am suele ser la más tranquila; los fines de semana conviene evitar las horas de 9am–12pm y de 2pm–5pm.

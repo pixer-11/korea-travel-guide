@@ -1,6 +1,6 @@
 ---
 title: "YongLe Market: Tainan Travel Guide (4.3★)"
-description: "YongLe Market sits on Guohua Street in Tainan's West Central District, a covered market that is also one of the city's best-known street-food blocks, with stalls selling Tainan snacks, noodle bowls and rice dishes. 4.3★ (11,724 reviews) — what visitors say, hours, and tips."
+description: YongLe Market sits on Guohua Street in Tainan's West Central District, a covered market that is also one of the city's best-known street-food blocks, with stalls selling Tainan snacks, noodle bowls and rice dishes. 4.3★ (11,724 reviews). What visitors say, hours, and tips.
 country: "Taiwan"
 region: "Tainan"
 category: "hidden-gem"

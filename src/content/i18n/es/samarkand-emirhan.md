@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: samarkand-emirhan
-srcHash: '06ba8a6102f8'
+srcHash: 'c0c288baa4d9'
 title: 'EMIRHAN: dónde comer en Samarcanda'
-description: 'EMIRHAN, en Samarcanda (Uzbekistán), es un local nuevo y muy comentado: qué es, dónde está y cómo visitarlo.'
+description: EMIRHAN es un restaurante uzbeko en una terraza de Samarcanda, conocido por sus vistas panorámicas sobre las mezquitas y madrazas históricas de la ciudad durante el día, y sobre un horizonte iluminado por la noche.
 quickAnswer: EMIRHAN es un restaurante uzbeko en una terraza de Samarcanda, conocido por sus vistas panorámicas sobre las mezquitas y madrazas históricas de la ciudad durante el día, y sobre un horizonte iluminado por la noche. Se encuentra cerca del casco histórico de Samarcanda, lo que facilita combinarlo con una visita al Registán y sus alrededores. Lo ideal es reservar mesa a última hora de la tarde o al atardecer, y conviene confirmar directamente los horarios y la disponibilidad antes de ir, ya que al tratarse de un local en pleno auge, los detalles pueden cambiar.
 faq:
   - q: ¿Dónde está ubicado EMIRHAN en Samarcanda?

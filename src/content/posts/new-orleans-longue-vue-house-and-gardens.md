@@ -1,9 +1,6 @@
 ---
 title: 'Longue Vue House and Gardens: New Orleans Travel Guide'
-description: >-
-  Longue Vue House and Gardens is an 8-acre 1940s estate near City Park, mixing
-  a decorative-arts mansion with fountains, ponds and formal gardens. 4.7★ (847
-  reviews) — what visitors say, hours, and tips.
+description: Longue Vue House and Gardens is an 8-acre 1940s estate near City Park, mixing a decorative-arts mansion with fountains, ponds and formal gardens. 4.7★ (847 reviews). What visitors say, hours, and tips.
 country: United States
 region: New Orleans
 category: attraction
@@ -52,35 +49,18 @@ place:
 tags:
   - new orleans
   - historic site
-quickAnswer: >-
-  Longue Vue House and Gardens is an 8-acre 1940s estate near City Park, mixing
-  a decorative-arts mansion with fountains, ponds and formal gardens. It's quiet
-  and under-visited compared to the city's big-name sights — go right at opening
-  (8-9am on weekdays) for the emptiest paths. Budget 90 minutes to two hours for
-  house plus gardens.
+quickAnswer: Longue Vue House and Gardens is an 8-acre 1940s estate near City Park, mixing a decorative-arts mansion with fountains, ponds and formal gardens. It's quiet and under-visited compared to the city's big-name sights. Go right at opening (8-9am on weekdays) for the emptiest paths. Budget 90 minutes to two hours for house plus gardens.
 faq:
   - q: How long should I plan for a visit?
-    a: >-
-      Budget 90 minutes to two hours: about 45-60 minutes for a guided house
-      tour and another 45-60 minutes to walk the 8 acres of gardens at your own
-      pace.
+    a: 'Budget 90 minutes to two hours: about 45-60 minutes for a guided house tour and another 45-60 minutes to walk the 8 acres of gardens at your own pace.'
   - q: When is the quietest time to visit?
-    a: >-
-      Weekdays from 8am to 9am are the calmest hour of the week. On weekends,
-      arrive between 8am and 10am before the 9am-to-4pm rush builds.
+    a: Weekdays from 8am to 9am are the calmest hour of the week. On weekends, arrive between 8am and 10am before the 9am-to-4pm rush builds.
   - q: Do I need a car to get there?
-    a: >-
-      It's easiest with a car, rideshare, or taxi — there's no direct public
-      transit stop, but free on-site parking is available at 7 Bamboo Rd.
+    a: It's easiest with a car, rideshare, or taxi. There's no direct public transit stop, but free on-site parking is available at 7 Bamboo Rd.
   - q: Can I just visit the gardens without the house tour?
-    a: >-
-      Yes, the gardens are open for self-guided walking, while the interior is
-      typically seen via docent-led tour — check the day's tour timing when you
-      arrive.
+    a: Yes, the gardens are open for self-guided walking, while the interior is typically seen via docent-led tour. Check the day's tour timing when you arrive.
   - q: What's nearby if I want to combine visits?
-    a: >-
-      City Park, the New Orleans Museum of Art, and the Botanical Garden are all
-      just minutes away, making Longue Vue an easy add-on to a City Park day.
+    a: City Park, the New Orleans Museum of Art, and the Botanical Garden are all just minutes away, making Longue Vue an easy add-on to a City Park day.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-23'

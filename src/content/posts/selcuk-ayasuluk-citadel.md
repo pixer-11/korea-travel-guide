@@ -1,9 +1,6 @@
 ---
 title: 'Ayasuluk Citadel: Selcuk Travel Guide (4.6★)'
-description: >-
-  Ayasuluk Citadel sits on the hill above Selçuk, wrapped around the Basilica of
-  St. John, and is open daily 9am–4:30pm. 4.6★ (1,456 reviews) — what visitors
-  say, hours, and tips.
+description: Ayasuluk Citadel sits on the hill above Selçuk, wrapped around the Basilica of St. John, and is open daily 9am–4:30pm. 4.6★ (1,456 reviews). What visitors say, hours, and tips.
 country: Turkey
 region: Selcuk
 category: attraction
@@ -55,28 +52,15 @@ quickAnswer: >-
   Ephesus, so mornings right after opening are calm and cool.
 faq:
   - q: What are the opening hours for Ayasuluk Citadel?
-    a: >-
-      It's open every day of the week from 9:00 AM to 4:30 PM, with no variation
-      by day. Confirm locally before visiting in case of seasonal changes.
+    a: It's open every day of the week from 9:00 AM to 4:30 PM, with no variation by day. Confirm locally before visiting in case of seasonal changes.
   - q: How long should I spend at the citadel?
-    a: >-
-      Plan on 45–60 minutes for the walk up, a loop of the walls, and time to
-      look over the inner keep and cisterns.
+    a: Plan on 45–60 minutes for the walk up, a loop of the walls, and time to look over the inner keep and cisterns.
   - q: How do I get to Ayasuluk Citadel from central Selçuk?
-    a: >-
-      It's a 10–15 minute uphill walk from the otogar (bus station), passing the
-      Basilica of St. John on the way to the entrance path near the İsa Bey
-      Mosque.
+    a: It's a 10–15 minute uphill walk from the otogar (bus station), passing the Basilica of St. John on the way to the entrance path near the İsa Bey Mosque.
   - q: Is it worth visiting alongside Ephesus?
-    a: >-
-      Yes — it's about 3km from the main Ephesus site by taxi or dolmuş, and
-      pairs naturally with the Basilica of St. John and the Ephesus Museum for a
-      half-day of history in Selçuk.
+    a: Yes, it's about 3km from the main Ephesus site by taxi or dolmuş, and pairs naturally with the Basilica of St. John and the Ephesus Museum for a half-day of history in Selçuk.
   - q: When is the best time to visit to avoid crowds and heat?
-    a: >-
-      Go right after the 9am opening. It's rarely as crowded as Ephesus, but
-      mornings still offer cooler temperatures and softer light for the exposed
-      walls and paths.
+    a: Go right after the 9am opening. It's rarely as crowded as Ephesus, but mornings still offer cooler temperatures and softer light for the exposed walls and paths.
 aiGenerated: true
 updatedDate: '2026-11-24'
 ---

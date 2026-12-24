@@ -1,9 +1,9 @@
 ---
 lang: zh
 slug: dubai-suteki
-srcHash: '51f9ed3aedcb'
+srcHash: 'fc4a0d3b6ff7'
 title: Sutēki：迪拜美食指南，去哪里吃这家新晋和牛铁板烧
-description: Sutēki 是阿联酋迪拜的一家新晋热门餐厅：介绍它是什么、位于何处，以及如何前往用餐。
+description: Sutēki 是一家以和牛为主打的日式牛排馆，位于迪拜港（Dubai Harbour）的 Harbour House 内，由 AlphaMind Group 打造，灵感源自东京的铁板烧／牛排吧台形式。
 quickAnswer: Sutēki 是一家以和牛为主打的日式牛排馆，位于迪拜港（Dubai Harbour）的 Harbour House 内，由 AlphaMind Group 打造，灵感源自东京的铁板烧／牛排吧台形式。考虑到滨海的选址和主打高端牛肉的定位，这里更适合作为提前预订的晚餐目的地，而不建议临时到店碰运气。营业时间、菜单和预订政策目前尚未固定在公开信息中，出发前请直接向餐厅确认最新情况。
 faq:
   - q: Sutēki 具体位于哪里？

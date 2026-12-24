@@ -1,6 +1,6 @@
 ---
 title: "Amarbayasgalant Monastery: Darkhan Travel Guide (4.6★)"
-description: "Amarbayasgalant Monastery is a Qing-era Buddhist complex founded in 1727, set in the remote Iven Valley of Selenge Province and usually reached by road from Darkhan. 4.6★ (296 reviews) — what visitors say, hours, and tips."
+description: Amarbayasgalant Monastery is a Qing-era Buddhist complex founded in 1727, set in the remote Iven Valley of Selenge Province and usually reached by road from Darkhan. 4.6★ (296 reviews). What visitors say, hours, and tips.
 country: "Mongolia"
 region: "Darkhan"
 category: "attraction"

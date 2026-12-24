@@ -1,10 +1,6 @@
 ---
 title: 'Xingqinggong Park: Xi''an Travel Guide (4.6★)'
-description: >-
-  Xingqinggong Park sits on the eastern edge of Xi'an's Beilin District, on the
-  site of Tang emperor Xuanzong's former palace grounds, and it stays well below
-  the crowds you'll find at the Terracotta Warriors or the Bell Tower. 4.6★ (110
-  reviews) — what visitors say, hours, and tips.
+description: Xingqinggong Park sits on the eastern edge of Xi'an's Beilin District, on the site of Tang emperor Xuanzong's former palace grounds, and it stays well below the crowds you'll find at the Terracotta Warriors or the Bell Tower. 4.6★ (110 reviews). What visitors say, hours, and tips.
 country: China
 region: Xi'an
 category: attraction

@@ -1,6 +1,6 @@
 ---
 title: "Museo de Arte de Tigre: Travel Guide (4.7★)"
-description: "The Museo de Arte de Tigre sits on Paseo Victorica in Tigre, about an hour north of Buenos Aires, inside the riverfront Belle Époque Tigre Club building from 1912, and it holds a collection of Argentine art. 4.7★ (17,079 reviews) — what visitors say, hours, and tips."
+description: The Museo de Arte de Tigre sits on Paseo Victorica in Tigre, about an hour north of Buenos Aires, inside the riverfront Belle Époque Tigre Club building from 1912, and it holds a collection of Argentine art. 4.7★ (17,079 reviews). What visitors say, hours, and tips.
 country: "Argentina"
 region: "Tigre"
 category: "hidden-gem"

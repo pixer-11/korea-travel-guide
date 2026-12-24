@@ -1,10 +1,6 @@
 ---
 title: 'Fish Frenzy: Where to Eat in Hobart (4.3★)'
-description: >-
-  Fish Frenzy sits on Elizabeth Street Pier in Sullivans Cove, Hobart's
-  waterfront, and serves chips in a cone with fried or grilled seafood plates in
-  an old warehouse looking over the pier. 4.3★ (2,295 reviews) — what visitors
-  say, hours, and tips.
+description: Fish Frenzy sits on Elizabeth Street Pier in Sullivans Cove, Hobart's waterfront, and serves chips in a cone with fried or grilled seafood plates in an old warehouse looking over the pier. 4.3★ (2,295 reviews). What visitors say, hours, and tips.
 country: Australia
 region: Hobart
 category: restaurant

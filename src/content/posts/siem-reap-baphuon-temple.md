@@ -1,9 +1,6 @@
 ---
 title: 'Baphuon Temple: Siem Reap Travel Guide (4.7★)'
-description: >-
-  Baphuon Temple sits inside Angkor Thom, just north of the Bayon and a short
-  walk from the Elephant Terrace, open daily 5:00 AM–6:30 PM. 4.7★ (2,239
-  reviews) — what visitors say, hours, and tips.
+description: Baphuon Temple sits inside Angkor Thom, just north of the Bayon and a short walk from the Elephant Terrace, open daily 5:00 AM–6:30 PM. 4.7★ (2,239 reviews). What visitors say, hours, and tips.
 country: Cambodia
 region: Siem Reap
 category: attraction
@@ -56,26 +53,15 @@ quickAnswer: >-
   steep climb, and wear shoes with grip.
 faq:
   - q: How much time should I spend at Baphuon Temple?
-    a: >-
-      Plan for 30-45 minutes, including the climb up and down the steep summit
-      staircase and time to walk the base.
+    a: Plan for 30-45 minutes, including the climb up and down the steep summit staircase and time to walk the base.
   - q: Is Baphuon Temple included in the Angkor Pass?
-    a: >-
-      Yes — there's no separate ticket. Any valid Angkor Archaeological Park
-      pass (1-day, 3-day, or 7-day) covers entry.
+    a: Yes, there's no separate ticket. Any valid Angkor Archaeological Park pass (1-day, 3-day, or 7-day) covers entry.
   - q: What's the best time of day to visit Baphuon?
-    a: >-
-      Right after the 5:00 AM opening or later in the afternoon, around 4-5 PM,
-      when tour groups have thinned out from the mid-morning rush through Angkor
-      Thom.
+    a: Right after the 5:00 AM opening or later in the afternoon, around 4-5 PM, when tour groups have thinned out from the mid-morning rush through Angkor Thom.
   - q: Is the climb to the top difficult?
-    a: >-
-      The stairs are steep but fitted with a modern handrail. Wear closed,
-      grippy shoes and take it slowly, especially on the descent.
+    a: The stairs are steep but fitted with a modern handrail. Wear closed, grippy shoes and take it slowly, especially on the descent.
   - q: What's nearby if I want to keep exploring Angkor Thom?
-    a: >-
-      The Bayon is a 5-minute walk southeast, and the Terrace of the Elephants
-      and Terrace of the Leper King are just north of Baphuon.
+    a: The Bayon is a 5-minute walk southeast, and the Terrace of the Elephants and Terrace of the Leper King are just north of Baphuon.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-25'

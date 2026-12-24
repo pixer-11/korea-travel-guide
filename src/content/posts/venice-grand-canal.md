@@ -44,28 +44,15 @@ quickAnswer: >-
   longer if you hop off at Rialto or the Salute.
 faq:
   - q: What's the best way to see the Grand Canal without a tour?
-    a: >-
-      Ride ACTV vaporetto Line 1 end to end — it stops at nearly every dock and
-      costs the same as a single transit ticket. Sit near the bow for the
-      clearest views.
+    a: Ride ACTV vaporetto Line 1 end to end. It stops at nearly every dock and costs the same as a single transit ticket. Sit near the bow for the clearest views.
   - q: How long does it take to see the whole canal?
-    a: >-
-      A one-way Line 1 vaporetto ride from the train station to San Marco takes
-      roughly 40-45 minutes; add extra time if you hop off at Rialto or the
-      Salute.
+    a: A one-way Line 1 vaporetto ride from the train station to San Marco takes roughly 40-45 minutes; add extra time if you hop off at Rialto or the Salute.
   - q: Is a gondola ride necessary to experience the canal?
-    a: >-
-      No — it's a romantic but pricier option best done in early evening light.
-      The vaporetto gives you the same views at a much lower cost.
+    a: No, it's a romantic but pricier option best done in early evening light. The vaporetto gives you the same views at a much lower cost.
   - q: When is the Grand Canal least crowded?
-    a: >-
-      Before 9am and in the hour after sunset, when boat traffic and dock queues
-      both thin out noticeably compared to midday and afternoon.
+    a: Before 9am and in the hour after sunset, when boat traffic and dock queues both thin out noticeably compared to midday and afternoon.
   - q: What are the main landmarks to watch for from the water?
-    a: >-
-      Ponte di Rialto, Ponte dell'Accademia, Ca' d'Oro, Santa Maria della
-      Salute, and the Palazzo Venier dei Leoni (Peggy Guggenheim Collection) are
-      the standouts along the route.
+    a: Ponte di Rialto, Ponte dell'Accademia, Ca' d'Oro, Santa Maria della Salute, and the Palazzo Venier dei Leoni (Peggy Guggenheim Collection) are the standouts along the route.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-20'

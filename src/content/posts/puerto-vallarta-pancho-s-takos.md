@@ -1,9 +1,6 @@
 ---
 title: 'Pancho''s Takos: Where to Eat in Puerto Vallarta (4.5★)'
-description: >-
-  Pancho's Takos is a busy, moderately priced taco restaurant at Basilio Badillo
-  162 in Puerto Vallarta's Zona Romántica. 4.5★ (5,309 reviews) — what visitors
-  say, hours, and tips.
+description: Pancho's Takos is a busy, moderately priced taco restaurant at Basilio Badillo 162 in Puerto Vallarta's Zona Romántica. 4.5★ (5,309 reviews). What visitors say, hours, and tips.
 country: Mexico
 region: Puerto Vallarta
 category: restaurant

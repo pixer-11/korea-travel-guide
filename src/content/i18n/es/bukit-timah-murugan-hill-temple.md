@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bukit-timah-murugan-hill-temple
-srcHash: '8b05865760bf'
+srcHash: '37d587690d63'
 title: 'Templo Murugan Hill: guía de viaje de Bukit Timah (4,7★)'
 description: 'El Templo Murugan Hill se encuentra en Upper Bukit Timah Road, en el distrito de Bukit Timah, recostado contra la base de la colina, cerca de la reserva natural. 4,7★ (1.342 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Templo Murugan Hill se encuentra en Upper Bukit Timah Road, en el distrito de Bukit Timah, recostado contra la base de la colina, cerca de la reserva natural. Abre todos los días solo en dos franjas horarias, de 7:00 a 11:45 y de 18:00 a 20:45, así que conviene organizar la visita en torno a esos dos tramos. Los fines de semana, entre las 9:00 y las 20:00, se registra la mayor afluencia, sobre todo en fechas de festivales, por lo que una mañana entre semana es la opción más tranquila.

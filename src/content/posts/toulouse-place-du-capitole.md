@@ -1,6 +1,6 @@
 ---
 title: "Place du Capitole: Toulouse Travel Guide (4.6★)"
-description: "Place du Capitole is the main square of central Toulouse, a huge open space faced by the pink-brick and stone Capitole, which serves as both city hall and opera house. 4.6★ (32,995 reviews) — what visitors say, hours, and tips."
+description: Place du Capitole is the main square of central Toulouse, a huge open space faced by the pink-brick and stone Capitole, which serves as both city hall and opera house. 4.6★ (32,995 reviews). What visitors say, hours, and tips.
 country: "France"
 region: "Toulouse"
 category: "hidden-gem"

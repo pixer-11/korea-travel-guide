@@ -1,9 +1,6 @@
 ---
 title: 'Taichung Second Market: Travel Guide (4.2★)'
-description: >-
-  Taichung Second Market is a century-old covered market in Central District,
-  packed with noodle stalls, meatball vendors and dry-goods shops. 4.2★ (22,187
-  reviews) — what visitors say, hours, and tips.
+description: Taichung Second Market is a century-old covered market in Central District, packed with noodle stalls, meatball vendors and dry-goods shops. 4.2★ (22,187 reviews). What visitors say, hours, and tips.
 country: Taiwan
 region: Taichung
 category: hidden-gem
@@ -66,12 +63,7 @@ place:
 tags:
   - taichung
   - local market
-quickAnswer: >-
-  Taichung Second Market is a century-old covered market in Central District,
-  packed with noodle stalls, meatball vendors and dry-goods shops. It's open
-  every day except Monday, 7:30am–3:30pm — go right at opening on a weekday to
-  beat the crowds, since weekends from 9am to 3pm get genuinely packed. Budget
-  an hour, come hungry, and bring small cash.
+quickAnswer: Taichung Second Market is a century-old covered market in Central District, packed with noodle stalls, meatball vendors and dry-goods shops. It's open every day except Monday, 7:30am–3:30pm. Go right at opening on a weekday to beat the crowds, since weekends from 9am to 3pm get genuinely packed. Budget an hour, come hungry, and bring small cash.
 faq:
   - q: What are the opening hours?
     a: >-

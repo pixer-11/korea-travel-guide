@@ -1,10 +1,6 @@
 ---
 title: 'Balboa Park: San Diego Travel Guide (4.8★)'
-description: >-
-  Balboa Park is San Diego's 1,200-acre cultural heart — a walkable cluster of
-  Spanish Colonial Revival buildings holding the San Diego Zoo, 17 museums,
-  gardens, and theaters, all free to wander. 4.8★ (79,763 reviews) — what
-  visitors say, hours, and tips.
+description: Balboa Park is San Diego's 1,200-acre cultural heart — a walkable cluster of Spanish Colonial Revival buildings holding the San Diego Zoo, 17 museums, gardens, and theaters, all free to wander. 4.8★ (79,763 reviews). What visitors say, hours, and tips.
 country: United States
 region: San Diego
 category: attraction

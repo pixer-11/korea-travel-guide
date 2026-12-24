@@ -1,9 +1,6 @@
 ---
 title: 'Hong Kong Heritage Museum: Sha Tin Travel Guide (4.3★)'
-description: >-
-  The Hong Kong Heritage Museum sits in Sha Tin, New Territories, beside the
-  Shing Mun River, and it's one of the territory's largest, most-visited
-  museums. 4.3★ (7,982 reviews) — what visitors say, hours, and tips.
+description: The Hong Kong Heritage Museum sits in Sha Tin, New Territories, beside the Shing Mun River, and it's one of the territory's largest, most-visited museums. 4.3★ (7,982 reviews). What visitors say, hours, and tips.
 country: Hong Kong
 region: Sha Tin
 category: attraction
@@ -50,26 +47,15 @@ quickAnswer: >-
   galleries.
 faq:
   - q: Is the Hong Kong Heritage Museum actually in Jordan?
-    a: >-
-      No — it's in Sha Tin, New Territories, about 30-40 minutes from Jordan via
-      Che Kung Temple Station on the East Rail Line.
+    a: No, it's in Sha Tin, New Territories, about 30-40 minutes from Jordan via Che Kung Temple Station on the East Rail Line.
   - q: What are the opening hours?
-    a: >-
-      10am-6pm Wednesday to Friday, 10am-7pm on weekends, and 10am-6pm on
-      Monday. It's closed all day Tuesday.
+    a: 10am-6pm Wednesday to Friday, 10am-7pm on weekends, and 10am-6pm on Monday. It's closed all day Tuesday.
   - q: How long should I spend there?
-    a: >-
-      Plan on two to three hours to see the Bruce Lee exhibition, Cantonese
-      Opera Heritage Hall, and New Territories galleries properly.
+    a: Plan on two to three hours to see the Bruce Lee exhibition, Cantonese Opera Heritage Hall, and New Territories galleries properly.
   - q: When is the best time to visit to avoid crowds?
-    a: >-
-      Weekday mornings right at the 10am opening are calmest. It's a very
-      popular museum, so weekend afternoons and school-holiday periods get busy
-      fast.
+    a: Weekday mornings right at the 10am opening are calmest. It's a very popular museum, so weekend afternoons and school-holiday periods get busy fast.
   - q: What's nearby if I want to combine the visit with something else?
-    a: >-
-      New Town Plaza shopping mall and the Shing Mun River promenade are both a
-      short walk from the museum, near Sha Tin Station.
+    a: New Town Plaza shopping mall and the Shing Mun River promenade are both a short walk from the museum, near Sha Tin Station.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-09'

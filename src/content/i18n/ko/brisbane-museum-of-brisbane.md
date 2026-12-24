@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: brisbane-museum-of-brisbane
-srcHash: 'a3922d91843a'
+srcHash: '8996f05c1407'
 title: 브리즈번 박물관 여행 가이드 (4.5★)
 description: 브리즈번 박물관은 브리즈번 도심의 킹 조지 스퀘어를 마주한 브리즈번 시청(64 Adelaide St) 3층에 있으며, 매일 오전 10시부터 오후 5시까지 문을 엽니다. 평점 4.5★(리뷰 3,540건)을 받은 이곳의 방문객 후기와 운영 시간, 관람 팁을 정리했습니다.
 quickAnswer: 브리즈번 박물관(Museum of Brisbane)은 브리즈번 도심의 킹 조지 스퀘어(King George Square)를 마주한 브리즈번 시청(64 Adelaide St) 3층에 있습니다. 운영 시간은 매일 오전 10시부터 오후 5시까지입니다. 주말에는 오전 10시부터 11시 사이가 가장 한산합니다. 시계탑 투어 자리를 잡기에도 이때가 가장 좋습니다.

@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: san-francisco-golden-gate-bridge
-srcHash: 'd0936ef3a275'
+srcHash: '796be73c29a1'
 title: 'Puente Golden Gate: Guía de viaje de San Francisco'
-description: Camina o pedalea por el Puente Golden Gate desde el Welcome Center gratuito en el lado de San Francisco (sureste) — el cruce peatonal de 1.7 millas hasta Vista Point, en Marin, toma entre 45 y 60 minutos a pie en cada dirección, o unos 20-30 minutos en bicicleta de ida.
-quickAnswer: Camina o pedalea por el Puente Golden Gate desde el Welcome Center gratuito en el lado de San Francisco (sureste) — el cruce peatonal de 1.7 millas hasta Vista Point, en Marin, toma entre 45 y 60 minutos a pie en cada dirección, o unos 20-30 minutos en bicicleta de ida. Ve temprano por la mañana o justo antes del atardecer para conseguir la mejor luz y menos niebla; el puente y el Welcome Center son gratuitos, aunque pagarás peaje solo si conduces hacia el sur, en dirección a la ciudad.
+description: 'Camina o pedalea por el Puente Golden Gate desde el Welcome Center gratuito en el lado de San Francisco (sureste): el cruce peatonal de 1.7 millas hasta Vista Point, en Marin, toma entre 45 y 60 minutos a pie en cada dirección, o unos 20-30 minutos en bicicleta de ida.'
+quickAnswer: 'Camina o pedalea por el Puente Golden Gate desde el Welcome Center gratuito en el lado de San Francisco (sureste): el cruce peatonal de 1.7 millas hasta Vista Point, en Marin, toma entre 45 y 60 minutos a pie en cada dirección, o unos 20-30 minutos en bicicleta de ida. Ve temprano por la mañana o justo antes del atardecer para conseguir la mejor luz y menos niebla; el puente y el Welcome Center son gratuitos, aunque pagarás peaje solo si conduces hacia el sur, en dirección a la ciudad.'
 faq:
   - q: ¿Es gratis visitar el Puente Golden Gate?
-    a: Sí — caminar, andar en bicicleta y visitar el Welcome Center son actividades totalmente gratuitas. Solo los conductores que se dirigen hacia el sur, hacia San Francisco, pagan un peaje, cobrado de forma electrónica, sin opción de pago en efectivo en la caseta.
+    a: Sí, caminar, andar en bicicleta y visitar el Welcome Center son actividades totalmente gratuitas. Solo los conductores que se dirigen hacia el sur, hacia San Francisco, pagan un peaje, cobrado de forma electrónica, sin opción de pago en efectivo en la caseta.
   - q: ¿Cuánto tiempo toma cruzarlo a pie?
     a: La acera peatonal mide unas 1.7 millas de ida; la mayoría de los visitantes tardan entre 45 minutos y una hora en cada dirección, más si se detienen a tomar fotos.
   - q: ¿Cuál es el mejor momento para ver el puente sin niebla?
@@ -40,7 +40,7 @@ El propio Golden Gate Bridge Welcome Center tiene exhibiciones sobre la construc
 
 ## Cuándo ir
 
-La niebla es la variable determinante aquí —el puente es famoso por desaparecer entre ella, especialmente en las tardes de verano, cuando la niebla marina avanza a través del estrecho del Golden Gate. Para las vistas más despejadas, procura ir temprano por la mañana (antes de las 10 a.m.) o durante la hora previa al atardecer, y considera septiembre y octubre, cuando San Francisco suele tener el clima más cálido y despejado del año.
+La niebla es la variable determinante aquí. El puente es famoso por desaparecer entre ella, especialmente en las tardes de verano, cuando la niebla marina avanza a través del estrecho del Golden Gate. Para las vistas más despejadas, procura ir temprano por la mañana (antes de las 10 a.m.) o durante la hora previa al atardecer, y considera septiembre y octubre, cuando San Francisco suele tener el clima más cálido y despejado del año.
 
 Sin importar la temporada, vístete en capas y espera viento en la plataforma del puente —ahí siempre hace más frío y hay más brisa que en la ciudad, apenas a una milla de distancia.
 

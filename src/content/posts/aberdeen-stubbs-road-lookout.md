@@ -1,6 +1,6 @@
 ---
 title: "Stubbs Road Lookout: Aberdeen Travel Guide (4.3★)"
-description: "Stubbs Road Lookout is a free roadside viewing platform on Stubbs Road, high on the ridge above Happy Valley. 4.3★ (424 reviews) — what visitors say, hours, and tips."
+description: Stubbs Road Lookout is a free roadside viewing platform on Stubbs Road, high on the ridge above Happy Valley. 4.3★ (424 reviews). What visitors say, hours, and tips.
 country: "Hong Kong"
 region: "Aberdeen"
 category: "attraction"

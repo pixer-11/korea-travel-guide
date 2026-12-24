@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: matamata-the-green-dragon-inn
-srcHash: '8a691c2a454c'
+srcHash: 'a3ed28260064'
 title: 'The Green Dragon Inn: dónde comer en Matamata (4.8★)'
 description: En pleno set de rodaje de Hobbiton, cerca de Matamata, funciona de verdad la taberna The Green Dragon Inn. Con 4.8★ y 5,736 reseñas, aquí encontrará la opinión de los visitantes, los horarios y algunos consejos.
 quickAnswer: Dentro del set de rodaje de Hobbiton (Hobbiton Movie Set), cerca de Matamata, se encuentra The Green Dragon Inn, una taberna que funciona de verdad. Solo se accede a ella con una visita guiada de Hobbiton reservada de antemano. El recorrido termina aquí, y la entrada incluye una bebida de la gama Southfarthing. Quien quiera hacer una comida completa en la posada deberá reservar con mucha antelación alguna de las visitas gastronómicas de Hobbiton, como el Evening Banquet Tour, ya que este es uno de los lugares más visitados de Waikato.

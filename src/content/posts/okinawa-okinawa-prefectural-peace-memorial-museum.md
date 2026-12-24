@@ -1,10 +1,6 @@
 ---
 title: 'Okinawa Prefectural Peace Memorial Museum: Travel Guide'
-description: >-
-  The Okinawa Prefectural Peace Memorial Museum sits inside Peace Memorial Park
-  in Mabuni, Itoman City, at the southern tip of Okinawa where the Battle of
-  Okinawa's final fighting took place. 4.5★ (2,031 reviews) — what visitors say,
-  hours, and tips.
+description: The Okinawa Prefectural Peace Memorial Museum sits inside Peace Memorial Park in Mabuni, Itoman City, at the southern tip of Okinawa where the Battle of Okinawa's final fighting took place. 4.5★ (2,031 reviews). What visitors say, hours, and tips.
 country: Japan
 region: Okinawa
 category: attraction
@@ -64,13 +60,7 @@ place:
 tags:
   - okinawa
   - museum
-quickAnswer: >-
-  The Okinawa Prefectural Peace Memorial Museum sits inside Peace Memorial Park
-  in Mabuni, Itoman City, at the southern tip of Okinawa where the Battle of
-  Okinawa's final fighting took place. It's open daily 9am–5pm, and the quietest
-  window to visit is 9am–11am on any day of the week — weekends get busy from
-  noon to 4pm. Budget at least two hours, and pair it with the adjacent
-  Cornerstone of Peace monument and the Peace Memorial Hall.
+quickAnswer: The Okinawa Prefectural Peace Memorial Museum sits inside Peace Memorial Park in Mabuni, Itoman City, at the southern tip of Okinawa where the Battle of Okinawa's final fighting took place. It's open daily 9am–5pm, and the quietest window to visit is 9am–11am on any day of the week. Weekends get busy from noon to 4pm. Budget at least two hours, and pair it with the adjacent Cornerstone of Peace monument and the Peace Memorial Hall.
 faq:
   - q: How long should I spend at the Okinawa Prefectural Peace Memorial Museum?
     a: >-

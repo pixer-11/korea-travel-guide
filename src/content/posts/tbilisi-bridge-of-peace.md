@@ -1,6 +1,6 @@
 ---
 title: "Bridge of Peace: Tbilisi Travel Guide (4.7★)"
-description: "The Bridge of Peace in Tbilisi's Old Town is a steel-and-glass footbridge over the Mtkvari (Kura) River, linking the old Baratashvili and Erekle II side with Rike Park. 4.7★ (18,834 reviews) — what visitors say, hours, and tips."
+description: The Bridge of Peace in Tbilisi's Old Town is a steel-and-glass footbridge over the Mtkvari (Kura) River, linking the old Baratashvili and Erekle II side with Rike Park. 4.7★ (18,834 reviews). What visitors say, hours, and tips.
 country: "Georgia"
 region: "Tbilisi"
 category: "attraction"

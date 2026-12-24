@@ -1,10 +1,6 @@
 ---
 title: 'Ankara Painting and Sculpture Museum: Travel Guide (4.7★)'
-description: >-
-  The Ankara Painting and Sculpture Museum, tucked into the Hacettepe district
-  near Ulus, is Turkey's oldest state collection of modern art, open daily
-  except Monday from 9am to 5:30pm. 4.7★ (3,896 reviews) — what visitors say,
-  hours, and tips.
+description: The Ankara Painting and Sculpture Museum, tucked into the Hacettepe district near Ulus, is Turkey's oldest state collection of modern art, open daily except Monday from 9am to 5:30pm. 4.7★ (3,896 reviews). What visitors say, hours, and tips.
 country: Turkey
 region: Ankara
 category: attraction

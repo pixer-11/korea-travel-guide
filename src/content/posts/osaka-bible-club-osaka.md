@@ -1,6 +1,6 @@
 ---
 title: 'Bible Club: Osaka Travel Guide'
-description: 'Bible Club Osaka in Osaka, Japan — a new/trending spot: what it is, where it is, and how to visit.'
+description: Bible Club is a retro American-style cocktail bar tucked into the Shinsaibashi/Namba nightlife district of Osaka, currently riding a spot on the 2026 Asia's 100 Best Bars list.
 country: Japan
 region: Osaka
 category: trendy
@@ -8,7 +8,7 @@ pubDate: '2026-08-05'
 tags:
   - osaka
   - new & trending
-quickAnswer: Bible Club is a retro American-style cocktail bar tucked into the Shinsaibashi/Namba nightlife district of Osaka, currently riding a spot on the 2026 Asia's 100 Best Bars list. It's best visited on a weeknight for a slower, more conversational pace at the bar counter — go for the rare-spirits pours and the atmosphere, not a quick in-and-out drink. Book ahead if you can, and confirm current hours before you set out, since a bar this buzzed-about tends to shift its reservation policy as demand grows.
+quickAnswer: Bible Club is a retro American-style cocktail bar tucked into the Shinsaibashi/Namba nightlife district of Osaka, currently riding a spot on the 2026 Asia's 100 Best Bars list. It's best visited on a weeknight for a slower, more conversational pace at the bar counter. Go for the rare-spirits pours and the atmosphere, not a quick in-and-out drink. Book ahead if you can, and confirm current hours before you set out, since a bar this buzzed-about tends to shift its reservation policy as demand grows.
 faq:
   - q: How do I get to Bible Club in Osaka?
     a: It's in the Shinsaibashi/Namba entertainment district, walkable from Shinsaibashi Station (Midosuji Line) or Namba Station (Midosuji, Sennichimae, and Nankai lines). Use a map app for the final stretch, as the surrounding lanes are dense and easy to mix up.
@@ -19,7 +19,7 @@ faq:
   - q: What time should I go?
     a: It's built for a late-evening, unhurried visit rather than a quick daytime drink. Confirm the current opening hours directly before planning your night, as they aren't fixed here.
   - q: Is it within walking distance of other Osaka sights?
-    a: Yes — it's in the same Shinsaibashi/Namba pocket as Dotonbori canal, the Glico sign, and the Shinsaibashi-suji shopping arcade, so it pairs easily with an evening of sightseeing and dinner nearby.
+    a: Yes, it's in the same Shinsaibashi/Namba pocket as Dotonbori canal, the Glico sign, and the Shinsaibashi-suji shopping arcade, so it pairs easily with an evening of sightseeing and dinner nearby.
 aiGenerated: true
 heroImage:
   url: https://fastly.4sqi.net/img/general/original/18716772_H42om-DrVwC_bydgD3YnrZsdo1i0oDUBktMSH7Zn3Zg.jpg

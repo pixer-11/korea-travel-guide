@@ -1,6 +1,6 @@
 ---
 title: "Parrocchia di S. Giovanni Battista Duomo di Monza: Travel Guide"
-description: "The Parrocchia di S. Giovanni Battista Duomo di Monza is Monza's cathedral, on Piazza Duomo in the old centre, a 15-minute walk from Monza station, and home to the Iron Crown of Lombardy. 4.7★ (6,385 reviews) — what visitors say, hours, and tips."
+description: The Parrocchia di S. Giovanni Battista Duomo di Monza is Monza's cathedral, on Piazza Duomo in the old centre, a 15-minute walk from Monza station, and home to the Iron Crown of Lombardy. 4.7★ (6,385 reviews). What visitors say, hours, and tips.
 country: "Italy"
 region: "Monza"
 category: "attraction"

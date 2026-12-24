@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: almaty-central-state-museum-of-the-republic-of-kazakhstan
-srcHash: '5b4edc4ad48d'
+srcHash: 'ebcdf1a6ba33'
 title: 'Museo Central Estatal de la República de Kazajistán: guía de viaje de Almaty'
 description: 'A pocos minutos a pie cuesta arriba desde la plaza de la República, en Samal-1, 44 (Almaty), se encuentra el Museo Central Estatal de la República de Kazajistán. Valoración de 4.3★ (3,729 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: 'A pocos minutos a pie cuesta arriba desde la plaza de la República, en Samal-1, 44 (Almaty), se encuentra el Museo Central Estatal de la República de Kazajistán. Ningún otro lugar del país ofrece un recorrido tan amplio por su historia: del oro saka y la arqueología de la estepa a las yurtas y la etapa de la independencia. Calcule entre 2–3 horas de visita. Por ahora cierra los martes. Los fines de semana conviene llegar antes de las 11am, ya que la mayor afluencia suele concentrarse entre las 11am–6pm.'

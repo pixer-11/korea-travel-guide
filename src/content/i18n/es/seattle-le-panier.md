@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: seattle-le-panier
-srcHash: '062b23454252'
+srcHash: '20c69758f151'
 title: 'Le Panier: guía de viaje de Seattle (4,7★)'
 description: 'Le Panier es una panadería de estilo francés ubicada en Pike Place, dentro del mercado Pike Place Market de Seattle, conocida sobre todo por sus shortbread de lavanda y sus torres de macarons. 4,7★ (3.163 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: Le Panier es una panadería de estilo francés ubicada en Pike Place, dentro del mercado Pike Place Market de Seattle, conocida sobre todo por sus shortbread de lavanda y sus torres de macarons. Abre todos los días de 7am a 6pm, y el momento más tranquilo para visitarla es justo a la apertura entre semana; los fines de semana se mantiene concurrida desde las 9am hasta casi la hora de cierre, y solo baja el ritmo en la última hora antes de las 6pm. Durante casi todo el día hay que contar con una pequeña fila en la acera; se acepta tanto efectivo como tarjeta, y el servicio es en mostrador, sin mesas.

@@ -69,28 +69,15 @@ quickAnswer: >-
   than weekend evenings, when the narrow streets fill with young locals.
 faq:
   - q: How do I get to Jeonpo Cafe Street by subway?
-    a: >-
-      Take Line 1 or Line 2 to Seomyeon Station, then walk about 10-15 minutes
-      east into Busanjin District toward Dongcheon-ro. There's no single main
-      entrance, so following a map app from the station is easiest.
+    a: Take Line 1 or Line 2 to Seomyeon Station, then walk about 10-15 minutes east into Busanjin District toward Dongcheon-ro. There's no single main entrance, so following a map app from the station is easiest.
   - q: How much time should I plan for a visit?
-    a: >-
-      Two to three hours is typical for wandering, browsing a few cafes, and
-      stopping for coffee or dessert without rushing.
+    a: Two to three hours is typical for wandering, browsing a few cafes, and stopping for coffee or dessert without rushing.
   - q: When is the best time to visit to avoid crowds?
-    a: >-
-      Weekday afternoons, roughly 2-5 PM, are noticeably quieter than weekend
-      evenings, when the street fills with young locals and lines form outside
-      popular cafes.
+    a: Weekday afternoons, roughly 2-5 PM, are noticeably quieter than weekend evenings, when the street fills with young locals and lines form outside popular cafes.
   - q: Is Jeonpo Cafe Street good for a nighttime visit too?
-    a: >-
-      Yes — after early evening, several cafes give way to small bars and
-      terrace spots, making it a low-key nightlife area popular with Busan's
-      younger crowd.
+    a: Yes, after early evening, several cafes give way to small bars and terrace spots, making it a low-key nightlife area popular with Busan's younger crowd.
   - q: What's nearby if I want to combine this with shopping?
-    a: >-
-      Seomyeon, Busan's major shopping and dining district with Lotte Department
-      Store and underground arcades, is just a short walk from the cafe street.
+    a: Seomyeon, Busan's major shopping and dining district with Lotte Department Store and underground arcades, is just a short walk from the cafe street.
 aiGenerated: true
 draft: true
 updatedDate: '2026-12-22'
@@ -107,11 +94,11 @@ Locals often name it in the same breath as Seoul's Yeonnam-dong or Seongsu-dong 
 
 The street sits in Busanjin District at 92 Dongcheon-ro, wedged between the Seomyeon and Jeonpo neighborhoods. The most reliable approach is Seomyeon Station, served by both Line 1 and Line 2 — from there it's roughly a 10-15 minute walk east through smaller side streets. Exit toward Jeonpo-dong (signage near exits 7 or 8 typically points walkers in the right direction, though it's worth checking a map app on the spot since exit numbering details can shift).
 
-Taxis from central Busan or from Busan Station are inexpensive and useful if you're arriving with luggage or in the evening. There's no single "entrance" to the cafe street — it's really a loose grid of a few parallel lanes, so wandering is part of the experience.
+Taxis from central Busan or from Busan Station are inexpensive and useful if you're arriving with luggage or in the evening. There's no single "entrance" to the cafe street. It's really a loose grid of a few parallel lanes, so wandering is part of the experience.
 
 ## What to see and eat
 
-Expect a mix of minimalist Scandinavian-style coffee bars, retro-themed cafes with vintage furniture, dessert specialists doing elaborate cakes and soft-serve, and a handful of brunch spots serving Western-style egg dishes and toast. Many cafes rotate seasonal menus and signature drinks, so it's worth popping into two or three rather than committing to the first one you see — a common visitor mistake is settling too quickly on a crowded spot near the main entrance when quieter, equally good cafes sit one block over.
+Expect a mix of minimalist Scandinavian-style coffee bars, retro-themed cafes with vintage furniture, dessert specialists doing elaborate cakes and soft-serve, and a handful of brunch spots serving Western-style egg dishes and toast. Many cafes rotate seasonal menus and signature drinks, so it's worth popping into two or three rather than committing to the first one you see. A common visitor mistake is settling too quickly on a crowded spot near the main entrance when quieter, equally good cafes sit one block over.
 
 As evening falls, the area shifts character: small bars, some with rooftop or terrace seating, take over from the coffee crowd, and Jeonpo becomes a low-key nightlife pocket popular with Busan's 20- and 30-something crowd rather than a tourist-heavy strip.
 
@@ -123,6 +110,6 @@ If photography is a priority, soft late-afternoon light works well on the brick 
 
 ## Nearby and tips
 
-Seomyeon itself, just a short walk away, is Busan's major shopping and dining hub, so it's easy to pair a Jeonpo cafe crawl with browsing at Lotte Department Store or the underground shopping arcades near Seomyeon Station. Because the area is largely residential side streets, keep noise down in the evening and be mindful that some cafes are genuinely small — expect to queue at peak times rather than always walking straight in.
+Seomyeon itself, just a short walk away, is Busan's major shopping and dining hub, so it's easy to pair a Jeonpo cafe crawl with browsing at Lotte Department Store or the underground shopping arcades near Seomyeon Station. Because the area is largely residential side streets, keep noise down in the evening and be mindful that some cafes are genuinely small. Expect to queue at peak times rather than always walking straight in.
 
 Cash and card are both generally accepted, but as with much of Korea, having a T-money transit card charged up makes the walk to and from Seomyeon Station effortless. Budget at least two to three hours to enjoy the pace properly rather than rushing through.

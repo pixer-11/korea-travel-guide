@@ -1,6 +1,6 @@
 ---
 title: "Art Gallery of Greater: Victoria Travel Guide (4.6★)"
-description: "The Art Gallery of Greater Victoria sits at 1040 Moss St in Victoria's Rockland neighbourhood, a short walk uphill from downtown and close to Craigdarroch Castle. 4.6★ (692 reviews) — what visitors say, hours, and tips."
+description: The Art Gallery of Greater Victoria sits at 1040 Moss St in Victoria's Rockland neighbourhood, a short walk uphill from downtown and close to Craigdarroch Castle. 4.6★ (692 reviews). What visitors say, hours, and tips.
 country: "Canada"
 region: "Victoria"
 category: "attraction"

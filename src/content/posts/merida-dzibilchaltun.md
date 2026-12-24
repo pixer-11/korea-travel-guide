@@ -1,6 +1,6 @@
 ---
 title: "Dzibilchaltún: Merida Travel Guide (4.6★)"
-description: "Dzibilchaltún is a Maya archaeological site about 15 km north of central Mérida, just off the highway to Progreso, open daily from 8:00 AM to 4:00 PM. 4.6★ (7,605 reviews) — what visitors say, hours, and tips."
+description: Dzibilchaltún is a Maya archaeological site about 15 km north of central Mérida, just off the highway to Progreso, open daily from 8:00 AM to 4:00 PM. 4.6★ (7,605 reviews). What visitors say, hours, and tips.
 country: "Mexico"
 region: "Merida"
 category: "attraction"

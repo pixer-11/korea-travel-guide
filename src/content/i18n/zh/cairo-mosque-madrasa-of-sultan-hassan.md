@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: cairo-mosque-madrasa-of-sultan-hassan
-srcHash: '7c4f0f7cc5eb'
+srcHash: '02da7582b09f'
 title: 苏丹哈桑清真寺与经学院：开罗旅行指南（4.7★）
 description: 苏丹哈桑清真寺与经学院位于开罗哈利法区的萨拉丁广场，背靠城堡，与里法伊清真寺隔街相望。评分4.7★（11,261条评价），游客口碑、开放时间与参观贴士一文看全。
 quickAnswer: 苏丹哈桑清真寺与经学院坐落在开罗哈利法区（El Khalifa）的萨拉丁广场（Midan Salah al-Din），正好在城堡脚下，对面就是里法伊清真寺（Al-Rifa'i Mosque）。目前开放时间为上午9点–下午5点。不过这里是仍在使用的清真寺，礼拜时间和节假日都会影响开放，出发前最好先确认。参观约需一小时。请穿遮住肩膀和膝盖的衣服，看完可以顺路去街对面的里法伊清真寺。

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: paihia-the-kauri-museum
-srcHash: 'b7941cc4ace6'
+srcHash: 'd6a048dabf45'
 title: 'The Kauri Museum: guía de viaje desde Paihia (4.8★)'
 description: El Kauri Museum no está en Paihia, sino en Matakohe, en el 5 Church Road del distrito de Kaipara, a unas dos horas en coche al suroeste de la Bahía de las Islas. Tiene una valoración de 4.8★ (1,781 reseñas). Aquí encontrará las opiniones de los visitantes, los horarios y algunos consejos.
 quickAnswer: El Kauri Museum no está en Paihia, sino en Matakohe, en el 5 Church Road del distrito de Kaipara, a unas dos horas en coche al suroeste de la Bahía de las Islas. Cualquier día de la semana, los momentos más tranquilos son de 9am a 10am y de 3pm a 5pm, así que conviene salir temprano y llegar a la apertura de las 9am. Calcule entre 2 y 3 horas para la visita.

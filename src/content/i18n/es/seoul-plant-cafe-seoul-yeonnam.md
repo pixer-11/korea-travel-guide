@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: seoul-plant-cafe-seoul-yeonnam
-srcHash: '2850e8648752'
+srcHash: '25c33131e9d5'
 title: 'Plant Cafe Seoul (Yeonnam): Guía de viaje'
 description: En pleno barrio de Yeonnam-dong, Plant Cafe Seoul (Yeonnam) es un café repleto de plantas con aire de invernadero, al que se llega mejor desde la estación Sangsu de la Línea 6 o desde el lado del Gyeongui Line Forest Park en Hongdae.
 quickAnswer: 'Plant Cafe Seoul (Yeonnam) es un café con aire de invernadero, repleto de plantas, situado en el barrio de Yeonnam-dong; se llega mejor desde la estación Sangsu de la Línea 6 o cruzando desde el lado del Gyeongui Line Forest Park en Hongdae. Conviene ir de martes a viernes (cierra los lunes) entre la apertura de las 11am y la 1pm, antes del gentío de la tarde, para conseguir un asiento junto a la ventana entre el verdor sin la fila del fin de semana, y calcular entre una y dos horas: es un lugar para quedarse un rato y hacer fotos, no para pasar deprisa. Para completar media jornada en Yeonnam, se puede combinar con un paseo por el cercano Gyeongui Line Forest Park.'

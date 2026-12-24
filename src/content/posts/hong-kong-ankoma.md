@@ -1,6 +1,6 @@
 ---
 title: 'Ankôma: Where to Eat in Hong Kong'
-description: 'Ankôma in Hong Kong, Hong Kong — a new/trending spot: what it is, where it is, and how to visit.'
+description: Ankôma is a tasting-menu restaurant in Hong Kong led by Frankie Wong, winner of the 2025 Michelin Young Chef Award, now serving a new 10-course menu that runs French technique through Japanese ingredients and Cantonese memory.
 country: Hong Kong
 region: Hong Kong
 category: restaurant

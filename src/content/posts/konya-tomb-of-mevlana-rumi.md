@@ -1,9 +1,6 @@
 ---
 title: 'Tomb of Mevlana Rumi: Konya Travel Guide (4.9★)'
-description: >-
-  The Tomb of Mevlana Rumi (the Mevlana Museum) in Konya's Karatay district is
-  open daily 9am–4:40pm, Mondays from 10am, and needs about 60–90 minutes. 4.9★
-  (248 reviews) — what visitors say, hours, and tips.
+description: The Tomb of Mevlana Rumi (the Mevlana Museum) in Konya's Karatay district is open daily 9am–4:40pm, Mondays from 10am, and needs about 60–90 minutes. 4.9★ (248 reviews). What visitors say, hours, and tips.
 country: Turkey
 region: Konya
 category: attraction
@@ -49,27 +46,15 @@ quickAnswer: >-
   at Istanbul's big sights.
 faq:
   - q: How long should I spend at the Tomb of Mevlana Rumi?
-    a: >-
-      Plan on 60–90 minutes to see the mausoleum, the Semahane, dervish cells,
-      and manuscript hall without rushing.
+    a: Plan on 60–90 minutes to see the mausoleum, the Semahane, dervish cells, and manuscript hall without rushing.
   - q: What are the opening hours?
-    a: >-
-      Tuesday through Sunday it's open 9:00am–4:40pm; on Mondays it opens later,
-      at 10:00am, closing at the same 4:40pm.
+    a: Tuesday through Sunday it's open 9:00am–4:40pm; on Mondays it opens later, at 10:00am, closing at the same 4:40pm.
   - q: When is the best time to visit to avoid crowds?
-    a: >-
-      Arrive right at opening on a weekday morning. The site is still relatively
-      under-the-radar for international visitors, so early hours are typically
-      calm.
+    a: Arrive right at opening on a weekday morning. The site is still relatively under-the-radar for international visitors, so early hours are typically calm.
   - q: How do I get there and is it far from central Konya?
-    a: >-
-      It's in the Karatay district at Şehit Nazım Bey Caddesi No:2, an easy walk
-      from most old-city hotels and reachable by Konya's central tram stops.
+    a: It's in the Karatay district at Şehit Nazım Bey Caddesi No:2, an easy walk from most old-city hotels and reachable by Konya's central tram stops.
   - q: Is there a dress code?
-    a: >-
-      Yes — dress modestly with shoulders and knees covered, and it's respectful
-      for women to bring a headscarf. You'll also remove your shoes before
-      entering the tomb chamber.
+    a: Yes, dress modestly with shoulders and knees covered, and it's respectful for women to bring a headscarf. You'll also remove your shoes before entering the tomb chamber.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-12'

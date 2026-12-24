@@ -1,6 +1,6 @@
 ---
 title: "King Jamaica Restaurant & Café Best Restaurant in Aswan: Travel Guide"
-description: "King Jamaica Restaurant & Café, the restaurant billed as the \"Best Restaurant in Aswan\", is on Elephantine Island, a short boat ride across the Nile from Aswan's Corniche. 4.7★ (1,729 reviews) — what visitors say, hours, and tips."
+description: King Jamaica Restaurant & Café, the restaurant billed as the "Best Restaurant in Aswan", is on Elephantine Island, a short boat ride across the Nile from Aswan's Corniche. 4.7★ (1,729 reviews). What visitors say, hours, and tips.
 country: "Egypt"
 region: "Aswan"
 category: "trendy"

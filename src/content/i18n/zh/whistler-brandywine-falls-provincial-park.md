@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: whistler-brandywine-falls-provincial-park
-srcHash: 'bc11a1cf52d3'
+srcHash: '2bb367db94a1'
 title: 白兰地瀑布省立公园：惠斯勒旅行指南
 description: 白兰地瀑布省立公园紧邻99号公路，从惠斯勒往南开车不远即到。评分4.7★（3,291条评价），附游客评价、开放时间与出行建议。
 quickAnswer: 白兰地瀑布省立公园（Brandywine Falls Provincial Park）紧邻99号公路，从惠斯勒往南开车不远即到。从停车场出发，沿平坦的林间小路走到尽头，就是一座围着护栏的观景平台。平台下方，70米高的瀑布从火山岩上飞泻而下。想安安静静地看瀑布，最好在早上7点到8点之间到达。周末上午9点到下午6点步道和停车场最拥挤，尽量避开。

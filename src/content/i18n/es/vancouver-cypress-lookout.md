@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: vancouver-cypress-lookout
-srcHash: '52906ca13cef'
+srcHash: '4c10a4046aad'
 title: 'Cypress Lookout: guía de viaje de Vancouver (4.8★)'
 description: En plena subida al monte Cypress, junto a la carretera Cypress Bowl Road de West Vancouver, el mirador Cypress Lookout ofrece una amplia panorámica de Vancouver, la ensenada Burrard (Burrard Inlet) y el puente Lions Gate. Tiene una valoración de 4.8★ (2,707 reseñas). Aquí encontrará las opiniones de los visitantes, los horarios y algunos consejos.
 quickAnswer: El mirador Cypress Lookout es un apartadero de la carretera Cypress Bowl Road, en West Vancouver, situado en plena subida al monte Cypress. Desde allí se domina una amplia panorámica de Vancouver, la ensenada Burrard (Burrard Inlet) y el puente Lions Gate. Para llegar, tome la salida 8 de la autopista 1 y suba por las curvas cerradas de la carretera. Junto a la barandilla le bastarán entre 20–40 minutos. Lo ideal es ir una tarde despejada para contemplar la puesta de sol y las luces de la ciudad. Conviene llegar con antelación, porque el aparcamiento es pequeño y se llena enseguida.

@@ -1,6 +1,6 @@
 ---
 title: "Edwards Gardens: Toronto Travel Guide (4.7★)"
-description: "Edwards Gardens is a free-to-wander former estate garden at Lawrence Avenue East and Leslie Street in North York, Toronto, with perennial beds, a rockery, fountains and a creek valley path, plus the Toronto Botanical Garden next door. 4.7★ (9,471 reviews) — what visitors say, hours, and tips."
+description: Edwards Gardens is a free-to-wander former estate garden at Lawrence Avenue East and Leslie Street in North York, Toronto, with perennial beds, a rockery, fountains and a creek valley path, plus the Toronto Botanical Garden next door. 4.7★ (9,471 reviews). What visitors say, hours, and tips.
 country: "Canada"
 region: "Toronto"
 category: "attraction"

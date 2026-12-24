@@ -1,9 +1,6 @@
 ---
 title: 'Casa Rosada: Buenos Aires Travel Guide (4.6★)'
-description: >-
-  Casa Rosada is Argentina's presidential palace, on the east side of Plaza de
-  Mayo in Buenos Aires' Monserrat district, at Balcarce 78. 4.6★ (5,743 reviews)
-  — what visitors say, hours, and tips.
+description: Casa Rosada is Argentina's presidential palace, on the east side of Plaza de Mayo in Buenos Aires' Monserrat district, at Balcarce 78. 4.6★ (5,743 reviews). What visitors say, hours, and tips.
 country: Argentina
 region: Buenos Aires
 category: attraction

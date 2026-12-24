@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: york-black-wheat-club
-srcHash: '3c17080cd309'
+srcHash: 'ffe8ef7b53e1'
 title: 约克美食之选：Black Wheat Club（4.9★）
 description: Black Wheat Club是一家中等价位的餐厅，位于约克独立餐饮最集中的街道之一Fossgate的52号，步行到肉铺街（the Shambles）只要几分钟。评分4.9★（344条评价）。本文汇总食客评价、营业时间和实用建议。
 quickAnswer: Black Wheat Club是一家中等价位的餐厅，地址在52 Fossgate。Fossgate是约克独立餐馆最集中的街道之一，离肉铺街（the Shambles）只有几分钟步行路程。餐厅除周二外每天都有白天供餐，晚餐则只在周四至周六供应，时间为晚上6点至11点。出发前不妨先看看菜单；想订周六晚上的位子，最好提前预订。

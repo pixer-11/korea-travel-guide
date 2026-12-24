@@ -1,9 +1,6 @@
 ---
 title: 'Can Tho Museum: Travel Guide (4.3★)'
-description: >-
-  Can Tho Museum, at 1 Đ. Hòa Bình in Ninh Kiều, is an easy free-standing stop
-  for anyone spending a morning or evening in central Can Tho. 4.3★ (764
-  reviews) — what visitors say, hours, and tips.
+description: Can Tho Museum, at 1 Đ. Hòa Bình in Ninh Kiều, is an easy free-standing stop for anyone spending a morning or evening in central Can Tho. 4.3★ (764 reviews). What visitors say, hours, and tips.
 country: Vietnam
 region: Can Tho
 category: attraction
@@ -50,27 +47,15 @@ quickAnswer: >-
   quieter walk-through.
 faq:
   - q: What are the opening hours for Can Tho Museum?
-    a: >-
-      Tuesday–Thursday: 8–11am and 2–5pm. Saturday–Sunday: 8–11am and 6:30–9pm.
-      Closed Monday and Friday.
+    a: 'Tuesday–Thursday: 8–11am and 2–5pm. Saturday–Sunday: 8–11am and 6:30–9pm. Closed Monday and Friday.'
   - q: How much time should I budget for a visit?
-    a: >-
-      Plan for 60–90 minutes if you read exhibit placards closely, or about
-      30–40 minutes for a faster walk-through.
+    a: Plan for 60–90 minutes if you read exhibit placards closely, or about 30–40 minutes for a faster walk-through.
   - q: Is the museum easy to reach from central Can Tho?
-    a: >-
-      Yes — it's at 1 Đ. Hòa Bình in Ninh Kiều district, about a 10–15 minute
-      walk from Ninh Kieu Wharf and most riverside hotels, or a short Grab/taxi
-      ride.
+    a: Yes, it's at 1 Đ. Hòa Bình in Ninh Kiều district, about a 10–15 minute walk from Ninh Kieu Wharf and most riverside hotels, or a short Grab/taxi ride.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekday mornings right after the 8am opening tend to be the least crowded.
-      The Saturday/Sunday 6:30–9pm evening slot is also uncrowded and cooler
-      than daytime visits.
+    a: Weekday mornings right after the 8am opening tend to be the least crowded. The Saturday/Sunday 6:30–9pm evening slot is also uncrowded and cooler than daytime visits.
   - q: Are the exhibits labeled in English?
-    a: >-
-      Some captioning is in English, but it's inconsistent across galleries —
-      don't expect full translations on every display.
+    a: Some captioning is in English, but it's inconsistent across galleries. Don't expect full translations on every display.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-29'

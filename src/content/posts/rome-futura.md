@@ -10,14 +10,14 @@ gallery: []
 tags:
   - rome
   - new & trending
-quickAnswer: Futura is a tiny, 20-seat contemporary restaurant that opened in 2025 on Via Panisperna in Monti, run by chef Anastasia Paris, with an open-air kitchen and chef's table that puts you right next to the cooking action. It's already being compared to Monti neighbor Retrobottega for its energy and creative plating, so book ahead — reservations are limited given the seat count. Confirm current hours and menu directly before visiting, as details for new openings shift quickly.
+quickAnswer: Futura is a tiny, 20-seat contemporary restaurant that opened in 2025 on Via Panisperna in Monti, run by chef Anastasia Paris, with an open-air kitchen and chef's table that puts you right next to the cooking action. It's already being compared to Monti neighbor Retrobottega for its energy and creative plating, so book ahead. Reservations are limited given the seat count. Confirm current hours and menu directly before visiting, as details for new openings shift quickly.
 faq:
   - q: Where exactly is Futura located?
     a: On Via Panisperna in the Monti district of central Rome, a short walk from Cavour Metro station (Line B) and about 15 minutes on foot from Termini station.
   - q: Do I need a reservation?
-    a: Yes — with only 20 seats and an open-kitchen/chef's-table format, tables are limited. Book ahead and reconfirm the same day if possible.
+    a: Yes, with only 20 seats and an open-kitchen/chef's-table format, tables are limited. Book ahead and reconfirm the same day if possible.
   - q: What kind of food does Futura serve?
-    a: Contemporary, chef-driven Italian cooking in the mold of Monti's celebrated Retrobottega, though a specific menu wasn't available at the time of writing — check directly for current offerings.
+    a: Contemporary, chef-driven Italian cooking in the mold of Monti's celebrated Retrobottega, though a specific menu wasn't available at the time of writing. Check directly for current offerings.
   - q: How much does a meal cost?
     a: Pricing wasn't confirmed for this newly opened restaurant; contact Futura directly or check recent reviews before booking to budget accordingly.
   - q: What else is worth doing nearby?

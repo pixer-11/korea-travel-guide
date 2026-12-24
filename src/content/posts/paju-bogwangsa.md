@@ -1,9 +1,6 @@
 ---
 title: 'Bogwangsa: Paju Travel Guide (4.5★)'
-description: >-
-  Bogwangsa is a working Buddhist temple in Gwangtan-myeon, Paju, tucked against
-  the forested slopes of Mount Bobawsan north of Seoul. 4.5★ (1,458 reviews) —
-  what visitors say, hours, and tips.
+description: Bogwangsa is a working Buddhist temple in Gwangtan-myeon, Paju, tucked against the forested slopes of Mount Bobawsan north of Seoul. 4.5★ (1,458 reviews). What visitors say, hours, and tips.
 country: South Korea
 region: Paju
 category: attraction

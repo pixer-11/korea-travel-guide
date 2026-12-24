@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: sapporo-sapporo-beer-museum
-srcHash: 'd58361427725'
+srcHash: '86c9f65f404f'
 title: 'Museo de la Cerveza Sapporo: Guía de viaje (4.3★)'
 description: 'El Museo de la Cerveza Sapporo, en el distrito de Higashi Ward, en Sapporo, es el único museo de la cerveza de Japón y ocupa una antigua fábrica de ladrillo rojo cerca del Parque Sapporo Garden. 4.3★ (19.156 reseñas): qué opinan los visitantes, horarios y consejos.'
 quickAnswer: El Museo de la Cerveza Sapporo, en el distrito de Higashi Ward, en Sapporo, es el único museo de la cerveza de Japón y ocupa una antigua fábrica de ladrillo rojo cerca del Parque Sapporo Garden. La entrada a las salas de exposición es gratuita, todos los días de 11:00 a 17:30, aunque las catas y las visitas guiadas tienen un costo aparte. Es muy popular entre los grupos turísticos, así que conviene llegar justo a la apertura o a última hora de la tarde para evitar las aglomeraciones.

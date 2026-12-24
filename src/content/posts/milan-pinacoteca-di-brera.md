@@ -1,10 +1,6 @@
 ---
 title: 'Pinacoteca di Brera: Milan Travel Guide (4.7★)'
-description: >-
-  The Pinacoteca di Brera is Milan's great Renaissance picture gallery, tucked
-  on the upper floor of a 17th-century palazzo in the Brera district, a short
-  walk from Montenapoleone or Lanza metro (Line 2). 4.7★ (36,124 reviews) — what
-  visitors say, hours, and tips.
+description: The Pinacoteca di Brera is Milan's great Renaissance picture gallery, tucked on the upper floor of a 17th-century palazzo in the Brera district, a short walk from Montenapoleone or Lanza metro (Line 2). 4.7★ (36,124 reviews). What visitors say, hours, and tips.
 country: Italy
 region: Milan
 category: attraction
@@ -75,30 +71,15 @@ quickAnswer: >-
   or after 6pm to skip the weekend crush that builds 10am–6pm.
 faq:
   - q: How do I get to the Pinacoteca di Brera by public transport?
-    a: >-
-      Take the M2 (green) line to Montenapoleone or Lanza, or the M1 (red) line
-      to Cairoli, then walk 10–15 minutes into the Brera district to Via Brera
-      28. Trams 1 and 12 also stop close by on Via Pontaccio.
+    a: Take the M2 (green) line to Montenapoleone or Lanza, or the M1 (red) line to Cairoli, then walk 10–15 minutes into the Brera district to Via Brera 28. Trams 1 and 12 also stop close by on Via Pontaccio.
   - q: How long should I plan for a visit?
-    a: >-
-      Most visitors spend 90 minutes to 2 hours; the collection is compact
-      enough to see thoroughly without a full-day commitment.
+    a: Most visitors spend 90 minutes to 2 hours; the collection is compact enough to see thoroughly without a full-day commitment.
   - q: When is the quietest time to visit?
-    a: >-
-      Foot-traffic data shows both weekdays and weekends are calmest from 6pm to
-      7pm (it is closed on Mondays), while weekdays get busiest between 12pm and
-      5pm and weekends see a real crowd build-up between 10am and 6pm — arrive
-      near opening or after 6pm to avoid it.
+    a: Foot-traffic data shows both weekdays and weekends are calmest from 6pm to 7pm (it is closed on Mondays), while weekdays get busiest between 12pm and 5pm and weekends see a real crowd build-up between 10am and 6pm. Arrive near opening or after 6pm to avoid it.
   - q: What are the must-see works?
-    a: >-
-      Mantegna's 'Dead Christ,' Piero della Francesca's Montefeltro Altarpiece,
-      Raphael's 'Marriage of the Virgin,' Caravaggio's 'Supper at Emmaus,' and
-      Hayez's 'The Kiss' are the highlights most visitors seek out first.
+    a: Mantegna's 'Dead Christ,' Piero della Francesca's Montefeltro Altarpiece, Raphael's 'Marriage of the Virgin,' Caravaggio's 'Supper at Emmaus,' and Hayez's 'The Kiss' are the highlights most visitors seek out first.
   - q: What else is nearby?
-    a: >-
-      The Brera district's artisan streets, Sforza Castle (a short walk via
-      Cairoli), and the Duomo (about 15–20 minutes on foot) all pair well with a
-      Pinacoteca visit.
+    a: The Brera district's artisan streets, Sforza Castle (a short walk via Cairoli), and the Duomo (about 15–20 minutes on foot) all pair well with a Pinacoteca visit.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-17'

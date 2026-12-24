@@ -1,9 +1,9 @@
 ---
 lang: ko
 slug: singapore-jiin-omakase
-srcHash: '2a716c9a5994'
+srcHash: '055e565ccb66'
 title: '지인 오마카세: 싱가포르에서 어디서 먹을까'
-description: 싱가포르 오차드 로드 샤 센터(Shaw Centre)에 자리한, 2026년 5월 레자미 그룹(Les Amis Group)이 문을 연 새로운 화제의 명소 지인 오마카세(Jiin Omakase)에 대해 무엇을 파는 곳인지, 어디에 있는지, 어떻게 방문하면 되는지 안내합니다.
+description: 지인 오마카세는 오차드 로드(Orchard Road)의 샤 센터(Shaw Centre)에 있는 일본식 카운터 레스토랑으로, 2026년 5월 레자미 그룹(Les Amis Group)이 문을 열었습니다.
 quickAnswer: 지인 오마카세는 오차드 로드(Orchard Road)의 샤 센터(Shaw Centre)에 있는 일본식 카운터 레스토랑으로, 2026년 5월 레자미 그룹(Les Amis Group)이 문을 열었습니다. 손님이 요청하기 전에 먼저 헤아려 대접하는 오모테나시(omotenashi) 정신을 바탕으로, 메뉴는 일본의 세미한 절기에 따라 바뀝니다. 그래서 6월에 맛보는 요리와 11월에 맛보는 요리는 전혀 다릅니다. 레자미 그룹의 일반적인 예약 채널을 통해 미리 예약하고, 방문 전 좌석 시간을 확인해 두시기 바랍니다. 이렇게 새로 문을 연 카운터는 입소문이 나기 시작하면 금세 예약이 꽉 차는 경향이 있습니다.
 faq:
   - q: 지인 오마카세는 정확히 어디에 있나요?

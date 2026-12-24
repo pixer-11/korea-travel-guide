@@ -54,29 +54,15 @@ quickAnswer: >-
   reservations are needed before heading over.
 faq:
   - q: Do I need a reservation for Smash Street?
-    a: >-
-      It's not confirmed whether reservations are required, but given the buzz
-      around its sister restaurant Scarpetta, booking ahead (or arriving right
-      at opening) is a smart precaution, especially for weekend meals.
+    a: It's not confirmed whether reservations are required, but given the buzz around its sister restaurant Scarpetta, booking ahead (or arriving right at opening) is a smart precaution, especially for weekend meals.
   - q: What is Smash Street known for?
-    a: >-
-      It specializes in smash-burgers — thin beef patties pressed hard on a hot
-      griddle for a crispy, caramelised crust — served on artisanal potato buns,
-      from the team behind viral pasta bar Scarpetta.
+    a: It specializes in smash-burgers — thin beef patties pressed hard on a hot griddle for a crispy, caramelised crust — served on artisanal potato buns, from the team behind viral pasta bar Scarpetta.
   - q: When did Smash Street open?
-    a: >-
-      It opened on April 3, 2026, making it one of Singapore's newest trending
-      casual-dining openings.
+    a: It opened on April 3, 2026, making it one of Singapore's newest trending casual-dining openings.
   - q: What's the best time to visit to avoid crowds?
-    a: >-
-      Expect the heaviest crowds in the first couple of months after opening; a
-      weekday lunch is generally a safer bet than weekend dinner if you want a
-      shorter wait.
+    a: Expect the heaviest crowds in the first couple of months after opening; a weekday lunch is generally a safer bet than weekend dinner if you want a shorter wait.
   - q: Is Smash Street affiliated with another well-known restaurant?
-    a: >-
-      Yes — it's from the same team behind Scarpetta, the pasta bar that became
-      a viral hit in Singapore, so expect a similar level of buzz and craft
-      applied to the burger format.
+    a: Yes, it's from the same team behind Scarpetta, the pasta bar that became a viral hit in Singapore, so expect a similar level of buzz and craft applied to the burger format.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-18'

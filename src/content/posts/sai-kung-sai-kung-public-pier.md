@@ -1,10 +1,6 @@
 ---
 title: 'Sai Kung Public Pier: Travel Guide (4.2★)'
-description: >-
-  Sai Kung Public Pier is the waterfront hub of Sai Kung town, where sampan and
-  speedboat operators shuttle visitors to outlying islands and beaches, and
-  tanks of live seafood line the promenade. 4.2★ (9,519 reviews) — what visitors
-  say, hours, and tips.
+description: Sai Kung Public Pier is the waterfront hub of Sai Kung town, where sampan and speedboat operators shuttle visitors to outlying islands and beaches, and tanks of live seafood line the promenade. 4.2★ (9,519 reviews). What visitors say, hours, and tips.
 country: Hong Kong
 region: Sai Kung
 category: attraction
@@ -53,30 +49,15 @@ quickAnswer: >-
   your boat trip or seafood dinner takes.
 faq:
   - q: How do I get to Sai Kung Public Pier from central Hong Kong?
-    a: >-
-      Take the MTR to Choi Hung or Hang Hau station, then a green minibus (1A
-      from Choi Hung, 101M from Hang Hau) into Sai Kung town. A taxi from
-      Kowloon takes about 30-40 minutes.
+    a: Take the MTR to Choi Hung or Hang Hau station, then a green minibus (1A from Choi Hung, 101M from Hang Hau) into Sai Kung town. A taxi from Kowloon takes about 30-40 minutes.
   - q: How much do the boat tours cost?
-    a: >-
-      Prices are negotiated directly with sampan and speedboat operators at the
-      pier rather than fixed or ticketed, so it's worth comparing a couple of
-      boats before agreeing on a price and trip length.
+    a: Prices are negotiated directly with sampan and speedboat operators at the pier rather than fixed or ticketed, so it's worth comparing a couple of boats before agreeing on a price and trip length.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekday late mornings are calmest, before lunch crowds and weekend
-      day-trippers arrive. Weekend afternoons see the heaviest queues for both
-      boats and seafood restaurants.
+    a: Weekday late mornings are calmest, before lunch crowds and weekend day-trippers arrive. Weekend afternoons see the heaviest queues for both boats and seafood restaurants.
   - q: How long should I spend at the pier?
-    a: >-
-      The pier itself takes 15-30 minutes to explore, but most visitors combine
-      it with a sampan or speedboat trip lasting anywhere from 30 minutes to a
-      half-day.
+    a: The pier itself takes 15-30 minutes to explore, but most visitors combine it with a sampan or speedboat trip lasting anywhere from 30 minutes to a half-day.
   - q: Can I eat seafood right at the pier?
-    a: >-
-      Yes — tanks along the promenade sell live seafood by weight, which nearby
-      restaurants will cook to order, a standard local practice rather than a
-      tourist gimmick.
+    a: Yes, tanks along the promenade sell live seafood by weight, which nearby restaurants will cook to order, a standard local practice rather than a tourist gimmick.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-12'

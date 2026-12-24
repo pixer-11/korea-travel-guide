@@ -1,10 +1,6 @@
 ---
 title: 'Darwin Waterfront Precinct: Travel Guide (4.6★)'
-description: >-
-  Darwin Waterfront Precinct sits on Kitchener Drive in Darwin City, a short
-  walk downhill from Smith Street Mall, with a netted swimming lagoon, a paid
-  Wave Lagoon and a strip of restaurants and bars facing the harbour. 4.6★
-  (4,501 reviews) — what visitors say, hours, and tips.
+description: Darwin Waterfront Precinct sits on Kitchener Drive in Darwin City, a short walk downhill from Smith Street Mall, with a netted swimming lagoon, a paid Wave Lagoon and a strip of restaurants and bars facing the harbour. 4.6★ (4,501 reviews). What visitors say, hours, and tips.
 country: Australia
 region: Darwin
 category: attraction

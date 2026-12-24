@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: barcelona-la-pedrera-casa-mila
-srcHash: 'afa23762c3d5'
+srcHash: '0fed5efe60d1'
 title: 'La Pedrera - Casa Milà: Guía de viaje de Barcelona (4.6★)'
-description: La Pedrera (Casa Milà) es el ondulante edificio de piedra de Gaudí en Passeig de Gràcia 92, abierto todos los días de 9:00 a 23:00 — ve justo a las 9:00 o después de las 19:00 para recorrer la ondulante terraza y el ático sin la avalancha de gente que se forma entre las 11:00 y las 19:00 los fines de semana. 4.6★ (116.172 reseñas) — qué dicen los visitantes, horarios y consejos.
-quickAnswer: La Pedrera (Casa Milà) es el ondulante edificio de piedra de Gaudí en Passeig de Gràcia 92, abierto todos los días de 9:00 a 23:00 — ve justo a las 9:00 o después de las 19:00 para recorrer la ondulante terraza y el ático sin la avalancha de gente que se forma entre las 11:00 y las 19:00 los fines de semana. Calcula entre 1,5 y 2 horas, y reserva tu entrada con hora fija en línea antes de ir, ya que es uno de los lugares más visitados de Barcelona, no un hallazgo escondido.
+description: La Pedrera (Casa Milà) es el ondulante edificio de piedra de Gaudí en Passeig de Gràcia 92, abierto todos los días de 9:00 a 23:00. Ve justo a las 9:00 o después de las 19:00 para recorrer la ondulante terraza y el ático sin la avalancha de gente que se forma entre las 11:00 y las 19:00 los fines de semana. 4.6★ (116.172 reseñas). Qué dicen los visitantes, horarios y consejos.
+quickAnswer: La Pedrera (Casa Milà) es el ondulante edificio de piedra de Gaudí en Passeig de Gràcia 92, abierto todos los días de 9:00 a 23:00. Ve justo a las 9:00 o después de las 19:00 para recorrer la ondulante terraza y el ático sin la avalancha de gente que se forma entre las 11:00 y las 19:00 los fines de semana. Calcula entre 1,5 y 2 horas, y reserva tu entrada con hora fija en línea antes de ir, ya que es uno de los lugares más visitados de Barcelona, no un hallazgo escondido.
 faq:
   - q: ¿Cuál es el horario de La Pedrera?
-    a: Está abierta todos los días de la semana, de 9:00 a 23:00, sin día de cierre semanal — uno de los horarios más flexibles entre los grandes monumentos de Barcelona.
+    a: 'Está abierta todos los días de la semana, de 9:00 a 23:00, sin día de cierre semanal: uno de los horarios más flexibles entre los grandes monumentos de Barcelona.'
   - q: ¿Cuál es el momento más tranquilo para visitarla?
     a: Los datos de afluencia muestran que los momentos más tranquilos son justo a la apertura (9:00) y por la tarde-noche; el tramo más concurrido, sobre todo los fines de semana, es de 11:00 a 19:00, así que reservar un horario temprano o tardío merece la pena.
   - q: ¿Cómo llego a La Pedrera en metro?
@@ -15,7 +15,7 @@ faq:
   - q: ¿Cuánto tiempo debo planear para la visita?
     a: Calcula entre 1,5 y 2 horas para ver la exposición del ático, el piso restaurado y la terraza en la azotea sin prisas.
   - q: ¿Debo reservar las entradas con antelación?
-    a: Sí — es uno de los edificios más visitados de Barcelona, y las entradas en línea con hora fija te permiten saltarte la cola que se forma en las horas punta del mediodía.
+    a: Sí, es uno de los edificios más visitados de Barcelona, y las entradas en línea con hora fija te permiten saltarte la cola que se forma en las horas punta del mediodía.
 ---
 
 ## Por qué ir
@@ -44,11 +44,11 @@ Un horario temprano también regala una luz matutina más suave en la terraza, y
 
 ## Cómo visitarla como un local
 
-Este es uno de los edificios más visitados de España, así que no esperes un rincón tranquilo y poco conocido —la clave está en el momento, no en el secretismo. Reserva una entrada con hora fija en línea con antelación en lugar de hacer cola en la puerta; las filas sin reserva suelen alargarse considerablemente durante el pico de 11:00 a 19:00, especialmente los fines de semana.
+Este es uno de los edificios más visitados de España, así que no esperes un rincón tranquilo y poco conocido. La clave está en el momento, no en el secretismo. Reserva una entrada con hora fija en línea con antelación en lugar de hacer cola en la puerta; las filas sin reserva suelen alargarse considerablemente durante el pico de 11:00 a 19:00, especialmente los fines de semana.
 
 Si tu agenda lo permite, apunta a la primera franja después de las 9:00 o a un horario de última hora de la tarde o noche, cuando los datos de afluencia muestran el edificio notablemente más tranquilo que al mediodía.
 
-Lleva la audioguía o la aplicación con comentarios en lugar de apresurarte —los detalles de ingeniería en el ático recompensan una lectura pausada de los pequeños carteles, y la mayoría de los visitantes pasan de largo camino directo a la terraza. Usa calzado con buen agarre: el suelo de la terraza es de piedra irregular y puede resultar resbaladizo después de la lluvia. El pago en las taquillas es con tarjeta o sin contacto de forma estándar, aunque comprar en línea evita eso por completo.
+Lleva la audioguía o la aplicación con comentarios en lugar de apresurarte. Los detalles de ingeniería en el ático recompensan una lectura pausada de los pequeños carteles, y la mayoría de los visitantes pasan de largo camino directo a la terraza. Usa calzado con buen agarre: el suelo de la terraza es de piedra irregular y puede resultar resbaladizo después de la lluvia. El pago en las taquillas es con tarjeta o sin contacto de forma estándar, aunque comprar en línea evita eso por completo.
 
 El error que cometen la mayoría de los primerizos es tratarla como una parada fotográfica de cinco minutos de camino a la Casa Batlló, dos manzanas más allá —dedícale la hora y media a dos horas completas que necesita, e intenta visitar los dos edificios de Gaudí en salidas separadas en lugar de una tras otra, ya que ambos merecen atención sin prisas.
 

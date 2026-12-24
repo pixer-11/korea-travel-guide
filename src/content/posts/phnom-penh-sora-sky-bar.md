@@ -1,6 +1,6 @@
 ---
 title: 'Sora Sky Bar: Phnom Penh Travel Guide'
-description: 'Sora Sky Bar in Phnom Penh, Cambodia — a new/trending spot: what it is, where it is, and how to visit.'
+description: Sora Sky Bar sits on top of Rosewood Phnom Penh, on the upper floors of the city's tallest tower on Sothearos Boulevard, and it's currently Cambodia's most-talked-about rooftop bar.
 country: Cambodia
 region: Phnom Penh
 category: trendy
@@ -8,7 +8,7 @@ pubDate: '2026-08-27'
 tags:
   - phnom penh
   - new & trending
-quickAnswer: Sora Sky Bar sits on top of Rosewood Phnom Penh, on the upper floors of the city's tallest tower on Sothearos Boulevard, and it's currently Cambodia's most-talked-about rooftop bar. It landed on Asia's 50 Best Bars 2026 list and picked up a Sustainable Bar Award, so expect a polished crowd and a wait for a table without a reservation. Go for sunset over the Tonle Sap and Mekong confluence, and book ahead — this is not a walk-in spot on weekends.
+quickAnswer: Sora Sky Bar sits on top of Rosewood Phnom Penh, on the upper floors of the city's tallest tower on Sothearos Boulevard, and it's currently Cambodia's most-talked-about rooftop bar. It landed on Asia's 50 Best Bars 2026 list and picked up a Sustainable Bar Award, so expect a polished crowd and a wait for a table without a reservation. Go for sunset over the Tonle Sap and Mekong confluence, and book ahead. This is not a walk-in spot on weekends.
 faq:
   - q: Where exactly is Sora Sky Bar?
     a: It's on the upper floors of Rosewood Phnom Penh, on Sothearos Boulevard near the riverfront, in the tallest building in the city.
@@ -17,7 +17,7 @@ faq:
   - q: What's the best time to go?
     a: Arrive shortly before sunset to watch the light change over the Tonle Sap and Mekong confluence, then stay into the evening as the city lights come on.
   - q: How much does it cost?
-    a: Menu and pricing weren't confirmed for this guide — expect rates in line with a Rosewood-branded rooftop bar, and check current pricing with the hotel before you go.
+    a: Menu and pricing weren't confirmed for this guide. Expect rates in line with a Rosewood-branded rooftop bar, and check current pricing with the hotel before you go.
   - q: What's nearby if I want to make a night of it?
     a: The hotel sits close to Phnom Penh's riverfront promenade, making it easy to combine a rooftop drink with a walk along the river before or after.
 aiGenerated: true

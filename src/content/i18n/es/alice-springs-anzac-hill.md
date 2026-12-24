@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: alice-springs-anzac-hill
-srcHash: 'c2620c11e150'
+srcHash: 'a9aff1b79f35'
 title: 'ANZAC Hill: guía de viaje de Alice Springs (4.6★)'
 description: En el extremo norte del centro de Alice Springs se alza ANZAC Hill, un mirador gratuito coronado por un monumento a los caídos que se inauguró el Día de Anzac de 1934. Con 4.6★ (1,206 reseñas), reunimos aquí las opiniones de los visitantes, los horarios y algunos consejos.
 quickAnswer: En el extremo norte del centro de Alice Springs se alza ANZAC Hill, un mirador gratuito en lo alto de una colina. Lo corona un monumento a los caídos que se inauguró el Día de Anzac de 1934 y está abierto las 24 horas. El mejor momento para ir es el atardecer, cuando los MacDonnell Ranges se tiñen de color. Los fines de semana, las horas más tranquilas van de 7am a 9am. Se puede subir en coche hasta el aparcamiento de la cima o a pie por el empinado sendero Lions Walk, que parte de Wills Terrace.

@@ -1,6 +1,6 @@
 ---
 title: "The Roof: Da Nang Travel Guide (4.8★)"
-description: "The Roof - Da Nang is a mid-range cocktail bar at 1a Võ Nguyên Giáp in An Hải, on the beach road that runs along the East Sea. 4.8★ (2,091 reviews) — what visitors say, hours, and tips."
+description: The Roof - Da Nang is a mid-range cocktail bar at 1a Võ Nguyên Giáp in An Hải, on the beach road that runs along the East Sea. 4.8★ (2,091 reviews). What visitors say, hours, and tips.
 country: "Vietnam"
 region: "Da Nang"
 category: "attraction"

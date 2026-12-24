@@ -62,32 +62,15 @@ quickAnswer: >-
   evening when turnover keeps everything fresh.
 faq:
   - q: Where exactly is this restaurant located?
-    a: >-
-      At 22 Trần Huy Liệu, in Phú Xuân ward on the Citadel (north) side of the
-      Perfume River in Hue — a short taxi or Grab ride from most hotels in the
-      historic center.
+    a: At 22 Trần Huy Liệu, in Phú Xuân ward on the Citadel (north) side of the Perfume River in Hue — a short taxi or Grab ride from most hotels in the historic center.
   - q: How much should I expect to spend?
-    a: >-
-      It's marked as a budget-level restaurant, so a full meal of several Hue
-      specialties for one or two people typically costs far less than a sit-down
-      tourist restaurant; confirm current prices on-site since menu costs
-      change.
+    a: It's marked as a budget-level restaurant, so a full meal of several Hue specialties for one or two people typically costs far less than a sit-down tourist restaurant; confirm current prices on-site since menu costs change.
   - q: What should I order?
-    a: >-
-      Try bún bò Huế (spicy beef noodle soup), bánh khoái (crispy pancake), nem
-      lụi (grilled pork skewers), and com hen (clam rice) — the dishes Hue is
-      best known for.
+    a: Try bún bò Huế (spicy beef noodle soup), bánh khoái (crispy pancake), nem lụi (grilled pork skewers), and com hen (clam rice). The dishes Hue is best known for.
   - q: What's the best time to visit?
-    a: >-
-      Lunch (11:30am–1:30pm) or early dinner (6–7pm) for freshest food and
-      shorter waits, given the restaurant is open daily from 9am to 7pm;
-      seasonally, the dry months from March to August are easiest for exploring
-      Hue overall.
+    a: Lunch (11:30am–1:30pm) or early dinner (6–7pm) for freshest food and shorter waits, given the restaurant is open daily from 9am to 7pm; seasonally, the dry months from March to August are easiest for exploring Hue overall.
   - q: What else is nearby?
-    a: >-
-      The Imperial City (Hue Citadel) and Dong Ba Market are both close by on
-      the same riverbank, making it easy to combine a meal here with
-      sightseeing.
+    a: The Imperial City (Hue Citadel) and Dong Ba Market are both close by on the same riverbank, making it easy to combine a meal here with sightseeing.
 aiGenerated: true
 updatedDate: '2026-12-07'
 ---

@@ -1,6 +1,6 @@
 ---
 title: "The View from The Shard: London Travel Guide (4.6★)"
-description: "The View from The Shard is the observation deck on floors 68–72 of the Shard, beside London Bridge station in Southwark, with views of up to 40 miles on a clear day. 4.6★ (8,332 reviews) — what visitors say, hours, and tips."
+description: The View from The Shard is the observation deck on floors 68–72 of the Shard, beside London Bridge station in Southwark, with views of up to 40 miles on a clear day. 4.6★ (8,332 reviews). What visitors say, hours, and tips.
 country: "United Kingdom"
 region: "London"
 category: "attraction"

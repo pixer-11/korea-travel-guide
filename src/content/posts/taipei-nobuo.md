@@ -1,6 +1,6 @@
 ---
 title: 'NOBUO: Where to Eat in Taipei'
-description: 'NOBUO in Taipei, Taiwan — a new/trending spot: what it is, where it is, and how to visit.'
+description: NOBUO is a fine-dining restaurant near Qidong Street and the Taiwan Literature Base in Taipei, recently promoted from one to two Michelin stars in the 2026 Michelin Guide Taiwan.
 country: Taiwan
 region: Taipei
 category: restaurant

@@ -1,6 +1,6 @@
 ---
 title: 'Flint (by Rahul Akerkar): Where to Eat in Mumbai'
-description: 'Flint (by Rahul Akerkar) in Mumbai, India — a new/trending spot: what it is, where it is, and how to visit.'
+description: Flint (by Rahul Akerkar) is an all-day café-bar inside the NCPA complex in Nariman Point, Mumbai, from chef Rahul Akerkar and Jaydeep Mukherjee.
 country: India
 region: Mumbai
 category: restaurant

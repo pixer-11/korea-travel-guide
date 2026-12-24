@@ -1,6 +1,6 @@
 ---
 title: "Hsinchu City Art Gallery & Reclamation Hall: Travel Guide"
-description: "Hsinchu City Art Gallery & Reclamation Hall sits on Zhongyang Road in Hsinchu's East District, an easy walk from Hsinchu Railway Station and the old moat around East Gate. 4.3★ (1,444 reviews) — what visitors say, hours, and tips."
+description: Hsinchu City Art Gallery & Reclamation Hall sits on Zhongyang Road in Hsinchu's East District, an easy walk from Hsinchu Railway Station and the old moat around East Gate. 4.3★ (1,444 reviews). What visitors say, hours, and tips.
 country: "Taiwan"
 region: "Hsinchu"
 category: "attraction"

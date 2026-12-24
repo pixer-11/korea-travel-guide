@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bangkok-wat-arun-ratchawararam-ratchawaramahawihan
-srcHash: '0b734c666c3a'
+srcHash: 'ba0b9f8fa7b0'
 title: 'Wat Arun Ratchawararam Ratchawaramahawihan: Guía de viaje de Bangkok'
 description: Wat Arun ("Templo del Amanecer") se encuentra en la orilla de Thonburi del río Chao Phraya, y la mejor forma de llegar es en el ferry que cruza el río desde el embarcadero Tha Tien, cerca del Gran Palacio.
 quickAnswer: Wat Arun ("Templo del Amanecer") se encuentra en la orilla de Thonburi del río Chao Phraya, y la mejor forma de llegar es en el ferry que cruza el río desde el embarcadero Tha Tien, cerca del Gran Palacio. Calcula entre 60 y 90 minutos para subir al prang central, admirar los mosaicos de porcelana y conchas marinas, y fotografiar la clásica vista del río; ve a última hora de la tarde para una luz más suave o justo antes del cierre para fotos de siluetas, y confirma antes de ir los horarios de admisión y de los botes vigentes, ya que ambos cambian periódicamente.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cuánto tiempo debo planear para la visita?
     a: 'La mayoría de los visitantes pasa entre 60 y 90 minutos: subiendo las terrazas del prang central, observando de cerca los mosaicos y visitando el salón de ordenación con su imagen de Buda y sus murales.'
   - q: ¿Vale la pena combinarlo con otros lugares?
-    a: Sí — Wat Pho y el Gran Palacio están a poca distancia a pie uno del otro, en la orilla opuesta del río, así que muchos visitantes recorren los tres en una sola mañana usando el embarcadero Tha Tien como punto de partida.
+    a: Sí, Wat Pho y el Gran Palacio están a poca distancia a pie uno del otro, en la orilla opuesta del río, así que muchos visitantes recorren los tres en una sola mañana usando el embarcadero Tha Tien como punto de partida.
   - q: ¿Cuál es el mejor momento del día para visitarlo?
     a: Temprano por la mañana, para temperaturas más frescas y menos gente, o a última hora de la tarde, cuando la luz cálida resalta los mosaicos; las vistas del prang iluminado al atardecer se disfrutan mejor desde el otro lado del río, en Tha Tien.
   - q: ¿Existe un código de vestimenta?

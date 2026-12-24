@@ -1,6 +1,6 @@
 ---
 title: "Christchurch Botanic Gardens: Travel Guide (4.7★)"
-description: "Christchurch Botanic Gardens sit on Rolleston Avenue in Christchurch Central City, inside Hagley Park, with the Avon River curving around three sides. 4.7★ (15,030 reviews) — what visitors say, hours, and tips."
+description: Christchurch Botanic Gardens sit on Rolleston Avenue in Christchurch Central City, inside Hagley Park, with the Avon River curving around three sides. 4.7★ (15,030 reviews). What visitors say, hours, and tips.
 country: "New Zealand"
 region: "Christchurch"
 category: "attraction"

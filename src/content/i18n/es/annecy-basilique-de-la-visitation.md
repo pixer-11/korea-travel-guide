@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: annecy-basilique-de-la-visitation
-srcHash: '7f2f1a5e6c42'
+srcHash: '1e47a00aa106'
 title: 'Basílica de la Visitación: guía de viaje de Annecy (4,5★)'
 description: 'La Basílica de la Visitación corona una colina arbolada sobre el casco antiguo de Annecy, a 15-20 minutos de caminata en subida desde la orilla del lago, y su terraza del campanario es el gran motivo para visitarla: un mirador gratuito sobre los tejados, el lago de Annecy y las montañas de Bornes. 4,5★ (1.986 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: 'La Basílica de la Visitación corona una colina arbolada sobre el casco antiguo de Annecy, a 15-20 minutos de caminata en subida desde la orilla del lago, y su terraza del campanario es el gran motivo para visitarla: un mirador gratuito sobre los tejados, el lago de Annecy y las montañas de Bornes. Abre todos los días (de 7:15 a 18:30 la mayoría de días, de 9:00 a 17:30 los domingos), y el momento más tranquilo es entre las 8:00 y las 11:00 de lunes a viernes. Conviene evitar las tardes de fin de semana entre el mediodía y las 18:00, cuando coinciden los grupos en autocar y los paseantes.'

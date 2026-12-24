@@ -1,9 +1,9 @@
 ---
 lang: ko
 slug: barcelona-chambacu
-srcHash: '40a049f60f70'
+srcHash: '7c6f8e113ddf'
 title: '참바쿠: 바르셀로나에서 식사할 곳'
-description: 스페인 바르셀로나에 새로 문을 열어 화제가 되고 있는 참바쿠를 소개합니다. 어떤 곳인지, 어디에 있는지, 어떻게 방문하면 좋은지 정리했습니다.
+description: 참바쿠(Chambacú)는 바르셀로나 에이샴플레(Eixample) 지구의 문타네르 거리(Carrer de Muntaner)에 자리한 라틴아메리카 레스토랑입니다.
 quickAnswer: 참바쿠(Chambacú)는 바르셀로나 에이샴플레(Eixample) 지구의 문타네르 거리(Carrer de Muntaner)에 자리한 라틴아메리카 레스토랑입니다. 산티아고 산체스 아랑고(Santiago Sánchez Arango) 셰프가 콜롬비아 요리를 중심에 두고 문을 열었습니다. 공간은 안뜰과 칵테일 카운터, 그리고 따로 떨어진 테이스팅 메뉴 전용 룸으로 나뉘며, 콜롬비아뿐 아니라 페루와 멕시코, 베네수엘라 요리에서도 영감을 얻습니다. 새로 문을 열었는데도 벌써 입소문이 난 곳이므로 방문 전에 현재 영업시간을 확인하고 미리 예약하시기 바랍니다.
 faq:
   - q: 참바쿠는 정확히 어디에 있나요?

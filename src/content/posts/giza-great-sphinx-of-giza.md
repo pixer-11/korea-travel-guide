@@ -1,9 +1,6 @@
 ---
 title: 'Great Sphinx of Giza: Travel Guide (4.7★)'
-description: >-
-  The Great Sphinx of Giza sits at the eastern foot of the Giza plateau in Al
-  Haram, below the Pyramid of Khafre. 4.7★ (26,054 reviews) — what visitors say,
-  hours, and tips.
+description: The Great Sphinx of Giza sits at the eastern foot of the Giza plateau in Al Haram, below the Pyramid of Khafre. 4.7★ (26,054 reviews). What visitors say, hours, and tips.
 country: Egypt
 region: Giza
 category: attraction

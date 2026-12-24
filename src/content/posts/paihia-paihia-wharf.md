@@ -1,10 +1,6 @@
 ---
 title: 'Paihia Wharf: Travel Guide (4.6★)'
-description: >-
-  Paihia Wharf is the main boat departure point in Paihia, Bay of Islands:
-  passenger ferries to Russell and most Hole in the Rock, dolphin and island
-  cruises leave from here. 4.6★ (2,611 reviews) — what visitors say, hours, and
-  tips.
+description: 'Paihia Wharf is the main boat departure point in Paihia, Bay of Islands: passenger ferries to Russell and most Hole in the Rock, dolphin and island cruises leave from here. 4.6★ (2,611 reviews). What visitors say, hours, and tips.'
 country: New Zealand
 region: Paihia
 category: attraction

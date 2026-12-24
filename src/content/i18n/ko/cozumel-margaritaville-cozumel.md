@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: cozumel-margaritaville-cozumel
-srcHash: '12fe30398dbd'
+srcHash: 'b429f5569f8b'
 title: 코수멜 맛집, 마르가리타빌(4.4★)
 description: 마르가리타빌 코수멜은 산미겔 시내 남쪽의 크루즈 터미널 구역, 카레테라 코스테라 수르 4.5km 지점에 있는 미국식 레스토랑입니다. 4.4★(리뷰 2,173개)의 방문객 평가와 영업시간, 알아 두면 좋은 팁을 정리했습니다.
 quickAnswer: 마르가리타빌 코수멜(Margaritaville Cozumel)은 산미겔(San Miguel) 시내 남쪽의 크루즈 터미널 구역, 카레테라 코스테라 수르(Carretera Costera Sur) 4.5km 지점에 있는 미국식 레스토랑입니다. 매일 오전 9시부터 오후 6시까지 문을 열며, 금요일에만 오후 8시까지 영업합니다. 평일에는 오후 4시부터 문 닫을 때까지가 가장 한산하고, 주말에는 하루 종일 붐비지 않습니다.

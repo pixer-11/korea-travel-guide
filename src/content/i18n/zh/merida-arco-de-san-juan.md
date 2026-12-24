@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: merida-arco-de-san-juan
-srcHash: '75d5976239c1'
+srcHash: 'f18ceb5d0c5b'
 title: 梅里达圣胡安拱门（Arco de San Juan）旅行指南（4.3★）
 description: 圣胡安拱门是一座殖民时期的石砌拱门，位于梅里达老城区的64街，紧挨圣胡安公园，从大广场往南步行约10分钟即到。评分4.3★（151条评价），这里汇总了游客评价、开放时间和游览建议。
 quickAnswer: 圣胡安拱门是一座殖民时期的石砌拱门，坐落在梅里达老城区（Centro）的64街（Calle 64）上，紧挨圣胡安公园（Parque de San Juan），从大广场（Plaza Grande）往南步行约10分钟即到。拱门横跨公共街道，没有大门，什么时候去都能看到。尤卡坦的暑气会随着日头越升越重，所以清晨或天黑以后去最舒服。

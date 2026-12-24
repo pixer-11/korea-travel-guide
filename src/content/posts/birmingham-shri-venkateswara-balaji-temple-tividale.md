@@ -1,9 +1,6 @@
 ---
 title: 'Shri Venkateswara (Balaji) Temple, Tividale: Birmingham Travel Guide'
-description: >-
-  Shri Venkateswara (Balaji) Temple, Tividale stands at 101 Dudley Road East in
-  Tividale, Oldbury, about 8 miles west of Birmingham city centre. 4.9★ (10,613
-  reviews) — what visitors say, hours, and tips.
+description: Shri Venkateswara (Balaji) Temple, Tividale stands at 101 Dudley Road East in Tividale, Oldbury, about 8 miles west of Birmingham city centre. 4.9★ (10,613 reviews). What visitors say, hours, and tips.
 country: United Kingdom
 region: Birmingham
 category: attraction

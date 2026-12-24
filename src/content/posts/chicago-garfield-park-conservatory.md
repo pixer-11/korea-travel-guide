@@ -1,9 +1,6 @@
 ---
 title: 'Garfield Park Conservatory: Chicago Travel Guide (4.8★)'
-description: >-
-  Garfield Park Conservatory sits on the West Side of Chicago at 300 N Central
-  Park Ave, inside the larger 184-acre Garfield Park. 4.8★ (10,787 reviews) —
-  what visitors say, hours, and tips.
+description: Garfield Park Conservatory sits on the West Side of Chicago at 300 N Central Park Ave, inside the larger 184-acre Garfield Park. 4.8★ (10,787 reviews). What visitors say, hours, and tips.
 country: United States
 region: Chicago
 category: attraction

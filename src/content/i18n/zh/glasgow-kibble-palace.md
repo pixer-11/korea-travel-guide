@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: glasgow-kibble-palace
-srcHash: 'a47b9afcdbe4'
+srcHash: 'efd6904ad0d2'
 title: 基布尔宫：格拉斯哥旅行指南（4.8★）
 description: 基布尔宫（Kibble Palace）坐落在格拉斯哥西区的格拉斯哥植物园内，是一座维多利亚时代的穹顶玻璃温室，从希尔黑德（Hillhead）地铁站步行不远即到。评分4.8★（873条评价），本文汇总游客评价、开放时间与游览建议。
 quickAnswer: 基布尔宫（Kibble Palace）位于格拉斯哥西区的格拉斯哥植物园（Glasgow Botanic Gardens）内，是一座维多利亚时代的穹顶玻璃温室，从希尔黑德（Hillhead）地铁站步行不远即到。温室每天上午10:00至下午5:45开放，工作日上午10点至11点游客最少。周末上午11点至下午4点是人流高峰，最好避开。

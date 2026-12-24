@@ -1,10 +1,6 @@
 ---
 title: 'Sik Sik Yuen Wong Tai Sin Temple: Mong Kok Travel Guide'
-description: >-
-  Sik Sik Yuen Wong Tai Sin Temple sits not in Mong Kok proper but a few MTR
-  stops away in Wong Tai Sin district, Kowloon, reachable directly from Wong Tai
-  Sin Station on the Kwun Tong Line. 4.3★ (6,785 reviews) — what visitors say,
-  hours, and tips.
+description: Sik Sik Yuen Wong Tai Sin Temple sits not in Mong Kok proper but a few MTR stops away in Wong Tai Sin district, Kowloon, reachable directly from Wong Tai Sin Station on the Kwun Tong Line. 4.3★ (6,785 reviews). What visitors say, hours, and tips.
 country: Hong Kong
 region: Mong Kok
 category: attraction

@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: seattle-the-gum-wall
-srcHash: '6fbcf94c86d9'
+srcHash: 'db0713459e6e'
 title: 'El Muro de Chicles: Guía de Viaje de Seattle'
 description: El Muro de Chicles (Gum Wall) es un muro de ladrillo cubierto de chicles en Post Alley, ubicado bajo el Pike Place Market, cuesta abajo desde el Market Theater.
 quickAnswer: El Muro de Chicles (Gum Wall) es un muro de ladrillo cubierto de chicles en Post Alley, ubicado bajo el Pike Place Market, cuesta abajo desde el Market Theater. Es gratuito, se ve en unos 10-15 minutos, y lo mejor es visitarlo justo a la apertura (alrededor de las 9am) antes de que lleguen los grupos turísticos y las multitudes de los cruceros. Trae tu propio chicle si quieres añadir el tuyo, y prepárate para un olor fuerte, dulce y algo agrio de cerca.
 faq:
   - q: ¿Es gratis visitar el Muro de Chicles?
-    a: Sí, es un callejón público abierto sin costo de entrada — puedes acercarte y verlo en cualquier momento en que la zona del mercado esté accesible.
+    a: Sí, es un callejón público abierto sin costo de entrada. Puedes acercarte y verlo en cualquier momento en que la zona del mercado esté accesible.
   - q: ¿Cuánto tiempo debería quedarme ahí?
     a: La mayoría de los visitantes pasan entre 10 y 15 minutos; es una parada rápida para fotos y chicles, más que una atracción para quedarse un buen rato.
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
@@ -26,7 +26,7 @@ Capa tras capa de chicle rosa, azul, verde y gris desteñido cubre unos 50 pies 
 
 ## Cómo llegar
 
-El muro se extiende a lo largo de Post Alley, debajo del Pike Place Market, en 1428 Post Alley, justo al lado del Market Theater. La forma más fácil de llegar es entrar al Pike Place Market por Pike Street o First Avenue, y luego dirigirte hacia la entrada del Market Theater —el callejón está cuesta abajo y algo escondido, así que busca la multitud más que un letrero.
+El muro se extiende a lo largo de Post Alley, debajo del Pike Place Market, en 1428 Post Alley, justo al lado del Market Theater. La forma más fácil de llegar es entrar al Pike Place Market por Pike Street o First Avenue, y luego dirigirte hacia la entrada del Market Theater. El callejón está cuesta abajo y algo escondido, así que busca la multitud más que un letrero.
 
 Si viajas en transporte público, la Westlake Station (Link light rail y varias líneas de autobús) está a unos 10 minutos caminando cuesta abajo. Las paradas del tranvía del paseo marítimo de Seattle y la terminal de ferris Colman Dock también están a poca distancia a pie, así que combina bien con un paseo por los muelles.
 
@@ -34,7 +34,7 @@ Si viajas en transporte público, la Westlake Station (Link light rail y varias 
 
 De cerca, el muro es menos un mural único y más bien décadas de textura acumulada: algunos chicles están frescos y brillantes, otros agrietados y decolorados por el sol, y el olor —dulce, ligeramente agrio, intensificado por el calor del ladrillo del callejón— es parte de la experiencia, te guste o no. Fíjate en las "tradiciones" informales: la gente deletrea nombres, presiona monedas o boletos usados en el chicle blando, o forma pequeños bultos tridimensionales que sobresalen del muro.
 
-No es arte curado, así que no esperes un fondo ordenado para Instagram —es genuinamente un poco mugriento, y ese es precisamente el punto.
+No es arte curado, así que no esperes un fondo ordenado para Instagram. Es genuinamente un poco mugriento, y ese es precisamente el punto.
 
 ## Paradas cercanas que vale la pena combinar
 

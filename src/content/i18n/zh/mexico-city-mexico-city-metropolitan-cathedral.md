@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: mexico-city-mexico-city-metropolitan-cathedral
-srcHash: '412c76814e3c'
+srcHash: '25e3c886a097'
 title: 墨西哥城大都会主教座堂旅行指南（4.7★）
 description: 墨西哥城大都会主教座堂坐落在历史中心区（Centro Histórico）宪法广场（Zócalo，Plaza de la Constitución）北侧，整面广场北边都是它。公布的开放时间为每天上午9:00至下午5:30。评分4.7★（24,288条评价），本文汇总游客评价、开放时间和参观建议。
 quickAnswer: 墨西哥城大都会主教座堂坐落在历史中心区（Centro Histórico）宪法广场（Zócalo，Plaza de la Constitución）北侧，整面广场北边都是它。公布的开放时间为每天上午9:00至下午5:30。不论工作日还是周末，上午9点到11点都是人最少的时段，最适合前往；周末中午12点到下午5点游客最多，最好避开。在教堂里参观大约需要一小时，如果顺道去隔壁的大神庙（Templo Mayor），就要多留些时间。

@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: ottawa-national-gallery-of-canada
-srcHash: '546e72ca2bff'
+srcHash: '85ef05b97bf4'
 title: 渥太华加拿大国家美术馆旅行指南（4.7★）
 description: 加拿大国家美术馆位于渥太华苏塞克斯大道380号（380 Sussex Drive），步行不远就能到拜沃德市场和国会山。这里汇集了4.7★（10,958条评价）的游客口碑、开放时间和参观建议。
 quickAnswer: 加拿大国家美术馆位于渥太华苏塞克斯大道380号（380 Sussex Drive），离拜沃德市场（ByWard Market）和国会山都只有几步路。目前美术馆周二至周日上午9:30开门，周一闭馆，周四延长开放至晚上8点。想避开人潮，可以选周六或周日上午10点至11点，或者周四下午5点以后前往；周末下午1点至4点人最多。

@@ -1,9 +1,6 @@
 ---
 title: 'Rose Valley: Cappadocia Travel Guide (4.7★)'
-description: >-
-  Rose Valley (Gül Vadisi) is a hiking valley just north of Göreme, best known
-  for pink-and-white rock formations that glow deep rose at sunset. 4.7★ (2,047
-  reviews) — what visitors say, hours, and tips.
+description: Rose Valley (Gül Vadisi) is a hiking valley just north of Göreme, best known for pink-and-white rock formations that glow deep rose at sunset. 4.7★ (2,047 reviews). What visitors say, hours, and tips.
 country: Turkey
 region: Cappadocia
 category: attraction
@@ -46,26 +43,15 @@ quickAnswer: >-
   so start early or arrive close to sunset to avoid tour-group clusters.
 faq:
   - q: How long does the Rose Valley hike take?
-    a: >-
-      The main trail between Göreme and Çavuşin takes about 2-3 hours at a
-      relaxed pace, depending on how many cave churches you stop to explore.
+    a: The main trail between Göreme and Çavuşin takes about 2-3 hours at a relaxed pace, depending on how many cave churches you stop to explore.
   - q: What's the best time of day to visit?
-    a: >-
-      Late afternoon, roughly 90 minutes before sunset, when the low light turns
-      the rock formations pink and red. Early morning is a quieter, cooler
-      alternative.
+    a: Late afternoon, roughly 90 minutes before sunset, when the low light turns the rock formations pink and red. Early morning is a quieter, cooler alternative.
   - q: Is there an entrance fee?
-    a: >-
-      No formal ticket booth — it's an open nature preserve and trail system,
-      unlike the paid Göreme Open-Air Museum nearby.
+    a: No formal ticket booth. It's an open nature preserve and trail system, unlike the paid Göreme Open-Air Museum nearby.
   - q: How do I get back after hiking to Çavuşin?
-    a: >-
-      Pick up a local dolmuş minibus or taxi from Çavuşin back to Göreme; the
-      ride is short, usually under 15 minutes.
+    a: Pick up a local dolmuş minibus or taxi from Çavuşin back to Göreme; the ride is short, usually under 15 minutes.
   - q: Do I need a guide?
-    a: >-
-      Not required — trails are walkable independently — but a local guide can
-      help you find the unmarked frescoed churches and avoid wrong turns.
+    a: Not required (trails are walkable independently), but a local guide can help you find the unmarked frescoed churches and avoid wrong turns.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-30'

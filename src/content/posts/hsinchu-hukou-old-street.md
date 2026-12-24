@@ -1,6 +1,6 @@
 ---
 title: "Hukou Old Street: Hsinchu Travel Guide (4.0★)"
-description: "Hukou Old Street (湖口老街) is a short, arcaded row of early 20th-century red-brick shophouses in Hukou Township, Hsinchu County. 4.0★ (13,473 reviews) — what visitors say, hours, and tips."
+description: Hukou Old Street (湖口老街) is a short, arcaded row of early 20th-century red-brick shophouses in Hukou Township, Hsinchu County. 4.0★ (13,473 reviews). What visitors say, hours, and tips.
 country: "Taiwan"
 region: "Hsinchu"
 category: "hidden-gem"

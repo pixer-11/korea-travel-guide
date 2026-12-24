@@ -1,9 +1,6 @@
 ---
 title: 'Chinatown Bangkok (Yaowarat): Travel Guide (4.5★)'
-description: >-
-  Chinatown Bangkok (Yaowarat) is the city's old Chinese quarter, strung along
-  Yaowarat Road in Samphanthawong district. 4.5★ (35,096 reviews) — what
-  visitors say, hours, and tips.
+description: Chinatown Bangkok (Yaowarat) is the city's old Chinese quarter, strung along Yaowarat Road in Samphanthawong district. 4.5★ (35,096 reviews). What visitors say, hours, and tips.
 country: Thailand
 region: Bangkok
 category: hidden-gem

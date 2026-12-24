@@ -1,6 +1,6 @@
 ---
 title: 'Kirin Coffee: Johor Bahru Travel Guide'
-description: 'Kirin Coffee in Johor Bahru, Malaysia — a new/trending spot: what it is, where it is, and how to visit.'
+description: Kirin Coffee is a maximalist, two-storey café near Mount Austin in Johor Bahru, built for photos as much as for coffee — think saturated colour blocking, oddball props on every wall, and playful desserts like its viral duct-taped-banana-inspired cake.
 country: Malaysia
 region: Johor Bahru
 category: trendy
@@ -12,13 +12,13 @@ tags:
 quickAnswer: Kirin Coffee is a maximalist, two-storey café near Mount Austin in Johor Bahru, built for photos as much as for coffee — think saturated colour blocking, oddball props on every wall, and playful desserts like its viral duct-taped-banana-inspired cake. Go on a weekday if you can, expect a wait on weekends, and confirm current hours and whether reservations are accepted before you head out, since trending cafés like this shift their setup often.
 faq:
   - q: Where exactly is Kirin Coffee located?
-    a: It's near Mount Austin in Johor Bahru, Malaysia, a short car or e-hailing ride from the city centre — best reached by road rather than on foot.
+    a: It's near Mount Austin in Johor Bahru, Malaysia, a short car or e-hailing ride from the city centre, best reached by road rather than on foot.
   - q: What is Kirin Coffee known for?
     a: Its bold, maximalist two-storey interior packed with colour and quirky props, plus playful desserts like its viral duct-taped-banana-inspired cake.
   - q: When is the best time to visit to avoid crowds?
     a: Weekday visits or early arrivals tend to be calmer; weekend afternoons draw the biggest crowds chasing photo spots.
   - q: Should I book ahead?
-    a: Reservation policies at trending cafés like this can change quickly — check Kirin's current social media page or call ahead to confirm before visiting.
+    a: Reservation policies at trending cafés like this can change quickly. Check Kirin's current social media page or call ahead to confirm before visiting.
   - q: How much time should I plan for a visit?
     a: Budget an hour or so to explore both floors and get photos, plus extra time if you're visiting on a weekend when queues are more likely.
 aiGenerated: true

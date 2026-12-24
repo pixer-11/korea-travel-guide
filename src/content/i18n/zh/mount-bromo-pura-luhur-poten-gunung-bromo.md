@@ -1,9 +1,9 @@
 ---
 lang: zh
 slug: mount-bromo-pura-luhur-poten-gunung-bromo
-srcHash: '59526a4363cf'
+srcHash: '66d8a6b9ae70'
 title: 婆罗摩火山普拉卢胡尔波滕神庙（Pura Luhur Poten Gunung Bromo）旅行指南
-description: 普拉卢胡尔波滕神庙孤立于婆罗摩火山脚下的沙海之中，位于东爪哇（East Java）普罗博林戈（Probolinggo）的恩加迪萨里（Ngadisari）。4.7★（738条点评）——游客评价、开放时间与实用建议一网打尽。
+description: 普拉卢胡尔波滕神庙孤立于婆罗摩火山脚下的沙海之中，位于东爪哇（East Java）普罗博林戈（Probolinggo）的恩加迪萨里（Ngadisari）。4.7★（738条点评）。游客评价、开放时间与实用建议一网打尽。
 quickAnswer: 普拉卢胡尔波滕神庙孤零零地坐落在婆罗摩火山脚下的沙海之上，位于东爪哇普罗博林戈的恩加迪萨里。大多数游客只是把它当作日出观景点与火山口徒步行程之间的一个短暂停留点，很少有人专程为它而来，所以即便火山那边人山人海，这里依然清静。若想看到神庙真正热闹起来而非空无一人的样子，最好选在雅德尼亚·卡萨达节（Yadnya Kasada）期间前往，这个节日通常在滕格尔历（Tenggerese）卡萨达月的满月前后举行，大约落在每年七八月间。
 faq:
   - q: 进入普拉卢胡尔波滕神庙需要门票吗？

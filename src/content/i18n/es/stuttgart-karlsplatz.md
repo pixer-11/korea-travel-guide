@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: stuttgart-karlsplatz
-srcHash: '8ce92aa0b5e9'
+srcHash: '1b0e7108901f'
 title: 'Karlsplatz: guía de viaje de Stuttgart (4.5★)'
 description: 'Arbolada y recogida, la Karlsplatz se esconde tras el Altes Schloss, en pleno centro de Stuttgart, a pocos minutos a pie de la Schlossplatz y la Charlottenplatz. 4.5★ (702 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: Arbolada y recogida, la Karlsplatz se esconde tras el Altes Schloss, en pleno centro de Stuttgart, a pocos minutos a pie de la Schlossplatz y la Charlottenplatz. Si le interesa el mercadillo, vaya un sábado; si prefiere media hora de calma junto a la estatua del káiser Guillermo I, cualquier día laborable es bueno, antes de entrar en el museo del castillo o en la vecina Markthalle.

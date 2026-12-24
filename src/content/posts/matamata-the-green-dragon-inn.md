@@ -1,6 +1,6 @@
 ---
 title: "The Green Dragon Inn: Where to Eat in Matamata (4.8★)"
-description: "The Green Dragon Inn is the working pub inside the Hobbiton Movie Set near Matamata. 4.8★ (5,736 reviews) — what visitors say, hours, and tips."
+description: The Green Dragon Inn is the working pub inside the Hobbiton Movie Set near Matamata. 4.8★ (5,736 reviews). What visitors say, hours, and tips.
 country: "New Zealand"
 region: "Matamata"
 category: "restaurant"

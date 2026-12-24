@@ -1,9 +1,6 @@
 ---
 title: 'Haeundae Traditional Market: Busan Travel Guide (4.2★)'
-description: >-
-  Haeundae Traditional Market is a covered alley of street food and produce
-  stalls just back from Haeundae Beach, open daily 9am–10pm. 4.2★ (3,580
-  reviews) — what visitors say, hours, and tips.
+description: Haeundae Traditional Market is a covered alley of street food and produce stalls just back from Haeundae Beach, open daily 9am–10pm. 4.2★ (3,580 reviews). What visitors say, hours, and tips.
 country: South Korea
 region: Busan
 category: hidden-gem
@@ -62,27 +59,15 @@ quickAnswer: >-
   hungry, and bring cash for the smaller stalls.
 faq:
   - q: How do I get to Haeundae Traditional Market?
-    a: >-
-      Take Busan Metro Line 2 to Haeundae Station and leave via Exit 5. It's
-      about a 10-minute walk northeast toward the beach; the market alley
-      branches off Gunam-ro.
+    a: Take Busan Metro Line 2 to Haeundae Station and leave via Exit 5. It's about a 10-minute walk northeast toward the beach; the market alley branches off Gunam-ro.
   - q: When is the quietest time to visit?
-    a: >-
-      Both weekdays and weekends are calmest from 9am to 11am, right after the
-      market opens for the day.
+    a: Both weekdays and weekends are calmest from 9am to 11am, right after the market opens for the day.
   - q: What time should I avoid?
-    a: >-
-      Skip 5pm–10pm on weekends if you don't like crowds — that's when dinner
-      traffic and beachgoers overlap and the alley gets tight.
+    a: Skip 5pm–10pm on weekends if you don't like crowds. That's when dinner traffic and beachgoers overlap and the alley gets tight.
   - q: How much time should I set aside?
-    a: >-
-      An hour is enough to walk the alley and eat from a few stalls. It's a
-      compact market, easily paired with a beach visit.
+    a: An hour is enough to walk the alley and eat from a few stalls. It's a compact market, easily paired with a beach visit.
   - q: What should I order?
-    a: >-
-      Try ssiat hotteok (seed-stuffed sweet pancake), Chungmu-style gimbap,
-      skewered eomuk fish cakes, and grilled or fresh seafood near the market's
-      seaward end. Bring cash — many stalls don't take cards.
+    a: Try ssiat hotteok (seed-stuffed sweet pancake), Chungmu-style gimbap, skewered eomuk fish cakes, and grilled or fresh seafood near the market's seaward end. Bring cash. Many stalls don't take cards.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-29'

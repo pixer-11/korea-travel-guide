@@ -1,6 +1,6 @@
 ---
 title: "Remparts d'Avignon: Travel Guide (4.5★)"
-description: "The Remparts d'Avignon are the 14th-century stone walls around Avignon's old town. 4.5★ (526 reviews) — what visitors say, hours, and tips."
+description: The Remparts d'Avignon are the 14th-century stone walls around Avignon's old town. 4.5★ (526 reviews). What visitors say, hours, and tips.
 country: "France"
 region: "Avignon"
 category: "hidden-gem"

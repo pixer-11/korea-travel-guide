@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: beijing-liulichang
-srcHash: '466faefbea22'
+srcHash: 'e3107df0143c'
 title: 'Liulichang: guía de viaje de Pekín (4,5★)'
 description: 'Liulichang es una calle restaurada de tiendas de caligrafía, pintura y antigüedades en el distrito de Xicheng, Pekín, a unos diez minutos a pie al sur de la estación de Hepingmen, en la línea 2. 4,5★ (150 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: Liulichang es una calle restaurada de tiendas de caligrafía, pintura y antigüedades en el distrito de Xicheng, Pekín, a unos diez minutos a pie al sur de la estación de Hepingmen, en la línea 2. Dedícale una hora o dos durante el día, a ser posible entre semana, y combina la visita con Dashilan y Qianmen, que quedan a un corto paseo hacia el este. Conviene comprobar los horarios antes de ir, ya que varían de una tienda a otra.

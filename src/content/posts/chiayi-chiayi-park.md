@@ -1,10 +1,6 @@
 ---
 title: 'Chiayi Park: Travel Guide (4.4★)'
-description: >-
-  Chiayi Park is a 26.8-hectare green space in Chiayi City's East District,
-  packed with historic shrine ruins, a Confucius temple, a wooden observation
-  tower, ponds and a playground. 4.4★ (15,726 reviews) — what visitors say,
-  hours, and tips.
+description: Chiayi Park is a 26.8-hectare green space in Chiayi City's East District, packed with historic shrine ruins, a Confucius temple, a wooden observation tower, ponds and a playground. 4.4★ (15,726 reviews). What visitors say, hours, and tips.
 country: Taiwan
 region: Chiayi
 category: attraction
@@ -69,28 +65,15 @@ quickAnswer: >-
   with the nearby Chiayi Municipal Museum or Sun Shooting Tower.
 faq:
   - q: How much time should I set aside for Chiayi Park?
-    a: >-
-      Plan on 1.5 to 2 hours to cover the shrine ruins, Confucius Temple, ponds,
-      and the Sun Shooting Tower at an easy pace. Add extra time if you plan to
-      climb the tower's observation deck.
+    a: Plan on 1.5 to 2 hours to cover the shrine ruins, Confucius Temple, ponds, and the Sun Shooting Tower at an easy pace. Add extra time if you plan to climb the tower's observation deck.
   - q: Is there an entrance fee?
-    a: >-
-      No, Chiayi Park is a free public city park with no admission charge. Some
-      specific attractions inside, like a tower observation deck, may have a
-      small separate fee — confirm on arrival.
+    a: No, Chiayi Park is a free public city park with no admission charge. Some specific attractions inside, like a tower observation deck, may have a small separate fee. Confirm on arrival.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekday mornings are calmest. The park is busiest on weekends between 8am
-      and 8pm, so aim for early morning or after 8pm if you want fewer crowds.
+    a: Weekday mornings are calmest. The park is busiest on weekends between 8am and 8pm, so aim for early morning or after 8pm if you want fewer crowds.
   - q: How do I get to Chiayi Park from Chiayi Train Station?
-    a: >-
-      It's about a 15–20 minute ride by taxi, rental bike (YouBike), or local
-      bus. The park address is 264 Qiming Road in the East District.
+    a: It's about a 15–20 minute ride by taxi, rental bike (YouBike), or local bus. The park address is 264 Qiming Road in the East District.
   - q: What else is nearby worth combining with a visit?
-    a: >-
-      The Chiayi Municipal Museum sits right at the park's edge, and the Sun
-      Shooting Tower and Confucius Temple are both inside the park grounds
-      itself.
+    a: The Chiayi Municipal Museum sits right at the park's edge, and the Sun Shooting Tower and Confucius Temple are both inside the park grounds itself.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-01'

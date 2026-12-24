@@ -1,9 +1,6 @@
 ---
 title: 'Kelvingrove Art Gallery and Museum: Glasgow Travel Guide'
-description: >-
-  Kelvingrove Art Gallery and Museum sits on Argyle Street in Glasgow's West
-  End, beside Kelvingrove Park and a short walk from Kelvinhall Subway station.
-  4.7★ (25,984 reviews) — what visitors say, hours, and tips.
+description: Kelvingrove Art Gallery and Museum sits on Argyle Street in Glasgow's West End, beside Kelvingrove Park and a short walk from Kelvinhall Subway station. 4.7★ (25,984 reviews). What visitors say, hours, and tips.
 country: United Kingdom
 region: Glasgow
 category: attraction

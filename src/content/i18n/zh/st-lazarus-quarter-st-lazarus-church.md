@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: st-lazarus-quarter-st-lazarus-church
-srcHash: 'b555dfc5f8b3'
+srcHash: 'f5a471716a0a'
 title: 望德堂：望德堂区旅行指南（4.3★）
 description: 望德堂坐落在澳门望德堂区的望德堂前地。本文汇集4.3★（205条评价）的游客口碑、开放时间和游览贴士。
 quickAnswer: 望德堂（Igreja de São Lázaro）坐落在澳门望德堂区的望德堂前地（Adro de São Lazaro）。这座教堂所在的堂区可追溯至16世纪50年代，现存建筑则在19世纪末经过翻修。教堂每天上午8:30至12:00、下午3:00至6:00开放，中午闭门，安排行程时要避开这段时间。参观完教堂，不妨在周边的石板小巷里慢慢走走。

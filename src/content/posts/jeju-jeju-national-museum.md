@@ -1,10 +1,6 @@
 ---
 title: 'Jeju National Museum: Travel Guide (4.4★)'
-description: >-
-  Jeju National Museum, near Jeju City's coastal Sammu-ro/Iljudong-ro area, is a
-  well-organized stop for understanding the island's volcanic geology, shamanist
-  Tamna-era culture, and Joseon-period exile history before you head out to the
-  natural sights. 4.4★ (3,011 reviews) — what visitors say, hours, and tips.
+description: Jeju National Museum, near Jeju City's coastal Sammu-ro/Iljudong-ro area, is a well-organized stop for understanding the island's volcanic geology, shamanist Tamna-era culture, and Joseon-period exile history before you head out to the natural sights. 4.4★ (3,011 reviews). What visitors say, hours, and tips.
 country: South Korea
 region: Jeju
 category: attraction
@@ -68,24 +64,15 @@ quickAnswer: >-
   or a weekday visit is the calmer choice.
 faq:
   - q: How long should I spend at Jeju National Museum?
-    a: >-
-      Most visitors need about 1 to 1.5 hours for the permanent collection; add
-      extra time if a special exhibition is running.
+    a: Most visitors need about 1 to 1.5 hours for the permanent collection; add extra time if a special exhibition is running.
   - q: What are the opening hours?
-    a: 'Tuesday through Sunday, 9:00 AM to 6:00 PM. It''s closed all day Monday.'
+    a: Tuesday through Sunday, 9:00 AM to 6:00 PM. It's closed all day Monday.
   - q: When is it quietest?
-    a: >-
-      Right at opening on weekdays is calmest. On weekends, avoid 11am–5pm,
-      which is the busiest stretch.
+    a: Right at opening on weekdays is calmest. On weekends, avoid 11am–5pm, which is the busiest stretch.
   - q: How do I get there without a car?
-    a: >-
-      Local buses along Jeju City's coastal road stop nearby, or take a short
-      taxi ride from downtown Jeju City or the airport, both just minutes away.
+    a: Local buses along Jeju City's coastal road stop nearby, or take a short taxi ride from downtown Jeju City or the airport, both just minutes away.
   - q: Is it worth visiting if I'm mainly here for nature?
-    a: >-
-      Yes — it gives context on Jeju's volcanic geology and the Tamna-era and
-      haenyeo culture that shaped the island, useful background before hiking
-      Hallasan or visiting lava tubes.
+    a: Yes, it gives context on Jeju's volcanic geology and the Tamna-era and haenyeo culture that shaped the island, useful background before hiking Hallasan or visiting lava tubes.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-08'

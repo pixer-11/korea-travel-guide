@@ -1,11 +1,6 @@
 ---
 title: 'Musée des Augustins: Toulouse Travel Guide (4.4★)'
-description: >-
-  The Musée des Augustins in central Toulouse, a short walk from Place du
-  Capitole, is best visited on a weekday afternoon (Monday, Thursday or Friday,
-  noon to 6pm) rather than the weekend, when it opens at 10am and stays busy
-  right through to closing. 4.4★ (3,424 reviews) — what visitors say, hours, and
-  tips.
+description: The Musée des Augustins in central Toulouse, a short walk from Place du Capitole, is best visited on a weekday afternoon (Monday, Thursday or Friday, noon to 6pm) rather than the weekend, when it opens at 10am and stays busy right through to closing. 4.4★ (3,424 reviews). What visitors say, hours, and tips.
 country: France
 region: Toulouse
 category: attraction

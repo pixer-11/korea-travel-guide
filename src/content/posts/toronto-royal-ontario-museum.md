@@ -1,6 +1,6 @@
 ---
 title: "Royal Ontario Museum: Toronto Travel Guide (4.7★)"
-description: "The Royal Ontario Museum sits at Bloor Street West and Queen's Park in Toronto, beside Museum Station on Line 1. 4.7★ (44,308 reviews) — what visitors say, hours, and tips."
+description: The Royal Ontario Museum sits at Bloor Street West and Queen's Park in Toronto, beside Museum Station on Line 1. 4.7★ (44,308 reviews). What visitors say, hours, and tips.
 country: "Canada"
 region: "Toronto"
 category: "attraction"

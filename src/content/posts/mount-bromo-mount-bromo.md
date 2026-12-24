@@ -1,6 +1,6 @@
 ---
 title: "Mount Bromo: Travel Guide (4.7★)"
-description: "Mount Bromo is an active volcano in East Java's Bromo Tengger Semeru National Park. 4.7★ (13,823 reviews) — what visitors say, hours, and tips."
+description: Mount Bromo is an active volcano in East Java's Bromo Tengger Semeru National Park. 4.7★ (13,823 reviews). What visitors say, hours, and tips.
 country: "Indonesia"
 region: "Mount Bromo"
 category: "attraction"

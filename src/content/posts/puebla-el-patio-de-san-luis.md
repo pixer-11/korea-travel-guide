@@ -1,6 +1,6 @@
 ---
 title: 'EL PATIO DE SAN LUIS: Where to Eat in Puebla (4.1★)'
-description: EL PATIO DE SAN LUIS is a mid-range Mexican restaurant at Av. 10 Ote. 4.1★ (1,905 reviews) — what visitors say, hours, and tips.
+description: EL PATIO DE SAN LUIS is a mid-range Mexican restaurant at Av. 10 Ote. 4.1★ (1,905 reviews). What visitors say, hours, and tips.
 country: Mexico
 region: Puebla
 category: restaurant

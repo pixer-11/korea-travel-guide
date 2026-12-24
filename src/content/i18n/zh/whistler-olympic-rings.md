@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: whistler-olympic-rings
-srcHash: '9367993738b6'
+srcHash: 'f897676300d1'
 title: 奥运五环：惠斯勒旅行指南（4.7★）
 description: 惠斯勒的奥运五环雕塑位于4163 Village Stroll的惠斯勒奥林匹克广场（Whistler Olympic Plaza），步行不远就能到惠斯勒村缆车站和黑梳山缆车站。评分4.7★（642条评价），本文汇总游客评价、开放时间和游览建议。
 quickAnswer: 惠斯勒的奥运五环雕塑位于4163 Village Stroll的惠斯勒奥林匹克广场（Whistler Olympic Plaza），步行不远就能到惠斯勒村缆车站和黑梳山缆车站。这里全天24小时开放。周末上午7点至8点、中午12点至下午1点人最少，下午1点至晚上11点最拥挤，所以想拍照最好趁早，或者赶在午饭时间去。

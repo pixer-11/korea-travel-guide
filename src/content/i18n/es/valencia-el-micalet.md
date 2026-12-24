@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: valencia-el-micalet
-srcHash: '2541ab12d3ca'
+srcHash: '8b9aa46764d6'
 title: 'El Micalet: guía de viaje de Valencia (4.7★)'
 description: 'Campanario gótico y octogonal de la catedral de Valencia, El Micalet se alza en la Plaça de la Reina, en plena Ciutat Vella, y su escalera de caracol de unos 207 peldaños conduce a una vista completa de los tejados de la ciudad. 4.7★ (7,814 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: 'En la Plaça de la Reina, en pleno casco antiguo de Ciutat Vella, se alza El Micalet, el campanario gótico de planta octogonal de la catedral de Valencia. Al subir los unos 207 peldaños de su escalera de caracol se contempla una vista completa de los tejados de la ciudad. Actualmente abre de 10am–5:45pm, aunque el horario varía a lo largo del año, por lo que conviene consultar la web oficial de la catedral antes de ir. Es un monumento muy concurrido: si llega a la hora de apertura, se adelantará a los grupos organizados.'

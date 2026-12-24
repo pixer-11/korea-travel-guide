@@ -1,9 +1,6 @@
 ---
 title: 'Bow Barracks: Kolkata Travel Guide (4.5★)'
-description: >-
-  Bow Barracks is a small Anglo-Indian residential enclave on Bow Street in
-  central Kolkata, a few minutes' walk from Bowbazar and Central metro. 4.5★
-  (1,557 reviews) — what visitors say, hours, and tips.
+description: Bow Barracks is a small Anglo-Indian residential enclave on Bow Street in central Kolkata, a few minutes' walk from Bowbazar and Central metro. 4.5★ (1,557 reviews). What visitors say, hours, and tips.
 country: India
 region: Kolkata
 category: hidden-gem

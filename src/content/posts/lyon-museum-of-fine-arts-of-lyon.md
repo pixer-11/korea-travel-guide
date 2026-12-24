@@ -1,10 +1,6 @@
 ---
 title: 'Museum of Fine Arts of Lyon: Travel Guide (4.5★)'
-description: >-
-  The Musée des Beaux-Arts de Lyon, on Place des Terreaux, is one of France's
-  largest fine art collections outside the Louvre, housed in a former
-  17th-century Benedictine abbey. 4.5★ (9,526 reviews) — what visitors say,
-  hours, and tips.
+description: The Musée des Beaux-Arts de Lyon, on Place des Terreaux, is one of France's largest fine art collections outside the Louvre, housed in a former 17th-century Benedictine abbey. 4.5★ (9,526 reviews). What visitors say, hours, and tips.
 country: France
 region: Lyon
 category: attraction

@@ -1,6 +1,6 @@
 ---
 title: "Mirador de Rayas: Guanajuato Travel Guide (4.7★)"
-description: "Mirador de Rayas is a viewpoint on the Carretera Panorámica above Guanajuato city, in the old Mellado mining district, looking down over the painted houses that fill the ravine. 4.7★ (1,386 reviews) — what visitors say, hours, and tips."
+description: Mirador de Rayas is a viewpoint on the Carretera Panorámica above Guanajuato city, in the old Mellado mining district, looking down over the painted houses that fill the ravine. 4.7★ (1,386 reviews). What visitors say, hours, and tips.
 country: "Mexico"
 region: "Guanajuato"
 category: "attraction"

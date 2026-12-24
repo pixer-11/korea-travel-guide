@@ -1,9 +1,6 @@
 ---
 title: 'Parc Saint François-Xavier: Colmar Travel Guide (4.5★)'
-description: >-
-  Parc Saint François-Xavier is a quiet neighbourhood park on Rue de Rueil, a
-  15-20 minute walk south of Colmar's old town, open daily 7:30am-7:30pm. 4.5★
-  (216 reviews) — what visitors say, hours, and tips.
+description: Parc Saint François-Xavier is a quiet neighbourhood park on Rue de Rueil, a 15-20 minute walk south of Colmar's old town, open daily 7:30am-7:30pm. 4.5★ (216 reviews). What visitors say, hours, and tips.
 country: France
 region: Colmar
 category: attraction

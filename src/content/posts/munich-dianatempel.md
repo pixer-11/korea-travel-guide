@@ -1,9 +1,6 @@
 ---
 title: 'Dianatempel: Munich Travel Guide (4.7★)'
-description: >-
-  The Dianatempel is the domed Renaissance pavilion at the centre of Munich's
-  Hofgarten in Altstadt-Lehel, a two-minute walk from Odeonsplatz U-Bahn
-  station. 4.7★ (733 reviews) — what visitors say, hours, and tips.
+description: The Dianatempel is the domed Renaissance pavilion at the centre of Munich's Hofgarten in Altstadt-Lehel, a two-minute walk from Odeonsplatz U-Bahn station. 4.7★ (733 reviews). What visitors say, hours, and tips.
 country: Germany
 region: Munich
 category: attraction

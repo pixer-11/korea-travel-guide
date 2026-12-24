@@ -1,6 +1,6 @@
 ---
 title: "Paseo de los colorados: Purmamarca Travel Guide (4.7★)"
-description: "Paseo de los Colorados is a dirt-track loop of roughly 3 km through rust-red rock formations on the edge of Purmamarca, in Argentina's Jujuy province. 4.7★ (210 reviews) — what visitors say, hours, and tips."
+description: Paseo de los Colorados is a dirt-track loop of roughly 3 km through rust-red rock formations on the edge of Purmamarca, in Argentina's Jujuy province. 4.7★ (210 reviews). What visitors say, hours, and tips.
 country: "Argentina"
 region: "Purmamarca"
 category: "attraction"

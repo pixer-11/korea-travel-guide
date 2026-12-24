@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: seoul-n-seoul-tower
-srcHash: '6bfe83998802'
+srcHash: 'cbb1dff11d02'
 title: 'Torre N Seoul: Guía de viaje (4,5★)'
 description: 'La Torre N Seoul se alza sobre el monte Namsan, en el distrito de Yongsan (Seúl), a la que se llega en teleférico o por sendero de senderismo desde Myeong-dong. 4,5★ (68.168 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: La Torre N Seoul se alza sobre el monte Namsan, en el distrito de Yongsan (Seúl), y se puede llegar en teleférico o por un sendero de senderismo desde Myeong-dong. Abre todos los días a las 10:00, y cierra a las 22:30 entre semana y a las 23:00 los fines de semana. Los días laborables son los más tranquilos durante toda la jornada; los fines de semana se llena entre las 11:00 y las 21:00, así que conviene ir justo al abrir o después de las 21:00.

@@ -1,9 +1,6 @@
 ---
 title: 'Paradise Dynasty: Where to Eat in Mong Kok (4.8★)'
-description: >-
-  Paradise Dynasty in Mong Kok is best known for its rainbow xiao long bao —
-  eight colors, eight flavors, on one steamer tray. 4.8★ (6,863 reviews) — what
-  visitors say, hours, and tips.
+description: Paradise Dynasty in Mong Kok is best known for its rainbow xiao long bao — eight colors, eight flavors, on one steamer tray. 4.8★ (6,863 reviews). What visitors say, hours, and tips.
 country: Hong Kong
 region: Mong Kok
 category: restaurant
@@ -65,28 +62,15 @@ quickAnswer: >-
   and 9pm, when the wait stretches long.
 faq:
   - q: How do I get to Paradise Dynasty in Mong Kok?
-    a: >-
-      It's on the 2nd floor at 625 & 639 Nathan Road, a short walk from Mong Kok
-      MTR Station (Tsuen Wan, Kwun Tong, and East Rail lines). Take an exit
-      toward Nathan Road and look for the shop's directional signage.
+    a: It's on the 2nd floor at 625 & 639 Nathan Road, a short walk from Mong Kok MTR Station (Tsuen Wan, Kwun Tong, and East Rail lines). Take an exit toward Nathan Road and look for the shop's directional signage.
   - q: When is the quietest time to visit?
-    a: >-
-      Both weekdays and weekends are calmest from around 11:30am onward into the
-      afternoon. It's a reliably easier window for walk-in seating than
-      evenings.
+    a: Both weekdays and weekends are calmest from around 11:30am onward into the afternoon. It's a reliably easier window for walk-in seating than evenings.
   - q: What's the best time to avoid crowds?
-    a: >-
-      Skip weekend evenings between 5pm and 9pm — that's the forecast's busiest
-      window, with longer waits for a table.
+    a: Skip weekend evenings between 5pm and 9pm. That's the forecast's busiest window, with longer waits for a table.
   - q: What should I order?
-    a: >-
-      Start with the eight-flavor rainbow xiao long bao, then add hand-pulled la
-      mian, truffle fried rice, and a spring onion pancake to round out the
-      table.
+    a: Start with the eight-flavor rainbow xiao long bao, then add hand-pulled la mian, truffle fried rice, and a spring onion pancake to round out the table.
   - q: Do I need a reservation?
-    a: >-
-      Walk-ins are standard. Small weekday groups usually won't wait; larger
-      weekend evening groups should expect a queue.
+    a: Walk-ins are standard. Small weekday groups usually won't wait; larger weekend evening groups should expect a queue.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-17'

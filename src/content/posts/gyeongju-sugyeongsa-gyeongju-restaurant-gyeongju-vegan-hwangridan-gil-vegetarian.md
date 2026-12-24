@@ -40,13 +40,7 @@ place:
 tags:
   - gyeongju
   - local restaurant
-quickAnswer: >-
-  Sugyeongsa (수경사) is a small, highly-rated vegan/vegetarian restaurant near
-  Hwangridan-gil in Gyeongju's Sajeong-dong area, popular for Korean
-  temple-food-style set meals built on tofu, mushrooms, and seasonal vegetables.
-  With a 4.9 rating from 268 reviews, it's worth a short detour from the main
-  tourist strip — plan for lunch, arrive early or reserve if possible, and
-  expect a modest, unhurried dining room rather than a flashy one.
+quickAnswer: Sugyeongsa (수경사) is a small, highly-rated vegan/vegetarian restaurant near Hwangridan-gil in Gyeongju's Sajeong-dong area, popular for Korean temple-food-style set meals built on tofu, mushrooms, and seasonal vegetables. With a 4.9 rating from 268 reviews, it's worth a short detour from the main tourist strip. Plan for lunch, arrive early or reserve if possible, and expect a modest, unhurried dining room rather than a flashy one.
 faq:
   - q: Is Sugyeongsa fully vegan or just vegetarian-friendly?
     a: >-

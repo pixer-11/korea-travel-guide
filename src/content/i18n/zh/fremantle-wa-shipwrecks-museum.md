@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: fremantle-wa-shipwrecks-museum
-srcHash: 'e2423045c2a7'
+srcHash: 'b1697b2108a3'
 title: 西澳沉船博物馆：弗里曼特尔旅行指南（4.7★）
 description: 西澳沉船博物馆（WA Shipwrecks Museum）位于弗里曼特尔西区的47 Cliff St，从弗里曼特尔火车站步行不远即到，每天上午9:30至下午5点开放。4.7★（2,679条评价），本文汇总游客评价、开放时间和参观建议。
 quickAnswer: 西澳沉船博物馆（WA Shipwrecks Museum）位于弗里曼特尔（Fremantle）西区的47 Cliff St，从弗里曼特尔火车站步行不远即到，每天上午9:30至下午5点开放。巴达维亚号展厅和荷兰沉船出水文物值得细看，建议预留1.5到2小时。工作日下午4点到5点人最少，周末上午11点到下午4点则是最拥挤的时段。

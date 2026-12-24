@@ -1,9 +1,6 @@
 ---
 title: 'Gateway Of India: Mumbai Travel Guide (4.6★)'
-description: >-
-  The Gateway Of India stands on the Apollo Bandar waterfront in Colaba, south
-  Mumbai, directly opposite the Taj Mahal Palace hotel. 4.6★ (388,817 reviews) —
-  what visitors say, hours, and tips.
+description: The Gateway Of India stands on the Apollo Bandar waterfront in Colaba, south Mumbai, directly opposite the Taj Mahal Palace hotel. 4.6★ (388,817 reviews). What visitors say, hours, and tips.
 country: India
 region: Mumbai
 category: hidden-gem

@@ -62,30 +62,15 @@ quickAnswer: >-
   sit-down destination.
 faq:
   - q: How do I get to Nazar Kebab without a car?
-    a: >-
-      Take Daegu Metro Line 1 to Jungangno Station and walk north into the
-      Dongseong-ro pedestrian zone, about 5–10 minutes on foot; Banwoldang
-      Station (Lines 1 and 2) is a slightly longer walk but also an option.
+    a: Take Daegu Metro Line 1 to Jungangno Station and walk north into the Dongseong-ro pedestrian zone, about 5–10 minutes on foot; Banwoldang Station (Lines 1 and 2) is a slightly longer walk but also an option.
   - q: What should I order?
-    a: >-
-      Start with a classic döner wrap (dürüm) or the plate version with rice and
-      salad; if available, try the İskender kebab (yogurt and tomato sauce
-      topping) or lahmacun flatbread for variety.
+    a: Start with a classic döner wrap (dürüm) or the plate version with rice and salad; if available, try the İskender kebab (yogurt and tomato sauce topping) or lahmacun flatbread for variety.
   - q: Is it expensive?
-    a: >-
-      It sits at a moderate price level — expect a filling meal at
-      budget-to-midrange cost by Korean restaurant standards, though you should
-      confirm current menu prices in person or via a delivery app.
+    a: It sits at a moderate price level. Expect a filling meal at budget-to-midrange cost by Korean restaurant standards, though you should confirm current menu prices in person or via a delivery app.
   - q: How long should I plan to stay?
-    a: >-
-      It's primarily a quick-service kebab counter, so 20–40 minutes is typical
-      for a meal; it works well as a fast lunch between shopping stops rather
-      than a leisurely sit-down dinner.
+    a: It's primarily a quick-service kebab counter, so 20–40 minutes is typical for a meal; it works well as a fast lunch between shopping stops rather than a leisurely sit-down dinner.
   - q: What else is nearby?
-    a: >-
-      Seomun Market and the Kim Kwang Seok mural street are both within easy
-      reach, and the entire Dongseong-ro shopping strip is walkable from the
-      restaurant's door.
+    a: Seomun Market and the Kim Kwang Seok mural street are both within easy reach, and the entire Dongseong-ro shopping strip is walkable from the restaurant's door.
 aiGenerated: true
 updatedDate: '2026-12-02'
 ---

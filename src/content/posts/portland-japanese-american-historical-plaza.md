@@ -1,9 +1,6 @@
 ---
 title: 'Japanese American Historical Plaza: Portland Travel Guide'
-description: >-
-  The Japanese American Historical Plaza in Portland sits at the north end of
-  Tom McCall Waterfront Park, beside the Willamette River near the Steel Bridge.
-  4.6★ (258 reviews) — what visitors say, hours, and tips.
+description: The Japanese American Historical Plaza in Portland sits at the north end of Tom McCall Waterfront Park, beside the Willamette River near the Steel Bridge. 4.6★ (258 reviews). What visitors say, hours, and tips.
 country: United States
 region: Portland
 category: hidden-gem

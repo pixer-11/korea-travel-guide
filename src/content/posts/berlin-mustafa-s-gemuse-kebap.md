@@ -1,10 +1,6 @@
 ---
 title: 'Mustafa''s Gemüse Kebap: Where to Eat in Berlin (4.2★)'
-description: >-
-  Mustafa's Gemüse Kebap is a tiny takeaway kiosk at Mehringdamm 33 in
-  Kreuzberg, Berlin, a short walk from Mehringdamm U-Bahn (U6 and U7), known for
-  chicken kebabs loaded with grilled vegetables. 4.2★ (22,378 reviews) — what
-  visitors say, hours, and tips.
+description: Mustafa's Gemüse Kebap is a tiny takeaway kiosk at Mehringdamm 33 in Kreuzberg, Berlin, a short walk from Mehringdamm U-Bahn (U6 and U7), known for chicken kebabs loaded with grilled vegetables. 4.2★ (22,378 reviews). What visitors say, hours, and tips.
 country: Germany
 region: Berlin
 category: restaurant

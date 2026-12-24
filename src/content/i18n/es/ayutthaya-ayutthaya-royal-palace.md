@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: ayutthaya-ayutthaya-royal-palace
-srcHash: '655f6eb00ca3'
+srcHash: '671d3573b320'
 title: 'Palacio Real de Ayutthaya: guía de viaje (4.5★)'
 description: 'En la calle Khlong Tho, dentro de la isla que ocupa la ciudad antigua de Ayutthaya, se encuentra el Palacio Real, pegado a Wat Phra Si Sanphet. Tiene 4.5★ (290 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: El Palacio Real de Ayutthaya se encuentra en la calle Khlong Tho (Khlong Tho Road), en la ciudad antigua de la isla, justo al lado de Wat Phra Si Sanphet. Del recinto real del siglo XV solo queda un apacible campo de cimientos de ladrillo. Abre todos los días de 8:00 AM a 6:30 PM. Lo ideal es llegar a la hora de apertura, antes de que apriete el calor. La visita al palacio por sí sola lleva entre 45 y 60 minutos; si se suman los templos vecinos, conviene reservar media jornada.

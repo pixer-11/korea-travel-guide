@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: xi-an-small-wild-goose-pagoda
-srcHash: 'e629d4a72322'
+srcHash: 'f13e475af5ef'
 title: 'Pagoda de la Pequeña Oca Salvaje: guía de viaje de Xi''an (4.6★)'
 description: En el distrito de Beilin de Xi'an, en el 72 Youyi West Road, se alza la Pagoda de la Pequeña Oca Salvaje, a unos 15 minutos a pie de la estación de metro de Nanshaomen. Tiene una valoración de 4.6★ (579 reseñas). Le contamos qué opinan los visitantes, cuáles son los horarios y qué conviene saber.
 quickAnswer: En el distrito de Beilin de Xi'an, en el 72 Youyi West Road, se alza la Pagoda de la Pequeña Oca Salvaje, a unos 15 minutos a pie de la estación de metro de Nanshaomen. Esta torre de ladrillo se levantó a comienzos del siglo VIII, durante la dinastía Tang, y comparte recinto con el Museo de Xi'an. Suele recibir muchos menos visitantes que su hermana mayor, la pagoda homónima. Reserve entre 1.5 y 2 horas para la visita y lleve el pasaporte, porque se lo pedirán en la entrada. Antes de ir, compruebe los horarios vigentes y el sistema de reservas en los canales oficiales.

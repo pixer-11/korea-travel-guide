@@ -1,9 +1,6 @@
 ---
 title: 'Anshun Bridge: Chengdu Travel Guide (4.6★)'
-description: >-
-  Anshun Bridge spans the Jin River in Jin Jiang district, a covered wooden
-  bridge rebuilt in traditional style with an upscale restaurant inside. 4.6★
-  (572 reviews) — what visitors say, hours, and tips.
+description: Anshun Bridge spans the Jin River in Jin Jiang district, a covered wooden bridge rebuilt in traditional style with an upscale restaurant inside. 4.6★ (572 reviews). What visitors say, hours, and tips.
 country: China
 region: Chengdu
 category: attraction

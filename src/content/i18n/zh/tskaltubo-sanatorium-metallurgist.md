@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: tskaltubo-sanatorium-metallurgist
-srcHash: 'b44ba7eaabe2'
+srcHash: 'cb2a69e4cc9c'
 title: 冶金工人疗养院：茨卡尔图博旅行指南（4.5★）
 description: 冶金工人疗养院（Sanatorium Metallurgist）是一座斯大林时代的废弃疗养楼，位于格鲁吉亚西部的苏联老牌度假小镇茨卡尔图博，距库塔伊西车程约20分钟。评分4.5★（544条评价），本文汇总游客评价、开放时间与实用贴士。
 quickAnswer: 冶金工人疗养院（Sanatorium Metallurgist）是一座斯大林时代的废弃疗养楼，坐落在格鲁吉亚西部的苏联老牌度假小镇茨卡尔图博（Tskaltubo），从库塔伊西（Kutaisi）开车过去约20分钟。看看柱廊立面，再逛逛日渐破败的大厅，留出一两个小时就够了。最好白天前往，穿双结实的鞋。镇上的老疗养院正陆续被出售、改造，部分区域可能已被围挡，要有心理准备。

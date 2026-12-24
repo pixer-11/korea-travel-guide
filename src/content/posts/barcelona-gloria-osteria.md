@@ -57,30 +57,15 @@ quickAnswer: >-
   trattoria vibe.
 faq:
   - q: Do I need a reservation for Gloria Osteria?
-    a: >-
-      Yes — it was fully booked within its first week of opening and remains one
-      of Barcelona's hottest tables, so book online as far ahead as possible,
-      especially for weekend dinners.
+    a: Yes, it was fully booked within its first week of opening and remains one of Barcelona's hottest tables, so book online as far ahead as possible, especially for weekend dinners.
   - q: What kind of restaurant is Gloria Osteria?
-    a: >-
-      It's the Barcelona debut of Big Mamma, a French-Italian restaurant group
-      known for design-forward, lively osterias serving Italian comfort food,
-      rather than a traditional quiet trattoria.
+    a: It's the Barcelona debut of Big Mamma, a French-Italian restaurant group known for design-forward, lively osterias serving Italian comfort food, rather than a traditional quiet trattoria.
   - q: Where is Gloria Osteria located?
-    a: >-
-      It's in Barcelona in a central, high-footfall part of the city typical of
-      Big Mamma openings; confirm the exact address and nearest metro stop via
-      the restaurant's official site or a maps app before heading over.
+    a: It's in Barcelona in a central, high-footfall part of the city typical of Big Mamma openings; confirm the exact address and nearest metro stop via the restaurant's official site or a maps app before heading over.
   - q: Can I just walk in without a booking?
-    a: >-
-      It's risky given the demand, but arriving right at opening on a weekday,
-      or trying for a bar/counter seat, gives you the best chance if you don't
-      have a reservation.
+    a: It's risky given the demand, but arriving right at opening on a weekday, or trying for a bar/counter seat, gives you the best chance if you don't have a reservation.
   - q: What should I order or expect to pay?
-    a: >-
-      Specific menu items and prices haven't been confirmed for this location
-      yet, so check the restaurant's official channels close to your visit
-      rather than relying on outdated or unofficial listings.
+    a: Specific menu items and prices haven't been confirmed for this location yet, so check the restaurant's official channels close to your visit rather than relying on outdated or unofficial listings.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-27'

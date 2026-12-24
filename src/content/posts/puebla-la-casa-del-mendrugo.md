@@ -1,10 +1,6 @@
 ---
 title: 'La Casa del Mendrugo: Where to Eat in Puebla (4.7★)'
-description: >-
-  La Casa del Mendrugo is a mid-range restaurant in Puebla's Centro, at Calle 4
-  Sur 304, serving Poblano and Spanish cooking inside a former Jesuit college
-  with a museum attached. 4.7★ (13,598 reviews) — what visitors say, hours, and
-  tips.
+description: La Casa del Mendrugo is a mid-range restaurant in Puebla's Centro, at Calle 4 Sur 304, serving Poblano and Spanish cooking inside a former Jesuit college with a museum attached. 4.7★ (13,598 reviews). What visitors say, hours, and tips.
 country: Mexico
 region: Puebla
 category: restaurant

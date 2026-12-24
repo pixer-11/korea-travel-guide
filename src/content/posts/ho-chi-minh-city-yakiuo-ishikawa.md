@@ -1,6 +1,6 @@
 ---
 title: 'Yakiuo Ishikawa: Ho Chi Minh City Travel Guide'
-description: 'Yakiuo Ishikawa in Ho Chi Minh City, Vietnam — a new/trending spot: what it is, where it is, and how to visit.'
+description: Yakiuo Ishikawa is a Tokyo-born "yakiniku without the beef" concept in Ho Chi Minh City's District 1, where sashimi-grade seafood (think seared Otoro tuna) is grilled tableside to mimic a classic Wagyu barbecue experience.
 country: Vietnam
 region: Ho Chi Minh City
 category: trendy
@@ -17,14 +17,14 @@ gallery: []
 tags:
   - ho chi minh city
   - new & trending
-quickAnswer: Yakiuo Ishikawa is a Tokyo-born "yakiniku without the beef" concept in Ho Chi Minh City's District 1, where sashimi-grade seafood — think seared Otoro tuna — is grilled tableside to mimic a classic Wagyu barbecue experience. It won the Vietcetera Flavors Award for "Concept of the Year" and is now expanding with a second outpost in Thao Dien. Book ahead, especially for dinner, and confirm current hours before you go since a new location is opening.
+quickAnswer: Yakiuo Ishikawa is a Tokyo-born "yakiniku without the beef" concept in Ho Chi Minh City's District 1, where sashimi-grade seafood (think seared Otoro tuna) is grilled tableside to mimic a classic Wagyu barbecue experience. It won the Vietcetera Flavors Award for "Concept of the Year" and is now expanding with a second outpost in Thao Dien. Book ahead, especially for dinner, and confirm current hours before you go since a new location is opening.
 faq:
   - q: What makes Yakiuo Ishikawa different from regular yakiniku?
     a: It swaps the usual Wagyu beef for sashimi-grade seafood, most notably seared Otoro tuna, grilled tableside to recreate the smoky, caramelized experience of a classic Japanese barbecue.
   - q: Where exactly is it located?
     a: The original restaurant is in District 1, Ho Chi Minh City's central downtown area; a second location is opening in Thao Dien (District 2). Confirm which branch is currently operating before heading over.
   - q: Do I need a reservation?
-    a: Yes — as an award-winning, buzzed-about concept, booking ahead by phone or via the restaurant's social media is strongly recommended, especially for weekend dinners.
+    a: Yes, as an award-winning, buzzed-about concept, booking ahead by phone or via the restaurant's social media is strongly recommended, especially for weekend dinners.
   - q: What's the best time to visit?
     a: Dinner is the focus here; weekday evenings or an early seating soon after opening are likely calmer than Friday and Saturday nights.
   - q: What's nearby if I want to make a night of it?

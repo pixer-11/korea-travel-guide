@@ -1,6 +1,6 @@
 ---
 title: "Museum of New Zealand Te Papa Tongarewa: Wellington Travel Guide"
-description: "The Museum of New Zealand Te Papa Tongarewa sits on the Wellington waterfront at 55 Cable Street, Te Aro, about a 15-minute flat walk from Wellington Railway Station. 4.7★ (26,440 reviews) — what visitors say, hours, and tips."
+description: The Museum of New Zealand Te Papa Tongarewa sits on the Wellington waterfront at 55 Cable Street, Te Aro, about a 15-minute flat walk from Wellington Railway Station. 4.7★ (26,440 reviews). What visitors say, hours, and tips.
 country: "New Zealand"
 region: "Wellington"
 category: "attraction"

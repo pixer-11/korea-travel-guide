@@ -1,9 +1,6 @@
 ---
 title: 'National Palace Museum: Taipei Travel Guide (4.6★)'
-description: >-
-  The National Palace Museum sits in Taipei's Shilin District, open
-  Tuesday–Sunday 9am–5pm and closed Mondays. 4.6★ (62,894 reviews) — what
-  visitors say, hours, and tips.
+description: The National Palace Museum sits in Taipei's Shilin District, open Tuesday–Sunday 9am–5pm and closed Mondays. 4.6★ (62,894 reviews). What visitors say, hours, and tips.
 country: Taiwan
 region: Taipei
 category: attraction
@@ -61,12 +58,7 @@ place:
 tags:
   - taipei
   - museum
-quickAnswer: >-
-  The National Palace Museum sits in Taipei's Shilin District, open
-  Tuesday–Sunday 9am–5pm and closed Mondays. It's genuinely huge and genuinely
-  crowded — weekends from 10am to 5pm draw the thickest lines — so aim for a
-  weekday morning right at opening. Budget at least two to three hours, more if
-  you want to see the famous Jadeite Cabbage and Meat-shaped Stone up close.
+quickAnswer: The National Palace Museum sits in Taipei's Shilin District, open Tuesday–Sunday 9am–5pm and closed Mondays. It's genuinely huge and genuinely crowded (weekends from 10am to 5pm draw the thickest lines), so aim for a weekday morning right at opening. Budget at least two to three hours, more if you want to see the famous Jadeite Cabbage and Meat-shaped Stone up close.
 faq:
   - q: What are the National Palace Museum's opening hours?
     a: >-

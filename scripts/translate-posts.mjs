@@ -29,6 +29,7 @@ import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import yaml from 'js-yaml';
 import { fixCjkBold, brokenBoldLine, literalBoldCount } from './lib/cjk-bold.mjs';
+import { dashBody, dashFields } from './lib/dash-prose.mjs';
 import { unstarFields } from './lib/stray-asterisks.mjs';
 import { localizeEnglishDates } from './lib/localize-dates.mjs';
 import { localizeClock } from './lib/localize-clock.mjs';
@@ -751,6 +752,10 @@ async function translateOne(langCode, srcId, data, hash, attempt = 1, pre = null
   if (Array.isArray(out.faq)) out.faq = out.faq.map((f) => (f && typeof f === 'object' ? { ...f, q: D(f.q), a: D(f.a) } : f));
   // These fields are printed as plain text: a *title* there shows its stars.
   Object.assign(out, unstarFields(out, langCode));
+  // A long dash carried over from English sentence-building is not how these
+  // languages are written (lib/dash-prose).
+  Object.assign(out, dashFields(out, langCode));
+  out.body = dashBody(out.body, langCode);
   const fm = {
     lang: langCode,
     slug: srcId,

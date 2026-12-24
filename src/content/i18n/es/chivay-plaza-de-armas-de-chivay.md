@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: chivay-plaza-de-armas-de-chivay
-srcHash: '99136e77c091'
+srcHash: '83a45fcb7f76'
 title: 'Plaza de Armas de Chivay: guía de viaje (4.4★)'
 description: En la región de Arequipa (Perú), Chivay es el pueblo comercial que abre el cañón del Colca, y su Plaza de Armas, la plaza principal, puede recorrerse a cualquier hora. Con 4.4★ y 1,637 reseñas, aquí encontrará la opinión de los visitantes, el horario y varios consejos.
 quickAnswer: En la región peruana de Arequipa, a la entrada del cañón del Colca, se encuentra Chivay, un pueblo de mercado cuya plaza principal es la Plaza de Armas, abierta a cualquier hora. Bastan entre 30 y 60 minutos para visitar la iglesia y observar la vida cotidiana. Después puede seguir a pie hasta el mercado o hasta los baños termales de La Calera. La mayoría de los tours al Colca que salen de Arequipa paran aquí, así que habrá bastante gente cuando lleguen los buses.

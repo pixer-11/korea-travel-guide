@@ -1,9 +1,6 @@
 ---
 title: 'The Art Gallery of Western Australia | AGWA: Perth Travel Guide'
-description: >-
-  The Art Gallery of Western Australia | AGWA sits in the Perth Cultural Centre
-  in Perth, Northbridge side, a short walk from Perth Station, and opens daily
-  from 10am to 5pm. 4.4★ (3,012 reviews) — what visitors say, hours, and tips.
+description: The Art Gallery of Western Australia | AGWA sits in the Perth Cultural Centre in Perth, Northbridge side, a short walk from Perth Station, and opens daily from 10am to 5pm. 4.4★ (3,012 reviews). What visitors say, hours, and tips.
 country: Australia
 region: Perth
 category: attraction

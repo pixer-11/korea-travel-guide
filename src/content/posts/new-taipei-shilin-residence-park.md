@@ -1,8 +1,6 @@
 ---
 title: 'Shilin Residence Park: Taipei Travel Guide (4.7★)'
-description: >-
-  Shilin Residence Park sits in Taipei's Shilin District and is open daily from 8am to 6pm with free admission to the
-  gardens. 4.7★ (1,488 reviews) — what visitors say, hours, and tips.
+description: Shilin Residence Park sits in Taipei's Shilin District and is open daily from 8am to 6pm with free admission to the gardens. 4.7★ (1,488 reviews). What visitors say, hours, and tips.
 country: Taiwan
 region: Taipei
 category: attraction

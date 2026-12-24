@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: chennai-marina-beach
-srcHash: 'a16f83698ee1'
+srcHash: 'b5b2125ce6c1'
 title: 金奈马里纳海滩旅行指南（4.4★）
 description: 马里纳海滩位于金奈特里普利凯恩区，沿卡马拉贾尔大道（Kamarajar Salai）铺展。评分4.4★（24,567条评价）。本文介绍游客评价、开放时间和游玩建议。
 quickAnswer: 马里纳海滩（Marina Beach）位于金奈特里普利凯恩区（Triplicane），沿卡马拉贾尔大道（Kamarajar Salai）铺展。孟加拉湾畔这片沙滩宽阔平坦。来这里的人不是为了游泳，而是来吹海风、逛小吃摊、看滨海步道旁的纪念地。谷歌目前显示的开放时间为上午7点至晚上7点，建议趁刚开门那几个小时天气凉爽时前往，或者傍晚再来。这一带离岸流很强，千万不要下海。

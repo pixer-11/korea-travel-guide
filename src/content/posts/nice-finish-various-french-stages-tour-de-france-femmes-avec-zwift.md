@@ -15,7 +15,7 @@ faq:
   - q: When exactly is the 2026 Tour de France Femmes?
     a: The race was set for August 1–9, 2026, opening with a Grand Départ in Lausanne, Switzerland, before moving into France.
   - q: Do I need tickets to watch?
-    a: No — roadside viewing along the route is free. The only costs are travel, accommodation, and any optional grandstand or VIP hospitality packages near stage finishes, which organizers announce separately.
+    a: No, roadside viewing along the route is free. The only costs are travel, accommodation, and any optional grandstand or VIP hospitality packages near stage finishes, which organizers announce separately.
   - q: Which stage is best to watch in person?
     a: Mont Ventoux is the most dramatic mountain spectacle, though it means an early start and a walk up with the crowds. The Nice finale was the easier one logistically, with tram and bus access and a festival atmosphere along the Promenade des Anglais.
   - q: How do I get to the Nice finish?

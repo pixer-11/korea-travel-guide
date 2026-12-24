@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: jordan-sky-corridor-sightseeing-deck
-srcHash: 'f1a662b2c2ca'
+srcHash: 'c1bbefea6663'
 title: 天空走廊及观景台：佐敦旅游攻略（4.5★）
 description: 天空走廊及观景台（Sky Corridor & Sightseeing Deck）位于西九龙柯士甸道西，地处半岛的佐敦一侧，从高铁总站高处俯瞰维多利亚港。评分4.5★（101条评价），附游客评价、开放时间与实用贴士。
 quickAnswer: 天空走廊及观景台（Sky Corridor & Sightseeing Deck）位于西九龙柯士甸道西，地处半岛的佐敦一侧。站在高铁总站的高处，维多利亚港尽收眼底。工作日7:00–8:00人最少；周末则建议9:00–10:00或15:00–17:00前往。目前开放时间为7:00–22:00。

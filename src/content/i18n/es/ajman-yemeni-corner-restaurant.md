@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: ajman-yemeni-corner-restaurant
-srcHash: 'f67d0e963f85'
+srcHash: '61074d1eb9bb'
 title: 'Restaurante Yemeni Corner: dónde comer en Ayman'
 description: 'El restaurante Yemeni Corner (مطعم الركن اليمني للمندي), en la calle Al Zahir de Ayman, es una parada obligada para probar el mandi: cordero o pollo tierno, ahumado lentamente, servido sobre arroz especiado y cocinado en un horno tradicional bajo tierra.'
 quickAnswer: 'El restaurante Yemeni Corner (مطعم الركن اليمني للمندي), en la calle Al Zahir de Ayman, es una parada obligada para probar el mandi: cordero o pollo tierno, ahumado lentamente, servido sobre arroz especiado y cocinado en un horno tradicional bajo tierra. Con una calificación de 4.8 basada en más de 2100 reseñas, es una de las casas de mandi más elogiadas de Ayman. Vaya con hambre, prepárese para compartir una fuente y llegue temprano al almuerzo o a la cena para evitar la espera.'

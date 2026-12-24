@@ -1,6 +1,6 @@
 ---
 title: 'Jalinan: Kuala Lumpur Travel Guide'
-description: 'Jalinan in Kuala Lumpur, Malaysia — a new/trending spot: what it is, where it is, and how to visit.'
+description: Jalinan is a 2026 opening in Taman Tun Dr Ismail (TTDI), Kuala Lumpur, from the team behind Fifty Tales, reworking Malaysian staples like nasi ulam and laksa through handmade egg noodles alongside cocktails infused with banana leaf rum and curry leaf soda.
 country: Malaysia
 region: Kuala Lumpur
 category: trendy
@@ -21,11 +21,11 @@ faq:
   - q: Where exactly is Jalinan located?
     a: It's in Taman Tun Dr Ismail (TTDI), a residential-meets-dining neighbourhood in western Kuala Lumpur known for independent restaurants and cafés.
   - q: How do I get to TTDI without a car?
-    a: TTDI isn't on a direct MRT line for this stretch, so most visitors use Grab or a taxi from central KL — plan for roughly 20–30 minutes from areas like KLCC or Bukit Bintang, longer in traffic.
+    a: TTDI isn't on a direct MRT line for this stretch, so most visitors use Grab or a taxi from central KL. Plan for roughly 20–30 minutes from areas like KLCC or Bukit Bintang, longer in traffic.
   - q: Do I need a reservation?
-    a: As a newly opened, buzzy restaurant, booking ahead is strongly advised — check Jalinan's social media or contact them directly for their current reservation process before visiting.
+    a: As a newly opened, buzzy restaurant, booking ahead is strongly advised. Check Jalinan's social media or contact them directly for their current reservation process before visiting.
   - q: What kind of food and drinks does Jalinan serve?
-    a: Malaysian classics like nasi ulam and laksa reworked with handmade egg noodles, paired with inventive cocktails such as banana leaf-infused rum and curry leaf soda — expect a creative, chef-driven take rather than traditional hawker-style versions.
+    a: Malaysian classics like nasi ulam and laksa reworked with handmade egg noodles, paired with inventive cocktails such as banana leaf-infused rum and curry leaf soda. Expect a creative, chef-driven take rather than traditional hawker-style versions.
   - q: What's the best time to visit?
     a: Dinner and evening drinks suit the concept best. Since it's a recent opening, confirm the actual hours and any closed days directly before you go, as schedules can shift in the early months.
 aiGenerated: true

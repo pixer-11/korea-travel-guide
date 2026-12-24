@@ -1,9 +1,6 @@
 ---
 title: 'Dashashwamedh Ghat: Varanasi Travel Guide (4.6★)'
-description: >-
-  Dashashwamedh Ghat, the main ghat in Varanasi at the end of Dashashwamedh Ghat
-  Road near Godowlia, is open 24 hours and free to enter. 4.6★ (72,575 reviews)
-  — what visitors say, hours, and tips.
+description: Dashashwamedh Ghat, the main ghat in Varanasi at the end of Dashashwamedh Ghat Road near Godowlia, is open 24 hours and free to enter. 4.6★ (72,575 reviews). What visitors say, hours, and tips.
 country: India
 region: Varanasi
 category: attraction

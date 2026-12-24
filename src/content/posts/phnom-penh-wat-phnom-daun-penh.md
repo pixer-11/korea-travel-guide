@@ -1,9 +1,6 @@
 ---
 title: 'Wat Phnom Daun Penh: Phnom Penh Travel Guide (4.4★)'
-description: >-
-  Wat Phnom Daun Penh is the hilltop temple that gives Phnom Penh its name, set
-  on a small mound at the north end of the city's riverside grid. 4.4★ (9,667
-  reviews) — what visitors say, hours, and tips.
+description: Wat Phnom Daun Penh is the hilltop temple that gives Phnom Penh its name, set on a small mound at the north end of the city's riverside grid. 4.4★ (9,667 reviews). What visitors say, hours, and tips.
 country: Cambodia
 region: Phnom Penh
 category: attraction

@@ -1,10 +1,6 @@
 ---
 title: 'KLCC Park: Kuala Lumpur Travel Guide (4.7★)'
-description: >-
-  KLCC Park is the 50-acre green space at the foot of the Petronas Twin Towers,
-  open daily 6am–10pm, best known for its choreographed fountain shows and the
-  Lake Symphony views back up at the towers. 4.7★ (64,557 reviews) — what
-  visitors say, hours, and tips.
+description: KLCC Park is the 50-acre green space at the foot of the Petronas Twin Towers, open daily 6am–10pm, best known for its choreographed fountain shows and the Lake Symphony views back up at the towers. 4.7★ (64,557 reviews). What visitors say, hours, and tips.
 country: Malaysia
 region: Kuala Lumpur
 category: attraction
@@ -78,24 +74,15 @@ quickAnswer: >-
   show.
 faq:
   - q: What are KLCC Park's opening hours?
-    a: 'It''s open every day from 6:00 AM to 10:00 PM.'
+    a: It's open every day from 6:00 AM to 10:00 PM.
   - q: When is the quietest time to visit KLCC Park?
-    a: >-
-      Weekdays it's calmest from 7am–10am, and on weekends even earlier, from
-      7am–9am. Avoid weekend evenings from 5pm–10pm, when fountain-show crowds
-      peak.
+    a: Weekdays it's calmest from 7am–10am, and on weekends even earlier, from 7am–9am. Avoid weekend evenings from 5pm–10pm, when fountain-show crowds peak.
   - q: How do I get to KLCC Park by public transport?
-    a: >-
-      Take the Kelana Jaya Line LRT to KLCC station — it exits almost directly
-      into the park near Suria KLCC mall.
+    a: Take the Kelana Jaya Line LRT to KLCC station — it exits almost directly into the park near Suria KLCC mall.
   - q: How long should I spend at KLCC Park?
-    a: >-
-      Most visitors spend 45 minutes to two hours, depending on whether you stay
-      for a Lake Symphony fountain show.
+    a: Most visitors spend 45 minutes to two hours, depending on whether you stay for a Lake Symphony fountain show.
   - q: Is KLCC Park free to enter?
-    a: >-
-      Yes, there's no admission fee or ticket needed — it's open public parkland
-      at the base of the Petronas Twin Towers.
+    a: Yes, there's no admission fee or ticket needed. It's open public parkland at the base of the Petronas Twin Towers.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-12'

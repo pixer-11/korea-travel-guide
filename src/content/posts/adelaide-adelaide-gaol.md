@@ -1,6 +1,6 @@
 ---
 title: "Adelaide Gaol: Travel Guide (4.6★)"
-description: "Adelaide Gaol sits at 18 Gaol Rd on the western edge of the Adelaide Park Lands, a short trip from the city centre. 4.6★ (185 reviews) — what visitors say, hours, and tips."
+description: Adelaide Gaol sits at 18 Gaol Rd on the western edge of the Adelaide Park Lands, a short trip from the city centre. 4.6★ (185 reviews). What visitors say, hours, and tips.
 country: "Australia"
 region: "Adelaide"
 category: "hidden-gem"

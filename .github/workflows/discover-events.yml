@@ -52,6 +52,13 @@ jobs:
           # Per-country cap: data/publish-throttle.json eventsPerCountry (weekly autopilot).
         run: node scripts/discover-events.mjs
 
+      # Ticket and organiser pages of events still to come: is each one still
+      # there? No model. Runs before the re-check, which then asks about a guide
+      # whose sale page has vanished (scripts/lib/official-link.mjs).
+      - name: Let go of official pages that no longer exist
+        continue-on-error: true
+        run: node scripts/patrol-official-links.mjs
+
       # Live guides starting within 45 days, each checked again every 21 days
       # (lib/event-recheck): cancelled, misplaced or already-held events are
       # held, a moved date is rewritten (translated by the next step), a
@@ -196,7 +203,7 @@ jobs:
           git config user.name "content-bot"
           git config user.email "bot@users.noreply.github.com"
           # venue-tz-learned.mjs: the zone of each new city, written beside its page.
-          git add src/content/posts src/content/i18n data/published.json public/wall data/wall.json src/i18n/places.json src/i18n/regions.json data/performer-category-heroes.json src/lib/venue-tz-learned.mjs
+          git add src/content/posts src/content/i18n data/official-link-health.json data/published.json public/wall data/wall.json src/i18n/places.json src/i18n/regions.json data/performer-category-heroes.json src/lib/venue-tz-learned.mjs
           if git diff --staged --quiet; then
             echo "No new events this run."
             exit 0

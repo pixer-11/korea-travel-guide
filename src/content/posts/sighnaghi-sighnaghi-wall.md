@@ -1,6 +1,6 @@
 ---
 title: "Sighnaghi Wall: Travel Guide (4.7★)"
-description: "The Sighnaghi Wall is the 18th-century defensive wall that rings the hilltop town of Sighnaghi in Georgia's Kakheti region. 4.7★ (4,127 reviews) — what visitors say, hours, and tips."
+description: The Sighnaghi Wall is the 18th-century defensive wall that rings the hilltop town of Sighnaghi in Georgia's Kakheti region. 4.7★ (4,127 reviews). What visitors say, hours, and tips.
 country: "Georgia"
 region: "Sighnaghi"
 category: "attraction"

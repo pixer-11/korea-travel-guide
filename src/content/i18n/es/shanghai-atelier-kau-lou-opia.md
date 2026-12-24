@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: shanghai-atelier-kau-lou-opia
-srcHash: 'd1baa1a12c19'
+srcHash: '2b84eba7bddc'
 title: 'Atelier Kau Lou & Opia: Guía de viaje de Shanghái'
-description: 'Atelier Kau Lou & Opia en Shanghái, China, es uno de los locales nuevos del momento: en qué consiste, dónde se encuentra y cómo planear la visita.'
+description: Atelier Kau Lou & Opia es una apertura doble en Shanghái que combina un restaurante cantonés nuevo, Kau Lou, con un bar de cócteles contiguo, Opia; ambos abrieron en septiembre de 2026 dentro de una intensa oleada de estrenos de esa temporada.
 quickAnswer: Atelier Kau Lou & Opia es una apertura doble en Shanghái que combina un restaurante cantonés nuevo, Kau Lou, con un bar de cócteles contiguo, Opia; ambos abrieron en septiembre de 2026 dentro de una intensa oleada de estrenos de esa temporada. Todavía no existe una reputación consolidada en la que apoyarse, así que el atractivo está en llegar temprano a un concepto que la ciudad aún no ha terminado de asimilar. Conviene confirmar los horarios y reservar mesa antes de ir, ya que un debut tan reciente todavía puede estar ajustando su programación.
 faq:
   - q: ¿Dónde exactamente se encuentra Atelier Kau Lou & Opia en Shanghái?

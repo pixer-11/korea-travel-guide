@@ -1,6 +1,6 @@
 ---
 title: 'ORYn: Where to Eat in Bali'
-description: 'ORYn in Bali, Indonesia — a new/trending spot: what it is, where it is, and how to visit.'
+description: ORYn is a newly opened restaurant and bar on Monkey Forest Road in Ubud, built around an open-fire kitchen and led by former CÉ LA VI chef Danial Fitri Yap.
 country: Indonesia
 region: Bali
 category: restaurant
@@ -16,18 +16,18 @@ heroImage:
 tags:
   - bali
   - new & trending
-quickAnswer: ORYn is a newly opened restaurant and bar on Monkey Forest Road in Ubud, built around an open-fire kitchen and led by former CÉ LA VI chef Danial Fitri Yap. Go for smoke-and-spice cooking like kingfish ceviche and Mongolian-style tiger prawns, and book ahead since exact hours and reservation policy are still settling in — confirm both directly before you go.
+quickAnswer: ORYn is a newly opened restaurant and bar on Monkey Forest Road in Ubud, built around an open-fire kitchen and led by former CÉ LA VI chef Danial Fitri Yap. Go for smoke-and-spice cooking like kingfish ceviche and Mongolian-style tiger prawns, and book ahead since exact hours and reservation policy are still settling in. Confirm both directly before you go.
 faq:
   - q: Where exactly is ORYn located?
     a: On Monkey Forest Road in Ubud, Bali's main tourist strip, within walking distance of Ubud Palace, the Ubud Art Market, and the Sacred Monkey Forest Sanctuary.
   - q: What is ORYn known for?
     a: An open-fire kitchen led by former CÉ LA VI chef Danial Fitri Yap, serving a global, spice-driven menu with dishes like kingfish ceviche and Mongolian-style tiger prawns, paired with a serious cocktail and spirits program.
   - q: Do I need a reservation?
-    a: As a newly opened spot on a busy street, it's wise to book ahead if possible, especially for weekend evenings — confirm reservation policy and current hours directly with the restaurant before visiting, since these details can change shortly after opening.
+    a: As a newly opened spot on a busy street, it's wise to book ahead if possible, especially for weekend evenings. Confirm reservation policy and current hours directly with the restaurant before visiting, since these details can change shortly after opening.
   - q: What time should I go?
     a: Fire-and-cocktail-focused venues like this tend to suit dinner or late evening rather than lunch. Arriving early in the evening can help you beat the peak crowds that build on Monkey Forest Road after the Monkey Forest sanctuary closes for the day.
   - q: Is ORYn easy to get to without a car?
-    a: Yes — it's on Monkey Forest Road, so it's walkable from most central Ubud hotels and guesthouses, and any local driver or ride-hailing app will recognize the street by name if you need transport.
+    a: Yes, it's on Monkey Forest Road, so it's walkable from most central Ubud hotels and guesthouses, and any local driver or ride-hailing app will recognize the street by name if you need transport.
 aiGenerated: true
 ---
 

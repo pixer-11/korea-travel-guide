@@ -26,6 +26,7 @@ import './lib/claude-meter.mjs'; // counts this file's Claude spend into the cos
 import { meterTally } from './lib/claude-meter.mjs';
 import { isPastEvent } from './lib/event-past.mjs';
 import { eventSchemaName } from '../src/lib/eventName.mjs';
+import { officialPage } from '../src/lib/eventOffers.mjs';
 import { editFrontmatter } from './lib/frontmatter-edit.mjs';
 
 const client = new Anthropic({ apiKey: process.env.ANTHROPIC_API_KEY, maxRetries: 6 });
@@ -161,7 +162,7 @@ if (process.env.URL_ONLY === '1') {
         let host = '';
         try { host = new URL(url).hostname.replace(/^www\./, ''); } catch { /* not a url */ }
         if (!a.confident || !/^https?:\/\//.test(url) || !host) { none++; console.log(`  ? ${org} — unsettled, storing nothing`); continue; }
-        if (NOT_AN_ORG_SITE.test(host)) { bad++; console.log(`  ✗ ${org} — ${host} is not an organizer's own site`); continue; }
+        if (NOT_AN_ORG_SITE.test(host) || !officialPage(url)) { bad++; console.log(`  ✗ ${org} — ${host} is not an organizer's own site`); continue; }
         if (!(await answers(url))) { bad++; console.log(`  ✗ ${org} — ${url} does not answer`); continue; }
         got++;
         console.log(`  ✓ ${org} <${url}> — ${String(a.basis).slice(0, 60)}`);
@@ -220,7 +221,7 @@ await Promise.all(Array.from({ length: CONCURRENCY }, async () => {
         console.log(`  ? ${name} — unsettled${org ? ` (rejected "${org.slice(0, 50)}")` : ''}, storing nothing`);
         continue;
       }
-      let url = typeof a.organizerUrl === 'string' && /^https?:\/\/\S+$/.test(a.organizerUrl.trim()) ? a.organizerUrl.trim() : null;
+      let url = officialPage(a.organizerUrl);
       // REQUIRE_URL (2026-12-16): an organizer with no url is its own GSC
       // warning, and URL_ONLY only revisits posts from the last 3 days, so a
       // name without a working site of its own is not stored at all.
@@ -232,7 +233,7 @@ await Promise.all(Array.from({ length: CONCURRENCY }, async () => {
         }
         let host = '';
         try { host = new URL(url).hostname.replace(/^www\./, ''); } catch { /* not a url */ }
-        if (!url || !host || NOT_AN_ORG_SITE.test(host) || !(await answers(url))) {
+        if (!url || !host || NOT_AN_ORG_SITE.test(host) || !officialPage(url) || !(await answers(url))) {
           noUrl++;
           console.log(`  ~ ${name}: ${org} has no working official site${url ? ` (${url})` : ''}, storing nothing`);
           continue;

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: malang-badut-temple
-srcHash: '95bdf6784585'
+srcHash: 'b87807adb014'
 title: 'Templo de Badut (Candi Badut): guía de viaje de Malang (4.6★)'
 description: A unos 20 minutos al oeste del centro de Malang (Java), en la aldea de Karangwidoro, distrito de Dau, se alza el templo de Badut. Tiene una valoración de 4.6★ (1,787 reseñas); aquí encontrará las opiniones de los visitantes, los horarios y algunos consejos.
 quickAnswer: 'El templo de Badut (Candi Badut) se encuentra en la aldea de Karangwidoro, en el distrito de Dau, a unos 20 minutos al oeste del centro de Malang, en Java. Figura entre los templos hindúes más antiguos que se conocen en la isla: salió a la luz en 1921 y su restauración concluyó en 1927. La entrada cuesta una cantidad simbólica. Basta con reservar entre 30 y 45 minutos para la visita. Es un lugar tranquilo y discreto que no atrae a grandes multitudes.'

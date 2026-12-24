@@ -65,31 +65,15 @@ quickAnswer: >-
   dinner to avoid the wait.
 faq:
   - q: How do I get to Yemeni Corner Restaurant without a car?
-    a: >-
-      Ajman has no metro, so taxis or ride-hailing apps (Careem, Uber) are the
-      most practical way to reach Al Zahir Street. If arriving from Dubai or
-      Sharjah, allow 20–40 minutes depending on traffic.
+    a: Ajman has no metro, so taxis or ride-hailing apps (Careem, Uber) are the most practical way to reach Al Zahir Street. If arriving from Dubai or Sharjah, allow 20–40 minutes depending on traffic.
   - q: What should I order for a first visit?
-    a: >-
-      Start with the lamb or chicken mandi platter to share between two or more
-      people, paired with the maraq broth and daqoos sauce on the side to add
-      flavor as you eat.
-  - q: 'Is it busy, and when''s the best time to go?'
-    a: >-
-      Yes — with a 4.8 rating and over 2,100 reviews, it's a well-known name in
-      Ajman, so lunch and dinner peaks can be crowded. An early lunch or a later
-      evening visit tends to be calmer, and Fridays are typically the busiest
-      day.
+    a: Start with the lamb or chicken mandi platter to share between two or more people, paired with the maraq broth and daqoos sauce on the side to add flavor as you eat.
+  - q: Is it busy, and when's the best time to go?
+    a: Yes, with a 4.8 rating and over 2,100 reviews, it's a well-known name in Ajman, so lunch and dinner peaks can be crowded. An early lunch or a later evening visit tends to be calmer, and Fridays are typically the busiest day.
   - q: How much should I expect to spend?
-    a: >-
-      Mandi platters are generally affordable and priced for sharing, but exact
-      menu prices can change, so it's best to check current pricing on-site or
-      via the restaurant's listed contact before visiting.
+    a: Mandi platters are generally affordable and priced for sharing, but exact menu prices can change, so it's best to check current pricing on-site or via the restaurant's listed contact before visiting.
   - q: What else is nearby?
-    a: >-
-      The restaurant's location on Al Zahir Street is a short drive from the
-      Ajman Corniche, making it easy to combine a mandi meal with a walk along
-      the waterfront.
+    a: The restaurant's location on Al Zahir Street is a short drive from the Ajman Corniche, making it easy to combine a mandi meal with a walk along the waterfront.
 aiGenerated: true
 draft: false
 photoless: true

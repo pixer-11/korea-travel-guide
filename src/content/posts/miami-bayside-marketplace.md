@@ -1,10 +1,6 @@
 ---
 title: 'Bayside Marketplace: Miami Travel Guide (4.5★)'
-description: >-
-  Bayside Marketplace is the open-air shopping and dining complex on Biscayne
-  Bay at 401 Biscayne Blvd in downtown Miami, right between Bayfront Park and
-  the AmericanAirlines Arena. 4.5★ (80,099 reviews) — what visitors say, hours,
-  and tips.
+description: Bayside Marketplace is the open-air shopping and dining complex on Biscayne Bay at 401 Biscayne Blvd in downtown Miami, right between Bayfront Park and the AmericanAirlines Arena. 4.5★ (80,099 reviews). What visitors say, hours, and tips.
 country: United States
 region: Miami
 category: hidden-gem

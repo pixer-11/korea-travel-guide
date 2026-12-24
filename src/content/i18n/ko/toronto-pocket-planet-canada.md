@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: toronto-pocket-planet-canada
-srcHash: '43386d8c24df'
+srcHash: '09bd033f65f5'
 title: '포켓 플래닛 캐나다: 토론토 여행 가이드 (4.9★)'
 description: 포켓 플래닛 캐나다(Pocket Planet Canada)는 토론토 도심의 영(Yonge) 스트리트와 던다스(Dundas) 스트리트가 만나는 모퉁이, 10 Dundas St E에 자리한 명소입니다. 1호선 던다스역에서 조금만 걸으면 닿습니다. 평점 4.9★(리뷰 4,024개)를 받은 이곳의 방문객 후기와 운영 시간, 방문 요령을 소개합니다.
 quickAnswer: 포켓 플래닛 캐나다(Pocket Planet Canada)는 토론토 도심의 영 스트리트와 던다스 스트리트가 만나는 모퉁이, 10 Dundas St E에 있는 명소입니다. 1호선 던다스역에서 걸어서 금방입니다. 평일에는 오전 10시부터 낮 12시 사이가 대체로 가장 한산합니다. 가장 붐비는 주말 낮 12시부터 오후 6시까지는 피하시는 것이 좋습니다. 현재 목요일부터 토요일까지는 오후 9시까지 문을 엽니다.

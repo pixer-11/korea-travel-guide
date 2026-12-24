@@ -1,6 +1,6 @@
 ---
 title: "Restaurant Madame Plüsch: Where to Eat in Füssen (4.6★)"
-description: "Restaurant Madame Plüsch is a traditional German restaurant at Drehergasse 48 in Füssen's old town, best known for sharing platters of spätzle, smoked sausages and sauerkraut. 4.6★ (1,362 reviews) — what visitors say, hours, and tips."
+description: Restaurant Madame Plüsch is a traditional German restaurant at Drehergasse 48 in Füssen's old town, best known for sharing platters of spätzle, smoked sausages and sauerkraut. 4.6★ (1,362 reviews). What visitors say, hours, and tips.
 country: "Germany"
 region: "Füssen"
 category: "restaurant"

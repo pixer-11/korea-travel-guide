@@ -1,11 +1,6 @@
 ---
 title: 'Aobanomori Park: Chiba Travel Guide (4.1★)'
-description: >-
-  Aobanomori Park in Chuo Ward, Chiba, is a large public park built around a
-  split identity: a formal Western-style rose and flower garden on one side, a
-  Japanese garden with ponds and stroking paths on the other, plus a natural
-  history museum on site. 4.1★ (2,806 reviews) — what visitors say, hours, and
-  tips.
+description: 'Aobanomori Park in Chuo Ward, Chiba, is a large public park built around a split identity: a formal Western-style rose and flower garden on one side, a Japanese garden with ponds and stroking paths on the other, plus a natural history museum on site. 4.1★ (2,806 reviews). What visitors say, hours, and tips.'
 country: Japan
 region: Chiba
 category: attraction

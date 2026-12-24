@@ -1,6 +1,6 @@
 ---
 title: "Sükhbaatar Square: Ulaanbaatar Travel Guide (4.6★)"
-description: "Sükhbaatar Square is the main public square of central Ulaanbaatar, set on Peace Avenue between the Government Palace and the State Opera and Ballet Theatre. 4.6★ (972 reviews) — what visitors say, hours, and tips."
+description: Sükhbaatar Square is the main public square of central Ulaanbaatar, set on Peace Avenue between the Government Palace and the State Opera and Ballet Theatre. 4.6★ (972 reviews). What visitors say, hours, and tips.
 country: "Mongolia"
 region: "Ulaanbaatar"
 category: "attraction"

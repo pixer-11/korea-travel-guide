@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bali-cure-bali
-srcHash: '3ee0bdee0082'
+srcHash: '2bbb2821e601'
 title: Cure Bali, en Bali
 description: 'Cure Bali, en Bali (Indonesia), es una de las aperturas más comentadas del momento: qué es, dónde está y cómo reservar una visita.'
 quickAnswer: Cure Bali es el primer restaurante que el chef Andrew Walsh abre fuera de Singapur, y acaba de inaugurarse dentro del recién estrenado Regent Bali Canggu. Combina la técnica europea con los sabores asiáticos y es una de las aperturas más comentadas de Canggu, por lo que conviene reservar con antelación en lugar de presentarse sin más. Dado el linaje Michelin que hay detrás, lo mejor es planteárselo como una cena (o un almuerzo) de destino, y no como una parada informal.
@@ -52,7 +52,7 @@ Si Cure Bali es el eje de la cena, conviene organizar el día en torno a Canggu 
 
 Conviene tratar una reserva aquí igual que los residentes y expatriados de larga estancia en Bali tratan cualquier apertura nueva de alto perfil: reservar en línea o por teléfono lo antes posible, ya que los restaurantes de destino recién llegados a Canggu suelen llenarse rápido gracias al boca a boca y a las redes sociales, incluso antes de que aparezcan las primeras reseñas oficiales.
 
-Lo recomendable es vestir de manera informal-elegante —la restauración de resort en Bali tiende a lo relajado pero cuidado, así que la ropa de playa queda descartada, y el lino o las camisas ligeras con cuello son la opción más segura.
+Lo recomendable es vestir de manera informal-elegante: la restauración de resort en Bali tiende a lo relajado pero cuidado, así que la ropa de playa queda descartada, y el lino o las camisas ligeras con cuello son la opción más segura.
 
 En los restaurantes de resort, el pago casi siempre se hace con tarjeta, y el cargo por servicio y los impuestos suelen venir ya incluidos en la cuenta, por lo que rara vez hace falta llevar grandes cantidades de efectivo, aunque una pequeña propina adicional en efectivo se agradece si el servicio destaca. El error más común entre los visitantes es dar por hecho que una apertura reciente ya tiene un menú y unos precios asentados; lo mejor es llamar con antelación para confirmar ambos datos, junto con el horario vigente, en lugar de fiarse de listados desactualizados.
 

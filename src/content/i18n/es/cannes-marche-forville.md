@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cannes-marche-forville
-srcHash: '8bdcee123ce7'
+srcHash: 'ca333c8ebb71'
 title: 'Marché Forville: guía de viaje de Cannes (4.4★)'
 description: A los pies de Le Suquet y a pocos minutos a pie del Puerto Viejo (Vieux Port), el Marché Forville es el principal mercado cubierto de alimentación de Cannes, con productos locales, flores, pescado y marisco, y quesos. Con 4.4★ (8,391 reseñas), le contamos qué opinan los visitantes, cuál es su horario y algunos consejos.
 quickAnswer: El principal mercado cubierto de alimentación de Cannes es el Marché Forville. Se encuentra a los pies de Le Suquet, a pocos minutos a pie del Puerto Viejo (Vieux Port), y en sus puestos se venden productos locales, flores, pescado y marisco, y quesos. Actualmente abre todos los días a las 8am. De martes a viernes cierra a las 12:30pm, los fines de semana a la 1:30pm y los lunes a las 4pm. Entre semana, la franja más tranquila va de 8am a 9am. Los fines de semana conviene no llegar entre las 10am y la 1pm.

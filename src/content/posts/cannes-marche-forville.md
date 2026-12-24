@@ -1,6 +1,6 @@
 ---
 title: "Marché Forville: Cannes Travel Guide (4.4★)"
-description: "Marché Forville is Cannes' main covered food market, at the foot of Le Suquet a few minutes' walk from the Vieux Port, selling local produce, flowers, seafood and cheese. 4.4★ (8,391 reviews) — what visitors say, hours, and tips."
+description: Marché Forville is Cannes' main covered food market, at the foot of Le Suquet a few minutes' walk from the Vieux Port, selling local produce, flowers, seafood and cheese. 4.4★ (8,391 reviews). What visitors say, hours, and tips.
 country: "France"
 region: "Cannes"
 category: "hidden-gem"

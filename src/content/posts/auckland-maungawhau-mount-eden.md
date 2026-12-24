@@ -1,6 +1,6 @@
 ---
 title: "Maungawhau: Auckland Travel Guide (4.7★)"
-description: "Maungawhau / Mount Eden is the volcanic cone in Auckland's Mount Eden suburb, a short climb from Mount Eden Road to a deep grassed crater and a 360-degree view across both harbours. 4.7★ (8,447 reviews) — what visitors say, hours, and tips."
+description: Maungawhau / Mount Eden is the volcanic cone in Auckland's Mount Eden suburb, a short climb from Mount Eden Road to a deep grassed crater and a 360-degree view across both harbours. 4.7★ (8,447 reviews). What visitors say, hours, and tips.
 country: "New Zealand"
 region: "Auckland"
 category: "attraction"

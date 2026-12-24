@@ -1,6 +1,6 @@
 ---
 title: "Museum of Natural History in Cabo San Lucas: Los Cabos Travel Guide"
-description: "The Museum of Natural History in Cabo San Lucas sits on Plaza Amelia Wilkes in the Centro district, a short walk uphill from the marina. 4.3★ (672 reviews) — what visitors say, hours, and tips."
+description: The Museum of Natural History in Cabo San Lucas sits on Plaza Amelia Wilkes in the Centro district, a short walk uphill from the marina. 4.3★ (672 reviews). What visitors say, hours, and tips.
 country: "Mexico"
 region: "Los Cabos"
 category: "hidden-gem"

@@ -1,9 +1,6 @@
 ---
 title: 'Wat Si Chum: Sukhothai Travel Guide (4.8★)'
-description: >-
-  Wat Si Chum sits in Sukhothai Historical Park's outer zone, northwest of the
-  main walled city, and it's open daily from 7:30 AM to 5:00 PM. 4.8★ (5,347
-  reviews) — what visitors say, hours, and tips.
+description: Wat Si Chum sits in Sukhothai Historical Park's outer zone, northwest of the main walled city, and it's open daily from 7:30 AM to 5:00 PM. 4.8★ (5,347 reviews). What visitors say, hours, and tips.
 country: Thailand
 region: Sukhothai
 category: attraction

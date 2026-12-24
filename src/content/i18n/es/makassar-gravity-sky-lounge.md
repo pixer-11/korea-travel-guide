@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: makassar-gravity-sky-lounge
-srcHash: '4b8c3f4da41b'
+srcHash: 'be65d57e68b9'
 title: 'Gravity Sky Lounge: guía de viaje de Makassar (4.6★)'
 description: En pleno centro de Makassar, sobre la calle Jl. Ujung Pandang, se encuentra el lounge bar Gravity Sky Lounge, a poca distancia a pie del Fuerte Rotterdam y del paseo marítimo de la playa de Losari. Tiene una valoración de 4.6★ (972 reseñas); aquí encontrará las opiniones de los visitantes, el horario y algunos consejos.
 quickAnswer: En la calle Jl. Ujung Pandang, en el centro de Makassar, se encuentra el lounge bar Gravity Sky Lounge, a pocos minutos a pie del Fuerte Rotterdam y del paseo marítimo de la playa de Losari. Actualmente abre todos los días de 3pm a 1am. Las horas más tranquilas van de 3pm a 5pm, así que conviene llegar entonces para conseguir mesa sin agobios antes del atardecer. Los fines de semana, entre las 7pm y las 11pm, es mejor evitarlo, porque es cuando más gente hay.

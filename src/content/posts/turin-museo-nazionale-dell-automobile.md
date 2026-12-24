@@ -1,9 +1,6 @@
 ---
 title: 'Museo Nazionale dell''Automobile: Turin Travel Guide (4.7★)'
-description: >-
-  Museo Nazionale dell'Automobile (MAUTO) sits on Corso Unità d'Italia along the
-  Po river, a short tram ride south of central Turin. 4.7★ (24,292 reviews) —
-  what visitors say, hours, and tips.
+description: Museo Nazionale dell'Automobile (MAUTO) sits on Corso Unità d'Italia along the Po river, a short tram ride south of central Turin. 4.7★ (24,292 reviews). What visitors say, hours, and tips.
 country: Italy
 region: Turin
 category: attraction
@@ -69,27 +66,15 @@ quickAnswer: >-
   other day of the week.
 faq:
   - q: How do I get to Museo Nazionale dell'Automobile from central Turin?
-    a: >-
-      Take tram line 4, which stops close to the entrance on Corso Unità
-      d'Italia. It's a quick ride from Porta Nuova station and the city center.
+    a: Take tram line 4, which stops close to the entrance on Corso Unità d'Italia. It's a quick ride from Porta Nuova station and the city center.
   - q: What is the quietest time to visit?
-    a: >-
-      Weekday mornings between 10am and 11am are the calmest, according to
-      typical foot-traffic data. Weekend afternoons from 11am to 6pm are the
-      busiest, so avoid that window if you can.
+    a: Weekday mornings between 10am and 11am are the calmest, according to typical foot-traffic data. Weekend afternoons from 11am to 6pm are the busiest, so avoid that window if you can.
   - q: How long should I plan for a visit?
-    a: >-
-      Most visitors spend two to three hours moving through the galleries. Car
-      enthusiasts or anyone catching a special exhibition should allow longer.
+    a: Most visitors spend two to three hours moving through the galleries. Car enthusiasts or anyone catching a special exhibition should allow longer.
   - q: What are the opening hours?
-    a: >-
-      The museum runs 10am–7pm Tuesday through Sunday. Monday is shorter,
-      closing at 2pm, so plan accordingly if visiting at the start of the week.
+    a: The museum runs 10am–7pm Tuesday through Sunday. Monday is shorter, closing at 2pm, so plan accordingly if visiting at the start of the week.
   - q: Is it worth combining with other Turin attractions?
-    a: >-
-      Yes — it sits near Parco del Valentino and the Borgo Medievale along the
-      Po, and is a moderate walk or tram ride from the Egyptian Museum and Mole
-      Antonelliana.
+    a: Yes, it sits near Parco del Valentino and the Borgo Medievale along the Po, and is a moderate walk or tram ride from the Egyptian Museum and Mole Antonelliana.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-25'

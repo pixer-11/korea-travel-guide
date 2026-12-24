@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: ho-chi-minh-city-u-know-project-26-scene-1-tvxq-s-u-know-yunho-solo-tour
-srcHash: 'a706716b3102'
+srcHash: 'c0da44422f85'
 title: 'U-KNOW Project 26: SCENE#1(동방신기 유노윤호 솔로 투어) 호찌민 공연 안내'
 description: 2026년 9월 19일 일정의 유노윤호 솔로 투어 'SCENE#1' 호찌민 공연 장소는 떤빈군 제7군구 실내경기장(Military Zone 7 Indoor Stadium)이었습니다.
 quickAnswer: 2026년 9월 19일 일정의 유노윤호 솔로 투어 'SCENE#1' 호찌민 공연 장소는 떤빈군(Tan Binh District)의 제7군구 실내경기장(Military Zone 7 Indoor Stadium)이었습니다. 이 경기장은 중심가인 1군과 떨어져 있어서 보통 그랩(Grab) 차량이나 미터기 택시로 오갑니다. 호찌민에서는 콘서트가 있는 밤이면 교통 체증과 할증 요금이 흔합니다.

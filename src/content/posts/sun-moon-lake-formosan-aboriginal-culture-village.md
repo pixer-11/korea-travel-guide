@@ -1,10 +1,6 @@
 ---
 title: 'Formosan Aboriginal Culture Village: Sun Moon Lake Travel Guide'
-description: >-
-  Formosan Aboriginal Culture Village is a hillside theme park on Sun Moon
-  Lake's southern shore combining a cable-car ride, indigenous dance
-  performances, and rides. 4.4★ (32,860 reviews) — what visitors say, hours, and
-  tips.
+description: Formosan Aboriginal Culture Village is a hillside theme park on Sun Moon Lake's southern shore combining a cable-car ride, indigenous dance performances, and rides. 4.4★ (32,860 reviews). What visitors say, hours, and tips.
 country: Taiwan
 region: Sun Moon Lake
 category: attraction
@@ -71,29 +67,15 @@ quickAnswer: >-
   arrive at opening.
 faq:
   - q: How do I get to Formosan Aboriginal Culture Village?
-    a: >-
-      Take the Sun Moon Lake Ropeway from the lakeside station near Ita Thao
-      village — it's a scenic 15-20 minute cable car ride directly into the
-      park. You can also drive or take a shuttle bus to the road entrance.
+    a: Take the Sun Moon Lake Ropeway from the lakeside station near Ita Thao village. It's a scenic 15-20 minute cable car ride directly into the park. You can also drive or take a shuttle bus to the road entrance.
   - q: How long should I plan to spend there?
-    a: >-
-      Budget four to six hours to catch a performance, walk the indigenous
-      village trail, ride a few attractions, and take the ropeway both ways.
+    a: Budget four to six hours to catch a performance, walk the indigenous village trail, ride a few attractions, and take the ropeway both ways.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekdays between 10am and 5pm are consistently calmer. Weekends get busy
-      after 11am and stay crowded until closing, so arrive right at 9:30am
-      opening if that's your only option.
+    a: Weekdays between 10am and 5pm are consistently calmer. Weekends get busy after 11am and stay crowded until closing, so arrive right at 9:30am opening if that's your only option.
   - q: What are the opening hours?
-    a: >-
-      9:30am–5pm Monday through Friday, and 9:30am–5:30pm on Saturday and
-      Sunday. Confirm current hours on the official site before visiting, as
-      schedules can shift seasonally.
+    a: 9:30am–5pm Monday through Friday, and 9:30am–5:30pm on Saturday and Sunday. Confirm current hours on the official site before visiting, as schedules can shift seasonally.
   - q: What shouldn't I miss inside the park?
-    a: >-
-      The live indigenous dance performances and the nine replica tribal
-      dwellings along the walking trail are the highlights — check the show
-      schedule at the entrance so you don't miss a start time.
+    a: The live indigenous dance performances and the nine replica tribal dwellings along the walking trail are the highlights. Check the show schedule at the entrance so you don't miss a start time.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-23'

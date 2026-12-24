@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: ubud-tegallalang-rice-terrace
-srcHash: '4dec4f7dc12a'
+srcHash: 'f0b38eaf0c42'
 title: 'Terrazas de arroz de Tegallalang: guía de viaje de Ubud (4.4★)'
 description: Las terrazas de arroz de Tegallalang se encuentran en Jl. Raya Tegallalang, a unos 20–30 minutos en coche al norte del centro de Ubud. Todos los días de la semana, la franja más tranquila y el mejor momento para visitarlas es de 8am a 10am. Con 4.4★ (55,725 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: Las terrazas de arroz de Tegallalang se encuentran en Jl. Raya Tegallalang, a unos 20–30 minutos en coche al norte del centro de Ubud. Lo ideal es ir entre las 8am y las 10am, que es la franja más tranquila cualquier día de la semana. Conviene evitar los fines de semana entre las 11am y las 4pm, cuando suele haber más gente. Reserve entre 1.5 y 2 horas para bajar al valle y volver a subir.

@@ -1,9 +1,6 @@
 ---
 title: 'Sai Yok National Park: Kanchanaburi Travel Guide (4.4★)'
-description: >-
-  Sai Yok National Park sits about 100km northwest of Kanchanaburi town, along
-  the Khwae Noi River near the Myanmar border. 4.4★ (2,613 reviews) — what
-  visitors say, hours, and tips.
+description: Sai Yok National Park sits about 100km northwest of Kanchanaburi town, along the Khwae Noi River near the Myanmar border. 4.4★ (2,613 reviews). What visitors say, hours, and tips.
 country: Thailand
 region: Kanchanaburi
 category: attraction

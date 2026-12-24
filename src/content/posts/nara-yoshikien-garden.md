@@ -1,10 +1,6 @@
 ---
 title: 'Yoshikien Garden: Nara Travel Guide (4.6★)'
-description: >-
-  Yoshikien Garden is a quiet three-in-one strolling garden right next to Nara
-  Park, open daily 9am–5pm, and it's genuinely underrated compared to its famous
-  neighbors Todai-ji and Isuien. 4.6★ (1,330 reviews) — what visitors say,
-  hours, and tips.
+description: Yoshikien Garden is a quiet three-in-one strolling garden right next to Nara Park, open daily 9am–5pm, and it's genuinely underrated compared to its famous neighbors Todai-ji and Isuien. 4.6★ (1,330 reviews). What visitors say, hours, and tips.
 country: Japan
 region: Nara
 category: attraction
@@ -63,27 +59,15 @@ quickAnswer: >-
   for late afternoon.
 faq:
   - q: Is Yoshikien Garden free to visit?
-    a: >-
-      Yes, for international visitors — overseas tourists currently get free
-      admission with ID, while Japanese domestic visitors pay a small entry fee
-      at the gate. Policies can change, so confirm on arrival.
+    a: Yes, for international visitors. Overseas tourists currently get free admission with ID, while Japanese domestic visitors pay a small entry fee at the gate. Policies can change, so confirm on arrival.
   - q: How do I get to Yoshikien Garden from Nara Station?
-    a: >-
-      It's about a 20–25 minute walk from JR Nara or Kintetsu Nara Station,
-      heading through Nara Park past the deer meadows toward Todai-ji, with the
-      garden just beyond Isuien Garden.
+    a: It's about a 20–25 minute walk from JR Nara or Kintetsu Nara Station, heading through Nara Park past the deer meadows toward Todai-ji, with the garden just beyond Isuien Garden.
   - q: When is the quietest time to visit?
-    a: >-
-      On weekends, 4pm–5pm is calmest, right before closing. Avoid weekend
-      midday, especially 12pm–3pm, when it's busiest with day-trippers.
+    a: On weekends, 4pm–5pm is calmest, right before closing. Avoid weekend midday, especially 12pm–3pm, when it's busiest with day-trippers.
   - q: How long should I spend at Yoshikien?
-    a: >-
-      Plan for 30–45 minutes to walk all three gardens and sit at the teahouse
-      veranda; add more if you're pairing it with Isuien next door.
+    a: Plan for 30–45 minutes to walk all three gardens and sit at the teahouse veranda; add more if you're pairing it with Isuien next door.
   - q: What's the best season to see Yoshikien?
-    a: >-
-      Late November for peak autumn maple color is the standout season, though
-      spring's fresh greenery and occasional blossoms are also worth seeing.
+    a: Late November for peak autumn maple color is the standout season, though spring's fresh greenery and occasional blossoms are also worth seeing.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-21'

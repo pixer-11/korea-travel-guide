@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: brisbane-museum-of-brisbane
-srcHash: 'a3922d91843a'
+srcHash: '8996f05c1407'
 title: 布里斯班博物馆旅行指南（4.5★）
 description: 布里斯班博物馆位于布里斯班中央商务区的布里斯班市政厅3楼（64 Adelaide St），正对乔治国王广场，每天上午10点至下午5点开放。评分4.5★（3,540条评价），本文整理了游客评价、开放时间和实用贴士。
 quickAnswer: 布里斯班博物馆（Museum of Brisbane）位于布里斯班中央商务区的布里斯班市政厅3楼，地址是64 Adelaide St，正对乔治国王广场，每天上午10点至下午5点开放。周末上午10点到11点人最少，这个时段也最容易约到钟楼参观名额。

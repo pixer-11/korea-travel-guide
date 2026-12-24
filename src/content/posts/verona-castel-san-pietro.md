@@ -1,11 +1,6 @@
 ---
 title: 'Castel San Pietro: Verona Travel Guide (4.7★)'
-description: >-
-  Castel San Pietro sits on the hill above Verona's Roman Theatre, and you visit
-  it for the panorama, not the interior — the fortress itself is closed to the
-  public, but the terrace outside it delivers the best skyline view of the
-  city's terracotta rooftops and the Adige river bend. 4.7★ (9,975 reviews) —
-  what visitors say, hours, and tips.
+description: Castel San Pietro sits on the hill above Verona's Roman Theatre, and you visit it for the panorama, not the interior. The fortress itself is closed to the public, but the terrace outside it delivers the best skyline view of the city's terracotta rooftops and the Adige river bend. 4.7★ (9,975 reviews). What visitors say, hours, and tips.
 country: Italy
 region: Verona
 category: hidden-gem
@@ -54,13 +49,7 @@ place:
 tags:
   - verona
   - hidden gem
-quickAnswer: >-
-  Castel San Pietro sits on the hill above Verona's Roman Theatre, and you visit
-  it for the panorama, not the interior — the fortress itself is closed to the
-  public, but the terrace outside it delivers the best skyline view of the
-  city's terracotta rooftops and the Adige river bend. It's open daily
-  10:30am–4:30pm. Go early on a weekday if you can; weekends get crowded between
-  11am and 4pm.
+quickAnswer: Castel San Pietro sits on the hill above Verona's Roman Theatre, and you visit it for the panorama, not the interior. The fortress itself is closed to the public, but the terrace outside it delivers the best skyline view of the city's terracotta rooftops and the Adige river bend. It's open daily 10:30am–4:30pm. Go early on a weekday if you can; weekends get crowded between 11am and 4pm.
 faq:
   - q: How do I get to Castel San Pietro from central Verona?
     a: >-

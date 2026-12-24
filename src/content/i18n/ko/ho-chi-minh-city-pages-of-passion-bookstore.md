@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: ho-chi-minh-city-pages-of-passion-bookstore
-srcHash: '68d2c7180137'
+srcHash: '7cbdc23a2536'
 title: '페이지스 오브 패션 서점(Pages of PASSION Bookstore): 호찌민시 여행 가이드'
 description: 페이지스 오브 패션 서점은 호찌민시 1군 벤탄(Bến Thành) 동의 35 Nguyễn Văn Tráng에 있는 아파트 건물 6층(Lầu 6)에 자리하며, 벤탄 시장에서 걸어서 금방입니다. 평점 4.9★(리뷰 382개)를 받은 이곳의 방문자 후기와 영업시간, 방문 팁을 정리했습니다.
 quickAnswer: 페이지스 오브 패션 서점(Pages of PASSION Bookstore)은 호찌민시 1군 벤탄(Bến Thành) 동의 35 Nguyễn Văn Tráng에 있는 아파트 건물 6층(Lầu 6)에 있으며, 벤탄 시장에서 조금만 걸으면 닿습니다. 현재 영업시간은 매일 오전 9시–오후 10시입니다. 평일에는 오전 9시–10시가 대체로 가장 한산합니다. 주말에는 오전 9시–10시, 오후 12시–2시, 오후 6시–9시를 피하는 것이 좋습니다.

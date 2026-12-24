@@ -1,13 +1,13 @@
 ---
 lang: zh
 slug: makati-city-john-legend-an-evening-of-songs-stories
-srcHash: '168f213927b6'
+srcHash: '780b0d058ec9'
 title: 约翰·传奇（John Legend）《An Evening of Songs & Stories》歌与故事之夜演出须知（马卡蒂市）
 description: 约翰·传奇的《An Evening of Songs & Stories》原定于2026年9月3日至4日在马卡蒂市（Makati City）的Proscenium剧院举行，是一场以钢琴为主、设座席的演出。
 quickAnswer: 约翰·传奇这场私密感十足的《An Evening of Songs & Stories》世界巡演，原定连演两晚，时间是2026年9月3日至4日，地点在马卡蒂市（Makati City）的Proscenium剧院。这是一场设座席的剧院式演出，围绕简约的钢琴弹唱与故事讲述展开，而非体育馆式的大型演出，因此现场空间比一般的体育场演唱会更小、更为正式。巡演公告中并未公布具体的开场时间和入场时间。
 faq:
   - q: 演唱会具体在哪里举行？
-    a: 地点在菲律宾马卡蒂市（Makati City）洛克威尔中心（Rockwell Center）内的Proscenium剧院——这是一个设座席的剧院场馆，并非体育馆。
+    a: 地点在菲律宾马卡蒂市（Makati City）洛克威尔中心（Rockwell Center）内的Proscenium剧院。这是一个设座席的剧院场馆，并非体育馆。
   - q: 具体日期是哪几天？
     a: 是2026年9月3日和4日，连续两晚，均在Proscenium剧院举行。
   - q: 要怎么前往Proscenium剧院？
@@ -15,7 +15,7 @@ faq:
   - q: 在哪里可以查询票价和演出时间？
     a: 巡演公告中并未公布票价、入场时间和开场时间。Proscenium剧院的演出门票通常通过主办方合作的票务平台销售。
   - q: 演出前附近有地方可以吃饭吗？
-    a: 有的——Power Plant Mall就紧邻洛克威尔中心（Rockwell Center）内的Proscenium剧院，餐厅和咖啡馆种类丰富，适合在演出前后用餐。
+    a: 有的，Power Plant Mall就紧邻洛克威尔中心（Rockwell Center）内的Proscenium剧院，餐厅和咖啡馆种类丰富，适合在演出前后用餐。
 ---
 
 ## 这场演出为何与众不同

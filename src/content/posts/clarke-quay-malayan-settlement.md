@@ -65,40 +65,18 @@ place:
 tags:
   - clarke quay
   - local restaurant
-quickAnswer: >-
-  Malayan Settlement is a Peranakan-Western fusion restaurant tucked into Block
-  B of Clarke Quay (3 River Valley Rd, #1-03), a few minutes' walk from Clarke
-  Quay MRT (NEW/NE Line, Exit E). It's rated 4.8 from over 1,300 reviews, known
-  for reworking Malay-Peranakan flavors — think rendang, sambal, and gula melaka
-  — into steaks, pastas, and sharing plates. Go on a weekday evening before 7pm
-  to get a table without a long wait, and book ahead if you're coming on a
-  Friday or Saturday night.
+quickAnswer: 'Malayan Settlement is a Peranakan-Western fusion restaurant tucked into Block B of Clarke Quay (3 River Valley Rd, #1-03), a few minutes'' walk from Clarke Quay MRT (NEW/NE Line, Exit E). It''s rated 4.8 from over 1,300 reviews, known for reworking Malay-Peranakan flavors (think rendang, sambal, and gula melaka) into steaks, pastas, and sharing plates. Go on a weekday evening before 7pm to get a table without a long wait, and book ahead if you''re coming on a Friday or Saturday night.'
 faq:
   - q: How do I get to Malayan Settlement by public transport?
-    a: >-
-      Take the North East Line to Clarke Quay MRT and use Exit E, which leads
-      directly into the Clarke Quay complex. The restaurant is in Block B,
-      #1-03, about a 5-minute walk from the exit.
+    a: 'Take the North East Line to Clarke Quay MRT and use Exit E, which leads directly into the Clarke Quay complex. The restaurant is in Block B, #1-03, about a 5-minute walk from the exit.'
   - q: Do I need a reservation?
-    a: >-
-      It's not always required, but strongly recommended for Friday and Saturday
-      dinner given its popularity and Clarke Quay's evening crowds. Weekday
-      dinners before 7pm are generally easier to walk into.
+    a: It's not always required, but strongly recommended for Friday and Saturday dinner given its popularity and Clarke Quay's evening crowds. Weekday dinners before 7pm are generally easier to walk into.
   - q: What's the best time to visit to avoid crowds?
-    a: >-
-      Early weeknight dinner (5:30–6:30pm, Tuesday to Thursday) or lunch are the
-      quietest windows. Weekend evenings coincide with Clarke Quay's busiest
-      nightlife hours.
+    a: Early weeknight dinner (5:30–6:30pm, Tuesday to Thursday) or lunch are the quietest windows. Weekend evenings coincide with Clarke Quay's busiest nightlife hours.
   - q: What should I order?
-    a: >-
-      Start with a rendang- or sambal-influenced grilled main, add a pasta or
-      rice dish to compare the fusion style, and finish with a gula melaka (palm
-      sugar) dessert, which is a signature flavor here.
+    a: Start with a rendang- or sambal-influenced grilled main, add a pasta or rice dish to compare the fusion style, and finish with a gula melaka (palm sugar) dessert, which is a signature flavor here.
   - q: Is it within walking distance of other Clarke Quay attractions?
-    a: >-
-      Yes — the Singapore River promenade, Read Bridge, and Fort Canning Park
-      are all within a 5-10 minute walk, making it easy to combine with an
-      evening riverside stroll.
+    a: Yes, the Singapore River promenade, Read Bridge, and Fort Canning Park are all within a 5-10 minute walk, making it easy to combine with an evening riverside stroll.
 aiGenerated: true
 updatedDate: '2026-12-01'
 ---

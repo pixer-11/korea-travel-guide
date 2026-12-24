@@ -1,6 +1,6 @@
 ---
 title: "Australian War Memorial: Canberra Travel Guide (4.8★)"
-description: The Australian War Memorial sits at the top of Anzac Parade in Campbell, Canberra, and combines a national shrine with one of the country's largest museums; general admission is free. 4.8★ (14,612 reviews) — what visitors say, hours, and tips.
+description: The Australian War Memorial sits at the top of Anzac Parade in Campbell, Canberra, and combines a national shrine with one of the country's largest museums; general admission is free. 4.8★ (14,612 reviews). What visitors say, hours, and tips.
 country: Australia
 region: Canberra
 category: attraction

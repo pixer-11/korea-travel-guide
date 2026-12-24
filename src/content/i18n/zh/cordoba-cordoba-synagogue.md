@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: cordoba-cordoba-synagogue
-srcHash: '0f694f4d6614'
+srcHash: '019bd864d415'
 title: 科尔多瓦犹太会堂：科尔多瓦旅行指南（4.3★）
 description: 科尔多瓦犹太会堂位于老犹太区（Judería）的Calle Judíos 20号，从清真寺-主教座堂步行过去只要几分钟。4.3★（4,857条评价），游客评价、开放时间和实用贴士都在这里。
 quickAnswer: 科尔多瓦犹太会堂位于老犹太区（Judería）的Calle Judíos 20号，从清真寺-主教座堂（Mezquita-Catedral）走过去只需几分钟。这是安达卢西亚仅存的一座中世纪犹太会堂，逛一圈花20到30分钟就够了。开放时间为周二至周日上午9点至下午3点，周一闭馆。周末上午11点到下午3点人最多，建议上午9点开门时就到。

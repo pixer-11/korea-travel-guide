@@ -53,30 +53,15 @@ quickAnswer: >-
   off with the fortress's signature dish, galbi, in the old town below.
 faq:
   - q: How do I get to Hwaseong Fortress from Seoul?
-    a: >-
-      Take Line 1 to Suwon Station (about 60-90 minutes from central Seoul),
-      then a local bus or taxi (15-25 minutes) to Janganmun or Paldalmun Gate,
-      the fortress's main entry points.
+    a: Take Line 1 to Suwon Station (about 60-90 minutes from central Seoul), then a local bus or taxi (15-25 minutes) to Janganmun or Paldalmun Gate, the fortress's main entry points.
   - q: How long does it take to see the whole fortress?
-    a: >-
-      The full 5.7km wall loop takes about 2-3 hours walking briskly, or a half
-      day if you include the Suwon Hwaseong Museum and stops at command posts
-      like Seojangdae.
+    a: The full 5.7km wall loop takes about 2-3 hours walking briskly, or a half day if you include the Suwon Hwaseong Museum and stops at command posts like Seojangdae.
   - q: Is there an entrance fee?
-    a: >-
-      Walking the wall itself is generally free, but the Suwon Hwaseong Museum
-      and some restored buildings may charge a modest admission — check current
-      prices before your visit.
+    a: Walking the wall itself is generally free, but the Suwon Hwaseong Museum and some restored buildings may charge a modest admission. Check current prices before your visit.
   - q: What's the best time of year to visit?
-    a: >-
-      Spring (April cherry blossoms) and autumn (October-November foliage) offer
-      the most comfortable temperatures and best scenery for the outdoor wall
-      walk.
+    a: Spring (April cherry blossoms) and autumn (October-November foliage) offer the most comfortable temperatures and best scenery for the outdoor wall walk.
   - q: What should I eat nearby?
-    a: >-
-      Suwon is known nationwide for galbi (grilled short ribs); the area around
-      Paldalmun Gate and Yeongdong Market has long-established galbi restaurants
-      tied to this local tradition.
+    a: Suwon is known nationwide for galbi (grilled short ribs); the area around Paldalmun Gate and Yeongdong Market has long-established galbi restaurants tied to this local tradition.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-17'

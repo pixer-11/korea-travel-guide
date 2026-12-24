@@ -1,7 +1,7 @@
 ---
 lang: ja
 slug: kolkata-roastery-coffee-house-kolkata
-srcHash: '327d1ab73ab9'
+srcHash: 'cf5e2894ab12'
 title: Roastery coffee house !｜コルカタで立ち寄りたい人気カフェ（4.5★）
 description: Roastery coffee house ! Kolkataは、コルカタ南部のゴルパーク～ガリアハット地区、70Bヒンドゥスタン・パークにあるサウス・インディア・クラブの敷地内で営業する中価格帯の人気カフェです。評価は4.5★（9,800件）。訪れた人の声と営業時間、上手な訪ね方をまとめました。
 quickAnswer: Roastery coffee house ! Kolkataは、コルカタ南部のゴルパーク～ガリアハット地区にある中価格帯の人気カフェです。70Bヒンドゥスタン・パークのサウス・インディア・クラブの敷地内にあります。今週は毎日午前8時から午後11時まで営業しています。落ち着いて席に着きたいなら、平日は午前8時～午後2時、週末は午前8時～午前11時がおすすめです。週末の午後3時～午後10時はたいてい最も混み合うので、避けたほうが無難です。

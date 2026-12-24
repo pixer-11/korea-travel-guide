@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: abu-dhabi-middle-east-film-comic-con-mefcc-2026
-srcHash: 'b4a7beebf4e3'
+srcHash: '49f7b4247e6b'
 title: '중동 필름 & 코믹콘(MEFCC) 2026: 일정, 티켓, 장소 (아부다비)'
 description: 제14회 중동 필름 & 코믹콘(MEFCC) 2026의 일정은 2026년 9월 11~13일, 장소는 아드넥 센터 아부다비(ADNEC Centre Abu Dhabi)였습니다.
 quickAnswer: 팝컬처 컨벤션인 중동 필름 & 코믹콘(Middle East Film & Comic Con, MEFCC)은 2026년이 14회째였습니다. 일정은 2026년 9월 11~13일, 장소는 아드넥 센터 아부다비(ADNEC Centre Abu Dhabi)였습니다. 아드넥의 여러 전시홀에는 유명 게스트 패널, 코스프레 대회, 게임 존, 아티스트 앨리 부스가 자리했습니다. 티켓은 MEFCC 공식 사이트에서 판매되었고 1일권과 주말권으로 나뉘었습니다.

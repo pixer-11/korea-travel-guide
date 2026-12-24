@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: paracas-la-catedral
-srcHash: 'db4c55a15c0c'
+srcHash: '5c52aecb228a'
 title: 帕拉卡斯“大教堂”（La Cátedral）旅行指南（4.7★）
 description: “大教堂”（La Cátedral）是秘鲁南部海岸帕拉卡斯国家保护区内的一处崖顶观景点，从帕拉卡斯镇往南开车很快就到。4.7★（2,801 条评价），本文汇总游客评价、开放时间和游览建议。
 quickAnswer: “大教堂”（La Cátedral）是一处崖顶观景点，位于秘鲁南部海岸的帕拉卡斯国家保护区（Reserva Nacional de Paracas）内，从帕拉卡斯镇往南开车不远就到。著名的海蚀拱门在 2007 年皮斯科大地震中坍塌，如今能看到的是残存的岩柱、赭色悬崖和成群的海鸟。下午风力会逐渐增强，建议上午前往。多数人会报名半日保护区游，或者自驾环线，顺路去看红沙滩（Playa Roja）。

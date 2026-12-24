@@ -1,6 +1,6 @@
 ---
 title: "SOHO Square: Sharm El Sheikh Travel Guide (4.5★)"
-description: "SOHO Square Sharm El Sheikh is an open-air entertainment plaza in the hotel strip north of Naama Bay, close to the airport, with fountains, restaurants, lounges and an ice rink. 4.5★ (45,619 reviews) — what visitors say, hours, and tips."
+description: SOHO Square Sharm El Sheikh is an open-air entertainment plaza in the hotel strip north of Naama Bay, close to the airport, with fountains, restaurants, lounges and an ice rink. 4.5★ (45,619 reviews). What visitors say, hours, and tips.
 country: "Egypt"
 region: "Sharm El Sheikh"
 category: "attraction"

@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: new-york-city-atomix
-srcHash: '11c2b740a02a'
+srcHash: '4dc0ccb688de'
 title: 'Atomix: dónde comer en la ciudad de Nueva York'
-description: 'Atomix en la ciudad de Nueva York, Estados Unidos — un lugar de moda: qué es, dónde está y cómo visitarlo.'
+description: Atomix es el restaurante coreano de menú degustación con dos estrellas Michelin de Junghyun "JP" y Ellia Park, ubicado en la zona cercana a Koreatown, junto a Madison Square Park — actualmente en el puesto n.º 7 de la lista North America's 50 Best Restaurants 2026.
 quickAnswer: Atomix es el restaurante coreano de menú degustación con dos estrellas Michelin de Junghyun "JP" y Ellia Park, ubicado en la zona cercana a Koreatown, junto a Madison Square Park — actualmente en el puesto n.º 7 de la lista North America's 50 Best Restaurants 2026. Se trata de una experiencia de 12 tiempos que dura varias horas y que hay que reservar con mucha antelación, no de una cena a la que se llega sin más, así que reserva en cuanto el sistema lo permita y confirma directamente con el restaurante los horarios, turnos y precios actuales antes de planificar en torno a ella.
 faq:
   - q: ¿Necesito reserva para Atomix?
-    a: Sí — solo se admite con reserva, no se aceptan clientes sin cita previa, y dado su puesto n.º 7 en la lista North America's 50 Best, las mesas se agotan rápido en cuanto se liberan. Reserva tan pronto como lo permita la plataforma de reservas.
+    a: Sí, solo se admite con reserva, no se aceptan clientes sin cita previa, y dado su puesto n.º 7 en la lista North America's 50 Best, las mesas se agotan rápido en cuanto se liberan. Reserva tan pronto como lo permita la plataforma de reservas.
   - q: ¿Cuánto dura la comida?
-    a: Es un menú degustación de 12 tiempos, así que hay que contar con un servicio de varias horas y no con una cena rápida — llega con la noche libre, no con la agenda apretada.
+    a: Es un menú degustación de 12 tiempos, así que hay que contar con un servicio de varias horas y no con una cena rápida. Llega con la noche libre, no con la agenda apretada.
   - q: ¿Cuál es la estación de metro más cercana?
     a: El restaurante está en la zona de NoMad, junto a Koreatown, cerca de Madison Square Park, con servicio de las líneas N/Q/R/W y 6 en las cercanas estaciones de 23rd Street y 28th Street.
   - q: ¿Cuánto cuesta la cena?
@@ -34,7 +34,7 @@ Hay que esperar ese tipo de ritmo pausado en el que un camarero explica qué se 
 
 ## Cómo llegar
 
-Atomix se encuentra en la zona de NoMad, cerca de Koreatown, en Manhattan, en el mismo entorno general que Madison Square Park (Madison Square Park) — una zona con mucha oferta de metro. Varias líneas confluyen cerca (los trenes N/Q/R/W y 6 dan servicio a las estaciones de 28th Street y 23rd Street a poca distancia a pie), lo que lo convierte en una parada fácil de sumar si ya estás pasando la tarde por el Flatiron District o por Koreatown, en West 32nd Street.
+Atomix se encuentra en la zona de NoMad, cerca de Koreatown, en Manhattan, en el mismo entorno general que Madison Square Park (Madison Square Park): una zona con mucha oferta de metro. Varias líneas confluyen cerca (los trenes N/Q/R/W y 6 dan servicio a las estaciones de 28th Street y 23rd Street a poca distancia a pie), lo que lo convierte en una parada fácil de sumar si ya estás pasando la tarde por el Flatiron District o por Koreatown, en West 32nd Street.
 
 Como las direcciones y entradas de los locales de alta cocina solo con reserva pueden cambiar, confirma la dirección exacta y la salida de metro más cercana al reservar, en lugar de fiarte de un listado antiguo.
 

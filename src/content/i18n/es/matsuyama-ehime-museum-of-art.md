@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: matsuyama-ehime-museum-of-art
-srcHash: '4cfcadc6005d'
+srcHash: 'c4ed3ba0d8c8'
 title: 'Museo de Arte de Ehime: guía de viaje de Matsuyama (4.1★)'
 description: En pleno centro de Matsuyama, dentro del parque Horinouchi y al pie de la colina del castillo, se encuentra el Museo de Arte de Ehime, a pocos pasos de la parada de tranvía Minami-Horibata. Con 4.1★ (1,896 reseñas), le contamos qué opinan los visitantes, sus horarios y algunos consejos.
 quickAnswer: Al pie de la colina que corona el castillo de Matsuyama, en el parque Horinouchi (Horinouchi Park) del centro de la ciudad, se alza el Museo de Arte de Ehime (Ehime Museum of Art). La parada de tranvía Minami-Horibata queda a pocos minutos a pie. Su horario es de 9:40am–6pm. Por lo general cierra los lunes; ahora bien, el primer lunes de cada mes y los lunes festivos abre, y cierra en su lugar al día siguiente. Del 29 de diciembre al 3 de enero permanece cerrado. Calcule entre una y dos horas de visita. Después puede subir a pie hasta el castillo o tomar el tranvía hacia Dogo Onsen.

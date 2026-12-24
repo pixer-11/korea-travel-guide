@@ -1,9 +1,6 @@
 ---
 title: 'Gango-ji (Gokurakubo): Nara Travel Guide (4.2★)'
-description: >-
-  Gango-ji (Gokurakubo) sits in Nara's Naramachi district, about a 15-minute
-  walk south of Kintetsu Nara Station, and is open daily from 9:00am to 4:30pm.
-  4.2★ (2,312 reviews) — what visitors say, hours, and tips.
+description: Gango-ji (Gokurakubo) sits in Nara's Naramachi district, about a 15-minute walk south of Kintetsu Nara Station, and is open daily from 9:00am to 4:30pm. 4.2★ (2,312 reviews). What visitors say, hours, and tips.
 country: Japan
 region: Nara
 category: hidden-gem

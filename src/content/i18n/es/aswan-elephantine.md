@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: aswan-elephantine
-srcHash: '9969df2d31ff'
+srcHash: 'd247f6a88fae'
 title: 'Elefantina: guía de viaje de Asuán (4.6★)'
 description: 'Frente a la Corniche de Asuán, en pleno Nilo, se encuentra la pequeña isla de Elefantina, a la que se llega con un breve trayecto en transbordador público o en faluca. 4.6★ (180 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: Frente a la Corniche de Asuán, en pleno Nilo, se encuentra la pequeña isla de Elefantina, a la que se llega con un breve trayecto en transbordador público o en faluca. Conviene dedicarle de dos a tres horas. En el extremo sur esperan las ruinas de la antigua Abu y el nilómetro, y después merece la pena pasear sin prisa por Siou y Koti, dos aldeas nubias de casas pintadas. En verano es mejor ir a primera hora de la mañana. Entre octubre y abril, cuando el calor da tregua, la isla entera se recorre a pie sin dificultad.

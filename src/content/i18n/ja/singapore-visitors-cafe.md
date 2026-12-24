@@ -1,9 +1,9 @@
 ---
 lang: ja
 slug: singapore-visitors-cafe
-srcHash: '41551d6c77f6'
+srcHash: 'a1cc74f8894a'
 title: ビジターズ・カフェ：シンガポール旅行ガイド
-description: シンガポールで話題の新スポット「ビジターズ・カフェ」。どんなお店なのか、場所はどこか、訪れ方まで紹介します。
+description: ビジターズ・カフェ（Visitors Cafe）は、シンガポールのタンジョン・パガー・プラザ（Tanjong Pagar Plaza）にある韓国スタイルのオールデイカフェです。
 quickAnswer: ビジターズ・カフェ（Visitors Cafe）は、シンガポールのタンジョン・パガー・プラザ（Tanjong Pagar Plaza）にある韓国スタイルのオールデイカフェです。手がけているのは、Noci Pasta Bar、Seoul Noodle Shop、Wonderful Bapsangを運営するチームです。真っ白な外観と、聖水洞（ソンスドン）風の内装がSNSで一気に話題になりました。店内は白い壁に温かみのある木材、低い位置に灯るランプで構成されています。待たずに席に着きたいなら、平日の午前中がおすすめです。話題になったばかりのお店は状況が変わりやすいため、出かける前に最新の営業時間と予約の可否を確認しておきましょう。
 faq:
   - q: ビジターズ・カフェは具体的にどこにありますか？

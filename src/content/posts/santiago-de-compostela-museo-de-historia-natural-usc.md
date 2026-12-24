@@ -1,9 +1,6 @@
 ---
 title: 'Museo de Historia Natural-USC: Santiago de Compostela Travel Guide'
-description: >-
-  Museo de Historia Natural-USC sits inside Parque Vista Alegre in Santiago de
-  Compostela, a short walk south of the old town, and it's easy to visit in
-  under an hour. 4.6★ (1,149 reviews) — what visitors say, hours, and tips.
+description: Museo de Historia Natural-USC sits inside Parque Vista Alegre in Santiago de Compostela, a short walk south of the old town, and it's easy to visit in under an hour. 4.6★ (1,149 reviews). What visitors say, hours, and tips.
 country: Spain
 region: Santiago de Compostela
 category: attraction

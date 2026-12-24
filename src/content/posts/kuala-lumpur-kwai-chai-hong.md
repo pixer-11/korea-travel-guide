@@ -1,9 +1,6 @@
 ---
 title: 'Kwai Chai Hong: Kuala Lumpur Travel Guide (4.3★)'
-description: >-
-  Kwai Chai Hong is a restored back lane in Kuala Lumpur's Chinatown, off Lorong
-  Panggung and a short walk from Petaling Street and Pasar Seni station. 4.3★
-  (4,302 reviews) — what visitors say, hours, and tips.
+description: Kwai Chai Hong is a restored back lane in Kuala Lumpur's Chinatown, off Lorong Panggung and a short walk from Petaling Street and Pasar Seni station. 4.3★ (4,302 reviews). What visitors say, hours, and tips.
 country: Malaysia
 region: Kuala Lumpur
 category: hidden-gem

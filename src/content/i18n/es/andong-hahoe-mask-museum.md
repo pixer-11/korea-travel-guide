@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: andong-hahoe-mask-museum
-srcHash: '68dfc5369c41'
+srcHash: '6d579ae50884'
 title: 'Museo de las Máscaras de Hahoe: guía de viaje de Andong (4,2★)'
 description: 'El Museo de las Máscaras de Hahoe, en Pungcheon-myeon, justo a las puertas de la Aldea Folclórica de Hahoe (Hahoe Folk Village) de Andong, abre todos los días de 9:30 a 18:00 y conviene visitarlo entre semana, cuando la calma se mantiene durante todo el tramo de 10:00 a 18:00. 4,2★ (2.228 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: El Museo de las Máscaras de Hahoe, en Pungcheon-myeon, justo a las puertas de la Aldea Folclórica de Hahoe de Andong, abre todos los días de 9:30 a 18:00 y conviene visitarlo entre semana, cuando la calma se mantiene durante todo el tramo de 10:00 a 18:00. Los fines de semana se llena más a partir de las 11:00, así que una visita temprano o al final del día permite evitar las aglomeraciones. Calcule entre 45 minutos y una hora, y combínelo con la propia aldea folclórica, ya que el museo se encuentra justo en su entrada.

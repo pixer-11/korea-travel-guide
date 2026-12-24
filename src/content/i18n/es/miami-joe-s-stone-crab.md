@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: miami-joe-s-stone-crab
-srcHash: '2705387e1bab'
+srcHash: '417cdb249eff'
 title: 'Joe''s Stone Crab: dónde comer en Miami (4.5★)'
-description: Joe's Stone Crab, en 11 Washington Ave, en el barrio de South of Fifth de Miami Beach, es la institución centenaria donde la temporada de cangrejo (aproximadamente de mediados de octubre a mediados de mayo) provoca filas hasta la puerta. 4.5★ (11,892 reseñas) — qué dicen los visitantes, horarios y consejos.
-quickAnswer: Joe's Stone Crab, en 11 Washington Ave, en el barrio de South of Fifth de Miami Beach, es la institución centenaria donde la temporada de cangrejo (aproximadamente de mediados de octubre a mediados de mayo) provoca filas hasta la puerta. Cierra los lunes y martes, y la cocina solo abre de 5 a 10pm los miércoles y jueves, sumando servicio de almuerzo (11:30am–2:30pm) de viernes a domingo — espera que todo el fin de semana, desde el mediodía hasta el cierre, esté concurrido, así que prepárate para esperar sin importar a qué hora vayas.
+description: Joe's Stone Crab, en 11 Washington Ave, en el barrio de South of Fifth de Miami Beach, es la institución centenaria donde la temporada de cangrejo (aproximadamente de mediados de octubre a mediados de mayo) provoca filas hasta la puerta. 4.5★ (11,892 reseñas). Qué dicen los visitantes, horarios y consejos.
+quickAnswer: Joe's Stone Crab, en 11 Washington Ave, en el barrio de South of Fifth de Miami Beach, es la institución centenaria donde la temporada de cangrejo (aproximadamente de mediados de octubre a mediados de mayo) provoca filas hasta la puerta. Cierra los lunes y martes, y la cocina solo abre de 5 a 10pm los miércoles y jueves, sumando servicio de almuerzo (11:30am–2:30pm) de viernes a domingo. Espera que todo el fin de semana, desde el mediodía hasta el cierre, esté concurrido, así que prepárate para esperar sin importar a qué hora vayas.
 faq:
   - q: ¿Necesito reserva en Joe's Stone Crab?
-    a: No, el comedor principal es solo por orden de llegada. Llega justo cuando abre un turno — 11:30am o 5pm — para minimizar la espera, o usa el mostrador de comida para llevar contiguo.
+    a: No, el comedor principal es solo por orden de llegada. Llega justo cuando abre un turno (11:30am o 5pm) para minimizar la espera, o usa el mostrador de comida para llevar contiguo.
   - q: ¿Cuándo es realmente la temporada de cangrejo de piedra (stone crab)?
     a: Tradicionalmente de mediados de octubre a mediados de mayo. Fuera de ese período, las pinzas que se sirven en otros lugares suelen estar congeladas, así que esta temporada es el mejor momento para visitar y disfrutar de la máxima frescura.
   - q: ¿Cuáles son los horarios de apertura?
@@ -28,7 +28,7 @@ Las porciones son generosas, el nivel de precios es genuinamente alto, y el sal�
 
 ## Cómo llegar
 
-Joe's está en South of Fifth, la punta sur de Miami Beach, a pocas cuadras de South Pointe Park y del canal de los cruceros. No hay metro que llegue a Miami Beach, así que la mayoría de los visitantes llega en rideshare, taxi o a pie si se hospedan cerca — es una caminata fácil desde el tramo Art Deco de Ocean Drive, unos 15–20 minutos hacia el sur por Collins o Washington.
+Joe's está en South of Fifth, la punta sur de Miami Beach, a pocas cuadras de South Pointe Park y del canal de los cruceros. No hay metro que llegue a Miami Beach, así que la mayoría de los visitantes llega en rideshare, taxi o a pie si se hospedan cerca. Es una caminata fácil desde el tramo Art Deco de Ocean Drive, unos 15–20 minutos hacia el sur por Collins o Washington.
 
 Si vas en auto, el restaurante tiene su propio servicio de valet y hay estacionamiento medido en la calle cerca, aunque en una noche de fin de semana darás vueltas un buen rato antes de rendirte y usar el valet.
 
@@ -40,14 +40,14 @@ Deja espacio para el Key lime pie: ácido, denso, con base de galleta graham, y 
 
 ## Cuándo ir
 
-El stone crab es de temporada — la temporada tradicional va de mediados de octubre a mediados de mayo, y esa es la única ventana real en la que las pinzas de tu plato son verdaderamente frescas y no congeladas de almacenamiento. Dentro de esa ventana, presta atención a los horarios: Joe's cierra por completo los lunes y martes. Miércoles y jueves solo abre para la cena, mientras que de viernes a domingo suma un turno de almuerzo antes de reabrir para la cena — vale la pena confirmar los horarios exactos antes de ir, ya que pueden variar según la temporada.
+El stone crab es de temporada. La temporada tradicional va de mediados de octubre a mediados de mayo, y esa es la única ventana real en la que las pinzas de tu plato son verdaderamente frescas y no congeladas de almacenamiento. Dentro de esa ventana, presta atención a los horarios: Joe's cierra por completo los lunes y martes. Miércoles y jueves solo abre para la cena, mientras que de viernes a domingo suma un turno de almuerzo antes de reabrir para la cena. Vale la pena confirmar los horarios exactos antes de ir, ya que pueden variar según la temporada.
 
-Los fines de semana están concurridos todo el tramo desde el mediodía hasta el cierre, así que en realidad no hay un momento tranquilo al cual apuntar un sábado o domingo — ve con la expectativa de esperar sin importar la hora.
+Los fines de semana están concurridos todo el tramo desde el mediodía hasta el cierre, así que en realidad no hay un momento tranquilo al cual apuntar un sábado o domingo. Ve con la expectativa de esperar sin importar la hora.
 
 ## Cómo visitarlo como un local
 
-Joe's no acepta reservas para su comedor principal, así que la práctica que juran los habituales es presentarse justo cuando comienza un turno — a las 11:30am en punto un fin de semana, o a las 5pm cualquier noche que esté abierto — para adelantarse a la afluencia en lugar de intentar esquivarla más tarde. El mostrador de comida para llevar de al lado se mueve más rápido si solo quieres pinzas y pastel sin la espera, y es una forma legítima que usan los locales para acortar la fila cuando no están de humor para el servicio completo de mesa.
+Joe's no acepta reservas para su comedor principal, así que la práctica que juran los habituales es presentarse justo cuando comienza un turno (a las 11:30am en punto un fin de semana, o a las 5pm cualquier noche que esté abierto) para adelantarse a la afluencia en lugar de intentar esquivarla más tarde. El mostrador de comida para llevar de al lado se mueve más rápido si solo quieres pinzas y pastel sin la espera, y es una forma legítima que usan los locales para acortar la fila cuando no están de humor para el servicio completo de mesa.
 
-El código de vestimenta es informal a pesar del precio; a nadie se le niega la entrada por usar shorts y sandalias. Las propinas siguen la etiqueta estándar de los restaurantes en EE. UU., alrededor del 18–20%, y se aceptan tarjetas en todas partes — no hace falta efectivo. El error que cometen la mayoría de los primerizos es saltarse la tabla de tamaños de las pinzas de stone crab y pedir de más tamaño jumbo, cuando las pinzas medianas o grandes son igual de dulces y considerablemente más económicas.
+El código de vestimenta es informal a pesar del precio; a nadie se le niega la entrada por usar shorts y sandalias. Las propinas siguen la etiqueta estándar de los restaurantes en EE. UU., alrededor del 18–20%, y se aceptan tarjetas en todas partes. No hace falta efectivo. El error que cometen la mayoría de los primerizos es saltarse la tabla de tamaños de las pinzas de stone crab y pedir de más tamaño jumbo, cuando las pinzas medianas o grandes son igual de dulces y considerablemente más económicas.
 
 Y no esperes encontrar una hora secreta y poco concurrida: esta es una institución genuinamente famosa y siempre concurrida, así que la verdadera actitud local es la paciencia, no la discreción.

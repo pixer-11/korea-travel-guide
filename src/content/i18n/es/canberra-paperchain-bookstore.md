@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: canberra-paperchain-bookstore
-srcHash: 'ca1f5a6f2102'
+srcHash: '6962ba637ee4'
 title: 'Paperchain Bookstore: guía de viaje de Canberra (4.7★)'
 description: En el barrio comercial de Manuka, al sur del centro de Canberra, la librería independiente Paperchain Bookstore abre sus puertas en 34 Franklin St, Griffith, desde 1982. Tiene una valoración de 4.7★ (288 reseñas). Aquí encontrará la opinión de los visitantes, el horario y algunos consejos.
 quickAnswer: Desde 1982, la librería independiente Paperchain Bookstore ocupa el número 34 de Franklin St, en Griffith, dentro del pequeño barrio comercial de Manuka, al sur del centro de Canberra. Actualmente abre de 9am a 7pm de lunes a sábado y de 9am a 5pm los domingos. Entre semana suele haber más tranquilidad de 12pm a 3pm. Los fines de semana conviene evitar la franja de 2pm a 3pm; es preferible acercarse a última hora de la tarde del sábado.

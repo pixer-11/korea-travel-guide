@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: madrid-formula-1-spanish-grand-prix-madring
-srcHash: '4a521c87d700'
+srcHash: 'bd7ecfeb98df'
 title: 'Gran Premio de España de Fórmula 1 (MADRING): lo que hay que saber (Madrid)'
 description: El Gran Premio de España de Fórmula 1 (MADRING) en Madrid estaba previsto para el 11 al 13 de septiembre de 2026. El nuevo circuito MADRING en IFEMA, las fechas y el formato del fin de semana.
 quickAnswer: El Gran Premio de España de Fórmula 1 estaba fijado para el 11 al 13 de septiembre de 2026 en Madrid, en el nuevo circuito MADRING, un trazado híbrido entre callejero y permanente construido alrededor del recinto ferial de IFEMA Madrid, en el extremo noreste de la ciudad. Madrid llevaba 45 años sin acoger una carrera de Fórmula 1, y el Gran Premio estaba previsto para el domingo 13 de septiembre como decimosexta cita de la temporada. IFEMA está situado en la Línea 8 de Metro, que también da servicio al aeropuerto de Madrid-Barajas, y las zonas de la Feria de Madrid y Campo de las Naciones eran las más cercanas para alojarse.

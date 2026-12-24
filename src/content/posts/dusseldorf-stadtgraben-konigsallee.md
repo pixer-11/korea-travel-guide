@@ -1,6 +1,6 @@
 ---
 title: "Stadtgraben: Düsseldorf Travel Guide (4.7★)"
-description: "Stadtgraben / Königsallee is the long, tree-lined canal that runs down the middle of Düsseldorf's Königsallee, between the boutique-lined east side and the quieter bank-lined west side. 4.7★ (104 reviews) — what visitors say, hours, and tips."
+description: Stadtgraben / Königsallee is the long, tree-lined canal that runs down the middle of Düsseldorf's Königsallee, between the boutique-lined east side and the quieter bank-lined west side. 4.7★ (104 reviews). What visitors say, hours, and tips.
 country: "Germany"
 region: "Düsseldorf"
 category: "hidden-gem"

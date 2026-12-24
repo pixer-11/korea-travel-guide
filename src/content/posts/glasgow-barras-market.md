@@ -1,9 +1,6 @@
 ---
 title: 'Barras Market: Glasgow Travel Guide (4.0★)'
-description: >-
-  Barras Market is Glasgow's long-running weekend market on the Gallowgate in
-  the East End, selling bric-a-brac, vintage goods and antiques. 4.0★ (3,424
-  reviews) — what visitors say, hours, and tips.
+description: Barras Market is Glasgow's long-running weekend market on the Gallowgate in the East End, selling bric-a-brac, vintage goods and antiques. 4.0★ (3,424 reviews). What visitors say, hours, and tips.
 country: United Kingdom
 region: Glasgow
 category: hidden-gem

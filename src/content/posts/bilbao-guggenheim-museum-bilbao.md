@@ -44,13 +44,7 @@ place:
 tags:
   - bilbao
   - top attraction
-quickAnswer: >-
-  The Guggenheim Museum Bilbao, on the Abandoibarra riverside promenade, is best
-  tackled right at opening or in the late afternoon on a weekday to dodge the
-  tour-bus crush. Budget two to three hours for the permanent collection plus
-  Jeff Koons's "Puppy" and Louise Bourgeois's giant spider "Maman" outside. Book
-  timed-entry tickets online in advance — this is one of the most visited
-  museums in Spain and walk-up queues at midday can be long.
+quickAnswer: The Guggenheim Museum Bilbao, on the Abandoibarra riverside promenade, is best tackled right at opening or in the late afternoon on a weekday to dodge the tour-bus crush. Budget two to three hours for the permanent collection plus Jeff Koons's "Puppy" and Louise Bourgeois's giant spider "Maman" outside. Book timed-entry tickets online in advance. This is one of the most visited museums in Spain and walk-up queues at midday can be long.
 faq:
   - q: How long should I spend at the Guggenheim Bilbao?
     a: >-

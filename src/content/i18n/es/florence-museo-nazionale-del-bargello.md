@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: florence-museo-nazionale-del-bargello
-srcHash: 'c02010227900'
+srcHash: 'bc43b11bb604'
 title: 'Museo Nacional del Bargello: guía de viaje de Florencia (4.7★)'
 description: En pleno centro de Florencia, sobre la Via del Proconsolo y a pocos minutos a pie de la Piazza della Signoria y del Duomo, se alza el Museo Nazionale del Bargello. Tiene una valoración de 4.7★ (9,359 reseñas); aquí encontrará la opinión de los visitantes, los horarios y algunos consejos.
 quickAnswer: En pleno centro de Florencia, sobre la Via del Proconsolo y a pocos minutos a pie de la Piazza della Signoria y del Duomo, se encuentra el Museo Nacional del Bargello (Museo Nazionale del Bargello). Este palacio del siglo XIII reúne la mejor escultura renacentista de la ciudad, con obras de Miguel Ángel y Donatello. Actualmente abre de martes a domingo, de 8:15am a 6:50pm, y cierra los lunes. Los fines de semana, entre las 10am y las 6pm, suele haber más afluencia, por lo que conviene llegar a la hora de apertura o elegir un día laborable. Calcule unas dos horas para la visita.

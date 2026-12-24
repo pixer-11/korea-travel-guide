@@ -1,9 +1,6 @@
 ---
 title: 'Balmy Alley: San Francisco Travel Guide (4.5★)'
-description: >-
-  Balmy Alley is a one-block lane of murals in San Francisco's Mission District,
-  running between 24th and 25th Streets just west of Harrison Street. 4.5★
-  (1,028 reviews) — what visitors say, hours, and tips.
+description: Balmy Alley is a one-block lane of murals in San Francisco's Mission District, running between 24th and 25th Streets just west of Harrison Street. 4.5★ (1,028 reviews). What visitors say, hours, and tips.
 country: United States
 region: San Francisco
 category: hidden-gem

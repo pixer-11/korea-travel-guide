@@ -1,6 +1,6 @@
 ---
 title: "Son Tra Viewpoint: Da Nang Travel Guide (4.9★)"
-description: "Son Tra Viewpoint is a small, moderately priced coffee stop in Son Tra district, Da Nang, listed under the plus code 4835+97. 4.9★ (211 reviews) — what visitors say, hours, and tips."
+description: Son Tra Viewpoint is a small, moderately priced coffee stop in Son Tra district, Da Nang, listed under the plus code 4835+97. 4.9★ (211 reviews). What visitors say, hours, and tips.
 country: "Vietnam"
 region: "Da Nang"
 category: "attraction"

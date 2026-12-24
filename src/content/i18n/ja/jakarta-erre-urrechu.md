@@ -1,9 +1,9 @@
 ---
 lang: ja
 slug: jakarta-erre-urrechu
-srcHash: 'fae283b23412'
+srcHash: 'c0ae970ef530'
 title: ERRE & URRECHU:ジャカルタで訪れたいレストラン
-description: インドネシア・ジャカルタで注目を集める新スポット「ERRE & URRECHU」について、その特徴、所在地、訪問方法を紹介します。
+description: ERRE & URRECHUは南ジャカルタ・クニンガン地区にあるグラン メリア ジャカルタ(Gran Melia Jakarta)内にあり、スペイン人シェフ、イニゴ・ウレチュ(Iñigo Urrechu)が手がけるライブファイヤーグリルのコンセプトとしてアジア初出店となる店です。
 quickAnswer: ERRE & URRECHUは南ジャカルタ・クニンガン地区にあるグラン メリア ジャカルタ(Gran Melia Jakarta)内にあり、スペイン人シェフ、イニゴ・ウレチュ(Iñigo Urrechu)が手がけるライブファイヤーグリルのコンセプトとしてアジア初出店となる店です。バスク地方風の炭火焼き「アサドール」料理と、CMVアーキテクツ・スペイン(CMV Architects Spain)が設計を手がけたガラス張りのダイニングルームが見どころです。開店したばかりのため、訪れる前に営業時間を確認し、予約を済ませておきましょう。
 faq:
   - q: ERRE & URRECHUは正確にはどこにありますか?

@@ -1,9 +1,6 @@
 ---
 title: 'Le Vieux Montréal: Montreal Travel Guide (4.7★)'
-description: >-
-  Le Vieux Montréal, the old quarter of Montreal, is pinned on this listing at
-  Place d'Armes, the square facing Notre-Dame Basilica. 4.7★ (711 reviews) —
-  what visitors say, hours, and tips.
+description: Le Vieux Montréal, the old quarter of Montreal, is pinned on this listing at Place d'Armes, the square facing Notre-Dame Basilica. 4.7★ (711 reviews). What visitors say, hours, and tips.
 country: Canada
 region: Montreal
 category: hidden-gem

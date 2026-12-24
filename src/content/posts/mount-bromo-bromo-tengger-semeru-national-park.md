@@ -1,10 +1,6 @@
 ---
 title: 'Bromo Tengger Semeru National Park: Mount Bromo Travel Guide'
-description: >-
-  Bromo Tengger Semeru National Park is a highland volcanic landscape in East
-  Java where you watch sunrise over Mount Bromo's smoking crater from a
-  viewpoint above a vast grey "Sea of Sand. 4.8★ (47,374 reviews) — what
-  visitors say, hours, and tips.
+description: Bromo Tengger Semeru National Park is a highland volcanic landscape in East Java where you watch sunrise over Mount Bromo's smoking crater from a viewpoint above a vast grey "Sea of Sand. 4.8★ (47,374 reviews). What visitors say, hours, and tips.
 country: Indonesia
 region: Mount Bromo
 category: hidden-gem
@@ -50,32 +46,15 @@ quickAnswer: >-
   October, for the clearest views.
 faq:
   - q: How do I get to Mount Bromo from Surabaya or Malang?
-    a: >-
-      From Surabaya it's about 3-4 hours by car to the park area; from Malang,
-      also roughly 3-4 hours. Most visitors base in Cemoro Lawang village or
-      Malang and join a pre-booked 4WD jeep tour for the pre-dawn drive up.
+    a: From Surabaya it's about 3-4 hours by car to the park area; from Malang, also roughly 3-4 hours. Most visitors base in Cemoro Lawang village or Malang and join a pre-booked 4WD jeep tour for the pre-dawn drive up.
   - q: Is the park open for sunrise every day?
-    a: >-
-      Yes — sunrise convoys run every day of the week, weekends included, and
-      the viewpoints are reached before dawn. Weekday office hours you may see
-      listed online belong to the park's administration desks, not visitor
-      access. Your jeep operator or guesthouse arranges the national-park entry
-      ticket.
+    a: Yes, sunrise convoys run every day of the week, weekends included, and the viewpoints are reached before dawn. Weekday office hours you may see listed online belong to the park's administration desks, not visitor access. Your jeep operator or guesthouse arranges the national-park entry ticket.
   - q: When is the best time of year to visit?
-    a: >-
-      The dry season, April through October, offers the clearest skies and best
-      sunrise views. Rainy months from December to February often bring fog that
-      can obscure the crater entirely.
+    a: The dry season, April through October, offers the clearest skies and best sunrise views. Rainy months from December to February often bring fog that can obscure the crater entirely.
   - q: How long does the sunrise and crater trip take?
-    a: >-
-      Plan for four to six hours total from a base like Cemoro Lawang, covering
-      the pre-dawn jeep convoy, the viewpoint stop, and the walk or horse ride
-      up to Bromo's crater rim.
-  - q: 'Is it crowded, and how do I avoid the worst of it?'
-    a: >-
-      Yes, this is one of Indonesia's most-visited natural sites, especially at
-      Penanjakan viewpoint. Try King Kong Hill or Seruni Point for a similar
-      sunrise view with fewer jeeps jostling for space.
+    a: Plan for four to six hours total from a base like Cemoro Lawang, covering the pre-dawn jeep convoy, the viewpoint stop, and the walk or horse ride up to Bromo's crater rim.
+  - q: Is it crowded, and how do I avoid the worst of it?
+    a: Yes, this is one of Indonesia's most-visited natural sites, especially at Penanjakan viewpoint. Try King Kong Hill or Seruni Point for a similar sunrise view with fewer jeeps jostling for space.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-18'

@@ -1,10 +1,6 @@
 ---
 title: 'Haedong Yonggungsa Temple: Busan Travel Guide (4.5★)'
-description: >-
-  Haedong Yonggungsa is a cliffside Buddhist temple on Busan's northeast coast,
-  built into volcanic rock right above crashing surf — unlike most Korean
-  temples tucked into mountains. 4.5★ (28,354 reviews) — what visitors say,
-  hours, and tips.
+description: Haedong Yonggungsa is a cliffside Buddhist temple on Busan's northeast coast, built into volcanic rock right above crashing surf — unlike most Korean temples tucked into mountains. 4.5★ (28,354 reviews). What visitors say, hours, and tips.
 country: South Korea
 region: Busan
 category: attraction
@@ -76,27 +72,15 @@ quickAnswer: >-
   early.
 faq:
   - q: How do I get to Haedong Yonggungsa without a car?
-    a: >-
-      Take bus 181 from Haeundae or central Busanjin directly to the temple. You
-      can also reach Haeundae Station (Line 2) by subway and grab a taxi or the
-      181 bus from there.
+    a: Take bus 181 from Haeundae or central Busanjin directly to the temple. You can also reach Haeundae Station (Line 2) by subway and grab a taxi or the 181 bus from there.
   - q: Is there an entrance fee?
-    a: >-
-      No official ticket is required — entry is free, though donation boxes near
-      the main halls are common for those who wish to contribute.
+    a: No official ticket is required. Entry is free, though donation boxes near the main halls are common for those who wish to contribute.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekdays and weekends are both calmest between 7am and 8pm. Weekends get
-      busy from 9am to 6pm, so arrive early or come on a weekday to avoid tour
-      groups.
+    a: Weekdays and weekends are both calmest between 7am and 8pm. Weekends get busy from 9am to 6pm, so arrive early or come on a weekday to avoid tour groups.
   - q: How long should I spend at the temple?
-    a: >-
-      Plan for 1 to 1.5 hours to walk the full path, from the zodiac tunnel down
-      to the main hall and out to the golden Buddha terrace.
+    a: Plan for 1 to 1.5 hours to walk the full path, from the zodiac tunnel down to the main hall and out to the golden Buddha terrace.
   - q: What's nearby if I want to extend the trip?
-    a: >-
-      Gijang Market and the Oryukdo Skywalk are both a short drive away, making
-      for an easy half-day combined itinerary in this part of Busan.
+    a: Gijang Market and the Oryukdo Skywalk are both a short drive away, making for an easy half-day combined itinerary in this part of Busan.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-29'

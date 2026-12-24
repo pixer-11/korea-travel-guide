@@ -1,9 +1,6 @@
 ---
 title: 'Mattancherry Palace: Kochi Travel Guide (4.2★)'
-description: >-
-  Mattancherry Palace (also called the Dutch Palace) is open 10am–5pm daily
-  except Friday, and it's small enough to see properly in 45–60 minutes. 4.2★
-  (20,564 reviews) — what visitors say, hours, and tips.
+description: Mattancherry Palace (also called the Dutch Palace) is open 10am–5pm daily except Friday, and it's small enough to see properly in 45–60 minutes. 4.2★ (20,564 reviews). What visitors say, hours, and tips.
 country: India
 region: Kochi
 category: attraction
@@ -57,34 +54,18 @@ place:
 tags:
   - kochi
   - top attraction
-quickAnswer: >-
-  Mattancherry Palace (also called the Dutch Palace) is open 10am–5pm daily
-  except Friday, and it's small enough to see properly in 45–60 minutes. Come
-  right at 10am opening if you can — weekends fill up fast from 11am to 5pm —
-  and pair it with a walk through Jew Town and Jew Street just outside.
+quickAnswer: Mattancherry Palace (also called the Dutch Palace) is open 10am–5pm daily except Friday, and it's small enough to see properly in 45–60 minutes. Come right at 10am opening if you can (weekends fill up fast from 11am to 5pm) and pair it with a walk through Jew Town and Jew Street just outside.
 faq:
   - q: What are the opening hours for Mattancherry Palace?
-    a: >-
-      10am–5pm every day except Friday, when it's closed. This applies across
-      the whole week, including weekends.
+    a: 10am–5pm every day except Friday, when it's closed. This applies across the whole week, including weekends.
   - q: How long should I spend at Mattancherry Palace?
-    a: >-
-      45 minutes to an hour is enough for most visitors — it's a compact
-      single-storey building, though the murals reward slower viewing.
+    a: 45 minutes to an hour is enough for most visitors. It's a compact single-storey building, though the murals reward slower viewing.
   - q: When is the least crowded time to visit?
-    a: >-
-      Arrive right at 10am opening on a weekday. Weekends get busy specifically
-      from 11am to 5pm, so avoid that window if you can.
+    a: Arrive right at 10am opening on a weekday. Weekends get busy specifically from 11am to 5pm, so avoid that window if you can.
   - q: How do I get to Mattancherry Palace?
-    a: >-
-      Take the ferry from Ernakulam to Mattancherry jetty, then walk or take an
-      auto-rickshaw about 10 minutes. From Fort Kochi it's a 20–25 minute walk
-      or short tuk-tuk ride.
+    a: Take the ferry from Ernakulam to Mattancherry jetty, then walk or take an auto-rickshaw about 10 minutes. From Fort Kochi it's a 20–25 minute walk or short tuk-tuk ride.
   - q: What else is nearby worth visiting?
-    a: >-
-      Paradesi Synagogue and Jew Street's antique and spice shops are a
-      five-minute walk away, making it easy to combine into a half-day
-      Mattancherry loop.
+    a: Paradesi Synagogue and Jew Street's antique and spice shops are a five-minute walk away, making it easy to combine into a half-day Mattancherry loop.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-11'

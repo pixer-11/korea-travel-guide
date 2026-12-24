@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: tulum-templo-del-dios-del-viento
-srcHash: '0b12c8087762'
+srcHash: '960e5dd9cdb3'
 title: 风神庙（Templo del Dios del Viento）：图卢姆旅行指南（4.6★）
 description: 小巧的风神庙位于图卢姆酒店区（Zona Hotelera）的图卢姆考古遗址内，坐落在城堡（El Castillo）旁小海湾上方的岩岬上。评分4.6★（109条评价），本文汇总游客评价、开放时间和游览贴士。
 quickAnswer: 风神庙（Templo del Dios del Viento）是图卢姆考古遗址里的一座小神庙，遗址位于图卢姆酒店区（Zona Hotelera）。神庙建在城堡（El Castillo）旁小海湾上方的岩岬上。从坎昆和卡门海滩（Playa del Carmen）出发的一日游大巴来得较晚，想拍出好照片、避开人潮，最好赶在遗址开门时就到。整个遗址建议预留1.5–2小时。开放时间时有调整，出发前请先查看INAH官方公布的信息。

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: giza-the-great-pyramid-of-giza
-srcHash: 'a57b54e64f05'
+srcHash: '7e06bfd17347'
 title: 'Gran Pirámide de Guiza: guía de viaje (4.7★)'
 description: 'La Gran Pirámide de Guiza se alza sobre la meseta de Guiza, en Al Haram, junto a la aldea de Nazlet El-Semman, en el límite occidental de El Cairo. Conviene llegar justo a la apertura de las 7am o después de las 3pm. 4.7★ (31,809 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: La Gran Pirámide de Guiza se encuentra en la meseta de Guiza, en Al Haram, junto a la aldea de Nazlet El-Semman, en el límite occidental de El Cairo. Lo ideal es llegar justo cuando abren, a las 7am, o bien después de las 3pm. Suelen ser las horas más tranquilas (7am–8am y 3pm–5pm), mientras que las mañanas del fin de semana, de 9am–1pm, concentran la mayor afluencia. Para recorrer la pirámide, la Esfinge y el resto de la meseta hacen falta entre 2 y 4 horas.

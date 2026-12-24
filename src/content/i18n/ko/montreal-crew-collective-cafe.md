@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: montreal-crew-collective-cafe
-srcHash: 'e797c25c4c73'
+srcHash: '97f2de21aab6'
 title: '크루 컬렉티브 & 카페: 몬트리올 여행 가이드 (4.4★)'
 description: 크루 컬렉티브 & 카페(Crew Collective & Cafe)는 올드 몬트리올의 360 Rue Saint-Jacques에 있습니다. 옛 캐나다 왕립은행 영업 홀을 커피 바 겸 코워킹 스페이스로 꾸민 곳이며, 스퀘어빅토리아–OACI 지하철역에서 걸어서 금방입니다. 평점 4.4★(리뷰 6,393개)이며, 방문객 후기와 영업시간, 방문 팁을 정리했습니다.
 quickAnswer: 크루 컬렉티브 & 카페(Crew Collective & Cafe)는 올드 몬트리올의 360 Rue Saint-Jacques에 자리한 커피 바 겸 코워킹 스페이스입니다. 옛 캐나다 왕립은행 영업 홀을 그대로 쓰고 있으며, 스퀘어빅토리아–OACI(Square-Victoria–OACI) 지하철역에서 조금만 걸으면 닿습니다. 현재는 매일 오전 8시에 문을 엽니다. 화요일부터 토요일까지는 오후 8시에, 일요일과 월요일에는 오후 6시에 문을 닫습니다. 워낙 인기가 많아서 자리를 잡고 사람 없이 천장 사진을 찍고 싶다면 아침 일찍 가시는 편이 좋습니다.

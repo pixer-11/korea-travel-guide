@@ -1,6 +1,6 @@
 ---
 title: "Teluk Cempedak Beach: Kuantan Travel Guide (4.6★)"
-description: "Teluk Cempedak Beach is Kuantan's closest stretch of sand, a short drive or Grab ride east of the town centre, with a jungle boardwalk wrapping the headland at its northern end. 4.6★ (2,137 reviews) — what visitors say, hours, and tips."
+description: Teluk Cempedak Beach is Kuantan's closest stretch of sand, a short drive or Grab ride east of the town centre, with a jungle boardwalk wrapping the headland at its northern end. 4.6★ (2,137 reviews). What visitors say, hours, and tips.
 country: "Malaysia"
 region: "Kuantan"
 category: "attraction"

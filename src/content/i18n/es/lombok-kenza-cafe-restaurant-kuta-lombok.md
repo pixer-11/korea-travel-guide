@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: lombok-kenza-cafe-restaurant-kuta-lombok
-srcHash: '68f80ed250b4'
+srcHash: '6d8d51e26c22'
 title: 'Kenza Cafe & Restaurant Kuta: Guía de viaje de Lombok'
 description: Kenza Cafe & Restaurant es un local conocido y de precio medio (nivel de precio 2) en Jl. Raya Kuta No.5B, en Kuta, Lombok Tengah, a poca distancia a pie o en un breve trayecto en escúter desde Kuta Beach.
 quickAnswer: 'Kenza Cafe & Restaurant es un local conocido y de precio medio (nivel de precio 2) situado en Jl. Raya Kuta No.5B, en Kuta, Lombok Tengah, a poca distancia a pie o en un breve trayecto en escúter desde Kuta Beach. Con una valoración de 4,6 sobre más de 3.666 opiniones, es una opción fiable para menús occidentales e indonesios durante todo el día, bowls de smoothie y café, todo en un ambiente relajado y muy fotogénico. Conviene planearlo como un almuerzo informal o una parada para el desayuno, más que como una cena formal con reserva, y hay que contar con que estará concurrido: es un lugar popular, no un secreto por descubrir.'

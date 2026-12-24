@@ -1,6 +1,6 @@
 ---
 title: 'Planten un Blomen: Hamburg Travel Guide (4.8★)'
-description: Planten un Blomen is a free public park in central Hamburg, stretching from Dammtor station to the Messe exhibition halls, open daily from 7am to 11pm. 4.8★ (26,977 reviews) — what visitors say, hours, and tips.
+description: Planten un Blomen is a free public park in central Hamburg, stretching from Dammtor station to the Messe exhibition halls, open daily from 7am to 11pm. 4.8★ (26,977 reviews). What visitors say, hours, and tips.
 country: Germany
 region: Hamburg
 category: attraction

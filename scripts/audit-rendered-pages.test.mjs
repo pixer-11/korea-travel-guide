@@ -53,6 +53,14 @@ test('미치환 템플릿 변수를 잡는다 — /ko/tools/when-to-go 건', () 
   assert.match(r.out, /RENDERED-PAGE-PLACEHOLDER/);
 });
 
+test('하나인데 복수, 되풀이된 이름, 빈 괄호를 쪽의 언어에 맞춰 잡는다', () => {
+  const root = dist({ 'es/regions/index.html': ok('<p>Avellaneda 1 guías</p><p>Inicio · Singapur · Singapur</p><h2>Faro ( )</h2>'), 'ko/index.html': ok('<p>1 guides</p>') });
+  const r = run(root);
+  rmSync(root, { recursive: true, force: true });
+  assert.equal(r.code, 1, r.out);
+  for (const rule of ['ONE-PLURAL', 'NAME-TWICE', 'HOLLOW-BRACKET']) assert.match(r.out, new RegExp(`RENDERED-PAGE-${rule}: .* 1건`), rule);
+});
+
 test('글자로 보이는 강조 표시를 잡고, 별표가 원래 든 제목은 통과시킨다', () => {
   const root = dist({ 'ko/posts/a/index.html': ok('<div class="article-hero"></div><p>*보나 닛(bona nit)*이나</p>') });
   const r = run(root);

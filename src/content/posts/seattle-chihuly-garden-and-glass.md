@@ -66,28 +66,15 @@ quickAnswer: >-
   the Space Needle often save money).
 faq:
   - q: How long does a visit take?
-    a: >-
-      Plan on 90 minutes to 2 hours total: about 60–90 minutes for the indoor
-      galleries and Glasshouse, plus 20–30 minutes in the outdoor Garden.
+    a: 'Plan on 90 minutes to 2 hours total: about 60–90 minutes for the indoor galleries and Glasshouse, plus 20–30 minutes in the outdoor Garden.'
   - q: When is the quietest time to visit?
-    a: >-
-      Weekdays are calm nearly all day (9am–9pm). On weekends, the last two
-      hours before closing, 7pm–9pm, are your best bet — avoid 11am–7pm when
-      weekend crowds peak.
+    a: Weekdays are calm nearly all day (9am–9pm). On weekends, the last two hours before closing, 7pm–9pm, are your best bet. Avoid 11am–7pm when weekend crowds peak.
   - q: How do I get there without a car?
-    a: >-
-      Take the Seattle Center Monorail from Westlake Center downtown — it's a
-      scenic two-minute ride that drops you a short walk from the entrance.
-      Several Metro bus routes also stop nearby along 1st Ave N and Denny Way.
+    a: Take the Seattle Center Monorail from Westlake Center downtown. It's a scenic two-minute ride that drops you a short walk from the entrance. Several Metro bus routes also stop nearby along 1st Ave N and Denny Way.
   - q: Should I book tickets in advance?
-    a: >-
-      Yes — timed-entry tickets booked online are standard practice here and
-      save you from queueing, especially since this is one of Seattle's
-      most-visited attractions.
+    a: Yes, timed-entry tickets booked online are standard practice here and save you from queueing, especially since this is one of Seattle's most-visited attractions.
   - q: Is it worth combining with the Space Needle?
-    a: >-
-      Yes, they're a two-minute walk apart and combo tickets are widely used by
-      visitors doing both in one day, saving a separate ticket line.
+    a: Yes, they're a two-minute walk apart and combo tickets are widely used by visitors doing both in one day, saving a separate ticket line.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-20'

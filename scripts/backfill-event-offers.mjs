@@ -35,6 +35,7 @@ import Anthropic from '@anthropic-ai/sdk';
 import './lib/claude-meter.mjs'; // counts this file's Claude spend into the cost ledger
 import { eventSchemaName } from '../src/lib/eventName.mjs';
 import { normalizeOffer, normalizePerformer } from '../src/lib/eventOffers.mjs';
+import { checkLink } from './lib/official-link.mjs';
 
 const client = new Anthropic({ apiKey: process.env.ANTHROPIC_API_KEY, maxRetries: 6 });
 const MODEL = process.env.WRITER_MODEL || 'claude-sonnet-5';
@@ -127,8 +128,9 @@ await Promise.all(Array.from({ length: CONCURRENCY }, async () => {
 
       // The confident flags gate what we even offer to the shared rule; the
       // rule then decides what is storable. Both have to say yes.
+      const page = a.ticketConfident ? normalizeOffer({ url: a.ticketUrl })?.url : null;
       const offer = normalizeOffer({
-        url: a.ticketConfident ? a.ticketUrl : null,
+        url: page && await checkLink(page) !== 'dead' ? page : null,
         free: a.free,
         currency: a.currency,
       });

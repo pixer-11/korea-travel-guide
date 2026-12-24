@@ -1,10 +1,6 @@
 ---
 title: 'Saint Joseph''s Oratory of Mount Royal: Montreal Travel Guide'
-description: >-
-  Saint Joseph's Oratory of Mount Royal stands on the northwest slope of Mount
-  Royal in Montreal's Côte-des-Neiges neighbourhood, a short walk from
-  Côte-des-Neiges metro station on the Blue Line. 4.8★ (25,992 reviews) — what
-  visitors say, hours, and tips.
+description: Saint Joseph's Oratory of Mount Royal stands on the northwest slope of Mount Royal in Montreal's Côte-des-Neiges neighbourhood, a short walk from Côte-des-Neiges metro station on the Blue Line. 4.8★ (25,992 reviews). What visitors say, hours, and tips.
 country: Canada
 region: Montreal
 category: attraction

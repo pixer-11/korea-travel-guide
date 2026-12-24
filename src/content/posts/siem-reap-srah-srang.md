@@ -1,10 +1,6 @@
 ---
 title: 'Srah Srang: Siem Reap Travel Guide (4.4★)'
-description: >-
-  Srah Srang is a 12th-century royal reservoir in the Angkor Archaeological
-  Park, just east of Banteay Kdei, best known for sunrise views over its still
-  water and stone landing platform. 4.4★ (878 reviews) — what visitors say,
-  hours, and tips.
+description: Srah Srang is a 12th-century royal reservoir in the Angkor Archaeological Park, just east of Banteay Kdei, best known for sunrise views over its still water and stone landing platform. 4.4★ (878 reviews). What visitors say, hours, and tips.
 country: Cambodia
 region: Siem Reap
 category: attraction

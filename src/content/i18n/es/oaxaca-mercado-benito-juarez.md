@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: oaxaca-mercado-benito-juarez
-srcHash: 'be6d5ed939d5'
+srcHash: '5403235d43b3'
 title: 'Mercado Benito Juárez: guía de viaje de Oaxaca (4.5★)'
 description: El Mercado Benito Juárez es el principal mercado techado del Centro de Oaxaca. Está en la calle Las Casas, a una cuadra al sur del Zócalo, y en él se venden frutas y verduras, pasta de mole, chocolate, chapulines, mezcal, textiles y artesanías. Con 4.5★ (33,173 reseñas), reunimos aquí las opiniones de los visitantes, el horario y algunos consejos.
 quickAnswer: A una cuadra al sur del Zócalo, sobre la calle Las Casas, se encuentra el Mercado Benito Juárez, el gran mercado techado del Centro de Oaxaca. Allí se compran frutas y verduras, pasta de mole, chocolate, chapulines, mezcal, textiles y artesanías. Según Google, abre de lunes a viernes de 9am–5pm y cierra los fines de semana, así que conviene comprobarlo antes de planear una visita en sábado. Basta con dedicarle una hora; después, cruce la calle y coma carne asada en el Mercado 20 de Noviembre.

@@ -78,30 +78,15 @@ quickAnswer: >-
   weekday morning to avoid the busiest afternoon crowds.
 faq:
   - q: What's the nearest station to Mermaid Coffee Roasters?
-    a: >-
-      Susukino Station on the Namboku Line is closest, roughly a short walk
-      south into the Minami 3-jo Nishi grid. Odori Station is a slightly longer
-      walk (10–12 minutes) if you're coming from Odori Park.
+    a: Susukino Station on the Namboku Line is closest, roughly a short walk south into the Minami 3-jo Nishi grid. Odori Station is a slightly longer walk (10–12 minutes) if you're coming from Odori Park.
   - q: How long should I plan to spend there?
-    a: >-
-      30–45 minutes is typical for a pour-over or espresso and a bit of
-      downtime; seating is limited, so it's more of a sit-and-sip stop than a
-      quick grab-and-go.
-  - q: 'Is it busy, and when''s the best time to visit?'
-    a: >-
-      Yes — with a 4.8 rating from over 1,500 reviews, it draws steady crowds.
-      Weekday mornings before 11am are the quietest window; weekends and
-      evenings can mean a short queue.
+    a: 30–45 minutes is typical for a pour-over or espresso and a bit of downtime; seating is limited, so it's more of a sit-and-sip stop than a quick grab-and-go.
+  - q: Is it busy, and when's the best time to visit?
+    a: Yes, with a 4.8 rating from over 1,500 reviews, it draws steady crowds. Weekday mornings before 11am are the quietest window; weekends and evenings can mean a short queue.
   - q: What should I order?
-    a: >-
-      Ask staff about the current single-origin lineup, usually listed with
-      tasting notes at the counter, and choose based on whether you prefer a
-      brighter, fruitier cup or a darker, chocolatey one. Pastries, if
-      available, tend to sell out earlier in the day.
+    a: Ask staff about the current single-origin lineup, usually listed with tasting notes at the counter, and choose based on whether you prefer a brighter, fruitier cup or a darker, chocolatey one. Pastries, if available, tend to sell out earlier in the day.
   - q: What else is nearby worth combining with the visit?
-    a: >-
-      It's a short walk from Susukino's Ramen Yokocho alley, Odori Park, and the
-      Sapporo TV Tower, making it easy to fold into a half-day downtown loop.
+    a: It's a short walk from Susukino's Ramen Yokocho alley, Odori Park, and the Sapporo TV Tower, making it easy to fold into a half-day downtown loop.
 aiGenerated: true
 galleryAddedOn: '2026-11-01'
 updatedDate: '2026-11-17'

@@ -1,6 +1,6 @@
 ---
 title: "Stokes Hill Wharf: Darwin Travel Guide (4.4★)"
-description: "Stokes Hill Wharf sits on the Darwin Waterfront at 45 Stokes Hill Rd in Darwin City. 4.4★ (3,212 reviews) — what visitors say, hours, and tips."
+description: Stokes Hill Wharf sits on the Darwin Waterfront at 45 Stokes Hill Rd in Darwin City. 4.4★ (3,212 reviews). What visitors say, hours, and tips.
 country: "Australia"
 region: "Darwin"
 category: "attraction"

@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: singapore-house-of-tan-yeok-nee
-srcHash: 'a81b131d6aae'
+srcHash: '3fa924e0d3ef'
 title: 'House of Tan Yeok Nee: guía de viaje de Singapur'
-description: 'House of Tan Yeok Nee, en Singapur (Singapur), es uno de los lugares de moda del momento: qué es, dónde queda y cómo visitarlo.'
+description: House of Tan Yeok Nee es una mansión teochew del siglo XIX restaurada en Penang Road, en Singapur, que hoy alberga Bar Kap, Jing Studio y otras propuestas gastronómicas dentro de sus patios originales.
 quickAnswer: House of Tan Yeok Nee es una mansión teochew del siglo XIX restaurada en Penang Road, en Singapur, que hoy alberga Bar Kap, Jing Studio y otras propuestas gastronómicas dentro de sus patios originales. Lo mejor es visitarla al principio de la tarde-noche entre semana, antes de que llegue el público que sale del trabajo y ocupa los asientos del bar. Conviene reservar con antelación cuando sea posible y confirmar los horarios vigentes, ya que cada local dentro del edificio funciona con su propio horario.
 faq:
   - q: ¿Dónde queda exactamente House of Tan Yeok Nee?

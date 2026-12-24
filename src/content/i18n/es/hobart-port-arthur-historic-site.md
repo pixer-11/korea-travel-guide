@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hobart-port-arthur-historic-site
-srcHash: 'f5ab79c213fa'
+srcHash: '88c6491ce959'
 title: 'Sitio Histórico de Port Arthur: guía de viaje desde Hobart (4.6★)'
 description: Antiguo presidio en la península de Tasmania (Tasman Peninsula), el Sitio Histórico de Port Arthur queda a unos 90 minutos en coche al sureste de Hobart por la Arthur Highway. Con una valoración de 4.6★ (11,611 reseñas), aquí encontrará la opinión de los visitantes, los horarios y algunos consejos.
 quickAnswer: En la península de Tasmania (Tasman Peninsula), a unos 90 minutos en coche al sureste de Hobart por la Arthur Highway, se conserva el antiguo presidio que hoy es el Sitio Histórico de Port Arthur. Conviene reservarle el día entero. Abre todos los días de 9am a 5pm, y quien llega hacia las 9am tiene tiempo de sobra para hacer el crucero por la bahía, recorrer las ruinas principales y visitar la Isla de los Muertos (Isle of the Dead) antes del cierre.

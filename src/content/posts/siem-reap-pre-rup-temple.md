@@ -1,9 +1,6 @@
 ---
 title: 'Pre Rup Temple: Siem Reap Travel Guide (4.7★)'
-description: >-
-  Pre Rup Temple sits in the Angkor Archaeological Park east of Angkor Thom,
-  open daily 6am–7pm, and it's one of the best sunset viewpoints in the whole
-  complex. 4.7★ (3,151 reviews) — what visitors say, hours, and tips.
+description: Pre Rup Temple sits in the Angkor Archaeological Park east of Angkor Thom, open daily 6am–7pm, and it's one of the best sunset viewpoints in the whole complex. 4.7★ (3,151 reviews). What visitors say, hours, and tips.
 country: Cambodia
 region: Siem Reap
 category: attraction
@@ -56,26 +53,15 @@ quickAnswer: >-
   ticket needed.
 faq:
   - q: How do I get to Pre Rup Temple from Siem Reap?
-    a: >-
-      It's about a 20-minute tuk-tuk or car ride east of central Siem Reap, on
-      the Grand Circuit route near East Mebon and Srah Srang.
+    a: It's about a 20-minute tuk-tuk or car ride east of central Siem Reap, on the Grand Circuit route near East Mebon and Srah Srang.
   - q: Do I need a separate ticket for Pre Rup?
-    a: >-
-      No — entry is included in the standard Angkor Pass that covers Angkor Wat,
-      Bayon, and the rest of the archaeological park.
+    a: No, entry is included in the standard Angkor Pass that covers Angkor Wat, Bayon, and the rest of the archaeological park.
   - q: What time should I visit for sunset?
-    a: >-
-      Arrive by 4:30pm to claim a spot on the upper terrace before tour groups
-      arrive in the 5pm wave. Gates close at 7:00 PM.
+    a: Arrive by 4:30pm to claim a spot on the upper terrace before tour groups arrive in the 5pm wave. Gates close at 7:00 PM.
   - q: How long should I spend at Pre Rup?
-    a: >-
-      Plan on 45–60 minutes, including time to climb the steep steps to the top
-      platform and take in the view.
+    a: Plan on 45–60 minutes, including time to climb the steep steps to the top platform and take in the view.
   - q: Is Pre Rup worth visiting if I've already seen Angkor Wat?
-    a: >-
-      Yes — its brick-and-sandstone temple-mountain design and panoramic upper
-      terrace feel distinct from Angkor Wat's moat-and-gallery layout,
-      especially at sunset.
+    a: Yes, its brick-and-sandstone temple-mountain design and panoramic upper terrace feel distinct from Angkor Wat's moat-and-gallery layout, especially at sunset.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-25'

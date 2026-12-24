@@ -1,6 +1,6 @@
 ---
 title: "Piazza Caricamento: Genoa Travel Guide (4.2★)"
-description: "Piazza Caricamento is the open square on Genoa's old harbour front, where the Porto Antico meets the medieval centro storico, a short walk from San Giorgio metro station. 4.2★ (331 reviews) — what visitors say, hours, and tips."
+description: Piazza Caricamento is the open square on Genoa's old harbour front, where the Porto Antico meets the medieval centro storico, a short walk from San Giorgio metro station. 4.2★ (331 reviews). What visitors say, hours, and tips.
 country: "Italy"
 region: "Genoa"
 category: "hidden-gem"

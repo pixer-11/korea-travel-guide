@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: hac-sa-macao-museum
-srcHash: '28fa8fd530b4'
+srcHash: '18fdf08f2b67'
 title: 澳门博物馆：澳门半岛旅行指南（4.3★）
 description: 澳门博物馆位于澳门半岛的大炮台（Fortaleza do Monte）内，就在大三巴牌坊上方。4.3★（717条评价），本文汇总游客评价、开放时间与参观建议。
 quickAnswer: 澳门博物馆位于澳门半岛的大炮台（Fortaleza do Monte）内，就在大三巴牌坊上方。博物馆周二至周日上午10点至下午6点开放，周一闭馆。参观建议预留1.5至2小时，看完再到炮台上的炮位平台眺望风景。

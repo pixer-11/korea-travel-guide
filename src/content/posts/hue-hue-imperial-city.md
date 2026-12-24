@@ -52,30 +52,15 @@ quickAnswer: >-
   sight and a UNESCO World Heritage Site (part of the Complex of Hue Monuments).
 faq:
   - q: How much time should I budget for the Hue Imperial City?
-    a: >-
-      Plan on 2.5–4 hours for a thorough visit; enthusiasts of history and
-      architecture may want a full morning to also see the temples and
-      residences beyond the main throne hall.
+    a: Plan on 2.5–4 hours for a thorough visit; enthusiasts of history and architecture may want a full morning to also see the temples and residences beyond the main throne hall.
   - q: How do I get to the Imperial City from central Hue?
-    a: >-
-      It's on the north bank of the Perfume River, a 15–20 minute walk or
-      5-minute taxi/Grab ride from the hotel district south of the river,
-      crossing Trang Tien Bridge to reach Ngo Mon Gate.
+    a: It's on the north bank of the Perfume River, a 15–20 minute walk or 5-minute taxi/Grab ride from the hotel district south of the river, crossing Trang Tien Bridge to reach Ngo Mon Gate.
   - q: What's the best time of day or year to visit?
-    a: >-
-      Go early morning (around opening time) or after 3pm to avoid heat and tour
-      groups. October–January is cooler but can be rainy; May–August is hot with
-      little shade inside the walls.
+    a: Go early morning (around opening time) or after 3pm to avoid heat and tour groups. October–January is cooler but can be rainy; May–August is hot with little shade inside the walls.
   - q: Is the Imperial City worth combining with other sights?
-    a: >-
-      Yes — it pairs naturally with a Perfume River boat trip to the nearby
-      Nguyen royal tombs (Tu Duc, Khai Dinh, Minh Mang) and with a food stop
-      near Dong Ba Market for bun bo Hue.
+    a: Yes, it pairs naturally with a Perfume River boat trip to the nearby Nguyen royal tombs (Tu Duc, Khai Dinh, Minh Mang) and with a food stop near Dong Ba Market for bun bo Hue.
   - q: Do I need a guide inside the complex?
-    a: >-
-      English signage is limited, so hiring a guide or audio guide near the
-      ticket entrance helps make sense of the Nguyen Dynasty history, especially
-      in the Forbidden Purple City ruins.
+    a: English signage is limited, so hiring a guide or audio guide near the ticket entrance helps make sense of the Nguyen Dynasty history, especially in the Forbidden Purple City ruins.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-07'

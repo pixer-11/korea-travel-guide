@@ -1,6 +1,6 @@
 ---
 title: 'Cocomo Canggu: Bali Travel Guide'
-description: 'Cocomo Canggu in Bali, Indonesia — a new/trending spot: what it is, where it is, and how to visit.'
+description: Cocomo Canggu is a sharing-plates restaurant on Jl. Pantai Pererenan in Bali, unmistakable for the giant flamingo statue out front.
 country: Indonesia
 region: Bali
 category: trendy

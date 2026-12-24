@@ -1,9 +1,6 @@
 ---
 title: 'Pantheon: Rome Travel Guide (4.8★)'
-description: >-
-  The Pantheon in Rome sits on Piazza della Rotonda in the historic centre, open
-  daily 9am to 7pm, and it's free to walk in. 4.8★ (291,627 reviews) — what
-  visitors say, hours, and tips.
+description: The Pantheon in Rome sits on Piazza della Rotonda in the historic centre, open daily 9am to 7pm, and it's free to walk in. 4.8★ (291,627 reviews). What visitors say, hours, and tips.
 country: Italy
 region: Rome
 category: attraction

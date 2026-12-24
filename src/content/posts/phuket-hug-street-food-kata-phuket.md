@@ -65,30 +65,15 @@ quickAnswer: >-
   share a table or grab a stool.
 faq:
   - q: How do I get to Hug Street Food in Kata?
-    a: >-
-      It's on Thanon Kake Kwan in the Kata Beach area. Easiest options are a
-      Grab ride, taxi, or rental scooter, since Phuket has no rail transit; it's
-      about a 10-15 minute drive from Karon Beach and 40-60 minutes from Phuket
-      Old Town.
+    a: It's on Thanon Kake Kwan in the Kata Beach area. Easiest options are a Grab ride, taxi, or rental scooter, since Phuket has no rail transit; it's about a 10-15 minute drive from Karon Beach and 40-60 minutes from Phuket Old Town.
   - q: Is Hug Street Food expensive?
-    a: >-
-      As a street-food-style eatery, it's typically far cheaper than beachfront
-      restaurants nearby, though exact prices vary — confirm current menu prices
-      on arrival rather than relying on old reviews.
+    a: As a street-food-style eatery, it's typically far cheaper than beachfront restaurants nearby, though exact prices vary. Confirm current menu prices on arrival rather than relying on old reviews.
   - q: What's the best time to visit?
-    a: >-
-      Early evening (around 6-7:30pm) avoids the heat and the post-sunset dinner
-      rush. Shoulder season (April or October) tends to be quieter than the busy
-      November-March high season.
+    a: Early evening (around 6-7:30pm) avoids the heat and the post-sunset dinner rush. Shoulder season (April or October) tends to be quieter than the busy November-March high season.
   - q: How long should I plan to spend there?
-    a: >-
-      As a casual street-food spot, 30-60 minutes is typical — enough to order a
-      couple of shared dishes and eat before heading to Kata Beach for sunset.
+    a: As a casual street-food spot, 30-60 minutes is typical — enough to order a couple of shared dishes and eat before heading to Kata Beach for sunset.
   - q: What should I order?
-    a: >-
-      Classic Thai street-food dishes are the safest bet: pad thai, som tam
-      (green papaya salad), moo ping (grilled pork skewers), and pad kra pao
-      (basil chicken).
+    a: 'Classic Thai street-food dishes are the safest bet: pad thai, som tam (green papaya salad), moo ping (grilled pork skewers), and pad kra pao (basil chicken).'
 aiGenerated: true
 updatedDate: '2026-11-01'
 ---

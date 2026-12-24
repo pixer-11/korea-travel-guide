@@ -1,6 +1,6 @@
 ---
 title: "Mosque-Madrasa of Sultan Hassan: Cairo Travel Guide (4.7★)"
-description: "The Mosque-Madrasa of Sultan Hassan stands on Midan Salah al-Din in Cairo's El Khalifa district, directly below the Citadel and facing Al-Rifa'i Mosque. 4.7★ (11,261 reviews) — what visitors say, hours, and tips."
+description: The Mosque-Madrasa of Sultan Hassan stands on Midan Salah al-Din in Cairo's El Khalifa district, directly below the Citadel and facing Al-Rifa'i Mosque. 4.7★ (11,261 reviews). What visitors say, hours, and tips.
 country: "Egypt"
 region: "Cairo"
 category: "attraction"

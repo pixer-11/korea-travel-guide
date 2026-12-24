@@ -1,10 +1,6 @@
 ---
 title: 'Buddha Tooth Relic Temple: Chinatown Travel Guide (4.6★)'
-description: >-
-  The Buddha Tooth Relic Temple in Chinatown, Singapore is open daily from 7am
-  to 5pm, and the calmest time to visit is right at opening, between 7am and
-  10am, before tour groups arrive. 4.6★ (12,503 reviews) — what visitors say,
-  hours, and tips.
+description: The Buddha Tooth Relic Temple in Chinatown, Singapore is open daily from 7am to 5pm, and the calmest time to visit is right at opening, between 7am and 10am, before tour groups arrive. 4.6★ (12,503 reviews). What visitors say, hours, and tips.
 country: Singapore
 region: Chinatown
 category: attraction

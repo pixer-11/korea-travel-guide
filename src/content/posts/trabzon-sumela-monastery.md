@@ -1,9 +1,6 @@
 ---
 title: 'Sümela Monastery: Trabzon Travel Guide (4.2★)'
-description: >-
-  Sümela Monastery clings to a sheer cliff in Altındere Valley National Park,
-  about a 45-minute drive south of Trabzon. 4.2★ (24,206 reviews) — what
-  visitors say, hours, and tips.
+description: Sümela Monastery clings to a sheer cliff in Altındere Valley National Park, about a 45-minute drive south of Trabzon. 4.2★ (24,206 reviews). What visitors say, hours, and tips.
 country: Turkey
 region: Trabzon
 category: hidden-gem
@@ -61,29 +58,15 @@ quickAnswer: >-
   hours, plus time for the shuttle and the walk up.
 faq:
   - q: How do I get to Sümela Monastery from Trabzon?
-    a: >-
-      It's about 45km / 45 minutes by car or taxi from Trabzon city to Altındere
-      Valley National Park. Seasonal dolmuş minibuses run from Trabzon's otogar
-      to Maçka, with a connection toward the park, but a taxi or organized tour
-      is far more reliable.
+    a: It's about 45km / 45 minutes by car or taxi from Trabzon city to Altındere Valley National Park. Seasonal dolmuş minibuses run from Trabzon's otogar to Maçka, with a connection toward the park, but a taxi or organized tour is far more reliable.
   - q: What are the opening hours?
-    a: >-
-      Sümela is open daily from 8:00am to 6:30pm, with no variation across the
-      week. Confirm hours before visiting in winter, when weather can affect
-      access to the valley.
+    a: Sümela is open daily from 8:00am to 6:30pm, with no variation across the week. Confirm hours before visiting in winter, when weather can affect access to the valley.
   - q: When is it quietest?
-    a: >-
-      Weekdays stay calm throughout the day. On weekends, go between 8am and 9am
-      — crowds build fast after that and peak between 10am and 5pm.
+    a: Weekdays stay calm throughout the day. On weekends, go between 8am and 9am — crowds build fast after that and peak between 10am and 5pm.
   - q: How much time should I set aside?
-    a: >-
-      Plan for 1.5–2 hours inside the monastery itself, plus travel time, the
-      shuttle ride, and a climbing path — so realistically a half-day from
-      Trabzon.
+    a: Plan for 1.5–2 hours inside the monastery itself, plus travel time, the shuttle ride, and a climbing path, so realistically a half-day from Trabzon.
   - q: Is there an entrance fee?
-    a: >-
-      Yes, there's a separate ticket for the national park and for the monastery
-      itself. Prices change periodically, so check current rates before you go.
+    a: Yes, there's a separate ticket for the national park and for the monastery itself. Prices change periodically, so check current rates before you go.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-22'

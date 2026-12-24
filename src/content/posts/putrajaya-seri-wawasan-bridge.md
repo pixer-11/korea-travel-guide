@@ -1,10 +1,6 @@
 ---
 title: 'Seri Wawasan Bridge: Putrajaya Travel Guide (4.5★)'
-description: >-
-  Seri Wawasan Bridge is a striking single-pylon, asymmetrical span over
-  Putrajaya Lake in Presint 8, best seen at dusk when its lights shift color and
-  the pylon's cables catch the last sun. 4.5★ (2,973 reviews) — what visitors
-  say, hours, and tips.
+description: Seri Wawasan Bridge is a striking single-pylon, asymmetrical span over Putrajaya Lake in Presint 8, best seen at dusk when its lights shift color and the pylon's cables catch the last sun. 4.5★ (2,973 reviews). What visitors say, hours, and tips.
 country: Malaysia
 region: Putrajaya
 category: attraction
@@ -62,12 +58,7 @@ place:
 tags:
   - putrajaya
   - top attraction
-quickAnswer: >-
-  Seri Wawasan Bridge is a striking single-pylon, asymmetrical span over
-  Putrajaya Lake in Presint 8, best seen at dusk when its lights shift color and
-  the pylon's cables catch the last sun. It's open 24 hours, free to visit, and
-  calmest on weekdays between 7am and 8am — avoid weekend evenings from 5pm to
-  11pm when crowds peak.
+quickAnswer: Seri Wawasan Bridge is a striking single-pylon, asymmetrical span over Putrajaya Lake in Presint 8, best seen at dusk when its lights shift color and the pylon's cables catch the last sun. It's open 24 hours, free to visit, and calmest on weekdays between 7am and 8am. Avoid weekend evenings from 5pm to 11pm when crowds peak.
 faq:
   - q: How do I get to Seri Wawasan Bridge without a car?
     a: >-

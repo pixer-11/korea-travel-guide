@@ -1,10 +1,6 @@
 ---
 title: 'Mae Fah Luang Garden: Chiang Rai Travel Guide (4.7★)'
-description: >-
-  Mae Fah Luang Garden in Chiang Rai's Doi Tung area is a terraced hillside
-  botanical garden best visited in the cool season (November to February) when
-  the flowerbeds are at peak bloom. 4.7★ (1,057 reviews) — what visitors say,
-  hours, and tips.
+description: Mae Fah Luang Garden in Chiang Rai's Doi Tung area is a terraced hillside botanical garden best visited in the cool season (November to February) when the flowerbeds are at peak bloom. 4.7★ (1,057 reviews). What visitors say, hours, and tips.
 country: Thailand
 region: Chiang Rai
 category: attraction

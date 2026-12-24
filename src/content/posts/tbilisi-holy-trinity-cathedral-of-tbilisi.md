@@ -1,6 +1,6 @@
 ---
 title: "Holy Trinity Cathedral of Tbilisi: Travel Guide (4.8★)"
-description: "Holy Trinity Cathedral of Tbilisi, known locally as Sameba, stands on Elia Hill in the Avlabari district, about a 10-minute uphill walk from Avlabari metro station (Line 1). 4.8★ (17,022 reviews) — what visitors say, hours, and tips."
+description: Holy Trinity Cathedral of Tbilisi, known locally as Sameba, stands on Elia Hill in the Avlabari district, about a 10-minute uphill walk from Avlabari metro station (Line 1). 4.8★ (17,022 reviews). What visitors say, hours, and tips.
 country: "Georgia"
 region: "Tbilisi"
 category: "attraction"

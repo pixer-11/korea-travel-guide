@@ -1,10 +1,6 @@
 ---
 title: 'Skylon Tower: Niagara Falls Travel Guide (4.4★)'
-description: >-
-  Skylon Tower, at 5200 Robinson St in Niagara Falls, Ontario, is the
-  observation tower above the Fallsview district, with an indoor-outdoor deck
-  that looks straight down the gorge at the Horseshoe and American Falls. 4.4★
-  (14,766 reviews) — what visitors say, hours, and tips.
+description: Skylon Tower, at 5200 Robinson St in Niagara Falls, Ontario, is the observation tower above the Fallsview district, with an indoor-outdoor deck that looks straight down the gorge at the Horseshoe and American Falls. 4.4★ (14,766 reviews). What visitors say, hours, and tips.
 country: Canada
 region: Niagara Falls
 category: attraction

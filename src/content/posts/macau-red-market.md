@@ -1,6 +1,6 @@
 ---
 title: "Red Market: Macau Travel Guide (4.0★)"
-description: "Red Market (紅街市) is a working 1936 Art Deco wet market at 125 Avenida do Almirante Lacerda in northern Macau peninsula, a short walk from the Three Lamps district. 4.0★ (449 reviews) — what visitors say, hours, and tips."
+description: Red Market (紅街市) is a working 1936 Art Deco wet market at 125 Avenida do Almirante Lacerda in northern Macau peninsula, a short walk from the Three Lamps district. 4.0★ (449 reviews). What visitors say, hours, and tips.
 country: "Macau"
 region: "Macau"
 category: "hidden-gem"

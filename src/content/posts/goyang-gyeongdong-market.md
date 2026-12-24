@@ -1,9 +1,6 @@
 ---
 title: 'Gyeongdong Market: Seoul Travel Guide (4.1★)'
-description: >-
-  Gyeongdong Market is a sprawling covered herb-and-produce market in Dongdaemun
-  District, Seoul — Korea's largest traditional herbal medicine market. 4.1★
-  (11,106 reviews) — what visitors say, hours, and tips.
+description: Gyeongdong Market is a sprawling covered herb-and-produce market in Dongdaemun District, Seoul — Korea's largest traditional herbal medicine market. 4.1★ (11,106 reviews). What visitors say, hours, and tips.
 country: South Korea
 region: Seoul
 category: hidden-gem
@@ -69,25 +66,15 @@ quickAnswer: >-
   sample roasted grains and ginseng, and grab a bowl of noodles.
 faq:
   - q: Is Gyeongdong Market actually in Goyang?
-    a: >-
-      No — its address is in Dongdaemun District, Seoul. If you're based in
-      Goyang or Ilsan, budget 40–60 minutes for the subway ride in.
+    a: No, its address is in Dongdaemun District, Seoul. If you're based in Goyang or Ilsan, budget 40–60 minutes for the subway ride in.
   - q: How do I get to Gyeongdong Market by subway?
-    a: >-
-      Take Seoul Subway Line 1 to Jegi-dong Station; exits lead close to the
-      market's covered lanes.
+    a: Take Seoul Subway Line 1 to Jegi-dong Station; exits lead close to the market's covered lanes.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekend mornings between 9am and 10am, right at opening, are calmest.
-      Weekdays stay fairly even throughout the day, 9am to 6pm.
+    a: Weekend mornings between 9am and 10am, right at opening, are calmest. Weekdays stay fairly even throughout the day, 9am to 6pm.
   - q: What's the best time to avoid crowds?
-    a: >-
-      Skip Saturday and Sunday between 11am and 5pm — that's the busiest window,
-      when local shoppers and visitors fill the aisles.
+    a: Skip Saturday and Sunday between 11am and 5pm. That's the busiest window, when local shoppers and visitors fill the aisles.
   - q: How long should I spend at the market?
-    a: >-
-      One to two hours is enough to wander the herb and produce sections, browse
-      the food alley, and grab a snack or noodle bowl.
+    a: One to two hours is enough to wander the herb and produce sections, browse the food alley, and grab a snack or noodle bowl.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-04'

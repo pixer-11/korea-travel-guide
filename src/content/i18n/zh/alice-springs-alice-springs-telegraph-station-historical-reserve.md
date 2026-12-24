@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: alice-springs-alice-springs-telegraph-station-historical-reserve
-srcHash: '45658f243e03'
+srcHash: '754968df9a3f'
 title: 爱丽斯泉电报站历史保护区旅行指南
 description: 爱丽斯泉电报站历史保护区（Alice Springs Telegraph Station Historical Reserve）位于北领地斯图尔特（Stuart），距爱丽斯泉镇中心以北约 4 km。评分 4.5★（1,640 条评价），本文汇总游客评价、开放时间与实用贴士。
 quickAnswer: 爱丽斯泉电报站历史保护区（Alice Springs Telegraph Station Historical Reserve）位于北领地斯图尔特（Stuart），在爱丽斯泉镇中心以北约 4 km处。园内保存着1872年陆路电报线中继站经修复的石头建筑，还有小镇得名的那处水潭、一座通讯设备博物馆和一家咖啡馆。最好在4月至9月天气凉爽时前往，尽量一早出发，留出两到三小时游览。

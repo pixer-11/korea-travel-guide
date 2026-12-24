@@ -1,9 +1,6 @@
 ---
 title: 'Bukit Timah Nature Reserve: Travel Guide (4.6★)'
-description: >-
-  Bukit Timah Nature Reserve is Singapore's tallest hill (163m) and a slice of
-  primary rainforest reachable in about 20 minutes from the city. 4.6★ (8,467
-  reviews) — what visitors say, hours, and tips.
+description: Bukit Timah Nature Reserve is Singapore's tallest hill (163m) and a slice of primary rainforest reachable in about 20 minutes from the city. 4.6★ (8,467 reviews). What visitors say, hours, and tips.
 country: Singapore
 region: Bukit Timah
 category: attraction
@@ -55,12 +52,7 @@ place:
 tags:
   - bukit timah
   - top attraction
-quickAnswer: >-
-  Bukit Timah Nature Reserve is Singapore's tallest hill (163m) and a slice of
-  primary rainforest reachable in about 20 minutes from the city. Go on a
-  weekday afternoon between 2pm and 7pm to dodge crowds — weekend mornings from
-  7am to 1pm get packed. Budget 1.5–3 hours depending on whether you tackle the
-  summit trail or the gentler Hindhede Quarry loop.
+quickAnswer: Bukit Timah Nature Reserve is Singapore's tallest hill (163m) and a slice of primary rainforest reachable in about 20 minutes from the city. Go on a weekday afternoon between 2pm and 7pm to dodge crowds. Weekend mornings from 7am to 1pm get packed. Budget 1.5–3 hours depending on whether you tackle the summit trail or the gentler Hindhede Quarry loop.
 faq:
   - q: How do I get to Bukit Timah Nature Reserve without a car?
     a: >-

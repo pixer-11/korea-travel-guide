@@ -1,6 +1,6 @@
 ---
 title: 'Nila: Bengaluru Travel Guide'
-description: 'Nila in Bengaluru, India — a new/trending spot: what it is, where it is, and how to visit.'
+description: Nila is the Naga-food tasting counter that opened in 2026 inside a renovated bungalow in Cambridge Layout, Bengaluru, and it's already running a long reservation waitlist.
 country: India
 region: Bengaluru
 category: trendy

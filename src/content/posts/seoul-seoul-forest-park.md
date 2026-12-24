@@ -1,10 +1,6 @@
 ---
 title: 'Seoul Forest Park: Travel Guide (4.6★)'
-description: >-
-  Seoul Forest Park (Seoul Forest, in Seongdong-gu) is a free, 24-hour public
-  park along the Han River area, best known for its deer enclosure, butterfly
-  park, rose garden, and riverside bike paths. 4.6★ (11,106 reviews) — what
-  visitors say, hours, and tips.
+description: Seoul Forest Park (Seoul Forest, in Seongdong-gu) is a free, 24-hour public park along the Han River area, best known for its deer enclosure, butterfly park, rose garden, and riverside bike paths. 4.6★ (11,106 reviews). What visitors say, hours, and tips.
 country: South Korea
 region: Seoul
 category: attraction

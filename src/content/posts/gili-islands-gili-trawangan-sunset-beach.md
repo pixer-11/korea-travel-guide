@@ -1,9 +1,6 @@
 ---
 title: 'Gili Trawangan Sunset Beach: Gili Islands Travel Guide'
-description: >-
-  Gili Trawangan Sunset Beach sits on the west coast of Gili Trawangan, the
-  largest of Indonesia's Gili Islands, and it's open around the clock with no
-  gate or ticket. 4.7★ (619 reviews) — what visitors say, hours, and tips.
+description: Gili Trawangan Sunset Beach sits on the west coast of Gili Trawangan, the largest of Indonesia's Gili Islands, and it's open around the clock with no gate or ticket. 4.7★ (619 reviews). What visitors say, hours, and tips.
 country: Indonesia
 region: Gili Islands
 category: attraction

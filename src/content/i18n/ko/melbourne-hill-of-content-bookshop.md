@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: melbourne-hill-of-content-bookshop
-srcHash: '2920ec42429f'
+srcHash: 'b2f0a0c8c4c8'
 title: '힐 오브 콘텐트 서점(Hill of Content Bookshop): 멜버른 여행 가이드 (4.8★)'
 description: 힐 오브 콘텐트 서점은 멜버른 CBD 동쪽 끝의 한적한 언덕 위, Shop 1/32 Bourke St에 자리한 전통 종합 서점입니다. 의회역(Parliament Station)과 프린세스 극장(Princess Theatre)에서 걸어서 금방이며, 평점 4.8★(리뷰 415개)를 받았습니다. 방문객 후기와 영업시간, 방문 팁을 정리했습니다.
 quickAnswer: 힐 오브 콘텐트 서점(Hill of Content Bookshop)은 멜버른 CBD 동쪽 끝 언덕 위의 한적한 구역, Shop 1/32 Bourke St에 있는 전통 종합 서점입니다. 의회역(Parliament Station)과 프린세스 극장(Princess Theatre)에서 걸어서 금방 닿습니다. 책을 잘 아는 서점 직원들과 모든 장르를 갖춘 서가가 이곳을 찾을 이유입니다. 현재 목요일부터 토요일까지는 저녁 8시까지 문을 열기 때문에 공연을 보거나 저녁을 먹기 전에 들러 책을 둘러볼 수 있습니다.

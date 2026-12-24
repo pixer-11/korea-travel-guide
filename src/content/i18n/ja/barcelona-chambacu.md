@@ -1,9 +1,9 @@
 ---
 lang: ja
 slug: barcelona-chambacu
-srcHash: '40a049f60f70'
+srcHash: '7c6f8e113ddf'
 title: チャンバクー(Chambacú):バルセロナでの食事はここで
-description: スペイン・バルセロナで話題の新店チャンバクー(Chambacú)について、どんな店なのか、どこにあるのか、どう訪れればいいのかをご紹介します。
+description: チャンバクー(Chambacú)は、バルセロナのエイシャンプレ(Eixample)地区、ムンタネー街(Carrer de Muntaner)にあるコロンビア料理をルーツとするラテンアメリカ料理店で、シェフのサンティアゴ・サンチェス・アランゴ(Santiago Sánchez Arango)が手がけています。
 quickAnswer: チャンバクー(Chambacú)は、バルセロナのエイシャンプレ(Eixample)地区、ムンタネー街(Carrer de Muntaner)にあるコロンビア料理をルーツとするラテンアメリカ料理店で、シェフのサンティアゴ・サンチェス・アランゴ(Santiago Sánchez Arango)が手がけています。店内は中庭、カクテルカウンター、そして独立したテイスティングメニュー専用の部屋に分かれており、コロンビア、ペルー、メキシコ、ベネズエラの料理を織り込んだメニューを提供しています。オープンしたばかりですでに話題を集めているため、営業時間は最新情報を確認し、事前予約をしておきましょう。
 faq:
   - q: チャンバクー(Chambacú)は正確にはどこにありますか?

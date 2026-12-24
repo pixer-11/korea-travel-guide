@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: aswan-dock-sabena
-srcHash: '6ece0d4fd25d'
+srcHash: '781bc27a861b'
 title: 萨贝纳码头（Dock Sabena）：阿斯旺旅行指南（4.4★）
 description: 萨贝纳码头是阿斯旺市中心以南、尼罗河东岸南阿布里什（Abu al-Rish Qibli）的一座小型游船码头，谷歌显示全天24小时开放。4.4★（159条评价），游客评价、开放时间与实用建议一览。
 quickAnswer: 萨贝纳码头（Dock Sabena）位于尼罗河东岸的南阿布里什（Abu al-Rish Qibli），在阿斯旺市中心以南不远处，是一座小型游船码头。谷歌显示这里全天24小时开放。无论工作日还是周末，早上7点到10点人都最少；周末晚上9点到11点通常最拥挤，最好避开。

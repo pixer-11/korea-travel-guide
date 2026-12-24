@@ -1,8 +1,6 @@
 ---
 title: 'Marktplatz: Rothenburg ob der Tauber Travel Guide (4.8★)'
-description: >-
-  Marktplatz in Rothenburg ob der Tauber is the sloping main square of the
-  walled old town. 4.8★ (2,352 reviews) — what visitors say, hours, and tips.
+description: Marktplatz in Rothenburg ob der Tauber is the sloping main square of the walled old town. 4.8★ (2,352 reviews). What visitors say, hours, and tips.
 country: Germany
 region: Rothenburg ob der Tauber
 category: hidden-gem

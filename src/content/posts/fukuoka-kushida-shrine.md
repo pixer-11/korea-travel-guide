@@ -1,9 +1,6 @@
 ---
 title: 'Kushida Shrine: Fukuoka Travel Guide (4.3★)'
-description: >-
-  Kushida Shrine sits in Fukuoka's Hakata Ward, tucked into the old merchant
-  district a short walk from Canal City. 4.3★ (14,352 reviews) — what visitors
-  say, hours, and tips.
+description: Kushida Shrine sits in Fukuoka's Hakata Ward, tucked into the old merchant district a short walk from Canal City. 4.3★ (14,352 reviews). What visitors say, hours, and tips.
 country: Japan
 region: Fukuoka
 category: attraction
@@ -59,35 +56,18 @@ place:
 tags:
   - fukuoka
   - historic site
-quickAnswer: >-
-  Kushida Shrine sits in Fukuoka's Hakata Ward, tucked into the old merchant
-  district a short walk from Canal City. It's open daily 9am–5pm, and the
-  quietest window to visit is 9–10am on both weekdays and weekends — weekend
-  afternoons between 11am and 4pm get busy. Budget 20–30 minutes, longer if the
-  towering Yamakasa float is on display.
+quickAnswer: Kushida Shrine sits in Fukuoka's Hakata Ward, tucked into the old merchant district a short walk from Canal City. It's open daily 9am–5pm, and the quietest window to visit is 9–10am on both weekdays and weekends. Weekend afternoons between 11am and 4pm get busy. Budget 20–30 minutes, longer if the towering Yamakasa float is on display.
 faq:
   - q: How do I get to Kushida Shrine from Hakata Station?
-    a: >-
-      It's about a 15-minute walk, or one stop on the Fukuoka City Subway Kūkō
-      Line to Nakasu-Kawabata Station, then a 5-minute walk from Exit 5.
+    a: It's about a 15-minute walk, or one stop on the Fukuoka City Subway Kūkō Line to Nakasu-Kawabata Station, then a 5-minute walk from Exit 5.
   - q: What is the quietest time to visit Kushida Shrine?
-    a: >-
-      Between 9am and 10am, on both weekdays and weekends, is the calmest
-      window. Weekend afternoons from 11am to 4pm are the busiest, so avoid that
-      period if you can.
+    a: Between 9am and 10am, on both weekdays and weekends, is the calmest window. Weekend afternoons from 11am to 4pm are the busiest, so avoid that period if you can.
   - q: Is there an entrance fee?
-    a: >-
-      The shrine grounds are free to enter. You'll pay a small amount only if
-      you buy an omikuji fortune slip or an omamori charm, and cash is the
-      easiest way to pay.
+    a: The shrine grounds are free to enter. You'll pay a small amount only if you buy an omikuji fortune slip or an omamori charm, and cash is the easiest way to pay.
   - q: How long should I plan to spend there?
-    a: >-
-      Most visits take 20 to 30 minutes, a bit longer if you linger at the
-      Yamakasa float display or explore the side shrines.
+    a: Most visits take 20 to 30 minutes, a bit longer if you linger at the Yamakasa float display or explore the side shrines.
   - q: Is Kushida Shrine worth visiting outside festival season?
-    a: >-
-      Yes — a full-size decorated Yamakasa float is usually on permanent display
-      near the entrance, so you get a sense of the festival even outside July.
+    a: Yes, a full-size decorated Yamakasa float is usually on permanent display near the entrance, so you get a sense of the festival even outside July.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-03'

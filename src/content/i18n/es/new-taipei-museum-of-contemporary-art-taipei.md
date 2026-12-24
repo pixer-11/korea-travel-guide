@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: new-taipei-museum-of-contemporary-art-taipei
-srcHash: 'd1f2ae6d5088'
+srcHash: '80be05a6c111'
 title: 'Museo de Arte Contemporáneo (MOCA): Guía de Viaje de Taipéi'
 description: 'El Museo de Arte Contemporáneo de Taipéi (MOCA Taipéi) se encuentra en el distrito de Datong, en el número 39 de Chang''an W Rd, dentro de un antiguo edificio escolar de ladrillo rojo que data de principios del siglo XX, a pocos minutos a pie de la estación de metro Zhongshan. 4.4★ (7473 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Museo de Arte Contemporáneo de Taipéi (MOCA Taipéi) se encuentra en el distrito de Datong, en el número 39 de Chang'an W Rd, dentro de un antiguo edificio escolar de ladrillo rojo que data de principios del siglo XX, a pocos minutos a pie de la estación de metro Zhongshan. Cierra los lunes y abre de 10:00 a 18:00 el resto de la semana, con mayor afluencia los fines de semana entre las 11:00 y las 18:00. Reserve entre 90 minutos y dos horas, y vaya un día laborable por la mañana si quiere tener las salas para usted solo.

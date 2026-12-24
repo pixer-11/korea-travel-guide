@@ -59,40 +59,18 @@ place:
 tags:
   - naples
   - Pompeii Ruins
-quickAnswer: >-
-  The Archaeological Park of Pompeii is a full ancient Roman city buried by
-  Mount Vesuvius in 79 AD, located in the town of Pompei about 30 minutes by
-  train from Naples. Plan on 3-4 hours minimum (a full day if you're a history
-  buff), enter through Porta Marina, and go early morning to beat both crowds
-  and summer heat. Wear real walking shoes — the original Roman paving stones
-  are uneven and there's little shade.
+quickAnswer: The Archaeological Park of Pompeii is a full ancient Roman city buried by Mount Vesuvius in 79 AD, located in the town of Pompei about 30 minutes by train from Naples. Plan on 3-4 hours minimum (a full day if you're a history buff), enter through Porta Marina, and go early morning to beat both crowds and summer heat. Wear real walking shoes. The original Roman paving stones are uneven and there's little shade.
 faq:
   - q: How do I get to Pompeii from Naples?
-    a: >-
-      Take the Circumvesuviana train from Napoli Centrale toward Sorrento and
-      get off at 'Pompei Scavi – Villa dei Misteri,' about 30-40 minutes away
-      and right at the site entrance. Avoid the separate 'Pompei' stop on the
-      regional Naples–Salerno line, which is farther from the ruins.
+    a: Take the Circumvesuviana train from Napoli Centrale toward Sorrento and get off at 'Pompei Scavi – Villa dei Misteri,' about 30-40 minutes away and right at the site entrance. Avoid the separate 'Pompei' stop on the regional Naples–Salerno line, which is farther from the ruins.
   - q: How much time should I plan for a visit?
-    a: >-
-      Budget a minimum of 3-4 hours to see the highlights (Forum, Casa dei
-      Vettii, Amphitheatre, plaster casts). History enthusiasts often spend a
-      full day, especially if combining it with nearby Herculaneum.
+    a: Budget a minimum of 3-4 hours to see the highlights (Forum, Casa dei Vettii, Amphitheatre, plaster casts). History enthusiasts often spend a full day, especially if combining it with nearby Herculaneum.
   - q: What's the best time of day and year to visit?
-    a: >-
-      Go right at opening time to avoid crowds and heat. Spring and early autumn
-      offer the mildest weather; the site has very little shade, so midsummer
-      afternoons can be exhausting.
+    a: Go right at opening time to avoid crowds and heat. Spring and early autumn offer the mildest weather; the site has very little shade, so midsummer afternoons can be exhausting.
   - q: Do I need to book tickets in advance?
-    a: >-
-      It's recommended, especially in high season — lines at the entrances can
-      be long. Combined tickets covering Pompeii, Herculaneum, and other
-      Vesuvian sites are often available.
+    a: It's recommended, especially in high season. Lines at the entrances can be long. Combined tickets covering Pompeii, Herculaneum, and other Vesuvian sites are often available.
   - q: Can I visit Pompeii and Herculaneum in one day?
-    a: >-
-      Yes, both are on the Circumvesuviana line, but they're each large sites —
-      pairing them in one day means moving briskly and possibly skipping some
-      minor buildings at each.
+    a: Yes, both are on the Circumvesuviana line, but they're each large sites. Pairing them in one day means moving briskly and possibly skipping some minor buildings at each.
 aiGenerated: true
 updatedDate: '2026-12-20'
 ---

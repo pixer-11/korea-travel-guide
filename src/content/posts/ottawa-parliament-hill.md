@@ -1,9 +1,6 @@
 ---
 title: 'Parliament Hill: Ottawa Travel Guide (4.7★)'
-description: >-
-  Parliament Hill sits on Wellington Street in downtown Ottawa, on a limestone
-  bluff above the Ottawa River, a short walk from Parliament station on O-Train
-  Line 1. 4.7★ (40,402 reviews) — what visitors say, hours, and tips.
+description: Parliament Hill sits on Wellington Street in downtown Ottawa, on a limestone bluff above the Ottawa River, a short walk from Parliament station on O-Train Line 1. 4.7★ (40,402 reviews). What visitors say, hours, and tips.
 country: Canada
 region: Ottawa
 category: attraction

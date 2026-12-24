@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: madrid-el-campero
-srcHash: '70ff5199be88'
+srcHash: 'c247699f174e'
 title: 'El Campero: dónde comer en Madrid'
-description: 'El Campero en Madrid, España: un local nuevo y muy comentado. Qué es, dónde está y cómo visitarlo.'
+description: El Campero, la sede madrileña del especialista en atún de Barbate, se ha instalado en un palacio del siglo XIX del barrio de Salamanca.
 quickAnswer: El Campero, la sede madrileña del especialista en atún de Barbate, se ha instalado en un palacio del siglo XIX del barrio de Salamanca. Aquí, el chef Julio Vázquez trabaja casi la totalidad del atún rojo, desde cortes fríos al estilo sashimi hasta lomo a la plancha y preparaciones cocinadas a fuego lento. Conviene reservar con antelación, ya que se trata de una de las aperturas más comentadas de la ciudad y las mesas escasean; antes de ir, confirme siempre el horario vigente y la política de reservas.
 faq:
   - q: ¿Dónde está exactamente El Campero en Madrid?

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: gudauri-gudauri-ski-resort
-srcHash: '6e0957647030'
+srcHash: 'ac4378230734'
 title: 'Estación de esquí de Gudauri: guía de viaje (4.6★)'
 description: A unos 120 km al norte de Tiflis, junto a la Carretera Militar Georgiana, se encuentra la estación de esquí de Gudauri. Con una valoración de 4.6★ (4,657 reseñas), le contamos qué opinan los visitantes, cuáles son los horarios y qué conviene saber.
 quickAnswer: A unos 120 km al norte de Tiflis, junto a la Carretera Militar Georgiana, se encuentra la estación de esquí de Gudauri. Ofrece más de 70km de pistas y algunos de los terrenos fuera de pista más abiertos del Cáucaso. Esta semana los remontes funcionan a diario de 9am–5pm. Como el horario varía a lo largo de la temporada, consulte la web oficial antes de subir en coche.

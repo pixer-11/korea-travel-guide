@@ -1,9 +1,6 @@
 ---
 title: 'Museum Ludwig: Cologne Travel Guide (4.5★)'
-description: >-
-  Museum Ludwig sits on Heinrich-Böll-Platz in central Cologne, a two-minute
-  walk from Cologne Cathedral and Köln Hauptbahnhof. 4.5★ (9,626 reviews) — what
-  visitors say, hours, and tips.
+description: Museum Ludwig sits on Heinrich-Böll-Platz in central Cologne, a two-minute walk from Cologne Cathedral and Köln Hauptbahnhof. 4.5★ (9,626 reviews). What visitors say, hours, and tips.
 country: Germany
 region: Cologne
 category: attraction

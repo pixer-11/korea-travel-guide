@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: cotai-teamlab-supernature-macao
-srcHash: '2f657747333c'
+srcHash: 'c67d5b064b8c'
 title: 澳门teamLab超自然空间：路氹旅行指南（4.5★）
 description: 澳门teamLab超自然空间（teamLab SuperNature Macao）位于路氹澳门威尼斯人3楼，评分4.5★（694条评价）。本文汇总游客评价、开放时间和实用贴士。
 quickAnswer: 澳门teamLab超自然空间（teamLab SuperNature Macao）位于路氹澳门威尼斯人（The Venetian Macao）3楼。这是一座光线幽暗的数字艺术馆，可以一路走一路看，投影画面会随着人在展厅里的走动而变化。目前开放时间为上午11:00–下午6:15，逢周三闭馆。馆内一般要逛一到两个小时，出发前最好先在官网预约入场时段。

@@ -1,9 +1,6 @@
 ---
 title: 'Kuirau Park: Rotorua Travel Guide (4.5★)'
-description: >-
-  Kuirau Park is a free public geothermal park on the western edge of central
-  Rotorua, a short walk from Fenton Street and the i-SITE. 4.5★ (3,700 reviews)
-  — what visitors say, hours, and tips.
+description: Kuirau Park is a free public geothermal park on the western edge of central Rotorua, a short walk from Fenton Street and the i-SITE. 4.5★ (3,700 reviews). What visitors say, hours, and tips.
 country: New Zealand
 region: Rotorua
 category: attraction

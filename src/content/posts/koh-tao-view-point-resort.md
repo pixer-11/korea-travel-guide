@@ -1,10 +1,6 @@
 ---
 title: 'View Point Resort: Koh Tao Travel Guide (4.6★)'
-description: >-
-  View Point Resort sits on Koh Tao's coastline in the Chalok Baan Kao area of
-  this small Gulf of Thailand island, and it's still under-the-radar compared to
-  the dive-shop strips further north. 4.6★ (816 reviews) — what visitors say,
-  hours, and tips.
+description: View Point Resort sits on Koh Tao's coastline in the Chalok Baan Kao area of this small Gulf of Thailand island, and it's still under-the-radar compared to the dive-shop strips further north. 4.6★ (816 reviews). What visitors say, hours, and tips.
 country: Thailand
 region: Koh Tao
 category: attraction

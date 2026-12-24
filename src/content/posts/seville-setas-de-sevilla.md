@@ -1,6 +1,6 @@
 ---
 title: "Setas de Sevilla: Seville Travel Guide (4.4★)"
-description: "Setas de Sevilla is the huge wooden parasol over Plaza de la Encarnación in Seville's Casco Antiguo. 4.4★ (114,094 reviews) — what visitors say, hours, and tips."
+description: Setas de Sevilla is the huge wooden parasol over Plaza de la Encarnación in Seville's Casco Antiguo. 4.4★ (114,094 reviews). What visitors say, hours, and tips.
 country: "Spain"
 region: "Seville"
 category: "attraction"

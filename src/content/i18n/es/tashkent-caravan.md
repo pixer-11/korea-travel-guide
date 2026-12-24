@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: tashkent-caravan
-srcHash: '0c35e6e50f90'
+srcHash: 'f5685100775c'
 title: 'Caravan: dónde comer en Tashkent'
-description: 'Caravan, en Tashkent (Uzbekistán), es un local en auge: qué es, dónde queda y cómo planear la visita.'
+description: Caravan es un restaurante uzbeko de varias plantas en Tashkent, célebre por servir dos estilos distintos de plov en amplios comedores de madera de estilo oriental y en terrazas de verano.
 quickAnswer: 'Caravan es un restaurante uzbeko de varias plantas en Tashkent, célebre por servir dos estilos distintos de plov en amplios comedores de madera de estilo oriental y en terrazas de verano. Atrae tanto a locales acomodados como a celebridades de paso y turistas en busca del plov más reputado de la ciudad, así que conviene reservar con antelación y confirmar el horario antes de ir. Hay que llegar con hambre y con tiempo de sobra: esto es una comida sentada y con calma, no una parada rápida para almorzar.'
 faq: []
 ---

@@ -1,6 +1,6 @@
 ---
 title: 'Bobby''s Burgers: Kuala Lumpur Travel Guide'
-description: 'Bobby''s Burgers in Kuala Lumpur, Malaysia — a new/trending spot: what it is, where it is, and how to visit.'
+description: Bobby's Burgers sits inside The Exchange TRX mall in Kuala Lumpur, the debut Malaysian outpost from Indonesian social-media personality Bobby Saputra.
 country: Malaysia
 region: Kuala Lumpur
 category: trendy

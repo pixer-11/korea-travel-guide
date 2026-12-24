@@ -46,42 +46,18 @@ place:
 tags:
   - chiang mai
   - street food
-quickAnswer: >-
-  Head to Best Khao Soi Chang Mai in the Phra Singh area (address: 1, Tambon
-  Phra Sing, Amphoe Mueang Chiang Mai, 50200) for a classic bowl of khao soi —
-  the northern Thai curry-noodle dish topped with crispy egg noodles. It holds a
-  strong 4.6 rating from 252 reviews, so expect a modest, no-frills shop focused
-  on getting the bowl right rather than a fancy setting. Go in the evening —
-  it's open 4–10pm on weekdays, 3–10pm on Saturdays, and closed Sundays — order
-  the chicken or beef version, and budget 30–45 minutes for a full sit-down bowl
-  plus sides.
+quickAnswer: 'Head to Best Khao Soi Chang Mai in the Phra Singh area (address: 1, Tambon Phra Sing, Amphoe Mueang Chiang Mai, 50200) for a classic bowl of khao soi — the northern Thai curry-noodle dish topped with crispy egg noodles. It holds a strong 4.6 rating from 252 reviews, so expect a modest, no-frills shop focused on getting the bowl right rather than a fancy setting. Go in the evening (it''s open 4–10pm on weekdays, 3–10pm on Saturdays, and closed Sundays) order the chicken or beef version, and budget 30–45 minutes for a full sit-down bowl plus sides.'
 faq:
   - q: How do I get to Best Khao Soi Chang Mai without a car?
-    a: >-
-      Use Grab (Southeast Asia's ride-hailing app) or a red songthaew shared
-      truck. It's in the Phra Singh area of the old city, so if you're staying
-      within the moat walls, it's often walkable in 10-20 minutes.
+    a: Use Grab (Southeast Asia's ride-hailing app) or a red songthaew shared truck. It's in the Phra Singh area of the old city, so if you're staying within the moat walls, it's often walkable in 10-20 minutes.
   - q: What should I order on my first visit?
-    a: >-
-      Khao soi gai (chicken) is the classic starting point — tender chicken in
-      coconut curry broth with soft egg noodles underneath and crispy fried
-      noodles on top. Add lime, pickled mustard greens, and chili oil to taste.
+    a: Khao soi gai (chicken) is the classic starting point — tender chicken in coconut curry broth with soft egg noodles underneath and crispy fried noodles on top. Add lime, pickled mustard greens, and chili oil to taste.
   - q: How much does a bowl cost?
-    a: >-
-      Prices at Chiang Mai khao soi specialists typically run in the modest
-      street-food-to-casual-restaurant range; exact current prices aren't listed
-      here, so check on arrival or via a delivery app like Grab or LINE MAN.
+    a: Prices at Chiang Mai khao soi specialists typically run in the modest street-food-to-casual-restaurant range; exact current prices aren't listed here, so check on arrival or via a delivery app like Grab or LINE MAN.
   - q: How long should I plan to spend here?
-    a: >-
-      Budget 30-45 minutes for a relaxed sit-down meal, including a possible
-      short wait soon after opening — the shop opens at 4pm on weekdays and 3pm
-      on Saturdays, which is when it tends to be busiest. Note that it's closed
-      on Sundays.
+    a: Budget 30-45 minutes for a relaxed sit-down meal, including a possible short wait soon after opening. The shop opens at 4pm on weekdays and 3pm on Saturdays, which is when it tends to be busiest. Note that it's closed on Sundays.
   - q: What else is nearby worth visiting?
-    a: >-
-      Wat Phra Singh, one of Chiang Mai's most revered temples, is in the same
-      Phra Singh neighborhood, making it easy to combine a temple visit with a
-      meal here.
+    a: Wat Phra Singh, one of Chiang Mai's most revered temples, is in the same Phra Singh neighborhood, making it easy to combine a temple visit with a meal here.
 aiGenerated: true
 updatedDate: '2026-11-30'
 ---

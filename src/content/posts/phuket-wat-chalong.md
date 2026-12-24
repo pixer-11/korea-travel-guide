@@ -1,9 +1,6 @@
 ---
 title: 'Wat Chalong: Phuket Travel Guide (4.6★)'
-description: >-
-  Wat Chalong, Phuket's largest and most-visited Buddhist temple, sits in
-  Chalong on Thanon Chao Fah Tawan Tok, a short drive from Chalong Circle and
-  Rawai. 4.6★ (17,465 reviews) — what visitors say, hours, and tips.
+description: Wat Chalong, Phuket's largest and most-visited Buddhist temple, sits in Chalong on Thanon Chao Fah Tawan Tok, a short drive from Chalong Circle and Rawai. 4.6★ (17,465 reviews). What visitors say, hours, and tips.
 country: Thailand
 region: Phuket
 category: attraction

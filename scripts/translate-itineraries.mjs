@@ -27,6 +27,7 @@ import './lib/env.mjs';
 import Anthropic from '@anthropic-ai/sdk';
 import './lib/claude-meter.mjs'; // counts this file's Claude spend into the cost ledger
 import { readdir, readFile, writeFile, mkdir } from 'node:fs/promises';
+import { dashDeep } from './lib/dash-prose.mjs';
 import { existsSync } from 'node:fs';
 import { join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -259,7 +260,7 @@ async function translateOne(langCode, id, data, attempt = 1) {
   let file;
   try {
     validateTranslationOutput(out, data.days, data.stopSlugs, (data.faq || []).length);
-    const fm = assembleI18nFrontmatter({ lang: langCode, slug: id, sourceHash: data.stopsHash, out, stopSlugs: data.stopSlugs });
+    const fm = dashDeep(assembleI18nFrontmatter({ lang: langCode, slug: id, sourceHash: data.stopsHash, out, stopSlugs: data.stopSlugs }), langCode);
     file = `---\n${yaml.dump(fm, { lineWidth: -1, noRefs: true, sortKeys: false })}---\n`;
     // The gate translate-posts has had since 09-07 and this writer never got:
     // an English word standing where the translated one belongs. ja/hiroshima-

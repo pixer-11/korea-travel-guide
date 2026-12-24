@@ -1,10 +1,6 @@
 ---
 title: 'Santa Maria della Scala: Siena Travel Guide (4.6★)'
-description: >-
-  Santa Maria della Scala in Siena is the former pilgrim hospital on Piazza del
-  Duomo, directly across from the Cathedral, now a sprawling museum of frescoes,
-  archaeology and Renaissance art. 4.6★ (1,850 reviews) — what visitors say,
-  hours, and tips.
+description: Santa Maria della Scala in Siena is the former pilgrim hospital on Piazza del Duomo, directly across from the Cathedral, now a sprawling museum of frescoes, archaeology and Renaissance art. 4.6★ (1,850 reviews). What visitors say, hours, and tips.
 country: Italy
 region: Siena
 category: attraction

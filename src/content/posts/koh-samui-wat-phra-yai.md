@@ -1,9 +1,6 @@
 ---
 title: 'Wat Phra Yai: Koh Samui Travel Guide (4.5★)'
-description: >-
-  Wat Phra Yai (the "Big Buddha Temple") sits on its own small island connected
-  by causeway to Bo Put in northeast Koh Samui, open daily 7:00 AM–6:30 PM with
-  free entry. 4.5★ (11,784 reviews) — what visitors say, hours, and tips.
+description: Wat Phra Yai (the "Big Buddha Temple") sits on its own small island connected by causeway to Bo Put in northeast Koh Samui, open daily 7:00 AM–6:30 PM with free entry. 4.5★ (11,784 reviews). What visitors say, hours, and tips.
 country: Thailand
 region: Koh Samui
 category: attraction

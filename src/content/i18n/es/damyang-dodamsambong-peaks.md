@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: damyang-dodamsambong-peaks
-srcHash: '899658713ec6'
+srcHash: 'b268b824299f'
 title: 'Picos de Dodamsambong: Guía de viaje de Danyang (4.2★)'
 description: 'Dodamsambong Peaks está en realidad en Danyang-gun, Chungcheongbuk-do —no en Damyang— un conjunto de tres rocas calizas que emergen directamente del río Namhangang. 4.2★ (8.221 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: Dodamsambong Peaks está en realidad en Danyang-gun, Chungcheongbuk-do —no en Damyang— un conjunto de tres rocas calizas que emergen directamente del río Namhangang. Abre todos los días de 9am a 6pm, y el momento más tranquilo es un día de semana dentro de ese horario; los fines de semana desde las 10am atraen a las mayores multitudes. Reserva una hora para el paseo junto al río, el espectáculo de fuentes y, opcionalmente, un paseo en lancha rápida.
@@ -32,10 +32,10 @@ Un pequeño pabellón, Samdodang, se asienta sobre la roca más alta, añadido h
 
 La mayoría de las visitas se centran en el paseo junto al río que recorre la orilla frente a los picos. Tómate tu tiempo para caminarlo despacio en lugar de sacar una foto y marcharte.
 
-- **El espectáculo de fuentes** — chorros coreografiados cerca de las rocas, que suelen funcionar a intervalos fijos durante el día
-- **Paseos en lancha rápida** — recorridos cortos por el río que te acercan a los picos desde el agua
-- **Seokmun (la Puerta de Piedra)** — a poca distancia a pie de los picos, un arco natural de roca que merece los diez minutos extra
-- **Ciclovía junto al río de Danyang** — bicicletas de alquiler si quieres prolongar la visita a lo largo del agua
+- **El espectáculo de fuentes**: chorros coreografiados cerca de las rocas, que suelen funcionar a intervalos fijos durante el día
+- **Paseos en lancha rápida**: recorridos cortos por el río que te acercan a los picos desde el agua
+- **Seokmun (la Puerta de Piedra)**: a poca distancia a pie de los picos, un arco natural de roca que merece los diez minutos extra
+- **Ciclovía junto al río de Danyang**: bicicletas de alquiler si quieres prolongar la visita a lo largo del agua
 
 Las rocas cambian de carácter según la luz. El sol del mediodía las aplana en formas limpias de postal; a última hora de la tarde surgen sombras largas sobre los pinos de la cima y el agua adquiere un color más cálido.
 
@@ -61,6 +61,6 @@ Este es un lugar muy visitado y muy fotografiado —no un hallazgo escondido—,
 
 - **Ve un día de semana.** El sitio recibe mucho tráfico los fines de semana a partir de las 10am, y una visita en día de semana dentro del horario habitual es notablemente más tranquila.
 - **Llega temprano dentro del horario.** Incluso en día de semana, las primeras dos horas después de las 9am suelen ser más fáciles para tomar fotos sin otros visitantes en el encuadre.
-- **Paga sobre la marcha por los extras.** El espectáculo de fuentes suele verse gratis desde el paseo; los paseos en lancha rápida son un complemento pagado por separado —reserva algo de presupuesto extra si quieres uno.
+- **Paga sobre la marcha por los extras.** El espectáculo de fuentes suele verse gratis desde el paseo; los paseos en lancha rápida son un complemento pagado por separado. Reserva algo de presupuesto extra si quieres uno.
 - **No apresures la vista desde el pabellón.** La mayoría de los visitantes fotografía los picos desde un solo punto y se va. Camina más allá por la orilla hacia Seokmun para obtener un ángulo distinto y mucha menos gente.
-- **Lleva efectivo o tarjeta para pequeños vendedores** cerca del río —las transacciones más grandes, como los boletos para el barco, suelen aceptar tarjeta.
+- **Lleva efectivo o tarjeta para pequeños vendedores** cerca del río. Las transacciones más grandes, como los boletos para el barco, suelen aceptar tarjeta.

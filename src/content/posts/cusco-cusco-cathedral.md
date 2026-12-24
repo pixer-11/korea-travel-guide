@@ -1,6 +1,6 @@
 ---
 title: "Cusco Cathedral: Travel Guide (4.6★)"
-description: "Cusco Cathedral stands on the northeast side of the Plaza de Armas in central Cusco. 4.6★ (2,214 reviews) — what visitors say, hours, and tips."
+description: Cusco Cathedral stands on the northeast side of the Plaza de Armas in central Cusco. 4.6★ (2,214 reviews). What visitors say, hours, and tips.
 country: "Peru"
 region: "Cusco"
 category: "attraction"

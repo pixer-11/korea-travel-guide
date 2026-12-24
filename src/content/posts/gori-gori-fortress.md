@@ -1,6 +1,6 @@
 ---
 title: "Gori Fortress: Travel Guide (4.4★)"
-description: "Gori Fortress sits on a rocky hill right in the centre of Gori, Georgia, and you climb it on foot from Arsen Marabdeli Street for a 360-degree view over the town and the Shida Kartli plain. 4.4★ (2,233 reviews) — what visitors say, hours, and tips."
+description: Gori Fortress sits on a rocky hill right in the centre of Gori, Georgia, and you climb it on foot from Arsen Marabdeli Street for a 360-degree view over the town and the Shida Kartli plain. 4.4★ (2,233 reviews). What visitors say, hours, and tips.
 country: "Georgia"
 region: "Gori"
 category: "attraction"

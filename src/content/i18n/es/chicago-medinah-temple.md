@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: chicago-medinah-temple
-srcHash: '3c0b6b4b2408'
+srcHash: 'a36d17b312f7'
 title: 'Medinah Temple: guía de viaje de Chicago (4.3★)'
 description: 'En el 600 N Wabash Ave, en el barrio de River North (Chicago), el Medinah Temple alberga hoy una tienda Bloomingdale''s Home & Furniture, pero su fachada justifica por sí sola el desvío. 4.3★ (343 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En el 600 N Wabash Ave, en el barrio de River North (Chicago), el Medinah Temple conserva hoy solo su envoltorio exterior, que alberga una tienda Bloomingdale's Home & Furniture; aun así, la fachada justifica por sí sola el desvío. Conviene ir entre semana, de 9am a 5pm, ya que los fines de semana está cerrado. Antes o después de recorrer el interior, deténgase en Wabash para contemplar las cúpulas de estilo morisco y la terracota.

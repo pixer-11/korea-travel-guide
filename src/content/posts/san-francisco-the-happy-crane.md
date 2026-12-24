@@ -1,6 +1,6 @@
 ---
 title: 'The Happy Crane: San Francisco Travel Guide'
-description: 'The Happy Crane in San Francisco, United States — a new/trending spot: what it is, where it is, and how to visit.'
+description: The Happy Crane is a modern Chinese restaurant in Hayes Valley, San Francisco, from chef James Yeun Leong Parry (Bo Innovation, Benu), occupying the former Monsieur Benjamin space on the neighborhood's main restaurant row.
 country: United States
 region: San Francisco
 category: trendy
@@ -8,7 +8,7 @@ pubDate: '2026-08-05'
 tags:
   - san francisco
   - new & trending
-quickAnswer: The Happy Crane is a modern Chinese restaurant in Hayes Valley, San Francisco, from chef James Yeun Leong Parry (Bo Innovation, Benu), occupying the former Monsieur Benjamin space on the neighborhood's main restaurant row. It's currently one of the hardest bookings in the city — Eater named it a best new restaurant and Condé Nast tapped it for its 2026 Hot List — so reserve online as far ahead as the system allows and confirm current hours before you go.
+quickAnswer: The Happy Crane is a modern Chinese restaurant in Hayes Valley, San Francisco, from chef James Yeun Leong Parry (Bo Innovation, Benu), occupying the former Monsieur Benjamin space on the neighborhood's main restaurant row. It's currently one of the hardest bookings in the city (Eater named it a best new restaurant and Condé Nast tapped it for its 2026 Hot List), so reserve online as far ahead as the system allows and confirm current hours before you go.
 faq:
   - q: How do I get a reservation at The Happy Crane?
     a: Book through the restaurant's website or a platform like Resy/Tock as soon as new dates release — given the Eater and Condé Nast recognition, tables go quickly, especially for weekends. Check back for cancellations or ask about walk-in bar seating if you can't find a slot.
@@ -17,9 +17,9 @@ faq:
   - q: What's nearby if I have time before or after dinner?
     a: Hayes Valley's boutique-lined main strip is made for a pre-dinner wander, and you're a short walk from the War Memorial Opera House, Davies Symphony Hall, and the Victorian row houses at Alamo Square.
   - q: What kind of food should I expect?
-    a: Modern Chinese cooking shaped by chef James Yeun Leong Parry's background at Hong Kong's Bo Innovation and San Francisco's Benu — expect technique-forward, seasonal courses rather than a fixed, familiar takeout-style menu.
+    a: Modern Chinese cooking shaped by chef James Yeun Leong Parry's background at Hong Kong's Bo Innovation and San Francisco's Benu. Expect technique-forward, seasonal courses rather than a fixed, familiar takeout-style menu.
   - q: Should I confirm hours before going?
-    a: Yes — as a newly buzzed-about opening, hours and booking policy can shift quickly, so check the restaurant's official site or reservation platform the same week you plan to visit.
+    a: Yes, as a newly buzzed-about opening, hours and booking policy can shift quickly, so check the restaurant's official site or reservation platform the same week you plan to visit.
 aiGenerated: true
 heroImage:
   url: https://fastly.4sqi.net/img/general/original/149131341_KdoED_1Rsz8PkdYXqhJdWN-82OU5XhiYcDXr07Qoz28.jpg

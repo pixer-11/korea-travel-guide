@@ -1,9 +1,6 @@
 ---
 title: 'Parc de l''Orangerie: Strasbourg Travel Guide (4.6★)'
-description: >-
-  Parc de l'Orangerie is Strasbourg's grandest city park, tucked at the
-  northeastern edge of the European quarter near the European Parliament. 4.6★
-  (19,899 reviews) — what visitors say, hours, and tips.
+description: Parc de l'Orangerie is Strasbourg's grandest city park, tucked at the northeastern edge of the European quarter near the European Parliament. 4.6★ (19,899 reviews). What visitors say, hours, and tips.
 country: France
 region: Strasbourg
 category: attraction

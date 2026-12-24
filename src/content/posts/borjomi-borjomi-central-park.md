@@ -1,10 +1,6 @@
 ---
 title: 'Borjomi Central Park: Travel Guide (4.5★)'
-description: >-
-  Borjomi Central Park, also called Borjomi Mineral Water Park, is the wooded
-  gorge park on 9 April Street in Borjomi, Georgia, where you can drink the
-  town's famous mineral water straight from the spring. 4.5★ (15,746 reviews) —
-  what visitors say, hours, and tips.
+description: Borjomi Central Park, also called Borjomi Mineral Water Park, is the wooded gorge park on 9 April Street in Borjomi, Georgia, where you can drink the town's famous mineral water straight from the spring. 4.5★ (15,746 reviews). What visitors say, hours, and tips.
 country: Georgia
 region: Borjomi
 category: attraction

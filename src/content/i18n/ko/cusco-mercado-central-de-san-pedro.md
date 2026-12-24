@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: cusco-mercado-central-de-san-pedro
-srcHash: 'd2e90e9ab76f'
+srcHash: 'e25af03792aa'
 title: '산페드로 중앙시장(Mercado Central de San Pedro): 쿠스코 여행 가이드 (4.3★)'
 description: 산페드로 중앙시장은 아르마스 광장에서 남서쪽으로 걸어서 10분 거리에 있는 쿠스코의 대표 실내 시장입니다. 평점 4.3★(리뷰 46,014개)를 받은 이곳의 방문객 후기와 운영 시간, 알아 두면 좋은 팁을 정리했습니다.
 quickAnswer: 산페드로 중앙시장(Mercado Central de San Pedro)은 쿠스코에서 가장 큰 실내 시장입니다. 아르마스 광장(Plaza de Armas)에서 남서쪽으로 10분쯤 걸으면 닿습니다. 아침에는 생과일주스를 한 잔 마시고, 식당 카운터에서 수프로 요기한 뒤 농산물 통로를 둘러보면 좋습니다. 가장 한산한 시간은 평일 오전 7시–9시, 주말 오전 7시–8시입니다. 주말 오후는 피하시는 게 좋습니다. 오전 10시부터 토요일 마감 시간인 오후 6시까지 계속 붐비기 때문입니다.

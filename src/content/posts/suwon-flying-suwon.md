@@ -1,6 +1,6 @@
 ---
 title: "Flying: Suwon Travel Guide (4.2★)"
-description: "Flying Suwon is the tethered helium balloon in Jidong, Paldal-gu, Suwon, rising beside the eastern walls of Hwaseong Fortress near Yeonmudae and Changnyongmun gate. 4.2★ (1,195 reviews) — what visitors say, hours, and tips."
+description: Flying Suwon is the tethered helium balloon in Jidong, Paldal-gu, Suwon, rising beside the eastern walls of Hwaseong Fortress near Yeonmudae and Changnyongmun gate. 4.2★ (1,195 reviews). What visitors say, hours, and tips.
 country: "South Korea"
 region: "Suwon"
 category: "attraction"

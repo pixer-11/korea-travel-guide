@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: ottawa-confederation-building
-srcHash: '55057408995e'
+srcHash: '2f1eb87cfbdd'
 title: 渥太华联邦大楼旅行指南（4.7★）
 description: 联邦大楼位于渥太华市中心惠灵顿街229号，地处国会区西端。评分4.7★（356条评价），本文汇总游客评价、开放时间和参观建议。
 quickAnswer: 联邦大楼（Confederation Building）位于渥太华市中心惠灵顿街（Wellington Street）229号，地处国会区西端。这座城堡风格的办公楼建于1927–1931年，供国会议员办公。游客只能在街边观赏外观，不限时段。单看大楼，15–20分钟就够了；如果顺路沿惠灵顿街散步，可以多留些时间。

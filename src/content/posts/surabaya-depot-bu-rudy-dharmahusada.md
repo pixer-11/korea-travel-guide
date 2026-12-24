@@ -82,32 +82,15 @@ quickAnswer: >-
   (11:30am) or mid-afternoon lull (2:30–4pm) to avoid the worst crowds.
 faq:
   - q: How do I get to Depot Bu Rudy Dharmahusada without a car?
-    a: >-
-      Use Gojek or Grab (Indonesia's main ride-hailing apps) from anywhere in
-      Surabaya; there's no direct train or metro link, so a car or motorbike
-      taxi is the standard way in. From Gubeng or Pasar Turi train stations it's
-      roughly a 15-25 minute ride depending on traffic.
+    a: Use Gojek or Grab (Indonesia's main ride-hailing apps) from anywhere in Surabaya; there's no direct train or metro link, so a car or motorbike taxi is the standard way in. From Gubeng or Pasar Turi train stations it's roughly a 15-25 minute ride depending on traffic.
   - q: Is it expensive?
-    a: >-
-      It sits at a mid-range price level for Surabaya — affordable for a full
-      family-style meal of fried chicken, sambal, and sides, without being a
-      high-end splurge. Exact menu prices can shift, so it's worth confirming
-      current pricing on arrival.
+    a: It sits at a mid-range price level for Surabaya — affordable for a full family-style meal of fried chicken, sambal, and sides, without being a high-end splurge. Exact menu prices can shift, so it's worth confirming current pricing on arrival.
   - q: What's the best time to visit to avoid crowds?
-    a: >-
-      This is a very popular, heavily reviewed restaurant, so weekday early
-      lunch (around opening to 11:30am) or a mid-afternoon visit between 2:30
-      and 4pm tend to have shorter waits than the weekend and evening rush.
+    a: This is a very popular, heavily reviewed restaurant, so weekday early lunch (around opening to 11:30am) or a mid-afternoon visit between 2:30 and 4pm tend to have shorter waits than the weekend and evening rush.
   - q: How long should I plan to spend here?
-    a: >-
-      A typical sit-down meal takes 45-75 minutes; add extra time during peak
-      lunch (12-1pm) and dinner (after 6:30pm) windows when queues are longest.
+    a: A typical sit-down meal takes 45-75 minutes; add extra time during peak lunch (12-1pm) and dinner (after 6:30pm) windows when queues are longest.
   - q: What should I order?
-    a: >-
-      Try the ayam or bebek goreng (fried chicken or duck) with a sambal of your
-      choice, plus rempeyek — the crispy peanut-or-anchovy cracker the depot is
-      best known for. It's also sold pre-packed for takeaway, which most repeat
-      visitors buy in bulk.
+    a: Try the ayam or bebek goreng (fried chicken or duck) with a sambal of your choice, plus rempeyek. The crispy peanut-or-anchovy cracker the depot is best known for. It's also sold pre-packed for takeaway, which most repeat visitors buy in bulk.
 aiGenerated: true
 updatedDate: '2026-11-18'
 ---

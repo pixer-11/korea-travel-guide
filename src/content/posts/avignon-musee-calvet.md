@@ -1,9 +1,6 @@
 ---
 title: 'Musée Calvet: Avignon Travel Guide (4.5★)'
-description: >-
-  Musée Calvet sits on Rue Joseph Vernet in central Avignon, a five-minute walk
-  from Place de l'Horloge, and it's one of the city's quieter big-ticket
-  museums. 4.5★ (1,060 reviews) — what visitors say, hours, and tips.
+description: Musée Calvet sits on Rue Joseph Vernet in central Avignon, a five-minute walk from Place de l'Horloge, and it's one of the city's quieter big-ticket museums. 4.5★ (1,060 reviews). What visitors say, hours, and tips.
 country: France
 region: Avignon
 category: attraction

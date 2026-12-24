@@ -1,9 +1,6 @@
 ---
 title: 'Shri Nageshi Temple,: Goa Travel Guide (4.8★)'
-description: >-
-  Shri Nageshi Temple sits in the village of Bandiwade near Ponda, one of Goa's
-  oldest and best-preserved Hindu temples, dedicated to Nageshi (a form of Shiva
-  as serpent-lord). 4.8★ (3,124 reviews) — what visitors say, hours, and tips.
+description: Shri Nageshi Temple sits in the village of Bandiwade near Ponda, one of Goa's oldest and best-preserved Hindu temples, dedicated to Nageshi (a form of Shiva as serpent-lord). 4.8★ (3,124 reviews). What visitors say, hours, and tips.
 country: India
 region: Goa
 category: attraction
@@ -62,13 +59,7 @@ place:
 tags:
   - goa
   - historic site
-quickAnswer: >-
-  Shri Nageshi Temple sits in the village of Bandiwade near Ponda, one of Goa's
-  oldest and best-preserved Hindu temples, dedicated to Nageshi (a form of Shiva
-  as serpent-lord). Go on a weekday between 7am and 9am for the calmest visit —
-  weekends get busy from noon through 8pm. It's open daily 6am–8:30pm (Mondays
-  until 10pm), and an hour is plenty to see the shrine and wander its old stone
-  courtyard.
+quickAnswer: Shri Nageshi Temple sits in the village of Bandiwade near Ponda, one of Goa's oldest and best-preserved Hindu temples, dedicated to Nageshi (a form of Shiva as serpent-lord). Go on a weekday between 7am and 9am for the calmest visit. Weekends get busy from noon through 8pm. It's open daily 6am–8:30pm (Mondays until 10pm), and an hour is plenty to see the shrine and wander its old stone courtyard.
 faq:
   - q: What are the opening hours?
     a: >-

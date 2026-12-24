@@ -1,10 +1,6 @@
 ---
 title: 'Sky Tower: Auckland Travel Guide (4.6★)'
-description: >-
-  Sky Tower sits on Victoria Street West in Auckland CBD. It is a 328-metre
-  needle with glass-floored observation decks, the SkyWalk and SkyJump at 192
-  metres, and a revolving restaurant. 4.6★ (22,203 reviews) — what visitors say,
-  hours, and tips.
+description: Sky Tower sits on Victoria Street West in Auckland CBD. It is a 328-metre needle with glass-floored observation decks, the SkyWalk and SkyJump at 192 metres, and a revolving restaurant. 4.6★ (22,203 reviews). What visitors say, hours, and tips.
 country: New Zealand
 region: Auckland
 category: attraction

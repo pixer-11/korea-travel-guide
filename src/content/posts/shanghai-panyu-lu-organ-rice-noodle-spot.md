@@ -1,6 +1,6 @@
 ---
 title: 'Panyu Lu Organ Rice Noodle Spot: Shanghai Travel Guide'
-description: 'Panyu Lu Organ Rice Noodle Spot in Shanghai, China — a new/trending spot: what it is, where it is, and how to visit.'
+description: Panyu Lu Organ Rice Noodle Spot is a hole-in-the-wall noodle counter on Panyu Lu in Shanghai's western Changning district, now one of the city's most talked-about cheap eats.
 country: China
 region: Shanghai
 category: hidden-gem

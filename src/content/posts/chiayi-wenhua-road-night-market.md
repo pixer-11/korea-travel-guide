@@ -1,9 +1,6 @@
 ---
 title: 'Wenhua Road Night Market: Chiayi Travel Guide (4.2★)'
-description: >-
-  Wenhua Road Night Market is a 500-metre open-air street-food strip in Chiayi's
-  West District, open daily from 3:30pm to 11pm (11:30pm on Wednesdays and
-  Saturdays). 4.2★ (33,027 reviews) — what visitors say, hours, and tips.
+description: Wenhua Road Night Market is a 500-metre open-air street-food strip in Chiayi's West District, open daily from 3:30pm to 11pm (11:30pm on Wednesdays and Saturdays). 4.2★ (33,027 reviews). What visitors say, hours, and tips.
 country: Taiwan
 region: Chiayi
 category: hidden-gem

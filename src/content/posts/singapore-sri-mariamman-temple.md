@@ -1,9 +1,6 @@
 ---
 title: 'Sri Mariamman Temple: Singapore Travel Guide (4.5★)'
-description: >-
-  Sri Mariamman Temple in Chinatown, Singapore, is the city's oldest Hindu
-  temple, built in 1827, and it's open daily from 6am to 12pm and again from 6pm
-  to 9pm. 4.5★ (5,967 reviews) — what visitors say, hours, and tips.
+description: Sri Mariamman Temple in Chinatown, Singapore, is the city's oldest Hindu temple, built in 1827, and it's open daily from 6am to 12pm and again from 6pm to 9pm. 4.5★ (5,967 reviews). What visitors say, hours, and tips.
 country: Singapore
 region: Singapore
 category: attraction

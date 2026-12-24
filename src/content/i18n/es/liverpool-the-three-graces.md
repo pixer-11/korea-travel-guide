@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: liverpool-the-three-graces
-srcHash: '3b6181214f92'
+srcHash: '4c1974f8282f'
 title: 'Las Tres Gracias: guía de viaje de Liverpool (4.8★)'
 description: 'En Pier Head, en pleno frente fluvial de Liverpool y a pocos minutos a pie de la estación de James Street (Merseyrail), se alzan juntos el Royal Liver Building, el Cunard Building y el Port of Liverpool Building: las Tres Gracias. Con una valoración de 4.8★ (108 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y algunos consejos.'
 quickAnswer: 'Las Tres Gracias son tres edificios contiguos que se levantan en Pier Head, junto al río, en el frente fluvial de Liverpool: el Royal Liver Building, el Cunard Building y el Port of Liverpool Building. Desde la estación de James Street (Merseyrail) se llega en un breve paseo. Recorrer la fachada no cuesta nada y puede hacerse a cualquier hora. Reserve entre 30 y 45 minutos para verlas a pie y suba después a un ferri del Mersey: desde el agua se obtiene la mejor vista de las tres.'

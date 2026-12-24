@@ -1,6 +1,6 @@
 ---
 title: 'Bairro Iao Hon Municipal Market: Macau Peninsula Travel Guide'
-description: "Bairro Iao Hon Municipal Market sits on Rua do Mercado de Iao Hon in the northern Macau peninsula. 4.2★ (102 reviews) — what visitors say, hours, and tips."
+description: Bairro Iao Hon Municipal Market sits on Rua do Mercado de Iao Hon in the northern Macau peninsula. 4.2★ (102 reviews). What visitors say, hours, and tips.
 country: "Macau"
 region: Macau Peninsula
 category: "hidden-gem"

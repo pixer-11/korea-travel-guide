@@ -1,6 +1,6 @@
 ---
 title: "Parque Nacional Cabo Pulmo: Los Cabos Travel Guide (4.8★)"
-description: "Parque Nacional Cabo Pulmo is a marine national park on the East Cape of Los Cabos, roughly a two-hour drive north of San José del Cabo, built around one of the few hard coral reefs in the Sea of Cortez. 4.8★ (2,359 reviews) — what visitors say, hours, and tips."
+description: Parque Nacional Cabo Pulmo is a marine national park on the East Cape of Los Cabos, roughly a two-hour drive north of San José del Cabo, built around one of the few hard coral reefs in the Sea of Cortez. 4.8★ (2,359 reviews). What visitors say, hours, and tips.
 country: "Mexico"
 region: "Los Cabos"
 category: "attraction"

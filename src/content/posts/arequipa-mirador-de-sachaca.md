@@ -1,6 +1,6 @@
 ---
 title: "Mirador de Sachaca: Arequipa Travel Guide (4.3★)"
-description: "Mirador de Sachaca is a white volcanic-stone lookout tower in the Sachaca district, a short taxi ride southwest of central Arequipa. 4.3★ (1,405 reviews) — what visitors say, hours, and tips."
+description: Mirador de Sachaca is a white volcanic-stone lookout tower in the Sachaca district, a short taxi ride southwest of central Arequipa. 4.3★ (1,405 reviews). What visitors say, hours, and tips.
 country: "Peru"
 region: "Arequipa"
 category: "attraction"

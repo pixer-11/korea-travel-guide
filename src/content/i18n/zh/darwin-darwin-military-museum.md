@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: darwin-darwin-military-museum
-srcHash: '6be1666e6244'
+srcHash: '8c359caf56a1'
 title: 达尔文军事博物馆旅行指南（4.6★）
 description: 达尔文军事博物馆坐落在东角（East Point）岬角上，地址为5434 Alec Fong Lim Dr, East Point，从达尔文市区往北开车不远即到。4.6★（2,316条评价），这里汇总了游客评价、开放时间和参观贴士。
 quickAnswer: 达尔文军事博物馆坐落在东角（East Point）岬角上，地址为5434 Alec Fong Lim Dr, East Point，从达尔文市区往北开车不远即到。馆内的重头戏是多媒体展厅“保卫达尔文体验馆”（Defence of Darwin Experience），讲述1942年日军轰炸达尔文的历史，建议预留两到三个小时。工作日和周六下午3点–4点人最少，但周末上午11点–下午2点通常最拥挤，最好错开。

@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: canberra-old-bus-depot-markets
-srcHash: '51393120d71c'
+srcHash: 'b6b62d8159d8'
 title: 堪培拉旧巴士站市集旅行指南（4.2★）
 description: 旧巴士站市集（Old Bus Depot Markets）由一座废弃的公交车库改建而成，地址为21 Wentworth Ave, Kingston, Canberra，每逢周日开市，摊位上有美食、服饰、礼品和艺术品。评分4.2★（2,983条评价）。本文汇总游客评价、营业时间和实用建议。
 quickAnswer: 旧巴士站市集（Old Bus Depot Markets）由堪培拉金斯顿的一座旧公交车库改建而成，地址为21 Wentworth Ave, Kingston, Canberra，只在周日开市，摊位上有美食、服饰、礼品和艺术品。目前的营业时间是周日上午9:30–下午2:30，周末行程要围绕这段时间来排，出发前最好先上官网确认。逛完市集，可以去金斯顿湖滨区散散步，也可以去附近的堪培拉玻璃工坊看看。

@@ -1,9 +1,6 @@
 ---
 title: 'Pai Canyon: Travel Guide (4.5★)'
-description: >-
-  Pai Canyon (Kang Lom Pai) is a red-earth ridge trail about 8km south of Pai
-  town, open daily 6am–7pm. 4.5★ (8,425 reviews) — what visitors say, hours, and
-  tips.
+description: Pai Canyon (Kang Lom Pai) is a red-earth ridge trail about 8km south of Pai town, open daily 6am–7pm. 4.5★ (8,425 reviews). What visitors say, hours, and tips.
 country: Thailand
 region: Pai
 category: attraction

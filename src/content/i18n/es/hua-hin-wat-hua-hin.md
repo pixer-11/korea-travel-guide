@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hua-hin-wat-hua-hin
-srcHash: '6447a1897525'
+srcHash: 'ab891da28af7'
 title: 'Wat Hua Hin: Guía de viaje (4,5★)'
 description: 'Wat Hua Hin es un templo budista en activo situado en la ciudad de Hua Hin, a poca distancia a pie o en tuk-tuk de la playa y de la zona de la torre del reloj. 4,5★ (1.260 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: Wat Hua Hin es un templo budista en activo situado en la ciudad de Hua Hin, a poca distancia a pie o en tuk-tuk de la playa y de la zona de la torre del reloj. La entrada es gratuita, el ambiente es tranquilo si se compara con los mercados y el paseo de playa de Hua Hin, y conviene visitarlo por la mañana, cuando el calor todavía no aprieta. Con 20-30 minutos basta, salvo que coincida con alguna ceremonia.

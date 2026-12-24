@@ -1,6 +1,6 @@
 ---
 title: "Tres de Febrero Park: Buenos Aires Travel Guide (4.7★)"
-description: "Tres de Febrero Park, better known as the Bosques de Palermo, is Buenos Aires' largest landscaped park, in the Palermo neighbourhood. 4.7★ (40,213 reviews) — what visitors say, hours, and tips."
+description: Tres de Febrero Park, better known as the Bosques de Palermo, is Buenos Aires' largest landscaped park, in the Palermo neighbourhood. 4.7★ (40,213 reviews). What visitors say, hours, and tips.
 country: "Argentina"
 region: "Buenos Aires"
 category: "attraction"

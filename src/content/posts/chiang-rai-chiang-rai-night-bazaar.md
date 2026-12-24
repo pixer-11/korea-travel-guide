@@ -1,9 +1,6 @@
 ---
 title: 'Chiang Rai Night Bazaar: Travel Guide (4.2★)'
-description: >-
-  Chiang Rai Night Bazaar sits behind the old bus station near Th Prasopsuk, a
-  five-minute walk from most guesthouses in the Wiang district. 4.2★ (15,354
-  reviews) — what visitors say, hours, and tips.
+description: Chiang Rai Night Bazaar sits behind the old bus station near Th Prasopsuk, a five-minute walk from most guesthouses in the Wiang district. 4.2★ (15,354 reviews). What visitors say, hours, and tips.
 country: Thailand
 region: Chiang Rai
 category: hidden-gem

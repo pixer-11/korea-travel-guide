@@ -68,28 +68,15 @@ quickAnswer: >-
   Serangoon Road.
 faq:
   - q: How do I get to Chola Cafe - Biryani House by public transport?
-    a: >-
-      Take the North East Line or Downtown Line to Little India MRT, leave via
-      Exit E, and walk about 5–8 minutes to Clive Street.
+    a: Take the North East Line or Downtown Line to Little India MRT, leave via Exit E, and walk about 5–8 minutes to Clive Street.
   - q: What should I order first?
-    a: >-
-      Start with the mutton or chicken biryani — the house specialty — served
-      with raita and brinjal curry; add a separate curry with plain rice if you
-      want to compare the kitchen's masala style.
+    a: Start with the mutton or chicken biryani — the house specialty — served with raita and brinjal curry; add a separate curry with plain rice if you want to compare the kitchen's masala style.
   - q: Is it busy or a hidden find?
-    a: >-
-      It's under-the-radar compared to Little India's famous biryani stalls on
-      the main strip, so waits are generally shorter despite its very high
-      review rating.
+    a: It's under-the-radar compared to Little India's famous biryani stalls on the main strip, so waits are generally shorter despite its very high review rating.
   - q: Do I need a reservation?
-    a: >-
-      No formal reservation system is typical for a restaurant this size — it
-      runs on walk-ins, so timing your visit outside peak lunch and dinner hours
-      is the best strategy.
+    a: No formal reservation system is typical for a restaurant this size. It runs on walk-ins, so timing your visit outside peak lunch and dinner hours is the best strategy.
   - q: What else can I see nearby?
-    a: >-
-      Tekka Centre, Sri Veeramakaliamman Temple, and Little India Arcade are all
-      within easy walking distance and make for a good pre- or post-meal wander.
+    a: Tekka Centre, Sri Veeramakaliamman Temple, and Little India Arcade are all within easy walking distance and make for a good pre- or post-meal wander.
 aiGenerated: true
 photoless: true
 draft: true

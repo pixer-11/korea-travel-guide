@@ -1,9 +1,9 @@
 ---
 lang: ko
 slug: barcelona-superauto
-srcHash: '4ebae47109f9'
+srcHash: '80aa90bb94e5'
 title: '슈퍼아우토: 바르셀로나 여행 가이드'
-description: 스페인 바르셀로나에서 요즘 떠오르는 새 명소, 슈퍼아우토(Superauto)를 소개합니다. 어떤 곳인지, 어디에 있는지, 어떻게 방문하면 좋은지 정리했습니다.
+description: 슈퍼아우토(Superauto)는 바르셀로나 에이샴플레 에스케라(Eixample Esquerra)에 있는 올데이 레스토랑으로, 옛 아우토 로세욘(Auto Rosellón) 정비소 자리에 들어섰습니다.
 quickAnswer: 슈퍼아우토(Superauto)는 바르셀로나 에이샴플레 에스케라(Eixample Esquerra)에 있는 올데이 레스토랑으로, 옛 아우토 로세욘(Auto Rosellón) 정비소 자리에 들어섰습니다. 주방은 로닛 스턴(Ronit Stern)과 라파엘 캄포스(Rafael Campos) 두 셰프가 맡고 있습니다. 색다른 아침 식사부터 저녁까지, 세계 각국의 영향을 받은 자유로운 요리를 내추럴 와인과 함께 선보입니다. 문을 연 뒤로 손님이 빠르게 몰리고 있으니 현재 영업시간을 확인하고 미리 예약하시기 바랍니다.
 faq:
   - q: 슈퍼아우토는 정확히 어디에 있나요?

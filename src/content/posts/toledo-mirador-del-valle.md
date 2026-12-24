@@ -1,10 +1,6 @@
 ---
 title: 'Mirador del Valle: Toledo Travel Guide (4.8★)'
-description: >-
-  Mirador del Valle sits across the Tagus gorge on the Ctra. Circunvalación,
-  about a 20-minute walk or a short taxi/bus ride from Toledo's old town, and it
-  delivers the single best panorama of the walled city. 4.8★ (14,813 reviews) —
-  what visitors say, hours, and tips.
+description: Mirador del Valle sits across the Tagus gorge on the Ctra. Circunvalación, about a 20-minute walk or a short taxi/bus ride from Toledo's old town, and it delivers the single best panorama of the walled city. 4.8★ (14,813 reviews). What visitors say, hours, and tips.
 country: Spain
 region: Toledo
 category: hidden-gem

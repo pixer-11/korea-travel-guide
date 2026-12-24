@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: perth-perth-makers-market
-srcHash: '04ae3e9f0ddd'
+srcHash: 'aff3e6583174'
 title: 퍼스 메이커스 마켓(Perth Makers Market) 여행 가이드 (4.6★)
 description: 퍼스 메이커스 마켓은 애플크로스(Applecross)의 58 Duncraig Rd에서 열리는 아담한 수공예품 마켓입니다. 스완강 남쪽에 있으며 퍼스 시내(CBD)에서 차로 15~20분쯤 걸립니다. 평점 4.6★(리뷰 194개)이며, 방문객 후기와 운영 시간, 알아 두면 좋은 팁을 정리했습니다.
 quickAnswer: 퍼스 메이커스 마켓은 애플크로스의 58 Duncraig Rd에서 열리는 아담한 수공예품 마켓입니다. 스완강 남쪽에 있으며 퍼스 시내(CBD)에서 차로 15~20분쯤 걸립니다. 매일 여는 곳이 아니라 정해진 날짜에만 열리므로, 가기 전에 주최 측이 최근 올린 공지를 꼭 확인하시기 바랍니다. 애플크로스 강변 산책과 함께 일정을 짜면 좋습니다.

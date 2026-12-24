@@ -1,6 +1,6 @@
 ---
 title: "Moraine Lake: Lake Louise Travel Guide (4.8★)"
-description: "Moraine Lake sits about 14 km above Lake Louise village in Banff National Park, and private cars are no longer allowed on its access road, so you get there by Parks Canada shuttle, Roam Transit, a commercial bus or bicycle. 4.8★ (4,334 reviews) — what visitors say, hours, and tips."
+description: Moraine Lake sits about 14 km above Lake Louise village in Banff National Park, and private cars are no longer allowed on its access road, so you get there by Parks Canada shuttle, Roam Transit, a commercial bus or bicycle. 4.8★ (4,334 reviews). What visitors say, hours, and tips.
 country: "Canada"
 region: "Lake Louise"
 category: "attraction"

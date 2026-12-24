@@ -72,28 +72,15 @@ quickAnswer: >-
   ride from most guesthouses on Soi Chao Phrom.
 faq:
   - q: How do I get to Wat Mahathat from Bangkok?
-    a: >-
-      Take a train or minivan from Bangkok to Ayutthaya (about 1.5–2 hours),
-      then a short tuk-tuk ride or bicycle to Soi Chikun on the historic island
-      where the temple sits.
+    a: Take a train or minivan from Bangkok to Ayutthaya (about 1.5–2 hours), then a short tuk-tuk ride or bicycle to Soi Chikun on the historic island where the temple sits.
   - q: How much time should I budget?
-    a: >-
-      45 minutes to an hour is enough to see the tree-root Buddha head, the
-      central prang, and the rows of headless statues at a relaxed pace.
+    a: 45 minutes to an hour is enough to see the tree-root Buddha head, the central prang, and the rows of headless statues at a relaxed pace.
   - q: Is there an entrance fee?
-    a: >-
-      Yes, a small admission fee applies, sometimes combined with tickets to
-      other Ayutthaya historical park sites — check current prices locally since
-      they change periodically.
+    a: Yes, a small admission fee applies, sometimes combined with tickets to other Ayutthaya historical park sites. Check current prices locally since they change periodically.
   - q: What's the best time of day to visit?
-    a: >-
-      Early morning (before 8am) or after 3:30pm avoids both the heat and the
-      large tour groups that arrive around midday.
+    a: Early morning (before 8am) or after 3:30pm avoids both the heat and the large tour groups that arrive around midday.
   - q: What else is nearby?
-    a: >-
-      Wat Ratchaburana sits directly across the street, and Wat Phra Si Sanphet
-      with its three famous chedis is only a few minutes away — both are easily
-      combined in one visit.
+    a: Wat Ratchaburana sits directly across the street, and Wat Phra Si Sanphet with its three famous chedis is only a few minutes away — both are easily combined in one visit.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-25'

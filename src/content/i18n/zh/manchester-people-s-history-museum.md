@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: manchester-people-s-history-museum
-srcHash: '9f8693768e06'
+srcHash: 'd27e80325bb8'
 title: 曼彻斯特人民历史博物馆旅行指南（4.5★）
 description: 人民历史博物馆位于曼彻斯特斯宾宁菲尔兹（Spinningfields）的左岸（Left Bank），紧邻艾尔韦尔河。评分4.5★（3,835条评价），这里汇集了游客评价、开放时间和参观建议。
 quickAnswer: 人民历史博物馆（People's History Museum）坐落在曼彻斯特斯宾宁菲尔兹（Spinningfields）的左岸（Left Bank），紧挨着艾尔韦尔河（River Irwell）。这座英国国家民主博物馆由一座爱德华时代的旧泵站改建而成，除周二外每天上午10点至下午5点开放。参观大约需要两小时。周末下午1点至4点人最多，建议开门时就到。

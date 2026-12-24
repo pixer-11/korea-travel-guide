@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: wellington-old-st-paul-s
-srcHash: '97030195515a'
+srcHash: '0a64f1c7e825'
 title: 惠灵顿老圣保罗教堂（Old St Paul's）旅行指南（4.7★）
 description: 老圣保罗教堂位于惠灵顿皮皮蒂亚区（Pipitea）34 Mulgrave Street，是一座建于19世纪60年代的木构哥特复兴式教堂，步行不远即可到达国会大厦和惠灵顿火车站。评分4.7★（834条评价），本文汇总游客评价、开放时间和参观建议。
 quickAnswer: 老圣保罗教堂（Old St Paul's）位于惠灵顿皮皮蒂亚区（Pipitea）34 Mulgrave Street，是一座建于19世纪60年代的木构哥特复兴式教堂，从国会大厦和惠灵顿火车站步行过去都不远。教堂目前的开放时间为上午10点至下午4点。周末游客最少的时段是上午10点到下午1点。参观一般需要30至60分钟，如果参加导览，时间会更长。

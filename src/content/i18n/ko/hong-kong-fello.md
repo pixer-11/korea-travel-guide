@@ -1,9 +1,9 @@
 ---
 lang: ko
 slug: hong-kong-fello
-srcHash: '01a6db8fe022'
+srcHash: '7c21f53f0184'
 title: '펠로(Fello): 홍콩 여행 가이드'
-description: 홍콩 센트럴에 새롭게 떠오르는 명소, 펠로(Fello) — 어떤 곳인지, 어디에 있는지, 어떻게 가면 좋을지 소개합니다.
+description: 펠로는 홍콩 센트럴 윈덤 스트리트(Wyndham Street)에 자리한 2층짜리 칵테일 바로, 아시아 50대 바(Asia's 50 Best Bars) 2026년 36위에 오른 미어스(Mius)의 바텐더 셸리 타이(Shelley Tai)가 선보이는 공간입니다.
 quickAnswer: 펠로는 홍콩 센트럴 윈덤 스트리트(Wyndham Street)에 자리한 2층짜리 칵테일 바로, 아시아 50대 바(Asia's 50 Best Bars) 2026년 36위에 오른 미어스(Mius)의 바텐더 셸리 타이(Shelley Tai)가 선보이는 공간입니다. 소호 거리가 붐비기 전, 평일 이른 저녁에 방문하는 것이 가장 좋으며, 시그니처 메뉴인 교쿠로 멜론 펀치(Gyokuro Melon Punch)만으로도 찾아갈 가치가 충분합니다. 미리 예약하거나 오픈 시간에 맞춰 가는 것을 추천합니다. 윈덤 스트리트의 이 주소는 좀처럼 한산할 틈이 없습니다.
 faq:
   - q: 펠로는 정확히 어디에 있나요?

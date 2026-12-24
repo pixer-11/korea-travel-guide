@@ -1,6 +1,6 @@
 ---
 title: "Flora Garden: NAPE Travel Guide (4.2★)"
-description: "Flora Garden (Jardim da Flora) is a free-to-wander park on Avenida de Sidónio Pais in Macau's NAPE listing, at the foot of Guia Hill, best known as the base of the tiny Guia Cable Car. 4.2★ (597 reviews) — what visitors say, hours, and tips."
+description: Flora Garden (Jardim da Flora) is a free-to-wander park on Avenida de Sidónio Pais in Macau's NAPE listing, at the foot of Guia Hill, best known as the base of the tiny Guia Cable Car. 4.2★ (597 reviews). What visitors say, hours, and tips.
 country: "Macau"
 region: "NAPE"
 category: "attraction"

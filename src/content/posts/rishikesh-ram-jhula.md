@@ -1,6 +1,6 @@
 ---
 title: 'Ram Jhula: Rishikesh Travel Guide (4.6★)'
-description: Ram Jhula is the iron suspension bridge linking Swarg Ashram to Shivananda Nagar across the Ganges in Rishikesh, open 24 hours and free to cross. 4.6★ (34,132 reviews) — what visitors say, hours, and tips.
+description: Ram Jhula is the iron suspension bridge linking Swarg Ashram to Shivananda Nagar across the Ganges in Rishikesh, open 24 hours and free to cross. 4.6★ (34,132 reviews). What visitors say, hours, and tips.
 country: India
 region: Rishikesh
 category: attraction

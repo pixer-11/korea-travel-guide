@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: ushuaia-southern-fuegian-railway
-srcHash: '4583b8a97096'
+srcHash: 'db0e43b05d42'
 title: 'Tren del Fin del Mundo (Ferrocarril Austral Fueguino): guía de viaje de Ushuaia (4.5★)'
 description: 'El Tren del Fin del Mundo (Ferrocarril Austral Fueguino) sale de su propia estación en la RN3, a unos 8 km al oeste del centro de Ushuaia. Su recorrido de 1.5 horas por una vía de trocha angosta se adentra en el Parque Nacional Tierra del Fuego. 4.5★ (29,378 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: El Tren del Fin del Mundo (Ferrocarril Austral Fueguino) tiene estación propia en la RN3, a unos 8 km al oeste del centro de Ushuaia. Desde allí, una vía de trocha angosta lo lleva en 1.5 horas hasta el interior del Parque Nacional Tierra del Fuego. Conviene reservar con antelación y llegar a la estación en taxi o con el traslado de una agencia. Entre semana, la franja más tranquila va de 4pm a 5pm. Los fines de semana, en cambio, la mayor afluencia se concentra entre las 11am y las 5pm, de modo que, si piensa ir un sábado o un domingo, lo mejor es reservar la primera salida.

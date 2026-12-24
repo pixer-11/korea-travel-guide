@@ -1,9 +1,9 @@
 ---
 lang: zh
 slug: hyderabad-baan-phadthai
-srcHash: 'b50e49773e9b'
+srcHash: '0c7b49059055'
 title: 海得拉巴美食去处：Baan Phadthai
-description: Baan Phadthai是印度海得拉巴新近开业的人气餐厅。本文介绍这家店的特色、具体位置和到访攻略。
+description: 来自曼谷的Baan Phadthai曾获米其林必比登推介，如今已在海得拉巴的Sattva Knowledge City开出分店。
 quickAnswer: 来自曼谷的Baan Phadthai曾获米其林必比登推介，如今已在海得拉巴的Sattva Knowledge City开出分店。店里最出名的是用18种原料调制酱汁做成的泰式炒河粉，另有8道海得拉巴分店独有的菜品。这家分店刚开业不久，营业时间可能还会调整，建议尽量提前订位，出发前也最好确认一下当天的营业时间。
 faq:
   - q: Baan Phadthai在海得拉巴的具体位置在哪里？

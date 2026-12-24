@@ -1,9 +1,6 @@
 ---
 title: 'L''Isle-sur-la-Sorgue Market: Avignon Travel Guide (4.5★)'
-description: >-
-  L'Isle-sur-la-Sorgue Market fills the quays of this river town about 25 km
-  east of Avignon on Thursday (7am to 1:30pm) and Sunday (7am to 2pm) mornings
-  only. 4.5★ (12,178 reviews) — what visitors say, hours, and tips.
+description: L'Isle-sur-la-Sorgue Market fills the quays of this river town about 25 km east of Avignon on Thursday (7am to 1:30pm) and Sunday (7am to 2pm) mornings only. 4.5★ (12,178 reviews). What visitors say, hours, and tips.
 country: France
 region: Avignon
 category: hidden-gem

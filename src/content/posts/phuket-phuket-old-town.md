@@ -1,9 +1,6 @@
 ---
 title: 'Phuket Old Town: Travel Guide (4.5★)'
-description: >-
-  Phuket Old Town is the Sino-Portuguese shophouse district of Phuket Town,
-  built around Thalang Road in Talat Yai, on the island's east side and away
-  from the beaches. 4.5★ (3,057 reviews) — what visitors say, hours, and tips.
+description: Phuket Old Town is the Sino-Portuguese shophouse district of Phuket Town, built around Thalang Road in Talat Yai, on the island's east side and away from the beaches. 4.5★ (3,057 reviews). What visitors say, hours, and tips.
 country: Thailand
 region: Phuket
 category: hidden-gem

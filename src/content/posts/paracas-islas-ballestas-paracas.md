@@ -1,6 +1,6 @@
 ---
 title: "Islas ballestas: Paracas Travel Guide (4.8★)"
-description: "You can only see the Islas Ballestas from a boat tour leaving El Chaco pier in Paracas, about two hours there and back, with no landing allowed. 4.8★ (178 reviews) — what visitors say, hours, and tips."
+description: You can only see the Islas Ballestas from a boat tour leaving El Chaco pier in Paracas, about two hours there and back, with no landing allowed. 4.8★ (178 reviews). What visitors say, hours, and tips.
 country: "Peru"
 region: "Paracas"
 category: "attraction"

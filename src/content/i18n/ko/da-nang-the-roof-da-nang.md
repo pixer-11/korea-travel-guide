@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: da-nang-the-roof-da-nang
-srcHash: 'd651b7a4ae59'
+srcHash: 'ba32fb607790'
 title: '더 루프(The Roof): 다낭 여행 가이드(4.8★)'
 description: 더 루프 다낭(The Roof - Da Nang)은 베트남 동해를 따라 뻗은 해변 도로, 안하이(An Hải)의 1a Võ Nguyên Giáp에 자리한 중간 가격대의 칵테일 바입니다. 평점 4.8★(리뷰 2,091개)를 받은 이곳의 방문객 후기와 영업시간, 이용 팁을 정리했습니다.
 quickAnswer: 더 루프 다낭(The Roof - Da Nang)은 안하이(An Hải)의 1a Võ Nguyên Giáp에 있는 중간 가격대의 칵테일 바입니다. 베트남 동해를 따라 이어지는 해변 도로 위에 있습니다. 평일과 주말 모두 오후 2시부터 5시 사이가 가장 한산합니다. 가장 붐비는 주말 오후 8시부터 11시는 되도록 피하시는 편이 좋습니다.

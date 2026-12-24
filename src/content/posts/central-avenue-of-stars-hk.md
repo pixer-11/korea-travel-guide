@@ -1,10 +1,6 @@
 ---
 title: 'Avenue of Stars HK: Tsim Sha Tsui Travel Guide (4.4★)'
-description: >-
-  The Avenue of Stars sits on the Tsim Sha Tsui waterfront, a short walk from
-  Star Ferry Pier, with Bruce Lee's statue and dozens of handprint plaques
-  honoring Hong Kong cinema. 4.4★ (17,758 reviews) — what visitors say, hours,
-  and tips.
+description: The Avenue of Stars sits on the Tsim Sha Tsui waterfront, a short walk from Star Ferry Pier, with Bruce Lee's statue and dozens of handprint plaques honoring Hong Kong cinema. 4.4★ (17,758 reviews). What visitors say, hours, and tips.
 country: Hong Kong
 region: Tsim Sha Tsui
 category: attraction

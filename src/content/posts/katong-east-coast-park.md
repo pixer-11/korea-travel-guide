@@ -1,10 +1,6 @@
 ---
 title: 'East Coast Park: Katong Travel Guide (4.6★)'
-description: >-
-  East Coast Park is a long, open-24-hours strip of reclaimed beachfront on
-  Singapore's southeast coast, best reached via Katong/Marine Parade and best
-  enjoyed by bike, on skates, or over a plate of chilli crab. 4.6★ (32,358
-  reviews) — what visitors say, hours, and tips.
+description: East Coast Park is a long, open-24-hours strip of reclaimed beachfront on Singapore's southeast coast, best reached via Katong/Marine Parade and best enjoyed by bike, on skates, or over a plate of chilli crab. 4.6★ (32,358 reviews). What visitors say, hours, and tips.
 country: Singapore
 region: Katong
 category: attraction
@@ -54,38 +50,18 @@ place:
 tags:
   - katong
   - top attraction
-quickAnswer: >-
-  East Coast Park is a long, open-24-hours strip of reclaimed beachfront on
-  Singapore's southeast coast, best reached via Katong/Marine Parade and best
-  enjoyed by bike, on skates, or over a plate of chilli crab. Weekends from noon
-  to 11pm are the crush to avoid — aim for a weekday morning or a weeknight
-  instead. Budget half a day for the beach and bike path, longer if you're
-  settling in at one of the seafood restaurants.
+quickAnswer: East Coast Park is a long, open-24-hours strip of reclaimed beachfront on Singapore's southeast coast, best reached via Katong/Marine Parade and best enjoyed by bike, on skates, or over a plate of chilli crab. Weekends from noon to 11pm are the crush to avoid. Aim for a weekday morning or a weeknight instead. Budget half a day for the beach and bike path, longer if you're settling in at one of the seafood restaurants.
 faq:
   - q: How do I get to East Coast Park from Katong?
-    a: >-
-      It's a short taxi, bus, or bike ride from Katong along Marine Parade Road
-      — there's no MRT station right at the park, so most visitors combine a bus
-      with a walk or grab a bike at the park entrance.
+    a: It's a short taxi, bus, or bike ride from Katong along Marine Parade Road. There's no MRT station right at the park, so most visitors combine a bus with a walk or grab a bike at the park entrance.
   - q: What's the best time to visit to avoid crowds?
-    a: >-
-      Weekday mornings before 10am are calmest. Avoid Saturday and Sunday
-      between 12pm and 11pm, which is consistently the busiest stretch.
+    a: Weekday mornings before 10am are calmest. Avoid Saturday and Sunday between 12pm and 11pm, which is consistently the busiest stretch.
   - q: How long should I spend at East Coast Park?
-    a: >-
-      Plan on at least half a day if you want to cycle a section and eat at a
-      hawker centre; a full day if you're adding water sports or a sit-down
-      seafood dinner.
+    a: Plan on at least half a day if you want to cycle a section and eat at a hawker centre; a full day if you're adding water sports or a sit-down seafood dinner.
   - q: What should I eat there?
-    a: >-
-      Head to East Coast Lagoon Food Village for barbecued stingray and satay,
-      or one of the park's seafood restaurants for chilli crab and black pepper
-      crab.
+    a: Head to East Coast Lagoon Food Village for barbecued stingray and satay, or one of the park's seafood restaurants for chilli crab and black pepper crab.
   - q: Is the park open at night?
-    a: >-
-      Yes, East Coast Park is open 24 hours every day, and evenings are actually
-      one of the more comfortable times to visit thanks to cooler air and sunset
-      views.
+    a: Yes, East Coast Park is open 24 hours every day, and evenings are actually one of the more comfortable times to visit thanks to cooler air and sunset views.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-10'

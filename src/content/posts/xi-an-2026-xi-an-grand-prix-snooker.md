@@ -19,9 +19,9 @@ faq:
   - q: How do I get to Xi'an for the tournament?
     a: Xi'an Xianyang International Airport serves the city, and China's high-speed rail network connects Xi'an to Beijing, Chengdu, and other major hubs in a few hours.
   - q: Which days should I attend if I want to see top players?
-    a: Early rounds — the first two or three days — offer the widest field of professionals, since it's a knockout format. By the semifinals and final on October 4, only the tournament's strongest performers remain, and seats for those late sessions are the hardest to get.
+    a: Early rounds (the first two or three days) offer the widest field of professionals, since it's a knockout format. By the semifinals and final on October 4, only the tournament's strongest performers remain, and seats for those late sessions are the hardest to get.
   - q: Does the tournament overlap with any local holidays?
-    a: Yes — the October 1–4 window falls inside China's National Day holiday, one of the busiest domestic travel periods of the year, when trains, flights, and hotels in Xi'an fill up.
+    a: Yes, the October 1–4 window falls inside China's National Day holiday, one of the busiest domestic travel periods of the year, when trains, flights, and hotels in Xi'an fill up.
 aiGenerated: true
 draft: false
 eventRecurring: true

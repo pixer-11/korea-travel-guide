@@ -33,14 +33,7 @@ place:
 tags:
   - los angeles
   - trendy cafe
-quickAnswer: >-
-  This location of Urth Caffè sits in the Arts District at 459 S Hewitt St, a
-  bright, plant-draped café known for organic coffee, oversized pastry cases,
-  and a patio that's usually packed. It's open daily from 7am (closing at 10pm
-  Sun–Thu, 11pm Fri–Sat), and the calmest window is a weekday mid-morning right
-  after opening, before the brunch rush builds. Expect to spend 45 minutes to an
-  hour, and go in with cash or card ready — this is a very popular stop, not a
-  hidden find.
+quickAnswer: This location of Urth Caffè sits in the Arts District at 459 S Hewitt St, a bright, plant-draped café known for organic coffee, oversized pastry cases, and a patio that's usually packed. It's open daily from 7am (closing at 10pm Sun–Thu, 11pm Fri–Sat), and the calmest window is a weekday mid-morning right after opening, before the brunch rush builds. Expect to spend 45 minutes to an hour, and go in with cash or card ready. This is a very popular stop, not a hidden find.
 faq:
   - q: What are the opening hours at the Arts District Urth Caffè?
     a: >-

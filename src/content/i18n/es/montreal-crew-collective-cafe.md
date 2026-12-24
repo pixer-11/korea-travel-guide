@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: montreal-crew-collective-cafe
-srcHash: 'e797c25c4c73'
+srcHash: '97f2de21aab6'
 title: 'Crew Collective & Cafe: guía de viaje de Montreal (4.4★)'
 description: En el antiguo salón bancario del Royal Bank of Canada, en el 360 Rue Saint-Jacques del Viejo Montreal y a pocos pasos del metro Square-Victoria–OACI, se encuentra Crew Collective & Cafe, una cafetería que también funciona como espacio de coworking. Tiene una valoración de 4.4★ (6,393 reseñas). Aquí encontrará las opiniones de los visitantes, el horario y algunos consejos.
 quickAnswer: Crew Collective & Cafe es una cafetería y espacio de coworking instalada en el antiguo salón bancario del Royal Bank of Canada. Está en el 360 Rue Saint-Jacques, en el Viejo Montreal (Vieux-Montréal), a poca distancia a pie del metro Square-Victoria–OACI. En la actualidad abre todos los días a las 8am. De martes a sábado cierra a las 8pm, mientras que el domingo y el lunes lo hace a las 6pm. Como tiene muchísimo éxito, conviene llegar a primera hora de la mañana si quiere conseguir mesa y fotografiar el techo sin gente.

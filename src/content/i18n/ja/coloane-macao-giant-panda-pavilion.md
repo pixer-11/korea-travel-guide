@@ -1,7 +1,7 @@
 ---
 lang: ja
 slug: coloane-macao-giant-panda-pavilion
-srcHash: '1c71497a6ead'
+srcHash: '08d866598688'
 title: マカオ・ジャイアントパンダ館：コロアン観光ガイド（4.5★）
 description: コタイの カジノ街から南へバスですぐのコロアン地区。Estrada de Seac Pai Van沿いの石排灣郊野公園内にあるマカオ・ジャイアントパンダ館を、4.5★（2,051件のレビュー）の口コミをもとに、開館時間や見学のコツとあわせてご紹介します。
 quickAnswer: マカオ・ジャイアントパンダ館（Macao Giant Panda Pavilion）は、コタイのカジノ街から南へバスで少し走ったコロアン地区にあります。場所はEstrada de Seac Pai Van沿いの石排灣郊野公園（Seac Pai Van Park）の中です。開館は火曜〜日曜の午前10時〜午後1時と午後2時〜午後5時で、月曜は休館です。パンダが眠っていることの多い夕方は避け、食事をしたり動き回ったりする姿をよく見られる午前10時に訪れるのがおすすめです。

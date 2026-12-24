@@ -1,7 +1,7 @@
 ---
 lang: ja
 slug: tbilisi-bridge-of-love
-srcHash: '65117682ffae'
+srcHash: '936d138a2c52'
 title: トビリシ「愛の橋（Bridge Of Love）」旅行ガイド（4.5★）
 description: 愛の橋（Bridge Of Love）は、トビリシ旧市街の硫黄温泉街アバノトゥバニ、アバノ通り31番地（31 Abano St）にあります。評価は4.5★（565件のレビュー）です。訪れた人の声や営業時間、訪問のコツをまとめました。
 quickAnswer: 愛の橋（Bridge Of Love）があるのは、トビリシ旧市街の硫黄温泉街アバノトゥバニ（Abanotubani）、アバノ通り31番地（31 Abano St）です。レグヴタヘヴィ渓谷（Leghvtakhevi）を流れる小川にかかる、短い歩道橋です。Googleの情報では現在24時間開放となっており、見学は15〜20分あれば十分です。浴場や渓谷の滝と合わせて巡り、ナリカラ要塞まで歩いて登るプランがおすすめです。

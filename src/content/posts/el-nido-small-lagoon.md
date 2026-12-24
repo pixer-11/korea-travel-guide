@@ -1,11 +1,6 @@
 ---
 title: 'Small Lagoon: El Nido Travel Guide (4.9★)'
-description: >-
-  Small Lagoon sits inside Bacuit Bay off Miniloc Island, only reachable by boat
-  as part of El Nido's Tour A. Go early, before the mid-morning convoy of
-  island-hopping boats arrives, and paddle a kayak through the narrow limestone
-  gap into the enclosed pool beyond. 4.9★ (320 reviews) — what visitors say,
-  hours, and tips.
+description: Small Lagoon sits inside Bacuit Bay off Miniloc Island, only reachable by boat as part of El Nido's Tour A. Go early, before the mid-morning convoy of island-hopping boats arrives, and paddle a kayak through the narrow limestone gap into the enclosed pool beyond. 4.9★ (320 reviews). What visitors say, hours, and tips.
 country: Philippines
 region: El Nido
 category: hidden-gem
@@ -37,12 +32,7 @@ place:
 tags:
   - el nido
   - hidden gem
-quickAnswer: >-
-  Small Lagoon sits inside Bacuit Bay off Miniloc Island, only reachable by boat
-  as part of El Nido's Tour A. Go early, before the mid-morning convoy of
-  island-hopping boats arrives, and paddle a kayak through the narrow limestone
-  gap into the enclosed pool beyond. Bring reef-safe sunscreen, water shoes, and
-  cash for kayak rental — there's no dock, road, or shop out here.
+quickAnswer: Small Lagoon sits inside Bacuit Bay off Miniloc Island, only reachable by boat as part of El Nido's Tour A. Go early, before the mid-morning convoy of island-hopping boats arrives, and paddle a kayak through the narrow limestone gap into the enclosed pool beyond. Bring reef-safe sunscreen, water shoes, and cash for kayak rental. There's no dock, road, or shop out here.
 faq:
   - q: How do I get to Small Lagoon?
     a: >-

@@ -1,10 +1,6 @@
 ---
 title: 'Shing Kee Noodles: Where to Eat in Sha Tin (4.2★)'
-description: >-
-  Shing Kee Noodles is a bare-bones Cantonese noodle shop tucked into the old
-  Lek Yuen Estate market in Sha Tin, known for wonton noodles, congee and roast
-  meats served on battered tin tables. 4.2★ (1,200 reviews) — what visitors say,
-  hours, and tips.
+description: Shing Kee Noodles is a bare-bones Cantonese noodle shop tucked into the old Lek Yuen Estate market in Sha Tin, known for wonton noodles, congee and roast meats served on battered tin tables. 4.2★ (1,200 reviews). What visitors say, hours, and tips.
 country: Hong Kong
 region: Sha Tin
 category: restaurant

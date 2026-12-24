@@ -1,6 +1,6 @@
 ---
 title: "The Jungle café: Cairo Travel Guide (4.4★)"
-description: "The Jungle café is a budget-friendly coffee shop at 7 Emad El-Deen Street in downtown Cairo's Azbakeya district, a short walk from Orabi metro station (Line 1). 4.4★ (942 reviews) — what visitors say, hours, and tips."
+description: The Jungle café is a budget-friendly coffee shop at 7 Emad El-Deen Street in downtown Cairo's Azbakeya district, a short walk from Orabi metro station (Line 1). 4.4★ (942 reviews). What visitors say, hours, and tips.
 country: "Egypt"
 region: "Cairo"
 category: "trendy"

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: akhaltsikhe-samtskhe-javakheti-history-museum
-srcHash: '179ea3a77097'
+srcHash: 'ee37ba2329c3'
 title: 'Museo de Historia de Samtsje-Yavajeti: guía de viaje de Ajaltsije'
 description: En el interior del restaurado complejo del castillo de Rabati, en Ajaltsije, se encuentra el Museo de Historia de Samtsje-Yavajeti. Con una valoración de 4.7★ (225 reseñas), le contamos qué opinan los visitantes, cuáles son sus horarios y algunos consejos prácticos.
 quickAnswer: En el interior del restaurado complejo del castillo de Rabati, en Ajaltsije, se encuentra el Museo de Historia de Samtsje-Yavajeti. Su recorrido abarca la historia de la región desde los hallazgos de la Edad del Bronce hasta la época de los señores Jakeli y los siglos de dominio otomano. Actualmente abre de martes a domingo, de 10am a 6pm, y cierra los lunes. Conviene reservar entre 1 y 1.5 horas para la visita y completarla con un paseo por las murallas de Rabati.

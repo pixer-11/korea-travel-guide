@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: aswan-king-jamaica-restaurant-cafe-best-restaurant-in-aswan
-srcHash: 'f09bc399171b'
+srcHash: '158428820626'
 title: 'King Jamaica Restaurant & Café, «el mejor restaurante de Asuán»: guía de viaje'
 description: En la isla Elefantina, a un breve trayecto en barca desde la Corniche de Asuán, se encuentra King Jamaica Restaurant & Café, que se presenta como «el mejor restaurante de Asuán». Con 4.7★ (1,729 reseñas), le contamos qué opinan los visitantes, sus horarios y algunos consejos prácticos.
 quickAnswer: King Jamaica Restaurant & Café, que se anuncia como «el mejor restaurante de Asuán», está en la isla Elefantina, a un breve trayecto en barca desde la Corniche de Asuán, al otro lado del Nilo. Actualmente abre todos los días de 8am–3am. Los momentos más tranquilos son entre semana de 8am–10am y los fines de semana de 8am–12pm. La mayor afluencia se concentra los fines de semana de 6pm–11pm.

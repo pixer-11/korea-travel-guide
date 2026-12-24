@@ -1,9 +1,6 @@
 ---
 title: 'The Cotai Strip: Travel Guide (4.7★)'
-description: >-
-  The Cotai Strip in Cotai, Macau, is the row of giant hotel-casino resorts
-  along Estrada do Istmo, and the best time to see it is after dark when the
-  façades light up. 4.7★ (289 reviews) — what visitors say, hours, and tips.
+description: The Cotai Strip in Cotai, Macau, is the row of giant hotel-casino resorts along Estrada do Istmo, and the best time to see it is after dark when the façades light up. 4.7★ (289 reviews). What visitors say, hours, and tips.
 country: Macau
 region: Cotai
 category: attraction

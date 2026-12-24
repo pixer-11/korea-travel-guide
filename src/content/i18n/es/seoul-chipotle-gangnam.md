@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: seoul-chipotle-gangnam
-srcHash: '8e32d55f1305'
+srcHash: '540ca8da28ae'
 title: 'Chipotle Gangnam: guía de viaje de Seúl'
-description: Chipotle Gangnam, en Seúl (Corea del Sur), es uno de los locales más nuevos y comentados de la ciudad. Le contamos qué es, dónde se encuentra y cómo visitarlo.
+description: Chipotle Gangnam es el primer restaurante que la cadena abre en Asia.
 quickAnswer: 'Chipotle Gangnam es el primer restaurante que la cadena abre en Asia. Inauguró sus puertas a principios de septiembre de 2026 en Gangnam, uno de los distritos de Seúl. Se trata de un local piloto gestionado en régimen de empresa conjunta que se ha hecho viral en las redes sociales coreanas, y hay quien habla de esperas de hasta tres horas: conviene llegar temprano o ir preparado para hacer cola. Antes de desplazarse, consulte el horario vigente y si existe alguna forma de reservar.'
 faq:
   - q: ¿Dónde se encuentra exactamente Chipotle Gangnam?

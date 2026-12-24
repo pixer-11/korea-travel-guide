@@ -1,9 +1,6 @@
 ---
 title: 'Murugan Hill Temple: Bukit Timah Travel Guide (4.7★)'
-description: >-
-  Murugan Hill Temple sits on Upper Bukit Timah Road in the Bukit Timah
-  district, tucked against the base of the hill near the nature reserve. 4.7★
-  (1,342 reviews) — what visitors say, hours, and tips.
+description: Murugan Hill Temple sits on Upper Bukit Timah Road in the Bukit Timah district, tucked against the base of the hill near the nature reserve. 4.7★ (1,342 reviews). What visitors say, hours, and tips.
 country: Singapore
 region: Bukit Timah
 category: attraction

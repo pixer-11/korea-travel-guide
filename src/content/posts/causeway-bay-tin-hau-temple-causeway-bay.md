@@ -1,9 +1,6 @@
 ---
 title: 'Tin Hau Temple: Causeway Bay Travel Guide (4.0★)'
-description: >-
-  Tin Hau Temple sits on Tin Hau Temple Road, a short walk from Causeway Bay's
-  shopping chaos, open daily 9am–4pm. 4.0★ (330 reviews) — what visitors say,
-  hours, and tips.
+description: Tin Hau Temple sits on Tin Hau Temple Road, a short walk from Causeway Bay's shopping chaos, open daily 9am–4pm. 4.0★ (330 reviews). What visitors say, hours, and tips.
 country: Hong Kong
 region: Causeway Bay
 category: attraction
@@ -59,35 +56,18 @@ place:
 tags:
   - causeway bay
   - top attraction
-quickAnswer: >-
-  Tin Hau Temple sits on Tin Hau Temple Road, a short walk from Causeway Bay's
-  shopping chaos, open daily 9am–4pm. It's calmest right at opening, 9am–10am,
-  before the incense smoke thickens and weekend visitors arrive between 11am and
-  3pm. Budget 20–30 minutes — this is a small neighbourhood shrine, not a grand
-  complex.
+quickAnswer: Tin Hau Temple sits on Tin Hau Temple Road, a short walk from Causeway Bay's shopping chaos, open daily 9am–4pm. It's calmest right at opening, 9am–10am, before the incense smoke thickens and weekend visitors arrive between 11am and 3pm. Budget 20–30 minutes. This is a small neighbourhood shrine, not a grand complex.
 faq:
   - q: How do I get to Tin Hau Temple in Causeway Bay?
-    a: >-
-      Take the MTR Island Line to Tin Hau station and use Exit A2 — the temple
-      on Tin Hau Temple Road is about a two-minute walk from there.
+    a: Take the MTR Island Line to Tin Hau station and use Exit A2. The temple on Tin Hau Temple Road is about a two-minute walk from there.
   - q: What are the opening hours?
-    a: >-
-      The temple is open daily from 9am to 4pm. There's no late-afternoon or
-      evening access, so plan your visit within that window.
+    a: The temple is open daily from 9am to 4pm. There's no late-afternoon or evening access, so plan your visit within that window.
   - q: When is the quietest time to visit?
-    a: >-
-      Right at opening, 9am–10am, on both weekdays and weekends. Weekends get
-      busiest between 11am and 3pm, so avoid that window if you want a calmer
-      visit.
+    a: Right at opening, 9am–10am, on both weekdays and weekends. Weekends get busiest between 11am and 3pm, so avoid that window if you want a calmer visit.
   - q: Is there an entrance fee?
-    a: >-
-      No, entry is free. Small donation boxes are available if you'd like to
-      light incense or leave an offering.
+    a: No, entry is free. Small donation boxes are available if you'd like to light incense or leave an offering.
   - q: How long should I spend here?
-    a: >-
-      Most visitors spend 20–30 minutes. It's a small, single-hall temple rather
-      than a sprawling complex, so it's easy to combine with a visit to nearby
-      Victoria Park.
+    a: Most visitors spend 20–30 minutes. It's a small, single-hall temple rather than a sprawling complex, so it's easy to combine with a visit to nearby Victoria Park.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-30'

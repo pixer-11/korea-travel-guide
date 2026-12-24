@@ -1,9 +1,6 @@
 ---
 title: 'Xcaret Park: Playa del Carmen Travel Guide (4.8★)'
-description: >-
-  Xcaret Park is on the coast just south of Playa del Carmen, about an hour's
-  drive down Highway 307 from Cancun. 4.8★ (118,472 reviews) — what visitors
-  say, hours, and tips.
+description: Xcaret Park is on the coast just south of Playa del Carmen, about an hour's drive down Highway 307 from Cancun. 4.8★ (118,472 reviews). What visitors say, hours, and tips.
 country: Mexico
 region: Playa del Carmen
 category: attraction

@@ -1,9 +1,6 @@
 ---
 title: 'Aswan Museum: Travel Guide (4.0★)'
-description: >-
-  Aswan Museum sits at the southern tip of Elephantine Island in Aswan, across
-  the Nile from the Corniche. 4.0★ (423 reviews) — what visitors say, hours, and
-  tips.
+description: Aswan Museum sits at the southern tip of Elephantine Island in Aswan, across the Nile from the Corniche. 4.0★ (423 reviews). What visitors say, hours, and tips.
 country: Egypt
 region: Aswan
 category: attraction

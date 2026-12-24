@@ -1,9 +1,6 @@
 ---
 title: 'Kalan Minaret: Bukhara Travel Guide (4.9★)'
-description: >-
-  The Kalan Minaret rises 48 meters over Bukhara's old city at Khakikat Str. 9,
-  next to the Kalan Mosque and Mir-i-Arab Madrasa. 4.9★ (2,251 reviews) — what
-  visitors say, hours, and tips.
+description: The Kalan Minaret rises 48 meters over Bukhara's old city at Khakikat Str. 9, next to the Kalan Mosque and Mir-i-Arab Madrasa. 4.9★ (2,251 reviews). What visitors say, hours, and tips.
 country: Uzbekistan
 region: Bukhara
 category: attraction
@@ -79,13 +76,7 @@ place:
 tags:
   - bukhara
   - Po-i-Kalyan Complex
-quickAnswer: >-
-  The Kalan Minaret rises 48 meters over Bukhara's old city at Khakikat Str. 9,
-  next to the Kalan Mosque and Mir-i-Arab Madrasa. It's outdoor and open 24
-  hours, so go between 7am and 10am — the calmest window on both weekdays and
-  weekends — before tour buses fill the square from 1pm onward. Bring a
-  wide-angle lens or just tilt your head back; the minaret is best seen from
-  ground level, not climbed.
+quickAnswer: The Kalan Minaret rises 48 meters over Bukhara's old city at Khakikat Str. 9, next to the Kalan Mosque and Mir-i-Arab Madrasa. It's outdoor and open 24 hours, so go between 7am and 10am (the calmest window on both weekdays and weekends) before tour buses fill the square from 1pm onward. Bring a wide-angle lens or just tilt your head back; the minaret is best seen from ground level, not climbed.
 faq:
   - q: How do I get to the Kalan Minaret?
     a: >-

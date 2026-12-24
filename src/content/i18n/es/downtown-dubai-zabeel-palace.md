@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: downtown-dubai-zabeel-palace
-srcHash: 'ed01709fe9c8'
+srcHash: '007fc06d06b9'
 title: 'Palacio Zabeel: Guía de viaje del centro de Dubái (4,6★)'
 description: 'El Palacio Zabeel se encuentra en Za''abeel, al borde del centro de Dubái, y no es una atracción que se pueda visitar por dentro: se trata de la residencia de trabajo de la familia gobernante de Dubái. 4,6★ (2.708 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Palacio Zabeel se encuentra en Za'abeel, al borde del centro de Dubái. No es una atracción que se pueda visitar por dentro, ya que se trata de la residencia de trabajo de la familia gobernante de Dubái, así que los visitantes solo pueden verlo desde fuera, principalmente a lo largo de la calle Zaa'beel Palace Street, donde los jardines perimetrales y las palmeras se ven a través de las verjas. Al no haber entrada ni boletos, la pregunta sobre el "mejor momento" para ir en realidad tiene que ver con el tráfico y la luz, no con horarios de apertura. Ir a primera hora de la mañana o justo antes del atardecer permite conseguir las fotos más nítidas de la garita y los terrenos, sin el resplandor del mediodía.

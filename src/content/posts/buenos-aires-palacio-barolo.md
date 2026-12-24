@@ -1,10 +1,6 @@
 ---
 title: 'Palacio Barolo: Buenos Aires Travel Guide (4.6★)'
-description: >-
-  Palacio Barolo is a 1923 office tower at Av. de Mayo 1370 in Buenos Aires's
-  Monserrat/Congreso area, laid out after Dante's Divine Comedy, and you can
-  only see the upper floors and lighthouse on a guided tour. 4.6★ (30,237
-  reviews) — what visitors say, hours, and tips.
+description: Palacio Barolo is a 1923 office tower at Av. de Mayo 1370 in Buenos Aires's Monserrat/Congreso area, laid out after Dante's Divine Comedy, and you can only see the upper floors and lighthouse on a guided tour. 4.6★ (30,237 reviews). What visitors say, hours, and tips.
 country: Argentina
 region: Buenos Aires
 category: attraction

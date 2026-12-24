@@ -1,10 +1,6 @@
 ---
 title: 'La Malmaison: Cannes Travel Guide (4.3★)'
-description: >-
-  La Malmaison on La Croisette in Cannes is a small municipal art gallery inside
-  a former belle-époque hotel, open Tuesday through Sunday (closed Monday) with
-  a midday break from 1pm to 2pm. 4.3★ (505 reviews) — what visitors say, hours,
-  and tips.
+description: La Malmaison on La Croisette in Cannes is a small municipal art gallery inside a former belle-époque hotel, open Tuesday through Sunday (closed Monday) with a midday break from 1pm to 2pm. 4.3★ (505 reviews). What visitors say, hours, and tips.
 country: France
 region: Cannes
 category: attraction

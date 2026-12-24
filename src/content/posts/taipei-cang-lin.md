@@ -1,6 +1,6 @@
 ---
 title: 'Cang Lin: Taipei Travel Guide'
-description: 'Cang Lin in Taipei, Taiwan — a new/trending spot: what it is, where it is, and how to visit.'
+description: Cang Lin is a newly opened restaurant in Taipei's East District (Da'an/Xinyi commercial belt), best known for continuous service from 3:30 p.m.
 country: Taiwan
 region: Taipei
 category: trendy
@@ -41,9 +41,9 @@ That single detail solves a real problem for visitors: you can walk in at 4 p.m.
 
 Three policies define how a visit here actually works:
 
-- **No reservations** — it's walk-in only, so arrival time is your main lever
-- **No service fee** — the bill isn't padded with the standard percentage many Taipei restaurants add
-- **Pet-friendly** — dogs are allowed inside, unusual for a restaurant this newly buzzed-about
+- **No reservations**: it's walk-in only, so arrival time is your main lever
+- **No service fee**: the bill isn't padded with the standard percentage many Taipei restaurants add
+- **Pet-friendly**: dogs are allowed inside, unusual for a restaurant this newly buzzed-about
 
 The no-service-fee point matters more than it sounds. Plenty of trending Taipei restaurants quietly add a percentage to every check; Cang Lin skipping it keeps the experience closer to what you see on the counter.
 

@@ -1,9 +1,6 @@
 ---
 title: 'Golden Rider: Dresden Travel Guide (4.6★)'
-description: >-
-  The Golden Rider (Goldener Reiter) stands on Neustädter Markt in Dresden's
-  Neustadt, at the north end of the Augustusbrücke. 4.6★ (13,589 reviews) — what
-  visitors say, hours, and tips.
+description: The Golden Rider (Goldener Reiter) stands on Neustädter Markt in Dresden's Neustadt, at the north end of the Augustusbrücke. 4.6★ (13,589 reviews). What visitors say, hours, and tips.
 country: Germany
 region: Dresden
 category: hidden-gem

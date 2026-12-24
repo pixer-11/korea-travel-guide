@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hobart-salamanca-arts-centre
-srcHash: 'a65dd2cfb9d3'
+srcHash: '0f56cdd0e13c'
 title: 'Salamanca Arts Centre: guía de viaje de Hobart (4.6★)'
 description: 'En el número 77 de Salamanca Place, en Battery Point (Hobart), un conjunto de almacenes de arenisca del siglo XIX alberga hoy galerías, talleres de artistas, teatros y pequeñas tiendas: es el Salamanca Arts Centre. Con una valoración de 4.6★ (297 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos útiles.'
 quickAnswer: El Salamanca Arts Centre ocupa varios almacenes de arenisca del siglo XIX situados en el 77 de Salamanca Place, en Battery Point (Hobart). Hoy sus muros acogen galerías, talleres de artistas, teatros y pequeñas tiendas. Actualmente abre todos los días de 9am–5pm, así que conviene reservar una o dos horas con luz de día. La visita se completa bien con el mercado de los sábados que se instala a sus puertas (Salamanca Market) o con un paseo escaleras arriba por Kelly's Steps hasta Battery Point.

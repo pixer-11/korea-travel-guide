@@ -1,6 +1,6 @@
 ---
 title: "Mount Ainslie Lookout: Canberra Travel Guide (4.7★)"
-description: "Mount Ainslie Lookout is Canberra's best-known city viewpoint, reached by Mount Ainslie Drive with a car park right at the summit, or on foot via the Kokoda Track Memorial Walk from behind the Australian War Memorial. 4.7★ (5,847 reviews) — what visitors say, hours, and tips."
+description: Mount Ainslie Lookout is Canberra's best-known city viewpoint, reached by Mount Ainslie Drive with a car park right at the summit, or on foot via the Kokoda Track Memorial Walk from behind the Australian War Memorial. 4.7★ (5,847 reviews). What visitors say, hours, and tips.
 country: "Australia"
 region: "Canberra"
 category: "attraction"

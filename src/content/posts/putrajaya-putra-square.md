@@ -1,10 +1,6 @@
 ---
 title: 'Putra Square: Putrajaya Travel Guide (4.6★)'
-description: >-
-  Putra Square (Dataran Putra) is the circular ceremonial plaza in Presint 1,
-  Putrajaya, set between the pink-domed Putra Mosque and Perdana Putra, the
-  Prime Minister's office. 4.6★ (5,446 reviews) — what visitors say, hours, and
-  tips.
+description: Putra Square (Dataran Putra) is the circular ceremonial plaza in Presint 1, Putrajaya, set between the pink-domed Putra Mosque and Perdana Putra, the Prime Minister's office. 4.6★ (5,446 reviews). What visitors say, hours, and tips.
 country: Malaysia
 region: Putrajaya
 category: hidden-gem

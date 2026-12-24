@@ -30,7 +30,7 @@ faq:
   - q: How much are tickets and where do I buy them?
     a: Prices and tiers varied by tier and release date. Tickets were sold through the festival's official website and its verified ticketing partners, not third-party resellers.
   - q: Is Ancol worth visiting beyond the festival?
-    a: Yes — the same coastal complex holds Ancol Dreamland's beachfront, the Dunia Fantasi theme park, and Sea World Jakarta, all a short ride from the venue.
+    a: Yes, the same coastal complex holds Ancol Dreamland's beachfront, the Dunia Fantasi theme park, and Sea World Jakarta, all a short ride from the venue.
 aiGenerated: true
 draft: false
 eventRecurring: true

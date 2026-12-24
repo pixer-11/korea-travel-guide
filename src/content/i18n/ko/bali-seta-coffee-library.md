@@ -1,9 +1,9 @@
 ---
 lang: ko
 slug: bali-seta-coffee-library
-srcHash: 'ef814084826e'
+srcHash: '67c1c877036d'
 title: '세타 커피 라이브러리: 발리 여행 가이드'
-description: 인도네시아 발리에 새로 생긴 화제의 장소, 세타 커피 라이브러리(Seta Coffee Library)를 소개합니다. 어떤 곳인지, 위치는 어디인지, 어떻게 방문하면 되는지 알려드립니다.
+description: 세타 커피 라이브러리는 우붓(Ubud) 중심가의 즐란 라야 펭고세칸(Jl. Raya Pengosekan)에 자리한, 책으로 둘러싸인 스페셜티 커피 카페입니다.
 quickAnswer: 세타 커피 라이브러리는 우붓(Ubud) 중심가의 즐란 라야 펭고세칸(Jl. Raya Pengosekan)에 자리한, 책으로 둘러싸인 스페셜티 커피 카페입니다. 몽키 포레스트(Monkey Forest)와 우붓 중심 거리에서 걷거나 스쿠터로 잠깐이면 닿을 거리에 있습니다. 사누르(Sanur)에 있는 세타 커피 스튜디오(Seta Coffee Studio) 팀이 두 번째로 연 매장이라, 정성껏 내린 커피에 집중하는 것은 그대로이면서도 좀 더 조용한 독서실 같은 분위기를 기대할 수 있습니다. 문을 연 지 얼마 되지 않은 만큼, 방문 전에 현재 영업시간과 예약 필요 여부를 확인해보시길 권합니다.
 faq:
   - q: 세타 커피 라이브러리는 정확히 어디에 있나요?

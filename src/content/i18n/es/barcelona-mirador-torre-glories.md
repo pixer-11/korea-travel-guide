@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: barcelona-mirador-torre-glories
-srcHash: 'f0f175fce02a'
+srcHash: '534fa5e7a114'
 title: 'Mirador Torre Glòries: guía de viaje de Barcelona (4.6★)'
 description: 'El Mirador Torre Glòries, el observatorio más reciente de Barcelona, se encuentra a 125 metros de altura en la reluciente torre con forma de bala que Jean Nouvel levantó en la Avinguda Diagonal. Valoración de 4.6★ (5,461 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: Inaugurado hace poco, el Mirador Torre Glòries es el observatorio más reciente de Barcelona y se sitúa a 125 metros de altura en la reluciente torre con forma de bala que Jean Nouvel diseñó en la Avinguda Diagonal. Abre todos los días de 10am a 10pm. Las horas más tranquilas son, entre semana, de 8pm a 10pm, justo cuando empiezan a encenderse las luces de la ciudad. Si reserva en línea una entrada con hora asignada, se ahorrará la cola de la planta baja.

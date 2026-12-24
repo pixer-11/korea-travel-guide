@@ -1,6 +1,6 @@
 ---
 title: "Peak 2 Peak: Whistler Travel Guide (4.8★)"
-description: "Peak 2 Peak is the gondola linking Whistler and Blackcomb mountains above Whistler Village, BC. 4.8★ (3,982 reviews) — what visitors say, hours, and tips."
+description: Peak 2 Peak is the gondola linking Whistler and Blackcomb mountains above Whistler Village, BC. 4.8★ (3,982 reviews). What visitors say, hours, and tips.
 country: "Canada"
 region: "Whistler"
 category: "attraction"

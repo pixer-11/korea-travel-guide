@@ -1,7 +1,7 @@
 ---
 lang: ja
 slug: segovia-mirador-del-acueducto
-srcHash: '1e1d078bf0e3'
+srcHash: 'c12d4540bc5f'
 title: 水道橋展望台（Mirador del Acueducto）：セゴビア旅行ガイド（4.8★）
 description: 水道橋展望台は、セゴビア旧市街のサン・フアン通りにある小さなビューポイントです。評価は4.8★（口コミ232件）。訪れた人の声や営業時間、訪問のコツをご紹介します。
 quickAnswer: 水道橋展望台（Mirador del Acueducto）は、セゴビア旧市街のサン・フアン通り（Calle San Juan）にある小さなビューポイントです。アソゲホ広場（Plaza del Azoguejo）の上に連なる古代ローマ水道橋の花崗岩のアーチを、横から見通すことができます。Googleでは現在24時間営業と表示されています。平日は午後8時〜9時ごろがもっとも空いています。週末は午前8時〜9時、午前10時〜午後12時、午後3時〜9時の時間帯を避けるのがおすすめです。

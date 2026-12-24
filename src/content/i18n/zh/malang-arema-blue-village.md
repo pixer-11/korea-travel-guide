@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: malang-arema-blue-village
-srcHash: '2b7dba360458'
+srcHash: '456df181ffda'
 title: 阿雷马蓝色村：玛琅旅行指南（4.4★）
 description: 阿雷马蓝色村（Arema Blue Village）是玛琅市中心Kiduldalem街区里的一座小甘榜，为了向本地足球俱乐部Arema FC致敬，村里的墙壁、楼梯和屋顶全被刷成了钴蓝色。评分4.4★（961条评价），游客口碑、开放时间与游玩贴士一网打尽。
 quickAnswer: 阿雷马蓝色村（Arema Blue Village）坐落在玛琅市中心的Kiduldalem街区，是一座由彩绘小巷组成的小甘榜。为了向本地足球俱乐部Arema FC致敬，村里每一面墙、每一级台阶、每一片屋顶都刷上了钴蓝色。步行逛一圈大约需要30-45分钟，最好挑工作日的上午前往，那时巷子里清静，光线也最适合拍照。村子免费开放，不过村民设有一个小小的捐款箱，用来维护墙面油漆，随手投一点也是心意。

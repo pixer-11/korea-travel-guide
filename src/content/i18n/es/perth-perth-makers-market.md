@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: perth-perth-makers-market
-srcHash: '04ae3e9f0ddd'
+srcHash: 'aff3e6583174'
 title: 'Perth Makers Market: guía de viaje (4.6★)'
 description: En el 58 de Duncraig Rd, en Applecross, se celebra Perth Makers Market, un pequeño mercado de artículos hechos a mano situado en la orilla sur del río Swan, a unos 15–20 minutos en coche del centro de Perth. Tiene una valoración de 4.6★ (194 reseñas). Le contamos qué opinan los visitantes, los horarios y algunos consejos.
 quickAnswer: En el 58 de Duncraig Rd, en Applecross, se celebra Perth Makers Market, un pequeño mercado de artículos hechos a mano. Se encuentra en la orilla sur del río Swan, a unos 15–20 minutos en coche del centro de Perth. Como no abre a diario, sino en fechas concretas, conviene consultar las últimas publicaciones de los organizadores antes de ir. La visita puede completarse con un paseo por la ribera de Applecross.

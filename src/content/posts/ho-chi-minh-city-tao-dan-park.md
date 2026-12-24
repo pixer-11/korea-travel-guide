@@ -1,11 +1,6 @@
 ---
 title: 'Tao Dan Park: Ho Chi Minh City Travel Guide (4.5★)'
-description: >-
-  Tao Dan Park is a shaded, tree-canopied public park in District 1, a 10-15
-  minute walk from Ben Thanh Market — great for a calm stroll or
-  people-watching, best visited on weekday mornings (7am-3pm quietest) or, on
-  weekends, during the 1pm-3pm lull. 4.5★ (15,737 reviews) — what visitors say,
-  hours, and tips.
+description: Tao Dan Park is a shaded, tree-canopied public park in District 1, a 10-15 minute walk from Ben Thanh Market, great for a calm stroll or people-watching, best visited on weekday mornings (7am-3pm quietest) or, on weekends, during the 1pm-3pm lull. 4.5★ (15,737 reviews). What visitors say, hours, and tips.
 country: Vietnam
 region: Ho Chi Minh City
 category: attraction
@@ -71,11 +66,7 @@ place:
 tags:
   - ho chi minh city
   - park
-quickAnswer: >-
-  Tao Dan Park is a shaded, tree-canopied public park in District 1, a 10-15
-  minute walk from Ben Thanh Market — great for a calm stroll or
-  people-watching, best visited on weekday mornings (7am-3pm quietest) or, on
-  weekends, during the 1pm-3pm lull. It's open daily 7am-10pm and free to enter.
+quickAnswer: Tao Dan Park is a shaded, tree-canopied public park in District 1, a 10-15 minute walk from Ben Thanh Market, great for a calm stroll or people-watching, best visited on weekday mornings (7am-3pm quietest) or, on weekends, during the 1pm-3pm lull. It's open daily 7am-10pm and free to enter.
 faq:
   - q: How do I get to Tao Dan Park?
     a: >-

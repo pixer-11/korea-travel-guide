@@ -1,6 +1,6 @@
 ---
 title: Upstairs in Ho Chi Minh City
-description: 'Upstairs in Ho Chi Minh City, Vietnam — a new/trending spot: what it is, where it is, and how to visit.'
+description: Upstairs is a small, reservation-only fine-dining room in Ho Chi Minh City serving a modern Vietnamese tasting menu rooted in central Vietnamese cuisine — it picked up its first MICHELIN Star in the 2026 guide after just 18 months open.
 country: Vietnam
 region: Ho Chi Minh City
 category: restaurant
@@ -17,7 +17,7 @@ tags:
 quickAnswer: Upstairs is a small, reservation-only fine-dining room in Ho Chi Minh City serving a modern Vietnamese tasting menu rooted in central Vietnamese cuisine — it picked up its first MICHELIN Star in the 2026 guide after just 18 months open. Book well ahead, arrive on time, and set aside a full evening (roughly two to three hours) for the tasting menu experience.
 faq:
   - q: Do I need a reservation for Upstairs?
-    a: Yes — treat it as essential. After receiving a MICHELIN Star in the 2026 guide, demand for tables has likely risen sharply, so book as far ahead as possible through the restaurant's official channel.
+    a: Yes, treat it as essential. After receiving a MICHELIN Star in the 2026 guide, demand for tables has likely risen sharply, so book as far ahead as possible through the restaurant's official channel.
   - q: How much does a meal at Upstairs cost?
     a: Exact pricing isn't fixed here since tasting menus at newly starred restaurants often get revised; check the restaurant's own site or reservation platform for current tasting-menu pricing before booking.
   - q: How long should I plan for dinner?

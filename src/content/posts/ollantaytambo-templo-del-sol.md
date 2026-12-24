@@ -1,9 +1,6 @@
 ---
 title: 'Templo del sol: Ollantaytambo Travel Guide (4.8★)'
-description: >-
-  The Templo del sol sits at the top of the Inca terraces of the Ollantaytambo
-  archaeological site in Peru's Sacred Valley, a short walk from the town's main
-  plaza. 4.8★ (1,018 reviews) — what visitors say, hours, and tips.
+description: The Templo del sol sits at the top of the Inca terraces of the Ollantaytambo archaeological site in Peru's Sacred Valley, a short walk from the town's main plaza. 4.8★ (1,018 reviews). What visitors say, hours, and tips.
 country: Peru
 region: Ollantaytambo
 category: attraction

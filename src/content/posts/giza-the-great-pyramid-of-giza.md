@@ -1,6 +1,6 @@
 ---
 title: "The Great Pyramid of Giza: Travel Guide (4.7★)"
-description: "The Great Pyramid of Giza stands on the Giza Plateau in Al Haram, beside the village of Nazlet El-Semman on Cairo's western edge, and the best time to visit is right at the 7am opening or after 3pm. 4.7★ (31,809 reviews) — what visitors say, hours, and tips."
+description: The Great Pyramid of Giza stands on the Giza Plateau in Al Haram, beside the village of Nazlet El-Semman on Cairo's western edge, and the best time to visit is right at the 7am opening or after 3pm. 4.7★ (31,809 reviews). What visitors say, hours, and tips.
 country: "Egypt"
 region: "Giza"
 category: "attraction"

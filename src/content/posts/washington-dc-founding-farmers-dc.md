@@ -1,11 +1,6 @@
 ---
 title: 'Founding Farmers DC: Where to Eat in Washington DC'
-description: >-
-  Founding Farmers DC, at 1924 Pennsylvania Ave NW near Foggy Bottom/George
-  Washington University, is a farm-to-table American spot known for its
-  buttermilk biscuits, chicken and waffles, and all-day brunch — expect a wait,
-  since it's one of the most reviewed restaurants in the city (23,000+ reviews,
-  4.5 stars).
+description: Founding Farmers DC, at 1924 Pennsylvania Ave NW near Foggy Bottom/George Washington University, is a farm-to-table American spot known for its buttermilk biscuits, chicken and waffles, and all-day brunch. Expect a wait, since it's one of the most reviewed restaurants in the city (23,000+ reviews, 4.5 stars).
 country: United States
 region: Washington DC
 category: restaurant
@@ -48,38 +43,18 @@ place:
 tags:
   - washington dc
   - local restaurant
-quickAnswer: >-
-  Founding Farmers DC, at 1924 Pennsylvania Ave NW near Foggy Bottom/George
-  Washington University, is a farm-to-table American spot known for its
-  buttermilk biscuits, chicken and waffles, and all-day brunch — expect a wait,
-  since it's one of the most reviewed restaurants in the city (23,000+ reviews,
-  4.5 stars). Go on a weekday before noon or after 2pm to avoid the worst of the
-  crowds, and book ahead for weekend brunch.
+quickAnswer: Founding Farmers DC, at 1924 Pennsylvania Ave NW near Foggy Bottom/George Washington University, is a farm-to-table American spot known for its buttermilk biscuits, chicken and waffles, and all-day brunch. Expect a wait, since it's one of the most reviewed restaurants in the city (23,000+ reviews, 4.5 stars). Go on a weekday before noon or after 2pm to avoid the worst of the crowds, and book ahead for weekend brunch.
 faq:
   - q: Do I need a reservation at Founding Farmers DC?
-    a: >-
-      It's not strictly required, but it's strongly recommended for weekend
-      brunch (Friday-Sunday), when walk-in waits commonly run 30-45 minutes.
-      Weekday mornings and mid-afternoons are easier to walk into.
+    a: It's not strictly required, but it's strongly recommended for weekend brunch (Friday-Sunday), when walk-in waits commonly run 30-45 minutes. Weekday mornings and mid-afternoons are easier to walk into.
   - q: What's the closest Metro station?
-    a: >-
-      Foggy Bottom-GWU, served by the Blue, Orange, and Silver lines, is about a
-      5-10 minute walk from the restaurant at 1924 Pennsylvania Ave NW.
+    a: Foggy Bottom-GWU, served by the Blue, Orange, and Silver lines, is about a 5-10 minute walk from the restaurant at 1924 Pennsylvania Ave NW.
   - q: What should I order?
-    a: >-
-      The bread basket and chicken and waffles are signature orders, along with
-      the pot roast and mac and cheese for lunch or dinner. Brunch dishes are
-      served all day, not just mornings.
+    a: The bread basket and chicken and waffles are signature orders, along with the pot roast and mac and cheese for lunch or dinner. Brunch dishes are served all day, not just mornings.
   - q: How much does it cost?
-    a: >-
-      It's mid-range for DC — main dishes are moderately priced rather than
-      cheap, and a full brunch or dinner with a drink typically lands in the
-      mid-range bracket rather than budget or splurge territory.
+    a: It's mid-range for DC. Main dishes are moderately priced rather than cheap, and a full brunch or dinner with a drink typically lands in the mid-range bracket rather than budget or splurge territory.
   - q: What's nearby if I have to wait for a table?
-    a: >-
-      The Kennedy Center's riverside terrace and the Watergate complex are both
-      a short walk away, making for an easy stroll while you wait for a text
-      that your table's ready.
+    a: The Kennedy Center's riverside terrace and the Watergate complex are both a short walk away, making for an easy stroll while you wait for a text that your table's ready.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-19'

@@ -1,6 +1,6 @@
 ---
 title: 'Sankai by Nagaya: Istanbul Travel Guide'
-description: 'Sankai by Nagaya in Istanbul, Turkey — a new/trending spot: what it is, where it is, and how to visit.'
+description: Sankai by Nagaya is a Japanese omakase counter tucked inside the Bebek Hotel by The Stay, on Istanbul's Bosphorus-side Bebek neighbourhood, run by Michelin-starred chef Yoshizumi Nagaya.
 country: Turkey
 region: Istanbul
 category: trendy
@@ -16,16 +16,16 @@ heroImage:
 tags:
   - istanbul
   - new & trending
-quickAnswer: Sankai by Nagaya is a Japanese omakase counter tucked inside the Bebek Hotel by The Stay, on Istanbul's Bosphorus-side Bebek neighbourhood, run by Michelin-starred chef Yoshizumi Nagaya. It's a small, precision-driven dining experience rather than a walk-in spot — reserve ahead, and confirm current hours and seating times directly with the hotel before you go, since details change as the concept settles in.
+quickAnswer: Sankai by Nagaya is a Japanese omakase counter tucked inside the Bebek Hotel by The Stay, on Istanbul's Bosphorus-side Bebek neighbourhood, run by Michelin-starred chef Yoshizumi Nagaya. It's a small, precision-driven dining experience rather than a walk-in spot. Reserve ahead, and confirm current hours and seating times directly with the hotel before you go, since details change as the concept settles in.
 faq:
   - q: Where exactly is Sankai by Nagaya located?
     a: It's inside the Bebek Hotel by The Stay, in the Bebek neighbourhood on the European side of the Bosphorus in Istanbul, north of Ortaköy.
   - q: Do I need a reservation?
-    a: Yes — as a small counter-style omakase concept, seatings are limited, so book ahead through the Bebek Hotel rather than walking in.
+    a: Yes, as a small counter-style omakase concept, seatings are limited, so book ahead through the Bebek Hotel rather than walking in.
   - q: How much does it cost?
     a: Pricing hasn't been confirmed publicly at this stage; contact the hotel directly for current omakase pricing before you plan your visit.
   - q: What are the opening hours?
-    a: Hours aren't verified here — check directly with the Bebek Hotel by The Stay for current service times before heading over.
+    a: Hours aren't verified here. Check directly with the Bebek Hotel by The Stay for current service times before heading over.
   - q: How do I get to Bebek from central Istanbul?
     a: Taxi or ride-hail is easiest, taking roughly 30–40 minutes from Beyoğlu or the historic peninsula depending on traffic; Bosphorus-side buses along Cevdet Paşa Caddesi also serve the area, though there's no direct ferry pier at Bebek itself.
   - q: What else is worth doing nearby?

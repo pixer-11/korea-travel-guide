@@ -1,6 +1,6 @@
 ---
 title: "Museum Gardens: York Travel Guide (4.7★)"
-description: "Museum Gardens in York is a free botanical park on Museum Street, between Lendal Bridge and the River Ouse, a 10-minute walk from York station. 4.7★ (9,388 reviews) — what visitors say, hours, and tips."
+description: Museum Gardens in York is a free botanical park on Museum Street, between Lendal Bridge and the River Ouse, a 10-minute walk from York station. 4.7★ (9,388 reviews). What visitors say, hours, and tips.
 country: "United Kingdom"
 region: "York"
 category: "attraction"

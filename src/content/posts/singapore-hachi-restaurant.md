@@ -1,6 +1,6 @@
 ---
 title: 'Hachi Restaurant: Where to Eat in Singapore'
-description: 'Hachi Restaurant in Singapore, Singapore — a new/trending spot: what it is, where it is, and how to visit.'
+description: Hachi is a long-running ingredient-led omakase restaurant in Singapore that reopened in 2026 in a new 3,600-square-foot space in Keppel South Central, 27 years after its 1999 founding.
 country: Singapore
 region: Singapore
 category: restaurant
@@ -8,14 +8,14 @@ pubDate: '2026-08-19'
 tags:
   - singapore
   - new & trending
-quickAnswer: Hachi is a long-running ingredient-led omakase restaurant in Singapore that reopened in 2026 in a new 3,600-square-foot space in Keppel South Central, 27 years after its 1999 founding. It offers a kaiseki-inspired flow across main dining, a chef's counter, and semi-private rooms — book ahead and confirm current hours, seating options and pricing directly before visiting, since details are still settling after the relocation.
+quickAnswer: Hachi is a long-running ingredient-led omakase restaurant in Singapore that reopened in 2026 in a new 3,600-square-foot space in Keppel South Central, 27 years after its 1999 founding. It offers a kaiseki-inspired flow across main dining, a chef's counter, and semi-private rooms. Book ahead and confirm current hours, seating options and pricing directly before visiting, since details are still settling after the relocation.
 faq:
   - q: How do I get to Hachi Restaurant?
     a: It's in Keppel South Central on Singapore's southern waterfront, near the Keppel Bay/Harbourfront area. A taxi or ride-share from the CBD or Orchard Road is the most straightforward route in.
   - q: Do I need a reservation?
-    a: Yes. Ingredient-led omakase restaurants like this run almost entirely on advance bookings, and interest is likely to be high given the recent relocation — book ahead and specify if you want counter, main dining, or a semi-private room.
+    a: Yes. Ingredient-led omakase restaurants like this run almost entirely on advance bookings, and interest is likely to be high given the recent relocation. Book ahead and specify if you want counter, main dining, or a semi-private room.
   - q: What's on the menu?
-    a: There's no fixed menu — the format is progressive and ingredient-led, changing with what's in season, in a kaiseki-inspired course sequence. Confirm current offerings and pricing when you book.
+    a: There's no fixed menu. The format is progressive and ingredient-led, changing with what's in season, in a kaiseki-inspired course sequence. Confirm current offerings and pricing when you book.
   - q: How long has Hachi been open?
     a: It was founded in 1999, marking 27 years in business, and reopened in 2026 in its new Keppel South Central location after a nine-month hiatus.
   - q: What's nearby if I want to make a day of it?

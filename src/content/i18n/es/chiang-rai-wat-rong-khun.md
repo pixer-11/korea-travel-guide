@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: chiang-rai-wat-rong-khun
-srcHash: 'f607d2237007'
+srcHash: '9992f6f1f16a'
 title: 'Wat Rong Khun: guía de viaje de Chiang Rai'
 description: Wat Rong Khun, más conocido como el Templo Blanco, se encuentra a unos 13 km (20–25 minutos en coche) al sur del centro de Chiang Rai, en la carretera hacia Bangkok, y lo mejor es visitarlo justo a la apertura (alrededor de las 8am), antes de que lleguen los autobuses turísticos.
 quickAnswer: Wat Rong Khun, más conocido como el Templo Blanco, se encuentra a unos 13 km (20–25 minutos en coche) al sur del centro de Chiang Rai, en la carretera hacia Bangkok, y lo mejor es visitarlo justo a la apertura (alrededor de las 8am), antes de que lleguen los autobuses turísticos. Reserva entre 1 y 1.5 horas para cruzar el puente de espejos sobre el "Ciclo del Renacimiento", ver los murales del Ubosot y recorrer el pabellón dorado de los baños y la tienda de regalos. Se exige vestimenta modesta (hombros y rodillas cubiertos), y hay que tener en cuenta que sigue siendo un proyecto artístico activo y en evolución del artista Chalermchai Kositpipat, no una ruina antigua.
@@ -22,7 +22,7 @@ faq:
 
 Wat Rong Khun, conocido universalmente como el Templo Blanco, es uno de los lugares religiosos más fotografiados de Tailandia y se cuenta constantemente entre las principales atracciones de Chiang Rai (4.6 estrellas en casi 25,000 reseñas). A diferencia de los templos centenarios de Chiang Mai o Ayutthaya, este es una obra de arte viva: el artista tailandés Chalermchai Kositpipat comenzó a reconstruir un templo local en ruinas en 1997, financiándolo íntegramente con recursos propios y donaciones, y la construcción continúa hasta hoy.
 
-El yeso completamente blanco, incrustado con fragmentos de vidrio espejado, busca simbolizar la pureza de Buda, mientras que la superficie brillante representa la sabiduría iluminando el universo. Es realmente distinto a cualquier otro wat del país —una mezcla de santuario budista, instalación de arte surrealista y curiosidad de la cultura pop (busca las figuras de Predator, Kung Fu Panda y Superman incorporadas en los murales).
+El yeso completamente blanco, incrustado con fragmentos de vidrio espejado, busca simbolizar la pureza de Buda, mientras que la superficie brillante representa la sabiduría iluminando el universo. Es realmente distinto a cualquier otro wat del país: una mezcla de santuario budista, instalación de arte surrealista y curiosidad de la cultura pop (busca las figuras de Predator, Kung Fu Panda y Superman incorporadas en los murales).
 
 ## Cómo llegar
 

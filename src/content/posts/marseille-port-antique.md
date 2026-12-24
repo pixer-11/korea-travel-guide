@@ -53,14 +53,7 @@ place:
 tags:
   - marseille
   - hidden gem
-quickAnswer: >-
-  Jardin des Vestiges (Port Antique) is a small sunken park behind the Centre
-  Bourse shopping mall in Marseille's 1st arrondissement, where you can walk
-  right up to the actual Greek city walls and a stretch of Roman road, all set
-  below street level in a quiet green pocket. It's open Tuesday to Sunday,
-  9:30am–6pm (closed Monday), and needs only 20–30 minutes — fold it into a walk
-  from the Vieux-Port to Le Panier. Weekend afternoons draw the most people, so
-  an earlier start keeps it peaceful.
+quickAnswer: Jardin des Vestiges (Port Antique) is a small sunken park behind the Centre Bourse shopping mall in Marseille's 1st arrondissement, where you can walk right up to the actual Greek city walls and a stretch of Roman road, all set below street level in a quiet green pocket. It's open Tuesday to Sunday, 9:30am–6pm (closed Monday), and needs only 20–30 minutes. Fold it into a walk from the Vieux-Port to Le Panier. Weekend afternoons draw the most people, so an earlier start keeps it peaceful.
 faq:
   - q: How much time should I budget for Port Antique (Jardin des Vestiges)?
     a: >-

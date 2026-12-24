@@ -63,26 +63,15 @@ quickAnswer: >-
   well with a walk down Kerbau Road toward Tekka Centre or Serangoon Road.
 faq:
   - q: Can you go inside the Former House of Tan Teng Niah?
-    a: >-
-      No, it's a privately occupied commercial building today, so there's no
-      public interior access — visits are exterior/photo stops only.
+    a: No, it's a privately occupied commercial building today, so there's no public interior access. Visits are exterior/photo stops only.
   - q: How do I get there by MRT?
-    a: >-
-      Take the North East Line or Downtown Line to Little India MRT, exit E, and
-      walk about 5-8 minutes via Serangoon Road to Kerbau Road.
+    a: Take the North East Line or Downtown Line to Little India MRT, exit E, and walk about 5-8 minutes via Serangoon Road to Kerbau Road.
   - q: Is there an entrance fee?
-    a: >-
-      No, it's a public street-facing landmark with no ticket or gate; there's
-      no charge to view or photograph it.
+    a: No, it's a public street-facing landmark with no ticket or gate; there's no charge to view or photograph it.
   - q: How much time should I set aside?
-    a: >-
-      15-20 minutes is typical, since the highlight is the facade rather than an
-      interior exhibit.
+    a: 15-20 minutes is typical, since the highlight is the facade rather than an interior exhibit.
   - q: What else is nearby?
-    a: >-
-      Sri Veeramakaliamman Temple, Tekka Centre market, and Mustafa Centre are
-      all within a 5-10 minute walk, making it easy to combine into a longer
-      Little India walk.
+    a: Sri Veeramakaliamman Temple, Tekka Centre market, and Mustafa Centre are all within a 5-10 minute walk, making it easy to combine into a longer Little India walk.
 aiGenerated: true
 updatedDate: '2026-12-13'
 draft: false

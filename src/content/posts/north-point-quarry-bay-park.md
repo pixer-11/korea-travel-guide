@@ -1,9 +1,6 @@
 ---
 title: 'Quarry Bay Park: North Point Travel Guide (4.2★)'
-description: >-
-  Quarry Bay Park sits on the North Point waterfront along Hoi Tai Street, right
-  where Quarry Bay meets Kai Yuen Street's typhoon shelter. 4.2★ (1,658 reviews)
-  — what visitors say, hours, and tips.
+description: Quarry Bay Park sits on the North Point waterfront along Hoi Tai Street, right where Quarry Bay meets Kai Yuen Street's typhoon shelter. 4.2★ (1,658 reviews). What visitors say, hours, and tips.
 country: Hong Kong
 region: North Point
 category: attraction

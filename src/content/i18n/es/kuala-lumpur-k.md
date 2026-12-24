@@ -1,19 +1,19 @@
 ---
 lang: es
 slug: kuala-lumpur-k
-srcHash: 'd7d632f4c534'
+srcHash: '749be09c276d'
 title: 'K 圭: dónde comer en Kuala Lumpur'
-description: 'K 圭 en Kuala Lumpur, Malasia — un lugar nuevo y de moda: qué es, dónde está y cómo visitarlo.'
-quickAnswer: K 圭 (se pronuncia "Kei") es un restaurante japonés de inspiración kaiseki dentro de la ILHAM Tower, en Jalan Binjai, en el distrito financiero KLCC/Ampang de Kuala Lumpur, liderado por el chef Hidemichi Seki. Fue nombrado Mejor Restaurante Nuevo 2026 por Tatler gracias a su refinada propuesta de alta cocina japonesa con ingredientes recolectados localmente — reserva con antelación, viste de manera smart-casual y confirma directamente con el restaurante los horarios y turnos vigentes antes de ir, ya que un formato de menú degustación como este suele funcionar con turnos limitados y con horario fijo.
+description: K 圭 (se pronuncia "Kei") es un restaurante japonés de inspiración kaiseki dentro de la ILHAM Tower, en Jalan Binjai, en el distrito financiero KLCC/Ampang de Kuala Lumpur, liderado por el chef Hidemichi Seki.
+quickAnswer: K 圭 (se pronuncia "Kei") es un restaurante japonés de inspiración kaiseki dentro de la ILHAM Tower, en Jalan Binjai, en el distrito financiero KLCC/Ampang de Kuala Lumpur, liderado por el chef Hidemichi Seki. Fue nombrado Mejor Restaurante Nuevo 2026 por Tatler gracias a su refinada propuesta de alta cocina japonesa con ingredientes recolectados localmente. Reserva con antelación, viste de manera smart-casual y confirma directamente con el restaurante los horarios y turnos vigentes antes de ir, ya que un formato de menú degustación como este suele funcionar con turnos limitados y con horario fijo.
 faq:
   - q: ¿Dónde está exactamente K 圭?
     a: Dentro de la ILHAM Tower, en Jalan Binjai, en la zona de KLCC/Ampang, en el centro de Kuala Lumpur — cerca de las Torres Petronas y a poca distancia a pie de las estaciones de LRT KLCC y Ampang Park.
   - q: ¿Necesito reserva?
-    a: Sí. Al ser un restaurante de formato kaiseki que acaba de ganar el premio al Mejor Restaurante Nuevo 2026 de Tatler, las mesas tienen mucha demanda — reserva con la mayor antelación posible y confirma directamente con el restaurante tu horario de turno.
+    a: Sí. Al ser un restaurante de formato kaiseki que acaba de ganar el premio al Mejor Restaurante Nuevo 2026 de Tatler, las mesas tienen mucha demanda. Reserva con la mayor antelación posible y confirma directamente con el restaurante tu horario de turno.
   - q: ¿Qué tipo de comida sirven?
     a: Un menú japonés de varios tiempos de inspiración kaiseki, obra del chef Hidemichi Seki, que se distingue por el uso de ingredientes recolectados y de mercado malasios junto con la técnica japonesa tradicional. Los platos exactos cambian según la temporada, así que pregunta al restaurante por el menú vigente al reservar.
   - q: ¿Cuánto cuesta?
-    a: Aquí no se publica el precio, ya que probablemente varíe según el menú degustación de temporada — consulta directamente con el restaurante al reservar para conocer el precio actual del menú fijo antes de ir.
+    a: Aquí no se publica el precio, ya que probablemente varíe según el menú degustación de temporada. Consulta directamente con el restaurante al reservar para conocer el precio actual del menú fijo antes de ir.
   - q: ¿Qué puedo hacer cerca antes o después de la cena?
     a: Visita la ILHAM Gallery, en la misma torre, o da un paseo antes de la cena por el KLCC Park para ver las Torres Petronas y el espectáculo de fuentes al atardecer.
 ---
@@ -26,7 +26,7 @@ Lo que lo distingue localmente es la manera en que Seki incorpora ingredientes m
 
 ## Dónde encontrarlo
 
-K 圭 se encuentra dentro de la ILHAM Tower, la llamativa torre de oficinas diseñada por Foster + Partners en Jalan Binjai, justo en el punto de unión entre KLCC y la zona de Ampang Park. Esto es pleno centro de KL — un corto trayecto en taxi o servicio de transporte privado desde las Torres Petronas, y a distancia caminable desde las estaciones de LRT KLCC y Ampang Park si no te importan unos minutos a pie por la red de pasarelas elevadas que atraviesa este distrito de negocios.
+K 圭 se encuentra dentro de la ILHAM Tower, la llamativa torre de oficinas diseñada por Foster + Partners en Jalan Binjai, justo en el punto de unión entre KLCC y la zona de Ampang Park. Esto es pleno centro de KL: un corto trayecto en taxi o servicio de transporte privado desde las Torres Petronas, y a distancia caminable desde las estaciones de LRT KLCC y Ampang Park si no te importan unos minutos a pie por la red de pasarelas elevadas que atraviesa este distrito de negocios.
 
 La ILHAM Tower también alberga la ILHAM Gallery, uno de los mejores espacios de arte contemporáneo de KL, así que vale la pena incluir una visita temprana a la galería en la misma salida antes de bajar a cenar.
 
@@ -36,13 +36,13 @@ Espera el ritmo propio del kaiseki: los platos llegan en secuencia, cada uno peq
 
 Como toda la premisa del restaurante se sustenta en la recolección local junto con la técnica japonesa importada, es poco probable que dos visitas en semanas distintas se parezcan, lo cual es parte del atractivo si eres de los comensales a los que les gusta no saber exactamente qué viene a continuación.
 
-Aquí no vamos a inventar un menú ni una lista de precios — un restaurante de este nivel suele funcionar con un formato de menú degustación fijo que cambia según la temporada, y tanto la composición de los platos como el precio deben confirmarse directamente con el restaurante al reservar.
+Aquí no vamos a inventar un menú ni una lista de precios. Un restaurante de este nivel suele funcionar con un formato de menú degustación fijo que cambia según la temporada, y tanto la composición de los platos como el precio deben confirmarse directamente con el restaurante al reservar.
 
 ## Cuándo ir y cómo planificarlo
 
-Dado que el reconocimiento de Tatler llegó para 2026, trata esto como una mesa realmente muy solicitada en este momento — el tipo de premio que convierte una apertura discreta en una lista de espera de seis semanas casi de la noche a la mañana. Si tienes en mente una fecha específica, especialmente un viernes o sábado por la noche, empieza a intentar reservar con toda la antelación que permita el restaurante.
+Dado que el reconocimiento de Tatler llegó para 2026, trata esto como una mesa realmente muy solicitada en este momento: el tipo de premio que convierte una apertura discreta en una lista de espera de seis semanas casi de la noche a la mañana. Si tienes en mente una fecha específica, especialmente un viernes o sábado por la noche, empieza a intentar reservar con toda la antelación que permita el restaurante.
 
-Los turnos entre semana, cuando los restaurantes de estilo kaiseki suelen tener un único servicio temprano, tienden a ser más fáciles de conseguir. Confirma los días de apertura y los horarios de turno vigentes antes de viajar — un restaurante tan nuevo todavía puede estar ajustando su horario.
+Los turnos entre semana, cuando los restaurantes de estilo kaiseki suelen tener un único servicio temprano, tienden a ser más fáciles de conseguir. Confirma los días de apertura y los horarios de turno vigentes antes de viajar. Un restaurante tan nuevo todavía puede estar ajustando su horario.
 
 ## Cómo visitarlo como un local
 

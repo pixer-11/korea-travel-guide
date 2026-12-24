@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: almaty-almaty-museum-of-arts
-srcHash: '15ade5322e2c'
+srcHash: '1ee6df1e8801'
 title: 'Museo de Arte de Almaty: guía de viaje (4.6★)'
 description: El Museo de Arte de Almaty se encuentra en la avenida Al-Farabi, al sur de Almaty, y actualmente abre de martes a domingo, de 11 a. m. a 9 p. m. (cierra los lunes). Con 4.6★ (535 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: El Museo de Arte de Almaty (Almaty Museum of Arts) se encuentra en la avenida Al-Farabi, al sur de Almaty. Por ahora abre de martes a domingo, de 11 a. m. a 9 p. m., y cierra los lunes. Los fines de semana, la mayor afluencia se concentra entre las 12 p. m. y las 8 p. m. Lo ideal es llegar a las 11 a. m., en la última hora antes del cierre o bien un día laborable.

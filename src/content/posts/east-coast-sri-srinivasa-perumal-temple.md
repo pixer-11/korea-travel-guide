@@ -1,10 +1,6 @@
 ---
 title: 'Sri Srinivasa Perumal Temple: Little India Travel Guide (4.8★)'
-description: >-
-  Sri Srinivasa Perumal Temple sits on Serangoon Road in Little India, and it's
-  one of Singapore's most visited Hindu temples thanks to its towering, brightly
-  painted rajagopuram. 4.8★ (5,719 reviews) — what visitors say, hours, and
-  tips.
+description: Sri Srinivasa Perumal Temple sits on Serangoon Road in Little India, and it's one of Singapore's most visited Hindu temples thanks to its towering, brightly painted rajagopuram. 4.8★ (5,719 reviews). What visitors say, hours, and tips.
 country: Singapore
 region: Little India
 category: attraction

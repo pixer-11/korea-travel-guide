@@ -54,31 +54,15 @@ quickAnswer: >-
   you're staying for the sunset.
 faq:
   - q: How do I get to Willy's Rock from Caticlan or Cagban Jetty?
-    a: >-
-      From Cagban Jetty Port, take a tricycle or e-trike toward Station 1, White
-      Beach — around 15–20 minutes depending on traffic. From there, walk the
-      beachfront boardwalk north; the rock is directly on the sand and
-      impossible to miss.
+    a: From Cagban Jetty Port, take a tricycle or e-trike toward Station 1, White Beach — around 15–20 minutes depending on traffic. From there, walk the beachfront boardwalk north; the rock is directly on the sand and impossible to miss.
   - q: Is there an entrance fee for Willy's Rock?
-    a: >-
-      No, it's a free, open natural feature on public beach — there's no ticket
-      booth or gate. Some beach photographers nearby may offer paid photo
-      services, but that's optional.
+    a: No, it's a free, open natural feature on public beach. There's no ticket booth or gate. Some beach photographers nearby may offer paid photo services, but that's optional.
   - q: What's the best time of day to visit?
-    a: >-
-      Early morning (before 8am) for a quiet, low-crowd wade-out, or sunset
-      (roughly 5:30–6:30pm) for the best light — though sunset is also the
-      busiest window on the boardwalk.
+    a: Early morning (before 8am) for a quiet, low-crowd wade-out, or sunset (roughly 5:30–6:30pm) for the best light — though sunset is also the busiest window on the boardwalk.
   - q: Do I need low tide to reach the rock?
-    a: >-
-      Yes — at low tide you can walk right up and touch it; at high tide the
-      base submerges and it's better viewed/photographed from the boardwalk
-      rather than approached directly.
+    a: Yes, at low tide you can walk right up and touch it; at high tide the base submerges and it's better viewed/photographed from the boardwalk rather than approached directly.
   - q: How long should I plan to spend there?
-    a: >-
-      Most visitors need just 15–20 minutes for photos and a look at the small
-      shrine, though many linger longer at sunset when the surrounding beach
-      bars come alive.
+    a: Most visitors need just 15–20 minutes for photos and a look at the small shrine, though many linger longer at sunset when the surrounding beach bars come alive.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-28'

@@ -1,9 +1,6 @@
 ---
 title: 'Tioman Island: Travel Guide (4.8★)'
-description: >-
-  Tioman Island sits off Malaysia's east coast in Pahang, reached by ferry from
-  Mersing or Tanjung Gemok, or by short flight into Tioman Airport. 4.8★ (1,528
-  reviews) — what visitors say, hours, and tips.
+description: Tioman Island sits off Malaysia's east coast in Pahang, reached by ferry from Mersing or Tanjung Gemok, or by short flight into Tioman Airport. 4.8★ (1,528 reviews). What visitors say, hours, and tips.
 country: Malaysia
 region: Tioman
 category: attraction
@@ -41,29 +38,15 @@ quickAnswer: >-
   calm and dive visibility is best.
 faq:
   - q: How do I get to Tioman Island?
-    a: >-
-      By ferry from Mersing or Tanjung Gemok on Peninsular Malaysia's east coast
-      (roughly 1–2.5 hours), or by flying into Tioman Airport from Kuala Lumpur
-      or Singapore when routes are running.
+    a: By ferry from Mersing or Tanjung Gemok on Peninsular Malaysia's east coast (roughly 1–2.5 hours), or by flying into Tioman Airport from Kuala Lumpur or Singapore when routes are running.
   - q: What's the best time of year to visit?
-    a: >-
-      March to October, during the dry season when seas are calm and ferries run
-      reliably. Avoid November to February, when the northeast monsoon brings
-      rough water and some operators close.
+    a: March to October, during the dry season when seas are calm and ferries run reliably. Avoid November to February, when the northeast monsoon brings rough water and some operators close.
   - q: How many days do I need on Tioman?
-    a: >-
-      Two to three nights covers a snorkel or dive trip plus a jungle hike
-      between villages. Add more time if you're doing a multi-day diving course.
+    a: Two to three nights covers a snorkel or dive trip plus a jungle hike between villages. Add more time if you're doing a multi-day diving course.
   - q: Is Tioman good for non-divers?
-    a: >-
-      Yes — jungle trails, waterfalls, and boat trips to nearby islands like
-      Tulai give plenty to do beyond diving, and snorkeling straight off the
-      beach needs no certification.
+    a: Yes, jungle trails, waterfalls, and boat trips to nearby islands like Tulai give plenty to do beyond diving, and snorkeling straight off the beach needs no certification.
   - q: Which village should I stay in?
-    a: >-
-      Air Batang (ABC) suits backpackers and a laid-back scene, Kampung Tekek is
-      more developed and near the airport, and Salang and Genting offer quieter,
-      dive-focused stays.
+    a: Air Batang (ABC) suits backpackers and a laid-back scene, Kampung Tekek is more developed and near the airport, and Salang and Genting offer quieter, dive-focused stays.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-21'

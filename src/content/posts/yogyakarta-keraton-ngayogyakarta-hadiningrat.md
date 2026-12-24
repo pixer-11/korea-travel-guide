@@ -1,6 +1,6 @@
 ---
 title: "Keraton Ngayogyakarta Hadiningrat: Yogyakarta Travel Guide"
-description: "Keraton Ngayogyakarta Hadiningrat is the Sultan's palace in Kraton district, central Yogyakarta, open Tuesday to Sunday from 9am to 3pm and closed on Mondays. 4.7★ (39,589 reviews) — what visitors say, hours, and tips."
+description: Keraton Ngayogyakarta Hadiningrat is the Sultan's palace in Kraton district, central Yogyakarta, open Tuesday to Sunday from 9am to 3pm and closed on Mondays. 4.7★ (39,589 reviews). What visitors say, hours, and tips.
 country: "Indonesia"
 region: "Yogyakarta"
 category: "hidden-gem"

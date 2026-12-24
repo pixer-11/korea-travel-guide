@@ -1,6 +1,6 @@
 ---
 title: 'Mount Victoria Lookout: Wellington Travel Guide (4.7★)'
-description: Mount Victoria Lookout sits at the top of Lookout Road in Hataitai, Wellington, and gives you a full circle of the city, the harbour and the airport runway from one summit platform. 4.7★ (6,450 reviews) — what visitors say, hours, and tips.
+description: Mount Victoria Lookout sits at the top of Lookout Road in Hataitai, Wellington, and gives you a full circle of the city, the harbour and the airport runway from one summit platform. 4.7★ (6,450 reviews). What visitors say, hours, and tips.
 country: New Zealand
 region: Wellington
 category: attraction

@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: darkhan-amarbayasgalant-monastery
-srcHash: '1f289b9a33b7'
+srcHash: 'aabbbcdbd17f'
 title: 庆宁寺：达尔汗旅行指南（4.6★）
 description: 庆宁寺（Amarbayasgalant）始建于1727年，是清代佛教建筑群。寺院坐落在色楞格省偏远的伊文河谷（Iven Valley），游客通常从达尔汗驱车前往。评分4.6★（296条评价），本文汇总游客评价、开放时间与实用贴士。
 quickAnswer: 庆宁寺（Amarbayasgalant）始建于1727年，是一座清代佛教建筑群。寺院坐落在色楞格省偏远的伊文河谷（Iven Valley），游客通常从达尔汗驱车前往。最后一段路没有铺装，建议留出一整天，或者干脆住一晚；清晨和傍晚院落里游人最少。本文未列出开放时间和法会时间，出发前请先在当地确认。

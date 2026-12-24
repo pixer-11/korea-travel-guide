@@ -1,10 +1,6 @@
 ---
 title: 'Gwanggyo Lake Park: Suwon Travel Guide (4.6★)'
-description: >-
-  Gwanggyo Lake Park in Suwon's Yeongtong-gu district is a free, 24-hour urban
-  park built around two connected reservoirs, Woncheon and Sinsan, ringed by
-  forested trails and a long lakeside boardwalk. 4.6★ (6,167 reviews) — what
-  visitors say, hours, and tips.
+description: Gwanggyo Lake Park in Suwon's Yeongtong-gu district is a free, 24-hour urban park built around two connected reservoirs, Woncheon and Sinsan, ringed by forested trails and a long lakeside boardwalk. 4.6★ (6,167 reviews). What visitors say, hours, and tips.
 country: South Korea
 region: Suwon
 category: attraction

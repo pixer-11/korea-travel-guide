@@ -1,9 +1,6 @@
 ---
 title: 'The British Museum: London Travel Guide (4.5★)'
-description: >-
-  The British Museum sits on Great Russell Street in Bloomsbury, central London,
-  a short walk from Tottenham Court Road and Holborn stations. 4.5★ (3,066
-  reviews) — what visitors say, hours, and tips.
+description: The British Museum sits on Great Russell Street in Bloomsbury, central London, a short walk from Tottenham Court Road and Holborn stations. 4.5★ (3,066 reviews). What visitors say, hours, and tips.
 country: United Kingdom
 region: London
 category: hidden-gem

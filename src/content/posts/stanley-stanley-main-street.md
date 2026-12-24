@@ -1,6 +1,6 @@
 ---
 title: "Stanley Main Street: Travel Guide (4.2★)"
-description: "Stanley Main Street is the waterfront dining strip in Stanley, on the south side of Hong Kong Island, where restaurants and bars face straight onto Stanley Bay. 4.2★ (538 reviews) — what visitors say, hours, and tips."
+description: Stanley Main Street is the waterfront dining strip in Stanley, on the south side of Hong Kong Island, where restaurants and bars face straight onto Stanley Bay. 4.2★ (538 reviews). What visitors say, hours, and tips.
 country: "Hong Kong"
 region: "Stanley"
 category: "hidden-gem"

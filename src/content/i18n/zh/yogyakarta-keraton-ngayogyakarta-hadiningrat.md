@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: yogyakarta-keraton-ngayogyakarta-hadiningrat
-srcHash: 'ef803c0bdad7'
+srcHash: '036440eca68d'
 title: 日惹苏丹王宫（Keraton Ngayogyakarta Hadiningrat）：日惹旅行指南
 description: 日惹苏丹王宫位于日惹市中心的王宫区（Kraton），周二至周日上午9点至下午3点开放，周一闭馆。评分4.7★（39,589条评价），本文汇总游客评价、开放时间和参观建议。
 quickAnswer: 日惹苏丹王宫坐落在日惹市中心的王宫区（Kraton），每周二至周日上午9点至下午3点开放，周一闭馆。周末从开门到闭馆一直人多，建议挑工作日上午9点开门后尽早入场。王宫内游览约需1.5至2小时，看完可以步行去水宫（Taman Sari）。

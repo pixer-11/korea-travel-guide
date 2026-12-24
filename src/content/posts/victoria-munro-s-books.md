@@ -1,6 +1,6 @@
 ---
 title: "Munro's Books: Victoria Travel Guide (4.8★)"
-description: "Munro's Books is an independent bookstore at 1108 Government St in downtown Victoria, set inside a former bank building a short walk north of the Inner Harbour. 4.8★ (1,854 reviews) — what visitors say, hours, and tips."
+description: Munro's Books is an independent bookstore at 1108 Government St in downtown Victoria, set inside a former bank building a short walk north of the Inner Harbour. 4.8★ (1,854 reviews). What visitors say, hours, and tips.
 country: "Canada"
 region: "Victoria"
 category: "hidden-gem"

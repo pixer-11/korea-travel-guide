@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: ushuaia-laguna-esmeralda
-srcHash: '8cf28cd1af25'
+srcHash: '783be03de702'
 title: 'Laguna Esmeralda: guía de viaje de Ushuaia (4.9★)'
 description: En el valle de Tierra Mayor, a unos 20 km al noreste de Ushuaia por la Ruta Nacional 3, se encuentra la Laguna Esmeralda, un lago de origen glaciar. Con 4.9★ (5,268 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y consejos prácticos.
 quickAnswer: A unos 20 km al noreste de Ushuaia, siguiendo la Ruta Nacional 3, la Laguna Esmeralda ocupa una cuenca glaciar del valle de Tierra Mayor. Se llega por un sendero embarrado y, en general, de pendiente suave, que atraviesa bosque de lengas y turberas a lo largo de unos 9–10 km de ida y vuelta. Conviene reservar entre 3 y 5 horas, llevar botas impermeables y salir temprano para adelantarse a los grupos que llegan en los traslados.

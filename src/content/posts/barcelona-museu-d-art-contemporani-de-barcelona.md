@@ -1,9 +1,6 @@
 ---
 title: 'Museu d Art Contemporani de Barcelona: Travel Guide (4.2★)'
-description: >-
-  MACBA sits on Plaça dels Àngels in El Raval, an unmissable white ship of a
-  building by Richard Meier holding Catalan and international art from the 1940s
-  onward. 4.2★ (15,458 reviews) — what visitors say, hours, and tips.
+description: MACBA sits on Plaça dels Àngels in El Raval, an unmissable white ship of a building by Richard Meier holding Catalan and international art from the 1940s onward. 4.2★ (15,458 reviews). What visitors say, hours, and tips.
 country: Spain
 region: Barcelona
 category: attraction

@@ -1,6 +1,6 @@
 ---
 title: "Kondalilla National Park: Sunshine Coast Travel Guide (4.7★)"
-description: "Kondalilla National Park is a rainforest park at Flaxton in the Sunshine Coast hinterland, a few minutes from Montville. 4.7★ (1,747 reviews) — what visitors say, hours, and tips."
+description: Kondalilla National Park is a rainforest park at Flaxton in the Sunshine Coast hinterland, a few minutes from Montville. 4.7★ (1,747 reviews). What visitors say, hours, and tips.
 country: "Australia"
 region: "Sunshine Coast"
 category: "attraction"

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bremen-bremen-cathedral
-srcHash: 'd8296f7dea11'
+srcHash: '2e250cab0fed'
 title: 'Catedral de Bremen: guía de viaje (4.7★)'
 description: La catedral de Bremen (St. Petri Dom) se alza en la Plaza del Mercado (Marktplatz) del casco antiguo, junto al Ayuntamiento y la estatua de Roland, a dos minutos a pie de la parada de tranvía Domsheide. Con 4.7★ (4,121 reseñas), le contamos qué opinan los visitantes, sus horarios y algunos consejos.
 quickAnswer: En pleno casco antiguo de Bremen, la catedral (St. Petri Dom) ocupa un lado de la Plaza del Mercado (Marktplatz), junto al Ayuntamiento y la estatua de Roland. Desde la parada de tranvía Domsheide se llega caminando en dos minutos. Para recorrer la nave, las criptas románicas, el museo catedralicio, las momias del Bleikeller y la torre sur conviene reservar entre 1–2 horas. Actualmente abre de lunes a sábado de 10am–5pm, y los domingos de 11:30am–5pm, una vez terminado el culto matinal.

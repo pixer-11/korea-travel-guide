@@ -1,6 +1,6 @@
 ---
 title: "Bukit Timah Plaza: Travel Guide (4.0★)"
-description: "Bukit Timah Plaza is a multilevel neighbourhood mall at 1 Jalan Anak Bukit in Bukit Timah, Singapore, next to Beauty World MRT on the Downtown Line. 4.0★ (1,990 reviews) — what visitors say, hours, and tips."
+description: Bukit Timah Plaza is a multilevel neighbourhood mall at 1 Jalan Anak Bukit in Bukit Timah, Singapore, next to Beauty World MRT on the Downtown Line. 4.0★ (1,990 reviews). What visitors say, hours, and tips.
 country: "Singapore"
 region: "Bukit Timah"
 category: "hidden-gem"

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hanoi-onvit
-srcHash: '721011f8230d'
+srcHash: 'c9929d7ffed7'
 title: ONVIT en Hanói
 description: ONVIT es un restaurante coreano de alta cocina ubicado dentro del Grand Plaza Hanoi Hotel, en la calle Tran Duy Hung, distrito de Cau Giay, y destaca por ser el primer restaurante coreano de Vietnam en recibir una Estrella Michelin (2026).
 quickAnswer: 'ONVIT es un restaurante coreano de alta cocina ubicado dentro del Grand Plaza Hanoi Hotel, en la calle Tran Duy Hung, distrito de Cau Giay, y destaca por ser el primer restaurante coreano de Vietnam en recibir una Estrella Michelin (2026). Ofrece un menú degustación que combina cocina coreana y vietnamita, y exige reserva previa: conviene reservar con antelación y confirmar el horario vigente directamente con el restaurante o con el conserje del hotel antes de la visita.'

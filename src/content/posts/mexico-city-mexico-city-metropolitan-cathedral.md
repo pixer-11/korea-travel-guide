@@ -1,10 +1,6 @@
 ---
 title: 'Mexico City Metropolitan Cathedral: Travel Guide (4.7★)'
-description: >-
-  The Mexico City Metropolitan Cathedral fills the north side of the Zócalo
-  (Plaza de la Constitución) in the Centro Histórico, and its listed hours are
-  9am to 5:30pm every day. 4.7★ (24,288 reviews) — what visitors say, hours, and
-  tips.
+description: The Mexico City Metropolitan Cathedral fills the north side of the Zócalo (Plaza de la Constitución) in the Centro Histórico, and its listed hours are 9am to 5:30pm every day. 4.7★ (24,288 reviews). What visitors say, hours, and tips.
 country: Mexico
 region: Mexico City
 category: attraction

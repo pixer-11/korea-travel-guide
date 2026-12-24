@@ -1,9 +1,6 @@
 ---
 title: 'Pink Beach: Komodo Travel Guide (4.9★)'
-description: >-
-  Pink Beach sits inside Komodo National Park and is reachable only by boat,
-  usually as a stop on a Komodo/Rinca liveaboard or day-trip itinerary out of
-  Labuan Bajo. 4.9★ (940 reviews) — what visitors say, hours, and tips.
+description: Pink Beach sits inside Komodo National Park and is reachable only by boat, usually as a stop on a Komodo/Rinca liveaboard or day-trip itinerary out of Labuan Bajo. 4.9★ (940 reviews). What visitors say, hours, and tips.
 country: Indonesia
 region: Komodo
 category: hidden-gem
@@ -71,38 +68,18 @@ place:
 tags:
   - komodo
   - hidden gem
-quickAnswer: >-
-  Pink Beach sits inside Komodo National Park and is reachable only by boat,
-  usually as a stop on a Komodo/Rinca liveaboard or day-trip itinerary out of
-  Labuan Bajo. Go early or plan around the crowd data: weekends get busy from
-  8am–1pm, while weekday evenings (6pm–10pm) and weekend afternoons/evenings
-  (after 1pm) are far calmer. Bring reef shoes, snorkel gear, and cash — there
-  are no shops or facilities on the sand.
+quickAnswer: 'Pink Beach sits inside Komodo National Park and is reachable only by boat, usually as a stop on a Komodo/Rinca liveaboard or day-trip itinerary out of Labuan Bajo. Go early or plan around the crowd data: weekends get busy from 8am–1pm, while weekday evenings (6pm–10pm) and weekend afternoons/evenings (after 1pm) are far calmer. Bring reef shoes, snorkel gear, and cash. There are no shops or facilities on the sand.'
 faq:
   - q: How do you get to Pink Beach in Komodo?
-    a: >-
-      Only by boat, as part of a day-trip or liveaboard itinerary from Labuan
-      Bajo on Flores. It's usually combined with Padar Island and Komodo/Rinca
-      dragon-trekking stops.
+    a: Only by boat, as part of a day-trip or liveaboard itinerary from Labuan Bajo on Flores. It's usually combined with Padar Island and Komodo/Rinca dragon-trekking stops.
   - q: When is the quietest time to visit Pink Beach?
-    a: >-
-      Weekday evenings from 6pm–10pm are the calmest window in the forecast. On
-      weekends, avoid 8am–1pm, which is the busiest stretch — afternoons and
-      evenings after 1pm are noticeably quieter.
+    a: Weekday evenings from 6pm–10pm are the calmest window in the forecast. On weekends, avoid 8am–1pm, which is the busiest stretch. Afternoons and evenings after 1pm are noticeably quieter.
   - q: Do I need my own snorkel gear?
-    a: >-
-      Bring your own mask and snorkel if you have them, plus water shoes for the
-      coral rubble at the shoreline. Some boat operators provide basic gear, but
-      quality varies.
+    a: Bring your own mask and snorkel if you have them, plus water shoes for the coral rubble at the shoreline. Some boat operators provide basic gear, but quality varies.
   - q: Is there an entry fee for Pink Beach?
-    a: >-
-      Yes, a Komodo National Park entry/conservation fee applies, but it's
-      almost always bundled into your boat tour price when you book in Labuan
-      Bajo. Carry rupiah cash for booking and any incidentals.
+    a: Yes, a Komodo National Park entry/conservation fee applies, but it's almost always bundled into your boat tour price when you book in Labuan Bajo. Carry rupiah cash for booking and any incidentals.
   - q: How long should I plan to spend there?
-    a: >-
-      45 minutes to 1.5 hours is typical for a stop, enough for swimming,
-      snorkelling, and photos before the boat moves to the next site.
+    a: 45 minutes to 1.5 hours is typical for a stop, enough for swimming, snorkelling, and photos before the boat moves to the next site.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-12'

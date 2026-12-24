@@ -1,9 +1,6 @@
 ---
 title: 'Urquhart Castle: Inverness Travel Guide (4.5★)'
-description: >-
-  Urquhart Castle sits on the shore of Loch Ness just south of Drumnadrochit,
-  about a 25-minute drive down the A82 from Inverness, and it's open daily from
-  9:30am to 4:30pm. 4.5★ (29,272 reviews) — what visitors say, hours, and tips.
+description: Urquhart Castle sits on the shore of Loch Ness just south of Drumnadrochit, about a 25-minute drive down the A82 from Inverness, and it's open daily from 9:30am to 4:30pm. 4.5★ (29,272 reviews). What visitors say, hours, and tips.
 country: United Kingdom
 region: Inverness
 category: hidden-gem

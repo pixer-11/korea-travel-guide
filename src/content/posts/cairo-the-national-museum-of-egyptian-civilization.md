@@ -1,6 +1,6 @@
 ---
 title: "The National Museum of Egyptian Civilization: Cairo Travel Guide"
-description: "The National Museum of Egyptian Civilization sits in Fustat, Old Cairo, beside the Ain el-Sira lake. 4.7★ (30,801 reviews) — what visitors say, hours, and tips."
+description: The National Museum of Egyptian Civilization sits in Fustat, Old Cairo, beside the Ain el-Sira lake. 4.7★ (30,801 reviews). What visitors say, hours, and tips.
 country: "Egypt"
 region: "Cairo"
 category: "attraction"

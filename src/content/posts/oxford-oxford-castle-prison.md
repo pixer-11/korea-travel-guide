@@ -1,10 +1,6 @@
 ---
 title: 'Oxford Castle Prison: Travel Guide (4.4★)'
-description: >-
-  Oxford Castle Prison sits on New Road in central Oxford, about a 10-minute
-  walk from Oxford railway station, and is seen on a guided tour led by costumed
-  guides through the Saxon tower, the 900-year-old crypt and the old prison
-  wing. 4.4★ (7,660 reviews) — what visitors say, hours, and tips.
+description: Oxford Castle Prison sits on New Road in central Oxford, about a 10-minute walk from Oxford railway station, and is seen on a guided tour led by costumed guides through the Saxon tower, the 900-year-old crypt and the old prison wing. 4.4★ (7,660 reviews). What visitors say, hours, and tips.
 country: United Kingdom
 region: Oxford
 category: attraction

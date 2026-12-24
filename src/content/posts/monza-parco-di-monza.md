@@ -46,30 +46,15 @@ quickAnswer: >-
   public perimeter roads.
 faq:
   - q: How do I get to Parco di Monza from Milan?
-    a: >-
-      Take a regional train from Milano Centrale or Porta Garibaldi to Monza
-      station (about 15-20 minutes), then walk roughly 15-20 minutes to the
-      Porta Monza or Porta Vedano entrances.
+    a: Take a regional train from Milano Centrale or Porta Garibaldi to Monza station (about 15-20 minutes), then walk roughly 15-20 minutes to the Porta Monza or Porta Vedano entrances.
   - q: Is entry to the park free?
-    a: >-
-      General access to the park grounds is typically free, but the Villa Reale
-      interior, the swimming pool, golf course, and Autodromo track events each
-      require separate tickets — confirm current prices and hours before you go.
+    a: General access to the park grounds is typically free, but the Villa Reale interior, the swimming pool, golf course, and Autodromo track events each require separate tickets. Confirm current prices and hours before you go.
   - q: When is the best time to visit to avoid crowds?
-    a: >-
-      Weekday mornings, ideally before 10am, are far calmer than weekend
-      afternoons, which draw large numbers of local joggers, cyclists, and
-      families.
+    a: Weekday mornings, ideally before 10am, are far calmer than weekend afternoons, which draw large numbers of local joggers, cyclists, and families.
   - q: How much time should I plan for a visit?
-    a: >-
-      A couple of hours covers the Villa Reale gardens and a walk nearby; a full
-      half-day lets you also reach the golf course area and racetrack side,
-      especially if you rent a bike.
+    a: A couple of hours covers the Villa Reale gardens and a walk nearby; a full half-day lets you also reach the golf course area and racetrack side, especially if you rent a bike.
   - q: What's nearby if I want to combine it with other sights?
-    a: >-
-      Monza's historic center, including the Duomo di Monza with its Iron Crown,
-      is a short walk from the park's Porta Monza entrance, making it easy to
-      pair both in one day.
+    a: Monza's historic center, including the Duomo di Monza with its Iron Crown, is a short walk from the park's Porta Monza entrance, making it easy to pair both in one day.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-18'

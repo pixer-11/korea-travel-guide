@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: liverpool-the-beatles-statues
-srcHash: '96733f7a149f'
+srcHash: '52b733f4ce74'
 title: 利物浦披头士雕像游玩攻略（4.7★）
 description: 利物浦滨水区的皮尔黑德（Pier Head）矗立着四尊比真人略大的披头士铜像。雕像出自安迪·爱德华兹（Andy Edwards）之手，于2015年揭幕，背后就是皇家利物大厦。评分4.7★（8,052条评价），本文汇总游客评价、开放时间与游览建议。
 quickAnswer: 利物浦滨水区的皮尔黑德（Pier Head）矗立着四尊比真人略大的披头士铜像。雕像由安迪·爱德华兹（Andy Edwards）创作，2015年揭幕，身后便是皇家利物大厦（Royal Liver Building）。雕像位于露天场地，随时都能前往。工作日早上7点至8点、晚上9点至11点人都不多；周末上午10点至晚上7点排队拍照的人最多，尽量避开。

@@ -1,6 +1,6 @@
 ---
 title: 'Pot au Phở 2.0: Ho Chi Minh City Travel Guide'
-description: 'Pot au Phở 2.0 in Ho Chi Minh City, Vietnam — a new/trending spot: what it is, where it is, and how to visit.'
+description: Pot au Phở 2.0 is chef Peter Cuong Franklin's new Ho Chi Minh City restaurant, built around his reimagined take on phở using fine-dining technique.
 country: Vietnam
 region: Ho Chi Minh City
 category: trendy

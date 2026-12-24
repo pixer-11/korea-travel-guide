@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: sha-tin-ten-thousand-buddhas-monastery
-srcHash: '2609f9815462'
+srcHash: 'e135489c421a'
 title: 'Monasterio de los Diez Mil Budas: Guía de viaje de Sha Tin (4.5★)'
-description: El Monasterio de los Diez Mil Budas se alza en una colina sobre Sha Tin, al que se llega tras una empinada subida de 15 a 20 minutos bordeada por cientos de estatuas doradas de Buda. 4.5★ (2,694 reseñas) — opiniones de los visitantes, horarios y consejos.
+description: El Monasterio de los Diez Mil Budas se alza en una colina sobre Sha Tin, al que se llega tras una empinada subida de 15 a 20 minutos bordeada por cientos de estatuas doradas de Buda. 4.5★ (2,694 reseñas). Opiniones de los visitantes, horarios y consejos.
 quickAnswer: El Monasterio de los Diez Mil Budas se alza en una colina sobre Sha Tin, al que se llega tras una empinada subida de 15 a 20 minutos bordeada por cientos de estatuas doradas de Buda. Abre todos los días de 9am a 5pm; ve un día entre semana por la mañana para tener la escalera y los pabellones prácticamente para ti solo. Calcula entre 1.5 y 2 horas para la visita completa, y usa calzado con buen agarre.
 faq:
   - q: ¿Cuánto dura la visita?
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cómo llego en transporte público?
     a: Toma la línea East Rail del MTR hasta la estación de Sha Tin (Sha Tin Station), sal por la Salida B (Exit B) y luego sigue los caminos señalizados a través de Pai Tau Village hasta la base de la escalera, unos 10 minutos a pie.
   - q: ¿Hay costo de entrada?
-    a: Históricamente la entrada ha sido gratuita o basada en donativos, pero las políticas pueden cambiar — revisa la señalización actual o fuentes oficiales antes de ir.
+    a: Históricamente la entrada ha sido gratuita o basada en donativos, pero las políticas pueden cambiar. Revisa la señalización actual o fuentes oficiales antes de ir.
   - q: ¿Es difícil la subida?
     a: La escalera es empinada e irregular, sin atajos, así que usa calzado con buen agarre y lleva agua, especialmente en los meses más calurosos.
 ---

@@ -1,10 +1,6 @@
 ---
 title: 'Necropolis of Hierapolis: Pamukkale Travel Guide (4.7★)'
-description: >-
-  The Necropolis of Hierapolis in Pamukkale is the ancient city's cemetery: a
-  long strip of more than a thousand sarcophagi, tumuli and house-shaped tombs
-  on the road into the ruins from the North Gate. 4.7★ (615 reviews) — what
-  visitors say, hours, and tips.
+description: 'The Necropolis of Hierapolis in Pamukkale is the ancient city''s cemetery: a long strip of more than a thousand sarcophagi, tumuli and house-shaped tombs on the road into the ruins from the North Gate. 4.7★ (615 reviews). What visitors say, hours, and tips.'
 country: Turkey
 region: Pamukkale
 category: hidden-gem

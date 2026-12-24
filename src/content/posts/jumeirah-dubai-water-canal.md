@@ -1,10 +1,6 @@
 ---
 title: 'Dubai Water Canal: Jumeirah Travel Guide (4.6★)'
-description: >-
-  The Dubai Water Canal is a 3.2km artificial waterway looping through Al Safa
-  and Jumeirah, lined with promenades, bridges, and the Dubai Water Canal Mall —
-  free to walk anytime, since it's open 24 hours. 4.6★ (2,119 reviews) — what
-  visitors say, hours, and tips.
+description: The Dubai Water Canal is a 3.2km artificial waterway looping through Al Safa and Jumeirah, lined with promenades, bridges, and the Dubai Water Canal Mall — free to walk anytime, since it's open 24 hours. 4.6★ (2,119 reviews). What visitors say, hours, and tips.
 country: United Arab Emirates
 region: Jumeirah
 category: attraction
@@ -88,27 +84,15 @@ quickAnswer: >-
   loop.
 faq:
   - q: How do I get to the Dubai Water Canal?
-    a: >-
-      Taxi or ride-hailing app is easiest, especially for the Al Safa/Jumeira
-      Second stretch near the mall — there's no metro stop directly on this
-      section, and the ride from Downtown Dubai takes about 15–20 minutes.
+    a: Taxi or ride-hailing app is easiest, especially for the Al Safa/Jumeira Second stretch near the mall. There's no metro stop directly on this section, and the ride from Downtown Dubai takes about 15–20 minutes.
   - q: Is there an entry fee?
-    a: >-
-      No. The canal, its promenades, and bridges are public and free to access
-      24 hours a day, every day.
+    a: No. The canal, its promenades, and bridges are public and free to access 24 hours a day, every day.
   - q: When is the quietest time to visit?
-    a: >-
-      On weekends, it's calmest between 7am and 9am. Try to avoid 9am–11pm on
-      weekends, when it's at its busiest.
+    a: On weekends, it's calmest between 7am and 9am. Try to avoid 9am–11pm on weekends, when it's at its busiest.
   - q: How long should I spend here?
-    a: >-
-      Plan for at least an hour to walk a meaningful stretch; if you rent a bike
-      or e-scooter to cover more of the 3.2km loop, budget closer to two hours.
+    a: Plan for at least an hour to walk a meaningful stretch; if you rent a bike or e-scooter to cover more of the 3.2km loop, budget closer to two hours.
   - q: What's nearby?
-    a: >-
-      Safa Park sits right alongside the canal, and the Dubai Water Canal Mall
-      offers cafés and shops on the water's edge — both make easy add-ons to a
-      canal walk.
+    a: Safa Park sits right alongside the canal, and the Dubai Water Canal Mall offers cafés and shops on the water's edge — both make easy add-ons to a canal walk.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-09'

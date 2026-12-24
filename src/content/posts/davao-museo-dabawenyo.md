@@ -1,6 +1,6 @@
 ---
 title: "Museo Dabawenyo: Davao Travel Guide (4.4★)"
-description: "Museo Dabawenyo is a compact city museum on Mabini Street in Davao City's Poblacion District, covering the people, history, art and culture of Davao. 4.4★ (545 reviews) — what visitors say, hours, and tips."
+description: Museo Dabawenyo is a compact city museum on Mabini Street in Davao City's Poblacion District, covering the people, history, art and culture of Davao. 4.4★ (545 reviews). What visitors say, hours, and tips.
 country: "Philippines"
 region: "Davao"
 category: "hidden-gem"

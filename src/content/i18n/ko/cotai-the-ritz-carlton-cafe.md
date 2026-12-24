@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: cotai-the-ritz-carlton-cafe
-srcHash: '995c196ec73b'
+srcHash: 'f1318cedfd86'
 title: '리츠칼튼 카페: 코타이 여행 가이드 (4.3★)'
 description: 리츠칼튼 카페(The Ritz-Carlton Cafe)는 코타이 갤럭시 마카오 리조트 안에 있는 리츠칼튼 마카오의 1층 레스토랑입니다. 이번 주에는 매일 오전 7시부터 오후 10시 30분까지 영업합니다. 평점 4.3★(리뷰 136개)를 받은 이곳의 방문객 후기와 영업시간, 이용 팁을 소개합니다.
 quickAnswer: 리츠칼튼 카페(The Ritz-Carlton Cafe)는 코타이(Cotai)의 갤럭시 마카오(Galaxy Macau) 리조트 안에 자리한 리츠칼튼 마카오(The Ritz-Carlton Macau)의 1층 레스토랑입니다. 이번 주에는 매일 오전 7시부터 오후 10시 30분까지 문을 엽니다. 주변의 유명 레스토랑에 비해 훨씬 덜 알려져 있어서 코타이의 카지노와 쇼핑몰 사이를 오가다 조용히 식사하거나 커피 한잔하며 쉬어 가기에 좋습니다. 최신 메뉴 확인과 예약은 호텔 공식 웹사이트에서 하시기 바랍니다.

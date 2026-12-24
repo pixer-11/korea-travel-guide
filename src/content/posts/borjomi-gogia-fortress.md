@@ -1,6 +1,6 @@
 ---
 title: "Gogia Fortress: Borjomi Travel Guide (4.5★)"
-description: "Gogia Fortress is a medieval hilltop ruin above Borjomi, Georgia, reached on foot from Giorgi Saakadze Street. 4.5★ (262 reviews) — what visitors say, hours, and tips."
+description: Gogia Fortress is a medieval hilltop ruin above Borjomi, Georgia, reached on foot from Giorgi Saakadze Street. 4.5★ (262 reviews). What visitors say, hours, and tips.
 country: "Georgia"
 region: "Borjomi"
 category: "hidden-gem"

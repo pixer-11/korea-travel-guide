@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: canberra-the-mandalay-bus
-srcHash: '6b71acf2b03e'
+srcHash: '09a252c189d3'
 title: 'The Mandalay Bus: dónde comer en Canberra (4.7★)'
 description: 'En el aparcamiento Haig Park Carpark de Lonsdale Street, en Braddon (Canberra), The Mandalay Bus vende comida para llevar a precios económicos hasta altas horas de la noche. 4.7★ (324 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En el aparcamiento Haig Park Carpark de Lonsdale Street, en Braddon (Canberra), The Mandalay Bus vende comida para llevar a precios económicos hasta altas horas de la noche. Solo abre de miércoles a sábado, de 6pm a 1am; de domingo a martes permanece cerrado. Lo ideal es ir después de recorrer los bares de Lonsdale Street o bien a primera hora de la noche si lo que busca es cenar.

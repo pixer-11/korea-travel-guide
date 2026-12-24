@@ -1,6 +1,6 @@
 ---
 title: "Orellana Pumaqchupan Park: Cusco Travel Guide (4.4★)"
-description: "Orellana Pumaqchupan Park sits at Av. El Sol 954 in Cusco, at the lower end of the avenue in the Pumaqchupan area, an easy walk downhill from Qorikancha and the Plaza de Armas. 4.4★ (563 reviews) — what visitors say, hours, and tips."
+description: Orellana Pumaqchupan Park sits at Av. El Sol 954 in Cusco, at the lower end of the avenue in the Pumaqchupan area, an easy walk downhill from Qorikancha and the Plaza de Armas. 4.4★ (563 reviews). What visitors say, hours, and tips.
 country: "Peru"
 region: "Cusco"
 category: "attraction"

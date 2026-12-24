@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: leipzig-madler-passage
-srcHash: 'e9a65c0e8b04'
+srcHash: 'abb15edce382'
 title: 梅德勒拱廊：莱比锡旅行指南（4.7★）
 description: 梅德勒拱廊（Mädler-Passage）位于莱比锡老城，从格里马伊施街一直通到新市场，是全城最气派的室内购物拱廊。歌德《浮士德》中写到的奥尔巴赫地下酒馆就在它的地下层。评分4.7★（4,414条评价），本文汇总游客评价、开放时间和游览建议。
 quickAnswer: 梅德勒拱廊（Mädler-Passage）位于莱比锡老城，从格里马伊施街（Grimmaische Straße）一直通到新市场（Neumarkt），是全城最气派的室内购物拱廊。歌德《浮士德》中写到的奥尔巴赫地下酒馆（Auerbachs Keller）就在它的地下层。目前店铺工作日上午10点至晚上7点营业，周六上午10点至下午6点营业，周日不开门。周六上午11点到下午6点人最多，能安排在工作日来更好。

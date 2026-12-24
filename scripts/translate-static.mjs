@@ -26,6 +26,7 @@ import './lib/env.mjs';
 import Anthropic from '@anthropic-ai/sdk';
 import './lib/claude-meter.mjs'; // counts this file's Claude spend into the cost ledger
 import { readdir, readFile, writeFile, mkdir } from 'node:fs/promises';
+import { dashBody, dashDeep } from './lib/dash-prose.mjs';
 import { existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -149,9 +150,9 @@ async function translateOne(langCode, slug, fm, body, hash, attempt = 1) {
     h1: out.h1,
     ...(fm.lastUpdated ? { lastUpdated: String(fm.lastUpdated) } : {}),
   };
-  const fmText = quoteSrcHashLine(yaml.dump(outFm, { lineWidth: -1 }));
+  const fmText = quoteSrcHashLine(yaml.dump(dashDeep(outFm, langCode), { lineWidth: -1 }));
   // Escape range tildes in the body — markdown strikethrough guard (see translate-posts.mjs).
-  const file = `---\n${fmText}---\n\n${out.body.trim().replace(/(?<!\\)~/g, '\\~')}\n`;
+  const file = `---\n${fmText}---\n\n${dashBody(out.body.trim().replace(/(?<!\\)~/g, '\\~'), langCode)}\n`;
   await mkdir(join(OUT, langCode), { recursive: true });
   await writeFile(join(OUT, langCode, `${slug}.md`), file, 'utf8');
 }

@@ -1,10 +1,6 @@
 ---
 title: 'Mercado Libertad - San Juan de Dios: Guadalajara Travel Guide'
-description: >-
-  Mercado Libertad - San Juan de Dios is Guadalajara's huge three-level indoor
-  market in the San Juan de Dios neighbourhood, at the east end of Plaza
-  Tapatía, open daily from 8am to 8pm. 4.4★ (92,671 reviews) — what visitors
-  say, hours, and tips.
+description: Mercado Libertad - San Juan de Dios is Guadalajara's huge three-level indoor market in the San Juan de Dios neighbourhood, at the east end of Plaza Tapatía, open daily from 8am to 8pm. 4.4★ (92,671 reviews). What visitors say, hours, and tips.
 country: Mexico
 region: Guadalajara
 category: hidden-gem

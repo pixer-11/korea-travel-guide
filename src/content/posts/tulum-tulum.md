@@ -1,6 +1,6 @@
 ---
 title: "Tulum: Travel Guide (4.7★)"
-description: "The Tulum ruins sit on a limestone bluff above the Caribbean at the north end of Tulum's Zona Hotelera, and the best time to visit is right at the 8:00 AM opening, before the day-trip coaches from Cancún and Playa del Carmen arrive. 4.7★ (71,898 reviews) — what visitors say, hours, and tips."
+description: The Tulum ruins sit on a limestone bluff above the Caribbean at the north end of Tulum's Zona Hotelera, and the best time to visit is right at the 8:00 AM opening, before the day-trip coaches from Cancún and Playa del Carmen arrive. 4.7★ (71,898 reviews). What visitors say, hours, and tips.
 country: "Mexico"
 region: "Tulum"
 category: "attraction"

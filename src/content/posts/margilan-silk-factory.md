@@ -1,11 +1,6 @@
 ---
 title: 'Silk factory: Margilan Travel Guide (4.9★)'
-description: >-
-  The Silk factory in Margilan (on Mustaqillik ko'chasi, on the edge of town) is
-  a working ikat silk workshop open daily 9am–6pm, and it's the best place near
-  Fergana Valley to watch the whole process — from boiling cocoons to hand-tying
-  and weaving on wooden looms. 4.9★ (144 reviews) — what visitors say, hours,
-  and tips.
+description: The Silk factory in Margilan (on Mustaqillik ko'chasi, on the edge of town) is a working ikat silk workshop open daily 9am–6pm, and it's the best place near Fergana Valley to watch the whole process — from boiling cocoons to hand-tying and weaving on wooden looms. 4.9★ (144 reviews). What visitors say, hours, and tips.
 country: Uzbekistan
 region: Margilan
 category: hidden-gem
@@ -59,27 +54,15 @@ quickAnswer: >-
   Kumtepa bazaar if your visit lands on a market day.
 faq:
   - q: How long should I spend at the Silk factory in Margilan?
-    a: >-
-      Plan on about an hour for the guided walk-through, longer if you want to
-      browse the showroom or watch the weavers work.
+    a: Plan on about an hour for the guided walk-through, longer if you want to browse the showroom or watch the weavers work.
   - q: What are the opening hours?
-    a: >-
-      It's open every day, including weekends, from 9:00 AM to 6:00 PM, so
-      there's flexibility in when you visit.
+    a: It's open every day, including weekends, from 9:00 AM to 6:00 PM, so there's flexibility in when you visit.
   - q: How do I get to the Silk factory from Fergana or Tashkent?
-    a: >-
-      There's no direct train to Margilan, so take a shared taxi or private car
-      from Fergana city (about 12km away) or from Tashkent via the valley road,
-      then a short local taxi to Mustaqillik ko'chasi.
+    a: There's no direct train to Margilan, so take a shared taxi or private car from Fergana city (about 12km away) or from Tashkent via the valley road, then a short local taxi to Mustaqillik ko'chasi.
   - q: Is it worth buying silk here versus in Tashkent?
-    a: >-
-      Yes — buying directly from the workshop in Margilan is generally cheaper
-      than boutique prices in Tashkent, and you can see exactly how the fabric
-      was made.
+    a: Yes, buying directly from the workshop in Margilan is generally cheaper than boutique prices in Tashkent, and you can see exactly how the fabric was made.
   - q: When is the best time to visit to avoid crowds?
-    a: >-
-      Weekday mornings are quietest. If you also want to see the bazaar, aim for
-      a Thursday or Sunday when Kumtepa market is running.
+    a: Weekday mornings are quietest. If you also want to see the bazaar, aim for a Thursday or Sunday when Kumtepa market is running.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-16'

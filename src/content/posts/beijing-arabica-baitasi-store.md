@@ -1,6 +1,6 @@
 ---
 title: '% Arabica Baitasi Store: Beijing Travel Guide'
-description: '% Arabica Baitasi Store in Beijing, China — a new/trending spot: what it is, where it is, and how to visit.'
+description: '% Arabica Baitasi Store is a minimalist Kyoto-born coffee shop tucked into the Baitasi hutong district of Beijing, just steps from the White Stupa Temple.'
 country: China
 region: Beijing
 category: trendy
@@ -17,7 +17,7 @@ faq:
   - q: What's the best time to visit to avoid crowds?
     a: Aim for early morning on a weekday. Weekend afternoons draw both coffee drinkers and photographers, so seating in the courtyard fills up fastest then.
   - q: Should I check opening hours before going?
-    a: Yes — this is a recently opened, trending spot, so hours and any reservation requirements can change. Check the brand's official page or a maps app shortly before your visit.
+    a: Yes, this is a recently opened, trending spot, so hours and any reservation requirements can change. Check the brand's official page or a maps app shortly before your visit.
   - q: What else can I see nearby?
     a: Combine it with a visit to White Stupa Temple itself, plus a wander through the surrounding hutong lanes, which host several other independent design shops and cafes.
 aiGenerated: true

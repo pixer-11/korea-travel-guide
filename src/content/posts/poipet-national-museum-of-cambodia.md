@@ -1,10 +1,6 @@
 ---
 title: 'National Museum of Cambodia: Phnom Penh Travel Guide (4.2★)'
-description: >-
-  The National Museum of Cambodia sits on Preah Ang Eng Street in Phnom Penh,
-  beside the Royal Palace — a 1920s Khmer-style building holding Angkorian stone
-  sculpture, bronzes and royal barges. 4.2★ (7,068 reviews) — what visitors say,
-  hours, and tips.
+description: The National Museum of Cambodia sits on Preah Ang Eng Street in Phnom Penh, beside the Royal Palace — a 1920s Khmer-style building holding Angkorian stone sculpture, bronzes and royal barges. 4.2★ (7,068 reviews). What visitors say, hours, and tips.
 country: Cambodia
 region: Phnom Penh
 category: attraction

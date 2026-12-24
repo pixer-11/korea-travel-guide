@@ -1,7 +1,7 @@
 ---
 lang: ja
 slug: medan-rahmat-international-wildlife-museum-gallery
-srcHash: 'b73b2f419dd4'
+srcHash: '858b8290e2d8'
 title: ラフマット国際野生動物博物館＆ギャラリー｜メダン旅行ガイド
 description: メダン中心部から車ですぐ、メダン・バル地区ペティサ・フルのJl. S. Parman沿いに建つラフマット国際野生動物博物館＆ギャラリー。評価は4.6★（口コミ3,052件）です。訪問者の声や開館時間、見学のコツをまとめました。
 quickAnswer: ラフマット国際野生動物博物館＆ギャラリー（Rahmat International Wildlife Museum & Gallery）は、メダン・バル（Medan Baru）地区ペティサ・フル（Petisah Hulu）のJl. S. Parman沿いにあり、メダン中心部から車ですぐの距離です。生息地を再現したジオラマに数多くの動物の剥製が展示されており、館内にはカフェとギフトショップも備わっています。現在の開館時間は午前9時–午後5時です。週末は午前10時–午後1時がもっとも混み合うため、午前9時から10時の間に到着するのがおすすめです。

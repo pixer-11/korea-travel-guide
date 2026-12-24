@@ -68,28 +68,15 @@ quickAnswer: >-
   fierce sun on the white concrete.
 faq:
   - q: How do I get to the Ciudad de las Artes y las Ciencias without a car?
-    a: >-
-      Take Metro Line 9 to Alameda or Jesús station, then walk 10–15 minutes
-      through the Turia Gardens park; buses 35 and 95 also serve the area.
+    a: Take Metro Line 9 to Alameda or Jesús station, then walk 10–15 minutes through the Turia Gardens park; buses 35 and 95 also serve the area.
   - q: Do I need to book tickets in advance?
-    a: >-
-      Yes, especially for L'Oceanogràfic and the Hemisfèric/Museu de les
-      Ciències — booking online avoids queues and combined multi-attraction
-      tickets are often cheaper than separate entries.
+    a: Yes, especially for L'Oceanogràfic and the Hemisfèric/Museu de les Ciències — booking online avoids queues and combined multi-attraction tickets are often cheaper than separate entries.
   - q: How much time should I plan for a visit?
-    a: >-
-      Allow 2–3 hours to walk the grounds and photograph the buildings for free;
-      add a half day if you're touring the aquarium and science museum as well.
+    a: Allow 2–3 hours to walk the grounds and photograph the buildings for free; add a half day if you're touring the aquarium and science museum as well.
   - q: Is the site worth visiting even without paying for the attractions inside?
-    a: >-
-      Yes — the architecture itself, the reflecting pools, and the free Umbracle
-      garden walkway are major draws, and many visitors come just to walk around
-      and take photos.
+    a: Yes, the architecture itself, the reflecting pools, and the free Umbracle garden walkway are major draws, and many visitors come just to walk around and take photos.
   - q: What's the best time of day or year to visit?
-    a: >-
-      Early morning or late afternoon are best to avoid heat and crowds, and
-      spring or early autumn offer milder weather than the peak summer months;
-      the complex is also lit up attractively at night.
+    a: Early morning or late afternoon are best to avoid heat and crowds, and spring or early autumn offer milder weather than the peak summer months; the complex is also lit up attractively at night.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-17'

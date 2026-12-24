@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: kharkhorin-erdene-zuu-monastery
-srcHash: 'd88f49c91fd6'
+srcHash: '9f8913c31838'
 title: 额尔德尼召寺：哈尔和林旅行指南（4.5★）
 description: 额尔德尼召寺坐落于前杭爱省哈尔和林镇边缘，评分4.5★（1,190条评价）。游客评价、开放时间和实用建议都在这里。
 quickAnswer: 额尔德尼召寺（Erdene Zuu）坐落于前杭爱省哈尔和林（Kharkhorin）镇边缘，是蒙古现存最古老的佛教寺院。寺院四周环绕着长长的白墙，墙头佛塔林立。建议上午9点到达：每天上午9点至10点游客最少；如果周末前往，最好避开上午11点至下午2点。

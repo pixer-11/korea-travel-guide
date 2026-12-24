@@ -1,9 +1,6 @@
 ---
 title: 'Caminito: Buenos Aires Travel Guide (4.5★)'
-description: >-
-  Caminito is a short, brightly painted pedestrian street in La Boca, Buenos
-  Aires, named after the 1926 tango song and kept as an open-air street museum
-  since 1959. 4.5★ (6,398 reviews) — what visitors say, hours, and tips.
+description: Caminito is a short, brightly painted pedestrian street in La Boca, Buenos Aires, named after the 1926 tango song and kept as an open-air street museum since 1959. 4.5★ (6,398 reviews). What visitors say, hours, and tips.
 country: Argentina
 region: Buenos Aires
 category: attraction

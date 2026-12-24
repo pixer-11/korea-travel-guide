@@ -1,9 +1,9 @@
 ---
 lang: zh
 slug: bukit-timah-bukit-timah-plaza
-srcHash: 'fcfd5af14802'
+srcHash: '1fe56f15a92e'
 title: 武吉知马广场（Bukit Timah Plaza）旅行指南（4.0★）
-description: 武吉知马广场（Bukit Timah Plaza）是位于新加坡武吉知马（Bukit Timah）1 Jalan Anak Bukit的多层社区商场，紧邻市区线美世界（Beauty World）地铁站。4.0★（1,990条评价）——看看游客怎么说，附营业时间与实用建议。
+description: 武吉知马广场（Bukit Timah Plaza）是位于新加坡武吉知马（Bukit Timah）1 Jalan Anak Bukit的多层社区商场，紧邻市区线美世界（Beauty World）地铁站。4.0★（1,990条评价）。看看游客怎么说，附营业时间与实用建议。
 quickAnswer: 武吉知马广场是位于新加坡武吉知马1 Jalan Anak Bukit的多层社区商场，紧邻市区线美世界地铁站。商场每天10点到22点营业，内有一家超市、几家家常餐饮店、若干特色小店，以及不少补习和才艺培训中心。工作日无论几点来都比较清静。周末的话，要避开11点到20点这段时间，最好选在21点到22点之间过来。
 faq:
   - q: 坐地铁怎么去武吉知马广场？

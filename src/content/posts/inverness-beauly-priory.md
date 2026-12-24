@@ -1,6 +1,6 @@
 ---
 title: "Beauly Priory: Inverness Travel Guide (4.4★)"
-description: "Beauly Priory is a roofless 13th-century church ruin and graveyard in the village of Beauly, about 12 miles west of Inverness and a few minutes' walk from Beauly railway station. 4.4★ (1,509 reviews) — what visitors say, hours, and tips."
+description: Beauly Priory is a roofless 13th-century church ruin and graveyard in the village of Beauly, about 12 miles west of Inverness and a few minutes' walk from Beauly railway station. 4.4★ (1,509 reviews). What visitors say, hours, and tips.
 country: "United Kingdom"
 region: "Inverness"
 category: "hidden-gem"

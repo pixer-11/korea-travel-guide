@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: mestia-koruldi-lakes
-srcHash: 'f28ca189913e'
+srcHash: '52eed8947d0c'
 title: 'Lagos Koruldi: guía de viaje de Mestia (4.7★)'
 description: 'Sobre la cresta que domina Mestia, en la región georgiana de Esvanetia, se reparten los pequeños lagos alpinos de Koruldi. 4.7★ (275 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: 'Sobre la cresta que domina Mestia, en la región georgiana de Esvanetia, se reparten los lagos Koruldi, un conjunto de pequeños lagos alpinos. Desde el pueblo, subir a pie supone una jornada completa con unos 1,200m de desnivel positivo. Si sube en 4x4 por la pista, el paseo se acorta bastante. La mejor época va de principios del verano a principios del otoño. Conviene salir por la mañana: en un día sin viento, el monte Ushba se refleja en el agua.'

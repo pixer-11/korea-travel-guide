@@ -1,9 +1,6 @@
 ---
 title: 'People''s History Museum: Manchester Travel Guide (4.5★)'
-description: >-
-  The People's History Museum sits on Left Bank in Manchester's Spinningfields,
-  beside the River Irwell. 4.5★ (3,835 reviews) — what visitors say, hours, and
-  tips.
+description: The People's History Museum sits on Left Bank in Manchester's Spinningfields, beside the River Irwell. 4.5★ (3,835 reviews). What visitors say, hours, and tips.
 country: United Kingdom
 region: Manchester
 category: attraction

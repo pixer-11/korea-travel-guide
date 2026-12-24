@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: bath-museum-of-bath-at-work
-srcHash: '396753828aab'
+srcHash: 'c52f7587a4d3'
 title: 巴斯劳作博物馆旅行指南（4.6★）
 description: 巴斯劳作博物馆（Museum of Bath at Work）位于巴斯上城的 Julian Road，从皇家新月楼和圆形广场往北步行几分钟即到，馆舍是一座建于1777年的室内网球场。4.6★（242条评价），本文汇总游客评价、开放时间和参观建议。
 quickAnswer: 巴斯劳作博物馆（Museum of Bath at Work）坐落在巴斯上城的 Julian Road，从皇家新月楼（Royal Crescent）和圆形广场（The Circus）往北走几分钟就到。馆舍本身是一座1777年建成的室内网球场（real tennis court）。馆内复原了一家维多利亚时代的汽水厂和一间细木工作坊，还陈列着一辆巴斯本地制造的汽车。据 Google 信息，博物馆每天上午10:30至下午5:00开放。建议预留约90分钟，出发前最好先上官网确认。

@@ -1,9 +1,6 @@
 ---
 title: 'Country Music Hall of Fame and Museum: Nashville Travel Guide'
-description: >-
-  The Country Music Hall of Fame and Museum sits at 222 Rep. John Lewis Way S in
-  downtown Nashville, open daily 9am–5pm. 4.6★ (20,963 reviews) — what visitors
-  say, hours, and tips.
+description: The Country Music Hall of Fame and Museum sits at 222 Rep. John Lewis Way S in downtown Nashville, open daily 9am–5pm. 4.6★ (20,963 reviews). What visitors say, hours, and tips.
 country: United States
 region: Nashville
 category: attraction
@@ -66,26 +63,15 @@ quickAnswer: >-
   mid-afternoon.
 faq:
   - q: How long should I plan to spend there?
-    a: >-
-      About two hours for the main museum galleries; add 45 minutes to an hour
-      if you book the shuttle to Historic RCA Studio B.
+    a: About two hours for the main museum galleries; add 45 minutes to an hour if you book the shuttle to Historic RCA Studio B.
   - q: What time is least crowded?
-    a: >-
-      Weekend mornings between 9am and 10am are quietest. Weekdays stay
-      manageable all day, but weekends fill up fast from 11am to 4pm.
+    a: Weekend mornings between 9am and 10am are quietest. Weekdays stay manageable all day, but weekends fill up fast from 11am to 4pm.
   - q: What are the opening hours?
-    a: >-
-      The museum is open daily from 9am to 5pm, seven days a week, with no
-      variation by day.
+    a: The museum is open daily from 9am to 5pm, seven days a week, with no variation by day.
   - q: How do I get there without a car?
-    a: >-
-      It's in the SoBro district, walkable from Broadway's honky-tonks and
-      directly across from Bridgestone Arena. Nashville's WeGo buses also stop
-      within a few blocks.
+    a: It's in the SoBro district, walkable from Broadway's honky-tonks and directly across from Bridgestone Arena. Nashville's WeGo buses also stop within a few blocks.
   - q: Is the RCA Studio B tour included in admission?
-    a: >-
-      No, it's a separate add-on ticket booked at the front desk, with a shuttle
-      ride included — worth reserving early since slots are limited.
+    a: No, it's a separate add-on ticket booked at the front desk, with a shuttle ride included. Worth reserving early since slots are limited.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-21'

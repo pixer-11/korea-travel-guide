@@ -1,9 +1,6 @@
 ---
 title: 'Earth House | Restaurant | Wine Bar: Where to Eat in Bangkok'
-description: >-
-  Earth House is a plant-forward restaurant and wine bar tucked down Soi
-  Sukhumvit 53 in Watthana, a short walk from Thong Lo BTS. 4.8★ (459 reviews) —
-  what visitors say, hours, and tips.
+description: Earth House is a plant-forward restaurant and wine bar tucked down Soi Sukhumvit 53 in Watthana, a short walk from Thong Lo BTS. 4.8★ (459 reviews). What visitors say, hours, and tips.
 country: Thailand
 region: Bangkok
 category: restaurant
@@ -61,29 +58,15 @@ quickAnswer: >-
   It's closed Mondays, and weekday service doesn't start until 1:30pm.
 faq:
   - q: How do I get to Earth House from the BTS?
-    a: >-
-      Take the Sukhumvit Line to Thong Lo BTS, then walk about 10–15 minutes
-      down Soi Sukhumvit 53, or take a short taxi or motorbike taxi from the
-      station.
+    a: Take the Sukhumvit Line to Thong Lo BTS, then walk about 10–15 minutes down Soi Sukhumvit 53, or take a short taxi or motorbike taxi from the station.
   - q: What are the opening hours?
-    a: >-
-      Tuesday to Thursday it's open 1:30–11pm (no lunch service), Friday and
-      Saturday 9am–11pm, and Sunday 9am–10pm. It's closed all day Monday.
+    a: Tuesday to Thursday it's open 1:30–11pm (no lunch service), Friday and Saturday 9am–11pm, and Sunday 9am–10pm. It's closed all day Monday.
   - q: When is the quietest time to visit?
-    a: >-
-      On weekends, the forecast flags no standout quiet hour, so come in the
-      morning, before noon. The busiest stretch is midday through closing on
-      Saturday and Sunday, so avoid arriving unannounced around lunch.
+    a: On weekends, the forecast flags no standout quiet hour, so come in the morning, before noon. The busiest stretch is midday through closing on Saturday and Sunday, so avoid arriving unannounced around lunch.
   - q: Is Earth House good for vegetarians and vegans?
-    a: >-
-      Yes — it's built around plant-based cooking, with grain bowls, wood-fired
-      flatbreads, and a wine-forward menu designed for vegetarians and vegans,
-      not just as an afterthought.
+    a: Yes, it's built around plant-based cooking, with grain bowls, wood-fired flatbreads, and a wine-forward menu designed for vegetarians and vegans, not just as an afterthought.
   - q: How much should I expect to spend?
-    a: >-
-      It's mid-range for Bangkok — pricier than a street-food meal but
-      reasonable for a wine bar with a full kitchen. Plan on ordering two or
-      three shared dishes plus wine.
+    a: It's mid-range for Bangkok — pricier than a street-food meal but reasonable for a wine bar with a full kitchen. Plan on ordering two or three shared dishes plus wine.
 aiGenerated: true
 heroImage:
   url: >-

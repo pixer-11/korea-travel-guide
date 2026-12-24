@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: mendoza-plaza-pedro-del-castillo
-srcHash: '83fd159a6974'
+srcHash: '66a3e307a22d'
 title: 'Plaza Pedro del Castillo: guía de viaje de Mendoza (4.5★)'
 description: 'En la calle Ituzaingó, dentro del antiguo Área Fundacional (Ciudad Vieja) de Mendoza, se encuentra la Plaza Pedro del Castillo: aquí se fundó la ciudad en 1561 y aquí la arrasó el terremoto de 1861. Con 4.5★ (5,120 reseñas), le contamos qué opinan los visitantes, cuáles son los horarios y algunos consejos útiles.'
 quickAnswer: En la calle Ituzaingó, dentro del antiguo Área Fundacional (Ciudad Vieja) de Mendoza, se encuentra la Plaza Pedro del Castillo, donde se fundó la ciudad en 1561 y que el terremoto de 1861 dejó en ruinas. Para recorrer la plaza, el Museo del Área Fundacional y las cercanas Ruinas de San Francisco conviene reservar unos 90 minutos. Según los horarios publicados actualmente, abre de martes a sábado de 9am a 7pm y los domingos de 3pm a 7pm; los lunes permanece cerrado.

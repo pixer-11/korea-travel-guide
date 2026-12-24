@@ -1,6 +1,6 @@
 ---
 title: 'Koyambedu Market: Chennai Travel Guide (4.1★)'
-description: Koyambedu Market is Chennai's huge wholesale market for vegetables, fruit and flowers in Koyambedu, next to the CMBT bus terminus and a short walk from Koyambedu Metro Station on the Green Line. 4.1★ (8,410 reviews) — what visitors say, hours, and tips.
+description: Koyambedu Market is Chennai's huge wholesale market for vegetables, fruit and flowers in Koyambedu, next to the CMBT bus terminus and a short walk from Koyambedu Metro Station on the Green Line. 4.1★ (8,410 reviews). What visitors say, hours, and tips.
 country: India
 region: Chennai
 category: hidden-gem

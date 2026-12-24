@@ -1,9 +1,6 @@
 ---
 title: 'A-Ma Temple: Macau Travel Guide (4.4★)'
-description: >-
-  A-Ma Temple sits at Barra, on the southern tip of the Macau Peninsula, and is
-  the city's oldest temple, built in 1488 for the sea goddess A-Ma. 4.4★ (1,989
-  reviews) — what visitors say, hours, and tips.
+description: A-Ma Temple sits at Barra, on the southern tip of the Macau Peninsula, and is the city's oldest temple, built in 1488 for the sea goddess A-Ma. 4.4★ (1,989 reviews). What visitors say, hours, and tips.
 country: Macau
 region: Macau
 category: attraction

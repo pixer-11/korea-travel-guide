@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: singapore-bar-kap-house-of-tan-yeok-nee
-srcHash: '7361253ebc43'
+srcHash: 'b1a2d4804863'
 title: 'Bar Kap (House of Tan Yeok Nee): guía de viaje de Singapur'
-description: Qué es Bar Kap, la nueva coctelería de moda instalada en la House of Tan Yeok Nee de Singapur, dónde se encuentra y cómo visitarla.
+description: Escondida en el interior de la House of Tan Yeok Nee, una mansión teochew del siglo XIX restaurada en Penang Road, cerca de Dhoby Ghaut, se encuentra Bar Kap, una coctelería de reciente apertura.
 quickAnswer: Escondida en el interior de la House of Tan Yeok Nee, una mansión teochew del siglo XIX restaurada en Penang Road, cerca de Dhoby Ghaut, se encuentra Bar Kap, una coctelería de reciente apertura. Basta con saber que hay que cruzar la verja para dar con ella. Dentro esperan la madera tallada original, los azulejos de cerámica con dibujos y una barra en forma de Y, situada bajo las vigas históricas del edificio. Como el espacio es reducido y está protegido como patrimonio, conviene reservar y comprobar el horario y las condiciones de reserva antes de ir.
 faq:
   - q: ¿Dónde se encuentra exactamente Bar Kap?

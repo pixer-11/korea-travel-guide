@@ -1,6 +1,6 @@
 ---
 title: "Taiping Old Street: Chiayi Travel Guide (4.2★)"
-description: "Taiping Old Street sits in Taiping Village, high in Meishan Township in the Chiayi County hills. You reach it by the famous 36 Bends road up from Meishan. 4.2★ (10,002 reviews) — what visitors say, hours, and tips."
+description: Taiping Old Street sits in Taiping Village, high in Meishan Township in the Chiayi County hills. You reach it by the famous 36 Bends road up from Meishan. 4.2★ (10,002 reviews). What visitors say, hours, and tips.
 country: "Taiwan"
 region: "Chiayi"
 category: "hidden-gem"

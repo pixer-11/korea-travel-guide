@@ -1,10 +1,6 @@
 ---
 title: 'Guangzhou Restaurant: Where to Eat (4.1★)'
-description: >-
-  Guangzhou Restaurant (广州酒家), on Wen Chang Nan Lu in the Shangxiajiu (上下九)
-  pedestrian district of Liwan, is a Cantonese institution known for classic dim
-  sum and old-school banquet dishes at mid-range prices. 4.1★ (250 reviews) —
-  what visitors say, hours, and tips.
+description: Guangzhou Restaurant (广州酒家), on Wen Chang Nan Lu in the Shangxiajiu (上下九) pedestrian district of Liwan, is a Cantonese institution known for classic dim sum and old-school banquet dishes at mid-range prices. 4.1★ (250 reviews). What visitors say, hours, and tips.
 country: China
 region: Guangzhou
 category: restaurant

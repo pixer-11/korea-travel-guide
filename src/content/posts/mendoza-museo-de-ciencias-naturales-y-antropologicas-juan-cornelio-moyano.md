@@ -2,9 +2,7 @@
 title: >-
   Museo de Ciencias Naturales y Antropológicas Juan Cornelio Moyano: Mendoza
   Travel Guide
-description: >-
-  The Museo de Ciencias Naturales y Antropológicas Juan Cornelio Moyano sits on
-  Av. 4.6★ (6,863 reviews) — what visitors say, hours, and tips.
+description: The Museo de Ciencias Naturales y Antropológicas Juan Cornelio Moyano sits on Av. 4.6★ (6,863 reviews). What visitors say, hours, and tips.
 country: Argentina
 region: Mendoza
 category: attraction

@@ -1,9 +1,6 @@
 ---
 title: 'Shah-i-Zinda necropolis: Samarkand Travel Guide (4.8★)'
-description: >-
-  Shah-i-Zinda is a climbing corridor of turquoise-and-cobalt mausoleums just
-  northeast of Samarkand's Registan, open daily 7am–10pm. 4.8★ (6,163 reviews) —
-  what visitors say, hours, and tips.
+description: Shah-i-Zinda is a climbing corridor of turquoise-and-cobalt mausoleums just northeast of Samarkand's Registan, open daily 7am–10pm. 4.8★ (6,163 reviews). What visitors say, hours, and tips.
 country: Uzbekistan
 region: Samarkand
 category: attraction

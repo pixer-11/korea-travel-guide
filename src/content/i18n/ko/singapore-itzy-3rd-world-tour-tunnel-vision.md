@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: singapore-itzy-3rd-world-tour-tunnel-vision
-srcHash: '0b099d531127'
+srcHash: '5fd1439535e9'
 title: '있지(ITZY) 세 번째 월드투어 <TUNNEL VISION> 싱가포르 공연: 일정·티켓·공연장 정리'
 description: 있지 세 번째 월드투어 TUNNEL VISION의 싱가포르 공연 일정은 2026년 9월 30일이었습니다. 지난 방문 이후 처음 잡힌 싱가포르 무대였습니다.
 quickAnswer: 있지의 세 번째 월드투어 TUNNEL VISION은 2026년 9월 30일 싱가포르 공연 일정이 잡혀 있었습니다. 지난 콘서트 이후 그룹이 처음으로 다시 찾는 싱가포르 무대였습니다.

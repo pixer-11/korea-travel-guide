@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: matamata-the-green-dragon-inn
-srcHash: '8a691c2a454c'
+srcHash: 'a3ed28260064'
 title: 绿龙酒馆：玛塔玛塔吃什么、去哪吃（4.8★）
 description: 绿龙酒馆（The Green Dragon Inn）位于玛塔玛塔附近的霍比屯电影片场内，是一家真正营业的酒馆。评分4.8★（5,736条评价），本文汇总游客评价、开放时间与实用贴士。
 quickAnswer: 绿龙酒馆（The Green Dragon Inn）位于玛塔玛塔附近的霍比屯电影片场（Hobbiton Movie Set）内，是一家照常营业的酒馆。只有预订了霍比屯导览团才能进入。导览在这里收尾，团费已含一杯南区（Southfarthing）系列饮品。想在酒馆里正经吃一顿，就得报名霍比屯的餐饮团，比如晚宴之旅（Evening Banquet Tour）。这里是怀卡托（Waikato）地区最热门的景点之一，务必尽早预订。

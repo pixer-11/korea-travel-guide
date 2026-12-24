@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: san-diego-balboa-park
-srcHash: '8fcaea24d864'
+srcHash: 'd732a907418e'
 title: 'Balboa Park: Guía de viaje de San Diego (4.8★)'
 description: 'Balboa Park es el corazón cultural de San Diego, con 1.200 acres de extensión: un conjunto peatonal de edificios de estilo Spanish Colonial Revival que alberga el Zoológico de San Diego, 17 museos, jardines y teatros, todo de acceso libre. 4.8★ (79.763 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: 'Balboa Park es el corazón cultural de San Diego, con 1.200 acres de extensión: un conjunto peatonal de edificios de estilo Spanish Colonial Revival que alberga el Zoológico de San Diego, 17 museos, jardines y teatros, todo de acceso libre. El parque en sí nunca cierra, pero la mayoría de los museos abren aproximadamente de 10am a 5pm, así que conviene planear medio día o una jornada completa. Llega antes de las 10am los fines de semana para evitar tanto la saturación de estacionamiento como las multitudes en El Prado.'
@@ -38,10 +38,10 @@ El Zoológico de San Diego ancla el extremo norte del parque y merece su propia 
 
 Para el conjunto de museos a lo largo del Prado, elige dos o tres en lugar de correr para ver los diecisiete:
 
-- **San Diego Museum of Art** — colecciones española y estadounidense en un edificio de estilo plateresco
-- **Museum of Us** — antropología dentro del emblemático California Building, el de la cúpula de azulejos azules
-- **Fleet Science Center** — exhibiciones interactivas y una cúpula IMAX, ideal con niños
-- **Botanical Building** — una estructura de listones de madera de secuoya sobre un estanque reflectante, de entrada gratuita
+- **San Diego Museum of Art**: colecciones española y estadounidense en un edificio de estilo plateresco
+- **Museum of Us**: antropología dentro del emblemático California Building, el de la cúpula de azulejos azules
+- **Fleet Science Center**: exhibiciones interactivas y una cúpula IMAX, ideal con niños
+- **Botanical Building**: una estructura de listones de madera de secuoya sobre un estanque reflectante, de entrada gratuita
 
 La mayoría de estos museos abren aproximadamente de 10am a 5pm, aunque los horarios varían según el lugar y la temporada, así que conviene revisar el sitio web de cada museo antes de ir.
 

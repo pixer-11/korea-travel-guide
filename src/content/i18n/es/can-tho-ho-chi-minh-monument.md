@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: can-tho-ho-chi-minh-monument
-srcHash: '470ff66bbe80'
+srcHash: 'cf3a2bb560ee'
 title: 'Monumento a Ho Chi Minh: guía de viaje de Can Tho (4.7★)'
 description: 'Frente al río Hậu, en el muelle de Ninh Kiều (24 Hai Bà Trưng, distrito de Ninh Kiều, Can Tho), se alza el Monumento a Ho Chi Minh. Valoración de 4.7★ (158 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En el muelle de Ninh Kiều, en el número 24 de Hai Bà Trưng (distrito de Ninh Kiều, Can Tho), se encuentra el Monumento a Ho Chi Minh, de cara al río Hậu. Según Google, este espacio ribereño permanece abierto las 24 horas. Entre semana hay menos gente de 7am–9am y de 4pm–5pm. Los fines de semana, en cambio, las horas de mayor afluencia son de 7am–8am y de 8pm–9pm. Basta con dedicarle 20–30 minutos. Después puede seguir a pie por el paseo fluvial hasta el mercado antiguo y la pagoda de Ông.

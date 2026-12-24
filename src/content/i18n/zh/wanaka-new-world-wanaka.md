@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: wanaka-new-world-wanaka
-srcHash: '37e7a704eab6'
+srcHash: '93a23f16bb7b'
 title: New World Wānaka：瓦纳卡旅行指南（4.1★）
 description: New World Wānaka是瓦纳卡市中心的大型综合超市，位于20 Dunmore Street，从瓦纳卡湖畔步行上坡几分钟即到。评分4.1★（2,049条评价），这里汇总了游客评价、营业时间和实用建议。
 quickAnswer: New World Wānaka是瓦纳卡市中心的大型综合超市，位于20 Dunmore Street，从瓦纳卡湖畔往坡上走几分钟就到。目前营业时间为早上7点至晚上10点。每天最清静的时段是早上7点到10点，以及晚上8点到10点。周末上午11点到下午6点是客流高峰，尽量别在这个时候去。

@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: tokyo-comic-market-108-summer-comiket
-srcHash: '5ba24e57f7bf'
+srcHash: 'adacf156b0f8'
 title: Comic Market 108（夏季Comiket）东京指南：你需要了解的一切
 description: Comic Market 108（夏季Comiket）原定于2026年8月15日至16日在东京有明的东京国际展示场（Tokyo Big Sight）举办。
 quickAnswer: Comic Market 108（夏季Comiket）原定于2026年8月15日至16日，在台场／有明的东京国际展示场（Tokyo Big Sight）举办。这是全世界规模最大的同人志（爱好者自制漫画／作品）展销会，往届活动整个周末的到场人数曾达数十万之多，展馆外还会聚集大批热闹的角色扮演爱好者。具体的开放时间、入场流程和票务细节，Comiket都会通过官方网站公布。

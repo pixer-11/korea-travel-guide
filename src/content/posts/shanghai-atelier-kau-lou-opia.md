@@ -1,6 +1,6 @@
 ---
 title: 'Atelier Kau Lou & Opia: Shanghai Travel Guide'
-description: 'Atelier Kau Lou & Opia in Shanghai, China — a new/trending spot: what it is, where it is, and how to visit.'
+description: Atelier Kau Lou & Opia is a two-in-one opening in Shanghai that pairs a new Cantonese restaurant, Kau Lou, with an adjoining cocktail bar, Opia, both launched in September 2026 as part of a dense wave of new openings that season.
 country: China
 region: Shanghai
 category: hidden-gem

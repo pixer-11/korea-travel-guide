@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tbilisi-lado-gudiashvili-exhibition-hall
-srcHash: 'f439ee1c8243'
+srcHash: '682245f4b15d'
 title: 'Sala de Exposiciones Lado Gudiashvili: guía de viaje de Tiflis'
 description: 'Esta pequeña galería de arte del casco antiguo de Tiflis está en la calle Lado Gudiashvili, 11, a un breve paseo cuesta abajo desde la plaza de la Libertad y su estación de metro. Valoración de 4.8★ (100 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En la calle Lado Gudiashvili, 11, en pleno casco antiguo de Tiflis (Tbilisi), se encuentra la Sala de Exposiciones Lado Gudiashvili, una pequeña galería de arte situada a un breve paseo cuesta abajo desde la plaza de la Libertad y la estación de metro del mismo nombre. Actualmente abre de martes a domingo, de 11am a 7pm, y cierra los lunes. Basta con dedicarle entre 30 y 60 minutos, y la visita se completa muy bien con los frescos que Gudiashvili pintó en la iglesia de Kashveti, en la avenida Rustaveli.

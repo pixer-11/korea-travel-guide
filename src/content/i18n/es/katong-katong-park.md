@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: katong-katong-park
-srcHash: 'd7fb8cfa2f13'
+srcHash: '48b39c1f8fb0'
 title: 'Katong Park: guía de viaje (4.1★)'
 description: En Fort Road, en pleno barrio de Katong, este pequeño y frondoso parque vecinal abre las 24 horas y conserva el último vestigio visible del antiguo Fort Tomahawk junto a un tranquilo tramo de la red de conectores verdes. Con 4.1★ (291 reseñas), reunimos aquí opiniones de visitantes, horarios y consejos.
 quickAnswer: En Fort Road, en pleno barrio de Katong, se encuentra Katong Park, un pequeño y frondoso parque vecinal abierto las 24 horas. Gira en torno al último vestigio visible del antiguo Fort Tomahawk y a un tranquilo tramo de la red de conectores verdes. Los fines de semana, el momento más sereno va de 7am a 8am, antes de que lleguen los corredores y las familias. Basta con dedicarle entre 30–45 minutos dentro de un paseo que una las casas-tienda de Katong con la costa este.

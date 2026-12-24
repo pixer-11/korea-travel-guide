@@ -1,9 +1,6 @@
 ---
 title: 'Parque General San Martín: Mendoza Travel Guide (4.8★)'
-description: >-
-  Parque General San Martín is Mendoza's huge Charles Thays-designed park,
-  entered through wrought-iron gates on Av. 4.8★ (62,813 reviews) — what
-  visitors say, hours, and tips.
+description: Parque General San Martín is Mendoza's huge Charles Thays-designed park, entered through wrought-iron gates on Av. 4.8★ (62,813 reviews). What visitors say, hours, and tips.
 country: Argentina
 region: Mendoza
 category: attraction

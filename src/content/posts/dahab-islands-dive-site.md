@@ -1,6 +1,6 @@
 ---
 title: "Islands dive site: Dahab Travel Guide (4.9★)"
-description: "Islands dive site in Dahab is a shallow coral maze on the town's southern shoreline, where you swim through sand channels between big blocks of hard coral. 4.9★ (125 reviews) — what visitors say, hours, and tips."
+description: Islands dive site in Dahab is a shallow coral maze on the town's southern shoreline, where you swim through sand channels between big blocks of hard coral. 4.9★ (125 reviews). What visitors say, hours, and tips.
 country: "Egypt"
 region: "Dahab"
 category: "attraction"

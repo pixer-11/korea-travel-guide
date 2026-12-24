@@ -1,6 +1,6 @@
 ---
 title: "Shambles Market: York Travel Guide (4.6★)"
-description: "Shambles Market is an open-air market in York city centre on Silver Street, just behind the medieval lane called The Shambles. 4.6★ (15,083 reviews) — what visitors say, hours, and tips."
+description: Shambles Market is an open-air market in York city centre on Silver Street, just behind the medieval lane called The Shambles. 4.6★ (15,083 reviews). What visitors say, hours, and tips.
 country: "United Kingdom"
 region: "York"
 category: "hidden-gem"

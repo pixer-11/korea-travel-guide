@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hiroshima-nagataya
-srcHash: '015f5b7de2a7'
+srcHash: '4b613da4e5d0'
 title: 'Nagataya: dónde comer en Hiroshima'
 description: Nagataya es un restaurante de okonomiyaki con barra y plancha teppan que lleva décadas abierto en Otemachi, distrito de Naka, a poca distancia del Parque Memorial de la Paz. Aquí se pide el clásico okonomiyaki estilo Hiroshima "soba-iri" con cerdo y huevo, o se pregunta por la versión vegana o vegetariana.
 quickAnswer: Nagataya es un restaurante de okonomiyaki con barra y plancha teppan que lleva décadas abierto en Otemachi, distrito de Naka, a poca distancia del Parque Memorial de la Paz. Aquí se pide el clásico okonomiyaki estilo Hiroshima "soba-iri" con cerdo y huevo, o se pregunta por la versión vegana o vegetariana. Hay que esperar un local modesto y sin lujos, con una plancha caliente justo delante, precios accesibles en efectivo (rango ¥¥) y colas en las horas punta de comida y cena, ya que mantiene una valoración de 4,4 sobre más de 3.300 reseñas.

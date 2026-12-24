@@ -1,9 +1,6 @@
 ---
 title: 'Obelisk: Buenos Aires Travel Guide (4.6★)'
-description: >-
-  The Obelisk (el Obelisco) stands in Buenos Aires' San Nicolás district, at the
-  crossing of Avenida 9 de Julio and Avenida Corrientes on Plaza de la
-  República. 4.6★ (187,019 reviews) — what visitors say, hours, and tips.
+description: The Obelisk (el Obelisco) stands in Buenos Aires' San Nicolás district, at the crossing of Avenida 9 de Julio and Avenida Corrientes on Plaza de la República. 4.6★ (187,019 reviews). What visitors say, hours, and tips.
 country: Argentina
 region: Buenos Aires
 category: attraction

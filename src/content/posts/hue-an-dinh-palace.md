@@ -1,8 +1,6 @@
 ---
 title: 'An Dinh Palace: Hue Travel Guide (4.5★)'
-description: >-
-  An Dinh Palace in Hue sits at 179 Phan Đình Phùng in Thuận Hóa ward, south of
-  the Perfume River. 4.5★ (3,254 reviews) — what visitors say, hours, and tips.
+description: An Dinh Palace in Hue sits at 179 Phan Đình Phùng in Thuận Hóa ward, south of the Perfume River. 4.5★ (3,254 reviews). What visitors say, hours, and tips.
 country: Vietnam
 region: Hue
 category: hidden-gem

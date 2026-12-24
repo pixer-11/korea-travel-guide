@@ -1,6 +1,6 @@
 ---
 title: 'Botanic Park: Adelaide Travel Guide (4.7★)'
-description: Botanic Park is a wide, open lawn on Plane Tree Drive in Adelaide's city East End, next to the Adelaide Botanic Garden and Adelaide Zoo. 4.7★ (2,153 reviews) — what visitors say, hours, and tips.
+description: Botanic Park is a wide, open lawn on Plane Tree Drive in Adelaide's city East End, next to the Adelaide Botanic Garden and Adelaide Zoo. 4.7★ (2,153 reviews). What visitors say, hours, and tips.
 country: Australia
 region: Adelaide
 category: attraction

@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: siena-palazzo-pubblico
-srcHash: '3bfdf30026fc'
+srcHash: '36d7b5a2906f'
 title: 锡耶纳市政厅（Palazzo Pubblico）旅行指南（4.7★）
 description: 锡耶纳市政厅是一座哥特式建筑，坐落在田野广场地势最低的一端，市立博物馆和曼吉亚塔都在这里。评分4.7★（2,179条评价）。本文汇总游客评价、开放时间和实用建议。
 quickAnswer: 锡耶纳市政厅（Palazzo Pubblico）是一座哥特式建筑，坐落在田野广场（Piazza del Campo）地势最低的一端，市立博物馆（Museo Civico）和曼吉亚塔（Torre del Mangia）都在里面。建议留出1.5–2小时：先上楼看洛伦泽蒂和西蒙内·马丁尼的壁画；如果已经预约了时段，再去登塔。目前开放时间为上午10点至下午6点，不过全年会有调整，出发前请先查看官网。

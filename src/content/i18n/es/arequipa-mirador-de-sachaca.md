@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: arequipa-mirador-de-sachaca
-srcHash: '049b4007ef53'
+srcHash: '6bbae186242d'
 title: 'Mirador de Sachaca: guía de viaje de Arequipa (4.3★)'
 description: En el distrito de Sachaca, a poca distancia en taxi al suroeste del centro de Arequipa, se alza el Mirador de Sachaca, una torre blanca de piedra volcánica. Con una valoración de 4.3★ (1,405 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: A un breve trayecto en taxi al suroeste del centro de Arequipa, en el distrito de Sachaca, se levanta el Mirador de Sachaca, una torre blanca de piedra volcánica. Desde lo alto se contemplan el Misti, el Chachani y el Pichu Pichu, que dominan los verdes andenes de cultivo de la campiña. Actualmente abre todos los días de 10am–5pm. Para ver los volcanes con mayor nitidez, conviene ir a media mañana y reservar entre 30 y 45 minutos para la visita.

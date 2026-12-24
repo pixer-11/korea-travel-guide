@@ -45,15 +45,7 @@ place:
 tags:
   - gyeongju
   - hidden gem
-quickAnswer: >-
-  Donggung Palace & Wolji Pond is Gyeongju's best evening spot: a Silla-era
-  palace complex (circa 674 CE) built around a manmade pond with three islets,
-  best seen at dusk when the reconstructed pavilions and their reflections light
-  up over the water. Budget 45–90 minutes, go after sunset for the reflection
-  photos, and pair it with a walk along the nearby Gyeongju Wolseong/Gyerim path
-  or a rental bike loop past Cheomseongdae. With a 4.5 rating across more than
-  20,000 reviews, it's well-known — the trick is timing your visit to avoid the
-  densest crowds, not finding an obscure alternative.
+quickAnswer: 'Donggung Palace & Wolji Pond is Gyeongju''s best evening spot: a Silla-era palace complex (circa 674 CE) built around a manmade pond with three islets, best seen at dusk when the reconstructed pavilions and their reflections light up over the water. Budget 45–90 minutes, go after sunset for the reflection photos, and pair it with a walk along the nearby Gyeongju Wolseong/Gyerim path or a rental bike loop past Cheomseongdae. With a 4.5 rating across more than 20,000 reviews, it''s well-known. The trick is timing your visit to avoid the densest crowds, not finding an obscure alternative.'
 faq:
   - q: How do I get to Donggung Palace & Wolji Pond without a car?
     a: >-

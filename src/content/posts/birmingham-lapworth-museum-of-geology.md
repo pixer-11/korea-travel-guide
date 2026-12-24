@@ -1,6 +1,6 @@
 ---
 title: "Lapworth Museum of Geology: Birmingham Travel Guide (4.7★)"
-description: "The Lapworth Museum of Geology sits inside the Aston Webb Building on the University of Birmingham's Edgbaston campus, a short walk from University railway station. 4.7★ (1,454 reviews) — what visitors say, hours, and tips."
+description: The Lapworth Museum of Geology sits inside the Aston Webb Building on the University of Birmingham's Edgbaston campus, a short walk from University railway station. 4.7★ (1,454 reviews). What visitors say, hours, and tips.
 country: "United Kingdom"
 region: "Birmingham"
 category: "hidden-gem"

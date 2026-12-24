@@ -1,10 +1,6 @@
 ---
 title: 'Palazzo dei Normanni: Palermo Travel Guide (4.5★)'
-description: >-
-  Palazzo dei Normanni sits at the top of Palermo's Corso Vittorio Emanuele, and
-  the two things every visitor is chasing are the Cappella Palatina's gold
-  mosaics and a same-day ticket. 4.5★ (28,915 reviews) — what visitors say,
-  hours, and tips.
+description: Palazzo dei Normanni sits at the top of Palermo's Corso Vittorio Emanuele, and the two things every visitor is chasing are the Cappella Palatina's gold mosaics and a same-day ticket. 4.5★ (28,915 reviews). What visitors say, hours, and tips.
 country: Italy
 region: Palermo
 category: attraction

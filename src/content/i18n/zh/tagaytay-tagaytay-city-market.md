@@ -1,9 +1,9 @@
 ---
 lang: zh
 slug: tagaytay-tagaytay-city-market
-srcHash: 'ecf3501af133'
+srcHash: '61b31c04dca1'
 title: 打加台市场（Tagaytay City Market）旅行指南（4.3★）
-description: 打加台市场位于甲米地省打加台市的圣罗莎—打加台路（Santa Rosa–Tagaytay Road）上，是当地的公共菜市场（palengke），每天早上5点开到晚上8点。4.3★（1,632条评价）——游客怎么说、营业时间及实用贴士都在这里。
+description: 打加台市场位于甲米地省打加台市的圣罗莎—打加台路（Santa Rosa–Tagaytay Road）上，是当地的公共菜市场（palengke），每天早上5点开到晚上8点。4.3★（1,632条评价）。游客怎么说、营业时间及实用贴士都在这里。
 quickAnswer: 打加台市场是打加台市（Tagaytay City，位于甲米地省）的公共菜市场，坐落在圣罗莎—打加台路上，每天早上5点开到晚上8点。无论平日还是周末，早上7点到8点这段时间人最少。周末从早上8点到晚上7点则会一直很热闹，所以想买到新鲜的农产品、塔阿尔湖（Taal Lake）鱼获和手信（pasalubong），最好赶早去。
 faq:
   - q: 什么时候去打加台市场人最少？

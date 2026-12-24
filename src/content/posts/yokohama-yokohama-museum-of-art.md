@@ -1,10 +1,6 @@
 ---
 title: 'Yokohama Museum of Art: Travel Guide (4.2★)'
-description: >-
-  Yokohama Museum of Art sits in Minatomirai, a short walk from Minatomirai
-  Station or Sakuragicho Station, and pairs a striking Kenzo Tange building with
-  a collection running from Matisse and Picasso to contemporary Japanese art.
-  4.2★ (3,277 reviews) — what visitors say, hours, and tips.
+description: Yokohama Museum of Art sits in Minatomirai, a short walk from Minatomirai Station or Sakuragicho Station, and pairs a striking Kenzo Tange building with a collection running from Matisse and Picasso to contemporary Japanese art. 4.2★ (3,277 reviews). What visitors say, hours, and tips.
 country: Japan
 region: Yokohama
 category: attraction

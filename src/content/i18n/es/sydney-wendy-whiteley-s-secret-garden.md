@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: sydney-wendy-whiteley-s-secret-garden
-srcHash: 'bc3cfaf593d9'
+srcHash: '90c071da05cd'
 title: 'Jardín Secreto de Wendy Whiteley: guía de viaje de Sídney (4.8★)'
 description: 'En Lavender Bay, North Sydney, junto a Luna Park y a unos 10 minutos a pie de la estación de Milsons Point, se encuentra el Jardín Secreto de Wendy Whiteley, un jardín público gratuito que nunca cierra. Valoración de 4.8★ (3,711 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: El Jardín Secreto de Wendy Whiteley (Wendy Whiteley's Secret Garden) es un jardín público de acceso gratuito y abierto a todas horas. Está en Lavender Bay, North Sydney, al lado de Luna Park y a unos 10 minutos a pie de la estación de Milsons Point. La mayor afluencia se registra los fines de semana entre las 9am y las 6pm; si va entre semana, o bien temprano o a última hora durante el fin de semana, tendrá los bancos y los atisbos del puerto casi solo para usted. Calcule entre 45 minutos y una hora, o algo más si lleva comida para un pícnic.

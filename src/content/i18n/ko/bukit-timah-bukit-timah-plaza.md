@@ -1,9 +1,9 @@
 ---
 lang: ko
 slug: bukit-timah-bukit-timah-plaza
-srcHash: 'fcfd5af14802'
+srcHash: '1fe56f15a92e'
 title: 부킷 티마 플라자(Bukit Timah Plaza) 여행 가이드 (4.0★)
-description: 부킷 티마 플라자는 싱가포르 부킷 티마(Bukit Timah) 지역 1 Jalan Anak Bukit에 위치한 복층형 동네 쇼핑몰로, 다운타운 라인(Downtown Line) 뷰티 월드(Beauty World) MRT역 바로 옆에 있습니다. 4.0★(리뷰 1,990개) — 방문객들의 후기와 운영시간, 알아두면 좋은 팁을 소개합니다.
+description: 부킷 티마 플라자는 싱가포르 부킷 티마(Bukit Timah) 지역 1 Jalan Anak Bukit에 위치한 복층형 동네 쇼핑몰로, 다운타운 라인(Downtown Line) 뷰티 월드(Beauty World) MRT역 바로 옆에 있습니다. 4.0★(리뷰 1,990개). 방문객들의 후기와 운영시간, 알아두면 좋은 팁을 소개합니다.
 quickAnswer: 부킷 티마 플라자는 싱가포르 부킷 티마 지역 1 Jalan Anak Bukit에 자리한 복층형 동네 쇼핑몰로, 다운타운 라인 뷰티 월드 MRT역 바로 옆에 있습니다. 매일 오전 10시부터 오후 10시까지 운영하며, 슈퍼마켓과 캐주얼한 식당가, 각종 전문점, 그리고 다수의 학원들이 들어서 있습니다. 평일에는 어느 시간에 가도 한산한 편입니다. 주말에는 오전 11시부터 오후 8시 사이는 피하고, 대신 오후 9시에서 10시 사이에 방문하는 것이 좋습니다.
 faq:
   - q: 부킷 티마 플라자까지 MRT로 어떻게 가나요?

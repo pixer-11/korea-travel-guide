@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: christchurch-the-bealey
-srcHash: '16471f209f0a'
+srcHash: 'a8bfd1732e26'
 title: 'The Bealey: guía de viaje de Christchurch (4.1★)'
 description: En el 263 de Bealey Avenue, al norte del centro de Christchurch, The Bealey es un bar restaurante informal donde se sirven pasta, filetes y platos neozelandeses mientras el deporte suena en las pantallas. Tiene 4.1★ con 1,558 reseñas; aquí encontrará la opinión de los visitantes, el horario y algunos consejos.
 quickAnswer: En el 263 de Bealey Avenue, justo en el límite norte del centro de Christchurch (Central City), se encuentra The Bealey, un bar restaurante informal con pasta, filetes y platos neozelandeses en la carta y deporte en las pantallas. Actualmente abre todos los días de 7am–11pm. Los días laborables, la franja más tranquila suele ser de 7am–12pm. Los fines de semana conviene no llegar entre las 3pm y las 10pm, que es cuando más gente suele haber.

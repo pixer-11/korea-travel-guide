@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: brighton-lost-in-the-lanes
-srcHash: '20a8e669333e'
+srcHash: '557b9e7470b2'
 title: 'Lost in the Lanes: dónde comer en Brighton (4.6★)'
 description: En plena zona de The Lanes, en Nile Street, Lost in the Lanes es una cafetería minimalista de precio medio que sirve desayunos, almuerzos y comida para llevar, todos ellos sanos, desde las 9am todos los días. Con una valoración de 4.6★ (1,342 reseñas), le contamos qué opinan los visitantes, cuál es su horario y algunos consejos.
 quickAnswer: En Nile Street, en pleno barrio de The Lanes de Brighton, se encuentra Lost in the Lanes, una cafetería minimalista de precio medio. Abre todos los días a las 9am y sirve desayunos, almuerzos y comida para llevar, todo ello sano y casero. De jueves a sábado cierra a las 11pm. Entre semana, la franja más tranquila es de 5pm a 6pm, aunque solo los jueves y viernes, que son las tardes en que abre hasta tarde. El fin de semana conviene evitar las franjas de 11am a 4pm y de 5pm a 9pm y acudir a desayunar a las 9am.

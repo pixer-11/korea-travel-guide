@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: cambridge-museum-of-archaeology-and-anthropology
-srcHash: '38c8f0326ee8'
+srcHash: 'e74e03be24b6'
 title: 케임브리지 고고학·인류학 박물관 여행 가이드
 description: 케임브리지 고고학·인류학 박물관은 케임브리지 중심부의 다우닝 스트리트(Downing Street)에 있으며, 그랜드 아케이드(Grand Arcade)와 라이언 야드(Lion Yard) 쇼핑가에서 걸어서 몇 분 거리입니다. 평점 4.7★(리뷰 487개)를 받은 이곳의 방문객 후기와 운영 시간, 관람 요령을 정리했습니다.
 quickAnswer: 케임브리지 고고학·인류학 박물관은 케임브리지 중심부의 다우닝 스트리트(Downing Street)에 있습니다. 그랜드 아케이드(Grand Arcade)와 라이언 야드(Lion Yard) 쇼핑가에서 걸어서 몇 분이면 닿습니다. 운영 시간은 화요일부터 토요일까지 오전 10시~오후 5시, 일요일은 낮 12시~오후 5시이며 월요일은 휴관합니다. 관람 시간은 60~90분 정도 잡으시고, 계단실을 뚫고 솟은 거대한 하이다 토템폴을 중심으로 동선을 짜 보시기 바랍니다.

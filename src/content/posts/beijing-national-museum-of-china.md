@@ -1,9 +1,6 @@
 ---
 title: 'National Museum of China: Beijing Travel Guide (4.4★)'
-description: >-
-  The National Museum of China sits on the east side of Tiananmen Square and is
-  free to enter, but you still need to book a timed ticket online in advance
-  (passport required). 4.4★ (581 reviews) — what visitors say, hours, and tips.
+description: The National Museum of China sits on the east side of Tiananmen Square and is free to enter, but you still need to book a timed ticket online in advance (passport required). 4.4★ (581 reviews). What visitors say, hours, and tips.
 country: China
 region: Beijing
 category: attraction

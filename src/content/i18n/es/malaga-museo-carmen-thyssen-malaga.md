@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: malaga-museo-carmen-thyssen-malaga
-srcHash: '2224ae8ef693'
+srcHash: '411524c2c1ad'
 title: 'Museo Carmen Thyssen Málaga: Guía de viaje de Málaga (4,6★)'
 description: 'El Museo Carmen Thyssen Málaga se encuentra en la Calle Compañía, en el Centro Histórico, dentro de un palacio del siglo XVI restaurado, junto a la Plaza de la Merced. 4,6★ (10.419 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Museo Carmen Thyssen Málaga se encuentra en la Calle Compañía, en el Centro Histórico, dentro de un palacio del siglo XVI restaurado, junto a la Plaza de la Merced. Abre de martes a domingo, de 10:00 a 20:00 (cierra los lunes), y dada su popularidad, conviene ir en la primera hora tras la apertura o en las dos últimas horas antes del cierre para evitar los grupos turísticos más numerosos. Calcule entre 90 minutos y dos horas para recorrer la colección permanente de pintura española y andaluza del siglo XIX.

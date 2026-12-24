@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: coloane-village-bairro-iao-hon-municipal-market
-srcHash: 'b3eec8a88c99'
+srcHash: 'f176c30e9815'
 title: 'Mercado Municipal de Iao Hon: guía de viaje por la península de Macao'
 description: 'En la Rua do Mercado de Iao Hon, al norte de la península de Macao, se encuentra el Mercado Municipal de Iao Hon. Valoración de 4.2★ (102 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: El Mercado Municipal de Iao Hon (Bairro Iao Hon Municipal Market) se encuentra en la Rua do Mercado de Iao Hon, al norte de la península de Macao. Es un mercado de abastos de barrio que abre todos los días de 7:00 a 20:00. Entre semana está más tranquilo que el fin de semana; los fines de semana conviene llegar entre las 7:00 y las 9:00 y evitar la franja de 10:00 a 12:00.

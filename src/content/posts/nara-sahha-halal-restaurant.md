@@ -56,28 +56,15 @@ quickAnswer: >-
   before setting out.
 faq:
   - q: Is Sahha within walking distance of Nara Park or the main train stations?
-    a: >-
-      No. It's in Hōrenchō, a residential area away from the Nara
-      Park/Kintetsu-Nara tourist core, so plan on a taxi or local bus (roughly
-      10–15 minutes) rather than walking.
+    a: No. It's in Hōrenchō, a residential area away from the Nara Park/Kintetsu-Nara tourist core, so plan on a taxi or local bus (roughly 10–15 minutes) rather than walking.
   - q: Is the food certified halal?
-    a: >-
-      Sahha operates as a dedicated halal restaurant, but certification
-      standards can change over time, so confirm current halal certification
-      details directly with staff if that's essential to your visit.
+    a: Sahha operates as a dedicated halal restaurant, but certification standards can change over time, so confirm current halal certification details directly with staff if that's essential to your visit.
   - q: How long should I budget for a meal?
-    a: >-
-      Given its popularity (639+ reviews, 4.9 rating), plan for 45 minutes to
-      over an hour for a sit-down lunch or dinner, especially on weekends.
+    a: Given its popularity (639+ reviews, 4.9 rating), plan for 45 minutes to over an hour for a sit-down lunch or dinner, especially on weekends.
   - q: What's the best time to visit to avoid a wait?
-    a: >-
-      Early lunch (right at opening) or the mid-afternoon lull around 2–5pm
-      tends to be quieter than peak lunch or dinner hours.
+    a: Early lunch (right at opening) or the mid-afternoon lull around 2–5pm tends to be quieter than peak lunch or dinner hours.
   - q: Should I combine this with other Nara sightseeing?
-    a: >-
-      Yes — treat it as a deliberate detour. Visit Tōdai-ji and Kasuga Taisha in
-      the morning, then route to Sahha for a late lunch since it's not on the
-      main sightseeing path.
+    a: Yes, treat it as a deliberate detour. Visit Tōdai-ji and Kasuga Taisha in the morning, then route to Sahha for a late lunch since it's not on the main sightseeing path.
 aiGenerated: true
 updatedDate: '2026-12-21'
 ---

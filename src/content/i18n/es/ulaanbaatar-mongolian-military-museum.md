@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: ulaanbaatar-mongolian-military-museum
-srcHash: 'fc1608b0e040'
+srcHash: 'bbab4b0a2b8c'
 title: 'Museo Militar de Mongolia: guía de viaje de Ulán Bator (4.3★)'
 description: En el distrito de Bayanzurkh, al este de Ulán Bator, se encuentra el Museo Militar de Mongolia, sobre la carretera que sale hacia Terelj. Con una valoración de 4.3★ (223 reseñas), le contamos qué opinan los visitantes, sus horarios y algunos consejos.
 quickAnswer: Quien salga de Ulán Bator hacia el Parque Nacional Gorkhi-Terelj pasará junto al Museo Militar de Mongolia, situado en el distrito de Bayanzurkh, en el este de la ciudad. Actualmente abre todos los días de 10am–5pm, salvo los martes. Calcule entre una y dos horas para la visita. Recibe menos público que los grandes museos del centro.

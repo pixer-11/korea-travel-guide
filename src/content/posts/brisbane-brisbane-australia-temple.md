@@ -1,6 +1,6 @@
 ---
 title: "Brisbane Australia Temple: Travel Guide (4.8★)"
-description: "The Brisbane Australia Temple stands at 200 River Terrace in Kangaroo Point. 4.8★ (271 reviews) — what visitors say, hours, and tips."
+description: The Brisbane Australia Temple stands at 200 River Terrace in Kangaroo Point. 4.8★ (271 reviews). What visitors say, hours, and tips.
 country: "Australia"
 region: "Brisbane"
 category: "attraction"

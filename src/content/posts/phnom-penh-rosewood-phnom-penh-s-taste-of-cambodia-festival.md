@@ -1,6 +1,6 @@
 ---
 title: 'Rosewood Phnom Penh''s Taste of Cambodia Festival: Travel Guide'
-description: 'Rosewood Phnom Penh''s Taste of Cambodia Festival in Phnom Penh, Cambodia — a new/trending spot: what it is, where it is, and how to visit.'
+description: Rosewood Phnom Penh's Taste of Cambodia Festival is a multi-day culinary event held inside the Rosewood Phnom Penh hotel tower on Vattanac Capital's upper floors, built around a showcase of Cambodian cooking rather than a generic international buffet.
 country: Cambodia
 region: Phnom Penh
 category: trendy

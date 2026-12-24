@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: taipa-vila-da-taipa
-srcHash: 'c07161baff19'
+srcHash: '4e18d0bcace2'
 title: 'Vila da Taipa: guía de viaje (4.3★)'
 description: 'A pocos minutos a pie al norte de los casinos de Cotai se conserva Vila da Taipa, el antiguo núcleo del pueblo de Taipa, en Macao: unas cuantas manzanas de callejones con azulejos portugueses, templos chinos y tiendas de dulces y tentempiés en torno a la Rua do Cunha. 4.3★ (405 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: 'A pocos minutos a pie al norte de los casinos de Cotai se conserva Vila da Taipa, el antiguo núcleo del pueblo de Taipa, en Macao: unas cuantas manzanas de callejones con azulejos portugueses, templos chinos y tiendas de dulces y tentempiés en torno a la Rua do Cunha. Las calles pueden recorrerse a cualquier hora, pero cada tienda, cada templo y las Casas-Museo de Taipa tienen su propio horario, así que conviene consultarlo antes de ir. Calcule entre dos y tres horas para la visita.'

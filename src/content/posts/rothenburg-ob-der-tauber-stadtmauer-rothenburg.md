@@ -1,8 +1,6 @@
 ---
 title: 'Stadtmauer Rothenburg: Rothenburg ob der Tauber Travel Guide'
-description: >-
-  The Stadtmauer Rothenburg is the medieval town wall around Rothenburg ob der
-  Tauber. 4.8★ (835 reviews) — what visitors say, hours, and tips.
+description: The Stadtmauer Rothenburg is the medieval town wall around Rothenburg ob der Tauber. 4.8★ (835 reviews). What visitors say, hours, and tips.
 country: Germany
 region: Rothenburg ob der Tauber
 category: attraction

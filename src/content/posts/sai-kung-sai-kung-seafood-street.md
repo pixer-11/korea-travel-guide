@@ -1,10 +1,6 @@
 ---
 title: 'Sai Kung Seafood Street: Travel Guide (4.0★)'
-description: >-
-  Sai Kung Seafood Street runs along Market St in Sai Kung town, New
-  Territories: you choose live seafood from the tanks out front and the
-  restaurant cooks it for you. 4.0★ (2,456 reviews) — what visitors say, hours,
-  and tips.
+description: 'Sai Kung Seafood Street runs along Market St in Sai Kung town, New Territories: you choose live seafood from the tanks out front and the restaurant cooks it for you. 4.0★ (2,456 reviews). What visitors say, hours, and tips.'
 country: Hong Kong
 region: Sai Kung
 category: hidden-gem

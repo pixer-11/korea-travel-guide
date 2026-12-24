@@ -1,7 +1,7 @@
 ---
 lang: ja
 slug: yogyakarta-keraton-ngayogyakarta-hadiningrat
-srcHash: 'ef803c0bdad7'
+srcHash: '036440eca68d'
 title: クラトン・ンガヨグヤカルタ・ハディニングラット：ジョグジャカルタ観光ガイド
 description: ジョグジャカルタ中心部のクラトン地区にあるスルタンの王宮、クラトン・ンガヨグヤカルタ・ハディニングラット（Keraton Ngayogyakarta Hadiningrat）。開館は火曜〜日曜の午前9時〜午後3時で、月曜は休館です。評価は4.7★（口コミ39,589件）。訪れた人の声や開館時間、見学のコツを紹介します。
 quickAnswer: クラトン・ンガヨグヤカルタ・ハディニングラット（Keraton Ngayogyakarta Hadiningrat）は、ジョグジャカルタ中心部のクラトン地区に建つスルタンの王宮です。開館は火曜〜日曜の午前9時〜午後3時で、月曜は休館です。週末は開館中ずっと混み合うため、平日の朝、午前9時の開館直後に訪れるのがおすすめです。見学には1.5〜2時間ほどみておき、その後は歩いてタマンサリへ向かうとよいでしょう。

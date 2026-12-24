@@ -1,6 +1,6 @@
 ---
 title: "Eungbongsan Palgakjeong Pavilion: Seoul Travel Guide (4.6★)"
-description: "Eungbongsan Palgakjeong Pavilion is an octagonal wooden pavilion on top of Eungbongsan, a small rocky hill in Geumho-dong, Seongdong-gu, Seoul, and it's one of the best free spots in the city for Han River night views. 4.6★ (1,544 reviews) — what visitors say, hours, and tips."
+description: Eungbongsan Palgakjeong Pavilion is an octagonal wooden pavilion on top of Eungbongsan, a small rocky hill in Geumho-dong, Seongdong-gu, Seoul, and it's one of the best free spots in the city for Han River night views. 4.6★ (1,544 reviews). What visitors say, hours, and tips.
 country: "South Korea"
 region: "Seoul"
 category: "attraction"

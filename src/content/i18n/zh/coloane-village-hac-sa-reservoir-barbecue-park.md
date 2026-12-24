@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: coloane-village-hac-sa-reservoir-barbecue-park
-srcHash: 'c22c329c5947'
+srcHash: 'aff801780e13'
 title: 黑沙水库烧烤公园：黑沙旅游指南（4.3★）
 description: 黑沙水库烧烤公园位于澳门路环黑沙马路，从黑沙海滩往内陆走几步就到。评分4.3★（165条评价），游客口碑、开放时间和实用建议都在这里。
 quickAnswer: 黑沙水库烧烤公园（Hác Sá Reservoir Barbecue Park）位于澳门路环的黑沙马路（Estrada de Hac Sa），从黑沙海滩往内陆走一小段路即可到达。园内既有公共烧烤炉，也有环绕水库的步行径和一座儿童玻璃滑梯。谷歌地图显示这里24小时开放，不过最好挑10月至12月间天气干爽的白天前往，玩得最尽兴。

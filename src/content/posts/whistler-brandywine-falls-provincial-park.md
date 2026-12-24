@@ -1,6 +1,6 @@
 ---
 title: "Brandywine Falls Provincial Park: Whistler Travel Guide"
-description: "Brandywine Falls Provincial Park sits beside Highway 99 a short drive south of Whistler. 4.7★ (3,291 reviews) — what visitors say, hours, and tips."
+description: Brandywine Falls Provincial Park sits beside Highway 99 a short drive south of Whistler. 4.7★ (3,291 reviews). What visitors say, hours, and tips.
 country: "Canada"
 region: "Whistler"
 category: "attraction"

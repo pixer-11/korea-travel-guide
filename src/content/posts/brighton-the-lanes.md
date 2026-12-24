@@ -1,6 +1,6 @@
 ---
 title: "The Lanes: Brighton Travel Guide (4.6★)"
-description: "The Lanes in central Brighton is a knot of narrow alleys, called twittens, between North Street and the seafront. 4.6★ (119 reviews) — what visitors say, hours, and tips."
+description: The Lanes in central Brighton is a knot of narrow alleys, called twittens, between North Street and the seafront. 4.6★ (119 reviews). What visitors say, hours, and tips.
 country: "United Kingdom"
 region: "Brighton"
 category: "hidden-gem"

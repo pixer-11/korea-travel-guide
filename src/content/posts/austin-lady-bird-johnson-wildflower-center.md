@@ -1,9 +1,6 @@
 ---
 title: 'Lady Bird Johnson Wildflower Center: Austin Travel Guide'
-description: >-
-  The Lady Bird Johnson Wildflower Center sits in far south Austin at 4801 La
-  Crosse Ave, about 20 minutes from downtown, and is open daily 9am–4pm. 4.7★
-  (2,912 reviews) — what visitors say, hours, and tips.
+description: The Lady Bird Johnson Wildflower Center sits in far south Austin at 4801 La Crosse Ave, about 20 minutes from downtown, and is open daily 9am–4pm. 4.7★ (2,912 reviews). What visitors say, hours, and tips.
 country: United States
 region: Austin
 category: attraction

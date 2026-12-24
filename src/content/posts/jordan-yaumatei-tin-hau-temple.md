@@ -1,9 +1,6 @@
 ---
 title: 'Yaumatei Tin Hau Temple: Jordan Travel Guide (4.2★)'
-description: >-
-  Yaumatei Tin Hau Temple is a compound of five linked temple halls on a raised
-  square just off Temple Street in Jordan, dedicated mainly to the sea goddess
-  Tin Hau. 4.2★ (1,839 reviews) — what visitors say, hours, and tips.
+description: Yaumatei Tin Hau Temple is a compound of five linked temple halls on a raised square just off Temple Street in Jordan, dedicated mainly to the sea goddess Tin Hau. 4.2★ (1,839 reviews). What visitors say, hours, and tips.
 country: Hong Kong
 region: Jordan
 category: attraction
@@ -47,29 +44,15 @@ quickAnswer: >-
   for quiet incense-lit halls and better light for photos.
 faq:
   - q: How much time should I budget for the visit?
-    a: >-
-      20 to 30 minutes is enough to walk through all five halls and the outer
-      square, longer if you linger under the banyan trees or watch the
-      fortune-tellers.
+    a: 20 to 30 minutes is enough to walk through all five halls and the outer square, longer if you linger under the banyan trees or watch the fortune-tellers.
   - q: Is there an entrance fee?
-    a: >-
-      No, entry to Yaumatei Tin Hau Temple is free. You'd only spend money if
-      you buy incense or pay for a fortune-telling session outside.
+    a: No, entry to Yaumatei Tin Hau Temple is free. You'd only spend money if you buy incense or pay for a fortune-telling session outside.
   - q: What's the best time to visit to avoid crowds?
-    a: >-
-      Go on a weekday morning shortly after it opens at 8am. By late afternoon
-      the surrounding square fills with Temple Street market stalls being set
-      up, which changes the mood considerably.
+    a: Go on a weekday morning shortly after it opens at 8am. By late afternoon the surrounding square fills with Temple Street market stalls being set up, which changes the mood considerably.
   - q: How do I get there by MTR?
-    a: >-
-      Take the Tsuen Wan Line to Yau Ma Tei Station, use Exit C, and walk north
-      about five minutes. Jordan Station on the same line is a similar walk from
-      the south.
+    a: Take the Tsuen Wan Line to Yau Ma Tei Station, use Exit C, and walk north about five minutes. Jordan Station on the same line is a similar walk from the south.
   - q: Can I combine this with other nearby sights?
-    a: >-
-      Yes — it sits right at the top of Temple Street night market, close to the
-      Jade Market and the old shophouses along Shanghai Street, so it fits
-      naturally into a Yau Ma Tei walking route.
+    a: Yes, it sits right at the top of Temple Street night market, close to the Jade Market and the old shophouses along Shanghai Street, so it fits naturally into a Yau Ma Tei walking route.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-09'

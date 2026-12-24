@@ -1,6 +1,6 @@
 ---
 title: 'The Picker: Hanoi Travel Guide'
-description: 'The Picker in Hanoi, Vietnam — a new/trending spot: what it is, where it is, and how to visit.'
+description: The Picker is a retro steampunk motorhead bar tucked inside Tach Space in Hanoi, part living museum of vintage motorcycles and aviation salvage, part cocktail den, dreamed up by the team behind Tê Bar and Cong Cafe.
 country: Vietnam
 region: Hanoi
 category: trendy
@@ -23,7 +23,7 @@ faq:
   - q: What's the vibe and how long should I stay?
     a: It's a retro steampunk, motorhead-themed bar doubling as a museum of vintage motorcycles and aviation artifacts. Plan for at least an hour just to take in the collection, plus more time to sit and drink.
   - q: Is there a set menu or prices I should know?
-    a: No fixed menu or pricing details are confirmed yet since it's a recent opening — check on-site or via their official channels rather than relying on secondhand listings.
+    a: No fixed menu or pricing details are confirmed yet since it's a recent opening. Check on-site or via their official channels rather than relying on secondhand listings.
   - q: What's nearby if I want to make a night of it?
     a: It's connected to Hanoi's established bar and café scene through its founders' other projects, Tê Bar and Cong Cafe, both worth knowing as reference points for the kind of night out this city offers.
 aiGenerated: true

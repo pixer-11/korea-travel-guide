@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: konya-alaaddin-hill-park
-srcHash: '076f5175f0ec'
+srcHash: 'f7cc1c4bed5b'
 title: 'Parque de la Colina de Alaaddin: Guía de viaje de Konya (4.4★)'
 description: 'El Parque de la Colina de Alaaddin (Alaaddin Tepesi) es un parque situado sobre un montículo en pleno corazón del distrito de Selçuklu, en Konya, que envuelve las ruinas de la Mezquita selyúcida de Alaaddin y un pequeño fragmento del antiguo palacio selyúcida. 4.4★ (26.597 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: 'El Parque de la Colina de Alaaddin (Alaaddin Tepesi) es un parque situado sobre un montículo en pleno corazón del distrito de Selçuklu, en Konya, que envuelve las ruinas de la Mezquita selyúcida de Alaaddin y un pequeño fragmento del antiguo palacio selyúcida. Permanece abierto las 24 horas, la entrada es gratuita y lo mejor es visitarlo temprano: las mañanas de fin de semana entre las 7:00 y las 10:00 son las más tranquilas, antes de que los bancos y senderos se llenen a partir del mediodía. Conviene dedicarle entre 30 y 60 minutos, idealmente combinados con un paseo hasta el cercano Museo de Mevlana.'
@@ -66,8 +66,8 @@ Los habitantes de Konya no tratan Alaaddin Tepesi tanto como un monumento sino c
 
 Gracias a su ubicación central, la colina de Alaaddin se integra con naturalidad en un breve recorrido a pie:
 
-- **Museo de Mevlana** — a 10-15 minutos a pie, el mausoleo de Rumi y la visita imprescindible de Konya
-- **Museo Arqueológico de Konya** — a poca distancia en taxi o tranvía
+- **Museo de Mevlana**: a 10-15 minutos a pie, el mausoleo de Rumi y la visita imprescindible de Konya
+- **Museo Arqueológico de Konya**: a poca distancia en taxi o tranvía
 - **Las calles históricas del bazar** en torno a la mezquita Şerafettin Camii, ideales para tomar té y almorzar después de visitar el parque
 
 La mayoría de los visitantes incorpora la colina dentro de un recorrido más amplio de media jornada que incluye estos otros lugares, en lugar de visitarla de forma aislada.

@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: alice-springs-alice-springs-desert-park
-srcHash: 'c6fdbf43d630'
+srcHash: '2e88f65bbfc5'
 title: 앨리스스프링스 데저트 파크 여행 가이드 (4.6★)
 description: 앨리스스프링스 데저트 파크는 앨리스스프링스 시내에서 서쪽으로 약 7 km 떨어진 웨스트맥도넬 산맥 기슭에 있으며, 라라핀타 드라이브를 따라가면 닿습니다. 리뷰 1,935개에서 4.6★를 받은 이곳의 방문객 후기와 운영 시간, 둘러보기 팁을 정리했습니다.
 quickAnswer: 앨리스스프링스 데저트 파크(Alice Springs Desert Park)는 앨리스스프링스 시내에서 서쪽으로 약 7 km 떨어진 웨스트맥도넬 산맥(West MacDonnell Ranges) 기슭에 있으며, 라라핀타 드라이브(Larapinta Drive)를 따라가면 닿습니다. 사막 서식지 세 곳을 잇는 산책로와 야행성 동물관, 맹금류 자유 비행 쇼까지 보려면 3–4시간은 잡는 것이 좋습니다. 현재 개장 시간은 오전 7:30이니, 이 시간에 맞춰 도착해 더위가 시작되기 전에 걸어 보시기 바랍니다.

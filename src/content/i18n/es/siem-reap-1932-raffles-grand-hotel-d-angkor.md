@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: siem-reap-1932-raffles-grand-hotel-d-angkor
-srcHash: '95e7360dbc4a'
+srcHash: 'e4d6710af3dc'
 title: '1932 (Raffles Grand Hotel d''Angkor): dónde comer en Siem Reap'
-description: '1932 (Raffles Grand Hotel d''Angkor), en Siem Reap, Camboya, es uno de los locales del momento: qué es, dónde está y cómo visitarlo.'
+description: 1932 es el restaurante insignia del Raffles Grand Hotel d'Angkor, a poca distancia a pie del Museo Nacional de Angkor (Angkor National Museum), en pleno centro de Siem Reap, y ahora mismo es el sitio que conviene reservar por sus cuatro nuevos menús de degustación khmer.
 quickAnswer: 1932 es el restaurante insignia del Raffles Grand Hotel d'Angkor, a poca distancia a pie del Museo Nacional de Angkor (Angkor National Museum), en pleno centro de Siem Reap, y ahora mismo es el sitio que conviene reservar por sus cuatro nuevos menús de degustación khmer. Conviene ir a cenar si se busca el formato completo de menú de degustación, y reservar con antelación, ya que el hotel acaba de recibir un reconocimiento reciente y las mesas se llenan más rápido de lo habitual. Antes de ir, conviene confirmar directamente con el hotel los horarios actuales, los turnos de mesa y los precios del menú, porque estos detalles pueden variar.
 faq: []
 ---

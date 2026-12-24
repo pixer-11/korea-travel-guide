@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bursa-tophane-clock-tower
-srcHash: 'e36d65ed5774'
+srcHash: '2401247a436c'
 title: 'Torre del Reloj de Tophane: Guía de viaje de Bursa (4,7★)'
 description: 'La Torre del Reloj de Tophane se encuentra en el Parque Tophane, en el borde de la antigua ciudadela de Bursa: una torre neoclásica de 15 metros reconstruida en 1905, de visita gratuita a cualquier hora, día o noche. 4,7★ (27.128 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: 'La Torre del Reloj de Tophane se encuentra en el Parque Tophane, en el borde de la antigua ciudadela de Bursa: una torre neoclásica de 15 metros reconstruida en 1905, de visita gratuita a cualquier hora, día o noche. Ve entre las 7:00 y las 10:00 los días de semana (7:00–9:00 los fines de semana) para tener la terraza y sus vistas del Uludağ casi para ti solo, ya que se llena desde las 11:00 hasta la noche los fines de semana. Calcula entre 30 y 45 minutos, más si te quedas para ver la puesta de sol sobre el Valle de Nilüfer.'
@@ -52,10 +52,10 @@ Al final de la tarde, más o menos una hora antes de la puesta de sol, vale la p
 
 Dedica un poco más de tiempo para integrar esta parada en un paseo más amplio por Hisar.
 
-- **Tumbas de Osman y Orhan Gazi** — los sultanes fundadores de la dinastía otomana, a dos minutos a pie.
-- **Murallas de la ciudadela de Bursa** — tramos de las antiguas murallas de la fortaleza se entrelazan por el mismo barrio.
-- **Jardines de té a lo largo de la cresta** — varios sencillos puestos de çay se encuentran justo junto al mirador, ideales para sentarse con un vaso de té y contemplar la ciudad abajo.
-- **Ulu Cami y Koza Han** — la gran mezquita de Bursa y el histórico mercado de seda quedan a unos 15–20 minutos cuesta abajo, fáciles de combinar con la torre en la misma salida.
+- **Tumbas de Osman y Orhan Gazi**: los sultanes fundadores de la dinastía otomana, a dos minutos a pie.
+- **Murallas de la ciudadela de Bursa**: tramos de las antiguas murallas de la fortaleza se entrelazan por el mismo barrio.
+- **Jardines de té a lo largo de la cresta**: varios sencillos puestos de çay se encuentran justo junto al mirador, ideales para sentarse con un vaso de té y contemplar la ciudad abajo.
+- **Ulu Cami y Koza Han**: la gran mezquita de Bursa y el histórico mercado de seda quedan a unos 15–20 minutos cuesta abajo, fáciles de combinar con la torre en la misma salida.
 
 ## Cómo visitarla como un local
 

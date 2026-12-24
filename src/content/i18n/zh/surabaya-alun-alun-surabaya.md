@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: surabaya-alun-alun-surabaya
-srcHash: '8a538f8cc0e3'
+srcHash: 'bbe5da11e650'
 title: 泗水广场（Alun - Alun）：泗水旅行指南（4.8★）
 description: 泗水广场（Alun - Alun Surabaya）位于泗水市中心根登区（Genteng）Embong Kaliasin一带的Jl. Gubernur Suryo，紧邻殖民时期建筑青年会堂（Balai Pemuda），步行不远即到通章安街（Jalan Tunjungan）。评分4.8★（12,582条评价），本文汇总游客评价、开放时间与游览建议。
 quickAnswer: 泗水广场（Alun - Alun Surabaya）是泗水的城市公共广场，坐落在市中心根登区（Genteng）Embong Kaliasin一带的Jl. Gubernur Suryo，旁边就是殖民时期留下的青年会堂（Balai Pemuda），步行不远即到通章安街（Jalan Tunjungan）。这里名气大、人气旺，建议等傍晚暑气消退后再来，顺路逛逛通章安街和格拉哈迪国宾馆（Gedung Negara Grahadi）。出发前记得查一下最新的开放时间和活动安排。

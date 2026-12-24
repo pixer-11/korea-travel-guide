@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: dubai-def-leppard-live-in-concert
-srcHash: '04576a1d9a7f'
+srcHash: '4bd1ea731607'
 title: 데프 레파드 두바이 공연 정보 총정리
 description: 데프 레파드의 두바이 공연은 2026년 8월 2일, 코카콜라 아레나(Coca-Cola Arena)에서 단 하룻밤 일정이었습니다.
 quickAnswer: 데프 레파드의 두바이 공연은 2026년 8월 2일, 코카콜라 아레나(Coca-Cola Arena)에서 단 하룻밤 일정이었습니다. 티켓은 공연장 공식 웹사이트와 티켓마스터 UAE(Ticketmaster UAE)에서 판매되었고, 공연 시간표도 같은 곳에 올라와 있었습니다. 아레나는 알 와슬 로드(Al Wasl Road) 바로 옆 시티 워크(City Walk) 안에 있습니다. 곧장 닿는 메트로 노선이 없어 관객 대부분은 택시나 차량 호출 서비스로 오며, 입장 전 한 시간 동안은 주변 광장이 사람들로 가득 찹니다.

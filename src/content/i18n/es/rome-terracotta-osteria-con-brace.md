@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: rome-terracotta-osteria-con-brace
-srcHash: 'f84db3e6df28'
+srcHash: '188bb507247b'
 title: 'Terracotta Osteria con Brace: guía de viaje de Roma'
-description: 'Terracotta – Osteria con Brace en Roma, Italia: un local nuevo y de moda. Qué es, dónde está y cómo visitarlo.'
+description: Terracotta – Osteria con Brace es una osteria de nueva apertura en la zona romana de Flaminio/Parioli, cerca del Auditorium Parco della Musica, llevada por el equipo que está detrás de Osteria della Parola y Caligola.
 quickAnswer: Terracotta – Osteria con Brace es una osteria de nueva apertura en la zona romana de Flaminio/Parioli, cerca del Auditorium Parco della Musica, llevada por el equipo que está detrás de Osteria della Parola y Caligola. Abrió sus puertas en 2026 con unas 80 plazas en el interior más una terraza exterior, y ya se ha ganado una clientela fiel, así que conviene reservar con antelación si se quiere mesa un fin de semana por la noche. La mejor manera de plantearlo es como destino de cena antes o después de un concierto en el Auditorium.
 faq:
   - q: ¿Dónde está exactamente Terracotta – Osteria con Brace?

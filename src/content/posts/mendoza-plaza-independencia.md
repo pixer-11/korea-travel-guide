@@ -1,9 +1,6 @@
 ---
 title: 'Plaza Independencia: Mendoza Travel Guide (4.5★)'
-description: >-
-  Plaza Independencia is the four-block central square of downtown Mendoza, at
-  Gral. Espejo 300, with shade trees, a semicircular fountain and street
-  vendors. 4.5★ (79,361 reviews) — what visitors say, hours, and tips.
+description: Plaza Independencia is the four-block central square of downtown Mendoza, at Gral. Espejo 300, with shade trees, a semicircular fountain and street vendors. 4.5★ (79,361 reviews). What visitors say, hours, and tips.
 country: Argentina
 region: Mendoza
 category: attraction

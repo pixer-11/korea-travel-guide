@@ -67,28 +67,15 @@ quickAnswer: >-
   half-day loop.
 faq:
   - q: How do I get to Gukje Market by subway?
-    a: >-
-      Take Busan Metro Line 1 to Jagalchi Station (Exit 3, ~8-10 min walk) or
-      Nampo Station (Exit 3, ~5-7 min walk), both in the Jung-gu district.
+    a: Take Busan Metro Line 1 to Jagalchi Station (Exit 3, ~8-10 min walk) or Nampo Station (Exit 3, ~5-7 min walk), both in the Jung-gu district.
   - q: How much time should I budget for a visit?
-    a: >-
-      Plan for 1.5 to 2 hours to browse the main alleys comfortably; add extra
-      time if you want to explore Bupyeong Kkangtong Market next door.
+    a: Plan for 1.5 to 2 hours to browse the main alleys comfortably; add extra time if you want to explore Bupyeong Kkangtong Market next door.
   - q: What is the best time of day to visit?
-    a: >-
-      Late afternoon into early evening works best — daytime stalls are open for
-      shopping, and by dusk the food carts and the adjacent night market come
-      alive.
-  - q: 'Is Gukje Market good for food, or mainly shopping?'
-    a: >-
-      Both — it's known for goods like secondhand tools, fabric, and
-      army-surplus items, plus street food such as ssiat hotteok, though the
-      biggest food scene is next door in Bupyeong Kkangtong Market.
+    a: Late afternoon into early evening works best. Daytime stalls are open for shopping, and by dusk the food carts and the adjacent night market come alive.
+  - q: Is Gukje Market good for food, or mainly shopping?
+    a: Both — it's known for goods like secondhand tools, fabric, and army-surplus items, plus street food such as ssiat hotteok, though the biggest food scene is next door in Bupyeong Kkangtong Market.
   - q: What else is nearby worth visiting?
-    a: >-
-      Jagalchi Fish Market, Nampo-dong shopping streets, and BIFF Square are all
-      within walking distance, making it easy to combine into a half-day
-      itinerary.
+    a: Jagalchi Fish Market, Nampo-dong shopping streets, and BIFF Square are all within walking distance, making it easy to combine into a half-day itinerary.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-29'

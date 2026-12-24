@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: seoul-stray-kids-concert
-srcHash: '6adff06240e8'
+srcHash: 'e5a849c19591'
 title: Stray Kids首尔演唱会须知
 description: Stray Kids夏季巡演首尔站公布的日程为2026年8月1日至2日，场地为首尔奥林匹克公园内的KSPO巨蛋。
 quickAnswer: Stray Kids夏季巡演首尔站公布的日程为2026年8月1日至2日，场地为首尔奥林匹克公园内的KSPO巨蛋（KSPO Dome）。票务、具体演出时间以及阵容和嘉宾信息均未正式公布；首尔场次的日期由Stray Kids和JYP娱乐的官方渠道发布。

@@ -1,6 +1,6 @@
 ---
 title: "Bridge Of Love: Tbilisi Travel Guide (4.5★)"
-description: "Bridge Of Love sits at 31 Abano St in Tbilisi's Abanotubani sulphur-bath district, Old Town. 4.5★ (565 reviews) — what visitors say, hours, and tips."
+description: Bridge Of Love sits at 31 Abano St in Tbilisi's Abanotubani sulphur-bath district, Old Town. 4.5★ (565 reviews). What visitors say, hours, and tips.
 country: "Georgia"
 region: "Tbilisi"
 category: "hidden-gem"

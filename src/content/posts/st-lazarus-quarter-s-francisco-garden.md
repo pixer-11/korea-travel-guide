@@ -1,6 +1,6 @@
 ---
 title: "S. Francisco Garden: St. Lazarus Quarter Travel Guide (4.2★)"
-description: "S. Francisco Garden is a small public garden on Estrada Nova in Macau's St. Lazarus Quarter, described as the city's oldest garden, with roots in the 1500s. 4.2★ (218 reviews) — what visitors say, hours, and tips."
+description: S. Francisco Garden is a small public garden on Estrada Nova in Macau's St. Lazarus Quarter, described as the city's oldest garden, with roots in the 1500s. 4.2★ (218 reviews). What visitors say, hours, and tips.
 country: "Macau"
 region: "St. Lazarus Quarter"
 category: "attraction"

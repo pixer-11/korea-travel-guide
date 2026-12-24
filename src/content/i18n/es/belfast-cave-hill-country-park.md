@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: belfast-cave-hill-country-park
-srcHash: 'b3954174f085'
+srcHash: '325acb53cbab'
 title: 'Cave Hill Country Park: guía de viaje de Belfast (4.8★)'
 description: En el norte de Belfast, junto a Antrim Road, el Cave Hill Country Park ocupa una ladera de basalto abierta las 24 horas. Sus senderos pasan junto a cuevas y un fuerte de la Edad del Hierro hasta subir a la Nariz de Napoleón, y en la parte baja se alza el castillo de Belfast. Tiene una valoración de 4.8★ (653 reseñas). Aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: En el norte de Belfast, junto a Antrim Road, el Cave Hill Country Park ocupa una ladera de basalto abierta las 24 horas. Sus senderos pasan junto a cuevas y un fuerte de la Edad del Hierro hasta subir a la Nariz de Napoleón, y en la parte baja se alza el castillo de Belfast. Para completar el circuito entero conviene reservar entre 2 y 3 horas. Los fines de semana es mejor empezar a las 8am, porque la afluencia de gente aumenta a partir de las 10am y no baja hasta las 8pm.

@@ -1,9 +1,6 @@
 ---
 title: 'Hamarikyu Gardens: Tokyo Travel Guide (4.5★)'
-description: >-
-  Hamarikyu Gardens in Chuo City, Tokyo, is a 17th-century shogunal villa garden
-  on Tokyo Bay, open daily 9am to 5pm. 4.5★ (13,180 reviews) — what visitors
-  say, hours, and tips.
+description: Hamarikyu Gardens in Chuo City, Tokyo, is a 17th-century shogunal villa garden on Tokyo Bay, open daily 9am to 5pm. 4.5★ (13,180 reviews). What visitors say, hours, and tips.
 country: Japan
 region: Tokyo
 category: attraction

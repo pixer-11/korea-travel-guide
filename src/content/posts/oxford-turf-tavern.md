@@ -1,6 +1,6 @@
 ---
 title: "Turf Tavern: Oxford Travel Guide (4.5★)"
-description: "Turf Tavern is a pub in central Oxford, at 4 Bath Place, reached by narrow alleys off Holywell Street and New College Lane near the Bridge of Sighs. 4.5★ (7,340 reviews) — what visitors say, hours, and tips."
+description: Turf Tavern is a pub in central Oxford, at 4 Bath Place, reached by narrow alleys off Holywell Street and New College Lane near the Bridge of Sighs. 4.5★ (7,340 reviews). What visitors say, hours, and tips.
 country: "United Kingdom"
 region: "Oxford"
 category: "hidden-gem"

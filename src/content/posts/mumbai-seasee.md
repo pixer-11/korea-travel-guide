@@ -1,6 +1,6 @@
 ---
 title: 'Seasee: Where to Eat in Mumbai'
-description: 'Seasee in Mumbai, India — a new/trending spot: what it is, where it is, and how to visit.'
+description: Seasee is a Southeast Asian street-food kitchen in Bandra, Mumbai, from the team behind Mirai, built around Thai, Indonesian and Malaysian flavors — think Tom Yum, Thai Mango Salad and a Singapore Chilli Crab Lajiao — plus a live wok station you can watch from the counter.
 country: India
 region: Mumbai
 category: restaurant

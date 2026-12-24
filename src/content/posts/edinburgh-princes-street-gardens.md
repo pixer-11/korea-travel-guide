@@ -1,10 +1,6 @@
 ---
 title: 'Princes Street Gardens: Edinburgh Travel Guide (4.7★)'
-description: >-
-  Princes Street Gardens is the long green valley in central Edinburgh, between
-  Princes Street in the New Town and the Castle Rock below Edinburgh Castle, a
-  short walk from Waverley Station. 4.7★ (27,301 reviews) — what visitors say,
-  hours, and tips.
+description: Princes Street Gardens is the long green valley in central Edinburgh, between Princes Street in the New Town and the Castle Rock below Edinburgh Castle, a short walk from Waverley Station. 4.7★ (27,301 reviews). What visitors say, hours, and tips.
 country: United Kingdom
 region: Edinburgh
 category: attraction

@@ -1,7 +1,7 @@
 ---
 lang: ja
 slug: darwin-museum-and-art-gallery-of-the-northern-territory
-srcHash: '0a569f6ee584'
+srcHash: 'cd7562d94b07'
 title: ノーザンテリトリー博物館・美術館｜ダーウィン観光ガイド
 description: ノーザンテリトリー博物館・美術館は、ダーウィンのザ・ガーデンズ地区、19 Conacher Stにあります。市中心部とファニー・ベイを結ぶ港沿いのエリアです。評価4.6★（口コミ4,035件）の訪問者の声、開館時間、見学のコツをまとめました。
 quickAnswer: ノーザンテリトリー博物館・美術館（Museum and Art Gallery of the Northern Territory）は、ダーウィンのザ・ガーデンズ（The Gardens）地区、19 Conacher Stにあります。市中心部とファニー・ベイ（Fannie Bay）の間に延びる港沿いのエリアです。開館時間は毎日午前10時〜午後4時です。平日は午後3時〜4時がもっとも空いており、週末は午前10時〜午後2時が混み合います。平日の午後に2〜3時間ほど見ておくとよいでしょう。

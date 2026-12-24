@@ -1,6 +1,6 @@
 ---
 title: 'Above Eleven: Phnom Penh Travel Guide'
-description: 'Above Eleven in Phnom Penh, Cambodia — a new/trending spot: what it is, where it is, and how to visit.'
+description: Above Eleven Phnom Penh is the rooftop Nikkei (Peruvian-Japanese) restaurant and bar on the 28th floor of the Novotel Phnom Penh BKK1, overlooking the BKK1 district and the Mekong.
 country: Cambodia
 region: Phnom Penh
 category: trendy
@@ -12,15 +12,15 @@ tags:
 quickAnswer: Above Eleven Phnom Penh is the rooftop Nikkei (Peruvian-Japanese) restaurant and bar on the 28th floor of the Novotel Phnom Penh BKK1, overlooking the BKK1 district and the Mekong. It's a dinner-and-cocktails destination rather than a lunch stop, so go at sunset or after dark and book ahead since tables by the glass rail go first. Confirm current hours and reservations directly with the Novotel before heading over.
 faq:
   - q: Where exactly is Above Eleven located?
-    a: It's on the 28th floor of the Novotel Phnom Penh BKK1, in the BKK1 district south of the Royal Palace — tell your tuk-tuk or ride-hailing driver 'Novotel BKK1' to avoid confusion with other Novotel properties in the city.
+    a: It's on the 28th floor of the Novotel Phnom Penh BKK1, in the BKK1 district south of the Royal Palace. Tell your tuk-tuk or ride-hailing driver 'Novotel BKK1' to avoid confusion with other Novotel properties in the city.
   - q: What kind of food does Above Eleven serve?
     a: It's a Nikkei-style menu, blending Peruvian ingredients and flavors (ceviche, citrus, chili) with Japanese technique (sashimi, precise raw-fish preparations), served alongside a cocktail-focused bar menu.
   - q: Do I need a reservation?
-    a: Given it's a trending, recently opened rooftop with limited view seating, booking ahead — especially for sunset or weekend evenings — is strongly recommended. Confirm the reservation policy directly with the Novotel.
+    a: Given it's a trending, recently opened rooftop with limited view seating, booking ahead (especially for sunset or weekend evenings) is strongly recommended. Confirm the reservation policy directly with the Novotel.
   - q: What's the best time to visit for the view?
     a: Arrive 30–45 minutes before sunset to get a rail-side seat and watch the light shift over the Mekong and BKK1 before the dinner and bar crowd fills in.
   - q: How do I get there and back at night?
-    a: Use a tuk-tuk or ride-hailing app both ways — BKK1's streets are spread out and not particularly walkable after dark, and hotel staff can call a ride for your return.
+    a: Use a tuk-tuk or ride-hailing app both ways. BKK1's streets are spread out and not particularly walkable after dark, and hotel staff can call a ride for your return.
 aiGenerated: true
 draft: true
 ---

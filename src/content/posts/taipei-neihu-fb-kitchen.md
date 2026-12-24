@@ -15,11 +15,11 @@ faq:
   - q: Do I need a reservation for FB Kitchen?
     a: It's unclear if reservations are officially required, but given the buzz around its newly public status and the limited daily supply of the beef short rib noodle soup, calling ahead or booking through any available channel is strongly recommended before visiting.
   - q: What's the one dish I shouldn't miss?
-    a: The bone-in beef short rib, built on a recipe reportedly refined over 40 years inside Formosa Plastics Group's internal canteen — it's the signature reason people seek this place out.
+    a: The bone-in beef short rib, built on a recipe reportedly refined over 40 years inside Formosa Plastics Group's internal canteen. It's the signature reason people seek this place out.
   - q: How do I get to FB Kitchen in Neihu?
     a: Take the Taipei Metro Wenhu (Brown) Line to a Neihu-area station such as Neihu, Dahu Park, or Gangqian, then continue by taxi or short bus ride, as Neihu's office-park layout means restaurants aren't always steps from the metro exit.
   - q: Is the noodle soup always available?
-    a: No — the beef short rib noodle soup, made with a broth slow-cooked for three days, is served in limited quantities each day, so arriving earlier in the lunch service improves your chances of getting a bowl.
+    a: No, the beef short rib noodle soup, made with a broth slow-cooked for three days, is served in limited quantities each day, so arriving earlier in the lunch service improves your chances of getting a bowl.
   - q: What else is there to do near FB Kitchen?
     a: Neihu is primarily a business and tech district, so pair your meal with a walk around Dahu Park or a look at the Neihu Science Park area rather than expecting a dense tourist strip nearby.
 aiGenerated: true

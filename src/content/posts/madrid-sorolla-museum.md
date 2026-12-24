@@ -1,10 +1,6 @@
 ---
 title: 'Sorolla Museum: Madrid Travel Guide (4.7★)'
-description: >-
-  The Sorolla Museum is the former home and studio of painter Joaquín Sorolla at
-  Calle de Zurbano 68 in Madrid's Chamberí neighbourhood, a short walk from
-  Rubén Darío (Line 5) and Iglesia (Line 1) metro stations. 4.7★ (21,521
-  reviews) — what visitors say, hours, and tips.
+description: The Sorolla Museum is the former home and studio of painter Joaquín Sorolla at Calle de Zurbano 68 in Madrid's Chamberí neighbourhood, a short walk from Rubén Darío (Line 5) and Iglesia (Line 1) metro stations. 4.7★ (21,521 reviews). What visitors say, hours, and tips.
 country: Spain
 region: Madrid
 category: attraction

@@ -1,10 +1,6 @@
 ---
 title: 'Banh Mi 25: Where to Eat in Hanoi'
-description: >-
-  Banh Mi 25, at 25 Hàng Cá in Hanoi's Old Quarter, is one of the city's most
-  popular banh mi stalls — a cheap, fast, no-frills sandwich stop with a huge
-  menu and simple seating across the street. 4.5★ (18,267 reviews) — what
-  visitors say, hours, and tips.
+description: Banh Mi 25, at 25 Hàng Cá in Hanoi's Old Quarter, is one of the city's most popular banh mi stalls — a cheap, fast, no-frills sandwich stop with a huge menu and simple seating across the street. 4.5★ (18,267 reviews). What visitors say, hours, and tips.
 country: Vietnam
 region: Hanoi
 category: restaurant
@@ -67,30 +63,15 @@ quickAnswer: >-
   a filling meal.
 faq:
   - q: How much does a banh mi cost here?
-    a: >-
-      It's priced at the budget end even by Hanoi standards — typically just a
-      small number of dollars (or the dong equivalent) per sandwich. Bring small
-      cash denominations.
+    a: It's priced at the budget end even by Hanoi standards — typically just a small number of dollars (or the dong equivalent) per sandwich. Bring small cash denominations.
   - q: Is there somewhere to sit?
-    a: >-
-      Yes, but informally — there's a simple seating area with plastic stools
-      and low tables across the road from the stall, rather than in-house
-      restaurant seating.
+    a: Yes, but informally. There's a simple seating area with plastic stools and low tables across the road from the stall, rather than in-house restaurant seating.
   - q: What's the best time to visit to avoid crowds?
-    a: >-
-      Go before roughly 10am, since banh mi is often eaten as breakfast or
-      mid-morning food in Hanoi and the stall gets busy later. Early evening is
-      a secondary peak; weekends are busiest overall.
+    a: Go before roughly 10am, since banh mi is often eaten as breakfast or mid-morning food in Hanoi and the stall gets busy later. Early evening is a secondary peak; weekends are busiest overall.
   - q: How do I get there without a car?
-    a: >-
-      Walk — it's about 10-15 minutes from Hoan Kiem Lake through the Old
-      Quarter's Hang streets. There's no metro stop directly serving the Old
-      Quarter, so taxis/Grab or walking are the main options.
+    a: Walk — it's about 10-15 minutes from Hoan Kiem Lake through the Old Quarter's Hang streets. There's no metro stop directly serving the Old Quarter, so taxis/Grab or walking are the main options.
   - q: What should I order if it's my first banh mi?
-    a: >-
-      Try a classic combo with pate, cha lua (Vietnamese cold cut), pickled
-      daikon and carrot, cucumber, herbs, and a chili sauce dash — ask for it
-      'cay' if you want extra spice.
+    a: Try a classic combo with pate, cha lua (Vietnamese cold cut), pickled daikon and carrot, cucumber, herbs, and a chili sauce dash. Ask for it 'cay' if you want extra spice.
 aiGenerated: true
 updatedDate: '2026-12-05'
 ---

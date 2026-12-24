@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: paracas-la-catedral
-srcHash: 'db4c55a15c0c'
+srcHash: '5c52aecb228a'
 title: 'La Catedral: guía de viaje de Paracas (4.7★)'
 description: En lo alto de un acantilado de la Reserva Nacional de Paracas, a pocos minutos en coche al sur del pueblo de Paracas, en la costa sur del Perú, se encuentra el mirador de La Catedral. Con una valoración de 4.7★ (2,801 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: La Catedral es un mirador situado en lo alto de un acantilado dentro de la Reserva Nacional de Paracas, a pocos minutos en coche al sur del pueblo de Paracas, en la costa sur del Perú. Su célebre arco marino se derrumbó con el terremoto de Pisco de 2007, de modo que hoy se contemplan el peñón que sobrevivió, los acantilados de tono ocre y las aves marinas. Conviene ir por la mañana, antes de que se levante el viento de la tarde. Lo habitual es visitarla dentro de un tour de medio día por la reserva o en un recorrido por cuenta propia que incluya Playa Roja.

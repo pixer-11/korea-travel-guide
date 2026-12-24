@@ -1,10 +1,6 @@
 ---
 title: 'Kurpfälzisches Museum: Heidelberg Travel Guide (4.5★)'
-description: >-
-  The Kurpfälzisches Museum is Heidelberg's city museum, set in the baroque
-  Palais Morass at Hauptstraße 97 in the Altstadt pedestrian zone, about a
-  10-minute walk east of Bismarckplatz. 4.5★ (992 reviews) — what visitors say,
-  hours, and tips.
+description: The Kurpfälzisches Museum is Heidelberg's city museum, set in the baroque Palais Morass at Hauptstraße 97 in the Altstadt pedestrian zone, about a 10-minute walk east of Bismarckplatz. 4.5★ (992 reviews). What visitors say, hours, and tips.
 country: Germany
 region: Heidelberg
 category: attraction

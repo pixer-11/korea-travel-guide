@@ -1,10 +1,6 @@
 ---
 title: 'Anglesey Abbey: Cambridge Travel Guide (4.7★)'
-description: >-
-  Anglesey Abbey sits in the village of Lode, about six miles northeast of
-  Cambridge on the B1102, and combines a furnished Jacobean-style house, a
-  working watermill and 98 acres of sculpted gardens. 4.7★ (8,169 reviews) —
-  what visitors say, hours, and tips.
+description: Anglesey Abbey sits in the village of Lode, about six miles northeast of Cambridge on the B1102, and combines a furnished Jacobean-style house, a working watermill and 98 acres of sculpted gardens. 4.7★ (8,169 reviews). What visitors say, hours, and tips.
 country: United Kingdom
 region: Cambridge
 category: attraction

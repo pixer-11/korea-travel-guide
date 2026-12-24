@@ -55,41 +55,18 @@ place:
 tags:
   - bologna
   - hidden gem
-quickAnswer: >-
-  The Basilica of San Domenico sits a 12-minute walk south of Piazza Maggiore,
-  in the university quarter near Bologna's old city walls. It's open 7:30am to
-  1pm and 3:30pm to 8pm; weekends are calmest 8am–10am and 7pm–8pm, while the
-  forecast flags no standout quiet hour on weekdays — the windows to avoid are
-  4pm–6pm daily and 9am–1pm on weekdays, when tour groups cluster around the
-  Arca di San Domenico. Budget 45 minutes to an hour, and it costs nothing to
-  step inside.
+quickAnswer: The Basilica of San Domenico sits a 12-minute walk south of Piazza Maggiore, in the university quarter near Bologna's old city walls. It's open 7:30am to 1pm and 3:30pm to 8pm; weekends are calmest 8am–10am and 7pm–8pm, while the forecast flags no standout quiet hour on weekdays. The windows to avoid are 4pm–6pm daily and 9am–1pm on weekdays, when tour groups cluster around the Arca di San Domenico. Budget 45 minutes to an hour, and it costs nothing to step inside.
 faq:
   - q: How do I get to the Basilica of San Domenico?
-    a: >-
-      It's about a 12–15 minute walk south from Piazza Maggiore via Via
-      Garibaldi, or a 20–25 minute walk from Bologna Centrale station straight
-      through the historic center. No car needed — the area is largely
-      pedestrianized.
+    a: It's about a 12–15 minute walk south from Piazza Maggiore via Via Garibaldi, or a 20–25 minute walk from Bologna Centrale station straight through the historic center. No car needed. The area is largely pedestrianized.
   - q: How much does it cost to visit?
-    a: >-
-      Entry to the basilica itself is free. Donation boxes near the chapels are
-      customary but optional.
+    a: Entry to the basilica itself is free. Donation boxes near the chapels are customary but optional.
   - q: When is the quietest time to visit?
-    a: >-
-      Within its regular hours (7:30am to 1pm and 3:30pm to 8pm), the church is
-      calmest from 8am to 10am and 7pm to 8pm on weekends; on weekdays the
-      forecast flags no standout quiet hour and 9am–1pm is busy. Try to avoid
-      4pm–6pm on any day, when tour groups tend to gather around the Arca di San
-      Domenico.
+    a: Within its regular hours (7:30am to 1pm and 3:30pm to 8pm), the church is calmest from 8am to 10am and 7pm to 8pm on weekends; on weekdays the forecast flags no standout quiet hour and 9am–1pm is busy. Try to avoid 4pm–6pm on any day, when tour groups tend to gather around the Arca di San Domenico.
   - q: How long should I spend there?
-    a: >-
-      45 minutes to an hour is enough to see the Arca di San Domenico,
-      Michelangelo's angel, and a few side chapels without rushing.
+    a: 45 minutes to an hour is enough to see the Arca di San Domenico, Michelangelo's angel, and a few side chapels without rushing.
   - q: What's the main thing to see inside?
-    a: >-
-      The Arca di San Domenico, Saint Dominic's tomb-shrine, sculpted by Nicola
-      Pisano, Nicolò dell'Arca, and a young Michelangelo, who carved a kneeling
-      angel on the right side around 1494.
+    a: The Arca di San Domenico, Saint Dominic's tomb-shrine, sculpted by Nicola Pisano, Nicolò dell'Arca, and a young Michelangelo, who carved a kneeling angel on the right side around 1494.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-28'

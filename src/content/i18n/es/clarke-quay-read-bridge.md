@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: clarke-quay-read-bridge
-srcHash: '46a648edf018'
+srcHash: 'ce58be1c8c06'
 title: 'Puente Read: guía de viaje de Clarke Quay (4.5★)'
 description: En Clarke Quay (Singapur), el puente Read es una pasarela peatonal del siglo XIX que cruza el río Singapur. Con 4.5★ (318 reseñas), aquí encontrará qué opinan los visitantes, el horario y algunos consejos.
 quickAnswer: En Clarke Quay (Singapur), el puente Read (Read Bridge) es una pasarela peatonal del siglo XIX que cruza el río Singapur. Une los antiguos almacenes de Clarke Quay con la orilla de Riverside Point y permanece abierto a todas horas. Entre semana, los momentos más tranquilos suelen ser de 9am–10am y de 11am–12pm. Conviene evitar los fines de semana de 12pm–2pm y de 9pm–11pm, cuando la ribera registra más afluencia.

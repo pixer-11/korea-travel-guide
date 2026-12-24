@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: victoria-fairmont-empress
-srcHash: 'fdb6ebd6a74a'
+srcHash: '11e3467c7c07'
 title: 'Fairmont Empress: guía de viaje de Victoria (4.6★)'
 description: En pleno centro de Victoria, frente al Inner Harbour, el Fairmont Empress (721 Government St) abre a todo el público su vestíbulo, su té de la tarde y su fachada de castillo, sin necesidad de alojarse en él. Con 4.6★ (6,828 reseñas), le contamos qué opinan los visitantes, los horarios y algunos consejos.
 quickAnswer: 'En el centro de Victoria, frente al Inner Harbour, se alza el Fairmont Empress (721 Government St). No hace falta hospedarse allí para recorrer su vestíbulo público, tomar el té de la tarde o fotografiar su fachada de castillo. Calcule entre una y dos horas: primero, las fotos desde el paseo del puerto; después, una visita al interior y, para terminar, el Royal BC Museum y el Parlamento, ambos a pocos minutos a pie. Como se trata de uno de los monumentos más visitados de la ciudad, conviene reservar el té con mucha antelación.'

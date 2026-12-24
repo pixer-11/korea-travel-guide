@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: wanaka-puzzling-world
-srcHash: '3912f2d0d635'
+srcHash: 'f54b808c5488'
 title: 瓦纳卡益智世界（Puzzling World）旅行指南（4.5★）
 description: 瓦纳卡益智世界是一座以谜题和错觉为主题的景点，位于镇中心以东约2 km的瓦纳卡—拉格特公路旁。评分4.5★（6,135条评价），本文汇总游客评价、开放时间和实用贴士。
 quickAnswer: 瓦纳卡益智世界（Puzzling World）是一座以谜题和错觉为主题的景点，坐落在镇中心以东约2 km的瓦纳卡—拉格特公路（Wanaka-Luggate Highway）旁。园内有一座上下两层的户外迷宫和一连串视错觉展室，还有一家每张桌上都摆着益智玩具的咖啡馆。目前每天上午9点–下午5点开放，建议预留2–3小时。在瓦纳卡碰上坏天气时，这里是首选的去处。

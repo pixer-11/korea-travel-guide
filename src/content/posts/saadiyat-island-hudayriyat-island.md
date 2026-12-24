@@ -1,10 +1,6 @@
 ---
 title: 'Hudayriyat Island: Abu Dhabi Travel Guide (4.7★)'
-description: >-
-  Hudayriyat Island is Abu Dhabi's big outdoor playground — a 20-minute drive
-  south of the city centre — with a paved cycling/running track, beach clubs,
-  watersports and cafés spread across a huge stretch of reclaimed coastline.
-  4.7★ (2,580 reviews) — what visitors say, hours, and tips.
+description: Hudayriyat Island is Abu Dhabi's big outdoor playground (a 20-minute drive south of the city centre) with a paved cycling/running track, beach clubs, watersports and cafés spread across a huge stretch of reclaimed coastline. 4.7★ (2,580 reviews). What visitors say, hours, and tips.
 country: United Arab Emirates
 region: Abu Dhabi
 category: hidden-gem
@@ -48,14 +44,7 @@ place:
 tags:
   - abu dhabi
   - hidden gem
-quickAnswer: >-
-  Hudayriyat Island is Abu Dhabi's big outdoor playground — a 20-minute drive
-  south of the city centre — with a paved cycling/running track, beach clubs,
-  watersports and cafés spread across a huge stretch of reclaimed coastline.
-  It's open 24 hours, so mornings before 8am or the cooler evening hours after
-  sunset are best for exercise, while beach clubs run daytime hours. Plan on two
-  to four hours minimum, longer if you're cycling the full loop or staying for
-  sunset.
+quickAnswer: Hudayriyat Island is Abu Dhabi's big outdoor playground (a 20-minute drive south of the city centre) with a paved cycling/running track, beach clubs, watersports and cafés spread across a huge stretch of reclaimed coastline. It's open 24 hours, so mornings before 8am or the cooler evening hours after sunset are best for exercise, while beach clubs run daytime hours. Plan on two to four hours minimum, longer if you're cycling the full loop or staying for sunset.
 faq:
   - q: How do I get to Hudayriyat Island from central Abu Dhabi?
     a: >-

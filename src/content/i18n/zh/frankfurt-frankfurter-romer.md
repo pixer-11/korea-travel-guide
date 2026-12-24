@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: frankfurt-frankfurter-romer
-srcHash: 'c618cfe827f4'
+srcHash: 'f9913be514c5'
 title: 法兰克福罗马厅（Frankfurter Römer）旅行指南（4.7★）
 description: 法兰克福罗马厅是一座中世纪市政厅，坐落在内城区（老城）的罗马广场（Römerberg）上，从地铁Dom/Römer站（U4、U5）步行2分钟即到。评分4.7★（4,341条评价）。本文介绍游客评价、开放时间和游览建议。
 quickAnswer: 法兰克福罗马厅是法兰克福的中世纪市政厅，坐落在内城区（老城）的罗马广场（Römerberg）上，从地铁Dom/Römer站（U4、U5）步行2分钟即到。建筑外立面和广场全天开放，参观免费。工作日早上7点至8点游客最少；周末上午11点至晚上11点人最多，建议早点来。

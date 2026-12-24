@@ -1,6 +1,6 @@
 ---
 title: "Grande-Île de Strasbourg: Travel Guide (4.7★)"
-description: "Grande-Île de Strasbourg is the island at the centre of Strasbourg, France, ringed by the River Ill and the Fossé du Faux-Rempart canal, and it holds the cathedral, Petite France and Palais Rohan within about a 20-minute walk end to end. 4.7★ (1,180 reviews) — what visitors say, hours, and tips."
+description: Grande-Île de Strasbourg is the island at the centre of Strasbourg, France, ringed by the River Ill and the Fossé du Faux-Rempart canal, and it holds the cathedral, Petite France and Palais Rohan within about a 20-minute walk end to end. 4.7★ (1,180 reviews). What visitors say, hours, and tips.
 country: "France"
 region: "Strasbourg"
 category: "hidden-gem"

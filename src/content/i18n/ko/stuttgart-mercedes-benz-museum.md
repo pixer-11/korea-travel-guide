@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: stuttgart-mercedes-benz-museum
-srcHash: 'bce7f4be684e'
+srcHash: '017e9b490bbd'
 title: '메르세데스-벤츠 박물관: 슈투트가르트 여행 가이드 (4.8★)'
 description: 메르세데스-벤츠 박물관은 슈투트가르트 바트칸슈타트(Stuttgart-Bad Cannstatt)의 Mercedesstraße 100, 메르세데스-벤츠 아레나 바로 옆에 있습니다. 화요일부터 일요일까지 오전 9시~오후 6시에 문을 열며, 평점은 4.8★(리뷰 57,134개)입니다. 방문객 후기와 운영 시간, 관람 팁을 함께 정리했습니다.
 quickAnswer: 메르세데스-벤츠 박물관은 슈투트가르트 바트칸슈타트(Stuttgart-Bad Cannstatt)의 Mercedesstraße 100에 있습니다. 메르세데스-벤츠 아레나 바로 옆이며, 화요일부터 일요일까지 오전 9시~오후 6시에 운영하고 월요일은 휴관합니다. 주말에는 오전 11시부터 오후 5시까지가 가장 붐빕니다. 토요일이나 일요일에 간다면 오전 9시에 맞춰 도착하시고, 평일에 간다면 3~4시간쯤 여유를 두시기 바랍니다.

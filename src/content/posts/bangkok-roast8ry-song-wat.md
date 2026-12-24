@@ -1,6 +1,6 @@
 ---
 title: 'Roast8ry Song Wat: Bangkok Travel Guide'
-description: 'Roast8ry Song Wat in Bangkok, Thailand — a new/trending spot: what it is, where it is, and how to visit.'
+description: Roast8ry Song Wat is the Bangkok flagship of Chiang Mai's award-winning specialty coffee brand, founded by 2017 World Latte Art Champion Arnon Thitiprasert, tucked into the old shophouse lanes of Song Wat Road on the western edge of Chinatown.
 country: Thailand
 region: Bangkok
 category: trendy

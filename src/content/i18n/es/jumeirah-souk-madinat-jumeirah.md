@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: jumeirah-souk-madinat-jumeirah
-srcHash: '9657cd7e8d7c'
+srcHash: '218bd9c74f20'
 title: 'Souk Madinat Jumeirah: guía de viaje (4,5★)'
 description: 'Souk Madinat Jumeirah es un zoco cubierto de estilo árabe situado en Al Sufouh, Jumeirah, abierto todos los días de 10:00 a 23:00, con tiendas y restaurantes bajo galerías de madera junto a canales con vistas al Burj Al Arab. 4,5★ (25.889 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: Souk Madinat Jumeirah es un zoco cubierto de estilo árabe situado en Al Sufouh, Jumeirah, abierto todos los días de 10:00 a 23:00, con tiendas y restaurantes bajo galerías de madera junto a canales con vistas al Burj Al Arab. El momento de menor afluencia es de 10:00 a 14:00 entre semana y de 10:00 a 13:00 los fines de semana. Conviene evitar los fines de semana de 16:00 a 23:00, cuando la afluencia es máxima.

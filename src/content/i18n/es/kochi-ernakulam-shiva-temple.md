@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kochi-ernakulam-shiva-temple
-srcHash: '01e8ac831fbe'
+srcHash: 'fe31244d4bed'
 title: 'Templo Shiva de Ernakulam: guía de viaje de Kochi (4,8★)'
 description: El templo Shiva de Ernakulam se encuentra en Durbar Hall Road, cerca de Marine Drive, en Kochi, y abre todos los días de 3:30 a 11:00 y de 16:00 a 20:00. Con 4,8★ (6.498 reseñas), aquí van opiniones de los visitantes, horarios y consejos.
 quickAnswer: El templo Shiva de Ernakulam se encuentra en Durbar Hall Road, cerca de Marine Drive, en Kochi, y abre todos los días de 3:30 a 11:00 y de 16:00 a 20:00. Se trata de un santuario muy visitado y muy bien valorado (4,8 estrellas con más de 6.000 reseñas), así que conviene organizar la visita en torno a las aglomeraciones de la pooja matutina o vespertina, más que esperar una visita tranquila. Calcule entre 30 y 45 minutos, más el tiempo para caminar después hasta Marine Drive.

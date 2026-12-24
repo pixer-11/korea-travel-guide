@@ -1,6 +1,6 @@
 ---
 title: "Vere Park: Tbilisi Travel Guide (4.6★)"
-description: "Vere Park is a green city park on Merab Kostava Street in central Tbilisi, a short walk from Rustaveli Avenue and Heroes' Square. 4.6★ (3,514 reviews) — what visitors say, hours, and tips."
+description: Vere Park is a green city park on Merab Kostava Street in central Tbilisi, a short walk from Rustaveli Avenue and Heroes' Square. 4.6★ (3,514 reviews). What visitors say, hours, and tips.
 country: "Georgia"
 region: "Tbilisi"
 category: "attraction"

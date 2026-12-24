@@ -1,10 +1,6 @@
 ---
 title: 'Yilan Museum of Art: Travel Guide (4.4★)'
-description: >-
-  Yilan Museum of Art sits right in downtown Yilan City on Zhongshan Road,
-  inside the old Japanese-era Yilan government complex, and it's an easy,
-  uncrowded stop most days of the week. 4.4★ (954 reviews) — what visitors say,
-  hours, and tips.
+description: Yilan Museum of Art sits right in downtown Yilan City on Zhongshan Road, inside the old Japanese-era Yilan government complex, and it's an easy, uncrowded stop most days of the week. 4.4★ (954 reviews). What visitors say, hours, and tips.
 country: Taiwan
 region: Yilan
 category: attraction

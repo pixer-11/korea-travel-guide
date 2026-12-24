@@ -11,6 +11,6 @@ const ONE = {
 export function one(text, lang) {
   const words = ONE[String(lang).slice(0, 2)];
   if (!words) return text;
-  return String(text).replace(/(?<![\d.,])1 (\p{L}+)/gu, (m, w) => (words[w] ? `1 ${words[w]}` : m))
+  return String(text).replace(/(?<![\d.,]|Formula |Fórmula )1 (\p{L}+)/gu, (m, w) => (words[w] ? `1 ${words[w]}` : m))
     .replace(/\b1 place were\b/, '1 place was').replace(/\bFaltan 1 /, 'Falta 1 ');
 }

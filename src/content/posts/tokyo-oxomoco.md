@@ -56,30 +56,15 @@ quickAnswer: >-
   quickly.
 faq:
   - q: Where exactly is Oxomoco located in Tokyo?
-    a: >-
-      It's in Roppongi Hills, the large mixed-use complex in Minato Ward built
-      around Mori Tower, alongside attractions like the Mori Art Museum and
-      Tokyo City View.
+    a: It's in Roppongi Hills, the large mixed-use complex in Minato Ward built around Mori Tower, alongside attractions like the Mori Art Museum and Tokyo City View.
   - q: What's the closest train station?
-    a: >-
-      Roppongi Station, served by the Tokyo Metro Hibiya Line and the Toei Oedo
-      Line. Exit 1C on the Hibiya Line connects directly into Roppongi Hills via
-      an underground passage.
+    a: Roppongi Station, served by the Tokyo Metro Hibiya Line and the Toei Oedo Line. Exit 1C on the Hibiya Line connects directly into Roppongi Hills via an underground passage.
   - q: Do I need a reservation?
-    a: >-
-      Given the restaurant's Michelin-starred pedigree from its Brooklyn
-      original, expect strong demand — booking ahead is strongly recommended,
-      especially for weekend evenings.
+    a: Given the restaurant's Michelin-starred pedigree from its Brooklyn original, expect strong demand. Booking ahead is strongly recommended, especially for weekend evenings.
   - q: What kind of food does Oxomoco serve?
-    a: >-
-      Modern Mexican cuisine centered on wood-fired cooking, artisanal tacos,
-      and an agave-driven cocktail list (tequila and mezcal), blending New York
-      polish with Mexico City flavor sensibilities.
+    a: Modern Mexican cuisine centered on wood-fired cooking, artisanal tacos, and an agave-driven cocktail list (tequila and mezcal), blending New York polish with Mexico City flavor sensibilities.
   - q: What else can I do nearby?
-    a: >-
-      Roppongi Hills itself has the Mori Art Museum, Tokyo City View observation
-      deck, and numerous other restaurants and bars, making it easy to build a
-      full evening around the visit.
+    a: Roppongi Hills itself has the Mori Art Museum, Tokyo City View observation deck, and numerous other restaurants and bars, making it easy to build a full evening around the visit.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-18'

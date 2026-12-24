@@ -54,27 +54,15 @@ quickAnswer: >-
   browsing and the freshest catch.
 faq:
   - q: Is Pasar Geylang Serai actually in Dempsey Hill?
-    a: >-
-      No — despite being grouped with Dempsey Hill in some listings, it's
-      located in Geylang Serai near Paya Lebar, about 20 minutes away by car or
-      MRT.
+    a: No, despite being grouped with Dempsey Hill in some listings, it's located in Geylang Serai near Paya Lebar, about 20 minutes away by car or MRT.
   - q: What are the real opening hours?
-    a: >-
-      The building is accessible 24 hours, but the wet market and hawker stalls
-      typically operate from around 6-7am until early afternoon, so plan a
-      morning visit.
+    a: The building is accessible 24 hours, but the wet market and hawker stalls typically operate from around 6-7am until early afternoon, so plan a morning visit.
   - q: How do I get there without a car?
-    a: >-
-      Take the MRT to Paya Lebar station (Circle or East-West line) and exit
-      toward Paya Lebar Quarter; the market is a short walk from there.
+    a: Take the MRT to Paya Lebar station (Circle or East-West line) and exit toward Paya Lebar Quarter; the market is a short walk from there.
   - q: What should I eat at the hawker centre?
-    a: >-
-      Look for nasi padang, mee rebus, soto ayam, and kueh stalls — the market
-      is known for traditional Malay and Indonesian dishes.
-  - q: 'Is it crowded, and when''s the quietest time?'
-    a: >-
-      It stays relatively under-the-radar for tourists. Weekday mornings before
-      9am are calmest; weekends and Ramadan season bring the biggest crowds.
+    a: Look for nasi padang, mee rebus, soto ayam, and kueh stalls. The market is known for traditional Malay and Indonesian dishes.
+  - q: Is it crowded, and when's the quietest time?
+    a: It stays relatively under-the-radar for tourists. Weekday mornings before 9am are calmest; weekends and Ramadan season bring the biggest crowds.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-02'

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: vancouver-lonsdale-quay-market
-srcHash: '8d6cd00b602c'
+srcHash: '9ffec224767e'
 title: 'Lonsdale Quay Market: guía de viaje de Vancouver (4.4★)'
 description: Junto a la terminal del SeaBus de Lonsdale Quay, en el frente marítimo de North Vancouver, se encuentra Lonsdale Quay Market, a un breve trayecto en ferri por la ensenada de Burrard desde Waterfront Station, en el centro. Con 4.4★ (7,841 reseñas), le contamos qué opinan los visitantes, cuál es el horario y qué conviene saber.
 quickAnswer: En el frente marítimo de North Vancouver, pegado a la terminal del SeaBus de Lonsdale Quay, se alza Lonsdale Quay Market. Para llegar basta con un breve trayecto en ferri por la ensenada de Burrard desde Waterfront Station, en el centro de la ciudad. Actualmente abre todos los días de 9am a 7pm. La franja más tranquila suele ser de 9am a 11am; en cambio, conviene evitar los fines de semana de 12pm a 7pm, cuando se concentra la mayor afluencia.

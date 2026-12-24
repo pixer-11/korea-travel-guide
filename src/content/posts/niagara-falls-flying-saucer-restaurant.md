@@ -1,9 +1,6 @@
 ---
 title: 'Flying Saucer Restaurant: Where to Eat in Niagara Falls'
-description: >-
-  Flying Saucer Restaurant is a UFO-shaped American diner at 6768 Lundy's Lane
-  in Niagara Falls, Ontario, a short drive west of the falls and Clifton Hill.
-  4.4★ (9,783 reviews) — what visitors say, hours, and tips.
+description: Flying Saucer Restaurant is a UFO-shaped American diner at 6768 Lundy's Lane in Niagara Falls, Ontario, a short drive west of the falls and Clifton Hill. 4.4★ (9,783 reviews). What visitors say, hours, and tips.
 country: Canada
 region: Niagara Falls
 category: restaurant

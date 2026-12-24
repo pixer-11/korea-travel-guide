@@ -1,10 +1,6 @@
 ---
 title: 'Pura Lingsar: Lombok Travel Guide (4.2★)'
-description: >-
-  Pura Lingsar, in the village of Batu Kumbung in Lingsar district, Lombok
-  Barat, is Lombok's oldest and most important shared temple, built in 1741 as a
-  place of worship for both Balinese Hindus and Sasak Wetu Telu Muslims. 4.2★
-  (518 reviews) — what visitors say, hours, and tips.
+description: Pura Lingsar, in the village of Batu Kumbung in Lingsar district, Lombok Barat, is Lombok's oldest and most important shared temple, built in 1741 as a place of worship for both Balinese Hindus and Sasak Wetu Telu Muslims. 4.2★ (518 reviews). What visitors say, hours, and tips.
 country: Indonesia
 region: Lombok
 category: attraction

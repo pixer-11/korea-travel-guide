@@ -1,9 +1,6 @@
 ---
 title: 'Old Town San Diego State Historic Park: Travel Guide (4.7★)'
-description: >-
-  Old Town San Diego State Historic Park is a free, open-air 1800s district of
-  adobe buildings, museums and Mexican restaurants, open daily 10am–5pm. 4.7★
-  (32,014 reviews) — what visitors say, hours, and tips.
+description: Old Town San Diego State Historic Park is a free, open-air 1800s district of adobe buildings, museums and Mexican restaurants, open daily 10am–5pm. 4.7★ (32,014 reviews). What visitors say, hours, and tips.
 country: United States
 region: San Diego
 category: hidden-gem

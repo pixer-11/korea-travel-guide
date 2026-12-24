@@ -1,6 +1,6 @@
 ---
 title: 'Bangalore Market: Bengaluru Travel Guide (4.1★)'
-description: Bangalore Market sits in Santhusapet, deep in Chickpet, Bengaluru's old wholesale trading quarter. 4.1★ (2,220 reviews) — what visitors say, hours, and tips.
+description: Bangalore Market sits in Santhusapet, deep in Chickpet, Bengaluru's old wholesale trading quarter. 4.1★ (2,220 reviews). What visitors say, hours, and tips.
 country: India
 region: Bengaluru
 category: hidden-gem

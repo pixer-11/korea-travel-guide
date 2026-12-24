@@ -1,9 +1,6 @@
 ---
 title: 'Egyptian Bazaar: Istanbul Travel Guide (4.5★)'
-description: >-
-  The Egyptian Bazaar (Mısır Çarşışı) in Eminönü is a 17th-century covered spice
-  market with well over 190,000 reviews and a 4.5-star rating — it's genuinely
-  popular, not a secret, so go early.
+description: The Egyptian Bazaar (Mısır Çarşışı) in Eminönü is a 17th-century covered spice market with well over 190,000 reviews and a 4.5-star rating. It's genuinely popular, not a secret, so go early.
 country: Turkey
 region: Istanbul
 category: hidden-gem
@@ -67,37 +64,18 @@ place:
 tags:
   - istanbul
   - local market
-quickAnswer: >-
-  The Egyptian Bazaar (Mısır Çarşışı) in Eminönü is a 17th-century covered spice
-  market with well over 190,000 reviews and a 4.5-star rating — it's genuinely
-  popular, not a secret, so go early. The calmest window is 8–11am on weekdays
-  or 8am–12pm on weekends; avoid the 1–7pm weekend crush. Budget 45–75 minutes,
-  pay in cash lira for the best haggling leverage, and pair it with a walk to
-  the nearby New Mosque or Grand Bazaar.
+quickAnswer: The Egyptian Bazaar (Mısır Çarşışı) in Eminönü is a 17th-century covered spice market with well over 190,000 reviews and a 4.5-star rating. It's genuinely popular, not a secret, so go early. The calmest window is 8–11am on weekdays or 8am–12pm on weekends; avoid the 1–7pm weekend crush. Budget 45–75 minutes, pay in cash lira for the best haggling leverage, and pair it with a walk to the nearby New Mosque or Grand Bazaar.
 faq:
   - q: How do I get to the Egyptian Bazaar?
-    a: >-
-      Take the T1 tram to Eminönü station — the market entrance is a two-minute
-      walk, right beside the New Mosque (Yeni Cami). Ferries to Eminönü pier
-      also arrive practically at the doorstep.
+    a: Take the T1 tram to Eminönü station. The market entrance is a two-minute walk, right beside the New Mosque (Yeni Cami). Ferries to Eminönü pier also arrive practically at the doorstep.
   - q: What are the opening hours?
-    a: >-
-      It's open daily from 8:00 AM to 7:30 PM, seven days a week, with no
-      variation by day of the week.
+    a: It's open daily from 8:00 AM to 7:30 PM, seven days a week, with no variation by day of the week.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekdays from 8am to 11am are the calmest, and on weekends the lull runs
-      from opening at 8am until around noon. Avoid weekend afternoons from 1pm
-      to 7pm, when it's most crowded.
+    a: Weekdays from 8am to 11am are the calmest, and on weekends the lull runs from opening at 8am until around noon. Avoid weekend afternoons from 1pm to 7pm, when it's most crowded.
   - q: How long should I spend there?
-    a: >-
-      Plan for 45 minutes for a quick walk-through, or up to 75 minutes if you
-      want to browse, sample, and haggle at a few stalls.
+    a: Plan for 45 minutes for a quick walk-through, or up to 75 minutes if you want to browse, sample, and haggle at a few stalls.
   - q: Is the Egyptian Bazaar worth it if I'm also visiting the Grand Bazaar?
-    a: >-
-      Yes — they're a scenic 15–20 minute walk apart and offer different goods;
-      the Egyptian Bazaar focuses on spices, sweets, and food, while the Grand
-      Bazaar leans toward jewelry, textiles, and antiques.
+    a: Yes, they're a scenic 15–20 minute walk apart and offer different goods; the Egyptian Bazaar focuses on spices, sweets, and food, while the Grand Bazaar leans toward jewelry, textiles, and antiques.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-07'

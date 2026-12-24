@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: hac-sa-macao-museum
-srcHash: '28fa8fd530b4'
+srcHash: '18fdf08f2b67'
 title: '마카오 박물관: 마카오반도 여행 가이드 (4.3★)'
 description: 마카오 박물관은 마카오반도의 성 바울 성당 유적 바로 위, 몬테 요새(Fortaleza do Monte) 안에 있습니다. 평점 4.3★(리뷰 717개)인 이곳의 방문객 후기와 운영 시간, 관람 팁을 정리했습니다.
 quickAnswer: 마카오 박물관은 마카오반도의 성 바울 성당 유적(Ruins of St. Paul's) 바로 위, 몬테 요새(Fortaleza do Monte) 안에 자리하고 있습니다. 화요일부터 일요일까지 오전 10시~오후 6시에 문을 열고 월요일은 휴관합니다. 관람에는 1.5~2시간 정도를 잡으시고, 관람을 마친 뒤에는 요새의 대포 테라스로 나가 전망을 즐겨 보시기 바랍니다.

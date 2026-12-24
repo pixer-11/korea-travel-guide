@@ -1,10 +1,6 @@
 ---
 title: 'Yeouido Park: Seoul Travel Guide (4.4★)'
-description: >-
-  Yeouido Park is a sprawling green corridor on Yeouido island in western Seoul,
-  best known for its cherry blossom promenade (peak bloom is usually the first
-  week of April) and its car-free lawns, ponds and cycling paths. 4.4★ (6,245
-  reviews) — what visitors say, hours, and tips.
+description: Yeouido Park is a sprawling green corridor on Yeouido island in western Seoul, best known for its cherry blossom promenade (peak bloom is usually the first week of April) and its car-free lawns, ponds and cycling paths. 4.4★ (6,245 reviews). What visitors say, hours, and tips.
 country: South Korea
 region: Seoul
 category: attraction
@@ -48,28 +44,15 @@ quickAnswer: >-
   it on spring weekends.
 faq:
   - q: How do I get to Yeouido Park by subway?
-    a: >-
-      Take Line 5 to Yeouinaru Station and leave via Exit 2 or 3 — the park is
-      right there. Yeouido Station (Lines 5 and 9) works too if you're also
-      visiting IFC Mall or the National Assembly.
+    a: Take Line 5 to Yeouinaru Station and leave via Exit 2 or 3. The park is right there. Yeouido Station (Lines 5 and 9) works too if you're also visiting IFC Mall or the National Assembly.
   - q: Is there an entrance fee?
-    a: >-
-      No, Yeouido Park is free and open 24 hours a day, with no gates or ticket
-      booths.
+    a: No, Yeouido Park is free and open 24 hours a day, with no gates or ticket booths.
   - q: When is cherry blossom season here?
-    a: >-
-      Bloom typically peaks in the last few days of March or the first week of
-      April, coinciding with the Yeongdeungpo Yeouido Spring Flower Festival,
-      though exact timing shifts year to year with the weather.
+    a: Bloom typically peaks in the last few days of March or the first week of April, coinciding with the Yeongdeungpo Yeouido Spring Flower Festival, though exact timing shifts year to year with the weather.
   - q: What's the least crowded time to visit?
-    a: >-
-      Weekday mornings, especially outside the late-March to early-April blossom
-      window, are far quieter than spring weekends and festival evenings.
+    a: Weekday mornings, especially outside the late-March to early-April blossom window, are far quieter than spring weekends and festival evenings.
   - q: How long should I plan to spend there?
-    a: >-
-      An hour or two covers a relaxed walk through the main sections; add more
-      time if you plan to cycle the full length or continue onto the adjacent
-      Han River bike path.
+    a: An hour or two covers a relaxed walk through the main sections; add more time if you plan to cycle the full length or continue onto the adjacent Han River bike path.
 aiGenerated: true
 updatedDate: '2026-11-20'
 ---

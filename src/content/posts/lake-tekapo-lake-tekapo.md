@@ -1,6 +1,6 @@
 ---
 title: "Lake Tekapo: Travel Guide (4.8★)"
-description: "Lake Tekapo is a glacier-fed lake beside Tekapo township in New Zealand's Mackenzie Basin, about three hours' drive from Christchurch on State Highway 8. 4.8★ (350 reviews) — what visitors say, hours, and tips."
+description: Lake Tekapo is a glacier-fed lake beside Tekapo township in New Zealand's Mackenzie Basin, about three hours' drive from Christchurch on State Highway 8. 4.8★ (350 reviews). What visitors say, hours, and tips.
 country: "New Zealand"
 region: "Lake Tekapo"
 category: "attraction"

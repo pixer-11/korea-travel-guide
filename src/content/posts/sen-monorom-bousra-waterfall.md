@@ -1,9 +1,6 @@
 ---
 title: 'Bousra Waterfall: Sen Monorom Travel Guide (4.5★)'
-description: >-
-  Bousra Waterfall, in Pech Chreada district about an hour from Sen Monorom, is
-  Mondulkiri province's famous triple-tier falls with multiple viewing
-  platforms. 4.5★ (1,804 reviews) — what visitors say, hours, and tips.
+description: Bousra Waterfall, in Pech Chreada district about an hour from Sen Monorom, is Mondulkiri province's famous triple-tier falls with multiple viewing platforms. 4.5★ (1,804 reviews). What visitors say, hours, and tips.
 country: Cambodia
 region: Sen Monorom
 category: hidden-gem

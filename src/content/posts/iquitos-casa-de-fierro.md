@@ -1,6 +1,6 @@
 ---
 title: "Casa de Fierro: Iquitos Travel Guide (4.5★)"
-description: "Casa de Fierro is the prefabricated iron house on the corner of the Plaza de Armas in central Iquitos, at Jirón Putumayo 182, and is widely attributed to Gustave Eiffel. 4.5★ (1,191 reviews) — what visitors say, hours, and tips."
+description: Casa de Fierro is the prefabricated iron house on the corner of the Plaza de Armas in central Iquitos, at Jirón Putumayo 182, and is widely attributed to Gustave Eiffel. 4.5★ (1,191 reviews). What visitors say, hours, and tips.
 country: "Peru"
 region: "Iquitos"
 category: "attraction"

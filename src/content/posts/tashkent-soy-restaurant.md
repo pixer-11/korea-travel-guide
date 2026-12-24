@@ -1,6 +1,6 @@
 ---
 title: 'Soy Restaurant: Tashkent Travel Guide'
-description: 'Soy Restaurant in Tashkent, Uzbekistan — a new/trending spot: what it is, where it is, and how to visit.'
+description: Soy Restaurant is a minimalist Asian-fusion spot in Tashkent serving sushi, noodles and pan-Asian plates to a young, style-conscious crowd.
 country: Uzbekistan
 region: Tashkent
 category: trendy
@@ -9,7 +9,7 @@ gallery: []
 tags:
   - tashkent
   - new & trending
-quickAnswer: Soy Restaurant is a minimalist Asian-fusion spot in Tashkent serving sushi, noodles and pan-Asian plates to a young, style-conscious crowd. It's best treated as an evening hangout rather than a quick lunch stop — go for the social buzz as much as the food. Book ahead or arrive early on weekend nights, and confirm current hours before heading over since details can shift at newer venues like this.
+quickAnswer: Soy Restaurant is a minimalist Asian-fusion spot in Tashkent serving sushi, noodles and pan-Asian plates to a young, style-conscious crowd. It's best treated as an evening hangout rather than a quick lunch stop. Go for the social buzz as much as the food. Book ahead or arrive early on weekend nights, and confirm current hours before heading over since details can shift at newer venues like this.
 faq:
   - q: What kind of food does Soy Restaurant serve?
     a: Modern Asian-fusion — sushi, noodle dishes and pan-Asian plates — served in a minimalist, contemporary interior aimed at a younger crowd.
@@ -20,7 +20,7 @@ faq:
   - q: How do I get to Soy Restaurant?
     a: Use a ride-hailing app like Yandex Go or Tashkent's metro plus a short walk. Confirm the exact address beforehand since it's a newer venue.
   - q: Should I confirm hours before going?
-    a: Yes — as a recently-opened, trending spot, Soy's hours and menu may still be settling, so check directly with the restaurant the same day you plan to visit.
+    a: Yes, as a recently-opened, trending spot, Soy's hours and menu may still be settling, so check directly with the restaurant the same day you plan to visit.
 aiGenerated: true
 draft: true
 ---

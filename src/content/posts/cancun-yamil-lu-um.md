@@ -1,6 +1,6 @@
 ---
 title: "Yamil Lu'um: Cancun Travel Guide (4.6★)"
-description: "Yamil Lu'um is a small 13th-century Mayan temple site on a beachfront knoll at Km 12.5 of Blvd. Kukulcán, in Cancún's Hotel Zone. 4.6★ (331 reviews) — what visitors say, hours, and tips."
+description: Yamil Lu'um is a small 13th-century Mayan temple site on a beachfront knoll at Km 12.5 of Blvd. Kukulcán, in Cancún's Hotel Zone. 4.6★ (331 reviews). What visitors say, hours, and tips.
 country: "Mexico"
 region: "Cancun"
 category: "attraction"

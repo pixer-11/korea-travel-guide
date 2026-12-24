@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: austin-neill-cochran-house-museum
-srcHash: '4f508dc82875'
+srcHash: 'eaee58ccca06'
 title: 'Museo Casa Neill-Cochran: guía de viaje de Austin (4.6★)'
 description: En el barrio de West Campus de Austin, a pocas cuadras al oeste de la Universidad de Texas, se alza el Museo Casa Neill-Cochran (Neill-Cochran House Museum), una mansión neogriega de 1855 situada en 2310 San Gabriel St. Tiene una valoración de 4.6★ (238 reseñas). Aquí encontrará las opiniones de los visitantes, los horarios y algunos consejos.
 quickAnswer: El Museo Casa Neill-Cochran (Neill-Cochran House Museum) ocupa una mansión neogriega de 1855 en 2310 San Gabriel St, dentro del barrio de West Campus de Austin y a pocas cuadras al oeste de la Universidad de Texas. Abre de miércoles a domingo, de 11am a 4pm, y cierra los lunes y los martes. La visita dura aproximadamente una hora. Antes de ir, consulte en el sitio web oficial del museo la información sobre visitas guiadas y entradas.

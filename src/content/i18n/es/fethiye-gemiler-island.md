@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: fethiye-gemiler-island
-srcHash: 'df39346dceed'
+srcHash: '3c99e046a0c1'
 title: 'Isla de Gemiler: Guía de viaje de Fethiye (4,8★)'
-description: La isla de Gemiler, frente a la costa de Fethiye cerca de Ölüdeniz, es una isla deshabitada a la que solo se llega en barco, salpicada de ruinas bizantinas —iglesias, arcadas de bóveda de cañón y una misteriosa "Tumba de San Nicolás". 4,8★ (766 opiniones) — lo que dicen los visitantes, horarios y consejos.
+description: La isla de Gemiler, frente a la costa de Fethiye cerca de Ölüdeniz, es una isla deshabitada a la que solo se llega en barco, salpicada de ruinas bizantinas —iglesias, arcadas de bóveda de cañón y una misteriosa "Tumba de San Nicolás". 4,8★ (766 opiniones). Lo que dicen los visitantes, horarios y consejos.
 quickAnswer: La isla de Gemiler, frente a la costa de Fethiye cerca de Ölüdeniz, es una isla deshabitada a la que solo se llega en barco, salpicada de ruinas bizantinas —iglesias, arcadas de bóveda de cañón y una misteriosa "Tumba de San Nicolás". Ve en un barco de excursión diaria o en un chárter privado, lleva calzado adecuado para la subida hasta las ruinas, y procura llegar por la mañana antes de que se acumule la multitud de las excursiones en barco de la tarde.
 faq:
   - q: ¿Cómo se llega a la isla de Gemiler?
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuánto tiempo se necesita en la isla?
     a: Una visita centrada en las ruinas y el mirador toma aproximadamente 1–1,5 horas; confírmalo con el capitán del barco, ya que algunas excursiones solo permiten 45 minutos en tierra.
   - q: ¿Hay algún lugar para comprar comida o agua en la isla?
-    a: No — está deshabitada y no hay tiendas, así que lleva tu propia agua y snacks.
+    a: No, está deshabitada y no hay tiendas, así que lleva tu propia agua y snacks.
   - q: ¿Cuál es el costo de entrada?
     a: No hay una taquilla formal; el costo es esencialmente el precio de tu excursión en barco o chárter, que varía según el operador y la temporada.
 ---
@@ -61,9 +61,9 @@ Si puedes, evita las grandes excursiones en barco de nombre conocido y reserva d
 
 - Usa calzado cerrado; el sendero es de piedra irregular, poco apto para sandalias
 - Lleva efectivo para la propina del capitán del barco y cualquier bebida que se venda en el muelle
-- Lleva tu propia agua y un sombrero — no hay cafetería ni sombra en la cima
+- Lleva tu propia agua y un sombrero: no hay cafetería ni sombra en la cima
 - Combínalo con una parada para nadar en la bahía, ya que la mayoría de los barcos anclan justamente para eso
-- Pregunta de antemano a tu operador de barco cuánto tiempo tendrás en la isla — el tiempo en tierra varía de una excursión a otra
+- Pregunta de antemano a tu operador de barco cuánto tiempo tendrás en la isla: el tiempo en tierra varía de una excursión a otra
 
 Como todavía no es un destino de turismo masivo, no hay taquilla ni fila formal de entrada — simplemente desembarcas, subes y explora a tu propio ritmo. Trata las ruinas con cuidado: nada está acordonado, así que esta informalidad es un privilegio, no una invitación a subirse a muros frágiles.
 

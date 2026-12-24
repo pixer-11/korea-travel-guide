@@ -1,6 +1,6 @@
 ---
 title: "Space Place at Carter Observatory: Wellington Travel Guide"
-description: "Space Place at Carter Observatory sits at the top of the Wellington Botanic Garden in Kelburn, a short walk from the Wellington Cable Car's top station. 4.6★ (1,720 reviews) — what visitors say, hours, and tips."
+description: Space Place at Carter Observatory sits at the top of the Wellington Botanic Garden in Kelburn, a short walk from the Wellington Cable Car's top station. 4.6★ (1,720 reviews). What visitors say, hours, and tips.
 country: "New Zealand"
 region: "Wellington"
 category: "attraction"

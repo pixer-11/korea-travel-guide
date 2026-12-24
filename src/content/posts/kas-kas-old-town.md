@@ -1,9 +1,6 @@
 ---
 title: 'Kaş Old town: Kas Travel Guide (4.8★)'
-description: >-
-  Kaş Old Town is the tangle of whitewashed, bougainvillea-draped lanes around
-  İbrahim Serin Caddesi in central Kaş, open around the clock with no ticket
-  needed. 4.8★ (270 reviews) — what visitors say, hours, and tips.
+description: Kaş Old Town is the tangle of whitewashed, bougainvillea-draped lanes around İbrahim Serin Caddesi in central Kaş, open around the clock with no ticket needed. 4.8★ (270 reviews). What visitors say, hours, and tips.
 country: Turkey
 region: Kas
 category: attraction
@@ -62,36 +59,18 @@ place:
 tags:
   - kas
   - top attraction
-quickAnswer: >-
-  Kaş Old Town is the tangle of whitewashed, bougainvillea-draped lanes around
-  İbrahim Serin Caddesi in central Kaş, open around the clock with no ticket
-  needed. Go early — weekday mornings between 8 and 9am are quietest — and give
-  yourself an hour or two to wander, browse, and stop for tea before the
-  day-trippers arrive. It's a walkable half-day pairing with the harbor and the
-  Hellenistic theatre just above town.
+quickAnswer: Kaş Old Town is the tangle of whitewashed, bougainvillea-draped lanes around İbrahim Serin Caddesi in central Kaş, open around the clock with no ticket needed. Go early (weekday mornings between 8 and 9am are quietest) and give yourself an hour or two to wander, browse, and stop for tea before the day-trippers arrive. It's a walkable half-day pairing with the harbor and the Hellenistic theatre just above town.
 faq:
   - q: Do I need a ticket to visit Kaş Old Town?
-    a: >-
-      No — it's an open neighborhood of streets and houses, not a ticketed site,
-      and it's accessible 24 hours a day.
+    a: No, it's an open neighborhood of streets and houses, not a ticketed site, and it's accessible 24 hours a day.
   - q: What's the quietest time to visit?
-    a: >-
-      Weekday mornings between 8am and 9am are calmest. On weekends, crowds
-      build from 8am and stay heavy until around 7pm, so evenings after 9pm are
-      your best bet then.
+    a: Weekday mornings between 8am and 9am are calmest. On weekends, crowds build from 8am and stay heavy until around 7pm, so evenings after 9pm are your best bet then.
   - q: How long should I spend there?
-    a: >-
-      Plan on at least an hour, though two to three hours lets you also see the
-      nearby rock tombs and Hellenistic theatre without rushing.
+    a: Plan on at least an hour, though two to three hours lets you also see the nearby rock tombs and Hellenistic theatre without rushing.
   - q: How do I get to Kaş Old Town from central Kaş or the bus station?
-    a: >-
-      It's walkable from almost anywhere in Kaş — the otogar (bus station) is
-      about a 10-15 minute walk, and the harbor sits right at its edge.
+    a: It's walkable from almost anywhere in Kaş — the otogar (bus station) is about a 10-15 minute walk, and the harbor sits right at its edge.
   - q: What else is nearby worth combining with a visit?
-    a: >-
-      The ancient Hellenistic theatre is a short uphill walk, and the harbor
-      promenade with views toward Kastellorizo island is right at the Old Town's
-      edge.
+    a: The ancient Hellenistic theatre is a short uphill walk, and the harbor promenade with views toward Kastellorizo island is right at the Old Town's edge.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-10'

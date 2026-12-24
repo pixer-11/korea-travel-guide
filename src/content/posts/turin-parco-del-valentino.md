@@ -1,10 +1,6 @@
 ---
 title: 'Parco del Valentino: Turin Travel Guide (4.6★)'
-description: >-
-  Parco del Valentino in Turin is the city's largest riverside park, open 24
-  hours daily along the Po, and it's calmest on weekday and weekend mornings
-  between 7am and 9am. 4.6★ (49,888 reviews) — what visitors say, hours, and
-  tips.
+description: Parco del Valentino in Turin is the city's largest riverside park, open 24 hours daily along the Po, and it's calmest on weekday and weekend mornings between 7am and 9am. 4.6★ (49,888 reviews). What visitors say, hours, and tips.
 country: Italy
 region: Turin
 category: attraction

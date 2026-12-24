@@ -1,9 +1,6 @@
 ---
 title: 'Immaculate Conception Cathedral: Puerto Princesa Travel Guide'
-description: >-
-  Immaculate Conception Cathedral sits right on Rizal Avenue in the heart of
-  Puerto Princesa, easy to fold into a walk around the city center. 4.6★ (1,230
-  reviews) — what visitors say, hours, and tips.
+description: Immaculate Conception Cathedral sits right on Rizal Avenue in the heart of Puerto Princesa, easy to fold into a walk around the city center. 4.6★ (1,230 reviews). What visitors say, hours, and tips.
 country: Philippines
 region: Puerto Princesa
 category: attraction
@@ -48,25 +45,15 @@ quickAnswer: >-
   the calmest time to see it without a service underway.
 faq:
   - q: Is there an entrance fee to visit the cathedral?
-    a: >-
-      No, it's a free, active parish church — donations are welcome but not
-      required.
+    a: No, it's a free, active parish church. Donations are welcome but not required.
   - q: What's the best time to visit to avoid Mass crowds?
-    a: >-
-      Weekday mornings are calmest. Sunday late morning is the busiest, tied to
-      regular Mass schedules.
+    a: Weekday mornings are calmest. Sunday late morning is the busiest, tied to regular Mass schedules.
   - q: How long should I plan for the visit?
-    a: >-
-      About 15 to 20 minutes for the facade and interior, longer if you want to
-      sit quietly inside.
+    a: About 15 to 20 minutes for the facade and interior, longer if you want to sit quietly inside.
   - q: How do I get there from the airport or city center?
-    a: >-
-      It's roughly a 10-minute tricycle or ride-share trip from Puerto Princesa
-      airport, right on Rizal Avenue downtown.
+    a: It's roughly a 10-minute tricycle or ride-share trip from Puerto Princesa airport, right on Rizal Avenue downtown.
   - q: What should I wear inside?
-    a: >-
-      Modest clothing covering shoulders and knees, as with any active church in
-      the Philippines — flip-flops are fine, tank tops aren't.
+    a: Modest clothing covering shoulders and knees, as with any active church in the Philippines. Flip-flops are fine, tank tops aren't.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-06'

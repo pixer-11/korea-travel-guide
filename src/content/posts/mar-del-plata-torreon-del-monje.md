@@ -1,6 +1,6 @@
 ---
 title: "Torreón del Monje: Mar del Plata Travel Guide (4.4★)"
-description: "Torreón del Monje is the crenellated clifftop tower on Paseo Jesús de Galíndez in Mar del Plata, on the coast between the Bristol beaches and Playa Varese. 4.4★ (25,501 reviews) — what visitors say, hours, and tips."
+description: Torreón del Monje is the crenellated clifftop tower on Paseo Jesús de Galíndez in Mar del Plata, on the coast between the Bristol beaches and Playa Varese. 4.4★ (25,501 reviews). What visitors say, hours, and tips.
 country: "Argentina"
 region: "Mar del Plata"
 category: "attraction"

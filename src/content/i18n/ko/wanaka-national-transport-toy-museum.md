@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: wanaka-national-transport-toy-museum
-srcHash: 'bb793110eeab'
+srcHash: '902f63993700'
 title: 와나카 국립 교통·장난감 박물관 여행 가이드 (4.7★)
 description: 국립 교통·장난감 박물관(National Transport & Toy Museum)은 와나카(Wānaka) 시내에서 동쪽으로 차를 타고 조금만 가면 나오는 공항 인근 891 Wanaka-Luggate Highway에 있습니다. 5만 점이 넘는 장난감과 탈것을 한곳에서 볼 수 있으며, 평점은 4.7★(리뷰 1,710개)입니다. 방문객 후기와 운영 시간, 관람 팁을 정리했습니다.
 quickAnswer: 국립 교통·장난감 박물관(National Transport & Toy Museum)은 와나카(Wānaka) 시내에서 동쪽으로 조금만 차를 달리면 닿는 공항 근처, 891 Wanaka-Luggate Highway에 있습니다. 5만 점이 넘는 장난감과 탈것이 여러 건물에 모여 있습니다. 평일 오전 9시~10시와 오후 4시~5시에 가장 한산하고, 주말 오전 10시~오후 5시에 가장 붐비니 이 시간대는 피하는 것이 좋습니다. 관람 시간은 최소 2시간은 잡으시기 바랍니다.

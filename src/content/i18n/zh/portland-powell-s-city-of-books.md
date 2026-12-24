@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: portland-powell-s-city-of-books
-srcHash: '62d37796638c'
+srcHash: '411519a666fc'
 title: 鲍威尔书城：波特兰旅行指南（4.9★）
 description: 鲍威尔书城位于1005 W Burnside St，地处波特兰市中心与珍珠区交界处，独占一整个街区，新书和二手书摆在同一排书架上。4.9★（39,524条评价），这里汇总了游客评价、营业时间和实用贴士。
 quickAnswer: 鲍威尔书城（Powell's City of Books）位于1005 W Burnside St，地处波特兰市中心与珍珠区（Pearl District）交界处，独占一整个街区，新书和二手书摆在同一排书架上。目前每天上午10点至晚上9点营业。工作日上午10点–11点和晚上8点–9点人最少，周末则是晚上8点–9点最清静。周末上午11点至晚上7点是高峰时段，最好避开。

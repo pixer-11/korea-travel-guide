@@ -1,9 +1,6 @@
 ---
 title: 'One World Observatory: New York Travel Guide (4.7★)'
-description: >-
-  One World Observatory sits on floors 100-102 of One World Trade Center in
-  Lower Manhattan, reached via a high-speed elevator ride that's part of the
-  show itself. 4.7★ (26,316 reviews) — what visitors say, hours, and tips.
+description: One World Observatory sits on floors 100-102 of One World Trade Center in Lower Manhattan, reached via a high-speed elevator ride that's part of the show itself. 4.7★ (26,316 reviews). What visitors say, hours, and tips.
 country: United States
 region: New York
 category: attraction

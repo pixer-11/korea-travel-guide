@@ -1,6 +1,6 @@
 ---
 title: "Saint Shenouda Coptic Orthodox Church: Hurghada Travel Guide"
-description: "Saint Shenouda Coptic Orthodox Church is a working Coptic church on El-Lewaa Salman Mazhar street in Hurghada, a short taxi ride from the resort strip and often paired with Al Mina Mosque on city tours. 4.6★ (1,868 reviews) — what visitors say, hours, and tips."
+description: Saint Shenouda Coptic Orthodox Church is a working Coptic church on El-Lewaa Salman Mazhar street in Hurghada, a short taxi ride from the resort strip and often paired with Al Mina Mosque on city tours. 4.6★ (1,868 reviews). What visitors say, hours, and tips.
 country: "Egypt"
 region: "Hurghada"
 category: "attraction"

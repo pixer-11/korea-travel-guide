@@ -1,9 +1,6 @@
 ---
 title: '618 Shanghai Street: Mong Kok Travel Guide (4.0★)'
-description: >-
-  618 Shanghai Street in Mong Kok is a row of pre-war Kowloon shophouses that
-  Hong Kong's Urban Renewal Authority restored and turned into a dining and
-  retail block. 4.0★ (520 reviews) — what visitors say, hours, and tips.
+description: 618 Shanghai Street in Mong Kok is a row of pre-war Kowloon shophouses that Hong Kong's Urban Renewal Authority restored and turned into a dining and retail block. 4.0★ (520 reviews). What visitors say, hours, and tips.
 country: Hong Kong
 region: Mong Kok
 category: hidden-gem

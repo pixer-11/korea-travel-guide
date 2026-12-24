@@ -1,6 +1,6 @@
 ---
 title: "Vinicunca Rainbow Mountain: Cusco Travel Guide (4.8★)"
-description: "Vinicunca Rainbow Mountain sits in the Cordillera de Vilcanota, roughly three hours' drive southeast of Cusco. 4.8★ (1,913 reviews) — what visitors say, hours, and tips."
+description: Vinicunca Rainbow Mountain sits in the Cordillera de Vilcanota, roughly three hours' drive southeast of Cusco. 4.8★ (1,913 reviews). What visitors say, hours, and tips.
 country: "Peru"
 region: "Cusco"
 category: "attraction"

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: jeju-jeju-olle-course-1-1-udo-olle-trail
-srcHash: '70448c61d378'
+srcHash: '39b115f48155'
 title: 'Curso Olle 1-1 de Jeju (ruta Olle de Udo): Guía de viaje'
 description: El Curso Olle 1-1 es una ruta circular de 11,5 km alrededor de Udo, la pequeña isla frente a la punta noreste de Jeju, que combina costa de lava negra, playas de arena blanca y
 quickAnswer: El Curso Olle 1-1 es una ruta circular de 11,5 km alrededor de Udo, la pequeña isla frente a la punta noreste de Jeju, que combina costa de lava negra, playas de arena blanca y acantilados cubiertos de hierba. Se llega en ferry desde el puerto de Seongsan (Seongsan Port), y en Udo se puede alquilar una bicicleta o un patinete eléctrico; conviene reservar entre medio día y un día completo, incluyendo la travesía en ferry. Ve una mañana despejada para disfrutar de la mejor luz sobre Seongsan Ilchulbong al otro lado del agua y evitar las multitudes de autobuses turísticos por la tarde.
@@ -34,10 +34,10 @@ También hay un punto de salida más pequeño cerca, en el puerto de Jongdal (Jo
 
 Una vez en Udo, la ruta Olle 1-1 recorre el perímetro de la isla, uniendo varios puntos imprescindibles:
 
-- **Playa Seobinbaeksa (Seobinbaeksa Beach)** — una llamativa playa de arena blanca y fragmentos de concha triturada, con aguas poco profundas de un turquesa pálido, a menudo comparada con una laguna tropical.
-- **Playa Hagosudong (Hagosudong Beach)** — conocida por su arena negra mezclada con fragmentos de coral blanco, un contraste más tranquilo frente a Seobinbaeksa.
-- **Parque del Faro de Udo (Udo Lighthouse Park, en el pico Udobong)** — una colina cubierta de hierba en el punto más alto de la isla, con vistas panorámicas de Seongsan Ilchulbong y del mar abierto; una subida corta pero empinada que recompensa con el mejor punto fotográfico de la ruta.
-- **Costa de Geommeolle (Geommeolle Coast)** — un dramático litoral de roca volcánica negra en el lado este de la isla, muy popular entre fotógrafos al amanecer.
+- **Playa Seobinbaeksa (Seobinbaeksa Beach)**: una llamativa playa de arena blanca y fragmentos de concha triturada, con aguas poco profundas de un turquesa pálido, a menudo comparada con una laguna tropical.
+- **Playa Hagosudong (Hagosudong Beach)**: conocida por su arena negra mezclada con fragmentos de coral blanco, un contraste más tranquilo frente a Seobinbaeksa.
+- **Parque del Faro de Udo (Udo Lighthouse Park, en el pico Udobong)**: una colina cubierta de hierba en el punto más alto de la isla, con vistas panorámicas de Seongsan Ilchulbong y del mar abierto; una subida corta pero empinada que recompensa con el mejor punto fotográfico de la ruta.
+- **Costa de Geommeolle (Geommeolle Coast)**: un dramático litoral de roca volcánica negra en el lado este de la isla, muy popular entre fotógrafos al amanecer.
 
 La mayoría de los visitantes no recorre los 11,5 km completos de una sola vez; es habitual alquilar una bicicleta o un patinete eléctrico cerca de la terminal de ferris, lo que permite completar la ruta en 2-3 horas, con paradas en cada cala. A pie, hay que calcular entre 4 y 5 horas para el circuito completo con descansos.
 

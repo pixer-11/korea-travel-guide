@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: cancun-interactive-aquarium-cancun
-srcHash: 'c58593878596'
+srcHash: 'c7e49808519d'
 title: 坎昆互动水族馆：坎昆旅行指南（4.3★）
 description: 坎昆互动水族馆位于坎昆酒店区库库尔坎大道（Boulevard Kukulcán）km 12.5处的La Isla购物村内，每天上午9:30至晚上8:00开放。评分4.3★（8,169条评价），游客口碑、开放时间与实用贴士都在这里。
 quickAnswer: 坎昆互动水族馆（Interactive Aquarium Cancún）位于坎昆酒店区库库尔坎大道（Boulevard Kukulcán）km 12.5处的La Isla购物村内，每天上午9:30至晚上8:00开放。只看展缸和表演，留出一到两个小时即可；如果预订了下水项目，则需要半天。想赶在亲子游客涌入之前看展，最好上午9:30一开门就到。

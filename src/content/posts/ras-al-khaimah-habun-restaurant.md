@@ -66,32 +66,15 @@ quickAnswer: >-
   the dining room is calm and the kitchen has time to walk you through the menu.
 faq:
   - q: How do I get to Habun Restaurant without a car?
-    a: >-
-      Use a taxi or ride-hailing app — Ras Al Khaimah has no metro and limited
-      bus coverage to residential areas like Khuzam. Ask your driver for Grove
-      Village, Khuzam specifically, and confirm the address on your maps app
-      before setting off.
+    a: Use a taxi or ride-hailing app. Ras Al Khaimah has no metro and limited bus coverage to residential areas like Khuzam. Ask your driver for Grove Village, Khuzam specifically, and confirm the address on your maps app before setting off.
   - q: Is Habun Restaurant touristy or more of a local spot?
-    a: >-
-      It's under-the-radar relative to RAK's main tourist areas — its strong
-      4.8/642 review record has built up without heavy tourist foot traffic,
-      since it sits inland in a residential district rather than near the
-      resorts or Corniche.
+    a: It's under-the-radar relative to RAK's main tourist areas — its strong 4.8/642 review record has built up without heavy tourist foot traffic, since it sits inland in a residential district rather than near the resorts or Corniche.
   - q: What's the best time to visit to avoid a wait?
-    a: >-
-      Aim for a weeknight (Sunday–Tuesday) in the early-to-mid evening. Thursday
-      and Friday nights are busiest since they mark the start of the Gulf
-      weekend.
+    a: Aim for a weeknight (Sunday–Tuesday) in the early-to-mid evening. Thursday and Friday nights are busiest since they mark the start of the Gulf weekend.
   - q: How long should I plan to stay?
-    a: >-
-      Treat it as a proper sit-down dinner rather than a quick bite — plan on an
-      hour to ninety minutes, especially if ordering a shared spread of starters
-      and mains.
+    a: Treat it as a proper sit-down dinner rather than a quick bite. Plan on an hour to ninety minutes, especially if ordering a shared spread of starters and mains.
   - q: What else can I combine with a meal here?
-    a: >-
-      Pair it with a day along the RAK Corniche, the beaches of Al Marjan
-      Island, or a Jebel Jais excursion, then finish the evening with dinner in
-      Khuzam since it's a short drive inland from most of those spots.
+    a: Pair it with a day along the RAK Corniche, the beaches of Al Marjan Island, or a Jebel Jais excursion, then finish the evening with dinner in Khuzam since it's a short drive inland from most of those spots.
 aiGenerated: true
 draft: true
 updatedDate: '2026-11-07'
@@ -105,11 +88,11 @@ Habun Restaurant has quietly earned one of the strongest review scores of any ea
 
 Ras Al Khaimah doesn't have a metro or extensive public bus network reaching every neighborhood, so the practical way to reach Habun Restaurant is by taxi, ride-hailing app, or rental car. Khuzam is an inland residential and mixed-use district, a reasonable drive from the RAK Corniche and from the main hotel clusters along Al Marjan Island and Mina Al Arab.
 
-If you're staying at a beach resort, budget 15–25 minutes depending on traffic and exact location within the emirate. Punch "Habun Restaurant, Grove Village, Khuzam" directly into your maps app rather than searching for the neighborhood alone — Grove Village is a specific development within Khuzam and street naming in this part of RAK can be inconsistent.
+If you're staying at a beach resort, budget 15–25 minutes depending on traffic and exact location within the emirate. Punch "Habun Restaurant, Grove Village, Khuzam" directly into your maps app rather than searching for the neighborhood alone. Grove Village is a specific development within Khuzam and street naming in this part of RAK can be inconsistent.
 
 ## What to expect on the menu
 
-Restaurants with this kind of sustained, high-volume rating in the UAE typically build their name on a tight, well-executed menu rather than an overstuffed one — expect the kitchen to have a handful of signature dishes it's genuinely known for, with grilled meats, regional specialties, and fresh mezze-style starters being the common backbone of restaurants in this category and region.
+Restaurants with this kind of sustained, high-volume rating in the UAE typically build their name on a tight, well-executed menu rather than an overstuffed one. Expect the kitchen to have a handful of signature dishes it's genuinely known for, with grilled meats, regional specialties, and fresh mezze-style starters being the common backbone of restaurants in this category and region.
 
 Given the name and setting, it's worth asking staff directly what the house specialty is and ordering that rather than working from assumption — a restaurant that has earned nearly 650 reviews at this rating is almost always doing a small number of things exceptionally well. Portions at popular local spots in the UAE tend to be generous and designed for sharing, so go in a small group if you can and order a spread of starters alongside the mains.
 

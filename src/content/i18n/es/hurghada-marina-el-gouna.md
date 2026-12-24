@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hurghada-marina-el-gouna
-srcHash: '068de68d675a'
+srcHash: 'bdcd7521ae18'
 title: 'Marina El Gouna: guía de viaje de Hurghada (4.7★)'
 description: En El Gouna, la ciudad turística de lagunas situada en la costa del mar Rojo al norte de Hurghada, el puerto deportivo es el lugar por excelencia para comer, pasear y embarcarse en excursiones en barco. Con 4.7★ (1,544 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
 quickAnswer: 'En El Gouna, la ciudad turística de lagunas situada en la costa del mar Rojo al norte de Hurghada, el puerto deportivo es el lugar por excelencia para comer, pasear y embarcarse en excursiones en barco. Calcule una velada de dos a tres horas. Lo ideal es llegar antes de la puesta de sol: así podrá recorrer el muelle con luz natural y quedarse después a cenar junto a los barcos amarrados.'

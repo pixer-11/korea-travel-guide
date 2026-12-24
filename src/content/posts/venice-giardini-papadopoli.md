@@ -1,9 +1,6 @@
 ---
 title: 'Giardini Papadopoli: Venice Travel Guide (4.4★)'
-description: >-
-  Giardini Papadopoli is a public garden in Santa Croce, right by Piazzale Roma
-  and the bus terminal, open daily from 7am to 8:30pm. 4.4★ (3,534 reviews) —
-  what visitors say, hours, and tips.
+description: Giardini Papadopoli is a public garden in Santa Croce, right by Piazzale Roma and the bus terminal, open daily from 7am to 8:30pm. 4.4★ (3,534 reviews). What visitors say, hours, and tips.
 country: Italy
 region: Venice
 category: attraction

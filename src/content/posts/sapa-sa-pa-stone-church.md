@@ -1,9 +1,6 @@
 ---
 title: 'Sa Pa Stone Church: Sapa Travel Guide (4.4★)'
-description: >-
-  Sa Pa Stone Church stands on the main square of Sa Pa town, a grey stone Roman
-  Gothic church the French built in 1895, and it is free to see from the
-  outside. 4.4★ (9,104 reviews) — what visitors say, hours, and tips.
+description: Sa Pa Stone Church stands on the main square of Sa Pa town, a grey stone Roman Gothic church the French built in 1895, and it is free to see from the outside. 4.4★ (9,104 reviews). What visitors say, hours, and tips.
 country: Vietnam
 region: Sapa
 category: attraction

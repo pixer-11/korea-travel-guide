@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: christchurch-riccarton-house-and-bush
-srcHash: '50ab5914cf13'
+srcHash: '68d7f2c8fe8a'
 title: 基督城里卡顿庄园与丛林（Riccarton House and Bush）旅行指南（4.6★）
 description: 里卡顿庄园与丛林位于芬达尔顿（Fendalton）16 Kahu Road，距基督城市中心以西约3公里，是一处历史庄园，也保留着一片原生森林。评分4.6★（2,319条评价），本文汇总游客评价、开放时间和游览贴士。
 quickAnswer: 里卡顿庄园与丛林坐落在芬达尔顿（Fendalton）16 Kahu Road，在基督城市中心以西约3公里，既有历史庄园，也保留着一片原生森林。园区目前的开放时间为早上6点至晚上7点。木栈道环线穿行于白松林间，走一圈约需半小时。周末上午8点至下午2点人最多，如果不是专程来逛周六农夫市集，最好避开这个时段。

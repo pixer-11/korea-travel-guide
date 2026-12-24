@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: glasgow-kibble-palace
-srcHash: 'a47b9afcdbe4'
+srcHash: 'efd6904ad0d2'
 title: 'Kibble Palace: guía de viaje de Glasgow (4.8★)'
 description: 'El Kibble Palace es el invernadero victoriano con cúpula del Jardín Botánico de Glasgow, en el West End, a pocos minutos a pie de la estación de metro de Hillhead. Con 4.8★ (873 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En pleno West End, dentro del Jardín Botánico de Glasgow (Glasgow Botanic Gardens), se alza el Kibble Palace, un invernadero victoriano coronado por una cúpula y situado a pocos minutos a pie de la estación de metro de Hillhead. Abre todos los días de 10am a 5:45pm. Los días laborables, entre las 10am y las 11am, es cuando hay más tranquilidad. Conviene evitar los fines de semana entre las 11am y las 4pm, la franja de mayor afluencia.

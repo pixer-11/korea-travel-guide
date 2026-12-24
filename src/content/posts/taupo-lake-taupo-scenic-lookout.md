@@ -1,6 +1,6 @@
 ---
 title: "Lake Taupo Scenic Lookout: Travel Guide (4.5★)"
-description: "Lake Taupo Scenic Lookout is in Wharewaka, on the southern edge of Taupō, and it looks across New Zealand's largest lake toward the volcanoes of Tongariro National Park. 4.5★ (290 reviews) — what visitors say, hours, and tips."
+description: Lake Taupo Scenic Lookout is in Wharewaka, on the southern edge of Taupō, and it looks across New Zealand's largest lake toward the volcanoes of Tongariro National Park. 4.5★ (290 reviews). What visitors say, hours, and tips.
 country: "New Zealand"
 region: "Taupo"
 category: "attraction"

@@ -1,8 +1,6 @@
 ---
 title: 'Leipzig Panometer: Travel Guide (4.5★)'
-description: >-
-  Leipzig Panometer sits in a former brick gasometer at Richard-Lehmann-Straße
-  114 in Leipzig-Süd. 4.5★ (9,809 reviews) — what visitors say, hours, and tips.
+description: Leipzig Panometer sits in a former brick gasometer at Richard-Lehmann-Straße 114 in Leipzig-Süd. 4.5★ (9,809 reviews). What visitors say, hours, and tips.
 country: Germany
 region: Leipzig
 category: hidden-gem

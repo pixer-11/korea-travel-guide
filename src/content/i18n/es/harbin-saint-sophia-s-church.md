@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: harbin-saint-sophia-s-church
-srcHash: '41a51676bf2c'
+srcHash: '7e21ee8ef078'
 title: 'Iglesia de Santa Sofía: guía de viaje de Harbin (4.5★)'
 description: 'En el distrito de Daoli, en la calle Toulong, 88, se alza la iglesia de Santa Sofía, un templo ortodoxo ruso de estilo neobizantino cuyos orígenes se remontan a 1907 y que hoy acoge un museo de historia local en lugar de oficios religiosos. 4.5★ (677 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: 'En el distrito de Daoli de Harbin, en la calle Toulong, 88, se alza la iglesia de Santa Sofía, un templo ortodoxo ruso de estilo neobizantino cuyos orígenes se remontan a 1907. Ya no se celebran oficios en ella: hoy alberga un museo de historia local. Bastará con dedicarle una hora aproximadamente. Rodee primero desde la plaza su exterior de ladrillo y entre después a ver las fotografías antiguas de Harbin. La visita se combina fácilmente con un paseo por la cercana calle Central. Como los horarios de apertura cambian, conviene consultarlos antes de ir.'

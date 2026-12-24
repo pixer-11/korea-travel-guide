@@ -1,9 +1,9 @@
 ---
 lang: zh
 slug: bali-motel-mexicola-uluwatu
-srcHash: 'c6d7a1958c19'
+srcHash: '2345b30b5a4d'
 title: Motel Mexicola Uluwatu：巴厘岛美食新去处
-description: 介绍印尼巴厘岛新晋人气餐厅 Motel Mexicola Uluwatu：它是什么、位于何处，以及如何前往用餐。
+description: Motel Mexicola Uluwatu 是 2024 年新开在宾巾（Bingin）的巴哈风格墨西哥餐厅兼酒吧，隶属于在水明漾（Seminyak）打响名号的 Motel Mexicola 集团。
 quickAnswer: Motel Mexicola Uluwatu 是 2024 年新开在宾巾（Bingin）的巴哈风格墨西哥餐厅兼酒吧，隶属于在水明漾（Seminyak）打响名号的 Motel Mexicola 集团。这里主打海鲜塔可、酸橘汁腌鱼（ceviche）和玛格丽特鸡尾酒，夜晚气氛热闹，已经成为乌鲁瓦图（Uluwatu）地区话题度最高的餐厅之一。建议尽量提前预订，出发前也要再确认一下营业时间，毕竟这么受关注的新店，位子很快就会订满。
 faq:
   - q: Motel Mexicola Uluwatu 具体在哪里？

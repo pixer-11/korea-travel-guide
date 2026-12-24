@@ -1,11 +1,6 @@
 ---
 title: 'Nasrid Palaces: Granada Travel Guide (4.9★)'
-description: >-
-  The Nasrid Palaces (Palacios Nazaríes) are the heart of Granada's Alhambra —
-  the 14th-century royal residence of the Nasrid sultans, famous for the Court
-  of the Lions, the Court of the Myrtles, and ceiling after ceiling of carved
-  stucco and tiled walls. 4.9★ (34,150 reviews) — what visitors say, hours, and
-  tips.
+description: The Nasrid Palaces (Palacios Nazaríes) are the heart of Granada's Alhambra — the 14th-century royal residence of the Nasrid sultans, famous for the Court of the Lions, the Court of the Myrtles, and ceiling after ceiling of carved stucco and tiled walls. 4.9★ (34,150 reviews). What visitors say, hours, and tips.
 country: Spain
 region: Granada
 category: attraction
@@ -73,15 +68,7 @@ place:
 tags:
   - granada
   - historic site
-quickAnswer: >-
-  The Nasrid Palaces (Palacios Nazaríes) are the heart of Granada's Alhambra —
-  the 14th-century royal residence of the Nasrid sultans, famous for the Court
-  of the Lions, the Court of the Myrtles, and ceiling after ceiling of carved
-  stucco and tiled walls. You need a timed-entry ticket booked well in advance,
-  ideally weeks ahead, and you must arrive at the exact half-hour printed on it.
-  Go right at opening or in the early morning slots if you can — the palaces are
-  calmest in the 8:30am hour, before the 11am–6pm crush that fills the
-  courtyards on weekends.
+quickAnswer: The Nasrid Palaces (Palacios Nazaríes) are the heart of Granada's Alhambra — the 14th-century royal residence of the Nasrid sultans, famous for the Court of the Lions, the Court of the Myrtles, and ceiling after ceiling of carved stucco and tiled walls. You need a timed-entry ticket booked well in advance, ideally weeks ahead, and you must arrive at the exact half-hour printed on it. Go right at opening or in the early morning slots if you can. The palaces are calmest in the 8:30am hour, before the 11am–6pm crush that fills the courtyards on weekends.
 faq:
   - q: Do I need a separate ticket for the Nasrid Palaces?
     a: >-

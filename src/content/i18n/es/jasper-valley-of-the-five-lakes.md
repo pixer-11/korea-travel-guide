@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: jasper-valley-of-the-five-lakes
-srcHash: '5eea6995b13d'
+srcHash: 'a3371c478907'
 title: 'Valle de los Cinco Lagos (Valley of the Five Lakes): guía de viaje de Jasper (4.7★)'
 description: 'A poca distancia al sur del pueblo de Jasper, junto a la Icefields Parkway (Highway 93), el Valle de los Cinco Lagos ofrece una ruta circular corta y de suaves desniveles. Valoración de 4.7★ (114 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: A poca distancia al sur del pueblo de Jasper, junto a la Icefields Parkway (Highway 93), se encuentra el Valle de los Cinco Lagos (Valley of the Five Lakes), una ruta circular corta de suaves desniveles. Cada uno de sus cinco pequeños lagos luce un tono de verde o de azul ligeramente distinto. Conviene reservarle unas dos horas. Si busca tranquilidad en el sendero, vaya a primera o a última hora del día, y antes de salir consulte el estado de los senderos en la web de Parks Canada.

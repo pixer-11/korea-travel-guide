@@ -1,6 +1,6 @@
 ---
 title: 'Mokai: Mumbai Travel Guide'
-description: 'Mokai in Mumbai, India — a new/trending spot: what it is, where it is, and how to visit.'
+description: Mokai is a new café-meets-art-gallery in Pali Hill, Mumbai, built around a nine-foot origami wave sculpture and India's first floating matcha bar.
 country: India
 region: Mumbai
 category: trendy

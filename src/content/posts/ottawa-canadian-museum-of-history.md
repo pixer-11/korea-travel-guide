@@ -1,10 +1,6 @@
 ---
 title: 'Canadian Museum of History: Ottawa Travel Guide (4.7★)'
-description: >-
-  The Canadian Museum of History sits in Gatineau, Quebec, directly across the
-  Ottawa River from Parliament Hill, and most visitors reach it by walking over
-  the Alexandra Bridge from downtown Ottawa. 4.7★ (14,925 reviews) — what
-  visitors say, hours, and tips.
+description: The Canadian Museum of History sits in Gatineau, Quebec, directly across the Ottawa River from Parliament Hill, and most visitors reach it by walking over the Alexandra Bridge from downtown Ottawa. 4.7★ (14,925 reviews). What visitors say, hours, and tips.
 country: Canada
 region: Ottawa
 category: attraction

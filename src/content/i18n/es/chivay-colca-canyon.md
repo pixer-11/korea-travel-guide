@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: chivay-colca-canyon
-srcHash: '93ffa8338774'
+srcHash: 'eb78a671ae8d'
 title: 'Cañón del Colca: guía de viaje desde Chivay (4.7★)'
 description: 'La mejor puerta de entrada al cañón del Colca es Chivay, el pueblo mercado situado en su extremo superior, en la región peruana de Arequipa. 4.7★ (7,246 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: La mejor puerta de entrada al cañón del Colca es Chivay, el pueblo mercado situado en su extremo superior, en la región peruana de Arequipa. Conviene viajar en la estación seca (aproximadamente de mayo a octubre) y llegar al mirador de la Cruz del Cóndor a media mañana. A esa hora, los cóndores andinos ascienden desde el fondo de la garganta aprovechando el aire que se va calentando. Reserve al menos dos días, uno de ellos en Chivay para aclimatarse a la altura.

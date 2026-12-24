@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: wellington-wellington-cable-car
-srcHash: 'a7826e4d8fb9'
+srcHash: '1b0a074ed32d'
 title: 惠灵顿缆车旅行指南（4.6★）
 description: 惠灵顿缆车从惠灵顿市中心兰姆顿码头街（Lambton Quay）280号旁的缆车巷（Cable Car Lane）发车，约五分钟即可抵达山上的凯尔本（Kelburn）。评分4.6★（7,586条评价），游客口碑、运营时间与实用贴士一文看全。
 quickAnswer: 惠灵顿缆车的起点站位于惠灵顿市中心兰姆顿码头街（Lambton Quay）280号旁的缆车巷（Cable Car Lane），约五分钟便能爬升到凯尔本（Kelburn）。山顶有俯瞰港湾的观景台、缆车博物馆，惠灵顿植物园的入口也在这里。工作日上午8点至9点、晚上7点至收车前人最少；周末建议上午11点前或下午5点后乘坐，避开上午11点至下午5点的高峰。

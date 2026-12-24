@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: wanaka-puzzling-world
-srcHash: '3912f2d0d635'
+srcHash: 'f54b808c5488'
 title: 'Puzzling World: guía de viaje de Wanaka (4.5★)'
 description: A unos 2 km al este del centro de Wanaka, junto a la Wanaka-Luggate Highway, Puzzling World reúne rompecabezas e ilusiones ópticas. Con 4.5★ (6,135 reseñas), le contamos qué opinan los visitantes, cuál es el horario y algunos consejos prácticos.
 quickAnswer: A unos 2 km al este del centro de Wanaka, junto a la Wanaka-Luggate Highway, se encuentra Puzzling World, una atracción dedicada a los rompecabezas y las ilusiones ópticas. Cuenta con un laberinto exterior de dos niveles, una serie de salas de ilusiones ópticas y una cafetería con rompecabezas en todas las mesas. Actualmente abre todos los días de 9am–5pm. Conviene reservarle entre 2–3 horas, y es el plan más socorrido de Wanaka cuando el tiempo se estropea.

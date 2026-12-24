@@ -1,10 +1,6 @@
 ---
 title: 'Master of the Nets Garden: Suzhou Travel Guide (4.6★)'
-description: >-
-  Master of the Nets Garden is a small, 12th-century classical garden in
-  Suzhou's Gusu District, best visited in the late morning to avoid tour buses
-  that favor the bigger gardens across town. 4.6★ (168 reviews) — what visitors
-  say, hours, and tips.
+description: Master of the Nets Garden is a small, 12th-century classical garden in Suzhou's Gusu District, best visited in the late morning to avoid tour buses that favor the bigger gardens across town. 4.6★ (168 reviews). What visitors say, hours, and tips.
 country: China
 region: Suzhou
 category: attraction
@@ -40,28 +36,15 @@ quickAnswer: >-
   gardens, so it rewards a slow, quiet look.
 faq:
   - q: How much time should I spend at Master of the Nets Garden?
-    a: >-
-      Plan for 45–75 minutes during the day. If you attend the evening
-      performance, add another hour or so for that separately.
+    a: Plan for 45–75 minutes during the day. If you attend the evening performance, add another hour or so for that separately.
   - q: When is the quietest time to visit?
-    a: >-
-      Late morning on a weekday, after tour groups head to the larger gardens
-      like Humble Administrator's Garden, tends to be calmest.
+    a: Late morning on a weekday, after tour groups head to the larger gardens like Humble Administrator's Garden, tends to be calmest.
   - q: How do I get there from Suzhou Railway Station?
-    a: >-
-      It's about a 20-minute taxi or ride-hailing trip depending on traffic.
-      Save the address in Chinese characters to show your driver, since the
-      old-city lanes can confuse GPS.
+    a: It's about a 20-minute taxi or ride-hailing trip depending on traffic. Save the address in Chinese characters to show your driver, since the old-city lanes can confuse GPS.
   - q: Is the evening performance worth planning around?
-    a: >-
-      Yes — it's staged inside the actual pavilions and courtyards, typically
-      during warmer months, and is far less crowded than similar shows at bigger
-      Suzhou sites. Confirm current dates locally before you go.
+    a: Yes, it's staged inside the actual pavilions and courtyards, typically during warmer months, and is far less crowded than similar shows at bigger Suzhou sites. Confirm current dates locally before you go.
   - q: Can I combine it with other gardens in one day?
-    a: >-
-      Yes, it sits in the Gusu District within reach of Suzhou's other classical
-      gardens, making it easy to pair with a second garden visit on the same
-      day.
+    a: Yes, it sits in the Gusu District within reach of Suzhou's other classical gardens, making it easy to pair with a second garden visit on the same day.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-21'

@@ -56,36 +56,18 @@ place:
 tags:
   - da nang
   - street food
-quickAnswer: >-
-  Ăn Thôi is a large, buzzy Vietnamese restaurant on Bạch Đằng, Da Nang's
-  riverside promenade, best known for seafood and central Vietnamese specialties
-  like bánh xèo, mì Quảng, and grilled dishes at moderate prices. It's a strong
-  pick for a first big group meal in Da Nang — go early evening (5:30–7pm) to
-  beat the dinner rush and to catch the river and Dragon Bridge lit up nearby.
+quickAnswer: Ăn Thôi is a large, buzzy Vietnamese restaurant on Bạch Đằng, Da Nang's riverside promenade, best known for seafood and central Vietnamese specialties like bánh xèo, mì Quảng, and grilled dishes at moderate prices. It's a strong pick for a first big group meal in Da Nang. Go early evening (5:30–7pm) to beat the dinner rush and to catch the river and Dragon Bridge lit up nearby.
 faq:
   - q: How do I get to Ăn Thôi without a car?
-    a: >-
-      Walk along the Bạch Đằng riverside promenade in Hải Châu district — it's
-      about a 10–15 minute walk from either Dragon Bridge or Han River Bridge —
-      or take a Grab/taxi directly to 114 Bạch Đằng.
+    a: Walk along the Bạch Đằng riverside promenade in Hải Châu district (it's about a 10–15 minute walk from either Dragon Bridge or Han River Bridge), or take a Grab/taxi directly to 114 Bạch Đằng.
   - q: How much does a meal cost?
-    a: >-
-      It sits at a moderate price level (roughly $$), affordable for a full meal
-      with drinks, though exact prices — especially for seafood — should be
-      confirmed on-site since they can fluctuate.
+    a: It sits at a moderate price level (roughly $$), affordable for a full meal with drinks, though exact prices (especially for seafood) should be confirmed on-site since they can fluctuate.
   - q: What's the best time to visit?
-    a: >-
-      Early evening, around 5:30–6:30pm, lets you avoid peak dinner crowds and
-      still enjoy the riverside lit up after dark, including the Dragon Bridge's
-      weekend fire show around 9pm.
+    a: Early evening, around 5:30–6:30pm, lets you avoid peak dinner crowds and still enjoy the riverside lit up after dark, including the Dragon Bridge's weekend fire show around 9pm.
   - q: How long should I plan to stay?
-    a: >-
-      Budget 1–1.5 hours for a sit-down meal, then add time for a post-dinner
-      walk along the Han River promenade toward Dragon Bridge.
+    a: Budget 1–1.5 hours for a sit-down meal, then add time for a post-dinner walk along the Han River promenade toward Dragon Bridge.
   - q: What should I order?
-    a: >-
-      Try mì Quảng and bánh xèo for local specialties, plus whatever fresh
-      seafood is available that day — ask staff about the daily catch.
+    a: Try mì Quảng and bánh xèo for local specialties, plus whatever fresh seafood is available that day. Ask staff about the daily catch.
 aiGenerated: true
 updatedDate: '2026-12-02'
 ---

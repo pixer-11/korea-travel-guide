@@ -1,10 +1,6 @@
 ---
 title: 'Giusti Garden: Verona Travel Guide (4.5★)'
-description: >-
-  Giusti Garden, in Verona's Veronetta district across the Adige from the
-  historic centre, is a 16th-century terraced garden famous for its clipped
-  cypress avenue and the stone-faced grotto grinning out of the hillside. 4.5★
-  (6,305 reviews) — what visitors say, hours, and tips.
+description: Giusti Garden, in Verona's Veronetta district across the Adige from the historic centre, is a 16th-century terraced garden famous for its clipped cypress avenue and the stone-faced grotto grinning out of the hillside. 4.5★ (6,305 reviews). What visitors say, hours, and tips.
 country: Italy
 region: Verona
 category: attraction

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: barra-maritime-museum
-srcHash: '8fc643106ab8'
+srcHash: '47136a84367c'
 title: 'Museo Marítimo: guía de viaje de Barra (4.3★)'
 description: 'En el paseo marítimo de Barra, frente al templo de A-Ma, se encuentra el Museo Marítimo (1 Largo do Pagode da Barra). Valoración de 4.3★ (249 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: El Museo Marítimo se encuentra en el 1 Largo do Pagode da Barra, junto al agua en Barra y frente al templo de A-Ma. Abre todos los días de 10am a 6pm, salvo los martes, cuando permanece cerrado. Calcule entre 1 y 1,5 horas para la visita y aproveche para conocer también el templo de A-Ma, situado al otro lado de la plaza.

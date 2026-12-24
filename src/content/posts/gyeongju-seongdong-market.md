@@ -1,9 +1,6 @@
 ---
 title: 'Seongdong Market: Gyeongju Travel Guide (4.1★)'
-description: >-
-  Seongdong Market is Gyeongju's old-town covered market near the train area — a
-  working, unglamorous food-and-produce market rather than a tourist attraction,
-  open daily 5am–7pm. 4.1★ (2,423 reviews) — what visitors say, hours, and tips.
+description: Seongdong Market is Gyeongju's old-town covered market near the train area — a working, unglamorous food-and-produce market rather than a tourist attraction, open daily 5am–7pm. 4.1★ (2,423 reviews). What visitors say, hours, and tips.
 country: South Korea
 region: Gyeongju
 category: hidden-gem
@@ -78,28 +75,15 @@ quickAnswer: >-
   guesthouse.
 faq:
   - q: What are Seongdong Market's opening hours?
-    a: >-
-      It's open daily, 5:00 AM to 7:00 PM, every day of the week — no closing
-      days listed.
+    a: It's open daily, 5:00 AM to 7:00 PM, every day of the week — no closing days listed.
   - q: When is the quietest time to visit?
-    a: >-
-      Foot-traffic data shows it is calmest between 7am and 9am and between 6pm
-      and 7pm on both weekdays and weekends. For the easiest browsing, aim for a
-      weekday morning between 7am and 9am.
+    a: Foot-traffic data shows it is calmest between 7am and 9am and between 6pm and 7pm on both weekdays and weekends. For the easiest browsing, aim for a weekday morning between 7am and 9am.
   - q: When should I avoid going?
-    a: >-
-      Weekend afternoons between 10am and 6pm are the busiest stretch, when
-      local shoppers and visitors overlap — try to steer clear if you want room
-      to move.
+    a: Weekend afternoons between 10am and 6pm are the busiest stretch, when local shoppers and visitors overlap. Try to steer clear if you want room to move.
   - q: How do I get to Seongdong Market without a car?
-    a: >-
-      It's a 15–20 minute walk from central spots like Tumuli Park or
-      Cheomseongdae, or about a 5-minute taxi ride. Gyeongju has no subway, so
-      buses and taxis are the main options.
+    a: It's a 15–20 minute walk from central spots like Tumuli Park or Cheomseongdae, or about a 5-minute taxi ride. Gyeongju has no subway, so buses and taxis are the main options.
   - q: How much time should I budget?
-    a: >-
-      About an hour is enough to wander the aisles, eat something from a food
-      stall, and pick up snacks or produce to take with you.
+    a: About an hour is enough to wander the aisles, eat something from a food stall, and pick up snacks or produce to take with you.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-05'

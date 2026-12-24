@@ -67,30 +67,15 @@ quickAnswer: >-
   itinerary rather than as a standalone trip.
 faq:
   - q: How do I get to Shiroi Koibito Park without a car?
-    a: >-
-      Ride the Tozai subway line to Miyanosawa Station (its western terminus),
-      then walk about 15–20 minutes or take a short local bus to the park
-      entrance.
+    a: Ride the Tozai subway line to Miyanosawa Station (its western terminus), then walk about 15–20 minutes or take a short local bus to the park entrance.
   - q: How much time should I budget for a visit?
-    a: >-
-      Plan on 1.5 to 2 hours for the museum, factory-viewing corridor, and gift
-      shop; families doing the cookie workshop and garden train often spend
-      closer to 3 hours.
+    a: Plan on 1.5 to 2 hours for the museum, factory-viewing corridor, and gift shop; families doing the cookie workshop and garden train often spend closer to 3 hours.
   - q: Is there an admission fee?
-    a: >-
-      Yes, the museum and factory tour require paid admission (the garden and
-      shop areas are generally free to enter), but check Ishiya's official
-      website for current prices before you go, as they change periodically.
+    a: Yes, the museum and factory tour require paid admission (the garden and shop areas are generally free to enter), but check Ishiya's official website for current prices before you go, as they change periodically.
   - q: What's the best time of year to visit?
-    a: >-
-      Winter gives the mock-Tudor buildings a snowy, festive look that suits
-      Sapporo's character, while June–July is best for the rose garden in full
-      bloom.
+    a: Winter gives the mock-Tudor buildings a snowy, festive look that suits Sapporo's character, while June–July is best for the rose garden in full bloom.
   - q: Can I buy Shiroi Koibito cookies cheaper here than at the airport?
-    a: >-
-      Often yes — the on-site shop sells factory-fresh tins and park-exclusive
-      flavors, sometimes at a modest discount versus airport or department store
-      pricing.
+    a: Often yes. The on-site shop sells factory-fresh tins and park-exclusive flavors, sometimes at a modest discount versus airport or department store pricing.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-17'

@@ -1,6 +1,6 @@
 ---
 title: "Plaza de Armas de Nasca: Nazca Travel Guide (4.3★)"
-description: "Plaza de Armas de Nasca is the main square of Nazca town, in the La Cultura area. 4.3★ (4,762 reviews) — what visitors say, hours, and tips."
+description: Plaza de Armas de Nasca is the main square of Nazca town, in the La Cultura area. 4.3★ (4,762 reviews). What visitors say, hours, and tips.
 country: "Peru"
 region: "Nazca"
 category: "attraction"

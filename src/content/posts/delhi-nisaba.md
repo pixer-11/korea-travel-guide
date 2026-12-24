@@ -1,6 +1,6 @@
 ---
 title: 'NISABA: Where to Eat in Delhi'
-description: 'NISABA in Delhi, India — a new/trending spot: what it is, where it is, and how to visit.'
+description: NISABA is chef Manish Mehrotra's first solo restaurant since leaving Indian Accent, opened January 17, 2026, inside the Sunder Nursery / Humayun's Tomb complex in Delhi.
 country: India
 region: Delhi
 category: restaurant
@@ -17,9 +17,9 @@ faq:
   - q: Do I need a reservation?
     a: Given the chef's profile and the restaurant's recent, high-profile opening, booking ahead is strongly recommended rather than walking in.
   - q: What kind of food does NISABA serve?
-    a: Grain-focused, elevated versions of everyday Indian dishes — inspired by home cooking, street food, and dhaba staples — from chef Manish Mehrotra, previously of Indian Accent.
+    a: Grain-focused, elevated versions of everyday Indian dishes (inspired by home cooking, street food, and dhaba staples) from chef Manish Mehrotra, previously of Indian Accent.
   - q: Can I combine a visit with sightseeing?
-    a: Yes — Humayun's Tomb and the Nizamuddin Dargah are both within walking distance, making it easy to pair a meal with a few hours of monument visits.
+    a: Yes, Humayun's Tomb and the Nizamuddin Dargah are both within walking distance, making it easy to pair a meal with a few hours of monument visits.
 aiGenerated: true
 heroImage:
   url: https://fastly.4sqi.net/img/general/original/4545393_jUSEayQ0EXR3H9FbdIQsPoZyfvNzR628MUkr5k-ge1g.jpg

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: toronto-toronto-skyline-viewpoint
-srcHash: '94f53f3b4737'
+srcHash: '47433ab4a70c'
 title: 'Mirador del horizonte de Toronto (Toronto Skyline Viewpoint): guía de viaje (4.8★)'
 description: 'En un embarcadero de las islas de Toronto, al otro lado de la bahía interior y frente al centro, este mirador ofrece el horizonte completo de la ciudad con la Torre CN en el medio. 4.8★ (1,500 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: El Mirador del horizonte de Toronto (Toronto Skyline Viewpoint) se encuentra en un embarcadero de las islas de Toronto (Toronto Islands), al otro lado de la bahía interior y frente al centro. Desde allí se contempla el horizonte completo de la ciudad, con la Torre CN (CN Tower) en el centro. Para llegar hay que tomar uno de los ferris municipales en la terminal Jack Layton Ferry Terminal, situada al final de Bay Street; la estación Union Station, de la Línea 1, queda a pocos minutos a pie. Lo ideal es ir a última hora de la tarde y quedarse hasta el anochecer. Antes de salir, consulte el horario de ferris de la temporada.

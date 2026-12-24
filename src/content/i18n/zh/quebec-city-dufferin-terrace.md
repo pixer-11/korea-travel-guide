@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: quebec-city-dufferin-terrace
-srcHash: 'c49db17e51a3'
+srcHash: 'a5dc7a79e7a4'
 title: 魁北克城杜弗林平台旅行指南（4.8★）
 description: 杜弗林平台是魁北克城老城区沿悬崖边延伸的一条长长的木栈道，从芳堤娜城堡前经过，可俯瞰圣劳伦斯河。评分4.8★（2,565条评价），这里汇总了游客评价、开放时间和游览建议。
 quickAnswer: 杜弗林平台（Dufferin Terrace）位于魁北克城老城区，是一条沿悬崖边铺设的长木栈道，从芳堤娜城堡（Château Frontenac）前经过，圣劳伦斯河的景色尽收眼底。目前平台标注为24小时开放，散步无需门票。建议预留30–60分钟。周末中午12点到晚上10点通常人最多，想避开人潮就别挑这个时段。

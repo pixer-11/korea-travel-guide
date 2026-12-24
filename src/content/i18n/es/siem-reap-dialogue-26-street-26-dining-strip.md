@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: siem-reap-dialogue-26-street-26-dining-strip
-srcHash: '6a5445a382ce'
+srcHash: 'fa166fcd4c84'
 title: 'Dialogue 26: Guía de viaje de Siem Reap'
-description: 'Dialogue 26, en la calle Street 26 de Siem Reap (Camboya), es una dirección en auge: qué es, dónde está y cómo planear la visita.'
+description: Dialogue 26 se encuentra en Street 26, en Wat Bo Village (Siem Reap), la misma calle que Time Out señaló recientemente como uno de los barrios más de moda de Asia.
 quickAnswer: Dialogue 26 se encuentra en Street 26, en Wat Bo Village (Siem Reap), la misma calle que Time Out señaló recientemente como uno de los barrios más de moda de Asia. De día funciona como café y sala de brunch; al caer la noche, esa misma dirección se transforma en un bar de cócteles con aire de speakeasy. Antes de ir, conviene confirmar el horario vigente y si hace falta reservar, ya que un local tan reciente puede cambiar de esquema rápidamente.
 faq:
   - q: ¿Dónde está exactamente Dialogue 26 en Siem Reap?

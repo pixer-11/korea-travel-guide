@@ -1,6 +1,6 @@
 ---
 title: 'Socio: Hong Kong Travel Guide'
-description: 'Socio in Hong Kong, Hong Kong — a new/trending spot: what it is, where it is, and how to visit.'
+description: 'Socio is a small cocktail bar in Soho, Hong Kong, built around a single idea: nothing behind the bar gets wasted.'
 country: Hong Kong
 region: Hong Kong
 category: hidden-gem

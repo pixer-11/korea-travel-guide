@@ -1,9 +1,6 @@
 ---
 title: 'Balla Lompoa Museum: Makassar Travel Guide (4.5★)'
-description: >-
-  Balla Lompoa Museum sits in Sungguminasa, about 30–40 minutes south of central
-  Makassar in Gowa regency, and it's open daily from 8am to 4pm. 4.5★ (2,324
-  reviews) — what visitors say, hours, and tips.
+description: Balla Lompoa Museum sits in Sungguminasa, about 30–40 minutes south of central Makassar in Gowa regency, and it's open daily from 8am to 4pm. 4.5★ (2,324 reviews). What visitors say, hours, and tips.
 country: Indonesia
 region: Makassar
 category: attraction

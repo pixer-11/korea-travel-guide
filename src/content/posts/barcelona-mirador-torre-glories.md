@@ -1,9 +1,6 @@
 ---
 title: 'Mirador Torre Glòries: Barcelona Travel Guide (4.6★)'
-description: >-
-  Mirador Torre Glòries is Barcelona's newest observation deck, 125 meters up
-  inside Jean Nouvel's shimmering bullet-shaped tower on Avinguda Diagonal. 4.6★
-  (5,461 reviews) — what visitors say, hours, and tips.
+description: Mirador Torre Glòries is Barcelona's newest observation deck, 125 meters up inside Jean Nouvel's shimmering bullet-shaped tower on Avinguda Diagonal. 4.6★ (5,461 reviews). What visitors say, hours, and tips.
 country: Spain
 region: Barcelona
 category: attraction
@@ -53,26 +50,15 @@ quickAnswer: >-
   skip the ground-floor queue.
 faq:
   - q: What are the opening hours for Mirador Torre Glòries?
-    a: >-
-      It's open every day of the week, 10am to 10pm, with no listed reduced
-      hours on any particular day.
+    a: It's open every day of the week, 10am to 10pm, with no listed reduced hours on any particular day.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekdays between 8pm and 10pm see the lightest foot traffic. Weekends stay
-      busy throughout the full 10am–10pm window, so there's no quiet weekend
-      slot.
+    a: Weekdays between 8pm and 10pm see the lightest foot traffic. Weekends stay busy throughout the full 10am–10pm window, so there's no quiet weekend slot.
   - q: How do I get there by public transport?
-    a: >-
-      Take Metro Line 1 to Glòries station, about a two-minute walk away, or
-      trams T4/T5 which stop directly at Glòries.
+    a: Take Metro Line 1 to Glòries station, about a two-minute walk away, or trams T4/T5 which stop directly at Glòries.
   - q: How long should I plan to spend there?
-    a: >-
-      Most visitors spend 45 minutes to an hour, longer if you time it for
-      sunset or the evening lights.
+    a: Most visitors spend 45 minutes to an hour, longer if you time it for sunset or the evening lights.
   - q: Should I book tickets in advance?
-    a: >-
-      Yes — booking a timed-entry slot online is the standard approach and
-      avoids waiting in the ground-floor line.
+    a: Yes, booking a timed-entry slot online is the standard approach and avoids waiting in the ground-floor line.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-27'

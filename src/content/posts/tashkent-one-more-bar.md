@@ -1,6 +1,6 @@
 ---
 title: 'One More Bar: Tashkent Travel Guide'
-description: 'One More Bar in Tashkent, Uzbekistan — a new/trending spot: what it is, where it is, and how to visit.'
+description: One More Bar is a late-night cocktail and dance venue in Tashkent that only really switches on after 9pm, when the DJs start and the bartenders begin their flair routines.
 country: Uzbekistan
 region: Tashkent
 category: trendy

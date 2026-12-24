@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: aswan-dock-sabena
-srcHash: '6ece0d4fd25d'
+srcHash: '781bc27a861b'
 title: 'Dock Sabena: guía de viaje de Asuán (4.4★)'
 description: 'En Abu al-Rish Qibli, en la orilla oriental del Nilo y algo al sur del centro de Asuán, se encuentra Dock Sabena, un pequeño embarcadero que figura en Google como abierto las 24 horas. Tiene 4.4★ (159 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En Abu al-Rish Qibli, en la orilla oriental del Nilo y algo al sur del centro de Asuán, se encuentra Dock Sabena, un pequeño embarcadero que figura en Google como abierto las 24 horas. Tanto entre semana como el fin de semana, la franja más tranquila va de 7am a 10am. Conviene evitar las noches del fin de semana entre las 9pm y las 11pm, que suelen ser las horas de mayor afluencia.

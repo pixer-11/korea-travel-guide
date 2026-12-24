@@ -1,6 +1,6 @@
 ---
 title: 'Cascades Female Factory Historic Site: Hobart Travel Guide'
-description: The Cascades Female Factory Historic Site in South Hobart is a World Heritage–listed former convict women's workhouse at 16 Degraves St, open daily 9:30am to 4:30pm. 4.4★ (1,666 reviews) — what visitors say, hours, and tips.
+description: The Cascades Female Factory Historic Site in South Hobart is a World Heritage–listed former convict women's workhouse at 16 Degraves St, open daily 9:30am to 4:30pm. 4.4★ (1,666 reviews). What visitors say, hours, and tips.
 country: Australia
 region: Hobart
 category: hidden-gem

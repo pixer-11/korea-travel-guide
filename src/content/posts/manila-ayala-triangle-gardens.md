@@ -1,10 +1,6 @@
 ---
 title: 'Ayala Triangle Gardens: Manila Travel Guide (4.6★)'
-description: >-
-  Ayala Triangle Gardens is a triangle-shaped green pocket in the heart of
-  Makati's business district, open daily 6am–10pm, best visited early morning
-  for jogging paths free of crowds or evening for the tree-lit walkways. 4.6★
-  (12,176 reviews) — what visitors say, hours, and tips.
+description: Ayala Triangle Gardens is a triangle-shaped green pocket in the heart of Makati's business district, open daily 6am–10pm, best visited early morning for jogging paths free of crowds or evening for the tree-lit walkways. 4.6★ (12,176 reviews). What visitors say, hours, and tips.
 country: Philippines
 region: Manila
 category: attraction

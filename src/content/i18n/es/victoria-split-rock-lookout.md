@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: victoria-split-rock-lookout
-srcHash: '65b0492fc100'
+srcHash: 'c95462803660'
 title: 'Split Rock Lookout: guía de viaje desde Victoria (4.7★)'
 description: 'Al norte de Victoria, en el valle de Cowichan, se alza el mirador rocoso de Split Rock Lookout. Valoración de 4.7★ (565 reseñas): opiniones de los visitantes, horario y consejos.'
 quickAnswer: Split Rock Lookout es un mirador rocoso situado en el valle de Cowichan, al norte de Victoria. Se llega en coche por la Transcanadiense (Highway 1), cruzando el Malahat. Según Google, permanece abierto las 24 horas, así que conviene organizar la visita en función de la luz del día y del tiempo. Antes de salir, revise la ruta y el estado de la carretera.

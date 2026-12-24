@@ -1,9 +1,6 @@
 ---
 title: 'Titanic: Belfast Travel Guide (4.5★)'
-description: >-
-  Titanic Belfast is a self-guided museum in Belfast's Titanic Quarter, built on
-  the Harland & Wolff slipways where the ship was constructed. 4.5★ (43,316
-  reviews) — what visitors say, hours, and tips.
+description: Titanic Belfast is a self-guided museum in Belfast's Titanic Quarter, built on the Harland & Wolff slipways where the ship was constructed. 4.5★ (43,316 reviews). What visitors say, hours, and tips.
 country: United Kingdom
 region: Belfast
 category: attraction

@@ -1,6 +1,6 @@
 ---
 title: 'York City Walls: Travel Guide (4.7★)'
-description: York City Walls ring the centre of York, and they are open to walk every day from 8am to 8pm with no ticket needed. 4.7★ (2,715 reviews) — what visitors say, hours, and tips.
+description: York City Walls ring the centre of York, and they are open to walk every day from 8am to 8pm with no ticket needed. 4.7★ (2,715 reviews). What visitors say, hours, and tips.
 country: United Kingdom
 region: York
 category: attraction

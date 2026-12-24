@@ -1,9 +1,6 @@
 ---
 title: 'Mandarin''s House: Barra Travel Guide (4.4★)'
-description: >-
-  Mandarin's House sits on Travessa de António da Silva in Barra, Macau, a short
-  walk from Lilau Square. 4.4★ (1,106 reviews) — what visitors say, hours, and
-  tips.
+description: Mandarin's House sits on Travessa de António da Silva in Barra, Macau, a short walk from Lilau Square. 4.4★ (1,106 reviews). What visitors say, hours, and tips.
 country: Macau
 region: Barra
 category: attraction

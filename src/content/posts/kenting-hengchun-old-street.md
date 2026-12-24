@@ -1,6 +1,6 @@
 ---
 title: "Hengchun Old Street: Kenting Travel Guide (4.2★)"
-description: "Hengchun Old Street is the food-stall strip along Zhongshan Road inside the walled old town of Hengchun, about 20 minutes' drive north of Kenting Main Street. 4.2★ (4,666 reviews) — what visitors say, hours, and tips."
+description: Hengchun Old Street is the food-stall strip along Zhongshan Road inside the walled old town of Hengchun, about 20 minutes' drive north of Kenting Main Street. 4.2★ (4,666 reviews). What visitors say, hours, and tips.
 country: "Taiwan"
 region: "Kenting"
 category: "hidden-gem"

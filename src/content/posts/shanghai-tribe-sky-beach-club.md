@@ -1,6 +1,6 @@
 ---
 title: 'Tribe Sky Beach Club: Shanghai Travel Guide'
-description: 'Tribe Sky Beach Club in Shanghai, China — a new/trending spot: what it is, where it is, and how to visit.'
+description: Tribe Sky Beach Club is a rooftop beach club perched atop a Shanghai shopping mall, the Bangkok brand's first venture outside Thailand, opening in late 2026.
 country: China
 region: Shanghai
 category: trendy

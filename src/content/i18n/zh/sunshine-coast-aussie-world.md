@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: sunshine-coast-aussie-world
-srcHash: '199d944cab62'
+srcHash: '7dd76bf2b05c'
 title: 澳洲世界（Aussie World）：阳光海岸旅行指南（4.3★）
 description: 澳洲世界是一座老牌亲子主题乐园，位于阳光海岸帕姆维尤（Palmview）的1 Downunder Dr，紧邻布鲁斯高速公路。评分4.3★（3,938条评价）。本文整理了游客评价、开放时间和游玩建议。
 quickAnswer: 澳洲世界（Aussie World）位于阳光海岸帕姆维尤（Palmview）的1 Downunder Dr，下了布鲁斯高速公路就到，是一座开了多年的亲子主题乐园。园内既有游乐设施，也有商店和简餐。比起追求刺激的游客，这里更适合带着年幼孩子的家庭。游玩时间可以按半天到一天来安排。本文没有列出开放时间，出发前请先上官网查好开放日期和门票价格。

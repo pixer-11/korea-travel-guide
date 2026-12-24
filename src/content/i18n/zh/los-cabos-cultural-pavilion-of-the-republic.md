@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: los-cabos-cultural-pavilion-of-the-republic
-srcHash: '1a1d8388de11'
+srcHash: '4fc69b91c601'
 title: 共和国文化馆：洛斯卡沃斯旅行指南
 description: 共和国文化馆（Pabellón Cultural de la República）是一座公共文化中心，位于卡波圣卢卡斯中心区的Blvd. Paseo de la Marina大道上。馆内有可容纳大量观众的演出礼堂，也有展览空间。评分4.3★（1,144条评价）。本文汇总游客评价、开放时间和实用建议。
 quickAnswer: 共和国文化馆（Pabellón Cultural de la República）是卡波圣卢卡斯中心区的一座公共文化中心，坐落在Blvd. Paseo de la Marina大道上。馆内设有大型演出礼堂和展览空间，每天上午8:00至晚上11:00开放。建议和游艇码头散步安排在同一天。这里每周的活动都不一样，出发前最好先查一下演出信息。

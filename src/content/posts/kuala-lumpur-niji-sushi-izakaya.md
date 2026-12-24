@@ -1,6 +1,6 @@
 ---
 title: 'NIJI Sushi Izakaya: Where to Eat in Kuala Lumpur'
-description: 'NIJI Sushi Izakaya in Kuala Lumpur, Malaysia — a new/trending spot: what it is, where it is, and how to visit.'
+description: NIJI Sushi Izakaya is a standalone restaurant on Changkat Bukit Bintang in Kuala Lumpur, billed as Malaysia's first modern sushi izakaya, and it's the one to book if you want air-freighted Japanese fish reworked through a French-trained kitchen.
 country: Malaysia
 region: Kuala Lumpur
 category: restaurant
@@ -13,9 +13,9 @@ faq:
   - q: Where exactly is NIJI Sushi Izakaya located?
     a: It's a standalone building on Changkat Bukit Bintang in Kuala Lumpur, within walking distance of Bukit Bintang monorail station and Pavilion KL.
   - q: Do I need a reservation?
-    a: Yes — as a newly opened, trending restaurant with tiered seating and a terrace, tables fill quickly, especially on weekend nights. Book ahead and confirm current hours directly with the restaurant.
+    a: Yes, as a newly opened, trending restaurant with tiered seating and a terrace, tables fill quickly, especially on weekend nights. Book ahead and confirm current hours directly with the restaurant.
   - q: What kind of food does NIJI serve?
-    a: Modern sushi and izakaya dishes built around air-freighted Japanese fish, with a fusion touch from a chef trained under Joël Robuchon — expect both raw sushi/sashimi and cooked, French-influenced plates.
+    a: Modern sushi and izakaya dishes built around air-freighted Japanese fish, with a fusion touch from a chef trained under Joël Robuchon. Expect both raw sushi/sashimi and cooked, French-influenced plates.
   - q: Is there a set menu or fixed prices?
     a: No fixed menu details are published here since the offering shifts with what's flown in; ask staff about the day's fish and expect premium, mid-to-high pricing typical of an air-freight sushi concept.
   - q: What's a good way to spend the rest of the evening nearby?

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: te-anau-fiordland-national-park
-srcHash: '0a1ec06ecd3d'
+srcHash: '3edb351da954'
 title: 'Parque Nacional de Fiordland: guía de viaje desde Te Anau (4.8★)'
 description: 'La mejor base para recorrer el Parque Nacional de Fiordland es Te Anau, un pueblo a orillas del lago situado en el límite oriental del parque y punto de partida hacia Milford Sound, Doubtful Sound y los senderos Kepler y Milford. 4.8★ (282 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: 'La mejor base para recorrer el Parque Nacional de Fiordland es Te Anau, un pueblo a orillas del lago situado en el límite oriental del parque y punto de partida hacia Milford Sound, Doubtful Sound y los senderos Kepler y Milford. Los fines de semana, los momentos de mayor tranquilidad son de 8am–9am, de 3pm–4pm y de 6pm–9pm; procure no llegar a los puntos más concurridos entre 7am–8am, 10am–11am o 12pm–1pm. Conviene dedicarle al menos dos días completos: uno a la carretera de Milford y otro a un lago, una cueva o una caminata.'

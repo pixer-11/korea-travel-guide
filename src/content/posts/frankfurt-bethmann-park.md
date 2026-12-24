@@ -1,6 +1,6 @@
 ---
 title: "Bethmann Park: Frankfurt Travel Guide (4.6★)"
-description: "Bethmann Park sits at Friedberger Landstraße 8 in Frankfurt, where the Innenstadt meets the Nordend and Bornheim. 4.6★ (5,228 reviews) — what visitors say, hours, and tips."
+description: Bethmann Park sits at Friedberger Landstraße 8 in Frankfurt, where the Innenstadt meets the Nordend and Bornheim. 4.6★ (5,228 reviews). What visitors say, hours, and tips.
 country: "Germany"
 region: "Frankfurt"
 category: "attraction"

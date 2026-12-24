@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: palermo-palermo-cathedral
-srcHash: '70f0f89020ed'
+srcHash: '24086a19c4fe'
 title: 'Catedral de Palermo: Guía de viaje (4.7★)'
-description: La Catedral de Palermo, en Via Vittorio Emanuele, en pleno centro histórico, abre a diario de 7:00 a 19:00. 4.7★ (52,601 reseñas) — qué dicen los visitantes, horarios y consejos.
+description: La Catedral de Palermo, en Via Vittorio Emanuele, en pleno centro histórico, abre a diario de 7:00 a 19:00. 4.7★ (52,601 reseñas). Qué dicen los visitantes, horarios y consejos.
 quickAnswer: La Catedral de Palermo, en Via Vittorio Emanuele, en pleno centro histórico, abre a diario de 7:00 a 19:00. Conviene ir justo a la apertura —entre semana de 7 a 9h o los fines de semana de 7 a 10h son los horarios más tranquilos—, ya que las multitudes aumentan rápido entre las 11:00 y las 17:00, especialmente los fines de semana. La nave es de entrada gratuita; las tumbas reales, el tesoro, la cripta y las terrazas de la azotea tienen cada una una pequeña tarifa aparte.
 faq:
   - q: ¿Cuál es el horario de apertura?
@@ -34,10 +34,10 @@ Si vienes en autobús, varias líneas municipales de AMAT paran a un par de cuad
 
 La nave en sí es gratuita y está abierta a todos los visitantes durante el horario de apertura. Una vez dentro, conviene reservar algo más de tiempo y presupuesto para las pequeñas tarifas aparte de las secciones que hacen especial a esta catedral.
 
-- **Tumbas reales** — sarcófagos de Roger II, Federico II y otros gobernantes normandos y Hohenstaufen
-- **Tesoro** — la corona del siglo XIII de Constanza de Aragón, incrustada de joyas, y otras insignias reales
-- **Cripta** — piedra más antigua bajo la iglesia principal, incluidas tumbas de arzobispos
-- **Terrazas de la azotea** — se sube por escaleras estrechas para ver las cúpulas de cerca y disfrutar de una vista amplia sobre los tejados de Palermo hasta el mar
+- **Tumbas reales**: sarcófagos de Roger II, Federico II y otros gobernantes normandos y Hohenstaufen
+- **Tesoro**: la corona del siglo XIII de Constanza de Aragón, incrustada de joyas, y otras insignias reales
+- **Cripta**: piedra más antigua bajo la iglesia principal, incluidas tumbas de arzobispos
+- **Terrazas de la azotea**: se sube por escaleras estrechas para ver las cúpulas de cerca y disfrutar de una vista amplia sobre los tejados de Palermo hasta el mar
 
 Cada sección suele tener su propio boleto de precio modesto, a veces vendido como pase combinado en la entrada. Confirma los precios actuales en el lugar, ya que pueden variar.
 

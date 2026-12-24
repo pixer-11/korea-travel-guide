@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: lima-archbishop-s-palace-of-lima
-srcHash: '5b2671e9836d'
+srcHash: '706efdc73c76'
 title: 利马大主教宫旅行指南（4.6★）
 description: 利马大主教宫位于利马历史中心的马约尔广场，紧挨着主教座堂，正门开在Jirón Carabaya街上。评分4.6★（383条评价），这里汇总了游客评价、开放时间和参观建议。
 quickAnswer: 利马大主教宫（Palacio Arzobispal de Lima）位于利马历史中心的马约尔广场，与主教座堂比邻，正门开在Jirón Carabaya街上。这座巴洛克风格的宫殿是利马总教区的驻地，部分厅室作为博物馆对游客开放。大多数人在里面待45–60分钟。隔壁的主教座堂游人如织，这里却清静得多。开放时间尚未确认，出发前请先查询。

@@ -1,6 +1,6 @@
 ---
 title: "Barnett Park Cave: Christchurch Travel Guide (4.7★)"
-description: "Barnett Park Cave is a volcanic rock shelter in a quiet reserve in Redcliffs, Christchurch, reached by a short walking track up a valley in the Port Hills. 4.7★ (139 reviews) — what visitors say, hours, and tips."
+description: Barnett Park Cave is a volcanic rock shelter in a quiet reserve in Redcliffs, Christchurch, reached by a short walking track up a valley in the Port Hills. 4.7★ (139 reviews). What visitors say, hours, and tips.
 country: "New Zealand"
 region: "Christchurch"
 category: "hidden-gem"

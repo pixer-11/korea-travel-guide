@@ -1,10 +1,10 @@
 ---
 lang: ja
 slug: pingxi-shifen-waterfall
-srcHash: 'c4ccdd5dfbf4'
+srcHash: 'ac16c252403b'
 title: 十分瀑布(Shifen Waterfall):平溪旅行ガイド(4.5★)
-description: 十分瀑布(Shifen Waterfall)は幅40メートルという台湾最大幅の瀑布で、平溪線(Pingxi branch line)の十分駅(Shifen Station)から徒歩20分。営業時間は毎日9:00〜17:30。4.5★(29,608件のレビュー)—訪問者の声、営業時間、訪問のコツをご紹介。
-quickAnswer: 十分瀑布(Shifen Waterfall)—幅40メートルという台湾最大幅の瀑布—は、平溪線(Pingxi branch line)の十分駅(Shifen Station)から徒歩20分の場所にあり、毎日9:00〜17:30に開いています。週末の13:00〜16:00の混雑を避けるには、平日の9:00〜11:00、または週末なら10:00前に訪れるのがおすすめです。ループ状の遊歩道と展望台を巡るには45分から1時間ほど確保しておきましょう。
+description: 十分瀑布(Shifen Waterfall)は幅40メートルという台湾最大幅の瀑布で、平溪線(Pingxi branch line)の十分駅(Shifen Station)から徒歩20分。営業時間は毎日9:00〜17:30。4.5★(29,608件のレビュー)。訪問者の声、営業時間、訪問のコツをご紹介。
+quickAnswer: 十分瀑布(Shifen Waterfall、幅40メートルという台湾最大幅の瀑布)は、平溪線(Pingxi branch line)の十分駅(Shifen Station)から徒歩20分の場所にあり、毎日9:00〜17:30に開いています。週末の13:00〜16:00の混雑を避けるには、平日の9:00〜11:00、または週末なら10:00前に訪れるのがおすすめです。ループ状の遊歩道と展望台を巡るには45分から1時間ほど確保しておきましょう。
 faq:
   - q: 台北から十分瀑布へはどう行けばいいですか?
     a: 台北駅(Taipei Main Station)から台湾鉄道(TRA)で瑞芳(Ruifang)まで行き(1時間弱)、そこで平溪線(Pingxi branch line)に乗り換えて十分駅(Shifen Station)まで移動します。そこから川沿いの道を歩いて約20分で瀑布に到着します。

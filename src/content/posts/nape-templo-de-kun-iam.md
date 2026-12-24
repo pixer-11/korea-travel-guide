@@ -1,6 +1,6 @@
 ---
 title: 'Templo de Kun Iam: Macau Peninsula Travel Guide (4.5★)'
-description: Templo de Kun Iam, on Avenida do Coronel Mesquita in the Mong Ha area of the Macau peninsula, is a Ming-era Buddhist temple dedicated to the Goddess of Mercy. 4.5★ (357 reviews) — what visitors say, hours, and tips.
+description: Templo de Kun Iam, on Avenida do Coronel Mesquita in the Mong Ha area of the Macau peninsula, is a Ming-era Buddhist temple dedicated to the Goddess of Mercy. 4.5★ (357 reviews). What visitors say, hours, and tips.
 country: Macau
 region: Macau Peninsula
 category: attraction

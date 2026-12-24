@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: dubai-al-bastakiya
-srcHash: '618e89422a53'
+srcHash: '5040e967c327'
 title: 'Al Bastakiya: guía de viaje de Dubái (4.6★)'
 description: 'A pocos minutos a pie de la estación de metro Al Fahidi, en la Línea Verde, se encuentra Al Bastakiya, el antiguo barrio de las torres de viento de Al Fahidi, en Bur Dubái. 4.6★ (260 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: Al Bastakiya, el antiguo barrio de las torres de viento de Al Fahidi, se halla en Bur Dubái, a pocos minutos a pie de la estación de metro Al Fahidi, en la Línea Verde. Conviene reservarle entre una y dos horas. La mejor época va de noviembre a marzo; en verano, es preferible ir a primera hora de la mañana o al final de la tarde. Después, lo ideal es cruzar la Ría de Dubái (Dubai Creek) en abra hasta los zocos de Deira.

@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: adelaide-imprints-booksellers
-srcHash: '67e41a1734f1'
+srcHash: '227e013546f7'
 title: '임프린츠 북셀러스(Imprints Booksellers): 애들레이드 여행 가이드 (4.7★)'
 description: 임프린츠 북셀러스는 애들레이드 웨스트엔드의 107 Hindley St에 있는 독립 서점입니다. 런들 몰과 킹 윌리엄 스트리트에서 서쪽으로 몇 분만 걸으면 닿습니다. 평점 4.7★(리뷰 130개)인 이곳의 방문객 후기와 영업시간, 이용 팁을 정리했습니다.
 quickAnswer: 임프린츠 북셀러스(Imprints Booksellers)는 애들레이드 웨스트엔드(West End)의 107 Hindley St에 있는 독립 서점입니다. 런들 몰(Rundle Mall)과 킹 윌리엄 스트리트(King William Street)에서 서쪽으로 몇 분만 걸으면 도착합니다. 현재 월요일부터 토요일까지 오전 10시–오후 5시 30분에 문을 열고 일요일에는 쉬므로 낮 시간에 들르는 일정으로 계획하는 것이 좋습니다. 머무는 시간은 30–60분 정도로 잡고, 노스 테라스(North Terrace)에 있는 주립 도서관이나 미술관과 함께 둘러보시기 바랍니다.

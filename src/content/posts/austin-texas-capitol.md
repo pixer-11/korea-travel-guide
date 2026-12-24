@@ -1,9 +1,6 @@
 ---
 title: 'Texas Capitol: Austin Travel Guide (4.8★)'
-description: >-
-  The Texas Capitol, at 1100 Congress Ave., is open daily (7am–8pm weekdays,
-  9am–8pm weekends) and free to enter. 4.8★ (5,299 reviews) — what visitors say,
-  hours, and tips.
+description: The Texas Capitol, at 1100 Congress Ave., is open daily (7am–8pm weekdays, 9am–8pm weekends) and free to enter. 4.8★ (5,299 reviews). What visitors say, hours, and tips.
 country: United States
 region: Austin
 category: attraction

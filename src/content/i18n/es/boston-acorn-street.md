@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: boston-acorn-street
-srcHash: 'a49a4e064fe9'
+srcHash: 'fa287c081d8b'
 title: 'Acorn Street: guía de viaje de Boston (4.7★)'
 description: 'En pleno Beacon Hill, en Boston, Acorn Street es un callejón empedrado de una sola manzana que une West Cedar Street con Willow Street, a un breve paseo cuesta arriba desde la estación Charles/MGH de la Red Line. 4.7★ (203 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En pleno Beacon Hill, en Boston, Acorn Street es un callejón empedrado de una sola manzana que une West Cedar Street con Willow Street, a un breve paseo cuesta arriba desde la estación Charles/MGH de la Red Line. Conviene ir temprano por la mañana, cuando la luz es suave y apenas hay gente en el encuadre. Basta con dedicarle de 15 a 20 minutos, aunque también puede integrarse en un recorrido de una o dos horas por Beacon Hill, Louisburg Square y Charles Street.

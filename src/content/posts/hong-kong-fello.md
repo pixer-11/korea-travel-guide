@@ -1,6 +1,6 @@
 ---
 title: 'Fello: Hong Kong Travel Guide'
-description: 'Fello in Hong Kong, Hong Kong — a new/trending spot: what it is, where it is, and how to visit.'
+description: Fello is a two-storey cocktail bar on Wyndham Street in Central, Hong Kong, from bartender Shelley Tai of Mius (No. 36, Asia's 50 Best Bars 2026).
 country: Hong Kong
 region: Hong Kong
 category: trendy
@@ -8,7 +8,7 @@ pubDate: '2026-08-27'
 tags:
   - hong kong
   - new & trending
-quickAnswer: Fello is a two-storey cocktail bar on Wyndham Street in Central, Hong Kong, from bartender Shelley Tai of Mius (No. 36, Asia's 50 Best Bars 2026). It's best visited early evening on a weeknight before the Soho crowd thickens, with signature drinks like the Gyokuro Melon Punch worth the trip alone. Book ahead or arrive right at opening — this address on Wyndham Street doesn't stay quiet for long.
+quickAnswer: Fello is a two-storey cocktail bar on Wyndham Street in Central, Hong Kong, from bartender Shelley Tai of Mius (No. 36, Asia's 50 Best Bars 2026). It's best visited early evening on a weeknight before the Soho crowd thickens, with signature drinks like the Gyokuro Melon Punch worth the trip alone. Book ahead or arrive right at opening. This address on Wyndham Street doesn't stay quiet for long.
 faq:
   - q: Where exactly is Fello located?
     a: On Wyndham Street in Central, Hong Kong — part of the Soho bar strip near the Mid-Levels Escalator, an easy walk from Central MTR station.

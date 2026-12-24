@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: seville-setas-de-sevilla
-srcHash: '3ac2244f4dcf'
+srcHash: 'aaaa56267975'
 title: 'Setas de Sevilla: guía de viaje de Sevilla (4.4★)'
 description: En pleno Casco Antiguo de Sevilla, las Setas forman la enorme sombrilla de madera que cubre la Plaza de la Encarnación. Con una valoración de 4.4★ (114,094 reseñas), aquí encontrará la opinión de los visitantes, el horario y consejos útiles.
 quickAnswer: Sobre la Plaza de la Encarnación, en el Casco Antiguo de Sevilla, se alza la enorme sombrilla de madera conocida como Setas de Sevilla. Bajo ella se conservan ruinas romanas y andalusíes, y en lo alto recorre la cubierta una pasarela sinuosa con vistas al casco histórico. Cualquier día de la semana, la franja más tranquila suele ser de 10am a 12pm. Conviene evitar los fines de semana de 3pm a 11pm, cuando se forman colas.

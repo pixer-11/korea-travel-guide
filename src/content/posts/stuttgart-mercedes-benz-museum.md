@@ -1,6 +1,6 @@
 ---
 title: "Mercedes-Benz Museum: Stuttgart Travel Guide (4.8★)"
-description: "The Mercedes-Benz Museum sits at Mercedesstraße 100 in Stuttgart-Bad Cannstatt, beside the Mercedes-Benz Arena, and is open Tuesday to Sunday from 9am to 6pm. 4.8★ (57,134 reviews) — what visitors say, hours, and tips."
+description: The Mercedes-Benz Museum sits at Mercedesstraße 100 in Stuttgart-Bad Cannstatt, beside the Mercedes-Benz Arena, and is open Tuesday to Sunday from 9am to 6pm. 4.8★ (57,134 reviews). What visitors say, hours, and tips.
 country: "Germany"
 region: "Stuttgart"
 category: "attraction"

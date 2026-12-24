@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: wellington-space-place-at-carter-observatory
-srcHash: '248bf76d1eb5'
+srcHash: 'e4b2f01e75f7'
 title: '카터 천문대 스페이스 플레이스: 웰링턴 여행 가이드'
 description: 카터 천문대 스페이스 플레이스는 켈번의 웰링턴 식물원 꼭대기에 있으며, 웰링턴 케이블카 정상역에서 조금만 걸으면 닿습니다. 평점 4.6★(리뷰 1,720개)를 받은 이곳의 방문객 후기와 운영 시간, 알아 두면 좋은 팁을 정리했습니다.
 quickAnswer: 카터 천문대 스페이스 플레이스(Space Place at Carter Observatory)는 켈번(Kelburn)의 웰링턴 식물원(Wellington Botanic Garden) 꼭대기에 있습니다. 웰링턴 케이블카(Wellington Cable Car) 정상역에서 조금만 걸으면 도착합니다. 이곳에서는 남반구 하늘을 주제로 한 플라네타리움 상영과 체험형 전시를 즐길 수 있고, 망원경으로 밤하늘을 직접 관측할 수도 있습니다. 방문은 화요일·수요일·목요일 저녁이 좋습니다. 가장 붐비는 시간대는 주말 오전 10시부터 오후 8시까지이니 이때는 피하시기 바랍니다.

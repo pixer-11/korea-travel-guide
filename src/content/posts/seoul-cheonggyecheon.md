@@ -56,29 +56,15 @@ quickAnswer: >-
   afternoons.
 faq:
   - q: How do I get to Cheonggyecheon?
-    a: >-
-      Walk to Cheonggye Plaza, the stream's starting point, from Gwanghwamun
-      Station (Line 5, Exit 5) or City Hall Station (Lines 1/2), both about a
-      5-minute walk. Jonggak and Dongdaemun stations offer entry points further
-      along.
+    a: Walk to Cheonggye Plaza, the stream's starting point, from Gwanghwamun Station (Line 5, Exit 5) or City Hall Station (Lines 1/2), both about a 5-minute walk. Jonggak and Dongdaemun stations offer entry points further along.
   - q: Is there an entrance fee?
-    a: >-
-      No — Cheonggyecheon is a free, open public walkway with no gates or
-      tickets.
+    a: No, Cheonggyecheon is a free, open public walkway with no gates or tickets.
   - q: How long should I spend there?
-    a: >-
-      Most visitors walk 1–2 km from Cheonggye Plaza to Gwangtong or Supyo
-      Bridge, about 30–45 minutes. Walking the full 11 km to Dongdaemun takes 3+
-      hours.
+    a: Most visitors walk 1–2 km from Cheonggye Plaza to Gwangtong or Supyo Bridge, about 30–45 minutes. Walking the full 11 km to Dongdaemun takes 3+ hours.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekday mornings before 10am or evenings after dinner are calmest. Weekend
-      afternoons, especially near Cheonggye Plaza, get the heaviest crowds.
+    a: Weekday mornings before 10am or evenings after dinner are calmest. Weekend afternoons, especially near Cheonggye Plaza, get the heaviest crowds.
   - q: What's nearby worth combining with a visit?
-    a: >-
-      Gwangjang Market for street food, Insadong for traditional shopping, and
-      Dongdaemun Design Plaza at the stream's eastern end all sit within walking
-      distance of the path.
+    a: Gwangjang Market for street food, Insadong for traditional shopping, and Dongdaemun Design Plaza at the stream's eastern end all sit within walking distance of the path.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-19'

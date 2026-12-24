@@ -1,9 +1,6 @@
 ---
 title: 'Mindeerup: Perth Travel Guide (4.7★)'
-description: >-
-  Mindeerup is a free-to-wander riverside spot on South Perth Esplanade in South
-  Perth, facing the Perth city skyline across the Swan River. 4.7★ (119 reviews)
-  — what visitors say, hours, and tips.
+description: Mindeerup is a free-to-wander riverside spot on South Perth Esplanade in South Perth, facing the Perth city skyline across the Swan River. 4.7★ (119 reviews). What visitors say, hours, and tips.
 country: Australia
 region: Perth
 category: hidden-gem

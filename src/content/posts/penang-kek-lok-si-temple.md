@@ -1,9 +1,6 @@
 ---
 title: 'Kek Lok Si Temple: Penang Travel Guide (4.4★)'
-description: >-
-  Kek Lok Si Temple in Ayer Itam is Malaysia's largest Buddhist temple complex,
-  open daily 8:30am–5:30pm, and it's genuinely worth 2-3 hours. 4.4★ (15,424
-  reviews) — what visitors say, hours, and tips.
+description: Kek Lok Si Temple in Ayer Itam is Malaysia's largest Buddhist temple complex, open daily 8:30am–5:30pm, and it's genuinely worth 2-3 hours. 4.4★ (15,424 reviews). What visitors say, hours, and tips.
 country: Malaysia
 region: Penang
 category: attraction

@@ -1,9 +1,6 @@
 ---
 title: 'Arulmigu Marundeeswarar Temple: Chennai Travel Guide (4.8★)'
-description: >-
-  Arulmigu Marundeeswarar Temple in Thiruvanmiyur, south Chennai, is a Shiva
-  temple famous for its healing associations, open daily 5:30am–12pm and 4–9pm.
-  4.8★ (15,268 reviews) — what visitors say, hours, and tips.
+description: Arulmigu Marundeeswarar Temple in Thiruvanmiyur, south Chennai, is a Shiva temple famous for its healing associations, open daily 5:30am–12pm and 4–9pm. 4.8★ (15,268 reviews). What visitors say, hours, and tips.
 country: India
 region: Chennai
 category: attraction

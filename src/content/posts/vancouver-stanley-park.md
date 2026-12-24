@@ -1,6 +1,6 @@
 ---
 title: "Stanley Park: Vancouver Travel Guide (4.8★)"
-description: "Stanley Park is Vancouver's largest urban park. It sits at the tip of the downtown peninsula, past the West End, and a seawall of roughly 9 km loops right around it. 4.8★ (49,000 reviews) — what visitors say, hours, and tips."
+description: Stanley Park is Vancouver's largest urban park. It sits at the tip of the downtown peninsula, past the West End, and a seawall of roughly 9 km loops right around it. 4.8★ (49,000 reviews). What visitors say, hours, and tips.
 country: "Canada"
 region: "Vancouver"
 category: "attraction"

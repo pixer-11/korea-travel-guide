@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: brighton-noodles-street
-srcHash: 'e911b4134451'
+srcHash: 'b752315f364d'
 title: 布莱顿吃什么：Noodles Street面馆（4.9★）
 description: Noodles Street是布莱顿伦敦路14号的一家面馆，价格适中，位于伦敦路南端，靠近The Level公园和圣彼得教堂。评分4.9★（290条评价），本文汇总食客评价、营业时间和实用贴士。
 quickAnswer: Noodles Street位于布莱顿伦敦路（London Road）14号，是一家价格适中的面馆，就在伦敦路南端，离The Level公园和圣彼得教堂（St Peter's Church）不远。店里每天上午10:30至晚上10:00营业，全周无休，早一点的午饭、午后一碗面或晚餐都能安排。这家店目前知道的人还不算多，食客评价却一直很高。

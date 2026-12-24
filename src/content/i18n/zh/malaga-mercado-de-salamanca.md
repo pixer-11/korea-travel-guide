@@ -1,9 +1,9 @@
 ---
 lang: zh
 slug: malaga-mercado-de-salamanca
-srcHash: '7ce62d37d70c'
+srcHash: '30e54bc35ac8'
 title: 萨拉曼卡市场：马拉加旅行指南（4.2星）
-description: 萨拉曼卡市场（Mercado de Salamanca）是马拉加埃尔莫利尼约（El Molinillo）区的一家社区食品市场，地址为Calle San Bartolomé 1号，从老城区往北步行约15分钟可达。4.2星（2,407条评价）——看看游客怎么说，营业时间和实用建议。
+description: 萨拉曼卡市场（Mercado de Salamanca）是马拉加埃尔莫利尼约（El Molinillo）区的一家社区食品市场，地址为Calle San Bartolomé 1号，从老城区往北步行约15分钟可达。4.2星（2,407条评价）。看看游客怎么说，营业时间和实用建议。
 quickAnswer: 萨拉曼卡市场是马拉加埃尔莫利尼约区的一家社区食品市场，地址为Calle San Bartolomé 1号，从老城区往北步行约15分钟可达。市场里的果蔬和肉类摊位坐落在一座建于1920年代的新阿拉伯风格建筑内。周一至周六早上8点营业至下午3点，周日休息。周六上午10点到下午3点人最多，建议早上8点开门时或选工作日前往。
 faq:
   - q: 萨拉曼卡市场的营业时间是怎样的？

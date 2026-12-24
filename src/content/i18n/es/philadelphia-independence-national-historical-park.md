@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: philadelphia-independence-national-historical-park
-srcHash: '8ef33d4d7836'
+srcHash: 'ef572c11c053'
 title: 'Independence National Historical Park: guía de viaje de Filadelfia'
-description: Independence National Historical Park es el tramo de 20 manzanas del Old City de Filadelfia que alberga Independence Hall, el Liberty Bell Center y un conjunto de museos que narran la fundación de Estados Unidos. 4.7★ (26,870 reseñas) — lo que dicen los visitantes, horarios y consejos.
+description: Independence National Historical Park es el tramo de 20 manzanas del Old City de Filadelfia que alberga Independence Hall, el Liberty Bell Center y un conjunto de museos que narran la fundación de Estados Unidos. 4.7★ (26,870 reseñas). Lo que dicen los visitantes, horarios y consejos.
 quickAnswer: Independence National Historical Park es el tramo de 20 manzanas del Old City de Filadelfia que alberga Independence Hall, el Liberty Bell Center y un conjunto de museos que narran la fundación de Estados Unidos. Dedícale medio día como mínimo, o un día completo si quieres recorrer Independence Hall y disfrutar con calma de Franklin Court. Llega a la apertura o después de las 3pm para evitar la avalancha de autobuses turísticos.
 faq:
   - q: ¿Necesito entradas para ver Independence Hall?
-    a: Sí — el acceso es gratuito pero requiere una entrada con horario asignado, disponible el mismo día en el Independence Visitor Center o con antelación a través de recreation.gov durante los meses de más afluencia. El Liberty Bell Center no requiere entrada.
+    a: Sí, el acceso es gratuito pero requiere una entrada con horario asignado, disponible el mismo día en el Independence Visitor Center o con antelación a través de recreation.gov durante los meses de más afluencia. El Liberty Bell Center no requiere entrada.
   - q: ¿Cuánto tiempo debería pasar en el parque?
     a: Calcula medio día para ver la Liberty Bell, Independence Hall y Congress Hall. Un día completo te permite añadir Franklin Court y la galería de retratos del Second Bank.
   - q: ¿Cuál es la parada de metro más cercana?
@@ -38,10 +38,10 @@ Si vas en auto, hay estacionamientos en las calles 2nd y 3rd; el estacionamiento
 
 Empieza en el Independence Visitor Center, en 6th y Market. Aquí es donde consigues las entradas con horario asignado para Independence Hall el mismo día: son obligatorias, gratuitas y se agotan rápido.
 
-- **Liberty Bell Center** — entrada libre, sin necesidad de ticket, para ver de cerca la grieta
-- **Independence Hall** — entrada con horario asignado, recorrido guiado por un guardaparques de 20 minutos por el Assembly Room (Sala de Asambleas)
-- **Congress Hall** — donde el Congreso sesionó entre 1790 y 1800, a menudo pasado por alto por las multitudes
-- **Franklin Court** — el sitio de la casa de Ben Franklin, marcado por una silueta de acero conocida como "ghost structure" (estructura fantasma)
+- **Liberty Bell Center**: entrada libre, sin necesidad de ticket, para ver de cerca la grieta
+- **Independence Hall**: entrada con horario asignado, recorrido guiado por un guardaparques de 20 minutos por el Assembly Room (Sala de Asambleas)
+- **Congress Hall**: donde el Congreso sesionó entre 1790 y 1800, a menudo pasado por alto por las multitudes
+- **Franklin Court**: el sitio de la casa de Ben Franklin, marcado por una silueta de acero conocida como "ghost structure" (estructura fantasma)
 
 Dedica diez minutos a la Liberty Bell, cerca de 45 a Independence Hall contando la fila, y una tarde completa si además quieres visitar los museos.
 

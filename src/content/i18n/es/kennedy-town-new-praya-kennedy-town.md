@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kennedy-town-new-praya-kennedy-town
-srcHash: 'abb0849b4cce'
+srcHash: 'fbfad6ea0de2'
 title: 'New Praya, Kennedy Town: guía de viaje (4.3★)'
 description: En el extremo occidental de la isla de Hong Kong, New Praya es la calle de Kennedy Town que bordea el puerto, a pocos minutos cuesta abajo de la estación de MTR Kennedy Town, terminal de la Island Line. Con 4.3★ (129 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: New Praya es la calle de Kennedy Town que bordea el puerto en el extremo occidental de la isla de Hong Kong. Desde la estación de MTR Kennedy Town, terminal de la Island Line, se llega con un breve paseo cuesta abajo. Lo ideal es venir a última hora de la tarde, sentarse en el malecón para ver cómo el sol se oculta tras el puerto occidental y cenar después en alguno de los restaurantes con vistas al agua. Al tratarse de una vía pública, está abierta las 24 horas, y con una o dos horas hay tiempo de sobra.

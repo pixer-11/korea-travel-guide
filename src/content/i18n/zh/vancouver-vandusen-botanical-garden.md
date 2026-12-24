@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: vancouver-vandusen-botanical-garden
-srcHash: 'dcae659b6fb2'
+srcHash: '2dc46c71991f'
 title: 温哥华范度森植物园（VanDusen Botanical Garden）旅行指南（4.7★）
 description: 范度森植物园位于温哥华桑拿斯区（Shaughnessy），地址5251 Oak St。从加拿大线奥克里奇-41大道站（Oakridge–41st Avenue）步行约15–20分钟可到，橡树街公交也在门口停靠。这里评分4.7★（13,989条评价），本文整理了游客评价、开放时间和游览建议。
 quickAnswer: 范度森植物园位于温哥华桑拿斯区（Shaughnessy），地址5251 Oak St。从加拿大线奥克里奇-41大道站（Oakridge–41st Avenue）步行约15–20分钟可到，也可以乘橡树街公交在门口下车。目前每天开放时间为上午10点至下午2点。工作日上午10点到11点通常最清静；周末上午11点到下午2点游客最多，尽量错开。

@@ -1,6 +1,6 @@
 ---
 title: "The Church of the Good Shepherd: Lake Tekapo Travel Guide"
-description: "The Church of the Good Shepherd sits on Pioneer Drive at the edge of Lake Tekapo township, a short walk from the shops on State Highway 8. 4.6★ (6,537 reviews) — what visitors say, hours, and tips."
+description: The Church of the Good Shepherd sits on Pioneer Drive at the edge of Lake Tekapo township, a short walk from the shops on State Highway 8. 4.6★ (6,537 reviews). What visitors say, hours, and tips.
 country: "New Zealand"
 region: "Lake Tekapo"
 category: "attraction"

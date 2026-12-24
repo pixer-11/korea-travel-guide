@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kobe-kobe-motomachi-shopping-street
-srcHash: 'b14e784b0641'
+srcHash: 'a8e05e86fed5'
 title: 'Calle comercial Motomachi de Kobe: guía de viaje (4.0★)'
 description: 'En el distrito de Chuo, en Kobe, la calle comercial Motomachi es una larga galería cubierta que avanza hacia el oeste desde la estación de Motomachi (JR y Hanshin) en dirección a la estación de Kobe, con el barrio chino de Nankinmachi a una sola manzana al sur. 4.0★ (1,222 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En el distrito de Chuo, en Kobe, la calle comercial Motomachi es una larga galería cubierta que parte de la estación de Motomachi (JR y Hanshin) y avanza hacia el oeste en dirección a la estación de Kobe. A una sola manzana al sur se encuentra el barrio chino de Nankinmachi. La calle está abierta a todas horas, aunque cada tienda fija su propio horario. Lo ideal es recorrerla de día, dedicarle entre 1 y 2 horas y combinar la visita con el barrio chino o con el puerto.

@@ -28,7 +28,7 @@ faq:
   - q: Where do tickets go on sale?
     a: Korean K-pop concerts typically sell through platforms like Interpark or Yes24, often with a fan-club presale first. No on-sale date or price was published for this show.
   - q: Can international fans buy tickets easily?
-    a: It can be tricky — Korean platforms often require a local phone number for verification. Many international fans use a trusted proxy purchasing service or verified fan-club membership; unofficial resellers carry a real counterfeit-ticket risk.
+    a: It can be tricky. Korean platforms often require a local phone number for verification. Many international fans use a trusted proxy purchasing service or verified fan-club membership; unofficial resellers carry a real counterfeit-ticket risk.
   - q: What else can I do near the venue?
     a: KSPO Dome sits inside Olympic Park, home to the 1988 Olympic stadium grounds, an outdoor sculpture park, and a museum — all walkable from the dome.
 aiGenerated: true

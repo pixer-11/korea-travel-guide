@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cairns-cairns-aquarium
-srcHash: 'b96c9a0572af'
+srcHash: 'a3b3db4bd0db'
 title: 'Cairns Aquarium: guía de viaje (4.6★)'
 description: En el número 5 de Florence St, en Cairns City y a pocos pasos de la Esplanade, el Cairns Aquarium reúne más de 16.000 ejemplares repartidos en 9 ecosistemas, desde los ríos del interior hasta el arrecife. Con una valoración de 4.6★ (7466 reseñas), le contamos qué opinan los visitantes, sus horarios y algunos consejos.
 quickAnswer: A pocos pasos de la Esplanade, en el número 5 de Florence St (Cairns City), el Cairns Aquarium alberga más de 16.000 ejemplares repartidos en 9 ecosistemas que van de los ríos del interior al arrecife. Según nuestros datos de afluencia, el edificio registra menos público entre las 9:30 y las 15:30. Los fines de semana conviene evitar la franja de 11:00 a 14:00, que es la de mayor concurrencia.

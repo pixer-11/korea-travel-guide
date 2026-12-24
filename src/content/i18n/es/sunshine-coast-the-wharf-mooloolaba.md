@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: sunshine-coast-the-wharf-mooloolaba
-srcHash: '2bd170a8729b'
+srcHash: '43e2b831af1b'
 title: 'The Wharf Mooloolaba: guía de viaje de la Sunshine Coast (4.5★)'
 description: A orillas del río, en el 123 Parkyn Parade de Mooloolaba (Sunshine Coast), The Wharf Mooloolaba reúne en un mismo paseo de madera el acuario SEA LIFE Sunshine Coast, restaurantes junto al agua y los puntos de salida de los cruceros por el puerto. Con una valoración de 4.5★ (3,303 reseñas), le contamos qué opinan los visitantes, cuáles son sus horarios y algunos consejos prácticos.
 quickAnswer: En el 123 Parkyn Parade de Mooloolaba, en la Sunshine Coast, se encuentra The Wharf Mooloolaba, un recinto de restauración y ocio situado junto al río. En su paseo de madera conviven el acuario SEA LIFE Sunshine Coast, varios restaurantes con vistas al agua y los puntos de embarque de los cruceros por el puerto. Según la información publicada, esta semana el recinto abre todos los días de 6:30am a 11pm, aunque cada establecimiento tiene su propio horario. Es un buen lugar para tomar un café temprano o cenar al atardecer. Si además piensa visitar el acuario, reserve entre 2 y 4 horas.

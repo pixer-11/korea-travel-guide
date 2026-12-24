@@ -1,9 +1,6 @@
 ---
 title: 'Cerro Campanario: Bariloche Travel Guide (4.9★)'
-description: >-
-  Cerro Campanario rises beside Avenida Ezequiel Bustillo at km 17.5, about 17
-  km west of central San Carlos de Bariloche. 4.9★ (1,591 reviews) — what
-  visitors say, hours, and tips.
+description: Cerro Campanario rises beside Avenida Ezequiel Bustillo at km 17.5, about 17 km west of central San Carlos de Bariloche. 4.9★ (1,591 reviews). What visitors say, hours, and tips.
 country: Argentina
 region: Bariloche
 category: attraction

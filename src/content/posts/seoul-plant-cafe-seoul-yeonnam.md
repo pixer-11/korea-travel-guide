@@ -63,40 +63,18 @@ place:
 tags:
   - seoul
   - vegan Yeonnam-dong
-quickAnswer: >-
-  Plant Cafe Seoul (Yeonnam) is a plant-filled, greenhouse-style café in the
-  Yeonnam-dong district, best reached via Line 6's Sangsu Station or the
-  Gyeongui Line Forest Park side of Hongdae. Go Tuesday to Friday (it's closed
-  on Mondays) between the 11am opening and 1pm, before the afternoon rush, to
-  snag a window seat among the greenery without the weekend queue, and budget an
-  hour or two — it's the kind of place people linger and photograph rather than
-  rush through. Pair it with a walk along the nearby Gyeongui Line Forest Park
-  for a full half-day Yeonnam itinerary.
+quickAnswer: Plant Cafe Seoul (Yeonnam) is a plant-filled, greenhouse-style café in the Yeonnam-dong district, best reached via Line 6's Sangsu Station or the Gyeongui Line Forest Park side of Hongdae. Go Tuesday to Friday (it's closed on Mondays) between the 11am opening and 1pm, before the afternoon rush, to snag a window seat among the greenery without the weekend queue, and budget an hour or two. It's the kind of place people linger and photograph rather than rush through. Pair it with a walk along the nearby Gyeongui Line Forest Park for a full half-day Yeonnam itinerary.
 faq:
   - q: How do I get to Plant Cafe Seoul (Yeonnam)?
-    a: >-
-      Take Line 6 to Sangsu Station and walk about 15-20 minutes through
-      Yeonnam-dong's side streets, or come via Hongik University Station and cut
-      through the Gyeongui Line Forest Park toward Yeonnam-dong.
+    a: Take Line 6 to Sangsu Station and walk about 15-20 minutes through Yeonnam-dong's side streets, or come via Hongik University Station and cut through the Gyeongui Line Forest Park toward Yeonnam-dong.
   - q: How long should I plan to stay?
-    a: >-
-      At least an hour — the café is designed for lingering among the plant
-      displays, and photography-minded visitors often stay longer.
+    a: At least an hour — the café is designed for lingering among the plant displays, and photography-minded visitors often stay longer.
   - q: When is the best time to visit to avoid crowds?
-    a: >-
-      From Tuesday to Friday the forecast flags no standout quiet hour, so
-      arrive near the 11am opening, before the 1pm-9pm busy stretch; weekends
-      see heavy café-hopping traffic throughout Yeonnam-dong.
+    a: From Tuesday to Friday the forecast flags no standout quiet hour, so arrive near the 11am opening, before the 1pm-9pm busy stretch; weekends see heavy café-hopping traffic throughout Yeonnam-dong.
   - q: What's nearby if I want to make a half-day of it?
-    a: >-
-      The Gyeongui Line Forest Park runs right through the neighborhood and
-      connects toward Hongdae, and the surrounding blocks are full of boutiques
-      and other themed cafés worth browsing.
+    a: The Gyeongui Line Forest Park runs right through the neighborhood and connects toward Hongdae, and the surrounding blocks are full of boutiques and other themed cafés worth browsing.
   - q: Is it good for photos?
-    a: >-
-      Yes — the greenhouse-like interior with dense plant displays and natural
-      light near the windows is the main draw, especially in spring and early
-      autumn when the greenery is fullest.
+    a: Yes, the greenhouse-like interior with dense plant displays and natural light near the windows is the main draw, especially in spring and early autumn when the greenery is fullest.
 aiGenerated: true
 updatedDate: '2026-11-17'
 ---

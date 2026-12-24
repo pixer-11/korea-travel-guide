@@ -63,36 +63,18 @@ place:
 tags:
   - malang
   - local market
-quickAnswer: >-
-  Pasar Oro Oro Dowo is a busy, well-rated traditional market in Klojen, central
-  Malang, open daily 5am–5pm for fresh produce, spices, household goods and
-  warung food stalls. Go on a weekday afternoon between 1pm and 5pm if you want
-  to browse without fighting crowds — weekends before noon are the busiest and
-  best avoided unless you like the chaos. Budget an hour, bring small rupiah
-  notes, and come hungry for breakfast-style local dishes.
+quickAnswer: Pasar Oro Oro Dowo is a busy, well-rated traditional market in Klojen, central Malang, open daily 5am–5pm for fresh produce, spices, household goods and warung food stalls. Go on a weekday afternoon between 1pm and 5pm if you want to browse without fighting crowds. Weekends before noon are the busiest and best avoided unless you like the chaos. Budget an hour, bring small rupiah notes, and come hungry for breakfast-style local dishes.
 faq:
   - q: What are the opening hours?
-    a: >-
-      Pasar Oro Oro Dowo is open daily from 5:00 AM to 5:00 PM, with no weekly
-      closing day.
+    a: Pasar Oro Oro Dowo is open daily from 5:00 AM to 5:00 PM, with no weekly closing day.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekdays between 1pm and 5pm are calmest. On weekends, aim for 2pm–5pm —
-      mornings from 7am to noon are the busiest period, especially Saturday and
-      Sunday.
+    a: Weekdays between 1pm and 5pm are calmest. On weekends, aim for 2pm–5pm. Mornings from 7am to noon are the busiest period, especially Saturday and Sunday.
   - q: How do I get there without a car?
-    a: >-
-      There's no direct train or major bus route to the market's street, so most
-      visitors use a ride-hailing app (Gojek or Grab) or a taxi from central
-      Malang.
+    a: There's no direct train or major bus route to the market's street, so most visitors use a ride-hailing app (Gojek or Grab) or a taxi from central Malang.
   - q: How long should I spend there?
-    a: >-
-      An hour is enough to walk the market, browse the produce and spice stalls,
-      and grab a meal at a warung. Add extra time if you plan to eat and linger.
+    a: An hour is enough to walk the market, browse the produce and spice stalls, and grab a meal at a warung. Add extra time if you plan to eat and linger.
   - q: Do I need cash?
-    a: >-
-      Yes — vendors here operate almost entirely on cash, so bring small rupiah
-      notes for produce, snacks and household goods.
+    a: Yes, vendors here operate almost entirely on cash, so bring small rupiah notes for produce, snacks and household goods.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-16'

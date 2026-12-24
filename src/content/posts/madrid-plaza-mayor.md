@@ -1,10 +1,6 @@
 ---
 title: 'Plaza Mayor: Madrid Travel Guide'
-description: >-
-  Plaza Mayor is Madrid's grand 17th-century arcaded square in the Centro
-  district, a five-minute walk south of Puerta del Sol — come for the
-  architecture and the equestrian statue of Philip III, but eat elsewhere, since
-  the arcade cafés are priced for tourists.
+description: Plaza Mayor is Madrid's grand 17th-century arcaded square in the Centro district, a five-minute walk south of Puerta del Sol. Come for the architecture and the equestrian statue of Philip III, but eat elsewhere, since the arcade cafés are priced for tourists.
 country: Spain
 region: Madrid
 category: attraction
@@ -36,12 +32,7 @@ place:
 tags:
   - madrid
   - top attraction
-quickAnswer: >-
-  Plaza Mayor is Madrid's grand 17th-century arcaded square in the Centro
-  district, a five-minute walk south of Puerta del Sol — come for the
-  architecture and the equestrian statue of Philip III, but eat elsewhere, since
-  the arcade cafés are priced for tourists. Arrive early morning or after dark
-  to see it without the crowds; midday is packed.
+quickAnswer: Plaza Mayor is Madrid's grand 17th-century arcaded square in the Centro district, a five-minute walk south of Puerta del Sol. Come for the architecture and the equestrian statue of Philip III, but eat elsewhere, since the arcade cafés are priced for tourists. Arrive early morning or after dark to see it without the crowds; midday is packed.
 faq:
   - q: How do I get to Plaza Mayor by metro?
     a: >-

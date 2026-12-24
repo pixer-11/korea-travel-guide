@@ -1,8 +1,6 @@
 ---
 title: 'Mevlana Museum: Konya Travel Guide (4.7★)'
-description: >-
-  The Mevlana Museum, the mausoleum and dervish lodge of Rumi, opens daily from
-  9am to 6:30pm. 4.7★ (77,291 reviews) — what visitors say, hours, and tips.
+description: The Mevlana Museum, the mausoleum and dervish lodge of Rumi, opens daily from 9am to 6:30pm. 4.7★ (77,291 reviews). What visitors say, hours, and tips.
 country: Turkey
 region: Konya
 category: attraction
@@ -59,32 +57,18 @@ place:
 tags:
   - konya
   - top attraction
-quickAnswer: >-
-  The Mevlana Museum, the mausoleum and dervish lodge of Rumi, opens daily from
-  9am to 6:30pm. Go right at opening or after 5pm to beat the crowds — weekends
-  between 12pm and 5pm are the busiest stretch. Budget 45–90 minutes, dress
-  modestly, and combine it with the nearby Selimiye Mosque.
+quickAnswer: The Mevlana Museum, the mausoleum and dervish lodge of Rumi, opens daily from 9am to 6:30pm. Go right at opening or after 5pm to beat the crowds. Weekends between 12pm and 5pm are the busiest stretch. Budget 45–90 minutes, dress modestly, and combine it with the nearby Selimiye Mosque.
 faq:
   - q: What are the opening hours?
-    a: >-
-      The Mevlana Museum is open daily from 9:00 AM to 6:30 PM, with no weekly
-      closing day.
+    a: The Mevlana Museum is open daily from 9:00 AM to 6:30 PM, with no weekly closing day.
   - q: When is the quietest time to visit?
-    a: >-
-      Right at opening, 9am, is calmest on both weekdays and weekends. Try to
-      avoid weekends between 12pm and 5pm, when it's busiest.
+    a: Right at opening, 9am, is calmest on both weekdays and weekends. Try to avoid weekends between 12pm and 5pm, when it's busiest.
   - q: How long should I plan for the visit?
-    a: >-
-      Most visitors spend 45 to 90 minutes, enough to see the mausoleum and the
-      artifact galleries without rushing.
+    a: Most visitors spend 45 to 90 minutes, enough to see the mausoleum and the artifact galleries without rushing.
   - q: How do I get there?
-    a: >-
-      Take the tram to the Mevlana stop on Mevlana Caddesi in Karatay district;
-      the entrance is a two-minute walk from there.
+    a: Take the tram to the Mevlana stop on Mevlana Caddesi in Karatay district; the entrance is a two-minute walk from there.
   - q: Is there a dress code?
-    a: >-
-      Yes — cover shoulders and knees, and remove your shoes before entering the
-      mausoleum hall. It's a working shrine as well as a museum.
+    a: Yes, cover shoulders and knees, and remove your shoes before entering the mausoleum hall. It's a working shrine as well as a museum.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-12'

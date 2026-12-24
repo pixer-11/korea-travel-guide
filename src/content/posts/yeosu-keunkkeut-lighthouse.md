@@ -47,30 +47,15 @@ quickAnswer: >-
   travelers who've already covered Odongdo and Hyangiram.
 faq:
   - q: How do I get to 큰끝등대 without a car?
-    a: >-
-      Take a taxi from downtown Yeosu or Yeosu Expo Station across the Dolsan
-      Bridge to Pyeongsa-ri, Dolsan-eup — about 30–40 minutes. Local buses serve
-      Dolsan-eup but connections into Pyeongsa-ri are limited, so a taxi or
-      rental car is the more reliable option.
+    a: Take a taxi from downtown Yeosu or Yeosu Expo Station across the Dolsan Bridge to Pyeongsa-ri, Dolsan-eup — about 30–40 minutes. Local buses serve Dolsan-eup but connections into Pyeongsa-ri are limited, so a taxi or rental car is the more reliable option.
   - q: Is there an entrance fee?
-    a: >-
-      No, it's an open coastal site with no ticket booth or admission fee — you
-      can walk to the viewpoint and lighthouse area freely at any time.
+    a: No, it's an open coastal site with no ticket booth or admission fee. You can walk to the viewpoint and lighthouse area freely at any time.
   - q: How long should I spend there?
-    a: >-
-      Most visitors spend 30–60 minutes taking in the coastline and
-      photographing the lighthouse; add extra time if you plan to walk further
-      along the headland or wait for sunset.
+    a: Most visitors spend 30–60 minutes taking in the coastline and photographing the lighthouse; add extra time if you plan to walk further along the headland or wait for sunset.
   - q: What's the best time of day to visit?
-    a: >-
-      Sunset is the most popular time given the lighthouse's open sea-facing
-      position; sunrise is also rewarding, especially if paired with a visit to
-      nearby Hyangiram Hermitage the same morning.
+    a: Sunset is the most popular time given the lighthouse's open sea-facing position; sunrise is also rewarding, especially if paired with a visit to nearby Hyangiram Hermitage the same morning.
   - q: What else is nearby on Dolsan Island?
-    a: >-
-      Hyangiram Hermitage, Dolsan Park (with its bridge and night-view
-      overlook), and several small seafood villages along the coast make for an
-      easy half-day combined itinerary.
+    a: Hyangiram Hermitage, Dolsan Park (with its bridge and night-view overlook), and several small seafood villages along the coast make for an easy half-day combined itinerary.
 aiGenerated: true
 updatedDate: '2026-11-17'
 ---

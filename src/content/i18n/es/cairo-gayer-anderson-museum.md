@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cairo-gayer-anderson-museum
-srcHash: '9f8008dc0fe6'
+srcHash: '3d002b798b1d'
 title: 'Museo Gayer-Anderson: guía de viaje de El Cairo (4.6★)'
 description: En el barrio cairota de Sayeda Zeinab, adosadas al muro exterior de la Mezquita de Ibn Tulun, se alzan las dos casas otomanas unidas que forman el Museo Gayer-Anderson. Con una valoración de 4.6★ (1,970 reseñas), le contamos qué opinan los visitantes, su horario y algunos consejos.
 quickAnswer: El Museo Gayer-Anderson ocupa dos casas de época otomana unidas entre sí en Sayeda Zeinab (El Cairo), levantadas contra el muro exterior de la Mezquita de Ibn Tulun. Por ahora abre todos los días de la semana de 9am–5pm, pero como el horario de los museos varía, conviene confirmarlo en la entrada o en la web oficial. Calcule alrededor de una hora y aproveche para visitar también la vecina Ibn Tulun.

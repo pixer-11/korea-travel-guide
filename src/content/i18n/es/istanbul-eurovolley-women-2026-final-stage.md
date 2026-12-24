@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: istanbul-eurovolley-women-2026-final-stage
-srcHash: 'fe9e770d4a32'
+srcHash: 'fc86e98d9e8b'
 title: 'CEV EuroVolley Femenino 2026 en Estambul: fechas, entradas y sede'
 description: Estambul iba a acoger partidos de la fase de grupos y la gran final del EuroVolley Femenino 2026 en el pabellón Sinan Erdem, entre el 21 de agosto y el 6 de septiembre de 2026.
 quickAnswer: Las fechas anunciadas eran del 21 de agosto al 6 de septiembre de 2026. En ese periodo, Estambul debía acoger en el pabellón Sinan Erdem (Sinan Erdem Dome) parte de la fase de grupos y la gran final del EuroVolley Femenino 2026, y las nuevas campeonas se coronarían en la última noche, el 6 de septiembre. Las entradas se vendían a través de los canales oficiales del CEV EuroVolley 2026 y de la Federación Turca de Voleibol. Tanto los horarios exactos de los partidos como los grupos que se jugarían en Estambul se fijaron en la antesala del torneo. Como el pabellón se alza junto a la costa, un partido encajaba de forma natural con una jornada por Kabataş y Beşiktaş.

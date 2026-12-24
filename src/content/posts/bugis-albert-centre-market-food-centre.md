@@ -1,10 +1,6 @@
 ---
 title: 'Albert Centre Market & Food Centre: Where to Eat in Bugis'
-description: >-
-  Albert Centre Market & Food Centre, tucked beside Rochor Canal at 270 Queen
-  St, is a two-level hawker complex where wet-market energy downstairs meets a
-  sprawling food court upstairs. 4.1★ (5,998 reviews) — what visitors say,
-  hours, and tips.
+description: Albert Centre Market & Food Centre, tucked beside Rochor Canal at 270 Queen St, is a two-level hawker complex where wet-market energy downstairs meets a sprawling food court upstairs. 4.1★ (5,998 reviews). What visitors say, hours, and tips.
 country: Singapore
 region: Bugis
 category: restaurant
@@ -60,12 +56,7 @@ place:
 tags:
   - bugis
   - street food
-quickAnswer: >-
-  Albert Centre Market & Food Centre, tucked beside Rochor Canal at 270 Queen
-  St, is a two-level hawker complex where wet-market energy downstairs meets a
-  sprawling food court upstairs. Go on a weekday before noon if you can —
-  weekends run busy from 11am to 7pm straight through. It's closed Thursdays, so
-  plan around that.
+quickAnswer: Albert Centre Market & Food Centre, tucked beside Rochor Canal at 270 Queen St, is a two-level hawker complex where wet-market energy downstairs meets a sprawling food court upstairs. Go on a weekday before noon if you can. Weekends run busy from 11am to 7pm straight through. It's closed Thursdays, so plan around that.
 faq:
   - q: How do I get to Albert Centre Market & Food Centre?
     a: >-

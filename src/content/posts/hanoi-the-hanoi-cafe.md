@@ -1,9 +1,6 @@
 ---
 title: 'The Hanoi Cafe: Where to Eat (4.8★)'
-description: >-
-  The Hanoi Cafe, tucked down a narrow lane on P. Yên Thái in Hoan Kiem's Old
-  Quarter, is a well-known spot for egg coffee and Vietnamese home cooking, open
-  daily 7:45am–10pm. 4.8★ (2,515 reviews) — what visitors say, hours, and tips.
+description: The Hanoi Cafe, tucked down a narrow lane on P. Yên Thái in Hoan Kiem's Old Quarter, is a well-known spot for egg coffee and Vietnamese home cooking, open daily 7:45am–10pm. 4.8★ (2,515 reviews). What visitors say, hours, and tips.
 country: Vietnam
 region: Hanoi
 category: restaurant

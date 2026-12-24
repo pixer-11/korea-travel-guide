@@ -1,6 +1,6 @@
 ---
 title: "Purani Haveli: Hyderabad Travel Guide (4.4★)"
-description: "Purani Haveli is a 19th-century European-style palace in Hyderabad's Old City, near Pathar Gatti and about a kilometre from Charminar. 4.4★ (662 reviews) — what visitors say, hours, and tips."
+description: Purani Haveli is a 19th-century European-style palace in Hyderabad's Old City, near Pathar Gatti and about a kilometre from Charminar. 4.4★ (662 reviews). What visitors say, hours, and tips.
 country: "India"
 region: "Hyderabad"
 category: "hidden-gem"

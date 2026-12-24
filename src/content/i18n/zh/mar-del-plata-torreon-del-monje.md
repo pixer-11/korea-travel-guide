@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: mar-del-plata-torreon-del-monje
-srcHash: '783b74ff5489'
+srcHash: 'daadc258c965'
 title: 修士塔（Torreón del Monje）：马德普拉塔旅行指南（4.4★）
 description: 修士塔是马德普拉塔海边一座带雉堞的崖顶塔楼，位于Paseo Jesús de Galíndez，夹在布里斯托尔海滩与瓦雷塞海滩之间。评分4.4★（25,501条评价），本文汇总游客评价、开放时间和游览建议。
 quickAnswer: 修士塔（Torreón del Monje）坐落在马德普拉塔的Paseo Jesús de Galíndez，是一座带雉堞的崖顶塔楼，位于布里斯托尔海滩（Playa Bristol）与瓦雷塞海滩（Playa Varese）之间的海岸上。来这里可以走一走石砌人行桥、看看海景，也可以到塔内的咖啡餐厅坐下来歇歇脚。目前每天早上7点开门，周一至周四晚上7点关门，周五至周日晚上8点关门。想在栏杆边占个好位置，最好避开1月和2月，清早前往。

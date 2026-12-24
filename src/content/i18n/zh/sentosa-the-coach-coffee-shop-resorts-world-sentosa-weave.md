@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: sentosa-the-coach-coffee-shop-resorts-world-sentosa-weave
-srcHash: '54c5e7ec065d'
+srcHash: 'bb86372f546e'
 title: The Coach Coffee Shop（圣淘沙名胜世界 WEAVE）旅行指南
 description: The Coach Coffee Shop是一家位于圣淘沙名胜世界（Resorts World Sentosa）WEAVE街区内的咖啡馆，地址为26 Sentosa Gateway，坐落于圣淘沙岛上，最佳到达方式是搭乘圣淘沙捷运（Sentosa Express）。
 quickAnswer: The Coach Coffee Shop是一家位于圣淘沙名胜世界（Resorts World Sentosa）WEAVE街区内的咖啡馆，地址为26 Sentosa Gateway，坐落于圣淘沙岛上，最佳到达方式是搭乘圣淘沙捷运（Sentosa Express，在滨海站/Waterfront Station下车）,或从怡丰城（Vivocity）的圣淘沙海滨栈道（Sentosa Boardwalk）步行前往。这里以马车/复古旅行风格的装潢设计、精品咖啡和全天供应的brunch餐点闻名——建议预留45-75分钟，并选择平日早上前往，以避开度假村周末的人潮。凭借4,100多条评价中4.9的评分，这里确实人气很旺，因此最好避开午餐和晚餐高峰时段前往，而不要指望能找到一处清静之地。
@@ -13,7 +13,7 @@ faq:
   - q: 容易找到座位吗？
     a: 这是一家人气很高、评价极佳的咖啡馆（4.9分，4,100多条评价），所以平日早上或下午2:30-4:30的空闲时段最容易很快入座；周末以及午餐、晚餐时段则可能需要排队等候。
   - q: 需要带现金吗？
-    a: 不需要——在整个圣淘沙名胜世界，刷卡和移动支付都是标准支付方式，而且由于账单通常已包含服务费，因此不需要额外给小费。
+    a: 不需要，在整个圣淘沙名胜世界，刷卡和移动支付都是标准支付方式，而且由于账单通常已包含服务费，因此不需要额外给小费。
   - q: 如果想顺路游览附近的其他景点，周边有什么？
     a: 这家咖啡馆位于名胜世界的WEAVE街区内，靠近新加坡环球影城（Universal Studios Singapore）、S.E.A.海洋馆（S.E.A. Aquarium）以及圣淘沙海滨长廊（Sentosa Waterfront promenade），因此非常适合在游览这些景点前后顺路停留。
 ---
@@ -22,7 +22,7 @@ faq:
 
 The Coach Coffee Shop坐落于WEAVE内——这是圣淘沙名胜世界（Resorts World Sentosa，简称RWS）较新推出的休闲餐饮聚集区，短时间内便积累了一批忠实拥趸——4,100多条评价中获得4.9的评分，这在度假村咖啡馆中相当罕见。店名及室内设计都致敬了旧时代的马车旅行：触感丰富的材质、温暖的木质装潢，以及旅行皮箱风格的陈设，拍照效果出众，却又不至于流于噱头。
 
-无论是作为游览圣淘沙各景点间的咖啡小憩，还是作为专程前往的brunch目的地，这里都同样出色——这也是它既吸引主题乐园一日游客、也吸引专程到访者的原因。
+无论是作为游览圣淘沙各景点间的咖啡小憩，还是作为专程前往的brunch目的地，这里都同样出色。这也是它既吸引主题乐园一日游客、也吸引专程到访者的原因。
 
 ## 如何前往
 

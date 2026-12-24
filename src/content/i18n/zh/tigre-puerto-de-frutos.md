@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: tigre-puerto-de-frutos
-srcHash: '4eed3d6eff88'
+srcHash: '8cb430bb5025'
 title: 蒂格雷水果港（Puerto de Frutos）旅行指南（4.5★）
 description: 蒂格雷水果港（Puerto de Frutos）位于卢汉河（Río Luján）畔的Sarmiento 160，是一座规模很大的滨水手工艺品和家居用品市场。从布宜诺斯艾利斯乘米特雷线（Mitre）火车北上，约1小时可到。4.5★（104,554条评价）。本文汇总游客评价、开放时间和实用贴士。
 quickAnswer: 蒂格雷水果港（Puerto de Frutos）坐落在卢汉河（Río Luján）畔的Sarmiento 160，是一座大型滨水手工艺品和家居用品市场。从布宜诺斯艾利斯乘米特雷线（Mitre）火车往北约1小时即到。目前的开放时间为：工作日上午10点至下午6点，周末上午10点至晚上8点。周末中午12点到晚上8点人潮汹涌，建议挑工作日上午10点至12点前往。

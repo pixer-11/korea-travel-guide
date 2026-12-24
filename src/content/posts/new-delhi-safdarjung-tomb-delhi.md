@@ -1,8 +1,6 @@
 ---
 title: 'Safdarjung Tomb, Delhi: New Delhi Travel Guide (4.4★)'
-description: >-
-  Safdarjung Tomb is a Mughal-era garden mausoleum in south-central Delhi, open
-  daily 9am–7pm. 4.4★ (16,691 reviews) — what visitors say, hours, and tips.
+description: Safdarjung Tomb is a Mughal-era garden mausoleum in south-central Delhi, open daily 9am–7pm. 4.4★ (16,691 reviews). What visitors say, hours, and tips.
 country: India
 region: New Delhi
 category: attraction

@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: cappadocia-kaymakli-underground-city
-srcHash: 'd7ac59ca7079'
+srcHash: '45053620cb44'
 title: 卡伊马克利地下城：卡帕多奇亚旅行指南（4.7★）
 description: 卡伊马克利地下城（Kaymakli Underground City）位于卡帕多奇亚的卡伊马克利小镇地下，在内夫谢希尔（Nevşehir）以南约20km处，每天早上8:00至晚上7:15开放。4.7★（21,206条评价），本文汇总游客评价、开放时间和实用贴士。
 quickAnswer: 卡伊马克利地下城位于卡帕多奇亚的卡伊马克利（Kaymaklı）小镇地下，在内夫谢希尔以南约20km处，每天早上8:00至晚上7:15开放。工作日游客最少。上午10点到下午5点之间旅行团扎堆，隧道里人挤人，所以周末最好赶在上午10点之前或下午5点之后到。

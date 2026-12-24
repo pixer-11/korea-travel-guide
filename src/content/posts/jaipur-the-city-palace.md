@@ -1,9 +1,6 @@
 ---
 title: 'The City Palace: Jaipur Travel Guide (4.4★)'
-description: >-
-  The City Palace sits at the heart of Jaipur's Pink City, open daily
-  9:30am–7:30pm, and needs a solid two to three hours to see properly. 4.4★
-  (60,463 reviews) — what visitors say, hours, and tips.
+description: The City Palace sits at the heart of Jaipur's Pink City, open daily 9:30am–7:30pm, and needs a solid two to three hours to see properly. 4.4★ (60,463 reviews). What visitors say, hours, and tips.
 country: India
 region: Jaipur
 category: attraction

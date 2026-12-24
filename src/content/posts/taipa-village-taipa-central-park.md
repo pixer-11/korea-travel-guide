@@ -1,6 +1,6 @@
 ---
 title: "Taipa Central Park: Taipa Village Travel Guide (4.3★)"
-description: "Taipa Central Park is a municipal park on Rua de Seng Tou in central Taipa, a short walk from the old lanes of Taipa Village. 4.3★ (444 reviews) — what visitors say, hours, and tips."
+description: Taipa Central Park is a municipal park on Rua de Seng Tou in central Taipa, a short walk from the old lanes of Taipa Village. 4.3★ (444 reviews). What visitors say, hours, and tips.
 country: "Macau"
 region: "Taipa Village"
 category: "attraction"

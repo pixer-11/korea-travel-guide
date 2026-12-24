@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: fussen-restaurant-madame-plusch
-srcHash: 'c83b6090ad66'
+srcHash: '334c11697172'
 title: 'Restaurant Madame Plüsch: dónde comer en Füssen (4.6★)'
 description: 'En el casco antiguo de Füssen, en Drehergasse 48, el Restaurant Madame Plüsch sirve cocina alemana tradicional y es famoso por sus fuentes para compartir de spätzle, salchichas ahumadas y chucrut. 4.6★ (1,362 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En el casco antiguo de Füssen, en Drehergasse 48, se encuentra el Restaurant Madame Plüsch, un local de cocina alemana tradicional cuya fama se debe a sus fuentes para compartir de spätzle, salchichas ahumadas y chucrut. Abre de jueves a lunes, con almuerzos de 12 a 4 de la tarde y cenas de 5 a 11 de la noche. Los martes y los miércoles permanece cerrado. Conviene reservar para cenar y, los días de visita a los castillos, organizarse para llegar antes de las 4 o a partir de las 5 de la tarde.

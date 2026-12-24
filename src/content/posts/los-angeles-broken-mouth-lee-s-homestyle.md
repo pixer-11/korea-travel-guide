@@ -1,6 +1,6 @@
 ---
 title: 'Broken Mouth: Lee''s Homestyle: Los Angeles Travel Guide'
-description: 'Broken Mouth: Lee''s Homestyle in Los Angeles, United States — a new/trending spot: what it is, where it is, and how to visit.'
+description: 'Broken Mouth: Lee''s Homestyle is a Hawaiian-Korean counter tucked inside a Downtown Los Angeles food court, run by Tim Lee and known for the original LA Meat Jun and garlic shrimp.'
 country: United States
 region: Los Angeles
 category: hidden-gem

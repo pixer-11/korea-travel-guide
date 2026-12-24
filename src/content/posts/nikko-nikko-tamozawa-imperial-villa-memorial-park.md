@@ -1,9 +1,6 @@
 ---
 title: 'Nikko Tamozawa Imperial Villa Memorial Park: Travel Guide'
-description: >-
-  Nikko Tamozawa Imperial Villa Memorial Park sits in the town of Nikko, a short
-  walk from Tosho-gu shrine, and is open every day except Tuesday from 9am to
-  5pm. 4.4★ (2,460 reviews) — what visitors say, hours, and tips.
+description: Nikko Tamozawa Imperial Villa Memorial Park sits in the town of Nikko, a short walk from Tosho-gu shrine, and is open every day except Tuesday from 9am to 5pm. 4.4★ (2,460 reviews). What visitors say, hours, and tips.
 country: Japan
 region: Nikko
 category: attraction

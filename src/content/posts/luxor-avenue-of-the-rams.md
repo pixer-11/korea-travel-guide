@@ -1,6 +1,6 @@
 ---
 title: "Avenue of the Rams: Luxor Travel Guide (4.8★)"
-description: "Avenue of the Rams in Luxor is the ancient processional road, lined with sphinxes, that runs about 2.7 km through the modern city between Luxor Temple and Karnak Temple. 4.8★ (371 reviews) — what visitors say, hours, and tips."
+description: Avenue of the Rams in Luxor is the ancient processional road, lined with sphinxes, that runs about 2.7 km through the modern city between Luxor Temple and Karnak Temple. 4.8★ (371 reviews). What visitors say, hours, and tips.
 country: "Egypt"
 region: "Luxor"
 category: "hidden-gem"

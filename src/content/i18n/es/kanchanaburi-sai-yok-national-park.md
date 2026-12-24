@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kanchanaburi-sai-yok-national-park
-srcHash: 'ab5b2091d512'
+srcHash: 'e9d35fbdd848'
 title: 'Parque Nacional Sai Yok: Guía de viaje de Kanchanaburi (4,4★)'
 description: 'El Parque Nacional Sai Yok se encuentra a unos 100 km al noroeste de la ciudad de Kanchanaburi, junto al río Khwae Noi, cerca de la frontera con Myanmar. 4,4★ (2.613 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Parque Nacional Sai Yok se encuentra a unos 100 km al noroeste de la ciudad de Kanchanaburi, junto al río Khwae Noi, cerca de la frontera con Myanmar. Abre todos los días de 7:00 a 17:00, y sus principales atractivos son la cascada Sai Yok Yai (que cae directamente al río), la cueva Daowadueng y las casas flotantes donde se puede pasar la noche. Conviene reservar medio día para la cascada y las cuevas, o pernoctar en el río para disfrutarlo sin las multitudes de los autobuses turísticos.

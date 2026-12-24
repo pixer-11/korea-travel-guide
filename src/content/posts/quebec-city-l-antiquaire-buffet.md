@@ -1,10 +1,6 @@
 ---
 title: 'L''Antiquaire Buffet: Where to Eat in Quebec City (4.5★)'
-description: >-
-  L'Antiquaire Buffet is a long-running diner at 95 Rue Saint-Paul in Quebec
-  City's Lower Town, near the Old Port, serving big plates of classic Canadian
-  food and breakfast all day. 4.5★ (3,909 reviews) — what visitors say, hours,
-  and tips.
+description: L'Antiquaire Buffet is a long-running diner at 95 Rue Saint-Paul in Quebec City's Lower Town, near the Old Port, serving big plates of classic Canadian food and breakfast all day. 4.5★ (3,909 reviews). What visitors say, hours, and tips.
 country: Canada
 region: Quebec City
 category: restaurant

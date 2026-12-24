@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: niagara-falls-brock-s-monument
-srcHash: 'eecce59c3474'
+srcHash: '24a0ae3afa42'
 title: 'Monumento a Brock: guía de viaje de las cataratas del Niágara (4.7★)'
 description: Situado en Queenston Heights, en Niagara-on-the-Lake, el Monumento a Brock queda a unos 15 minutos en coche al norte de las cataratas por la Niagara River Parkway. Con una valoración de 4.7★ (608 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
 quickAnswer: En lo alto de Queenston Heights, en Niagara-on-the-Lake, se alza el Monumento a Brock (Brock's Monument), a unos 15 minutos en coche al norte de las cataratas por la Niagara River Parkway. Por dentro de la columna sube una estrecha escalera de caracol que conduce a un pequeño mirador sobre la garganta del río. Si suma un paseo por el campo de batalla, calcule entre 60 y 90 minutos. Según Google, abre de 10am a 5pm, pero el horario varía según la temporada, así que conviene consultar la web de Parks Canada antes de ir.

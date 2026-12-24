@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: taiping-perak-museum
-srcHash: 'fe22bdd41f32'
+srcHash: 'c068399aa7ad'
 title: 'Museo de Perak: guía de viaje de Taiping (4.4★)'
 description: 'El Museo de Perak, en Taiping, es el más antiguo de Malasia: un edificio colonial de estilo 1833 repleto de especímenes de historia natural, objetos tribales y testimonios del pasado minero del estaño en Perak. 4.4★ (3,393 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: 'Instalado en un edificio colonial de estilo 1833, el Museo de Perak de Taiping es el más antiguo de Malasia y reúne especímenes de historia natural, objetos tribales y la historia de la minería del estaño en Perak. Abre a diario de 9am–5pm. Lo ideal es acudir temprano un fin de semana: entre las 9am–10am reina la calma y la afluencia solo aumenta de 12pm–2pm. Calcule entre 45–60 minutos, o algo más si piensa detenerse en la sala de taxidermia.'

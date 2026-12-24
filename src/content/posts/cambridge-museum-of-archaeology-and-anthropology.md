@@ -1,6 +1,6 @@
 ---
 title: "Museum of Archaeology and Anthropology: Cambridge Travel Guide"
-description: "The Museum of Archaeology and Anthropology sits on Downing Street in central Cambridge, a few minutes' walk from the Grand Arcade and Lion Yard shops. 4.7★ (487 reviews) — what visitors say, hours, and tips."
+description: The Museum of Archaeology and Anthropology sits on Downing Street in central Cambridge, a few minutes' walk from the Grand Arcade and Lion Yard shops. 4.7★ (487 reviews). What visitors say, hours, and tips.
 country: "United Kingdom"
 region: "Cambridge"
 category: "hidden-gem"

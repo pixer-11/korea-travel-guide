@@ -1,9 +1,6 @@
 ---
 title: 'Supertree Grove: Marina Bay Travel Guide (4.7★)'
-description: >-
-  Supertree Grove sits in Gardens by the Bay, on the Marina Bay waterfront next
-  to Marina Bay Sands. 4.7★ (55,329 reviews) — what visitors say, hours, and
-  tips.
+description: Supertree Grove sits in Gardens by the Bay, on the Marina Bay waterfront next to Marina Bay Sands. 4.7★ (55,329 reviews). What visitors say, hours, and tips.
 country: Singapore
 region: Marina Bay
 category: attraction

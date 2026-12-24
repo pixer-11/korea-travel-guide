@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: taipei-ive-world-tour-2026-show-what-i-am-taipei
-srcHash: '1361f82058ec'
+srcHash: 'fa717e8e0978'
 title: 아이브 월드투어 2026 'SHOW WHAT I AM' 타이베이 공연 총정리 (타이베이)
 description: 아이브의 'SHOW WHAT I AM' 월드투어 타이베이 공연은 2026년 9월 11~13일, 타이베이 아레나에서 사흘간 열리는 일정이었습니다. 발표 내용과 함께 공연장과 주변 정보를 정리했습니다.
 quickAnswer: 아이브의 'SHOW WHAT I AM' 월드투어 타이베이 공연은 2026년 9월 11~13일에 쑹산구 타이베이 아레나(Taipei Arena)에서 사흘간 열리는 일정이었습니다. 발표에 따르면 아레나 무대의 중심에는 '애프터 라이크(After Like)'와 '러브 다이브(Love Dive)', 그리고 새 EP 수록곡이 놓일 계획이었습니다. 예매 세부 사항과 정확한 입장 시간, 세트리스트의 구체적인 구성은 날짜와 달리 발표 내용에 들어 있지 않았습니다.

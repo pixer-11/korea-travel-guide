@@ -1,6 +1,6 @@
 ---
 title: 'Hanro: Shanghai Travel Guide'
-description: 'Hanro in Shanghai, China — a new/trending spot: what it is, where it is, and how to visit.'
+description: Hanro is an upscale Korean BBQ restaurant on Donghu Lu in Shanghai's former French Concession, known for dry- and wet-aged imported beef and pork and a rare lineup of Korean soju, cheongju, and makgeolli not sold elsewhere in China.
 country: China
 region: Shanghai
 category: trendy
@@ -14,7 +14,7 @@ faq:
   - q: Where exactly is Hanro located?
     a: It's on Donghu Lu in Shanghai's former French Concession, a quieter tree-lined street near the Julu Lu and Middle Huaihai Road dining and nightlife clusters.
   - q: Do I need a reservation?
-    a: Yes — as a trending, chef-driven opening, weekend evenings fill fast. Book via phone or a platform like Dianping rather than risking a walk-in.
+    a: Yes, as a trending, chef-driven opening, weekend evenings fill fast. Book via phone or a platform like Dianping rather than risking a walk-in.
   - q: What makes Hanro different from other Korean BBQ spots in Shanghai?
     a: It dry- and wet-ages its imported beef and pork in-house, a technique uncommon for Korean BBQ in China, and stocks niche Korean soju, cheongju, and makgeolli not distributed elsewhere in the country.
   - q: What's the best time to visit?

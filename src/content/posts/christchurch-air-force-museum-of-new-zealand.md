@@ -1,6 +1,6 @@
 ---
 title: "Air Force Museum of New Zealand: Christchurch Travel Guide"
-description: "The Air Force Museum of New Zealand sits at 45 Harvard Avenue in Wigram, Christchurch, on the old airfield where the country's military aviation began. 4.7★ (2,418 reviews) — what visitors say, hours, and tips."
+description: The Air Force Museum of New Zealand sits at 45 Harvard Avenue in Wigram, Christchurch, on the old airfield where the country's military aviation began. 4.7★ (2,418 reviews). What visitors say, hours, and tips.
 country: "New Zealand"
 region: "Christchurch"
 category: "attraction"

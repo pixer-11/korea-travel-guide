@@ -1,9 +1,6 @@
 ---
 title: 'The Dubai Fountain: Downtown Dubai Travel Guide (4.8★)'
-description: >-
-  The Dubai Fountain performs on the man-made lake at the foot of Burj Khalifa,
-  with jets shooting up to 140 meters in time with music and colored lights.
-  4.8★ (139,098 reviews) — what visitors say, hours, and tips.
+description: The Dubai Fountain performs on the man-made lake at the foot of Burj Khalifa, with jets shooting up to 140 meters in time with music and colored lights. 4.8★ (139,098 reviews). What visitors say, hours, and tips.
 country: United Arab Emirates
 region: Downtown Dubai
 category: hidden-gem
@@ -36,36 +33,18 @@ place:
 tags:
   - downtown dubai
   - hidden gem
-quickAnswer: >-
-  The Dubai Fountain performs on the man-made lake at the foot of Burj Khalifa,
-  with jets shooting up to 140 meters in time with music and colored lights.
-  Shows run in the evening every 30 minutes, and it's free to watch from the
-  promenade — arrive at least 20 minutes early for a spot at the rail. This is
-  one of Downtown Dubai's busiest attractions, so plan around the crowds rather
-  than expect solitude.
+quickAnswer: The Dubai Fountain performs on the man-made lake at the foot of Burj Khalifa, with jets shooting up to 140 meters in time with music and colored lights. Shows run in the evening every 30 minutes, and it's free to watch from the promenade. Arrive at least 20 minutes early for a spot at the rail. This is one of Downtown Dubai's busiest attractions, so plan around the crowds rather than expect solitude.
 faq:
   - q: How much does it cost to watch The Dubai Fountain?
-    a: >-
-      Watching from the promenade is free. Paid options exist if you want
-      guaranteed seating, like a waterfront restaurant table or a fountain boat
-      ride, but no ticket is needed to simply stand at the rail.
+    a: Watching from the promenade is free. Paid options exist if you want guaranteed seating, like a waterfront restaurant table or a fountain boat ride, but no ticket is needed to simply stand at the rail.
   - q: What time do the shows start?
-    a: >-
-      Performances run in the evening, roughly every 30 minutes once the sun
-      sets. There isn't a daytime show, so plan your visit for after dark.
+    a: Performances run in the evening, roughly every 30 minutes once the sun sets. There isn't a daytime show, so plan your visit for after dark.
   - q: How long should I spend at the fountain?
-    a: >-
-      Most visitors budget 30–45 minutes — enough to watch one or two full
-      performances and find a good vantage point beforehand.
+    a: Most visitors budget 30–45 minutes — enough to watch one or two full performances and find a good vantage point beforehand.
   - q: How do I get to The Dubai Fountain by metro?
-    a: >-
-      Take the Red Line to Burj Khalifa/Dubai Mall Station, then follow the
-      footbridge into Dubai Mall and exit toward the fountain promenade.
+    a: Take the Red Line to Burj Khalifa/Dubai Mall Station, then follow the footbridge into Dubai Mall and exit toward the fountain promenade.
   - q: Is it very crowded?
-    a: >-
-      Yes — it's one of the most visited attractions in Downtown Dubai. Weekday
-      evenings are calmer than weekends, and arriving 20 minutes before showtime
-      helps you get a decent spot at the rail.
+    a: Yes, it's one of the most visited attractions in Downtown Dubai. Weekday evenings are calmer than weekends, and arriving 20 minutes before showtime helps you get a decent spot at the rail.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-02'

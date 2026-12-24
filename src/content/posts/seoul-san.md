@@ -1,6 +1,6 @@
 ---
 title: 'San: Where to Eat in Seoul'
-description: 'San in Seoul, South Korea — a new/trending spot: what it is, where it is, and how to visit.'
+description: San is a basement-level modern Korean restaurant in Seoul's Gangnam district, led by chef-owner Jo Seung-hyun, a Benu (San Francisco) alum, and named a "One to Watch" in Asia's 50 Best Restaurants 2026.
 country: South Korea
 region: Seoul
 category: restaurant

@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: guanajuato-basilica-colegiata-de-nuestra-senora-de-guanajuato
-srcHash: 'bd0a68c2e02a'
+srcHash: 'cbb0202617df'
 title: 瓜纳华托圣母大教堂旅行指南
 description: 瓜纳华托圣母大教堂（Basílica Colegiata de Nuestra Señora de Guanajuato）位于瓜纳华托市中心区（Zona Centro）的和平广场，地址为C. Ponciano Aguilar 7，从联合花园步行即可轻松到达。评分4.8★（2,155条评价），本文汇总游客评价、开放时间与参观建议。
 quickAnswer: 瓜纳华托圣母大教堂（Basílica Colegiata de Nuestra Señora de Guanajuato）坐落在瓜纳华托市中心区（Zona Centro）的和平广场（Plaza de la Paz）上，地址为C. Ponciano Aguilar 7，从联合花园（Jardín de la Unión）步行过去很方便。目前的开放时间为周一至周五上午9:30至下午4点、周六上午9:30至中午12:30，谷歌地图显示周日不开放。入内参观预留20–40分钟即可。此行最值得一看的是主祭坛上那尊木雕圣母像，据信已有逾千年历史，可追溯至8世纪。

@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: guadalajara-centro-historico-de-guadalajara
-srcHash: '758ae3391b9c'
+srcHash: 'c385093dd863'
 title: 瓜达拉哈拉历史中心旅游攻略（4.7★）
 description: 瓜达拉哈拉历史中心是该市中心区（Zona Centro）适合步行游览的老城核心。这里以双塔主教座堂为中心，一连串广场向东延伸至卡瓦尼亚斯救济院和圣胡安德迪奥斯市场。4.7★（2,663条评价），游客评价、开放时间与实用贴士一文汇总。
 quickAnswer: 瓜达拉哈拉历史中心（Centro Histórico de Guadalajara）是该市中心区适合步行游览的老城核心。这里以双塔主教座堂为中心，一连串广场向东延伸，直抵卡瓦尼亚斯救济院（Hospicio Cabañas）和圣胡安德迪奥斯市场（Mercado San Juan de Dios）。建议留出一整天。周六、周日18:00–23:00人最多，最好避开周末晚上，早些前往。

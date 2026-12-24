@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: fujairah-fujairah-heritage-village
-srcHash: '463586a23682'
+srcHash: '2973e9893a9f'
 title: 富查伊拉遗产村旅行指南（4.5★）
 description: 富查伊拉遗产村位于富查伊拉城边的谢里亚（Al Sharyah），是一座展示东海岸传统生活的露天博物馆。评分4.5★（179条评价），本文汇总游客评价、开放时间和实用贴士。
 quickAnswer: 富查伊拉遗产村坐落在富查伊拉城边的谢里亚（Al Sharyah），是一座再现东海岸传统生活的露天博物馆。平日开放时间为早上8:00至下午6:30，周五只在下午2:30至6:30开放。参观大约需要一小时。最好在天气凉爽的10月至次年4月间早点去，还可以顺道游览附近的富查伊拉城堡和艾因马扎卜花园（Ain Al Madhab Gardens）。

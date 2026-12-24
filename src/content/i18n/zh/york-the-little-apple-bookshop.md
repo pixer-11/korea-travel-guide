@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: york-the-little-apple-bookshop
-srcHash: '0e67132184ec'
+srcHash: '3e8e59cf738e'
 title: 约克小苹果书店（The Little Apple Bookshop）旅行指南（4.8★）
 description: 小苹果书店（The Little Apple Bookshop）是一家小型独立书店，位于约克市中心的13 High Petergate，步行几分钟即可到达约克大教堂和布特姆城门。评分4.8★（195条评价）。本文汇总游客评价、营业时间和实用贴士。
 quickAnswer: 小苹果书店（The Little Apple Bookshop）坐落在约克市中心的13 High Petergate，是一家小型独立书店，离约克大教堂和布特姆城门都只有几分钟步行路程。店里既有童书，也有面向成人的书籍，还出售各类礼品。目前的营业时间为周一至周六9:00–17:30，周日10:00–17:00。大教堂周边的街道越晚越拥挤，建议一早就去。

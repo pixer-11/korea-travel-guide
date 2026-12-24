@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: brisbane-queensland-museum-kurilpa
-srcHash: '7113c6b11fdb'
+srcHash: '896926b11ddb'
 title: 'Queensland Museum Kurilpa: guía de viaje de Brisbane (4.6★)'
 description: El Queensland Museum Kurilpa es el museo estatal de historia natural, ciencia y cultura. Con 4.6★ (10,309 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
 quickAnswer: El Queensland Museum Kurilpa es el museo de historia natural, ciencia y cultura del estado. Se encuentra en el Queensland Cultural Centre, en South Brisbane, a poca distancia a pie del centro (CBD) cruzando el puente Victoria (Victoria Bridge). Abre todos los días de 9:30am a 5pm. Entre semana, la franja más tranquila es de 4pm a 5pm. Los fines de semana conviene evitar el horario de 11am a 4pm, cuando registra la mayor afluencia.

@@ -1,10 +1,6 @@
 ---
 title: 'Conservatory Garden: New York Travel Guide (4.8★)'
-description: >-
-  Enter Central Park at 5th Avenue and 105th Street through the wrought-iron
-  Vanderbilt Gate and you're in the Conservatory Garden, a six-acre formal
-  garden split into Italian, French, and English sections, open 8am until 8pm.
-  4.8★ (2,964 reviews) — what visitors say, hours, and tips.
+description: Enter Central Park at 5th Avenue and 105th Street through the wrought-iron Vanderbilt Gate and you're in the Conservatory Garden, a six-acre formal garden split into Italian, French, and English sections, open 8am until 8pm. 4.8★ (2,964 reviews). What visitors say, hours, and tips.
 country: United States
 region: New York
 category: attraction
@@ -66,29 +62,15 @@ quickAnswer: >-
   longer if you linger by the fountains.
 faq:
   - q: How do I get to the Conservatory Garden?
-    a: >-
-      Enter Central Park at 5th Avenue and 105th Street through the Vanderbilt
-      Gate. By subway, take the 6 train to 103rd Street (walk north) or the 2/3
-      to Central Park North–110th Street.
+    a: Enter Central Park at 5th Avenue and 105th Street through the Vanderbilt Gate. By subway, take the 6 train to 103rd Street (walk north) or the 2/3 to Central Park North–110th Street.
   - q: Is there an admission fee?
-    a: >-
-      No, entry is free — the garden is open to the public daily from 8am until
-      8pm, same as the rest of Central Park.
+    a: No, entry is free. The garden is open to the public daily from 8am until 8pm, same as the rest of Central Park.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekdays it's calmest from 2pm to 8pm, and on weekends from 1pm to 8pm.
-      Weekends before 7pm tend to be the busiest window, so avoid a Saturday or
-      Sunday morning if you want it peaceful.
+    a: Weekdays it's calmest from 2pm to 8pm, and on weekends from 1pm to 8pm. Weekends before 7pm tend to be the busiest window, so avoid a Saturday or Sunday morning if you want it peaceful.
   - q: How long should I spend there?
-    a: >-
-      Most visitors spend 45 minutes to an hour walking through all three garden
-      sections — Italian, French, and English. Add extra time if you plan to sit
-      by the fountains or lily pond.
+    a: Most visitors spend 45 minutes to an hour walking through all three garden sections — Italian, French, and English. Add extra time if you plan to sit by the fountains or lily pond.
   - q: What's nearby worth combining with a visit?
-    a: >-
-      The Conservatory Water (model boat pond) and the North Woods are both a
-      walk away within Central Park, and the Museum of the City of New York and
-      El Museo del Barrio sit just across 5th Avenue.
+    a: The Conservatory Water (model boat pond) and the North Woods are both a walk away within Central Park, and the Museum of the City of New York and El Museo del Barrio sit just across 5th Avenue.
 aiGenerated: true
 draft: false
 updatedDate: '2026-09-24'

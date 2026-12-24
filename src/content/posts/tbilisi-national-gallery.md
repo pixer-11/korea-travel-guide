@@ -1,6 +1,6 @@
 ---
 title: "National Gallery: Tbilisi Travel Guide (4.3★)"
-description: "The National Gallery sits at 11 Shota Rustaveli Avenue in central Tbilisi, right beside Kashveti Church. 4.3★ (1,663 reviews) — what visitors say, hours, and tips."
+description: The National Gallery sits at 11 Shota Rustaveli Avenue in central Tbilisi, right beside Kashveti Church. 4.3★ (1,663 reviews). What visitors say, hours, and tips.
 country: "Georgia"
 region: "Tbilisi"
 category: "attraction"

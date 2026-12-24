@@ -56,31 +56,15 @@ quickAnswer: >-
   lunch at the floating restaurant.
 faq:
   - q: How do I get to Kilim Geoforest Park?
-    a: >-
-      Head to the Kilim River Tourism Jetty in Mukim Kampung Kilim, about a
-      30-40 minute drive from Pantai Cenang or 20 minutes from Kuah town/the
-      Cable Car base. Most visitors arrive by rental car, Grab, or a
-      hotel-arranged transfer, then join a boat tour from the jetty.
+    a: Head to the Kilim River Tourism Jetty in Mukim Kampung Kilim, about a 30-40 minute drive from Pantai Cenang or 20 minutes from Kuah town/the Cable Car base. Most visitors arrive by rental car, Grab, or a hotel-arranged transfer, then join a boat tour from the jetty.
   - q: How long does a Kilim mangrove tour take?
-    a: >-
-      The standard boat tour runs about two hours, covering mangrove channels, a
-      fish-feeding stop, a limestone cave, and open-lagoon eagle watching. Add
-      extra time if you want to kayak or eat at the floating restaurant.
+    a: The standard boat tour runs about two hours, covering mangrove channels, a fish-feeding stop, a limestone cave, and open-lagoon eagle watching. Add extra time if you want to kayak or eat at the floating restaurant.
   - q: When is the quietest time to visit?
-    a: >-
-      Roughly 9am to 11am brings cooler air, smoother water, and fewer boats,
-      before the mid-morning tour groups arrive. Afternoons get busier and
-      choppier as wind picks up.
+    a: Roughly 9am to 11am brings cooler air, smoother water, and fewer boats, before the mid-morning tour groups arrive. Afternoons get busier and choppier as wind picks up.
   - q: What's the best time of year to go?
-    a: >-
-      November to March is Langkawi's drier season and generally gives the most
-      reliable weather, though tours run year-round since Kilim is a rainforest
-      ecosystem and rain is always possible.
+    a: November to March is Langkawi's drier season and generally gives the most reliable weather, though tours run year-round since Kilim is a rainforest ecosystem and rain is always possible.
   - q: Is Kilim Geoforest Park good for kids or non-swimmers?
-    a: >-
-      Yes — you stay on the boat for most of the tour, life jackets are provided
-      and required, and the pace is gentle. The cave stop and fish-feeding are
-      usually the highlights for younger visitors.
+    a: Yes, you stay on the boat for most of the tour, life jackets are provided and required, and the pace is gentle. The cave stop and fish-feeding are usually the highlights for younger visitors.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-13'

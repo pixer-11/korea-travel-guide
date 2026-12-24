@@ -1,6 +1,6 @@
 ---
 title: "Gangneung Jungang Market: Travel Guide (4.0★)"
-description: "Gangneung Jungang Market is downtown Gangneung's main traditional market, at 21 Geumseong-ro, about a 20-minute walk from Gangneung KTX Station. 4.0★ (17,099 reviews) — what visitors say, hours, and tips."
+description: Gangneung Jungang Market is downtown Gangneung's main traditional market, at 21 Geumseong-ro, about a 20-minute walk from Gangneung KTX Station. 4.0★ (17,099 reviews). What visitors say, hours, and tips.
 country: "South Korea"
 region: "Gangneung"
 category: "hidden-gem"

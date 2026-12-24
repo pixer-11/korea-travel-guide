@@ -1,10 +1,6 @@
 ---
 title: 'Plaza Mayor de Puno: Travel Guide (4.4★)'
-description: >-
-  Plaza Mayor de Puno, also called the Plaza de Armas, is the main square of
-  central Puno, Peru, framed by Puno Cathedral and colonial-era houses at around
-  3,800 metres above sea level. 4.4★ (10,758 reviews) — what visitors say,
-  hours, and tips.
+description: Plaza Mayor de Puno, also called the Plaza de Armas, is the main square of central Puno, Peru, framed by Puno Cathedral and colonial-era houses at around 3,800 metres above sea level. 4.4★ (10,758 reviews). What visitors say, hours, and tips.
 country: Peru
 region: Puno
 category: attraction

@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: hong-kong-socio
-srcHash: 'e3d7bf26533f'
+srcHash: '54f873233fa6'
 title: 'Socio: guía de viaje de Hong Kong'
-description: 'Socio en Hong Kong, Hong Kong: un local nuevo y de moda. Qué es, dónde está y cómo visitarlo.'
+description: 'Socio es un pequeño bar de cócteles en Soho, Hong Kong, construido en torno a una sola idea: nada de lo que hay detrás de la barra se desperdicia.'
 quickAnswer: 'Socio es un pequeño bar de cócteles en Soho, Hong Kong, construido en torno a una sola idea: nada de lo que hay detrás de la barra se desperdicia. El equipo recoge ingredientes sobrantes de los restaurantes vecinos y los convierte en tragos como el vodka infusionado con conchas de ostra y el highball de whisky con piel de plátano, de modo que la carta cambia según cambian los ingredientes prestados. Conviene ir entre semana para conseguir un lugar en la barra, y confirmar antes de salir el horario vigente y si se necesita reserva, ya que se trata de un local nuevo y en constante evolución.'
 faq:
   - q: ¿Dónde está exactamente Socio?

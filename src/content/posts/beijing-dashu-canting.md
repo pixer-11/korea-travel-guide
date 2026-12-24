@@ -1,6 +1,6 @@
 ---
 title: '(Dashu Canting): Beijing Travel Guide'
-description: '大树餐厅 (Dashu Canting) in Beijing, China — a new/trending spot: what it is, where it is, and how to visit.'
+description: Dashu Canting (大树餐厅) is a Cantonese-leaning art-social restaurant in Beijing built around a dramatic, award-winning interior and a viral curry chicken with bread.
 country: China
 region: Beijing
 category: trendy

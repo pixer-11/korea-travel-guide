@@ -1,6 +1,6 @@
 ---
 title: 'Ora: Tashkent Travel Guide'
-description: 'Ora in Tashkent, Uzbekistan — a new/trending spot: what it is, where it is, and how to visit.'
+description: Ora is a new Italian-European restaurant that's quickly become one of the trendiest tables in central Tashkent, praised for its food and its buzzy, design-forward room.
 country: Uzbekistan
 region: Tashkent
 category: trendy
@@ -16,7 +16,7 @@ faq:
   - q: Where in Tashkent is Ora located?
     a: It's in central Tashkent, within the main area most visitors already explore, making it easy to pair with a day of sightseeing before dinner.
   - q: Do I need a reservation?
-    a: Yes — as a trending new opening, Ora fills up quickly, particularly on weekend evenings. Book ahead rather than planning to walk in.
+    a: Yes, as a trending new opening, Ora fills up quickly, particularly on weekend evenings. Book ahead rather than planning to walk in.
   - q: What's the best time to visit for a quieter experience?
     a: An early weeknight dinner is generally your best bet at buzzy new restaurants like this, though you should confirm current opening hours before you go.
   - q: Should I confirm details before visiting?

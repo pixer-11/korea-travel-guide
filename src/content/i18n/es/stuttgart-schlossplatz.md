@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: stuttgart-schlossplatz
-srcHash: '6995fac36eef'
+srcHash: 'bb92f9eedaca'
 title: 'Schlossplatz: guía de viaje de Stuttgart (4.6★)'
 description: 'En pleno centro de Stuttgart, la Schlossplatz es la plaza principal de la ciudad, donde confluyen la Königstraße, el Palacio Nuevo (Neues Schloss) y el Kunstmuseum; se puede visitar a cualquier hora y sin entrada. 4.6★ (46,866 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En pleno centro de Stuttgart, donde confluyen la Königstraße, el Palacio Nuevo (Neues Schloss) y el Kunstmuseum, se extiende la Schlossplatz, la plaza principal de la ciudad. Está abierta a todas horas y no requiere entrada. Para recorrerla bastan de 30 a 60 minutos, aunque conviene reservar más tiempo si coincide con algún festival o concierto de verano. Justo debajo se encuentra la parada de Stadtbahn Schlossplatz, y desde la estación central (Stuttgart Hauptbahnhof) se llega a pie en unos 10 minutos por la Königstraße.

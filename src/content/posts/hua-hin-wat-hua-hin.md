@@ -1,9 +1,6 @@
 ---
 title: 'Wat Hua Hin: Travel Guide (4.5★)'
-description: >-
-  Wat Hua Hin is a working Buddhist temple in Hua Hin town, a short walk or
-  tuk-tuk ride from the beach and clock tower area. 4.5★ (1,260 reviews) — what
-  visitors say, hours, and tips.
+description: Wat Hua Hin is a working Buddhist temple in Hua Hin town, a short walk or tuk-tuk ride from the beach and clock tower area. 4.5★ (1,260 reviews). What visitors say, hours, and tips.
 country: Thailand
 region: Hua Hin
 category: attraction

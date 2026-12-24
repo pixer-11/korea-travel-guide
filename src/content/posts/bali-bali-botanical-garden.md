@@ -1,9 +1,6 @@
 ---
 title: 'Bali Botanical Garden: Travel Guide (4.6★)'
-description: >-
-  Bali Botanical Garden (Kebun Raya Bali) sits in Candikuning, up in the cool
-  highlands near Bedugul in Tabanan regency, about 90 minutes north of Denpasar
-  or Ubud. 4.6★ (18,780 reviews) — what visitors say, hours, and tips.
+description: Bali Botanical Garden (Kebun Raya Bali) sits in Candikuning, up in the cool highlands near Bedugul in Tabanan regency, about 90 minutes north of Denpasar or Ubud. 4.6★ (18,780 reviews). What visitors say, hours, and tips.
 country: Indonesia
 region: Bali
 category: attraction

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hue-truong-tien-bridge
-srcHash: 'd8a116b66f9a'
+srcHash: 'f95ab71ba4ee'
 title: 'Puente Truong Tien: guía de viaje de Hue (4.7★)'
 description: En Phu Xuan (Hue), el puente Truong Tien es una estructura de acero de la década de 1890 que cruza el río de los Perfumes entre la orilla de la Ciudadela y la ciudad nueva del sur. Con 4.7★ (759 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y algunos consejos.
 quickAnswer: 'En Phu Xuan (Hue), el puente Truong Tien es una estructura de acero levantada en la década de 1890 que une, sobre el río de los Perfumes, la orilla de la Ciudadela con la ciudad nueva del sur. Lo ideal es recorrerlo al caer la tarde y quedarse hasta el anochecer: a esa hora la luz sobre el río es más suave y, ya de noche, las celosías se iluminan con colores cambiantes. Para cruzarlo a pie y detenerse a hacer fotos, calcule entre 15 y 30 minutos.'

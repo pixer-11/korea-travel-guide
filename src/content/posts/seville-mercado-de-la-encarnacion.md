@@ -1,6 +1,6 @@
 ---
 title: "Mercado de la Encarnación: Seville Travel Guide (4.3★)"
-description: "Mercado de la Encarnación is the covered food market for produce, meat and seafood at street level beneath the Metropol Parasol (Las Setas) in Seville's Casco Antiguo. 4.3★ (2,689 reviews) — what visitors say, hours, and tips."
+description: Mercado de la Encarnación is the covered food market for produce, meat and seafood at street level beneath the Metropol Parasol (Las Setas) in Seville's Casco Antiguo. 4.3★ (2,689 reviews). What visitors say, hours, and tips.
 country: "Spain"
 region: "Seville"
 category: "hidden-gem"

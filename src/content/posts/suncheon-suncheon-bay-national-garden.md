@@ -71,30 +71,15 @@ quickAnswer: >-
   with the wetland's reed fields and observatory hill.
 faq:
   - q: How do I get to Suncheon Bay National Garden without a car?
-    a: >-
-      Take a KTX or regional train to Suncheon Station, then a local city bus or
-      taxi (roughly 20–30 minutes) directly to the garden's main entrance.
+    a: Take a KTX or regional train to Suncheon Station, then a local city bus or taxi (roughly 20–30 minutes) directly to the garden's main entrance.
   - q: How long should I plan for a visit?
-    a: >-
-      Two to three hours covers the garden's main zones; allow a half day or
-      more if you're also walking or shuttling over to the adjoining Suncheon
-      Bay Wetland Reserve.
+    a: Two to three hours covers the garden's main zones; allow a half day or more if you're also walking or shuttling over to the adjoining Suncheon Bay Wetland Reserve.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekdays stay manageable all day (9am–8pm). On weekends, avoid 11am–6pm
-      when it's busiest, and aim instead for the final hour before closing,
-      7–8pm, when crowds thin out noticeably.
+    a: Weekdays stay manageable all day (9am–8pm). On weekends, avoid 11am–6pm when it's busiest, and aim instead for the final hour before closing, 7–8pm, when crowds thin out noticeably.
   - q: What's the best season to see the gardens?
-    a: >-
-      Spring brings tulips and rapeseed blooms, summer is roses and full green
-      foliage, and autumn pairs chrysanthemums in the garden with golden reed
-      fields in the neighboring wetland.
+    a: Spring brings tulips and rapeseed blooms, summer is roses and full green foliage, and autumn pairs chrysanthemums in the garden with golden reed fields in the neighboring wetland.
   - q: Is the wetland reserve part of the same ticket or visit?
-    a: >-
-      The National Garden and Suncheon Bay Wetland Reserve are adjacent but
-      distinct areas connected by a path, shuttle cart, and cable car — check
-      current combined-ticket options at the entrance before deciding how much
-      time to allot.
+    a: The National Garden and Suncheon Bay Wetland Reserve are adjacent but distinct areas connected by a path, shuttle cart, and cable car. Check current combined-ticket options at the entrance before deciding how much time to allot.
 aiGenerated: true
 updatedDate: '2026-11-20'
 ---

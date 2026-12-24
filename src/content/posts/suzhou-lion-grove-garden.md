@@ -46,29 +46,15 @@ quickAnswer: >-
   Museum, both a few minutes away on foot.
 faq:
   - q: How long should I spend at Lion Grove Garden?
-    a: >-
-      Most visitors need 60-90 minutes, including time to actually walk through
-      the rockery's tunnels rather than just view it from outside.
+    a: Most visitors need 60-90 minutes, including time to actually walk through the rockery's tunnels rather than just view it from outside.
   - q: When is the quietest time to visit?
-    a: >-
-      Right at opening in the morning or after about 4pm tend to be calmest;
-      late morning through early afternoon draws the most tour groups.
+    a: Right at opening in the morning or after about 4pm tend to be calmest; late morning through early afternoon draws the most tour groups.
   - q: How do I get to Lion Grove Garden?
-    a: >-
-      It's at 23 Yuan Lin Lu in the Gusu District old town. Taxis and ride-hail
-      apps are simplest — use the Chinese name 'Shizi Lin' (狮子林). It's an
-      under-10-minute walk from the Humble Administrator's Garden and Suzhou
-      Museum.
+    a: It's at 23 Yuan Lin Lu in the Gusu District old town. Taxis and ride-hail apps are simplest. Use the Chinese name 'Shizi Lin' (狮子林). It's an under-10-minute walk from the Humble Administrator's Garden and Suzhou Museum.
   - q: What's the best season to go?
-    a: >-
-      Spring (April-May) and autumn (October-November) offer mild weather and
-      good foliage; summer is hot and the stone rockery's narrow passages trap
-      heat, making midday visits uncomfortable.
+    a: Spring (April-May) and autumn (October-November) offer mild weather and good foliage; summer is hot and the stone rockery's narrow passages trap heat, making midday visits uncomfortable.
   - q: What else is nearby?
-    a: >-
-      The Humble Administrator's Garden and the I.M. Pei-designed Suzhou Museum
-      are both a few minutes' walk away, making it easy to combine all three in
-      one outing.
+    a: The Humble Administrator's Garden and the I.M. Pei-designed Suzhou Museum are both a few minutes' walk away, making it easy to combine all three in one outing.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-19'

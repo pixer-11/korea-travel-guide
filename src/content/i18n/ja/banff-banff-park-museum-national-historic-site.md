@@ -1,7 +1,7 @@
 ---
 lang: ja
 slug: banff-banff-park-museum-national-historic-site
-srcHash: 'aa5c8918994f'
+srcHash: 'ba53105272c4'
 title: バンフ公園博物館国定史跡：旅行ガイド
 description: バンフ公園博物館国定史跡は、バンフ中心部のメインストリートが川に突き当たる場所、ボウ川橋のたもとにあります（91 Banff Ave）。評価は4.6★（912件のレビュー）です。訪れた人の声や開館時間、見学のコツをまとめました。
 quickAnswer: バンフ公園博物館国定史跡（Banff Park Museum National Historic Site）は、バンフ中心部のメインストリートの川側の端にあり、ボウ川橋（Bow River Bridge）のすぐ手前に建っています。住所は91 Banff Aveです。1903年に建てられた木造の建物に、ロッキー山脈の動物の剥製が並ぶ小さな自然史博物館で、1時間ほどで見て回れます。現在の開館日は木曜から月曜で、時間は午前9時30分–午後5時です。火曜と水曜は休館です。ただし、パークス・カナダ（Parks Canada）は時期によって開館時間を変えるため、出かける前に公式サイトをご確認ください。

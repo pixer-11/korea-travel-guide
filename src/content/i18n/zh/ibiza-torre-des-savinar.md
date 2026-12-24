@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: ibiza-torre-des-savinar
-srcHash: '1a64d84a6688'
+srcHash: '6d0f4265c162'
 title: 萨维纳尔瞭望塔（Torre des Savinar）：伊维萨岛旅行指南（4.7★）
 description: 萨维纳尔瞭望塔（Torre des Savinar）位于伊维萨岛西南海岸的圣约瑟普（Sant Josep de sa Talaia），是一座建于18世纪50年代的圆形石砌瞭望塔。它矗立在Cala d'Hort上方的悬崖上，与韦德拉岛（Es Vedrà）隔海相望。评分4.7★（704条评价），本文汇总游客评价、开放时间和实用贴士。
 quickAnswer: 萨维纳尔瞭望塔（Torre des Savinar）位于伊维萨岛西南海岸的圣约瑟普（Sant Josep de sa Talaia），是一座建于18世纪50年代的圆形石砌瞭望塔。它高踞Cala d'Hort上方的悬崖，正对着韦德拉岛（Es Vedrà）。把车停在塔下的土路边，穿过松林步行上山即可。最好赶在日落时分前来，返程记得带上手电。出发前请先上谷歌查看最新信息，目前显示该景点24小时开放。

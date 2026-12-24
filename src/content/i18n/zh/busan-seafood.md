@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: busan-seafood
-srcHash: '265c839c2a0b'
+srcHash: '1fbdeb5b236a'
 title: 釜山海鲜指南
 description: 釜山的海鲜体验以札嘎其市场（Jagalchi Market）为中心——韩国最大的水产市场，在这里挑选新鲜海产，再拿到楼上现烤或做成生鱼片（hoe）享用。
 quickAnswer: 釜山的海鲜体验以札嘎其市场（Jagalchi Market）为中心——韩国最大的水产市场，在这里挑选新鲜海产，再拿到楼上现烤或做成生鱼片（hoe）享用。建议早上前往感受市场的热闹氛围，顺便去附近的国际市场（Gukje Market）品尝街头小吃，可乘坐釜山地铁1号线到札嘎其站（10号出口）。
@@ -15,7 +15,7 @@ faq:
   - q: 应该规划多长时间游览？
     a: 至少预留90分钟，用来逛水缸挑选海鲜、购买，并到楼上加工享用。
   - q: 札嘎其是釜山唯一值得一去的海鲜好去处吗？
-    a: 不是——广安里海滩（Gwangalli Beach）附近的密乐水边公园（Millak Waterside Park，地铁2号线密乐站）可以边看海港美景边吃生鱼片；而沿东海线（Donghae Line）的机张（Gijang）则以海胆和冬季螃蟹闻名。
+    a: 不是，广安里海滩（Gwangalli Beach）附近的密乐水边公园（Millak Waterside Park，地铁2号线密乐站）可以边看海港美景边吃生鱼片；而沿东海线（Donghae Line）的机张（Gijang）则以海胆和冬季螃蟹闻名。
 ---
 
 ## 为什么釜山是韩国的海鲜之都

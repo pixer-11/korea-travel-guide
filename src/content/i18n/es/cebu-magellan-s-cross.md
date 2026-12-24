@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cebu-magellan-s-cross
-srcHash: '1fedae82f796'
+srcHash: '548325be191d'
 title: 'La Cruz de Magallanes: guía de viaje de Cebú (4.4★)'
 description: 'La Cruz de Magallanes se encuentra en su propio kiosco octagonal en la calle P. Burgos, en el centro de Cebú, abierto todos los días de 8am a 6pm, con entrada libre. 4.4★ (12,382 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: La Cruz de Magallanes se encuentra en su propio kiosco octagonal en la calle P. Burgos, en el centro de Cebú, abierto todos los días de 8am a 6pm, con entrada libre para pasar y verla. Conviene ir justo a la apertura —entre semana, de 8 a 9am, es cuando hay menos gente— y aprovechar para combinar la visita con la cercana Basílica del Santo Niño y el Ayuntamiento de Cebú, todo a menos de 20 minutos caminando. Las tardes de fin de semana después de las 2pm son las más concurridas, así que conviene evitar ese horario si se busca tranquilidad.
@@ -54,9 +54,9 @@ Al tratarse de uno de los lugares más visitados de Cebú, es normal encontrar c
 
 Ya que se está en el centro, vale la pena extender la visita hasta convertirla en un recorrido de medio día por sitios de la época colonial.
 
-- **Basílica del Santo Niño** — justo al lado, alberga la venerada imagen del Santo Niño; conviene consultar por separado sus horarios y el calendario de misas.
-- **Fuerte San Pedro** — una fortaleza triangular de la época española, a unos 10 minutos caminando hacia el sur, con vistas al puerto desde sus murallas.
-- **Ayuntamiento de Cebú y calle Colón** — un breve paseo hacia el norte, ideal para hacerse una idea del antiguo distrito comercial.
+- **Basílica del Santo Niño**: justo al lado, alberga la venerada imagen del Santo Niño; conviene consultar por separado sus horarios y el calendario de misas.
+- **Fuerte San Pedro**: una fortaleza triangular de la época española, a unos 10 minutos caminando hacia el sur, con vistas al puerto desde sus murallas.
+- **Ayuntamiento de Cebú y calle Colón**: un breve paseo hacia el norte, ideal para hacerse una idea del antiguo distrito comercial.
 
 Conviene reservar medio día si se quieren ver los tres lugares sin prisas.
 

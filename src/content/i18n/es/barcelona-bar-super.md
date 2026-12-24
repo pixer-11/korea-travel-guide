@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: barcelona-bar-super
-srcHash: 'b8e7f15bba1e'
+srcHash: 'e6538c109fb9'
 title: 'Bar Super: guía de viaje de Barcelona'
-description: 'Bar Super en Barcelona, España: un local nuevo y de moda. Qué es, dónde está y cómo visitarlo.'
+description: Bar Super es un bar de vinos naturales en el barrio de El Born, en Barcelona, pegado al mercado de Santa Caterina, donde los vinos de mínima intervención se acompañan de pequeños platos ítalo-catalanes.
 quickAnswer: Bar Super es un bar de vinos naturales en el barrio de El Born, en Barcelona, pegado al mercado de Santa Caterina, donde los vinos de mínima intervención se acompañan de pequeños platos ítalo-catalanes. Es un local pequeño y de apertura reciente que ya se ha ganado una clientela local fiel, así que conviene ir temprano o reservar con antelación en lugar de presentarse en el pico de la cena. Funciona mejor como parada previa a la cena o como copa nocturna sin prisas, no como un sitio para ir con las horas contadas.
 faq: []
 ---

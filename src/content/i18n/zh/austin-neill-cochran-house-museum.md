@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: austin-neill-cochran-house-museum
-srcHash: '4f508dc82875'
+srcHash: 'eaee58ccca06'
 title: 奥斯汀尼尔-科克伦故居博物馆旅行指南（4.6★）
 description: 尼尔-科克伦故居博物馆（Neill-Cochran House Museum）位于奥斯汀西校区（West Campus）San Gabriel St 2310号，是一座建于1855年的希腊复兴式宅邸，往东走几个街区就是得克萨斯大学。评分4.6★（238条评价），本文汇总游客评价、开放时间和参观建议。
 quickAnswer: 尼尔-科克伦故居博物馆（Neill-Cochran House Museum）是一座希腊复兴式宅邸，建于1855年，坐落在奥斯汀西校区（West Campus）San Gabriel St 2310号，距得克萨斯大学仅几个街区，在大学以西。开放时间为周三至周日上午11点至下午4点，周一、周二闭馆。参观大约需要一小时。导览和门票信息请在出发前查阅博物馆官网。

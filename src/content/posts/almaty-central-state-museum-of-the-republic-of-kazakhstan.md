@@ -1,6 +1,6 @@
 ---
 title: "Central State Museum of the Republic of Kazakhstan: Almaty Travel Guide"
-description: "The Central State Museum of the Republic of Kazakhstan sits at Samal-1, 44 in Almaty, a short walk uphill from Republic Square. 4.3★ (3,729 reviews) — what visitors say, hours, and tips."
+description: The Central State Museum of the Republic of Kazakhstan sits at Samal-1, 44 in Almaty, a short walk uphill from Republic Square. 4.3★ (3,729 reviews). What visitors say, hours, and tips.
 country: "Kazakhstan"
 region: "Almaty"
 category: "hidden-gem"

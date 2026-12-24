@@ -1,6 +1,6 @@
 ---
 title: "Hanaokayama Park: Kumamoto Travel Guide (4.2★)"
-description: "Hanaokayama Park is the hill rising directly behind Kumamoto Station in Kasuga, Nishi Ward, Kumamoto: a steep walk up from the station's west side to a white Buddhist stupa and a wide view east across the city. 4.2★ (431 reviews) — what visitors say, hours, and tips."
+description: 'Hanaokayama Park is the hill rising directly behind Kumamoto Station in Kasuga, Nishi Ward, Kumamoto: a steep walk up from the station''s west side to a white Buddhist stupa and a wide view east across the city. 4.2★ (431 reviews). What visitors say, hours, and tips.'
 country: "Japan"
 region: "Kumamoto"
 category: "attraction"

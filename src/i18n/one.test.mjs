@@ -14,7 +14,7 @@ test('하나면 단수로 적는다', () => {
 });
 
 test('둘 이상, 소수, 다른 언어, 모르는 낱말은 그대로', () => {
-  for (const [t, l] of [['21 guides', 'en'], ['1,001 guides', 'en'], ['4.1 places', 'en'], ['가이드 1편', 'ko'], ['1 篇指南', 'zh'], ['1 metros', 'es'], ['Faltan 21 días', 'es'], ['11 places were shared with you.', 'en']]) assert.equal(one(t, l), t);
+  for (const [t, l] of [['21 guides', 'en'], ['1,001 guides', 'en'], ['4.1 places', 'en'], ['가이드 1편', 'ko'], ['1 篇指南', 'zh'], ['1 metros', 'es'], ['Formula 1 events in Singapore', 'en'], ['Faltan 21 días', 'es'], ['11 places were shared with you.', 'en']]) assert.equal(one(t, l), t);
 });
 
 test('개수를 채우는 목록 화면들이 실제로 부른다', () => {

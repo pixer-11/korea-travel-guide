@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: washington-dc-lost-city-books
-srcHash: 'bde7c713644c'
+srcHash: '13634ab78bcd'
 title: 'Lost City Books: guía de viaje de Washington DC (4,7★)'
 description: 'Lost City Books es una librería de libros usados y descatalogados repartida en varios pisos, situada en el 2467 de la calle 18th St NW, en Adams Morgan, Washington DC, abierta todos los días desde las 10:00 (hasta las 21:00, o las 20:00 los domingos). 4,7★ (626 reseñas): qué dicen los visitantes, horarios y consejos.'
 quickAnswer: Lost City Books es una librería de libros usados y descatalogados repartida en varios pisos, situada en el 2467 de la calle 18th St NW, en Adams Morgan, Washington DC, abierta todos los días desde las 10:00 (hasta las 21:00, o las 20:00 los domingos). Entre semana la tienda permanece tranquila durante todo el horario de apertura. Los fines de semana conviene evitar la franja de 12:00 a 19:00, cuando la afluencia es mayor.

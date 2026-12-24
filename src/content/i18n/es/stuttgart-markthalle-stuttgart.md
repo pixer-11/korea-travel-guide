@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: stuttgart-markthalle-stuttgart
-srcHash: '30b8ec08f0fe'
+srcHash: '70e494f0ed90'
 title: 'Markthalle: guía de viaje de Stuttgart (4.6★)'
 description: En pleno centro de Stuttgart, en la Dorotheenstraße 4 y a pocos pasos de la Schillerplatz y del Altes Schloss, se alza la Markthalle, un mercado gastronómico con puestos de quesos, carnes y productos internacionales bajo una cubierta modernista de principios del siglo XX. Con una valoración de 4.6★ (9,994 reseñas), aquí encontrará las opiniones de los visitantes, el horario y algunos consejos.
 quickAnswer: En pleno centro de Stuttgart, en la Dorotheenstraße 4 y a pocos pasos de la Schillerplatz y del Altes Schloss, se encuentra la Markthalle, un mercado gastronómico cuyos puestos de quesos, carnes y productos internacionales se reparten bajo una cubierta modernista de principios del siglo XX. La mayor afluencia se concentra el sábado de 9am a 5pm, así que conviene ir entre semana o llegar el sábado poco después de que abra, a las 7am. Actualmente abre de lunes a viernes de 7:30am a 6:30pm y los sábados de 7am a 5pm. Los domingos permanece cerrado.

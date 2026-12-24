@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: darwin-darwin-military-museum
-srcHash: '6be1666e6244'
+srcHash: '8c359caf56a1'
 title: 'Museo Militar de Darwin: guía de viaje (4.6★)'
 description: En el promontorio de East Point, a pocos minutos en coche al norte del centro de Darwin, se encuentra el Museo Militar de Darwin (5434 Alec Fong Lim Dr, East Point). Tiene una valoración de 4.6★ (2,316 reseñas). Aquí encontrará las opiniones de los visitantes, información sobre horarios y consejos prácticos.
 quickAnswer: El Museo Militar de Darwin (Darwin Military Museum) está en el promontorio de East Point, en 5434 Alec Fong Lim Dr, East Point, a pocos minutos en coche al norte del centro de Darwin. Su principal atractivo es la Defence of Darwin Experience, una galería multimedia dedicada a los bombardeos japoneses de 1942. Conviene reservar entre dos y tres horas para la visita. Entre semana y los sábados, la menor afluencia se da de 3pm a 4pm. Los fines de semana, en cambio, es mejor no llegar entre las 11am y las 2pm, que es cuando más gente acude.

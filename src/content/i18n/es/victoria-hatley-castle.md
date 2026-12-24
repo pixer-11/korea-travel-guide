@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: victoria-hatley-castle
-srcHash: 'd4da739f6e15'
+srcHash: 'b72caf078e55'
 title: 'Castillo de Hatley (Hatley Castle): guía de viaje de Victoria (4.6★)'
 description: 'En el campus de la Royal Roads University, en Colwood, a unos 25 minutos en coche al oeste del centro de Victoria, el castillo de Hatley ofrece jardines formales, un pequeño museo y visitas guiadas a su interior. 4.6★ (4,381 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: El castillo de Hatley se encuentra en Colwood, dentro del campus de la Royal Roads University y a unos 25 minutos en coche al oeste del centro de Victoria. Cuenta con jardines formales y un pequeño museo, y su interior puede recorrerse en visitas guiadas. En la actualidad abre de 10am–4pm. Entre semana, la franja más tranquila es de 10am–11am, mientras que los fines de semana la afluencia es alta de 11am–4pm.

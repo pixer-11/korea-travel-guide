@@ -1,9 +1,6 @@
 ---
 title: 'Silks Place Taroko: Taroko Gorge Travel Guide (4.8★)'
-description: >-
-  Silks Place Taroko is the only full-service hotel inside Taroko National Park,
-  sitting at Tianxiang, deep in the gorge along the Central Cross-Island
-  Highway. 4.8★ (9,847 reviews) — what visitors say, hours, and tips.
+description: Silks Place Taroko is the only full-service hotel inside Taroko National Park, sitting at Tianxiang, deep in the gorge along the Central Cross-Island Highway. 4.8★ (9,847 reviews). What visitors say, hours, and tips.
 country: Taiwan
 region: Taroko Gorge
 category: hidden-gem
@@ -48,30 +45,15 @@ quickAnswer: >-
   and demand is high.
 faq:
   - q: How do I get to Silks Place Taroko without a car?
-    a: >-
-      Take a taxi from Hualien Train Station or Airport (about 60-75 minutes),
-      or check current shuttle bus schedules between Hualien and Tianxiang, as
-      service is limited.
+    a: Take a taxi from Hualien Train Station or Airport (about 60-75 minutes), or check current shuttle bus schedules between Hualien and Tianxiang, as service is limited.
   - q: Is it worth staying inside Taroko Gorge instead of Hualien city?
-    a: >-
-      Yes — staying at Tianxiang means you're on the trails before day-trip
-      crowds arrive from Hualien, and you can use the hotel's pools and spa in
-      the evening.
+    a: Yes, staying at Tianxiang means you're on the trails before day-trip crowds arrive from Hualien, and you can use the hotel's pools and spa in the evening.
   - q: How far in advance should I book?
-    a: >-
-      This is a very popular, highly-rated hotel with limited rooms, so book
-      weeks ahead for weekdays and months ahead for weekends, summer, and Lunar
-      New Year.
+    a: This is a very popular, highly-rated hotel with limited rooms, so book weeks ahead for weekdays and months ahead for weekends, summer, and Lunar New Year.
   - q: What's within walking distance of the hotel?
-    a: >-
-      Baiyang Waterfall Trail and its suspension bridge start nearby, and
-      Xiangde Temple with Tianfeng Pagoda is a short, steep climb across the
-      river.
+    a: Baiyang Waterfall Trail and its suspension bridge start nearby, and Xiangde Temple with Tianfeng Pagoda is a short, steep climb across the river.
   - q: When is the best time of year to visit Taroko Gorge?
-    a: >-
-      Spring and autumn offer the most stable weather, avoiding summer typhoon
-      risk and winter cold fronts; weekdays are quieter than weekends
-      year-round.
+    a: Spring and autumn offer the most stable weather, avoiding summer typhoon risk and winter cold fronts; weekdays are quieter than weekends year-round.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-22'

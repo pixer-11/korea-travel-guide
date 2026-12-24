@@ -1,6 +1,6 @@
 ---
 title: 'Romo: Where to Eat in Barcelona'
-description: 'Romo in Barcelona, Spain — a new/trending spot: what it is, where it is, and how to visit.'
+description: Romo is a Roman-style pizzeria in Eixample Esquerra, Barcelona, from the team behind Sartorial Panatieri, known for slow-fermented dough made with organic flours.
 country: Spain
 region: Barcelona
 category: restaurant

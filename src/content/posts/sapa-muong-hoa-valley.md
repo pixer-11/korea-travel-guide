@@ -1,9 +1,6 @@
 ---
 title: 'Mường Hoa Valley: Sapa Travel Guide (4.6★)'
-description: >-
-  Mường Hoa Valley is the terraced river valley below Sapa town, running through
-  Lao Chải and Tả Van villages in Lào Cai province, and it makes the classic day
-  trek out of Sapa. 4.6★ (851 reviews) — what visitors say, hours, and tips.
+description: Mường Hoa Valley is the terraced river valley below Sapa town, running through Lao Chải and Tả Van villages in Lào Cai province, and it makes the classic day trek out of Sapa. 4.6★ (851 reviews). What visitors say, hours, and tips.
 country: Vietnam
 region: Sapa
 category: hidden-gem

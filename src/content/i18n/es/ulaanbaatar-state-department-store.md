@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: ulaanbaatar-state-department-store
-srcHash: '1b02b44ade4b'
+srcHash: '8319e4750134'
 title: 'Grandes Almacenes Estatales (State Department Store): guía de viaje de Ulán Bator (4.3★)'
 description: 'En plena avenida de la Paz, en el distrito de Chingeltei, se alzan los grandes almacenes más conocidos de Ulán Bator, con supermercado, ropa, electrónica, artículos para el hogar y toda una planta de cachemira y recuerdos mongoles. 4.3★ (4,637 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: Los Grandes Almacenes Estatales (State Department Store) son los más conocidos de Ulán Bator. Se encuentran en la avenida de la Paz, en el distrito de Chingeltei, y reúnen supermercado, ropa, electrónica, artículos para el hogar y una planta entera dedicada a la cachemira y a los recuerdos mongoles. El momento más tranquilo son las mañanas de entre semana, de 9am a 12pm. Conviene evitar los fines de semana entre las 4pm y las 8pm, cuando se registra la mayor afluencia.

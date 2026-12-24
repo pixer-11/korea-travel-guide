@@ -1,9 +1,6 @@
 ---
 title: 'Mont-Saint-Michel Abbey: Mont Saint-Michel Travel Guide'
-description: >-
-  Mont-Saint-Michel Abbey is open daily 9am–6pm, and with well over 15,000
-  reviews it's one of the most-visited sights in France — so this is not a
-  hidden gem, but a bucket-list stop worth timing carefully.
+description: Mont-Saint-Michel Abbey is open daily 9am–6pm, and with well over 15,000 reviews it's one of the most-visited sights in France, so this is not a hidden gem, but a bucket-list stop worth timing carefully.
 country: France
 region: Mont Saint-Michel
 category: hidden-gem
@@ -68,38 +65,18 @@ place:
 tags:
   - mont saint-michel
   - hidden gem
-quickAnswer: >-
-  Mont-Saint-Michel Abbey is open daily 9am–6pm, and with well over 15,000
-  reviews it's one of the most-visited sights in France — so this is not a
-  hidden gem, but a bucket-list stop worth timing carefully. Arrive right at 9am
-  or after 4pm to dodge the 11am–5pm weekend crush, and budget two to three
-  hours for the climb, cloister, and crypts. Wear real shoes: the cobbled Grande
-  Rue and abbey stairs are steep, uneven, and unforgiving.
+quickAnswer: 'Mont-Saint-Michel Abbey is open daily 9am–6pm, and with well over 15,000 reviews it''s one of the most-visited sights in France, so this is not a hidden gem, but a bucket-list stop worth timing carefully. Arrive right at 9am or after 4pm to dodge the 11am–5pm weekend crush, and budget two to three hours for the climb, cloister, and crypts. Wear real shoes: the cobbled Grande Rue and abbey stairs are steep, uneven, and unforgiving.'
 faq:
   - q: What are the Mont-Saint-Michel Abbey opening hours?
-    a: >-
-      The abbey is open daily from 9am to 6pm, with no variation across the week
-      — confirm before you go in case of seasonal or holiday changes.
+    a: The abbey is open daily from 9am to 6pm, with no variation across the week. Confirm before you go in case of seasonal or holiday changes.
   - q: When is the quietest time to visit?
-    a: >-
-      Both weekdays and weekends are calmest right around opening at 9am or in
-      the final hour or two before the 6pm close. On weekends, try to avoid
-      11am–5pm, when crowds peak.
+    a: Both weekdays and weekends are calmest right around opening at 9am or in the final hour or two before the 6pm close. On weekends, try to avoid 11am–5pm, when crowds peak.
   - q: How long should I spend at the abbey?
-    a: >-
-      Plan on two to three hours to see the church, cloister, and crypts
-      properly, plus extra time if you want to explore the village streets
-      below.
+    a: Plan on two to three hours to see the church, cloister, and crypts properly, plus extra time if you want to explore the village streets below.
   - q: How do I get to Mont Saint-Michel without a car?
-    a: >-
-      Take a train to Rennes or Pontorson, then a connecting bus to the site.
-      From the mainland parking area, a free shuttle or a walk gets you to the
-      base of the Mont.
+    a: Take a train to Rennes or Pontorson, then a connecting bus to the site. From the mainland parking area, a free shuttle or a walk gets you to the base of the Mont.
   - q: Is Mont-Saint-Michel Abbey worth the crowds?
-    a: >-
-      Yes — it's genuinely one of France's most significant sights, but go early
-      or late in the day and book tickets ahead where possible to avoid the
-      worst of the queues.
+    a: Yes, it's genuinely one of France's most significant sights, but go early or late in the day and book tickets ahead where possible to avoid the worst of the queues.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-18'

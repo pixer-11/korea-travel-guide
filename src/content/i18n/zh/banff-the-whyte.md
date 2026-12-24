@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: banff-the-whyte
-srcHash: '253c6eaf6d52'
+srcHash: '0ed10b032e2b'
 title: 怀特博物馆（The Whyte）：班夫旅行指南（4.4★）
 description: 加拿大落基山怀特博物馆（Whyte Museum of the Canadian Rockies）位于班夫市中心111 Bear St，与班夫大道只隔一个街区。馆内既有山地风景画和落基山历史展览，也保留着班夫早年的民居和小木屋。评分4.4★（605条评价），本文介绍游客评价、开放时间和参观建议。
 quickAnswer: 加拿大落基山怀特博物馆（The Whyte）位于班夫市中心111 Bear St，与班夫大道只隔一个街区。馆内既有山地风景画和落基山历史展览，也保留着班夫早年的民居和小木屋。工作日上午10点至中午12点人最少，周末则是上午10点至11点。周末中午12点至下午5点客流最多，最好避开。建议预留1.5至2小时。

@@ -1,9 +1,6 @@
 ---
 title: 'National Center for Traditional Arts: Yilan Travel Guide'
-description: >-
-  The National Center for Traditional Arts sits on the Dongshan River in Wujie
-  Township, just outside Yilan City, open daily 9am–6pm. 4.4★ (40,226 reviews) —
-  what visitors say, hours, and tips.
+description: The National Center for Traditional Arts sits on the Dongshan River in Wujie Township, just outside Yilan City, open daily 9am–6pm. 4.4★ (40,226 reviews). What visitors say, hours, and tips.
 country: Taiwan
 region: Yilan
 category: hidden-gem
@@ -62,39 +59,18 @@ place:
 tags:
   - yilan
   - local market
-quickAnswer: >-
-  The National Center for Traditional Arts sits on the Dongshan River in Wujie
-  Township, just outside Yilan City, open daily 9am–6pm. It's a sprawling
-  cultural village of Qing- and Japanese-era-style streets, craft workshops,
-  puppet and glove-puppet theatres, and riverside food stalls — plan on three to
-  four hours. Weekdays are calmest all day; weekends between 10am and 5pm draw
-  the biggest crowds, so arrive right at opening if you're visiting Saturday or
-  Sunday.
+quickAnswer: The National Center for Traditional Arts sits on the Dongshan River in Wujie Township, just outside Yilan City, open daily 9am–6pm. It's a sprawling cultural village of Qing- and Japanese-era-style streets, craft workshops, puppet and glove-puppet theatres, and riverside food stalls. Plan on three to four hours. Weekdays are calmest all day; weekends between 10am and 5pm draw the biggest crowds, so arrive right at opening if you're visiting Saturday or Sunday.
 faq:
   - q: How long should I spend at the National Center for Traditional Arts?
-    a: >-
-      Plan on three to four hours to see the craft lanes, catch a puppet or
-      opera performance, and walk the riverside promenade. A half day lets you
-      linger in workshops.
+    a: Plan on three to four hours to see the craft lanes, catch a puppet or opera performance, and walk the riverside promenade. A half day lets you linger in workshops.
   - q: What's the quietest time to visit?
-    a: >-
-      Weekdays are calm throughout the full 9am–6pm opening hours. If you can
-      only go on a weekend, arrive right at 9am to beat the 10am–5pm rush.
+    a: Weekdays are calm throughout the full 9am–6pm opening hours. If you can only go on a weekend, arrive right at 9am to beat the 10am–5pm rush.
   - q: How do I get there without a car?
-    a: >-
-      Taxi from Yilan Train Station takes about 15 minutes. Seasonal shuttle
-      buses also run from Yilan or Luodong station on weekends and holidays —
-      confirm current schedules before you go.
+    a: Taxi from Yilan Train Station takes about 15 minutes. Seasonal shuttle buses also run from Yilan or Luodong station on weekends and holidays. Confirm current schedules before you go.
   - q: Is there an entrance fee?
-    a: >-
-      Admission and any special exhibit pricing can change, so check the
-      official site or ask locally before your visit rather than assuming a
-      fixed rate.
+    a: Admission and any special exhibit pricing can change, so check the official site or ask locally before your visit rather than assuming a fixed rate.
   - q: What should I eat there?
-    a: >-
-      Look for Yilan-style scallion pancakes and glutinous rice sweets from the
-      stalls along the main craft lane — both are regional specialties worth
-      trying on site.
+    a: Look for Yilan-style scallion pancakes and glutinous rice sweets from the stalls along the main craft lane — both are regional specialties worth trying on site.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-22'

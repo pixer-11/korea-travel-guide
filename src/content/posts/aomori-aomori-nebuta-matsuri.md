@@ -30,7 +30,7 @@ faq:
   - q: Which night is least crowded?
     a: The earlier evenings in the run (closer to August 2–3) tend to be somewhat less packed than the final nights, especially the closing awards parade, which draws the largest crowds of the week.
   - q: Can I dance in the parade as a visitor?
-    a: Yes — haneto dancer costumes are typically available to rent on the day, and joining the dance line is open to visitors, not just locals, making it one of the more participatory major festivals in Japan.
+    a: Yes, haneto dancer costumes are typically available to rent on the day, and joining the dance line is open to visitors, not just locals, making it one of the more participatory major festivals in Japan.
 aiGenerated: true
 draft: false
 eventRecurring: true

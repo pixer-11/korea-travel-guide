@@ -53,29 +53,15 @@ quickAnswer: >-
   afternoon to avoid tour-group crowds, and budget 3-4 hours including a meal.
 faq:
   - q: How do I get to Incheon Chinatown from Seoul?
-    a: >-
-      Take Subway Line 1 to Incheon Station (the last stop) and exit through
-      Exit 1, which leads directly to the Chinatown gate. From central Seoul it
-      takes about 60-75 minutes.
+    a: Take Subway Line 1 to Incheon Station (the last stop) and exit through Exit 1, which leads directly to the Chinatown gate. From central Seoul it takes about 60-75 minutes.
   - q: What should I eat there?
-    a: >-
-      Jajangmyeon (black bean noodles) is the signature dish — Incheon's
-      Chinatown is considered its birthplace — usually paired with tangsuyuk
-      (sweet and sour pork). Many restaurants along Chinatown-ro serve both.
+    a: Jajangmyeon (black bean noodles) is the signature dish — Incheon's Chinatown is considered its birthplace — usually paired with tangsuyuk (sweet and sour pork). Many restaurants along Chinatown-ro serve both.
   - q: How much time should I budget?
-    a: >-
-      Around 3-4 hours covers the main street, a meal, the mural alleys, and a
-      walk up to Jayu Park. Add extra time if you want to visit the Jajangmyeon
-      Museum or the Open Port history buildings.
+    a: Around 3-4 hours covers the main street, a meal, the mural alleys, and a walk up to Jayu Park. Add extra time if you want to visit the Jajangmyeon Museum or the Open Port history buildings.
   - q: Is Incheon Chinatown worth visiting if I only have one day in Incheon?
-    a: >-
-      Yes — it can anchor a half-day itinerary alongside Jayu Park and the Open
-      Port Modern History streets, all within walking distance of each other
-      near Incheon Station.
+    a: Yes, it can anchor a half-day itinerary alongside Jayu Park and the Open Port Modern History streets, all within walking distance of each other near Incheon Station.
   - q: When is the best time to visit?
-    a: >-
-      Weekday afternoons are quieter than weekends, and spring or autumn make
-      the uphill walk to Jayu Park more comfortable than summer's heat.
+    a: Weekday afternoons are quieter than weekends, and spring or autumn make the uphill walk to Jayu Park more comfortable than summer's heat.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-07'

@@ -1,10 +1,6 @@
 ---
 title: 'Indian Museum: Kolkata Travel Guide (4.5★)'
-description: >-
-  The Indian Museum on Jawaharlal Nehru Road is Asia's oldest and largest
-  museum, worth two to three hours for its Egyptian mummy, meteorite collection
-  and Bharhut Buddhist railings. 4.5★ (58,654 reviews) — what visitors say,
-  hours, and tips.
+description: The Indian Museum on Jawaharlal Nehru Road is Asia's oldest and largest museum, worth two to three hours for its Egyptian mummy, meteorite collection and Bharhut Buddhist railings. 4.5★ (58,654 reviews). What visitors say, hours, and tips.
 country: India
 region: Kolkata
 category: attraction
@@ -69,12 +65,7 @@ place:
 tags:
   - kolkata
   - museum
-quickAnswer: >-
-  The Indian Museum on Jawaharlal Nehru Road is Asia's oldest and largest
-  museum, worth two to three hours for its Egyptian mummy, meteorite collection
-  and Bharhut Buddhist railings. It's open 10am–6pm every day except Monday.
-  Arrive right at opening, especially on weekends, since crowds build fast
-  between 12pm and 6pm — the calmest window is 10am–11am.
+quickAnswer: The Indian Museum on Jawaharlal Nehru Road is Asia's oldest and largest museum, worth two to three hours for its Egyptian mummy, meteorite collection and Bharhut Buddhist railings. It's open 10am–6pm every day except Monday. Arrive right at opening, especially on weekends, since crowds build fast between 12pm and 6pm. The calmest window is 10am–11am.
 faq:
   - q: How much time should I set aside for the Indian Museum?
     a: >-

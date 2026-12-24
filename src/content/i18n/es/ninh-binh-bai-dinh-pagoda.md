@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: ninh-binh-bai-dinh-pagoda
-srcHash: 'e99c87017652'
+srcHash: '96171928f790'
 title: 'Pagoda de Bai Dinh: guía de viaje de Ninh Binh (4.8★)'
 description: En las afueras del distrito de Hoa Lu, en Ninh Binh, la pagoda de Bai Dinh es el mayor complejo budista de Vietnam y abre todos los días de 7:00 a 17:30. Con una valoración de 4.8★ (25,334 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y consejos prácticos.
 quickAnswer: En las afueras del distrito de Hoa Lu, en Ninh Binh, se levanta la pagoda de Bai Dinh, el mayor complejo budista de Vietnam, que abre todos los días de 7:00 a 17:30. Conviene reservarle media jornada. La subida se hace en carrito de golf o en vehículo eléctrico, y después hay que contar con una hora o más para recorrer a pie los salones de los grandes budas y la galería de los 500 arhats. Lo ideal es llegar justo a la hora de apertura o después de las 15:00, porque a media mañana los autobuses turísticos llenan los patios.

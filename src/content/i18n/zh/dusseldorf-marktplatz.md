@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: dusseldorf-marktplatz
-srcHash: 'e77373c4aad8'
+srcHash: '9cfe42ff6fc8'
 title: 杜塞尔多夫市集广场（Marktplatz）旅行指南（4.6★）
 description: 市集广场是杜塞尔多夫老城（Altstadt）的古老集市广场，文艺复兴风格的市政厅与选帝侯扬·维勒姆的青铜骑马像分立两侧。4.6★（1,690条评价），游客评价、开放时间与实用建议一览。
 quickAnswer: 市集广场（Marktplatz）位于杜塞尔多夫老城（Altstadt），是当地的古老集市广场，四周有文艺复兴风格的市政厅和选帝侯扬·维勒姆（Jan Wellem）的青铜骑马像。广场属于公共空间，全天任何时候都能自由进入。从地铁海因里希-海涅大街站（Heinrich-Heine-Allee）或莱茵河滨步道步行过来，都只需几分钟。单看广场本身，留出20–30分钟即可；如果赶上圣诞市集或狂欢节，则需要更多时间。

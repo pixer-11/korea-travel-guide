@@ -1,9 +1,9 @@
 ---
 lang: zh
 slug: istanbul-lina-anatolian-kitchen
-srcHash: '520f9bbe43e9'
+srcHash: '854cfbddec4d'
 title: Lina Anatolian Kitchen：伊斯坦布尔旅行指南
-description: 伊斯坦布尔的新晋热门去处 Lina Anatolian Kitchen——它是什么样的餐厅、位于何处，以及该如何前往。
+description: Lina Anatolian Kitchen 是一家坐落在伊斯坦布尔卡拉柯伊（Karaköy）的天台餐厅，位于 The Maestro Hotel 顶层，视野开阔，可将博斯普鲁斯海峡尽收眼底。
 quickAnswer: Lina Anatolian Kitchen 是一家坐落在伊斯坦布尔卡拉柯伊（Karaköy）的天台餐厅，位于 The Maestro Hotel 顶层，视野开阔，可将博斯普鲁斯海峡尽收眼底。2026 年，它凭借对安纳托利亚菜系的现代化演绎打响了名号，跳出了常见的开胃小菜（mezze）加烤肉（kebab）的老套路，如今已经成了这一带最难随到随进的餐厅之一。建议提前预订，尤其是日落时段的座位，出发前也最好直接向酒店确认最新营业时间。
 faq:
   - q: Lina Anatolian Kitchen 具体位于哪里？

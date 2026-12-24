@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: chivay-puente-inca
-srcHash: '5a47676b23e6'
+srcHash: '68aa270f7624'
 title: 'Puente Inca: guía de viaje de Chivay (4.4★)'
 description: En las afueras de Chivay, el Puente Inca es un antiguo puente de piedra que cruza el río Colca, con vistas al agua y a las paredes del cañón. Según Google, está abierto las 24 horas. Con 4.4★ (158 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
 quickAnswer: En las afueras de Chivay, el Puente Inca es un antiguo puente de piedra que cruza el río Colca, con vistas al agua y a las paredes del cañón. Según Google, está abierto las 24 horas. Los fines de semana, el momento más tranquilo es entre las 7:00 y las 8:00, y conviene evitar la franja de 15:00 a 21:00, cuando se concentra la mayor afluencia. Calcule entre 30 y 60 minutos, o algo más si decide seguir caminando junto al río.

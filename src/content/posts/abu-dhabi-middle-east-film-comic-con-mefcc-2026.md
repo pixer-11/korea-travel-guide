@@ -81,7 +81,7 @@ MEFCC typically announces its guest list, panel schedule and ticket pricing tier
 
 Regulars treat MEFCC like a marathon, not a sprint. Tickets are sold online in advance through the official site; weekend days move briskly, and door queues are always slower than online checkout.
 
-The quietest stretch for unobstructed photos of cosplay builds is right at opening, before the halls fill with foot traffic; by early afternoon the main aisles get genuinely congested. Most transactions inside — food stalls, merchandise booths — take card and mobile payment, though smaller independent artist-alley vendors often prefer cash.
+The quietest stretch for unobstructed photos of cosplay builds is right at opening, before the halls fill with foot traffic; by early afternoon the main aisles get genuinely congested. Most transactions inside (food stalls, merchandise booths) take card and mobile payment, though smaller independent artist-alley vendors often prefer cash.
 
 A prop and weapon policy applies to cosplayers: large or metal replica props usually need registration or inspection at a designated desk before they can be carried through the halls.
 

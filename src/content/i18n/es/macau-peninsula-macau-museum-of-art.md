@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: macau-peninsula-macau-museum-of-art
-srcHash: '71c9e9c065ae'
+srcHash: '53d37a6f680a'
 title: 'Museo de Arte de Macao: guía de viaje por la península de Macao (4.3★)'
 description: 'En el distrito ribereño de NAPE, en la península de Macao, el Museo de Arte de Macao ocupa parte del Centro Cultural de Macao, en la Avenida Xian Xing Hai. Valoración de 4.3★ (323 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: El Museo de Arte de Macao (Macau Museum of Art) se encuentra dentro del Centro Cultural de Macao (Macao Cultural Centre), en la Avenida Xian Xing Hai, en pleno distrito ribereño de NAPE, en la península de Macao. Su colección abarca pintura y caligrafía chinas, además de cerámica. Abre de martes a domingo, de 10:00 a 19:00, y cierra los lunes. Como los fines de semana se llena de 11:00 a 19:00, lo mejor es ir entre semana o llegar el sábado o el domingo justo a las 10:00.

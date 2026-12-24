@@ -1,10 +1,6 @@
 ---
 title: 'Jingshan Park: Beijing Travel Guide (4.6★)'
-description: >-
-  Jingshan Park sits directly north of the Forbidden City in Xicheng District,
-  Beijing, and its central hill is the single best vantage point over the
-  palace's golden roofs. 4.6★ (1,631 reviews) — what visitors say, hours, and
-  tips.
+description: Jingshan Park sits directly north of the Forbidden City in Xicheng District, Beijing, and its central hill is the single best vantage point over the palace's golden roofs. 4.6★ (1,631 reviews). What visitors say, hours, and tips.
 country: China
 region: Beijing
 category: attraction

@@ -1,9 +1,6 @@
 ---
 title: 'Château des ducs de Bretagne: Nantes Travel Guide (4.5★)'
-description: >-
-  The Château des ducs de Bretagne sits right in central Nantes at 4 Pl. Marc
-  Elder, open daily 10am–7pm. 4.5★ (25,001 reviews) — what visitors say, hours,
-  and tips.
+description: The Château des ducs de Bretagne sits right in central Nantes at 4 Pl. Marc Elder, open daily 10am–7pm. 4.5★ (25,001 reviews). What visitors say, hours, and tips.
 country: France
 region: Nantes
 category: attraction

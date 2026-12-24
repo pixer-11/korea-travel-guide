@@ -1,8 +1,6 @@
 ---
 title: 'Parque Nacional Los Glaciares: El Calafate Travel Guide'
-description: >-
-  Parque Nacional Los Glaciares is the national park on El Calafate's doorstep.
-  4.9★ (6,478 reviews) — what visitors say, hours, and tips.
+description: Parque Nacional Los Glaciares is the national park on El Calafate's doorstep. 4.9★ (6,478 reviews). What visitors say, hours, and tips.
 country: Argentina
 region: El Calafate
 category: attraction

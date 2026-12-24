@@ -1,10 +1,6 @@
 ---
 title: 'Gili Trawangan Beach: Gili Islands Travel Guide (4.6★)'
-description: >-
-  Gili Trawangan's main beach strip is best at sunrise (calm, empty, glassy
-  water) or right at sunset over the Lombok volcano — midday sun and midweek
-  boat arrivals are the main crowds to dodge. 4.6★ (234 reviews) — what visitors
-  say, hours, and tips.
+description: Gili Trawangan's main beach strip is best at sunrise (calm, empty, glassy water) or right at sunset over the Lombok volcano. Midday sun and midweek boat arrivals are the main crowds to dodge. 4.6★ (234 reviews). What visitors say, hours, and tips.
 country: Indonesia
 region: Gili Islands
 category: hidden-gem
@@ -50,38 +46,18 @@ place:
 tags:
   - gili islands
   - hidden gem
-quickAnswer: >-
-  Gili Trawangan's main beach strip is best at sunrise (calm, empty, glassy
-  water) or right at sunset over the Lombok volcano — midday sun and midweek
-  boat arrivals are the main crowds to dodge. There's no traffic on the island
-  (no cars, no motorbikes), so plan on walking, cycling, or a horse cart
-  (cidomo) to reach quieter stretches north and east of the harbor.
+quickAnswer: Gili Trawangan's main beach strip is best at sunrise (calm, empty, glassy water) or right at sunset over the Lombok volcano. Midday sun and midweek boat arrivals are the main crowds to dodge. There's no traffic on the island (no cars, no motorbikes), so plan on walking, cycling, or a horse cart (cidomo) to reach quieter stretches north and east of the harbor.
 faq:
   - q: How do I get to Gili Trawangan Beach?
-    a: >-
-      By boat only — fast boats from Bali (Padang Bai or Serangan) take 1.5–2
-      hours, or public boats from Bangsal harbor near Pemenang on Lombok take
-      under an hour. There are no cars or motorbikes on the island, so plan to
-      walk, cycle, or take a cidomo horse cart from the harbor.
+    a: By boat only — fast boats from Bali (Padang Bai or Serangan) take 1.5–2 hours, or public boats from Bangsal harbor near Pemenang on Lombok take under an hour. There are no cars or motorbikes on the island, so plan to walk, cycle, or take a cidomo horse cart from the harbor.
   - q: What time is Gili Trawangan Beach open?
-    a: >-
-      Most beachfront areas run roughly 6:30am to 9–10pm daily, with Saturdays
-      closing earlier around 8pm. Confirm specific spot hours locally since some
-      beach bars adjust seasonally.
+    a: Most beachfront areas run roughly 6:30am to 9–10pm daily, with Saturdays closing earlier around 8pm. Confirm specific spot hours locally since some beach bars adjust seasonally.
   - q: When is the quietest time to visit?
-    a: >-
-      Early morning, right around opening at 6:30am, before day-boats arrive.
-      Midday (noon–3pm) and July–August are the busiest windows to avoid if you
-      want space on the sand.
+    a: Early morning, right around opening at 6:30am, before day-boats arrive. Midday (noon–3pm) and July–August are the busiest windows to avoid if you want space on the sand.
   - q: How long should I spend at the beach?
-    a: >-
-      A half-day covers swimming and sunset; a full day lets you add snorkeling
-      and a bike loop of the island, which takes about 2–3 hours at an easy
-      pace.
+    a: A half-day covers swimming and sunset; a full day lets you add snorkeling and a bike loop of the island, which takes about 2–3 hours at an easy pace.
   - q: Can I combine it with the other Gili Islands?
-    a: >-
-      Yes — Gili Meno and Gili Air are both a short public boat ride away and
-      make an easy day trip or overnight add-on from Trawangan.
+    a: Yes, Gili Meno and Gili Air are both a short public boat ride away and make an easy day trip or overnight add-on from Trawangan.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-04'

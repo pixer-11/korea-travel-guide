@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: ha-long-bay-dau-go-cave
-srcHash: '4ff82b3cc952'
+srcHash: '13274f53e2eb'
 title: 'Cueva de Dau Go: guía de viaje por la bahía de Ha Long (4.6★)'
 description: 'En la isla de Dau Go, en plena bahía de Ha Long, se abre esta cueva de piedra caliza. Se llega en barco desde Bai Chay, en la ciudad de Ha Long, y suele visitarse en la misma parada que la cueva de Thien Cung. 4.6★ (1,564 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: La cueva de Dau Go es una cavidad de piedra caliza situada en la isla del mismo nombre, en la bahía de Ha Long. Solo se llega en barco desde Bai Chay, en la ciudad de Ha Long, y casi siempre se visita en la misma parada que la cueva de Thien Cung. Cuente con pasar dentro entre 30 y 45 minutos. Conviene evitar los fines de semana entre las 8am y las 5pm, cuando más gente hay. Por lo general, las horas más tranquilas van de 6pm a 11pm, aunque será el horario de su barco el que decida si puede ir a esas horas.

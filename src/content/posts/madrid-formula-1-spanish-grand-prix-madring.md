@@ -21,7 +21,7 @@ faq:
   - q: Is this the same track Spain used before?
     a: No. This is a brand-new hybrid street/permanent circuit and Madrid's first F1 race in 45 years; the Spanish Grand Prix had been held at Circuit de Catalunya in Barcelona for decades.
   - q: Can I combine the race with sightseeing in Madrid?
-    a: Yes — IFEMA is a short Metro ride from central Madrid's Retiro park and the Prado/Reina Sofia/Thyssen museum triangle, so many visitors treat it as a full city trip built around race weekend.
+    a: Yes, IFEMA is a short Metro ride from central Madrid's Retiro park and the Prado/Reina Sofia/Thyssen museum triangle, so many visitors treat it as a full city trip built around race weekend.
 aiGenerated: true
 eventRecurring: true
 eventOrganizer:

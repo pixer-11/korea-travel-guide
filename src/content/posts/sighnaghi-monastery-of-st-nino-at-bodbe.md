@@ -1,6 +1,6 @@
 ---
 title: "Monastery of St. Nino at Bodbe: Sighnaghi Travel Guide"
-description: "The Monastery of St. Nino at Bodbe sits on a hillside about 2 km south of Sighnaghi, in Georgia's Kakheti region, and holds the grave of St. Nino, who brought Christianity to Georgia. 4.8★ (7,232 reviews) — what visitors say, hours, and tips."
+description: The Monastery of St. Nino at Bodbe sits on a hillside about 2 km south of Sighnaghi, in Georgia's Kakheti region, and holds the grave of St. Nino, who brought Christianity to Georgia. 4.8★ (7,232 reviews). What visitors say, hours, and tips.
 country: "Georgia"
 region: "Sighnaghi"
 category: "attraction"

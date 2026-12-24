@@ -1,9 +1,9 @@
 ---
 lang: zh
 slug: rome-terracotta-osteria-con-brace
-srcHash: 'f84db3e6df28'
+srcHash: '188bb507247b'
 title: Terracotta Osteria con Brace：罗马旅行指南
-description: Terracotta – Osteria con Brace 是意大利罗马近来热度渐起的一家新餐厅——本文介绍它是什么、位于何处，以及该如何前往。
+description: Terracotta – Osteria con Brace 是一家新开的柴火烤肉餐馆（osteria），位于罗马弗拉米尼奥/帕里奥利（Flaminio/Parioli）一带，紧邻音乐公园礼堂（Auditorium Parco della Musica），由 Osteria della Parola 和 Caligola 背后的同一班团队打理。
 quickAnswer: Terracotta – Osteria con Brace 是一家新开的柴火烤肉餐馆（osteria），位于罗马弗拉米尼奥/帕里奥利（Flaminio/Parioli）一带，紧邻音乐公园礼堂（Auditorium Parco della Musica），由 Osteria della Parola 和 Caligola 背后的同一班团队打理。餐厅于 2026 年开业，室内约有 80 个座位，另设户外露台，开业不久便已积累了一批忠实食客，若想在周末晚上订到位子，最好提前预订。最理想的方式，是把它当作音乐会前后的晚餐去处。
 faq:
   - q: Terracotta – Osteria con Brace 具体在什么位置？
@@ -20,7 +20,7 @@ faq:
 
 ## Terracotta 究竟是一家怎样的餐厅
 
-Terracotta – Osteria con Brace 的核心理念只有一个：把 *brace*（现场柴炭烤炉）摆在餐厅正中央，而不是藏在后厨深处。这是 Osteria della Parola 和 Caligola 团队的最新项目——这两个名字在罗马早已代表着用主厨级的精准对待意大利传统菜肴，而非敷衍游客的简化菜单。Terracotta 把这种理念延续到了明火烹饪上。
+Terracotta – Osteria con Brace 的核心理念只有一个：把 *brace*（现场柴炭烤炉）摆在餐厅正中央，而不是藏在后厨深处。这是 Osteria della Parola 和 Caligola 团队的最新项目。这两个名字在罗马早已代表着用主厨级的精准对待意大利传统菜肴，而非敷衍游客的简化菜单。Terracotta 把这种理念延续到了明火烹饪上。
 
 这家店的构思植根于罗马乃至整个意大利的传统：各式肉类切块、整条鱼、蔬菜，统统在炭火上收尾完成，风味主要靠火本身赋予，而非酱汁或繁复摆盘。菜单会随着当季食材的好坏而变化，不要指望一份固定不变的塑封菜单。由于这是一家刚开业不久的新餐厅，菜品和价格变动很快，出发前最好直接向餐厅确认最新信息。
 

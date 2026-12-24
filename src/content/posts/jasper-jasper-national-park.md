@@ -1,6 +1,6 @@
 ---
 title: "Jasper National Park: Travel Guide (4.8★)"
-description: "Jasper National Park surrounds the town of Jasper in Alberta's Rocky Mountains, about four hours' drive west of Edmonton on Highway 16. 4.8★ (13,140 reviews) — what visitors say, hours, and tips."
+description: Jasper National Park surrounds the town of Jasper in Alberta's Rocky Mountains, about four hours' drive west of Edmonton on Highway 16. 4.8★ (13,140 reviews). What visitors say, hours, and tips.
 country: "Canada"
 region: "Jasper"
 category: "attraction"

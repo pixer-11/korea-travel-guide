@@ -23,7 +23,7 @@ faq:
   - q: What time should I arrive?
     a: Official door times were not detailed in the announcements. REXKL has a general-admission floor, and for popular shows there the queue for a spot near the front usually forms well before doors open.
   - q: Is there anything to do near REXKL before or after the show?
-    a: Yes — the venue sits in KL's historic Chinatown core, within walking distance of Central Market, Merdeka Square, and the hawker stalls of Petaling Street.
+    a: Yes, the venue sits in KL's historic Chinatown core, within walking distance of Central Market, Merdeka Square, and the hawker stalls of Petaling Street.
 aiGenerated: true
 eventRecurring: false
 ---

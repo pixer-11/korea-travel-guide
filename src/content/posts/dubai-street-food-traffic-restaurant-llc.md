@@ -62,14 +62,7 @@ place:
 tags:
   - dubai
   - street food
-quickAnswer: >-
-  Street Food Traffic Restaurant LLC is a casual, high-rated (4.7★, 688 reviews)
-  street-food spot tucked into the Midtown by Deyaar complex (Shop 1, AFNAN 01)
-  in Dubai Production City (DPC), near Al Furjan and Jumeirah Village Circle.
-  It's best for a relaxed, budget-friendly meal of grilled and street-style
-  South Asian/Middle Eastern favorites away from the tourist strip — plan for a
-  45–75 minute visit, cash or card both usually fine, and go on a weekday
-  evening to beat the residential-community dinner rush.
+quickAnswer: Street Food Traffic Restaurant LLC is a casual, high-rated (4.7★, 688 reviews) street-food spot tucked into the Midtown by Deyaar complex (Shop 1, AFNAN 01) in Dubai Production City (DPC), near Al Furjan and Jumeirah Village Circle. It's best for a relaxed, budget-friendly meal of grilled and street-style South Asian/Middle Eastern favorites away from the tourist strip. Plan for a 45–75 minute visit, cash or card both usually fine, and go on a weekday evening to beat the residential-community dinner rush.
 faq:
   - q: How do I get to Street Food Traffic Restaurant LLC without a car?
     a: >-

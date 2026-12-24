@@ -1,6 +1,6 @@
 ---
 title: "Imprints Booksellers: Adelaide Travel Guide (4.7★)"
-description: "Imprints Booksellers is an independent bookshop at 107 Hindley St in Adelaide's West End, a few minutes' walk west of Rundle Mall and King William Street. 4.7★ (130 reviews) — what visitors say, hours, and tips."
+description: Imprints Booksellers is an independent bookshop at 107 Hindley St in Adelaide's West End, a few minutes' walk west of Rundle Mall and King William Street. 4.7★ (130 reviews). What visitors say, hours, and tips.
 country: "Australia"
 region: "Adelaide"
 category: "hidden-gem"

@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: seattle-elliott-bay-book-company
-srcHash: 'a559daacc0f4'
+srcHash: '8fa09a0b6fc6'
 title: '엘리엇 베이 북 컴퍼니: 시애틀 여행 가이드 (4.9★)'
 description: 엘리엇 베이 북 컴퍼니는 시애틀 캐피톨 힐 동네의 1521 10th Ave에 있는 대형 독립 서점으로, 캐피톨 힐 경전철역에서 걸어서 금방입니다. 4.9★(리뷰 5,005개)를 받은 이곳의 방문객 후기와 영업시간, 방문 팁을 정리했습니다.
 quickAnswer: 엘리엇 베이 북 컴퍼니(Elliott Bay Book Company)는 시애틀 캐피톨 힐(Capitol Hill) 동네의 1521 10th Ave에 있는 대형 독립 서점입니다. 캐피톨 힐 경전철역에서 걸어서 금방 닿습니다. 현재 매일 오전 9시부터 오후 10시까지 문을 엽니다. 평일 오전 9시~낮 12시와 매일 밤 9시~10시가 가장 한산하니, 주말 오전 11시~오후 8시는 피하시는 편이 좋습니다.

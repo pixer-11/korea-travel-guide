@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: wanaka-national-transport-toy-museum
-srcHash: 'bb793110eeab'
+srcHash: '902f63993700'
 title: 国家交通与玩具博物馆：瓦纳卡旅行指南（4.7★）
 description: 国家交通与玩具博物馆（National Transport & Toy Museum）位于瓦纳卡镇以东、机场附近的891 Wanaka-Luggate Highway，开车不远就到，馆内收藏的玩具和车辆超过50,000件。评分4.7★（1,710条评价），这里整理了游客评价、开放时间和参观建议。
 quickAnswer: 国家交通与玩具博物馆（National Transport & Toy Museum）坐落在瓦纳卡镇以东、机场附近的891 Wanaka-Luggate Highway，从镇上开车很快就能到。几栋展馆里一共收藏了超过50,000件玩具和车辆。工作日上午9点至10点、下午4点至5点人最少；周末上午10点至下午5点最拥挤，最好避开。建议至少留出两个小时。

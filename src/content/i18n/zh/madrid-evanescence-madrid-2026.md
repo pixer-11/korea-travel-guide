@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: madrid-evanescence-madrid-2026
-srcHash: '1f796aa488f2'
+srcHash: '523f8cc1f8b9'
 title: 伊凡塞斯2026马德里演唱会：日期、门票与场馆（马德里）
 description: 伊凡塞斯（Evanescence）马德里站演出的日程为2026年10月2日，地点为维斯塔莱格雷宫体育馆，Poppy与Nova Twins担任暖场。
 quickAnswer: 伊凡塞斯马德里站演出的日程为2026年10月2日，地点为维斯塔莱格雷宫体育馆（Palacio Vistalegre Arena），暖场嘉宾是Poppy和Nova Twins。场馆位于卡拉班切尔区（Carabanchel），离地铁5号线维斯塔阿莱格雷站（Vista Alegre）只有几步路，所以去看演出的路线都以这座地铁站为中心，而不是市中心。门票通过巡演官方和场馆官方的售票链接发售。

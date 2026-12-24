@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: york-fat-hippo-york
-srcHash: 'f984e49c75ed'
+srcHash: 'f8e58fa25962'
 title: 'Fat Hippo: dónde comer en York (4.6★)'
 description: Fat Hippo York es una hamburguesería situada en el 52 de Low Petergate, en pleno centro de York y a pocos minutos a pie de la catedral (York Minster) y de The Shambles. Tiene una valoración de 4.6★ (3,621 reseñas). Aquí encontrará qué opinan los visitantes, sus horarios y algunos consejos.
 quickAnswer: Fat Hippo York es una hamburguesería situada en el 52 de Low Petergate, en pleno centro de York y a pocos minutos a pie de la catedral (York Minster) y de The Shambles. Sus precios son moderados y sus valoraciones, buenas de forma constante. Abre todos los días a partir de las 11am y cierra a las 9:30pm de domingo a jueves y a las 10:30pm los viernes y sábados. Para las noches de fin de semana conviene reservar.

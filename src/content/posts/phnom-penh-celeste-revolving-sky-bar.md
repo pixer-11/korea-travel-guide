@@ -1,6 +1,6 @@
 ---
 title: 'Celeste Revolving Sky Bar: Phnom Penh Travel Guide'
-description: 'Celeste Revolving Sky Bar in Phnom Penh, Cambodia — a new/trending spot: what it is, where it is, and how to visit.'
+description: Celeste Revolving Sky Bar sits on the 43rd floor of The Penthouse Residence in Phnom Penh, and it's the world's first revolving sky bar, with a dual-level terrace that physically rotates through a full loop of the skyline.
 country: Cambodia
 region: Phnom Penh
 category: trendy

@@ -1,6 +1,6 @@
 ---
 title: "Nazca Lines: Travel Guide (4.6★)"
-description: "You see the Nazca Lines best on a small-plane flight from María Reiche Neuman Aerodrome, just outside Nazca town in southern Peru. 4.6★ (4,138 reviews) — what visitors say, hours, and tips."
+description: You see the Nazca Lines best on a small-plane flight from María Reiche Neuman Aerodrome, just outside Nazca town in southern Peru. 4.6★ (4,138 reviews). What visitors say, hours, and tips.
 country: "Peru"
 region: "Nazca"
 category: "attraction"

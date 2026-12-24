@@ -1,6 +1,6 @@
 ---
 title: "Marktplatz: Düsseldorf Travel Guide (4.6★)"
-description: "Marktplatz is the old market square of Düsseldorf's Altstadt (Old Town), framed by the Renaissance town hall and the bronze equestrian statue of Elector Jan Wellem. 4.6★ (1,690 reviews) — what visitors say, hours, and tips."
+description: Marktplatz is the old market square of Düsseldorf's Altstadt (Old Town), framed by the Renaissance town hall and the bronze equestrian statue of Elector Jan Wellem. 4.6★ (1,690 reviews). What visitors say, hours, and tips.
 country: "Germany"
 region: "Düsseldorf"
 category: "hidden-gem"

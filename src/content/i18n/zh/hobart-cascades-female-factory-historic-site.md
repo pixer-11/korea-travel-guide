@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: hobart-cascades-female-factory-historic-site
-srcHash: 'f10fc84d47eb'
+srcHash: '85057b23c644'
 title: 卡斯卡德女囚工厂历史遗址：霍巴特旅行指南
 description: 卡斯卡德女囚工厂历史遗址位于南霍巴特16 Degraves St，曾是关押女性流放犯的劳役所，现已列入世界遗产名录，每天上午9:30至下午4:30开放。评分4.4★（1,666条评价），本文汇总游客评价、开放时间与参观建议。
 quickAnswer: 卡斯卡德女囚工厂历史遗址（Cascades Female Factory Historic Site）位于南霍巴特16 Degraves St。这座世界遗产曾是关押女性流放犯的劳役所，每天上午9:30至下午4:30开放。参观围墙内的院落和展览，再跟一场情景演绎导览，大约需要一到两个小时。从市中心出发，可以沿霍巴特溪步道一路走过来。

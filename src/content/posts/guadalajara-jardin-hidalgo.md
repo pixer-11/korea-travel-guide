@@ -1,6 +1,6 @@
 ---
 title: "Jardín Hidalgo: Guadalajara Travel Guide (4.7★)"
-description: "Jardín Hidalgo is the main square of San Pedro Tlaquepaque, the crafts town in Guadalajara's metro area, with a statue of Miguel Hidalgo, a fountain and shaded benches. 4.7★ (12,278 reviews) — what visitors say, hours, and tips."
+description: Jardín Hidalgo is the main square of San Pedro Tlaquepaque, the crafts town in Guadalajara's metro area, with a statue of Miguel Hidalgo, a fountain and shaded benches. 4.7★ (12,278 reviews). What visitors say, hours, and tips.
 country: "Mexico"
 region: "Guadalajara"
 category: "attraction"

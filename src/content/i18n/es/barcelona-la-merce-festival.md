@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: barcelona-la-merce-festival
-srcHash: '3e6c15779033'
+srcHash: '01feb8ea2766'
 title: 'La Mercè: claves de la gran fiesta de Barcelona'
 description: 'Las fechas anunciadas para La Mercè, la mayor fiesta callejera de Barcelona, eran del 20 al 24 de septiembre de 2026. El programa reunía actos gratuitos en casi todos los distritos: correfocs, castellers, desfiles de gigantes y conciertos al aire libre.'
 quickAnswer: 'Las fechas anunciadas para La Mercè, la mayor fiesta callejera de Barcelona, eran del 20 al 24 de septiembre de 2026. Casi todos los distritos acogían actos gratuitos: correfocs, castellers (torres humanas), desfiles de gigantes y conciertos al aire libre. Prácticamente todo el programa era gratuito y se celebraba en la calle, a cambio de unas aglomeraciones considerables. Los grandes momentos tenían como escenario la plaza de Sant Jaume y la Via Laietana.'

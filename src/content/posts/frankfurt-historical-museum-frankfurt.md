@@ -1,10 +1,6 @@
 ---
 title: 'Historical Museum: Frankfurt Travel Guide (4.3★)'
-description: >-
-  Historical Museum Frankfurt (Historisches Museum) stands at Saalhof 1 in
-  Frankfurt's Innenstadt, between the Römerberg and the Main riverbank, a short
-  walk from Dom/Römer U-Bahn station (U4, U5). 4.3★ (2,792 reviews) — what
-  visitors say, hours, and tips.
+description: Historical Museum Frankfurt (Historisches Museum) stands at Saalhof 1 in Frankfurt's Innenstadt, between the Römerberg and the Main riverbank, a short walk from Dom/Römer U-Bahn station (U4, U5). 4.3★ (2,792 reviews). What visitors say, hours, and tips.
 country: Germany
 region: Frankfurt
 category: hidden-gem

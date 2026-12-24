@@ -1,9 +1,6 @@
 ---
 title: 'Wat Sampov Pram: Kampot Travel Guide (4.5★)'
-description: >-
-  Wat Sampov Pram is a Buddhist temple on the Bokor plateau in Kampot province,
-  Cambodia, near the old Bokor Hill Station. Go early, before the mountain fog
-  rolls in. 4.5★ (720 reviews) — what visitors say, hours, and tips.
+description: Wat Sampov Pram is a Buddhist temple on the Bokor plateau in Kampot province, Cambodia, near the old Bokor Hill Station. Go early, before the mountain fog rolls in. 4.5★ (720 reviews). What visitors say, hours, and tips.
 country: Cambodia
 region: Kampot
 category: attraction

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: abu-simbel-temple-of-nefertari
-srcHash: '9856e7e55c13'
+srcHash: 'ae6acfeb01c8'
 title: 'Templo de Nefertari: guía de viaje de Abu Simbel (4.8★)'
 description: De los dos templos excavados en la roca que Ramsés II mandó construir a orillas del lago Nasser, en Abu Simbel, el de Nefertari es el más pequeño. Con 4.8★ (672 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
 quickAnswer: De los dos templos excavados en la roca que Ramsés II mandó construir a orillas del lago Nasser, en Abu Simbel, el de Nefertari es el más pequeño. Se encuentra unos 100 metros al norte del Gran Templo, con el que comparte la entrada al recinto. Como casi todos los visitantes lo recorren con prisa, conviene reservarle a él solo entre 30 y 45 minutos. Según Google, abre actualmente de 6:30am a 4pm. Si llega a primera hora, evitará el calor más intenso del desierto.

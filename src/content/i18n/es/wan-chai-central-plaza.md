@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: wan-chai-central-plaza
-srcHash: '4b48fbcfe32e'
+srcHash: 'f469d962020a'
 title: 'Central Plaza: guía de viaje de Wan Chai (4.0★)'
 description: Situado en el 18 Harbour Road de Wan Chai, Central Plaza es un rascacielos de 374m y 78 plantas al que se llega por pasarelas cubiertas desde la estación de Wan Chai del MTR, en la línea Island (Island Line). Con 4.0★ (3,116 reseñas), le contamos qué opinan los visitantes, los horarios y algunos consejos.
 quickAnswer: En el 18 Harbour Road de Wan Chai se alza Central Plaza, un rascacielos de 374m y 78 plantas al que se accede por pasarelas cubiertas desde la estación de Wan Chai del MTR, en la línea Island (Island Line). Su gran atractivo es la corona piramidal, cuyas franjas iluminadas marcan la hora cuando anochece. Entre semana, la base está más tranquila de 10pm a 11pm; los fines de semana, la calma se mantiene de 7am a 11pm.

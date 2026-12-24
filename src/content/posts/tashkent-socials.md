@@ -1,6 +1,6 @@
 ---
 title: 'Socials: Tashkent Travel Guide'
-description: 'Socials in Tashkent, Uzbekistan — a new/trending spot: what it is, where it is, and how to visit.'
+description: Socials is an all-day cafe in Tashkent built for the camera as much as the appetite, known for full meals and elaborate desserts that circulate constantly on local Instagram feeds.
 country: Uzbekistan
 region: Tashkent
 category: trendy

@@ -1,6 +1,6 @@
 ---
 title: 'Motel Mexicola Uluwatu: Where to Eat in Bali'
-description: 'Motel Mexicola Uluwatu in Bali, Indonesia — a new/trending spot: what it is, where it is, and how to visit.'
+description: Motel Mexicola Uluwatu is the new Baja-style Mexican restaurant and bar that landed in Bingin in 2024, part of the Motel Mexicola group that made its name in Seminyak.
 country: Indonesia
 region: Bali
 category: restaurant

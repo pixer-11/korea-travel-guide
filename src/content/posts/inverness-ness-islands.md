@@ -1,6 +1,6 @@
 ---
 title: "Ness Islands: Inverness Travel Guide (4.8★)"
-description: "Ness Islands in Inverness are a chain of wooded islands in the River Ness, linked to both banks by Victorian footbridges, about a 15–20 minute walk south of the city centre along Ness Bank or Ness Walk. 4.8★ (1,307 reviews) — what visitors say, hours, and tips."
+description: Ness Islands in Inverness are a chain of wooded islands in the River Ness, linked to both banks by Victorian footbridges, about a 15–20 minute walk south of the city centre along Ness Bank or Ness Walk. 4.8★ (1,307 reviews). What visitors say, hours, and tips.
 country: "United Kingdom"
 region: "Inverness"
 category: "attraction"

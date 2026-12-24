@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: edinburgh-princes-street-gardens
-srcHash: '387848bf5bfa'
+srcHash: 'e98c6a84a36f'
 title: 王子街花园：爱丁堡旅行指南（4.7★）
 description: 王子街花园是爱丁堡市中心一道狭长的绿色谷地，北邻新城的王子街，南接爱丁堡城堡脚下的城堡岩，从威弗利车站步行几分钟即到。4.7★（27,301条评价），游客评价、开放时间与游览建议都在这里。
 quickAnswer: 王子街花园（Princes Street Gardens）坐落在爱丁堡市中心，是一道狭长的绿色谷地，北邻新城的王子街，南接爱丁堡城堡脚下的城堡岩，从威弗利车站（Waverley Station）步行几分钟即到。每天7:00–10:00游人最少，工作日20:00–21:00也比较清静。周末12:00–20:00草坪上人满为患，最好避开。

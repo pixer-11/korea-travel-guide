@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: stuttgart-porsche-museum
-srcHash: '15ab48b39bd0'
+srcHash: '5aaddd0409d4'
 title: 保时捷博物馆：斯图加特旅行指南（4.7★）
 description: 保时捷博物馆坐落于斯图加特-祖芬豪森（Stuttgart-Zuffenhausen）的Porscheplatz 1，与S6线Neuwirtshaus (Porscheplatz)站隔街相望，每周二至周日上午9点至下午6点开放。4.7★（40,294条评价），本文汇总游客评价、开放时间和参观建议。
 quickAnswer: 保时捷博物馆位于斯图加特-祖芬豪森（Stuttgart-Zuffenhausen）的Porscheplatz 1，S6线Neuwirtshaus (Porscheplatz)站就在正对面。博物馆每周二至周日上午9点至下午6点开放，周一闭馆。参观建议预留两到三个小时。周末上午11点至下午5点人最多，最好避开。

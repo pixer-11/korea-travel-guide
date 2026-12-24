@@ -1,6 +1,6 @@
 ---
 title: "Hsinchu Moat Park: Travel Guide (4.3★)"
-description: "Hsinchu Moat Park is a long, narrow green strip that follows the old Qing-era city moat through Hsinchu's East District, a short walk from Hsinchu Station and Yingxi Gate (the East Gate). 4.3★ (3,300 reviews) — what visitors say, hours, and tips."
+description: Hsinchu Moat Park is a long, narrow green strip that follows the old Qing-era city moat through Hsinchu's East District, a short walk from Hsinchu Station and Yingxi Gate (the East Gate). 4.3★ (3,300 reviews). What visitors say, hours, and tips.
 country: "Taiwan"
 region: "Hsinchu"
 category: "attraction"

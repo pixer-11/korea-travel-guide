@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: barcelona-museu-nacional-d-art-de-catalunya
-srcHash: '14c3808e3ddf'
+srcHash: '8d7c4dd2a6b5'
 title: 'Museu Nacional d''Art de Catalunya: guía de viaje de Barcelona'
-description: 'El MNAC se encuentra dentro del Palau Nacional, en Montjuïc, y la mejor razón para visitarlo es su colección de arte románico: un conjunto de murales de iglesias pirenaicas de los siglos XI y XII sin parangón en el mundo. 4.7★ (40.218 reseñas) — qué dicen los visitantes, horarios y consejos.'
+description: 'El MNAC se encuentra dentro del Palau Nacional, en Montjuïc, y la mejor razón para visitarlo es su colección de arte románico: un conjunto de murales de iglesias pirenaicas de los siglos XI y XII sin parangón en el mundo. 4.7★ (40.218 reseñas). Qué dicen los visitantes, horarios y consejos.'
 quickAnswer: 'El MNAC se encuentra dentro del Palau Nacional, en Montjuïc, y la mejor razón para visitarlo es su colección de arte románico: un conjunto de murales de iglesias pirenaicas de los siglos XI y XII sin parangón en el mundo. Dedícale entre dos y tres horas, ve primero directo a las salas románicas y termina en la terraza principal del museo a la hora dorada, para disfrutar de una de las mejores vistas del horizonte de Barcelona. Comprueba el horario oficial antes de ir, ya que el museo cierra los lunes y tiene un horario más reducido los domingos.'
 faq:
   - q: ¿Cómo llego al MNAC en metro?
@@ -46,7 +46,7 @@ Calcula entre dos y tres horas para una visita adecuada, más tiempo si quieres 
 
 ## Cómo visitarlo como un local
 
-Los habituales de Barcelona tratan el MNAC como una salida de última hora de la tarde y no como algo que tachar de la lista por la mañana: llegar dos horas antes del cierre significa menos gente en las salas románicas y una luz más suave en la terraza principal después. Compra las entradas online con antelación para evitar la cola en la entrada, que puede alargarse los fines de semana y festivos —el museo es constantemente una de las visitas más concurridas de la colina, así que tener la entrada ya en mano ahorra tiempo de verdad.
+Los habituales de Barcelona tratan el MNAC como una salida de última hora de la tarde y no como algo que tachar de la lista por la mañana: llegar dos horas antes del cierre significa menos gente en las salas románicas y una luz más suave en la terraza principal después. Compra las entradas online con antelación para evitar la cola en la entrada, que puede alargarse los fines de semana y festivos. El museo es constantemente una de las visitas más concurridas de la colina, así que tener la entrada ya en mano ahorra tiempo de verdad.
 
 No se espera propina en el interior; el pago con tarjeta es lo habitual tanto en la taquilla como en la cafetería. Los locales también conocen el truco de preguntar en el mostrador por el acceso combinado al calendario de eventos de la Sala Oval y a cualquier exposición temporal, ya que a veces requieren una entrada separada o superior.
 

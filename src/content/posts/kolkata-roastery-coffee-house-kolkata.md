@@ -1,6 +1,6 @@
 ---
 title: "Roastery coffee house !: Where to Eat in Kolkata (4.5★)"
-description: "Roastery coffee house ! Kolkata is a very popular, mid-range café inside the South India Club at 70B Hindustan Park, in the Golpark–Gariahat area of south Kolkata. 4.5★ (9,800 reviews) — what visitors say, hours, and tips."
+description: Roastery coffee house ! Kolkata is a very popular, mid-range café inside the South India Club at 70B Hindustan Park, in the Golpark–Gariahat area of south Kolkata. 4.5★ (9,800 reviews). What visitors say, hours, and tips.
 country: "India"
 region: "Kolkata"
 category: "restaurant"

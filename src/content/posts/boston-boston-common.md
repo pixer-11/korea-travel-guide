@@ -56,31 +56,15 @@ quickAnswer: >-
   a day if you're linking it to the Freedom Trail and Public Garden swan boats.
 faq:
   - q: How do I get to Boston Common by public transit?
-    a: >-
-      Take the Red or Green Line to Park Street station, which lets out directly
-      at the park's edge; Boylston Street (Green Line) reaches the southwest
-      corner near the Central Burying Ground.
+    a: Take the Red or Green Line to Park Street station, which lets out directly at the park's edge; Boylston Street (Green Line) reaches the southwest corner near the Central Burying Ground.
   - q: Is there an entrance fee?
-    a: >-
-      No — Boston Common is a free public park with open access at all times;
-      only add-on activities like Frog Pond skating or boat rentals in season
-      carry a cost.
+    a: No, Boston Common is a free public park with open access at all times; only add-on activities like Frog Pond skating or boat rentals in season carry a cost.
   - q: How much time should I plan for a visit?
-    a: >-
-      45 minutes to an hour covers the highlights (Frog Pond, Shaw Memorial,
-      Freedom Trail start); allow half a day if you're combining it with the
-      adjoining Public Garden and nearby Freedom Trail sites.
+    a: 45 minutes to an hour covers the highlights (Frog Pond, Shaw Memorial, Freedom Trail start); allow half a day if you're combining it with the adjoining Public Garden and nearby Freedom Trail sites.
   - q: When is the best time to avoid crowds?
-    a: >-
-      Go before 9am on a weekday. It's one of the most-visited parks in the
-      country, so afternoons and weekends near the Park Street entrance and
-      Freedom Trail marker get busy fast.
+    a: Go before 9am on a weekday. It's one of the most-visited parks in the country, so afternoons and weekends near the Park Street entrance and Freedom Trail marker get busy fast.
   - q: What's nearby if I want to extend the walk?
-    a: >-
-      The Public Garden (with its swan boats and Make Way for Ducklings statues)
-      is directly adjacent across Charles Street, and the Common is mile one of
-      the Freedom Trail leading toward the State House and Granary Burying
-      Ground.
+    a: The Public Garden (with its swan boats and Make Way for Ducklings statues) is directly adjacent across Charles Street, and the Common is mile one of the Freedom Trail leading toward the State House and Granary Burying Ground.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-28'

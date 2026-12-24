@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cambridge-castle-mound
-srcHash: '728d39b01e58'
+srcHash: '086aa786046d'
 title: 'Castle Mound: guía de viaje de Cambridge (4.2★)'
 description: En Castle St, justo al norte del río Cam, se alza Castle Mound, una colina de hierba con escalones desde la que en unos 15 minutos se domina una amplia vista de las agujas de Cambridge. Con 4.2★ (715 reseñas), reunimos aquí opiniones de visitantes, horarios y consejos.
 quickAnswer: En Castle St, justo al norte del río Cam, se alza Castle Mound, una colina de hierba con escalones desde la que en unos 15 minutos se domina una amplia vista de las agujas de Cambridge. Según la información actual, abre las 24 horas. Los fines de semana, la franja más tranquila va de 7am a 9am; conviene evitar las de 11am–12pm y 1pm–10pm, que suelen ser las de mayor afluencia.

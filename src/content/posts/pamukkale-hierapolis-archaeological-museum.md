@@ -57,30 +57,15 @@ quickAnswer: >-
   usually requires a separate small entrance fee.
 faq:
   - q: Is the museum included in the Hierapolis-Pamukkale entrance ticket?
-    a: >-
-      Not automatically — the main site ticket covers the terraces and ruins,
-      but the museum has typically charged its own small separate entrance fee.
-      Confirm current pricing at the gate since ticketing arrangements can
-      change.
+    a: Not automatically — the main site ticket covers the terraces and ruins, but the museum has typically charged its own small separate entrance fee. Confirm current pricing at the gate since ticketing arrangements can change.
   - q: How long should I plan to spend there?
-    a: >-
-      About 45 minutes for a focused visit, up to 90 minutes if you want to read
-      the inscriptions and study the sarcophagi and statuary closely.
+    a: About 45 minutes for a focused visit, up to 90 minutes if you want to read the inscriptions and study the sarcophagi and statuary closely.
   - q: Where exactly is the museum located within the site?
-    a: >-
-      It's housed in the former Roman bath (thermae) building roughly in the
-      middle of the Hierapolis ruins, close to the theatre and not far from the
-      Antique Pool, at Sümer Mahallesi, 2259. Sokak No:12 in Pamukkale/Denizli.
+    a: It's housed in the former Roman bath (thermae) building roughly in the middle of the Hierapolis ruins, close to the theatre and not far from the Antique Pool, at Sümer Mahallesi, 2259. Sokak No:12 in Pamukkale/Denizli.
   - q: When is the best time to visit to avoid crowds?
-    a: >-
-      Early morning right after opening or later in the afternoon before closing
-      — the museum is already quieter than the terraces since most visitors
-      bypass it, and these windows are calmest of all.
+    a: Early morning right after opening or later in the afternoon before closing. The museum is already quieter than the terraces since most visitors bypass it, and these windows are calmest of all.
   - q: What should I see nearby afterward?
-    a: >-
-      Pair the museum with the Hierapolis theatre, the necropolis (tomb-lined
-      road), and the Antique Pool, all within walking distance inside the same
-      archaeological site.
+    a: Pair the museum with the Hierapolis theatre, the necropolis (tomb-lined road), and the Antique Pool, all within walking distance inside the same archaeological site.
 aiGenerated: true
 draft: false
 updatedDate: '2026-10-18'

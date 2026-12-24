@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: bariloche-parque-nacional-nahuel-huapi
-srcHash: '96bf72e44305'
+srcHash: '472adec9a7f1'
 title: '나우엘우아피 국립공원: 바릴로체 여행 가이드 (4.8★)'
 description: 나우엘우아피 국립공원은 바릴로체를 사방으로 감싸고 있으며, 공원 관리사무소는 시민광장(Centro Cívico)에서 조금만 걸으면 닿는 Av. San Martín 24에 있습니다. 평점 4.8★(리뷰 39,652개)을 받은 이곳의 방문객 후기와 운영 시간, 여행 팁을 정리했습니다.
 quickAnswer: 나우엘우아피 국립공원(Parque Nacional Nahuel Huapi)은 바릴로체를 사방으로 감싸고 있습니다. 공원 관리사무소는 시민광장(Centro Cívico)에서 조금만 걸으면 닿는 Av. San Martín 24에 있습니다. 일정은 최소 사흘을 잡으시기 바랍니다. 하루는 호숫가를 따라 도는 치코 순환로(Circuito Chico)에, 하루는 비야 카테드랄(Villa Catedral)에서 출발하는 산행에, 나머지 하루는 트로나도르산(Cerro Tronador)까지 먼 길을 달리는 데 쓰면 됩니다. 등산이 목적이라면 12월부터 3월 사이에, 스키가 목적이라면 6월부터 9월 사이에 찾으시는 것이 좋습니다.

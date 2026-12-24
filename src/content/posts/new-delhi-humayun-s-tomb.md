@@ -46,26 +46,15 @@ quickAnswer: >-
   the nearby Nizamuddin Dargah or Sunder Nursery for a fuller half-day.
 faq:
   - q: How do I get to Humayun's Tomb by metro?
-    a: >-
-      Take the Violet Line to Jawaharlal Nehru Stadium station, then it's a
-      15–20 minute walk or a short auto-rickshaw ride to the entrance on Mathura
-      Road.
+    a: Take the Violet Line to Jawaharlal Nehru Stadium station, then it's a 15–20 minute walk or a short auto-rickshaw ride to the entrance on Mathura Road.
   - q: How much time should I set aside?
-    a: >-
-      Plan for 1.5 to 2 hours to see the main tomb, gardens, and secondary
-      monuments like Isa Khan's Tomb properly.
+    a: Plan for 1.5 to 2 hours to see the main tomb, gardens, and secondary monuments like Isa Khan's Tomb properly.
   - q: When is the best time to visit to avoid crowds?
-    a: >-
-      Go right at opening time, ideally on a weekday between October and March —
-      mornings are cooler and quieter before tour groups arrive.
+    a: Go right at opening time, ideally on a weekday between October and March. Mornings are cooler and quieter before tour groups arrive.
   - q: What else is nearby worth visiting?
-    a: >-
-      Sunder Nursery is a short walk away, and the Nizamuddin Dargah, especially
-      for Thursday evening qawwali, is a few minutes by auto-rickshaw.
+    a: Sunder Nursery is a short walk away, and the Nizamuddin Dargah, especially for Thursday evening qawwali, is a few minutes by auto-rickshaw.
   - q: Do I need to book tickets in advance?
-    a: >-
-      It's not essential but booking online ahead saves time queuing at the
-      counter, especially given how busy the site gets.
+    a: It's not essential but booking online ahead saves time queuing at the counter, especially given how busy the site gets.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-21'

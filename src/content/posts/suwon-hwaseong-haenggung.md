@@ -1,9 +1,6 @@
 ---
 title: 'Hwaseong Haenggung: Suwon Travel Guide (4.5★)'
-description: >-
-  Hwaseong Haenggung in Suwon is the largest of Korea's temporary royal palaces,
-  rebuilt after 1996 from the 1789 original inside the Hwaseong Fortress walls.
-  4.5★ (12,883 reviews) — what visitors say, hours, and tips.
+description: Hwaseong Haenggung in Suwon is the largest of Korea's temporary royal palaces, rebuilt after 1996 from the 1789 original inside the Hwaseong Fortress walls. 4.5★ (12,883 reviews). What visitors say, hours, and tips.
 country: South Korea
 region: Suwon
 category: attraction

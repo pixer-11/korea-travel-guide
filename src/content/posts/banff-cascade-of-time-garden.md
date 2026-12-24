@@ -1,10 +1,6 @@
 ---
 title: 'Cascade of Time Garden: Banff Travel Guide (4.7★)'
-description: >-
-  Cascade of Time Garden sits at the south end of Banff Avenue in Banff, just
-  across the Bow River Bridge behind the stone Park Administration Building,
-  about a 10-minute walk from downtown. 4.7★ (3,981 reviews) — what visitors
-  say, hours, and tips.
+description: Cascade of Time Garden sits at the south end of Banff Avenue in Banff, just across the Bow River Bridge behind the stone Park Administration Building, about a 10-minute walk from downtown. 4.7★ (3,981 reviews). What visitors say, hours, and tips.
 country: Canada
 region: Banff
 category: attraction

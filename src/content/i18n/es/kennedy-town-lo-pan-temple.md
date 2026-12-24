@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kennedy-town-lo-pan-temple
-srcHash: '9ac097b0e5ae'
+srcHash: 'bdcf3d362ed8'
 title: 'Templo de Lo Pan: guía de viaje de Kennedy Town (4,2★)'
 description: 'El Templo de Lo Pan, en Kennedy Town, es un pequeño santuario de 1884 situado en Ching Lin Terrace y dedicado a Lo Pan, patrón de los constructores y carpinteros; abre a diario de 9:00 a 17:00. 4,2★ (150 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: El Templo de Lo Pan, en Kennedy Town, es un pequeño santuario de 1884 situado en Ching Lin Terrace y dedicado a Lo Pan, patrón de los constructores y carpinteros; abre a diario de 9:00 a 17:00. Se encuentra al final de una escalinata tranquila por encima de Belcher's Street, bastante alejado del circuito habitual de templos de la isla de Hong Kong, así que es frecuente tener el patio para uno solo. Calcule entre 20 y 30 minutos de visita y combínela después con un paseo hasta el paseo marítimo de Kennedy Town.

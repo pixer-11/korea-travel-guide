@@ -1,6 +1,6 @@
 ---
 title: "Estancia Túnel: Ushuaia Travel Guide (4.8★)"
-description: "Estancia Túnel is a historic ranch on the Beagle Channel shore just east of Ushuaia, best reached on foot along the coastal path from Playa Larga. 4.8★ (410 reviews) — what visitors say, hours, and tips."
+description: Estancia Túnel is a historic ranch on the Beagle Channel shore just east of Ushuaia, best reached on foot along the coastal path from Playa Larga. 4.8★ (410 reviews). What visitors say, hours, and tips.
 country: "Argentina"
 region: "Ushuaia"
 category: "attraction"

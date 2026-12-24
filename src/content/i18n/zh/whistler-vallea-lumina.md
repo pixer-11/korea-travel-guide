@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: whistler-vallea-lumina
-srcHash: 'd92a142b9e6a'
+srcHash: '2407d37b0b8d'
 title: Vallea Lumina：惠斯勒旅行指南（4.7★）
 description: Vallea Lumina是一条以光影引路的古老森林夜游步道，位于惠斯勒村以北、绿湖附近的十六英里溪林道（Sixteen Mile Creek Forest Service Road），开车不远即到。评分4.7★（2,488条评价），本文汇总游客评价、开放时间与实用贴士。
 quickAnswer: Vallea Lumina是一条以光影引路的古老森林夜游步道，坐落在十六英里溪林道（Sixteen Mile Creek Forest Service Road）上，从惠斯勒村往北开车一小段路、过了绿湖就到。目前入场时间为晚上6:30至9:00，但开放季节和具体时段全年都会调整，建议先在官网预订好场次。步道全程大约需要一小时，记得多带一件保暖外套。

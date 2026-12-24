@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: al-ain-al-ain-museum
-srcHash: 'b4d872586c51'
+srcHash: 'bee3e6fe9ff1'
 title: 'Museo de Al Ain: guía de viaje (4.5★)'
 description: 'Dentro del recinto del oasis de Al Ain y junto al fuerte de Al Jahili, el Museo de Al Ain recorre sin prisas, en unas pocas salas, desde las herramientas de la Edad de Piedra hasta la época de los Estados de la Tregua, anterior al petróleo. 4.5★ (1,167 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: 'Dentro del recinto del oasis de Al Ain, justo al lado del fuerte de Al Jahili, se encuentra el Museo de Al Ain, que en unas pocas salas recorridas sin prisas lleva al visitante desde las herramientas de la Edad de Piedra hasta la época de los Estados de la Tregua, anterior al petróleo. Abre todos los días de 9am a 7pm y la entrada tiene un precio módico. Basta con una hora, salvo que quiera detenerse en el archivo fotográfico. Lo ideal es ir una mañana entre semana: al ser uno de los museos más tranquilos de Al Ain, es frecuente tener las salas prácticamente para uno mismo.'

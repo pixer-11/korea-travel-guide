@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: jurong-chinese-garden
-srcHash: 'a3b45afd8636'
+srcHash: 'f37555c3925f'
 title: 'Chinese Garden: guía de viaje por Jurong (4,4★)'
 description: 'Chinese Garden es un extenso parque ajardinado junto a Boon Lay Way, en el oeste de Singapur, construido alrededor del lago Jurong y con acceso directo desde la estación de MRT Chinese Garden (línea East-West). 4,4★ (3.630 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: Chinese Garden es un extenso parque ajardinado junto a Boon Lay Way, en el oeste de Singapur, construido alrededor del lago Jurong y con acceso directo desde la estación de MRT Chinese Garden (línea East-West). Conviene ir temprano en un día entre semana, de 7:00 a 8:00, para recorrer los puentes y las pagodas sin aglomeraciones. Calcule entre 1,5 y 2 horas para completar el recorrido.

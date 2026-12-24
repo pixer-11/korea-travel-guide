@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: taupo-craters-of-the-moon
-srcHash: '06e1b19ad421'
+srcHash: 'd2b39dc69e11'
 title: 'Craters of the Moon: guía de viaje de Taupō (4.3★)'
 description: En Wairakei, a pocos minutos en coche al norte de Taupō y junto a la State Highway 1, se encuentra Craters of the Moon, un paseo geotérmico cuyas pasarelas rodean fumarolas y cráteres burbujeantes. Con una valoración de 4.3★ (3,733 reseñas), le contamos qué opinan los visitantes, cuál es el horario y qué conviene saber.
 quickAnswer: A pocos minutos en coche al norte de Taupō, junto a la State Highway 1, Craters of the Moon ofrece en Wairakei un paseo geotérmico por pasarelas que rodean fumarolas y cráteres burbujeantes. Para completar el circuito conviene reservar entre 45 minutos y una hora. Actualmente abre de 9:30am–4pm, aunque el horario puede variar según la temporada, así que consulte la web oficial antes de ir.

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: york-shambles-market
-srcHash: 'c568a063bddd'
+srcHash: '4c3203e783e2'
 title: 'Shambles Market: guía de viaje de York (4.6★)'
 description: En pleno centro de York, detrás del callejón medieval de The Shambles, Silver Street acoge el mercado al aire libre Shambles Market. Con una valoración de 4.6★ (15,083 reseñas), aquí encontrará la opinión de los visitantes, los horarios y algunos consejos.
 quickAnswer: Shambles Market es un mercado al aire libre situado en Silver Street, en el centro de York, justo detrás del callejón medieval conocido como The Shambles. Abre todos los días de la semana de 9am a 5pm. En sus puestos se venden productos frescos, artesanía, ropa y comida callejera. Calcule entre 30 y 60 minutos para recorrerlo y, si prefiere pasear con holgura entre los puestos, procure llegar hacia las 9am.

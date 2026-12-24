@@ -1,10 +1,6 @@
 ---
 title: 'Bayon Temple: Siem Reap Travel Guide (4.8★)'
-description: >-
-  Bayon Temple sits at the exact center of Angkor Thom in Siem Reap, open daily
-  7:30am–5:30pm, and it's one of the most visited monuments in the Angkor
-  complex — so plan around the 9am–4pm weekend crush. 4.8★ (15,110 reviews) —
-  what visitors say, hours, and tips.
+description: Bayon Temple sits at the exact center of Angkor Thom in Siem Reap, open daily 7:30am–5:30pm, and it's one of the most visited monuments in the Angkor complex, so plan around the 9am–4pm weekend crush. 4.8★ (15,110 reviews). What visitors say, hours, and tips.
 country: Cambodia
 region: Siem Reap
 category: hidden-gem
@@ -59,37 +55,18 @@ place:
 tags:
   - siem reap
   - hidden gem
-quickAnswer: >-
-  Bayon Temple sits at the exact center of Angkor Thom in Siem Reap, open daily
-  7:30am–5:30pm, and it's one of the most visited monuments in the Angkor
-  complex — so plan around the 9am–4pm weekend crush. Give it 60–90 minutes to
-  work the upper terraces where the 200+ stone faces catch the light. Early
-  morning or the hour before closing are your best windows for fewer crowds and
-  softer light.
+quickAnswer: Bayon Temple sits at the exact center of Angkor Thom in Siem Reap, open daily 7:30am–5:30pm, and it's one of the most visited monuments in the Angkor complex, so plan around the 9am–4pm weekend crush. Give it 60–90 minutes to work the upper terraces where the 200+ stone faces catch the light. Early morning or the hour before closing are your best windows for fewer crowds and softer light.
 faq:
   - q: What are Bayon Temple's opening hours?
-    a: >-
-      Bayon is open daily from 7:30am to 5:30pm, with no variation across the
-      week.
+    a: Bayon is open daily from 7:30am to 5:30pm, with no variation across the week.
   - q: When is the quietest time to visit Bayon?
-    a: >-
-      Right at the 7:30am opening or in the last hour or two before the 5:30pm
-      close. Weekends between 9am and 4pm are the busiest stretch, so avoid that
-      window if you can.
+    a: Right at the 7:30am opening or in the last hour or two before the 5:30pm close. Weekends between 9am and 4pm are the busiest stretch, so avoid that window if you can.
   - q: Do I need a separate ticket for Bayon?
-    a: >-
-      No — Bayon is included in the general Angkor Pass (day, three-day, or week
-      options), bought at the official ticket center outside the Angkor park,
-      not at the temple itself.
+    a: No, Bayon is included in the general Angkor Pass (day, three-day, or week options), bought at the official ticket center outside the Angkor park, not at the temple itself.
   - q: How long should I spend at Bayon?
-    a: >-
-      Plan on 60 to 90 minutes to properly climb the upper terrace and see the
-      face towers from multiple angles, plus the outer bas-relief galleries.
+    a: Plan on 60 to 90 minutes to properly climb the upper terrace and see the face towers from multiple angles, plus the outer bas-relief galleries.
   - q: What else is nearby?
-    a: >-
-      Bayon sits inside Angkor Thom, within walking distance of the Terrace of
-      the Elephants, the Terrace of the Leper King, and Baphuon temple, all
-      sharing the same walled city.
+    a: Bayon sits inside Angkor Thom, within walking distance of the Terrace of the Elephants, the Terrace of the Leper King, and Baphuon temple, all sharing the same walled city.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-25'

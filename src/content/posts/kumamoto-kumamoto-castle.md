@@ -1,10 +1,6 @@
 ---
 title: 'Kumamoto Castle: Travel Guide (4.5★)'
-description: >-
-  Kumamoto Castle, in the Chuo Ward of Kumamoto city, is a reconstructed 1607
-  hilltop fortress with a history museum inside its main keep — one of Japan's
-  three great castles. 4.5★ (26,107 reviews) — what visitors say, hours, and
-  tips.
+description: Kumamoto Castle, in the Chuo Ward of Kumamoto city, is a reconstructed 1607 hilltop fortress with a history museum inside its main keep — one of Japan's three great castles. 4.5★ (26,107 reviews). What visitors say, hours, and tips.
 country: Japan
 region: Kumamoto
 category: hidden-gem

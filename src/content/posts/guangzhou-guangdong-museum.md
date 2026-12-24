@@ -1,9 +1,6 @@
 ---
 title: 'Guangdong Museum: Guangzhou Travel Guide (4.3★)'
-description: >-
-  Guangdong Museum sits in the Zhujiang New Town CBD, right beside the Guangzhou
-  Opera House and Guangzhou Library. 4.3★ (343 reviews) — what visitors say,
-  hours, and tips.
+description: Guangdong Museum sits in the Zhujiang New Town CBD, right beside the Guangzhou Opera House and Guangzhou Library. 4.3★ (343 reviews). What visitors say, hours, and tips.
 country: China
 region: Guangzhou
 category: attraction
@@ -48,12 +45,7 @@ place:
 tags:
   - guangzhou
   - museum
-quickAnswer: >-
-  Guangdong Museum sits in the Zhujiang New Town CBD, right beside the Guangzhou
-  Opera House and Guangzhou Library. It's open Tuesday to Sunday, 9am–5pm
-  (closed Mondays), and free — you just need to reserve a ticket online or at
-  the counter. Give it two to three hours to properly see the ceramics, Chaozhou
-  woodcarving and natural history floors.
+quickAnswer: Guangdong Museum sits in the Zhujiang New Town CBD, right beside the Guangzhou Opera House and Guangzhou Library. It's open Tuesday to Sunday, 9am–5pm (closed Mondays), and free. You just need to reserve a ticket online or at the counter. Give it two to three hours to properly see the ceramics, Chaozhou woodcarving and natural history floors.
 faq:
   - q: Is Guangdong Museum free to enter?
     a: >-

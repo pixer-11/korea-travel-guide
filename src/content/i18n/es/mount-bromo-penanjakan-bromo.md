@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: mount-bromo-penanjakan-bromo
-srcHash: 'eef108a245ce'
+srcHash: 'abd970e45dd9'
 title: 'Penanjakan Bromo: guía de viaje del monte Bromo (4.8★)'
 description: 'En la vertiente de Pasuruan del monte Bromo, en Java Oriental, Penanjakan Bromo es el principal mirador para ver amanecer sobre la caldera de Tengger. Conviene llegar antes del alba en la estación seca, más o menos de mayo a octubre. Valoración de 4.8★ (8,546 reseñas): opiniones de los visitantes, horario y consejos.'
 quickAnswer: En la vertiente de Pasuruan del monte Bromo, en Java Oriental, se encuentra Penanjakan Bromo, el principal mirador para contemplar el amanecer sobre la caldera de Tengger. El mejor momento para subir es antes del alba durante la estación seca, que va aproximadamente de mayo a octubre. Casi todo el mundo llega de madrugada en un todoterreno desde Cemoro Lawang o Tosari. Lleve ropa de abrigo de verdad y no espere estar solo, porque es uno de los miradores más concurridos de Indonesia.

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: phong-nha-phong-nha-ke-bang-national-park
-srcHash: 'c6688547396b'
+srcHash: 'f8c57c932cae'
 title: 'Parque Nacional de Phong Nha - Ke Bang: guía de viaje (4.6★)'
 description: 'En la provincia de Quang Binh, el Parque Nacional de Phong Nha - Ke Bang es la capital de las cuevas de Vietnam, con Son Doong, la Cueva del Paraíso y el río subterráneo de la Cueva de Phong Nha. Tiene una valoración de 4.6★ (1,618 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En la provincia de Quang Binh, el Parque Nacional de Phong Nha - Ke Bang es la capital de las cuevas de Vietnam. Aquí se encuentran Son Doong, la Cueva del Paraíso y el río subterráneo de la Cueva de Phong Nha. Lo ideal es alojarse en el pueblo de Phong Nha y reservar las excursiones a las cuevas con unos días de antelación. Si llega entre las 8am–9am en días laborables (o entre las 7am–8am el fin de semana), tendrá casi para usted solo el embarcadero y los senderos de la selva. Conviene dedicarle un mínimo de dos o tres días, ya que solo la expedición a Son Doong dura varios.

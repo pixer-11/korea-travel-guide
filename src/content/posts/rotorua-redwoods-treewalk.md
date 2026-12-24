@@ -1,6 +1,6 @@
 ---
 title: "Redwoods Treewalk: Rotorua Travel Guide (4.6★)"
-description: "Redwoods Treewalk in Whakarewarewa, Rotorua, is a raised walkway of 28 suspension bridges strung between California redwoods more than 120 years old, a few minutes' drive from the city centre. 4.6★ (14,666 reviews) — what visitors say, hours, and tips."
+description: Redwoods Treewalk in Whakarewarewa, Rotorua, is a raised walkway of 28 suspension bridges strung between California redwoods more than 120 years old, a few minutes' drive from the city centre. 4.6★ (14,666 reviews). What visitors say, hours, and tips.
 country: "New Zealand"
 region: "Rotorua"
 category: "attraction"

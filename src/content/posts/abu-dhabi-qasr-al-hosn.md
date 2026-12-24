@@ -54,30 +54,15 @@ quickAnswer: >-
   its 4.6-star reputation now draws.
 faq:
   - q: How do I get to Qasr Al Hosn without a car?
-    a: >-
-      Take a taxi or rideshare to Al Hisn on Rashid Bin Saeed Al Maktoum Street
-      (2nd Street); Abu Dhabi has no metro, so this is the standard way for
-      visitors staying along the Corniche or Zayed the First Street.
+    a: Take a taxi or rideshare to Al Hisn on Rashid Bin Saeed Al Maktoum Street (2nd Street); Abu Dhabi has no metro, so this is the standard way for visitors staying along the Corniche or Zayed the First Street.
   - q: How long should I plan for the visit?
-    a: >-
-      Allow 1.5 to 2 hours to cover both the Inner Fort and the Palace museum
-      galleries; add extra time if a festival or temporary exhibition is on.
+    a: Allow 1.5 to 2 hours to cover both the Inner Fort and the Palace museum galleries; add extra time if a festival or temporary exhibition is on.
   - q: What's the best time of day or year to visit?
-    a: >-
-      Weekday mornings shortly after opening are calmest given how popular the
-      site is. November to March offers the most comfortable outdoor
-      temperatures for the courtyards; in summer, focus your time on the
-      air-conditioned galleries.
+    a: Weekday mornings shortly after opening are calmest given how popular the site is. November to March offers the most comfortable outdoor temperatures for the courtyards; in summer, focus your time on the air-conditioned galleries.
   - q: Is Qasr Al Hosn worth it if I've already seen Sheikh Zayed Grand Mosque?
-    a: >-
-      Yes — it offers a completely different angle on Abu Dhabi, focusing on
-      pre-oil social and political history rather than architecture, and it's
-      the actual founding site of the city.
+    a: Yes, it offers a completely different angle on Abu Dhabi, focusing on pre-oil social and political history rather than architecture, and it's the actual founding site of the city.
   - q: What else is nearby?
-    a: >-
-      The Cultural Foundation is on the same grounds, and the Corniche, House of
-      Artisans, and World Trade Center Souk are all a short drive or walk away,
-      making it easy to combine into a half-day downtown itinerary.
+    a: The Cultural Foundation is on the same grounds, and the Corniche, House of Artisans, and World Trade Center Souk are all a short drive or walk away, making it easy to combine into a half-day downtown itinerary.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-21'

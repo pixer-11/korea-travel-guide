@@ -1,6 +1,6 @@
 ---
 title: "Salamanca Arts Centre: Hobart Travel Guide (4.6★)"
-description: "Salamanca Arts Centre is a set of 19th-century sandstone warehouses at 77 Salamanca Place in Battery Point, Hobart, now filled with galleries, artist studios, theatres and small shops. 4.6★ (297 reviews) — what visitors say, hours, and tips."
+description: Salamanca Arts Centre is a set of 19th-century sandstone warehouses at 77 Salamanca Place in Battery Point, Hobart, now filled with galleries, artist studios, theatres and small shops. 4.6★ (297 reviews). What visitors say, hours, and tips.
 country: "Australia"
 region: "Hobart"
 category: "attraction"

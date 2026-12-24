@@ -19,7 +19,7 @@ gallery: []
 tags:
   - tokushima
   - event
-quickAnswer: Tokushima Awa Odori was set for August 11–15, 2026, taking over the streets of central Tokushima City each evening during Japan's Obon holiday. The main performance venues — Yasaki-machi, Aiba-hama, and other stages along the downtown streets — host the dancing after dusk, when the drum-and-shamisen troupes hit their stride. The 11th and 12th are usually calmer than the later nights. The official Awa Odori tourism site is where stage locations, ticket details, and the schedule are announced.
+quickAnswer: Tokushima Awa Odori was set for August 11–15, 2026, taking over the streets of central Tokushima City each evening during Japan's Obon holiday. The main performance venues (Yasaki-machi, Aiba-hama, and other stages along the downtown streets) host the dancing after dusk, when the drum-and-shamisen troupes hit their stride. The 11th and 12th are usually calmer than the later nights. The official Awa Odori tourism site is where stage locations, ticket details, and the schedule are announced.
 faq:
   - q: What are the exact dates for 2026?
     a: The dates announced were August 11–15, 2026, the five nights of the Obon period.
@@ -30,7 +30,7 @@ faq:
   - q: Which night has the smallest crowds?
     a: Opening night, August 11, and the following evening tend to be less packed than the later nights, which build toward a bigger finale by August 15.
   - q: Can tourists join the dancing?
-    a: Yes — on select nights certain troupes welcome spectators into a beginner-friendly ren, and on-the-ground announcements and festival staff point out where to join in.
+    a: Yes, on select nights certain troupes welcome spectators into a beginner-friendly ren, and on-the-ground announcements and festival staff point out where to join in.
 aiGenerated: true
 draft: false
 eventRecurring: true

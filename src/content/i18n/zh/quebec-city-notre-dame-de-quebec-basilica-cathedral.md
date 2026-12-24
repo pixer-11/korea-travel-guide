@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: quebec-city-notre-dame-de-quebec-basilica-cathedral
-srcHash: 'e07591b8db74'
+srcHash: '57dcc49e0f95'
 title: 魁北克圣母大教堂：魁北克城旅行指南
 description: 魁北克圣母大教堂位于魁北克古城上城的16 Rue De Buade，步行两分钟即到芳堤娜城堡。评分4.7★（4,663条评价），游客评价、开放时间和参观贴士都在这里。
 quickAnswer: 魁北克圣母大教堂坐落在魁北克古城上城，地址是16 Rue De Buade，从芳堤娜城堡（Château Frontenac）步行过来只要两分钟。金碧辉煌的中殿，加上安葬着新法兰西历代主教和总督的地下墓室，建议安排30–60分钟参观。目前工作日和周六上午7:30开门，周日上午8:00开门。开放时间随季节调整，出发前请先查看官网。

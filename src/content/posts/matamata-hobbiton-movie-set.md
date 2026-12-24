@@ -1,6 +1,6 @@
 ---
 title: "Hobbiton Movie Set: Matamata Travel Guide (4.7★)"
-description: "Hobbiton Movie Set sits on a working sheep farm on Buckland Road, about 15 minutes' drive outside Matamata in New Zealand's Waikato. 4.7★ (284 reviews) — what visitors say, hours, and tips."
+description: Hobbiton Movie Set sits on a working sheep farm on Buckland Road, about 15 minutes' drive outside Matamata in New Zealand's Waikato. 4.7★ (284 reviews). What visitors say, hours, and tips.
 country: "New Zealand"
 region: "Matamata"
 category: "attraction"

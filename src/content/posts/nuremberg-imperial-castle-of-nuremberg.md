@@ -1,9 +1,6 @@
 ---
 title: 'Imperial Castle of Nuremberg: Travel Guide (4.6★)'
-description: >-
-  The Imperial Castle of Nuremberg (Kaiserburg) stands on the sandstone ridge at
-  the northern edge of Nuremberg's Altstadt, at Burg 17. 4.6★ (44,175 reviews) —
-  what visitors say, hours, and tips.
+description: The Imperial Castle of Nuremberg (Kaiserburg) stands on the sandstone ridge at the northern edge of Nuremberg's Altstadt, at Burg 17. 4.6★ (44,175 reviews). What visitors say, hours, and tips.
 country: Germany
 region: Nuremberg
 category: attraction

@@ -1,10 +1,6 @@
 ---
 title: 'Souk Madinat: Jumeirah Travel Guide (4.5★)'
-description: >-
-  Souk Madinat Jumeirah is a covered, Arabian-style bazaar in Al Sufouh,
-  Jumeirah, open 10am to 11pm every day, with shops and restaurants under
-  timber-roofed arcades beside canals that look out to the Burj Al Arab. 4.5★
-  (25,889 reviews) — what visitors say, hours, and tips.
+description: Souk Madinat Jumeirah is a covered, Arabian-style bazaar in Al Sufouh, Jumeirah, open 10am to 11pm every day, with shops and restaurants under timber-roofed arcades beside canals that look out to the Burj Al Arab. 4.5★ (25,889 reviews). What visitors say, hours, and tips.
 country: United Arab Emirates
 region: Jumeirah
 category: hidden-gem

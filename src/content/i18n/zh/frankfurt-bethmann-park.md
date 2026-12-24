@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: frankfurt-bethmann-park
-srcHash: 'e74c28ebfcb6'
+srcHash: 'd78e2bdf1db3'
 title: 法兰克福贝特曼公园旅行指南（4.6★）
 description: 贝特曼公园位于法兰克福 Friedberger Landstraße 8，地处内城与北区、博恩海姆的交界处，评分4.6★（5,228条评价）。本文汇总游客评价、开放时间和游览建议。
 quickAnswer: 贝特曼公园（Bethmannpark）位于法兰克福 Friedberger Landstraße 8，地处内城（Innenstadt）与北区（Nordend）、博恩海姆（Bornheim）的交界处。公园面积3公顷，四周围有栏杆。园中最值得一看的是中国园林，水边建有亭子，池上架着几座小桥。工作日早上7点至8点游人最少；周末中午12点至晚上8点人最多，最好避开。

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: taiping-clock-tower
-srcHash: 'e620a4e031b6'
+srcHash: 'a7a13882113a'
 title: 'Torre del Reloj de Taiping: guía de viaje (4.3★)'
 description: 'Levantada en 1890 en el casco antiguo de Taiping (Perak), la Torre del Reloj es un hito colonial que fue comisaría de policía y hoy alberga un centro de información turística. 4.3★ (200 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: Levantada en 1890 en el casco antiguo de Taiping (Perak), la Torre del Reloj es un hito colonial que en su día fue comisaría de policía y que hoy alberga un centro de información turística. Con 20–30 minutos basta para contemplar el exterior y pasar por el mostrador de información; después puede seguir a pie por las antiguas calles de casas-tienda o acercarse a los Jardines del Lago. El exterior puede verse a cualquier hora, pero conviene consultar el horario propio del centro de información antes de organizar la visita en torno a él.

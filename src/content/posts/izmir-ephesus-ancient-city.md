@@ -1,9 +1,6 @@
 ---
 title: 'Ephesus Ancient City: Selcuk Travel Guide (4.8★)'
-description: >-
-  Ephesus is the best-preserved Roman city in the eastern Mediterranean,
-  anchored by the Library of Celsus and the Great Theatre. 4.8★ (42,149 reviews)
-  — what visitors say, hours, and tips.
+description: Ephesus is the best-preserved Roman city in the eastern Mediterranean, anchored by the Library of Celsus and the Great Theatre. 4.8★ (42,149 reviews). What visitors say, hours, and tips.
 country: Turkey
 region: Selcuk
 category: attraction

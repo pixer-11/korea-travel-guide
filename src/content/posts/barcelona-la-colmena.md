@@ -1,9 +1,6 @@
 ---
 title: 'La Colmena: Barcelona Travel Guide (4.5★)'
-description: >-
-  La Colmena is a historic pastry counter on Plaça de l'Àngel, right at the edge
-  of the Gothic Quarter, open daily 9am–9pm. 4.5★ (1,848 reviews) — what
-  visitors say, hours, and tips.
+description: La Colmena is a historic pastry counter on Plaça de l'Àngel, right at the edge of the Gothic Quarter, open daily 9am–9pm. 4.5★ (1,848 reviews). What visitors say, hours, and tips.
 country: Spain
 region: Barcelona
 category: trendy
@@ -57,36 +54,18 @@ place:
 tags:
   - barcelona
   - bakery
-quickAnswer: >-
-  La Colmena is a historic pastry counter on Plaça de l'Àngel, right at the edge
-  of the Gothic Quarter, open daily 9am–9pm. Go for the turrón, glazed fruit,
-  and old-fashioned cookies rather than a sit-down coffee — there are no tables,
-  just a marble counter and a queue. Weekends are quietest between 9am and noon;
-  avoid rolling up between 4pm and 8pm on Saturday or Sunday, when the counter
-  backs up.
+quickAnswer: La Colmena is a historic pastry counter on Plaça de l'Àngel, right at the edge of the Gothic Quarter, open daily 9am–9pm. Go for the turrón, glazed fruit, and old-fashioned cookies rather than a sit-down coffee. There are no tables, just a marble counter and a queue. Weekends are quietest between 9am and noon; avoid rolling up between 4pm and 8pm on Saturday or Sunday, when the counter backs up.
 faq:
   - q: What is La Colmena known for?
-    a: >-
-      It's a historic Barcelona pastry and confectionery counter famous for
-      turrón, candied fruit, marzipan, and old-fashioned Spanish cookies like
-      polvorones — not for coffee or seating.
+    a: It's a historic Barcelona pastry and confectionery counter famous for turrón, candied fruit, marzipan, and old-fashioned Spanish cookies like polvorones, not for coffee or seating.
   - q: How do I get to La Colmena?
-    a: >-
-      Take the metro to Jaume I (L4) and walk about two to three minutes toward
-      Plaça de l'Àngel; it's also an easy walk from the Barcelona Cathedral or
-      Via Laietana.
+    a: Take the metro to Jaume I (L4) and walk about two to three minutes toward Plaça de l'Àngel; it's also an easy walk from the Barcelona Cathedral or Via Laietana.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekend mornings between 9am and noon are the calmest. Avoid weekend
-      afternoons from 4pm to 8pm, when the counter gets busiest.
+    a: Weekend mornings between 9am and noon are the calmest. Avoid weekend afternoons from 4pm to 8pm, when the counter gets busiest.
   - q: Is there seating at La Colmena?
-    a: >-
-      No, it's a counter-serve shop — you buy sweets by weight or in boxes and
-      take them with you rather than sitting down to eat.
+    a: No, it's a counter-serve shop — you buy sweets by weight or in boxes and take them with you rather than sitting down to eat.
   - q: How long should I plan to spend there?
-    a: >-
-      Most visits are quick — around five to ten minutes to browse the cases,
-      decide, and pay, since it's designed for buying rather than lingering.
+    a: Most visits are quick — around five to ten minutes to browse the cases, decide, and pay, since it's designed for buying rather than lingering.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-27'

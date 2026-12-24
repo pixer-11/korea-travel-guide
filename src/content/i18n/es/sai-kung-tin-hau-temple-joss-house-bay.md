@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: sai-kung-tin-hau-temple-joss-house-bay
-srcHash: '9506f51eb888'
+srcHash: '11a2bd82c0f6'
 title: 'Templo de Tin Hau de Joss House Bay: guía de viaje de Sai Kung (4.3★)'
 description: En lo alto de Clear Water Bay, en el distrito de Sai Kung, el Templo de Tin Hau de Joss House Bay abre todos los días de 8am a 5pm. Con 4.3★ (179 reseñas), reunimos aquí opiniones de visitantes, horarios y consejos.
 quickAnswer: El Templo de Tin Hau de Joss House Bay se alza sobre Clear Water Bay, en el distrito de Sai Kung, y abre a diario de 8am a 5pm. Es una parada tranquila y poco conocida, incluso el mismo día de la festividad de la diosa. La visita más sosegada se da entre semana, de 8am a 9am. Los fines de semana se llena enseguida entre las 9am y las 4pm, así que conviene madrugar.

@@ -1,9 +1,6 @@
 ---
 title: 'Fort Santa Isabel: Palawan Travel Guide (4.4★)'
-description: >-
-  Fort Santa Isabel sits on a small headland at the edge of Taytay town, on
-  Palawan's northern coast, open daily 8:00 AM–4:30 PM. 4.4★ (456 reviews) —
-  what visitors say, hours, and tips.
+description: Fort Santa Isabel sits on a small headland at the edge of Taytay town, on Palawan's northern coast, open daily 8:00 AM–4:30 PM. 4.4★ (456 reviews). What visitors say, hours, and tips.
 country: Philippines
 region: Palawan
 category: attraction
@@ -56,27 +53,15 @@ quickAnswer: >-
   largely to yourself.
 faq:
   - q: How much does it cost to enter Fort Santa Isabel?
-    a: >-
-      There's typically a small donation-based entrance fee collected at the
-      gate rather than a fixed ticket price. Bring cash in small peso bills.
+    a: There's typically a small donation-based entrance fee collected at the gate rather than a fixed ticket price. Bring cash in small peso bills.
   - q: How long should I spend at the fort?
-    a: >-
-      Most visitors spend 30-45 minutes exploring the walls, chapel, and cannons
-      and taking in the bay view. It's compact, not a half-day attraction.
+    a: Most visitors spend 30-45 minutes exploring the walls, chapel, and cannons and taking in the bay view. It's compact, not a half-day attraction.
   - q: What's the best time of day to visit?
-    a: >-
-      Go in the morning shortly after the 8:00 AM opening for cooler
-      temperatures and softer light, or in the late afternoon before the 4:30 PM
-      close for sunset views over Taytay Bay.
+    a: Go in the morning shortly after the 8:00 AM opening for cooler temperatures and softer light, or in the late afternoon before the 4:30 PM close for sunset views over Taytay Bay.
   - q: How do I get to Fort Santa Isabel from El Nido or Puerto Princesa?
-    a: >-
-      Take a van or bus along the Puerto Princesa–El Nido highway to Taytay town
-      — about an hour from El Nido or 2.5-3 hours from Puerto Princesa — then a
-      short tricycle ride or 15-minute walk to the fort.
+    a: Take a van or bus along the Puerto Princesa–El Nido highway to Taytay town (about an hour from El Nido or 2.5-3 hours from Puerto Princesa), then a short tricycle ride or 15-minute walk to the fort.
   - q: Is Fort Santa Isabel crowded?
-    a: >-
-      No, it remains an under-the-radar stop that most travelers skip on the way
-      to El Nido, so you'll usually have the grounds largely to yourself.
+    a: No, it remains an under-the-radar stop that most travelers skip on the way to El Nido, so you'll usually have the grounds largely to yourself.
 aiGenerated: true
 draft: false
 updatedDate: '2026-10-17'

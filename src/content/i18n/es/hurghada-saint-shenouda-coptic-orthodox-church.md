@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hurghada-saint-shenouda-coptic-orthodox-church
-srcHash: '223a87ad2a99'
+srcHash: '967605d24f85'
 title: 'Iglesia copta ortodoxa de San Shenouda: guía de viaje de Hurghada'
 description: 'En la calle El-Lewaa Salman Mazhar de Hurghada, a pocos minutos en taxi de la franja de hoteles, se alza la iglesia copta ortodoxa de San Shenouda, un templo en pleno uso que las visitas por la ciudad suelen combinar con la mezquita de Al Mina. 4.6★ (1,868 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En la calle El-Lewaa Salman Mazhar de Hurghada, a pocos minutos en taxi de la franja de hoteles, se encuentra la iglesia copta ortodoxa de San Shenouda, un templo en pleno uso que las visitas por la ciudad suelen combinar con la mezquita de Al Mina. Por ahora abre casi todos los días de 7am a medianoche, salvo los jueves, cuando cierra a mediodía. Calcule entre 30 y 45 minutos, vista con recato y, si prefiere recorrerla con tranquilidad, acuda fuera del horario de los oficios.

@@ -1,7 +1,7 @@
 ---
 lang: ja
 slug: guanajuato-basilica-colegiata-de-nuestra-senora-de-guanajuato
-srcHash: 'bd0a68c2e02a'
+srcHash: 'cbb0202617df'
 title: グアナフアト聖母大聖堂 旅行ガイド
 description: グアナフアト市セントロ地区のパス広場に建つグアナフアト聖母大聖堂は、C. Ponciano Aguilar 7にあり、ウニオン庭園から歩いてすぐです。評価4.8★（口コミ2,155件）。訪れた人の声や開館時間、見学のコツをまとめました。
 quickAnswer: グアナフアト聖母大聖堂（Basílica Colegiata de Nuestra Señora de Guanajuato）は、グアナフアト市セントロ地区（Zona Centro）のパス広場（Plaza de la Paz）に面して建っています。住所はC. Ponciano Aguilar 7で、ウニオン庭園（Jardín de la Unión）から歩いて気軽に行けます。現在の開館時間は月〜金曜が午前9:30〜午後4:00、土曜が午前9:30〜午後12:30で、Googleでは日曜は休みとなっています。見学時間は20〜40分ほどが目安です。いちばんの見どころは主祭壇に祀られた木造の聖母像で、8世紀に作られたものと伝えられています。

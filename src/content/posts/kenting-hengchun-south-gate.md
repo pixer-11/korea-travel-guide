@@ -1,9 +1,6 @@
 ---
 title: 'Hengchun South Gate: Kenting Travel Guide (4.3★)'
-description: >-
-  Hengchun South Gate (恆春南門) is one of four surviving Qing-dynasty city gates in
-  Hengchun, sitting inside a busy traffic roundabout on the road into Kenting.
-  4.3★ (2,590 reviews) — what visitors say, hours, and tips.
+description: Hengchun South Gate (恆春南門) is one of four surviving Qing-dynasty city gates in Hengchun, sitting inside a busy traffic roundabout on the road into Kenting. 4.3★ (2,590 reviews). What visitors say, hours, and tips.
 country: Taiwan
 region: Kenting
 category: attraction
@@ -48,12 +45,7 @@ place:
 tags:
   - kenting
   - historic site
-quickAnswer: >-
-  Hengchun South Gate (恆春南門) is one of four surviving Qing-dynasty city gates in
-  Hengchun, sitting inside a busy traffic roundabout on the road into Kenting.
-  It's free, open 24 hours, and worth a 15-20 minute stop — best at dusk when
-  it's floodlit against the sky. Most visitors combine it with a walk through
-  Hengchun's Old Town walls a short drive away.
+quickAnswer: Hengchun South Gate (恆春南門) is one of four surviving Qing-dynasty city gates in Hengchun, sitting inside a busy traffic roundabout on the road into Kenting. It's free, open 24 hours, and worth a 15-20 minute stop, best at dusk when it's floodlit against the sky. Most visitors combine it with a walk through Hengchun's Old Town walls a short drive away.
 faq:
   - q: Is there an entrance fee for Hengchun South Gate?
     a: >-

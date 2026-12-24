@@ -1,6 +1,6 @@
 ---
 title: "Cartel: Ushuaia Travel Guide (4.8★)"
-description: "Cartel Ushuaia is the open-air sign spelling out the town's name, listed on Luis Pedro Fique in Ushuaia, Tierra del Fuego, and it's the standard \"end of the world\" photo stop. 4.8★ (3,709 reviews) — what visitors say, hours, and tips."
+description: Cartel Ushuaia is the open-air sign spelling out the town's name, listed on Luis Pedro Fique in Ushuaia, Tierra del Fuego, and it's the standard "end of the world" photo stop. 4.8★ (3,709 reviews). What visitors say, hours, and tips.
 country: "Argentina"
 region: "Ushuaia"
 category: "attraction"

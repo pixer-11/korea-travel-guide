@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: heidelberg-kulturbrauerei-heidelberg
-srcHash: '7177795d4caf'
+srcHash: '58b399ad3e58'
 title: 'Kulturbrauerei: dónde comer en Heidelberg (4.2★)'
 description: 'En la Leyergasse, en pleno casco antiguo (Altstadt) de Heidelberg y a pocos minutos a pie del Puente Viejo (Alte Brücke), la Kulturbrauerei Heidelberg reúne hotel, cervecería propia, restaurante y taberna con jardín cervecero. 4.2★ (3,054 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En la Leyergasse, en el casco antiguo (Altstadt) de Heidelberg y a pocos minutos a pie del Puente Viejo (Alte Brücke), la Kulturbrauerei Heidelberg combina hotel, cervecería propia, restaurante y taberna con jardín cervecero. Abre todos los días a mediodía y cierra a las 11pm, salvo los domingos, cuando el cierre se adelanta a las 9pm. Los fines de semana se llena de 1pm a 11pm; la previsión no marca ninguna franja tranquila, así que conviene llegar a la apertura de mediodía, antes de que empiece la afluencia.

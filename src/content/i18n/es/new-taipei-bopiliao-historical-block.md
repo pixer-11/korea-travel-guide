@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: new-taipei-bopiliao-historical-block
-srcHash: 'ddef57a039f4'
+srcHash: '92342b2fd92d'
 title: 'Barrio histórico de Bopiliao: guía de viaje de Taipéi (4.2★)'
 description: En el distrito de Wanhua, a pocos pasos de Ximending y del templo Longshan, el barrio histórico de Bopiliao abre de martes a domingo, 9am–6pm, y cierra los lunes. Tiene una valoración de 4.2★ con 13,774 reseñas. Aquí encontrará horarios, consejos y la opinión de los visitantes.
 quickAnswer: El barrio histórico de Bopiliao está en el distrito de Wanhua, en la ciudad de Taipéi, a pocos pasos de Ximending y del templo Longshan. Abre de martes a domingo, 9am–6pm, y cierra los lunes. La visita lleva entre 45–60 minutos, y conviene combinarla con el cercano templo Longshan. Para adelantarse a los grupos organizados y a las excursiones escolares, lo mejor es llegar a primera hora de la mañana de un día laborable, justo cuando abre.

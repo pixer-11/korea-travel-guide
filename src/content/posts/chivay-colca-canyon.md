@@ -1,6 +1,6 @@
 ---
 title: "Colca Canyon: Chivay Travel Guide (4.7★)"
-description: "Colca Canyon is best reached from Chivay, the market town at its upper end in Peru's Arequipa region. 4.7★ (7,246 reviews) — what visitors say, hours, and tips."
+description: Colca Canyon is best reached from Chivay, the market town at its upper end in Peru's Arequipa region. 4.7★ (7,246 reviews). What visitors say, hours, and tips.
 country: "Peru"
 region: "Chivay"
 category: "hidden-gem"

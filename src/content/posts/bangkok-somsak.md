@@ -43,42 +43,18 @@ place:
 tags:
   - bangkok
   - new & trending
-quickAnswer: >-
-  Somsak is a high-concept Isaan (northeastern Thai) restaurant in Ekkamai,
-  Bangkok, from the team behind Fatboy Izakaya, built around a kitschy backstory
-  of a fictional Bangkok taxi driver who made a fortune in Scotland. Go for the
-  theatrical decor and loud, celebratory take on regional Thai dishes rather
-  than quiet dining — expect a bar-club energy, especially after 9pm. Book ahead
-  if possible and confirm current hours, as details for newly opened trending
-  spots shift fast.
+quickAnswer: Somsak is a high-concept Isaan (northeastern Thai) restaurant in Ekkamai, Bangkok, from the team behind Fatboy Izakaya, built around a kitschy backstory of a fictional Bangkok taxi driver who made a fortune in Scotland. Go for the theatrical decor and loud, celebratory take on regional Thai dishes rather than quiet dining. Expect a bar-club energy, especially after 9pm. Book ahead if possible and confirm current hours, as details for newly opened trending spots shift fast.
 faq:
   - q: How do I get to Somsak in Bangkok?
-    a: >-
-      Take the BTS Sukhumvit Line to Ekkamai Station, then a short taxi,
-      motorbike taxi, or ride-share into the sois off Ekkamai Road (Sukhumvit
-      Soi 63), since the restaurant sits within the neighborhood's soi network
-      rather than on the main road itself.
+    a: Take the BTS Sukhumvit Line to Ekkamai Station, then a short taxi, motorbike taxi, or ride-share into the sois off Ekkamai Road (Sukhumvit Soi 63), since the restaurant sits within the neighborhood's soi network rather than on the main road itself.
   - q: Do I need a reservation?
-    a: >-
-      As a trending, buzzy restaurant in a popular nightlife district, booking
-      ahead is recommended, especially Thursday to Saturday nights. Confirm
-      reservation options and current availability directly before your visit.
+    a: As a trending, buzzy restaurant in a popular nightlife district, booking ahead is recommended, especially Thursday to Saturday nights. Confirm reservation options and current availability directly before your visit.
   - q: What kind of food does Somsak serve?
-    a: >-
-      It focuses on Isaan (northeastern Thai) cuisine — bold, spicy, sour dishes
-      like som tam and larb alongside grilled meats and sticky rice — presented
-      with high-energy, theatrical decor rather than a traditional rustic
-      setting.
+    a: It focuses on Isaan (northeastern Thai) cuisine — bold, spicy, sour dishes like som tam and larb alongside grilled meats and sticky rice — presented with high-energy, theatrical decor rather than a traditional rustic setting.
   - q: What's the best time to visit?
-    a: >-
-      Arriving right at opening gives the calmest experience; later evenings,
-      particularly on weekends, bring louder music and a bigger crowd as the
-      venue shifts into more of a nightlife atmosphere.
+    a: Arriving right at opening gives the calmest experience; later evenings, particularly on weekends, bring louder music and a bigger crowd as the venue shifts into more of a nightlife atmosphere.
   - q: Is Somsak good for a quiet dinner?
-    a: >-
-      Not really — it's designed as a high-energy, celebratory experience best
-      suited to groups. Confirm hours and menu details ahead of time since
-      specifics can change for a newly opened venue.
+    a: Not really. It's designed as a high-energy, celebratory experience best suited to groups. Confirm hours and menu details ahead of time since specifics can change for a newly opened venue.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-26'

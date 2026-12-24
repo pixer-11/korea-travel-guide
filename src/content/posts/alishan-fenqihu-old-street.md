@@ -1,9 +1,6 @@
 ---
 title: 'Fenqihu Old Street: Alishan Travel Guide (4.2★)'
-description: >-
-  Fenqihu Old Street is a former logging-railway town on the Alishan Forest
-  Railway, best known for its lunchbox (bento) culture and a narrow, covered
-  market lane. 4.2★ (32,562 reviews) — what visitors say, hours, and tips.
+description: Fenqihu Old Street is a former logging-railway town on the Alishan Forest Railway, best known for its lunchbox (bento) culture and a narrow, covered market lane. 4.2★ (32,562 reviews). What visitors say, hours, and tips.
 country: Taiwan
 region: Alishan
 category: hidden-gem
@@ -55,37 +52,18 @@ place:
 tags:
   - alishan
   - local market
-quickAnswer: >-
-  Fenqihu Old Street is a former logging-railway town on the Alishan Forest
-  Railway, best known for its lunchbox (bento) culture and a narrow, covered
-  market lane. With 31,898 reviews and a 4.2 rating, it draws crowds fast — go
-  right at 8am opening on a weekend, or anytime on a weekday, to avoid the
-  11am–4pm crush. Plan on 1.5–2 hours to eat and browse.
+quickAnswer: Fenqihu Old Street is a former logging-railway town on the Alishan Forest Railway, best known for its lunchbox (bento) culture and a narrow, covered market lane. With 31,898 reviews and a 4.2 rating, it draws crowds fast. Go right at 8am opening on a weekend, or anytime on a weekday, to avoid the 11am–4pm crush. Plan on 1.5–2 hours to eat and browse.
 faq:
   - q: How do I get to Fenqihu Old Street?
-    a: >-
-      Take the Alishan Forest Railway from Chiayi City (about 2.5 hours), or
-      drive via Highway 18 and County Road 169 (around 90 minutes). The old
-      street is right at the train station.
+    a: Take the Alishan Forest Railway from Chiayi City (about 2.5 hours), or drive via Highway 18 and County Road 169 (around 90 minutes). The old street is right at the train station.
   - q: What is the best time to visit to avoid crowds?
-    a: >-
-      On weekends, arrive right at 8am opening — crowds build fast and peak
-      between 11am and 4pm. Weekdays stay comparatively calm throughout the full
-      8am–6pm hours.
+    a: On weekends, arrive right at 8am opening — crowds build fast and peak between 11am and 4pm. Weekdays stay comparatively calm throughout the full 8am–6pm hours.
   - q: How long should I spend at Fenqihu?
-    a: >-
-      Plan for 1.5 to 2 hours — enough time to eat a lunchbox, browse the
-      stalls, and walk the short forest boardwalk loop above the street.
+    a: Plan for 1.5 to 2 hours — enough time to eat a lunchbox, browse the stalls, and walk the short forest boardwalk loop above the street.
   - q: What should I eat there?
-    a: >-
-      Don't miss the bianzai (train-station lunchbox) with braised pork and egg
-      over rice — it's the town's signature dish. Also try fried taro balls and
-      mountain-tea snacks.
+    a: Don't miss the bianzai (train-station lunchbox) with braised pork and egg over rice. It's the town's signature dish. Also try fried taro balls and mountain-tea snacks.
   - q: What's nearby if I want to see more of Alishan?
-    a: >-
-      Fenqihu is a stop along the Alishan Forest Railway line toward Alishan
-      National Scenic Area, home to the sunrise viewpoints and old-growth
-      cypress groves — a popular add-on for the same rail trip.
+    a: Fenqihu is a stop along the Alishan Forest Railway line toward Alishan National Scenic Area, home to the sunrise viewpoints and old-growth cypress groves — a popular add-on for the same rail trip.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-23'

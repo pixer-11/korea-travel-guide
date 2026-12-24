@@ -1,6 +1,6 @@
 ---
 title: "Red Hill Lookout: Canberra Travel Guide (4.4★)"
-description: "Red Hill Lookout sits on the summit of Red Hill in Canberra's inner south, just south of Parliament House, with a sealed road and car park almost at the top. 4.4★ (673 reviews) — what visitors say, hours, and tips."
+description: Red Hill Lookout sits on the summit of Red Hill in Canberra's inner south, just south of Parliament House, with a sealed road and car park almost at the top. 4.4★ (673 reviews). What visitors say, hours, and tips.
 country: "Australia"
 region: "Canberra"
 category: "attraction"

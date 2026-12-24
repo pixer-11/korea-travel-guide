@@ -68,13 +68,7 @@ place:
 tags:
   - hanoi
   - hidden gem
-quickAnswer: >-
-  Hidden Gem Cafe sits at 1 Hàng Mắm in Hanoi's Old Quarter, a short walk
-  southeast of Hoàn Kiếm Lake near the Long Biên Bridge approach. Go for the
-  multi-level rooftop seating, egg coffee and lotus tea, and views over a quiet
-  corner of the Old Quarter's tube-house rooftops — plan for 45–90 minutes,
-  ideally mid-morning or just before sunset. It's popular (4.8 stars, 4,300+
-  reviews), so weekend afternoons can mean a wait for the best rooftop tables.
+quickAnswer: Hidden Gem Cafe sits at 1 Hàng Mắm in Hanoi's Old Quarter, a short walk southeast of Hoàn Kiếm Lake near the Long Biên Bridge approach. Go for the multi-level rooftop seating, egg coffee and lotus tea, and views over a quiet corner of the Old Quarter's tube-house rooftops. Plan for 45–90 minutes, ideally mid-morning or just before sunset. It's popular (4.8 stars, 4,300+ reviews), so weekend afternoons can mean a wait for the best rooftop tables.
 faq:
   - q: How do I get to Hidden Gem Cafe Hanoi?
     a: >-

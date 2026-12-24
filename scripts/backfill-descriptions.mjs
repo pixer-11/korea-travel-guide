@@ -1,7 +1,7 @@
 // One-off/idempotent: regenerate meta `description` for existing posts from
 // their quickAnswer, using the SHARED rules in lib/serp.mjs — the sentence-
 // boundary clip (no dangling "…") plus the honest review-intent signal
-// ("4.9★ (1,961 reviews) — what visitors say, hours, and tips.") for venue
+// ("4.9★ (1,961 reviews). What visitors say, hours, and tips.") for venue
 // posts whose stored Google rating clears the strongRating bar. This file
 // previously carried its own stale copy of clip(); it now imports the same
 // one generate.mjs uses, so the two can never drift again.

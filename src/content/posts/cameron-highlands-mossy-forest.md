@@ -1,9 +1,6 @@
 ---
 title: 'Mossy Forest: Cameron Highlands Travel Guide (4.4★)'
-description: >-
-  The Mossy Forest sits near the summit of Gunung Brinchang, reached via a
-  boardwalk trail that starts by the telecom tower road above Brinchang. 4.4★
-  (4,300 reviews) — what visitors say, hours, and tips.
+description: The Mossy Forest sits near the summit of Gunung Brinchang, reached via a boardwalk trail that starts by the telecom tower road above Brinchang. 4.4★ (4,300 reviews). What visitors say, hours, and tips.
 country: Malaysia
 region: Cameron Highlands
 category: hidden-gem
@@ -55,28 +52,15 @@ quickAnswer: >-
   close to 9am as you can — cloud and drizzle roll in fast most afternoons.
 faq:
   - q: Do I need a guide to enter the Mossy Forest?
-    a: >-
-      Yes. Access is via a licensed forest guide, almost always arranged through
-      a 4WD tour booked from Tanah Rata or Brinchang — there's no independent
-      walk-in access to the boardwalk.
+    a: Yes. Access is via a licensed forest guide, almost always arranged through a 4WD tour booked from Tanah Rata or Brinchang. There's no independent walk-in access to the boardwalk.
   - q: What are the opening hours?
-    a: >-
-      Daily from 9:00 AM to 4:00 PM. Aim for the first tour slot of the morning,
-      since cloud and rain typically build through the afternoon.
+    a: Daily from 9:00 AM to 4:00 PM. Aim for the first tour slot of the morning, since cloud and rain typically build through the afternoon.
   - q: How long should I plan for the visit?
-    a: >-
-      The boardwalk loop itself takes about 45 minutes to an hour of walking;
-      with your guide's stops, budget 1 to 1.5 hours total at the site, plus
-      travel time up the mountain.
+    a: The boardwalk loop itself takes about 45 minutes to an hour of walking; with your guide's stops, budget 1 to 1.5 hours total at the site, plus travel time up the mountain.
   - q: How do I get up to the Mossy Forest?
-    a: >-
-      Book a half-day 4WD tour from your guesthouse or a tour desk in Tanah Rata
-      or Brinchang. The road up Gunung Brinchang is steep and rutted, so most
-      visitors don't attempt it in a standard rental car.
+    a: Book a half-day 4WD tour from your guesthouse or a tour desk in Tanah Rata or Brinchang. The road up Gunung Brinchang is steep and rutted, so most visitors don't attempt it in a standard rental car.
   - q: What should I wear or bring?
-    a: >-
-      Closed, grippy shoes, a light rain jacket, and a warm layer — it's
-      noticeably colder and damper here than in the valley towns below.
+    a: Closed, grippy shoes, a light rain jacket, and a warm layer. It's noticeably colder and damper here than in the valley towns below.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-29'

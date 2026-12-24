@@ -27,7 +27,8 @@ import { keyToken, tokens as nameTokens, performerCategoryPhotos, eventCategoryP
 import { isUsedImage, markUsedImage } from './lib/hero-url.mjs';
 import { eventKey, isEventTwin } from './lib/event-twin.mjs';
 import { eventProperName, eventAcronym } from '../src/lib/eventName.mjs';
-import { normalizeOffer, normalizePerformer } from '../src/lib/eventOffers.mjs';
+import { normalizeOffer, normalizePerformer, officialPage } from '../src/lib/eventOffers.mjs';
+import { dropDeadLinks } from './lib/official-link.mjs';
 import yaml from 'js-yaml';
 import { slugify } from './lib/slugify.mjs';
 import { clip } from './lib/serp.mjs';
@@ -377,12 +378,13 @@ function planDiscovered(item, ctx, log = console.log) {
   // partner"; the snooker and table-tennis guides never named their hall
   // (agent review of three /zh/ tournament guides, 12-01).
   const str = (v, max = 160) => (typeof v === 'string' && v.trim() && v.trim().toLowerCase() !== 'null' ? v.trim().slice(0, max) : undefined);
-  const url = (v) => (/^https?:\/\/\S+$/.test(String(v || '').trim()) ? String(v).trim() : undefined);
   const eventFacts = kind === 'event' ? {
     venue: str(item.venue, 120),
     organizer: str(item.organizer),
-    officialSite: url(item.organizerUrl),
-    officialTicketPage: url(item.ticketUrl),
+    // Only what the guide may link: a reseller named here came back in the prose
+    // as "the official sales route" (ATEEZ Tokyo, 2026-12-24).
+    officialSite: officialPage(item.organizerUrl) ?? undefined,
+    officialTicketPage: normalizeOffer({ url: item.ticketUrl })?.url,
     performer: str(item.performer),
   } : {};
   const facts = {
@@ -412,11 +414,11 @@ async function writeRefresh(slug, item, { title, body, quickAnswer, faq, country
   // Same fallback as a new guide: never last year's description on this year's guide.
   const description = qaClip && /[.!?…](['"”’)\]]*)?$/.test(qaClip) && bracketsBalanced(qaClip) && !endsInAbbreviation(qaClip)
     ? qaClip
-    : `${item.name} in ${item.city}, ${country}${item.date ? ` — ${item.date}` : ''}. What it is, when and where, and how to plan around it.`;
+    : `${item.name} in ${item.city}, ${country}${item.date ? `, ${item.date}` : ''}. What it is, when and where, and how to plan around it.`;
   // Ticket page, organiser and performer from this edition's search, by the
   // same rules a new guide uses (src/lib/eventOffers) — or removed.
   const organizer = typeof item.organizer === 'string' && item.organizer.trim()
-    ? { name: item.organizer.trim(), ...(typeof item.organizerUrl === 'string' && /^https?:\/\//.test(item.organizerUrl) && { url: item.organizerUrl.trim() }) }
+    ? { name: item.organizer.trim(), ...(officialPage(item.organizerUrl) && { url: officialPage(item.organizerUrl) }) }
     : null;
   const offer = normalizeOffer({ url: item.ticketUrl, free: item.free, currency: item.currency });
   const performer = normalizePerformer({ name: item.performer, kind: item.performerKind });
@@ -613,8 +615,8 @@ async function writeDiscovered(item, ctx) {
     description: qaDesc
       ? qaDesc
       : kind === 'event'
-      ? `${item.name} in ${item.city}, ${country}${item.date ? ` — ${item.date}` : ''}. What it is, when and where, and how to plan around it.`
-      : `${item.name} in ${item.city}, ${country} — a new/trending spot: what it is, where it is, and how to visit.`,
+      ? `${item.name} in ${item.city}, ${country}${item.date ? `, ${item.date}` : ''}. What it is, when and where, and how to plan around it.`
+      : `${item.name} in ${item.city}, ${country}: what it is, where it is, and how to visit.`,
     country, region: item.city, category: cat,
     pubDate: new Date().toISOString().slice(0, 10),
     // Structured event dates (ISO) drive upcoming/ended state, hub sorting, Event
@@ -637,7 +639,7 @@ async function writeDiscovered(item, ctx) {
     ...(cat === 'event' && typeof item.organizer === 'string' && item.organizer.trim() && {
       eventOrganizer: {
         name: item.organizer.trim(),
-        ...(typeof item.organizerUrl === 'string' && /^https?:\/\//.test(item.organizerUrl) && { url: item.organizerUrl.trim() }),
+        ...(officialPage(item.organizerUrl) && { url: officialPage(item.organizerUrl) }),
       },
     }),
     // Offer and performer, judged by the SAME rule the backfill uses
@@ -863,6 +865,9 @@ async function main() {
       kept.get(a.country).push(r.item);
     });
     for (const [name, items] of kept) lists.set(name, items);
+    // A ticket or organiser page that is not there is dropped before anything is
+    // written about it (lib/official-link).
+    for (const g of await dropDeadLinks([...kept.values()].flat())) console.log(`    🔗✂️  "${g.name}" — ${g.key} is gone: ${g.url}`);
     console.log(`EVENT_VERIFY_SUMMARY asked=${tally.asked} confirmed=${tally.confirmed} corrected=${tally.corrected} skipped=${tally.skipped} unreadable=${tally.unreadable}`);
     // Most replies unreadable is the checker broken, not a week without events:
     // fail loudly rather than publish nothing and end green.

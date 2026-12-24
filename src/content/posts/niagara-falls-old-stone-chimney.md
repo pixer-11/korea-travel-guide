@@ -1,6 +1,6 @@
 ---
 title: "Old Stone Chimney: Niagara Falls Travel Guide (4.3★)"
-description: "The Old Stone Chimney sits in Niagara Falls, New York, on the American side of the river, so if you're staying in Niagara Falls, Canada, you need a passport and a trip over the Rainbow Bridge. 4.3★ (240 reviews) — what visitors say, hours, and tips."
+description: The Old Stone Chimney sits in Niagara Falls, New York, on the American side of the river, so if you're staying in Niagara Falls, Canada, you need a passport and a trip over the Rainbow Bridge. 4.3★ (240 reviews). What visitors say, hours, and tips.
 country: "Canada"
 region: "Niagara Falls"
 category: "hidden-gem"

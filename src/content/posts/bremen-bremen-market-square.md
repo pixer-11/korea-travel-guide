@@ -1,9 +1,6 @@
 ---
 title: 'Bremen Market Square: Travel Guide (4.7★)'
-description: >-
-  Bremen Market Square (Marktplatz) sits in Bremen's Altstadt, a 15-minute walk
-  from the Hauptbahnhof. 4.7★ (6,592 reviews) — what visitors say, hours, and
-  tips.
+description: Bremen Market Square (Marktplatz) sits in Bremen's Altstadt, a 15-minute walk from the Hauptbahnhof. 4.7★ (6,592 reviews). What visitors say, hours, and tips.
 country: Germany
 region: Bremen
 category: hidden-gem

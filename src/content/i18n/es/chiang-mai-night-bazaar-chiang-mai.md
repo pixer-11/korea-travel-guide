@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: chiang-mai-night-bazaar-chiang-mai
-srcHash: '760bbcfba464'
+srcHash: '2c70b7b37a04'
 title: 'Night Bazaar: guía de viaje de Chiang Mai (4,3★)'
 description: 'El Night Bazaar de Chiang Mai es el extenso mercado nocturno que se despliega a lo largo de Changklan Road, abierto todas las noches de 5 de la tarde a medianoche. 4,3★ (28.261 opiniones): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: 'El Night Bazaar de Chiang Mai es el extenso mercado nocturno que recorre Changklan Road, abierto todas las noches de 5 de la tarde a medianoche. Se trata de un tramo muy concurrido y popular, no de un rincón tranquilo por descubrir, así que conviene contar con aglomeraciones y elegir bien el momento: justo a las 5pm o después de las 10pm si se busca espacio para moverse. Conviene reservar al menos dos horas para recorrer los puestos, las galerías y las zonas de comida entre las calles Chang Klan y Loi Kroh.'

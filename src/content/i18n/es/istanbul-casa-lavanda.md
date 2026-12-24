@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: istanbul-casa-lavanda
-srcHash: '769cafa4a9e4'
+srcHash: 'e040c358b86a'
 title: 'Casa Lavanda: Guía de viaje de Estambul'
-description: 'Casa Lavanda en Estambul, Turquía — un lugar nuevo y de moda: qué es, dónde está y cómo visitarlo.'
+description: Casa Lavanda es un restaurante de la granja a la mesa en el pueblo de Ulupelit, en las colinas boscosas de Şile, en la costa del mar Negro de Estambul, a unos 90 minutos en coche del centro de la ciudad.
 quickAnswer: Casa Lavanda es un restaurante de la granja a la mesa en el pueblo de Ulupelit, en las colinas boscosas de Şile, en la costa del mar Negro de Estambul, a unos 90 minutos en coche del centro de la ciudad. El chef Emre Şen ostenta aquí tanto una Estrella Roja Michelin como una Estrella Verde por sostenibilidad, cocinando platos basados en un huerto que suministra alrededor del 80% de las verduras que se comen. Reserva con antelación, planifica una excursión de medio día fuera de la ciudad y confirma el horario directamente antes de salir, ya que se trata de un restaurante de destino con plazas limitadas.
 faq:
   - q: ¿Cómo llego a Casa Lavanda desde el centro de Estambul?
@@ -24,7 +24,7 @@ No te topas con Casa Lavanda de camino a otro sitio; vas porque has decidido ir.
 
 Lo que lo reemplaza es más silencioso: el viento moviéndose entre los avellanos, ese olor verde particular de un huerto recién regado, la grava bajo los pies en lugar del adoquinado.
 
-El chef Emre Şen construyó aquí su reputación a base de contención en lugar de espectáculo. Alrededor del 80% de las verduras que llegan a la mesa se cultivan en el propio huerto orgánico del restaurante, lo que significa que el menú se adapta a lo que da la tierra ese mes, y no al revés. Ese enfoque le valió a Casa Lavanda una Estrella Verde Michelin por sostenibilidad, junto con una Estrella Roja por la cocina en sí —una combinación aún lo bastante inusual en Turquía como para convertir este lugar en una de las mesas más comentadas del país entre quienes se toman en serio el concepto de la granja a la mesa y no lo ven como un simple eslogan publicitario.
+El chef Emre Şen construyó aquí su reputación a base de contención en lugar de espectáculo. Alrededor del 80% de las verduras que llegan a la mesa se cultivan en el propio huerto orgánico del restaurante, lo que significa que el menú se adapta a lo que da la tierra ese mes, y no al revés. Ese enfoque le valió a Casa Lavanda una Estrella Verde Michelin por sostenibilidad, junto con una Estrella Roja por la cocina en sí. Una combinación aún lo bastante inusual en Turquía como para convertir este lugar en una de las mesas más comentadas del país entre quienes se toman en serio el concepto de la granja a la mesa y no lo ven como un simple eslogan publicitario.
 
 ## Cómo llegar
 

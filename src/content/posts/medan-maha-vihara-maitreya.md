@@ -1,9 +1,6 @@
 ---
 title: 'Maha Vihara Maitreya: Medan Travel Guide (4.7★)'
-description: >-
-  Maha Vihara Maitreya sits in the Cemara Asri housing estate on Medan's
-  northeast side, roughly 20-30 minutes from downtown by car or ride-hail app.
-  4.7★ (4,582 reviews) — what visitors say, hours, and tips.
+description: Maha Vihara Maitreya sits in the Cemara Asri housing estate on Medan's northeast side, roughly 20-30 minutes from downtown by car or ride-hail app. 4.7★ (4,582 reviews). What visitors say, hours, and tips.
 country: Indonesia
 region: Medan
 category: attraction

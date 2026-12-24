@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: ulaanbaatar-choijin-lama-temple-museum
-srcHash: '7532da0361c3'
+srcHash: 'b068e0484834'
 title: 'Museo del Templo de Choijin Lama: guía de viaje de Ulán Bator (4.4★)'
 description: El Museo del Templo de Choijin Lama está en la calle Genden, en el distrito de Sükhbaatar, en pleno centro de Ulán Bator y a pocos minutos a pie al sur de la plaza Sükhbaatar. Tiene una valoración de 4.4★ (867 reseñas). Aquí encontrará las opiniones de los visitantes, el horario y varios consejos.
 quickAnswer: El Museo del Templo de Choijin Lama está en la calle Genden (Genden St), en el distrito de Sükhbaatar, en pleno centro de Ulán Bator. Desde la plaza Sükhbaatar se llega caminando hacia el sur en pocos minutos. Este antiguo recinto monástico de principios del siglo XX es hoy un museo, y en sus salas se conservan esculturas budistas, pinturas en rollo y máscaras rituales tsam. Conviene reservar entre 1 y 1,5 horas para la visita. En la actualidad abre todos los días de 9:00 a 18:00, aunque el horario puede variar según la temporada, así que consulte la información oficial antes de ir.

@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: kaikoura-point-kean-viewpoint
-srcHash: '1a30708fa779'
+srcHash: '4b13da00f46c'
 title: 基恩角观景点（Point Kean Viewpoint）：凯库拉旅行指南（4.7★）
 description: 基恩角观景点位于凯库拉半岛法伊夫码头路（Fyffe Quay）的尽头，距凯库拉镇约4km。评分4.7★（1,373条评价），这里汇总了游客评价、开放时间和游览建议。
 quickAnswer: 基恩角观景点位于凯库拉半岛法伊夫码头路（Fyffe Quay）的尽头，距凯库拉镇约4km。这里有停车场、礁石平台和海狮栖息地，凯库拉半岛步道也从这里起步。工作日早上7:00–8:00通常最清静；周末9:00–18:00人最多，建议早去或晚去。

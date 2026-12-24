@@ -1,9 +1,6 @@
 ---
 title: 'Ak-Saray Palace: Shakhrisabz Travel Guide (4.5★)'
-description: >-
-  Ak-Saray Palace is a pair of colossal ruined gate towers in Shakhrisabz,
-  Uzbekistan — all that remains of Timur's 14th-century summer palace. 4.5★ (660
-  reviews) — what visitors say, hours, and tips.
+description: Ak-Saray Palace is a pair of colossal ruined gate towers in Shakhrisabz, Uzbekistan — all that remains of Timur's 14th-century summer palace. 4.5★ (660 reviews). What visitors say, hours, and tips.
 country: Uzbekistan
 region: Shakhrisabz
 category: attraction

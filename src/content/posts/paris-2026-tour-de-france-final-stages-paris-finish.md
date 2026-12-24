@@ -13,7 +13,7 @@ tags:
 quickAnswer: The 113th Tour de France was set to close July 24-26, 2026, with the final Alpine stages leading into the Paris arrival on July 26. Roadside viewing is free everywhere along the route, whether on the Champs-Élysées or an Alpine pass, and barrier-side spots near a finish line fill up hours before the riders come through.
 faq:
   - q: Do I need a ticket to watch the Tour de France?
-    a: No — roadside viewing along the route, including the Paris finish, is free. Paid grandstand seating near the finish line has been offered in some past editions.
+    a: No, roadside viewing along the route, including the Paris finish, is free. Paid grandstand seating near the finish line has been offered in some past editions.
   - q: What's the best Métro stop for the Paris finish?
     a: Concorde (Lines 1, 8, 12) and Champs-Élysées–Clemenceau (Lines 1, 13) are the closest stations to the traditional finish area. Recent editions have also used a circuit near the Eiffel Tower and Trocadéro.
   - q: How early should I arrive to get a good viewing spot?

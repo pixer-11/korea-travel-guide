@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: aswan-unfinished-obelisk
-srcHash: '0d38103a8b73'
+srcHash: '65e3aca1f501'
 title: 'Obelisco Inacabado de Asuán: guía de viaje (4.3★)'
 description: 'En las antiguas Canteras del Norte de Asuán, a pocos minutos en taxi al sur del centro, junto al Cementerio Fatimí y el Museo Nubio, se encuentra el Obelisco Inacabado. 4.3★ (5,788 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: 'En las antiguas Canteras del Norte de Asuán, a pocos minutos en taxi al sur del centro y cerca del Cementerio Fatimí y del Museo Nubio, se encuentra el Obelisco Inacabado. Calcule entre 30 y 60 minutos para la visita y procure llegar temprano: en la actualidad el recinto abre a las 7am y cierra a las 4pm, y a mediodía el granito al descubierto apenas ofrece sombra. Como el horario varía a lo largo del año, conviene consultar la web oficial de antigüedades antes de ir.'

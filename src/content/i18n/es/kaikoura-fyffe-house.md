@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kaikoura-fyffe-house
-srcHash: '7def8cac3716'
+srcHash: '1c4913824360'
 title: 'Fyffe House: guía de viaje de Kaikoura (4.5★)'
 description: Fyffe House es el edificio más antiguo que se conserva en Kaikōura. Esta pequeña casa de madera de la época ballenera, gestionada como museo por Heritage New Zealand, se encuentra en el 62 Avoca Street, junto a la carretera que lleva a la península de Kaikōura. Tiene una valoración de 4.5★ (302 reseñas). Aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: Fyffe House es el edificio más antiguo que se conserva en Kaikōura. Se trata de una pequeña casa de madera de la época ballenera, situada en el 62 Avoca Street, junto a la carretera que se adentra en la península de Kaikōura. Heritage New Zealand la gestiona como museo. Actualmente abre de miércoles a domingo, de 10am–5pm, y cierra los lunes y martes. Los fines de semana registran la mayor afluencia durante todo el horario. Si la visita entre miércoles y viernes, encontrará las salas con menos gente.

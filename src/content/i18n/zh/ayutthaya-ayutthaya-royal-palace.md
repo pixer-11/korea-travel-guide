@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: ayutthaya-ayutthaya-royal-palace
-srcHash: '655f6eb00ca3'
+srcHash: '671d3573b320'
 title: 大城王宫旅行指南（4.5★）
 description: 大城王宫位于大城岛上老城的Khlong Tho路，紧挨着帕西桑碧寺（Wat Phra Si Sanphet）。评分4.5★（290条评价），这里汇总了游客评价、开放时间和游览建议。
 quickAnswer: 大城王宫位于大城岛上老城的Khlong Tho路，紧挨着帕西桑碧寺（Wat Phra Si Sanphet）。15世纪的皇家建筑群如今只剩一片砖砌地基，四周十分安静。王宫每天早上8:00至下午6:30开放。最好一开门就进去，赶在天热之前游览。只看王宫需要45到60分钟，如果连同旁边的寺庙一起逛，就留出半天时间。

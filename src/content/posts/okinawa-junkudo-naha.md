@@ -1,10 +1,6 @@
 ---
 title: 'JUNKUDO Naha: Okinawa Travel Guide (4.4★)'
-description: >-
-  JUNKUDO Naha is a large multi-floor bookstore on Kokusai-dori in Naha's
-  Makishi district, filling basement 1 to the 3rd floor of the D-NAHA building,
-  a short walk from Makishi Station on the Yui Rail monorail. 4.4★ (3,545
-  reviews) — what visitors say, hours, and tips.
+description: JUNKUDO Naha is a large multi-floor bookstore on Kokusai-dori in Naha's Makishi district, filling basement 1 to the 3rd floor of the D-NAHA building, a short walk from Makishi Station on the Yui Rail monorail. 4.4★ (3,545 reviews). What visitors say, hours, and tips.
 country: Japan
 region: Okinawa
 category: hidden-gem

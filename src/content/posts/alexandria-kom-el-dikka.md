@@ -1,6 +1,6 @@
 ---
 title: "Kom el Dikka: Alexandria Travel Guide (4.3★)"
-description: "Kom el Dikka is a sunken Roman archaeological site in central Alexandria, a short walk from Misr railway station and Horreya Road. 4.3★ (191 reviews) — what visitors say, hours, and tips."
+description: Kom el Dikka is a sunken Roman archaeological site in central Alexandria, a short walk from Misr railway station and Horreya Road. 4.3★ (191 reviews). What visitors say, hours, and tips.
 country: "Egypt"
 region: "Alexandria"
 category: "hidden-gem"

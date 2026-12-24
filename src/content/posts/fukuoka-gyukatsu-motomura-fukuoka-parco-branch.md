@@ -84,7 +84,7 @@ updatedDate: '2026-12-22'
 
 ## Why go
 
-Gyukatsu — deep-fried, breaded beef cutlet served rare and finished to taste on a tabletop hot stone — is one of the more recent Japanese comfort-food trends, and Motomura is one of the chains credited with popularizing it nationwide. This Fukuoka Parco branch has built an outsized reputation even within that chain: a 4.9 rating across nearly 15,000 reviews is unusual for any restaurant, let alone one inside a mall food floor, and it signals a level of consistency worth planning a meal around rather than stumbling into by chance.
+Gyukatsu (deep-fried, breaded beef cutlet served rare and finished to taste on a tabletop hot stone) is one of the more recent Japanese comfort-food trends, and Motomura is one of the chains credited with popularizing it nationwide. This Fukuoka Parco branch has built an outsized reputation even within that chain: a 4.9 rating across nearly 15,000 reviews is unusual for any restaurant, let alone one inside a mall food floor, and it signals a level of consistency worth planning a meal around rather than stumbling into by chance.
 
 The appeal is the format as much as the flavor. You get a thick-cut beef cutlet, breaded and flash-fried so the inside stays pink, plus your own small hot stone plate at the table. That means you control the cook — sear off a few more bites if you want it more done, leave it lightly seared if you like it closer to rare. It's interactive, quick, and satisfying in a way that suits a lunch break in the middle of a Tenjin shopping day.
 
@@ -102,10 +102,10 @@ Because the cutlet is served rare by default, resist the urge to over-sear it on
 
 ## When to go
 
-This is a restaurant floor inside a department store, so it fills on the building's rhythm: the lunch break and the after-work dinner run, and a restaurant with this review volume will often have a queue then, particularly on weekends. Aiming for an early lunch just after opening or a later, off-peak dinner around 5pm or after 8:30pm tends to shorten the wait. Since it's inside a department store restaurant floor, hours generally track with Parco's own operating hours rather than standalone restaurant hours — confirm current opening times before heading over, especially around public holidays when mall hours can shift.
+This is a restaurant floor inside a department store, so it fills on the building's rhythm: the lunch break and the after-work dinner run, and a restaurant with this review volume will often have a queue then, particularly on weekends. Aiming for an early lunch just after opening or a later, off-peak dinner around 5pm or after 8:30pm tends to shorten the wait. Since it's inside a department store restaurant floor, hours generally track with Parco's own operating hours rather than standalone restaurant hours. Confirm current opening times before heading over, especially around public holidays when mall hours can shift.
 
 ## Nearby & tips
 
 Being inside Fukuoka Parco means you're steps from the rest of Tenjin's core shopping and dining — Tenjin Underground Shopping Mall (Tenchika), Iwataya department store, and Nishitetsu Grand Hotel's surrounding streets are all within a short walk, making this an easy stop to slot between shopping errands. If you want to extend the outing, Fukuoka's famous yatai (street food stalls) cluster in the evenings not far away near Nakasu and Tenjin's canal side, offering a completely different, open-air contrast to the mall setting.
 
-Note the price level here sits in the moderate range for Japan — not cheap-eats territory, but well short of a splurge — so it's a reasonable option for a satisfying one-off meal without derailing a food budget.
+Note the price level here sits in the moderate range for Japan (not cheap-eats territory, but well short of a splurge), so it's a reasonable option for a satisfying one-off meal without derailing a food budget.

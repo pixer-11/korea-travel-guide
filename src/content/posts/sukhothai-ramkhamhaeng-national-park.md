@@ -1,10 +1,6 @@
 ---
 title: 'Ramkhamhaeng National Park: Sukhothai Travel Guide (4.7★)'
-description: >-
-  Ramkhamhaeng National Park sits in the Khao Luang range about 25-30km west of
-  Sukhothai's Old City, and it's still quiet enough to count as an
-  under-the-radar day trip. 4.7★ (1,476 reviews) — what visitors say, hours, and
-  tips.
+description: Ramkhamhaeng National Park sits in the Khao Luang range about 25-30km west of Sukhothai's Old City, and it's still quiet enough to count as an under-the-radar day trip. 4.7★ (1,476 reviews). What visitors say, hours, and tips.
 country: Thailand
 region: Sukhothai
 category: attraction

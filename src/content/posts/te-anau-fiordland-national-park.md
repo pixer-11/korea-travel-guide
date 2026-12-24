@@ -1,6 +1,6 @@
 ---
 title: "Fiordland National Park: Te Anau Travel Guide (4.8★)"
-description: "Fiordland National Park is easiest to explore from Te Anau, the lakeside town that sits on its eastern edge and is the jumping-off point for Milford Sound, Doubtful Sound and the Kepler and Milford Tracks. 4.8★ (282 reviews) — what visitors say, hours, and tips."
+description: Fiordland National Park is easiest to explore from Te Anau, the lakeside town that sits on its eastern edge and is the jumping-off point for Milford Sound, Doubtful Sound and the Kepler and Milford Tracks. 4.8★ (282 reviews). What visitors say, hours, and tips.
 country: "New Zealand"
 region: "Te Anau"
 category: "attraction"

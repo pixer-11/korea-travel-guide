@@ -1,10 +1,6 @@
 ---
 title: 'Pai Walking Street: Travel Guide (4.5★)'
-description: >-
-  Pai Walking Street runs every night from 6 to 10pm along the main road through
-  central Pai, Mae Hong Son province, closing it to traffic for stalls of
-  northern Thai food, grilled skewers and handmade crafts. 4.5★ (2,613 reviews)
-  — what visitors say, hours, and tips.
+description: Pai Walking Street runs every night from 6 to 10pm along the main road through central Pai, Mae Hong Son province, closing it to traffic for stalls of northern Thai food, grilled skewers and handmade crafts. 4.5★ (2,613 reviews). What visitors say, hours, and tips.
 country: Thailand
 region: Pai
 category: hidden-gem

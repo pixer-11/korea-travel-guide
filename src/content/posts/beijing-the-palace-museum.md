@@ -1,9 +1,6 @@
 ---
 title: 'The Palace Museum: Beijing Travel Guide (4.6★)'
-description: >-
-  The Palace Museum (better known as the Forbidden City) is Beijing's must-see
-  imperial palace complex, open Tuesday–Sunday 8:30am–4:30pm and closed Mondays.
-  4.6★ (17,082 reviews) — what visitors say, hours, and tips.
+description: The Palace Museum (better known as the Forbidden City) is Beijing's must-see imperial palace complex, open Tuesday–Sunday 8:30am–4:30pm and closed Mondays. 4.6★ (17,082 reviews). What visitors say, hours, and tips.
 country: China
 region: Beijing
 category: hidden-gem
@@ -71,33 +68,17 @@ quickAnswer: >-
   north toward Jingshan Park.
 faq:
   - q: How long should I spend at the Palace Museum?
-    a: >-
-      Plan on three to four hours minimum to walk the full north-south axis and
-      a few side halls; history or photography enthusiasts often spend a full
-      day.
+    a: Plan on three to four hours minimum to walk the full north-south axis and a few side halls; history or photography enthusiasts often spend a full day.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekday mornings between 8:30am and 9:30am, right at opening, are the
-      calmest; weekends from 10am to 4pm are the busiest and worth avoiding if
-      possible.
+    a: Weekday mornings between 8:30am and 9:30am, right at opening, are the calmest; weekends from 10am to 4pm are the busiest and worth avoiding if possible.
   - q: Do I need to book tickets in advance?
-    a: >-
-      Yes — tickets are timed-entry and sold online in advance, and the museum
-      regularly sells out during peak season, so book as soon as your visit date
-      is fixed.
+    a: Yes, tickets are timed-entry and sold online in advance, and the museum regularly sells out during peak season, so book as soon as your visit date is fixed.
   - q: What's the nearest subway station?
-    a: >-
-      Tiananmen East or Tiananmen West, both on Line 1, are the closest stops,
-      with a short walk north to the Meridian Gate entrance.
+    a: Tiananmen East or Tiananmen West, both on Line 1, are the closest stops, with a short walk north to the Meridian Gate entrance.
   - q: Is the Palace Museum closed on certain days?
-    a: >-
-      Yes, it's closed every Monday; it's open Tuesday through Sunday from
-      8:30am to 4:30pm.
+    a: Yes, it's closed every Monday; it's open Tuesday through Sunday from 8:30am to 4:30pm.
   - q: What's nearby if I want to combine my visit?
-    a: >-
-      Tiananmen Square sits just south of the entrance, and Jingshan Park, with
-      its hilltop view over the palace roofs, is directly north of the exit
-      gate.
+    a: Tiananmen Square sits just south of the entrance, and Jingshan Park, with its hilltop view over the palace roofs, is directly north of the exit gate.
 aiGenerated: true
 updatedDate: '2026-11-27'
 ---

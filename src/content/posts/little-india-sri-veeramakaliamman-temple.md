@@ -1,10 +1,6 @@
 ---
 title: 'Sri Veeramakaliamman Temple: Little India Travel Guide'
-description: >-
-  Sri Veeramakaliamman Temple sits on Serangoon Road in Little India, its
-  gopuram tower crowded with painted figures of Kali and her fierce retinue
-  visible from the street. 4.6★ (9,176 reviews) — what visitors say, hours, and
-  tips.
+description: Sri Veeramakaliamman Temple sits on Serangoon Road in Little India, its gopuram tower crowded with painted figures of Kali and her fierce retinue visible from the street. 4.6★ (9,176 reviews). What visitors say, hours, and tips.
 country: Singapore
 region: Little India
 category: attraction

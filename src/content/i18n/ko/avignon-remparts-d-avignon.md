@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: avignon-remparts-d-avignon
-srcHash: '136fbbe6fc3e'
+srcHash: '7a42d9d7a1c2'
 title: 아비뇽 성벽(Remparts d'Avignon) 여행 가이드 (4.5★)
 description: 아비뇽 성벽은 아비뇽 구시가지를 둘러싼 14세기 석조 성벽입니다. 평점 4.5★(리뷰 526개)를 받은 이곳의 방문객 후기와 운영 시간, 여행 팁을 정리했습니다.
 quickAnswer: 아비뇽 성벽은 아비뇽 구시가지를 감싸고 있는 14세기 석조 성벽입니다. 전체 길이는 약 4.3 km이며, 아비뇽 상트르역(Avignon-Centre) 바로 맞은편의 레퓌블리크 문(Porte de la République)을 비롯해 여러 성문이 성벽을 따라 나 있습니다. 거리에서 바라보는 것은 시간과 관계없이 언제든 가능합니다. 안내된 입장 시간은 월요일부터 토요일까지 오전 9시~오후 6시이고 일요일은 휴무입니다. 걸어서 둘러보기에 가장 좋은 구간은 론강 위로 이어지는 생베네제 다리(Pont Saint-Bénézet)와 로셰 데 돔(Rocher des Doms) 사이입니다.

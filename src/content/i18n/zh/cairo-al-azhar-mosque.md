@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: cairo-al-azhar-mosque
-srcHash: '4419279b924e'
+srcHash: '6ac72a6476b6'
 title: 爱资哈尔清真寺：开罗旅行指南（4.8★）
 description: 爱资哈尔清真寺位于伊斯兰开罗的杰马利亚区（El Gamaliya），与汗哈利利市场隔爱资哈尔街相望。评分4.8★（21,124条评价），本文汇总游客评价、开放时间和参观贴士。
 quickAnswer: 爱资哈尔清真寺位于伊斯兰开罗的杰马利亚区（El Gamaliya），与汗哈利利市场（Khan el-Khalili）只隔一条爱资哈尔街（Al-Azhar Street）。Google目前显示它仅在周五开放，时间为上午11点–晚上7点，出发前请先确认开放时间，并在周五正午礼拜结束后再去。参观时间建议留出45–60分钟。肩膀和膝盖须遮盖，鞋子一般要在门口脱下寄放。

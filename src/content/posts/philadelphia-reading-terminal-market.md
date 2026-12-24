@@ -1,9 +1,6 @@
 ---
 title: 'Reading Terminal Market: Philadelphia Travel Guide (4.7★)'
-description: >-
-  Reading Terminal Market is a huge indoor food market at 1136 Arch Street in
-  Center City Philadelphia, a block from City Hall and Chinatown, open daily 8am
-  to 6pm. 4.7★ (46,456 reviews) — what visitors say, hours, and tips.
+description: Reading Terminal Market is a huge indoor food market at 1136 Arch Street in Center City Philadelphia, a block from City Hall and Chinatown, open daily 8am to 6pm. 4.7★ (46,456 reviews). What visitors say, hours, and tips.
 country: United States
 region: Philadelphia
 category: hidden-gem

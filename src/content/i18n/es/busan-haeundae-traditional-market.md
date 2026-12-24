@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: busan-haeundae-traditional-market
-srcHash: '754714cc0f73'
+srcHash: '6e3027b2d285'
 title: 'Mercado Tradicional de Haeundae: Guía de Viaje de Busan (4.2★)'
-description: El Mercado Tradicional de Haeundae (Haeundae Traditional Market) es un callejón techado de puestos de comida callejera y productos frescos, justo detrás de la playa de Haeundae, abierto todos los días de 9:00 a 22:00. 4.2★ (3.580 reseñas) — qué dicen los visitantes, horarios y consejos.
+description: El Mercado Tradicional de Haeundae (Haeundae Traditional Market) es un callejón techado de puestos de comida callejera y productos frescos, justo detrás de la playa de Haeundae, abierto todos los días de 9:00 a 22:00. 4.2★ (3.580 reseñas). Qué dicen los visitantes, horarios y consejos.
 quickAnswer: El Mercado Tradicional de Haeundae es un callejón techado de puestos de comida callejera y productos frescos, justo detrás de la playa de Haeundae, abierto todos los días de 9:00 a 22:00. Ve entre las 9:00 y las 11:00 si quieres moverte con libertad y ver a los vendedores instalando sus puestos; evita el horario de 17:00 a 22:00 los fines de semana, cuando el callejón se llena de gente cenando. Reserva una hora, ve con hambre y lleva efectivo para los puestos más pequeños.
 faq:
   - q: ¿Cómo llego al Mercado Tradicional de Haeundae?
@@ -35,8 +35,8 @@ Los taxis desde cualquier punto de Haeundae son baratos y prácticos si llevas e
 Este es un mercado para ir picando, no para sentarse a comer. Los puestos venden porciones pequeñas pensadas para comerse de pie o caminando.
 
 Busca:
-- **Ssiat hotteok** — una especialidad de Busan, un panqueque dulce frito relleno de semillas y frutos secos, derretido por dentro
-- **Gimbap estilo Chungmu** — rollos de arroz pequeños, sin salsa, servidos con calamar picante
+- **Ssiat hotteok**: una especialidad de Busan, un panqueque dulce frito relleno de semillas y frutos secos, derretido por dentro
+- **Gimbap estilo Chungmu**: rollos de arroz pequeños, sin salsa, servidos con calamar picante
 - **Puestos de sashimi fresco y marisco a la parrilla** cerca del extremo del mercado que da al mar
 - **Pasteles de pescado (eomuk)** en pinchos, servidos en su propio caldo caliente
 - **Fideos y dumplings coreano-chinos** en algunos puestos con asientos a mitad del callejón

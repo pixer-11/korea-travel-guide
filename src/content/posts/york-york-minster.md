@@ -1,6 +1,6 @@
 ---
 title: "York Minster: Travel Guide (4.7★)"
-description: "York Minster sits on Deangate in the centre of York's walled city, and for sightseeing it opens 9:30am to 4pm Monday to Saturday and only 12:45pm to 3:15pm on Sunday. 4.7★ (24,771 reviews) — what visitors say, hours, and tips."
+description: York Minster sits on Deangate in the centre of York's walled city, and for sightseeing it opens 9:30am to 4pm Monday to Saturday and only 12:45pm to 3:15pm on Sunday. 4.7★ (24,771 reviews). What visitors say, hours, and tips.
 country: "United Kingdom"
 region: "York"
 category: "hidden-gem"

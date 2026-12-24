@@ -1,10 +1,6 @@
 ---
 title: 'UAE Presidential Palace: Abu Dhabi Travel Guide (4.8★)'
-description: >-
-  The UAE Presidential Palace, opened to visitors as Qasr Al Watan, is a working
-  palace compound at Al Ras Al Akhdar on the western tip of Abu Dhabi island,
-  next door to Emirates Palace. 4.8★ (11,540 reviews) — what visitors say,
-  hours, and tips.
+description: The UAE Presidential Palace, opened to visitors as Qasr Al Watan, is a working palace compound at Al Ras Al Akhdar on the western tip of Abu Dhabi island, next door to Emirates Palace. 4.8★ (11,540 reviews). What visitors say, hours, and tips.
 country: United Arab Emirates
 region: Abu Dhabi
 category: hidden-gem

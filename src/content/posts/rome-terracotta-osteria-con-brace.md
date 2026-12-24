@@ -1,6 +1,6 @@
 ---
 title: 'Terracotta Osteria con Brace: Rome Travel Guide'
-description: 'Terracotta – Osteria con Brace in Rome, Italy — a new/trending spot: what it is, where it is, and how to visit.'
+description: Terracotta – Osteria con Brace is a new wood-fire osteria in Rome's Flaminio/Parioli area, near the Auditorium Parco della Musica, run by the team behind Osteria della Parola and Caligola.
 country: Italy
 region: Rome
 category: trendy

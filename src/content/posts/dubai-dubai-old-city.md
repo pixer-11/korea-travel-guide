@@ -1,10 +1,6 @@
 ---
 title: 'Dubai Old City: Travel Guide (4.6★)'
-description: >-
-  Dubai Old City sits in Al Hamriya, on the Deira side of Dubai Creek, a maze of
-  low sand-coloured buildings, wind towers and narrow lanes built to evoke the
-  emirate's pre-oil past. 4.6★ (4,691 reviews) — what visitors say, hours, and
-  tips.
+description: Dubai Old City sits in Al Hamriya, on the Deira side of Dubai Creek, a maze of low sand-coloured buildings, wind towers and narrow lanes built to evoke the emirate's pre-oil past. 4.6★ (4,691 reviews). What visitors say, hours, and tips.
 country: United Arab Emirates
 region: Dubai
 category: attraction
@@ -82,26 +78,15 @@ quickAnswer: >-
   stop at the nearby souks.
 faq:
   - q: How do I get to Dubai Old City?
-    a: >-
-      Take a taxi or rideshare to Al Hamriya in Deira, near Deira Old Souq. The
-      nearest Metro stations are Al Ras or Palm Deira on the Green Line, about a
-      10–15 minute walk or short cab ride away.
+    a: Take a taxi or rideshare to Al Hamriya in Deira, near Deira Old Souq. The nearest Metro stations are Al Ras or Palm Deira on the Green Line, about a 10–15 minute walk or short cab ride away.
   - q: Is there an entry fee?
-    a: >-
-      No — it's an open-air historic quarter with no gates or tickets, so you
-      can walk in freely at any time.
+    a: No, it's an open-air historic quarter with no gates or tickets, so you can walk in freely at any time.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekdays between 7am and 10am, or weekends between 7am and 9am. Avoid
-      weekend afternoons and evenings (4pm–11pm), which are the busiest.
+    a: Weekdays between 7am and 10am, or weekends between 7am and 9am. Avoid weekend afternoons and evenings (4pm–11pm), which are the busiest.
   - q: How long should I spend there?
-    a: >-
-      One to two hours is enough to wander the lanes, admire the wind towers,
-      and take photos without rushing.
+    a: One to two hours is enough to wander the lanes, admire the wind towers, and take photos without rushing.
   - q: What else is nearby?
-    a: >-
-      Dubai Creek is a short walk away, and the Gold and Spice Souks in Deira
-      make an easy add-on to the same trip.
+    a: Dubai Creek is a short walk away, and the Gold and Spice Souks in Deira make an easy add-on to the same trip.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-02'

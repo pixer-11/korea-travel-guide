@@ -1,9 +1,6 @@
 ---
 title: 'Basilica of Saint John: Selcuk Travel Guide (4.7★)'
-description: >-
-  The Basilica of Saint John in Selcuk sits on Ayasuluk Hill above the town
-  center, open daily 8am–6pm. 4.7★ (3,198 reviews) — what visitors say, hours,
-  and tips.
+description: The Basilica of Saint John in Selcuk sits on Ayasuluk Hill above the town center, open daily 8am–6pm. 4.7★ (3,198 reviews). What visitors say, hours, and tips.
 country: Turkey
 region: Selcuk
 category: attraction
@@ -54,25 +51,15 @@ quickAnswer: >-
   Mosque below, both a short walk or drive away.
 faq:
   - q: How much time do I need at the Basilica of Saint John?
-    a: >-
-      Plan on 45 to 60 minutes, or longer if you also climb to the fortress
-      walls above the nave.
+    a: Plan on 45 to 60 minutes, or longer if you also climb to the fortress walls above the nave.
   - q: What are the opening hours?
-    a: >-
-      It's open daily from 8am to 6pm year-round, so morning or late-afternoon
-      visits both work.
+    a: It's open daily from 8am to 6pm year-round, so morning or late-afternoon visits both work.
   - q: Is it close to Ephesus?
-    a: >-
-      Yes, it's about 15 minutes by taxi or dolmuş from Ephesus, or roughly 20
-      minutes on foot.
+    a: Yes, it's about 15 minutes by taxi or dolmuş from Ephesus, or roughly 20 minutes on foot.
   - q: What's the best time of day to visit?
-    a: >-
-      Right after the 8am opening is quietest and coolest; midday sun on the
-      exposed hilltop gets intense, especially in summer.
+    a: Right after the 8am opening is quietest and coolest; midday sun on the exposed hilltop gets intense, especially in summer.
   - q: Can I combine it with other Selcuk sights?
-    a: >-
-      Yes — it's a short walk from the Isa Bey Mosque and within sight of the
-      Temple of Artemis ruins, both easy to add to the same visit.
+    a: Yes, it's a short walk from the Isa Bey Mosque and within sight of the Temple of Artemis ruins, both easy to add to the same visit.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-25'

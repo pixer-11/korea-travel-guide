@@ -1,6 +1,6 @@
 ---
 title: "National SEA LIFE Centre: Birmingham Travel Guide (4.2★)"
-description: "National SEA LIFE Centre Birmingham sits on the canal at Brindleyplace, a short walk from Broad Street and the city centre. 4.2★ (15,922 reviews) — what visitors say, hours, and tips."
+description: National SEA LIFE Centre Birmingham sits on the canal at Brindleyplace, a short walk from Broad Street and the city centre. 4.2★ (15,922 reviews). What visitors say, hours, and tips.
 country: "United Kingdom"
 region: "Birmingham"
 category: "attraction"

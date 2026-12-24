@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: canberra-national-gallery-of-australia
-srcHash: '23f05cef06a3'
+srcHash: '5ce232394814'
 title: 'Galería Nacional de Australia: guía de viaje de Canberra (4.6★)'
 description: Junto al lago Burley Griffin, en Parkes Place East (Parkes), dentro del Triángulo Parlamentario de Canberra, se levanta la Galería Nacional de Australia. Con 4.6★ (7,349 reseñas), le contamos qué opinan los visitantes, sus horarios y algunos consejos.
 quickAnswer: En Parkes Place East (Parkes), dentro del Triángulo Parlamentario de Canberra y a orillas del lago Burley Griffin, se encuentra la Galería Nacional de Australia (National Gallery of Australia). Reúne arte australiano e internacional, además de una de las mayores colecciones de arte de las Primeras Naciones del mundo. La colección permanente es de acceso gratuito. La franja de 4pm–5pm suele ser la más tranquila todos los días, mientras que los fines de semana entre las 12pm y las 4pm conviene evitarla, porque es cuando más gente hay.

@@ -1,6 +1,6 @@
 ---
 title: "New Market: Kolkata Travel Guide (4.4★)"
-description: "New Market Kolkata is the covered Victorian bazaar on Lindsay Street in the Dharmatala area, about a ten-minute walk from Esplanade Metro. 4.4★ (44,082 reviews) — what visitors say, hours, and tips."
+description: New Market Kolkata is the covered Victorian bazaar on Lindsay Street in the Dharmatala area, about a ten-minute walk from Esplanade Metro. 4.4★ (44,082 reviews). What visitors say, hours, and tips.
 country: "India"
 region: "Kolkata"
 category: "hidden-gem"

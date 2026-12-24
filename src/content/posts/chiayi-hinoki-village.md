@@ -1,10 +1,6 @@
 ---
 title: 'Hinoki Village: Chiayi Travel Guide (4.3★)'
-description: >-
-  Hinoki Village is a cluster of nearly 30 restored Japanese-era wooden
-  dormitories in Chiayi City, open daily 10am–6pm, and best explored between
-  10am and noon on weekdays before tour groups arrive. 4.3★ (41,086 reviews) —
-  what visitors say, hours, and tips.
+description: Hinoki Village is a cluster of nearly 30 restored Japanese-era wooden dormitories in Chiayi City, open daily 10am–6pm, and best explored between 10am and noon on weekdays before tour groups arrive. 4.3★ (41,086 reviews). What visitors say, hours, and tips.
 country: Taiwan
 region: Chiayi
 category: hidden-gem

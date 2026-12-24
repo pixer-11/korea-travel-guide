@@ -1,6 +1,6 @@
 ---
 title: "Matsuyama Castle: Travel Guide (4.5★)"
-description: Matsuyama Castle sits on top of Mount Katsuyama in central Matsuyama, Ehime, and you reach it by chairlift, ropeway or a 20–30 minute walk up from the Okaido shopping street. 4.5★ (17,272 reviews) — what visitors say, hours, and tips.
+description: Matsuyama Castle sits on top of Mount Katsuyama in central Matsuyama, Ehime, and you reach it by chairlift, ropeway or a 20–30 minute walk up from the Okaido shopping street. 4.5★ (17,272 reviews). What visitors say, hours, and tips.
 country: Japan
 region: Matsuyama
 category: attraction

@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: wellington-wellington-museum
-srcHash: 'b03aaafada1f'
+srcHash: 'bbd12b4f2baa'
 title: 웰링턴 박물관 여행 가이드 (4.6★)
 description: 웰링턴 박물관은 웰링턴 센트럴 해안가의 저보이스 키 3번지(3 Jervois Quay), 퀸스 와프 입구에 자리한 1892년 본드 스토어 건물에 있습니다. 평점 4.6★(리뷰 2,712개)를 받은 이곳의 방문객 후기와 운영 시간, 관람 팁을 정리했습니다.
 quickAnswer: 웰링턴 박물관(Wellington Museum)은 웰링턴 센트럴 해안가의 저보이스 키 3번지(3 Jervois Quay)에 있습니다. 퀸스 와프(Queens Wharf) 입구에 선 1892년 본드 스토어(Bond Store) 건물이 바로 박물관입니다. 여러 층에 걸쳐 도시와 항구의 역사를 보여 주며, 대부분의 방문객은 1–2시간 정도 머뭅니다. 평일에는 오후 4시–5시가 가장 한산합니다. 반면 주말 오전 11시–오후 4시는 가장 붐비는 시간대이므로 되도록 피하시는 것이 좋습니다.

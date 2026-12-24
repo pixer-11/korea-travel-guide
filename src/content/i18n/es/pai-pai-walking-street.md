@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: pai-pai-walking-street
-srcHash: '5e43d5980011'
+srcHash: 'b46051c1266e'
 title: 'Pai Walking Street: Guía de viaje (4.5★)'
 description: 'Cada noche, de 6 a 10 de la tarde, la calle principal del centro de Pai, en la provincia de Mae Hong Son, se cierra al tráfico para dar paso a puestos de comida norteña tailandesa, brochetas a la parrilla y artesanías. 4.5★ (2.613 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: Cada noche, de 6 a 10 de la tarde, la calle principal del centro de Pai, en la provincia de Mae Hong Son, se cierra al tráfico para dar paso a puestos de comida norteña tailandesa, brochetas a la parrilla y artesanías. Es un lugar conocido y concurrido casi todas las noches, así que conviene llegar cerca de las 6pm si se quiere tener espacio para moverse. Calcule entre 90 minutos y dos horas para recorrerla comiendo de ida y vuelta.

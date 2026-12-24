@@ -1,10 +1,6 @@
 ---
 title: 'Tianzi Wharf: Guangzhou Travel Guide (4.3★)'
-description: >-
-  Tianzi Wharf is a small riverside pier on Yanjiang Middle Road in Yuexiu
-  District, Guangzhou — a quiet spot to watch Pearl River boat traffic and catch
-  the skyline light up without the crowds of the main tourist piers. 4.3★ (153
-  reviews) — what visitors say, hours, and tips.
+description: Tianzi Wharf is a small riverside pier on Yanjiang Middle Road in Yuexiu District, Guangzhou — a quiet spot to watch Pearl River boat traffic and catch the skyline light up without the crowds of the main tourist piers. 4.3★ (153 reviews). What visitors say, hours, and tips.
 country: China
 region: Guangzhou
 category: attraction

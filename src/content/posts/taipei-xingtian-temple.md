@@ -1,9 +1,6 @@
 ---
 title: 'Xingtian Temple: Taipei Travel Guide (4.7★)'
-description: >-
-  Xingtian Temple sits at No. 109, Section 2, Minquan E Rd in Zhongshan
-  District, open daily 4am–9pm, and it's free to enter. 4.7★ (19,855 reviews) —
-  what visitors say, hours, and tips.
+description: Xingtian Temple sits at No. 109, Section 2, Minquan E Rd in Zhongshan District, open daily 4am–9pm, and it's free to enter. 4.7★ (19,855 reviews). What visitors say, hours, and tips.
 country: Taiwan
 region: Taipei
 category: attraction

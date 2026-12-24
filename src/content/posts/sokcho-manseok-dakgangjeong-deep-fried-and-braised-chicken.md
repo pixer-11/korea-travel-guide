@@ -49,30 +49,15 @@ quickAnswer: >-
   beer.
 faq:
   - q: How do I get to Manseok Dakgangjeong without a car?
-    a: >-
-      Take an intercity bus to Sokcho Express or Intercity Bus Terminal, then a
-      short taxi (about 10-15 minutes) or local bus toward the Cheongchoho Lake
-      area, where the restaurant is located on Cheongchohoban-ro.
+    a: Take an intercity bus to Sokcho Express or Intercity Bus Terminal, then a short taxi (about 10-15 minutes) or local bus toward the Cheongchoho Lake area, where the restaurant is located on Cheongchohoban-ro.
   - q: How much does dakgangjeong cost here?
-    a: >-
-      Price level is mid-range (moderate/level 2) for the area — expect a
-      shareable order to cost more than a single fast-food meal but be
-      reasonable for 2-3 people to split, similar to other casual Korean
-      restaurants in Sokcho.
+    a: Price level is mid-range (moderate/level 2) for the area. Expect a shareable order to cost more than a single fast-food meal but be reasonable for 2-3 people to split, similar to other casual Korean restaurants in Sokcho.
   - q: How long should I plan to spend here?
-    a: >-
-      Budget 45 minutes to an hour, including a possible wait at peak times; the
-      food itself is quick to eat once served.
+    a: Budget 45 minutes to an hour, including a possible wait at peak times; the food itself is quick to eat once served.
   - q: What's nearby to combine with a meal here?
-    a: >-
-      The Cheongchoho Lake walking paths and Sokcho Beach are both within easy
-      reach, making this a natural lunch or dinner stop before or after
-      exploring the lakeside or heading toward Seoraksan National Park.
-  - q: 'Is it better for lunch or dinner, or as a drinking spot?'
-    a: >-
-      It works for both — order it with rice as a full meal, or treat it as anju
-      (bar food) with beer or soju in the evening, which is a common way locals
-      enjoy dakgangjeong.
+    a: The Cheongchoho Lake walking paths and Sokcho Beach are both within easy reach, making this a natural lunch or dinner stop before or after exploring the lakeside or heading toward Seoraksan National Park.
+  - q: Is it better for lunch or dinner, or as a drinking spot?
+    a: It works for both. Order it with rice as a full meal, or treat it as anju (bar food) with beer or soju in the evening, which is a common way locals enjoy dakgangjeong.
 aiGenerated: true
 updatedDate: '2026-11-18'
 ---

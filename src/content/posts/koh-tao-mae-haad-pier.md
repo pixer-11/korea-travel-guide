@@ -1,10 +1,6 @@
 ---
 title: 'Mae Haad Pier: Koh Tao Travel Guide (4.1★)'
-description: >-
-  Mae Haad Pier is the main ferry terminal on Koh Tao, sitting in Mae Haad
-  village on the island's west coast, where catamarans and night boats connect
-  to Chumphon, Surat Thani, Koh Phangan and Koh Samui. 4.1★ (2,858 reviews) —
-  what visitors say, hours, and tips.
+description: Mae Haad Pier is the main ferry terminal on Koh Tao, sitting in Mae Haad village on the island's west coast, where catamarans and night boats connect to Chumphon, Surat Thani, Koh Phangan and Koh Samui. 4.1★ (2,858 reviews). What visitors say, hours, and tips.
 country: Thailand
 region: Koh Tao
 category: hidden-gem

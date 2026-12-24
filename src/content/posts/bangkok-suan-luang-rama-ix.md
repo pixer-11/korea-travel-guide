@@ -1,10 +1,6 @@
 ---
 title: 'Suan Luang Rama IX: Bangkok Travel Guide (4.7★)'
-description: >-
-  Suan Luang Rama IX, in Prawet district on Bangkok's eastern edge, is one of
-  the city's biggest and most beautifully landscaped public parks — a mix of
-  botanical gardens, a lake with paddle boats, jogging paths and playgrounds.
-  4.7★ (19,759 reviews) — what visitors say, hours, and tips.
+description: Suan Luang Rama IX, in Prawet district on Bangkok's eastern edge, is one of the city's biggest and most beautifully landscaped public parks — a mix of botanical gardens, a lake with paddle boats, jogging paths and playgrounds. 4.7★ (19,759 reviews). What visitors say, hours, and tips.
 country: Thailand
 region: Bangkok
 category: attraction

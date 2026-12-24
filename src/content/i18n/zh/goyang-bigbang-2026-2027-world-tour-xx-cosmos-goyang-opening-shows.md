@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: goyang-bigbang-2026-2027-world-tour-xx-cosmos-goyang-opening-shows
-srcHash: '3f7b85f50d40'
+srcHash: '40eb7dd43743'
 title: 'BIGBANG 2026-2027“XX: COSMOS”世界巡演高阳开幕场：演出须知（高阳）'
 description: '为纪念出道20周年，BIGBANG推出“XX: COSMOS”世界巡演，其中高阳综合运动场（Goyang Stadium）三场体育场演出的日程为2026年8月21日至23日。'
 quickAnswer: '为纪念出道20周年，BIGBANG推出“XX: COSMOS”世界巡演，其中高阳综合运动场（Goyang Stadium）三场体育场演出的日程为2026年8月21日至23日。离场馆最近的是首尔地铁3号线圆兴站（Wonheung Station）。'

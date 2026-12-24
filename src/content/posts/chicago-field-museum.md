@@ -1,8 +1,6 @@
 ---
 title: 'Field Museum: Chicago Travel Guide (4.7★)'
-description: >-
-  Go straight to the Field Museum at opening (9am) on a weekday and you'll get
-  Sue the T. 4.7★ (32,564 reviews) — what visitors say, hours, and tips.
+description: Go straight to the Field Museum at opening (9am) on a weekday and you'll get Sue the T. 4.7★ (32,564 reviews). What visitors say, hours, and tips.
 country: United States
 region: Chicago
 category: attraction
@@ -68,27 +66,15 @@ quickAnswer: >-
   arrive right at 9am or come after 4pm to move at your own pace.
 faq:
   - q: What is the Field Museum best known for?
-    a: >-
-      Sue, the largest and most complete Tyrannosaurus rex skeleton ever
-      discovered, along with its Ancient Egypt tomb exhibit and extensive
-      taxidermy and gem halls.
+    a: Sue, the largest and most complete Tyrannosaurus rex skeleton ever discovered, along with its Ancient Egypt tomb exhibit and extensive taxidermy and gem halls.
   - q: When is the quietest time to visit?
-    a: >-
-      Both weekdays and weekends are calmest between 9am and 5pm generally, with
-      the very first hour after opening being the least crowded moment overall.
+    a: Both weekdays and weekends are calmest between 9am and 5pm generally, with the very first hour after opening being the least crowded moment overall.
   - q: What time should I avoid on weekends?
-    a: >-
-      Try not to arrive between 11am and 4pm on weekends — that's when the
-      museum is busiest and lines form at popular exhibits like Sue's gallery.
+    a: Try not to arrive between 11am and 4pm on weekends. That's when the museum is busiest and lines form at popular exhibits like Sue's gallery.
   - q: How long should I plan to spend there?
-    a: >-
-      Most visitors need three to four hours to see the main halls comfortably;
-      add extra time if you're also visiting a special ticketed exhibit.
+    a: Most visitors need three to four hours to see the main halls comfortably; add extra time if you're also visiting a special ticketed exhibit.
   - q: How do I get to the Field Museum without a car?
-    a: >-
-      Take the CTA Red, Orange, or Green Line to Roosevelt station, or the
-      Roosevelt Road Metra stop, then walk about 15–20 minutes east across
-      Museum Campus, or catch the free campus shuttle bus.
+    a: Take the CTA Red, Orange, or Green Line to Roosevelt station, or the Roosevelt Road Metra stop, then walk about 15–20 minutes east across Museum Campus, or catch the free campus shuttle bus.
 aiGenerated: true
 updatedDate: '2026-12-01'
 ---
@@ -96,7 +82,7 @@ updatedDate: '2026-12-01'
 
 The moment you step through the north doors into Stanley Field Hall, the scale of the place hits you before you've read a single label. Skylights three stories up throw pale light down onto a cast of a titanosaur skeleton stretched almost the length of a football field, its neck curving up toward a mezzanine lined with totem poles. This is the Field Museum's great trick: it doesn't ease you in, it opens with a room built to make you feel small.
 
-Somewhere off to the side, in her own gallery now, is Sue (the largest, most complete T. rex skeleton ever found, 40 feet of fossil that the museum bought at auction in the 1990s and has anchored its identity around ever since). That single specimen, plus the sheer range of what's under this roof — Egyptian mummies, an underground "Underground Adventure" bug tunnel, taxidermied lions, meteorites, gemstones — is why the museum pulls well over 30,000 visitor reviews online with a rating that hovers near the top of the scale for big-city natural history museums.
+Somewhere off to the side, in her own gallery now, is Sue (the largest, most complete T. rex skeleton ever found, 40 feet of fossil that the museum bought at auction in the 1990s and has anchored its identity around ever since). That single specimen, plus the sheer range of what's under this roof (Egyptian mummies, an underground "Underground Adventure" bug tunnel, taxidermied lions, meteorites, gemstones), is why the museum pulls well over 30,000 visitor reviews online with a rating that hovers near the top of the scale for big-city natural history museums.
 
 ## Getting there
 

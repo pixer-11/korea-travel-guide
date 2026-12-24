@@ -1,10 +1,6 @@
 ---
 title: 'San Francisco Museum of Modern Art: Travel Guide (4.6★)'
-description: >-
-  SFMOMA sits at 151 3rd St in SoMa, a five-minute walk from the Powell St
-  BART/Muni station, and is easily worth a half-day given its seven floors of
-  contemporary and modern art. 4.6★ (16,739 reviews) — what visitors say, hours,
-  and tips.
+description: SFMOMA sits at 151 3rd St in SoMa, a five-minute walk from the Powell St BART/Muni station, and is easily worth a half-day given its seven floors of contemporary and modern art. 4.6★ (16,739 reviews). What visitors say, hours, and tips.
 country: United States
 region: San Francisco
 category: attraction
@@ -55,13 +51,7 @@ place:
 tags:
   - san francisco
   - museum
-quickAnswer: >-
-  SFMOMA sits at 151 3rd St in SoMa, a five-minute walk from the Powell St
-  BART/Muni station, and is easily worth a half-day given its seven floors of
-  contemporary and modern art. Go late in the day — the crowd data shows 5pm–6pm
-  is the quiet window on both weekdays and weekends — and avoid the 11am–5pm
-  weekend crush if you can. Check current hours and ticket prices online before
-  you go, since both shift seasonally.
+quickAnswer: SFMOMA sits at 151 3rd St in SoMa, a five-minute walk from the Powell St BART/Muni station, and is easily worth a half-day given its seven floors of contemporary and modern art. Go late in the day (the crowd data shows 5pm–6pm is the quiet window on both weekdays and weekends) and avoid the 11am–5pm weekend crush if you can. Check current hours and ticket prices online before you go, since both shift seasonally.
 faq:
   - q: How do I get to SFMOMA by public transit?
     a: >-

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: burabay-nature-museum
-srcHash: '3a423ca6a8eb'
+srcHash: '4189c229f2ea'
 title: 'Museo de la Naturaleza de Burabay: guía de viaje (4.4★)'
 description: A orillas del lago Burabay, en la región de Akmola, el Museo de la Naturaleza del pueblo de Burabay reúne la fauna y los paisajes del parque nacional, y conviene dedicarle una hora antes de salir hacia los lagos. Con 4.4★ (2,892 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: A orillas del lago Burabay, en la región de Akmola, el Museo de la Naturaleza del pueblo de Burabay está dedicado a la fauna y los paisajes del parque nacional. Lo ideal es dedicarle una hora antes de salir hacia los lagos. Tanto entre semana como en fin de semana, la franja más tranquila va de las 9:00 a las 11:00. Los sábados y domingos, procure no ir entre las 12:00 y las 18:00.

@@ -1,10 +1,6 @@
 ---
 title: 'Museo Internacional del Barroco: Puebla Travel Guide (4.7★)'
-description: >-
-  The Museo Internacional del Barroco sits on Atlixcáyotl 2501 in Puebla's
-  Reserva Territorial Atlixcáyotl, the newer Angelópolis side of the city, about
-  a 20 to 30 minute taxi ride from the historic centre. 4.7★ (12,128 reviews) —
-  what visitors say, hours, and tips.
+description: The Museo Internacional del Barroco sits on Atlixcáyotl 2501 in Puebla's Reserva Territorial Atlixcáyotl, the newer Angelópolis side of the city, about a 20 to 30 minute taxi ride from the historic centre. 4.7★ (12,128 reviews). What visitors say, hours, and tips.
 country: Mexico
 region: Puebla
 category: attraction

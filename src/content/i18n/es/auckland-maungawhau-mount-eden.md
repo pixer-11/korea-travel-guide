@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: auckland-maungawhau-mount-eden
-srcHash: '3fd6836b9031'
+srcHash: '0ce3fb6abb82'
 title: 'Maungawhau: guía de viaje de Auckland (4.7★)'
 description: 'En el barrio aucklandés de Mount Eden se alza Maungawhau / Mount Eden, un cono volcánico al que se sube en poco tiempo desde Mount Eden Road para asomarse a un profundo cráter cubierto de hierba y contemplar ambas bahías en una panorámica de 360 grados. 4.7★ (8,447 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: 'Maungawhau / Mount Eden es el cono volcánico del barrio de Mount Eden, en Auckland. Desde Mount Eden Road, una breve subida conduce hasta un hondo cráter tapizado de hierba y a una vista de 360 grados sobre las dos bahías. Como los coches particulares ya no pueden llegar a la cima, hay que subir a pie. Calcule entre 1 y 2 horas y consulte antes el horario vigente de apertura: esta semana el acceso abre a las 7am y cierra a las 8:30pm, pero el horario varía a lo largo del año.'

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: monza-palazzo-dell-arengario
-srcHash: 'e7f0f27c0fe7'
+srcHash: 'b0050792d9ef'
 title: 'Palazzo dell''Arengario: Guía de viaje de Monza (4,4★)'
 description: 'El Palazzo dell''Arengario es el antiguo ayuntamiento medieval de Monza, situado en Piazza Roma, justo donde Via Italia desemboca en el centro histórico. 4,4★ (3.130 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Palazzo dell'Arengario es el antiguo ayuntamiento medieval de Monza, situado en Piazza Roma, justo donde Via Italia desemboca en el centro histórico. Abre de martes a sábado (10.00-13.00 y 14.00-19.00) y los domingos de 10.00 a 20.00, y cierra los lunes; los fines de semana hay mucha afluencia desde las 11.00 hasta el cierre y la previsión no marca ninguna franja tranquila, así que conviene llegar a la apertura de las 10.00. Calcule entre 30 y 45 minutos, y combine la visita con un paseo por las calles medievales que lo rodean, ya que el propio edificio es la principal atracción.

@@ -1,10 +1,6 @@
 ---
 title: 'Museum of Anatolian Civilizations: Ankara Travel Guide'
-description: >-
-  The Museum of Anatolian Civilizations, set in a restored 15th-century Ottoman
-  bazaar in Ankara's Ulus/Kale district, holds one of the world's great
-  collections of Hittite, Phrygian and Neolithic artifacts. 4.8★ (18,156
-  reviews) — what visitors say, hours, and tips.
+description: The Museum of Anatolian Civilizations, set in a restored 15th-century Ottoman bazaar in Ankara's Ulus/Kale district, holds one of the world's great collections of Hittite, Phrygian and Neolithic artifacts. 4.8★ (18,156 reviews). What visitors say, hours, and tips.
 country: Turkey
 region: Ankara
 category: attraction
@@ -62,13 +58,7 @@ place:
 tags:
   - ankara
   - museum
-quickAnswer: >-
-  The Museum of Anatolian Civilizations, set in a restored 15th-century Ottoman
-  bazaar in Ankara's Ulus/Kale district, holds one of the world's great
-  collections of Hittite, Phrygian and Neolithic artifacts. Give it two to three
-  hours. It's open daily 8:30am–9pm (with a short break 6:45–7pm), and the
-  calmest time to go is a weekday evening between 7 and 9pm — weekends stay busy
-  from open to close, peaking noon to 6pm.
+quickAnswer: The Museum of Anatolian Civilizations, set in a restored 15th-century Ottoman bazaar in Ankara's Ulus/Kale district, holds one of the world's great collections of Hittite, Phrygian and Neolithic artifacts. Give it two to three hours. It's open daily 8:30am–9pm (with a short break 6:45–7pm), and the calmest time to go is a weekday evening between 7 and 9pm. Weekends stay busy from open to close, peaking noon to 6pm.
 faq:
   - q: How long should I spend at the Museum of Anatolian Civilizations?
     a: >-

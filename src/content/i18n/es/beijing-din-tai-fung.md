@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: beijing-din-tai-fung
-srcHash: '2bc70a1aff8a'
+srcHash: '146e2184d0be'
 title: 'Din Tai Fung: dónde comer en Pekín (4.5★)'
 description: El Din Tai Fung del distrito de Chaoyang, en Pekín, se encuentra en el 24 de Xinyuan Xili Zhongjie, cerca de Liangmaqiao. Tiene 4.5★ (107 reseñas). Aquí encontrará la opinión de los visitantes, el horario y algunos consejos.
 quickAnswer: El Din Tai Fung de Pekín está en el 24 de Xinyuan Xili Zhongjie, en el distrito de Chaoyang y cerca de Liangmaqiao. Esta casa taiwanesa de dumplings tiene precios medios, y el motivo de la visita son los xiaolongbao. Esta semana abre todos los días de 10:30am a 10:30pm. Para conseguir mesa sin las aglomeraciones de las horas punta, lo más sencillo es un almuerzo tardío a partir de las 2pm o una cena temprana.

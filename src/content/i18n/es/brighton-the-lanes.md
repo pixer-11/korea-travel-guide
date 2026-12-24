@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: brighton-the-lanes
-srcHash: 'c50ad00d79e3'
+srcHash: 'd05c9359f9f9'
 title: 'The Lanes: guía de viaje de Brighton (4.6★)'
 description: 'En pleno centro de Brighton, entre North Street y el paseo marítimo, The Lanes forma una maraña de callejones estrechos conocidos como twittens. 4.6★ (119 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En pleno centro de Brighton, entre North Street y el paseo marítimo, The Lanes forma una maraña de callejones estrechos que aquí llaman twittens. Su trazado reproduce el de Brighthelmstone, la antigua villa de pescadores, y en el corazón del barrio se abre la pequeña Brighton Square. Para recorrerlo a pie bastan entre una y dos horas. Desde la estación de Brighton se llega en 10 a 15 minutos cuesta abajo, y tanto el Pabellón Real (Royal Pavilion) como la playa quedan a pocos minutos.

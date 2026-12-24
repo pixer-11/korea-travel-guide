@@ -1,9 +1,6 @@
 ---
 title: 'Central Market: Kuala Lumpur Travel Guide (4.4★)'
-description: >-
-  Central Market sits at the edge of Kuala Lumpur City Centre, a two-storey art
-  deco building painted pale blue that's been selling crafts and souvenirs since
-  the 1980s. 4.4★ (62,385 reviews) — what visitors say, hours, and tips.
+description: Central Market sits at the edge of Kuala Lumpur City Centre, a two-storey art deco building painted pale blue that's been selling crafts and souvenirs since the 1980s. 4.4★ (62,385 reviews). What visitors say, hours, and tips.
 country: Malaysia
 region: Kuala Lumpur
 category: hidden-gem

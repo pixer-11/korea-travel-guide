@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cusco-mirador-de-san-cristobal
-srcHash: '7b8a83586a56'
+srcHash: '89a511a6c712'
 title: 'Mirador de Sán Cristobal: guía de viaje de Cusco (4.7★)'
 description: En la ladera de San Cristóbal, en Cusco (dirección F2PC+J52, Don Bosco), el Mirador de Sán Cristobal es un mirador al aire libre desde el que se dominan los tejados rojos hasta la Plaza de Armas. Tiene 4.7★ (787 reseñas). Aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
 quickAnswer: En la ladera de San Cristóbal, en Cusco (dirección F2PC+J52, Don Bosco), el Mirador de Sán Cristobal es un mirador al aire libre desde el que se dominan los tejados rojos hasta la Plaza de Armas. Según Google, abre actualmente las 24 horas. Tanto entre semana como el fin de semana, la franja más tranquila va de 7am a 8am. Los fines de semana conviene evitar el tramo de 10am–11pm, que es el de mayor afluencia.

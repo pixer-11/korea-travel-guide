@@ -1,6 +1,6 @@
 ---
 title: "Noodles Street: Where to Eat in Brighton (4.9★)"
-description: "Noodles Street is a moderately priced noodle shop at 14 London Road in Brighton, at the southern end of the street near The Level and St Peter's Church. 4.9★ (290 reviews) — what visitors say, hours, and tips."
+description: Noodles Street is a moderately priced noodle shop at 14 London Road in Brighton, at the southern end of the street near The Level and St Peter's Church. 4.9★ (290 reviews). What visitors say, hours, and tips.
 country: "United Kingdom"
 region: "Brighton"
 category: "restaurant"

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: quebec-city-notre-dame-de-quebec-basilica-cathedral
-srcHash: 'e07591b8db74'
+srcHash: '57dcc49e0f95'
 title: 'Basílica-catedral de Notre-Dame de Québec: guía de viaje de la ciudad de Quebec'
 description: En el número 16 de la Rue De Buade, en la Ciudad Alta del Viejo Quebec y a dos minutos a pie del Château Frontenac, se alza la basílica-catedral de Notre-Dame de Québec. Con una valoración de 4.7★ (4,663 reseñas), le contamos qué opinan los visitantes, cuáles son sus horarios y qué consejos conviene tener en cuenta.
 quickAnswer: En el número 16 de la Rue De Buade, en plena Ciudad Alta del Viejo Quebec, se encuentra la basílica-catedral de Notre-Dame de Québec, a solo dos minutos a pie del Château Frontenac. Para recorrer la nave dorada y la cripta donde reposan obispos y gobernadores de Nueva Francia, calcule entre 30 y 60 minutos. Actualmente abre a las 7:30am de lunes a sábado y a las 8am los domingos. Como los horarios varían según la temporada, consulte el sitio oficial antes de ir.

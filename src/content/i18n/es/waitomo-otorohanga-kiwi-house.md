@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: waitomo-otorohanga-kiwi-house
-srcHash: 'a1889a86505e'
+srcHash: 'c2ff3990ff9a'
 title: 'Otorohanga Kiwi House: guía de viaje de Waitomo (4.3★)'
 description: El Otorohanga Kiwi House se encuentra en 20 Alex Telfer Drive, en Ōtorohanga, una localidad de la State Highway 3 situada a unos 15 minutos en coche al norte de las cuevas de Waitomo. Con 4.3★ (2,293 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
 quickAnswer: El Otorohanga Kiwi House se encuentra en 20 Alex Telfer Drive, en Ōtorohanga, una localidad de la State Highway 3 situada a unos 15 minutos en coche al norte de las cuevas de Waitomo. Cuenta con casas nocturnas de kiwis y un gran aviario que se recorre a pie entre senderos y estanques, y a lo largo del día se ofrecen charlas y sesiones de alimentación. Conviene reservar entre una y dos horas para la visita. El horario actual es de 9am–5pm, pero le recomendamos consultar la web oficial antes de ir.

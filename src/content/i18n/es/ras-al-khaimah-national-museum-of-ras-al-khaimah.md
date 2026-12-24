@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: ras-al-khaimah-national-museum-of-ras-al-khaimah
-srcHash: '6f6523a28eaf'
+srcHash: '2e1da26bfba8'
 title: 'Museo Nacional de Ras Al Khaimah: Guía de viaje (4,3★)'
 description: 'El Museo Nacional de Ras Al Khaimah ocupa el antiguo fuerte de los Qawasim en el casco antiguo de RAK (Old Town), abierto de martes a domingo de 8:00 a 18:00 (cerrado los lunes). 4,3★ (1.636 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Museo Nacional de Ras Al Khaimah ocupa el antiguo fuerte de los Qawasim en el casco antiguo de RAK (Old Town), abierto de martes a domingo de 8:00 a 18:00 (cerrado los lunes). Conviene reservar entre 45 y 60 minutos para recorrer sus salas de bloques de coral, dedicadas a las herramientas de perlería, las armas y la arqueología. Lo mejor es ir temprano en una mañana de entre semana, cuando el patio todavía está tranquilo y la luz aún no ha convertido los muros de piedra en un horno.
@@ -41,7 +41,7 @@ Aparcar cerca del fuerte es fácil y gratuito. Una vez dentro, el recorrido sigu
 
 ## Qué se ve realmente dentro
 
-El recorrido empieza en el patio, donde viejos cañones y anclas descansan al aire libre, oxidados y medio devorados por las sombras mientras el sol se desplaza sobre los muros. Las escaleras de la torre de vigilancia son empinadas y estrechas —conviene cuidar la cabeza en los vanos bajos, un recordatorio de que estas salas se construyeron para cumplir una función, no para el turismo.
+El recorrido empieza en el patio, donde viejos cañones y anclas descansan al aire libre, oxidados y medio devorados por las sombras mientras el sol se desplaza sobre los muros. Las escaleras de la torre de vigilancia son empinadas y estrechas. Conviene cuidar la cabeza en los vanos bajos, un recordatorio de que estas salas se construyeron para cumplir una función, no para el turismo.
 
 En el interior, la galería de arqueología repasa el papel de Julfar como puerto comercial a lo largo de varios siglos, con fragmentos de cerámica y monedas rescatados de las excavaciones cercanas. Otra sala conserva los objetos personales de la familia gobernante: joyas de plata, armas ceremoniales y fotografías en blanco y negro del fuerte antes de su restauración.
 

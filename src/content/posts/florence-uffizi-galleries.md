@@ -43,39 +43,18 @@ place:
 tags:
   - florence
   - Uffizi Gallery
-quickAnswer: >-
-  Book a timed-entry ticket online well in advance, arrive at your slot rather
-  than early, and head straight for the Botticelli rooms before the mid-morning
-  crush arrives. The Uffizi is one of the most visited museums on earth (rated
-  4.7 from over 93,000 reviews), so the walk-up line at Piazzale degli Uffizi 6
-  can run over an hour without a reservation — skip it by pre-booking.
+quickAnswer: Book a timed-entry ticket online well in advance, arrive at your slot rather than early, and head straight for the Botticelli rooms before the mid-morning crush arrives. The Uffizi is one of the most visited museums on earth (rated 4.7 from over 93,000 reviews), so the walk-up line at Piazzale degli Uffizi 6 can run over an hour without a reservation. Skip it by pre-booking.
 faq:
   - q: Do I need to book Uffizi tickets in advance?
-    a: >-
-      Yes — walk-up lines at Piazzale degli Uffizi 6 routinely exceed an hour.
-      Reserve a timed-entry slot through the official online booking system
-      before you arrive.
+    a: Yes, walk-up lines at Piazzale degli Uffizi 6 routinely exceed an hour. Reserve a timed-entry slot through the official online booking system before you arrive.
   - q: How long should I spend at the Uffizi?
-    a: >-
-      Plan on two to three hours minimum to see the highlights (Botticelli,
-      Leonardo, the Tribuna, Michelangelo's Doni Tondo); art lovers often stay
-      half a day.
+    a: Plan on two to three hours minimum to see the highlights (Botticelli, Leonardo, the Tribuna, Michelangelo's Doni Tondo); art lovers often stay half a day.
   - q: What's the quietest time to visit?
-    a: >-
-      Right at opening or in the final ninety minutes before closing tends to be
-      calmest; weekday mornings in the November-February off-season are the
-      quietest overall, while midday on weekends in spring and early summer is
-      the busiest.
+    a: Right at opening or in the final ninety minutes before closing tends to be calmest; weekday mornings in the November-February off-season are the quietest overall, while midday on weekends in spring and early summer is the busiest.
   - q: How do I get to the Uffizi from Florence's train station?
-    a: >-
-      It's roughly a 12-15 minute walk from Firenze Santa Maria Novella station,
-      heading through the historic center past Piazza della Signoria; there's no
-      metro line, so walking or a short taxi ride is standard.
+    a: It's roughly a 12-15 minute walk from Firenze Santa Maria Novella station, heading through the historic center past Piazza della Signoria; there's no metro line, so walking or a short taxi ride is standard.
   - q: What's nearby the Uffizi worth combining with a visit?
-    a: >-
-      The Ponte Vecchio and Palazzo Vecchio are both a couple of minutes' walk
-      away; the Accademia Gallery (home to Michelangelo's David) is a popular
-      pairing but needs its own separate ticket.
+    a: The Ponte Vecchio and Palazzo Vecchio are both a couple of minutes' walk away; the Accademia Gallery (home to Michelangelo's David) is a popular pairing but needs its own separate ticket.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-03'

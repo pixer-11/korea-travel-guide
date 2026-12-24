@@ -1,6 +1,6 @@
 ---
 title: 'Il Presidente: Hong Kong Travel Guide'
-description: 'Il Presidente in Hong Kong, Hong Kong — a new/trending spot: what it is, where it is, and how to visit.'
+description: Il Presidente is the buzzy new Italian restaurant and bar from the Trattoria Felino team, tucked into Hong Kong's dining scene with a sunset-toned, 1980s-Italy-inspired room and chef Marcello Scognamiglio's "new classic" regional cooking.
 country: Hong Kong
 region: Hong Kong
 category: trendy
@@ -11,7 +11,7 @@ tags:
 quickAnswer: Il Presidente is the buzzy new Italian restaurant and bar from the Trattoria Felino team, tucked into Hong Kong's dining scene with a sunset-toned, 1980s-Italy-inspired room and chef Marcello Scognamiglio's "new classic" regional cooking. Go for dinner or a late-evening cocktail rather than lunch, and book ahead since it's one of the city's most talked-about openings right now. Confirm current hours and reservation policy directly before you go, as details shift fast on new openings like this.
 faq:
   - q: Do I need a reservation for Il Presidente?
-    a: Yes — as one of Hong Kong's buzziest new Italian openings, tables move fast, especially Thursday to Saturday nights. Book ahead online or by phone rather than walking in.
+    a: Yes, as one of Hong Kong's buzziest new Italian openings, tables move fast, especially Thursday to Saturday nights. Book ahead online or by phone rather than walking in.
   - q: What kind of food does Il Presidente serve?
     a: Chef Marcello Scognamiglio's 'new classic' take on regional Italian dishes, from the team behind Trattoria Felino. Specific menu items and prices should be confirmed directly since this is a newly opened venue.
   - q: What's the vibe and dress code?

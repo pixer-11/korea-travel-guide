@@ -1,10 +1,6 @@
 ---
 title: 'Fukuoka City Science Museum: Travel Guide (4.2★)'
-description: >-
-  The Fukuoka City Science Museum in Ropponmatsu, Chuo Ward, is a hands-on
-  museum and planetarium covering space, life sciences and the environment
-  across several floors. 4.2★ (3,574 reviews) — what visitors say, hours, and
-  tips.
+description: The Fukuoka City Science Museum in Ropponmatsu, Chuo Ward, is a hands-on museum and planetarium covering space, life sciences and the environment across several floors. 4.2★ (3,574 reviews). What visitors say, hours, and tips.
 country: Japan
 region: Fukuoka
 category: attraction

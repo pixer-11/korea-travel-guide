@@ -1,6 +1,6 @@
 ---
 title: "Joan of Arc Garden: Quebec City Travel Guide (4.7★)"
-description: "Joan of Arc Garden (Jardin Jeanne-d'Arc) is a formal flower garden on the edge of the Plains of Abraham, just off Grande Allée in Quebec City, about a 15-minute walk from the Saint-Louis Gate of the old walled city. 4.7★ (871 reviews) — what visitors say, hours, and tips."
+description: Joan of Arc Garden (Jardin Jeanne-d'Arc) is a formal flower garden on the edge of the Plains of Abraham, just off Grande Allée in Quebec City, about a 15-minute walk from the Saint-Louis Gate of the old walled city. 4.7★ (871 reviews). What visitors say, hours, and tips.
 country: "Canada"
 region: "Quebec City"
 category: "attraction"

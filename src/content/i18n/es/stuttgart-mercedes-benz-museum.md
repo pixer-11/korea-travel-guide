@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: stuttgart-mercedes-benz-museum
-srcHash: 'bce7f4be684e'
+srcHash: '017e9b490bbd'
 title: 'Museo Mercedes-Benz: guía de viaje de Stuttgart (4.8★)'
 description: El Museo Mercedes-Benz se encuentra en Mercedesstraße 100, en el barrio de Stuttgart-Bad Cannstatt, junto al Mercedes-Benz Arena, y abre de martes a domingo de 9am a 6pm. Con 4.8★ (57,134 reseñas), le contamos qué opinan los visitantes, sus horarios y algunos consejos.
 quickAnswer: El Museo Mercedes-Benz se encuentra en Mercedesstraße 100, en Stuttgart-Bad Cannstatt, junto al Mercedes-Benz Arena. Abre de martes a domingo de 9am a 6pm y cierra los lunes. Los fines de semana, la mayor afluencia se concentra entre las 11am y las 5pm. Si va en sábado o domingo, preséntese a las 9am; si puede, elija un día laborable y resérvese entre tres y cuatro horas.

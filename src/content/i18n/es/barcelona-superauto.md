@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: barcelona-superauto
-srcHash: '4ebae47109f9'
+srcHash: '80aa90bb94e5'
 title: 'Superauto: guía de viaje de Barcelona'
-description: 'Superauto, en Barcelona (España), es uno de los locales nuevos de los que más se habla: qué es, dónde está y cómo visitarlo.'
+description: Superauto es un restaurante abierto todo el día en la Izquierda del Eixample (Eixample Esquerra), en Barcelona, instalado en el antiguo garaje Auto Rosellón.
 quickAnswer: Superauto es un restaurante abierto todo el día en la Izquierda del Eixample (Eixample Esquerra), en Barcelona, instalado en el antiguo garaje Auto Rosellón. Al frente están los chefs Ronit Stern y Rafael Campos, que proponen una carta libre, con influencias de todo el mundo y acompañada de vinos naturales, desde un desayuno poco convencional hasta la cena. Desde su apertura atrae a mucho público, así que conviene consultar el horario vigente y reservar con antelación.
 faq:
   - q: ¿Dónde se encuentra exactamente Superauto?

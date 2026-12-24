@@ -1,10 +1,6 @@
 ---
 title: 'Thian Hock Keng Temple: Tiong Bahru Travel Guide (4.5★)'
-description: >-
-  Thian Hock Keng Temple sits on Telok Ayer Street, a short walk from Tanjong
-  Pagar and Telok Ayer MRT stations, not actually in Tiong Bahru proper despite
-  the regional listing. 4.5★ (2,426 reviews) — what visitors say, hours, and
-  tips.
+description: Thian Hock Keng Temple sits on Telok Ayer Street, a short walk from Tanjong Pagar and Telok Ayer MRT stations, not actually in Tiong Bahru proper despite the regional listing. 4.5★ (2,426 reviews). What visitors say, hours, and tips.
 country: Singapore
 region: Tiong Bahru
 category: attraction

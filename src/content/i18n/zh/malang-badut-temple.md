@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: malang-badut-temple
-srcHash: '95bdf6784585'
+srcHash: 'b87807adb014'
 title: 巴杜特神庙：玛琅旅行指南（4.6★）
 description: 巴杜特神庙位于爪哇玛琅市中心以西约20分钟车程的达乌区Karangwidoro村，评分4.6★（1,787条评价）。本文汇总游客评价、开放时间与实用贴士。
 quickAnswer: 巴杜特神庙（Candi Badut）坐落在达乌区（Dau）的Karangwidoro村，从爪哇玛琅（Malang）市中心向西驱车约20分钟即到。这里是爪哇已知最古老的印度教神庙之一，1921年出土，1927年修复完成。入场只需象征性地交一点门票钱。游览安排30-45分钟就够了。这里游人稀少，气氛安静低调，算不上热门景点。

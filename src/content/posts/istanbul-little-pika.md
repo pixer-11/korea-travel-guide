@@ -1,6 +1,6 @@
 ---
 title: 'Little Pika: Istanbul Travel Guide'
-description: 'Little Pika in Istanbul, Turkey — a new/trending spot: what it is, where it is, and how to visit.'
+description: Little Pika is a Japanese tapas bar in Suadiye, on Istanbul's Asian side, built around Spanish-style small-plate dining reimagined with Japanese ingredients.
 country: Turkey
 region: Istanbul
 category: trendy

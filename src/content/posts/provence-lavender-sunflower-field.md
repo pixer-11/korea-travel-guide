@@ -45,32 +45,15 @@ quickAnswer: >-
   themselves.
 faq:
   - q: How do I get to the Valensole lavender and sunflower fields without a car?
-    a: >-
-      It's difficult — there's no train or direct bus service to the outlying
-      fields. Most visitors rent a car from Aix-en-Provence or Marseille
-      Provence Airport, or book a small-group lavender tour that departs from
-      Aix or Marseille in July.
+    a: It's difficult. There's no train or direct bus service to the outlying fields. Most visitors rent a car from Aix-en-Provence or Marseille Provence Airport, or book a small-group lavender tour that departs from Aix or Marseille in July.
   - q: When exactly is peak bloom?
-    a: >-
-      Lavender generally peaks from late June through mid-July, with harvest
-      typically finishing by early August. Sunflowers tend to peak in July, so
-      late June to mid-July is the best window to see both blooming together,
-      though exact dates shift yearly with weather.
+    a: Lavender generally peaks from late June through mid-July, with harvest typically finishing by early August. Sunflowers tend to peak in July, so late June to mid-July is the best window to see both blooming together, though exact dates shift yearly with weather.
   - q: Is there an entrance fee to see the fields?
-    a: >-
-      This is working farmland, not a paid attraction, so there's typically no
-      entrance fee to view fields from public roads or margins. Always stay off
-      planted rows out of respect for the farmers' livelihood.
+    a: This is working farmland, not a paid attraction, so there's typically no entrance fee to view fields from public roads or margins. Always stay off planted rows out of respect for the farmers' livelihood.
   - q: How much time should I budget?
-    a: >-
-      Plan 45 minutes to an hour at the fields themselves, plus travel time.
-      Most visitors combine it with a half- or full-day loop through Valensole
-      village, Riez, and optionally the Gorges du Verdon.
+    a: Plan 45 minutes to an hour at the fields themselves, plus travel time. Most visitors combine it with a half- or full-day loop through Valensole village, Riez, and optionally the Gorges du Verdon.
   - q: What's the best time of day to visit for photos?
-    a: >-
-      Sunrise or the two hours before sunset give the softest light and smallest
-      crowds; midday sun is harsh and the heat among the rows can be intense in
-      July.
+    a: Sunrise or the two hours before sunset give the softest light and smallest crowds; midday sun is harsh and the heat among the rows can be intense in July.
 aiGenerated: true
 updatedDate: '2026-11-05'
 ---

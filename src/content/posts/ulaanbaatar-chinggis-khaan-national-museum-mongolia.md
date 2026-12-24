@@ -1,6 +1,6 @@
 ---
 title: "Chinggis Khaan National Museum Mongolia: Ulaanbaatar Travel Guide"
-description: "The Chinggis Khaan National Museum Mongolia sits on Sambuu Street in central Ulaanbaatar, a short walk north-west of Sükhbaatar Square, and is the city's big museum of the steppe empires and the Mongol Empire. 4.5★ (1,900 reviews) — what visitors say, hours, and tips."
+description: The Chinggis Khaan National Museum Mongolia sits on Sambuu Street in central Ulaanbaatar, a short walk north-west of Sükhbaatar Square, and is the city's big museum of the steppe empires and the Mongol Empire. 4.5★ (1,900 reviews). What visitors say, hours, and tips.
 country: "Mongolia"
 region: "Ulaanbaatar"
 category: "attraction"

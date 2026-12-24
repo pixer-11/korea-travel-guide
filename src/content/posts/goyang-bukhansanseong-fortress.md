@@ -1,6 +1,6 @@
 ---
 title: "Bukhansanseong Fortress: Goyang Travel Guide (4.5★)"
-description: "Bukhansanseong Fortress in Goyang is the 1700s mountain-wall circuit that climbs the northern side of Bukhansan National Park, reachable by bus to the Bukhansanseong trailhead in Bukhan-dong, Deogyang-gu. 4.5★ (865 reviews) — what visitors say, hours, and tips."
+description: Bukhansanseong Fortress in Goyang is the 1700s mountain-wall circuit that climbs the northern side of Bukhansan National Park, reachable by bus to the Bukhansanseong trailhead in Bukhan-dong, Deogyang-gu. 4.5★ (865 reviews). What visitors say, hours, and tips.
 country: "South Korea"
 region: "Goyang"
 category: "attraction"

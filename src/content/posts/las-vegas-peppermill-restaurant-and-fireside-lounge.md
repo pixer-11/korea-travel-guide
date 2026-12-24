@@ -74,40 +74,18 @@ place:
 tags:
   - las vegas
   - local restaurant
-quickAnswer: >-
-  Peppermill Restaurant and Fireside Lounge, at 2985 Las Vegas Blvd S, is a
-  classic Strip diner-and-lounge combo best known for its fire-pit cocktail
-  lounge and oversized portions. Go right at opening — 7am to 8am is the calmest
-  window every day of the week, since the place is otherwise busy from
-  mid-morning until nearly midnight on weekends. It's open 24 hours Thursday
-  through Sunday, so a 2am booth is also a real option.
+quickAnswer: Peppermill Restaurant and Fireside Lounge, at 2985 Las Vegas Blvd S, is a classic Strip diner-and-lounge combo best known for its fire-pit cocktail lounge and oversized portions. Go right at opening. 7am to 8am is the calmest window every day of the week, since the place is otherwise busy from mid-morning until nearly midnight on weekends. It's open 24 hours Thursday through Sunday, so a 2am booth is also a real option.
 faq:
   - q: What are the quietest hours to visit?
-    a: >-
-      Foot-traffic data shows 7am–8am is the calmest window every day of the
-      week, including weekends. Weekends stay busy from mid-morning until around
-      11pm, so avoid that stretch if you want a booth without waiting.
+    a: Foot-traffic data shows 7am–8am is the calmest window every day of the week, including weekends. Weekends stay busy from mid-morning until around 11pm, so avoid that stretch if you want a booth without waiting.
   - q: Is Peppermill open late or 24 hours?
-    a: >-
-      Thursday through Sunday it's open 24 hours. Monday and Tuesday it runs
-      7am–2am, and Wednesday it closes earlier, at midnight — check before
-      planning a very late visit early in the week.
+    a: Thursday through Sunday it's open 24 hours. Monday and Tuesday it runs 7am–2am, and Wednesday it closes earlier, at midnight. Check before planning a very late visit early in the week.
   - q: How do I get to Peppermill without a car?
-    a: >-
-      It's at 2985 Las Vegas Blvd S, across from the Fashion Show Mall and a
-      short walk from Wynn, Encore, Treasure Island, and Circus Circus.
-      Rideshare is the easiest option if you're coming from farther down the
-      Strip.
+    a: It's at 2985 Las Vegas Blvd S, across from the Fashion Show Mall and a short walk from Wynn, Encore, Treasure Island, and Circus Circus. Rideshare is the easiest option if you're coming from farther down the Strip.
   - q: Is it expensive?
-    a: >-
-      It's mid-range for the Strip — not a cheap diner, but well below the price
-      of the resort tasting-menu restaurants nearby. Portions are large enough
-      that sharing a plate is common.
+    a: It's mid-range for the Strip, not a cheap diner, but well below the price of the resort tasting-menu restaurants nearby. Portions are large enough that sharing a plate is common.
   - q: Do I need a reservation for the Fireside Lounge?
-    a: >-
-      No, it's walk-in seating. Since it's consistently very popular, going
-      right at opening (7am) or later at night gives you the best shot at a
-      booth by the fire pit without a wait.
+    a: No, it's walk-in seating. Since it's consistently very popular, going right at opening (7am) or later at night gives you the best shot at a booth by the fire pit without a wait.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-13'

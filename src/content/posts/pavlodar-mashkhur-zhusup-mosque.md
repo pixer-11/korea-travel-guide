@@ -1,6 +1,6 @@
 ---
 title: "Mashkhur Zhusup Mosque: Pavlodar Travel Guide (4.9★)"
-description: "Mashkhur Zhusup Mosque is Pavlodar's main mosque and the city's best-known landmark, at Makhmet Qayyrbayev St 107 in central Pavlodar, a short ride or walk from the Irtysh embankment. 4.9★ (1,923 reviews) — what visitors say, hours, and tips."
+description: Mashkhur Zhusup Mosque is Pavlodar's main mosque and the city's best-known landmark, at Makhmet Qayyrbayev St 107 in central Pavlodar, a short ride or walk from the Irtysh embankment. 4.9★ (1,923 reviews). What visitors say, hours, and tips.
 country: "Kazakhstan"
 region: "Pavlodar"
 category: "attraction"

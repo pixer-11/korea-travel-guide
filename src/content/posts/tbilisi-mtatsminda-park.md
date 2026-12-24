@@ -1,6 +1,6 @@
 ---
 title: "Mtatsminda Park: Tbilisi Travel Guide (4.6★)"
-description: "Mtatsminda Park in Tbilisi sits on the summit of Mount Mtatsminda, above the Sololaki and Old Tbilisi districts, and the classic way up is the funicular from Daniel Chonkadze Street. 4.6★ (26,740 reviews) — what visitors say, hours, and tips."
+description: Mtatsminda Park in Tbilisi sits on the summit of Mount Mtatsminda, above the Sololaki and Old Tbilisi districts, and the classic way up is the funicular from Daniel Chonkadze Street. 4.6★ (26,740 reviews). What visitors say, hours, and tips.
 country: "Georgia"
 region: "Tbilisi"
 category: "attraction"

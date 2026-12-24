@@ -1,10 +1,6 @@
 ---
 title: 'Central-Mid-Levels Escalators: Travel Guide (4.1★)'
-description: >-
-  The Central-Mid-Levels Escalators are the world's longest outdoor covered
-  escalator system — 800 metres of linked escalators and moving walkways
-  climbing from Central up through Soho into the Mid-Levels. 4.1★ (10,737
-  reviews) — what visitors say, hours, and tips.
+description: The Central-Mid-Levels Escalators are the world's longest outdoor covered escalator system — 800 metres of linked escalators and moving walkways climbing from Central up through Soho into the Mid-Levels. 4.1★ (10,737 reviews). What visitors say, hours, and tips.
 country: Hong Kong
 region: Central
 category: hidden-gem

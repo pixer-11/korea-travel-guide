@@ -1,6 +1,6 @@
 ---
 title: "King Kong Hill: Mount Bromo Travel Guide (4.7★)"
-description: "King Kong Hill is a free-standing sunrise viewpoint above Cemoro Lawang, the village on the rim of the Tengger caldera at Mount Bromo, and you can reach it on foot from the village in the dark or by jeep. 4.7★ (3,989 reviews) — what visitors say, hours, and tips."
+description: King Kong Hill is a free-standing sunrise viewpoint above Cemoro Lawang, the village on the rim of the Tengger caldera at Mount Bromo, and you can reach it on foot from the village in the dark or by jeep. 4.7★ (3,989 reviews). What visitors say, hours, and tips.
 country: "Indonesia"
 region: "Mount Bromo"
 category: "attraction"

@@ -1,6 +1,6 @@
 ---
 title: "Mosque of Ibn Tulun: Cairo Travel Guide (4.7★)"
-description: "The Mosque of Ibn Tulun sits in Cairo's Sayyida Zeinab district, a short taxi ride from the Citadel. 4.7★ (5,375 reviews) — what visitors say, hours, and tips."
+description: The Mosque of Ibn Tulun sits in Cairo's Sayyida Zeinab district, a short taxi ride from the Citadel. 4.7★ (5,375 reviews). What visitors say, hours, and tips.
 country: "Egypt"
 region: "Cairo"
 category: "hidden-gem"

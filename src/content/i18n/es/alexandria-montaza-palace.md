@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: alexandria-montaza-palace
-srcHash: '365e91229db1'
+srcHash: '526b85f5c472'
 title: 'Palacio de Montaza: guía de viaje de Alejandría (4.5★)'
 description: En el barrio de Montaza, al final de la Corniche de Alejandría por el este, se alza el Palacio de Montaza. Con 4.5★ (19,147 reseñas), le contamos qué opinan los visitantes, sus horarios y algunos consejos.
 quickAnswer: En el barrio de Montaza, justo donde termina la Corniche de Alejandría por el este, se encuentra el Palacio de Montaza. El edificio solo puede contemplarse desde fuera. Lo que de verdad merece la visita son sus extensos jardines junto al mar, sus calas y su puente. Calcule entre dos y tres horas. Por ahora las puertas abren a las 8 a. m. y cierran a medianoche, y esta semana el viernes figura como abierto las 24 horas. Como el horario del parque varía a lo largo del año, conviene comprobarlo si piensa ir tarde.

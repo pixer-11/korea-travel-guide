@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: xi-an-shaanxi-history-museum
-srcHash: '921daa8dd16e'
+srcHash: '4cbcda110989'
 title: 'Museo de Historia de Shaanxi: guía de viaje de Xi''an (4.3★)'
 description: 'El Museo de Historia de Shaanxi se encuentra en la avenida Xiaozhai Este, en el distrito de Yanta de Xi''an, a poca distancia a pie al norte de la Gran Pagoda de la Oca Salvaje. 4.3★ (611 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: El Museo de Historia de Shaanxi se encuentra en la avenida Xiaozhai Este, en el distrito de Yanta de Xi'an, a poca distancia a pie al norte de la Gran Pagoda de la Oca Salvaje. Conviene reservar con antelación una franja horaria de entrada con el pasaporte y dedicarle media jornada. Actualmente abre de martes a domingo, de 8am–6pm, y cierra los lunes.

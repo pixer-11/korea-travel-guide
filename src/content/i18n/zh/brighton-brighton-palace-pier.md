@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: brighton-brighton-palace-pier
-srcHash: 'e784d42f704b'
+srcHash: '71377779a44e'
 title: 布莱顿皇宫码头旅行指南（4.4★）
 description: 布莱顿皇宫码头位于老斯坦因南端的马德拉大道，从布莱顿站一路下坡走到海边约需15到20分钟。4.4★（37,519条评价），本文汇总游客评价、开放时间和实用贴士。
 quickAnswer: 布莱顿皇宫码头（Brighton Palace Pier）位于老斯坦因（Old Steine）南端的马德拉大道（Madeira Drive），从布莱顿站一路下坡步行到海边，大约需要15到20分钟。码头周一至周五上午10点至晚上9点开放，周末延长到晚上10点。想在栈道上走得宽松些，可以上午10点开门时就到。也可以傍晚前来，看灯火亮起。冬季的黄昏还能看到椋鸟群。

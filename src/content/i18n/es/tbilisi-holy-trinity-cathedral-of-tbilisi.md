@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tbilisi-holy-trinity-cathedral-of-tbilisi
-srcHash: '770b833a3aeb'
+srcHash: 'fa7b33382b81'
 title: 'Catedral de la Santísima Trinidad de Tiflis: guía de viaje (4.8★)'
 description: Conocida en la ciudad como Sameba, la Catedral de la Santísima Trinidad de Tiflis se alza sobre la colina de Elías, en el barrio de Avlabari, a unos 10 minutos cuesta arriba de la estación de metro Avlabari (Línea 1). Con 4.8★ (17,022 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
 quickAnswer: Sameba, como llaman en Tiflis a la Catedral de la Santísima Trinidad, ocupa lo alto de la colina de Elías (Elia), en el barrio de Avlabari. Desde la estación de metro Avlabari (Línea 1) se llega en unos 10 minutos de subida a pie. Actualmente abre de lunes a viernes de 7am–10pm y los fines de semana de 7am–9pm. Calcule entre 45–90 minutos para la visita y no olvide cubrirse hombros y rodillas antes de entrar.

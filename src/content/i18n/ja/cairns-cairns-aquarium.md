@@ -1,7 +1,7 @@
 ---
 lang: ja
 slug: cairns-cairns-aquarium
-srcHash: 'b96c9a0572af'
+srcHash: 'a3b3db4bd0db'
 title: ケアンズ水族館 旅行ガイド（4.6★）
 description: ケアンズ水族館（Cairns Aquarium）は、エスプラネードから歩いてすぐの5 Florence St, Cairns Cityにあります。内陸の川からサンゴ礁まで9つの生態系を再現し、16,000点以上の生き物を展示しています。評価は4.6★（7,466件のレビュー）です。訪れた人の声、営業時間、見学のコツをご紹介します。
 quickAnswer: ケアンズ水族館（Cairns Aquarium）は、エスプラネードから歩いてすぐの5 Florence St, Cairns Cityにあります。内陸の川からサンゴ礁まで9つの生態系を再現し、16,000点以上の生き物を展示しています。当サイトの混雑データでは、館内が比較的すいているのは午前9時30分〜午後3時30分です。週末は午前11時〜午後2時に最も混み合うため、この時間帯は避けることをおすすめします。

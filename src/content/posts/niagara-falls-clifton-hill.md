@@ -1,9 +1,6 @@
 ---
 title: 'Clifton Hill: Niagara Falls Travel Guide (4.7★)'
-description: >-
-  Clifton Hill in Niagara Falls, Ontario, is the short, steep tourist street
-  that climbs from the Niagara River near the Rainbow Bridge up to Victoria
-  Avenue. 4.7★ (1,588 reviews) — what visitors say, hours, and tips.
+description: Clifton Hill in Niagara Falls, Ontario, is the short, steep tourist street that climbs from the Niagara River near the Rainbow Bridge up to Victoria Avenue. 4.7★ (1,588 reviews). What visitors say, hours, and tips.
 country: Canada
 region: Niagara Falls
 category: attraction

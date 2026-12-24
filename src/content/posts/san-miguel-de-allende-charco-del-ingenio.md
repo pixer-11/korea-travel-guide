@@ -1,10 +1,6 @@
 ---
 title: 'Charco del Ingenio: San Miguel de Allende Travel Guide'
-description: >-
-  Charco del Ingenio is a botanical garden and nature preserve on the
-  northeastern edge of San Miguel de Allende, in the Las Colonias area, known
-  for its large cactus collection and endangered native plants. 4.6★ (4,205
-  reviews) — what visitors say, hours, and tips.
+description: Charco del Ingenio is a botanical garden and nature preserve on the northeastern edge of San Miguel de Allende, in the Las Colonias area, known for its large cactus collection and endangered native plants. 4.6★ (4,205 reviews). What visitors say, hours, and tips.
 country: Mexico
 region: San Miguel de Allende
 category: hidden-gem

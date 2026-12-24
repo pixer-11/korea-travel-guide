@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: koh-chang-mu-ko-chang-national-park
-srcHash: '819afb322765'
+srcHash: '42c026d8f5b9'
 title: 'Parque Nacional Mu Ko Chang: guía de viaje de Koh Chang (4,5★)'
 description: 'El parque nacional Mu Ko Chang abarca la mayor parte de la isla de Koh Chang y el archipiélago que la rodea, en la provincia tailandesa de Trat, con senderos a cascadas en la selva, arrecifes para bucear y bahías bordeadas de manglares. 4,5★ (4.364 reseñas): qué opinan los visitantes, horarios y consejos.'
 quickAnswer: El parque nacional Mu Ko Chang abarca la mayor parte de la isla de Koh Chang y el archipiélago que la rodea, en la provincia tailandesa de Trat, con senderos a cascadas en la selva, arrecifes para bucear y bahías bordeadas de manglares. La oficina del parque y los principales accesos a los senderos abren todos los días de 8:30 a 16:30, y el momento más tranquilo para explorar es una mañana entre semana, antes de que los barcos turísticos llenen los muelles. Conviene reservar entre medio día y un día completo para las cascadas o el senderismo, y más tiempo si se va a recorrer las islas cercanas para bucear.

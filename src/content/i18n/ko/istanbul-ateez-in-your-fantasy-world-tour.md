@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: istanbul-ateez-in-your-fantasy-world-tour
-srcHash: 'b79297b95850'
+srcHash: '8e05a0d228a7'
 title: 에이티즈 IN YOUR FANTASY 월드 투어 이스탄불 공연 총정리
 description: 에이티즈의 IN YOUR FANTASY 월드 투어 이스탄불 공연 일정은 2026년 8월 16일이었습니다. 튀르키예에서 발표된 그룹의 첫 공연 일정이었습니다.
 quickAnswer: 에이티즈(ATEEZ)의 IN YOUR FANTASY 월드 투어 이스탄불 공연 일정은 2026년 8월 16일이었습니다. 그룹이 이 도시에서 처음 선보이는 무대였습니다. 날짜와 함께 공개된 공연장, 입장 시간, 티켓 등급 정보는 없었습니다. 이런 세부 사항은 에이티즈 공식 소셜 미디어 채널과 KQ엔터테인먼트 공지를 통해 전해졌습니다.

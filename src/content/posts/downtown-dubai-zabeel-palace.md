@@ -1,9 +1,6 @@
 ---
 title: 'Zabeel Palace: Downtown Dubai Travel Guide (4.6★)'
-description: >-
-  Zabeel Palace sits in Za'abeel, on the edge of Downtown Dubai, and it's not a
-  walk-in attraction: this is the working residence of Dubai's ruling family.
-  4.6★ (2,708 reviews) — what visitors say, hours, and tips.
+description: 'Zabeel Palace sits in Za''abeel, on the edge of Downtown Dubai, and it''s not a walk-in attraction: this is the working residence of Dubai''s ruling family. 4.6★ (2,708 reviews). What visitors say, hours, and tips.'
 country: United Arab Emirates
 region: Downtown Dubai
 category: attraction

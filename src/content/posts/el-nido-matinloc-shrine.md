@@ -1,11 +1,6 @@
 ---
 title: 'Matinloc Shrine: El Nido Travel Guide (4.3★)'
-description: >-
-  Matinloc Shrine is a weathered, white-domed chapel on Matinloc Island,
-  reachable only by boat as part of El Nido's Tour C. Most bangka tours stop
-  here for 20-30 minutes, giving you time to climb the cliffside steps and take
-  in the view before moving on. 4.3★ (219 reviews) — what visitors say, hours,
-  and tips.
+description: Matinloc Shrine is a weathered, white-domed chapel on Matinloc Island, reachable only by boat as part of El Nido's Tour C. Most bangka tours stop here for 20-30 minutes, giving you time to climb the cliffside steps and take in the view before moving on. 4.3★ (219 reviews). What visitors say, hours, and tips.
 country: Philippines
 region: El Nido
 category: attraction
@@ -49,26 +44,15 @@ quickAnswer: >-
   polished landmark.
 faq:
   - q: How do I get to Matinloc Shrine?
-    a: >-
-      Only by boat, usually as a stop on El Nido's Tour C (the Far South route),
-      departing from the main town beach and taking about 1.5-2 hours each way.
+    a: Only by boat, usually as a stop on El Nido's Tour C (the Far South route), departing from the main town beach and taking about 1.5-2 hours each way.
   - q: How much time do I need at the shrine?
-    a: >-
-      Most group tours allot 20-30 minutes here before continuing to other stops
-      like Secret Beach or Hidden Beach.
+    a: Most group tours allot 20-30 minutes here before continuing to other stops like Secret Beach or Hidden Beach.
   - q: When is the best time to visit?
-    a: >-
-      Dry season (November-May) for calmer seas and reliable tour departures;
-      afternoon light generally suits photos of the dome and cliffs best.
+    a: Dry season (November-May) for calmer seas and reliable tour departures; afternoon light generally suits photos of the dome and cliffs best.
   - q: Is Matinloc Shrine crowded?
-    a: >-
-      No — it's still relatively under-the-radar compared to El Nido's headline
-      beaches, so you're unlikely to share the site with more than one or two
-      other boat groups.
+    a: No, it's still relatively under-the-radar compared to El Nido's headline beaches, so you're unlikely to share the site with more than one or two other boat groups.
   - q: Are there facilities on the island?
-    a: >-
-      None. There's no vendor, restroom, or shade structure, so bring your own
-      water and expect a completely undeveloped site.
+    a: None. There's no vendor, restroom, or shade structure, so bring your own water and expect a completely undeveloped site.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-03'

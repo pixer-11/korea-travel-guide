@@ -1,6 +1,6 @@
 ---
 title: "St Andrew's in the Square: Glasgow Travel Guide (4.6★)"
-description: "St Andrew's in the Square is a restored 18th-century church a few minutes' walk from Glasgow Cross in the Merchant City. 4.6★ (266 reviews) — what visitors say, hours, and tips."
+description: St Andrew's in the Square is a restored 18th-century church a few minutes' walk from Glasgow Cross in the Merchant City. 4.6★ (266 reviews). What visitors say, hours, and tips.
 country: "United Kingdom"
 region: "Glasgow"
 category: "hidden-gem"

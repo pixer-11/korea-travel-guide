@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: lake-louise-peyto-lake-viewpoint
-srcHash: 'a1b8239d3611'
+srcHash: '5c3fb714fb5d'
 title: 'Mirador del lago Peyto: guía de viaje de Lake Louise (4.9★)'
 description: El mirador del lago Peyto se encuentra en Bow Summit, junto a la Icefields Parkway (Highway 93 North), a unos 40 minutos en coche al norte del pueblo de Lake Louise, dentro del Parque Nacional de Banff. Con una valoración de 4.9★ (1,373 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y consejos prácticos.
 quickAnswer: 'El mirador del lago Peyto está en Bow Summit, junto a la Icefields Parkway (Highway 93 North), a unos 40 minutos en coche al norte del pueblo de Lake Louise, en el Parque Nacional de Banff. Deje el coche en el aparcamiento de Bow Summit y suba a pie por el breve sendero asfaltado que conduce a la plataforma panorámica. Lo ideal es ir entre julio y agosto, a primera o a última hora del día: el agua de origen glaciar luce entonces su azul más intenso y los autocares turísticos ya se han marchado.'

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: dalanzadgad-ongi-monastery
-srcHash: 'f06d394c1b4f'
+srcHash: '4a8aedd0c51c'
 title: 'Monasterio de Ongi: guía de viaje desde Dalanzadgad (4.2★)'
 description: 'A orillas del río Ongi, en el distrito de Saikhan-Ovoo (provincia de Dundgovi), el monasterio de Ongi es una parada habitual para pernoctar en las rutas por el Gobi con origen o destino en Dalanzadgad. 4.2★ (113 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: A orillas del río Ongi, en el distrito de Saikhan-Ovoo (provincia de Dundgovi), el monasterio de Ongi es una parada habitual para pasar la noche en las rutas por el Gobi que van a Dalanzadgad o vuelven de allí. Lo que atrae a los viajeros son las ruinas de un complejo monástico del siglo XVII, arrasado en 1939, y el pequeño templo que se reconstruyó a su lado. El templo abre actualmente todos los días de 9am–5pm. Conviene dedicarle entre una y dos horas, o algo más si duerme en alguno de los campamentos de gers cercanos para disfrutar de la luz del atardecer.

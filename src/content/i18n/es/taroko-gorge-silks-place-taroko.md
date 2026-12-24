@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: taroko-gorge-silks-place-taroko
-srcHash: '2337e49c6476'
+srcHash: 'e4e37fd59803'
 title: 'Silks Place Taroko: guía de viaje de la garganta de Taroko (4.8★)'
 description: En pleno corazón de la garganta, en Tianxiang y junto a la Carretera Central Transinsular, Silks Place Taroko es el único hotel de servicio completo dentro del Parque Nacional de Taroko. Con 4.8★ (9,847 reseñas), repasamos las opiniones de los visitantes, los horarios y algunos consejos.
 quickAnswer: En Tianxiang, en lo más profundo de la garganta y junto a la Carretera Central Transinsular (Central Cross-Island Highway), se encuentra Silks Place Taroko, el único hotel de servicio completo dentro del Parque Nacional de Taroko. Recibe muchas visitas y goza de una excelente valoración (4.7 estrellas en más de 9,000 reseñas) gracias a su piscina en la azotea, su spa y sus vistas al cañón de mármol. Las habitaciones son pocas y la demanda, alta, así que conviene reservar con mucha antelación, sobre todo para los fines de semana y los festivos taiwaneses.

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: suwon-flying-suwon
-srcHash: '3b083e3f506f'
+srcHash: 'c98a6a403380'
 title: 'Flying: guía de viaje de Suwon (4.2★)'
 description: Junto a las murallas orientales de la fortaleza de Hwaseong, cerca de Yeonmudae y de la puerta Changnyongmun, se eleva Flying Suwon, el globo cautivo de helio de Jidong, en el distrito de Paldal-gu (Suwon). Con una valoración de 4.2★ (1,195 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
 quickAnswer: Flying Suwon es un globo cautivo de helio situado en Jidong, en el distrito de Paldal-gu (Suwon). Se eleva junto a las murallas orientales de la fortaleza de Hwaseong, cerca de Yeonmudae y de la puerta Changnyongmun. Actualmente funciona de 1pm a 10pm entre semana y de 11am a 10pm los fines de semana. Entre semana, la franja más tranquila va de 9pm a 10pm; los sábados y domingos conviene ir antes de las 2pm.

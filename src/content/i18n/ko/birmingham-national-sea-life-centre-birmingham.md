@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: birmingham-national-sea-life-centre-birmingham
-srcHash: 'ec3feeaf9b86'
+srcHash: 'add91377c5bc'
 title: 버밍엄 내셔널 시라이프 센터 여행 가이드 (4.2★)
 description: 버밍엄 내셔널 시라이프 센터(National SEA LIFE Centre)는 브린들리플레이스(Brindleyplace)의 운하 변에 있으며, 브로드 스트리트와 시내 중심가에서 걸어서 금방입니다. 평점 4.2★(리뷰 15,922개)를 받은 이곳의 방문객 후기와 운영 시간, 관람 팁을 모았습니다.
 quickAnswer: 버밍엄 내셔널 시라이프 센터(National SEA LIFE Centre)는 브린들리플레이스(Brindleyplace)의 운하 변에 자리하고 있어 브로드 스트리트(Broad Street)나 시내 중심가에서 조금만 걸으면 닿습니다. 가장 한산한 시간대는 평일 오전 10시부터 11시까지입니다. 가장 붐비는 주말 오후 12시부터 5시 사이에는 되도록 도착하지 않는 편이 좋습니다. 입장 시간이 정해진 티켓을 온라인으로 미리 예매하시고, 해저 터널과 펭귄, 수달까지 둘러보려면 2시간 정도를 잡으시기 바랍니다.

@@ -1,9 +1,6 @@
 ---
 title: 'Preah Vihear Temple: Poipet Travel Guide (4.6★)'
-description: >-
-  Preah Vihear Temple sits on a cliff edge in the Dangrek Mountains, roughly a
-  full day's drive from Poipet in northwestern Cambodia, and is open daily from
-  8:30am to 4:30pm. 4.6★ (1,661 reviews) — what visitors say, hours, and tips.
+description: Preah Vihear Temple sits on a cliff edge in the Dangrek Mountains, roughly a full day's drive from Poipet in northwestern Cambodia, and is open daily from 8:30am to 4:30pm. 4.6★ (1,661 reviews). What visitors say, hours, and tips.
 country: Cambodia
 region: Poipet
 category: attraction

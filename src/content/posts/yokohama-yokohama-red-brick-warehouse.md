@@ -1,6 +1,6 @@
 ---
 title: "Yokohama Red Brick Warehouse: Travel Guide (4.1★)"
-description: "Yokohama Red Brick Warehouse (Yokohama Akarenga Soko) sits in the Shinko waterfront district of Naka Ward, a short walk from Minato Mirai and Bashamichi Station. 4.1★ (43,850 reviews) — what visitors say, hours, and tips."
+description: Yokohama Red Brick Warehouse (Yokohama Akarenga Soko) sits in the Shinko waterfront district of Naka Ward, a short walk from Minato Mirai and Bashamichi Station. 4.1★ (43,850 reviews). What visitors say, hours, and tips.
 country: "Japan"
 region: "Yokohama"
 category: "hidden-gem"

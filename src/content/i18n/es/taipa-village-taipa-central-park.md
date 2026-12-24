@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: taipa-village-taipa-central-park
-srcHash: '0dabe342788b'
+srcHash: 'df7f75acb3bd'
 title: 'Parque Central de Taipa: guía de viaje del pueblo de Taipa (4.3★)'
 description: En pleno centro de Taipa, en la Rua de Seng Tou, se encuentra el Parque Central de Taipa, un parque municipal a pocos pasos de las antiguas callejuelas del pueblo. Con una valoración de 4.3★ (444 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: El Parque Central de Taipa es un parque municipal situado en la Rua de Seng Tou, en el centro de Taipa, a poca distancia a pie de las antiguas callejuelas del pueblo de Taipa (Taipa Village). Abre a diario de 6am a medianoche, así que sirve tanto para un paseo al amanecer como para un descanso a mediodía o para caminar un rato después de cenar en la Rua do Cunha. Recibe muchos menos visitantes que el vecino pueblo. Calcule entre 30 y 60 minutos.

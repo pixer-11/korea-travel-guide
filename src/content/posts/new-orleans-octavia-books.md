@@ -1,9 +1,6 @@
 ---
 title: 'Octavia Books: New Orleans Travel Guide (4.8★)'
-description: >-
-  Octavia Books is a small, hand-curated independent bookstore in New Orleans'
-  Uptown neighborhood, near the streetcar line and a short walk from the Garden
-  District. 4.8★ (464 reviews) — what visitors say, hours, and tips.
+description: Octavia Books is a small, hand-curated independent bookstore in New Orleans' Uptown neighborhood, near the streetcar line and a short walk from the Garden District. 4.8★ (464 reviews). What visitors say, hours, and tips.
 country: United States
 region: New Orleans
 category: hidden-gem
@@ -52,35 +49,18 @@ place:
 tags:
   - new orleans
   - bookshop
-quickAnswer: >-
-  Octavia Books is a small, hand-curated independent bookstore in New Orleans'
-  Uptown neighborhood, near the streetcar line and a short walk from the Garden
-  District. It's calmest on weekdays between 10am and 11am, or weekends from 4pm
-  to 6pm — avoid Saturday and Sunday noon-to-4pm, when it's busiest. Budget
-  30–45 minutes, more if there's an author event.
+quickAnswer: Octavia Books is a small, hand-curated independent bookstore in New Orleans' Uptown neighborhood, near the streetcar line and a short walk from the Garden District. It's calmest on weekdays between 10am and 11am, or weekends from 4pm to 6pm. Avoid Saturday and Sunday noon-to-4pm, when it's busiest. Budget 30–45 minutes, more if there's an author event.
 faq:
   - q: How do I get to Octavia Books without a car?
-    a: >-
-      Take the St. Charles Avenue streetcar and walk a few blocks toward
-      Magazine Street, or use a rideshare — it's about 15–20 minutes from the
-      French Quarter.
+    a: Take the St. Charles Avenue streetcar and walk a few blocks toward Magazine Street, or use a rideshare. It's about 15–20 minutes from the French Quarter.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekdays between 10am and 11am, right at opening, are calmest. On
-      weekends, 4pm–6pm is your best bet for a quiet browse.
+    a: Weekdays between 10am and 11am, right at opening, are calmest. On weekends, 4pm–6pm is your best bet for a quiet browse.
   - q: What's the busiest time I should avoid?
-    a: >-
-      Saturday and Sunday from noon to 4pm see the heaviest foot traffic,
-      especially around author events.
+    a: Saturday and Sunday from noon to 4pm see the heaviest foot traffic, especially around author events.
   - q: How long should I plan to spend there?
-    a: >-
-      Most visits run 30–45 minutes; add extra time if there's a scheduled
-      author signing or reading.
+    a: Most visits run 30–45 minutes; add extra time if there's a scheduled author signing or reading.
   - q: Is it worth visiting if I'm not a big reader?
-    a: >-
-      Yes — the patio, the local-authors section, and the general atmosphere
-      make it a pleasant stop even for a quick browse, and it pairs well with a
-      Magazine Street walk.
+    a: Yes, the patio, the local-authors section, and the general atmosphere make it a pleasant stop even for a quick browse, and it pairs well with a Magazine Street walk.
 aiGenerated: true
 draft: false
 updatedDate: '2026-09-21'

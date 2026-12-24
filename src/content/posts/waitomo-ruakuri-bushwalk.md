@@ -1,6 +1,6 @@
 ---
 title: "Ruakuri Bushwalk: Waitomo Travel Guide (4.8★)"
-description: "Ruakuri Bushwalk in Waitomo is a short loop at the end of Ruakuri Road through limestone tunnels, cave mouths and native bush above the Waitomo Stream, and it takes about 30–45 minutes. 4.8★ (602 reviews) — what visitors say, hours, and tips."
+description: Ruakuri Bushwalk in Waitomo is a short loop at the end of Ruakuri Road through limestone tunnels, cave mouths and native bush above the Waitomo Stream, and it takes about 30–45 minutes. 4.8★ (602 reviews). What visitors say, hours, and tips.
 country: "New Zealand"
 region: "Waitomo"
 category: "attraction"

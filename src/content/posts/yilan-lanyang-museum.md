@@ -1,9 +1,6 @@
 ---
 title: 'Lanyang Museum: Yilan Travel Guide (4.4★)'
-description: >-
-  Lanyang Museum sits on the edge of the old Wushi Harbor wetlands in Toucheng
-  Township, its slanted, cliff-like facade rising straight out of a reflecting
-  pond. 4.4★ (23,057 reviews) — what visitors say, hours, and tips.
+description: Lanyang Museum sits on the edge of the old Wushi Harbor wetlands in Toucheng Township, its slanted, cliff-like facade rising straight out of a reflecting pond. 4.4★ (23,057 reviews). What visitors say, hours, and tips.
 country: Taiwan
 region: Yilan
 category: attraction
@@ -71,27 +68,15 @@ quickAnswer: >-
   hours to cover all three floors plus the wetland boardwalk outside.
 faq:
   - q: How do I get to Lanyang Museum without a car?
-    a: >-
-      Take the train to Toucheng Station on the Yilan line, then a short taxi
-      ride (about 10-15 minutes) to the museum — there's no direct bus route
-      that's convenient for most visitors.
+    a: Take the train to Toucheng Station on the Yilan line, then a short taxi ride (about 10-15 minutes) to the museum. There's no direct bus route that's convenient for most visitors.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekday mornings right at the 9am opening are calmest. Weekends get busy
-      from 10am to 5pm, so avoid that window if you want breathing room.
+    a: Weekday mornings right at the 9am opening are calmest. Weekends get busy from 10am to 5pm, so avoid that window if you want breathing room.
   - q: How much time should I plan for a visit?
-    a: >-
-      Two to three hours covers the three exhibition floors and a walk around
-      the wetland boardwalk outside.
+    a: Two to three hours covers the three exhibition floors and a walk around the wetland boardwalk outside.
   - q: Is the museum open every day?
-    a: >-
-      It's open 9am-5pm daily except Wednesdays, when it's closed. Always
-      double-check hours before visiting, as museums occasionally adjust
-      schedules for holidays.
+    a: It's open 9am-5pm daily except Wednesdays, when it's closed. Always double-check hours before visiting, as museums occasionally adjust schedules for holidays.
   - q: What else is near Lanyang Museum?
-    a: >-
-      The Waisanding sandbar and Toucheng's old street are both nearby, making
-      this an easy pairing for a half-day trip in Toucheng Township.
+    a: The Waisanding sandbar and Toucheng's old street are both nearby, making this an easy pairing for a half-day trip in Toucheng Township.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-24'

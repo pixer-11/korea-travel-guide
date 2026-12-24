@@ -1,7 +1,7 @@
 ---
 lang: ja
 slug: ho-chi-minh-city-pages-of-passion-bookstore
-srcHash: '68d2c7180137'
+srcHash: '7cbdc23a2536'
 title: Pages of PASSION Bookstore：ホーチミン市旅行ガイド
 description: Pages of PASSION Bookstoreは、ホーチミン市1区ベンタイン坊のグエンヴァンチャン通り35番地（35 Nguyễn Văn Tráng）に建つ集合住宅のLầu 6（6階）にある書店で、ベンタイン市場から歩いてすぐです。評価は4.9★（382件のレビュー）。訪れた人の声や営業時間、訪問のコツをご紹介します。
 quickAnswer: Pages of PASSION Bookstoreは、ホーチミン市1区ベンタイン坊のグエンヴァンチャン通り35番地（35 Nguyễn Văn Tráng）にある集合住宅のLầu 6（6階）に入っています。ベンタイン市場からは徒歩圏内です。現在の営業時間は毎日午前9時〜午後10時です。平日は午前9時〜10時がたいてい最も空いています。週末は午前9時〜10時、正午12時〜午後2時、午後6時〜9時を避けるのがおすすめです。

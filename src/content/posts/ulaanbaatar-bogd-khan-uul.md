@@ -1,6 +1,6 @@
 ---
 title: "Bogd Khan Uul: Ulaanbaatar Travel Guide (4.7★)"
-description: "Bogd Khan Uul is the forested mountain range on the southern edge of Ulaanbaatar. 4.7★ (922 reviews) — what visitors say, hours, and tips."
+description: Bogd Khan Uul is the forested mountain range on the southern edge of Ulaanbaatar. 4.7★ (922 reviews). What visitors say, hours, and tips.
 country: "Mongolia"
 region: "Ulaanbaatar"
 category: "attraction"

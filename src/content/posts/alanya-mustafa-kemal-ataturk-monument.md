@@ -1,9 +1,6 @@
 ---
 title: 'Mustafa Kemal Atatürk Monument: Alanya Travel Guide (4.7★)'
-description: >-
-  The Atatürk Monument sits on Ahmet Tokuş Boulevard in Alanya's Güller Pınarı
-  area, right along the seafront promenade, and it's open 24 hours with free
-  access. 4.7★ (2,735 reviews) — what visitors say, hours, and tips.
+description: The Atatürk Monument sits on Ahmet Tokuş Boulevard in Alanya's Güller Pınarı area, right along the seafront promenade, and it's open 24 hours with free access. 4.7★ (2,735 reviews). What visitors say, hours, and tips.
 country: Turkey
 region: Alanya
 category: attraction

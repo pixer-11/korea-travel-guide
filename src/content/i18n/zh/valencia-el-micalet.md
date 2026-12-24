@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: valencia-el-micalet
-srcHash: '2541ab12d3ca'
+srcHash: '8b9aa46764d6'
 title: 米卡莱特钟楼（El Micalet）：瓦伦西亚旅行指南（4.7★）
 description: 米卡莱特钟楼是瓦伦西亚大教堂的哥特式八角钟楼，矗立在老城区（Ciutat Vella）的王后广场（Plaça de la Reina）上。沿约207级螺旋石阶登顶，满城屋顶尽收眼底。评分4.7★（7,814条评价），本文汇总游客评价、开放时间和实用贴士。
 quickAnswer: 米卡莱特钟楼是瓦伦西亚大教堂的哥特式八角钟楼，矗立在老城区（Ciutat Vella）的王后广场（Plaça de la Reina）上。沿约207级螺旋石阶登顶，满城屋顶尽收眼底。目前开放时间为10:00–17:45，但全年会有调整，出发前请先查看大教堂官网。这里游客很多，想避开旅游团，最好开门时就到。

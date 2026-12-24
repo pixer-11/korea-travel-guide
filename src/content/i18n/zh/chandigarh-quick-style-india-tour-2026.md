@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: chandigarh-quick-style-india-tour-2026
-srcHash: 'e5bc193d54c2'
+srcHash: '921b0a32e3f5'
 title: Quick Style 2026印度巡演：昌迪加尔站须知
 description: 挪威三人舞团Quick Style凭街舞风格的爆红舞蹈视频走红全球。其2026年印度巡演先后经过德里、孟买和班加罗尔，随后来到昌迪加尔，这一站的日程为2026年8月29日。
 quickAnswer: 挪威三人舞团Quick Style凭街舞风格的爆红舞蹈视频走红全球。其2026年印度巡演先后经过德里、孟买和班加罗尔，随后来到昌迪加尔，这一站的日程为2026年8月29日。

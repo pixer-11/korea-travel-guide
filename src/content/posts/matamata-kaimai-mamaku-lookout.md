@@ -1,6 +1,6 @@
 ---
 title: "Kaimai Mamaku Lookout: Matamata Travel Guide (4.5★)"
-description: "Kaimai Mamaku Lookout is a free roadside viewpoint at 3159 State Highway 29 in Lower Kaimai, on the Bay of Plenty side of the range that separates Matamata from Tauranga. 4.5★ (334 reviews) — what visitors say, hours, and tips."
+description: Kaimai Mamaku Lookout is a free roadside viewpoint at 3159 State Highway 29 in Lower Kaimai, on the Bay of Plenty side of the range that separates Matamata from Tauranga. 4.5★ (334 reviews). What visitors say, hours, and tips.
 country: "New Zealand"
 region: "Matamata"
 category: "attraction"

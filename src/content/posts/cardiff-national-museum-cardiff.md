@@ -1,6 +1,6 @@
 ---
 title: "National Museum: Cardiff Travel Guide (4.6★)"
-description: "National Museum Cardiff sits in Cathays Park, Cardiff's civic centre, beside City Hall and a short walk north of Cardiff Castle. General admission is free. 4.6★ (10,810 reviews) — what visitors say, hours, and tips."
+description: National Museum Cardiff sits in Cathays Park, Cardiff's civic centre, beside City Hall and a short walk north of Cardiff Castle. General admission is free. 4.6★ (10,810 reviews). What visitors say, hours, and tips.
 country: "United Kingdom"
 region: "Cardiff"
 category: "attraction"

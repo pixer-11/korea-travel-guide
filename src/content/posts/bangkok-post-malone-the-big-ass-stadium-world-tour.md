@@ -25,7 +25,7 @@ faq:
   - q: When do gates open and when does Post Malone go on?
     a: Exact doors and set times were not announced in advance. Large stadium shows in Bangkok typically open gates 3–4 hours before the headline set.
   - q: Is this Post Malone's first time in Bangkok?
-    a: No — the date was his return after roughly three years, one of the more anticipated stadium stops on the tour for Thai and regional fans.
+    a: No, the date was his return after roughly three years, one of the more anticipated stadium stops on the tour for Thai and regional fans.
   - q: Where should I stay if I'm visiting Bangkok just for this concert?
     a: Sukhumvit and Asoke are convenient, central options, connected to Hua Mak by a single Airport Rail Link or MRT transfer, roughly 25–35 minutes from the stadium.
   - q: What's the weather like in Bangkok in late September?

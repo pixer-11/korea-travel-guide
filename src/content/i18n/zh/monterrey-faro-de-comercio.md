@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: monterrey-faro-de-comercio
-srcHash: 'f8023baec344'
+srcHash: 'b54624497d49'
 title: 商业灯塔（Faro de Comercio）：蒙特雷旅行指南（4.3★）
 description: 商业灯塔是一座细长的橙色混凝土纪念碑，矗立在蒙特雷市中心的宏伟广场上，紧邻老城区西缘。评分4.3★（123条评价），游客评价、开放时间和参观建议都在这里。
 quickAnswer: 商业灯塔（Faro de Comercio）位于蒙特雷市中心的宏伟广场（Macroplaza）上，紧邻老城区（Barrio Antiguo）西缘，是一座细长的橙色混凝土纪念碑。它由路易斯·巴拉甘于1984年设计，建造初衷是在夜间向全城投射激光。这座露天雕塑全天候都能走近观赏，看上15–30分钟就够了，不妨与大教堂连成一线游览，晚上再去老城区逛逛。

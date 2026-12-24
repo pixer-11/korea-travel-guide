@@ -1,6 +1,6 @@
 ---
 title: 'Hác Sá Reservoir Barbecue Park: Hac Sa Travel Guide (4.3★)'
-description: "Hác Sá Reservoir Barbecue Park sits on Estrada de Hac Sa in Coloane, Macau, a short walk inland from Hac Sa Beach. 4.3★ (165 reviews) — what visitors say, hours, and tips."
+description: Hác Sá Reservoir Barbecue Park sits on Estrada de Hac Sa in Coloane, Macau, a short walk inland from Hac Sa Beach. 4.3★ (165 reviews). What visitors say, hours, and tips.
 country: "Macau"
 region: Hac Sa
 category: "attraction"

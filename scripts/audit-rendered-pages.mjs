@@ -30,6 +30,7 @@
 import { readdirSync, readFileSync, existsSync } from 'fs';
 import { requireExamined } from './lib/examined.mjs';
 import { strayAsterisks } from './lib/stray-asterisks.mjs';
+import { labelSlips } from './lib/label-slips.mjs';
 
 const NL = String.fromCharCode(10);
 const LIMIT = (() => {
@@ -185,6 +186,10 @@ function check(page, html) {
   // built page could say so.
   for (const s of strayAsterisks(html)) record('STRAY-ASTERISK', page, s);
 
+  // ---- rules 10-12: "1 guides", "e-Visa · e-Visa", "Lighthouse ( )" ----
+  // About 700 of them on 2026-12-24, on 200 pages (lib/label-slips).
+  for (const [rule, what] of labelSlips(html, /^\/(ko|ja|es|zh)\//.exec(page)?.[1] ?? 'en')) record(rule, page, what);
+
   for (const tag of body.match(TAG('img')) ?? []) {
     const src = attr(tag, 'src');
     if (src === null || src.trim() === '') record('IMG-NO-SRC', page, tag.slice(0, 80));
@@ -252,6 +257,9 @@ const LABEL = {
   'PAST-MONTH-HEAD': '예정 이벤트 목록에 이미 지나간 달 제목이 붙어 있다',
   'MAIN-COUNT': '한 페이지에 <main> 이 둘 이상 있다',
   'STRAY-ASTERISK': '강조 표시(*)가 글자로 그대로 보인다',
+  'ONE-PLURAL': '하나인데 복수로 적혔다 ("1 guides")',
+  'NAME-TWICE': '같은 이름이 나란히 두 번 나온다',
+  'HOLLOW-BRACKET': '속이 빈 괄호가 보인다',
   'POST-NO-HERO': '가이드가 사진도 활자 표지도 없이 제목 바로 본문으로 시작한다',
 };
 

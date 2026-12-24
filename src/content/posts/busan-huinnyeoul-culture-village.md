@@ -67,14 +67,7 @@ place:
 tags:
   - busan
   - Huinnyeoul village
-quickAnswer: >-
-  Huinnyeoul Culture Village is a small seaside neighborhood on Yeongdo Island
-  in Busan, best reached by bus (there's no direct subway) and best explored on
-  foot in 1–1.5 hours. Come for the narrow cliffside alleys, mural-covered
-  walls, and a rocky waterfront walkway with views toward Jeoryeong Bay — pair
-  it with nearby Jeoryeong Coastal Walk or Bongnae Mountain for a half-day out.
-  Go in late afternoon for softer light on the sea and thinner crowds than
-  Gamcheon Culture Village.
+quickAnswer: Huinnyeoul Culture Village is a small seaside neighborhood on Yeongdo Island in Busan, best reached by bus (there's no direct subway) and best explored on foot in 1–1.5 hours. Come for the narrow cliffside alleys, mural-covered walls, and a rocky waterfront walkway with views toward Jeoryeong Bay. Pair it with nearby Jeoryeong Coastal Walk or Bongnae Mountain for a half-day out. Go in late afternoon for softer light on the sea and thinner crowds than Gamcheon Culture Village.
 faq:
   - q: How do I get to Huinnyeoul Culture Village without a car?
     a: >-

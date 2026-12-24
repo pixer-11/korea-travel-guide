@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: xi-an-xingqinggong-park
-srcHash: '705343d108d7'
+srcHash: '4f37a2dc404d'
 title: 'Parque Xingqinggong: Guía de Viaje de Xi''an (4.6★)'
 description: 'El Parque Xingqinggong se ubica en el extremo oriental del distrito de Beilin, en Xi''an, sobre los antiguos terrenos del palacio del emperador Xuanzong de la dinastía Tang, y recibe muchas menos multitudes que los Guerreros de Terracota o la Torre de la Campana. 4.6★ (110 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Parque Xingqinggong se ubica en el extremo oriental del distrito de Beilin, en Xi'an, sobre los antiguos terrenos del palacio del emperador Xuanzong de la dinastía Tang, y recibe muchas menos multitudes que los Guerreros de Terracota o la Torre de la Campana. Conviene ir por la mañana para ver a los vecinos practicando tai chi y bailes de salón, o en primavera, cuando florecen las peonías y los cerezos. Es una parada fácil de sumar si se está cerca de la Universidad Jiaotong de Xi'an o de la zona de la Gran Pagoda del Ganso Salvaje, y con una o dos horas basta para recorrerlo con calma.

@@ -1,6 +1,6 @@
 ---
 title: "Texas Farmers' Market at Mueller: Austin Travel Guide (4.7★)"
-description: "Texas Farmers' Market at Mueller runs on Sundays only, 10am to 2pm, at 2006 Philomena St in Austin's Mueller neighbourhood, on the site of the city's old airport. 4.7★ (1,418 reviews) — what visitors say, hours, and tips."
+description: Texas Farmers' Market at Mueller runs on Sundays only, 10am to 2pm, at 2006 Philomena St in Austin's Mueller neighbourhood, on the site of the city's old airport. 4.7★ (1,418 reviews). What visitors say, hours, and tips.
 country: "United States"
 region: "Austin"
 category: "hidden-gem"

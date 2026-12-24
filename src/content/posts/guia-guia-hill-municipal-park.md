@@ -1,6 +1,6 @@
 ---
 title: "Guia Hill Municipal Park: Travel Guide (4.3★)"
-description: "Guia Hill Municipal Park is the wooded hilltop park in Guia, the highest point on the Macau peninsula, and home to Guia Fortress, its chapel and the 1865 lighthouse. 4.3★ (533 reviews) — what visitors say, hours, and tips."
+description: Guia Hill Municipal Park is the wooded hilltop park in Guia, the highest point on the Macau peninsula, and home to Guia Fortress, its chapel and the 1865 lighthouse. 4.3★ (533 reviews). What visitors say, hours, and tips.
 country: "Macau"
 region: "Guia"
 category: "attraction"

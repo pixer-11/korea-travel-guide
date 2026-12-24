@@ -1,6 +1,6 @@
 ---
 title: "Vallea Lumina: Whistler Travel Guide (4.7★)"
-description: "Vallea Lumina is a guided-by-light night walk through old-growth forest on Sixteen Mile Creek Forest Service Road, a short drive north of Whistler Village near Green Lake. 4.7★ (2,488 reviews) — what visitors say, hours, and tips."
+description: Vallea Lumina is a guided-by-light night walk through old-growth forest on Sixteen Mile Creek Forest Service Road, a short drive north of Whistler Village near Green Lake. 4.7★ (2,488 reviews). What visitors say, hours, and tips.
 country: "Canada"
 region: "Whistler"
 category: "attraction"

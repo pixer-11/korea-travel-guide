@@ -1,10 +1,6 @@
 ---
 title: 'The Astor: Jordan Travel Guide (4.0★)'
-description: >-
-  The Astor is a buffet restaurant inside a hotel on Nathan Road in Jordan, open
-  daily 6:30am–9:30pm, best tackled at breakfast when it's calmest — 7am–9am on
-  weekdays or 7am–11am on weekends. 4.0★ (1,524 reviews) — what visitors say,
-  hours, and tips.
+description: The Astor is a buffet restaurant inside a hotel on Nathan Road in Jordan, open daily 6:30am–9:30pm, best tackled at breakfast when it's calmest — 7am–9am on weekdays or 7am–11am on weekends. 4.0★ (1,524 reviews). What visitors say, hours, and tips.
 country: Hong Kong
 region: Jordan
 category: trendy
@@ -71,25 +67,15 @@ quickAnswer: >-
   noodle stations. Budget 60–90 minutes and come hungry rather than rushed.
 faq:
   - q: What are the opening hours for The Astor?
-    a: >-
-      It's open daily from 6:30am to 9:30pm, with the same hours every day of
-      the week — no separate weekend schedule.
+    a: It's open daily from 6:30am to 9:30pm, with the same hours every day of the week — no separate weekend schedule.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekdays between 7am and 9am, or weekends between 7am and 11am, are the
-      calmest windows for breakfast without a wait.
+    a: Weekdays between 7am and 9am, or weekends between 7am and 11am, are the calmest windows for breakfast without a wait.
   - q: What time should I avoid?
-    a: >-
-      Skip Saturday and Sunday afternoons between 3pm and 7pm — that's the
-      busiest stretch, with longer lines at the carving and noodle stations.
+    a: Skip Saturday and Sunday afternoons between 3pm and 7pm. That's the busiest stretch, with longer lines at the carving and noodle stations.
   - q: How do I get to The Astor?
-    a: >-
-      It's at 380 Nathan Road in Jordan, a short walk from Jordan MTR Station
-      (Tsuen Wan Line), Exit A or C.
+    a: It's at 380 Nathan Road in Jordan, a short walk from Jordan MTR Station (Tsuen Wan Line), Exit A or C.
   - q: How long should I plan to stay?
-    a: >-
-      Most visits run 60–90 minutes, enough time for a couple of rounds through
-      the stations without feeling rushed.
+    a: Most visits run 60–90 minutes, enough time for a couple of rounds through the stations without feeling rushed.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-09'

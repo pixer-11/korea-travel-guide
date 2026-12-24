@@ -56,30 +56,15 @@ quickAnswer: >-
   most-visited sights in Tuscany.
 faq:
   - q: How do I get to Siena Cathedral?
-    a: >-
-      It's on Piazza del Duomo in Siena's historic center, a 5-7 minute uphill
-      walk from Piazza del Campo. From the train station, take a taxi or local
-      bus up to the old town, then walk; the center is closed to private cars.
+    a: It's on Piazza del Duomo in Siena's historic center, a 5-7 minute uphill walk from Piazza del Campo. From the train station, take a taxi or local bus up to the old town, then walk; the center is closed to private cars.
   - q: How much time should I plan for a visit?
-    a: >-
-      Budget 1.5 to 2 hours for the cathedral, crypt, and Baptistery, longer if
-      the full inlaid marble floor is uncovered (usually a few weeks around
-      August) or if you climb the Facciatone for the rooftop view.
+    a: Budget 1.5 to 2 hours for the cathedral, crypt, and Baptistery, longer if the full inlaid marble floor is uncovered (usually a few weeks around August) or if you climb the Facciatone for the rooftop view.
   - q: What's the best time to avoid crowds?
-    a: >-
-      Go right at opening or in the last hour or two before closing. This is one
-      of the most-visited attractions in Tuscany, so mid-morning through early
-      afternoon, especially in spring and fall, is when tour groups pack the
-      nave.
+    a: Go right at opening or in the last hour or two before closing. This is one of the most-visited attractions in Tuscany, so mid-morning through early afternoon, especially in spring and fall, is when tour groups pack the nave.
   - q: Do I need to book tickets in advance?
-    a: >-
-      Yes, it's strongly recommended. Book the combined Opa Si Pass or single
-      entry online ahead of time to skip the on-site ticket line, particularly
-      in high season.
+    a: Yes, it's strongly recommended. Book the combined Opa Si Pass or single entry online ahead of time to skip the on-site ticket line, particularly in high season.
   - q: Is there a dress code?
-    a: >-
-      Yes — shoulders and knees must be covered for all visitors, strictly
-      enforced at the door, so carry a scarf or light layer even in summer heat.
+    a: Yes, shoulders and knees must be covered for all visitors, strictly enforced at the door, so carry a scarf or light layer even in summer heat.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-19'

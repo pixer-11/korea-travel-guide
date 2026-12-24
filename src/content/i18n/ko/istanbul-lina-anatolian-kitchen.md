@@ -1,9 +1,9 @@
 ---
 lang: ko
 slug: istanbul-lina-anatolian-kitchen
-srcHash: '520f9bbe43e9'
+srcHash: '854cfbddec4d'
 title: '리나 아나톨리안 키친: 이스탄불 여행 가이드'
-description: 요즘 이스탄불에서 화제가 되고 있는 튀르키예의 새 명소, 리나 아나톨리안 키친을 소개합니다. 어떤 곳인지, 위치는 어디인지, 어떻게 방문하면 좋은지 정리했습니다.
+description: 리나 아나톨리안 키친(Lina Anatolian Kitchen)은 이스탄불 카라쾨이(Karaköy)에 있는 루프톱 레스토랑입니다.
 quickAnswer: 리나 아나톨리안 키친(Lina Anatolian Kitchen)은 이스탄불 카라쾨이(Karaköy)에 있는 루프톱 레스토랑입니다. 더 마에스트로 호텔(The Maestro Hotel) 꼭대기에 자리하고 있어 보스포루스 해협이 시원하게 내려다보입니다. 흔한 메제와 케밥 구성 대신 아나톨리아 요리를 현대적으로 재해석한 메뉴로 2026년에 이름을 알렸고, 지금은 예약 없이 찾아가면 자리를 얻기 어려운 동네 대표 맛집이 되었습니다. 특히 해 질 녘 좌석을 원한다면 미리 예약하시고, 방문 전에는 현재 영업시간을 호텔에 직접 확인하시기 바랍니다.
 faq:
   - q: 리나 아나톨리안 키친은 정확히 어디에 있나요?

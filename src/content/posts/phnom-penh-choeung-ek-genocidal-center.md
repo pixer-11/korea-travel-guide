@@ -1,9 +1,6 @@
 ---
 title: 'Choeung Ek Genocidal Center: Phnom Penh Travel Guide (4.6★)'
-description: >-
-  The Choeung Ek Genocidal Center, the "Killing Fields" site on the southern
-  edge of Phnom Penh, is open daily from 7:30am to 5:30pm. 4.6★ (2,194 reviews)
-  — what visitors say, hours, and tips.
+description: The Choeung Ek Genocidal Center, the "Killing Fields" site on the southern edge of Phnom Penh, is open daily from 7:30am to 5:30pm. 4.6★ (2,194 reviews). What visitors say, hours, and tips.
 country: Cambodia
 region: Phnom Penh
 category: attraction

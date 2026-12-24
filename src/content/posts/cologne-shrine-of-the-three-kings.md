@@ -1,6 +1,6 @@
 ---
 title: 'Shrine of the Three Kings: Cologne Travel Guide (4.8★)'
-description: The Shrine of the Three Kings sits behind the high altar of Cologne Cathedral, a short walk from Köln Hauptbahnhof, and you can view it from the ambulatory without a ticket. 4.8★ (392 reviews) — what visitors say, hours, and tips.
+description: The Shrine of the Three Kings sits behind the high altar of Cologne Cathedral, a short walk from Köln Hauptbahnhof, and you can view it from the ambulatory without a ticket. 4.8★ (392 reviews). What visitors say, hours, and tips.
 country: Germany
 region: Cologne
 category: hidden-gem

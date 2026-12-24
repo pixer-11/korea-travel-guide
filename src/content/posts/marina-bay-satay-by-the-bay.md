@@ -48,30 +48,15 @@ quickAnswer: >-
   setting.
 faq:
   - q: How do I get to Satay by the Bay?
-    a: >-
-      Take the MRT to Bayfront Station (Circle or Downtown Line), then walk
-      about 10–15 minutes through Gardens by the Bay, or use the free Gardens
-      shuttle bus from Bayfront.
+    a: Take the MRT to Bayfront Station (Circle or Downtown Line), then walk about 10–15 minutes through Gardens by the Bay, or use the free Gardens shuttle bus from Bayfront.
   - q: How much does a meal cost?
-    a: >-
-      It's a hawker-style food court, so expect mid-range street food pricing
-      for the city, depending on how many dishes you order. Confirm exact prices
-      at each stall, as they vary.
+    a: It's a hawker-style food court, so expect mid-range street food pricing for the city, depending on how many dishes you order. Confirm exact prices at each stall, as they vary.
   - q: What's the best time to visit to avoid crowds?
-    a: >-
-      Aim for an early dinner around 5:30–6:00pm or a weekday lunch. The
-      6:30–8pm window and weekends draw the heaviest crowds, especially before
-      the Supertree Grove light show.
+    a: Aim for an early dinner around 5:30–6:00pm or a weekday lunch. The 6:30–8pm window and weekends draw the heaviest crowds, especially before the Supertree Grove light show.
   - q: How long should I plan to spend here?
-    a: >-
-      A meal typically takes 45 minutes to an hour, but many visitors linger
-      longer to combine it with a stroll through the surrounding Gardens by the
-      Bay grounds.
+    a: A meal typically takes 45 minutes to an hour, but many visitors linger longer to combine it with a stroll through the surrounding Gardens by the Bay grounds.
   - q: Do I need to pay to enter Gardens by the Bay to eat here?
-    a: >-
-      No — Satay by the Bay sits in the free outdoor area of Gardens by the Bay,
-      so you don't need a ticket to the paid Cloud Forest or Flower Dome
-      conservatories to eat there.
+    a: No, Satay by the Bay sits in the free outdoor area of Gardens by the Bay, so you don't need a ticket to the paid Cloud Forest or Flower Dome conservatories to eat there.
 aiGenerated: true
 updatedDate: '2026-12-16'
 draft: true

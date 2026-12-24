@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: macau-peninsula-walls-of-macau
-srcHash: 'ad56f3dcffcb'
+srcHash: 'e027963c5918'
 title: 'Murallas de Macao: guía de viaje de la península de Macao (4.2★)'
 description: 'Las Murallas de Macao (Walls of Macau) conservan un tramo de la antigua muralla del siglo XVI en la península de Macao, a pocos pasos de las Ruinas de San Pablo, dentro del Centro Histórico de Macao. 4.2★ (101 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En la península de Macao, a pocos pasos de las Ruinas de San Pablo, sigue en pie un tramo de la muralla que rodeaba la ciudad en el siglo XVI. Estas Murallas de Macao (Walls of Macau) forman parte del Centro Histórico de Macao. Su material es el chunambo, una mezcla compactada de arena, tierra, piedras, paja de arroz y conchas de ostra. El recinto permanece abierto las 24 horas. Los fines de semana, la franja más tranquila va de 7am a 4pm; conviene evitar la de 6pm–11pm, cuando la zona registra más afluencia.

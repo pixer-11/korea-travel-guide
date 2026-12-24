@@ -62,29 +62,15 @@ quickAnswer: >-
   meal.
 faq:
   - q: Do I need a reservation?
-    a: >-
-      No reservations — it runs on a first-come queue ticket system, especially
-      once a line forms after 11am on weekends.
+    a: No reservations. It runs on a first-come queue ticket system, especially once a line forms after 11am on weekends.
   - q: What's the quietest time to visit?
-    a: >-
-      Weekdays are calm throughout the full 9am–9pm hours. On weekends, arrive
-      between 9am and 10am; after 11am the queue builds and stays busy until
-      around 7pm.
+    a: Weekdays are calm throughout the full 9am–9pm hours. On weekends, arrive between 9am and 10am; after 11am the queue builds and stays busy until around 7pm.
   - q: How much does a meal cost?
-    a: >-
-      It's budget-friendly by Central standards — dim sum plates are
-      inexpensive, and a full shared meal for two typically stays well under
-      what you'd pay at a sit-down Central restaurant. Confirm current menu
-      prices on-site since they can shift.
+    a: It's budget-friendly by Central standards. Dim sum plates are inexpensive, and a full shared meal for two typically stays well under what you'd pay at a sit-down Central restaurant. Confirm current menu prices on-site since they can shift.
   - q: How do I get there by MTR?
-    a: >-
-      It's built into Level 1 of Hong Kong Station (Airport Express and Tung
-      Chung line terminus), with an underground connection to Central MTR
-      Station on the Island Line and to IFC Mall.
+    a: It's built into Level 1 of Hong Kong Station (Airport Express and Tung Chung line terminus), with an underground connection to Central MTR Station on the Island Line and to IFC Mall.
   - q: How long should I plan to spend there?
-    a: >-
-      20 to 40 minutes for a full sit-down meal is typical — turnover is quick
-      and it's not a lingering, multi-hour tea house experience.
+    a: 20 to 40 minutes for a full sit-down meal is typical. Turnover is quick and it's not a lingering, multi-hour tea house experience.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-07'

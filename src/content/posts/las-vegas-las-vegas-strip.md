@@ -36,7 +36,7 @@ faq:
   - q: What's the closest airport and how do I get to the Strip from it?
     a: Harry Reid International Airport (LAS) is roughly 10-15 minutes by car or rideshare from the southern end of the Strip near Mandalay Bay; taxis, rideshare, and shuttle services are all available curbside.
   - q: Is the Strip the same as Fremont Street?
-    a: No — Fremont Street Experience is in Downtown Las Vegas, about 4-5 miles north of the Strip, and has an older, more compact neon-canopy district feel. It's a separate trip, not a walk from the Strip.
+    a: No, Fremont Street Experience is in Downtown Las Vegas, about 4-5 miles north of the Strip, and has an older, more compact neon-canopy district feel. It's a separate trip, not a walk from the Strip.
 aiGenerated: true
 draft: false
 ---

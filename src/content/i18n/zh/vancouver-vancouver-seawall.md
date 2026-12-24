@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: vancouver-vancouver-seawall
-srcHash: '3411fa0ed685'
+srcHash: '2c25fa9bbb36'
 title: 温哥华海堤旅行指南（4.8★）
 description: 温哥华海堤是一条以石砌堤岸为边的滨水步道，从煤港出发，途经史丹利公园和英吉利湾，一路通往福溪和基斯兰奴，全长约28公里。评分4.8★（3,052条评价），本文汇总游客评价、开放时间和实用贴士。
 quickAnswer: 温哥华海堤（Vancouver Seawall）是一条以石砌堤岸为边的滨水步道，从煤港（Coal Harbour）出发，途经史丹利公园（Stanley Park）和英吉利湾（English Bay），一路通往福溪（False Creek）和基斯兰奴（Kitsilano），全长约28公里。其中最有名的一段是环绕史丹利公园的约9公里环线。最佳游览时间是工作日早上7点至8点。周末上午9点至晚上7点是海堤最拥挤的时段，最好避开。

@@ -1,6 +1,6 @@
 ---
 title: "Torre des Savinar: Ibiza Travel Guide (4.7★)"
-description: "Torre des Savinar is a round stone watchtower from the 1750s on the cliffs above Cala d'Hort in Sant Josep de sa Talaia, on Ibiza's south-west coast, looking straight out at Es Vedrà. 4.7★ (704 reviews) — what visitors say, hours, and tips."
+description: Torre des Savinar is a round stone watchtower from the 1750s on the cliffs above Cala d'Hort in Sant Josep de sa Talaia, on Ibiza's south-west coast, looking straight out at Es Vedrà. 4.7★ (704 reviews). What visitors say, hours, and tips.
 country: "Spain"
 region: "Ibiza"
 category: "attraction"

@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: singapore-itzy-3rd-world-tour-tunnel-vision
-srcHash: '0b099d531127'
+srcHash: '5fd1439535e9'
 title: ITZY第三次世界巡回演唱会〈TUNNEL VISION〉新加坡站：日期、门票与场馆
 description: ITZY第三次世界巡回演唱会TUNNEL VISION新加坡站的日期为2026年9月30日。这是组合自上次到访以来首次在新加坡开唱。
 quickAnswer: ITZY第三次世界巡回演唱会TUNNEL VISION公布的新加坡站日期为2026年9月30日。这也是组合上次在新加坡开唱之后，首度重返这座城市。

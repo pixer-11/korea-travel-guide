@@ -1,10 +1,6 @@
 ---
 title: 'Huai Nam Dang National Park: Pai Travel Guide (4.6★)'
-description: >-
-  Huai Nam Dang National Park sits on the Pai-Chiang Mai border, straddling the
-  districts of Pai and Mae Taeng, and it's best known for the Doi Kew Lom
-  viewpoint sea of clouds at sunrise. 4.6★ (885 reviews) — what visitors say,
-  hours, and tips.
+description: Huai Nam Dang National Park sits on the Pai-Chiang Mai border, straddling the districts of Pai and Mae Taeng, and it's best known for the Doi Kew Lom viewpoint sea of clouds at sunrise. 4.6★ (885 reviews). What visitors say, hours, and tips.
 country: Thailand
 region: Pai
 category: attraction

@@ -1,9 +1,9 @@
 ---
 lang: zh
 slug: surabaya-pasar-ampel
-srcHash: 'bedb2a65a216'
+srcHash: '89028362f0fc'
 title: Pasar Ampel（安贝尔市场）：泗水旅行指南（4.5★）
-description: Pasar Ampel 是泗水安贝尔（Ampel）区一条紧邻苏南安贝尔（Sunan Ampel）清真寺与墓地建筑群的市场巷弄，入口就在 Jalan Nyamplungan 路上。4.5★（3,173 条评价）——游客怎么说、营业时间与实用建议，一次看懂。
+description: Pasar Ampel 是泗水安贝尔（Ampel）区一条紧邻苏南安贝尔（Sunan Ampel）清真寺与墓地建筑群的市场巷弄，入口就在 Jalan Nyamplungan 路上。4.5★（3,173 条评价）。游客怎么说、营业时间与实用建议，一次看懂。
 quickAnswer: Pasar Ampel 是一条从泗水安贝尔区 Jalan Nyamplungan 路岔出去的市场巷弄，紧挨着苏南安贝尔清真寺与墓地建筑群。市场每天早上 6 点开到下午 4 点，建议一早前往，那时摊位货品最齐全，有顶棚的巷道也更凉快。这里是当地知名市场，并非什么隐秘去处，所以随时都会遇上不少人潮，尤其是周五。
 faq:
   - q: 怎么前往泗水的 Pasar Ampel？

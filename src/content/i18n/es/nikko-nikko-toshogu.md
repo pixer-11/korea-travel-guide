@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: nikko-nikko-toshogu
-srcHash: '2f97627e7961'
+srcHash: '8959e18b79a9'
 title: 'Nikkō Tōshōgū: Guía de viaje de Nikko (4.5★)'
-description: Nikkō Tōshōgū es el fastuoso santuario dorado del siglo XVII dedicado al shogun Tokugawa Ieyasu, abierto todos los días de 9am a 4pm. 4.5★ (34,433 reseñas) — opiniones de los visitantes, horarios y consejos.
+description: Nikkō Tōshōgū es el fastuoso santuario dorado del siglo XVII dedicado al shogun Tokugawa Ieyasu, abierto todos los días de 9am a 4pm. 4.5★ (34,433 reseñas). Opiniones de los visitantes, horarios y consejos.
 quickAnswer: Nikkō Tōshōgū es el fastuoso santuario dorado del siglo XVII dedicado al shogun Tokugawa Ieyasu, abierto todos los días de 9am a 4pm. Reserva entre 90 minutos y dos horas para ver a los Tres Monos Sabios, la talla del gato dormido y la Puerta Yomeimon bañada en oro. Es muy popular, así que intenta llegar justo a la apertura, a las 9am, en día de semana, ya que los fines de semana se llenan rápido entre las 10am y las 3pm.
 faq:
   - q: ¿Cómo llego a Nikkō Tōshōgū desde Tokio?
@@ -34,11 +34,11 @@ La dirección del santuario es 2301 Sannai; busca las señales que indican la zo
 
 Reserva cerca de dos horas si quieres verlo con calma en lugar de recorrerlo con prisa.
 
-- **Puerta Yomeimon** — apodada la "Puerta del Sol Poniente" porque antiguamente los visitantes se quedaban admirándola hasta el atardecer
-- **Almacenes Sanjinko** — decorados con elefantes de fantasía tallados por un artista que nunca había visto uno real
-- **El Gato Dormido (Nemuri-neko)** — una pequeña y famosa talla sobre un pasadizo que conduce a la tumba real de Ieyasu
-- **Los Tres Monos Sabios** — "no ver el mal, no oír el mal, no hablar del mal", tallados en el establo sagrado
-- **Salón Honji-do** — colócate bajo la pintura del "dragón que llora" en el techo y escucha a un monje demostrar su curioso eco
+- **Puerta Yomeimon**: apodada la "Puerta del Sol Poniente" porque antiguamente los visitantes se quedaban admirándola hasta el atardecer
+- **Almacenes Sanjinko**: decorados con elefantes de fantasía tallados por un artista que nunca había visto uno real
+- **El Gato Dormido (Nemuri-neko)**: una pequeña y famosa talla sobre un pasadizo que conduce a la tumba real de Ieyasu
+- **Los Tres Monos Sabios**: "no ver el mal, no oír el mal, no hablar del mal", tallados en el establo sagrado
+- **Salón Honji-do**: colócate bajo la pintura del "dragón que llora" en el techo y escucha a un monje demostrar su curioso eco
 
 Sube los escalones de piedra más allá del Gato Dormido si quieres llegar hasta la tranquila tumba de Ieyasu, resguardada por los árboles. La mayoría de los grupos turísticos se saltan esta parte, así que la afluencia disminuye rápidamente.
 

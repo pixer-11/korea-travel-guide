@@ -1,6 +1,6 @@
 ---
 title: 'Barra Oso: Barcelona Travel Guide'
-description: 'Barra Oso in Barcelona, Spain — a new/trending spot: what it is, where it is, and how to visit.'
+description: Barra Oso is an uptown Barcelona bar-restaurant that's landed as one of the city's hottest new tables for 2026 — a "The Bear"-inspired room with an open kitchen, natural wine, and a DJ-fuelled late-night energy, best known for its amberjack crudo and steak tartare.
 country: Spain
 region: Barcelona
 category: trendy
@@ -11,7 +11,7 @@ tags:
 quickAnswer: Barra Oso is an uptown Barcelona bar-restaurant that's landed as one of the city's hottest new tables for 2026 — a "The Bear"-inspired room with an open kitchen, natural wine, and a DJ-fuelled late-night energy, best known for its amberjack crudo and steak tartare. Go for a late dinner rather than an early one, and book ahead since word has spread fast. Confirm current hours and reservation policy directly before you go, as details shift with demand.
 faq:
   - q: Do I need a reservation at Barra Oso?
-    a: Yes — it's one of Barcelona's most talked-about 2026 openings, so booking ahead is strongly recommended, especially for weekend nights. If you can't get a table, ask about seating at the open-kitchen bar.
+    a: Yes, it's one of Barcelona's most talked-about 2026 openings, so booking ahead is strongly recommended, especially for weekend nights. If you can't get a table, ask about seating at the open-kitchen bar.
   - q: What should I order?
     a: The amberjack crudo and the steak tartare are the two signature dishes people come back for. Pair them with a glass from the natural wine list, and ask staff what else is currently on the menu since it's a newer, evolving kitchen.
   - q: What's the vibe — is it more restaurant or nightlife?

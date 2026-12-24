@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: nape-flora-garden
-srcHash: 'd1739c03f21e'
+srcHash: '56b67721fa59'
 title: 二龙喉公园：新口岸旅行指南（4.2★）
 description: 二龙喉公园（Jardim da Flora）位于澳门新口岸一带的士多纽拜斯大马路（Avenida de Sidónio Pais），坐落在东望洋山脚，可免费自由游览，最出名的是小巧的松山缆车从这里出发。评分4.2★（597条评价），游客评价、开放时间与游览贴士一文看全。
 quickAnswer: 二龙喉公园（Jardim da Flora）位于澳门新口岸一带的士多纽拜斯大马路（Avenida de Sidónio Pais），坐落在东望洋山脚，可免费自由游览，最出名的是小巧的松山缆车从这里出发。园区24小时开放。周末早上7点至8点游人最少，上午10点到晚上9点则是人流高峰。

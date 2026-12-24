@@ -1,6 +1,6 @@
 ---
 title: "Catedral: Mar del Plata Travel Guide (4.7★)"
-description: "Catedral Mar del Plata, the neo-Gothic Cathedral of Saints Peter and Cecilia, faces Plaza San Martín in Mar del Plata's city centre, a short walk inland from Playa Bristol and the Rambla. 4.7★ (198 reviews) — what visitors say, hours, and tips."
+description: Catedral Mar del Plata, the neo-Gothic Cathedral of Saints Peter and Cecilia, faces Plaza San Martín in Mar del Plata's city centre, a short walk inland from Playa Bristol and the Rambla. 4.7★ (198 reviews). What visitors say, hours, and tips.
 country: "Argentina"
 region: "Mar del Plata"
 category: "attraction"

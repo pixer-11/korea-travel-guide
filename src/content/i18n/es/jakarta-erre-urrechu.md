@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: jakarta-erre-urrechu
-srcHash: 'fae283b23412'
+srcHash: 'c0ae970ef530'
 title: 'ERRE & URRECHU: dónde comer en Yakarta'
-description: 'ERRE & URRECHU en Yakarta, Indonesia: un local nuevo y en auge. Qué es, dónde está y cómo visitarlo.'
+description: ERRE & URRECHU se encuentra dentro del Gran Melia Jakarta, en Kuningan, Yakarta Sur, y es la primera sede asiática del concepto de parrilla a fuego vivo del chef español Iñigo Urrechu.
 quickAnswer: ERRE & URRECHU se encuentra dentro del Gran Melia Jakarta, en Kuningan, Yakarta Sur, y es la primera sede asiática del concepto de parrilla a fuego vivo del chef español Iñigo Urrechu. Vale la pena ir por la cocina de asador al estilo vasco y por el comedor acristalado diseñado por CMV Architects Spain. Al tratarse de una apertura reciente, conviene confirmar el horario y reservar mesa antes de acercarse.
 faq:
   - q: ¿Dónde está exactamente ERRE & URRECHU?

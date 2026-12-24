@@ -1,10 +1,6 @@
 ---
 title: 'The Channel Gardens: New York Travel Guide (4.7★)'
-description: >-
-  The Channel Gardens is the narrow, six-pool promenade between the British and
-  French buildings at Rockefeller Center, linking Fifth Avenue to the sunken
-  plaza and the skating rink beyond. 4.7★ (744 reviews) — what visitors say,
-  hours, and tips.
+description: The Channel Gardens is the narrow, six-pool promenade between the British and French buildings at Rockefeller Center, linking Fifth Avenue to the sunken plaza and the skating rink beyond. 4.7★ (744 reviews). What visitors say, hours, and tips.
 country: United States
 region: New York
 category: attraction
@@ -72,28 +68,15 @@ quickAnswer: >-
   10–15 minutes for a stroll, longer if you linger over the seasonal planting.
 faq:
   - q: Is the Channel Gardens free to visit?
-    a: >-
-      Yes — it's an open public walkway with no admission fee, and it's
-      accessible 24 hours a day, every day.
+    a: Yes, it's an open public walkway with no admission fee, and it's accessible 24 hours a day, every day.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekends are calmest 7–8am, 9am–1pm and 8–11pm; try to avoid 5–6pm on
-      weekends, which is the busiest window.
+    a: Weekends are calmest 7–8am, 9am–1pm and 8–11pm; try to avoid 5–6pm on weekends, which is the busiest window.
   - q: How long should I spend there?
-    a: >-
-      About 10–15 minutes for a walk-through; longer if you visit during the
-      holiday season when the angel light displays and the nearby Christmas tree
-      draw extra attention.
+    a: About 10–15 minutes for a walk-through; longer if you visit during the holiday season when the angel light displays and the nearby Christmas tree draw extra attention.
   - q: What's the nearest subway stop?
-    a: >-
-      47–50 Sts–Rockefeller Center on the B, D, F, and M lines lets you off
-      right at the plaza; the Fifth Ave/53rd St stop on the E and M is also a
-      short walk.
+    a: 47–50 Sts–Rockefeller Center on the B, D, F, and M lines lets you off right at the plaza; the Fifth Ave/53rd St stop on the E and M is also a short walk.
   - q: What's nearby if I want to combine a visit?
-    a: >-
-      The gardens lead straight into the Rockefeller Plaza sunken rink and
-      Prometheus statue, with Radio City Music Hall and St. Patrick's Cathedral
-      both within a few minutes' walk.
+    a: The gardens lead straight into the Rockefeller Plaza sunken rink and Prometheus statue, with Radio City Music Hall and St. Patrick's Cathedral both within a few minutes' walk.
 aiGenerated: true
 draft: false
 updatedDate: '2026-09-25'

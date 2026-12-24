@@ -1,6 +1,6 @@
 ---
 title: 'Au Bout Du Quai: Where to Eat in Marseille'
-description: 'Au Bout Du Quai in Marseille, France — a new/trending spot: what it is, where it is, and how to visit.'
+description: Au Bout Du Quai is a Mediterranean seafood restaurant on Marseille's Vieux-Port (Old Port), part of the recent wave of new openings along the harbour.
 country: France
 region: Marseille
 category: restaurant

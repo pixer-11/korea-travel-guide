@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: phuket-windmill-viewpoint
-srcHash: 'f361ca8a9d71'
+srcHash: '7a70b7b87c13'
 title: 'Windmill Viewpoint: guía de viaje de Phuket (4.7★)'
 description: 'En lo alto de la loma que domina la playa de Ya Nui, en Rawai, entre Nai Harn y el cabo Promthep, Windmill Viewpoint es uno de los lugares gratuitos preferidos para ver el atardecer en el extremo sur de Phuket. 4.7★ (6,535 reseñas): opiniones de los visitantes, horario y consejos.'
 quickAnswer: En lo alto de la loma que domina la playa de Ya Nui, en Rawai, entre Nai Harn y el cabo Promthep, Windmill Viewpoint es uno de los lugares gratuitos preferidos para ver el atardecer en el extremo sur de Phuket. Conviene llegar una hora antes de la puesta de sol para encontrar un buen rincón en la hierba y dónde aparcar. La mejor época es la estación seca, de noviembre a abril.

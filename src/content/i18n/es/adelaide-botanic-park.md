@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: adelaide-botanic-park
-srcHash: 'da0b99c828e8'
+srcHash: 'fa182a840f2c'
 title: 'Botanic Park: guía de viaje de Adelaida (4.7★)'
 description: En el East End de Adelaida, sobre Plane Tree Drive, se extiende Botanic Park, una gran pradera abierta junto al Jardín Botánico y al zoológico de la ciudad. Con una valoración de 4.7★ (2,153 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: En el East End de Adelaida, sobre Plane Tree Drive, se extiende Botanic Park, una gran pradera abierta junto al Jardín Botánico de Adelaida (Adelaide Botanic Garden) y al zoológico de Adelaida (Adelaide Zoo). Su fama se debe a unas higueras de Moreton Bay centenarias y a los eventos que acoge, como el festival WOMADelaide y el cine al aire libre de verano. Entre semana reina la calma durante toda la jornada (8am–5pm). Los fines de semana conviene llegar entre las 9am y las 10am, ya que de 11am a 5pm el césped se llena.

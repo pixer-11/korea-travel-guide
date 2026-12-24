@@ -1,6 +1,6 @@
 ---
 title: "Brattle Book Shop: Boston Travel Guide (4.7★)"
-description: "Brattle Book Shop is a three-storey used and rare bookshop at 9 West St in Boston's Downtown Crossing, a few minutes' walk from Downtown Crossing and Park Street T stations. 4.7★ (1,598 reviews) — what visitors say, hours, and tips."
+description: Brattle Book Shop is a three-storey used and rare bookshop at 9 West St in Boston's Downtown Crossing, a few minutes' walk from Downtown Crossing and Park Street T stations. 4.7★ (1,598 reviews). What visitors say, hours, and tips.
 country: "United States"
 region: "Boston"
 category: "hidden-gem"

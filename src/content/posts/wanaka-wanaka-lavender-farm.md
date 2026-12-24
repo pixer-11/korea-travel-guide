@@ -1,6 +1,6 @@
 ---
 title: "Wānaka Lavender Farm: Wanaka Travel Guide (4.6★)"
-description: "Wānaka Lavender Farm is a working lavender farm at 36 Morris Road on the rural edge of Wanaka, New Zealand, with landscaped gardens, alpacas, a café and a shop selling lavender oil, honey and soaps. 4.6★ (3,012 reviews) — what visitors say, hours, and tips."
+description: Wānaka Lavender Farm is a working lavender farm at 36 Morris Road on the rural edge of Wanaka, New Zealand, with landscaped gardens, alpacas, a café and a shop selling lavender oil, honey and soaps. 4.6★ (3,012 reviews). What visitors say, hours, and tips.
 country: "New Zealand"
 region: "Wanaka"
 category: "attraction"

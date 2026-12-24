@@ -51,32 +51,15 @@ quickAnswer: >-
   expect a casual, fast-paced kaiten-zushi (conveyor belt) style experience.
 faq:
   - q: Do I need a reservation at Kourin Sushi?
-    a: >-
-      Generally not — it's a casual kaiten-zushi (conveyor-belt) restaurant, so
-      walk-ins are the norm. Arrive before noon on weekdays to minimize waiting,
-      since it doesn't typically take reservations for small groups.
+    a: Generally not. It's a casual kaiten-zushi (conveyor-belt) restaurant, so walk-ins are the norm. Arrive before noon on weekdays to minimize waiting, since it doesn't typically take reservations for small groups.
   - q: How much does a meal cost?
-    a: >-
-      It falls in the moderate price bracket for Kanazawa sushi — plates are
-      priced individually, so a full meal of several plates plus soup typically
-      costs noticeably less than a formal counter-service sushi-ya near Omicho
-      Market.
+    a: It falls in the moderate price bracket for Kanazawa sushi. Plates are priced individually, so a full meal of several plates plus soup typically costs noticeably less than a formal counter-service sushi-ya near Omicho Market.
   - q: How do I get to Kourin Sushi from Kanazawa Station?
-    a: >-
-      It's about a 15-20 minute walk south from the station toward Omicho
-      Market, or a short ride on the Kanazawa Loop Bus to the Omicho Market stop
-      followed by a 5-minute walk north into Bakuromachi. A taxi takes roughly 5
-      minutes.
+    a: It's about a 15-20 minute walk south from the station toward Omicho Market, or a short ride on the Kanazawa Loop Bus to the Omicho Market stop followed by a 5-minute walk north into Bakuromachi. A taxi takes roughly 5 minutes.
   - q: What's the best time of year to visit for seafood?
-    a: >-
-      Winter (December-February) brings the richest Kanburi (yellowtail) and
-      Kobako crab, though it's also peak tourist season. Spring and early summer
-      bring lighter, milder fish varieties.
+    a: Winter (December-February) brings the richest Kanburi (yellowtail) and Kobako crab, though it's also peak tourist season. Spring and early summer bring lighter, milder fish varieties.
   - q: What else is nearby?
-    a: >-
-      Omicho Market is a 5-minute walk away, and Kenrokuen Garden and Kanazawa
-      Castle Park are about 15-20 minutes on foot, making it an easy lunch stop
-      before an afternoon of sightseeing.
+    a: Omicho Market is a 5-minute walk away, and Kenrokuen Garden and Kanazawa Castle Park are about 15-20 minutes on foot, making it an easy lunch stop before an afternoon of sightseeing.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-10'

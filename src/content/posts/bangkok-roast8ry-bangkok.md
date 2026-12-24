@@ -20,30 +20,15 @@ quickAnswer: >-
   months.
 faq:
   - q: How do I get to Roast8ry Bangkok?
-    a: >-
-      Take the Chao Phraya Express boat to Ratchawong Pier and walk in, or take
-      the MRT to Hua Lamphong and walk about 10–15 minutes toward Song Wat Road.
-      Grab is a reliable backup option.
+    a: Take the Chao Phraya Express boat to Ratchawong Pier and walk in, or take the MRT to Hua Lamphong and walk about 10–15 minutes toward Song Wat Road. Grab is a reliable backup option.
   - q: What is Roast8ry known for?
-    a: >-
-      It's the Bangkok branch of a celebrated Chiang Mai specialty coffee brand
-      founded by Arnon Thitiprasert, the 2017 World Latte Art Champion, known
-      for competition-grade espresso, filter coffee, and precise latte art.
+    a: It's the Bangkok branch of a celebrated Chiang Mai specialty coffee brand founded by Arnon Thitiprasert, the 2017 World Latte Art Champion, known for competition-grade espresso, filter coffee, and precise latte art.
   - q: When is the best time to visit?
-    a: >-
-      Weekday mornings tend to be calmer. Weekend afternoons get busy as
-      Chinatown fills with visitors heading toward Yaowarat, so avoid that
-      window if you want counter space.
+    a: Weekday mornings tend to be calmer. Weekend afternoons get busy as Chinatown fills with visitors heading toward Yaowarat, so avoid that window if you want counter space.
   - q: Should I check hours before going?
-    a: >-
-      Yes — as a recently opened location, hours and any reservation policy may
-      still be settling in. Check Roast8ry's official social media or Google
-      listing on the day you plan to visit.
+    a: Yes, as a recently opened location, hours and any reservation policy may still be settling in. Check Roast8ry's official social media or Google listing on the day you plan to visit.
   - q: What else is nearby?
-    a: >-
-      Song Wat Road itself is worth a walk for its shophouse cafés and river
-      glimpses, and Yaowarat's night food stalls are a short walk away for later
-      in the evening.
+    a: Song Wat Road itself is worth a walk for its shophouse cafés and river glimpses, and Yaowarat's night food stalls are a short walk away for later in the evening.
 aiGenerated: true
 heroImage:
   url: >-

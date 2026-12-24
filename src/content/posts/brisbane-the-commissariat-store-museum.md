@@ -1,6 +1,6 @@
 ---
 title: "The Commissariat Store Museum: Brisbane Travel Guide (4.5★)"
-description: "The Commissariat Store Museum sits at 115 William St in Brisbane City, inside a stone store that convicts built in 1829. 4.5★ (166 reviews) — what visitors say, hours, and tips."
+description: The Commissariat Store Museum sits at 115 William St in Brisbane City, inside a stone store that convicts built in 1829. 4.5★ (166 reviews). What visitors say, hours, and tips.
 country: "Australia"
 region: "Brisbane"
 category: "hidden-gem"

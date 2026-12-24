@@ -1,9 +1,9 @@
 ---
 lang: zh
 slug: hong-kong-fello
-srcHash: '01a6db8fe022'
+srcHash: '7c21f53f0184'
 title: Fello：香港旅行指南
-description: 香港Fello——一家新晋热门酒吧：它是什么、位于何处，以及如何前往。
+description: Fello是位于香港中环云咸街（Wyndham Street）的一家双层鸡尾酒吧，由Mius（2026年亚洲50最佳酒吧第36名）的调酒师戴嘉笙（Shelley Tai）操刀打造。
 quickAnswer: Fello是位于香港中环云咸街（Wyndham Street）的一家双层鸡尾酒吧，由Mius（2026年亚洲50最佳酒吧第36名）的调酒师戴嘉笙（Shelley Tai）操刀打造。最适合在工作日傍晚早些时候前往，趁苏豪区（Soho）人潮尚未涌来，光是招牌饮品玉露蜜瓜潘趣（Gyokuro Melon Punch）就值得专程一试。建议提前订位，或是开门时准点抵达——云咸街这个地址向来热闹不了几分钟就坐满。
 faq:
   - q: Fello具体位于哪里？

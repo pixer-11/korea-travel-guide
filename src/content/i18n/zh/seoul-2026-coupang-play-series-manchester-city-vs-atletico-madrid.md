@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: seoul-2026-coupang-play-series-manchester-city-vs-atletico-madrid
-srcHash: '66b7b16a5909'
+srcHash: '33947f72d2c0'
 title: 曼城对阵马德里竞技首尔站：2026年Coupang Play系列赛
 description: 2026年8月5日和9日，曼彻斯特城与马德里竞技将在首尔世界杯体育场展开Coupang Play系列赛。附门票、开球时间及交通指南。
 quickAnswer: 曼彻斯特城将于2026年8月5日对阵韩国K联赛联队,马德里竞技将于2026年8月9日出战，两场比赛均在首尔世界杯体育场（Seoul World Cup Stadium，位于麻浦区上岩洞Sangam）举行，是韩国规模最大的季前赛足球盛事——Coupang Play系列赛的一部分。请务必在门票开售第一时间购票，乘坐地铁6号线到世界杯体育场站（World Cup Stadium Station）前往，并在出发前于Coupang Play及主办方官方渠道确认具体开球时间和票档信息。
@@ -15,7 +15,7 @@ faq:
   - q: 应该提前多久到场？
     a: 建议至少提前90分钟抵达，以便顺利通过安检并从容找到座位区，尤其考虑到这类国际友谊赛预计需求旺盛。
   - q: 赛前赛后在体育场附近有什么好去处？
-    a: 有的——紧邻体育场的上岩世界杯公园（Sangam World Cup Park）拥有步道和绿地，附近还有一处商场综合体，设有餐厅和影院，适合赛前赛后消磨时间。
+    a: 有的，紧邻体育场的上岩世界杯公园（Sangam World Cup Park）拥有步道和绿地，附近还有一处商场综合体，设有餐厅和影院，适合赛前赛后消磨时间。
 ---
 
 ## 这场对决为何值得关注

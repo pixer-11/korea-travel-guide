@@ -1,10 +1,6 @@
 ---
 title: 'Markthalle Neun: Berlin Travel Guide (4.4★)'
-description: >-
-  Markthalle Neun is a 19th-century brick market hall on Eisenbahnstraße in
-  Berlin's Kreuzberg, a five-minute walk from Görlitzer Bahnhof (U1/U3), filled
-  with food stalls, producers and long shared tables. 4.4★ (20,428 reviews) —
-  what visitors say, hours, and tips.
+description: Markthalle Neun is a 19th-century brick market hall on Eisenbahnstraße in Berlin's Kreuzberg, a five-minute walk from Görlitzer Bahnhof (U1/U3), filled with food stalls, producers and long shared tables. 4.4★ (20,428 reviews). What visitors say, hours, and tips.
 country: Germany
 region: Berlin
 category: hidden-gem

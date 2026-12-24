@@ -1,10 +1,6 @@
 ---
 title: 'Ferry Building: San Francisco Travel Guide (4.6★)'
-description: >-
-  The Ferry Building in San Francisco's Embarcadero waterfront is a restored
-  1898 transit hall now packed with produce stalls, cheese counters, and
-  prepared-food vendors, open daily 6am–10pm. 4.6★ (38,854 reviews) — what
-  visitors say, hours, and tips.
+description: The Ferry Building in San Francisco's Embarcadero waterfront is a restored 1898 transit hall now packed with produce stalls, cheese counters, and prepared-food vendors, open daily 6am–10pm. 4.6★ (38,854 reviews). What visitors say, hours, and tips.
 country: United States
 region: San Francisco
 category: hidden-gem

@@ -1,9 +1,6 @@
 ---
 title: 'Gringo Gulch: Puerto Vallarta Travel Guide (4.5★)'
-description: >-
-  Gringo Gulch is a steep hillside residential pocket of Centro, Puerto
-  Vallarta, rising behind the Church of Our Lady of Guadalupe and above the Río
-  Cuale. 4.5★ (463 reviews) — what visitors say, hours, and tips.
+description: Gringo Gulch is a steep hillside residential pocket of Centro, Puerto Vallarta, rising behind the Church of Our Lady of Guadalupe and above the Río Cuale. 4.5★ (463 reviews). What visitors say, hours, and tips.
 country: Mexico
 region: Puerto Vallarta
 category: attraction

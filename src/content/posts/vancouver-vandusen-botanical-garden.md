@@ -1,6 +1,6 @@
 ---
 title: "VanDusen Botanical Garden: Vancouver Travel Guide (4.7★)"
-description: "VanDusen Botanical Garden sits at 5251 Oak St in Vancouver's Shaughnessy area, about a 15–20 minute walk from Canada Line's Oakridge–41st Avenue station, or right beside the Oak Street bus. 4.7★ (13,989 reviews) — what visitors say, hours, and tips."
+description: VanDusen Botanical Garden sits at 5251 Oak St in Vancouver's Shaughnessy area, about a 15–20 minute walk from Canada Line's Oakridge–41st Avenue station, or right beside the Oak Street bus. 4.7★ (13,989 reviews). What visitors say, hours, and tips.
 country: "Canada"
 region: "Vancouver"
 category: "hidden-gem"

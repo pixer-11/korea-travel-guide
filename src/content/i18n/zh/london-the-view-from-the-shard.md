@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: london-the-view-from-the-shard
-srcHash: '1731bad71ea4'
+srcHash: '07773024b13f'
 title: 碎片大厦观景台（The View from The Shard）伦敦旅行指南（4.6★）
 description: 碎片大厦观景台位于南华克（Southwark）碎片大厦的68至72层，紧邻伦敦桥站，天气晴好时视野可达40英里。评分4.6★（8,332条评价），游客口碑、开放时间和实用贴士都在这里。
 quickAnswer: 碎片大厦观景台位于南华克（Southwark）碎片大厦的68至72层，就在伦敦桥站旁边，天气晴好时视野可达40英里。建议提前预订分时段门票。工作日上午11点至下午2点、周末上午10点至中午12点人最少。目前观景台周一、周二闭馆，周六开放至晚上10点。

@@ -1,5 +1,5 @@
 ---
-srcHash: '58de93922b1c'
+srcHash: '15c447ba987f'
 lang: es
 slug: labuan-bajo-mimamori-cafe-labuan-bajo
 title: 'MIMAMORI CAFE: Guía de viaje de Labuan Bajo'

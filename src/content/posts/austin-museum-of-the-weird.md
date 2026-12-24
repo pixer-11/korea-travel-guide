@@ -1,10 +1,6 @@
 ---
 title: 'Museum of the Weird: Austin Travel Guide (4.2★)'
-description: >-
-  Museum of the Weird sits right on East 6th Street in downtown Austin, packed
-  with sideshow banners, shrunken heads, and a live Freak Show stage act tucked
-  behind the gift shop. 4.2★ (3,922 reviews) — what visitors say, hours, and
-  tips.
+description: Museum of the Weird sits right on East 6th Street in downtown Austin, packed with sideshow banners, shrunken heads, and a live Freak Show stage act tucked behind the gift shop. 4.2★ (3,922 reviews). What visitors say, hours, and tips.
 country: United States
 region: Austin
 category: hidden-gem
@@ -60,38 +56,18 @@ place:
 tags:
   - austin
   - hidden gem
-quickAnswer: >-
-  Museum of the Weird sits right on East 6th Street in downtown Austin, packed
-  with sideshow banners, shrunken heads, and a live Freak Show stage act tucked
-  behind the gift shop. It's open daily 10am, with the calmest visit on weekends
-  between 10am and 11am — avoid Saturday and Sunday afternoons from 1pm on, when
-  6th Street crowds spill inside. Budget 45–60 minutes, more if the live show is
-  running.
+quickAnswer: Museum of the Weird sits right on East 6th Street in downtown Austin, packed with sideshow banners, shrunken heads, and a live Freak Show stage act tucked behind the gift shop. It's open daily 10am, with the calmest visit on weekends between 10am and 11am. Avoid Saturday and Sunday afternoons from 1pm on, when 6th Street crowds spill inside. Budget 45–60 minutes, more if the live show is running.
 faq:
   - q: How long should I spend at Museum of the Weird?
-    a: >-
-      Most visits run 45 minutes to an hour for the exhibit halls alone. Add
-      20–30 minutes if you plan to catch the live Freak Show performance in the
-      back theater.
+    a: Most visits run 45 minutes to an hour for the exhibit halls alone. Add 20–30 minutes if you plan to catch the live Freak Show performance in the back theater.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekends are calmest between 10am and 11am, right at opening. On weekdays,
-      crowds stay light throughout the 10am–8pm stretch, so any weekday
-      afternoon works well too.
+    a: Weekends are calmest between 10am and 11am, right at opening. On weekdays, crowds stay light throughout the 10am–8pm stretch, so any weekday afternoon works well too.
   - q: What's the best time to avoid crowds?
-    a: >-
-      Skip Saturday and Sunday afternoons from 1pm onward — that's when 6th
-      Street foot traffic peaks and the museum fills up alongside it.
+    a: Skip Saturday and Sunday afternoons from 1pm onward. That's when 6th Street foot traffic peaks and the museum fills up alongside it.
   - q: How do I get there and is parking easy?
-    a: >-
-      It's at 412 E 6th St in downtown Austin, walkable from most downtown
-      hotels. Street parking is limited, so a paid downtown garage is the more
-      reliable option.
+    a: It's at 412 E 6th St in downtown Austin, walkable from most downtown hotels. Street parking is limited, so a paid downtown garage is the more reliable option.
   - q: What's nearby if I want to make a day of it?
-    a: >-
-      The Austin Convention Center and the bars and live music venues of Dirty
-      Sixth are all within a few minutes' walk, making it easy to combine with
-      an evening out.
+    a: The Austin Convention Center and the bars and live music venues of Dirty Sixth are all within a few minutes' walk, making it easy to combine with an evening out.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-25'

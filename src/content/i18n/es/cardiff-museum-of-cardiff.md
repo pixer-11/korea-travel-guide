@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cardiff-museum-of-cardiff
-srcHash: '3cbb76d2dbc6'
+srcHash: '07bc2270b60f'
 title: 'Museo de Cardiff: guía de viaje (4.4★)'
 description: 'En pleno centro de Cardiff, el Museo de Cardiff ocupa la Antigua Biblioteca de The Hayes, justo enfrente de las calles comerciales de St David''s y a pocos minutos a pie de la estación de Cardiff Central. 4.4★ (912 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En pleno centro de Cardiff, el Museo de Cardiff (Museum of Cardiff) ocupa la Antigua Biblioteca (Old Library) de The Hayes, justo enfrente de las calles comerciales de St David's y a pocos minutos a pie de la estación de Cardiff Central. Sus expositores interactivos recorren la historia de la ciudad. Abre de lunes a sábado, de 10:00 a 16:00, y cierra los domingos. Calcule entre 60 y 90 minutos de visita y procure llegar antes de media tarde para que el cierre de las 16:00 no le obligue a salir con prisas.

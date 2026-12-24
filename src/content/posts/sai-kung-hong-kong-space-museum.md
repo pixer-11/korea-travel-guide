@@ -1,9 +1,6 @@
 ---
 title: 'Hong Kong Space Museum: Tsim Sha Tsui Travel Guide (4.2★)'
-description: >-
-  The Hong Kong Space Museum sits on Salisbury Road in Tsim Sha Tsui, right on
-  the Kowloon harbourfront. 4.2★ (7,031 reviews) — what visitors say, hours, and
-  tips.
+description: The Hong Kong Space Museum sits on Salisbury Road in Tsim Sha Tsui, right on the Kowloon harbourfront. 4.2★ (7,031 reviews). What visitors say, hours, and tips.
 country: Hong Kong
 region: Tsim Sha Tsui
 category: attraction

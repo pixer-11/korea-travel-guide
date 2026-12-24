@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: lake-tekapo-university-of-canterbury-mt-john-observatory
-srcHash: 'ac07f80d215d'
+srcHash: '9ad1ec357ef6'
 title: 'Observatorio Mt John de la Universidad de Canterbury: guía de viaje del lago Tekapo'
 description: En la cima del monte John, sobre el pueblo de Lake Tekapo y dentro de la Reserva Internacional de Cielo Oscuro Aoraki Mackenzie, se alza el Observatorio Mt John de la Universidad de Canterbury. Con una valoración de 4.7★ (1,933 reseñas), le contamos qué opinan los visitantes, cuáles son los horarios y qué conviene saber.
 quickAnswer: El Observatorio Mt John de la Universidad de Canterbury (University of Canterbury Mt John Observatory) corona el monte John, por encima del pueblo de Lake Tekapo, dentro de la Reserva Internacional de Cielo Oscuro Aoraki Mackenzie (Aoraki Mackenzie International Dark Sky Reserve). Durante el día se puede subir en coche por la carretera de peaje o a pie por el sendero de la cumbre. Según Google, el horario de visita es actualmente de 10am–4pm, aunque varía según la estación. Quien quiera contemplar el cielo nocturno desde lo alto deberá reservar una visita guiada de observación de estrellas.

@@ -1,9 +1,9 @@
 ---
 lang: ko
 slug: bangkok-etcha
-srcHash: 'da61e544e7a9'
+srcHash: '95d584598649'
 title: '에차: 방콕 맛집 탐방'
-description: 태국 방콕의 새롭게 떠오르는 레스토랑 에차(Etcha) — 어떤 곳이고, 어디에 있으며, 어떻게 방문하면 되는지 안내합니다.
+description: 에차는 짜오프라야강(Chao Phraya River) 강변, 끄룽톤부리(Krung Thon Buri) 인근에 위치한 챠트리움 그랜드 방콕(Chatrium Grand Bangkok) 7층에 자리한 '경계 없는 다이닝(borderless dining)' 레스토랑입니다.
 quickAnswer: 에차는 짜오프라야강(Chao Phraya River) 강변, 끄룽톤부리(Krung Thon Buri) 인근에 위치한 챠트리움 그랜드 방콕(Chatrium Grand Bangkok) 7층에 자리한 '경계 없는 다이닝(borderless dining)' 레스토랑입니다. 자코모 프리만테(Giacomo Primante) 셰프는 유럽 조리 기법에 태국 식재료를 접목한 요리로 2026년 미쉐린 1스타를 받았습니다. 별을 받은 직후에는 예약이 금세 차는 편이니 미리 예약하시고, 현재 운영 시간은 방문 전 호텔에 직접 확인하시기 바랍니다. 해 질 무렵 7층에서 내려다보는 강 풍경을 놓치지 않으려면 저녁 예약을 노려보세요.
 faq:
   - q: 에차는 정확히 어디에 있나요?

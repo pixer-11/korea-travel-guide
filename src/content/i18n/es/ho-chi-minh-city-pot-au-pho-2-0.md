@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: ho-chi-minh-city-pot-au-pho-2-0
-srcHash: 'f077c42446f5'
+srcHash: 'a584b2f672a0'
 title: 'Pot au Phở 2.0: guía de viaje de Ciudad Ho Chi Minh'
-description: 'Todo sobre Pot au Phở 2.0, uno de los locales nuevos más comentados de Ciudad Ho Chi Minh (Vietnam): qué es, dónde se encuentra y cómo organizar la visita.'
+description: Pot au Phở 2.0 es el nuevo restaurante del chef Peter Cuong Franklin en Ciudad Ho Chi Minh, donde el phở se reinterpreta con técnicas de alta cocina.
 quickAnswer: Pot au Phở 2.0 es el nuevo restaurante del chef Peter Cuong Franklin en Ciudad Ho Chi Minh, donde el phở se reinterpreta con técnicas de alta cocina. Llega como continuación del concepto que se hizo viral en todo el mundo con aquel tazón de phở de lujo que acaparó titulares internacionales. Con tanta expectación, la reserva es hoy imprescindible para conseguir mesa. Como ocurre con cualquier apertura de moda, las condiciones cambian deprisa, así que conviene confirmar el horario y la disponibilidad directamente con el restaurante antes de ir.
 faq:
   - q: ¿Por qué es conocido Pot au Phở 2.0?

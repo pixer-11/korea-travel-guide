@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cardiff-shree-swaminarayan-temple-cardiff
-srcHash: '7716134224d9'
+srcHash: '6ccd223a544b'
 title: 'Templo Shree Swaminarayan: guía de viaje de Cardiff (4.7★)'
 description: En el número 4 de Merches Place, en la zona de Grangetown y Riverside, a poca distancia a pie al sur de la estación de Cardiff Central, se encuentra el templo Shree Swaminarayan de Cardiff. Con 4.7★ (233 reseñas), le contamos qué opinan los visitantes, cuáles son sus horarios y qué conviene saber.
 quickAnswer: 'El templo Shree Swaminarayan de Cardiff está en el número 4 de Merches Place, en la zona de Grangetown y Riverside, a un corto paseo al sur de la estación de Cardiff Central. Abre en dos franjas: actualmente, todas las mañanas de 6:30 a 9:00am, y por la tarde de 4:00 a 7:00pm entre semana y de 4:00 a 6:45pm los fines de semana. Procure llegar dentro de uno de esos horarios, descálcese en la entrada y reserve entre 30 y 45 minutos para la visita.'

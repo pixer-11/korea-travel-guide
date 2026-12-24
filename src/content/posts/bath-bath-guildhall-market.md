@@ -1,6 +1,6 @@
 ---
 title: "Bath Guildhall Market: Travel Guide (4.4★)"
-description: "Bath Guildhall Market is a covered Bath stone market on High Street in central Bath, a few steps from Bath Abbey and Pulteney Bridge, with deli, sweet, book and pet supply stalls plus a café. 4.4★ (1,317 reviews) — what visitors say, hours, and tips."
+description: Bath Guildhall Market is a covered Bath stone market on High Street in central Bath, a few steps from Bath Abbey and Pulteney Bridge, with deli, sweet, book and pet supply stalls plus a café. 4.4★ (1,317 reviews). What visitors say, hours, and tips.
 country: "United Kingdom"
 region: "Bath"
 category: "hidden-gem"

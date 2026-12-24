@@ -1,6 +1,6 @@
 ---
 title: "Takamatsu Castle Park: Travel Guide (4.0★)"
-description: Takamatsu Castle Park sits beside Kotoden Takamatsu-Chikko Station in central Takamatsu, about a five-minute walk from JR Takamatsu Station. 4.0★ (4,130 reviews) — what visitors say, hours, and tips.
+description: Takamatsu Castle Park sits beside Kotoden Takamatsu-Chikko Station in central Takamatsu, about a five-minute walk from JR Takamatsu Station. 4.0★ (4,130 reviews). What visitors say, hours, and tips.
 country: Japan
 region: Takamatsu
 category: hidden-gem

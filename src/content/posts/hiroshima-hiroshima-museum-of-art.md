@@ -1,10 +1,6 @@
 ---
 title: 'Hiroshima Museum of Art: Travel Guide (4.4★)'
-description: >-
-  The Hiroshima Museum of Art sits in Motomachi, Naka Ward, inside Hiroshima
-  Central Park, a short walk from Kamiyacho tram stop and about 10 minutes on
-  foot from Peace Memorial Park. 4.4★ (2,956 reviews) — what visitors say,
-  hours, and tips.
+description: The Hiroshima Museum of Art sits in Motomachi, Naka Ward, inside Hiroshima Central Park, a short walk from Kamiyacho tram stop and about 10 minutes on foot from Peace Memorial Park. 4.4★ (2,956 reviews). What visitors say, hours, and tips.
 country: Japan
 region: Hiroshima
 category: attraction

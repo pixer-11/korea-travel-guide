@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: lima-casa-de-aliaga
-srcHash: '65ce6f2a5c7b'
+srcHash: '72759db443d9'
 title: 'Casa de Aliaga: guía de viaje de Lima (4.4★)'
 description: A media cuadra de la Plaza de Armas, en el Jr. de la Unión 224 del centro histórico de Lima, se alza la Casa de Aliaga, una mansión colonial levantada sobre el solar que Francisco Pizarro otorgó en 1535. Con 4.4★ (832 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: En el Jr. de la Unión 224, en pleno centro histórico de Lima y a media cuadra de la Plaza de Armas, se encuentra la Casa de Aliaga, mansión colonial construida sobre el solar que Francisco Pizarro otorgó en 1535. Solo se recorre en visitas guiadas que deben concertarse con antelación, y Google indica actualmente un horario de 10am–4pm. Calcule alrededor de una hora y, al terminar, acérquese a pie a la Catedral y al Palacio de Gobierno, que quedan a la vuelta de la esquina.

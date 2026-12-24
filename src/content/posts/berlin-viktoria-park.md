@@ -1,10 +1,6 @@
 ---
 title: 'Viktoria Park: Berlin Travel Guide (4.5★)'
-description: >-
-  Viktoria Park in Kreuzberg, Berlin, is the hillside park around the Kreuzberg
-  summit, crowned by Schinkel's cast-iron National Monument for the Napoleonic
-  Wars and cut by a man-made waterfall. 4.5★ (13,043 reviews) — what visitors
-  say, hours, and tips.
+description: Viktoria Park in Kreuzberg, Berlin, is the hillside park around the Kreuzberg summit, crowned by Schinkel's cast-iron National Monument for the Napoleonic Wars and cut by a man-made waterfall. 4.5★ (13,043 reviews). What visitors say, hours, and tips.
 country: Germany
 region: Berlin
 category: attraction

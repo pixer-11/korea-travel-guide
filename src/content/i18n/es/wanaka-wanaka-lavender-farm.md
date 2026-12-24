@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: wanaka-wanaka-lavender-farm
-srcHash: '141eb435801a'
+srcHash: 'c05c75868186'
 title: 'Wānaka Lavender Farm: guía de viaje de Wanaka (4.6★)'
 description: 'En el 36 de Morris Road, a las afueras rurales de Wanaka (Nueva Zelanda), se encuentra Wānaka Lavender Farm, una granja de lavanda en plena actividad con jardines paisajísticos, alpacas, cafetería y una tienda de aceite de lavanda, miel y jabones. Valoración de 4.6★ (3,012 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En el 36 de Morris Road, a las afueras rurales de Wanaka (Nueva Zelanda), se encuentra Wānaka Lavender Farm. Esta granja de lavanda sigue en plena producción y cuenta con jardines paisajísticos, alpacas, una cafetería y una tienda donde se venden aceite de lavanda, miel y jabones. Actualmente abre todos los días de 9am–5pm. Entre semana, las horas más tranquilas van de 10am–11am y de 4pm–5pm; conviene evitar los fines de semana entre las 12pm y las 3pm.

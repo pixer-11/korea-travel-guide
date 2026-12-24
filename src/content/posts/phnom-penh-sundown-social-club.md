@@ -1,6 +1,6 @@
 ---
 title: 'Sundown Social Club: Phnom Penh Travel Guide'
-description: 'Sundown Social Club in Phnom Penh, Cambodia — a new/trending spot: what it is, where it is, and how to visit.'
+description: Sundown Social Club is a rooftop bar near the Russian Market (Phsar Toul Tom Poung) neighbourhood in Phnom Penh, favoured by expats and travelers who trade tips about it on Reddit and local forums.
 country: Cambodia
 region: Phnom Penh
 category: hidden-gem

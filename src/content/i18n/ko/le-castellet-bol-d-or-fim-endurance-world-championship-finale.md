@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: le-castellet-bol-d-or-fim-endurance-world-championship-finale
-srcHash: '508d4e8e999d'
+srcHash: '070ddcd2c130'
 title: 볼도르(FIM 내구 세계 선수권 최종전) 관람 정보 (르 카스텔레)
 description: FIM 내구 세계 선수권 시즌을 마무리하는 24시간 최종전 볼도르는 프랑스 르 카스텔레의 폴 리카르 서킷에서 2026년 9월 17~20일 일정으로 준비되었습니다.
 quickAnswer: 볼도르(Bol d'Or)는 FIM 내구 세계 선수권 시즌의 대미를 장식하는 24시간 내구 레이스입니다. 2026년 대회는 9월 17~20일 일정이었고, 장소는 프로방스 르 카스텔레(Le Castellet) 인근의 폴 리카르 서킷(Circuit Paul Ricard)이었습니다. 프로그램은 긴 주말 동안 이어지도록 짜여 있었습니다. 목요일과 금요일에 연습 주행과 예선이 차례로 진행되고, 본 레이스는 토요일 오후에 출발해 밤을 지나 일요일까지 이어지는 구성이었습니다. 등급별 티켓과 게이트 운영 시간, 세션별 시간표는 볼도르 및 FIM EWC 주최 측이 발표했습니다.

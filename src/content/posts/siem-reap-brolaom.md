@@ -1,6 +1,6 @@
 ---
 title: 'Brolaom: Siem Reap Travel Guide'
-description: 'Brolaom in Siem Reap, Cambodia — a new/trending spot: what it is, where it is, and how to visit.'
+description: Brolaom is a specialty-coffee roaster near Sister Srey in Siem Reap, opened in September 2023, focused on 100% arabica beans brewed to bring out fruit-forward notes like peach and lychee.
 country: Cambodia
 region: Siem Reap
 category: hidden-gem

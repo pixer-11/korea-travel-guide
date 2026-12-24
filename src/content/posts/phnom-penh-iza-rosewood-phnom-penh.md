@@ -1,6 +1,6 @@
 ---
 title: 'Iza (Rosewood Phnom Penh): Where to Eat'
-description: 'Iza (Rosewood Phnom Penh) in Phnom Penh, Cambodia — a new/trending spot: what it is, where it is, and how to visit.'
+description: Iza is the Japanese fine-dining restaurant inside Rosewood Phnom Penh, perched high in the Vattanac Capital Tower on Monivong Boulevard.
 country: Cambodia
 region: Phnom Penh
 category: restaurant

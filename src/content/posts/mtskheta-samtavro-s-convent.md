@@ -1,9 +1,6 @@
 ---
 title: 'Samtavro''s Convent: Mtskheta Travel Guide (4.9★)'
-description: >-
-  Samtavro's Convent sits in the northern part of Mtskheta, a short walk up from
-  Svetitskhoveli Cathedral. 4.9★ (3,234 reviews) — what visitors say, hours, and
-  tips.
+description: Samtavro's Convent sits in the northern part of Mtskheta, a short walk up from Svetitskhoveli Cathedral. 4.9★ (3,234 reviews). What visitors say, hours, and tips.
 country: Georgia
 region: Mtskheta
 category: hidden-gem

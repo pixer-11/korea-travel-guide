@@ -1,6 +1,6 @@
 ---
 title: "Sakima Art Museum: Okinawa Travel Guide (4.4★)"
-description: "Sakima Art Museum is a small private museum in Uehara, Ginowan, in central Okinawa, built on land returned from the edge of US Marine Corps Air Station Futenma. 4.4★ (344 reviews) — what visitors say, hours, and tips."
+description: Sakima Art Museum is a small private museum in Uehara, Ginowan, in central Okinawa, built on land returned from the edge of US Marine Corps Air Station Futenma. 4.4★ (344 reviews). What visitors say, hours, and tips.
 country: "Japan"
 region: "Okinawa"
 category: "attraction"

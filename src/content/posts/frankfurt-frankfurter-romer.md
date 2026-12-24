@@ -1,6 +1,6 @@
 ---
 title: "Frankfurter Römer: Frankfurt Travel Guide (4.7★)"
-description: "The Frankfurter Römer is Frankfurt's medieval town hall on the Römerberg square in the Innenstadt (Altstadt), a two-minute walk from Dom/Römer U-Bahn station (U4, U5). 4.7★ (4,341 reviews) — what visitors say, hours, and tips."
+description: The Frankfurter Römer is Frankfurt's medieval town hall on the Römerberg square in the Innenstadt (Altstadt), a two-minute walk from Dom/Römer U-Bahn station (U4, U5). 4.7★ (4,341 reviews). What visitors say, hours, and tips.
 country: "Germany"
 region: "Frankfurt"
 category: "attraction"

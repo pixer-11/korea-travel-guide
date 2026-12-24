@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: byron-bay-cape-byron-lighthouse
-srcHash: 'c2cdfdf570a9'
+srcHash: '1aae150912fe'
 title: 拜伦角灯塔：拜伦湾旅行指南（4.7★）
 description: 拜伦角灯塔矗立在Lighthouse Rd尽头的岬角上，距拜伦湾镇中心约3 km，地处澳大利亚大陆最东端。评分4.7★（9,601条评价），本文整理了游客评价、开放时间与实用贴士。
 quickAnswer: 拜伦角灯塔（Cape Byron Lighthouse）矗立在Lighthouse Rd尽头的岬角上，距拜伦湾（Byron Bay）镇中心约3 km，地处澳大利亚大陆最东端。上山最好走拜伦角步道环线，可以从克拉克斯海滩或帕斯角出发。走完环线再参观灯塔，要预留两到三个小时。最好赶在日出时分前往，或者选在6月至11月的鲸鱼迁徙季。

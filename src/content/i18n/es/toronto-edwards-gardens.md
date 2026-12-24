@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: toronto-edwards-gardens
-srcHash: 'acba80a669f7'
+srcHash: 'e52a192628eb'
 title: 'Edwards Gardens: guía de viaje de Toronto (4.7★)'
 description: 'En la esquina de Lawrence Avenue East con Leslie Street, en North York (Toronto), Edwards Gardens es el jardín de una antigua finca que se recorre gratis. Tiene parterres de perennes, una rocalla, fuentes y un sendero por el valle del arroyo, y justo al lado está el Toronto Botanical Garden. 4.7★ (9,471 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En la esquina de Lawrence Avenue East con Leslie Street, en North York (Toronto), se encuentra Edwards Gardens, el jardín de una antigua finca que puede recorrerse gratis. Ofrece parterres de perennes, una rocalla, fuentes y un sendero por el valle del arroyo, y linda con el Toronto Botanical Garden. Los momentos más tranquilos son los días laborables de 10am a 12pm o de 6pm a 8pm. Los fines de semana conviene evitar la franja de 11am a 7pm, cuando hay más gente. Calcule entre 1.5 y 2 horas, o algo más si decide bajar por el sendero del arroyo hacia el sur.

@@ -1,9 +1,6 @@
 ---
 title: 'Huacachina Oasis: Travel Guide (4.6★)'
-description: >-
-  Huacachina Oasis is a small lagoon village ringed by sand dunes about 5 km
-  west of Ica city in southern Peru, reached by a short taxi ride from the Ica
-  bus terminals. 4.6★ (5,070 reviews) — what visitors say, hours, and tips.
+description: Huacachina Oasis is a small lagoon village ringed by sand dunes about 5 km west of Ica city in southern Peru, reached by a short taxi ride from the Ica bus terminals. 4.6★ (5,070 reviews). What visitors say, hours, and tips.
 country: Peru
 region: Huacachina
 category: attraction

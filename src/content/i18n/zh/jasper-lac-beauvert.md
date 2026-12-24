@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: jasper-lac-beauvert
-srcHash: 'e0bee95b3d5f'
+srcHash: '5fb566bf93d0'
 title: 博韦尔湖：贾斯珀旅行指南（4.8★）
 description: 从贾斯珀镇区沿老堡角路（Old Fort Point Road）往东，开车不久就能到达博韦尔湖。这片冰川绿色的小湖畔坐落着费尔蒙贾斯珀公园旅馆。评分4.8★（286条评价），本文汇总游客评价、开放时间和实用建议。
 quickAnswer: 博韦尔湖（Lac Beauvert）是一片泛着冰川绿色的小湖。从贾斯珀镇区沿老堡角路（Old Fort Point Road）往东，开车不久即到，费尔蒙贾斯珀公园旅馆（Fairmont Jasper Park Lodge）就建在湖畔。环湖步道平坦好走，建议清晨或傍晚前往，这时湖水颜色最浓，岸边也最清静。游览预留1–2小时即可，记得随身携带有效的加拿大国家公园通行证。

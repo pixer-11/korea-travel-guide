@@ -1,6 +1,6 @@
 ---
 title: "Argentière - Grands Montets: Chamonix Travel Guide (4.8★)"
-description: "Argentière - Grands Montets is the lift-served mountain above Argentière village, about 10 km up the valley from central Chamonix. 4.8★ (101 reviews) — what visitors say, hours, and tips."
+description: Argentière - Grands Montets is the lift-served mountain above Argentière village, about 10 km up the valley from central Chamonix. 4.8★ (101 reviews). What visitors say, hours, and tips.
 country: "France"
 region: "Chamonix"
 category: "attraction"

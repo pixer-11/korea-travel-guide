@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: cairns-the-chambers
-srcHash: 'ce2221ab888b'
+srcHash: '953ad2036525'
 title: The Chambers：凯恩斯旅行指南（4.6★）
 description: The Chambers位于凯恩斯市区21 Spence St，是一家带露台的休闲早午餐咖啡馆，从大堡礁码头（Reef Fleet Terminal）往内陆方向步行片刻即到。4.6★（1,098条评价），本文汇总游客评价、营业时间和实用贴士。
 quickAnswer: The Chambers是一家带露台的休闲早午餐咖啡馆，地址为凯恩斯市区21 Spence St，从大堡礁码头（Reef Fleet Terminal）往内陆方向走几步就到。店铺每天早上7点至下午2点营业，适合吃早餐或早一点的午餐。如果当天要坐船出海看珊瑚礁，最好早点去。

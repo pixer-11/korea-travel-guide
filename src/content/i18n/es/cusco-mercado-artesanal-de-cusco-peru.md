@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cusco-mercado-artesanal-de-cusco-peru
-srcHash: 'd197bb08efe5'
+srcHash: '36810d66f55a'
 title: 'Mercado Artesanal de Cusco Perú: guía de viaje (4.4★)'
 description: El Mercado Artesanal de Cusco Perú es un mercado de artesanías situado en Av. El Sol 1226, hacia el extremo bajo de la avenida El Sol, a unos 15–20 minutos a pie cuesta abajo desde la Plaza de Armas. Tiene una valoración de 4.4★ con 552 reseñas. Aquí encontrará las opiniones de los visitantes, el horario y varios consejos.
 quickAnswer: En Av. El Sol 1226, hacia el extremo bajo de la avenida El Sol, se encuentra el Mercado Artesanal de Cusco Perú, un mercado de artesanías situado a unos 15–20 minutos a pie cuesta abajo desde la Plaza de Armas. Actualmente abre todos los días de 8am–8pm, de modo que resulta fácil incluirlo por la mañana o a última hora de la tarde. Para comparar prendas de alpaca, tejidos y recuerdos, el ambiente es más tranquilo que en las tiendas que rodean la plaza principal.

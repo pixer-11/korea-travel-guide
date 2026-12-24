@@ -1,6 +1,6 @@
 ---
 title: "Carbon Market: Cebu Travel Guide (4.2★)"
-description: "Carbon Market is Cebu City's oldest and biggest open-air market, on M. C. Briones Street in downtown Cebu, a short walk from Colon Street and the Basilica del Santo Niño. 4.2★ (7,582 reviews) — what visitors say, hours, and tips."
+description: Carbon Market is Cebu City's oldest and biggest open-air market, on M. C. Briones Street in downtown Cebu, a short walk from Colon Street and the Basilica del Santo Niño. 4.2★ (7,582 reviews). What visitors say, hours, and tips.
 country: "Philippines"
 region: "Cebu"
 category: "hidden-gem"

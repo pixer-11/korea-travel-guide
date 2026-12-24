@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: ibiza-torre-des-savinar
-srcHash: '1a64d84a6688'
+srcHash: '6d0f4265c162'
 title: 'Torre des Savinar: guía de viaje de Ibiza (4.7★)'
 description: En lo alto de los acantilados de Cala d'Hort, en Sant Josep de sa Talaia (costa suroeste de Ibiza), se alza la Torre des Savinar, una atalaya circular de piedra levantada en la década de 1750 frente a Es Vedrà. Con una valoración de 4.7★ (704 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
 quickAnswer: 'Frente a Es Vedrà, en lo alto de los acantilados de Cala d''Hort, se levanta la Torre des Savinar. Esta atalaya circular de piedra data de la década de 1750 y pertenece a Sant Josep de sa Talaia, en la costa suroeste de Ibiza. Lo habitual es dejar el coche en el camino de tierra y subir a pie entre los pinos. El mejor momento es la puesta de sol, así que conviene llevar una linterna para el regreso. Antes de ir, consulte Google: en este momento indica que el lugar está abierto las 24 horas.'

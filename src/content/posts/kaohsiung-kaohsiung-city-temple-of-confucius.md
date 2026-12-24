@@ -1,9 +1,6 @@
 ---
 title: 'Kaohsiung City Temple of Confucius: Travel Guide (4.3★)'
-description: >-
-  The Kaohsiung City Temple of Confucius sits beside Lotus Lake in Zuoying
-  District, open Tuesday to Sunday 9am–5pm and closed Mondays. 4.3★ (2,340
-  reviews) — what visitors say, hours, and tips.
+description: The Kaohsiung City Temple of Confucius sits beside Lotus Lake in Zuoying District, open Tuesday to Sunday 9am–5pm and closed Mondays. 4.3★ (2,340 reviews). What visitors say, hours, and tips.
 country: Taiwan
 region: Kaohsiung
 category: attraction

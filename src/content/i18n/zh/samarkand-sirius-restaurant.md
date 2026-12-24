@@ -1,9 +1,9 @@
 ---
 lang: zh
 slug: samarkand-sirius-restaurant
-srcHash: '7c5126a2525e'
+srcHash: 'f7130ef0fe9d'
 title: 撒马尔罕Sirius餐厅旅行指南
-description: Sirius餐厅是乌兹别克斯坦撒马尔罕新近走红的一家餐厅。本文介绍它的特色、位置，以及前往用餐的实用建议。
+description: Sirius餐厅是撒马尔罕的一家屋顶露台餐厅。开业不久便迅速积累了好口碑，主要凭借流利的英语服务和露台氛围。
 quickAnswer: Sirius餐厅是撒马尔罕的一家屋顶露台餐厅。开业不久便迅速积累了好口碑，主要凭借流利的英语服务和露台氛围。目前还没有公开资料说明哪个时段最适合前往，建议提前订位，并点名要日落时分的露台座位。新开的餐厅营业安排随时可能调整，出发前最好直接向餐厅确认当前的营业时间和订位规定。
 faq:
   - q: Sirius餐厅位于撒马尔罕的什么地方？

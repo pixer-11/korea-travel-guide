@@ -3,8 +3,8 @@ lang: es
 slug: okinawa-chatan-steam-seafood
 srcHash: '8afe481fb8d0'
 title: 'Chatan Steam Seafood: dónde comer en Okinawa'
-description: Chatan Steam Seafood es un bufé de marisco al vapor para elegir tú mismo, situado en el 3.er piso de un edificio en Mihama, Chatan — el distrito de American Village en la costa oeste de Okinawa.
-quickAnswer: Chatan Steam Seafood es un bufé de marisco al vapor para elegir tú mismo, situado en el 3.er piso de un edificio en Mihama, Chatan — el distrito de American Village en la costa oeste de Okinawa. Los comensales seleccionan marisco fresco, patas de cangrejo, langostinos y pescado de un expositor con hielo, se lo entregan al personal, y se cocina al vapor al momento y se lleva a la mesa. Conviene ir temprano o fuera de las horas punta (almuerzo entre semana) para evitar la espera; suele generar largas colas a pesar de —o precisamente por— su calificación de 4.7 con casi 3,500 reseñas.
+description: 'Chatan Steam Seafood es un bufé de marisco al vapor para elegir tú mismo, situado en el 3.er piso de un edificio en Mihama, Chatan: el distrito de American Village en la costa oeste de Okinawa.'
+quickAnswer: 'Chatan Steam Seafood es un bufé de marisco al vapor para elegir tú mismo, situado en el 3.er piso de un edificio en Mihama, Chatan: el distrito de American Village en la costa oeste de Okinawa. Los comensales seleccionan marisco fresco, patas de cangrejo, langostinos y pescado de un expositor con hielo, se lo entregan al personal, y se cocina al vapor al momento y se lleva a la mesa. Conviene ir temprano o fuera de las horas punta (almuerzo entre semana) para evitar la espera; suele generar largas colas a pesar de —o precisamente por— su calificación de 4.7 con casi 3,500 reseñas.'
 faq:
   - q: ¿Cómo llego a Chatan Steam Seafood sin coche?
     a: No hay línea de tren hasta Chatan, así que la mayoría de los visitantes va en coche o en taxi. Si te alojas en Naha, un taxi tarda entre 30 y 40 minutos aproximadamente; algunos hoteles resort a lo largo de la costa de Chatan ofrecen traslados hasta American Village.
@@ -38,9 +38,9 @@ Las salsas y aderezos para mojar —mantequilla con ajo, ponzu, o una mezcla cí
 
 ## Cuándo ir
 
-Espera hacer fila, sobre todo en la cena y los fines de semana — este es uno de los locales de marisco más concurridos de la zona de American Village, y las colas son una característica conocida de la experiencia, no una excepción. Llegar justo a la apertura para el almuerzo, o ir en un día entre semana por la tarde, es la mejor manera de reducir la espera.
+Espera hacer fila, sobre todo en la cena y los fines de semana. Este es uno de los locales de marisco más concurridos de la zona de American Village, y las colas son una característica conocida de la experiencia, no una excepción. Llegar justo a la apertura para el almuerzo, o ir en un día entre semana por la tarde, es la mejor manera de reducir la espera.
 
-Si puedes, pregunta sobre reservas o un sistema de lista de espera con llamada previa, ya que la disponibilidad y el proceso pueden cambiar con el tiempo. Combina la comida con un paseo nocturno por American Village después — el paseo marítimo de Sunset Beach y la enorme noria cercana son un complemento natural, sobre todo si programas la cena para coincidir con la puesta de sol sobre el Mar de la China Oriental.
+Si puedes, pregunta sobre reservas o un sistema de lista de espera con llamada previa, ya que la disponibilidad y el proceso pueden cambiar con el tiempo. Combina la comida con un paseo nocturno por American Village después. El paseo marítimo de Sunset Beach y la enorme noria cercana son un complemento natural, sobre todo si programas la cena para coincidir con la puesta de sol sobre el Mar de la China Oriental.
 
 ## Cerca de allí y consejos
 

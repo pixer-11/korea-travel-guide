@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: guanajuato-basilica-colegiata-de-nuestra-senora-de-guanajuato
-srcHash: 'bd0a68c2e02a'
+srcHash: 'cbb0202617df'
 title: 과나후아토 성모 대성당 여행 가이드
 description: 과나후아토 성모 대성당(Basílica Colegiata de Nuestra Señora de Guanajuato)은 과나후아토 구시가지 소나 센트로(Zona Centro)의 플라사 데 라 파스(Plaza de la Paz)에 있습니다. 주소는 C. Ponciano Aguilar 7이며, 우니온 정원(Jardín de la Unión)에서 걸어서 쉽게 갈 수 있습니다. 평점 4.8★(리뷰 2,155개)를 받은 이곳의 방문객 후기와 운영 시간, 여행 팁을 정리했습니다.
 quickAnswer: 과나후아토 성모 대성당(Basílica Colegiata de Nuestra Señora de Guanajuato)은 과나후아토 구시가지 소나 센트로(Zona Centro)의 플라사 데 라 파스(Plaza de la Paz)에 있습니다. 주소는 C. Ponciano Aguilar 7이고, 우니온 정원(Jardín de la Unión)에서 걸어서 금방 닿습니다. 현재 운영 시간은 월요일부터 금요일까지 오전 9:30~오후 4시, 토요일은 오전 9:30~오후 12:30이며, 구글에는 일요일이 휴무로 나와 있습니다. 내부 관람에는 20~40분 정도면 충분합니다. 이곳을 찾는 가장 큰 이유는 중앙 제단에 모셔진 목조 성모상으로, 8세기에 만들어진 것으로 전해집니다.

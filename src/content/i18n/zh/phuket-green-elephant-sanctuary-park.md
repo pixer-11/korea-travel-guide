@@ -1,15 +1,15 @@
 ---
 lang: zh
 slug: phuket-green-elephant-sanctuary-park
-srcHash: 'b0608065222e'
+srcHash: 'dd215a1b83f5'
 title: Green Elephant Sanctuary Park：普吉岛旅游指南
 description: Green Elephant Sanctuary Park 位于普吉岛西北部 Cherngtalay，靠近 Bang Tao 和 Layan 海滩，提供半天的伦理象体验活动。
 quickAnswer: Green Elephant Sanctuary Park 位于普吉岛西北部的 Cherngtalay，靠近 Bang Tao 和 Layan 海滩，提供半天的伦理象体验（喂食、散步、泥浴，不骑象），而非走马观花式的拍照打卡。建议提前直接通过园方预订上午或下午场次，穿上不怕弄脏的衣服，并预留大约 3 小时（含从西海岸大多数度假区往返的交通时间）。
 faq:
   - q: 没有车怎么去 Green Elephant Sanctuary Park？
-    a: 可以从酒店打 Grab 或计程车前往——大多数西海岸度假区（从 Surin 到 Layan）车程约 10–20 分钟。部分预订套餐包含从附近海滩区域出发的酒店接送，预订时可以询问一下。
+    a: 可以从酒店打 Grab 或计程车前往。大多数西海岸度假区（从 Surin 到 Layan）车程约 10–20 分钟。部分预订套餐包含从附近海滩区域出发的酒店接送，预订时可以询问一下。
   - q: 这里是不骑象的伦理保护区吗？
-    a: 是的——园区的活动围绕观察、喂食、陪伴散步以及为获救大象洗澡展开，而非骑乘或表演，这也体现在其一贯优秀的口碑评价中。
+    a: 是的，园区的活动围绕观察、喂食、陪伴散步以及为获救大象洗澡展开，而非骑乘或表演，这也体现在其一贯优秀的口碑评价中。
   - q: 参观大概需要多长时间？
     a: 建议预留大约半天时间，算上喂食环节、丛林漫步和泥浴/洗澡时间，总共约 3 小时，再加上往返住宿地的交通时间。
   - q: 应该穿什么、带什么？

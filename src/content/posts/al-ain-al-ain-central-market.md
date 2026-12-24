@@ -1,6 +1,6 @@
 ---
 title: "Al Ain Central Market: Travel Guide (4.4★)"
-description: "Al Ain Central Market sits on Zayed Bin Sultan Street in the Al Noud/Wadi Al Ain 1 area, and it's a produce-and-goods souq that stays open daily from 8am to 10:30pm. 4.4★ (1,178 reviews) — what visitors say, hours, and tips."
+description: Al Ain Central Market sits on Zayed Bin Sultan Street in the Al Noud/Wadi Al Ain 1 area, and it's a produce-and-goods souq that stays open daily from 8am to 10:30pm. 4.4★ (1,178 reviews). What visitors say, hours, and tips.
 country: "United Arab Emirates"
 region: "Al Ain"
 category: "hidden-gem"

@@ -1,6 +1,6 @@
 ---
 title: "Black canyon: Saty Travel Guide (4.6★)"
-description: "Black canyon near Aktogay, on the drive between Charyn and Saty in southeast Kazakhstan, is a dark-walled stretch of the Charyn River gorge that gets far fewer visitors than the Valley of Castles upstream. 4.6★ (354 reviews) — what visitors say, hours, and tips."
+description: Black canyon near Aktogay, on the drive between Charyn and Saty in southeast Kazakhstan, is a dark-walled stretch of the Charyn River gorge that gets far fewer visitors than the Valley of Castles upstream. 4.6★ (354 reviews). What visitors say, hours, and tips.
 country: "Kazakhstan"
 region: "Saty"
 category: "attraction"

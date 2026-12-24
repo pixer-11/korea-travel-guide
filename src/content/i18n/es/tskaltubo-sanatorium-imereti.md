@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tskaltubo-sanatorium-imereti
-srcHash: 'c2d5153dc138'
+srcHash: '03189dfbeea9'
 title: 'Sanatorio Imereti: guía de viaje de Tskaltubo (4.4★)'
 description: El Sanatorio Imereti es uno de los balnearios soviéticos abandonados de la calle Sulkhan-Saba, en Tskaltubo, la antigua villa termal de aguas radónicas situada a unos 20 minutos por carretera de Kutaisi. Tiene 4.4★ (191 reseñas). Aquí encontrará la opinión de los visitantes, información sobre horarios y consejos prácticos.
 quickAnswer: En la calle Sulkhan-Saba de Tskaltubo, la antigua villa termal de aguas radónicas situada a unos 20 minutos por carretera de Kutaisi, se alzan varios balnearios abandonados de la época soviética. El Sanatorio Imereti es uno de ellos. Calcule alrededor de una hora para la visita, que conviene hacer de día y con calzado resistente. Si la combina con el Parque del Balneario de Tskaltubo y la cercana Cueva de Prometeo, tendrá cubierta media jornada.

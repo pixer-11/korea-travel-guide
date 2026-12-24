@@ -1,6 +1,6 @@
 ---
 title: "Naoshima Pavilion: Travel Guide (4.3★)"
-description: "Naoshima Pavilion is a walk-in sculpture of white stainless-steel mesh beside Miyanoura Port on Naoshima, a few minutes on foot from the ferry terminal. 4.3★ (351 reviews) — what visitors say, hours, and tips."
+description: Naoshima Pavilion is a walk-in sculpture of white stainless-steel mesh beside Miyanoura Port on Naoshima, a few minutes on foot from the ferry terminal. 4.3★ (351 reviews). What visitors say, hours, and tips.
 country: "Japan"
 region: "Naoshima"
 category: "attraction"

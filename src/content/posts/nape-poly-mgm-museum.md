@@ -1,6 +1,6 @@
 ---
 title: 'POLY MGM MUSEUM: NAPE Travel Guide (4.7★)'
-description: "The POLY MGM MUSEUM sits on level L2 of MGM Macau on Avenida Dr. Sun Yat Sen in the NAPE district of the Macau peninsula. 4.7★ (136 reviews) — what visitors say, hours, and tips."
+description: The POLY MGM MUSEUM sits on level L2 of MGM Macau on Avenida Dr. Sun Yat Sen in the NAPE district of the Macau peninsula. 4.7★ (136 reviews). What visitors say, hours, and tips.
 country: "Macau"
 region: NAPE
 category: "attraction"

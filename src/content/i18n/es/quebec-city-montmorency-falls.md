@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: quebec-city-montmorency-falls
-srcHash: '4f846bcbdd62'
+srcHash: 'c16bc4fe2b8f'
 title: 'Cataratas Montmorency: guía de viaje de la ciudad de Quebec (4.7★)'
 description: En el sector de Beauport, a unos 15 minutos en coche al este del Viejo Quebec, el río Montmorency se precipita 83 metros antes de unirse al San Lorenzo. Con una valoración de 4.7★ (39,082 reseñas), le contamos qué opinan los visitantes y le damos horarios y consejos.
 quickAnswer: Las cataratas Montmorency se encuentran en el sector de Beauport de la ciudad de Quebec, a unos 15 minutos en coche al este del Viejo Quebec. Allí el río Montmorency cae 83 metros antes de desembocar en el San Lorenzo. Actualmente abren de 9am–6pm, y la franja más tranquila, tanto entre semana como en fin de semana, va de 9am–10am. Conviene evitar los fines de semana entre las 11am y las 5pm, cuando se concentra la mayor afluencia.

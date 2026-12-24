@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: oaxaca-yagul
-srcHash: '049dc99feaab'
+srcHash: 'a6278ef32c85'
 title: 'Yagul: guía de viaje por Oaxaca (4.6★)'
 description: En el valle de Tlacolula, a unos 35 km al sureste de la ciudad de Oaxaca y junto a la carretera 190, la zona arqueológica zapoteca de Yagul reúne un enorme juego de pelota, un palacio laberíntico y una fortaleza en lo alto del cerro. Con 4.6★ (851 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
 quickAnswer: A unos 35 km al sureste de la ciudad de Oaxaca, junto a la carretera 190, se encuentra Yagul, una zona arqueológica zapoteca del valle de Tlacolula. Entre sus atractivos destacan un enorme juego de pelota, un palacio laberíntico y una fortaleza en la cima del cerro. Por ahora abre todos los días de 10am a 4pm, aunque conviene consultar el sitio del INAH antes de ir, ya que los horarios de las zonas arqueológicas suelen variar. Calcule entre 1.5 y 2 horas de visita, que puede completar con Mitla o con el mercado de Tlacolula.

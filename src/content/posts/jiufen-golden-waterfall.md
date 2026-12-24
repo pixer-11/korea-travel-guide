@@ -1,10 +1,6 @@
 ---
 title: 'Golden Waterfall: Jiufen Travel Guide (4.4★)'
-description: >-
-  Golden Waterfall (Yin Yang Hai's neighbour on Jinshui Road, Ruifang District)
-  is a roadside waterfall near Jiufen where mineral runoff from the old
-  Jinguashi mines stains the rocks and water shades of orange and rust. 4.4★
-  (13,926 reviews) — what visitors say, hours, and tips.
+description: Golden Waterfall (Yin Yang Hai's neighbour on Jinshui Road, Ruifang District) is a roadside waterfall near Jiufen where mineral runoff from the old Jinguashi mines stains the rocks and water shades of orange and rust. 4.4★ (13,926 reviews). What visitors say, hours, and tips.
 country: Taiwan
 region: Jiufen
 category: attraction

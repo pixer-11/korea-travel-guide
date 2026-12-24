@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: sapporo-sapporo-ramen-haruka
-srcHash: '1c4b53c49369'
+srcHash: '7b56b7c41122'
 title: 'Sapporo Ramen Haruka: dónde comer'
 description: Sapporo Ramen Haruka es un pequeño local de ramen de miso, muy bien valorado, escondido en el histórico Ramen Yokocho (el callejón del ramen) de Minami 5 Jonishi, en el distrito de Chuo, a dos minutos a pie de la estación de Susukino.
 quickAnswer: Sapporo Ramen Haruka es un pequeño local de ramen de miso, muy bien valorado, escondido en el histórico Ramen Yokocho (el callejón del ramen) de Minami 5 Jonishi, en el distrito de Chuo, a dos minutos a pie de la estación de Susukino. Lo que encontrará es un cuenco de ramen de miso intenso con mantequilla y maíz a un precio medio para la ciudad, una barra corta con pocos asientos y algo de espera en las horas punta de la cena (de 19:00 a 21:00), así que conviene ir a comer temprano o pasar ya tarde por la noche.

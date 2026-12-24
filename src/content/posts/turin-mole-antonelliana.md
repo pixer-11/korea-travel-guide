@@ -64,42 +64,18 @@ place:
 tags:
   - turin
   - hidden gem
-quickAnswer: >-
-  The Mole Antonelliana is Turin's soaring 19th-century landmark on Via
-  Montebello, home to the National Museum of Cinema and a glass lift that shoots
-  you up to a panoramic terrace 85 metres above the city, with the full spire
-  topping out at 121 metres. It's very popular, so aim for a weekday (it is
-  closed on Tuesdays) from 9am to 10am, or a weekend right at opening, 9am, to
-  skip the worst of the crowds — weekends from 11am to 7pm are the busiest
-  stretch. Budget half a day: roughly 45 minutes for the lift and view, longer
-  if you linger in the cinema museum below.
+quickAnswer: 'The Mole Antonelliana is Turin''s soaring 19th-century landmark on Via Montebello, home to the National Museum of Cinema and a glass lift that shoots you up to a panoramic terrace 85 metres above the city, with the full spire topping out at 121 metres. It''s very popular, so aim for a weekday (it is closed on Tuesdays) from 9am to 10am, or a weekend right at opening, 9am, to skip the worst of the crowds. Weekends from 11am to 7pm are the busiest stretch. Budget half a day: roughly 45 minutes for the lift and view, longer if you linger in the cinema museum below.'
 faq:
   - q: How do I get to the Mole Antonelliana?
-    a: >-
-      It's on Via Montebello in central Turin, an easy 5-10 minute walk from
-      Piazza Castello. The nearest metro is Line 1, getting off at Vinzaglio or
-      Porta Nuova station, followed by a short walk through the city's arcaded
-      streets.
+    a: It's on Via Montebello in central Turin, an easy 5-10 minute walk from Piazza Castello. The nearest metro is Line 1, getting off at Vinzaglio or Porta Nuova station, followed by a short walk through the city's arcaded streets.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekdays are calmest from 9am to 10am. On weekends, the forecast flags no
-      quiet hour, so avoid 11am to 7pm when it's busiest, and instead aim for
-      right at opening, 9am, before the crowds build.
+    a: Weekdays are calmest from 9am to 10am. On weekends, the forecast flags no quiet hour, so avoid 11am to 7pm when it's busiest, and instead aim for right at opening, 9am, before the crowds build.
   - q: How long should I spend there?
-    a: >-
-      Plan on about 45 minutes to an hour total: a quick ride up in the
-      panoramic lift plus time on the terrace, and more if you explore the
-      National Museum of Cinema's galleries around the central hall.
+    a: 'Plan on about 45 minutes to an hour total: a quick ride up in the panoramic lift plus time on the terrace, and more if you explore the National Museum of Cinema''s galleries around the central hall.'
   - q: Is it worth booking tickets in advance?
-    a: >-
-      Yes — the panoramic lift uses timed-entry tickets separate from general
-      museum admission, and weekend slots can sell out, so booking online ahead
-      is the safer bet.
+    a: Yes, the panoramic lift uses timed-entry tickets separate from general museum admission, and weekend slots can sell out, so booking online ahead is the safer bet.
   - q: What else is nearby?
-    a: >-
-      Piazza San Carlo, the Egyptian Museum, and the riverside Parco del
-      Valentino are all within easy walking distance, making it simple to
-      combine the Mole with a few hours of central Turin sightseeing.
+    a: Piazza San Carlo, the Egyptian Museum, and the riverside Parco del Valentino are all within easy walking distance, making it simple to combine the Mole with a few hours of central Turin sightseeing.
 aiGenerated: true
 updatedDate: '2026-11-19'
 ---

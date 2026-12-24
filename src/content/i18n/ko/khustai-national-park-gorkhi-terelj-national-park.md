@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: khustai-national-park-gorkhi-terelj-national-park
-srcHash: 'b84dd06ce392'
+srcHash: 'ca8363737f68'
 title: 고르히테렐지 국립공원과 후스타이 국립공원 여행 가이드
 description: 고르히테렐지 국립공원은 울란바토르 북동쪽의 화강암 구릉지대에 있습니다. 평점 4.6★(리뷰 2,321개)를 받은 이곳의 방문객 후기와 운영 시간, 여행 팁을 정리했습니다.
 quickAnswer: 고르히테렐지 국립공원(Gorkhi Terelj National Park)은 울란바토르 북동쪽의 화강암 구릉지대에 있습니다. 야생마 타히를 보러 가는 후스타이 국립공원(Khustai National Park)은 도시 서쪽에 있는 전혀 다른 곳입니다. 현재 구글 정보에는 테렐지가 토요일과 일요일에 문을 닫는다고 나와 있으니 평일에 방문하시고, 출발 전에 공식 채널에서 꼭 확인하시기 바랍니다.

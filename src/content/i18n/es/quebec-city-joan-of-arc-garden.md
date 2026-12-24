@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: quebec-city-joan-of-arc-garden
-srcHash: 'db0a2e3d9931'
+srcHash: 'b60b5d1b5ecd'
 title: 'Jardín Juana de Arco: guía de viaje de la ciudad de Quebec (4.7★)'
 description: En el borde de las Llanuras de Abraham, a un paso de la Grande Allée y a unos 15 minutos a pie de la Puerta Saint-Louis de la ciudad amurallada, se encuentra el Jardín Juana de Arco (Jardin Jeanne-d'Arc), un jardín floral de trazado formal. Con 4.7★ (871 reseñas), le contamos qué opinan los visitantes, cuáles son sus horarios y algunos consejos útiles.
 quickAnswer: El Jardín Juana de Arco (Jardin Jeanne-d'Arc) es un jardín floral de trazado formal situado en el borde de las Llanuras de Abraham, junto a la Grande Allée de la ciudad de Quebec y a unos 15 minutos a pie de la Puerta Saint-Louis de la ciudad amurallada. Los fines de semana, las horas más tranquilas van de 9am a 11am, mientras que la mayor afluencia se concentra entre las 11am y las 3pm. Calcule entre 20 y 40 minutos de visita, o algo más si decide continuar por el Parque de los Campos de Batalla.

@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { normalizeOffer, normalizePerformer } from './eventOffers.mjs';
+import { normalizeOffer, normalizePerformer, officialPage } from './eventOffers.mjs';
 
 test('an official https ticket page is kept', () => {
   assert.deepEqual(normalizeOffer({ url: 'https://www.fujirockfestival.com/ticket/' }),
@@ -47,6 +47,23 @@ test('ordinary sellers with a similar look are kept', () => {
     'https://feverup.com/m/868870',
     'https://www.teleticket.com.pe/campaign/fuerza-regida',
   ]) assert.deepEqual(normalizeOffer({ url }), { url }, url);
+});
+
+test('a name inside another name is not that site', () => {
+  for (const url of [
+    'https://www.aviatorsports.com/events/', // "viator"
+    'https://www.biletix.com/etkinlik/1', // "x.com"
+    'https://www.netflix.com/tudum',
+    'https://festival.example/tickets?utm_source=instagram.com', // the campaign, not the site
+  ]) { assert.deepEqual(normalizeOffer({ url }), { url }, url); assert.equal(officialPage(url), url); }
+});
+
+test('an organiser may have an http site, but not a profile, a calendar or a reseller', () => {
+  assert.equal(officialPage(' http://www.city.example.jp/matsuri/ '), 'http://www.city.example.jp/matsuri/');
+  assert.equal(officialPage('https://track.example/c?u=https%3A%2F%2Fwww.viagogo.com%2Fx'), null, 'a tracking link in front of a reseller');
+  for (const url of ['https://www.youtube.com/@FestivalOfficial', 'https://www.linkedin.com/company/festival/', 'https://www.facebook.com/somefestival', 'https://x.com/somefestival', 'https://www.ahotu.com/event/x', 'https://www.stubhub.com/x', 'https://en.wikipedia.org/wiki/x', 'not a page', null]) {
+    assert.equal(officialPage(url), null, String(url));
+  }
 });
 
 // The reverse direction: a rule that refuses everything would pass the tests

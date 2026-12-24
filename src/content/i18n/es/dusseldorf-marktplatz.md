@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: dusseldorf-marktplatz
-srcHash: 'e77373c4aad8'
+srcHash: '9cfe42ff6fc8'
 title: 'Marktplatz de Düsseldorf: guía de viaje (4.6★)'
 description: En pleno casco antiguo (Altstadt) de Düsseldorf, la vieja plaza del mercado reúne el ayuntamiento renacentista y la estatua ecuestre de bronce del príncipe elector Jan Wellem. Con una valoración de 4.6★ (1,690 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: La Marktplatz es la antigua plaza del mercado del casco antiguo (Altstadt) de Düsseldorf. La presiden el ayuntamiento renacentista y la estatua ecuestre de bronce del príncipe elector Jan Wellem. Al tratarse de una plaza pública, se puede entrar a cualquier hora, y queda a pocos minutos a pie tanto de la estación de U-Bahn Heinrich-Heine-Allee como del paseo junto al Rin. Para recorrer la plaza bastan 20–30 minutos, aunque conviene reservar más tiempo si coincide con el mercado navideño o con el carnaval.

@@ -1,9 +1,6 @@
 ---
 title: 'Ta Prohm Temple: Siem Reap Travel Guide (4.8★)'
-description: >-
-  Ta Prohm Temple in Siem Reap is the jungle-swallowed ruin made famous by Tomb
-  Raider, open daily 7:30am–5:30pm as part of the Angkor Archaeological Park
-  pass. 4.8★ (14,835 reviews) — what visitors say, hours, and tips.
+description: Ta Prohm Temple in Siem Reap is the jungle-swallowed ruin made famous by Tomb Raider, open daily 7:30am–5:30pm as part of the Angkor Archaeological Park pass. 4.8★ (14,835 reviews). What visitors say, hours, and tips.
 country: Cambodia
 region: Siem Reap
 category: attraction
@@ -55,25 +52,15 @@ quickAnswer: >-
   corridors and photograph the silk-cotton and strangler fig roots.
 faq:
   - q: How much time should I budget for Ta Prohm?
-    a: >-
-      Plan for 45–60 minutes to walk the main circuit and root-covered doorways;
-      photographers often stay closer to 90 minutes.
+    a: Plan for 45–60 minutes to walk the main circuit and root-covered doorways; photographers often stay closer to 90 minutes.
   - q: What is the quietest time to visit Ta Prohm?
-    a: >-
-      Right at opening (7:30am) or after 4pm, before and after the main tour-bus
-      groups pass through mid-morning.
+    a: Right at opening (7:30am) or after 4pm, before and after the main tour-bus groups pass through mid-morning.
   - q: Do I need a separate ticket for Ta Prohm?
-    a: >-
-      No — it's covered by the standard Angkor Archaeological Park pass, bought
-      at the official ticket office in Siem Reap, not at the temple gate.
+    a: No, it's covered by the standard Angkor Archaeological Park pass, bought at the official ticket office in Siem Reap, not at the temple gate.
   - q: Is Ta Prohm the same as the 'Tomb Raider temple'?
-    a: >-
-      Yes, it's the ruin featured in the 2001 film, famous for its tree roots
-      overtaking the 12th-century stonework.
+    a: Yes, it's the ruin featured in the 2001 film, famous for its tree roots overtaking the 12th-century stonework.
   - q: How do I get from Siem Reap to Ta Prohm?
-    a: >-
-      It's about a 20-minute tuk-tuk or car ride from central Siem Reap; most
-      visitors combine it with Angkor Thom and Angkor Wat in one trip.
+    a: It's about a 20-minute tuk-tuk or car ride from central Siem Reap; most visitors combine it with Angkor Thom and Angkor Wat in one trip.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-25'

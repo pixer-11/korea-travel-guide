@@ -1,9 +1,6 @@
 ---
 title: 'Mayestik Market: Jakarta Travel Guide (4.5★)'
-description: >-
-  Mayestik Market is a 10-story indoor market in Kebayoran Baru, South Jakarta,
-  known for fabric: batik, lace, brocade and plain cloth sold by the metre. 4.5★
-  (33,951 reviews) — what visitors say, hours, and tips.
+description: 'Mayestik Market is a 10-story indoor market in Kebayoran Baru, South Jakarta, known for fabric: batik, lace, brocade and plain cloth sold by the metre. 4.5★ (33,951 reviews). What visitors say, hours, and tips.'
 country: Indonesia
 region: Jakarta
 category: hidden-gem

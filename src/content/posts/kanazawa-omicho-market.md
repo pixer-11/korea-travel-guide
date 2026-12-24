@@ -1,9 +1,6 @@
 ---
 title: 'Omicho Market: Kanazawa Travel Guide (4.0★)'
-description: >-
-  Omicho Market in central Kanazawa is open daily from 9am to 5pm, and it's a
-  well-visited spot — not a hidden secret — so the trick is timing your visit
-  right at opening. 4.0★ (19,885 reviews) — what visitors say, hours, and tips.
+description: Omicho Market in central Kanazawa is open daily from 9am to 5pm, and it's a well-visited spot (not a hidden secret), so the trick is timing your visit right at opening. 4.0★ (19,885 reviews). What visitors say, hours, and tips.
 country: Japan
 region: Kanazawa
 category: hidden-gem
@@ -63,36 +60,18 @@ place:
 tags:
   - kanazawa
   - local market
-quickAnswer: >-
-  Omicho Market in central Kanazawa is open daily from 9am to 5pm, and it's a
-  well-visited spot — not a hidden secret — so the trick is timing your visit
-  right at opening. Come as the shutters roll up rather than between 11am and
-  3pm on weekends, when the covered lanes fill shoulder-to-shoulder with
-  tourists chasing crab and uni bowls. Budget an hour to wander, plus more if
-  you sit down for a seafood-rice-bowl breakfast.
+quickAnswer: Omicho Market in central Kanazawa is open daily from 9am to 5pm, and it's a well-visited spot (not a hidden secret), so the trick is timing your visit right at opening. Come as the shutters roll up rather than between 11am and 3pm on weekends, when the covered lanes fill shoulder-to-shoulder with tourists chasing crab and uni bowls. Budget an hour to wander, plus more if you sit down for a seafood-rice-bowl breakfast.
 faq:
   - q: What are Omicho Market's opening hours?
-    a: >-
-      It's open daily from 9:00 AM to 5:00 PM, with no variation across the week
-      — so there's no early-morning window before opening to beat the gates.
+    a: It's open daily from 9:00 AM to 5:00 PM, with no variation across the week, so there's no early-morning window before opening to beat the gates.
   - q: When is the quietest time to visit Omicho Market?
-    a: >-
-      Right at opening, 9am, on either a weekday or weekend, is calmest. Avoid
-      11am to 3pm on weekends, when it's busiest with tour groups and
-      day-trippers.
+    a: Right at opening, 9am, on either a weekday or weekend, is calmest. Avoid 11am to 3pm on weekends, when it's busiest with tour groups and day-trippers.
   - q: How do I get to Omicho Market from Kanazawa Station?
-    a: >-
-      Take the Kanazawa Loop Bus from the station's east exit to the Omicho
-      Market stop, about 10 minutes. Walking takes 15-20 minutes.
+    a: Take the Kanazawa Loop Bus from the station's east exit to the Omicho Market stop, about 10 minutes. Walking takes 15-20 minutes.
   - q: How much time should I budget for a visit?
-    a: >-
-      An hour is enough to wander the stalls, but plan 90 minutes to two hours
-      if you want to sit down for a seafood rice bowl breakfast.
+    a: An hour is enough to wander the stalls, but plan 90 minutes to two hours if you want to sit down for a seafood rice bowl breakfast.
   - q: What should I eat at Omicho Market?
-    a: >-
-      Try kaisendon (seafood rice bowls), fresh-shucked oysters, nodoguro
-      (blackthroat sea perch), and Kaga vegetables specific to the Kanazawa
-      region.
+    a: Try kaisendon (seafood rice bowls), fresh-shucked oysters, nodoguro (blackthroat sea perch), and Kaga vegetables specific to the Kanazawa region.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-10'

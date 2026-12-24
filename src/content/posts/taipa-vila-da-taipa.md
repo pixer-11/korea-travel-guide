@@ -1,6 +1,6 @@
 ---
 title: "Vila da Taipa: Travel Guide (4.3★)"
-description: "Vila da Taipa is the old village core of Taipa, Macau: a few blocks of Portuguese-tiled lanes, Chinese temples and snack shops around Rua do Cunha, a short walk north of the Cotai casino strip. 4.3★ (405 reviews) — what visitors say, hours, and tips."
+description: 'Vila da Taipa is the old village core of Taipa, Macau: a few blocks of Portuguese-tiled lanes, Chinese temples and snack shops around Rua do Cunha, a short walk north of the Cotai casino strip. 4.3★ (405 reviews). What visitors say, hours, and tips.'
 country: "Macau"
 region: "Taipa"
 category: "attraction"

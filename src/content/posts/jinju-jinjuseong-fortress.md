@@ -1,10 +1,6 @@
 ---
 title: 'Jinjuseong Fortress: Jinju Travel Guide (4.5★)'
-description: >-
-  Jinjuseong Fortress is Jinju's riverside stone-walled castle, open daily
-  9am–6pm, home to the Gyeongnam National University museum, Chokseongnu
-  pavilion, and views over the Namgang River. 4.5★ (4,185 reviews) — what
-  visitors say, hours, and tips.
+description: Jinjuseong Fortress is Jinju's riverside stone-walled castle, open daily 9am–6pm, home to the Gyeongnam National University museum, Chokseongnu pavilion, and views over the Namgang River. 4.5★ (4,185 reviews). What visitors say, hours, and tips.
 country: South Korea
 region: Jinju
 category: hidden-gem

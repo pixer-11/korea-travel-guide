@@ -1,9 +1,6 @@
 ---
 title: 'Phong Nha - Ke Bang National Park: Travel Guide (4.6★)'
-description: >-
-  Phong Nha - Ke Bang National Park in Quang Binh Province is Vietnam's cave
-  capital — home to Son Doong, Paradise Cave and Phong Nha Cave's underground
-  river. 4.6★ (1,618 reviews) — what visitors say, hours, and tips.
+description: Phong Nha - Ke Bang National Park in Quang Binh Province is Vietnam's cave capital, home to Son Doong, Paradise Cave and Phong Nha Cave's underground river. 4.6★ (1,618 reviews). What visitors say, hours, and tips.
 country: Vietnam
 region: Phong Nha
 category: hidden-gem
@@ -50,37 +47,18 @@ place:
 tags:
   - phong nha
   - hidden gem
-quickAnswer: >-
-  Phong Nha - Ke Bang National Park in Quang Binh Province is Vietnam's cave
-  capital — home to Son Doong, Paradise Cave and Phong Nha Cave's underground
-  river. Base yourself in Phong Nha town, book cave tours a few days ahead, and
-  aim for the 8am–9am weekday window (or 7am–8am on weekends) to have the boat
-  dock and jungle trails to yourself. Give it two to three days minimum; a
-  single Son Doong expedition alone runs several days.
+quickAnswer: Phong Nha - Ke Bang National Park in Quang Binh Province is Vietnam's cave capital, home to Son Doong, Paradise Cave and Phong Nha Cave's underground river. Base yourself in Phong Nha town, book cave tours a few days ahead, and aim for the 8am–9am weekday window (or 7am–8am on weekends) to have the boat dock and jungle trails to yourself. Give it two to three days minimum; a single Son Doong expedition alone runs several days.
 faq:
   - q: How many days do I need for Phong Nha - Ke Bang?
-    a: >-
-      Two to three days covers Phong Nha Cave, Paradise Cave and a jungle walk.
-      Add several more if you're doing the multi-day Son Doong expedition.
+    a: Two to three days covers Phong Nha Cave, Paradise Cave and a jungle walk. Add several more if you're doing the multi-day Son Doong expedition.
   - q: What's the quietest time to visit the caves?
-    a: >-
-      8am–9am on weekdays or 7am–8am on weekends is calmest. Avoid weekend
-      afternoons and evenings (2pm–11pm), when domestic tour buses pack the boat
-      dock.
+    a: 8am–9am on weekdays or 7am–8am on weekends is calmest. Avoid weekend afternoons and evenings (2pm–11pm), when domestic tour buses pack the boat dock.
   - q: How do I get to Phong Nha from Hanoi or Hue?
-    a: >-
-      Fly or take an overnight train to Dong Hoi, then a 45-minute taxi or bus
-      transfer into Phong Nha town, which sits right at the park's edge.
+    a: Fly or take an overnight train to Dong Hoi, then a 45-minute taxi or bus transfer into Phong Nha town, which sits right at the park's edge.
   - q: Do I need to book Son Doong Cave in advance?
-    a: >-
-      Yes, well ahead — permits are capped annually and expeditions run for
-      several days with a licensed operator. Paradise Cave's deeper sections can
-      also need advance booking.
+    a: Yes, well ahead. Permits are capped annually and expeditions run for several days with a licensed operator. Paradise Cave's deeper sections can also need advance booking.
   - q: What's nearby if I want a break from caves?
-    a: >-
-      The Botanical Garden and Ma Da Valley offer shorter waterfall walks, and
-      the western Ho Chi Minh Trail branch through the park has wartime relics
-      and quiet motorbike routes.
+    a: The Botanical Garden and Ma Da Valley offer shorter waterfall walks, and the western Ho Chi Minh Trail branch through the park has wartime relics and quiet motorbike routes.
 aiGenerated: true
 draft: false
 updatedDate: '2026-10-31'

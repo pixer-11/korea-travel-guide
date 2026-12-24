@@ -1,6 +1,6 @@
 ---
 title: "Wahat Al Karama: Abu Dhabi Travel Guide (4.7★)"
-description: "Wahat Al Karama is Abu Dhabi's national war memorial in Al Rawdah, directly across the road from the Sheikh Zayed Grand Mosque, and the best time to go is early evening, when the mosque lights up beyond the reflecting pool. 4.7★ (2,342 reviews) — what visitors say, hours, and tips."
+description: Wahat Al Karama is Abu Dhabi's national war memorial in Al Rawdah, directly across the road from the Sheikh Zayed Grand Mosque, and the best time to go is early evening, when the mosque lights up beyond the reflecting pool. 4.7★ (2,342 reviews). What visitors say, hours, and tips.
 country: "United Arab Emirates"
 region: "Abu Dhabi"
 category: "attraction"

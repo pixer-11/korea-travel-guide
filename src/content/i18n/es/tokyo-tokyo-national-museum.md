@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tokyo-tokyo-national-museum
-srcHash: '1edbd57a9e66'
+srcHash: 'fb889d91f45c'
 title: 'Museo Nacional de Tokio: Guía de viaje (4.5★)'
 description: 'El Museo Nacional de Tokio se encuentra dentro del parque de Ueno, en Taito, y reúne cinco edificios con la mayor colección de arte y antigüedades japonesas del país. 4.5★ (32.410 reseñas): qué dicen los visitantes, horarios y consejos.'
 quickAnswer: El Museo Nacional de Tokio se encuentra dentro del parque de Ueno, en Taito, y reúne cinco edificios con la mayor colección de arte y antigüedades japonesas del país. Cierra los lunes, abre hasta las 20:00 los viernes y sábados, y registra su mayor afluencia los fines de semana entre las 11:00 y las 17:00, por lo que una visita al final de la tarde del viernes o el tramo de 17:00 a 20:00 del fin de semana resultan más tranquilos. Conviene reservar al menos dos o tres horas, más si se quieren recorrer las cinco galerías.

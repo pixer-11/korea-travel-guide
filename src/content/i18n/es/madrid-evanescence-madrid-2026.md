@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: madrid-evanescence-madrid-2026
-srcHash: '1f796aa488f2'
+srcHash: '523f8cc1f8b9'
 title: 'Evanescence en Madrid 2026: fechas, entradas y recinto (Madrid)'
 description: Evanescence tenía previsto actuar el 2 de octubre de 2026 en el Palacio Vistalegre Arena de Madrid, con Poppy y Nova Twins como teloneras.
 quickAnswer: El concierto de Evanescence en Madrid estaba programado para el 2 de octubre de 2026 en el Palacio Vistalegre Arena, con Poppy y Nova Twins como teloneras. El recinto se encuentra en el distrito de Carabanchel, a pocos minutos a pie de la estación de metro de Vista Alegre (Línea 5). Por eso, los trayectos hasta el concierto giraban en torno a esa estación y no al centro de la ciudad. Las entradas se vendieron a través de los enlaces oficiales de la gira y del recinto.

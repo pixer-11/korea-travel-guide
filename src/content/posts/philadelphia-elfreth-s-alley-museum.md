@@ -1,10 +1,6 @@
 ---
 title: 'Elfreth''s Alley Museum: Philadelphia Travel Guide (4.6★)'
-description: >-
-  Elfreth's Alley Museum sits at 126 Elfreth's Alley in Philadelphia's Old City,
-  on the narrow cobblestone lane known as the oldest continuously inhabited
-  residential street in America. 4.6★ (4,608 reviews) — what visitors say,
-  hours, and tips.
+description: Elfreth's Alley Museum sits at 126 Elfreth's Alley in Philadelphia's Old City, on the narrow cobblestone lane known as the oldest continuously inhabited residential street in America. 4.6★ (4,608 reviews). What visitors say, hours, and tips.
 country: United States
 region: Philadelphia
 category: hidden-gem

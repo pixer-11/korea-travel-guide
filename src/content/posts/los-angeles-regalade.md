@@ -1,6 +1,6 @@
 ---
 title: 'Régalade: Los Angeles Travel Guide'
-description: 'Régalade in Los Angeles, United States — a new/trending spot: what it is, where it is, and how to visit.'
+description: Régalade is a new Parisian-style bistro in Beverly Grove from the team behind nearby Italian favorite Oste, serving unfussy, classic French cooking for both lunch and dinner.
 country: United States
 region: Los Angeles
 category: trendy
@@ -13,7 +13,7 @@ heroImage:
 tags:
   - los angeles
   - new & trending
-quickAnswer: Régalade is a new Parisian-style bistro in Beverly Grove from the team behind nearby Italian favorite Oste, serving unfussy, classic French cooking for both lunch and dinner. It's already drawing a buzzy West Hollywood-adjacent crowd, so book ahead and confirm current hours before you go — details are still settling as it finds its rhythm.
+quickAnswer: Régalade is a new Parisian-style bistro in Beverly Grove from the team behind nearby Italian favorite Oste, serving unfussy, classic French cooking for both lunch and dinner. It's already drawing a buzzy West Hollywood-adjacent crowd, so book ahead and confirm current hours before you go. Details are still settling as it finds its rhythm.
 faq:
   - q: Do I need a reservation at Régalade?
     a: It's a newly opened, buzzy restaurant, so reservations are strongly recommended, especially for weekend dinner. Book directly through the restaurant a few days ahead if possible.

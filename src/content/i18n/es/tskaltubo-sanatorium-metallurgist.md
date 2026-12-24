@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tskaltubo-sanatorium-metallurgist
-srcHash: 'b44ba7eaabe2'
+srcHash: 'cb2a69e4cc9c'
 title: 'Sanatorio Metallurgist: guía de viaje de Tskaltubo (4.5★)'
 description: El sanatorio Metallurgist es un balneario abandonado de la época de Stalin. Se encuentra en Tskaltubo, antigua ciudad termal soviética del oeste de Georgia, a unos 20 minutos por carretera de Kutaisi. Con 4.5★ (544 reseñas), aquí encontrará las opiniones de los visitantes, información sobre horarios y consejos prácticos.
 quickAnswer: En Tskaltubo, la antigua ciudad termal soviética situada a unos 20 minutos por carretera de Kutaisi, en el oeste de Georgia, se alza el sanatorio Metallurgist, un balneario de la época de Stalin hoy abandonado. Para recorrer su fachada de columnas y sus salones en ruinas bastan una o dos horas. Conviene ir de día y con calzado resistente. Es posible que algunas zonas estén valladas, ya que los viejos sanatorios de la ciudad se están vendiendo y rehabilitando poco a poco.

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: lijiang-blue-moon-valley
-srcHash: '659f89f3f4d2'
+srcHash: 'ef8d6076a36b'
 title: 'Valle de la Luna Azul: Guía de viaje de Lijiang (4,6★)'
 description: 'El Valle de la Luna Azul (蓝月谷) se encuentra al pie de la Montaña de Nieve del Dragón de Jade, en el condado autónomo naxi de Yulong, a poca distancia del centro de Lijiang. 4,6★ (573 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Valle de la Luna Azul (蓝月谷) se encuentra al pie de la Montaña de Nieve del Dragón de Jade, en el condado autónomo naxi de Yulong, a poca distancia del centro de Lijiang. Se trata de una sucesión de cuatro lagos color turquesa alimentados por el deshielo glaciar, que se disfrutan mejor durante las primeras horas tras la apertura del recinto, antes de que lleguen los autobuses turísticos del circuito del teleférico. Si vas de paso, calcula entre 45 minutos y una hora; si quieres recorrer las pasarelas alrededor de cada lago, necesitarás más tiempo.

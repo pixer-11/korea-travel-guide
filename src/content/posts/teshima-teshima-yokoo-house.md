@@ -1,6 +1,6 @@
 ---
 title: "Teshima Yokoo House: Travel Guide (4.2★)"
-description: "Teshima Yokoo House is a former private house in Ieura, the port village on Teshima, turned into a gallery for the artist Tadanori Yokoo. 4.2★ (573 reviews) — what visitors say, hours, and tips."
+description: Teshima Yokoo House is a former private house in Ieura, the port village on Teshima, turned into a gallery for the artist Tadanori Yokoo. 4.2★ (573 reviews). What visitors say, hours, and tips.
 country: "Japan"
 region: "Teshima"
 category: "hidden-gem"

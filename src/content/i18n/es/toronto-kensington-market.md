@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: toronto-kensington-market
-srcHash: '16a177f38e35'
+srcHash: '957089ebe68d'
 title: 'Kensington Market: guía de viaje de Toronto (4.5★)'
 description: 'En pleno centro de Toronto, junto a Chinatown, Kensington Market forma una pequeña cuadrícula de calles estrechas y comerciales delimitada por Spadina Avenue, Bathurst Street, College Street y Dundas Street West. 4.5★ (426 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En pleno centro de Toronto, junto a Chinatown, Kensington Market forma una pequeña cuadrícula de calles estrechas y comerciales delimitada por Spadina Avenue, Bathurst Street, College Street y Dundas Street West. Para llegar, tome el tranvía 510 Spadina o el 505 Dundas. Calcule entre dos y tres horas para recorrerlo a pie y, si prefiere las calles sin coches, venga en verano un domingo peatonal (Pedestrian Sunday).

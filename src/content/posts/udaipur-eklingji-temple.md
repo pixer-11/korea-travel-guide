@@ -1,9 +1,6 @@
 ---
 title: 'Eklingji Temple: Udaipur Travel Guide (4.8★)'
-description: >-
-  Eklingji Temple sits about 22km north of Udaipur in Kailashpuri, and it's open
-  only in three windows daily: 5–9am, 11am–1pm, and 5–7:30pm. 4.8★ (5,008
-  reviews) — what visitors say, hours, and tips.
+description: 'Eklingji Temple sits about 22km north of Udaipur in Kailashpuri, and it''s open only in three windows daily: 5–9am, 11am–1pm, and 5–7:30pm. 4.8★ (5,008 reviews). What visitors say, hours, and tips.'
 country: India
 region: Udaipur
 category: attraction
@@ -56,25 +53,15 @@ quickAnswer: >-
   place of worship, not a museum.
 faq:
   - q: How far is Eklingji Temple from Udaipur city?
-    a: >-
-      About 22km, roughly a 45-minute drive by taxi or auto-rickshaw along the
-      road toward Nathdwara.
+    a: About 22km, roughly a 45-minute drive by taxi or auto-rickshaw along the road toward Nathdwara.
   - q: What are the opening hours?
-    a: >-
-      The temple opens daily in three windows: 5–9am, 11am–1pm, and 5–7:30pm.
-      It's closed outside these times, so plan your visit around one of them.
+    a: 'The temple opens daily in three windows: 5–9am, 11am–1pm, and 5–7:30pm. It''s closed outside these times, so plan your visit around one of them.'
   - q: Is there an entry fee?
-    a: >-
-      No formal ticket is required for general entry; a small donation at the
-      shrine is customary but not mandatory.
+    a: No formal ticket is required for general entry; a small donation at the shrine is customary but not mandatory.
   - q: How long should I spend there?
-    a: >-
-      Plan for 45 minutes to an hour to see the main sanctum and walk the
-      courtyard's smaller shrines, plus travel time from Udaipur.
+    a: Plan for 45 minutes to an hour to see the main sanctum and walk the courtyard's smaller shrines, plus travel time from Udaipur.
   - q: Can I visit nearby sites on the same trip?
-    a: >-
-      Yes — Nagda's ruined temples and the Sas-Bahu temples are close by and
-      commonly combined with an Eklingji visit.
+    a: Yes, Nagda's ruined temples and the Sas-Bahu temples are close by and commonly combined with an Eklingji visit.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-23'

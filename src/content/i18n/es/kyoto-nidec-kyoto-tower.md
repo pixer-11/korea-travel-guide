@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kyoto-nidec-kyoto-tower
-srcHash: 'f0518d595536'
+srcHash: '8580c6fa7dda'
 title: 'Nidec Kyoto Tower: guía de viaje (4.2★)'
 description: 'Justo enfrente de la estación de Kioto, en el distrito de Shimogyō, se alza la Nidec Kyoto Tower, cuyo mirador a 100 metros ofrece la forma más rápida de abarcar de un vistazo toda la cuenca de Kioto. 4.2★ (18,629 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: Justo enfrente de la estación de Kioto, en el distrito de Shimogyō (Shimogyo Ward), se alza la Nidec Kyoto Tower. Desde su mirador, situado a 100 metros de altura, se abarca de un solo vistazo toda la cuenca de Kioto, y no hay forma más rápida de hacerlo. Lo ideal es subir entre semana de 10am a 12pm, o de 10am a 11am los fines de semana. Conviene evitar las tardes del fin de semana, de 1pm a 8pm, que suelen ser las horas de mayor afluencia. Calcule entre 45 y 90 minutos y, antes de ir, consulte en la web oficial el horario de este mes.

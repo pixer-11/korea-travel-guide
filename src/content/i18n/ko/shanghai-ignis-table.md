@@ -1,9 +1,9 @@
 ---
 lang: ko
 slug: shanghai-ignis-table
-srcHash: '446c38da7c37'
+srcHash: '401a96a9e026'
 title: '이그니스 테이블: 상하이 맛집 탐방'
-description: 중국 상하이에 새롭게 떠오르는 곳, 이그니스 테이블(Ignis Table). 어떤 곳인지, 어디에 있는지, 어떻게 방문하면 되는지 안내합니다.
+description: 이그니스 테이블은 중화맨션(Zhonghua Mansion)에 새로 문을 연 셰프 테이블 레스토랑으로, 얼티바이올렛(Ultraviolet)과 레브(Rêver)에서 경력을 쌓은 줄리앙 쉬(Julien Xu) 셰프가 이끌고 있습니다.
 quickAnswer: 이그니스 테이블은 중화맨션(Zhonghua Mansion)에 새로 문을 연 셰프 테이블 레스토랑으로, 얼티바이올렛(Ultraviolet)과 레브(Rêver)에서 경력을 쌓은 줄리앙 쉬(Julien Xu) 셰프가 이끌고 있습니다. 단일 테이스팅 메뉴만 선보이며, 고급 해산물을 중심으로 구성되어 있어 상하이 물가를 기준으로도 다소 높은 가격대에 속합니다. 좌석이 한정되어 있는 데다 입소문이 퍼지면서 예약이 빠르게 마감되고 있으니, 미리 예약을 서두르고 방문 전 현재 영업시간을 레스토랑에 직접 확인하시기 바랍니다.
 faq:
   - q: 이그니스 테이블에서 식사하려면 비용이 얼마나 드나요?

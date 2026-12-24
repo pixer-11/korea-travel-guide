@@ -1,9 +1,6 @@
 ---
 title: 'Dalt Vila: Ibiza Travel Guide (4.8★)'
-description: >-
-  Dalt Vila, Ibiza Town's walled old quarter, is open around the clock and free
-  to wander, though the cathedral and museums keep their own hours. 4.8★ (217
-  reviews) — what visitors say, hours, and tips.
+description: Dalt Vila, Ibiza Town's walled old quarter, is open around the clock and free to wander, though the cathedral and museums keep their own hours. 4.8★ (217 reviews). What visitors say, hours, and tips.
 country: Spain
 region: Ibiza
 category: attraction

@@ -19,7 +19,7 @@ faq:
   - q: How do I buy tickets?
     a: Tickets were sold through official Taiwan ticketing platforms tied to IVE's tour announcements. Multi-night runs like this often have staggered on-sale dates and a fan-club presale ahead of the general sale, and resale sites sit outside that system.
   - q: Which night is least crowded to arrive early for?
-    a: On multi-night runs, opening night — here September 11 — tends to draw the heaviest arrival crush, since fans want to be present for the tour's local debut. Middle and closing nights are often marginally calmer in the hours before doors.
+    a: On multi-night runs, opening night (here September 11) tends to draw the heaviest arrival crush, since fans want to be present for the tour's local debut. Middle and closing nights are often marginally calmer in the hours before doors.
   - q: What's nearby if I arrive early or want food after?
     a: Songshan District has MRT-linked malls, and the Raohe Street Night Market is a short trip away. Both work for a meal before or after a show.
 aiGenerated: true

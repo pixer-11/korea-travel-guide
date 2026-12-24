@@ -1,9 +1,6 @@
 ---
 title: 'Casa Gorordo Museum: Cebu Travel Guide (4.6★)'
-description: >-
-  Casa Gorordo Museum is a restored 1850s Filipino-Chinese mestizo house in Cebu
-  City's old Parian district, open daily 9am–5pm except Sundays. 4.6★ (1,265
-  reviews) — what visitors say, hours, and tips.
+description: Casa Gorordo Museum is a restored 1850s Filipino-Chinese mestizo house in Cebu City's old Parian district, open daily 9am–5pm except Sundays. 4.6★ (1,265 reviews). What visitors say, hours, and tips.
 country: Philippines
 region: Cebu
 category: attraction
@@ -48,26 +45,15 @@ quickAnswer: >-
   weekday are calm and unhurried.
 faq:
   - q: What are the opening hours?
-    a: >-
-      9am–5pm Monday through Saturday. It's closed all day Sunday, so plan your
-      downtown Cebu heritage walk around that.
+    a: 9am–5pm Monday through Saturday. It's closed all day Sunday, so plan your downtown Cebu heritage walk around that.
   - q: How long should I spend there?
-    a: >-
-      Plan for about 45–60 minutes, including the guided walkthrough. Add 15–20
-      more if you want to sit at the courtyard café afterward.
+    a: Plan for about 45–60 minutes, including the guided walkthrough. Add 15–20 more if you want to sit at the courtyard café afterward.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekday mornings shortly after the 9am opening tend to be calmest, before
-      tour groups and school visits arrive later in the day.
+    a: Weekday mornings shortly after the 9am opening tend to be calmest, before tour groups and school visits arrive later in the day.
   - q: How do I get there from central Cebu?
-    a: >-
-      It's in the Parian district at 35 Eduardo Aboitiz St, about 15–20 minutes
-      by taxi or Grab from Ayala Center or SM City, and walkable from Fort San
-      Pedro and Colon Street.
+    a: It's in the Parian district at 35 Eduardo Aboitiz St, about 15–20 minutes by taxi or Grab from Ayala Center or SM City, and walkable from Fort San Pedro and Colon Street.
   - q: Is entry guided or self-directed?
-    a: >-
-      Entry includes a guided tour through the house, which is the best way to
-      see it — solo wandering isn't really the format here.
+    a: Entry includes a guided tour through the house, which is the best way to see it. Solo wandering isn't really the format here.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-30'

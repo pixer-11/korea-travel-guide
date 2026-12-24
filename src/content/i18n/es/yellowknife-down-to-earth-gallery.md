@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: yellowknife-down-to-earth-gallery
-srcHash: 'b292ec15289e'
+srcHash: '4c9e25beaa22'
 title: 'Down to Earth Gallery: guía de viaje de Yellowknife (4.6★)'
 description: En el casco antiguo de Yellowknife (Old Town), en el 5007 Bryson Drive, se encuentra Down to Earth Gallery, una pequeña galería de arte a la que se llega desde el centro con un breve trayecto en coche o bajando a pie por Franklin Avenue. Con una valoración de 4.6★ (190 reseñas), aquí encontrará lo que opinan los visitantes, el horario y consejos prácticos.
 quickAnswer: En el 5007 Bryson Drive, dentro del casco antiguo de Yellowknife (Old Town), se encuentra Down to Earth Gallery, una pequeña galería de arte. Desde el centro se llega con un breve trayecto en coche o bajando a pie por Franklin Avenue. Su horario actual es de 12pm a 5pm entre semana, de 11am a 5pm los sábados y de 12pm a 4pm los domingos. Conviene, por tanto, reservarle una tarde y combinar la visita con el Pilot's Monument y el paseo junto al agua de Old Town, ambos muy cerca.

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: stuttgart-porsche-museum
-srcHash: '15ab48b39bd0'
+srcHash: '5aaddd0409d4'
 title: 'Museo Porsche: guía de viaje de Stuttgart (4.7★)'
 description: El Museo Porsche se encuentra en Porscheplatz 1, en el barrio de Stuttgart-Zuffenhausen, justo enfrente de la parada Neuwirtshaus (Porscheplatz) de la S6, y abre de martes a domingo de 9:00 a 18:00. Con una valoración de 4.7★ (40.294 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y algunos consejos.
 quickAnswer: El Museo Porsche se encuentra en Porscheplatz 1, en el barrio de Stuttgart-Zuffenhausen, justo enfrente de la parada Neuwirtshaus (Porscheplatz) de la S6. Abre de martes a domingo de 9:00 a 18:00 y cierra los lunes. Calcule entre dos y tres horas de visita. Los fines de semana, entre las 11:00 y las 17:00, se registra la mayor afluencia, así que conviene evitar esa franja.

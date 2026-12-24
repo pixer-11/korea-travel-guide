@@ -1,11 +1,6 @@
 ---
 title: 'Hierapolis Ancient Theater: Pamukkale Travel Guide (4.9★)'
-description: >-
-  Hierapolis Ancient Theater sits on the hillside above the travertine terraces
-  of Pamukkale, and it's the best-preserved Roman-era theater in the region —
-  come for the stage building, still standing two stories high, and the view
-  back over the white terraces and Denizli valley. 4.9★ (4,887 reviews) — what
-  visitors say, hours, and tips.
+description: Hierapolis Ancient Theater sits on the hillside above the travertine terraces of Pamukkale, and it's the best-preserved Roman-era theater in the region. Come for the stage building, still standing two stories high, and the view back over the white terraces and Denizli valley. 4.9★ (4,887 reviews). What visitors say, hours, and tips.
 country: Turkey
 region: Pamukkale
 category: attraction
@@ -35,37 +30,18 @@ place:
 tags:
   - pamukkale
   - museum
-quickAnswer: >-
-  Hierapolis Ancient Theater sits on the hillside above the travertine terraces
-  of Pamukkale, and it's the best-preserved Roman-era theater in the region —
-  come for the stage building, still standing two stories high, and the view
-  back over the white terraces and Denizli valley. Give it 45–60 minutes, and go
-  early morning or late afternoon to avoid both the midday sun and the tour-bus
-  crowds. Entry is included in the Hierapolis-Pamukkale archaeological site
-  ticket, not a separate fee.
+quickAnswer: Hierapolis Ancient Theater sits on the hillside above the travertine terraces of Pamukkale, and it's the best-preserved Roman-era theater in the region. Come for the stage building, still standing two stories high, and the view back over the white terraces and Denizli valley. Give it 45–60 minutes, and go early morning or late afternoon to avoid both the midday sun and the tour-bus crowds. Entry is included in the Hierapolis-Pamukkale archaeological site ticket, not a separate fee.
 faq:
   - q: Is there a separate ticket for the theater?
-    a: >-
-      No. It's included in the general Hierapolis-Pamukkale archaeological site
-      entrance fee — there's no extra charge to see the theater itself.
+    a: No. It's included in the general Hierapolis-Pamukkale archaeological site entrance fee. There's no extra charge to see the theater itself.
   - q: How long should I spend at the theater?
-    a: >-
-      Plan on 45 minutes to an hour to walk the seating tiers and study the
-      stage wall carvings, more if you want to linger for photos from the top
-      rows.
+    a: Plan on 45 minutes to an hour to walk the seating tiers and study the stage wall carvings, more if you want to linger for photos from the top rows.
   - q: What's the best time of day to visit?
-    a: >-
-      Early morning right after opening or the last couple of hours before
-      closing — the hillside has no shade, and midday sun plus tour groups make
-      it far less comfortable.
+    a: Early morning right after opening or the last couple of hours before closing. The hillside has no shade, and midday sun plus tour groups make it far less comfortable.
   - q: How do I get to the theater from the entrance gates?
-    a: >-
-      It's about a 15–20 minute uphill walk from the north gate near the Antique
-      Pool, or a shorter climb from the south gate near the necropolis.
+    a: It's about a 15–20 minute uphill walk from the north gate near the Antique Pool, or a shorter climb from the south gate near the necropolis.
   - q: What else should I see nearby?
-    a: >-
-      The Martyrium of St. Philip and the Hierapolis Necropolis are both a short
-      walk away and worth combining with the theater visit.
+    a: The Martyrium of St. Philip and the Hierapolis Necropolis are both a short walk away and worth combining with the theater visit.
 aiGenerated: true
 draft: false
 updatedDate: '2026-10-18'

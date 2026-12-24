@@ -1,6 +1,6 @@
 ---
 title: "Huka Falls: Taupo Travel Guide (4.8★)"
-description: "Huka Falls sits just north of Taupō town in Wairakei. A footbridge crosses the gorge where the Waikato River squeezes through and pushes up to 220,000 litres of water per second over the drop. 4.8★ (13,106 reviews) — what visitors say, hours, and tips."
+description: Huka Falls sits just north of Taupō town in Wairakei. A footbridge crosses the gorge where the Waikato River squeezes through and pushes up to 220,000 litres of water per second over the drop. 4.8★ (13,106 reviews). What visitors say, hours, and tips.
 country: "New Zealand"
 region: "Taupo"
 category: "attraction"

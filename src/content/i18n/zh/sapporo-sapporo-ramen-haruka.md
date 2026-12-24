@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: sapporo-sapporo-ramen-haruka
-srcHash: '1c4b53c49369'
+srcHash: '7b56b7c41122'
 title: 札幌拉面Haruka：地道美味去哪吃
 description: 札幌拉面Haruka是一家评分很高的味噌拉面小店，藏身于中央区南5条西的历史街区拉面横丁之中，距离薏薏姆薏诺站（Susukino Station）步行仅两分钟。
 quickAnswer: 札幌拉面Haruka是一家评分很高的味噌拉面小店，藏身于中央区南5条西的历史街区拉面横丁之中，距离薏薏姆薏诺站（Susukino Station）步行仅两分钟。这里的招牌是浓郁的味噌拉面，配上黄油和玉米，价格在当地属于中等水平。店内只有一个短短的柜台，座位有限，晚餐高峰时段（晚上7点到9点）常需排队，建议选在午餐早些时候或深夜前往。

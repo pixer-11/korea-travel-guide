@@ -1,10 +1,6 @@
 ---
 title: 'Manarat Al Saadiyat: Saadiyat Island Travel Guide (4.6★)'
-description: >-
-  Manarat Al Saadiyat is the cultural hub of Saadiyat Island's Cultural
-  District, open daily 10am–8pm, mixing rotating art exhibitions, a
-  cinema/theatre, and displays on Abu Dhabi's museum projects. 4.6★ (3,531
-  reviews) — what visitors say, hours, and tips.
+description: Manarat Al Saadiyat is the cultural hub of Saadiyat Island's Cultural District, open daily 10am–8pm, mixing rotating art exhibitions, a cinema/theatre, and displays on Abu Dhabi's museum projects. 4.6★ (3,531 reviews). What visitors say, hours, and tips.
 country: United Arab Emirates
 region: Saadiyat Island
 category: attraction
@@ -53,13 +49,7 @@ place:
 tags:
   - saadiyat island
   - top attraction
-quickAnswer: >-
-  Manarat Al Saadiyat is the cultural hub of Saadiyat Island's Cultural
-  District, open daily 10am–8pm, mixing rotating art exhibitions, a
-  cinema/theatre, and displays on Abu Dhabi's museum projects. Budget 1–1.5
-  hours, more if a major exhibition is on. Weekend mornings between 10am and 1pm
-  are calmest — avoid the 4pm–8pm rush when families and gallery-hoppers pour
-  in.
+quickAnswer: Manarat Al Saadiyat is the cultural hub of Saadiyat Island's Cultural District, open daily 10am–8pm, mixing rotating art exhibitions, a cinema/theatre, and displays on Abu Dhabi's museum projects. Budget 1–1.5 hours, more if a major exhibition is on. Weekend mornings between 10am and 1pm are calmest. Avoid the 4pm–8pm rush when families and gallery-hoppers pour in.
 faq:
   - q: How long should I spend at Manarat Al Saadiyat?
     a: >-

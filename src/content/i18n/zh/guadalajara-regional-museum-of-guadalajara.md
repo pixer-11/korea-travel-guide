@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: guadalajara-regional-museum-of-guadalajara
-srcHash: 'ca90b62096d3'
+srcHash: 'fea037b7ca91'
 title: 瓜达拉哈拉地区博物馆旅行指南（4.5★）
 description: 瓜达拉哈拉地区博物馆位于中心区（Zona Centro）Calle Liceo 60，从主教座堂步行过去很快就到。评分4.5★（2,790条评价），这里汇总了游客评价、开放时间和参观建议。
 quickAnswer: 瓜达拉哈拉地区博物馆位于中心区（Zona Centro）Calle Liceo 60，从主教座堂步行过去很快就到。馆舍原是一座18世纪的神学院，如今陈列着墨西哥西部的考古文物、一具猛犸象骨架和殖民时期的绘画。开放时间为周二至周六上午9点至下午6点，周日上午9点至下午4点，周一闭馆。周末人最少的时段是周六下午4点到5点，上午11点到下午2点则最好避开。

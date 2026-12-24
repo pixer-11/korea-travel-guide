@@ -1,10 +1,6 @@
 ---
 title: 'Mercado Artesanal de Písac: Pisac Travel Guide (4.4★)'
-description: >-
-  Mercado Artesanal de Písac fills the streets around the main plaza of Pisac, a
-  Sacred Valley town about an hour's drive from Cusco, with stalls of alpaca
-  knitwear, ceramics and silver. 4.4★ (2,259 reviews) — what visitors say,
-  hours, and tips.
+description: Mercado Artesanal de Písac fills the streets around the main plaza of Pisac, a Sacred Valley town about an hour's drive from Cusco, with stalls of alpaca knitwear, ceramics and silver. 4.4★ (2,259 reviews). What visitors say, hours, and tips.
 country: Peru
 region: Pisac
 category: hidden-gem

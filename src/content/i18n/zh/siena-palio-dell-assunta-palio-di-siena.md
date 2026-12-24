@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: siena-palio-dell-assunta-palio-di-siena
-srcHash: 'c14a97cb6d9e'
+srcHash: 'b23fb62c09aa'
 title: 锡耶纳圣母升天节赛马（Palio dell'Assunta）观赛要点
 description: 2026年圣母升天节赛马的日程为8月16日，地点在锡耶纳田野广场（Piazza del Campo）。全城17个街区（contrade）中有10个参赛，骑手无鞍策马，比赛只有约90秒。开赛前是长达数小时的盛装仪式和缓缓行进的历史游行。
 quickAnswer: 2026年圣母升天节赛马的日程为8月16日，地点在锡耶纳田野广场（Piazza del Campo）。全城17个街区（contrade）中有10个参赛，骑手无鞍策马，比赛只有约90秒。开赛前是长达数小时的盛装仪式和缓缓行进的历史游行。广场中央的站立区免费，开赛前几个小时开放，很快就会站满。阳台和临时看台的座位要通过街区、酒店或授权代售商提前很久安排。

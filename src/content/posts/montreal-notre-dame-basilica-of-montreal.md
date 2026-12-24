@@ -1,9 +1,6 @@
 ---
 title: 'Notre-Dame Basilica of Montreal: Travel Guide (4.7★)'
-description: >-
-  Notre-Dame Basilica of Montreal stands on Place d'Armes in Old Montreal, a
-  two-minute walk from Place-d'Armes metro station on the Orange Line. 4.7★
-  (40,499 reviews) — what visitors say, hours, and tips.
+description: Notre-Dame Basilica of Montreal stands on Place d'Armes in Old Montreal, a two-minute walk from Place-d'Armes metro station on the Orange Line. 4.7★ (40,499 reviews). What visitors say, hours, and tips.
 country: Canada
 region: Montreal
 category: attraction

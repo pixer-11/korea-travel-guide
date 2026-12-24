@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tagaytay-taal-volcano-view
-srcHash: 'edf00297d4e3'
+srcHash: '4747105b9c9c'
 title: 'Taal Volcano View: guía de viaje de Tagaytay (4.7★)'
 description: 'En Kaybagal South, junto a la carretera Tagaytay-Nasugbu, el mirador Taal Volcano View ofrece una vista despejada del volcán Taal y de su lago de cráter, lejos de las multitudes que abarrotan los miradores principales de la cresta. 4.7★ (121 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En Kaybagal South, a un lado de la carretera Tagaytay-Nasugbu (Tagaytay-Nasugbu Highway), se encuentra Taal Volcano View, un mirador con vistas despejadas del volcán Taal y de su lago de cráter, sin el gentío de los miradores principales de la cresta. Un grupo reducido pero entusiasta de visitantes le otorga una puntuación de 4.8. Más que un destino en sí mismo, conviene plantearlo como una parada de 20-30 minutos. Le recomendamos ir a primera hora de la mañana, cuando el cielo aún está despejado y las nubes todavía no han cubierto la caldera.

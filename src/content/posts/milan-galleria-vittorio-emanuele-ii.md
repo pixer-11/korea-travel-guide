@@ -1,10 +1,6 @@
 ---
 title: 'Galleria Vittorio Emanuele II: Milan Travel Guide (4.7★)'
-description: >-
-  The Galleria Vittorio Emanuele II is Milan's grand 19th-century glass-domed
-  arcade linking Piazza del Duomo to Piazza della Scala — free to enter, open 24
-  hours, and best seen between 7am and 9am before the tour groups and shoppers
-  arrive. 4.7★ (117,804 reviews) — what visitors say, hours, and tips.
+description: The Galleria Vittorio Emanuele II is Milan's grand 19th-century glass-domed arcade linking Piazza del Duomo to Piazza della Scala — free to enter, open 24 hours, and best seen between 7am and 9am before the tour groups and shoppers arrive. 4.7★ (117,804 reviews). What visitors say, hours, and tips.
 country: Italy
 region: Milan
 category: hidden-gem
@@ -85,29 +81,15 @@ quickAnswer: >-
   around, longer if you're pairing it with the Duomo next door.
 faq:
   - q: Is entry to the Galleria Vittorio Emanuele II free?
-    a: >-
-      Yes, it's a public arcade with no admission fee, open 24 hours every day —
-      you can walk through anytime.
+    a: Yes, it's a public arcade with no admission fee, open 24 hours every day. You can walk through anytime.
   - q: How do I get there by metro?
-    a: >-
-      Take Metro Line 1 (red) or Line 3 (yellow) to Duomo station; the
-      Galleria's main entrance faces Piazza del Duomo, about a 2-minute walk
-      from the station exit.
+    a: Take Metro Line 1 (red) or Line 3 (yellow) to Duomo station; the Galleria's main entrance faces Piazza del Duomo, about a 2-minute walk from the station exit.
   - q: When is it quietest?
-    a: >-
-      Both on weekdays and weekends, 7am–9am is the calmest window, before shops
-      open and tour groups arrive. Weekends from 11am to 10pm are the busiest,
-      so avoid that stretch if you want breathing room.
+    a: Both on weekdays and weekends, 7am–9am is the calmest window, before shops open and tour groups arrive. Weekends from 11am to 10pm are the busiest, so avoid that stretch if you want breathing room.
   - q: How long should I spend there?
-    a: >-
-      20-30 minutes is enough to see the mosaic floor, the dome, and the
-      shopfronts; longer if you stop for coffee at Camparino or a meal at
-      Savini.
+    a: 20-30 minutes is enough to see the mosaic floor, the dome, and the shopfronts; longer if you stop for coffee at Camparino or a meal at Savini.
   - q: What's nearby?
-    a: >-
-      The Duomo di Milano and its rooftop terraces are right at one end, and
-      Teatro alla Scala opera house is a two-minute walk at the other end of the
-      arcade.
+    a: The Duomo di Milano and its rooftop terraces are right at one end, and Teatro alla Scala opera house is a two-minute walk at the other end of the arcade.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-17'

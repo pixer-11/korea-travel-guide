@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: seattle-olympic-sculpture-park
-srcHash: '519227d93084'
+srcHash: '8f58d5f4eab5'
 title: 'Olympic Sculpture Park: guía de viaje de Seattle (4.5★)'
 description: 'En el barrio de Belltown, en el 2901 Western Ave, el Olympic Sculpture Park es la sede al aire libre del Seattle Art Museum: 9 acres que descienden en zigzag hasta la orilla de la bahía de Elliott. Con 4.5★ (9,549 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.'
 quickAnswer: En el barrio de Belltown, en el 2901 Western Ave, se encuentra el Olympic Sculpture Park, la sede al aire libre del Seattle Art Museum. Sus 9 acres bajan en zigzag hasta la orilla de la bahía de Elliott (Elliott Bay). El mejor momento para ir es entre las 7am y las 9am, cualquier día, cuando hay más tranquilidad; conviene evitar los fines de semana de 11am a 10pm, las horas de mayor afluencia. Calcule alrededor de una hora, o algo más si piensa seguir caminando hacia el norte junto al agua.

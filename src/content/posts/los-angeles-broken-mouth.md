@@ -1,6 +1,6 @@
 ---
 title: 'Broken Mouth: Los Angeles Travel Guide'
-description: 'Broken Mouth in Los Angeles, United States — a new/trending spot: what it is, where it is, and how to visit.'
+description: Broken Mouth is the buzzy Los Angeles food hall that jumped onto Yelp's 2026 Top 100 U.S.
 country: United States
 region: Los Angeles
 category: trendy
@@ -8,18 +8,18 @@ pubDate: '2026-08-19'
 tags:
   - los angeles
   - new & trending
-quickAnswer: Broken Mouth is the buzzy Los Angeles food hall that jumped onto Yelp's 2026 Top 100 U.S. Restaurants list at No. 7, packing multiple independent stalls under one roof. Go on a weekday just after opening or mid-afternoon to dodge the worst of the crowds, and confirm current hours and any reservation policy before you head over — a spot moving this fast can change details quickly.
+quickAnswer: Broken Mouth is the buzzy Los Angeles food hall that jumped onto Yelp's 2026 Top 100 U.S. Restaurants list at No. 7, packing multiple independent stalls under one roof. Go on a weekday just after opening or mid-afternoon to dodge the worst of the crowds, and confirm current hours and any reservation policy before you head over. A spot moving this fast can change details quickly.
 faq:
   - q: Do I need a reservation for Broken Mouth?
     a: Policies at multi-vendor food halls vary by stall, and this one has been trending hard since its Yelp ranking, so check directly with Broken Mouth's official listings or website for current reservation or walk-in policy before you go.
   - q: What's the best time to visit to avoid crowds?
     a: Aim for right at opening on a weekday or the mid-afternoon window between lunch and dinner. Weekend evenings are when a newly ranked spot like this draws its biggest crowds.
   - q: How much does food cost at Broken Mouth?
-    a: Pricing varies by stall and hasn't been independently confirmed here — check current menus at the venue or its official channels rather than relying on secondhand price estimates.
+    a: Pricing varies by stall and hasn't been independently confirmed here. Check current menus at the venue or its official channels rather than relying on secondhand price estimates.
   - q: How long should I plan to stay?
     a: Give it at least an hour to browse multiple stalls, wait in line, and find seating. Longer if you want to sample from more than two vendors.
   - q: Is Broken Mouth easy to get to without a car?
-    a: Los Angeles's trendiest food halls tend to sit in walkable, transit-served neighborhoods, so rideshare or public transit are likely options — confirm the exact address and best route before heading out.
+    a: Los Angeles's trendiest food halls tend to sit in walkable, transit-served neighborhoods, so rideshare or public transit are likely options. Confirm the exact address and best route before heading out.
 aiGenerated: true
 heroImage:
   url: https://fastly.4sqi.net/img/general/original/21785_hU0eNhH7N8X86dXRsZKG9L6ypU8nluN8B11kTPOWQuI.jpg

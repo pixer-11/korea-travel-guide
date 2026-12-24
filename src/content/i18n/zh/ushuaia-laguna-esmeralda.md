@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: ushuaia-laguna-esmeralda
-srcHash: '8cf28cd1af25'
+srcHash: '783be03de702'
 title: 乌斯怀亚埃斯梅拉达湖旅行指南（4.9★）
 description: 埃斯梅拉达湖是一座冰川湖，位于乌斯怀亚东北约20 km处的蒂耶拉马约尔山谷，紧邻3号国道。评分4.9★（5,268条评价），这里汇总了游客评价、开放时间和实用贴士。
 quickAnswer: 埃斯梅拉达湖（Laguna Esmeralda）是蒂耶拉马约尔山谷（Tierra Mayor）中的一座冰川湖，距乌斯怀亚约20 km，沿3号国道（Ruta Nacional 3）往东北方向即到。前往湖边的步道穿过山毛榉林和泥炭沼泽，路面泥泞，但大部分路段坡度平缓，往返约9–10 km。建议预留3–5小时，穿防水登山靴，并尽量早出发，赶在接驳车人潮之前上路。

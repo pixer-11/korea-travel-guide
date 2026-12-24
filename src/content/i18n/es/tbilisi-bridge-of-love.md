@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tbilisi-bridge-of-love
-srcHash: '65117682ffae'
+srcHash: '936d138a2c52'
 title: 'Puente del Amor (Bridge Of Love): guía de viaje de Tiflis (4.5★)'
 description: En el 31 Abano St, dentro de Abanotubani, el barrio de los baños de azufre del casco antiguo de Tiflis, se encuentra el Puente del Amor. Tiene una valoración de 4.5★ con 565 reseñas. Aquí encontrará la opinión de los visitantes, el horario y consejos prácticos.
 quickAnswer: El Puente del Amor (Bridge Of Love) está en el 31 Abano St, en Abanotubani, el barrio de los baños de azufre del casco antiguo de Tiflis. Se trata de una pequeña pasarela peatonal sobre el arroyo que recorre el desfiladero de Leghvtakhevi. Según Google, permanece abierto las 24 horas, y basta con 15–20 minutos para verlo. Lo más recomendable es combinar la visita con los baños, la cascada del desfiladero y la subida a la fortaleza de Narikala.

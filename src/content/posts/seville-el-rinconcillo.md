@@ -1,11 +1,6 @@
 ---
 title: 'El Rinconcillo: Where to Eat in Seville (4.3★)'
-description: >-
-  El Rinconcillo, in the Casco Antiguo near the Alameda de Hércules, is
-  Seville's oldest tapas bar, dating to 1670 — go for the espinacas con
-  garbanzos, the salmorejo, and the cured meats sliced at the marble counter,
-  all washed down with a glass from the deep sherry and Rioja list. 4.3★ (15,169
-  reviews) — what visitors say, hours, and tips.
+description: El Rinconcillo, in the Casco Antiguo near the Alameda de Hércules, is Seville's oldest tapas bar, dating to 1670. Go for the espinacas con garbanzos, the salmorejo, and the cured meats sliced at the marble counter, all washed down with a glass from the deep sherry and Rioja list. 4.3★ (15,169 reviews). What visitors say, hours, and tips.
 country: Spain
 region: Seville
 category: restaurant
@@ -52,40 +47,18 @@ place:
 tags:
   - seville
   - street food
-quickAnswer: >-
-  El Rinconcillo, in the Casco Antiguo near the Alameda de Hércules, is
-  Seville's oldest tapas bar, dating to 1670 — go for the espinacas con
-  garbanzos, the salmorejo, and the cured meats sliced at the marble counter,
-  all washed down with a glass from the deep sherry and Rioja list. It's a very
-  popular, well-reviewed address, so the honest advice is to expect a wait and
-  to treat the tab-chalked-on-the-bar ritual as part of the show, not an
-  inconvenience.
+quickAnswer: El Rinconcillo, in the Casco Antiguo near the Alameda de Hércules, is Seville's oldest tapas bar, dating to 1670. Go for the espinacas con garbanzos, the salmorejo, and the cured meats sliced at the marble counter, all washed down with a glass from the deep sherry and Rioja list. It's a very popular, well-reviewed address, so the honest advice is to expect a wait and to treat the tab-chalked-on-the-bar ritual as part of the show, not an inconvenience.
 faq:
   - q: Do I need a reservation?
-    a: >-
-      El Rinconcillo doesn't run on a typical reservation system for its bar
-      area — most visitors simply show up and either grab counter space or wait
-      for a table. Arriving earlier in the service window reduces the wait.
+    a: El Rinconcillo doesn't run on a typical reservation system for its bar area — most visitors simply show up and either grab counter space or wait for a table. Arriving earlier in the service window reduces the wait.
   - q: What's the must-order dish?
-    a: >-
-      Espinacas con garbanzos (spinach and chickpea stew) is the house
-      signature, alongside cured jamón sliced at the bar and a cold salmorejo in
-      warmer months.
+    a: Espinacas con garbanzos (spinach and chickpea stew) is the house signature, alongside cured jamón sliced at the bar and a cold salmorejo in warmer months.
   - q: How much should I expect to spend?
-    a: >-
-      It sits in the mid-range for Seville tapas bars — not cheap, not
-      fine-dining pricey. Sharing several tapas plates plus wine per person is
-      the normal approach rather than ordering a full individual meal.
+    a: It sits in the mid-range for Seville tapas bars, not cheap, not fine-dining pricey. Sharing several tapas plates plus wine per person is the normal approach rather than ordering a full individual meal.
   - q: What are the opening hours?
-    a: >-
-      Hours can shift, and this address is known to close on several days of the
-      week — always confirm the current schedule directly before making the trip
-      across town.
+    a: Hours can shift, and this address is known to close on several days of the week — always confirm the current schedule directly before making the trip across town.
   - q: Is it within walking distance of the main sights?
-    a: >-
-      Yes — it's about a 10–12 minute walk from Seville Cathedral and the
-      Metropol Parasol, and close to the Alameda de Hércules nightlife area,
-      making it easy to combine with old-town sightseeing.
+    a: Yes, it's about a 10–12 minute walk from Seville Cathedral and the Metropol Parasol, and close to the Alameda de Hércules nightlife area, making it easy to combine with old-town sightseeing.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-20'

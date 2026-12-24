@@ -1,6 +1,6 @@
 ---
 title: "The National Gallery: London Travel Guide (4.8★)"
-description: "The National Gallery sits on the north side of Trafalgar Square in central London, with Charing Cross station a few minutes' walk away. 4.8★ (64,690 reviews) — what visitors say, hours, and tips."
+description: The National Gallery sits on the north side of Trafalgar Square in central London, with Charing Cross station a few minutes' walk away. 4.8★ (64,690 reviews). What visitors say, hours, and tips.
 country: "United Kingdom"
 region: "London"
 category: "attraction"

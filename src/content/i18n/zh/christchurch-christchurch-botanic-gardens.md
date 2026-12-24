@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: christchurch-christchurch-botanic-gardens
-srcHash: 'cb53483717b3'
+srcHash: 'f9d4343c40fa'
 title: 克赖斯特彻奇植物园旅行指南（4.7★）
 description: 克赖斯特彻奇植物园位于市中心的罗尔斯顿大道（Rolleston Avenue），坐落在哈格利公园内，雅芳河从三面环绕而过。评分4.7★（15,030条评价），游客口碑、开放时间和游览建议都在这里。
 quickAnswer: 克赖斯特彻奇植物园位于克赖斯特彻奇市中心的罗尔斯顿大道（Rolleston Avenue），坐落在哈格利公园（Hagley Park）内，雅芳河从三面蜿蜒环绕。园区免费开放。玫瑰园、本土植物区和坎宁安温室（Cuningham House）逛下来，建议预留两到三小时。目前大门早上7点开放，但开放时间随季节调整，本月几点闭园请以市议会官网为准。

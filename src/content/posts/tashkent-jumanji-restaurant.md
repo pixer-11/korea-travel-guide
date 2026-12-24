@@ -1,6 +1,6 @@
 ---
 title: 'Jumanji Restaurant: Where to Eat in Tashkent'
-description: 'Jumanji Restaurant in Tashkent, Uzbekistan — a new/trending spot: what it is, where it is, and how to visit.'
+description: Jumanji Restaurant in Tashkent is a jungle-themed fusion spot known for its bamboo interiors, dense greenery views, and the Jumanji fish, a signature dish that anchors its Oriental-European menu.
 country: Uzbekistan
 region: Tashkent
 category: restaurant

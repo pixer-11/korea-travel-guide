@@ -1,9 +1,6 @@
 ---
 title: 'Palacio de la Música: Merida Travel Guide (4.8★)'
-description: >-
-  Palacio de la Música is a museum of Mexican music on Calle 58 in Mérida's
-  Centro, a short walk from Plaza Grande and Parque Santa Lucía. 4.8★ (3,771
-  reviews) — what visitors say, hours, and tips.
+description: Palacio de la Música is a museum of Mexican music on Calle 58 in Mérida's Centro, a short walk from Plaza Grande and Parque Santa Lucía. 4.8★ (3,771 reviews). What visitors say, hours, and tips.
 country: Mexico
 region: Merida
 category: attraction

@@ -40,36 +40,18 @@ place:
 tags:
   - bengaluru
   - hidden gem
-quickAnswer: >-
-  Aquarium Paradise is a compact ornamental-fish shop-cum-showroom on Jayamahal
-  Main Road, opposite the TV Tower in J.C. Nagar, open daily 10:30am–8pm. It's
-  less a tourist attraction than a working aquarium supply store with hundreds
-  of tanks of fish, and it draws hobbyists from across the city — so go on a
-  weekday morning or early evening to avoid the after-work and weekend rush.
-  Budget 30-45 minutes, and bring cash or a card for anything you end up buying.
+quickAnswer: Aquarium Paradise is a compact ornamental-fish shop-cum-showroom on Jayamahal Main Road, opposite the TV Tower in J.C. Nagar, open daily 10:30am–8pm. It's less a tourist attraction than a working aquarium supply store with hundreds of tanks of fish, and it draws hobbyists from across the city, so go on a weekday morning or early evening to avoid the after-work and weekend rush. Budget 30-45 minutes, and bring cash or a card for anything you end up buying.
 faq:
   - q: What are the opening hours?
-    a: >-
-      Aquarium Paradise is open daily from 10:30am to 8pm, with no weekly
-      closing day — check ahead in case of holiday exceptions.
+    a: Aquarium Paradise is open daily from 10:30am to 8pm, with no weekly closing day. Check ahead in case of holiday exceptions.
   - q: How do I get there without a car?
-    a: >-
-      There's no metro station right outside; the nearest Green Line stops are
-      around Mantri Square Sampige Road or Yeshwantpur, followed by a short
-      auto-rickshaw ride to Jayamahal Main Road, opposite the TV Tower.
+    a: There's no metro station right outside; the nearest Green Line stops are around Mantri Square Sampige Road or Yeshwantpur, followed by a short auto-rickshaw ride to Jayamahal Main Road, opposite the TV Tower.
   - q: When is the best time to avoid crowds?
-    a: >-
-      Go on a weekday, either shortly after the 10:30am opening or before 6pm in
-      the early evening. Weekend afternoons and weekday evenings after work
-      hours tend to be the busiest.
+    a: Go on a weekday, either shortly after the 10:30am opening or before 6pm in the early evening. Weekend afternoons and weekday evenings after work hours tend to be the busiest.
   - q: How long should I plan to spend there?
-    a: >-
-      Most visits run 30-45 minutes, longer if you're seriously shopping for a
-      tank setup or asking staff detailed compatibility questions.
+    a: Most visits run 30-45 minutes, longer if you're seriously shopping for a tank setup or asking staff detailed compatibility questions.
   - q: Is it worth visiting if I'm not buying fish?
-    a: >-
-      Yes — it's essentially a free, walk-through browse, and the scale and
-      variety of tanks makes it worth a look even if you leave empty-handed.
+    a: Yes, it's essentially a free, walk-through browse, and the scale and variety of tanks makes it worth a look even if you leave empty-handed.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-27'

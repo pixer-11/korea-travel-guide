@@ -1,9 +1,6 @@
 ---
 title: 'Musée national des beaux-arts du Québec: Quebec City Travel Guide'
-description: >-
-  The Musée national des beaux-arts du Québec sits at 179 Grande Allée Ouest in
-  Quebec City, on the edge of the Plains of Abraham, about a 20-minute walk from
-  the Old City gates. 4.6★ (4,687 reviews) — what visitors say, hours, and tips.
+description: The Musée national des beaux-arts du Québec sits at 179 Grande Allée Ouest in Quebec City, on the edge of the Plains of Abraham, about a 20-minute walk from the Old City gates. 4.6★ (4,687 reviews). What visitors say, hours, and tips.
 country: Canada
 region: Quebec City
 category: attraction

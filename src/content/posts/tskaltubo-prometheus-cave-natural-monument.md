@@ -1,6 +1,6 @@
 ---
 title: "Prometheus Cave Natural Monument: Tskaltubo Travel Guide"
-description: "Prometheus Cave Natural Monument sits beside Kumistavi village, a short drive from Tskaltubo and about 20 km northwest of Kutaisi. 4.6★ (13,898 reviews) — what visitors say, hours, and tips."
+description: Prometheus Cave Natural Monument sits beside Kumistavi village, a short drive from Tskaltubo and about 20 km northwest of Kutaisi. 4.6★ (13,898 reviews). What visitors say, hours, and tips.
 country: "Georgia"
 region: "Tskaltubo"
 category: "attraction"

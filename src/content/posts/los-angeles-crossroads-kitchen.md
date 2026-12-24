@@ -1,10 +1,6 @@
 ---
 title: 'Crossroads Kitchen: Where to Eat in Los Angeles (4.6★)'
-description: >-
-  Crossroads Kitchen is a chef-driven vegan restaurant on Melrose Avenue in West
-  Hollywood, known for Italian-leaning plant-based dishes, craft cocktails, and
-  a dining room that feels more like an upscale Italian bistro than a
-  health-food café. 4.6★ (2,344 reviews) — what visitors say, hours, and tips.
+description: Crossroads Kitchen is a chef-driven vegan restaurant on Melrose Avenue in West Hollywood, known for Italian-leaning plant-based dishes, craft cocktails, and a dining room that feels more like an upscale Italian bistro than a health-food café. 4.6★ (2,344 reviews). What visitors say, hours, and tips.
 country: United States
 region: Los Angeles
 category: restaurant
@@ -41,36 +37,18 @@ place:
 tags:
   - los angeles
   - vegetarian
-quickAnswer: >-
-  Crossroads Kitchen is a chef-driven vegan restaurant on Melrose Avenue in West
-  Hollywood, known for Italian-leaning plant-based dishes, craft cocktails, and
-  a dining room that feels more like an upscale Italian bistro than a
-  health-food café. Go for dinner on a weeknight to skip the weekend crush, and
-  book ahead — this is a well-known name, not a hidden find. Lunch runs
-  11:30am–2:30pm (Saturday/Sunday from 10:30am) and dinner from 5:30pm most
-  nights.
+quickAnswer: Crossroads Kitchen is a chef-driven vegan restaurant on Melrose Avenue in West Hollywood, known for Italian-leaning plant-based dishes, craft cocktails, and a dining room that feels more like an upscale Italian bistro than a health-food café. Go for dinner on a weeknight to skip the weekend crush, and book ahead. This is a well-known name, not a hidden find. Lunch runs 11:30am–2:30pm (Saturday/Sunday from 10:30am) and dinner from 5:30pm most nights.
 faq:
   - q: Do I need a reservation at Crossroads Kitchen?
-    a: >-
-      It's strongly recommended, especially for weekend dinners. This is a
-      well-known, busy restaurant, and walk-ins risk a long bar wait.
+    a: It's strongly recommended, especially for weekend dinners. This is a well-known, busy restaurant, and walk-ins risk a long bar wait.
   - q: What's the best time to visit to avoid crowds?
-    a: >-
-      Weekday lunch (11:30am–2:30pm) or an early weeknight dinner tends to be
-      calmer than Friday and Saturday nights, which run later and busier.
+    a: Weekday lunch (11:30am–2:30pm) or an early weeknight dinner tends to be calmer than Friday and Saturday nights, which run later and busier.
   - q: Is Crossroads Kitchen fully vegan?
-    a: >-
-      Yes, the entire menu is plant-based, though the food is styled as upscale
-      Italian-American rather than typical health-food fare.
+    a: Yes, the entire menu is plant-based, though the food is styled as upscale Italian-American rather than typical health-food fare.
   - q: How do I get there without a car?
-    a: >-
-      There's no direct Metro rail stop nearby, so rideshare or driving is the
-      most practical option; street parking on Melrose Ave is limited, and valet
-      is available.
+    a: There's no direct Metro rail stop nearby, so rideshare or driving is the most practical option; street parking on Melrose Ave is limited, and valet is available.
   - q: How much should I expect to spend?
-    a: >-
-      It's priced as an upscale dinner spot — expect mid-to-high range per
-      person for shared starters, a pasta main, and a cocktail or glass of wine.
+    a: It's priced as an upscale dinner spot. Expect mid-to-high range per person for shared starters, a pasta main, and a cocktail or glass of wine.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-14'

@@ -1,9 +1,9 @@
 ---
 lang: zh
 slug: hong-kong-tanaka
-srcHash: '383c613a4504'
+srcHash: 'f9f54605fe90'
 title: TANAKA：香港中环隐藏的和牛割烹小店
-description: TANAKA 是香港的一家新晋热门餐厅——这里介绍它是什么、位于何处，以及该如何预约前往。
+description: TANAKA 是一家只有八个座位的和牛割烹（omakase）柜台餐厅，坐落在香港中环的威灵顿街（Wellington Street）上，由曾在东京修业的主厨 Satoru 主理，整套菜单都围绕着稀有的松阪牛肉展开——取自未曾产犊的日本黑毛和牛母牛。
 quickAnswer: TANAKA 是一家只有八个座位的和牛割烹（omakase）柜台餐厅，坐落在香港中环的威灵顿街（Wellington Street）上，由曾在东京修业的主厨 Satoru 主理，整套菜单都围绕着稀有的松阪牛肉展开——取自未曾产犊的日本黑毛和牛母牛。由于用餐空间极小，座位十分紧俏，建议尽早预约，并在出发前直接向餐厅确认最新的营业时间与价格。这里提供的是一套节奏缓慢、依序上菜、以牛肉为核心的品鉴体验，而非传统意义上的点餐菜单。
 faq:
   - q: TANAKA 具体位于哪里？

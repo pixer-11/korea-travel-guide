@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: jakarta-elio
-srcHash: 'aead5d2d1096'
+srcHash: '4b40186d52b0'
 title: 'Elio: dónde comer en Yakarta'
-description: 'Elio en Yakarta, Indonesia: un local nuevo y en boca de todos. Qué es, dónde queda y cómo planear la visita.'
+description: Elio es el restaurante de concepto costero mediterráneo dentro de Plaza Senayan, en Yakarta, que tiene a todo el mundo hablando de sus costillas de cordero.
 quickAnswer: Elio es el restaurante de concepto costero mediterráneo dentro de Plaza Senayan, en Yakarta, que tiene a todo el mundo hablando de sus costillas de cordero, sus brochetas de kofta y sus tablas de mezze, con platos que van de la cocina griega a la del sur de Italia, pasando por España, Portugal y Medio Oriente. Es una de las aperturas más comentadas de la ciudad en los últimos tiempos, así que conviene reservar con anticipación y confirmar el horario y la política de reservas vigentes antes de ir. Si es posible, vale la pena ir en grupo, ya que el formato está pensado para compartir platos más que para pedir un plato principal individual.
 faq:
   - q: ¿Dónde está exactamente Elio?

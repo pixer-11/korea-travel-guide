@@ -1,10 +1,10 @@
 ---
 lang: zh
 slug: san-sebastian-bar-txepetxa
-srcHash: '5fd83d0cb896'
+srcHash: '384f18e8f4ee'
 title: Txepetxa 酒吧：圣塞巴斯蒂安美食指南
 description: Txepetxa 酒吧位于圣塞巴斯蒂安老城区（Parte Vieja）的 Arrandegi Kalea 5 号，是一家专注单一主题的下酒小食（pintxos）酒吧：凤尾鱼，做法多达十几种。
-quickAnswer: Txepetxa 酒吧位于圣塞巴斯蒂安老城区（Parte Vieja）的 Arrandegi Kalea 5 号，是一家专注单一主题的下酒小食（pintxos）酒吧：凤尾鱼，做法多达十几种。最好早点去（下午1点或晚上8点），才能占到吧台位置。点上3到4份凤尾鱼小食，配一杯查科利（txakoli）白葡萄酒，站在吧台前吃个20到30分钟即可——这里是下酒小食巡礼中的一站，不是坐下来慢慢吃的正餐地方。
+quickAnswer: Txepetxa 酒吧位于圣塞巴斯蒂安老城区（Parte Vieja）的 Arrandegi Kalea 5 号，是一家专注单一主题的下酒小食（pintxos）酒吧：凤尾鱼，做法多达十几种。最好早点去（下午1点或晚上8点），才能占到吧台位置。点上3到4份凤尾鱼小食，配一杯查科利（txakoli）白葡萄酒，站在吧台前吃个20到30分钟即可。这里是下酒小食巡礼中的一站，不是坐下来慢慢吃的正餐地方。
 faq:
   - q: Txepetxa 酒吧具体在哪里？
     a: 就在圣塞巴斯蒂安老城区（Parte Vieja）的中心地带，Arrandegi Kalea 5 号，离宪法广场（Plaza de la Constitución）不远，步行即到。

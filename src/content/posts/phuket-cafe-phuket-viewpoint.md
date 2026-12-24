@@ -71,32 +71,15 @@ quickAnswer: >-
   rail-side tables.
 faq:
   - q: How do I get to Cafe Phuket Viewpoint without a rental scooter?
-    a: >-
-      Book a Grab or taxi from Patong, Kata, or Karon — all are roughly 10-20
-      minutes away along the Patong Hill road. There's no direct public bus stop
-      at the entrance, so ride-hail or taxi is the most reliable option for
-      visitors without their own vehicle.
+    a: Book a Grab or taxi from Patong, Kata, or Karon. All are roughly 10-20 minutes away along the Patong Hill road. There's no direct public bus stop at the entrance, so ride-hail or taxi is the most reliable option for visitors without their own vehicle.
   - q: What's the best time of day to visit?
-    a: >-
-      Late afternoon, around 4:30-6pm, for sunset views over Patong Bay.
-      Mornings are quieter with easier seating if you'd rather skip the crowds
-      and don't mind softer daylight in photos.
+    a: Late afternoon, around 4:30-6pm, for sunset views over Patong Bay. Mornings are quieter with easier seating if you'd rather skip the crowds and don't mind softer daylight in photos.
   - q: How long should I plan to stay?
-    a: >-
-      Most visitors spend 1 to 1.5 hours — enough time for a drink or light meal
-      and photos. Add extra time if you plan to stay through sunset, since the
-      best-view tables fill up.
+    a: Most visitors spend 1 to 1.5 hours — enough time for a drink or light meal and photos. Add extra time if you plan to stay through sunset, since the best-view tables fill up.
   - q: Is it expensive?
-    a: >-
-      Prices are set for the tourist/viewpoint market, so drinks and meals cost
-      more than typical local Thai eateries, though it remains generally
-      affordable by international standards. Exact menu prices should be
-      confirmed on-site since they can change seasonally.
+    a: Prices are set for the tourist/viewpoint market, so drinks and meals cost more than typical local Thai eateries, though it remains generally affordable by international standards. Exact menu prices should be confirmed on-site since they can change seasonally.
   - q: What else is nearby?
-    a: >-
-      The café sits on the same scenic hill road connecting Patong to Kata and
-      Karon, close to other viewpoint stops like Karon Viewpoint, and within a
-      short drive of Patong Beach and Bangla Road.
+    a: The café sits on the same scenic hill road connecting Patong to Kata and Karon, close to other viewpoint stops like Karon Viewpoint, and within a short drive of Patong Beach and Bangla Road.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-01'

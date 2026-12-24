@@ -1,7 +1,7 @@
 ---
 lang: ja
 slug: guadalajara-plaza-de-la-liberacion
-srcHash: 'ccb813e7697e'
+srcHash: 'cb18465611dd'
 title: リベラシオン広場（Plaza de la Liberación）：グアダラハラ旅行ガイド（4.7★）
 description: グアダラハラのセントロ地区（Zona Centro）にあるリベラシオン広場は、カテドラルの裏手とデゴリャード劇場の列柱が並ぶ正面とを結ぶ、広々とした石畳の広場です。評価は4.7★（レビュー14,440件）。訪れた人の声や開放時間、楽しみ方のコツをご紹介します。
 quickAnswer: リベラシオン広場は、グアダラハラのセントロ地区（Zona Centro）にある広々とした石畳の広場です。カテドラルの裏手から、列柱の並ぶデゴリャード劇場（Teatro Degollado）の正面までをつないでいます。誰でも出入りできる公共の広場なので、24時間開放されていて入場料もかかりません。所要時間の目安は30〜60分です。州政府庁舎（Palacio de Gobierno）にあるオロスコの壁画を見学し、オスピシオ・カバーニャス（Hospicio Cabañas）まで歩くなら、半日ほどみておきましょう。
