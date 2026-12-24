@@ -38,6 +38,10 @@ const BANNED = [
   /\b(?:afluencia|datos|patr[oó]n(?:es)?|visitantes)\b[^.]{0,40}(?<!\ba )\bmedid[oa]s?\b/i,
   /实测/, /实时客流/, /实时人流/, /实时拥挤/, /真实人流/, /实际客流/, /不在统计时段/,
 ];
+// Weather IS measured: "气象站实测的长期平均值" on the methodology page says where
+// the climate numbers come from. The word is read out of the text only right
+// behind a weather station, so "实测人流" beside it is still found (12-24).
+const WEATHER = /(?:气象站|気象(?:台|観測所)|기상 ?관측소|기상청)(?:의|에서|の|で|による)?\s?(?:实测|実測|실측)/g;
 const LANGS = ['', 'ko/', 'ja/', 'es/', 'zh/'];
 // Two venues with a crowd chart, so one being retired someday does not fail the run.
 const CHART_POSTS = ['aberdeen-tin-hau-temple-aberdeen', 'tokyo-shinjuku-gyoen-national-garden'];
@@ -59,7 +63,7 @@ const told = (html) => {
     .replace(/<script[\s\S]*?<\/script>/gi, ' ')
     .replace(/<style[\s\S]*?<\/style>/gi, ' ')
     .replace(/<[^>]+>/g, ' ');
-  return [visible, ...metas, ...ld, ...islands].join('\n');
+  return [visible, ...metas, ...ld, ...islands].join('\n').replace(WEATHER, ' ');
 };
 
 async function get(path) {
