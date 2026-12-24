@@ -2006,6 +2006,12 @@
   "reason": "patrol reject: Band photo unrelated to winter festival venue/event",
   "at": "2026-12-23T21:29:53.935Z"
  },
+ "astana-zhetisu-park\u0001https://fastly.4sqi.net/img/general/original/507001703_Mx-xtSTcnt4AO4mFvexl9oVD4CF9DsVgk1ccePlei50.jpg": {
+  "slug": "astana-zhetisu-park",
+  "verdict": "MATCH",
+  "reason": "publish gate: Shows rock formations/wall feature of park, representative view",
+  "at": "2026-12-24T07:27:36.955Z"
+ },
  "aswan-aswan-botanical-garden\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Aswan_Botanical_Garden%2C_Aswan%2C_AG%2C_EGY_%2848025604517%29.jpg/3840px-Aswan_Botanical_Garden%2C_Aswan%2C_AG%2C_EGY_%2848025604517%29.jpg": {
   "slug": "aswan-aswan-botanical-garden",
   "verdict": "MATCH",
@@ -13617,6 +13623,12 @@
   "verdict": "MATCH",
   "reason": "publish gate: Clear exterior view of St Andrew's in the Square church",
   "at": "2026-10-16T08:06:36.109Z"
+ },
+ "glasgow-sugarfall-patisserie\u0001https://fastly.4sqi.net/img/general/original/510215166_t7Ry_ArKRX_d-oIN7SIctKHNAhkJXuwjh1Z6zhBzzK4.jpg": {
+  "slug": "glasgow-sugarfall-patisserie",
+  "verdict": "MATCH",
+  "reason": "publish gate: Shows pink patisserie counter, shelves, interior decor representative of venue",
+  "at": "2026-12-24T07:27:37.019Z"
  },
  "glasgow-the-glasgow-necropolis\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Glasgow_Necropolis_-_aerial_-_2025-04-17_01.jpg/1920px-Glasgow_Necropolis_-_aerial_-_2025-04-17_01.jpg": {
   "slug": "glasgow-the-glasgow-necropolis",

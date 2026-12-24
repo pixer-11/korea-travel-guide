@@ -44756,5 +44756,68 @@
   "registerBreak": false,
   "worst": "把地址 Samal-1, 44 告诉司机即可。",
   "at": "2026-12-23T08:30:05.575Z"
+ },
+ "ko/tashkent-new-year-s-tree-lighting-and-independence-square-celebrations": {
+  "hash": "1c18099a78db",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "남의 사진에 불쑥 끼어드는 것만큼 사람들의 눈총을 사기 쉬운 일도 없습니다.",
+  "at": "2026-12-24T07:39:07.316Z"
+ },
+ "es/astana-zhetisu-park": {
+  "hash": "e5113fac36be",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "Según Google, el parque abre actualmente las 24 horas.",
+  "at": "2026-12-24T07:39:09.879Z"
+ },
+ "es/glasgow-sugarfall-patisserie": {
+  "hash": "c155fd55409d",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "de 11am–6pm, de modo que encaja mejor a partir de la hora de comer que para desayunar",
+  "at": "2026-12-24T07:39:10.674Z"
+ },
+ "ja/astana-zhetisu-park": {
+  "hash": "01e22f9e2c8c",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "この時期の公園散歩は、しっかり着込んで短時間で済ませることになります。",
+  "at": "2026-12-24T07:39:11.517Z"
+ },
+ "ja/glasgow-sugarfall-patisserie": {
+  "hash": "d2c1c605da14",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "アフタヌーンティーは席に着いていただく食事です。",
+  "at": "2026-12-24T07:39:15.355Z"
+ },
+ "ko/astana-zhetisu-park": {
+  "hash": "652abfc011d5",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "지금은 시내 녹지 가운데 리뷰가 가장 많이 달린 곳 중 하나로 꼽힙니다.",
+  "at": "2026-12-24T07:39:19.709Z"
+ },
+ "ko/glasgow-sugarfall-patisserie": {
+  "hash": "87795f54febe",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "가게 소개에 따르면 화려한 페이스트리와 초콜릿, 기념일 케이크를 만들고, 자리에 앉아 즐기는 애프터눈 티도 운영합니다.",
+  "at": "2026-12-24T07:39:25.940Z"
+ },
+ "zh/astana-zhetisu-park": {
+  "hash": "d5f09cd71039",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "寒风横扫这座地势开阔的草原城市，那几个月来公园，只能裹得严严实实走上一小会儿。",
+  "at": "2026-12-24T07:39:26.841Z"
+ },
+ "zh/glasgow-sugarfall-patisserie": {
+  "hash": "c994e563c350",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "以下几点小建议在这里很实用：",
+  "at": "2026-12-24T07:39:27.689Z"
  }
 }

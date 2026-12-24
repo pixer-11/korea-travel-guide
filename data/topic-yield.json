@@ -6,12 +6,12 @@
    "hits": 21
   },
   "historic site": {
-   "attempts": 129,
+   "attempts": 130,
    "hits": 66
   },
   "park": {
-   "attempts": 147,
-   "hits": 80
+   "attempts": 148,
+   "hits": 81
   },
   "viewpoint": {
    "attempts": 137,
@@ -30,7 +30,7 @@
    "hits": 6
   },
   "museum": {
-   "attempts": 108,
+   "attempts": 109,
    "hits": 54
   },
   "noodles": {
@@ -38,11 +38,11 @@
    "hits": 3
   },
   "old quarter": {
-   "attempts": 155,
+   "attempts": 156,
    "hits": 61
   },
   "local market": {
-   "attempts": 139,
+   "attempts": 140,
    "hits": 45
   },
   "bookshop": {
@@ -70,8 +70,8 @@
    "hits": 20
   },
   "bakery": {
-   "attempts": 83,
-   "hits": 6
+   "attempts": 84,
+   "hits": 7
   },
   "bar": {
    "attempts": 65,
@@ -1538,5 +1538,5 @@
    "hits": 1
   }
  },
- "updated": "2026-12-23T08:18:02.175Z"
+ "updated": "2026-12-24T07:27:37.053Z"
 }
