@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { selfTalkMatch, selfTalkItems, selfTalkPrompt, applySelfTalk, hourHeading } from './self-talk.mjs';
+import { selfTalkMatch, selfTalkItems, selfTalkPrompt, applySelfTalk, hourHeading, hourHeadings } from './self-talk.mjs';
 import { refuseReplacement } from './sentence-swap.mjs';
 import { tellSpans } from './ai-tells.mjs';
 
@@ -155,7 +155,7 @@ test('the list stays out of the paid weekly repair queue', () => {
 
 test('the writer asks before the text is reflowed, in one small request', () => {
   const w = readFileSync(new URL('./writer.mjs', import.meta.url), 'utf8');
-  const ask = w.indexOf('selfTalkItems(out,');
+  const ask = w.indexOf('selfTalkItems(out)');
   assert.ok(ask > w.indexOf('tellRetryMessages(history'), 'after the banned-phrase rewrite, which returns a new draft');
   assert.ok(ask < w.indexOf('reflow(out.body'), 'before the paragraphs are split');
   assert.match(w, /Write about the PLACE, never about this guide/);
@@ -174,19 +174,7 @@ test('the doors do not turn round while the source is taken out', () => {
 test('a heading in a guide to a place does not promise an hour', () => {
   for (const h of ['The 9pm advantage', 'Beating the 4pm weekday close', 'Why the 3pm close shapes your day', 'The 7am window', 'Saturday closes early', 'Timing and the Friday problem', 'The Monday rule and the Tuesday half-hour', 'Timing your visit around a closed Monday']) assert.ok(hourHeading(h), h);
   for (const h of ['When the doors are open', 'Drums at midnight', 'Sunday roast at the Crown', 'Browsing the Sunday market', 'Ordering at the counter', 'Tekapo after dark', 'The 842 steps']) assert.equal(hourHeading(h), null, h);
-  const g = { quickAnswer: 'x', body: "## The 9pm advantage\n\nThe rooms are quiet late in the day.\n\n## Saturday 8pm: the final\n\nBring a flag.", faq: [] };
-  assert.deepEqual(selfTalkItems(g).map((x) => [x.sentence, x.heading]), [['The 9pm advantage', true], ['Saturday 8pm: the final', true]]);
-  assert.deepEqual(selfTalkItems(g, { event: true }), [], 'an event page lives by its hours');
-  assert.deepEqual(selfTalkItems({ ...g, body: 'The kitchen shuts at 9pm.' }), [], 'only a heading is asked about, not a sentence');
-});
-
-test('a heading is given a new one, never cut, and not one with another hour in it', () => {
-  const g = { quickAnswer: 'x', body: '## Beating the 4pm weekday close\n\nThere are services every day.', faq: [] };
-  const items = selfTalkItems(g);
-  assert.match(selfTalkPrompt(items), /PARAGRAPH: ## Beating the 4pm weekday close\n1\. SENTENCE: Beating the 4pm weekday close/);
-  assert.match(selfTalkPrompt(items), /"Beating the 4pm weekday close" becomes "When the doors are open"/);
-  const put = (text) => applySelfTalk(g, items, [{ n: 1, text }]);
-  assert.equal(put('When the doors are open').out.body, '## When the doors are open\n\nThere are services every day.');
-  for (const text of ['', 'Before the 4pm close']) assert.deepEqual([put(text).out.body, put(text).kept.length], [g.body, 1], text || 'cut');
-  assert.equal(put('Beating the 4pm weekday close').kept.length, 0, 'given back unchanged: the hour is the sight itself');
+  assert.deepEqual(hourHeadings("## The 9pm advantage\n\nThe kitchen shuts at 9pm.\n\n### Saturday closes early\n\n## What to see\n"), ['The 9pm advantage', 'Saturday closes early']);
+  assert.deepEqual(hourHeadings(undefined), []);
+  assert.deepEqual(selfTalkItems({ quickAnswer: 'x', body: '## The 9pm advantage\n\nThe rooms are quiet.', faq: [] }), [], 'the heading is not renamed here: its section would stay');
 });

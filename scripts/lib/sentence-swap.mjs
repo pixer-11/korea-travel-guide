@@ -19,7 +19,7 @@ const MARK = /^(\s*(?:[-*+]\s+|\d+[.)]\s+|>\s+|#{1,6}\s+)?)/;
 /**
  * Every sentence of a guide the caller wants, with the paragraph it sits in.
  * @param {{description?: string, quickAnswer?: string, body?: string, faq?: {q: string, a: string}[]}} guide
- * @param {(sentence: string, heading: boolean) => boolean} wanted
+ * @param {(sentence: string) => boolean} wanted
  * @param {string[]} [fields] the plain fields to read, besides the FAQ
  * @returns {{field: string, i: number, sentence: string, paragraph: string, heading: boolean}[]}
  */
@@ -28,14 +28,14 @@ export function sentencesOf(guide, wanted, fields = ['quickAnswer', 'body']) {
   const seen = new Set();
   const read = (field, i, text) => {
     for (const line of String(text ?? '').split(/\r?\n/)) {
-      const mark = MARK.exec(line)[1], heading = /^\s*#/.test(mark);
+      const mark = MARK.exec(line)[1];
       for (const raw of splitSentences(line.slice(mark.length))) {
         const sentence = raw.trim();
-        if (!sentence || !wanted(sentence, heading)) continue;
+        if (!sentence || !wanted(sentence)) continue;
         const key = `${field} ${i} ${sentence}`;
         if (seen.has(key)) continue;
         seen.add(key);
-        items.push({ field, i, sentence, paragraph: line.trim(), heading });
+        items.push({ field, i, sentence, paragraph: line.trim(), heading: /^\s*#/.test(mark) });
       }
     }
   };

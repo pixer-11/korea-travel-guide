@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { timelessRetryMessages, tellRetryMessages } from './writer.mjs';
+import { timelessRetryMessages, tellRetryMessages, hourSectionRetryMessages } from './writer.mjs';
 
 // A retry must continue the conversation the model actually had. On Opus 5.5 a
 // draft's thinking blocks are bound to that exact history; replaying a rebuilt
@@ -18,6 +18,7 @@ const draft = { content: [{ type: 'thinking', thinking: '', signature: 'sig' }, 
 for (const [name, build, arg] of [
   ['timeless', timelessRetryMessages, 'once released'],
   ['tell', tellRetryMessages, 'in the heart of'],
+  ['hour section', hourSectionRetryMessages, 'The 9pm advantage'],
 ]) {
   test(`${name} retry replays the prior turns exactly, then the draft, then the request`, () => {
     const msgs = build(history, draft, 'toolu_x', arg);
@@ -44,6 +45,18 @@ test('writeArticle hands the retries the history it sent, not a rebuilt prompt',
   assert.doesNotMatch(src, /RetryMessages\(\s*userPrompt\b/);
   assert.match(src, /timelessRetryMessages\(\s*history\b/);
   assert.match(src, /tellRetryMessages\(\s*history\b/);
+  assert.match(src, /hourSectionRetryMessages\(\s*history\b/);
   // And the first call sends that same history array.
   assert.match(src, /messages:\s*history\b/);
+});
+
+test('a place guide loses the section built on one hour, before the phrase gate reads the draft', () => {
+  const src = readFileSync(new URL('./writer.mjs', import.meta.url), 'utf8');
+  const hour = src.indexOf("const hour = category === 'event' ? null : hourHeadings(out?.body)[0];");
+  assert.ok(hour > 0, 'the gate is gone, or it asks event pages too');
+  assert.ok(hour < src.indexOf('const tell = firstTell('), 'a revision after the phrase gate could bring a banned phrase back');
+  const ask = hourSectionRetryMessages('PROMPT', draft, 'toolu_x', 'The 9pm advantage').at(-1).content[1].text;
+  assert.match(ask, /"The 9pm advantage"/);
+  assert.match(ask, /without that section/);
+  assert.match(ask, /Only when the hour is itself the sight/);
 });

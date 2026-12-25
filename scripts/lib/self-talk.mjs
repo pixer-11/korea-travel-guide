@@ -82,11 +82,11 @@ export function selfTalkMatch(sentence) {
 /** The clock time or closing day a heading promises, or null. */
 export const hourHeading = (heading) => String(heading ?? '').match(HOUR_HEADING)?.[0].trim() ?? null;
 
-/**
- * Every such sentence in a draft, with the paragraph it sits in (lib/sentence-swap),
- * and in a guide to a place every heading that carries an hour.
- */
-export const selfTalkItems = (out, { event = false } = {}) => sentencesOf(out, (s, heading) => Boolean(selfTalkMatch(s) || (heading && !event && hourHeading(s))));
+/** Every such heading of a body. Asked about apart from the sentences: renaming one would leave its false section standing. */
+export const hourHeadings = (body) => (String(body ?? '').match(/^#{2,6} .*$/gm) ?? []).map((h) => h.replace(/^#+\s+/, '').trim()).filter(hourHeading);
+
+/** Every such sentence in a draft, with the paragraph it sits in (lib/sentence-swap). */
+export const selfTalkItems = (out) => sentencesOf(out, (s) => Boolean(selfTalkMatch(s)));
 
 /**
  * The one small request: only the sentences, with their paragraphs.
@@ -101,7 +101,6 @@ For every number, give the sentence that should stand in its place:
 - Something nobody knows is simply not mentioned. If the sentence tells readers where to find it (the gate, the venue's Instagram, the official site), keep that ${event ? 'as a fact, never as an instruction: "The organiser publishes the running order on its site."' : 'as a plain tip: "Check its Instagram for the day\'s hours."'}
 - A fact is stated as the fact, not as something read somewhere: "Google currently lists it as open 9am to 5pm" becomes "It opens at 9am and closes at 5pm".
 - The guide is read for years: "this week" is never in it, and what is true of one week only is left out.
-- A heading (a paragraph that starts with #) that carries a clock time or a closing day becomes a heading about the same section without it: "Beating the 4pm weekday close" becomes "When the doors are open". When the hour is the sight itself (a sunrise, a drum roll at midnight), give the heading back unchanged.
 - Do not repeat what another sentence of the paragraph already says. If nothing useful is left, give an empty string and the sentence is cut.
 - If a sentence really is about the place and only looks like the others, give it back unchanged.
 - Keep any markdown (bold, links) that still applies.${style ? `\n- ${style}` : ''}${event ? `\n- ${event}` : ''}
@@ -112,5 +111,5 @@ ${sentenceList(items)}`;
 /** Put the replacements in; one that still talks about the guide is refused. `facts`: names a replacement may use. */
 export const applySelfTalk = (out, items, answers, { refuse = () => null, facts = '' } = {}) => applySentences(out, items, answers, {
   facts,
-  refuse: (text, item) => { const still = selfTalkMatch(text) ?? (item.heading ? hourHeading(text) : null); return still ? `still talks about the guide ("${still}")` : doorsTurned(text, item.sentence) ?? refuse(text, item); },
+  refuse: (text, item) => { const still = selfTalkMatch(text); return still ? `still talks about the guide ("${still}")` : doorsTurned(text, item.sentence) ?? refuse(text, item); },
 });

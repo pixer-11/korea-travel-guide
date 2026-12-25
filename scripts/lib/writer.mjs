@@ -7,7 +7,7 @@
 import Anthropic from '@anthropic-ai/sdk';
 import './claude-meter.mjs'; // counts this file's Claude spend into the cost ledger
 import { firstTell } from './ai-tells.mjs';
-import { selfTalkItems, selfTalkPrompt, applySelfTalk } from './self-talk.mjs';
+import { selfTalkItems, selfTalkPrompt, applySelfTalk, hourHeadings } from './self-talk.mjs';
 import { readAnswers, SENTENCES_TOOL } from './sentence-swap.mjs';
 import { HOUSE_STYLE } from './prose-style.mjs'; // the house rules every reader-facing generator shares (AGENTS.md)
 import { reflow } from '../../src/lib/paragraphs.mjs';
@@ -88,7 +88,7 @@ OPENING HOURS: when facts.openingHours is present, it is one week of the venue's
 - Shorter or longer hours on one day are worth one plain clause ("Mondays it closes at 2pm rather than 6:30") and no more. One odd day in one week's list is as often a holiday, a special event or a mistake as a habit: never build a heading, a section or a plan for the visit on it, nor on the first hour of the crowd data. (2026-12-25, read against the official sites: "Beating the 4pm weekday close" for a cathedral that is open all day, "The 9pm advantage" for a museum that shuts at 8, an evening section for a village museum whose one late night was its Halloween event.)
 - If facts.openingHours is absent, do not state hours at all, and do not remark that they are missing: one plain line saying where the day's hours are posted (its Instagram, the gate, the official site) is enough.
 - A town, street, square, market quarter, beach, lake, hill, lookout or public park whose list looks like an office's (shut at weekends, 9 to 5 on weekdays) is not closed when that office is: those are the hours of a visitor centre or a management office. Never call such a place closed, and do not give those hours as its own.
-- One week's list is not a year-round fact. Never present it as permanent ("open daily 9am–4:30pm", "year-round", "every day"). Parks, gardens, castles, palaces, temples, shrines, ruins, zoos, viewpoints and observation decks change their hours with the season: for these give NO closing time at all, and say once that the hours move with the season and the official site has this month's. For a museum, shop, café or restaurant the usual opening time and the closed day are fine, said plainly ("opens at 9am", "usually closed on Mondays"). Never use this week's closing time to rule something out ("no sunset or night views", "you cannot see it lit up") — you do not know the evening hours of other months. (2026-10-11: six pilot guides in Matsuyama and Takamatsu printed one season's Google hours as fixed facts — Matsuyama Castle's December 4:30pm close as "daily", Ehime Museum of Art as "closed every Monday" when it opens on the first Monday, a park recognised for its night view as having none. 2026-12-24: of 64 parks, castles and gardens whose page looked doubtful, 38 gave other hours than the official site did that day, most of them last season's.)
+- One week's list is not a year-round fact, and the way to respect that is to leave things out, not to hedge. Parks, gardens, castles, palaces, temples, shrines, ruins, zoos, viewpoints, observation decks, boats and mountain lifts change their hours with the season, and some shut for months: for these give NO closing time at all, never "daily", "every day" or "year-round", and say once that the hours move with the season and the official site has this month's. For a museum, shop, café or restaurant the usual opening time and the closed day are fine, said once and plainly ("opens at 9am", "usually closed on Mondays"). Never use one week's closing time to rule something out ("no sunset or night views", "you cannot see it lit up") — you do not know the evening hours of other months. (2026-10-11: six pilot guides in Matsuyama and Takamatsu printed one season's Google hours as fixed facts — Matsuyama Castle's December 4:30pm close as "daily", Ehime Museum of Art as "closed every Monday" when it opens on the first Monday, a park recognised for its night view as having none. 2026-12-24: of 64 parks, castles and gardens whose page looked doubtful, 38 gave other hours than the official site did that day, most of them last season's.)
 - 17 published guides broke this rule and sent readers to locked doors, which is the single worst mistake this site can make.
 
 CROWD DATA: use it whenever facts.crowdData is present. It is a forecast of a typical week built from past visits, and our most quotable fact. State it as what usually happens, never as measured, live or real-time, and never name it in the article (no "crowd data", "foot traffic data", "the forecast", "BestTime"):
@@ -238,6 +238,26 @@ export function tellRetryMessages(prior, firstMsg, toolUseId, tell) {
       content: [
         { type: 'tool_result', tool_use_id: toolUseId, content: 'Draft received. Revision requested below.' },
         { type: 'text', text: 'Your draft contains "' + tell + '". That phrase is on the banned list because readers have learned to read it as machine-written. Rewrite the sentences that use it so they say the same thing in plain words (if the phrase talks about what you were or were not given, drop that remark: leave the unknown detail out, or say where readers find it), change nothing else, and resubmit the whole guide through submit_guide.' },
+      ],
+    },
+  ];
+}
+
+/**
+ * Same conversation shape, for a section built on one hour or one closing day of
+ * a place. The writer sees one week; "Beating the 4pm weekday close" stood over
+ * four false paragraphs about a cathedral that is open all day (2026-12-25). A new
+ * heading alone would leave them there with nothing to find them by.
+ */
+export function hourSectionRetryMessages(prior, firstMsg, toolUseId, heading) {
+  return [
+    ...priorTurns(prior),
+    { role: 'assistant', content: firstMsg.content },
+    {
+      role: 'user',
+      content: [
+        { type: 'tool_result', tool_use_id: toolUseId, content: 'Draft received. Revision requested below.' },
+        { type: 'text', text: 'Your draft gives a section of its own to one hour or one closing day: "' + heading + '". You were shown one week of hours, and an odd day in it is as often a holiday, a special event or a mistake as a habit. Resubmit the whole guide without that section: keep at most one plain clause of it where the hours come up anyway, and give the room to something a visitor sees, eats or does there, from what you were given or from settled public knowledge. Only when the hour is itself the sight (a sunrise, a drum roll at midnight, a market that starts at 3am) the section stays, under a heading that names the sight and not the clock. No heading may carry a clock time or a closing day. Change nothing else.' },
       ],
     },
   ];
@@ -519,6 +539,18 @@ export async function writeArticle({ apiKey, title, region, country, category, f
       if (left) console.log('  (event draft still reports this edition in the past after retry - shipping; the daily validation lists it)');
     }
   }
+  // Born-clean gate for a section built on one hour of one week's list, in a
+  // guide to a place (2026-12-25, hourSectionRetryMessages). Before the gate for
+  // machine-sounding phrases, which reads the draft this one brings back. A
+  // second miss ships with a log line and stays countable (audit-ai-tells).
+  const hour = category === 'event' ? null : hourHeadings(out?.body)[0];
+  if (hour) {
+    console.log('  (draft builds a section on one hour: "' + hour + '" - asking for the guide without it)');
+    if (await revise(hourSectionRetryMessages(history, msg, toolUse.id, hour))) {
+      const left = hourHeadings(out?.body)[0];
+      if (left) console.log('  (draft still has "' + left + '" after retry - shipping; check that section against the official hours)');
+    }
+  }
   // Born-clean gate for machine-sounding phrases, the same shape as the event
   // one above: one retry naming the exact phrase, then ship with a log line.
   // Measured 2026-09-19: 9 of the 198 guides carrying a tell were published
@@ -536,7 +568,7 @@ export async function writeArticle({ apiKey, title, region, country, category, f
   // given, or about where a fact was read (lib/self-talk, 2026-12-24). LAST of
   // the model gates: the ones above return a new draft, this one only swaps
   // sentences in the draft that ships.
-  const talk = selfTalkItems(out, { event: category === 'event' });
+  const talk = selfTalkItems(out);
   if (talk.length) {
     out = await tidySelfTalk(client, out, talk, {
       event: category === 'event',

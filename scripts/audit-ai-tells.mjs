@@ -40,7 +40,7 @@ const LIST = process.argv.includes('--list');
 // the one the tests and the weekly audit know by name.
 export { TELLS, countTells } from './lib/ai-tells.mjs';
 import { TELLS, countTells } from './lib/ai-tells.mjs';
-import { selfTalkItems } from './lib/self-talk.mjs';
+import { selfTalkItems, hourHeadings } from './lib/self-talk.mjs';
 import { readFrontmatter } from './lib/frontmatter-edit.mjs';
 
 const totals = {};
@@ -53,6 +53,7 @@ let words = 0;
 // (lib/self-talk.mjs, 2026-12-24).
 let selfTalk = 0;
 let selfTalkPosts = 0;
+let hourHeads = 0; // "The 9pm advantage" over a guide to a place (lib/self-talk hourHeading)
 
 for (const f of readdirSync(DIR).filter((f) => f.endsWith('.md'))) {
   const raw = readFileSync(join(DIR, f), 'utf8');
@@ -63,7 +64,8 @@ for (const f of readdirSync(DIR).filter((f) => f.endsWith('.md'))) {
   posts++;
   words += body.split(/\s+/).filter(Boolean).length;
   const fm = readFrontmatter(raw) ?? {};
-  const talk = selfTalkItems({ quickAnswer: fm.quickAnswer, body, faq: fm.faq }, { event: fm.category === 'event' }).length;
+  const talk = selfTalkItems({ quickAnswer: fm.quickAnswer, body, faq: fm.faq }).length;
+  if (fm.category !== 'event') hourHeads += hourHeadings(body).length;
   selfTalk += talk;
   if (talk) selfTalkPosts++;
   const found = countTells(body);
@@ -98,4 +100,4 @@ if (!LIST && perPost.length > 10) console.log(`… and ${perPost.length - 10} mo
 // Always exits 0. This is a measurement, not a gate: the generator prompt is
 // where the phrases are prevented, and holding a live guide over one adjective
 // would cost more than the adjective.
-console.log(`\nAI_TELLS total=${total} per1k=${per1k} posts=${perPost.length}/${posts} self_talk=${selfTalk} in ${selfTalkPosts}`);
+console.log(`\nAI_TELLS total=${total} per1k=${per1k} posts=${perPost.length}/${posts} self_talk=${selfTalk} in ${selfTalkPosts} hour_headings=${hourHeads}`);
