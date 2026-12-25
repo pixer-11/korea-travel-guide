@@ -1,52 +1,48 @@
 ---
 lang: es
 slug: mong-kok-mong-kok-night-market
-srcHash: 'f97a41f89883'
-title: 'Mercado Nocturno de Mong Kok: Guía de Viaje (4,1★)'
-description: 'El Mercado Nocturno de Mong Kok, en la calle Portland de Kowloon, abre a diario de 11:00 a 22:00, así que, pese a su nombre, es tanto un mercado vespertino como nocturno. 4,1★ (269 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: El Mercado Nocturno de Mong Kok, en la calle Portland de Kowloon, abre a diario de 11:00 a 22:00, así que, pese a su nombre, es tanto un mercado vespertino como nocturno. Se trata de una sencilla hilera de puestos que venden ropa, accesorios, electrónica y recuerdos, una versión más tranquila de las aglomeraciones cercanas de Temple Street y el Mercado de las Damas (Ladies' Market). Conviene ir un día entre semana por la tarde si se quiere tener espacio para mirar los puestos con calma.
+srcHash: '5509ce0cea63'
+title: 'Ladies'' Market (mercado nocturno de Mong Kok): guía de viaje (4,1★)'
+description: 'El mercado nocturno de Mong Kok es el Ladies'' Market de Tung Choi Street: cuatro manzanas de puestos, desde el mediodía hasta las 23:00. 4,1★ (269 reseñas): opiniones de los visitantes, horarios y consejos.'
+quickAnswer: 'El mercado nocturno de Mong Kok es el Ladies'' Market: cuatro manzanas de puestos al aire libre en Tung Choi Street, entre Argyle Street y Dundas Street, a tres minutos a pie de la salida D3 de la estación de Mong Kok. La licencia permite vender de 12:00 a 23:00, pero muchos puestos no están montados hasta media tarde. Vaya después de las 16:00, cuando la calle se cierra además al tráfico. Encontrará ropa, bolsos, camisetas de fútbol y recuerdos, y lo normal es regatear.'
 faq: []
 ---
 
-La calle Portland atraviesa Mong Kok unas cuantas manzanas al este del Mercado de las Damas (Ladies' Market), en Tung Choi Street, y es en este tramo donde se instalan los puestos. Es fácil pasar de largo sin notar que se trata de un mercado independiente, ya que la vida callejera de Mong Kok lo mezcla todo: fachadas de tiendas que se derraman sobre la acera, vendedores ambulantes, letreros de neón apilados hasta tres pisos de altura. Precisamente por eso vale la pena una parada, aunque no sea una atracción de primer orden.
+Desde la esquina de Soy Street, ya de noche, el mercado parece un túnel: toldos de rayas por encima, camisetas colgadas hasta lo más alto a ambos lados y, en medio, gente que avanza despacio. Es Tung Choi Street, más conocida como Ladies' Market (女人街, «calle de las mujeres»). El nombre viene de 1975, cuando el Gobierno reservó un tramo de la calle para vendedores con licencia y la mayoría ofrecía ropa y complementos de mujer. Hoy casi todo está pensado para los visitantes.
 
-## Qué encontrará realmente en la calle Portland
+## Cómo dar con la calle correcta
 
-Los puestos de aquí se orientan hacia el lado más práctico de las compras callejeras de Hong Kong. Puede esperar:
+Los puestos ocupan cuatro manzanas de Tung Choi Street, desde Argyle Street, al norte, hasta Dundas Street, al sur. Desde la salida D3 de la estación de Mong Kok (líneas Tsuen Wan y Kwun Tong) se tarda unos tres minutos.
 
-- Ropa y accesorios, a menudo más baratos que en los centros comerciales de las calles cercanas
-- Fundas de móvil, cargadores y pequeños aparatos electrónicos
-- Juguetes, artículos curiosos y recuerdos económicos
-- Algún que otro puesto de relojes o bisutería
-
-Es más pequeño y menos espectacular que el mercado nocturno de Temple Street, en Yau Ma Tei, y aquí no encontrará adivinos ni puestos de marisco al aire libre. Piense en él como un mercado de trabajo para los residentes de Kowloon, al que los turistas son bienvenidos a curiosear, y no como un bazar nocturno pensado para el espectáculo.
+Algunos mapas sitúan el «Mong Kok Night Market» en Portland Street. Esa calle queda al oeste de Nathan Road y los puestos están al otro lado. Desde Nathan Road, camine hacia el este y pase Sai Yeung Choi Street South: la siguiente calle es Tung Choi Street.
 
 ## Cuándo ir
 
-El mercado funciona de 11:00 a 22:00 todos los días, así que no hace falta esperar a que caiga el sol. La media tarde de un día laborable es el momento más tranquilo, antes de que la salida del trabajo y las horas nocturnas llenen la acera de gente. Las noches de fin de semana atraen a la mayor multitud, cuando el estrecho callejón de la calle Portland se llena tanto de compradores como del tráfico de paso de quienes se desplazan entre las salidas del metro (MTR) de Mong Kok y las tiendas de los alrededores.
+La licencia permite vender de 12:00 a 23:00, pero los puestos se montan desde cero cada día y se desmontan por la noche. Los vendedores hacen cola ante el montacargas que baja sus carros del almacén y algunos no abren hasta las 15:00. Si llega a mediodía, verá sobre todo cómo se montan.
 
-Si busca el ambiente del mercado sin tener que caminar entre hombros, llegue cerca de la hora de apertura. Los puestos ya están montados a media mañana y la luz todavía es buena si quiere fotografiar los letreros sin recurrir al flash.
+- **De lunes a sábado, desde las 16:00**, los coches no pueden entrar hasta la medianoche. Los domingos y festivos, la calle se cierra al tráfico a las 12:00.
+- **Al anochecer** se encienden las luces y hay más gente que nunca. Lleve el bolso cerrado y por delante.
 
-## Cómo distinguirlo de los demás mercados de Mong Kok
+No espere ver todos los puestos en marcha. A principios de 2025, 62 de las 521 plazas con licencia estaban vacantes, y un medio local que recorrió la calle una tarde entre semana encontró cerrado cerca de un tercio de los puestos. La última manzana, entre Soy Street y Dundas Street, era la más vacía, así que empiece por el lado de Argyle Street.
 
-Mong Kok concentra varios mercados en pocas manzanas, lo que suele confundir a los visitantes. Este se encuentra en la calle Portland. El Mercado de las Damas (Ladies' Market) queda un par de calles más allá, en Tung Choi Street, y se centra más en ropa y bolsos. El Mercado de los Peces de Colores (Goldfish Market) y el Mercado de las Flores (Flower Market) están más al norte.
+## Qué se vende
 
-La parada más cercana es la estación de Mong Kok del metro (MTR), en las líneas Tsuen Wan y Kwun Tong; desde allí es un corto paseo hacia el este, cruzando la cuadrícula de calles, hasta llegar a la calle Portland. La estación de Argyle Street, en la línea Kwun Tong, es otra opción si se viene desde esa dirección.
+- Ropa de mujer y de hombre, sobre todo camisetas estampadas
+- Bolsos, mochilas y maletas
+- Camisetas de fútbol, bisutería y relojes
+- Llaveros, imanes y otros recuerdos de Hong Kong
 
-## Regatear y pagar en los puestos
+Los mismos artículos se repiten una y otra vez, así que mire varios puestos antes de comprar. Los logotipos famosos a precio de mercadillo son copias, y la aduana de su país puede retirárselos.
 
-En los puestos callejeros de Mong Kok, los precios rara vez son fijos como en una tienda. Es normal, y se espera, hacer una contraoferta moderada, sobre todo en ropa y accesorios, aunque en electrónica y juguetes el margen para negociar suele ser menor.
+Merece la pena mirar también las tiendas que quedan detrás de los puestos. Varias venden comida callejera: bolas de pescado al curri, calamares fritos o gofres de huevo.
 
-- El efectivo sigue siendo la norma en la mayoría de los puestos individuales; algunos ya aceptan pago móvil, pero no conviene darlo por hecho
-- Revise los artículos en busca de daños antes de pagar, ya que las devoluciones prácticamente no existen en un puesto callejero
-- Rechazar con educación y alejarse un paso suele bastar para conseguir una mejor oferta si el vendedor quiere cerrar la venta
+## Cómo regatear
 
-Nadie espera que regatee de forma agresiva, y un vendedor que no esté interesado en negociar simplemente repetirá el precio en lugar de entrar en un tira y afloja.
+El primer precio es solo el punto de partida. Proponga uno más bajo con una sonrisa y esté dispuesto a seguir andando: que le llamen de vuelta forma parte del juego. Comprar dos o tres cosas en el mismo puesto da más margen que comprar una. Lleve efectivo en billetes pequeños y revise costuras y cremalleras antes de pagar, porque en un puesto callejero es muy difícil que acepten una devolución.
 
-## Cómo integrarlo en una tarde-noche más larga por Mong Kok
+## Con qué combinarlo
 
-El mercado de la calle Portland funciona mejor como punto intermedio que como destino en sí mismo. Combínelo con el Mercado de las Damas (Ladies' Market), unas calles al oeste, o camine hacia el norte, hacia el Mercado de las Flores y el Mercado de los Peces de Colores, para una experiencia de compras muy distinta.
-
-En cuanto a comida, las callejuelas de Mong Kok están repletas de cafeterías cha chaan teng y puestos al estilo dai pai dong; no hace falta planear nada, basta con seguir la cola que parezca más frecuentada por locales. Como el mercado mantiene tanto horario diurno como nocturno, puede incorporarlo a una tarde de compras por el barrio en lugar de reservarlo estrictamente para después del anochecer.
-
-No es un mercado que se promocione a sí mismo, y con un número modesto de reseñas en internet en comparación con los mercados de mayor renombre de Mong Kok, sigue siendo relativamente fácil de recorrer incluso cuando el resto del barrio está a pleno bullicio.
+- **Mercado de los Peces de Colores (Goldfish Market):** en la misma calle, más al norte. Las tiendas cuelgan los peces en la puerta, dentro de bolsas de plástico transparente. En metro, use la salida B3 de Mong Kok.
+- **Fa Yuen Street:** una manzana al este, llena de tiendas de zapatillas; por eso la llaman Sneaker Street.
+- **Mercado de las Flores (Flower Market):** todavía más al norte, a cinco minutos de la salida B1 de Prince Edward. Vaya con luz de día.
+- **Temple Street:** el otro mercado nocturno, en Yau Ma Tei, a unos 15 minutos a pie hacia el sur. Allí están los adivinos y las mesas de marisco al aire libre.

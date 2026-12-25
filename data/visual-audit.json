@@ -28651,6 +28651,12 @@
   "reason": "patrol re-check: Plausible park/greenery view amid Hong Kong residential towers, Mong Kok area",
   "at": "2026-08-12T20:47:32.866Z"
  },
+ "mong-kok-mong-kok-night-market\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Tung_Choi_Street_market_of_summer_night.JPG/3840px-Tung_Choi_Street_market_of_summer_night.JPG": {
+  "slug": "mong-kok-mong-kok-night-market",
+  "verdict": "MATCH",
+  "reason": "hand-picked: the Ladies' Market stalls on Tung Choi Street at night, with the street's own car-free sign — Night market street scene with stalls, crowds, Hong Kong signage",
+  "at": "2026-12-25T05:45:53.016Z"
+ },
  "mong-kok-mong-kok-night-market\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/HK_MK_%E6%97%BA%E8%A7%92_Mong_Kok_%E7%85%99%E5%BB%A0%E8%A1%97_Yin_Chong_Street_market_night_November_2021_SS2.jpg/3840px-HK_MK_%E6%97%BA%E8%A7%92_Mong_Kok_%E7%85%99%E5%BB%A0%E8%A1%97_Yin_Chong_Street_market_night_November_2021_SS2.jpg": {
   "slug": "mong-kok-mong-kok-night-market",
   "verdict": "MATCH",

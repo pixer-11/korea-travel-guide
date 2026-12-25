@@ -140,6 +140,9 @@ const posts = defineCollection({
         // openingHours typed in from this official page because Google's are wrong
         // (scripts/lib/hours-owner.mjs); the weekly refresh leaves them alone.
         hoursSource: z.string().url().optional(),
+        // address typed in from this page because Google's names the wrong street
+        // (same module); the daily refresh leaves it alone.
+        addressSource: z.string().url().optional(),
         // Real foot-traffic (BestTime.app) — honest quiet/busy hours, 24h clock.
         // Never model-invented; absent when BestTime has no forecast for a venue.
         busyness: z

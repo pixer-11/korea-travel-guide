@@ -36,7 +36,7 @@
 //  Runs unattended. Without keys it reports what it would do and exits.
 // ─────────────────────────────────────────────────────────────
 import { isAlwaysVisitable } from './lib/always-visitable.mjs';
-import { hoursAreOurs } from './lib/hours-owner.mjs';
+import { hoursAreOurs, addressIsOurs } from './lib/hours-owner.mjs';
 import { noteArrived, noteMoved, readableWeek, recheckHours } from './lib/hours-recheck.mjs';
 import { lastLooked, refreshQueue } from './lib/refresh-order.mjs';
 import './lib/env.mjs';
@@ -155,6 +155,7 @@ async function main() {
 
     let changed = false;
     for (const key of ['rating', 'userRatingsTotal', 'priceLevel', 'address', 'businessStatus']) {
+      if (key === 'address' && addressIsOurs(place)) continue;
       if (fresh[key] !== undefined && fresh[key] !== place[key]) { place[key] = fresh[key]; changed = true; }
     }
     // Opening hours drive the fact box, the closed-day chips on itinerary pages,

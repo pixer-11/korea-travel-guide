@@ -6,3 +6,8 @@
 //                  ticket page says 7am with last entry at 4pm)
 // While either is present, nothing automatic may write openingHours.
 export const hoursAreOurs = (place) => Boolean(place?.hoursOmitted || place?.hoursSource);
+
+// The same for the address line: `addressSource` is the page it was read from,
+// because Google's own line names another street than its pin (Mong Kok Night
+// Market, 2026-12-25: pinned on Tung Choi Street, addressed to Portland St).
+export const addressIsOurs = (place) => Boolean(place?.addressSource);

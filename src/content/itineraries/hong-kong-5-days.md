@@ -53,7 +53,7 @@ itinerary:
         walkToNext: null
     rainSwapSlug: hong-kong-hong-kong-museum-of-history
   - label: Wong Tai Sin Temple, gardens and Mong Kok Night Market
-    intro: Visit Sik Sik Yuen Wong Tai Sin Temple early, then walk to Nan Lian Garden for a morning stroll past the pavilions and lotus pond. In the afternoon, try the hedge maze at Jordan Valley Park. Spend the evening browsing the stalls on Portland Street in Mong Kok.
+    intro: Visit Sik Sik Yuen Wong Tai Sin Temple early, then walk to Nan Lian Garden for a morning stroll past the pavilions and lotus pond. In the afternoon, try the hedge maze at Jordan Valley Park. Spend the evening at the Ladies' Market, the night market on Tung Choi Street in Mong Kok.
     stops:
       - slug: mong-kok-sik-sik-yuen-wong-tai-sin-temple
         slot: morning
@@ -81,7 +81,7 @@ itinerary:
           transit: true
       - slug: mong-kok-mong-kok-night-market
         slot: evening
-        why: Browse the clothes, accessories and souvenirs on Portland Street this evening. There's usually more room to look through the stalls here than at the nearby Ladies' Market or Temple Street.
+        why: Mong Kok's night market is the Ladies' Market, four blocks of clothes, bags and souvenirs on Tung Choi Street. Start at the Argyle Street end, look at a few stalls before you buy, and expect to bargain.
         dwellMin: 90
         walkToNext: null
     rainSwapSlug: mong-kok-one-dim-sum

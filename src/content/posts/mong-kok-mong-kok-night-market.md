@@ -1,90 +1,88 @@
 ---
-title: "Mong Kok Night Market: Travel Guide (4.1★)"
-description: Mong Kok Night Market on Portland Street in Kowloon runs daily from 11am to 10pm, so despite the name it's as much an afternoon market as a night one. 4.1★ (269 reviews). What visitors say, hours, and tips.
+title: 'Ladies'' Market (Mong Kok Night Market): Travel Guide (4.1★)'
+description: Mong Kok's night market is the Ladies' Market on Tung Choi Street, four blocks of stalls trading from about noon to 11pm. 4.1★ (269 reviews). What visitors say, hours, and tips.
 country: "Hong Kong"
 region: "Mong Kok"
 category: "hidden-gem"
 pubDate: "2026-09-23T07:46:35.966Z"
 heroImage:
-  url: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/HK_MK_%E6%97%BA%E8%A7%92_Mong_Kok_%E7%85%99%E5%BB%A0%E8%A1%97_Yin_Chong_Street_market_night_November_2021_SS2.jpg/3840px-HK_MK_%E6%97%BA%E8%A7%92_Mong_Kok_%E7%85%99%E5%BB%A0%E8%A1%97_Yin_Chong_Street_market_night_November_2021_SS2.jpg"
-  credit: "Photo: Monk Msingowu 202LU / Wikimedia Commons (CC BY-SA 4.0)"
-  license: "wikimedia"
-  source: "https://commons.wikimedia.org/wiki/File:HK_MK_%E6%97%BA%E8%A7%92_Mong_Kok_%E7%85%99%E5%BB%A0%E8%A1%97_Yin_Chong_Street_market_night_November_2021_SS2.jpg"
-  via: "act"
+  url: https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Tung_Choi_Street_market_of_summer_night.JPG/3840px-Tung_Choi_Street_market_of_summer_night.JPG
+  credit: 'Photo: Sakaori (talk) / Wikimedia Commons (CC BY 3.0)'
+  license: wikimedia
+  source: https://commons.wikimedia.org/wiki/File:Tung_Choi_Street_market_of_summer_night.JPG
   focus:
-    x: 55
-    y: 60
+    x: 50
+    'y': 55
 gallery:
-  - url: "https://upload.wikimedia.org/wikipedia/commons/a/a1/HK_Mong_Kok_night_Yin_Chong_Street_market_Oct-2012.JPG"
-    credit: "Photo: Ekratoem / Wikimedia Commons (CC BY-SA 3.0)"
-    license: "wikimedia"
-    source: "https://commons.wikimedia.org/wiki/File:HK_Mong_Kok_night_Yin_Chong_Street_market_Oct-2012.JPG"
+  - url: https://upload.wikimedia.org/wikipedia/commons/6/60/HK_Mong_Kok_night_Soy_Street_Tung_Choi_Street_Oct-2012.JPG
+    credit: 'Photo: Ekratoem / Wikimedia Commons (CC BY-SA 3.0)'
+    license: wikimedia
+    source: https://commons.wikimedia.org/wiki/File:HK_Mong_Kok_night_Soy_Street_Tung_Choi_Street_Oct-2012.JPG
 place:
-  id: "ChIJE02qIwMBBDQRbpz_-4Qw3q8"
-  name: "Mong Kok Night Market"
-  address: "Portland St, Mong Kok, Kowloon, Hong Kong"
+  id: ChIJE02qIwMBBDQRbpz_-4Qw3q8
+  name: Mong Kok Night Market
+  address: Tung Choi St, Mong Kok, Kowloon, Hong Kong
+  addressSource: https://www.discoverhongkong.com/eng/place-to-go/travel.guide-ladies-market.html
   rating: 4.1
   userRatingsTotal: 269
-  googleMapsUrl: "https://maps.google.com/?cid=12672619749188803694&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=12672619749188803694&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 22.3180557
   lng: 114.1708472
   openingHours:
-    - "Monday: 11:00 AM – 10:00 PM"
-    - "Tuesday: 11:00 AM – 10:00 PM"
-    - "Wednesday: 11:00 AM – 10:00 PM"
-    - "Thursday: 11:00 AM – 10:00 PM"
-    - "Friday: 11:00 AM – 10:00 PM"
-    - "Saturday: 11:00 AM – 10:00 PM"
-    - "Sunday: 11:00 AM – 10:00 PM"
+    - 'Monday: 12:00 – 11:00 PM'
+    - 'Tuesday: 12:00 – 11:00 PM'
+    - 'Wednesday: 12:00 – 11:00 PM'
+    - 'Thursday: 12:00 – 11:00 PM'
+    - 'Friday: 12:00 – 11:00 PM'
+    - 'Saturday: 12:00 – 11:00 PM'
+    - 'Sunday: 12:00 – 11:00 PM'
+  hoursSource: https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/1093422/
 tags:
   - "mong kok"
   - "local market"
-quickAnswer: "Mong Kok Night Market on Portland Street in Kowloon runs daily from 11am to 10pm, so despite the name it's as much an afternoon market as a night one. It's a straightforward strip of stalls selling clothes, accessories, electronics and souvenirs, a calmer cousin of the nearby Temple Street and Ladies' Market crowds. Go on a weekday afternoon if you want room to actually look at the stalls."
+quickAnswer: 'The night market in Mong Kok is the Ladies'' Market: four blocks of open-air stalls on Tung Choi Street, between Argyle Street and Dundas Street, three minutes on foot from Exit D3 of Mong Kok Station. Stalls are licensed to trade from noon to 11pm, but many aren''t up until mid-afternoon. Come after 4pm, when the street also closes to cars. Expect clothes, bags, football shirts and souvenirs, and expect to bargain.'
 faq: []
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-25'
 ---
 
-Portland Street cuts through Mong Kok a few blocks east of the Ladies' Market on Tung Choi Street, and this stretch of it is where the stalls set up. It's easy to walk past without noticing it's a distinct market at all, since Mong Kok's street life blurs together: shopfronts spilling onto the pavement, hawkers, neon signage stacked three storeys up. That's part of what makes it worth a stop rather than a headline attraction.
+Stand at the corner of Soy Street after dark and the market looks like a tunnel: striped canvas overhead, T-shirts hung to the top of the frame on both sides, a slow crowd in between. This is Tung Choi Street, better known as the Ladies' Market (女人街). The name goes back to 1975, when the government set aside part of the street for licensed hawkers and most of them sold clothes and accessories for women. Today the stock is aimed mainly at visitors.
 
-## What you'll actually find on Portland Street
+## Finding the right street
 
-The stalls here run to the practical end of Hong Kong street shopping. Expect:
+The stalls fill four blocks of Tung Choi Street, from Argyle Street at the north end to Dundas Street at the south. Take Exit D3 from Mong Kok Station (Tsuen Wan and Kwun Tong lines) and you're about three minutes away.
 
-- Clothing and accessories, often at lower prices than the malls a few streets over
-- Phone cases, chargers and small electronics
-- Toys, novelty items and cheap souvenirs
-- The odd stall selling watches or costume jewelry
-
-It's smaller and less theatrical than the Temple Street night market over in Yau Ma Tei, with no fortune tellers or open-air seafood stalls. Think of it as a working market for Kowloon residents that tourists are welcome to browse, not a staged night bazaar.
+Some maps put "Mong Kok Night Market" on Portland Street. That street is west of Nathan Road, and the stalls are on the other side. Walk east from Nathan Road, past Sai Yeung Choi Street South, and the next street is Tung Choi Street.
 
 ## When to go
 
-The market runs 11am to 10pm every day, so there's no need to wait for sundown. Mid-afternoon on a weekday is the quietest stretch, before the after-work and evening crowds thicken the pavement. Weekend evenings pull the biggest numbers, when Portland Street's narrow lane fills with both shoppers and the through-traffic of people cutting between Mong Kok's MTR exits and the surrounding shops.
+Licences allow trading from noon to 11pm, but every stall is put up from scratch each day and taken down again at night. Owners queue for the lift that brings their carts out of storage, and some don't open until about 3pm. Arrive at noon and you'll mostly be watching people build.
 
-If you want the market atmosphere without shoulder-to-shoulder walking, arrive close to opening. The stalls are already up by late morning and the light is still useful if you want photos of the signage without flash glare.
+- **From 4pm, Monday to Saturday**, cars are kept out until midnight. On Sundays and public holidays the street closes to traffic at noon.
+- **After dark** the lights are on and the crowd is at its thickest. Keep your bag zipped and in front of you.
 
-## Finding it among Mong Kok's other markets
+Don't expect every pitch to be in use. In early 2025, 62 of the 521 licensed pitches had no holder, and a local news site that walked the street one weekday afternoon found about a third of the stalls shut. The emptiest part has been the last block, between Soy Street and Dundas Street, so start from the Argyle Street end.
 
-Mong Kok packs several markets into a few square blocks, which trips visitors up. This one is on Portland Street. The Ladies' Market runs a couple of streets over on Tung Choi Street and focuses more on clothing and bags. The Goldfish Market and Flower Market sit further north.
+## What's on the stalls
 
-Mong Kok Station on the MTR (Tsuen Wan and Kwun Tong lines) is the nearest stop; from there it's a short walk east through the grid of streets to Portland Street. Argyle Street Station on the Kwun Tong line is another option if you're coming from that direction.
+- Clothes for women and men, printed T-shirts above all
+- Handbags, backpacks and suitcases
+- Football shirts, jewellery and watches
+- Keyrings, fridge magnets and other Hong Kong souvenirs
 
-## Bargaining and paying at the stalls
+The same things come round again and again, so look at a few stalls before you buy. Famous logos at market prices are copies, and customs at home may take them off you.
 
-Prices at street stalls in Mong Kok are rarely fixed the way they are in a shop. A light counter-offer is normal and expected, especially for clothing and accessories, though electronics and toys tend to have less room to move.
+The permanent shops behind the stalls are worth a look too. Several sell street food: curry fish balls, fried squid, egg waffles.
 
-- Cash is still the default at most individual stalls; some now take mobile payment, but don't count on it
-- Check items for damage before paying, since returns aren't really a thing at a street stall
-- A polite decline and a step away is often enough to get a better offer if the vendor wants the sale
+## Bargaining
 
-Nobody expects you to bargain aggressively, and a stall holder who isn't interested in negotiating will just repeat the price rather than get drawn into back and forth.
+The first price is an opening offer. Name a lower one with a smile and be ready to walk on, because being called back is part of the routine. Buying two or three things from the same stall gives you more room than buying one. Bring cash in small notes, and check seams and zips before you pay: taking something back to a street stall rarely works.
 
-## Making it part of a longer Mong Kok evening
+## What to combine it with
 
-Portland Street's market is a good midpoint rather than a destination in itself. Pair it with the Ladies' Market a few streets west, or walk north toward the Flower Market and Goldfish Market for a very different kind of browsing.
-
-For food, Mong Kok's side streets are dense with cha chaan teng cafes and dai pai dong-style stalls; there's no need to plan ahead, just follow whichever queue looks local. Because the market itself keeps daytime hours as well as evening ones, you can fold it into an afternoon of shopping in the district rather than treating it as a strictly after-dark stop.
-
-It's not a market that markets itself, and with a modest number of reviews online compared to Mong Kok's bigger-name markets, it stays relatively easy to move through even when the rest of the neighborhood is at full volume.
+- **Goldfish Market:** the same street, further north. Shop after shop hangs its fish outside in clear plastic bags. By MTR, use Exit B3 of Mong Kok Station.
+- **Fa Yuen Street:** one block east and lined with trainer shops, so everyone calls it Sneaker Street.
+- **Flower Market:** north again, five minutes from Exit B1 of Prince Edward Station. Go in daylight.
+- **Temple Street:** the other night market, in Yau Ma Tei, about 15 minutes' walk south. That's the one with fortune tellers and outdoor seafood tables.

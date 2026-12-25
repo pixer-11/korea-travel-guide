@@ -1,6 +1,6 @@
 ---
-title: 'Panyu Lu Organ Rice Noodle Spot: Shanghai Travel Guide'
-description: Panyu Lu Organ Rice Noodle Spot is a hole-in-the-wall noodle counter on Panyu Lu in Shanghai's western Changning district, now one of the city's most talked-about cheap eats.
+title: 'Faat Choi Fan & Champagne: Shanghai Travel Guide'
+description: Faat Choi Fan & Champagne (发财粉) on Panyu Lu in Shanghai pairs Nanning-style rice noodles and offal with champagne by the glass. What to order, how strong it smells, and how to get a seat.
 country: China
 region: Shanghai
 category: hidden-gem
@@ -8,48 +8,46 @@ pubDate: '2026-09-02'
 tags:
   - shanghai
   - new & trending
-quickAnswer: Panyu Lu Organ Rice Noodle Spot is a hole-in-the-wall noodle counter on Panyu Lu in Shanghai's western Changning district, now one of the city's most talked-about cheap eats. It's tiny, cash-and-queue territory, so go outside the lunch and dinner rush and confirm current hours before you head over. Come hungry for pungent, offal-laden rice noodles, not a polished dining room.
+quickAnswer: Faat Choi Fan & Champagne (发财粉, Fa Cai Fen) is a tiny noodle shop at 395 Panyu Lu in Shanghai's Changning district, about 10 minutes' walk from Jiaotong University metro station. It serves laoyoufen, the sour, strong-smelling rice noodles of Nanning, with toppings that run from beef brisket to pig's aorta, and pours champagne by the glass. Go alone or as a pair, because there's only a counter for eight and two small tables, and wear something you can wash.
 faq:
-  - q: Where exactly is Panyu Lu Organ Rice Noodle Spot?
-    a: It's a small storefront on Panyu Lu in Changning district, western Shanghai, away from the main tourist center. Use Amap (Gaode) or Baidu Maps to pinpoint the exact shopfront, as Google Maps data for small Shanghai stalls is often outdated.
+  - q: Where exactly is Faat Choi Fan & Champagne?
+    a: At 395 Panyu Lu (番禺路395号), near the corner of Fahuazhen Lu and next door to Hidden Thai Bistro. Jiaotong University station, on metro Lines 10 and 11, is about 10 minutes away on foot.
   - q: Do I need a reservation?
-    a: No, it's an informal, walk-in, queue-based counter with a few stools. Given its viral popularity, arriving outside peak lunch and dinner hours improves your odds of a seat and of the noodles not selling out.
-  - q: What should I order?
-    a: The house specialty is rice noodles served with organ meats in a strongly seasoned, pungent broth. There isn't a varied menu to choose from; this single dish is the reason people come.
+    a: The room is so small that timing matters more. A reviewer for the city guide SmartShanghai needed three visits to get a seat in the summer of 2026, and wrote that it had calmed down by August. One or two people have the best chance.
+  - q: What should I order if I'm not used to offal?
+    a: The bowls with beef brisket or tiger prawns are the gentle ones, and there's a vegetarian version. Pig's blood, diaphragm, aorta and palate are for people who enjoy unusual textures.
   - q: How do I pay?
-    a: Come prepared with a Chinese mobile payment app like Alipay or WeChat Pay, or cash. Small stalls like this rarely accept foreign credit or debit cards.
-  - q: Is it beginner-friendly for visitors who don't speak Chinese?
-    a: Not especially. There's likely no English menu or English-speaking staff, so save the dish name in Chinese characters on your phone and be ready to point at what regulars are eating.
+    a: SmartShanghai lists both Chinese and international cards. Set up Alipay or WeChat Pay anyway, as you'll need one of them almost everywhere else in Shanghai.
+  - q: Does it really smell that strong?
+    a: Yes. The fermented bamboo in the broth can be smelled from across the street, and it stays on your clothes for the rest of the evening. Make it the last stop of the day.
 aiGenerated: true
 photoless: true
+updatedDate: '2026-12-25'
 ---
-## What Panyu Lu actually is
+You'll probably smell it before you see it. Faat Choi Fan & Champagne (发财粉, Fa Cai Fen, "get-rich noodles") opened in July 2026 near the corner of Panyu Lu and Fahuazhen Lu. It sells two things that rarely meet: bowls of pungent rice noodles from southern China, and champagne by the glass. When a SmartShanghai writer asked the owner why, the answer was "Because Shanghai."
 
-This is a street-level noodle counter, not a restaurant in any formal sense. It occupies a narrow shopfront on Panyu Lu, the kind of address with a few stools, a steam-fogged window, and a pot that never stops working. Its whole reputation rests on one dish: rice noodles tossed with organ meats, served in a broth pungent enough that it's become the point rather than a flaw.
+## What's in the bowl
 
-Word spread online rather than through critics, which is why it now draws a mixed crowd of local regulars and visitors chasing the same bowl. That viral trajectory means it can sell out its daily batch early. Treat any listed hours as provisional and check them the same day.
+The noodles are laoyoufen (老友粉, "old friend noodles"), a speciality of Nanning in Guangxi. They have the same fermented-bamboo smell as Liuzhou's better-known luosifen, but the broth is built on aromatics instead of river snails. Perilla leaves go on top.
 
-## Why the organ noodles matter here
+You choose what else goes in:
 
-Offal noodles are an old Shanghainese and broader Jiangnan tradition, but this stall has become a reference point for the style in its current form. The pungency is deliberate: fermented or intensely seasoned broth cutting through liver, intestine, or similar cuts, ladled over rice noodles rather than wheat noodles.
+- **Gentle:** beef brisket or tiger prawns. There's a vegetarian bowl too.
+- **Adventurous:** pig's blood, heart, diaphragm, aorta or palate (the roof of the mouth).
+- **Seafood:** some of it flown in from Japan, according to the shop.
 
-That base of rice noodles, not the more common alkaline wheat noodle, is part of what distinguishes the bowl locally. If organ meat isn't your thing, this isn't the spot to test the waters gently; the whole dish is built around that flavor, not around it as a garnish.
+The offal is there for its texture, chewy in one bite and silky in the next, and it doesn't taste strongly of liver. The broth is on the salty side and plain rice isn't on the menu. A carton of mung bean soup helps.
 
-## Finding Panyu Lu without wasting a trip
+## The champagne
 
-Panyu Lu runs through Changning district, west of central Shanghai's tourist core, so this isn't a detour from the Bund or Nanjing Road; it's its own trip. Use a Chinese map app (Amap/Gaode or Baidu Maps) rather than Google Maps, which is unreliable for small storefronts in China.
+Four champagnes and a rosé are sold by the glass, so you can try one without buying a bottle. Don't expect a champagne bar around it. The room is bare: a counter, two tables in the corner, and Cantonese classics playing from a Bluetooth speaker.
 
-Practical notes before you go:
+## Getting a seat
 
-- Confirm the exact address and current opening hours the same day, ideally by phone or a recent map-app check, since small stalls like this shift hours often.
-- Go with a Chinese-language map pin saved, not just the street name, since Panyu Lu is long.
-- Expect no English menu or English-speaking staff; have the dish name ready in Chinese characters on your phone.
-- Bring cash or have a Chinese mobile payment app (Alipay/WeChat Pay) set up, since tiny stalls rarely take foreign cards.
+The counter seats eight. In the first weeks after opening it took the same writer three tries to sit down, and by August it was easier. Avoid the middle of lunch and dinner, and don't come as a group.
 
-## Ordering like you've done this before
+We couldn't find opening hours in English, so search for 发财粉 on Amap or Dianping on the day. That will also tell you whether it's still open: small shops that go viral in Shanghai don't always last.
 
-There's no host stand and probably no printed English menu, so watch what regulars order and point if needed. Payment is almost certainly mobile-first here, so have Alipay or WeChat Pay loaded before you're at the counter, not fumbling with it once you're being waved forward.
+## What's nearby
 
-Queuing is informal: a line of people, not a numbered ticket system, so hold your spot rather than stepping aside. Eating here is fast and functional. Slurp your bowl, don't linger over the single stool, and let the next person in line take your seat.
-
-If the smell or intensity of the broth puts you off before you sit down, this isn't the place to negotiate a milder version. It's a one-dish spot, and that dish is the whole reason it's famous.
+**Xingfuli** (幸福里), a former factory turned into a pedestrian lane of cafés and small restaurants, is a few doors away at 381 Panyu Lu. It's the easy plan B if every stool is taken.
