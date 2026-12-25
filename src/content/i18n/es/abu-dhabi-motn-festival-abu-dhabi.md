@@ -3,8 +3,8 @@ lang: es
 slug: abu-dhabi-motn-festival-abu-dhabi
 srcHash: '8f9b30158304'
 title: 'Festival MOTN de Abu Dabi: fechas, entradas y ubicación (Abu Dabi)'
-description: El Festival MOTN de Abu Dabi se celebra del 9 de diciembre de 2026 al 3 de enero de 2027 en la Corniche, el paseo marítimo de la ciudad, todos los días de 16:00 a medianoche.
-quickAnswer: El Festival MOTN de Abu Dabi se celebra del 9 de diciembre de 2026 al 3 de enero de 2027 en la Corniche, el paseo marítimo de la ciudad, todos los días de 16:00 a medianoche. El 31 de diciembre abre hasta la 1:00, con un concierto y fuegos artificiales. Es un festival familiar con atracciones, puestos de comida y espectáculos en directo, y en el recinto no se acepta efectivo. La mayoría de los visitantes pasa allí entre tres y cuatro horas.
+description: Las fechas del Festival MOTN de Abu Dabi son del 9 de diciembre de 2026 al 3 de enero de 2027 en la Corniche, el paseo marítimo de la ciudad, todos los días de 16:00 a medianoche.
+quickAnswer: Las fechas del Festival MOTN de Abu Dabi son del 9 de diciembre de 2026 al 3 de enero de 2027 en la Corniche, el paseo marítimo de la ciudad, todos los días de 16:00 a medianoche. El 31 de diciembre abre hasta la 1:00, con un concierto y fuegos artificiales. Es un festival familiar con atracciones, puestos de comida y espectáculos en directo, y en el recinto no se acepta efectivo. La mayoría de los visitantes pasa allí entre tres y cuatro horas.
 faq:
   - q: ¿Cuándo se celebra el Festival MOTN de Abu Dabi 2026?
     a: La edición de 2026 va del 9 de diciembre de 2026 al 3 de enero de 2027. Abre todos los días de 16:00 a medianoche, y el 31 de diciembre, hasta la 1:00.

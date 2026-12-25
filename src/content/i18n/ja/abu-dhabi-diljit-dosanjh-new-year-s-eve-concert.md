@@ -1,7 +1,7 @@
 ---
 lang: ja
 slug: abu-dhabi-diljit-dosanjh-new-year-s-eve-concert
-srcHash: '72faef4ed6b2'
+srcHash: 'ea2a785b2ceb'
 title: ディルジット・ドサンジ アブダビ公演：日程・チケット・会場ガイド
 description: アブダビで大晦日に予定されていたディルジット・ドサンジの公演は延期となりました。新たな公演日は2027年11月27日（土）、会場はヤス島のエティハド・ライブです。
 quickAnswer: ディルジット・ドサンジのアブダビ公演は2027年11月27日（土）、会場はヤス島（Yas Island）のエティハド・ライブ（Etihad Live）です。当初の公演日は2026年12月31日でしたが、主催者のライブ・ネイション・ミドル・イースト（Live Nation Middle East）が12月中旬に延期を発表しました。購入済みのチケットは新しい公演日にもそのまま使えます。

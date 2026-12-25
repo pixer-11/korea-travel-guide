@@ -161,4 +161,9 @@ export const OFFENDING_CLAIM = new RegExp(`${FUTURE_PROMISE.source}|${FABRICATED
 // trip out of the event, not the trip to it: "Faster runners treat the Saturday
 // races as a shakeout before travelling home" (the Kuala Lumpur marathon,
 // 2026-10-05) describes the field and was flagged the day after the race.
-export const ADVICE_IMPERATIVE =/\b(?:always|please)?\s*(?<!\b(?:the|a|published|travel|their|your|our|its|this|that|official|typically|usually|often|generally|routinely|regulars|locals|fans|visitors|concertgoers|who|to)\s)(?:check|confirm|verify|double-check|watch|monitor|book|plan|arrive|expect)\b[^.\n]{0,60}\b(?:before|closer|official|announcement|ahead|early)\b|\bbefore\s+(?:you\s+)?(?:book|booking|travel|travelling|traveling|go|going|finali[sz]e|finali[sz]ing)\b(?!\s+(?:back\s+)?home\b|\s+back\b(?!\s+to\b))|\bas of this writing\b|\bat publication time\b|\bthis far out\b|\bat the time of (?:this )?writing\b/i;
+//
+// Two more nouns, 2026-12-25, found by running every upcoming guide through this
+// rule on the day after it ends. A "seat plan" or "hall plan" is a drawing: "the
+// organiser publishes the seat plan on its official site" is on 129 guides born
+// this month. And a band member "before going solo" is a biography.
+export const ADVICE_IMPERATIVE =/\b(?:always|please)?\s*(?<!\b(?:the|a|published|travel|their|your|our|its|this|that|official|typically|usually|often|generally|routinely|regulars|locals|fans|visitors|concertgoers|who|to)\s)(?:check|confirm|verify|double-check|watch|monitor|book|(?<!\b(?:seat|seating|hall|floor|site|stage|venue)\s)plan|arrive|expect)\b[^.\n]{0,60}\b(?:before|closer|official|announcement|ahead|early)\b|\bbefore\s+(?:you\s+)?(?:book|booking|travel|travelling|traveling|go|going|finali[sz]e|finali[sz]ing)\b(?!\s+(?:back\s+)?home\b|\s+back\b(?!\s+to\b)|\s+(?:solo|independent|professional|on\s+hiatus)\b)|\bas of this writing\b|\bat publication time\b|\bthis far out\b|\bat the time of (?:this )?writing\b/i;

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: quezon-city-doh-kyung-soo-concert-tour-day-off-in-manila
-srcHash: '6a4bb13e6846'
+srcHash: '55ff07903a19'
 title: 'DOH KYUNG SOO en Manila con su gira [DAY OFF]: fechas, entradas y recinto (Quezon City)'
 description: La fecha del concierto de DOH KYUNG SOO en Manila, dentro de su gira [DAY OFF], es el sábado 23 de enero de 2027, en el Smart Araneta Coliseum de Cubao (Quezon City).
 quickAnswer: La fecha del concierto de DOH KYUNG SOO en Manila, dentro de su gira [DAY OFF], es el sábado 23 de enero de 2027, en el Smart Araneta Coliseum de Cubao (Quezon City). El pabellón se encuentra dentro de Araneta City, a pocos minutos a pie de las estaciones Araneta Center-Cubao de las líneas MRT-3 y LRT-2. La mayoría de los fans utiliza ese enlace ferroviario para ir y volver un sábado por la noche.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Dónde se puede comer cerca del recinto antes del concierto?
     a: El Gateway Mall y el Ali Mall tienen patios de comidas y cadenas de restaurantes, y en el Farmers Market hay marisco a la parrilla y platos filipinos. Todos están dentro de Araneta City y se puede ir a pie hasta el Coliseum.
   - q: ¿Cómo vuelven a casa los fans después del concierto?
-    a: La mayoría toma la MRT-3 o la LRT-2, así que consulte antes del concierto a qué hora pasa el último tren en su dirección. Otros se alojan en un hotel de Araneta City, como el Novotel, o esperan en los centros comerciales a que bajen las tarifas de los coches de aplicaciones de transporte, que se disparan al acabar el concierto.
+    a: La mayoría toma la MRT-3 o la LRT-2, cuyos últimos trenes suelen pasar por Cubao bastante antes de medianoche los sábados. Otros se alojan en un hotel de Araneta City, como el Novotel, o esperan en los centros comerciales a que bajen las tarifas de los coches de aplicaciones de transporte, que se disparan al acabar el concierto.
 ---
 
 ## Un sábado en Cubao con D.O.
@@ -75,7 +75,7 @@ La opción más local es el Farmers Market, el mercado de productos frescos con 
 
 ## Cubao después del bis
 
-La verdadera prueba llega al terminar el concierto. Miles de personas salen a la vez y los andenes de ambas estaciones se llenan enseguida. Los sábados, los últimos trenes suelen pasar por Cubao bastante antes de medianoche, así que consulte el horario de su línea y sentido antes del concierto.
+La verdadera prueba llega al terminar el concierto. Miles de personas salen a la vez y los andenes de ambas estaciones se llenan enseguida. Los sábados, los últimos trenes suelen pasar por Cubao bastante antes de medianoche, a una hora distinta según la línea y el sentido.
 
 Algunos fans dejan pasar la primera avalancha cenando tarde en los centros comerciales. Otros reservan una habitación para esa noche en un hotel de Araneta City, como el Novotel Manila Araneta City. Las tarifas de los coches de aplicaciones de transporte suelen dispararse justo después de un gran concierto, y los puntos de recogida alrededor del Coliseum se abarrotan.
 

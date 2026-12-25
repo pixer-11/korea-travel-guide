@@ -3,8 +3,8 @@ lang: es
 slug: hanoi-golden-disc-awards-gda
 srcHash: 'b2d337681107'
 title: 'Golden Disc Awards (GDA) en Hanói: fechas, entradas y recinto'
-description: Hanói acoge los días 9–10 de enero de 2027 la 41.ª edición de los Golden Disc Awards (GDA), que se celebrará en un escenario al aire libre del Centro de Exposiciones de Vietnam, situado en Dong Anh, al norte del río Rojo.
-quickAnswer: Hanói acoge los días 9–10 de enero de 2027 la 41.ª edición de los Golden Disc Awards (GDA), que se celebrará en un escenario al aire libre del Centro de Exposiciones de Vietnam, situado en Dong Anh, al norte del río Rojo. El cartel anunciado incluye a CORTIS, ZEROBASEONE y ALLDAY PROJECT el 9 de enero, y a IVE, HWASA y Jay Park el 10 de enero. Las entradas y los planos de asientos se publican en los canales oficiales de los GDA que gestiona el organizador. La mayoría de los visitantes se aloja en el centro de Hanói y llega al recinto en coche.
+description: Las fechas de la 41.ª edición de los Golden Disc Awards (GDA) en Hanói son los días 9–10 de enero de 2027 y la sede es un escenario al aire libre del Centro de Exposiciones de Vietnam, situado en Dong Anh, al norte del río Rojo.
+quickAnswer: Las fechas de la 41.ª edición de los Golden Disc Awards (GDA) en Hanói son los días 9–10 de enero de 2027 y la sede es un escenario al aire libre del Centro de Exposiciones de Vietnam, situado en Dong Anh, al norte del río Rojo. El cartel anunciado incluye a CORTIS, ZEROBASEONE y ALLDAY PROJECT el 9 de enero, y a IVE, HWASA y Jay Park el 10 de enero. Las entradas y los planos de asientos se publican en los canales oficiales de los GDA que gestiona el organizador. La mayoría de los visitantes se aloja en el centro de Hanói y llega al recinto en coche.
 faq:
   - q: ¿Cuándo y dónde se celebra la 41.ª edición de los Golden Disc Awards?
     a: Se celebra los días 9–10 de enero de 2027 en un escenario al aire libre del Centro de Exposiciones de Vietnam, en Dong Anh, Hanói, al norte del río Rojo.

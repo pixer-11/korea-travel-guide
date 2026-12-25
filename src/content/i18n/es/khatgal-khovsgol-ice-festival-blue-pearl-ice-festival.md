@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: khatgal-khovsgol-ice-festival-blue-pearl-ice-festival
-srcHash: c15407b2ab1a
+srcHash: '178509fc05e6'
 title: 'Festival del Hielo de Khövsgöl (Festival del Hielo Perla Azul): fechas, entradas y lugar (Khatgal)'
 description: Las fechas del Festival del Hielo de Khövsgöl, también llamado Festival del Hielo Perla Azul, son el 2 y el 3 de marzo de 2027. El escenario es la superficie helada del lago Khövsgöl, frente a Khatgal, una aldea del extremo sur del lago en el norte de Mongolia.
 quickAnswer: Las fechas del Festival del Hielo de Khövsgöl, también llamado Festival del Hielo Perla Azul, son el 2 y el 3 de marzo de 2027. El escenario es la superficie helada del lago Khövsgöl, frente a Khatgal, una aldea del extremo sur del lago en el norte de Mongolia. En el programa figuran esculturas de hielo, carreras de trineos tirados por caballos y competiciones de tira y afloja sobre el hielo. La mayoría de los visitantes vuela de Ulán Bator a Mörön y recorre por carretera el trayecto restante hasta Khatgal, a menudo con un circuito contratado en Ulán Bator.
 faq:
   - q: ¿Cuándo es el Festival del Hielo de Khövsgöl en 2027?
-    a: Las fechas de la edición de 2027 son el 2 y el 3 de marzo, sobre la superficie helada del lago Khövsgöl, cerca de Khatgal. La organización las confirma cuando se acerca la temporada, así que compruébalas antes de comprar el vuelo.
+    a: Las fechas de la edición de 2027 son el 2 y el 3 de marzo, sobre la superficie helada del lago Khövsgöl, cerca de Khatgal. La organización no las confirma hasta que se acerca la temporada, por lo que comprar pronto un vuelo sin reembolso es arriesgado.
   - q: ¿Cómo se llega a Khatgal para el festival?
     a: La mayoría de los visitantes vuela de Ulán Bator a Mörön y desde allí recorre por carretera unos 100 km hacia el norte hasta Khatgal. Por tierra desde Ulán Bator, el viaje ocupa en invierno casi dos días enteros. Muchos viajeros optan por circuitos contratados en Ulán Bator que incluyen transporte y alojamiento.
   - q: ¿Qué se puede ver en el Festival del Hielo Perla Azul?
@@ -22,7 +22,7 @@ faq:
 
 El escenario es el propio lago. El Khövsgöl se extiende unos 136 km hacia el norte, hasta casi tocar la frontera rusa, y concentra la mayor parte del agua dulce superficial de Mongolia. Sus aguas son tan transparentes que le valieron el sobrenombre de «Perla Azul». A comienzos de marzo, el hielo frente a Khatgal alcanza un grosor suficiente para soportar caballos, trineos y multitudes.
 
-Las fechas de la edición de 2027 son el 2 y el 3 de marzo, las habituales del festival, en pleno hielo, cerca de Khatgal. La organización las confirma cuando se acerca la temporada, así que compruébalas antes de comprar el vuelo. Estas son las actividades que llenan ambas jornadas:
+Las fechas de la edición de 2027 son el 2 y el 3 de marzo, las habituales del festival, en pleno hielo, cerca de Khatgal. La organización no las confirma hasta que se acerca la temporada, por lo que comprar pronto un vuelo sin reembolso es arriesgado. Estas son las actividades que llenan ambas jornadas:
 
 - **Esculturas de hielo**, talladas en bloques extraídos del propio lago
 - **Carreras de trineos**, en las que caballos mongoles arrastran los trineos por la superficie helada

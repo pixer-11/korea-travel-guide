@@ -7,13 +7,13 @@ description: Del 25 de noviembre al 24 de diciembre de 2026, la plaza del Altmar
 quickAnswer: 'Del 25 de noviembre al 24 de diciembre de 2026, la plaza del Altmarkt, en el casco antiguo de Dresde, acoge la 592.ª edición del Striezelmarkt, el mercado navideño de la ciudad. Sus orígenes se remontan a 1434, lo que lo convierte en el mercado navideño más antiguo de Alemania. No hace falta entrada: se accede libremente a la plaza y solo se paga lo que se compra en los puestos.'
 faq:
   - q: ¿Cuándo se celebra el Striezelmarkt de Dresde en 2026?
-    a: La 592.ª edición del Striezelmarkt tendrá lugar del 25 de noviembre al 24 de diciembre de 2026 en el Altmarkt, en el casco antiguo de Dresde. Nochebuena es el último día y, en esa fecha, el mercado cierra antes de lo habitual. El horario de cada día puede consultarse en la web oficial del Ayuntamiento de Dresde.
+    a: Las fechas de la 592.ª edición del Striezelmarkt son del 25 de noviembre al 24 de diciembre de 2026 en el Altmarkt, en el casco antiguo de Dresde. Nochebuena es el último día y, en esa fecha, el mercado cierra antes de lo habitual. El horario de cada día puede consultarse en la web oficial del Ayuntamiento de Dresde.
   - q: ¿Hace falta entrada para el Striezelmarkt?
     a: No. Al estar en una plaza pública abierta, el acceso es gratuito. Solo se paga lo que se compra en los puestos, incluido el depósito reembolsable de las tazas de las bebidas.
   - q: ¿Cómo se llega al Striezelmarkt desde la estación central de Dresde (Dresden Hauptbahnhof)?
     a: Basta con caminar unos 15 minutos hacia el norte por la calle peatonal Prager Straße hasta llegar al lado sur del Altmarkt. También hay paradas de tranvía en Altmarkt y, muy cerca, en Pirnaischer Platz y Postplatz.
   - q: ¿Qué es la Stollenfest?
-    a: Es la fiesta del Stollen del mercado, que por tradición se celebra el sábado anterior al segundo domingo de Adviento. Un Stollen gigante de varias toneladas desfila por el casco antiguo hasta el Altmarkt, donde se corta en una ceremonia y se vende en porciones.
+    a: Es la fiesta del Stollen del mercado, cuya fecha tradicional es el sábado anterior al segundo domingo de Adviento. Un Stollen gigante de varias toneladas desfila por el casco antiguo hasta el Altmarkt, donde se corta en una ceremonia y se vende en porciones.
   - q: ¿Cuánto tiempo conviene dedicar al Striezelmarkt?
     a: La mayoría de los visitantes pasa entre hora y media y dos horas en el Altmarkt. Después, muchos caminan de 5 a 15 minutos hasta el mercado del Neumarkt, junto a la Frauenkirche, el mercado medieval del Stallhof o el Augustusmarkt de la Neustadt.
 ---

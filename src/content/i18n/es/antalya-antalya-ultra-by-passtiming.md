@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: antalya-antalya-ultra-by-passtiming
-srcHash: '5b3febe7877e'
+srcHash: 'b5d6f730b66d'
 title: 'Antalya Ultra by PassTiming: fechas, inscripciones y lugar (Antalya)'
 description: Antalya Ultra by PassTiming es un fin de semana de carreras de montaña y de asfalto con salida en Konyaaltı, al oeste de Antalya, el 26 y el 27 de diciembre de 2026.
 quickAnswer: Antalya Ultra by PassTiming es un fin de semana de carreras de montaña y de asfalto con salida en Konyaaltı, al oeste de Antalya, el 26 y el 27 de diciembre de 2026. Las pruebas de montaña de 57K, 33K y 22K salen el sábado a las 7:45, y las de 12K y 5K, el domingo a las 9:30, todas desde la plaza municipal de Konyaaltı. La mayoría de corredores y acompañantes se alojan en Konyaaltı, cerca de la playa y de las montañas que se alzan tras la costa.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Qué tiempo hace en Antalya a finales de diciembre?
     a: Suele ser suave, con temperaturas diurnas que a menudo rondan los quince grados. Diciembre es uno de los meses más lluviosos, por lo que los corredores suelen llevar ropa para la lluvia y contar con tramos de sendero embarrados.
   - q: ¿Qué más se puede hacer cerca de Konyaaltı después de la carrera?
-    a: 'Mucha gente pasea por el paseo marítimo de Konyaaltı o recorre Kaleiçi, el casco antiguo amurallado. El Museo de Antalya está cerrado: el edificio antiguo se demolió en 2025 y el nuevo está previsto para 2027. El teleférico de Tünektepe tampoco ha estado en servicio, así que infórmese antes de ir hasta allí para ver la bahía.'
+    a: 'Mucha gente pasea por el paseo marítimo de Konyaaltı o recorre Kaleiçi, el casco antiguo amurallado. El Museo de Antalya está cerrado: el edificio antiguo se demolió en 2025 y el nuevo está previsto para 2027. El teleférico de Tünektepe, que sube a un mirador sobre la bahía, tampoco ha estado en servicio.'
 ---
 
 ## Un ultra invernal a orillas de Konyaaltı

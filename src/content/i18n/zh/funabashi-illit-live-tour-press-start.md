@@ -3,8 +3,8 @@ lang: zh
 slug: funabashi-illit-live-tour-press-start
 srcHash: 'b6e655784244'
 title: ILLIT巡演“PRESS START♥︎”船桥站：日期、门票与场馆指南
-description: 2026年12月23日至27日，ILLIT巡演“PRESS START♥︎”将在千叶县船桥市的LaLa arena TOKYO-BAY连开多场。
-quickAnswer: 2026年12月23日至27日，ILLIT巡演“PRESS START♥︎”将在千叶县船桥市的LaLa arena TOKYO-BAY连开多场。场馆距JR京叶线南船桥站步行约10分钟，从东京站出发约需25分钟。
+description: ILLIT巡演“PRESS START♥︎”的多场连续演出时间为2026年12月23日至27日，地点在千叶县船桥市的LaLa arena TOKYO-BAY。
+quickAnswer: ILLIT巡演“PRESS START♥︎”的多场连续演出时间为2026年12月23日至27日，地点在千叶县船桥市的LaLa arena TOKYO-BAY。场馆距JR京叶线南船桥站步行约10分钟，从东京站出发约需25分钟。
 faq:
   - q: ILLIT“PRESS START♥︎”巡演船桥站在什么时间、什么地点举行？
     a: 2026年12月23日至27日期间连开多场，场馆为千叶县船桥市的LaLa arena TOKYO-BAY，可容纳约10,000名观众。
@@ -20,7 +20,7 @@ faq:
 
 ## 东京湾畔的五个十二月之夜
 
-ILLIT把年末收官之地定在了船桥。2026年12月23日至27日，“PRESS START♥︎”巡演将在LaLa arena TOKYO-BAY连开数场，整段档期恰好横跨圣诞节。
+ILLIT把年末收官之地定在了船桥。“PRESS START♥︎”巡演在LaLa arena TOKYO-BAY的数场连续演出日期为2026年12月23日至27日，整段档期恰好横跨圣诞节。
 
 这支组合由HYBE旗下的BELIFT LAB打造，于2024年3月凭《Magnetic》出道。五名成员中，Moka和Iroha两人来自日本，因此这轮日本场馆巡演在本地粉丝心中分量格外重。
 

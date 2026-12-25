@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: nanning-zhou-shen-new-year-s-eve-concert-nanning
-srcHash: '777eebbd87e2'
+srcHash: 'c8d3a5f87ab0'
 title: 'Concierto de Nochevieja de Zhou Shen en Nanning: fechas, entradas y recinto (Nanning)'
 description: 'Zhou Shen ofrece dos conciertos de Año Nuevo en el Estadio Principal del Centro Deportivo de Guangxi, en Nanning (China): el de la cuenta atrás, el 31 de diciembre de 2026 a las 21:00, y otro el 1 de enero de 2027 a las 19:30.'
 quickAnswer: 'Zhou Shen ofrece dos conciertos de Año Nuevo en el Estadio Principal del Centro Deportivo de Guangxi, en Nanning (China): el de la cuenta atrás, el 31 de diciembre de 2026 a las 21:00, y otro el 1 de enero de 2027 a las 19:30. Son la última parada de su gira, y las entradas se agotaron nada más salir a la venta, el 2 de diciembre. Son nominativas, una por documento de identidad, y no se pueden ceder ni revender; los aficionados extranjeros usan el pasaporte. La línea 4 del metro para junto al recinto, en Sports Center West y Sports Center East.'
@@ -30,7 +30,7 @@ El recinto es el Estadio Principal del Centro Deportivo de Guangxi (Guangxi Spor
 
 Entre 2017 y 2019 acogió el torneo internacional de fútbol Copa China. Sus gradas se elevan en curva bajo una cubierta blanca con forma de ala, por lo que los anfiteatros superiores quedan altos y lejos del escenario. Para la visibilidad, la altura de un sector importa más que su distancia a las primeras filas.
 
-Lo más cómodo es la línea 4 del metro. Sports Center West y Sports Center East están a un corto paseo del estadio, y cerca paran los autobuses 26, 68 y 702. El concierto de la cuenta atrás termina pasada la medianoche, más tarde que los últimos trenes habituales, así que conviene mirar antes el aviso del metro de Nanning para el 31 de diciembre.
+Lo más cómodo es la línea 4 del metro. Sports Center West y Sports Center East están a un corto paseo del estadio, y cerca paran los autobuses 26, 68 y 702. El concierto de la cuenta atrás termina pasada la medianoche, más tarde que los últimos trenes habituales. El metro de Nanning publica en un aviso aparte el horario del 31 de diciembre.
 
 Al acabar un concierto, el tráfico alrededor del centro deportivo avanza a paso de tortuga. Quienes utilizan aplicaciones de transporte como DiDi suelen caminar unas cuantas manzanas antes de pedir el coche.
 

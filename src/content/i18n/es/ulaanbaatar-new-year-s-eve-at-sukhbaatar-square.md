@@ -9,7 +9,7 @@ faq:
   - q: ¿Hace falta entrada para la Nochevieja en la plaza Sükhbaatar?
     a: No. La celebración es gratuita y no se venden entradas. Se puede acceder a la plaza a pie desde la avenida de la Paz o desde las calles que la rodean por cualquiera de sus lados.
   - q: ¿Cuándo se celebra?
-    a: Tiene lugar durante la noche del 31 de diciembre de 2026 al 1 de enero de 2027. Primero se celebra el concierto y, a medianoche, se lanzan los fuegos artificiales sobre el monumento a Gengis Kan.
+    a: Tiene lugar durante la noche del 31 de diciembre de 2026 al 1 de enero de 2027. Primero es el concierto y, a medianoche, se lanzan los fuegos artificiales sobre el monumento a Gengis Kan.
   - q: ¿Cuál es el mejor sitio para ver los fuegos artificiales?
     a: Conviene mirar hacia el norte, en dirección al Palacio de Gobierno y a la estatua sedente de Gengis Kan, porque los fuegos se lanzan desde allí. Si el grupo se dispersa, la estatua de Sükhbaatar, en el centro de la plaza, es un punto de encuentro fácil.
   - q: ¿Cuánto frío hace y qué ropa conviene llevar?

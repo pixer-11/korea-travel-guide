@@ -52,7 +52,7 @@ updatedDate: '2026-12-24'
 
 There are two nights in this run, both at the same arena. The dates are February 6 and 7, 2027, and both shows are at Movistar Arena in Buenos Aires. They are stops on María Becerra's Quimera Tour.
 
-February 7 is the second night, added on top of the original show. If you are travelling in for the concert, check the official ticket links to see which date still has seats to sell.
+February 7 is the second night, added on top of the original show. Seats for the two dates are sold separately through the official ticket links.
 
 Movistar Arena's own website keeps its event calendar, with the shows it hosts and the ticket links for each one. Seat maps and prices are listed there too.
 

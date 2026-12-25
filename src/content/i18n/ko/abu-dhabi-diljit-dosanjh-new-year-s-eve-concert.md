@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: abu-dhabi-diljit-dosanjh-new-year-s-eve-concert
-srcHash: '72faef4ed6b2'
+srcHash: 'ea2a785b2ceb'
 title: '딜지트 도산즈 아부다비 공연: 일정, 티켓, 공연장 안내'
 description: 아부다비에서 새해 전야에 열기로 했던 딜지트 도산즈 콘서트가 연기되었습니다. 새 일정은 2027년 11월 27일 토요일이고, 장소는 야스 아일랜드의 에티하드 라이브입니다.
 quickAnswer: 딜지트 도산즈의 아부다비 공연 일정은 2027년 11월 27일 토요일이고, 장소는 야스 아일랜드(Yas Island)의 에티하드 라이브(Etihad Live)입니다. 원래 일정은 2026년 12월 31일이었습니다. 그런데 주최사 라이브 네이션 미들 이스트(Live Nation Middle East)가 12월 중순에 공연을 연기했습니다. 이미 구매한 티켓은 새 일정에도 그대로 사용할 수 있습니다.

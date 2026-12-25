@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: beijing-jiang-dunhao-you-re-here-concert-beijing
-srcHash: 'e0f2d01f7f2b'
+srcHash: '014d8ddca8b3'
 title: 'Concierto «You''re Here» de Jiang Dunhao en Pekín: fecha, entradas y recinto'
 description: El concierto «You're Here» de Jiang Dunhao en Pekín es el sábado 9 de enero de 2027 a las 19:00. El recinto es el Bloomage Biotech BIOHYALUX ECM Center (华熙生物·润百颜ECM中心).
 quickAnswer: El concierto «You're Here» de Jiang Dunhao en Pekín es el sábado 9 de enero de 2027 a las 19:00, en el Bloomage Biotech BIOHYALUX ECM Center (华熙生物·润百颜ECM中心). Las entradas se venden en Damai con sistema nominativo. Por eso los seguidores extranjeros suelen comprarlas con el mismo pasaporte que llevarán encima esa noche.
@@ -49,7 +49,7 @@ Los seguidores de otras ciudades suelen alojarse a lo largo de la línea 1. Si s
 
 ## Damai, documentos de identidad y control de acceso
 
-La venta de entradas de este concierto corre a cargo de Damai, donde se ponen a la venta con varias categorías de precio. Los grandes conciertos en pabellones chinos funcionan con entradas nominativas: cada una está vinculada al documento de identidad de una persona, y en la puerta el personal puede cotejar ambos.
+La venta de entradas de este concierto corre a cargo de Damai, con varias categorías de precio. Los grandes conciertos en pabellones chinos funcionan con entradas nominativas: cada una está vinculada al documento de identidad de una persona, y en la puerta el personal puede cotejar ambos.
 
 Para un seguidor extranjero, ese documento es el pasaporte. Quienes no tienen documento de identidad chino suelen registrarse en Damai con los datos del pasaporte y llevar ese mismo pasaporte al recinto. No merece la pena arriesgarse con una captura de pantalla o una fotocopia. La reventa por canales no oficiales es el motivo más habitual por el que alguien acaba con una entrada a nombre de otra persona, y en ese caso pueden negarle el acceso.
 

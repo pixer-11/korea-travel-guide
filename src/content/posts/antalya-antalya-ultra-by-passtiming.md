@@ -36,7 +36,7 @@ faq:
   - q: What is the weather like in Antalya in late December?
     a: It is usually mild, with daytime temperatures often in the mid-teens Celsius. December is one of the wetter months, so runners typically pack for rain and muddy trail sections.
   - q: What else is there to do near Konyaaltı after the race?
-    a: 'Many people walk the Konyaaltı promenade or explore Kaleiçi, the walled old town. The Antalya Museum is closed: its old building was demolished in 2025, and the new one is planned for 2027. The Tünektepe cable car has been out of service too, so check before you go there for the bay view.'
+    a: 'Many people walk the Konyaaltı promenade or explore Kaleiçi, the walled old town. The Antalya Museum is closed: its old building was demolished in 2025, and the new one is planned for 2027. The Tünektepe cable car, which climbs to a viewpoint over the bay, has been out of service too.'
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-24'

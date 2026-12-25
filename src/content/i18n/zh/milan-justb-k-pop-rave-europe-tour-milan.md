@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: milan-justb-k-pop-rave-europe-tour-milan
-srcHash: 'ecf133107fa6'
+srcHash: '79714b278c44'
 title: JUSTB K-POP RAVE欧洲巡演米兰站：日期、门票与场馆（米兰）
 description: JUSTB K-POP RAVE欧洲巡演米兰站只有一场，日期为2027年3月7日，场馆Magazzini Generali是一处演出场地，位于米兰里帕蒙蒂（Ripamonti）一带的Via Pietrasanta。
 quickAnswer: JUSTB K-POP RAVE欧洲巡演米兰站只有一场，日期为2027年3月7日，场馆是Magazzini Generali。这处演出场地位于米兰里帕蒙蒂（Ripamonti）一带的Via Pietrasanta。主办方在modone2025.com发布门票和完整巡演日程。乘黄色地铁M3线到Lodi T.I.B.B.站，出站后请留足步行到场馆的时间。
@@ -78,6 +78,6 @@ Via Ripamonti上的有轨电车在离场馆一两个街区的地方停靠，住�
 
 吃饭不必穿城而过。Corso Lodi和Piazzale Lodi周边的街道上有披萨店、家常餐馆和酒吧，周末总是很热闹。靠近罗马门的Corso di Porta Romana向北通往市中心，这条古罗马大道如今两旁开满了咖啡馆和面包房。
 
-普拉达基金会（Fondazione Prada）的园区由一座旧酿酒厂改建而成，里面有一栋贴满金箔的建筑。演出当天如果早点到米兰，可以去Largo Isarco 2号的普拉达基金会逛逛。基金会的开放时间时有调整，最新时间以基金会官网公布为准。
+普拉达基金会（Fondazione Prada）的园区由一座旧酿酒厂改建而成，里面有一栋贴满金箔的建筑。它位于Largo Isarco 2号，演出当天下午顺路去逛正合适。基金会的开放时间时有调整，最新时间以基金会官网公布为准。
 
 从Lodi T.I.B.B.站乘M3线到Duomo站，就到了米兰大教堂和埃马努埃莱二世长廊（Galleria Vittorio Emanuele II）。如果在奔赴巡演下一站之前多住一晚，在这里足够消磨一个上午。

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: dalanzadgad-thousand-camel-festival
-srcHash: '7a5a25fe7d90'
+srcHash: '88e072e54121'
 title: 'Festival de los Mil Camellos: fechas, entradas y sede (Dalanzadgad)'
 description: El Festival de los Mil Camellos, en Dalanzadgad (Gobi meridional, Mongolia), se ha adelantado al 24 y el 25 de enero de 2027. Inicialmente estaba previsto del 29 al 31 de enero.
 quickAnswer: Las fechas de la edición de 2027 del Festival de los Mil Camellos son el 24 y el 25 de enero, en Dalanzadgad, capital de la provincia mongola de Ömnögovi (Gobi meridional). Estaba previsto del 29 al 31 de enero, pero a mediados de diciembre se adelantó. La mayoría de los visitantes extranjeros llegan en avión desde Ulán Bator o recorren por carretera asfaltada el largo trayecto hacia el sur, a menudo dentro de un circuito invernal por el Gobi.
@@ -22,7 +22,7 @@ faq:
 
 Imagine el Gobi en pleno invierno: la tierra helada y pálida, un cielo inmenso y, en la línea de salida, una hilera de camellos cubiertos con su espeso pelaje invernal. Las fechas de la edición de 2027 del Festival de los Mil Camellos son el 24 y el 25 de enero, en Dalanzadgad, capital de la provincia de Ömnögovi, y en sus alrededores.
 
-El cambio de fechas llegó tarde. El calendario oficial situaba el festival del 29 al 31 de enero, pero el 14 de diciembre se anunció que la Oficina del Presidente lo había adelantado para hacerlo coincidir con el Día del Camello Mongol, propuesto para el 24 de enero. Según The UB Post, las agencias de viajes locales han protestado por la decisión. Si reservó un circuito para las fechas anteriores, pida al operador que se lo confirme antes de viajar.
+El cambio de fechas llegó tarde. El calendario oficial situaba el festival del 29 al 31 de enero, pero el 14 de diciembre se anunció que la Oficina del Presidente lo había adelantado para hacerlo coincidir con el Día del Camello Mongol, propuesto para el 24 de enero. Según The UB Post, las agencias de viajes locales han protestado por la decisión. Quienes habían reservado un circuito para las fechas anteriores tuvieron que reorganizarlo con su operador.
 
 Todos los animales que participan son camellos bactrianos, la raza de dos jorobas de la que han dependido durante generaciones las familias de pastores del Gobi meridional. El festival nació a finales de los años noventa con el propósito de preservar tanto esa cultura pastoril como a los propios camellos. Su nombre ya da una idea de la magnitud a la que aspira: toda una estepa de animales y jinetes reunida en un mismo lugar.
 

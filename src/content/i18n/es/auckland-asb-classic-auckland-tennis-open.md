@@ -7,7 +7,7 @@ description: El ASB Classic (Abierto de Tenis de Auckland) 2027 se disputará de
 quickAnswer: El ASB Classic (Abierto de Tenis de Auckland) 2027 se disputará del 4 al 16 de enero en el Manuka Doctor Arena, situado en Stanley Street, en el barrio de Parnell (Auckland). La organización publica en su web oficial las entradas y el orden de juego de cada jornada. En el cuadro de 2027 figuran los vigentes campeones, Jakub Menšík y Elina Svitolina. Las pistas quedan a unos 10 minutos a pie de la estación de Parnell.
 faq:
   - q: ¿Cuándo se celebra el ASB Classic 2027?
-    a: La edición de 2027 tendrá lugar del 4 al 16 de enero en el Manuka Doctor Arena, en Parnell (Auckland). Por tradición, la primera semana corresponde al torneo femenino (WTA) y la segunda, al masculino (ATP).
+    a: Las fechas de la edición de 2027 son del 4 al 16 de enero en el Manuka Doctor Arena, en Parnell (Auckland). Por tradición, la primera semana corresponde al torneo femenino (WTA) y la segunda, al masculino (ATP).
   - q: ¿Quién juega en el ASB Classic 2027?
     a: 'Los dos vigentes campeones figuran en el cuadro de 2027: Elina Svitolina en el femenino y Jakub Menšík en el masculino. En la web oficial de la organización se pueden consultar la lista completa de jugadores y el orden de juego de cada jornada.'
   - q: ¿Cómo se llega al Manuka Doctor Arena?

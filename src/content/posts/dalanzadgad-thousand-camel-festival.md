@@ -45,7 +45,7 @@ eventVerifiedOn: '2026-12-23'
 
 Picture the Gobi in deep winter. The ground is pale and frozen, the sky is huge, and camels in their thick winter coats are lined up for the start. The Thousand Camel Festival is on January 24 and 25, 2027, in and around Dalanzadgad, the provincial centre of Ömnögovi.
 
-The dates changed late. The festival was in the official calendar for January 29 to 31. On December 14 came the announcement that the President's Office had moved it, to go with a proposed Mongolian Camel Day on January 24. Local tour companies have objected, according to The UB Post. If you booked a tour for the old dates, ask the operator to confirm before you travel.
+The dates changed late. The festival was in the official calendar for January 29 to 31. On December 14 came the announcement that the President's Office had moved it, to go with a proposed Mongolian Camel Day on January 24. Local tour companies have objected, according to The UB Post. Travellers who had booked tours for the old dates were left to rearrange them with their operator.
 
 Every animal here is a Bactrian camel, the two-humped breed that South Gobi herding families have depended on for generations. The festival started in the late 1990s to help preserve that herding culture and the camels themselves. Its name hints at the scale it aims for: a whole steppe of animals and riders gathered in one place.
 

@@ -26,7 +26,7 @@ El Christkindlesmarkt de Núremberg abre todos los días del 27 de noviembre al 
 
 ## La noche inaugural y el Christkind
 
-La inauguración tendrá lugar el viernes 27 de noviembre de 2026. Por tradición, el mercado abre el viernes anterior al primer domingo de Adviento. La protagonista de la ceremonia es el Christkind, papel que se confía a una joven de Núremberg elegida para la ocasión. Ataviada con un vestido dorado y una corona, aparece en la galería de la Frauenkirche y recita el prólogo del mercado ante el público congregado en la plaza.
+La fecha de la inauguración es el viernes 27 de noviembre de 2026. Por tradición, el mercado abre el viernes anterior al primer domingo de Adviento. La protagonista de la ceremonia es el Christkind, papel que se confía a una joven de Núremberg elegida para la ocasión. Ataviada con un vestido dorado y una corona, aparece en la galería de la Frauenkirche y recita el prólogo del mercado ante el público congregado en la plaza.
 
 Es la tarde de más afluencia de toda la temporada, y la plaza se llena mucho antes del discurso. Mucha gente lo sigue desde los pasillos laterales o desde los alrededores de la fuente: aunque no se pueda llegar cerca, desde allí el balcón queda a la vista. El programa de la inauguración y el directorio de puestos pueden consultarse en la web oficial del mercado.
 

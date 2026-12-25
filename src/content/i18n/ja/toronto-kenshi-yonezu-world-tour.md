@@ -1,7 +1,7 @@
 ---
 lang: ja
 slug: toronto-kenshi-yonezu-world-tour
-srcHash: 'f5871a89c41e'
+srcHash: '9200119b3c97'
 title: 米津玄師ワールドツアー トロント公演:日程・チケット・会場ガイド
 description: 米津玄師「2026-2027 World Tour / GHOST」のトロント公演は2027年2月14日、会場はスコシアバンク・アリーナです。
 quickAnswer: 米津玄師「2026-2027 World Tour / GHOST」のトロント公演は2027年2月14日、会場はスコシアバンク・アリーナ(Scotiabank Arena)です。アリーナはダウンタウンの南端にあり、ユニオン駅(Union Station)と屋内通路でつながっています。料金や座席表の情報源は、アリーナのイベントページと米津玄師の公式サイトです。転売サイトの掲載情報は当てになりません。

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hong-kong-roy-kim-r-o-y-asia-tour-hong-kong-macau-area-fan-events
-srcHash: '28253673d1a9'
+srcHash: 'd08686e7d26e'
 title: 'Roy Kim Live Tour [R:O:Y] en Hong Kong: fechas, entradas y recinto (Hong Kong)'
 description: El primer concierto de Roy Kim en Hong Kong es el sábado 9 de enero de 2027 a las 18:00, en el MacPherson Stadium de Mong Kok. Entradas en Cityline y Damai.
 quickAnswer: El primer concierto de Roy Kim en Hong Kong es el sábado 9 de enero de 2027 a las 18:00, en el MacPherson Stadium (麥花臣場館), en Nelson Street, Mong Kok. Todas las localidades son de asiento. La venta general empezó el 21 de octubre de 2026 en Cityline y en la aplicación de Damai. Se llega a pie desde las estaciones de MTR Mong Kok y Mong Kok East.
@@ -31,7 +31,7 @@ Este concierto tiene dos puntos de venta:
 - **Cityline**, en línea en cityline.com
 - **Damai** (大麥), en su aplicación
 
-La venta general empezó el 21 de octubre de 2026, así que conviene mirar qué queda antes de reservar vuelo u hotel. Todas las entradas son de asiento y no hay zona de pie. Una entrada comprada en la reventa puede resultar inválida en la puerta.
+La venta general empezó el 21 de octubre de 2026, más de dos meses antes del concierto, así que reservar vuelo u hotel sin tener la entrada es arriesgado. Todas las entradas son de asiento y no hay zona de pie. Una entrada comprada en la reventa puede resultar inválida en la puerta.
 
 ## MacPherson Stadium y Mong Kok Stadium son dos sitios distintos
 

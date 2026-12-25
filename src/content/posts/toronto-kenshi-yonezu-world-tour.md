@@ -82,7 +82,7 @@ Drivers face event-night traffic on the Gardiner Expressway and Lake Shore Boule
 
 Tour merchandise is a big draw at Japanese tour stops. Fans typically line up for the stands as soon as doors open, and popular sizes often go before the show starts. For that reason, the merch queue usually forms well ahead of doors.
 
-Maple Leaf Square, the plaza outside the west entrance, is where groups usually meet up before going in. It is lined with bars and restaurants. Coats are a real issue in February, and most people wear layers they can hold on their lap rather than queue for coat check.
+Maple Leaf Square, the plaza outside the west entrance, is the usual meeting point for groups. It is lined with bars and restaurants. Coats are a real issue in February, and most people wear layers they can hold on their lap rather than queue for coat check.
 
 The crowd mostly sings along and stays seated in the upper levels. Phone filming rules come from the artist's team on the night, and arena staff enforce them.
 

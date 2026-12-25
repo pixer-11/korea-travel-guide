@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: milan-justb-k-pop-rave-europe-tour-milan
-srcHash: 'ecf133107fa6'
+srcHash: '79714b278c44'
 title: 'JUSTB K-POP RAVE Europe Tour en Milán: fecha, entradas y recinto (Milán)'
 description: El JUSTB K-POP RAVE Europe Tour tiene una sola fecha en Milán, el 7 de marzo de 2027, en Magazzini Generali, sala de conciertos de la Via Pietrasanta, en la zona milanesa de Ripamonti.
 quickAnswer: 'El JUSTB K-POP RAVE Europe Tour tiene una sola fecha en Milán: el 7 de marzo de 2027, en Magazzini Generali, sala de conciertos situada en la Via Pietrasanta, en la zona de Ripamonti. El organizador publica las entradas y el calendario completo de la gira en modone2025.com. Tome la línea amarilla M3 hasta Lodi T.I.B.B. y reserve tiempo para caminar hasta la sala.'
@@ -78,6 +78,6 @@ El personal de seguridad suele hablar primero en italiano. Con «Dov'è il guard
 
 No hace falta cruzar la ciudad para comer. En el Corso Lodi y en las calles que rodean Piazzale Lodi hay pizzerías, trattorías y bares muy animados los fines de semana. Más cerca de Porta Romana, el Corso di Porta Romana sube hacia el centro: la antigua calzada romana se ha convertido en una calle de cafeterías y panaderías.
 
-Si llega a Milán con tiempo el día del concierto, puede visitar la Fondazione Prada en Largo Isarco 2, una antigua destilería con un edificio revestido de pan de oro. Su horario de apertura varía, y la propia fundación publica el vigente en su web.
+La Fondazione Prada, en Largo Isarco 2, ocupa una antigua destilería con un edificio revestido de pan de oro y es una visita cómoda para la tarde del concierto. Su horario de apertura varía, y la propia fundación publica el vigente en su web.
 
 Desde Lodi T.I.B.B., tome la M3 hasta Duomo para visitar la catedral y la Galleria Vittorio Emanuele II, una buena forma de pasar la mañana si se queda una noche más en Milán.

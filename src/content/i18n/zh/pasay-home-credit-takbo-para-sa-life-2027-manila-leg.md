@@ -3,8 +3,8 @@ lang: zh
 slug: pasay-home-credit-takbo-para-sa-life-2027-manila-leg
 srcHash: 'f65630df40a9'
 title: 2027 Home Credit Takbo Para sa Life马尼拉站：日期、报名与场地（帕赛）
-description: 2027 Home Credit Takbo Para sa Life马尼拉站将于2027年1月17日在帕赛的SM亚洲商城综合区开跑，设16K、10K、5K和3K四个组别。
-quickAnswer: 2027 Home Credit Takbo Para sa Life马尼拉站定于2027年1月17日举行，起终点位于帕赛（Pasay）的SM亚洲商城综合区（SM MOA Complex），设16K、10K、5K和3K四个组别。报名链接和赛事详情以主办方官方渠道发布的为准。综合区紧挨着海湾，大多数跑者会打Grab或乘EDSA Carousel快速公交前往。
+description: 2027 Home Credit Takbo Para sa Life马尼拉站的开跑日期为2027年1月17日，地点在帕赛的SM亚洲商城综合区，设16K、10K、5K和3K四个组别。
+quickAnswer: 2027 Home Credit Takbo Para sa Life马尼拉站的比赛日是2027年1月17日，起终点位于帕赛（Pasay）的SM亚洲商城综合区（SM MOA Complex），设16K、10K、5K和3K四个组别。报名链接和赛事详情以主办方官方渠道发布的为准。综合区紧挨着海湾，大多数跑者会打Grab或乘EDSA Carousel快速公交前往。
 faq:
   - q: 2027 Home Credit Takbo Para sa Life马尼拉站在何时何地举行？
     a: 比赛于2027年1月17日在帕赛的SM亚洲商城综合区举行，场地就在马尼拉湾畔。

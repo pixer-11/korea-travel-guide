@@ -36,7 +36,7 @@ faq:
   - q: How do I get to Yas Island from Dubai?
     a: It is roughly an hour or more by car via the E11 or E311. Taxis, Uber and Careem make the trip, and evening traffic onto the island adds time on a concert night.
   - q: What happens to tickets bought for December 31?
-    a: They stay valid. The promoter says they change to the new date automatically and arrive closer to the show. For a refund, the promoter asked buyers to contact the platform that sold the ticket before December 23, 2026, and says later requests cannot be guaranteed.
+    a: They stay valid. The promoter says they change to the new date automatically and are sent out shortly beforehand. For a refund, the promoter asked buyers to contact the platform that sold the ticket before December 23, 2026, and says later requests cannot be guaranteed.
   - q: What is the drinking age at the concert?
     a: The legal drinking age in Abu Dhabi is 21. Licensed bars inside venues ask for ID.
 aiGenerated: true
@@ -69,7 +69,7 @@ The same district also holds Ferrari World, Warner Bros. World and Yas Waterworl
 
 Etihad Live is a dedicated live-entertainment venue on Yas Island. It is separate from Etihad Arena on Yas Bay, which is a common mix-up when people book taxis. Tickets come from the official channels of the venue and the concert promoter. Ticket types, door times and prices are listed on those channels, not here.
 
-Tickets bought for the original date stay valid. The promoter says they change to November 27, 2027 automatically and reach buyers closer to the show. Refund requests go to the platform that sold the ticket. The promoter asked for them before December 23, 2026, and says a refund cannot be guaranteed after that.
+Tickets bought for the original date stay valid. The promoter says they change to November 27, 2027 automatically and are sent out to buyers shortly beforehand. Refund requests go to the platform that sold the ticket. The promoter asked for them before December 23, 2026, and says a refund cannot be guaranteed after that.
 
 Resale listings outside the official chain carry the usual risk of duplicate or invalid barcodes. A ticket that still shows December 31 needs a second look, because only the ticketing platform can confirm it was moved. Attendees should keep their ticket confirmation ready in whatever form the official channel issues it, so entry at the gate goes smoothly.
 

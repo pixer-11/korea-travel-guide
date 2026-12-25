@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: toronto-kenshi-yonezu-world-tour
-srcHash: 'f5871a89c41e'
+srcHash: '9200119b3c97'
 title: '요네즈 켄시 월드 투어 토론토 공연: 일정, 티켓, 공연장 안내'
 description: 요네즈 켄시의 2026-2027 월드 투어 / GHOST 토론토 공연 일정은 2027년 2월 14일, 장소는 스코샤뱅크 아레나(Scotiabank Arena)입니다.
 quickAnswer: 요네즈 켄시의 2026-2027 월드 투어 / GHOST 가운데 토론토 공연 일정은 2027년 2월 14일, 장소는 스코샤뱅크 아레나(Scotiabank Arena)입니다. 아레나는 다운타운 남쪽 끝에 있으며 유니언역(Union Station)과 실내로 이어져 있습니다. 가격과 좌석 배치도는 재판매 사이트가 아니라 아레나의 공연 안내 페이지와 아티스트 공식 사이트에서 공개합니다.

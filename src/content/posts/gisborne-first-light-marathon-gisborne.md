@@ -31,7 +31,7 @@ faq:
   - q: Where does the race start?
     a: All three distances start and finish by the boardwalk next to Midway Surf Club, at 40 Centennial Marine Drive.
   - q: Can runners from abroad enter?
-    a: Only through the organiser's five-day tour package, January 21 to 25, 2027. Race-only entry is for New Zealand residents. The official site gives November 18, 2026 as the last sign-up day, although its home page still says registration is open, so ask the organiser before booking flights.
+    a: Only through the organiser's five-day tour package, January 21 to 25, 2027. Race-only entry is for New Zealand residents. The official site gives November 18, 2026 as the last sign-up day, although its home page went on saying registration was open after that. Only the organiser can say whether a late place is possible.
   - q: How do I get to Gisborne?
     a: Most visitors fly into Gisborne Airport, which has Air New Zealand flights from Auckland and Wellington. By road, State Highway 2 comes in from Napier via Wairoa (roughly three hours) or from Ōpōtiki through the Waioeka Gorge. There is no passenger train.
   - q: What is the weather like in Gisborne in late January?
@@ -81,7 +81,7 @@ Entry works differently from most city races:
 
 - **Runners from abroad** have to book the organiser's five-day tour package, January 21 to 25.
 - **New Zealand residents** can enter the race on its own. Race packs are handed out at the surf club from 6pm to 8pm on Friday, January 22.
-- **The deadline** on the official site was Wednesday, November 18, 2026. Its home page still says registration is open, so ask the organiser before booking flights.
+- **The deadline** on the official site was Wednesday, November 18, 2026. Its home page went on saying registration was open after that, so only the organiser can say whether a late place is possible.
 
 It is chilly before the sun comes up, and the organiser suggests warm clothes for the wait at the start. Runners who travel in usually stay near the beachfront or the city centre, both flat and walkable from most of town.
 

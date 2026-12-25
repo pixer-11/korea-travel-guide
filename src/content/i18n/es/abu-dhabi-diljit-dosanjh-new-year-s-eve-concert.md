@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: abu-dhabi-diljit-dosanjh-new-year-s-eve-concert
-srcHash: '72faef4ed6b2'
+srcHash: 'ea2a785b2ceb'
 title: 'Diljit Dosanjh en directo: fechas, entradas y recinto (Abu Dabi)'
 description: El concierto de Nochevieja de Diljit Dosanjh en Abu Dabi se ha aplazado. La nueva fecha es el sábado 27 de noviembre de 2027, en Etihad Live, en la isla de Yas.
 quickAnswer: El concierto de Diljit Dosanjh en Abu Dabi es el sábado 27 de noviembre de 2027, en Etihad Live, en la isla de Yas (Yas Island). Estaba previsto para el 31 de diciembre de 2026, pero el promotor, Live Nation Middle East, lo aplazó a mediados de diciembre. Las entradas ya compradas siguen siendo válidas para la nueva fecha.

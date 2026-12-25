@@ -7,7 +7,7 @@ description: 'Del 4 al 11 de febrero de 2027, el centro de Sapporo acoge la 77.�
 quickAnswer: 'Del 4 al 11 de febrero de 2027, el centro de Sapporo acoge la 77.ª edición del Festival de la Nieve, con esculturas de nieve y de hielo repartidas en tres recintos: el parque Odori, Susukino y Tsudome. Odori y Susukino están al aire libre y se recorren sin entrada. Lo habitual es dedicar una velada a Odori y Susukino y reservar Tsudome para una visita de día, sobre todo si se viaja con niños.'
 faq:
   - q: ¿Cuándo se celebra el Festival de la Nieve de Sapporo de 2027?
-    a: La 77.ª edición tendrá lugar del 4 al 11 de febrero de 2027 en el centro de Sapporo, repartida entre el parque Odori, Susukino y Tsudome.
+    a: Las fechas de la 77.ª edición son del 4 al 11 de febrero de 2027 y la sede está en el centro de Sapporo, repartida entre el parque Odori, Susukino y Tsudome.
   - q: ¿Hace falta entrada para ver las esculturas?
     a: No. Las esculturas de Odori y Susukino se encuentran en un parque y en calles públicas, por lo que se puede pasear entre ellas sin entrada. En la web oficial del festival figuran los planos de los recintos y las actividades de pago, si las hay.
   - q: ¿Cómo se llega al festival desde la estación de Sapporo?

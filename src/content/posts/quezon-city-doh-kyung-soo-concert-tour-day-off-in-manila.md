@@ -38,7 +38,7 @@ faq:
   - q: Where can I eat near the venue before the show?
     a: Gateway Mall and Ali Mall have food courts and chain restaurants, and Farmers Market has grilled seafood and Filipino dishes. All of them are inside Araneta City, within walking distance of the Coliseum.
   - q: How do fans get home after the concert?
-    a: Most take MRT-3 or LRT-2, so check the last train in your direction before the concert. Others stay at a hotel in Araneta City, such as Novotel, or wait out the post-show ride-hail surge in the malls.
+    a: Most take MRT-3 or LRT-2, whose last trains usually leave Cubao well before midnight on Saturdays. Others stay at a hotel in Araneta City, such as Novotel, or wait out the post-show ride-hail surge in the malls.
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-01'
@@ -102,7 +102,7 @@ Farmers Market, the wet market and food hall at the edge of the complex, is the 
 
 ## Cubao after the encore
 
-The real test comes when the show ends. Thousands of people leave at the same moment, and the platforms at both rail stations fill up fast. On Saturdays, the last trains through Cubao usually leave well before midnight, so check your line and direction before the show.
+The real test comes when the show ends. Thousands of people leave at the same moment, and the platforms at both rail stations fill up fast. On Saturdays, the last trains through Cubao usually leave well before midnight, at a different time for each line and direction.
 
 Some fans wait out the first rush over a late meal in the malls. Others book a room for the night at a hotel inside Araneta City, such as Novotel Manila Araneta City. Ride-hail fares tend to surge right after a major concert, and pickup points around the Coliseum get crowded.
 

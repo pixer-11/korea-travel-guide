@@ -26,7 +26,7 @@ Desde la plaza, las casetas de madera se extienden hacia el oeste por la zona pe
 
 ## Fechas, entradas y mapa de los mercados
 
-La edición de 2026 se celebra del **20 de noviembre al 24 de diciembre de 2026**. Como el último día es Nochebuena, el mercado ya ha cerrado cuando llega el día de Navidad.
+Las fechas de la edición de 2026 son del **20 de noviembre al 24 de diciembre de 2026**. Como el último día es Nochebuena, el mercado ya ha cerrado cuando llega el día de Navidad.
 
 No hace falta entrada: el mercado ocupa calles abiertas, y cada cual pasea y compra de puesto en puesto. Durante esas mismas semanas, Múnich organiza también varios mercados temáticos de menor tamaño. El más conocido es el **mercado medieval de la Wittelsbacherplatz**, a poca distancia a pie hacia el norte, junto a Odeonsplatz (U3, U4, U5, U6).
 

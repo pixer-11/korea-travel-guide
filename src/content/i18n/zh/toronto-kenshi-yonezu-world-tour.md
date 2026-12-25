@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: toronto-kenshi-yonezu-world-tour
-srcHash: 'f5871a89c41e'
+srcHash: '9200119b3c97'
 title: 米津玄师世界巡演多伦多站：日期、门票与场馆
 description: 米津玄师“2026-2027 World Tour / GHOST”世界巡演多伦多站的日期为2027年2月14日，场馆为丰业银行球馆（Scotiabank Arena）。
 quickAnswer: 米津玄师“2026-2027 World Tour / GHOST”世界巡演多伦多站的日期为2027年2月14日，场馆为丰业银行球馆（Scotiabank Arena）。球馆位于市中心南端，与联合车站（Union Station）有室内通道相连。票价和座位图以球馆活动页面及艺人官网公布的信息为准，二手转售平台上的信息不足为凭。

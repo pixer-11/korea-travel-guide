@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: abu-dhabi-diljit-dosanjh-new-year-s-eve-concert
-srcHash: '72faef4ed6b2'
+srcHash: 'ea2a785b2ceb'
 title: Diljit Dosanjh阿布扎比演唱会：日期、门票与场馆
 description: Diljit Dosanjh原定在阿布扎比举办的跨年演唱会已经延期，新日期为2027年11月27日（星期六），地点为亚斯岛（Yas Island）的Etihad Live。
 quickAnswer: Diljit Dosanjh阿布扎比演唱会的日期为2027年11月27日（星期六），地点为亚斯岛的Etihad Live。演出原定于2026年12月31日举行，主办方Live Nation Middle East在12月中旬宣布延期。已购门票在新日期继续有效。

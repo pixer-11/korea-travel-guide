@@ -105,6 +105,6 @@ Security staff generally speak Italian first. "Dov'è il guardaroba?" (where's t
 
 You don't need to cross the city to eat. Corso Lodi and the streets around Piazzale Lodi have pizzerias, trattorie and bars that stay busy on weekends. Closer to Porta Romana, Corso di Porta Romana leads north towards the centre. The old Roman road becomes a street of cafés and bakeries.
 
-Fondazione Prada occupies a former distillery at Largo Isarco 2, where you can see its gold-leafed building before the show if you arrive early. Its opening hours change, so the foundation's own site has the current schedule.
+Fondazione Prada occupies a former distillery at Largo Isarco 2, known for its gold-leafed building, and makes an easy stop on the afternoon of the show. Its opening hours change, so the foundation's own site has the current schedule.
 
 From Lodi T.I.B.B., take the M3 to Duomo for the cathedral and the Galleria Vittorio Emanuele II. That fills a morning if you're staying an extra night before heading on to the next city on the tour.

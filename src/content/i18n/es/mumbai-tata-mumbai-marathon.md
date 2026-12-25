@@ -7,7 +7,7 @@ description: El 17 de enero de 2027 se celebra en Bombay la 22.ª edición del M
 quickAnswer: 'El 17 de enero de 2027 se celebra en Bombay la 22.ª edición del Maratón Tata de Bombay (Tata Mumbai Marathon). El maratón sale de la estación Chhatrapati Shivaji Maharaj Terminus (CSMT) y el medio maratón suele salir de Mahim Reti Bunder. No se venden entradas: para correr hay que inscribirse en la web oficial de la carrera, gestionada por la organizadora Procam International. Seguir la prueba desde la calle es gratis, y el lugar clásico para hacerlo es Marine Drive.'
 faq:
   - q: ¿Cuándo se celebra el Maratón Tata de Bombay 2027?
-    a: La 22.ª edición tendrá lugar en Bombay el domingo 17 de enero de 2027. Las salidas se dan a primera hora de la mañana, antes de que aprieten el calor y la humedad.
+    a: La cita de la 22.ª edición es en Bombay el domingo 17 de enero de 2027. Las salidas se dan a primera hora de la mañana, antes de que aprieten el calor y la humedad.
   - q: ¿Cómo se consigue una entrada o un dorsal?
     a: Los corredores se inscriben en la web oficial del Maratón Tata de Bombay, a cargo de la organizadora Procam International, donde figuran las categorías, las condiciones de inscripción y las cuotas. El público no necesita entrada para ver la carrera desde la calle.
   - q: ¿Dónde están la salida y la meta?

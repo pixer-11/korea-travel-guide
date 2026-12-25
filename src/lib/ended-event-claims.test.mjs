@@ -346,6 +346,9 @@ test('an instruction the reader can no longer act on is flagged', () => {
     // Still advice: the trip TO the event.
     'Read the race rules before travelling to Kuala Lumpur.',
     'Confirm your bib number before you go.',
+    'Plan your route on the official metro app.',
+    'Check the seat plan before you book.',
+    'Look up the last train before going in.',
   ]) assert.ok(ADVICE_IMPERATIVE.test(s), s);
 });
 
@@ -365,6 +368,9 @@ test('the record of what was planned, and evergreen facts, are not advice', () =
     // The trip home, after the event (Kuala Lumpur marathon, 10-05).
     'Faster runners sometimes treat the shorter Saturday races as a shakeout before travelling home.',
     'Many runners rest a day before going back.',
+    'The organiser publishes ticket tiers, door times and the seat plan on its official site.',
+    'Messe Berlin publishes the dates, hall plan and ticket links on its official site.',
+    'She fronted the band Kongxiangjia before going solo.',
   ]) assert.ok(!ADVICE_IMPERATIVE.test(s), s);
 });
 

@@ -73,7 +73,7 @@ Fans from other cities usually stay along Line 1. If you're staying near Gongzhu
 
 ## Damai, ID cards and the door
 
-Damai is the ticketing platform for this concert. Tickets go on sale there, and the listing carries several price tiers. Large Chinese arena concerts run on real-name ticketing. Each ticket is linked to one person's ID, and staff at the gate may match the ticket to that document.
+Damai is the ticketing platform for this concert, and its listing carries several price tiers. Large Chinese arena concerts run on real-name ticketing. Each ticket is linked to one person's ID, and staff at the gate may match the ticket to that document.
 
 For a foreign fan, the document is the passport. Visitors without a Chinese ID usually register on Damai with their passport details and bring that same passport to the venue. A screenshot or a photocopy is a risk not worth taking. Resale through unofficial channels is the usual way people end up with a ticket in someone else's name, and that ticket can be refused at the door.
 

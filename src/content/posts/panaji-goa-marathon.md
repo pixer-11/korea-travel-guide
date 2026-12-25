@@ -52,7 +52,7 @@ El Shaddai Charitable Trust organises the race. The trust works with vulnerable 
 
 ## Venue, distances and entries
 
-The official Goa Marathon website has the race details, and it is the page to check again before you travel. For 2027 it lists:
+The official Goa Marathon website has the race details. For 2027 it lists:
 
 - **Date:** Sunday, 24 January 2027
 - **Start and finish:** SAG Ground, Campal, Panaji

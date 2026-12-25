@@ -3,8 +3,8 @@ lang: es
 slug: hong-kong-standard-chartered-hong-kong-marathon
 srcHash: '653f42bac7c8'
 title: 'Maratón Standard Chartered de Hong Kong: fechas, entradas y sede (Hong Kong)'
-description: El Maratón Standard Chartered de Hong Kong se celebrará el 17 de enero de 2027.
-quickAnswer: El Maratón Standard Chartered de Hong Kong se celebrará el 17 de enero de 2027. Esta edición reparte la cifra récord de 78.000 dorsales entre el maratón, el medio maratón y la prueba de 10 km. Aquí, «entradas» significa inscripciones para correr. La salida se da en Tsim Sha Tsui y la meta está en el Parque Victoria (Victoria Park), en Causeway Bay. Verla desde la acera no cuesta nada, y los alrededores del Parque Victoria son el lugar más cómodo para ver llegar a los corredores.
+description: La fecha del Maratón Standard Chartered de Hong Kong es el 17 de enero de 2027.
+quickAnswer: La fecha del Maratón Standard Chartered de Hong Kong es el 17 de enero de 2027. Esta edición reparte la cifra récord de 78.000 dorsales entre el maratón, el medio maratón y la prueba de 10 km. Aquí, «entradas» significa inscripciones para correr. La salida se da en Tsim Sha Tsui y la meta está en el Parque Victoria (Victoria Park), en Causeway Bay. Verla desde la acera no cuesta nada, y los alrededores del Parque Victoria son el lugar más cómodo para ver llegar a los corredores.
 faq:
   - q: ¿Cuándo se celebra el Maratón Standard Chartered de Hong Kong en 2027?
     a: El domingo 17 de enero de 2027. El maratón, el medio maratón y la prueba de 10 km salen de Tsim Sha Tsui y terminan en el Parque Victoria, en Causeway Bay.

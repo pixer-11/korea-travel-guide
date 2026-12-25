@@ -20,7 +20,7 @@ faq:
 
 Junto a Anhalter Bahnhof, sobre los antiguos terrenos ferroviarios, se alza una cubierta blanca terminada en punta. Dentro, la luz se concentra en un único rectángulo verde. Durante una semana cada invierno, el pabellón en forma de carpa del Tempodrom se convierte en una de las salas más ruidosas del snooker entre tiro y tiro, y en una de las más silenciosas mientras se juega.
 
-El German Masters es un torneo profesional puntuable para el ranking del World Snooker Tour. La edición de 2027 se celebrará del **25 al 31 de enero de 2027** y tendrá de nuevo como sede el Tempodrom de Berlín.
+El German Masters es un torneo profesional puntuable para el ranking del World Snooker Tour. Las fechas de la edición de 2027 son del **25 al 31 de enero de 2027** y la sede es de nuevo el Tempodrom de Berlín.
 
 ## Una carpa sobre el tapete
 

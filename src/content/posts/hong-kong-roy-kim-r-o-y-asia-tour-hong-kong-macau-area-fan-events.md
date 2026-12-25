@@ -62,7 +62,7 @@ Two sellers handle this show:
 - **Cityline**, online at cityline.com
 - **Damai** (大麥), through its app
 
-General sale opened on October 21, 2026, so check what is left before you book a flight or a hotel. Every ticket is for a seat and there is no standing area. A ticket bought on the resale market can turn out to be invalid at the door.
+General sale opened on October 21, 2026, more than two months ahead of the show, so a flight booked without a ticket in hand is a gamble. Every ticket is for a seat and there is no standing area. A ticket bought on the resale market can turn out to be invalid at the door.
 
 ## MacPherson Stadium and Mong Kok Stadium are two places
 

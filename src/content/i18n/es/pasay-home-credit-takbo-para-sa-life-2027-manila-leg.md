@@ -3,11 +3,11 @@ lang: es
 slug: pasay-home-credit-takbo-para-sa-life-2027-manila-leg
 srcHash: 'f65630df40a9'
 title: 'Home Credit Takbo Para sa Life 2027, etapa de Manila: fechas, inscripciones y sede (Pasay)'
-description: La etapa de Manila de la Home Credit Takbo Para sa Life 2027 se celebra el 17 de enero de 2027 en el SM MOA Complex de Pasay, con recorridos de 16K, 10K, 5K y 3K.
-quickAnswer: La etapa de Manila de la Home Credit Takbo Para sa Life 2027 se celebra el 17 de enero de 2027 en el SM MOA Complex de Pasay, con recorridos de 16K, 10K, 5K y 3K. Los enlaces de inscripción y los detalles de la prueba se publican en los canales oficiales del organizador. Para llegar a este complejo junto a la bahía, la mayoría de los corredores recurre a Grab o al autobús EDSA Carousel.
+description: La cita para la etapa de Manila de la Home Credit Takbo Para sa Life 2027 es el 17 de enero de 2027 en el SM MOA Complex de Pasay, con recorridos de 16K, 10K, 5K y 3K.
+quickAnswer: La cita para la etapa de Manila de la Home Credit Takbo Para sa Life 2027 es el 17 de enero de 2027 en el SM MOA Complex de Pasay, con recorridos de 16K, 10K, 5K y 3K. Los enlaces de inscripción y los detalles de la prueba se publican en los canales oficiales del organizador. Para llegar a este complejo junto a la bahía, la mayoría de los corredores recurre a Grab o al autobús EDSA Carousel.
 faq:
   - q: ¿Cuándo y dónde se celebra la etapa de Manila de la Home Credit Takbo Para sa Life 2027?
-    a: Se celebra el 17 de enero de 2027 en el SM MOA Complex de Pasay, a orillas de la bahía de Manila.
+    a: La fecha es el 17 de enero de 2027 y la sede es el SM MOA Complex de Pasay, a orillas de la bahía de Manila.
   - q: ¿Qué distancias pueden elegirse?
     a: 'Hay cuatro: 16K, 10K, 5K y 3K. La de 3K resulta idónea para familias y caminantes, mientras que la de 16K es la más larga.'
   - q: ¿Cómo se llega al SM MOA Complex para una salida antes del amanecer?

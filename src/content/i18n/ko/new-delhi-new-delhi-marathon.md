@@ -3,8 +3,8 @@ lang: ko
 slug: new-delhi-new-delhi-marathon
 srcHash: '2046282ace6e'
 title: '뉴델리 마라톤: 일정, 티켓, 장소 (뉴델리)'
-description: 뉴델리 마라톤 2027은 2027년 2월 28일 일요일, 뉴델리 자와할랄 네루 스타디움(Jawaharlal Nehru Stadium)을 거점으로 열립니다. 풀코스, 하프, 10km, 5km 부문이 있습니다.
-quickAnswer: 뉴델리 마라톤 2027은 2027년 2월 28일 일요일, 뉴델리 자와할랄 네루 스타디움(Jawaharlal Nehru Stadium)을 거점으로 열립니다. 제12회 대회이며 풀코스, 하프, 10km, 5km 부문이 있습니다. 마라톤에서는 참가 신청이 티켓에 해당하며, 공식 사이트(newdelhimarathon.com)에 연결된 마이사마이(MySamay)에서 접수합니다. 바이올렛 라인의 JLN 스타디움역이 경기장 바로 옆에 있습니다.
+description: 뉴델리 마라톤 2027의 대회일은 2027년 2월 28일 일요일이며, 거점은 뉴델리 자와할랄 네루 스타디움(Jawaharlal Nehru Stadium)입니다. 풀코스, 하프, 10km, 5km 부문이 있습니다.
+quickAnswer: 뉴델리 마라톤 2027의 대회일은 2027년 2월 28일 일요일이며, 거점은 뉴델리 자와할랄 네루 스타디움(Jawaharlal Nehru Stadium)입니다. 제12회 대회이며 풀코스, 하프, 10km, 5km 부문이 있습니다. 마라톤에서는 참가 신청이 티켓에 해당하며, 공식 사이트(newdelhimarathon.com)에 연결된 마이사마이(MySamay)에서 접수합니다. 바이올렛 라인의 JLN 스타디움역이 경기장 바로 옆에 있습니다.
 faq:
   - q: 뉴델리 마라톤 2027은 언제 열리나요?
     a: 2027년 2월 28일 일요일입니다. 공식 명칭은 코그니전트 뉴델리 마라톤(Cognizant New Delhi Marathon)이며, 2027년 대회는 제12회입니다. 출발 시각과 코스 지도는 주최 측이 공식 사이트(newdelhimarathon.com)에 공개합니다.

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: gisborne-first-light-marathon-gisborne
-srcHash: 'a0d782ff8c62'
+srcHash: '44ae99bdb882'
 title: 'First Light Marathon Gisborne: fechas, inscripciones y sede (Gisborne)'
 description: La fecha del First Light Marathon Gisborne es el sábado 23 de enero de 2027. La carrera se disputa en Gisborne, en la costa este de la Isla Norte de Nueva Zelanda.
 quickAnswer: La fecha del First Light Marathon Gisborne es el sábado 23 de enero de 2027, en Gisborne, en la costa este de la Isla Norte de Nueva Zelanda. El maratón, el medio maratón y la carrera popular de 6km salen y terminan junto al Midway Surf Club, frente a la playa. Quienes vienen del extranjero solo pueden inscribirse con el paquete turístico de cinco días de la organización, y la web oficial fija el 18 de noviembre de 2026 como último día para apuntarse. La mayoría de los visitantes llega en avión al aeropuerto de Gisborne desde Auckland o Wellington.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Dónde está la salida de la carrera?
     a: Las tres distancias salen y terminan en el paseo situado junto al Midway Surf Club, en 40 Centennial Marine Drive.
   - q: ¿Pueden inscribirse corredores del extranjero?
-    a: Solo con el paquete turístico de cinco días de la organización, del 21 al 25 de enero de 2027. La inscripción sin paquete es para residentes en Nueva Zelanda. La web oficial fija el 18 de noviembre de 2026 como último día, aunque su portada sigue anunciando inscripciones abiertas, así que conviene preguntar a la organización antes de comprar los vuelos.
+    a: Solo con el paquete turístico de cinco días de la organización, del 21 al 25 de enero de 2027. La inscripción sin paquete es para residentes en Nueva Zelanda. La web oficial fija el 18 de noviembre de 2026 como último día, aunque su portada siguió anunciando inscripciones abiertas después de esa fecha. Solo la organización puede confirmar si admite plazas tardías.
   - q: ¿Cómo se llega a Gisborne?
     a: La mayoría de los visitantes llega en avión al aeropuerto de Gisborne, con vuelos de Air New Zealand desde Auckland y Wellington. Por carretera, la State Highway 2 llega desde Napier pasando por Wairoa, en unas tres horas, o desde Ōpōtiki atravesando la garganta de Waioeka. No hay tren de pasajeros.
   - q: ¿Qué tiempo hace en Gisborne a finales de enero?
@@ -54,7 +54,7 @@ La inscripción funciona de otra manera que en la mayoría de los maratones urba
 
 - **Quienes vienen del extranjero** deben reservar el paquete turístico de cinco días de la organización, del 21 al 25 de enero.
 - **Quienes residen en Nueva Zelanda** pueden inscribirse solo en la carrera. La bolsa del corredor se entrega en el surf club el viernes 22 de enero, de 18:00 a 20:00.
-- **El plazo**, según la web oficial, terminó el miércoles 18 de noviembre de 2026. Su portada sigue anunciando inscripciones abiertas, así que conviene preguntar a la organización antes de comprar los vuelos.
+- **El plazo**, según la web oficial, terminó el miércoles 18 de noviembre de 2026. Su portada siguió anunciando inscripciones abiertas después de esa fecha, de modo que solo la organización puede confirmar si admite plazas tardías.
 
 Antes de que salga el sol refresca, y la organización recomienda ropa de abrigo para la espera en la salida. Los corredores que vienen de fuera suelen alojarse cerca del paseo marítimo o en el centro, dos zonas llanas a las que se llega a pie desde casi cualquier punto de la ciudad.
 

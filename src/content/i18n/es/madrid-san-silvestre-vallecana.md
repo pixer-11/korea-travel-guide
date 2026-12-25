@@ -20,7 +20,7 @@ faq:
 
 ## Diez kilómetros para despedir el año
 
-En Madrid, el año se despide con un dorsal. Cada 31 de diciembre la San Silvestre Vallecana se adueña de las calles de la ciudad, y la edición de 2026 tendrá lugar el 31 de diciembre de 2026. Decenas de miles de corredores aficionados comparten asfalto con atletas de élite, lo que la convierte en una de las carreras en ruta más conocidas de España.
+En Madrid, el año se despide con un dorsal. Cada 31 de diciembre la San Silvestre Vallecana se adueña de las calles de la ciudad, y la fecha de la edición de 2026 es el 31 de diciembre de 2026. Decenas de miles de corredores aficionados comparten asfalto con atletas de élite, lo que la convierte en una de las carreras en ruta más conocidas de España.
 
 La jornada se divide en dos pruebas:
 

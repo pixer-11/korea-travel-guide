@@ -3,8 +3,8 @@ lang: es
 slug: milan-aespa-synk-compl-xity-world-tour
 srcHash: '057ed46fc598'
 title: 'aespa SYNK: COMPLÆXITY World Tour en Milán: fecha, entradas y recinto'
-description: 'La gira SYNK: COMPLÆXITY World Tour de aespa llega a Milán el 29 de enero de 2027. El concierto se celebrará en el Unipol Dome de Santa Giulia y será el primero del grupo en Italia.'
-quickAnswer: 'La gira SYNK: COMPLÆXITY World Tour de aespa llega a Milán el 29 de enero de 2027. El concierto, que tendrá lugar en el Unipol Dome de Santa Giulia, será el primero que el grupo ofrezca en Italia. Tome la línea amarilla M3 del metro o el tren hasta Milano Rogoredo y, desde allí, el autobús lanzadera del concierto o camine unos 25 minutos hasta el pabellón. Conviene ir preparado, porque a finales de enero las noches milanesas son frías.'
+description: 'La gira SYNK: COMPLÆXITY World Tour de aespa llega a Milán el 29 de enero de 2027. El concierto, el primero del grupo en Italia, tiene como sede el Unipol Dome de Santa Giulia.'
+quickAnswer: 'La gira SYNK: COMPLÆXITY World Tour de aespa llega a Milán el 29 de enero de 2027. El concierto, con sede en el Unipol Dome de Santa Giulia, es el primero del grupo en Italia. Tome la línea amarilla M3 del metro o el tren hasta Milano Rogoredo y, desde allí, el autobús lanzadera del concierto o camine unos 25 minutos hasta el pabellón. Conviene ir preparado, porque a finales de enero las noches milanesas son frías.'
 faq:
   - q: ¿Cuándo y dónde actúa aespa en Milán?
     a: El 29 de enero de 2027, en el Unipol Dome. El recinto se encuentra en el barrio de Santa Giulia, en el sureste de Milán, junto a Rogoredo. Será el primer concierto del grupo en Italia.

@@ -4,7 +4,7 @@ slug: milan-aespa-synk-compl-xity-world-tour
 srcHash: '057ed46fc598'
 title: 'aespa「SYNK: COMPLÆXITY」世界巡演米兰站：日期、门票与场馆指南'
 description: '2027年1月29日，aespa「SYNK: COMPLÆXITY」世界巡演将登陆米兰圣朱利亚（Santa Giulia）的Unipol Dome。这一晚的门票对应的是组合在意大利的首场演出。'
-quickAnswer: '2027年1月29日，aespa「SYNK: COMPLÆXITY」世界巡演将在米兰圣朱利亚（Santa Giulia）的Unipol Dome开唱。这一晚的门票对应的是组合在意大利的首场演出。乘地铁M3黄线或火车到米兰罗戈雷多站（Milano Rogoredo），再换乘演出日专线接驳车或步行约25分钟即可到达场馆。一月下旬的米兰夜晚寒意逼人，出门记得做好保暖。'
+quickAnswer: 'aespa「SYNK: COMPLÆXITY」世界巡演的演出日期为2027年1月29日，地点在米兰圣朱利亚（Santa Giulia）的Unipol Dome。这一晚的门票对应的是组合在意大利的首场演出。乘地铁M3黄线或火车到米兰罗戈雷多站（Milano Rogoredo），再换乘演出日专线接驳车或步行约25分钟即可到达场馆。一月下旬的米兰夜晚寒意逼人，出门记得做好保暖。'
 faq:
   - q: aespa米兰演唱会的时间和地点是？
     a: 2027年1月29日，地点是Unipol Dome。场馆位于米兰东南部的圣朱利亚区，紧挨罗戈雷多（Rogoredo）。这是组合在意大利的首场演出。
@@ -20,7 +20,7 @@ faq:
 
 ## aespa的意大利首秀之夜
 
-2027年1月29日，aespa将在意大利迎来首场演出。随着「SYNK: COMPLÆXITY」世界巡演的推进，这支来自SM娱乐的四人女团（Karina、Giselle、Winter、Ningning）将在米兰Unipol Dome唱响仅此一晚的专场。在一个国家的首场演出，往往会吸引伦巴第大区以外的大批MY（aespa粉丝）专程赶来。届时预计会有来自都灵、博洛尼亚、罗马的粉丝，还会有不少人从瑞士越境而来。
+aespa在意大利的首场演出日期是2027年1月29日。随着「SYNK: COMPLÆXITY」世界巡演的推进，这支来自SM娱乐的四人女团（Karina、Giselle、Winter、Ningning）将在米兰Unipol Dome唱响仅此一晚的专场。在一个国家的首场演出，往往会吸引伦巴第大区以外的大批MY（aespa粉丝）专程赶来。届时预计会有来自都灵、博洛尼亚、罗马的粉丝，还会有不少人从瑞士越境而来。
 
 ## 圣朱利亚的新场馆
 

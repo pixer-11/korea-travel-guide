@@ -3,8 +3,8 @@ lang: ja
 slug: funabashi-illit-live-tour-press-start
 srcHash: 'b6e655784244'
 title: ILLIT Live Tour "PRESS START♥︎"：日程・チケット・会場ガイド（船橋）
-description: ILLITのライブツアー「PRESS START♥︎」は、2026年12月23日〜27日に千葉県船橋市のLaLa arena TOKYO-BAYで開催されます。会期中は複数日の公演が組まれています。
-quickAnswer: ILLITのライブツアー「PRESS START♥︎」は、2026年12月23日〜27日に千葉県船橋市のLaLa arena TOKYO-BAYで開催されます。会期中は複数日の公演が組まれています。会場はJR京葉線の南船橋駅から徒歩約10分です。東京駅からは25分ほどで着きます。
+description: ILLITのライブツアー「PRESS START♥︎」の日程は2026年12月23日〜27日、会場は千葉県船橋市のLaLa arena TOKYO-BAYです。会期中は複数日の公演が組まれています。
+quickAnswer: ILLITのライブツアー「PRESS START♥︎」の日程は2026年12月23日〜27日、会場は千葉県船橋市のLaLa arena TOKYO-BAYです。会期中は複数日の公演が組まれています。会場はJR京葉線の南船橋駅から徒歩約10分です。東京駅からは25分ほどで着きます。
 faq:
   - q: ILLITの「PRESS START♥︎」ツアー船橋公演はいつ、どこで開催されますか？
     a: 2026年12月23日〜27日に複数日の公演があります。会場は千葉県船橋市にある約10,000席のアリーナ、LaLa arena TOKYO-BAYです。

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: panaji-goa-marathon
-srcHash: 'd18913664147'
+srcHash: '12fb8360a747'
 title: 'Maratón de Goa: fechas, inscripciones y sede (Panaji)'
 description: La Maratón de Goa 2027 es el domingo 24 de enero de 2027, con salida y meta en el SAG Ground de Campal, en Panaji. El plazo de inscripción termina el 15 de enero.
 quickAnswer: La Maratón de Goa 2027 es el domingo 24 de enero de 2027. La salida y la meta están en el SAG Ground de Campal, en Panaji, y el plazo de inscripción termina el 15 de enero. La organiza El Shaddai Charitable Trust, una entidad benéfica de Goa dedicada a la infancia. La mayoría de los corredores llegados de otros estados se alojan en Panaji o en sus alrededores y aprovechan la carrera para empezar un fin de semana largo.
@@ -26,7 +26,7 @@ Detrás de la organización está El Shaddai Charitable Trust. Esta fundación t
 
 ## Sede, distancias e inscripciones
 
-Los detalles de la prueba figuran en la web oficial de la Maratón de Goa, que es la referencia a la que recurren los corredores antes de viajar. Para 2027 recoge lo siguiente:
+Los detalles de la prueba figuran en la web oficial de la Maratón de Goa. Para 2027 recoge lo siguiente:
 
 - **Fecha:** domingo 24 de enero de 2027
 - **Salida y meta:** SAG Ground, Campal, Panaji

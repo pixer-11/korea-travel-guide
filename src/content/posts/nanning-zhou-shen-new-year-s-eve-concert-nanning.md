@@ -55,7 +55,7 @@ Guangxi Sports Center Main Stadium is the venue. It is the largest stadium in Gu
 
 The stadium hosted the China Cup international football tournament in 2017–2019. Its stands curve up beneath a white, wing-like roof, so the upper tiers sit high and far from the stage. A section's height matters more to the view than its distance from the front.
 
-Metro Line 4 is the easiest way there. Sports Center West and Sports Center East are both a short walk from the stadium, and buses 26, 68 and 702 stop nearby. The countdown show ends after midnight, later than the usual last trains, so look up Nanning Metro's notice for December 31 before you go.
+Metro Line 4 is the easiest way there. Sports Center West and Sports Center East are both a short walk from the stadium, and buses 26, 68 and 702 stop nearby. The countdown show ends after midnight, later than the usual last trains. Nanning Metro posts its December 31 hours in a separate notice.
 
 Roads around the sports centre slow to a crawl after a concert. Fans who use ride-hailing apps such as DiDi usually walk a few blocks away from the stadium and call a car from there.
 
