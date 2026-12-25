@@ -43,6 +43,10 @@ export const SELF_TALK = [
 // Where the fact was read, instead of the fact. "Google Maps puts the pin on
 // the wrong side of the river" is about the trip and stays: only opening
 // hours and reviews are asked about.
+const TIME = '\\b\\d{1,2}(?::\\d\\d)?\\s?(?:am|pm)\\b';
+const DOOR = '\\b(?:open|opens|opening|clos(?:e|es|ed|ing)|shut|shuts|hours|lock-out)\\b';
+const WEEKDAY = '\\b(?:mon|tues|wednes|thurs|fri|satur|sun)days?\\b';
+const WEEK = 'week\\b(?![\'’]s (?:schedule|programme|program|menu|listings?|line-?up|plan|timetable))';
 export const SOURCE_TALK = [
   '\\beditorial (?:summary|description|note)\\b',
   '\\bBestTime\\b',
@@ -51,7 +55,21 @@ export const SOURCE_TALK = [
   '\\bGoogle(?: Maps| Places)?(?:[\'’]s listing| listing)? (?:currently |now |also |still )?(?:lists?|shows?|gives?|says|records|files|has|marks|puts)\\b[^.!?\\n]{0,70}\\b(?:hours|open|opens|opening|closed|closes|closing|rat(?:ed|ing)|reviews?)\\b',
   '\\b(?:the|this|its|this week[\'’]s|the current)(?: Google)? listing (?:currently |now |also )?(?:says|shows|describes|gives|lists|puts|notes|calls|names)\\b(?! (?:which|whether))',
   '\\b(?:its|the|their|currently) listed (?:opening )?hours\\b',
+  // "check the Google listing before you go", "these are the hours Google shows right now"
+  '\\bGoogle(?: Maps)?(?:[\'’]s)? listing\\b',
+  '\\bhours\\b[^.!?\\n]{0,40}\\bGoogle\\b[^.!?\\n]{0,20}\\b(?:shows?|lists?|gives?|has)\\b',
+  // The writer is shown one week of hours and used to say so. "The desk has this
+  // week's schedule" is a tip and stays, and so does "the band plays here this week".
+  `${DOOR}[^.!?\\n]{0,70}\\b(?:this|the current) ${WEEK}`,
+  `\\b(?:this|the current) ${WEEK}(?:['’]s)?[^.!?\\n]{0,70}(?:${DOOR}|${TIME})`,
 ].map((s) => new RegExp(s, 'i'));
+
+// A heading is read as a promise. "The 9pm advantage" stood over a museum that
+// shuts at 8 and "Beating the 4pm weekday close" over a cathedral that is open
+// all day (2026-12-25: 92 such headings in 91 guides to places, most of them made
+// from one odd day in one week's list or from the first hour of a forecast). Only
+// in a guide to a place: "Saturday 8pm: the final" is what an event page is for.
+const HOUR_HEADING = new RegExp(`${TIME}|${WEEKDAY}[^\\n]{0,40}${DOOR}|${DOOR}[^\\n]{0,40}${WEEKDAY}|${WEEKDAY}[^\\n]{0,12}\\b(?:rule|problem|trap|window|gap|catch|exception|half-hour)\\b`, 'i');
 
 const ALL = [...SELF_TALK, ...SOURCE_TALK];
 
@@ -61,8 +79,14 @@ export function selfTalkMatch(sentence) {
   return null;
 }
 
-/** Every such sentence in a draft, with the paragraph it sits in (lib/sentence-swap). */
-export const selfTalkItems = (out) => sentencesOf(out, (s) => Boolean(selfTalkMatch(s)));
+/** The clock time or closing day a heading promises, or null. */
+export const hourHeading = (heading) => String(heading ?? '').match(HOUR_HEADING)?.[0].trim() ?? null;
+
+/**
+ * Every such sentence in a draft, with the paragraph it sits in (lib/sentence-swap),
+ * and in a guide to a place every heading that carries an hour.
+ */
+export const selfTalkItems = (out, { event = false } = {}) => sentencesOf(out, (s, heading) => Boolean(selfTalkMatch(s) || (heading && !event && hourHeading(s))));
 
 /**
  * The one small request: only the sentences, with their paragraphs.
@@ -76,6 +100,8 @@ For every number, give the sentence that should stand in its place:
 - Say only what is true of the place or useful on the day, taken from the sentence or its paragraph. Add nothing: no new fact, name, time or number.
 - Something nobody knows is simply not mentioned. If the sentence tells readers where to find it (the gate, the venue's Instagram, the official site), keep that ${event ? 'as a fact, never as an instruction: "The organiser publishes the running order on its site."' : 'as a plain tip: "Check its Instagram for the day\'s hours."'}
 - A fact is stated as the fact, not as something read somewhere: "Google currently lists it as open 9am to 5pm" becomes "It opens at 9am and closes at 5pm".
+- The guide is read for years: "this week" is never in it, and what is true of one week only is left out.
+- A heading (a paragraph that starts with #) that carries a clock time or a closing day becomes a heading about the same section without it: "Beating the 4pm weekday close" becomes "When the doors are open". When the hour is the sight itself (a sunrise, a drum roll at midnight), give the heading back unchanged.
 - Do not repeat what another sentence of the paragraph already says. If nothing useful is left, give an empty string and the sentence is cut.
 - If a sentence really is about the place and only looks like the others, give it back unchanged.
 - Keep any markdown (bold, links) that still applies.${style ? `\n- ${style}` : ''}${event ? `\n- ${event}` : ''}
@@ -86,5 +112,5 @@ ${sentenceList(items)}`;
 /** Put the replacements in; one that still talks about the guide is refused. `facts`: names a replacement may use. */
 export const applySelfTalk = (out, items, answers, { refuse = () => null, facts = '' } = {}) => applySentences(out, items, answers, {
   facts,
-  refuse: (text, item) => { const still = selfTalkMatch(text); return still ? `still talks about the guide ("${still}")` : doorsTurned(text, item.sentence) ?? refuse(text, item); },
+  refuse: (text, item) => { const still = selfTalkMatch(text) ?? (item.heading ? hourHeading(text) : null); return still ? `still talks about the guide ("${still}")` : doorsTurned(text, item.sentence) ?? refuse(text, item); },
 });

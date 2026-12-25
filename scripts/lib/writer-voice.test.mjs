@@ -88,3 +88,16 @@ test('프롬프트가 측정된 AI 상투어를 이름으로 금지한다', () =
   }
   assert.match(SRC, /BANNED/, '금지 목록 자체가 사라졌다');
 });
+
+// 2026-12-25: 알마티 여섯 편을 공식 누리집과 맞춰 보니 절 두 개가 통째로 거짓이었다.
+// "이번 주 시간표"라고 건넨 말이 글에 그대로 새었고, 한 주의 별난 하루가 제목이
+// 되었고, 이름의 뜻을 짐작한 말이 사실처럼 실렸다. 지시문에서 빠지면 다시 태어난다.
+test('한 주의 시간표가 글에 새지 않고, 별난 하루가 제목이 되지 않고, 이름을 풀이하지 않는다', () => {
+  assert.doesNotMatch(SRC, /schedule for THIS WEEK/, '"이번 주 시간표"라는 말을 다시 건네고 있다');
+  assert.match(SRC, /Never write "this week", "currently", "at the moment"/);
+  assert.match(SRC, /never build a heading, a section or a plan for the visit on it, nor on the first hour of the crowd data/);
+  assert.match(SRC, /no H2 carries a clock time or a closing day/);
+  assert.match(SRC, /The NAME is a name, not a fact about the place/);
+  // 계절 따라 바뀌는 곳에 닫는 시각을 적지 말라는 옛 규칙은 그대로다
+  assert.match(SRC, /for these give NO closing time at all/);
+});

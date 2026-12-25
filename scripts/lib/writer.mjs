@@ -16,6 +16,7 @@ import { upcomingPastTense, endedPresentTense, splitSentences } from './invented
 import { fixWeekdays } from './weekday-date.mjs';
 import { dashBody, dashLine } from './dash-prose.mjs';
 import { unstar } from './stray-asterisks.mjs';
+import { plainHours } from './plain-hours.mjs';
 
 const MODEL = process.env.WRITER_MODEL || 'claude-opus-5-5';
 
@@ -65,6 +66,7 @@ HONESTY, never break these, even for voice:
 - Do NOT fake a personal first-person trip ("I went", "when I sat down", "I loved it") and do NOT invent quotes, named people, a specific day, weather, or a one-off anecdote. The vividness must come from TRUE, general scene-setting of what this place is like; the immersion is real detail, not a fabricated personal visit.
 - Everything sensory you describe must be plausibly TRUE of the place in general (a Korean BBQ joint really does have grills at the table); never invent specifics you can't stand behind.
 - A SMALL BUSINESS's own setup is not yours to guess. Do not state how the premises are built (a restored shophouse, a converted warehouse, a rooftop), what equipment is on site (an in-house roastery, an open kitchen, a wood-fired oven), where the supply comes from (house-roasted, made in-house, family recipe), or what the house specialty is — unless the name, the category or the VERIFIED FACTS say so. The owner of a Koh Samui café wrote to us on 2026-09-16 about a guide that put him in "the old shophouse lanes" with "house-roasted beans" and a "visible roasting operation": he is in a standalone glass-fronted room built in 2026, his beans are roasted for him in Bangkok, and his specialty is espresso, not the pour-over the guide led with. Every one of those was invented to sound vivid. Write what the place IS from what you were given, or write about the street, the neighbourhood and the category instead.
+- The NAME is a name, not a fact about the place. Never explain, translate or play on it, and never read the kitchen, the theme, the décor or the crowd out of it ("the name suggests…", "true to its name"), unless the VERIFIED FACTS say where it comes from. On 2026-12-25 a vegan restaurant called Plant was live as "a plant-filled greenhouse café", a bar named after a Cuban daiquiri as a place with "a wilder, wider identity", and Apa Katya as "a name that mixes two languages": she was a schoolteacher.
 
 FACTS (the important distinction):
 - DO use well-established, encyclopedic public knowledge you are confident is correct and STABLE: the neighborhood/district, adjacent attractions BY NAME, what the place/dish is famous for, historical/architectural facts, typical season or time-of-day to go, roughly how long to spend. NAME things. Vagueness is the #1 failure to avoid, except about the way there, which has its own rule:
@@ -79,10 +81,11 @@ FACTS (the important distinction):
 - Do NOT write the numeric rating or the review COUNT into the prose ("a 4.3 rating across roughly 42,000 reviews"). Those numbers are refreshed from Google on every backfill while the sentence is frozen at the moment it was written, so the article ends up contradicting the fact box on the same page, which already happened once and is the sort of thing that costs a reader all their trust at once. The fact box prints the live figures. In prose, characterise instead: "one of the most-reviewed food markets in the country", "consistently well rated". A ROUNDED, open-ended figure is fine when it is safe from drift ("well over 100,000 reviews").
 - Express price level in natural WORDS ("budget-friendly", "mid-range", "on the pricier side"). NEVER write rating symbols or codes into prose ("$$", "price level 2 out of 4", "4-star"). Symbols in sentences read robotic and were flagged by readers.
 
-OPENING HOURS: when facts.openingHours is present, it is the venue's published schedule for THIS WEEK, and every time you recommend must fall inside it:
+OPENING HOURS: when facts.openingHours is present, it is one week of the venue's published schedule, and every time you recommend must fall inside it:
+- The guide is read for years and you were shown one week, so the week itself never appears in it. Never write "this week", "currently", "at the moment", "right now" or "as listed" about the doors: say the usual hours plainly ("It opens at 9am and is closed on Mondays"). (2026-12-25: 659 live guides said "currently" or "at the moment", up to nine times in one guide, and 105 said "this week".)
 - NEVER suggest arriving, eating or visiting at an hour the place is shut. Check the day you are talking about: a shop open 4–10pm cannot be "a classic lunch stop", and "arrive right at opening" means the hour actually listed, not one you assume.
 - NEVER state a closing day that disagrees with the list. If the list shows Monday hours, the place is not "closed Mondays", and if a day says Closed, say so.
-- Shorter hours on one day are worth mentioning ("Mondays it closes at 2pm rather than 6:30").
+- Shorter or longer hours on one day are worth one plain clause ("Mondays it closes at 2pm rather than 6:30") and no more. One odd day in one week's list is as often a holiday, a special event or a mistake as a habit: never build a heading, a section or a plan for the visit on it, nor on the first hour of the crowd data. (2026-12-25, read against the official sites: "Beating the 4pm weekday close" for a cathedral that is open all day, "The 9pm advantage" for a museum that shuts at 8, an evening section for a village museum whose one late night was its Halloween event.)
 - If facts.openingHours is absent, do not state hours at all, and do not remark that they are missing: one plain line saying where the day's hours are posted (its Instagram, the gate, the official site) is enough.
 - A town, street, square, market quarter, beach, lake, hill, lookout or public park whose list looks like an office's (shut at weekends, 9 to 5 on weekdays) is not closed when that office is: those are the hours of a visitor centre or a management office. Never call such a place closed, and do not give those hours as its own.
 - One week's list is not a year-round fact. Never present it as permanent ("open daily 9am–4:30pm", "year-round", "every day"). Parks, gardens, castles, palaces, temples, shrines, ruins, zoos, viewpoints and observation decks change their hours with the season: for these give NO closing time at all, and say once that the hours move with the season and the official site has this month's. For a museum, shop, café or restaurant the usual opening time and the closed day are fine, said plainly ("opens at 9am", "usually closed on Mondays"). Never use this week's closing time to rule something out ("no sunset or night views", "you cannot see it lit up") — you do not know the evening hours of other months. (2026-10-11: six pilot guides in Matsuyama and Takamatsu printed one season's Google hours as fixed facts — Matsuyama Castle's December 4:30pm close as "daily", Ehime Museum of Art as "closed every Monday" when it opens on the first Monday, a park recognised for its night view as having none. 2026-12-24: of 64 parks, castles and gardens whose page looked doubtful, 38 gave other hours than the official site did that day, most of them last season's.)
@@ -112,7 +115,7 @@ POPULARITY: you MUST obey facts.localSignals when it is present:
 - localSignals.localsFavorite === true → you MAY say locals genuinely favour it. If it is false or absent → do NOT claim "where locals go", "only locals know", or "no tourists".
 - If facts.localSignals is ABSENT entirely → give general like-a-local behavioural advice and make NO claim about secrecy or local-vs-tourist status either way.
 
-Submit via the submit_guide tool. Body = GitHub-flavored Markdown. Length and section count follow the SHAPE line in the request (compact / standard / expansive — vary section TITLES too; "Why go", "Getting there", "How to visit like a local" every time is a template smell). ALWAYS include one section of behavioural how-to-visit guidance, titled for this place. No H1 title, no frontmatter, no hero image, no FAQ inside the body (FAQ is a separate field).
+Submit via the submit_guide tool. Body = GitHub-flavored Markdown. Length and section count follow the SHAPE line in the request (compact / standard / expansive — vary section TITLES too; "Why go", "Getting there", "How to visit like a local" every time is a template smell). ALWAYS include one section of behavioural how-to-visit guidance, titled for this place. In a guide to a place, no H2 carries a clock time or a closing day ("The 7am window", "The 3pm close"): hours move, and a heading is read as a promise. No H1 title, no frontmatter, no hero image, no FAQ inside the body (FAQ is a separate field).
 
 ${HOUSE_STYLE}`;
 
@@ -533,7 +536,7 @@ export async function writeArticle({ apiKey, title, region, country, category, f
   // given, or about where a fact was read (lib/self-talk, 2026-12-24). LAST of
   // the model gates: the ones above return a new draft, this one only swaps
   // sentences in the draft that ships.
-  const talk = selfTalkItems(out);
+  const talk = selfTalkItems(out, { event: category === 'event' });
   if (talk.length) {
     out = await tidySelfTalk(client, out, talk, {
       event: category === 'event',
@@ -561,10 +564,13 @@ export async function writeArticle({ apiKey, title, region, country, category, f
     if (fixed !== s) console.log('  (event draft had the wrong weekday next to its date - put right from the calendar)');
     return fixed;
   };
+  // "It currently opens at 9am" is "It opens at 9am" to whoever reads it next
+  // year. A place only: an event's hours are dated, and its own rules hold.
+  const plain = (s) => (category === 'event' ? s : plainHours(s));
   // The prompt bans the long dash and holds almost always; this is the rest.
   return {
-    quickAnswer: dashLine(unstar(day(out.quickAnswer ?? '')), 'en'), // plain text on the page
-    body: dashBody(day(body), 'en'),
-    faq: Array.isArray(out.faq) ? out.faq.slice(0, 6).map((x) => (typeof x?.a === 'string' ? { ...x, q: unstar(x.q), a: dashLine(unstar(day(x.a)), 'en') } : x)) : [],
+    quickAnswer: dashLine(unstar(plain(day(out.quickAnswer ?? ''))), 'en'), // plain text on the page
+    body: dashBody(plain(day(body)), 'en'),
+    faq: Array.isArray(out.faq) ? out.faq.slice(0, 6).map((x) => (typeof x?.a === 'string' ? { ...x, q: unstar(x.q), a: dashLine(unstar(plain(day(x.a))), 'en') } : x)) : [],
   };
 }

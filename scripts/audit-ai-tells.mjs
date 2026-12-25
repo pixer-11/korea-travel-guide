@@ -63,7 +63,7 @@ for (const f of readdirSync(DIR).filter((f) => f.endsWith('.md'))) {
   posts++;
   words += body.split(/\s+/).filter(Boolean).length;
   const fm = readFrontmatter(raw) ?? {};
-  const talk = selfTalkItems({ quickAnswer: fm.quickAnswer, body, faq: fm.faq }).length;
+  const talk = selfTalkItems({ quickAnswer: fm.quickAnswer, body, faq: fm.faq }, { event: fm.category === 'event' }).length;
   selfTalk += talk;
   if (talk) selfTalkPosts++;
   const found = countTells(body);
