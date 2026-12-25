@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: oskemen-imbeer
-srcHash: '48f5dae1156b'
+srcHash: '8d8a82b8afd9'
 title: 'Imbeer'': dónde comer en Oskemen (4.5★)'
-description: En el número 64 de Ulitsa Kazakhstan, en Oskemen, Imbeer' es un restaurante de precio medio que abre todos los días de 11:00 a medianoche y que recibe valoraciones altas y constantes de quienes lo descubren.
-quickAnswer: En el número 64 de Ulitsa Kazakhstan, en Oskemen, Imbeer' es un restaurante de precio medio que abre todos los días de 11:00 a medianoche y que recibe valoraciones altas y constantes de quienes lo descubren. Si busca una mesa tranquila, venga entre semana de 11:00 a 15:00, o el fin de semana de 11:00 a 13:00. Las noches de fin de semana, de 18:00 a 22:00, son el momento de más afluencia.
+description: Imbeer', en la calle Kazakhstan de Oskemen, reúne en una misma carta cocina de tandoor, shashlik y sushi, y abre hasta medianoche. 4.5★ (840 reseñas). Qué pedir, cuándo ir y cómo apañarse sin hablar ruso.
+quickAnswer: Imbeer' es un restaurante de precio medio en Ulitsa Kazakhstan 64, en Oskemen (Ust-Kamenogorsk). La carta mezcla carnes y panes hechos en tandoor con shashlik, sushi, platos chinos y algunos europeos, así que va bien a un grupo que no se pone de acuerdo. Abre todos los días de 11:00 a medianoche. Si quiere una mesa tranquila, vaya entre semana de 11:00 a 15:00. Las noches de fin de semana, de 18:00 a 22:00, son las de más gente.
 faq:
   - q: ¿Cuál es el momento más tranquilo para ir a Imbeer'?
     a: La mayor calma se encuentra entre semana, de 11:00 a 15:00. El fin de semana ese margen se reduce y va de 11:00 a 13:00. Procure no llegar un sábado o un domingo entre las 18:00 y las 22:00, que es cuando más gente hay.
@@ -18,61 +18,41 @@ faq:
     a: Sí, con algo de ayuda. Tanto la carta como el personal funcionan sobre todo en ruso, así que le será útil una aplicación que traduzca a partir de fotos. Para pedir la cuenta, aprenda «schyot, pozhaluysta». Las tarjetas y el pago con código QR de Kaspi se aceptan ampliamente.
 ---
 
-## Un juego de palabras en la calle Kazajistán
+El nombre es una broma que funciona en ruso. *Imbir'* significa jengibre, y el letrero de la puerta lo escribe Imbeer', con una cerveza (*beer*) escondida en medio. A la cocina también le gusta mezclar: de ella salen panes y carnes hechos en tandoor, brochetas, rollos de sushi y platos chinos.
 
-El chiste ya está en el nombre: Imbeer' parece jugar con «beer», que significa cerveza en inglés. El local ocupa el número 64 de Ulitsa Kazakhstan, una de las largas avenidas principales que atraviesan Oskemen. La mayoría de los visitantes conocen la ciudad como Ust-Kamenogorsk. Es la capital industrial de Kazajistán Oriental, y en ella el Ulba desemboca en el Irtish a los pies de las estribaciones del Altái.
+Está en los bajos de un bloque de viviendas de la calle Kazakhstan, una de las principales de Oskemen. La mayoría de quienes hablan ruso siguen llamando a la ciudad Ust-Kamenogorsk.
 
-Pocos viajeros llegan hasta aquí, y menos aún dan con este restaurante. Ahí reside precisamente su encanto. Se trata de un hallazgo discreto que goza de una sólida reputación entre los vecinos, con reseñas más constantes y favorables que ruidosas.
+## Qué pedir
 
-## Lo que el nombre revela y lo que calla
+- **Del tandoor.** El horno de barro es la especialidad de la cocina, y se puede ver trabajar a los cocineros. Hay una gran fuente variada pensada para compartir.
+- **Shashlik.** Brochetas de carne a la brasa, la elección segura en cualquier lugar de Kazajistán.
+- **Sushi y rollos.** Tienen su propio apartado, como en muchas cartas del país. Oskemen está casi tan lejos del mar como puede estarlo una ciudad, así que pida rollos horneados si el pescado crudo le da reparo.
+- **Para acompañar la cerveza.** Hay una carta de cervezas aparte, con tapas como aros de calamar en tempura.
 
-Por el nombre, cabe esperar cerveza en la mesa. Poco más se deduce de él, de modo que conviene llegar sin ideas preconcebidas. Figura como restaurante, no como bar, y sus precios se sitúan en un nivel medio. Una comida completa no le parecerá un derroche, pero tampoco tendrá aire de comedor popular.
+A mediodía, entre semana, pregunte por el *biznes-lanch*, el menú del día que comen los oficinistas de todo Kazajistán.
 
-Los clientes mantienen alta la puntuación, lo cual tiene su mérito en una ciudad de bloques soviéticos y cafeterías funcionales. Antes de decidir qué tipo de comida le apetece, eche un vistazo a la carta. Después, pida según la hora:
+## Cuándo ir
 
-- **A mediodía:** algo caliente y contundente, como suelen almorzar los habitantes de Oskemen.
-- **Por la noche:** platos para compartir en la mesa acompañados de bebida, tal como sugiere el nombre.
-- **A última hora:** algo más ligero antes de que la cocina vaya cerrando de cara a la medianoche.
+Imbeer' abre a las 11:00 y cierra a medianoche todos los días.
 
-## De once a medianoche: cómo elegir la hora
+- **Entre semana, de 11:00 a 15:00:** lo más tranquilo de la semana.
+- **Fines de semana, de 11:00 a 13:00:** también tranquilo, pero dura menos.
+- **Fines de semana, de 18:00 a 22:00:** las horas de más gente. Si prefiere evitarlas, llegue después de las 22:00. Aún tendrá tiempo antes de medianoche.
 
-El horario se recuerda sin esfuerzo. Imbeer' abre a las 11:00 y cierra a medianoche todos los días de la semana, también los fines de semana. Con un horario tan amplio, lo importante no es si estará abierto, sino cuándo le conviene ir.
+En las reseñas locales hay más quejas por la lentitud del servicio que por la comida. Con el local lleno, pida todo de una vez y no plato a plato.
 
-Los momentos tranquilos son previsibles:
+## Pedir sin hablar ruso
 
-- **Entre semana, de 11:00 a 15:00:** es la franja más sosegada de la semana, ideal para un almuerzo largo o para leer la carta con calma ayudándose de una aplicación de traducción.
-- **Fines de semana, de 11:00 a 13:00:** el periodo tranquilo es más corto, así que su oportunidad está en un desayuno tardío o en un almuerzo temprano.
-- **Fines de semana, de 18:00 a 22:00:** evite esta franja si quiere un rincón para usted solo. A esas horas las mesas se llenan y el comedor alcanza su máximo bullicio.
+La carta y el personal funcionan sobre todo en ruso. Una aplicación que traduzca a partir de fotos resuelve la carta, y señalar con el dedo también vale. Con tres frases basta para lo demás:
 
-Si le atrae el ambiente nocturno pero no las aglomeraciones, llegue un sábado después de las 22:00. Aún tendrá tiempo antes de la medianoche. Entre semana, por la noche, dispondrá de mucho más margen.
-
-## Pedir, pagar y saldar la cuenta
-
-En Oskemen, el ruso es la lengua de uso cotidiano, en mayor medida que en Almaty o Astaná. Cuente con que tanto la carta como el personal funcionen principalmente en ruso. Una aplicación que traduzca a partir de fotos le ayudará a descifrar la carta, y señalar con el dedo no tiene nada de descortés. Unas pocas palabras le abrirán muchas puertas:
-
-- **Zdravstvuyte:** hola; se dice al entrar.
+- **Zdravstvuyte:** hola, al entrar.
 - **Menyu, pozhaluysta:** la carta, por favor.
-- **Pivo:** cerveza; conviene saberlo en un local con semejante nombre.
-- **Schyot, pozhaluysta:** la cuenta, por favor. El personal no la traerá si no se la pide, ya que aquí es normal alargar la sobremesa.
+- **Schyot, pozhaluysta:** la cuenta, por favor. Nadie la traerá hasta que la pida.
 
-El pago funciona igual que en el resto de Kazajistán. Las tarjetas bancarias se aceptan ampliamente, y muchos vecinos pagan con el código QR de la aplicación Kaspi. Lleve algunos tenges por si el datáfono no funciona. Antes de dejar propina, compruebe si la cuenta incluye un cargo por servicio, algo habitual en los restaurantes kazajos. En ese caso, basta con redondear. Si no lo incluye, deje un poco en efectivo cuando el servicio haya sido bueno.
+Las tarjetas se aceptan en casi todas partes. La gente de allí paga con el código QR de Kaspi, que exige una cuenta bancaria kazaja, así que lleve algo de tenge por si no funciona el datáfono. Mire si la cuenta incluye el servicio: si es así, no hace falta dejar propina.
 
-Para comer entre semana no es necesario reservar. Si va en grupo un viernes o un sábado por la noche, llame con antelación o pase antes durante el día para asegurarse una mesa. Es durante la avalancha del fin de semana, entre las 18:00 y las 22:00, cuando más probable resulta quedarse sin sitio.
+## Cómo encontrarlo
 
-## Cómo llegar a Ulitsa Kazakhstan 64
+Escriba *улица Казахстан, 64* en 2GIS, la aplicación de mapas que de verdad usa la gente en Kazajistán, o en Yandex Go para pedir un taxi. Los inviernos son largos y muy fríos, así que de diciembre a febrero compensa ir en taxi hasta la puerta.
 
-La dirección es Ulitsa Kazakhstan 64, Oskemen 070000. En Kazajistán, la aplicación de mapas que de verdad usa la gente es 2GIS. Muestra los números de los edificios, las entradas y las líneas de autobús urbano con más fiabilidad que las aplicaciones de mapas generalistas, así que introduzca allí la dirección.
-
-El taxi es lo bastante barato como para ser un medio de transporte habitual, y Yandex Go funciona en Oskemen. Indíquele al conductor la calle y el número en ruso: «Ulitsa Kazakhstan, shestdesyat chetyre». Los inviernos aquí son largos y realmente fríos, de modo que de diciembre a febrero un taxi hasta la misma puerta es preferible a caminar por las avenidas principales.
-
-## Cómo organizar el día en torno a él
-
-Gracias a su horario, Imbeer' encaja fácilmente con los principales atractivos de la ciudad. Dedique la mañana al Museo Etnográfico de Kazajistán Oriental, cuyo parque al aire libre reúne casas de troncos y yurtas. Después, acérquese a almorzar en la franja tranquila de entre semana, antes de las 15:00.
-
-También puede invertir el orden. Pasee a última hora de la tarde por el malecón del Irtish, cuando la luz cae baja sobre el río. Luego siéntese a cenar, lo bastante pronto o lo bastante tarde como para esquivar la hora punta del fin de semana. En verano, la claridad se prolonga hasta bien entrada la hora de la cena. En invierno oscurece temprano, y un comedor cálido con una carta extensa encaja con el ánimo de la ciudad.
-
-## A quién le conviene
-
-Es una buena opción para quienes pasan unos días en Oskemen por trabajo, de camino al Altái o entre dos trenes, y quieren sentarse a comer en un sitio que no sea el restaurante del hotel. Quienes más partido le sacarán son los grupos pequeños que piden varios platos y una ronda de bebidas.
-
-Si busca silencio y un servicio rápido, venga a mediodía. Si prefiere ver el comedor lleno y a Oskemen de noche, venga un fin de semana por la noche y cuente con esperar mesa.
+Es fácil encajarlo en un día por la ciudad: vea por la mañana el museo etnográfico al aire libre y venga a comer tarde entre semana, o pasee primero por la orilla del Irtysh y siéntese a cenar cuando anochezca.

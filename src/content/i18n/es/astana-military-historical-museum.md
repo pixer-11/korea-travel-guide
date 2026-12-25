@@ -1,76 +1,61 @@
 ---
 lang: es
 slug: astana-military-historical-museum
-srcHash: '60e4c92f2787'
+srcHash: 'fbdb398c8856'
 title: 'Museo Histórico Militar: guía de viaje de Astaná (4.6★)'
-description: En Respublika Ave 2, en la orilla derecha, la parte más antigua de Astaná, se encuentra el Museo Histórico Militar. Tiene una valoración de 4.6★ (1,333 reseñas). Opiniones de los visitantes, horarios y consejos.
-quickAnswer: En Respublika Ave 2, en la orilla derecha, la parte más antigua de Astaná, se encuentra el Museo Histórico Militar. Su recorrido abarca toda la historia militar de Kazajistán, desde los guerreros de la estepa hasta el ejército actual. Abre de martes a domingo, de 10am a 6pm, y cierra los lunes. La franja más tranquila es la de 5pm a 6pm; los fines de semana conviene evitar el horario de 11am a 5pm.
+description: El Museo Histórico Militar de Astaná recorre las guerras de Kazajistán, de los jinetes de la estepa a los francotiradores soviéticos, con tanques y cañones en el patio. Entrada gratuita, cerrado los lunes. 4.6★ (1,333 reseñas). Opiniones de los visitantes, horarios y consejos.
+quickAnswer: El Museo Histórico Militar está en la esquina de la avenida Respublika con la calle Barayev, en la orilla derecha, la parte más antigua de Astaná, en el edificio del antiguo Centro Cultural Presidencial. Sus cinco salas van de las armas de la Edad de Piedra y las armaduras medievales a la Segunda Guerra Mundial, Afganistán y el ejército actual, y en el patio hay tanques y cañones antiaéreos. La entrada es gratuita. Abre de martes a domingo de 10:00 a 18:00 y cierra los lunes. Calcule una hora y media y vaya a las 10:00, porque de 11:00 a 17:00 es cuando más gente hay.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Museo Histórico Militar?
-    a: Tanto entre semana como en fin de semana, la hora más tranquila es de 5pm a 6pm. Como es la última antes del cierre de las 6pm, le recomendamos llegar antes y dejar ese rato de calma para sus salas preferidas. Procure no ir el fin de semana entre las 11am y las 5pm, que es cuando más gente hay.
+    a: Justo a la apertura, a las 10:00. Entre semana y en fin de semana suele llenarse de 11:00 a 17:00. La última hora también es tranquila, pero se queda corta para cinco salas.
   - q: ¿Qué días abre?
-    a: Abre de martes a domingo, de 10am a 6pm. Los lunes permanece cerrado.
+    a: De martes a domingo, de 10:00 a 18:00. Los lunes cierra. Una web local de ocio indica las 16:00 como hora de cierre, así que no deje la visita para el final del día.
   - q: ¿Cuánto tiempo hace falta para la visita?
-    a: Si piensa leer los paneles, calcule entre 1,5 y 2 horas. Para lo más destacado basta con una hora aproximadamente, sobre todo si se centra en las salas de la Segunda Guerra Mundial.
+    a: Cerca de una hora y media, contando los tanques del patio. Si va con prisa, empiece por la sala del siglo XX.
   - q: ¿Cómo se llega?
-    a: El museo está en Respublika Ave 2, en la orilla derecha de Astaná. Lo más sencillo es pedir un coche con Yandex Go indicando la dirección completa. Para saber qué autobuses recorren actualmente la avenida Respublika, consulte 2GIS.
+    a: Está en Respublika Ave 2, en la esquina con la calle Barayev, en la orilla derecha de Astaná. Lo más sencillo es un taxi con Yandex Go. La parada de autobús más cercana es Samal Microdistrict. Consulte las líneas en 2GIS.
   - q: ¿Las exposiciones están en inglés?
-    a: La mayoría de las cartelas están en kazajo y en ruso. Lleve una aplicación de traducción con modo cámara y pregunte en el mostrador si se ofrecen visitas guiadas en inglés.
+    a: Cuente con que la mayoría de las cartelas estén en kazajo y en ruso. Lleve una aplicación de traducción con cámara. Puede preguntar en la entrada por una visita guiada en inglés, pero no cuente con ella.
 ---
 
-## De los jinetes de la estepa al ejército moderno
+El gran edificio azul y blanco de la esquina de la avenida Respublika con la calle Barayev fue el Centro Cultural Presidencial. En diciembre de 2015 reabrió como museo del ejército. Se entra por un atrio con guerreros pintados del suelo al techo y se termina fuera, entre los tanques.
 
-Este museo abarca un largo recorrido histórico. Arranca con los arqueros a caballo de las praderas abiertas y concluye con las fuerzas armadas de la Kazajistán independiente. Por el camino desfilan siglos de kanes, batyres, imperios y guerras mundiales. Pocos museos de Astaná reúnen tanta historia en un solo edificio.
+La entrada es gratuita.
 
-Se encuentra en Respublika Ave 2, sobre una de las grandes avenidas de la orilla derecha. Es la mitad más antigua de la capital, lejos de las torres acristaladas que se alzan al otro lado del Esil. Los visitantes lo puntúan bien de forma constante. Aun así, recibe menos público que los monumentos más famosos de la orilla izquierda, de modo que hay sitio para detenerse a leer con calma.
+## Cinco salas, en el orden de la historia
 
-## Lo que muestran las salas
+- **De la Antigüedad al siglo XIX.** Armas desde la Edad de Piedra, armaduras y guerreros de piedra de Mangystau, en el extremo oeste. Todos los hallazgos arqueológicos de esta sala proceden de Kazajistán. Busque el casco que, según se cuenta, perteneció a Bogenbay Batyr, un jefe militar del siglo XVIII que da nombre a calles de todo el país.
+- **Armas de los siglos XX y XXI.** Pistolas, fusiles, ametralladoras y armamento de avión con su munición.
+- **Historia militar del siglo XX.** Es la sala a la que conviene dedicar más tiempo. Empieza con Alash Orda, el gobierno kazajo de 1917–1920, y sigue con la Segunda Guerra Mundial y Afganistán. Verá objetos personales del general Iván Panfílov, cuya 316.ª División de Fusileros se formó en Almaty y combatió a las puertas de Moscú en 1941. En el Muro de la Memoria se proyectan uno tras otro los nombres de los soldados condecorados.
+- **Las fuerzas armadas de Kazajistán.** Uniformes, medallas y maquetas muy detalladas de aviones, barcos y tanques. También hay objetos de los cosmonautas Talgat Musabayev y Aidyn Aimbetov, y una bandera de la fuerza aérea que ha dado más de 150 vueltas a la Tierra.
+- **Bellas artes.** Pintura, dibujo y escultura. Entre los retratos hay dos mujeres que conoce cualquier escolar kazajo: la ametralladora Manshuk Mametova y la francotiradora Aliya Moldagulova. Las dos murieron en el frente y fueron nombradas Heroínas de la Unión Soviética.
 
-El recorrido sigue un orden cronológico. Para leer los paneles necesitará entre 1,5 y 2 horas; si se limita a contemplar las piezas, le bastará con una hora aproximadamente. Merece la pena prestar atención a estos hilos conductores:
+Fuera hay tanques, vehículos blindados y cañones antiaéreos. Muchos de ellos entraron en combate.
 
-- **La tradición guerrera de la estepa.** Los sacas y la caballería nómada definieron la forma de hacer la guerra en estas tierras.
-- **El kanato kazajo y los batyres.** Todavía hoy, calles y monumentos de todo el país llevan el nombre de estos caudillos convertidos en héroes populares.
-- **La Segunda Guerra Mundial.** Kazajistán envió al frente a una enorme cantidad de soldados. En Almaty se formó la 316.ª División de Fusileros, conocida después como división de Panfílov, cuya defensa de Moscú en 1941 sigue ocupando un lugar central en la memoria nacional.
-- **La independencia y los años posteriores.** Uniformes, insignias y material ilustran cómo nacieron las fuerzas armadas propias de Kazajistán a partir de 1991.
+## Si no lee kazajo ni ruso
 
-En las vitrinas hay armas, uniformes, medallas, estandartes y documentos. Los dioramas, habituales en los museos de esta tradición, tampoco faltan. Si solo dispone de una hora, dedíquela a la Segunda Guerra Mundial: esas salas explican buena parte de lo que verá después por la ciudad.
+Casi todas las cartelas están en esos dos idiomas, así que descárguelos en una aplicación de traducción antes de ir y use la cámara. El museo se llama **Әскери-тарихи музей** en kazajo y **Военно-исторический музей** en ruso. Si se pierde, enseñe cualquiera de los dos nombres a un taxista o a alguien por la calle.
 
-## La tranquila última hora
+El personal habla kazajo y ruso. *Sälemetsiz be* es «hola» en kazajo y *zdravstvuyte*, en ruso. Pregunte antes de hacer fotos y, en invierno, deje el abrigo en el guardarropa (*garderob*), como se hace en los museos de aquí.
 
-El museo tiene una particularidad horaria muy sencilla: entre las 5pm y las 6pm es cuando reina más calma, tanto entre semana como en fin de semana. Como es también la última hora antes del cierre, conviene reservarla para el final de la visita y no para empezarla.
+## Cuándo ir
 
-Los fines de semana, la afluencia crece entre las 11am y las 5pm. A esas horas, las familias y los grupos de escolares llenan las salas y cuesta ver las vitrinas más concurridas. Si puede, evite el sábado y el domingo y acuda a media tarde de un día laborable. Aproveche luego el tramo de 5pm a 6pm para recorrer casi en solitario las galerías que más le interesen.
+- **Horario:** de martes a domingo de 10:00 a 18:00, cerrado los lunes.
+- **Mejor momento:** las 10:00, a la apertura.
+- **Más gente:** de 11:00 a 17:00, también entre semana.
 
-Tenga presente que los lunes está cerrado. El resto de los días abre a las 10am, así que resulta fácil organizarse para empezar un martes por la mañana.
+La última hora es tranquila, pero no da tiempo a verlo todo. Además, una web local de ocio indica las 16:00 como hora de cierre: otra razón para ir temprano.
 
-## Cómo llegar a Respublika Ave 2
+## Cómo llegar
 
-El museo se halla en la avenida Respublika, en la orilla derecha del Esil. Es la zona consolidada de Astaná, de época soviética, situada frente a la torre Baiterek y al barrio gubernamental, al otro lado del río. Para cruzar la ciudad, lo más cómodo son las aplicaciones de transporte con conductor como Yandex Go. Escriba la dirección completa, Respublika Ave 2, para que el conductor le deje justo en la entrada.
+El museo está en la orilla derecha del Esil, la mitad más antigua de Astaná, a unos 3 km de la torre Baiterek. Lo más fácil es moverse con Yandex Go. Escriba Respublika Ave 2.
 
-Por la avenida Respublika pasan autobuses urbanos. Como los recorridos cambian, consulte en una aplicación con información en tiempo real, como 2GIS, cuál es la parada y la línea vigentes. 2GIS es el mapa que de verdad utiliza la mayoría de los kazajos y suele indicar las entradas con más precisión que las aplicaciones internacionales.
+En autobús, la parada más cercana es Samal Microdistrict, y la de la calle Alexander Barayev también queda cerca. Las líneas cambian, así que consúltelas en 2GIS, la aplicación de mapas que de verdad usa la gente en Kazajistán.
 
-## En la taquilla: kazajo, ruso y el teléfono móvil
+## Qué añadir
 
-En kazajo, el museo se llama **Әскери-тарихи музей**; en ruso, **Военно-исторический музей**. Si se desorienta, enseñe cualquiera de los dos nombres a un taxista o a un transeúnte. El personal habla sobre todo kazajo y ruso, por lo que unas pocas palabras le serán útiles en el mostrador: *sälemetsiz be* (hola en kazajo) o *zdravstvuyte* (en ruso).
+El Esil queda a unos diez minutos a pie hacia el oeste. Allí lo cruza el puente Atyrau, una pasarela con forma de pez y casi 2.500 escamas de metal que lleva directamente al Parque Central, en la orilla izquierda. La estatua ecuestre del kan Kenesary, que encabezó la última gran revuelta kazaja contra el dominio ruso, está en la orilla del museo, un poco más al norte.
 
-La mayoría de las cartelas están en kazajo y en ruso. Antes de salir, descargue los paquetes de ambos idiomas en su aplicación de traducción, cuyo modo cámara funciona bien con los paneles expositivos.
+Deje ese paseo para los meses de primavera a otoño. En enero, −20 °C no tienen nada de raro y el viento llega directo de la estepa. Un día así, con el museo basta.
 
-El precio vigente de la entrada figura en la taquilla. Allí mismo puede preguntar por lo siguiente:
-
-- **Visitas guiadas.** En los museos kazajos son frecuentes las excursiones guiadas. Pregunte si hay alguna en inglés, porque cambia por completo lo que uno se lleva de la visita.
-- **Fotografía.** Algunos museos de la región imponen normas o exigen un permiso aparte para usar la cámara. Infórmese antes de sacar el teléfono.
-- **Abrigos.** En los meses fríos, deje el abrigo en el guardarropa (*garderob*). En los museos de toda la antigua órbita soviética está mal visto recorrer las salas con ropa de abrigo.
-
-En Astaná se aceptan tarjetas casi en todas partes, y en los pagos cotidianos predominan aplicaciones locales como Kaspi. Con todo, llevar algo de efectivo en tenges sigue siendo una precaución sensata para las taquillas pequeñas.
-
-## Un refugio perfecto para el invierno de Astaná
-
-Astaná figura entre las capitales más frías del mundo. En invierno, el viento atraviesa la estepa abierta sin que nada lo frene. Esos días, un edificio en el que pasar dos horas a cubierto y sin prisas vale más que cualquier monumento al aire libre.
-
-En verano ocurre justo lo contrario. Reserve las largas tardes para los lugares al aire libre de la orilla izquierda y encaje el museo a mediodía de un día laborable, cuando la luz exterior es más dura y las salas están libres de las multitudes del fin de semana.
-
-## Una clave para entender el resto de la ciudad
-
-El museo aporta contexto al resto de Astaná. Cuando se sabe quiénes fueron los batyres, sus nombres en avenidas y estatuas empiezan a cobrar sentido. Y tras pasar por las salas de la Segunda Guerra Mundial, los memoriales y las exhibiciones del Día de la Victoria que se ven por todo el país adquieren otra lectura.
-
-Para completar la historia civil y cultural, combínelo con el Museo Nacional de la República de Kazajistán, aunque mejor en otro día, porque ambos se disfrutan más con la mente despejada. Entre los dos ofrecen casi todo lo que necesita quien llega por primera vez para comprender cómo se ve a sí mismo este país.
+El Museo Nacional de Kazajistán cuenta la historia más amplia del país. Está a unos 5 km y pide media jornada, así que resérvelo para otra mañana.

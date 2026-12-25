@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: shymkent-museum-of-victims-of-political-repression
-srcHash: '8c6dca41c234'
+srcHash: '9b02c9faabc1'
 title: 'Museo de las Víctimas de la Represión Política: guía de viaje de Shymkent'
 description: El Museo de las Víctimas de la Represión Política de Shymkent se encuentra en el número 42 de la calle Ryskulbekov (Ryskulbekov St 42).
 quickAnswer: El Museo de las Víctimas de la Represión Política de Shymkent se encuentra en el número 42 de la calle Ryskulbekov (Ryskulbekov St 42). Este museo, pequeño y silencioso, repasa la hambruna, las purgas y las deportaciones que Kazajistán sufrió en la época soviética. Abre de lunes a sábado, de 9 a. m. a 6 p. m., y cierra los domingos. Lo ideal es reservarle una hora alguna mañana entre semana y llevar una aplicación de traducción para leer los rótulos.
@@ -49,7 +49,7 @@ En cambio, si prefiere recorrer la exposición a solas y fotografiar los rótulo
 
 Casi todos los textos están en kazajo y en ruso, pero eso no debería desanimarle. Con un poco de preparación, la visita dejará de ser un simple paseo ante fotografías y se convertirá en un relato que podrá seguir de verdad.
 
-- **Descargue la traducción sin conexión antes de llegar.** Utilice el modo cámara del Traductor de Google o de Yandex Translate para leer los rótulos, ya que en una sala del sótano la cobertura móvil puede fallar.
+- **Descargue la traducción sin conexión antes de llegar.** Utilice el modo cámara del Traductor de Google o de Yandex Translate para leer los rótulos.
 - **Pregunte en la recepción por una visita guiada.** En los museos de Kazajistán es frecuente que haya personal que acompañe a los visitantes por las salas. Lo habitual es pedir una «экскурсия» (excursión), y en la recepción le indicarán en qué idiomas se ofrece.
 - **Pida permiso antes de hacer fotos.** Algunos museos regionales cobran aparte por fotografiar o lo prohíben en determinadas salas. Basta con señalar el móvil para salir de dudas.
 - **Hable en voz baja.** Hay quien viene a buscar el nombre de algún familiar, así que conviene tratar el lugar más como un memorial que como una galería.
@@ -74,7 +74,7 @@ Las mañanas son el mejor momento para venir. En verano, a primera hora de la ta
 
 ## Prolongar la visita por el resto de Shymkent
 
-Muchos visitantes salen con ganas de saber más. El museo de historia regional, al que en la ciudad llaman Museo Central de Shymkent, abarca la historia más amplia del sur, desde las ciudades de la Ruta de la Seda hasta la época soviética, y se complementa muy bien con este museo en una misma jornada.
+Muchos visitantes salen con ganas de saber más. El museo de historia regional de Shymkent abarca la historia más amplia del sur, desde las ciudades de la Ruta de la Seda hasta la época soviética, y se complementa muy bien con este museo en una misma jornada.
 
 Si después le apetece algo más ligero, las grandes zonas verdes de Shymkent hacen las veces de salón de la ciudad. En el parque Tauelsizdik (de la Independencia) hay un monumento y largas avenidas por las que pasean las familias al caer la tarde. Es un buen sitio para sentarse un rato tras haber pasado una hora ante las fotografías del museo.
 

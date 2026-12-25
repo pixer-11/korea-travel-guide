@@ -1,65 +1,55 @@
 ---
 lang: es
 slug: hong-kong-montana
-srcHash: '98d506b9b43f'
+srcHash: 'af358cd89410'
 title: 'Montana: guía de viaje de Hong Kong'
-description: Montana es el nuevo bar de cócteles de Hollywood Road, en el tramo que conecta Sheung Wan con Central, en Hong Kong.
-quickAnswer: 'Montana es el nuevo bar de cócteles de Hollywood Road, en el tramo que conecta Sheung Wan con Central, en Hong Kong. Abrió como proyecto hermano de Bar Leone, de la mano de Lorenzo Antinori y Simone Caporale, el dúo detrás de Sips en Barcelona. Si buscas cómo conseguir mesa, ten en cuenta que las reservas vuelan: conviene reservar con antelación o probar suerte presentándose justo a la apertura entre semana. El mejor momento para ir es al principio de la tarde-noche, antes de que llegue la marea de oficinistas que sube desde Central tras el trabajo.'
+description: Montana es una coctelería de dos plantas en el 108 de Hollywood Road, en Hong Kong, de los responsables de Bar Leone y del Sips de Barcelona. Qué beber, a qué hora abre y cómo entrar sin reserva.
+quickAnswer: Montana es una coctelería de dos plantas en el 108 de Hollywood Road, entre Central y Sheung Wan, donde los viejos cócteles cubanos se juntan con el Miami de los años setenta. La abrieron en verano de 2025 Lorenzo Antinori, de Bar Leone, y Simone Caporale, del Sips de Barcelona, y quedó en el puesto 36 de The World's 50 Best Bars de 2026. Abre a las 18:00 de martes a jueves y a las 17:00 de viernes a domingo, y cierra los lunes. Se puede reservar mesa por internet para primera hora de la noche. A partir de las 20:00 se entra solo por orden de llegada.
 faq:
   - q: ¿Dónde está exactamente Montana?
-    a: En Hollywood Road, en Hong Kong, en el tramo que conecta Central con Sheung Wan, a unos 10-15 minutos a pie desde cualquiera de las dos estaciones de MTR.
+    a: 'En el 108 de Hollywood Road, local A de la planta baja, a un minuto a pie del templo Man Mo. La estación de MTR más cercana es Sheung Wan: tome la salida A2 y calcule unos diez minutos cuesta arriba.'
   - q: ¿Hace falta reserva?
-    a: Dado el prestigio de su bar hermano, Bar Leone, conviene reservar con antelación si es posible. Puede haber sitios de barra para quienes llegan sin reserva, pero presentarse justo a la apertura mejora las probabilidades.
+    a: No. Las reservas por internet son para un máximo de seis personas y solo para primera hora de la noche. Desde las 20:00 se entra por orden de llegada, así que después de esa hora hay que ir y esperar turno. Los grupos más grandes deben escribir al bar.
   - q: ¿Qué diferencia a Montana de otros bares de Hollywood Road?
-    a: Está dirigido por Lorenzo Antinori y Simone Caporale, el equipo detrás de Sips en Barcelona (habitual en la lista de los World's 50 Best Bars) y del propio Bar Leone en Hong Kong.
+    a: 'Tiene una idea muy clara: los cócteles de La Habana de los años treinta en un local que parece el Miami de los setenta, con la música correspondiente. Además, sus dos dueños llevan dos de los bares más conocidos del mundo: Bar Leone, a pocos minutos a pie, y Sips, en Barcelona.'
   - q: ¿Cuál es el mejor momento para ir y evitar aglomeraciones?
-    a: El principio de la tarde-noche entre semana, antes de que llegue la marea de oficinistas que sale de Central, suele ser más tranquilo que las noches de fin de semana.
+    a: La hora de apertura, las 18:00, de martes a jueves. A partir de las 20:00 no hay reservas, así que un viernes o un sábado por la noche cuente con hacer cola.
   - q: ¿Cuánto tiempo conviene planear para la visita?
-    a: Lo habitual es quedarse una hora o dos en un bar de cócteles, y Hollywood Road tiene suficientes bares cercanos como para seguir la noche si se quiere alargar la ruta.
+    a: Una o dos horas para un par de copas. Solo hay algo de picar, así que cene antes o después.
 ---
 
-## Por qué Montana es la novedad del momento
+Montana no tiene nada que ver con el estado norteamericano ni con el Tony Montana de *Scarface*. Se llama así por el Montana Daiquiri, un cóctel casi olvidado que aparece en el manual del Club de Cantineros, el gremio de bármanes de la vieja Habana. Pida uno para empezar: es un daiquiri con un poco de marrasquino y un toque de aguardiente de frambuesa por encima, según la receta de los años treinta.
 
-Cada pocos años la escena de bares de Hong Kong encuentra un nuevo centro de gravedad, y ahora mismo todo Hollywood Road habla de este. Montana nace de Lorenzo Antinori y Simone Caporale, el dúo que ya triunfó con Bar Leone, esta vez bajo la sombra de Sips, su bar de Barcelona que ha aparecido varias veces entre los World's 50 Best. Con ese currículum, las expectativas ya son altísimas antes incluso de cruzar la puerta.
+El bar es de dos italianos que se conocieron trabajando en hoteles de Londres. Lorenzo Antinori lleva Bar Leone, elegido dos veces mejor bar del mundo. Simone Caporale lleva Sips, en Barcelona, que también ha tenido ese título. Montana quedó en el puesto 36 de la lista mundial de 2026 y en el 47 de la asiática.
 
-La sensación se nota nada más pisar la calle. De día, Hollywood Road vive entre tiendas de antigüedades y escaparates de galerías; al caer la noche, cambia de marcha y se convierte en una de las zonas con más bares por metro cuadrado de la ciudad. Montana encaja en ese ritmo como el recién llegado pulido y de mirada internacional.
+## El local y la música
 
-## Cómo se siente el espacio
+El modelo es Mac's Club Deuce, un viejo bar de Miami Beach. La luz es tenue, las paredes son verde oscuro, los asientos de cuero naranja, y por todas partes cuelgan láminas de los años setenta con cantantes y boxeadores. La música va de Tito Puente y Celia Cruz a ABBA, y el ambiente se anima a medida que avanza la noche: si quiere conversar, vaya temprano.
 
-Nada más entrar, es el propio local el que habla, incluso antes de que llegue la primera copa a la barra. Se respira el mismo instinto por la atmósfera que convirtió a Bar Leone en un fenómeno de reserva obligatoria: iluminación cuidada, una barra pensada para observar cada coctelera en acción y un equipo que se mueve con la calma de quien ya ha trabajado en las mejores salas del mundo.
+El primer y el tercer miércoles de cada mes el bar ha venido ofreciendo música latina en directo. Las fechas se anuncian en su Instagram, @montanabarhk.
 
-El nombre insinúa una identidad más amplia y salvaje que la de un bar de hotel al uso, y el diseño probablemente juegue con ese aire sin llegar a subrayarlo. Conviene vestir como para una cena elegante en Central: el público de Hollywood Road suele ir arreglado, aunque sin caer en lo estricto.
+## Qué beber
 
-## Hermanos de sangre: Montana y Bar Leone
+- **El Presidente:** ron, vermut de membrillo, curaçao de naranja, azafrán y bíter, reposado en una botella untada de dulce de leche.
+- **Piña colada:** en granizado, con piña a la brasa y coco tostado.
+- **Café Havana:** coronado con crema de plátano y haba tonka.
 
-Conocer la conexión con Bar Leone cambia la forma de entender este lugar. Bar Leone se hizo un nombre como bar de aperitivo con acento italiano y se convirtió en una de las mesas más difíciles de conseguir en la ciudad. Montana llega como su hermano menor: comparte ADN, pero construye su propia identidad bajo la batuta de los mismos dos bartenders.
+No hay cocina completa, solo algo de picar. En la carta han estado las costillas de maíz picantes, el ceviche de pez limón, una minihamburguesa de cerdo mechado y las aceitunas ahumadas de Bar Leone. Para compartir, la piña: marinada en ron, asada despacio en un espetón junto a la barra y servida con helado de vainilla.
 
-Esa combinación —la mirada compartida de Antinori y Caporale, afilada en Sips— es el verdadero atractivo del lugar, más que cualquier cóctel estrella del que hayas leído por internet.
+## Cómo entrar
+
+- **Horario:** desde las 18:00 de martes a jueves y desde las 17:00 de viernes a domingo, hasta tarde. Cierra los lunes.
+- **Reservas:** en la web del propio bar, para un máximo de seis personas y solo a primera hora de la noche.
+- **Sin reserva:** a partir de las 20:00 no hay mesas reservadas y todo el mundo hace cola. De martes a jueves es más fácil entrar.
+
+La carta avisa de que a la cuenta se le añade un 10 % de servicio, así que no hace falta dejar propina.
 
 ## Cómo llegar
 
-Montana está en Hollywood Road, en el tramo que une Central con Sheung Wan, a poca distancia a pie de cualquiera de las dos estaciones de metro (MTR).
+Desde la estación de Sheung Wan, tome la salida A2 y camine unos diez minutos cuesta arriba. Desde Central, suba por la escalera mecánica de Mid-Levels hasta Hollywood Road, gire a la derecha y siga hacia el oeste unos cinco minutos, pasando por las tiendas y talleres de PMQ.
 
-- Desde la estación de Central (Island Line): al salir, sube caminando por Central hacia Hollywood Road; son unos 10-15 minutos de subida.
-- Desde la estación de Sheung Wan (Island Line): las salidas hacia Hollywood Road o Queen's Road Central te dejan más cerca, con un paseo más corto hacia el extremo de las tiendas de antigüedades.
-- Coger un taxi es sencillo, pero los tramos de sentido único de Hollywood Road y el tráfico nocturno suelen hacer que caminar los últimos minutos sea más rápido.
+## Antes y después
 
-Aprovecha el trayecto para pasear por la zona del Templo Man Mo o curiosear entre los anticuarios cercanos antes de tu reserva.
+El templo Man Mo está casi al lado, y sus espirales de incienso colgadas del techo merecen diez minutos. Cierra a las 18:00, así que véalo antes de que abra el bar. Los anticuarios de este tramo de Hollywood Road también cierran a primera hora de la tarde-noche.
 
-## Cuándo ir
-
-El mejor momento es al principio de la tarde-noche, antes de que llegue la ola de oficinistas que sale de las torres de Central. Entre semana suele respirarse mejor que los viernes y sábados, cuando un local tan comentado se llena enseguida.
-
-Dado el revuelo que generan tanto este bar como su hermano Bar Leone, lo más seguro es llegar justo a la apertura o reservar con bastante antelación. Al tratarse de un local tan nuevo, los horarios y los canales de reserva pueden cambiar en sus primeros meses, así que conviene confirmar ambos datos directamente antes de ir.
-
-## Cómo visitarlo como un local
-
-Da por hecho que la reserva es casi imprescindible. Los bares más comentados de Hong Kong, Bar Leone incluido, han construido buena parte de su fama precisamente en lo difícil que resulta entrar sin reserva, y Montana sigue el mismo guion.
-
-- Reserva a través de los canales oficiales del bar y no de webs de terceros, y confirma la reserva el mismo día.
-- Si no consigues mesa, pregunta por sitios de barra para clientes sin reserva: muchos bares de Hollywood Road guardan algunos justo para estos casos.
-- Pide la copa preguntando a los bartenders qué les entusiasma esa noche, en lugar de pedir algo que hayas visto en una carta online, ya que este tipo de bares suele renovar su propuesta con frecuencia.
-- En los bares de Hong Kong no es costumbre dejar propina como en Estados Unidos; revisa la cuenta, porque a menudo el cargo por servicio ya está incluido.
-- Dosifica el ritmo de la noche pensando en continuarla en otro sitio: Hollywood Road y la cercana Staunton Street tienen bares de sobra para seguir la ruta, así que conviene ver Montana como una parada más de una noche más larga y no como el plan completo.
-
-Antes de salir, confirma directamente con el bar los horarios vigentes, el código de vestimenta esperado y la política de reservas, ya que al tratarse de un local tan reciente los detalles todavía se están asentando.
+Bar Leone está a un par de minutos, en Bridges Street, la calle siguiente cuesta arriba. Si la cola de uno es demasiado larga, pruebe en el otro.

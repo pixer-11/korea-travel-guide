@@ -1,6 +1,6 @@
 ---
 title: "ISTANBUL-PICNIK: Where to Eat in Semey (4.4★)"
-description: "ISTANBUL-PICNIK is a Turkish restaurant at B. Momyshuly St 3 in Semey, Kazakhstan, open from 8am to 11pm every day this week. 4.4★ (835 reviews). What visitors say, hours, and tips."
+description: ISTANBUL-PICNIK is a Turkish restaurant at B. Momyshuly St 3 in Semey, Kazakhstan, open from 8am to 11pm every day. 4.4★ (835 reviews). What visitors say, hours, and tips.
 country: "Kazakhstan"
 region: "Semey"
 category: "restaurant"
@@ -66,7 +66,7 @@ place:
 tags:
   - "semey"
   - "street food"
-quickAnswer: "ISTANBUL-PICNIK is a Turkish restaurant at B. Momyshuly St 3 in Semey, Kazakhstan, open from 8am to 11pm every day this week. It's calmest on weekday mornings between 8am and 11am. At weekends, try not to arrive between 12pm and 9pm, when it's busiest."
+quickAnswer: ISTANBUL-PICNIK is a Turkish restaurant at B. Momyshuly St 3 in Semey, Kazakhstan, open from 8am to 11pm every day. It's calmest on weekday mornings between 8am and 11am. At weekends, try not to arrive between 12pm and 9pm, when it's busiest.
 faq:
   - q: "Where is ISTANBUL-PICNIK in Semey?"
     a: "It's at B. Momyshuly St 3, Semey 070000. Use the address in a ride-hailing app or show it to a taxi driver."
@@ -80,6 +80,7 @@ faq:
     a: "Cards are widely accepted in Kazakh cities, and many locals pay with Kaspi QR. Check whether a service charge is already on the bill before you tip."
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-25'
 ---
 
 ## A Turkish table in an old Irtysh town

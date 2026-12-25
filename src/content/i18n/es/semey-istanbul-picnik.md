@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: semey-istanbul-picnik
-srcHash: '4e9cceebda83'
+srcHash: 'a743ff2f234d'
 title: 'ISTANBUL-PICNIK: dónde comer en Semey (4.4★)'
-description: En la calle B. Momyshuly St 3 de Semey (Kazajistán) se encuentra ISTANBUL-PICNIK, un restaurante turco que esta semana abre todos los días de 8 a. m. a 11 p. m. Tiene una valoración de 4.4★ (835 reseñas). Aquí encontrará la opinión de los visitantes, los horarios y algunos consejos.
-quickAnswer: En la calle B. Momyshuly St 3 de Semey (Kazajistán) se encuentra ISTANBUL-PICNIK, un restaurante turco que esta semana abre todos los días de 8 a. m. a 11 p. m. Los momentos más tranquilos son las mañanas de entre semana, de 8 a. m. a 11 a. m. El fin de semana conviene no llegar entre las 12 p. m. y las 9 p. m., cuando se registra la mayor afluencia.
+description: En la calle B. Momyshuly St 3 de Semey (Kazajistán) se encuentra ISTANBUL-PICNIK, un restaurante turco que abre todos los días de 8 a. m. a 11 p. m. Tiene una valoración de 4.4★ (835 reseñas). Aquí encontrará la opinión de los visitantes, los horarios y algunos consejos.
+quickAnswer: En la calle B. Momyshuly St 3 de Semey (Kazajistán) se encuentra ISTANBUL-PICNIK, un restaurante turco que abre todos los días de 8 a. m. a 11 p. m. Los momentos más tranquilos son las mañanas de entre semana, de 8 a. m. a 11 a. m. El fin de semana conviene no llegar entre las 12 p. m. y las 9 p. m., cuando se registra la mayor afluencia.
 faq:
   - q: ¿Dónde se encuentra ISTANBUL-PICNIK en Semey?
     a: Su dirección es B. Momyshuly St 3, Semey 070000. Introdúzcala en una aplicación de transporte con conductor o enséñesela a un taxista.

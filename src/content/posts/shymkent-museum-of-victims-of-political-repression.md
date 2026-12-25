@@ -51,6 +51,7 @@ faq:
     a: "31 May is Kazakhstan's Day of Remembrance of the Victims of Political Repression and Famine, and the museum is busier and more ceremonial around then. For a quiet visit, choose any other week and arrive in the morning."
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-25'
 ---
 
 ## A museum built around names
@@ -84,7 +85,7 @@ On the other hand, if you want to sit with the exhibits alone and photograph lab
 
 Expect most of the text here to be in Kazakh and Russian. Don't let that put you off. A little preparation will turn the visit from a walk past photographs into something you can actually follow.
 
-- **Download offline translation before you arrive.** Use the camera mode of Google Translate or Yandex Translate on the captions. Phone data in a basement room can be patchy.
+- **Download offline translation before you arrive.** Use the camera mode of Google Translate or Yandex Translate on the captions.
 - **Ask at the desk about a guided tour.** Museums in Kazakhstan often have staff who lead visitors through the rooms. Asking for an "экскурсия" (excursion) is the normal way to get one, and the desk will tell you which languages are on offer.
 - **Ask before taking photos.** Some regional museums charge separately for photography or don't allow it in certain rooms. A quick gesture at your phone settles it.
 - **Keep your voice down.** Some people come here to look for a relative's name, so treat the place more like a memorial than a gallery.
@@ -109,7 +110,7 @@ Mornings suit this place. Shymkent summers are very hot by early afternoon, so a
 
 ## Carrying it into the rest of Shymkent
 
-Many visitors leave wanting more context. Shymkent's regional history museum, known locally as the Shymkent Central Museum, covers the wider story of the south. Its exhibits run from the Silk Road towns to the Soviet period, and it pairs well with this museum on the same day.
+Many visitors leave wanting more context. Shymkent's regional history museum covers the wider story of the south. Its exhibits run from the Silk Road towns to the Soviet period, and it pairs well with this museum on the same day.
 
 For something lighter afterwards, Shymkent's big green spaces are the city's living rooms. Tauelsizdik (Independence) Park has a monument and long avenues where families stroll in the evening. It's a good place to sit for a while after an hour with this museum's photographs.
 
