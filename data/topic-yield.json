@@ -30,8 +30,8 @@
    "hits": 6
   },
   "museum": {
-   "attempts": 111,
-   "hits": 55
+   "attempts": 112,
+   "hits": 56
   },
   "noodles": {
    "attempts": 82,
@@ -62,12 +62,12 @@
    "hits": 7
   },
   "trendy cafe": {
-   "attempts": 193,
+   "attempts": 196,
    "hits": 20
   },
   "street food": {
-   "attempts": 154,
-   "hits": 20
+   "attempts": 168,
+   "hits": 24
   },
   "bakery": {
    "attempts": 84,
@@ -1574,5 +1574,5 @@
    "hits": 1
   }
  },
- "updated": "2026-12-25T07:28:08.972Z"
+ "updated": "2026-12-25T08:14:02.251Z"
 }

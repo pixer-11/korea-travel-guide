@@ -2012,6 +2012,18 @@
   "reason": "publish gate: Exterior storefront with signage shows actual venue facade",
   "at": "2026-12-24T08:21:43.109Z"
  },
+ "astana-military-historical-museum\u0001https://fastly.4sqi.net/img/general/original/578029344_kjVFpyEmuK-7PNKI_r-PSi4BEgy_Fk0lWJBovA9wn_E.jpg": {
+  "slug": "astana-military-historical-museum",
+  "verdict": "MATCH",
+  "reason": "publish gate: Shows monument/statue group inside museum, representative hero shot",
+  "at": "2026-12-25T08:14:02.020Z"
+ },
+ "astana-the-shoreditch\u0001https://fastly.4sqi.net/img/general/original/20122717_d-rbj9hAK7zOYpF07LZRpQud444i3lrg7dnrQy1Yle8.jpg": {
+  "slug": "astana-the-shoreditch",
+  "verdict": "MATCH",
+  "reason": "publish gate: Shows restaurant exterior with signage and terrace seating",
+  "at": "2026-12-25T08:14:02.178Z"
+ },
  "astana-wonderland-astana-winter-festival\u0001https://upload.wikimedia.org/wikipedia/commons/4/42/Last_Day_in_Wonderland_Group_profo_2026.jpg": {
   "slug": "astana-wonderland-astana-winter-festival",
   "verdict": "MISMATCH",
@@ -32392,6 +32404,12 @@
   "reason": "publish gate: Shows Umeda Sky Building distinctive twin-tower skyline in Osaka",
   "at": "2026-11-12T07:49:27.085Z"
  },
+ "oskemen-imbeer\u0001https://fastly.4sqi.net/img/general/original/109331466_1ROXRrD72jADmurxuNT4MQTp3e5oEbQxZ6tJC8Jx50A.jpg": {
+  "slug": "oskemen-imbeer",
+  "verdict": "MATCH",
+  "reason": "publish gate: Exterior storefront with sign, representative night view",
+  "at": "2026-12-25T08:14:02.221Z"
+ },
  "oskemen-shafran\u0001https://fastly.4sqi.net/img/general/original/37656894_MGxTUbBJJwnNLAvvszL98hvQH33vZDRoRrD6NJ90er0.jpg": {
   "slug": "oskemen-shafran",
   "verdict": "MATCH",
@@ -37509,6 +37527,12 @@
   "reason": "publish gate: Shows museum exterior with Dostoyevsky relief, entrance, signage",
   "at": "2026-12-23T08:18:01.923Z"
  },
+ "semey-istanbul-picnik\u0001https://fastly.4sqi.net/img/general/original/34142949_1G09Q9aJQjTBYL7rWvuQ42M3WCCnDPqKO2OArensuLo.jpg": {
+  "slug": "semey-istanbul-picnik",
+  "verdict": "MATCH",
+  "reason": "publish gate: Shows restaurant interior dining area, representative of venue",
+  "at": "2026-12-25T08:14:02.091Z"
+ },
  "seminyak-32do-bali\u0001https://fastly.4sqi.net/img/general/original/175798956_YXbJ5H1a4OlNZA2RffpsblYGjzFQdxEAEQvbEbw3lRw.jpg": {
   "slug": "seminyak-32do-bali",
   "verdict": "MISMATCH",
@@ -39413,6 +39437,12 @@
   "verdict": "MATCH",
   "reason": "event publish gate: Shows Shirakawa-go village venue, snowy daytime, no light-up visible",
   "at": "2026-12-09T20:54:17.655Z"
+ },
+ "shymkent-istanbul-cafe\u0001https://fastly.4sqi.net/img/general/original/32285223_nPnSo31huqbIMq9P-TR3s88387yuHRyirpTmOhi1igw.jpg": {
+  "slug": "shymkent-istanbul-cafe",
+  "verdict": "MATCH",
+  "reason": "publish gate: Exterior with signage showing cafe at night, lit",
+  "at": "2026-12-25T08:14:02.141Z"
  },
  "shymkent-kok-saray\u0001https://fastly.4sqi.net/img/general/original/13086716_JP5_ZHtbPQmY5qE4vq6ICfThcMYbHIx2NxcS4ZOneX0.jpg": {
   "slug": "shymkent-kok-saray",

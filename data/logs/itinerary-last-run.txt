@@ -93,13 +93,10 @@ Singapore, Singapore — 84 qualifying post(s), variants: 3, 5
   = Singapore 5d — unchanged, skipping
 
 Taipei, Taiwan — 16 qualifying post(s), variants: 3
-NEW_ITINERARY: Taipei 3d
+  = Taipei 3d — unchanged, skipping
 
 Ulaanbaatar, Mongolia — 14 qualifying post(s), variants: 3
-  ⚠ Ulaanbaatar 3d — guard found 2 hours/price + 0 rain-leak issue(s) on first pass; retrying once
-     · faq[3].q — hours-language: "Are any of the stops closed on certain days?"
-     · faq[3].a — hours-language: "Yes, the National Museum of Mongolia is closed on Mondays and the Mongolian Military Museum is closed on Tuesdays, so it's worth checking th"
-NEW_ITINERARY: Ulaanbaatar 3d
+  = Ulaanbaatar 3d — unchanged, skipping
 SKIP new city "Okinawa" — weekly new-city cap (2/7d) reached
 SKIP new city "Toronto" — weekly new-city cap (2/7d) reached
 SKIP new city "Kolkata" — weekly new-city cap (2/7d) reached
@@ -118,7 +115,7 @@ SKIP new city "Victoria" — weekly new-city cap (2/7d) reached
 SKIP new city "Washington DC" — weekly new-city cap (2/7d) reached
 SKIP new city "York" — weekly new-city cap (2/7d) reached
 
-Done.
+Done. Nothing changed.
 
 🗺️  Un-park: 0 republished · 0 still held
 UNPARK_SUMMARY freed=0 held=0

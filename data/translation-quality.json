@@ -44931,5 +44931,89 @@
   "registerBreak": false,
   "worst": "占地数百英亩，纵横交错着自行车道和土路小径",
   "at": "2026-12-25T07:36:17.598Z"
+ },
+ "es/astana-military-historical-museum": {
+  "hash": "300ff04a0ac1",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "El museo tiene una particularidad horaria muy sencilla: entre las 5pm y las 6pm...",
+  "at": "2026-12-25T08:26:57.211Z"
+ },
+ "es/astana-the-shoreditch": {
+  "hash": "917d6d80046e",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "Antes de dejar propina, lea bien la cuenta.",
+  "at": "2026-12-25T08:20:49.580Z"
+ },
+ "es/oskemen-imbeer": {
+  "hash": "4b4c98823ef0",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "El chiste ya está en el nombre: Imbeer' parece jugar con «beer», que significa cerveza en inglés.",
+  "at": "2026-12-25T08:20:50.452Z"
+ },
+ "ja/astana-military-historical-museum": {
+  "hash": "5de80271f424",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "そのうえで午後5時〜6時は、いちばんゆっくり見たい展示室にあてましょう。",
+  "at": "2026-12-25T08:20:51.232Z"
+ },
+ "ja/astana-the-shoreditch": {
+  "hash": "fa5172fe000a",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "会計は自然には運ばれてこないので、食べ終わったら「スチョート、パジャールスタ」と声をかけましょう。",
+  "at": "2026-12-25T08:20:57.694Z"
+ },
+ "ja/oskemen-imbeer": {
+  "hash": "5b71bb828dc6",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "ソ連時代の集合住宅と実用本位のカフェが並ぶこの街で、高い評価を保ち続けているのは立派なことです。",
+  "at": "2026-12-25T08:21:02.632Z"
+ },
+ "ko/astana-military-historical-museum": {
+  "hash": "ea5f5c66f095",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "이런 전통을 따르는 박물관답게 디오라마도 빠지지 않습니다.",
+  "at": "2026-12-25T08:21:03.655Z"
+ },
+ "ko/astana-the-shoreditch": {
+  "hash": "007484e14202",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "한낮이면 직장인들로 간단한 카페마다 자리가 차는 좌안 지구에서는 꽤 쓸모 있는 선택지입니다.",
+  "at": "2026-12-25T08:21:04.626Z"
+ },
+ "ko/oskemen-imbeer": {
+  "hash": "e8b086a1ea9a",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "소련 시절 아파트 단지와 실용적인 카페가 늘어선 도시에서 높은 평점을 유지한다는 건 의미 있는 일입니다.",
+  "at": "2026-12-25T08:21:15.829Z"
+ },
+ "zh/astana-military-historical-museum": {
+  "hash": "c61c139deae8",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "在前苏联地区的博物馆里，穿着厚外套逛展厅是不受欢迎的。",
+  "at": "2026-12-25T08:21:16.589Z"
+ },
+ "zh/astana-the-shoreditch": {
+  "hash": "75e9d3081cb9",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "周末营业到凌晨3点的餐厅，正是本地人用来在室内把夜晚拉长的去处。",
+  "at": "2026-12-25T08:21:20.791Z"
+ },
+ "zh/oskemen-imbeer": {
+  "hash": "6270b98d9cae",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "来这座城市的旅行者本就不多，能找到这家餐厅的就更少了，而这恰恰是它的魅力所在。",
+  "at": "2026-12-25T08:27:04.340Z"
  }
 }
