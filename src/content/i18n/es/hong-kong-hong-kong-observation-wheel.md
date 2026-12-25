@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: hong-kong-hong-kong-observation-wheel
-srcHash: '07260c278c35'
+srcHash: '9677f86087b0'
 title: 'Hong Kong Observation Wheel (noria de observación de Hong Kong): guía de viaje (4.3★)'
-description: 'La Hong Kong Observation Wheel se encuentra justo en el paseo marítimo de Central, cerca del muelle del Star Ferry, y ofrece vueltas de 20 minutos en cabinas cerradas y con aire acondicionado, con vistas al puerto y al perfil urbano. 4.3★ (14,692 reseñas): qué dicen los visitantes, horarios y consejos.'
-quickAnswer: La Hong Kong Observation Wheel se encuentra justo en el paseo marítimo de Central, cerca del muelle del Star Ferry, y ofrece vueltas de 20 minutos en cabinas cerradas y con aire acondicionado, con vistas al puerto y al perfil urbano. Está más concurrida los fines de semana por la tarde, entre la 1pm y las 9pm, así que conviene ir en día de semana o a primera hora del fin de semana. Ve alrededor del atardecer para disfrutar de la mejor luz sobre el puerto de Victoria (Victoria Harbour) y, después, del espectáculo Symphony of Lights.
+description: 'La Hong Kong Observation Wheel se encuentra justo en el paseo marítimo de Central, cerca del muelle del Star Ferry, y ofrece vueltas en cabinas cerradas y con aire acondicionado, con vistas al puerto y al perfil urbano. 4.3★ (14,692 reseñas): qué dicen los visitantes, horarios y consejos.'
+quickAnswer: La Hong Kong Observation Wheel se encuentra justo en el paseo marítimo de Central, cerca del muelle del Star Ferry, y ofrece vueltas en cabinas cerradas y con aire acondicionado, con vistas al puerto y al perfil urbano. Está más concurrida los fines de semana por la tarde, entre la 1pm y las 9pm, así que conviene ir en día de semana o a primera hora del fin de semana. Ve alrededor del atardecer para disfrutar de la mejor luz sobre el puerto de Victoria (Victoria Harbour) y quédate a ver cómo se encienden los rascacielos.
 faq:
   - q: ¿Cuánto dura la vuelta?
-    a: Cada rotación dura unos 20 minutos, lo que te da un par de vueltas completas sobre el puerto.
+    a: Calcula entre 15 y 20 minutos. Con cada subida das dos o tres vueltas completas.
   - q: ¿Cuál es el momento más tranquilo para visitarla?
     a: Los días de semana de 12pm a 10pm son más tranquilos, y los fines de semana la franja de 11am a 1pm tiene menos gente que el ajetreo de la tarde.
   - q: ¿Cuándo debería evitar ir?
@@ -15,7 +15,7 @@ faq:
   - q: ¿Cómo llego en MTR?
     a: Toma la estación Hong Kong Station (líneas Tung Chung o Airport Express), salida A2, y sigue las señales hacia el paseo marítimo del muelle del Star Ferry; desde ahí es un corto paseo.
   - q: ¿Vale la pena combinarla con algo cercano?
-    a: 'Sí: está justo al lado del muelle del Star Ferry y del Central Harbourfront, y combina bien con el espectáculo nocturno Symphony of Lights, que empieza a las 8pm.'
+    a: 'Sí: está justo al lado del muelle del Star Ferry y del Central Harbourfront, así que es fácil añadir una travesía en ferry o un paseo junto al agua antes o después de subir.'
 ---
 
 ## Por qué ir
@@ -36,9 +36,9 @@ Si vienes desde Kowloon, el Star Ferry desde Tsim Sha Tsui te deja a pocos minut
 
 ## Qué esperar
 
-Cada rotación dura unos 20 minutos, suficiente para dar un par de vueltas completas sin sentirte apurado.
+La subida dura entre 15 y 20 minutos y da dos o tres vueltas, así que disfrutas más de una vez de las vistas desde lo alto.
 
-Las cabinas albergan grupos pequeños, y en una noche despejada puedes distinguir puntos de referencia por todo el puerto: las torres del IFC, la silueta del Peak, ferris que dejan estelas blancas sobre el agua. De noche, el perfil urbano se ilumina por completo y todo el paseo se convierte en un espectáculo de luces a cámara lenta.
+Las cabinas albergan grupos pequeños, y en una noche despejada distingues las torres del IFC a tu espalda, la silueta del Peak, el perfil de Kowloon al otro lado del puerto y los ferris que dejan estelas blancas sobre el agua. De noche, el perfil urbano se ilumina por completo y todo el paseo se convierte en un espectáculo de luces a cámara lenta.
 
 Hay un pequeño jardín y una zona con asientos en la base, útiles si estás esperando tu turno o simplemente quieres sentarte junto al agua después.
 
@@ -46,7 +46,7 @@ Hay un pequeño jardín y una zona con asientos en la base, útiles si estás es
 
 El atardecer es el momento ideal: tienes vistas de día en la subida y las luces de la ciudad en la bajada.
 
-Si puedes, ajusta tu visita para que coincida con el Symphony of Lights nocturno, a las 8pm, cuando los edificios de ambos lados del puerto se sincronizan con música y láseres.
+El espectáculo nocturno Symphony of Lights terminó el 18 de noviembre de 2026, así que ya no hace falta subir a las 8pm. Los rascacielos de ambas orillas se siguen iluminando al anochecer.
 
 El horario de días de semana es de mediodía a 10pm; de viernes a domingo abre antes, a las 11am, y cierra a las 11pm. Hay menos gente los días de semana a partir del mediodía y los fines de semana entre las 11am y la 1pm.
 

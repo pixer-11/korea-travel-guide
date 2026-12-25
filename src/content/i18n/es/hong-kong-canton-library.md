@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hong-kong-canton-library
-srcHash: 'e7f2aa0f625a'
+srcHash: 'fc63840af964'
 title: 'Canton Library: dónde comer en Hong Kong'
 description: En la planta 29 de One Peking, en Tsim Sha Tsui (Hong Kong), Canton Library propone una cocina cantonesa que reinterpreta la herencia culinaria de Lingnan y deja atrás el clásico formato de salón de banquetes.
 quickAnswer: En la planta 29 de One Peking, en Tsim Sha Tsui (Hong Kong), Canton Library propone una cocina cantonesa que reinterpreta la herencia culinaria de Lingnan y deja atrás el clásico formato de salón de banquetes. Como abrió hace poco y tiene mucha demanda, conviene reservar con antelación y consultar directamente con el restaurante el horario vigente antes de ir.
@@ -70,7 +70,7 @@ Tsim Sha Tsui permite completar la noche en torno a la cena. El paseo marítimo 
 - **La Avenida de las Estrellas (Avenue of Stars)**, el paseo frente al perfil urbano de la isla de Hong Kong
 - **Harbour City**, el enorme centro comercial de Canton Road, una buena alternativa si llueve
 
-Cada noche, el espectáculo de luces *A Symphony of Lights* ilumina los rascacielos a ambos lados del puerto. Consulte el horario vigente en la web de la Oficina de Turismo de Hong Kong (Hong Kong Tourism Board) y organice la cena antes o después de la función.
+El espectáculo de luces *A Symphony of Lights*, que se celebraba cada noche, se despidió definitivamente el 18 de noviembre de 2026. Los rascacielos de la otra orilla se siguen iluminando al anochecer, así que reserve unos minutos junto a la barandilla antes o después de cenar.
 
 ## A quién le sacará más partido
 

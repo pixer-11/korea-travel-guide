@@ -1,6 +1,6 @@
 ---
 title: 'Tsim Sha Tsui Promenade: Travel Guide (4.5★)'
-description: The Tsim Sha Tsui Promenade is the waterfront path along Victoria Harbour, facing the Hong Kong Island skyline — free, open 24 hours, and calmest in the early morning before the tour buses arrive. 4.5★ (125 reviews). What visitors say, hours, and tips.
+description: The Tsim Sha Tsui Promenade is the waterfront path along Victoria Harbour, facing the Hong Kong Island skyline. It's free, open 24 hours, and calmest in the early morning before the tour buses arrive. 4.5★ (125 reviews). What visitors say, hours, and tips.
 country: Hong Kong
 region: Tsim Sha Tsui
 category: hidden-gem
@@ -40,38 +40,21 @@ place:
 tags:
   - tsim sha tsui
   - hidden gem
-quickAnswer: >-
-  The Tsim Sha Tsui Promenade is the waterfront path along Victoria Harbour,
-  facing the Hong Kong Island skyline — free, open 24 hours, and calmest in the
-  early morning before the tour buses arrive. Come for the view, the Avenue of
-  Stars, and the Symphony of Lights show at 8pm, but stroll it any time for
-  cooler air and open sky rare in this dense city.
+quickAnswer: The Tsim Sha Tsui Promenade is the waterfront path along Victoria Harbour, facing the Hong Kong Island skyline. It's free, open 24 hours, and calmest in the early morning before the tour buses arrive. Come for the view, the Avenue of Stars, and the towers lighting up after sunset, but stroll it any time for cooler air and open sky, both rare in this dense city.
 faq:
   - q: How do I get to Tsim Sha Tsui Promenade?
-    a: >-
-      Take the MTR to East Tsim Sha Tsui Station (Tuen Ma Line, Exit J or L) or
-      Tsim Sha Tsui Station (Tsuen Wan Line, Exit L6), both a short walk from
-      the waterfront. The Star Ferry from Central also lands nearby.
+    a: Take the MTR to East Tsim Sha Tsui Station (Tuen Ma Line, Exit J or L) or Tsim Sha Tsui Station (Tsuen Wan Line, Exit L6), both a short walk from the waterfront. The Star Ferry from Central also lands nearby.
   - q: Is there an entrance fee?
-    a: >-
-      No, the promenade is free and open 24 hours every day, with no tickets or
-      gates.
+    a: No, the promenade is free and open 24 hours every day, with no tickets or gates.
   - q: When is the quietest time to visit?
-    a: >-
-      Early morning, before the day's crowds and tour groups arrive, gives you
-      the emptiest walkway and softest light for photos.
-  - q: What time is the Symphony of Lights show?
-    a: >-
-      It runs nightly starting around 8pm and lasts roughly 13 minutes, best
-      viewed from the main harborside plaza near the Avenue of Stars.
+    a: Early morning, before the day's crowds and tour groups arrive, gives you the emptiest walkway and softest light for photos.
+  - q: Is the Symphony of Lights show still running?
+    a: No. The nightly show gave its last performance on 18 November 2026, after 22 years. The skyline still lights up after dark, and the city plans light festivals in different places at different times of the year instead.
   - q: How much time should I budget?
-    a: >-
-      Plan on 45 minutes to an hour for a walk-through, or longer if you're
-      staying to watch the evening light show or continuing on to Kowloon Park
-      or Harbour City nearby.
+    a: Plan on 45 minutes to an hour for a walk-through, or longer if you're staying to see the skyline light up or continuing on to Kowloon Park or Harbour City nearby.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-22'
+updatedDate: '2026-12-25'
 ---
 
 ## Why go
@@ -92,11 +75,11 @@ Once you're there, the path stretches for over a kilometer, so pick an end and w
 
 ## What to see and do
 
-Start near the old Clock Tower, a red-brick relic of the original Kowloon-Canton Railway terminus. Walking east, you'll pass the Avenue of Stars, a stretch honoring Hong Kong's film industry with handprints and statues, including one of Bruce Lee in mid-kick.
+Start near the old Clock Tower, a red-brick relic of the original Kowloon-Canton Railway terminus. Walking east, you'll pass the Avenue of Stars, a stretch honoring Hong Kong's film industry with handprints and statues, including one of Bruce Lee, fists up and ready to strike.
 
 Benches face the water at intervals, and joggers, dog-walkers, and street photographers share the space without much friction. Look for local anglers casting off the railing near dusk, a quiet, unhurried counterpoint to the skyline behind them.
 
-If you time it right, the **Symphony of Lights**, a nightly sound-and-light show involving dozens of buildings across the harbor, starts around 8pm and runs about 13 minutes. It's a modest spectacle by international standards, but the setting carries it.
+The **Symphony of Lights**, the nightly sound-and-light show that older guides still list at 8pm, ended on 18 November 2026. You don't need it to enjoy the evening. The towers across the harbor light up one after another once the sun is down, and the setting does the rest.
 
 ## When to go
 
@@ -108,7 +91,7 @@ Early morning brings soft haze and a near-empty walkway, good for photos without
 
 This is an under-the-radar stretch of a very touristy district, and treating it that way pays off.
 
-- **Skip the 8pm rush.** Everyone converges on the harborside railing right before Symphony of Lights. Arrive 30–40 minutes early to claim a spot, or skip the show and walk the quieter far ends of the promenade instead.
+- **Skip the sunset rush.** The railing near the Avenue of Stars fills up first. Arrive 30–40 minutes before sunset to claim a spot, or walk on to the quieter far ends of the promenade.
 - **Pack nothing, spend nothing.** The promenade itself is free, with no ticket booths or gates, a rarity in this part of town.
 - **Walk further than the Avenue of Stars.** Most visitors stop at the main viewing plaza. Continue toward the Hung Hom side or west past the Cultural Centre and the crowds thin fast.
 - **Bring water, not much else.** There's little shade and few vending options directly on the path; grab a drink before you arrive.
@@ -124,4 +107,4 @@ The promenade sits close enough to several other stops that you can build a loop
 - **Kowloon Park**, a short walk inland, for a green break
 - **1881 Heritage**, the former Marine Police headquarters, now boutiques and a hotel
 
-Give the promenade itself 45 minutes to an hour if you're just walking through, longer if you're staying for the light show.
+Give the promenade itself 45 minutes to an hour if you're just walking through, longer if you're staying for the skyline after dark.

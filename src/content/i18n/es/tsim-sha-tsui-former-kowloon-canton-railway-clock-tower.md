@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tsim-sha-tsui-former-kowloon-canton-railway-clock-tower
-srcHash: '7d04fe64b520'
+srcHash: '5ed6e9b1258f'
 title: 'Torre del Reloj del antiguo Ferrocarril Kowloon-Cantón: guía de viaje de Tsim Sha Tsui'
 description: Junto al muelle del Star Ferry y al Centro Cultural de Hong Kong, en el paseo marítimo de Tsim Sha Tsui (10 Salisbury Road, Kowloon), se alza la Torre del Reloj del antiguo Ferrocarril Kowloon-Cantón. Con 4.4★ (5,495 reseñas), le contamos qué opinan los visitantes, sus horarios y algunos consejos.
 quickAnswer: En pleno paseo marítimo de Tsim Sha Tsui, en el 10 de Salisbury Road (Kowloon), se levanta la Torre del Reloj del antiguo Ferrocarril Kowloon-Cantón, flanqueada por el muelle del Star Ferry y el Centro Cultural de Hong Kong. Al tratarse de un monumento al aire libre que Google indica actualmente como abierto las 24 horas, puede acercarse a verla a cualquier hora. Los fines de semana, la franja más tranquila suele ser de 7am–8am, mientras que entre las 3pm–11pm se registra la mayor afluencia.
@@ -65,7 +65,7 @@ La mayoría de los visitantes llega a la torre dentro de un paseo por el puerto,
 - **No se suba a las jardineras ni a las barandillas.** Se trata de un monumento declarado y el personal pide a la gente que baje.
 - **Lleve agua.** La plaza ofrece poca sombra, y en las húmedas tardes de verano la gente prefiere resguardarse bajo los aleros del Centro Cultural.
 
-Si desea ver el espectáculo de luces nocturno sobre el puerto, consulte el horario vigente en la web de la Junta de Turismo de Hong Kong. Después, reserve con bastante antelación un hueco junto a la barandilla del paseo, porque los sitios cercanos a la torre son los primeros en ocuparse.
+El espectáculo nocturno Symphony of Lights terminó el 18 de noviembre de 2026, pero los rascacielos se siguen iluminando al anochecer. Si desea verlos desde la barandilla del paseo, llegue antes de la puesta de sol, porque los sitios cercanos a la torre son los primeros en ocuparse.
 
 ## Paseos desde la torre
 

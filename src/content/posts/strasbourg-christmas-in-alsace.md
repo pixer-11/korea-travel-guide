@@ -41,7 +41,7 @@ place:
 tags:
   - strasbourg
   - Strasbourg Christmas Market
-quickAnswer: The 2026 dates for Strasbourg's Christmas Market (Marché de Noël) are November 27 to December 24, across eight markets in the city center, with Place Kléber's giant tree and Place de la Cathédrale as the anchor points. Give it a full day, arrive by late afternoon to see the lights come on, and book lodging early since this is one of Europe's oldest and busiest Christmas markets. The shop "Christmas in Alsace" at 10 Rue des Dentelles, near the cathedral, is a good year-round stop for Alsatian ornaments and gifts if you're visiting outside market season.
+quickAnswer: The 2026 dates for Strasbourg's Christmas Market (Marché de Noël) are November 27 to December 24, across eight markets in the city center, with Place Kléber's giant tree and Place de la Cathédrale as the anchor points. It fills a whole day, the lights come on in the late afternoon, and hotels sell out well in advance, because this is one of Europe's oldest and busiest Christmas markets. The shop "Christmas in Alsace" at 10 Rue des Dentelles, near the cathedral, is a good year-round stop for Alsatian ornaments and gifts if you're visiting outside market season.
 faq:
   - q: When exactly does Strasbourg's Christmas market run?
     a: In 2026 the dates are November 27 to December 24, daily from 11:30am to 9pm (until 10pm on December 11, 12, 18 and 19), with a last day that ends at 6pm. The big tree on Place Kléber stays lit until January 3 and the street lights until January 6.

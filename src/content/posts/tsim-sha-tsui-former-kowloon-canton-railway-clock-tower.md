@@ -73,6 +73,7 @@ faq:
     a: "The Star Ferry Pier, the Hong Kong Cultural Centre, the Hong Kong Space Museum and the Hong Kong Museum of Art are all within a few minutes' walk. So are the Avenue of Stars and The Peninsula hotel across Salisbury Road."
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-25'
 ---
 
 ## A clock tower whose station is gone
@@ -122,7 +123,7 @@ Most people come to the tower as part of a harbour stroll, so a few habits help:
 - **Don't climb the planters or railings.** It is a declared monument, and staff do ask people to get down.
 - **Bring water.** The plaza has little shade. On humid summer afternoons, people shelter under the Cultural Centre's overhangs instead.
 
-If you want the evening light show on the harbour, check the Hong Kong Tourism Board's site for the current schedule. Then claim a spot on the promenade railing well before it starts, because the spaces near the tower go first.
+The nightly Symphony of Lights show on the harbour ended on 18 November 2026, but the skyline still lights up after dark. If you want to watch from the promenade railing, come before sunset, because the spaces near the tower go first.
 
 ## Walking out from the tower
 

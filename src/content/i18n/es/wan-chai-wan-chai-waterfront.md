@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: wan-chai-wan-chai-waterfront
-srcHash: '5f8a3987be1e'
+srcHash: '154fa99d1ca1'
 title: 'Paseo marítimo de Wan Chai: guía de viaje'
 description: El paseo marítimo de Wan Chai (Wan Chai Waterfront) bordea el puerto en la costa norte de la isla de Hong Kong, en pleno distrito de Wan Chai.
 quickAnswer: El paseo marítimo de Wan Chai (Wan Chai Waterfront) bordea el puerto en la costa norte de la isla de Hong Kong, en pleno distrito de Wan Chai. Pasa junto al Centro de Convenciones y Exposiciones de Hong Kong (Hong Kong Convention and Exhibition Centre) y la plaza de la Bauhinia Dorada (Golden Bauhinia Square), con el perfil urbano de Tsim Sha Tsui justo enfrente, al otro lado del puerto Victoria (Victoria Harbour). Lo ideal es llegar a última hora de la tarde y quedarse hasta el anochecer. Para recorrerlo sin prisa basta con una hora, aunque hará falta más si decide seguir hacia el oeste hasta Central.
@@ -12,8 +12,8 @@ faq:
     a: De última hora de la tarde al anochecer. La luz del ocaso baña primero los rascacielos de Kowloon y, poco después, las torres se iluminan. A primera hora de la mañana puede asistir a la ceremonia de izado de bandera en la plaza de la Bauhinia Dorada, pero conviene consultar antes el horario.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Aproximadamente una hora basta para pasear con calma entre la plaza de la Bauhinia Dorada y las zonas de césped del extremo oriental. Si quiere continuar hacia el oeste hasta el frente marítimo de Central (Central Harbourfront), cuente con más tiempo, ya que a pie son entre 30 y 40 minutos.
-  - q: ¿Se puede ver la Sinfonía de Luces desde el paseo marítimo de Wan Chai?
-    a: Sí. El espectáculo de luces se despliega sobre ambas orillas y se ve bien desde aquí. Antes de ir, confirme la hora de inicio vigente con la Oficina de Turismo de Hong Kong.
+  - q: ¿Se puede ver todavía la Sinfonía de Luces desde el paseo marítimo de Wan Chai?
+    a: No. El espectáculo nocturno se despidió el 18 de noviembre de 2026. Los rascacielos de Tsim Sha Tsui se siguen iluminando al anochecer, y desde aquí se ven de frente, al otro lado del agua.
   - q: ¿Qué hay en los alrededores?
     a: Muy cerca se encuentran el Centro de Convenciones y Exposiciones de Hong Kong, la plaza de la Bauhinia Dorada y el muelle de Wan Chai (Wan Chai Ferry Pier), desde donde el Star Ferry cruza a Tsim Sha Tsui. Al sur, a pocos pasos por las pasarelas elevadas, esperan los restaurantes y bares de Lockhart Road y Jaffe Road.
 ---
@@ -47,7 +47,7 @@ Los carteles de las pasarelas indican «HKCEC» y «Golden Bauhinia Square». Si
 
 La franja que conviene buscar va de última hora de la tarde al anochecer. Como el sol se pone a su espalda, por el oeste, las fachadas de Kowloon reciben los últimos rayos cálidos. Después, las torres se van encendiendo una tras otra.
 
-Cada noche, el espectáculo Sinfonía de Luces (Symphony of Lights) se despliega sobre ambas orillas del puerto. Wan Chai es un lugar aceptable para verlo, aunque la música se oye mejor desde los miradores oficiales. Antes de organizarse en torno a él, consulte la hora de inicio vigente con la Oficina de Turismo de Hong Kong.
+Ya no hay que organizarse en torno a la hora del espectáculo. La Sinfonía de Luces (Symphony of Lights), que se celebraba cada noche, terminó el 18 de noviembre de 2026, después de 22 años, así que quédese todo el tiempo que le apetezca disfrutar de las vistas.
 
 Las primeras horas de la mañana son otra opción. En la plaza de la Bauhinia Dorada se celebra una ceremonia matinal de izado de bandera, y los tramos despejados se llenan de corredores y grupos de taichí. Si desea presenciar la ceremonia, confirme el horario de antemano.
 

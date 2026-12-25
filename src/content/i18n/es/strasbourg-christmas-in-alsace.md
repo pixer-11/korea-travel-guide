@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: strasbourg-christmas-in-alsace
-srcHash: 'ef8f357b1a91'
+srcHash: '31b539473dba'
 title: Navidad en Alsacia
 description: Las fechas de 2026 del Mercado de Navidad de Estrasburgo (Marché de Noël) van del 27 de noviembre al 24 de diciembre. Se reparte en ocho mercados del centro de la ciudad, con el gran árbol de Place Kléber y la Place de la Cathédrale como puntos de referencia.
-quickAnswer: Las fechas de 2026 del Mercado de Navidad de Estrasburgo (Marché de Noël) van del 27 de noviembre al 24 de diciembre. Se reparte en ocho mercados del centro de la ciudad, con el gran árbol de Place Kléber y la Place de la Cathédrale como puntos de referencia. Dedícale un día completo, llega a última hora de la tarde para ver cómo se encienden las luces, y reserva alojamiento con antelación, ya que se trata de uno de los mercados navideños más antiguos y concurridos de Europa. La tienda "Christmas in Alsace", en 10 Rue des Dentelles, cerca de la catedral, es una buena parada durante todo el año para adornos y regalos alsacianos si visitas la ciudad fuera de la temporada del mercado.
+quickAnswer: Las fechas de 2026 del Mercado de Navidad de Estrasburgo (Marché de Noël) van del 27 de noviembre al 24 de diciembre. Se reparte en ocho mercados del centro de la ciudad, con el gran árbol de Place Kléber y la Place de la Cathédrale como puntos de referencia. Recorrerlo entero lleva un día, las luces se encienden al caer la tarde y los hoteles se llenan con mucha antelación, porque es uno de los mercados navideños más antiguos y concurridos de Europa. La tienda "Christmas in Alsace", en 10 Rue des Dentelles, cerca de la catedral, es una buena parada durante todo el año para adornos y regalos alsacianos si visitas la ciudad fuera de la temporada del mercado.
 faq:
   - q: ¿Cuándo se celebra exactamente el mercado de Navidad de Estrasburgo?
     a: En 2026, del 27 de noviembre al 24 de diciembre. Los puestos abren a diario de 11:30 a 21:00 (hasta las 22:00 los días 11, 12, 18 y 19 de diciembre) y el último día, el 24, cierran a las 18:00. El gran árbol de Place Kléber sigue iluminado hasta el 3 de enero y las luces de las calles, hasta el 6 de enero.

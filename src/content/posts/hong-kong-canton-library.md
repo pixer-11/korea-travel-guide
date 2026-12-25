@@ -29,6 +29,7 @@ heroImage:
   focus:
     x: 50
     'y': 60
+updatedDate: '2026-12-25'
 ---
 
 ## Twenty-nine floors above Peking Road
@@ -83,7 +84,7 @@ Tsim Sha Tsui gives you a full evening around the meal. The harbourfront promena
 - **Avenue of Stars**, the waterfront walkway facing Hong Kong Island's skyline
 - **Harbour City**, the giant mall along Canton Road, for a wet-weather alternative
 
-The skyline's nightly light show, *A Symphony of Lights*, plays across the harbour in the evening. Check the Hong Kong Tourism Board's site for the current schedule and plan dinner either side of it.
+The skyline's nightly light show, *A Symphony of Lights*, ended for good on 18 November 2026. The towers across the harbour still light up after dark, so save a few minutes for the railing before or after dinner.
 
 ## Who will get the most out of it
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: wan-chai-wan-chai-temporary-promenade
-srcHash: 'efda3a601e98'
+srcHash: 'cb1418fbcab4'
 title: 'Paseo Marítimo Temporal de Wan Chai: Guía de Viaje (4.2★)'
 description: 'El Paseo Marítimo Temporal de Wan Chai es un paseo junto al agua detrás del Centro de Convenciones y Exposiciones de Hong Kong, en Wan Chai, abierto las 24 horas y sin coste de entrada. 4.2★ (548 opiniones): qué dicen los visitantes, horarios y consejos.'
 quickAnswer: El Paseo Marítimo Temporal de Wan Chai es un camino junto al agua situado detrás del Centro de Convenciones y Exposiciones de Hong Kong, en Wan Chai, abierto las 24 horas y sin coste de entrada. Está más tranquilo entre semana de 7:00 a 8:00 y los fines de semana de 7:00 a mediodía, así que conviene ir a pasear por la mañana si se quieren las vistas del puerto sin gente. Calcula entre 30 y 60 minutos para el paseo, más si llevas bicicleta o simplemente quieres sentarte a ver pasar los ferris hacia Kowloon.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cómo se llega al paseo en metro (MTR)?
     a: Toma la Island Line hasta la estación de Wan Chai, sal por la Salida A5 y sigue el sistema de pasarelas elevadas en dirección al Centro de Convenciones y Exposiciones de Hong Kong, bajando después hacia el paseo marítimo.
   - q: ¿Cuánto tiempo conviene reservar para la visita?
-    a: La mayoría de los visitantes dedica entre 30 y 60 minutos a recorrer el tramo; más tiempo si vas en bicicleta, si te quedas a ver el espectáculo de luces nocturno o si continúas hacia el paseo marítimo de Central y Admiralty.
+    a: La mayoría de los visitantes dedica entre 30 y 60 minutos a recorrer el tramo; más tiempo si vas en bicicleta, si te quedas a ver las vistas nocturnas o si continúas hacia el paseo marítimo de Central y Admiralty.
   - q: ¿Hay puestos de comida o bebida a lo largo del paseo?
     a: No hay vendedores ni quioscos en el propio paseo, así que conviene llevar agua o algo para picar, sobre todo si se visita ya de noche.
 ---
@@ -26,7 +26,7 @@ El nombre le hace un poco de flaco favor. "Temporal" se refiere a su situación 
 
 El paseo es una franja plana y pavimentada que corre junto al malecón, lo bastante ancha como para que peatones y ciclistas la compartan sin demasiados roces. Hay bancos y barandillas repartidos a intervalos en el lado del puerto, orientados hacia el agua y no hacia la carretera.
 
-Al otro lado del puerto se ve el perfil de Kowloon alzándose detrás de los embarcaderos del Star Ferry, con buques de contenedores y el propio Star Ferry cruzando en la distancia media. Por la noche se iluminan los edificios de ambas orillas, y este tramo es uno de los pocos puntos del lado de Wan Chai desde donde se puede ver el espectáculo Symphony of Lights sin necesidad de entrada ni recargo de bar en una azotea.
+Al otro lado del puerto se ve el perfil de Kowloon alzándose detrás de los embarcaderos del Star Ferry, con buques de contenedores y el propio Star Ferry cruzando en la distancia media. Por la noche se iluminan los edificios de ambas orillas, y este tramo es uno de los pocos puntos del lado de Wan Chai desde donde se puede contemplar todo el perfil iluminado sin necesidad de entrada ni recargo de bar en una azotea. El espectáculo nocturno Symphony of Lights terminó el 18 de noviembre de 2026.
 
 No hay coste de entrada ni verja de acceso. Está clasificado como parque, pero en la práctica funciona más como un corredor lineal junto al mar que como un espacio verde con césped o jardines plantados.
 
@@ -50,7 +50,7 @@ Si el viaje lo permite, un paseo un sábado o domingo por la mañana supera a ca
 
 ## La vigilia del puerto, las 24 horas
 
-Como el paseo nunca cierra, atrae por la noche a un tipo de visitante muy concreto que no se ve en los miradores de pago de Hong Kong: trabajadores en su descanso, corredores insomnes, parejas que han calculado el paseo para coincidir con el espectáculo de luces nocturno.
+Como el paseo nunca cierra, atrae por la noche a un tipo de visitante muy concreto que no se ve en los miradores de pago de Hong Kong: trabajadores en su descanso, corredores insomnes, parejas que pasean despacio con la ciudad iluminada de fondo.
 
 No hay carritos de venta ni quioscos abiertos toda la noche en este tramo, así que no es un lugar donde planear una comida. Conviene llevar agua propia si se piensa quedar después de la medianoche, porque aquí no hay dónde reponerla.
 

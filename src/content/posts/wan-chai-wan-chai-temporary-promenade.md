@@ -73,31 +73,18 @@ quickAnswer: >-
   to sit and watch the ferries cross to Kowloon.
 faq:
   - q: Is there an entrance fee for the Wan Chai Temporary Promenade?
-    a: >-
-      No, it's a free public waterfront walkway with no gates or ticket booths,
-      open 24 hours every day.
+    a: No, it's a free public waterfront walkway with no gates or ticket booths, open 24 hours every day.
   - q: What's the quietest time to visit?
-    a: >-
-      Weekdays it's calmest from 7am to 8am; on weekends the quiet window runs
-      much longer, from 7am to around noon. Avoid weekend afternoons between 2pm
-      and 6pm, when it's busiest.
+    a: Weekdays it's calmest from 7am to 8am; on weekends the quiet window runs much longer, from 7am to around noon. Avoid weekend afternoons between 2pm and 6pm, when it's busiest.
   - q: How do I get to the promenade by MTR?
-    a: >-
-      Take the Island Line to Wan Chai Station, leave via Exit A5, and follow
-      the elevated walkway system toward the Hong Kong Convention and Exhibition
-      Centre, then down to the waterfront.
+    a: Take the Island Line to Wan Chai Station, leave via Exit A5, and follow the elevated walkway system toward the Hong Kong Convention and Exhibition Centre, then down to the waterfront.
   - q: How long should I plan to spend here?
-    a: >-
-      Most visitors spend 30 to 60 minutes walking the stretch; longer if you're
-      cycling, watching the evening light show, or continuing on to the Central
-      and Admiralty waterfront.
+    a: Most visitors spend 30 to 60 minutes walking the stretch; longer if you're cycling, staying for the night view, or continuing on to the Central and Admiralty waterfront.
   - q: Is there food or drink available along the promenade?
-    a: >-
-      No vendors or kiosks line the walkway itself, so bring your own water or
-      snacks, especially if you're visiting late at night.
+    a: No vendors or kiosks line the walkway itself, so bring your own water or snacks, especially if you're visiting late at night.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-22'
+updatedDate: '2026-12-25'
 ---
 
 Most visitors to Wan Chai head straight for the Convention Centre's golden bauhinia statue and miss the strip of waterfront directly behind it. That's the Temporary Promenade: a paved harbourside walkway running along the water's edge on the Wan Chai side of Victoria Harbour, built as an interim public space while longer-term waterfront development continues around it.
@@ -108,7 +95,7 @@ The name undersells it a little. "Temporary" refers to the planning status, not 
 
 The promenade is a flat, paved strip running along the seawall, wide enough for pedestrians and cyclists to share without much friction. Benches and railings line the harbour side at intervals, angled toward the water rather than the road.
 
-Across the harbour you get Kowloon's skyline stacked up behind the Star Ferry piers, with container ships and the Star Ferry itself cutting through the middle distance. At night the buildings on both shores light up, and this stretch is one of the few spots on the Wan Chai side where you can watch the Symphony of Lights show without a ticket or a rooftop bar markup.
+Across the harbour you get Kowloon's skyline stacked up behind the Star Ferry piers, with container ships and the Star Ferry itself cutting through the middle distance. At night the buildings on both shores light up, and this stretch is one of the few spots on the Wan Chai side where you can take in the whole view without a ticket or a rooftop bar markup. The nightly Symphony of Lights show ended on 18 November 2026.
 
 There's no admission fee and no gate. It's classified as a park, but functionally it reads more like a linear waterfront corridor than a green space with lawns or planted gardens.
 
@@ -132,7 +119,7 @@ If your trip allows it, a weekend morning walk here beats almost any other slot:
 
 ## The 24-hour harbour-watch
 
-Because the promenade never closes, it draws a specific after-dark crowd you won't find at Hong Kong's ticketed viewpoints. Shift workers on a break, insomniac joggers, couples who've timed their walk to the nightly light show.
+Because the promenade never closes, it draws a specific after-dark crowd you won't find at Hong Kong's ticketed viewpoints. Shift workers on a break, insomniac joggers, couples out for a slow walk under the lights.
 
 There's no vendor cart or 24-hour kiosk along the stretch, so this isn't a spot to plan a meal around. Bring your own water if you're staying past midnight; nothing here restocks it for you.
 

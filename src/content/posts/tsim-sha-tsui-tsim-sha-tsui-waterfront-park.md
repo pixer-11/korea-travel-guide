@@ -1,6 +1,6 @@
 ---
 title: 'Tsim Sha Tsui Waterfront Park: Travel Guide (4.4★)'
-description: Tsim Sha Tsui Waterfront Park is the promenade stretch along Victoria Harbour where you get the postcard view of Hong Kong Island's skyline, especially at dusk when the Symphony of Lights kicks in around 8pm. 4.4★ (2,150 reviews). What visitors say, hours, and tips.
+description: Tsim Sha Tsui Waterfront Park is the promenade stretch along Victoria Harbour where you get the postcard view of Hong Kong Island's skyline, especially at dusk, when the towers light up. 4.4★ (2,150 reviews). What visitors say, hours, and tips.
 country: Hong Kong
 region: Tsim Sha Tsui
 category: attraction
@@ -65,47 +65,35 @@ place:
 tags:
   - tsim sha tsui
   - top attraction
-quickAnswer: Tsim Sha Tsui Waterfront Park is the promenade stretch along Victoria Harbour where you get the postcard view of Hong Kong Island's skyline, especially at dusk when the Symphony of Lights kicks in around 8pm. It's open 24 hours and free. Go early (7am to 9am on weekdays, 7am to 10am on weekends) to have the railing to yourself; avoid 4pm to 11pm on weekends when it's packed.
+quickAnswer: Tsim Sha Tsui Waterfront Park is the promenade stretch along Victoria Harbour where you get the postcard view of Hong Kong Island's skyline, especially at dusk, when the towers light up. It's open 24 hours and free. Go early (7am to 9am on weekdays, 7am to 10am on weekends) to have the railing to yourself; avoid 4pm to 11pm on weekends when it's packed.
 faq:
   - q: Is Tsim Sha Tsui Waterfront Park free to visit?
-    a: 'Yes, it''s a public park with no entry fee, open 24 hours every day.'
+    a: Yes, it's a public park with no entry fee, open 24 hours every day.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekdays 7am–9am and weekends 7am–10am are the calmest windows. Avoid
-      weekends from 4pm to 11pm, when crowds peak for sunset and the evening
-      light show.
+    a: Weekdays 7am–9am and weekends 7am–10am are the calmest windows. Avoid weekends from 4pm to 11pm, when crowds peak for sunset and the night view.
   - q: How do I get there by MTR?
-    a: >-
-      Take the East Rail Line to Tsim Sha Tsui Station and use Exit J, then
-      follow signs toward the harbour. It's a short walk through an underpass to
-      the promenade.
+    a: Take the Tuen Ma Line to East Tsim Sha Tsui Station. From Exit J it's a few minutes to the Avenue of Stars, and the park lies further east along the same promenade.
   - q: How long should I spend here?
-    a: >-
-      30–45 minutes is enough for the view and a walk along the promenade;
-      budget closer to 1.5–2 hours if you want to time it around sunset and the
-      8pm Symphony of Lights.
+    a: 30–45 minutes is enough for the view and a walk along the promenade; budget closer to 1.5–2 hours if you want to watch the sun go down and the city light up.
   - q: What's nearby worth combining with this visit?
-    a: >-
-      The Avenue of Stars is a short walk west along the same promenade, and the
-      Star Ferry Pier and K11 Musea shopping complex are both within easy
-      walking distance.
+    a: The Avenue of Stars is a short walk west along the same promenade, and the Star Ferry Pier and K11 Musea shopping complex are both within easy walking distance.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-22'
+updatedDate: '2026-12-25'
 ---
 
 ## Why go
 
 You come here for one thing: the view across Victoria Harbour, unobstructed, at eye level with the water.
 
-The skyline of Hong Kong Island rises directly across the harbour, IFC2, Bank of China, the cluster of towers stacked up Victoria Peak behind them. By day it's hazy blue-grey glass. By night it's a wall of light, and at 8pm the buildings on both shores run a synchronized light show, the Symphony of Lights, that's been running since 2004.
+The skyline of Hong Kong Island rises directly across the harbour, IFC2, Bank of China, the cluster of towers stacked up Victoria Peak behind them. By day it's hazy blue-grey glass. By night it's a wall of light. The Symphony of Lights, the synchronized show that ran at 8pm every night from 2004, ended on 18 November 2026, but the towers still light up after dark.
 
 ## Getting there
 
 The park runs along the water in Tsim Sha Tsui East, an easy walk from several MTR exits.
 
-- **East Rail Line / Tsim Sha Tsui Station**: Exit J, then follow the underpass toward the harbour.
-- **Star Ferry Pier**: if you're arriving from Central, the ferry ride itself is part of the experience, and the pier is a short walk south along the promenade.
+- **Tuen Ma Line / East Tsim Sha Tsui Station**: Exit J, then walk east along the promenade.
+- **Star Ferry Pier**: if you're arriving from Central, the ferry ride itself is part of the experience, and the park is a little over 1 km east of the pier along the promenade.
 - **Kowloon-Canton Railway clock tower**: a fixed landmark near the promenade's western end, useful for orienting yourself.
 
 ## What you'll actually see
@@ -120,7 +108,7 @@ The park never closes, it's open 24 hours every day, so timing is entirely about
 
 Early morning, 7am to 9am on weekdays and 7am to 10am on weekends, is the quietest window. You'll have long stretches of railing with no one else in frame, good light for photos, and a cooler temperature before Hong Kong's humidity sets in.
 
-Avoid the weekend window of 4pm to 11pm if you dislike crowds. That's when the promenade fills with people arriving for sunset and the light show. If you want the Symphony of Lights without the crush, arrive by 6:30pm to stake out a spot before it fills in.
+Avoid the weekend window of 4pm to 11pm if you dislike crowds. That's when the promenade fills with people arriving for sunset and the night view. If you want a place at the railing, come well before the sun goes down.
 
 ## What to bring and skip
 
@@ -135,6 +123,6 @@ Locals treat this as a through-route as much as a destination, a place to jog, w
 
 If you want to beat the crowds rather than avoid the place entirely, come at dawn. The 7am–9am weekday window and 7am–10am weekend window are genuinely calm, with mostly exercisers and a handful of photographers.
 
-Nobody pays for entry. It's a public park, always free, no ticket booth to look for. There's no formal queue system for the light show; people simply claim a spot along the railing, so arriving 60–90 minutes early on weekends is the practical move if you want an unobstructed view.
+Nobody pays for entry. It's a public park, always free, no ticket booth to look for. People simply claim a spot along the railing, so on weekends arriving 60–90 minutes before sunset is the practical move if you want an unobstructed view.
 
-The common tourist mistake is showing up right at 8pm expecting open space at the rail, by then the best spots near the viewing platform are taken. Walk a bit further east or west of the main platform; the view is nearly as good and noticeably less crowded.
+The common tourist mistake is showing up right at sunset expecting open space at the rail. By then the best spots near the viewing platform are taken. Walk a bit further east or west of the main platform; the view is nearly as good and noticeably less crowded.

@@ -1,6 +1,6 @@
 ---
 title: 'Avenue of Stars HK: Tsim Sha Tsui Travel Guide (4.4★)'
-description: The Avenue of Stars sits on the Tsim Sha Tsui waterfront, a short walk from Star Ferry Pier, with Bruce Lee's statue and dozens of handprint plaques honoring Hong Kong cinema. 4.4★ (17,758 reviews). What visitors say, hours, and tips.
+description: The Avenue of Stars sits on the Tsim Sha Tsui waterfront, a short walk from Star Ferry Pier, with Bruce Lee's statue and more than a hundred film stars' handprints set into the railing. 4.4★ (17,758 reviews). What visitors say, hours, and tips.
 country: Hong Kong
 region: Tsim Sha Tsui
 category: attraction
@@ -60,64 +60,48 @@ place:
 tags:
   - tsim sha tsui
   - top attraction
-quickAnswer: >-
-  The Avenue of Stars sits on the Tsim Sha Tsui waterfront, a short walk from
-  Star Ferry Pier, with Bruce Lee's statue and dozens of handprint plaques
-  honoring Hong Kong cinema. It's open 24 hours and free. Go between 7am and 9am
-  to have the promenade nearly to yourself — by mid-afternoon on weekends it's
-  packed straight through to 11pm.
+quickAnswer: The Avenue of Stars sits on the Tsim Sha Tsui waterfront, a short walk from Star Ferry Pier, with Bruce Lee's statue and more than a hundred film stars' handprints set into the railing. It's open 24 hours and free. Go between 7am and 9am to have the promenade nearly to yourself. By mid-afternoon on weekends it's packed, and it stays that way until 11pm.
 faq:
   - q: How do I get to the Avenue of Stars from Central?
-    a: >-
-      Take the Star Ferry from Central Pier to Tsim Sha Tsui (about 8-10
-      minutes), then walk east along the harbourfront. Alternatively, ride the
-      MTR to East Tsim Sha Tsui Station and follow signs to Salisbury Road.
+    a: Take the Star Ferry from Central Pier to Tsim Sha Tsui (about 8-10 minutes), then walk east along the harbourfront. Alternatively, ride the MTR to East Tsim Sha Tsui Station. From Exit J it's a few minutes' walk.
   - q: Is there an admission fee?
-    a: >-
-      No, the Avenue of Stars is free and open to the public 24 hours a day,
-      every day.
+    a: No, the Avenue of Stars is free and open to the public 24 hours a day, every day.
   - q: When is the quietest time to visit?
-    a: >-
-      Both weekdays and weekends are calmest between 7am and 9am. Avoid weekend
-      afternoons from 3pm to 11pm, when crowds are heaviest.
+    a: Both weekdays and weekends are calmest between 7am and 9am. Avoid weekend afternoons from 3pm to 11pm, when crowds are heaviest.
   - q: How long should I plan to spend there?
-    a: >-
-      A relaxed walk end to end takes 45 minutes to an hour, longer if you queue
-      for photos at the Bruce Lee statue or stay for the evening light show.
+    a: A relaxed walk end to end takes 45 minutes to an hour, longer if you queue for photos at the Bruce Lee statue or stay to watch the skyline light up.
   - q: What else is nearby?
-    a: >-
-      The Hong Kong Cultural Centre, Museum of Art, Space Museum, and Clock
-      Tower are all within a few minutes' walk along the same waterfront.
+    a: The Hong Kong Cultural Centre, Museum of Art, Space Museum, and Clock Tower are all within a few minutes' walk along the same waterfront.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-30'
+updatedDate: '2026-12-25'
 ---
 
 ## Why go
 
 This isn't a museum you tour. It's a stretch of harbourfront you walk along, slowly, with Hong Kong Island glowing across the water. The draw is twofold: the skyline view and the tribute to a century of Hong Kong film.
 
-Plaques set into the pavement carry the handprints of stars like Jackie Chan, Bruce Lee, and Anita Mui. A bronze Bruce Lee statue, fist raised mid-kick, is the spot everyone lines up to photograph.
+More than a hundred names from Hong Kong cinema, Jackie Chan, Andy Lau and Michelle Yeoh among them, are set into the wooden handrail beside the water, many with their handprints. The bronze Bruce Lee, fists up and ready to strike, is the statue everyone lines up to photograph.
 
 ## Getting there
 
-The Avenue runs along the Tsim Sha Tsui waterfront, easiest reached on foot from the Star Ferry Pier after crossing from Central by ferry, a ride that's an attraction in itself. Alternatively, take the MTR to East Tsim Sha Tsui Station and follow signs for the Avenue of Stars or Salisbury Road.
+The Avenue runs along the Tsim Sha Tsui waterfront, easiest reached on foot from the Star Ferry Pier after crossing from Central by ferry, a ride that's an attraction in itself. Alternatively, take the MTR to East Tsim Sha Tsui Station and leave by Exit J, a few minutes' walk away.
 
-- **By ferry**: Star Ferry from Central Pier, then walk east along the harbourfront.
-- **By MTR**: East Tsim Sha Tsui Station, exit toward Salisbury Road.
+- **By ferry**: Star Ferry from Central or Wan Chai, then walk east along the harbourfront.
+- **By MTR**: East Tsim Sha Tsui Station, Exit J.
 - **On foot**: connects directly to the Hong Kong Cultural Centre and Museum of Art promenade.
 
 ## What to see and do
 
-Budget 45 minutes to an hour for a full walk end to end, longer if you're queuing for photos. The handprint plaques run in a loose chronological line, so you can trace Hong Kong cinema's history just by walking.
+Budget 45 minutes to an hour for a full walk end to end, longer if you're queuing for photos. The handprints run in a loose chronological line, so you can trace Hong Kong cinema's history just by walking. Scan the QR code beside a name for a short biography and film clips.
 
 Beyond the Bruce Lee statue, look for:
 
-- The Golden Bauhinia-style lighting rig, lit for the nightly *A Symphony of Lights* show
+- The statues of singer and actress Anita Mui and of McDull, the cartoon pig
 - Handprints of directors and stars spanning decades of Hong Kong film
 - Unobstructed views of the Central skyline and Victoria Harbour
 
-If you're there after dark, the multimedia light show over the harbour runs most evenings. Check current showtimes locally, as they shift.
+The nightly *A Symphony of Lights* show ended on 18 November 2026, after 22 years. The towers across the water still light up after dark, so an evening walk here is as good as ever.
 
 ## When to go
 
@@ -129,19 +113,19 @@ Sunset is genuinely the best light for photos, but it also overlaps with the bus
 
 ## How to visit like a local
 
-This is a very popular stop, not a hidden one. The trick is beating the crowds rather than avoiding them altogether. Come right at 7am and you'll get the harbour, the statue, and the plaques almost to yourself.
+This is a very popular stop, not a hidden one. The trick is beating the crowds rather than avoiding them altogether. Come right at 7am and you'll get the harbour, the statue, and the handprints almost to yourself.
 
 - **Payment**: none needed. The Avenue itself is free and unticketed.
 - **Photos at the Bruce Lee statue**: expect a short wait midday; early morning or after midnight it's usually clear.
-- **Etiquette**: step around the handprint plaques rather than over them, many visitors treat them like a walk of fame and photograph each one.
-- **Common mistake**: arriving right at sunset expecting space. That's exactly when weekend crowds peak, especially near showtime for the light display.
+- **Etiquette**: many visitors photograph the handprints one by one, so leave them room at the railing. Smoking, cycling and drones aren't allowed.
+- **Common mistake**: arriving right at sunset expecting space. That's exactly when weekend crowds peak.
 - **Combine it with**: the Star Ferry crossing, the Museum of Art next door, or a slow dinner in Tsim Sha Tsui once the crowds thin after 11pm.
 
 Bring layers if you're going for sunrise, the harbourfront wind picks up early, even when the day turns warm later.
 
 ## Nearby and practical notes
 
-The Avenue sits within easy walking distance of Tsim Sha Tsui's main sights, so it pairs naturally with a half-day itinerary rather than standing alone. The Hong Kong Cultural Centre, Space Museum, and Clock Tower are all a few minutes' walk east.
+The Avenue sits within easy walking distance of Tsim Sha Tsui's main sights, so it pairs naturally with a half-day itinerary rather than standing alone. The Hong Kong Cultural Centre, Space Museum, and Clock Tower are all a few minutes' walk west.
 
 There's no admission fee and no closing time, which makes it one of the few Hong Kong attractions you can genuinely visit on a whim, whether that's a pre-breakfast walk or a last stop after a late dinner across the harbour.
 

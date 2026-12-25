@@ -1,6 +1,6 @@
 ---
 title: 'Hong Kong Observation Wheel: Travel Guide (4.3★)'
-description: The Hong Kong Observation Wheel sits right on the Central waterfront near the Star Ferry Pier, offering 20-minute rides in enclosed, air-conditioned cabins with harbour and skyline views. 4.3★ (14,692 reviews). What visitors say, hours, and tips.
+description: The Hong Kong Observation Wheel sits right on the Central waterfront near the Star Ferry Pier, offering rides in enclosed, air-conditioned cabins with harbour and skyline views. 4.3★ (14,692 reviews). What visitors say, hours, and tips.
 country: Hong Kong
 region: Hong Kong
 category: attraction
@@ -61,16 +61,10 @@ place:
 tags:
   - hong kong
   - top attraction
-quickAnswer: >-
-  The Hong Kong Observation Wheel sits right on the Central waterfront near the
-  Star Ferry Pier, offering 20-minute rides in enclosed, air-conditioned cabins
-  with harbour and skyline views. It's busiest on weekend afternoons between 1pm
-  and 9pm, so aim for a weekday or an early weekend slot instead. Go around
-  sunset for the best light on Victoria Harbour and the Symphony of Lights show
-  afterward.
+quickAnswer: The Hong Kong Observation Wheel sits right on the Central waterfront near the Star Ferry Pier, offering rides in enclosed, air-conditioned cabins with harbour and skyline views. It's busiest on weekend afternoons between 1pm and 9pm, so aim for a weekday or an early weekend slot instead. Go around sunset for the best light on Victoria Harbour, then stay to see the towers light up.
 faq:
   - q: How long does the ride last?
-    a: Each rotation takes about 20 minutes, giving you a couple of full loops over the harbour.
+    a: Allow 15 to 20 minutes. One ride takes you round two or three times.
   - q: What's the quietest time to visit?
     a: Weekdays from 12pm to 10pm are calmer, and on weekends the window from 11am to 1pm sees fewer crowds than the afternoon rush.
   - q: When should I avoid going?
@@ -78,10 +72,10 @@ faq:
   - q: How do I get there by MTR?
     a: Take Hong Kong Station (Tung Chung or Airport Express line), Exit A2, and follow signs to the Star Ferry Pier waterfront. It's a short walk from there.
   - q: Is it worth combining with anything else nearby?
-    a: Yes, it sits right by the Star Ferry Pier and Central Harbourfront, and lines up well with the nightly Symphony of Lights show at 8pm.
+    a: Yes, it sits right by the Star Ferry Pier and Central Harbourfront, so a ferry crossing or a walk along the water fits easily before or after your ride.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-06'
+updatedDate: '2026-12-25'
 ---
 
 ## Why go
@@ -102,9 +96,9 @@ If you're coming from Kowloon, the Star Ferry from Tsim Sha Tsui drops you withi
 
 ## What to expect
 
-Each rotation takes around 20 minutes, enough time for a couple of full loops without feeling rushed.
+A ride takes 15 to 20 minutes and goes round two or three times, so you see the view from the top more than once.
 
-Cabins hold small groups, and on a clear evening you can pick out landmarks across the harbour: the IFC towers, the Peak in silhouette, ferries cutting white lines across the water. By night the skyline lights up in full, and the whole ride becomes a slow-motion light show.
+Cabins hold small groups, and on a clear evening you can pick out the IFC towers behind you, the Peak in silhouette, the Kowloon skyline across the harbour and ferries cutting white lines through the water. By night the skyline lights up in full, and the whole ride becomes a slow-motion light show.
 
 There's a small garden and seating area around the base, useful if you're waiting for your slot or just want to sit by the water afterward.
 
@@ -112,7 +106,7 @@ There's a small garden and seating area around the base, useful if you're waitin
 
 Sunset is the sweet spot, you get daylight views on the way up and city lights by the time you're heading back down.
 
-If you can, time your visit to overlap with the nightly Symphony of Lights at 8pm, when buildings across both sides of the harbour sync up with music and laser displays.
+The nightly Symphony of Lights show ended on 18 November 2026, so there's no need to plan your ride around 8pm any more. The towers on both shores still light up after dark.
 
 Weekday hours run noon to 10pm; Friday through Sunday it opens earlier, at 11am, and stays open until 11pm. Crowds are thinner on weekdays from noon onward and on weekends from 11am to 1pm.
 

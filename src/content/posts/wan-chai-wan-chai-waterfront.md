@@ -30,18 +30,19 @@ tags:
   - "viewpoint"
 quickAnswer: "Wan Chai Waterfront is the harbourside promenade on Hong Kong Island's north shore in Wan Chai. It runs past the Hong Kong Convention and Exhibition Centre and Golden Bauhinia Square, looking straight across Victoria Harbour at the Tsim Sha Tsui skyline. Come late afternoon and stay into dusk; an hour is enough for a slow walk, or longer if you continue west to Central."
 faq:
-  - q: "How do I get to Wan Chai Waterfront by MTR?"
-    a: "Take the Island Line to Wan Chai Station and use Exit A5. A covered footbridge leads north past Central Plaza to the Convention Centre and the harbour in about 10 minutes. Exhibition Centre Station on the East Rail Line is closer still."
-  - q: "When is the best time to visit?"
-    a: "Late afternoon into dusk. The Kowloon skyline catches the evening light, and then the towers light up. Early morning suits the flag-raising ceremony at Golden Bauhinia Square, but check its schedule first."
-  - q: "How long should I spend there?"
-    a: "About an hour for a relaxed walk between Golden Bauhinia Square and the eastern lawns. Allow longer if you continue west toward Central Harbourfront, which takes roughly 30–40 minutes on foot."
-  - q: "Can I watch the Symphony of Lights from Wan Chai Waterfront?"
-    a: "Yes, the light show plays across both shores and is visible from here. Confirm the current start time with the Hong Kong Tourism Board before you go."
-  - q: "What is nearby?"
-    a: "Nearby are the Hong Kong Convention and Exhibition Centre, Golden Bauhinia Square, and the Wan Chai Ferry Pier with Star Ferry crossings to Tsim Sha Tsui. The restaurants and bars of Lockhart Road and Jaffe Road are a short footbridge walk south."
+  - q: How do I get to Wan Chai Waterfront by MTR?
+    a: Take the Island Line to Wan Chai Station and use Exit A5. A covered footbridge leads north past Central Plaza to the Convention Centre and the harbour in about 10 minutes. Exhibition Centre Station on the East Rail Line is closer still.
+  - q: When is the best time to visit?
+    a: Late afternoon into dusk. The Kowloon skyline catches the evening light, and then the towers light up. Early morning suits the flag-raising ceremony at Golden Bauhinia Square, but check its schedule first.
+  - q: How long should I spend there?
+    a: About an hour for a relaxed walk between Golden Bauhinia Square and the eastern lawns. Allow longer if you continue west toward Central Harbourfront, which takes roughly 30–40 minutes on foot.
+  - q: Can I still watch the Symphony of Lights from Wan Chai Waterfront?
+    a: No. The nightly show gave its last performance on 18 November 2026. The Tsim Sha Tsui towers still light up after dark, and from here you see them straight across the water.
+  - q: What is nearby?
+    a: Nearby are the Hong Kong Convention and Exhibition Centre, Golden Bauhinia Square, and the Wan Chai Ferry Pier with Star Ferry crossings to Tsim Sha Tsui. The restaurants and bars of Lockhart Road and Jaffe Road are a short footbridge walk south.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-25'
 ---
 
 Victoria Harbour is narrowest here. From the railings of Wan Chai Waterfront, Tsim Sha Tsui feels close enough to read the hotel signs on the far shore. Ferries, barges and tour junks cross the water in front of you, and the wake slaps against the seawall below your feet.
@@ -73,7 +74,7 @@ The footbridge signs point to "HKCEC" and "Golden Bauhinia Square". Follow those
 
 Late afternoon into dusk is the window to aim for. The sun sets behind you in the west, so the Kowloon side takes the last warm light on its facades. Then the towers light up one after another.
 
-The nightly Symphony of Lights show plays across both shores of the harbour. Wan Chai is a reasonable spot to watch it, though the music is clearest from the official viewing points. Check the current start time with the Hong Kong Tourism Board before you plan around it.
+There is no show time to plan around any more. The nightly Symphony of Lights ended on 18 November 2026, after 22 years, so stay for as long as you like the view.
 
 Early mornings are another option. Golden Bauhinia Square holds a morning flag-raising ceremony, and joggers and tai chi groups use the open stretches. If you want to see the ceremony, confirm the schedule beforehand.
 
