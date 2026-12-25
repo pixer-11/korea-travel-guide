@@ -31973,9 +31973,9 @@
  },
  "olavarria-festival-de-doma-y-folclore-de-olavarria\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Festival_de_la_Doma_y_el_Folklore_Jesus_Mar%C3%ADa.jpg/3840px-Festival_de_la_Doma_y_el_Folklore_Jesus_Mar%C3%ADa.jpg": {
   "slug": "olavarria-festival-de-doma-y-folclore-de-olavarria",
-  "verdict": "MATCH",
-  "reason": "patrol replace: Festival de Doma y Folclore event with horses, crowds, stage",
-  "at": "2026-12-24T19:37:29.383Z"
+  "verdict": "MISMATCH",
+  "reason": "hand-reviewed: filename shares only \"doma\" with the event title (audit-event-hero-identity --reject)",
+  "at": "2026-12-25T07:44:37.730Z"
  },
  "olavarria-festival-de-doma-y-folclore-de-olavarria\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Molchat_Doma%2C_Progresja_Warsaw_17.11.2024_4.jpg/3840px-Molchat_Doma%2C_Progresja_Warsaw_17.11.2024_4.jpg": {
   "slug": "olavarria-festival-de-doma-y-folclore-de-olavarria",
