@@ -1,6 +1,6 @@
 ---
 title: 'Lingjiao Waterfall: Pingxi Travel Guide (4.1★)'
-description: Lingjiao Waterfall (also spelled Lingjiao/Língjiǎo Falls) sits in Pingxi District, New Taipei City, reached by a short rainforest trail off the old railway line. 4.1★ (2,131 reviews). What visitors say, hours, and tips.
+description: 'Lingjiao Waterfall, the second-largest in Pingxi, is a ten-minute walk from Lingjiao Station on the Pingxi Line. Come to look, not to swim: the pool has been off limits since 2020. 4.1★ (2,131 reviews). What visitors say, hours, and tips.'
 country: Taiwan
 region: Pingxi
 category: attraction
@@ -19,113 +19,70 @@ gallery: []
 place:
   id: ChIJ-VY3hjRRXTQRiLphc8yT1-0
   name: Lingjiao Waterfall
-  address: 'Pingxi District, New Taipei City, Taiwan 226'
+  address: Pingxi District, New Taipei City, Taiwan 226
   rating: 4.1
   userRatingsTotal: 2131
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=17138329413300107912&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=17138329413300107912&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 25.0281306
   lng: 121.7486399
-  openingHours:
-    - 'Monday: Open 24 hours'
-    - 'Tuesday: Open 24 hours'
-    - 'Wednesday: Open 24 hours'
-    - 'Thursday: Open 24 hours'
-    - 'Friday: Open 24 hours'
-    - 'Saturday: Open 24 hours'
-    - 'Sunday: Open 24 hours'
-  busyness:
-    updated: 2026-09-12T00:00:00.000Z
-    weekendQuiet:
-      - 7
-    weekendBusy:
-      - 9
-      - 10
-      - 11
-      - 12
-      - 13
-      - 14
-      - 15
-      - 17
-      - 19
-      - 22
-    venueId: ven_302d315479386368704c695251545852526a683359562d4a496843
+  hoursOmitted: open-air waterfall without a gate or closing time; the steps down are for daylight
 tags:
   - pingxi
   - park
-quickAnswer: >-
-  Lingjiao Waterfall (also spelled Lingjiao/Língjiǎo Falls) sits in Pingxi
-  District, New Taipei City, reached by a short rainforest trail off the old
-  railway line. It's a two-tier drop into an emerald swimming pool, open around
-  the clock with no admission fee, and quietest on weekends between 7am and 8am
-  before day-trippers from Taipei arrive. Plan for roughly 30-45 minutes at the
-  falls, more if you're swimming.
+quickAnswer: Lingjiao Waterfall is a broad curtain of water on the Keelung River in Pingxi, New Taipei City, about 40 metres wide and 11 metres high. Take the Pingxi Line to Lingjiao Station, not to Pingxi or Jingtong; the falls are about ten minutes from the platform. There's no ticket and no gate. Swimming and other water activities have been banned here since October 2020, after a student drowned. Allow 30 to 45 minutes.
 faq:
   - q: How do I get to Lingjiao Waterfall from Taipei?
-    a: >-
-      Take the Pingxi Branch Railway from Ruifang Station to Pingxi or Jingtong
-      Station, then walk or take a short taxi to the marked trailhead. Driving
-      is also possible, with informal roadside parking near the trail entrance.
+    a: Take a train from Taipei Main Station to Ruifang and change to the Pingxi Line. Lingjiao is the sixth stop, about 40 minutes from Ruifang and two stops after Shifen. The falls are about ten minutes on foot from the platform. Bus 795 from Muzha metro station also stops nearby, at Tianzi.
   - q: Is there an entrance fee?
-    a: >-
-      No, Lingjiao Waterfall has no gate or admission charge and is accessible
-      24 hours a day.
-  - q: When is it least crowded?
-    a: >-
-      Weekends are quietest between 7am and 8am, before day-trippers arrive; the
-      busiest stretch runs from 9am to as late as 11pm on weekends.
+    a: No. There's no ticket and no gate. Come in daylight, because the way down is on steps through the woods.
+  - q: Is the waterfall open after the repairs?
+    a: Yes, it was open again in autumn 2026. New concrete steps have replaced the rough old ones, and the former viewing spot at the bottom is closed off, so you now look at the falls from beside the grottoes.
   - q: Can you swim in the pool at the base?
-    a: >-
-      Yes, the pool at the base is popular for wading and swimming in dry
-      conditions, though there's no lifeguard, so check recent rainfall and
-      current strength before getting in.
+    a: No. New Taipei City has banned swimming and other water activities below the falls since October 2020, after a student slipped in and drowned that August. The pool is deep and has currents under the surface. You may see people in the water. Don't join them.
   - q: How long should I plan to spend there?
-    a: >-
-      Most visitors spend 30-45 minutes at the falls, or longer if swimming;
-      pair it with Pingxi Old Street for a half-day trip.
+    a: About 30 to 45 minutes, including the walk from the station and back. Trains run roughly once an hour, so check the next one before you go down.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-01'
+updatedDate: '2026-12-25'
 ---
 
-Pingxi is known for sky lanterns and a slow branch-line railway, but Lingjiao Waterfall is the district's answer for anyone who wants water instead of paper lanterns overhead. It drops in two separate spouts down a mossy rock face into a pool the color of green glass bottles, the kind of spot locals swam in long before it showed up on travel blogs.
+Shifen gets the tour buses. Two stops further along the Pingxi Line, Lingjiao gets a handful of people and the second-largest waterfall in the district: a curtain of water about 40 metres wide, dropping 11 metres into a deep green pool on the Keelung River.
 
-## Finding the trail
+## Getting there from Lingjiao Station
 
-The waterfall sits back from the main road through Pingxi, accessed by a marked path that cuts through subtropical forest before opening onto the rocks at the base. The trail is short, generally under 15 minutes each way, but it's uneven in sections with tree roots and wet stone, so flat-soled sandals are a bad idea here.
+Get off at **Lingjiao**, not at Pingxi or Jingtong. It's the sixth stop from Ruifang, about 40 minutes away, and trains run roughly once an hour. The station is unstaffed, so tap your EasyCard on the reader when you get off and again when you leave.
 
-Most visitors arrive by combining it with the Pingxi Branch Railway, riding to Pingxi or Jingtong Station and then walking or taking a short taxi to the trailhead. There's no single official parking lot at the falls, so drivers typically leave cars along the main road nearby and walk in.
+1. Cross the tracks at the end of the platform and walk through the small car park on your left.
+2. Follow the path beside the railway, back in the direction of Wanggu and Shifen. A sign points to the falls.
+3. After a couple of minutes, take the steps down on your right. The descent takes about five minutes.
 
-## What you'll find at the base
+If you miss the sign, ask at the grocery shop by the station.
 
-The draw is the two-tiered drop and the pool it feeds, deep and still enough in the dry season for wading and swimming. Water clarity depends heavily on recent rain: after a storm the pool runs cloudy and the current picks up, while a dry stretch brings out the green that gives the spot its reputation.
+By bus, take the 795 from Muzha Station on Taipei's Wenhu metro line. Get off at Tianzi, on the main road, and follow the signs to Lingjiao Station, about five minutes away.
 
-There's no facility infrastructure at the falls themselves, no changing rooms, no lifeguard, no snack stand. Bring your own water, a towel, and grippy footwear, and treat the rocks around the pool as slick even when they look dry.
+The railway runs through steep, wet country. Rain washed out part of it in October 2025, and the whole line only reopened on 31 January 2026. After a typhoon or several days of heavy rain, check Taiwan Railway's notices before you set out.
+
+## What you'll see
+
+The steps were rebuilt in 2026 and the old viewing spot at the bottom is closed off. You now watch the falls from beside the **grottoes**, a cluster of low hollows and stairs in the rock that gives the place its other name, Lingjiao Grotto Waterfall (嶺腳石窟瀑布). There isn't much room to stand, and the stone inside the grottoes is slippery, so take your photos from the steps.
+
+This was once a private attraction with an entrance fee. It closed long ago, and you'll pass what's left of it on the way down.
+
+## Stay out of the water
+
+Swimming and other water activities are **banned** below the falls. New Taipei City brought in the rule in October 2020, two months after a student slipped off the bank and drowned, and signs at the falls repeat it. The pool is deep, the falls create currents under the surface, and the river can rise quickly after rain.
+
+Older blogs still recommend swimming and cliff jumping here. Ignore them, and don't follow anyone you see doing it.
 
 ## When to go
 
-Lingjiao is open 24 hours with no gate, but that doesn't mean it's ever truly empty. On weekends the busiest stretch runs from 9am until as late as 11pm, when the trail and the pool's edge fill with visitors making a day of it alongside the nearby railway towns.
+Pick a dry day and come in daylight. The steps are steep in places and slippery in the rain, which falls often in these hills in autumn and winter. In the warmer months, bring insect repellent or long sleeves, because there are plenty of mosquitoes on the path. There are no toilets at the falls, so use the one at the station first.
 
-If you want the place closer to how it looks in photos, minus the crowd, weekends between 7am and 8am are the quiet window. Weekday mornings tend to be calmer too, simply because the railway crowds haven't arrived yet from Taipei.
+## Making more of the stop
 
-## Swimming and safety at the pool
+- **Wanggu Waterfall:** one station back towards Shifen. A forest trail connects the two villages; allow about two hours to walk it and see both falls.
+- **Cafés in Lingjiao:** a few old houses near the station have become small cafés. Yangshui Coffee (羊水咖啡) opens at noon and fills up quickly.
+- **Cai family mansion (蔡家洋樓):** a Western-style house from 1939. It's closed to visitors, so you'll only see the outside.
 
-Swimming here is informal and unsupervised, which is part of the appeal and also the thing to respect. Water levels and current strength shift fast after rain upstream, even if it's dry where you're standing, so check recent weather before you plan on getting in.
-
-- Wear water shoes or trail sandals with grip, not flip-flops
-- Skip swimming after heavy rain, when current and debris increase
-- Keep valuables in a dry bag; there's nowhere to lock things up
-- Don't jump from rocks you haven't scouted from below first
-
-## Getting the etiquette right
-
-This is a well-known stop now, not a quiet local secret, so expect other visitors, especially on weekend afternoons. The unwritten rule locals and regulars follow is simple: pack out everything you bring in, keep noise down since sound carries across the pool, and don't block the narrow trail sections while taking photos.
-
-Cash isn't relevant here since there's no vendor or entry fee, but courtesy at the water's edge matters more than most first-timers expect. Give swimmers space, don't dangle feet or drop gear where others are trying to get in the pool, and let people pass on the single-file stretches of trail.
-
-## Making it part of a Pingxi day
-
-Lingjiao works well paired with Pingxi Old Street and the railway itself, since the branch line stations sit within a short ride or walk of the trailhead. Many visitors do the waterfall in the morning before the old street's crowds and lantern shops fill up by midday.
-
-Budget half a day if you're combining both, less if the waterfall is a standalone stop. Check the weather forecast the night before, since a rainy trail changes both the footing and the water clarity at the base.
+To fit Lingjiao into a day on the Pingxi Line, see Shifen and its waterfall in the morning, ride two stops here, then carry on to Pingxi or Jingtong for the old streets.

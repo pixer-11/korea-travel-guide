@@ -1,6 +1,6 @@
 ---
 title: 'Shifen Waterfall: Pingxi Travel Guide (4.5★)'
-description: Shifen Waterfall (Taiwan's widest waterfall at 40 metres) is a 20-minute walk from Shifen Station on the Pingxi branch line, open daily 9am–5:30pm. 4.5★ (29,608 reviews). What visitors say, hours, and tips.
+description: Shifen Waterfall (Taiwan's widest waterfall at 40 metres) is 20 to 30 minutes on foot from Shifen Station. It closes at 5pm from October to May and at 6pm from June to September. 4.5★ (29,608 reviews). What visitors say, hours, and tips.
 country: Taiwan
 region: Pingxi
 category: attraction
@@ -23,23 +23,14 @@ gallery:
 place:
   id: ChIJ8Z5my_JQXTQRSSmYoOP3EbA
   name: Shifen Waterfall
-  address: 'No. 136號, 南山坪, Nanshan Village, Pingxi District, New Taipei City, Taiwan 226'
+  address: No. 136號, 南山坪, Nanshan Village, Pingxi District, New Taipei City, Taiwan 226
   rating: 4.5
   userRatingsTotal: 29608
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=12687194182303361353&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=12687194182303361353&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 25.048960899999997
   lng: 121.78745079999999
   phone: +886 2 2495 8409
-  openingHours:
-    - 'Monday: 9:00 AM – 5:30 PM'
-    - 'Tuesday: 9:00 AM – 5:30 PM'
-    - 'Wednesday: 9:00 AM – 5:30 PM'
-    - 'Thursday: 9:00 AM – 5:30 PM'
-    - 'Friday: 9:00 AM – 5:30 PM'
-    - 'Saturday: 9:00 AM – 5:30 PM'
-    - 'Sunday: 9:00 AM – 5:30 PM'
   busyness:
     updated: 2026-08-12T00:00:00.000Z
     weekdayQuiet:
@@ -55,24 +46,25 @@ place:
       - 14
       - 15
     venueId: ven_41624533504f6f596d535352515458514a5f796d355a384a496843
+  hoursOmitted: 'seasonal: October-May 9:00-17:00 (last entry 16:30), June-September 9:00-18:00 (last entry 17:30), closed on Lunar New Year''s Eve'
 tags:
   - pingxi
   - top attraction
-quickAnswer: Shifen Waterfall (Taiwan's widest waterfall at 40 metres) is a 20-minute walk from Shifen Station on the Pingxi branch line, open daily 9am–5:30pm. Go on a weekday between 9am and 11am, or before 10am on weekends, to avoid the 1pm–4pm weekend crush. Budget 45 minutes to an hour for the loop trail and viewing platforms.
+quickAnswer: Shifen Waterfall (Taiwan's widest waterfall at 40 metres) is 20 to 30 minutes on foot from Shifen Station on the Pingxi branch line. The park opens daily at 9am and closes at 5pm from October to May (last entry 4:30pm) or 6pm from June to September (last entry 5:30pm). Go on a weekday between 9am and 11am, or before 10am on weekends, to avoid the 1pm–4pm weekend crush. Budget 45 minutes to an hour for the loop trail and viewing platforms.
 faq:
   - q: How do I get to Shifen Waterfall from Taipei?
-    a: Take TRA from Taipei Main Station to Ruifang (under an hour), transfer to the Pingxi branch line to Shifen Station, then walk about 20 minutes along the riverside path to the falls.
+    a: Take TRA from Taipei Main Station to Ruifang (under an hour), transfer to the Pingxi branch line to Shifen Station, then walk 20 to 30 minutes through the old street and along the river to the falls.
   - q: When is the quietest time to visit?
     a: Weekdays between 9am and 11am are calmest. On weekends, arrive between 9am and 10am — crowds build fast and peak between 1pm and 4pm.
   - q: How long should I spend at the waterfall?
     a: Plan on 45 minutes to an hour, including the loop trail, the suspension bridge crossing, and time on the lower viewing platform.
   - q: Can I combine it with Pingxi's sky lanterns in one day?
-    a: Yes, Shifen Station itself has lantern releasing on the old tracks, and Pingxi Old Street is a short ride further up the same branch line.
+    a: Yes. Lanterns go up from the tracks right beside Shifen Station, and Pingxi Old Street is three stops further along the same line.
   - q: Is the walk to the falls difficult?
     a: No, it's flat and paved for most of the way, making it manageable for most fitness levels and fine for strollers, though shoes with grip help near the misty platform.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-02'
+updatedDate: '2026-12-25'
 ---
 
 ## Why go
@@ -83,7 +75,7 @@ The path in is half the appeal. You cross a suspension bridge with the river chu
 
 ## Getting there
 
-Take the Taiwan Railways branch line from Ruifang Station, reachable from Taipei Main Station in under an hour, to Shifen Station. From there it's a flat, signposted walk of about 20 minutes along the old railway tracks and a riverside path.
+Take the Taiwan Railways branch line from Ruifang Station, reachable from Taipei Main Station in under an hour, to Shifen Station. From there, follow the signs through the old street, over the bridge to the visitor centre and down the riverside path. It's mostly flat and takes 20 to 30 minutes.
 
 Many visitors combine it with the Pingxi Line's other stops:
 
@@ -103,7 +95,7 @@ Give yourself 45 minutes to an hour: enough time to walk the loop trail, cross t
 
 ## When to go
 
-The park keeps consistent hours, open daily from 9am to 5:30pm. Plan your walk so you're not rushing the trail as closing approaches. Weekday mornings between 9am and 11am are the calmest window, with far fewer tour groups on the path.
+The park opens at 9am every day. From October to May it closes at 5pm, with the last entry at 4:30pm. From June to September it closes at 6pm, with the last entry at 5:30pm; in 2026 the longer hours began on 1 May. It's closed for one day on Lunar New Year's Eve. Weekday mornings between 9am and 11am are the calmest window, with far fewer tour groups on the path.
 
 On weekends, arrive between 9am and 10am if you can. Weekend crowds build steadily and peak between 1pm and 4pm, when the platform and bridge get genuinely congested. Rainy season (May–September) swells the flow and volume of the falls, making them more dramatic but also busier and muddier underfoot.
 
@@ -118,7 +110,7 @@ A few practical notes:
 - Wear grippy shoes. The platform and bridge get damp from spray.
 - Skip the umbrella near the viewing rail; a cap or light rain jacket works better in the mist.
 - The path is flat and stroller-friendly, unlike some of the steeper Pingxi hikes.
-- Don't rush straight back to the station, the riverside benches past the main platform are quieter and give a longer look at the falls without the crowd.
+- Don't rush straight back to the station. The riverside benches past the main platform are quieter and give a longer look at the falls without the crowd.
 
 The biggest mistake visitors make is treating this as a five-minute photo stop squeezed between lantern releases. The walk in, the bridge crossing, and the lower terrace all reward slowing down, and the extra 20 minutes costs nothing but time.
 

@@ -1,19 +1,19 @@
 ---
 lang: es
 slug: pingxi-shifen-waterfall
-srcHash: 'ac16c252403b'
+srcHash: '461c7a815ae3'
 title: 'Cascada de Shifen: guía de viaje de Pingxi (4,5★)'
-description: 'La cascada de Shifen —la más ancha de Taiwán, con 40 metros— está a 20 minutos a pie de la estación de Shifen, en el ramal de Pingxi, abierta todos los días de 9:00 a 17:30. 4,5★ (29.608 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: La cascada de Shifen —la más ancha de Taiwán, con 40 metros— está a 20 minutos a pie de la estación de Shifen, en el ramal de Pingxi, abierta todos los días de 9:00 a 17:30. Ve un día de semana entre las 9:00 y las 11:00, o antes de las 10:00 los fines de semana, para evitar la avalancha de entre 13:00 y 16:00. Reserva entre 45 minutos y una hora para el circuito y las plataformas de observación.
+description: 'La cascada de Shifen —la más ancha de Taiwán, con 40 metros— está a unos 20 o 30 minutos a pie de la estación de Shifen. Cierra a las 17:00 de octubre a mayo y a las 18:00 de junio a septiembre. 4,5★ (29.608 reseñas): lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: La cascada de Shifen —la más ancha de Taiwán, con 40 metros— está a unos 20 o 30 minutos a pie de la estación de Shifen, en el ramal de Pingxi. El parque abre todos los días a las 9:00 y cierra a las 17:00 de octubre a mayo (última entrada, 16:30) y a las 18:00 de junio a septiembre (última entrada, 17:30). Ve un día de semana entre las 9:00 y las 11:00, o antes de las 10:00 los fines de semana, para evitar la avalancha de entre 13:00 y 16:00. Reserva entre 45 minutos y una hora para el circuito y las plataformas de observación.
 faq:
   - q: ¿Cómo llego a la cascada de Shifen desde Taipéi?
-    a: Toma el tren de la TRA desde la estación principal de Taipéi (Taipei Main Station) hasta Ruifang (menos de una hora), haz transbordo al ramal de Pingxi hasta la estación de Shifen y luego camina unos 20 minutos por el sendero junto al río hasta la cascada.
+    a: Toma el tren de la TRA desde la estación principal de Taipéi (Taipei Main Station) hasta Ruifang (menos de una hora), haz transbordo al ramal de Pingxi hasta la estación de Shifen y luego camina entre 20 y 30 minutos por la calle antigua y el sendero junto al río hasta la cascada.
   - q: ¿Cuál es el momento más tranquilo para visitarla?
     a: 'Los días de semana entre las 9:00 y las 11:00 son los más tranquilos. Los fines de semana, llega entre las 9:00 y las 10:00: las multitudes aumentan rápido y alcanzan su punto máximo entre las 13:00 y las 16:00.'
   - q: ¿Cuánto tiempo debería pasar en la cascada?
     a: Calcula entre 45 minutos y una hora, incluyendo el sendero circular, el cruce del puente colgante y el tiempo en la plataforma de observación inferior.
   - q: ¿Puedo combinarla con los farolillos del cielo de Pingxi en un mismo día?
-    a: 'Sí: la propia estación de Shifen tiene lanzamiento de farolillos sobre las antiguas vías, y la calle antigua de Pingxi (Pingxi Old Street) está a un corto trayecto más adelante, en el mismo ramal.'
+    a: 'Sí: la propia estación de Shifen tiene lanzamiento de farolillos sobre las vías por las que pasa el tren, y la calle antigua de Pingxi (Pingxi Old Street) está tres paradas más adelante, en el mismo ramal.'
   - q: ¿Es difícil la caminata hasta la cascada?
     a: No, es plana y pavimentada en la mayor parte del recorrido, lo que la hace manejable para casi todos los niveles físicos y apta para cochecitos, aunque conviene llevar calzado con buen agarre cerca de la plataforma con neblina.
 ---
@@ -26,7 +26,7 @@ El camino de acceso es la mitad del atractivo. Se cruza un puente colgante con e
 
 ## Cómo llegar
 
-Toma el ramal de los Ferrocarriles de Taiwán (Taiwan Railways) desde la estación de Ruifang —a menos de una hora desde la estación principal de Taipéi— hasta la estación de Shifen. Desde allí es una caminata plana y bien señalizada de unos 20 minutos por las antiguas vías del tren y un sendero junto al río.
+Toma el ramal de los Ferrocarriles de Taiwán (Taiwan Railways) desde la estación de Ruifang —a menos de una hora desde la estación principal de Taipéi— hasta la estación de Shifen. Desde allí, sigue las señales por la calle antigua, cruza el puente hasta el centro de visitantes y baja por el sendero junto al río. Es casi todo llano y se tarda entre 20 y 30 minutos.
 
 Muchos visitantes la combinan con otras paradas de la línea de Pingxi:
 
@@ -46,7 +46,7 @@ Date entre 45 minutos y una hora: suficiente para recorrer el sendero circular, 
 
 ## Cuándo ir
 
-El parque mantiene un horario constante, abierto todos los días de 9:00 a 17:30; organiza tu caminata para no tener que apurarte por el sendero cerca del cierre. Las mañanas de días de semana entre las 9:00 y las 11:00 son el momento más tranquilo, con muchos menos grupos turísticos en el camino.
+El parque abre todos los días a las 9:00. De octubre a mayo cierra a las 17:00, con última entrada a las 16:30. De junio a septiembre cierra a las 18:00, con última entrada a las 17:30; en 2026 el horario ampliado empezó el 1 de mayo. Cierra un solo día, la víspera del Año Nuevo Lunar. Las mañanas de días de semana entre las 9:00 y las 11:00 son el momento más tranquilo, con muchos menos grupos turísticos en el camino.
 
 Los fines de semana, llega entre las 9:00 y las 10:00 si puedes. Las multitudes aumentan de forma constante y alcanzan su punto máximo entre las 13:00 y las 16:00, cuando la plataforma y el puente se congestionan de verdad. La temporada de lluvias (de mayo a septiembre) aumenta el caudal y el volumen de la cascada, haciéndola más impresionante, pero también más concurrida y con más barro bajo los pies.
 

@@ -1,60 +1,59 @@
 ---
 lang: es
 slug: pingxi-lingjiao-waterfall
-srcHash: 'bb60f15e6912'
+srcHash: 'ee28ba919119'
 title: 'Cascada Lingjiao: guía de viaje de Pingxi (4.1★)'
-description: 'La cascada Lingjiao (también escrita Lingjiao o Língjiǎo) se encuentra en el distrito de Pingxi, en Nuevo Taipéi, y se llega a ella tras un breve sendero por la selva tropical junto a la antigua línea de ferrocarril. 4.1★ (2.131 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: La cascada Lingjiao (también escrita Lingjiao o Língjiǎo) se encuentra en el distrito de Pingxi, en Nuevo Taipéi, y se llega a ella tras un breve sendero por la selva tropical junto a la antigua línea de ferrocarril. Se trata de una caída en dos niveles que desemboca en una piscina natural de color esmeralda, abierta las 24 horas y sin tarifa de entrada; el momento más tranquilo es los fines de semana entre las 7:00 y las 8:00, antes de que lleguen los excursionistas de Taipéi. Conviene reservar entre 30 y 45 minutos para la visita, más si se piensa nadar.
+description: 'La cascada Lingjiao, la segunda más grande de Pingxi, está a unos diez minutos a pie de la estación de Lingjiao, en la línea Pingxi. Es para mirar, no para bañarse: el baño está prohibido desde 2020. 4.1★ (2.131 reseñas): opiniones de visitantes, horarios y consejos.'
+quickAnswer: 'La cascada Lingjiao es una ancha cortina de agua del río Keelung, en Pingxi (Nuevo Taipéi), de unos 40 metros de ancho y 11 de alto. Tome la línea Pingxi hasta la estación de Lingjiao, no hasta Pingxi ni Jingtong: la cascada queda a unos diez minutos del andén. No se cobra entrada ni hay puerta. Bañarse y practicar otras actividades acuáticas está prohibido desde octubre de 2020, tras la muerte de una estudiante. Reserve entre 30 y 45 minutos.'
 faq:
   - q: ¿Cómo se llega a la cascada Lingjiao desde Taipéi?
-    a: Hay que tomar el ramal ferroviario de Pingxi (Pingxi Branch Railway) desde la estación de Ruifang hasta la estación de Pingxi o la de Jingtong, y desde ahí caminar o tomar un taxi corto hasta el inicio del sendero señalizado. También se puede llegar en coche, ya que hay estacionamiento informal junto a la carretera, cerca de la entrada del sendero.
+    a: Tome un tren de la Estación Principal de Taipéi a Ruifang y cambie a la línea Pingxi. Lingjiao es la sexta parada, a unos 40 minutos de Ruifang y dos paradas después de Shifen. Desde el andén hay unos diez minutos a pie. El autobús 795, que sale de la estación de metro Muzha, también para cerca, en Tianzi.
   - q: ¿Hay que pagar entrada?
-    a: No. La cascada Lingjiao no tiene puerta ni cobro de acceso, y se puede visitar las 24 horas del día.
-  - q: ¿Cuándo hay menos gente?
-    a: Los fines de semana, el momento de menor afluencia es entre las 7:00 y las 8:00, antes de que lleguen los excursionistas de un día. El tramo de mayor concurrencia va de las 9:00 hasta las 23:00 los fines de semana.
-  - q: ¿Se puede nadar en la piscina de la base?
-    a: Sí, la piscina al pie de la cascada es popular para meterse a chapotear o nadar cuando las condiciones están secas, aunque no hay socorrista, así que conviene revisar las lluvias recientes y la fuerza de la corriente antes de entrar al agua.
+    a: No. No hay taquilla ni puerta. Vaya con luz de día, porque se baja por unas escaleras entre los árboles.
+  - q: ¿Está abierta después de las obras?
+    a: 'Sí, en otoño de 2026 ya se podía visitar de nuevo. Unas escaleras de hormigón han sustituido a los viejos peldaños, y el antiguo punto de observación de abajo está cerrado: ahora la cascada se ve desde el lado de las grutas.'
+  - q: ¿Se puede nadar en la poza de la base?
+    a: 'No. La ciudad de Nuevo Taipéi prohíbe el baño y las actividades acuáticas al pie de la cascada desde octubre de 2020, después de que una estudiante resbalara y muriera ahogada en agosto. La poza es profunda y tiene corrientes bajo la superficie. Quizá vea a gente en el agua: no la imite.'
   - q: ¿Cuánto tiempo conviene dedicarle?
-    a: La mayoría de los visitantes pasa entre 30 y 45 minutos en la cascada, o más si deciden nadar. Se puede combinar con la Calle Vieja de Pingxi (Pingxi Old Street) para hacer una excursión de medio día.
+    a: Entre 30 y 45 minutos, con la ida y la vuelta a la estación. Los trenes pasan más o menos cada hora, así que consulte la hora del siguiente antes de bajar.
 ---
 
-Pingxi es conocido por sus linternas de cielo y por el pausado ramal ferroviario que lo recorre, pero la cascada Lingjiao es la respuesta del distrito para quienes prefieren el agua a las linternas de papel flotando en el aire. Cae en dos chorros separados sobre una pared de roca cubierta de musgo, hasta llenar una piscina del color de una botella de vidrio verde, el mismo lugar donde los habitantes locales nadaban mucho antes de que apareciera en los blogs de viajes.
+Los autobuses turísticos se quedan en Shifen. Dos paradas más allá, en la misma línea Pingxi, Lingjiao recibe a muy poca gente y tiene la segunda cascada más grande del distrito: una cortina de unos 40 metros de ancho que cae 11 metros hasta una poza verde y profunda del río Keelung.
 
-## Cómo llegar al sendero
+## Cómo llegar desde la estación de Lingjiao
 
-La cascada queda apartada de la carretera principal que atraviesa Pingxi, y se accede a ella por un camino señalizado que cruza el bosque subtropical antes de desembocar en las rocas de la base. El sendero es corto, por lo general se recorre en menos de 15 minutos en cada dirección, aunque presenta tramos irregulares con raíces de árboles y piedra mojada, por lo que las sandalias de suela lisa no son buena idea aquí.
+Baje en **Lingjiao**, no en Pingxi ni en Jingtong. Es la sexta parada desde Ruifang, a unos 40 minutos, y los trenes pasan más o menos cada hora. La estación no tiene personal: pase la EasyCard por el lector al bajar y otra vez al irse.
 
-La mayoría de los visitantes llega combinando la visita con el ramal ferroviario de Pingxi, tomando el tren hasta la estación de Pingxi o la de Jingtong y luego caminando o tomando un taxi corto hasta el inicio del sendero. No existe un estacionamiento oficial único junto a la cascada, así que quienes viajan en coche suelen dejarlo a un costado de la carretera principal cercana y continuar a pie.
+1. Cruce las vías al final del andén y atraviese el pequeño aparcamiento de la izquierda.
+2. Siga el camino junto a las vías, en dirección a Wanggu y Shifen. Un cartel indica la cascada.
+3. A los dos minutos verá a la derecha las escaleras de bajada. El descenso lleva unos cinco minutos.
 
-## Qué encontrará en la base
+Si no encuentra el cartel, pregunte en la tienda de comestibles que hay junto a la estación.
 
-El atractivo principal es la caída en dos niveles y la piscina que alimenta, lo bastante profunda y quieta en temporada seca como para meterse a chapotear o nadar. La claridad del agua depende en gran medida de las lluvias recientes: después de una tormenta la piscina se ve turbia y la corriente se intensifica, mientras que un período seco realza el verde que le ha dado fama al lugar.
+En autobús, tome el 795 en la estación Muzha de la línea Wenhu del metro de Taipéi. Baje en Tianzi, en la carretera principal, y siga las indicaciones hacia la estación de Lingjiao, a unos cinco minutos.
 
-En la cascada misma no hay ninguna infraestructura de servicios: no hay vestidores, ni socorrista, ni puestos de comida. Conviene llevar agua propia, una toalla y calzado con buen agarre, y tratar las rocas alrededor de la piscina como resbaladizas incluso cuando parecen secas.
+El tren atraviesa un valle escarpado y muy lluvioso. En octubre de 2025 la lluvia se llevó parte de la vía, y la línea no volvió a abrir por completo hasta el 31 de enero de 2026. Después de un tifón o de varios días de lluvia fuerte, consulte los avisos de Taiwan Railway antes de salir.
+
+## Qué se ve
+
+En 2026 se rehicieron las escaleras y se cerró el antiguo punto de observación de abajo. Ahora la cascada se contempla junto a las **grutas**, un grupo de huecos bajos y peldaños en la roca que le da su otro nombre, cascada de las Grutas de Lingjiao (嶺腳石窟瀑布). No hay mucho sitio para estar de pie y la piedra resbala dentro de las grutas, así que haga las fotos desde las escaleras.
+
+Esto fue en su día un recinto privado de pago. Cerró hace mucho tiempo, y al bajar se ven los restos.
+
+## No entre en el agua
+
+Bañarse y practicar otras actividades acuáticas está **prohibido** al pie de la cascada. La ciudad de Nuevo Taipéi impuso la norma en octubre de 2020, dos meses después de que una estudiante resbalara en la orilla y se ahogara, y los carteles lo recuerdan. La poza es profunda, la caída crea corrientes bajo la superficie y el río puede crecer deprisa cuando llueve.
+
+Algunos blogs antiguos todavía recomiendan nadar y saltar desde las rocas. No les haga caso, y tampoco imite a quien vea hacerlo.
 
 ## Cuándo ir
 
-Lingjiao permanece abierta las 24 horas y no tiene puerta de acceso, pero eso no significa que esté vacía en todo momento. Los fines de semana, el tramo de mayor afluencia va de las 9:00 hasta las 23:00, cuando el sendero y el borde de la piscina se llenan de visitantes que dedican el día completo a recorrer también los pueblos ferroviarios cercanos.
+Elija un día seco y vaya con luz. Las escaleras son empinadas en algunos tramos y resbalan con la lluvia, muy frecuente en estas montañas en otoño e invierno. En los meses cálidos lleve repelente o manga larga, porque hay muchos mosquitos. En la cascada no hay aseos: use antes los de la estación.
 
-Si se busca ver el lugar más parecido a como luce en las fotos, sin las multitudes, la franja tranquila es entre las 7:00 y las 8:00 los fines de semana. Las mañanas entre semana también suelen ser más calmadas, simplemente porque los grupos que llegan en tren desde Taipéi todavía no han arribado.
+## Para aprovechar la parada
 
-## Nadar y seguridad en la piscina
+- **Cascada Wanggu:** una estación antes, hacia Shifen. Un sendero por el bosque une los dos pueblos; calcule unas dos horas para recorrerlo y ver las dos cascadas.
+- **Cafés de Lingjiao:** varias casas antiguas cerca de la estación son ahora cafeterías pequeñas. Yangshui Coffee (羊水咖啡) abre a mediodía y se llena enseguida.
+- **Mansión de la familia Cai (蔡家洋樓):** una casa de estilo occidental de 1939. No admite visitas, así que solo se ve por fuera.
 
-Nadar aquí es algo informal y sin supervisión, lo cual forma parte del atractivo, pero también es justamente lo que hay que respetar. Los niveles del agua y la fuerza de la corriente cambian rápido después de lluvias río arriba, incluso si en el punto donde uno se encuentra está seco, así que conviene revisar el clima reciente antes de planear meterse al agua.
-
-- Use zapatos de agua o sandalias de sendero con buen agarre, no chanclas.
-- Evite nadar después de lluvias fuertes, cuando aumentan la corriente y los residuos arrastrados.
-- Guarde los objetos de valor en una bolsa impermeable, ya que no hay dónde dejarlos bajo llave.
-- No salte desde rocas que no haya explorado antes desde abajo.
-
-## Cómo comportarse correctamente
-
-Este ya es un punto muy conocido, no un secreto tranquilo entre locales, así que hay que esperar encontrarse con otros visitantes, especialmente las tardes de fin de semana. La norma no escrita que siguen los habitantes y los visitantes habituales es sencilla: llevarse todo lo que se trae, mantener el volumen bajo porque el sonido se propaga por toda la piscina, y no bloquear los tramos angostos del sendero mientras se toman fotografías.
-
-El dinero en efectivo no tiene relevancia aquí, ya que no hay vendedores ni tarifa de entrada, pero la cortesía junto al agua importa más de lo que muchos primerizos suponen. Hay que dar espacio a quienes nadan, no dejar colgando los pies ni dejar el equipo donde otros intentan entrar a la piscina, y permitir el paso en los tramos del sendero donde solo cabe una persona.
-
-## Cómo integrarlo en un día en Pingxi
-
-Lingjiao combina bien con la Calle Vieja de Pingxi (Pingxi Old Street) y con el propio ferrocarril, ya que las estaciones del ramal quedan a un corto trayecto o una caminata breve del inicio del sendero. Muchos visitantes hacen la cascada por la mañana, antes de que la calle vieja y sus tiendas de linternas se llenen de gente hacia el mediodía.
-
-Conviene reservar medio día si se combinan ambas actividades, o menos tiempo si la cascada es una parada independiente. Es recomendable revisar el pronóstico del clima la noche anterior, ya que un sendero mojado altera tanto el terreno como la claridad del agua en la base.
+Para encajar Lingjiao en un día por la línea Pingxi, dedique la mañana a Shifen y su cascada, siga dos paradas hasta aquí y continúe después a las calles antiguas de Pingxi o Jingtong.

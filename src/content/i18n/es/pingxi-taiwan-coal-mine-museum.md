@@ -1,63 +1,57 @@
 ---
 lang: es
 slug: pingxi-taiwan-coal-mine-museum
-srcHash: '89a7dd8948a2'
+srcHash: 'd39eea191e5c'
 title: 'Museo de la Minería del Carbón de Taiwán: guía de viaje de Pingxi (4,3★)'
-description: 'El Museo de la Minería del Carbón de Taiwán, en Pingxi, se alza sobre el arroyo Xinping, en la aldea de Xinliao, a poca distancia cuesta arriba (a pie o en lanzadera) desde la calle antigua de Jingtong. 4,3★ (1.518 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: El Museo de la Minería del Carbón de Taiwán, en Pingxi, se alza sobre el arroyo Xinping, en la aldea de Xinliao, a poca distancia cuesta arriba (a pie o en lanzadera) desde la calle antigua de Jingtong. Abre de miércoles a domingo, de 9:00 a 17:00, y permanece cerrado los lunes y martes, así que conviene organizar la excursión de un día por la línea de Pingxi teniendo esto en cuenta. Calcule entre 90 minutos y dos horas para recorrer el trenecito del túnel, el patio de maquinaria y las antiguas viviendas de los mineros.
+description: 'El Museo de la Minería del Carbón de Taiwán es una mina auténtica que cerró en 1997, a unos 30 minutos a pie de la estación de Shifen. Se puede montar en el viejo tren del carbón y recorrer una galería recreada. 4,3★ (1.518 reseñas): opiniones, horarios y consejos.'
+quickAnswer: 'El Museo de la Minería del Carbón de Taiwán ocupa la antigua mina de carbón Nueva Pingxi, que funcionó de 1965 a 1997 y reabrió como museo en 2002. Abre de miércoles a domingo de 9:00 a 17:00, con última entrada a las 16:00, y cierra lunes y martes. Baje en la estación de Shifen, no en Jingtong: desde allí hay unos 30 minutos a pie cuesta arriba. Calcule unas dos horas para el tren minero, la galería recreada y los edificios de la bocamina.'
 faq:
   - q: ¿Cómo se llega al Museo de la Minería del Carbón de Taiwán sin coche?
-    a: Se toma el tren de la línea de Pingxi hasta la estación de Jingtong (Jingtong Station), última parada desde Ruifang, y desde allí se camina cuesta arriba unos 20-30 minutos, o bien se toma un taxi para un trayecto corto. Los fines de semana a veces circula también una lanzadera local desde la calle antigua.
+    a: Tome la línea Pingxi hasta la estación de Shifen. Desde allí hay unos 1,4 km por el antiguo camino del carbón, unos 30 minutos con escaleras y subida. Un taxi desde Shifen evita la caminata. No siga hasta Jingtong, que está en el otro extremo del valle.
   - q: ¿Qué días abre el museo?
-    a: De miércoles a domingo, de 9:00 a 17:00. Permanece cerrado los lunes y martes, así que conviene evitar planear la visita esos días.
+    a: De miércoles a domingo, de 9:00 a 17:00, con última entrada a las 16:00. Cierra lunes y martes. Los cambios se anuncian en la página de Facebook del museo.
   - q: ¿Cuánto tiempo conviene dedicarle al museo?
-    a: Se recomienda reservar al menos entre 90 minutos y dos horas para recorrer la entrada de la mina, el trenecito del túnel, el patio de maquinaria y los antiguos edificios del dormitorio y el baño.
+    a: Unas dos horas. Solo el programa del museo, con un documental, una visita guiada y el tren minero, dura hora y media.
   - q: ¿Vale la pena combinar el museo con Shifen o Jiufen en un mismo día?
-    a: Sí, ya que se encuentra en la misma línea de Pingxi. Conviene visitar el museo nada más abrir y, por la tarde, dirigirse a la cascada de Shifen o a la calle antigua de Pingxi antes de que cierre a las 17:00.
+    a: 'Con Shifen, sí: la estación, la calle antigua y la cascada están en este extremo del valle. Venga aquí a las 9:00 y llegue a la cascada de Shifen antes de la última entrada, que de octubre a mayo es a las 16:30. Deje Jiufen para el final de la tarde, cuando se encienden los farolillos.'
   - q: ¿Es un lugar accesible o hay que caminar mucho?
-    a: Hay que contar con senderos empinados y escaleras que conectan los distintos niveles del recinto en la ladera, además de la subida a pie desde la propia estación de Jingtong. Conviene llevar calzado con buen agarre, sobre todo después de la lluvia.
+    a: 'El camino desde Shifen tiene escaleras y subida, y los edificios están en una ladera. Lleve calzado que agarre, sobre todo si ha llovido. Si caminar es un problema, venga en coche o en taxi: el aparcamiento está junto a la taquilla.'
 ---
 
-La mayoría de los visitantes que recorren la línea de Pingxi se detienen en Shifen por su cascada y en Jiufen por sus callejones iluminados con farolillos, dejando de lado la única parada que realmente explica para qué se construyó todo este valle. El Museo de la Minería del Carbón de Taiwán ocupa el emplazamiento de la antigua mina secundaria de Cifen, al final de un empinado camino de acceso sobre la calle antigua de Jingtong (Jingtong Old Street), y es, de todas las paradas de la línea, la que más se asemeja a un parque industrial al aire libre en lugar de una sala de exposición pulida.
+Casi todos los viajeros de la línea Pingxi bajan en Shifen por las linternas y la cascada. Pero el ferrocarril se construyó para transportar carbón, y a media hora a pie, cuesta arriba, todavía se ve cómo era aquello. La mina de carbón Nueva Pingxi dejó de funcionar en 1997, y buena parte sigue como la dejaron los mineros.
 
-## Qué se puede ver realmente
+## De mina a museo
 
-No es un museo en el sentido de vitrinas y salas cerradas. Se trata de un emplazamiento en ladera con vías oxidadas, cobertizos de madera para las vagonetas mineras, un baño y un dormitorio de mineros conservados, y la propia entrada del pozo, todo ello dejado en gran medida tal como estaba cuando cerró la mina.
+La compañía minera Taiyang abrió el pozo en 1965, y en su mejor época trabajaban aquí más de 500 mineros. Gong Yongcang se hizo cargo en 1985. Para entonces el carbón importado salía más barato, y la extracción terminó en 1997.
 
-Las vitrinas exhiben lámparas de carburo, herramientas manuales y equipo de seguridad, pero el verdadero atractivo es el terreno mismo: se camina por los mismos senderos que los mineros usaban para ir y volver del pozo.
+Gong se encontraba una y otra vez con aficionados a los trenes y fotógrafos de Taiwán y Japón que venían a ver las instalaciones oxidadas. En 2001 empezó a repararlas con unos cuantos mineros jubilados, y al año siguiente abrió el museo.
 
-- Entrada original de la mina (Cifen Keng), con vías que se adentran en la ladera
-- Un breve trenecito turístico que recorre parte del túnel
-- Un patio de maquinaria con equipos de lavado y transporte de carbón
-- Edificios restaurados del dormitorio y el baño de los mineros
-- Pasarelas exteriores empinadas que conectan los distintos niveles del recinto
+## Qué se ve
 
-## Cómo subir desde Jingtong
+- **El tren minero:** la estrella es una pequeña locomotora eléctrica apodada «Pequeño Monje de un Solo Ojo» (獨眼小僧), con más de 80 años. Sigue llevando visitantes entre los árboles, y el viaje está incluido en la entrada. Al llegar, pregunte al maquinista por la próxima salida.
+- **La galería recreada:** está construida con las proporciones reales y muestra el poco espacio que había para trabajar.
+- **La bocamina:** un corte dibujado junto a la entrada enseña hasta dónde bajaban las labores.
+- **El cabrestante:** una máquina de 300 caballos que subía personas y carbón por el pozo inclinado.
+- **Los baños:** donde los mineros se quitaban el polvo del carbón al acabar el turno.
 
-El museo se encuentra sobre la estación de Jingtong (Jingtong Station), la última parada del tren de la línea de Pingxi que sale de Ruifang. Desde la estación, la subida a pie toma entre 20 y 30 minutos, pasando junto a las fachadas de madera de la calle antigua de Jingtong y cruzando el río.
+También hay una sala de exposiciones, la antigua oficina de la mina y una tienda. Las fiambreras de minero solo se preparan para grupos que las encargan, así que conviene comer en Shifen.
 
-Los fines de semana suele circular una lanzadera local entre la calle antigua y la puerta del museo; conviene preguntar en la estación o en alguna tienda de la calle antigua, ya que el horario no es fijo. Para quienes prefieran evitar la subida, un taxi desde Jingtong tarda solo unos minutos.
+## Cómo llegar desde Shifen
 
-Si se llega en coche, el recinto cuenta con una zona de aparcamiento cerca de la entrada, aunque las plazas se llenan las tardes de fin de semana, cuando llegan los grupos turísticos.
+El museo está por encima de **Shifen**, no de Jingtong. Desde la estación de Shifen hay unos 1,4 km por el antiguo camino del carbón. Calcule unos 30 minutos, porque hay escaleras y subida. Un taxi desde Shifen evita la caminata y, si va en coche, el aparcamiento está junto a la taquilla.
 
-## Cómo organizar la visita según los días de apertura
+Jingtong, la última parada de la línea, tiene sus propios restos mineros, y por eso es fácil confundirlos. En línea recta queda a unos 6 km del museo.
 
-Este es el detalle que suele sorprender a los visitantes: el museo cierra los lunes y martes, y abre de miércoles a domingo, de 9:00 a 17:00. Si se planea recorrer la línea de Pingxi en un día entre semana, conviene comprobar que no sea lunes ni martes antes de emprender la subida.
+## Organice la visita según los días de apertura
 
-Como cierra a las 17:00, conviene visitarlo a primera hora, antes de ir a la cascada de Shifen o a los lanzamientos de farolillos de la calle antigua de Pingxi por la tarde. Llegar cerca de la apertura también permite disfrutar del lugar antes de que lleguen los autobuses turísticos desde Taipéi.
+El museo abre de miércoles a domingo de 9:00 a 17:00, y la última entrada es a las 16:00. Cierra lunes y martes. Algunas guías todavía dicen que abre los martes: fíese de la web del museo o de su página de Facebook, donde se anuncian los cambios.
 
-## Recorrer el recinto
+El programa guiado del museo reúne un documental, una visita y el viaje en tren, y dura hora y media. Si suma un rato para verlo por su cuenta, dos horas es lo adecuado.
 
-El trazado es más vertical que lineal, con senderos que ascienden entre el patio de maquinaria, en la parte baja, y la entrada de la mina, en lo alto. Conviene llevar calzado con buen agarre, ya que algunas pasarelas son de cemento antiguo o tierra compactada y pueden resbalar tras la lluvia, algo frecuente en esta zona de Nuevo Taipéi.
+## Cómo encajarlo en un día en Pingxi
 
-El recorrido en tren por el túnel cubre solo una parte del pozo original y funciona según la afluencia de visitantes más que con un horario fijo, por lo que puede haber una breve espera. La señalización es bilingüe, en chino e inglés, en la mayoría de los puntos principales, aunque algunos carteles junto a la maquinaria están solo en chino.
+Venga aquí primero, a las 9:00. Así le queda el mediodía para la calle antigua de Shifen y la tarde para la cascada, cuya última entrada es a las 16:30 de octubre a mayo y a las 17:30 de junio a septiembre.
 
-Conviene reservar al menos 90 minutos si se quiere ver también los edificios del dormitorio, además de la entrada de la mina y el patio de maquinaria, y más tiempo si se piensa leer cada cartel.
+¿Va justo de tiempo? Las ruinas del lavadero de carbón están al lado de la calle antigua de Shifen: allí acababa el carbón de esta mina, y se ven sin subir la cuesta.
 
-## Entender el lugar como un antiguo pueblo minero
-
-Este valle, junto con las cercanas Houtong y Jingtong, vivió del carbón hasta bien entrada la década de 1970, y el verdadero valor del museo está en el contexto que aporta: convierte la línea de tren y las calles antiguas de Pingxi, de un simple telón de fondo escénico, en los vestigios de un antiguo pueblo minero. Los habitantes de la zona todavía consideran el lugar parte de la historia laboral de la región y no un simple decorado turístico, por lo que no se ha visto tan masificado como puede llegar a estar el sendero de la cascada de Shifen.
-
-Conviene llevar efectivo para la entrada y los pequeños puestos de comida cerca de la puerta, ya que no está garantizado que acepten tarjeta tan adentro del valle. No hay un código de vestimenta estricto, pero la sección del túnel es oscura y algo húmeda, así que una prenda ligera de abrigo viene bien incluso en un día caluroso.
-
-Se puede combinar con la calle antigua de Jingtong, más abajo, que conserva algunos puestos de fideos y té instalados en antiguas fachadas de la época del tren, para completar una excursión de medio día que no obliga a volver a Taipéi antes del anochecer.
+Lleve calzado que agarre. El recinto está en pendiente, en estas montañas llueve mucho y los caminos resbalan.

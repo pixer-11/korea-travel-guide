@@ -1,6 +1,6 @@
 ---
 title: 'Taiwan Coal Mine Museum: Pingxi Travel Guide (4.3★)'
-description: The Taiwan Coal Mine Museum in Pingxi sits above Xinping Creek in Xinliao Village, a short uphill walk or shuttle ride from Jingtong Old Street. 4.3★ (1,518 reviews). What visitors say, hours, and tips.
+description: The Taiwan Coal Mine Museum is a real mine that closed in 1997, about 30 minutes on foot from Shifen Station. You can ride its old coal train and walk through a replica tunnel. 4.3★ (1,518 reviews). What visitors say, hours, and tips.
 country: Taiwan
 region: Pingxi
 category: attraction
@@ -23,11 +23,11 @@ gallery:
 place:
   id: ChIJsYkJHvtQXTQR39h4dY1NC0s
   name: Taiwan Coal Mine Museum
-  address: 'No. 子5號, Xinliao Village, Pingxi District, New Taipei City, Taiwan 226'
+  address: No. 5, Dingliaozi, Xinliao Village, Pingxi District, New Taipei City, Taiwan 226
+  addressSource: https://supertaste.tvbs.com.tw/infocard/11580
   rating: 4.3
   userRatingsTotal: 1518
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=5407501047544994015&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=5407501047544994015&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 25.0524472
   lng: 121.7732472
@@ -40,85 +40,61 @@ place:
     - 'Friday: 9:00 AM – 5:00 PM'
     - 'Saturday: 9:00 AM – 5:00 PM'
     - 'Sunday: 9:00 AM – 5:00 PM'
+  hoursSource: https://www.taiwancoal.com.tw/web/
 tags:
   - pingxi
   - museum
-quickAnswer: >-
-  The Taiwan Coal Mine Museum in Pingxi sits above Xinping Creek in Xinliao
-  Village, a short uphill walk or shuttle ride from Jingtong Old Street. It's
-  open Wednesday to Sunday, 9am to 5pm, and closed Monday and Tuesday, so plan
-  your Pingxi Line day trip around that. Budget 90 minutes to two hours for the
-  tunnel train ride, machinery yard and old miners' quarters.
+quickAnswer: 'The Taiwan Coal Mine Museum is the former New Pingxi coal mine, which worked from 1965 to 1997 and reopened as a museum in 2002. It''s open Wednesday to Sunday from 9am to 5pm, with last admission at 4pm, and closed on Mondays and Tuesdays. Get off at Shifen Station, not Jingtong: the museum is about 30 minutes'' walk uphill from there. Allow around two hours for the mine train, the replica tunnel and the pithead buildings.'
 faq:
   - q: How do I get to the Taiwan Coal Mine Museum without a car?
-    a: >-
-      Take the Pingxi Line train to Jingtong Station, the last stop from
-      Ruifang, then walk uphill about 20-30 minutes or take a short taxi ride. A
-      local weekend shuttle sometimes runs from the old street too.
+    a: Take the Pingxi Line to Shifen Station. From there it's about 1.4 km along the old coal-haul path, roughly 30 minutes with some steps and a climb. A taxi from Shifen saves the walk. Don't ride on to Jingtong, which is at the other end of the valley.
   - q: What days is the museum open?
-    a: >-
-      Wednesday through Sunday, 9am to 5pm. It's closed both Monday and Tuesday,
-      so avoid planning your visit on those days.
+    a: Wednesday to Sunday, 9am to 5pm, with last admission at 4pm. It's closed on Mondays and Tuesdays. Any changes are posted on the museum's Facebook page.
   - q: How long should I spend at the museum?
-    a: >-
-      Plan on at least 90 minutes to two hours to cover the mine entrance,
-      tunnel train ride, machinery yard and the old dormitory and bathhouse
-      buildings.
+    a: About two hours. The museum's own programme of a documentary, a guided tour and the mine train takes an hour and a half.
   - q: Is the museum worth combining with Shifen or Jiufen in one day?
-    a: >-
-      Yes, since it's on the same Pingxi Line. Visit the museum first thing
-      after opening, then head to Shifen's waterfall or Pingxi Old Street in the
-      afternoon before it closes at 5pm.
+    a: Shifen, yes, because the station, the old street and the waterfall are all at this end of the valley. Come here at 9am, then reach Shifen Waterfall before its last entry, which is at 4:30pm from October to May. Leave Jiufen for the evening, when its lanterns are lit.
   - q: Is the site accessible or is there a lot of walking?
-    a: >-
-      Expect steep paths and stairs connecting different levels of the hillside
-      site, plus a walk up from Jingtong Station itself. Wear shoes with good
-      grip, especially after rain.
+    a: 'The path from Shifen has steps and a climb, and the buildings stand on a hillside. Wear shoes with grip, especially after rain. If the walk is a problem, come by car or taxi: the car park is beside the ticket office.'
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-02'
+updatedDate: '2026-12-25'
 ---
 
-Most visitors doing the Pingxi Line hit Shifen for the waterfall and Jiufen for the lantern-lit alleys, and skip the one stop that actually explains what this whole valley was built for. The Taiwan Coal Mine Museum sits on the site of the former Cifen Sub-mine, up a steep access road above Jingtong Old Street, and it's the closest thing on the line to an open-air industrial park rather than a polished exhibit hall.
+Most people on the Pingxi Line get off at Shifen for the lanterns and the waterfall. The railway was built to carry coal, though, and half an hour's walk uphill you can see what that meant. The New Pingxi coal mine stopped work in 1997, and much of it still stands the way the miners left it.
 
-## What you're actually looking at
+## How a mine became a museum
 
-This isn't a museum in the glass-case sense. It's a hillside site of rusted rail lines, wooden mine-cart sheds, a preserved miners' bathhouse and dormitory, and the pit entrance itself, all left largely as they were when the mine closed.
+The pit opened in 1965 under the Taiyang Mining Company and employed more than 500 miners at its height. Gong Yongcang took it over in 1985. By then imported coal was cheaper, and digging stopped in 1997.
 
-Display cases hold carbide headlamps, hand tools and safety gear, but the real exhibit is the terrain: you're walking the actual paths miners walked to and from the shaft.
+He kept running into railway fans and photographers from Taiwan and Japan who had come to see the rusting site. In 2001 he and a few retired miners began to repair it, and the museum opened the next year.
 
-- Original mine entrance (Cifen Keng) with rail tracks running into the hillside
-- A short sightseeing train that runs through part of the tunnel
-- Machinery yard with coal-washing and hauling equipment
-- Restored dormitory and bathhouse buildings
-- Steep outdoor walkways connecting the different levels of the site
+## What you'll see
 
-## Getting up there from Jingtong
+- **The mine train:** the star is a small electric locomotive nicknamed the One-Eyed Little Monk (獨眼小僧), more than 80 years old. It still pulls visitors through the trees, and the ride is included in the ticket. Ask the driver for the next departure when you arrive.
+- **The replica tunnel:** a coal gallery built to the real proportions, so you can see how little room there was to work.
+- **The pit entrance:** a cutaway drawing beside it shows how far down the workings went.
+- **The winding engine:** 300 horsepower, used to haul people and coal up the sloping shaft.
+- **The bathhouse:** where miners washed off the coal dust at the end of a shift.
 
-The museum sits above Jingtong Station, the last stop on the Pingxi Line train from Ruifang. From the station it's a walk of around 20 to 30 minutes uphill, past Jingtong Old Street's wooden shopfronts and over the river.
+There's also an exhibition room, the old mine office and a shop. The miners' lunch boxes are only made for groups that order ahead, so plan to eat in Shifen.
 
-On weekends a local shuttle sometimes runs between the old street and the museum gate; ask at the station or at a shop on the old street, since the schedule isn't fixed. If you'd rather skip the climb entirely, a taxi from Jingtong takes only a few minutes.
+## Getting there from Shifen
 
-Driving in, the site has a parking area near the entrance, though spaces fill up on weekend afternoons when tour groups arrive.
+The museum is above **Shifen**, not Jingtong. From Shifen Station it's about 1.4 km along the old coal-haul path. Allow around 30 minutes, because there are steps and a climb. A taxi from Shifen saves the walk, and if you drive, the car park is beside the ticket office.
+
+Jingtong, the last stop on the line, has mining relics of its own, so the two are easy to mix up. As the crow flies, it's about 6 km from the museum.
 
 ## Planning around the opening days
 
-This is the detail that catches people out: the museum is closed Monday and Tuesday, open Wednesday through Sunday from 9am to 5pm. If you're building a Pingxi Line loop around a weekday, check that it isn't a Monday or Tuesday before you commit to the uphill walk.
+The museum opens Wednesday to Sunday from 9am to 5pm, and the last admission is at 4pm. It's closed on Mondays and Tuesdays. Some listings still say it opens on Tuesdays, so go by the museum's own website or its Facebook page, where changes are posted.
 
-Because it closes at 5pm, this works best as an early stop before Shifen's waterfall or Pingxi Old Street's lantern releases later in the afternoon. Arriving close to opening also means you get the site before tour buses from Taipei show up.
+The museum's guided programme combines a documentary, a tour and the train ride and takes about an hour and a half. With time to look round on your own, two hours is about right.
 
-## Walking the site itself
+## Fitting it into a day in Pingxi
 
-The layout is vertical rather than linear, with paths climbing between the lower machinery yard and the upper mine entrance. Wear shoes with grip; some of the walkways are old concrete or packed earth and can be slick after rain, which is common in this part of New Taipei.
+Come here first, at 9am. That leaves the middle of the day for Shifen Old Street and the afternoon for Shifen Waterfall, where the last entry is at 4:30pm from October to May and 5:30pm from June to September.
 
-The tunnel train ride covers only a portion of the original shaft and runs on a schedule tied to visitor numbers rather than a fixed clock, so there can be a short wait. Signage is bilingual in Chinese and English at most major stops, though some of the equipment placards are Chinese only.
+Short of time? The ruins of the coal-washing plant stand right beside Shifen Old Street, so you can see where the coal from this mine ended up without the climb.
 
-Give yourself at least 90 minutes if you want to see the dormitory buildings as well as the mine entrance and machinery yard, longer if you plan to read every placard.
-
-## Reading the site like a former mining town
-
-This valley, along with nearby Houtong and Jingtong, ran on coal mining well into the 1970s, and the museum's real value is context: it turns Pingxi's train line and old streets from a scenic backdrop into a former company town. Locals in the area still treat the site as part of the region's working history rather than a tourist prop, and it hasn't been overrun the way Shifen's waterfall trail can get.
-
-Cash is the safer bet for the entrance fee and any small snack stalls near the gate, since card readers aren't guaranteed this far up the valley. There's no strict dress code, but the tunnel section is dim and slightly damp, so a light layer helps even on a warm day.
-
-Combine it with Jingtong Old Street below, which has a handful of noodle and tea shops built into the old train-era shopfronts, for a half-day loop that doesn't require backtracking to Taipei before evening.
+Wear shoes with grip. The site is on a slope, it rains a lot in these hills, and the paths can be slippery.
