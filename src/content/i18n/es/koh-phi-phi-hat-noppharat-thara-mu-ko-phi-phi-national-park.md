@@ -1,57 +1,67 @@
 ---
 lang: es
 slug: koh-phi-phi-hat-noppharat-thara-mu-ko-phi-phi-national-park
-srcHash: 'cb12ff3ce7f4'
+srcHash: 'd542d25439d9'
 title: 'Parque Nacional Hat Noppharat Thara-Mu Ko Phi Phi: guía de viaje a Koh Phi Phi'
-description: 'Hat Noppharat Thara-Mu Ko Phi Phi es el parque marino que abarca Koh Phi Phi, Maya Bay y la playa continental cercana a Ao Nang, en la provincia de Krabi. 4.7★ (2.267 reseñas): opiniones de los visitantes, horarios y consejos prácticos.'
-quickAnswer: Hat Noppharat Thara-Mu Ko Phi Phi es el parque marino que abarca Koh Phi Phi, Maya Bay y la playa continental cercana a Ao Nang, en la provincia de Krabi. Las puertas y los puestos de venta de entradas funcionan de 8:00 a 16:30 todos los días; entre semana, la franja de menor afluencia va de 12:00 a 13:00, mientras que los fines de semana de 8:00 a 10:00 se concentra el mayor tráfico de lanchas rápidas. Conviene reservar un día completo para explorar las calas de Phi Phi Leh, o medio día si solo se va a visitar Maya Bay.
+description: 'El Parque Nacional Hat Noppharat Thara-Mu Ko Phi Phi reúne una playa tranquila en tierra firme, cerca de Ao Nang, y las islas Phi Phi, a unos 35 km mar adentro. Maya Bay forma parte de él y cierra todos los años en agosto y septiembre. 4.7★ (2.267 reseñas): opiniones de los visitantes, horarios y consejos prácticos.'
+quickAnswer: 'El Parque Nacional Hat Noppharat Thara-Mu Ko Phi Phi reúne dos lugares muy distintos: una playa larga y tranquila en tierra firme, cerca de Ao Nang, donde está la oficina del parque, y las islas Phi Phi, a unos 35 km mar adentro. La playa queda junto a la carretera; a las islas se va en barco desde Krabi, Ao Nang o Phuket. Maya Bay cierra del 1 de agosto al 30 de septiembre de cada año, y allí está prohibido nadar incluso cuando está abierta.'
 faq:
-  - q: ¿Cómo se llega al Parque Nacional Hat Noppharat Thara-Mu Ko Phi Phi?
-    a: Para llegar a las islas, se puede tomar un ferry o una lancha rápida desde el embarcadero de Phi Phi Don, o bien un barco de excursión de un día desde Ao Nang o Krabi, en tierra firme. La sección continental (Hat Noppharat Thara) es accesible por carretera desde Ao Nang.
-  - q: ¿Cuál es el horario de apertura del parque?
-    a: Las puertas y los puestos de control de entradas funcionan de 8:00 a 16:30 todos los días de la semana. Los barcos deben abandonar el parque antes del cierre, así que conviene confirmar la hora de regreso del tour.
-  - q: ¿Cuál es el mejor momento para visitarlo y evitar las aglomeraciones?
-    a: Entre semana, de 12:00 a 13:00, se registra la franja más tranquila. Conviene evitar los fines de semana entre las 8:00 y las 10:00, cuando llegan a la vez lanchas rápidas procedentes de varios puertos.
-  - q: ¿Cuánto tiempo conviene dedicar a Maya Bay y a las islas?
-    a: Una jornada completa de isla en isla (de 6 a 8 horas) permite visitar Maya Bay, Pileh Lagoon, Monkey Beach y Bamboo Island. Una excursión de medio día suele cubrir únicamente Maya Bay.
-  - q: ¿Existe una entrada independiente de la tarifa del tour en barco?
-    a: Sí, la mayoría de los tours en barco cobran aparte la tarifa de entrada al parque, que normalmente se paga en efectivo en el puesto de control, por lo que conviene llevar dinero en efectivo y un documento de identidad.
+  - q: ¿Hat Noppharat Thara y Phi Phi son el mismo sitio?
+    a: No. Hat Noppharat Thara es una playa de tierra firme, al lado de Ao Nang, y Mu Ko Phi Phi es un grupo de islas a unos 35 km de la costa. Comparten un parque nacional y un nombre larguísimo. Si sigue un mapa hasta el parque, llegará a la oficina de tierra firme, no a las islas.
+  - q: ¿Maya Bay está abierta todo el año?
+    a: No. El parque la cierra del 1 de agosto al 30 de septiembre de cada año y confirma las fechas en verano. Los otros diez meses se puede caminar por la playa y mojarse los pies en la orilla, pero no está permitido nadar.
+  - q: ¿Cómo se llega a las islas?
+    a: Los ferris a Phi Phi Don tardan unos 90 minutos desde Krabi y dos horas desde Phuket. También salen excursiones de un día en lancha rápida desde Ao Nang, Krabi y Phuket. Desde Phi Phi Don, las longtail cruzan a Phi Phi Lee y Maya Bay en 20 o 30 minutos.
+  - q: ¿Hay que pagar entrada?
+    a: Sí, en las islas. Se cobra por persona, normalmente en efectivo, y muchas veces aparte del precio del barco. Pregunte si está incluida antes de pagar una excursión.
+  - q: ¿Cuál es el horario del parque?
+    a: La oficina de tierra firme abre todos los días de 8:00 a 16:30. La playa y las islas no tienen puertas. En Maya Bay solo se entra de día, por turnos de una hora aproximadamente.
 ---
 
-## Qué abarca realmente este parque
+## Un parque, dos lugares
 
-El nombre resulta confuso porque, en realidad, engloba dos lugares distintos bajo una misma designación de parque. Hat Noppharat Thara es la extensa playa continental cercana a Ao Nang, mientras que Mu Ko Phi Phi es el grupo de islas situado a 45 km de la costa, que incluye Phi Phi Don, Phi Phi Leh, Bamboo Island y Maya Bay.
+El nombre es largo porque abarca dos lugares que casi todo el mundo visita en días distintos.
 
-La mayoría de quienes reservan un "tour al Parque Nacional de Phi Phi" se dirigen en realidad a esta segunda parte: acantilados de piedra caliza, gargantas kársticas y los arrecifes de coral que hizo famosos la película *La Playa*. El acceso se controla mediante entradas en los puestos de control del parque en las islas, un cargo independiente de la tarifa del tour en barco.
+- **Hat Noppharat Thara** es una playa de tierra firme, justo después de Ao Nang. La oficina del parque está en su extremo oeste, cerca del muelle
+- **Mu Ko Phi Phi** es el grupo de islas situado a unos 35 km mar adentro: Phi Phi Don, con su pueblo y sus hoteles; Phi Phi Lee, con Maya Bay; y otras más pequeñas, como la isla Bamboo
 
-## Maya Bay y la ruta de las islas
+El parque se creó en 1983 y también incluye la isla de Poda y la playa de conchas fósiles de Susan Hoi.
 
-Maya Bay reabrió con una gestión estricta de visitantes: los barcos ya no atracan en la arena principal, sino en un pontón trasero, y la natación está restringida para proteger el arrecife. En las horas de mayor afluencia es habitual encontrar un sistema de colas.
+Si sigue un mapa hasta el parque nacional, llegará a la oficina de tierra firme. Para ir a Phi Phi, lo que necesita es un muelle.
 
-Las rutas habituales de las excursiones de un día que salen desde Phi Phi Don también incluyen paradas en:
+## La playa de tierra firme
 
-- Pileh Lagoon, una cala casi cerrada rodeada de acantilados escarpados
-- Viking Cave, en el lado este de Phi Phi Leh, donde todavía se recolectan nidos de pájaro
-- Monkey Beach, donde macacos de cola larga patrullan la orilla
-- Bamboo Island, un arrecife de coral más tranquilo, ideal para hacer esnórquel
+Noppharat Thara es la vecina tranquila de Ao Nang, buena para pasear por la mañana o ver la puesta de sol. Cerca del muelle, la marea baja deja al descubierto arena suficiente para caminar hasta las rocas calizas que hay frente a la costa. Con marea alta solo queda una franja estrecha.
 
-Las puertas del parque abren de 8:00 a 16:30 todos los días, por lo que ningún barco programado para llegar después de las 16:30 podrá pasar. Conviene confirmar con el operador la hora de regreso, ya que el cierre oficial suele sorprender a los grupos que van con retraso.
+- Mire el horario de las mareas antes de ir y vuelva con tiempo
+- No se bañe cerca del arroyo del extremo de Ao Nang: arrastra aguas residuales al mar
+- Si no hay nadie en el agua, pregunte antes a alguien de la zona si hay medusas
 
-## Cómo elegir el mejor momento para evitar las aglomeraciones
+## Las islas
 
-Al mediodía entre semana, los puntos de entrada al parque suelen estar más tranquilos. Los barcos que zarparon de Phi Phi Don al amanecer ya se han dispersado en su mayoría, y la pausa del almuerzo reduce el flujo de nuevas llegadas.
+La mayoría de quienes buscan este parque quieren ir a Phi Phi.
 
-Los fines de semana ocurre justo lo contrario. Entre las 8:00 y las 10:00, las lanchas rápidas procedentes de Phuket, Krabi y Ao Nang confluyen todas a la vez en Maya Bay, lo que satura la cola del pontón. Si solo se puede viajar en sábado o domingo, conviene retrasar la salida más allá de esa franja punta de las 8:00.
+- **Maya Bay**, en Phi Phi Lee: la playa blanca de la película *La playa*. Los barcos atracan al otro lado de la isla, en la bahía de Loh Samah, y se cruza a pie. No se puede nadar, y cierra en agosto y septiembre
+- **Laguna de Pileh**, también en Phi Phi Lee: agua verde y profunda entre acantilados. Aquí sí se nada, directamente desde el barco
+- **Cueva Vikinga**: se ve desde el barco, porque nadie puede desembarcar
+- **Isla Bamboo**: arena blanca y esnórquel, casi siempre en las excursiones de día completo
+- **Phi Phi Don**: el pueblo de Tonsai, los hoteles y el mirador
 
-Las combinaciones de longtail y lancha rápida operan a diario tanto desde el embarcadero de Phi Phi Don como desde Ao Nang/Krabi, en tierra firme. Cualquiera de las dos rutas lleva al visitante dentro de los mismos límites del parque.
+## Cómo llegar
 
-## Reservar y entrar sin perder tiempo
+El autobús del aeropuerto para en Ao Nang y en Noppharat Thara, y desde la ciudad de Krabi hay songthaews blancos hasta Ao Nang, justo al lado.
 
-La mayoría de los viajeros compra las excursiones de isla en isla a través de las pensiones de Phi Phi Don o de operadores en línea, en lugar de gestionar la entrada al parque por su cuenta; el precio del tour suele excluir la tarifa del parque, que se cobra aparte, en efectivo, en la puerta.
+Para las islas, los ferris van al muelle de Tonsai, en Phi Phi Don, desde Krabi (unos 90 minutos) y Phuket (unas dos horas). Las excursiones de un día en lancha rápida salen de Ao Nang, Krabi y Phuket y suelen combinar Maya Bay, la laguna de Pileh y una parada para hacer esnórquel.
 
-- Conviene llevar una copia impresa o digital del pasaporte o documento de identidad, ya que los guardaparques a veces la piden en Maya Bay
-- El calzado de neopreno para roca ayuda en los accesos rocosos de Pileh Lagoon
-- En algunos puestos de control se prohíbe el protector solar que no sea apto para arrecifes, así que conviene comprarlo antes de embarcar
-- Los tours de día completo (unas 6-8 horas) incluyen más paradas que las excursiones de medio día centradas solo en Maya Bay
+## Entrada y normas
 
-Se trata de un parque muy conocido y muy visitado, no de un rincón tranquilo por descubrir. En temporada alta (de noviembre a abril) conviene reservar el barco con un día de antelación, ya que los operadores mejor valorados agotan primero sus plazas de la mañana.
+- La entrada a las islas se cobra por persona, normalmente en efectivo. Muchas excursiones no la incluyen, así que pregunte al reservar
+- La oficina de tierra firme abre de 8:00 a 16:30. Es un horario de atención al público: a esa hora no se cierra nada en las islas
+- En los parques marinos de Tailandia está prohibido el protector solar que daña el coral
+- No fume ni lleve comida a la arena de Maya Bay, y no vuele drones sin permiso
+
+## Cuándo ir
+
+De noviembre a abril llueve poco y el mar está en calma. De mayo a octubre, más o menos, el monzón hace más movidas las travesías y se cancelan algunos barcos. En agosto y septiembre, además, Maya Bay está cerrada.
+
+En las islas, lo que más se nota es madrugar. Los barcos de excursión llegan todos juntos a partir de media mañana, y de 10:00 a 14:00 es cuando hay más gente.

@@ -1,6 +1,6 @@
 ---
 title: 'Hat Noppharat Thara-Mu Ko Phi Phi National Park: Koh Phi Phi Travel Guide'
-description: Hat Noppharat Thara-Mu Ko Phi Phi National Park is the marine park covering Koh Phi Phi, Maya Bay and the mainland beach near Ao Nang in Krabi province. 4.7★ (2,267 reviews). What visitors say, hours, and tips.
+description: Hat Noppharat Thara-Mu Ko Phi Phi National Park joins a quiet mainland beach near Ao Nang with the Phi Phi islands, about 35 km out to sea. Maya Bay is part of it, and closes every August and September. 4.7★ (2,267 reviews). What visitors say, hours, and tips.
 country: Thailand
 region: Koh Phi Phi
 category: attraction
@@ -27,106 +27,78 @@ gallery:
 place:
   id: ChIJmyyg9ADAUTARsgAo9BSyccA
   name: Hat Noppharat Thara-Mu Ko Phi Phi National Park
-  address: '79, Tambon Ao Nang, Amphoe Mueang Krabi, Chang Wat Krabi 81180, Thailand'
+  address: 79, Tambon Ao Nang, Amphoe Mueang Krabi, Chang Wat Krabi 81180, Thailand
   rating: 4.7
   userRatingsTotal: 2267
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=13867060530715820210&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=13867060530715820210&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 8.0470726
   lng: 98.7991751
   phone: +66 75 656 150
-  openingHours:
-    - 'Monday: 8:00 AM – 4:30 PM'
-    - 'Tuesday: 8:00 AM – 4:30 PM'
-    - 'Wednesday: 8:00 AM – 4:30 PM'
-    - 'Thursday: 8:00 AM – 4:30 PM'
-    - 'Friday: 8:00 AM – 4:30 PM'
-    - 'Saturday: 8:00 AM – 4:30 PM'
-    - 'Sunday: 8:00 AM – 4:30 PM'
-  busyness:
-    updated: 2026-09-03T00:00:00.000Z
-    weekdayQuiet:
-      - 12
-    weekdayBusy:
-      - 9
-    weekendBusy:
-      - 8
-      - 9
-    venueId: ven_416363795342396f41677352415455414441396779796d4a496843
+  hoursOmitted: 8:00 AM-4:30 PM are the hours of the park office on the mainland; the beach and the islands have no gate, and Maya Bay has its own visiting times
 tags:
   - koh phi phi
   - park
-quickAnswer: >-
-  Hat Noppharat Thara-Mu Ko Phi Phi National Park is the marine park covering
-  Koh Phi Phi, Maya Bay and the mainland beach near Ao Nang in Krabi province.
-  Gates and ticket booths run 8am-4:30pm daily; the quietest weekday window is
-  12pm-1pm, while 8am-10am on weekends brings the heaviest speedboat traffic.
-  Budget a full day for Phi Phi Leh's coves, half a day if you're only doing
-  Maya Bay.
+quickAnswer: 'Hat Noppharat Thara-Mu Ko Phi Phi National Park joins two quite different places: a long, quiet beach on the mainland near Ao Nang, where the park office is, and the Phi Phi islands about 35 km out to sea. The beach is right by the road; the islands take a boat from Krabi, Ao Nang or Phuket. Maya Bay is closed from 1 August to 30 September each year, and swimming there is banned even when it is open.'
 faq:
-  - q: How do I get to Hat Noppharat Thara-Mu Ko Phi Phi National Park?
-    a: >-
-      For the islands, take a ferry or speedboat from Phi Phi Don pier, or a
-      day-trip boat from Ao Nang/Krabi on the mainland. The mainland beach
-      section (Hat Noppharat Thara) is reachable by road from Ao Nang.
+  - q: Is Hat Noppharat Thara the same place as Phi Phi?
+    a: No. Hat Noppharat Thara is a beach on the mainland next to Ao Nang, and Mu Ko Phi Phi is a group of islands about 35 km offshore. They share one national park and one long name. Follow a map to the park and you end up at the office on the mainland, not on the islands.
+  - q: Is Maya Bay open all year?
+    a: No. The park closes it from 1 August to 30 September every year and confirms the dates each summer. For the other ten months you can walk on the beach and stand in the shallows, but swimming is not allowed.
+  - q: How do you get to the islands?
+    a: Ferries to Phi Phi Don take about 90 minutes from Krabi and two hours from Phuket. Speedboat day trips also leave from Ao Nang, Krabi and Phuket. From Phi Phi Don, longtails cross to Phi Phi Lee and Maya Bay in 20 to 30 minutes.
+  - q: Is there an entrance fee?
+    a: Yes, for the islands. It is charged per person, usually in cash, and often comes on top of the boat fare. Ask whether it is included before you pay for a tour.
   - q: What are the park's opening hours?
-    a: >-
-      Gates and ticket checkpoints operate 8:00 AM to 4:30 PM daily, seven days
-      a week. Boats must clear the park before closing, so confirm your tour's
-      return time.
-  - q: When is the best time to visit to avoid crowds?
-    a: >-
-      Weekdays between 12pm and 1pm are the quietest recorded window. Avoid
-      weekends between 8am and 10am, when speedboats from multiple ports arrive
-      at once.
-  - q: How long should I spend at Maya Bay and the islands?
-    a: >-
-      A full island-hopping day (6-8 hours) covers Maya Bay, Pileh Lagoon,
-      Monkey Beach and Bamboo Island. A half-day trip usually covers Maya Bay
-      alone.
-  - q: Is there an entry fee separate from the boat tour?
-    a: >-
-      Yes, most boat tours charge separately for the park entrance fee,
-      typically collected in cash at the checkpoint, so bring cash and ID.
+    a: The office on the mainland is open from 8am to 4:30pm every day. The beach and the islands have no gate. Maya Bay takes visitors in the daytime only, in turns of about an hour.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-11'
+updatedDate: '2026-12-26'
 ---
-## What this park actually covers
+## One park, two places
 
-The name is confusing because it's really two places under one park designation. Hat Noppharat Thara is the long mainland beach near Ao Nang; Mu Ko Phi Phi is the island group 45km offshore, including Phi Phi Don, Phi Phi Leh, Bamboo Island and Maya Bay.
+The long name covers two places that most people visit on different days.
 
-Most visitors booking a "Phi Phi National Park tour" are heading for the second half: limestone cliffs, karst gorges and the coral reefs made famous by *The Beach*. Entry is ticketed at park checkpoints on the islands, separate from any boat-tour fare.
+- **Hat Noppharat Thara** is a beach on the mainland, just past Ao Nang. The park office is at its western end, near the pier
+- **Mu Ko Phi Phi** is the island group about 35 km out to sea: Phi Phi Don with its village and hotels, Phi Phi Lee with Maya Bay, and smaller islands such as Bamboo Island
 
-## Maya Bay and the island-hopping route
+The park dates from 1983 and also takes in Poda Island and the fossil shell beach at Susan Hoi.
 
-Maya Bay reopened with strict visitor management: boats now dock at a rear pontoon, not the main sand, and swimming is restricted to protect the reef. Expect a queue system during peak hours.
+If you follow a map to the national park, you arrive at the office on the mainland. For Phi Phi you want a pier.
 
-Standard day-trip routes from Phi Phi Don also stop at:
+## The mainland beach
 
-- Pileh Lagoon, a near-enclosed cove ringed by sheer cliffs
-- Viking Cave, on Phi Phi Leh's east side, still used for bird's-nest harvesting
-- Monkey Beach, where long-tailed macaques patrol the shoreline
-- Bamboo Island, quieter coral reef good for snorkelling
+Noppharat Thara is Ao Nang's quieter neighbour, good for a walk in the morning or for the sunset. Near the pier, low tide uncovers enough sand to walk out to the limestone rocks offshore. At high tide only a narrow strip is left.
 
-Park gates run 8am-4:30pm every day, so any boat scheduled to land after 4:30pm won't get you through. Confirm your operator's return time; official closing catches out slow tour groups.
+- Look up the tide before you go, and turn back in good time
+- Don't swim near the creek at the Ao Nang end, which carries waste water into the sea
+- If nobody else is in the water, ask someone local about jellyfish first
 
-## Timing the crowds
+## The islands
 
-Weekday midday tends to be calmer at the park entry points. Boats that left Phi Phi Don at dawn have mostly moved on, and the lunch lull thins arrivals.
+Most people who look up this park want Phi Phi.
 
-Weekends are the opposite. Between 8am and 10am, speedboats from Phuket, Krabi and Ao Nang converge on Maya Bay simultaneously, backing up the pontoon queue. If you can only travel on a Saturday or Sunday, push your departure later than the 8am rush.
+- **Maya Bay**, on Phi Phi Lee: the white beach from the film *The Beach*. Boats land on the other side of the island, at Loh Samah Bay, and you walk across. No swimming, and closed in August and September
+- **Pileh Lagoon**, also on Phi Phi Lee: deep green water between cliffs. This is where you swim, straight off the boat
+- **Viking Cave**: seen from the boat, as nobody may land
+- **Bamboo Island**: white sand and snorkelling, usually on full-day trips
+- **Phi Phi Don**: the village at Tonsai, the hotels and the viewpoint
 
-Longtail and speedboat combinations run daily from Phi Phi Don pier and from Ao Nang/Krabi on the mainland. Either route lands you inside the same park boundary.
+## Getting there
 
-## Booking and getting in without wasted time
+The airport bus stops at Ao Nang and Noppharat Thara, and white songthaews run from Krabi town to Ao Nang, right next door.
 
-Most travelers buy island-hopping tours through Phi Phi Don guesthouses or online operators rather than arranging park entry themselves; the tour price usually excludes the park fee, collected separately at the gate in cash.
+For the islands, ferries go to Tonsai pier on Phi Phi Don from Krabi (about 90 minutes) and Phuket (about two hours). Speedboat day trips leave from Ao Nang, Krabi and Phuket and usually combine Maya Bay, Pileh Lagoon and a snorkelling stop.
 
-- Bring a printed or digital ID/passport copy; rangers sometimes check at Maya Bay
-- Reef shoes help on Pileh Lagoon's rocky entry points
-- Sunscreen bans (reef-safe only) are enforced at some checkpoints, so buy it before boarding
-- Full-day tours (around 6-8 hours) cover more stops than half-day Maya Bay-only trips
+## Fees and rules
 
-This is a well-known, heavily visited park, not a quiet find. Book your boat a day ahead in high season (November to April) since the better-reviewed operators fill their morning slots first.
+- The entrance fee for the islands is charged per person, usually in cash. Many tours don't include it, so ask when you book
+- The office on the mainland is open from 8am to 4:30pm. That is for questions; nothing shuts on the islands at that hour
+- Sunscreen that harms coral is banned in Thai marine parks
+- Don't smoke or bring food onto the sand at Maya Bay, and don't fly a drone without permission
+
+## When to go
+
+November to April is dry and the sea is calm. From about May to October the monsoon makes crossings rougher, and some boats are cancelled. August and September also mean no Maya Bay.
+
+On the islands, an early start makes the biggest difference. The day boats arrive together from mid-morning, and 10am to 2pm is the busiest stretch.

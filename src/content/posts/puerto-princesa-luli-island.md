@@ -16,22 +16,13 @@ gallery: []
 place:
   id: ChIJsZOlW_V7tTMRiia2GPwWkRs
   name: Luli Island
-  address: 'VQF8+FQW, Puerto Princesa City, Palawan, Philippines'
+  address: VQF8+FQW, Puerto Princesa City, Palawan, Philippines
   rating: 4.3
   userRatingsTotal: 1048
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=1986394182649259658&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=1986394182649259658&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 9.873736899999999
   lng: 118.7669578
-  openingHours:
-    - 'Monday: Open 24 hours'
-    - 'Tuesday: Open 24 hours'
-    - 'Wednesday: Open 24 hours'
-    - 'Thursday: Open 24 hours'
-    - 'Friday: Open 24 hours'
-    - 'Saturday: Open 24 hours'
-    - 'Sunday: Open 24 hours'
   busyness:
     updated: 2026-08-11T00:00:00.000Z
     weekdayBusy:
@@ -51,10 +42,11 @@ place:
       - 13
       - 14
     venueId: ven_73526b5777504732616969524d547437565f576c4f5a734a496843
+  hoursOmitted: a sandbar that comes and goes with the tide; it is reached only on daytime boat trips
 tags:
   - puerto princesa
   - top attraction
-quickAnswer: Luli Island is a sliver of white sandbar off Puerto Princesa that only fully appears at low tide, reachable by a 30–40 minute boat ride from Honda Bay's Santa Lourdes wharf. It's usually visited as part of an Honda Bay island-hopping tour alongside Starfish Island or Cowrie Island. Weekend crowds usually peak between 8am and 3pm, so ask your boat operator about an early departure.
+quickAnswer: Luli Island is a sliver of white sandbar off Puerto Princesa that only fully appears at low tide, reachable by a 30–40 minute boat ride from Honda Bay's Santa Lourdes wharf. It's usually visited as part of a Honda Bay island-hopping tour alongside Starfish Island or Cowrie Island. Weekend crowds usually peak between 8am and 3pm, so ask your boat operator about an early departure.
 faq:
   - q: How do I get to Luli Island from Puerto Princesa?
     a: Take a tricycle or Grab to Santa Lourdes Wharf (about 20 minutes from downtown), then join a Honda Bay island-hopping boat tour, which takes roughly 30–40 minutes to reach Luli Island.
@@ -68,7 +60,7 @@ faq:
     a: It's possible to charter a private boat from Santa Lourdes Wharf, but most visitors combine it with nearby islands like Starfish or Cowrie Island in one package for better value.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-26'
 ---
 
 ## Why go
@@ -81,7 +73,7 @@ The water around it runs through a gradient of turquoise to deep blue, and the s
 
 Luli Island sits within Honda Bay, a cluster of small islands northeast of Puerto Princesa City proper. Almost everyone reaches it by outrigger boat from Santa Lourdes Wharf, about a 20-minute tricycle or van ride from downtown Puerto Princesa.
 
-From the wharf, it's roughly a 30–40 minute boat crossing. Most visitors don't book Luli Island alone. It's typically bundled into an Honda Bay island-hopping package that also stops at Cowrie Island, Starfish Island, or Pandan Island.
+From the wharf, it's roughly a 30–40 minute boat crossing. Most visitors don't book Luli Island alone. It's typically bundled into a Honda Bay island-hopping package that also stops at Cowrie Island, Starfish Island, or Pandan Island.
 
 - Tricycle or Grab from the city to Santa Lourdes Wharf
 - Register at the tourism booth and pay the environmental fee
@@ -98,7 +90,7 @@ There's a small entrance or environmental fee collected on the island itself, se
 
 ## When to go
 
-Luli Island is accessible 24 hours a day, but boats only run during daylight tour hours, nobody's crossing Honda Bay at midnight. Time your visit around the tide chart if you want the full sandbar experience, since at high tide there's barely any beach to stand on.
+Boats run only during daylight tour hours; nobody's crossing Honda Bay at midnight. Time your visit around the tide chart if you want the full sandbar experience, since at high tide there's barely any beach to stand on.
 
 Weekends get busy between 8am and 3pm, when most tour groups converge here at once. If you can, ask your operator for an early morning departure, before the first wave of boats arrives.
 

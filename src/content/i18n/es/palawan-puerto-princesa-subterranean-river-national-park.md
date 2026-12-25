@@ -1,53 +1,66 @@
 ---
 lang: es
 slug: palawan-puerto-princesa-subterranean-river-national-park
-srcHash: '0f3cc48808fc'
+srcHash: '1695e0fffa6d'
 title: 'Parque Nacional del Río Subterráneo de Puerto Princesa: Guía de viaje de Palawan'
-description: Reserva tu tour al Río Subterráneo de Puerto Princesa (Puerto Princesa Underground River) a través de un operador acreditado o de la oficina de turismo de Puerto Princesa antes de ir. Los permisos del mismo día son limitados y suelen agotarse.
-quickAnswer: Reserva tu tour al Río Subterráneo de Puerto Princesa (Puerto Princesa Underground River) a través de un operador acreditado o de la oficina de turismo de Puerto Princesa antes de ir. Los permisos del mismo día son limitados y suelen agotarse. Llega al embarcadero de Sabang lo más temprano que tu permiso lo permita (idealmente antes de las 9am), toma el paseo en bote a remo de 20 a 25 minutos hacia el sistema de cuevas de piedra caliza de 5 millas, y calcula medio día de ida y vuelta desde la ciudad, incluyendo el traslado en van o jeepney de aproximadamente 1.5 a 2 horas en cada dirección.
+description: 'El río subterráneo de Puerto Princesa se recorre en barca de remos desde Sabang, a entre 1,5 y 2 horas por carretera de la ciudad. Consiga antes el permiso de visita en Puerto Princesa: el parque solo admite a 900 personas al día y nadie entra sin él.'
+quickAnswer: 'El río subterráneo de Puerto Princesa (Underground River) discurre por el interior de una cueva y se recorre en barca de remos. Se llega en una embarcación con balancines desde Sabang, a entre 1,5 y 2 horas por carretera de la ciudad. Consiga el permiso de visita en la oficina de reservas del Underground River, en Puerto Princesa, antes de salir: el parque admite a 900 personas al día, e ir directamente a Sabang no se lo garantiza. El recorrido por la cueva dura entre 45 minutos y una hora. Deje un día de margen, porque la lluvia fuerte y el mar agitado obligan a parar los barcos.'
 faq:
-  - q: ¿Cómo consigo un permiso para el tour del Río Subterráneo?
-    a: Gestiónalo con antelación a través de la oficina de turismo de la Ciudad de Puerto Princesa o un operador turístico acreditado. Las entradas diarias son limitadas y los cupos para un horario específico se asignan, por lo que reservar con antelación (no al llegar) es lo que asegura tu lugar.
-  - q: ¿Cuánto dura todo el viaje desde la Ciudad de Puerto Princesa?
-    a: 'Planea al menos medio día: entre 1.5 y 2 horas de ida en van o jeepney hasta Sabang, más un breve cruce en bote, y luego unos 20 a 25 minutos dentro de la cueva en el recorrido a remo.'
-  - q: ¿Cuál es la mejor época del año y hora del día para visitar?
-    a: Ve durante la temporada seca, de noviembre a mayo, para cruces en bote más tranquilos y menos cierres por condiciones climáticas, y procura conseguir el horario matutino más temprano posible antes de que lleguen los grupos de turistas al mediodía.
-  - q: ¿Es el tour del río subterráneo adecuado para niños o personas que no saben nadar?
-    a: Sí, los botes se impulsan a remo, no con motor, se proporcionan chalecos salvavidas de uso obligatorio, y permaneces sentado en el bote todo el tiempo, por lo que no se requiere saber nadar.
-  - q: ¿Qué más se puede hacer en Sabang además de la cueva?
-    a: El Monkey Trail, un corto sendero elevado cerca de la entrada del parque que atraviesa manglares y bosque, es un complemento habitual donde probablemente veas macacos de cola larga y varanos, y la playa de Sabang es una buena parada para almorzar antes de regresar.
+  - q: ¿Cómo se consigue el permiso para el río subterráneo?
+    a: En la oficina de reservas del Underground River, en la ciudad de Puerto Princesa, antes de salir hacia Sabang. Lleve la documentación de todo el grupo. Si contrata una excursión de un día, el operador tramita el permiso. El parque ha advertido de que ir directamente, o dormir en Sabang, no lo garantiza.
+  - q: ¿Cuánto se tarda desde Puerto Princesa?
+    a: Casi todo el día. La carretera lleva entre 1,5 y 2 horas por trayecto, el barco desde Sabang entre 15 y 20 minutos, y el recorrido por la cueva entre 45 minutos y una hora. Sume las esperas en el muelle y en la cueva.
+  - q: ¿Se puede cancelar la visita?
+    a: Sí. Hay visitas todos los días salvo con tiempo extremo, pero la lluvia fuerte o el mar agitado paran los barcos a menudo, a veces con poco aviso. El riesgo es mayor de junio a octubre. No la deje para el último día.
+  - q: ¿Es apta para niños y para quien no sabe nadar?
+    a: Se va sentado en la barca todo el tiempo, y todo el mundo lleva chaleco salvavidas y casco. La cueva es oscura y hay murciélagos. Lo que más suele inquietar es el trayecto desde Sabang, que se hace por mar abierto en una embarcación pequeña.
+  - q: ¿Se puede ir a pie en lugar de en barco?
+    a: En diciembre de 2026, no. El parque ha cerrado por obras el Jungle Trail, el sendero de 5,3 km que sale de Sabang, y hasta que vuelva a abrir todo el mundo va en barco desde el muelle de Sabang.
 ---
 
-## Por qué ir
+## Un río dentro de una montaña
 
-El Parque Nacional del Río Subterráneo de Puerto Princesa (Puerto Princesa Subterranean River National Park) es uno de los pocos lugares en el mundo donde un río corre completamente bajo tierra antes de encontrarse con el mar, y lo hace dentro de una cadena montañosa kárstica de piedra caliza que ha estado formando estalactitas silenciosamente durante millones de años. Declarado Patrimonio de la Humanidad por la UNESCO y una de las Nuevas 7 Maravillas de la Naturaleza, el parque atrae visitantes por una experiencia única y muy particular: deslizarse en un bote a remo hacia la oscuridad total, con el haz de una lámpara recorriendo cámaras del tamaño de catedrales, murciélagos revoloteando arriba y formaciones rocosas que los guías nombran según a qué se parecen — una vela, una mazorca de maíz, la Virgen María. No es una visita larga, pero sí genuinamente excepcional.
+El río atraviesa una montaña de piedra caliza y sale directamente al mar. La cueva mide 8,2 km y los barcos pueden recorrer unos 4,3, aunque la visita habitual entra más o menos 1,5 km y da la vuelta. Es Patrimonio de la Humanidad desde 1999.
+
+Se va sentado en una barca pequeña sin motor, mientras el barquero rema y apunta con la lámpara a la roca. La explicación se escucha por auriculares, así que dentro reina el silencio. Aquí viven miles de murciélagos y salanganas. Cuando mire hacia arriba, mantenga la boca cerrada.
+
+## Primero, el permiso
+
+Aquí es donde fallan la mayoría de los planes. La norma es «sin permiso no se entra», y el parque no admite a más de 900 visitantes al día.
+
+- Consiga el permiso de visita en la oficina de reservas del Underground River, en la ciudad de Puerto Princesa, antes de ir a Sabang
+- Lleve la documentación de todo el grupo
+- No confíe en presentarse sin más. El parque ha dicho públicamente que ir directamente o pasar la noche en Sabang no garantiza el permiso
+- Respete la hora que figure en su permiso
+
+La excursión de un día es la forma más sencilla. El operador se ocupa del permiso, la furgoneta y el barco, y casi siempre de la comida. Antes de pagar, pregunte si el permiso para su fecha ya está confirmado.
+
+Si quiere adentrarse más que en la visita habitual, el parque concede permisos especiales para el recorrido largo. Pídalo con al menos dos días de antelación.
 
 ## Cómo llegar
 
-El parque se encuentra en la costa al noroeste de la Ciudad de Puerto Princesa, y casi todos llegan a través de Sabang, el pequeño pueblo portuario que sirve de puerta de entrada. Desde el centro de la ciudad son entre 1.5 y 2 horas de trayecto por un camino sinuoso a través de Irawan y el bosque de Puerto Princesa — organizado ya sea como parte de un paquete turístico conjunto, en una van privada, o en un jeepney público si lo haces por tu cuenta.
+Sabang está a entre 1,5 y 2 horas de Puerto Princesa por carretera. Las excursiones van en furgoneta. Por su cuenta, tome un jeepney o una furgoneta compartida en la terminal de Irawan.
 
-Desde el embarcadero de Sabang, los botes trasladan a los visitantes la corta distancia hasta la playa de entrada al parque, donde en realidad comienza el tour del río subterráneo. No hay forma de llegar por tierra directamente a la boca de la cueva; el tramo en bote es obligatorio y está incluido en el arreglo estándar del tour.
+En el muelle de Sabang se sube a una embarcación con balancines para un máximo de seis personas, y entre 15 y 20 minutos después se desembarca en la playa cercana a la cueva. El otro camino, el Jungle Trail de 5,3 km, estaba cerrado por obras en diciembre de 2026.
 
-## Qué ver y hacer
+## En la cueva
 
-La experiencia principal es el paseo en bote hacia el interior de la cueva: una piragua de fondo plano impulsada a remo (no a motor, para reducir el ruido y los gases) durante aproximadamente 20 a 25 minutos por el tramo navegable del río subterráneo, que es solo una fracción de su longitud total de 8.2 kilómetros. En el interior, tu guía señala cámaras con nombres como la Catedral y la formación del Casco de Bombero, y el techo ocasionalmente se abre en cavidades repletas de murciélagos y vencejos que anidan allí.
-
-Antes o después del recorrido por el río, vale la pena caminar los 20 minutos del corto sendero elevado Monkey Trail cerca de la entrada: un camino entre manglares y bosque donde es común ver macacos de cola larga y varanos, y donde tienes una primera vista de los acantilados kársticos que se elevan directamente desde la selva. La propia playa de Sabang, con su arena oscura de tinte volcánico, es un buen lugar para almorzar y relajarse antes del viaje de vuelta.
+- El casco y el chaleco salvavidas se llevan puestos durante todo el recorrido
+- Guarde la comida y las bolsas de plástico donde no se vean. Los macacos de la playa saben lo que significan, y está prohibido darles de comer
+- Puede que vea varanos cerca del camino. Tampoco los moleste
+- No saque las manos de la barca ni toque la roca
+- En la cueva no se puede nadar. Para eso están las playas de Sabang
 
 ## Cuándo ir
 
-La temporada seca, aproximadamente de noviembre a mayo, ofrece mares más tranquilos para el cruce en bote en Sabang y una menor probabilidad de que el parque cierre por mal tiempo. Las condiciones adversas pueden suspender los paseos en bote con poco aviso previo. Dentro de un mismo día, las mañanas son más tranquilas en el embarcadero y dentro de la cueva antes de que los buses turísticos desde la ciudad converjan alrededor del mediodía, así que el horario de salida más temprano permitido es el que conviene buscar.
+De noviembre a mayo es la estación seca, con el mar más tranquilo y menos cancelaciones. También es la época con más gente, sobre todo en Navidad, Año Nuevo y Semana Santa, así que tramite el permiso con mucha antelación.
 
-## Aspectos prácticos y permisos
+De junio a octubre, la lluvia y las olas pueden parar los barcos de un día para otro. Sea cual sea el mes, ponga la excursión al principio de su estancia para tener un día de reserva.
 
-Este es un parque natural protegido, no una atracción al aire libre de acceso abierto, por lo que el ingreso diario está limitado y controlado por un sistema de permisos vinculado a un horario específico. Los viajeros independientes pueden gestionar un permiso y un cupo de bote a través de la oficina de turismo de la Ciudad de Puerto Princesa o un operador turístico acreditado, pero hacerlo con bastante antelación a tu fecha de visita (en lugar de al llegar) es lo que realmente determina si logras entrar.
+## Ya que está en Sabang
 
-La mayoría de los visitantes reserva un paquete todo incluido (traslado, bote, permiso, almuerzo) en lugar de organizar cada parte por su cuenta, principalmente debido a este cuello de botella de los permisos. Los chalecos salvavidas se proporcionan y son obligatorios dentro de la cueva, y se entregan cascos con linternas frontales en la entrada, ya que en algunos tramos el techo es muy bajo.
+- **La visita a los manglares**: un paseo en barca de remos río Sabang arriba, organizado por la comunidad local
+- **La playa**: arena blanca y más tranquila que el muelle
+- **Ugong Rock**: un peñasco de caliza al que se sube con guía, de camino a la ciudad
 
-## Cómo visitar como un local
-
-Los locales y visitantes recurrentes consideran que el horario de la mañana temprano es el único por el que vale la pena esforzarse: los primeros grupos en bote consiguen aguas más tranquilas, mejor acústica dentro de la cueva (menos narraciones de guías superponiéndose y haciendo eco en las paredes), y más posibilidades de ver fauna en el Monkey Trail antes de que el calor del mediodía ponga en marcha a otros grupos turísticos.
-
-Dado que se trata de un parque muy visitado y de alta demanda, más que de un lugar escondido, el verdadero conocimiento local está en evitar las aglomeraciones: reserva tu cupo de permiso con bastante antelación, pide a tu operador que confirme la salida más temprana posible, y evita los fines de semana y los períodos de feriados filipinos si tu agenda lo permite.
-
-El pago de los tours y traslados en bote en Sabang suele hacerse en efectivo, en pesos filipinos, así que lleva billetes pequeños en lugar de depender de tarjetas. Sigue las normas de no usar flash en las fotos y no tocar las formaciones que tu guía indicará al inicio. Se hacen cumplir, y además es simplemente lo que mantiene intacto un sistema de cuevas de un millón de años para el próximo visitante.
+Lleve efectivo en pesos. Sabang es pequeño y no en todas partes aceptan tarjeta.

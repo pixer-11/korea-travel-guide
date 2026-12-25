@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: koh-phi-phi-viking-cave
-srcHash: 'b7836819b0e4'
+srcHash: 'b10d4783371e'
 title: 'Cueva Vikinga (Viking Cave): guía de viaje de Koh Phi Phi (4.3★)'
 description: Al pie de un acantilado de piedra caliza de Phi Phi Leh, la isla más pequeña y deshabitada que queda al sur del pueblo de Tonsai, se encuentra la cueva Vikinga de Koh Phi Phi. Con una valoración de 4.3★ (2,610 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
 quickAnswer: La cueva Vikinga (Viking Cave) de Koh Phi Phi se abre al pie de un acantilado de piedra caliza en Phi Phi Leh, la isla más pequeña y deshabitada, situada al sur del pueblo de Tonsai. Como no está permitido desembarcar, solo puede contemplarse desde el agua durante una excursión en barca de cola larga (longtail) o en lancha rápida, que suele incluir también la laguna de Pileh y la bahía Maya. Cuente con un paso lento de apenas unos minutos y, a ser posible, organice la visita en los meses más tranquilos de la estación seca, aproximadamente de noviembre a abril.
@@ -41,10 +41,10 @@ Para que sepa qué otras paradas la acompañan, este es el recorrido habitual po
 - **Cueva Vikinga**: paso lento junto a los acantilados del noreste
 - **Laguna de Pileh (Pileh Lagoon)**: una bahía cerrada de aguas turquesa rodeada de acantilados, muy apreciada para bañarse
 - **Bahía de Loh Samah (Loh Samah Bay)**: parada frecuente para hacer esnórquel
-- **Bahía Maya (Maya Bay)**: la playa de la película *La playa*, sometida hoy a normas estrictas para los visitantes
+- **Bahía Maya (Maya Bay)**: la playa de la película *La playa*, que cierra todos los años en agosto y septiembre y donde está prohibido nadar
 - **Playa de los Monos (Monkey Beach)**: ya de vuelta en Phi Phi Don, incluida en muchos recorridos de medio día
 
-Al estar cerca del lado de Phi Phi Don, la cueva suele ser la primera o la última parada. Google indica que el lugar está abierto 24 horas, ya que no es más que la pared de un acantilado. En la práctica, solo podrá verla en las excursiones en barca que se hacen con luz de día.
+Al estar cerca del lado de Phi Phi Don, la cueva suele ser la primera o la última parada. Solo podrá verla en las excursiones en barca que se hacen con luz de día.
 
 ## Cómo elegir la época y el asiento
 

@@ -1,8 +1,6 @@
 ---
 title: 'Phi Phi Lee Island: Koh Phi Phi Travel Guide'
-description: >-
-  Phi Phi Lee (Ko Phi Phi Le) is the smaller, uninhabited sister island south of
-  Koh Phi Phi Don, famous for Maya Bay and the cliff-walled lagoon at Pileh Bay.
+description: Phi Phi Lee (Ko Phi Phi Le) is the uninhabited island south of Phi Phi Don, home to Maya Bay and the cliff-ringed Pileh Lagoon. You can only visit by boat. Maya Bay closes every August and September, and swimming there is banned all year.
 country: Thailand
 region: Koh Phi Phi
 category: hidden-gem
@@ -24,94 +22,88 @@ gallery:
     source: >-
       https://commons.wikimedia.org/wiki/File:Maya_beach_tropical_paradise,_Koh_Phi_Phi_Leh,_Thailand.jpg
 place:
-  id: ChIJ2yZOnvchTjARpQcGQrToCWY
-  name: Phi Phi Lee Island
-  address: '89 ริชาร์ด ทัวร์ Richard Tour 7 ตำบล ไม้ขาว อำเภอถลาง ภูเก็ต 83110, Thailand'
+  id: ChIJZb2WO6MgTjAR5DjLDn4HPRg
+  name: Ko Phi Phi Lee
+  address: Ao Nang, Mueang Krabi District, Krabi, Thailand
   rating: 4.8
-  userRatingsTotal: 88
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=7352663727558494117&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  userRatingsTotal: 1623
+  googleMapsUrl: https://maps.google.com/?cid=1746560468485093604
   businessStatus: OPERATIONAL
-  lat: 7.6813173
-  lng: 98.76859680000001
-  phone: +66 81 562 8646
-  openingHours:
-    - 'Monday: Open 24 hours'
-    - 'Tuesday: Open 24 hours'
-    - 'Wednesday: Open 24 hours'
-    - 'Thursday: Open 24 hours'
-    - 'Friday: Open 24 hours'
-    - 'Saturday: Open 24 hours'
-    - 'Sunday: Open 24 hours'
+  lat: 7.6804638
+  lng: 98.7687699
+  hoursOmitted: an uninhabited island with no gate; Maya Bay has its own visiting hours and closes every August and September
 tags:
   - koh phi phi
   - hidden gem
-quickAnswer: >-
-  Phi Phi Lee (Ko Phi Phi Le) is the smaller, uninhabited sister island south of
-  Koh Phi Phi Don, famous for Maya Bay and the cliff-walled lagoon at Pileh Bay.
-  There's no accommodation here — you visit on a day trip or sunset speedboat
-  tour from Phi Phi Don, Phuket, or Krabi. Aim for early morning or the
-  dedicated evening slots, since Maya Bay itself now runs on a strict,
-  protected-park schedule.
+quickAnswer: 'Phi Phi Lee (Ko Phi Phi Le) is the uninhabited island a short boat ride south of Phi Phi Don, home to Maya Bay and Pileh Lagoon. Nobody stays the night: you come by longtail from Tonsai or on a day trip from Phuket or Krabi. At Maya Bay you can walk on the beach but not swim, and the bay closes completely from 1 August to 30 September each year. The place to swim is Pileh Lagoon, straight off the boat.'
 faq:
-  - q: Can you stay overnight on Phi Phi Lee?
-    a: No, there's no accommodation on the island. All visits are day trips or sunset tours from Phi Phi Don, Phuket, or Krabi, and you head back before dark.
+  - q: Is Maya Bay open, and can you swim there?
+    a: It is open for ten months of the year. The national park closes it from 1 August to 30 September so the reef can recover, and confirms the dates each summer. When it is open you can walk on the sand and stand in the shallows, but swimming is banned all year round.
   - q: How do you get from Phi Phi Don to Phi Phi Lee?
-    a: Charter a longtail boat from Tonsai Pier (about 20-30 minutes) or join a half-day speedboat tour. Phuket and Krabi also run direct day trips that bypass Phi Phi Don.
-  - q: Is Maya Bay still open to visitors?
-    a: Yes, but under restricted hours and rules set by the national park — swimming and boat mooring right off the beach are banned, and access is via a rear pontoon. Confirm current hours before booking, as they've changed periodically.
-  - q: What's the best time of day to avoid the crowds?
-    a: Aim for early morning departures around 7-8am from Phi Phi Don, or ask about sunset trips to Pileh Lagoon. Try to avoid the 11am-2pm stretch when Phuket and Krabi boats arrive en masse.
-  - q: What should I bring for a Phi Phi Lee trip?
-    a: Reef-safe sunscreen, water shoes for coral-rubble shorelines, cash in Thai baht for longtail charters, and a dry bag if you're snorkeling at Pileh Lagoon or Loh Samah Bay.
+    a: By longtail from Tonsai, about 20 to 30 minutes, either on a group trip or in a boat you hire for yourself. Speedboat tours from Phuket and Krabi also come straight here.
+  - q: What time should I go to avoid the crowds?
+    a: As early as you can. If you are staying on Phi Phi Don, you can leave at about 7am and reach Maya Bay before the speedboats from Phuket and Krabi, which turn up from mid-morning. Between about 10am and 2pm both bays are full.
+  - q: Can non-swimmers enjoy Pileh Lagoon?
+    a: 'Yes, from the boat. There is no beach and nowhere to stand: the water is deep and you get in straight off the side. If you want to float, wear a life jacket and stay close to your own boat, because others come and go all the time.'
+  - q: Can you stay overnight on Phi Phi Lee?
+    a: No. There is no hotel and no village, only park rangers and the people who collect swiftlet nests. Everyone else is back on Phi Phi Don or the mainland before dark.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-11'
+updatedDate: '2026-12-26'
 ---
 
-## Why Phi Phi Lee, not just Phi Phi Don
+## The island without a village
 
-You come to Phi Phi Don for the bars and the ferry pier. You come to Phi Phi Lee for the limestone.
+Phi Phi Don has the hotels, the bars and the ferry pier. Phi Phi Lee, just to the south, has the cliffs: a ring of limestone rising straight out of the sea, with no road, no shops and nowhere to sleep. All of it is national park.
 
-This is the uninhabited half of the Phi Phi pair, a jagged mass of karst rising straight out of turquoise water with no roads, no hotels, no permanent settlement at all. Everything here is reached by boat, and everything you're chasing (Maya Bay, Pileh Lagoon, Loh Samah Bay) sits inside a national park boundary that closes at dusk.
+People come for two bays. One has the beach and the other has the swim, and many are surprised to learn which is which.
+
+## Maya Bay: walk, don't swim
+
+Maya Bay is the white crescent from the film *The Beach*. The film brought so many boats that the reef was badly damaged, and the bay was shut from 2018 to 2022. It is open again, with rules:
+
+- It closes from 1 August to 30 September every year. The park confirms the dates each summer, so check if you are travelling near either end
+- No swimming, at any time of year. You can walk on the sand and stand in the shallows
+- Boats no longer enter the bay. They tie up at a floating pier in Loh Samah Bay, on the other side of the island, and you cross on a boardwalk in five to ten minutes
+- Visitors go in by turns and get about an hour
+
+Young blacktip reef sharks live in the shallows, and you can sometimes see their fins from the sand. Leave them alone; they are one of the reasons for the swimming ban.
+
+## Pileh Lagoon: where you get in
+
+Pileh is a long inlet shut in by cliffs, with one narrow gap for boats. The water is calm, very green and deep. There is no beach, so you swim from the side of the boat.
+
+- Wear a life jacket if you are not a strong swimmer, and stay near your own boat. Others move in and out all day
+- Flags show whether conditions suit snorkelling. If the red one is up, stay on board
+- Don't climb the rocks or stand on the coral along the edges
+
+The colour is strongest when the sun is high. Early in the morning the cliffs still throw a shadow across the water, but you may have it almost to yourself.
+
+## Viking Cave, from the boat
+
+On the north-east side, boats slow down under Viking Cave, where collectors climb bamboo scaffolding to reach the swiftlet nests used in bird's nest soup. Nobody else may land.
 
 ## Getting there
 
-There's no direct ferry to Phi Phi Lee itself; you reach it by chartered longtail, speedboat tour, or as a stop on a day trip.
+From Phi Phi Don, longtails wait along the seafront at Tonsai. It is 20 to 30 minutes across, and a half-day trip usually covers Maya Bay, Pileh Lagoon, Viking Cave and a monkey beach. Agree on the stops, and how long you get at each, before you climb in.
 
-Most visitors base themselves on Phi Phi Don (a 1.5–2 hour ferry from Phuket or Krabi) and book a half-day or sunset boat from Tonsai Pier. Longtail boats from Tonsai to Phi Phi Lee's main bays take roughly 20-30 minutes.
+From Phuket or Krabi, speedboat day trips come straight here. Most of them leave at about the same time, so they arrive together too. An early-bird tour costs you some sleep but gets you to Maya Bay ahead of the rest.
 
-Phuket and Krabi also run direct speedboat day trips that skip Phi Phi Don entirely and head straight for Maya Bay, Pileh, and Bamboo Island.
-
-## What to see
-
-Three coves do the heavy lifting on Phi Phi Lee.
-
-- **Maya Bay**, the white-sand crescent made famous by *The Beach*, now closed to swimming and boat mooring at the shoreline, with visitors landing via a rear pontoon and boardwalk to protect the reef.
-- **Pileh Lagoon**, a near-enclosed pool ringed by sheer cliffs, water so clear you can see the seabed several metres down; this is the postcard shot.
-- **Loh Samah Bay**, quieter, good snorkeling over coral, often used as a mooring spot when Maya Bay's timed slots are full.
-
-Bring reef-safe sunscreen and water shoes, much of the shoreline is coral rubble, not soft sand.
+The park charges an entrance fee per person, paid in cash where you land. Ask whether your tour includes it.
 
 ## When to go
 
-The dry season, roughly November through April, gives you the calmest seas and clearest water for snorkeling.
+November to April is dry, with calm seas and the clearest water. From May to October the monsoon brings swell, and some trips are cancelled.
 
-Maya Bay operates on restricted visiting hours set by Thailand's national park authority, with the beach closed overnight for ecological recovery. Check current hours before you book, since these have shifted more than once in recent years.
+In August and September boats still run to Pileh Lagoon, but nobody lands at Maya Bay. If that beach is the reason for your trip, come between October and July.
 
-Early morning trips (departing Phi Phi Don around 7-8am) beat the midday flotilla of boats from Phuket and Krabi. A growing number of operators now run sunset trips to Pileh Lagoon instead, catching the cliffs in gold light with far fewer boats jostling for space.
+Whatever the month, go early. By mid-morning the speedboats are in, and it stays busy until about 2pm.
 
-## How to visit like a local
+## What to bring
 
-Skip the all-day mega-tour if you can; a shorter, focused trip to one or two bays beats a rushed lap of six.
-
-- **Book a longtail from Tonsai Pier** directly rather than a resort-organized package. It's usually cheaper and you can negotiate the route and timing.
-- **Pay cash in Thai baht** for longtail charters; card payment isn't standard practice with independent boatmen.
-- **Tip the boat driver** a small amount at the end if he's been flexible on stops, not obligatory, but customary and appreciated.
-- **Avoid the 11am-2pm window**, when Phuket and Krabi speedboats converge on Maya Bay in the largest numbers.
-- **Don't touch or stand on coral**, park rangers do enforce this, and fines exist for damage.
-
-The most common mistake is booking a trip that only stops at Maya Bay. Ask your operator to include Pileh Lagoon. It's less crowded, never closes on the same restricted schedule, and for many visitors it ends up the better memory of the two.
-
-Because Phi Phi Lee sees a fraction of the overnight crowds Phi Phi Don does, nobody sleeps here, it still feels comparatively uncrowded outside those midday tour-boat surges, especially if you arrange your own longtail rather than joining the biggest group tours.
+- Cash in baht for the boat and the park fee
+- Reef-safe sunscreen. Thai marine parks ban the kinds that harm coral, and a long-sleeved swim top is simpler still
+- Shoes that can get wet, as the pier at Loh Samah is slippery
+- A dry bag for your phone
+- Drinking water
 

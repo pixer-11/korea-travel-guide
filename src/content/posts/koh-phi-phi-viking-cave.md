@@ -16,23 +16,16 @@ heroImage:
     y: 45
 gallery: []
 place:
-  id: "ChIJqYaJcqEgTjARvqI6gRz-sM4"
-  name: "Viking Cave"
-  address: "MQR8+CPJ, Ao Nang, Mueang Krabi District, Krabi 81000, Thailand"
+  id: ChIJqYaJcqEgTjARvqI6gRz-sM4
+  name: Viking Cave
+  address: MQR8+CPJ, Ao Nang, Mueang Krabi District, Krabi 81000, Thailand
   rating: 4.3
   userRatingsTotal: 2610
-  googleMapsUrl: "https://maps.google.com/?cid=14893683366094873278&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=14893683366094873278&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 7.6910927
   lng: 98.7667676
-  openingHours:
-    - "Monday: Open 24 hours"
-    - "Tuesday: Open 24 hours"
-    - "Wednesday: Open 24 hours"
-    - "Thursday: Open 24 hours"
-    - "Friday: Open 24 hours"
-    - "Saturday: Open 24 hours"
-    - "Sunday: Open 24 hours"
+  hoursOmitted: a cave seen only from the boat; no one may land
 tags:
   - "koh phi phi"
   - "old quarter"
@@ -50,6 +43,7 @@ faq:
     a: "It sits on Phi Phi Leh alongside Pileh Lagoon, Loh Samah Bay and Maya Bay, and most tours combine them. Monkey Beach on Phi Phi Don is often added to half-day routes."
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-26'
 ---
 
 ## A cliff with scaffolding on it
@@ -75,10 +69,10 @@ Here's the usual Phi Phi Leh circuit, so you know what the stop sits alongside:
 - **Viking Cave**, a slow pass along the northeast cliffs
 - **Pileh Lagoon**, an enclosed turquoise bay ringed by cliffs, popular for swimming
 - **Loh Samah Bay**, a common snorkelling stop
-- **Maya Bay**, the beach from *The Beach*, now run under strict visitor rules
+- **Maya Bay**, the beach from *The Beach*, which closes every August and September and where swimming is banned
 - **Monkey Beach**, back on Phi Phi Don, on many half-day routes
 
-The cave is often the first or last stop because it's close to the Phi Phi Don side. Google lists the site as open 24 hours since it's simply a cliff face. In practice you'll only see it on daylight boat trips.
+The cave is often the first or last stop because it's close to the Phi Phi Don side. You will only see it on daylight boat trips.
 
 ## Picking your season and your seat
 

@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: phuket-phi-phi-islands
-srcHash: '55fbcf81f01f'
+srcHash: '666e3267f9ba'
 title: 'Islas Phi Phi: guía de viaje de Koh Phi Phi'
 description: Las islas Phi Phi, en la provincia de Krabi, se visitan en una excursión de un día o de una noche en barco desde Phuket; lo más práctico es tomar una lancha rápida (entre 1 y 1,5 horas por trayecto) desde el muelle de Rassada o el muelle de Chalong.
-quickAnswer: Las islas Phi Phi, en la provincia de Krabi, se visitan en una excursión de un día o de una noche en barco desde Phuket; lo más práctico es tomar una lancha rápida (entre 1 y 1,5 horas por trayecto) desde el muelle de Rassada o el muelle de Chalong. Vale la pena ir por Maya Bay, los acantilados de piedra caliza de Phi Phi Leh y el buceo de superficie en la laguna Pileh; si no te quedas a pasar la noche, conviene reservar el día completo. Reserva el tour o el ferry con uno o dos días de antelación, sobre todo en temporada alta (de noviembre a abril).
+quickAnswer: Las islas Phi Phi, en la provincia de Krabi, se visitan en una excursión de un día o de una noche en barco desde Phuket; lo más práctico es tomar una lancha rápida (entre 1 y 1,5 horas por trayecto) desde el muelle de Rassada o el muelle de Chalong. Vale la pena ir por Maya Bay, los acantilados de piedra caliza de Phi Phi Leh y el buceo de superficie en la laguna Pileh; si no te quedas a pasar la noche, conviene reservar el día completo. Reserva el tour o el ferry con uno o dos días de antelación, sobre todo en temporada alta (de noviembre a abril). Maya Bay cierra todos los años en agosto y septiembre.
 faq:
   - q: ¿Cómo se llega a las islas Phi Phi desde Phuket?
     a: Se puede tomar una lancha rápida o un ferri desde el muelle de Rassada o el muelle de Chalong; las lanchas rápidas tardan entre 1 y 1,5 horas, y los ferris, cerca de 2 horas. La mayoría de los visitantes reserva un paquete de tour de un día que incluye traslado, paradas para esnórquel y almuerzo.
   - q: ¿Phi Phi se visita en un día o conviene quedarse a pasar la noche?
     a: Una excursión de un día permite ver lo más destacado (Maya Bay, la laguna Pileh, Monkey Beach), pero pasar la noche en el pueblo de Tonsai o en Loh Dalum permite ver el mirador al amanecer o al atardecer y evitar las multitudes de mediodía de los barcos de tour.
   - q: ¿Todavía se puede nadar en Maya Bay?
-    a: Las normas de acceso y baño han cambiado periódicamente a medida que las autoridades protegen el arrecife de los daños del turismo masivo; las visitas suelen limitarse a franjas horarias diurnas establecidas. Conviene consultar las restricciones vigentes con el operador del tour antes de reservar.
+    a: No. En Maya Bay está prohibido nadar todo el año; solo se puede caminar por la playa y mojarse los pies en la orilla. Además, la bahía cierra por completo del 1 de agosto al 30 de septiembre de cada año para que el arrecife se recupere. Para nadar, los tours paran en la laguna Pileh.
   - q: ¿Cuál es la mejor época del año para visitar las islas?
     a: De noviembre a abril (temporada seca) el mar está más en calma y el agua más clara para el esnórquel. De mayo a octubre es temporada de monzón, con el mar más agitado y alguna cancelación ocasional de excursiones en barco, aunque hay menos gente y los precios son más bajos.
   - q: ¿Cuánto tiempo hace falta para la visita?
@@ -22,13 +22,13 @@ faq:
 
 Administrativamente, las islas Phi Phi pertenecen a la provincia de Krabi, aunque Phuket es el punto de partida más habitual para los visitantes, y la mayoría de los tours y ferris se comercializan desde allí. El atractivo es sencillo: acantilados de piedra caliza que se alzan verticales sobre aguas turquesas, playas de arena fina como polvo y calas tan transparentes que se puede ver el fondo marino varios metros más abajo.
 
-Con una calificación de 4,6 sobre más de 7.600 reseñas, es uno de los paisajes marinos más fotografiados del sudeste asiático de forma constante: los acantilados de Phi Phi Leh aparecieron en la película *La playa*, de 2000, rodada en Maya Bay.
+Los acantilados de Phi Phi Leh se hicieron famosos con la película *La playa*, de 2000, rodada en Maya Bay.
 
 El archipiélago está formado por seis islas, pero solo dos son relevantes para los visitantes: Ko Phi Phi Don, la única habitada, con pensiones, muelles y un pueblo que se recorre a pie, construido sobre un istmo de arena entre dos colinas; y Ko Phi Phi Leh, deshabitada y rodeada de acantilados, donde se encuentran Maya Bay y la laguna Pileh.
 
 ## Cómo llegar
 
-Desde Phuket, los principales puntos de salida son el muelle de Rassada (en Ao Makham, al sureste de la ciudad de Phuket) y el muelle de Chalong. Las lanchas rápidas tardan entre 1 y 1,5 horas, mientras que los ferris, más lentos, tardan cerca de 2 horas. Los barcos suelen zarpar a media mañana (entre las 8:30 y las 9:00) para que los operadores puedan calcular la llegada a Maya Bay antes de que se llene de gente.
+Desde Phuket, los principales puntos de salida son el muelle de Rassada (al sureste de la ciudad de Phuket) y el muelle de Chalong. Las lanchas rápidas tardan entre 1 y 1,5 horas, mientras que los ferris, más lentos, tardan cerca de 2 horas. Casi todos los barcos de excursión zarpan entre las 8:30 y las 9:00, así que llegan a Maya Bay a la vez. Para estar allí antes que ellos, reserva un tour que salga de madrugada.
 
 La mayoría de los viajeros reserva un paquete de tour de un día que incluye el traslado de ida y vuelta, algunas paradas para hacer esnórquel y el almuerzo en Phi Phi Don, una opción práctica si no se va a pasar la noche en la isla.
 
@@ -36,10 +36,10 @@ Si se quiere quedar más tiempo, los ferris también conectan Phi Phi con Krabi 
 
 ## Qué ver y hacer
 
-- **Maya Bay**: la cala de postal, cerrada por acantilados en tres de sus lados. Las autoridades tailandesas han restringido periódicamente el baño y el acceso de embarcaciones para permitir la recuperación del arrecife, y las visitas se limitan a franjas horarias diurnas, así que conviene comprobar las normas de acceso vigentes antes de planificar la visita.
-- **Laguna Pileh**: una piscina esmeralda casi cerrada en Phi Phi Leh, a la que solo se llega en barco, ideal para el buceo de superficie entre las paredes de roca.
-- **Cueva Vikinga**: una cueva de piedra caliza en Phi Phi Leh conocida por los nidos de vencejo que antaño se recolectaban para la sopa de nido de pájaro; suele ser una parada rápida para fotos más que un desembarco.
-- **Monkey Beach** (Ko Nok): una pequeña playa en Ko Phi Phi Don donde deambulan macacos de cola larga; conviene guardar bien la comida y los objetos sueltos.
+- **Maya Bay**: la cala de postal, cerrada por acantilados en tres de sus lados. Se puede caminar por la arena, pero no nadar; se entra por turnos de una hora aproximadamente, y la bahía cierra del 1 de agosto al 30 de septiembre de cada año. Los barcos atracan al otro lado de la isla y se cruza a pie.
+- **Laguna Pileh**: una piscina esmeralda casi cerrada en Phi Phi Leh, a la que solo se llega en barco. El agua es profunda y no hay playa, así que se nada directamente desde el barco; ponte el chaleco salvavidas si no nadas bien.
+- **Cueva Vikinga**: una cueva de piedra caliza en Phi Phi Leh donde todavía se recogen nidos de salangana para la sopa de nido de golondrina. Nadie puede desembarcar, así que es una parada corta para hacer fotos desde el barco.
+- **Monkey Beach** (Ao Ling): una playa de Ko Phi Phi Don donde deambulan macacos de cola larga. Mantén la distancia, no les des de comer y deja la comida en el barco.
 - **Caminatas al mirador de Phi Phi Don**: una subida corta pero empinada (de 20 a 40 minutos) desde el pueblo de Tonsai lleva a vistas panorámicas sobre las dos bahías gemelas; es mejor ir al amanecer o a última hora de la tarde para evitar el calor del mediodía.
 - **El pueblo de Tonsai**: el núcleo principal junto al muelle, lleno de tiendas de buceo, bares y restaurantes de marisco; en los puestos junto al puerto se puede encontrar pescado a la parrilla, som tam y langostinos tigre frescos, aunque la oferta varía según el día y la temporada.
 
@@ -47,10 +47,10 @@ Más allá del paisaje, el esnórquel y el buceo son los grandes atractivos: es 
 
 ## Cuándo ir
 
-La temporada seca, aproximadamente de noviembre a abril, trae mares en calma y el agua más clara, la mejor época para el esnórquel y las excursiones en barco. De mayo a octubre llega el monzón del suroeste: el mar se agita más y algunos tours en barco se cancelan los días de mal tiempo, aunque las islas quedan más tranquilas y los precios bajan. Sea cual sea la temporada, conviene llegar temprano, ya que los barcos turísticos de la tarde pueden abarrotar las bahías principales.
+La temporada seca, aproximadamente de noviembre a abril, trae mares en calma y el agua más clara, la mejor época para el esnórquel y las excursiones en barco. De mayo a octubre llega el monzón del suroeste: el mar se agita más y algunos tours en barco se cancelan los días de mal tiempo, aunque las islas quedan más tranquilas y los precios bajan. Sea cual sea la temporada, conviene ir temprano: los barcos de excursión llenan las bahías principales desde media mañana hasta las 14 h, más o menos. En agosto y septiembre Maya Bay está cerrada.
 
 ## Alrededores y consejos
 
-Lleva protector solar respetuoso con los arrecifes: aquí las normas de protección del coral se toman muy en serio, y las restricciones de baño en Maya Bay existen precisamente por los daños del turismo masivo en el pasado. Usa calzado de agua para los puntos de entrada rocosos y lleva una bolsa estanca para cámaras y teléfonos en los traslados en lancha rápida, ya que suelen mojarse.
+Lleva protector solar respetuoso con los arrecifes: aquí las normas de protección del coral se toman muy en serio, y la prohibición de nadar en Maya Bay existe precisamente por los daños del turismo masivo en el pasado. Usa calzado de agua para los puntos de entrada rocosos y lleva una bolsa estanca para cámaras y teléfonos en los traslados en lancha rápida, ya que suelen mojarse.
 
 Si prefieres no hacer una excursión de un solo día, reserva una o dos noches en Tonsai o en una playa más tranquila como Loh Dalum para disfrutar de las islas sin las multitudes de quienes vienen de paso, y aprovecha para combinar la visita con paradas en Krabi o Ao Nang a través de la misma red de ferris.
