@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: nantes-chateau-des-ducs-de-bretagne
-srcHash: '583d1717ad96'
+srcHash: '7ba4d1df21f5'
 title: 'Castillo de los Duques de Bretaña: guía de viaje de Nantes (4,5★)'
 description: 'El Castillo de los Duques de Bretaña se encuentra en pleno centro de Nantes, en 4 Pl. Marc Elder, abierto todos los días de 10:00 a 19:00. 4,5★ (25.001 reseñas): lo que opinan los visitantes, horarios y consejos.'
 quickAnswer: El Castillo de los Duques de Bretaña se encuentra en pleno centro de Nantes, en 4 Pl. Marc Elder, abierto todos los días de 10:00 a 19:00. El patio y las murallas son gratuitos y se pueden recorrer en cualquier momento, pero si vas a pagar la entrada al museo de historia que hay dentro, conviene ir un día entre semana o después de las 18:00 los fines de semana para evitar las aglomeraciones. Calcula entre 1,5 y 2 horas para el museo, o menos si solo vas a ver las murallas y el foso.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuál es el mejor momento para evitar las multitudes?
     a: Entre semana la afluencia es tranquila durante todo el horario de apertura, de 10:00 a 19:00. Los fines de semana conviene evitar la franja de 11:00 a 18:00, que es la más concurrida, y visitar en cambio la última hora antes del cierre, de 18:00 a 19:00.
   - q: ¿Cómo se llega en transporte público?
-    a: Toma el tranvía de la línea 1 o la línea 2 hasta la parada Duchesse Anne, situada justo al lado del foso del castillo. También se puede llegar caminando desde la estación de tren de Nantes en 15-20 minutos.
+    a: Toma el tranvía de la línea 1 hasta la parada Duchesse Anne, situada justo al lado del foso del castillo. También se puede llegar caminando desde la estación de Nantes en unos 10 minutos.
   - q: ¿Qué hay cerca para completar la visita durante el día?
     a: El pasaje cubierto Passage Pommeraye, la catedral de Nantes y el elefante mecánico de Machines de l'île están todos a poca distancia a pie o en tranvía.
 ---
@@ -24,7 +24,7 @@ Al doblar una esquina cerca del Loira, aparece de pronto un foso, murallas de pi
 
 ## Cómo llegar
 
-El castillo se encuentra en 4 Pl. Marc Elder, en pleno centro histórico de Nantes, a poca distancia a pie de la catedral y del antiguo barrio de Bouffay. Las líneas de tranvía 1 y 2 paran cerca, en Duchesse Anne, justo al lado del foso. Si vienes desde la estación de tren, son entre 15 y 20 minutos caminando, o un breve trayecto en tranvía; en cualquier caso, verás las torres antes de llegar.
+El castillo se encuentra en 4 Pl. Marc Elder, en pleno centro histórico de Nantes, a poca distancia a pie de la catedral y del antiguo barrio de Bouffay. La línea 1 de tranvía para en Duchesse Anne, justo al lado del foso. Si vienes desde la estación de tren, son unos 10 minutos caminando o un breve trayecto en tranvía; en cualquier caso, verás las torres antes de llegar.
 
 ## Qué ver y qué hacer
 

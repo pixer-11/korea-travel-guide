@@ -10,7 +10,7 @@ eventEndDate: '2026-08-30'
 tags:
   - saint-cloud
   - event
-quickAnswer: 'Rock en Seine 2026 was set for August 26–30, 2026 at the Domaine national de Saint-Cloud, just west of Paris. The lineup announced The Cure, Nick Cave & The Bad Seeds and Tyler, the Creator as headliners, alongside Deftones, Turnstile and more. The domaine sits a short ride from central Paris: the RER C runs to Saint-Cloud station, from where it is a walk or shuttle uphill to the park, and Métro Line 9 to Pont de Sèvres reaches the south side.'
+quickAnswer: 'Rock en Seine 2026 was set for August 26–30, 2026 at the Domaine national de Saint-Cloud, just west of Paris. The lineup announced The Cure, Nick Cave & The Bad Seeds and Tyler, the Creator as headliners, alongside Deftones, Turnstile and more. The domaine sits a short ride from central Paris: Transilien lines L and U run to Saint-Cloud station, from where it is a walk or shuttle uphill to the park, and Métro Line 9 to Pont de Sèvres reaches the south side.'
 faq:
   - q: What are the exact dates for Rock en Seine 2026?
     a: Rock en Seine 2026 was scheduled for August 26–30, 2026, in Saint-Cloud, Paris.
@@ -19,7 +19,7 @@ faq:
   - q: Who is headlining in 2026?
     a: The lineup announced The Cure, Nick Cave & The Bad Seeds and Tyler, the Creator at the top of the bill, with Deftones, Turnstile and other acts also confirmed.
   - q: Do I need to book accommodation in Saint-Cloud?
-    a: Not necessarily. Saint-Cloud is a short RER ride from central Paris, so most visitors stay in Paris and commute to the festival rather than booking locally.
+    a: Not necessarily. Saint-Cloud is a short train ride from central Paris, so most visitors stay in Paris and commute to the festival rather than booking locally.
   - q: What should I pack for an outdoor festival in late August?
     a: Late August in Paris is usually warm by day and cooler after dark, with rain always possible, and the Domaine national de Saint-Cloud is an open-air venue with limited shelter.
 aiGenerated: true
@@ -40,6 +40,7 @@ eventOrganizer:
 eventOffers:
   url: https://www.rockenseine.com
 eventFactsAsked: true
+updatedDate: '2026-12-25'
 ---
 ## Why go
 
@@ -69,6 +70,6 @@ Late August in Paris is generally warm and dry but not guaranteed, with sun, an 
 
 ## Nearby & practical tips
 
-Saint-Cloud itself is a quiet, upscale suburb with limited festival-specific infrastructure, so most visitors eat and drink either at on-site festival vendors or back in Paris before and after. The town's train station area has a handful of cafés for a pre-festival coffee, though the nightlife scene is nothing like central Paris. For those staying in Paris, the return journey after headline sets involves queues for the RER, which adds time compared with a normal Métro ride home.
+Saint-Cloud itself is a quiet, upscale suburb with limited festival-specific infrastructure, so most visitors eat and drink either at on-site festival vendors or back in Paris before and after. The town's train station area has a handful of cafés for a pre-festival coffee, though the nightlife scene is nothing like central Paris. For those staying in Paris, the return journey after headline sets involves queues for the trains, which adds time compared with a normal ride home.
 
 Dates, set times, ticket categories and on-site rules for large festivals are often revised close to showtime. For 2026, the official Rock en Seine website carried the day-by-day running order, gate times, transport arrangements and ticket pricing.

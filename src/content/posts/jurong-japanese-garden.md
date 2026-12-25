@@ -57,7 +57,7 @@ quickAnswer: >-
   Chinese Garden for a fuller loop.
 faq:
   - q: How do I get to Japanese Garden in Jurong?
-    a: Take the Jurong Region Line to Chinese Garden MRT station, then walk about 10–15 minutes through Jurong Lake Gardens to the causeway entrance on Yuan Ching Rd.
+    a: Take the East–West Line to Chinese Garden MRT station, then walk about 10–15 minutes through Jurong Lake Gardens to the causeway entrance on Yuan Ching Rd.
   - q: Is there an entrance fee?
     a: No, entry is free and there's no ticket booth. You can walk in anytime during opening hours.
   - q: When is the quietest time to visit?
@@ -68,7 +68,7 @@ faq:
     a: The Chinese Garden sits right next door across the lake, and Jurong Lake Gardens more broadly offers additional walking trails and picnic lawns.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-09'
+updatedDate: '2026-12-25'
 ---
 ## Why go
 
@@ -86,7 +86,7 @@ There's no single "main attraction", the pond itself, ringed by pines and the oc
 
 ## Getting there
 
-The garden sits at 60 Yuan Ching Rd, on the western edge of Jurong Lake Gardens. Chinese Garden MRT station on the Jurong Region Line puts you within a 10–15 minute walk, crossing into the park before reaching the Japanese Garden's causeway entrance.
+The garden sits at 60 Yuan Ching Rd, on the western edge of Jurong Lake Gardens. Chinese Garden MRT station on the East–West Line puts you within a 10–15 minute walk, crossing into the park before reaching the Japanese Garden's causeway entrance.
 
 Driving is straightforward too, with parking near the Chinese Garden side; from there it's a flat, shaded walk over to the island. Give yourself extra time if you're combining both gardens, since they're separate but adjacent.
 

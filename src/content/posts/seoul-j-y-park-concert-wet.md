@@ -45,6 +45,7 @@ draft: false
 eventVerifiedOn: '2026-12-24'
 eventOffers:
   url: https://world.nol.com/en/ticket/products/26014222
+updatedDate: '2026-12-25'
 ---
 
 ## Three nights of Christmas with JYP
@@ -81,4 +82,4 @@ After the encore, the crowd heads for Exit 3 at Olympic Park Station all at once
 
 Olympic Park fills a winter afternoon easily. The **World Peace Gate** stands at the Mongchontoseong entrance, and the **Seoul Olympic Museum** is inside the grounds. A walk along **Mongchontoseong**, an earthen fortress wall from the Baekje era, takes about an hour.
 
-For Christmas lights, Jamsil is two stops away on Line 8. **Lotte World Mall** and the lakeside around **Seokchon Lake** are its seasonal draws. Bangi-dong, just west of the park, has rows of Korean barbecue and chicken-and-beer spots. Groups of concertgoers usually end the night there.
+For Christmas lights, Jamsil is one stop away on Line 8. **Lotte World Mall** and the lakeside around **Seokchon Lake** are its seasonal draws. Bangi-dong, just west of the park, has rows of Korean barbecue and chicken-and-beer spots. Groups of concertgoers usually end the night there.

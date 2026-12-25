@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: tokyo-tokyo-skytree
-srcHash: '6dd83f835399'
+srcHash: '3450474de3cb'
 title: 东京晴空塔（Tokyo Skytree）旅行指南（4.4★）
 description: 位于墨田区的东京晴空塔，是一座高达634米的广播塔，设有两个观景层：350米高的天望甲板（Tembo Deck）与450米高的天望回廊（Tembo Galleria）。4.4星（119,715条评价）。游客怎么说、开放时间及实用建议，一次看懂。
 quickAnswer: 位于墨田区的东京晴空塔，是一座高达634米的广播塔，设有两个观景层：350米高的天望甲板与450米高的天望回廊。周末中午12点到晚上8点这段时间人潮拥挤，建议选择工作日刚开门时前往，或晚上8点后再来，既能避开人群，又能看到华灯初上的城市夜景。作为东京最热门的景点之一，建议提前在网上预订指定时段的门票。
@@ -34,7 +34,7 @@ faq:
 
 ## 交通方式
 
-东塔正上方就是东武晴空塔线（Tobu Skytree Line）的东京晴空塔站（Tokyo Skytree Station），距离浅草只有几站路程。押上站（Oshiage Station）则由东京地铁半藏门线（Hanzomon Line）、都营浅草线（Toei Asakusa Line）以及京成押上线（Keisei Oshiage Line）共同服务，并通过地下通道直接连接到塔的底座。
+东塔正上方就是东武晴空塔线（Tobu Skytree Line）的东京晴空塔站（Tokyo Skytree Station），距离浅草站只有一站。押上站（Oshiage Station）则由东京地铁半藏门线（Hanzomon Line）、都营浅草线（Toei Asakusa Line）以及京成押上线（Keisei Oshiage Line）共同服务，并通过地下通道直接连接到塔的底座。
 
 无论从哪个车站出来，都会先经过环绕在塔底的东京晴空街道（Tokyo Solamachi）购物餐饮区，然后才能到达售票处。如果从浅草出发，坐车很快就到，沿着隅田川散步过去也不失为一种惬意的选择。
 

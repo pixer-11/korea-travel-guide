@@ -64,26 +64,18 @@ quickAnswer: >-
   families heading to the reserve beyond.
 faq:
   - q: How do I get to Rifle Range Nature Park without a car?
-    a: >-
-      Take the Downtown Line to Hillview MRT, then walk about 15-20 minutes
-      along Hillview Road and Rifle Range Road to the entrance.
+    a: Take the Downtown Line to Beauty World MRT and leave by Exit A. From Level 4 of Beauty World Centre, an overhead bridge leads to the Rambai Boardwalk, the raised walkway into the park.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekdays between 7am and 8am are the calmest window. Weekends from 8am to
-      1pm are the busiest, so avoid that stretch if you want empty trails.
+    a: Weekdays between 7am and 8am are the calmest window. Weekends from 8am to 1pm are the busiest, so avoid that stretch if you want empty trails.
   - q: How long should I plan for a visit?
-    a: >-
-      The wetland boardwalk loop alone takes 30-45 minutes. Add another hour or
-      more if you continue into the connected Bukit Timah Nature Reserve trails.
+    a: The wetland boardwalk loop alone takes 30-45 minutes. Add another hour or more if you continue into the connected Bukit Timah Nature Reserve trails.
   - q: Is there an entrance fee?
-    a: 'No, the park is free to enter and open daily from 7am to 7pm.'
+    a: No, the park is free to enter and open daily from 7am to 7pm.
   - q: Can I combine this with Bukit Timah Nature Reserve?
-    a: >-
-      Yes, the park's trails connect directly to the main reserve, so you can
-      walk straight through without needing separate transport between them.
+    a: Yes, the park's trails connect directly to the main reserve, so you can walk straight through without needing separate transport between them.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-18'
+updatedDate: '2026-12-25'
 ---
 
 Most visitors to Bukit Timah beeline for the main Nature Reserve entrance and its steep summit trail. Rifle Range Nature Park is the quieter cousin next door, a restored patch of secondary forest and old quarry land that used to be a British Army rifle range and later a series of granite quarries before it was rehabilitated into parkland.
@@ -94,7 +86,7 @@ That history is still visible if you know where to look. The old quarry has been
 
 The park address is simply Rifle Range Rd, Singapore 589322, and the entrance is easy to miss if you're driving past at speed. There's a small car park near the entrance, though it fills up fast on weekends.
 
-Public transport works well too: the nearest MRT is Hillview on the Downtown Line, from which it's a walk of around 15 to 20 minutes along Hillview Road and then Rifle Range Road. Taxis and ride-hailing apps can drop you directly at the entrance gate.
+Public transport works well too: the nearest MRT is Beauty World on the Downtown Line. Leave by Exit A and go up to Level 4 of Beauty World Centre, where an overhead bridge leads to the Rambai Boardwalk, the raised walkway into the park. Taxis and ride-hailing apps can drop you directly at the entrance gate.
 
 ## What the boardwalk actually shows you
 
@@ -123,7 +115,7 @@ Wear proper walking shoes rather than sandals. The boardwalk itself is flat and 
 
 ## Blending in on the boardwalk
 
-This isn't a park with food stalls, vendors, or anything to buy, so there's no tipping or transaction etiquette to navigate. Bring your own water and snacks; the nearest shops are back toward Hillview MRT.
+This isn't a park with food stalls, vendors, or anything to buy, so there's no tipping or transaction etiquette to navigate. Bring your own water and snacks; the nearest shops are around Beauty World MRT.
 
 Because it's still relatively under-the-radar compared to the main Bukit Timah entrance, you won't find big tour groups here, mostly local runners, birdwatchers with long lenses, and families with young kids on the flat boardwalk sections. Keep noise down near the ponds if you're hoping to spot wildlife, and don't feed the macaques; it's both discouraged and the fastest way to have your snacks stolen.
 

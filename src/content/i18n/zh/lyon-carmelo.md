@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: lyon-carmelo
-srcHash: '0a835d365c66'
+srcHash: '9fdf90cfefe8'
 title: Carmelo:里昂美食指南
 description: Carmelo是一家位于里昂第1区(Presqu'île半岛)新街(Rue Neuve)上的意大利餐厅，距离里昂市政厅(Hôtel de Ville)和Terreaux地区仅几分钟步行路程，以分量十足的意面和温馨杂乱、色彩斑斓的用餐空间而闻名。
 quickAnswer: Carmelo是一家位于里昂第1区(Presqu'île半岛)新街(Rue Neuve)上的意大利餐厅，距离里昂市政厅(Hôtel de Ville)和Terreaux地区仅几分钟步行路程，以分量十足的意面和温馨杂乱、色彩斑斓的用餐空间而闻名。这里非常受欢迎，分午餐和晚餐两个营业时段——午餐从上午11:45到下午2点(周末延长至下午3:15),晚餐从下午6:15到晚上10:15(周五和周六延长至晚上10:45)——所以真正的诀窍是一开门就到，或者提前预订，而不是指望能找到真正安静的时段，尤其是在周末的下午和晚上。
@@ -9,7 +9,7 @@ faq:
   - q: 在Carmelo用餐需要预订吗?
     a: 强烈建议预订，尤其是晚餐时段和周末任何时段。这家餐厅在午餐和晚餐时段都很繁忙，不预约直接前往可能需要等位，尤其是周六和周日中午以后。
   - q: 离Carmelo最近的地铁站是哪个?
-    a: A线的里昂市政厅-路易·普拉德尔站(Hôtel de Ville - Louis Pradel)步行约5分钟即可到达;如果你是从Presqu'île半岛南端过来,Cordeliers站(A线和C线)的步行距离也差不多短。
+    a: A线和C线的里昂市政厅-路易·普拉德尔站(Hôtel de Ville - Louis Pradel)步行约5分钟即可到达；如果你是从Presqu'île半岛南端过来，A线的Cordeliers站也差不多近。
   - q: 有没有比较安静的时段可以前往?
     a: 基本没有——这家餐厅在午餐时段(上午11:45至下午2点，周末延长至下午3:15)和晚餐时段(下午6:15至晚上10:15,周五周六更晚)都一直很繁忙。想要减少等待时间，最好的办法是在开门时间——上午11:45——准时到达，而不是指望晚些时候会有空闲时段。
   - q: 一餐大概要预算多少钱?
@@ -26,7 +26,7 @@ faq:
 
 ## 如何前往
 
-Carmelo位于里昂第1区新街(Rue Neuve)7号，就在Place des Terreaux广场后面那片步行街区的核心位置。最近的地铁站是A线的里昂市政厅-路易·普拉德尔站(Hôtel de Ville - Louis Pradel),步行约5分钟;Cordeliers站(A线和C线)同样方便。如果你从旧里昂(Vieux Lyon)或富维耶(Fourvière)出发，步行约15分钟即可穿过索恩河(Saône)到达，途中正好可以顺路经过里昂美术馆(Musée des Beaux-Arts)和Terreaux喷泉广场。
+Carmelo位于里昂第1区新街(Rue Neuve)7号，就在Place des Terreaux广场后面那片步行街区的核心位置。最近的地铁站是A线的Cordeliers站和A线、C线的里昂市政厅-路易·普拉德尔站(Hôtel de Ville - Louis Pradel)，从两站步行都约需5分钟。如果你从旧里昂(Vieux Lyon)或富维耶(Fourvière)出发，步行约15分钟即可穿过索恩河(Saône)到达，途中正好可以顺路经过里昂美术馆(Musée des Beaux-Arts)和Terreaux喷泉广场。
 
 这一带是Presqu'île半岛人流密集、适合步行的区域——不需要开车，而且这里停车比想象中麻烦得多。
 

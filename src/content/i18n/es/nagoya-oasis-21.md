@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: nagoya-oasis-21
-srcHash: 'da966570e83b'
+srcHash: 'd38b4eb1d1d7'
 title: 'Oasis 21: Guía de viaje de Nagoya'
 description: 'Oasis 21 es el parque acristalado con forma de "nave espacial" sobre la terminal de autobuses de Sakae, en el centro de Nagoya: la entrada es gratuita y el mejor momento para visitarlo es al atardecer.'
 quickAnswer: Oasis 21 es el parque acristalado con forma de "nave espacial" sobre la terminal de autobuses de Sakae, en el centro de Nagoya. La entrada es gratuita y el mejor momento para visitarlo es al atardecer, cuando la plataforma elevada "Water Spaceship" se ilumina con la Torre de Nagoya (TV Tower) de fondo. Calcula entre 45 y 90 minutos para recorrer el anillo, ver las tiendas y comer algo; más tiempo si coincides con una iluminación nocturna o algún evento.
@@ -9,13 +9,13 @@ faq:
   - q: ¿La entrada a Oasis 21 es gratuita?
     a: Sí. Acceder a la plataforma elevada 'Water Spaceship' y recorrer la plaza hundida es gratis. Algunas exposiciones o eventos especiales dentro del complejo pueden tener un coste aparte, así que conviene comprobarlo al llegar si hay algo específico programado.
   - q: ¿Cómo se llega a Oasis 21?
-    a: Toma el metro municipal de Nagoya (línea Higashiyama o línea Meijo) hasta la estación de Sakae (Sakae Station) y usa la salida 3 o 4, que llevan directamente al complejo. También se puede llegar desde la estación de Sakae por la línea Meitetsu Seto, y la planta baja funciona como terminal de autobuses.
+    a: Toma el metro municipal de Nagoya (línea Higashiyama o línea Meijo) hasta la estación de Sakae (Sakae Station) y usa la salida 3 o 4, que llevan directamente al complejo. La estación de Sakaemachi, terminal de la línea Meitetsu Seto, está justo al lado, y la planta baja funciona como terminal de autobuses.
   - q: ¿Cuánto tiempo hay que dedicarle?
     a: Entre 45 y 90 minutos son suficientes para ver la plataforma en la azotea, la plaza y echar un vistazo a las tiendas y opciones de comida de abajo. Añade más tiempo si visitas durante una iluminación nocturna o un mercado o evento en la plaza.
   - q: ¿Cuál es el mejor momento del día para visitarlo?
     a: 'Justo antes y después del atardecer, cuando la capa de agua del techo de cristal se ilumina con LEDs y la cercana Torre de Nagoya (Nagoya TV Tower) también se enciende: esta es la ventana clásica para las fotos.'
   - q: ¿Qué más hay cerca?
-    a: La Torre de Nagoya (Nagoya TV Tower) y el parque Hisaya-odori (Hisaya-odori Park) están a 5–10 minutos a pie, y el Centro de Artes de Aichi (Aichi Arts Center) y el Museo de Ciencias de la Ciudad de Nagoya (Nagoya City Science Museum) quedan a unos 10 minutos caminando. Las galerías comerciales subterráneas de Sakae conectan directamente con la misma estación.
+    a: La Torre de Nagoya (Nagoya TV Tower, que desde 2021 se llama oficialmente Chubu Electric Power MIRAI TOWER) y el parque Hisaya-odori (Hisaya-odori Park) están a 5–10 minutos a pie. El Centro de Artes de Aichi (Aichi Arts Center) está justo al lado y el Museo de Ciencias de la Ciudad de Nagoya (Nagoya City Science Museum) queda a unos 15 minutos caminando. Las galerías comerciales subterráneas de Sakae conectan directamente con la misma estación.
 ---
 
 ## Por qué ir
@@ -26,9 +26,9 @@ Se puede subir a la plataforma elevada de forma gratuita, y la estructura enmarc
 
 ## Cómo llegar
 
-Oasis 21 se encuentra justo encima de la estación de Sakae (Sakae Station), a la que llegan la línea Higashiyama y la línea Meijo del metro municipal de Nagoya: toma la salida 4 o 3 y saldrás directamente al nivel subterráneo del complejo. También está conectado con la estación de Sakae a través de la línea Meitetsu Seto. Como la planta baja funciona también como terminal de autobuses locales y de larga distancia, Oasis 21 es un punto de conexión natural si llegas desde otro punto de la prefectura de Aichi.
+Oasis 21 se encuentra justo encima de la estación de Sakae (Sakae Station), a la que llegan la línea Higashiyama y la línea Meijo del metro municipal de Nagoya: toma la salida 4 o 3 y saldrás directamente al nivel subterráneo del complejo. También está conectado con la estación de Sakaemachi, terminal de la línea Meitetsu Seto. Como la planta baja funciona también como terminal de autobuses locales y de larga distancia, Oasis 21 es un punto de conexión natural si llegas desde otro punto de la prefectura de Aichi.
 
-A pie, está a unos 5–10 minutos de la zona de la Torre de Nagoya y el parque Hisaya-odori, y a unos 10 minutos del Museo de Ciencias de la Ciudad de Nagoya (Nagoya City Science Museum) y el Centro de Artes de Aichi (Aichi Arts Center), ambos ideales para combinar en una tarde por Sakae.
+A pie, está a unos 5–10 minutos de la zona de la Torre de Nagoya y el parque Hisaya-odori, y a unos 15 del Museo de Ciencias de la Ciudad de Nagoya (Nagoya City Science Museum). El Centro de Artes de Aichi (Aichi Arts Center) está justo al lado. Todos se combinan bien en una tarde por Sakae.
 
 ## Qué ver y hacer
 

@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: dubai-marina-dubai-marina-walk
-srcHash: '8350eba3e2c2'
+srcHash: '4be87e736a26'
 title: 迪拜码头步行街(Dubai Marina Walk)旅行指南(4.7★)
 description: 迪拜码头步行街(Dubai Marina Walk)是一条环绕人工码头运河的7公里滨水步道，沿途棕榈树成排、咖啡馆林立，还能远眺摩天大楼——全天24小时开放，免费漫步，清晨或日落后前往最佳，此时暑热和人流都会有所缓解。4.7★(28,993条评价)。看看游客怎么说、开放时间及实用建议。
 quickAnswer: 迪拜码头步行街(Dubai Marina Walk)是一条环绕人工码头运河的7公里滨水步道，沿途棕榈树成排、咖啡馆林立，还能远眺摩天大楼——全天24小时开放，免费漫步，清晨或日落后前往最佳，此时暑热和人流都会有所缓解。这里非常受欢迎，建议早上9点前或晚上9点后前往，以避开最拥挤的人流高峰。
@@ -11,7 +11,7 @@ faq:
   - q: 走完全程需要多长时间?
     a: 整个环形步道全长约7公里，以轻松的步速不停留的话大约需要1.5到2小时;如果要在咖啡馆停留或拍照，需另外预留时间。
   - q: 最近的地铁站是哪个?
-    a: 红线(Red Line)上的Damac Properties站或Sobha Realty站均可通过步行道或有轨电车到达码头区。
+    a: 乘坐红线(Red Line)到Sobha Realty站（原Damac Properties站）或DMCC站。两站均可通过人行天桥换乘沿码头区行驶的迪拜有轨电车，从Sobha Realty站步行前往也只需约10分钟。
   - q: 什么时候人最少?
     a: 工作日早上9点前最为清静;应避开周五和周六晚上，那时人流量最大。
   - q: 夏天适合步行吗?
@@ -32,8 +32,8 @@ faq:
 
 码头区（Marina）位于迪拜西部海岸线，在谢赫扎耶德路（Sheikh Zayed Road）以西，迪拜市中心（Downtown Dubai）以南很远处。
 
-- 乘坐迪拜地铁红线（Red Line）至Damac Properties站或Sobha Realty站
-- 这两个站点都可通过有顶步行道或短途有轨电车换乘至Marina Walk
+- 乘坐迪拜地铁红线（Red Line）至Sobha Realty站（原Damac Properties站）或DMCC站
+- 两站均可通过人行天桥换乘迪拜有轨电车，从Sobha Realty站步行到Marina Walk约需10分钟
 - 迪拜有轨电车（Dubai Tram）也直接沿码头区行驶，多个站点可直达步行街
 - 出租车和网约车虽然很多，但傍晚时分靠近Marina Mall附近常常堵得很慢
 

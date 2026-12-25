@@ -42,7 +42,7 @@ tags:
 quickAnswer: 'Emperor Qinshihuang''s Mausoleum Site Museum (better known as the Terracotta Army) is in Lintong District, about 1.5 hours (40km) east of downtown Xi''an. Plan a half-day: 2.5–3.5 hours to see the three excavation pits and the bronze chariot hall. Go early on a weekday, hire an official guide or audio guide at the gate, and Pit 1 last for the full-scale "wow" of the army in formation.'
 faq:
   - q: How do I get to the Terracotta Army from downtown Xi'an?
-    a: Take Tourist Bus Line 5 (You You 5 / Bus 306) from the east square of Xi'an Railway Station, or a taxi/Didi — both take about 1.5 hours for the 40km trip to Lintong District.
+    a: Take Tourist Bus Line 5 (You 5 / Bus 306) from Xi'an East Railway Station, where it has started since late August 2026, or a taxi/Didi — both take about 1.5 hours for the 40km trip to Lintong District.
   - q: How much time should I budget for the visit?
     a: Plan 2.5 to 3.5 hours to see all three pits and the bronze chariot exhibition hall without rushing; add extra time if you also visit the emperor's burial mound nearby.
   - q: Which pit should I see first?
@@ -53,7 +53,7 @@ faq:
     a: Go early on a weekday in spring (April–May) or autumn (September–October) to avoid tour-group crowds and extreme summer heat.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-17'
+updatedDate: '2026-12-25'
 ---
 
 ## Why go
@@ -64,7 +64,7 @@ With a 4.6 rating across more than 8,000 reviews, it's consistently ranked among
 
 ## Getting there
 
-The museum sits in Lintong District, roughly 40km (about 1.5 hours by road) northeast of central Xi'an. The most reliable budget option is Tourist Bus Line 5 (also signed as You You 5 or Bus 306), which departs from the east square of Xi'an Railway Station and drops you near the museum entrance for a low fixed fare. Look for the official green-and-white tourist bus signage to avoid unlicensed drivers touting "direct" rides.
+The museum sits in Lintong District, roughly 40km (about 1.5 hours by road) northeast of central Xi'an. The most reliable budget option is Tourist Bus Line 5 (also signed as You 5 or Bus 306), which drops you near the museum entrance. Since late August 2026 it has started from Xi'an East Railway Station, not from the central Xi'an Railway Station as older guides say. Look for the official green-and-white tourist bus signage to avoid unlicensed drivers touting "direct" rides.
 
 A taxi or ride-hail (Didi) costs more but takes about the same time depending on traffic. Many visitors instead book a half-day tour that bundles transport with a guide, which is worth it here because on-site signage explains less than you'd expect for a site this significant.
 

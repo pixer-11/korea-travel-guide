@@ -1,13 +1,13 @@
 ---
 lang: zh
 slug: kuala-lumpur-merdeka-grill-park-hyatt-kuala-lumpur
-srcHash: 'baea49fca34c'
+srcHash: '630b656a936e'
 title: Merdeka Grill（吉隆坡柏悦酒店）旅行指南
 description: Merdeka Grill是吉隆坡柏悦酒店（Park Hyatt Kuala Lumpur）内新开的牛排馆风格餐厅，坐落在Merdeka 118的高层楼层——目前东南亚最高的建筑物。
 quickAnswer: Merdeka Grill是吉隆坡柏悦酒店（Park Hyatt Kuala Lumpur）内新开的牛排馆风格餐厅，坐落在Merdeka 118的高层楼层——目前东南亚最高的建筑物。建议选在晚上前往，正好能欣赏华灯初上后的城市天际线；由于是新开业且需求旺盛的餐厅，务必提前预订。出发前请直接向吉隆坡柏悦酒店确认最新的营业时间、着装要求和预订政策。
 faq:
   - q: 如何前往Merdeka Grill？
-    a: 它位于吉隆坡柏悦酒店内，属于Merdeka 118塔楼的一部分。最近的轨道交通站点是MRT加影线（Kajang Line）的Merdeka 118站，也可以直接打车或搭乘Grab到酒店大堂门口。
+    a: 它位于吉隆坡柏悦酒店内，属于Merdeka 118塔楼的一部分。最近的轨道交通站点是MRT加影线（Kajang Line）的默迪卡站，也可以直接打车或搭乘Grab到酒店大堂门口。
   - q: 需要提前预订吗？
     a: 需要，作为一家新开业、备受关注的餐厅，又坐落在东南亚最高建筑内，座位很快就会订满，尤其是周末晚上。请通过吉隆坡柏悦酒店提前预订，并确认最新的营业时间。
   - q: 最佳造访时间是什么时候？
@@ -28,7 +28,7 @@ faq:
 
 Merdeka Grill位于吉隆坡柏悦酒店内，属于Merdeka 118塔楼的一部分，地处吉隆坡市中心的武吉免登（Bukit Bintang）/ 燕美（Imbi）一带。这座塔楼在市中心几乎任何地方都能一眼认出，所以还没到达就已经能轻松辨认方向。
 
-最近的轨道交通站点是MRT加影线（Kajang Line）的Merdeka 118站，这座车站正是为服务该塔楼而建，通过地下层或地面层的通道与塔楼相连。如果是晚上前往，搭乘Grab或打表出租车会更方便，因为下车地点可以直接抵达酒店大堂入口，而不必从地铁站口再走一段路。
+最近的轨道交通站点是MRT加影线（Kajang Line）的默迪卡站，位于塔楼旁的Jalan Hang Jebat。步行通道将该站与轻轨安邦线和大城堡线的人民广场站（Plaza Rakyat）相连。如果是晚上前往，搭乘Grab或打表出租车会更方便，因为下车地点可以直接抵达酒店大堂入口，而不必从地铁站口再走一段路。
 
 ## 店内体验
 

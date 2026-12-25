@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: taipei-urban-paradise
-srcHash: '331267f3c19a'
+srcHash: 'caeafc87e226'
 title: 'URBAN PARADISE: Guía de viaje de Taipéi'
 description: URBAN PARADISE es un buffet boutique ubicado dentro del centro comercial Breeze Song Gao, en el distrito Xinyi de Taipéi.
-quickAnswer: 'URBAN PARADISE es un buffet boutique ubicado dentro del centro comercial Breeze Song Gao, en el distrito Xinyi de Taipéi. Abrió en 2025 con una idea muy clara: reinventar el concepto de "gastropub-buffet" como un oasis urbano, con vegetación exuberante, barras de estilo bar y estaciones de comida abiertas en lugar de las clásicas bandejas de vapor. Queda a poca distancia a pie de la estación Taipei City Hall (Línea Azul/Línea Bamboo), por lo que es fácil sumarlo a un día de compras en Xinyi o de visita al Taipei 101. Al tratarse de un lugar nuevo y muy popular, conviene reservar con antelación y confirmar directamente con Breeze los horarios vigentes y la política de reservas antes de ir.'
+quickAnswer: 'URBAN PARADISE es un buffet boutique ubicado dentro del centro comercial Breeze Song Gao, en el distrito Xinyi de Taipéi. Abrió en 2025 con una idea muy clara: reinventar el concepto de "gastropub-buffet" como un oasis urbano, con vegetación exuberante, barras de estilo bar y estaciones de comida abiertas en lugar de las clásicas bandejas de vapor. Queda a poca distancia a pie de la estación Taipei City Hall (Línea Azul), por lo que es fácil sumarlo a un día de compras en Xinyi o de visita al Taipei 101. Al tratarse de un lugar nuevo y muy popular, conviene reservar con antelación y confirmar directamente con Breeze los horarios vigentes y la política de reservas antes de ir.'
 faq:
   - q: ¿Cómo llego a URBAN PARADISE en metro?
-    a: Toma la Línea Azul (Línea Bamboo/Banqiao–Nangang) hasta la estación Taipei City Hall. Desde ahí, camina unos minutos hasta el complejo Breeze Song Gao, en el distrito Xinyi, donde se encuentra el restaurante.
+    a: Toma la Línea Azul (Línea Bannan) hasta la estación Taipei City Hall. Desde ahí, camina unos minutos hasta el complejo Breeze Song Gao, en el distrito Xinyi, donde se encuentra el restaurante.
   - q: ¿Necesito reservar?
     a: Sí, se recomienda encarecidamente. Al ser un buffet boutique de reciente apertura y muy popular, los turnos se llenan rápido, sobre todo por las noches y los fines de semana, así que conviene reservar con anticipación a través de los canales oficiales de Breeze.
   - q: ¿Cuánto cuesta?
@@ -26,7 +26,7 @@ Dentro de Breeze Song Gao, una de las propiedades insignia del grupo en Xinyi, e
 
 ## Cómo llegar
 
-El restaurante está dentro de Breeze Song Gao, parte del denso conjunto de centros comerciales, torres de oficinas y edificios residenciales que forman el distrito Xinyi, el corazón cívico y comercial de Taipéi. La parada de metro más cercana es la estación Taipei City Hall, en la Línea Azul (Línea Bamboo/Banqiao–Nangang), a apenas unos minutos caminando desde la mayoría de las entradas de Breeze.
+El restaurante está dentro de Breeze Song Gao, parte del denso conjunto de centros comerciales, torres de oficinas y edificios residenciales que forman el distrito Xinyi, el corazón cívico y comercial de Taipéi. La parada de metro más cercana es la estación Taipei City Hall, en la Línea Azul (Línea Bannan), a apenas unos minutos caminando desde la mayoría de las entradas de Breeze.
 
 Si vienes desde el Taipei 101 o la zona comercial de Xinyi, todo el trayecto se puede hacer perfectamente a pie: Xinyi es plano, está bien iluminado y pensado para caminar entre centros comerciales.
 

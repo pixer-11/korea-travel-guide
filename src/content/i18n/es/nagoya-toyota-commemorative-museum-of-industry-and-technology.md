@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: nagoya-toyota-commemorative-museum-of-industry-and-technology
-srcHash: '0e798aa1adbd'
+srcHash: '22c32ea02ef4'
 title: 'Museo Conmemorativo Toyota de Industria y Tecnología: Guía de Viaje de Nagoya'
 description: 'El Museo Conmemorativo Toyota de Industria y Tecnología se encuentra en el barrio de Nishi, en Nagoya, dentro de una antigua hilandería Toyoda de ladrillo rojo cerca de la estación de Sako. 4,6★ (14.527 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Museo Conmemorativo Toyota de Industria y Tecnología se encuentra en el barrio de Nishi, en Nagoya, dentro de una antigua hilandería Toyoda de ladrillo rojo cerca de la estación de Sako. Abre de martes a domingo, de 9:30 a 17:00, permanece cerrado los lunes y registra más afluencia entre las 10:00 y las 17:00 los fines de semana, así que conviene visitarlo un día laborable por la mañana. Calcule entre dos y tres horas para ver los telares textiles en funcionamiento y conocer los orígenes de la empresa automovilística que surgió de ellos.
 faq:
   - q: ¿Cómo se llega al Museo Conmemorativo Toyota de Industria y Tecnología?
-    a: Tome la línea Meitetsu Nagoya o la línea JR Tokaido hasta la estación de Sako y camine unos 5 minutos desde la salida norte. Queda a una o dos paradas, aproximadamente, de la estación de Nagoya.
+    a: Tome la línea principal Meitetsu Nagoya hasta la estación de Sako, a una parada de Meitetsu Nagoya, y camine unos 5 minutos. Los trenes JR no paran allí.
   - q: ¿Cuál es el horario de apertura?
     a: De martes a domingo, de 9:30 a 17:00. Permanece cerrado todo el día los lunes, así que conviene tenerlo en cuenta al planear un itinerario por Nagoya.
   - q: ¿Cuál es el momento con menos afluencia para visitarlo?
@@ -26,9 +26,9 @@ Se viene aquí por las máquinas en sí: decenas de ellas, todavía en marcha. E
 
 ## Cómo llegar
 
-El museo se encuentra en el barrio de Nishi, en Noritakeshinmachi, dentro del complejo Sangyo Gijutsu Kinenkan. La estación más cercana es Sako, servida tanto por la línea Meitetsu Nagoya como por la línea JR Tokaido, a unos 5 minutos a pie desde la salida norte.
+El museo se encuentra en el barrio de Nishi, en Noritakeshinmachi, dentro del complejo Sangyo Gijutsu Kinenkan. La estación más cercana es Sako, en la línea principal Meitetsu Nagoya, a una parada de Meitetsu Nagoya y a unos 5 minutos a pie del museo. Los trenes JR no paran allí.
 
-Si se viene desde la estación central de Nagoya, son una o dos paradas según la línea que se tome: realmente una de las grandes atracciones más fáciles de alcanzar en la ciudad. En taxi desde la estación de Nagoya, el trayecto dura menos de 15 minutos en condiciones normales de tráfico.
+Si se viene desde la estación de Nagoya, es una sola parada: realmente una de las grandes atracciones más fáciles de alcanzar en la ciudad. En taxi desde la estación de Nagoya, el trayecto dura menos de 15 minutos en condiciones normales de tráfico.
 
 ## Qué ver
 

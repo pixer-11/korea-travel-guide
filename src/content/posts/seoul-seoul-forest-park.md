@@ -53,31 +53,18 @@ quickAnswer: >-
   special exhibit hours on the official Seoul Forest site before visiting.
 faq:
   - q: How do I get to Seoul Forest Park?
-    a: >-
-      Take Line 2 to Ttukseom Station, Exit 8 (10-minute walk north), or the
-      Bundang Line to Seoul Forest Station, Exit 3, which is closer to the main
-      entrance.
+    a: Take Line 2 to Ttukseom Station, Exit 8 (10-minute walk south-west), or the Suin–Bundang Line to Seoul Forest Station, Exit 3, which is closer to the main entrance.
   - q: Is there an entrance fee?
-    a: >-
-      No, the park is free and open 24 hours daily. Some attractions inside,
-      like the butterfly house, may have separate limited hours.
+    a: No, the park is free and open 24 hours daily. Some attractions inside, like the butterfly house, may have separate limited hours.
   - q: When is the best time to visit to avoid crowds?
-    a: >-
-      Weekday mornings are quietest. Weekends and holidays, especially during
-      peak rose bloom (late May-June) or autumn foliage (October), get very
-      busy.
+    a: Weekday mornings are quietest. Weekends and holidays, especially during peak rose bloom (late May-June) or autumn foliage (October), get very busy.
   - q: Can I feed the deer?
-    a: >-
-      There's a designated deer-viewing and feeding area in the Ecological
-      Forest zone; confirm current feeding rules and availability on the
-      official site before visiting.
+    a: There's a designated deer-viewing and feeding area in the Ecological Forest zone; confirm current feeding rules and availability on the official site before visiting.
   - q: How long should I plan to spend there?
-    a: >-
-      Two to three hours covers the main zones (deer area, butterfly house, rose
-      garden, riverside path) at a relaxed pace.
+    a: Two to three hours covers the main zones (deer area, butterfly house, rose garden, riverside path) at a relaxed pace.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-03'
+updatedDate: '2026-12-25'
 ---
 
 ## What Seoul Forest actually is
@@ -88,7 +75,7 @@ A butterfly and insect house sits nearby, along with a small deer-feeding area (
 
 ## Getting there and getting around
 
-Take Seoul Subway Line 2 to Ttukseom Station, Exit 8, then walk north about 10 minutes. The Bundang Line's Seoul Forest Station, Exit 3, drops you even closer to the main entrance. Bike-share docks (Ttareungyi) sit at multiple park entrances if you'd rather cycle in along the riverside path. The park is open 24 hours daily and entry is free, though individual attractions like the insect house may run shorter hours.
+Take Seoul Subway Line 2 to Ttukseom Station, Exit 8, then walk south-west about 10 minutes. The Suin–Bundang Line's Seoul Forest Station, Exit 3, drops you even closer to the main entrance. Bike-share docks (Ttareungyi) sit at multiple park entrances if you'd rather cycle in along the riverside path. The park is open 24 hours daily and entry is free, though individual attractions like the insect house may run shorter hours.
 
 Inside, wide paved paths loop through each zone, and a small train-like tram sometimes operates on weekends for a fee. Bring your own bike or rent one nearby if you want to ride the full riverside stretch toward the Han River. Public restrooms and convenience kiosks are scattered near the main plaza and the deer zone.
 

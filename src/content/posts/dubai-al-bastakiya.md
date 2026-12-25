@@ -1,6 +1,6 @@
 ---
 title: "Al Bastakiya: Dubai Travel Guide (4.6★)"
-description: Al Bastakiya is the old wind-tower quarter of Al Fahidi in Bur Dubai, a few minutes' walk from Al Fahidi Metro Station on the Green Line. 4.6★ (260 reviews). What visitors say, hours, and tips.
+description: Al Bastakiya is the old wind-tower quarter of Al Fahidi in Bur Dubai, about 10 minutes' walk from Sharaf DG Metro Station, formerly Al Fahidi, on the Green Line. 4.6★ (260 reviews). What visitors say, hours, and tips.
 country: "United Arab Emirates"
 region: "Dubai"
 category: "hidden-gem"
@@ -32,21 +32,21 @@ place:
 tags:
   - "dubai"
   - "old quarter"
-quickAnswer: "Al Bastakiya is the old wind-tower quarter of Al Fahidi in Bur Dubai, a few minutes' walk from Al Fahidi Metro Station on the Green Line. Give it one to two hours. Go between November and March, or early morning or late afternoon in summer, then take an abra across Dubai Creek to the Deira souqs."
+quickAnswer: Al Bastakiya is the old wind-tower quarter of Al Fahidi in Bur Dubai, about 10 minutes' walk from Sharaf DG Metro Station, formerly Al Fahidi, on the Green Line. Give it one to two hours. Go between November and March, or early morning or late afternoon in summer, then take an abra across Dubai Creek to the Deira souqs.
 faq:
-  - q: "How do I get to Al Bastakiya by metro?"
-    a: "Take the Green Line to Al Fahidi Station, then walk north towards Dubai Creek for a few minutes. The quarter sits between Al Fahidi Street and the water."
-  - q: "How long should I spend in Al Bastakiya?"
-    a: "Allow one to two hours for the lanes, a gallery and a café. Add another hour or two to cross by abra to the Deira spice and gold souqs."
-  - q: "When is the best time to visit?"
-    a: "November to March brings the most comfortable weather for walking. In summer, go early in the morning or late in the afternoon to avoid the midday heat. Opening hours differ by venue, so check each one before you go."
-  - q: "Is there a dress code?"
-    a: "There is no formal entry rule, but it's a heritage area beside working mosques. Cover your shoulders and knees out of respect."
-  - q: "What is nearby?"
-    a: "The Bur Dubai Textile Souq, Al Fahidi Fort, the Al Seef waterfront and Bur Dubai Abra Station are all within walking distance. The abras cross the Creek to the Deira Old Souq and the Spice and Gold Souqs."
+  - q: How do I get to Al Bastakiya by metro?
+    a: Take the Green Line to Sharaf DG Station, called Al Fahidi until 2020, then walk north towards Dubai Creek for about 10 minutes. The quarter sits between Al Fahidi Street and the water.
+  - q: How long should I spend in Al Bastakiya?
+    a: Allow one to two hours for the lanes, a gallery and a café. Add another hour or two to cross by abra to the Deira spice and gold souqs.
+  - q: When is the best time to visit?
+    a: November to March brings the most comfortable weather for walking. In summer, go early in the morning or late in the afternoon to avoid the midday heat. Opening hours differ by venue, so check each one before you go.
+  - q: Is there a dress code?
+    a: There is no formal entry rule, but it's a heritage area beside working mosques. Cover your shoulders and knees out of respect.
+  - q: What is nearby?
+    a: The Bur Dubai Textile Souq, Al Fahidi Fort, the Al Seef waterfront and Bur Dubai Abra Station are all within walking distance. The abras cross the Creek to the Deira Old Souq and the Spice and Gold Souqs.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-25'
 ---
 
 ## Lanes cut for shade
@@ -68,7 +68,7 @@ Every March the Sikka Art and Design Festival turns the houses and courtyards in
 
 ## Reaching the Creek quarter
 
-Al Fahidi Station on the Metro Green Line is the closest stop. Walk north towards the Creek and you'll reach the quarter's edge in a few minutes. Taxis drop off along Al Fahidi Street.
+Sharaf DG Station on the Metro Green Line, called Al Fahidi until 2020, is the closest stop. Walk north towards the Creek and you'll reach the quarter's edge in about 10 minutes. Taxis drop off along Al Fahidi Street.
 
 From there, continue on foot:
 

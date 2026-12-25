@@ -70,31 +70,18 @@ quickAnswer: >-
   you're just doing the walls and moat.
 faq:
   - q: How much time should I budget for the château?
-    a: >-
-      Plan on 1.5–2 hours if you're visiting the history museum inside. If
-      you're only walking the free courtyard and ramparts, 30–40 minutes is
-      enough.
+    a: Plan on 1.5–2 hours if you're visiting the history museum inside. If you're only walking the free courtyard and ramparts, 30–40 minutes is enough.
   - q: Is it free to visit?
-    a: >-
-      The courtyard, moat walk, and ramparts are free to enter. Only the Nantes
-      History Museum and any temporary exhibitions require a paid ticket.
+    a: The courtyard, moat walk, and ramparts are free to enter. Only the Nantes History Museum and any temporary exhibitions require a paid ticket.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekdays are calm throughout the full 10am–7pm opening window. On
-      weekends, avoid 11am–6pm when it's busiest, and instead go in the last
-      hour before closing, 6–7pm.
+    a: Weekdays are calm throughout the full 10am–7pm opening window. On weekends, avoid 11am–6pm when it's busiest, and instead go in the last hour before closing, 6–7pm.
   - q: How do I get there by public transport?
-    a: >-
-      Take tram line 1 or 2 to the Duchesse Anne stop, which sits right beside
-      the château's moat. It's also a 15–20 minute walk from Nantes train
-      station.
+    a: Take tram line 1 to the Duchesse Anne stop, which sits right beside the château's moat. It's also about a 10-minute walk from Nantes train station.
   - q: What's nearby if I want to make a day of it?
-    a: >-
-      The Passage Pommeraye covered arcade, Nantes Cathedral, and the Machines
-      de l'île mechanical elephant are all within easy walking or tram distance.
+    a: The Passage Pommeraye covered arcade, Nantes Cathedral, and the Machines de l'île mechanical elephant are all within easy walking or tram distance.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-19'
+updatedDate: '2026-12-25'
 ---
 ## Why go
 
@@ -102,7 +89,7 @@ You round a corner near the Loire and suddenly there's a moat, ramparts of pale 
 
 ## Getting there
 
-The château sits at 4 Pl. Marc Elder, in the historic heart of Nantes, an easy walk from the cathedral and the old Bouffay quarter. Tram lines 1 and 2 stop nearby at Duchesse Anne, right beside the moat. If you're coming from the train station, it's a 15–20 minute walk or a short tram ride, either way, you'll see the towers before you arrive.
+The château sits at 4 Pl. Marc Elder, in the historic heart of Nantes, an easy walk from the cathedral and the old Bouffay quarter. Tram line 1 stops at Duchesse Anne, right beside the moat. If you're coming from the train station, it's about a 10-minute walk or a short tram ride, either way, you'll see the towers before you arrive.
 
 ## What to see and do
 

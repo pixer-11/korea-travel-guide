@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: shanghai-vice
-srcHash: '99ae824d797f'
+srcHash: '85fc5d199157'
 title: VICE en Shanghái
 description: VICE es un nuevo restaurante en Yongjia Lu, en la antigua Concesión Francesa de Shanghái, instalado en una casa de callejón (lane house) restaurada, obra del chef Carlos Sotomayor y Raffe Ibrahamian, de Cantina Agave.
 quickAnswer: VICE es un nuevo restaurante en Yongjia Lu, en la antigua Concesión Francesa de Shanghái, instalado en una casa de callejón (lane house) restaurada, obra del chef Carlos Sotomayor y Raffe Ibrahamian, de Cantina Agave. La cocina combina las raíces peruanas de Sotomayor con influencias asiáticas en una carta de mentalidad global, lo que lo convierte en una de las aperturas de las que más se habla entre quienes recorren la escena gastronómica de la ciudad. Como es un local recién inaugurado y muy comentado, conviene reservar con antelación y confirmar el horario actual antes de ir.
 faq:
   - q: ¿Dónde está exactamente VICE?
-    a: Está en Yongjia Lu, en la antigua Concesión Francesa de Shanghái, dentro de una casa de callejón (lane house) restaurada; las estaciones de metro más cercanas son Jiaotong University o Changshu Road, en las Líneas 10/11, aunque tomar un taxi suele ser más sencillo dada la dirección en callejón.
+    a: Está en Yongjia Lu, en la antigua Concesión Francesa de Shanghái, dentro de una casa de callejón (lane house) restaurada; las estaciones de metro más cercanas son Jiaotong University (Líneas 10 y 11) y Changshu Road (Líneas 1 y 7), aunque tomar un taxi suele ser más sencillo dada la dirección en callejón.
   - q: ¿Quién está detrás de VICE?
     a: El chef Carlos Sotomayor, que cocina desde una base peruana con influencias asiáticas, en asociación con Raffe Ibrahamian, quien también dirige Cantina Agave en Shanghái.
   - q: ¿Necesito reservar?
@@ -32,7 +32,7 @@ La elección de una casa de callejón encaja muy bien con la forma en que se pre
 
 ## Cómo llegar
 
-Yongjia Lu se encuentra en pleno corazón de la antigua Concesión Francesa, a poca distancia de la red de metro de Shanghái. Las estaciones más cercanas son, por lo general, Jiaotong University Station o Changshu Road Station, en la Línea 10 y la Línea 11, ambas a una distancia caminable razonable de las calles arboladas del barrio; el taxi y las aplicaciones de transporte son la opción más sencilla si se viene de otra zona de la ciudad, ya que las direcciones en callejones pueden ser complicadas de ubicar a pie.
+Yongjia Lu se encuentra en pleno corazón de la antigua Concesión Francesa, a poca distancia de la red de metro de Shanghái. Las estaciones más cercanas son, por lo general, Jiaotong University Station (Líneas 10 y 11) y Changshu Road Station (Líneas 1 y 7), ambas a una distancia caminable razonable de las calles arboladas del barrio; el taxi y las aplicaciones de transporte son la opción más sencilla si se viene de otra zona de la ciudad, ya que las direcciones en callejones pueden ser complicadas de ubicar a pie.
 
 Dado que la dirección corresponde a una casa de callejón reconvertida y no a un local con fachada a la calle, conviene ubicar el punto exacto en una aplicación de mapas y confirmar la entrada antes de llegar, ya que los restaurantes instalados en callejones históricos de esta zona de Shanghái a veces están retirados de la vía principal o comparten entrada con edificios residenciales.
 

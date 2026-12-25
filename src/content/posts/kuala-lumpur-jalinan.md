@@ -21,7 +21,7 @@ faq:
   - q: Where exactly is Jalinan located?
     a: It's in Taman Tun Dr Ismail (TTDI), a residential-meets-dining neighbourhood in western Kuala Lumpur known for independent restaurants and cafés.
   - q: How do I get to TTDI without a car?
-    a: TTDI isn't on a direct MRT line for this stretch, so most visitors use Grab or a taxi from central KL. Plan for roughly 20–30 minutes from areas like KLCC or Bukit Bintang, longer in traffic.
+    a: Take the MRT Kajang Line to Taman Tun Dr Ismail, then a short Grab ride for the last stretch, or come by Grab or taxi the whole way. By car, plan for roughly 20–30 minutes from areas like KLCC or Bukit Bintang, longer in traffic.
   - q: Do I need a reservation?
     a: As a newly opened, buzzy restaurant, booking ahead is strongly advised. Check Jalinan's social media or contact them directly for their current reservation process before visiting.
   - q: What kind of food and drinks does Jalinan serve?
@@ -29,6 +29,7 @@ faq:
   - q: What's the best time to visit?
     a: Dinner and evening drinks suit the concept best. Since it's a recent opening, confirm the actual hours and any closed days directly before you go, as schedules can shift in the early months.
 aiGenerated: true
+updatedDate: '2026-12-25'
 ---
 
 ## Why Jalinan is worth your evening
@@ -39,7 +40,7 @@ Handmade egg noodles standing in for rice in a nasi ulam. Laksa reimagined with 
 
 ## Getting there
 
-Jalinan sits in Taman Tun Dr Ismail, one of KL's leafier, more residential-feeling enclaves on the western side of the city, known for a dense cluster of independent restaurants, bakeries and cafés rather than mall food courts. TTDI isn't directly on an MRT line the way some newer KL dining hubs are, so the most reliable way in is by ride-hailing app (Grab is near-universal in KL) or car, locals treat TTDI as a driving-and-parking neighbourhood, and side streets around the main commercial strip usually have space, though it tightens up on weekend evenings.
+Jalinan sits in Taman Tun Dr Ismail, one of KL's leafier, more residential-feeling enclaves on the western side of the city, known for a dense cluster of independent restaurants, bakeries and cafés rather than mall food courts. TTDI has its own station, Taman Tun Dr Ismail, on the MRT Kajang Line, at the edge of the neighbourhood, so you can come by train and take a short Grab ride for the last stretch. Locals mostly treat TTDI as a driving-and-parking neighbourhood, and side streets around the main commercial strip usually have space, though it tightens up on weekend evenings.
 
 If you're coming from the KLCC or Bukit Bintang area, budget a genuine 20–30 minutes depending on traffic, more during the evening rush.
 

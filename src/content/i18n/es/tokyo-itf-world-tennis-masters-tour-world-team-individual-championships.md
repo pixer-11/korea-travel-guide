@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tokyo-itf-world-tennis-masters-tour-world-team-individual-championships
-srcHash: '3c254da7fe01'
+srcHash: 'cf9658543ab8'
 title: 'ITF World Tennis Masters Tour (Campeonatos Mundiales por Equipos e Individuales): fechas, entradas y sede (Tokio)'
 description: Las fechas anunciadas para el ITF World Tennis Masters Tour (Campeonatos Mundiales por Equipos e Individuales) eran del 11 al 15 de noviembre de 2026, en el Parque del Bosque de Tenis de Ariake, en el distrito tokiota de Ariake. Habría cuadros para las categorías de 30 y 35 años.
 quickAnswer: Las fechas anunciadas para el ITF World Tennis Masters Tour (Campeonatos Mundiales por Equipos e Individuales) eran del 11 al 15 de noviembre de 2026. La sede era el Parque del Bosque de Tenis de Ariake (Ariake Tennis Forest Park), en el distrito tokiota de Ariake, con cuadros para las categorías de 30 y 35 años. La estación más cercana era Ariake-tennis-no-mori, de la línea Yurikamome, a pocos minutos a pie de las pistas. La ITF, que gestiona el circuito Masters, era la fuente de los cuadros, los resultados y la información para el público.
@@ -40,7 +40,7 @@ La forma más sencilla de llegar era la **Yurikamome**, un tren elevado sin cond
 
 Había otras alternativas:
 
-- **Línea Rinkai** hasta la **estación Kokusai-tenjijō** y, desde allí, a pie hacia el sureste pasando junto a Tokyo Big Sight. Era un trayecto más largo, pero cómodo para quien venía de Shinjuku o Shibuya, porque la Rinkai enlaza con las líneas de JR en Ōsaki.
+- **Línea Rinkai** hasta la **estación Kokusai-tenjijō** y, desde allí, a pie hacia el noroeste, alejándose de Tokyo Big Sight. Era un trayecto más largo, pero cómodo para quien venía de Shinjuku o Shibuya, porque la Rinkai enlaza con las líneas de JR en Ōsaki.
 - **Yurikamome desde Toyosu**: el transbordo se hacía en Toyosu desde la línea Yūrakuchō del metro de Tokio, y Ariake-tennis-no-mori quedaba a pocas paradas hacia el oeste.
 - **Desde el centro de Tokio**: la Yurikamome que sale de Shimbashi cruza el Rainbow Bridge. Es lenta, aunque el propio recorrido ya merece la pena por las vistas.
 

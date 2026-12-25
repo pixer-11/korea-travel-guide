@@ -32,7 +32,7 @@ faq:
   - q: Where is MMA 2026 held?
     a: The venue was Gocheok Sky Dome in Guro-gu, southwest Seoul. It is a covered baseball stadium beside the Anyangcheon stream and the home ground of the Kiwoom Heroes.
   - q: What is the nearest subway station to Gocheok Sky Dome?
-    a: Guil Station on Line 1. Take Exit 2 and cross the bridge; the dome is a few minutes' walk. Gaebong Station, one stop south, is a quieter alternative after a show.
+    a: Guil Station on Line 1. Take Exit 2 and cross the bridge; the dome is a few minutes' walk. Gaebong Station, one stop west, is a quieter alternative after a show.
   - q: When is the Melon Music Awards 2026?
     a: The announced dates were November 14–16, 2026. It was the 18th edition of the awards.
   - q: Can international fans get MMA tickets?
@@ -41,6 +41,7 @@ faq:
     a: Yeongdeungpo, Yeouido and Guro Digital Complex are popular picks. All three are a short subway or taxi ride from the dome, with Sindorim as the main transfer station.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-25'
 ---
 ## Eighteen years of Melon's big night
 
@@ -58,7 +59,7 @@ Concerts and awards shows use a stage set up across the field, with seats on the
 
 **Guil Station (Line 1)** is the closest stop. Leave by **Exit 2** and cross the bridge over Anyangcheon; the dome is a few minutes' walk away. Other options:
 
-- **Gaebong Station (Line 1)**, one stop south, is a longer walk but less crowded.
+- **Gaebong Station (Line 1)**, one stop west, is a longer walk but less crowded.
 - **Sindorim Station (Lines 1 and 2)** is two stops away and is where most people transfer.
 - **Yeongdeungpo**, **Yeouido** and **Guro Digital Complex** are where visitors usually stay. All three are a short ride from the dome.
 

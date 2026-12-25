@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: beijing-china-open-tennis
-srcHash: 'e8eb09b1efe9'
+srcHash: '2ae4f171f93b'
 title: 'Abierto de China (tenis): fechas, entradas y sede (Pekín)'
 description: 'Abierto de China (tenis) en Pekín, China: del 30 de septiembre al 6 de octubre de 2026. El torneo combinado de la ATP y la WTA tenía como sede prevista el Centro Nacional de Tenis.'
 quickAnswer: Las fechas anunciadas para el Abierto de China 2026 eran del 30 de septiembre al 6 de octubre. La sede era el Centro Nacional de Tenis de Pekín, y el torneo masculino de la ATP y el femenino de la WTA coincidían en una misma semana. Las entradas se vendían por sesiones, y las diurnas y las nocturnas correspondían a pistas distintas. El recinto se encuentra dentro del Parque Olímpico y tiene buen acceso en metro.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Dónde se disputa el Abierto de China?
     a: Su sede es el Centro Nacional de Tenis, en el Parque Olímpico de Pekín. Es el mismo complejo que se construyó para los Juegos Olímpicos de 2008, junto al Nido de Pájaro y el Cubo de Agua.
   - q: ¿Cómo se llega al Centro Nacional de Tenis?
-    a: La línea 8 del metro llega hasta la estación Olympic Green, desde donde se cruza el parque a pie. Las estaciones Anzhen Xili y Beitucheng, en las líneas 5, 8 o 10, son otra opción, aunque el paseo es más largo.
+    a: La línea 8 del metro llega hasta Lincuiqiao, la estación más cercana, a unos 10–15 minutos a pie. Desde la línea 10 se cambia a la línea 8 en Beitucheng.
   - q: ¿Cómo se vendían las entradas del Abierto de China?
     a: 'No había un abono único con acceso a todo: las entradas se vendían por sesiones, diurnas o nocturnas. Para las primeras rondas, los pases de recinto suelen costar menos que las localidades del estadio para las finales.'
   - q: ¿Cuántos días hacían falta para la visita?
@@ -26,9 +26,9 @@ El torneo se disputa en el Centro Nacional de Tenis (National Tennis Center), de
 
 Llegar en el metro de Pekín es sencillo:
 
-- La línea 8 llega hasta la estación Olympic Green, y desde allí se cruza el parque a pie, pasando junto al Nido de Pájaro (Bird's Nest) y el Cubo de Agua (Water Cube).
-- Otra opción son las estaciones Anzhen Xili o Beitucheng, en las líneas 5, 8 o 10, aunque desde ellas el paseo es más largo o hay que tomar un taxi para un trayecto corto.
-- El centro de tenis está en la parte trasera del Parque Olímpico, así que, sea cual sea la ruta, desde la salida más cercana hay entre 10 y 15 minutos a pie.
+- La línea 8 llega hasta Lincuiqiao, la estación más cercana.
+- Desde la línea 10 se cambia a la línea 8 en Beitucheng. Desde la línea 15, el transbordo se hace en Olympic Green.
+- Desde la estación hay entre 10 y 15 minutos a pie, ya que el centro de tenis está en el extremo noroeste del Parque Olímpico, bastante lejos del Nido de Pájaro.
 
 Los días de cuartos de final y de semifinales son los que más gente atraviesa el parque.
 
@@ -58,6 +58,6 @@ Los asistentes más veteranos no intentan verlo todo en un solo día, sino que r
 
 ## Más allá de las pistas
 
-Como el Centro Nacional de Tenis está dentro del Parque Olímpico, es fácil combinar un partido con otras visitas en el mismo día. El Nido de Pájaro (Estadio Nacional) y el Cubo de Agua (Centro Acuático Nacional) están a poca distancia a pie, y ambos siguen abiertos todo el año como atracciones turísticas.
+Como el Centro Nacional de Tenis está dentro del Parque Olímpico, es fácil combinar un partido con otras visitas en el mismo día. El Nido de Pájaro (Estadio Nacional) y el Cubo de Agua (Centro Acuático Nacional) están unas paradas más al sur en la línea 8, y ambos siguen abiertos todo el año como atracciones turísticas.
 
 Estos dos monumentos no dependen del torneo y tienen sus propios horarios y entradas. Una mañana en cualquiera de ellos combina bien con una sesión de tarde o de noche en las pistas.

@@ -1,13 +1,13 @@
 ---
 lang: zh
 slug: mumbai-chhatrapati-shivaji-maharaj-vastu-sangrahalaya
-srcHash: 'b7397dcea6f8'
+srcHash: 'e74e20ec696b'
 title: 贾特拉帕蒂·希瓦吉·马哈拉吉博物馆（Chhatrapati Shivaji Maharaj Vastu Sangrahalaya）：孟买旅行指南
-description: 贾特拉帕蒂·希瓦吉·马哈拉吉博物馆（Chhatrapati Shivaji Maharaj Vastu Sangrahalaya，原威尔士亲王博物馆）坐落在堡区（Fort）一栋带穹顶的印度-撒拉逊风格建筑内，距贾特拉帕蒂·希瓦吉终点站（Chhatrapati Shivaji Terminus）步行约10分钟。
-quickAnswer: 贾特拉帕蒂·希瓦吉·马哈拉吉博物馆（Chhatrapati Shivaji Maharaj Vastu Sangrahalaya，原威尔士亲王博物馆）坐落在堡区（Fort）一栋带穹顶的印度-撒拉逊风格建筑内，距贾特拉帕蒂·希瓦吉终点站（Chhatrapati Shivaji Terminus）步行约10分钟。参观雕塑、装饰艺术和自然历史展厅大约需要1.5至2.5小时；建议选在工作日上午前往，以避开旅游团人潮，因为这里是孟买参观人数最多的博物馆之一，并非什么冷门去处。出发前请务必确认最新的门票价格和开放时间，因为两者都会不定期调整。
+description: 贾特拉帕蒂·希瓦吉·马哈拉吉博物馆（Chhatrapati Shivaji Maharaj Vastu Sangrahalaya，原威尔士亲王博物馆）坐落在堡区（Fort）一栋带穹顶的印度-撒拉逊风格建筑内，距地铁3号线的Hutatma Chowk站步行约10分钟。
+quickAnswer: 贾特拉帕蒂·希瓦吉·马哈拉吉博物馆（Chhatrapati Shivaji Maharaj Vastu Sangrahalaya，原威尔士亲王博物馆）坐落在堡区（Fort）一栋带穹顶的印度-撒拉逊风格建筑内，距地铁3号线的Hutatma Chowk站步行约10分钟。参观雕塑、装饰艺术和自然历史展厅大约需要1.5至2.5小时；建议选在工作日上午前往，以避开旅游团人潮，因为这里是孟买参观人数最多的博物馆之一，并非什么冷门去处。出发前请务必确认最新的门票价格和开放时间，因为两者都会不定期调整。
 faq:
   - q: 乘火车怎么去博物馆？
-    a: 乘坐市郊列车或长途火车至中线（Central Line）上的贾特拉帕蒂·希瓦吉终点站（Chhatrapati Shivaji Terminus，简称CST），然后沿圣雄甘地路（Mahatma Gandhi Road）向南步行约10分钟，即可抵达堡区（Fort）的狮门（Lion Gate）。
+    a: 乘地铁3号线到Hutatma Chowk站，下车后步行约10分钟即到。如果乘市郊列车或长途火车到达贾特拉帕蒂·希瓦吉·马哈拉吉终点站（简称CSMT，仍常称为CST），则沿圣雄甘地路（Mahatma Gandhi Road）向南步行20到25分钟，即可抵达堡区（Fort）的狮门（Lion Gate）。
   - q: 应该预留多少参观时间？
     a: 建议预留1.5至2.5小时：这足够不慌不忙地看完一楼的雕塑展厅和楼上的细密画展厅。
   - q: 什么时候人最少？
@@ -23,7 +23,7 @@ faq:
 买票之前，不妨先绕着建筑外围走一圈，你会发现转角处的塔楼、镂空石雕窗（jaali）和中央穹顶各自借鉴了不同地区的建筑传统——在你看到任何一件展品之前，这栋建筑本身就已经是一堂关于殖民时代建筑政治的生动课程。
 
 ## 交通方式
-博物馆位于南孟买老商业与行政中心堡区（Fort）的圣雄甘地路（Mahatma Gandhi Road）上，靠近狮门（Lion Gate）。贾特拉帕蒂·希瓦吉终点站（Chhatrapati Shivaji Terminus，简称CST）——既是中线（Central Line）市郊铁路车站，其主体建筑本身也被列为世界文化遗产——距此步行约10分钟。如果自驾或打车前往，参观结束后步行即可抵达印度门（Gateway of India）和科拉巴堤岸大道（Colaba Causeway），因此这里非常适合作为堡区/科拉巴（Colaba）历史文化徒步游的上午行程，行程中还可以顺道游览亚洲学会图书馆（Asiatic Society Library）和卡拉戈达（Kala Ghoda）艺术区。
+博物馆位于南孟买老商业与行政中心堡区（Fort）的圣雄甘地路（Mahatma Gandhi Road）上，靠近狮门（Lion Gate）。最近的地铁站是地下运行的3号线上的Hutatma Chowk站，步行约需10分钟。贾特拉帕蒂·希瓦吉·马哈拉吉终点站（Chhatrapati Shivaji Maharaj Terminus，简称CSMT，仍常称为CST）是列入遗产名录的铁路终点站，中线（Central Line）的市郊列车在此停靠。该站位于博物馆以北约1.5公里处，步行需20到25分钟，打车只需一小段路。如果自驾或打车前往，参观结束后步行即可抵达印度门（Gateway of India）和科拉巴堤岸大道（Colaba Causeway），因此这里非常适合作为堡区/科拉巴（Colaba）历史文化徒步游的上午行程，行程中还可以顺道游览亚洲学会图书馆（Asiatic Society Library）和卡拉戈达（Kala Ghoda）艺术区。
 
 ## 馆内看点
 馆藏大致按主题分为三大板块：艺术类（细密画、公司画派作品、纺织品、装饰艺术）、考古类（跨越数个世纪的石雕与青铜雕塑，其中不乏犍陀罗时期的重要作品），以及自然历史类（一间风格略显陈旧但颇具氛围感的标本与场景模型展厅）。一楼的雕塑展厅是最值得一看的部分——雕刻人像和寺庙残件的陈列方式让你可以绕着展品环行观赏，高窗投下的光线在石头上投射出变幻的阴影，别有一番韵味。

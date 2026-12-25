@@ -1,13 +1,13 @@
 ---
 lang: ko
 slug: fukuoka-ohori-park
-srcHash: 'd25e241eb37b'
+srcHash: 'ff894504bb00'
 title: '오호리 공원: 후쿠오카 여행 가이드'
 description: 오호리 공원(大濠公園)은 후쿠오카 주오구(Chuo Ward)에 있는 대형 호반 공원으로, 중국 항저우(Hangzhou)의 시후(西湖, 서호)를 본떠 조성한 호수를 중심으로 펼쳐져 있습니다.
 quickAnswer: 오호리 공원(大濠公園)은 후쿠오카 주오구(Chuo Ward)에 있는 대형 호반 공원으로, 중국 항저우(Hangzhou)의 시후(西湖, 서호)를 본떠 조성한 라군 같은 호수를 중심으로 조성되어 있습니다. 호수 주변으로 1.5~2km 순환 산책이나 조깅을 하고, 페달보트를 타보고, 바로 옆에 있는 오호리 공원 일본식 정원(Ohori Park Japanese Garden)이나 후쿠오카 미술관(Fukuoka Art Museum)에 들러보세요. 1.5~2시간 정도 잡으면 되고, 호숫가 카페에서 여유를 즐긴다면 그보다 더 걸립니다.
 faq:
   - q: 후쿠오카 시내에서 오호리 공원까지는 어떻게 가나요?
-    a: 후쿠오카 시영 지하철(Fukuoka City Subway) 쿠코(공항)선(Kuko Line)을 타고 오호리코엔역(Ohorikoen Station) 또는 도진마치역(Tojinmachi Station)에서 내리면 됩니다. 두 역 모두 호수까지 걸어서 금방입니다. 텐진(Tenjin)에서는 지하철로 약 10분, 또는 성터 지역을 지나 도보로 20~25분 정도 걸립니다.
+    a: 후쿠오카 시영 지하철(Fukuoka City Subway) 쿠코(공항)선(Kuko Line)을 타고 오호리코엔역(Ohorikoen Station)에서 내리면 호수까지 걸어서 금방입니다. 호수 서쪽으로 갈 때는 한 정거장 더 가서 도진마치역(Tojinmachi Station)에서 내리는 것이 편리합니다. 텐진(Tenjin)에서는 지하철로 약 10분, 또는 성터 지역을 지나 도보로 20~25분 정도 걸립니다.
   - q: 관람에는 시간이 얼마나 걸리나요?
     a: 호수 순환 산책, 보트 타기, 일본식 정원 관람까지 합쳐 약 1.5~2시간이면 충분합니다. 바로 옆에 있는 후쿠오카 미술관(Fukuoka Art Museum)이나 후쿠오카성(Fukuoka Castle) 터까지 둘러본다면 1시간 정도 더 잡으세요.
   - q: 입장료가 있나요?
@@ -26,7 +26,7 @@ faq:
 
 ## 가는 방법
 
-이 공원은 후쿠오카성(Fukuoka Castle) 터가 있는 마이즈루 공원(Maizuru Park)과 후쿠오카 미술관(Fukuoka Art Museum) 사이에 위치해 있어, 이 세 곳을 묶어 반나절 코스로 다니기 좋습니다. 가장 가까운 지하철역은 후쿠오카 시영 지하철(Fukuoka City Subway) 쿠코(공항)선(Kuko Line)의 **오호리코엔역**(Ohorikoen Station)으로, 역에서 나오면 호숫가까지 금방입니다. 같은 쿠코선(Kuko Line)의 **도진마치역**(Tojinmachi Station)도 비슷하게 가까운 대안으로, 후쿠오카 공항(Fukuoka Airport)이나 텐진(Tenjin)에서 올 때 이용하기 좋습니다(텐진에서는 약 두 정거장, 10분이 채 안 걸립니다).
+이 공원은 후쿠오카성(Fukuoka Castle) 터가 있는 마이즈루 공원(Maizuru Park)과 후쿠오카 미술관(Fukuoka Art Museum) 사이에 위치해 있어, 이 세 곳을 묶어 반나절 코스로 다니기 좋습니다. 가장 가까운 지하철역은 후쿠오카 시영 지하철(Fukuoka City Subway) 쿠코(공항)선(Kuko Line)의 **오호리코엔역**(Ohorikoen Station)으로, 역에서 나오면 호숫가까지 금방입니다. 텐진에서 두 정거장으로, 10분이 채 걸리지 않습니다. 호수 서쪽으로 갈 때는 같은 노선으로 한 정거장 더 가서 **도진마치역**(Tojinmachi Station)에서 내리는 것이 더 편리합니다.
 
 텐진에서 걸어서 온다면 성터 지역을 지나 약 20\~25분 정도 걸리는데, 두 곳을 함께 연결해서 다니기에 괜찮은 방법입니다. 자동차로도 갈 수 있고 공원 근처에 주차장이 있지만, 후쿠오카 도심의 일방통행로를 감안하면 지하철이 더 간편합니다.
 

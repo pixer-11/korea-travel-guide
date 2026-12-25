@@ -46,32 +46,18 @@ tags:
 quickAnswer: La Lonja de la Seda, Valencia's UNESCO-listed former silk exchange, sits in Ciutat Vella at C/ de la Llotja, 2, right across from the Mercado Central. Give it 45–60 minutes, focus on the twisting Corinthian-like columns of the Sala de Contratación and the coffered ceiling of the Consulado del Mar, and go early on a weekday morning to avoid the crush. This is a very popular stop and lines build fast once tour groups arrive.
 faq:
   - q: How much time should I budget for La Lonja de la Seda?
-    a: >-
-      Most visitors spend 45–60 minutes moving through the Sala de Contratación,
-      the Consulado del Mar, and the orange-tree courtyard. Add extra time if
-      you want to read the informational panels.
+    a: Most visitors spend 45–60 minutes moving through the Sala de Contratación, the Consulado del Mar, and the orange-tree courtyard. Add extra time if you want to read the informational panels.
   - q: What's the best time to visit to avoid crowds?
-    a: >-
-      Go on a weekday right at opening. This is one of Valencia's most visited
-      monuments, and tour groups and cruise excursions build up by midday,
-      especially on weekends and in peak season.
+    a: Go on a weekday right at opening. This is one of Valencia's most visited monuments, and tour groups and cruise excursions build up by midday, especially on weekends and in peak season.
   - q: How do I get to La Lonja de la Seda by public transport?
-    a: >-
-      Take the metro to Xàtiva station (Lines 3, 5, 7, 9), then walk about 10
-      minutes into Ciutat Vella. Most travelers simply walk from Plaza del
-      Ayuntamiento or Plaza de la Reina, both under 10 minutes away.
+    a: Take the metro to Xàtiva station (Lines 3, 5 and 9), then walk about 10 minutes into Ciutat Vella. Most travelers simply walk from Plaza del Ayuntamiento or Plaza de la Reina, both under 10 minutes away.
   - q: What's nearby that I can combine with this visit?
-    a: >-
-      The Mercado Central sits directly across the square, and the Valencia
-      Cathedral, Torres de Serranos, and Plaza de la Reina are all within a
-      10-15 minute walk through the old town.
-  - q: 'Is the building fully indoors, so it''s good for a rainy day?'
-    a: >-
-      Yes, aside from the small central courtyard, the main halls are indoors,
-      making it a reliable option if Valencia's weather turns.
+    a: The Mercado Central sits directly across the square, and the Valencia Cathedral, Torres de Serranos, and Plaza de la Reina are all within a 10-15 minute walk through the old town.
+  - q: Is the building fully indoors, so it's good for a rainy day?
+    a: Yes, aside from the small central courtyard, the main halls are indoors, making it a reliable option if Valencia's weather turns.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-19'
+updatedDate: '2026-12-25'
 ---
 
 ## Why go
@@ -88,7 +74,7 @@ Cross into the Consulado del Mar (Consulate of the Sea) and the mood shifts enti
 
 ## Getting there
 
-The Lonja sits in the heart of Ciutat Vella, directly across the Plaza del Mercado from the Mercado Central and a short walk from the Torres de Serranos and the Cathedral. The nearest metro stop is Xàtiva (Lines 3, 5, 7, 9), about a 10-minute walk, though most visitors arrive on foot from Plaza del Ayuntamiento or Plaza de la Reina, both roughly 8–10 minutes away through the old town's narrow streets. If you're staying anywhere in Ciutat Vella, you can simply walk here.
+The Lonja sits in the heart of Ciutat Vella, directly across the Plaza del Mercado from the Mercado Central and a short walk from the Torres de Serranos and the Cathedral. The nearest metro stop is Xàtiva (Lines 3, 5 and 9), about a 10-minute walk, though most visitors arrive on foot from Plaza del Ayuntamiento or Plaza de la Reina, both roughly 8–10 minutes away through the old town's narrow streets. If you're staying anywhere in Ciutat Vella, you can simply walk here.
 
 ## When to go
 

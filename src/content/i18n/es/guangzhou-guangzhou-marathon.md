@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: guangzhou-guangzhou-marathon
-srcHash: '244771a055fc'
+srcHash: 'f4661c213608'
 title: 'Maratón de Guangzhou: fechas, inscripciones y sede (Guangzhou)'
 description: El Maratón de Guangzhou (Cantón), en China, corresponde al 20 de diciembre de 2026 y reúne a corredores de fondo chinos y extranjeros.
 quickAnswer: La fecha del Maratón de Guangzhou (Cantón), en China, es el 20 de diciembre de 2026, y la prueba reúne a corredores de fondo chinos y extranjeros. En su web oficial, la organización publica el lugar de salida, el mapa del recorrido y la información de inscripción. Los dorsales no suelen repartirse por orden de llegada, sino mediante sorteo.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Qué tiempo suele hacer en diciembre durante la carrera?
     a: Diciembre pertenece a la estación seca de Guangzhou. Las mañanas son frescas, pero no frías, y la humedad es baja si se compara con la del verano. Muchos corredores llevan en el cajón de salida una prenda de abrigo que luego desechan, y quienes terminan más tarde pueden notar el calor del sol a media mañana.
   - q: ¿Cómo llegan los corredores a la línea de salida?
-    a: Los cortes de tráfico cierran el centro a los coches, así que la mayoría de los participantes utiliza el metro de Guangzhou. Si la salida vuelve a situarse en la ciudad nueva de Tianhe, las estaciones más cercanas son Zhujiang New Town (líneas 3, 5 y APM) y Torre de Cantón (Canton Tower; línea 3 y APM). El mapa oficial del recorrido indica el punto exacto de salida.
+    a: Los cortes de tráfico cierran el centro a los coches, así que la mayoría de los participantes utiliza el metro de Guangzhou. Si la salida vuelve a situarse en la ciudad nueva de Tianhe, las estaciones más cercanas son Zhujiang New Town (líneas 3 y 5) y Torre de Cantón (Canton Tower; línea 3 y APM). El mapa oficial del recorrido indica el punto exacto de salida.
   - q: ¿Qué se puede hacer cerca del recorrido después de la carrera?
     a: Es habitual que los corredores suban a la Torre de Cantón, paseen por la isla de Shamian, contemplen las tallas del Templo Ancestral de la Familia Chen o hagan un crucero nocturno por el río de las Perlas. La comida clásica tras la carrera es el dim sum cantonés, conocido como yum cha.
 ---
@@ -62,7 +62,7 @@ La mayoría de los corredores que viajan hasta allí preparan la maleta como par
 
 La mañana de la carrera, el metro de Guangzhou es la opción lógica, porque los cortes de tráfico cierran el centro a los coches. Si la salida vuelve a situarse en la ciudad nueva de Tianhe, estas son las paradas más cercanas:
 
-- **Estación de Zhujiang New Town** (líneas 3 y 5, además de la línea APM), en pleno distrito financiero
+- **Estación de Zhujiang New Town** (líneas 3 y 5), en pleno distrito financiero
 - **Estación de Torre de Cantón (Canton Tower)** (línea 3 y línea APM), justo al sur del río
 - **Estación de Tiyu Xilu** (líneas 1 y 3), cerca del Centro Deportivo de Tianhe
 

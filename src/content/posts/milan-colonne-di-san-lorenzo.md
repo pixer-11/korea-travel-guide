@@ -51,31 +51,18 @@ quickAnswer: >-
   steps.
 faq:
   - q: How much time should I budget for the Colonne di San Lorenzo?
-    a: >-
-      15-20 minutes is enough to see the columns, fountain, and statue and read
-      the plaque, though many visitors linger longer if they sit on the steps or
-      combine it with the basilica next door.
+    a: 15-20 minutes is enough to see the columns, fountain, and statue and read the plaque, though many visitors linger longer if they sit on the steps or combine it with the basilica next door.
   - q: Is there an entrance fee?
-    a: >-
-      No, it's a free, open-air street monument accessible 24 hours a day with
-      no ticket or gate.
+    a: No, it's a free, open-air street monument accessible 24 hours a day with no ticket or gate.
   - q: What's the closest metro station?
-    a: >-
-      Missori on the M3 (yellow) line, about a 10-minute walk away. Tram lines 2
-      and 3 stop even closer, right on Corso di Porta Ticinese.
+    a: Vetra on the M4 (blue) line, two or three minutes away, with De Amicis on the same line about five. Tram 3 stops right on Corso di Porta Ticinese.
   - q: When is the quietest time to visit?
-    a: >-
-      Early weekday mornings, before the surrounding shops and bars open, when
-      the street is calm and the light on the columns is best for photos. Late
-      afternoon and evening it fills with locals socializing on the steps.
+    a: Early weekday mornings, before the surrounding shops and bars open, when the street is calm and the light on the columns is best for photos. Late afternoon and evening it fills with locals socializing on the steps.
   - q: What else is nearby worth seeing?
-    a: >-
-      The Basilica di Sant'Eustorgio right behind the columns (don't miss the
-      Portinari Chapel), the separate Basilica di San Lorenzo Maggiore and its
-      little park, and the Navigli canal district a few minutes' walk south.
+    a: The Basilica di Sant'Eustorgio right behind the columns (don't miss the Portinari Chapel), the separate Basilica di San Lorenzo Maggiore and its little park, and the Navigli canal district a few minutes' walk south.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-17'
+updatedDate: '2026-12-25'
 ---
 
 ## Why go
@@ -92,7 +79,7 @@ If you look closely at the capitals you can still make out the carving style typ
 
 ## Getting there
 
-The columns sit on Corso di Porta Ticinese, a short walk south of the Duomo through the Ticinese neighborhood. The closest metro stop is Missori on the M3 (yellow) line, about a 10-minute walk down Via Cesare Correnti. Alternatively, tram lines 2 and 3 run right along Corso di Porta Ticinese and stop within a couple of minutes' walk. If you're coming from the Navigli canals, it's a flat 5-minute stroll north up the same street, an easy add-on to an evening canal walk.
+The columns sit on Corso di Porta Ticinese, a short walk south of the Duomo through the Ticinese neighborhood. The closest metro stops are Vetra and De Amicis on the M4 (blue) line, two to five minutes' walk away. Missori on the M3 (yellow) line is about ten. Tram 3 runs right along Corso di Porta Ticinese and stops beside the columns. If you're coming from the Navigli canals, it's a flat 10-minute stroll north up the same street, an easy add-on to an evening canal walk.
 
 ## When to go
 

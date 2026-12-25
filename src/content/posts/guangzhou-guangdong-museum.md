@@ -48,30 +48,18 @@ tags:
 quickAnswer: Guangdong Museum sits in the Zhujiang New Town CBD, right beside the Guangzhou Opera House and Guangzhou Library. It's open Tuesday to Sunday, 9am–5pm (closed Mondays), and free. You just need to reserve a ticket online or at the counter. Give it two to three hours to properly see the ceramics, Chaozhou woodcarving and natural history floors.
 faq:
   - q: Is Guangdong Museum free to enter?
-    a: >-
-      Yes, admission is free, but you typically need to reserve a timed ticket
-      online (via the museum's WeChat account or website) or at the counter with
-      ID/passport.
+    a: Yes, admission is free, but you typically need to reserve a timed ticket online (via the museum's WeChat account or website) or at the counter with ID/passport.
   - q: What are the opening hours?
-    a: >-
-      Tuesday to Sunday, 9:00 AM to 5:00 PM. It's closed all day Monday, so
-      avoid planning a visit then.
+    a: Tuesday to Sunday, 9:00 AM to 5:00 PM. It's closed all day Monday, so avoid planning a visit then.
   - q: How do I get there by metro?
-    a: >-
-      Take Metro Line 3 or Line 5 to Zhujiang New Town Station and walk about
-      10–15 minutes, or use APM Line to Huaxia Square/Grand Theatre station for
-      a shorter walk.
+    a: Take Metro Line 3 or Line 5 to Zhujiang New Town Station and walk about 10–15 minutes, or use the APM Line to Guangzhou Opera House station, about five minutes away on foot.
   - q: How much time should I plan for a visit?
-    a: >-
-      Two to three hours covers the main ceramics, woodcarving, and natural
-      history galleries without rushing.
+    a: Two to three hours covers the main ceramics, woodcarving, and natural history galleries without rushing.
   - q: What's nearby if I want to make a day of it?
-    a: >-
-      The Guangzhou Opera House and Guangzhou Library are both within a
-      five-minute walk, forming an easy cultural loop in Zhujiang New Town.
+    a: The Guangzhou Opera House and Guangzhou Library are both within a five-minute walk, forming an easy cultural loop in Zhujiang New Town.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-04'
+updatedDate: '2026-12-25'
 ---
 ## Why go
 
@@ -81,9 +69,9 @@ Inside, the collection punches well above what its modest review count suggests.
 
 ## Getting there
 
-The museum sits at 2 Zhujiang Dong Lu in Tianhe District, in the heart of Zhujiang New Town. Take Metro Line 3 or Line 5 to Zhujiang New Town Station, then walk roughly 10–15 minutes east through the CBD plaza.
+The museum sits at 2 Zhujiang Dong Lu in Tianhe District, in the heart of Zhujiang New Town. Take Metro Line 3 or Line 5 to Zhujiang New Town Station, then walk roughly 10–15 minutes south-east through the CBD plaza.
 
-Alternatively, APM Line's Huaxia Square or Grand Theatre station drops you even closer. Look for the low, boxy gold building near the Guangzhou Opera House and the Guangzhou Library, they form a cultural cluster you can hit in one afternoon.
+Alternatively, Guangzhou Opera House station on the APM Line drops you even closer, about five minutes away on foot. Look for the low, boxy gold building near the Guangzhou Opera House and the Guangzhou Library, they form a cultural cluster you can hit in one afternoon.
 
 ## What to see inside
 

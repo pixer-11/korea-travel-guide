@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: new-york-the-metropolitan-museum-of-art
-srcHash: '666000136b4d'
+srcHash: '118de07cf2e7'
 title: 'El Museo Metropolitano de Arte: Guía de Viaje de Nueva York (4.8★)'
 description: 'El Met, en la Quinta Avenida con la calle 82, se disfruta mejor eligiendo dos o tres alas en lugar de intentar "verlo todo": la colección abarca 5.000 años y sencillamente no se puede recorrer de una sola vez. 4.8★ (95.092 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: 'El Met, en la Quinta Avenida con la calle 82, se disfruta mejor eligiendo dos o tres alas en lugar de intentar "verlo todo": la colección abarca 5.000 años y sencillamente no se puede recorrer de una sola vez. Ve un viernes o sábado, cuando el museo permanece abierto hasta las 21:00, y aprovecha la última hora antes del cierre (17:00–18:00) para recorrer el Gran Salón (Great Hall) y las galerías principales sin la aglomeración diurna. Cierra los miércoles, así que organiza tu visita teniendo esto en cuenta.'
@@ -26,7 +26,7 @@ Pocos museos en el mundo albergan tanto, y con tan buena valoración de forma co
 
 ## Cómo llegar
 
-El Met se encuentra en el 1000 de la Quinta Avenida (Fifth Avenue), con la calle 82, en el borde de Central Park. La ruta más sencilla es el metro (líneas 4/5/6) hasta 86th Street, seguido de una caminata de seis cuadras hacia el oeste, ya sea por el borde del parque o por Madison y la Quinta Avenida. Los autobuses M1, M2, M3 y M4 recorren la Quinta Avenida y paran a una cuadra del museo.
+El Met se encuentra en el 1000 de la Quinta Avenida (Fifth Avenue), con la calle 82, en el borde de Central Park. La ruta más sencilla es tomar el metro (líneas 4/5/6) hasta la estación Calle 86 y caminar unos diez minutos, tres cuadras hacia el oeste hasta la Quinta Avenida y cuatro hacia el sur. Los autobuses M1, M2, M3 y M4 bajan por la Quinta Avenida pasando frente al museo y regresan hacia el norte por la avenida Madison, una cuadra al este.
 
 Si vienes del West Side, atravesar Central Park a pie directamente desde la parada de 81st Street/Museum of Natural History es una caminata agradable de veinte minutos con buen clima, y es una buena manera de llegar viendo la fachada completa del edificio de frente en lugar de aparecer a un lado.
 

@@ -68,6 +68,7 @@ faq:
 aiGenerated: true
 draft: false
 galleryAddedOn: '2026-11-28'
+updatedDate: '2026-12-25'
 ---
 
 ## A bookshop above Queensway
@@ -93,7 +94,7 @@ Come here for:
 
 Getting there is easy. Finding the door takes a little more care. Take the MTR to **Admiralty Station**, where the Island Line, Tsuen Wan Line and South Island Line meet. Follow the signs for Pacific Place; **Exit F** is the usual route into the mall through covered walkways.
 
-When you're inside, use the mall directories near the escalators and look for Shop 216. Pacific Place has a lot of levels and corridors that look alike, so checking the directory saves you a lap. From Central, the walk along Queensway takes about fifteen minutes. From Wan Chai it's about the same, or two MTR stops on the Island Line.
+When you're inside, use the mall directories near the escalators and look for Shop 216. Pacific Place has a lot of levels and corridors that look alike, so checking the directory saves you a lap. From Central, the walk along Queensway takes about fifteen minutes. From Wan Chai it's about the same, or one MTR stop on the Island Line.
 
 ## Timing your browse
 

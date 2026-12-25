@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hiroshima-itsukushima-jinja
-srcHash: 'e57895d42606'
+srcHash: '0796ca01e802'
 title: 'Itsukushima Jinja: Guía de viaje de Hiroshima'
 description: Itsukushima Jinja se encuentra en la isla de Miyajima, en la bahía de Hiroshima, a la que se llega en ferri JR desde la estación de Miyajimaguchi, y es famoso por su torii bermellón que parece flotar durante la marea alta.
 quickAnswer: 'Itsukushima Jinja se encuentra en la isla de Miyajima, en la bahía de Hiroshima, a la que se llega en ferri JR desde la estación de Miyajimaguchi, y es famoso por su torii bermellón que parece flotar durante la marea alta. Planifica una escapada de medio día: consulta las tablas de mareas para ver la puerta inundada (marea alta) o accesible a pie (marea baja), y llega temprano por la mañana antes de que lleguen las multitudes de excursionistas. Combínalo con el teleférico del monte Misen y el paseo marítimo lleno de ciervos para disfrutar de un día completo en Miyajima.'
@@ -26,7 +26,7 @@ A diferencia de la mayoría de los santuarios, construidos sobre tierra firme, I
 
 ## Cómo llegar
 
-Desde Hiroshima, toma la línea JR Sanyo (o el ferri directo a Miyajima desde los muelles del Parque de la Paz de Hiroshima) hasta la estación de Miyajimaguchi, un trayecto de unos 25 minutos desde la estación de Hiroshima. Desde Miyajimaguchi, hay una caminata de dos minutos hasta el muelle del ferri, donde tanto el ferri de JR West como el de Miyajima Matsudai Kisen cruzan hasta la isla en unos 10 minutos; ambas compañías tienen salidas frecuentes, y el ferri de JR está incluido en el Japan Rail Pass.
+Desde Hiroshima, toma la línea JR Sanyo hasta la estación de Miyajimaguchi, un trayecto de unos 25 minutos desde la estación de Hiroshima. También hay un barco que va directamente desde el muelle del Parque de la Paz hasta la isla, sin transbordos. Desde Miyajimaguchi, hay una caminata de dos minutos hasta el muelle del ferri, donde tanto el ferri de JR West como el de Miyajima Matsudai Kisen cruzan hasta la isla en unos 10 minutos; ambas compañías tienen salidas frecuentes, y el ferri de JR está incluido en el Japan Rail Pass.
 
 El barco pasa convenientemente cerca del torii flotante, lo que te permite tomar una foto anticipada desde el agua. Desde la terminal de ferris de Miyajima, hay una caminata de unos 10-12 minutos por el paseo marítimo, pasando junto a tiendas de recuerdos y ciervos sika que deambulan libremente, hasta la entrada del santuario.
 

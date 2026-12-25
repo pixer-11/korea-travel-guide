@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: singapore-boynextdoor-knock-on-vol-2-tour
-srcHash: 'b10b7e33e9a4'
+srcHash: '0aa5623bac2e'
 title: BOYNEXTDOOR“Knock On Vol.2”巡演新加坡站：日期、门票与场馆
 description: BOYNEXTDOOR“Knock On Vol.2”巡演新加坡站的日期为2027年1月23日（星期六），场地是加冷（Kallang）的新加坡室内体育馆。
 quickAnswer: BOYNEXTDOOR“Knock On Vol.2”巡演新加坡站的日期为2027年1月23日（星期六），场地是加冷（Kallang）的新加坡室内体育馆。场馆位于The Kallang（原新加坡体育城）内，从环线体育场地铁站（Stadium MRT）出发，沿有顶棚的通道步行一小段即到，所以大多数粉丝都坐地铁往返。
@@ -76,7 +76,7 @@ BOYNEXTDOOR的粉丝名叫ONEDOOR。演出当晚，几乎人手一支官方应�
 加冷本身酒店不多。环线和东西线都能直达这里，所以外地粉丝大多住在这两条线沿线。
 
 - **武吉士和政府大厦**：几站之隔，中档酒店选择很多
-- **滨海湾／宝门廊（Marina Bay / Promenade）**：位于环线上，距体育场站两站
+- **宝门廊／滨海湾（Promenade / Marina Bay）**：位于环线上，距体育场站分别为两站和四站
 - **芽笼和劳明达（Geylang / Lavender）**：价格更亲民，离加冷地铁站很近
 
 地铁运营到午夜前后，周六散场后回住处一般都赶得上。当晚要去樟宜机场的粉丝，通常会直接打车，而不去赶末班接驳车。

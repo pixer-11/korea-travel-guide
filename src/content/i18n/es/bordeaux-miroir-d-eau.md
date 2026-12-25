@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bordeaux-miroir-d-eau
-srcHash: 'b3d6ff9666e3'
+srcHash: 'be9a5135af15'
 title: 'Miroir d''eau: Guía de viaje de Burdeos'
 description: 'El Miroir d''eau es el espejo de agua poco profundo de la Place de la Bourse, justo en el paseo del Garona en Burdeos: gratuito, al aire libre y mejor disfrutado a primera hora de la mañana o después del atardecer, cuando las multitudes disminuyen y el agua se transforma en niebla frente a la fachada del siglo XVIII.'
 quickAnswer: 'El Miroir d''eau es el espejo de agua poco profundo de la Place de la Bourse, justo en el paseo del Garona en Burdeos: gratuito, al aire libre y mejor disfrutado a primera hora de la mañana o después del atardecer, cuando las multitudes disminuyen y el agua se transforma en niebla frente a la fachada del siglo XVIII. Calcula entre 20 y 40 minutos, ponte sandalias que no te importe mojar y combínalo con un paseo por el Quai Richelieu.'
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cuál es el mejor momento del día para verlo?
     a: A primera hora de la mañana o en la hora que rodea la puesta de sol, cuando hay menos gente y la luz ofrece el reflejo más nítido de la Place de la Bourse; al mediodía en verano es cuando hay más gente y más calor.
   - q: ¿Cómo llego en transporte público?
-    a: Toma la Línea B de tranvía hasta la parada Place de la Bourse, que te deja justo en el estanque, o la Línea C desde la estación de Bordeaux Saint-Jean más un breve paseo por la orilla del río.
+    a: Toma la Línea C, D o E de tranvía hasta la parada Place de la Bourse, que te deja justo en el estanque. La Línea C te lleva directamente desde la estación de Bordeaux Saint-Jean.
   - q: ¿Cuánto tiempo debería planear pasar allí?
     a: La mayoría de los visitantes pasan entre 20 y 40 minutos observando un par de ciclos de niebla y tomando fotos, más tiempo si lo combinan con un paseo por el Quai Richelieu.
   - q: ¿Qué hay cerca que valga la pena combinar con la visita?
@@ -32,7 +32,7 @@ Es el tipo de escena que queda muy bien en fotos porque realmente cambia cada po
 
 ## Cómo llegar
 
-El Miroir d'eau se encuentra en la Place de la Bourse, justo en el Quai Richelieu, en el centro de Burdeos, frente al Garona. La parada de tranvía más cercana es la propia Place de la Bourse, en la Línea B: sales y prácticamente ya estás sobre él. Desde la estación de tren de Bordeaux Saint-Jean, el trayecto en tranvía por la Línea C hacia el centro dura entre 15 y 20 minutos, y luego hay que caminar un poco por la orilla del río.
+El Miroir d'eau se encuentra en la Place de la Bourse, justo en el Quai Richelieu, en el centro de Burdeos, frente al Garona. La parada de tranvía más cercana es la propia Place de la Bourse, en las líneas C, D y E: sales y prácticamente ya estás sobre él. Desde la estación de tren de Bordeaux Saint-Jean, la Línea C te lleva directamente en unos diez minutos.
 
 Es un terreno llano, apto para cochecitos, e imposible de pasar por alto una vez que estás en el muelle: solo sigue el agua.
 

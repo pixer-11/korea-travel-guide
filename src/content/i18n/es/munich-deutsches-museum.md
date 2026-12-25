@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: munich-deutsches-museum
-srcHash: 'd102d3ae0439'
+srcHash: 'c1ab7fb82b11'
 title: 'Deutsches Museum: guía de viaje de Múnich (4.5★)'
 description: En pleno centro de Múnich, el Deutsches Museum ocupa la Museumsinsel, una isla del río Isar de orillas de grava situada a unos diez minutos a pie de la estación de S-Bahn de Isartor. Con 4.5★ y 44,070 reseñas, aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
 quickAnswer: En pleno centro de Múnich, el Deutsches Museum ocupa la Museumsinsel, una isla del río Isar de orillas de grava situada a unos diez minutos a pie de la estación de S-Bahn de Isartor. Abre todos los días de 9am a 5pm. Entre semana conviene llegar de 9am a 11am, y los fines de semana, de 9am a 10am. Evite los sábados y domingos de 11am a 5pm y reserve como mínimo media jornada para la visita.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cuál es el horario de apertura?
     a: El museo abre de lunes a domingo, de 9am a 5pm.
   - q: ¿Cómo se llega al Deutsches Museum?
-    a: Puede tomar cualquier línea de S-Bahn hasta Isartor y caminar unos diez minutos hasta el puente Ludwigsbrücke. Otra opción es el tranvía 16, que para en Deutsches Museum. También queda cerca la estación de Fraunhoferstraße (U1/U2), desde la que se llega cruzando el puente Corneliusbrücke.
+    a: La entrada de visitantes está junto al puente Corneliusbrücke, en el extremo sur de la isla. La estación de Fraunhoferstraße (U1/U2) queda a unos diez minutos a pie y el autobús 132 para en Corneliusbrücke. También puede tomar el S-Bahn hasta Isartor o el tranvía 17 hasta Deutsches Museum y caminar hacia el sur junto al río unos diez minutos.
   - q: ¿Cuánto tiempo hay que dedicarle?
     a: Para recorrer con calma dos o tres temas bastan de tres a cuatro horas. Si le gusta leer con detenimiento lo que se expone, es preferible dedicarle el día entero. Como cierra a las 5pm, lo mejor es empezar por la mañana.
   - q: ¿Están abiertas todas las exposiciones?
@@ -28,9 +28,10 @@ Hoy figura entre los mayores museos de ciencia y tecnología del mundo. Siempre 
 
 La isla queda justo al sureste del casco antiguo. El mejor acceso dependerá de su punto de partida:
 
-- **S-Bahn:** por la estación de Isartor, situada en el tramo troncal central, pasan todas las líneas de S-Bahn. Desde allí, siga el río en dirección sureste hasta el puente Ludwigsbrücke, que cruza a la isla; el paseo dura unos diez minutos.
-- **Tranvía:** la línea 16 tiene parada en Deutsches Museum, en la calle Zweibrückenstraße, junto al mismo puente.
-- **U-Bahn:** desde la estación de Fraunhoferstraße (U1/U2) hay un corto paseo por el puente Corneliusbrücke, que desemboca en el extremo sur de la isla.
+- **Entrada de visitantes:** desde 2022, la entrada de visitantes está en un edificio de cristal junto al puente Corneliusbrücke, en el extremo sur de la isla, y no en Ludwigsbrücke.
+- **S-Bahn:** en la estación de Isartor, situada en el tramo troncal central, paran casi todas las líneas de S-Bahn. Desde allí, siga el río hacia el sur entre 10 y 15 minutos hasta el puente Corneliusbrücke.
+- **Tranvía:** la línea 17 para en Deutsches Museum, junto al puente Ludwigsbrücke, en el extremo norte de la isla.
+- **U-Bahn:** desde la estación de Fraunhoferstraße (U1/U2) hay unos diez minutos a pie hasta el puente Corneliusbrücke. El autobús 132 para en el propio puente.
 - **A pie desde Marienplatz:** pase junto a los puestos del Viktualienmarkt y atraviese la puerta de Isartor. Se tarda entre 15 y 20 minutos.
 
 Venir en coche a esta zona de Múnich rara vez compensa. El transporte público le dejará más cerca que cualquier aparcamiento.

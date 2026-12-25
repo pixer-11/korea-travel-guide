@@ -1,9 +1,6 @@
 ---
 title: 'Catacombs of San Gennaro: Naples Travel Guide'
-description: >-
-  The Catacombs of San Gennaro sit on Via Capodimonte, a short uphill walk or
-  bus ride from the historic center, and are visited only by guided tour
-  (roughly 60-75 minutes, departing on a fixed schedule throughout the day).
+description: The Catacombs of San Gennaro sit on Via Capodimonte, an uphill walk or a bus ride from the historic center, and are visited only by guided tour (roughly 60-75 minutes, departing on a fixed schedule throughout the day).
 country: Italy
 region: Naples
 category: attraction
@@ -44,28 +41,21 @@ place:
 tags:
   - naples
   - top attraction
-quickAnswer: >-
-  The Catacombs of San Gennaro sit on Via Capodimonte, a short uphill walk or
-  bus ride from the historic center, and are visited only by guided tour
-  (roughly 60-75 minutes, departing on a fixed schedule throughout the day).
-  Book your slot in advance online, as this is a well-visited, rated attraction
-  (4.7 stars from over 13,000 reviews) rather than a quiet find. Pair it with
-  the Capodimonte Museum next door and plan for about half a day total,
-  including travel time.
+quickAnswer: The Catacombs of San Gennaro sit on Via Capodimonte, an uphill walk or a bus ride from the historic center, and are visited only by guided tour (roughly 60-75 minutes, departing on a fixed schedule throughout the day). Book your slot in advance online, as this is a well-visited, rated attraction (4.7 stars from over 13,000 reviews) rather than a quiet find. Pair it with the Capodimonte Museum next door and plan for about half a day total, including travel time.
 faq:
   - q: Do I need to book tickets in advance?
     a: Yes, visits are guided-tour only on a fixed schedule, and slots can sell out on weekends and holidays, so book online ahead rather than arriving unannounced.
   - q: How long does a visit take?
     a: The guided tour itself runs about 60-75 minutes; allow extra time for the uphill walk from the metro and for exploring the adjacent Capodimonte park or museum.
   - q: How do I get there from central Naples?
-    a: Take Metro Line 1 or 2 to Piazza Cavour or Museo station, then walk about 15-20 minutes uphill along Via Capodimonte, or take a taxi (around 10 minutes) or local bus up the hill.
+    a: Take Metro Line 1 to Museo or Line 2 to Piazza Cavour, then walk about 25 minutes uphill along Via Capodimonte, or take a taxi (around 10 minutes) or local bus up the hill.
   - q: Is it a hidden or quiet site?
     a: No, it's a well-known, heavily reviewed attraction (4.7 stars, over 13,000 reviews), so expect crowds, especially midday and in peak season (April-October).
   - q: What's nearby to combine with the visit?
     a: The Museo di Capodimonte and its royal park sit right next door, making it easy to turn the catacombs into a half-day outing on the Capodimonte hill.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-20'
+updatedDate: '2026-12-25'
 ---
 
 You feel the temperature drop before your eyes adjust. Stepping off Via Capodimonte and down into the tufo rock, the noise of Neapolitan traffic falls away almost instantly, replaced by the hush of a space that has been receiving the dead, and the devout, since the 2nd century. This is one of the oldest and largest catacomb complexes in southern Italy, carved directly into the volcanic hillside beneath the Capodimonte district, and it predates the more famous catacombs of Rome in parts of its construction.
@@ -78,7 +68,7 @@ You'll see some of the earliest known Christian portrait art in southern Italy, 
 
 ## Getting there
 
-The catacombs sit at Via Capodimonte, 13, on the northern ridge above central Naples. From Piazza Cavour or Museo (both stops on Metro Line 1 and Line 2), it's roughly a 15-20 minute uphill walk, or you can take one of the city buses that run up Via Capodimonte toward the Museo di Capodimonte. Ask your accommodation which route currently serves the stop nearest the entrance, since bus numbers shift.
+The catacombs sit at Via Capodimonte, 13, on the northern ridge above central Naples. From Museo (Metro Line 1) or Piazza Cavour (Line 2), which are linked underground, it's roughly a 25-minute uphill walk, or you can take one of the city buses that run up Via Capodimonte toward the Museo di Capodimonte. Ask your accommodation which route currently serves the stop nearest the entrance, since bus numbers shift.
 
 A taxi from the historic center runs about 10 minutes. Because the site sits right beside the Bosco di Capodimonte park and the Capodimonte Museum, most visitors combine the two into one uphill excursion rather than a standalone trip.
 
@@ -96,4 +86,4 @@ Mornings on weekdays tend to be calmer before tour groups arriving from cruise e
 
 Book your tour slot online in advance rather than turning up hoping to join the next group. Tours have capacity limits and sell out on weekends and holidays. Tickets are typically paid by card at the entrance or already settled at online booking; carrying a bit of cash is still sensible in Naples generally, though not essential here. Dress modestly, as this remains consecrated ground and the tomb of a saint. Shoulders and knees covered is the safe default.
 
-Wear shoes with grip, since some stone floors and steps are uneven and worn smooth by centuries of feet. The most common visitor mistake is treating this as a quick add-on and rushing the walk up from Capodimonte metro stops in the heat, instead, combine it deliberately with the Capodimonte Museum and its royal park for a full, unhurried half-day on the hill, and confirm current tour times and prices on the official site before you go, since schedules are adjusted seasonally.
+Wear shoes with grip, since some stone floors and steps are uneven and worn smooth by centuries of feet. The most common visitor mistake is treating this as a quick add-on and rushing the walk up from the metro in the heat. Instead, combine it deliberately with the Capodimonte Museum and its royal park for a full, unhurried half-day on the hill, and confirm current tour times and prices on the official site before you go, since schedules are adjusted seasonally.

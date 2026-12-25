@@ -1,13 +1,13 @@
 ---
 lang: zh
 slug: tokyo-samaa-samaa
-srcHash: '793b516b9eb7'
+srcHash: 'eb2980d3c6a7'
 title: Samaa（SAMAA_）东京旅行指南
 description: Samaa（SAMAA_）位于日本东京，是当下正在走红的新店：这里到底是什么样的地方、具体位置在哪、又该怎么去。
 quickAnswer: Samaa（SAMAA_）是一家开在东京三轩茶屋（Sangenjaya）的印尼日式小咖啡馆，藏身于一栋屋龄约70年、经过翻新的老建筑里。店里最出名的是两款饮品：Super Milk Brew咖啡和印尼香料饮Jamu Shot，一种由姜黄等香料调制而成的养生饮，在东京的咖啡馆菜单上相当少见。想不排队就有位子的话，建议工作日下午前往；另外由于这是一家新开、变动较快的店，出发前务必先确认最新营业时间。
 faq:
   - q: Samaa（SAMAA_）具体在哪里？
-    a: 店铺位于东京都世田谷区的三轩茶屋（Sangenjaya），从涩谷（Shibuya）乘坐东急田园都市线（Tokyu Den-en-toshi Line）或东急世田谷线（Tokyu Setagaya Line）只需一站即可到达。它藏身在这一带的住宅小巷深处，出发前最好先查好具体地址。
+    a: 店铺位于东京都世田谷区的三轩茶屋（Sangenjaya），从涩谷站（Shibuya）乘东急田园都市线（Tokyu Den-en-toshi Line），坐急行列车一站即到，坐各站停车的普通列车则需两站。它藏身在这一带的住宅小巷深处，出发前最好先查好具体地址。
   - q: 在Samaa该点些什么？
     a: 招牌有两款：Super Milk Brew咖啡，以及印尼香料饮Jamu Shot（由姜黄、生姜、罗望子调制而成）。建议两款一起点：咖啡口感顺滑，作为冷萃基底；Jamu Shot则小杯烈口，作为搭配的提神一击。
   - q: Samaa是正餐餐厅还是纯咖啡馆？

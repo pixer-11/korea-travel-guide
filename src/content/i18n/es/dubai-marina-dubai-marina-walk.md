@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: dubai-marina-dubai-marina-walk
-srcHash: '8350eba3e2c2'
+srcHash: '4be87e736a26'
 title: 'Dubai Marina Walk: Guía de viaje (4.7★)'
 description: 'Dubai Marina Walk es un paseo marítimo de 7 km que bordea el canal artificial de la Marina, flanqueado por palmeras, cafés y vistas a los rascacielos. Está abierto las 24 horas, es gratuito y se disfruta mejor temprano por la mañana o después del atardecer, cuando bajan el calor y la afluencia de gente. 4.7★ (28.993 reseñas): lo que opinan los visitantes, horarios y consejos.'
 quickAnswer: Dubai Marina Walk es un paseo marítimo de 7 km que rodea el canal artificial de la Marina, con palmeras, cafés y vistas a los rascacielos a lo largo de todo el recorrido. Está abierto las 24 horas, es gratuito y conviene recorrerlo temprano por la mañana o después del atardecer, cuando el calor y las multitudes dan tregua. Se trata de un tramo enormemente popular, así que lo mejor es ir antes de las 9:00 o después de las 21:00 para evitar el momento de mayor afluencia.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cuánto se tarda en recorrerlo entero?
     a: El circuito completo son unos 7 km, lo que equivale a 1,5-2 horas a un ritmo tranquilo y sin paradas; si te detienes en cafés o para hacer fotos, hay que sumar tiempo extra.
   - q: ¿Cuál es la estación de metro más cercana?
-    a: Las estaciones Damac Properties y Sobha Realty, ambas en la Línea Roja, conectan con la Marina a través de una pasarela o del tranvía.
+    a: Toma la Línea Roja hasta Sobha Realty (antes Damac Properties) o DMCC. Ambas estaciones están conectadas por pasarelas peatonales con el tranvía de Dubái, que recorre la Marina. Desde Sobha Realty también puedes llegar a pie en unos 10 minutos.
   - q: ¿Cuándo hay menos gente?
     a: Antes de las 9:00 entre semana es el momento más tranquilo; conviene evitar las tardes-noches de viernes y sábado, cuando la afluencia llega a su punto máximo.
   - q: ¿Se puede caminar en verano?
@@ -32,8 +32,8 @@ Al amanecer pasan corredores en licra; al atardecer, familias empujando carritos
 
 La Marina se encuentra en la costa occidental de Dubái, al oeste de Sheikh Zayed Road y bastante al sur de Downtown Dubai.
 
-- Toma la Línea Roja del metro de Dubái hasta la estación Damac Properties o Sobha Realty.
-- Ambas paradas conectan con Marina Walk mediante una pasarela cubierta o un breve trayecto en tranvía.
+- Toma la Línea Roja del metro de Dubái hasta la estación Sobha Realty (antes Damac Properties) o DMCC.
+- Ambas estaciones están conectadas por pasarelas peatonales con el tranvía de Dubái y, desde Sobha Realty, Marina Walk queda a unos 10 minutos a pie.
 - El tranvía de Dubái también circula directamente por la Marina, con varias paradas que dan acceso al paseo.
 - Los taxis y las aplicaciones de transporte son abundantes, aunque por la tarde-noche el tráfico cerca de Marina Mall puede volverse muy lento.
 

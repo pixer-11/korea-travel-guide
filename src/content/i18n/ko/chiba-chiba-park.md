@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: chiba-chiba-park
-srcHash: 'd78cc6ddd717'
+srcHash: 'b509ea9eb0ed'
 title: 지바 공원(Chiba Park) 여행 가이드
 description: 지바 공원(Chiba Park)은 지바시(Chiba City) 중심부에 있는 널찍하고 여유로운 녹지로, 3월 말~4월 초의 벚꽃과 7~8월에 만개하는 여름 연못의 연꽃으로 잘 알려져 있습니다.
 quickAnswer: 지바 공원(Chiba Park)은 지바시(Chiba City) 중심부에 있는 널찍하고 여유로운 녹지로, 3월 말~4월 초의 벚꽃과 7~8월에 만개하는 여름 연못의 연꽃으로 잘 알려져 있습니다. 한두 시간 정도 잡으면 충분하며, 보트를 대여하거나 인접한 지바 동물공원(Chiba Zoological Park)까지 둘러본다면 더 오래 머물게 될 수도 있습니다. 지바역(Chiba Station)에서 걸어서 금방이라 목적지 자체로 삼기보다는 반나절 일정에 곁들이기 좋은 곳입니다.
@@ -26,7 +26,7 @@ faq:
 
 ## 가는 방법
 
-공원은 주오구(Chuo Ward) 3 Chome-1-1 Benten에 위치하며, 지바시(Chiba City)의 중심부에 자리합니다. JR 지바역(JR Chiba Station, JR 소부선·소토보선·우치보선, 게이세이 지바선(Keisei Chiba Line) 정차)에서 도보로 약 15\~20분 거리이며, 지바시야쿠쇼마에(Chiba Shiyakusho-mae) 방면 지역 버스를 타면 더 짧게 이동할 수 있습니다. 도쿄에서 출발한다면 도쿄역(Tokyo Station)에서 JR 소부 쾌속선(JR Sobu Rapid Line)으로 지바역까지 약 40분이 걸리므로, 하루를 다 쓰기보다는 현실적인 반나절 코스로 계획하기 좋습니다.
+공원은 주오구(Chuo Ward) 3 Chome-1-1 Benten에 위치하며, 지바시(Chiba City)의 중심부에 자리합니다. 공원에는 지바 도시 모노레일 지바코엔역이 있으며, 2호선으로 지바역에서 한 정거장 거리입니다. JR 지바역(소부선·소토보선·우치보선)이나 바로 옆 게이세이 지바역에서는 걸어서 약 15분 걸립니다. 도쿄에서 출발한다면 도쿄역(Tokyo Station)에서 JR 소부 쾌속선(JR Sobu Rapid Line)으로 지바역까지 약 40분이 걸리므로, 하루를 다 쓰기보다는 현실적인 반나절 코스로 계획하기 좋습니다.
 
 지바 모노레일(Chiba Monorail)에도 지바코엔(Chiba Koen)이라는 정류장이 있어 공원 바로 옆에 내려줍니다. 동물원이나 지바 항(Chiba Port) 지역으로 이동할 때 모노레일을 이용 중이라면 유용합니다.
 

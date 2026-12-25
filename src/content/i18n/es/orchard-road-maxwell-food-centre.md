@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: orchard-road-maxwell-food-centre
-srcHash: '49c7336e0680'
+srcHash: 'c463bc27f9f8'
 title: 'Maxwell Food Centre: dónde comer en Chinatown'
-description: Maxwell Food Centre es un mercado de comida (hawker centre) de Chinatown cercano a la estación Chinatown MRT (salidas A/E), a unos 15-20 minutos en metro desde Orchard Road.
-quickAnswer: Maxwell Food Centre es un mercado de comida de Chinatown cercano a la estación Chinatown MRT (salidas A/E), a unos 15-20 minutos en metro desde Orchard Road. Vale la pena ir por el Tian Tian Hainanese Chicken Rice y otros clásicos callejeros; conviene llegar antes del mediodía o después de las 14:00 para evitar el ajetreo del almuerzo, y es buena idea llevar algo de efectivo. Calcule entre 45 y 60 minutos para la visita y aprovéchela para combinarla con un paseo por el cercano Chinatown o por Ann Siang Hill.
+description: Maxwell Food Centre es un mercado de comida (hawker centre) de Chinatown junto a la estación de metro Maxwell, a cuatro paradas de Orchard por la línea Thomson–East Coast.
+quickAnswer: Maxwell Food Centre es un mercado de comida de Chinatown junto a la estación de metro Maxwell, a cuatro paradas de Orchard por la línea Thomson–East Coast. Vale la pena ir por el Tian Tian Hainanese Chicken Rice y otros clásicos callejeros; conviene llegar antes del mediodía o después de las 14:00 para evitar el ajetreo del almuerzo, y es buena idea llevar algo de efectivo. Calcule entre 45 y 60 minutos para la visita y aprovéchela para combinarla con un paseo por el cercano Chinatown o por Ann Siang Hill.
 faq:
   - q: ¿Maxwell Food Centre está realmente en Orchard Road?
-    a: 'No: se encuentra en Chinatown, a unos 15-20 minutos de Orchard Road en metro (de la estación Orchard a la estación Chinatown, salida A o E).'
+    a: No, se encuentra en Chinatown. Tome la línea Thomson–East Coast desde Orchard hasta la estación Maxwell, a cuatro paradas y unos 10 minutos de trayecto, y salga por la salida 2.
   - q: ¿Cuánto cuesta comer allí?
     a: 'Es un centro de comida callejera de precios económicos, así que la mayoría de los platos tienen los precios habituales de los hawker centres de Singapur: por persona, una comida completa de dos o tres platos resulta bastante asequible.'
   - q: ¿Cuál es el plato imprescindible?
@@ -20,15 +20,15 @@ faq:
 
 ## Por qué existe esta guía
 
-Si se busca "dónde comer cerca de Orchard Road", Maxwell Food Centre suele aparecer entre los resultados, aunque conviene aclararlo desde el principio: este mercado de comida está en Chinatown, no en Orchard Road propiamente dicha. Se trata de un referente de la escena gastronómica de Singapur y de una desviación que realmente vale la pena desde un alojamiento en la zona de Orchard, a unos 15-20 minutos en tren.
+Si se busca "dónde comer cerca de Orchard Road", Maxwell Food Centre suele aparecer entre los resultados, aunque conviene aclararlo desde el principio: este mercado de comida está en Chinatown, no en Orchard Road propiamente dicha. Se trata de un referente de la escena gastronómica de Singapur y de una desviación que realmente vale la pena desde un alojamiento en la zona de Orchard, a unos 10 minutos en tren.
 
 Esta guía ofrece la versión honesta de "cerca de Orchard Road": lo bastante próximo para una escapada gastronómica de medio día, pero no un almuerzo al que se llegue caminando.
 
 ## Cómo llegar desde Orchard Road
 
-Desde la estación Orchard MRT (línea Norte-Sur, en rojo), son cuatro paradas hasta la estación Chinatown MRT (intercambiador de las líneas Downtown y Noreste): no hace falta hacer transbordo si se toma el servicio adecuado, o basta con un solo cambio en Dhoby Ghaut. Al salir por la salida A o E, el mercado queda a cinco minutos a pie, en 1 Kadayanallur Street, en el límite del distrito histórico de Tanjong Pagar y Chinatown.
+Desde la estación de metro Orchard, tome la línea Thomson–East Coast (marrón) hasta Maxwell, a cuatro paradas sin transbordos. La salida 2 da a South Bridge Road, justo al lado del mercado de comida situado en 1 Kadayanallur Street, en el límite del distrito histórico de Tanjong Pagar y Chinatown.
 
-Un taxi o un servicio de coche con conductor desde Orchard Road tarda entre 10 y 15 minutos según el tráfico y cuesta una tarifa plana modesta, razonable si se viaja en grupo, aunque el metro resulta más barato y, en horas punta, a menudo también más rápido.
+Un taxi o un servicio de coche con conductor desde Orchard Road tarda entre 10 y 15 minutos según el tráfico. El metro resulta más barato y, en horas punta, a menudo también más rápido.
 
 ## Qué comer
 

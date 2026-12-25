@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: turin-royal-palace-of-turin
-srcHash: 'b966c65994c3'
+srcHash: '31bc0aee799f'
 title: 都灵皇宫旅行指南（4.8星）
 description: 都灵皇宫（Palazzo Reale di Torino）坐落在都灵市中心的皇家小广场（Piazzetta Reale）上，紧邻主教座堂和埃及博物馆（Museo Egizio）。4.8星（12,326条评价）。游客怎么说、开放时间及游览建议，一文看懂。
 quickAnswer: 都灵皇宫（Palazzo Reale di Torino）坐落在都灵市中心的皇家小广场（Piazzetta Reale）上，紧邻主教座堂和埃及博物馆（Museo Egizio）。除周三闭馆外，每天开放时间为上午9点至晚上7点，工作日上午9点到10点是人最少的时段，周末则从上午10点一直到闭馆都比较拥挤。建议至少预留90分钟，用来参观王室套房、军械库和花园。
@@ -13,7 +13,7 @@ faq:
   - q: 都灵皇宫一周有闭馆日吗？
     a: 有，周三全天闭馆。其余每天的开放时间都是上午9点到晚上7点。
   - q: 不开车的话怎么去都灵皇宫？
-    a: 从新门火车站（Porta Nuova）步行约五分钟，或从苏萨门地铁站（Porta Susa）步行约十分钟即可到达；也可以乘4路、13路、15路或18路有轨电车到城堡广场（Piazza Castello）站。
+    a: 从新门火车站（Porta Nuova）沿罗马大道（Via Roma）步行约20分钟，或乘13路或15路有轨电车到城堡广场（Piazza Castello）站。4路有轨电车停靠在皇宫另一侧的Duomo - Musei Reali站。
   - q: 附近还有哪些景点可以一起游览？
     a: 圣若望洗者主教座堂（都灵裹尸布小堂所在地）和埃及博物馆都离皇家小广场（Piazzetta Reale）很近，步行片刻即到。
 ---
@@ -24,9 +24,9 @@ faq:
 
 ## 交通指南
 
-皇宫矗立在皇家小广场（Piazzetta Reale）上，正是都灵那片拱廊街区与城堡广场（Piazza Castello）相接的地方。从新门火车站（Porta Nuova）沿罗马大道（Via Roma）步行过来，路平坦，只需五分钟；也可以乘地铁到苏萨门站（Porta Susa），再向东步行约十分钟。
+皇宫矗立在皇家小广场（Piazzetta Reale）上，正是都灵那片拱廊街区与城堡广场（Piazza Castello）相接的地方。从新门火车站（Porta Nuova）沿罗马大道（Via Roma）步行过来约需20分钟，沿途地势平坦。13路和15路有轨电车停靠城堡广场，4路则停靠皇宫后方的Duomo - Musei Reali站。
 
-4路、13路、15路和18路有轨电车都在波河大道（Via Po）或城堡广场附近设站，走几个街区即到。皇宫本身没有专属游客停车场，建议把车停在城堡广场附近的付费停车场，再步行前往。
+皇宫本身没有专属游客停车场，建议把车停在城堡广场附近的付费停车场，再步行前往。
 
 ## 参观看点
 

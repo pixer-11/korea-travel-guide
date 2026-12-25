@@ -70,34 +70,17 @@ quickAnswer: >-
   hungry, go early, and pair the visit with a stroll through Atsuta Jingu.
 faq:
   - q: Do I need a reservation?
-    a: >-
-      The Atsuta honten typically does not take reservations for lunch, so
-      arrive at or before opening to minimize the wait; dinner may allow
-      reservations depending on the season, so it's worth calling ahead or
-      checking with your accommodation.
+    a: The Atsuta honten typically does not take reservations for lunch, so arrive at or before opening to minimize the wait; dinner may allow reservations depending on the season, so it's worth calling ahead or checking with your accommodation.
   - q: How much does a meal cost?
-    a: >-
-      Plan for a hitsumabushi set with rice, soup, and pickles to sit on the
-      pricier side, given the restaurant's mid-to-upper price level; exact
-      prices vary by portion size and season, so confirm current menu pricing on
-      arrival.
+    a: Plan for a hitsumabushi set with rice, soup, and pickles to sit on the pricier side, given the restaurant's mid-to-upper price level; exact prices vary by portion size and season, so confirm current menu pricing on arrival.
   - q: How do I get there without a car?
-    a: >-
-      Take the Meitetsu Nagoya Main Line to Jingu-mae Station or the Meijo
-      subway line to Jingu Nishi Station, both a short walk from Atsuta Jingu
-      and the restaurant, roughly 10–15 minutes from central Nagoya Station.
+    a: The nearest station is Atsuta Jingu Temma-cho on the Meijo subway line, five to seven minutes away on foot. From Nagoya Station, the Meitetsu Nagoya Main Line to Jingu-mae is more direct, but the walk from there takes 10 to 15 minutes.
   - q: How long should I budget for the visit?
-    a: >-
-      Expect 30–60 minutes of waiting for a table (longer on weekends), plus
-      45–60 minutes to eat, so budgeting about two hours total, including a walk
-      through nearby Atsuta Jingu, works well.
+    a: Expect 30–60 minutes of waiting for a table (longer on weekends), plus 45–60 minutes to eat, so budgeting about two hours total, including a walk through nearby Atsuta Jingu, works well.
   - q: What's the best time of year to visit?
-    a: >-
-      Spring and autumn tend to have shorter waits; midsummer, especially around
-      the day of the ox in late July, is the traditional eel-eating season and
-      the busiest, priciest time to go.
+    a: Spring and autumn tend to have shorter waits; midsummer, especially around the day of the ox in late July, is the traditional eel-eating season and the busiest, priciest time to go.
 aiGenerated: true
-updatedDate: '2026-12-19'
+updatedDate: '2026-12-25'
 ---
 ## Why go
 
@@ -107,7 +90,7 @@ With a 4.5 rating across roughly 7,650 reviews, it's one of the most consistentl
 
 ## Getting there
 
-The honten sits at 503 Gōdochō, Atsuta Ward, Nagoya, a few minutes' walk from Atsuta Jingu, one of Japan's most important Shinto shrines, dedicated to the imperial regalia sword Kusanagi. The easiest approach is via Jingu-mae Station on the Meitetsu Nagoya Main Line, or Jingu Nishi Station on the Nagoya Municipal Subway Meijo Line. Both put you within a short walk of the shrine's southern approach, with the restaurant just beyond.
+The honten sits at 503 Gōdochō, Atsuta Ward, Nagoya, a few minutes' walk from Atsuta Jingu, one of Japan's most important Shinto shrines, dedicated to the imperial regalia sword Kusanagi. The nearest station is Atsuta Jingu Temma-cho on the Nagoya Municipal Subway Meijo Line, five to seven minutes away on foot. Jingu-mae on the Meitetsu Nagoya Main Line and Atsuta Jingu Nishi on the Meijo Line are the stations for the shrine itself. From either, the restaurant is another 10 to 15 minutes' walk south.
 
 If arriving from Nagoya Station, the Meitetsu line is the more direct route (around 10–15 minutes), avoiding a subway transfer. Because the honten is tucked into a quiet, low-rise streetscape rather than a shopping arcade, it's worth confirming the exact walking route on a map app before setting out, since the building itself is unassuming from the street.
 
@@ -125,4 +108,4 @@ Arrive right at opening or slightly before for lunch, since the honten doesn't t
 
 Combine the meal with Atsuta Jingu, which merits an hour or more for its forested approach, treasure hall, and side shrines. It's one of the most atmospheric shrine visits in the Nagoya area and sits essentially next door. Because the honten is a sit-down, traditional-style restaurant with tatami seating in parts of the building, it's better suited to a leisurely lunch than a quick bite between trains.
 
-Cash and major payment methods are generally accepted at established restaurants of this caliber, but carrying some cash is still a sensible backup in case of system outages. If the wait looks discouraging, Hōraiken operates other branches around Nagoya (including one inside JR Nagoya Station) that serve the same hitsumabushi with shorter lines, though the honten remains the most historic setting.
+Cash and major payment methods are generally accepted at established restaurants of this caliber, but carrying some cash is still a sensible backup in case of system outages. If the wait looks discouraging, Hōraiken has two other restaurants in Nagoya that serve the same hitsumabushi, one beside Atsuta Jingu and one in the Matsuzakaya department store in Sakae. The honten remains the most historic setting.

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: christchurch-barnett-park-cave
-srcHash: '5b33c1938e54'
+srcHash: '0a86a48917ca'
 title: 'Cueva de Barnett Park (Barnett Park Cave): guía de viaje de Christchurch (4.7★)'
 description: 'En una tranquila reserva de Redcliffs, en Christchurch, un breve sendero remonta un valle de las Port Hills hasta la cueva de Barnett Park, un abrigo de roca volcánica. 4.7★ (139 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En una tranquila reserva de Redcliffs, en Christchurch, se encuentra la cueva de Barnett Park, un abrigo de roca volcánica al que se llega por un breve sendero que remonta un valle de las Port Hills. Como casi todo el mundo pasa de largo en coche camino de Sumner, la excursión resulta muy apacible. Calcule alrededor de una hora, lleve calzado con buen agarre y, antes de salir, consulte en el Ayuntamiento de Christchurch (Christchurch City Council) si el sendero está abierto.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Dónde se encuentra exactamente la cueva de Barnett Park?
     a: Está en el extremo superior de Barnett Park, una reserva situada en un valle detrás del centro de Redcliffs, en la carretera de la costa que une Ferrymead y Sumner, en Christchurch. Desde el parque, un breve sendero sube hasta la cueva.
   - q: ¿Cómo puedo llegar sin coche?
-    a: Tome el autobús de la línea Purple de Metro en dirección a Sumner y bájese en el centro de Redcliffs. Desde allí, suba a pie hasta Barnett Park y siga el sendero valle arriba.
+    a: Tome el autobús de la línea 3 de Metro en dirección a Sumner y bájese en el centro de Redcliffs. Desde allí, suba a pie hasta Barnett Park y siga el sendero valle arriba.
   - q: ¿Cuánto dura el paseo?
     a: La mayoría de la gente dedica entre 45 minutos y una hora a la ida y vuelta, incluido el rato en la cueva. La subida es corta y bastante suave, aunque el firme es de tierra y piedra irregular.
   - q: ¿Está abierto el sendero y es seguro desde los terremotos?
@@ -39,7 +39,7 @@ Una vez bajo el saliente, el ruido del tráfico de Main Road prácticamente desa
 
 ## Cómo llegar a Redcliffs y al sendero
 
-Redcliffs se encuentra en la carretera de la costa entre Ferrymead y Sumner, a unos 20–25 minutos en coche del centro de la ciudad. El autobús de la línea Purple de Metro recorre Main Road en dirección a Sumner. Bájese en el centro de Redcliffs y suba a pie hasta el parque.
+Redcliffs se encuentra en la carretera de la costa entre Ferrymead y Sumner, a unos 20–25 minutos en coche del centro de la ciudad. El autobús de la línea 3 de Metro, antes llamada Purple Line, recorre Main Road en dirección a Sumner. Bájese en el centro de Redcliffs y suba a pie hasta el parque.
 
 Si va en coche, aparque en la calle cerca de la entrada del parque y no bloquee los accesos de los vecinos, ya que se trata de calles residenciales tranquilas. Desde el parque, la subida hasta la cueva es corta, por lo que la ida y vuelta resulta sencilla.
 

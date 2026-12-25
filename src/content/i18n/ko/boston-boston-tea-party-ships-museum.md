@@ -1,13 +1,13 @@
 ---
 lang: ko
 slug: boston-boston-tea-party-ships-museum
-srcHash: '141ac31e1fee'
+srcHash: '02bd20d03b3c'
 title: '보스턴 티 파티 십스 & 뮤지엄(Boston Tea Party Ships & Museum): 여행 가이드'
 description: 사우스 스테이션(South Station) 바로 뒤, 포트 포인트 채널(Fort Point Channel)에 정박한 보스턴 티 파티 십스 & 뮤지엄, 주소는 306 Congress St이며 관람에는 60~90분 정도를 예상하세요.
 quickAnswer: 사우스 스테이션(South Station) 바로 뒤, 포트 포인트 채널(Fort Point Channel)에 정박한 보스턴 티 파티 십스 & 뮤지엄, 주소는 306 Congress St이며 관람에는 60~90분 정도를 예상하세요. 배우들의 연기, 짧은 영상, 복원된 18세기 선박 두 척, 티룸까지 이어지는 가이드 동반의 시간 예약제 체험이므로 온라인으로 미리 시간대를 예약해두는 것이 좋습니다. 보스턴에서 가장 많이 찾는 명소 중 하나라 주말 낮 시간대는 매진되기 일쑤입니다. 단체 관광객이 가장 몰리는 시간을 피하려면 개장 직후나 늦은 오후에 방문하세요.
 faq:
   - q: 보스턴 티 파티 십스 & 뮤지엄(Boston Tea Party Ships & Museum)까지 대중교통으로 어떻게 가나요?
-    a: 레드 라인(Red Line, 또는 실버 라인/오렌지 라인)을 타고 사우스 스테이션(South Station)에서 내린 뒤, 콩그레스 스트리트 브리지(Congress Street Bridge)에 있는 306 Congress St까지 도보 약 5분이면 도착합니다.
+    a: 레드 라인(Red Line)이나 실버 라인(Silver Line)을 타고 사우스 스테이션(South Station)에서 내립니다. 오렌지 라인(Orange Line)을 이용한다면 다운타운 크로싱역에서 레드 라인으로 갈아타시면 됩니다. 사우스 스테이션에서 콩그레스 스트리트 브리지(Congress Street Bridge)에 있는 306 Congress St까지 도보 약 5분이면 도착합니다.
   - q: 관람 시간은 얼마나 잡아야 하나요?
     a: 60~90분을 예상하세요. 도입 영상, 갑판 위 재연, 전시 관람, 티룸까지 정해진 순서로 진행되는 가이드 동반 체험이라 잠깐 훑어보는 곳이 아닙니다.
   - q: 티켓을 미리 예약해야 하나요?
@@ -26,7 +26,7 @@ faq:
 
 ## 가는 방법
 
-박물관은 포트 포인트 채널(Fort Point Channel) 위 콩그레스 스트리트 브리지(Congress Street Bridge)에 위치한 306 Congress St에 있으며, 사우스 스테이션(South Station)에서 도보 5분 거리입니다. 사우스 스테이션은 레드 라인(Red Line)은 물론 암트랙(Amtrak)과 통근철도(commuter rail)도 이용할 수 있는 곳입니다. 실버 라인(Silver Line)이나 오렌지 라인(Orange Line)을 이용해도 사우스 스테이션이 가장 편리한 환승 거점입니다. 프리덤 트레일(Freedom Trail)이나 퍼네일 홀(Faneuil Hall) 쪽에서 온다면 그린웨이(Greenway)를 따라 남쪽으로 평지길 15\~20분이면 도착합니다. 전용 주차장은 없으므로, 차로 이동한다면 사우스 스테이션과 시포트(Seaport) 인근 주차장을 이용하는 것이 현실적입니다.
+박물관은 포트 포인트 채널(Fort Point Channel) 위 콩그레스 스트리트 브리지(Congress Street Bridge)에 위치한 306 Congress St에 있으며, 사우스 스테이션(South Station)에서 도보 5분 거리입니다. 사우스 스테이션에서는 레드 라인(Red Line)과 실버 라인(Silver Line)은 물론 암트랙(Amtrak)과 통근철도(commuter rail)도 이용할 수 있습니다. 오렌지 라인(Orange Line)을 타고 온다면 다운타운 크로싱역에서 레드 라인으로 갈아타면 됩니다. 프리덤 트레일(Freedom Trail)이나 퍼네일 홀(Faneuil Hall) 쪽에서 온다면 그린웨이(Greenway)를 따라 남쪽으로 평지길 15\~20분이면 도착합니다. 전용 주차장은 없으므로, 차로 이동한다면 사우스 스테이션과 시포트(Seaport) 인근 주차장을 이용하는 것이 현실적입니다.
 
 ## 볼거리와 즐길 거리
 

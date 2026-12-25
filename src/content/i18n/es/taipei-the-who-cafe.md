@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: taipei-the-who-cafe
-srcHash: '37137c05d19e'
+srcHash: 'c9a308311fde'
 title: 'The Who Cafe: Guía de viaje de Taipéi'
-description: The Who Cafe es una cafetería de dos plantas repleta de plantas, escondida al subir una escalera en Lishui Street, en el distrito de Da'an, a cinco minutos a pie del metro Dongmen (Salida 5, Líneas 3 y 6).
-quickAnswer: The Who Cafe es una cafetería de dos plantas repleta de plantas, escondida al subir una escalera en Lishui Street, en el distrito de Da'an, a cinco minutos a pie del metro Dongmen (Salida 5, Líneas 3 y 6). Ve un día de semana a media mañana para conseguir un asiento junto a la ventana y un servicio sin prisas; los fines de semana después del almuerzo se llena bastante, ya que es un local conocido con una calificación de 4.7 basada en más de 1,400 reseñas. Reserva entre 1 y 2 horas, se aceptan tanto efectivo como tarjeta, y espera hacer fila si llegas sin plan un sábado por la tarde.
+description: The Who Cafe es una cafetería de dos plantas repleta de plantas, escondida al subir una escalera en Lishui Street, en el distrito de Da'an, a cinco minutos a pie del metro Dongmen (Salida 5, Líneas Roja y Naranja).
+quickAnswer: The Who Cafe es una cafetería de dos plantas repleta de plantas, escondida al subir una escalera en Lishui Street, en el distrito de Da'an, a cinco minutos a pie del metro Dongmen (Salida 5, Líneas Roja y Naranja). Ve un día de semana a media mañana para conseguir un asiento junto a la ventana y un servicio sin prisas; los fines de semana después del almuerzo se llena bastante, ya que es un local conocido con una calificación de 4.7 basada en más de 1,400 reseñas. Reserva entre 1 y 2 horas, se aceptan tanto efectivo como tarjeta, y espera hacer fila si llegas sin plan un sábado por la tarde.
 faq:
   - q: ¿Cómo llego a The Who Cafe en metro?
-    a: Toma la estación Dongmen (Línea 3 Xindian / Línea 6 Zhonghe–Xinlu) y usa la Salida 5. Son unos 5 a 8 minutos caminando por las calles residenciales del distrito de Da'an hasta llegar a Lishui St.
+    a: Toma la Línea Roja (Tamsui-Xinyi) o la Línea Naranja (Zhonghe-Xinlu) hasta la estación Dongmen y usa la Salida 5. Son unos 5 a 8 minutos caminando por las calles residenciales del distrito de Da'an hasta llegar a Lishui St.
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
     a: Las mañanas de días de semana, especialmente justo después de la apertura y antes del mediodía, son las más tranquilas. Las tardes de fin de semana reciben la mayor afluencia de gente para el brunch, así que evita llegar después del mediodía el sábado o el domingo si quieres una mesa sin esperar.
   - q: ¿Cuánto debo presupuestar y cómo se paga?
@@ -26,7 +26,7 @@ Este es The Who Cafe, un referente del distrito de Da'an que ha construido su re
 
 ## Cómo llegar
 
-La cafetería se encuentra en el segundo piso de 2-1 Lishui St, en el distrito de Da'an, uno de los barrios centrales más verdes y residenciales de Taipéi, conocido por sus calles arboladas y su cercanía al Da'an Forest Park. La parada de metro más cercana es la estación Dongmen, en las líneas Zhonghe–Xinlu (Naranja, Línea 6) y Xindian (Verde, Línea 3); toma la Salida 5 y camina entre cinco y ocho minutos por calles tranquilas.
+La cafetería se encuentra en el segundo piso de 2-1 Lishui St, en el distrito de Da'an, uno de los barrios centrales más verdes y residenciales de Taipéi, conocido por sus calles arboladas y su cercanía al Da'an Forest Park. La parada de metro más cercana es la estación Dongmen, donde se cruzan la Línea Roja (Tamsui-Xinyi) y la Línea Naranja (Zhonghe-Xinlu); toma la Salida 5 y camina entre cinco y ocho minutos por calles tranquilas.
 
 Si vienes desde los puestos de comida de Yongkang Street o la zona del mercado nocturno de Shida, es un paseo sencillo de 15 minutos, lo que la convierte en una parada natural para incluir en una mañana explorando las callejuelas de Da'an, más que en un destino que planeas para todo el día.
 

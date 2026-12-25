@@ -46,7 +46,7 @@ tags:
 quickAnswer: Plan on 60–90 minutes at the Boston Tea Party Ships & Museum, docked at 306 Congress St on the Fort Point Channel, right behind South Station. It's a guided, timed-entry experience (actors, a short film, two reconstructed 18th-century ships, and a tearoom), so book your slot online in advance. This is one of Boston's most-visited attractions and midday slots on weekends sell out. Arrive right at opening or in late afternoon to avoid the thickest crowds of tour groups.
 faq:
   - q: How do I get to the Boston Tea Party Ships & Museum by public transit?
-    a: Take the Red Line (or Silver Line/Orange Line) to South Station, then walk about five minutes to 306 Congress St on the Congress Street Bridge.
+    a: Take the Red Line or the Silver Line to South Station (from the Orange Line, change to the Red Line at Downtown Crossing), then walk about five minutes to 306 Congress St on the Congress Street Bridge.
   - q: How long should I plan for the visit?
     a: Budget 60–90 minutes. It's a guided, staged experience with a fixed sequence (intro film, ship deck reenactment, exhibits, tea room), not a quick walk-through.
   - q: Do I need to book tickets in advance?
@@ -57,7 +57,7 @@ faq:
     a: The Boston Children's Museum is two minutes away on the same channel, and the Rose Kennedy Greenway, Faneuil Hall, and the New England Aquarium are all within a 15–20 minute walk.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-28'
+updatedDate: '2026-12-25'
 ---
 
 ## Why go
@@ -68,7 +68,7 @@ Actors in tricorn hats and rough wool coats meet you at the gangplank in charact
 
 ## Getting there
 
-The museum sits at 306 Congress St, on the Congress Street Bridge over Fort Point Channel, a five-minute walk from South Station, itself served by the Red Line, and by Amtrak and commuter rail. If you're coming via the Silver Line or Orange Line, South Station is still your easiest hub. Coming from the Freedom Trail or Faneuil Hall, it's a flat 15–20 minute walk south along the Greenway.
+The museum sits at 306 Congress St, on the Congress Street Bridge over Fort Point Channel, a five-minute walk from South Station, itself served by the Red and Silver Lines, and by Amtrak and commuter rail. From the Orange Line, change to the Red Line at Downtown Crossing. Coming from the Freedom Trail or Faneuil Hall, it's a flat 15–20 minute walk south along the Greenway.
 
 There's no dedicated parking lot; nearby garages around South Station and the Seaport are the practical option if you're driving in.
 

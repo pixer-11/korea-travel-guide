@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: bordeaux-musee-d-aquitaine
-srcHash: '0e619b00b44a'
+srcHash: '7c682b316e89'
 title: 'Museo de Aquitania: Guía de viaje de Burdeos (4,5★)'
 description: 'El Museo de Aquitania se encuentra en el Cours Pasteur de Burdeos, en el lado universitario del centro, cerca del jardín botánico. 4,5★ (4.946 opiniones): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Museo de Aquitania se encuentra en el Cours Pasteur de Burdeos, en el lado universitario del centro, cerca del jardín botánico. Cierra los lunes y el resto de la semana abre de 11:00 a 18:00, con más afluencia los fines de semana entre las 13:00 y las 18:00, así que lo mejor es visitarlo un día de semana por la mañana. Conviene reservar dos horas para recorrer 25.000 años de historia regional, desde las herramientas prehistóricas hasta la trata transatlántica de esclavos y la riqueza vinícola de Burdeos en el siglo XVIII.
 faq:
   - q: ¿Cómo se llega al Museo de Aquitania?
-    a: Está en el número 20 del Cours Pasteur, en el centro de Burdeos, a poca distancia a pie de la Place de la Victoire, y se puede llegar en las líneas de tranvía B y C.
+    a: Está en el número 20 del Cours Pasteur, en el centro de Burdeos, justo al lado de la parada Musée d'Aquitaine de la línea B del tranvía.
   - q: ¿Cuál es el horario de apertura?
     a: De martes a domingo, de 11:00 a 18:00. Cierra todo el día los lunes.
   - q: ¿Cuándo hay menos gente?
@@ -28,7 +28,7 @@ Una sección independiente de etnografía reúne objetos de África, Oceanía y 
 
 ## Cómo llegar y cómo entrar
 
-El museo está en el número 20 del Cours Pasteur, a cinco minutos a pie de la Place de la Victoire y de las paradas de tranvía allí situadas (líneas B y C). Ocupa un antiguo edificio universitario, por lo que la entrada resulta más solemne que la de un museo convencional: antes de llegar a la taquilla se atraviesa un patio de piedra.
+El museo está en el número 20 del Cours Pasteur, justo al lado de la parada Musée d'Aquitaine de la línea B del tranvía y a menos de diez minutos a pie de la Place de la Victoire. Ocupa un antiguo edificio universitario, por lo que la entrada resulta más solemne que la de un museo convencional: antes de llegar a la taquilla se atraviesa un patio de piedra.
 
 - Cerrado los lunes
 - Abierto de martes a domingo, de 11:00 a 18:00

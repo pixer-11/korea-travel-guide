@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: dubai-al-khayma-heritage-restaurant
-srcHash: 'c7f0b0598dc1'
+srcHash: '2f0a3c522da8'
 title: 'Restaurante Al Khayma Heritage: dónde comer en Dubái'
 description: Cerca de Al Souq Al Kabeer, en el Barrio Histórico de Al Fahidi, el restaurante Al Khayma Heritage sirve clásicos emiratíes como el machboos, el harees y el luqaimat en un patio con aire de jaima beduina.
 quickAnswer: Cerca de Al Souq Al Kabeer, en el Barrio Histórico de Al Fahidi, el restaurante Al Khayma Heritage sirve clásicos emiratíes como el machboos, el harees y el luqaimat en un patio con aire de jaima beduina. Es un lugar muy popular y bien valorado (4,9 de nota, con cerca de 18.000 reseñas) y de precio medio, así que conviene llegar temprano o reservar con antelación, sobre todo para la cena. Calcula entre 60 y 90 minutos y combina la visita con un paseo por los callejones de Al Fahidi o con el cercano Museo del Fuerte Al Fahidi (Al Fahidi Fort Museum), que reabrió en noviembre de 2026.
 faq:
   - q: ¿Cómo llego al restaurante Al Khayma Heritage sin coche?
-    a: Toma la Línea Verde del Metro de Dubái hasta la estación Al Fahidi y desde allí camina unos 10-15 minutos por el Barrio Histórico de Al Fahidi; también puedes cruzar en abra (ferry tradicional) desde Deira hasta un muelle cercano en Bur Dubái.
+    a: Toma la Línea Verde del Metro de Dubái hasta la estación Sharaf DG, llamada Al Fahidi hasta 2020, y desde allí camina unos 10-15 minutos por el Barrio Histórico de Al Fahidi; también puedes cruzar en abra (ferry tradicional) desde Deira hasta un muelle cercano en Bur Dubái.
   - q: ¿Es caro?
     a: 'Es de precio medio (nivel 2 de 4): más caro que una cafetería informal, pero muy por debajo de un restaurante de alta cocina, en línea con su carta de cocina emiratí casera y su ambiente.'
   - q: ¿Necesito reservar?
@@ -28,7 +28,7 @@ Con una nota de 4,9 sobre unas 17.700 reseñas, no se trata de un descubrimiento
 
 ## Cómo llegar
 
-La dirección del restaurante es 79 Al Mussallah Road, Al Souq Al Kabeer, Al Fahidi, dentro del barrio histórico, en el lado de Bur Dubái del Dubai Creek. La parada de metro más cercana es la estación Al Fahidi, en la Línea Verde; desde allí se puede caminar unos 10-15 minutos por los callejones de tonos arena del barrio histórico, o tomar un taxi corto si se llega directamente desde la Línea Roja a través del intercambiador de BurJuman.
+La dirección del restaurante es 79 Al Mussallah Road, Al Souq Al Kabeer, Al Fahidi, dentro del barrio histórico, en el lado de Bur Dubái del Dubai Creek. La parada más cercana del metro de Dubái es la estación Sharaf DG de la Línea Verde, llamada Al Fahidi hasta 2020; desde allí se puede caminar unos 10-15 minutos por los callejones de tonos arena del barrio histórico, o tomar un taxi corto si se llega directamente desde la Línea Roja a través del intercambiador de BurJuman.
 
 Si se viene desde Deira, cruzar el Creek en abra (el ferry tradicional) hasta el muelle de Al Seef o Al Ghubaiba, en Bur Dubái, es una alternativa pintoresca y económica al taxi que además deja muy cerca a pie. El aparcamiento en el barrio histórico es limitado y en su mayoría en la calle, así que durante el día la opción más segura es combinar metro y caminata.
 

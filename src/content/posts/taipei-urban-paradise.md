@@ -13,10 +13,10 @@ heroImage:
 tags:
   - taipei
   - new & trending
-quickAnswer: URBAN PARADISE is a boutique buffet restaurant inside the Breeze Song Gao mall in Taipei's Xinyi District, opened in 2025 and built around the idea of a "gastropub-buffet" reimagined as an urban oasis — think lush greenery, bar-style counters and open-format dining stations rather than steam-table trays. It sits a short walk from Taipei City Hall MRT station (Blue Line/Bamboo Line), making it an easy add-on to a Xinyi shopping or Taipei 101 day. Because it's new and trending, book ahead and double-check current hours and reservation policy directly with Breeze before you go.
+quickAnswer: URBAN PARADISE is a boutique buffet restaurant inside the Breeze Song Gao mall in Taipei's Xinyi District, opened in 2025 and built around the idea of a "gastropub-buffet" reimagined as an urban oasis — think lush greenery, bar-style counters and open-format dining stations rather than steam-table trays. It sits a short walk from Taipei City Hall MRT station (Blue Line), making it an easy add-on to a Xinyi shopping or Taipei 101 day. Because it's new and trending, book ahead and double-check current hours and reservation policy directly with Breeze before you go.
 faq:
   - q: How do I get to URBAN PARADISE by MRT?
-    a: Take the Blue Line (Bamboo Line/Banqiao–Nangang Line) to Taipei City Hall Station, then walk a few minutes into the Breeze Song Gao complex in Xinyi District, where the restaurant is located.
+    a: Take the Blue Line (Bannan Line) to Taipei City Hall Station, then walk a few minutes into the Breeze Song Gao complex in Xinyi District, where the restaurant is located.
   - q: Do I need a reservation?
     a: It's strongly recommended. As a recently opened, trending boutique buffet, seatings can fill up, especially evenings and weekends. Book through Breeze's official channels before you go.
   - q: How much does it cost?
@@ -27,6 +27,7 @@ faq:
     a: You're a short walk from Taipei 101, the wider Xinyi shopping district, and the Xiangshan (Elephant Mountain) hiking trail — all easy to combine with a meal here.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-25'
 ---
 
 ## Why go
@@ -37,7 +38,7 @@ Inside Breeze Song Gao, one of the group's flagship Xinyi properties, the space 
 
 ## Getting there
 
-The restaurant sits inside Breeze Song Gao, part of the dense cluster of malls, office towers and residential blocks that make up Xinyi District, Taipei's civic and commercial core. The closest MRT stop is Taipei City Hall Station on the Blue Line (Bamboo Line/Banqiao–Nangang Line), a walkable few minutes from most Breeze entrances. If you're coming from Taipei 101 or the Xinyi shopping strip, you can comfortably walk the whole stretch, Xinyi is flat, well-lit, and built for foot traffic between malls.
+The restaurant sits inside Breeze Song Gao, part of the dense cluster of malls, office towers and residential blocks that make up Xinyi District, Taipei's civic and commercial core. The closest MRT stop is Taipei City Hall Station on the Blue Line (Bannan Line), a walkable few minutes from most Breeze entrances. If you're coming from Taipei 101 or the Xinyi shopping strip, you can comfortably walk the whole stretch, Xinyi is flat, well-lit, and built for foot traffic between malls.
 
 Grab an exit that puts you on the Songgao Road or Songzhi Road side of the station and follow signage into the Breeze complex; mall directories at the entrance will point you to the correct floor.
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: munich-english-garden
-srcHash: 'd528214e82b6'
+srcHash: '60be95010a76'
 title: 'Jardín Inglés: guía de viaje de Múnich (4.7★)'
 description: Al norte del casco antiguo de Múnich, entre Schwabing y el Isar, se extiende el Jardín Inglés (Englischer Garten), un inmenso parque del siglo XVIII que alberga la ola surfeable del Eisbach, la cervecería al aire libre de la Torre China y el Seehaus, a orillas del lago. Con 4.7★ (69,743 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: Al norte del casco antiguo de Múnich, entre Schwabing y el Isar, se extiende el Jardín Inglés (Englischer Garten), un inmenso parque del siglo XVIII. En su interior se encuentran la ola surfeable del Eisbach, la cervecería al aire libre de la Torre China y el Seehaus, junto al lago. Los fines de semana, la franja más tranquila va de 7am a 8am, mientras que entre las 11am y las 9pm hay mucha afluencia. Conviene, por tanto, madrugar si se quieren disfrutar los senderos y las vistas desde el Monopteros. Para llegar a la zona central del parque, lo más práctico es bajarse en las estaciones Universität o Giselastraße de las líneas U3/U6; al extremo sur se puede ir a pie desde Odeonsplatz.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Jardín Inglés?
     a: Los fines de semana, la franja con menos gente va de 7am a 8am, y la de mayor afluencia, de 11am a 9pm. Por eso, si desea pasear por senderos vacíos y tener el Monopteros para usted solo, le conviene madrugar. Si solo puede ir por la tarde, diríjase a la zona situada al norte del Kleinhesseloher See.
   - q: ¿Cómo se llega al Jardín Inglés en U-Bahn?
-    a: 'Para ir a la zona central del parque y a la Torre China, tome la U3/U6 hasta Universität o Giselastraße. La ola del Eisbach queda en el extremo sur: hasta allí puede ir a pie desde Odeonsplatz atravesando el Hofgarten, o bien tomar el tranvía 18 o el autobús 100 hasta la parada Nationalmuseum/Haus der Kunst. Para el lago, la estación más cómoda es Münchner Freiheit.'
+    a: 'Para ir a la zona central del parque y a la Torre China, tome la U3/U6 hasta Universität o Giselastraße. La ola del Eisbach queda en el extremo sur: hasta allí puede ir a pie desde Odeonsplatz atravesando el Hofgarten, o bien tomar el tranvía 16 o el autobús 100 hasta la parada Nationalmuseum/Haus der Kunst. Para el lago, la estación más cómoda es Münchner Freiheit.'
   - q: ¿Cuánto tiempo hay que dedicar al Jardín Inglés?
     a: Medio día basta para recorrer a pie el trayecto que va de los surfistas del Eisbach al Monopteros, la Torre China y el Seehaus, junto al lago, con una parada en alguna cervecería al aire libre. Si además quiere conocer la mitad norte, más tranquila, resulta más sensato alquilar una bicicleta y reservar el día entero, ya que el parque cuenta con 78km de caminos.
   - q: ¿Se puede nadar en el Eisbach?
@@ -75,7 +75,7 @@ Los caminos son compartidos y los ciclistas circulan deprisa. Camine por un late
 
 El parque cuenta con numerosas entradas. Estas son las más prácticas:
 
-- **Extremo sur y ola del Eisbach:** desde Odeonsplatz (U3/U4/U5/U6), un paseo de 10–15 minutos a través del Hofgarten. También puede tomar el tranvía 18 o el autobús 100 hasta la parada Nationalmuseum/Haus der Kunst.
+- **Extremo sur y ola del Eisbach:** desde Odeonsplatz (U3/U4/U5/U6), un paseo de 10–15 minutos a través del Hofgarten. También puede tomar el tranvía 16 o el autobús 100 hasta la parada Nationalmuseum/Haus der Kunst.
 - **Zona central, Monopteros y Torre China:** U3/U6 hasta Universität o Giselastraße y, desde allí, unos 10 minutos a pie hacia el este por Schwabing.
 - **Kleinhesseloher See y Seehaus:** U3/U6 hasta Münchner Freiheit y, desde allí, a pie hacia el este.
 

@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: goyang-ilsan-lake-park
-srcHash: '6e388ef37ac7'
+srcHash: '18909417ce60'
 title: 'Parque del Lago de Ilsan: guía de viaje por Goyang'
 description: 'El Parque del Lago de Ilsan (일산호수공원), en el distrito de Ilsandong-gu de Goyang, es el mayor parque con lago artificial de Corea: cuenta con una senda circular de 8,5 km, jardines, esculturas, un pequeño zoológico y una fuente musical junto al agua.'
 quickAnswer: 'El Parque del Lago de Ilsan (일산호수공원), en el distrito de Ilsandong-gu de Goyang, es el mayor parque con lago artificial de Corea: cuenta con una senda circular de 8,5 km, jardines, esculturas, un pequeño zoológico y una fuente musical junto al agua. Conviene ir temprano por la mañana entre semana para evitar a los corredores y las multitudes de los festivales, y reservar medio día para recorrer el lago, disfrutar de las exhibiciones florales y, después, acercarse a las calles comerciales cercanas de Lafesta o Western Dom.'
 faq:
   - q: ¿Cómo llego al Parque del Lago de Ilsan en metro?
-    a: Toma la Línea 3 del metro de Seúl hasta la estación de Jeongbalsan (Jeongbalsan Station) para acceder por las entradas del noreste, o hasta la estación de Baengma (Baengma Station) para el lado sur, cerca del jardín de rosas. Desde ambas estaciones, el agua queda a unos 10 minutos caminando.
+    a: Toma la Línea 3 del metro de Seúl hasta la estación de Jeongbalsan (Jeongbalsan Station), a unos 10 minutos a pie de la orilla del lago. Para ir al extremo sureste del parque, también puedes bajarte en la estación de Madu (Madu Station), una parada más cerca de Seúl, y caminar unos 15 minutos.
   - q: ¿Cuánto tiempo debería dedicarle a la visita?
     a: Conviene reservar al menos 2 horas para completar el sendero perimetral de 8,5 km a paso normal, o medio día si se quiere disfrutar con calma del jardín de esculturas, el zoológico y el paseo de madera entre los juncos.
   - q: ¿Cuál es el mejor momento para visitarlo sin multitudes?
@@ -28,7 +28,7 @@ Las familias acuden por los parques infantiles y los botes de pedales, los fotó
 
 ## Cómo llegar
 
-El parque se encuentra en Ilsandong-gu, en 595 Hosu-ro. La forma más sencilla de llegar es bajarse en la estación de Jeongbalsan (Jeongbalsan Station), en la Línea 3 del metro de Seúl: caminando hacia el lago, se llega al borde noreste del parque en unos diez minutos. La estación de Baengma (Baengma Station), también en la Línea 3, deja más cerca de las entradas del sur, junto al jardín de rosas. Desde el centro de Seúl, hay que calcular entre 45 minutos y una hora de trayecto puerta a puerta.
+El parque se encuentra en Ilsandong-gu, en 595 Hosu-ro. La forma más sencilla de llegar es bajarse en la estación de Jeongbalsan (Jeongbalsan Station), en la Línea 3 del metro de Seúl: caminando hacia el lago, se llega al borde noreste del parque en unos diez minutos. La estación de Madu (Madu Station), una parada más cerca de Seúl en la misma línea, es otra opción para llegar al extremo sureste del parque. Desde el centro de Seúl, hay que calcular entre 45 minutos y una hora de trayecto puerta a puerta.
 
 Una vez dentro, el parque es plano y fácil de recorrer a pie o en bicicleta alquilada; dar una vuelta completa al sendero perimetral toma alrededor de dos horas para la mayoría de quienes caminan, aunque los puentes internos permiten atajar si se busca un recorrido más corto.
 

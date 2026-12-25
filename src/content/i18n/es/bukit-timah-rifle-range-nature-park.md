@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: bukit-timah-rifle-range-nature-park
-srcHash: '059b6e14cd62'
+srcHash: '352bf68d5cfc'
 title: 'Rifle Range Nature Park: guía de viaje de Bukit Timah (4.7★)'
 description: 'Rifle Range Nature Park se encuentra junto a Rifle Range Road, en Bukit Timah, pegado al borde occidental de la Reserva Natural de Bukit Timah, y abre todos los días de 7am a 7pm. 4.7★ (1,085 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: Rifle Range Nature Park se encuentra junto a Rifle Range Road, en Bukit Timah, pegado al borde occidental de la Reserva Natural de Bukit Timah, y abre todos los días de 7am a 7pm. Para los estándares de los parques de Singapur, es realmente tranquilo, sobre todo entre semana de 7am a 8am, así que conviene llegar temprano si se quieren las pasarelas sin nadie más alrededor. Las mañanas de fin de semana, de 8am a 1pm, son cuando llega más gente, en su mayoría corredores y familias que se dirigen hacia la reserva.
 faq:
   - q: ¿Cómo llego a Rifle Range Nature Park sin auto?
-    a: Hay que tomar la Downtown Line hasta la estación Hillview MRT y luego caminar unos 15-20 minutos por Hillview Road y Rifle Range Road hasta la entrada.
+    a: Hay que tomar la Downtown Line hasta la estación de MRT Beauty World y salir por la salida A. Desde la cuarta planta de Beauty World Centre, un puente peatonal conduce a Rambai Boardwalk, la pasarela elevada que se adentra en el parque.
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
     a: Entre semana, de 7am a 8am, es el momento más calmado. Los fines de semana, de 8am a 1pm, es cuando hay más gente, así que conviene evitar ese horario si se buscan senderos vacíos.
   - q: ¿Cuánto tiempo debo reservar para la visita?
@@ -26,7 +26,7 @@ Esa historia todavía se puede ver si uno sabe dónde mirar. La antigua cantera 
 
 La dirección del parque es simplemente Rifle Range Rd, Singapore 589322, y la entrada es fácil de pasar por alto si se conduce a cierta velocidad. Hay un pequeño estacionamiento cerca de la entrada, aunque se llena rápido los fines de semana.
 
-El transporte público también funciona bien: la estación de MRT más cercana es Hillview, en la Downtown Line, desde donde hay una caminata de unos 15 a 20 minutos por Hillview Road y luego por Rifle Range Road. Los taxis y las aplicaciones de transporte privado pueden dejar a los pasajeros directamente en la puerta de entrada.
+El transporte público también funciona bien: la estación de MRT más cercana es Beauty World, en la Downtown Line. Hay que salir por la salida A y subir a la cuarta planta de Beauty World Centre, donde un puente peatonal conduce a Rambai Boardwalk, la pasarela elevada que se adentra en el parque. Los taxis y las aplicaciones de transporte privado pueden dejar a los pasajeros directamente en la puerta de entrada.
 
 ## Qué se ve realmente desde la pasarela
 
@@ -55,7 +55,7 @@ Es recomendable usar calzado adecuado para caminar, no sandalias. La pasarela en
 
 ## Cómo integrarse en la pasarela
 
-Este no es un parque con puestos de comida, vendedores ni nada para comprar, así que no hay propinas ni transacciones que gestionar. Conviene llevar agua y snacks propios; las tiendas más cercanas están de vuelta hacia la estación Hillview MRT.
+Este no es un parque con puestos de comida, vendedores ni nada para comprar, así que no hay propinas ni transacciones que gestionar. Conviene llevar agua y snacks propios; las tiendas más cercanas están en los alrededores de la estación de MRT Beauty World.
 
 Como todavía pasa relativamente desapercibido en comparación con la entrada principal de Bukit Timah, aquí no se encuentran grandes grupos turísticos, sino sobre todo corredores locales, observadores de aves con teleobjetivos largos y familias con niños pequeños en los tramos planos de la pasarela. Conviene mantener el silencio cerca de los estanques si se quiere avistar fauna, y no se debe alimentar a los macacos: además de estar mal visto, es la forma más rápida de que roben los snacks.
 

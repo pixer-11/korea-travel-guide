@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: osaka-osaka-castle
-srcHash: '15ce4b35110d'
+srcHash: 'abbe6ef849f6'
 title: 'Castillo de Osaka: Guía de viaje'
 description: Lo mejor es visitar el Castillo de Osaka por la mañana (las puertas abren alrededor de las 9:00) para evitar el calor y las multitudes; con 2-3 horas es suficiente para recorrer el parque, el museo de la torre principal y los fosos y muros de piedra.
 quickAnswer: Lo mejor es visitar el Castillo de Osaka por la mañana (las puertas abren alrededor de las 9:00) para evitar el calor y las multitudes; con 2-3 horas es suficiente para recorrer el parque, el museo de la torre principal y los fosos y muros de piedra. Las estaciones más cercanas son Osakajokoen (línea circular JR Osaka Loop Line) y Tanimachi 4-chome (líneas de metro Chuo/Tanimachi), ambas a unos 10-15 minutos a pie de la torre. La entrada al recinto del castillo es gratuita; solo la torre principal (donde está el museo) cobra una tarifa reducida y accesible, así que conviene confirmar el precio actual antes de ir.
@@ -31,8 +31,8 @@ Con una calificación de 4.4 basada en casi 98,000 reseñas, es uno de los lugar
 El castillo se encuentra en el distrito de Chuo, en 1-1 Ōsakajō, y varias estaciones lo dejan a poca distancia caminando:
 
 - **Estación Osakajokoen** (línea circular JR Osaka Loop Line): la más cercana, a unos 10-15 minutos a pie por el acceso norte del parque.
-- **Estación Tanimachi 4-chome** (líneas de metro Tanimachi y Chuo de Osaka): tomando la salida cercana al lado oeste del castillo, queda a unos 10 minutos a pie de la torre principal.
-- **Estación Morinomiya** (línea circular JR / línea de metro Nagahoribashi de Osaka): la caminata es algo más larga desde el lado sur, útil si se combina la visita con los complejos comerciales de Morinomiya.
+- **Estación Tanimachi 4-chome** (líneas de metro Tanimachi y Chuo de Osaka): tomando la salida cercana al lado oeste del castillo, queda a unos 15 minutos a pie de la torre principal.
+- **Estación Morinomiya** (línea circular JR / líneas de metro Chuo y Nagahori Tsurumi-ryokuchi de Osaka): la caminata es algo más larga desde el lado sur, útil si se combina la visita con los complejos comerciales de Morinomiya.
 
 Si se llega desde la estación de Osaka (Umeda), la opción más sencilla suele ser tomar la línea circular directa hasta Osakajokoen, con un trayecto de unos 15-20 minutos.
 

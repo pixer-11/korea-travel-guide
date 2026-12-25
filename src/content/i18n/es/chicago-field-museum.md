@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: chicago-field-museum
-srcHash: 'd679af0d37d9'
+srcHash: '8904f5a3a057'
 title: 'Field Museum: Guía de viaje de Chicago (4,7★)'
 description: 'Llega al Field Museum justo a la apertura (9am) un día entre semana y tendrás a Sue la T. rex casi para ti solo. 4,7★ (32.564 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: Llega al Field Museum justo a la apertura (9am) un día entre semana y tendrás casi para ti solo a Sue la T. rex, las tumbas egipcias y las salas de taxidermia, antes de que se llenen los grupos turísticos. Calcula entre tres y cuatro horas, más si viajas con niños que quieran recorrer con calma el DNA Discovery Center y la exhibición del Antiguo Egipto. Los fines de semana la afluencia se dispara entre las 11am y las 4pm, así que conviene llegar justo a las 9am o pasar después de las 4pm para moverte a tu propio ritmo.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Cuánto tiempo conviene reservar para la visita?
     a: La mayoría de los visitantes necesita entre tres y cuatro horas para recorrer con calma las salas principales; hay que sumar tiempo extra si además se visita alguna exhibición especial con entrada aparte.
   - q: ¿Cómo llegar al Field Museum sin auto?
-    a: Toma las líneas Red, Orange o Green de la CTA hasta la estación Roosevelt, o la parada de Metra en Roosevelt Road, y luego camina unos 15-20 minutos hacia el este cruzando el Museum Campus, o utiliza el autobús gratuito del campus.
+    a: Toma la línea Red, Orange o Green de la CTA hasta la estación Roosevelt y luego camina unos 15 minutos hacia el este o cambia al autobús 146, que va al Museum Campus. En la línea Metra Electric, la parada más cercana es Museum Campus/11th Street, a unos 10 minutos a pie.
 ---
 
 ## Por qué ir
@@ -28,9 +28,9 @@ Un poco más allá, en su propia galería, se encuentra Sue, el esqueleto de T. 
 
 ## Cómo llegar
 
-El museo se encuentra en 1400 S Lake Shore Drive, dentro del Museum Campus de Chicago, compartiendo la franja verde junto al lago con el Shedd Aquarium y el Adler Planetarium. Si te alojas en el centro, el autobús gratuito Museum Campus/CTA #146 o el #130 (de temporada) te dejan cerca de la entrada; si vas en coche, hay un gran estacionamiento de pago justo en el campus, aunque los fines de semana calurosos se llena rápido.
+El museo se encuentra en 1400 S Lake Shore Drive, dentro del Museum Campus de Chicago, compartiendo la franja verde junto al lago con el Shedd Aquarium y el Adler Planetarium. Si te alojas en el centro, el autobús 146 de la CTA o el 130, que solo circula de mediados de mayo al Día del Trabajo (principios de septiembre), te dejan cerca de la entrada; si vas en coche, hay un gran estacionamiento de pago justo en el campus, aunque los fines de semana calurosos se llena rápido.
 
-Tanto la parada de Metra en Roosevelt Road como la estación Roosevelt de las líneas Red, Orange y Green de la CTA quedan a unos 15-20 minutos caminando hacia el este, cruzando el parque. El paseo resulta agradable con buen tiempo, pero menos con el viento de enero que sopla desde el lago, así que conviene reservar un servicio de auto si hace frío.
+Desde la estación Roosevelt, de las líneas Red, Orange y Green de la CTA, hay unos 15 minutos a pie hacia el este, cruzando el parque. El paseo resulta agradable con buen tiempo, pero menos con el viento de enero que sopla desde el lago. El autobús 146 cubre el mismo tramo desde la esquina de State y Roosevelt. La parada de Metra Museum Campus/11th Street queda más cerca, a unos 10 minutos a pie.
 
 ## Qué ver
 

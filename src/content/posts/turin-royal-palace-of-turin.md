@@ -56,26 +56,18 @@ tags:
 quickAnswer: The Royal Palace of Turin (Palazzo Reale di Torino) sits on Piazzetta Reale in the heart of Turin, right next to the Cathedral and Museo Egizio. It's open daily 9am–7pm except Wednesdays, and the calmest window is 9am–10am on weekdays. Weekends stay busy from 10am straight through closing. Budget at least 90 minutes for the state apartments, armory and gardens.
 faq:
   - q: How long should I spend at the Royal Palace of Turin?
-    a: >-
-      Plan for 90 minutes to two hours to cover the state apartments, armory,
-      and Royal Gardens without rushing.
+    a: Plan for 90 minutes to two hours to cover the state apartments, armory, and Royal Gardens without rushing.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekdays between 9am and 10am, right at opening, are consistently the
-      calmest. Weekends stay busy from 10am through closing at 7pm.
+    a: Weekdays between 9am and 10am, right at opening, are consistently the calmest. Weekends stay busy from 10am through closing at 7pm.
   - q: Is the Royal Palace of Turin closed any day of the week?
-    a: 'Yes, it''s closed all day Wednesday. Every other day it runs 9am to 7pm.'
+    a: Yes, it's closed all day Wednesday. Every other day it runs 9am to 7pm.
   - q: How do I get to the Royal Palace of Turin without a car?
-    a: >-
-      Walk about five minutes from Porta Nuova station or ten minutes from Porta
-      Susa metro station, or take tram 4, 13, 15 or 18 to Piazza Castello.
+    a: Walk about 20 minutes from Porta Nuova station up Via Roma, or take tram 13 or 15 to Piazza Castello. Tram 4 stops on the other side of the palace, at Duomo - Musei Reali.
   - q: What's nearby that I can combine with the visit?
-    a: >-
-      The Cathedral of San Giovanni Battista (Shroud of Turin chapel) and the
-      Museo Egizio are both within a short walk of Piazzetta Reale.
+    a: The Cathedral of San Giovanni Battista (Shroud of Turin chapel) and the Museo Egizio are both within a short walk of Piazzetta Reale.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-25'
+updatedDate: '2026-12-25'
 ---
 
 ## Why go
@@ -84,9 +76,9 @@ The Royal Palace of Turin was the seat of the House of Savoy for over two centur
 
 ## Getting there
 
-The palace stands on Piazzetta Reale, right where Turin's grid of arcaded streets opens onto Piazza Castello. It's a flat, five-minute walk from Porta Nuova via Via Roma, or hop the metro to Porta Susa and walk about ten minutes east.
+The palace stands on Piazzetta Reale, right where Turin's grid of arcaded streets opens onto Piazza Castello. It's a flat walk of about 20 minutes from Porta Nuova up Via Roma. Trams 13 and 15 stop at Piazza Castello, and tram 4 stops behind the palace, at Duomo - Musei Reali.
 
-Trams 4, 13, 15 and 18 all stop within a couple of blocks on Via Po or Piazza Castello. There's no dedicated visitor parking at the palace itself. Leave the car in one of the paid garages near Piazza Castello and walk in.
+There's no dedicated visitor parking at the palace itself. Leave the car in one of the paid garages near Piazza Castello and walk in.
 
 ## What to see
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kuala-lumpur-jalinan
-srcHash: 'a8caaf477f70'
+srcHash: '1b013097200a'
 title: 'Jalinan: Guía de viaje de Kuala Lumpur'
 description: Jalinan es una apertura de 2026 en Taman Tun Dr Ismail (TTDI), Kuala Lumpur, del equipo detrás de Fifty Tales, que reinventa platos clásicos malasios como el.
 quickAnswer: Jalinan es una apertura de 2026 en Taman Tun Dr Ismail (TTDI), Kuala Lumpur, del equipo detrás de Fifty Tales, que reinventa platos clásicos malasios como el nasi ulam y el laksa mediante fideos de huevo hechos a mano, junto con cócteles con infusión de ron en hoja de plátano y soda de hojas de curry. Es un lugar para cenar y tomar algo, ideal para una visita nocturna en grupo reducido; conviene reservar con antelación, ya que los detalles y horarios todavía se están consolidando mientras el restaurante se asienta, así que confirma los horarios de apertura actuales y la política de reservas directamente antes de ir.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Dónde está exactamente Jalinan?
     a: Está en Taman Tun Dr Ismail (TTDI), un barrio residencial con una fuerte escena gastronómica en el oeste de Kuala Lumpur, conocido por sus restaurantes y cafés independientes.
   - q: ¿Cómo llego a TTDI sin coche?
-    a: TTDI no está conectado directamente por esta zona con una línea de MRT, así que la mayoría de los visitantes usan Grab o un taxi desde el centro de KL. Calcula unos 20-30 minutos desde zonas como KLCC o Bukit Bintang, más tiempo si hay tráfico.
+    a: Toma la línea Kajang del MRT hasta Taman Tun Dr Ismail y haz el último tramo en un breve viaje en Grab, o ve todo el camino en Grab o taxi desde el centro de KL. En coche, calcula unos 20-30 minutos desde zonas como KLCC o Bukit Bintang, más tiempo si hay tráfico.
   - q: ¿Necesito reservar?
     a: Al tratarse de un restaurante recién abierto y muy popular, se recomienda encarecidamente reservar con antelación. Consulta las redes sociales de Jalinan o contacta directamente con ellos para conocer su proceso de reserva actual antes de ir.
   - q: ¿Qué tipo de comida y bebida sirve Jalinan?
@@ -26,7 +26,7 @@ Fideos de huevo hechos a mano en lugar de arroz en un nasi ulam. Laksa reinventa
 
 ## Cómo llegar
 
-Jalinan se encuentra en Taman Tun Dr Ismail, uno de los enclaves más verdes y residenciales de KL, en el lado oeste de la ciudad, conocido por una densa concentración de restaurantes independientes, panaderías y cafés, en lugar de patios de comida de centros comerciales. TTDI no está directamente conectado por una línea de MRT como sí ocurre con algunos de los polos gastronómicos más nuevos de KL, así que la forma más fiable de llegar es mediante una app de transporte (Grab es prácticamente universal en KL) o en coche. Los locales tratan TTDI como un barrio para ir en auto, y las calles laterales cerca de la vía comercial principal suelen tener espacio, aunque se complica en las noches de fin de semana.
+Jalinan se encuentra en Taman Tun Dr Ismail, uno de los enclaves más verdes y residenciales de KL, en el lado oeste de la ciudad, conocido por una densa concentración de restaurantes independientes, panaderías y cafés, en lugar de patios de comida de centros comerciales. TTDI tiene su propia estación, Taman Tun Dr Ismail, en la línea Kajang del MRT, en el límite del barrio, así que se puede llegar en tren y hacer el último tramo en un breve viaje en Grab. Los locales suelen ir a TTDI en auto y aparcar allí, y las calles laterales cerca de la vía comercial principal suelen tener espacio, aunque se complica en las noches de fin de semana.
 
 Si vienes desde la zona de KLCC o Bukit Bintang, calcula unos 20-30 minutos reales según el tráfico, más durante la hora punta de la tarde.
 

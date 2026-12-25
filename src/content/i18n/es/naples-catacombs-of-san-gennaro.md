@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: naples-catacombs-of-san-gennaro
-srcHash: 'cac82e4fd45b'
+srcHash: '598532f7f3d1'
 title: 'Catacumbas de San Genaro: guía de viaje de Nápoles'
-description: Las Catacumbas de San Genaro (Catacombe di San Gennaro) se encuentran en Via Capodimonte, a un corto paseo cuesta arriba o trayecto en autobús desde el centro histórico, y solo se visitan con tour guiado (unos 60-75 minutos, con salidas en horarios fijos a lo largo del día).
-quickAnswer: Las Catacumbas de San Genaro (Catacombe di San Gennaro) se encuentran en Via Capodimonte, a un corto paseo cuesta arriba o trayecto en autobús desde el centro histórico, y solo se visitan con tour guiado (unos 60-75 minutos, con salidas en horarios fijos a lo largo del día). Reserva tu turno con antelación por internet, ya que se trata de una atracción muy visitada y bien valorada (4.7 estrellas con más de 13,000 reseñas), no de un rincón tranquilo y poco conocido. Combínala con el Museo de Capodimonte, justo al lado, y calcula alrededor de medio día en total, incluyendo los desplazamientos.
+description: Las Catacumbas de San Genaro (Catacombe di San Gennaro) se encuentran en Via Capodimonte, a un paseo cuesta arriba o un trayecto en autobús desde el centro histórico, y solo se visitan con tour guiado (unos 60-75 minutos, con salidas en horarios fijos a lo largo del día).
+quickAnswer: Las Catacumbas de San Genaro (Catacombe di San Gennaro) se encuentran en Via Capodimonte, a un paseo cuesta arriba o un trayecto en autobús desde el centro histórico, y solo se visitan con tour guiado (unos 60-75 minutos, con salidas en horarios fijos a lo largo del día). Reserva tu turno con antelación por internet, ya que se trata de una atracción muy visitada y bien valorada (4.7 estrellas con más de 13,000 reseñas), no de un rincón tranquilo y poco conocido. Combínala con el Museo de Capodimonte, justo al lado, y calcula alrededor de medio día en total, incluyendo los desplazamientos.
 faq:
   - q: ¿Necesito reservar entradas con antelación?
     a: 'Sí: las visitas son solo con tour guiado en horario fijo, y los turnos pueden agotarse los fines de semana y días festivos, así que conviene reservar en línea con antelación en lugar de presentarse sin avisar.'
   - q: ¿Cuánto dura la visita?
     a: El tour guiado en sí dura entre 60 y 75 minutos; hay que sumar tiempo extra para la subida a pie desde el metro y para recorrer el parque o el museo de Capodimonte, justo al lado.
   - q: ¿Cómo llego desde el centro de Nápoles?
-    a: Toma la Línea 1 o 2 del metro hasta la estación Piazza Cavour o Museo, y luego camina unos 15-20 minutos cuesta arriba por Via Capodimonte, o bien toma un taxi (unos 10 minutos) o un autobús local que suba la cuesta.
+    a: Toma la Línea 1 del metro hasta Museo o la Línea 2 hasta Piazza Cavour, y luego camina unos 25 minutos cuesta arriba por Via Capodimonte, o bien toma un taxi (unos 10 minutos) o un autobús local que suba la cuesta.
   - q: ¿Es un lugar escondido o tranquilo?
     a: 'No: es una atracción muy conocida y con muchísimas reseñas (4.7 estrellas, más de 13,000 opiniones), así que hay que esperar afluencia de visitantes, sobre todo al mediodía y en temporada alta (de abril a octubre).'
   - q: ¿Qué hay cerca para combinar con la visita?
@@ -28,7 +28,7 @@ El lugar toma su nombre de San Genaro (San Gennaro), patrón de Nápoles, cuyas 
 
 ## Cómo llegar
 
-Las catacumbas se encuentran en Via Capodimonte, 13, en la cresta norte sobre el centro de Nápoles. Desde Piazza Cavour o Museo (ambas paradas de la Línea 1 y la Línea 2 del metro), es una caminata cuesta arriba de unos 15-20 minutos, o puedes tomar uno de los autobuses urbanos que suben por Via Capodimonte hacia el Museo di Capodimonte —consulta en tu alojamiento qué línea da servicio actualmente a la parada más cercana a la entrada, ya que los números de las líneas cambian con el tiempo—.
+Las catacumbas se encuentran en Via Capodimonte, 13, en la cresta norte sobre el centro de Nápoles. Desde Museo (Línea 1 del metro) o Piazza Cavour (Línea 2), conectadas por un paso subterráneo, son unos 25 minutos a pie cuesta arriba, o puedes tomar uno de los autobuses urbanos que suben por Via Capodimonte hacia el Museo di Capodimonte —consulta en tu alojamiento qué línea da servicio actualmente a la parada más cercana a la entrada, ya que los números de las líneas cambian con el tiempo—.
 
 Un taxi desde el centro histórico tarda unos 10 minutos. Dado que el sitio está justo al lado del Bosco di Capodimonte y del Museo de Capodimonte, la mayoría de los visitantes combinan ambas visitas en una sola excursión cuesta arriba en lugar de hacer un viaje aparte.
 
@@ -46,4 +46,4 @@ Las mañanas entre semana suelen ser más tranquilas, antes de que lleguen los g
 
 Reserva tu turno de tour en línea con antelación en lugar de presentarte esperando unirte al siguiente grupo —los tours tienen un aforo limitado y se agotan los fines de semana y días festivos—. Las entradas normalmente se pagan con tarjeta a la entrada o ya quedan liquidadas al reservar en línea; aun así, llevar algo de efectivo sigue siendo sensato en Nápoles en general, aunque no imprescindible aquí.
 
-Viste de forma modesta, ya que se trata de terreno consagrado y de la tumba de un santo —llevar hombros y rodillas cubiertos es la opción segura por defecto—. Usa calzado con buen agarre, ya que algunos suelos y escalones de piedra son irregulares y están desgastados y pulidos por siglos de pisadas. El error más común de los visitantes es tratar este lugar como un añadido rápido y apresurar la subida a pie desde las paradas de metro de Capodimonte con calor. En su lugar, combínalo deliberadamente con el Museo de Capodimonte y su parque real para disfrutar de medio día completo y sin prisas en la colina, y confirma los horarios y precios actuales del tour en el sitio oficial antes de ir, ya que los horarios se ajustan según la temporada.
+Viste de forma modesta, ya que se trata de terreno consagrado y de la tumba de un santo —llevar hombros y rodillas cubiertos es la opción segura por defecto—. Usa calzado con buen agarre, ya que algunos suelos y escalones de piedra son irregulares y están desgastados y pulidos por siglos de pisadas. El error más común de los visitantes es tratar este lugar como un añadido rápido y apresurar la subida a pie desde el metro con calor. En su lugar, combínalo deliberadamente con el Museo de Capodimonte y su parque real para disfrutar de medio día completo y sin prisas en la colina, y confirma los horarios y precios actuales del tour en el sitio oficial antes de ir, ya que los horarios se ajustan según la temporada.

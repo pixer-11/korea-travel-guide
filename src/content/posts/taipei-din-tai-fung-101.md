@@ -1,9 +1,6 @@
 ---
 title: 'Din Tai Fung 101: Where to Eat in Taipei'
-description: >-
-  This branch of Din Tai Fung sits in the basement of the City Hall Rd building
-  in Xinyi District, a few minutes' walk from Taipei 101 — making it the natural
-  lunch or dinner stop after the tower or the surrounding malls.
+description: This branch of Din Tai Fung is in the basement of the Taipei 101 mall in Xinyi District, which makes it the natural lunch or dinner stop after the tower or the surrounding malls.
 country: Taiwan
 region: Taipei
 category: restaurant
@@ -53,31 +50,18 @@ place:
 tags:
   - taipei
   - street food
-quickAnswer: This branch of Din Tai Fung sits in the basement of the City Hall Rd building in Xinyi District, a few minutes' walk from Taipei 101 — making it the natural lunch or dinner stop after the tower or the surrounding malls. It's open daily 10:45am–8:30pm, but go right at opening on a weekday (10:45am–12pm) or right at Saturday/Sunday opening (10:45–11:45am) if you want to skip the queue, since afternoons from 1pm through closing on weekends turn into a wait. Expect a wait regardless of timing. This is one of the most consistently packed Din Tai Fung locations in the city.
+quickAnswer: This branch of Din Tai Fung is in the basement of the Taipei 101 mall in Xinyi District, which makes it the natural lunch or dinner stop after the tower or the surrounding malls. It's open daily 10:45am–8:30pm, but go right at opening on a weekday (10:45am–12pm) or right at Saturday/Sunday opening (10:45–11:45am) if you want to skip the queue, since afternoons from 1pm through closing on weekends turn into a wait. Expect a wait regardless of timing. This is one of the most consistently packed Din Tai Fung locations in the city.
 faq:
   - q: What are the opening hours for Din Tai Fung 101?
-    a: >-
-      It's open every day of the week, 10:45am to 8:30pm, with no shortened
-      days.
+    a: It's open every day of the week, 10:45am to 8:30pm, with no shortened days.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekdays between 10:45am and noon, or weekends between 10:45am and 11:45am
-      — both are effectively the first hour after opening.
+    a: Weekdays between 10:45am and noon, or weekends between 10:45am and 11:45am — both are effectively the first hour after opening.
   - q: How do I get there?
-    a: >-
-      It's in the basement (B1) of a building at 45 City Hall Rd, Xinyi
-      District, an easy walk from Taipei 101/World Trade Center Station on the
-      Blue Line, close to Taipei City Hall Station too.
+    a: It's on level B1 of the Taipei 101 mall at 45 City Hall Rd, Xinyi District. Taipei 101/World Trade Center Station on the Red Line is right by the building. Taipei City Hall Station on the Blue Line is about 15 minutes away on foot.
   - q: Is it expensive?
-    a: >-
-      It's mid-range for Taipei — pricier than a noodle stall but not a splurge
-      restaurant; ordering a few steamer baskets plus a soup and vegetable side
-      for two is a typical order.
+    a: It's mid-range for Taipei — pricier than a noodle stall but not a splurge restaurant; ordering a few steamer baskets plus a soup and vegetable side for two is a typical order.
   - q: Do I need a reservation?
-    a: >-
-      Walk-ins are the norm and you'll be given a numbered ticket; there's
-      usually a wait, especially weekend afternoons from 1pm onward, so arriving
-      near opening minimizes the delay.
+    a: Walk-ins are the norm and you'll be given a numbered ticket; there's usually a wait, especially weekend afternoons from 1pm onward, so arriving near opening minimizes the delay.
 aiGenerated: true
 draft: false
 heroImage:
@@ -89,11 +73,11 @@ heroImage:
   focus:
     x: 45
     'y': 35
-updatedDate: '2026-11-20'
+updatedDate: '2026-12-25'
 ---
 ## Why this branch, specifically
 
-Taipei has a dozen Din Tai Fung locations, but the Xinyi branch (tucked into the basement level of a building on City Hall Rd, right in the shadow of Taipei 101) is the one most visitors end up at, whether they planned to or not. It's woven into the same block as the Xinyi shopping district, so after you've ridden the elevator up 101 or wandered through the surrounding department stores, this is the obvious place to land when your legs give out and you want soup dumplings.
+Taipei has a dozen Din Tai Fung locations, but the Xinyi branch (tucked into the basement of the Taipei 101 mall) is the one most visitors end up at, whether they planned to or not. It's in the same building, so after you've ridden the elevator up 101 or wandered through the surrounding department stores, this is the obvious place to land when your legs give out and you want soup dumplings.
 
 Walk down the stairs from street level and the transformation is immediate: fluorescent-lit prep counters visible through glass, cooks in white caps pleating dumplings in unison, steam curling off stacked bamboo baskets. The dining room itself is brisk and bright rather than atmospheric, white tablecloths, efficient staff moving fast, ticket numbers called over the din. You're not here for ambience. You're here to watch the number of pleats on a xiaolongbao get counted by the table next to you.
 
@@ -105,7 +89,7 @@ Portions come in small steamer baskets, so ordering two or three dumpling variet
 
 ## Getting there
 
-The restaurant is inside a building at 45 City Hall Rd, Xinyi District, on the basement level (B1). It's an easy walk from Taipei 101/World Trade Center Station on the Bannan (Blue) Line, and also reachable from Taipei City Hall Station a few blocks away. Given how central Xinyi is, most people arrive on foot from elsewhere in the district, after the observation deck, a movie at the Xinyi multiplexes, or a loop through the neighboring malls, rather than making it a dedicated trip.
+The restaurant is on level B1 of the Taipei 101 mall, whose address is 45 City Hall Rd, Xinyi District. Taipei 101/World Trade Center Station on the Red Line (Tamsui-Xinyi Line) is right by the building, and Taipei City Hall Station on the Blue Line (Bannan Line) is about 15 minutes away on foot. Given how central Xinyi is, most people arrive on foot from elsewhere in the district, after the observation deck, a movie at the Xinyi multiplexes, or a loop through the neighboring malls, rather than making it a dedicated trip.
 
 ## When to go
 

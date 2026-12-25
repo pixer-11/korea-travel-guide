@@ -11,7 +11,7 @@ tags:
 quickAnswer: Merdeka Grill is the new steakhouse-style restaurant inside Park Hyatt Kuala Lumpur, perched on the upper floors of Merdeka 118 — currently Southeast Asia's tallest building. Go for dinner to catch the skyline lit up after dark, and book ahead since it's a newly opened, high-demand address. Confirm current hours, dress code and reservation policy directly with Park Hyatt Kuala Lumpur before you go.
 faq:
   - q: How do I get to Merdeka Grill?
-    a: It's inside Park Hyatt Kuala Lumpur, part of the Merdeka 118 tower. The closest rail stop is Merdeka 118 station on the MRT Kajang Line, or take a taxi/Grab directly to the hotel lobby.
+    a: It's inside Park Hyatt Kuala Lumpur, part of the Merdeka 118 tower. The closest rail stop is Merdeka station on the MRT Kajang Line, or take a taxi/Grab directly to the hotel lobby.
   - q: Do I need a reservation?
     a: Yes, as a recently opened, high-profile restaurant in Southeast Asia's tallest building, tables fill quickly, especially on weekend evenings. Book ahead through Park Hyatt Kuala Lumpur and confirm current hours.
   - q: What's the best time to visit?
@@ -29,6 +29,7 @@ heroImage:
   focus:
     x: 55
     'y': 70
+updatedDate: '2026-12-25'
 ---
 
 ## Why go
@@ -41,7 +42,7 @@ The dining room itself is designed to feel like an extension of that height. Dar
 
 Merdeka Grill sits inside Park Hyatt Kuala Lumpur, part of the Merdeka 118 tower in the Bukit Bintang / Imbi area of downtown KL. The tower is unmistakable from almost anywhere in the city centre, so orientation is easy even before you arrive.
 
-The nearest rail access is Merdeka 118 station on the MRT Kajang Line, built specifically to serve the tower and connected via basement or ground-level walkways. Grab or a metered taxi is the simpler option for evening visits, since drop-off puts you right at the hotel's lobby entrance rather than a station exit.
+The nearest rail access is Merdeka station on the MRT Kajang Line, on Jalan Hang Jebat beside the tower. A walkway links it with Plaza Rakyat on the LRT Ampang and Sri Petaling Lines. Grab or a metered taxi is the simpler option for evening visits, since drop-off puts you right at the hotel's lobby entrance rather than a station exit.
 
 ## What to expect inside
 

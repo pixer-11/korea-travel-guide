@@ -67,7 +67,7 @@ faq:
   - q: Do I need a reservation at Carmelo?
     a: It's highly recommended, especially for dinner and any weekend slot. The restaurant runs busy through both its lunch and dinner service, and walk-ins may face a wait, particularly from midday onward on Saturdays and Sundays.
   - q: What's the closest metro station to Carmelo?
-    a: Hôtel de Ville - Louis Pradel on Line A is about a 5-minute walk; Cordeliers (Lines A and C) is a similarly short walk if you're coming from the south end of the Presqu'île.
+    a: Hôtel de Ville - Louis Pradel (Lines A and C) is about a 5-minute walk; Cordeliers (Line A) is just as close if you're coming from the south end of the Presqu'île.
   - q: Is there ever a quiet time to visit?
     a: Not really. The restaurant stays busy through both of its service windows, lunch (11:45am–2pm, or until 3:15pm on weekends) and dinner (6:15–10:15pm, later on Fridays and Saturdays). Your best bet for a shorter wait is arriving right at opening, 11:45am, rather than hoping for a lull later.
   - q: How much should I budget for a meal?
@@ -76,7 +76,7 @@ faq:
     a: Go for the classic Italian staples it's known for — burrata, hearty pasta dishes like tagliatelle or gnocchi, thin-crust pizza, and tiramisu to finish, ideally shared given the portion sizes.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-14'
+updatedDate: '2026-12-25'
 ---
 ## Why Carmelo pulls a crowd
 
@@ -86,7 +86,7 @@ It reads as more Little Italy than Lyonnais bouchon, and that's the point. This 
 
 ## Getting there
 
-Carmelo sits at 7 Rue Neuve, in Lyon's 1st arrondissement, right in the knot of pedestrian streets behind Place des Terreaux. The closest metro stop is Hôtel de Ville - Louis Pradel (Line A), about a 5-minute walk; Cordeliers (Lines A and C) works almost as well. If you're coming from Vieux Lyon or Fourvière, it's an easy 15-minute walk across the Saône, and a good excuse to pass by the Musée des Beaux-Arts and the Terreaux fountain on the way.
+Carmelo sits at 7 Rue Neuve, in Lyon's 1st arrondissement, right in the knot of pedestrian streets behind Place des Terreaux. The closest metro stops are Cordeliers (Line A) and Hôtel de Ville - Louis Pradel (Lines A and C), each about a 5-minute walk. If you're coming from Vieux Lyon or Fourvière, it's an easy 15-minute walk across the Saône, and a good excuse to pass by the Musée des Beaux-Arts and the Terreaux fountain on the way.
 
 This is dense, walkable Presqu'île territory. You won't need a car, and parking here is more trouble than it's worth.
 

@@ -27,7 +27,7 @@ faq:
   - q: How long should I plan to spend at CIIE?
     a: Serious buyers often spend two or three days, because the four-leaf-clover complex is enormous. Visitors with a single day usually focus on one or two exhibition areas and line up meetings in advance rather than wandering.
   - q: What else is near the expo venue?
-    a: Zhujiajiao water town is also in Qingpu District and suits a half-day trip. The Bund, Lujiazui and Yu Garden are reachable at the eastern end of Metro Line 2.
+    a: Zhujiajiao water town is also in Qingpu District and suits a half-day trip. For the Bund and Lujiazui, ride Metro Line 2 straight east into the centre. Yu Garden is a short walk from the Bund.
 aiGenerated: true
 draft: false
 heroImage:
@@ -38,6 +38,7 @@ heroImage:
   focus:
     x: 50
     'y': 45
+updatedDate: '2026-12-25'
 ---
 ## Six days, one building, the whole world selling to China
 

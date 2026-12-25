@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: incheon-songdo-central-park
-srcHash: '0cc7d40a77ab'
+srcHash: '3f47689bb70f'
 title: 'Parque Central de Songdo: Guía de viaje de Incheon'
 description: El Parque Central de Songdo es un espacio verde de 40 hectáreas en el Distrito Internacional de Negocios de Songdo, en Incheon, construido alrededor de un canal de agua marina donde se puede pasear en taxi acuático o alquilar botes de pedales.
 quickAnswer: El Parque Central de Songdo es un espacio verde de 40 hectáreas en el Distrito Internacional de Negocios de Songdo, en Incheon, construido alrededor de un canal de agua marina donde se puede pasear en taxi acuático o alquilar botes de pedales. Para llegar, basta con tomar la Línea 1 del metro de Incheon hasta la estación Central Park (Salida 4), que conduce directamente al parque. Conviene reservar entre 1.5 y 2 horas para el paseo, y algo más si se quiere recorrer en bicicleta el camino perimetral o quedarse a disfrutar de las vistas del horizonte al atardecer.
@@ -28,7 +28,7 @@ A diferencia de la mayoría de los parques urbanos, este está rodeado de rascac
 
 El parque se encuentra en 160 Convensia-daero, Yeonsu-gu, Incheon, y la forma más sencilla de llegar es mediante la Línea 1 del metro de Incheon. Hay que bajarse en la **estación Central Park** y tomar la **Salida 4**, que conduce directamente al interior del parque, sin necesidad de caminar largas distancias. Desde el Aeropuerto Internacional de Incheon, el trayecto en taxi toma entre 30 y 40 minutos aproximadamente; también se puede tomar un autobús limusina del aeropuerto con destino a Songdo y luego hacer transbordo al metro.
 
-Si se viene desde Seúl, el viaje suele tardar entre 90 minutos y dos horas, dependiendo de la línea de metro de origen, ya que la Línea 1 conecta con varios puntos de transbordo, entre ellos Bupyeong y Dongincheon.
+Si se viene desde Seúl, el viaje suele tardar entre 90 minutos y dos horas, dependiendo del punto de partida. La Línea 1 del metro de Seúl conecta con la Línea 1 del metro de Incheon en Bupyeong, donde se hace el transbordo.
 
 ## Qué ver y hacer
 

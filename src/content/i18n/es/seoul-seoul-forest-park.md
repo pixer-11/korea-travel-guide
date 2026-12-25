@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: seoul-seoul-forest-park
-srcHash: 'a944d99c127f'
+srcHash: '83f1a3be239f'
 title: 'Parque Forestal de Seúl (Seoul Forest Park): Guía de viaje (4,6★)'
 description: 'El Parque Forestal de Seúl (Seoul Forest, en Seongdong-gu) es un parque público gratuito y abierto las 24 horas junto al río Han, conocido sobre todo por su recinto de ciervos, su jardín de mariposas, su jardín de rosas y sus sendas para bicicleta a orillas del río. 4,6★ (11.106 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Parque Forestal de Seúl (Seoul Forest, en Seongdong-gu) es un parque público gratuito y abierto las 24 horas junto al río Han, conocido sobre todo por su recinto de ciervos, su jardín de mariposas, su jardín de rosas y sus sendas para bicicleta a orillas del río. Es muy popular, especialmente los fines de semana, por lo que las mañanas de entre semana son el momento más tranquilo para visitarlo. No se necesita entrada, pero conviene confirmar en la web oficial de Seoul Forest los horarios de las exposiciones especiales antes de ir.
 faq:
   - q: ¿Cómo se llega al Parque Forestal de Seúl?
-    a: Se puede tomar la Línea 2 hasta la estación de Ttukseom, salida 8 (10 minutos caminando hacia el norte), o la Línea Bundang hasta la estación de Seoul Forest, salida 3, que queda más cerca de la entrada principal.
+    a: Se puede tomar la Línea 2 hasta la estación de Ttukseom, salida 8 (10 minutos caminando hacia el suroeste), o la Línea Suin–Bundang hasta la estación de Seoul Forest, salida 3, que queda más cerca de la entrada principal.
   - q: ¿Hay que pagar entrada?
     a: No, el parque es gratuito y permanece abierto las 24 horas todos los días. Algunas atracciones dentro del parque, como la casa de las mariposas, pueden tener horarios limitados independientes.
   - q: ¿Cuál es el mejor momento para ir y evitar las multitudes?
@@ -28,7 +28,7 @@ Cerca de allí hay una casa de mariposas e insectos, junto con una pequeña zona
 
 ## Cómo llegar y moverse por el parque
 
-Se puede tomar la Línea 2 del metro de Seúl hasta la estación de Ttukseom, salida 8, y caminar unos 10 minutos hacia el norte. La estación de Seoul Forest, en la Línea Bundang, salida 3, deja al visitante todavía más cerca de la entrada principal. Quienes prefieran llegar en bicicleta por el sendero ribereño encontrarán estaciones de bicicletas compartidas (Ttareungyi) en varias entradas del parque.
+Se puede tomar la Línea 2 del metro de Seúl hasta la estación de Ttukseom, salida 8, y caminar unos 10 minutos hacia el suroeste. La estación de Seoul Forest, en la Línea Suin–Bundang, salida 3, deja al visitante todavía más cerca de la entrada principal. Quienes prefieran llegar en bicicleta por el sendero ribereño encontrarán estaciones de bicicletas compartidas (Ttareungyi) en varias entradas del parque.
 
 El parque permanece abierto las 24 horas todos los días y la entrada es gratuita, aunque algunas atracciones concretas, como la casa de los insectos, pueden tener un horario más reducido.
 

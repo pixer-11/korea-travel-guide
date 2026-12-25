@@ -30,12 +30,13 @@ faq:
   - q: What is the weather like for the race in December?
     a: December is Guangzhou's dry season. Mornings are cool rather than cold and humidity is low compared with summer. Many runners wear a throwaway layer in the start pen, and slower finishers may feel warm sun by late morning.
   - q: How do runners get to the start line?
-    a: Road closures shut the centre to cars, so most runners take Guangzhou Metro. If the start is in Tianhe's new town again, Zhujiang New Town (Lines 3, 5 and APM) and Canton Tower (Line 3 and APM) are the closest stations. The official course map shows the exact start location.
+    a: Road closures shut the centre to cars, so most runners take Guangzhou Metro. If the start is in Tianhe's new town again, Zhujiang New Town (Lines 3 and 5) and Canton Tower (Line 3 and APM) are the closest stations. The official course map shows the exact start location.
   - q: What is there to do near the course after the race?
     a: Runners often visit the Canton Tower, walk Shamian Island, see the carvings at the Chen Clan Ancestral Hall or take a Pearl River night cruise. Cantonese dim sum (yum cha) is the classic post-race meal.
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-01'
+updatedDate: '2026-12-25'
 ---
 
 ## Race day: 20 December 2026
@@ -82,7 +83,7 @@ Most travelling runners pack for a spring race back home: singlet and shorts for
 
 Guangzhou Metro is the obvious way in on race morning, because road closures shut down the centre to cars. If the start is in Tianhe's new town again, the closest stops are:
 
-- **Zhujiang New Town Station** (Lines 3 and 5, plus the APM line), at the centre of the business district
+- **Zhujiang New Town Station** (Lines 3 and 5), at the centre of the business district
 - **Canton Tower Station** (Line 3 and the APM line), just south of the river
 - **Tiyu Xilu Station** (Lines 1 and 3), near the Tianhe Sports Centre
 

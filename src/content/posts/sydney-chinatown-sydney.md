@@ -67,18 +67,19 @@ tags:
   - "old quarter"
 quickAnswer: "Chinatown Sydney centres on Dixon Street in Haymarket, a pedestrian strip of restaurants, bakeries and shops between paifang gates, a short walk from Central Station and Darling Harbour. The street is open 24 hours. It is quietest from 7am–9am every day, and on weekends you should avoid 12pm–11pm, when the crowds are heaviest."
 faq:
-  - q: "When is the quietest time to visit Chinatown Sydney?"
-    a: "From 7am–9am, on both weekdays and weekends. On weekends, avoid 12pm–11pm: that's when crowds are heaviest and restaurant queues are longest."
-  - q: "How do I get to Chinatown Sydney?"
-    a: "Take the L1 light rail to the Chinatown or Paddy's Markets stop, or the L2/L3 to Haymarket on George Street. Central and Town Hall stations are each about a ten-minute walk away."
-  - q: "Is Chinatown Sydney open all day?"
-    a: "The street is public and open 24 hours. Restaurants and shops each keep their own hours, so check the venue before a late-night trip."
-  - q: "How long should I spend in Chinatown?"
-    a: "One to two hours covers a walk along Dixon Street and a meal. Allow half a day if you add Paddy's Markets, the Chinese Garden of Friendship and Darling Harbour."
-  - q: "What's nearby?"
-    a: "Paddy's Markets on Hay Street, the Chinese Garden of Friendship and the Darling Harbour waterfront are all within a short walk. So are the Thai restaurants around Campbell Street and the Capitol Theatre."
+  - q: When is the quietest time to visit Chinatown Sydney?
+    a: 'From 7am–9am, on both weekdays and weekends. On weekends, avoid 12pm–11pm: that''s when crowds are heaviest and restaurant queues are longest.'
+  - q: How do I get to Chinatown Sydney?
+    a: Take the L1 light rail to Paddy's Markets, or the L2 or L3 to Chinatown or Haymarket. Central and Town Hall stations are each about a ten-minute walk away.
+  - q: Is Chinatown Sydney open all day?
+    a: The street is public and open 24 hours. Restaurants and shops each keep their own hours, so check the venue before a late-night trip.
+  - q: How long should I spend in Chinatown?
+    a: One to two hours covers a walk along Dixon Street and a meal. Allow half a day if you add Paddy's Markets, the Chinese Garden of Friendship and Darling Harbour.
+  - q: What's nearby?
+    a: Paddy's Markets on Hay Street, the Chinese Garden of Friendship and the Darling Harbour waterfront are all within a short walk. So are the Thai restaurants around Campbell Street and the Capitol Theatre.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-25'
 ---
 
 ## Dixon Street, gate to gate
@@ -102,7 +103,7 @@ Things to fit in nearby:
 
 You can reach Chinatown by foot, train or tram. Central Station is about a ten-minute walk south and serves both Sydney Trains and regional lines. Town Hall Station is a similar walk from the north if you're coming from the CBD.
 
-The light rail gets you closest. The L1 Dulwich Hill Line stops at Chinatown and Paddy's Markets, and the L2 and L3 lines on George Street stop at Haymarket. Tap on and off with a contactless card or an Opal card. Parking is scarce, so leave the car behind.
+The light rail gets you closest. The L1 Dulwich Hill Line stops at Paddy's Markets, and the L2 and L3 lines stop at Chinatown on George Street and at Haymarket. Tap on and off with a contactless card or an Opal card. Parking is scarce, so leave the car behind.
 
 ## Timing your visit around the crowds
 

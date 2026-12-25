@@ -79,35 +79,18 @@ quickAnswer: >-
   Kyushu National Museum next door.
 faq:
   - q: How do I get to Dazaifu Tenmangu from Fukuoka city?
-    a: >-
-      Take the Nishitetsu Tenjin-Omuta Line from Nishitetsu Fukuoka (Tenjin)
-      Station to Nishitetsu Futsukaichi, then change to the Nishitetsu Dazaifu
-      Line for one stop to Dazaifu Station. It's about a 30-40 minute trip,
-      followed by a flat 5-10 minute walk to the shrine.
+    a: Take the Nishitetsu Tenjin-Omuta Line from Nishitetsu Fukuoka (Tenjin) Station to Nishitetsu Futsukaichi, then change to the Nishitetsu Dazaifu Line for two stops to Dazaifu Station. It's about a 30-40 minute trip, followed by a flat 5-10 minute walk to the shrine.
   - q: How much time should I budget for a visit?
-    a: >-
-      Plan 1.5-2 hours for the shrine grounds and approach street. Add an extra
-      hour if you plan to visit the adjacent Kyushu National Museum, which is
-      connected by a covered escalator walkway.
+    a: Plan 1.5-2 hours for the shrine grounds and approach street. Add an extra hour if you plan to visit the adjacent Kyushu National Museum, which is connected by a covered escalator walkway.
   - q: When is the best time to see the plum blossoms?
-    a: >-
-      Late February to early March is peak plum blossom season, with the
-      legendary Tobi-ume tree usually among the first to bloom. Cherry blossoms
-      typically follow in late March or early April.
+    a: Late February to early March is peak plum blossom season, with the legendary Tobi-ume tree usually among the first to bloom. Cherry blossoms typically follow in late March or early April.
   - q: Is there an entrance fee?
-    a: >-
-      The shrine grounds are generally free to enter, though the adjacent museum
-      (dedicated to the shrine's treasures) and the Kyushu National Museum
-      charge separate admission. Fees and hours can change, so check official
-      sources before your visit.
+    a: The shrine grounds are generally free to enter, though the adjacent museum (dedicated to the shrine's treasures) and the Kyushu National Museum charge separate admission. Fees and hours can change, so check official sources before your visit.
   - q: What should I eat near the shrine?
-    a: >-
-      Try umegae-mochi, a grilled red-bean-filled mochi cake sold along the
-      approach street and considered the local specialty. The street also has a
-      notable Kengo Kuma-designed Starbucks worth a quick stop.
+    a: Try umegae-mochi, a grilled red-bean-filled mochi cake sold along the approach street and considered the local specialty. The street also has a notable Kengo Kuma-designed Starbucks worth a quick stop.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-03'
+updatedDate: '2026-12-25'
 ---
 
 ## Why Dazaifu Tenmangu Matters
@@ -118,7 +101,7 @@ With a 4.5 rating across more than 43,000 reviews, it's clearly earned its reput
 
 ## Getting There
 
-From central Fukuoka, the easiest route is via Nishitetsu Fukuoka (Tenjin) Station. Take the Nishitetsu Tenjin-Omuta Line to Nishitetsu Futsukaichi Station, then transfer to the short Nishitetsu Dazaifu Line for one stop to Dazaifu Station, total travel time is roughly 30–40 minutes. From Dazaifu Station, it's a flat, 5–10 minute walk along a shopping arcade straight to the shrine's main torii gate, so you don't need a taxi.
+From central Fukuoka, the easiest route is via Nishitetsu Fukuoka (Tenjin) Station. Take the Nishitetsu Tenjin-Omuta Line to Nishitetsu Futsukaichi Station, then transfer to the short Nishitetsu Dazaifu Line for two stops to Dazaifu Station, total travel time is roughly 30–40 minutes. From Dazaifu Station, it's a flat, 5–10 minute walk along a shopping arcade straight to the shrine's main torii gate, so you don't need a taxi.
 
 If you're coming from Hakata Station or the airport, factor in an extra transfer; JR routes exist but the Nishitetsu line is generally the most direct for this shrine.
 
@@ -138,4 +121,4 @@ For a quieter visit, aim for a weekday morning shortly after opening, before tou
 
 ## Nearby & Practical Tips
 
-Beyond the museum, the surrounding town of Dazaifu has a scattering of smaller shrines and temples worth a detour, including Komyozenji Temple with its raked Zen garden, a short walk from Tenmangu's grounds. The approach street also has a well-known Starbucks designed by architect Kengo Kuma, built with a lattice of interlocking wooden beams, worth a look even if you skip the coffee. Plan roughly 90 minutes to two hours for the shrine and approach street alone, and add another hour if the museum is on your list.
+Beyond the museum, the surrounding town of Dazaifu has a scattering of smaller shrines and temples worth a detour, including Komyozenji Temple, a short walk from Tenmangu's grounds. Its raked Zen garden is well known, but the temple hasn't been admitting visitors for some time, so expect to see it only from outside the gate. The approach street also has a well-known Starbucks designed by architect Kengo Kuma, built with a lattice of interlocking wooden beams, worth a look even if you skip the coffee. Plan roughly 90 minutes to two hours for the shrine and approach street alone, and add another hour if the museum is on your list.

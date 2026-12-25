@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: lyon-parc-de-la-tete-d-or
-srcHash: '9788cbb48d06'
+srcHash: '04e087ea5a00'
 title: 'Parc de la Tête d''Or: Guía de viaje de Lyon'
 description: El Parc de la Tête d'Or es el pulmón verde de Lyon, de 117 hectáreas, en el distrito 6 (6e arrondissement), con entrada gratuita todos los días de 6:30 a 22:30, y que cuenta con un lago, un jardín botánico, una rosaleda y un zoo gratuito.
 quickAnswer: 'El Parc de la Tête d''Or es el pulmón verde de Lyon, de 117 hectáreas, en el distrito 6 (6e arrondissement), con entrada gratuita todos los días de 6:30 a 22:30, y que cuenta con un lago, un jardín botánico, una rosaleda y un zoo gratuito. Es realmente popular, con más de 60.000 reseñas, así que lo mejor es visitarlo por la mañana: los fines de semana se mantiene tranquilo desde las 7:00, pero se llena bastante entre las 13:00 y las 20:00. Calcula entre dos y tres horas para recorrer el lago, pasear por la rosaleda y ver a los animales.'
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cuál es el mejor momento para evitar las multitudes?
     a: Llega entre las 7:00 y las 10:00, cualquier día de la semana. Las tardes de fin de semana, de 13:00 a 20:00, son el momento de mayor afluencia, especialmente alrededor del lago y el zoo, así que evita esa franja si quieres disfrutar de más espacio.
   - q: ¿Cómo se llega al parque en transporte público?
-    a: Toma el tranvía T1 o T4 hasta la parada Parc Tête d'Or, que te deja justo en una de las puertas principales. La estación de metro Masséna, en la línea A, está a unos 10 minutos a pie de la entrada sur.
+    a: Toma la línea A del metro hasta la estación Masséna, a unos 10 minutos a pie de la entrada sur. Ningún tranvía para en el propio parque. La parada más cercana del T1 y el T4 es Le Tonkin, a entre 10 y 15 minutos a pie del lado este.
   - q: ¿Cuánto tiempo debería reservar para la visita?
     a: Entre dos y tres horas son suficientes para un recorrido tranquilo por el lago, la rosaleda y el zoo. Atravesar el parque de punta a punta sin detenerse toma unos 25 minutos, así que reserva tiempo extra para los jardines y los animales.
   - q: ¿A qué hora abre y cierra el parque?
@@ -26,7 +26,7 @@ Los habitantes de la zona salen a correr por su perímetro, las familias extiend
 
 ## Cómo llegar
 
-El parque se encuentra en el distrito 6 de Lyon (6e arrondissement), bordeando el Boulevard des Belges. La forma más sencilla de llegar es en tranvía: tanto el T1 como el T4 paran en Parc Tête d'Or, justo en una de las puertas principales. Si vienes en metro, la estación Masséna, en la línea A, está a diez minutos a pie de la entrada sur del parque, y también se llega fácilmente caminando desde la Presqu'île o el distrito de negocios de Part-Dieu.
+El parque se encuentra en el distrito 6 de Lyon (6e arrondissement), bordeando el Boulevard des Belges. La forma más sencilla de llegar es en metro. La estación Masséna, en la línea A, está a diez minutos a pie de la entrada sur del parque. Ningún tranvía para en el propio parque. La parada más cercana del T1 y el T4 es Le Tonkin, a entre 10 y 15 minutos a pie del lado este. Desde la Presqu'île o el distrito de negocios de Part-Dieu también puedes llegar caminando en 20 a 30 minutos.
 
 Varias entradas rodean el parque —Porte des Enfants du Rhône, Porte du 8 Mai 1945, Porte de Charrière—, así que conviene comprobar cuál coincide con la zona que quieres visitar primero, ya que atravesar todo el parque de punta a punta lleva unos buenos 25 minutos a pie.
 

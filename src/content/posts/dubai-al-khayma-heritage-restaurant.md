@@ -73,31 +73,18 @@ tags:
 quickAnswer: Al Khayma Heritage Restaurant sits in the Al Fahidi Historical Neighbourhood near Al Souq Al Kabeer, serving Emirati classics like machboos, harees, and luqaimat in a Bedouin-tent-style courtyard. It's a very-popular, well-reviewed spot (4.9 rating, nearly 18,000 reviews) at mid-range prices, so arrive early or book ahead, especially at dinner. Budget 60-90 minutes and pair it with a walk through the Al Fahidi lanes or a visit to the nearby Al Fahidi Fort Museum, which reopened in November 2026.
 faq:
   - q: How do I get to Al Khayma Heritage Restaurant without a car?
-    a: >-
-      Take the Dubai Metro Green Line to Al Fahidi Station, then walk about
-      10-15 minutes through the Al Fahidi Historical Neighbourhood, or cross via
-      abra ferry from Deira to a Bur Dubai dock nearby.
+    a: Take the Dubai Metro Green Line to Sharaf DG Station, called Al Fahidi until 2020, then walk about 10-15 minutes through the Al Fahidi Historical Neighbourhood, or cross via abra ferry from Deira to a Bur Dubai dock nearby.
   - q: Is it expensive?
-    a: >-
-      It's mid-range (price level 2 out of 4) — pricier than a casual cafe but
-      well below fine-dining, reflecting its home-style Emirati menu and
-      setting.
+    a: It's mid-range (price level 2 out of 4) — pricier than a casual cafe but well below fine-dining, reflecting its home-style Emirati menu and setting.
   - q: Do I need a reservation?
-    a: >-
-      It's very popular with nearly 18,000 reviews, so booking ahead or arriving
-      at opening for lunch is strongly recommended, especially for dinner.
+    a: It's very popular with nearly 18,000 reviews, so booking ahead or arriving at opening for lunch is strongly recommended, especially for dinner.
   - q: How long should I plan to stay?
-    a: >-
-      Budget 60-90 minutes for a full meal in the courtyard setting; longer if
-      you're dining as a group with communal platters.
+    a: Budget 60-90 minutes for a full meal in the courtyard setting; longer if you're dining as a group with communal platters.
   - q: What's the best time of year or day to visit?
-    a: >-
-      October through April is more comfortable for the courtyard seating;
-      within the day, lunch or early evening tends to be calmer than peak dinner
-      hours.
+    a: October through April is more comfortable for the courtyard seating; within the day, lunch or early evening tends to be calmer than peak dinner hours.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-25'
 ---
 
 ## Why go
@@ -110,7 +97,7 @@ With a 4.9 rating across roughly 17,700 reviews, it's not a quiet find. It's bec
 
 ## Getting there
 
-The restaurant's address is 79 Al Mussallah Road, Al Souq Al Kabeer, Al Fahidi, inside the historical quarter on the Bur Dubai side of Dubai Creek. The nearest Dubai Metro stop is Al Fahidi Station on the Green Line; from there it's a walkable 10-15 minutes through the sand-coloured lanes of the heritage district, or a short taxi ride if you're coming straight off the Red Line via BurJuman interchange.
+The restaurant's address is 79 Al Mussallah Road, Al Souq Al Kabeer, Al Fahidi, inside the historical quarter on the Bur Dubai side of Dubai Creek. The nearest Dubai Metro stop is Sharaf DG Station on the Green Line, called Al Fahidi until 2020; from there it's a walkable 10-15 minutes through the sand-coloured lanes of the heritage district, or a short taxi ride if you're coming straight off the Red Line via BurJuman interchange.
 
 If you're arriving from Deira, the abra (traditional ferry) across the Creek to Bur Dubai's Al Seef or Al Ghubaiba dock is a scenic, cheap alternative to a taxi and drops you within walking distance. Parking in the historical neighbourhood is limited and largely street-side, so metro-plus-walk is the more reliable option during the day.
 

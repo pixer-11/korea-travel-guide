@@ -42,6 +42,7 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-01'
+updatedDate: '2026-12-25'
 ---
 
 ## Two plazas, one long morning
@@ -68,7 +69,7 @@ Getting away is simple:
 
 - **Taipei Arena Station** (Green, Songshan–Xindian Line) is right beside the stadium.
 - **Nanjing Fuxing Station** (Green and Brown lines) is a short walk west and links to the Wenhu Line.
-- From either station, Zhongxiao Fuxing is one stop on the Brown Line. That's where you change for the Blue Line back towards Xinyi.
+- From Nanjing Fuxing, Zhongxiao Fuxing is one stop on the Brown Line. That's where you change for the Blue Line back towards Xinyi. From Taipei Arena, ride one stop to Nanjing Fuxing first.
 
 Since start and finish are in different districts, supporters who want to see both usually ride the MRT between them. The two sites are only a few kilometres apart.
 

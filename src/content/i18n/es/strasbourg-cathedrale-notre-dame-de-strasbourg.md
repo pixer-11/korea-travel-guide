@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: strasbourg-cathedrale-notre-dame-de-strasbourg
-srcHash: '16a4b255589f'
+srcHash: '42215aa0a860'
 title: 'Catedral de Notre-Dame de Estrasburgo: Guía de viaje'
 description: La catedral de Estrasburgo es una iglesia parroquial en activo con un rosetón, un reloj astronómico y una aguja de 142 metros que dominó los skylines de Europa durante siglos, y la entrada para recorrerla es gratuita.
 quickAnswer: La catedral de Estrasburgo es una iglesia parroquial en activo con un rosetón, un reloj astronómico y una aguja de 142 metros que dominó los skylines de Europa durante siglos, y la entrada para recorrerla es gratuita. Visítala justo a la apertura, a las 8:30am, en un día laborable, para encontrar la nave casi vacía, ya que la plaza se llena de grupos turísticos de mediodía a 5pm los fines de semana. Reserva entre 45 minutos y una hora para el interior, más si subes a la plataforma o presencias el espectáculo del reloj a mediodía.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cuál es el momento más tranquilo para visitarla?
     a: Entre las 8:30am y las 10am, entre semana y los sábados, según la afluencia habitual de visitantes, justo después de que abran las puertas a las 8:30am. Los domingos abre más tarde, a las 2pm, así que la franja tranquila ahí simplemente se traslada a llegar justo a las 2. Evita las tardes de fin de semana, cuando hay más afluencia.
   - q: ¿Cómo llego a la catedral desde la estación de tren?
-    a: Son unos 20 minutos a pie, o puedes tomar el tranvía Línea A o D hasta Langstross Grand'Rue o Broglie y caminar los cinco minutos restantes por el casco antiguo peatonal.
+    a: Son unos 20 minutos a pie, o puedes tomar el tranvía hasta Langstross Grand'Rue (Líneas A y D) o Broglie (Línea C) y caminar los cinco minutos restantes por el casco antiguo peatonal.
   - q: ¿Cuánto tiempo debería dedicarle?
     a: Calcula entre 45 minutos y una hora para la nave, las vidrieras y la zona del reloj. Añade entre 30 y 45 minutos si subes a la plataforma de la torre o esperas la animación del reloj a mediodía.
   - q: ¿Cuál es el horario de apertura?
@@ -26,7 +26,7 @@ De cerca, en la estrecha plaza medieval, la fachada oeste está tan densamente e
 
 ## Cómo llegar
 
-La catedral se ubica en Place de la Cathédrale, en el histórico Grande Île, el casco antiguo de Estrasburgo declarado Patrimonio de la Humanidad por la UNESCO, un entramado de calles sin tráfico repleto de bares de vino y puestos de pretzels. Desde la estación principal de tren de Estrasburgo, son 20 minutos a pie o un breve trayecto en tranvía (Líneas A o D) hasta Langstross Grand'Rue o Broglie, seguido de un paseo de cinco minutos por las calles peatonales.
+La catedral se ubica en Place de la Cathédrale, en el histórico Grande Île, el casco antiguo de Estrasburgo declarado Patrimonio de la Humanidad por la UNESCO, un entramado de calles sin tráfico repleto de bares de vino y puestos de pretzels. Desde la estación principal de tren de Estrasburgo, son 20 minutos a pie o un breve trayecto en tranvía hasta Langstross Grand'Rue (Líneas A y D) o Broglie (Línea C), seguido de un paseo de cinco minutos por las calles peatonales.
 
 Si vienes desde la plaza Kléber, simplemente sigue a la multitud y a la aguja: aquí es realmente imposible perderse.
 
@@ -44,7 +44,7 @@ Dado lo concurrido que está este lugar durante todo el año, esa franja tempran
 
 ## Cómo visitarla como un local
 
-Ven a la apertura, no a la hora del almuerzo. Los estrasburgueses que entran de paso hacia el trabajo o los mercados navideños saben que el horario de las 8:30am es, de todos modos, cuando la luz a través del rosetón es mejor: baja y cálida, antes de que lleguen los autobuses turísticos de Colmar y Baden-Baden. La entrada a la nave en sí es gratuita: no hay taquilla en la que hacer fila, solo se pide (según un cartel en la puerta) guardar silencio, mantener los teléfonos en silencio y vestir de forma que hombros y rodillas queden razonablemente cubiertos, ya que se trata de un lugar de culto activo, no de un museo.
+Ven a la apertura, no a la hora del almuerzo. Los estrasburgueses que entran de paso hacia el trabajo o los mercados navideños saben que la nave está más tranquila hacia las 8:30am, antes de que lleguen los autobuses turísticos de Colmar y Baden-Baden. El rosetón mira al oeste, así que brilla más a última hora de la tarde. La entrada a la nave en sí es gratuita: no hay taquilla en la que hacer fila, solo se pide (según un cartel en la puerta) guardar silencio, mantener los teléfonos en silencio y vestir de forma que hombros y rodillas queden razonablemente cubiertos, ya que se trata de un lugar de culto activo, no de un museo.
 
 Si quieres ver el espectáculo del reloj astronómico o subir a la torre, compra esas entradas por separado en el mostrador cercano al pórtico sur, en lugar de asumir que tu visita a la iglesia ya las incluye. El error más grande que cometen los visitantes es tratar la plaza exterior como si fuera toda la experiencia y nunca entrar: las tallas exteriores son espectaculares, pero las vidrieras y el reloj merecen los veinte minutos extra.
 

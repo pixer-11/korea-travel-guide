@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: incheon-incheon-grand-park
-srcHash: '73fd590bc47c'
+srcHash: '62f77862c565'
 title: 'Incheon Grand Park: Guía de viaje (4,5★)'
 description: 'Incheon Grand Park es un gran parque urbano y montañoso en Namdong-gu que combina un zoológico gratuito, un jardín botánico, estanques y amplios prados; vale la pena dedicarle entre dos y cuatro horas. 4,5★ (6.787 reseñas): qué dicen los visitantes, horarios y consejos.'
 quickAnswer: Incheon Grand Park es un gran parque urbano y montañoso en Namdong-gu que combina un zoológico gratuito, un jardín botánico, estanques y amplios prados; vale la pena dedicarle entre dos y cuatro horas. Abre todos los días de 6am a 10pm y se llena los fines de semana entre las 9am y las 7pm, así que lo ideal es ir un día de semana por la mañana o un fin de semana después de las 9pm para disfrutar de un paseo más tranquilo.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cuál es el mejor momento del día para evitar las multitudes?
     a: Los días de semana a partir de las 7am suelen estar tranquilos de manera constante. Los fines de semana, el momento más calmado es después de las 9pm; el de mayor afluencia es entre las 9am y las 7pm los sábados y domingos.
   - q: ¿Cómo llego a Incheon Grand Park sin coche?
-    a: Toma la Línea 1 del metro de Incheon (Incheon Subway Line 1) hasta la estación Incheon Grand Park (Incheon Grand Park Station), cuya salida queda cerca de la entrada principal. Los taxis también son asequibles desde los barrios cercanos de Incheon.
+    a: Toma la Línea 2 del metro de Incheon (Incheon Subway Line 2) hasta la estación Incheon Grand Park (Incheon Grand Park Station), cuya salida queda cerca de la entrada principal. Los taxis también son asequibles desde los barrios cercanos de Incheon.
   - q: ¿Cuánto tiempo debería planear pasar allí?
     a: Con dos horas alcanza para un buen recorrido por el zoológico y el jardín botánico. Media jornada te permite añadir los senderos de la ladera y una vuelta completa alrededor del lago.
   - q: ¿Vale la pena visitarlo fuera de la primavera y el otoño?
@@ -26,7 +26,7 @@ No es una sola atracción, sino varias unidas entre sí: un zoológico, un jard�
 
 ## Cómo llegar
 
-El parque se encuentra en 236 Munemi-ro, en Namdong-gu, en el extremo sureste de Incheon. La forma más sencilla de llegar es a través de la estación Incheon Grand Park (Incheon Grand Park Station), en la Línea 1 del metro de Incheon (Incheon Subway Line 1); el propio nombre de la estación lo indica, y su salida queda cerca de la entrada principal.
+El parque se encuentra en 236 Munemi-ro, en Namdong-gu, en el extremo sureste de Incheon. La forma más sencilla de llegar es a través de la estación Incheon Grand Park (Incheon Grand Park Station), en la Línea 2 del metro de Incheon (Incheon Subway Line 2); el propio nombre de la estación lo indica, y su salida queda cerca de la entrada principal.
 
 Si vienes desde el centro de Incheon o desde Seúl, ten en cuenta que necesitarás hacer un transbordo si llegas desde más lejos por la Línea 1 o si conectas desde el AREX. Los taxis desde los barrios cercanos son económicos y prácticos si llevas niños o equipaje.
 

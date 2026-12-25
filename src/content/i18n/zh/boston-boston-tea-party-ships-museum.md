@@ -1,13 +1,13 @@
 ---
 lang: zh
 slug: boston-boston-tea-party-ships-museum
-srcHash: '141ac31e1fee'
+srcHash: '02bd20d03b3c'
 title: 波士顿倾茶事件船舶博物馆（Boston Tea Party Ships & Museum）旅行指南
 description: 波士顿倾茶事件船舶博物馆停靠在福特角运河（Fort Point Channel）畔的306 Congress St，就在南站（South Station）后面，建议预留60至90分钟参观时间。
 quickAnswer: 建议预留60至90分钟游览波士顿倾茶事件船舶博物馆（Boston Tea Party Ships & Museum），它停靠在福特角运河（Fort Point Channel）畔的306 Congress St，就在南站（South Station）后面。这是一场有真人演员、短片放映、两艘18世纪复原帆船和茶室体验的定时导览项目，因此务必提前在线预约时段——这里是波士顿人气最旺的景点之一，周末的中午时段常常一位难求。建议开门时刻或傍晚时分前往，以避开旅行团最集中的时段。
 faq:
   - q: 如何乘坐公共交通前往波士顿倾茶事件船舶博物馆？
-    a: 乘坐红线（Red Line，或银线Silver Line/橙线Orange Line）到南站（South Station），然后步行约五分钟至Congress Street Bridge上的306 Congress St即可到达。
+    a: 乘坐红线（Red Line）或银线（Silver Line）到波士顿南站（South Station），如果乘坐橙线（Orange Line），请在下城十字站换乘红线，然后步行约五分钟至Congress Street Bridge上的306 Congress St即可到达。
   - q: 参观应该预留多长时间？
     a: 建议预留60到90分钟——这是一场有固定流程的导览体验（介绍短片、甲板情景重现、展览、茶室），并非可以走马观花快速逛完的行程。
   - q: 是否需要提前预订门票？
@@ -26,7 +26,7 @@ faq:
 
 ## 如何前往
 
-博物馆位于306 Congress St，坐落在跨越福特角运河的Congress Street Bridge上，从南站（South Station）步行五分钟即可到达——南站本身有红线（Red Line）以及美铁（Amtrak）和通勤铁路（commuter rail）经过。如果你乘坐银线（Silver Line）或橙线（Orange Line）前来，南站仍是最方便的换乘枢纽。若从自由之路（Freedom Trail）或法尼尔厅（Faneuil Hall）出发，沿着绿道（Greenway）向南步行15到20分钟即可平坦抵达。这里没有专属停车场；如果自驾前来，南站和海港区（Seaport）附近的停车库是比较实际的选择。
+博物馆位于306 Congress St，坐落在跨越福特角运河的Congress Street Bridge上，从南站（South Station）步行五分钟即可到达——波士顿南站有红线（Red Line）、银线（Silver Line）以及美铁（Amtrak）和通勤铁路（commuter rail）经过。如果你乘坐橙线（Orange Line）前来，请在下城十字站换乘红线。若从自由之路（Freedom Trail）或法尼尔厅（Faneuil Hall）出发，沿着绿道（Greenway）向南步行15到20分钟即可平坦抵达。这里没有专属停车场；如果自驾前来，南站和海港区（Seaport）附近的停车库是比较实际的选择。
 
 ## 游览看点
 

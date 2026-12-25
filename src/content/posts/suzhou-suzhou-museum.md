@@ -48,7 +48,7 @@ faq:
   - q: Do I need to pay to enter Suzhou Museum?
     a: No, admission is free, but you need to reserve a timed-entry slot in advance online (or at the gate if slots remain) and bring your passport for ID verification.
   - q: How do I get to Suzhou Museum by public transport?
-    a: Take Metro Line 4 to Lindun Road Station and walk about 15–20 minutes north into the old city, or take a short taxi ride directly to 204 Dongbei Jie in Gusu District.
+    a: Take Metro Line 6 to Zhuozhengyuan Subo station (named after the Humble Administrator's Garden and the museum), a few minutes away on foot, or Line 4 to Beisita and walk about 15 minutes, or take a short taxi ride directly to 204 Dongbei Jie in Gusu District.
   - q: How much time should I budget?
     a: Plan on 90 minutes for a focused visit; allow closer to two hours if you want to linger in the courtyard garden and read through the calligraphy and ceramics galleries.
   - q: When is the best time to visit to avoid crowds?
@@ -57,7 +57,7 @@ faq:
     a: The Humble Administrator's Garden sits right next door, the Prince Zhong's Mansion backs onto the museum, and Guanqian Street's shops and Pingjiang Road's canal-side teahouses are both a short walk away.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-20'
+updatedDate: '2026-12-25'
 ---
 
 ## Why go
@@ -82,7 +82,7 @@ Bring a few extra minutes just to sit by the courtyard water rather than moving 
 
 The museum sits at 204 Dongbei Jie in the Gusu District, in the historic core north of the Guanqian Street shopping area. It's a short walk from Suzhou's canal-lined old town, and most visitors combine it with the Humble Administrator's Garden and the Suzhou Museum's neighbor, the Prince Zhong's Mansion, all within a few minutes of each other on foot.
 
-By metro, take Line 4 to Lindun Road Station and walk roughly 15–20 minutes north, or combine with a taxi/rideshare if you're coming straight from a hotel outside the old city, traffic on the narrow lanes near Pingjiang Road can slow things down.
+By metro, take Line 6 to Zhuozhengyuan Subo station, which is named after the Humble Administrator's Garden and the museum and is only a few minutes away on foot. Beisita on Line 4 is about a 15-minute walk. If you take a taxi or rideshare from a hotel outside the old city, traffic on the narrow lanes near Pingjiang Road can slow things down.
 
 ## When to go
 

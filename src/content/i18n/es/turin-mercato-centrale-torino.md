@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: turin-mercato-centrale-torino
-srcHash: '6eaec9f933c3'
+srcHash: 'c5280a3d35e2'
 title: 'Mercato Centrale Torino: dónde comer en Turín'
 description: 'Mercato Centrale Torino es un mercado gastronómico con múltiples puestos dentro del histórico edificio del mercado de Porta Palazzo, en Piazza della Repubblica: ideal para ir de puesto en puesto probando clásicos piamonteses, pizza y vermú.'
 quickAnswer: 'Mercato Centrale Torino es un mercado gastronómico con múltiples puestos dentro del histórico edificio del mercado de Porta Palazzo, en Piazza della Repubblica: ideal para ir de puesto en puesto probando clásicos piamonteses, pizza y vermú. Abre todos los días de 8am a medianoche, así que conviene ir un día entre semana por la tarde, en el hueco entre el almuerzo y el aperitivo, para evitar la avalancha del viernes y sábado por la noche.'
 faq:
   - q: ¿Cómo llego a Mercato Centrale Torino?
-    a: Está en Piazza della Repubblica 25, a 12–15 minutos a pie desde las estaciones de tren de Porta Nuova o Porta Susa, o con parada directa en las líneas de tranvía 4 y 13.
+    a: Está en Piazza della Repubblica 25, a unos 25 minutos a pie desde la estación de tren de Porta Nuova o la de Porta Susa. El tranvía 4 llega directamente desde Porta Nuova.
   - q: ¿Cuál es el horario de apertura?
     a: El mercado abre todos los días, de 8am a medianoche, cubriendo desde el desayuno hasta la cena tardía sin cerrar al mediodía.
   - q: ¿Cuál es el mejor momento para ir y evitar las multitudes?
@@ -28,7 +28,7 @@ El atractivo está en la variedad sin renunciar a la calidad: tu grupo puede rep
 
 ## Cómo llegar
 
-El mercado se encuentra en Piazza della Repubblica 25, justo donde el centro histórico de Turín da paso al multicultural barrio de Porta Palazzo. Son unos sencillos 12–15 minutos a pie hacia el norte desde Porta Nuova o Porta Susa si vienes desde la estación, o puedes tomar las líneas de tranvía 4 o 13, ambas con parada justo en la plaza. Si ya estás recorriendo Piazza Castello o el Museo Egipcio, es un paseo llano y directo de 10 minutos subiendo por Via Milano.
+El mercado se encuentra en Piazza della Repubblica 25, justo donde el centro histórico de Turín da paso al multicultural barrio de Porta Palazzo. Desde la estación de tren de Porta Nuova o la de Porta Susa son unos 25 minutos a pie, o puedes tomar en Porta Nuova el tranvía 4, que para justo en la plaza. Si ya estás recorriendo Piazza Castello o el Museo Egipcio, es un paseo llano y directo de 10 minutos subiendo por Via Milano.
 
 Busca el largo pabellón de techo acristalado con los puestos del mercado que se extienden hacia la plaza: eso es Porta Palazzo propiamente dicho, y la entrada de Mercato Centrale está dentro de él.
 

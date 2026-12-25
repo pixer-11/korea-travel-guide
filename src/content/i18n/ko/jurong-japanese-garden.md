@@ -1,13 +1,13 @@
 ---
 lang: ko
 slug: jurong-japanese-garden
-srcHash: '1e232ab47b0e'
+srcHash: 'f8e2c08c7cbd'
 title: 주롱 일본정원(Japanese Garden) 여행 가이드 (4.5★)
 description: 주롱에 자리한 일본정원은 연못과 석등, 아치형 다리가 어우러진 조용한 전통 조경 섬 공원으로, 매일 오전 5시 30분부터 자정까지 개방합니다. 4.5★(리뷰 927개). 방문객들의 후기와 운영 시간, 팁을 소개합니다.
 quickAnswer: 주롱에 자리한 일본정원은 연못과 석등, 아치형 다리가 어우러진 조용한 전통 조경 섬 공원으로, 매일 오전 5시 30분부터 자정까지 개방합니다. 아직 잘 알려지지 않은 곳이라 평일 오전이나 오후 6시 이후 저녁 시간에는 거의 인적이 없다시피 합니다. 45분에서 90분 정도 시간을 잡고, 바로 옆 중국정원(Chinese Garden)까지 함께 돌아보면 더 알찬 코스가 됩니다.
 faq:
   - q: 주롱 일본정원(Japanese Garden)까지는 어떻게 가나요?
-    a: 주롱 리전 라인(Jurong Region Line)을 타고 중국정원역(Chinese Garden MRT station)에서 내린 뒤, 주롱 레이크 가든(Jurong Lake Gardens)을 가로질러 10~15분 정도 걸으면 Yuan Ching Rd에 있는 둑길 입구에 도착합니다.
+    a: 동서선(East–West Line)을 타고 차이니즈가든역(Chinese Garden MRT station)에서 내린 뒤, 주롱 레이크 가든(Jurong Lake Gardens)을 가로질러 10~15분 정도 걸으면 Yuan Ching Rd에 있는 둑길 입구에 도착합니다.
   - q: 입장료가 있나요?
     a: 아니요, 입장은 무료이며 매표소도 따로 없습니다. 운영 시간 중에는 언제든 자유롭게 들어갈 수 있습니다.
   - q: 가장 한산한 방문 시간은 언제인가요?
@@ -34,7 +34,7 @@ faq:
 
 ## 가는 방법
 
-정원은 주롱 레이크 가든 서쪽 끝, 60 Yuan Ching Rd에 자리하고 있습니다. 주롱 리전 라인(Jurong Region Line) 중국정원역(Chinese Garden MRT station)에서 내리면 10\~15분이면 도착하는데, 공원 안으로 들어선 뒤 일본정원 둑길 입구에 다다르게 됩니다.
+정원은 주롱 레이크 가든 서쪽 끝, 60 Yuan Ching Rd에 자리하고 있습니다. 동서선(East–West Line) 차이니즈가든역(Chinese Garden MRT station)에서 내리면 10\~15분이면 도착하는데, 공원 안으로 들어선 뒤 일본정원 둑길 입구에 다다르게 됩니다.
 
 차로 가는 것도 어렵지 않습니다. 중국정원 쪽에 주차한 뒤 그늘진 평지 길을 따라 걸어가면 섬으로 이어집니다. 두 정원은 서로 붙어 있지만 별개의 공간이니, 두 곳을 함께 둘러볼 계획이라면 시간을 넉넉히 잡아두는 것이 좋습니다.
 

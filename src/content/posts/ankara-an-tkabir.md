@@ -64,33 +64,18 @@ tags:
 quickAnswer: Anıtkabir, Ankara's monumental mausoleum for Mustafa Kemal Atatürk, sits on Anıttepe hill in Çankaya and is worth two to three hours. It's extremely well-visited (well over 140,000 reviews and rated close to the maximum), so aim for a weekday between 9am and 5pm (the calmest window in the forecast) and avoid weekend crowds between 11am and 4pm.
 faq:
   - q: How do I get to Anıtkabir without a car?
-    a: >-
-      Take the Ankara Metro M1 line to Tandoğan station, then walk about 10–15
-      minutes uphill through the park to the main entrance. Taxis from central
-      districts like Kızılay or Ulus take roughly 10–15 minutes.
+    a: Take the Ankaray line (A1) to Anadolu/Anıtkabir station, which older maps call Tandoğan, then walk about 15–20 minutes uphill through the park. Taxis from central districts like Kızılay or Ulus take roughly 10–15 minutes.
   - q: Is there an entrance fee?
-    a: >-
-      No, entry to Anıtkabir, including the on-site museum, is free, which is
-      one reason it draws such large crowds year-round.
+    a: No, entry to Anıtkabir, including the on-site museum, is free, which is one reason it draws such large crowds year-round.
   - q: When is the quietest time to visit?
-    a: >-
-      Foot traffic data shows the calmest window is 9am–5pm on both weekdays and
-      weekends — practically speaking, arriving right at opening is your best
-      bet. Avoid weekends between 11am and 4pm, when crowds peak.
+    a: Foot traffic data shows the calmest window is 9am–5pm on both weekdays and weekends — practically speaking, arriving right at opening is your best bet. Avoid weekends between 11am and 4pm, when crowds peak.
   - q: How long should I plan to spend there?
-    a: >-
-      Set aside two to three hours to walk the Lion Road, visit the Hall of
-      Honor, and properly go through the War of Independence Museum, which is
-      easy to underestimate.
+    a: Set aside two to three hours to walk the Lion Road, visit the Hall of Honor, and properly go through the War of Independence Museum, which is easy to underestimate.
   - q: What's nearby if I want to combine the visit with something else?
-    a: >-
-      The site sits close to Ankara's government quarter in Çankaya; many
-      visitors pair it with a trip into Kızılay for lunch or continue on to the
-      Museum of Anatolian Civilizations in Ulus, which is a short taxi ride
-      away.
+    a: The site sits close to Ankara's government quarter in Çankaya; many visitors pair it with a trip into Kızılay for lunch or continue on to the Museum of Anatolian Civilizations in Ulus, which is a short taxi ride away.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-21'
+updatedDate: '2026-12-25'
 ---
 You feel the scale of Anıtkabir before you understand it. From the entrance on Anıttepe hill, a broad processional avenue (the Lion Road, Aslanlı Yol) stretches ahead, lined on both sides with stone lions modeled on Hittite originals, spaced with a deliberate, almost military rhythm. There's no rushing this approach; it's built to slow you down, to make you feel small before you reach the vast paved ceremonial square, the Peace Park's pines rustling somewhere behind the limestone facades that flank it.
 
@@ -100,7 +85,7 @@ Anıtkabir is the physical center of modern Turkish identity. Completed in 1953,
 
 ## Getting there
 
-Anıtkabir sits in the Çankaya district, an easy stretch above the government quarter. The Ankara Metro's Tandoğan station on the M1 line is the closest stop, roughly a 10–15 minute walk uphill through the surrounding park gates. Taxis are cheap and common from anywhere in the city center; if you're coming from Ulus or Kızılay, the ride takes only about ten to fifteen minutes depending on traffic.
+Anıtkabir sits in the Çankaya district, an easy stretch above the government quarter. The usual stop is Anadolu/Anıtkabir on the Ankaray line (A1), still called Tandoğan on older maps. From there it is a 15–20 minute walk uphill through the park. Taxis are cheap and common from anywhere in the city center; if you're coming from Ulus or Kızılay, the ride takes only about ten to fifteen minutes depending on traffic.
 
 There's no single "front door". The site has multiple gated entrances feeding into the Lion Road, so follow signage toward the main pedestrian approach rather than the vehicle gates.
 

@@ -43,29 +43,18 @@ quickAnswer: >-
   and school buses arrive.
 faq:
   - q: Do I need a ticket to visit the Texas Capitol?
-    a: >-
-      No. Entry, the self-guided walk-through, and the guided tours are all
-      free. You just pass through security screening at the entrance.
+    a: No. Entry, the self-guided walk-through, and the guided tours are all free. You just pass through security screening at the entrance.
   - q: What are the opening hours?
-    a: >-
-      7am–8pm Monday through Friday, and 9am–8pm on Saturday and Sunday. Confirm
-      current hours before visiting, since government building schedules can
-      shift around holidays or legislative sessions.
+    a: 7am–8pm Monday through Friday, and 9am–8pm on Saturday and Sunday. Confirm current hours before visiting, since government building schedules can shift around holidays or legislative sessions.
   - q: When is it quietest?
-    a: >-
-      Weekday mornings right at opening tend to be calmest, before school tour
-      groups and midday visitors arrive. Weekend afternoons are the busiest.
+    a: Weekday mornings right at opening tend to be calmest, before school tour groups and midday visitors arrive. Weekend afternoons are the busiest.
   - q: How long should I plan to spend there?
-    a: >-
-      About 45 minutes to an hour to see the rotunda and chambers, longer if you
-      also want to walk the 22 acres of grounds and monuments outside.
+    a: About 45 minutes to an hour to see the rotunda and chambers, longer if you also want to walk the 22 acres of grounds and monuments outside.
   - q: How do I get there without a car?
-    a: >-
-      Take MetroRail's Red Line to Capitol Station, a few blocks east, or hop on
-      one of the downtown bus routes along Congress or 11th Street.
+    a: Take one of the downtown bus routes along Congress or 11th Street. MetroRail's Red Line ends at Downtown Station on 4th Street, a 15–20 minute walk south of the Capitol.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-23'
+updatedDate: '2026-12-25'
 ---
 
 ## Why go
@@ -78,7 +67,7 @@ Walk up Congress Avenue and the dome catches the light first, a copper-green cap
 
 The Capitol sits at 1100 Congress Ave., at the north end of the avenue, an easy walk from downtown Austin.
 
-- Capitol Station on the MetroRail Red Line drops you a few blocks east
+- The MetroRail Red Line ends at Downtown Station on 4th Street, a 15–20 minute walk south of the Capitol
 - Several downtown bus routes stop along Congress or 11th Street
 - Metered street parking exists but fills fast; there's a visitor parking garage at San Jacinto and 12th
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: paris-ntx-2027-europe-tour-x-connect-paris
-srcHash: '934c18537dfa'
+srcHash: 'ed40a7aa9122'
 title: 'NTX 2027 Europe Tour X:CONNECT Paris: fecha, entradas y recinto (París)'
 description: El concierto de NTX 2027 Europe Tour X:CONNECT en París es el miércoles 20 de enero de 2027 en el Alhambra, una pequeña sala de conciertos del distrito 10 de París, junto a la plaza de la República.
 quickAnswer: El concierto de NTX 2027 Europe Tour X:CONNECT en París es el miércoles 20 de enero de 2027 en el Alhambra, una pequeña sala de conciertos del distrito 10 de París, junto a la plaza de la República. NTX vende las entradas a través de su agencia y de la promotora de la gira. La parada de metro más cercana es Jacques Bonsergent, en la línea 5.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuándo y dónde es el concierto X:CONNECT de NTX en París?
     a: Es el miércoles 20 de enero de 2027 en el Alhambra, en la rue Yves Toudic, en el distrito 10, junto a la plaza de la República.
   - q: ¿Cuál es la estación de metro más cercana al Alhambra?
-    a: La más cercana es Jacques Bonsergent, en la línea 5, a pocos minutos a pie. También queda cerca République (líneas 3, 5, 8, 9, 11), y Gare du Nord está a tres paradas por la línea 5.
+    a: La más cercana es Jacques Bonsergent, en la línea 5, a pocos minutos a pie. También queda cerca République (líneas 3, 5, 8, 9, 11), y Gare du Nord está a dos paradas de Jacques Bonsergent por la línea 5.
   - q: ¿Dónde se venden las entradas?
     a: La agencia de NTX y la promotora de la gira X:CONNECT se encargan de los enlaces de venta, el horario de apertura de puertas y las normas de acceso de la fecha de París.
   - q: ¿Qué tal es el Alhambra para un concierto de K-pop?
@@ -32,7 +32,7 @@ Una noche laborable de enero, lo más cómodo es ir en metro. La línea que conv
 
 - **Jacques Bonsergent (línea 5):** es la estación más próxima, a pocos minutos a pie.
 - **République (líneas 3, 5, 8, 9, 11):** este gran nudo de correspondencias queda a un breve paseo, cruzando la plaza.
-- **Gare du Nord (línea 5):** quienes llegan en Eurostar o Thalys están a solo tres paradas de Jacques Bonsergent por la línea 5.
+- **Gare du Nord (línea 5):** quienes llegan en Eurostar están a solo dos paradas de Jacques Bonsergent por la línea 5.
 - **Gare de l'Est (línea 5):** a una sola parada, resulta práctica para quienes vienen en tren desde el este de Francia o desde Alemania.
 
 Entre semana, el metro deja de circular hacia la 1 de la madrugada. A partir de esa hora pasan por République los autobuses nocturnos Noctilien. Los fans que vienen de fuera suelen alojarse cerca de Gare de l'Est o de République para poder volver andando.

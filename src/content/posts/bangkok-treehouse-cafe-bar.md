@@ -98,7 +98,7 @@ faq:
       2,600+ reviews), booking ahead or arriving early is recommended for
       weekend evenings.
 aiGenerated: true
-updatedDate: '2026-11-27'
+updatedDate: '2026-12-25'
 ---
 
 ## Why go
@@ -109,7 +109,7 @@ Bangkok has no shortage of concept cafés, but Treehouse Cafe & Bar has earned a
 
 The address is 20 Sukhumvit 31, in Khwaeng Khlong Tan Nuea, Watthana district, one of Bangkok's most walkable, expat-friendly pockets, sandwiched between the Sukhumvit and Ploenchit corridors. The easiest approach is via **Phrom Phong BTS station** (Sukhumvit Line), from which it's roughly a 10–15 minute walk north into the Soi 31 network of smaller lanes. If you'd rather skip the walk in Bangkok's heat, a metered taxi or Grab from the station takes just a few minutes.
 
-Asok BTS/MRT interchange is also within reach if you're coming from the Sukhumvit MRT line side, adding a bit more walking time. Given the soi (side-street) address, expect to duck off the main road into a quieter, tree-lined residential lane. This is typical of Bangkok's best-hidden cafés and part of the charm.
+The interchange of Asok BTS and Sukhumvit MRT (Blue Line) is about as close, so use whichever line suits you. Given the soi (side-street) address, expect to duck off the main road into a quieter, tree-lined residential lane. This is typical of Bangkok's best-hidden cafés and part of the charm.
 
 ## What to see and eat
 

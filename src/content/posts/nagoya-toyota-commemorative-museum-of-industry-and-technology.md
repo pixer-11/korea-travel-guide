@@ -70,33 +70,19 @@ quickAnswer: >-
   to see the working textile looms and the origins of the car company that grew
   from them.
 faq:
-  - q: >-
-      How do I get to the Toyota Commemorative Museum of Industry and
-      Technology?
-    a: >-
-      Take the Meitetsu Nagoya Line or JR Tokaido Line to Sako Station, then
-      walk about 5 minutes from the north exit. It's roughly one or two stops
-      from Nagoya Station.
+  - q: How do I get to the Toyota Commemorative Museum of Industry and Technology?
+    a: Take the Meitetsu Nagoya Main Line to Sako Station, one stop from Meitetsu Nagoya, then walk about 5 minutes. JR trains don't stop there.
   - q: What are the opening hours?
-    a: >-
-      Tuesday to Sunday, 9:30am–5pm. It's closed all day Monday, so plan around
-      that if you're building a Nagoya itinerary.
+    a: Tuesday to Sunday, 9:30am–5pm. It's closed all day Monday, so plan around that if you're building a Nagoya itinerary.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekday mornings right after the 9:30am opening are calmest. Weekends see
-      heavy crowds between 10am and 5pm, so avoid that window if possible.
+    a: Weekday mornings right after the 9:30am opening are calmest. Weekends see heavy crowds between 10am and 5pm, so avoid that window if possible.
   - q: How long should I spend there?
-    a: >-
-      Plan for two to three hours to see both the textile and automobile halls
-      properly, including at least one live loom demonstration.
+    a: Plan for two to three hours to see both the textile and automobile halls properly, including at least one live loom demonstration.
   - q: What else is nearby?
-    a: >-
-      Noritake Garden, the ceramics maker's former factory site turned public
-      park, is an easy walk away and makes a good pairing for a half-day out in
-      Nishi Ward.
+    a: Noritake Garden, the ceramics maker's former factory site turned public park, is an easy walk away and makes a good pairing for a half-day out in Nishi Ward.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-19'
+updatedDate: '2026-12-25'
 ---
 ## Why go
 
@@ -106,9 +92,9 @@ You come for the machines themselves—dozens of them, still running. Staff demo
 
 ## Getting there
 
-The museum sits in Nishi Ward at Noritakeshinmachi, inside the Sangyo Gijutsu Kinenkan complex. The closest station is Sako, served by both the Meitetsu Nagoya Line and the JR Tokaido Line, about a 5-minute walk from the north exit.
+The museum sits in Nishi Ward at Noritakeshinmachi, inside the Sangyo Gijutsu Kinenkan complex. The closest station is Sako on the Meitetsu Nagoya Main Line, one stop from Meitetsu Nagoya and about a 5-minute walk from the museum. JR trains don't stop there.
 
-If you're coming from central Nagoya Station, it's one or two stops depending on the line, genuinely one of the easiest big-name attractions to reach in the city. Taxis from Nagoya Station take under 15 minutes in normal traffic.
+If you're coming from Nagoya Station, it's a single stop, genuinely one of the easiest big-name attractions to reach in the city. Taxis from Nagoya Station take under 15 minutes in normal traffic.
 
 ## What to see
 

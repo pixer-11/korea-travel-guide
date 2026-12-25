@@ -51,32 +51,18 @@ quickAnswer: >-
   into the surrounding hillside trails.
 faq:
   - q: How do I get to Gwanggyo Lake Park from central Suwon?
-    a: >-
-      Take the Suin-Bundang Line to Gwanggyo Jungang Station; several exits lead
-      directly to the lake's plaza side. It's also a short taxi ride from Suwon
-      Station.
+    a: Take the Shinbundang Line to Gwanggyo Jungang Station; several exits lead directly to the lake's plaza side. It's also a short taxi ride from Suwon Station.
   - q: Is there an entrance fee?
-    a: >-
-      No, the park is free to enter and open 24 hours every day, so there's no
-      ticket to book in advance.
+    a: No, the park is free to enter and open 24 hours every day, so there's no ticket to book in advance.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekday mornings are calmest. Weekend evenings, especially around
-      fountain-show times, draw the heaviest crowds, so avoid those if you want
-      space on the boardwalk.
+    a: Weekday mornings are calmest. Weekend evenings, especially around fountain-show times, draw the heaviest crowds, so avoid those if you want space on the boardwalk.
   - q: How long should I plan to spend here?
-    a: >-
-      Budget 40 minutes for a loop around just the smaller Sinsan-ho lake, or
-      two to three hours for the fuller loop including Woncheon-ho and the
-      surrounding forest paths.
+    a: Budget 40 minutes for a loop around just the smaller Sinsan-ho lake, or two to three hours for the fuller loop including Woncheon-ho and the surrounding forest paths.
   - q: What's the best season to visit?
-    a: >-
-      Early April for cherry blossoms along the western paths, or late October
-      into November for maple and ginkgo colour. Both are peak weekend crowd
-      times, so a weekday visit helps.
+    a: Early April for cherry blossoms along the western paths, or late October into November for maple and ginkgo colour. Both are peak weekend crowd times, so a weekday visit helps.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-29'
+updatedDate: '2026-12-25'
 ---
 
 Gwanggyo Lake Park sits in the middle of one of Suwon's newest districts, and it shows: glass apartment towers and office blocks rise directly behind the treeline, framing the water like a backdrop nobody quite expects in a Korean park. The park itself is built around two reservoirs, Woncheon-ho and Sinsan-ho, joined by a long pedestrian bridge and wrapped almost entirely in a wooden boardwalk.
@@ -123,7 +109,7 @@ The mistake most first-time visitors make is treating this as a quick 20-minute 
 
 ## Getting there and practicalities
 
-The park sits in Yeongtong-gu, on the eastern edge of central Suwon, easily reached from Gwanggyo Jungang Station on the Suin-Bundang Line; several exits lead directly toward the lake's plaza side. It's also a short taxi ride from Suwon Station if you're coming from central Suwon or Seoul via the Bundang Line or KTX.
+The park sits in Yeongtong-gu, on the eastern edge of central Suwon, easily reached from Gwanggyo Jungang Station on the Shinbundang Line; several exits lead directly toward the lake's plaza side. It's also a short taxi ride from Suwon Station if you're coming from central Suwon or Seoul via the Bundang Line or KTX.
 
 There's no admission fee and no closing time, since the park operates 24 hours every day of the week. That said, most amenities like the fountain show and rock-climbing sessions run on their own daytime and evening schedules, so treat the round-the-clock access as freedom to walk, not a guarantee that every feature is running whenever you arrive.
 

@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: chicago-cloud-gate
-srcHash: '5d67fbec02f7'
+srcHash: '14204c5d8019'
 title: 云门:芝加哥旅行指南
 description: 云门(Cloud Gate)——因其外形而被普遍称为"豆子"(The Bean)——坐落于千禧公园(Millennium Park)西北角的AT&T广场，地址为201 E Randolph St。
 quickAnswer: 云门(Cloud Gate)——因其外形而被普遍称为"豆子"(The Bean)——坐落于千禧公园(Millennium Park)西北角的AT&T广场，地址为201 E Randolph St。它免费开放，全天24小时可参观，最佳游览时间是清晨或日落后以避开人群;建议预留20-30分钟，若想在凹面"omphalos"(脐眼)下方拍照则需更多时间。
@@ -9,7 +9,7 @@ faq:
   - q: 参观云门需要门票吗?
     a: 不需要。这是千禧公园内一座免费的户外公共雕塑，全天24小时都可以前往参观。
   - q: 如何搭乘公共交通前往云门?
-    a: 可搭乘CTA红线(Red Line)到Lake站，或蓝线/棕线/绿线/橙线/紫线/粉线(Blue/Brown/Green/Orange/Purple/Pink lines)到Washington/Wabash站，然后向东步行约5-10分钟即可到达位于201 E Randolph St的千禧公园。
+    a: 可搭乘CTA红线(Red Line)到湖站、蓝线(Blue Line)到华盛顿站，或棕线、绿线、橙线、粉线或紫线到华盛顿／沃巴什站，然后向东步行约5-10分钟即可到达位于201 E Randolph St的千禧公园。
   - q: 应该安排多长时间参观?
     a: 大多数游客会花20-30分钟绕行雕塑并拍照;如果还打算游览千禧公园的其他区域，建议预留更多时间。
   - q: 避开人群的最佳时间是什么时候?
@@ -26,7 +26,7 @@ faq:
 
 ## 如何前往
 
-云门坐落于千禧公园西北区域的AT&T广场内，地址是201 E Randolph St, Chicago, IL 60602。最近的通勤铁路站是几乎就在公园正下方的Metra Electric线Millennium Station站；若要搭乘常规的"L"轻轨，可乘坐红线、蓝线、棕线、绿线、橙线、紫线或粉线(Red, Blue, Brown, Green, Orange, Purple, Pink lines)到Lake站(红线站)或Washington/Wabash站，两站均需向东步行五到十分钟。
+云门坐落于千禧公园西北区域的AT&T广场内，地址是201 E Randolph St, Chicago, IL 60602。最近的通勤铁路站是几乎就在公园正下方的Metra Electric线Millennium Station站；若要搭乘常规的"L"轻轨，可乘坐红线到湖站、蓝线到华盛顿站，或棕线、绿线、橙线、粉线或紫线到华盛顿／沃巴什站。从这几个站出发，向东步行五到十分钟即可到达。
 
 市中心有多条公交线路沿密歇根大道(Michigan Avenue)和兰道夫街(Randolph Street)行驶，距离仅一两个街区。如果自驾前往，位于公园地下、密歇根大道旁的千禧公园停车场(Millennium Park Garage)是最方便的停车选择，入口设在哥伦布大道(Columbus Drive)和门罗街(Monroe Street)。从上述任一地点前往雕塑都是平坦、无障碍的步行路线——到达广场本身无需上下楼梯。
 
@@ -36,7 +36,7 @@ faq:
 
 清晨(日出后不久)的光线能呈现最纯净的反射效果，且画面中人较少；而在蓝调时刻(blue hour)前往，当天际线的灯光亮起时，雕塑表面会变成一面暖色调的城市之镜。
 
-云门只是这座大型公园中的一个景点，因此最好将它与周边景点结合游览，而非单独前往。皇冠喷泉(Crown Fountain)配有轮换播放的LED人脸投影和倒影池，步行几分钟即可到达其南侧，天气暖和时尤其受孩子们喜爱。弗兰克·盖里(Frank Gehry)设计的露天音乐台——杰·普利兹克音乐厅(Jay Pritzker Pavilion),在西侧几分钟步行距离内，夏季会举办免费音乐会。
+云门只是这座大型公园中的一个景点，因此最好将它与周边景点结合游览，而非单独前往。皇冠喷泉(Crown Fountain)配有轮换播放的LED人脸投影和倒影池，步行几分钟即可到达其南侧，天气暖和时尤其受孩子们喜爱。弗兰克·盖里(Frank Gehry)设计的露天音乐台——杰·普利兹克音乐厅(Jay Pritzker Pavilion)，往东北方向走两分钟左右就到，夏季会举办免费音乐会。
 
 芝加哥艺术学院(Art Institute of Chicago)的现代艺术馆就在门罗街(Monroe Street)对面，通过尼克尔斯桥(Nichols Bridgeway)人行桥相连，非常方便将参观云门与几个小时的艺术鉴赏结合起来。
 

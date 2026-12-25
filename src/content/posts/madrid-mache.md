@@ -19,7 +19,7 @@ faq:
   - q: Is there live music every night?
     a: The lively cocktail bar features live music on weekends specifically; weeknights are generally calmer and more restaurant-like. Confirm the current schedule directly with Maché before visiting.
   - q: How do I get there by metro?
-    a: Sevilla or Antón Martín on Line 2 are the closest stations, with Sol (Lines 1, 2, 3) also within walking distance if you're coming from elsewhere in central Madrid.
+    a: Antón Martín (Line 1) and Sevilla (Line 2) are the closest stations, with Sol (Lines 1, 2, 3) also within walking distance if you're coming from elsewhere in central Madrid.
 aiGenerated: true
 heroImage:
   url: https://fastly.4sqi.net/img/general/original/32101378_gcOv6AR0z-1KO78aIpwOYrYVA5JAwbxs3S1e6ff2KAc.jpg
@@ -29,6 +29,7 @@ heroImage:
   focus:
     x: 45
     'y': 50
+updatedDate: '2026-12-25'
 ---
 
 ## Where Maché fits into Barrio de las Letras
@@ -67,9 +68,9 @@ Because this is a recently-trending spot, details like exact opening times and w
 
 ## Getting there
 
-Barrio de las Letras is best reached on foot or by metro. Sevilla and Antón Martín stations (Line 2) both sit within easy walking distance of the neighbourhood, as does Sol (Lines 1, 2 and 3) if you're coming from further out. The area's narrow streets aren't built for driving, so plan to walk the last stretch regardless of how you arrive.
+Barrio de las Letras is best reached on foot or by metro. Sevilla (Line 2) and Antón Martín (Line 1) both sit within easy walking distance of the neighbourhood, as does Sol (Lines 1, 2 and 3) if you're coming from further out. The area's narrow streets aren't built for driving, so plan to walk the last stretch regardless of how you arrive.
 
-Given the barrio's density, it's worth pairing a Maché visit with a wider wander: Plaza Santa Ana for a pre-dinner drink, the Prado and Reina Sofía museums a short walk south for anyone spending the day in the area first.
+Given the barrio's density, it's worth pairing a Maché visit with a wider wander: Plaza Santa Ana for a pre-dinner drink, the Prado a short walk east and the Reina Sofía a short walk south for anyone spending the day in the area first.
 
 ## Ordering and settling the tab
 

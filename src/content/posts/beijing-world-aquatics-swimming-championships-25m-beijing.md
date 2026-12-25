@@ -16,12 +16,12 @@ eventFactsAsked: true
 tags:
   - beijing
   - event
-quickAnswer: The World Aquatics Swimming Championships (25m) Beijing runs from December 1–6, 2026 at the Beijing National Aquatics Centre, the Water Cube on the Olympic Green. World Aquatics publishes the race schedule and ticket links on worldaquatics.com. The venue is a short walk from Olympic Green Station on Subway Line 8.
+quickAnswer: The World Aquatics Swimming Championships (25m) Beijing runs from December 1–6, 2026 at the Beijing National Aquatics Centre, the Water Cube on the Olympic Green. World Aquatics publishes the race schedule and ticket links on worldaquatics.com. Olympic Green Station (Lines 8 and 15) and Olympic Sports Center Station (Line 8) are each about 15 minutes' walk away.
 faq:
   - q: When are the World Aquatics Swimming Championships (25m) in Beijing?
     a: They run from December 1–6, 2026. World Aquatics publishes the daily session schedule on worldaquatics.com.
   - q: Where is the venue and how do I get there?
-    a: Races are held at the Beijing National Aquatics Centre (Water Cube) on the Olympic Green in Chaoyang District. The closest subway stop is Olympic Green Station on Line 8. Olympic Sports Center Station (Lines 8 and 15) is also within walking distance.
+    a: Races are held at the Beijing National Aquatics Centre (Water Cube) on the Olympic Green in Chaoyang District. Olympic Sports Center Station (Line 8) and Olympic Green Station (Lines 8 and 15) are both about a 15-minute walk away.
   - q: Where are tickets sold?
     a: Ticket links and session information are on the organiser's site, worldaquatics.com. Large events in China usually use real-name tickets, so international spectators carry the passport they booked with.
   - q: Which sessions are best to attend?
@@ -40,6 +40,7 @@ heroImage:
     'y': 21
     top: 15
     bottom: 26
+updatedDate: '2026-12-25'
 ---
 ## Six days of short-course racing
 
@@ -63,8 +64,8 @@ Inside, the stands rise steeply on both sides of the pool, so even the upper row
 
 The Water Cube sits in Chaoyang District, in Beijing's north. Most spectators take the subway:
 
-- **Olympic Green Station (Line 8)** is the closest stop, a walk of several minutes across the plaza.
-- **Olympic Sports Center Station (Lines 8 and 15)** is a short walk south and is useful if you are coming from Line 15.
+- **Olympic Green Station (Lines 8 and 15)** is north of the arena, about 15 minutes on foot across the plaza. It is the one to use if you are coming from Line 15.
+- **Olympic Sports Center Station (Line 8)** is about as far, on the south side.
 - **Taxis and ride-hailing** apps drop off on the roads around the Green. Cars cannot drive onto the plaza itself.
 
 Early December in Beijing is cold and dry. Nights often drop below freezing, and wind crosses the open plaza with nothing to stop it. Spectators usually dress in layers, because the arena is warm once you are inside.

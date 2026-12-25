@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: valencia-la-lonja-de-la-seda-de-valencia
-srcHash: '09fa1400397d'
+srcHash: '7963d3c8fce6'
 title: 'La Lonja de la Seda de Valencia: Guía de viaje'
 description: La Lonja de la Seda, la antigua lonja de comercio de seda de Valencia declarada Patrimonio de la Humanidad por la UNESCO, se encuentra en Ciutat Vella, en C/ de la Llotja, 2, justo enfrente del Mercado Central.
 quickAnswer: 'La Lonja de la Seda, la antigua lonja de comercio de seda de Valencia declarada Patrimonio de la Humanidad por la UNESCO, se encuentra en Ciutat Vella, en C/ de la Llotja, 2, justo enfrente del Mercado Central. Dedícale entre 45 y 60 minutos, céntrate en las columnas retorcidas de estilo corintio de la Sala de Contratación y en el artesonado del Consulado del Mar, y ve temprano un día laborable para evitar las aglomeraciones: es una parada muy popular y las colas se forman rápido en cuanto llegan los grupos turísticos.'
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cuál es el mejor momento para visitarla y evitar las multitudes?
     a: Ve un día laborable justo a la hora de apertura. Es uno de los monumentos más visitados de Valencia, y los grupos turísticos y las excursiones de cruceros se acumulan hacia el mediodía, especialmente los fines de semana y en temporada alta.
   - q: ¿Cómo llego a La Lonja de la Seda en transporte público?
-    a: Toma el metro hasta la estación de Xàtiva (Líneas 3, 5, 7, 9) y camina unos 10 minutos hasta Ciutat Vella. La mayoría de los viajeros simplemente caminan desde la Plaza del Ayuntamiento o la Plaza de la Reina, ambas a menos de 10 minutos.
+    a: Toma el metro hasta la estación de Xàtiva (Líneas 3, 5 y 9) y camina unos 10 minutos hasta Ciutat Vella. La mayoría de los viajeros simplemente caminan desde la Plaza del Ayuntamiento o la Plaza de la Reina, ambas a menos de 10 minutos.
   - q: ¿Qué hay cerca que pueda combinar con esta visita?
     a: El Mercado Central está justo enfrente, al otro lado de la plaza, y la Catedral de Valencia, las Torres de Serranos y la Plaza de la Reina se encuentran a 10-15 minutos a pie por el casco antiguo.
   - q: ¿El edificio es completamente interior, así que es buena opción para un día de lluvia?
@@ -34,7 +34,7 @@ Al cruzar al Consulado del Mar, el ambiente cambia por completo: techos artesona
 
 ## Cómo llegar
 
-La Lonja se encuentra en pleno corazón de Ciutat Vella, justo enfrente del Mercado Central al otro lado de la Plaza del Mercado, y a poca distancia de las Torres de Serranos y la Catedral. La parada de metro más cercana es Xàtiva (Líneas 3, 5, 7, 9), a unos 10 minutos a pie, aunque la mayoría de los visitantes llegan caminando desde la Plaza del Ayuntamiento o la Plaza de la Reina, ambas a unos 8-10 minutos por las estrechas calles del casco antiguo. Si te alojas en cualquier punto de Ciutat Vella, puedes llegar simplemente a pie.
+La Lonja se encuentra en pleno corazón de Ciutat Vella, justo enfrente del Mercado Central al otro lado de la Plaza del Mercado, y a poca distancia de las Torres de Serranos y la Catedral. La parada de metro más cercana es Xàtiva (Líneas 3, 5 y 9), a unos 10 minutos a pie, aunque la mayoría de los visitantes llegan caminando desde la Plaza del Ayuntamiento o la Plaza de la Reina, ambas a unos 8-10 minutos por las estrechas calles del casco antiguo. Si te alojas en cualquier punto de Ciutat Vella, puedes llegar simplemente a pie.
 
 ## Cuándo ir
 

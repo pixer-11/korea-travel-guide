@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: valencia-la-lonja-de-la-seda-de-valencia
-srcHash: '09fa1400397d'
+srcHash: '7963d3c8fce6'
 title: 瓦伦西亚丝绸交易所（La Lonja de la Seda）：旅行指南
 description: 丝绸交易所（La Lonja de la Seda）是瓦伦西亚一处被列入联合国教科文组织（UNESCO）名录的昔日丝绸交易所，位于老城区（Ciutat Vella）的 C/ de la Llotja, 2，正对中央市场（Mercado Central）。
 quickAnswer: 丝绸交易所（La Lonja de la Seda）是瓦伦西亚一处被列入联合国教科文组织（UNESCO）名录的昔日丝绸交易所，位于老城区（Ciutat Vella）的 C/ de la Llotja, 2，正对中央市场（Mercado Central）。安排45-60分钟即可，重点看交易大厅（Sala de Contratación）内如科林斯柱般扭转盘旋的立柱，以及海事领事馆（Consulado del Mar）的镶格藻井天花板；建议工作日一早前往以避开人潮——这里是热门景点，一旦旅行团抵达，排队队伍会很快变长。
@@ -11,7 +11,7 @@ faq:
   - q: 什么时候去人最少？
     a: 建议选择工作日刚开门的时段前往。这里是瓦伦西亚参观人数最多的古迹之一，到了中午，旅行团和邮轮团客就会大量涌入，尤其是在周末和旅游旺季。
   - q: 如何乘坐公共交通前往丝绸交易所？
-    a: 乘地铁到哈蒂瓦站（Xàtiva，3、5、7、9号线），然后步行约10分钟进入老城区（Ciutat Vella）。不过大多数游客会直接从市政厅广场（Plaza del Ayuntamiento）或女王广场（Plaza de la Reina）步行前往，两地距离都在10分钟以内。
+    a: 乘地铁到哈蒂瓦站（Xàtiva，3、5、9号线），然后步行约10分钟进入老城区（Ciutat Vella）。不过大多数游客会直接从市政厅广场（Plaza del Ayuntamiento）或女王广场（Plaza de la Reina）步行前往，两地距离都在10分钟以内。
   - q: 附近还有哪些景点可以一并游览？
     a: 中央市场（Mercado Central）就在广场对面，而瓦伦西亚主教座堂（Valencia Cathedral）、塞拉诺塔（Torres de Serranos）和女王广场（Plaza de la Reina）都在步行10-15分钟范围内，穿过老城区即可到达。
   - q: 这里是否全部在室内，适合雨天参观吗？
@@ -32,7 +32,7 @@ faq:
 
 ## 如何前往
 
-丝绸交易所（Lonja）坐落于老城区（Ciutat Vella）中心地带，隔着市场广场（Plaza del Mercado）正对中央市场（Mercado Central），距塞拉诺塔（Torres de Serranos）和主教座堂（Cathedral）也仅几步之遥。最近的地铁站是哈蒂瓦站（Xàtiva，3、5、7、9号线），步行约10分钟；不过大多数游客都是从市政厅广场（Plaza del Ayuntamiento）或女王广场（Plaza de la Reina）步行而来，穿过老城区狭窄的街巷，大约8-10分钟即可到达。如果你住在老城区（Ciutat Vella）内，步行前往即可。
+丝绸交易所（Lonja）坐落于老城区（Ciutat Vella）中心地带，隔着市场广场（Plaza del Mercado）正对中央市场（Mercado Central），距塞拉诺塔（Torres de Serranos）和主教座堂（Cathedral）也仅几步之遥。最近的地铁站是哈蒂瓦站（Xàtiva，3、5、9号线），步行约10分钟；不过大多数游客都是从市政厅广场（Plaza del Ayuntamiento）或女王广场（Plaza de la Reina）步行而来，穿过老城区狭窄的街巷，大约8-10分钟即可到达。如果你住在老城区（Ciutat Vella）内，步行前往即可。
 
 ## 什么时候去
 

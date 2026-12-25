@@ -1,13 +1,13 @@
 ---
 lang: zh
 slug: bordeaux-place-de-la-bourse
-srcHash: 'df83967d1e97'
+srcHash: '7f8e5089e0eb'
 title: 波尔多证券交易所广场旅行指南（4.7★）
 description: 证券交易所广场（Place de la Bourse）是波尔多面向加龙河的十八世纪代表性广场，因水之镜（Miroir d'Eau）而闻名。这片巨大的倒影水池能把建筑立面变成一面镜子。4.7★（20,563条评价），看看游客怎么说，附开放时间与实用建议。
 quickAnswer: 证券交易所广场是波尔多面向加龙河的十八世纪代表性广场，因水之镜而闻名。这片巨大的倒影水池能把建筑立面变成一面镜子。广场全天二十四小时开放，但建议工作日早上7点到9点、周末早上7点到10点前往，这时人还很少，中午之后游客和旅行团才会陆续涌入。
 faq:
   - q: 怎么去证券交易所广场？
-    a: 乘坐电车B线或C线，在证券交易所广场站（Place de la Bourse）下车，出站就是广场。从喜剧院广场（Place de la Comédie）沿红帽街（Cours du Chapeau Rouge）步行过去也只需10分钟。
+    a: 乘坐电车C线、D线或E线，在证券交易所广场站（Place de la Bourse）下车，出站就是广场。从喜剧院广场（Place de la Comédie）沿红帽街（Cours du Chapeau Rouge）步行过去也只需10分钟。
   - q: 需要门票吗？
     a: 不需要。这是一座全天24小时开放的公共广场，没有门票，也不需要预约。
   - q: 什么时候人最少？
@@ -32,7 +32,7 @@ faq:
 
 广场就坐落在加龙河左岸，位于老城区面朝沙特龙（Chartrons）的那一段。
 
-- 电车：乘B线或C线在证券交易所广场站（Place de la Bourse）下车，出站即到广场
+- 电车：乘C线、D线或E线在证券交易所广场站（Place de la Bourse）下车，出站即到广场
 - 步行：从喜剧院广场（Place de la Comédie）沿红帽街（Cours du Chapeau Rouge）走10分钟即可到达
 - 停车：不建议开车前往。河边以步行为主，市中心停车位很快就会满
 

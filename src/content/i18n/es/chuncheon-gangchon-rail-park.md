@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: chuncheon-gangchon-rail-park
-srcHash: '1c10d7728e74'
+srcHash: 'ad1916486e67'
 title: 'Gangchon Rail Park: Guía de viaje de Chuncheon'
 description: 'Gangchon Rail Park, en Sindong-myeon, a las afueras de Chuncheon, te permite pedalear en bicicletas sobre raíles de cuatro plazas por una antigua línea de tren, a través de túneles y sobre un puente de caballete con vistas al río: un recorrido de unos 40 a 50 minutos que cubre unos 8 km de ida (con traslado de vuelta en autobús).'
 quickAnswer: 'Gangchon Rail Park, en Sindong-myeon, a las afueras de Chuncheon, te permite pedalear en bicicletas sobre raíles de cuatro plazas por una antigua línea de tren, a través de túneles y sobre un puente de caballete con vistas al río: un recorrido de unos 40 a 50 minutos que cubre unos 8 km de ida (con traslado de vuelta en autobús). Abre todos los días de 9:00 a 17:30; ve un día de semana por la mañana, entre las 9 y las 11, para evitar las multitudes, ya que los fines de semana de 11:00 a 17:00 se llena mucho. Reserva tu horario de salida con antelación, por internet o por teléfono, especialmente si vas a visitarlo en fin de semana.'
@@ -13,7 +13,7 @@ faq:
   - q: ¿Necesito reservar con antelación?
     a: 'Sí: las salidas se organizan en horarios fijos que pueden agotarse, especialmente los fines de semana y durante la temporada de otoño con follaje, así que conviene reservar por internet o por teléfono antes de la visita.'
   - q: ¿Cómo se llega a Gangchon Rail Park desde Seúl?
-    a: Toma el tren ITX-Cheongchun de la línea Gyeongchun desde Yongsan o Cheongnyangni hasta la estación de Gangchon o Gimyujeong (poco más de una hora), y luego un breve trayecto en taxi hasta la entrada del parque en Sindong-myeon.
+    a: Toma un tren regular de la línea Gyeongchun hasta la estación de Gimyujeong, a pocos minutos a pie de las bicicletas sobre raíles. El ITX-Cheongchun desde Yongsan o Cheongnyangni es más rápido, pero no para allí, así que cambia a un tren regular en Gangchon o Namchuncheon.
   - q: ¿Qué más hay cerca?
     a: El pueblo de Gangchon tiene cafeterías y restaurantes para almorzar después del recorrido, y los senderos ferroviarios y el paisaje junto al río de la zona son una manera fácil de prolongar la visita antes de volver al centro de Chuncheon.
 ---
@@ -26,9 +26,9 @@ Es este contraste —el túnel oscuro y después una repentina explosión de luz
 
 ## Cómo llegar
 
-Gangchon Rail Park se encuentra en Sindong-myeon, a poca distancia del centro de Chuncheon, y se llega fácilmente en taxi o con un corto trayecto en coche desde las estaciones de Gangchon o Gimyujeong, en la línea Gyeongchun de Seúl (los trenes ITX-Cheongchun van directos desde Yongsan y Cheongnyangni, en Seúl, y tardan poco más de una hora). Muchos visitantes combinan la visita con una excursión de un día desde Seúl, usando el paseo en bicicleta sobre raíles como actividad principal antes de explorar el propio Chuncheon.
+Gangchon Rail Park se encuentra en Sindong-myeon, a poca distancia del centro de Chuncheon, a pocos minutos a pie de la estación de Gimyujeong, en la línea Gyeongchun. Los trenes ITX-Cheongchun que salen de Yongsan y Cheongnyangni, en Seúl, son más rápidos y tardan poco más de una hora, pero no paran en Gimyujeong, así que hay que cambiar a un tren regular en Gangchon o Namchuncheon. Muchos visitantes combinan la visita con una excursión de un día desde Seúl, usando el paseo en bicicleta sobre raíles como actividad principal antes de explorar el propio Chuncheon.
 
-Si vienes sin coche, los taxis desde la estación de Gangchon (Gangchon Station) son económicos y rápidos, y algunos visitantes alquilan bicicletas cerca para explorar después la zona circundante del sendero ferroviario de Gangchon.
+Si llegas en el ITX hasta la estación de Gangchon (Gangchon Station), los taxis desde allí también son económicos y rápidos, y algunos visitantes alquilan bicicletas cerca para explorar después la zona circundante del sendero ferroviario de Gangchon.
 
 ## Qué esperar en el lugar
 

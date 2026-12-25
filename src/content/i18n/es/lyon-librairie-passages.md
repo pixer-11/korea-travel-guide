@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: lyon-librairie-passages
-srcHash: '9b62c38c607a'
+srcHash: 'e4acae4a9873'
 title: 'Librairie Passages: guía de viaje de Lyon (4,8★)'
 description: 'Librairie Passages es una librería independiente situada en 11 Rue de Brest, en el distrito 2 de Lyon, abierta de martes a sábado y cerrada domingo y lunes. 4,8★ (838 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: Librairie Passages es una librería independiente situada en 11 Rue de Brest, en el distrito 2 de Lyon, abierta de martes a sábado y cerrada domingo y lunes. Ve un día de la semana a media mañana, justo después de la apertura a las 10:00, antes de que lleguen los que curiosean a la hora del almuerzo, para disfrutar de un paseo tranquilo entre las estanterías. Calcula entre 30 y 45 minutos, más si te gusta rebuscar entre los estantes.
 faq:
   - q: ¿Cómo llego a Librairie Passages?
-    a: Está en 11 Rue de Brest, en el distrito 2 de Lyon, a poca distancia a pie de las paradas de Bellecour o Ampère – Victor Hugo, en la línea de tranvía/metro A. Desde Vieux Lyon son unos 15 minutos a pie cruzando el Saona.
+    a: Está en 11 Rue de Brest, en el distrito 2 de Lyon, a unos cinco minutos a pie de la estación Cordeliers de la línea A del metro y a unos diez de la estación Bellecour (líneas A y D). Desde Vieux Lyon son unos 15 minutos a pie cruzando el Saona.
   - q: ¿Cuál es el horario de apertura?
     a: De martes a sábado, de 10:00 a 13:00 y de 14:00 a 19:00, con cierre al mediodía para el almuerzo. Permanece cerrada todo el día domingo y lunes, así que organiza tu visita en función de esos horarios.
   - q: ¿Cuál es el momento más tranquilo para visitarla?
@@ -24,11 +24,11 @@ Se viene a Librairie Passages en busca de ese tipo de curioseo que ha desapareci
 
 Las estanterías llegan hasta el techo, repletas de libros, con fichas escritas a mano por el personal recomendando títulos que asoman entre los lomos. El olor es a papel y cola vieja, con ese silencio particular de una sala donde la gente realmente se detiene a leer las contraportadas antes de comprar.
 
-Es una librería de barrio en pleno funcionamiento, en la zona de la Presqu'île, en el distrito 2 de Lyon, a unas calles del bullicio de la Rue Victor Hugo. Los vecinos entran a buscar un título concreto; los visitantes se quedan más tiempo porque la selección premia una mirada pausada.
+Es una librería de barrio en pleno funcionamiento, en la zona de la Presqu'île, en el distrito 2 de Lyon, a un par de calles del bullicio de la Rue de la République. Los vecinos entran a buscar un título concreto; los visitantes se quedan más tiempo porque la selección premia una mirada pausada.
 
 ## Cómo llegar
 
-La dirección es 11 Rue de Brest, en el centro de Lyon, entre Place Bellecour y Perrache. Se llega fácilmente a pie tanto desde la parada de Bellecour como desde Ampère – Victor Hugo, ambas en la línea de tranvía y metro A.
+La dirección es 11 Rue de Brest, en el centro de Lyon, en la Presqu'île, entre Place des Terreaux y Place Bellecour. La estación Cordeliers de la línea A del metro queda a unos cinco minutos a pie y la estación Bellecour (líneas A y D), a unos diez.
 
 Si vienes desde Vieux Lyon o Fourvière, cruza el Saona y atraviesa la Presqu'île: son unos 15 minutos a pie. La propia calle es estrecha y residencial, fácil de pasar por alto si no vas buscando el número.
 

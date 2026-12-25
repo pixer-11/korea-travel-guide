@@ -78,27 +78,18 @@ quickAnswer: >-
   tour groups arrive by midday.
 faq:
   - q: How do I get to Place de la Bourse?
-    a: >-
-      Take tram Line B or C to the Place de la Bourse stop, which lets out right
-      at the square. It's also a 10-minute walk from Place de la Comédie along
-      Cours du Chapeau Rouge.
+    a: Take tram Line C, D or E to the Place de la Bourse stop, which lets out right at the square. It's also a 10-minute walk from Place de la Comédie along Cours du Chapeau Rouge.
   - q: Is there an entry fee?
     a: No. It's a public square open 24 hours with no ticket or entry fee.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekdays between 7am and 9am, or 7am to 10am on weekends. Crowds build
-      steadily from midday and stay heavy until around 11pm on weekends.
+    a: Weekdays between 7am and 9am, or 7am to 10am on weekends. Crowds build steadily from midday and stay heavy until around 11pm on weekends.
   - q: How long should I spend here?
-    a: >-
-      30–45 minutes covers the square and the Miroir d'Eau; longer if you want
-      to sit by the water or catch the mist cycle a few times.
+    a: 30–45 minutes covers the square and the Miroir d'Eau; longer if you want to sit by the water or catch the mist cycle a few times.
   - q: What's nearby worth combining with this visit?
-    a: >-
-      Place des Quinconces is a 15-minute walk north along the river, and the
-      pedestrian shopping street Rue Sainte-Catherine is a few minutes inland.
+    a: Place des Quinconces is a 15-minute walk north along the river, and the pedestrian shopping street Rue Sainte-Catherine is a few minutes inland.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-28'
+updatedDate: '2026-12-25'
 ---
 You come around the corner from Rue Fernand Philippart and the square opens up all at once, a long curve of pale stone facades, wrought-iron balconies, and, laid flat in front of them, a sheet of water so still it doubles the sky.
 
@@ -114,7 +105,7 @@ The two grand buildings flanking the square, the Bourse (stock exchange), and th
 
 The square sits directly on the Garonne's left bank, in the Chartrons-facing stretch of the historic center.
 
-- Tram: Line B or C to Place de la Bourse stop, right at the square
+- Tram: Line C, D or E to Place de la Bourse stop, right at the square
 - Walking: 10 minutes from Place de la Comédie along Cours du Chapeau Rouge
 - Parking: skip it. The riverside is pedestrian-friendly and central lots fill fast
 

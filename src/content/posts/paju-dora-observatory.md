@@ -68,6 +68,7 @@ faq:
     a: "Most tours combine the observatory with the Third Infiltration Tunnel, Dorasan Station and Imjingak with Peace Nuri Park. Plan on roughly half a day from Imjingak, or a full day if you start in Seoul."
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-25'
 ---
 
 From the ridge of Dorasan, the land rolls north in brown and green folds. Somewhere in that view, with no fence that stands out, South Korea stops. Dora Observatory sits on that hill in Jangdan-myeon, Paju, and it is one of the closest points on the western front where a civilian can look straight into North Korea.
@@ -99,7 +100,7 @@ Independent travel is not an option here. You cannot drive or walk up to Dora Ob
 
 There are two common ways in:
 
-- **From Imjingak in Paju**: the DMZ security tour buses leave from the Imjingak and Peace Nuri Park area. Imjingak Station is on the Gyeongui–Jungang Line, running out of Seoul.
+- **From Imjingak in Paju**: the DMZ security tour buses leave from the Imjingak and Peace Nuri Park area. The nearest railway station is Imjingang, about 10 minutes away on foot. Only a few shuttle trains a day run there from Munsan, where the Gyeongui–Jungang Line from Seoul ends, so check the times first.
 - **From Seoul**: day tours collect you in the city and include the checkpoint paperwork in the package.
 
 Bring your **passport**. Soldiers check it at the checkpoint, and without it you will be turned back. Book ahead where you can, because tour places are limited.

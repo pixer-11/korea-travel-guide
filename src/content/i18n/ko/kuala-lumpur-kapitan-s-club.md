@@ -1,13 +1,13 @@
 ---
 lang: ko
 slug: kuala-lumpur-kapitan-s-club
-srcHash: '02b7afdf1205'
+srcHash: '5510476bb25e'
 title: '쿠알라룸푸르의 카피탄스 클럽(Kapitan''s Club): 방문자 가이드'
 description: 카피탄스 클럽(Kapitan's Club)은 쿠알라룸푸르 차우킷(Chow Kit)에 있는 헤리티지 건물 얍아삭 하우스(Yap Ah Shak House) 안에 최근 문을 연 스트레이츠/페라나칸(Straits/Peranakan) 스타일 레스토랑입니다.
 quickAnswer: 카피탄스 클럽(Kapitan's Club)은 쿠알라룸푸르 차우킷(Chow Kit)에 있는 헤리티지 건물 얍아삭 하우스(Yap Ah Shak House) 안에 최근 문을 연 스트레이츠/페라나칸(Straits/Peranakan) 스타일 레스토랑입니다. 차우킷은 오래된 숍하우스 건축물과 현대적인 다이닝 콘셉트가 어우러지는 것으로 유명한 미식 명소이기도 합니다. 가볍게 들르는 곳이라기보다는 우아하게 앉아서 즐기는 저녁 식사에 어울리는 곳이니, 최근 화제가 되고 있는 신규 오픈 매장인 만큼 미리 예약해두는 것이 좋습니다. 오픈 초기에는 영업시간, 예약 정책, 메뉴 등이 바뀔 수 있으므로 방문 전 반드시 레스토랑에 직접 확인하시기 바랍니다.
 faq:
   - q: 쿠알라룸푸르의 카피탄스 클럽(Kapitan's Club)에는 어떻게 가나요?
-    a: 클라나자야 선(Kelana Jaya Line) LRT를 타고 차우킷역(Chow Kit station)에서 내린 뒤, 차우킷 동네 안쪽으로 걸어 들어가면 얍아삭 하우스(Yap Ah Shak House)에 도착합니다. KL 센트럴(KL Sentral), KLCC, 부킷 빈탕(Bukit Bintang)에서는 택시나 e-헤일링으로도 금방 갈 수 있습니다.
+    a: KL 모노레일을 타고 메단 투안쿠역(Medan Tuanku)에서 내리거나 LRT 클라나자야 선(Kelana Jaya Line)을 타고 당왕이역(Dang Wangi)에서 내리시면 됩니다. 잘란 얍아삭(Jalan Yap Ah Shak)에 있는 얍아삭 하우스(Yap Ah Shak House)까지는 두 역 모두 도보로 5~10분 거리입니다. KL 센트럴(KL Sentral), KLCC, 부킷 빈탕(Bukit Bintang)에서는 택시나 e-헤일링으로도 금방 갈 수 있습니다.
   - q: 예약이 꼭 필요한가요?
     a: 최근 문을 연 화제의 레스토랑인 만큼, 특히 저녁 시간대에는 사전 예약을 강력히 추천합니다. 현재 예약 정책은 레스토랑의 공식 연락 채널을 통해 확인하세요.
   - q: 카피탄스 클럽은 어떤 음식을 제공하나요?
@@ -28,7 +28,7 @@ faq:
 
 ## 가는 방법
 
-차우킷은 쿠알라룸푸르 철도망으로 잘 연결되어 있습니다. 가장 가까운 역은 차우킷 LRT역(Chow Kit LRT, 클라나자야 선/Kelana Jaya Line)으로, 차우킷 시장 지역과 동네의 먹거리 및 상점들이 밀집한 잘란 라자 봇(Jalan Raja Bot) / 잘란 투안쿠 압둘 라만(Jalan Tuanku Abdul Rahman) 일대에서 도보로 가까운 거리에 있습니다. KL 센트럴(KL Sentral)이나 KLCC에서는 LRT 한 번만 타면 바로 갈 수 있고, 부킷 빈탕(Bukit Bintang)이나 KLCC 호텔 밀집 지역에서라면 택시나 e-헤일링(e-hailing)으로도 금방 도착할 수 있습니다.
+잘란 얍아삭(Jalan Yap Ah Shak)에서 도보로 5\~10분 거리에 KL 모노레일 메단 투안쿠역(Medan Tuanku)과 LRT 클라나자야 선 당왕이역(Dang Wangi)이 있습니다. 차우킷역은 더 북쪽에 있는 모노레일역으로, 시장과 동네의 먹거리 및 상점들이 밀집한 잘란 라자 봇(Jalan Raja Bot) / 잘란 투안쿠 압둘 라만(Jalan Tuanku Abdul Rahman) 일대 바로 옆에 있습니다. KL 센트럴(KL Sentral)이나 KLCC에서는 LRT로 환승 없이 당왕이역까지 갈 수 있고, 부킷 빈탕(Bukit Bintang)이나 KLCC 호텔 밀집 지역에서라면 택시나 e-헤일링(e-hailing)으로도 금방 도착할 수 있습니다.
 
 차우킷은 오래된 상점가와 좁은 골목이 뒤섞여 있는 지역이니, 얍아삭 하우스의 정확한 입구를 찾는 데 여유 시간을 조금 두시는 것이 좋습니다 — 이 지역의 헤리티지 건물들은 쇼핑몰처럼 안내판이 잘 되어 있지 않은 경우가 많습니다.
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: nagoya-atsuta-horaiken-honten
-srcHash: 'e98dd686b58f'
+srcHash: '738237e0a516'
 title: 'Atsuta Hōraiken Honten: dónde comer en Nagoya'
 description: Junto al santuario Atsuta Jingu, en Nagoya, el Atsuta Hōraiken Honten es la cuna del hitsumabushi. El plato consiste en anguila asada y glaseada con soja, servida sobre arroz, que se come de tres maneras distintas.
 quickAnswer: Junto al santuario Atsuta Jingu, en Nagoya, el Atsuta Hōraiken Honten es la cuna del hitsumabushi. El plato consiste en anguila asada y glaseada con soja, servida sobre arroz, que se come de tres maneras distintas. Cuente con hacer cola, porque el local principal no admite reservas para el almuerzo. La cuenta será algo elevada para lo habitual en la ciudad, y la comida completa dura entre 45 y 60 minutos. Lo ideal es llegar con apetito y temprano, y completar la visita con un paseo por el Atsuta Jingu.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cuánto cuesta una comida?
     a: El restaurante se sitúa en una franja de precios media-alta. Por eso, un menú de hitsumabushi con arroz, sopa y encurtidos le saldrá algo caro. Los precios exactos dependen del tamaño de la ración y de la temporada, así que confirme las tarifas vigentes al llegar.
   - q: ¿Cómo se llega sin coche?
-    a: Puede tomar la línea principal Meitetsu Nagoya hasta la estación de Jingu-mae, o bien la línea Meijo del metro hasta la estación de Jingu Nishi. Ambas quedan a poca distancia a pie del Atsuta Jingu y del restaurante. Desde la estación de Nagoya, en el centro, el trayecto dura unos 10–15 minutos.
+    a: La estación más cercana es Atsuta Jingu Temma-cho, en la línea Meijo del metro, a entre cinco y siete minutos a pie. Desde la estación de Nagoya, la ruta más directa es tomar la línea principal Meitetsu Nagoya hasta Jingu-mae, pero desde allí hay que caminar entre 10 y 15 minutos.
   - q: ¿Cuánto tiempo hay que reservar para la visita?
     a: Cuente con 30–60 minutos de espera para conseguir mesa, y más los fines de semana. A eso se suman 45–60 minutos para comer. Si incluye un paseo por el cercano Atsuta Jingu, lo ideal es reservar unas dos horas en total.
   - q: ¿Cuál es la mejor época del año para ir?
@@ -28,7 +28,7 @@ Con una puntuación de 4.5 en unas 7,650 reseñas, figura entre los restaurantes
 
 ## Cómo llegar
 
-El honten está en 503 Gōdochō, Atsuta Ward, Nagoya, a pocos minutos a pie del Atsuta Jingu. Este es uno de los santuarios sintoístas más importantes de Japón y está consagrado a Kusanagi, la espada que forma parte de los tesoros imperiales. La forma más sencilla de llegar es en tren hasta la estación de Jingu-mae, en la línea principal Meitetsu Nagoya (Meitetsu Nagoya Main Line).
+El honten está en 503 Gōdochō, Atsuta Ward, Nagoya, a pocos minutos a pie del Atsuta Jingu. Este es uno de los santuarios sintoístas más importantes de Japón y está consagrado a Kusanagi, la espada que forma parte de los tesoros imperiales. La estación más cercana es Atsuta Jingu Temma-cho, en la línea Meijo del metro municipal de Nagoya, a entre cinco y siete minutos a pie. Las estaciones para visitar el propio santuario son Jingu-mae, en la línea principal Meitetsu Nagoya, y Atsuta Jingu Nishi, en la línea Meijo. Desde cualquiera de las dos hay que caminar otros 10 a 15 minutos hacia el sur hasta el restaurante.
 
 También puede ir hasta la estación de Jingu Nishi, en la línea Meijo del metro municipal de Nagoya. Desde cualquiera de las dos se llega en un corto paseo al acceso sur del santuario, y el restaurante queda un poco más allá.
 
@@ -52,4 +52,4 @@ En Japón, la anguila se asocia tradicionalmente al verano, en especial al día 
 
 Aproveche la comida para visitar el Atsuta Jingu, prácticamente pegado al restaurante. Merece al menos una hora por su camino de acceso arbolado, su sala del tesoro y sus santuarios secundarios. Es una de las visitas con más encanto de la zona de Nagoya. El honten es un restaurante tradicional con servicio en mesa, y en parte del edificio se come sentado sobre tatami. Por eso se presta más a un almuerzo sin prisas que a un bocado rápido entre tren y tren.
 
-En los restaurantes consolidados de esta categoría se suele aceptar tanto efectivo como los principales medios de pago. Aun así, conviene llevar algo de dinero en metálico por si falla el sistema. Si la cola le desanima, Hōraiken tiene otras sucursales en Nagoya, entre ellas una dentro de la estación JR de Nagoya. Allí sirven el mismo hitsumabushi con menos espera, aunque el honten sigue siendo el local con más historia.
+En los restaurantes consolidados de esta categoría se suele aceptar tanto efectivo como los principales medios de pago. Aun así, conviene llevar algo de dinero en metálico por si falla el sistema. Si la cola le desanima, Hōraiken tiene otros dos restaurantes en Nagoya con el mismo hitsumabushi: uno junto al santuario Atsuta Jingu y otro en los grandes almacenes Matsuzakaya, en Sakae. Aun así, el honten sigue siendo el local con más historia.

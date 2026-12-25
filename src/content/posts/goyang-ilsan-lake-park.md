@@ -47,31 +47,18 @@ quickAnswer: >-
   afterward.
 faq:
   - q: How do I get to Ilsan Lake Park by subway?
-    a: >-
-      Take Seoul Subway Line 3 to Jeongbalsan Station for the northeastern
-      entrances, or Baengma Station for the southern side near the rose garden.
-      Both are about a 10-minute walk to the water.
+    a: Take Seoul Subway Line 3 to Jeongbalsan Station, about a 10-minute walk from the water. Madu Station, one stop closer to Seoul, is an alternative for the park's south-eastern end, about 15 minutes away on foot.
   - q: How long should I spend there?
-    a: >-
-      Budget at least 2 hours for a full loop of the 8.5km perimeter path at a
-      walking pace, or half a day if you want to linger at the sculpture garden,
-      zoo, and reed marsh boardwalk.
+    a: Budget at least 2 hours for a full loop of the 8.5km perimeter path at a walking pace, or half a day if you want to linger at the sculpture garden, zoo, and reed marsh boardwalk.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekday mornings right at opening (10am) are calmest. Weekends and
-      festival periods, especially spring and autumn flower shows, bring much
-      heavier crowds along the main paths.
+    a: Weekday mornings right at opening (10am) are calmest. Weekends and festival periods, especially spring and autumn flower shows, bring much heavier crowds along the main paths.
   - q: Is there an entrance fee?
-    a: >-
-      No, the park itself is free to enter; you only pay if you rent a bike,
-      paddle boat, or visit certain small attractions like the zoo.
+    a: No, the park itself is free to enter; you only pay if you rent a bike, paddle boat, or visit certain small attractions like the zoo.
   - q: What's nearby if I want to extend the trip?
-    a: >-
-      The Lafesta and Western Dom shopping and dining streets sit just east of
-      the park, an easy walk for a meal or coffee after your visit.
+    a: The Lafesta and Western Dom shopping and dining streets sit just east of the park, an easy walk for a meal or coffee after your visit.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-04'
+updatedDate: '2026-12-25'
 ---
 You come out of the subway, cross a wide boulevard lined with apartment towers, and within a few minutes the noise of Ilsan's streets falls away behind a screen of pines. That's the first thing you notice at Ilsan Lake Park: how quickly the city disappears. The lake itself opens up wide and flat, ringed by a paved path that locals use for everything from stroller pushes to serious training runs, and on a clear morning the water throws back the skyline in sheets of pale gold.
 
@@ -83,7 +70,7 @@ Families come for the playgrounds and paddle boats, photographers come for the w
 
 ## Getting there
 
-The park sits in Ilsandong-gu at 595 Hosu-ro. The easiest approach is Jeongbalsan Station on Seoul Subway Line 3. Walk out toward the lake and you'll hit the park's northeastern edge within about ten minutes. Baengma Station, also on Line 3, drops you closer to the southern entrances near the rose garden. If you're coming from central Seoul, figure on 45 minutes to an hour door to door.
+The park sits in Ilsandong-gu at 595 Hosu-ro. The easiest approach is Jeongbalsan Station on Seoul Subway Line 3. Walk out toward the lake and you'll hit the park's northeastern edge within about ten minutes. Madu Station, one stop closer to Seoul on the same line, is an alternative for the south-eastern end. If you're coming from central Seoul, figure on 45 minutes to an hour door to door.
 
 Once inside, the park is flat and easy to navigate on foot or rented bike; a full lap of the perimeter path takes most walkers around two hours, though you can easily cut across on the internal bridges if you just want a shorter loop.
 

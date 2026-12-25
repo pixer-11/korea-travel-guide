@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: istanbul-araf
-srcHash: 'dbd5cb51035b'
+srcHash: 'b435e1fadbae'
 title: 'Araf: dónde comer en Estambul'
 description: En Kozyatağı, en la orilla asiática de Estambul, los chefs Kenan Çetinkaya y Pınar Korgan Çetinkaya cocinan al fuego vivo en Araf, un diminuto restaurante de barra.
 quickAnswer: En Kozyatağı, en la orilla asiática de Estambul, se encuentra Araf, un diminuto restaurante de barra donde los chefs Kenan Çetinkaya y Pınar Korgan Çetinkaya cocinan al fuego vivo. Su cocina turca pura, articulada en torno a las brasas, le valió su primera estrella Michelin en 2026. Como hay pocas plazas, conviene informarse sobre las reservas y el horario vigente antes de cruzar el Bósforo.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Dónde está Araf en Estambul?
     a: Araf se encuentra en Kozyatağı, barrio del distrito de Kadıköy, en la orilla asiática de Estambul. La parada de metro más próxima es Kozyatağı, en la línea M4. Al reservar, confirme la dirección exacta.
   - q: ¿Cómo se llega a Araf desde la orilla europea?
-    a: Desde Sultanahmet, tome el Marmaray hasta Ayrılık Çeşmesi y haga allí transbordo a la M4 en dirección Tavşantepe. Desde Karaköy, Eminönü o Beşiktaş, cruce en ferri hasta Kadıköy y suba a la M4 en esa misma estación. Calcule alrededor de una hora de trayecto.
+    a: Desde Sultanahmet, tome el Marmaray hasta Ayrılık Çeşmesi y haga allí transbordo a la M4 en dirección al aeropuerto Sabiha Gökçen. Desde Karaköy, Eminönü o Beşiktaş, cruce en ferri hasta Kadıköy y suba a la M4 en esa misma estación. Calcule alrededor de una hora de trayecto.
   - q: ¿Hace falta reservar en Araf?
     a: Lo más prudente es dar por hecho que sí. Se trata de un diminuto restaurante de barra que obtuvo su primera estrella Michelin en 2026, de modo que las plazas son limitadas. Reserve a través de los canales oficiales del restaurante y compruebe el horario vigente antes de ir.
   - q: ¿Qué tipo de cocina ofrece Araf?
@@ -32,9 +32,9 @@ Hacia el sur, a poca distancia en taxi, se extiende Bağdat Caddesi, la larga av
 
 ## Cómo llegar a Araf
 
-La estación de Kozyatağı pertenece a la **línea M4 de metro**, que une Kadıköy con Tavşantepe. El itinerario dependerá de dónde se aloje:
+La estación de Kozyatağı pertenece a la **línea M4 de metro**, que une Kadıköy con el aeropuerto Sabiha Gökçen. El itinerario dependerá de dónde se aloje:
 
-- **Desde Sultanahmet o Sirkeci:** tome el Marmaray, que cruza bajo el Bósforo, hasta Ayrılık Çeşmesi, y haga allí transbordo a la M4 en dirección Tavşantepe.
+- **Desde Sultanahmet o Sirkeci:** tome el Marmaray, que cruza bajo el Bósforo, hasta Ayrılık Çeşmesi, y haga allí transbordo a la M4 en dirección al aeropuerto Sabiha Gökçen.
 - **Desde Karaköy, Eminönü o Beşiktaş:** cruce en ferri hasta Kadıköy (unos 20 minutos de travesía) y suba a la M4 en la estación de Kadıköy.
 - **En taxi:** en la hora punta de la tarde, los puentes pueden quedar completamente colapsados. El transporte ferroviario suele ser la opción más fiable.
 

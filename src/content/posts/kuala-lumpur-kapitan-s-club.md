@@ -11,7 +11,7 @@ tags:
 quickAnswer: Kapitan's Club is a recently opened Straits/Peranakan-inspired restaurant inside the Yap Ah Shak House heritage building in Chow Kit, Kuala Lumpur — a foodie hub known for pairing old shophouse architecture with contemporary dining concepts. Go for an elegant sit-down dinner rather than a quick bite, and book ahead since it's a newly buzzed-about opening. Confirm current hours, reservation policy, and menu directly with the restaurant before visiting, as these details can shift in a venue's first months.
 faq:
   - q: How do I get to Kapitan's Club in Kuala Lumpur?
-    a: Take the Kelana Jaya Line LRT to Chow Kit station, then walk into the Chow Kit neighborhood to Yap Ah Shak House. It's also a quick taxi or e-hailing ride from KL Sentral, KLCC, or Bukit Bintang.
+    a: Take the KL Monorail to Medan Tuanku or the LRT Kelana Jaya Line to Dang Wangi. Yap Ah Shak House, on Jalan Yap Ah Shak, is five to ten minutes' walk from either. It's also a quick taxi or e-hailing ride from KL Sentral, KLCC, or Bukit Bintang.
   - q: Do I need a reservation?
     a: As a newly opened, trending restaurant, booking ahead is strongly recommended, especially for evening slots. Check the restaurant's official contact channels for current reservation policy.
   - q: What kind of food does Kapitan's Club serve?
@@ -29,6 +29,7 @@ heroImage:
   focus:
     x: 40
     'y': 55
+updatedDate: '2026-12-25'
 ---
 
 ## Why Kapitan's Club stands out
@@ -45,7 +46,7 @@ Expect exposed heritage architecture (think tall ceilings, shophouse bones, and 
 
 ## Getting there
 
-Chow Kit is well served by KL's rail network. The nearest station is Chow Kit LRT (Kelana Jaya Line), a short walk from the Chow Kit market area and the general Jalan Raja Bot / Jalan Tuanku Abdul Rahman corridor where much of the neighborhood's food and retail energy is concentrated. From KL Sentral or KLCC, it's a straightforward one-line LRT ride, or a quick taxi/e-hailing trip if you're coming from the Bukit Bintang or KLCC hotel belt.
+Two stations are within five to ten minutes' walk of Jalan Yap Ah Shak: Medan Tuanku on the KL Monorail and Dang Wangi on the LRT Kelana Jaya Line. Chow Kit itself is a monorail stop further north, beside the market and the Jalan Raja Bot / Jalan Tuanku Abdul Rahman corridor where much of the neighborhood's food and retail energy is concentrated. From KL Sentral or KLCC, it's a straightforward one-line LRT ride to Dang Wangi, or a quick taxi/e-hailing trip if you're coming from the Bukit Bintang or KLCC hotel belt.
 
 Given Chow Kit's mix of old shopfronts and narrow lanes, allow a few extra minutes to locate the exact entrance to Yap Ah Shak House, heritage buildings in this district aren't always signposted the way malls are.
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: seoul-j-y-park-concert-wet
-srcHash: '1a3d375ae711'
+srcHash: '747091c05edf'
 title: 'J.Y. Park Concert WET: fechas, entradas y recinto (Seúl)'
 description: Las fechas de J.Y. Park Concert WET son del 24 al 26 de diciembre de 2026, en el Olympic Hall del Parque Olímpico de Seúl. Es el concierto de fin de año del cantante y productor, que abarca Nochebuena, Navidad y el día siguiente.
 quickAnswer: Las fechas de J.Y. Park Concert WET son del 24 al 26 de diciembre de 2026, en el Olympic Hall del Parque Olímpico de Seúl. En estas tres noches de Nochebuena, Navidad y el día siguiente, el cantante y productor ofrece su concierto de fin de año. El recinto se encuentra en Songpa-gu, a pocos minutos a pie de la estación de Olympic Park, en la línea 5 del metro.
@@ -52,4 +52,4 @@ Tras el bis, el público se dirige en masa hacia la salida 3 de la estación de 
 
 El Parque Olímpico da para llenar sin esfuerzo una tarde de invierno. En la entrada de Mongchontoseong se alza la **Puerta de la Paz Mundial**, y dentro del recinto se halla el **Museo Olímpico de Seúl**. Recorrer **Mongchontoseong**, una muralla de tierra de la época Baekje, lleva alrededor de una hora.
 
-Para ver las luces navideñas, Jamsil está a dos paradas por la línea 8. Allí, el **Lotte World Mall** y la ribera del **lago Seokchon** son los grandes atractivos de la temporada. Justo al oeste del parque, el barrio de Bangi-dong concentra hileras de locales de barbacoa coreana y de pollo frito con cerveza, donde los grupos de asistentes suelen terminar la noche.
+Para ver las luces navideñas, Jamsil está a una parada por la línea 8. Allí, el **Lotte World Mall** y la ribera del **lago Seokchon** son los grandes atractivos de la temporada. Justo al oeste del parque, el barrio de Bangi-dong concentra hileras de locales de barbacoa coreana y de pollo frito con cerveza, donde los grupos de asistentes suelen terminar la noche.

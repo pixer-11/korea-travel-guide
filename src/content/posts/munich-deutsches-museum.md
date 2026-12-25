@@ -67,30 +67,18 @@ quickAnswer: >-
   least half a day.
 faq:
   - q: When is the quietest time to visit the Deutsches Museum?
-    a: >-
-      On weekdays it's calmest between 9am and 11am. At weekends the quiet
-      window is only 9am to 10am. Try not to come on Saturdays or Sundays
-      between 11am and 5pm, when it's at its busiest.
+    a: On weekdays it's calmest between 9am and 11am. At weekends the quiet window is only 9am to 10am. Try not to come on Saturdays or Sundays between 11am and 5pm, when it's at its busiest.
   - q: What are the opening hours?
-    a: 'It''s open 9am to 5pm every day of the week, Monday to Sunday.'
+    a: It's open 9am to 5pm every day of the week, Monday to Sunday.
   - q: How do I get to the Deutsches Museum?
-    a: >-
-      Take any S-Bahn to Isartor and walk about ten minutes to Ludwigsbrücke. Or
-      take tram 16 to the Deutsches Museum stop. Fraunhoferstraße (U1/U2) is
-      also close, via Corneliusbrücke.
+    a: The visitor entrance is at Corneliusbrücke, at the island's southern end. Fraunhoferstraße (U1/U2) is about ten minutes away on foot, and bus 132 stops at Corneliusbrücke. You can also take the S-Bahn to Isartor or tram 17 to Deutsches Museum and walk south along the river for about ten minutes.
   - q: How long should I spend there?
-    a: >-
-      Three to four hours suits a focused visit to two or three themes. A full
-      day is better if you read the displays closely. Because it closes at 5pm,
-      start in the morning.
+    a: Three to four hours suits a focused visit to two or three themes. A full day is better if you read the displays closely. Because it closes at 5pm, start in the morning.
   - q: Are all the exhibitions open?
-    a: >-
-      No. The museum is in the middle of a long renovation and some halls are
-      closed. The official website lists which exhibitions are open right now,
-      so check it before you go.
+    a: No. The museum is in the middle of a long renovation and some halls are closed. The official website lists which exhibitions are open right now, so check it before you go.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-25'
 ---
 
 ## An island given over to machines
@@ -103,9 +91,10 @@ Today it ranks among the largest science and technology museums in the world. It
 
 The island lies just south-east of the old town. Your choice of approach depends on where you start:
 
-- **S-Bahn:** Isartor station is on the central trunk line, so every S-Bahn line stops there. Walk south-east along the river to Ludwigsbrücke, which crosses onto the island, in roughly ten minutes.
-- **Tram:** Line 16 stops at Deutsches Museum on Zweibrückenstraße, right at the bridge.
-- **U-Bahn:** Fraunhoferstraße (U1/U2) is a short walk away via Corneliusbrücke, which brings you to the island's southern tip.
+- **Where to go in:** since 2022 the visitor entrance has been a glass building at Corneliusbrücke, at the island's southern end, not at Ludwigsbrücke.
+- **S-Bahn:** Isartor station is on the central trunk line, where nearly all S-Bahn lines stop. From there it's 10 to 15 minutes south along the river to Corneliusbrücke.
+- **Tram:** Line 17 stops at Deutsches Museum, beside Ludwigsbrücke at the island's northern end.
+- **U-Bahn:** Fraunhoferstraße (U1/U2) is about ten minutes from Corneliusbrücke on foot. Bus 132 stops at the bridge itself.
 - **On foot from Marienplatz:** go past the Viktualienmarkt stalls and through the Isartor gate. It takes around 15 to 20 minutes.
 
 Driving into this part of Munich is rarely worth it. Public transport drops you closer than any car park will.

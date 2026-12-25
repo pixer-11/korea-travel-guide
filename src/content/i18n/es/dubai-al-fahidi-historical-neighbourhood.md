@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: dubai-al-fahidi-historical-neighbourhood
-srcHash: '932515cc5e90'
+srcHash: '8d8b06a3b44b'
 title: 'Barrio Histórico de Al Fahidi: Guía de Viaje de Dubái'
-description: El Barrio Histórico de Al Fahidi, en el lado de Bur Dubai del Creek cerca de la estación de metro Al Fahidi (línea verde), es el casco antiguo mejor conservado de Dubái.
-quickAnswer: 'El Barrio Histórico de Al Fahidi, en el lado de Bur Dubai del Creek cerca de la estación de metro Al Fahidi (línea verde), es el casco antiguo mejor conservado de Dubái: un laberinto de casas de coral y yeso con torres de viento, hoy repleto de museos, galerías y cafés. Reserva entre 2 y 3 horas, ve en las horas más frescas de la mañana o después del atardecer, y combínalo con un paseo hasta el Zoco Textil y un paseo en abra cruzando el Creek.'
+description: El Barrio Histórico de Al Fahidi, en el lado de Bur Dubai del Creek cerca de la estación de metro Sharaf DG (línea verde, antes Al Fahidi), es el casco antiguo mejor conservado de Dubái.
+quickAnswer: 'El Barrio Histórico de Al Fahidi, en el lado de Bur Dubai del Creek cerca de la estación de metro Sharaf DG (línea verde, antes Al Fahidi), es el casco antiguo mejor conservado de Dubái: un laberinto de casas de coral y yeso con torres de viento, hoy repleto de museos, galerías y cafés. Reserva entre 2 y 3 horas, ve en las horas más frescas de la mañana o después del atardecer, y combínalo con un paseo hasta el Zoco Textil y un paseo en abra cruzando el Creek.'
 faq:
   - q: ¿Cómo llego al Barrio Histórico de Al Fahidi?
-    a: Toma la línea verde del metro de Dubái hasta la estación Al Fahidi y camina unos 10-15 minutos hacia el este, hacia Bur Dubai. También puedes cruzar el Creek en abra desde la estación Deira Old Souk Abra hasta la estación Bur Dubai Abra, a pocos minutos a pie del barrio.
+    a: Toma la línea verde del metro de Dubái hasta la estación Sharaf DG, llamada Al Fahidi hasta 2020, y camina unos 10-15 minutos hacia el norte, en dirección al Creek. También puedes cruzar el Creek en abra desde la estación Deira Old Souk Abra hasta la estación Bur Dubai Abra, a pocos minutos a pie del barrio.
   - q: ¿Cuánto tiempo debo planear para la visita?
     a: Unas 2-3 horas bastan para un paseo tranquilo por las callejuelas más una o dos visitas a museos o galerías; suma tiempo extra si te unes a una sesión cultural del SMCCU o si continúas hacia los zocos Textil y del Oro.
   - q: ¿Hay que pagar entrada?
@@ -26,7 +26,7 @@ Con una calificación de 4.6 sobre casi 17,000 reseñas, es una de las atraccion
 
 ## Cómo llegar
 
-El barrio se encuentra en Al Souq Al Kabeer / Bur Dubai, en la orilla sur del Creek de Dubái. La parada de metro más cercana es la **estación Al Fahidi, en la línea verde**; desde allí son unos 10-15 minutos a pie hacia el este por las calles laterales de Bur Dubai, o un trayecto corto en taxi o servicio de transporte compartido si el calor aprieta.
+El barrio se encuentra en Al Souq Al Kabeer / Bur Dubai, en la orilla sur del Creek de Dubái. La parada de metro más cercana es la **estación Sharaf DG, en la línea verde**, llamada Al Fahidi hasta 2020. Desde allí son unos 10-15 minutos a pie hacia el norte por las calles laterales de Bur Dubai, o un trayecto corto en taxi o servicio de transporte compartido si el calor aprieta.
 
 Si vienes de Deira, al otro lado del Creek, un **abra** (ferry tradicional de madera) desde la estación Deira Old Souk Abra hasta la estación Bur Dubai Abra te deja a pocos minutos a pie del barrio; la travesía cuesta una tarifa simbólica y es en sí misma uno de los trayectos cortos con más ambiente de la ciudad. Hay estacionamiento en la calle y en zonas de pago cercanas, pero se llenan rápido, así que el metro o el abra son la opción más confiable.
 

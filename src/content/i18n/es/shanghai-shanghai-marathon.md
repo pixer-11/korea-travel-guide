@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: shanghai-shanghai-marathon
-srcHash: '12a04eded5cc'
+srcHash: '75a34d242b98'
 title: 'Maratón de Shanghái: fechas, inscripción y recorrido (Shanghái)'
 description: La edición de 2026 del Maratón de Shanghái es el 6 de diciembre de 2026. La salida está en el Bund y la meta, en el Estadio de Shanghái, en el distrito de Xuhui.
 quickAnswer: La edición de 2026 del Maratón de Shanghái es el 6 de diciembre de 2026, con salida en el Bund y llegada en el Estadio de Shanghái, en Xuhui. Esta prueba en ruta cuenta con la Etiqueta Platino de World Athletics y es candidata a entrar en las World Marathon Majors. Los dorsales se obtienen mediante el proceso oficial de inscripción, mientras que para animar desde la calle no hace falta ninguna entrada.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Qué día es el Maratón de Shanghái en 2026?
     a: La fecha de la edición de 2026 es el domingo 6 de diciembre de 2026.
   - q: ¿Dónde están la salida y la meta del Maratón de Shanghái?
-    a: La salida está en el Bund, sobre la avenida Zhongshan Este 1 (Zhongshan East 1st Road), cerca de la estación de East Nanjing Road (líneas 2 y 10). La meta se encuentra dentro del Estadio de Shanghái, en Xuhui, junto a la estación de Shanghai Stadium (líneas 4 y 11).
+    a: La salida está en el Bund, sobre la avenida Zhongshan Este 1 (Zhongshan East 1st Road), cerca de la estación de East Nanjing Road (líneas 2 y 10). La meta se encuentra dentro del Estadio de Shanghái, en Xuhui, con acceso desde las estaciones de Shanghai Stadium (línea 4) y Shanghai Swimming Center (línea 11).
   - q: ¿Hace falta entrada para ver la carrera?
     a: No. Cualquier persona puede verla desde la calle. Solo los corredores necesitan inscripción, y los dorsales se asignan mediante el proceso oficial de la prueba, que desde hace años recurre a un sorteo.
   - q: ¿Cuál es la mejor forma de moverse el día de la carrera?
@@ -31,7 +31,7 @@ Salida y meta están en puntos distintos. La carrera arranca en el Bund, el pase
 Como entre un punto y otro hay varios kilómetros, la jornada se divide en dos partes. Al amanecer, los corredores se concentran en el centro, mientras que familiares y amigos suelen dirigirse directamente al estadio. Estas son las estaciones de metro más próximas:
 
 - **Salida (el Bund):** estación de East Nanjing Road, líneas 2 y 10. Desde allí, un breve paseo hacia el este por Nanjing Road lleva hasta el río.
-- **Meta (Estadio de Shanghái):** estación de Shanghai Stadium, líneas 4 y 11. También se puede llegar a pie desde la estación de Shanghai Indoor Stadium, en las líneas 1 y 4.
+- **Meta (Estadio de Shanghái):** estación de Shanghai Stadium, línea 4. También se puede llegar a pie desde las estaciones de Shanghai Swimming Center (línea 11) y Shanghai Indoor Stadium (líneas 1 y 4).
 
 El Estadio de Shanghái es ese enorme recinto con forma de silla de montar que se construyó para los Juegos Nacionales de China de 1997. En 2021 se remodeló para dedicarlo exclusivamente al fútbol, por lo que la llegada cuenta con gradas y vestíbulos, aunque no con pista de atletismo. Los corredores cruzan la meta ante el público de un verdadero estadio, y no en un aparcamiento vallado.
 

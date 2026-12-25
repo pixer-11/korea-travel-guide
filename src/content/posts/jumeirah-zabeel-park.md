@@ -1,6 +1,6 @@
 ---
 title: 'Zabeel Park: Dubai Travel Guide (4.6★)'
-description: Zabeel Park in Dubai's Al Kifaf/Al Jafiliya district (near Zabeel metro station) is a 117-acre green space famous for the Dubai Frame and a weekend flea market. 4.6★ (42,724 reviews). What visitors say, hours, and tips.
+description: Zabeel Park in Dubai's Al Kifaf/Al Jafiliya district (near Max Fashion metro station, formerly Al Jafiliya) is a 117-acre green space famous for the Dubai Frame and a weekend flea market. 4.6★ (42,724 reviews). What visitors say, hours, and tips.
 country: United Arab Emirates
 region: Dubai
 category: attraction
@@ -44,37 +44,21 @@ place:
 tags:
   - dubai
   - park
-quickAnswer: >-
-  Zabeel Park in Dubai's Al Kifaf/Al Jafiliya district (near Zabeel metro
-  station) is a 117-acre green space famous for the Dubai Frame and a weekend
-  flea market. It's open daily 8am to 10pm (11pm Friday–Sunday), and given its
-  4.6-star, well-visited status, weekday mornings right after opening are your
-  best bet to dodge crowds. Budget two to three hours if you want the Frame plus
-  a park loop.
+quickAnswer: Zabeel Park in Dubai's Al Kifaf/Al Jafiliya district (near Max Fashion metro station, formerly Al Jafiliya) is a 117-acre green space famous for the Dubai Frame and a weekend flea market. It's open daily 8am to 10pm (11pm Friday–Sunday), and given its 4.6-star, well-visited status, weekday mornings right after opening are your best bet to dodge crowds. Budget two to three hours if you want the Frame plus a park loop.
 faq:
   - q: How do I get to Zabeel Park without a car?
-    a: >-
-      Take the Dubai Metro Red Line to Zabeel station; the park's main gates
-      near Al Jafiliya are a short walk from the exit.
+    a: Take the Dubai Metro Red Line to Max Fashion station, called Al Jafiliya until 2020; the park gates are a short walk from the exit.
   - q: What are Zabeel Park's opening hours?
-    a: >-
-      8am to 10pm Monday through Thursday, and 8am to 11pm Friday through
-      Sunday.
+    a: 8am to 10pm Monday through Thursday, and 8am to 11pm Friday through Sunday.
   - q: Is the flea market open every day?
-    a: >-
-      No, the flea market in the Al Kifaf zone runs Fridays and Saturdays only,
-      and that's also when the park sees its heaviest foot traffic.
+    a: No, the flea market in the Al Kifaf zone runs Fridays and Saturdays only, and that's also when the park sees its heaviest foot traffic.
   - q: How long should I plan for a visit?
-    a: >-
-      Two to three hours covers the Dubai Frame and a loop through the main park
-      zones; add more if you're cycling the full 117 acres.
+    a: Two to three hours covers the Dubai Frame and a loop through the main park zones; add more if you're cycling the full 117 acres.
   - q: When is the best time to avoid crowds?
-    a: >-
-      Weekday mornings right at the 8am opening, Sunday through Thursday, before
-      the after-work joggers and weekend flea-market crowds arrive.
+    a: Weekday mornings right at the 8am opening, Sunday through Thursday, before the after-work joggers and weekend flea-market crowds arrive.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-09'
+updatedDate: '2026-12-25'
 ---
 ## What's actually here
 
@@ -90,11 +74,11 @@ Weekday evenings after work draw dense jogging and family crowds, especially onc
 
 ## Getting there and getting around
 
-Zabeel metro station (Red Line) sits right at the park's edge, an easy walk to the main gates near Al Jafiliya. Multiple entrances exist around the perimeter, so confirm which gate is nearest your metro exit before you leave the station concourse.
+Max Fashion metro station (Red Line), called Al Jafiliya until 2020, sits close to the park's edge, an easy walk to the gates. Multiple entrances exist around the perimeter, so confirm which gate is nearest your metro exit before you leave the station concourse.
 
 Inside, the park is large enough that renting one of the bicycles or electric scooters available near the main entrances saves real time. Walking the full loop between the Frame, the lake, and the flea-market zone easily takes over an hour on foot alone.
 
-- Nearest metro: Zabeel (Red Line)
+- Nearest metro: Max Fashion (Red Line)
 - Hours: 8am–10pm Mon–Thu, 8am–11pm Fri–Sun
 - Best light for Frame photos: late afternoon, sun behind you facing the gold facade
 

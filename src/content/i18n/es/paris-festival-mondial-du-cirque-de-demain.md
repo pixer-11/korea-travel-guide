@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: paris-festival-mondial-du-cirque-de-demain
-srcHash: '9ac5e3436418'
+srcHash: '9d30a11045b0'
 title: 'Festival Mondial du Cirque de Demain: fechas, entradas y recinto (París)'
 description: Las fechas de la edición de 2027 del Festival Mondial du Cirque de Demain de París son del 21 al 24 de enero. Su recinto es el Cirque Phénix, una gran carpa instalada en la Pelouse de Reuilly, en el distrito 12.
 quickAnswer: Las fechas de la edición de 2027 del Festival Mondial du Cirque de Demain de París son del 21 al 24 de enero. Su recinto es el Cirque Phénix, una gran carpa instalada en la Pelouse de Reuilly, en el distrito 12. La organización del festival vende las entradas en su web oficial. Las estaciones de metro más cercanas son Porte Dorée y Liberté, ambas de la línea 8.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuándo y dónde es el Festival Mondial du Cirque de Demain en 2027?
     a: Las fechas son del 21 al 24 de enero de 2027. El recinto es el Cirque Phénix, una gran carpa instalada en la Pelouse de Reuilly, en el límite del Bois de Vincennes, dentro del distrito 12 de París.
   - q: ¿Cómo se llega en metro al Cirque Phénix?
-    a: Con la línea 8 hasta Porte Dorée, la parada que utiliza la mayoría del público, o hasta Liberté, una estación más allá. El tranvía T3a también para en Porte Dorée. Desde cualquiera de las dos estaciones, un breve paseo por el borde del parque lleva hasta la carpa.
+    a: Con la línea 8 hasta Porte Dorée, la parada que utiliza la mayoría del público, o hasta Liberté, dos estaciones más allá. El tranvía T3a también para en Porte Dorée. Desde cualquiera de las dos estaciones, un breve paseo por el borde del parque lleva hasta la carpa.
   - q: ¿Dónde se venden las entradas?
     a: La organización del festival vende las entradas y publica el calendario de sesiones en su web oficial, donde figuran también los precios y las categorías de asiento.
   - q: ¿Es un espectáculo adecuado para niños y para quienes no hablan francés?
@@ -53,7 +53,7 @@ La carpa no es un teatro con vestíbulos de terciopelo. Cuente con estructuras p
 La forma más sencilla de llegar es la línea 8 del metro. Dos estaciones dan servicio a la Pelouse de Reuilly:
 
 - **Porte Dorée (línea 8)**, junto al Palais de la Porte Dorée, es la que utiliza la mayoría del público
-- **Liberté (línea 8)**, una parada más allá, permite llegar desde el lado de Charenton
+- **Liberté (línea 8)**, dos paradas más allá, permite llegar desde el lado de Charenton
 
 Desde cualquiera de las dos, basta un breve paseo por el borde del parque para llegar a la carpa. El tranvía T3a también para en Porte Dorée, una opción práctica para quienes llegan rodeando el sur de la ciudad.
 

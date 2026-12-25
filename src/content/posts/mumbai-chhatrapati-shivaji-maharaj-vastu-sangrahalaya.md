@@ -1,9 +1,6 @@
 ---
 title: 'Chhatrapati Shivaji Maharaj Vastu Sangrahalaya: Mumbai Travel Guide'
-description: >-
-  The Chhatrapati Shivaji Maharaj Vastu Sangrahalaya (formerly the Prince of
-  Wales Museum) sits in a domed Indo-Saracenic building in Fort, a 10-minute
-  walk from Chhatrapati Shivaji Terminus.
+description: The Chhatrapati Shivaji Maharaj Vastu Sangrahalaya (formerly the Prince of Wales Museum) sits in a domed Indo-Saracenic building in Fort, about 10 minutes' walk from Hutatma Chowk metro station.
 country: India
 region: Mumbai
 category: attraction
@@ -47,42 +44,21 @@ place:
 tags:
   - mumbai
   - top attraction
-quickAnswer: >-
-  The Chhatrapati Shivaji Maharaj Vastu Sangrahalaya (formerly the Prince of
-  Wales Museum) sits in a domed Indo-Saracenic building in Fort, a 10-minute
-  walk from Chhatrapati Shivaji Terminus. Plan on 1.5–2.5 hours to cover the
-  sculpture, decorative arts, and natural history galleries; go on a weekday
-  morning to beat tour-bus crowds, since this is one of Mumbai's most-visited
-  museums, not a quiet find. Confirm current ticket prices and hours before you
-  go, as both change periodically.
+quickAnswer: The Chhatrapati Shivaji Maharaj Vastu Sangrahalaya (formerly the Prince of Wales Museum) sits in a domed Indo-Saracenic building in Fort, about 10 minutes' walk from Hutatma Chowk metro station. Plan on 1.5–2.5 hours to cover the sculpture, decorative arts, and natural history galleries; go on a weekday morning to beat tour-bus crowds, since this is one of Mumbai's most-visited museums, not a quiet find. Confirm current ticket prices and hours before you go, as both change periodically.
 faq:
   - q: How do I get to the museum by train?
-    a: >-
-      Take a suburban local or long-distance train to Chhatrapati Shivaji
-      Terminus (CST) on the Central Line, then walk about 10 minutes south along
-      Mahatma Gandhi Road to Lion Gate in Fort.
+    a: Take metro Line 3 to Hutatma Chowk, about 10 minutes' walk away. If a suburban or long-distance train brings you to Chhatrapati Shivaji Maharaj Terminus (CSMT, still often called CST), it's 20 to 25 minutes on foot, south along Mahatma Gandhi Road to Lion Gate in Fort.
   - q: How much time should I set aside?
-    a: >-
-      Plan on 1.5 to 2.5 hours: enough to cover the ground-floor sculpture
-      galleries and the upstairs miniature painting rooms without rushing.
+    a: 'Plan on 1.5 to 2.5 hours: enough to cover the ground-floor sculpture galleries and the upstairs miniature painting rooms without rushing.'
   - q: When is the least crowded time to visit?
-    a: >-
-      Weekday mornings shortly after opening are calmest; afternoons and
-      weekends see heavier footfall from tour groups and families, given this is
-      one of Mumbai's most-visited museums.
+    a: Weekday mornings shortly after opening are calmest; afternoons and weekends see heavier footfall from tour groups and families, given this is one of Mumbai's most-visited museums.
   - q: What does it cost to enter?
-    a: >-
-      Ticket prices are revised periodically, so check the official rate at the
-      counter or the museum's current listings before you go rather than relying
-      on older sources.
+    a: Ticket prices are revised periodically, so check the official rate at the counter or the museum's current listings before you go rather than relying on older sources.
   - q: What else is nearby?
-    a: >-
-      The Gateway of India, Colaba Causeway, and the Kala Ghoda art district are
-      all within easy walking distance, making this museum a good anchor for a
-      half-day South Mumbai heritage walk.
+    a: The Gateway of India, Colaba Causeway, and the Kala Ghoda art district are all within easy walking distance, making this museum a good anchor for a half-day South Mumbai heritage walk.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-18'
+updatedDate: '2026-12-25'
 ---
 
 You spot the museum before you reach it, a honey-coloured dome rising above the palm trees and monsoon-stained stone of Fort, looking more like a maharaja's palace than a repository of pottery shards and miniature paintings. That's deliberate. The building was designed in the early 1900s in the Indo-Saracenic style, stitching together Mughal arches, Rajput turrets, and British civic grandeur into one confident, slightly showy structure.
@@ -90,7 +66,7 @@ You spot the museum before you reach it, a honey-coloured dome rising above the 
 Walk the perimeter first, before you even buy a ticket, and you'll notice how the corner towers, jaali screens, and the central dome all quote different regional traditions at once. It's practically a lecture on colonial-era architectural politics before you've seen a single artifact.
 
 ## Getting there
-The museum sits on Mahatma Gandhi Road near Lion Gate in Fort, South Mumbai's old commercial and administrative core. Chhatrapati Shivaji Terminus (CST) station, on both the Central Line suburban rail and the heritage-listed main terminus building, is about a 10-minute walk away. If you're coming by road, the Gateway of India and Colaba Causeway are both within easy walking distance afterward, making this a natural mid-morning stop on a Fort/Colaba heritage walk that might also take in the Asiatic Society Library and Kala Ghoda's art precinct.
+The museum sits on Mahatma Gandhi Road near Lion Gate in Fort, South Mumbai's old commercial and administrative core. The nearest metro station is Hutatma Chowk on the underground Line 3, roughly 10 minutes' walk away. Chhatrapati Shivaji Maharaj Terminus (CSMT, still often called CST), the heritage-listed railway terminus served by the Central Line's suburban trains, is about 1.5 km to the north, 20 to 25 minutes on foot or a short taxi ride. If you're coming by road, the Gateway of India and Colaba Causeway are both within easy walking distance afterward, making this a natural mid-morning stop on a Fort/Colaba heritage walk that might also take in the Asiatic Society Library and Kala Ghoda's art precinct.
 
 ## What's inside
 The collection is organized loosely by theme across three sections: art (miniature paintings, Company School works, textiles, decorative arts), archaeology (stone and bronze sculpture spanning centuries, including notable Gandhara-era pieces), and natural history (a somewhat old-fashioned but atmospheric gallery of taxidermy and dioramas). The sculpture galleries on the ground floor are the strongest reason to visit, carved figures and temple fragments arranged so you can walk around them, catching the way the light from the tall windows changes the shadows across the stone.

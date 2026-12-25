@@ -79,14 +79,14 @@ faq:
   - q: When is the quietest time to visit?
     a: Weekend mornings between 8am and 9am are the calmest window. From 11am onward on Saturday and Sunday it gets busy and stays busy right through to closing at 11pm.
   - q: How do I get to Tapas Boatella?
-    a: It's on Plaça del Mercat in Ciutat Vella, directly facing the Mercado Central. The nearest metro stop is Xàtiva (Lines 3, 5, 7, 9), about a 10-minute walk, or you can simply walk over from the cathedral or Llotja de la Seda.
+    a: It's on Plaça del Mercat in Ciutat Vella, directly facing the Mercado Central. The nearest metro stop is Xàtiva (Lines 3, 5 and 9), about a 10-minute walk, or you can simply walk over from the cathedral or Llotja de la Seda.
   - q: How much should I expect to spend?
     a: It's on the budget-friendly end for a tapas bar in this location. Order several small plates per person to share rather than full-sized dishes each.
   - q: How long should I plan to stay?
     a: An hour to 90 minutes is typical for a few rounds of tapas; it also works well as a quicker breakfast or coffee stop given the early 8am opening.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-20'
+updatedDate: '2026-12-25'
 ---
 
 ## Why go
@@ -97,7 +97,7 @@ This is a bar that leans into that setting rather than fighting it, with a menu 
 
 ## Getting there
 
-The bar sits on Plaça del Mercat, in the historic Ciutat Vella district, directly across from the Mercado Central and a short walk from the Llotja de la Seda (the Gothic silk exchange, a UNESCO World Heritage Site) and Valencia Cathedral. The closest metro stop is Xàtiva (Lines 3, 5, 7, 9), about a 10-minute walk, though most visitors arrive on foot from the old town after a morning at the market or cathedral.
+The bar sits on Plaça del Mercat, in the historic Ciutat Vella district, directly across from the Mercado Central and a short walk from the Llotja de la Seda (the Gothic silk exchange, a UNESCO World Heritage Site) and Valencia Cathedral. The closest metro stop is Xàtiva (Lines 3, 5 and 9), about a 10-minute walk, though most visitors arrive on foot from the old town after a morning at the market or cathedral.
 
 If you're coming from the beach or the Turia Gardens, any city bus heading into Ciutat Vella will drop you within a few minutes' walk.
 

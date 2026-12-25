@@ -1,6 +1,6 @@
 ---
 title: 'Pinacoteca di Brera: Milan Travel Guide (4.7★)'
-description: The Pinacoteca di Brera is Milan's great Renaissance picture gallery, tucked on the upper floor of a 17th-century palazzo in the Brera district, a short walk from Montenapoleone or Lanza metro (Line 2). 4.7★ (36,124 reviews). What visitors say, hours, and tips.
+description: The Pinacoteca di Brera is Milan's great Renaissance picture gallery, tucked on the upper floor of a 17th-century palazzo in the Brera district, a short walk from Lanza (metro Line 2) or Montenapoleone (Line 3). 4.7★ (36,124 reviews). What visitors say, hours, and tips.
 country: Italy
 region: Milan
 category: attraction
@@ -62,16 +62,10 @@ place:
 tags:
   - milan
   - museum
-quickAnswer: >-
-  The Pinacoteca di Brera is Milan's great Renaissance picture gallery, tucked
-  on the upper floor of a 17th-century palazzo in the Brera district, a short
-  walk from Montenapoleone or Lanza metro (Line 2). Expect Mantegna's
-  foreshortened "Dead Christ," Piero della Francesca's Montefeltro altarpiece
-  and Raphael's "Marriage of the Virgin" in two hours or so. Go right at opening
-  or after 6pm to skip the weekend crush that builds 10am–6pm.
+quickAnswer: The Pinacoteca di Brera is Milan's great Renaissance picture gallery, tucked on the upper floor of a 17th-century palazzo in the Brera district, a short walk from Lanza (metro Line 2) or Montenapoleone (Line 3). Expect Mantegna's foreshortened "Dead Christ," Piero della Francesca's Montefeltro altarpiece and Raphael's "Marriage of the Virgin" in two hours or so. Go right at opening or after 6pm to skip the weekend crush that builds 10am–6pm.
 faq:
   - q: How do I get to the Pinacoteca di Brera by public transport?
-    a: Take the M2 (green) line to Montenapoleone or Lanza, or the M1 (red) line to Cairoli, then walk 10–15 minutes into the Brera district to Via Brera 28. Trams 1 and 12 also stop close by on Via Pontaccio.
+    a: Take the M2 (green) line to Lanza, the M3 (yellow) line to Montenapoleone or the M1 (red) line to Cairoli, then walk 10–15 minutes into the Brera district to Via Brera 28. Trams 1, 2, 12 and 14 stop close by on Via Cusani, and bus 61 stops on Via Pontaccio.
   - q: How long should I plan for a visit?
     a: Most visitors spend 90 minutes to 2 hours; the collection is compact enough to see thoroughly without a full-day commitment.
   - q: When is the quietest time to visit?
@@ -82,7 +76,7 @@ faq:
     a: The Brera district's artisan streets, Sforza Castle (a short walk via Cairoli), and the Duomo (about 15–20 minutes on foot) all pair well with a Pinacoteca visit.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-17'
+updatedDate: '2026-12-25'
 ---
 
 ## Why go
@@ -93,9 +87,9 @@ This is the collection Napoleon assembled from churches and convents across nort
 
 ## Getting there
 
-The gallery sits at Via Brera 28, in the middle of the Brera district, Milan's old artists' quarter of cobbled lanes, ivy-draped courtyards and small ateliers. The nearest metro stops are Montenapoleone and Lanza, both on the M2 (green) line, roughly a 10-minute walk; Cairoli on the M1 (red) is a similar distance from the other direction, passing the Sforza Castle on the way.
+The gallery sits at Via Brera 28, in the middle of the Brera district, Milan's old artists' quarter of cobbled lanes, ivy-draped courtyards and small ateliers. The nearest metro stops are Lanza on the M2 (green) line and Montenapoleone on the M3 (yellow) line, each roughly a 10-minute walk; Cairoli on the M1 (red) is a similar distance from the other direction, passing the Sforza Castle on the way.
 
-Trams 1 and 12 also stop nearby on Via Pontaccio. If you're already at the Duomo or Castello Sforzesco, this is an easy 15–20 minute walk through streets worth wandering anyway.
+Trams 1, 2, 12 and 14 stop nearby on Via Cusani, and bus 61 on Via Pontaccio. If you're already at the Duomo or Castello Sforzesco, this is an easy 15–20 minute walk through streets worth wandering anyway.
 
 ## What to see
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: suzhou-suzhou-museum
-srcHash: '7030a77f9874'
+srcHash: '95f551a6cf21'
 title: 'Museo de Suzhou: Guía de viaje (4.4★)'
 description: El Museo de Suzhou, en Dongbei Jie junto al Jardín del Administrador Humilde, es una parada de medio día para quienes visitan el casco antiguo — entrada gratuita (reserva franja horaria en línea o en la puerta), diseñado por I.M. 4.4★ (498 reseñas) — opiniones de los visitantes, horarios y consejos.
 quickAnswer: El Museo de Suzhou, en Dongbei Jie junto al Jardín del Administrador Humilde, es una parada de medio día para quienes visitan el casco antiguo — entrada gratuita (reserva franja horaria en línea o en la puerta), diseñado por I.M. Pei, y se disfruta mejor justo al abrir en una mañana entre semana, antes de que lleguen los grupos turísticos. Calcula entre 90 minutos y dos horas, más si te detienes a disfrutar del patio-jardín.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Hay que pagar para entrar al Museo de Suzhou?
     a: No, la entrada es gratuita, pero debes reservar con antelación una franja horaria en línea (o en la puerta, si quedan disponibles) y llevar tu pasaporte para verificación de identidad.
   - q: ¿Cómo llego al Museo de Suzhou en transporte público?
-    a: Toma la Línea 4 del metro hasta la estación Lindun Road (Lindun Road Station) y camina unos 15–20 minutos hacia el norte hasta el casco antiguo, o toma un taxi corto directamente hasta 204 Dongbei Jie, en el distrito de Gusu (Gusu District).
+    a: Toma la Línea 6 del metro hasta la estación Zhuozhengyuan Subo (llamada así por el Jardín del Administrador Humilde y el museo), a pocos minutos a pie, o la Línea 4 hasta Beisita y camina unos 15 minutos, o toma un taxi corto directamente hasta 204 Dongbei Jie, en el distrito de Gusu (Gusu District).
   - q: ¿Cuánto tiempo debería reservar para la visita?
     a: Calcula 90 minutos para una visita centrada; reserva cerca de dos horas si quieres detenerte en el jardín del patio y leer con calma las salas de caligrafía y cerámica.
   - q: ¿Cuál es el mejor momento para visitarlo y evitar las multitudes?
@@ -40,7 +40,7 @@ La luz cae a través de claraboyas piramidales y aberturas en forma de diamante 
 
 El museo se encuentra en 204 Dongbei Jie, en el distrito de Gusu (Gusu District), en el núcleo histórico al norte de la zona comercial de la calle Guanqian (Guanqian Street). Está a poca distancia a pie del casco antiguo de Suzhou, surcado de canales, y la mayoría de los visitantes lo combinan con el Jardín del Administrador Humilde y su vecino, la Mansión del Príncipe Zhong (Prince Zhong's Mansion), todo a pocos minutos a pie entre sí.
 
-En metro, toma la Línea 4 hasta la estación Lindun Road (Lindun Road Station) y camina unos 15–20 minutos hacia el norte, o combínalo con un taxi o servicio de coche compartido si vienes directamente desde un hotel fuera del casco antiguo. El tráfico en los callejones estrechos cerca de la calle Pingjiang (Pingjiang Road) puede ralentizar el trayecto.
+En metro, toma la Línea 6 hasta la estación Zhuozhengyuan Subo, que debe su nombre al Jardín del Administrador Humilde y al museo y queda a pocos minutos a pie. Desde Beisita, en la Línea 4, son unos 15 minutos a pie. Si tomas un taxi o un servicio de coche compartido desde un hotel fuera del casco antiguo, el tráfico en los callejones estrechos cerca de la calle Pingjiang (Pingjiang Road) puede ralentizar el trayecto.
 
 ## Cuándo ir
 

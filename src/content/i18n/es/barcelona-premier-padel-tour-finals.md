@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: barcelona-premier-padel-tour-finals
-srcHash: 'bc0c52920534'
+srcHash: '032340482902'
 title: 'Finales del Premier Padel Tour: fechas, entradas y sede (Barcelona)'
 description: Las fechas de las Finales del Premier Padel Tour de 2026 son del 10 al 13 de diciembre de 2026. La sede es el Palau Sant Jordi, en Montjuïc (Barcelona), donde las ocho mejores parejas del ranking mundial se disputan el último título de la temporada.
 quickAnswer: Las fechas de las Finales del Premier Padel Tour de 2026 son del 10 al 13 de diciembre de 2026. La sede es el Palau Sant Jordi, en Montjuïc (Barcelona), y allí las ocho mejores parejas del ranking mundial se disputan el último título de la temporada. Premier Padel, el organizador, publica en su web oficial las entradas y los detalles de cada sesión. La mayoría de los aficionados llega en metro hasta Espanya (L1/L3) y sube la colina por las escaleras mecánicas.
@@ -79,6 +79,6 @@ Quienes tienen la tarde libre antes de una sesión suelen aprovechar para visita
 
 ## Un fin de semana completo
 
-Las Finales van de jueves a domingo, así que un fin de semana largo basta para vivirlas enteras. Quienes viajan por el pádel suelen alojarse en **Sant Antoni**, en el **Poble-sec** o en los alrededores de la **Plaça d'Espanya**. Desde los tres se llega al pabellón a pie o con un solo trayecto de metro, y Espanya tiene conexión directa con el aeropuerto tanto en Aerobús como en metro por la L9 Sud.
+Las Finales van de jueves a domingo, así que un fin de semana largo basta para vivirlas enteras. Quienes viajan por el pádel suelen alojarse en **Sant Antoni**, en el **Poble-sec** o en los alrededores de la **Plaça d'Espanya**. Desde los tres se llega al pabellón a pie o con un solo trayecto de metro, y el Aerobús va directo al aeropuerto desde Espanya. En metro, toma la L1 y cambia a la L9 Sud en la estación de Torrassa.
 
 En diciembre, Barcelona está en temporada baja de playa, pero llena de ambiente navideño. El mercado navideño de la Fira de Santa Llúcia se instala frente a la catedral, en el Barrio Gótico, y el paseo de Gràcia se ilumina con las luces de la ciudad. Una mañana por el casco antiguo y una tarde en el Palau Sant Jordi componen un día sencillo y sin prisas.

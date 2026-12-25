@@ -41,7 +41,7 @@ faq:
   - q: Is there an entrance fee for West Lake?
     a: No, the lakeside parks, causeways, and paths are free and open to the public. You only pay for specific attractions like boat rides to the islands, Leifeng Pagoda, or Lingyin Temple, plus bike rentals.
   - q: How do I get to West Lake from Hangzhou East Railway Station?
-    a: Take Metro Line 2 to Longxiang Bridge, transfer to Line 1, and walk from the nearest exit, or take a taxi/rideshare directly — about 25-30 minutes depending on traffic.
+    a: Take Metro Line 1 straight to Longxiangqiao station and walk a few minutes west to the lake's eastern shore, or take a taxi/rideshare directly — about 25-30 minutes depending on traffic.
   - q: How much time should I budget?
     a: At least half a day for a partial visit (Su Causeway, one temple, one island); a full day (6-8 hours) if you want to circle the entire lake and see Lingyin Temple and Leifeng Pagoda.
   - q: What's the best time of year to visit?
@@ -50,7 +50,7 @@ faq:
     a: Look for West Lake vinegar fish and beggar's chicken at restaurants along Hubin Road, and sample fresh longjing green tea, grown in the nearby hills, at tea houses around Meijiawu village.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-05'
+updatedDate: '2026-12-25'
 ---
 
 ## Why go
@@ -59,7 +59,7 @@ West Lake has been eulogized by Chinese poets, painters, and emperors for over a
 
 ## Getting there
 
-Hangzhou East Railway Station is the main arrival point if you're coming by high-speed rail from Shanghai (roughly 45 minutes to 1.5 hours depending on the train). From Hangzhou East, take Metro Line 2 to Longxiang Bridge Station, then transfer to Metro Line 1 toward Wulin Square/Longxiang area, or simply take a taxi/rideshare directly to the lake (about 25-30 minutes, traffic permitting).
+Hangzhou East Railway Station is the main arrival point if you're coming by high-speed rail from Shanghai (roughly 45 minutes to 1.5 hours depending on the train). From Hangzhou East, take Metro Line 1 straight to Longxiangqiao Station, a few minutes' walk from the lake's eastern shore, or simply take a taxi/rideshare directly to the lake (about 25-30 minutes, traffic permitting).
 
 If you're staying centrally, the lake is walkable from the Wulin Square and Hefang Street/Wushan areas. There's no single "front door", most visitors enter near Yinbin Road on the north shore or Nanshan Road on the east/south shore, both lined with hotels and restaurants.
 

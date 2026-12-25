@@ -27,7 +27,7 @@ faq:
   - q: When and where is G-STAR 2026?
     a: G-STAR 2026 was set for November 19 to 22, 2026 at BEXCO in the Centum City area of Haeundae-gu, Busan.
   - q: What is the nearest metro station to BEXCO?
-    a: Centum City Station on Busan Metro Line 2. It is also signed as BEXCO and sits beside the convention centre. Centum Station on the Donghae Line is a short walk away.
+    a: Centum City Station on Busan Metro Line 2, right beside the convention centre. BEXCO Station, one stop east on Line 2 and also on the Donghae Line, serves the other end of the complex.
   - q: Where are tickets and the hall map published?
     a: For each edition, G-STAR's organiser typically handles ticketing and the hall layout.
   - q: Which days are the most crowded?
@@ -36,6 +36,7 @@ faq:
     a: Centum City and Haeundae Beach are the usual bases. Haeundae is two stops from BEXCO on Line 2 and has plenty of hotels along the beachfront.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-25'
 ---
 ## Four days of Korean gaming at BEXCO
 
@@ -49,8 +50,8 @@ For each edition, G-STAR's organiser typically handles ticketing and the hall la
 
 BEXCO is in Haeundae-gu, in the grid of glass towers known as Centum City. Getting there:
 
-- **Busan Metro Line 2:** Centum City Station, whose second name is BEXCO, comes up beside the halls.
-- **Donghae Line:** Centum Station is a short walk to the east.
+- **Busan Metro Line 2:** Centum City Station comes up beside the halls. The next stop east, BEXCO Station, serves the other end of the complex.
+- **Donghae Line:** BEXCO Station is a short walk to the east.
 - **From Gimhae Airport:** the Light Rail runs to Sasang, where Line 2 heads east. It is a long ride across the city.
 - **From Busan Station (KTX):** Line 1 to Seomyeon, then Line 2 toward Jangsan.
 
@@ -71,7 +72,7 @@ Korean queue etiquette is strict. Nobody holds a place for friends who show up l
 
 ## Staying near the show
 
-Hotels around Centum City and Haeundae Beach are the natural base. The beach is two stops east on Line 2, at Haeundae Station. Book-ending a show day with an evening on the beachfront promenade is a common routine. Late November is too cold to swim but fine for walking. Gwangalli Beach, with the Gwangan Bridge lit up across the water at night, is a short taxi ride southwest.
+Hotels around Centum City and Haeundae Beach are the natural base. The beach is three stops east of Centum City on Line 2, at Haeundae Station. Book-ending a show day with an evening on the beachfront promenade is a common routine. Late November is too cold to swim but fine for walking. Gwangalli Beach, with the Gwangan Bridge lit up across the water at night, is a short taxi ride southwest.
 
 Visitors with a spare day often take in:
 

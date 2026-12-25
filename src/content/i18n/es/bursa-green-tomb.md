@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bursa-green-tomb
-srcHash: '86f931d17342'
+srcHash: '575864dbfafe'
 title: 'Tumba Verde: Guía de viaje de Bursa (4,8★)'
 description: 'La Tumba Verde (Yeşil Türbe) se encuentra en el distrito de Yıldırım, en Bursa, abierta todos los días de 8:00 a 20:00, y la entrada es gratuita. 4,8★ (8.809 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: La Tumba Verde (Yeşil Türbe) se encuentra en el distrito de Yıldırım, en Bursa, abierta todos los días de 8:00 a 20:00, y la entrada es gratuita. Conviene ir temprano —de 8:00 a 11:00 los fines de semana o de 8:00 a 12:00 entre semana— antes de que los autobuses turísticos llenen el patio pasado el mediodía. Calcule entre 30 y 45 minutos y luego acérquese al complejo de la Mezquita Verde, justo cuesta abajo.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuánto tiempo hay que dedicarle?
     a: La mayoría de los visitantes pasa entre 30 y 45 minutos, más si también se recorre la Mezquita Verde, justo debajo.
   - q: ¿Cómo se llega sin coche?
-    a: Se puede tomar el tranvía T1 hasta la parada de Yeşil y luego caminar cuesta arriba unos minutos, o bien coger un taxi corto desde el centro de Bursa.
+    a: Desde la parada de Heykel del tranvía T1, hay que caminar hacia el este, cruzar el puente de Setbaşı y subir por Yeşil Caddesi, entre 10 y 15 minutos en total. El tranvía histórico T3 para un poco más cerca, en Gökdere, y el trayecto en taxi desde el centro de Bursa es corto.
   - q: ¿Existe algún código de vestimenta?
     a: 'Sí: se trata de una tumba activa y un lugar de culto, así que hay que cubrir hombros y rodillas, y descalzarse antes de entrar en la zona alfombrada del interior.'
 ---
@@ -38,7 +38,7 @@ En el centro descansa el cenotafio de Mehmed I, de tamaño imponente y revestido
 
 La dirección es Yeşil, 1. Yeşil Cd. 66-1, en Yıldırım, a un breve paseo cuesta arriba desde la Ulu Cami de Bursa y la zona del bazar de Koza Han. La mayoría de los visitantes la combina con la Mezquita Verde (Yeşil Cami), situada justo debajo, bajando un tramo de escalones.
 
-Desde el centro de Bursa, un taxi o el tranvía T1 hasta la parada de Yeşil dejan al viajero a pocos minutos a pie. La subida es suave pero real, así que conviene calzar zapatos con buen agarre, ya que las piedras del patio se pulen y resbalan por el paso constante de gente.
+Desde el centro de Bursa, lo más fácil es subir en taxi. El tranvía T1 llega hasta Heykel, desde donde hay entre 10 y 15 minutos a pie hacia el este, cruzando el puente de Setbaşı y subiendo por Yeşil Caddesi. El tranvía histórico T3 para un poco más cerca, en Gökdere. La subida es suave pero real, así que conviene calzar zapatos con buen agarre, ya que las piedras del patio se pulen y resbalan por el paso constante de gente.
 
 ## Cuándo ir
 

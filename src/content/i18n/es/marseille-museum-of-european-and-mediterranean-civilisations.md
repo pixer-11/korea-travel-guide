@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: marseille-museum-of-european-and-mediterranean-civilisations
-srcHash: 'df9fec1f5798'
+srcHash: 'd6b19e8d8bf3'
 title: 'Museo de las Civilizaciones de Europa y del Mediterráneo: guía de viaje de Marsella'
 description: Dirígete al MuCEM (Musée des Civilisations de l'Europe et de la Méditerranée) por la entrada del Vieux-Port hacia la explanada J4, y procura ir en el tramo de última hora de la tarde, de 17h a 19h, justo hasta el cierre, que es el momento más tranquilo tanto entre semana como en fin de semana. 4,4★ (24.943 reseñas). Opiniones de los visitantes, horarios y consejos.
 quickAnswer: Dirígete al MuCEM (Musée des Civilisations de l'Europe et de la Méditerranée) por la entrada del Vieux-Port hacia la explanada J4, y procura ir en el tramo de última hora de la tarde, de 17h a 19h, justo hasta el cierre, que es el momento más tranquilo tanto entre semana como en fin de semana. Los fines de semana la afluencia es máxima entre las 11h y las 18h, así que si solo puedes ir en ese horario, llega justo a la apertura. Calcula entre dos y tres horas, más si además cruzas la pasarela hacia el Fort Saint-Jean.
 faq:
   - q: ¿Cómo se llega al MuCEM desde el centro de Marsella?
-    a: Toma la línea 1 o 2 de metro hasta la estación Vieux-Port y camina unos 10-15 minutos bordeando el puerto y pasando junto a la Cathédrale de la Major hasta la explanada J4. La línea 2 de tranvía (paradas de Sadi Carnot o République) también te deja cerca.
+    a: Toma la línea 1 de metro hasta la estación Vieux-Port y camina unos 15 minutos bordeando el puerto hasta el Fort Saint-Jean y la explanada J4. La estación Joliette de la línea 2 de metro queda más o menos a la misma distancia, y por ese camino pasas junto a la Cathédrale de la Major. La línea 2 de tranvía (paradas de Sadi Carnot o République Dames) también te deja a unos 15 minutos a pie.
   - q: ¿Cuándo hay menos gente en el MuCEM?
     a: Tanto entre semana como en fin de semana, el tramo de 17h a 19h, justo hasta el cierre, es el momento más tranquilo para visitarlo. Los fines de semana de 11h a 18h son los de mayor afluencia, así que si es tu única opción, llega justo a la apertura. Ten en cuenta que el museo cierra los martes.
   - q: ¿Cuánto tiempo hay que dedicarle al MuCEM?
@@ -15,7 +15,7 @@ faq:
   - q: ¿El Fort Saint-Jean forma parte del museo?
     a: 'Sí: está conectado con el edificio principal J4 mediante una pasarela y, por lo general, va incluido con la entrada del MuCEM. Merece la pena cruzarlo aunque vayas justo de tiempo, aunque solo sea por las vistas.'
   - q: ¿Qué hay cerca para prolongar la visita?
-    a: El Vieux-Port está justo al lado, con su mercado de pescado y excursiones en barco a las islas del Frioul, y el barrio del Panier, el más antiguo de Marsella, queda a un corto paseo hacia el norte.
+    a: El Vieux-Port está justo al lado, con su mercado de pescado y excursiones en barco a las islas del Frioul, y el barrio del Panier, el más antiguo de Marsella, queda a un corto paseo hacia el este.
 ---
 
 ## Verás el MuCEM antes de llegar a él
@@ -32,7 +32,7 @@ Las exposiciones temporales de la planta superior suelen ser más incisivas y co
 
 ## Cómo llegar
 
-El MuCEM se encuentra en 1 Esplanade J4, justo donde el Vieux-Port se encuentra con el mar. La forma más sencilla de llegar es a pie: desde la estación de metro Vieux-Port (líneas 1 y 2), hay un paseo de unos 10 a 15 minutos bordeando el puerto y pasando junto a la Cathédrale de la Major. La línea 2 de tranvía también para cerca, en las paradas de Sadi Carnot o République, y varias líneas de autobús terminan a poca distancia de la explanada.
+El MuCEM se encuentra en 1 Esplanade J4, justo donde el Vieux-Port se encuentra con el mar. La forma más sencilla de llegar es a pie: desde la estación de metro Vieux-Port (línea 1), hay un paseo de unos 15 minutos bordeando el puerto y pasando junto al Fort Saint-Jean. La estación Joliette (línea 2 de metro) queda más o menos a la misma distancia, y por ese camino se pasa junto a la Cathédrale de la Major. La línea 2 de tranvía también para a unos 15 minutos a pie, en Sadi Carnot y République Dames, y varias líneas de autobús terminan a poca distancia de la explanada.
 
 Se puede llegar en coche, pero el aparcamiento cerca del Panier y del Vieux-Port se llena rápido, sobre todo los fines de semana. El paseo desde el metro es, sin duda, la mejor opción.
 
@@ -58,4 +58,4 @@ El pago se realiza con tarjeta y sin contacto en taquillas, cafetería y librer�
 
 ## Alrededores
 
-El barrio del Panier, el más antiguo de Marsella, está a cinco minutos a pie hacia el norte, entre callejuelas estrechas y arte urbano. La Cathédrale de la Major, la enorme catedral del siglo XIX, se alza justo entre el MuCEM y el Panier. El propio Vieux-Port, con su mercado de pescado y sus travesías en barco hasta las islas del Frioul, queda justo al lado.
+El barrio del Panier, el más antiguo de Marsella, está a entre cinco y diez minutos a pie hacia el este, cruzando la pasarela desde el Fort Saint-Jean, y es una sucesión de callejuelas estrechas y arte urbano. La Cathédrale de la Major, la enorme catedral del siglo XIX, se alza justo entre el MuCEM y el Panier. El propio Vieux-Port, con su mercado de pescado y sus travesías en barco hasta las islas del Frioul, queda justo al lado.

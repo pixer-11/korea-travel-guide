@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: kobe-kobe-harborland
-srcHash: 'f42e5915a7a1'
+srcHash: '5ae872b08ceb'
 title: 'Kobe Harborland: Guía de viaje (4.3★)'
-description: 'Kobe Harborland es un distrito de tiendas y restaurantes junto al mar, construido alrededor de la antigua estación ferroviaria de Kobe. Lo mejor es visitarlo a última hora de la tarde, para poder comprar antes del anochecer y luego ver cómo se encienden las luces del puerto. 4.3★ (12.677 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: Kobe Harborland es un distrito de tiendas y restaurantes junto al mar, construido alrededor de la antigua estación ferroviaria de Kobe. Conviene visitarlo a última hora de la tarde, para aprovechar las compras antes del anochecer y luego disfrutar de las luces del puerto al encenderse. Las tiendas y centros comerciales abren de 10:00 a 21:00 todos los días, aunque muchos restaurantes cierran más tarde. Al ser un lugar muy concurrido, conviene ir entre semana o llegar antes del mediodía los fines de semana para evitar las aglomeraciones.
+description: 'Kobe Harborland es un distrito de tiendas y restaurantes junto al mar, construido en los terrenos de una antigua estación de mercancías, junto a la estación de Kobe. Lo mejor es visitarlo a última hora de la tarde, para poder comprar antes del anochecer y luego ver cómo se encienden las luces del puerto. 4.3★ (12.677 reseñas): opiniones de los visitantes, horarios y consejos.'
+quickAnswer: Kobe Harborland es un distrito de tiendas y restaurantes junto al mar, construido en los terrenos de una antigua estación de mercancías, junto a la estación de Kobe. Conviene visitarlo a última hora de la tarde, para aprovechar las compras antes del anochecer y luego disfrutar de las luces del puerto al encenderse. Las tiendas y centros comerciales abren de 10:00 a 21:00 todos los días, aunque muchos restaurantes cierran más tarde. Al ser un lugar muy concurrido, conviene ir entre semana o llegar antes del mediodía los fines de semana para evitar las aglomeraciones.
 faq:
   - q: ¿Cómo se llega a Kobe Harborland?
-    a: Se puede tomar la línea JR Kobe o la línea Kobe Kosoku hasta la estación de Kobe, o bien la línea Kosoku hasta la estación Harborland; ambas quedan a cinco minutos a pie de los centros comerciales principales. Desde Sannomiya, el trayecto en tren dura unos 10 minutos.
+    a: Se puede tomar la línea JR Kobe hasta la estación de Kobe o la línea Kaigan del metro hasta la estación Harborland. Ambas quedan a entre cinco y diez minutos a pie de los centros comerciales principales. Desde Sannomiya, el trayecto en tren JR dura unos cinco minutos.
   - q: ¿Cuál es el horario de apertura?
     a: Las tiendas y centros comerciales abren de 10:00 a 21:00 todos los días de la semana, incluidos los fines de semana. Algunos restaurantes pueden cerrar un poco más tarde, así que conviene consultar cada local antes de ir a cenar.
   - q: ¿Cuál es el mejor momento para visitarlo y evitar las multitudes?
@@ -26,7 +26,7 @@ La popularidad del lugar es innegable: se trata de uno de los sitios de ocio má
 
 ## Cómo llegar
 
-Harborland cuenta con su propia parada de la línea JR Kobe, la estación de Kobe, y con una parada independiente de la línea Kobe Kosoku llamada estación Harborland; desde cualquiera de las dos se llega caminando en cinco minutos a los complejos principales. Desde Sannomiya, el centro neurálgico de la ciudad, el trayecto en tren dura unos 10 minutos, o bien se puede caminar 20 minutos por un recorrido llano junto al mar.
+Harborland cuenta con dos estaciones contiguas, la de Kobe en la línea JR Kobe y la de Harborland en la línea Kaigan del metro. Desde cualquiera de las dos se llega a los complejos principales en cinco a diez minutos a pie. Desde Sannomiya, el centro neurálgico de la ciudad, se tarda unos cinco minutos en tren JR o una media hora a pie por un recorrido llano.
 
 Si se viene desde Osaka, un tren directo de JR hasta la estación de Kobe tarda entre 30 y 40 minutos, según el servicio. Al salir, conviene buscar los carteles que indican "Umie" y "Mosaic", los dos centros comerciales que sirven de referencia para orientarse en todo el distrito.
 

@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: istanbul-araf
-srcHash: 'dbd5cb51035b'
+srcHash: 'b435e1fadbae'
 title: Araf：伊斯坦布尔吃什么
 description: Araf位于伊斯坦布尔亚洲区的科兹亚塔伊（Kozyatağı），是一家小小的吧台餐厅，主厨凯南·切廷卡亚（Kenan Çetinkaya）与珀纳尔·科尔甘·切廷卡亚（Pınar Korgan Çetinkaya）在这里以明火烹饪。
 quickAnswer: Araf是一家小小的吧台餐厅，坐落在伊斯坦布尔亚洲区的科兹亚塔伊（Kozyatağı）。主厨凯南·切廷卡亚（Kenan Çetinkaya）和珀纳尔·科尔甘·切廷卡亚（Pınar Korgan Çetinkaya）在这里以明火入馔，做纯正的土耳其风味，并凭此在2026年摘得首颗米其林星。餐厅座位不多，横渡博斯普鲁斯海峡之前，最好先确认预订情况和最新营业时间。
@@ -9,7 +9,7 @@ faq:
   - q: Araf在伊斯坦布尔的什么位置？
     a: Araf位于伊斯坦布尔亚洲区卡德柯伊（Kadıköy）区的科兹亚塔伊（Kozyatağı）。离餐厅最近的地铁站是M4线的Kozyatağı站。具体街道地址请在预订时确认。
   - q: 从欧洲区怎么去Araf？
-    a: 从苏丹艾哈迈德（Sultanahmet）出发，可乘Marmaray线到Ayrılık Çeşmesi站，再换乘开往Tavşantepe方向的M4线。从卡拉柯伊（Karaköy）、埃米诺努（Eminönü）或贝西克塔斯（Beşiktaş）出发，则可坐渡轮到卡德柯伊，再转M4线。路上大约预留一小时。
+    a: 从苏丹艾哈迈德（Sultanahmet）出发，可乘Marmaray线到Ayrılık Çeşmesi站，再换乘开往萨比哈·格克琴机场方向的M4线。从卡拉柯伊（Karaköy）、埃米诺努（Eminönü）或贝西克塔斯（Beşiktaş）出发，则可坐渡轮到卡德柯伊，再转M4线。路上大约预留一小时。
   - q: 去Araf需要预订吗？
     a: 最好预订。这家吧台餐厅本就小巧，又在2026年拿下首颗米其林星，座位十分有限。请通过餐厅官方渠道预订，出发前再确认一下最新营业时间。
   - q: Araf做的是什么菜？
@@ -32,9 +32,9 @@ Araf的小，是刻意为之。这是一家吧台餐厅，食客面朝灶台用�
 
 ## 如何前往Araf
 
-Kozyatağı站在**M4地铁线**上，这条线从卡德柯伊一路通往Tavşantepe。具体怎么走，要看你住在哪里：
+Kozyatağı站在**M4地铁线**上，这条线从卡德柯伊站一路通往萨比哈·格克琴机场。具体怎么走，要看你住在哪里：
 
-- **从苏丹艾哈迈德或锡尔凯吉（Sirkeci）出发**：乘Marmaray线从博斯普鲁斯海峡底下穿过，到Ayrılık Çeşmesi站换乘开往Tavşantepe方向的M4线。
+- **从苏丹艾哈迈德或锡尔凯吉（Sirkeci）出发**：乘Marmaray线从博斯普鲁斯海峡底下穿过，到Ayrılık Çeşmesi站换乘开往萨比哈·格克琴机场方向的M4线。
 - **从卡拉柯伊（Karaköy）、埃米诺努（Eminönü）或贝西克塔斯（Beşiktaş）出发**：坐渡轮到卡德柯伊（海上约20分钟），再到Kadıköy站搭乘M4线。
 - **打车**：晚高峰时跨海大桥常常严重拥堵，相比之下，轨道交通通常更靠得住。
 

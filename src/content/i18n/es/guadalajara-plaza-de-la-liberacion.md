@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: guadalajara-plaza-de-la-liberacion
-srcHash: 'cb18465611dd'
+srcHash: '27c96d8b4963'
 title: 'Plaza de la Liberación: guía de viaje de Guadalajara (4.7★)'
 description: 'En la Zona Centro de Guadalajara, la Plaza de la Liberación es una amplia explanada de piedra que une la parte posterior de la Catedral con la fachada de columnas del Teatro Degollado. 4.7★ (14,440 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En la Zona Centro de Guadalajara, la Plaza de la Liberación es una amplia explanada de piedra que une la parte posterior de la Catedral con la fachada de columnas del Teatro Degollado. Al tratarse de una plaza pública, permanece abierta las 24 horas y la entrada es gratuita. Basta con dedicarle entre 30 y 60 minutos, aunque la visita puede ocupar media jornada si se suman los murales de Orozco del Palacio de Gobierno y el paseo hasta el Hospicio Cabañas.
 faq:
   - q: ¿Cómo se llega a la Plaza de la Liberación en transporte público?
-    a: La parada más cercana es la estación Catedral de la Línea 3 del Tren Ligero, a un breve paseo pasando junto a la catedral. También puede bajarse en la estación Plaza Universidad de la Línea 2, a unas cuadras al suroeste, junto a la Avenida Juárez.
+    a: La parada más cercana es la estación Guadalajara Centro de la Línea 3 del Tren Ligero, a un breve paseo pasando junto a la catedral. También puede bajarse en la estación Plaza Universidad de la Línea 2, a unas cuadras al suroeste, junto a la Avenida Juárez.
   - q: ¿La Plaza de la Liberación está abierta de noche?
     a: Sí. Como plaza pública, está abierta las 24 horas todos los días. Al anochecer se iluminan la catedral, el Palacio de Gobierno y el Teatro Degollado. A altas horas de la noche, conviene no salirse del eje central iluminado y regresar en una aplicación de transporte.
   - q: ¿Cuánto tiempo conviene dedicarle?
@@ -59,7 +59,7 @@ Desde hace mucho tiempo, el Ballet Folclórico de la Universidad de Guadalajara 
 
 Aunque la dirección oficial de la plaza es C. Pedro Loza 27A, Zona Centro, en la práctica se accede desde el lado de la catedral o por la Avenida Hidalgo. Estas son las mejores opciones:
 
-- **Línea 3 del Tren Ligero, estación Catedral:** es la parada más cercana, a un breve paseo pasando junto a la catedral.
+- **Línea 3 del Tren Ligero, estación Guadalajara Centro:** es la parada más cercana, a un breve paseo pasando junto a la catedral.
 - **Línea 2 del Tren Ligero, estación Plaza Universidad:** queda a unas cuadras al suroeste y resulta práctica si llega por la Avenida Juárez.
 - **Taxi o aplicación de transporte:** basta con pedir el Teatro Degollado o la Catedral, que todos los conductores conocen.
 

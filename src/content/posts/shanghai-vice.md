@@ -20,7 +20,7 @@ tags:
 quickAnswer: VICE is a new restaurant on Yongjia Lu in Shanghai's former French Concession, set inside a restored heritage lane house, from chef Carlos Sotomayor and Raffe Ibrahamian of Cantina Agave. The kitchen blends Sotomayor's Peruvian roots with Asian influences into a globally-minded menu, making it one of the more talked-about openings for anyone touring the city's dining scene. Because it's newly opened and generating buzz, book ahead and confirm current hours before heading over.
 faq:
   - q: Where exactly is VICE located?
-    a: It's on Yongjia Lu in Shanghai's former French Concession, inside a restored heritage lane house. Closest metro stations are Jiaotong University or Changshu Road on Lines 10/11, though a taxi is often easier given the lane-house address.
+    a: It's on Yongjia Lu in Shanghai's former French Concession, inside a restored heritage lane house. Closest metro stations are Jiaotong University (Lines 10 and 11) and Changshu Road (Lines 1 and 7), though a taxi is often easier given the lane-house address.
   - q: Who is behind VICE?
     a: Chef Carlos Sotomayor, cooking from a Peruvian base with Asian influences, in partnership with Raffe Ibrahamian, who also runs Cantina Agave in Shanghai.
   - q: Do I need a reservation?
@@ -31,6 +31,7 @@ faq:
     a: Yongjia Lu and the surrounding French Concession lanes near Wulumuqi Lu and Julu Lu are packed with independent cafés, bars, and boutiques, making it easy to build a full evening around the meal.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-25'
 ---
 
 ## Why VICE Stands Out
@@ -47,7 +48,7 @@ Expect the kind of layout typical of these conversions, multiple smaller rooms o
 
 ## Getting There
 
-Yongjia Lu sits in the heart of the former French Concession, within easy reach of Shanghai's metro network. The closest stations are generally Jiaotong University Station or Changshu Road Station on Line 10 and Line 11, both a manageable walk into the tree-lined streets of the neighborhood; taxis and ride-hailing apps are the simplest option if you're coming from elsewhere in the city, since lane addresses can be fiddly to pinpoint on foot.
+Yongjia Lu sits in the heart of the former French Concession, within easy reach of Shanghai's metro network. The closest stations are generally Jiaotong University Station (Lines 10 and 11) and Changshu Road Station (Lines 1 and 7), both a manageable walk into the tree-lined streets of the neighborhood; taxis and ride-hailing apps are the simplest option if you're coming from elsewhere in the city, since lane addresses can be fiddly to pinpoint on foot.
 
 Given the address is inside a converted lane house rather than a street-facing storefront, it's worth pulling up the exact pin in a map app and confirming the entrance before you arrive, as heritage-lane restaurants in this part of Shanghai are sometimes set back from the main road or shared with residential entrances.
 

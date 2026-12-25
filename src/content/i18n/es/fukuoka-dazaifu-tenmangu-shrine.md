@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: fukuoka-dazaifu-tenmangu-shrine
-srcHash: 'd2ad6e88d90c'
+srcHash: '811917fd4483'
 title: 'Santuario Dazaifu Tenmangu: Guía de viaje de Fukuoka'
 description: Dazaifu Tenmangu, a unos 30 minutos en tren desde el centro de Fukuoka, es uno de los santuarios más importantes de Japón para estudiantes y académicos, construido sobre la tumba del cortesano del siglo IX Sugawara no Michizane, exiliado a esta ciudad.
 quickAnswer: Dazaifu Tenmangu, a unos 30 minutos en tren desde el centro de Fukuoka, es uno de los santuarios más importantes de Japón para estudiantes y académicos, construido sobre la tumba del cortesano del siglo IX Sugawara no Michizane, exiliado a esta ciudad. Ven a ver el Honden bermellón, los puentes arqueados sobre el estanque Shinji-ike y, si coincides con la temporada, los ciruelos en flor en febrero. Calcula entre 1,5 y 2 horas, más si añades el Museo Nacional de Kyushu, justo al lado.
 faq:
   - q: ¿Cómo llego a Dazaifu Tenmangu desde la ciudad de Fukuoka?
-    a: Toma la línea Nishitetsu Tenjin-Omuta desde la estación Nishitetsu Fukuoka (Tenjin) hasta Nishitetsu Futsukaichi, y luego haz transbordo a la línea Nishitetsu Dazaifu para recorrer una parada hasta la estación Dazaifu. El trayecto dura entre 30 y 40 minutos, seguido de una caminata llana de 5 a 10 minutos hasta el santuario.
+    a: Toma la línea Nishitetsu Tenjin-Omuta desde la estación Nishitetsu Fukuoka (Tenjin) hasta Nishitetsu Futsukaichi, y luego haz transbordo a la línea Nishitetsu Dazaifu y recorre dos paradas hasta la estación Dazaifu. El trayecto dura entre 30 y 40 minutos, seguido de una caminata llana de 5 a 10 minutos hasta el santuario.
   - q: ¿Cuánto tiempo debo reservar para la visita?
     a: Planifica entre 1,5 y 2 horas para el recinto del santuario y la calle de acceso. Añade una hora extra si piensas visitar el Museo Nacional de Kyushu, situado justo al lado y conectado por un pasillo cubierto con escaleras mecánicas.
   - q: ¿Cuál es el mejor momento para ver los ciruelos en flor?
@@ -26,7 +26,7 @@ Debido a ese legado, el santuario atrae un flujo constante de estudiantes y padr
 
 ## Cómo llegar
 
-Desde el centro de Fukuoka, la ruta más sencilla es a través de la estación Nishitetsu Fukuoka (Tenjin). Toma la línea Nishitetsu Tenjin-Omuta hasta la estación Nishitetsu Futsukaichi, luego haz transbordo a la corta línea Nishitetsu Dazaifu para recorrer una sola parada hasta la estación Dazaifu; el trayecto total dura aproximadamente entre 30 y 40 minutos. Desde la estación Dazaifu, hay una caminata llana de 5 a 10 minutos por una calle comercial que lleva directo hasta el torii principal del santuario, por lo que no necesitas taxi.
+Desde el centro de Fukuoka, la ruta más sencilla es a través de la estación Nishitetsu Fukuoka (Tenjin). Toma la línea Nishitetsu Tenjin-Omuta hasta la estación Nishitetsu Futsukaichi, luego haz transbordo a la corta línea Nishitetsu Dazaifu y recorre dos paradas hasta la estación Dazaifu; el trayecto total dura aproximadamente entre 30 y 40 minutos. Desde la estación Dazaifu, hay una caminata llana de 5 a 10 minutos por una calle comercial que lleva directo hasta el torii principal del santuario, por lo que no necesitas taxi.
 
 Si vienes desde la estación Hakata o el aeropuerto, ten en cuenta un transbordo adicional; existen rutas de JR, pero la línea Nishitetsu suele ser la más directa para llegar a este santuario.
 
@@ -46,6 +46,6 @@ Para una visita más tranquila, procura ir un día laborable por la mañana, poc
 
 ## Alrededores y consejos prácticos
 
-Además del museo, la localidad de Dazaifu que rodea el santuario cuenta con varios templos y santuarios más pequeños que merecen un desvío, entre ellos el templo Komyozenji, con su jardín zen de arena rastrillada, a poca distancia a pie del recinto de Tenmangu. La calle de acceso también alberga un conocido Starbucks diseñado por el arquitecto Kengo Kuma, construido con un entramado de vigas de madera entrelazadas, que vale la pena ver aunque no te tomes un café.
+Además del museo, la localidad de Dazaifu que rodea el santuario cuenta con varios templos y santuarios más pequeños que merecen un desvío, entre ellos el templo Komyozenji, a poca distancia a pie del recinto de Tenmangu. Es conocido por su jardín zen de arena rastrillada, pero hace tiempo que no admite visitantes, así que cuenta con verlo solo desde fuera. La calle de acceso también alberga un conocido Starbucks diseñado por el arquitecto Kengo Kuma, construido con un entramado de vigas de madera entrelazadas, que vale la pena ver aunque no te tomes un café.
 
 Calcula entre 90 minutos y dos horas solo para el santuario y la calle de acceso, y añade una hora más si el museo está en tu lista.

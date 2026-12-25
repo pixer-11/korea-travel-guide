@@ -13,7 +13,7 @@ tags:
 quickAnswer: Comic Market 108 (Summer Comiket) was set for August 15–16, 2026 at Tokyo Big Sight in Odaiba/Ariake. This is the world's largest doujinshi (fan-made manga/comic) fair, with past editions drawing several hundred thousand attendees over the weekend, plus dense cosplay gatherings outside the halls. Comiket announces exact hours, entry procedures, and ticketing details through its official website.
 faq:
   - q: How do I get to Comiket 108 at Tokyo Big Sight?
-    a: Take the Yurikamome line to Kokusai-Tenjijo-Seimon Station, which arrives right at the venue's main entrance, or the Rinkai Line to Kokusai-Tenjijo Station for a short walk. Both stations get extremely crowded during morning arrival hours, and station staff actively manage the queues.
+    a: Take the Yurikamome line to Tokyo Big Sight Station, which arrives right at the venue's main entrance, or the Rinkai Line to Kokusai-Tenjijo Station for a short walk. Both stations get extremely crowded during morning arrival hours, and station staff actively manage the queues.
   - q: Do I need a ticket in advance?
     a: Comiket has used different entry systems in past events (wristbands, timed tickets, or catalog-linked passes) and the method is set fresh for each edition rather than fixed from year to year. The official Comiket website is where the organisers announce the entry procedure for a given edition.
   - q: What's the best time to arrive?
@@ -39,6 +39,7 @@ eventOrganizer:
 eventOffers:
   url: https://www.comiket.co.jp/info-a/TAFO/C108TAFO/ticket.html
 eventFactsAsked: true
+updatedDate: '2026-12-25'
 ---
 ## What Comiket Actually Is
 
@@ -48,7 +49,7 @@ The draw is browsing an entire convention center of independent creators, many o
 
 ## Getting There
 
-Tokyo Big Sight sits on the reclaimed Odaiba/Ariake waterfront in Koto City. The most reliable approach is the Yurikamome automated line to Kokusai-Tenjijo-Seimon Station, which puts you right at the venue's main entrance. This is the route most Comiket veterans use because it avoids the worst crowd bottlenecks. An alternative is the Rinkai Line to Kokusai-Tenjijo Station, a roughly 5–7 minute walk to the halls.
+Tokyo Big Sight sits on the reclaimed Odaiba/Ariake waterfront in Koto City. The most reliable approach is the Yurikamome automated line to Tokyo Big Sight Station, which puts you right at the venue's main entrance. This is the route most Comiket veterans use because it avoids the worst crowd bottlenecks. An alternative is the Rinkai Line to Kokusai-Tenjijo Station, a roughly 5–7 minute walk to the halls.
 
 Both stations get severely congested during peak arrival hours (from around 7–9am), and station staff actively manage the queues. Taxis and driving are discouraged; there's no practical parking solution for an event this size.
 

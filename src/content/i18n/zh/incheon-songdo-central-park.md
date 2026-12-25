@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: incheon-songdo-central-park
-srcHash: '0cc7d40a77ab'
+srcHash: '3f47689bb70f'
 title: 松岛中央公园:仁川旅行指南
 description: 松岛中央公园(Songdo Central Park)是位于仁川松岛国际商务区(Songdo International Business District)内的一片40公顷绿地，公园围绕一条海水运河而建，游客可以在此乘坐水上出租车，也可以租脚踏船。
 quickAnswer: 松岛中央公园(Songdo Central Park)是位于仁川松岛国际商务区(Songdo International Business District)内的一片40公顷绿地，公园围绕一条海水运河而建，游客可以在此乘坐水上出租车，也可以租脚踏船。乘坐仁川地铁1号线到中央公园站(Central Park Station),从4号出口出站即可直接走进公园。安排1.5-2小时用于漫步游览，如果想骑车环游公园或在日落时分流连于天际线美景，则需要更多时间。
@@ -24,7 +24,7 @@ faq:
 
 ## 如何前往
 
-公园地址为仁川广域市延寿区Convensia-daero 160号(160 Convensia-daero, Yeonsu-gu, Incheon),乘坐仁川地铁1号线前往最为便捷。在**中央公园站(Central Park Station)**下车，从**4号出口**出站即可直接进入公园——无需长途步行。从仁川国际机场出发，乘坐出租车大约需要30-40分钟，也可以搭乘开往松岛方向的机场大巴，再转乘地铁。若从首尔出发，视乘坐地铁1号线的起点站不同，车程通常在90分钟到两小时之间，因为1号线在富平(Bupyeong)和东仁川(Dongincheon)等多个站点设有换乘。
+公园地址为仁川广域市延寿区Convensia-daero 160号(160 Convensia-daero, Yeonsu-gu, Incheon),乘坐仁川地铁1号线前往最为便捷。在**中央公园站(Central Park Station)**下车，从**4号出口**出站即可直接进入公园——无需长途步行。从仁川国际机场出发，乘坐出租车大约需要30-40分钟，也可以搭乘开往松岛方向的机场大巴，再转乘地铁。若从首尔出发，视出发地点而定，车程通常在90分钟到两小时之间。首尔地铁1号线和仁川地铁1号线在富平站(Bupyeong)交会，在这里换乘即可。
 
 ## 观光与活动
 

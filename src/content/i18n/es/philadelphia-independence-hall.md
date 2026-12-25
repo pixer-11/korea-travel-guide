@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: philadelphia-independence-hall
-srcHash: '4b8ef986874a'
+srcHash: '503dbc5fd52e'
 title: 'Independence Hall: Guía de viaje de Filadelfia (4,7★)'
 description: 'Independence Hall, en el casco antiguo de Filadelfia (Old City), se encuentra en 520 Chestnut St, abre todos los días de 9 a 17 h y es la parada más visitada del recorrido del Independence National Historical Park. 4,7★ (8.325 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: Independence Hall, en el casco antiguo de Filadelfia (Old City), se encuentra en 520 Chestnut St, abre todos los días de 9 a 17 h y es la parada más visitada del recorrido del Independence National Historical Park. La entrada es gratuita, pero requiere una entrada con horario asignado, así que el momento más tranquilo para ir es entre semana por la mañana o los fines de semana antes de las 11 h; conviene evitar el tramo de 11 a 16 h los fines de semana, cuando toda la plaza se satura. Una vez dentro, calcule entre 45 minutos y una hora para la visita guiada por un guardaparque a través de la Sala de la Asamblea (Assembly Room).
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuánto tiempo hay que reservar para la visita?
     a: La visita guiada por el interior del edificio, incluido el control de seguridad, dura entre 45 minutos y una hora aproximadamente. Si además se quiere ver la Liberty Bell y el Congress Hall, cercanos, conviene añadir una o dos horas más.
   - q: ¿Cómo se llega en transporte público?
-    a: La estación Market East / 5th Street de la línea Market-Frankford de SEPTA queda a unos cinco minutos a pie de la entrada en 520 Chestnut St.
+    a: La estación 5th Street/Independence Hall de la línea Market-Frankford de SEPTA, señalizada con la letra L, queda a unos cinco minutos a pie de la entrada en 520 Chestnut St.
   - q: ¿Qué más hay cerca para combinar con esta visita?
     a: El Liberty Bell Center está justo al otro lado de la plaza, y el Congress Hall, el Old City Hall y el National Constitution Center quedan todos a menos de diez minutos caminando.
 ---
@@ -45,7 +45,7 @@ Si solo se dispone de una franja horaria un sábado, lo mejor es reservar el tur
 
 Independence Hall marca el extremo oeste del Independence National Historical Park, y resulta fácil confundirlo con los edificios de alrededor. El Liberty Bell Center está justo al otro lado de la plaza, hacia el norte, con su propia fila independiente de entrada gratuita con horario asignado. El Congress Hall y el Old City Hall flanquean Independence Hall a ambos lados, y ambos merecen una parada de cinco minutos después de la visita principal.
 
-Todo el conjunto se puede recorrer a pie desde la estación Market East / 5th Street, en la línea Market-Frankford de SEPTA, a unos cinco minutos caminando hacia el sur.
+Todo el conjunto se puede recorrer a pie desde la estación 5th Street/Independence Hall, en la línea Market-Frankford de SEPTA (la L), a unos cinco minutos caminando hacia el sur.
 
 ## De pie en el lugar donde ocurrieron los debates
 

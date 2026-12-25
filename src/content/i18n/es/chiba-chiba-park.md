@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: chiba-chiba-park
-srcHash: 'd78cc6ddd717'
+srcHash: 'b509ea9eb0ed'
 title: 'Parque de Chiba: Guía de viaje'
 description: El Parque de Chiba es una amplia y tranquila zona verde en pleno centro de la ciudad de Chiba, célebre por sus cerezos en flor a finales de marzo y principios de abril, y por su estanque de lotos, que florece durante julio y agosto.
 quickAnswer: El Parque de Chiba es una amplia y tranquila zona verde en pleno centro de la ciudad de Chiba, célebre por sus cerezos en flor a finales de marzo y principios de abril, y por su estanque de lotos, que florece durante julio y agosto. Conviene reservar una hora o dos para la visita, más si se alquila una barca de remos o se decide caminar hasta el cercano Zoológico de Chiba (Chiba Zoological Park). Al estar a poca distancia a pie de la estación de Chiba, funciona mejor como una escapada de medio día que como destino en sí mismo.
@@ -26,7 +26,7 @@ En primavera, las hileras de cerezos junto al agua tiñen todo el parque de rosa
 
 ## Cómo llegar
 
-El parque se encuentra en 3 Chome-1-1 Benten, en el distrito de Chuo, justo en el corazón de la ciudad de Chiba. Desde la estación JR de Chiba (líneas JR Sobu, Sotobo y Uchibo, además de la línea Keisei Chiba) hay unos 15-20 minutos a pie, o un trayecto más corto en autobús local en dirección a Chiba Shiyakusho-mae. Para quienes vienen desde Tokio, la estación de Chiba está a unos 40 minutos de la estación de Tokio por la línea JR Sobu Rapid, lo que convierte esta visita en una excursión de medio día perfectamente realizable, sin necesidad de pernoctar.
+El parque se encuentra en 3 Chome-1-1 Benten, en el distrito de Chuo, justo en el corazón de la ciudad de Chiba. El monorraíl urbano de Chiba tiene una parada en el parque, Chiba-koen, a una parada de la estación de Chiba por la línea 2. A pie se tarda unos 15 minutos desde la estación JR de Chiba (líneas Sobu, Sotobo y Uchibo) o desde la estación de Keisei Chiba, justo al lado. Para quienes vienen desde Tokio, la estación de Chiba está a unos 40 minutos de la estación de Tokio por la línea JR Sobu Rapid, lo que convierte esta visita en una excursión de medio día perfectamente realizable, sin necesidad de pernoctar.
 
 El Monorriel de Chiba (Chiba Monorail) también tiene una parada, Chiba Koen, que deja justo al borde del parque; resulta útil si ya se está usando el monorriel para llegar al zoológico o a la zona del Puerto de Chiba.
 

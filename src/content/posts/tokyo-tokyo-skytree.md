@@ -73,6 +73,7 @@ faq:
     a: "Tokyo Solamachi surrounds the tower's base with shopping, an aquarium, and a planetarium, and Asakusa's Senso-ji temple and the Sumida River are a short trip away."
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-25'
 ---
 
 Rising over the flat sprawl of Sumida City, Tokyo Skytree is impossible to miss from almost anywhere in the eastern half of the city. At 634 meters it's the tallest structure in Japan, and the lattice-like steel frame narrows as it climbs, so the shape itself changes depending on where you're standing when you look up.
@@ -91,7 +92,7 @@ If you can, go right at opening on a weekday, when it's calmest all day, or on w
 
 ## Getting there
 
-The tower sits directly above Tokyo Skytree Station on the Tobu Skytree Line, a few stops from Asakusa. Oshiage Station, served by the Tokyo Metro Hanzomon Line, Toei Asakusa Line, and Keisei Oshiage Line, connects directly into the base via underground passage.
+The tower sits directly above Tokyo Skytree Station on the Tobu Skytree Line, one stop from Asakusa. Oshiage Station, served by the Tokyo Metro Hanzomon Line, Toei Asakusa Line, and Keisei Oshiage Line, connects directly into the base via underground passage.
 
 Either station puts you inside Tokyo Solamachi, the shopping and dining complex wrapped around the tower's foot, before you even reach the ticket counters. If you're coming from Asakusa, it's a short ride or a walkable riverside stroll along the Sumida.
 

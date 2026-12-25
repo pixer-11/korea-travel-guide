@@ -28,7 +28,7 @@ faq:
   - q: When and where is the Festival Mondial du Cirque de Demain in 2027?
     a: The dates are January 21–24, 2027. The venue is Cirque Phénix, a big top on the Pelouse de Reuilly at the edge of the Bois de Vincennes in Paris's 12th arrondissement.
   - q: How do I get to Cirque Phénix by Métro?
-    a: Take Line 8 to Porte Dorée, the stop most attendees use, or to Liberté, one stop further out. Tram T3a also stops at Porte Dorée. From either station it is a short walk across the edge of the park to the tent.
+    a: Take Line 8 to Porte Dorée, the stop most attendees use, or to Liberté, two stops further out. Tram T3a also stops at Porte Dorée. From either station it is a short walk across the edge of the park to the tent.
   - q: Where are tickets sold?
     a: The festival organisation sells tickets and publishes the session schedule on its official website. Prices and seating categories are also listed there.
   - q: Is the show suitable for children and non-French speakers?
@@ -39,6 +39,7 @@ aiGenerated: true
 draft: false
 eventOffers:
   url: https://agence-billetterie.tickandlive.com/?idwl=13
+updatedDate: '2026-12-25'
 ---
 
 Under a circus tent at the edge of the Bois de Vincennes, a teenager from a circus school in Kyiv, Montreal or Beijing may get a few minutes to change their career. That is the point of the Festival Mondial du Cirque de Demain. It is a competition for young circus artists, judged in front of a full house, and agents and directors from established companies are usually in the seats.
@@ -76,7 +77,7 @@ The tent is not a theatre with velvet foyers. Expect temporary structures, outdo
 Line 8 of the Métro is the simplest route. Two stations serve the Pelouse de Reuilly:
 
 - **Porte Dorée (Line 8)**, the stop most attendees use, beside the Palais de la Porte Dorée
-- **Liberté (Line 8)**, one stop further out, approaching from the Charenton side
+- **Liberté (Line 8)**, two stops further out, approaching from the Charenton side
 
 From either station it is a short walk across the edge of the park to the tent. Tram T3a also stops at Porte Dorée, which suits visitors coming around the southern ring of the city.
 

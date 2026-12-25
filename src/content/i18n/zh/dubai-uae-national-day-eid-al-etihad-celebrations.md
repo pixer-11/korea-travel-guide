@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: dubai-uae-national-day-eid-al-etihad-celebrations
-srcHash: 'c73eb9ddfc22'
+srcHash: 'fd63cd0c0d90'
 title: 阿联酋国庆日（联合日）庆典：日期、门票与场地（迪拜）
 description: 2026年迪拜阿联酋国庆日（联合日）庆典的日程为11月26日至12月6日。今年是阿联酋第55个国庆日，免费音乐会、传统民俗表演和灯光秀贯穿整个庆典。
 quickAnswer: 2026年迪拜阿联酋国庆日（联合日，Eid Al Etihad）庆典的日程为11月26日至12月6日。今年是阿联酋第55个国庆日，庆典期间有免费音乐会、传统民俗表演和灯光秀。1971年联邦成立的纪念日12月2日当天，节日气氛最为浓烈。迪拜、沙迦、阿布扎比和哈伊马角的大部分公共活动都无需门票。
@@ -41,7 +41,7 @@ faq:
 
 往年迪拜的国庆烟花多在滨水区和历史街区燃放，例如迪拜河畔的阿尔西夫（Al Seef）、迪拜节日城（Dubai Festival City）和山城哈塔（Hatta）。各大商场也会自办表演；凉爽季节开放的环球村（Global Village）则会加入民俗表演和国旗主题之夜。
 
-想感受老迪拜的风情，就去迪拜河畔。从地铁绿线法希迪站（Al Fahidi）步行不远就到阿尔西夫，紧挨着的就是保留着风塔老宅的法希迪历史街区（Al Fahidi Historical Neighbourhood）。
+想感受老迪拜的风情，就去迪拜河畔。从地铁红线和绿线交会的布尔朱曼站（BurJuman）步行约15分钟就到阿尔西夫，紧挨着的就是保留着风塔老宅的法希迪历史街区（Al Fahidi Historical Neighbourhood）。
 
 ## 门票、免费表演与官方庆典
 

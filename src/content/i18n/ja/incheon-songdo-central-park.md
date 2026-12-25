@@ -1,7 +1,7 @@
 ---
 lang: ja
 slug: incheon-songdo-central-park
-srcHash: '0cc7d40a77ab'
+srcHash: '3f47689bb70f'
 title: 松島セントラルパーク(Songdo Central Park):仁川旅行ガイド
 description: 松島セントラルパーク(Songdo Central Park)は、仁川・松島国際業務団地(Songdo International Business District)内にある40ヘクタールの緑地で、園内を通る海水の運河沿いでは水上タクシーやペダルボートを楽しめます。
 quickAnswer: 松島セントラルパーク(Songdo Central Park)は、仁川・松島国際業務団地(Songdo International Business District)内にある40ヘクタールの緑地で、園内を通る海水の運河沿いでは水上タクシーやペダルボートを楽しめます。仁川地下鉄1号線でセントラルパーク駅(Central Park Station)まで行き、4番出口を出れば、そのまま公園に入ることができます。散策には1.5〜2時間ほど見ておくとよく、周回路をサイクリングしたり、夕暮れ時のスカイラインの眺めをゆっくり楽しみたい場合はさらに時間をとりましょう。
@@ -28,7 +28,7 @@ faq:
 
 公園の所在地は160 Convensia-daero, Yeonsu-gu, Incheonで、仁川地下鉄1号線を利用するのが最も簡単な行き方です。**セントラルパーク駅**(Central Park Station)で下車し、**4番出口**を出れば、長く歩くことなく直接公園の敷地内に入ることができます。仁川国際空港からはタクシーでおよそ30〜40分、または空港リムジンバスで松島(Songdo)方面へ向かい、地下鉄に乗り換える方法もあります。
 
-ソウルから向かう場合、出発する地下鉄路線によって異なりますが、通常90分から2時間ほどかかります。1号線は富平(Bupyeong)や東仁川(Dongincheon)など複数の乗換駅につながっています。
+ソウルから向かう場合、出発地によって異なりますが、通常90分から2時間ほどかかります。ソウル地下鉄1号線と仁川地下鉄1号線が接続する富平駅(Bupyeong)で乗り換えます。
 
 ## 見どころとアクティビティ
 

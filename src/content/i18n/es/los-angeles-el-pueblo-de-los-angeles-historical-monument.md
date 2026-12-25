@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: los-angeles-el-pueblo-de-los-angeles-historical-monument
-srcHash: '7442cac6bd94'
+srcHash: '621d27268740'
 title: 'Monumento Histórico El Pueblo de Los Ángeles: Guía de viaje de Los Ángeles'
 description: El Monumento Histórico El Pueblo de Los Ángeles es el lugar de nacimiento de la ciudad, con sus 44 acres anclados por los puestos de mercado de la calle Olvera (Olvera Street), a solo unos pasos de Union Station en el centro de Los Ángeles. 4.5★ (1,536 reseñas). Lo que dicen los visitantes, horarios y consejos.
 quickAnswer: El Monumento Histórico El Pueblo de Los Ángeles es el lugar de nacimiento de la ciudad, con sus 44 acres anclados por los puestos de mercado de la calle Olvera (Olvera Street), a solo unos pasos de Union Station en el centro de Los Ángeles. Está abierto todos los días de 8am a 10pm y es gratuito recorrerlo. Ve un día de semana entre las 8am y las 9am para disfrutar de los caminos de ladrillo casi vacíos, y evita las multitudes de mediodía a noche los fines de semana.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuáles son los horarios de apertura?
     a: El Pueblo de Los Ángeles está abierto todos los días de 8:00 AM a 10:00 PM, sin variación según el día de la semana.
   - q: ¿Cómo llego sin auto?
-    a: Toma la línea Roja (Red), Morada (Purple) o Dorada (Gold) del Metro hasta Union Station, y luego camina unos cinco minutos hacia el sur, cruzando Alameda Street, hasta la entrada de la plaza.
+    a: Toma la línea A, B o D del Metro hasta Union Station y luego camina unos cinco minutos hacia el oeste, cruzando Alameda Street, hasta la entrada de la plaza.
   - q: ¿Cuándo hay menos gente?
     a: Los días de semana entre las 8am y las 9am reciben la menor cantidad de visitantes. Los fines de semana, la ventana más tranquila es de 9pm a 10pm; evita el mediodía a las 7pm los fines de semana, cuando las multitudes alcanzan su punto máximo.
   - q: ¿Hay tarifa de entrada?
@@ -26,7 +26,7 @@ Vienes por la historia en capas, no por una sola foto de postal. Edificios de ad
 
 ## Cómo llegar
 
-Union Station es tu punto de referencia, y El Pueblo se encuentra justo al otro lado de Alameda Street. Si vas en Metro, toma la línea Roja, Morada o Dorada hasta Union Station y camina hacia el sur: cinco minutos, como máximo.
+Union Station es tu punto de referencia, y El Pueblo se encuentra justo al otro lado de Alameda Street. Si vas en Metro, toma la línea A, B o D hasta Union Station y cruza Alameda Street hacia el oeste. Son cinco minutos como máximo.
 
 Si vas en auto, prepárate para buscar estacionamiento en el centro; hay varios estacionamientos de pago que rodean la plaza en Los Angeles Street y Spring Street. La dirección para ingresar en el GPS es 125 Paseo de la Plaza, 90012.
 

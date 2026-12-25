@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: ankara-an-tkabir
-srcHash: '0a2245042cb0'
+srcHash: 'aa0decca5923'
 title: 'Anıtkabir: Guía de viaje de Ankara'
 description: Anıtkabir, el monumental mausoleo de Ankara dedicado a Mustafa Kemal Atatürk, se encuentra en la colina de Anıttepe, en Çankaya, y merece una visita de dos a tres horas.
 quickAnswer: Anıtkabir, el monumental mausoleo de Ankara dedicado a Mustafa Kemal Atatürk, se encuentra en la colina de Anıttepe, en Çankaya, y merece una visita de dos a tres horas. Es un lugar extremadamente concurrido (más de 140.000 reseñas y una calificación cercana al máximo), así que lo ideal es ir un día de semana entre las 9:00 y las 17:00 —la franja más tranquila según la previsión— y evitar las multitudes de fin de semana entre las 11:00 y las 16:00.
 faq:
   - q: ¿Cómo llego a Anıtkabir sin coche?
-    a: Toma la línea M1 del Metro de Ankara hasta la estación Tandoğan y luego camina unos 10–15 minutos cuesta arriba a través del parque hasta la entrada principal. Los taxis desde barrios céntricos como Kızılay o Ulus tardan aproximadamente entre 10 y 15 minutos.
+    a: Toma la línea Ankaray (A1) hasta la estación Anadolu/Anıtkabir, que en los mapas antiguos figura como Tandoğan, y luego camina unos 15–20 minutos cuesta arriba por el parque. Los taxis desde barrios céntricos como Kızılay o Ulus tardan aproximadamente entre 10 y 15 minutos.
   - q: ¿Hay que pagar entrada?
     a: No, el acceso a Anıtkabir, incluido el museo del recinto, es gratuito, lo cual es una de las razones por las que atrae a multitudes tan grandes durante todo el año.
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
@@ -28,7 +28,7 @@ Ankara construyó su mitología nacional alrededor de esta colina, y todavía fu
 
 ## Cómo llegar
 
-Anıtkabir se encuentra en el distrito de Çankaya, un trayecto sencillo cuesta arriba desde el barrio gubernamental. La estación Tandoğan del Metro de Ankara, en la línea M1, es la parada más cercana, a unos 10–15 minutos a pie cuesta arriba a través de las puertas del parque circundante. Los taxis son económicos y abundantes desde cualquier punto del centro de la ciudad; si vienes desde Ulus o Kızılay, el trayecto dura solo entre diez y quince minutos, según el tráfico.
+Anıtkabir se encuentra en el distrito de Çankaya, un trayecto sencillo cuesta arriba desde el barrio gubernamental. La parada habitual es Anadolu/Anıtkabir, en la línea Ankaray (A1), que en los mapas antiguos sigue figurando como Tandoğan. Desde allí hay 15–20 minutos a pie cuesta arriba por el parque. Los taxis son económicos y abundantes desde cualquier punto del centro de la ciudad; si vienes desde Ulus o Kızılay, el trayecto dura solo entre diez y quince minutos, según el tráfico.
 
 No hay una única "puerta principal": el recinto tiene varias entradas con verjas que dan al Camino de los Leones, así que sigue la señalización hacia el acceso peatonal principal en lugar de las puertas para vehículos.
 

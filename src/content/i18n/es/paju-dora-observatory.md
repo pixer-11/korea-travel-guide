@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: paju-dora-observatory
-srcHash: '6ce449d20788'
+srcHash: 'ecf6e9cca1c2'
 title: 'Observatorio de Dora: guía de viaje de Paju (4.5★)'
 description: 'En lo alto de una colina de Paju, dentro de la Zona de Control Civil, el Observatorio de Dora permite asomarse a Corea del Norte por encima de la DMZ. 4.5★ (4,594 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En lo alto de una colina de Paju, dentro de la Zona de Control Civil, el Observatorio de Dora permite asomarse a Corea del Norte por encima de la DMZ. Solo se llega en una visita de seguridad organizada a la DMZ desde Imjingak, y es imprescindible llevar el pasaporte. Actualmente abre de martes a domingo de 9am a 5pm y cierra los lunes. La franja más tranquila suele ser la de 9am a 10am; los fines de semana, entre las 11am y las 4pm, hay más afluencia.
@@ -47,7 +47,7 @@ Aquí no cabe viajar por libre. Al Observatorio de Dora no se puede subir ni en 
 
 Hay dos formas habituales de llegar:
 
-- **Desde Imjingak, en Paju**: los autobuses de las visitas de seguridad a la DMZ salen de la zona de Imjingak y del parque Peace Nuri. La estación de Imjingak pertenece a la línea Gyeongui–Jungang, que parte de Seúl.
+- **Desde Imjingak, en Paju**: los autobuses de las visitas de seguridad a la DMZ salen de la zona de Imjingak y del parque Peace Nuri. La estación de tren más cercana es Imjingang, a unos 10 minutos a pie. Desde Munsan, donde termina la línea Gyeongui–Jungang procedente de Seúl, solo circulan unos pocos trenes lanzadera al día hasta Imjingang, así que conviene consultar los horarios antes de salir.
 - **Desde Seúl**: las excursiones de un día recogen a los viajeros en la ciudad e incluyen en el paquete los trámites del control.
 
 Lleve el **pasaporte**. Los soldados lo revisan en el control y, sin él, no podrá pasar. Siempre que sea posible, reserve con antelación, porque las plazas son limitadas.

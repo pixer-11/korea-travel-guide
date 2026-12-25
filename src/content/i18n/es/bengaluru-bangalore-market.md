@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: bengaluru-bangalore-market
-srcHash: 'c8290eaf154c'
+srcHash: '6b61d95a97f0'
 title: 'Bangalore Market: Guía de viaje de Bengaluru (4.1★)'
 description: 'Bangalore Market se encuentra en Santhusapet, en pleno corazón de Chickpet, el antiguo barrio mayorista de Bengaluru. 4.1★ (2.220 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: Bangalore Market se encuentra en Santhusapet, en pleno corazón de Chickpet, el antiguo barrio mayorista de Bengaluru. Cierra los domingos y abre de 10:30 a 20:00 la mayoría de los días de la semana, y desde las 11:00 los sábados; los fines de semana el mayor movimiento va de mediodía a las 20:00. Conviene ir un día de semana por la mañana, justo después de la apertura, si se quiere espacio para moverse.
 faq:
   - q: ¿Cómo se llega a Bangalore Market?
-    a: Se puede tomar la Línea Púrpura (Purple Line) hasta la estación Chickpet Station y caminar hacia las calles de Santhusapet por Cottonpet Main Road, o bien tomar un mototaxi (auto-rickshaw) directamente hasta allí; la zona no está preparada para aparcar un coche.
+    a: Se puede tomar la Línea Verde (Green Line) hasta la estación Chickpete, una parada al sur del intercambiador de Majestic, y caminar unos minutos hasta las callejuelas de Santhusapet, o bien tomar un mototaxi (auto-rickshaw) directamente hasta allí; la zona no está preparada para aparcar un coche.
   - q: ¿Abre Bangalore Market los domingos?
     a: No, permanece cerrado todo el día los domingos. Funciona de lunes a viernes de 10:30 a 20:00 y los sábados de 11:00 a 20:00.
   - q: ¿Cuál es el mejor momento para evitar las aglomeraciones?
@@ -22,7 +22,7 @@ Chickpet es el núcleo comercial original de Bengaluru, trazado sobre la cuadrí
 
 ## Cómo llegar a Santhusapet
 
-Las calles de Chickpet son estrechas, tienen una numeración poco coherente y están llenas de carretillas de mano. La estación de metro más cercana es Chickpet Station, en la Línea Púrpura (Purple Line), desde donde se llega caminando en poco tiempo hasta la cuadrícula del mercado a través de Cottonpet Main Road.
+Las calles de Chickpet son estrechas, tienen una numeración poco coherente y están llenas de carretillas de mano. La estación de metro más cercana es Chickpete, en la Línea Verde (Green Line), a pocos minutos a pie del mercado.
 
 Los mototaxis (auto-rickshaws) reconocen la referencia "Chickpet Santhusapet", aunque no conozcan el mercado por su nombre. Llevar coche hasta aquí no es práctico, ya que las calles no están pensadas para eso. Lo mejor es entrar a pie y, una vez cerca, preguntar a algún comerciante la dirección exacta, porque los carteles con las direcciones escasean.
 

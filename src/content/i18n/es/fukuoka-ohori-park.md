@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: fukuoka-ohori-park
-srcHash: 'd25e241eb37b'
+srcHash: 'ff894504bb00'
 title: 'Parque Ohori: Guía de viaje de Fukuoka'
 description: El parque Ohori (大濠公園) es un gran parque junto al lago en el distrito de Chuo de Fukuoka, construido alrededor de un lago tipo laguna inspirado en el Lago del Oeste de Hangzhou, China.
 quickAnswer: El parque Ohori (大濠公園) es un gran parque junto al lago en el distrito de Chuo de Fukuoka, construido alrededor de un lago tipo laguna inspirado en el Lago del Oeste de Hangzhou, China. Ven a caminar o trotar en un circuito de 1,5-2 km alrededor del agua, a pasear en bote de pedales y a visitar el Jardín Japonés del Parque Ohori o el Museo de Arte de Fukuoka justo al lado. Calcula entre 1,5 y 2 horas, más si te demoras en el café junto al lago.
 faq:
   - q: ¿Cómo llego al parque Ohori desde el centro de Fukuoka?
-    a: Toma la línea Kuko (Airport) del metro municipal de Fukuoka hasta la estación Ohorikoen o la estación Tojinmachi — ambas están a corta distancia a pie del lago. Desde Tenjin son unos 10 minutos en metro o entre 20 y 25 minutos caminando por la zona de las ruinas del castillo.
+    a: Toma la línea Kuko (Airport) del metro municipal de Fukuoka hasta la estación Ohorikoen, a poca distancia a pie del lago. Para ir al lado oeste, te conviene bajar en Tojinmachi, una parada más adelante. Desde Tenjin son unos 10 minutos en metro o entre 20 y 25 minutos caminando por la zona de las ruinas del castillo.
   - q: ¿Cuánto tiempo debo planear para la visita?
     a: Unas 1,5-2 horas alcanzan para recorrer el lago, dar un paseo en bote y visitar el Jardín Japonés. Suma otra hora más si continúas hacia el Museo de Arte de Fukuoka o las ruinas del Castillo de Fukuoka, justo al lado.
   - q: ¿Hay tarifa de entrada?
@@ -28,7 +28,7 @@ El diseño del parque hace un guiño al Lago del Oeste de Hangzhou, en China, y 
 
 El parque se ubica entre las ruinas del Castillo de Fukuoka (Parque Maizuru) y el Museo de Arte de Fukuoka, lo que facilita incluirlo en una salida de medio día que abarque los tres sitios. La parada de metro más cercana es la **estación Ohorikoen**, en la línea Kuko (Airport) del metro municipal de Fukuoka. Al salir, es una corta caminata hasta la orilla del lago.
 
-La **estación Tojinmachi**, también en la línea Kuko, es una alternativa igual de cercana si vienes desde el Aeropuerto de Fukuoka o desde Tenjin (el trayecto desde Tenjin es de unas dos paradas, menos de 10 minutos). Si prefieres caminar desde Tenjin, son unos 20-25 minutos a pie por la zona de las ruinas del castillo, una manera agradable de conectar ambos sitios.
+Desde Tenjin son dos paradas, menos de 10 minutos. La **estación Tojinmachi**, una parada más adelante en la misma línea, resulta más práctica para ir al lado oeste del lago. Si prefieres caminar desde Tenjin, son unos 20-25 minutos a pie por la zona de las ruinas del castillo, una manera agradable de conectar ambos sitios.
 
 También se puede ir en auto (hay estacionamiento cerca del parque), pero el metro resulta más sencillo dadas las calles de sentido único del centro de Fukuoka.
 

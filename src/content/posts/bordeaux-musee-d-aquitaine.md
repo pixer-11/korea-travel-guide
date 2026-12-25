@@ -64,27 +64,18 @@ quickAnswer: >-
   and 18th-century Bordeaux wine wealth.
 faq:
   - q: How do I get to Musée d'Aquitaine?
-    a: >-
-      It's at 20 Cours Pasteur in central Bordeaux, a short walk from Place de
-      la Victoire, served by tram lines B and C.
+    a: It's at 20 Cours Pasteur in central Bordeaux, right by the Musée d'Aquitaine stop on tram line B.
   - q: What are the opening hours?
-    a: 'Tuesday to Sunday, 11am to 6pm. Closed all day Monday.'
+    a: Tuesday to Sunday, 11am to 6pm. Closed all day Monday.
   - q: When is it least crowded?
-    a: >-
-      Weekday mornings shortly after the 11am opening. Weekends get busy from
-      1pm to 6pm, so arrive at opening if visiting Saturday or Sunday.
+    a: Weekday mornings shortly after the 11am opening. Weekends get busy from 1pm to 6pm, so arrive at opening if visiting Saturday or Sunday.
   - q: How long should I plan for a visit?
-    a: >-
-      Around two hours for the main chronological galleries, plus 30 minutes
-      more if you want to see the ethnography wing.
+    a: Around two hours for the main chronological galleries, plus 30 minutes more if you want to see the ethnography wing.
   - q: Is the museum family-friendly and accessible?
-    a: >-
-      It works well for older kids and teens interested in history; the slavery
-      and colonial galleries include frank content worth discussing beforehand
-      with younger visitors.
+    a: It works well for older kids and teens interested in history; the slavery and colonial galleries include frank content worth discussing beforehand with younger visitors.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-20'
+updatedDate: '2026-12-25'
 ---
 
 ## What's actually inside
@@ -97,7 +88,7 @@ A separate ethnography wing holds artifacts from Africa, Oceania and the America
 
 ## Getting there and getting in
 
-The museum sits at 20 Cours Pasteur, a five-minute walk from Place de la Victoire and the tram stops there (lines B and C). It's inside a former university building, so the entrance is grander than a typical museum front door: expect a stone courtyard before you reach the ticket desk.
+The museum sits at 20 Cours Pasteur, right by the Musée d'Aquitaine stop on tram line B and under ten minutes' walk from Place de la Victoire. It's inside a former university building, so the entrance is grander than a typical museum front door: expect a stone courtyard before you reach the ticket desk.
 
 - Closed Monday
 - Open Tuesday to Sunday, 11am to 6pm

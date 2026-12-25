@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tokyo-nhk-trophy-isu-grand-prix-of-figure-skating
-srcHash: '4467676740fc'
+srcHash: 'b5dfb450b7ef'
 title: 'NHK Trophy (Grand Prix de Patinaje Artístico de la ISU): fechas, entradas y sede (Tokio)'
 description: Las fechas anunciadas para el NHK Trophy (Grand Prix de Patinaje Artístico de la ISU) eran del 27 al 29 de noviembre de 2026. La sede era el Keio Arena de Tokio y la organización correspondía a la Federación Japonesa de Patinaje.
 quickAnswer: Las fechas anunciadas para el NHK Trophy (Grand Prix de Patinaje Artístico de la ISU) eran del 27 al 29 de noviembre de 2026. La sede era el Keio Arena de Tokio y la Federación Japonesa de Patinaje actuaba como anfitriona. El pabellón se encuentra en Chofu, al oeste de Tokio, a pocos minutos a pie de la estación de Tobitakyu, en la línea Keio. La edición de 2026 era la sexta y última prueba del Grand Prix de esa temporada, y en esa última cita se reparten las plazas que quedan para la Final del Grand Prix.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Es costumbre lanzar flores o peluches al hielo?
     a: 'Sí. En las competiciones japonesas se trata de una tradición muy arraigada. Los regalos suelen ir envueltos para que nada se suelte sobre la pista: las flores, en celofán, y los peluches, en bolsas transparentes. Entre actuación y actuación, unos patinadores jóvenes se encargan de recogerlos.'
   - q: ¿Qué hay cerca del pabellón para aprovechar las pausas entre sesiones?
-    a: Al norte, a poca distancia en autobús o en taxi, se encuentran el templo Jindaiji, famoso por los locales de soba que flanquean su camino de acceso, y el Jardín Botánico Jindai. El estadio Ajinomoto queda justo al lado, y las tiendas y restaurantes de la estación de Chofu están a una sola parada.
+    a: Al norte, a poca distancia en autobús o en taxi, se encuentran el templo Jindaiji, famoso por los locales de soba que flanquean su camino de acceso, y el Jardín Botánico Jindai. El estadio Ajinomoto queda justo al lado, y las tiendas y restaurantes de la estación de Chofu están a dos paradas en tren local.
 ---
 
 ## Tres días en Chofu para cerrar el circuito
@@ -38,7 +38,7 @@ Como ocurre en cualquier recinto con una pista de hielo de tamaño completo, en 
 
 Lo más sencillo es ir en tren. La estación más cercana es Tobitakyu, en la línea Keio; desde allí hasta el pabellón hay un paseo corto y llano de unos cinco minutos.
 
-- **Desde Shinjuku:** la línea Keio circula en dirección oeste. Como los trenes más rápidos no suelen detenerse en Tobitakyu, muchos viajeros cambian en la estación de Chofu a un tren local y recorren una parada más.
+- **Desde Shinjuku:** la línea Keio circula en dirección oeste. Como los trenes más rápidos no suelen detenerse en Tobitakyu, muchos viajeros cambian en la estación de Chofu a un tren local y recorren dos paradas más.
 - **Desde la estación de Chofu:** hay un trayecto directo por la línea Keio, aunque quien prefiera tomar el aire puede hacer el camino a pie, algo más largo.
 - **A la salida de la última sesión:** el andén de Tobitakyu suele llenarse de golpe. Muchos aficionados optan por caminar hasta Chofu o por esperar en alguna cafetería cercana a que se despejen los accesos.
 
@@ -82,4 +82,4 @@ Las pausas largas entre sesiones son lo normal, y Chofu ofrece una buena manera 
 
 Junto al templo está el Jardín Botánico Jindai. A finales de noviembre, los árboles de la zona suelen estar cambiando de color.
 
-Más cerca aún, a una sola parada por la línea Keio, quedan las tiendas y los restaurantes de los alrededores de la estación de Chofu. Muchos aficionados de fuera se alojan además en Shinjuku, que reúne la mayor oferta hotelera y cuenta con una línea directa para volver a la pista cada mañana.
+Más cerca aún, a dos paradas en tren local por la línea Keio, quedan las tiendas y los restaurantes de los alrededores de la estación de Chofu. Muchos aficionados de fuera se alojan además en Shinjuku, que reúne la mayor oferta hotelera y cuenta con una línea directa para volver a la pista cada mañana.

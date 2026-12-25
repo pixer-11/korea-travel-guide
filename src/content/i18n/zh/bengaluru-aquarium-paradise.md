@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: bengaluru-aquarium-paradise
-srcHash: '042636ade8e3'
+srcHash: '87931313893f'
 title: 水族天堂:班加罗尔旅行指南
 description: 水族天堂(Aquarium Paradise)是一家位于Jayamahal Main Road、J.C. Nagar电视塔对面的小型观赏鱼商店兼展示厅，每日上午10:30至晚上8点营业。
 quickAnswer: 水族天堂(Aquarium Paradise)是一家位于Jayamahal Main Road、J.C. Nagar电视塔(TV Tower)对面的小型观赏鱼商店兼展示厅，每日上午10:30至晚上8点营业。与其说它是旅游景点，不如说它是一家实实在在的水族用品店，店内摆满数百个鱼缸，吸引着全城的水族爱好者前来。所以最好选在工作日的上午或傍晚早些时候前往，避开下班后和周末的高峰期。建议预留30-45分钟，并带上现金或银行卡，以便购买心仪的商品。
@@ -9,7 +9,7 @@ faq:
   - q: 营业时间是怎样的?
     a: 水族天堂每日营业，时间为上午10:30至晚上8点，没有固定的休息日。但建议提前确认，以防节假日有例外调整。
   - q: 没有车的话该怎么去?
-    a: 店门口没有地铁站;最近的绿线(Green Line)站点是Mantri Square Sampige Road站或Yeshwantpur站，下车后再乘坐一小段人力三轮车(auto-rickshaw)前往Jayamahal Main Road电视塔对面即可到达。
+    a: 店门口没有地铁站;绿线(Green Line)最方便的站点是Mantri Square Sampige Road站，下车后再乘坐机动三轮车(auto-rickshaw)行驶约3公里，即可到达Jayamahal Main Road电视塔对面。
   - q: 什么时候去人最少?
     a: 最好选在工作日前往，可以是上午10:30开门后不久，也可以是傍晚6点前。周末下午和工作日下班后的傍晚时段通常人最多。
   - q: 大概需要预留多长时间参观?
@@ -26,7 +26,7 @@ faq:
 
 ## 如何前往
 
-水族天堂位于J.C. Nagar的Jayamahal Main Road上，处在Sadashivanagar和Cantonment之间那片绿树成荫的地带，正对着电视塔(TV Tower)。这是个很好用的地标，因为塔身在远处就能看到，大多数人力三轮车司机也都认路。如果乘地铁前来，最近的站点是绿线(Green Line)上的Mantri Square Sampige Road站或Yeshwantpur站，从那里换乘人力三轮车是最方便的最后一段路程；附近没有可步行到达的地铁站。工作日自驾前往路况尚可，不过到了店铺最繁忙的傍晚时段，电视塔附近的路边停车位可能会比较紧张。
+水族天堂位于J.C. Nagar的Jayamahal Main Road上，处在Sadashivanagar和Cantonment之间那片绿树成荫的地带，正对着电视塔(TV Tower)。这是个很好用的地标，因为塔身在远处就能看到，大多数人力三轮车司机也都认路。如果乘地铁前来，最方便的是绿线(Green Line)上的Mantri Square Sampige Road站，距这里约3公里，最后一段路从那里换乘机动三轮车最方便；附近没有可步行到达的地铁站。工作日自驾前往路况尚可，不过到了店铺最繁忙的傍晚时段，电视塔附近的路边停车位可能会比较紧张。
 
 ## 看点(顺便也许能带点东西回家)
 

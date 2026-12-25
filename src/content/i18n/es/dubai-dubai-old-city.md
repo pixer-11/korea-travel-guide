@@ -1,60 +1,57 @@
 ---
 lang: es
 slug: dubai-dubai-old-city
-srcHash: '4487296bcc62'
+srcHash: '68a2f806f117'
 title: 'Dubai Old City (Ciudad Vieja de Dubái): Guía de viaje (4.6★)'
-description: 'Dubai Old City se encuentra en Al Hamriya, en el lado de Deira de Dubai Creek: un laberinto de edificios bajos color arena, torres de viento y callejones estrechos construidos para evocar el pasado del emirato anterior al petróleo. 4.6★ (4.691 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: 'Dubai Old City se encuentra en Al Hamriya, en el lado de Deira de Dubai Creek: un laberinto de edificios bajos color arena, torres de viento y callejones estrechos construidos para evocar el pasado del emirato anterior al petróleo. Está abierto las 24 horas, pero conviene ir entre las 7:00 y las 10:00 en días de semana (de 7:00 a 9:00 los fines de semana) para tener los callejones para uno mismo. Hay que calcular entre 1 y 2 horas, llevar calzado adecuado para el suelo empedrado e irregular, y combinar la visita con un paseo junto al Creek o una parada en los zocos cercanos.'
+description: 'Dubai Old City es la zona de estilo antiguo de Al Seef: un barrio nuevo de torres de viento y callejones estrechos en la orilla de Bur Dubái de la Ría de Dubái, junto a Al Fahidi, el barrio antiguo de verdad. 4.6★ (4.691 reseñas): opiniones de los visitantes, horarios y consejos.'
+quickAnswer: Dubai Old City es la zona de estilo antiguo de Al Seef, un paseo ribereño en la orilla de Bur Dubái de la Ría de Dubái (Dubai Creek). Parece tener siglos, pero abrió en 2017. Los callejones se pueden recorrer gratis a cualquier hora. Las tiendas abren a las 10:00, el mejor ambiente se da por la noche y las mejores fotos se hacen a primera hora. Calcule entre una y dos horas y siga después a pie hasta Al Fahidi, justo al lado, donde las casas antiguas son auténticas.
 faq:
   - q: ¿Cómo se llega a Dubai Old City?
-    a: Lo mejor es tomar un taxi o un servicio de transporte con conductor hasta Al Hamriya, en Deira, cerca de Deira Old Souq. Las estaciones de metro más cercanas son Al Ras y Palm Deira, en la Línea Verde, a unos 10-15 minutos a pie o a un breve trayecto en taxi.
+    a: En metro, baje en BurJuman (líneas Roja y Verde) o en Sharaf DG (Línea Verde, llamada Al Fahidi hasta 2020) y camine entre 15 y 20 minutos hacia la ría. Desde Deira puede cruzar en abra hasta el embarcadero de Al Fahidi o el de Al Seef. Si va en taxi, pida que le lleven a Al Seef.
   - q: ¿Hay que pagar entrada?
-    a: No. Se trata de un barrio histórico al aire libre, sin puertas ni taquillas, así que se puede entrar libremente en cualquier momento.
-  - q: ¿Cuál es el mejor momento para evitar las multitudes?
-    a: Entre semana, de 7:00 a 10:00, o los fines de semana, de 7:00 a 9:00. Conviene evitar las tardes y noches de fin de semana (de 16:00 a 23:00), que son las horas de mayor afluencia.
+    a: No. Es un barrio al aire libre, sin puertas ni taquillas, así que se puede entrar a cualquier hora.
+  - q: ¿Cuándo hay menos gente?
+    a: Entre semana de 7:00 a 10:00 y los fines de semana de 7:00 a 9:00, antes de que abran las tiendas. Cuando más se llena es a partir de las 19:00 entre semana y de las 16:00 los fines de semana.
   - q: ¿Cuánto tiempo conviene dedicarle?
-    a: Entre una y dos horas bastan para recorrer los callejones, admirar las torres de viento y tomar fotografías sin prisas.
+    a: Entre una y dos horas bastan para los callejones, el zoco y el paseo junto al agua. Si sigue hasta Al Fahidi, sume otras dos.
   - q: ¿Qué más hay cerca?
-    a: Dubai Creek queda a poca distancia a pie, y los zocos del Oro y de las Especias, en Deira, son un complemento fácil para la misma salida.
+    a: A unos diez minutos a pie hacia el oeste, siguiendo la orilla, empieza el Barrio Histórico de Al Fahidi, con el Fuerte Al Fahidi en el extremo opuesto. Una abra cruza la ría hasta el Zoco de las Especias y el Zoco del Oro, en Deira.
 ---
 
-## Por qué ir
+## Un barrio antiguo construido en 2017
 
-Dubai Old City no es un museo tras una vitrina: es un rincón reconstruido del pasado del emirato por el que se puede caminar directamente. La arquitectura de torres de viento, los gruesos muros de coral y yeso, y los patios en sombra recrean la ciudad de la época de la pesca de perlas que existió aquí antes de que las torres de cristal dominaran el horizonte.
+Las paredes agrietadas de color barro y las torres de viento parecen llevar doscientos años junto a la ría. No es así. Lo que el mapa llama Dubai Old City es la zona de estilo antiguo de Al Seef, un paseo ribereño de 1,8 km que abrió en 2017. Hasta las grietas y las manchas de los muros se hicieron a propósito.
 
-Se viene aquí en busca de contraste. A diez minutos, el tráfico de Deira ruge junto a los puertos de contenedores y las joyerías de oro. Dentro de estos callejones, el ruido desaparece, la luz se suaviza al filtrarse por celosías de madera, y los muros color arena parecen conservar el calor del día incluso al amanecer.
+No es motivo para saltárselo. Los callejones dan una buena idea de cómo era esta orilla antes de los rascacielos, el agua está a unos pasos y al lado queda Al Fahidi, el barrio que sí es antiguo. Recorra los dos el mismo día y aprenderá a distinguirlos.
+
+## Qué encontrará en los callejones
+
+- **Torres de viento** (*barjeel*): las torres cuadradas de los tejados que refrescaban las casas de la zona antes del aire acondicionado
+- **Patios y callejones**: estrechos, sinuosos y sin coches, algunos a la sombra de toldos de lona
+- **El zoco**: tiendas pequeñas con lámparas, alfombras, cafeteras de latón, joyas y recuerdos
+- **La orilla**: cafés y restaurantes con vistas a las abras y los *dhows*
+- **La mitad moderna**: en el extremo sur se acaba el aire antiguo y empiezan los edificios modernos, con hoteles, más restaurantes y un puerto deportivo
+
+Las mejores fotos salen en los patios pequeños donde los anticuarios colocan sus latones y alfombras.
 
 ## Cómo llegar
 
-El lugar se encuentra en Al Hamriya, en la orilla de Deira de Dubai Creek, a poca distancia en taxi o en servicio de transporte con conductor desde Deira Old Souq o Baniyas Square. Si se viaja en metro, las estaciones de la Línea Verde cercanas a Al Ras o Palm Deira dejan a unos 10-15 minutos a pie, o a un breve trayecto en taxi.
+Dubai Old City está en Bur Dubái, no en Deira, al otro lado del agua.
 
-El estacionamiento en la calle es limitado e informal, por lo que suele resultar menos complicado tomar un taxi que conducir. Al tratarse de un barrio histórico al aire libre, sin puertas ni taquillas, no existe una "entrada" propiamente dicha: simplemente se accede desde las calles circundantes.
+- **Metro:** BurJuman (líneas Roja y Verde) y Sharaf DG (Línea Verde, llamada Al Fahidi hasta 2020) quedan cada una a entre 15 y 20 minutos a pie.
+- **Abra:** las barcas que salen del Zoco Antiguo de Deira y de Al Sabkha llegan al embarcadero de Al Fahidi, a unos diez minutos a pie al oeste de los callejones. Las que salen de Baniyas llegan al de Al Seef, a una distancia parecida en sentido contrario.
+- **Taxi o coche:** pida Al Seef, el nombre que conocen los taxistas. Hay un aparcamiento grande.
 
-## Qué ver y hacer
+## Las fotos por la mañana, el zoco por la noche
 
-Conviene reservar entre una y dos horas para explorar con calma. El atractivo aquí está en los detalles, no en una lista de lugares que tachar.
+Los callejones no cierran nunca, pero las tiendas sí. Abren de 10:00 a 22:00 de lunes a jueves y hasta las 23:00 de viernes a domingo, y los restaurantes cierran una hora más tarde.
 
-- Torres de viento (barjeel): el aire acondicionado original de Dubái, que todavía se alza sobre los tejados
-- Callejones estrechos y en zigzag, diseñados para retener la sombra y canalizar la brisa
-- Casas con patio interior, puertas de madera talladas y muros de piedra coralina
-- Rincones tranquilos, ideales para fotografiar sin que la multitud invada el encuadre
+Vaya entre semana de 7:00 a 10:00 y tendrá los muros y las torres casi para usted. Por la noche es otro lugar, con las lámparas encendidas, las mesas llenas y las barcas cruzando a oscuras. Cuando más se llena es a partir de las 19:00 entre semana y de las 16:00 los fines de semana.
 
-Conviene caminar despacio. La textura de los muros, remendados y repintados a lo largo de décadas, cuenta más sobre el lugar que cualquier cartel informativo. Muchos callejones terminan en pequeñas plazas abiertas, buenos puntos para detenerse, disfrutar de la calma y luego volver sobre los propios pasos.
+De mayo a septiembre, vaya temprano o después de la puesta de sol. Solo una parte de los callejones tiene sombra y el calor del mediodía es durísimo.
 
-## Cuándo ir
+## Siga hasta el barrio antiguo de verdad
 
-Se trata de un lugar al aire libre, abierto las 24 horas todos los días, así que el horario queda enteramente a elección de cada visitante. La mañana temprano es, sin duda, la mejor opción, tanto por comodidad como por ambiente.
+Siga la orilla hacia el oeste y en unos diez minutos estará en el Barrio Histórico de Al Fahidi, cuyas casas de piedra coralina y yeso con torres de viento se remontan a finales del siglo XIX. El Fuerte Al Fahidi, el edificio más antiguo de la ciudad, queda en el extremo opuesto. Desde el embarcadero de Al Fahidi, una abra le lleva al Zoco de las Especias y al Zoco del Oro, en Deira.
 
-Las mañanas suelen ser más tranquilas que las tardes y las noches, tanto entre semana como los fines de semana. Conviene evitar las horas de mayor afluencia por la tarde y la noche, cuando el lugar se siente más concurrido y los callejones estrechos pueden resultar agobiantes.
-
-El calor de Dubái es el otro factor decisivo. Entre mayo y septiembre, visitar temprano no solo garantiza más tranquilidad: es la única opción realmente cómoda, ya que apenas hay sombra una vez que el sol está alto.
-
-## Cómo visitarlo como un local
-
-Dubai Old City es lo bastante conocido como para que los grupos turísticos ya lo incluyan en sus itinerarios por Deira, así que no hay que esperar tenerlo completamente en soledad. La estrategia de los residentes y locales es cuestión de horario: llegar justo al amanecer, antes de las 9:00, permite disfrutar de los mismos callejones sin el ajetreo de las multitudes.
-
-No hay entrada que pagar ni taquilla, así que no hace falta abonar ni dar propina para acceder. Si se hace una parada en algún café o puesto cercano para tomar un té, conviene llevar algo de efectivo (dirhams), ya que en esta zona más antigua de Deira sigue siendo más fiable que la tarjeta.
-
-Conviene vestir con recato, como en cualquier otro rincón del Dubái antiguo: cubrir hombros y rodillas es la opción más segura, especialmente si se piensa continuar después hacia los zocos vecinos. El error más habitual entre los visitantes es tratar este lugar como una parada fotográfica de cinco minutos; el sitio recompensa un ritmo más pausado, momento en el que las torres de viento y las sombras empiezan a sentirse verdaderamente habitadas y no simplemente escenográficas.
-
-Conviene combinar la visita con un paseo junto a Dubai Creek o una vuelta por los zocos del Oro y de las Especias cercanos: ambos están a poca distancia a pie y son una extensión natural de la mañana.
+Lleve monedas para la barca. Si va a seguir hasta Al Fahidi, cúbrase los hombros y las rodillas, porque el barrio linda con mezquitas en activo.

@@ -99,7 +99,7 @@ faq:
       of the park.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-07'
+updatedDate: '2026-12-25'
 ---
 
 ## Why go
@@ -112,7 +112,7 @@ Unlike most urban parks, this one is ringed by glass-and-steel skyscrapers, incl
 
 The park sits at 160 Convensia-daero, Yeonsu-gu, Incheon, and is easiest to reach via Incheon Subway Line 1. Get off at **Central Park Station**, and take **Exit 4**, which leads directly into the park grounds, no long walk required. From Incheon National Airport, it's roughly a 30–40 minute taxi ride, or you can take an airport limousine bus toward Songdo and transfer to the subway.
 
-If you're coming from Seoul, the trip typically takes 90 minutes to two hours depending on your starting subway line, since Line 1 connects to several transfer points including Bupyeong and Dongincheon.
+If you're coming from Seoul, the trip typically takes 90 minutes to two hours depending on where you start. Seoul Subway Line 1 meets Incheon Subway Line 1 at Bupyeong, and that is where you change.
 
 ## What to see and do
 

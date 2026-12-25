@@ -79,7 +79,7 @@ faq:
     a: Yes, the park itself is free, and so are the exhibitions in the Palacio de Velázquez. Only extras like rowboat rentals carry a cost.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-25'
 ---
 
 Madrid's biggest park doesn't hide from you. It runs for 350 acres along the eastern edge of the old city, bordered by the Prado Museum on one side and a grid of 19th-century apartment blocks on the other, and on any given afternoon it looks like half the city has walked over to sit in it.
@@ -90,7 +90,7 @@ That's not a knock. El Retiro was a royal garden for three centuries before it o
 
 Start at the Estanque Grande, the rectangular lake near the park's eastern side. Rowboats have launched from here since the 19th century, and the monument to Alfonso XII, a curved stone colonnade with an equestrian statue on top, anchors the far end.
 
-Renting a boat costs a modest per-30-minutes fee and the queue moves fast outside peak weekend hours. From the lake, the Rose Garden (La Rosaleda) is a ten-minute walk southwest, at its best in late May when hundreds of varieties are in bloom.
+Renting a boat costs a modest per-30-minutes fee and the queue moves fast outside peak weekend hours. From the lake, the Rose Garden (La Rosaleda) is a ten-minute walk south, at its best in late May when hundreds of varieties are in bloom.
 
 ## One pavilion closed, one open
 
@@ -118,7 +118,7 @@ That crunch lands on weekends between 12pm and 10pm, and on weekdays between 5pm
 
 The park is arranged in loose zones, and knowing them helps you dodge the crowds rather than fight through them. The area around the lake draws the most foot traffic; the quieter northern and western sections, nearer Puerta de Alcalá and the Retiro metro stop, thin out fast once you're a few minutes past the entrance.
 
-- **Metro:** Retiro (Line 2) or Ibiza (Line 9) put you at the park's western or southern edges
+- **Metro:** Retiro (Line 2) puts you at the park's northern edge, Ibiza (Line 9) at the eastern one
 - **On foot:** it's a 15-minute walk from Sol, or five minutes from the Prado's Atocha entrance
 - **What to bring:** water and shade in summer; there's little cover on the central lawns at midday
 - **Cash for boats:** rowboat rentals and small kiosks inside the park often prefer cash or card on the spot rather than advance booking

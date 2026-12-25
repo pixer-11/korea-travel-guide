@@ -41,18 +41,19 @@ tags:
   - "top attraction"
 quickAnswer: "Plaza de la Liberación is the broad stone square in Guadalajara's Zona Centro that links the back of the Catedral to the columned front of Teatro Degollado. It's a public square, open 24 hours, with no entry fee. Allow 30 to 60 minutes, or half a day if you add the Orozco murals in the Palacio de Gobierno and the walk to Hospicio Cabañas."
 faq:
-  - q: "How do I get to Plaza de la Liberación by public transport?"
-    a: "Take light rail Line 3 to Catedral station. It's the closest stop, a short walk past the cathedral. Line 2's Plaza Universidad station is a few blocks southwest, off Avenida Juárez."
-  - q: "Is Plaza de la Liberación open at night?"
-    a: "Yes. It's a public square, open 24 hours every day. The cathedral, Palacio de Gobierno and Teatro Degollado are floodlit after dark. Late at night, stick to the lit central axis and use rideshare for the trip home."
-  - q: "How long should I spend there?"
-    a: "Allow 30 to 60 minutes for the square, the Hidalgo statue and the fountains. Add time for the Orozco mural inside the Palacio de Gobierno and a walk along Plaza Tapatía to Hospicio Cabañas, and it easily becomes half a day."
-  - q: "What is the best time of day to visit?"
-    a: "Late afternoon, when low sun lights the columns of Teatro Degollado, or after dark when the façades are illuminated. Midday is hot because the square has little shade. Early weekday visits usually beat the tour groups."
-  - q: "What is near Plaza de la Liberación?"
-    a: "The Catedral de Guadalajara (west), Teatro Degollado (east), Palacio de Gobierno with the Orozco murals (south) and Palacio Legislativo (north). Plaza de Armas and the Rotonda de los Jaliscienses Ilustres are steps away, and Plaza Tapatía leads to Hospicio Cabañas."
+  - q: How do I get to Plaza de la Liberación by public transport?
+    a: Take light rail Line 3 to Guadalajara Centro station. It's the closest stop, a short walk past the cathedral. Line 2's Plaza Universidad station is a few blocks southwest, off Avenida Juárez.
+  - q: Is Plaza de la Liberación open at night?
+    a: Yes. It's a public square, open 24 hours every day. The cathedral, Palacio de Gobierno and Teatro Degollado are floodlit after dark. Late at night, stick to the lit central axis and use rideshare for the trip home.
+  - q: How long should I spend there?
+    a: Allow 30 to 60 minutes for the square, the Hidalgo statue and the fountains. Add time for the Orozco mural inside the Palacio de Gobierno and a walk along Plaza Tapatía to Hospicio Cabañas, and it easily becomes half a day.
+  - q: What is the best time of day to visit?
+    a: Late afternoon, when low sun lights the columns of Teatro Degollado, or after dark when the façades are illuminated. Midday is hot because the square has little shade. Early weekday visits usually beat the tour groups.
+  - q: What is near Plaza de la Liberación?
+    a: The Catedral de Guadalajara (west), Teatro Degollado (east), Palacio de Gobierno with the Orozco murals (south) and Palacio Legislativo (north). Plaza de Armas and the Rotonda de los Jaliscienses Ilustres are steps away, and Plaza Tapatía leads to Hospicio Cabañas.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-25'
 ---
 
 ## Cathedral spires behind you, theatre columns ahead
@@ -96,7 +97,7 @@ The Ballet Folclórico de la Universidad de Guadalajara has long performed here.
 
 The plaza's official address is C. Pedro Loza 27A, Zona Centro. In practice you'll come in from the cathedral side or along Avenida Hidalgo. Your best options:
 
-- **Light rail Line 3, Catedral station:** the closest stop. It's a short walk past the cathedral.
+- **Light rail Line 3, Guadalajara Centro station:** the closest stop. It's a short walk past the cathedral.
 - **Light rail Line 2, Plaza Universidad station:** a few blocks southwest. It works well if you're coming along Avenida Juárez.
 - **Rideshare or taxi:** ask for Teatro Degollado or the Catedral. Every driver knows both.
 

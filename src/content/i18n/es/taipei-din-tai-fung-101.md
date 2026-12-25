@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: taipei-din-tai-fung-101
-srcHash: '3119c5f7ceee'
+srcHash: '74d1c6bb7950'
 title: 'Din Tai Fung 101: Dónde comer en Taipéi'
-description: Esta sucursal de Din Tai Fung está en el sótano del edificio de City Hall Rd, en el distrito de Xinyi, a pocos minutos a pie de Taipéi 101 (Taipei 101), lo que la convierte en la parada natural para almorzar o cenar después de la torre o de los centros comerciales de los alrededores.
-quickAnswer: 'Esta sucursal de Din Tai Fung está en el sótano del edificio de City Hall Rd, en el distrito de Xinyi, a pocos minutos a pie de Taipéi 101 (Taipei 101), lo que la convierte en la parada natural para almorzar o cenar después de la torre o de los centros comerciales de los alrededores. Abre todos los días de 10:45 a 20:30, pero conviene ir justo a la apertura en un día de semana (10:45–12:00) o justo a la apertura del sábado/domingo (10:45–11:45) si quieres evitar la cola, ya que las tardes de 13:00 hasta el cierre los fines de semana se convierten en una espera larga. De todos modos hay que contar con esperar, sea cual sea el horario: es una de las sucursales de Din Tai Fung más concurridas de la ciudad de forma constante.'
+description: Esta sucursal de Din Tai Fung está en el sótano del centro comercial Taipéi 101 (Taipei 101), en el distrito de Xinyi, lo que la convierte en la parada natural para almorzar o cenar después de la torre o de los centros comerciales de los alrededores.
+quickAnswer: 'Esta sucursal de Din Tai Fung está en el sótano del centro comercial Taipéi 101 (Taipei 101), en el distrito de Xinyi, lo que la convierte en la parada natural para almorzar o cenar después de la torre o de los centros comerciales de los alrededores. Abre todos los días de 10:45 a 20:30, pero conviene ir justo a la apertura en un día de semana (10:45–12:00) o justo a la apertura del sábado/domingo (10:45–11:45) si quieres evitar la cola, ya que las tardes de 13:00 hasta el cierre los fines de semana se convierten en una espera larga. De todos modos hay que contar con esperar, sea cual sea el horario: es una de las sucursales de Din Tai Fung más concurridas de la ciudad de forma constante.'
 faq:
   - q: ¿Cuál es el horario de Din Tai Fung 101?
     a: Abre todos los días de la semana, de 10:45 a 20:30, sin días con horario reducido.
   - q: ¿Cuál es el momento con menos gente para visitarlo?
     a: Entre semana de 10:45 a 12:00, o los fines de semana de 10:45 a 11:45; en ambos casos se trata, en la práctica, de la primera hora tras la apertura.
   - q: ¿Cómo se llega hasta allí?
-    a: Está en el sótano (B1) de un edificio en 45 City Hall Rd, distrito de Xinyi, a poca distancia a pie de la estación Taipei 101/World Trade Center (Taipei 101/World Trade Center Station) de la Línea Azul, y también cerca de la estación Taipei City Hall (Taipei City Hall Station).
+    a: Está en la planta B1 del centro comercial Taipei 101, en 45 City Hall Rd, distrito de Xinyi. La estación Taipei 101/World Trade Center de la Línea Roja está justo al lado del edificio. La estación Taipei City Hall de la Línea Azul queda a unos 15 minutos a pie.
   - q: ¿Es caro?
     a: 'Tiene precios de gama media para Taipéi: más caro que un puesto de fideos, pero no un restaurante de lujo; pedir varias cestas de vapor más una sopa y un acompañamiento de verduras para dos personas es un pedido habitual.'
   - q: ¿Hace falta reserva?
@@ -20,7 +20,7 @@ faq:
 
 ## Por qué esta sucursal en concreto
 
-Taipéi tiene una docena de locales de Din Tai Fung, pero la sucursal de Xinyi —metida en el nivel del sótano de un edificio en City Hall Rd, justo a la sombra de Taipéi 101 (Taipei 101)— es donde termina la mayoría de los visitantes, lo hayan planeado o no. Está integrada en la misma manzana que la zona comercial de Xinyi, así que después de subir en el ascensor de la torre 101 o de recorrer los grandes almacenes de alrededor, este es el lugar obvio donde aterrizar cuando las piernas ya no dan más y apetecen unos dumplings de sopa.
+Taipéi tiene una docena de locales de Din Tai Fung, pero la sucursal de Xinyi (situada en el sótano del centro comercial Taipéi 101) es donde termina la mayoría de los visitantes, lo hayan planeado o no. Está en el mismo edificio, así que después de subir en el ascensor de la torre 101 o de recorrer los grandes almacenes de alrededor, este es el lugar obvio donde aterrizar cuando las piernas ya no dan más y apetecen unos dumplings de sopa.
 
 Bajas las escaleras desde la calle y la transformación es inmediata: mostradores de preparación iluminados con fluorescentes visibles a través del cristal, cocineros con gorros blancos plegando dumplings al unísono, vapor que se eleva de las cestas de bambú apiladas. El comedor en sí es ágil y luminoso más que evocador: manteles blancos, personal eficiente que se mueve rápido, números de turno anunciados por encima del bullicio. No vienes aquí por el ambiente. Vienes a ver cómo cuentan los pliegues de un xiaolongbao en la mesa de al lado.
 
@@ -32,7 +32,7 @@ Las raciones vienen en pequeñas cestas de vapor, así que pedir dos o tres vari
 
 ## Cómo llegar
 
-El restaurante está dentro de un edificio en 45 City Hall Rd, distrito de Xinyi, en el nivel del sótano (B1). Se llega fácilmente a pie desde la estación Taipei 101/World Trade Center (Taipei 101/World Trade Center Station) de la línea Bannan (Línea Azul), y también es accesible desde la estación Taipei City Hall (Taipei City Hall Station), a pocas manzanas.
+El restaurante está en la planta B1 del centro comercial Taipei 101, cuya dirección es 45 City Hall Rd, distrito de Xinyi. La estación Taipei 101/World Trade Center de la Línea Roja (línea Tamsui-Xinyi) está justo al lado del edificio, y la estación Taipei City Hall de la Línea Azul (línea Bannan) queda a unos 15 minutos a pie.
 
 Dado lo céntrico que es Xinyi, la mayoría de la gente llega a pie desde otro punto del distrito —tras el mirador, una película en los multicines de Xinyi o una vuelta por los centros comerciales vecinos— en lugar de hacer un viaje específico.
 

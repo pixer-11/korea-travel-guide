@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: osaka-nakanoshima-park
-srcHash: '83c4863e20a3'
+srcHash: 'dbeff7d85cc5'
 title: 'Parque Nakanoshima: guía de viaje de Osaka (4.2★)'
 description: 'El Parque Nakanoshima ocupa una isla estrecha en el centro de Osaka, entre los ríos Dojima y Tosabori, en el barrio de Kita, y permanece abierto las 24 horas todos los días. 4.2★ (6.522 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: El Parque Nakanoshima ocupa una isla estrecha en el centro de Osaka, entre los ríos Dojima y Tosabori, en el barrio de Kita, y permanece abierto las 24 horas todos los días. Es el parque público más antiguo de Japón (inaugurado en 1891) y uno de los espacios verdes más visitados de Osaka, así que hay que contar con bastante afluencia, sobre todo en el jardín de rosas durante mayo y octubre. Para disfrutar de las vistas del río sin multitudes, conviene ir a primera hora de la mañana o al anochecer.
 faq:
   - q: ¿Cómo se llega al Parque Nakanoshima?
-    a: Caminando unos 5 minutos desde la estación de Yodoyabashi (línea Midosuji) o la estación de Kitahama (línea Sakaisuji). La estación de Naka-no-shima, en la línea Keihan Nakanoshima, deja más cerca del extremo oriental, junto al museo de cerámica.
+    a: Caminando unos 5 minutos desde la estación de Yodoyabashi (línea Midosuji) o la estación de Kitahama (línea Sakaisuji). La estación de Naniwabashi, en la línea Keihan Nakanoshima, es la más cercana de todas y está justo al lado del museo de cerámica.
   - q: ¿Hay que pagar entrada?
     a: No, el parque en sí es gratuito y está abierto las 24 horas. El Museo de Cerámica Oriental de Osaka, dentro del parque, cobra una entrada aparte.
   - q: ¿Cuál es la mejor época para ver las rosas?
@@ -32,11 +32,11 @@ Los fotógrafos se concentran aquí las mañanas de fin de semana durante el pic
 
 ## Cómo llegar y ubicarse
 
-Nakanoshima se sitúa entre la estación de Yodoyabashi (línea Midosuji) y la estación de Kitahama (línea Sakaisuji), ambas a unos 5 minutos a pie. La estación de Naka-no-shima, en la línea Keihan Nakanoshima, deja más cerca del extremo oriental del parque, justo al lado del museo de cerámica.
+Nakanoshima se sitúa entre la estación de Yodoyabashi (línea Midosuji) y la estación de Kitahama (línea Sakaisuji), ambas a unos 5 minutos a pie. La estación de Naniwabashi, en la línea Keihan Nakanoshima, es la más cercana de todas y está justo al lado del museo de cerámica. No hay que confundirla con la estación de Nakanoshima, situada en el otro extremo de la isla.
 
 El parque no tiene rejas ni horario de cierre, así que los senderos junto al río permanecen abiertos durante toda la noche. Aun así, la iluminación es escasa pasado el Ayuntamiento Central, por lo que el tramo oriental, cerca del museo, resulta mejor opción para un paseo nocturno.
 
-- Estaciones más cercanas: Yodoyabashi (línea Midosuji), Kitahama (línea Sakaisuji), Naka-no-shima (línea Keihan Nakanoshima)
+- Estaciones más cercanas: Yodoyabashi (línea Midosuji), Kitahama (línea Sakaisuji), Naniwabashi (línea Keihan Nakanoshima)
 - Coste de entrada al parque: gratuito
 - Temporadas de floración de las rosas: finales de mayo, octubre
 - Tiempo necesario: 30-45 minutos solo para el parque; sumar una hora si se visita el museo de cerámica

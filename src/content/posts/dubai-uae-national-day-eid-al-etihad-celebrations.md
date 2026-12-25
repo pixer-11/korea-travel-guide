@@ -41,6 +41,7 @@ faq:
     a: Abu Dhabi, about 90 minutes away, usually hosts the largest official gatherings and Corniche fireworks. Sharjah, next door, focuses on heritage events, and Ras Al Khaimah, around an hour north, celebrates against a mountain-and-coast backdrop.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-25'
 ---
 
 ## Eleven days, four colours
@@ -66,7 +67,7 @@ There is no single venue. Eid Al Etihad in Dubai is spread across public spaces 
 
 In past years, National Day fireworks in Dubai have lit up waterfront and heritage spots such as Al Seef on Dubai Creek, Dubai Festival City and the mountain town of Hatta. Malls stage their own shows, and Global Village, which runs through the cooler months, adds heritage performances and flag-themed nights.
 
-For the old-Dubai side of things, the creek is the place to be. Al Seef is a short walk from Al Fahidi Station on the Metro Green Line. The Al Fahidi Historical Neighbourhood and its wind-tower houses sit right beside it.
+For the old-Dubai side of things, the creek is the place to be. Al Seef is about 15 minutes' walk from BurJuman Station on the Metro Red and Green Lines. The Al Fahidi Historical Neighbourhood and its wind-tower houses sit right beside it.
 
 ## Tickets, free shows and the official ceremony
 

@@ -1,13 +1,13 @@
 ---
 lang: zh
 slug: bengaluru-bangalore-market
-srcHash: 'c8290eaf154c'
+srcHash: '6b61d95a97f0'
 title: 班加罗尔市场：班加罗尔（Bengaluru）旅行指南（4.1★）
 description: 班加罗尔市场位于圣图萨佩特（Santhusapet），坐落在班加罗尔老牌批发商圈奇克佩特（Chickpet）深处。4.1★（2,220条评价）。游客怎么说、营业时间与实用建议，一文看懂。
 quickAnswer: 班加罗尔市场位于圣图萨佩特（Santhusapet），坐落在班加罗尔老牌批发商圈奇克佩特（Chickpet）深处。周日休市，工作日大多上午10:30至晚上8:00营业，周六则从上午11点开始，周末正午到晚上8点是人最多的时段。想要清静一点逛，最好选工作日刚开门的早上过去。
 faq:
   - q: 怎么去班加罗尔市场？
-    a: 乘坐紫线（Purple Line）到奇克佩特站（Chickpet Station），经棉花市场大道（Cottonpet Main Road）步行进入圣图萨佩特（Santhusapet）的巷子；也可以直接搭三轮摩的（auto-rickshaw）前往。这一带不适合开车停车。
+    a: 乘坐绿线（Green Line）到奇克佩特站（Chickpete Station），该站在Majestic换乘站以南一站，下车后步行几分钟即可进入圣图萨佩特（Santhusapet）的巷子；也可以直接搭三轮摩的（auto-rickshaw）前往。这一带不适合开车停车。
   - q: 班加罗尔市场周日营业吗？
     a: 不营业，周日全天休市。营业时间为周一至周五上午10:30至晚上8:00，周六上午11点至晚上8点。
   - q: 什么时候去人最少？
@@ -22,7 +22,7 @@ faq:
 
 ## 如何找到圣图萨佩特
 
-奇克佩特的巷子狭窄，编号也不太规整，还挤满了手推车。最近的地铁站是紫线（Purple Line）上的奇克佩特站（Chickpet Station），从那里穿过棉花市场大道（Cottonpet Main Road）走一小段路，就能进入市场所在的街区。
+奇克佩特的巷子狭窄，编号也不太规整，还挤满了手推车。最近的地铁站是绿线（Green Line）上的奇克佩特站（Chickpete Station），从那里步行几分钟就能到市场。
 
 三轮摩的（auto-rickshaw）司机大多认得"Chickpet Santhusapet"这个说法，哪怕不知道市场的具体名字。开车来这儿不现实，这些巷子本来就不是为汽车设计的。建议步行进入，快到地方时向店主打听确切位置，因为这一带门牌号并不常见。
 

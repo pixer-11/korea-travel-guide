@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: jumeirah-zabeel-park
-srcHash: '0585a4264fc2'
+srcHash: '4d513f95e859'
 title: 'Parque Zabeel: Guía de Viaje de Dubái (4.6★)'
-description: 'El parque Zabeel, situado en el distrito Al Kifaf/Al Jafiliya de Dubái (cerca de la estación de metro Zabeel), es un espacio verde de 117 acres famoso por el Dubai Frame y su mercadillo de fin de semana. 4.6★ (42.724 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: El parque Zabeel, situado en el distrito Al Kifaf/Al Jafiliya de Dubái (cerca de la estación de metro Zabeel), es un espacio verde de 117 acres famoso por el Dubai Frame y su mercadillo de fin de semana. Abre todos los días de 8:00 a 22:00 (hasta las 23:00 de viernes a domingo) y, dado lo concurrido que suele estar con su calificación de 4.6 estrellas, las mañanas entre semana justo después de la apertura son la mejor opción para evitar aglomeraciones. Reserva entre dos y tres horas si quieres ver el Frame y recorrer el parque.
+description: 'El parque Zabeel, situado en el distrito Al Kifaf/Al Jafiliya de Dubái (cerca de la estación de metro Max Fashion, antes llamada Al Jafiliya), es un espacio verde de 117 acres famoso por el Dubai Frame y su mercadillo de fin de semana. 4.6★ (42.724 reseñas): lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: El parque Zabeel, situado en el distrito Al Kifaf/Al Jafiliya de Dubái (cerca de la estación de metro Max Fashion, antes llamada Al Jafiliya), es un espacio verde de 117 acres famoso por el Dubai Frame y su mercadillo de fin de semana. Abre todos los días de 8:00 a 22:00 (hasta las 23:00 de viernes a domingo) y, dado lo concurrido que suele estar con su calificación de 4.6 estrellas, las mañanas entre semana justo después de la apertura son la mejor opción para evitar aglomeraciones. Reserva entre dos y tres horas si quieres ver el Frame y recorrer el parque.
 faq:
   - q: ¿Cómo llego al parque Zabeel sin coche?
-    a: Toma la Línea Roja del metro de Dubái hasta la estación Zabeel; las puertas principales del parque, cerca de Al Jafiliya, quedan a poca distancia a pie de la salida.
+    a: Toma la Línea Roja del metro de Dubái hasta la estación Max Fashion, llamada Al Jafiliya hasta 2020. Las puertas del parque quedan a poca distancia a pie de la salida.
   - q: ¿Cuál es el horario del parque Zabeel?
     a: De 8:00 a 22:00 de lunes a jueves, y de 8:00 a 23:00 de viernes a domingo.
   - q: ¿El mercadillo abre todos los días?
@@ -32,11 +32,11 @@ Entre semana, al caer la tarde, se concentran muchos corredores y familias, sobr
 
 ## Cómo llegar y moverse por el parque
 
-La estación de metro Zabeel (Línea Roja) se encuentra justo al borde del parque, a poca distancia a pie de las puertas principales cerca de Al Jafiliya. Existen varias entradas repartidas por el perímetro, así que conviene confirmar cuál es la más cercana a tu salida de metro antes de abandonar el vestíbulo de la estación.
+La estación de metro Max Fashion (Línea Roja), llamada Al Jafiliya hasta 2020, se encuentra cerca del borde del parque, a poca distancia a pie de las puertas. Existen varias entradas repartidas por el perímetro, así que conviene confirmar cuál es la más cercana a tu salida de metro antes de abandonar el vestíbulo de la estación.
 
 El parque es lo bastante grande como para que alquilar una de las bicicletas o los patinetes eléctricos disponibles cerca de las entradas principales suponga un ahorro real de tiempo. Recorrer a pie el circuito completo entre el Frame, el lago y la zona del mercadillo lleva fácilmente más de una hora.
 
-- Metro más cercano: Zabeel (Línea Roja)
+- Metro más cercano: Max Fashion (Línea Roja)
 - Horario: 8:00-22:00 de lunes a jueves, 8:00-23:00 de viernes a domingo
 - Mejor luz para fotografiar el Frame: al final de la tarde, con el sol detrás de ti y de frente a la fachada dorada
 

@@ -40,10 +40,10 @@ place:
 tags:
   - "munich"
   - "local market"
-quickAnswer: "Wiener Platz is a small market square in Munich's Haidhausen district, east of the Isar. It's known for its market stalls that trade all year, its fountain and the summer beer garden next door. Take tram 15 or 25 to the Wiener Platz stop, or walk a few minutes from Max-Weber-Platz U-Bahn (U4/U5). Allow about an hour, or longer on a warm evening."
+quickAnswer: Wiener Platz is a small market square in Munich's Haidhausen district, east of the Isar. It's known for its market stalls that trade all year, its fountain and the summer beer garden next door. Take tram 17 to the Wiener Platz stop, or walk a few minutes from Max-Weber-Platz U-Bahn (U4/U5). Allow about an hour, or longer on a warm evening.
 faq:
   - q: How do I get to Wiener Platz in Munich?
-    a: Trams 15 and 25 stop at Wiener Platz, directly on the square. Max-Weber-Platz U-Bahn station (U4/U5) is a few minutes' walk west. From Marienplatz it's about a 25-minute walk across the Maximiliansbrücke.
+    a: Tram 17 stops at Wiener Platz, directly on the square. Max-Weber-Platz U-Bahn station (U4/U5) is a few minutes' walk to the north-east. From Marienplatz it's about a 25-minute walk across the Maximiliansbrücke.
   - q: Are the market stalls at Wiener Platz open every day?
     a: The square itself is open 24 hours, and the stalls trade all year. Each stall sets its own hours, though, so check before you go if you want to buy something specific.
   - q: Can I bring my own food to the beer garden at Wiener Platz?
@@ -54,7 +54,7 @@ faq:
     a: Nearby are the Maximilianeum, the Müllersches Volksbad, the Isar riverbanks and Johannisplatz with the church of St. Johann Baptist. All of them are within walking distance in Haidhausen. The Gasteig cultural centre is closed for renovation.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-25'
 ---
 
 ## A market square on the Haidhausen side
@@ -67,8 +67,8 @@ Above them rises a blue-and-white Bavarian maypole, carved with figures that rep
 
 The square is on the east bank of the Isar, a short distance uphill from the Maximilianeum.
 
-- **Tram:** lines 15 and 25 stop at Wiener Platz, directly on the square.
-- **U-Bahn:** Max-Weber-Platz (U4/U5) is a walk of a few minutes west.
+- **Tram:** line 17 stops at Wiener Platz, directly on the square.
+- **U-Bahn:** Max-Weber-Platz (U4/U5) is a few minutes away, to the north-east.
 - **On foot from the old town:** cross the Isar at the Maximiliansbrücke, pass the Maximilianeum and climb Innere Wiener Straße. It takes roughly 25 minutes from Marienplatz.
 
 The square itself is open 24 hours. Each stall keeps its own hours, so if you are coming to buy something, check before you go. Mornings and late afternoons are the obvious times when the stalls are trading.

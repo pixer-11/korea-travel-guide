@@ -78,12 +78,12 @@ faq:
   - q: How long should I plan to spend here?
     a: Most visitors spend 30–45 minutes, longer if you sit at one of the tea gardens along the viewpoint or extend the visit to the nearby tombs of Osman and Orhan Gazi.
   - q: How do I get there without a car?
-    a: Take the T1 Bursaray tram to Şehreküstü and walk up into the citadel, or walk 10–15 minutes uphill from central Bursa near Heykel.
+    a: Take the T1 tram to Çatalfırın, at the foot of the hill, or the BursaRay metro (M1 or M2) to Şehreküstü, about 10 minutes' walk away, then go up through the citadel gates. From central Bursa near Heykel it's 10–15 minutes uphill on foot.
   - q: What else is nearby worth combining with this stop?
     a: The tombs of the first two Ottoman sultans are a two-minute walk, and Ulu Cami plus the Koza Han bazaar are about 15–20 minutes downhill.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-29'
+updatedDate: '2026-12-25'
 ---
 ## Why go
 
@@ -102,7 +102,7 @@ It stands where a Byzantine watchtower and later an Ottoman gunpowder store ("to
 The tower sits inside Tophane Park, in Osmangazi district, on Yiğitler Caddesi.
 
 - **On foot**: it's a 10–15 minute uphill walk from Bursa's central Heykel/Atatürk Caddesi area, through the old Hisar neighborhood's narrow lanes.
-- **By tram**: take the T1 Bursaray tram to Şehreküstü stop, then walk up through the citadel gates.
+- **By tram or metro**: the T1 tram's Çatalfırın stop is at the foot of the hill, and Şehreküstü on the BursaRay metro (lines M1 and M2) is about a 10-minute walk away. From either, walk up through the citadel gates.
 - **By taxi**: a short, cheap ride from anywhere in central Bursa if you'd rather skip the climb.
 
 The park itself is open 24 hours, every day, so there's no gate schedule to plan around.

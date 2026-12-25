@@ -39,6 +39,7 @@ faq:
     a: Ariake Garden mall has food halls. Toyosu Market and teamLab Planets are a stop or two east, and Odaiba Seaside Park is a few Yurikamome stops west.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-25'
 ---
 
 ## Five days of Masters tennis on the bay
@@ -63,7 +64,7 @@ The **Yurikamome** is the driverless elevated train that loops across the bay fr
 
 Other options:
 
-- **Rinkai Line** to **Kokusai-tenjijō Station**, then walk south-east past Tokyo Big Sight. It's longer, but handy if you're coming from Shinjuku or Shibuya, because the Rinkai connects with JR lines at Ōsaki.
+- **Rinkai Line** to **Kokusai-tenjijō Station**, then walk north-west, away from Tokyo Big Sight. It's longer, but handy if you're coming from Shinjuku or Shibuya, because the Rinkai connects with JR lines at Ōsaki.
 - **Yurikamome from Toyosu**: change from the Tokyo Metro Yūrakuchō Line at Toyosu. Ariake-tennis-no-mori is a few stops west.
 - **From central Tokyo**: the Yurikamome from Shimbashi crosses the Rainbow Bridge. It's slow, but the ride is a view in itself.
 

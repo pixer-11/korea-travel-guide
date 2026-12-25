@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: istanbul-lina-anatolian
-srcHash: 'bba816d55124'
+srcHash: '0a9f93a8e8c8'
 title: 'Lina Anatolian: guía de viaje de Estambul'
 description: Lina Anatolian es un restaurante recién abierto en Karaköy, Estambul, que sirve reinterpretaciones modernas de la cocina anatolia con vistas al Bósforo.
 quickAnswer: Lina Anatolian es un restaurante recién abierto en Karaköy, Estambul, que sirve reinterpretaciones modernas de la cocina anatolia con vistas al Bósforo. Se encuentra en el grupo de restaurantes de diseño cuidado que Karaköy reúne cerca del muelle, así que conviene reservar con antelación, sobre todo si se busca una mesa junto a la ventana al atardecer. Antes de ir, confirme directamente el horario y la política de reservas vigentes, ya que los datos de un local recién inaugurado cambian con rapidez.
 faq:
   - q: ¿Dónde está exactamente Lina Anatolian?
-    a: Está en Karaköy, en el lado europeo de Estambul, cerca del muelle justo al sur del puente de Gálata (Galata Bridge), a poca distancia a pie de la estación de tranvía de Karaköy (línea T1) y de la torre de Gálata (Galata Tower).
+    a: Está en Karaköy, en el lado europeo de Estambul, cerca del muelle, en el extremo norte del puente de Gálata (Galata Bridge), a poca distancia a pie de la estación de tranvía de Karaköy (línea T1) y de la torre de Gálata (Galata Tower).
   - q: ¿Hace falta reserva?
     a: Sí, se recomienda encarecidamente reservar con antelación, sobre todo si se quiere una mesa orientada al Bósforo. Al ser un local nuevo y muy solicitado, las mesas pueden agotarse rápido.
   - q: ¿Qué tipo de comida sirve?
@@ -28,7 +28,7 @@ Eso se traduce en menos elementos amontonados en cada plato, más cuidado en los
 
 ## Cómo llegar en Karaköy
 
-Karaköy se encuentra en el lado europeo del Bósforo, justo al sur del puente de Gálata (Galata Bridge) y a los pies de la torre de Gálata (Galata Tower), a una parada de la estación de Karaköy en la línea de tranvía T1 si se viene desde Sultanahmet o el casco histórico. El barrio se recorre de punta a punta en menos de quince minutos, limitado por los muelles del ferri a un lado y por las calles empinadas que suben hacia Gálata al otro.
+Karaköy se encuentra en el lado europeo del Bósforo, en el extremo norte del puente de Gálata (Galata Bridge) y a los pies de la torre de Gálata (Galata Tower). Desde Sultanahmet, el tranvía T1 llega a la estación de Karaköy en cuatro paradas. El barrio se recorre de punta a punta en menos de quince minutos, limitado por los muelles del ferri a un lado y por las calles empinadas que suben hacia Gálata al otro.
 
 - Tranvía más cercano: Karaköy (línea T1)
 - Alternativa: funicular de Tünel desde Beyoğlu y luego un corto paseo cuesta abajo

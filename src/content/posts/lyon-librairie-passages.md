@@ -44,7 +44,7 @@ quickAnswer: >-
   if you like to dig through the shelves.
 faq:
   - q: How do I get to Librairie Passages?
-    a: It's at 11 Rue de Brest in Lyon's 2nd arrondissement, an easy walk from the Bellecour or Ampère – Victor Hugo stops on tram/metro Line A. From Vieux Lyon it's about a 15-minute walk across the Saône.
+    a: It's at 11 Rue de Brest in Lyon's 2nd arrondissement, about five minutes' walk from Cordeliers station on metro Line A and ten from Bellecour (Lines A and D). From Vieux Lyon it's about a 15-minute walk across the Saône.
   - q: What are the opening hours?
     a: Tuesday to Saturday, 10am–1pm and 2–7pm, with a midday closure for lunch. It's closed all day Sunday and Monday, so plan your visit around those hours.
   - q: When is the quietest time to visit?
@@ -55,7 +55,7 @@ faq:
     a: Not much. This is primarily a French-language independent bookshop. If your French is limited, ask staff for illustrated books, graphic novels, or photography titles.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-14'
+updatedDate: '2026-12-25'
 ---
 
 ## Why go
@@ -64,11 +64,11 @@ You come to Librairie Passages for the kind of browsing that's disappeared from 
 
 Shelves run floor to ceiling, packed tight, with handwritten staff recommendation cards tucked between spines. The smell is paper and old glue, the particular quiet of a room where people are actually reading covers before buying.
 
-It's a working neighborhood bookstore in the Presqu'île area of Lyon's 2nd arrondissement, a few streets back from the bustle of Rue Victor Hugo. Locals pop in for a specific title; visitors linger because the selection rewards slow looking.
+It's a working neighborhood bookstore in the Presqu'île area of Lyon's 2nd arrondissement, a couple of streets back from the bustle of Rue de la République. Locals pop in for a specific title; visitors linger because the selection rewards slow looking.
 
 ## Getting there
 
-The address is 11 Rue de Brest, in central Lyon between Place Bellecour and Perrache. It's an easy walk from either the Bellecour or Ampère – Victor Hugo tram and metro stops, both on Line A.
+The address is 11 Rue de Brest, in central Lyon, on the Presqu'île between Place des Terreaux and Place Bellecour. Cordeliers station on metro Line A is about five minutes' walk away, Bellecour (Lines A and D) about ten.
 
 If you're coming from Vieux Lyon or Fourvière, cross the Saône and cut through the Presqu'île. It's roughly a 15-minute walk. The street itself is narrow and residential, easy to miss if you're not looking for the number.
 

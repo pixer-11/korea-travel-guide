@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bengaluru-aquarium-paradise
-srcHash: '042636ade8e3'
+srcHash: '87931313893f'
 title: 'Aquarium Paradise: Guía de viaje de Bengaluru'
 description: Aquarium Paradise es una tienda-showroom compacta de peces ornamentales en Jayamahal Main Road, frente a la TV Tower en J.C. Nagar, abierta todos los días de 10:30am a 8pm.
 quickAnswer: Aquarium Paradise es una tienda-showroom compacta de peces ornamentales en Jayamahal Main Road, frente a la TV Tower en J.C. Nagar, abierta todos los días de 10:30am a 8pm. No es tanto una atracción turística como una tienda de suministros para acuarios en funcionamiento con cientos de peceras llenas de peces, y atrae a aficionados de toda la ciudad, así que conviene ir un día de semana por la mañana o al final de la tarde para evitar la avalancha de después del trabajo y los fines de semana. Calcula entre 30 y 45 minutos, y lleva efectivo o tarjeta para lo que decidas comprar.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuál es el horario de apertura?
     a: Aquarium Paradise abre todos los días de 10:30am a 8pm, sin día de cierre semanal. Conviene confirmar de antemano por si hay excepciones en días festivos.
   - q: ¿Cómo llego sin coche?
-    a: No hay una estación de metro justo enfrente; las paradas más cercanas de la Green Line son Mantri Square Sampige Road o Yeshwantpur, seguidas de un breve trayecto en auto-rickshaw hasta Jayamahal Main Road, frente a la TV Tower.
+    a: No hay una estación de metro justo enfrente; la parada más práctica de la Green Line es Mantri Square Sampige Road, desde donde hay que recorrer unos 3 km en auto-rickshaw hasta Jayamahal Main Road, frente a la TV Tower.
   - q: ¿Cuál es el mejor momento para evitar las multitudes?
     a: Ve un día de semana, ya sea poco después de la apertura a las 10:30am o antes de las 6pm al final de la tarde. Las tardes de fin de semana y las tardes de días de semana después del horario laboral suelen ser las más concurridas.
   - q: ¿Cuánto tiempo debo planear pasar allí?
@@ -28,7 +28,7 @@ No es una "atracción" en el sentido de un museo. No hay taquilla ni carteles cu
 
 ## Cómo llegar
 
-Aquarium Paradise se encuentra en Jayamahal Main Road, en J.C. Nagar, en la franja arbolada entre Sadashivanagar y Cantonment, justo enfrente de la TV Tower: un punto de referencia útil, ya que la torre se ve desde lejos y la mayoría de los conductores de auto-rickshaw la conocen. Si vienes en metro, las estaciones más cercanas están en la Green Line, cerca de Mantri Square Sampige Road o Yeshwantpur, desde donde lo más práctico es tomar un auto-rickshaw para el último tramo; no hay ninguna estación a distancia caminable.
+Aquarium Paradise se encuentra en Jayamahal Main Road, en J.C. Nagar, en la franja arbolada entre Sadashivanagar y Cantonment, justo enfrente de la TV Tower: un punto de referencia útil, ya que la torre se ve desde lejos y la mayoría de los conductores de auto-rickshaw la conocen. Si vienes en metro, la parada más conveniente es Mantri Square Sampige Road, en la Green Line, a unos 3 km, y lo más práctico para el último tramo es tomar un auto-rickshaw; no hay ninguna estación a distancia caminable.
 
 Conducir tú mismo es sencillo los días de semana, aunque el estacionamiento en la calle cerca del tramo de la TV Tower puede complicarse por las tardes, cuando la tienda está más concurrida.
 

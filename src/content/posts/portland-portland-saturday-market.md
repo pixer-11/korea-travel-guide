@@ -43,43 +43,21 @@ place:
 tags:
   - portland
   - local market
-quickAnswer: >-
-  Portland Saturday Market sets up at 2 SW Naito Pkwy in Tom McCall Waterfront
-  Park, beside the west end of the Burnside Bridge in Portland's Old Town, with
-  craft and gift vendors, food carts and live entertainment. The current listed
-  schedule is Saturday only, 10am to 5pm, so check the official site before
-  planning a Sunday visit. Take the MAX to Skidmore Fountain station, allow two
-  to three hours, and arrive near 10am if you want room to browse.
+quickAnswer: Portland Saturday Market sets up at 2 SW Naito Pkwy in Tom McCall Waterfront Park, beside the west end of the Burnside Bridge in Portland's Old Town, with craft and gift vendors, food carts and live entertainment. The current listed schedule is Saturday only, 10am to 5pm, so check the official site before planning a Sunday visit. Take the MAX to Old Town/Chinatown or Oak St/SW 1st Ave, allow two to three hours, and arrive near 10am if you want room to browse.
 faq:
   - q: What days is Portland Saturday Market open?
-    a: >-
-      The current listed schedule is Saturday only, 10am to 5pm, and every other
-      day is marked closed. It used to run Sundays as well and some listings
-      still say so, so check the official site before planning a Sunday visit.
-      It is also seasonal, so confirm dates in winter.
+    a: The current listed schedule is Saturday only, 10am to 5pm, and every other day is marked closed. It used to run Sundays as well and some listings still say so, so check the official site before planning a Sunday visit. It is also seasonal, so confirm dates in winter.
   - q: How do I get to Portland Saturday Market?
-    a: >-
-      Take the MAX Blue or Red line to Skidmore Fountain station, a short walk
-      from 2 SW Naito Pkwy in Tom McCall Waterfront Park. The market is at the
-      west end of the Burnside Bridge. Driving works too, but waterfront parking
-      fills up on Saturdays.
+    a: Take the MAX Blue or Red Line to Old Town/Chinatown or Oak St/SW 1st Ave, each about five minutes' walk from 2 SW Naito Pkwy in Tom McCall Waterfront Park. Skidmore Fountain, the old stop beside the market, closed for good in August 2025. The market is at the west end of the Burnside Bridge. Driving works too, but waterfront parking fills up on Saturdays.
   - q: How long should I spend at the market?
-    a: >-
-      Plan on two to three hours to walk every aisle, eat from the food carts
-      and watch some of the entertainment. Add another hour or two if you want
-      to see the Skidmore Fountain, Old Town and Lan Su Chinese Garden nearby.
+    a: Plan on two to three hours to walk every aisle, eat from the food carts and watch some of the entertainment. Add another hour or two if you want to see the Skidmore Fountain, Old Town and Lan Su Chinese Garden nearby.
   - q: Is everything sold at the market handmade?
-    a: >-
-      The market's founding principle is that vendors sell work they make
-      themselves, and stalls are juried. That's why you can ask the person at
-      the booth how something was made.
+    a: The market's founding principle is that vendors sell work they make themselves, and stalls are juried. That's why you can ask the person at the booth how something was made.
   - q: Does the market run if it rains?
-    a: >-
-      Yes. Vendors work under canopies and the market runs in typical Portland
-      drizzle. Bring a hood or a compact umbrella.
+    a: Yes. Vendors work under canopies and the market runs in typical Portland drizzle. Bring a hood or a compact umbrella.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-04'
+updatedDate: '2026-12-25'
 ---
 
 ## White tents along the Willamette
@@ -119,7 +97,7 @@ Waterfront Park itself is your dining room. Take your plate to the river wall or
 
 The address is 2 SW Naito Pkwy, on the Old Town edge of downtown. Transit beats driving here.
 
-- **MAX Light Rail:** Skidmore Fountain station, on the Blue and Red lines, stops at SW 1st Avenue a short walk from the market.
+- **MAX Light Rail:** Old Town/Chinatown and Oak St/SW 1st Ave, both on the Blue and Red Lines, are each about five minutes' walk from the market. Skidmore Fountain, the old stop beside it, closed for good in August 2025.
 - **On foot from downtown:** head east toward the river and follow the waterfront path north to the Burnside Bridge.
 - **By car:** downtown garages and street meters apply, and Saturday spaces near the waterfront fill up. Park a few blocks inland and walk.
 

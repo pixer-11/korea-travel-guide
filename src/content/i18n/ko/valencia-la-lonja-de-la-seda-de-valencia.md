@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: valencia-la-lonja-de-la-seda-de-valencia
-srcHash: '09fa1400397d'
+srcHash: '7963d3c8fce6'
 title: 라 론하 데 라 세다 (La Lonja de la Seda), 발렌시아 여행 가이드
 description: 유네스코 세계유산인 발렌시아의 옛 실크 거래소 라 론하 데 라 세다(La Lonja de la Seda)는 시우타트 베야(Ciutat Vella) 지구, C/ de la Llotja, 2번지에 위치하며, 메르카도 센트랄(Mercado Central) 바로 맞은편에 있습니다.
 quickAnswer: 유네스코 세계유산인 발렌시아의 옛 실크 거래소 라 론하 데 라 세다(La Lonja de la Seda)는 시우타트 베야(Ciutat Vella) 지구, C/ de la Llotja, 2번지에 위치하며, 메르카도 센트랄(Mercado Central) 바로 맞은편에 있습니다. 관람에는 45~60분 정도 소요되며, 살라 데 콘트라타시온(Sala de Contratación)의 뒤틀린 코린트 양식 기둥과 콘술라도 델 마르(Consulado del Mar)의 격자무늬 천장을 중점적으로 살펴보세요. 이곳은 매우 인기 있는 관광지로 단체 관광객이 몰리면 줄이 금세 길어지므로, 평일 이른 시간에 방문하는 것이 혼잡을 피하는 방법입니다.
@@ -11,7 +11,7 @@ faq:
   - q: 혼잡을 피하려면 언제 방문하는 것이 가장 좋을까요?
     a: 평일 개장 시간에 맞춰 방문하세요. 이곳은 발렌시아에서 가장 많이 찾는 명소 중 하나로, 특히 주말과 성수기에는 정오 무렵부터 단체 관광객과 크루즈 여행객들로 붐비기 시작합니다.
   - q: 대중교통으로 라 론하 데 라 세다에 가려면 어떻게 해야 하나요?
-    a: 지하철을 타고 하티바(Xàtiva)역(3, 5, 7, 9호선)에서 내린 뒤 시우타트 베야(Ciutat Vella) 방향으로 약 10분 걸어가면 됩니다. 대부분의 여행객은 플라자 델 아윤타미엔토(Plaza del Ayuntamiento)나 플라자 데 라 레이나(Plaza de la Reina)에서 걸어서 이동하며, 두 곳 모두 10분이 채 걸리지 않습니다.
+    a: 지하철을 타고 하티바(Xàtiva)역(3, 5, 9호선)에서 내린 뒤 시우타트 베야(Ciutat Vella) 방향으로 약 10분 걸어가면 됩니다. 대부분의 여행객은 플라자 델 아윤타미엔토(Plaza del Ayuntamiento)나 플라자 데 라 레이나(Plaza de la Reina)에서 걸어서 이동하며, 두 곳 모두 10분이 채 걸리지 않습니다.
   - q: 이 방문과 함께 둘러볼 만한 근처 명소가 있나요?
     a: 메르카도 센트랄(Mercado Central)이 광장 바로 맞은편에 있으며, 발렌시아 대성당(Valencia Cathedral), 토레스 데 세라노스(Torres de Serranos), 플라자 데 라 레이나(Plaza de la Reina)도 구시가지를 통해 도보 10~15분 거리에 모두 있습니다.
   - q: 건물이 완전히 실내여서 비 오는 날에도 방문하기 좋은가요?
@@ -30,7 +30,7 @@ faq:
 
 ## 가는 방법
 
-라 론하는 시우타트 베야(Ciutat Vella)의 중심부, 메르카도 센트랄(Mercado Central)과 마주보는 플라자 델 메르카도(Plaza del Mercado)에 위치하며, 토레스 데 세라노스(Torres de Serranos)와 대성당(Cathedral)에서도 걸어서 가까운 거리입니다. 가장 가까운 지하철역은 하티바(Xàtiva)역(3, 5, 7, 9호선)으로 도보 약 10분 거리이지만, 대부분의 방문객은 플라자 델 아윤타미엔토(Plaza del Ayuntamiento)나 플라자 데 라 레이나(Plaza de la Reina)에서 도보로 이동하며, 두 곳 모두 구시가지의 좁은 골목을 지나 약 8\~10분 거리입니다. 시우타트 베야 어디에 묵고 있든 걸어서 충분히 올 수 있습니다.
+라 론하는 시우타트 베야(Ciutat Vella)의 중심부, 메르카도 센트랄(Mercado Central)과 마주보는 플라자 델 메르카도(Plaza del Mercado)에 위치하며, 토레스 데 세라노스(Torres de Serranos)와 대성당(Cathedral)에서도 걸어서 가까운 거리입니다. 가장 가까운 지하철역은 하티바(Xàtiva)역(3, 5, 9호선)으로 도보 약 10분 거리이지만, 대부분의 방문객은 플라자 델 아윤타미엔토(Plaza del Ayuntamiento)나 플라자 데 라 레이나(Plaza de la Reina)에서 도보로 이동하며, 두 곳 모두 구시가지의 좁은 골목을 지나 약 8\~10분 거리입니다. 시우타트 베야 어디에 묵고 있든 걸어서 충분히 올 수 있습니다.
 
 ## 언제 가야 할까
 

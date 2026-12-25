@@ -1,13 +1,13 @@
 ---
 lang: ja
 slug: boston-boston-tea-party-ships-museum
-srcHash: '141ac31e1fee'
+srcHash: '02bd20d03b3c'
 title: ボストン茶会事件船&博物館(Boston Tea Party Ships & Museum):旅行ガイド
 description: ボストン茶会事件船&博物館(Boston Tea Party Ships & Museum)の見学には60〜90分を見ておきましょう。サウスステーション(South Station)のすぐ裏手、フォートポイント・チャンネル(Fort Point Channel)沿いの306 Congress Stに係留されています。
 quickAnswer: ボストン茶会事件船&博物館(Boston Tea Party Ships & Museum)の見学には60〜90分を見ておきましょう。サウスステーション(South Station)のすぐ裏手、フォートポイント・チャンネル(Fort Point Channel)沿いの306 Congress Stに係留されています。俳優によるパフォーマンス、短編映画の上映、復元された18世紀の帆船2隻、そしてティールームまでを含む、時間指定制のガイド付き体験なので、事前にオンラインで枠を予約しておきましょう。ここはボストンで最も人気の高い観光スポットのひとつで、週末の昼どきの枠は売り切れることもあります。開館直後、もしくは午後遅めの時間に訪れると、団体ツアー客による混雑のピークを避けられます。
 faq:
   - q: ボストン茶会事件船&博物館(Boston Tea Party Ships & Museum)へ公共交通機関で行くにはどうすればいいですか?
-    a: レッドライン(Red Line)(もしくはシルバーライン(Silver Line)/オレンジライン(Orange Line))でサウスステーション(South Station)まで行き、そこからコングレス・ストリート・ブリッジ(Congress Street Bridge)沿いの306 Congress Stまで徒歩約5分です。
+    a: レッドライン(Red Line)またはシルバーライン(Silver Line)でサウスステーション(South Station)まで行きます。オレンジライン(Orange Line)からはダウンタウン・クロッシング駅でレッドラインに乗り換えます。そこからコングレス・ストリート・ブリッジ(Congress Street Bridge)沿いの306 Congress Stまで徒歩約5分です。
   - q: 見学にはどのくらいの時間を見ておけばいいですか?
     a: 60〜90分を見込んでおきましょう。導入映像、船上での再現劇、展示、ティールームという決まった流れに沿って進むガイド付き体験であり、さっと見て回れるものではありません。
   - q: チケットは事前予約が必要ですか?
@@ -28,7 +28,7 @@ faq:
 
 ## アクセス方法
 
-博物館は306 Congress St、フォートポイント・チャンネル(Fort Point Channel)にかかるコングレス・ストリート・ブリッジ(Congress Street Bridge)沿いにあり、サウスステーション(South Station)から徒歩5分です。サウスステーションにはレッドライン(Red Line)のほか、アムトラック(Amtrak)や近郊列車も乗り入れています。シルバーライン(Silver Line)やオレンジライン(Orange Line)を利用する場合も、サウスステーションが最も便利な起点となります。
+博物館は306 Congress St、フォートポイント・チャンネル(Fort Point Channel)にかかるコングレス・ストリート・ブリッジ(Congress Street Bridge)沿いにあり、サウスステーション(South Station)から徒歩5分です。サウスステーションにはレッドライン(Red Line)とシルバーライン(Silver Line)のほか、アムトラック(Amtrak)や近郊列車も乗り入れています。オレンジライン(Orange Line)からはダウンタウン・クロッシング駅でレッドラインに乗り換えます。
 
 フリーダム・トレイル(Freedom Trail)やファニュエル・ホール(Faneuil Hall)からは、グリーンウェイ(Greenway)沿いに南へ平坦な道を15〜20分ほど歩けば到着します。専用駐車場はないため、車で来る場合はサウスステーションやシーポート(Seaport)周辺の駐車場を利用するのが現実的です。
 

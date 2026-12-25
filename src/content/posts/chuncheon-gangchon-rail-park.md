@@ -69,12 +69,12 @@ faq:
   - q: Do I need to book in advance?
     a: Yes, departures run on fixed time slots that can sell out, especially on weekends and during autumn foliage season, so reserve online or by phone ahead of your visit.
   - q: How do I get to Gangchon Rail Park from Seoul?
-    a: Take the ITX-Cheongchun train on the Gyeongchun Line from Yongsan or Cheongnyangni to Gangchon or Gimyujeong Station (just over an hour), then a short taxi ride to the park entrance in Sindong-myeon.
+    a: Take a regular Gyeongchun Line train to Gimyujeong Station, which is a few minutes' walk from the rail bikes. The faster ITX-Cheongchun from Yongsan or Cheongnyangni doesn't stop there, so change to a regular train at Gangchon or Namchuncheon.
   - q: What else is nearby?
     a: Gangchon town has cafés and restaurants for a post-ride lunch, and the area's rail-trail paths and riverside scenery make for an easy extension of the visit before heading back into central Chuncheon.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-01'
+updatedDate: '2026-12-25'
 ---
 The first thing you notice as you approach the platform at Gimyujeong-ro is the old railbed itself, rusted signal posts and a narrow-gauge track that once carried commuter trains through Gangwon-do's hills, now fitted with rows of pastel-colored four-seat pedal carts. This is Gangchon Rail Park, built on a decommissioned stretch of the Gyeongchun Line, and its whole appeal is simple: you climb into a rail bike, push off, and coast through a landscape of pine-covered slopes and the wide, slow curve of the Bukhan River without a steering wheel or any real physical strain, since the track does most of the navigating for you.
 
@@ -84,9 +84,9 @@ It's this contrast (dark tunnel, then a sudden flood of light and water) that pe
 
 ## Getting there
 
-Gangchon Rail Park sits in Sindong-myeon, a short distance outside central Chuncheon, and is most easily reached by taxi or a short drive from Gangchon or Gimyujeong stations on Seoul's Gyeongchun Line (ITX-Cheongchun trains run direct from Yongsan and Cheongnyangni in Seoul, taking a little over an hour). Many visitors combine the trip with a day out from Seoul, treating the rail bike ride as the anchor activity before exploring nearby Chuncheon proper.
+Gangchon Rail Park sits in Sindong-myeon, a short distance outside central Chuncheon, a few minutes' walk from Gimyujeong Station on the Gyeongchun Line. The faster ITX-Cheongchun trains from Yongsan and Cheongnyangni in Seoul take a little over an hour but don't stop at Gimyujeong, so change to a regular train at Gangchon or Namchuncheon. Many visitors combine the trip with a day out from Seoul, treating the rail bike ride as the anchor activity before exploring nearby Chuncheon proper.
 
-If you're coming without a car, taxis from Gangchon Station are inexpensive and quick, and some visitors rent bicycles nearby to explore the surrounding Gangchon rail-trail area afterward.
+If you ride the ITX as far as Gangchon Station, taxis from there are inexpensive and quick too, and some visitors rent bicycles nearby to explore the surrounding Gangchon rail-trail area afterward.
 
 ## What to expect on site
 

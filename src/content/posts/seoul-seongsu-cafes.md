@@ -25,9 +25,10 @@ faq:
   - q: What should I actually order or look for?
     a: Look for independent specialty roasters doing on-site roasting rather than chain coffee, plus dessert-forward menus with elaborate cakes and soft serve. Many multi-floor cafes have a rooftop or terrace worth asking about.
   - q: What else is nearby if I want to extend the trip?
-    a: Seoul Forest Park is a short walk away for a green-space break, and Konkuk University area is a few stops further on Line 2 for nightlife and student food if you want a change of pace.
+    a: Seoul Forest Park is a short walk away for a green-space break, and Konkuk University area is one stop further on Line 2 for nightlife and student food if you want a change of pace.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-25'
 ---
 ## Why Seongsu Became Seoul's Cafe District
 
@@ -53,6 +54,6 @@ Weekday mornings tend to be quieter, before lunch crowds and after-work groups a
 
 ## Nearby and Practical Tips
 
-Seongsu connects easily to other river-adjacent districts: Konkuk University area (Line 2, a few stops away) has more nightlife and student-focused food if you want a contrast after an afternoon of cafes. Because many Seongsu cafes are converted industrial buildings, accessibility can be inconsistent, narrow doorways, steps, and lofted seating are common, so travelers with mobility concerns may want to check photos or call ahead.
+Seongsu connects easily to other river-adjacent districts: Konkuk University area (Line 2, one stop away) has more nightlife and student-focused food if you want a contrast after an afternoon of cafes. Because many Seongsu cafes are converted industrial buildings, accessibility can be inconsistent, narrow doorways, steps, and lofted seating are common, so travelers with mobility concerns may want to check photos or call ahead.
 
 Cash is rarely needed; card and mobile payment are standard across Seoul cafes. Finally, treat Seongsu as a grazing itinerary rather than a single stop, pick one cafe for a proper sit-down coffee and pastry, then walk the surrounding blocks for architecture and window displays rather than trying to order at every stop.

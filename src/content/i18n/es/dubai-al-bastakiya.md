@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: dubai-al-bastakiya
-srcHash: 'eb24514f1144'
+srcHash: '90d8ba118517'
 title: 'Al Bastakiya: guía de viaje de Dubái (4.6★)'
-description: 'A pocos minutos a pie de la estación de metro Al Fahidi, en la Línea Verde, se encuentra Al Bastakiya, el antiguo barrio de las torres de viento de Al Fahidi, en Bur Dubái. 4.6★ (260 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: Al Bastakiya, el antiguo barrio de las torres de viento de Al Fahidi, se halla en Bur Dubái, a pocos minutos a pie de la estación de metro Al Fahidi, en la Línea Verde. Conviene reservarle entre una y dos horas. La mejor época va de noviembre a marzo; en verano, es preferible ir a primera hora de la mañana o al final de la tarde. Después, lo ideal es cruzar la Ría de Dubái (Dubai Creek) en abra hasta los zocos de Deira.
+description: 'A unos 10 minutos a pie de la estación de metro Sharaf DG, antes llamada Al Fahidi, en la Línea Verde, se encuentra Al Bastakiya, el antiguo barrio de las torres de viento de Al Fahidi, en Bur Dubái. 4.6★ (260 reseñas): opiniones de los visitantes, horarios y consejos.'
+quickAnswer: Al Bastakiya, el antiguo barrio de las torres de viento de Al Fahidi, se halla en Bur Dubái, a unos 10 minutos a pie de la estación de metro Sharaf DG, antes llamada Al Fahidi, en la Línea Verde. Conviene reservarle entre una y dos horas. La mejor época va de noviembre a marzo; en verano, es preferible ir a primera hora de la mañana o al final de la tarde. Después, lo ideal es cruzar la Ría de Dubái (Dubai Creek) en abra hasta los zocos de Deira.
 faq:
   - q: ¿Cómo se llega a Al Bastakiya en metro?
-    a: Hay que tomar la Línea Verde hasta la estación Al Fahidi y caminar unos minutos hacia el norte, en dirección a la Ría de Dubái. El barrio ocupa la franja comprendida entre la calle Al Fahidi y el agua.
+    a: Hay que tomar la Línea Verde hasta la estación Sharaf DG, llamada Al Fahidi hasta 2020, y caminar unos 10 minutos hacia el norte, en dirección a la Ría de Dubái. El barrio ocupa la franja comprendida entre la calle Al Fahidi y el agua.
   - q: ¿Cuánto tiempo conviene dedicar a Al Bastakiya?
     a: Con una o dos horas basta para recorrer los callejones, visitar una galería y hacer una pausa en un café. Si además quiere cruzar en abra hasta los zocos de las especias y del oro de Deira, cuente con una o dos horas más.
   - q: ¿Cuál es la mejor época para visitarlo?
@@ -37,7 +37,7 @@ Cada mes de marzo, durante el Festival de Arte y Diseño Sikka, las casas y los 
 
 ## Cómo llegar al barrio de la ría
 
-La parada más cercana es la estación Al Fahidi, en la Línea Verde del metro. Basta con caminar unos minutos hacia el norte, en dirección a la ría, para llegar al borde del barrio. Los taxis dejan a los pasajeros a lo largo de la calle Al Fahidi.
+La parada más cercana es la estación Sharaf DG de la Línea Verde del metro, llamada Al Fahidi hasta 2020. Basta con caminar unos 10 minutos hacia el norte, en dirección a la ría, para llegar al borde del barrio. Los taxis dejan a los pasajeros a lo largo de la calle Al Fahidi.
 
 A partir de ahí, se puede seguir a pie:
 

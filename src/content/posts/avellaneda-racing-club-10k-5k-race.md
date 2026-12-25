@@ -29,7 +29,7 @@ faq:
   - q: Where does the race finish?
     a: All three distances (10km, 5km and 1km) finish at Estadio Presidente Perón. This is Racing Club's stadium, which locals call El Cilindro.
   - q: How do I get to Avellaneda from central Buenos Aires?
-    a: Take the Roca line from Constitución to Avellaneda station, which takes a few minutes, then walk to the stadium. Many city buses also cross the Pueyrredón bridge.
+    a: Take the Roca line from Constitución to Darío Santillán y Maximiliano Kosteki, the station many people still call Avellaneda. It takes a few minutes, and from there you walk to the stadium. Many city buses also cross the Pueyrredón bridge.
   - q: Can children take part?
     a: Yes. The 1km distance is the short option that families usually use for children and first-time runners.
   - q: What is near the stadium?
@@ -37,6 +37,7 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-02'
+updatedDate: '2026-12-25'
 ---
 ## A finish line inside El Cilindro
 
@@ -60,7 +61,7 @@ December is early summer in the Southern Hemisphere, and Buenos Aires mornings c
 
 Avellaneda is a separate municipality from Buenos Aires. It sits across the Riachuelo river from La Boca and Barracas, and the trip from the city centre is short.
 
-- **Train:** the Roca line runs from Constitución to Avellaneda station in a few minutes. From there the stadium is a walk through the town.
+- **Train:** the Roca line runs from Constitución to Darío Santillán y Maximiliano Kosteki, the former Avellaneda station, in a few minutes. From there the stadium is a walk through the town.
 - **Bus and car:** many colectivo (city bus) routes cross the Pueyrredón bridge into Avellaneda. On race morning, parking near the stadium is tight because the roads around it are closed for the course.
 - **Landmark:** Independiente's stadium, Estadio Libertadores de América, is only a couple of blocks from El Cilindro. Being able to see one club's ground from the other is the best-known fact about Avellaneda's derby rivalry.
 

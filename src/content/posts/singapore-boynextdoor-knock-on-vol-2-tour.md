@@ -43,7 +43,7 @@ eventVerifiedOn: '2026-12-01'
 eventOrganizer:
   name: iMe
   url: https://ime.co/blog/tour/boynextdoor-tour-knock-on-vol-2-in-singapore/
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-25'
 ---
 
 Kallang on a concert Saturday runs on two colours: the green-and-grey concrete of the stadium complex and the glow of a few thousand lightsticks waiting to be switched on. BoyNextDoor bring their 'Knock On Vol.2' tour to the **Singapore Indoor Stadium on January 23, 2027**. That's one night under the arena's pagoda-style roof, beside the Kallang Basin.
@@ -104,7 +104,7 @@ For a proper Singapore meal, **Old Airport Road Food Centre** is one of the city
 Kallang itself has few hotels. Most visiting fans stay along the Circle Line or East-West Line, since both run straight here.
 
 - **Bugis and City Hall:** a few stops away, with plenty of mid-range hotels
-- **Marina Bay / Promenade:** on the Circle Line, two stops from Stadium
+- **Promenade / Marina Bay:** on the Circle Line, two and four stops from Stadium
 - **Geylang and Lavender:** the budget-friendly end, close to Kallang MRT
 
 The MRT runs until around midnight. That usually covers the trip home after a Saturday show. Fans heading to Changi Airport the same night generally take a taxi rather than chase the last connecting train.

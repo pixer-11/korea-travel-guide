@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: philadelphia-independence-hall
-srcHash: '4b8ef986874a'
+srcHash: '503dbc5fd52e'
 title: '인디펜던스 홀: 필라델피아 여행 가이드 (4.7★)'
 description: 필라델피아 올드 시티(Old City)의 520 Chestnut St에 위치한 인디펜던스 홀은 매일 오전 9시부터 오후 5시까지 문을 열며, 인디펜던스 국립역사공원(Independence National Historical Park) 몰에서 가장 많은 사람이 찾는 곳입니다. 4.7★(리뷰 8,325개). 방문객들의 후기와 운영 시간, 방문 팁을 소개합니다.
 quickAnswer: 필라델피아 올드 시티(Old City)의 520 Chestnut St에 위치한 인디펜던스 홀은 매일 오전 9시부터 오후 5시까지 문을 열며, 인디펜던스 국립역사공원(Independence National Historical Park) 몰에서 가장 많은 사람이 찾는 곳입니다. 입장은 무료지만 시간대별 지정 티켓이 필요하므로, 평일 오전이나 주말 오전 11시 이전이 가장 한산한 시간대입니다. 주말 오전 11시부터 오후 4시 사이에는 광장 전체가 붐비니 피하는 것이 좋습니다. 내부에 들어가면 회의실(Assembly Room)을 도는 레인저 동반 투어에 45분에서 1시간 정도 시간을 잡아두시기 바랍니다.
@@ -13,7 +13,7 @@ faq:
   - q: 방문 시간은 얼마나 잡아야 하나요?
     a: 건물 내부를 도는 레인저 동반 투어는 보안 검색을 포함해 45분에서 1시간 정도 걸립니다. 근처의 리버티 벨과 콩그레스 홀까지 함께 둘러보실 계획이라면 1~2시간을 더 잡아두시기 바랍니다.
   - q: 대중교통으로는 어떻게 가나요?
-    a: SEPTA 마켓-프랭크퍼드 라인(Market-Frankford Line)의 마켓 이스트/5번가역(Market East / 5th Street station)에서 520 Chestnut St 입구까지 걸어서 약 5분 거리입니다.
+    a: L로 표시되는 SEPTA 마켓-프랭크퍼드 라인(Market-Frankford Line)의 5번가/인디펜던스 홀역(5th Street/Independence Hall)에서 520 Chestnut St 입구까지 걸어서 약 5분 거리입니다.
   - q: 근처에 함께 둘러보면 좋은 곳은 어디인가요?
     a: 리버티 벨 센터(Liberty Bell Center)는 광장 바로 맞은편에 있으며, 콩그레스 홀(Congress Hall)과 올드 시티 홀(Old City Hall), 국립헌법센터(National Constitution Center)도 모두 걸어서 10분 이내 거리에 있습니다.
 ---
@@ -41,7 +41,7 @@ faq:
 
 ## 주변 건물들 사이에서 위치 파악하기
 
-인디펜던스 홀은 인디펜던스 국립역사공원 서쪽 끝에 자리 잡고 있는데, 주변 건물들과 헷갈리기 쉽습니다. 리버티 벨 센터(Liberty Bell Center)는 광장 바로 북쪽 건너편에 있으며, 이곳은 별도의 무료 시간대 지정 입장 줄을 따로 운영합니다. 콩그레스 홀(Congress Hall)과 올드 시티 홀(Old City Hall)이 인디펜던스 홀 양옆에 자리하고 있는데, 메인 투어를 마친 뒤 5분씩만 둘러봐도 충분히 볼 만합니다. 이 일대는 모두 걸어서 다닐 수 있으며, SEPTA 마켓-프랭크퍼드 라인(Market-Frankford Line)의 마켓 이스트/5번가역(Market East / 5th Street station)에서 남쪽으로 약 5분만 걸으면 도착합니다.
+인디펜던스 홀은 인디펜던스 국립역사공원 서쪽 끝에 자리 잡고 있는데, 주변 건물들과 헷갈리기 쉽습니다. 리버티 벨 센터(Liberty Bell Center)는 광장 바로 북쪽 건너편에 있으며, 이곳은 별도의 무료 시간대 지정 입장 줄을 따로 운영합니다. 콩그레스 홀(Congress Hall)과 올드 시티 홀(Old City Hall)이 인디펜던스 홀 양옆에 자리하고 있는데, 메인 투어를 마친 뒤 5분씩만 둘러봐도 충분히 볼 만합니다. 이 일대는 모두 걸어서 다닐 수 있으며, SEPTA 마켓-프랭크퍼드 라인(Market-Frankford Line, L)의 5번가/인디펜던스 홀역(5th Street/Independence Hall)에서 남쪽으로 약 5분만 걸으면 도착합니다.
 
 ## 실제 논의가 벌어졌던 그 자리에 서보기
 

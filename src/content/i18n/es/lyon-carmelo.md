@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: lyon-carmelo
-srcHash: '0a835d365c66'
+srcHash: '9fdf90cfefe8'
 title: 'Carmelo: Dónde comer en Lyon'
 description: Carmelo es un restaurante italiano en Rue Neuve, en el primer distrito de Lyon (Presqu'île), a pocos minutos a pie del Hôtel de Ville y la zona de Terreaux, conocido por sus generosas pastas y sus salas coloridas y cálidamente abarrotadas.
 quickAnswer: Carmelo es un restaurante italiano en Rue Neuve, en el primer distrito de Lyon (Presqu'île), a pocos minutos a pie del Hôtel de Ville y la zona de Terreaux, conocido por sus generosas pastas y sus salas coloridas y cálidamente abarrotadas. Es extremadamente popular y funciona en dos turnos de servicio —almuerzo de 11:45 a 14:00 (15:15 los fines de semana) y cena de 18:15 a 22:15 (22:45 los viernes y sábados)—, así que el verdadero truco está en ir justo a la apertura o reservar con antelación, en lugar de intentar encontrar una hora realmente tranquila, especialmente los fines de semana por la tarde y por la noche.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Necesito reserva para ir a Carmelo?
     a: 'Es muy recomendable, sobre todo para la cena y cualquier horario de fin de semana: el restaurante está lleno tanto en el servicio de almuerzo como en el de cena, y quienes llegan sin reserva pueden encontrarse con espera, en particular desde el mediodía en adelante los sábados y domingos.'
   - q: ¿Cuál es la estación de metro más cercana a Carmelo?
-    a: Hôtel de Ville - Louis Pradel, en la Línea A, está a unos 5 minutos a pie; Cordeliers (Líneas A y C) queda a una distancia similarmente corta si vienes desde el extremo sur de la Presqu'île.
+    a: Hôtel de Ville - Louis Pradel (Líneas A y C) está a unos 5 minutos a pie; Cordeliers (Línea A) queda a una distancia similarmente corta si vienes desde el extremo sur de la Presqu'île.
   - q: ¿Hay algún momento tranquilo para ir?
     a: 'En realidad no: el restaurante se mantiene concurrido durante sus dos turnos de servicio, el almuerzo (11:45–14:00, o hasta las 15:15 los fines de semana) y la cena (18:15–22:15, más tarde los viernes y sábados). Tu mejor opción para una espera más corta es llegar justo a la apertura, a las 11:45, en lugar de confiar en encontrar un momento de calma más tarde.'
   - q: ¿Cuánto debería presupuestar para una comida?
@@ -26,7 +26,7 @@ Se siente más Little Italy que bouchon lyonés, y ese es justamente el punto: e
 
 ## Cómo llegar
 
-Carmelo está en el 7 Rue Neuve, en el primer distrito de Lyon, justo en el entramado de calles peatonales detrás de la Place des Terreaux. La parada de metro más cercana es Hôtel de Ville - Louis Pradel (Línea A), a unos 5 minutos a pie; Cordeliers (Líneas A y C) funciona casi igual de bien. Si vienes desde Vieux Lyon o Fourvière, es una caminata fácil de 15 minutos cruzando el Saona, y una buena excusa para pasar por el Musée des Beaux-Arts y la fuente de Terreaux en el camino.
+Carmelo está en el 7 Rue Neuve, en el primer distrito de Lyon, justo en el entramado de calles peatonales detrás de la Place des Terreaux. Las paradas de metro más cercanas son Cordeliers (Línea A) y Hôtel de Ville - Louis Pradel (Líneas A y C), ambas a unos 5 minutos a pie. Si vienes desde Vieux Lyon o Fourvière, es una caminata fácil de 15 minutos cruzando el Saona, y una buena excusa para pasar por el Musée des Beaux-Arts y la fuente de Terreaux en el camino.
 
 Esta es la densa y caminable zona de la Presqu'île: no necesitarás coche, y aparcar aquí trae más problemas de los que vale la pena.
 

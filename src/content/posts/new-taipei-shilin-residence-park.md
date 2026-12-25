@@ -53,29 +53,18 @@ quickAnswer: >-
   Western gardens plus the former residence itself.
 faq:
   - q: How much does it cost to enter Shilin Residence Park?
-    a: >-
-      The garden areas are typically free to enter; the former residence
-      building may charge a small admission fee. Prices can change, so check
-      signage at the entrance on arrival.
+    a: The garden areas are typically free to enter; the former residence building may charge a small admission fee. Prices can change, so check signage at the entrance on arrival.
   - q: What's the closest MRT station to Shilin Residence Park?
-    a: >-
-      Shilin Station on the Red Line (Tamsui-Xinbeitou line) is closest, about a
-      15-20 minute walk from the entrance.
+    a: Shilin Station on the Red Line (Tamsui-Xinyi Line) is closest, about a 10-minute walk from the entrance.
   - q: When is the best time to visit for fewer crowds?
-    a: >-
-      Weekday mornings shortly after the 8am opening are calmest, before tour
-      groups and school trips typically arrive later in the day.
+    a: Weekday mornings shortly after the 8am opening are calmest, before tour groups and school trips typically arrive later in the day.
   - q: How long should I plan to spend here?
-    a: >-
-      Most visitors spend 45-90 minutes covering both gardens and a walk through
-      the former residence.
+    a: Most visitors spend 45-90 minutes covering both gardens and a walk through the former residence.
   - q: What's the best season to see the roses?
-    a: >-
-      Spring, roughly March through May, is when the rose garden is in full
-      bloom, though it's also the park's busiest season.
+    a: Spring, roughly March through May, is when the rose garden is in full bloom, though it's also the park's busiest season.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-23'
+updatedDate: '2026-12-25'
 ---
 
 ## Why go
@@ -86,7 +75,7 @@ The grounds split into two distinct moods. On one side, a formal Western-style g
 
 ## Getting there
 
-The park sits in Shilin District, on Zhongshan North Road Section 5, tucked down a lane near the Shilin Official Residence complex. The closest MRT stop is Shilin Station on the Red Line (Tamsui-Xinbeitou line), from there it's roughly a 15-20 minute walk, or a short bus ride heading toward the residence area.
+The park sits in Shilin District, on Zhongshan North Road Section 5, tucked down a lane near the Shilin Official Residence complex. The closest MRT stop is Shilin Station on the Red Line (Tamsui-Xinyi Line), and from there it's roughly a 10-minute walk.
 
 Many visitors combine this with a trip to the nearby Taipei Fine Arts Museum or the Shilin Night Market, both within reasonable distance. If you're coming from central Taipei, factor in the walk or a quick taxi from the station rather than relying purely on foot traffic signs, which can be sparse.
 

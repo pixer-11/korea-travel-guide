@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: madrid-mache
-srcHash: '608155a6fbc0'
+srcHash: '128ad3910733'
 title: 'Maché: guía de viaje de Madrid'
 description: Maché es un restaurante y coctelería del Barrio de las Letras de Madrid que combina raíces de la cocina española con sabores internacionales y que, las noches de fin de semana, se transforma en un bar con música en vivo.
 quickAnswer: Maché es un restaurante y coctelería del Barrio de las Letras de Madrid que combina raíces de la cocina española con sabores internacionales y que, las noches de fin de semana, se transforma en un bar con música en vivo. Conviene plantearlo como un plan que empieza con la cena y deriva en copas, más que como una comida rápida; si se quiere mesa antes de que el local se llene para la música, es mejor reservar con antelación. Antes de ir, conviene confirmar directamente con Maché el horario y la política de reservas vigentes, ya que ambos pueden variar según la temporada.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Hay música en vivo todas las noches?
     a: La animada coctelería ofrece música en vivo específicamente los fines de semana; entre semana el ambiente suele ser más tranquilo y parecido al de un restaurante. Conviene confirmar el horario vigente directamente con Maché antes de ir.
   - q: ¿Cómo se llega en metro?
-    a: Las estaciones más cercanas son Sevilla y Antón Martín, en la Línea 2, aunque Sol (Líneas 1, 2 y 3) también queda a poca distancia caminando si se viene de otra zona del centro de Madrid.
+    a: Las estaciones más cercanas son Antón Martín (Línea 1) y Sevilla (Línea 2), aunque Sol (Líneas 1, 2 y 3) también queda a poca distancia caminando si se viene de otra zona del centro de Madrid.
 ---
 
 ## Qué lugar ocupa Maché en el Barrio de las Letras
@@ -54,9 +54,9 @@ Al tratarse de un local que está ahora mismo de moda, detalles como el horario 
 
 ## Cómo llegar
 
-Al Barrio de las Letras se llega mejor a pie o en metro. Las estaciones de Sevilla y Antón Martín (Línea 2) están a poca distancia caminando del barrio, al igual que Sol (Líneas 1, 2 y 3) para quien venga de zonas más alejadas. Las calles estrechas de la zona no están pensadas para circular en coche, así que conviene contar con recorrer a pie el último tramo, sea cual sea el medio de transporte utilizado.
+Al Barrio de las Letras se llega mejor a pie o en metro. Las estaciones de Sevilla (Línea 2) y Antón Martín (Línea 1) están a poca distancia caminando del barrio, al igual que Sol (Líneas 1, 2 y 3) para quien venga de zonas más alejadas. Las calles estrechas de la zona no están pensadas para circular en coche, así que conviene contar con recorrer a pie el último tramo, sea cual sea el medio de transporte utilizado.
 
-Dada la densidad del barrio, merece la pena combinar la visita a Maché con un paseo más amplio: la Plaza Santa Ana para tomar algo antes de cenar, y los museos del Prado y Reina Sofía, a poca distancia caminando hacia el sur, para quien vaya a pasar el día entero en la zona.
+Dada la densidad del barrio, merece la pena combinar la visita a Maché con un paseo más amplio: la Plaza Santa Ana para tomar algo antes de cenar, y los museos del Prado, a poca distancia hacia el este, y Reina Sofía, hacia el sur, para quien vaya a pasar el día entero en la zona.
 
 ## Pedir y pagar la cuenta
 

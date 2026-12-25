@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kolkata-eco-park
-srcHash: 'bd9b9e4ac168'
+srcHash: '1829c540f16e'
 title: 'Eco Park: Guía de Viaje de Calcuta (4.5★)'
 description: 'Eco Park (oficialmente Prakriti Tirtha), en New Town, es el parque urbano más grande de Calcuta: 480 acres de lagos, jardines, senderos para paseos en bote y ciclismo, además de réplicas en miniatura de monumentos del mundo. 4.5★ (183,410 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: 'Eco Park (oficialmente Prakriti Tirtha), en New Town, es el parque urbano más grande de Calcuta: 480 acres de lagos, jardines, senderos para paseos en bote y ciclismo, además de réplicas en miniatura de monumentos del mundo. Permanece cerrado los lunes; el resto de la semana abre de 12:30 a 8:30pm (los domingos desde el mediodía). Conviene llegar justo a la apertura o después de las 6pm para evitar las mayores aglomeraciones del fin de semana.'
@@ -9,7 +9,7 @@ faq:
   - q: ¿Eco Park abre los lunes?
     a: No, permanece cerrado todos los lunes. De martes a sábado abre de 12:30 a 8:30pm, y los domingos de 12:00 a 8:30pm.
   - q: ¿Cómo se llega a Eco Park sin coche?
-    a: Se puede tomar la Línea Naranja del Metro de Calcuta (Línea 6) hasta la estación Eco Park, que se encuentra justo cerca de la entrada principal, en New Town.
+    a: Se puede tomar la Línea Verde hasta Salt Lake Sector V y recorrer los últimos 7 km aproximadamente en taxi o en un vehículo solicitado por aplicación. La estación Eco Park de la Línea Naranja ya está construida, pero a finales de 2026 aún no se había inaugurado.
   - q: ¿Cuánto tiempo conviene reservar para la visita?
     a: Con dos o tres horas se recorren el lago principal y los jardines; conviene calcular cerca de cuatro horas si además se quiere pasear en bote, andar en bicicleta y visitar las réplicas de las Siete Maravillas.
   - q: ¿Cuándo hay menos aglomeración?
@@ -30,7 +30,7 @@ Las familias extienden mantas sobre el pasto, las parejas alquilan botes de peda
 
 Eco Park se ubica sobre Major Arterial Road, en New Town, en el extremo oriental de Calcuta, y se llega fácilmente desde el centro de la ciudad en coche o en taxi por aplicación en 45 minutos a una hora, según el tráfico.
 
-El punto de referencia más útil es la estación de metro Eco Park de New Town, sobre la Línea Naranja del Metro de Calcuta (Línea 6), que conecta directamente con la zona de la entrada principal del parque. Es, con diferencia, la forma más sencilla de llegar si se quiere evitar los problemas de estacionamiento.
+Cerca del parque se ha construido la estación de metro Eco Park de la Línea Naranja, pero a finales de 2026 aún no se había inaugurado, así que conviene comprobar si ya está abierta antes de contar con ella. Hasta que los trenes paren allí, se puede tomar la Línea Verde hasta Salt Lake Sector V y recorrer los últimos 7 km aproximadamente en taxi o en un vehículo solicitado por aplicación.
 
 Los autobuses que circulan por Major Arterial Road también paran cerca del parque. Para quienes llegan desde el aeropuerto, el desvío es notablemente corto, de apenas 20 a 25 minutos, lo que convierte a Eco Park en una parada lógica antes o después de un vuelo.
 

@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: kolkata-howrah-bridge
-srcHash: '68241d99ddb7'
+srcHash: '4e1961cdcc00'
 title: 'Puente Howrah: Guía de viaje de Calcuta (4.6★)'
 description: 'El puente Howrah es el icónico puente cantilever de Calcuta, construido en 1943 sobre el río Hooghly, abierto las 24 horas y que se disfruta mejor al amanecer o desde un ferry fluvial que a pie entre el tráfico. 4.6★ (137,055 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El puente Howrah es el icónico puente cantilever de Calcuta, construido en 1943 sobre el río Hooghly, abierto las 24 horas y que se disfruta mejor al amanecer o desde un ferry fluvial que a pie entre el tráfico. Es un lugar sumamente visitado, así que los fines de semana durante el día (con mayor afluencia aproximadamente de 9am a 10pm) es cuando hay más gente. Dedícale entre 30 y 60 minutos, más si añades un paseo en barco o una caminata por el mercado de flores de Mullick Ghat, justo debajo del puente.
 faq:
   - q: ¿Cómo llego al puente Howrah en transporte público?
-    a: Toma la Línea Azul del metro de Calcuta (Kolkata Metro) hasta la estación de Mahakaran y camina unos minutos hasta el extremo este del puente, o llega en tren a la estación de Howrah, que se encuentra justo en el extremo occidental del puente.
+    a: Toma la Línea Verde del metro de Calcuta (Kolkata Metro) hasta Howrah, junto a la estación de tren al pie del extremo occidental del puente. Desde el lado de la ciudad, baja en Mahakaran, en la misma línea, y camina entre 20 y 25 minutos hasta el extremo oriental.
   - q: ¿Cuál es el mejor momento para visitarlo y evitar las multitudes?
     a: Los fines de semana se llena aproximadamente entre las 9am y las 10pm, así que procura ir a primera hora de la mañana, justo después del amanecer, o al anochecer, para una visita más tranquila y con mejor ambiente.
   - q: ¿Puedo tomar fotos en el puente?
@@ -42,7 +42,7 @@ Los ferris avanzan a motor sobre las aguas marrones, y sus bocinas se suman al b
 
 El puente Howrah se ubica entre la estación de trenes de Howrah y la zona de Burrabazar de Calcuta, conectado por BBD Bagh y MG Road en el lado de la ciudad.
 
-La parada de metro más cercana es Mahakaran, en la Línea Azul (Línea 1) del metro de Calcuta, a poca distancia a pie o en rickshaw del extremo este del puente. Si llegas en tren, la propia estación de Howrah se encuentra justo en el extremo occidental del puente.
+La parada de metro más cercana es Howrah, en la Línea Verde (Línea 2) del metro de Calcuta, junto a la estación de tren al pie del extremo occidental del puente, donde también llegan los trenes de larga distancia. Del lado de la ciudad, Mahakaran, en la misma línea, queda a entre 20 y 25 minutos a pie del extremo oriental.
 
 Los taxis y las apps de transporte pueden dejarte cerca de cualquiera de los dos extremos, aunque, por la congestión del tráfico, suele ser más rápido caminar el último tramo.
 

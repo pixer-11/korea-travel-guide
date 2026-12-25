@@ -1,9 +1,6 @@
 ---
 title: 'CHAMI - Specialty Coffee Roaster - Nara, JAPAN: Travel Guide'
-description: >-
-  CHAMI is a specialty coffee roaster in Nara's old town, a short walk from Nara
-  Park and Yanagi-Chaya Station, known for single-origin pour-overs and a
-  minimalist, design-forward space.
+description: CHAMI is a specialty coffee roaster in Nara's old town, a short walk from Kintetsu Nara Station and Nara Park, known for single-origin pour-overs and a minimalist, design-forward space.
 country: Japan
 region: Nara
 category: trendy
@@ -64,16 +61,10 @@ place:
 tags:
   - nara
   - trendy cafe
-quickAnswer: >-
-  CHAMI is a specialty coffee roaster in Nara's old town, a short walk from Nara
-  Park and Yanagi-Chaya Station, known for single-origin pour-overs and a
-  minimalist, design-forward space. Go on a weekday morning to avoid queues,
-  budget 30-45 minutes, and pair it with a stroll through the nearby Naramachi
-  merchant district. Cash and card are typically both accepted, but confirm
-  hours before visiting since roasters occasionally close for roasting days.
+quickAnswer: CHAMI is a specialty coffee roaster in Nara's old town, a short walk from Kintetsu Nara Station and Nara Park, known for single-origin pour-overs and a minimalist, design-forward space. Go on a weekday morning to avoid queues, budget 30-45 minutes, and pair it with a stroll through the nearby Naramachi merchant district. Cash and card are typically both accepted, but confirm hours before visiting since roasters occasionally close for roasting days.
 faq:
   - q: How do I get to CHAMI from central Nara?
-    a: Walk about 15-20 minutes from Kintetsu Nara Station through the Naramachi old town, or use Yanagi-Chaya Station on the Kintetsu line, which sits a bit closer to the address at 6-2 Tsunofurishinyachō.
+    a: Walk about 5 minutes from Kintetsu Nara Station to 6-2 Tsunofurishinyachō. From JR Nara Station it's 10 to 15 minutes.
   - q: How much time should I budget for a visit?
     a: Around 30-45 minutes if you're sitting down for a pour-over and chatting about bean origins; 10-15 minutes if you're grabbing an espresso to go or just buying roasted beans.
   - q: Is CHAMI easy to combine with temple sightseeing?
@@ -83,7 +74,7 @@ faq:
   - q: Can I buy the coffee beans to take home?
     a: As a roaster, CHAMI typically sells bagged beans of its rotating single-origin selection, making it a good spot to pick up a distinctive souvenir. Bring a bag or tote if you plan to buy some.
 aiGenerated: true
-updatedDate: '2026-12-21'
+updatedDate: '2026-12-25'
 ---
 
 ## Why CHAMI stands out
@@ -94,7 +85,7 @@ The appeal isn't just the coffee itself but the setting: an airy, architecturall
 
 ## Getting there
 
-CHAMI sits at 6-2 Tsunofurishinyachō in Nara, in the historic Naramachi area south of Nara Park. The closest station is Kintetsu Nara Station, from which it's a walk of roughly 15-20 minutes through the old town streets, a pleasant route past traditional wooden houses, small shrines, and craft shops. Alternatively, Yanagi-Chaya Station on the Kintetsu line is closer for some visitors coming from Osaka direction, also within a comfortable walking distance.
+CHAMI sits at 6-2 Tsunofurishinyachō in Nara, between Kintetsu Nara Station and the historic Naramachi area, with its traditional wooden houses, small shrines and craft shops. Kintetsu Nara Station is about 5 minutes away on foot, JR Nara Station 10 to 15.
 
 If you're combining this with a temple day, it's an easy add-on: Nara Park, Todai-ji, and Kasuga Taisha are all within a 20-30 minute walk or a short taxi ride, making CHAMI a natural coffee stop before or after the main sightseeing loop. Renting a bicycle from one of the shops near Kintetsu Nara Station is also a popular way to cover both the temples and Naramachi in one day.
 

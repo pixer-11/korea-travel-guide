@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: shanghai-china-international-import-expo-ciie
-srcHash: '4e3d2e5a12cb'
+srcHash: '1646e416c933'
 title: 'Exposición Internacional de Importaciones de China (CIIE): fechas, entradas y sede (Shanghái)'
 description: Para la novena Exposición Internacional de Importaciones de China (CIIE) se anunciaron las fechas del 5 al 10 de noviembre de 2026, en el Centro Nacional de Exposiciones y Convenciones de Shanghái, situado en el distrito de Qingpu.
 quickAnswer: 'Las fechas anunciadas para la novena Exposición Internacional de Importaciones de China (CIIE) eran del 5 al 10 de noviembre de 2026. La sede era el Centro Nacional de Exposiciones y Convenciones (National Exhibition and Convention Center, NECC), en el distrito shanghainés de Qingpu, junto al nudo de transportes de Hongqiao. Se trata de una feria comercial que organizan el Ministerio de Comercio y el Gobierno Municipal de Shanghái. No había venta de entradas en taquilla: para acceder hacía falta un registro previo con nombre real.'
@@ -15,7 +15,7 @@ faq:
   - q: ¿Cuánto tiempo hacía falta para recorrer la CIIE?
     a: Los compradores serios solían dedicarle dos o tres días, porque el complejo en forma de trébol de cuatro hojas es inmenso. Quienes disponían de una sola jornada se centraban normalmente en una o dos áreas expositivas y llevaban las reuniones concertadas de antemano en lugar de deambular.
   - q: ¿Qué más hay cerca del recinto?
-    a: El pueblo de canales de Zhujiajiao está también en el distrito de Qingpu y se presta a una excursión de media jornada. En el extremo oriental de la línea 2 del metro se llega al Bund, a Lujiazui y al Jardín Yu.
+    a: El pueblo de canales de Zhujiajiao está también en el distrito de Qingpu y se presta a una excursión de media jornada. Para llegar al Bund y a Lujiazui, se puede tomar la línea 2 del metro directamente hacia el este hasta el centro. El Jardín Yu queda a un corto paseo del Bund.
 ---
 
 ## Seis días bajo un mismo techo para venderle al mercado chino

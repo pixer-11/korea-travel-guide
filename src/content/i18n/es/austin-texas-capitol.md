@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: austin-texas-capitol
-srcHash: '77acb0461ff3'
+srcHash: '884b14553bc9'
 title: 'Capitolio de Texas: guía de viaje de Austin (4.8★)'
 description: El Capitolio de Texas, situado en 1100 Congress Ave., abre todos los días (7am–8pm entre semana y 9am–8pm los fines de semana) y la entrada es gratuita. Con una valoración de 4.8★ (5,299 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: En 1100 Congress Ave. se encuentra el Capitolio de Texas, que abre todos los días (7am–8pm entre semana y 9am–8pm los fines de semana) y no cobra entrada. Puede pasear por los jardines, contemplar la cúpula desde el centro de la rotonda y recorrer las cámaras de Representantes y del Senado, ya sea por su cuenta o con una visita guiada gratuita. Le conviene llegar justo a la hora de apertura de un día laborable, antes de que aparezcan los grupos organizados y los autobuses escolares.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Para ver la rotonda y las cámaras bastan entre 45 minutos y una hora. Si además quiere recorrer los 22 acres de jardines y monumentos exteriores, necesitará más tiempo.
   - q: ¿Cómo se llega sin coche?
-    a: La línea roja (Red Line) de MetroRail le deja en Capitol Station, a pocas manzanas al este. También puede tomar alguna de las líneas de autobús del centro que circulan por Congress o por 11th Street.
+    a: Tome alguna de las líneas de autobús del centro que circulan por Congress o por 11th Street. La línea roja (Red Line) de MetroRail termina en Downtown Station, en 4th Street, a unos 15–20 minutos a pie al sur del Capitolio.
 ---
 
 ## Por qué ir
@@ -28,7 +28,7 @@ Si sube por Congress Avenue, lo primero que verá brillar al sol es la cúpula: 
 
 El Capitolio ocupa el extremo norte de la avenida, en 1100 Congress Ave., y se llega cómodamente a pie desde el centro de Austin.
 
-- Desde Capitol Station, en la línea roja (Red Line) de MetroRail, solo hay unas pocas manzanas hacia el este
+- La línea roja (Red Line) de MetroRail termina en Downtown Station, en 4th Street, a unos 15–20 minutos a pie al sur del Capitolio
 - Varias líneas de autobús del centro tienen parada en Congress o en 11th Street
 - Hay aparcamiento en la calle con parquímetro, aunque se llena enseguida; para visitantes existe un aparcamiento cubierto en la esquina de San Jacinto con 12th
 

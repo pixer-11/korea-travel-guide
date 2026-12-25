@@ -66,30 +66,18 @@ quickAnswer: >-
   midday-to-evening crowds.
 faq:
   - q: What are the opening hours?
-    a: >-
-      El Pueblo de Los Ángeles is open daily from 8:00 AM to 10:00 PM, with no
-      day-of-week variation.
+    a: El Pueblo de Los Ángeles is open daily from 8:00 AM to 10:00 PM, with no day-of-week variation.
   - q: How do I get there without a car?
-    a: >-
-      Take Metro Red, Purple, or Gold Line to Union Station, then walk about
-      five minutes south across Alameda Street to the plaza entrance.
+    a: Take the Metro A, B or D Line to Union Station, then walk about five minutes west across Alameda Street to the plaza entrance.
   - q: When is it quietest?
-    a: >-
-      Weekdays between 8am and 9am see the fewest visitors. On weekends, the
-      calmest window is 9pm to 10pm; avoid noon to 7pm on weekends, when crowds
-      peak.
+    a: Weekdays between 8am and 9am see the fewest visitors. On weekends, the calmest window is 9pm to 10pm; avoid noon to 7pm on weekends, when crowds peak.
   - q: Is there an admission fee?
-    a: >-
-      The monument, plaza, and Olvera Street are free to walk around. Small
-      museums like Avila Adobe are free or donation-based, though this can
-      change, so confirm current policy before visiting.
+    a: The monument, plaza, and Olvera Street are free to walk around. Small museums like Avila Adobe are free or donation-based, though this can change, so confirm current policy before visiting.
   - q: How long should I plan to spend here?
-    a: >-
-      Most visitors spend 90 minutes to two hours covering the plaza, Olvera
-      Street, and a couple of the small museums.
+    a: Most visitors spend 90 minutes to two hours covering the plaza, Olvera Street, and a couple of the small museums.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-14'
+updatedDate: '2026-12-25'
 ---
 
 ## Why go
@@ -100,7 +88,7 @@ You come for the layered history, not a single postcard shot. Adobe buildings fr
 
 ## Getting there
 
-Union Station is your landmark, and El Pueblo sits directly across Alameda Street from it. If you're on Metro, take the Red, Purple, or Gold Line to Union Station and walk south, five minutes, tops.
+Union Station is your landmark, and El Pueblo sits directly across Alameda Street from it. If you're on Metro, take the A, B or D Line to Union Station and cross Alameda Street to the west, five minutes, tops.
 
 Driving in, expect to hunt for downtown parking; several paid lots ring the plaza on Los Angeles and Spring Streets. The address to punch in is 125 Paseo de la Plaza, 90012.
 

@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: portland-portland-saturday-market
-srcHash: 'a9502d44e88c'
+srcHash: '23d89c1cae3c'
 title: 'Portland Saturday Market: guía de viaje de Portland (4,5★)'
 description: 'El Portland Saturday Market se instala en el 2 SW Naito Pkwy, dentro de Tom McCall Waterfront Park, junto al extremo oeste del puente Burnside, en el barrio de Old Town de Portland, con puestos de artesanía y regalos, food carts y espectáculos en vivo. 4,5★ (4.936 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: El Portland Saturday Market se instala en el 2 SW Naito Pkwy, dentro de Tom McCall Waterfront Park, junto al extremo oeste del puente Burnside, en el barrio de Old Town de Portland, con puestos de artesanía y regalos, food carts y espectáculos en vivo. El horario vigente es solo los sábados, de 10:00 a 17:00, así que conviene revisar el sitio oficial antes de planear una visita en domingo. Lo mejor es tomar el MAX hasta la estación Skidmore Fountain, reservar entre dos y tres horas para el recorrido y llegar cerca de las 10:00 si se quiere curiosear con tranquilidad.
+quickAnswer: El Portland Saturday Market se instala en el 2 SW Naito Pkwy, dentro de Tom McCall Waterfront Park, junto al extremo oeste del puente Burnside, en el barrio de Old Town de Portland, con puestos de artesanía y regalos, food carts y espectáculos en vivo. El horario vigente es solo los sábados, de 10:00 a 17:00, así que conviene revisar el sitio oficial antes de planear una visita en domingo. Lo mejor es tomar el MAX hasta la estación Old Town/Chinatown u Oak St/SW 1st Ave, reservar entre dos y tres horas para el recorrido y llegar cerca de las 10:00 si se quiere curiosear con tranquilidad.
 faq:
   - q: ¿Qué días abre el Portland Saturday Market?
     a: El horario vigente es únicamente los sábados, de 10:00 a 17:00, y el resto de los días figura como cerrado. Durante años también funcionó los domingos, y todavía algunas fuentes lo indican así, por lo que conviene revisar el sitio oficial antes de planear una visita en domingo. Además, se trata de un mercado de temporada, así que también hay que confirmar las fechas en invierno.
   - q: ¿Cómo se llega al Portland Saturday Market?
-    a: Conviene tomar la línea azul o roja del MAX hasta la estación Skidmore Fountain, a poca distancia caminando del 2 SW Naito Pkwy, dentro de Tom McCall Waterfront Park. El mercado se encuentra en el extremo oeste del puente Burnside. También se puede llegar en auto, aunque los estacionamientos junto a la costanera se llenan rápido los sábados.
+    a: Conviene tomar la línea azul o roja del MAX hasta Old Town/Chinatown u Oak St/SW 1st Ave. Ambas estaciones quedan a unos cinco minutos a pie del 2 SW Naito Pkwy, dentro de Tom McCall Waterfront Park. Skidmore Fountain, la antigua parada junto al mercado, cerró definitivamente en agosto de 2025. El mercado se encuentra en el extremo oeste del puente Burnside. También se puede llegar en auto, aunque los estacionamientos junto a la costanera se llenan rápido los sábados.
   - q: ¿Cuánto tiempo conviene dedicarle al mercado?
     a: Se recomienda reservar entre dos y tres horas para recorrer todos los pasillos, comer en los food carts y disfrutar de algún espectáculo. Si además se quiere visitar la fuente Skidmore Fountain, el barrio Old Town y el Lan Su Chinese Garden, conviene sumar una o dos horas más.
   - q: ¿Todo lo que se vende en el mercado es hecho a mano?
@@ -55,7 +55,7 @@ El propio Waterfront Park funciona como comedor. Basta con llevar el plato hasta
 
 La dirección es 2 SW Naito Pkwy, en el borde de Old Town, dentro del centro de la ciudad. El transporte público es mejor opción que el auto.
 
-- **MAX Light Rail:** la estación Skidmore Fountain, en las líneas azul y roja, se ubica en SW 1st Avenue, a poca distancia caminando del mercado.
+- **MAX Light Rail:** las estaciones Old Town/Chinatown y Oak St/SW 1st Ave, ambas en las líneas azul y roja, quedan cada una a unos cinco minutos a pie del mercado. Skidmore Fountain, la antigua parada junto al mercado, cerró definitivamente en agosto de 2025.
 - **A pie desde el centro:** hay que dirigirse hacia el este en dirección al río y luego seguir el sendero de la costanera hacia el norte hasta el puente Burnside.
 - **En auto:** hay garajes y parquímetros en el centro, pero los espacios cerca de la costanera se llenan rápido los sábados. Conviene estacionar unas cuadras tierra adentro y caminar el resto.
 

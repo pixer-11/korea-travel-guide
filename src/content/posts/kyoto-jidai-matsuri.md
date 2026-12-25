@@ -32,13 +32,14 @@ faq:
   - q: Do I need a ticket to watch Jidai Matsuri?
     a: No ticket is needed for standing views along most of the route on Karasuma-dori, Oike-dori, and Kawaramachi-dori. Paid reserved grandstand seating was sold near the start of the route through the Kyoto City Tourism Association.
   - q: Which station should I use to reach the parade?
-    a: The nearest stations to the start near the Imperial Palace are Marutamachi and Imadegawa on the Karasuma subway line. The nearest stations to the finish at Heian Shrine are Higashiyama and Jingu-Marutamachi on the Tozai line.
+    a: The nearest stations to the start near the Imperial Palace are Marutamachi and Imadegawa on the Karasuma subway line. The nearest stations to the finish at Heian Shrine are Higashiyama on the Tozai subway line and Jingu-Marutamachi on the Keihan line.
   - q: How long does the parade take to watch?
     a: The full procession usually lasts several hours, from late morning into early afternoon. Most visitors watch from one spot for one to two hours rather than following the whole route.
   - q: What else can I do nearby after the parade?
     a: Heian Shrine sits right at the finish line, and the surrounding Okazaki area has canal paths and museums, including the Kyoto Municipal Museum of Art. Together they make an easy add-on for the rest of the afternoon.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-25'
 ---
 Kyoto stages three great festivals a year, and Jidai Matsuri is the one that turns the streets into a walking history textbook. The 2026 edition was set for October 22. The procession traditionally has roughly two thousand people in costume moving from the old Imperial Palace grounds down through the city to Heian Shrine. Each block of marchers represents a different era of Japanese history, in reverse chronological order from the Meiji Restoration back to the eighth century.
 
@@ -61,7 +62,7 @@ Two portable shrines (mikoshi) carrying the spirits of Emperors Kanmu and Komei,
 The parade begins near the Kyoto Imperial Palace (Kyoto Gyoen), moves down Karasuma-dori, turns onto Oike-dori, continues along Kawaramachi-dori, and finishes at Heian Shrine in the Okazaki area.
 
 - Nearest stations to the start: Marutamachi or Imadegawa (Karasuma Line)
-- Nearest stations to the finish: Higashiyama or Jingu-Marutamachi (Tozai Line)
+- Nearest stations to the finish: Higashiyama (Tozai Line) or Jingu-Marutamachi (Keihan line)
 - Walking between viewing points along Oike-dori or Kawaramachi-dori is easy since the route runs mostly straight through central Kyoto
 
 Most spectators pick one fixed spot along the route rather than following the parade. It moves at walking pace over several hours, and side streets fill in fast once it passes.

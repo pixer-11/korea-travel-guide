@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tashkent-kinderexpo-uzbekistan-2026
-srcHash: '12cba4ad78cb'
+srcHash: '1a6f02b76e75'
 title: 'KinderExpo Uzbekistan 2026: fechas, entradas y recinto (Taskent)'
 description: Las fechas de KinderExpo Uzbekistan 2026 son del 9 al 11 de diciembre de 2026, en el recinto Uzexpocentre de la avenida Amir Temur, en Taskent.
 quickAnswer: Las fechas de KinderExpo Uzbekistan 2026 son del 9 al 11 de diciembre de 2026, y su sede es Uzexpocentre, en la avenida Amir Temur de Taskent. Se trata de una feria comercial internacional dedicada a los productos de maternidad e infancia. Para llegar en metro, la parada más cercana es Bodomzor, en la línea Yunusobod. La mayoría de los visitantes profesionales recorren todos los pabellones en una jornada completa y vuelven un segundo día para sus reuniones.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuándo y dónde es KinderExpo Uzbekistan 2026?
     a: Las fechas son del 9 al 11 de diciembre de 2026. La sede es Uzexpocentre, en la avenida Amir Temur, dentro del distrito de Yunusobod de Taskent.
   - q: ¿Cómo se llega a Uzexpocentre en metro?
-    a: Hay que tomar la línea Yunusobod (la azul) hasta la estación de Bodomzor, a pocos minutos a pie del recinto ferial. La alternativa habitual son los taxis de Yandex Go, cuyos conductores conocen el recinto por su nombre.
+    a: Hay que tomar la línea Yunusobod (la verde) hasta la estación de Bodomzor, a pocos minutos a pie del recinto ferial. La alternativa habitual son los taxis de Yandex Go, cuyos conductores conocen el recinto por su nombre.
   - q: ¿A quién va dirigida la feria?
     a: Es una feria profesional de productos de maternidad e infancia. Entre sus visitantes predominan los minoristas, los distribuidores, los compradores de farmacias y los fabricantes. Lo habitual es inscribirse por internet en la web oficial de KinderExpo Uzbekistan y recoger la acreditación en la entrada.
   - q: ¿Cuánto tiempo suelen dedicarle los visitantes?
@@ -39,7 +39,7 @@ Los compradores que más partido le sacan suelen dar primero una vuelta completa
 
 ## Cómo llegar al recinto
 
-El metro es la opción más sencilla. A pocos minutos a pie del recinto ferial está la estación de **Bodomzor**, en la línea Yunusobod (la línea azul). Las estaciones del metro de Taskent son profundas y lucen mármol e iluminación ornamental, de modo que el propio trayecto ya merece la visita.
+El metro es la opción más sencilla. A pocos minutos a pie del recinto ferial está la estación de **Bodomzor**, en la línea Yunusobod (la línea verde). Las estaciones del metro de Taskent son profundas y lucen mármol e iluminación ornamental, de modo que el propio trayecto ya merece la visita.
 
 La otra opción habitual son las aplicaciones de transporte con conductor. La mayoría de los visitantes recurre a **Yandex Go**, que muestra la tarifa en la aplicación antes del viaje, y los conductores conocen Uzexpocentre por su nombre. Desde los hoteles del centro, en los alrededores de la plaza Amir Temur, basta con subir en línea recta hacia el norte por la avenida Amir Temur.
 

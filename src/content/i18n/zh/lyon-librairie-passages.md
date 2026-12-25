@@ -1,13 +1,13 @@
 ---
 lang: zh
 slug: lyon-librairie-passages
-srcHash: '9b62c38c607a'
+srcHash: 'e4acae4a9873'
 title: Librairie Passages书店：里昂旅行指南（4.8★）
 description: Librairie Passages是一家独立书店，位于里昂第二区Rue de Brest 11号，周二至周六营业，周日和周一休息。4.8★（838条评价）。游客怎么说、营业时间与实用建议，一应俱全。
 quickAnswer: Librairie Passages是一家独立书店，位于里昂第二区Rue de Brest 11号，周二至周六营业，周日和周一休息。建议选在工作日上午10点开门后不久前往，赶在午餐时段的人流之前，这时店内最为清静，逛起书架来也最舒心。预留30到45分钟即可，若喜欢慢慢淘书，不妨多留一些时间。
 faq:
   - q: 怎么去Librairie Passages书店？
-    a: 书店位于里昂第二区Rue de Brest 11号，从有轨电车/地铁A线的Bellecour站或Ampère – Victor Hugo站步行即可轻松到达。从旧里昂（Vieux Lyon）出发，跨过索恩河，步行大约15分钟。
+    a: 书店位于里昂第二区Rue de Brest 11号，从地铁A线的Cordeliers站步行约5分钟即可到达，从Bellecour站（A线和D线）步行约需10分钟。从旧里昂（Vieux Lyon）出发，跨过索恩河，步行大约15分钟。
   - q: 营业时间是怎样的？
     a: 周二至周六营业，上午10点至下午1点，下午2点至晚上7点，中午休息。周日和周一全天休息，安排行程时要留意这些时间。
   - q: 什么时候去人最少？
@@ -24,11 +24,11 @@ faq:
 
 书架从地面一直排到天花板，摆得满满当当，书脊之间还夹着店员手写的推荐卡片。空气里弥漫着纸张和旧胶水的气味，安静得能听见人们在买书前认真翻阅封面的声音。
 
-这是一家扎根社区的书店，坐落在里昂第二区的普雷斯基岛（Presqu'île）区域，离Rue Victor Hugo的喧闹街道有几条街的距离。当地人来这里通常是为了找一本特定的书，而游客则更容易被丰富的选书吸引，一待就是许久。
+这是一家扎根社区的书店，坐落在里昂第二区的普雷斯基岛（Presqu'île）区域，与热闹的共和国街（Rue de la République）只隔两三条街。当地人来这里通常是为了找一本特定的书，而游客则更容易被丰富的选书吸引，一待就是许久。
 
 ## 交通方式
 
-书店地址是Rue de Brest 11号，位于里昂市中心，介于贝勒库尔广场（Place Bellecour）和佩拉什（Perrache）之间。无论从Bellecour站还是从Ampère – Victor Hugo站（均在A线上，有轨电车和地铁均可到达）步行前往，都很方便。
+书店地址是Rue de Brest 11号，位于里昂市中心的半岛区（Presqu'île），介于沃土广场（Place des Terreaux）和贝勒库尔广场（Place Bellecour）之间。从地铁A线的Cordeliers站步行约需5分钟，从Bellecour站（A线和D线）步行约需10分钟。
 
 如果从旧里昂（Vieux Lyon）或富维耶（Fourvière）出发，可以跨过索恩河（Saône），穿过普雷斯基岛区域，步行大约15分钟即可到达。这条街本身比较窄，两侧多是住宅，如果不留意门牌号，很容易错过。
 

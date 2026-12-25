@@ -1,9 +1,6 @@
 ---
 title: 'The Who Cafe: Taipei Travel Guide'
-description: >-
-  The Who Cafe is a plant-filled, two-storey coffeehouse tucked up a stairwell
-  on Lishui Street in Da'an District, a five-minute walk from Dongmen MRT (Exit
-  5, Lines 3 and 6).
+description: The Who Cafe is a plant-filled, two-storey coffeehouse tucked up a stairwell on Lishui Street in Da'an District, a five-minute walk from Dongmen MRT (Exit 5, Red and Orange Lines).
 country: Taiwan
 region: Taipei
 category: trendy
@@ -42,16 +39,10 @@ place:
 tags:
   - taipei
   - trendy cafe
-quickAnswer: >-
-  The Who Cafe is a plant-filled, two-storey coffeehouse tucked up a stairwell
-  on Lishui Street in Da'an District, a five-minute walk from Dongmen MRT (Exit
-  5, Lines 3 and 6). Go on a weekday mid-morning for a window seat and unhurried
-  service; weekends after lunch get tight since it's a well-known name with a
-  4.7 rating from over 1,400 reviews. Budget 1–2 hours, cash or card both fine,
-  and expect to queue if you arrive without a plan on Saturday afternoon.
+quickAnswer: The Who Cafe is a plant-filled, two-storey coffeehouse tucked up a stairwell on Lishui Street in Da'an District, a five-minute walk from Dongmen MRT (Exit 5, Red and Orange Lines). Go on a weekday mid-morning for a window seat and unhurried service; weekends after lunch get tight since it's a well-known name with a 4.7 rating from over 1,400 reviews. Budget 1–2 hours, cash or card both fine, and expect to queue if you arrive without a plan on Saturday afternoon.
 faq:
   - q: How do I get to The Who Cafe by MRT?
-    a: Take Dongmen Station (Line 3 Xindian / Line 6 Zhonghe–Xinlu) and use Exit 5. It's about a 5–8 minute walk through the residential lanes of Da'an District to Lishui St.
+    a: Take the Red Line (Tamsui-Xinyi) or the Orange Line (Zhonghe-Xinlu) to Dongmen Station and use Exit 5. It's about a 5–8 minute walk through the residential lanes of Da'an District to Lishui St.
   - q: When is the quietest time to visit?
     a: Weekday mornings, especially right after opening and before noon, are calmest. Weekend afternoons see the heaviest brunch crowds, so avoid arriving after midday on Saturday or Sunday if you want a table without waiting.
   - q: How much should I budget and how do I pay?
@@ -61,7 +52,7 @@ faq:
   - q: What's nearby if I want to make a morning of it?
     a: Da'an Forest Park and Yongkang Street's food stalls and dessert shops are both within easy walking distance, making this a good anchor for a slower-paced Da'an District morning.
 aiGenerated: true
-updatedDate: '2026-11-19'
+updatedDate: '2026-12-25'
 ---
 ## Why go
 
@@ -71,7 +62,7 @@ This is The Who Cafe, a Da'an District fixture that's built its reputation less 
 
 ## Getting there
 
-The cafe sits on the second floor at 2-1 Lishui St, in Da'an District, one of Taipei's leafier, more residential central neighborhoods, known for its tree-lined lanes and proximity to Da'an Forest Park. The closest MRT stop is Dongmen Station on the Zhonghe–Xinlu (Orange, Line 6) and Xindian (Green, Line 3) lines; take Exit 5 and it's roughly a five-to-eight-minute walk through quiet side streets.
+The cafe sits on the second floor at 2-1 Lishui St, in Da'an District, one of Taipei's leafier, more residential central neighborhoods, known for its tree-lined lanes and proximity to Da'an Forest Park. The closest MRT stop is Dongmen Station, where the Red Line (Tamsui-Xinyi) and the Orange Line (Zhonghe-Xinlu) meet; take Exit 5 and it's roughly a five-to-eight-minute walk through quiet side streets.
 
 If you're coming from Yongkang Street's food stalls or the Shida night market area, it's an easy 15-minute stroll, making it a natural stop to fold into a morning of wandering Da'an's back lanes rather than a destination you plan your whole day around.
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: ankara-kugulu-park
-srcHash: '122448cb30a3'
+srcHash: 'f294fdca5660'
 title: 'Parque Kuğulu: Guía de Viaje de Ankara (4.5★)'
 description: 'El Parque Kuğulu es una pequeña plaza arbolada en pleno corazón de Çankaya, donde cisnes y patos se deslizan por un estanque central rodeado de senderos y jardines de té. 4.5★ (28,450 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: El Parque Kuğulu es una pequeña plaza arbolada en pleno corazón de Çankaya, donde cisnes y patos se deslizan por un estanque central rodeado de senderos y jardines de té. Está abierto las 24 horas y la entrada es gratuita; lo mejor es visitarlo un día laborable por la mañana, entre las 7:00 y las 9:00, antes de que se llenen los bancos y los caminos. Basta con 30–45 minutos, o algo más si se demora tomando un té en alguna de las cafeterías cercanas.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cuál es el mejor momento para evitar las multitudes?
     a: Las mañanas de días laborables entre las 7:00 y las 9:00 son las más tranquilas; los fines de semana conviene llegar entre las 7:00 y las 11:00, antes de que se llene.
   - q: ¿Cómo se llega al Parque Kuğulu en transporte público?
-    a: Se toma el metro hasta la estación de Kızılay (M1/M2/M3/A1) y luego se camina de 15 a 20 minutos por Tunalı Hilmi Caddesi, o bien se toma un autobús que pare en la misma calle.
+    a: Se toma el metro hasta Kızılay (M1, M2, M4 y la línea Ankaray A1). Desde allí hay algo más de 2 km cuesta arriba hasta el parque, así que conviene seguir en autobús o taxi, o calcular entre 30 y 40 minutos si se va a pie.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: La mayoría de los visitantes pasa entre 30 y 45 minutos recorriendo el estanque; más tiempo si se hace una parada en algún café cercano.
   - q: ¿Es el Parque Kuğulu apto para niños?
@@ -35,11 +35,11 @@ Bajo árboles añosos se alinean bancos donde los vecinos suelen hacer una pausa
 - Vendedores callejeros que ofrecen castañas asadas o simit cerca de las entradas durante los meses más fríos
 - Cafeterías cercanas con mesas al aire libre que se extienden por las aceras frente al parque
 
-Tanto Kızılay como la zona comercial de Tunalı Hilmi Caddesi quedan a poca distancia a pie, por lo que muchos visitantes integran el parque en un paseo más largo por el barrio, en lugar de considerarlo una parada aislada.
+La zona comercial de Tunalı Hilmi Caddesi empieza junto al propio parque, por lo que muchos visitantes integran el parque en un paseo más largo por el barrio, en lugar de considerarlo una parada aislada.
 
 ## Cómo llegar
 
-El Parque Kuğulu se encuentra justo sobre Tunalı Hilmi Caddesi, en Çankaya, una de las calles más conocidas y transitables a pie de Ankara. Quien llegue en el metro de Ankara encontrará en el intercambiador de Kızılay (M1/M2/M3/A1) el nodo principal más cercano, desde donde restan entre 15 y 20 minutos caminando por Tunalı Hilmi, o un breve trayecto en taxi.
+El Parque Kuğulu se encuentra justo sobre Tunalı Hilmi Caddesi, en Çankaya, una de las calles más conocidas y transitables a pie de Ankara. Quien llegue en el metro de Ankara encontrará en el intercambiador de Kızılay (M1, M2, M4 y la línea Ankaray A1) el principal nudo de transporte más cercano. Desde allí hay algo más de 2 km cuesta arriba, así que resulta más práctico tomar un autobús o hacer un breve trayecto en taxi que caminar entre 30 y 40 minutos.
 
 Los autobuses que circulan por Tunalı Hilmi Caddesi también paran a pocos minutos a pie del parque. Como se ubica en plena calle y no en un rincón escondido, resulta fácil de encontrar una vez que se está en la zona: el conjunto de árboles y el estanque son visibles desde la vía.
 

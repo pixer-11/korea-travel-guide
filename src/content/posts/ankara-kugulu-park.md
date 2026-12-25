@@ -85,14 +85,14 @@ faq:
   - q: What's the best time to visit to avoid crowds?
     a: Weekday mornings between 7am and 9am are quietest; on weekends, arrive between 7am and 11am before it fills up.
   - q: How do I get to Kuğulu Park by public transport?
-    a: Take the metro to Kızılay station (M1/M2/M3/A1), then walk 15–20 minutes up Tunalı Hilmi Caddesi, or catch a bus that stops along the same street.
+    a: Take the metro to Kızılay (M1, M2, M4 and the Ankaray line A1). The park is a little over 2 km from there and uphill, so carry on by bus or taxi, or allow 30 to 40 minutes on foot.
   - q: How long should I spend there?
     a: Most visitors spend 30–45 minutes walking the pond loop; longer if you stop at a nearby café.
   - q: Is Kuğulu Park good for kids?
     a: Yes, there's a small children's playground alongside the pond, and the swans and ducks are a draw for families.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-24'
+updatedDate: '2026-12-25'
 ---
 ## Why go
 
@@ -111,11 +111,11 @@ Benches line the paths under mature trees, and locals use them for a quiet coffe
 - Street vendors selling roasted chestnuts or simit near the entrances in cooler months
 - Surrounding cafés with outdoor seating that spill onto the sidewalks facing the park
 
-Kızılay and the Tunalı Hilmi Caddesi shopping strip are both within easy walking distance, so many visitors fold the park into a longer stroll through the neighborhood rather than treating it as a standalone stop.
+The Tunalı Hilmi Caddesi shopping strip starts right beside the park, so many visitors fold it into a longer stroll through the neighborhood rather than treating it as a standalone stop.
 
 ## Getting there
 
-Kuğulu Park sits right on Tunalı Hilmi Caddesi in Çankaya, one of Ankara's most walkable and well-known streets. If you're coming by Ankara Metro, the Kızılay interchange (M1/M2/M3/A1) is the nearest major hub, followed by a 15–20 minute walk or a short taxi ride up Tunalı Hilmi.
+Kuğulu Park sits right on Tunalı Hilmi Caddesi in Çankaya, one of Ankara's most walkable and well-known streets. If you're coming by Ankara Metro, Kızılay (M1, M2, M4 and the Ankaray line A1) is the nearest major hub. It is a little over 2 km away and the way up is a climb, so a bus or a short taxi ride makes more sense than walking for 30 to 40 minutes.
 
 Buses running along Tunalı Hilmi Caddesi also stop within a couple of minutes' walk of the park. Because it sits mid-street rather than tucked away, it's hard to miss once you're in the area. The cluster of trees and the pond are visible from the road.
 

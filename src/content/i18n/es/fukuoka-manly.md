@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: fukuoka-manly
-srcHash: '0cfe3b5edd41'
+srcHash: 'ec2ed7090154'
 title: 'Manly: Guía de viaje de Fukuoka'
 description: Manly es una cafetería de estilo australiano abierta todo el día en Imaizumi, a poca distancia a pie al sur de Tenjin, célebre por sus esponjosos hotcakes de ricotta, sus platos de desayuno disponibles a cualquier hora y sus meat pies.
 quickAnswer: Manly es una cafetería de estilo australiano abierta todo el día en Imaizumi, a poca distancia a pie al sur de Tenjin, célebre por sus esponjosos hotcakes de ricotta, sus platos de desayuno disponibles a cualquier hora y sus meat pies. Conviene ir un día entre semana por la mañana o a media tarde para conseguir una de las pequeñas mesas exteriores y evitar la cola del brunch de fin de semana. Los precios son medios para la ciudad, y hay que contar entre 45 y 75 minutos para una comida tranquila y sin prisas.
 faq:
   - q: ¿Cómo se llega a Manly en Fukuoka?
-    a: Camine unos 5–7 minutos hacia el este desde la estación de Tenjin Minami (línea Nanakuma) hasta llegar a Imaizumi, o bien unos 10–12 minutos hacia el sur desde la estación de Tenjin/Nishitetsu Fukuoka atravesando las calles comerciales de Imaizumi.
+    a: Camine unos 6–8 minutos hacia el sur desde la estación de Nishitetsu Fukuoka (Tenjin), o unos 8 minutos hacia el suroeste desde la estación de Tenjin Minami (línea Nanakuma), hasta llegar a las calles comerciales de Imaizumi. Desde la estación de Tenjin, en la línea Airport, calcule unos 10–12 minutos a pie.
   - q: ¿Por qué es conocida Manly?
     a: Es una cafetería de temática australiana famosa por sus hotcakes de ricotta, sus meat pies y sus contundentes platos de desayuno disponibles todo el día, servidos en un interior de aire rústico con mesas en el exterior; todo un cambio de ritmo frente a las típicas cafeterías de pancakes soufflé de Fukuoka.
   - q: ¿Cuánto cuesta comer allí?
@@ -26,7 +26,7 @@ El interior, rústico y con mucha madera, junto con un puñado de mesas en el ex
 
 ## Cómo llegar
 
-Manly se encuentra en Imaizumi, un chōme al sur del núcleo de Tenjin, en 1-chōme-18-55, en la planta baja de un edificio llamado Tenjin Minami Royal Heights. La estación más cercana es Tenjin Minami, en la línea Nanakuma (metro de Fukuoka), desde donde se llega caminando en unos 5–7 minutos hacia el este, adentrándose en las callejuelas de Imaizumi. Si se viene desde la estación principal de Tenjin (líneas Airport/Hakozaki) o desde la estación de Nishitetsu Fukuoka (Tenjin), el trayecto a pie hacia el sur es algo más largo, unos 10–12 minutos, atravesando las calles comerciales de Imaizumi, una ruta agradable que pasa junto a pequeñas boutiques e izakayas.
+Manly se encuentra en Imaizumi, un chōme al sur del núcleo de Tenjin, en 1-chōme-18-55, en la planta baja de un edificio llamado Tenjin Minami Royal Heights. Las estaciones de Nishitetsu Fukuoka (Tenjin), Yakuin y Tenjin Minami quedan todas a entre seis y ocho minutos a pie. Desde Tenjin Minami, en la línea Nanakuma, se camina hacia el suroeste para adentrarse en las callejuelas de Imaizumi. Si se viene desde la estación principal de Tenjin, en la línea Airport, el trayecto a pie hacia el sur es algo más largo, unos 10–12 minutos, atravesando las calles comerciales de Imaizumi, una ruta agradable que pasa junto a pequeñas boutiques e izakayas.
 
 Imaizumi es conocido como un barrio de moda y cafeterías algo más tranquilo que el bullicio de grandes almacenes del centro de Tenjin, así que el propio paseo hasta allí forma parte del atractivo.
 
@@ -44,7 +44,7 @@ El verano en Fukuoka es caluroso y húmedo, así que en esa época las mesas int
 
 ## Alrededores y consejos
 
-Imaizumi invita a quedarse un rato más: después de comer, vale la pena pasear por las calles cercanas, con pequeñas tiendas vintage, panaderías y bares que no reciben la afluencia turística del centro de Tenjin. Es un complemento fácil para un día dedicado a las compras en Tenjin (el centro comercial subterráneo Tenjin Underground Mall, Solaria Plaza) o a un paseo hacia el parque Ohori de Fukuoka, ambos a 15–20 minutos a pie o a una sola parada de metro.
+Imaizumi invita a quedarse un rato más: después de comer, vale la pena pasear por las calles cercanas, con pequeñas tiendas vintage, panaderías y bares que no reciben la afluencia turística del centro de Tenjin. Es un complemento fácil para un día de compras en Tenjin (el centro comercial subterráneo Tenjin Underground Mall, Solaria Plaza), a pocos minutos hacia el norte, o para un paseo por el parque Ohori, a unos 25 minutos a pie hacia el oeste o a dos paradas de metro desde Tenjin.
 
 Como la cafetería tiene un espacio bastante compacto tanto dentro como fuera, los grupos numerosos harían bien en llamar con antelación o contar con una pequeña espera incluso entre semana.
 

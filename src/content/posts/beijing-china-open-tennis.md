@@ -34,13 +34,14 @@ faq:
   - q: Where is the China Open held?
     a: It's held at the National Tennis Center in Beijing's Olympic Green, the same complex built for the 2008 Olympics, alongside the Bird's Nest and Water Cube.
   - q: How do I get to the National Tennis Center?
-    a: Take subway Line 8 to Olympic Green station and walk through the park, or use Anzhen Xili or Beitucheng stations on Lines 5, 8, or 10 for a longer walk.
+    a: Take subway Line 8 to Lincuiqiao, the closest station, about 10–15 minutes away on foot. From Line 10, change to Line 8 at Beitucheng.
   - q: How are China Open tickets sold?
     a: Tickets were sold by session, day or evening, rather than as one all-access pass. Grounds passes for early rounds are generally cheaper than stadium seats for the finals.
   - q: How many days should I plan for a visit?
     a: A single day is enough to see several matches, but the grounds are large with overlapping courts, so many attendees spread visits across two or more days when catching both tours matters to them.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-25'
 ---
 The China Open is one of the biggest stops on the Asian hard-court swing, and it's the rare combined event where the top men's and women's tours share the same grounds in the same week. For 2026, that week was set for September 30 through October 6, with ATP and WTA matches overlapping across the National Tennis Center's courts rather than split into separate tournaments back to back.
 
@@ -50,9 +51,9 @@ The tournament is based inside the National Tennis Center, part of the Olympic G
 
 Getting there is straightforward on Beijing's subway system:
 
-- Take Line 8 to Olympic Green station, then walk through the park past the Bird's Nest and Water Cube.
-- Alternatively, Anzhen Xili or Beitucheng stations on Lines 5, 8, or 10 put you within a longer walk or short taxi ride.
-- It's a 10-15 minute walk from the nearest exit regardless of route, since the tennis center sits toward the back of the Olympic Green grounds.
+- Take Line 8 to Lincuiqiao, the closest station.
+- Coming from Line 10, change to Line 8 at Beitucheng. From Line 15, change at Olympic Green.
+- It's a 10-15 minute walk from the station, since the tennis center sits at the north-western end of the Olympic Green, well away from the Bird's Nest.
 
 Foot traffic through the park is heaviest on quarterfinal and semifinal days.
 
@@ -82,6 +83,6 @@ Most seasoned attendees pace themselves across the week rather than trying to ca
 
 ## Beyond the courts
 
-Because the National Tennis Center sits inside the Olympic Green, a match folds easily into a bigger day out. The Bird's Nest (National Stadium) and Water Cube (National Aquatics Center) are a short walk away, and both remain open to visitors as sightseeing attractions year-round.
+Because the National Tennis Center sits inside the Olympic Green, a match folds easily into a bigger day out. The Bird's Nest (National Stadium) and Water Cube (National Aquatics Center) are a few stops south on Line 8, and both remain open to visitors as sightseeing attractions year-round.
 
 Those two landmarks keep their own opening hours and sell their own admission tickets, separate from the tournament, and a morning at one of them pairs naturally with an afternoon or evening session on the courts.

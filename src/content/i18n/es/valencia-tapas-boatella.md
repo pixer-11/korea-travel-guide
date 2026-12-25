@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: valencia-tapas-boatella
-srcHash: '04e5d53ce3ec'
+srcHash: 'acaebed6ab07'
 title: 'Tapas Boatella: dónde comer en Valencia'
 description: Tapas Boatella está justo en la Plaça del Mercat, en Ciutat Vella, entre el Mercado Central y la Lonja de la Seda, y abre todos los días excepto martes y miércoles, de 8:00 a 23:00.
 quickAnswer: Tapas Boatella está justo en la Plaça del Mercat, en Ciutat Vella, entre el Mercado Central y la Lonja de la Seda, y abre todos los días excepto martes y miércoles, de 8:00 a 23:00. Ve a por tapas de marisco recién traído del mercado, un plato de paella y las mesas en la terraza frente a la fachada de azulejos del mercado, pero llega antes de las 9:00 en fin de semana si quieres mesa sin esperar, ya que la terraza se llena rápido a partir de las 11:00.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cuándo es el momento más tranquilo para ir?
     a: Las mañanas de fin de semana entre las 8:00 y las 9:00 son la franja más tranquila. A partir de las 11:00 los sábados y domingos se llena y sigue así hasta el cierre a las 23:00.
   - q: ¿Cómo llego a Tapas Boatella?
-    a: Está en la Plaça del Mercat, en Ciutat Vella, justo enfrente del Mercado Central. La parada de metro más cercana es Xàtiva (Líneas 3, 5, 7, 9), a unos 10 minutos a pie, o puedes ir caminando sin problema desde la catedral o la Llotja de la Seda.
+    a: Está en la Plaça del Mercat, en Ciutat Vella, justo enfrente del Mercado Central. La parada de metro más cercana es Xàtiva (Líneas 3, 5 y 9), a unos 10 minutos a pie, o puedes ir caminando sin problema desde la catedral o la Llotja de la Seda.
   - q: ¿Cuánto debería gastar aproximadamente?
     a: 'Está en el rango económico para un bar de tapas en esta ubicación: pide varias raciones pequeñas por persona para compartir en lugar de platos completos individuales.'
   - q: ¿Cuánto tiempo debería planear quedarme?
@@ -26,7 +26,7 @@ Este es un bar que se apoya en ese entorno en lugar de competir con él, con una
 
 ## Cómo llegar
 
-El bar está en la Plaça del Mercat, en el histórico distrito de Ciutat Vella, justo enfrente del Mercado Central y a poca distancia de la Llotja de la Seda (la lonja gótica de la seda, Patrimonio de la Humanidad por la UNESCO) y de la Catedral de Valencia. La parada de metro más cercana es Xàtiva (Líneas 3, 5, 7, 9), a unos 10 minutos a pie, aunque la mayoría de los visitantes llegan caminando desde el casco antiguo tras una mañana en el mercado o la catedral.
+El bar está en la Plaça del Mercat, en el histórico distrito de Ciutat Vella, justo enfrente del Mercado Central y a poca distancia de la Llotja de la Seda (la lonja gótica de la seda, Patrimonio de la Humanidad por la UNESCO) y de la Catedral de Valencia. La parada de metro más cercana es Xàtiva (Líneas 3, 5 y 9), a unos 10 minutos a pie, aunque la mayoría de los visitantes llegan caminando desde el casco antiguo tras una mañana en el mercado o la catedral.
 
 Si vienes desde la playa o los Jardines del Turia, cualquier autobús urbano que se dirija a Ciutat Vella te dejará a pocos minutos a pie.
 

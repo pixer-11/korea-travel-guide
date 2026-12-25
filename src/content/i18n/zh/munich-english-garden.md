@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: munich-english-garden
-srcHash: 'd528214e82b6'
+srcHash: '60be95010a76'
 title: 慕尼黑英国花园旅行指南（4.7★）
 description: 英国花园（Englischer Garten）始建于18世纪，从慕尼黑老城一路向北延伸，夹在施瓦宾区与伊萨尔河之间，园内有艾斯巴赫河冲浪点、中国塔啤酒花园和湖畔的Seehaus餐厅。评分4.7★（69,743条评价），本文汇总游客评价、开放时间与游览建议。
 quickAnswer: 英国花园（Englischer Garten）始建于18世纪，从慕尼黑老城一路向北延伸，夹在施瓦宾区与伊萨尔河之间。艾斯巴赫河冲浪点、中国塔啤酒花园和湖畔的Seehaus餐厅都在园内。周日的早上7点至8点人最少，上午11点至晚上9点最热闹。想独享林间小路和希腊圆亭的风景，最好早点去。去公园中部可乘U3/U6在Universität（大学站）或Giselastraße站下车，去南端则可从音乐厅广场（Odeonsplatz）步行前往。
@@ -9,7 +9,7 @@ faq:
   - q: 什么时候去英国花园人最少？
     a: 周末早上7点至8点人最少，上午11点至晚上9点最拥挤。想走在空荡荡的小路上、独享希腊圆亭，就早点出门。如果只能下午去，不妨往小黑塞洛厄湖以北走。
   - q: 怎么乘地铁去英国花园？
-    a: 去公园中部和中国塔，可乘U3/U6在Universität（大学站）或Giselastraße站下车。去南端看艾斯巴赫河冲浪，可从音乐厅广场（Odeonsplatz）穿过宫廷花园步行前往，也可乘18路有轨电车或100路公交车到Nationalmuseum/Haus der Kunst（国家博物馆/艺术之家）站。去湖边则在Münchner Freiheit（慕尼黑自由站）下车。
+    a: 去公园中部和中国塔，可乘U3/U6在Universität（大学站）或Giselastraße站下车。去南端看艾斯巴赫河冲浪，可从音乐厅广场（Odeonsplatz）穿过宫廷花园步行前往，也可乘16路有轨电车或100路公交车到Nationalmuseum/Haus der Kunst（国家博物馆/艺术之家）站。去湖边则在Münchner Freiheit（慕尼黑自由站）下车。
   - q: 英国花园要玩多长时间？
     a: 从艾斯巴赫河冲浪点一路走到希腊圆亭、中国塔和湖畔的Seehaus，中途再去啤酒花园坐坐，大约需要半天。园内步道总长78km，如果还想看看清静的北半园，最好骑车，安排一整天。
   - q: 可以在艾斯巴赫河里游泳吗？
@@ -75,7 +75,7 @@ faq:
 
 公园入口很多，以下几个最实用：
 
-- **南端及艾斯巴赫河定点浪：** 从音乐厅广场（Odeonsplatz，U3/U4/U5/U6）穿过宫廷花园（Hofgarten）步行10–15分钟即到；也可乘18路有轨电车或100路公交车到Nationalmuseum/Haus der Kunst（国家博物馆/艺术之家）站。
+- **南端及艾斯巴赫河定点浪：** 从音乐厅广场（Odeonsplatz，U3/U4/U5/U6）穿过宫廷花园（Hofgarten）步行10–15分钟即到；也可乘16路有轨电车或100路公交车到Nationalmuseum/Haus der Kunst（国家博物馆/艺术之家）站。
 - **公园中部、希腊圆亭及中国塔：** 乘U3/U6到Universität（大学站）或Giselastraße站，再向东穿过施瓦宾区（Schwabing）步行约10分钟。
 - **小黑塞洛厄湖及Seehaus：** 乘U3/U6到Münchner Freiheit（慕尼黑自由站），再向东步行。
 

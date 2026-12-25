@@ -72,7 +72,7 @@ quickAnswer: >-
   city, and plan on 45–75 minutes for a relaxed sit-down meal.
 faq:
   - q: How do I get to Manly in Fukuoka?
-    a: Walk about 5–7 minutes east from Tenjin Minami Station (Nanakuma Line) into Imaizumi, or about 10–12 minutes south from Tenjin/Nishitetsu Fukuoka Station through the Imaizumi shopping streets.
+    a: Walk about 6–8 minutes south from Nishitetsu Fukuoka (Tenjin) Station, or about 8 minutes south-west from Tenjin Minami Station (Nanakuma Line), into the Imaizumi shopping streets. From Tenjin Station on the Airport Line, allow 10–12 minutes.
   - q: What is Manly known for?
     a: It's an Australian-themed café known for ricotta hotcakes, meat pies, and hearty all-day breakfast plates, served in a rustic interior with outdoor seating. A change of pace from Fukuoka's typical souffle-pancake cafés.
   - q: How much does a meal cost?
@@ -82,7 +82,7 @@ faq:
   - q: When is the best time to visit to avoid crowds?
     a: Weekday mornings right at opening (11am) through noon are calmer; weekend brunch hours, especially Saturday midday, are the busiest given its strong local following.
 aiGenerated: true
-updatedDate: '2026-12-03'
+updatedDate: '2026-12-25'
 ---
 ## Why Manly stands out in Fukuoka's café scene
 
@@ -92,7 +92,7 @@ The rustic, timber-heavy interior and handful of outdoor tables give it a laid-b
 
 ## Getting there
 
-Manly sits in Imaizumi, one chome south of the Tenjin core, at 1-chōme-18-55, inside a building called Tenjin Minami Royal Heights, ground floor. The closest station is Tenjin Minami on the Nanakuma Line (Fukuoka City Subway), from there it's roughly a 5–7 minute walk east into the Imaizumi backstreets. If you're coming from the main Tenjin Station (Airport Line/Hakozaki Line) or the Nishitetsu Fukuoka (Tenjin) Station, it's closer to a 10–12 minute walk south through the Imaizumi shopping streets, which is a pleasant route past small boutiques and izakaya.
+Manly sits in Imaizumi, one chome south of the Tenjin core, at 1-chōme-18-55, inside a building called Tenjin Minami Royal Heights, ground floor. Nishitetsu Fukuoka (Tenjin), Yakuin and Tenjin Minami stations are all six to eight minutes away on foot. From Tenjin Minami on the Nanakuma Line, walk south-west into the Imaizumi backstreets. If you're coming from the main Tenjin Station on the Airport Line, it's closer to a 10–12 minute walk south through the Imaizumi shopping streets, which is a pleasant route past small boutiques and izakaya.
 
 Imaizumi itself is known as a slightly more low-key, fashion-and-café district compared to the department-store bustle of central Tenjin, so the walk is part of the appeal.
 
@@ -110,6 +110,6 @@ Summer in Fukuoka gets hot and humid, so the shaded indoor tables are more comfo
 
 ## Nearby & tips
 
-Imaizumi rewards lingering, after eating, wander the surrounding streets for small vintage shops, bakeries, and bars that don't get the tourist footfall of central Tenjin. It's an easy add-on to a day that includes Tenjin's shopping (Tenjin Underground Mall, Solaria Plaza) or a walk toward Fukuoka's Ohori Park, both within 15–20 minutes on foot or one subway stop. Because the café has both indoor and outdoor seating in a fairly compact space, larger groups may want to call ahead or expect a short wait even on weekdays.
+Imaizumi rewards lingering, after eating, wander the surrounding streets for small vintage shops, bakeries, and bars that don't get the tourist footfall of central Tenjin. It's an easy add-on to a day of shopping in Tenjin (Tenjin Underground Mall, Solaria Plaza), a few minutes to the north, or a walk in Ohori Park, about 25 minutes west on foot or two subway stops from Tenjin. Because the café has both indoor and outdoor seating in a fairly compact space, larger groups may want to call ahead or expect a short wait even on weekdays.
 
 Cash and card acceptance can vary at independent Fukuoka cafés, so carrying some yen as backup is a sensible habit.

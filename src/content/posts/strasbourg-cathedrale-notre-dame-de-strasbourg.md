@@ -56,14 +56,14 @@ faq:
   - q: When is the quietest time to visit?
     a: Between 8:30am and 10am, on weekdays and Saturdays, according to typical foot-traffic. Right after the doors open at 8:30am. Sundays open later, at 2pm, so the quiet window there starts right at 2 instead. Avoid weekend afternoons, when it's busiest.
   - q: How do I get to the cathedral from the train station?
-    a: It's about a 20-minute walk, or take tram Line A or D to Langstross Grand'Rue or Broglie and walk the remaining five minutes through the pedestrian old town.
+    a: It's about a 20-minute walk, or take the tram to Langstross Grand'Rue (Lines A and D) or Broglie (Line C) and walk the remaining five minutes through the pedestrian old town.
   - q: How long should I spend there?
     a: Plan 45 minutes to an hour for the nave, stained glass, and clock area. Add 30-45 minutes if you climb the tower platform or wait for the clock's noon animation.
   - q: What are the opening hours?
     a: Monday to Saturday it's open 8:30–11:15am and 12:45–5:45pm; Sunday hours are shorter, 2pm–5:15pm. Services can affect access, so plan around the midday closure.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-20'
+updatedDate: '2026-12-25'
 ---
 ## Why go
 
@@ -71,7 +71,7 @@ You see the spire before you see the city. From the train, from the Vosges footh
 
 ## Getting there
 
-The cathedral sits at Place de la Cathédrale in the historic Grande Île, Strasbourg's UNESCO-listed old town, a car-free tangle of lanes lined with wine bars and pretzel stands. From Strasbourg's main train station, it's a 20-minute walk or a short tram ride (Lines A or D) to Langstross Grand'Rue or Broglie, followed by a five-minute walk through the pedestrian streets. If you're coming from Kléber square, just follow the crowds and the spire, you genuinely cannot get lost here.
+The cathedral sits at Place de la Cathédrale in the historic Grande Île, Strasbourg's UNESCO-listed old town, a car-free tangle of lanes lined with wine bars and pretzel stands. From Strasbourg's main train station, it's a 20-minute walk or a short tram ride to Langstross Grand'Rue (Lines A and D) or Broglie (Line C), followed by a five-minute walk through the pedestrian streets. If you're coming from Kléber square, just follow the crowds and the spire, you genuinely cannot get lost here.
 
 ## What to see inside
 
@@ -87,7 +87,7 @@ Given how well-visited this place is year-round, that early slot isn't a nice-to
 
 ## How to visit like a local
 
-Come at opening, not at lunch. Strasbourgeois who pop in on their way to work or the Christmas markets know the 8:30am slot is when the light through the rose window is best anyway, low and warm, before the tour buses from Colmar and Baden-Baden arrive. Entry to the nave itself is free. There's no ticket booth to queue at, just a request (posted at the door) to stay quiet, keep phones on silent, and dress with shoulders and knees reasonably covered, since this is an active place of worship, not a museum.
+Come at opening, not at lunch. Strasbourgeois who pop in on their way to work or the Christmas markets know the nave is at its quietest around 8:30am, before the tour buses from Colmar and Baden-Baden arrive. The rose window faces west, so it glows brightest late in the afternoon. Entry to the nave itself is free. There's no ticket booth to queue at, just a request (posted at the door) to stay quiet, keep phones on silent, and dress with shoulders and knees reasonably covered, since this is an active place of worship, not a museum.
 
 If you want the astronomical clock show or the tower climb, buy those tickets separately at the counter near the south portal rather than assuming your church visit covers them. The single biggest mistake visitors make is treating the square outside as the whole experience and never going in. The exterior carvings are spectacular, but the stained glass and the clock are worth the extra twenty minutes.
 

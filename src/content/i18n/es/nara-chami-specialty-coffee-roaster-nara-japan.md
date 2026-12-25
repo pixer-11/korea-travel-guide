@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: nara-chami-specialty-coffee-roaster-nara-japan
-srcHash: 'e00a00750dcf'
+srcHash: 'f6f9580ac85e'
 title: 'CHAMI - Tostador de Café de Especialidad - Nara, JAPÓN: Guía de Viaje'
-description: CHAMI es un tostador de café de especialidad en el casco antiguo de Nara, a poca distancia del Parque de Nara (Nara Park) y la estación Yanagi-Chaya (Yanagi-Chaya Station), conocido por sus cafés de origen único preparados en pour-over y por un espacio minimalista y de diseño cuidado.
-quickAnswer: CHAMI es un tostador de café de especialidad en el casco antiguo de Nara, a poca distancia del Parque de Nara (Nara Park) y la estación Yanagi-Chaya (Yanagi-Chaya Station), conocido por sus cafés de origen único preparados en pour-over y por un espacio minimalista y de diseño cuidado. Conviene ir un día laborable por la mañana para evitar colas, calcular entre 30 y 45 minutos de visita, y combinarlo con un paseo por el cercano distrito comercial de Naramachi. Normalmente aceptan efectivo y tarjeta, pero conviene confirmar el horario antes de ir, ya que los tostadores a veces cierran por días dedicados al tostado.
+description: CHAMI es un tostador de café de especialidad en el casco antiguo de Nara, a poca distancia a pie de la estación de Kintetsu Nara y del Parque de Nara (Nara Park), conocido por sus cafés de origen único preparados en pour-over y por un espacio minimalista y de diseño cuidado.
+quickAnswer: CHAMI es un tostador de café de especialidad en el casco antiguo de Nara, a poca distancia a pie de la estación de Kintetsu Nara y del Parque de Nara (Nara Park), conocido por sus cafés de origen único preparados en pour-over y por un espacio minimalista y de diseño cuidado. Conviene ir un día laborable por la mañana para evitar colas, calcular entre 30 y 45 minutos de visita, y combinarlo con un paseo por el cercano distrito comercial de Naramachi. Normalmente aceptan efectivo y tarjeta, pero conviene confirmar el horario antes de ir, ya que los tostadores a veces cierran por días dedicados al tostado.
 faq:
   - q: ¿Cómo llego a CHAMI desde el centro de Nara?
-    a: Camina unos 15-20 minutos desde la estación Kintetsu Nara (Kintetsu Nara Station) atravesando el casco antiguo de Naramachi, o utiliza la estación Yanagi-Chaya (Yanagi-Chaya Station) de la línea Kintetsu, que queda un poco más cerca de la dirección 6-2 Tsunofurishinyachō.
+    a: Camina unos 5 minutos desde la estación de Kintetsu Nara hasta 6-2 Tsunofurishinyachō. Desde la estación de JR Nara se tarda entre 10 y 15 minutos a pie.
   - q: ¿Cuánto tiempo debería reservar para la visita?
     a: Unos 30-45 minutos si te sientas a tomar un pour-over y charlar sobre el origen de los granos; 10-15 minutos si es para llevar un espresso o solo comprar granos tostados.
   - q: ¿Es fácil combinar CHAMI con la visita a los templos?
@@ -26,9 +26,9 @@ El atractivo no está solo en el café en sí, sino en el entorno: un espacio lu
 
 ## Cómo llegar
 
-CHAMI se encuentra en 6-2 Tsunofurishinyachō, en Nara, en la histórica zona de Naramachi, al sur del Parque de Nara (Nara Park). La estación más cercana es la estación Kintetsu Nara (Kintetsu Nara Station), desde donde hay una caminata de aproximadamente 15-20 minutos por las calles del casco antiguo, una ruta agradable que pasa junto a casas tradicionales de madera, pequeños santuarios y tiendas artesanales.
+CHAMI se encuentra en 6-2 Tsunofurishinyachō, en Nara, entre la estación de Kintetsu Nara y la histórica zona de Naramachi, con sus casas tradicionales de madera, pequeños santuarios y tiendas de artesanía. La estación de Kintetsu Nara queda a unos 5 minutos a pie.
 
-Como alternativa, la estación Yanagi-Chaya (Yanagi-Chaya Station) de la línea Kintetsu queda más cerca para algunos visitantes que llegan desde la dirección de Osaka, también a una distancia cómoda a pie. Si vas a combinar esta visita con un día de templos, es un complemento sencillo: el Parque de Nara, Todai-ji y Kasuga Taisha están todos a 20-30 minutos a pie o a un corto trayecto en taxi, lo que convierte a CHAMI en una parada natural para tomar un café antes o después del recorrido principal.
+Desde la estación de JR Nara se tarda entre 10 y 15 minutos a pie. Si vas a combinar esta visita con un día de templos, es un complemento sencillo: el Parque de Nara, Todai-ji y Kasuga Taisha están todos a 20-30 minutos a pie o a un corto trayecto en taxi, lo que convierte a CHAMI en una parada natural para tomar un café antes o después del recorrido principal.
 
 Alquilar una bicicleta en alguna de las tiendas cerca de la estación Kintetsu Nara también es una forma popular de recorrer los templos y Naramachi en un mismo día.
 

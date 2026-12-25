@@ -70,7 +70,7 @@ quickAnswer: >-
   footbridge to Fort Saint-Jean.
 faq:
   - q: How do I get to MuCEM from central Marseille?
-    a: Take metro line 1 or 2 to Vieux-Port station, then walk about 10–15 minutes along the harbor and past the Cathédrale de la Major to the J4 esplanade. Tram line 2 (Sadi Carnot or République stops) also gets you close.
+    a: Take metro line 1 to Vieux-Port station, then walk about 15 minutes along the harbor to Fort Saint-Jean and the J4 esplanade. Joliette station on metro line 2 is about as far, and that way you pass the Cathédrale de la Major. Tram line 2 (Sadi Carnot or République Dames stops) also gets you within about 15 minutes' walk.
   - q: When is MuCEM least crowded?
     a: Both on weekdays and weekends, the 5pm–7pm window, right up to closing, is the quietest time to visit. Weekends from 11am to 6pm are the busiest, so if that's your only option, arrive right at opening. Note the museum is closed on Tuesdays.
   - q: How long should I spend at MuCEM?
@@ -78,10 +78,10 @@ faq:
   - q: Is Fort Saint-Jean part of the museum?
     a: Yes, it's connected to the main J4 building by a footbridge and is generally included with a MuCEM ticket. It's worth crossing even if you're short on time, for the views alone.
   - q: What's nearby if I want to extend the visit?
-    a: The Vieux-Port is right next door with its fish market and boat trips to the Frioul islands, and the Panier district, Marseille's oldest quarter, is a short walk north.
+    a: The Vieux-Port is right next door with its fish market and boat trips to the Frioul islands, and the Panier district, Marseille's oldest quarter, is a short walk east.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-16'
+updatedDate: '2026-12-25'
 ---
 
 You see MuCEM before you reach it. The black concrete lace screen wraps the cube-shaped building like a shipping crate dipped in ironwork, and the whole thing seems to float at the edge of the J4 esplanade, sea on three sides. Walk out from the Vieux-Port and the Mediterranean just opens up in front of you, container cranes down the coast, ferries sliding toward Corsica and North Africa, the fort walls of Saint-Jean opposite.
@@ -96,7 +96,7 @@ Temporary exhibitions upstairs tend to be sharper and more contemporary, recent 
 
 ## Getting there
 
-MuCEM sits at 1 Esplanade J4, right where the Vieux-Port meets the sea. The easiest approach is on foot: from the Vieux-Port metro station (lines 1 and 2), it's about a 10–15 minute walk along the harbor past the Cathédrale de la Major. Tram line 2 also stops nearby at Sadi Carnot or République, and several bus lines terminate close to the esplanade. Driving in is possible but parking near the Panier and Vieux-Port fills fast, especially on weekends. The walk from the metro is genuinely the better option.
+MuCEM sits at 1 Esplanade J4, right where the Vieux-Port meets the sea. The easiest approach is on foot: from the Vieux-Port metro station (line 1), it's about a 15-minute walk along the harbor past Fort Saint-Jean. Joliette station (metro line 2) is about as far, and that way you pass the Cathédrale de la Major. Tram line 2 also stops within about 15 minutes' walk, at Sadi Carnot and République Dames, and several bus lines terminate close to the esplanade. Driving in is possible but parking near the Panier and Vieux-Port fills fast, especially on weekends. The walk from the metro is genuinely the better option.
 
 ## What to see
 
@@ -118,4 +118,4 @@ Payment is standard card-and-contactless across ticket desks, café and bookshop
 
 ## Nearby
 
-The Panier district, Marseille's oldest neighborhood, is a five-minute walk north through narrow lanes and street art. Cathédrale de la Major, the vast 19th-century cathedral, sits right between MuCEM and the Panier. The Vieux-Port itself, with its fish market and ferry rides out to the Frioul islands, is directly adjacent.
+The Panier district, Marseille's oldest neighborhood, is five to ten minutes' walk east, over the footbridge from Fort Saint-Jean, all narrow lanes and street art. Cathédrale de la Major, the vast 19th-century cathedral, sits right between MuCEM and the Panier. The Vieux-Port itself, with its fish market and ferry rides out to the Frioul islands, is directly adjacent.

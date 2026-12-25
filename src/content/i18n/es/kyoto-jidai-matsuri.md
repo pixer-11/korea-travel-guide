@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kyoto-jidai-matsuri
-srcHash: '60630e164cf3'
+srcHash: 'ff6f84011084'
 title: 'Jidai Matsuri de Kioto: fechas, entradas y lugar'
 description: La fecha fijada para el Jidai Matsuri 2026 de Kioto (Japón) era el 22 de octubre de 2026, con un desfile que iba del Palacio Imperial al Santuario Heian.
 quickAnswer: La fecha anunciada para el Jidai Matsuri 2026 de Kioto era el 22 de octubre de 2026. El desfile salía del Palacio Imperial y terminaba en el Santuario Heian. Por Karasuma-dori, Oike-dori y Kawaramachi-dori hay numerosos puntos desde donde verlo gratis, y cerca de la salida se vendían aparte asientos reservados de pago.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Hace falta entrada para ver el Jidai Matsuri?
     a: En la mayor parte del recorrido, por Karasuma-dori, Oike-dori y Kawaramachi-dori, el desfile puede verse de pie sin entrada. La Asociación de Turismo de la Ciudad de Kioto vendía asientos reservados de pago en gradas situadas cerca de la salida.
   - q: ¿Qué estación queda más cerca del desfile?
-    a: Junto a la salida, cerca del Palacio Imperial, se encuentran las estaciones de Marutamachi e Imadegawa, de la línea de metro Karasuma. Para la llegada, en el Santuario Heian, las más próximas son Higashiyama y Jingu-Marutamachi, de la línea Tozai.
+    a: Junto a la salida, cerca del Palacio Imperial, se encuentran las estaciones de Marutamachi e Imadegawa, de la línea de metro Karasuma. Para la llegada, en el Santuario Heian, las más próximas son Higashiyama, de la línea de metro Tozai, y Jingu-Marutamachi, de la línea Keihan.
   - q: ¿Cuánto dura el desfile?
     a: La comitiva completa suele tardar varias horas en pasar, desde media mañana hasta primera hora de la tarde. La mayoría del público no sigue todo el trayecto. Lo habitual es quedarse en un mismo sitio durante una o dos horas.
   - q: ¿Qué más se puede hacer en la zona después del desfile?
@@ -41,7 +41,7 @@ El núcleo religioso del festival lo cierran dos santuarios portátiles (mikoshi
 El desfile arranca cerca del Palacio Imperial de Kioto (Kyoto Gyoen) y baja por Karasuma-dori. Después gira por Oike-dori, sigue por Kawaramachi-dori y termina en el Santuario Heian, en el barrio de Okazaki.
 
 - Estaciones más cercanas a la salida: Marutamachi o Imadegawa (línea Karasuma)
-- Estaciones más cercanas a la llegada: Higashiyama o Jingu-Marutamachi (línea Tozai)
+- Estaciones más cercanas a la llegada: Higashiyama (línea Tozai) o Jingu-Marutamachi (línea Keihan)
 - Como el trayecto atraviesa el centro de Kioto casi en línea recta, resulta sencillo desplazarse a pie entre los distintos puntos de Oike-dori o Kawaramachi-dori
 
 La mayoría del público se queda en un punto fijo del recorrido en lugar de seguir a la comitiva. Esta avanza al paso durante varias horas, y las calles laterales se llenan enseguida en cuanto ha pasado.

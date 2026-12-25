@@ -31,7 +31,7 @@ faq:
   - q: When and where is NTX's X:CONNECT show in Paris?
     a: It's on Wednesday, January 20, 2027, at the Alhambra on rue Yves Toudic, in the 10th arrondissement near Place de la République.
   - q: Which Métro station is closest to the Alhambra?
-    a: Jacques Bonsergent on Line 5 is the closest, a few minutes' walk away. République (Lines 3, 5, 8, 9, 11) is also close, and Gare du Nord is three Line 5 stops away.
+    a: Jacques Bonsergent on Line 5 is the closest, a few minutes' walk away. République (Lines 3, 5, 8, 9, 11) is also close, and Gare du Nord is two Line 5 stops from Jacques Bonsergent.
   - q: Where are tickets sold?
     a: NTX's agency and the X:CONNECT tour promoter handle ticket links, door times and entry rules for the Paris date.
   - q: What is the Alhambra like for a K-pop concert?
@@ -40,6 +40,7 @@ faq:
     a: The Canal Saint-Martin, with its footbridges and lock-side cafés, is a couple of minutes' walk away. Rue de Lancry and Place de la République have plenty of places to eat.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-25'
 ---
 
 ## One night on rue Yves Toudic
@@ -56,7 +57,7 @@ On a January weeknight the Métro is the easiest way in. Line 5 is the one to kn
 
 - **Jacques Bonsergent (Line 5):** the closest station, a few minutes' walk away.
 - **République (Lines 3, 5, 8, 9, 11):** the big interchange, a short walk across the square.
-- **Gare du Nord (Line 5):** Eurostar and Thalys arrivals are just three Line 5 stops from Jacques Bonsergent.
+- **Gare du Nord (Line 5):** Eurostar arrivals are just two Line 5 stops from Jacques Bonsergent.
 - **Gare de l'Est (Line 5):** one stop away, and handy for anyone arriving on trains from eastern France or Germany.
 
 Weeknight Métro service finishes at around 1am. After that, Noctilien night buses run through République. Out-of-town fans usually book hotels around Gare de l'Est or République so they can walk back.

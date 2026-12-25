@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: saint-cloud-paris-region-rock-en-seine-2026
-srcHash: 'de4cc1ca0431'
+srcHash: '1f7f2461dd63'
 title: 'Rock en Seine 2026: lo que hay que saber (Saint-Cloud, París)'
 description: Rock en Seine 2026 estaba previsto para el 26 al 30 de agosto de 2026 en el Domaine national de Saint-Cloud, cerca de París, con The Cure, Nick Cave y Tyler, the Creator como cabezas de cartel.
-quickAnswer: 'Rock en Seine 2026 estaba previsto para el 26 al 30 de agosto de 2026 en el Domaine national de Saint-Cloud, justo al oeste de París. El cartel anunciaba a The Cure, Nick Cave & The Bad Seeds y Tyler, the Creator como cabezas de cartel, junto a Deftones, Turnstile y otros artistas. El recinto queda a poca distancia del centro de París: el RER C llega hasta la estación de Saint-Cloud, desde donde se puede subir a pie o en lanzadera hasta el parque, y la línea 9 de Metro llega hasta Pont de Sèvres, en el lado sur.'
+quickAnswer: 'Rock en Seine 2026 estaba previsto para el 26 al 30 de agosto de 2026 en el Domaine national de Saint-Cloud, justo al oeste de París. El cartel anunciaba a The Cure, Nick Cave & The Bad Seeds y Tyler, the Creator como cabezas de cartel, junto a Deftones, Turnstile y otros artistas. El recinto queda a poca distancia del centro de París: las líneas L y U de Transilien llegan hasta la estación de Saint-Cloud, desde donde se puede subir a pie o en lanzadera hasta el parque, y la línea 9 de Metro llega hasta Pont de Sèvres, en el lado sur.'
 faq:
   - q: ¿Cuáles son las fechas exactas de Rock en Seine 2026?
     a: Rock en Seine 2026 estaba programado del 26 al 30 de agosto de 2026, en Saint-Cloud, París.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Quiénes encabezan el cartel en 2026?
     a: El cartel anunciaba a The Cure, Nick Cave & The Bad Seeds y Tyler, the Creator en lo más alto, con Deftones, Turnstile y otros artistas también confirmados.
   - q: ¿Es necesario reservar alojamiento en Saint-Cloud?
-    a: 'No necesariamente: Saint-Cloud está a poca distancia en RER del centro de París, por lo que la mayoría de los visitantes se aloja en París y se desplaza al festival en lugar de reservar alojamiento en la zona.'
+    a: 'No necesariamente: Saint-Cloud está a poca distancia en tren del centro de París, por lo que la mayoría de los visitantes se aloja en París y se desplaza al festival en lugar de reservar alojamiento en la zona.'
   - q: ¿Qué conviene llevar para un festival al aire libre a finales de agosto?
     a: A finales de agosto, París suele tener días cálidos y noches más frescas, con posibilidad de lluvia en cualquier momento, y el Domaine national de Saint-Cloud es un recinto al aire libre con pocos espacios cubiertos.
 ---
@@ -48,6 +48,6 @@ A finales de agosto, París suele tener un clima cálido y seco, aunque no está
 
 Saint-Cloud es un municipio tranquilo y de nivel adquisitivo alto, con poca infraestructura pensada específicamente para el festival, así que la mayoría de los visitantes come y bebe en los puestos del propio recinto o vuelve a París antes o después del evento. En la zona de la estación de tren del pueblo hay algunos cafés para tomar algo antes del festival, aunque la vida nocturna no tiene nada que ver con la del centro de París.
 
-Para quienes se alojan en París, el regreso tras las actuaciones principales implica colas para el RER, lo que añade tiempo respecto a un trayecto normal en Metro de vuelta a casa.
+Para quienes se alojan en París, el regreso tras las actuaciones principales implica hacer cola para tomar el tren, por lo que se tarda más de lo habitual en volver a casa.
 
 En los grandes festivales, las fechas, los horarios de las actuaciones, las categorías de entradas y las normas del recinto suelen actualizarse cerca de la fecha del evento. Para la edición de 2026, el sitio web oficial de Rock en Seine incluía el programa día a día, los horarios de apertura de puertas, la información sobre transporte y los precios de las entradas.

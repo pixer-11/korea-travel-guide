@@ -1,13 +1,13 @@
 ---
 lang: zh
 slug: guadalajara-plaza-de-la-liberacion
-srcHash: 'cb18465611dd'
+srcHash: '27c96d8b4963'
 title: 瓜达拉哈拉解放广场旅行指南（4.7★）
 description: 解放广场（Plaza de la Liberación）位于瓜达拉哈拉老城区（Zona Centro），是一片开阔的石砌广场，一头连着主教座堂的背面，另一头正对德戈利亚多剧院的柱廊。4.7★（14,440条评价），游客口碑、开放时间和游览贴士都在这里。
 quickAnswer: 解放广场（Plaza de la Liberación）位于瓜达拉哈拉老城区（Zona Centro），是一片开阔的石砌广场，一头连着主教座堂的背面，另一头正对德戈利亚多剧院（Teatro Degollado）的柱廊。这里是公共广场，24小时开放，无需门票。只逛广场的话，留出30到60分钟就够了。要是再去州政府宫（Palacio de Gobierno）看奥罗斯科的壁画，然后一路步行到卡瓦尼亚斯救济院（Hospicio Cabañas），就得花上半天。
 faq:
   - q: 怎样乘公共交通前往解放广场？
-    a: 乘轻轨3号线到主教座堂站（Catedral），这是离广场最近的一站，出站后经过主教座堂，步行片刻即到。轻轨2号线的大学广场站（Plaza Universidad）在广场西南方向几个街区外，靠近华雷斯大道（Avenida Juárez）。
+    a: 乘轻轨3号线到瓜达拉哈拉中心站（Guadalajara Centro），这是离广场最近的一站，出站后经过主教座堂，步行片刻即到。轻轨2号线的大学广场站（Plaza Universidad）在广场西南方向几个街区外，靠近华雷斯大道（Avenida Juárez）。
   - q: 解放广场晚上开放吗？
     a: 开放。这里是公共广场，每天24小时开放。天黑后，主教座堂、州政府宫和德戈利亚多剧院都会亮起灯光。深夜请留在灯火通明的中轴线上，回程最好叫网约车。
   - q: 在那里要待多久？
@@ -59,7 +59,7 @@ faq:
 
 广场的官方地址是C. Pedro Loza 27A, Zona Centro。实际上，一般都是从主教座堂那边或沿伊达尔戈大道（Avenida Hidalgo）过来。推荐以下几种方式：
 
-- **轻轨3号线，主教座堂站（Catedral）：** 离广场最近的站，出站后经过主教座堂，步行片刻即到。
+- **轻轨3号线，瓜达拉哈拉中心站（Guadalajara Centro）：** 离广场最近的站，出站后经过主教座堂，步行片刻即到。
 - **轻轨2号线，大学广场站（Plaza Universidad）：** 位于广场西南方向，相隔几个街区。如果沿华雷斯大道（Avenida Juárez）过来，坐这条线很方便。
 - **网约车或出租车：** 说去德戈利亚多剧院或主教座堂就行，司机都知道。
 

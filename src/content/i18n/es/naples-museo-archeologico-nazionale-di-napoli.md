@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: naples-museo-archeologico-nazionale-di-napoli
-srcHash: 'a950bf929e7f'
+srcHash: 'e3da885a6c40'
 title: 'Museo Archeológico Nacional de Nápoles: Guía de viaje de Nápoles'
 description: 'El Museo Archeologico Nazionale di Napoli (MANN), justo al norte del centro histórico de Nápoles, en Piazza Museo 19, alberga la mejor colección de arte recuperado de Pompeya y Herculano de todo el mundo. 4.6★ (38,511 reseñas): qué dicen los visitantes, horarios y consejos.'
-quickAnswer: El Museo Archeologico Nazionale di Napoli (MANN), justo al norte del centro histórico de Nápoles, en Piazza Museo 19, alberga la mejor colección de arte recuperado de Pompeya y Herculano de todo el mundo. Abre todos los días excepto los martes, de 9:00 a 18:30; conviene reservar entre dos y tres horas, y si lo visitas en fin de semana, ve justo a la apertura, a las 9:00, ya que entre las 10:00 y las 18:00 es cuando hay más aglomeración. Se llega fácilmente a través de las estaciones Cavour o Museo de la Línea 1 del metro, ambas a poca distancia a pie.
+quickAnswer: El Museo Archeologico Nazionale di Napoli (MANN), justo al norte del centro histórico de Nápoles, en Piazza Museo 19, alberga la mejor colección de arte recuperado de Pompeya y Herculano de todo el mundo. Abre todos los días excepto los martes, de 9:00 a 18:30; conviene reservar entre dos y tres horas, y si lo visitas en fin de semana, ve justo a la apertura, a las 9:00, ya que entre las 10:00 y las 18:00 es cuando hay más aglomeración. Se llega desde la estación Museo (Línea 1 del metro) o Piazza Cavour (Línea 2), ambas a poca distancia a pie.
 faq:
   - q: ¿Cuánto tiempo debería dedicarle al Museo Archeologico Nazionale di Napoli?
     a: Calcula al menos dos horas para ver lo más destacado (los Mármoles Farnesio, el Mosaico de Alejandro, los frescos de Pompeya); tres o más si además quieres recorrer la colección egipcia y el Gabinete Secreto.
   - q: ¿Cuál es el mejor momento para visitarlo y evitar las multitudes?
     a: 'Llega justo a la apertura, a las 9:00, especialmente los fines de semana: los datos de afluencia muestran que los sábados y domingos son los días de mayor concurrencia entre las 10:00 y las 18:00.'
   - q: ¿Cómo se llega en metro?
-    a: Toma la Línea 1 del metro hasta la estación Museo o Cavour; ambas están a unos 5 minutos a pie de la entrada en Piazza Museo 19.
+    a: Toma la Línea 1 del metro hasta Museo o la Línea 2 hasta Piazza Cavour. Desde ambas estaciones se llega a la entrada de Piazza Museo 19 en unos cinco minutos a pie como máximo.
   - q: ¿El museo cierra algún día de la semana?
     a: Sí, permanece cerrado todo el día los martes. Abre de 9:00 a 18:30 el resto de los días de la semana, incluidos los fines de semana.
   - q: ¿Conviene visitarlo antes o después de Pompeya?
@@ -32,9 +32,9 @@ La última planta alberga los frescos y el célebre Gabinetto Segreto (Gabinete 
 
 ## Cómo llegar
 
-El museo se encuentra en Piazza Museo 19, en el extremo superior del centro storico, a poca distancia a pie de Via Toledo. Las paradas de metro más cercanas son Museo y Cavour, ambas en la Línea 1, cada una a unos cinco minutos a pie de la entrada; el propio andén de la estación Museo está decorado con arte de temática arqueológica, un pequeño adelanto de lo que espera dentro.
+El museo se encuentra en Piazza Museo 19, en el extremo superior del centro storico, a poca distancia a pie de Via Toledo. Las paradas de metro más cercanas son Museo, en la Línea 1, y Piazza Cavour, en la Línea 2. Desde ambas se llega a la entrada en unos cinco minutos a pie como máximo. La propia estación Museo está decorada con arte de temática arqueológica, un pequeño adelanto de lo que espera dentro.
 
-Si vienes desde la estación central de trenes, Napoli Centrale, el trayecto es corto en transporte público o un paseo de 20 minutos subiendo por Via Foria.
+Si vienes desde la Estación de Nápoles Central (Napoli Centrale), el trayecto es corto en cualquiera de las dos líneas o de una media hora a pie.
 
 El museo también combina de forma natural con una excursión de un día a Pompeya o Herculano: muchos visitantes ven las ruinas por la mañana y las piezas del museo por la tarde, o viceversa, ya que ver ambos en cualquier orden enriquece la comprensión del otro.
 

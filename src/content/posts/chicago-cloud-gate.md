@@ -34,31 +34,18 @@ tags:
 quickAnswer: Cloud Gate (universally nicknamed "The Bean") sits in AT&T Plaza at the northwest corner of Millennium Park, 201 E Randolph St. It's free, open 24 hours, and best visited early morning or after sunset to avoid crowds; give it 20–30 minutes, longer if you want photos under the "omphalos" concave underside.
 faq:
   - q: Is there an admission fee for Cloud Gate?
-    a: >-
-      No. It's a free, outdoor public sculpture in Millennium Park, accessible
-      24 hours a day.
+    a: No. It's a free, outdoor public sculpture in Millennium Park, accessible 24 hours a day.
   - q: How do I get to Cloud Gate by public transit?
-    a: >-
-      Take the CTA Red Line to Lake, or Blue/Brown/Green/Orange/Purple/Pink
-      lines to Washington/Wabash, then walk about 5–10 minutes east into
-      Millennium Park at 201 E Randolph St.
+    a: Take the CTA Red Line to Lake, the Blue Line to Washington, or the Brown, Green, Orange, Pink or Purple Line to Washington/Wabash, then walk about 5–10 minutes east into Millennium Park at 201 E Randolph St.
   - q: How long should I plan to spend there?
-    a: >-
-      Most visitors spend 20–30 minutes circling and photographing the
-      sculpture; allow more time if you're also touring the rest of Millennium
-      Park.
+    a: Most visitors spend 20–30 minutes circling and photographing the sculpture; allow more time if you're also touring the rest of Millennium Park.
   - q: What's the best time to avoid crowds?
-    a: >-
-      Early weekday mornings before 9 a.m. or around sunset are quietest; midday
-      and summer weekends are the busiest.
+    a: Early weekday mornings before 9 a.m. or around sunset are quietest; midday and summer weekends are the busiest.
   - q: What else is nearby worth combining with a visit?
-    a: >-
-      The Crown Fountain, Jay Pritzker Pavilion, Lurie Garden, and the Art
-      Institute of Chicago (via the Nichols Bridgeway) are all within a few
-      minutes' walk.
+    a: The Crown Fountain, Jay Pritzker Pavilion, Lurie Garden, and the Art Institute of Chicago (via the Nichols Bridgeway) are all within a few minutes' walk.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-01'
+updatedDate: '2026-12-25'
 ---
 ## Why go
 
@@ -68,7 +55,7 @@ The mirrored skin reflects and distorts Chicago's skyline, including the Aon Cen
 
 ## Getting there
 
-Cloud Gate sits in AT&T Plaza, in the northwest section of Millennium Park, right at 201 E Randolph St, Chicago, IL 60602. The closest commuter rail stop is Millennium Station on the Metra Electric line, essentially underneath the park, but for regular "L" service, take the Red, Blue, Brown, Green, Orange, Purple, or Pink lines to the Lake stop (Red Line) or Washington/Wabash, both a five-to-ten-minute walk east.
+Cloud Gate sits in AT&T Plaza, in the northwest section of Millennium Park, right at 201 E Randolph St, Chicago, IL 60602. The closest commuter rail stop is Millennium Station on the Metra Electric line, essentially underneath the park, but for regular "L" service, take the Red Line to Lake, the Blue Line to Washington, or the Brown, Green, Orange, Pink or Purple Line to Washington/Wabash. From any of them it is a five-to-ten-minute walk east.
 
 Several downtown bus routes run along Michigan Avenue and Randolph Street within a block or two. If driving, the Millennium Park Garage beneath the park on Michigan Avenue is the most convenient parking, with entrances off Columbus Drive and Monroe Street. The sculpture is a flat, fully accessible walk from any of these points, no stairs required to reach the plaza itself.
 
@@ -78,7 +65,7 @@ The obvious move is to walk all the way around the Bean and then underneath it. 
 
 Early morning light (just after sunrise) gives the cleanest reflections with fewer people in frame, while a blue-hour visit, once the skyline lights come on, turns the surface into a warm-toned mirror of the city.
 
-Cloud Gate is a single stop within a much larger park, so pair it with nearby sights rather than treating it as a standalone errand. The Crown Fountain, with its rotating LED face projections and reflecting pool, is a short walk south and is especially lively with kids in warm weather. The Jay Pritzker Pavilion, Frank Gehry's band shell, hosts free summer concerts a few minutes' walk to the west.
+Cloud Gate is a single stop within a much larger park, so pair it with nearby sights rather than treating it as a standalone errand. The Crown Fountain, with its rotating LED face projections and reflecting pool, is a short walk south and is especially lively with kids in warm weather. The Jay Pritzker Pavilion, Frank Gehry's band shell, hosts free summer concerts a couple of minutes' walk to the northeast.
 
 The Art Institute of Chicago's modern wing is directly across Monroe Street, connected by the Nichols Bridgeway pedestrian bridge, making it easy to combine a Bean visit with a few hours of art.
 

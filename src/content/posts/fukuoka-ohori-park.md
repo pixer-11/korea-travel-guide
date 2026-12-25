@@ -48,35 +48,18 @@ tags:
 quickAnswer: Ohori Park (大濠公園) is a large lakeside park in Fukuoka's Chuo Ward, built around a lagoon-like lake modeled on China's West Lake in Hangzhou. Come for a 1.5-2km loop walk or jog around the water, a paddleboat ride, and a stop at the adjoining Ohori Park Japanese Garden or Fukuoka Art Museum next door. Allow 1.5-2 hours, more if you linger at the lakeside café.
 faq:
   - q: How do I get to Ohori Park from central Fukuoka?
-    a: >-
-      Take the Fukuoka City Subway Kuko (Airport) Line to Ohorikoen Station or
-      Tojinmachi Station — both are a short walk from the lake. From Tenjin it's
-      about a 10-minute subway ride or a 20-25 minute walk through the castle
-      ruins area.
+    a: Take the Fukuoka City Subway Kuko (Airport) Line to Ohorikoen Station, a short walk from the lake. Tojinmachi, one stop further, suits the western side. From Tenjin it's about a 10-minute subway ride or a 20-25 minute walk through the castle ruins area.
   - q: How much time should I plan for a visit?
-    a: >-
-      About 1.5-2 hours covers the lake loop, a boat ride, and the Japanese
-      Garden. Add another hour if you're continuing to the Fukuoka Art Museum or
-      Fukuoka Castle ruins next door.
+    a: About 1.5-2 hours covers the lake loop, a boat ride, and the Japanese Garden. Add another hour if you're continuing to the Fukuoka Art Museum or Fukuoka Castle ruins next door.
   - q: Is there an entrance fee?
-    a: >-
-      The park itself is free and open year-round. The Ohori Park Japanese
-      Garden charges a small separate admission, and boat rentals charge a
-      per-session fee — both are modest but worth confirming on-site since
-      prices can change.
+    a: The park itself is free and open year-round. The Ohori Park Japanese Garden charges a small separate admission, and boat rentals charge a per-session fee — both are modest but worth confirming on-site since prices can change.
   - q: When is the best time to visit?
-    a: >-
-      Late March to early April for cherry blossoms, and autumn for foliage, are
-      the most scenic windows. Early morning or near sunset offer the best light
-      and fewer crowds any time of year.
+    a: Late March to early April for cherry blossoms, and autumn for foliage, are the most scenic windows. Early morning or near sunset offer the best light and fewer crowds any time of year.
   - q: What else is nearby worth combining with the park?
-    a: >-
-      Fukuoka Art Museum sits right on the park's edge, and the ruins of Fukuoka
-      Castle in adjoining Maizuru Park are an easy walk away, making all three
-      doable in a single half-day outing.
+    a: Fukuoka Art Museum sits right on the park's edge, and the ruins of Fukuoka Castle in adjoining Maizuru Park are an easy walk away, making all three doable in a single half-day outing.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-03'
+updatedDate: '2026-12-25'
 ---
 
 ## Why go
@@ -87,7 +70,7 @@ The park's design nods to Hangzhou's West Lake in China, and three small islands
 
 ## Getting there
 
-The park sits between Fukuoka Castle ruins (Maizuru Park) and the Fukuoka Art Museum, making it easy to fold into a half-day covering all three. The nearest subway stop is **Ohorikoen Station** on the Fukuoka City Subway Kuko (Airport) Line, exit and it's a short walk to the lake's edge. **Tojinmachi Station**, also on the Kuko Line, is a similarly close alternative if you're coming from Fukuoka Airport or Tenjin (the ride from Tenjin is about two stops, under 10 minutes).
+The park sits between Fukuoka Castle ruins (Maizuru Park) and the Fukuoka Art Museum, making it easy to fold into a half-day covering all three. The nearest subway stop is **Ohorikoen Station** on the Fukuoka City Subway Kuko (Airport) Line, a short walk from the lake's edge. The ride from Tenjin is two stops, under 10 minutes. **Tojinmachi Station**, one stop further on the same line, is handier for the western side of the lake.
 
 If you're walking from Tenjin instead, it's roughly 20-25 minutes on foot through the castle ruins area, which is a pleasant way to link the two sites. Driving is possible, there's parking near the park, but subway is simpler given central Fukuoka's one-way streets.
 

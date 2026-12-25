@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: beijing-world-aquatics-swimming-championships-25m-beijing
-srcHash: 'f773646e8439'
+srcHash: '02b59928a797'
 title: 'Campeonato Mundial de Natación en piscina corta (25 m) de Pekín: fechas, entradas y sede'
 description: Las fechas del Campeonato Mundial de Natación de World Aquatics en piscina corta (25 m) de Pekín son del 1 al 6 de diciembre de 2026. La sede es el Centro Acuático Nacional de Pekín, el célebre Cubo de Agua del Parque Olímpico.
-quickAnswer: Las fechas del Campeonato Mundial de Natación de World Aquatics en piscina corta (25 m) de Pekín son del 1 al 6 de diciembre de 2026. Las pruebas se disputan en el Centro Acuático Nacional de Pekín, el Cubo de Agua del Parque Olímpico. En worldaquatics.com, World Aquatics publica el calendario de pruebas y los enlaces para la compra de entradas. Desde la estación Olympic Green, en la línea 8 del metro, se llega a pie en pocos minutos.
+quickAnswer: Las fechas del Campeonato Mundial de Natación de World Aquatics en piscina corta (25 m) de Pekín son del 1 al 6 de diciembre de 2026. Las pruebas se disputan en el Centro Acuático Nacional de Pekín, el Cubo de Agua del Parque Olímpico. En worldaquatics.com, World Aquatics publica el calendario de pruebas y los enlaces para la compra de entradas. Desde las estaciones de metro Olympic Green (líneas 8 y 15) y Olympic Sports Center (línea 8) se llega a pie en unos 15 minutos.
 faq:
   - q: ¿Cuáles son las fechas del Campeonato Mundial de Natación en piscina corta (25 m) de Pekín?
     a: Las fechas de esta edición son del 1 al 6 de diciembre de 2026. World Aquatics publica en worldaquatics.com el programa de sesiones de cada jornada.
   - q: ¿Dónde está la sede y cómo se llega?
-    a: Las pruebas se disputan en el Centro Acuático Nacional de Pekín (Cubo de Agua), situado en el Parque Olímpico del distrito de Chaoyang. La parada de metro más cercana es la estación Olympic Green, en la línea 8. También a poca distancia a pie se encuentra la estación Olympic Sports Center, con servicio de las líneas 8 y 15.
+    a: Las pruebas se disputan en el Centro Acuático Nacional de Pekín (Cubo de Agua), situado en el Parque Olímpico del distrito de Chaoyang. Tanto la estación Olympic Sports Center (línea 8) como la estación Olympic Green (líneas 8 y 15) quedan a unos 15 minutos a pie.
   - q: ¿Dónde se venden las entradas?
     a: Los enlaces de venta y la información de cada sesión figuran en el sitio web del organizador, worldaquatics.com. En China, los grandes eventos suelen emplear entradas nominativas, por lo que los espectadores extranjeros llevan consigo el pasaporte con el que hicieron la compra.
   - q: ¿Qué sesiones conviene ver?
@@ -40,8 +40,8 @@ Dentro, las gradas se elevan con gran pendiente a ambos lados del vaso, de maner
 
 El Cubo de Agua se encuentra en el distrito de Chaoyang, al norte de Pekín. La mayoría de los espectadores llega en metro:
 
-- La **estación Olympic Green (línea 8)** es la parada más cercana; desde allí basta cruzar la explanada en unos pocos minutos a pie.
-- Un poco más al sur, también a corta distancia caminando, está la **estación Olympic Sports Center (líneas 8 y 15)**, práctica para quienes vienen por la línea 15.
+- La **estación Olympic Green (líneas 8 y 15)** está al norte del recinto, a unos 15 minutos a pie cruzando la explanada. Es la indicada para quienes vienen por la línea 15.
+- La **estación Olympic Sports Center (línea 8)** queda a una distancia similar, al sur del recinto.
 - Los **taxis y los vehículos de aplicaciones de transporte** dejan a los pasajeros en las calles que rodean el parque, ya que no pueden acceder a la explanada.
 
 A comienzos de diciembre, en Pekín hace frío y el aire es seco. De noche el termómetro baja a menudo de cero, y el viento recorre sin obstáculos la explanada abierta. Lo habitual es vestirse por capas, porque dentro del recinto la temperatura es agradable.

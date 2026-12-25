@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: bordeaux-miroir-d-eau
-srcHash: 'b3d6ff9666e3'
+srcHash: 'be9a5135af15'
 title: 水之镜:波尔多旅行指南
 description: 水之镜(Miroir d'eau)是位于波尔多加龙河(Garonne)畔证券交易所广场(Place de la Bourse)上的浅水倒影池——免费开放、露天可赏，最佳游览时间是清晨或日落之后。
 quickAnswer: 水之镜(Miroir d'eau)是位于波尔多加龙河(Garonne)畔证券交易所广场(Place de la Bourse)上的浅水倒影池——免费开放、露天可赏。最佳体验时间是清晨或日落之后，此时人群渐少，水面在18世纪的立面前化作薄雾。建议安排20-40分钟游览，穿上不介意弄湿的凉鞋，再顺路沿黎塞留河堤(Quai Richelieu)散步一圈。
@@ -11,7 +11,7 @@ faq:
   - q: 一天中什么时候去最好?
     a: 清晨或日落前后一小时，此时人群较少，光线也能最清晰地映出证券交易所广场(Place de la Bourse)的倒影;夏季正午则是人最多、也最炎热的时段。
   - q: 如何乘坐公共交通前往?
-    a: 乘坐B线电车(Tram Line B)到证券交易所广场站(Place de la Bourse),下车即到水池边;也可以从波尔多圣让站(Bordeaux Saint-Jean)乘C线电车(Tram Line C),再沿河边步行一小段路。
+    a: 乘坐C线、D线或E线电车到证券交易所广场站(Place de la Bourse)，下车即到水池边。从波尔多圣让站(Bordeaux Saint-Jean)乘C线电车(Tram Line C)可直达。
   - q: 应该安排多长时间游览?
     a: 大多数游客会花20-40分钟观赏几轮雾化循环并拍照，如果再沿黎塞留河堤(Quai Richelieu)散步，时间可以更长一些。
   - q: 附近有哪些值得一并游览的地方?
@@ -28,7 +28,7 @@ faq:
 
 ## 如何前往
 
-水之镜(Miroir d'eau)位于波尔多市中心的证券交易所广场(Place de la Bourse),就在黎塞留河堤(Quai Richelieu)上，正对加龙河(Garonne)。最近的电车站就是证券交易所广场站(Place de la Bourse),位于B线(Line B)上——一出站基本上就已站在水池边了。从波尔多圣让火车站(Bordeaux Saint-Jean)出发，乘坐C线电车(Tram Line C)朝市中心方向大约15-20分钟车程，再沿河岸步行片刻即可到达。这一带地势平坦，适合推婴儿车出行，只要一到河堤，顺着水面走就绝不会错过。
+水之镜(Miroir d'eau)位于波尔多市中心的证券交易所广场(Place de la Bourse),就在黎塞留河堤(Quai Richelieu)上，正对加龙河(Garonne)。最近的电车站就是证券交易所广场站(Place de la Bourse)，C线、D线和E线都在此停靠——一出站基本上就已站在水池边了。从波尔多圣让火车站(Bordeaux Saint-Jean)出发，乘坐C线电车(Tram Line C)约10分钟即可直达。这一带地势平坦，适合推婴儿车出行，只要一到河堤，顺着水面走就绝不会错过。
 
 ## 何时前往
 

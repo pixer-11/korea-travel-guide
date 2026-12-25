@@ -76,7 +76,7 @@ faq:
     a: The museum sits right on Central Park, so a walk through the park is the obvious pairing. The Guggenheim is about a 10-minute walk north on Fifth Avenue, and the American Museum of Natural History is across the park on the West Side.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-25'
+updatedDate: '2026-12-25'
 ---
 ## Why go
 
@@ -86,7 +86,7 @@ Few museums anywhere hold this much, this consistently well-regarded. It's one o
 
 ## Getting there
 
-The Met sits at 1000 Fifth Avenue at 82nd Street, on the edge of Central Park. The easiest route is the 4/5/6 subway to 86th Street, then a six-block walk west through the park's edge or along Madison and Fifth. The M1, M2, M3, and M4 buses run right up Fifth Avenue and stop within a block. If you're coming from the West Side, cutting straight across Central Park on foot from the 81st Street/Museum of Natural History stop is a pleasant twenty-minute walk in decent weather, and it's a good way to arrive with the building's full facade in front of you rather than popping up beside it.
+The Met sits at 1000 Fifth Avenue at 82nd Street, on the edge of Central Park. The easiest route is the 4/5/6 subway to 86th Street, then a walk of about ten minutes: three blocks west to Fifth Avenue and four blocks south. The M1, M2, M3 and M4 buses run down Fifth Avenue past the museum and back up Madison Avenue, one block east. If you're coming from the West Side, cutting straight across Central Park on foot from the 81st Street/Museum of Natural History stop is a pleasant twenty-minute walk in decent weather, and it's a good way to arrive with the building's full facade in front of you rather than popping up beside it.
 
 ## What to see
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: avellaneda-racing-club-10k-5k-race
-srcHash: '1066a28bd1a9'
+srcHash: '7c6d52b37032'
 title: 'Carrera Racing Club 10K/5K: fechas, entradas y sede (Avellaneda)'
 description: La Carrera Racing Club 10K/5K de Avellaneda es el 6 de diciembre de 2026. Todas sus distancias terminan en el Estadio Presidente Perón, la cancha de Racing, a la que todo el mundo llama El Cilindro.
 quickAnswer: 'La Carrera Racing Club 10K/5K de Avellaneda es el 6 de diciembre de 2026. Todas sus distancias terminan en el Estadio Presidente Perón, la cancha de Racing, conocida por todos como El Cilindro. Hay tres recorridos para elegir: 10 km, 5 km o un trote de 1 km. El estadio queda muy cerca del centro de Buenos Aires, al sur, y desde Constitución se llega en un viaje corto por la línea Roca.'
@@ -11,7 +11,7 @@ faq:
   - q: ¿Dónde está la meta?
     a: Las tres distancias (10 km, 5 km y 1 km) terminan en el Estadio Presidente Perón. Es la cancha de Racing Club, a la que los vecinos llaman El Cilindro.
   - q: ¿Cómo se llega a Avellaneda desde el centro de Buenos Aires?
-    a: Desde Constitución, la línea Roca llega a la estación Avellaneda en pocos minutos. De ahí al estadio se va a pie. También son muchos los colectivos que cruzan el puente Pueyrredón.
+    a: Desde Constitución, la línea Roca llega en pocos minutos a la estación Darío Santillán y Maximiliano Kosteki, que muchos siguen llamando Avellaneda. De ahí al estadio se va a pie. También son muchos los colectivos que cruzan el puente Pueyrredón.
   - q: ¿Pueden participar los niños?
     a: Sí. Las familias suelen elegir la distancia de 1 km, la más corta, para los niños y para quienes corren por primera vez.
   - q: ¿Qué hay cerca del estadio?
@@ -40,7 +40,7 @@ En el hemisferio sur, diciembre es el comienzo del verano, y las mañanas porte�
 
 Avellaneda es un municipio independiente de Buenos Aires. Está frente a La Boca y Barracas, al otro lado del Riachuelo, y desde el centro de la ciudad el trayecto es corto.
 
-- **Tren:** la línea Roca une Constitución con la estación Avellaneda en pocos minutos. Desde allí se llega al estadio caminando por la ciudad.
+- **Tren:** la línea Roca une Constitución con la estación Darío Santillán y Maximiliano Kosteki, antes llamada Avellaneda, en pocos minutos. Desde allí se llega al estadio caminando por la ciudad.
 - **Colectivo y auto:** muchas líneas de colectivo cruzan el puente Pueyrredón hacia Avellaneda. La mañana de la carrera cuesta encontrar estacionamiento cerca del estadio, ya que las calles de los alrededores quedan cortadas por el recorrido.
 - **Punto de referencia:** el Estadio Libertadores de América, cancha de Independiente, está a apenas un par de cuadras de El Cilindro. Que desde la cancha de un club se vea la del otro es el dato más conocido del clásico de Avellaneda.
 

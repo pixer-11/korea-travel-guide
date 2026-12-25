@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: ankara-museum-of-anatolian-civilizations
-srcHash: '5f3a765d695f'
+srcHash: '50d7b6fffc44'
 title: 'Museo de las Civilizaciones de Anatolia: guía de viaje de Ankara'
 description: 'El Museo de las Civilizaciones de Anatolia, instalado en un bazar otomano del siglo XV restaurado en el barrio de Ulus/Kale de Ankara, reúne una de las mejores colecciones del mundo de piezas hititas, frigias y neolíticas. 4,8★ (18.156 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: El Museo de las Civilizaciones de Anatolia ocupa un bazar otomano del siglo XV restaurado en el barrio de Ulus/Kale de Ankara y reúne una de las mejores colecciones del mundo de piezas hititas, frigias y neolíticas. Conviene reservarle entre dos y tres horas. Abre a diario de 8:30 a 21:00 (con una breve pausa de 18:45 a 19:00), y el momento más tranquilo para visitarlo es un día de semana por la tarde, entre las 19:00 y las 21:00; los fines de semana se mantiene concurrido desde la apertura hasta el cierre, con el punto más álgido entre el mediodía y las 18:00.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cuál es el momento más tranquilo para la visita?
     a: Las tardes de los días de semana, entre las 19:00 y las 21:00, son el intervalo más tranquilo según la previsión. Los fines de semana el museo se mantiene concurrido prácticamente todo el día, y la mayor afluencia se da entre el mediodía y las 18:00.
   - q: ¿Cómo se llega al museo desde el centro de Ankara?
-    a: Se puede tomar el metro hasta la estación de Ulus y subir caminando unos 10-15 minutos en dirección al Castillo de Ankara, o bien ir directamente en taxi hasta la calle Gözcü Sokak, en el barrio de Kale.
+    a: Se puede tomar la línea M1 del metro hasta la estación de Ulus y subir caminando unos 15 minutos en dirección al Castillo de Ankara, o bien ir directamente en taxi hasta la calle Gözcü Sokak, en el barrio de Kale.
   - q: ¿Cuál es el horario de apertura?
     a: El museo abre a diario de 8:30 a 18:45 y vuelve a abrir de 19:00 a 21:00, con una breve pausa entre ambos horarios. Conviene confirmar los horarios en la web oficial antes de la visita, ya que pueden cambiar por festivos.
   - q: ¿Qué otros lugares cercanos merece la pena combinar con esta visita?
@@ -56,7 +56,7 @@ Las tardes de los días de semana son el mejor momento. Después de las 19:00 ya
 
 El museo se encuentra en Ulus/Altındağ, el casco histórico de Ankara, en Gözcü Sokak N.º 2, dentro del barrio de Kale (el del castillo). Se llega caminando desde Ulus Meydanı, la plaza principal, en una subida empinada pero corta, de unos 10 a 15 minutos.
 
-En transporte público, se puede tomar la línea de metro Ankaray o M1/M2 hasta la estación de Ulus y subir a pie hacia la ciudadela; las calles empedradas se vuelven estrechas, así que conviene llevar calzado con buen agarre. Si la subida no resulta atractiva, los taxis y las aplicaciones de transporte pueden dejar al visitante más cerca de la entrada.
+En transporte público, se puede tomar la línea M1 del metro hasta la estación de Ulus y subir a pie hacia la ciudadela; las calles empedradas se vuelven estrechas, así que conviene llevar calzado con buen agarre. Si la subida no resulta atractiva, los taxis y las aplicaciones de transporte pueden dejar al visitante más cerca de la entrada.
 
 ## Cómo visitarlo como un local
 

@@ -64,36 +64,18 @@ quickAnswer: >-
   southern tip.
 faq:
   - q: When is the quietest time to visit the English Garden?
-    a: >-
-      On weekends it's quietest from 7am to 8am. It's busiest from 11am to 9pm,
-      so if you want empty paths and the Monopteros to yourself, go early. If
-      you can only come in the afternoon, head north of Kleinhesseloher See.
+    a: On weekends it's quietest from 7am to 8am. It's busiest from 11am to 9pm, so if you want empty paths and the Monopteros to yourself, go early. If you can only come in the afternoon, head north of Kleinhesseloher See.
   - q: How do I get to the English Garden by U-Bahn?
-    a: >-
-      For the middle of the park and the Chinese Tower, take U3/U6 to
-      Universität or Giselastraße. For the Eisbach wave at the southern tip,
-      walk from Odeonsplatz through the Hofgarten, or take tram 18 or bus 100 to
-      Nationalmuseum/Haus der Kunst. For the lake, use Münchner Freiheit.
+    a: For the middle of the park and the Chinese Tower, take U3/U6 to Universität or Giselastraße. For the Eisbach wave at the southern tip, walk from Odeonsplatz through the Hofgarten, or take tram 16 or bus 100 to Nationalmuseum/Haus der Kunst. For the lake, use Münchner Freiheit.
   - q: How much time should I spend in the English Garden?
-    a: >-
-      Plan on half a day to walk from the Eisbach surfers to the Monopteros, the
-      Chinese Tower and the Seehaus on the lake, with a beer garden stop. To see
-      the quieter northern half, a bike and a full day make more sense, since
-      the park has 78km of paths.
+    a: Plan on half a day to walk from the Eisbach surfers to the Monopteros, the Chinese Tower and the Seehaus on the lake, with a beer garden stop. To see the quieter northern half, a bike and a full day make more sense, since the park has 78km of paths.
   - q: Can I swim in the Eisbach?
-    a: >-
-      It's not a good idea. The current is strong and the channel runs into
-      tunnels, and people have drowned there. Watch the surfers from the
-      Prinzregentenstraße bridge instead.
+    a: It's not a good idea. The current is strong and the channel runs into tunnels, and people have drowned there. Watch the surfers from the Prinzregentenstraße bridge instead.
   - q: Can I bring my own food to the beer gardens?
-    a: >-
-      Yes. In traditional Bavarian beer gardens such as those at the Chinese
-      Tower and on the lake, you can bring a picnic to the bare self-service
-      tables. Tables with cloths or table service are for buying from the house,
-      and drinks are bought at the counter.
+    a: Yes. In traditional Bavarian beer gardens such as those at the Chinese Tower and on the lake, you can bring a picnic to the bare self-service tables. Tables with cloths or table service are for buying from the house, and drinks are bought at the counter.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-12'
+updatedDate: '2026-12-25'
 ---
 
 ## Meadows Where Soldiers Once Drilled
@@ -153,7 +135,7 @@ On the paths, cyclists move fast and paths are shared. Walk to the side, and lis
 
 You can enter from many points. These are the most useful:
 
-- **Southern tip and the Eisbach wave:** walk 10–15 minutes from Odeonsplatz (U3/U4/U5/U6) through the Hofgarten. You can also take tram 18 or bus 100 to the Nationalmuseum/Haus der Kunst stop.
+- **Southern tip and the Eisbach wave:** walk 10–15 minutes from Odeonsplatz (U3/U4/U5/U6) through the Hofgarten. You can also take tram 16 or bus 100 to the Nationalmuseum/Haus der Kunst stop.
 - **Middle of the park, Monopteros and Chinese Tower:** U3/U6 to Universität or Giselastraße, then walk east through Schwabing for about 10 minutes.
 - **Kleinhesseloher See and Seehaus:** U3/U6 to Münchner Freiheit, then walk east.
 

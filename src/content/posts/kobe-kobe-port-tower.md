@@ -80,7 +80,7 @@ faq:
     a: The Kobe Maritime Museum sits right beside the tower, and Harborland's restaurants and shops are a 10–15 minute walk west along the waterfront.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-11'
+updatedDate: '2026-12-25'
 ---
 
 You spot it before you reach the water, a lattice of red steel pinched in the middle like an hourglass, rising 108 meters over Kobe's harbor. Kobe Port Tower has anchored Meriken Park since 1963, and it's still the silhouette most people picture when they think of this city.

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: madrid-el-retiro-park
-srcHash: '7d48bb86abd6'
+srcHash: '7801465d395c'
 title: 'Parque del Retiro: guía de viaje de Madrid (4,8★)'
 description: 'El Parque del Retiro se encuentra en el distrito madrileño de Retiro, a 15 minutos a pie al este de Sol y a un paso del Prado. 4,8★ (218.871 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Parque del Retiro se encuentra en el distrito madrileño de Retiro, a 15 minutos a pie al este de Sol y a un paso del Prado. La entrada es gratuita. Abre todos los días a las 6:00 y cierra a medianoche de abril a septiembre y a las 22:00 de octubre a marzo. Las horas más tranquilas van de 7:00 a 10:00; conviene evitar la avalancha de familias, patinadores y músicos callejeros de los fines de semana entre las 12:00 y las 22:00. El Palacio de Cristal está cerrado por restauración, con el fin de las obras previsto para 2027, pero el cercano Palacio de Velázquez está abierto y es gratuito. Conviene reservar al menos dos horas, más si se quiere remar en el lago.
@@ -26,7 +26,7 @@ Y no es exageración. Durante tres siglos, El Retiro fue un jardín real antes d
 
 El punto de partida es el Estanque Grande, el lago rectangular situado en el lado este del parque. Desde el siglo XIX salen barcas de remo desde aquí, y en el extremo opuesto se alza el monumento a Alfonso XII, una columnata de piedra curva coronada por una estatua ecuestre.
 
-Alquilar una barca cuesta una tarifa modesta por cada 30 minutos, y fuera de las horas punta de fin de semana la cola avanza rápido. Desde el lago, caminando diez minutos hacia el suroeste se llega a la Rosaleda, que luce en su mejor momento a finales de mayo, cuando florecen cientos de variedades.
+Alquilar una barca cuesta una tarifa modesta por cada 30 minutos, y fuera de las horas punta de fin de semana la cola avanza rápido. Desde el lago, caminando diez minutos hacia el sur se llega a la Rosaleda, que luce en su mejor momento a finales de mayo, cuando florecen cientos de variedades.
 
 ## Un palacio cerrado y otro abierto
 
@@ -56,7 +56,7 @@ Ese pico llega los fines de semana entre las 12:00 y las 22:00 (entre semana, de
 
 El parque se organiza en zonas poco definidas, y conocerlas ayuda a esquivar las aglomeraciones en lugar de tener que lidiar con ellas. La zona del lago concentra la mayor parte del tránsito peatonal; en cambio, las secciones más tranquilas del norte y del oeste, cerca de la Puerta de Alcalá y de la parada de metro de Retiro, se despejan enseguida a pocos minutos de la entrada.
 
-- **Metro:** las estaciones de Retiro (Línea 2) e Ibiza (Línea 9) dejan en los bordes oeste y sur del parque
+- **Metro:** Retiro (Línea 2) deja en el borde norte del parque e Ibiza (Línea 9), en el este
 - **A pie:** hay 15 minutos caminando desde Sol, o cinco minutos desde la entrada del Prado por Atocha
 - **Qué llevar:** agua y protección contra el sol en verano, ya que al mediodía apenas hay sombra en los prados centrales
 - **Efectivo para las barcas:** tanto el alquiler de barcas como los pequeños quioscos del interior del parque suelen preferir el pago en efectivo o con tarjeta en el momento, en lugar de reservas anticipadas

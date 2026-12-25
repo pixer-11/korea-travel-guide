@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: busan-g-star-2026
-srcHash: '4615f9a44368'
+srcHash: 'e3e6973dea3b'
 title: 'G-STAR 2026: fechas, entradas y sede (Busan)'
 description: Las fechas anunciadas para G-STAR 2026 eran del 19 al 22 de noviembre de 2026, en BEXCO, dentro del distrito de Centum City de Busan.
 quickAnswer: Las fechas anunciadas para G-STAR 2026 eran del 19 al 22 de noviembre de 2026, en BEXCO, dentro del distrito de Centum City de Busan. Se trata de la mayor feria internacional de videojuegos de Corea, con una zona de exposición abierta al público y un área profesional para los visitantes del sector. La estación Centum City, de la línea 2 del metro de Busan, se encuentra justo al lado del centro de convenciones.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuándo y dónde estaba programado G-STAR 2026?
     a: Las fechas anunciadas eran del 19 al 22 de noviembre de 2026, en BEXCO, en la zona de Centum City del distrito de Haeundae-gu, en Busan.
   - q: ¿Cuál es la estación de metro más cercana a BEXCO?
-    a: La estación Centum City, de la línea 2 del metro de Busan. También está señalizada como BEXCO y se sitúa junto al centro de convenciones. La estación Centum, de la línea Donghae, queda a poca distancia a pie.
+    a: La estación Centum City, de la línea 2 del metro de Busan, está justo al lado del centro de convenciones. La estación BEXCO, una parada más al este en la línea 2 y también en la línea Donghae, da acceso al otro extremo del complejo.
   - q: ¿Dónde se publican las entradas y el plano de los pabellones?
     a: En cada edición, la venta de entradas y la distribución de los pabellones suelen correr a cargo de la organización de G-STAR.
   - q: ¿Qué días hay más afluencia?
@@ -30,8 +30,8 @@ En cada edición, la venta de entradas y la distribución de los pabellones suel
 
 BEXCO se encuentra en Haeundae-gu, en la cuadrícula de torres de cristal conocida como Centum City. Estas son las opciones para llegar:
 
-- **Línea 2 del metro de Busan:** la estación Centum City, cuyo segundo nombre es BEXCO, tiene su salida junto a los pabellones.
-- **Línea Donghae:** la estación Centum queda hacia el este, a poca distancia a pie.
+- **Línea 2 del metro de Busan:** la estación Centum City tiene su salida junto a los pabellones. La siguiente parada hacia el este, la estación BEXCO, da acceso al otro extremo del complejo.
+- **Línea Donghae:** la estación BEXCO queda hacia el este, a poca distancia a pie.
 - **Desde el aeropuerto de Gimhae:** el tren ligero llega hasta Sasang, donde se toma la línea 2 en dirección este. Es un trayecto largo que atraviesa toda la ciudad.
 - **Desde la estación de Busan (KTX):** línea 1 hasta Seomyeon y, desde allí, línea 2 en dirección a Jangsan.
 
@@ -52,7 +52,7 @@ En Corea, las normas de las colas son estrictas. Nadie guarda sitio a los amigos
 
 ## Alojamiento cerca de la feria
 
-Los hoteles de Centum City y de la playa de Haeundae son la base natural. La playa está dos paradas al este por la línea 2, en la estación de Haeundae. Rematar la jornada de feria con un paseo vespertino por el paseo marítimo es una costumbre muy extendida: a finales de noviembre hace demasiado frío para bañarse, pero el tiempo acompaña para caminar. A un corto trayecto en taxi hacia el suroeste queda la playa de Gwangalli, frente a la cual se ilumina de noche el puente Gwangan.
+Los hoteles de Centum City y de la playa de Haeundae son la base natural. La playa está tres paradas al este de Centum City por la línea 2, en la estación de Haeundae. Rematar la jornada de feria con un paseo vespertino por el paseo marítimo es una costumbre muy extendida: a finales de noviembre hace demasiado frío para bañarse, pero el tiempo acompaña para caminar. A un corto trayecto en taxi hacia el suroeste queda la playa de Gwangalli, frente a la cual se ilumina de noche el puente Gwangan.
 
 Quienes disponen de un día libre suelen visitar estos lugares:
 

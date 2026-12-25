@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: kuala-lumpur-merdeka-grill-park-hyatt-kuala-lumpur
-srcHash: 'baea49fca34c'
+srcHash: '630b656a936e'
 title: 'Merdeka Grill (Park Hyatt Kuala Lumpur): guía de viaje'
 description: Merdeka Grill es el nuevo restaurante de estilo steakhouse del Park Hyatt Kuala Lumpur, situado en los pisos superiores del Merdeka 118, actualmente el edificio más alto del Sudeste Asiático.
 quickAnswer: Merdeka Grill es el nuevo restaurante de estilo steakhouse del Park Hyatt Kuala Lumpur, situado en los pisos superiores del Merdeka 118, actualmente el edificio más alto del Sudeste Asiático. Conviene ir a cenar para ver el perfil de la ciudad iluminado tras el anochecer, y reservar con antelación, ya que se trata de una dirección recién inaugurada y muy solicitada. Antes de ir, confirma directamente con el Park Hyatt Kuala Lumpur los horarios actuales, el código de vestimenta y la política de reservas.
 faq:
   - q: ¿Cómo se llega a Merdeka Grill?
-    a: Se encuentra dentro del Park Hyatt Kuala Lumpur, en la torre Merdeka 118. La parada de tren más cercana es la estación Merdeka 118, en la línea MRT Kajang, o bien se puede tomar un taxi o Grab directamente hasta el vestíbulo del hotel.
+    a: Se encuentra dentro del Park Hyatt Kuala Lumpur, en la torre Merdeka 118. La parada de tren más cercana es la estación Merdeka, en la línea MRT Kajang, o bien se puede tomar un taxi o Grab directamente hasta el vestíbulo del hotel.
   - q: ¿Hace falta reservar?
     a: Sí. Al tratarse de un restaurante recién inaugurado y de gran repercusión en el edificio más alto del Sudeste Asiático, las mesas se llenan con rapidez, sobre todo las noches de fin de semana. Conviene reservar con antelación a través del Park Hyatt Kuala Lumpur y confirmar los horarios vigentes.
   - q: ¿Cuál es el mejor momento para ir?
@@ -28,7 +28,7 @@ El propio comedor está pensado para sentirse como una extensión de esa altura.
 
 Merdeka Grill se encuentra dentro del Park Hyatt Kuala Lumpur, en la torre Merdeka 118, en la zona de Bukit Bintang / Imbi, en pleno centro de Kuala Lumpur. La torre es inconfundible desde casi cualquier punto del centro de la ciudad, así que orientarse resulta fácil incluso antes de llegar.
 
-El acceso ferroviario más cercano es la estación Merdeka 118, en la línea MRT Kajang, construida específicamente para dar servicio a la torre y conectada mediante pasarelas subterráneas o a nivel de calle. Para las visitas nocturnas, resulta más sencillo tomar un Grab o un taxi con taxímetro, ya que la parada deja al visitante justo en la entrada del vestíbulo del hotel, y no en la salida de una estación.
+El acceso ferroviario más cercano es la estación Merdeka de la línea MRT Kajang, en Jalan Hang Jebat, junto a la torre. Un paso peatonal la conecta con la estación Plaza Rakyat de las líneas Ampang y Sri Petaling del LRT. Para las visitas nocturnas, resulta más sencillo tomar un Grab o un taxi con taxímetro, ya que la parada deja al visitante justo en la entrada del vestíbulo del hotel, y no en la salida de una estación.
 
 ## Qué esperar dentro
 

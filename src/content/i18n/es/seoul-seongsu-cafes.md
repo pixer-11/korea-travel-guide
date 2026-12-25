@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: seoul-seongsu-cafes
-srcHash: '30d9267ec4ee'
+srcHash: 'd02d12a4e27d'
 title: Cafeterías de Seongsu en Seúl
 description: Seongsu-dong, el antiguo distrito de fábricas de calzado de Seúl, es hoy la mayor concentración de cafeterías de diseño de la ciudad, instaladas en antiguos almacenes y talleres reconvertidos.
 quickAnswer: 'Seongsu-dong, el antiguo distrito de fábricas de calzado de Seúl, es hoy la mayor concentración de cafeterías de diseño de la ciudad, instaladas en antiguos almacenes y talleres reconvertidos. Instálate cerca de la estación de Seongsu (Línea 2) o de la estación de Ttukseom (Línea 2), y calcula entre dos y tres horas de paseo más una parada para tomar café con calma: este es un barrio que se explora a pie, no un destino puntual. Ve un día de semana por la mañana si quieres conseguir sitio de verdad; los fines de semana traen largas colas en los lugares más fotogénicos.'
@@ -15,7 +15,7 @@ faq:
   - q: ¿Qué debería pedir o buscar en concreto?
     a: Busca tostadores de especialidad independientes que tuesten in situ, en lugar de cadenas de café, además de menús centrados en postres con pasteles elaborados y helado soft. Muchas cafeterías de varios pisos tienen una azotea o terraza que vale la pena preguntar por ella.
   - q: ¿Qué más hay cerca si quiero alargar la visita?
-    a: Seoul Forest Park está a poca distancia a pie para una pausa en zona verde, y la zona de la Universidad de Konkuk queda unas paradas más allá en la Línea 2, ideal para vida nocturna y comida de ambiente universitario si buscas un cambio de ritmo.
+    a: Seoul Forest Park está a poca distancia a pie para una pausa en zona verde, y la zona de la Universidad de Konkuk queda una parada más allá en la Línea 2, ideal para vida nocturna y comida de ambiente universitario si buscas un cambio de ritmo.
 ---
 
 ## Por qué Seongsu se convirtió en el distrito de cafeterías de Seúl
@@ -46,6 +46,6 @@ Muchas cafeterías rotan sus productos de temporada, así que una bebida de matc
 
 ## Cerca de allí y consejos prácticos
 
-Seongsu conecta fácilmente con otros distritos junto al río: la zona de la Universidad de Konkuk (Línea 2, a pocas paradas) ofrece más vida nocturna y comida de ambiente universitario si buscas un contraste después de una tarde de cafeterías. Como muchas cafeterías de Seongsu son edificios industriales reconvertidos, la accesibilidad puede ser irregular: son frecuentes las puertas estrechas, los escalones y los espacios elevados para sentarse, así que los viajeros con problemas de movilidad quizá quieran revisar fotos o llamar con antelación.
+Seongsu conecta fácilmente con otros distritos junto al río: la zona de la Universidad de Konkuk (Línea 2, a una parada) ofrece más vida nocturna y comida de ambiente universitario si buscas un contraste después de una tarde de cafeterías. Como muchas cafeterías de Seongsu son edificios industriales reconvertidos, la accesibilidad puede ser irregular: son frecuentes las puertas estrechas, los escalones y los espacios elevados para sentarse, así que los viajeros con problemas de movilidad quizá quieran revisar fotos o llamar con antelación.
 
 Rara vez se necesita efectivo; el pago con tarjeta y móvil es lo habitual en las cafeterías de Seúl. Por último, plantea Seongsu como un itinerario de picoteo más que como una parada única: elige una cafetería para sentarte con calma a tomar café y pastel, y luego camina por las manzanas de alrededor para disfrutar de la arquitectura y los escaparates, en lugar de intentar pedir algo en cada sitio.

@@ -39,28 +39,21 @@ place:
 tags:
   - guangzhou
   - top attraction
-quickAnswer: >-
-  Huacheng Square is the vast paved plaza at the heart of Tianhe's CBD, ringed
-  by the Guangzhou Opera House, Guangdong Museum, Guangzhou Library and the
-  Canton Tower across the river — free to walk through any time, and most
-  rewarding in the late afternoon before the skyline lights up. It's an easy,
-  under-visited add-on if you're already heading to the Opera House or Canton
-  Tower, best reached via Zhujiang New Town or Gymnasium metro stations on Line
-  3.
+quickAnswer: Huacheng Square is the vast paved plaza at the heart of Tianhe's CBD, ringed by the Guangzhou Opera House, Guangdong Museum, Guangzhou Library and the Canton Tower across the river — free to walk through any time, and most rewarding in the late afternoon before the skyline lights up. It's an easy, under-visited add-on if you're already heading to the Opera House or Canton Tower, best reached via Zhujiang New Town metro station on Lines 3 and 5.
 faq:
   - q: Is there an entrance fee for Huacheng Square?
     a: No, it's a free, open public plaza with no gate or set opening hours, so you can walk through any time of day.
   - q: How do I get to Huacheng Square by metro?
-    a: Take Guangzhou Metro Line 3 to Zhujiang New Town or Gymnasium station; both exits put you within a short walk of the square.
+    a: Take Guangzhou Metro Line 3 or 5 to Zhujiang New Town station, about 10 minutes from the square on foot. The small APM line runs underneath it and stops at Huacheng Dadao.
   - q: How much time should I budget for a visit?
     a: 30–45 minutes if you're passing through to nearby sights, up to an hour if you want to sit, photograph the Opera House, or wait for evening lights.
   - q: What's the best time of day to visit?
     a: Late afternoon to early evening, when the heat breaks and the surrounding towers and Canton Tower across the river begin lighting up; summer midday can be very hot with little shade.
   - q: What else can I combine it with nearby?
-    a: The Guangzhou Opera House, Guangdong Museum, and Guangzhou Library sit right at its edges, and the Canton Tower is a short walk across the Pearl River.
+    a: The Guangzhou Opera House, Guangdong Museum, and Guangzhou Library sit right at its edges, and the Canton Tower stands across the Pearl River, a few stops on the APM line or 20 to 30 minutes on foot over the Haixin footbridge.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-04'
+updatedDate: '2026-12-25'
 ---
 
 ## Why go
@@ -71,7 +64,7 @@ The square is the connective tissue between all of them, and that's exactly why 
 
 ## Getting there
 
-The square sits in Tianhe District, in the heart of the Zhujiang New Town CBD. The most direct approach is Line 3 of the Guangzhou Metro, get off at Zhujiang New Town station or Gymnasium station, both of which put you within a short walk of the plaza's edges. If you're coming from the Canton Tower side of the river, it's a straightforward walk or a quick ride across one of the nearby bridges.
+The square sits in Tianhe District, in the heart of the Zhujiang New Town CBD. The simplest approach is Line 3 or 5 of the Guangzhou Metro to Zhujiang New Town station, about 10 minutes away on foot. The small APM line runs right under the plaza and stops at Huacheng Dadao. If you're coming from the Canton Tower side of the river, it's a straightforward walk or a quick ride across one of the nearby bridges.
 
 Because it's an open-air public space, there's no admission fee and no set opening hours. You can drift through at any point in your day.
 
@@ -97,4 +90,4 @@ The most common visitor mistake is treating the square as a five-minute photo st
 
 ## Nearby attractions worth combining
 
-Because the square sits at the center of Zhujiang New Town, it pairs naturally with a half-day loop: Guangzhou Opera House and Guangdong Museum flank the plaza directly, Guangzhou Library sits alongside them, and the Canton Tower is a short walk or one-bridge-crossing away across the Pearl River. If you're touring Tianhe's modern architecture, Huacheng Square is the natural hub to start from and return to between stops.
+Because the square sits at the center of Zhujiang New Town, it pairs naturally with a half-day loop: Guangzhou Opera House and Guangdong Museum flank the plaza directly, Guangzhou Library sits alongside them, and the Canton Tower is across the Pearl River, a few stops on the APM line or 20 to 30 minutes on foot over the Haixin footbridge. If you're touring Tianhe's modern architecture, Huacheng Square is the natural hub to start from and return to between stops.

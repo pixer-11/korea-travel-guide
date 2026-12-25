@@ -34,18 +34,19 @@ tags:
   - "hidden gem"
 quickAnswer: "Barnett Park Cave is a volcanic rock shelter in a quiet reserve in Redcliffs, Christchurch, reached by a short walking track up a valley in the Port Hills. Most of Christchurch drives past on the way to Sumner, so it's a calm outing. Allow about an hour, wear grippy shoes, and check track status with Christchurch City Council before you go."
 faq:
-  - q: "Where exactly is Barnett Park Cave?"
-    a: "It's at the head of Barnett Park, a reserve in a valley behind Redcliffs village on the coastal road between Ferrymead and Sumner in Christchurch. A short walking track runs from the park up to the cave."
-  - q: "How do I get there without a car?"
-    a: "Take the Metro Purple Line bus towards Sumner, get off in Redcliffs village, then walk up into Barnett Park and follow the track up the valley."
-  - q: "How long does the walk take?"
-    a: "Most people spend 45 minutes to an hour on the round trip, including time at the cave. The climb is short and fairly gentle, but the surface is rough earth and rock."
-  - q: "Is the track open and safe since the earthquakes?"
-    a: "Port Hills tracks and caves have been closed at times because of rockfall risk since 2011. Check the Christchurch City Council's Port Hills track updates before you go, and obey any signs or fencing on site."
-  - q: "What else is nearby?"
-    a: "Sumner Beach and Cave Rock, Shag Rock (Rapanui) at Moncks Bay, Ferrymead Heritage Park and Taylors Mistake are all a short drive along the same coast."
+  - q: Where exactly is Barnett Park Cave?
+    a: It's at the head of Barnett Park, a reserve in a valley behind Redcliffs village on the coastal road between Ferrymead and Sumner in Christchurch. A short walking track runs from the park up to the cave.
+  - q: How do I get there without a car?
+    a: Take Metro bus route 3 towards Sumner, get off in Redcliffs village, then walk up into Barnett Park and follow the track up the valley.
+  - q: How long does the walk take?
+    a: Most people spend 45 minutes to an hour on the round trip, including time at the cave. The climb is short and fairly gentle, but the surface is rough earth and rock.
+  - q: Is the track open and safe since the earthquakes?
+    a: Port Hills tracks and caves have been closed at times because of rockfall risk since 2011. Check the Christchurch City Council's Port Hills track updates before you go, and obey any signs or fencing on site.
+  - q: What else is nearby?
+    a: Sumner Beach and Cave Rock, Shag Rock (Rapanui) at Moncks Bay, Ferrymead Heritage Park and Taylors Mistake are all a short drive along the same coast.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-25'
 ---
 ## A valley most of Sumner Road drives past
 
@@ -68,7 +69,7 @@ Once you're inside the overhang, Main Road's traffic noise mostly drops away. Th
 
 ## Getting to Redcliffs and the track
 
-Redcliffs is on the coastal road between Ferrymead and Sumner, roughly 20–25 minutes' drive from the central city. The Metro Purple Line bus runs along Main Road towards Sumner. Get off in Redcliffs village and walk up into the park from there.
+Redcliffs is on the coastal road between Ferrymead and Sumner, roughly 20–25 minutes' drive from the central city. Metro bus route 3, the former Purple Line, runs along Main Road towards Sumner. Get off in Redcliffs village and walk up into the park from there.
 
 If you're driving, use the street parking near the park entrance and respect residents' driveways. These are quiet residential streets. From the park, the walk up to the cave is short, making for an easy round trip.
 

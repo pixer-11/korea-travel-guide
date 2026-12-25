@@ -52,7 +52,7 @@ faq:
     a: Chiba Shrine is just outside the park, and Chiba Zoological Park is a short trip away, making them easy to combine with a park visit.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-01'
+updatedDate: '2026-12-25'
 heroImage:
   url: >-
     https://upload.wikimedia.org/wikipedia/commons/b/b7/Watauchi-ike_of_Chiba_Park_20110412a.jpg
@@ -72,7 +72,7 @@ In spring, rows of cherry trees along the water turn the whole park pink, and in
 
 ## Getting there
 
-The park sits at 3 Chome-1-1 Benten, in Chuo Ward, right in the heart of Chiba City. It's about a 15-20 minute walk from JR Chiba Station (JR Sobu, Sotobo, and Uchibo Lines, plus the Keisei Chiba Line), or a shorter ride on a local bus toward Chiba Shiyakusho-mae. If you're coming from Tokyo, Chiba Station is roughly 40 minutes from Tokyo Station on the JR Sobu Rapid Line, making this a realistic half-day trip rather than an overnight one.
+The park sits at 3 Chome-1-1 Benten, in Chuo Ward, right in the heart of Chiba City. The Chiba Urban Monorail has a stop at the park, Chiba-koen, one stop from Chiba Station on Line 2. On foot it's about 15 minutes from JR Chiba Station (Sobu, Sotobo and Uchibo Lines) or Keisei Chiba Station next to it. If you're coming from Tokyo, Chiba Station is roughly 40 minutes from Tokyo Station on the JR Sobu Rapid Line, making this a realistic half-day trip rather than an overnight one.
 
 Chiba Monorail also has a stop, Chiba Koen, that puts you right at the park's edge, useful if you're already using the monorail to reach the zoo or Chiba Port area.
 

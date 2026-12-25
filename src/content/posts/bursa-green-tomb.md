@@ -71,12 +71,12 @@ faq:
   - q: How long should I spend there?
     a: Most visitors spend 30–45 minutes, longer if you also walk through the Green Mosque just below it.
   - q: How do I get there without a car?
-    a: Take the T1 tram to the Yeşil stop, then walk uphill a few minutes, or take a short taxi ride from central Bursa.
+    a: From the Heykel stop on the T1 tram, walk east over the Setbaşı bridge and up Yeşil Caddesi, 10 to 15 minutes in all. The T3 heritage tram stops a little nearer, at Gökdere, and a taxi from central Bursa is a short ride.
   - q: Is there a dress code?
     a: Yes, it's an active tomb and place of worship, so cover shoulders and knees, and remove shoes before entering the carpeted interior.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-29'
+updatedDate: '2026-12-25'
 ---
 ## Why go
 
@@ -98,7 +98,7 @@ At the center sits Mehmed I's cenotaph, oversized and tiled in the same palette,
 
 The address is Yeşil, 1. Yeşil Cd. 66-1, in Yıldırım, a short uphill walk from Bursa's Ulu Cami and the Koza Han bazaar area. Most visitors combine it with the Green Mosque (Yeşil Cami), which sits just below it down a set of steps.
 
-If you're coming from central Bursa, a taxi or the T1 tram to the Yeşil stop drops you within a few minutes' walk. The climb is gentle but real. Wear shoes with grip, since the courtyard stones get polished smooth from foot traffic.
+If you're coming from central Bursa, a taxi is the easy way up. The T1 tram takes you as far as Heykel, from where it's a 10 to 15 minute walk east over the Setbaşı bridge and up Yeşil Caddesi. The T3 heritage tram stops a little nearer, at Gökdere. The climb is gentle but real. Wear shoes with grip, since the courtyard stones get polished smooth from foot traffic.
 
 ## When to go
 

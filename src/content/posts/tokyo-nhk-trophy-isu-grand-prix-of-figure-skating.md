@@ -27,7 +27,7 @@ faq:
   - q: Can I throw flowers or plush toys onto the ice?
     a: Yes, it is a long-standing tradition at Japanese competitions. Gifts are normally wrapped, for example flowers in cellophane and soft toys in clear bags, so nothing comes loose on the ice. Young skaters collect them between performances.
   - q: What is there to do near the arena between sessions?
-    a: Jindaiji temple, known for the soba shops along its approach, and the Jindai Botanical Gardens are a short bus or taxi ride north. Ajinomoto Stadium is right next door, and Chofu Station's shops and restaurants are one stop away.
+    a: Jindaiji temple, known for the soba shops along its approach, and the Jindai Botanical Gardens are a short bus or taxi ride north. Ajinomoto Stadium is right next door, and Chofu Station's shops and restaurants are two stops away by local train.
 aiGenerated: true
 draft: false
 heroImage:
@@ -40,6 +40,7 @@ heroImage:
     'y': 20
     top: 12
     bottom: 28
+updatedDate: '2026-12-25'
 ---
 ## Three days in Chofu, and the series ends here
 
@@ -61,7 +62,7 @@ Like any hall holding a full ice sheet, the seating bowl is cold. Regular rink-g
 
 The train is the easy way in. The nearest station is Tobitakyu on the Keio Line, a short, level walk from the arena that takes about five minutes.
 
-- **From Shinjuku:** the Keio Line runs west. Faster trains often skip Tobitakyu, so many riders change at Chofu Station for a local train and ride one more stop.
+- **From Shinjuku:** the Keio Line runs west. Faster trains often skip Tobitakyu, so many riders change at Chofu Station for a local train and ride two more stops.
 - **From Chofu Station:** there is a straight run along the Keio Line, or a longer walk for those who want the air.
 - **Leaving after the last session:** the platform at Tobitakyu typically gets packed at once. Lots of fans walk to Chofu or wait in a nearby café until the crowd at the gates has thinned.
 
@@ -105,4 +106,4 @@ Long gaps between sessions are normal, and Chofu has a good way to fill one. Jin
 
 The Jindai Botanical Gardens are next to the temple. In late November the trees around the area are usually turning colour.
 
-For something closer, the shops and restaurants around Chofu Station are one stop away on the Keio Line. Many visiting fans also stay in Shinjuku, which has the widest choice of hotels and a direct line back to the rink each morning.
+For something closer, the shops and restaurants around Chofu Station are two stops away by local train on the Keio Line. Many visiting fans also stay in Shinjuku, which has the widest choice of hotels and a direct line back to the rink each morning.

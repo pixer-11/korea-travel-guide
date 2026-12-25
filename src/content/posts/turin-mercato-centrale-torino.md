@@ -39,31 +39,18 @@ tags:
 quickAnswer: Mercato Centrale Torino is a multi-stall food hall inside the historic Porta Palazzo market building on Piazza della Repubblica. Go stall-hopping for Piedmontese classics, pizza, and vermouth. It's open daily 8am–midnight, so aim for a weekday afternoon lull between lunch and aperitivo to avoid the Friday/Saturday evening crush.
 faq:
   - q: How do I get to Mercato Centrale Torino?
-    a: >-
-      It's at Piazza della Repubblica 25, a 12–15 minute walk from Porta Nuova
-      or Porta Susa train stations, or a direct stop on tram lines 4 and 13.
+    a: It's at Piazza della Repubblica 25, about 25 minutes on foot from Porta Nuova or Porta Susa train station. Tram line 4 runs straight there from Porta Nuova.
   - q: What are the opening hours?
-    a: >-
-      The market is open every day, 8am to midnight, so it covers breakfast
-      through late dinner without a midday closure.
+    a: The market is open every day, 8am to midnight, so it covers breakfast through late dinner without a midday closure.
   - q: When is the best time to go to avoid crowds?
-    a: >-
-      Weekday afternoons, between the lunch rush and the evening aperitivo hour,
-      are noticeably calmer. Friday and Saturday nights after 7pm get the
-      busiest.
+    a: Weekday afternoons, between the lunch rush and the evening aperitivo hour, are noticeably calmer. Friday and Saturday nights after 7pm get the busiest.
   - q: How does ordering and paying work?
-    a: >-
-      There's no single menu — you order and pay at individual stalls (card is
-      standard, though cash is handy for smaller vendors) and carry food to
-      shared communal tables.
+    a: There's no single menu — you order and pay at individual stalls (card is standard, though cash is handy for smaller vendors) and carry food to shared communal tables.
   - q: What's nearby worth combining with a visit?
-    a: >-
-      The outdoor Porta Palazzo market stalls surround the building and are
-      liveliest before noon; Piazza Castello and the Egyptian Museum are about a
-      10-minute walk south.
+    a: The outdoor Porta Palazzo market stalls surround the building and are liveliest before noon; Piazza Castello and the Egyptian Museum are about a 10-minute walk south.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-20'
+updatedDate: '2026-12-25'
 ---
 ## Why go
 
@@ -73,7 +60,7 @@ The appeal is choice without compromise: your group can scatter across counters 
 
 ## Getting there
 
-The market sits at Piazza della Repubblica 25, right where Turin's historic center gives way to the multicultural Porta Palazzo district. It's an easy 12–15 minute walk north from Porta Nuova or Porta Susa if you're coming from the station, or you can hop on tram lines 4 or 13, both of which stop right at the square. If you're already sightseeing around Piazza Castello or the Egyptian Museum, it's a flat, straightforward 10-minute walk up Via Milano.
+The market sits at Piazza della Repubblica 25, right where Turin's historic center gives way to the multicultural Porta Palazzo district. From Porta Nuova or Porta Susa train station it's about 25 minutes on foot, or you can hop on tram line 4 at Porta Nuova, which stops right at the square. If you're already sightseeing around Piazza Castello or the Egyptian Museum, it's a flat, straightforward 10-minute walk up Via Milano.
 
 Look for the long glass-roofed pavilion with market stalls spilling out onto the piazza. That's Porta Palazzo proper, and the Mercato Centrale entrance is set within it.
 

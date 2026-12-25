@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bursa-tophane-clock-tower
-srcHash: '2401247a436c'
+srcHash: '33acd5555d3a'
 title: 'Torre del Reloj de Tophane: Guía de viaje de Bursa (4,7★)'
 description: 'La Torre del Reloj de Tophane se encuentra en el Parque Tophane, en el borde de la antigua ciudadela de Bursa: una torre neoclásica de 15 metros reconstruida en 1905, de visita gratuita a cualquier hora, día o noche. 4,7★ (27.128 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: 'La Torre del Reloj de Tophane se encuentra en el Parque Tophane, en el borde de la antigua ciudadela de Bursa: una torre neoclásica de 15 metros reconstruida en 1905, de visita gratuita a cualquier hora, día o noche. Ve entre las 7:00 y las 10:00 los días de semana (7:00–9:00 los fines de semana) para tener la terraza y sus vistas del Uludağ casi para ti solo, ya que se llena desde las 11:00 hasta la noche los fines de semana. Calcula entre 30 y 45 minutos, más si te quedas para ver la puesta de sol sobre el Valle de Nilüfer.'
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuánto tiempo debería planear pasar aquí?
     a: La mayoría de los visitantes pasa entre 30 y 45 minutos, más si te sientas en alguno de los jardines de té junto al mirador o si prolongas la visita hasta las cercanas tumbas de Osman y Orhan Gazi.
   - q: ¿Cómo llego sin coche?
-    a: Toma el tranvía T1 Bursaray hasta Şehreküstü y sube caminando hacia la ciudadela, o camina entre 10 y 15 minutos cuesta arriba desde el centro de Bursa, cerca de Heykel.
+    a: Toma el tranvía T1 hasta Çatalfırın, al pie de la colina, o el metro BursaRay (M1 o M2) hasta Şehreküstü, a unos 10 minutos a pie, y sube atravesando las puertas de la ciudadela. Desde el centro de Bursa, cerca de Heykel, son entre 10 y 15 minutos a pie cuesta arriba.
   - q: ¿Qué más hay cerca que valga la pena combinar con esta parada?
     a: Las tumbas de los dos primeros sultanes otomanos están a dos minutos a pie, y la Ulu Cami junto con el bazar Koza Han quedan a unos 15–20 minutos cuesta abajo.
 ---
@@ -35,7 +35,7 @@ Se alza donde antes hubo una torre de vigilancia bizantina y, más tarde, un dep
 La torre se encuentra dentro del Parque Tophane, en el distrito de Osmangazi, en la calle Yiğitler Caddesi.
 
 - **A pie**: es una caminata cuesta arriba de 10 a 15 minutos desde la zona central de Bursa, Heykel/Atatürk Caddesi, atravesando las estrechas callejuelas del antiguo barrio de Hisar.
-- **En tranvía**: toma el tranvía T1 Bursaray hasta la parada Şehreküstü y luego sube caminando por las puertas de la ciudadela.
+- **En tranvía o metro**: la parada Çatalfırın del tranvía T1 está al pie de la colina y la estación Şehreküstü del metro BursaRay (líneas M1 y M2) queda a unos 10 minutos a pie. Desde cualquiera de las dos, sube a pie atravesando las puertas de la ciudadela.
 - **En taxi**: un trayecto corto y económico desde cualquier punto del centro de Bursa, si prefieres evitar la subida.
 
 El parque en sí está abierto las 24 horas, todos los días, así que no hay horario de verja que planificar.

@@ -56,42 +56,21 @@ place:
 tags:
   - hiroshima
   - historic site
-quickAnswer: >-
-  Mitaki Temple (Mitaki-ji) is a wooded, waterfall-fed Shingon Buddhist temple
-  tucked into a ravine above Mitaki Station, about 10 minutes by JR train from
-  Hiroshima Station — a quiet counterpoint to the Peace Memorial Park. Budget
-  45–75 minutes to walk the mossy stone paths past three waterfalls, a
-  three-story pagoda, and hundreds of weathered Jizo statues. Crowd data shows
-  it's calm across an 8am–5pm window even on weekends, though it can fill up
-  between 9am and 4pm on Saturdays and Sundays, so an early or late visit is
-  your best bet.
+quickAnswer: Mitaki Temple (Mitaki-ji) is a wooded, waterfall-fed Shingon Buddhist temple tucked into a ravine above Mitaki Station, about 10 minutes by JR train from Hiroshima Station — a quiet counterpoint to the Peace Memorial Park. Budget 45–75 minutes to walk the mossy stone paths past three waterfalls, a three-story pagoda, and hundreds of weathered Jizo statues. It's open 8am–5pm and stays calm on most weekdays, but it can fill up between 9am and 4pm on Saturdays and Sundays, so an early or late visit is your best bet.
 faq:
   - q: How do I get to Mitaki Temple from Hiroshima Station?
-    a: >-
-      Take the JR Sanyo Line to Mitaki Station (about 10 minutes), then walk
-      uphill roughly 15-20 minutes following signage to the temple entrance.
+    a: Take the JR Kabe Line to Mitaki Station (about 10 minutes), then walk uphill roughly 15-20 minutes following signage to the temple entrance.
   - q: How long should I plan to spend there?
-    a: >-
-      Most visitors spend 45 minutes to just over an hour walking the main
-      paths; add extra time to reach the upper waterfalls, which see fewer
-      visitors.
+    a: Most visitors spend 45 minutes to just over an hour walking the main paths; add extra time to reach the upper waterfalls, which see fewer visitors.
   - q: When is the quietest time to visit?
-    a: >-
-      Foot-traffic data shows it stays calm across an 8am-5pm window on both
-      weekdays and weekends; try to avoid Saturday and Sunday between 9am and
-      4pm when it's busiest.
+    a: Foot-traffic data shows it stays calm across an 8am-5pm window on both weekdays and weekends; try to avoid Saturday and Sunday between 9am and 4pm when it's busiest.
   - q: Is there an entrance fee?
-    a: >-
-      There's no formal ticket booth; a small donation at the entrance box is
-      customary, so it's worth carrying some cash.
+    a: There's no formal ticket booth; a small donation at the entrance box is customary, so it's worth carrying some cash.
   - q: What's the best time of year to visit?
-    a: >-
-      Mid-November to early December for fall foliage around the pagoda and
-      waterfalls; spring offers fresh greenery and light cherry blossoms near
-      the entrance.
+    a: Mid-November to early December for fall foliage around the pagoda and waterfalls; spring offers fresh greenery and light cherry blossoms near the entrance.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-06'
+updatedDate: '2026-12-25'
 ---
 
 ## Why Mitaki Temple is worth the detour
@@ -102,7 +81,7 @@ Founded in the 9th century and rebuilt after the 1945 bombing, the temple ground
 
 ## Getting there
 
-Take the JR Sanyo Line from Hiroshima Station to Mitaki Station. It's a short, roughly 10-minute ride, and only a few stops. From the station, it's about a 15-20 minute walk uphill, following signs through a residential neighborhood before the road narrows and the trees close in. There's no dramatic entrance plaza; you simply arrive at a wooden gate flanked by moss-covered stone lanterns, and the city noise drops away almost immediately.
+Take the JR Kabe Line from Hiroshima Station to Mitaki Station. It's a short, roughly 10-minute ride, and only a few stops. From the station, it's about a 15-20 minute walk uphill, following signs through a residential neighborhood before the road narrows and the trees close in. There's no dramatic entrance plaza; you simply arrive at a wooden gate flanked by moss-covered stone lanterns, and the city noise drops away almost immediately.
 
 Because it sits outside the main tourist loop around the Peace Park and A-Bomb Dome, you won't find big tour buses here, which keeps the pace unhurried even on a clear autumn Saturday.
 

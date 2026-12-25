@@ -27,7 +27,7 @@ faq:
   - q: When and where is KinderExpo Uzbekistan 2026?
     a: It runs from December 9 to 11, 2026, at Uzexpocentre on Amir Temur Avenue in Tashkent's Yunusobod district.
   - q: How do I get to Uzexpocentre by metro?
-    a: Take the Yunusobod (blue) line to Bodomzor station, which is a short walk from the exhibition grounds. Yandex Go taxis are the usual alternative, and drivers know the venue by name.
+    a: Take the Yunusobod (green) line to Bodomzor station, which is a short walk from the exhibition grounds. Yandex Go taxis are the usual alternative, and drivers know the venue by name.
   - q: Who is the exhibition for?
     a: It is a trade show for maternity and childhood products. Most visitors are retailers, distributors, pharmacy buyers and manufacturers. Visitors usually register online through the official KinderExpo Uzbekistan site and collect a badge at the entrance.
   - q: How long do visitors usually spend there?
@@ -37,6 +37,7 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-02'
+updatedDate: '2026-12-25'
 ---
 
 ## Three days of prams, toys and baby formula
@@ -60,7 +61,7 @@ The buyers who get the most out of it tend to walk every hall once. Then they go
 
 ## Reaching the venue
 
-The metro is the simplest way in. **Bodomzor** station on the Yunusobod line (the blue line) is a short walk from the exhibition grounds. Tashkent's metro stations are deep and lined with marble and decorative lighting, which makes the ride an attraction in its own right.
+The metro is the simplest way in. **Bodomzor** station on the Yunusobod line (the green line) is a short walk from the exhibition grounds. Tashkent's metro stations are deep and lined with marble and decorative lighting, which makes the ride an attraction in its own right.
 
 Ride-hailing is the other common choice. Most visitors use **Yandex Go**, which shows the fare in the app before you ride, and drivers know Uzexpocentre by name. From hotels in the city centre around Amir Temur Square, it is a straight run north up Amir Temur Avenue.
 

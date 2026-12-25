@@ -13,7 +13,7 @@ faq:
   - q: Where is Araf in Istanbul?
     a: Araf is in Kozyatağı, in the Kadıköy district on Istanbul's Asian side. The nearest metro stop is Kozyatağı on the M4 line. Confirm the exact street address when you book.
   - q: How do I get to Araf from the European side?
-    a: From Sultanahmet, take the Marmaray to Ayrılık Çeşmesi and change to the M4 towards Tavşantepe. From Karaköy, Eminönü or Beşiktaş, take a ferry to Kadıköy and board the M4 there. Allow about an hour.
+    a: From Sultanahmet, take the Marmaray to Ayrılık Çeşmesi and change to the M4 towards Sabiha Gökçen Airport. From Karaköy, Eminönü or Beşiktaş, take a ferry to Kadıköy and board the M4 there. Allow about an hour.
   - q: Do I need a reservation at Araf?
     a: Plan on yes. It's a tiny counter restaurant that won its first Michelin Star in 2026, so seats are limited. Book through the restaurant's official channels and confirm current hours before you go.
   - q: What kind of food does Araf serve?
@@ -29,6 +29,7 @@ heroImage:
   focus:
     x: 45
     'y': 45
+updatedDate: '2026-12-25'
 ---
 
 ## Fire, a counter and two chefs
@@ -45,9 +46,9 @@ Bağdat Caddesi, the long shopping avenue of the Asian shore, is a short taxi ri
 
 ## Getting to Araf
 
-Kozyatağı station is on the **M4 metro line**, which runs from Kadıköy out to Tavşantepe. Your route depends on where you're staying:
+Kozyatağı station is on the **M4 metro line**, which runs from Kadıköy out to Sabiha Gökçen Airport. Your route depends on where you're staying:
 
-- **From Sultanahmet or Sirkeci:** take the Marmaray under the Bosphorus to Ayrılık Çeşmesi, then change to the M4 towards Tavşantepe.
+- **From Sultanahmet or Sirkeci:** take the Marmaray under the Bosphorus to Ayrılık Çeşmesi, then change to the M4 towards Sabiha Gökçen Airport.
 - **From Karaköy, Eminönü or Beşiktaş:** take a ferry to Kadıköy (about 20 minutes on the water), then board the M4 at Kadıköy station.
 - **By taxi:** the bridges can jam badly at evening rush hour. Rail is usually the more predictable option.
 

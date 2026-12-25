@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: suwon-gwanggyo-lake-park
-srcHash: '92826303e7b6'
+srcHash: 'b4acf0a2b4d0'
 title: 'Parque del Lago Gwanggyo: Guía de viaje de Suwon (4,6★)'
 description: 'El Parque del Lago Gwanggyo, en el distrito de Yeongtong-gu de Suwon, es un parque urbano gratuito y abierto las 24 horas, construido en torno a dos embalses conectados, Woncheon y Sinsan, rodeados de senderos boscosos y un largo paseo de madera junto al agua. 4,6★ (6.167 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: El Parque del Lago Gwanggyo, en el distrito de Yeongtong-gu de Suwon, es un parque urbano gratuito y abierto las 24 horas, construido en torno a dos embalses conectados, Woncheon y Sinsan, rodeados de senderos boscosos y un largo paseo de madera junto al agua. Es un lugar muy popular, sobre todo las noches de fin de semana y durante los festivales de luces de primavera y otoño, así que conviene ir un día laborable por la mañana o justo después del amanecer si se quiere disfrutar de los senderos en soledad. Conviene reservar entre dos y tres horas para completar la vuelta al lago, más si se suben los senderos de la colina circundante.
 faq:
   - q: ¿Cómo se llega al Parque del Lago Gwanggyo desde el centro de Suwon?
-    a: Tome la línea Suin-Bundang hasta la estación de Gwanggyo Jungang; varias salidas conducen directamente al lado de la plaza del lago. También se puede llegar en un corto trayecto en taxi desde la estación de Suwon.
+    a: Tome la línea Shinbundang hasta la estación de Gwanggyo Jungang; varias salidas conducen directamente al lado de la plaza del lago. También se puede llegar en un corto trayecto en taxi desde la estación de Suwon.
   - q: ¿Hay que pagar entrada?
     a: No, el parque es gratuito y permanece abierto las 24 horas todos los días, por lo que no es necesario reservar ninguna entrada.
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
@@ -62,7 +62,7 @@ El error más habitual entre quienes visitan el parque por primera vez es tratar
 
 ## Cómo llegar y aspectos prácticos
 
-El parque se encuentra en Yeongtong-gu, en el extremo oriental del centro de Suwon, y resulta fácil de alcanzar desde la estación de Gwanggyo Jungang, en la línea Suin-Bundang; varias salidas conducen directamente hacia el lado de la plaza del lago. También se llega en un corto trayecto en taxi desde la estación de Suwon, si se viene desde el centro de Suwon o desde Seúl a través de la línea Bundang o del KTX.
+El parque se encuentra en Yeongtong-gu, en el extremo oriental del centro de Suwon, y resulta fácil de alcanzar desde la estación de Gwanggyo Jungang, en la línea Shinbundang; varias salidas conducen directamente hacia el lado de la plaza del lago. También se llega en un corto trayecto en taxi desde la estación de Suwon, si se viene desde el centro de Suwon o desde Seúl a través de la línea Bundang o del KTX.
 
 No hay tarifa de entrada ni hora de cierre, ya que el parque funciona las 24 horas todos los días de la semana. Dicho esto, la mayoría de las atracciones, como el espectáculo de la fuente o las sesiones de escalada, tienen sus propios horarios diurnos y vespertinos, así que conviene entender el acceso permanente como libertad para pasear, no como garantía de que todas las actividades estén en marcha en el momento de la visita.
 

@@ -45,7 +45,7 @@ faq:
   - q: What are the opening hours?
     a: Aquarium Paradise is open daily from 10:30am to 8pm, with no weekly closing day. Check ahead in case of holiday exceptions.
   - q: How do I get there without a car?
-    a: There's no metro station right outside; the nearest Green Line stops are around Mantri Square Sampige Road or Yeshwantpur, followed by a short auto-rickshaw ride to Jayamahal Main Road, opposite the TV Tower.
+    a: There's no metro station right outside; the handiest Green Line stop is Mantri Square Sampige Road, followed by an auto-rickshaw ride of about 3 km to Jayamahal Main Road, opposite the TV Tower.
   - q: When is the best time to avoid crowds?
     a: Go on a weekday, either shortly after the 10:30am opening or before 6pm in the early evening. Weekend afternoons and weekday evenings after work hours tend to be the busiest.
   - q: How long should I plan to spend there?
@@ -54,7 +54,7 @@ faq:
     a: Yes, it's essentially a free, walk-through browse, and the scale and variety of tanks makes it worth a look even if you leave empty-handed.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-27'
+updatedDate: '2026-12-25'
 ---
 ## Why go
 
@@ -66,7 +66,7 @@ It's not a "sight" in the museum sense. There's no ticket counter, no curated ex
 
 ## Getting there
 
-Aquarium Paradise sits on Jayamahal Main Road in J.C. Nagar, in the leafy belt between Sadashivanagar and Cantonment, directly opposite the TV Tower. A handy landmark since the tower is visible from a distance and most auto-rickshaw drivers know it. If you're coming by metro, the nearest stations are on the Green Line around Mantri Square Sampige Road or Yeshwantpur, from where an auto is the easiest last leg; there's no station within walking distance.
+Aquarium Paradise sits on Jayamahal Main Road in J.C. Nagar, in the leafy belt between Sadashivanagar and Cantonment, directly opposite the TV Tower. A handy landmark since the tower is visible from a distance and most auto-rickshaw drivers know it. If you're coming by metro, the handiest stop is Mantri Square Sampige Road on the Green Line, about 3 km away, and an auto is the easiest last leg; there's no station within walking distance.
 
 Driving yourself is straightforward on weekdays, though street parking near the TV Tower stretch can get tight in the evenings when the shop is busiest.
 

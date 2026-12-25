@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: taipei-taipei-marathon
-srcHash: 'f68cd92bb74d'
+srcHash: 'e742ea692f63'
 title: 'Maratón de Taipéi: fechas, entradas y sede (Taipéi)'
 description: El Maratón de Taipéi tenía como fecha anunciada el 20 de diciembre de 2026. La salida estaba en la Plaza del Ayuntamiento de Taipéi, en el distrito de Xinyi, y la meta, en el Estadio Municipal de Taipéi, sobre la avenida Nanjing Este.
 quickAnswer: 'La fecha anunciada para el Maratón de Taipéi era el 20 de diciembre de 2026. La salida se situaba en la Plaza del Ayuntamiento de Taipéi (Taipei City Hall Plaza), en el distrito de Xinyi, y la llegada, en el Estadio Municipal de Taipéi (Taipei Municipal Stadium), sobre la avenida Nanjing Este (Nanjing East Road). La prueba contaba con la Etiqueta de Oro de World Athletics e incluía un maratón y un medio maratón. No había entradas para el público: la participación se gestionaba mediante la inscripción en el sitio oficial del organizador.'
@@ -42,7 +42,7 @@ Marcharse de allí resultaba sencillo:
 
 - **Estación Taipei Arena** (Línea Verde, Songshan–Xindian), pegada al estadio.
 - **Estación Nanjing Fuxing** (líneas Verde y Marrón), a un corto paseo hacia el oeste, con conexión con la Línea Wenhu.
-- Desde cualquiera de las dos, Zhongxiao Fuxing está a una sola parada por la Línea Marrón; allí se hace transbordo a la Línea Azul para volver hacia Xinyi.
+- Desde Nanjing Fuxing, Zhongxiao Fuxing está a una sola parada por la Línea Marrón. Allí se hace transbordo a la Línea Azul para volver hacia Xinyi. Desde Taipei Arena, primero hay que recorrer una parada hasta Nanjing Fuxing.
 
 Como la salida y la meta se encontraban en distritos distintos, los aficionados que querían presenciar ambas solían desplazarse en MRT de una a otra. Entre los dos puntos apenas hay unos pocos kilómetros.
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: chicago-cloud-gate
-srcHash: '5d67fbec02f7'
+srcHash: '14204c5d8019'
 title: 'Cloud Gate: Guía de Viaje de Chicago'
 description: Cloud Gate —conocida universalmente como "The Bean" (el frijol)— se encuentra en AT&T Plaza, en la esquina noroeste de Millennium Park, 201 E Randolph St.
 quickAnswer: Cloud Gate —conocida universalmente como "The Bean" (el frijol)— se encuentra en AT&T Plaza, en la esquina noroeste de Millennium Park, 201 E Randolph St. Es gratuita, está abierta las 24 horas y lo mejor es visitarla temprano por la mañana o después del atardecer para evitar las multitudes; dedícale entre 20 y 30 minutos, más si quieres tomar fotos bajo la parte cóncava inferior, el "omphalos".
@@ -9,7 +9,7 @@ faq:
   - q: ¿Hay que pagar entrada para ver Cloud Gate?
     a: No. Es una escultura pública gratuita al aire libre en Millennium Park, accesible las 24 horas del día.
   - q: ¿Cómo llego a Cloud Gate en transporte público?
-    a: Toma la línea Red del CTA hasta Lake, o las líneas Blue/Brown/Green/Orange/Purple/Pink hasta Washington/Wabash, y luego camina unos 5–10 minutos hacia el este hasta Millennium Park, en 201 E Randolph St.
+    a: Toma la línea Red del CTA hasta Lake, la Blue hasta Washington o las líneas Brown, Green, Orange, Pink o Purple hasta Washington/Wabash, y luego camina unos 5–10 minutos hacia el este hasta Millennium Park, en 201 E Randolph St.
   - q: ¿Cuánto tiempo debería planear pasar allí?
     a: La mayoría de los visitantes pasan entre 20 y 30 minutos rodeando y fotografiando la escultura; deja más tiempo si también vas a recorrer el resto de Millennium Park.
   - q: ¿Cuál es el mejor momento para evitar las multitudes?
@@ -26,7 +26,7 @@ La superficie espejada refleja y distorsiona el horizonte de Chicago, incluidos 
 
 ## Cómo llegar
 
-Cloud Gate se encuentra en AT&T Plaza, en la sección noroeste de Millennium Park, justo en 201 E Randolph St, Chicago, IL 60602. La estación de tren de cercanías más cercana es Millennium Station, en la línea Metra Electric, prácticamente debajo del parque, pero para el servicio regular de metro ("L"), toma las líneas Red, Blue, Brown, Green, Orange, Purple o Pink hasta la parada Lake (línea Red) o Washington/Wabash, ambas a un paseo de cinco a diez minutos hacia el este.
+Cloud Gate se encuentra en AT&T Plaza, en la sección noroeste de Millennium Park, justo en 201 E Randolph St, Chicago, IL 60602. La estación de tren de cercanías más cercana es Millennium Station, en la línea Metra Electric, prácticamente debajo del parque, pero para el servicio regular de metro ("L"), toma la línea Red hasta Lake, la Blue hasta Washington o las líneas Brown, Green, Orange, Pink o Purple hasta Washington/Wabash. Desde cualquiera de estas estaciones hay entre cinco y diez minutos a pie hacia el este.
 
 Varias rutas de autobús del centro circulan por Michigan Avenue y Randolph Street, a una o dos cuadras. Si vas en auto, el Millennium Park Garage, debajo del parque sobre Michigan Avenue, es la opción de estacionamiento más conveniente, con entradas por Columbus Drive y Monroe Street. La escultura se alcanza con una caminata llana y totalmente accesible desde cualquiera de estos puntos: no hay que subir escaleras para llegar a la plaza.
 
@@ -36,7 +36,7 @@ Lo obvio es caminar alrededor del Bean por completo y luego pasar por debajo. La
 
 La luz de primera hora de la mañana (justo después del amanecer) ofrece los reflejos más nítidos y con menos gente en el encuadre, mientras que una visita durante la "hora azul", cuando ya se encienden las luces del horizonte, convierte la superficie en un espejo de tonos cálidos de la ciudad.
 
-Cloud Gate es solo una parada dentro de un parque mucho más grande, así que combínala con otras atracciones cercanas en lugar de tratarla como una visita aislada. La Crown Fountain, con sus proyecciones rotativas de rostros en LED y su estanque reflectante, está a poca distancia caminando hacia el sur y es especialmente animada con niños cuando hace buen tiempo. El Jay Pritzker Pavilion, el escenario diseñado por Frank Gehry, alberga conciertos gratuitos de verano a pocos minutos caminando hacia el oeste.
+Cloud Gate es solo una parada dentro de un parque mucho más grande, así que combínala con otras atracciones cercanas en lugar de tratarla como una visita aislada. La Crown Fountain, con sus proyecciones rotativas de rostros en LED y su estanque reflectante, está a poca distancia caminando hacia el sur y es especialmente animada con niños cuando hace buen tiempo. El Jay Pritzker Pavilion, el escenario diseñado por Frank Gehry, alberga conciertos gratuitos de verano a un par de minutos a pie hacia el noreste.
 
 El ala moderna del Art Institute of Chicago está justo enfrente, cruzando Monroe Street, conectada por el puente peatonal Nichols Bridgeway, lo que facilita combinar una visita al Bean con unas horas de arte.
 

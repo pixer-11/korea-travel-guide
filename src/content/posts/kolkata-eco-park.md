@@ -57,29 +57,18 @@ quickAnswer: >-
   the thickest weekend crowds.
 faq:
   - q: Is Eco Park open on Mondays?
-    a: >-
-      No, it's closed every Monday. Tuesday to Saturday it's open 12:30–8:30pm,
-      and Sunday from 12:00–8:30pm.
+    a: No, it's closed every Monday. Tuesday to Saturday it's open 12:30–8:30pm, and Sunday from 12:00–8:30pm.
   - q: How do I get to Eco Park without a car?
-    a: >-
-      Take the Kolkata Metro Orange Line (Line 6) to Eco Park station, which
-      sits right near the main entrance in New Town.
+    a: Take the Green Line to Salt Lake Sector V and a cab or app-cab for the last 7 km or so. An Eco Park station has been built on the Orange Line, but it was still waiting to open in late 2026.
   - q: How long should I plan for a visit?
-    a: >-
-      Two to three hours covers the main lake and gardens; budget closer to four
-      hours if you want boating, cycling, and the Seven Wonders replicas too.
+    a: Two to three hours covers the main lake and gardens; budget closer to four hours if you want boating, cycling, and the Seven Wonders replicas too.
   - q: When is it least crowded?
-    a: >-
-      Weekday afternoons shortly after the 12:30pm opening are calmer than
-      weekends, which get busy especially after 4pm.
+    a: Weekday afternoons shortly after the 12:30pm opening are calmer than weekends, which get busy especially after 4pm.
   - q: Are boating and cycling included in the entry ticket?
-    a: >-
-      No, boating, cycling, and access to the Seven Wonders section usually
-      carry separate charges on top of the base entry fee, so carry extra cash
-      or a payment card.
+    a: No, boating, cycling, and access to the Seven Wonders section usually carry separate charges on top of the base entry fee, so carry extra cash or a payment card.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-12'
+updatedDate: '2026-12-25'
 ---
 
 ## Why Eco Park is worth the trip
@@ -94,7 +83,7 @@ Families spread out mats on the grass, couples rent paddle boats, and kids tear 
 
 Eco Park sits on Major Arterial Road in New Town, on Kolkata's eastern fringe, easily reached from the city centre by car or app-cab in 45 minutes to an hour depending on traffic.
 
-The nearest useful landmark is New Town's Eco Park metro station on the Kolkata Metro's Orange Line (Line 6), which connects directly to the park's main gate area, by far the easiest way to arrive if you want to skip parking hassles.
+A metro station called Eco Park has been built nearby on the Orange Line, but it was still waiting to open in late 2026, so check before you count on it. Until trains stop there, ride the Green Line to Salt Lake Sector V and take a cab or app-cab for the last 7 km or so.
 
 Buses running along Major Arterial Road also stop near the park. If you're coming from the airport, it's a notably short detour, only about 20–25 minutes away, making it a logical stop before or after a flight.
 

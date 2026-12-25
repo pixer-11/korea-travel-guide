@@ -40,6 +40,7 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-02'
+updatedDate: '2026-12-25'
 ---
 The season's finale takes place on a hill above the city, at the Palau Sant Jordi on Montjuïc. Every December, the Premier Padel Tour closes with a Finals event, and in 2026 it runs from Thursday, December 10 to Sunday, December 13. The field is small: only the top eight pairs in the world ranking qualify.
 
@@ -102,6 +103,6 @@ People with a free afternoon before a session often visit the hill's daytime sig
 
 ## Making a weekend of it
 
-The Finals run Thursday to Sunday, so a long weekend fits the whole event. Visitors here for padel usually stay in **Sant Antoni**, **Poble-sec** or around **Plaça d'Espanya**. All three are walkable or one metro hop from the arena, and Espanya has direct links to the airport by Aerobús and by metro on L9 Sud.
+The Finals run Thursday to Sunday, so a long weekend fits the whole event. Visitors here for padel usually stay in **Sant Antoni**, **Poble-sec** or around **Plaça d'Espanya**. All three are walkable or one metro hop from the arena, and the Aerobús runs straight from Espanya to the airport. By metro, take L1 and change to L9 Sud at Torrassa.
 
 December in Barcelona is low season for beaches but busy for Christmas. The Fira de Santa Llúcia Christmas market sets up outside the cathedral in the Gothic Quarter, and the city's lights come on along Passeig de Gràcia. A morning in the old town and an evening at the Palau Sant Jordi make an easy, unhurried day.

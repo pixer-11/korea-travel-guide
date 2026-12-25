@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hangzhou-xi-lake
-srcHash: '80c3fb624b60'
+srcHash: '674485c3f979'
 title: 'Lago Xi: Guía de viaje de Hangzhou'
 description: El Lago del Oeste (Xī Hú, a veces transliterado como "Xi Lake") es el corazón de agua dulce de Hangzhou y Patrimonio de la Humanidad por la UNESCO, ideal para explorar a pie o en bicicleta.
 quickAnswer: 'El Lago del Oeste (Xī Hú, a veces transliterado como "Xi Lake") es el corazón de agua dulce de Hangzhou y Patrimonio de la Humanidad por la UNESCO, ideal para explorar a pie o en bicicleta por su sendero costero de 15 km, o en barco hasta las islas del centro. Dedícale al menos medio día, o un día completo si quieres rodear todo el lago y subir a una de las colinas cercanas; ve al amanecer o justo antes del atardecer para evitar las multitudes de turistas más numerosas. La entrada a los parques junto al lago y a las calzadas es gratuita: solo se paga por los paseos en barco, jardines específicos como el Templo Lingyin, o el alquiler de bicicletas.'
@@ -9,7 +9,7 @@ faq:
   - q: ¿Hay que pagar entrada para visitar el Lago del Oeste?
     a: 'No: los parques junto al lago, las calzadas y los senderos son gratuitos y de acceso público. Solo se paga por atracciones específicas como los paseos en barco a las islas, la Pagoda Leifeng o el Templo Lingyin, además del alquiler de bicicletas.'
   - q: ¿Cómo llego al Lago del Oeste desde la estación de tren de Hangzhou East?
-    a: 'Toma la Línea 2 del metro hasta Longxiang Bridge, haz transbordo a la Línea 1 y camina desde la salida más cercana, o toma un taxi/rideshare directamente: unos 25-30 minutos según el tráfico.'
+    a: 'Toma la Línea 1 del metro directamente hasta la estación Longxiangqiao y camina unos minutos hacia el oeste hasta la orilla oriental del lago, o toma un taxi/rideshare directamente: unos 25-30 minutos según el tráfico.'
   - q: ¿Cuánto tiempo debo reservar para la visita?
     a: Al menos medio día para una visita parcial (Calzada Su, un templo, una isla); un día completo (6-8 horas) si quieres rodear todo el lago y ver el Templo Lingyin y la Pagoda Leifeng.
   - q: ¿Cuál es la mejor época del año para visitar?
@@ -26,7 +26,7 @@ Los locales lo valoran muy bien (4,7 estrellas en más de 1.100 reseñas), no po
 
 ## Cómo llegar
 
-La estación de tren de Hangzhou East (Hangzhou East Railway Station) es el principal punto de llegada si viajas en tren de alta velocidad desde Shanghái (entre 45 minutos y 1,5 horas aproximadamente, según el tren). Desde Hangzhou East, toma la Línea 2 del metro hasta la estación Longxiang Bridge, luego haz transbordo a la Línea 1 en dirección a la zona de Wulin Square/Longxiang, o simplemente toma un taxi/rideshare directamente hasta el lago (unos 25-30 minutos, según el tráfico).
+La estación de tren de Hangzhou East (Hangzhou East Railway Station) es el principal punto de llegada si viajas en tren de alta velocidad desde Shanghái (entre 45 minutos y 1,5 horas aproximadamente, según el tren). Desde Hangzhou East, toma la Línea 1 del metro directamente hasta la estación Longxiangqiao, a unos minutos a pie de la orilla oriental del lago, o simplemente toma un taxi/rideshare directamente hasta el lago (unos 25-30 minutos, según el tráfico).
 
 Si te alojas en el centro, se puede llegar al lago caminando desde las zonas de Wulin Square y Hefang Street/Wushan. No hay una "entrada principal" única: la mayoría de los visitantes entran cerca de Yinbin Road, en la orilla norte, o de Nanshan Road, en la orilla este/sur, ambas rodeadas de hoteles y restaurantes.
 

@@ -30,12 +30,13 @@ faq:
   - q: What is the weather like for the race?
     a: Mid-December in Seville usually means chilly mornings and mild, comfortable days, which is good running weather. Runners typically start in a throwaway layer and gloves and shed them in the first few kilometres. Rain is possible but not the norm.
   - q: How do runners get to the start?
-    a: Road closures make driving slow on race morning. Most runners walk from hotels in the historic centre or Triana, or take Metro Line 1 or the Metrocentro tram, which runs between Plaza Nueva and San Bernardo.
+    a: Road closures make driving slow on race morning. Most runners walk from hotels in the historic centre or Triana, or take Metro Line 1 or the Metrocentro tram, which runs from the centre past San Bernardo to Luis de Morales.
   - q: What else is on in Seville that weekend?
     a: The race falls within the Christmas season. Nativity scenes (belenes) are set up across the city, a Christmas market for nativity figures traditionally runs near the Cathedral, and the Cathedral holds the Los Seises dance during the octave of the Immaculate Conception, which begins on 8 December.
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-01'
+updatedDate: '2026-12-25'
 ---
 
 ## A Sunday race on flat ground

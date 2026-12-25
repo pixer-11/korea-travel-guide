@@ -30,7 +30,7 @@ faq:
   - q: When is the Shanghai Marathon in 2026?
     a: It takes place on Sunday, December 6, 2026.
   - q: Where does the Shanghai Marathon start and finish?
-    a: It starts on the Bund along Zhongshan East 1st Road, near East Nanjing Road station (Lines 2 and 10). It finishes inside Shanghai Stadium in Xuhui, served by Shanghai Stadium station (Lines 4 and 11).
+    a: It starts on the Bund along Zhongshan East 1st Road, near East Nanjing Road station (Lines 2 and 10). It finishes inside Shanghai Stadium in Xuhui, served by Shanghai Stadium station (Line 4) and Shanghai Swimming Center station (Line 11).
   - q: Do I need a ticket to watch the race?
     a: No. Watching from the roadside is open to anyone. Only runners need a race entry, and places are given through the race's official registration process, which has long used a ballot.
   - q: What is the best way to get around on race day?
@@ -40,6 +40,7 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-02'
+updatedDate: '2026-12-25'
 ---
 
 ## A Platinum race on December 6, 2026
@@ -55,7 +56,7 @@ The course runs point to point. It starts on the Bund, the strip of granite and 
 Because the start and finish are kilometres apart, the day works in two halves. Runners gather downtown at dawn. Families and friends usually head straight to the stadium end. The nearest metro stops are:
 
 - **Start (the Bund):** East Nanjing Road station, Lines 2 and 10, then a short walk east down Nanjing Road to the river.
-- **Finish (Shanghai Stadium):** Shanghai Stadium station, Lines 4 and 11. Shanghai Indoor Stadium station on Lines 1 and 4 is also within walking distance.
+- **Finish (Shanghai Stadium):** Shanghai Stadium station, Line 4. Shanghai Swimming Center (Line 11) and Shanghai Indoor Stadium (Lines 1 and 4) are also within walking distance.
 
 Shanghai Stadium is the big saddle-shaped bowl built for China's 1997 National Games. It was rebuilt as a football-only ground in 2021, so the finish has stands and concourses but no running track. Runners finish to a real stadium crowd rather than a fenced-off car park.
 

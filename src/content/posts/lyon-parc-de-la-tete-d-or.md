@@ -64,32 +64,18 @@ tags:
 quickAnswer: Parc de la Tête d'Or is Lyon's 117-hectare green lung in the 6th arrondissement, free to enter daily from 6:30am to 10:30pm, with a lake, botanical garden, rose garden and free zoo. It's genuinely popular with over 60,000 reviews, so aim for a morning visit. Weekends stay calm from 7am but fill up hard between 1pm and 8pm. Budget two to three hours to loop the lake, wander the rose garden, and see the animals.
 faq:
   - q: Is Parc de la Tête d'Or free to visit?
-    a: >-
-      Yes, entry to the park and its zoo is free. The rowboat rentals and
-      mini-golf inside charge a small fee, but there's no admission ticket for
-      the park itself.
+    a: Yes, entry to the park and its zoo is free. The rowboat rentals and mini-golf inside charge a small fee, but there's no admission ticket for the park itself.
   - q: What's the best time to avoid crowds?
-    a: >-
-      Arrive between 7am and 10am any day of the week. Weekend afternoons from
-      1pm to 8pm are the busiest window, especially around the lake and zoo, so
-      avoid that stretch if you want space to yourself.
+    a: Arrive between 7am and 10am any day of the week. Weekend afternoons from 1pm to 8pm are the busiest window, especially around the lake and zoo, so avoid that stretch if you want space to yourself.
   - q: How do I get to the park by public transport?
-    a: >-
-      Take tram T1 or T4 to the Parc Tête d'Or stop, which lets out right by one
-      of the main gates. Metro Line A to Masséna station is about a 10-minute
-      walk from the southern entrance.
+    a: 'Take metro Line A to Masséna station, about a 10-minute walk from the southern entrance. No tram stops at the park itself: the nearest stop on T1 and T4 is Le Tonkin, 10 to 15 minutes'' walk from the eastern side.'
   - q: How long should I plan to spend there?
-    a: >-
-      Two to three hours covers a relaxed loop of the lake, rose garden, and
-      zoo. Walking the park end to end without stopping takes about 25 minutes,
-      so budget extra time for the gardens and animals.
+    a: Two to three hours covers a relaxed loop of the lake, rose garden, and zoo. Walking the park end to end without stopping takes about 25 minutes, so budget extra time for the gardens and animals.
   - q: What time does the park open and close?
-    a: >-
-      It's open every day from 6:30am to 10:30pm, with no variation by day of
-      the week — reliable for an early walk or an evening stroll after dinner.
+    a: It's open every day from 6:30am to 10:30pm, with no variation by day of the week — reliable for an early walk or an evening stroll after dinner.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-15'
+updatedDate: '2026-12-25'
 ---
 ## Why go
 
@@ -99,7 +85,7 @@ Locals jog its perimeter, families spread picnic blankets on the lawns near the 
 
 ## Getting there
 
-The park sits in Lyon's 6th arrondissement, bordering the Boulevard des Belges. The easiest approach is by tram: T1 and T4 both stop at Parc Tête d'Or, right at one of the main gates. If you're coming by metro, Masséna station on Line A is a ten-minute walk from the park's southern entrance, and it's an easy stroll from the Presqu'île or the Part-Dieu business district.
+The park sits in Lyon's 6th arrondissement, bordering the Boulevard des Belges. The easiest approach is by metro: Masséna station on Line A is a ten-minute walk from the park's southern entrance. No tram stops at the park itself. The nearest stop on T1 and T4 is Le Tonkin, 10 to 15 minutes' walk from the eastern side. From the Presqu'île or the Part-Dieu business district, you can also walk over in 20 to 30 minutes.
 
 Several entrances ring the park (Porte des Enfants du Rhône, Porte du 8 Mai 1945, Porte de Charrière), so check which one lines up with the section you want to see first, since crossing the whole park end to end takes a good 25 minutes on foot.
 

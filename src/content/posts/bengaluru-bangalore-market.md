@@ -48,7 +48,7 @@ tags:
 quickAnswer: Bangalore Market sits in Santhusapet, deep in Chickpet, Bengaluru's old wholesale trading quarter. It's closed Sundays, open 10:30am–8pm most weekdays and from 11am Saturdays, with weekends busiest from noon to 8pm. Go on a weekday morning right after opening if you want room to move.
 faq:
   - q: How do I get to Bangalore Market?
-    a: Take the Purple Line to Chickpet Station and walk into the Santhusapet lanes via Cottonpet Main Road, or take an auto-rickshaw directly; the area isn't set up for parking a car.
+    a: Take the Green Line to Chickpete Station, one stop south of the Majestic interchange, and walk a few minutes into the Santhusapet lanes, or take an auto-rickshaw directly; the area isn't set up for parking a car.
   - q: Is Bangalore Market open on Sundays?
     a: No, it's closed all day Sunday. It runs Monday to Friday 10:30am–8pm and Saturday 11am–8pm.
   - q: When is the best time to avoid crowds?
@@ -68,13 +68,14 @@ heroImage:
   focus:
     x: 50
     'y': 55
+updatedDate: '2026-12-25'
 ---
 
 Chickpet is Bengaluru's original commercial core, laid out under the Kempegowda-era street grid, and Bangalore Market sits inside its Santhusapet pocket, one lane among wholesale cloth, hardware and provision stores that have traded here for generations. This is not a tourist bazaar built for browsing; it's a working market where shopkeepers move stock in bulk.
 
 ## Finding your way into Santhusapet
 
-Chickpet's lanes are narrow, numbered inconsistently, and packed with handcarts. The nearest metro stop is Chickpet Station on the Purple Line, a short walk through Cottonpet Main Road into the market grid.
+Chickpet's lanes are narrow, numbered inconsistently, and packed with handcarts. The nearest metro stop is Chickpete Station on the Green Line, a few minutes from the market on foot.
 
 Auto-rickshaws know "Chickpet Santhusapet" even if they don't know the market by name. Parking a car here is impractical; the lanes weren't built for it. Walk in, and expect to ask a shopkeeper for exact directions once you're close, since address plates are scarce.
 

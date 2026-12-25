@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: boston-boston-tea-party-ships-museum
-srcHash: '141ac31e1fee'
+srcHash: '02bd20d03b3c'
 title: 'Barcos y Museo del Motín del Té de Boston: Guía de viaje'
 description: Calcula entre 60 y 90 minutos para el Boston Tea Party Ships & Museum, atracado en 306 Congress St, en el canal Fort Point, justo detrás de South Station.
 quickAnswer: 'Calcula entre 60 y 90 minutos para el Boston Tea Party Ships & Museum, atracado en 306 Congress St, en el canal Fort Point, justo detrás de South Station. Es una experiencia guiada con entrada a hora fija (actores, un cortometraje, dos barcos reconstruidos del siglo XVIII y una sala de té), así que reserva tu turno en línea con antelación: es una de las atracciones más visitadas de Boston y los turnos de mediodía en fin de semana se agotan. Llega justo a la apertura o a última hora de la tarde para evitar la mayor afluencia de grupos turísticos.'
 faq:
   - q: ¿Cómo llego al Boston Tea Party Ships & Museum en transporte público?
-    a: Toma la Red Line (o la Silver Line/Orange Line) hasta South Station y luego camina unos cinco minutos hasta 306 Congress St, en el puente de Congress Street.
+    a: Toma la Red Line o la Silver Line hasta South Station (si vienes por la Orange Line, cambia a la Red Line en Downtown Crossing) y luego camina unos cinco minutos hasta 306 Congress St, en el puente de Congress Street.
   - q: ¿Cuánto tiempo debo planear para la visita?
     a: 'Calcula entre 60 y 90 minutos: es una experiencia guiada y escenificada con una secuencia fija (película introductoria, recreación en la cubierta del barco, exhibiciones, sala de té), no un simple recorrido rápido.'
   - q: ¿Necesito reservar entradas con antelación?
@@ -26,7 +26,7 @@ Actores con sombreros tricornio y toscos abrigos de lana te reciben en la pasare
 
 ## Cómo llegar
 
-El museo se encuentra en 306 Congress St, sobre el puente de Congress Street, en el canal Fort Point, a cinco minutos a pie de South Station, que a su vez está conectada por la Red Line, Amtrak y los trenes de cercanías (commuter rail). Si llegas por la Silver Line o la Orange Line, South Station sigue siendo tu punto de referencia más práctico.
+El museo se encuentra en 306 Congress St, sobre el puente de Congress Street, en el canal Fort Point, a cinco minutos a pie de South Station, a la que llegan la Red Line, la Silver Line, Amtrak y los trenes de cercanías (commuter rail). Si llegas por la Orange Line, cambia a la Red Line en Downtown Crossing.
 
 Viniendo desde el Freedom Trail o Faneuil Hall, es una caminata llana de 15-20 minutos hacia el sur por el Greenway. No hay un estacionamiento propio; los garajes cercanos alrededor de South Station y el Seaport son la opción práctica si vas en auto.
 

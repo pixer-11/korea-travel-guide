@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: munich-wiener-platz
-srcHash: '462696786a5a'
+srcHash: 'ed7ffe3bccff'
 title: 'Wiener Platz: guía de viaje de Múnich (4.6★)'
 description: En el barrio de Haidhausen, al este del Isar, se encuentra Wiener Platz, una pequeña plaza de mercado de Múnich. Con una valoración de 4.6★ (2,771 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y algunos consejos.
-quickAnswer: En el barrio muniqués de Haidhausen, al este del Isar, se encuentra Wiener Platz, una pequeña plaza de mercado. Debe su fama a los puestos que abren durante todo el año, a su fuente y a la cervecería al aire libre que ocupa la esquina en verano. Para llegar, tome el tranvía 15 o 25 hasta la parada Wiener Platz; también puede caminar unos minutos desde la estación de metro (U-Bahn) Max-Weber-Platz (U4/U5). Calcule alrededor de una hora, o algo más si la tarde es cálida.
+quickAnswer: En el barrio muniqués de Haidhausen, al este del Isar, se encuentra Wiener Platz, una pequeña plaza de mercado. Debe su fama a los puestos que abren durante todo el año, a su fuente y a la cervecería al aire libre que ocupa la esquina en verano. Para llegar, tome el tranvía 17 hasta la parada Wiener Platz; también puede caminar unos minutos desde la estación de metro (U-Bahn) Max-Weber-Platz (U4/U5). Calcule alrededor de una hora, o algo más si la tarde es cálida.
 faq:
   - q: ¿Cómo se llega a Wiener Platz en Múnich?
-    a: Los tranvías 15 y 25 tienen parada en Wiener Platz, en la misma plaza. A pocos minutos a pie hacia el oeste se encuentra la estación de metro (U-Bahn) Max-Weber-Platz (U4/U5). Desde Marienplatz, el paseo dura unos 25 minutos cruzando el puente Maximiliansbrücke.
+    a: El tranvía 17 tiene parada en Wiener Platz, en la misma plaza. A pocos minutos a pie hacia el noreste se encuentra la estación de metro (U-Bahn) Max-Weber-Platz (U4/U5). Desde Marienplatz, el paseo dura unos 25 minutos cruzando el puente Maximiliansbrücke.
   - q: ¿Abren todos los días los puestos del mercado de Wiener Platz?
     a: La plaza está abierta las 24 horas y los puestos funcionan durante todo el año. Sin embargo, cada uno tiene su propio horario, de modo que conviene informarse antes si busca algo en concreto.
   - q: ¿Se puede llevar comida propia a la cervecería al aire libre de Wiener Platz?
@@ -28,8 +28,8 @@ Sobre los puestos se alza un mayo bávaro de franjas azules y blancas, adornado 
 
 La plaza se sitúa en la margen oriental del Isar, a poca distancia cuesta arriba del Maximilianeum.
 
-- **En tranvía:** las líneas 15 y 25 paran en Wiener Platz, en la misma plaza.
-- **En metro (U-Bahn):** la estación Max-Weber-Platz (U4/U5) queda a pocos minutos a pie hacia el oeste.
+- **En tranvía:** la línea 17 para en Wiener Platz, en la misma plaza.
+- **En metro (U-Bahn):** la estación Max-Weber-Platz (U4/U5) queda a pocos minutos a pie hacia el noreste.
 - **A pie desde el casco antiguo:** cruce el Isar por el puente Maximiliansbrücke, deje atrás el Maximilianeum y suba por la Innere Wiener Straße. Desde Marienplatz se tarda unos 25 minutos.
 
 La plaza está abierta las 24 horas, pero cada puesto fija su propio horario. Si viene con intención de comprar algo, conviene informarse antes. Lo habitual es encontrar los puestos abiertos por la mañana y a última hora de la tarde.

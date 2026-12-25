@@ -1,6 +1,6 @@
 ---
 title: 'Kobe Harborland: Travel Guide (4.3★)'
-description: Kobe Harborland is a waterside shopping and dining district built around the old Kobe railway station, best visited in the late afternoon so you can shop before dark and watch the harbor lights come on. 4.3★ (12,677 reviews). What visitors say, hours, and tips.
+description: Kobe Harborland is a waterside shopping and dining district built on a former freight yard beside Kobe Station, best visited in the late afternoon so you can shop before dark and watch the harbor lights come on. 4.3★ (12,677 reviews). What visitors say, hours, and tips.
 country: Japan
 region: Kobe
 category: hidden-gem
@@ -39,15 +39,10 @@ place:
 tags:
   - kobe
   - hidden gem
-quickAnswer: >-
-  Kobe Harborland is a waterside shopping and dining district built around the
-  old Kobe railway station, best visited in the late afternoon so you can shop
-  before dark and watch the harbor lights come on. Shops and malls run 10am–9pm
-  daily, though restaurants often stay open later. It's well-visited, so aim for
-  a weekday or arrive before noon on weekends to skip the crowds.
+quickAnswer: Kobe Harborland is a waterside shopping and dining district built on a former freight yard beside Kobe Station, best visited in the late afternoon so you can shop before dark and watch the harbor lights come on. Shops and malls run 10am–9pm daily, though restaurants often stay open later. It's well-visited, so aim for a weekday or arrive before noon on weekends to skip the crowds.
 faq:
   - q: How do I get to Kobe Harborland?
-    a: Take the JR Kobe Line or Kobe Kosoku Line to Kobe Station, or the Kosoku Line to Harborland Station — both are a five-minute walk from the main malls. From Sannomiya it's about a 10-minute train ride.
+    a: Take the JR Kobe Line to Kobe Station or the subway's Kaigan Line to Harborland Station. Both are five to ten minutes' walk from the main malls. From Sannomiya it's about a five-minute ride on JR.
   - q: What are the opening hours?
     a: Shops and malls run 10:00 AM to 9:00 PM every day of the week, including weekends. Individual restaurants may stay open a bit later, so check specific venues before heading out for dinner.
   - q: When is the best time to visit to avoid crowds?
@@ -58,7 +53,7 @@ faq:
     a: Yes, several teppanyaki and steakhouse spots cluster around the Mosaic area, from casual lunch sets to full dinner experiences. Weekend dinner reservations are worth booking ahead.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-11'
+updatedDate: '2026-12-25'
 ---
 
 ## Why go
@@ -69,7 +64,7 @@ The area is unmistakably popular, one of the most-reviewed leisure spots in the 
 
 ## Getting there
 
-Harborland has its own JR Kobe Line stop, Kobe Station, and a separate Kobe Kosoku Line stop called Harborland Station, either puts you within a five-minute walk of the main complexes. From Sannomiya, the city's central hub, it's about a 10-minute train ride or a flat, walkable 20 minutes along the waterfront.
+Harborland has two stations side by side: Kobe Station on the JR Kobe Line and Harborland Station on the subway's Kaigan Line. Either puts you within a five-to-ten-minute walk of the main complexes. From Sannomiya, the city's central hub, it's about five minutes on a JR train or a flat walk of about half an hour.
 
 If you're coming from Osaka, a direct JR train to Kobe Station takes roughly 30–40 minutes depending on the service. Look for signs pointing to "Umie" and "Mosaic" once you surface. Those are the two anchor malls that orient the whole district.
 

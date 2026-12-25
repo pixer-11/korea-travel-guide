@@ -102,7 +102,7 @@ faq:
       cakes, all sold along the Omotesando approach street near the shrine.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-06'
+updatedDate: '2026-12-25'
 ---
 
 ## Why go
@@ -113,7 +113,7 @@ Unlike most shrines built on solid ground, Itsukushima was deliberately construc
 
 ## Getting there
 
-From Hiroshima, take the JR Sanyo Line (or the Miyajima ferry direct from Hiroshima Peace Park piers) to Miyajimaguchi Station, about a 25-minute ride from Hiroshima Station. From Miyajimaguchi, it's a two-minute walk to the ferry pier, where either the JR West ferry or the Miyajima Matsudai Kisen ferry crosses to the island in about 10 minutes. Both companies run frequently, and the JR ferry is covered by the Japan Rail Pass.
+From Hiroshima, take the JR Sanyo Line to Miyajimaguchi Station, about a 25-minute ride from Hiroshima Station. A boat also runs from the Peace Park pier straight to the island, with no change. From Miyajimaguchi, it's a two-minute walk to the ferry pier, where either the JR West ferry or the Miyajima Matsudai Kisen ferry crosses to the island in about 10 minutes. Both companies run frequently, and the JR ferry is covered by the Japan Rail Pass.
 
 The boat conveniently passes close by the floating torii gate, giving you a preview shot from the water. From Miyajima's ferry terminal, it's roughly a 10–12 minute walk along the waterfront, past souvenir shops and free-roaming sika deer, to the shrine entrance.
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: milan-colonne-di-san-lorenzo
-srcHash: '5cb4f93c8805'
+srcHash: '3a0819370c08'
 title: 'Colonne di San Lorenzo: guía de viaje de Milán (4.4★)'
 description: 'En pleno Corso di Porta Ticinese, justo delante de la basílica de Sant''Eustorgio, se alzan las Colonne di San Lorenzo: 16 columnas romanas de mármol que forman un monumento al aire libre y pueden visitarse a cualquier hora. Con una valoración de 4.4★ (738 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y varios consejos.'
 quickAnswer: Las Colonne di San Lorenzo son 16 columnas romanas de mármol situadas en el Corso di Porta Ticinese, justo delante de la basílica de Sant'Eustorgio. Al tratarse de un monumento al aire libre en plena calle, pueden visitarse a cualquier hora del día o de la noche. Bastan entre 15 y 20 minutos para contemplarlas, fotografiarlas y leer las placas. Después conviene seguir paseando por el barrio de Ticinese en dirección a los canales del Navigli. Hay menos gente a primera hora de la mañana o por la tarde entre semana, antes de que el público del aperitivo ocupe los escalones.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Hay que pagar entrada?
     a: No. Es un monumento gratuito al aire libre, en plena calle, accesible las 24 horas del día y sin entrada ni verja.
   - q: ¿Cuál es la estación de metro más cercana?
-    a: Missori, en la línea M3 (amarilla), a unos 10 minutos a pie. Las líneas de tranvía 2 y 3 paran aún más cerca, en el mismo Corso di Porta Ticinese.
+    a: Vetra, en la línea M4 (azul), a dos o tres minutos a pie, y De Amicis, en la misma línea, a unos cinco. El tranvía 3 para en el mismo Corso di Porta Ticinese.
   - q: ¿Cuál es el momento más tranquilo para la visita?
     a: Las primeras horas de la mañana entre semana, antes de que abran las tiendas y los bares de los alrededores. La calle está entonces en calma y la luz sobre las columnas es la mejor para hacer fotos. A última hora de la tarde y por la noche, los escalones se llenan de vecinos que se reúnen allí.
   - q: ¿Qué más merece la pena ver en los alrededores?
@@ -36,7 +36,7 @@ En los capiteles todavía se distingue, si se mira con atención, el estilo de t
 
 ## Cómo llegar
 
-Las columnas se encuentran en el Corso di Porta Ticinese, a un breve paseo al sur del Duomo a través del barrio de Ticinese. La parada de metro más cercana es Missori, en la línea M3 (amarilla), a unos 10 minutos a pie por la Via Cesare Correnti. Otra opción son las líneas de tranvía 2 y 3, que recorren el propio Corso di Porta Ticinese y paran a un par de minutos andando.
+Las columnas se encuentran en el Corso di Porta Ticinese, a un breve paseo al sur del Duomo a través del barrio de Ticinese. Las paradas de metro más cercanas son Vetra y De Amicis, en la línea M4 (azul), a entre dos y cinco minutos a pie. Missori, en la línea M3 (amarilla), queda a unos diez minutos. El tranvía 3 recorre el propio Corso di Porta Ticinese y para junto a las columnas. Desde los canales de Navigli, son unos 10 minutos a pie hacia el norte por la misma calle, en un recorrido llano.
 
 Desde los canales del Navigli basta con subir hacia el norte por la misma calle: son 5 minutos de paseo llano, un complemento sencillo para una ruta vespertina junto a los canales.
 

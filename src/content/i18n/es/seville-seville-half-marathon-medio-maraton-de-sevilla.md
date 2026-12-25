@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: seville-seville-half-marathon-medio-maraton-de-sevilla
-srcHash: 'd1d4bca563af'
+srcHash: 'b8afbb001008'
 title: 'Medio Maratón de Sevilla: fechas, inscripción y ubicación'
 description: La edición de 2026 del Medio Maratón de Sevilla es el domingo 13 de diciembre de 2026. En la web oficial del organizador figuran el enlace de inscripción y la información sobre la ubicación de la prueba.
 quickAnswer: La edición de 2026 del Medio Maratón de Sevilla es el domingo 13 de diciembre de 2026. En la web oficial del organizador figuran el enlace de inscripción y la información sobre la ubicación de la prueba. Son 21,1 km de asfalto por una de las grandes ciudades más llanas de España, con el fresco de mediados de diciembre. Al terminar, el ambiente navideño de la Catedral y de Triana queda a un paseo.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Qué tiempo suele hacer el día de la carrera?
     a: 'A mediados de diciembre, en Sevilla las mañanas suelen ser frías y los días, suaves y agradables: un tiempo muy bueno para correr. Los corredores suelen salir con una prenda desechable y guantes, y se desprenden de ellos en los primeros kilómetros. Puede llover, aunque no es lo habitual.'
   - q: ¿Cómo llegan los corredores a la salida?
-    a: Por los cortes de tráfico, desplazarse en coche la mañana de la carrera es lento. La mayoría de los corredores va a pie desde los hoteles del casco histórico o de Triana, o bien utiliza la Línea 1 de metro o el tranvía Metrocentro, que circula entre Plaza Nueva y San Bernardo.
+    a: Por los cortes de tráfico, desplazarse en coche la mañana de la carrera es lento. La mayoría de los corredores va a pie desde los hoteles del casco histórico o de Triana, o bien utiliza la Línea 1 de metro o el tranvía Metrocentro, que circula desde el centro hasta la parada de Luis de Morales pasando por San Bernardo.
   - q: ¿Qué más hay en Sevilla ese fin de semana?
     a: La carrera coincide con la temporada navideña. Por toda la ciudad se montan belenes, cerca de la Catedral se instala tradicionalmente un mercado navideño de figuras de belén y la Catedral acoge el baile de Los Seises durante la octava de la Inmaculada Concepción, que comienza el 8 de diciembre.
 ---

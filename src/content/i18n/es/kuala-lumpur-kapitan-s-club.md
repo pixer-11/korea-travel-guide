@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: kuala-lumpur-kapitan-s-club
-srcHash: '02b7afdf1205'
+srcHash: '5510476bb25e'
 title: 'Kapitan''s Club en Kuala Lumpur: guía para visitantes'
 description: Kapitan's Club es un restaurante de inspiración Straits/Peranakan recién inaugurado dentro del edificio patrimonial Yap Ah Shak House, en Chow Kit, Kuala.
 quickAnswer: 'Kapitan''s Club es un restaurante de inspiración Straits/Peranakan recién inaugurado dentro del edificio patrimonial Yap Ah Shak House, en Chow Kit, Kuala Lumpur: un enclave gastronómico conocido por combinar la arquitectura de las antiguas casas-tienda (shophouses) con conceptos culinarios contemporáneos. Es un lugar pensado para una cena elegante y sin prisas, más que para un bocado rápido, y conviene reservar con antelación, ya que se trata de una apertura reciente que está generando mucho interés. Confirma directamente con el restaurante el horario actual, la política de reservas y el menú antes de tu visita, ya que estos detalles pueden cambiar durante los primeros meses de funcionamiento de un local.'
 faq:
   - q: ¿Cómo llego a Kapitan's Club en Kuala Lumpur?
-    a: Toma el LRT de la Línea Kelana Jaya hasta la estación Chow Kit y camina hacia el barrio de Chow Kit hasta llegar a Yap Ah Shak House. También se puede llegar rápidamente en taxi o mediante apps de transporte desde KL Sentral, KLCC o Bukit Bintang.
+    a: Toma el KL Monorail hasta Medan Tuanku o la Línea Kelana Jaya del LRT hasta Dang Wangi. Yap Ah Shak House, en Jalan Yap Ah Shak, queda a entre cinco y diez minutos a pie de cualquiera de las dos estaciones. También se puede llegar rápidamente en taxi o mediante apps de transporte desde KL Sentral, KLCC o Bukit Bintang.
   - q: ¿Necesito reserva?
     a: Al tratarse de un restaurante recién inaugurado y muy de moda, se recomienda encarecidamente reservar con antelación, sobre todo para las cenas. Consulta los canales oficiales de contacto del restaurante para conocer la política de reservas vigente.
   - q: ¿Qué tipo de comida sirve Kapitan's Club?
@@ -32,7 +32,7 @@ Yap Ah Shak House toma su nombre de una figura de Kapitan China del siglo XIX vi
 
 ## Cómo llegar
 
-Chow Kit está bien conectado por la red ferroviaria de Kuala Lumpur. La estación más cercana es Chow Kit LRT (Línea Kelana Jaya), a poca distancia a pie del mercado de Chow Kit y del corredor general de Jalan Raja Bot / Jalan Tuanku Abdul Rahman, donde se concentra buena parte de la energía gastronómica y comercial del barrio. Desde KL Sentral o KLCC, se llega fácilmente con un solo trayecto de LRT, o en un rápido trayecto en taxi o app de transporte si vienes desde la zona hotelera de Bukit Bintang o KLCC.
+Hay dos estaciones a entre cinco y diez minutos a pie de Jalan Yap Ah Shak, Medan Tuanku en el KL Monorail y Dang Wangi en la Línea Kelana Jaya del LRT. Chow Kit es una parada de monorraíl situada más al norte, junto al mercado y al eje de Jalan Raja Bot / Jalan Tuanku Abdul Rahman, donde se concentra buena parte de la actividad gastronómica y comercial del barrio. Desde KL Sentral o KLCC, se llega fácilmente a Dang Wangi en LRT sin transbordos, o en un rápido trayecto en taxi o app de transporte si vienes desde la zona hotelera de Bukit Bintang o KLCC.
 
 Dada la mezcla de fachadas antiguas y callejones estrechos de Chow Kit, conviene reservar unos minutos extra para localizar la entrada exacta a Yap Ah Shak House, ya que los edificios patrimoniales de este distrito no siempre están señalizados como los centros comerciales.
 

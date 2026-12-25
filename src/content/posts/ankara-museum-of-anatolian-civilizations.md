@@ -61,32 +61,18 @@ tags:
 quickAnswer: The Museum of Anatolian Civilizations, set in a restored 15th-century Ottoman bazaar in Ankara's Ulus/Kale district, holds one of the world's great collections of Hittite, Phrygian and Neolithic artifacts. Give it two to three hours. It's open daily 8:30am–9pm (with a short break 6:45–7pm), and the calmest time to go is a weekday evening between 7 and 9pm. Weekends stay busy from open to close, peaking noon to 6pm.
 faq:
   - q: How long should I spend at the Museum of Anatolian Civilizations?
-    a: >-
-      Plan on two to three hours to see the collection properly, longer if you
-      want to read the didactic labels in each room.
+    a: Plan on two to three hours to see the collection properly, longer if you want to read the didactic labels in each room.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekday evenings between 7pm and 9pm are the calmest window in the
-      forecast. Weekends stay busy essentially all day, with the worst crowds
-      between noon and 6pm.
+    a: Weekday evenings between 7pm and 9pm are the calmest window in the forecast. Weekends stay busy essentially all day, with the worst crowds between noon and 6pm.
   - q: How do I get to the museum from central Ankara?
-    a: >-
-      Take the metro to Ulus station and walk uphill about 10–15 minutes toward
-      Ankara Castle, or take a taxi directly to Gözcü Sokak in the Kale
-      district.
+    a: Take metro line M1 to Ulus station and walk uphill about 15 minutes toward Ankara Castle, or take a taxi directly to Gözcü Sokak in the Kale district.
   - q: What are the opening hours?
-    a: >-
-      The museum is open daily from 8:30am to 6:45pm and again from 7pm to 9pm,
-      with a short break in between. Confirm hours on the official site before
-      visiting, as museum schedules can shift for holidays.
+    a: The museum is open daily from 8:30am to 6:45pm and again from 7pm to 9pm, with a short break in between. Confirm hours on the official site before visiting, as museum schedules can shift for holidays.
   - q: What else is nearby worth combining with this visit?
-    a: >-
-      Ankara Castle (Ankara Kalesi) is a two-minute walk from the entrance and
-      pairs naturally with the museum, along with the old shops and cafes inside
-      the citadel walls.
+    a: Ankara Castle (Ankara Kalesi) is a two-minute walk from the entrance and pairs naturally with the museum, along with the old shops and cafes inside the citadel walls.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-24'
+updatedDate: '2026-12-25'
 ---
 
 ## Why this museum matters
@@ -127,7 +113,7 @@ Weekday evenings are your best window. After 7pm the tour buses are gone, the co
 
 The museum sits in Ulus/Altındağ, Ankara's old city core, at Gözcü Sokak No:2 inside the Kale (castle) neighborhood. It's a steep but short walk uphill from Ulus Meydanı, the main square, roughly 10–15 minutes on foot.
 
-By public transport, take the Ankaray or M1/M2 metro line to Ulus station, then walk up toward the citadel. The cobbled streets get narrow, so wear shoes with grip. Taxis and ride-hailing apps can drop you closer to the entrance if the hill isn't appealing.
+By public transport, take metro line M1 to Ulus station, then walk up toward the citadel. The cobbled streets get narrow, so wear shoes with grip. Taxis and ride-hailing apps can drop you closer to the entrance if the hill isn't appealing.
 
 ## How to visit like a local
 

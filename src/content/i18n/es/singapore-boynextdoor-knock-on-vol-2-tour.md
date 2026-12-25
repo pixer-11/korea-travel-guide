@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: singapore-boynextdoor-knock-on-vol-2-tour
-srcHash: 'b10b7e33e9a4'
+srcHash: '0aa5623bac2e'
 title: 'Gira ''Knock On Vol.2'' de BoyNextDoor en Singapur: fecha, entradas y recinto'
 description: La gira 'Knock On Vol.2' de BoyNextDoor pasa por Singapur el sábado 23 de enero de 2027, con parada en el Singapore Indoor Stadium de Kallang.
 quickAnswer: La gira 'Knock On Vol.2' de BoyNextDoor pasa por Singapur el sábado 23 de enero de 2027, con parada en el Singapore Indoor Stadium de Kallang. El pabellón forma parte del complejo The Kallang, antes Singapore Sports Hub, y queda a un breve paseo cubierto de la estación Stadium, en la línea Circle del MRT, por lo que la mayoría del público llega y se marcha en tren.
@@ -76,7 +76,7 @@ Para una auténtica comida singapurense, **Old Airport Road Food Centre**, a un 
 En el propio Kallang hay pocos hoteles. La mayoría de los fans que vienen de fuera se aloja a lo largo de las líneas Circle o East-West, ya que ambas llegan directamente hasta aquí.
 
 - **Bugis y City Hall:** a pocas paradas, con abundante oferta de hoteles de gama media
-- **Marina Bay / Promenade:** en la línea Circle, a dos paradas de Stadium
+- **Promenade / Marina Bay:** en la línea Circle, a dos y cuatro paradas de Stadium, respectivamente
 - **Geylang y Lavender:** la opción más económica, cerca de la estación Kallang
 
 El MRT funciona hasta alrededor de la medianoche, horario que suele bastar para volver tras un concierto en sábado. Quienes se dirigen esa misma noche al aeropuerto de Changi suelen tomar un taxi en lugar de apurar el último tren con transbordo.

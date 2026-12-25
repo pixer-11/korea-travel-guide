@@ -75,30 +75,18 @@ quickAnswer: >-
   underneath it.
 faq:
   - q: How do I get to Howrah Bridge by public transport?
-    a: >-
-      Take the Kolkata Metro Blue Line to Mahakaran station and walk a few
-      minutes to the bridge's eastern end, or arrive by train at Howrah station,
-      which sits right at its western foot.
+    a: Take the Kolkata Metro Green Line to Howrah, beside the railway station at the bridge's western foot. From the city side, get off at Mahakaran on the same line and walk 20 to 25 minutes to the eastern end.
   - q: What's the best time to visit to avoid crowds?
-    a: >-
-      Weekends get busy roughly 9am to 10pm, so aim for early morning right
-      after sunrise or after dark for a calmer, more atmospheric visit.
+    a: Weekends get busy roughly 9am to 10pm, so aim for early morning right after sunrise or after dark for a calmer, more atmospheric visit.
   - q: Can I take photos on the bridge?
-    a: >-
-      Photography from the bridge deck itself is discouraged and traffic doesn't
-      stop for pedestrians. Better views come from a ferry on the Hooghly or
-      from Millennium Park on the riverbank.
+    a: Photography from the bridge deck itself is discouraged and traffic doesn't stop for pedestrians. Better views come from a ferry on the Hooghly or from Millennium Park on the riverbank.
   - q: How long should I plan to spend here?
-    a: >-
-      Most visitors spend 30 to 60 minutes, longer if you combine it with the
-      Mullick Ghat flower market below the bridge or a short river ferry ride.
+    a: Most visitors spend 30 to 60 minutes, longer if you combine it with the Mullick Ghat flower market below the bridge or a short river ferry ride.
   - q: Is there an entry fee?
-    a: >-
-      No, the bridge is a free public roadway open 24 hours; any cost you'll pay
-      is for a ferry ride, rickshaw, or taxi to get there.
+    a: No, the bridge is a free public roadway open 24 hours; any cost you'll pay is for a ferry ride, rickshaw, or taxi to get there.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-12'
+updatedDate: '2026-12-25'
 ---
 
 You feel Howrah Bridge before you see it clearly, the low rumble of trucks, the honking, the shuffle of thousands of feet crossing steel grating that has carried Kolkata's traffic since 1943.
@@ -125,7 +113,7 @@ Ferries chug across the brown water, their horns adding another layer to the noi
 
 Howrah Bridge sits between Howrah railway station and Kolkata's Burrabazar area, connected by BBD Bagh and MG Road on the city side.
 
-The nearest metro stop is Mahakaran on the Kolkata Metro's Blue Line (Line 1), a short walk or rickshaw ride to the bridge's eastern end. If you're arriving by train, Howrah station itself sits right at the western foot of the bridge.
+The nearest metro stop is Howrah on the Kolkata Metro's Green Line (Line 2), beside the railway station at the western foot of the bridge, where long-distance trains arrive too. On the city side, Mahakaran on the same line is 20 to 25 minutes' walk from the eastern end.
 
 Taxis and app-based cabs can drop you near either end, though traffic congestion means walking the last stretch is often faster.
 

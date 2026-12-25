@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tokyo-tokyo-skytree
-srcHash: '6dd83f835399'
+srcHash: '3450474de3cb'
 title: 'Tokyo Skytree: Guía de viaje (4,4★)'
 description: 'El Tokyo Skytree, en Sumida City, es la torre de retransmisión de 634 metros con dos miradores: el Tembo Deck a 350 m y el Tembo Galleria a 450 m. 4,4★ (119.715 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: 'El Tokyo Skytree, en Sumida City, es la torre de retransmisión de 634 metros con dos miradores: el Tembo Deck a 350 m y el Tembo Galleria a 450 m. Los fines de semana se llena entre las 12:00 y las 20:00, así que conviene ir a primera hora entre semana o por la noche, después de las 20:00, para ver la ciudad iluminada sin aglomeraciones. Reserva las entradas con horario fijado online con antelación, ya que se trata de una de las atracciones más visitadas de Tokio.'
@@ -34,7 +34,7 @@ Si es posible, conviene ir justo a la apertura entre semana, cuando la calma se 
 
 ## Cómo llegar
 
-La torre se encuentra justo encima de la estación de Tokyo Skytree, en la línea Tobu Skytree, a pocas paradas de Asakusa. La estación de Oshiage, servida por la línea Hanzomon del metro de Tokio, la línea Toei Asakusa y la línea Keisei Oshiage, conecta directamente con la base del edificio a través de un pasaje subterráneo.
+La torre se encuentra justo encima de la estación de Tokyo Skytree, en la línea Tobu Skytree, a una parada de Asakusa. La estación de Oshiage, servida por la línea Hanzomon del metro de Tokio, la línea Toei Asakusa y la línea Keisei Oshiage, conecta directamente con la base del edificio a través de un pasaje subterráneo.
 
 Desde cualquiera de las dos estaciones se accede primero a Tokyo Solamachi, el complejo comercial y de restauración que rodea la base de la torre, antes incluso de llegar a las taquillas. Si se viene desde Asakusa, el trayecto es corto, ya sea en tren o dando un paseo junto al río Sumida.
 

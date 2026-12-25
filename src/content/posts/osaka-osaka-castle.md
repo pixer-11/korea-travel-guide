@@ -88,7 +88,7 @@ faq:
       and shopping within walking distance.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-17'
+updatedDate: '2026-12-25'
 ---
 ## Why go
 
@@ -101,8 +101,8 @@ With a 4.4 rating from nearly 98,000 reviews, it's one of the most-visited sites
 The castle sits in Chuo Ward at 1-1 Ōsakajō, and several stations put you within walking distance:
 
 - **Osakajokoen Station** (JR Osaka Loop Line), the closest, roughly 10-15 minutes on foot through the park's northern approach.
-- **Tanimachi 4-chome Station** (Osaka Metro Tanimachi and Chuo Lines), exit near the castle's west side, about a 10-minute walk to the main keep.
-- **Morinomiya Station** (JR Loop Line / Osaka Metro Nagahoribashi Line), a slightly longer walk from the south side, useful if pairing with Morinomiya's shopping complexes.
+- **Tanimachi 4-chome Station** (Osaka Metro Tanimachi and Chuo Lines), exit near the castle's west side, about a 15-minute walk to the main keep.
+- **Morinomiya Station** (JR Loop Line / Osaka Metro Chuo and Nagahori Tsurumi-ryokuchi Lines), a slightly longer walk from the south side, useful if pairing with Morinomiya's shopping complexes.
 
 If arriving from Osaka Station/Umeda, the Loop Line direct to Osakajokoen is usually the simplest option, taking about 15-20 minutes.
 

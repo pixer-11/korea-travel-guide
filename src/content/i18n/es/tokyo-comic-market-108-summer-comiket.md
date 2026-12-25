@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: tokyo-comic-market-108-summer-comiket
-srcHash: 'adacf156b0f8'
+srcHash: '62247524ecc4'
 title: 'Comic Market 108 (Comiket de verano): lo que hay que saber en Tokio'
 description: El Comic Market 108 (Comiket de verano) estaba previsto para el 15 y 16 de agosto de 2026 en Tokyo Big Sight, en Odaiba/Ariake.
 quickAnswer: 'El Comic Market 108 (Comiket de verano) estaba previsto para el 15 y 16 de agosto de 2026 en Tokyo Big Sight, en Odaiba/Ariake. Se trata de la feria de doujinshi (manga y cómics hechos por fans) más grande del mundo: en ediciones anteriores ha reunido a varios cientos de miles de asistentes a lo largo del fin de semana, además de nutridas concentraciones de cosplayers fuera de los pabellones. Comiket anuncia los horarios exactos, los procedimientos de entrada y los detalles sobre las entradas a través de su sitio web oficial.'
 faq:
   - q: ¿Cómo se llega a Comiket 108 en Tokyo Big Sight?
-    a: Se puede tomar la línea Yurikamome hasta la estación Kokusai-Tenjijo-Seimon, que llega justo a la entrada principal del recinto, o la línea Rinkai hasta la estación Kokusai-Tenjijo, desde donde hay un corto paseo. Ambas estaciones se llenan muchísimo durante las horas punta de llegada por la mañana, y el personal de las estaciones gestiona activamente las colas.
+    a: Se puede tomar la línea Yurikamome hasta la estación Tokyo Big Sight, que llega justo a la entrada principal del recinto, o la línea Rinkai hasta la estación Kokusai-Tenjijo, desde donde hay un corto paseo. Ambas estaciones se llenan muchísimo durante las horas punta de llegada por la mañana, y el personal de las estaciones gestiona activamente las colas.
   - q: ¿Hace falta entrada con antelación?
     a: En ediciones anteriores, Comiket ha utilizado distintos sistemas de acceso —pulseras, entradas con horario asignado o pases vinculados al catálogo—, y el método se define de nuevo para cada edición en lugar de mantenerse fijo de un año a otro. Es en el sitio web oficial de Comiket donde los organizadores anuncian el procedimiento de entrada para cada edición concreta.
   - q: ¿Cuál es el mejor momento para llegar?
@@ -26,7 +26,7 @@ El atractivo consiste en recorrer un centro de convenciones entero lleno de crea
 
 ## Cómo llegar
 
-Tokyo Big Sight se encuentra en el terreno ganado al mar de Odaiba/Ariake, dentro del distrito de Koto. La forma más segura de llegar es la línea automatizada Yurikamome hasta la estación Kokusai-Tenjijo-Seimon, que deja al viajero justo en la entrada principal del recinto; es la ruta que utilizan la mayoría de los veteranos de Comiket, ya que evita los peores cuellos de botella de gente. Otra opción es la línea Rinkai hasta la estación Kokusai-Tenjijo, desde donde hay un paseo de unos 5 a 7 minutos hasta los pabellones.
+Tokyo Big Sight se encuentra en el terreno ganado al mar de Odaiba/Ariake, dentro del distrito de Koto. La forma más segura de llegar es la línea automatizada Yurikamome hasta la estación Tokyo Big Sight, que deja al viajero justo en la entrada principal del recinto; es la ruta que utilizan la mayoría de los veteranos de Comiket, ya que evita los peores cuellos de botella de gente. Otra opción es la línea Rinkai hasta la estación Kokusai-Tenjijo, desde donde hay un paseo de unos 5 a 7 minutos hasta los pabellones.
 
 Ambas estaciones se congestionan gravemente durante las horas punta de llegada (aproximadamente entre las 7 y las 9 de la mañana), y el personal de las estaciones gestiona activamente las colas. No se recomienda ir en taxi ni en coche particular, ya que no existe una solución de aparcamiento práctica para un evento de este tamaño.
 

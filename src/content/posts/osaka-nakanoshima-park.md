@@ -52,30 +52,18 @@ quickAnswer: >-
   October. Come early morning or after dark for river views without the crowds.
 faq:
   - q: How do I get to Nakanoshima Park?
-    a: >-
-      Walk about 5 minutes from Yodoyabashi Station (Midosuji Line) or Kitahama
-      Station (Sakaisuji Line). Naka-no-shima Station on the Keihan Nakanoshima
-      Line puts you closer to the eastern end near the ceramics museum.
+    a: Walk about 5 minutes from Yodoyabashi Station (Midosuji Line) or Kitahama Station (Sakaisuji Line). Naniwabashi Station on the Keihan Nakanoshima Line is closest of all, right beside the ceramics museum.
   - q: Is there an entrance fee?
-    a: >-
-      No, the park itself is free and open 24 hours. The Osaka Museum of
-      Oriental Ceramics inside the park charges separate admission.
+    a: No, the park itself is free and open 24 hours. The Osaka Museum of Oriental Ceramics inside the park charges separate admission.
   - q: When is the best time to see the roses?
-    a: >-
-      The rose garden peaks twice a year: mid-to-late May and again in October.
-      Outside those windows it's just tidy beds without much color.
+    a: 'The rose garden peaks twice a year: mid-to-late May and again in October. Outside those windows it''s just tidy beds without much color.'
   - q: How long should I plan for a visit?
-    a: >-
-      30 to 45 minutes covers the park and rose garden. Add an hour if you're
-      stopping into the ceramics museum or the public hall.
-  - q: 'Is it crowded, and when is it quietest?'
-    a: >-
-      It's one of Osaka's most-visited parks, so expect company, especially on
-      weekends during rose season. Weekday mornings are the calmest time to
-      visit.
+    a: 30 to 45 minutes covers the park and rose garden. Add an hour if you're stopping into the ceramics museum or the public hall.
+  - q: Is it crowded, and when is it quietest?
+    a: It's one of Osaka's most-visited parks, so expect company, especially on weekends during rose season. Weekday mornings are the calmest time to visit.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-16'
+updatedDate: '2026-12-25'
 ---
 ## The island itself
 
@@ -91,11 +79,11 @@ Photographers cluster here on weekend mornings during peak bloom. If you want cl
 
 ## Getting there and getting oriented
 
-Nakanoshima sits between Yodoyabashi Station (Midosuji Line) and Kitahama Station (Sakaisuji Line), each about a 5-minute walk. Naka-no-shima Station on the Keihan Nakanoshima Line drops you closer to the park's eastern end, right near the ceramics museum.
+Nakanoshima sits between Yodoyabashi Station (Midosuji Line) and Kitahama Station (Sakaisuji Line), each about a 5-minute walk. Naniwabashi Station on the Keihan Nakanoshima Line is closest of all, right beside the ceramics museum. Don't confuse it with Nakanoshima Station, which is at the other end of the island.
 
 The park has no gates and no closing time, so river paths stay open through the night. That said, lighting is limited past the public hall, so the eastern stretch near the museum is the better bet for an evening stroll.
 
-- Nearest stations: Yodoyabashi (Midosuji Line), Kitahama (Sakaisuji Line), Naka-no-shima (Keihan Nakanoshima Line)
+- Nearest stations: Yodoyabashi (Midosuji Line), Kitahama (Sakaisuji Line), Naniwabashi (Keihan Nakanoshima Line)
 - Cost to enter the park: free
 - Rose bloom windows: mid-to-late May, October
 - Time needed: 30–45 minutes for the park alone, add an hour if visiting the ceramics museum

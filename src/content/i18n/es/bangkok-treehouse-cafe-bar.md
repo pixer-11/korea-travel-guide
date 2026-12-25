@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bangkok-treehouse-cafe-bar
-srcHash: '9c7b0514488b'
+srcHash: '32da2c1bc9d1'
 title: 'Treehouse Cafe & Bar: guía de viaje de Bangkok'
 description: Escondido en Sukhumvit Soi 31, en el distrito de Watthana, Treehouse Cafe & Bar es un café con temática de jungla que conviene visitar en tarde de entre semana, para hacerse con una mesa entre enredaderas y luces de hadas antes de que llegue el gentío nocturno.
 quickAnswer: Escondido en Sukhumvit Soi 31, en el distrito de Watthana, Treehouse Cafe & Bar es un café con temática de jungla que conviene visitar en tarde de entre semana, para hacerse con una mesa entre enredaderas y luces de hadas antes de que llegue el gentío nocturno. Se llega caminando en 10-15 minutos desde la estación Phrom Phong del BTS (o en un breve trayecto en taxi), y con una calificación de 4.9 sobre más de 2,600 reseñas, conviene reservar con antelación o llegar temprano los fines de semana. Calcula entre 1 y 1.5 horas para tomar café y hacer fotos, más tiempo si te quedas a cenar y tomar algo.
@@ -30,7 +30,7 @@ La dirección es 20 Sukhumvit 31, en Khwaeng Khlong Tan Nuea, distrito de Wattha
 
 Si prefieres evitar la caminata bajo el calor de Bangkok, un taxi con taxímetro o un Grab desde la estación toma solo unos minutos.
 
-También se puede llegar desde el intercambiador Asok del BTS/MRT si vienes por el lado de la línea MRT de Sukhumvit, aunque eso suma un poco más de caminata. Por tratarse de una dirección en un soi (callejón lateral), hay que apartarse de la calle principal y adentrarse en un carril residencial más tranquilo y arbolado; esto es típico de los cafés mejor escondidos de Bangkok y forma parte de su encanto.
+El intercambiador que conecta la estación Asok del BTS con la de Sukhumvit del MRT (línea azul) queda más o menos igual de cerca, así que usa la línea que más te convenga. Por tratarse de una dirección en un soi (callejón lateral), hay que apartarse de la calle principal y adentrarse en un carril residencial más tranquilo y arbolado; esto es típico de los cafés mejor escondidos de Bangkok y forma parte de su encanto.
 
 ## Qué ver y comer
 

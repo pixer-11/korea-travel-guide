@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: guangzhou-guangdong-museum
-srcHash: 'b7f51a14961d'
+srcHash: '65eea37f40b1'
 title: 'Museo de Guangdong: Guía de viaje de Guangzhou (4,3★)'
 description: 'El Museo de Guangdong se ubica en el distrito financiero de Zhujiang New Town, justo al lado de la Ópera de Guangzhou y la Biblioteca de Guangzhou. 4,3★ (343 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Museo de Guangdong se ubica en el distrito financiero de Zhujiang New Town, justo al lado de la Ópera de Guangzhou y la Biblioteca de Guangzhou. Abre de martes a domingo, de 9:00 a 17:00 (cerrado los lunes), y la entrada es gratuita, aunque hay que reservar el boleto en línea o en taquilla. Conviene dedicarle entre dos y tres horas para recorrer con calma las salas de cerámica, talla en madera de Chaozhou e historia natural.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cuál es el horario de apertura?
     a: De martes a domingo, de 9:00 a 17:00. Permanece cerrado todo el día los lunes, así que conviene evitar planear la visita ese día.
   - q: ¿Cómo llego en metro?
-    a: Tome la Línea 3 o la Línea 5 del metro hasta la estación Zhujiang New Town y camine unos 10-15 minutos, o use la Línea APM hasta la estación Huaxia Square/Grand Theatre para un trayecto más corto a pie.
+    a: Tome la Línea 3 o la Línea 5 del metro hasta la estación Zhujiang New Town y camine unos 10-15 minutos, o use la Línea APM hasta la estación Guangzhou Opera House, a unos cinco minutos a pie del museo.
   - q: ¿Cuánto tiempo debo reservar para la visita?
     a: Entre dos y tres horas alcanzan para recorrer sin prisas las galerías principales de cerámica, talla en madera e historia natural.
   - q: ¿Qué hay cerca para aprovechar el día?
@@ -26,9 +26,9 @@ En el interior, la colección supera con creces lo que sugiere su modesto númer
 
 ## Cómo llegar
 
-El museo se encuentra en el número 2 de Zhujiang Dong Lu, en el distrito de Tianhe, en pleno corazón de Zhujiang New Town. Tome la Línea 3 o la Línea 5 del metro hasta la estación Zhujiang New Town y camine unos 10-15 minutos hacia el este, cruzando la plaza del distrito financiero.
+El museo se encuentra en el número 2 de Zhujiang Dong Lu, en el distrito de Tianhe, en pleno corazón de Zhujiang New Town. Tome la Línea 3 o la Línea 5 del metro hasta la estación Zhujiang New Town y camine unos 10-15 minutos hacia el sureste, cruzando la plaza del distrito financiero.
 
-También puede bajarse en la estación Huaxia Square o Grand Theatre de la Línea APM, que lo deja aún más cerca. Busque el edificio dorado, bajo y de forma cúbica, cerca de la Ópera de Guangzhou y la Biblioteca de Guangzhou: juntos forman un conjunto cultural que se puede recorrer en una sola tarde.
+También puede bajarse en la estación Guangzhou Opera House de la Línea APM, que lo deja aún más cerca, a unos cinco minutos a pie. Busque el edificio dorado, bajo y de forma cúbica, cerca de la Ópera de Guangzhou y la Biblioteca de Guangzhou: juntos forman un conjunto cultural que se puede recorrer en una sola tarde.
 
 ## Qué ver en el interior
 

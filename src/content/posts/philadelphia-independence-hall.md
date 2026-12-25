@@ -68,32 +68,18 @@ quickAnswer: >-
   once you're inside for the ranger-led tour through the Assembly Room.
 faq:
   - q: Do I need a ticket to visit Independence Hall?
-    a: >-
-      Yes, from March through December you need a free timed ticket, available
-      same-day at the Independence Visitor Center or reserved in advance online
-      for a small fee. January and February sometimes waive this; check current
-      policy before your trip.
+    a: Yes, from March through December you need a free timed ticket, available same-day at the Independence Visitor Center or reserved in advance online for a small fee. January and February sometimes waive this; check current policy before your trip.
   - q: What's the quietest time to visit?
-    a: >-
-      Weekday mornings stay calm all day. On weekends, go before 11am; from 11am
-      to 4pm on Saturdays and Sundays the plaza and queues get crowded.
+    a: Weekday mornings stay calm all day. On weekends, go before 11am; from 11am to 4pm on Saturdays and Sundays the plaza and queues get crowded.
   - q: How long should I plan for the visit?
-    a: >-
-      The ranger-led tour through the building itself takes about 45 minutes to
-      an hour including security screening. Add another hour or two if you're
-      also seeing the Liberty Bell and Congress Hall nearby.
+    a: The ranger-led tour through the building itself takes about 45 minutes to an hour including security screening. Add another hour or two if you're also seeing the Liberty Bell and Congress Hall nearby.
   - q: How do I get there by public transit?
-    a: >-
-      The Market East / 5th Street station on SEPTA's Market-Frankford Line is
-      about a five-minute walk from the entrance at 520 Chestnut St.
+    a: The 5th Street/Independence Hall station on SEPTA's Market-Frankford Line, signed as the L, is about a five-minute walk from the entrance at 520 Chestnut St.
   - q: What else is nearby worth combining with this visit?
-    a: >-
-      The Liberty Bell Center is directly across the plaza, and Congress Hall,
-      Old City Hall, and the National Constitution Center are all within a
-      ten-minute walk.
+    a: The Liberty Bell Center is directly across the plaza, and Congress Hall, Old City Hall, and the National Constitution Center are all within a ten-minute walk.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-30'
+updatedDate: '2026-12-25'
 ---
 You're standing in front of a red brick Georgian building with a white steeple, and it looks smaller than every photo of it ever made it seem. That's the first surprise of Independence Hall: it was built in the 1730s and 1740s as the Pennsylvania State House, a working colonial government building, not a monument designed to impress anyone.
 
@@ -118,7 +104,7 @@ This is one of the most visited landmarks in the city, so timing matters more th
 
 ## Finding it among the other buildings
 
-Independence Hall anchors the west end of Independence National Historical Park, and it's easy to conflate it with its neighbors. The Liberty Bell Center sits just across the plaza to the north, a separate free timed-entry line of its own. Congress Hall and Old City Hall flank Independence Hall on either side, both worth a five-minute look after your main tour. The whole cluster is walkable from the Market East / 5th Street station on SEPTA's Market-Frankford Line, about a five-minute walk south.
+Independence Hall anchors the west end of Independence National Historical Park, and it's easy to conflate it with its neighbors. The Liberty Bell Center sits just across the plaza to the north, a separate free timed-entry line of its own. Congress Hall and Old City Hall flank Independence Hall on either side, both worth a five-minute look after your main tour. The whole cluster is walkable from the 5th Street/Independence Hall station on SEPTA's Market-Frankford Line (the L), about a five-minute walk south.
 
 ## Standing where the debates actually happened
 

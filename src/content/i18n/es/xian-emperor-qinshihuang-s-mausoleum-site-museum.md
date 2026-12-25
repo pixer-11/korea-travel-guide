@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: xian-emperor-qinshihuang-s-mausoleum-site-museum
-srcHash: 'b2735efdb868'
+srcHash: 'c8cafb4e1cd0'
 title: 'Museo del Sitio del Mausoleo del Emperador Qin Shi Huang: Guía de viaje de Xi''an'
 description: El Museo del Sitio del Mausoleo del Emperador Qin Shi Huang —más conocido como el Ejército de Terracota— se encuentra en el distrito de Lintong, a unas 1.5 horas (40km) al este del centro de Xi'an.
 quickAnswer: 'El Museo del Sitio del Mausoleo del Emperador Qin Shi Huang —más conocido como el Ejército de Terracota— se encuentra en el distrito de Lintong, a unas 1.5 horas (40km) al este del centro de Xi''an. Planea medio día: 2.5–3.5 horas para ver las tres fosas de excavación y la sala de las carrozas de bronce. Ve temprano en un día laborable, contrata a un guía oficial o una audioguía en la entrada, y deja la Fosa 1 para el final para disfrutar del impacto visual completo del ejército en formación.'
 faq:
   - q: ¿Cómo se llega al Ejército de Terracota desde el centro de Xi'an?
-    a: Toma la Línea de Autobús Turístico 5 (You You 5 / Bus 306) desde la plaza este de la Estación de Tren de Xi'an (Xi'an Railway Station), o un taxi/Didi — ambos tardan aproximadamente 1.5 horas para el trayecto de 40km hasta el distrito de Lintong.
+    a: Toma la Línea de Autobús Turístico 5 (You 5 / Bus 306) desde la Estación de Tren de Xi'an Este (Xi'an East Railway Station), de donde sale desde finales de agosto de 2026, o un taxi/Didi — ambos tardan aproximadamente 1.5 horas para el trayecto de 40km hasta el distrito de Lintong.
   - q: ¿Cuánto tiempo debo destinar a la visita?
     a: Planea entre 2.5 y 3.5 horas para ver las tres fosas y la sala de exhibición de las carrozas de bronce sin prisas; añade tiempo extra si también visitas el montículo funerario del emperador, cercano al sitio.
   - q: ¿Qué fosa debería ver primero?
@@ -26,7 +26,7 @@ Con una calificación de 4.6 en más de 8,000 reseñas, se ubica constantemente 
 
 ## Cómo llegar
 
-El museo se encuentra en el distrito de Lintong, a unos 40km (aproximadamente 1.5 horas por carretera) al noreste del centro de Xi'an. La opción económica más confiable es la Línea de Autobús Turístico 5 (también señalizada como You You 5 o Bus 306), que sale de la plaza este de la Estación de Tren de Xi'an (Xi'an Railway Station) y te deja cerca de la entrada del museo por una tarifa fija baja. Busca la señalización oficial verde y blanca del autobús turístico para evitar a conductores no autorizados que ofrecen viajes "directos".
+El museo se encuentra en el distrito de Lintong, a unos 40km (aproximadamente 1.5 horas por carretera) al noreste del centro de Xi'an. La opción económica más confiable es la Línea de Autobús Turístico 5 (también señalizada como You 5 o Bus 306), que te deja cerca de la entrada del museo. Desde finales de agosto de 2026 sale de la Estación de Tren de Xi'an Este (Xi'an East Railway Station), no de la estación central de Xi'an como indican las guías antiguas. Busca la señalización oficial verde y blanca del autobús turístico para evitar a conductores no autorizados que ofrecen viajes "directos".
 
 Un taxi o un servicio de transporte privado (Didi) cuesta más pero tarda aproximadamente lo mismo, según el tráfico. Muchos visitantes prefieren reservar un tour de medio día que incluye transporte y guía, lo cual vale la pena aquí, ya que la señalización en el sitio explica menos de lo que se esperaría para un lugar de esta importancia.
 

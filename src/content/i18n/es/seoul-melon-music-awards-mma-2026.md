@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: seoul-melon-music-awards-mma-2026
-srcHash: '1cf192aa75c6'
+srcHash: '24ba8197bece'
 title: 'Melon Music Awards (MMA 2026): fechas, entradas y recinto (Seúl)'
 description: Las fechas anunciadas de los Melon Music Awards (MMA 2026) eran del 14 al 16 de noviembre de 2026, en el Gocheok Sky Dome del distrito de Guro-gu, en Seúl. Se trataba de la 18.ª edición de los premios de K-pop que concede Melon.
 quickAnswer: Las fechas anunciadas de los Melon Music Awards (MMA 2026) eran del 14 al 16 de noviembre de 2026, en el Gocheok Sky Dome del distrito de Guro-gu, en Seúl. Era la 18.ª edición de esta gala de premios del K-pop, organizada por la plataforma de música en línea Melon. Las entradas se vendieron a través de plataformas coreanas de venta de entradas. Desde la estación de Guil, en la línea 1 del metro de Seúl, se llega al estadio con un breve paseo.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Qué recinto se anunció para los MMA 2026?
     a: El recinto elegido era el Gocheok Sky Dome, en el distrito de Guro-gu, al suroeste de Seúl. Se trata de un estadio de béisbol cubierto, situado junto al arroyo Anyangcheon, donde juegan como locales los Kiwoom Heroes.
   - q: ¿Cuál es la estación de metro más cercana al Gocheok Sky Dome?
-    a: La estación de Guil, en la línea 1. Desde la salida 2 se cruza el puente y, en pocos minutos a pie, se llega al estadio. Una parada más al sur, la estación de Gaebong es una alternativa más tranquila al terminar un espectáculo.
+    a: La estación de Guil, en la línea 1. Desde la salida 2 se cruza el puente y, en pocos minutos a pie, se llega al estadio. Una parada más al oeste, la estación de Gaebong es una alternativa más tranquila al terminar un espectáculo.
   - q: ¿Cuándo eran los Melon Music Awards 2026?
     a: Las fechas anunciadas eran del 14 al 16 de noviembre de 2026. Se trataba de la 18.ª edición de los premios.
   - q: ¿Podían conseguir entradas para los MMA los fans extranjeros?
@@ -34,7 +34,7 @@ Para los conciertos y las galas de premios se monta un escenario de lado a lado 
 
 La parada más cercana es la **estación de Guil (línea 1)**. Desde la **salida 2** se cruza el puente sobre el Anyangcheon y, en pocos minutos a pie, se llega al estadio. Hay otras opciones:
 
-- Una parada más al sur, la **estación de Gaebong (línea 1)** exige un paseo más largo, pero está menos concurrida.
+- Una parada más al oeste, la **estación de Gaebong (línea 1)** exige un paseo más largo, pero está menos concurrida.
 - A dos paradas se encuentra la **estación de Sindorim (líneas 1 y 2)**, donde hace transbordo la mayoría del público.
 - Los visitantes suelen alojarse en **Yeongdeungpo**, **Yeouido** y **Guro Digital Complex**, tres zonas a poca distancia del estadio.
 

@@ -1,8 +1,6 @@
 ---
 title: 'Maxwell Food Centre: Where to Eat in Chinatown'
-description: >-
-  Maxwell Food Centre is a Chinatown hawker hall near Chinatown MRT (Exit A/E),
-  about a 15-20 minute MRT ride from Orchard Road.
+description: Maxwell Food Centre is a Chinatown hawker hall beside Maxwell MRT station, four stops from Orchard on the Thomson–East Coast Line.
 country: Singapore
 region: Chinatown
 category: restaurant
@@ -57,15 +55,10 @@ place:
 tags:
   - chinatown
   - street food
-quickAnswer: >-
-  Maxwell Food Centre is a Chinatown hawker hall near Chinatown MRT (Exit A/E),
-  about a 15-20 minute MRT ride from Orchard Road. Go for Tian Tian Hainanese
-  Chicken Rice and other hawker classics, arrive before noon or after 2pm to
-  beat the lunch crush, and bring small cash. Budget 45-60 minutes and pair the
-  trip with a walk through nearby Chinatown or Ann Siang Hill.
+quickAnswer: Maxwell Food Centre is a Chinatown hawker hall beside Maxwell MRT station, four stops from Orchard on the Thomson–East Coast Line. Go for Tian Tian Hainanese Chicken Rice and other hawker classics, arrive before noon or after 2pm to beat the lunch crush, and bring small cash. Budget 45-60 minutes and pair the trip with a walk through nearby Chinatown or Ann Siang Hill.
 faq:
   - q: Is Maxwell Food Centre actually on Orchard Road?
-    a: No, it's in Chinatown, about 15-20 minutes from Orchard Road by MRT (Orchard to Chinatown station, Exit A or E).
+    a: No, it's in Chinatown. Take the Thomson–East Coast Line four stops from Orchard to Maxwell station, about 10 minutes, and leave by Exit 2.
   - q: How much does a meal cost?
     a: It's a budget hawker centre (low price tier), so most dishes run at typical Singapore hawker prices. Expect to spend modestly per person for a full meal of two to three dishes.
   - q: What's the must-try dish?
@@ -75,16 +68,16 @@ faq:
   - q: What's nearby if I want to extend the trip?
     a: Sri Mariamman Temple, Ann Siang Hill, and the Chinatown street markets are all within a short walk, making it easy to build a half-day itinerary around the visit.
 aiGenerated: true
-updatedDate: '2026-10-16'
+updatedDate: '2026-12-25'
 ---
 
 ## Why this guide exists
 
-Search "where to eat near Orchard Road" and Maxwell Food Centre often comes up, but it's worth being upfront: this hawker centre sits in Chinatown, not Orchard Road proper. It's a fixture of Singapore's food scene and a genuinely worthwhile detour from an Orchard-based stay, roughly 15-20 minutes away by train. Think of this as the honest version of "near Orchard Road": close enough for a half-day food trip, not a walkable lunch stop.
+Search "where to eat near Orchard Road" and Maxwell Food Centre often comes up, but it's worth being upfront: this hawker centre sits in Chinatown, not Orchard Road proper. It's a fixture of Singapore's food scene and a genuinely worthwhile detour from an Orchard-based stay, about 10 minutes away by train. Think of this as the honest version of "near Orchard Road": close enough for a half-day food trip, not a walkable lunch stop.
 
 ## Getting there from Orchard Road
 
-From Orchard MRT (North-South Line, red), ride four stops to Chinatown MRT (Downtown Line/North-East Line interchange), no transfers needed if you catch the right service, or one change at Dhoby Ghaut. Exit A or E puts you within a five-minute walk of the hawker centre at 1 Kadayanallur Street, on the edge of the Tanjong Pagar/Chinatown conservation district. A taxi or ride-hail from Orchard Road takes about 10-15 minutes depending on traffic and costs a modest flat fare, reasonable for a group but the MRT is cheaper and often faster at peak hours.
+From Orchard MRT, take the Thomson–East Coast Line (brown) four stops to Maxwell, with no change on the way. Exit 2 comes up on South Bridge Road, right beside the hawker centre at 1 Kadayanallur Street, on the edge of the Tanjong Pagar/Chinatown conservation district. A taxi or ride-hail from Orchard Road takes about 10-15 minutes depending on traffic. The MRT is cheaper and often faster at peak hours.
 
 ## What to eat
 

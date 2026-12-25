@@ -1,13 +1,13 @@
 ---
 lang: zh
 slug: marseille-museum-of-european-and-mediterranean-civilisations
-srcHash: 'df9fec1f5798'
+srcHash: 'd6b19e8d8bf3'
 title: 欧洲与地中海文明博物馆（MuCEM）：马赛旅行指南
 description: 从老港（Vieux-Port）一侧的入口进入J4广场，前往MuCEM（Musée des Civilisations de l'Europe et de la Méditerranée，欧洲与地中海文明博物馆），下午5点到7点、直到闭馆前的这段时间是全周最清静的时段，无论平日还是周末皆是如此。评分4.4星（24,943条评论）。本文汇总游客评价、开放时间及实用建议。
 quickAnswer: 前往老港（Vieux-Port）一侧入口进入J4广场，即可抵达MuCEM（Musée des Civilisations de l'Europe et de la Méditerranée，欧洲与地中海文明博物馆）。建议把游览时间安排在下午5点到7点、直到闭馆前的这段时间，这是全周最清静的时段，无论平日还是周末皆是如此。周末人流高峰集中在上午11点到下午6点，如果只能在这个时间段来，务必在开馆时刻就到场。整趟游览建议预留两到三个小时，如果还要走过步道桥前往圣让堡（Fort Saint-Jean），时间要再多留一些。
 faq:
   - q: 从马赛市中心怎么去MuCEM？
-    a: 乘坐地铁1号线或2号线到老港站（Vieux-Port），下车后沿港口步行约10到15分钟，途经马约尔大教堂（Cathédrale de la Major），即可到达J4广场。有轨电车2号线（Sadi Carnot站或République站）也能到达附近。
+    a: 乘坐地铁1号线到老港站（Vieux-Port），下车后沿港口步行约15分钟，即可到达圣让堡（Fort Saint-Jean）和J4广场。地铁2号线的若列特站（Joliette）距离也差不多，走这条路线会经过马约尔大教堂（Cathédrale de la Major）。从有轨电车2号线的Sadi Carnot站或République Dames站步行也只需约15分钟。
   - q: MuCEM什么时候人最少？
     a: 无论平日还是周末，下午5点到7点、直到闭馆前的这段时间都是人最少的时候。周末上午11点到下午6点是人流最密集的时段，如果只能在这个时间段来，务必赶在开馆那一刻就到。另外要注意，博物馆周二闭馆。
   - q: 在MuCEM应该安排多长时间游览？
@@ -15,7 +15,7 @@ faq:
   - q: 圣让堡算是博物馆的一部分吗？
     a: 是的，圣让堡通过一座步道桥与J4主馆相连，通常包含在MuCEM门票范围内。即便时间紧张，也值得过去走一趟，单是那里的景色就已经很值得。
   - q: 如果想延长游览时间，附近还有什么值得去的地方？
-    a: 老港（Vieux-Port）就在旁边，那里有鱼市，还能乘船前往弗里乌尔群岛（Frioul islands）；马赛最古老的街区老城区（Panier）往北步行不远即可到达。
+    a: 老港（Vieux-Port）就在旁边，那里有鱼市，还能乘船前往弗里乌尔群岛（Frioul islands）；马赛最古老的街区老城区（Panier）往东步行不远即可到达。
 ---
 
 还没走到跟前，MuCEM的身影就已经映入眼帘。黑色混凝土镂空网格包裹着这座方形建筑，如同一只裹上铁艺花边的集装箱，整栋建筑仿佛悬浮在J4广场的边缘，三面环海。从老港往外走，地中海便在眼前豁然展开：海岸线上排列着集装箱起重机，渡轮缓缓驶向科西嘉岛和北非，对岸则是圣让堡（Fort Saint-Jean）的城墙。
@@ -30,7 +30,7 @@ MuCEM于2013年马赛担任欧洲文化之都那一年开馆，是法国第一�
 
 ## 交通方式
 
-MuCEM位于1 Esplanade J4，正好在老港与大海交汇的地方。步行是最简单的方式：从老港地铁站（Vieux-Port，1号线和2号线）出发，沿港口步行约10到15分钟，途经马约尔大教堂（Cathédrale de la Major），即可到达。有轨电车2号线在Sadi Carnot站或République站也能到达附近，另外还有几条公交线路的终点站离广场不远。自驾也可以，但老城区（Panier）和老港附近的停车位很快就会被占满，周末尤其如此。总体而言，从地铁站步行过去才是更明智的选择。
+MuCEM位于1 Esplanade J4，正好在老港与大海交汇的地方。步行是最简单的方式：从老港地铁站（Vieux-Port，1号线）出发，沿港口步行约15分钟，途经圣让堡（Fort Saint-Jean）即可到达。若列特站（Joliette，地铁2号线）距离也差不多，走这条路线会经过马约尔大教堂（Cathédrale de la Major）。有轨电车2号线也在步行约15分钟可达的Sadi Carnot站和République Dames站停靠，另外还有几条公交线路的终点站离广场不远。自驾也可以，但老城区（Panier）和老港附近的停车位很快就会被占满，周末尤其如此。总体而言，从地铁站步行过去才是更明智的选择。
 
 ## 看点推荐
 
@@ -52,4 +52,4 @@ MuCEM位于1 Esplanade J4，正好在老港与大海交汇的地方。步行是�
 
 ## 周边看点
 
-马赛最古老的街区老城区（Panier）就在博物馆以北，穿过狭窄的巷弄和街头艺术区，步行五分钟即可到达。宏伟的19世纪马约尔大教堂（Cathédrale de la Major）恰好坐落在MuCEM和老城区之间。老港（Vieux-Port）本身也近在咫尺，那里有鱼市，还能乘船前往弗里乌尔群岛（Frioul islands）。
+马赛最古老的街区老城区（Panier）就在博物馆以东，从圣让堡走过人行天桥，步行五到十分钟即可到达，那里满是狭窄的巷弄和街头艺术。宏伟的19世纪马约尔大教堂（Cathédrale de la Major）恰好坐落在MuCEM和老城区之间。老港（Vieux-Port）本身也近在咫尺，那里有鱼市，还能乘船前往弗里乌尔群岛（Frioul islands）。

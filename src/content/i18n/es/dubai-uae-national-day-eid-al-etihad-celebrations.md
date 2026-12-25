@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: dubai-uae-national-day-eid-al-etihad-celebrations
-srcHash: 'c73eb9ddfc22'
+srcHash: 'fd63cd0c0d90'
 title: 'Día Nacional de los Emiratos Árabes Unidos (Eid Al Etihad) en Dubái: fechas, entradas y lugares'
 description: Del 26 de noviembre al 6 de diciembre de 2026, Dubái conmemora el 55.º Día Nacional de los Emiratos Árabes Unidos (Eid Al Etihad) con conciertos gratuitos, espectáculos de tradición local y espectáculos de luz.
 quickAnswer: Las fechas de la edición de 2026 del Día Nacional de los Emiratos Árabes Unidos (Eid Al Etihad) en Dubái son del 26 de noviembre al 6 de diciembre. Con ellas, el país conmemora su 55.º Día Nacional mediante conciertos gratuitos, espectáculos de tradición local y espectáculos de luz. El momento de mayor emoción llega el propio 2 de diciembre, aniversario de la federación de 1971. Para la mayoría de los actos públicos de Dubái, Sharjah, Abu Dabi (Abu Dhabi) y Ras al Jaima (Ras Al Khaimah) no hace falta entrada.
@@ -41,7 +41,7 @@ No existe un recinto único. En Dubái, el Eid Al Etihad no se organiza en un gr
 
 En años anteriores, los fuegos artificiales del Día Nacional iluminaron en Dubái enclaves históricos y frentes de agua como Al Seef, junto a la ría (Dubai Creek), Dubai Festival City y Hatta, una localidad de montaña. Los centros comerciales organizan sus propios espectáculos, y Global Village, abierto durante los meses más frescos, suma actuaciones de tradición local y noches dedicadas a la bandera.
 
-Para vivir la cara del Dubái antiguo, el lugar indicado es la ría. Desde la estación Al Fahidi, en la línea verde del metro, se llega a Al Seef con un breve paseo. Justo al lado se encuentra el barrio histórico de Al Fahidi (Al Fahidi Historical Neighbourhood), con sus casas de torres de viento.
+Para vivir la cara del Dubái antiguo, el lugar indicado es la ría. Desde la estación BurJuman, en las líneas roja y verde del metro, se llega a Al Seef en unos 15 minutos a pie. Justo al lado se encuentra el barrio histórico de Al Fahidi (Al Fahidi Historical Neighbourhood), con sus casas de torres de viento.
 
 ## Entradas, espectáculos gratuitos y la ceremonia oficial
 

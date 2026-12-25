@@ -75,27 +75,18 @@ quickAnswer: >-
   through the adjoining Grand Rond and Jardin des Plantes.
 faq:
   - q: Is there an entry fee for Jardin Royal?
-    a: 'No, entry is free and the garden is open daily from 8am to 9pm.'
+    a: No, entry is free and the garden is open daily from 8am to 9pm.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekdays are calm in the morning and evening (9am-11am and 8pm-9pm). On
-      weekends, arrive before 2pm to beat the busiest stretch, which runs from
-      2pm to 7pm.
+    a: Weekdays are calm in the morning and evening (9am-11am and 8pm-9pm). On weekends, arrive before 2pm to beat the busiest stretch, which runs from 2pm to 7pm.
   - q: How long should I plan to spend there?
-    a: >-
-      20-30 minutes for Jardin Royal alone, or 30-40 minutes if you extend the
-      walk into the adjoining Grand Rond and Jardin des Plantes.
+    a: 20-30 minutes for Jardin Royal alone, or 30-40 minutes if you extend the walk into the adjoining Grand Rond and Jardin des Plantes.
   - q: How do I get to Jardin Royal by metro?
-    a: >-
-      The nearest stops are Palais de Justice or Carmes on Line A, both a short
-      walk from the Rue Ozenne/Allées Jules Guesde corner.
+    a: The nearest stops are Palais de Justice or Carmes on metro Line B, both a short walk from the Rue Ozenne/Allées Jules Guesde corner.
   - q: Is there food available inside the garden?
-    a: >-
-      No café on site; pick up a picnic beforehand from a bakery or market stall
-      along Rue Ozenne or Allées Jules Guesde and eat by the pond.
+    a: No café on site; pick up a picnic beforehand from a bakery or market stall along Rue Ozenne or Allées Jules Guesde and eat by the pond.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-18'
+updatedDate: '2026-12-25'
 ---
 Jardin Royal sits at the point where Rue Ozenne meets Allées Jules Guesde, on the southeastern edge of central Toulouse, and it's the oldest of the three connected gardens that spread out from here toward the Grand Rond. Laid out in the 1750s, it predates the more famous roundabout garden next door by over a century, and it still carries the formal bones of that era: symmetrical paths, mature trees planted for their rarity rather than their shade, and a central pond that anchors the whole layout.
 
@@ -127,7 +118,7 @@ The pond is the natural gathering point. It's small by park standards, more orna
 
 ## Getting there and getting around
 
-The garden sits close to the Toulouse city center, an easy walk from Place Saint-Georges or the Capitole, and reachable on foot from the Palais de Justice or Carmes metro stops on Line A. Allées Jules Guesde also carries bus routes that stop within a couple of minutes' walk of the entrance.
+The garden sits close to the Toulouse city center, an easy walk from Place Saint-Georges or the Capitole, and reachable on foot from the Palais de Justice or Carmes metro stops on Line B. Allées Jules Guesde also carries bus routes that stop within a couple of minutes' walk of the entrance.
 
 Because Jardin Royal opens directly onto the Grand Rond, there isn't a single obvious "main gate": you can enter from several points along Rue Ozenne, Allées Jules Guesde, or from the connecting paths inside the Grand Rond itself. Don't worry about finding a specific entrance; wherever you cross into the tree line, you're in the garden.
 

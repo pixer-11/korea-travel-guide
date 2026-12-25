@@ -1,6 +1,6 @@
 ---
 title: 'Dubai Old City: Travel Guide (4.6★)'
-description: Dubai Old City sits in Al Hamriya, on the Deira side of Dubai Creek, a maze of low sand-coloured buildings, wind towers and narrow lanes built to evoke the emirate's pre-oil past. 4.6★ (4,691 reviews). What visitors say, hours, and tips.
+description: Dubai Old City is the heritage end of Al Seef, a rebuilt quarter of wind towers and narrow lanes on the Bur Dubai bank of Dubai Creek, next door to the genuinely old Al Fahidi. 4.6★ (4,691 reviews). What visitors say, hours, and tips.
 country: United Arab Emirates
 region: Dubai
 category: attraction
@@ -27,11 +27,11 @@ gallery:
 place:
   id: ChIJy1o3x49DXz4RG9VDdTcLsv4
   name: Dubai Old City
-  address: 7874+GCV - Al Hamriya - Dubai - United Arab Emirates
+  address: Al Seef Street - Al Hamriya - Bur Dubai - Dubai - United Arab Emirates
+  addressSource: https://www.dubai-online.com/malls/al-seef/
   rating: 4.6
   userRatingsTotal: 4691
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=18352743764306679067&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=18352743764306679067&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 25.2638684
   lng: 55.3060462
@@ -69,65 +69,56 @@ place:
 tags:
   - dubai
   - historic site
-quickAnswer: >-
-  Dubai Old City sits in Al Hamriya, on the Deira side of Dubai Creek, a maze of
-  low sand-coloured buildings, wind towers and narrow lanes built to evoke the
-  emirate's pre-oil past. It's open 24 hours, but go between 7am and 10am on
-  weekdays (7–9am weekends) to have the alleys to yourself. Budget 1–2 hours,
-  wear shoes good for uneven stone, and pair it with a walk along the Creek or a
-  stop at the nearby souks.
+quickAnswer: Dubai Old City is the heritage end of Al Seef, a waterfront quarter on the Bur Dubai bank of Dubai Creek. It looks centuries old, but it opened in 2017. You can walk the lanes for free at any hour. The shops open at 10am, evenings are the liveliest, and early mornings are best for photos. Allow one to two hours, then walk on to Al Fahidi next door, where the old houses are real.
 faq:
   - q: How do I get to Dubai Old City?
-    a: Take a taxi or rideshare to Al Hamriya in Deira, near Deira Old Souq. The nearest Metro stations are Al Ras or Palm Deira on the Green Line, about a 10–15 minute walk or short cab ride away.
+    a: Take the metro to BurJuman (Red and Green Lines) or Sharaf DG (Green Line, called Al Fahidi until 2020) and walk 15 to 20 minutes towards the Creek. From Deira you can cross by abra to the Al Fahidi or Al Seef boat station. In a taxi, ask for Al Seef.
   - q: Is there an entry fee?
-    a: No, it's an open-air historic quarter with no gates or tickets, so you can walk in freely at any time.
+    a: No. It's an open-air quarter with no gates or tickets, so you can walk in at any time.
   - q: When is the quietest time to visit?
-    a: Weekdays between 7am and 10am, or weekends between 7am and 9am. Avoid weekend afternoons and evenings (4pm–11pm), which are the busiest.
+    a: Weekdays between 7am and 10am, or weekends between 7am and 9am, before the shops open. It's busiest from 7pm on weekdays and from 4pm at weekends.
   - q: How long should I spend there?
-    a: One to two hours is enough to wander the lanes, admire the wind towers, and take photos without rushing.
+    a: One to two hours covers the lanes, the souk and the waterfront. Add another two if you're going on to Al Fahidi.
   - q: What else is nearby?
-    a: Dubai Creek is a short walk away, and the Gold and Spice Souks in Deira make an easy add-on to the same trip.
+    a: The Al Fahidi Historical Neighbourhood starts about ten minutes' walk west along the water, with Al Fahidi Fort on its far side. An abra takes you across the Creek to the Spice Souk and the Gold Souk in Deira.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-02'
+updatedDate: '2026-12-25'
 ---
-## Why go
+## An old town built in 2017
 
-Dubai Old City isn't a museum behind glass. It's a reconstructed pocket of the emirate's past you can walk straight into. Wind-tower architecture, thick coral-and-gypsum walls, and shaded courtyards recreate the pearling-era town that stood here before glass towers took over the skyline.
+The cracked, mud-coloured walls and the wind towers look as if they have stood by the Creek for two hundred years. They haven't. What the map calls Dubai Old City is the heritage end of Al Seef, a 1.8 km waterfront development that opened in 2017. Its builders gave the walls their cracks and stains on purpose.
 
-You come here for contrast. Ten minutes away, Deira's traffic roars past container ports and gold shops. Inside these lanes, the noise drops, the light softens through timber lattices, and the sand-toned walls seem to hold the heat of the day even at dawn.
+That's no reason to skip it. The lanes give you a fair idea of how this side of the Creek looked before the skyscrapers, the water is a few steps away, and Al Fahidi, the quarter that really is old, is next door. Walk through both on the same day and you'll learn to spot the difference.
+
+## What you'll find in the lanes
+
+- **Wind towers** (*barjeel*): the square rooftop shafts that cooled houses here before air conditioning
+- **Courtyards and lanes**: narrow, winding and free of traffic, some of them shaded by canvas sails
+- **The souk**: small shops selling lamps, rugs, brass coffee pots, jewellery and souvenirs
+- **The waterfront**: cafés and restaurants looking out on the abras and dhows
+- **The modern half**: at the southern end the old-town look stops and you're among modern buildings, with hotels, more restaurants and a marina
+
+The small courtyards where the antique sellers set out their brass and rugs make the best photos.
 
 ## Getting there
 
-The site sits in Al Hamriya, on the Deira bank of Dubai Creek, a short taxi or rideshare from Deira Old Souq or Baniyas Square. If you're using the Metro, Green Line stations around Al Ras or Palm Deira put you within a 10–15 minute walk or a quick cab ride.
+Dubai Old City is in Bur Dubai, not in Deira across the water.
 
-Street parking nearby is limited and informal, so a taxi is usually less hassle than driving. Because it's an open-air historic quarter with no gates or ticket booths, there's no single "entrance", you simply wander in from the surrounding streets.
+- **Metro:** BurJuman (Red and Green Lines) and Sharaf DG (Green Line, called Al Fahidi until 2020) are each 15 to 20 minutes away on foot.
+- **Abra:** boats from Deira Old Souq and Al Sabkha land at Al Fahidi boat station, about ten minutes' walk west of the lanes. Boats from Baniyas land at Al Seef boat station, about as far the other way.
+- **Taxi or car:** ask for Al Seef, the name drivers know. There is a large car park.
 
-## What to see and do
+## Early for photos, late for the souk
 
-Give yourself one to two hours to explore properly. The pleasure here is in the details, not a checklist of sights.
+The lanes never close, but the shops do. They open from 10am to 10pm Monday to Thursday and until 11pm Friday to Sunday, and the restaurants stay open an hour longer.
 
-- Wind towers (barjeel), Dubai's original air conditioning, still standing over rooftops
-- Narrow zigzagging alleys designed to trap shade and funnel breeze
-- Courtyard houses with carved wooden doors and coral-stone walls
-- Quiet corners perfect for photography without crowds blocking the frame
+Come between 7am and 10am on a weekday and you'll have the walls and wind towers almost to yourself. In the evening it's a different place, with the lamps lit, the tables full and boats crossing in the dark. It's busiest from 7pm on weekdays and from 4pm at weekends.
 
-Walk slowly. The texture of the walls, patched and repainted over decades, tells you more about the place than any placard. Many lanes dead-end into small open squares, good spots to pause and take in the quiet before doubling back.
+From May to September, come early or after sunset. Only part of the lanes is shaded, and the middle of the day is punishing.
 
-## When to go
+## Going on to the real thing
 
-This is an open-air site, open 24 hours every day, so timing is entirely up to you. Early morning is genuinely the best call, both for comfort and for atmosphere.
+Follow the water west and in about ten minutes you're in the Al Fahidi Historical Neighbourhood, where wind-tower houses of coral stone and gypsum go back to the late 19th century. Al Fahidi Fort, the city's oldest building, is on the far side of it. From the boat station there, an abra carries you over to the Spice Souk and the Gold Souk in Deira.
 
-Mornings tend to be quieter than afternoons and evenings, both on weekdays and weekends. Try to avoid the busiest afternoon and evening hours, when it can feel at its busiest and narrow lanes can feel congested.
-
-Dubai's heat is the other deciding factor. Between May and September, an early visit isn't just quieter. It's the only comfortable option, since there's little shade cover once the sun is high.
-
-## How to visit like a local
-
-Dubai Old City is well-known enough that tour groups now build it into Deira itineraries, so don't expect to have it entirely to yourself. The move locals and residents make is timing: come right at sunrise, before 9am, and you'll get the same alleys with none of the shuffle-along crowd.
-
-There's no admission fee and no ticket counter, so there's nothing to pay or tip for entry. If you stop at a nearby café or stall for tea, small cash (dirhams) is still more reliably accepted than card in this older part of Deira.
-
-Dress modestly, as you would anywhere in old Dubai, shoulders and knees covered is the safer default, especially if you plan to continue into the adjoining souks afterward. The most common visitor mistake is treating this as a five-minute photo stop; the site rewards a slower pace, when the wind towers and shadows actually start to feel lived-in rather than staged.
-
-Pair your visit with a walk along Dubai Creek or a browse through the Gold and Spice Souks nearby. Both are a short walk away and make a natural extension to the morning.
+Carry small change for the boat. Cover your shoulders and knees if you're going on to Al Fahidi, which has working mosques beside it.

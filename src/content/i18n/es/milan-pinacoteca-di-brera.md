@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: milan-pinacoteca-di-brera
-srcHash: '17cac90401cc'
+srcHash: 'e7bda8ffa910'
 title: 'Pinacoteca de Brera: Guía de viaje de Milán (4,7★)'
-description: 'La Pinacoteca de Brera es la gran galería renacentista de Milán, instalada en el piso superior de un palacio del siglo XVII en el barrio de Brera, a poca distancia a pie de las estaciones de metro Montenapoleone o Lanza (línea 2). 4,7★ (36.124 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: La Pinacoteca de Brera es la gran galería renacentista de Milán, instalada en el piso superior de un palacio del siglo XVII en el barrio de Brera, a poca distancia a pie de las estaciones de metro Montenapoleone o Lanza (línea 2). En unas dos horas se pueden ver el escorzado "Cristo muerto" de Mantegna, el retablo Montefeltro de Piero della Francesca y "Los desposorios de la Virgen" de Rafael. Conviene ir justo a la apertura o después de las 18:00 para evitar la aglomeración de fin de semana que se forma entre las 10:00 y las 18:00.
+description: 'La Pinacoteca de Brera es la gran galería renacentista de Milán, instalada en el piso superior de un palacio del siglo XVII en el barrio de Brera, a poca distancia a pie de las estaciones de metro Lanza (línea 2) y Montenapoleone (línea 3). 4,7★ (36.124 reseñas): lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: La Pinacoteca de Brera es la gran galería renacentista de Milán, instalada en el piso superior de un palacio del siglo XVII en el barrio de Brera, a poca distancia a pie de las estaciones de metro Lanza (línea 2) y Montenapoleone (línea 3). En unas dos horas se pueden ver el escorzado "Cristo muerto" de Mantegna, el retablo Montefeltro de Piero della Francesca y "Los desposorios de la Virgen" de Rafael. Conviene ir justo a la apertura o después de las 18:00 para evitar la aglomeración de fin de semana que se forma entre las 10:00 y las 18:00.
 faq:
   - q: ¿Cómo se llega a la Pinacoteca de Brera en transporte público?
-    a: Se puede tomar la línea M2 (verde) hasta Montenapoleone o Lanza, o la línea M1 (roja) hasta Cairoli, y caminar de 10 a 15 minutos hacia el barrio de Brera hasta Via Brera 28. Los tranvías 1 y 12 también paran cerca, en Via Pontaccio.
+    a: Se puede tomar la línea M2 (verde) hasta Lanza, la M3 (amarilla) hasta Montenapoleone o la M1 (roja) hasta Cairoli, y caminar de 10 a 15 minutos hacia el barrio de Brera hasta Via Brera 28. Los tranvías 1, 2, 12 y 14 paran cerca, en Via Cusani, y el autobús 61, en Via Pontaccio.
   - q: ¿Cuánto tiempo hay que reservar para la visita?
     a: La mayoría de los visitantes dedica entre 90 minutos y 2 horas; la colección es lo bastante compacta como para verla con detenimiento sin necesidad de dedicarle el día entero.
   - q: ¿Cuál es el momento más tranquilo para visitarla?
@@ -26,9 +26,9 @@ Esta es la colección que Napoleón reunió a partir de iglesias y conventos de 
 
 ## Cómo llegar
 
-La galería se encuentra en Via Brera 28, en pleno barrio de Brera, el antiguo barrio de artistas de Milán, con sus calles empedradas, patios cubiertos de hiedra y pequeños talleres. Las estaciones de metro más cercanas son Montenapoleone y Lanza, ambas en la línea M2 (verde), a unos 10 minutos a pie; Cairoli, en la línea M1 (roja), queda a una distancia similar desde el otro lado, pasando por el Castillo Sforzesco de camino.
+La galería se encuentra en Via Brera 28, en pleno barrio de Brera, el antiguo barrio de artistas de Milán, con sus calles empedradas, patios cubiertos de hiedra y pequeños talleres. Las estaciones de metro más cercanas son Lanza, en la línea M2 (verde), y Montenapoleone, en la línea M3 (amarilla), ambas a unos 10 minutos a pie; Cairoli, en la línea M1 (roja), queda a una distancia similar desde el otro lado, pasando por el Castillo Sforzesco de camino.
 
-Los tranvías 1 y 12 también paran cerca, en Via Pontaccio. Si ya se está en el Duomo o en el Castello Sforzesco, se trata de un paseo fácil de 15-20 minutos por calles que merece la pena recorrer de todos modos.
+Los tranvías 1, 2, 12 y 14 paran cerca, en Via Cusani, y el autobús 61, en Via Pontaccio. Si ya se está en el Duomo o en el Castello Sforzesco, se trata de un paseo fácil de 15-20 minutos por calles que merece la pena recorrer de todos modos.
 
 ## Qué ver
 

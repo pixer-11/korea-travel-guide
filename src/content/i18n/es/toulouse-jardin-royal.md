@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: toulouse-jardin-royal
-srcHash: '481cd018ef9c'
+srcHash: '0fa641be2f75'
 title: 'Jardin Royal: guía de viaje de Toulouse (4,6★)'
 description: 'El Jardin Royal es el jardín público más antiguo de Toulouse, situado en la esquina de Rue Ozenne y Allées Jules Guesde, cerca del Grand Rond. Abre todos los días de 8:00 a 21:00 y la entrada es gratuita. 4,6★ (2.121 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: El Jardin Royal es el jardín público más antiguo de Toulouse, situado en la esquina de Rue Ozenne y Allées Jules Guesde, cerca del Grand Rond. Abre todos los días de 8:00 a 21:00 y la entrada es gratuita. Las mañanas entre semana y los fines de semana antes de las 14:00 son los momentos más tranquilos para contemplar el estanque, los árboles exóticos y la estatua de Saint-Exupéry; conviene evitar la franja de 14:00 a 19:00 los fines de semana, cuando se llena de gente. La visita dura entre 20 y 30 minutos y se combina fácilmente con un paseo por el Grand Rond y el Jardin des Plantes, que están justo al lado.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuánto tiempo hay que reservar para la visita?
     a: Entre 20 y 30 minutos si solo se visita el Jardin Royal, o entre 30 y 40 minutos si se amplía el paseo hasta el Grand Rond y el Jardin des Plantes, que están conectados.
   - q: ¿Cómo se llega al Jardin Royal en metro?
-    a: Las paradas más cercanas son Palais de Justice y Carmes, ambas en la Línea A, a poca distancia a pie de la esquina de Rue Ozenne con Allées Jules Guesde.
+    a: Las paradas más cercanas son Palais de Justice y Carmes, ambas en la Línea B del metro, a poca distancia a pie de la esquina de Rue Ozenne con Allées Jules Guesde.
   - q: ¿Se puede comer algo dentro del jardín?
     a: No hay ninguna cafetería en el interior. Lo mejor es comprar algo antes en una panadería o en un puesto de mercado de Rue Ozenne o Allées Jules Guesde y disfrutarlo junto al estanque.
 ---
@@ -48,7 +48,7 @@ El estanque es el punto natural de encuentro. Es pequeño para los estándares d
 
 ## Cómo llegar y moverse por la zona
 
-El jardín está muy cerca del centro de Toulouse, a un paseo corto desde Place Saint-Georges o el Capitole, y se puede llegar a pie desde las paradas de metro Palais de Justice o Carmes, ambas en la Línea A. Por Allées Jules Guesde también circulan líneas de autobús que paran a un par de minutos a pie de la entrada.
+El jardín está muy cerca del centro de Toulouse, a un paseo corto desde Place Saint-Georges o el Capitole, y se puede llegar a pie desde las paradas de metro Palais de Justice o Carmes, ambas en la Línea B. Por Allées Jules Guesde también circulan líneas de autobús que paran a un par de minutos a pie de la entrada.
 
 Como el Jardin Royal se abre directamente hacia el Grand Rond, no existe una "puerta principal" única y evidente: se puede entrar por varios puntos a lo largo de Rue Ozenne, de Allées Jules Guesde, o desde los caminos que conectan con el propio Grand Rond. No hace falta preocuparse por localizar una entrada concreta; en cuanto se cruza la línea de árboles, ya se está dentro del jardín.
 

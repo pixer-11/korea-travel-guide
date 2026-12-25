@@ -38,45 +38,34 @@ quickAnswer: >-
   morning for tai chi crowds or late afternoon for the calmest light.
 faq:
   - q: Is Fuxing Park free to visit?
-    a: >-
-      Yes, there's no admission fee and no ticket gate; it's an open municipal
-      park.
+    a: Yes, there's no admission fee and no ticket gate; it's an open municipal park.
   - q: How do I get to Fuxing Park by metro?
-    a: >-
-      Take Line 1 or Line 10 to South Shaanxi Road Station and walk about 5 to 8
-      minutes east to the main gate on Gao'an Lu.
+    a: Take Line 10 or 13 to Xintiandi, which newer maps call Site of the First CPC National Congress·Xintiandi, and walk west along Fu Xing Zhong Lu for 5 to 10 minutes. From South Huangpi Road, on Lines 1 and 14, it's 10 to 15 minutes on foot.
   - q: How long should I spend there?
-    a: >-
-      30 to 45 minutes covers the fountain, ponds and rose garden at an easy
-      walking pace.
+    a: 30 to 45 minutes covers the fountain, ponds and rose garden at an easy walking pace.
   - q: When is the best time to visit?
-    a: >-
-      Early morning (before 8am) for tai chi and quiet light, or spring and
-      autumn for the mildest weather; avoid midday in summer since shade is
-      limited.
+    a: Early morning (before 8am) for tai chi and quiet light, or spring and autumn for the mildest weather; avoid midday in summer since shade is limited.
   - q: What's nearby?
-    a: >-
-      Xintiandi's shopping and dining lanes are about a 10-minute walk south,
-      and the Sun Yat-sen Former Residence is roughly 10 to 15 minutes on foot.
+    a: Xintiandi's shopping and dining lanes are about a 10-minute walk east, and the Sun Yat-sen Former Residence is a few minutes' walk west of the park.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-15'
+updatedDate: '2026-12-25'
 ---
 
 ## A French Concession leftover most tourists skip
 
-Fuxing Park opened in 1909 under French colonial administration, and the layout still shows it: formal parterres, a round fountain plaza, and straight allées of plane trees. It sits at 516 Fu Xing Zhong Lu in Huangpu District, a ten-minute walk north of Xintiandi's shopping lanes. Unlike Xintiandi or People's Square, it rarely appears on tourist itineraries, which keeps it genuinely calm even on weekends.
+Fuxing Park opened in 1909 under French colonial administration, and the layout still shows it: formal parterres, a round fountain plaza, and straight allées of plane trees. It lies just north of Fu Xing Zhong Lu in Huangpu District, about ten minutes' walk west of Xintiandi's shopping lanes. Unlike Xintiandi or People's Square, it rarely appears on tourist itineraries, which keeps it genuinely calm even on weekends.
 
-The park's rating hovers around 4.5 from local and visiting reviewers alike, unusually high for a free municipal park. Ponds flank the eastern side, crossed by small stone bridges. A rose garden blooms in May. Benches line the central lawn, shaded by London plane trees planted over a century ago.
+The park's rating hovers around 4.5 from local and visiting reviewers alike, unusually high for a free municipal park. The south-western corner has a pond laid out in the Chinese style. A rose garden blooms in May. Benches line the central lawn, shaded by London plane trees planted over a century ago.
 
 ## What's actually inside
 
 The park is compact, walkable in 30 to 45 minutes at an easy pace.
 
 - Central fountain plaza, the park's original French-designed centerpiece
-- A Marx and Engels statue, a Soviet-era addition from the 1980s
-- Ornamental ponds with koi and stone footbridges on the east side
-- Rose garden and manicured flowerbeds near the southern entrance
+- A statue of Marx and Engels, unveiled in 1985 on the 90th anniversary of Engels' death
+- An ornamental pond in the south-western corner
+- Patterned flowerbeds north of the main lawn, and a rose garden
 - Open lawns used for badminton, kite-flying and group dance in the evenings
 
 None of this costs anything to see. There's no admission fee and no ticket booth to navigate.
@@ -89,6 +78,6 @@ Cash isn't needed inside the park itself; the nearest food and drink is outside 
 
 ## Getting there and timing your visit
 
-The nearest metro stop is South Shaanxi Road Station, Lines 1 and 10, about a 5 to 8 minute walk. Exit toward Fu Xing Zhong Lu and head east. Several entrances ring the park; the main gate faces Gao'an Lu on the western side. Spring (March to May) brings blossoms and mild temperatures; autumn (October to November) gives clear skies and colored foliage.
+The nearest metro stop is Xintiandi, on Lines 10 and 13, which newer maps call Site of the First CPC National Congress·Xintiandi. Walk west along Fu Xing Zhong Lu and in 5 to 10 minutes you reach the south gate, at the corner of Chongqing Nan Lu. There are also gates on Yandang Lu to the north, Gaolan Lu to the west and Chongqing Nan Lu to the east. Spring (March to May) brings blossoms and mild temperatures; autumn (October to November) gives clear skies and colored foliage.
 
-Midday summer heat is intense with little shade over the open lawns, so mornings or early evenings work better. Pair a visit with the nearby Shanghai Sun Yat-sen Former Residence or a walk through the old French Concession's tree-lined side streets, both within 10 to 15 minutes on foot.
+Midday summer heat is intense with little shade over the open lawns, so mornings or early evenings work better. Pair a visit with the Shanghai Sun Yat-sen Former Residence, a few minutes' walk west of the park, or with a stroll through the old French Concession's tree-lined side streets around it.

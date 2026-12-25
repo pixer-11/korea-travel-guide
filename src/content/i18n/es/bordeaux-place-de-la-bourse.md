@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: bordeaux-place-de-la-bourse
-srcHash: 'df83967d1e97'
+srcHash: '7f8e5089e0eb'
 title: 'Place de la Bourse: Guía de viaje de Burdeos (4,7★)'
 description: 'La Place de la Bourse es la gran plaza del siglo XVIII de Burdeos a orillas del Garona, conocida sobre todo por el Miroir d''Eau, el enorme espejo de agua que convierte la fachada en un reflejo. 4,7★ (20.563 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: La Place de la Bourse es la gran plaza del siglo XVIII de Burdeos a orillas del Garona, conocida sobre todo por el Miroir d'Eau, el enorme espejo de agua que convierte la fachada en un reflejo. Está abierta las 24 horas, pero conviene ir entre las 7:00 y las 9:00 en días laborables (de 7:00 a 10:00 los fines de semana) para verla casi vacía, antes de que lleguen las multitudes y los grupos turísticos a media mañana.
 faq:
   - q: ¿Cómo se llega a la Place de la Bourse?
-    a: Tome el tranvía de la línea B o C hasta la parada Place de la Bourse, que deja justo en la plaza. También se puede llegar caminando desde la Place de la Comédie en 10 minutos por el Cours du Chapeau Rouge.
+    a: Tome el tranvía de la línea C, D o E hasta la parada Place de la Bourse, que deja justo en la plaza. También se puede llegar caminando desde la Place de la Comédie en 10 minutos por el Cours du Chapeau Rouge.
   - q: ¿Hay que pagar entrada?
     a: No. Es una plaza pública abierta las 24 horas, sin entrada ni tarifa alguna.
   - q: ¿Cuál es el mejor momento para evitar las multitudes?
@@ -32,7 +32,7 @@ Los dos grandes edificios que flanquean la plaza, la Bourse (bolsa de comercio) 
 
 La plaza se encuentra directamente en la orilla izquierda del Garona, en el tramo del centro histórico que mira hacia Chartrons.
 
-- Tranvía: línea B o C hasta la parada Place de la Bourse, justo en la plaza
+- Tranvía: línea C, D o E hasta la parada Place de la Bourse, justo en la plaza
 - A pie: 10 minutos desde la Place de la Comédie por el Cours du Chapeau Rouge
 - Aparcamiento: mejor evitarlo. La zona ribereña está pensada para peatones y los aparcamientos del centro se llenan enseguida
 

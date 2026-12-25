@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: sydney-chinatown-sydney
-srcHash: 'abf1d1028984'
+srcHash: '0ce35c362b8c'
 title: 'Barrio chino de Sídney: guía de viaje (4.3★)'
 description: 'El barrio chino de Sídney gira en torno a Dixon Street, en Haymarket: una calle peatonal flanqueada por arcos paifang, con restaurantes, panaderías y tiendas, a pocos pasos de Central Station y Darling Harbour. 4.3★ (7,926 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: 'El barrio chino de Sídney gira en torno a Dixon Street, en Haymarket: una calle peatonal flanqueada por arcos paifang, con restaurantes, panaderías y tiendas, a pocos pasos de Central Station y Darling Harbour. La calle está abierta las 24 horas. Todos los días, la franja más tranquila es de 7am–9am; los fines de semana conviene evitar el horario de 12pm–11pm, cuando se concentra la mayor afluencia.'
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el barrio chino de Sídney?
     a: De 7am–9am, tanto entre semana como en fin de semana. Los sábados y domingos es mejor evitar la franja de 12pm–11pm, cuando hay más gente y las colas de los restaurantes son más largas.
   - q: ¿Cómo se llega al barrio chino de Sídney?
-    a: Con el tren ligero L1 hasta las paradas Chinatown o Paddy's Markets, o con las líneas L2/L3 hasta la parada Haymarket, en George Street. Las estaciones de Central y Town Hall quedan a unos diez minutos a pie cada una.
+    a: Con el tren ligero L1 hasta Paddy's Markets, o con la línea L2 o L3 hasta Chinatown o Haymarket. Las estaciones de Central y Town Hall quedan a unos diez minutos a pie cada una.
   - q: ¿El barrio chino de Sídney está abierto todo el día?
     a: La calle es pública y permanece abierta las 24 horas. Cada restaurante y cada tienda tiene su propio horario, así que conviene consultarlo antes de ir a última hora de la noche.
   - q: ¿Cuánto tiempo se necesita para recorrer el barrio chino?
@@ -39,7 +39,7 @@ Lugares cercanos que vale la pena incluir:
 
 Al barrio chino se puede llegar a pie, en tren o en tranvía. Unos diez minutos al sur se encuentra Central Station, con servicios de Sydney Trains y de líneas regionales. Quien venga del centro financiero (CBD) puede bajarse en Town Hall Station, al norte, a una distancia similar.
 
-El tren ligero es la opción que deja más cerca. La línea L1 Dulwich Hill tiene paradas en Chinatown y en Paddy's Markets, mientras que las líneas L2 y L3 paran en Haymarket, en George Street. Para viajar basta con validar al subir y al bajar con una tarjeta sin contacto o con la tarjeta Opal. Como cuesta mucho aparcar, es mejor no ir en coche.
+El tren ligero es la opción que deja más cerca. La línea L1 Dulwich Hill para en Paddy's Markets, mientras que las líneas L2 y L3 paran en Chinatown, en George Street, y en Haymarket. Para viajar basta con validar al subir y al bajar con una tarjeta sin contacto o con la tarjeta Opal. Como cuesta mucho aparcar, es mejor no ir en coche.
 
 ## Cómo esquivar las aglomeraciones
 

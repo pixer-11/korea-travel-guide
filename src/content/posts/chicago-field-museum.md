@@ -74,9 +74,9 @@ faq:
   - q: How long should I plan to spend there?
     a: Most visitors need three to four hours to see the main halls comfortably; add extra time if you're also visiting a special ticketed exhibit.
   - q: How do I get to the Field Museum without a car?
-    a: Take the CTA Red, Orange, or Green Line to Roosevelt station, or the Roosevelt Road Metra stop, then walk about 15–20 minutes east across Museum Campus, or catch the free campus shuttle bus.
+    a: 'Take the CTA Red, Orange or Green Line to Roosevelt station, then walk about 15 minutes east or change to the #146 bus, which runs to Museum Campus. On the Metra Electric line, Museum Campus/11th Street is the closest stop, about 10 minutes away on foot.'
 aiGenerated: true
-updatedDate: '2026-12-01'
+updatedDate: '2026-12-25'
 ---
 ## Why go
 
@@ -86,9 +86,9 @@ Somewhere off to the side, in her own gallery now, is Sue (the largest, most com
 
 ## Getting there
 
-The museum sits at 1400 S Lake Shore Drive, on Chicago's Museum Campus, sharing the lakefront green space with the Shedd Aquarium and Adler Planetarium. If you're downtown, the free Museum Campus/CTA #146 bus or the #130 (seasonal) will drop you close to the entrance; by car, there's a large paid parking garage right on the campus, though on warm weekends it fills fast.
+The museum sits at 1400 S Lake Shore Drive, on Chicago's Museum Campus, sharing the lakefront green space with the Shedd Aquarium and Adler Planetarium. If you're downtown, the CTA #146 bus, or the #130 from mid-May to Labor Day, will drop you close to the entrance; by car, there's a large paid parking garage right on the campus, though on warm weekends it fills fast.
 
-The Roosevelt Road Metra stop and the CTA Red/Orange/Green Line's Roosevelt station are both about a 15–20 minute walk east across the park, pleasant in good weather, less so in a January wind off the lake, so budget a rideshare if it's cold.
+From the CTA's Roosevelt station (Red, Orange and Green Lines) it's about a 15-minute walk east across the park, pleasant in good weather, less so in a January wind off the lake. The #146 bus from State and Roosevelt covers the same stretch. Metra's Museum Campus/11th Street stop is closer, about 10 minutes away on foot.
 
 ## What to see
 

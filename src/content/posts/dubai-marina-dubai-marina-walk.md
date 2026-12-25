@@ -52,14 +52,14 @@ faq:
   - q: How long does it take to walk the whole thing?
     a: The full loop is about 7km, roughly 1.5–2 hours at a relaxed pace without stops; add time for cafes or photos.
   - q: What's the nearest metro station?
-    a: Damac Properties or Sobha Realty stations on the Red Line both connect to the Marina via walkway or tram.
+    a: Take the Red Line to Sobha Realty (formerly Damac Properties) or DMCC. Footbridges link both to the Dubai Tram, which runs along the Marina, and from Sobha Realty it's also about a 10-minute walk.
   - q: When is it least crowded?
     a: Before 9am on weekdays is calmest; avoid Friday and Saturday evenings when foot traffic peaks.
   - q: Is it walkable in summer?
     a: Daytime heat from May to September makes long stretches uncomfortable. Stick to early morning or after sunset instead.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-02'
+updatedDate: '2026-12-25'
 ---
 
 You feel the scale of the Marina before you understand it. Towers rise in a curved wall on both sides of the water, glass catching the light differently depending on the hour, pink-gold at sunrise, mirrored steel by noon, a grid of lit windows once the sun drops.
@@ -76,8 +76,8 @@ Joggers pass in Lycra at dawn; families push strollers past souvenir carts at du
 
 The Marina sits on Dubai's western coastline, west of Sheikh Zayed Road, well south of Downtown Dubai.
 
-- Take the Dubai Metro Red Line to Damac Properties or Sobha Realty station
-- Both stops connect via covered walkway or short tram ride to the Marina Walk itself
+- Take the Dubai Metro Red Line to Sobha Realty (formerly Damac Properties) or DMCC station
+- Footbridges link both to the Dubai Tram, and from Sobha Realty the Marina Walk is about 10 minutes away on foot
 - The Dubai Tram also runs directly along the Marina, with several stops feeding onto the promenade
 - Taxis and ride-hailing apps are plentiful but can slow to a crawl in evening traffic near Marina Mall
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: turin-royal-palace-of-turin
-srcHash: 'b966c65994c3'
+srcHash: '31bc0aee799f'
 title: 'Palacio Real de Turín: Guía de Viaje (4,8★)'
 description: 'El Palacio Real de Turín (Palazzo Reale di Torino) se encuentra en la Piazzetta Reale, en pleno centro de Turín, justo al lado de la Catedral y del Museo Egipcio. 4,8★ (12.326 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Palacio Real de Turín (Palazzo Reale di Torino) se encuentra en la Piazzetta Reale, en pleno centro de Turín, justo al lado de la Catedral y del Museo Egipcio. Abre todos los días de 9:00 a 19:00, salvo los miércoles, y el momento más tranquilo para visitarlo es entre las 9:00 y las 10:00 de la mañana en días de semana, ya que los fines de semana el flujo de gente se mantiene constante desde las 10:00 hasta el cierre. Conviene reservar al menos 90 minutos para recorrer los apartamentos reales, la armería y los jardines.
@@ -13,7 +13,7 @@ faq:
   - q: ¿El Palacio Real de Turín cierra algún día de la semana?
     a: Sí, permanece cerrado todo el día los miércoles. El resto de los días abre de 9:00 a 19:00.
   - q: ¿Cómo llegar al Palacio Real de Turín sin coche?
-    a: Se puede caminar unos cinco minutos desde la estación de Porta Nuova o unos diez minutos desde la estación de metro de Porta Susa, o bien tomar el tranvía 4, 13, 15 o 18 hasta Piazza Castello.
+    a: Se puede caminar unos 20 minutos desde la estación de Porta Nuova por Via Roma, o bien tomar el tranvía 13 o 15 hasta Piazza Castello. El tranvía 4 para al otro lado del palacio, en Duomo - Musei Reali.
   - q: ¿Qué otros lugares cercanos se pueden combinar con la visita?
     a: Tanto la Catedral de San Juan Bautista (con la capilla de la Sábana Santa de Turín) como el Museo Egipcio están a poca distancia a pie de la Piazzetta Reale.
 ---
@@ -24,9 +24,9 @@ Durante más de dos siglos, el Palacio Real de Turín fue la sede de la Casa de 
 
 ## Cómo llegar
 
-El palacio se alza en la Piazzetta Reale, justo donde la trama de calles porticadas de Turín desemboca en la Piazza Castello. Desde Porta Nuova se llega caminando en cinco minutos por Via Roma, sin cuestas; también se puede tomar el metro hasta Porta Susa y caminar unos diez minutos hacia el este.
+El palacio se alza en la Piazzetta Reale, justo donde la trama de calles porticadas de Turín desemboca en la Piazza Castello. Desde Porta Nuova se llega caminando en unos 20 minutos por Via Roma, sin cuestas. Los tranvías 13 y 15 paran en Piazza Castello y el 4 para detrás del palacio, en Duomo - Musei Reali.
 
-Los tranvías 4, 13, 15 y 18 tienen parada a pocas manzanas, en Via Po o en Piazza Castello. El propio palacio no dispone de estacionamiento para visitantes, así que conviene dejar el coche en alguno de los garajes de pago cercanos a Piazza Castello y continuar a pie.
+El propio palacio no dispone de estacionamiento para visitantes, así que conviene dejar el coche en alguno de los garajes de pago cercanos a Piazza Castello y continuar a pie.
 
 ## Qué ver
 
