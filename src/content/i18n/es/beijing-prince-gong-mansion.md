@@ -1,53 +1,53 @@
 ---
 lang: es
 slug: beijing-prince-gong-mansion
-srcHash: '866bc41cc12e'
+srcHash: '99116435b3e0'
 title: 'Mansión del Príncipe Gong: Guía de Viaje de Pekín'
-description: La Mansión del Príncipe Gong (Gong Wang Fu), en el distrito de Xicheng de Pekín, cerca del lago Shichahai, es la residencia principesca de la dinastía Qing mejor conservada abierta al público.
-quickAnswer: 'La Mansión del Príncipe Gong (Gong Wang Fu), en el distrito de Xicheng de Pekín, cerca del lago Shichahai, es la residencia principesca de la dinastía Qing mejor conservada abierta al público: un conjunto de patios, corredores pintados y un jardín amurallado construido en 1777. Calcula entre dos y tres horas, llega justo a la apertura para tener las sendas de las rocallas del jardín para ti solo, y combínala con un paseo por Houhai/Shichahai después. Tiene una valoración de 4.4 sobre más de mil reseñas, pero aun así se siente poco concurrida en comparación con la Ciudad Prohibida.'
+description: La Mansión del Príncipe Gong (Gong Wang Fu) es la residencia principesca mejor conservada de la dinastía Qing. Cómo reservar con el pasaporte, qué día cierra y qué ver en el jardín.
+quickAnswer: La Mansión del Príncipe Gong (Gong Wang Fu, en inglés Prince Kung's Palace Museum) es la residencia principesca mejor conservada de la dinastía Qing y tiene detrás un jardín amurallado. Las entradas se venden solo por internet, desde diez días antes, y hay que llevar el pasaporte con el que se reservó. Abre de 8:30 a 17:00, con último acceso a las 16:10, y cierra los lunes, salvo festivos. Calcule entre dos y tres horas.
 faq:
   - q: ¿Cómo llego a la Mansión del Príncipe Gong en metro?
-    a: Toma la Línea 4 o la Línea 6 hasta la estación Ping'anli, o la Línea 6 hasta Beihai North, y luego camina de 15 a 20 minutos hacia el este a través de los hutongs hasta 17 Qian Hai Xi Jie, en el distrito de Xicheng.
+    a: Tome la línea 6 hasta Beihai North (Beihaibei) y salga por la salida B. La puerta 1 está a 200 o 300 metros hacia el norte, por Sanzuoqiao Hutong o por la calle Longtoujing.
   - q: ¿Cuánto tiempo debo reservar para la visita?
-    a: Calcula entre dos y tres horas para ver tanto los patios residenciales como el jardín amurallado sin prisas.
+    a: Entre dos y tres horas bastan para los patios y el jardín. El propio museo propone recorridos de una hora, de dos horas y de media jornada.
   - q: ¿Cuál es el mejor momento para visitarla y evitar las multitudes?
-    a: 'Ve justo a la hora de apertura entre semana: los grupos turísticos suelen llegar a media mañana, y los senderos estrechos del jardín se congestionan rápidamente en cuanto aparecen.'
+    a: De martes a viernes a las 8:30, en cuanto abre. Los lunes cierra, salvo que sean festivos.
   - q: ¿Vale la pena la Mansión del Príncipe Gong en comparación con la Ciudad Prohibida?
-    a: Ofrece una experiencia distinta y más tranquila, centrada en cómo vivía realmente la nobleza Qing, incluido un auténtico jardín privado; es un buen complemento a la Ciudad Prohibida, no un sustituto.
+    a: Muestran cosas distintas. En la Ciudad Prohibida gobernaba el emperador; aquí se ve cómo vivía un príncipe, con jardín privado y teatro propio. Como la visita dura dos o tres horas, caben las dos en el mismo viaje.
   - q: ¿Qué hay cerca para después de la visita?
-    a: El lago Shichahai y la zona de bares y restaurantes de Houhai están a un corto paseo hacia el este, lo que facilita combinar la mansión con un paseo junto al lago o una comida.
+    a: El parque Beihai tiene una puerta junto a la misma estación de metro, y los lagos de Shichahai quedan a un paseo. Los pabellones antiguos del parque Beihai cierran los lunes.
 ---
 
-Se llega a través de un estrecho hutong al oeste del lago Shichahai, donde el ruido del tráfico va desapareciendo y muros de ladrillo gris se cierran a ambos lados. No hay cúpula ni tejados dorados visibles desde la calle, solo una puerta modesta con leones de piedra, fácil de pasar por alto si no supieras qué hay detrás. Eso es parte de lo que hace diferente a la Mansión del Príncipe Gong frente a los grandes atractivos de Pekín: no se anuncia a sí misma.
+Desde la calle solo se ve un muro gris. Detrás hay tres hileras de patios con vigas pintadas, un edificio de dos plantas del que se dice que tiene noventa y nueve habitaciones y media, y un jardín con teatro propio. La casa la mandó construir un hombre que se había enriquecido demasiado deprisa.
 
-## Por qué ir
+## Quién vivió aquí
 
-Construida en 1777, es la residencia principesca más grande y mejor conservada que sobrevive de la dinastía Qing, y más tarde fue el hogar del Príncipe Gong, hermano del Emperador Xianfeng y una de las figuras políticas más poderosas de finales del siglo XIX. El complejo es en realidad dos experiencias en una: un conjunto residencial formal de patio tras patio, de tejas grises y simétrico, y —a través de una puerta lunar— un jardín privado de corredores sinuosos, una colina de rocalla, un pabellón teatral y un estanque bordeado de sauces.
+Heshen, el funcionario favorito del emperador Qianlong, hizo construir la casa hacia 1777. Qianlong murió en 1799. Su hijo, el emperador Jiaqing, condenó a muerte a Heshen y le quitó todo lo que tenía, incluida esta casa. En la década de 1850, el emperador Xianfeng se la dio a su hermano Yixin, conocido como el príncipe Gong, y con ese nombre se quedó. Más tarde fue sede de una universidad. El jardín se abrió al público en 1988 y hoy todo el conjunto es un museo. Su nombre oficial en inglés es Prince Kung's Palace Museum, un dato útil para buscar las entradas.
 
-Una leyenda local (imposible de verificar, pero repetida sin cesar por los guías) vincula la mansión con la novela "Sueño en el Pabellón Rojo", y algunos creen que su jardín inspiró el ficticio Jardín de la Vista Magnífica de la obra. Sea cierto o no, al recorrer los pasillos cubiertos con sus vigas pintadas, se obtiene una rara sensación de cómo vivía realmente la nobleza Qing, a una escala que los salones públicos de la Ciudad Prohibida nunca muestran.
+## Entradas
+
+Todos los visitantes tienen que comprar antes por internet, a su nombre, en la web del museo o en su cuenta de WeChat (恭王府博物馆). La venta se abre a las 20:00, diez días antes de la visita, y con cada pasaporte se puede comprar una entrada al día.
+
+Al reservar, elija el pasaporte como tipo de documento. El día de la visita, enséñelo en el mostrador de servicios (综合服务处) y le darán el comprobante de acceso. Si no quedan entradas para su fecha, vuelva a mirar más tarde, porque las que se devuelven salen otra vez a la venta. Las del mismo día se venden hasta las 16:00.
 
 ## Cómo llegar
 
-La mansión se encuentra en 17 Qian Hai Xi Jie, en el distrito de Xicheng, en la orilla occidental de Qianhai (la parte sur del lago Shichahai). La forma más sencilla de llegar es en metro hasta la estación Ping'anli (Línea 4 o Línea 6) o Beihai North (Línea 6), y luego caminar entre 15 y 20 minutos hacia el este a través de los hutongs; parte del encanto está en perderse un poco entre las casas de patio durante el trayecto.
+Tome la línea 6 de metro hasta Beihai North (北海北) y salga por la salida B. La puerta 1 está a 200 metros por Sanzuoqiao Hutong o a 300 por la calle Longtoujing. Hay muy poco sitio para aparcar en los alrededores, y el propio museo recomienda el transporte público.
 
-También es común ir en bicicleta o tomar un taxi corto desde la calle de bares de Houhai, ya que los callejones circundantes son estrechos y están mejor adaptados a las bicicletas que a los coches.
+## Qué ver
 
-## Qué ver y hacer
-
-Reserva entre dos y tres horas. Empieza por la sección residencial —los salones de recepción y los patios dispuestos sobre un eje estricto norte-sur— antes de cruzar hacia el jardín, que es el verdadero punto destacado. Busca la Gruta de las Nubes Secretas, una cueva de roca artificial en el extremo occidental del jardín, y el pequeño escenario donde antes se representaban óperas para la familia.
-
-Muchos visitantes alquilan una audioguía o se unen a una de las visitas guiadas cerca de la entrada, algo útil dado lo escasa que es la señalización en inglés. Con precios asequibles según los estándares internacionales de museos, la entrada a la mansión tiene un costo modesto, aunque conviene comprobar los precios y horarios actuales antes de ir, ya que suelen variar según la temporada.
+- **Estudio Xijin** (锡晋斋), en el lado oeste de la residencia: las vigas y las columnas son de nanmu, una madera muy apreciada, y los tabiques tallados recuerdan a un salón de la Ciudad Prohibida.
+- **El edificio trasero** (后罩楼): una larga construcción de dos plantas que cierra la residencia. Al otro lado empieza el jardín.
+- **La Puerta Occidental** (西洋门), entrada principal del jardín: columnas, jarrones y flores de estilo europeo tallados en una puerta china.
+- **La piedra del «fu»** (福字碑): en una cueva bajo las rocas del jardín, una losa con el carácter de la buena fortuna, tomado de la caligrafía del emperador Kangxi. Kangxi rara vez escribía inscripciones, y en China a esta la llaman «el primer fu bajo el cielo».
+- **El Gran Teatro** (大戏楼): uno de los pocos teatros cerrados que quedan de la dinastía Qing, hecho enteramente de madera. El interior está cubierto de glicinias pintadas, como si el público se sentara bajo una pérgola.
 
 ## Cuándo ir
 
-La primavera (abril-mayo) y el otoño (septiembre-octubre) son los meses más agradables; el verano trae calor y una humedad más alta que hace que los patios cerrados se sientan sofocantes, y en invierno los sauces del jardín están desnudos. Temprano por la mañana, justo a la apertura, es cuando la luz entra en un ángulo agradable en los patios y los corredores están lo bastante vacíos como para apreciar realmente la arquitectura, en lugar de simplemente pasar por ellos a empujones.
+Abre de 8:30 a 17:00, con último acceso a las 16:10. Los lunes cierra, salvo que sean festivos. Los senderos entre las rocas del jardín son estrechos, así que lo mejor es recorrerlos entre semana, a primera hora.
 
-## Cómo visitarla como un local
+Calcule entre dos y tres horas. Si le interesan las historias de cada sala, hay guías y audioguías.
 
-Este es un lugar donde la calma es precisamente el atractivo, así que el momento de la visita importa más que en los sitios emblemáticos de Pekín. Llega a la apertura o justo después entre semana si puedes: los autobuses turísticos suelen llegar a media mañana, y los estrechos senderos de rocalla del jardín se congestionan rápido en cuanto llega un grupo.
+## Antes o después
 
-Las entradas normalmente se compran en la puerta o a través de los canales oficiales de la mansión; tanto el efectivo como el pago móvil (WeChat Pay/Alipay) son habituales en las atracciones de Pekín, aunque las tarjetas internacionales no siempre se aceptan de forma fiable, así que lleva un respaldo. No hace falta reservar una visita guiada formal: los visitantes independientes pueden simplemente seguir la ruta marcada, primero la residencia y luego el jardín.
-
-El error que cometen la mayoría de los primerizos es tratarla como una parada rápida para fotos de camino a los restaurantes de Houhai: apresurar la sección del jardín, donde realmente vive el carácter del lugar, a favor de la puerta principal, más fotografiada para Instagram. Mejor tómatelo con calma, sigue el corredor cubierto alrededor del estanque y siéntate unos minutos en el pabellón teatral; es uno de los pocos lugares del centro de Pekín donde se puede oír el canto de los pájaros por encima del tráfico.
-
-Después, los callejones junto al lago de Shichahai son la siguiente parada natural para tomar un té o cenar temprano.
+El parque Beihai tiene una puerta junto a la misma estación de metro, y los lagos de Shichahai quedan a un paseo. Si también quiere ver los pabellones antiguos de Beihai, tenga en cuenta que cierran los lunes.

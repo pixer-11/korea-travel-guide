@@ -1,62 +1,52 @@
 ---
 lang: es
 slug: beijing-national-museum-of-china
-srcHash: '4d190270fd78'
+srcHash: '51ea208fa578'
 title: 'Museo Nacional de China: guía de viaje de Pekín (4,4★)'
-description: 'El Museo Nacional de China se encuentra en el lado este de la plaza de Tiananmén y su entrada es gratuita, aunque es necesario reservar con antelación un boleto con horario asignado (se requiere pasaporte). 4,4★ (581 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: El Museo Nacional de China se encuentra en el lado este de la plaza de Tiananmén y su entrada es gratuita, aunque es necesario reservar con antelación un boleto con horario asignado en línea (se requiere pasaporte). Conviene ir de martes a viernes justo a la apertura, a las 9:00, para tener casi para uno solo la galería de la China Antigua. El museo cierra los lunes, y la última entrada es bastante antes del cierre a las 16:30, así que hay que planear al menos dos o tres horas de visita.
+description: El Museo Nacional de China es gratuito, pero hay que reservar una franja horaria con el pasaporte, hasta siete días antes. Qué ver primero, dónde está ahora la corona del fénix y qué día cierra.
+quickAnswer: El Museo Nacional de China, en el lado este de la plaza de Tiananmén, es gratuito, pero nadie entra sin una franja horaria reservada. Reserve con el pasaporte hasta siete días antes; las plazas nuevas salen todos los días a las 17:00. Abre de 9:00 a 17:00, hasta las 17:30 de junio a octubre, y cierra los lunes, salvo festivos. Calcule de dos a tres horas y empiece por la China Antigua, en el sótano.
 faq:
   - q: ¿Necesito boleto si la entrada es gratuita?
-    a: Sí. El acceso no cuesta nada, pero debes reservar en línea con antelación un boleto con horario asignado y llevar tu pasaporte tanto para la reserva como para el control de seguridad.
+    a: Necesita una reserva. Elija una franja horaria en la web del museo o en su cuenta de WeChat, hasta siete días antes, y lleve el pasaporte con el que reservó. Sin reserva no se puede entrar.
   - q: ¿Cuál es el mejor momento para evitar las multitudes?
-    a: Llega justo a la apertura, a las 9:00, de martes a viernes, o vuelve a media tarde entre semana, cuando las salas se vacían notablemente.
+    a: Reserve la primera franja, de 9:00 a 11:00, de martes a viernes, y baje directamente a la China Antigua antes de que entre el turno siguiente.
   - q: ¿Cuánto tiempo debería quedarme dentro?
-    a: Planea al menos dos o tres horas. Solo la exposición permanente de la China Antigua puede llevarte fácilmente noventa minutos si lees los carteles explicativos.
+    a: De dos a tres horas. La China Antigua lleva por sí sola una hora y media, y queda tiempo para la corona del fénix y otra sala.
   - q: ¿Cómo llego en metro?
-    a: Toma la Línea 1 hasta la estación de Tiananmen Este (Tiananmen East) y camina unos minutos hacia el sur; el museo forma el borde oriental de la plaza de Tiananmén, en el número 16 de Dong Chang An Jie.
+    a: Tome la línea 1 hasta Tiananmen East (Tiananmendong) y salga por la salida C o la D. Los visitantes entran por la puerta norte.
   - q: ¿Abre todos los días?
-    a: No, cierra los lunes. De martes a domingo funciona de 9:00 a 16:30, con última entrada antes del cierre, y no tiene horario nocturno.
+    a: No. Cierra los lunes, salvo festivos. Los demás días abre de 9:00 a 17:00, con último acceso a las 16:00. De junio a octubre cierra a las 17:30, con último acceso a las 16:30.
 ---
 
-## Por qué visitarlo
+Este edificio del lado este de la plaza de Tiananmén guarda algunos de los mayores tesoros de China: el recipiente de bronce más pesado que se conoce de la China antigua, un cuenco pintado de hace unos seis mil años, la corona de una emperatriz cubierta de perlas. Verlos no cuesta nada. Lo que no se puede es presentarse en la puerta y entrar.
 
-Se trata de uno de los museos más grandes del planeta y, aun así, de algún modo recibe menos visitantes de los que cabría esperar frente al bullicio de la plaza que tiene enfrente. Alberga más de un millón de objetos, desde cerámica neolítica hasta trajes de la corte de la dinastía Qing, repartidos en galerías tan vastas que los pasos resuenan sobre el mármol.
+## Primero, la reserva
 
-La razón principal para venir es "China Antigua", la pieza central permanente del museo, que recorre cronológicamente la historia desde el Hombre de Pekín hasta el último emperador. Bajo focos cálidos reposan vasijas rituales de bronce, con la superficie cubierta de una pátina verde por el paso del tiempo. Los huesos oraculares, entre los testimonios más antiguos de la escritura china, muestran un trazo que casi se puede seguir con la mirada.
+Solo se entra con una franja horaria reservada. Puede reservar hasta siete días antes en la web del museo (chnmuseum.cn), en su miniprograma o en su cuenta de WeChat. Las plazas nuevas salen todos los días a las 17:00. Cada cuenta puede reservar una vez por semana, para cinco personas como máximo, y cada una debe llevar el documento original con el que se hizo la reserva. Para la mayoría de los visitantes extranjeros, es el pasaporte.
+
+Las franjas van de 9:00 a 11:00, de 11:00 a 13:30 y de 13:30 a 16:00 (16:30 de junio a octubre). Llegue dentro de la suya, porque después ya no dejan pasar. Los niños de hasta 14 años entran con el adulto que reservó por ellos. Si cambia de planes, puede cancelar hasta las 15:00 del mismo día.
 
 ## Cómo llegar
 
-El museo está en el número 16 de Dong Chang An Jie y forma el muro este de la plaza de Tiananmén. Toma la Línea 1 del metro hasta la estación de Tiananmen Este (Tiananmen East) y camina unos minutos hacia el sur. La seguridad aquí es tan estricta como en un aeropuerto, a tono con la propia plaza, así que conviene dejar en casa las navajas y las bolsas grandes.
-
-Antes de llegar al control de boletos, hay que pasar por un escáner de bolsas y un detector de metales. Conviene reservar tiempo extra para esto en las mañanas de mayor afluencia, aunque las multitudes suelen ser menores de lo que se esperaría en un lugar tan emblemático y céntrico.
+Tome la línea 1 de metro hasta Tiananmen East (天安门东) y salga por la salida C o la D. Los visitantes entran por la puerta norte, y fuera hay una consigna de pago. La cola de la plaza de Tiananmén es otra, y la plaza necesita su propia reserva.
 
 ## Qué ver
 
-El edificio, de 1959 y con influencia soviética, fue posteriormente vaciado por dentro y reconstruido con un atrio imponente que hace que las multitudes se vean pequeñas. Conviene empezar por la planta de arriba, con la exposición de China Antigua, antes de que se cansen las piernas, ya que es la que más tiempo exige.
+- **China Antigua** (古代中国), en la planta B1: la exposición que conviene ver primero, desde la Edad de Piedra hasta la última dinastía. Busque el ding Houmuwu (后母戊鼎), el más pesado de los bronces; el zun cuadrado de los cuatro carneros (四羊方尊), una vasija para vino con un carnero en cada esquina, y el cuenco pintado con un rostro humano y peces. Se puede alquilar una audioguía en inglés.
+- **La corona del fénix** (九龙九凤冠), en la sala Norte 16: perteneció a la emperatriz Xiaoduan, de la dinastía Ming, y lleva 115 piedras preciosas y más de 4.400 perlas. En noviembre de 2026 salió de la China Antigua y ahora tiene su propia exposición, donde se ve por todos los lados.
+- **Una sala más:** las hay de porcelana, de jade, de cultura gastronómica y de historia moderna de China. Elija una en vez de intentar verlas todas.
 
-Imprescindibles:
+## Horario
 
-- El ding de Simuwu, un enorme caldero de bronce de la dinastía Shang, uno de los bronces antiguos más pesados jamás fundidos
-- Cerámica de la época de la Ruta de la Seda y figurillas funerarias de la dinastía Tang, esmaltadas en tonos ámbar y verde
-- Salas de arte rotativas con pintura y caligrafía chinas contemporáneas, un buen contraste frente a las salas de antigüedades
-- Galerías de porcelana que recorren las técnicas de los hornos de las dinastías Ming y Qing
+- **De noviembre a mayo:** de 9:00 a 17:00, último acceso a las 16:00
+- **De junio a octubre:** de 9:00 a 17:30, último acceso a las 16:30
 
-Conviene reservar al menos dos horas, o tres si se quiere leer con calma los carteles en inglés, que son completos pero densos.
+El museo cierra los lunes, salvo festivos.
 
 ## Cuándo ir
 
-El museo permanece cerrado por completo los lunes, así que no conviene incluirlo en un itinerario de ese día. Abre de martes a domingo, de 9:00 a 16:30, sin horario nocturno.
+Reserve la primera franja, de martes a viernes, y baje directamente a la China Antigua antes de que el turno siguiente llene las salas. De dos a tres horas es una visita razonable: hora y media allí, y después la corona y una sala más. El edificio tiene casi 200.000 metros cuadrados, así que no espere verlo todo.
 
-Si es posible, conviene llegar justo a las 9:00. El personal deja entrar a los visitantes de manera escalonada en lugar de todos a la vez, por lo que la primera hora resulta notablemente más tranquila que el mediodía, cuando empiezan a llegar los grupos turísticos que antes se congregaban en los puntos de interés de la plaza de Tiananmén, tras presenciar el izado de la bandera o visitar el Mausoleo del Presidente Mao, justo al lado.
+## El mismo día
 
-Como la entrada es gratuita, prácticamente nadie tiene un motivo económico para saltársela, y precisamente por eso existe el sistema de boletos con horario asignado. Conviene reservar un horario para el día deseado y respetarlo.
-
-## Cómo visitarlo como un local
-
-Reserva tu boleto gratuito en línea con antelación a través del canal oficial de reservas del museo o de una plataforma vinculada: no se puede simplemente presentarse y entrar. Deberás introducir los datos del pasaporte de cada persona que asista y llevar el documento físico para el control de seguridad.
-
-El pago apenas entra en juego, ya que la entrada no cuesta nada, aunque las exposiciones especiales a veces tienen un costo aparte, así que conviene revisar los carteles cerca de la entrada antes de asumir que todo está incluido.
-
-El error más común entre los turistas es tratar este museo como un simple complemento rápido a la visita de la plaza de Tiananmén y recorrerlo a las carreras en menos de una hora. Los locales y los visitantes habituales saben que solo la sala de China Antigua merece noventa minutos sin prisas.
-
-Conviene evitar la tienda de regalos de la planta baja al mediodía, cuando se llena de gente, y visitarla mejor justo antes del cierre. Y, dado que este museo sigue recibiendo relativamente pocos visitantes para su tamaño, las tardes entre semana, entre las 14:00 y las 15:30, son el mejor momento para recorrer casi en silencio una sala dedicada a la Edad del Bronce.
+La Ciudad Prohibida está al otro lado de la avenida, pero necesita su propia reserva, lleva unas tres horas y también cierra los lunes. Wangfujing, la calle comercial de siempre, queda a una parada hacia el este en la línea 1.

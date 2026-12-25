@@ -1,6 +1,6 @@
 ---
 title: 'National Museum of China: Beijing Travel Guide (4.4★)'
-description: The National Museum of China sits on the east side of Tiananmen Square and is free to enter, but you still need to book a timed ticket online in advance (passport required). 4.4★ (581 reviews). What visitors say, hours, and tips.
+description: Entry to the National Museum of China is free, but you have to book a time slot with your passport up to seven days ahead. What to see first, where the phoenix crown is now, and when it closes.
 country: China
 region: Beijing
 category: attraction
@@ -25,99 +25,72 @@ gallery:
 place:
   id: ChIJ5xGxSrlS8DURCcbo8EFiRwI
   name: National Museum of China
-  address: '16 Dong Chang An Jie, 前门 Dong Cheng Qu, China, 100051'
+  address: 16 Dong Chang An Jie, 前门 Dong Cheng Qu, China, 100051
   rating: 4.4
   userRatingsTotal: 581
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=164207946776495625&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=164207946776495625&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 39.9050945
   lng: 116.4015829
   phone: +86 10 6511 6400
   openingHours:
     - 'Monday: Closed'
-    - 'Tuesday: 9:00 AM – 4:30 PM'
-    - 'Wednesday: 9:00 AM – 4:30 PM'
-    - 'Thursday: 9:00 AM – 4:30 PM'
-    - 'Friday: 9:00 AM – 4:30 PM'
-    - 'Saturday: 9:00 AM – 4:30 PM'
-    - 'Sunday: 9:00 AM – 4:30 PM'
+    - 'Tuesday: 9:00 AM – 5:00 PM'
+    - 'Wednesday: 9:00 AM – 5:00 PM'
+    - 'Thursday: 9:00 AM – 5:00 PM'
+    - 'Friday: 9:00 AM – 5:00 PM'
+    - 'Saturday: 9:00 AM – 5:00 PM'
+    - 'Sunday: 9:00 AM – 5:00 PM'
+  hoursSource: https://www.chnmuseum.cn/cg/
 tags:
   - beijing
   - museum
-quickAnswer: >-
-  The National Museum of China sits on the east side of Tiananmen Square and is
-  free to enter, but you still need to book a timed ticket online in advance
-  (passport required). Go Tuesday to Friday right at 9am opening to have the
-  Ancient China gallery nearly to yourself. It's closed Mondays, and last entry
-  is well before the 4:30pm close, so plan at least two to three hours.
+quickAnswer: The National Museum of China, on the east side of Tiananmen Square, is free, but nobody gets in without a booked time slot. Book with your passport up to seven days ahead; new slots come out at 5pm every day. It is open from 9am to 5pm, to 5:30pm from June to October, and closed on Mondays except public holidays. Allow two to three hours and start with Ancient China, in the basement.
 faq:
   - q: Do I need a ticket if entry is free?
-    a: >-
-      Yes. Admission costs nothing, but you must reserve a timed-entry ticket
-      online in advance and bring your passport for both booking and security
-      check.
+    a: Yes, a booking. Reserve a time slot on the museum's website or its WeChat account up to seven days ahead, and bring the passport you booked with. Without a booking you won't get in.
   - q: What's the best time to avoid crowds?
-    a: >-
-      Arrive right at the 9am opening on a Tuesday through Friday, or return in
-      the early-to-mid afternoon on a weekday, when the galleries thin out
-      noticeably.
+    a: Book the first slot, from 9am to 11am, on a day from Tuesday to Friday, and go straight down to Ancient China before the next slot comes in.
   - q: How long should I spend inside?
-    a: >-
-      Plan on two to three hours minimum. The Ancient China permanent exhibition
-      alone can easily absorb ninety minutes if you read the placards.
+    a: Two to three hours. Ancient China takes about an hour and a half on its own, which leaves time for the phoenix crown and one more gallery.
   - q: How do I get there by subway?
-    a: >-
-      Take Line 1 to Tiananmen East Station and walk a few minutes south; the
-      museum forms the eastern edge of Tiananmen Square at 16 Dong Chang An Jie.
+    a: Take Line 1 to Tiananmen East (Tiananmendong) and leave by Exit C or D. Visitors go in by the north gate.
   - q: Is it open every day?
-    a: >-
-      No, it's closed Mondays. Tuesday through Sunday it runs 9:00 AM to 4:30
-      PM, with last entry before closing, and there are no evening hours.
+    a: No. It is closed on Mondays, except on public holidays. On other days it opens at 9am and closes at 5pm, with last entry at 4pm. From June to October it closes at 5:30pm, with last entry at 4:30pm.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-27'
+updatedDate: '2026-12-25'
 ---
 
-## Why go
+Some of China's greatest treasures are kept in this building on the east side of Tiananmen Square: the heaviest bronze vessel known from ancient China, a painted basin some six thousand years old, an empress's crown covered in pearls. You pay nothing to see them. What you can't do is turn up and walk in.
 
-This is one of the largest museums on Earth, and somehow it still feels under-visited compared to the square outside it. Over a million objects live here, from Neolithic pottery to Qing dynasty court robes, spread across galleries so vast your footsteps echo on the marble.
+## Book first
 
-You come for "Ancient China," the museum's permanent centerpiece, which walks you chronologically from Peking Man through the last emperor. Bronze ritual vessels sit under warm spotlights, their surfaces crusted green with age. Oracle bones, some of the earliest Chinese writing, are etched in a script you can almost trace with your eyes.
+Entry is by time slot only. Book up to seven days ahead on the museum's website (chnmuseum.cn), in its mini program or on its WeChat account. New slots come out at 5pm every day. One account can book once a week, for up to five people, and everyone has to bring the original document they were booked with. For most visitors from abroad that means the passport.
+
+The slots run from 9am to 11am, from 11am to 1:30pm and from 1:30pm to 4pm (4:30pm from June to October). Arrive within yours, because latecomers are turned away. Children up to 14 are booked by an adult and go in with that adult. If your plans change, you can cancel until 3pm on the day.
 
 ## Getting there
 
-The museum sits at 16 Dong Chang An Jie, forming the eastern wall of Tiananmen Square. Take subway Line 1 to Tiananmen East Station and walk south a few minutes. Security here is airport-grade, matching the square itself, so leave pocketknives and large bags behind.
-
-You'll pass through a bag scan and metal detector before reaching the ticket check. Budget extra time for this on busy mornings, even though the crowds are lighter than you'd expect for a landmark this central.
+Take metro Line 1 to Tiananmen East (天安门东) and leave by Exit C or D. Visitors go in by the north gate, and there is a paid left-luggage counter outside it. The queue for Tiananmen Square is a different one, and the square needs a booking of its own.
 
 ## What to see
 
-The building itself is a Soviet-influenced 1959 structure, later gutted and rebuilt with a soaring atrium that makes the crowds feel small. Start upstairs with Ancient China before your legs tire, since it demands the most time.
+- **Ancient China** (古代中国), on level B1: the exhibition to see first, from the Stone Age to the last dynasty. Look for the Houmuwu Ding (后母戊鼎), that heaviest of bronzes, the Four-Ram Square Zun (四羊方尊), a wine vessel with a ram at each corner, and the painted basin with a human face and fish. You can rent an audio guide in English.
+- **The phoenix crown** (九龙九凤冠), in North Hall 16: made for Empress Xiaoduan of the Ming dynasty, with 115 gemstones and more than 4,400 pearls. In November 2026 it moved out of Ancient China into an exhibition of its own, where you can see it from every side.
+- **One more gallery:** there are rooms on porcelain, jade, food and modern Chinese history. Pick one rather than trying them all.
 
-Don't miss:
+## Opening hours
 
-- The Simuwu ding, a massive Shang dynasty bronze cauldron, among the heaviest ancient bronzes ever cast
-- Silk Road-era ceramics and Tang dynasty tomb figurines, glazed in amber and green
-- Rotating art wings showing contemporary Chinese painting and calligraphy, a good contrast to the ancient halls
-- Porcelain galleries tracing Ming and Qing kiln techniques
+- **November to May:** 9am to 5pm, last entry 4pm
+- **June to October:** 9am to 5:30pm, last entry 4:30pm
 
-Give yourself at least two hours, three if you want to properly read the English placards, which are thorough but dense.
+The museum is closed on Mondays, except on public holidays.
 
 ## When to go
 
-The museum is closed Mondays entirely, so don't build it into a Monday itinerary. It opens 9am to 4:30pm Tuesday through Sunday, with no evening hours.
+Take the first slot, from Tuesday to Friday, and go straight down to Ancient China before the next slot fills the rooms. Two to three hours is a sensible visit: an hour and a half there, then the crown and one more gallery. The building has nearly 200,000 square metres of floor, so don't expect to see it all.
 
-Arrive right at 9am if you can. Staff let visitors filter in steadily rather than all at once, so the first hour is noticeably calmer than midday, when tour groups clustered around the Tiananmen Square sights start filing in after visiting the flag-raising or the Chairman Mao Memorial Hall next door.
+## On the same day
 
-Because entry is free, there's little financial reason for anyone to skip it, which is exactly why the timed-ticket system exists. Book a slot for the day you want and stick to it.
-
-## How to visit like a local
-
-Reserve your free ticket online in advance through the museum's official booking channel or a linked platform. You cannot simply walk up and enter. You'll need to enter passport details matching whoever is attending, and bring the physical passport for the security check.
-
-Payment barely factors in here since entry costs nothing, but special exhibitions occasionally carry a separate ticketed fee, so check signage near the entrance before assuming everything inside is included.
-
-Tourists' most common mistake is treating this as a quick add-on to Tiananmen Square and rushing through in under an hour. Locals and regulars know Ancient China alone deserves ninety unhurried minutes.
-
-Skip the ground-floor gift shop crowds at midday and browse it right before closing instead. And because this remains lightly visited relative to its size, weekday afternoons around 2pm to 3:30pm are your best shot at wandering a bronze-age gallery in near silence.
+The Forbidden City is just across the avenue, but it needs a booking of its own, takes about three hours and is closed on Mondays too. Wangfujing, the old shopping street, is one stop east on Line 1.

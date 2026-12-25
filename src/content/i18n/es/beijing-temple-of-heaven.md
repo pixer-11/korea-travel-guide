@@ -1,53 +1,58 @@
 ---
 lang: es
 slug: beijing-temple-of-heaven
-srcHash: 'f8f96f01e847'
+srcHash: '73296c6556fb'
 title: 'Templo del Cielo: guía de viaje de Pekín'
-description: 'Dedícale al Templo del Cielo al menos dos o tres horas: su Salón de Oración por las Buenas Cosechas, de planta circular, el Muro del Eco y el parque de cipreses que lo rodea merecen tiempo con calma.'
-quickAnswer: 'Dedícale al Templo del Cielo al menos dos o tres horas: su Salón de Oración por las Buenas Cosechas, de planta circular, el Muro del Eco y el parque de cipreses que lo rodea merecen tiempo con calma. Entra por la Puerta Sur (la más cercana al eje histórico) y hazlo temprano, porque a media mañana los autobuses turísticos ya han llenado el recinto. No se trata de un lugar escondido, sino de un sitio muy conocido y muy visitado, así que conviene planear en función de las multitudes en lugar de esperar encontrar soledad.'
+description: El parque del Templo del Cielo de Pekín abre al amanecer, pero sus salones abren a las 8:00 y cierran los lunes. Qué entrada comprar, por qué puerta entrar y en qué orden verlo.
+quickAnswer: Dedique al Templo del Cielo de dos a tres horas. El parque abre temprano todos los días, pero el Salón de Oración por las Buenas Cosechas, el Muro del Eco y el Altar Circular abren a las 8:00 y cierran los lunes, salvo festivos. Compre la entrada combinada, lleve el pasaporte y tome la línea 5 hasta Tiantandongmen, junto a la Puerta Este.
 faq:
   - q: ¿Cómo se llega al Templo del Cielo en metro?
-    a: Toma la Línea 5 del metro de Pekín hasta la estación de Tiantiandong Gate (Puerta Este del Templo del Cielo), que deja al viajero justo en la Puerta Este; la Línea 8 también da servicio a la zona cercana.
+    a: Tome la línea 5 hasta Tiantandongmen y salga por la salida A para la Puerta Este. La línea 8 hasta Tianqiao, salida C, le deja en el lado oeste.
   - q: ¿Cuánto tiempo conviene reservar para la visita?
-    a: De dos a tres horas alcanza para recorrer el eje principal (Puerta Sur, Altar Circular, Bóveda Imperial, Salón de Oración por las Buenas Cosechas); conviene sumar tiempo extra si se quiere sentarse en el parque que lo rodea, como hacen los propios habitantes de Pekín.
+    a: De dos a tres horas para el Salón de Oración, el Muro del Eco y el Altar Circular. Añada otra si quiere ver la vida del parque por la mañana.
   - q: ¿Hace falta una entrada especial para acceder a los salones?
-    a: 'Sí: existe una entrada válida solo para el parque, pero no permite el acceso a los monumentos interiores. Lo recomendable es comprar la entrada combinada, que incluye el Salón de Oración por las Buenas Cosechas, el Muro del Eco y el Altar Circular.'
+    a: Sí. La entrada del parque solo sirve para los jardines. La combinada añade el Salón de Oración, el Muro del Eco y el Altar Circular. Si solo tiene la del parque, puede comprar dentro el acceso a los salones, siempre que no se haya alcanzado el aforo del día.
   - q: ¿Cuándo hay menos aglomeraciones?
-    a: Los momentos más tranquilos son justo a la apertura, por la mañana temprano, o después de las 16:00; los grupos turísticos suelen llenar el recinto desde media mañana hasta primera hora de la tarde.
+    a: En los salones, a las 8:00 de martes a viernes, en cuanto abren. El parque está más animado antes de esa hora, cuando los vecinos van a hacer ejercicio.
   - q: ¿Qué hay cerca para combinar la visita con otro lugar de interés?
-    a: El Templo del Cielo se encuentra al sur de la Ciudad Prohibida y de la plaza de Tiananmén, sobre el eje histórico de Pekín, lo que facilita combinarlo con un día completo de recorrido por el distrito central de Dongcheng.
+    a: El Templo del Cielo está justo al este del antiguo eje central de Pekín; hacia el norte quedan Qianmen, la plaza de Tiananmén y la Ciudad Prohibida. La Ciudad Prohibida también cierra los lunes, así que ese día conviene evitar los dos sitios.
 ---
 
-La escala del lugar se percibe antes de entender su geometría. Caminando hacia el norte desde la Puerta Sur por el elevado Puente Danbi —que en realidad es una larga calzada de piedra más que un puente propiamente dicho—, el suelo asciende de forma casi imperceptible bajo los pies, elevando al visitante hacia el cielo, al menos en sentido simbólico, para cuando se llega a los altares interiores.
+A primera hora de la mañana, el parque es de los vecinos. Practican taichí bajo los cipreses, juegan con el volante a patadas y cantan, y cerca de la Puerta Este hay hombres jubilados desde hace años que hacen el pino en las barras paralelas. El salón de tejados azules del centro sigue cerrado. El Templo del Cielo es a la vez un parque y un monumento, y cada uno abre a su hora.
 
-A ambos lados se cierran los cipreses, algunos plantados hace más de cinco siglos, con la corteza agrietada y plateada por el tiempo, mientras el ruido del tráfico del distrito de Dongcheng va quedando atrás.
+## Para qué servía
 
-## Por qué ir
+Los emperadores Ming y Qing venían aquí a ofrecer sacrificios al cielo y a pedir una buena cosecha. El recinto ocupa 273 hectáreas y su planta refleja lo que se creía entonces: el extremo norte es curvo, porque el cielo era redondo, y el sur es recto, como la tierra, que era cuadrada. Es un parque público desde 1918.
 
-Construido en 1420 durante el reinado del emperador Yongle, el Templo del Cielo no es un único edificio, sino un complejo de altares adonde los emperadores Ming y Qing acudían cada invierno para realizar ritos en favor de las buenas cosechas. Su estructura más emblemática, el Salón de Oración por las Buenas Cosechas, se reconoce al instante: un salón circular de triple alero en azul añil, dorado y rojo intenso, construido sin un solo clavo, sostenido enteramente mediante ensambles de madera.
+## Qué ver, de norte a sur
 
-El juego entre lo circular y lo cuadrado que recorre todo el complejo no es casual: lo redondo representa el cielo, lo cuadrado representa la tierra, y el conjunto del recinto es una expresión física de esa cosmología, muy distinta de la simetría rectilínea de la Ciudad Prohibida.
+- **Salón de Oración por las Buenas Cosechas** (祈年殿): un salón circular de 38 metros de altura con tres tejados azules. Es de 1420, se quemó en 1889 por un rayo y se reconstruyó según el diseño original. Las cuatro columnas del centro representan las estaciones; las doce que las rodean, los meses, y las doce exteriores, los períodos de dos horas en que se dividía el día en la antigua China.
+- **Puente Danbi** (丹陛桥): no es un puente, sino una larga calzada elevada que une los dos grupos de edificios.
+- **Muro del Eco** (回音壁): el muro circular que rodea la Bóveda Imperial del Cielo (皇穹宇), donde se guardaban las tablillas sagradas. Si habla en voz baja junto al muro, alguien situado en el otro extremo podrá oírle, siempre que el patio esté en silencio.
+- **Altar Circular** (圜丘): una terraza abierta de mármol blanco donde el emperador ofrecía su sacrificio en el solsticio de invierno. Las losas, los escalones y las balaustradas van de nueve en nueve, el número del cielo.
+
+## Horarios
+
+- **Parque, de abril a octubre:** de 6:00 a 22:00, último acceso a las 21:00
+- **Parque, de noviembre a marzo:** de 6:30 a 22:00, último acceso a las 21:00
+- **Salones y altar, de abril a octubre:** de 8:00 a 18:00, último acceso a las 17:30
+- **Salones y altar, de noviembre a marzo:** de 8:00 a 17:00, último acceso a las 16:30
+
+Los salones y el altar cierran los lunes, salvo festivos. En el verano de 2026 abrieron también los lunes, pero desde el 1 de septiembre vuelven a cerrar ese día.
+
+## Entradas
+
+Hay dos. La del parque permite pasear por el recinto. La combinada añade el Salón de Oración, el Muro del Eco y el Altar Circular, y es la que conviene en una primera visita.
+
+Puede reservar con el pasaporte entre uno y siete días antes en la cuenta de WeChat del parque (天坛) o comprar en la taquilla. Lleve el pasaporte encima, porque lo comprueban junto con el código de la entrada.
 
 ## Cómo llegar
 
-El templo se encuentra en el distrito de Dongcheng, al sur del centro de la ciudad. Toma la Línea 5 del metro de Pekín hasta la estación de Tiantiandong Gate (Puerta Este del Templo del Cielo), que deja al viajero justo en la Puerta Este. La Línea 8 también tiene una parada cercana. La mayoría de quienes visitan el templo por primera vez prefieren entrar por la Puerta Sur para recorrer el eje histórico norte-sur en el orden previsto —Altar Circular, Bóveda Imperial del Cielo, Puente Danbi y, por último, el Salón de Oración por las Buenas Cosechas—, aunque cualquiera de las cuatro puertas (norte, sur, este y oeste) da acceso al parque.
+- **Puerta Este:** estación Tiantandongmen, línea 5, salida A
+- **Lado oeste:** estación Tianqiao, línea 8, salida C
 
-## Qué ver y qué escuchar
-
-Dentro del patio de la Bóveda Imperial del Cielo se encuentra el Muro del Eco: un recinto circular de superficie lisa donde, según se dice, un susurro pronunciado junto a la piedra llega con claridad hasta una persona situada al otro lado. Se trata de una peculiaridad de la curvatura del muro y no de ninguna acústica misteriosa. Cerca de allí, las Piedras de los Tres Sonidos producen un eco característico cuando se aplaude o se habla desde puntos concretos de los escalones; los propios pekineses lo comprueban constantemente, así que no debe sorprender encontrar a un pequeño grupo haciendo la prueba.
-
-El Altar Circular en sí, una plataforma de mármol de tres niveles, es el lugar donde antiguamente el emperador se situaba en el solsticio de invierno para orar por las buenas cosechas. Más allá de los monumentos, el parque que rodea el complejo —oficialmente llamado Parque Tiantan— es donde este lugar se gana su fama de "parque popular": jubilados practicando taichi, grupos jugando a las cartas o al ajedrez chino bajo los cipreses, y coros que cantan canciones de la era revolucionaria al aire libre, sobre todo las mañanas de fin de semana.
+Desde la Puerta Este, una larga galería cubierta lleva hasta el Salón de Oración. De ahí, camine hacia el sur por el puente Danbi hasta el Muro del Eco y el Altar Circular, y salga por la Puerta Sur. Si prefiere seguir el camino de los emperadores, hágalo al revés: vaya en taxi a la Puerta Sur y termine en el gran salón.
 
 ## Cuándo ir
 
-La mañana temprano, poco después de la apertura, es el momento más tranquilo, y también cuando la vida social del parque se muestra con más intensidad, ya que es cuando los vecinos del barrio salen a hacer ejercicio. La primavera (abril-mayo) y el otoño (septiembre-octubre) traen temperaturas suaves y cielos más despejados; el verano es caluroso y húmedo, y el invierno, seco y frío pero lleno de atmósfera, con menos aglomeraciones en torno a las terrazas de mármol.
-
-Conviene reservar un mínimo de dos a tres horas para la visita, y sumar una hora más si se quiere disfrutar del parque en sí y no solo recorrer los monumentos.
-
-## Cómo visitarlo como un local
-
-Si es posible, conviene comprar la entrada con antelación: existe una entrada combinada que da acceso tanto al parque como a los recintos interiores (Salón de Oración, Muro del Eco, Altar Circular), mientras que hay otra más barata que solo permite entrar al parque, sin acceso a los salones principales, algo que confunde a muchos visitantes primerizos. Hoy en día, tanto en el propio recinto como en los puestos cercanos, el pago se realiza casi exclusivamente mediante aplicaciones móviles (Alipay o WeChat Pay), así que conviene tener una configurada antes de llegar en lugar de contar con efectivo.
-
-Se trata de un lugar emblemático y muy visitado, no de un rincón desconocido, así que la verdadera habilidad local está en elegir bien el momento: llegar justo a la apertura o después de las 16:00 para evitar la avalancha de grupos turísticos que se concentra entre media mañana y primera hora de la tarde. Dentro de los salones conviene mantener la voz baja, ya que este sigue siendo un espacio de importancia cultural y cuasi religiosa activa, y no un simple decorado para fotos.
-
-Es recomendable llevar calzado cómodo para caminar entre las puertas: el complejo es más grande de lo que parece en el mapa, y solo la distancia entre la Puerta Sur y la Puerta Norte ronda ya el kilómetro.
+Si llega a la Puerta Este una hora antes de que abran los salones, verá las dos caras del lugar: primero el ejercicio y las canciones, y después el Salón de Oración antes de que lleguen los grupos. La primavera y el otoño son las épocas más agradables. El invierno es frío y seco, pero el gran día aquí era el solsticio, y al mármol blanco le sienta bien esa luz.

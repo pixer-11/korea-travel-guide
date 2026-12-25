@@ -1,6 +1,6 @@
 ---
 title: 'Summer Palace: Beijing Travel Guide'
-description: Give the Summer Palace a full morning to early afternoon. Enter at the East Gate (Dongong Men), walk the Long Corridor, climb to the Tower of Buddhist Incense on Longevity Hill, then loop back along Kunming Lake.
+description: Which gate to use at Beijing's Summer Palace, what closes on Mondays, how to buy tickets with a passport, and when the setting sun shines through the Seventeen-Arch Bridge.
 country: China
 region: Beijing
 category: attraction
@@ -22,70 +22,80 @@ gallery:
 place:
   id: ChIJP4_Ducf4AjQRMqEETHex2UU
   name: Summer Palace
-  address: 'Haidian District, China, 100091'
+  address: Haidian District, China, 100091
   rating: 4.6
   userRatingsTotal: 10490
   priceLevel: 2
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=5033249184497836338&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=5033249184497836338&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 39.9999823
   lng: 116.27546059999999
   phone: +86 10 6288 1144
-  openingHours:
-    - 'Monday: 6:00 AM – 8:00 PM'
-    - 'Tuesday: 6:00 AM – 8:00 PM'
-    - 'Wednesday: 6:00 AM – 8:00 PM'
-    - 'Thursday: 6:00 AM – 8:00 PM'
-    - 'Friday: 6:00 AM – 8:00 PM'
-    - 'Saturday: 6:00 AM – 8:00 PM'
-    - 'Sunday: 6:00 AM – 8:00 PM'
+  hoursOmitted: The park gates and the ticketed sights keep different hours, and both change with the season (April to October, November to March); the guide lists them.
 tags:
   - beijing
   - Summer Palace
-quickAnswer: Give the Summer Palace a full morning to early afternoon. Enter at the East Gate (Dongong Men), walk the Long Corridor, climb to the Tower of Buddhist Incense on Longevity Hill, then loop back along Kunming Lake. It's a very popular site (4.6 rating from nearly 10,000 reviews), so arrive right at opening or after 3pm to avoid the worst crowds, and budget 3-4 hours minimum.
+quickAnswer: Allow three to four hours for the Summer Palace. Go in at the East Palace Gate (Xiyuan station), walk the Long Corridor, climb to the Tower of Buddhist Incense and leave by the North Palace Gate (Beigongmen station). The park is open every day, but the tower, Suzhou Street and the other ticketed sights close on Mondays except public holidays. From late November to mid-January the setting sun shines through the Seventeen-Arch Bridge.
 faq:
   - q: How do I get to the Summer Palace by subway?
-    a: Take Line 4 to Beigongmen Station for the North Palace Gate, or Xiyuan Station for the New Summer Palace Gate. Both put you within a short walk of an entrance.
+    a: 'Line 4 serves two gates: get off at Xiyuan for the East Palace Gate or at Beigongmen for the North Palace Gate. The Xijiao Line stops at the West Gate.'
   - q: How much time should I budget?
-    a: Plan on 3-4 hours for the highlights (Long Corridor, Longevity Hill, Kunming Lake), or a full day if you want to walk the entire lakeshore and visit the smaller temples and gardens.
+    a: Three to four hours covers the Long Corridor, Longevity Hill and part of the lakeshore. If you want to walk round the lake as well, set aside most of the day.
   - q: When is the best time to visit to avoid crowds?
-    a: Go right at opening in the morning or after 3pm. It's a very popular, heavily-visited landmark, so midday and weekends see the heaviest traffic, especially near the East Gate.
+    a: A weekday morning as the gates open, but not a Monday unless you only want the park, because the tower and the other ticketed sights are closed.
   - q: Do I need to book tickets in advance?
-    a: It's not strictly required but strongly recommended. Book through the official ticketing channel or a trusted app to skip the entrance queue, especially in spring and autumn peak season.
+    a: You can book one to seven days ahead on the park's WeChat account (颐和园), or buy at the service window beside the gate. Both ways you need your passport. The combined ticket includes the ticketed sights inside.
   - q: What else is nearby?
-    a: The Old Summer Palace (Yuanmingyuan) ruins are a short trip away and pair well with a Summer Palace visit, and Peking University and Tsinghua University campuses are both close by in Haidian District.
+    a: The ruins of the Old Summer Palace (Yuanmingyuan) are one stop from Xiyuan on Line 4, so the two make a full day together.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-27'
+updatedDate: '2026-12-25'
 ---
 
-You feel the scale of the place before you understand any of its history. Past the East Palace Gate, the crowds funnel through a series of courtyards (Empress Dowager Cixi's old reception halls, all dark timber and red pillars), and then the path opens onto Kunming Lake and the whole logic of the Summer Palace suddenly clicks: hill on one side, water on the other, and 300 acres of pavilions, bridges and covered walkways stitched between them.
+Past the East Palace Gate you walk through one dark timber court after another, and then there is water. Kunming Lake takes up three quarters of the Summer Palace. The hill, the tower, the painted corridor and the long stone bridge are all set around it.
 
-## Why go
+## How it came to be
 
-This is imperial escapism built at genuinely enormous scale. The Qing court used it as a retreat from the formality of the Forbidden City, and everything here was designed to feel less like a palace and more like a constructed paradise, borrowed scenery from Hangzhou's West Lake, artificial hills made from the dredged lake mud, temples stacked up the slope so that from the water they read as a single dramatic silhouette.
+The Qianlong Emperor had the garden laid out in 1750, with Hangzhou's West Lake in mind. Most of it burned in 1860, during the Second Opium War. Empress Dowager Cixi had it rebuilt in the 1880s, and that is when it got its present name, Yiheyuan. UNESCO made it a World Heritage Site in 1998. It covers about three square kilometres, more than anyone sees in a morning, so choose your route before you go in.
 
-UNESCO lists it as a masterpiece of Chinese landscape garden design, and even on a crowded afternoon you can feel why: the sightlines are engineered, every turn in the Long Corridor frames a different view of the lake.
+## Which gate
 
-## Getting there
-
-The easiest approach is by subway to Beigongmen Station on Line 4, which puts you right at the North Palace Gate. Xiyuan Station, also on Line 4, is a short walk from the New Summer Palace Gate if you'd rather start on the western side and work around the lake. Taxis and ride-hailing apps are easy here too, but drop-off traffic around the East Gate gets thick on weekends, so the subway is usually faster.
-
-However you arrive, wear shoes you don't mind walking a lot in. The grounds are large enough that a loop from one gate to another can easily run 4-5km.
+- **East Palace Gate:** Xiyuan station, Line 4. The old front entrance, nearest to the court halls and the Long Corridor.
+- **North Palace Gate:** Beigongmen station, Line 4. Suzhou Street is just inside.
+- **West Gate:** Summer Palace West Gate station on the Xijiao Line, on the far side of the lake.
+- **New Palace Gate:** on the east shore, the nearest to the Seventeen-Arch Bridge.
 
 ## What to see
 
-Start with the Long Corridor, the 728-meter covered walkway painted with thousands of individual scenes from Chinese literature, mythology and landscape. It's worth slowing down here rather than power-walking through. From its western end, the path climbs Longevity Hill to the Tower of Buddhist Incense, the palace's tallest structure and the best vantage point over Kunming Lake and, on clear days, the hills beyond the city.
+- **Long Corridor** (长廊): a covered walk of 728 metres along the north shore, with more than 14,000 paintings on its beams.
+- **Tower of Buddhist Incense** (佛香阁): from the middle of the corridor, steep steps lead up Longevity Hill to this tower and its view over the lake.
+- **Marble Boat** (石舫): at the western end of the corridor. Only the hull is stone. The two decks are wood, painted to look like marble.
+- **Suzhou Street** (苏州街): a row of waterside shops where the court played at going to market, with eunuchs and maids as shopkeepers and customers. It reopened in November 2026 after two years of restoration.
+- **Seventeen-Arch Bridge** (十七孔桥): 150 metres of stone, leading out to South Lake Island.
 
-Down at lake level, don't skip the Marble Boat, a two-story pavilion carved from stone that famously never sailed anywhere, and the Seventeen-Arch Bridge, which connects the eastern shore to South Lake Island, the arches align with the setting sun on certain autumn afternoons, a detail photographers chase every year. In warmer months you can also cross the lake by boat rather than walking the full shoreline, which saves time and legs.
+## Opening hours
+
+The park and the ticketed sights inside it keep different hours.
+
+- **Park, April to October:** 6am to 8pm, last entry 7pm
+- **Park, November to March:** 6:30am to 7pm, last entry 6pm
+- **Ticketed sights, April to October:** 8am to 6pm, last entry 5:30pm
+- **Ticketed sights, November to March:** 8:30am to 5pm, last entry 4:30pm
+
+The ticketed sights are the Tower of Buddhist Incense, the Garden of Virtue and Harmony, the museum and Suzhou Street. They close on Mondays, except on public holidays.
+
+## Tickets
+
+Book one to seven days ahead on the park's WeChat account (颐和园), or buy at the service window beside the gate. Bring your passport either way. The combined ticket covers the park and the ticketed sights. With the entry ticket alone, you pay for each sight separately once you are inside.
 
 ## When to go
 
-Spring (April-May), and autumn (September-October) give you mild weather and the clearest light for photos, with autumn adding color from the palace's maple and gingko trees. Summer is hot and humid and also the peak domestic travel season, so the courtyards near the East Gate can feel genuinely packed by mid-morning. Winter is quiet and cold, but a frozen Kunming Lake, sometimes open for ice-skating, has its own stark appeal that most foreign visitors never see.
+April, May, September and October are the mildest months. Come on a weekday as the gates open, before the tour groups fill the courts behind the East Palace Gate.
 
-## How to visit like a local
+Winter has two things that summer doesn't. From late November to mid-January the sun sets low enough to shine through all seventeen arches of the bridge and turn their inner walls gold. The twenty days either side of the winter solstice are the most reliable. It draws a crowd of photographers, so be on the shore north-west of the bridge well before sunset.
 
-This is one of Beijing's most-visited sites, not an undiscovered corner, so plan around the crowds rather than expecting to avoid them entirely. Aim to be at a gate right at opening, or arrive after 3pm when tour groups start thinning out. Buy your ticket in advance through the official Summer Palace WeChat mini-program or a reputable booking app rather than queuing at the gate, combined tickets that include the Tower of Buddhist Incense and other sub-sites cost a bit more but save you from a second line later.
+When the ice is thick enough, part of the lake opens for ice chairs and ice bikes. In 2026 that lasted from 17 January to early February.
 
-Cash is barely used anymore; mobile payment (Alipay/WeChat Pay) or a card is standard, and there's no tipping expected anywhere on the grounds. If you only have half a day, enter at the East Gate, cover the Long Corridor and Longevity Hill, then exit via the North Palace Gate to Beigongmen station rather than doubling back. It's the natural, least crowded flow through the site and it's how most repeat visitors structure their route.
+## A half-day route
+
+Go in at the East Palace Gate and follow the court halls to the Long Corridor. Climb to the tower, come down to the Marble Boat, then go round behind the hill to Suzhou Street and leave by the North Palace Gate. You finish at a different station and never have to double back. On a winter afternoon, do it the other way round and end at the bridge, near the New Palace Gate.

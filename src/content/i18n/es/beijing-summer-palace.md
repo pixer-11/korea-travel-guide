@@ -1,55 +1,67 @@
 ---
 lang: es
 slug: beijing-summer-palace
-srcHash: '0950cb43ddbe'
+srcHash: '35b021a80a64'
 title: 'Palacio de Verano: Guía de viaje de Pekín'
-description: 'Dedica al Palacio de Verano toda una mañana y parte de la tarde: entra por la Puerta Este (Dongong Men), recorre el Corredor Largo, sube a la Torre del Incienso Búdico en la Colina de la Longevidad y cierra el circuito bordeando el Lago Kunming.'
-quickAnswer: 'Dedica al Palacio de Verano toda una mañana y parte de la tarde: entra por la Puerta Este (Dongong Men), recorre el Corredor Largo, sube a la Torre del Incienso Búdico en la Colina de la Longevidad y cierra el circuito bordeando el Lago Kunming. Es un lugar muy popular (4.6 de valoración con casi 10,000 reseñas), así que conviene llegar justo a la apertura o después de las 3pm para evitar las peores aglomeraciones, calculando un mínimo de 3-4 horas.'
+description: Por qué puerta entrar al Palacio de Verano de Pekín, qué cierra los lunes, cómo comprar la entrada con el pasaporte y cuándo ilumina el sol poniente el puente de los Diecisiete Arcos.
+quickAnswer: Calcule de tres a cuatro horas para el Palacio de Verano. Entre por la Puerta Este (estación Xiyuan), recorra el Corredor Largo, suba a la Torre del Incienso Budista y salga por la Puerta Norte (estación Beigongmen). El parque abre todos los días, pero la torre, la calle Suzhou y las demás zonas de pago cierran los lunes, salvo festivos. De finales de noviembre a mediados de enero, el sol poniente atraviesa el puente de los Diecisiete Arcos.
 faq:
   - q: ¿Cómo se llega al Palacio de Verano en metro?
-    a: Toma la Línea 4 hasta la Estación Beigongmen para la Puerta Norte del Palacio, o hasta la Estación Xiyuan para la Nueva Puerta del Palacio de Verano. Ambas te dejan a poca distancia caminando de una entrada.
+    a: 'La línea 4 llega a dos puertas: baje en Xiyuan para la Puerta Este o en Beigongmen para la Puerta Norte. La línea Xijiao para en la Puerta Oeste.'
   - q: ¿Cuánto tiempo debo calcular para la visita?
-    a: Calcula entre 3 y 4 horas para ver lo esencial (el Corredor Largo, la Colina de la Longevidad y el Lago Kunming), o un día completo si quieres recorrer toda la orilla del lago y visitar los templos y jardines más pequeños.
+    a: De tres a cuatro horas para el Corredor Largo, la Colina de la Longevidad y parte de la orilla. Si además quiere rodear el lago a pie, reserve casi todo el día.
   - q: ¿Cuál es el mejor momento para evitar las multitudes?
-    a: Ve justo a la hora de apertura por la mañana, o después de las 3pm. Es un lugar muy popular y muy visitado, así que el mediodía y los fines de semana registran el mayor tráfico, sobre todo cerca de la Puerta Este.
+    a: Entre semana, a la hora de apertura. Evite el lunes, salvo que solo quiera pasear por el parque, porque la torre y las demás zonas de pago están cerradas.
   - q: ¿Necesito reservar entradas con antelación?
-    a: 'No es estrictamente obligatorio, pero sí muy recomendable: resérvalas a través del canal oficial de venta de entradas o de una aplicación de confianza para evitar la fila de acceso, especialmente en temporada alta de primavera y otoño.'
+    a: Puede reservar entre uno y siete días antes en la cuenta de WeChat del parque (颐和园) o comprar la entrada en la ventanilla de servicios, junto a la puerta. En ambos casos necesita el pasaporte. La entrada combinada incluye las zonas de pago del interior.
   - q: ¿Qué más hay cerca?
-    a: Las ruinas del Antiguo Palacio de Verano (Yuanmingyuan) están a poca distancia y combinan bien con una visita al Palacio de Verano, y los campus de la Universidad de Pekín y la Universidad de Tsinghua también quedan cerca, en el distrito de Haidian.
+    a: Las ruinas del Antiguo Palacio de Verano (Yuanmingyuan) están a una parada de Xiyuan en la línea 4. Los dos juntos llenan un día entero.
 ---
 
-Antes de entender nada de su historia, ya se percibe la magnitud del lugar. Tras cruzar la Puerta Este del Palacio, la multitud avanza por una sucesión de patios —las antiguas salas de recepción de la Emperatriz Viuda Cixi, todas en madera oscura y columnas rojas— y entonces el camino se abre hacia el Lago Kunming, y de golpe toda la lógica del Palacio de Verano se revela: la colina a un lado, el agua al otro, y 300 acres de pabellones, puentes y galerías cubiertas entrelazados entre ambos.
+Pasada la Puerta Este se suceden los patios y los salones de madera oscura, y de pronto aparece el agua. El lago Kunming ocupa tres cuartas partes del Palacio de Verano. La colina, la torre, el corredor pintado y el largo puente de piedra están dispuestos a su alrededor.
 
-## Por qué ir
+## Cómo nació
 
-Se trata de un escapismo imperial construido a una escala verdaderamente enorme. La corte Qing lo usaba como refugio de la formalidad de la Ciudad Prohibida, y todo aquí fue diseñado para sentirse menos como un palacio y más como un paraíso construido: paisajes prestados del Lago del Oeste de Hangzhou, colinas artificiales hechas con el lodo dragado del lago, templos apilados por la ladera de modo que, vistos desde el agua, forman una sola silueta imponente.
+El emperador Qianlong mandó crear el jardín en 1750, pensando en el lago del Oeste de Hangzhou. Casi todo ardió en 1860, durante la segunda guerra del Opio. La emperatriz viuda Cixi lo hizo reconstruir en la década de 1880, y entonces recibió su nombre actual, Yiheyuan. La Unesco lo declaró Patrimonio de la Humanidad en 1998. Tiene unos tres kilómetros cuadrados, más de lo que se puede ver en una mañana, así que elija el recorrido antes de entrar.
 
-La UNESCO lo reconoce como una obra maestra del diseño paisajístico chino, y hasta en una tarde abarrotada se nota por qué: las líneas de visión están calculadas al detalle, y cada giro del Corredor Largo enmarca una vista distinta del lago.
+## Por qué puerta entrar
 
-## Cómo llegar
-
-La forma más sencilla es tomar el metro hasta la Estación Beigongmen, en la Línea 4, que te deja justo en la Puerta Norte del Palacio. La Estación Xiyuan, también en la Línea 4, queda a poca distancia caminando de la Nueva Puerta del Palacio de Verano, ideal si prefieres empezar por el lado oeste y recorrer el lago en ese sentido.
-
-Los taxis y las aplicaciones de transporte también funcionan bien aquí, pero el tráfico de bajada de pasajeros cerca de la Puerta Este se congestiona los fines de semana, así que el metro suele ser más rápido.
-
-Sea cual sea tu forma de llegar, usa calzado cómodo para caminar bastante: el recinto es tan extenso que un recorrido de una puerta a otra puede sumar fácilmente entre 4 y 5 km.
+- **Puerta Este** (东宫门): estación Xiyuan, línea 4. Es la antigua entrada principal, la más cercana a los salones de la corte y al Corredor Largo.
+- **Puerta Norte** (北宫门): estación Beigongmen, línea 4. La calle Suzhou está nada más entrar.
+- **Puerta Oeste** (西门): estación Yiheyuanximen, línea Xijiao, al otro lado del lago.
+- **Puerta Xinjian** (新建宫门): en la orilla este, la más cercana al puente de los Diecisiete Arcos.
 
 ## Qué ver
 
-Empieza por el Corredor Largo, la galería cubierta de 728 metros pintada con miles de escenas individuales de la literatura, la mitología y los paisajes chinos; vale la pena recorrerlo despacio en lugar de cruzarlo a paso rápido. Desde su extremo oeste, el camino sube por la Colina de la Longevidad hasta la Torre del Incienso Búdico, la estructura más alta del palacio y el mejor mirador sobre el Lago Kunming y, en los días despejados, sobre las colinas que se extienden más allá de la ciudad.
+- **Corredor Largo** (长廊): una galería cubierta de 728 metros por la orilla norte, con más de 14.000 pinturas en las vigas.
+- **Torre del Incienso Budista** (佛香阁): desde el centro del corredor, unas escaleras empinadas suben por la Colina de la Longevidad hasta esta torre, con vistas al lago.
+- **Barco de Mármol** (石舫): en el extremo oeste del corredor. Solo el casco es de piedra. Las dos cubiertas son de madera, pintada para que parezca mármol.
+- **Calle Suzhou** (苏州街): una hilera de tiendas junto al agua donde la corte jugaba a ir al mercado, con eunucos y criadas en el papel de tenderos y clientes. Reabrió en noviembre de 2026 tras dos años de restauración.
+- **Puente de los Diecisiete Arcos** (十七孔桥): 150 metros de piedra que llevan a la isla del Lago Sur.
 
-Junto al lago, no te pierdas el Barco de Mármol, un pabellón de dos pisos tallado en piedra que, célebremente, nunca navegó a ningún sitio, ni el Puente de los Diecisiete Arcos, que conecta la orilla este con la Isla del Lago Sur: en ciertas tardes de otoño, sus arcos se alinean con la puesta de sol, un detalle que los fotógrafos persiguen año tras año.
+## Horarios
 
-En los meses más cálidos también puedes cruzar el lago en barco en lugar de recorrer toda la orilla a pie, lo que ahorra tiempo y piernas.
+El parque y las zonas de pago del interior tienen horarios distintos.
+
+- **Parque, de abril a octubre:** de 6:00 a 20:00, último acceso a las 19:00
+- **Parque, de noviembre a marzo:** de 6:30 a 19:00, último acceso a las 18:00
+- **Zonas de pago, de abril a octubre:** de 8:00 a 18:00, último acceso a las 17:30
+- **Zonas de pago, de noviembre a marzo:** de 8:30 a 17:00, último acceso a las 16:30
+
+Las zonas de pago son la Torre del Incienso Budista, el Jardín de la Virtud y la Armonía, el museo y la calle Suzhou. Cierran los lunes, salvo festivos.
+
+## Entradas
+
+Reserve entre uno y siete días antes en la cuenta de WeChat del parque (颐和园) o compre la entrada en la ventanilla de servicios, junto a la puerta. En ambos casos lleve el pasaporte. La entrada combinada vale para el parque y las zonas de pago. Con la entrada sencilla, cada zona se paga aparte una vez dentro.
 
 ## Cuándo ir
 
-La primavera (abril-mayo) y el otoño (septiembre-octubre) ofrecen un clima templado y la luz más clara para fotografiar, y el otoño suma además el color de los arces y ginkgos del palacio. El verano es caluroso y húmedo, y coincide además con la temporada alta de viajes domésticos, por lo que los patios cercanos a la Puerta Este pueden sentirse realmente abarrotados ya a media mañana.
+Abril, mayo, septiembre y octubre son los meses más suaves. Vaya entre semana, a la hora de apertura, antes de que los grupos llenen los patios de la Puerta Este.
 
-El invierno es tranquilo y frío, pero el Lago Kunming congelado —a veces habilitado para patinar sobre hielo— tiene un atractivo austero muy particular que la mayoría de los visitantes extranjeros nunca llega a ver.
+El invierno tiene dos cosas que no tiene el verano. De finales de noviembre a mediados de enero, el sol se pone tan bajo que atraviesa los diecisiete arcos del puente y tiñe de dorado sus paredes interiores. Los veinte días anteriores y posteriores al solsticio de invierno son los más seguros. Acuden muchos fotógrafos, así que colóquese en la orilla noroeste del puente bastante antes de la puesta de sol.
 
-## Cómo visitarlo como un local
+Cuando el hielo es lo bastante grueso, una parte del lago se abre para pasear en sillas-trineo y bicicletas sobre hielo. En 2026 fue del 17 de enero a principios de febrero.
 
-Este es uno de los lugares más visitados de Pekín, no un rincón por descubrir, así que conviene planear en función de las multitudes en lugar de esperar evitarlas por completo. Procura estar en una puerta justo a la hora de apertura, o llega después de las 3pm, cuando los grupos turísticos empiezan a disminuir. Compra tu entrada con antelación a través del mini-programa oficial de WeChat del Palacio de Verano o de una aplicación de reservas confiable, en lugar de hacer fila en la puerta: los boletos combinados que incluyen la Torre del Incienso Búdico y otros sitios cuestan un poco más, pero te ahorran una segunda fila más adelante.
+## Un recorrido de medio día
 
-El efectivo apenas se usa ya; lo habitual es pagar con móvil (Alipay/WeChat Pay) o con tarjeta, y no se espera propina en ningún punto del recinto. Si solo dispones de medio día, entra por la Puerta Este, recorre el Corredor Largo y la Colina de la Longevidad, y sal por la Puerta Norte del Palacio hacia la estación Beigongmen en lugar de desandar el camino: es el flujo natural y menos concurrido para recorrer el sitio, y así es como la mayoría de los visitantes habituales organiza su ruta.
+Entre por la Puerta Este y siga los salones de la corte hasta el Corredor Largo. Suba a la torre, baje al Barco de Mármol y rodee la colina por detrás hasta la calle Suzhou para salir por la Puerta Norte. Terminará en otra estación, sin tener que volver sobre sus pasos. En una tarde de invierno, hágalo al revés y acabe en el puente, cerca de la Puerta Xinjian.

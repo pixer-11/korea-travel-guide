@@ -13,11 +13,11 @@ faq:
   - q: How long should I allow for the palaces, the Temple of Heaven and Wangfujing Bookstore?
     a: Allow about three hours for the Forbidden City, three and a half for the Summer Palace, and two and a half each for Prince Gong Mansion and the Temple of Heaven. An hour is enough for a browse at Wangfujing Bookstore.
   - q: What's the best time of day to visit the busiest sites?
-    a: Start early at the Forbidden City, Jingshan Park and the Summer Palace on successive mornings. The paths at Jingshan get particularly busy around midday at weekends. Expect company at the Temple of Heaven in the afternoon.
+    a: Start early at the Forbidden City, Jingshan Park and the Summer Palace on successive mornings. The paths at Jingshan get particularly busy around midday at weekends. Expect company at the Temple of Heaven in the afternoon, and in winter get there by mid-afternoon, because the halls shut early.
   - q: What should I do if the weather turns bad?
     a: Check the plan for the day to see if there’s an indoor visit you can swap in. If you can, save the outdoor deck at the Central Radio & TV Tower for a clear afternoon.
   - q: Which tickets should I book in advance?
-    a: Book the Forbidden City online before you go. Tickets go on sale a week ahead, visitor numbers are limited, and none are sold on the day. Don’t let day one fall on a Monday, unless it’s a public holiday. The Lama Temple also sells its tickets ahead, through its WeChat account. Jingshan Park needs no booking. Buy at the gate with your passport.
+    a: Book the Forbidden City online before you go. Tickets go on sale a week ahead, visitor numbers are limited, and none are sold on the day. Prince Gong Mansion sells online only, and the Lama Temple sells ahead through its WeChat account. The National Museum is free but needs a booked slot. Jingshan Park needs no booking. Buy at the gate with your passport. Start between Tuesday and Friday, so that none of your days is a Monday. The Forbidden City, Prince Gong Mansion, the tower at the Summer Palace and the halls at the Temple of Heaven are all shut on an ordinary Monday.
   - q: Where does the Great Wall fit in?
     a: Give it a day of its own. Mutianyu, a long restored stretch, is about 70 km from the centre, an hour and a half away by taxi, and you’ll want three to four hours there. Add a fourth day or, if you only have three, swap it for day two.
 itinerary:

@@ -1,9 +1,6 @@
 ---
 title: 'Temple of Heaven: Beijing Travel Guide'
-description: >-
-  Give the Temple of Heaven at least two to three hours — its circular Hall of
-  Prayer for Good Harvests, the Echo Wall, and the surrounding cypress park are
-  all worth lingering in.
+description: The park around Beijing's Temple of Heaven opens at dawn, but the famous halls open at 8am and close on Mondays. Which ticket to buy, which gate to use and what to see in order.
 country: China
 region: Beijing
 category: attraction
@@ -27,74 +24,71 @@ gallery:
 place:
   id: ChIJ65H_GWBN8DURag4RO0UVLDc
   name: Temple of Heaven
-  address: 'Dongcheng, China, 100061'
+  address: Dongcheng, China, 100061
   rating: 4.7
   userRatingsTotal: 4499
   priceLevel: 4
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=3975575958149205610&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=3975575958149205610&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 39.8821803
   lng: 116.40660559999998
   phone: +86 10 6702 8866
-  openingHours:
-    - 'Monday: 6:00 AM – 9:00 PM'
-    - 'Tuesday: 6:00 AM – 9:00 PM'
-    - 'Wednesday: 6:00 AM – 9:00 PM'
-    - 'Thursday: 6:00 AM – 9:00 PM'
-    - 'Friday: 6:00 AM – 9:00 PM'
-    - 'Saturday: 6:00 AM – 9:00 PM'
-    - 'Sunday: 6:00 AM – 9:00 PM'
+  hoursOmitted: The park gates and the halls keep different hours, both change with the season, and the halls close on Mondays; the guide lists them.
 tags:
   - beijing
   - Temple of Heaven
-quickAnswer: >-
-  Give the Temple of Heaven at least two to three hours — its circular Hall of
-  Prayer for Good Harvests, the Echo Wall, and the surrounding cypress park are
-  all worth lingering in. Enter via the South Gate (nearest to the historic
-  axis) and go early, since tour buses fill the site by mid-morning. It's a
-  well-known, well-visited site rather than a hidden find, so plan around the
-  crowds rather than expecting solitude.
+quickAnswer: Give the Temple of Heaven two to three hours. The park opens early every day, but the Hall of Prayer for Good Harvests, the Echo Wall and the Circular Mound Altar open at 8am and are closed on Mondays except public holidays. Buy the combined ticket, bring your passport and take Line 5 to Tiantandongmen, by the East Gate.
 faq:
   - q: How do I get to the Temple of Heaven by subway?
-    a: Take Beijing Subway Line 5 to Tiantiandong Gate (Temple of Heaven East Gate) station, which lets you out right at the East Gate; Line 8 also serves the area nearby.
+    a: Take Line 5 to Tiantandongmen and leave by Exit A for the East Gate. Line 8 to Tianqiao, Exit C, brings you to the west side.
   - q: How much time should I plan for a visit?
-    a: Two to three hours covers the main axis (South Gate, Round Altar, Imperial Vault, Hall of Prayer for Good Harvests); add extra time if you want to sit in the surrounding park like local visitors do.
+    a: Two to three hours covers the Hall of Prayer, the Echo Wall and the Circular Mound Altar. Add another hour if you want to watch the morning life in the park.
   - q: Do I need a special ticket to enter the halls?
-    a: Yes, a park-only ticket exists but won't admit you to the inner monuments. Buy the combined ticket that includes the Hall of Prayer for Good Harvests, Echo Wall, and Round Altar.
+    a: Yes. The park ticket only covers the grounds. The combined ticket adds the Hall of Prayer, the Echo Wall and the Circular Mound Altar. If you have only the park ticket, you can still buy entry to the halls inside, unless the day's limit has been reached.
   - q: When is it least crowded?
-    a: Right at opening in the early morning, or after about 4pm, are calmest; tour groups tend to fill the site from mid-morning into early afternoon.
+    a: For the halls, 8am from Tuesday to Friday, just as they open. The park is at its liveliest before that, when the neighbours come to exercise.
   - q: What's nearby if I want to combine this with another sight?
-    a: The Temple of Heaven sits south of the Forbidden City and Tiananmen Square along Beijing's historic axis, making it easy to pair with a full day exploring central Dongcheng District.
+    a: The Temple of Heaven lies just east of Beijing's old central axis, with Qianmen, Tiananmen Square and the Forbidden City to the north of it. The Forbidden City is closed on Mondays too, so neither works well on a Monday.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-27'
+updatedDate: '2026-12-25'
 ---
 
-You feel the scale of the place before you understand its geometry. Walking north from the South Gate along the raised Danbi Bridge, really a long stone causeway rather than a bridge, the ground rises almost imperceptibly beneath you, lifting you toward heaven, at least symbolically, by the time you reach the inner altars. Cypress trees, some planted more than five centuries ago, close in on either side, their bark cracked and silvered, and the traffic noise of Dongcheng District falls away behind you.
+Early in the morning the park belongs to the neighbours. They practise tai chi under the cypresses, kick shuttlecocks and sing, and near the East Gate men well past retirement do handstands on the parallel bars. The blue-roofed hall in the middle is still locked. The Temple of Heaven is both a park and a monument, and the two open at different times.
 
-## Why go
+## What it was for
 
-Built in 1420 during the Yongle Emperor's reign, the Temple of Heaven isn't a single building but a complex of altars where Ming and Qing emperors came each winter to perform rites for good harvests. Its defining structure, the Hall of Prayer for Good Harvests, is instantly recognizable: a triple-eaved circular hall in indigo blue, gold, and deep red, built entirely without a single nail, timber joinery holds the whole thing together.
+Ming and Qing emperors came here to make sacrifices to heaven and to pray for a good harvest. The grounds cover 273 hectares, and the plan spells out what people believed: the northern end is rounded, because heaven was round, and the southern end is square, like the earth. It became a public park in 1918.
 
-The circular-versus-square design running through the complex is deliberate: round represents heaven, square represents earth, and the whole site is a physical expression of that cosmology, distinct from the rectilinear symmetry of the Forbidden City.
+## What to see, from north to south
+
+- **Hall of Prayer for Good Harvests** (祈年殿): a round hall 38 metres high under three blue roofs. It dates from 1420, was struck by lightning and burned down in 1889, and was rebuilt to the old design. The four pillars in the centre stand for the seasons, the twelve around them for the months, and the outer twelve for the two-hour periods that made up a day in old China.
+- **Danbi Bridge** (丹陛桥): not a bridge but a long raised causeway that joins the two groups of buildings.
+- **Echo Wall** (回音壁): the round wall about the Imperial Vault of Heaven (皇穹宇), where the sacred tablets were kept. Speak softly along the wall and someone at the far end can hear you, as long as the courtyard is quiet.
+- **Circular Mound Altar** (圜丘): an open terrace of white marble where the emperor made his sacrifice at the winter solstice. The slabs, steps and railings come in nines or multiples of nine, the number of heaven.
+
+## Opening hours
+
+- **Park, April to October:** 6am to 10pm, last entry 9pm
+- **Park, November to March:** 6:30am to 10pm, last entry 9pm
+- **Halls and altar, April to October:** 8am to 6pm, last entry 5:30pm
+- **Halls and altar, November to March:** 8am to 5pm, last entry 4:30pm
+
+The halls and the altar are closed on Mondays, except on public holidays. In summer 2026 they opened on Mondays as well, and went back to closing from 1 September.
+
+## Tickets
+
+There are two kinds. The park ticket lets you walk the grounds. The combined ticket adds the Hall of Prayer, the Echo Wall and the Circular Mound Altar, and on a first visit that's the one you want.
+
+You can book one to seven days ahead with your passport on the park's WeChat account (天坛), or buy at the ticket office. Keep the passport on you, because it is checked together with the ticket code.
 
 ## Getting there
 
-The temple sits in Dongcheng District, south of the city center. Take Beijing Subway Line 5 to Tiantiandong Gate (Temple of Heaven East Gate) station, which puts you right at the East Gate. Line 8 also stops nearby. Most first-time visitors prefer entering through the South Gate to walk the historic north-south axis in its intended order (Round Altar, Imperial Vault of Heaven, Danbi Bridge, then the Hall of Prayer for Good Harvests), but any of the four gates (north, south, east, west) gets you into the park itself.
+- **East Gate:** Tiantandongmen station, Line 5, Exit A
+- **West side:** Tianqiao station, Line 8, Exit C
 
-## What to see and hear
-
-Inside the Imperial Vault of Heaven courtyard, find the Echo Wall, a smooth circular enclosure where a whisper against the stone is said to carry clearly to someone standing on the opposite side, a quirk of the wall's curvature rather than any mystical acoustics. Nearby, the Triple Sound Stones produce a distinct echo when you clap or speak from specific spots on the steps; locals test it constantly, so don't be surprised by a small crowd doing the same.
-
-The Round Altar itself, a three-tiered marble platform, is where the emperor once stood at the winter solstice to pray for good harvests. Beyond the monuments, the surrounding park, technically Tiantan Park, is where the complex earns its "popular park" reputation: retirees practicing tai chi, groups playing cards or Chinese chess under the cypresses, and choirs singing revolutionary-era songs in the open air, especially on weekend mornings.
+From the East Gate a covered corridor leads to the Hall of Prayer. From there, walk south along Danbi Bridge to the Echo Wall and the Circular Mound Altar, then go out by the South Gate. To follow the emperors, do it the other way round: take a taxi to the South Gate and finish at the great hall.
 
 ## When to go
 
-Early morning, shortly after opening, is calmest. This is also when the park's social life is most visible, since that's when local residents come to exercise. Spring (April–May) and autumn (September–October) bring mild temperatures and clearer skies; summer is hot and humid, winter is dry and cold but atmospheric, with fewer crowds around the marble terraces. Budget two to three hours minimum; add another hour if you want to sit in the park itself rather than just tour the monuments.
-
-## How to visit like a local
-
-Buy your ticket in advance if possible, a combined ticket covers entry to the park and the inner sites (Hall of Prayer, Echo Wall, Round Altar), while a cheaper park-only ticket exists but won't get you into the main halls, which trips up a lot of first-timers. Payment on-site and at nearby vendors is almost entirely by mobile apps (Alipay or WeChat Pay) these days, so have one set up before you arrive rather than relying on cash.
-
-This is a well-visited, well-known landmark rather than an under-the-radar spot, so the real local skill is timing: arrive right at opening or after 4pm to avoid the tour-group crush that peaks midmorning through early afternoon. Keep your voice low inside the halls, this remains an active place of cultural and quasi-religious significance, not just a photo backdrop. Wear comfortable shoes for the walk between gates; the complex is larger than it looks on a map, and the distance from South Gate to North Gate alone is close to a kilometer.
+Be at the East Gate an hour before the halls open and you get both halves of the place: first the exercise and the singing, then the Hall of Prayer before the tour groups arrive. Spring and autumn are the most comfortable. Winter is cold and dry, but the solstice was the great day here, and the white marble suits the light.

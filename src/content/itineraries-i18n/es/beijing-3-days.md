@@ -2,7 +2,7 @@
 lang: es
 slug: beijing-3-days
 sourceHash: c74c784f9f22bf0552b9a466f215608902251ed6
-sourceText: bbf9f162eb618958c6913f0f3c90e74741375670
+sourceText: 5dcd29b34915fc305f836ab39ac0ce9752483137
 title: 'Pekín en 3 días: la Ciudad Prohibida, el parque Jingshan, el Palacio de Verano y más'
 description: Dedique tres días en Pekín a recorrer la Ciudad Prohibida, curiosear en los anticuarios de Liulichang y explorar los jardines de la Mansión del Príncipe Gong y del Palacio de Verano. Termine el viaje entre los cipreses y altares del Templo del Cielo.
 quickAnswer: Pase la primera mañana en la Ciudad Prohibida y la tarde en la librería Wangfujing y las tiendas de Liulichang. El segundo día, suba a la colina del parque Jingshan y recorra la Mansión del Príncipe Gong antes de visitar la Torre Central de Radio y Televisión por la tarde. El tercero, dedique la mañana al Palacio de Verano y la tarde al Templo de los Lamas y al Templo del Cielo.
@@ -12,11 +12,11 @@ faq:
   - q: ¿Cuánto tiempo necesito para visitar los palacios, el Templo del Cielo y la librería Wangfujing?
     a: Reserve unas tres horas para la Ciudad Prohibida y tres y media para el Palacio de Verano. Dedique dos horas y media a la Mansión del Príncipe Gong y lo mismo al Templo del Cielo. Una hora basta para curiosear en la librería Wangfujing.
   - q: ¿Cuál es el mejor momento del día para visitar los lugares más concurridos?
-    a: Madrugue para visitar la Ciudad Prohibida el primer día, el parque Jingshan el segundo y el Palacio de Verano el tercero. Los senderos de Jingshan se llenan especialmente al mediodía los fines de semana. También encontrará bastante gente en el Templo del Cielo por la tarde.
+    a: Madrugue para visitar la Ciudad Prohibida el primer día, el parque Jingshan el segundo y el Palacio de Verano el tercero. Los senderos de Jingshan se llenan especialmente al mediodía los fines de semana. También encontrará bastante gente en el Templo del Cielo por la tarde y, en invierno, conviene llegar pronto, porque los salones cierran antes.
   - q: ¿Qué puedo hacer si empeora el tiempo?
     a: Consulte el plan del día para ver si puede cambiar alguna visita por otra bajo techo. Si puede, deje el mirador exterior de la Torre Central de Radio y Televisión para una tarde despejada.
   - q: ¿Qué entradas conviene reservar con antelación?
-    a: Reserve por internet la entrada a la Ciudad Prohibida. Sale a la venta una semana antes, el número de visitantes por día es limitado y no se venden entradas el mismo día. Evite que el primer día caiga en lunes, salvo que sea festivo. El Templo de los Lamas también vende sus entradas con antelación, en su cuenta de WeChat. Para el parque Jingshan no hace falta reservar. Compre la entrada en la puerta con el pasaporte.
+    a: Reserve por internet la entrada a la Ciudad Prohibida. Sale a la venta una semana antes, el número de visitantes por día es limitado y no se venden entradas el mismo día. La Mansión del Príncipe Gong solo vende por internet, y el Templo de los Lamas vende con antelación en su cuenta de WeChat. El Museo Nacional es gratuito, pero hay que reservar una franja horaria. Para el parque Jingshan no hace falta reservar. Compre la entrada en la puerta con el pasaporte. Empiece el viaje entre martes y viernes, para que ninguno de los días sea lunes. La Ciudad Prohibida, la Mansión del Príncipe Gong, la torre del Palacio de Verano y los salones del Templo del Cielo no abren los lunes, salvo festivos.
   - q: ¿Dónde encaja la Gran Muralla?
     a: Resérvele un día entero. El largo tramo restaurado de Mutianyu está a unos 70 km del centro, a una hora y media en taxi, y allí querrá pasar tres o cuatro horas. Añada un cuarto día o, si solo tiene tres, sustituya el segundo.
 days:

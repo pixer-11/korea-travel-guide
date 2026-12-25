@@ -1,10 +1,6 @@
 ---
 title: 'Prince Gong Mansion: Beijing Travel Guide'
-description: >-
-  Prince Gong Mansion (Gong Wang Fu), in Beijing's Xicheng District near
-  Shichahai Lake, is the best-preserved Qing-dynasty princely residence open to
-  the public — a sprawl of courtyards, painted corridors, and a walled garden
-  built in 1777.
+description: Prince Gong Mansion (Gong Wang Fu) is the best-preserved princely home of the Qing dynasty. How to book with a passport, which day it closes, and what to look for in the garden.
 country: China
 region: Beijing
 category: attraction
@@ -18,83 +14,73 @@ heroImage:
 place:
   id: ChIJK79axgNT8DUR9abD10lFx24
   name: Prince Gong Mansion
-  address: '17 Qian Hai Xi Jie, Xi Cheng Qu, Bei Jing Shi, China, 100035'
+  address: 17 Qian Hai Xi Jie, Xi Cheng Qu, Bei Jing Shi, China, 100035
   rating: 4.4
   userRatingsTotal: 1089
   priceLevel: 1
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=7982425047992346357&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=7982425047992346357&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 39.935773999999995
   lng: 116.386407
   phone: +86 10 8328 8149
+  openingHours:
+    - 'Monday: Closed'
+    - 'Tuesday: 8:30 AM – 5:00 PM'
+    - 'Wednesday: 8:30 AM – 5:00 PM'
+    - 'Thursday: 8:30 AM – 5:00 PM'
+    - 'Friday: 8:30 AM – 5:00 PM'
+    - 'Saturday: 8:30 AM – 5:00 PM'
+    - 'Sunday: 8:30 AM – 5:00 PM'
+  hoursSource: https://www.pgm.org.cn/pgm/daolan/daolan.shtml
 tags:
   - beijing
   - top attraction
-quickAnswer: >-
-  Prince Gong Mansion (Gong Wang Fu), in Beijing's Xicheng District near
-  Shichahai Lake, is the best-preserved Qing-dynasty princely residence open to
-  the public — a sprawl of courtyards, painted corridors, and a walled garden
-  built in 1777. Budget two to three hours, arrive right at opening to have the
-  garden's rockery paths to yourself, and combine it with a stroll around
-  Houhai/Shichahai afterward. It's rated 4.4 from over a thousand reviews yet
-  still feels uncrowded compared to the Forbidden City.
+quickAnswer: Prince Gong Mansion (Gong Wang Fu, officially Prince Kung's Palace Museum) is the best-preserved princely residence of the Qing dynasty, with a walled garden behind it. Tickets are sold online only, from ten days ahead, and you need the passport you booked with. It is open from 8:30am to 5pm, with last entry at 4:10pm, and closed on Mondays except public holidays. Allow two to three hours.
 faq:
   - q: How do I get to Prince Gong Mansion by subway?
-    a: >-
-      Take Line 4 or Line 6 to Ping'anli Station, or Line 6 to Beihai North
-      Station, then walk 15–20 minutes east through the hutongs to 17 Qian Hai
-      Xi Jie in Xicheng District.
+    a: Take Line 6 to Beihai North (Beihaibei) and leave by Exit B. Gate 1 is 200 to 300 metres north of the station, along Sanzuoqiao Hutong or Longtoujing Street.
   - q: How much time should I budget for a visit?
-    a: >-
-      Plan on two to three hours to see both the residential courtyards and the
-      walled garden without rushing.
+    a: Two to three hours covers the courtyards and the garden. The museum's own suggested routes take one hour, two hours or half a day.
   - q: When is the best time to visit to avoid crowds?
-    a: >-
-      Go right at opening on a weekday — tour groups typically arrive
-      mid-morning, and the garden's narrow paths get congested quickly once they
-      do.
+    a: Tuesday to Friday at 8:30am, as it opens. It is closed on Mondays, unless the Monday is a public holiday.
   - q: Is Prince Gong Mansion worth it compared to the Forbidden City?
-    a: >-
-      It offers a different, quieter experience focused on how Qing nobility
-      actually lived, including a real private garden — a good complement to,
-      not a replacement for, the Forbidden City.
+    a: They show different things. The Forbidden City is where the emperor ruled; this is how a prince lived, with a private garden and a theatre of his own. At two to three hours, it fits into the same trip.
   - q: What's nearby after visiting?
-    a: >-
-      Shichahai Lake and the Houhai bar/restaurant district are a short walk
-      east, making it easy to pair the mansion with a lakeside stroll or meal.
+    a: Beihai Park has a gate beside the same metro station, and the Shichahai lakes are a short walk away. The old halls inside Beihai Park are closed on Mondays.
 aiGenerated: true
-updatedDate: '2026-11-27'
+updatedDate: '2026-12-25'
 ---
 
-You reach it down a narrow hutong west of Shichahai Lake, where the traffic noise drops away and grey brick walls close in on either side. There's no dome, no golden roofline visible from the street, just a modest gate with stone lions, easy to walk past if you didn't know what was behind it. That's part of what makes Prince Gong Mansion different from Beijing's headline sights: it doesn't announce itself.
+From the street there is only a grey wall. Behind it are three rows of courtyards with painted beams, a two-storey building said to have ninety-nine and a half rooms, and a garden with its own theatre. It was built for a man who had grown rich too fast.
 
-## Why go
+## Who lived here
 
-Built in 1777, this is the largest and most intact princely residence surviving from the Qing dynasty, later home to Prince Gong, brother of the Xianfeng Emperor and one of the most powerful political figures of the late 1800s. The complex is really two experiences in one: a formal residential compound of courtyard after courtyard, grey-tiled and symmetrical, and, through a moon gate, a private garden of twisting corridors, a rockery hill, a theatre pavilion, and a pond edged with willow.
+Heshen, the Qianlong Emperor's favourite official, had the house built around 1777. Qianlong died in 1799. His son, the Jiaqing Emperor, had Heshen put to death and took everything he owned, this house included. In the 1850s the Xianfeng Emperor gave it to his brother Yixin, known as Prince Gong, and the name stayed. Later it was a university campus. The garden opened to visitors in 1988, and today the whole estate is a museum. Its official English name is Prince Kung's Palace Museum, which helps when you look for tickets.
 
-Local legend (unverifiable but endlessly repeated by guides) ties the mansion to the novel "Dream of the Red Chamber," and some believe its garden inspired the book's fictional Grand View Garden. Whether or not that's true, walking the covered walkways with their painted beams, you get a rare sense of how Qing nobility actually lived, at a scale the Forbidden City's public halls never show you.
+## Tickets
+
+Everyone has to buy online first, in their own name, on the museum's website or its WeChat account (恭王府博物馆). Sales open at 8pm, ten days before the visit, and each passport buys one ticket a day.
+
+Choose passport as the document type. On the day, show that passport at the Comprehensive Service Desk (综合服务处) to get your entry slip. If your day is sold out, look again later, because returned tickets go back on sale. Same-day sales stop at 4pm.
 
 ## Getting there
 
-The mansion sits at 17 Qian Hai Xi Jie in Xicheng District, on the western shore of Qianhai (the southern part of Shichahai Lake). The easiest approach is by subway to Ping'anli Station (Line 4 or Line 6) or Beihai North (Line 6), then a 15–20 minute walk east through the hutongs, part of the appeal is getting slightly lost among the courtyard homes on the way in.
+Take metro Line 6 to Beihai North (北海北) and leave by Exit B. Gate 1 is 200 metres up Sanzuoqiao Hutong, or 300 metres along Longtoujing Street. There is very little parking nearby, and the museum itself recommends public transport.
 
-Cycling or a short taxi ride from Houhai's bar street is also common, since the surrounding lanes are narrow and better suited to bikes than cars.
+## What to see
 
-## What to see and do
-
-Give yourself two to three hours. Start in the residential section, the reception halls and courtyards laid out on a strict north-south axis, before crossing into the garden, which is the real highlight. Look for the Grotto of Secret Clouds, an artificial rock cave at the garden's western edge, and the small stage where opera performances were once staged for the family.
-
-Many visitors rent an audio guide or join one of the docent-led walks near the entrance, useful given how little English signage there is. Budget-friendly by international museum standards, the mansion is priced modestly for entry, though it's worth checking current ticket costs and hours before you go, since these do shift seasonally.
+- **Xijin Studio** (锡晋斋), on the western side of the residence: the beams and pillars are nanmu, a prized timber, and the carved partitions recall a hall in the Forbidden City.
+- **The rear building** (后罩楼): a long two-storey range that closes off the residence. The garden begins on the other side.
+- **The Western Gate** (西洋门), the main way into the garden: European columns, vases and flowers carved on a Chinese gateway.
+- **The "Fu" stone** (福字碑): in a cave under the garden's rockery, a slab with the character for good fortune, taken from the Kangxi Emperor's own brushwork. He seldom wrote inscriptions, and in China this one is called the first "fu" under heaven.
+- **The Grand Theatre** (大戏楼): one of the few enclosed theatres left from the Qing dynasty, built entirely of wood. Wisteria is painted all over the interior, so the audience seems to sit under a trellis.
 
 ## When to go
 
-Spring (April–May) and autumn (September–October) are the most comfortable months, summer brings heat and higher humidity that makes the enclosed courtyards feel stuffy, and the garden's willows are bare in winter. Early morning, right at opening, is when the light angles nicely into the courtyards and the corridors are empty enough to actually appreciate the architecture rather than shuffle through it.
+The museum is open from 8:30am to 5pm, with last entry at 4:10pm. It is closed on Mondays, unless the Monday is a public holiday. The paths through the garden rocks are narrow, so the start of a weekday morning is the best time to walk them.
 
-## How to visit like a local
+Allow two to three hours. Guides and audio guides are available if you want the stories behind the rooms.
 
-This is a place where the calm is the point, so timing matters more than at Beijing's marquee sites. Arrive at or just after opening on a weekday if you can, tour buses tend to land here mid-morning, and the garden's narrow rockery paths bottleneck fast once a group arrives. Tickets are typically bought at the gate or via the mansion's official channels; cash and mobile payment (WeChat Pay/Alipay) are both standard across Beijing attractions, though international cards are less reliably accepted, so carry a backup.
+## Before or after
 
-There's no need to book a formal tour, independent visitors can simply follow the marked route through residence, then garden. The mistake most first-time visitors make is treating it as a quick photo stop on the way to Houhai's restaurants: rushing the garden section, where the real character of the place lives, in favor of the more Instagrammed front gate.
-
-Slow down instead, follow the covered corridor around the pond, and sit for a few minutes at the theatre pavilion. It's one of the few spots in central Beijing where you can hear birdsong over traffic. Afterward, the lakeside lanes of Shichahai make a natural next stop for tea or an early dinner.
+Beihai Park has a gate beside the same metro station, and the Shichahai lakes are a short walk away. If you also want to see Beihai's old halls, bear in mind that they close on Mondays too.
