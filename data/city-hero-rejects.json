@@ -470,5 +470,9 @@
  "Tashkent\u0001https://upload.wikimedia.org/wikipedia/commons/8/8d/Tashkent_Square_trams.jpg": {
   "reason": "Historical archival photo, not present-day view",
   "at": "2026-12-23T21:38:14.358Z"
+ },
+ "Olavarría\u0001https://upload.wikimedia.org/wikipedia/commons/e/e2/Fort%C3%ADn_Olavarr%C3%ADa_-_placita_al_lado_del_Jard%C3%ADn_de_Infantes_2.JPG": {
+  "reason": "Generic playground/yard, not representative city view",
+  "at": "2026-12-25T19:38:57.422Z"
  }
 }

@@ -13,6 +13,14 @@ eventVenue: Predio Sociedad Rural de Olavarría
 eventOffers:
   url: https://festivalolavarria.com.ar/page/compra
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/3/3e/Palmera_en_Fort%C3%ADn_Olavarr%C3%ADa_%28plantas_02_y_03%29_foto_01.JPG'
+  credit: 'Photo: RoRo / Wikimedia Commons (CC0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Palmera_en_Fort%C3%ADn_Olavarr%C3%ADa_(plantas_02_y_03)_foto_01.JPG'
+  focus:
+    x: 50
+    y: 50
 tags:
   - olavarría
   - event
