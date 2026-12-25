@@ -1,53 +1,65 @@
 ---
 lang: es
 slug: chuncheon-gangchon-rail-park
-srcHash: 'ad1916486e67'
+srcHash: '09052174605e'
 title: 'Gangchon Rail Park: Guía de viaje de Chuncheon'
-description: 'Gangchon Rail Park, en Sindong-myeon, a las afueras de Chuncheon, te permite pedalear en bicicletas sobre raíles de cuatro plazas por una antigua línea de tren, a través de túneles y sobre un puente de caballete con vistas al río: un recorrido de unos 40 a 50 minutos que cubre unos 8 km de ida (con traslado de vuelta en autobús).'
-quickAnswer: 'Gangchon Rail Park, en Sindong-myeon, a las afueras de Chuncheon, te permite pedalear en bicicletas sobre raíles de cuatro plazas por una antigua línea de tren, a través de túneles y sobre un puente de caballete con vistas al río: un recorrido de unos 40 a 50 minutos que cubre unos 8 km de ida (con traslado de vuelta en autobús). Abre todos los días de 9:00 a 17:30; ve un día de semana por la mañana, entre las 9 y las 11, para evitar las multitudes, ya que los fines de semana de 11:00 a 17:00 se llena mucho. Reserva tu horario de salida con antelación, por internet o por teléfono, especialmente si vas a visitarlo en fin de semana.'
+description: En Gangchon Rail Park, a las afueras de Chuncheon, se pedalean 6 km sobre los raíles de la antigua línea Gyeongchun, a través de túneles temáticos. Los últimos 2,5 km se hacen junto al río en un pequeño tren rojo, y se vuelve en un autobús gratuito. Horarios de salida, reglas de reserva y estación correcta.
+quickAnswer: Gangchon Rail Park ofrece bicicletas sobre raíles en la antigua línea Gyeongchun, con salida junto a la estación de Gimyujeong, a las afueras de Chuncheon. Se pedalean 6 km a través de cuatro túneles temáticos hasta un área de descanso, se recorren los últimos 2,5 km junto al río Bukhan en el Tren del Romance y se vuelve en un autobús gratuito. Las salidas son a horas fijas, de 9:00 a 17:30, con una más a las 18:30 los fines de semana y festivos de mayo a octubre. Reserve por internet al menos un día antes, llegue 20 minutos antes de la salida y calcule unas dos horas en total.
 faq:
   - q: ¿Cuánto dura el recorrido de Gangchon Rail Park?
-    a: La ruta en bicicleta sobre raíles tiene unos 8 km de ida y dura aproximadamente entre 40 y 50 minutos, seguida de un traslado en autobús de vuelta al punto de partida, así que hay que contar con alrededor de 1,5 a 2 horas en total, incluido el momento de subir al carrito.
+    a: Calcule unas dos horas. Los 6 km a pedales hasta el área de descanso llevan algo menos de una hora; allí se espera el Tren del Romance, se recorren en él otros 2,5 km y se vuelve en autobús. Además, hay que estar en el andén 20 minutos antes de la salida.
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
-    a: Los días de semana entre las 9 y las 11 de la mañana, justo después de que el parque abra a las 9:00 AM, son los más tranquilos. Los fines de semana de 11:00 a 17:00 son el momento con más gente, y conviene evitarlo si es posible.
+    a: Las dos primeras salidas de los días laborables, a las 9:00 y a las 10:00. Los fines de semana de 11:00 a 17:00 son el momento con más gente, y mayo y octubre son los meses de mayor demanda.
   - q: ¿Necesito reservar con antelación?
-    a: 'Sí: las salidas se organizan en horarios fijos que pueden agotarse, especialmente los fines de semana y durante la temporada de otoño con follaje, así que conviene reservar por internet o por teléfono antes de la visita.'
+    a: 'Sí. La reserva por internet se cierra el día anterior. El mismo día solo se venden en taquilla las plazas que queden, por orden de llegada. Una reserva no se puede cambiar de día ni de hora: hay que cancelarla y hacer otra.'
   - q: ¿Cómo se llega a Gangchon Rail Park desde Seúl?
-    a: Toma un tren regular de la línea Gyeongchun hasta la estación de Gimyujeong, a pocos minutos a pie de las bicicletas sobre raíles. El ITX-Cheongchun desde Yongsan o Cheongnyangni es más rápido, pero no para allí, así que cambia a un tren regular en Gangchon o Namchuncheon.
+    a: Tome un tren regular de la línea Gyeongchun hasta la estación de Gimyujeong, a pocos minutos a pie de las bicicletas sobre raíles. El ITX-Cheongchun desde Yongsan o Cheongnyangni es más rápido, pero no para allí, así que cambie a un tren regular en Gangchon o Namchuncheon.
   - q: ¿Qué más hay cerca?
-    a: El pueblo de Gangchon tiene cafeterías y restaurantes para almorzar después del recorrido, y los senderos ferroviarios y el paisaje junto al río de la zona son una manera fácil de prolongar la visita antes de volver al centro de Chuncheon.
+    a: La Aldea Literaria de Kim Yu-jeong, en el pueblo del escritor que da nombre a la estación, está a cinco minutos a pie del andén. El centro de Chuncheon, con sus restaurantes de dakgalbi, queda a un corto trayecto en tren.
 ---
 
-Lo primero que llama la atención al acercarse al andén de Gimyujeong-ro es la propia vía ferroviaria: postes de señalización oxidados y una vía de ancho estrecho que antes transportaba trenes de cercanías por las colinas de Gangwon-do, ahora equipada con hileras de carritos de pedales de cuatro plazas en tonos pastel. Este es Gangchon Rail Park, construido sobre un tramo en desuso de la línea Gyeongchun (Gyeongchun Line), y su atractivo es simple: te subes a una bicicleta sobre raíles, empujas y te deslizas por un paisaje de laderas cubiertas de pinos y la amplia y lenta curva del río Bukhan, sin volante ni esfuerzo físico real, ya que la vía se encarga de la mayor parte de la navegación por ti.
+A pesar del nombre, el recorrido no empieza en Gangchon. Sale de Gimyujeong, una parada más cerca de Chuncheon, y termina en la antigua estación de Gangchon, a orillas del río. Cuando los trenes entre Seúl y Chuncheon pasaron a una línea nueva en 2010, la vieja vía única que bordeaba el río Bukhan quedó sin uso, y este tramo se convirtió en un circuito de bicicletas sobre raíles.
 
-El recorrido en sí tiene casi 8 km de ida y dura entre 40 y 50 minutos, según cuánto pedalees frente a lo que te deje avanzar el impulso en los tramos de bajada. Pasas por un par de túneles poco iluminados, donde baja la temperatura y en algún carrito seguro que hay luces decorativas o un altavoz con música, para luego salir a un puente de caballete abierto con el río extendiéndose abajo y las colinas apiladas en capas hacia el horizonte.
+## Cómo es el recorrido
 
-Es este contraste —el túnel oscuro y después una repentina explosión de luz y agua— lo que la gente recuerda más. Al final del trayecto, un autobús de traslado te lleva de vuelta a la estación de salida, así que no tienes que pedalear en el regreso.
+Se sale en una bicicleta de dos o de cuatro plazas. Va encajada en los raíles, así que no hay que girar: todos pedalean y uno se ocupa del freno. Casi todo el trayecto es en suave bajada, y por eso lo hacen sin problema tanto abuelos como niños de siete años.
+
+Los primeros 6 km pasan junto a campos y atraviesan cuatro túneles, cada uno con su tema: hierba rosa muhly, pompas de jabón, la Vía Láctea y una discoteca con luces de colores y música a todo volumen. Después se deja la bicicleta en el área de descanso, donde puede comprar algo de picar mientras espera el Tren del Romance, un vagón rojo de grandes ventanas. Con él se hacen los últimos 2,5 km, el tramo con mejores vistas al río. Un autobús gratuito le lleva de vuelta al punto de partida.
+
+## Reservas: las reglas que suelen pillar por sorpresa
+
+- Las salidas son a las 9:00, 10:00, 11:00, 12:00, 13:30, 14:30, 15:30, 16:30 y 17:30. Los fines de semana y festivos de mayo a octubre hay una más, a las 18:30. El día de Seollal y el de Chuseok, la primera es a las 13:30.
+- No se puede reservar por internet para el mismo día. Las plazas que quedan se venden en taquilla por orden de llegada. La web del parque tiene versión en inglés.
+- La reserva no se puede cambiar de día, de hora ni de tipo de bicicleta. Se puede cancelar hasta una hora antes de la salida, pero cuanto más cerca esté, menos le devuelven.
+- Llegue al andén 20 minutos antes. Si pierde su turno, no hay reembolso.
+- Ni la lluvia ni la nieve detienen las bicicletas. Si es el parque el que suspende una salida por el mal tiempo, le devuelven todo.
+
+## Con niños, en silla de ruedas o con perro
+
+En principio no pueden subir niños menores de tres años. Si no queda más remedio, lleve un documento que acredite la edad, firme una declaración en la taquilla y sujete al niño en brazos.
+
+De marzo a noviembre, cinco de las salidas diarias tienen una bicicleta adaptada para silla de ruedas. Hay que reservarla por teléfono, en el 033-245-1000. El Tren del Romance tiene elevador, pero en el autobús la silla debe ir plegada.
+
+Tampoco se admiten perros por norma. El personal puede hacer una excepción si van en un transportín totalmente cerrado, sobre las rodillas. El recorrido de Gyeonggang, de la misma empresa, tiene una bicicleta pensada para ellos.
+
+## Compruebe que reserva el recorrido correcto
+
+La misma empresa tiene tres. Gyeonggang son 8 km de ida y vuelta desde una vieja estación rural que ha salido en varias películas coreanas. Gapyeong también son 8 km de ida y vuelta, cruza el río por un puente ferroviario y sus bicicletas llevan un motor que ayuda. Si quiere los túneles y el tren rojo, elija Gimyujeong.
 
 ## Cómo llegar
 
-Gangchon Rail Park se encuentra en Sindong-myeon, a poca distancia del centro de Chuncheon, a pocos minutos a pie de la estación de Gimyujeong, en la línea Gyeongchun. Los trenes ITX-Cheongchun que salen de Yongsan y Cheongnyangni, en Seúl, son más rápidos y tardan poco más de una hora, pero no paran en Gimyujeong, así que hay que cambiar a un tren regular en Gangchon o Namchuncheon. Muchos visitantes combinan la visita con una excursión de un día desde Seúl, usando el paseo en bicicleta sobre raíles como actividad principal antes de explorar el propio Chuncheon.
+Gangchon Rail Park está en Sindong-myeon, a las afueras de Chuncheon, a unos tres minutos a pie de la estación de Gimyujeong, en la línea Gyeongchun. Los trenes regulares que salen de Sangbong, en el este de Seúl, llegan sin transbordo. Los ITX-Cheongchun que salen de Yongsan y Cheongnyangni tardan poco más de una hora, pero no paran en Gimyujeong, así que cambie a un tren regular en Gangchon o Namchuncheon.
 
-Si llegas en el ITX hasta la estación de Gangchon (Gangchon Station), los taxis desde allí también son económicos y rápidos, y algunos visitantes alquilan bicicletas cerca para explorar después la zona circundante del sendero ferroviario de Gangchon.
-
-## Qué esperar en el lugar
-
-Los carritos tienen capacidad para dos o cuatro personas, y el esfuerzo requerido es mínimo: pedalear es opcional en los tramos llanos y de bajada, aunque conviene ayudar en cualquier pendiente de subida. Lleva ropa por capas si visitas el lugar en los meses más fríos, ya que los túneles son notablemente más frescos que el tramo al aire libre.
-
-Hay una pequeña zona de comida y aperitivos cerca del andén de salida, y las laderas de los alrededores cambian de color de forma llamativa según la estación: flores de cerezo en primavera, verde intenso en verano y un tramo especialmente vistoso de follaje rojo y dorado en otoño, que es cuando el parque recibe más visitantes.
+Si va en coche, busque el andén de Gimyujeong y no la estación de Gangchon, que queda a unos 7 km.
 
 ## Cuándo ir
 
-El parque atrae a un gran número de visitantes, y los fines de semana de 11:00 a 17:00 son sistemáticamente el tramo con más gente, con largas esperas para conseguir un horario de salida. Si puedes, ve un día de semana por la mañana, entre las 9 y las 11, justo después de la apertura, cuando el andén está mucho más tranquilo y puedes subir directamente a un carrito sin apenas cola.
+Entre semana, las bicicletas de las 9:00 y las 10:00 son las más tranquilas. Los fines de semana, el andén se llena sobre todo entre las 11:00 y las 17:00. Mayo y octubre son los meses de mayor demanda, así que reserve con mucha antelación.
 
-Los fines de semana de otoño son, con diferencia, el periodo más concurrido del año debido al follaje, así que si el color otoñal es tu principal motivo para ir, mejor planea una visita en día de semana.
+La hierba muhly del jardín que hay junto al andén se pone rosa en otoño. En invierno las bicicletas circulan como siempre, pero se pasa casi una hora al aire libre y en los túneles hace frío: lleve guantes.
 
-## Cómo visitarlo como un local
+## Antes y después
 
-Reserva tu horario de salida con antelación, por internet o por teléfono, en lugar de aparecer sin más y esperar tener plaza: las bicicletas sobre raíles salen en intervalos fijos durante todo el día, y los horarios más populares (sobre todo las mañanas de fin de semana y cualquier fin de semana de otoño) se agotan mucho antes de la apertura.
+Llegue con tiempo para hacerse una foto en el Book Wall, la estantería gigante que hay junto al andén, y compre algo de beber en la cafetería. Se puede subir comida y bebida a la bicicleta.
 
-Como se trata de una de las atracciones más visitadas de Chuncheon y no de un secreto local tranquilo, la mejor estrategia es la del momento: llega lo más temprano posible o dentro de las primeras dos horas en un día de semana para evitar la avalancha de 11:00 a 17:00 que suele llenar el andén los sábados y domingos.
-
-El pago y la reserva suelen gestionarse a través del sistema oficial de reservas del parque, así que confirma los precios y horarios disponibles antes de ir, en vez de asumir que habrá disponibilidad sin reserva. El error más común de los visitantes es tratar esto como un tranquilo tour en bicicleta que requiere pedalear de verdad; en realidad es un recorrido sobre una vía fija, así que viste lo que te resulte cómodo y no le den demasiada importancia al calzado o al equipo.
-
-Combina la visita con un almuerzo en Gangchon o un paseo junto al río después, ya que el recorrido en sí, de principio a fin, rara vez lleva más de un par de horas, incluido el traslado de vuelta.
+La estación lleva desde 2004 el nombre de Kim Yu-jeong, un autor de relatos de los años treinta originario de este pueblo. Su Aldea Literaria está a cinco minutos a pie. Para comer, siga hasta Chuncheon, la cuna del dakgalbi, pollo salteado en la propia mesa con salsa picante.
