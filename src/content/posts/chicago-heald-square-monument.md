@@ -40,33 +40,18 @@ quickAnswer: >-
   it into a walk along the river rather than making a separate trip.
 faq:
   - q: Where exactly is the Heald Square Monument?
-    a: >-
-      It's at East Wacker Drive and North Wabash Avenue in the Loop, on the
-      south side of the Chicago River at the foot of the Wabash Avenue Bridge.
-      Stay on upper Wacker, the street level. Lower Wacker runs underneath.
+    a: It's at East Wacker Drive and North Wabash Avenue in the Loop, on the south side of the Chicago River at the foot of the Wabash Avenue Bridge. Stay on upper Wacker, the street level. Lower Wacker runs underneath.
   - q: What's the nearest L station?
-    a: >-
-      State/Lake (Brown, Green, Orange, Pink and Purple Lines) is about a
-      five-minute walk south. Lake station on the Red Line is a few minutes
-      further.
+    a: Lake station on the Red Line, about a five-minute walk south. The elevated State/Lake station beside it is closed for rebuilding until 2029, so from the Brown, Green, Orange, Pink and Purple Lines get off at Clark/Lake or Washington/Wabash and walk five to seven minutes.
   - q: How long should I spend there?
-    a: >-
-      15 to 20 minutes covers the front, the Washington letter on the rear of
-      the pedestal and a few photos. Pair it with the Riverwalk or the Chicago
-      Architecture Center for a longer outing.
+    a: 15 to 20 minutes covers the front, the Washington letter on the rear of the pedestal and a few photos. Pair it with the Riverwalk or the Chicago Architecture Center for a longer outing.
   - q: Who does the statue show?
-    a: >-
-      George Washington with Robert Morris and Haym Salomon, two of the main
-      financiers of the American Revolution. Lorado Taft designed it, Leonard
-      Crunelle finished it, and it was dedicated in 1941.
+    a: George Washington with Robert Morris and Haym Salomon, two of the main financiers of the American Revolution. Lorado Taft designed it, Leonard Crunelle finished it, and it was dedicated in 1941.
   - q: What else is nearby?
-    a: >-
-      The Chicago Riverwalk is directly below. The Chicago Architecture Center,
-      the Wrigley Building, the Michigan Avenue Bridge and 35 East Wacker are
-      all within a few blocks.
+    a: The Chicago Riverwalk is directly below. The Chicago Architecture Center, the Wrigley Building, the Michigan Avenue Bridge and 35 East Wacker are all within a few blocks.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-27'
+updatedDate: '2026-12-25'
 ---
 
 ## Three men on a granite block
@@ -93,8 +78,8 @@ That's the letter declaring that the United States "gives to bigotry no sanction
 
 The monument is on the Loop side of the river, a short walk from several train lines.
 
-- **State/Lake station** (Brown, Green, Orange, Pink and Purple Lines): walk north on State or Wabash to the river, about five minutes.
-- **Lake station** (Red Line): same direction, a few minutes more.
+- **Lake station** (Red Line): walk north on State or Wabash to the river, about five minutes.
+- **Clark/Lake or Washington/Wabash** (Brown, Green, Orange, Pink and Purple Lines): five to seven minutes on foot. State/Lake, the elevated station that used to be the closest, has been closed for rebuilding since January 2026 and is due back in 2029.
 - **From the Magnificent Mile**: cross the Wabash Avenue Bridge southbound. The monument is waiting at the foot of it.
 - **From the Riverwalk**: take the stairs up to street level near Wabash.
 

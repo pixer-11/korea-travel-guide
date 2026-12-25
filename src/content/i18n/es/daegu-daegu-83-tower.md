@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: daegu-daegu-83-tower
-srcHash: '3c9e603a8450'
+srcHash: 'd2bbcdd78f7c'
 title: 'Torre Daegu 83: Guía de viaje'
 description: La Torre Daegu 83 es el mirador emblemático dentro del Parque Duryu, en el distrito de Dalseo, ideal para visitar al atardecer y disfrutar de vistas de la ciudad que se extienden hasta las montañas circundantes.
 quickAnswer: La Torre Daegu 83 es el mirador emblemático dentro del Parque Duryu (Duryu Park), en el distrito de Dalseo (Dalseo District), ideal para visitar al atardecer y disfrutar de vistas de la ciudad que se extienden hasta las montañas circundantes, combinándolo con un paseo nocturno por la zona de la fuente y el parque de atracciones. Calcula unas 2-3 horas, incluyendo el parque, y consulta los precios de las entradas en línea antes de ir, ya que cambian periódicamente.
 faq:
   - q: ¿Cómo llego a la Torre Daegu 83 sin coche?
-    a: Toma la línea 2 de metro (subway Line 2) hasta la estación Duryu (Duryu Station) y camina unos 10-15 minutos hacia el Parque Duryu (Duryu Park) en dirección a la torre, que es visible desde la mayor parte del parque. El monorraíl de la línea 3 también para en la estación Duryu, y varios autobuses urbanos dan servicio al parque.
+    a: Toma la línea 2 de metro (subway Line 2) hasta la estación Duryu (Duryu Station) y camina unos 10-15 minutos hacia el Parque Duryu (Duryu Park) en dirección a la torre, que es visible desde la mayor parte del parque. El monorraíl de la línea 3 no para en Duryu; si llegas en él, cambia a la línea 2 en la estación Cheongna Hill. Varios autobuses urbanos también dan servicio al parque.
   - q: ¿Cuánto cuesta subir a la torre?
     a: La entrada ha cambiado con el tiempo, así que consulta la página oficial de la Torre Daegu 83 o del turismo del Parque Duryu para conocer los precios actuales antes de tu visita, en lugar de guiarte por cifras antiguas.
   - q: ¿Cuánto tiempo debo reservar para la visita?
@@ -30,7 +30,7 @@ A diferencia de la Torre N Seúl (N Seoul Tower), la Torre 83 no se alza sobre u
 
 La torre se encuentra dentro del Parque Duryu (Duryu Park), en 200 Duryugongwon-ro, distrito de Dalseo (Dalseo District). La ruta más sencilla es en metro: toma la línea 2 (Line 2) hasta la estación Duryu (Duryu Station) y sal en dirección al Parque Duryu (la entrada del parque queda a una distancia razonable de la estación, unos 10-15 minutos caminando por senderos arbolados).
 
-También puedes tomar el monorraíl de la línea 3 (Line 3), que tiene parada en la estación Duryu, y varios autobuses urbanos que se detienen justo en los límites del parque. Si vienes desde el centro de Daegu (Dongseong-ro o la zona del mercado Seomun), un trayecto en taxi tarda unos 15-20 minutos, según el tráfico.
+Si vienes en el monorraíl de la línea 3 (Line 3), cambia a la línea 2 en la estación Cheongna Hill; Duryu es la tercera parada. También hay varios autobuses urbanos que se detienen justo en los límites del parque. Si vienes desde el centro de Daegu (Dongseong-ro o la zona del mercado Seomun), un trayecto en taxi tarda unos 15-20 minutos, según el tráfico.
 
 Una vez dentro del parque, sigue las indicaciones hacia la torre: es visible desde casi cualquier punto del Parque Duryu, así que perderse no es realmente un problema. Calcula entre 5 y 10 minutos de caminata desde las puertas principales del parque hasta la base de la torre.
 

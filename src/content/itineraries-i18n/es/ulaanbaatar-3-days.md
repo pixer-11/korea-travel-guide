@@ -1,38 +1,38 @@
 ---
 lang: es
 slug: ulaanbaatar-3-days
-sourceHash: 8595950d84dbfd8193fa10a538a80a563711fce2
-sourceText: de7a8f871efc7e1ac6dc0946f5a0244a9abaa163
+sourceHash: b6275a2a98f0c04a0e49c2966cd21555a69dc3de
+sourceText: 27e549f3089048f74467a2833e4e27aa6ed1f801
 title: 'Ulán Bator en 3 días: museos, monasterios y el Bogd Khan Uul'
-description: Un itinerario de 3 días por Ulán Bator que va de las compras en la avenida de la Paz y los grandes museos de historia de la ciudad a una mañana en una montaña boscosa y un recorrido por templos y monasterios.
-quickAnswer: 'Este es un itinerario de 3 días por Ulán Bator: un primer día de compras y museos en la zona central, entre los khoroos CHD - 3 y CHD - 4; un segundo día que combina una larga mañana en el Bogd Khan Uul con la plaza Sükhbaatar y el Museo Nacional de Mongolia; y un tercer día que enlaza el Museo Militar de Mongolia, el Museo del Templo de Choijin Lama y el Monasterio de Gandantegchinlen, recorriendo el este y el oeste de la ciudad.'
+description: 'Tres días en Ulán Bator: los grandes almacenes y los museos de historia en torno a la avenida de la Paz, una mañana en el bosque del Bogd Khan Uul y los cánticos de los monjes en Gandan.'
+quickAnswer: Pase el primer día en el centro, con los Grandes Almacenes Estatales, los budas de bronce del Museo Zanabazar y el Museo Nacional Chinggis Khaan. El segundo, camine por la mañana por el bosque del Bogd Khan Uul y vuelva después a la plaza Sükhbaatar y al Museo Nacional de Mongolia. El tercer día empieza con los monjes del monasterio de Gandantegchinlen, sigue en las salas pintadas del templo de Choijin Lama y acaba en el Museo Militar de Mongolia. Evite que el segundo día caiga en lunes y el tercero en martes, porque en cada caso hay un museo que no abre.
 faq:
-  - q: ¿Cómo debería moverme entre las paradas de este itinerario por Ulán Bator?
-    a: La mayoría de las paradas céntricas, como los grandes almacenes, el Museo Zanabazar, la plaza Sükhbaatar y el Museo Nacional, están a poca distancia a pie unas de otras, pero la salida hasta el Bogd Khan Uul y el trayecto hasta el Museo Militar de Mongolia cubren distancias mayores que conviene hacer en transporte público.
-  - q: ¿Qué día implica más caminata?
-    a: El primer día y la tarde del segundo día tienen los trayectos más cortos, ya que los grandes almacenes, el Museo Zanabazar, la plaza Sükhbaatar y el Museo Nacional están todos a pocos minutos a pie entre sí.
-  - q: ¿Este itinerario está muy centrado en museos?
-    a: Sí, los museos y los recintos de monasterios conforman la mayoría de las paradas, equilibrados en el segundo día por una larga mañana al aire libre en el Bogd Khan Uul.
-  - q: ¿Cuál es el mejor momento del día para visitar lugares más tranquilos como el Monasterio de Gandantegchinlen o el Museo Zanabazar?
-    a: Ambos tienen momentos más tranquilos a primera hora del día, así que ubicarlos por la mañana, como se plantea aquí, ayuda a verlos antes de que haya más movimiento.
-  - q: ¿Necesito un día completo para el Bogd Khan Uul?
-    a: Se le dedica un tiempo de estancia largo el segundo día, por lo que funciona bien como eje de la mañana antes de que la tarde se traslade a la plaza Sükhbaatar y al Museo Nacional.
+  - q: ¿Cómo me muevo entre las paradas?
+    a: Por el centro, a pie. Los grandes almacenes, el Museo Zanabazar, el Museo Chinggis Khaan, la plaza Sükhbaatar y el Museo Nacional están a pocos minutos unos de otros, y con tanto tráfico se suele llegar antes andando. Tome un taxi para ir al Bogd Khan Uul, a Gandan y al Museo Militar. La ciudad no tiene metro, y con una aplicación como UBCab se ahorra el regateo.
+  - q: ¿Qué día se camina más?
+    a: El segundo, por la mañana en el Bogd Khan Uul. Los senderos que salen de Zaisan suben con fuerte pendiente entre los árboles, así que lleve buen calzado y una prenda de abrigo. El primero y el tercero son días de museos y templos, con paseos cortos.
+  - q: ¿Son todo museos?
+    a: Casi, salvo el bosque del segundo día y el monasterio del tercero. Si le parecen demasiados, quite el Museo Militar, el más alejado del centro, y quédese más tiempo en Gandan.
+  - q: ¿Cuál es la mejor hora para visitar el monasterio de Gandan?
+    a: Temprano. Las primeras horas de la mañana son las más tranquilas y también cuando es más probable oír los cánticos de los monjes; por eso el tercer día empieza allí. Los fines de semana se llena a partir del mediodía.
+  - q: ¿Necesito un día entero para el Bogd Khan Uul?
+    a: 'No, si le basta con el bosque y la vista de la ciudad. Suba desde Zaisan durante una hora, dé la vuelta y por la tarde estará de nuevo en el centro. La cumbre, el Tsetseegun, ocupa casi todo el día, así que tendría que renunciar a la plaza y al museo. En invierno haga un paseo corto: Ulán Bator es una de las capitales más frías del mundo.'
 days:
   - label: De las compras en la avenida de la Paz al Imperio mongol
-    intro: El primer día comienza en el khoroo CHD - 3 con una vuelta por los grandes almacenes más conocidos de la ciudad, para luego cruzar al khoroo CHD - 4 y ver los budas de bronce y los thangka del Museo Zanabazar. La tarde se queda en el khoroo CHD - 4 para profundizar en el Imperio mongol en el Museo Nacional Chinggis Khaan.
+    intro: Empiece en la avenida de la Paz, en los grandes almacenes más conocidos de la ciudad, y vaya andando al Museo Zanabazar para ver budas dorados y thangkas. La tarde es para el Imperio mongol, en el Museo Nacional Chinggis Khaan. No saldrá del distrito de Chingeltei en todo el día, así que no le harán falta taxis.
   - label: Del aire de montaña a la plaza principal
-    intro: El segundo día empieza fuera de la propia ciudad, en las laderas boscosas del Bogd Khan Uul, para una larga mañana entre árboles. Desde allí el día avanza hacia el khoroo SBD - 6 para visitar la plaza Sükhbaatar, y termina cerca, en el khoroo CHD - 4, en el Museo Nacional de Mongolia.
-  - label: De la historia militar a la colina de Gandan
-    intro: El último día arranca en el khoroo BZD - 4 en el Museo Militar de Mongolia, una parada más tranquila en el camino hacia Gorkhi-Terelj. Luego cruza al khoroo SBD - 1 para ver las salas pintadas del Museo del Templo de Choijin Lama, y cierra hacia el oeste, en el khoroo BGD - 16, en el Monasterio de Gandantegchinlen y su imponente estatua dorada.
+    intro: Tome un taxi hacia el sur hasta Zaisan, donde acaba la ciudad, y entre a pie en el bosque del Bogd Khan Uul mientras hay poca gente. De vuelta en el centro, cruce la plaza Sükhbaatar y termine en el Museo Nacional de Mongolia, a una manzana.
+  - label: De los cánticos matinales de Gandan a la historia militar
+    intro: Empiece en la pequeña colina del distrito de Bayangol donde se alza el monasterio de Gandantegchinlen, porque los monjes cantan por la mañana. Después de comer, vea las salas pintadas del Museo del Templo de Choijin Lama, justo al sur de la plaza Sükhbaatar, y siga en taxi hacia el este hasta el Museo Militar de Mongolia, en el distrito de Bayanzurkh.
 whys:
-  ulaanbaatar-state-department-store: Son los grandes almacenes más conocidos de la ciudad, con supermercado, ropa, electrónica y una planta de cachemira y recuerdos, lo que los convierte en un inicio de mañana sencillo y sin complicaciones.
-  ulaanbaatar-zanabazar-museum-of-fine-arts: A poca distancia a pie de la plaza Sükhbaatar, este museo alberga los budas y taras de bronce dorado de Zanabazar junto con una extensa colección de pintura mongola, una segunda parada muy adecuada mientras la mañana sigue tranquila.
-  ulaanbaatar-chinggis-khaan-national-museum-mongolia: Este es el gran museo de la ciudad dedicado a los imperios de la estepa y al Imperio mongol, y con dos o tres horas de exposiciones se convierte en el eje de la tarde como última parada del día.
-  ulaanbaatar-bogd-khan-uul: Una de las áreas protegidas más antiguas del mundo, esta cadena montañosa boscosa en el extremo sur de la ciudad da espacio a la mañana para caminar entre árboles antes de que el día se oriente hacia sus museos.
-  ulaanbaatar-sukhbaatar-square: La plaza pública principal del centro de Ulán Bator, situada entre el Palacio de Gobierno y el Teatro Estatal de Ópera y Ballet, es una parada natural y flexible para romper la tarde.
-  ulaanbaatar-national-museum-of-mongolia: A una manzana de la plaza Sükhbaatar, este museo recorre desde herramientas de la Edad de Piedra hasta el Imperio mongol y la revolución democrática de 1990, lo que lo convierte en un cierre sustancioso para el día.
-  ulaanbaatar-mongolian-military-museum: Situado en el camino hacia el Parque Nacional Gorkhi-Terelj, es una parada más tranquila que los grandes museos del centro, una buena manera de entrar suavemente en la mañana.
-  ulaanbaatar-choijin-lama-temple-museum: A pocos minutos al sur de la plaza Sükhbaatar, este recinto monástico de principios del siglo XX alberga esculturas budistas, pergaminos pintados y máscaras rituales tsam, un cambio de ritmo adecuado a mediodía.
-  ulaanbaatar-gandantegchinlen-monastery: Hogar de la estatua dorada de Megjid Janraisig, de 25 metros de altura, en una colina baja del distrito de Bayangol, este monasterio es una última parada muy adecuada para el día y para el viaje.
+  ulaanbaatar-state-department-store: Los mongoles los llaman Ikh Delguur, «la tienda grande». En una hora da tiempo a ver la planta de cachemira y recuerdos y a echar un vistazo al supermercado.
+  ulaanbaatar-zanabazar-museum-of-fine-arts: Zanabazar, monje y escultor, creó en el siglo XVII estas figuras de Buda y de Tara en bronce dorado. Por la mañana es cuando hay menos gente.
+  ulaanbaatar-chinggis-khaan-national-museum-mongolia: El gran museo de la ciudad sobre los imperios de la estepa. Empiece por el principio y reserve la mayor parte del tiempo para las salas del Imperio mongol.
+  ulaanbaatar-bogd-khan-uul: Una de las zonas protegidas más antiguas del mundo empieza donde acaba la ciudad. Vaya temprano, cuando los senderos están tranquilos y puede que aún haya ciervos en los claros.
+  ulaanbaatar-sukhbaatar-square: La estatua de Chinggis Khaan delante del Palacio de Gobierno es la foto que todos se llevan. Con media hora basta para la plaza y sus monumentos.
+  ulaanbaatar-national-museum-of-mongolia: Tres plantas llevan de las herramientas de la Edad de Piedra a la revolución democrática de 1990. Guarde un rato para los trajes y las joyas de la planta intermedia.
+  ulaanbaatar-gandantegchinlen-monastery: Un monasterio en activo con una estatua dorada de Megjid Janraisig de 25 metros. Vaya temprano, cuando está tranquilo y quizá oiga cánticos en las salas de oración.
+  ulaanbaatar-choijin-lama-temple-museum: Un monasterio de principios del siglo XX convertido en museo, con torres de cristal en tres de sus lados. Lo que más se recuerda son las máscaras tsam, con coronas de calaveras y los dientes al aire.
+  ulaanbaatar-mongolian-military-museum: La historia de Mongolia contada a través de sus ejércitos, desde los jinetes de Chinggis Khaan hasta la batalla de Khalkhin Gol, en 1939. Aquí llegan pocos grupos, así que puede verlo con calma.
 rainWhys: {}
 ---

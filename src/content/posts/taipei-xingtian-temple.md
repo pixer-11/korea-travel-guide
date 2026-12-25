@@ -54,26 +54,15 @@ quickAnswer: >-
   mid-afternoon on a weekday to avoid the biggest crowds.
 faq:
   - q: Is there an entrance fee for Xingtian Temple?
-    a: >-
-      No, entry is free, as with all major temples in Taipei. There's no ticket
-      booth or donation requirement at the door.
+    a: No, entry is free, as with all major temples in Taipei. There's no ticket booth or donation requirement at the door.
   - q: What are the opening hours?
-    a: >-
-      Xingtian Temple is open daily from 4:00 AM to 9:00 PM, with no weekly
-      closing day.
+    a: Xingtian Temple is open daily from 4:00 AM to 9:00 PM, with no weekly closing day.
   - q: How do I get there by MRT?
-    a: >-
-      Take the Green Line to Xingtian Temple Station and use Exit 3, which leads
-      almost directly to the front gate.
+    a: Take the Orange Line (Zhonghe-Xinlu) to Xingtian Temple Station and use Exit 3, which leads almost directly to the front gate.
   - q: When is it quietest?
-    a: >-
-      Weekday mornings before 9am or the mid-afternoon window around 2–4pm are
-      calmer. Weekends and the 1st/15th of the lunar month draw the biggest
-      crowds.
+    a: Weekday mornings before 9am or the mid-afternoon window around 2–4pm are calmer. Weekends and the 1st/15th of the lunar month draw the biggest crowds.
   - q: How long should I plan to stay?
-    a: >-
-      Most visitors spend 20–30 minutes observing the main hall; add extra time
-      if you want to try a fortune reading in the underground arcade.
+    a: Most visitors spend 20–30 minutes observing the main hall; add extra time if you want to try a fortune reading in the underground arcade.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-24'

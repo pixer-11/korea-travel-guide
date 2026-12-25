@@ -9,7 +9,6 @@ import { fileURLToPath } from 'node:url';
 import yaml from 'js-yaml';
 import {
   dayBlock,
-  areaFromAddress,
   dayAreas,
   findRainSwapLeaks,
   rainVenueTerms,
@@ -31,6 +30,7 @@ import {
   withShapeRetry,
 } from './build-itineraries.mjs';
 import { goneReason, itineraryTextHash } from './lib/itinerary-file.mjs';
+import { areaFromAddress, plainAddress } from './lib/area-name.mjs';
 
 // findProseViolations tests now live in src/lib/prose-guard.mjs's own test
 // file (src/lib/prose-guard.test.mjs) — build-itineraries.mjs imports the
@@ -106,6 +106,50 @@ test('areaFromAddress: returns null (never invents) for missing or too-short add
   assert.equal(areaFromAddress('', 'Tokyo'), null);
   assert.equal(areaFromAddress(undefined, 'Tokyo'), null);
   assert.equal(areaFromAddress('Sandwiched between Roppongi and Omotesando', 'Tokyo'), null); // no commas
+});
+
+test('areaFromAddress: the postal initials of Ulaanbaatar are districts, in both alphabets', () => {
+  assert.equal(areaFromAddress('Peace Ave 44, CHD - 3 khoroo, Ulaanbaatar 15160, Mongolia', 'Ulaanbaatar'), 'Chingeltei District');
+  assert.equal(areaFromAddress('Рояал Кастел, БЗД - 11 хороо, Ulaanbaatar 13381, Mongolia', 'Ulaanbaatar'), 'Bayanzürkh District');
+  assert.equal(plainAddress('SBD - 1 khoroo, Ulaanbaatar'), 'Sükhbaatar District, Ulaanbaatar');
+  assert.equal(plainAddress('XYZ - 1 khoroo, Ulaanbaatar'), 'XYZ - 1 khoroo, Ulaanbaatar'); // unknown initials stay
+});
+
+test('areaFromAddress: a street, house number, floor, code, country or the city itself is no neighbourhood', () => {
+  for (const [address, city, country] of [
+    ['1400 S Lake Shore Dr, Chicago, IL 60605, USA', 'Chicago'],
+    ['Piazza della Signoria, 16, 50122 Firenze FI, Italy', 'Florence'],
+    ['Bodestraße 1-3, 10178 Berlin, Germany', 'Berlin'],
+    ['Argyle St, Glasgow G3 8AG, UK', 'Glasgow'],
+    ['K11 Musea, Level 1, Hong Kong', 'Hong Kong'],
+    ['60 Rue de Lancry, 75010 Paris, France', 'Paris'],
+    ['Agrabad, PHHV+368, Luxor, Egypt', 'Luxor'],
+    ['Estr. do Istmo, Macao', 'Cotai'],
+    ['Pl. Jacques-Cartier, Montréal, QC H2Y 3B3, Canada', 'Montreal'],
+    ['1 Chome-1 Chiyoda, Japan', 'Tokyo'],
+    ['Av. de Mayo 825, C1084 Cdad. Autónoma de Buenos Aires, Argentina', 'Buenos Aires'],
+    ['Wufu 1st Rd, Taiwan, 104 Taipei City', 'Taipei', 'Taiwan'],
+  ]) assert.equal(areaFromAddress(address, city, country), null, address);
+});
+
+test('areaFromAddress: real districts stay, whatever stands around them', () => {
+  assert.equal(areaFromAddress('Ayasofya Meydanı No:1, 34122 Fatih/İstanbul, Türkiye', 'Istanbul'), 'Fatih');
+  assert.equal(areaFromAddress('28 Võ Văn Tần, Quận 3, Hồ Chí Minh, Vietnam', 'Ho Chi Minh City'), 'Quận 3');
+  assert.equal(areaFromAddress('16 Degraves St, Battery Point TAS 7004, Australia', 'Hobart'), 'Battery Point');
+  assert.equal(areaFromAddress('44 Jingshan W St, 景山 Xi Cheng Qu, Beijing, China', 'Beijing'), 'Xi Cheng Qu');
+  assert.equal(areaFromAddress('Carrer de Mallorca, 401, Eixample, 08013 Barcelona, Spain', 'Barcelona'), 'Eixample');
+});
+
+test('areaFromAddress: an address that starts with the country is read from the top', () => {
+  assert.equal(areaFromAddress('Japan, 〒111-0032 Tokyo, Taito City, Asakusa, 2 Chome−3−1', 'Tokyo', 'Japan'), 'Taito City');
+  assert.equal(areaFromAddress('South Korea, Seoul, Jongno District, 사직로 161', 'Seoul', 'South Korea'), 'Jongno District');
+});
+
+test('dayBlock: the writer never sees the postal initials', () => {
+  const bySlug = new Map([['a', { data: { title: 'State Department Store', category: 'attraction', country: 'Mongolia', place: { address: 'Peace Ave 44, CHD - 3 khoroo, Ulaanbaatar 15160, Mongolia' } } }]]);
+  const block = dayBlock(dayFixture([stopFixture('a', 'morning')]), 0, bySlug, 'Ulaanbaatar');
+  assert.doesNotMatch(block, /khoroo|CHD/);
+  assert.match(block, /Areas covered: Chingeltei District/);
 });
 
 test('dayAreas: distinct areas in stop order, from verified addresses only', () => {

@@ -1,30 +1,30 @@
 ---
 lang: es
 slug: sihanoukville-otres-beach
-srcHash: '337f1b046720'
+srcHash: '0f35e3f32329'
 title: 'Playa Otres: guía de viaje de Sihanoukville (4.1★)'
-description: 'Frente a la playa principal de Sihanoukville, flanqueada de casinos, Otres Beach ofrece un ambiente mucho más tranquilo: una larga franja de arena blanca a la sombra de tamarindos y casuarinas, con discretos bares de playa en lugar de rascacielos. 4.1★ (886 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: 'Frente a la playa principal de Sihanoukville, flanqueada de casinos, Otres Beach ofrece un ambiente mucho más tranquilo: una larga franja de arena blanca a la sombra de tamarindos y casuarinas, con discretos bares de playa en lugar de rascacielos. Lo ideal es llegar para el atardecer y quedarse a cenar marisco a la parrilla. Desde el centro de Sihanoukville conviene tomar un tuk-tuk (unos 15-20 minutos) en vez de intentar ir a pie. Aunque ya no es ningún secreto, sigue estando mucho menos concurrida que Serendipity u Ochheuteal. Nuestro editor la visitó al atardecer a finales de octubre y se encontró con una playa tranquila y bien cuidada, de arena blanca, fina y limpia, y con una puesta de sol preciosa: un lugar perfecto para pasar unas horas en calma con la familia.'
+description: 'Otres Beach es la alternativa tranquila a las playas urbanas de Sihanoukville: una larga franja abierta de arena blanca y fina bajo las casuarinas, con un paseo marítimo donde antes había bares de bambú. 4.1★ (886 reseñas): opiniones de los visitantes, horarios y consejos.'
+quickAnswer: 'Otres Beach es la alternativa tranquila a las playas urbanas de Sihanoukville: una larga franja abierta de arena blanca y fina bajo las casuarinas. Los bares de bambú y los bungalós que le dieron fama ya no existen; ahora, detrás de la arena, pasan una amplia carretera costera y un paseo marítimo. Vaya a última hora de la tarde, quédese hasta la puesta de sol y lleve su propia comida y bebida. Desde el centro son unos 15 minutos en tuk-tuk. Nuestro editor la visitó al atardecer a finales de octubre y se encontró con una playa tranquila y bien cuidada, de arena blanca, fina y limpia, y con una puesta de sol preciosa: un lugar perfecto para pasar unas horas en calma con la familia.'
 faq:
   - q: ¿Cómo se llega a Otres Beach desde Sihanoukville?
-    a: La playa se encuentra a unos 6-7 km al sureste del centro. En tuk-tuk se tarda entre 15 y 20 minutos; pacte el precio antes de subir o reserve a través de Grab/PassApp para obtener una tarifa fija.
+    a: Está a unos 6 km por carretera de la rotonda de los Leones Dorados (Golden Lions), en el centro, y en tuk-tuk se tarda unos 15 minutos. Pacte el precio antes de subir o pida el viaje con Grab o PassApp. Desde el aeropuerto hay unos 18 km por carretera, así que calcule al menos media hora.
   - q: ¿Qué diferencia hay entre Otres 1 y Otres 2?
-    a: En Otres 1 hay más bares, casas de huéspedes y vida nocturna. Otres 2 es más tranquila y resulta más adecuada para dar largos paseos o bañarse con calma.
+    a: Los nombres vienen de la época de los bungalós y los bares de playa. Otres 1 es el extremo más cercano a la ciudad y Otres 2, el más alejado. Ahora que los bares han desaparecido, apenas hay diferencia; si busca más espacio, siga caminando hacia el fondo.
   - q: ¿Cuál es la mejor época para visitar Otres Beach?
-    a: La estación seca, de noviembre a abril, es la que ofrece el tiempo más estable. Si prefiere evitar las aglomeraciones, vaya antes de las 9 de la mañana o después de las 4 de la tarde, sea cual sea el día de la semana.
+    a: La estación seca, de noviembre a abril, es la que ofrece el tiempo más estable. Vaya a última hora de la tarde, cuando el sol aprieta menos y se acerca el atardecer, o a primera hora de la mañana, con la playa casi vacía. Entre semana hay más calma que los fines de semana, cuando acuden muchas familias camboyanas.
   - q: ¿Es buena Otres Beach para bañarse?
-    a: Sí. Por lo general, el agua está en calma y cerca de la orilla no cubre durante un buen trecho, así que es apta para familias y para quienes nadan de forma ocasional.
+    a: Con el mar en calma, sí. La pendiente es suave y el agua no cubre durante un buen trecho. Manténgase bien lejos de las motos de agua, tenga más cuidado en la estación de lluvias, de mayo a octubre, y esté atento a las medusas.
   - q: ¿Se pueden visitar las islas cercanas desde Otres Beach?
-    a: Sí. Varias empresas organizan excursiones en barco y en kayak desde Otres hasta Koh Ta Kiev y otras islas próximas, normalmente de media jornada.
+    a: Los alojamientos de Koh Ta Kiev organizan para sus huéspedes el traslado en barca de cola larga desde Otres o desde la playa de Ream; pregunte al reservar. Los barcos a Koh Rong y Koh Rong Sanloem salen de los muelles de la ciudad.
 ---
 
 ## Por qué ir a Otres Beach
 
-Las playas principales de Sihanoukville se han vuelto ruidosas. Otres, en cambio, se ha librado de ese destino, al menos en buena parte, y por eso merece la visita.
+Otres es la playa a la que ir cuando las de la ciudad se quedan pequeñas. La arena es clara y muy fina, se extiende a lo largo de unos tres kilómetros y las casuarinas, inclinadas hacia la orilla, dan sombra aquí y allá.
 
-A lo largo de un par de kilómetros se extiende una arena clara y fina. Desde la linde de la vegetación, los tamarindos y las casuarinas se inclinan sobre la playa y dan una sombra irregular a las hamacas y a las tumbonas bajas de madera. Aquí no hay una muralla de rascacielos, sino unos cuantos bares de bambú y casas de huéspedes dispersos, y algún que otro perro playero que dormita a la sombra.
+Si conoce Otres por una guía antigua, se encontrará con otro lugar. Hasta 2018, más o menos, era un refugio de mochileros con bares de bambú y bungalós a lo largo de un camino de tierra. Todo lo que había sobre la arena se ha derribado. Hoy, detrás de los árboles, pasan una amplia carretera asfaltada y un paseo marítimo, y al otro lado de la calzada hay algunos hoteles de poca altura. Más hacia el interior se levanta un barrio nuevo de hoteles casino y edificios a medio construir. Lo verá al pasar, pero no hay motivo para entretenerse allí.
 
-Es una playa donde todavía se trabaja, con barcas de pesca varadas en ambos extremos, pero la arena se mantiene limpia.
+A cambio, ahora hay espacio de sobra. Las familias camboyanas extienden sus esterillas bajo los árboles y pasan vendedores de marisco y de juguetes de playa. Fuera de los fines de semana queda mucha arena libre.
 
 ## Nuestra visita
 
@@ -36,42 +36,38 @@ Si busca pasar unas horas en familia, con calma y sin prisas, este es un buen si
 
 ## Cómo llegar
 
-Otres se encuentra a unos 6-7 km al sureste del centro de Sihanoukville. Se divide en dos zonas, que los lugareños llaman Otres 1 y Otres 2.
+Otres está al sureste de la ciudad, a unos 6 km por carretera de la rotonda de los Leones Dorados (Golden Lions), en el centro. En tuk-tuk se tarda unos 15 minutos. No hay taxímetro, así que pacte el precio antes de subir. Si tiene datos en el móvil, también puede pedir el viaje con Grab o PassApp, las aplicaciones de transporte de Camboya.
 
-Desde el centro de la ciudad o desde el aeropuerto, el trayecto en tuk-tuk dura entre 15 y 20 minutos, más o menos. Cuente con tener que negociar el precio antes de subir: no hay taxímetro y las tarifas suben al caer la noche. Si dispone de datos móviles, con Grab o PassApp (las aplicaciones de transporte de Camboya) suele conseguir un precio fijo y más justo.
+Desde el aeropuerto hay unos 18 km por carretera: calcule media hora o más.
 
-En Otres 1 se concentran más bares y casas de huéspedes. Otres 2 es más tranquila y está más dispersa; es la mejor opción si lo único que quiere es dar un largo paseo por una playa desierta.
+Si le gusta caminar, el paseo marítimo sigue la costa durante varios kilómetros hasta la playa de Ochheuteal. Brown Coffee, en el extremo de Otres más cercano a la ciudad, es un buen sitio para hacer una pausa por el camino.
+
+Todavía se usan los nombres antiguos, Otres 1 y Otres 2: el primero es el extremo más cercano a la ciudad y el segundo, el más alejado.
 
 ## Qué hacer en la playa
 
-Aquí casi nunca hay planes fijos, y precisamente en eso reside su encanto.
+Poca cosa, y ahí está la gracia. Lleve una esterilla o una toalla, busque un árbol y quédese a ver cómo cambia la luz. A última hora de la tarde, la arena se tiñe de naranja y rosa.
 
-Alquile una tumbona en alguno de los bares de primera línea (normalmente es gratis si pide algo de comer o de beber) y dedíquese a contemplar las barcas de pesca que faenan en la bahía. El mar está en calma y no cubre durante un buen trecho, por lo que resulta adecuado para las familias. Algunas empresas alquilan kayaks y organizan salidas en barco hacia Koh Ta Kiev y otras islas cercanas; si le sobra media jornada, vale la pena.
+La pendiente es suave y en la estación seca el mar suele estar en calma, así que los niños pueden jugar en la orilla y los adultos, darse un baño sin complicaciones. En la playa se alquilan motos de agua y no todo el mundo sabe manejarlas, de modo que báñese bien lejos de ellas. La torre de socorrista que aparece en nuestras fotos estaba vacía al atardecer: no cuente con que haya alguien vigilando. En la estación de lluvias las corrientes son más fuertes y a veces llegan medusas hasta la orilla.
 
-La playa se gana su fama a última hora de la tarde, cuando la luz tiñe la arena de tonos anaranjados y rosados. Al anochecer, los bares cuelgan guirnaldas de luces y encienden hogueras.
+Los alojamientos de Koh Ta Kiev, una isla a una media hora en lancha rápida, recogen a sus huéspedes en barca de cola larga en Otres o en la playa de Ream. Pregunte al reservar.
 
 ## Dónde comer y beber
 
-El marisco es el motivo para quedarse después de la puesta de sol.
+La hilera de parrillas de marisco y bares de playa ha desaparecido, así que no llegue con hambre esperando encontrar una carta sobre la arena. Desde por la mañana pasan vendedores de marisco, en los puestos de la carretera hay dulces y algo para picar, y los hoteles del otro lado tienen su propio restaurante.
 
-En los chiringuitos de la playa asan a la parrilla lo que haya llegado esa misma mañana, ya sea barracuda, calamar o langostinos, a menudo por una pequeña parte de lo que costaría en un restaurante de la ciudad. Acompáñelo con una cerveza Angkor bien fría y un plato de espinaca de agua salteada. Los bares de Otres 2 tienen un ambiente algo más relajado y menos fiestero que los de Otres 1, donde el público es más joven y el ruido aumenta al caer la noche.
-
-En general, los precios son económicos en toda la playa, aunque algunos clubes de playa más recientes cobran más por las mismas vistas.
+La mayoría de las familias camboyanas lo traen todo de casa: esterillas, sombrilla, comida y bebida. Haga lo mismo si piensa quedarse más de una o dos horas, y llévese la basura.
 
 ## Cuándo ir
 
-La estación seca de Camboya, aproximadamente de noviembre a abril, es la apuesta más segura si busca cielos despejados y aguas tranquilas.
+La estación seca de Camboya, aproximadamente de noviembre a abril, es la apuesta más segura si busca cielos despejados y aguas tranquilas. De mayo a octubre son frecuentes los chaparrones por la tarde, aunque muchas mañanas hace buen tiempo.
 
-Durante la estación de lluvias (de mayo a octubre) caen chaparrones más intensos por la tarde. Aun así, las mañanas suelen ser agradables y la playa se vacía bastante, lo que es una ventaja si prefiere tener la arena para usted solo. A primera hora de la mañana, antes de las 9, es siempre el momento más tranquilo del día, antes de que se llenen las tumbonas y empiecen a llegar los tuk-tuks en masa.
+A primera hora reina la calma y a última hora de la tarde el sol ya no castiga tanto. Entre semana hay menos gente que los fines de semana, cuando las familias bajan en coche desde Nom Pen, y los festivos son los días más concurridos. Cuando la visitamos al atardecer a finales de octubre, era un lugar tranquilo y con mucha arena libre.
 
-## Cómo visitarla como un local
+## Antes de ir
 
-Otres ya no es un rincón por descubrir, pues se ha corrido la voz, sobre todo acerca de los bares de Otres 2 para ver el atardecer. Sin embargo, cuando la visitamos al atardecer a finales de octubre, seguía siendo un lugar tranquilo y con mucha arena libre.
-
-- Llegue antes de las 9 de la mañana o después de las 4 de la tarde para evitar las aglomeraciones del mediodía y el sol más intenso
-- Lleve dólares estadounidenses en billetes pequeños: en Camboya la mayoría de las transacciones turísticas se hacen en USD, y el cambio se suele dar en rieles
-- Negocie el precio del tuk-tuk antes de subir y, si quiere que le recojan para volver, acuerde también la hora
-- La propina no es obligatoria, pero en los bares de playa se agradece que redondee la cuenta
-- Lleve efectivo a la playa, ya que muchos chiringuitos pequeños no aceptan tarjeta
-
-El error más habitual entre los turistas es quedarse en Otres 1 creyendo que la playa termina ahí. Siga a pie (o en vehículo) hasta Otres 2, donde encontrará una franja de arena mucho más tranquila, sobre todo fuera de las horas punta del atardecer.
+- Lleve agua, comida, una esterilla y algo que dé sombra
+- Vienen bien los dólares estadounidenses en billetes pequeños: se aceptan en todas partes y el cambio menudo se devuelve en rieles
+- Pacte el precio del tuk-tuk antes de salir y, si quiere que le recojan para volver, también la hora
+- No pierda de vista el móvil ni el bolso. En las zonas de playa de Sihanoukville hay tirones, a menudo desde una moto en marcha
+- Cuando oscurezca, vuelva en tuk-tuk en lugar de caminar por las calles de detrás de la playa

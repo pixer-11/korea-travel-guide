@@ -85,6 +85,7 @@ import { validateItineraryData, validateItineraryFile } from './validate-itinera
 import { HOUSE_STYLE } from './lib/prose-style.mjs';
 import { findToolSpill, restoreSpilledFields } from './lib/tool-spill.mjs';
 import { goneReason, itinerarySlugs, NO_GUIDE } from './lib/itinerary-file.mjs';
+import { areaFromAddress, plainAddress } from './lib/area-name.mjs';
 
 const POSTS_DIR = fileURLToPath(new URL('../src/content/posts/', import.meta.url));
 const OUT_DIR = fileURLToPath(new URL('../src/content/itineraries/', import.meta.url));
@@ -208,25 +209,6 @@ function walkDesc(leg) {
   return `${leg.km}km, ~${leg.minutes} min walk`;
 }
 
-// Best-effort "area" extraction from a verified Places address: the
-// comma-separated segment immediately before the one containing the city
-// name. Google Places addresses are consistently shaped "..., <district/
-// area>, <city> <postal>, <country>" — this reads the district Google itself
-// identified rather than guessing. Returns null (never invents an area) when
-// the address is missing or too short to extract from confidently.
-export function areaFromAddress(address, city) {
-  const addr = String(address || '').trim();
-  if (!addr) return null;
-  const parts = addr.split(',').map((p) => p.trim()).filter(Boolean);
-  if (parts.length < 2) return null;
-  const cityLower = String(city || '').toLowerCase();
-  if (cityLower) {
-    const cityIdx = parts.findIndex((p) => p.toLowerCase().includes(cityLower));
-    if (cityIdx > 0) return parts[cityIdx - 1];
-  }
-  return parts[1] || null; // fallback: skip the street-number/first segment
-}
-
 // Distinct area names a day's stops cover, in stop order, from verified
 // addresses only (never invented).
 export function dayAreas(day, bySlug, city) {
@@ -234,7 +216,7 @@ export function dayAreas(day, bySlug, city) {
   const seen = new Set();
   for (const s of day.stops) {
     const post = bySlug.get(s.slug);
-    const area = areaFromAddress(post?.data?.place?.address, city);
+    const area = areaFromAddress(post?.data?.place?.address, city, post?.data?.country);
     if (area && !seen.has(area)) { seen.add(area); areas.push(area); }
   }
   return areas;
@@ -247,7 +229,7 @@ export function dayBlock(day, idx, bySlug, city) {
     const quiet = quietWindowSummary(post);
     const title = post?.data?.title || s.slug;
     const placeName = post?.data?.place?.name;
-    const address = post?.data?.place?.address;
+    const address = plainAddress(post?.data?.place?.address);
     const stopLines = [`  - [${s.slot}] "${title}" (slug: ${s.slug})`];
     // Only surface the raw Places `name` when it actually differs from the
     // post title — otherwise it's a redundant duplicate of the line above.

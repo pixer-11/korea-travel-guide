@@ -2,9 +2,9 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { findProseViolations, PROSE_GUARD_PATTERNS } from './prose-guard.mjs';
 
-test('PROSE_GUARD_PATTERNS has exactly the 5 expected named patterns', () => {
+test('PROSE_GUARD_PATTERNS has exactly the 6 expected named patterns', () => {
   assert.deepEqual(PROSE_GUARD_PATTERNS.map((p) => p.name), [
-    'clock-time-ampm', 'clock-time-24h', 'hours-language', 'currency-symbol', 'currency-code',
+    'clock-time-ampm', 'clock-time-24h', 'hours-language', 'ward-code', 'currency-symbol', 'currency-code',
   ]);
 });
 
@@ -93,4 +93,10 @@ test('flags a currency code like "5000 won"', () => {
 test('"opening" (gerund, no "hours") does not false-positive', () => {
   // "quietest right after opening" — real prose from the itinerary fixtures.
   assert.deepEqual(findProseViolations('The grand palace is quietest right after opening, making it the natural first stop.'), []);
+});
+
+test('findProseViolations: a ward number out of an address is caught, a district or a plus code to type is not', () => {
+  assert.deepEqual(findProseViolations('Day one starts at CHD - 3 khoroo.').map((h) => h.pattern), ['ward-code']);
+  assert.deepEqual(findProseViolations('Enter 4835+97 in Grab or Google Maps to find it.'), []);
+  assert.deepEqual(findProseViolations('Start in Chingeltei District, then cross to the square.'), []);
 });

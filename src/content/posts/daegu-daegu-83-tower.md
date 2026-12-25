@@ -69,7 +69,7 @@ quickAnswer: >-
   periodically.
 faq:
   - q: How do I get to Daegu 83 Tower without a car?
-    a: Take subway Line 2 to Duryu Station and walk about 10-15 minutes into Duryu Park toward the tower, which is visible from most of the park. Line 3's monorail also stops at Duryu Station, and several city buses serve the park.
+    a: Take subway Line 2 to Duryu Station and walk about 10-15 minutes into Duryu Park toward the tower, which is visible from most of the park. The Line 3 monorail doesn't stop here, so if you're on it, change to Line 2 at Cheongna Hill Station. Several city buses also serve the park.
   - q: How much does it cost to go up the tower?
     a: Admission has changed over time, so check the official Daegu 83 Tower or Duryu Park tourism page for current pricing before your visit rather than relying on older figures.
   - q: How long should I plan for a visit?
@@ -80,7 +80,7 @@ faq:
     a: Duryu Park surrounds the tower, including a musical fountain, walking trails, seasonal flower festivals, and the E-World amusement park right next door, known for its night-time LED displays.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-02'
+updatedDate: '2026-12-25'
 ---
 
 ## Why go
@@ -93,7 +93,7 @@ Unlike Seoul's N Seoul Tower, 83 Tower isn't perched on a mountain, it rises str
 
 ## Getting there
 
-The tower sits inside Duryu Park at 200 Duryugongwon-ro, Dalseo District. The most straightforward route is by subway: take Line 2 to Duryu Station and exit toward Duryu Park (the park entrance is a manageable walk from the station, roughly 10-15 minutes through tree-lined paths). Alternatively, Line 3's monorail has a Duryu Station stop as well, and several city buses stop directly at the park's edges. If you're coming from downtown Daegu (Dongseong-ro or the Seomun Market area), a taxi ride runs about 15-20 minutes depending on traffic.
+The tower sits inside Duryu Park at 200 Duryugongwon-ro, Dalseo District. The most straightforward route is by subway: take Line 2 to Duryu Station and exit toward Duryu Park (the park entrance is a manageable walk from the station, roughly 10-15 minutes through tree-lined paths). If you're on the Line 3 monorail, change to Line 2 at Cheongna Hill Station, three stops from Duryu. Several city buses also stop directly at the park's edges. If you're coming from downtown Daegu (Dongseong-ro or the Seomun Market area), a taxi ride runs about 15-20 minutes depending on traffic.
 
 Once inside the park, follow signs toward the tower. It's visible from almost anywhere in Duryu Park, so getting lost isn't really a concern. Expect a 5-10 minute walk from the main park gates to the tower's base.
 

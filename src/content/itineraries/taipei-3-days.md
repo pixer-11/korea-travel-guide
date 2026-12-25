@@ -3,28 +3,28 @@ city: Taipei
 country: Taiwan
 days: 3
 title: 'Taipei in 3 days: temples, museums, and mountain views'
-description: A 3-day Taipei itinerary moving through Zhongshan, Datong, and Zhongzheng temples and museums, up to hillside plane-watching and the National Palace Museum, and out to Tamsui's riverside old street.
-quickAnswer: 'This is a 3-day Taipei itinerary: day one threads temples, contemporary art, and a botanical garden across Zhongshan, Datong, and Zhongzheng Districts; day two climbs to a hillside plane-watching spot before settling into the National Palace Museum and Yangmingshan National Park; day three moves from old Wanhua and Datong streets out to the riverside at Tamsui.'
+description: 'Three days in Taipei: temples, museums and a botanical garden in the centre, the steam vents of Yangmingshan and the National Palace Museum, then old streets and the riverside at Tamsui.'
+quickAnswer: 'Spend day one in the centre: Xingtian Temple, contemporary art at MOCA Taipei, the National Taiwan Museum and the Botanical Garden. On day two go up to Yangmingshan early for the steam vents, see the National Palace Museum in the afternoon and finish on the hillside above Jiantan, where planes come in low over the city lights. Day three runs from the brick arcades of Bopiliao and the carvings of Baoan Temple out to the riverside at Tamsui. If one of your days is a Monday, make it the third: the museums of the first two are shut then.'
 pubDate: '2026-12-25T07:38:49.558Z'
-stopsHash: 563e3643362289ec33578ffec3f49515c21e5050
+stopsHash: bade8c40991fdaba335f4c62054965dda59a9750
 faq:
-  - q: How much walking does this Taipei itinerary involve?
-    a: Most days mix short walks with transit for longer hops, such as the 2.3km ride on day two or the 5.5km and 16.7km transit legs on day three, so comfortable shoes and an EasyCard-style transit habit help.
+  - q: How much walking is there?
+    a: 'The city days are easy: short walks between the sights, and the MRT or a bus for the longer hops. Day two is the one that works your legs, with mountain paths in the morning and a steep climb on stone steps to the lookout at the end. Wear shoes with grip, and get an EasyCard for the MRT and buses.'
   - q: Which day has the most time outdoors?
-    a: Day two leans outdoors, combining the Jiantanshan Hiking Trail view at the Old Place Airplane Observation Deck with the open volcanic landscape of Yangmingshan National Park.
-  - q: Is this itinerary heavier on mornings or afternoons?
-    a: 'It''s fairly balanced: each day opens with one or two morning stops and settles into longer afternoon visits, like the National Palace Museum or Tamsui Old Street, once the pace slows down.'
+    a: Day two. It starts among the steam vents of Yangmingshan and ends on the hillside above Jiantan, with the National Palace Museum in between. Take a light jacket even in summer, because the mountain is cooler than the city, and a torch for the walk down from the lookout.
+  - q: What if one of my days is a Monday?
+    a: Make Monday your third day and leave out Bopiliao. MOCA Taipei, the National Taiwan Museum, the National Palace Museum and Bopiliao all take Mondays off, while Baoan Temple and Tamsui Old Street are there every day of the week.
   - q: Do I need to book anything in advance?
-    a: Nothing listed here requires advance booking; the stops are temples, museums, parks, and an old street, so the main planning is around weekday versus weekend crowds.
+    a: No. You can walk straight into the temples, the old streets, the Botanical Garden, Yangmingshan and the lookout, and the museums sell tickets at the door. For the National Palace Museum on a busy day, buy online and skip the counter line.
   - q: Should I go on weekdays or weekends?
-    a: Weekdays work better throughout, since several stops, including MOCA Taipei, the National Palace Museum, Yangmingshan National Park, and Tamsui Old Street, get noticeably busier on weekends.
+    a: Weekdays, if you can choose. At weekends Yangmingshan, Tamsui Old Street and the plane lookout fill up with people from the city, and the National Palace Museum is at its busiest. If you only have a weekend, start day two as early as you can.
 itinerary:
   - label: Temples and museums from Zhongshan to Zhongzheng
-    intro: The day opens in Zhongshan District at Xingtian Temple before crossing into Datong District for the contemporary galleries of MOCA Taipei. From there it moves south into Zhongzheng District, pairing the National Taiwan Museum with the open-air calm of Taipei Botanical Garden.
+    intro: Start in Zhongshan District at Xingtian Temple, then cross into Datong District for contemporary art at MOCA Taipei. In the afternoon head south to Zhongzheng District, where the National Taiwan Museum and the Botanical Garden are a walk apart.
     stops:
       - slug: taipei-xingtian-temple
         slot: morning
-        why: This Zhongshan District temple dedicated to Guan Gong is a steady morning draw for locals seeking blessings for career and finance, making it an easy first stop to see everyday devotional life up close.
+        why: From early morning people come to this Zhongshan District temple to ask Guan Gong for luck in work and business. Half an hour shows you everyday faith at close range.
         dwellMin: 30
         walkToNext:
           km: 2.6
@@ -32,7 +32,7 @@ itinerary:
           transit: true
       - slug: new-taipei-museum-of-contemporary-art-taipei
         slot: morning
-        why: Housed in a red-brick former school building in Datong District, MOCA Taipei gives the late morning over to contemporary galleries worth the better part of two hours.
+        why: Contemporary art inside a red-brick school building from the early 1900s. At this hour the museum has only just opened and the rooms are at their quietest.
         dwellMin: 105
         walkToNext:
           km: 1.3
@@ -40,7 +40,7 @@ itinerary:
           transit: false
       - slug: taipei-national-taiwan-museum
         slot: afternoon
-        why: Set inside 228 Peace Memorial Park, this domed 1915 building holds natural history and Formosan indigenous culture displays, a solid afternoon anchor in Zhongzheng District.
+        why: A domed building of 1915 inside 228 Peace Memorial Park. It brings together Taiwan's natural history and the cultures of its indigenous peoples.
         dwellMin: 90
         walkToNext:
           km: 1.7
@@ -48,41 +48,41 @@ itinerary:
           transit: false
       - slug: taipei-taipei-botanical-garden
         slot: afternoon
-        why: A free, open-air loop of lotus ponds and the Herb Garden in Zhongzheng District, this is a calm way to close the afternoon after two museum stops.
+        why: Lotus ponds, a herb garden and plenty of shade, all free. After two museums it is a good place to sit down before dinner.
         dwellMin: 68
         walkToNext: null
     rainSwapSlug: taipei-the-who-cafe
-  - label: Hillside planes to palace treasures
-    intro: Start on the Jiantanshan Hiking Trail in Zhongshan District for a high view over the city, then settle in for the afternoon in Shilin District. The National Palace Museum and the volcanic landscape of Yangmingshan National Park round out a day that trades temples for wide open views.
+  - label: Steam vents, palace treasures and planes at dusk
+    intro: Go up to Yangmingshan first, while mist still hangs over the vents and there is room on the buses. Come down to Shilin District for an afternoon in the National Palace Museum, then climb the Jiantanshan trail in Zhongshan District and watch the planes land as the lights come on.
     stops:
-      - slug: new-taipei-old-place-airplane-observation-deck
+      - slug: new-taipei-yangmingshan-national-park
         slot: morning
-        why: Reached via the Jiantanshan Hiking Trail above Jiantan, this observation deck looks out over planes descending toward Songshan Airport with Taipei 101 behind them, a striking way to start the day.
-        dwellMin: 135
-        walkToNext:
-          km: 2.3
-          minutes: null
-          transit: true
-      - slug: new-taipei-national-palace-museum
-        slot: afternoon
-        why: One of Shilin District's biggest draws, this museum holds the famous Jadeite Cabbage and Meat-shaped Stone and merits a long, unhurried afternoon visit.
-        dwellMin: 150
+        why: Yellow-stained slopes, hissing steam and a whiff of sulphur, about an hour by bus from the centre. The vents at Xiaoyoukeng are calm in the morning, and four hours leave time for a short trail as well.
+        dwellMin: 240
         walkToNext:
           km: 13.4
           minutes: null
           transit: true
-      - slug: new-taipei-yangmingshan-national-park
+      - slug: new-taipei-national-palace-museum
         slot: afternoon
-        why: North of the city, this national park's volcanic peaks and steaming fumaroles make for an expansive afternoon finish, with enough time to wander Qixing Mountain's surrounds.
-        dwellMin: 240
+        why: The Jadeite Cabbage and the Meat-shaped Stone are smaller than you expect and always mobbed, so see them first. Then take your time over the Song ceramics and the bronzes.
+        dwellMin: 150
+        walkToNext:
+          km: 2.3
+          minutes: null
+          transit: true
+      - slug: new-taipei-old-place-airplane-observation-deck
+        slot: evening
+        why: Planes drop towards Songshan Airport with Taipei 101 behind them, close enough to read the airline's name. Go up in the last light, stay until the city is lit, and use a torch on the way down.
+        dwellMin: 135
         walkToNext: null
     rainSwapSlug: null
   - label: Old streets to the riverside at Tamsui
-    intro: The morning starts among the brick arcades of Bopiliao Historical Block in Wanhua District, then shifts to Datong District for the carved stonework of Dalongdong Baoan Temple. The afternoon finishes further out in Tamsui District, walking the snack stalls and riverside of Tamsui Old Street.
+    intro: Begin in Wanhua District under the brick arcades of Bopiliao, then ride up to Datong District for the carved stone and bright roof figures of Baoan Temple. Keep the afternoon for Tamsui District at the end of the red line, where the snack stalls lead down to the river.
     stops:
       - slug: new-taipei-bopiliao-historical-block
         slot: morning
-        why: These brick arcades in Wanhua District preserve an older streetscape near Ximending and Longshan Temple, a quick, atmospheric way to start the day.
+        why: These brick arcades near Longshan Temple keep the look of an older Taipei. The block is small, which makes it an easy first stop.
         dwellMin: 45
         walkToNext:
           km: 5.5
@@ -90,7 +90,7 @@ itinerary:
           transit: true
       - slug: new-taipei-dalongdong-baoan-temple
         slot: morning
-        why: This Qing-dynasty temple in Datong District is known for its 1804 stone dragon column and detailed jiaozhi roofwork, a worthwhile second morning stop dedicated to the medicine god Baosheng Dadi.
+        why: Find the carved stone dragon column in the front hall, then look up at the ceramic figures along the roof. The temple honours Baosheng Dadi, the god of medicine, and is calmest early in the day.
         dwellMin: 53
         walkToNext:
           km: 16.7
@@ -98,7 +98,7 @@ itinerary:
           transit: true
       - slug: taipei-tamsui-old-street
         slot: afternoon
-        why: At the end of the red line in Tamsui District, this pedestrian strip of snack stalls and shops leads down to the riverside, a fitting place to close out the trip in the late afternoon.
+        why: Eat your way past the snack stalls, then go down to the water for the sunset behind Guanyin Mountain. This is the last stop on the red line, so the way back is simple.
         dwellMin: 90
         walkToNext: null
     rainSwapSlug: null

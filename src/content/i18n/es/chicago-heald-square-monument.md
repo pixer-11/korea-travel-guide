@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: chicago-heald-square-monument
-srcHash: '5532d2453965'
+srcHash: '9ce580e81483'
 title: 'Monumento Heald Square: Guía de viaje de Chicago (4.6★)'
 description: 'El monumento Heald Square se alza en la esquina de East Wacker Drive y North Wabash Avenue, en el Loop de Chicago, en la orilla sur del río Chicago, justo encima del Riverwalk. 4.6★ (153 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El monumento Heald Square se alza en la esquina de East Wacker Drive y North Wabash Avenue, en el Loop de Chicago, en la orilla sur del río Chicago, justo encima del Riverwalk. Es un grupo de bronce que representa a George Washington junto a los dos financistas de la Revolución, Robert Morris y Haym Salomon. Basta con dedicarle entre 15 y 20 minutos, e conviene incluirlo dentro de un paseo junto al río en lugar de hacer una visita aparte.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Dónde se encuentra exactamente el monumento Heald Square?
     a: Está en la esquina de East Wacker Drive y North Wabash Avenue, en el Loop, en el lado sur del río Chicago, al pie del puente de Wabash Avenue. Conviene mantenerse en el Wacker superior, que es el nivel de la calle, ya que el Wacker inferior corre por debajo.
   - q: ¿Cuál es la estación de L más cercana?
-    a: State/Lake (líneas Brown, Green, Orange, Pink y Purple) queda a unos cinco minutos caminando hacia el sur. La estación Lake, de la línea Red, está unos minutos más allá.
+    a: La estación Lake, de la línea Red, a unos cinco minutos caminando hacia el sur. La estación elevada State/Lake, justo al lado, está cerrada por reconstrucción hasta 2029, así que desde las líneas Brown, Green, Orange, Pink y Purple baje en Clark/Lake o Washington/Wabash y camine entre cinco y siete minutos.
   - q: ¿Cuánto tiempo conviene dedicarle a la visita?
     a: Entre 15 y 20 minutos alcanzan para ver el frente, la carta de Washington en la parte trasera del pedestal y tomar algunas fotos. Se puede combinar con el Riverwalk o el Chicago Architecture Center para una salida más larga.
   - q: ¿A quién representa la estatua?
@@ -42,8 +42,8 @@ Es la carta en la que se declara que Estados Unidos "no da sanción al fanatismo
 
 El monumento se encuentra del lado del Loop respecto al río, a poca distancia a pie de varias líneas de tren.
 
-- **Estación State/Lake** (líneas Brown, Green, Orange, Pink y Purple): camine hacia el norte por State o Wabash hasta el río, unos cinco minutos.
-- **Estación Lake** (línea Red): en la misma dirección, unos minutos más.
+- **Estación Lake** (línea Red): camine hacia el norte por State o Wabash hasta el río, unos cinco minutos.
+- **Clark/Lake o Washington/Wabash** (líneas Brown, Green, Orange, Pink y Purple): entre cinco y siete minutos a pie. State/Lake, la estación elevada que antes era la más cercana, está cerrada por reconstrucción desde enero de 2026 y debería reabrir en 2029.
 - **Desde la Magnificent Mile**: cruce el puente de Wabash Avenue hacia el sur; el monumento espera justo al pie del puente.
 - **Desde el Riverwalk**: suba por las escaleras hasta el nivel de la calle, cerca de Wabash.
 

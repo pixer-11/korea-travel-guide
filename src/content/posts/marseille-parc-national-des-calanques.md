@@ -1,6 +1,6 @@
 ---
 title: 'Parc national des Calanques: Marseille Travel Guide'
-description: Go early (ideally on the first bus or by 8am on foot) and pick one calanque (Sormiou, Morgiou, or the boat-only Sugiton/En-Vau) rather than trying to see the park in one sweep.
+description: 'How to visit the Calanques from Marseille by bus, on foot or by boat: which cove to pick, when Sugiton has to be booked, and what happens when the fire risk closes the paths.'
 country: France
 region: Marseille
 category: attraction
@@ -14,41 +14,33 @@ gallery:
 place:
   id: ChIJySHEzzW4yRIRniAPBwmntxo
   name: Parc national des Calanques
-  address: '13008 Marseille, France'
+  address: 13008 Marseille, France
   rating: 4.7
   userRatingsTotal: 21245
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=1925191022939152542&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=1925191022939152542&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 43.2178391
   lng: 5.4430178
   phone: +33 4 20 10 50 00
-  openingHours:
-    - 'Monday: Open 24 hours'
-    - 'Tuesday: Open 24 hours'
-    - 'Wednesday: Open 24 hours'
-    - 'Thursday: Open 24 hours'
-    - 'Friday: Open 24 hours'
-    - 'Saturday: Open 24 hours'
-    - 'Sunday: Open 24 hours'
+  hoursOmitted: open all year and free; from 1 June to 30 September the prefecture can close the paths for the day because of fire risk
 tags:
   - marseille
   - top attraction
-quickAnswer: Go early (ideally on the first bus or by 8am on foot) and pick one calanque (Sormiou, Morgiou, or the boat-only Sugiton/En-Vau) rather than trying to see the park in one sweep. In summer you must reserve a free access permit online for the most popular inland trailheads, and cars are banned from the calanque roads themselves, so plan on walking 30-60 minutes each way from the park-and-ride gates.
+quickAnswer: Pick one calanque and give it half a day. From Marseille, the easiest are Sugiton (bus B1 to Luminy, then about 45 minutes on foot) and Sormiou (bus 22 or 23, then about an hour on foot). Sugiton must be booked online, free of charge, on set summer dates, and from June to September a red fire-risk day closes the paths altogether. Excursion boats sail into the coves but don't land.
 faq:
-  - q: Do I need a permit to visit the Calanques?
-    a: For the busiest inland trailheads (Sugiton, Sormiou, Marseilleveyre) during summer high-risk days, the park requires a free online access permit booked in advance. Rules and dates vary by year, so check the official Parc national des Calanques website before you go.
+  - q: Do I have to book to visit the Calanques?
+    a: Only for Sugiton and the neighbouring Pierres Tombées, and only on set summer dates. In 2026 these were 20 and 21 June, every day from 27 June to 30 August, and 5, 6, 12 and 13 September. The booking is free and made online. The other calanques need no booking, as long as the paths are open that day.
   - q: Can I drive to the calanques?
-    a: Not directly. Cars are banned on the roads leading into the coves during peak season; you park at gated lots like Les Baumettes (for Sormiou) or the Morgiou gate and walk 30-45 minutes down to the water.
+    a: Not on the busiest days. The roads to Sormiou, Morgiou and Callelongue are closed to cars and motorbikes from 7am to 7pm at weekends and on public holidays from the Easter holidays, and every day from mid-June to the last weekend of August. The roads to Sormiou and Morgiou also close at weekends in September. City buses run to the start of the paths.
   - q: How long should I spend at the Calanques?
-    a: Budget at least half a day for one calanque, including the walk in and out. A full day lets you swim, eat something at a cabanon, and walk out before the afternoon heat peaks.
-  - q: What's the best way to avoid the crowds?
-    a: Arrive at the trailhead by 8am on foot or take the first available boat from the Vieux-Port; parking lots and popular coves like Sormiou fill up by mid-morning, especially on summer weekends.
-  - q: Is it easy to combine with a Marseille city visit?
-    a: Yes, several access gates are a short bus or metro ride from central Marseille, so you can pair a morning at the calanques with an afternoon at the Vieux-Port or Notre-Dame de la Garde.
+    a: Half a day for one calanque. Count about 45 minutes each way for Sugiton and an hour each way for Sormiou or Morgiou, plus time to swim and a slower climb back. En-Vau, reached from Cassis, takes about three and a half hours of walking there and back.
+  - q: Can I get off the boat in the calanques?
+    a: No. The boats sail into the coves but don't let passengers off. One of the Vieux-Port companies explains that the park's restrictions rule out dropping anyone on a beach. In July and August it runs a tour with about 30 minutes of swimming from the boat.
+  - q: What happens on a red fire-risk day?
+    a: All the paths in the hills are closed, and a Sugiton booking is cancelled. Boats can still sail along the coast. The Frioul islands, the shore between La Madrague de Montredon and Callelongue, and the Grand Mugel cove in La Ciotat stay open. The colour for the next day is announced at about 5pm, from 1 June to 30 September.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-16'
+updatedDate: '2026-12-25'
 heroImage:
   url: >-
     https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Coucher_de_soleil%2C_Marseilleveyre%2C_Parc_national_des_Calanques%2C_2014-04-06.jpg/3840px-Coucher_de_soleil%2C_Marseilleveyre%2C_Parc_national_des_Calanques%2C_2014-04-06.jpg
@@ -62,32 +54,57 @@ heroImage:
 ---
 ## Why go
 
-The Calanques are what happens when the limestone spine of Provence decides to meet the Mediterranean head-on. Sheer white cliffs, some over 400 metres high, drop into water that shifts from turquoise in the shallows to a deep, almost ink-blue further out. Created as France's ninth national park in 2012, this is the only park in Europe that is simultaneously mountain, forest, and marine reserve, stretching roughly 20km of coastline between Marseille's southern edge and Cassis.
+The B1 bus leaves Castellane, in the middle of Marseille, and ends at the edge of a national park. Three quarters of an hour after getting off you can be at the foot of a white cliff with your feet in the sea.
 
-You come here for the light bouncing off the rock, the smell of pine and thyme baking in the sun, and the particular quiet of a cove you can only reach on your own two feet.
+Calanques are narrow, deep inlets in the limestone between Marseille and Cassis. In 2012 they became France's tenth national park, and more than four-fifths of its protected core is sea. On land there are Aleppo pines, rosemary and a great deal of bare rock. The park counts about three million visits a year, so the month and the hour you choose make a real difference.
+
+## Which calanque to choose
+
+- **Sugiton** suits a first visit without a car. A shaded track runs from the Luminy campus to the Col de Sugiton, and a path marked in red drops from there to the water. A short detour leads to a viewpoint high above the cove. With the viewpoint, the park gives 4.6 km and two hours of walking in all.
+- **Sormiou** has a sandy beach, a small harbour and about a hundred *cabanons*, plain seaside cabins that stay in the same families for generations. The path from Les Baumettes takes about an hour and has next to no shade.
+- **Morgiou** is the next inlet along, with cabanons around a fishing harbour. It is also about an hour's walk from Les Baumettes.
+- **Port-Pin and En-Vau** are easier to reach from Cassis. Port-Pin is 4 km there and back from Port-Miou, over rock that is sharp and slippery in places. En-Vau is the one on the postcards: a small pebble beach between two walls of rock. It is about 7.5 km there and back, the park rates the route difficult, and there are no lifeguards.
+
+Strong walkers can cross the whole park on the GR 98-51, about 40 km, usually in two or three days. The park divides it into three stages, and camping along the way is forbidden.
 
 ## Getting there
 
-There's no single "entrance". The park is a mosaic of trailheads. From central Marseille, bus line 23 or the M2 metro to Sormiou takes you toward the Les Baumettes gate, from where it's about a 45-minute walk down a stony track to Calanque de Sormiou. For Morgiou, buses run from Marseille's 8th arrondissement to a similar park-and-ride gate. If you'd rather skip the walk, small boats depart from the Vieux-Port for Sugiton, En-Vau, and Port-Miou, dropping you almost directly onto the pebbles.
+There is no main entrance. Each calanque has its own path, and from Marseille the city buses reach most of them:
 
-Driving is discouraged and often blocked: private cars are banned on the calanque access roads in peak season, and the park-and-ride car parks fill by mid-morning.
+- **Sugiton:** bus B1 from Castellane (metro lines 1 and 2) to the last stop, Luminy PN des Calanques.
+- **Sormiou and Morgiou:** bus 22 from the Rond-Point du Prado metro station (line 2) to its terminus at Les Baumettes. For Sormiou you can also take bus 23 from the same station to La Cayolle and follow the tarmac road over the pass, which takes about 1 hour 15 minutes.
+- **Callelongue:** bus 19 from Castellane to La Madrague de Montredon, then bus 20, which stops beside the cove.
+- **Cassis:** a regional train, or coach 78 from Castellane. In Cassis, a shuttle runs from the town centre to Port-Miou, where the path to Port-Pin and En-Vau begins.
 
-## What to see and do
+If you drive, leave nothing in the car: the car parks at the start of the paths are not watched.
 
-Sormiou is the most accessible cove, wide enough for a small fishing hamlet of red-roofed cabanons and a couple of seasonal restaurants, good if you want a swim without too much scrambling. Morgiou has a similar cluster of cabins and a narrower, more sheltered inlet. For drama, En-Vau is the postcard shot: a slot canyon of rock walls opening onto a tiny beach, reachable by a steep, rope-assisted trail or by boat.
+### By boat
 
-Sugiton, closer to Marseille and popular with university students from Luminy campus next door, has a short but genuinely steep descent rewarded by clear, calm water good for snorkelling. Hikers can also link several calanques via the GR98 coastal trail, though the sun-exposed limestone offers almost no shade, so this is not a casual afternoon stroll in July.
+Boats leave the Vieux-Port in Marseille and the harbour in Cassis all year round, weather permitting. From Marseille, the tour as far as Sugiton takes about two hours, and the one past all twelve calanques to Cassis about 3 hours 15 minutes. From Cassis you can choose anything from three coves in an hour to nine in 2 hours 20 minutes. You see the cliffs from below, but you stay on board: under the park's rules the tour boats can't put anyone ashore on the beaches.
+
+## Summer rules
+
+**Fire risk, 1 June to 30 September.** At about 5pm each day the prefecture decides whether the paths will be open the next day. Green and yellow mean you can go in. Red means nobody can, with or without a booking. On those days you can still take a boat, visit the Frioul islands or follow the shore from La Madrague de Montredon to Callelongue.
+
+**Booking for Sugiton.** Up to 2,500 people a day used to walk down to this small cove, and the soil was washing away from under the pines. On the busiest dates you now need a free booking from the park's website. In 2026 that meant 20 and 21 June, every day from 27 June to 30 August, and the first two weekends of September. Slots open at 9am three days ahead and close at 6pm the day before, for up to five people per booking. The scheme runs until 2027. The 2026 dates were published at the start of May.
+
+**Road closures.** The roads down to Sormiou, Morgiou and Callelongue are closed to motor vehicles from 7am to 7pm at weekends and on public holidays from the Easter holidays, then every day from mid-June to the last weekend of August (12 June to 30 August in 2026). Sormiou and Morgiou stay closed to cars at weekends in September. Walkers and cyclists can pass at any time.
 
 ## When to go
 
-Late spring (May-June), and September are the sweet spot: warm enough to swim, cooler underfoot than midsummer, and before the peak crowds. July and August bring intense heat, and the park often restricts access to certain trailheads (Sugiton, Sormiou, Marseilleveyre) on high-fire-risk days, with free permits required in advance. Check the park's official site before you go, since rules shift year to year. Winter and early spring bring rough seas that can cancel boat trips but also empty out the trails almost entirely.
+April, May and October are the easiest months. The paths don't close for fire risk, Sugiton needs no booking, and it is cool enough to walk in the middle of the day. The sea is warmest from July to September, but the crowds, the heat and the closures all come then too. If you go in summer, be on the path by 8am. Winter is quiet. Boats are cancelled more often, though, and in December it gets dark soon after 5pm, so start the climb back in good time.
 
-## How to visit like a local
+## Before you set off
 
-This is one of the most visited natural sites in France, so the goal isn't finding a secret corner, it's timing your visit to dodge the crush. Arrive at the trailhead gates by 8am; by mid-morning the park-and-ride lots at Sormiou and Morgiou are full and latecomers are turned away or left circling for parking. Bring your own water and food, there's little to buy once you're past the gates, and what exists at Sormiou's summer cabanons is limited and cash-plus-card, not a proper supermarket.
-
-Wear actual hiking shoes, not sandals; the limestone trails are loose scree and sharper than they look, and this is the single most common mistake visitors make, arriving in flip-flops for what is genuinely a mountain trail. Pack out everything you bring in, there are no bins in the park itself, and know that fires, drones, and dogs off-leash are all prohibited to protect the fragile scrubland habitat. If you're coming by boat, book the crossing a few days ahead in summer; the small operators sell out.
+- Wear sturdy shoes with a good grip. The park asks people not to come in flip-flops, and its most common accidents are sunstroke, dehydration and falls.
+- Take at least 1.5 litres of water per person for half a day, and two litres for Sormiou or En-Vau. There are no drinking fountains and no bins in the calanques.
+- Smoking and any kind of fire are banned throughout the park, including on the beaches. So are drones, loudspeakers and camping. Dogs must be kept on a lead.
+- Bring lunch. Le Château, a family restaurant at Sormiou, was open from 4 April to 5 July and from 24 August to 18 October in 2026. It takes reservations but not bank cards. If you give your number plate when you book a table, you can drive down even when the road is closed.
 
 ## Nearby
 
-Cassis, the postcard harbor town at the park's eastern edge, makes a good base for boat tours into the calanques and has its own cluster of seafood restaurants along the port. On the Marseille side, the Vieux-Port and the hilltop basilica of Notre-Dame de la Garde are both a short drive or metro ride from the park's western gates, easy to combine with a half-day calanque visit if you start early.
+The entrance to the Cosquer Cave lies 37 metres under water near Cap Morgiou. Its paintings of horses, seals and great auks are between 19,000 and 27,000 years old, and you can see a replica at Cosquer Méditerranée, next to the MuCEM in Marseille.
+
+In Cassis, the Route des Crêtes climbs over Cap Canaille, at 394 metres the highest sea cliff in France. It is closed to motor vehicles every Sunday and on red fire-risk days.
+
+On a clear day you can also make out the ridge of the Calanques from the terrace of Notre-Dame de la Garde.

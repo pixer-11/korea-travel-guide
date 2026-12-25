@@ -48,6 +48,10 @@ export const PROSE_GUARD_PATTERNS = [
       'i',
     ),
   },
+  // A ward number out of an address, read as the name of a neighbourhood: "starts at CHD - 3
+  // khoroo" (Ulaanbaatar's first plan, 2026-12-25). A plus code is not in here: "enter
+  // 4835+97 in Grab" is how you find the lookout in Da Nang.
+  { name: 'ward-code', re: /\bkhoroo\b/i },
   { name: 'currency-symbol', re: /[$€£¥₩]\s?\d/ },
   { name: 'currency-code', re: /\b\d+\s?(usd|krw|jpy|thb|won|baht|yen)\b/i },
 ];

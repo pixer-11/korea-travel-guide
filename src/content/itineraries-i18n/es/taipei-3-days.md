@@ -1,39 +1,39 @@
 ---
 lang: es
 slug: taipei-3-days
-sourceHash: 563e3643362289ec33578ffec3f49515c21e5050
-sourceText: 0a84e40ff5b7ece42a63c39930680b93655b1a15
+sourceHash: bade8c40991fdaba335f4c62054965dda59a9750
+sourceText: a2f6a190fa6cba2e4ec6002d162e30b50150ff48
 title: 'Taipéi en 3 días: templos, museos y vistas de montaña'
-description: Un itinerario de 3 días por Taipéi que recorre templos y museos en Zhongshan, Datong y Zhongzheng, sube a la ladera de la montaña para ver aviones, visita el Museo del Palacio Nacional y llega hasta la antigua calle junto al río en Tamsui.
-quickAnswer: 'Este es un itinerario de 3 días por Taipéi: el primer día combina templos, arte contemporáneo y un jardín botánico en los distritos de Zhongshan, Datong y Zhongzheng; el segundo día sube a un mirador en la ladera de la montaña para ver aviones antes de dedicarse al Museo del Palacio Nacional y al Parque Nacional Yangmingshan; el tercer día va desde las calles antiguas de Wanhua y Datong hasta la orilla del río en Tamsui.'
+description: 'Tres días en Taipéi: templos, museos y un jardín botánico en el centro, las fumarolas de Yangmingshan y el Museo del Palacio Nacional, y al final calles antiguas y la orilla del río en Tamsui.'
+quickAnswer: 'Dedique el primer día al centro: el templo Xingtian, el arte contemporáneo del MOCA Taipéi, el Museo Nacional de Taiwán y el Jardín Botánico. El segundo, suba temprano a Yangmingshan para ver las fumarolas, visite por la tarde el Museo del Palacio Nacional y termine en la ladera sobre Jiantan, donde los aviones pasan bajos sobre las luces de la ciudad. El tercer día va de los soportales de ladrillo de Bopiliao y las tallas del templo Baoan hasta la orilla del río en Tamsui. Si uno de sus días cae en lunes, déjelo para el tercero, porque los museos de los dos primeros no abren.'
 faq:
-  - q: ¿Cuánto hay que caminar en este itinerario por Taipéi?
-    a: La mayoría de los días combinan caminatas cortas con transporte público para los trayectos más largos, como el recorrido de 2,3 km del segundo día o los tramos de 5,5 km y 16,7 km en transporte del tercer día, así que conviene llevar calzado cómodo y usar una tarjeta de transporte tipo EasyCard.
-  - q: ¿Qué día tiene más tiempo al aire libre?
-    a: El segundo día se inclina hacia el aire libre, combinando la vista desde la Ruta de Senderismo Jiantanshan en el Mirador de Observación de Aviones de Old Place con el paisaje volcánico abierto del Parque Nacional Yangmingshan.
-  - q: ¿Este itinerario tiene más actividades por la mañana o por la tarde?
-    a: 'Está bastante equilibrado: cada día comienza con una o dos paradas matutinas y se asienta en visitas más largas por la tarde, como el Museo del Palacio Nacional o la Calle Antigua de Tamsui, una vez que el ritmo se relaja.'
-  - q: ¿Es necesario reservar algo con antelación?
-    a: Nada de lo incluido aquí requiere reserva previa; las paradas son templos, museos, parques y una calle antigua, así que la planificación principal gira en torno a si se visita entre semana o en fin de semana.
-  - q: ¿Conviene ir entre semana o en fin de semana?
-    a: Entre semana funciona mejor en general, ya que varias paradas, entre ellas el MOCA Taipéi, el Museo del Palacio Nacional, el Parque Nacional Yangmingshan y la Calle Antigua de Tamsui, se llenan notablemente más los fines de semana.
+  - q: ¿Hay que caminar mucho?
+    a: 'Los días de ciudad son cómodos: paseos cortos entre una visita y otra, y metro o autobús para los trayectos largos. El que exige piernas es el segundo, con senderos de montaña por la mañana y una subida empinada por escalones de piedra hasta el mirador al final del día. Lleve calzado que agarre bien y una EasyCard para el metro y los autobuses.'
+  - q: ¿Qué día se pasa más tiempo al aire libre?
+    a: El segundo. Empieza entre las fumarolas de Yangmingshan y termina en la ladera de Jiantan, con el Museo del Palacio Nacional en medio. Lleve una chaqueta ligera incluso en verano, porque en la montaña hace más fresco que en la ciudad, y una linterna para bajar del mirador.
+  - q: ¿Qué hago si uno de los días es lunes?
+    a: Déjelo para el tercer día y quite Bopiliao. El MOCA Taipéi, el Museo Nacional de Taiwán, el Museo del Palacio Nacional y Bopiliao descansan los lunes, mientras que el templo Baoan y la calle vieja de Tamsui se pueden visitar cualquier día.
+  - q: ¿Hay que reservar algo?
+    a: No. En los templos, las calles antiguas, el Jardín Botánico, Yangmingshan y el mirador se entra sin más, y en los museos se compra la entrada en taquilla. Para el Museo del Palacio Nacional, en un día concurrido compensa comprarla por internet y ahorrarse la cola.
+  - q: ¿Es mejor ir entre semana o en fin de semana?
+    a: Entre semana, si puede elegir. Los fines de semana Yangmingshan, la calle vieja de Tamsui y el mirador de aviones se llenan de gente de la ciudad, y el Museo del Palacio Nacional tiene su mayor afluencia. Si solo dispone de un fin de semana, empiece el segundo día lo antes posible.
 days:
   - label: Templos y museos de Zhongshan a Zhongzheng
-    intro: El día comienza en el distrito de Zhongshan, en el Templo Xingtian, antes de cruzar al distrito de Datong para visitar las galerías de arte contemporáneo del MOCA Taipéi. Desde allí continúa hacia el sur, al distrito de Zhongzheng, combinando el Museo Nacional de Taiwán con la calma al aire libre del Jardín Botánico de Taipéi.
-  - label: Aviones en la ladera y tesoros del palacio
-    intro: Comience en la Ruta de Senderismo Jiantanshan, en el distrito de Zhongshan, para disfrutar de una vista elevada de la ciudad, y luego instálese durante la tarde en el distrito de Shilin. El Museo del Palacio Nacional y el paisaje volcánico del Parque Nacional Yangmingshan completan un día que cambia los templos por amplias vistas abiertas.
+    intro: Empiece en el distrito de Zhongshan, en el templo Xingtian, y pase al de Datong para ver arte contemporáneo en el MOCA Taipéi. Por la tarde baje al distrito de Zhongzheng, donde el Museo Nacional de Taiwán y el Jardín Botánico quedan a un paseo uno del otro.
+  - label: Fumarolas, tesoros del palacio y aviones al anochecer
+    intro: Suba primero a Yangmingshan, cuando la niebla aún cubre las fumarolas y queda sitio en los autobuses. Baje después al distrito de Shilin para pasar la tarde en el Museo del Palacio Nacional, y termine en el sendero de Jiantanshan, en el distrito de Zhongshan, viendo aterrizar los aviones mientras se encienden las luces.
   - label: Calles antiguas hasta la orilla del río en Tamsui
-    intro: La mañana comienza entre los pórticos de ladrillo del Bloque Histórico Bopiliao, en el distrito de Wanhua, para luego trasladarse al distrito de Datong y admirar la piedra tallada del Templo Dalongdong Baoan. La tarde termina más lejos, en el distrito de Tamsui, paseando entre los puestos de comida y la orilla del río de la Calle Antigua de Tamsui.
+    intro: La mañana empieza en el distrito de Wanhua, bajo los soportales de ladrillo de Bopiliao, y sigue en el de Datong, con la piedra tallada y las figuras de colores del tejado del templo Baoan. Reserve la tarde para el distrito de Tamsui, al final de la línea roja, donde los puestos de comida llevan hasta el río.
 whys:
-  taipei-xingtian-temple: Este templo del distrito de Zhongshan, dedicado a Guan Gong, atrae constantemente a locales que buscan bendiciones para la carrera y las finanzas, lo que lo convierte en una primera parada fácil para ver de cerca la devoción cotidiana.
-  new-taipei-museum-of-contemporary-art-taipei: Instalado en un antiguo edificio escolar de ladrillo rojo en el distrito de Datong, el MOCA Taipéi dedica la media mañana a galerías de arte contemporáneo que merecen la mayor parte de dos horas.
-  taipei-national-taiwan-museum: Situado dentro del Parque de la Paz 228, este edificio con cúpula de 1915 alberga exhibiciones de historia natural y de la cultura indígena formosana, un sólido punto de anclaje para la tarde en el distrito de Zhongzheng.
-  taipei-taipei-botanical-garden: Un circuito gratuito y al aire libre entre estanques de loto y el Jardín de Hierbas en el distrito de Zhongzheng, una manera tranquila de cerrar la tarde después de dos paradas en museos.
-  new-taipei-old-place-airplane-observation-deck: Se llega a través de la Ruta de Senderismo Jiantanshan, por encima de Jiantan, y este mirador ofrece vistas de los aviones descendiendo hacia el Aeropuerto de Songshan con el Taipéi 101 de fondo, una manera impactante de comenzar el día.
-  new-taipei-national-palace-museum: Uno de los mayores atractivos del distrito de Shilin, este museo alberga la famosa Col de Jade y la Piedra con Forma de Carne, y merece una visita larga y sin prisas por la tarde.
-  new-taipei-yangmingshan-national-park: Al norte de la ciudad, los picos volcánicos y las fumarolas humeantes de este parque nacional ofrecen un amplio cierre para la tarde, con tiempo suficiente para explorar los alrededores de la Montaña Qixing.
-  new-taipei-bopiliao-historical-block: Estos pórticos de ladrillo en el distrito de Wanhua conservan un paisaje urbano más antiguo cerca de Ximending y el Templo Longshan, una manera rápida y llena de ambiente de comenzar el día.
-  new-taipei-dalongdong-baoan-temple: Este templo de la dinastía Qing en el distrito de Datong es conocido por su columna de piedra tallada con un dragón de 1804 y su detallado trabajo de tejado jiaozhi, una valiosa segunda parada matutina dedicada al dios de la medicina Baosheng Dadi.
-  taipei-tamsui-old-street: Al final de la línea roja, en el distrito de Tamsui, esta calle peatonal de puestos de comida y tiendas desciende hasta la orilla del río, un lugar apropiado para cerrar el viaje al final de la tarde.
+  taipei-xingtian-temple: A este templo del distrito de Zhongshan llega gente desde primera hora para pedir a Guan Gong suerte en el trabajo y los negocios. En media hora se ve de cerca la fe de todos los días.
+  new-taipei-museum-of-contemporary-art-taipei: Arte contemporáneo en una escuela de ladrillo rojo de principios del siglo XX. A esa hora el museo acaba de abrir y las salas están en su momento más tranquilo.
+  taipei-national-taiwan-museum: Un edificio con cúpula de 1915 dentro del Parque Conmemorativo de la Paz 228. Reúne la historia natural de Taiwán y las culturas de sus pueblos indígenas.
+  taipei-taipei-botanical-garden: Estanques de lotos, un jardín de hierbas y mucha sombra, todo gratis. Después de dos museos, es un buen sitio para sentarse antes de cenar.
+  new-taipei-yangmingshan-national-park: Laderas teñidas de amarillo, vapor que silba y olor a azufre, a cerca de una hora en autobús del centro. Por la mañana hay calma en las fumarolas de Xiaoyoukeng, y en cuatro horas da tiempo a recorrer también un sendero corto.
+  new-taipei-national-palace-museum: El Repollo de Jade y la Piedra con Forma de Carne son más pequeños de lo que uno espera y siempre están rodeados de gente, así que véalos primero. Después podrá ver sin prisa las cerámicas Song y los bronces.
+  new-taipei-old-place-airplane-observation-deck: Los aviones bajan hacia el aeropuerto de Songshan con el Taipéi 101 al fondo, tan cerca que se lee el nombre de la aerolínea. Suba con la última luz, quédese hasta que se ilumine la ciudad y baje con linterna.
+  new-taipei-bopiliao-historical-block: Estos soportales de ladrillo cerca del templo Longshan conservan el aspecto del Taipéi antiguo. Es una manzana pequeña, buena para empezar el día sin cansarse.
+  new-taipei-dalongdong-baoan-temple: Busque la columna de piedra con el dragón en la sala delantera y levante luego la vista hacia las figuras de cerámica del tejado. El templo está dedicado a Baosheng Dadi, dios de la medicina, y a primera hora es cuando está más tranquilo.
+  taipei-tamsui-old-street: Vaya picando de puesto en puesto y salga luego a la orilla para ver la puesta de sol tras el monte Guanyin. Es la última parada de la línea roja, así que la vuelta es fácil.
 rainWhys: {}
 ---
