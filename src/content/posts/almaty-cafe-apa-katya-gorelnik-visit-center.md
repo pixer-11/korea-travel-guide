@@ -82,7 +82,7 @@ faq:
     a: The Gorelnik hot spring and the gorge with its two waterfalls are right beside it. Shymbulak is a separate outing, by gondola from Medeu.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-25'
+updatedDate: '2026-12-26'
 ---
 
 ## Named after a teacher
@@ -93,10 +93,10 @@ Apa Katya was a real person: a schoolteacher who taught thousands of children an
 
 As of December 2026 you can't drive here, and you can't walk up the road either. The stretch from Medeu to Shymbulak is closed to cars and pedestrians from 1 October 2026 to 31 March 2028 for road works. Walkers use the **Student Trail** (*Studencheskaya tropa*) instead. It starts at the last stop of buses 12 and 21, by the Medeu dam, and comes out at the visitor centre.
 
-- It is an earth path with steep sections, so wear hiking shoes or trainers with grip.
+- It is an earth path with steep sections, so wear hiking shoes with good grip.
 - Allow up to two hours for the climb.
 - In winter, start in the morning and be back at the bus stop before dark.
-- Phone the visitor centre before you leave (+7 701 710 9559). In October 2026 the area was shut completely for four days while drainage pipes were laid under the road.
+- Phone the visitor centre before you leave (+7 701 710 9559) and, if there is snow or ice, ask whether the trail is passable. In October 2026 the area was shut completely for four days while drainage pipes were laid under the road.
 
 ## What's on the table
 

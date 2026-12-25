@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: charyn-charyn-canyon
-srcHash: '0aa71e98dc0b'
+srcHash: 'f5bc137946ab'
 title: 'Cañón de Charyn: guía de viaje (4.8★)'
 description: A unos 200 km al este de Almaty, en la región de Almaty (Kazajistán), se encuentra el cañón de Charyn. Con una valoración de 4.8★ (355 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
 quickAnswer: El cañón de Charyn se encuentra en la región de Almaty, en Kazajistán, a unos 200 km al este de la ciudad de Almaty. Conviene visitarlo en primavera o en otoño, cuando el calor del verano no impide bajar a pie por el Valle de los Castillos hasta el río Charyn. Desde Almaty, la excursión ocupa un día entero. Actualmente el parque abre de 9am–6pm, aunque el horario varía según la temporada, de modo que es aconsejable confirmarlo antes de salir.
@@ -75,7 +75,7 @@ En el control se habla ruso y kazajo. Un simple «zdravstvuyte» (hola) y un «s
 
 ## Más allá del Valle de los Castillos
 
-Charyn es un cañón largo y sus demás sectores tienen un aspecto muy distinto. El Cañón Negro presenta paredes más oscuras y una caída más profunda, mientras que el Cañón Lunar y el Cañón Amarillo son más claros y de aire casi selenita. A todos ellos se llega por pistas más accidentadas, normalmente con un conductor local que las conozca.
+Charyn es un cañón largo y sus demás sectores tienen un aspecto muy distinto. El Cañón Negro presenta paredes más oscuras y una caída más profunda, y su mirador con barandilla está justo al lado de la carretera a Saty. El Cañón Lunar y el Cañón Amarillo son más claros y de aire casi selenita. A estos dos se llega por pistas más accidentadas, normalmente con un conductor local que las conozca.
 
 El bosquete de fresnos se extiende a orillas del río, en otra zona del parque alejada del sendero principal. Es el lugar indicado si busca sombra y canto de pájaros en lugar de roca. Estos sectores reciben muchos menos visitantes que el Valle de los Castillos; si dispone de un segundo día, allí sentirá el cañón como algo casi exclusivamente suyo.
 

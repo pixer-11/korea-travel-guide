@@ -1,6 +1,6 @@
 ---
 title: "Royal Botanic Garden: Sydney Travel Guide (4.7★)"
-description: Royal Botanic Garden Sydney covers the harbour foreshore of Farm Cove, between the Sydney Opera House and Mrs Macquaries Point in central Sydney, and is open daily from 7am to 5pm. 4.7★ (25,525 reviews). What visitors say, hours, and tips.
+description: Royal Botanic Garden Sydney covers the harbour foreshore of Farm Cove, between the Sydney Opera House and Mrs Macquaries Point in central Sydney, and is open every day from 7am until around sunset. 4.7★ (25,525 reviews). What visitors say, hours, and tips.
 country: "Australia"
 region: "Sydney"
 category: "attraction"
@@ -19,26 +19,18 @@ gallery:
     license: "wikimedia"
     source: "https://commons.wikimedia.org/wiki/File:Sydney_(AU),_Royal_Botanic_Gardens_--_2019_--_3082.jpg"
 place:
-  id: "ChIJWaTdYGuuEmsRoOfx-Wh9AQ8"
-  name: "Royal Botanic Garden Sydney"
-  address: "Mrs Macquaries Rd, Sydney NSW 2000, Australia"
+  id: ChIJWaTdYGuuEmsRoOfx-Wh9AQ8
+  name: Royal Botanic Garden Sydney
+  address: Mrs Macquaries Rd, Sydney NSW 2000, Australia
   rating: 4.7
   userRatingsTotal: 25525
-  googleMapsUrl: "https://maps.google.com/?cid=1081283275369080736&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=1081283275369080736&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: -33.864185899999995
   lng: 151.2165708
-  phone: "+61 2 9231 8111"
-  openingHours:
-    - "Monday: 7:00 AM – 5:00 PM"
-    - "Tuesday: 7:00 AM – 5:00 PM"
-    - "Wednesday: 7:00 AM – 5:00 PM"
-    - "Thursday: 7:00 AM – 5:00 PM"
-    - "Friday: 7:00 AM – 5:00 PM"
-    - "Saturday: 7:00 AM – 5:00 PM"
-    - "Sunday: 7:00 AM – 5:00 PM"
+  phone: +61 2 9231 8111
   busyness:
-    updated: 2026-10-01
+    updated: 2026-10-01T00:00:00.000Z
     weekdayQuiet:
       - 7
       - 8
@@ -54,24 +46,26 @@ place:
       - 14
       - 15
       - 16
-    venueId: "ven_3851413968572d78664f6f52736d4575754759645461574a496843"
+    venueId: ven_3851413968572d78664f6f52736d4575754759645461574a496843
+  hoursOmitted: 'Closing time follows the season: opens 7am all year; closes 8pm November to February, 6:30pm March, 6pm April and September, 5:30pm May and August, 5pm June and July, 7:30pm October (botanicgardens.org.au)'
 tags:
   - "sydney"
   - "park"
-quickAnswer: "Royal Botanic Garden Sydney covers the harbour foreshore of Farm Cove, between the Sydney Opera House and Mrs Macquaries Point in central Sydney, and is open daily from 7am to 5pm. Go early: it is quietest from 7am to 9am on weekdays and 7am to 10am on weekends. Avoid weekend afternoons from 12pm to 5pm, when the lawns and harbour paths are at their busiest."
+quickAnswer: 'Royal Botanic Garden Sydney covers the harbour foreshore of Farm Cove, between the Sydney Opera House and Mrs Macquaries Point in central Sydney, and is open every day from 7am until around sunset: 8pm from November to February, 5pm in June and July. Go early: it is quietest from 7am to 9am on weekdays and 7am to 10am on weekends. Avoid weekend afternoons from 12pm to 5pm, when the lawns and harbour paths are at their busiest.'
 faq:
-  - q: "When is the quietest time to visit Royal Botanic Garden Sydney?"
-    a: "The quietest times are 7am to 9am on weekdays and 7am to 10am on weekends. Try not to arrive between 12pm and 5pm on weekends, the busiest stretch of the week."
-  - q: "What are the opening hours?"
-    a: "The listed hours are 7am to 5pm, seven days a week. Check the official website before you go in case hours change for the season or an event."
-  - q: "How do I get to the Royal Botanic Garden by public transport?"
-    a: "Take a train, ferry or the L2/L3 light rail to Circular Quay. From there it is about a ten-minute walk past the Opera House to the Queen Elizabeth II Gate. St James and Martin Place stations are closer to the Palace Garden Gate on Macquarie Street."
-  - q: "How long should I spend there?"
-    a: "Allow two to three hours to see the rose garden, fernery and Calyx and walk out to Mrs Macquarie's Chair. With a picnic or children heading for Jurassic Jungle, plan for half a day."
-  - q: "What is nearby?"
-    a: "The Sydney Opera House and Circular Quay are at the western edge. The Domain and the Art Gallery of New South Wales are on the eastern side, and Mrs Macquarie's Chair is at the tip of the peninsula."
+  - q: When is the quietest time to visit Royal Botanic Garden Sydney?
+    a: The quietest times are 7am to 9am on weekdays and 7am to 10am on weekends. Try not to arrive between 12pm and 5pm on weekends, the busiest stretch of the week.
+  - q: What are the opening hours?
+    a: The gates open at 7am every day of the year. They close at 8pm from November to February, 6:30pm in March, 6pm in April and September, 5:30pm in May and August, 5pm in June and July, and 7:30pm in October. The garden can close early in extreme weather.
+  - q: How do I get to the Royal Botanic Garden by public transport?
+    a: Take a train, ferry or the L2/L3 light rail to Circular Quay. From there it is about a ten-minute walk past the Opera House to the Queen Elizabeth II Gate. St James and Martin Place stations are closer to the Palace Garden Gate on Macquarie Street.
+  - q: How long should I spend there?
+    a: Allow two to three hours to see the rose garden, fernery and Calyx and walk out to Mrs Macquarie's Chair. With a picnic or children heading for Jurassic Jungle, plan for half a day.
+  - q: What is nearby?
+    a: The Sydney Opera House and Circular Quay are at the western edge. The Domain and the Art Gallery of New South Wales are on the eastern side, and Mrs Macquarie's Chair is at the tip of the peninsula.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-26'
 ---
 
 ## Farm Cove, the oldest garden in the country
@@ -123,14 +117,14 @@ Keep your sandwiches covered. The ibis and cockatoos have learned exactly what a
 
 Bring binoculars if birds are your thing. The mix of open lawn, old trees and water draws more species than you'd expect this close to the CBD.
 
-## Picnics, paths and the 5pm gates
+## Picnics, paths and closing time
 
 Walking on the grass is welcome here, and Sydneysiders treat the lawns as a backyard. Spread a rug under a fig and you fit right in. People bring takeaway from Circular Quay or Macquarie Street rather than relying on the garden's own options.
 
 A few habits that make the day smoother:
 
 - **Arrive at 7am**, especially on weekends. The 12pm to 5pm weekend stretch is the busiest of the week.
-- **Watch the clock.** The listed hours are 7am to 5pm every day, so a sunset picnic means moving to the harbour foreshore outside the gates.
+- **Watch the clock.** Closing time moves with the season, from 5pm in June and July to 8pm from November to February. In summer you can picnic on the lawns into the evening, but to see the sun go right down you'll need to move to the harbour foreshore outside the gates.
 - **Carry water and a hat.** Sydney sun is strong, and shade between the big trees can be patchy.
 - **Use the free map** at the main gates. The paths curve, and it is easy to come out at the wrong gate.
 

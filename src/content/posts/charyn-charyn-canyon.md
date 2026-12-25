@@ -53,6 +53,7 @@ faq:
     a: "The descent of about two to three kilometres is gentle. The return is a steady uphill on loose ground with little shade. Bring plenty of water, a hat and shoes with good grip."
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-26'
 ---
 
 Red sandstone walls rise from a dry gully floor, eroded into towers, fins and buttresses. At the bottom, the Charyn River runs fast and grey-green between poplars. Charyn Canyon cuts for well over a hundred kilometres through the steppe east of Almaty. Most visitors see one short, spectacular stretch of it: the Valley of Castles.
@@ -112,7 +113,7 @@ Russian and Kazakh are what you'll hear at the gate. A simple "zdravstvuyte" (he
 
 ## Beyond the Valley of Castles
 
-Charyn is a long canyon, and its other sections feel very different. Black Canyon has darker walls and a deeper drop. Moon Canyon and Yellow Canyon are paler and more lunar. All are reached by rougher tracks, usually with a local driver who knows them.
+Charyn is a long canyon, and its other sections feel very different. Black Canyon has darker walls and a deeper drop, and its railed viewpoint stands right beside the road to Saty. Moon Canyon and Yellow Canyon are paler and more lunar. You reach those two on rougher tracks, usually with a local driver who knows them.
 
 The ash grove sits along the river in another part of the park, away from the main trail. Head here if you want shade and birdsong rather than rock. These sections see far fewer visitors than the Valley of Castles. If you have a second day, they're where the canyon feels most your own.
 

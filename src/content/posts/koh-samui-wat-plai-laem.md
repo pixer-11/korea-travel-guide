@@ -24,75 +24,50 @@ gallery:
 place:
   id: ChIJQc1OzAjwVDARv0towXonUM8
   name: Wat Plai Laem
-  address: >-
-    Wat Plai Laem, 4171, Tambon Bo Put, Amphoe Ko Samui, Chang Wat Surat Thani
-    84320, Thailand
+  address: Wat Plai Laem, 4171, Tambon Bo Put, Amphoe Ko Samui, Chang Wat Surat Thani 84320, Thailand
   rating: 4.7
   userRatingsTotal: 8661
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=14938483372172266431&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=14938483372172266431&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 9.5712837
   lng: 100.0672883
   phone: +66 93 980 1366
-  openingHours:
-    - 'Monday: Closed'
-    - 'Tuesday: 11:00 AM – 11:30 PM'
-    - 'Wednesday: 11:00 AM – 11:30 PM'
-    - 'Thursday: 11:00 AM – 11:30 PM'
-    - 'Friday: 11:00 AM – 11:30 PM'
-    - 'Saturday: 11:00 AM – 11:30 PM'
-    - 'Sunday: 11:00 AM – 11:30 PM'
+  hoursOmitted: Open every day in daylight; published hours differ (6am–6pm at thaiholidayguide.com, 8am–5pm at lovethailand.org) and the listed 11am–11:30pm with Mondays closed is not the temple
 tags:
   - koh samui
   - museum
-quickAnswer: >-
-  Wat Plai Laem, on Koh Samui's northeast coast near Bophut and Big Buddha
-  Beach, is a modern Buddhist-Chinese temple complex famous for its lake and the
-  18-armed Guanyin statue rising from the water. It's open Tuesday to Sunday,
-  11am to 11:30pm, and closed Mondays. Go around late afternoon for softer light
-  on the statues and cooler temperatures for the walk around the pond.
+quickAnswer: Wat Plai Laem, on Koh Samui's northeast coast near Bophut and Big Buddha Beach, is a modern Buddhist-Chinese temple complex famous for its lake and the 18-armed Guanyin statue rising from the water. It's open every day and entry is free. Come between 8am and 5pm and you can count on the gates being open. Go around late afternoon for softer light on the statues and cooler temperatures for the walk around the pond.
 faq:
   - q: What are the opening hours for Wat Plai Laem?
-    a: >-
-      It's open 11am to 11:30pm Tuesday through Sunday, and closed all day
-      Monday.
+    a: The temple is open every day during daylight. Come between 8am and 5pm and you can count on finding it open. It closes around sunset, so it isn't one for the evening.
   - q: Is there an entrance fee?
-    a: >-
-      Entry to the temple grounds is generally free, though donation boxes sit
-      near the main shrines and a small donation is customary.
+    a: Entry to the temple grounds is generally free, though donation boxes sit near the main shrines and a small donation is customary.
   - q: How do I get to Wat Plai Laem from Chaweng or Bophut?
-    a: >-
-      It's a short taxi, scooter, or songthaew ride of under 20 minutes from
-      either area; there's free parking on site.
+    a: It's a short taxi, scooter, or songthaew ride of under 20 minutes from either area; there's free parking on site.
   - q: What should I wear to visit?
-    a: >-
-      Cover your shoulders and knees; sarongs are often available to borrow near
-      the entrance if needed, and shoes come off before entering the ordination
-      hall.
+    a: Cover your shoulders and knees; sarongs are often available to borrow near the entrance if needed, and shoes come off before entering the ordination hall.
   - q: Can I combine this with the Big Buddha temple?
-    a: >-
-      Yes, Wat Phra Yai (the Big Buddha) is just a few minutes away and commonly
-      visited on the same trip.
+    a: Yes, Wat Phra Yai (the Big Buddha) is just a few minutes away and commonly visited on the same trip.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-11'
+updatedDate: '2026-12-26'
 ---
 
 ## What you're actually looking at
 
-Wat Plai Laem isn't an ancient site; it's a working temple built in the early 2000s, which is why everything gleams instead of weathers. The centrepiece is a square lake stocked with catfish, with a footbridge leading to a pale statue of the eighteen-armed Guanyin, the Chinese goddess of mercy, standing on a lotus base above the water.
+Wat Plai Laem isn't an ancient site; it's a working temple built in the early 2000s, which is why everything gleams instead of weathers. The centrepiece is a lake stocked with catfish. A footbridge leads to a pale statue of the eighteen-armed Guanyin, the Chinese goddess of mercy, seated high above the water on a base with a green dragon coiled round it.
 
-Facing her across the lake is a fat, laughing Buddha (actually Maitreya) in gold, so big he's visible from the car park before you've paid for parking. Between them, smaller shrines and dragon-scaled balustrades line the walkways. The whole layout reads more like a garden built around religious statues than a traditional wat, and that's the point: it's meant to be walked, not just prayed at.
+Across the lake a fat Buddha is laughing. This is Budai, the Chinese form of Maitreya: white-skinned, in a red and gold robe, and so big he's visible from the car park. You walk out to him along a causeway lined with golden birds on pillars. The ordination hall has a platform of its own in the lake, edged with pink lotus petals. The whole layout reads more like a garden built around religious statues than a traditional wat, and that's the point: it's meant to be walked, not just prayed at.
 
 ## The 20-minute loop
 
-Most visitors do a simple circuit: park, cross to the Guanyin statue over the bridge, photograph her from the far bank where she reflects in the water, then walk over to the Maitreya Buddha and the smaller ordination hall behind it.
+Most visitors do a simple circuit: park, cross to the Guanyin statue over the bridge, photograph her from the far bank where she reflects in the water, then walk on to the laughing Buddha and the ordination hall.
 
 - Start at the lake side nearest the car park for the classic reflection shot
-- Cross the footbridge for a close-up of the statue's carved hands and attributes
-- Loop right toward the golden Maitreya Buddha
-- Duck into the ordination hall (ubosot) if its doors are open; check shoes-off rules at the entrance
+- Cross the footbridge for a close-up of the statue's hands and the objects they hold
+- Walk out to the laughing Buddha between the golden birds
+- Buy a bag of fish food from the machine and feed the catfish, which counts as making merit
+- Look into the ordination hall (ubosot) if its doors are open, and leave your shoes at the entrance
 
 Twenty to thirty minutes covers the core loop. Budget closer to 45 minutes if you want to sit by the water or wait out other visitors for a clear photo.
 
@@ -100,7 +75,7 @@ Twenty to thirty minutes covers the core loop. Budget closer to 45 minutes if yo
 
 The lake is the whole reason this temple photographs so well, and its condition changes through the day. Midday sun bleaches the statues and flattens the water's surface, washing out the reflection shot everyone comes for.
 
-Late afternoon, once the light angles lower and the wind off the coast tends to drop, the pond calms and the colours in the statues read more clearly against it. Tour buses often cluster here around midday as part of round-island itineraries, so arriving in the last couple of hours before closing usually means thinner crowds and calmer water at once.
+Late afternoon, once the light angles lower and the wind off the coast tends to drop, the pond calms and the colours in the statues read more clearly against it. Tour buses cluster here around midday as part of round-island itineraries, so arriving after about 3pm usually means thinner crowds and calmer water at once.
 
 ## Getting there and parking
 
@@ -123,11 +98,5 @@ Entry to the temple grounds is typically free, though small donation boxes sit n
 
 Wat Plai Laem is one of Samui's most visited sights, and it shows: coach groups from island tours file through steadily, especially around midday. Rather than fighting the crowd at the bridge, hang back and let a group clear before you cross for photos, or start your visit from the Maitreya Buddha side first while the bridge is busy.
 
-Because it's paired so often with Wat Phra Yai a few minutes away, doing Plai Laem first and the Big Buddha second (or vice versa) rarely saves you from crowds at either; timing your visit for the hours just after opening or closer to the evening closing works better than trying to dodge the itinerary crowds by sequence alone.
-
-## Evening light and the 11:30pm close
-
-Unlike most temples on the island, Wat Plai Laem stays open late, until 11:30pm Tuesday through Sunday, which is unusual for a Buddhist site and worth building into an evening plan. After dark, the statues are lit, and the lake takes on a completely different character, dark water against illuminated white and gold figures.
-
-It's also one of the only temples on Samui you can reasonably visit after dinner in Bophut, a short drive away. Just remember it's shut entirely on Mondays, so don't build an evening around it on the one day it doesn't open at all.
+Because it's paired so often with Wat Phra Yai a few minutes away, doing Plai Laem first and the Big Buddha second (or vice versa) rarely saves you from crowds at either; coming early in the morning or after mid-afternoon works better than trying to dodge the itinerary crowds by sequence alone.
 

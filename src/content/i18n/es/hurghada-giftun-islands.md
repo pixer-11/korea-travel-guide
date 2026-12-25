@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: hurghada-giftun-islands
-srcHash: 'dd1dbd817975'
+srcHash: 'feb542fc6124'
 title: 'Islas Giftun: guía de viaje de Hurghada'
 description: A poca distancia en barco al este de Hurghada se encuentran las islas Giftun, que se visitan en excursiones de un día desde los puertos deportivos o los embarcaderos de los hoteles, casi siempre con paradas para hacer esnórquel en los arrecifes cercanos.
-quickAnswer: A poca distancia en barco al este de Hurghada se encuentran las islas Giftun, que se visitan en excursiones de un día desde los puertos deportivos o los embarcaderos de los hoteles, casi siempre con paradas para hacer esnórquel en los arrecifes cercanos. Por ahora, el acceso a las islas está abierto de 9am–6pm casi todos los días y de 9am–5pm los sábados. Conviene, por tanto, salir por la mañana y llevar consigo el pasaporte para el control de los guardacostas.
+quickAnswer: A poca distancia en barco al este de Hurghada se encuentran las islas Giftun, que se visitan en excursiones de un día desde los puertos deportivos o los embarcaderos de los hoteles, casi siempre con paradas para hacer esnórquel en los arrecifes cercanos. Los barcos suelen zarpar entre las 8:30am y las 9am, más o menos, y vuelven a última hora de la tarde. Conviene, por tanto, reservar el día entero y llevar consigo el pasaporte para el control de los guardacostas.
 faq:
   - q: ¿Cómo se llega a las islas Giftun desde Hurghada?
     a: Hay que reservar una excursión en barco. La mayoría zarpa del puerto deportivo de Hurghada (Hurghada Marina), en Sakkala, de la zona portuaria de Dahar o de los embarcaderos de los hoteles, y muchas incluyen la recogida en el hotel. Por lo general, la travesía hasta Giftun Grande dura menos de una hora. Lleve el pasaporte o una copia para el control de los guardacostas.
   - q: ¿Cuál es el horario de acceso a las islas?
-    a: Actualmente se puede acceder de 9am–6pm de domingo a viernes y de 9am–5pm los sábados. Como el horario puede variar, confírmelo con la empresa del barco antes de reservar.
+    a: 'No hay un horario de apertura que cuadrar. Se llega con el barco y se vuelve con él: lo normal es salir entre las 8:30am y las 9am y regresar a última hora de la tarde. La empresa le dará las horas exactas, y la de recogida en el hotel, cuando reserve.'
   - q: ¿Cuánto tiempo hay que reservar para una excursión a Giftun?
     a: Un día completo. Las excursiones habituales salen por la mañana y regresan a última hora de la tarde. Entre medias hacen dos o tres paradas de esnórquel y una en la playa, y el almuerzo se sirve a bordo.
   - q: ¿Cuál es la mejor época del año para ir?
@@ -54,11 +54,11 @@ Lo habitual es que los barcos hagan dos o tres paradas de esnórquel, y algunos 
 
 En invierno el agua está más fresca. Aproximadamente entre diciembre y marzo, un traje de neopreno fino o una camiseta de licra hacen más llevaderos los baños largos; en verano, además, protegen de las quemaduras solares.
 
-## Cómo aprovechar el horario de 9am–6pm
+## Un día entero en el mar
 
-En las islas rige un horario diurno fijo. El acceso está abierto de 9am–6pm de domingo a viernes, mientras que los sábados cierra antes, a las 5pm. Conviene confirmar la hora con la empresa antes de reservar una excursión tardía.
+A las islas se llega con el barco y se vuelve con él, así que su horario es el suyo. La mayoría de las excursiones salen entre las 8:30am y las 9am, más o menos. Si el precio incluye la recogida en el hotel, cuente con que pasen a buscarle a partir de las 7:45am.
 
-En la práctica, esto obliga a salir por la mañana. Los barcos que zarpan hacia las 9am son los que más tiempo pasan en el arrecife y en la playa. Si reserva en sábado, perderá una hora al final de la jornada, algo que importa si pensaba alargar la parada en la playa después del almuerzo.
+Calcule unas ocho horas desde la recogida hasta la vuelta al hotel, y no planee un vuelo ni otra excursión para esa misma noche. Si lo que busca es la playa, pregunte antes de reservar cuánto dura esa parada.
 
 El otro factor que hay que tener en cuenta es el viento de la tarde. Muchos días el mar está más tranquilo a primera hora y se agita después, de modo que el regreso puede resultar más movido. Quien tienda a marearse debería sentarse en la parte baja del barco, hacia el centro.
 

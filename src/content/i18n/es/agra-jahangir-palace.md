@@ -1,19 +1,19 @@
 ---
 lang: es
 slug: agra-jahangir-palace
-srcHash: '64c35388f51a'
+srcHash: 'f94b7637a90b'
 title: 'Palacio de Jahangir: guía de viaje de Agra (4.5★)'
 description: 'Dentro del Fuerte de Agra, en la zona de Rakabganj, se alza el Palacio de Jahangir (Jahangiri Mahal), una gran residencia de arenisca roja a la que se accede por la Puerta de Amar Singh con la misma entrada del fuerte. 4.5★ (453 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: Dentro del Fuerte de Agra, en la zona de Rakabganj, se alza el Palacio de Jahangir (Jahangiri Mahal), una gran residencia de arenisca roja a la que se accede por la Puerta de Amar Singh con la misma entrada del fuerte. Conviene dedicarle entre 30 y 45 minutos. Según el horario publicado, abre de 7:00 AM a 6:00 PM y cierra los viernes. Si quiere disfrutar de sus patios casi en soledad, lo mejor es ir a primera hora de la mañana.
+quickAnswer: Dentro del Fuerte de Agra, en la zona de Rakabganj, se alza el Palacio de Jahangir (Jahangiri Mahal), una gran residencia de arenisca roja a la que se accede por la Puerta de Amar Singh con la misma entrada del fuerte. Conviene dedicarle entre 30 y 45 minutos. El fuerte abre todos los días, viernes incluidos, desde el amanecer hasta la puesta de sol, aproximadamente de 6:00 AM a 6:00 PM. Si quiere disfrutar de sus patios casi en soledad, lo mejor es entrar en cuanto abre.
 faq:
   - q: ¿Hace falta una entrada aparte para el Palacio de Jahangir?
     a: No. Como el palacio se encuentra dentro del Fuerte de Agra, la entrada del fuerte ya incluye la visita. Puede comprarla en la taquilla de la Puerta de Amar Singh o por internet en el portal del Servicio Arqueológico de la India, donde figura el precio vigente.
   - q: ¿Cuál es el horario? ¿Cierra los viernes?
-    a: Según el horario publicado, abre de 7:00 AM a 6:00 PM los lunes, martes, miércoles, jueves, sábados y domingos. Los viernes aparece como cerrado. Si piensa ir un viernes, consulte antes la web del ASI.
+    a: Los viernes también abre. El Fuerte de Agra abre todos los días desde el amanecer hasta la puesta de sol, aproximadamente de 6:00 AM a 6:00 PM, y el palacio tiene el mismo horario. El que cierra los viernes es el Taj Mahal.
   - q: ¿Cuánto tiempo se necesita para visitar el Palacio de Jahangir?
     a: Para el palacio bastan entre 30 y 45 minutos. Si quiere recorrer todo el Fuerte de Agra, con el Khas Mahal, el Musamman Burj y el Diwan-i-Am, calcule de dos a tres horas.
   - q: ¿Cuál es el mejor momento para ir?
-    a: Lo ideal es llegar poco antes de la apertura, a las 7:00 AM. A esa hora el aire es más fresco y la luz sobre la arenisca resulta más suave. Además, el patio está más tranquilo antes de que lleguen los autocares de excursionistas.
+    a: Lo ideal es llegar al amanecer, cuando abre el fuerte. A esa hora el aire es más fresco y la luz sobre la arenisca resulta más suave. Además, el patio está más tranquilo antes de que lleguen los autocares de excursionistas.
   - q: ¿Qué hay cerca?
     a: Dentro del propio fuerte, a pocos pasos, se encuentran el Khas Mahal y el Musamman Burj. El Taj Mahal queda a unos 2.5 km siguiendo el curso del Yamuna. En la orilla opuesta, el jardín de Mehtab Bagh es un buen lugar para contemplar el atardecer.
 ---
@@ -35,11 +35,11 @@ El principal atractivo del edificio es su mezcla de estilos. En el interior, la 
 
 Recorra las terrazas orientales para apreciar el contraste entre este palacio de arenisca y los pabellones de mármol blanco de Sha Jahan. El Khas Mahal y el Musamman Burj quedan a pocos pasos. Al contemplar juntas las obras de ambas generaciones, el cambio de gusto salta a la vista.
 
-## Horarios y el inconveniente del viernes
+## Cuándo ir
 
-Según la información publicada, abre de 7:00 AM a 6:00 PM los lunes, martes, miércoles, jueves, sábados y domingos, y los viernes figura como cerrado. Antes de organizar la visita en viernes, compruébelo en la web del Servicio Arqueológico de la India. Tampoco combine ese día el fuerte con el Taj Mahal, que también cierra los viernes.
+El Fuerte de Agra, y con él el palacio, abre todos los días desde el amanecer hasta la puesta de sol, aproximadamente de 6:00 AM a 6:00 PM. El Taj Mahal cierra los viernes, así que ese es un buen día para el fuerte. Deje el Taj para la víspera o para el día siguiente y dedique el viernes al palacio, a los pabellones de mármol y a las vistas del otro lado del río.
 
-Casi todos los visitantes del fuerte van directos al Diwan-i-Am y a las terrazas de mármol, así que el patio del palacio suele estar más tranquilo que el resto del recinto. Si quiere encontrarlo vacío, lo mejor es llegar cerca de la apertura, a las 7:00 AM, antes de que aparezcan los autocares de excursionistas procedentes de Delhi. A esa hora, además, la luz cae baja y suave sobre la arenisca.
+Casi todos los visitantes del fuerte van directos al Diwan-i-Am y a las terrazas de mármol, así que el patio del palacio suele estar más tranquilo que el resto del recinto. Si quiere encontrarlo vacío, lo mejor es llegar cuando abren la puerta, antes de que aparezcan los autocares de excursionistas procedentes de Delhi. A esa hora, además, la luz cae baja y suave sobre la arenisca.
 
 ## Acceso por la Puerta de Amar Singh
 

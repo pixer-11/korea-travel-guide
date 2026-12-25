@@ -15,41 +15,34 @@ heroImage:
     y: 45
 gallery: []
 place:
-  id: "ChIJb8Z8yQCHUhQRgnBFYIG_Mfg"
-  name: "Giftun Islands"
-  address: "Giftun Island, Red Sea Governorate 84511, Egypt"
+  id: ChIJb8Z8yQCHUhQRgnBFYIG_Mfg
+  name: Giftun Islands
+  address: Giftun Island, Red Sea Governorate 84511, Egypt
   rating: 4.4
   userRatingsTotal: 52
-  googleMapsUrl: "https://maps.google.com/?cid=17884286157651800194&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=17884286157651800194&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 27.2330789
   lng: 33.914354599999996
-  openingHours:
-    - "Monday: 9:00 AM – 6:00 PM"
-    - "Tuesday: 9:00 AM – 6:00 PM"
-    - "Wednesday: 9:00 AM – 6:00 PM"
-    - "Thursday: 9:00 AM – 6:00 PM"
-    - "Friday: 9:00 AM – 6:00 PM"
-    - "Saturday: 9:00 AM – 5:00 PM"
-    - "Sunday: 9:00 AM – 6:00 PM"
+  hoursOmitted: reached only by day boat; the listed hours are not a gate, and each operator sets its own times
 tags:
   - "hurghada"
   - "Giftun Islands"
-quickAnswer: "The Giftun Islands lie a short boat ride east of Hurghada, and you reach them on a day trip from the town's marinas or hotel jetties, usually with snorkelling stops on the surrounding reefs. Island access currently runs 9am–6pm most days and 9am–5pm on Saturdays, so plan a morning departure and keep your passport with you for the coast guard check."
+quickAnswer: The Giftun Islands lie a short boat ride east of Hurghada, and you reach them on a day trip from the town's marinas or hotel jetties, usually with snorkelling stops on the surrounding reefs. Boats usually leave between about 8:30am and 9am and are back by late afternoon, so keep the whole day free and carry your passport for the coast guard check.
 faq:
-  - q: "How do I get to the Giftun Islands from Hurghada?"
-    a: "Book a boat trip. Most depart from Hurghada Marina in Sakkala, the harbour area in Dahar or hotel jetties, and many include hotel pickup. The crossing to Big Giftun is generally under an hour. Carry your passport or a copy for the coast guard check."
-  - q: "What are the opening hours on the islands?"
-    a: "Currently 9am–6pm Sunday to Friday and 9am–5pm on Saturday. Times can change, so confirm with your boat operator before you book."
-  - q: "How long should I plan for a Giftun trip?"
-    a: "A full day. Typical excursions leave in the morning, make two or three snorkel stops plus a beach stop with lunch on board, and return in the late afternoon."
-  - q: "When is the best time of year to go?"
-    a: "The reef is good all year. Summer water is warm, while from roughly December to March a thin wetsuit makes longer snorkels comfortable. Mornings are often calmer before the afternoon wind picks up."
-  - q: "What's the difference between Big Giftun and Small Giftun?"
-    a: "Big Giftun (Giftun Kebir) is the larger, closer island with the sandy beach stops such as Mahmya and Orange Bay. Small Giftun (Giftun Soghayar) is mainly visited by dive boats for its drift sites along the reef wall."
+  - q: How do I get to the Giftun Islands from Hurghada?
+    a: Book a boat trip. Most depart from Hurghada Marina in Sakkala, the harbour area in Dahar or hotel jetties, and many include hotel pickup. The crossing to Big Giftun is generally under an hour. Carry your passport or a copy for the coast guard check.
+  - q: What are the opening hours on the islands?
+    a: There's no gate to plan around. You arrive with your boat and leave with it, usually setting off between 8:30am and 9am and returning by late afternoon. Your operator will give you the exact times, and your hotel pickup, when you book.
+  - q: How long should I plan for a Giftun trip?
+    a: A full day. Typical excursions leave in the morning, make two or three snorkel stops plus a beach stop with lunch on board, and return in the late afternoon.
+  - q: When is the best time of year to go?
+    a: The reef is good all year. Summer water is warm, while from roughly December to March a thin wetsuit makes longer snorkels comfortable. Mornings are often calmer before the afternoon wind picks up.
+  - q: What's the difference between Big Giftun and Small Giftun?
+    a: Big Giftun (Giftun Kebir) is the larger, closer island with the sandy beach stops such as Mahmya and Orange Bay. Small Giftun (Giftun Soghayar) is mainly visited by dive boats for its drift sites along the reef wall.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-25'
+updatedDate: '2026-12-26'
 ---
 
 ## Limestone, sand and a lot of blue
@@ -88,11 +81,11 @@ Boats typically make two or three snorkel stops, and some add a nearby island su
 
 The water is cooler in winter. A thin wetsuit or rash vest makes longer swims comfortable between roughly December and March, and protects against sunburn in summer.
 
-## Working with the 9am–6pm window
+## A whole day on the water
 
-The island side runs on a fixed daytime schedule. Access is 9am–6pm Sunday to Friday and closes earlier, at 5pm, on Saturdays. Confirm the times with your operator before booking a late trip.
+You come and go with your boat, so its timetable is yours. Most trips set off between about 8:30am and 9am. If hotel pickup is included, expect to be collected from around 7:45am.
 
-In practice, that means a morning departure. Boats leaving around 9am get the most time on the reef and the sand. If you book on a Saturday, you lose an hour at the end of the day, which matters if you wanted a long beach stop after lunch.
+Count on roughly eight hours from pickup to drop-off, and don't plan a flight or another tour for the same evening. If the beach is what you're coming for, ask how long the stop there lasts before you book.
 
 The afternoon wind is the other thing to plan around. On many days the sea is calmer early on and picks up later, so the crossing back can feel choppier. Anyone prone to seasickness should sit low and toward the middle of the boat.
 

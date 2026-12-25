@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: sydney-royal-botanic-garden-sydney
-srcHash: 'f7a092f065bc'
+srcHash: '55ca3dcffc07'
 title: 'Real Jardín Botánico: guía de viaje de Sídney (4.7★)'
-description: A orillas de Farm Cove, entre la Ópera de Sídney y Mrs Macquaries Point, en pleno centro de la ciudad, el Real Jardín Botánico de Sídney abre todos los días de 7am a 5pm. Con 4.7★ (25,525 reseñas), le contamos qué opinan los visitantes, cuáles son los horarios y qué conviene saber antes de ir.
-quickAnswer: 'En pleno centro de Sídney, entre la Ópera y Mrs Macquaries Point, el Real Jardín Botánico (Royal Botanic Garden Sydney) se extiende por la orilla de Farm Cove y abre todos los días de 7am a 5pm. Lo mejor es madrugar: los momentos más tranquilos van de 7am a 9am entre semana y de 7am a 10am los fines de semana. Conviene evitar las tardes del fin de semana, de 12pm a 5pm, cuando los céspedes y los paseos junto a la bahía registran la mayor afluencia.'
+description: A orillas de Farm Cove, entre la Ópera de Sídney y Mrs Macquaries Point, en pleno centro de la ciudad, el Real Jardín Botánico de Sídney abre todos los días desde las 7am hasta cerca de la puesta de sol. Con 4.7★ (25,525 reseñas), le contamos qué opinan los visitantes, cuáles son los horarios y qué conviene saber antes de ir.
+quickAnswer: 'En pleno centro de Sídney, entre la Ópera y Mrs Macquaries Point, el Real Jardín Botánico (Royal Botanic Garden Sydney) se extiende por la orilla de Farm Cove y abre todos los días desde las 7am hasta cerca de la puesta de sol: cierra a las 8pm de noviembre a febrero y a las 5pm en junio y julio. Lo mejor es madrugar: los momentos más tranquilos van de 7am a 9am entre semana y de 7am a 10am los fines de semana. Conviene evitar las tardes del fin de semana, de 12pm a 5pm, cuando los céspedes y los paseos junto a la bahía registran la mayor afluencia.'
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Real Jardín Botánico de Sídney?
     a: Las horas de menor afluencia van de 7am a 9am entre semana y de 7am a 10am los fines de semana. Procure no llegar un fin de semana entre las 12pm y las 5pm, que es la franja más concurrida de toda la semana.
   - q: ¿Cuál es el horario de apertura?
-    a: Según el horario publicado, el jardín abre de 7am a 5pm los siete días de la semana. Antes de ir, consulte la web oficial, ya que el horario puede variar según la temporada o con motivo de algún evento.
+    a: Las puertas abren a las 7am todos los días del año. Cierran a las 8pm de noviembre a febrero, a las 6:30pm en marzo, a las 6pm en abril y septiembre, a las 5:30pm en mayo y agosto, a las 5pm en junio y julio, y a las 7:30pm en octubre. Con tiempo muy adverso, el jardín puede cerrar antes.
   - q: ¿Cómo se llega al Real Jardín Botánico en transporte público?
     a: Hasta Circular Quay llegan el tren, el ferri y las líneas L2 y L3 del tren ligero. Desde allí, un paseo de unos diez minutos pasando junto a la Ópera le dejará en la Puerta Reina Isabel II (Queen Elizabeth II Gate). Si prefiere entrar por la Puerta del Jardín del Palacio (Palace Garden Gate), en la calle Macquarie, le quedan más cerca las estaciones de St James y Martin Place.
   - q: ¿Cuánto tiempo conviene dedicarle?
@@ -67,14 +67,14 @@ Mantenga tapados los bocadillos: los ibis y las cacatúas saben de sobra lo que 
 
 Si le gustan las aves, traiga prismáticos. La combinación de praderas abiertas, árboles centenarios y agua atrae más especies de las que cabría esperar tan cerca del centro financiero.
 
-## Pícnics, senderos y el cierre de las 5pm
+## Pícnics, senderos y hora de cierre
 
 Aquí se puede pisar el césped, y los habitantes de Sídney lo tratan como el jardín de su propia casa. Basta con extender una manta bajo una higuera para sentirse uno más. La gente suele traer comida para llevar de Circular Quay o de la calle Macquarie en lugar de depender de la oferta del propio jardín.
 
 Algunas costumbres le harán la jornada más llevadera:
 
 - **Llegue a las 7am**, sobre todo en fin de semana. La franja de 12pm a 5pm del fin de semana es la más concurrida de toda la semana.
-- **No pierda de vista el reloj.** El horario publicado es de 7am a 5pm todos los días, de modo que, para un pícnic al atardecer, tendrá que trasladarse a la orilla de la bahía, fuera del recinto.
+- **No pierda de vista el reloj.** La hora de cierre cambia con la estación: las 5pm en junio y julio, las 8pm de noviembre a febrero. En verano se puede alargar el pícnic en el césped hasta el atardecer, pero para ver ponerse el sol hasta el final tendrá que trasladarse a la orilla de la bahía, fuera del recinto.
 - **Lleve agua y sombrero.** El sol de Sídney pega fuerte y entre los grandes árboles la sombra no siempre abunda.
 - **Coja el plano gratuito** en las puertas principales. Los senderos serpentean y es fácil acabar saliendo por la puerta equivocada.
 

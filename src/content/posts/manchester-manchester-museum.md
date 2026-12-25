@@ -18,11 +18,10 @@ gallery: []
 place:
   id: ChIJO2PUe42xe0gRKzSAz2D0FiE
   name: Manchester Museum
-  address: 'Oxford Rd, Manchester M13 9PL, UK'
+  address: Oxford Rd, Manchester M13 9PL, UK
   rating: 4.7
   userRatingsTotal: 10907
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=2384361749374579755&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=2384361749374579755&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 53.4664686
   lng: -2.2342519
@@ -55,46 +54,25 @@ place:
       - 15
       - 16
     venueId: ven_4569463044327a41537a4b52673065783234655550324f4a496843
+  hoursSource: https://www.museum.manchester.ac.uk/visit/
 tags:
   - manchester
   - top attraction
-quickAnswer: >-
-  Manchester Museum sits on Oxford Road in the University of Manchester campus,
-  a short walk south of the city centre. Entry is free, and you'll find
-  dinosaurs, Egyptian mummies and world cultures inside. It's quietest on
-  Saturdays from 8am to 10am and on Wednesdays from 5pm to 6pm. Avoid weekend
-  afternoons from 12pm to 5pm, and remember it's closed on Mondays.
+quickAnswer: Manchester Museum sits on Oxford Road in the University of Manchester campus, a short walk south of the city centre. Entry is free, and you'll find dinosaurs, Egyptian mummies and world cultures inside. It's quietest on Wednesdays from 5pm to 6pm and on Saturdays from 8am to 10am, though on Saturdays the dinosaurs and some other galleries don't open until 10am. Avoid weekend afternoons from 12pm to 5pm, and remember it's closed on Mondays.
 faq:
   - q: When is the quietest time to visit Manchester Museum?
-    a: >-
-      On the weekend it's quietest from 8am to 10am, and only Saturday opens
-      that early. On weekdays the quietest window is 5pm to 6pm, which only
-      works on Wednesday because that's the one late opening, until 9pm. Try to
-      avoid weekend afternoons from 12pm to 5pm, when it's busiest.
-  - q: 'What are the opening hours, and is it open on Mondays?'
-    a: >-
-      It's closed on Mondays. From Tuesday to Friday and on Sunday it opens 10am
-      to 5pm, except Wednesday, when it stays open until 9pm. Saturday runs from
-      8am to 5pm.
+    a: On Saturdays it's quietest from 8am to 10am, which the museum sets aside as its Quiet Time. Only the Belonging Gallery, Archaeology, Egypt and Sudan, and the Lee Kai Hung Chinese Culture Gallery are open then; the dinosaurs open at 10am. On weekdays the calmest hour is 5pm to 6pm on Wednesday, the one late opening. Try to avoid weekend afternoons from 12pm to 5pm, when it's busiest.
+  - q: What are the opening hours, and is it open on Mondays?
+    a: It's closed on Mondays. From Tuesday to Friday and on Sunday it opens 10am to 5pm, except Wednesday, when it stays open until 9pm. On Saturday the doors open at 8am, but the dinosaurs and several other galleries only at 10am, and it closes at 5pm. Last admission is 30 minutes before closing. It is also shut from 24 to 28 December 2026 and on 1 January 2027.
   - q: How do I get to Manchester Museum?
-    a: >-
-      It's on Oxford Road (M13 9PL) on the University of Manchester campus.
-      Manchester Oxford Road station is about a 15-minute walk away. Buses
-      heading south along Oxford Road from Piccadilly Gardens or St Peter's
-      Square stop nearby.
+    a: It's on Oxford Road (M13 9PL) on the University of Manchester campus. Manchester Oxford Road station is about a 15-minute walk away. Buses heading south along Oxford Road from Piccadilly Gardens or St Peter's Square stop nearby.
   - q: How long should I spend there?
-    a: >-
-      Allow two to three hours to see the dinosaurs, the Egyptian galleries and
-      the newer South Asia and Chinese Culture galleries. Families with young
-      children often manage a focused 90 minutes.
+    a: Allow two to three hours to see the dinosaurs, the Egyptian galleries and the newer South Asia and Chinese Culture galleries. Families with young children often manage a focused 90 minutes.
   - q: What else is nearby?
-    a: >-
-      The Whitworth art gallery and Whitworth Park are about 15 minutes' walk
-      south along Oxford Road. Beyond them, the Curry Mile on Wilmslow Road in
-      Rusholme is good for a meal.
+    a: The Whitworth art gallery and Whitworth Park are about 15 minutes' walk south along Oxford Road. Beyond them, the Curry Mile on Wilmslow Road in Rusholme is good for a meal.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-06'
+updatedDate: '2026-12-26'
 ---
 
 ## A Gothic Front Door on Oxford Road
@@ -115,7 +93,7 @@ The natural history halls around them have tall, cabinet-lined rooms full of:
 
 - mounted skeletons of mammals and birds
 - fossils arranged by deep time
-- drawers and cases of specimens from the university's research collections
+- drawers and cases of specimens from the university's research collections, upstairs in Nature's Library (closed until May 2027, like the Vivarium and its live frogs)
 
 ## Mummies and the Ancient Worlds
 
@@ -129,13 +107,13 @@ The 2023 reopening added rooms that change the museum's centre of gravity. The S
 
 Nearby, the Lee Kai Hung Chinese Culture Gallery covers Chinese history and Manchester's own Chinese community. A large exhibition hall hosts the temporary shows. Some of these may be ticketed, so check the museum's website before you go. The events programme is busy too: talks, family activities and after-hours sessions all feature.
 
-## The Saturday 8am Head Start
+## Saturday mornings and Wednesday evenings
 
-This is the museum's timing quirk. On Saturdays the doors open at 8am, two hours before any other day. On the weekend, 8am to 10am is the quietest window by a distance.
+On Saturdays the doors open at 8am, two hours before any other day. The museum calls those two hours its Quiet Time, and they suit anyone who finds crowds and noise hard going. Only part of the building is open until 10am: the Belonging Gallery, Archaeology, Egypt and Sudan, the Lee Kai Hung Chinese Culture Gallery, the shop and the café.
 
-That makes early Saturday the best slot of the week for families. You can stand in front of Stan without a wall of phones, then move to the mummies before the crowds arrive. Try not to turn up after midday on Saturday or Sunday. Between 12pm and 5pm the galleries fill, and the Egyptian rooms turn into a slow shuffle.
+So start with the mummies. You can have the Egyptian rooms almost to yourself, then be in front of Stan when the rest of the museum opens at 10am. Try not to turn up after midday on Saturday or Sunday. Between 12pm and 5pm the galleries fill, and the Egyptian rooms turn into a slow shuffle.
 
-Wednesday is the other secret. The museum stays open until 9pm that evening, while every other day it closes at 5pm. Between 5pm and 6pm on a Wednesday the building is at its calmest. That's the ideal time for adults who want the ancient worlds in near-quiet.
+Wednesday is the other good choice. The museum stays open until 9pm that evening, while every other day it closes at 5pm. Between 5pm and 6pm on a Wednesday the building is at its calmest. That's the ideal time for adults who want the ancient worlds in near-quiet.
 
 ## Getting to the Oxford Road Campus
 
@@ -149,7 +127,7 @@ Parking on campus is limited and mostly for permit holders. Public transport is 
 
 ## Moving Through Without the Crush
 
-Timing and a route will do more for you here than any ticket could. The building is free, so there's no booking queue for the main galleries. The one exception is when a ticketed exhibition is on. If it is, reserve a slot online before you go.
+Timing and a route will do more for you here than any ticket could. The building is free, so there's no booking queue for the main galleries. The exception is a special show. Magic Place, on until 17 January 2027, has to be booked online in advance.
 
 What regulars do:
 

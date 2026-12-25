@@ -16,41 +16,43 @@ heroImage:
     y: 45
 gallery: []
 place:
-  id: "ChIJRbhBTdRwdDkRBXuj9MjRvcI"
-  name: "Jahangir Palace"
-  address: "Rakabganj, 52HF+37V, Agra Fort, Fort, Agra, Uttar Pradesh 282003, India"
+  id: ChIJRbhBTdRwdDkRBXuj9MjRvcI
+  name: Jahangir Palace
+  address: Rakabganj, 52HF+37V, Agra Fort, Fort, Agra, Uttar Pradesh 282003, India
   rating: 4.5
   userRatingsTotal: 453
-  googleMapsUrl: "https://maps.google.com/?cid=14032602674984352517&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=14032602674984352517&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 27.1777367
   lng: 78.0231589
-  phone: "+91 562 222 6431"
+  phone: +91 562 222 6431
   openingHours:
-    - "Monday: 7:00 AM – 6:00 PM"
-    - "Tuesday: 7:00 AM – 6:00 PM"
-    - "Wednesday: 7:00 AM – 6:00 PM"
-    - "Thursday: 7:00 AM – 6:00 PM"
-    - "Friday: Closed"
-    - "Saturday: 7:00 AM – 6:00 PM"
-    - "Sunday: 7:00 AM – 6:00 PM"
+    - 'Monday: 6:00 AM – 6:00 PM'
+    - 'Tuesday: 6:00 AM – 6:00 PM'
+    - 'Wednesday: 6:00 AM – 6:00 PM'
+    - 'Thursday: 6:00 AM – 6:00 PM'
+    - 'Friday: 6:00 AM – 6:00 PM'
+    - 'Saturday: 6:00 AM – 6:00 PM'
+    - 'Sunday: 6:00 AM – 6:00 PM'
+  hoursSource: https://agra.nic.in/tourist-place/agra-fort/
 tags:
   - "agra"
   - "old quarter"
-quickAnswer: "Jahangir Palace (Jahangiri Mahal) is the large red sandstone residence inside Agra Fort, in the Rakabganj area of Agra, and it is reached with your Agra Fort ticket through the Amar Singh Gate. Give it 30 to 45 minutes. The listed hours are 7:00 AM to 6:00 PM, closed Fridays, so the early morning slot is the best time to have its courtyards mostly to yourself."
+quickAnswer: Jahangir Palace (Jahangiri Mahal) is the large red sandstone residence inside Agra Fort, in the Rakabganj area of Agra, and it is reached with your Agra Fort ticket through the Amar Singh Gate. Give it 30 to 45 minutes. The fort opens every day, Fridays included, from sunrise to sunset, roughly 6am to 6pm. Go as soon as it opens and you may have the courtyards mostly to yourself.
 faq:
-  - q: "Do I need a separate ticket for Jahangir Palace?"
-    a: "No. The palace is inside Agra Fort, and your Agra Fort ticket covers it. Buy it at the Amar Singh Gate counter or online through the Archaeological Survey of India portal, where the current price is listed."
-  - q: "What are the opening hours, and is it closed on Fridays?"
-    a: "The listed hours are 7:00 AM to 6:00 PM on Monday, Tuesday, Wednesday, Thursday, Saturday and Sunday. Friday shows as closed. Check the ASI site before a Friday visit."
-  - q: "How long should I spend at Jahangir Palace?"
-    a: "Give the palace itself 30 to 45 minutes. Allow two to three hours for all of Agra Fort, including the Khas Mahal, the Musamman Burj and the Diwan-i-Am."
-  - q: "When is the best time to visit?"
-    a: "Arrive close to the 7:00 AM opening. You'll get softer light on the sandstone and cooler air, and the courtyard is quieter before the day-trip coaches arrive."
-  - q: "What is nearby?"
-    a: "The Khas Mahal and the Musamman Burj are a short walk away inside the fort. The Taj Mahal is about 2.5 km down the Yamuna, and Mehtab Bagh on the opposite bank is good for sunset views."
+  - q: Do I need a separate ticket for Jahangir Palace?
+    a: No. The palace is inside Agra Fort, and your Agra Fort ticket covers it. Buy it at the Amar Singh Gate counter or online through the Archaeological Survey of India portal, where the current price is listed.
+  - q: What are the opening hours, and is it closed on Fridays?
+    a: It is open on Fridays. Agra Fort opens every day from sunrise to sunset, roughly 6am to 6pm, and the palace keeps the same hours. It is the Taj Mahal that closes on Fridays.
+  - q: How long should I spend at Jahangir Palace?
+    a: Give the palace itself 30 to 45 minutes. Allow two to three hours for all of Agra Fort, including the Khas Mahal, the Musamman Burj and the Diwan-i-Am.
+  - q: When is the best time to visit?
+    a: Arrive at sunrise, when the fort opens. You'll get softer light on the sandstone and cooler air, and the courtyard is quieter before the day-trip coaches arrive.
+  - q: What is nearby?
+    a: The Khas Mahal and the Musamman Burj are a short walk away inside the fort. The Taj Mahal is about 2.5 km down the Yamuna, and Mehtab Bagh on the opposite bank is good for sunset views.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-26'
 ---
 ## A Mughal house built in someone else's accent
 
@@ -69,11 +71,11 @@ The building mixes styles, and that is the reason to come. Inside, the Mughal sy
 
 Walk the east terraces to see how this sandstone palace sits beside Shah Jahan's white marble pavilions. The Khas Mahal and the Musamman Burj are a short walk away. Seeing the two generations together makes the shift in taste obvious.
 
-## Timing and the Friday problem
+## When to go
 
-The listing gives 7:00 AM to 6:00 PM on Monday, Tuesday, Wednesday, Thursday, Saturday and Sunday. Friday shows as closed. Confirm on the Archaeological Survey of India site before you plan around a Friday, and don't pair the fort with the Taj Mahal that day, because the Taj also closes on Fridays.
+Agra Fort, and the palace with it, opens every day from sunrise to sunset, roughly 6am to 6pm. The Taj Mahal closes on Fridays, which makes Friday a good day for the fort. See the Taj the day before or the day after, and spend Friday on the palace, the marble pavilions and the view across the river.
 
-Most visitors to the fort head straight for the Diwan-i-Am and the marble terraces. That leaves the palace courtyard quieter than the rest of the complex. Arriving near the 7:00 AM opening, before the day-trip coaches from Delhi arrive, gives you the best chance at an empty courtyard. It also means soft, low light on the sandstone.
+Most visitors to the fort head straight for the Diwan-i-Am and the marble terraces. That leaves the palace courtyard quieter than the rest of the complex. Arriving when the gate opens, before the day-trip coaches from Delhi, gives you the best chance at an empty courtyard. It also means soft, low light on the sandstone.
 
 ## Getting in through Amar Singh Gate
 

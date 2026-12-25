@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: manchester-manchester-museum
-srcHash: '19b7830bfa51'
+srcHash: '38e45095fb17'
 title: 'Museo de Mánchester (Manchester Museum): guía de viaje (4.7★)'
 description: En pleno campus de la Universidad de Mánchester, sobre Oxford Road y a pocos minutos a pie al sur del centro, se encuentra el Museo de Mánchester. Con 4.7★ (10,907 reseñas), recogemos las opiniones de los visitantes, sus horarios y algunos consejos.
-quickAnswer: A pocos minutos a pie al sur del centro, el Museo de Mánchester (Manchester Museum) ocupa un edificio de Oxford Road dentro del campus de la Universidad de Mánchester. La entrada es gratuita y en sus salas le esperan dinosaurios, momias egipcias y colecciones de culturas de todo el mundo. Los momentos más tranquilos son los sábados de 8am a 10am y los miércoles de 5pm a 6pm. Conviene evitar las tardes del fin de semana, de 12pm a 5pm, y no olvidar que los lunes permanece cerrado.
+quickAnswer: A pocos minutos a pie al sur del centro, el Museo de Mánchester (Manchester Museum) ocupa un edificio de Oxford Road dentro del campus de la Universidad de Mánchester. La entrada es gratuita y en sus salas le esperan dinosaurios, momias egipcias y colecciones de culturas de todo el mundo. Los momentos más tranquilos son los miércoles de 5pm a 6pm y los sábados de 8am a 10am, aunque los sábados los dinosaurios y otras salas no abren hasta las 10am. Conviene evitar las tardes del fin de semana, de 12pm a 5pm, y no olvidar que los lunes permanece cerrado.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Museo de Mánchester?
-    a: El fin de semana, la franja con menos público va de 8am a 10am, aunque solo el sábado abre tan temprano. Entre semana, el momento más sosegado es de 5pm a 6pm, algo que únicamente puede aprovecharse el miércoles, el único día con horario ampliado hasta las 9pm. Las tardes del fin de semana, de 12pm a 5pm, son las de mayor afluencia y es mejor evitarlas.
+    a: Los sábados, la franja con menos público va de 8am a 10am, que el museo reserva como hora tranquila (Quiet Time). A esa hora solo abren la Galería Belonging, Arqueología, Egipto y Sudán y la Galería de Cultura China Lee Kai Hung; los dinosaurios se ven a partir de las 10am. Entre semana, el momento más sosegado es de 5pm a 6pm del miércoles, el único día con horario ampliado. Las tardes del fin de semana, de 12pm a 5pm, son las de mayor afluencia y es mejor evitarlas.
   - q: ¿Cuál es el horario y abre los lunes?
-    a: Los lunes permanece cerrado. De martes a viernes y los domingos abre de 10am a 5pm, salvo el miércoles, cuando cierra a las 9pm. El sábado el horario es de 8am a 5pm.
+    a: Los lunes permanece cerrado. De martes a viernes y los domingos abre de 10am a 5pm, salvo el miércoles, cuando cierra a las 9pm. El sábado abre a las 8am, pero los dinosaurios y otras salas no lo hacen hasta las 10am, y cierra a las 5pm. La última entrada es 30 minutos antes del cierre. Tampoco abre del 24 al 28 de diciembre de 2026 ni el 1 de enero de 2027.
   - q: ¿Cómo se llega al Museo de Mánchester?
     a: Se encuentra en Oxford Road (M13 9PL), dentro del campus de la Universidad de Mánchester. Desde la estación de Manchester Oxford Road hay unos 15 minutos a pie. Muy cerca paran los autobuses que bajan hacia el sur por Oxford Road desde Piccadilly Gardens o St Peter's Square.
   - q: ¿Cuánto tiempo conviene dedicarle?
@@ -36,7 +36,7 @@ A su alrededor, las salas de historia natural se suceden en estancias de techos 
 
 - esqueletos montados de mamíferos y aves
 - fósiles ordenados según las eras geológicas
-- cajones y vitrinas con especímenes procedentes de las colecciones de investigación de la universidad
+- cajones y vitrinas con especímenes procedentes de las colecciones de investigación de la universidad, en la planta superior, en Nature's Library (cerrada hasta mayo de 2027, igual que el Vivarium y sus ranas vivas)
 
 ## Momias y mundos antiguos
 
@@ -50,13 +50,13 @@ Las salas inauguradas con la reapertura de 2023 han desplazado el centro de grav
 
 Muy cerca, la Galería de Cultura China Lee Kai Hung repasa la historia de China y la de la propia comunidad china de Mánchester. Las muestras temporales se celebran en una amplia sala de exposiciones; algunas pueden requerir entrada, así que consulte la web del museo antes de ir. La programación de actividades también es intensa, con charlas, propuestas para familias y sesiones fuera del horario habitual.
 
-## La ventaja del sábado a las 8am
+## Los sábados por la mañana y los miércoles por la tarde
 
-He aquí la gran peculiaridad horaria del museo: los sábados abre sus puertas a las 8am, dos horas antes que cualquier otro día. Durante el fin de semana, la franja de 8am a 10am es, con diferencia, la más tranquila.
+Los sábados el museo abre a las 8am, dos horas antes que cualquier otro día. A esas dos horas las llama Quiet Time, la hora tranquila, y vienen bien a quien lleva mal el gentío y el ruido. Hasta las 10am solo se puede visitar una parte del edificio: la Galería Belonging, Arqueología, Egipto y Sudán, la Galería de Cultura China Lee Kai Hung, la tienda y la cafetería.
 
-Por eso el sábado a primera hora es el mejor momento de la semana para ir en familia. Podrá contemplar a Stan sin una muralla de teléfonos delante y pasar después a las momias antes de que llegue el gentío. Procure no aparecer después del mediodía ni el sábado ni el domingo: entre las 12pm y las 5pm las galerías se llenan y en las salas egipcias apenas se avanza.
+Por eso conviene empezar por las momias. Podrá recorrer las salas egipcias casi a solas y plantarse después delante de Stan cuando abra el resto del museo, a las 10am. Procure no aparecer después del mediodía ni el sábado ni el domingo: entre las 12pm y las 5pm las galerías se llenan y en las salas egipcias apenas se avanza.
 
-El otro secreto es el miércoles. Ese día el museo cierra a las 9pm, mientras que el resto de la semana lo hace a las 5pm. Entre las 5pm y las 6pm del miércoles el edificio vive su momento de mayor calma, ideal para los adultos que quieran recorrer los mundos antiguos casi en silencio.
+La otra buena opción es el miércoles. Ese día el museo cierra a las 9pm, mientras que el resto de la semana lo hace a las 5pm. Entre las 5pm y las 6pm del miércoles el edificio vive su momento de mayor calma, ideal para los adultos que quieran recorrer los mundos antiguos casi en silencio.
 
 ## Cómo llegar al campus de Oxford Road
 
@@ -70,7 +70,7 @@ En el campus hay pocas plazas de aparcamiento, reservadas en su mayoría a quien
 
 ## Cómo recorrerlo sin agobios
 
-Aquí sacará más partido de elegir bien la hora y el itinerario que de cualquier entrada. Como el acceso es gratuito, no hay colas de reserva para las galerías principales. La única excepción son las exposiciones de pago; si hay alguna en curso, reserve su franja por internet antes de ir.
+Aquí sacará más partido de elegir bien la hora y el itinerario que de cualquier entrada. Como el acceso es gratuito, no hay colas de reserva para las galerías principales. La excepción son las muestras especiales: Magic Place, abierta hasta el 17 de enero de 2027, exige reservar por internet con antelación.
 
 Lo que hacen los habituales:
 

@@ -1,5 +1,5 @@
 ---
-title: "Kok-Saray ( - ): Where to Eat in Shymkent (4.4★)"
+title: 'Kok-Saray: Where to Eat in Shymkent (4.4★)'
 description: "Kok-Saray (Кок-Сарай) is a plov-and-shashlyk restaurant in Shymkent, at Tauke Khan Avenue 121 on the corner with Zholdasbekov Street. 4.4★ (1,916 reviews). What visitors say, hours, and tips."
 country: "Kazakhstan"
 region: "Shymkent"
@@ -58,28 +58,28 @@ place:
 tags:
   - "shymkent"
   - "local restaurant"
-quickAnswer: Kok-Saray (Кок-Сарай) is a plov-and-shashlyk restaurant in Shymkent, at Tauke Khan Avenue 121 on the corner with Zholdasbekov Street. It's open 9am–12:30am every day, and the calmest times are usually 9am–10am on weekdays and 9am–3pm at weekends. The full name, "Plov i Shashlyk v Shymkente", tells you exactly what to order.
+quickAnswer: Kok-Saray (Кок-Сарай) is an Uzbek restaurant in Shymkent, at Tauke Khan Avenue 121 on the corner with Zholdasbekov Street, best known for its plov and shashlyk. It's open 9am–12:30am every day, and the calmest times are usually 9am–10am on weekdays and 9am–3pm at weekends. Plov is cooked in several batches a day, so you can have it fresh in the evening too.
 faq:
   - q: When is the quietest time to visit Kok-Saray?
     a: It's usually calmest from 9am to 10am on weekdays and from 9am to 3pm at weekends. Evenings tend to be busier with groups and families.
   - q: What are Kok-Saray's opening hours?
-    a: It's open 9am–12:30am every day, Monday to Sunday. Hours can change, so check the current listing before a late visit.
+    a: It's open 9am–12:30am every day, Monday to Sunday. Phone +7 701 900 1110 before a late visit.
   - q: What should I order?
-    a: 'Order what the name says: plov (rice cooked in a kazan with meat and carrots) and shashlyk (skewers grilled over coals). Have them with flatbread, a tomato-and-onion salad and green tea. Plov is traditionally a midday dish, so lunch is the safest time to be sure of it.'
+    a: Start with plov (rice cooked in a kazan with meat and carrots), then add shashlyk (skewers grilled over coals). The kitchen also does quail and fish skewers, and its samsa is worth a try, either the tender parmuda or the one filled with ribs. Flatbread, a tomato-and-onion salad and green tea complete the table.
   - q: How do I get to Kok-Saray?
     a: It's at Tauke Khan Avenue 121, on the corner with Zholdasbekov Street 24, in central Shymkent. The city has no metro, so take a taxi or Yandex Go and enter Кок-Сарай with the address in Cyrillic.
   - q: Can I pay by card?
     a: Cards are widely accepted in Shymkent restaurants, and locals often pay by Kaspi QR. Carry some tenge as a backup, and check the bill for a service charge line before tipping.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-25'
+updatedDate: '2026-12-26'
 ---
 
-## Two dishes on the sign
+## Shymkent's Uzbek kitchen
 
-The name tells you what to order. In full, the sign reads Кок-Сарай Плов и Шашлык в Шымкенте: Kok-Saray, plov and shashlyk in Shymkent. That's a promise about the menu, so you can skip the guessing and order rice and skewers.
+Kok-Saray opened in 2005 as the first restaurant of Meyram Group, and it still promises what it did then: proper Uzbek cooking. The house is proud that locals bring their visitors here first, and plov is the reason.
 
-*Kök* means blue or sky in Kazakh, and *saray* means palace. The rest of the name tells you more about this place than the poetic half does. This is a well-known address in Kazakhstan's third-largest city. It's consistently well rated across a couple of thousand reviews and sits in the mid-range price bracket.
+*Kök* means blue or sky in Kazakh, and *saray* means palace. Inside, eastern ornament meets modern European design. In summer the best seats are the topchans outside, wide low platforms where you sit around the table in the shade of the trees.
 
 Shymkent is the south of Kazakhstan, close to the Uzbek border. Here plov is everyday food, not a novelty. Eating it in this city puts you in the part of the country where the dish matters most.
 
@@ -87,26 +87,26 @@ Shymkent is the south of Kazakhstan, close to the Uzbek border. Here plov is eve
 
 Order the plov first and build around it. Central Asian plov is rice cooked slowly in a wide, heavy cauldron called a *kazan*. It goes in with meat, carrots cut into thick matchsticks, and onion. Done well, every grain is separate and glossy with fat, and nothing about it is mushy.
 
-Across the region, plov is traditionally a midday dish. In many plov houses the kazan is cooked once and served until it's gone. Kok-Saray's hours stretch late, but if plov is the reason you came, lunch is the safest bet. Ask the staff what's on today before you settle on an evening visit just for the rice.
+Across the region, plov is traditionally a midday dish. Many plov houses cook one kazan and serve it until it's gone. Kok-Saray cooks it five times a day, so an evening plate should be as fresh as one at lunch.
 
 On the table, plov is usually eaten with:
 - **Non or lepyoshka**: round flatbread, torn by hand and shared
 - **A sharp tomato-and-onion salad** (often called *achichuk*) to cut through the richness
 - **Green tea** in small bowls, topped up through the meal
 
-What a given day's menu holds is for the restaurant to confirm. Those pairings are the regional default and worth asking for by name.
+From the oven, try the samsa. *Parmuda* is the tender, juicy kind; another version is filled with ribs.
 
 ## Shashlyk by the skewer
 
-The other half of the sign is shashlyk. In southern Kazakhstan that means skewers of marinated meat grilled over coals, and it usually comes with raw sliced onion and bread. Shashlyk houses normally price and order it by the skewer. You choose how many and what kind, and a mixed order for the table is common.
+Shashlyk is the other reason to come. In southern Kazakhstan that means skewers of marinated meat grilled over coals, and it usually comes with raw sliced onion and bread. Shashlyk houses normally price and order it by the skewer. You choose how many and what kind, and a mixed order for the table is common.
 
-Typical options in the region include:
-- **Lamb**, the classic, often with pieces of fat threaded between the meat
-- **Beef**
+The grill here goes beyond the usual lamb. Look for skewers of:
+- **Quail**
 - **Chicken**
+- **Fish**
 - **Lyulya kebab**, minced meat pressed around a flat skewer
 
-Check the menu for what Kok-Saray actually offers. One skewer each on top of a shared plate of plov makes a full meal for most people.
+Ask what's on the grill that day. One skewer each on top of a shared plate of plov makes a full meal for most people.
 
 ## Finding the corner of Tauke Khan and Zholdasbekov
 
@@ -116,12 +116,12 @@ Shymkent has no metro. The easy options are a taxi or a ride-hailing app, and Ya
 
 City buses run along Tauke Khan Avenue as well. Routes change, though, so check a current map app (2GIS is the local standard) before relying on one.
 
-## From breakfast to after midnight
+## When to go for an easy table
 
-The hours are generous. It opens at 9am and closes at 12:30am every day, Monday to Sunday. Hours can change, so check the listing before a late-night trip.
+The hours are generous. It opens at 9am and closes at 12:30am every day. Phone +7 701 900 1110 before a late-night trip.
 
 That long day gives you options, and the crowd forecast shows when the room is easiest:
-- **Weekdays:** it's typically quietest from 9am to 10am. That's an early slot, but it suits a heavy plov breakfast, which is a genuine local habit in the south.
+- **Weekdays:** it's typically quietest from 9am to 10am. That's an early slot, but a good one for a slow breakfast of samsa and tea.
 - **Weekends:** the calm stretches much longer, usually 9am to 3pm. A Saturday or Sunday lunch here is the easy option.
 
 If you'd rather have a table without a wait, plan around those windows. Evenings are when shashlyk houses in Shymkent fill up with groups and families, so a late dinner is livelier and less predictable.

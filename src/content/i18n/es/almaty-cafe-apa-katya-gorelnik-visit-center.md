@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: almaty-cafe-apa-katya-gorelnik-visit-center
-srcHash: '587cbb332fe4'
+srcHash: '7e9901cc53c4'
 title: 'Cafe Apa Katya: guía de viaje de Almaty (4.6★)'
 description: El Cafe Apa Katya es la cafetería de montaña del centro de visitantes de Gorelnik, unos 2 km más arriba de la pista de Medeu, en las afueras de Almaty. La carretera está cerrada hasta finales de marzo de 2028, así que se sube a pie por la Senda de los Estudiantes. 4.6★ (435 reseñas). Opiniones de los visitantes, horarios y consejos.
 quickAnswer: El Cafe Apa Katya es la cafetería del centro de visitantes de Gorelnik, en las montañas, unos 2 km más arriba de la pista de Medeu, en las afueras de Almaty. Sirve desayunos, sándwiches y, los fines de semana, plov, con mesas al aire libre frente a las cumbres. La carretera está cerrada a coches y peatones hasta finales de marzo de 2028, de modo que se llega a pie por la Senda de los Estudiantes, que empieza en la última parada de los autobuses 12 y 21. Llame al +7 701 710 9559 antes de salir.
@@ -26,10 +26,10 @@ Apa Katya existió de verdad: fue una maestra que dio clase a miles de niños y 
 
 En diciembre de 2026 no se puede llegar en coche, y tampoco se puede subir a pie por la carretera. El tramo de Medeu a Shymbulak está cerrado por obras a coches y peatones del 1 de octubre de 2026 al 31 de marzo de 2028. Quienes suben caminando usan la **Senda de los Estudiantes** (*Studencheskaya tropa*), que empieza en la última parada de los autobuses 12 y 21, junto a la presa de Medeu, y termina en el centro de visitantes.
 
-- Es un camino de tierra con tramos empinados, así que lleve botas de montaña o zapatillas con buen agarre.
+- Es un camino de tierra con tramos empinados, así que lleve botas de montaña con buen agarre.
 - Calcule hasta dos horas de subida.
 - En invierno, salga por la mañana y vuelva a la parada del autobús antes de que anochezca.
-- Llame al centro de visitantes antes de salir (+7 701 710 9559). En octubre de 2026 la zona quedó cerrada por completo durante cuatro días mientras se instalaban tubos de drenaje bajo la carretera.
+- Llame al centro de visitantes antes de salir (+7 701 710 9559) y, si hay nieve o hielo, pregunte si se puede subir por la senda. En octubre de 2026 la zona quedó cerrada por completo durante cuatro días mientras se instalaban tubos de drenaje bajo la carretera.
 
 ## Qué se come
 
