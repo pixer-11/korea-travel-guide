@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: lantau-island-silvermine-bay-beach
-srcHash: '1a8e969fd0c7'
+srcHash: '1dfacd9ec14c'
 title: 'Silvermine Bay Beach: guía de viaje de la isla de Lantau (4.1★)'
 description: 'Silvermine Bay Beach (Mui Wo) es una playa de arena tranquila en la isla de Lantau, a la que se llega fácilmente en ferry desde Central, en Hong Kong. Es ideal para pasar medio día nadando, paseando por el malecón y comiendo después en el pueblo de Mui Wo. 4.1★ (1,688 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: Silvermine Bay Beach (Mui Wo) es una playa de arena tranquila en la isla de Lantau, a la que se llega fácilmente en ferry desde Central, en Hong Kong. Es ideal para pasar medio día nadando, paseando por el malecón y comiendo después en el pueblo de Mui Wo. Conviene ir un día entre semana, entre las 7 y las 8 de la mañana, cuando la arena está más tranquila; los fines de semana se mantiene concurrida desde la 1pm hasta las 11pm.
 faq:
   - q: ¿Cómo se llega a Silvermine Bay Beach desde la isla de Hong Kong?
-    a: Hay que tomar el ferry desde Central Pier 6 hasta Mui Wo (unos 35–55 minutos) y luego caminar entre 10 y 15 minutos hacia el sur por Tung Wan Tau Road hasta llegar a la playa.
+    a: Hay que tomar el ferry desde Central Pier 6 hasta Mui Wo (unos 35–55 minutos) y luego caminar entre 10 y 15 minutos hacia el norte, bordeando la bahía, hasta la playa, en Tung Wan Tau Road.
   - q: ¿Cuál es el mejor momento para evitar las multitudes?
     a: Según la afluencia habitual, las mañanas entre semana, entre las 7 y las 8am, son las más tranquilas. Los fines de semana la playa se mantiene concurrida desde la 1pm hasta las 11pm, así que conviene evitar ese horario si se busca espacio en la arena.
   - q: ¿Es seguro nadar en Silvermine Bay Beach?
-    a: 'Sí: la bahía es poco profunda y tranquila, cuenta con una zona de baño delimitada por redes y con socorristas durante la temporada oficial de playa (aproximadamente de junio a octubre). Conviene confirmar las fechas vigentes antes de ir, ya que pueden variar de un año a otro.'
+    a: Por lo general, sí. La bahía es poco profunda y tranquila, y la zona de baño queda dentro de las redes contra tiburones. Hay socorristas todos los días de abril a octubre, de 9am a 6pm, con un horario más largo los fines de semana y festivos de junio a agosto. En el invierno de 2026-27 solo los hay en noviembre y marzo, no de diciembre a febrero. No entre en el agua si ondea la bandera roja.
   - q: ¿Cuánto tiempo conviene dedicarle a esta visita?
     a: 'Medio día es suficiente: unas horas en la playa o el malecón, más un rato en el pueblo de Mui Wo para comer. También se combina bien con un paseo en bicicleta por las carreteras costeras.'
   - q: ¿Hay restaurantes cerca de la playa?
@@ -22,11 +22,11 @@ faq:
 
 Al bajar del barco en Mui Wo, el ritmo cambia de inmediato. Las torres de la isla de Hong Kong dan paso a colinas bajas, a un malecón tranquilo y al olor a sal y a diésel que desprende el muelle del ferry. Silvermine Bay Beach queda a poca distancia caminando de allí, respaldada por montañas verdes que descienden casi hasta la arena.
 
-No es una playa espectacular de postal, sino una playa de barrio, de uso cotidiano: los vecinos nadan largos, los niños construyen castillos de arena cerca de la torre de vigilancia y los perros se persiguen junto a la orilla poco profunda.
+No es una playa espectacular de postal, sino una playa de barrio, de uso cotidiano: los vecinos nadan largos y los niños construyen castillos de arena cerca de la torre de vigilancia.
 
 ## Cómo llegar
 
-Desde Central Pier 6, el ferry hasta Mui Wo tarda entre 35 y 55 minutos, según se tome el ferry normal o el rápido. Desde el muelle de Mui Wo, la entrada a la playa queda a unos 10 o 15 minutos caminando hacia el sur por Tung Wan Tau Road.
+Desde Central Pier 6, el ferry hasta Mui Wo tarda entre 35 y 55 minutos, según se tome el ferry normal o el rápido. Desde el muelle de Mui Wo hay que caminar hacia el norte, bordeando la bahía. La playa, en Tung Wan Tau Road, queda a unos 10 o 15 minutos.
 
 También se puede llegar a Mui Wo en autobús o en taxi desde Tung Chung, al otro lado de Lantau, si se quiere combinar la visita con el teleférico o con el Buda Grande.
 
@@ -36,11 +36,11 @@ También se puede llegar a Mui Wo en autobús o en taxi desde Tung Chung, al otr
 
 ## Qué encontrará en la arena
 
-La playa es larga, de curva suave, con arena fina de tono gris dorado y una bahía poco profunda y tranquila que realmente sirve para nadar, no solo para mojarse los pies. Durante la temporada oficial de playa funciona una zona de baño delimitada por redes junto con torres de vigilancia; conviene comprobar las fechas vigentes antes de ir.
+La playa es larga, de curva suave, con arena fina de tono gris dorado y una bahía poco profunda y tranquila que realmente sirve para nadar, no solo para mojarse los pies. La zona de baño queda dentro de las redes contra tiburones y hay socorristas todos los días de abril a octubre. Cuando las lluvias fuertes estropean el agua o se reparan las redes, se iza la bandera roja. Esos días no entre en el agua.
 
 Detrás de la arena corre un malecón pavimentado y sombreado por árboles, muy frecuentado por corredores y ciclistas a primera hora de la mañana. En el borde de la playa hay vestuarios, duchas y baños, funcionales pero sin lujos.
 
-Si se mira hacia el mar, se verá cómo la bahía se curva hacia promontorios boscosos: son las "vistas a las montañas" que promete el nombre del lugar, más hermosas con la luz suave del atardecer.
+Si se mira hacia el mar, se verá cómo la bahía se curva hacia promontorios boscosos, más hermosos con la luz suave del atardecer. El nombre viene de las minas de plata que se explotaban junto al río Silver, que atraviesa el pueblo.
 
 ## Comer y descansar después de la playa
 

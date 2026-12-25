@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: rishikesh-rishikesh-view-point
-srcHash: 'd27741dc741a'
+srcHash: 'f5abf1a62c94'
 title: 'Rishikesh View Point: guía de viaje'
 description: En la carretera de la cascada de Neergarh, cerca de Kyarki, se encuentra Rishikesh View Point, un pequeño mirador junto al camino. Ocupa las colinas que dominan la zona de Laxman Jhula y Tapovan, en Rishikesh.
 quickAnswer: Rishikesh View Point es un pequeño mirador situado al borde de la carretera de la cascada de Neergarh (Neergarh Waterfall Road), cerca de Kyarki, en las colinas que se alzan sobre la zona de Laxman Jhula y Tapovan, en Rishikesh. Conviene combinarlo con la cascada de Neer Garh, que queda en la misma carretera, y reservar entre 20 y 45 minutos para el mirador. Las vistas más despejadas suelen darse de octubre a marzo. Al tratarse de un lugar al aire libre y poco concurrido, es recomendable informarse del estado de la carretera antes de subir, sobre todo durante el monzón.
@@ -52,8 +52,8 @@ El mirador funciona mejor como una parada dentro de un recorrido que como destin
 
 - **La cascada de Neer Garh**, un conjunto de saltos de agua y pozas al que se accede por un sendero desde la carretera. La tarifa de entrada figura en la puerta.
 - **Laxman Jhula y Tapovan**, ya al pie de la colina, con sus cafés, sus escuelas de yoga y el paseo junto al río.
-- **Ram Jhula y Swarg Ashram**, algo más abajo siguiendo el río, donde están los ghats y se celebra el aarti vespertino.
-- **El Ashram de los Beatles** (Chaurasi Kutia), en la orilla de Swarg Ashram, ideal para una tarde sin prisas.
+- **Swarg Ashram**, algo más abajo siguiendo el río, donde están los ghats y se celebra el aarti vespertino. El puente Ram Jhula está cerrado por obras desde el 25 de julio de 2026, así que cruce el río por Janki Setu.
+- **El Ashram de los Beatles** (Chaurasi Kutia), en el extremo sur de Swarg Ashram. Según las noticias locales, cerró por obras en agosto de 2026, así que pregunte antes de ir si ha reabierto.
 
 Un plan práctico consiste en subir por la mañana, hacer un alto en el mirador, caminar hasta la cascada y bajar después a Tapovan para comer.
 

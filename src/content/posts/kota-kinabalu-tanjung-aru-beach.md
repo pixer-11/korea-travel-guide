@@ -1,9 +1,6 @@
 ---
 title: 'Tanjung Aru Beach: Kota Kinabalu Travel Guide'
-description: >-
-  Tanjung Aru Beach is Kota Kinabalu's classic sunset spot: a long curve of sand
-  a short taxi or Grab ride from the city center, backed by casuarina trees,
-  food stalls, and the Shangri-La and Tanjung Aru Resort properties.
+description: 'Tanjung Aru Beach is Kota Kinabalu''s classic sunset spot: a long stretch of sand about 6 km from the city centre, lined with casuarina trees and food stalls. How to beat the traffic, where to sit, and why to stay out of the sea.'
 country: Malaysia
 region: Kota Kinabalu
 category: hidden-gem
@@ -18,88 +15,71 @@ gallery: []
 place:
   id: ChIJN2sNPSloOzIRrPTPP23Jjxc
   name: Tanjung Aru Beach
-  address: 'Tanjung Aru Beach Resort, Tanjung Aru, 88100 Kota Kinabalu, Sabah, Malaysia'
+  address: Tanjung Aru Beach Resort, Tanjung Aru, 88100 Kota Kinabalu, Sabah, Malaysia
   rating: 4.3
   userRatingsTotal: 14256
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=1697797055601177772&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=1697797055601177772&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 5.9473842
   lng: 116.0455771
-  phone: +60 16-833 0678
-  openingHours:
-    - 'Monday: 10:00 AM – 11:00 PM'
-    - 'Tuesday: 10:00 AM – 11:00 PM'
-    - 'Wednesday: 10:00 AM – 11:00 PM'
-    - 'Thursday: 10:00 AM – 11:00 PM'
-    - 'Friday: 10:00 AM – 11:00 PM'
-    - 'Saturday: 10:00 AM – 11:00 PM'
-    - 'Sunday: 10:00 AM – 11:00 PM'
+  hoursOmitted: public beach that is open at all times; the listed 10:00-23:00 is not a closing time for the beach
 tags:
   - kota kinabalu
   - hidden gem
-quickAnswer: >-
-  Tanjung Aru Beach is Kota Kinabalu's classic sunset spot: a long curve of sand
-  a short taxi or Grab ride from the city center, backed by casuarina trees,
-  food stalls, and the Shangri-La and Tanjung Aru Resort properties. Go in the
-  late afternoon, claim a spot on "First Beach" before 6pm, and stay for the sky
-  to turn orange over the South China Sea. It's well-visited, so arrive early or
-  on a weekday if you want breathing room.
+quickAnswer: 'Tanjung Aru Beach is Kota Kinabalu''s classic sunset spot, about 6 km from the city centre. Arrive before 4:30pm, when the road starts to jam, and pick up satay and a coconut from the stalls on First Beach. The sun sets at some point between about 5:55pm and 6:35pm, depending on the month. Don''t plan on swimming: crocodiles have been seen off the beach, including in March 2026, so follow the flags and signs.'
 faq:
   - q: How do I get to Tanjung Aru Beach from Kota Kinabalu city center?
-    a: >-
-      It's about 15-20 minutes by Grab or taxi, roughly 4-5km southwest of
-      downtown, right next to Kota Kinabalu International Airport.
+    a: By Grab or taxi. It's about 6 km, or 15 to 20 minutes on a clear road. Traffic builds up from around 4:30pm, so set off early, or get out at Tanjung Aru town and walk the last 1.2 km.
   - q: What time should I go for sunset?
-    a: >-
-      Arrive by 5pm to get a good spot; the sun typically sets between about 6pm
-      and 6:20pm year-round due to the equatorial location.
+    a: The sun sets at about 5:55pm in early November and about 6:35pm in mid-July. Be there by 5pm at the latest, and earlier at weekends.
   - q: Is Tanjung Aru Beach good for swimming?
-    a: >-
-      It's calm enough for wading and a casual swim, but most visitors come for
-      the sunset and food stalls rather than serious swimming — nearby islands
-      like Manukan have clearer water for that.
-  - q: 'Is it crowded, and when is it quieter?'
-    a: >-
-      Yes, it's one of Kota Kinabalu's most-visited beaches, especially at
-      sunset and on weekends. Weekday evenings are noticeably calmer, and Second
-      Beach (a short walk from the main First Beach area) tends to have fewer
-      people.
+    a: 'No, come for the sunset. Crocodiles were seen off the beach in March 2025 and March 2026. Both times red flags went up and people were told to keep out of the water. Ask before you swim at the islands too: in October 2026 a crocodile was seen off Sapi Island in Tunku Abdul Rahman Park.'
+  - q: Is it crowded, and when is it quieter?
+    a: Yes, above all at sunset, at weekends and on public holidays. Weekday evenings are calmer, and Second Beach, beside Prince Philip Park, has more room.
   - q: What's nearby if I want to extend the visit?
-    a: >-
-      The Shangri-La Tanjung Aru and Tanjung Aru Beach Resort both sit right on
-      the beach with restaurants and bars, and the airport is close enough to
-      combine a sunset stop with a flight.
+    a: The Shangri-La Tanjung Aru stands at the northern end of the beach and has a sunset bar facing the sea. The airport is only a few kilometres away, so you can stop here before an evening flight if you allow time for the traffic.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-12'
+updatedDate: '2026-12-25'
 ---
-## Why go
+On a clear evening, hundreds of people stand on the sand at Tanjung Aru and face west. The sun drops towards the South China Sea, with the islands of Manukan and Mamutik on the horizon. Behind you, the stalls are selling satay and coconuts.
 
-Tanjung Aru is the beach Kota Kinabalu shows up for at the end of the day. It isn't a secluded cove. It's a working, well-loved city beach, one of the most talked-about spots in Sabah, and on any clear evening you'll see why. The sand runs in a long, gently curving strip split into "First Beach" and "Second Beach," backed by a line of casuarina and coconut trees that filter the late light into long shadows across the shore.
+The name means "casuarina cape" in Malay, after the feathery trees along the shore. The beach is a little over 2 km long and runs from the Shangri-La hotel in the north towards the airport.
 
-As the sun drops toward the horizon, the water turns the color of weak tea, then copper, then a flat pewter grey just before dark, and the silhouettes of the offshore islands (Gaya, Sapi, Manukan) sit out on the water like cutouts.
+## Which part of the beach?
 
-## Getting there
+- **First Beach** starts at the Shangri-La and runs to the food stalls opposite the Waikiki condominium. Most people watch the sunset here.
+- **Second Beach** is the stretch beside Prince Philip Park, with old casuarinas and more room to sit.
+- **Third Beach**, towards the airport, is the quietest and the least looked after.
 
-Tanjung Aru sits a few kilometers southwest of downtown Kota Kinabalu, next to Kota Kinabalu International Airport, so it's an easy stop on the way to or from a flight. A Grab from the city center runs about 15-20 minutes depending on traffic; taxis wait outside the Tanjung Aru Beach Resort and Shangri-La Tanjung Aru grounds for the return trip.
+## Catching the sunset
 
-Local buses running the Tanjung Aru–Kota Kinabalu route stop within walking distance, though timings are irregular enough that most visitors just use ride-hailing apps. If you're driving, there's parking near the food stall area and along the road fronting First Beach, it fills up fast in the last hour before sunset.
+The sun sets at about 5:55pm in early November and about 6:35pm in mid-July. Every other date falls somewhere in between.
 
-## What to see and do
+A cloudless sky can make for a plain sunset. The best colours often come after rain that stops by about 4pm and leaves some cloud behind. Don't leave as soon as the sun has gone, because the afterglow can be the best part.
 
-The beach itself does the heavy lifting: a long walk along the packed sand, a swim in water calmer than most of Sabah's mainland coast, and people-watching as families set up mats and kids fly kites in the onshore breeze. First Beach, closer to the resorts, is the classic sunset-watching stretch and where most of the food stalls cluster. Second Beach, a short walk or drive further along, is quieter and popular with joggers and locals doing evening exercise laps.
+## Getting there before the traffic
 
-The row of stalls sells grilled corn, satay, fresh coconut water hacked open on the spot, and instant local favorites like cheesy popcorn and fried snacks. It's as much a night-market snack crawl as it is a beach visit. If you want a formal sundowner, the resort bars at Shangri-La Tanjung Aru and the Tanjung Aru Beach Resort both face the water and serve cocktails right at the sand's edge, for a price well above what you'd pay at the stalls.
+The beach is about 6 km south-west of the city centre, or 15 to 20 minutes by Grab on a clear road. Around sunset the road is rarely clear. Queues usually start at about 4:30pm, and at weekends and on public holidays they can last all day.
 
-## When to go
+- Arrive before 4:30pm if you can. If you're late, get out at Tanjung Aru town and walk the last 1.2 km. At busy times the drive takes just as long.
+- Don't count on a quick ride back. Drivers often cancel around sunset, so have dinner first or walk back to the town.
+- If you drive, use the paid car park about 100 metres from First Beach. Cars left at the roadside are a big part of the problem.
 
-Sunset is the entire point of Tanjung Aru, and Kota Kinabalu's sun typically drops between roughly 6pm and 6:20pm year-round, since it sits so close to the equator. There's little seasonal swing in timing. Aim to arrive by 5pm to find a decent patch of sand and watch the light change slowly rather than rushing in for the final ten minutes.
+## What to eat
 
-Weekday evenings are calmer than weekends, when local families turn out in force, especially around public holidays and school breaks. Because this is one of the city's most visited beaches, don't expect an empty shoreline at any hour. The draw is the atmosphere and the view, not solitude.
+The stalls get busy in the late afternoon. Look for satay, grilled chicken wings, corn on the cob, steamed peanuts, fish crackers and fresh coconuts. Bring some cash and something to sit on.
 
-## How to visit like a local
+If you'd rather have a table, the Sunset Bar at the Shangri-La faces the sea. Go early for a good seat.
 
-Skip the resort bars for your first drink and head straight for the stalls. That's where the regulars go, paying cash for grilled skewers and coconuts rather than card. Bring a mat or rent one of the plastic stools set out near the stalls instead of assuming loungers are free and available. The biggest tourist mistake here is treating Tanjung Aru as a swim-first beach: the water is fine for wading and a splash, but the real ritual is claiming your spot on the sand an hour before sunset, ordering food, and staying put as the sky changes color. Nobody rushes this.
+## Stay out of the sea
 
-If you want a slightly less crowded angle on the same sunset, walk five or ten minutes toward Second Beach, where the crowd thins noticeably even at peak hours. Watch your belongings amid the stall crowds after dark, and don't expect much beyond basic changing facilities. This is a come-as-you-are beach, not a resort private strip, even though two resorts sit right on it.
+The water looks calm, and plenty of guides recommend a swim. **Don't go in.** Crocodiles have been seen off this beach several times. On 8 March 2026 a rescue team spotted one at about 7:50am, raised the red flag and told everyone to keep out of the water. The same thing had happened in March 2025.
+
+There are warning signs at the beach. Follow them and the flags, and keep children away from the water's edge.
+
+The nearby islands have had a scare too. In October 2026 a crocodile came close to a snorkeller off Sapi Island, and the authorities stopped people from swimming or snorkelling there alone. If you book an island trip, ask what the rules are that day.
+
+## Look down as well
+
+At low tide the wet sand is covered with tiny balls of sand, laid out in patterns. Sand bubbler crabs leave them behind as they feed. In the trees behind the beach, listen for the noisy green parrots that nest in the old casuarinas.

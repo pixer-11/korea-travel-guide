@@ -1,53 +1,61 @@
 ---
 lang: es
 slug: kota-kinabalu-tanjung-aru-beach
-srcHash: '750765dfa666'
+srcHash: '8de75c7fdfec'
 title: 'Playa Tanjung Aru: Guía de viaje de Kota Kinabalu'
-description: 'La playa Tanjung Aru es el clásico lugar para ver el atardecer en Kota Kinabalu: una larga franja de arena a poca distancia en taxi o Grab del centro de la ciudad, bordeada de casuarinas, puestos de comida y los complejos Shangri-La y Tanjung Aru Resort.'
-quickAnswer: 'La playa Tanjung Aru es el clásico lugar para ver el atardecer en Kota Kinabalu: una larga franja de arena a poca distancia en taxi o Grab del centro de la ciudad, bordeada de casuarinas, puestos de comida y los complejos Shangri-La y Tanjung Aru Resort. Ve por la tarde, hazte con un buen sitio en la "First Beach" antes de las 6pm, y quédate a ver cómo el cielo se tiñe de naranja sobre el mar de China Meridional. Es un lugar muy visitado, así que llega temprano o ve en día de semana si quieres algo de espacio.'
+description: 'La playa Tanjung Aru es el lugar clásico para ver el atardecer en Kota Kinabalu: una larga franja de arena a unos 6 km del centro, con casuarinas y puestos de comida. Cómo evitar el atasco, dónde sentarse y por qué no hay que meterse en el mar.'
+quickAnswer: 'La playa Tanjung Aru es el lugar clásico para ver el atardecer en Kota Kinabalu, a unos 6 km del centro. Llegue antes de las 16:30, cuando empieza el atasco, y compre satay y un coco en los puestos de First Beach. Según el mes, el sol se pone entre las 17:55 y las 18:35, aproximadamente. No cuente con bañarse: se han visto cocodrilos frente a la playa, entre otras veces en marzo de 2026, así que respete las banderas y los carteles.'
 faq:
   - q: ¿Cómo llego a la playa Tanjung Aru desde el centro de Kota Kinabalu?
-    a: Son unos 15-20 minutos en Grab o taxi, a aproximadamente 4-5km al suroeste del centro, justo al lado del Aeropuerto Internacional de Kota Kinabalu.
+    a: En Grab o taxi. Son unos 6 km, entre 15 y 20 minutos si no hay tráfico. El atasco empieza hacia las 16:30, así que salga temprano o bájese en el pueblo de Tanjung Aru y camine los últimos 1,2 km.
   - q: ¿A qué hora debería ir para ver el atardecer?
-    a: Llega antes de las 5pm para conseguir un buen lugar; el sol suele ponerse entre aproximadamente las 6pm y las 6:20pm durante todo el año debido a la ubicación ecuatorial.
+    a: El sol se pone hacia las 17:55 a principios de noviembre y hacia las 18:35 a mediados de julio. Llegue a las 17:00 como muy tarde, y antes los fines de semana.
   - q: ¿Es buena la playa Tanjung Aru para nadar?
-    a: Es lo bastante tranquila para meterse a chapotear o nadar de forma casual, pero la mayoría de los visitantes vienen por el atardecer y los puestos de comida, no para nadar en serio; islas cercanas como Manukan tienen aguas más claras para eso.
+    a: 'No, venga por el atardecer. En marzo de 2025 y en marzo de 2026 se vieron cocodrilos frente a la playa. Las dos veces se izó la bandera roja y se pidió a todos que no entraran en el agua. Pregunte también antes de bañarse en las islas: en octubre de 2026 se vio un cocodrilo frente a la isla Sapi, en el Parque Tunku Abdul Rahman.'
   - q: ¿Hay mucha gente, y cuándo está más tranquila?
-    a: Sí, es una de las playas más visitadas de Kota Kinabalu, especialmente al atardecer y los fines de semana. Las tardes de días de semana son notablemente más tranquilas, y Second Beach (a poca distancia a pie del área principal de First Beach) suele tener menos gente.
+    a: Sí, sobre todo al atardecer, los fines de semana y los festivos. Las tardes entre semana son más tranquilas, y en Second Beach, junto al parque Prince Philip, hay más sitio.
   - q: ¿Qué hay cerca si quiero alargar la visita?
-    a: El Shangri-La Tanjung Aru y el Tanjung Aru Beach Resort están justo en la playa, con restaurantes y bares, y el aeropuerto está lo bastante cerca como para combinar una parada al atardecer con un vuelo.
+    a: El Shangri-La Tanjung Aru está en el extremo norte de la playa y tiene un bar frente al mar para ver la puesta de sol. El aeropuerto queda a pocos kilómetros, así que puede parar aquí antes de un vuelo nocturno si cuenta con el tráfico.
 ---
 
-## Por qué ir
+En una tarde despejada, cientos de personas se plantan en la arena de Tanjung Aru mirando al oeste. El sol baja hacia el mar de China Meridional, con las islas de Manukan y Mamutik en el horizonte. Detrás, los puestos venden satay y cocos.
 
-Tanjung Aru es la playa a la que Kota Kinabalu acude al final del día. No es una cala escondida: es una playa urbana muy querida y frecuentada, uno de los lugares más comentados de Sabah, y en cualquier tarde despejada entenderás por qué. La arena se extiende en una larga franja suavemente curvada, dividida en "First Beach" y "Second Beach", respaldada por una hilera de casuarinas y cocoteros que filtran la luz del atardecer en largas sombras sobre la orilla.
+El nombre significa en malayo «cabo de las casuarinas», por los árboles de hoja fina que bordean la orilla. La playa mide algo más de 2 km y va desde el hotel Shangri-La, al norte, hacia el aeropuerto.
 
-Mientras el sol desciende hacia el horizonte, el agua se torna del color de un té claro, luego cobre, y finalmente un gris plomo apagado justo antes del anochecer, mientras las siluetas de las islas cercanas —Gaya, Sapi, Manukan— se recortan sobre el agua como figuras de cartón.
+## ¿En qué parte de la playa?
 
-## Cómo llegar
+- **First Beach** va desde el Shangri-La hasta los puestos de comida que hay frente al condominio Waikiki. La mayoría ve aquí la puesta de sol.
+- **Second Beach** es el tramo junto al parque Prince Philip, con casuarinas viejas y más sitio para sentarse.
+- **Third Beach**, hacia el aeropuerto, es la más tranquila y la menos cuidada.
 
-Tanjung Aru se encuentra a pocos kilómetros al suroeste del centro de Kota Kinabalu, junto al Aeropuerto Internacional de Kota Kinabalu, por lo que es una parada fácil de camino a o desde un vuelo. Un Grab desde el centro de la ciudad tarda entre 15 y 20 minutos según el tráfico; hay taxis esperando frente al Tanjung Aru Beach Resort y al Shangri-La Tanjung Aru para el viaje de regreso.
+## Para ver bien el atardecer
 
-Los autobuses locales que cubren la ruta Tanjung Aru–Kota Kinabalu paran a poca distancia a pie, aunque los horarios son lo bastante irregulares como para que la mayoría de los visitantes simplemente usen aplicaciones de transporte. Si vas en coche, hay estacionamiento cerca de la zona de puestos de comida y a lo largo de la calle frente a First Beach, aunque se llena rápido en la última hora antes del atardecer.
+El sol se pone hacia las 17:55 a principios de noviembre y hacia las 18:35 a mediados de julio. El resto de los días, el sol se pone entre esas dos horas.
 
-## Qué ver y hacer
+Un cielo sin nubes puede dar un atardecer soso. Los mejores colores suelen llegar cuando la lluvia para antes de las 16:00 y deja algunas nubes. No se vaya en cuanto desaparezca el sol: a veces el resplandor de después es lo mejor.
 
-La playa en sí es la gran protagonista: un largo paseo por la arena compacta, un baño en aguas más tranquilas que la mayoría de la costa continental de Sabah, y la posibilidad de observar a la gente mientras las familias despliegan sus esteras y los niños vuelan cometas con la brisa marina. First Beach, más cerca de los resorts, es el tramo clásico para ver el atardecer y donde se concentran la mayoría de los puestos de comida.
+## Cómo llegar antes del atasco
 
-Second Beach, un poco más allá caminando o en coche, es más tranquila y popular entre corredores y locales que hacen ejercicio por la tarde.
+La playa está a unos 6 km al suroeste del centro, entre 15 y 20 minutos en Grab si no hay tráfico. A la hora del atardecer casi siempre lo hay. Las colas suelen empezar hacia las 16:30, y los fines de semana y festivos pueden durar todo el día.
 
-La hilera de puestos vende maíz asado, satay, agua de coco fresca abierta al momento, y snacks instantáneos muy populares como palomitas con queso y frituras: es tanto un recorrido de bocadillos de mercado nocturno como una visita a la playa. Si buscas algo más formal para el atardecer, los bares de los resorts del Shangri-La Tanjung Aru y del Tanjung Aru Beach Resort están frente al mar y sirven cócteles justo al borde de la arena, a un precio bastante superior al de los puestos.
+- Llegue antes de las 16:30 si puede. Si va tarde, bájese en el pueblo de Tanjung Aru y camine los últimos 1,2 km. En las horas de más tráfico, en coche se tarda lo mismo.
+- No cuente con volver enseguida. Al atardecer los conductores cancelan a menudo, así que cene primero o vuelva andando hasta el pueblo.
+- Si conduce, use el aparcamiento de pago que hay a unos 100 metros de First Beach. Los coches aparcados en la calzada empeoran el atasco.
 
-## Cuándo ir
+## Qué comer
 
-El atardecer es la razón de ser de Tanjung Aru, y el sol de Kota Kinabalu suele ponerse entre aproximadamente las 6pm y las 6:20pm durante todo el año, ya que la ciudad está muy cerca del ecuador, por lo que hay poca variación estacional en el horario. Procura llegar antes de las 5pm para encontrar un buen trozo de arena y ver cómo cambia la luz poco a poco, en lugar de llegar corriendo para los últimos diez minutos.
+Los puestos se animan a última hora de la tarde. Busque satay, alitas de pollo a la parrilla, mazorcas de maíz, cacahuetes al vapor, galletas de pescado y cocos frescos. Lleve algo de efectivo y algo en lo que sentarse.
 
-Las tardes de días de semana son más tranquilas que los fines de semana, cuando las familias locales salen en masa, especialmente en días festivos y vacaciones escolares. Como es una de las playas más visitadas de la ciudad, no esperes encontrar la orilla vacía a ninguna hora: el atractivo está en el ambiente y la vista, no en la soledad.
+Si prefiere una mesa, el Sunset Bar del Shangri-La da al mar. Vaya pronto si quiere un buen sitio.
 
-## Cómo visitarla como un local
+## No se meta en el mar
 
-Sáltate los bares de los resorts para tu primera bebida y ve directo a los puestos: ahí es donde van los habituales, pagando en efectivo por brochetas asadas y cocos en lugar de con tarjeta. Trae tu propia estera o alquila uno de los taburetes de plástico que hay cerca de los puestos, en lugar de asumir que las tumbonas están libres y disponibles.
+El agua parece tranquila y muchas guías recomiendan bañarse. **No lo haga.** Se han visto cocodrilos frente a esta playa varias veces. El 8 de marzo de 2026, hacia las 7:50, un equipo de rescate avistó uno, izó la bandera roja y pidió a todos que se alejaran del agua. Lo mismo había ocurrido en marzo de 2025.
 
-El error más común de los turistas aquí es tratar Tanjung Aru como una playa pensada ante todo para nadar: el agua está bien para meter los pies y refrescarse, pero el verdadero ritual es reservar tu lugar en la arena una hora antes del atardecer, pedir comida y quedarte mientras el cielo cambia de color; aquí nadie tiene prisa.
+En la playa hay carteles de advertencia. Respételos, igual que las banderas, y no deje que los niños se acerquen a la orilla.
 
-Si quieres una vista algo menos concurrida del mismo atardecer, camina cinco o diez minutos hacia Second Beach, donde la multitud se reduce notablemente incluso en las horas de mayor afluencia. Cuida tus pertenencias entre el gentío de los puestos después del anochecer, y no esperes mucho más que instalaciones básicas para cambiarte: esta es una playa a la que se va tal cual, no una franja privada de resort, aunque dos resorts se encuentren justo sobre ella.
+Las islas cercanas también se han llevado un susto. En octubre de 2026 un cocodrilo se acercó a una persona que buceaba con tubo frente a la isla Sapi, y las autoridades prohibieron nadar o hacer esnórquel a solas. Si reserva una excursión a las islas, pregunte qué normas hay ese día.
+
+## Mire también al suelo
+
+Con la marea baja, la arena mojada se cubre de bolitas de arena que forman dibujos. Las dejan unos cangrejos diminutos al alimentarse. En los árboles de detrás de la playa se oye el alboroto de los loros verdes que anidan en las casuarinas viejas.

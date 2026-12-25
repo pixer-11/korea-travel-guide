@@ -1,72 +1,63 @@
 ---
 lang: es
 slug: philadelphia-kelpius-cave
-srcHash: '7560fa4ac49f'
+srcHash: 'c001bac4d7ca'
 title: 'Cueva de Kelpius: guía de viaje de Filadelfia (4,5★)'
-description: 'La Cueva de Kelpius se encuentra en la sección de Wissahickon Valley Park, dentro de Fairmount Park, en Filadelfia, escondida cerca de Hermit Lane, junto al arroyo Wissahickon. 4,5★ (220 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: La Cueva de Kelpius se encuentra en la sección de Wissahickon Valley Park, dentro de Fairmount Park, en Filadelfia, escondida cerca de Hermit Lane, junto al arroyo Wissahickon. La entrada es gratuita y el lugar abre todos los días de 9:00 a 20:00; las visitas más tranquilas son las de las mañanas entre semana, antes de que el sendero se llene de excursionistas y paseadores de perros. Conviene reservar entre 45 minutos y una hora si se combina con un breve paseo junto al arroyo.
+description: 'La Cueva de Kelpius es una pequeña cámara de piedra en el parque Wissahickon Valley de Filadelfia, a un paseo de Hermit Lane. Lleva el nombre de un ermitaño que vino aquí a esperar el fin del mundo. 4,5★ (220 reseñas): opiniones, horarios y consejos.'
+quickAnswer: 'La Cueva de Kelpius es una pequeña cámara de piedra en los bosques del parque Wissahickon Valley, en Filadelfia. Lleva el nombre de Johannes Kelpius, que llegó en 1694 para esperar el fin del mundo. La visita es gratuita y los senderos del parque abren desde el amanecer hasta el anochecer. Salga desde Hermit Lane, junto a Henry Avenue: la cueva está a unos 400 metros del aparcamiento. Basta con media hora, o dos horas si añade un paseo junto al arroyo.'
 faq:
-  - q: ¿Hay que pagar entrada para visitar la Cueva de Kelpius?
-    a: No; es un sitio histórico al aire libre y gratuito dentro de Wissahickon Valley Park, sin taquilla ni tarifa de admisión.
-  - q: ¿Cuál es el horario de apertura?
-    a: El lugar sigue el horario del parque y abre todos los días de 9:00 a 20:00, sin iluminación en el sendero una vez anochece.
-  - q: ¿Cuál es el mejor momento para evitar las aglomeraciones?
-    a: Las mañanas entre semana suelen ser las más tranquilas, ya que la cueva es poco conocida y la mayor afluencia de gente en el sendero se concentra a media jornada y los fines de semana.
+  - q: ¿Hay que pagar entrada para la Cueva de Kelpius?
+    a: No. Está al aire libre, dentro del parque Wissahickon Valley, y no hay taquilla.
+  - q: ¿Cuál es el horario de visita?
+    a: Los senderos municipales abren todos los días desde el amanecer hasta el anochecer. No hay iluminación, así que vaya con luz. En invierno todo el parque cierra además de 20:00 a 6:00 por el control de ciervos.
+  - q: ¿Cuál es el momento más tranquilo para visitarla?
+    a: Las mañanas entre semana. Muchos paseantes pasan de largo sin fijarse en la cueva, así que es posible que la tenga para usted.
   - q: ¿Cómo se llega a la Cueva de Kelpius?
-    a: Se puede aparcar cerca de Valley Green Inn o a lo largo de Forbidden Drive, dentro de Wissahickon Valley Park, y luego caminar entre 10 y 15 minutos hasta el sendero lateral sin señalizar de Hermit Lane; en el propio sitio no hay aparcamiento directo.
-  - q: ¿Qué otros lugares interesantes hay cerca?
-    a: Valley Green Inn, el puente cubierto de Livezey (Livezey Covered Bridge) y la poza de Devil's Pool se encuentran todos a un corto paseo, dentro del mismo sistema de senderos de Wissahickon.
+    a: Aparque en Hermit Lane, en el barrio de Roxborough, junto a Henry Avenue. Siga el sendero amarillo (Yellow Trail), pase la barrera que hay cerca de la mansión Hermitage y tome el primer camino a la derecha. No salga desde Valley Green Inn, que está a más de 3 km valle arriba.
+  - q: ¿Qué más hay cerca que valga la pena visitar?
+    a: Lover's Leap, un mirador rocoso sobre la garganta, se alcanza desde el mismo aparcamiento. Valley Green Inn y el puente cubierto de Thomas Mill quedan valle arriba y exigen una caminata más larga o un corto trayecto en coche.
 ---
 
-Por un desvío tranquilo que sale de Hermit Lane, entre los pliegues boscosos del valle de Wissahickon, una pequeña gruta de piedra marca una de las notas más curiosas de la historia de Filadelfia. Se trata de la Cueva de Kelpius, llamada así en honor a Johannes Kelpius, el místico que hacia 1694 condujo a un pequeño grupo de pietistas alemanes hasta estos bosques para esperar el fin del mundo.
+Junto a Hermit Lane, en la ladera boscosa de la garganta del Wissahickon, una puerta baja de piedra se adentra en la colina. Es la Cueva de Kelpius. Debe su nombre a Johannes Kelpius, un místico de Transilvania que llegó en 1694 con un grupo de seguidores para esperar el fin del mundo.
 
-El fin del mundo, por supuesto, nunca llegó. Lo que queda es un modesto refugio rocoso, en parte natural y en parte reforzado con piedra y mortero, que descansa en silencio sobre el arroyo mientras corredores y ciclistas pasan a apenas unos metros, por Forbidden Drive.
+El fin no llegó. Los ermitaños se quedaron, y la calle de arriba todavía lleva su nombre.
 
-## Por qué merece la pena el desvío
+## Qué es lo que se ve
 
-Aquí no encontrará nada grandioso, y ese es precisamente el atractivo. La cueva es un hueco bajo y en penumbra, apenas lo bastante profundo para ponerse de pie, con una fachada de piedra tosca y una verja de hierro añadida hace décadas para evitar que siga derrumbándose.
+En realidad no es una cueva. Es una cámara del tamaño de un cobertizo pequeño, hecha de piedra gris toscamente labrada y mortero. La entrada es estrecha y baja hacia el interior de la colina. Dentro hay suelo de tierra y un techo abovedado, con la altura justa para que un adulto esté de pie.
 
-Lo que hace que valga la pena buscarla es el ambiente: las hemlocks (una especie de conífera) en lo alto, el murmullo del arroyo abajo y la sensación genuina de haber tropezado con algo que la propia Filadelfia casi ha olvidado. Una pequeña placa cercana resume la historia en unas pocas líneas.
+Probablemente fue una fresquera construida sobre un manantial. Según la tradición, los ermitaños rezaban y meditaban en ella, pero nadie ha demostrado que el propio Kelpius la usara.
 
-## La historia de Kelpius, en breve
+El monumento de piedra que hay al lado es mucho más reciente. Lo levantaron los rosacruces en 1961 en honor de Kelpius, a quien consideran el primero de su orden en América.
 
-Kelpius y sus seguidores, a veces llamados la comunidad de la "Mujer en el Desierto", eran pietistas alemanes de tendencia rosacruz. Se instalaron en estas colinas esperando el apocalipsis de 1694 y, cuando este no llegó, simplemente se quedaron.
+## Los ermitaños del Wissahickon
 
-El grupo se disolvió tras la muerte de Kelpius, hacia 1708, pero la memoria local mantuvo viva la cueva como curiosidad. Ya en el siglo XIX, los habitantes de Filadelfia la consideraban un pequeño lugar de peregrinación, y esa tradición de visitas discretas y curiosas continúa hoy en día.
+Kelpius había calculado, a partir del Apocalipsis, que el mundo acabaría en 1694. Pensilvania tenía fama de dejar en paz a los grupos religiosos, así que parecía un buen lugar para esperar. La comunidad se llamaba a sí misma Sociedad de la Mujer del Desierto, aunque todos sus miembros eran hombres.
 
-## Cómo llegar
+Vivían con sencillez en el bosque, observaban las estrellas y ayudaban a los vecinos cuando podían. Kelpius murió en 1708 y el grupo se disolvió tiempo después. El poeta John Greenleaf Whittier lo llamó «el más loco de los hombres buenos».
 
-La dirección es 777 Hermit Ln, Philadelphia, PA 19128, aunque en ese punto no hay un aparcamiento propiamente dicho. La mayoría de los visitantes aparca a lo largo de Forbidden Drive o cerca de Valley Green Inn y llega caminando desde allí.
+## Cómo llegar desde Hermit Lane
 
-- Acceso más cercano: Forbidden Drive, el principal camino de grava que atraviesa Wissahickon Valley Park
-- A pie: siga las señales hacia Hermit Lane y busque el sendero corto y sin marcar que sube por la ladera
-- En coche: aparque en la calle cerca de Valley Green Inn o de la zona de Livezey Lane, y luego camine entre 10 y 15 minutos
-- No hay ninguna parada de transporte público cercana; lo más sencillo es llegar en coche o en un servicio de transporte privado hasta la entrada del parque
+1. Vaya en coche hasta Hermit Lane, en Roxborough, junto a Henry Avenue, y aparque en la calle.
+2. Camine por el sendero amarillo (Yellow Trail) y pase la barrera que hay cerca de la mansión Hermitage.
+3. Tome el primer camino a la derecha y busque el poste que indica «Hermit's Cave». Un poco más adelante verá la puerta de piedra a la derecha.
 
-El camino no está pavimentado, así que conviene llevar calzado apto para raíces, barro y una pendiente moderada.
+Son unos 400 metros desde el aparcamiento. El camino no está asfaltado y tiene raíces, barro y pendiente, así que lleve buen calzado.
 
-## Qué ver y hacer cerca
+No salga desde Valley Green Inn, como recomiendan algunas guías: está a más de 3 km valle arriba. Si viene en autobús, ponga como destino la esquina de Henry Avenue y Hermit Lane en el planificador de SEPTA.
 
-Una vez que encuentre la cueva —es fácil pasarla de largo si no se está atento al pequeño claro—, dedique unos minutos a leer la placa y observar la mampostería antes de continuar su paseo.
+## Qué más ver
 
-El verdadero atractivo de Wissahickon es el propio valle, así que no conviene tratar la cueva como una parada aislada.
+- **Lover's Leap:** un saliente rocoso sobre la garganta, al que se llega desde el mismo aparcamiento. La mejor vista es la de invierno, cuando los árboles no tienen hojas.
+- **Valley Green Inn:** un restaurante a orillas del arroyo, en Forbidden Drive, el ancho camino de grava que recorre el valle.
+- **Puente cubierto de Thomas Mill:** es de 1855 y el único puente cubierto que queda en una gran ciudad estadounidense. Está hacia el extremo norte del parque, a unos 5,7 km de la cueva.
 
-- Recorra Forbidden Drive junto al arroyo, en cualquiera de las dos direcciones
-- Haga una parada en Valley Green Inn para comer o tomar algo después de la caminata
-- Cruce el puente cubierto de Livezey (Livezey Covered Bridge), uno de los pocos puentes cubiertos históricos que quedan en una gran ciudad estadounidense
-- Busque Devil's Pool, una conocida poza para nadar un poco más adelante en el sendero
+## No se meta en el arroyo
 
-## Cómo visitarla como un local
+Quizá lea sobre Devil's Pool, una poza profunda valle arriba donde la gente salta desde las rocas. Bañarse allí está **prohibido**, igual que en todos los ríos y arroyos de la ciudad. Hay corrientes fuertes y objetos ocultos bajo la superficie, y el agua a menudo está sucia. Si camina hasta allí, mírela desde la orilla.
 
-Si puede, vaya una mañana entre semana. El lugar es realmente poco conocido, y quienes frecuentan Wissahickon lo tratan como un desvío tranquilo más que como un destino en sí mismo, así que a menudo tendrá el claro para usted antes de media mañana.
+## Cuándo ir
 
-No hay tarifa de entrada, ni taquilla, ni nada que comprar: se trata de un monumento histórico al aire libre, no de una atracción gestionada, así que solo conviene llevar efectivo si piensa parar después en Valley Green Inn.
+Elija un día seco y vaya con luz. Los senderos municipales abren desde el amanecer hasta el anochecer y no están iluminados. En invierno todo el parque cierra de 20:00 a 6:00 mientras la ciudad controla la población de ciervos. En la temporada 2026-2027, ese cierre va del 9 de diciembre al 31 de marzo.
 
-Algunas notas prácticas:
-
-- Abre todos los días de 9:00 a 20:00, según el horario habitual del parque, así que conviene salir antes del anochecer, ya que el sendero no tiene iluminación
-- Ignore el pin del GPS y, en su lugar, diríjase a Forbidden Drive; luego busque el cartel del inicio del sendero de Hermit Lane
-- No se suba a la gruta ni entre en ella; la mampostería es antigua y el interior es pequeño e inestable
-- Combine la visita con un recorrido más largo por Wissahickon en lugar de hacer un viaje solo para esto: los residentes rara vez visitan la cueva de forma aislada
-
-La mayoría de los visitantes pasa bastante menos de una hora en la cueva propiamente dicha, pero combinarla con aunque sea un breve tramo del sendero de Wissahickon redondea la salida y hace que el viaje o la caminata valgan la pena.
+La cueva se ve en unos diez minutos. Con Lover's Leap y un tramo del arroyo tendrá un buen paseo de mañana.

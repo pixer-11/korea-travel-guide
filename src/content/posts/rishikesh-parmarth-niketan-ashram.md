@@ -79,31 +79,17 @@ quickAnswer: >-
   you want to sit in on a meditation session first.
 faq:
   - q: What time is the Ganga Aarti at Parmarth Niketan?
-    a: >-
-      It follows sunset rather than a fixed clock time, so it shifts from around
-      5:30pm in winter to closer to 7pm in summer. Arrive about an hour before
-      sunset to get a good seat and watch the preparations.
+    a: It follows sunset rather than a fixed clock time, so it shifts from around 5:30pm in winter to closer to 7pm in summer. Arrive about an hour before sunset to get a good seat and watch the preparations.
   - q: When is the quietest time to visit?
-    a: >-
-      Crowd patterns show the ashram stays calm through the day on both weekdays
-      and weekends. The busiest window is weekend evenings between 4pm and 9pm,
-      so a weekday visit or an early arrival is your best bet for space.
+    a: Crowd patterns show the ashram stays calm through the day on both weekdays and weekends. The busiest window is weekend evenings between 4pm and 9pm, so a weekday visit or an early arrival is your best bet for space.
   - q: Is there an entry fee?
-    a: >-
-      No fixed admission fee to attend the evening aarti or walk the grounds;
-      small voluntary donations are common but not required.
+    a: No fixed admission fee to attend the evening aarti or walk the grounds; small voluntary donations are common but not required.
   - q: How do I get to Parmarth Niketan?
-    a: >-
-      It's on Main Market Road in Swarg Ashram, right by Ram Jhula on the
-      eastern bank. Take an auto-rickshaw to Ram Jhula and walk a few minutes
-      along Main Market Road to the ashram gate.
+    a: It's on Main Market Road in Swarg Ashram, on the eastern bank near Ram Jhula. That bridge has been shut for repairs since 25 July 2026, so take an auto-rickshaw to Muni Ki Reti and walk across Janki Setu instead. From there it's a short walk along the lane to the ashram gate.
   - q: Can I stay overnight at the ashram?
-    a: >-
-      Yes, but rooms are generally reserved for those enrolled in its yoga,
-      meditation or Ayurveda programs, and space is limited, so arrange it well
-      in advance rather than expecting a walk-in booking.
+    a: Yes, but rooms are generally reserved for those enrolled in its yoga, meditation or Ayurveda programs, and space is limited, so arrange it well in advance rather than expecting a walk-in booking.
 aiGenerated: true
-updatedDate: '2026-11-08'
+updatedDate: '2026-12-25'
 ---
 
 The gate on Main Market Road doesn't look like much from the street: a wide arch, a security check, a name board painted saffron and white. Walk through it and the ashram opens up into something closer to a small campus than a temple, terraced gardens, dormitory blocks, a large open-air amphitheater of steps running straight down to the Ganga.
@@ -140,17 +126,19 @@ If you're not enrolled in a course, you can still walk the gardens respectfully 
 
 ## Staying versus visiting for an evening
 
-Two very different experiences are possible here, and it's worth knowing which one you're signing up for. Day visitors come for the aarti, spend an hour or two, and leave, treating it as a stop alongside Laxman Jhula, Ram Jhula and the cafes of Swarg Ashram.
+Two very different experiences are possible here, and it's worth knowing which one you're signing up for. Day visitors come for the aarti, spend an hour or two, and leave, treating it as a stop alongside Laxman Jhula and the cafes of Swarg Ashram.
 
 Longer-term guests book a room inside the ashram itself and follow its daily schedule: early yoga, meals, satsang, meditation. That side of the ashram runs on its own rhythm and generally expects modesty in dress and a level of quiet respect that's stricter than what a casual day-tripper might assume.
 
 If you want the residential experience, arrange it well ahead, since rooms are limited and the ashram prioritizes those enrolled in its programs.
 
-## Getting there from Ram Jhula
+## Getting there while Ram Jhula is closed
 
-The ashram sits right by Ram Jhula, the pedestrian suspension bridge that's the easiest orientation point in this part of Rishikesh. From the Ram Jhula bridge on the eastern (Swarg Ashram) side, it's a short walk along Main Market Road, past shops selling prayer beads, shawls and books, to the ashram's arched entrance.
+Ram Jhula, the suspension bridge near the ashram, is the easiest orientation point in this part of Rishikesh, and drivers know the name. You can't walk across it for now, though. It has been shut for repairs since 25 July 2026, and by December no reopening date had been announced.
 
-Most visitors combine it with a walk across Ram Jhula itself, and many extend the trip to Laxman Jhula further downstream, or to the ghats and cafes lining the eastern bank. Auto-rickshaws from central Rishikesh or the bus stand will drop you near the bridge; from there, it's on foot.
+Cross on Janki Setu instead, a few minutes' walk downstream. Walkers have the middle lane and two-wheelers keep to the sides. On the eastern (Swarg Ashram) side, it's a short walk along Main Market Road, past shops selling prayer beads, shawls and books, to the ashram's arched entrance.
+
+Auto-rickshaws from central Rishikesh or the bus stand will drop you near the bridges at Muni Ki Reti; from there, it's on foot. Many visitors also spend some time on the ghats and in the cafes along the eastern bank, or walk on to Laxman Jhula, about 2km upstream.
 
 There's no need to book anything in advance just to attend the evening aarti as a visitor; it's a public ceremony, and you simply show up and find a seat on the steps.
 

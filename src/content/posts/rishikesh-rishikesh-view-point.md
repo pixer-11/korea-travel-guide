@@ -43,6 +43,7 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-24'
+updatedDate: '2026-12-25'
 ---
 
 ## A pause on the Neergarh road
@@ -79,8 +80,8 @@ The lookout works best as one stop in a loop, not as a destination on its own. N
 
 - **Neer Garh waterfall**, a set of cascades and pools reached by a walking trail from the road. The entry fee is posted at the gate.
 - **Laxman Jhula and Tapovan**, with cafés, yoga schools and the riverside walk, back at the bottom of the hill.
-- **Ram Jhula and Swarg Ashram**, a short way downstream, where you'll find the ghats and evening aarti.
-- **The Beatles Ashram** (Chaurasi Kutia) on the Swarg Ashram side, which is good for a slower afternoon.
+- **Swarg Ashram**, a short way downstream, where you'll find the ghats and evening aarti. The Ram Jhula bridge has been shut for repairs since 25 July 2026, so cross the river on Janki Setu.
+- **The Beatles Ashram** (Chaurasi Kutia), at the southern end of Swarg Ashram. It was reported closed for renovation from August 2026, so ask whether it has reopened before you go.
 
 A practical plan is to go up in the morning, stop at the viewpoint, walk to the falls, then come down to Tapovan for lunch.
 

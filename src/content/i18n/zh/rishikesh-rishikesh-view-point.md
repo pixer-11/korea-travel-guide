@@ -1,9 +1,9 @@
 ---
 lang: zh
 slug: rishikesh-rishikesh-view-point
-srcHash: 'd27741dc741a'
+srcHash: 'f5abf1a62c94'
 title: 瑞诗凯诗观景点旅行指南
-description: 瑞诗凯诗观景点（Rishikesh View Point）是一处小小的路边观景台，位于 Kyarki 村附近的尼尔加尔瀑布路上，俯瞰瑞诗凯诗拉克什曼吊桥与塔波万一带的山丘。
+description: 瑞诗凯诗观景点（Rishikesh View Point）是一处小小的路边观景台，位于 Kyarki 村附近的尼尔加尔瀑布路上，地处瑞诗凯诗拉克什曼吊桥与塔波万一带上方的山丘。
 quickAnswer: 瑞诗凯诗观景点（Rishikesh View Point）是尼尔加尔瀑布路（Neergarh Waterfall Road）上的一处小型路边观景台，靠近 Kyarki 村，坐落在瑞诗凯诗拉克什曼吊桥（Laxman Jhula）和塔波万（Tapovan）一侧的山上。同一条路上还有尼尔加尔瀑布，不妨一并游览；在观景台停留 20–45 分钟即可。每年 October 至 March 视野通常最为通透。这里是露天景点，游客稀少，出发前最好先了解路况，雨季时尤其如此。
 faq:
   - q: 瑞诗凯诗观景点具体在哪里？
@@ -52,8 +52,8 @@ July 至 September 的雨季让山坡一片葱绿，山下的瀑布水量也随�
 
 - **尼尔加尔瀑布**：由一连串跌水和水潭组成，从公路沿步道走进去即可到达。门票价格公示在入口处。
 - **拉克什曼吊桥和塔波万**：就在山脚下，咖啡馆、瑜伽学校林立，还有河畔步道。
-- **拉姆吊桥（Ram Jhula）和斯瓦格修行院（Swarg Ashram）**：往下游走不远即到，有河坛和晚间祭河仪式（aarti）。
-- **披头士修行院**（Chaurasi Kutia）：位于斯瓦格修行院一侧，适合悠闲地消磨一个下午。
+- **斯瓦格修行院（Swarg Ashram）一带**：往下游走不远即到，有河坛和晚间祭河仪式（aarti）。罗摩吊桥（Ram Jhula）自2026年7月25日起封闭维修，过河请走贾恩基桥（Janki Setu）。
+- **披头士修行院**（Chaurasi Kutia）：在斯瓦格修行院一带的最南端。据当地报道，那里从2026年8月起因修缮关闭，去之前请先问清楚是否已重新开放。
 
 比较实际的安排是：上午上山，先在观景点停留，再步行去瀑布，然后下山到塔波万吃午饭。
 
