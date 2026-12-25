@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: chinatown-chinatown-street-market
-srcHash: '15c8862621c8'
+srcHash: '0bae52f666f0'
 title: 'Mercado Callejero de Chinatown: Guía de Viaje (4,4★)'
-description: 'El Mercado Callejero de Chinatown se extiende por Smith Street y los callejones de casas-tienda vecinos, en el barrio chino de Singapur, abierto todos los días de 9:00 a 22:00. 4,4★ (2.649 reseñas): opiniones de los visitantes, horarios y consejos.'
+description: 'El Mercado Callejero de Chinatown se extiende por Smith Street y los callejones de casas-tienda vecinos, en el barrio chino de Singapur, abierto todos los días de 9:00 a 22:00. 4,4★ (2.697 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: 'El Mercado Callejero de Chinatown se extiende por Smith Street y los callejones de casas-tienda vecinos, en el barrio chino de Singapur, abierto todos los días de 9:00 a 22:00. Las mañanas de días laborables, entre las 9:00 y el mediodía, son el momento más tranquilo; los fines de semana se llena desde el mediodía hasta el cierre. Conviene llegar con hambre: este tramo es de puestos de comida callejera y souvenirs, no un centro comercial con mesas para sentarse.'
 faq:
   - q: ¿Dónde está exactamente el Mercado Callejero de Chinatown?

@@ -1,6 +1,9 @@
 ---
 title: 'National Palace Museum: Taipei Travel Guide (4.6★)'
-description: The National Palace Museum sits in Taipei's Shilin District, open Tuesday–Sunday 9am–5pm and closed Mondays. 4.6★ (62,894 reviews). What visitors say, hours, and tips.
+description: >-
+  The National Palace Museum sits in Taipei's Shilin District, open
+  Tuesday–Sunday 9am–5pm and closed Mondays. 4.6★ (64,928 reviews). What
+  visitors say, hours, and tips.
 country: Taiwan
 region: Taipei
 category: attraction
@@ -26,7 +29,7 @@ place:
   name: National Palace Museum
   address: 'No. 221, Sec 2, Zhi Shan Rd, Shilin District, Taipei City, Taiwan 111'
   rating: 4.6
-  userRatingsTotal: 62894
+  userRatingsTotal: 64928
   googleMapsUrl: >-
     https://maps.google.com/?cid=6732160267334584769&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -58,7 +61,12 @@ place:
 tags:
   - taipei
   - museum
-quickAnswer: The National Palace Museum sits in Taipei's Shilin District, open Tuesday–Sunday 9am–5pm and closed Mondays. It's genuinely huge and genuinely crowded (weekends from 10am to 5pm draw the thickest lines), so aim for a weekday morning right at opening. Budget at least two to three hours, more if you want to see the famous Jadeite Cabbage and Meat-shaped Stone up close.
+quickAnswer: >-
+  The National Palace Museum sits in Taipei's Shilin District, open
+  Tuesday–Sunday 9am–5pm and closed Mondays. It's genuinely huge and genuinely
+  crowded (weekends from 10am to 5pm draw the thickest lines), so aim for a
+  weekday morning right at opening. Budget at least two to three hours, more if
+  you want to see the famous Jadeite Cabbage and Meat-shaped Stone up close.
 faq:
   - q: What are the National Palace Museum's opening hours?
     a: >-
@@ -72,8 +80,8 @@ faq:
       minutes.
   - q: When is the National Palace Museum least crowded?
     a: >-
-      Weekends from 10am to 5pm are its busiest window in the forecast, so a weekday
-      morning right at 9am opening is your best bet for shorter lines.
+      Weekends from 10am to 5pm are its busiest window in the forecast, so a
+      weekday morning right at 9am opening is your best bet for shorter lines.
   - q: How long should I plan for a visit?
     a: >-
       Budget at least two to three hours to see the highlights properly — the
@@ -85,7 +93,7 @@ faq:
       and Shilin Night Market is a short ride away for an evening follow-up.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-22'
+updatedDate: '2026-12-25'
 ---
 
 ## Why go

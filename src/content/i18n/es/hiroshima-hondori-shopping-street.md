@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: hiroshima-hondori-shopping-street
-srcHash: 'eb830c11031b'
+srcHash: '92a0518bbd9c'
 title: 'Calle comercial Hondori: guía de viaje de Hiroshima (4,4★)'
-description: 'La calle comercial Hondori es una galería peatonal cubierta de unos 600 metros en el distrito de Naka, Hiroshima, que conecta la estación de Hondori con la zona del Parque de la Paz. 4,4★ (189 reseñas): qué dicen los visitantes, horarios y consejos.'
+description: 'La calle comercial Hondori es una galería peatonal cubierta de unos 600 metros en el distrito de Naka, Hiroshima, que conecta la estación de Hondori con la zona del Parque de la Paz. 4,4★ (216 reseñas): qué dicen los visitantes, horarios y consejos.'
 quickAnswer: La calle comercial Hondori es una galería peatonal cubierta de unos 600 metros en el distrito de Naka, Hiroshima, que conecta la estación de Hondori con la zona del Parque de la Paz. Abre todos los días de 10:00 a 20:00 y, pese a estar tan céntrica, sigue siendo poco conocida entre los visitantes; el momento más tranquilo para recorrerla es entre semana, de 10:00 a 11:00. Los fines de semana el mayor ajetreo se concentra de 13:00 a 17:00, así que conviene pasear por la mañana temprano o al anochecer.
 faq:
   - q: ¿Dónde está la calle comercial Hondori en Hiroshima?

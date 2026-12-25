@@ -1,6 +1,10 @@
 ---
 title: 'Eco Park: Kolkata Travel Guide (4.5★)'
-description: Eco Park (officially Prakriti Tirtha) in New Town is Kolkata's biggest urban park — a 480-acre spread of lakes, gardens, boating and cycling trails, plus mini replicas of world landmarks. 4.5★ (183,410 reviews). What visitors say, hours, and tips.
+description: >-
+  Eco Park (officially Prakriti Tirtha) in New Town is Kolkata's biggest urban
+  park — a 480-acre spread of lakes, gardens, boating and cycling trails, plus
+  mini replicas of world landmarks. 4.5★ (183,580 reviews). What visitors say,
+  hours, and tips.
 country: India
 region: Kolkata
 category: attraction
@@ -32,7 +36,7 @@ place:
     Major Arterial Road(South-East, Biswa Bangla Sarani, AA II, Deshbandhu
     Nagar, New Town, Kolkata, Ghuni, West Bengal 700161, India
   rating: 4.5
-  userRatingsTotal: 183410
+  userRatingsTotal: 183580
   googleMapsUrl: >-
     https://maps.google.com/?cid=17449983529007703909&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -40,30 +44,25 @@ place:
   lng: 88.4706037
   openingHours:
     - 'Monday: Closed'
-    - 'Tuesday: 12:30 – 8:30 PM'
-    - 'Wednesday: 12:30 – 8:30 PM'
-    - 'Thursday: 12:30 – 8:30 PM'
-    - 'Friday: 12:30 – 8:30 PM'
-    - 'Saturday: 12:30 – 8:30 PM'
-    - 'Sunday: 12:00 – 8:30 PM'
+    - 'Tuesday: 11:00 AM – 7:30 PM'
+    - 'Wednesday: 11:00 AM – 7:30 PM'
+    - 'Thursday: 11:00 AM – 7:30 PM'
+    - 'Friday: 11:00 AM – 7:30 PM'
+    - 'Saturday: 11:00 AM – 7:30 PM'
+    - 'Sunday: 11:00 AM – 7:30 PM'
 tags:
   - kolkata
   - park
-quickAnswer: >-
-  Eco Park (officially Prakriti Tirtha) in New Town is Kolkata's biggest urban
-  park — a 480-acre spread of lakes, gardens, boating and cycling trails, plus
-  mini replicas of world landmarks. It's closed Mondays; other days it runs
-  12:30–8:30pm (Sundays from noon). Go right at opening or after 6pm to dodge
-  the thickest weekend crowds.
+quickAnswer: 'Eco Park (officially Prakriti Tirtha) in New Town is Kolkata''s biggest urban park: a 480-acre spread of lakes, gardens, boating and cycling trails, plus mini replicas of world landmarks. It''s closed Mondays; other days it runs 11:00 AM – 7:30 PM. Go right at opening or after 6pm to dodge the thickest weekend crowds.'
 faq:
   - q: Is Eco Park open on Mondays?
-    a: No, it's closed every Monday. Tuesday to Saturday it's open 12:30–8:30pm, and Sunday from 12:00–8:30pm.
+    a: No, it's closed every Monday. Tuesday to Sunday it's open 11:00 AM – 7:30 PM.
   - q: How do I get to Eco Park without a car?
     a: Take the Green Line to Salt Lake Sector V and a cab or app-cab for the last 7 km or so. An Eco Park station has been built on the Orange Line, but it was still waiting to open in late 2026.
   - q: How long should I plan for a visit?
     a: Two to three hours covers the main lake and gardens; budget closer to four hours if you want boating, cycling, and the Seven Wonders replicas too.
   - q: When is it least crowded?
-    a: Weekday afternoons shortly after the 12:30pm opening are calmer than weekends, which get busy especially after 4pm.
+    a: Weekdays shortly after the 11:00 AM opening are calmer than weekends, which get busy especially after 4pm.
   - q: Are boating and cycling included in the entry ticket?
     a: No, boating, cycling, and access to the Seven Wonders section usually carry separate charges on top of the base entry fee, so carry extra cash or a payment card.
 aiGenerated: true
@@ -102,7 +101,7 @@ Most visitors spend two to three hours here, though if you want to do boating, c
 
 ## When to go
 
-Eco Park is closed every Monday, so plan around that. On Tuesday through Saturday it opens at 12:30pm and runs until 8:30pm; Sundays it opens slightly earlier, at noon.
+Eco Park is closed every Monday, so plan around that. Tuesday through Sunday it opens at 11:00 AM and runs until 7:30 PM.
 
 Because there's no early-morning slot, this isn't a sunrise-walk kind of park, think afternoon into evening instead. Late afternoon light over the lake, followed by the park's illuminated evening look after dusk, is when it feels most atmospheric.
 
@@ -110,7 +109,7 @@ Winter (November to February) is peak season in Kolkata generally, and Eco Park 
 
 ## How to visit like a local
 
-Eco Park pulls enormous weekend crowds, so if you want breathing room, come on a weekday afternoon shortly after the 12:30pm opening.
+Eco Park pulls enormous weekend crowds, so if you want breathing room, come right at opening on a weekday.
 
 Weekends after 4pm get dense, especially near the main lake and Seven Wonders section. Try to finish those before the evening rush builds.
 

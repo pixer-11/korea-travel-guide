@@ -1,6 +1,9 @@
 ---
 title: 'Mercato Pignasecca: Naples Travel Guide (4.4★)'
-description: Mercato Pignasecca is Naples' oldest open-air market, tucked between the Quartieri Spagnoli and Via Toledo in the Montesanto area. 4.4★ (321 reviews). What visitors say, hours, and tips.
+description: >-
+  Mercato Pignasecca is Naples' oldest open-air market, tucked between the
+  Quartieri Spagnoli and Via Toledo in the Montesanto area. 4.4★ (350 reviews).
+  What visitors say, hours, and tips.
 country: Italy
 region: Naples
 category: hidden-gem
@@ -25,10 +28,11 @@ gallery:
 place:
   id: ChIJcw7c_NMJOxMRlrkHF2kT0JA
   name: Mercato Pignasecca
-  address: Piazza Pignasecca, 3, 80134 Napoli NA, Italy
+  address: 'Piazza Pignasecca, 3, 80134 Napoli NA, Italy'
   rating: 4.4
-  userRatingsTotal: 321
-  googleMapsUrl: https://maps.google.com/?cid=10434861678696315286&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  userRatingsTotal: 350
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=10434861678696315286&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 40.8463918
   lng: 14.247711899999999
@@ -43,18 +47,34 @@ quickAnswer: >-
   longer if you stop to eat at one of the fry stalls along the way.
 faq:
   - q: Where exactly is Mercato Pignasecca?
-    a: It's centred on Piazza Pignasecca, 3, in the Montesanto district of Naples, between Via Toledo and the Quartieri Spagnoli.
+    a: >-
+      It's centred on Piazza Pignasecca, 3, in the Montesanto district of
+      Naples, between Via Toledo and the Quartieri Spagnoli.
   - q: How do I get to Mercato Pignasecca?
-    a: The easiest route is to the Montesanto station, served by the Cumana and Circumflegrea railways and Naples' Line 2 metro, about a two-minute walk from the market. The Montesanto funicular from Vomero ends there too, but it has been closed for an overhaul since May 2026 and is due back in spring 2027.
+    a: >-
+      The easiest route is to the Montesanto station, served by the Cumana and
+      Circumflegrea railways and Naples' Line 2 metro, about a two-minute walk
+      from the market. The Montesanto funicular from Vomero ends there too, but
+      it has been closed for an overhaul since May 2026 and is due back in
+      spring 2027.
   - q: What's the best time to visit?
-    a: Go in the morning through early afternoon when the fish and produce stalls are fully stocked. Many vendors close by mid-afternoon and on Sundays, so avoid planning a visit for those hours.
+    a: >-
+      Go in the morning through early afternoon when the fish and produce stalls
+      are fully stocked. Many vendors close by mid-afternoon and on Sundays, so
+      avoid planning a visit for those hours.
   - q: What should I eat there?
-    a: Look for the fry stalls along Via Pignasecca and the piazza selling pizza fritta, arancini, and frittatine di pasta, eaten standing up straight from the paper wrapping.
+    a: >-
+      Look for the fry stalls along Via Pignasecca and the piazza selling pizza
+      fritta, arancini, and frittatine di pasta, eaten standing up straight from
+      the paper wrapping.
   - q: Is Mercato Pignasecca touristy?
-    a: Not really. It's a working neighbourhood market with a solid but modest reputation locally, so you'll see far more Neapolitans doing their shopping than tour groups.
+    a: >-
+      Not really. It's a working neighbourhood market with a solid but modest
+      reputation locally, so you'll see far more Neapolitans doing their
+      shopping than tour groups.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-26'
+updatedDate: '2026-12-25'
 ---
 
 Naples has three big historic markets and Pignasecca is the one closest to the centre, wedged into the streets between Via Toledo and the Quartieri Spagnoli. Unlike the souvenir stretch of Via Toledo two minutes away, this is where people from Montesanto actually buy dinner.

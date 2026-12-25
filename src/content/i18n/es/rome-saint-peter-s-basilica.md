@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: rome-saint-peter-s-basilica
-srcHash: 'e3db761d77fa'
+srcHash: 'eaf6ecb404d1'
 title: 'Basílica de San Pedro: guía de viaje de Roma (4.8★)'
-description: Ve justo a las 7 de la mañana cuando abren las puertas, o después de las 17:00. La basílica mantiene el mismo horario de 7:00 a 19:10 todos los días, y la avalancha de grupos turísticos se dispara rápido entre las 10:00 y las 14:00 los fines de semana. 4.8★ (185,844 reseñas). Lo que dicen los visitantes, horarios y consejos.
+description: Ve justo a las 7 de la mañana cuando abren las puertas, o después de las 17:00. La basílica mantiene el mismo horario de 7:00 a 19:10 todos los días, y la avalancha de grupos turísticos se dispara rápido entre las 10:00 y las 14:00 los fines de semana. 4.8★ (187,195 reseñas). Lo que dicen los visitantes, horarios y consejos.
 quickAnswer: Ve justo a las 7 de la mañana cuando abren las puertas, o después de las 17:00. La basílica mantiene el mismo horario de 7:00 a 19:10 todos los días, y la avalancha de grupos turísticos se dispara rápido entre las 10:00 y las 14:00 los fines de semana. La entrada a la iglesia en sí es gratuita, el control de seguridad es el verdadero cuello de botella, y deberías reservar entre 1.5 y 2 horas solo para la basílica (más si subes a la cúpula).
 faq:
   - q: ¿Cuánto cuesta entrar a la Basílica de San Pedro?

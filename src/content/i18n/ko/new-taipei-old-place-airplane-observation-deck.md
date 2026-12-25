@@ -1,9 +1,9 @@
 ---
 lang: ko
 slug: new-taipei-old-place-airplane-observation-deck
-srcHash: '901b8c1f4032'
+srcHash: '2c870970bfc5'
 title: '라오디팡 비행기 관측 전망대: 타이베이 여행 가이드'
-description: 라오디팡 비행기 관측 전망대(老地方看飛機觀景台)는 타이베이 중산구(Zhongshan District) 젠탄산 등산로(Jiantanshan Hiking Trail)에 있는 산비탈 전망대로, 도심 위를 지나 쑹산 공항으로 내려오는 비행기를 볼 수 있습니다. 4.6★(리뷰 4,741건). 방문객들의 실제 후기와 운영시간, 방문 팁을 담았습니다.
+description: 라오디팡 비행기 관측 전망대(老地方看飛機觀景台)는 타이베이 중산구(Zhongshan District) 젠탄산 등산로(Jiantanshan Hiking Trail)에 있는 산비탈 전망대로, 도심 위를 지나 쑹산 공항으로 내려오는 비행기를 볼 수 있습니다. 4.6★(리뷰 4,822건). 방문객들의 실제 후기와 운영시간, 방문 팁을 담았습니다.
 quickAnswer: 라오디팡 비행기 관측 전망대(老地方看飛機觀景台)는 타이베이 중산구(Zhongshan District) 젠탄산 등산로(Jiantanshan Hiking Trail)의 젠탄(Jiantan) 위쪽에 자리해 있습니다. 젠탄역 근처 등산로 입구에서 걸어서 40~60분 걸립니다. 24시간 개방되어 있지만, 비행기가 쑹산 공항(Songshan Airport)으로 하강하고 그 뒤로 타이베이 101이 빛나는 진짜 매력을 느끼려면 골든아워나 해가 진 뒤가 가장 좋습니다. 주말 오전 7시부터 오후 6시까지는 사람이 몰리니, 평일 저녁 시간에 오르는 것을 추천합니다.
 faq:
   - q: 라오디팡 비행기 관측 전망대까지는 어떻게 가나요?

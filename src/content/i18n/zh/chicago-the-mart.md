@@ -1,9 +1,9 @@
 ---
 lang: zh
 slug: chicago-the-mart
-srcHash: "fd4d5767b78d"
+srcHash: "980f1c12b1a9"
 title: 芝加哥THE MART旅行指南（4.5星）
-description: THE MART（正式名称Merchandise Mart）是芝加哥河畔一栋巨大的装饰艺术风格批发大楼。工作日可以进大堂看20世纪30年代的壁画，4月到12月还能在河边免费看外墙投影。4.5星（2,590条点评）。
+description: THE MART（正式名称Merchandise Mart）是芝加哥河畔一栋巨大的装饰艺术风格批发大楼。工作日可以进大堂看20世纪30年代的壁画，4月到12月还能在河边免费看外墙投影。4.5星（2,651条点评）。
 quickAnswer: THE MART（正式名称Merchandise Mart）是芝加哥河北岸一栋巨大的装饰艺术风格批发大楼。值得看的是20世纪30年代的大堂和壁画、美食广场，以及投在临河外墙上的免费影像秀ART on THE MART。想进楼就选工作日：店铺和美食广场周一至周五9:00至18:00开放，周日休息，周六去之前先确认。影像秀在4月到12月下旬的周四至周日晚上放映。
 faq:
   - q: THE MART的营业时间是怎样的？

@@ -1,6 +1,10 @@
 ---
 title: 'Dalongdong Baoan Temple: Taipei Travel Guide (4.7★)'
-description: Dalongdong Baoan Temple is a Qing-dynasty landmark in Taipei's Datong District, dedicated to the medicine god Baosheng Dadi and famous for its 1804 stone dragon column and intricate jiaozhi ceramic roofwork. 4.7★ (4,698 reviews). What visitors say, hours, and tips.
+description: >-
+  Dalongdong Baoan Temple is a Qing-dynasty landmark in Taipei's Datong
+  District, dedicated to the medicine god Baosheng Dadi and famous for its 1804
+  stone dragon column and intricate jiaozhi ceramic roofwork. 4.7★ (4,897
+  reviews). What visitors say, hours, and tips.
 country: Taiwan
 region: Taipei
 category: attraction
@@ -25,7 +29,7 @@ place:
   name: Dalongdong Baoan Temple
   address: 'No. 61, Hami St, Bao''an Village, Datong District, Taipei City, Taiwan 103'
   rating: 4.7
-  userRatingsTotal: 4698
+  userRatingsTotal: 4897
   googleMapsUrl: >-
     https://maps.google.com/?cid=9645959924711418428&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -71,15 +75,26 @@ quickAnswer: >-
   with neighboring Confucius Temple for one easy walking loop.
 faq:
   - q: What are the opening hours?
-    a: Dalongdong Baoan Temple is open every day from 6:00 AM to 9:00 PM, with no listed closing days.
+    a: >-
+      Dalongdong Baoan Temple is open every day from 6:00 AM to 9:00 PM, with no
+      listed closing days.
   - q: When is the quietest time to visit?
-    a: Both weekdays and weekends are calmest from 7am to 9am. On weekends, avoid arriving after 11am, when crowds build and stay heavy until around 8pm.
+    a: >-
+      Both weekdays and weekends are calmest from 7am to 9am. On weekends, avoid
+      arriving after 11am, when crowds build and stay heavy until around 8pm.
   - q: How do I get there by public transport?
-    a: Take the Taipei Metro Red Line to Yuanshan Station, then take Exit 2. Walk west along Kulun Street, turn right onto Dalong Street and continue to Hami Street. Allow about 15 minutes.
+    a: >-
+      Take the Taipei Metro Red Line to Yuanshan Station, then take Exit 2. Walk
+      west along Kulun Street, turn right onto Dalong Street and continue to
+      Hami Street. Allow about 15 minutes.
   - q: Is there an entrance fee?
-    a: No, entry is free, though donation boxes are placed around the halls for those who wish to give.
+    a: >-
+      No, entry is free, though donation boxes are placed around the halls for
+      those who wish to give.
   - q: How long should I plan to stay?
-    a: Most visitors spend 45 minutes to an hour here; add another 30–45 minutes if you visit the neighboring Confucius Temple too.
+    a: >-
+      Most visitors spend 45 minutes to an hour here; add another 30–45 minutes
+      if you visit the neighboring Confucius Temple too.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-25'

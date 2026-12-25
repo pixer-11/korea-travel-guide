@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: chicago-the-mart
-srcHash: "fd4d5767b78d"
+srcHash: "980f1c12b1a9"
 title: 'THE MART: Guía de viaje de Chicago (4.5★)'
-description: THE MART, oficialmente el Merchandise Mart, es el gigantesco edificio mayorista art déco de Chicago, a orillas del río. Entre semana puede ver los murales del vestíbulo, de los años treinta, y de abril a diciembre, el espectáculo gratuito de proyecciones en su fachada. 4.5★ (2,590 reseñas).
+description: THE MART, oficialmente el Merchandise Mart, es el gigantesco edificio mayorista art déco de Chicago, a orillas del río. Entre semana puede ver los murales del vestíbulo, de los años treinta, y de abril a diciembre, el espectáculo gratuito de proyecciones en su fachada. 4.5★ (2,651 reseñas).
 quickAnswer: 'THE MART, oficialmente el Merchandise Mart, es un enorme edificio mayorista art déco en la orilla norte del río Chicago. Se visita por su vestíbulo de los años treinta con murales, por su zona de restauración y por ART on THE MART, las proyecciones gratuitas sobre la fachada que da al río. Entre semana es cuando conviene entrar: las tiendas y la zona de restauración abren de lunes a viernes de 9am a 6pm y cierran los domingos. Si piensa ir un sábado, confírmelo antes. Las proyecciones son de jueves a domingo por la noche, de abril a finales de diciembre.'
 faq:
   - q: ¿Cuál es el horario de THE MART?

@@ -1,9 +1,9 @@
 ---
 lang: zh
 slug: ayutthaya-chao-phrom-market
-srcHash: '760f2aede1b5'
+srcHash: '4ab1cf2f7b7d'
 title: 昭蓬市场（Chao Phrom Market）：大城旅行指南（4.2★）
-description: 昭蓬市场位于大城"岛"东岸的 Thanon Uthong 路上，距离渡船码头和背包客民宿聚集区仅几分钟步行路程。4.2★（4,710条评价）。游客怎么说、营业时间与实用建议。
+description: 昭蓬市场位于大城"岛"东岸的 Thanon Uthong 路上，距离渡船码头和背包客民宿聚集区仅几分钟步行路程。4.2★（4,760条评价）。游客怎么说、营业时间与实用建议。
 quickAnswer: 昭蓬市场位于大城"岛"东岸的 Thanon Uthong 路上，距离渡船码头和背包客民宿聚集区只有几分钟步行路程。这里每天营业，仅周一休息，营业时间为凌晨3点到下午6点，周末上午7点到正午是人最多的时段，想避开人潮的话，下午前来或选平日出行会更从容。来这里主要是为了逛湿货摊、光顾便宜的熟食小吃巷，感受大城本地生活的真实一面，而不是一次精心包装的旅游体验。
 faq:
   - q: Chao Phrom Market的营业时间是几点？

@@ -1,6 +1,10 @@
 ---
 title: 'Old Place Airplane Observation Deck: Taipei Travel Guide'
-description: The Old Place Airplane Observation Deck (老地方看飛機觀景台) is a hillside platform on the Jiantanshan Hiking Trail in Taipei's Zhongshan District, where planes come down over the city towards Songshan Airport. 4.6★ (4,741 reviews). What visitors say, hours, and tips.
+description: >-
+  The Old Place Airplane Observation Deck (老地方看飛機觀景台) is a hillside platform on
+  the Jiantanshan Hiking Trail in Taipei's Zhongshan District, where planes come
+  down over the city towards Songshan Airport. 4.6★ (4,822 reviews). What
+  visitors say, hours, and tips.
 country: Taiwan
 region: Taipei
 category: attraction
@@ -30,7 +34,7 @@ place:
     10491, Taiwan, Taipei City, Zhongshan District, Jiantan Village, Lane 165,
     Tongbei St, 劍潭山步道
   rating: 4.6
-  userRatingsTotal: 4741
+  userRatingsTotal: 4822
   googleMapsUrl: >-
     https://maps.google.com/?cid=8025526930901037593&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -62,18 +66,37 @@ place:
 tags:
   - taipei
   - viewpoint
-quickAnswer: The Old Place Airplane Observation Deck (老地方看飛機觀景台) sits above Jiantan on the Jiantanshan Hiking Trail in Taipei's Zhongshan District, 40–60 minutes on foot from the trailhead near Jiantan Station. It's open 24 hours, but the payoff (planes descending toward Songshan Airport with Taipei 101 glowing behind them) is best at golden hour or after dark. Weekends get packed from 7am to 6pm, so aim for a weekday evening climb instead.
+quickAnswer: >-
+  The Old Place Airplane Observation Deck (老地方看飛機觀景台) sits above Jiantan on the
+  Jiantanshan Hiking Trail in Taipei's Zhongshan District, 40–60 minutes on foot
+  from the trailhead near Jiantan Station. It's open 24 hours, but the payoff
+  (planes descending toward Songshan Airport with Taipei 101 glowing behind
+  them) is best at golden hour or after dark. Weekends get packed from 7am to
+  6pm, so aim for a weekday evening climb instead.
 faq:
   - q: How do I get to the Old Place Airplane Observation Deck?
-    a: Take the MRT Red Line to Jiantan Station, leave by Exit 2 and walk 5–10 minutes to the Jiantanshan trailhead beside Fuzheng Temple (福正宮), at the Yuanshan Scenic Area gate. From there it's 40–60 minutes along the ridge. The shortest climb, about 20 minutes, starts at Lane 165, Tongbei Street, but that entrance is a long way from the MRT.
+    a: >-
+      Take the MRT Red Line to Jiantan Station, leave by Exit 2 and walk 5–10
+      minutes to the Jiantanshan trailhead beside Fuzheng Temple (福正宮), at the
+      Yuanshan Scenic Area gate. From there it's 40–60 minutes along the ridge.
+      The shortest climb, about 20 minutes, starts at Lane 165, Tongbei Street,
+      but that entrance is a long way from the MRT.
   - q: Is there an entrance fee?
-    a: No, the deck is free and open 24 hours a day, with no gate or ticket booth on the trail.
+    a: >-
+      No, the deck is free and open 24 hours a day, with no gate or ticket booth
+      on the trail.
   - q: When is the best time to visit for photos?
-    a: Late afternoon into blue hour, when planes are still landing at Songshan Airport and Taipei 101 lights up against the skyline.
+    a: >-
+      Late afternoon into blue hour, when planes are still landing at Songshan
+      Airport and Taipei 101 lights up against the skyline.
   - q: When should I avoid going to skip the crowds?
-    a: Weekends from 7am to 6pm are the busiest window. A weekday visit or an after-dark climb gets you far more space at the railing.
+    a: >-
+      Weekends from 7am to 6pm are the busiest window. A weekday visit or an
+      after-dark climb gets you far more space at the railing.
   - q: How long should I plan for the visit?
-    a: 'Allow 2 to 2.5 hours in all: 40–60 minutes up, time at the deck to watch a few flights, and the walk back down to Jiantan Station.'
+    a: >-
+      Allow 2 to 2.5 hours in all: 40–60 minutes up, time at the deck to watch a
+      few flights, and the walk back down to Jiantan Station.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-25'

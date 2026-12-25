@@ -1,6 +1,9 @@
 ---
 title: 'Bopiliao Historical Block: Taipei Travel Guide (4.2★)'
-description: Bopiliao Historical Block sits in Wanhua District, Taipei City, a short walk from the Ximending and Longshan Temple area. It's open Tuesday–Sunday 9am–6pm, closed Mondays. 4.2★ (13,774 reviews). What visitors say, hours, and tips.
+description: >-
+  Bopiliao Historical Block sits in Wanhua District, Taipei City, a short walk
+  from the Ximending and Longshan Temple area. It's open Tuesday–Sunday 9am–6pm,
+  closed Mondays. 4.2★ (14,047 reviews). What visitors say, hours, and tips.
 country: Taiwan
 region: Taipei
 category: hidden-gem
@@ -20,7 +23,7 @@ place:
     Lane 173, Kangding Rd, Fuyin Village, Wanhua District, Taipei City, Taiwan
     108
   rating: 4.2
-  userRatingsTotal: 13774
+  userRatingsTotal: 14047
   googleMapsUrl: >-
     https://maps.google.com/?cid=18389149162187001833&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -40,10 +43,9 @@ tags:
   - old quarter
 quickAnswer: >-
   Bopiliao Historical Block sits in Wanhua District, Taipei City, a short walk
-  from the Ximending and Longshan Temple area. It's open Tuesday–Sunday
-  9am–6pm, closed Mondays. Give it 45–60 minutes, pairing it with
-  nearby Longshan Temple. Go on a weekday morning right at opening to beat tour
-  groups and school trips.
+  from the Ximending and Longshan Temple area. It's open Tuesday–Sunday 9am–6pm,
+  closed Mondays. Give it 45–60 minutes, pairing it with nearby Longshan Temple.
+  Go on a weekday morning right at opening to beat tour groups and school trips.
 faq:
   - q: How do I get to Bopiliao Historical Block?
     a: >-
@@ -66,7 +68,7 @@ faq:
       Weekend afternoons draw the biggest crowds.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-22'
+updatedDate: '2026-12-25'
 ---
 
 ## Why go

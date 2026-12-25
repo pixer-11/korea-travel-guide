@@ -1,6 +1,9 @@
 ---
 title: 'Lalbagh Botanical Garden: Bengaluru Travel Guide (4.4★)'
-description: Lalbagh Botanical Garden is a 240-acre garden in south Bengaluru, open daily 5am–7pm, best visited on a weekday morning between 7am and 11am when it's quietest. 4.4★ (179,895 reviews). What visitors say, hours, and tips.
+description: >-
+  Lalbagh Botanical Garden is a 240-acre garden in south Bengaluru, open daily
+  5am–7pm, best visited on a weekday morning between 7am and 11am when it's
+  quietest. 4.4★ (180,401 reviews). What visitors say, hours, and tips.
 country: India
 region: Bengaluru
 category: attraction
@@ -27,7 +30,7 @@ place:
   name: Lalbagh Botanical Garden
   address: 'Mavalli, Bengaluru, Karnataka 560004, India'
   rating: 4.4
-  userRatingsTotal: 179895
+  userRatingsTotal: 180401
   googleMapsUrl: >-
     https://maps.google.com/?cid=10236976183492197922&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -88,7 +91,7 @@ faq:
       confirm current rates at the gate, as fees can change.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-28'
+updatedDate: '2026-12-25'
 ---
 ## Why go
 

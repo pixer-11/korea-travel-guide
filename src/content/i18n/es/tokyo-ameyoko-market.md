@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: tokyo-ameyoko-market
-srcHash: '421b97d6d686'
+srcHash: 'a9f49bcb3042'
 title: 'Mercado Ameyoko: Guía de viaje de Tokio (4,3★)'
-description: 'El mercado Ameyoko ocupa una franja densa de puestos entre las estaciones de Ueno y Okachimachi, en el distrito de Taito, Tokio, con marisco, snacks secos, zapatillas y artículos militares de segunda mano. 4,3★ (12.093 reseñas): qué dicen los visitantes, horarios y consejos.'
+description: 'El mercado Ameyoko ocupa una franja densa de puestos entre las estaciones de Ueno y Okachimachi, en el distrito de Taito, Tokio, con marisco, snacks secos, zapatillas y artículos militares de segunda mano. 4,3★ (13.079 reseñas): qué dicen los visitantes, horarios y consejos.'
 quickAnswer: El mercado Ameyoko ocupa una franja densa de puestos entre las estaciones de Ueno y Okachimachi, en el distrito de Taito, Tokio, con marisco, snacks secos, zapatillas y artículos militares de segunda mano. Es una parada muy popular y muy transitada, no un rincón tranquilo por descubrir, así que conviene ir un día laborable por la mañana si se quiere espacio para moverse. Calcule entre 45 minutos y dos horas, según cuánto explore los callejones laterales.
 faq:
   - q: ¿Cómo se llega al mercado Ameyoko?

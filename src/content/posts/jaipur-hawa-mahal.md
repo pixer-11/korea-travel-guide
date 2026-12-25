@@ -1,6 +1,9 @@
 ---
 title: 'Hawa Mahal: Jaipur Travel Guide'
-description: Hawa Mahal is the pink, five-story honeycomb facade on Badi Choupad in Jaipur's Old City. Come right at opening (9am) or in the last hour before closing to beat the tour-bus crowds, and budget 45 minutes to an hour inside.
+description: >-
+  Hawa Mahal is the pink, five-story honeycomb facade on Badi Choupad in
+  Jaipur's Old City. Come right at opening (9am) or in the last hour before
+  closing to beat the tour-bus crowds, and budget 45 minutes to an hour inside.
 country: India
 region: Jaipur
 category: attraction
@@ -25,35 +28,55 @@ place:
     Hawa Mahal Rd, Badi Choupad, J.D.A. Market, Kanwar Nagar, Jaipur, Jaipur
     Nagar Nigam Area, Rajasthan 302002, India
   rating: 4.5
-  userRatingsTotal: 170581
+  userRatingsTotal: 171449
   googleMapsUrl: >-
     https://maps.google.com/?cid=9659760862336692748&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 26.9240458
   lng: 75.8267144
   openingHours:
-    - 'Monday: 9:00 AM – 7:00 PM'
-    - 'Tuesday: 9:00 AM – 7:00 PM'
-    - 'Wednesday: 9:00 AM – 7:00 PM'
-    - 'Thursday: 9:00 AM – 7:00 PM'
-    - 'Friday: 9:00 AM – 7:00 PM'
-    - 'Saturday: 9:00 AM – 7:00 PM'
-    - 'Sunday: 9:00 AM – 7:00 PM'
+    - 'Monday: 9:00 AM – 6:30 PM'
+    - 'Tuesday: 9:00 AM – 6:30 PM'
+    - 'Wednesday: 9:00 AM – 6:30 PM'
+    - 'Thursday: 9:00 AM – 6:30 PM'
+    - 'Friday: 9:00 AM – 6:30 PM'
+    - 'Saturday: 9:00 AM – 6:30 PM'
+    - 'Sunday: 9:00 AM – 6:30 PM'
 tags:
   - jaipur
   - top attraction
-quickAnswer: Hawa Mahal is the pink, five-story honeycomb facade on Badi Choupad in Jaipur's Old City. Come right at opening (9am) or in the last hour before closing to beat the tour-bus crowds, and budget 45 minutes to an hour inside. The entrance is around the back on Tripolia Bazaar Road, not through the famous street-facing wall, so don't waste time looking for a door in the photo-op facade itself.
+quickAnswer: >-
+  Hawa Mahal is the pink, five-story honeycomb facade on Badi Choupad in
+  Jaipur's Old City. Come right at opening (9am) or in the last hour before
+  closing to beat the tour-bus crowds, and budget 45 minutes to an hour inside.
+  The entrance is around the back on Tripolia Bazaar Road, not through the
+  famous street-facing wall, so don't waste time looking for a door in the
+  photo-op facade itself.
 faq:
   - q: How do I get inside Hawa Mahal — where's the entrance?
-    a: Not through the famous street-facing wall. The ticketed entrance is around the corner via Tripolia Bazaar Road; look for the entry gate there rather than searching the honeycomb facade.
+    a: >-
+      Not through the famous street-facing wall. The ticketed entrance is around
+      the corner via Tripolia Bazaar Road; look for the entry gate there rather
+      than searching the honeycomb facade.
   - q: How long should I spend at Hawa Mahal?
-    a: Around 45 minutes to an hour is enough to walk the ramps, reach the upper windows, and see the small museum near the entrance.
+    a: >-
+      Around 45 minutes to an hour is enough to walk the ramps, reach the upper
+      windows, and see the small museum near the entrance.
   - q: What's the best time of day to visit?
-    a: Right at opening in the morning, when the east-facing facade catches direct sun and crowds are thinnest; the last hour before closing is the other quieter window. Midday tends to be busiest with tour buses.
+    a: >-
+      Right at opening in the morning, when the east-facing facade catches
+      direct sun and crowds are thinnest; the last hour before closing is the
+      other quieter window. Midday tends to be busiest with tour buses.
   - q: Can I combine Hawa Mahal with other sights nearby?
-    a: Yes, City Palace and Jantar Mantar are both within easy walking distance in the same Old City pink quarter, making it simple to see all three in one outing.
+    a: >-
+      Yes, City Palace and Jantar Mantar are both within easy walking distance
+      in the same Old City pink quarter, making it simple to see all three in
+      one outing.
   - q: Do I need to pay to photograph the facade?
-    a: No, the iconic pink wall is visible and photographable for free from the public street; you only pay to enter the interior and climb up to the windows.
+    a: >-
+      No, the iconic pink wall is visible and photographable for free from the
+      public street; you only pay to enter the interior and climb up to the
+      windows.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-25'

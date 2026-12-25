@@ -1,6 +1,10 @@
 ---
 title: 'Bayside Marketplace: Miami Travel Guide (4.5★)'
-description: Bayside Marketplace is the open-air shopping and dining complex on Biscayne Bay at 401 Biscayne Blvd in downtown Miami, right between Bayfront Park and the AmericanAirlines Arena. 4.5★ (80,099 reviews). What visitors say, hours, and tips.
+description: >-
+  Bayside Marketplace is the open-air shopping and dining complex on Biscayne
+  Bay at 401 Biscayne Blvd in downtown Miami, right between Bayfront Park and
+  the AmericanAirlines Arena. 4.5★ (81,203 reviews). What visitors say, hours,
+  and tips.
 country: United States
 region: Miami
 category: hidden-gem
@@ -16,16 +20,17 @@ heroImage:
     x: 55
     'y': 45
 gallery:
-  - url: "https://fastly.4sqi.net/img/general/original/27672690_S1bIZ9gCg_T0MLIDT8saa8FRYZ7CWVTZfXnUqtPfDFY.jpg"
-    credit: "Photo: Foursquare user content (Bayside Marketplace)"
-    license: "foursquare"
-    source: "https://foursquare.com/v/4b3ffc64f964a520a2b325e3"
+  - url: >-
+      https://fastly.4sqi.net/img/general/original/27672690_S1bIZ9gCg_T0MLIDT8saa8FRYZ7CWVTZfXnUqtPfDFY.jpg
+    credit: 'Photo: Foursquare user content (Bayside Marketplace)'
+    license: foursquare
+    source: 'https://foursquare.com/v/4b3ffc64f964a520a2b325e3'
 place:
   id: ChIJ2YAfbyC02YgRQzEiuI4qloc
   name: Bayside Marketplace
   address: '401 Biscayne Blvd, Miami, FL 33132, USA'
   rating: 4.5
-  userRatingsTotal: 80099
+  userRatingsTotal: 81203
   googleMapsUrl: >-
     https://maps.google.com/?cid=9770043234089840963&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -99,7 +104,7 @@ faq:
       through adjacent Bayfront Park.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-22'
+updatedDate: '2026-12-25'
 ---
 Bayside Marketplace sits on the edge of Biscayne Bay, a two-story, open-air complex of roughly 150 stores and restaurants strung along a marina where charter boats, jet-ski outfits and the big yellow duck tours all load passengers a few steps from the shops. It's less a mall than a waterfront promenade with a roof over the retail part. You can walk in from Biscayne Boulevard or straight off the water if you've come by boat.
 

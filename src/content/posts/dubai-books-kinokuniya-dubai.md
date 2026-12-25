@@ -1,39 +1,48 @@
 ---
 title: 'Books Kinokuniya: Dubai Travel Guide (4.7★)'
-description: Books Kinokuniya Dubai is the Japanese chain's big outpost inside The Dubai Mall, near the Fashion Parking entrance, and it's busy enough that timing your visit matters. 4.7★ (10,223 reviews). What visitors say, hours, and tips.
+description: >-
+  Books Kinokuniya Dubai is the Japanese chain's big outpost inside The Dubai
+  Mall, near the Fashion Parking entrance, and it's busy enough that timing your
+  visit matters. 4.7★ (10,344 reviews). What visitors say, hours, and tips.
 country: United Arab Emirates
 region: Dubai
 category: hidden-gem
 pubDate: '2026-09-22T07:40:29.821Z'
 gallery:
-  - url: "https://upload.wikimedia.org/wikipedia/commons/5/5c/Massive_Kinokuniya_bookstore_in_Dubai.jpg"
-    credit: "Photo: Thomas Galvez / Wikimedia Commons (CC BY 2.0)"
-    license: "wikimedia"
-    source: "https://commons.wikimedia.org/wiki/File:Massive_Kinokuniya_bookstore_in_Dubai.jpg"
+  - url: >-
+      https://upload.wikimedia.org/wikipedia/commons/5/5c/Massive_Kinokuniya_bookstore_in_Dubai.jpg
+    credit: 'Photo: Thomas Galvez / Wikimedia Commons (CC BY 2.0)'
+    license: wikimedia
+    source: >-
+      https://commons.wikimedia.org/wiki/File:Massive_Kinokuniya_bookstore_in_Dubai.jpg
 heroImage:
-  url: https://fastly.4sqi.net/img/general/original/51341806_kuNezEE6RzBwSEI9pIEn-7GNvN2Q9_0a7IsNgaGBn8Y.jpg
+  url: >-
+    https://fastly.4sqi.net/img/general/original/51341806_kuNezEE6RzBwSEI9pIEn-7GNvN2Q9_0a7IsNgaGBn8Y.jpg
   credit: 'Photo: Foursquare user content (Books Kinokuniya (مكتبة كينوكونيا))'
   license: foursquare
-  source: https://foursquare.com/v/4b07ca94f964a5200b0023e3
+  source: 'https://foursquare.com/v/4b07ca94f964a5200b0023e3'
   focus:
     x: 50
     'y': 50
 place:
   id: ChIJFbaWDIJCXz4Rh0ZwqcohRAE
   name: Books Kinokuniya Dubai
-  address: Fashion Parking - Dubai Mall - Sheikh Mohammed bin Rashid Blvd - Burj Khalifa - Downtown Dubai - Dubai - United Arab Emirates
+  address: >-
+    Fashion Parking - Dubai Mall - Sheikh Mohammed bin Rashid Blvd - Burj
+    Khalifa - Downtown Dubai - Dubai - United Arab Emirates
   rating: 4.7
-  userRatingsTotal: 10223
-  googleMapsUrl: https://maps.google.com/?cid=91235046764070535&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  userRatingsTotal: 10344
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=91235046764070535&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 25.198839
   lng: 55.2778065
   phone: +971 4 434 0111
   openingHours:
-    - 'Monday: 10:00 AM – 11:00 PM'
-    - 'Tuesday: 10:00 AM – 11:00 PM'
-    - 'Wednesday: 10:00 AM – 11:00 PM'
-    - 'Thursday: 10:00 AM – 11:00 PM'
+    - 'Monday: 10:00 AM – 12:00 AM'
+    - 'Tuesday: 10:00 AM – 12:00 AM'
+    - 'Wednesday: 10:00 AM – 12:00 AM'
+    - 'Thursday: 10:00 AM – 12:00 AM'
     - 'Friday: 10:00 AM – 12:00 AM'
     - 'Saturday: 10:00 AM – 12:00 AM'
     - 'Sunday: 10:00 AM – 12:00 AM'
@@ -60,20 +69,26 @@ place:
 tags:
   - dubai
   - bookshop
-quickAnswer: 'Books Kinokuniya Dubai is the Japanese chain''s big outpost inside The Dubai Mall, near the Fashion Parking entrance, and it''s busy enough that timing your visit matters. Go on a weekday between 10am and 1pm, or weekend mornings before noon, to browse without fighting crowds. It''s not a secret spot: this is one of the mall''s most-reviewed stores, so expect company most afternoons and evenings.'
+quickAnswer: >-
+  Books Kinokuniya Dubai is the Japanese chain's big outpost inside The Dubai
+  Mall, near the Fashion Parking entrance, and it's busy enough that timing your
+  visit matters. Go on a weekday between 10am and 1pm, or weekend mornings
+  before noon, to browse without fighting crowds. It's not a secret spot: this
+  is one of the mall's most-reviewed stores, so expect company most afternoons
+  and evenings.
 faq:
   - q: Where exactly is Books Kinokuniya inside Dubai Mall?
     a: It's located near the Fashion Parking entrance of The Dubai Mall, on Sheikh Mohammed bin Rashid Boulevard in Downtown Dubai. If you park in Fashion Parking, it's a short walk in.
   - q: When is the quietest time to visit?
     a: Weekdays between 10am and 1pm are the calmest, with weekend mornings from opening until noon a close second. Avoid weekend afternoons and evenings, when crowds build from 2pm onward.
   - q: What are the opening hours?
-    a: Sunday through Thursday it's open 10am to 11pm, and Friday and Saturday it stays open until midnight, making it a workable late-evening stop.
+    a: It's open every day from 10am to midnight, making it a workable late-evening stop.
   - q: Does the store have books in languages other than English and Arabic?
     a: Yes, as a Japan-based retailer it carries a genuine Japanese-language section alongside English titles and other local-language stock, plus a large manga selection in both English and Japanese.
   - q: What else is nearby if I'm making a day of it?
     a: The store sits inside The Dubai Mall, close to the Burj Khalifa entrance, Dubai Aquarium & Underwater Zoo, and the Dubai Fountain, so it's easy to combine with a longer mall visit.
 aiGenerated: true
-updatedDate: '2026-09-22'
+updatedDate: '2026-12-25'
 ---
 
 Finding Books Kinokuniya inside The Dubai Mall isn't hard, but it can feel like a small expedition. The mall is enormous, and this store sits near the Fashion Parking side, one of several anchor entrances that ring the building. If you've parked there, you're close. If not, budget a few extra minutes of walking past the usual mix of flagship fashion stores and cafes before the shelves come into view.
@@ -98,7 +113,7 @@ Avoid weekend afternoons and evenings if you can help it. Foot traffic climbs st
 
 ## Hours that stretch into the night
 
-Books Kinokuniya keeps mall-style late hours, which is worth building into your plan. Sunday through Thursday it's open 10am to 11pm, and on Friday and Saturday it stays open until midnight.
+Books Kinokuniya keeps mall-style late hours, which is worth building into your plan. It's open every day from 10am to midnight.
 
 That late close makes it a genuinely good option for an after-dinner browse if you're in Downtown Dubai for the Dubai Fountain shows or a Burj Khalifa visit and want somewhere air-conditioned and unhurried to end the evening. Just remember the weekend evening rush applies right up until closing, so "late" doesn't necessarily mean "quiet."
 

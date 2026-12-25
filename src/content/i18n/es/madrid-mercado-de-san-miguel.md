@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: madrid-mercado-de-san-miguel
-srcHash: 'ee5836448714'
+srcHash: '509166aa22e5'
 title: 'Mercado de San Miguel: Guía de Viaje de Madrid (4,4★)'
-description: 'El Mercado de San Miguel se encuentra en la Plaza de San Miguel, en el distrito Centro de Madrid, a dos minutos a pie de la Plaza Mayor. 4,4★ (164.644 reseñas): lo que dicen los visitantes, horarios y consejos.'
+description: 'El Mercado de San Miguel se encuentra en la Plaza de San Miguel, en el distrito Centro de Madrid, a dos minutos a pie de la Plaza Mayor. 4,4★ (168.549 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Mercado de San Miguel se encuentra en la Plaza de San Miguel, en el distrito Centro de Madrid, a dos minutos a pie de la Plaza Mayor. Con más de 164.000 reseñas y un estatus de muy popular, los fines de semana el momento de mayor afluencia va de mediodía a las 23:00, así que el rato tranquilo es justo al abrir, de 10:00 a 11:00. Conviene ir entonces para recorrer con calma la nave de hierro y cristal antes de que lleguen las multitudes.
 faq:
   - q: ¿Dónde está exactamente el Mercado de San Miguel y cuál es el metro más cercano?

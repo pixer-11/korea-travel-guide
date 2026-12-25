@@ -1,6 +1,6 @@
 ---
 title: 'Tower of Pisa: Travel Guide (4.7★)'
-description: The Leaning Tower is open daily from 9am to 8pm, and it's genuinely worth climbing, not just photographing. 4.7★ (204,354 reviews). What visitors say, hours, and tips.
+description: The Leaning Tower is open daily from 9am to 6pm, and it's genuinely worth climbing, not just photographing. 4.7★ (205,931 reviews). What visitors say, hours, and tips.
 country: Italy
 region: Pisa
 category: attraction
@@ -26,7 +26,7 @@ place:
   name: Tower of Pisa
   address: 'Piazza del Duomo, 56126 Pisa PI, Italy'
   rating: 4.7
-  userRatingsTotal: 204354
+  userRatingsTotal: 205931
   googleMapsUrl: >-
     https://maps.google.com/?cid=3669494377653533699&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -34,14 +34,28 @@ place:
   lng: 10.396597
   phone: +39 050 835011
   openingHours:
-    - 'Monday: 9:00 AM – 8:00 PM'
-    - 'Tuesday: 9:00 AM – 8:00 PM'
-    - 'Wednesday: 9:00 AM – 8:00 PM'
-    - 'Thursday: 9:00 AM – 8:00 PM'
-    - 'Friday: 9:00 AM – 8:00 PM'
-    - 'Saturday: 9:00 AM – 8:00 PM'
-    - 'Sunday: 9:00 AM – 8:00 PM'
+    - 'Monday: 9:00 AM – 6:00 PM'
+    - 'Tuesday: 9:00 AM – 6:00 PM'
+    - 'Wednesday: 9:00 AM – 6:00 PM'
+    - 'Thursday: 9:00 AM – 6:00 PM'
+    - 'Friday: 9:00 AM – 6:00 PM'
+    - 'Saturday: 9:00 AM – 6:00 PM'
+    - 'Sunday: 9:00 AM – 6:00 PM'
   busyness:
+    updated: 2026-08-11T00:00:00.000Z
+    weekdayQuiet:
+      - 9
+    weekendQuiet:
+      - 9
+    weekendBusy:
+      - 11
+      - 12
+      - 13
+      - 14
+      - 15
+      - 16
+    venueId: ven_4944377047623155785f415249523152614b784f68597a4a496843
+  busynessAll:
     updated: 2026-08-11T00:00:00.000Z
     weekdayQuiet:
       - 9
@@ -61,12 +75,12 @@ place:
 tags:
   - pisa
   - top attraction
-quickAnswer: The Leaning Tower is open daily from 9am to 8pm, and it's genuinely worth climbing, not just photographing. Book your timed-entry ticket online in advance for a specific climb slot, and aim for the first hour after opening or the last before closing. Weekends between 11am and 5pm are when the Piazza dei Miracoli gets packed.
+quickAnswer: The Leaning Tower is open daily from 9am to 6pm, and it's genuinely worth climbing, not just photographing. Book your timed-entry ticket online in advance for a specific climb slot, and aim for the first hour after opening or the last before closing. Weekends between 11am and 5pm are when the Piazza dei Miracoli gets packed.
 faq:
   - q: Do I need to book tickets in advance?
     a: Yes. Entry to the tower is by timed slot, and climb tickets frequently sell out days ahead in spring and summer. Book online through the official Opera della Primaziale Pisana site rather than relying on walk-up availability.
   - q: When is the quietest time to visit?
-    a: The piazza sees its heaviest crowds on weekends between 11am and 5pm. For a calmer visit, arrive right at the 9am opening or head over in the couple of hours before the 8pm close, any day of the week.
+    a: The piazza sees its heaviest crowds on weekends between 11am and 5pm. For a calmer visit, come right at the 9am opening, any day of the week.
   - q: How long does the tower visit take?
     a: The climb itself is about 30 minutes round trip up and down 251 steps, but budget closer to 45 minutes to an hour with queuing. Add another hour or so if you also want to see the Duomo and Baptistery.
   - q: Can young children climb the tower?
@@ -74,7 +88,7 @@ faq:
   - q: What else is nearby worth seeing?
     a: The Duomo, Baptistery, and Camposanto monumental cemetery all sit within the same Piazza del Duomo complex. Combined tickets covering multiple sites are usually better value than the tower alone.
 aiGenerated: true
-updatedDate: '2026-11-02'
+updatedDate: '2026-12-25'
 ---
 
 ## Why the lean still stops you in your tracks
@@ -115,7 +129,7 @@ Outside the piazza's walls, the souvenir stalls thin out fast; a few blocks sout
 Pisa's Leaning Tower is one of the most visited landmarks in Italy, so this isn't a quiet find. The trick is timing, not stealth.
 
 - **Book ahead:** Tickets are timed and do sell out, especially climb slots in summer. Reserve online rather than risk the on-site ticket office.
-- **Avoid the crowds:** Weekends between 11am and 5pm draw the heaviest foot traffic in the piazza. Arrive right at 9am opening, or come in the last couple of hours before the 8pm close, for noticeably thinner crowds.
+- **Avoid the crowds:** Weekends between 11am and 5pm draw the heaviest foot traffic in the piazza. Come right at the 9am opening, the quietest hour of the day, for noticeably thinner crowds.
 - **Pay smart:** Card payment is standard at the official ticket booths; avoid touts near the piazza entrance selling "skip-the-line" tickets at inflated prices.
 - **The classic tourist mistake:** Spending your whole visit staring up from the "forced perspective" photo spot on the lawn. Fun for one shot, but the real experience is inside, climbing the stairs and standing on the tilted top gallery.
 - **Etiquette:** The Duomo requires modest dress, covered shoulders and knees, same as most Italian cathedrals.

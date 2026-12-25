@@ -1,6 +1,8 @@
 ---
 title: 'Basilique du Sacré-Cœur de Montmartre: Paris Travel Guide'
-description: Sacré-Cœur is open daily 6:30am–10:30pm, and the basilica itself is free to enter (the dome costs extra and the crypt opens only for special visits).
+description: >-
+  Sacré-Cœur is open daily 6:30am–10:30pm, and the basilica itself is free to
+  enter (the dome costs extra and the crypt opens only for special visits).
 country: France
 region: Paris
 category: attraction
@@ -21,7 +23,7 @@ place:
   name: Basilique du Sacré-Cœur de Montmartre
   address: '35 Rue du Chevalier de la Barre, 75018 Paris, France'
   rating: 4.7
-  userRatingsTotal: 169807
+  userRatingsTotal: 171489
   googleMapsUrl: >-
     https://maps.google.com/?cid=14970958066519606553&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -62,18 +64,38 @@ place:
 tags:
   - paris
   - Montmartre and Sacre-Coeur
-quickAnswer: Sacré-Cœur is open daily 6:30am–10:30pm, and the basilica itself is free to enter (the dome costs extra and the crypt opens only for special visits). Go right at opening or on a weekend before 10am to beat the crowds — after 11am on Saturdays and Sundays the steps and square fill up fast. Take Métro Line 2 to Anvers, then walk up Rue de Steinkerque, or ride the funicular from Place Saint-Pierre.
+quickAnswer: >-
+  Sacré-Cœur is open daily 6:30am–10:30pm, and the basilica itself is free to
+  enter (the dome costs extra and the crypt opens only for special visits). Go
+  right at opening or on a weekend before 10am to beat the crowds — after 11am
+  on Saturdays and Sundays the steps and square fill up fast. Take Métro Line 2
+  to Anvers, then walk up Rue de Steinkerque, or ride the funicular from Place
+  Saint-Pierre.
 faq:
   - q: Is it free to visit the Basilique du Sacré-Cœur?
-    a: Yes, entry to the basilica itself is free. You can buy a ticket to climb the dome on site, but the crypt opens only for special guided visits.
+    a: >-
+      Yes, entry to the basilica itself is free. You can buy a ticket to climb
+      the dome on site, but the crypt opens only for special guided visits.
   - q: What is the quietest time to visit?
-    a: On weekends, 7am–10am is by far the calmest window before crowds build steadily through the day, peaking from 11am to 9pm. On weekdays, early mornings and evenings are usually quieter. The basilica closes at 10:30pm.
+    a: >-
+      On weekends, 7am–10am is by far the calmest window before crowds build
+      steadily through the day, peaking from 11am to 9pm. On weekdays, early
+      mornings and evenings are usually quieter. The basilica closes at 10:30pm.
   - q: How do I get to Sacré-Cœur by Métro?
-    a: Take Line 2 to Anvers, then walk up Rue de Steinkerque, or ride the funicular from Place Saint-Pierre to avoid the stairs. Abbesses on Line 12 is a steeper alternative walk.
+    a: >-
+      Take Line 2 to Anvers, then walk up Rue de Steinkerque, or ride the
+      funicular from Place Saint-Pierre to avoid the stairs. Abbesses on Line 12
+      is a steeper alternative walk.
   - q: How long should I plan to spend there?
-    a: Allow 45 minutes to an hour for the basilica interior and terrace views, and add another hour if you're climbing the dome or exploring the lanes around the basilica.
+    a: >-
+      Allow 45 minutes to an hour for the basilica interior and terrace views,
+      and add another hour if you're climbing the dome or exploring the lanes
+      around the basilica.
   - q: What else is nearby worth seeing?
-    a: Place du Tertre with its portrait artists, the Montmartre vineyard on Rue des Saules, and the Dalí Paris and Montmartre museums are all within a 10–15 minute walk.
+    a: >-
+      Place du Tertre with its portrait artists, the Montmartre vineyard on Rue
+      des Saules, and the Dalí Paris and Montmartre museums are all within a
+      10–15 minute walk.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-25'

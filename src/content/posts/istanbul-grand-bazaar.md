@@ -19,7 +19,7 @@ place:
   name: Grand Bazaar
   address: 'Beyazıt, 34126 Fatih/İstanbul, Türkiye'
   rating: 4.4
-  userRatingsTotal: 191574
+  userRatingsTotal: 192251
   googleMapsUrl: >-
     https://maps.google.com/?cid=7262168797111490731&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -46,18 +46,32 @@ quickAnswer: >-
   hours — more if you plan to haggle properly.
 faq:
   - q: What are the Grand Bazaar's opening hours?
-    a: 8:30am to 7pm Monday through Saturday. It is closed all day Sunday, so avoid planning your only Istanbul market visit for that day.
+    a: >-
+      8:30am to 7pm Monday through Saturday. It is closed all day Sunday, so
+      avoid planning your only Istanbul market visit for that day.
   - q: What's the best time of day to avoid crowds?
-    a: Arrive as close to the 8:30am opening as possible on a weekday. As one of Istanbul's most-visited sites, it fills up steadily through late morning and stays busy into the afternoon, especially on weekends.
+    a: >-
+      Arrive as close to the 8:30am opening as possible on a weekday. As one of
+      Istanbul's most-visited sites, it fills up steadily through late morning
+      and stays busy into the afternoon, especially on weekends.
   - q: How do I get to the Grand Bazaar by public transport?
-    a: Take the T1 tram to Beyazıt-Kapalıçarşı station, which lets out near the Beyazıt Gate, or get off one stop earlier at Çemberlitaş and walk in through the Nuruosmaniye Gate.
+    a: >-
+      Take the T1 tram to Beyazıt-Kapalıçarşı station, which lets out near the
+      Beyazıt Gate, or get off one stop earlier at Çemberlitaş and walk in
+      through the Nuruosmaniye Gate.
   - q: How long should I spend there?
-    a: Budget at least two hours for a proper wander; allow half a day if you plan to compare prices and haggle seriously for carpets, leather, or jewelry.
+    a: >-
+      Budget at least two hours for a proper wander; allow half a day if you
+      plan to compare prices and haggle seriously for carpets, leather, or
+      jewelry.
   - q: Is haggling really expected?
-    a: Yes, it's standard practice throughout the bazaar. Starting a counteroffer at roughly half the asking price is a common approach, and cash often gets a better final deal than card.
+    a: >-
+      Yes, it's standard practice throughout the bazaar. Starting a counteroffer
+      at roughly half the asking price is a common approach, and cash often gets
+      a better final deal than card.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-08'
+updatedDate: '2026-12-25'
 ---
 You hear the Grand Bazaar before you fully see it, a low hum of vendors calling out in half a dozen languages, the clink of tea glasses on brass trays, the scrape of shutters rolling up. Then you step through one of its stone gates and the ceiling opens above you: barrel vaults painted in faded reds and blues, daylight filtering through arched windows set high in the brick, more than sixty covered streets fanning out in every direction.
 

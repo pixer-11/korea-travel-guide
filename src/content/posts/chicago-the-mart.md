@@ -1,31 +1,38 @@
 ---
-title: "THE MART: Chicago Travel Guide (4.5★)"
-description: THE MART, formally the Merchandise Mart, is Chicago's giant Art Deco wholesale building on the river. See the 1930s lobby murals on a weekday, and the free light show on its river front from April to December. 4.5★ (2,590 reviews).
-country: "United States"
-region: "Chicago"
-category: "hidden-gem"
-pubDate: "2026-09-22T07:50:19.428Z"
+title: 'THE MART: Chicago Travel Guide (4.5★)'
+description: >-
+  THE MART, formally the Merchandise Mart, is Chicago's giant Art Deco wholesale
+  building on the river. See the 1930s lobby murals on a weekday, and the free
+  light show on its river front from April to December. 4.5★ (2,651 reviews).
+country: United States
+region: Chicago
+category: hidden-gem
+pubDate: '2026-09-22T07:50:19.428Z'
 heroImage:
-  url: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Rooftop_-_Chicago_Merchandise_Mart_%2843590422992%29.jpg/3840px-Rooftop_-_Chicago_Merchandise_Mart_%2843590422992%29.jpg"
-  credit: "Photo: seligmanwaite / Wikimedia Commons (CC BY 2.0)"
-  license: "wikimedia"
-  source: "https://commons.wikimedia.org/wiki/File:Rooftop_-_Chicago_Merchandise_Mart_(43590422992).jpg"
-  via: "act"
+  url: >-
+    https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Rooftop_-_Chicago_Merchandise_Mart_%2843590422992%29.jpg/3840px-Rooftop_-_Chicago_Merchandise_Mart_%2843590422992%29.jpg
+  credit: 'Photo: seligmanwaite / Wikimedia Commons (CC BY 2.0)'
+  license: wikimedia
+  source: >-
+    https://commons.wikimedia.org/wiki/File:Rooftop_-_Chicago_Merchandise_Mart_(43590422992).jpg
+  via: act
   focus:
     x: 60
-    y: 40
+    'y': 40
 gallery:
-  - url: "https://fastly.4sqi.net/img/general/original/3015085_ZloNhyCMamFF6wl295350CqJGMgzvmBAWqomqJfBJG0.jpg"
-    credit: "Photo: Foursquare user content (The Merchandise Mart)"
-    license: "foursquare"
-    source: "https://foursquare.com/v/49d77968f964a520275d1fe3"
+  - url: >-
+      https://fastly.4sqi.net/img/general/original/3015085_ZloNhyCMamFF6wl295350CqJGMgzvmBAWqomqJfBJG0.jpg
+    credit: 'Photo: Foursquare user content (The Merchandise Mart)'
+    license: foursquare
+    source: 'https://foursquare.com/v/49d77968f964a520275d1fe3'
 place:
   id: ChIJbWgo47YsDogRu4biFIJq-EM
   name: THE MART
-  address: 222 W Merchandise Mart Plaza, Chicago, IL 60654, USA
+  address: '222 W Merchandise Mart Plaza, Chicago, IL 60654, USA'
   rating: 4.5
-  userRatingsTotal: 2590
-  googleMapsUrl: https://maps.google.com/?cid=4897781701694097083&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  userRatingsTotal: 2651
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=4897781701694097083&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 41.888409599999996
   lng: -87.6354498
@@ -50,25 +57,49 @@ place:
       - 15
       - 16
     venueId: ven_4d452d714a49466962347552676f44735937346f6757624a496843
-  hoursSource: https://www.themart.com/plan-your-visit/
+  hoursSource: 'https://www.themart.com/plan-your-visit/'
 tags:
-  - "chicago"
-  - "local market"
-quickAnswer: 'THE MART, formally the Merchandise Mart, is a huge Art Deco wholesale building on the north bank of the Chicago River. Visitors come for the 1930s lobby and its murals, the food hall, and ART on THE MART, the free light show on the river front. Go inside on a weekday: the shops and food hall open 9am to 6pm, Monday to Friday, and close on Sunday. Check before a Saturday trip. The light show runs Thursday to Sunday evenings from April to late December.'
+  - chicago
+  - local market
+quickAnswer: >-
+  THE MART, formally the Merchandise Mart, is a huge Art Deco wholesale building
+  on the north bank of the Chicago River. Visitors come for the 1930s lobby and
+  its murals, the food hall, and ART on THE MART, the free light show on the
+  river front. Go inside on a weekday: the shops and food hall open 9am to 6pm,
+  Monday to Friday, and close on Sunday. Check before a Saturday trip. The light
+  show runs Thursday to Sunday evenings from April to late December.
 faq:
   - q: What are THE MART's hours?
-    a: The shops and food hall are open from 9am to 6pm, Monday to Friday, and closed on Sunday. THE MART's website gives two answers for Saturday, 10am to 3pm on the home page and closed on the visitor page, so check before you go. Showrooms set their own hours.
+    a: >-
+      The shops and food hall are open from 9am to 6pm, Monday to Friday, and
+      closed on Sunday. THE MART's website gives two answers for Saturday, 10am
+      to 3pm on the home page and closed on the visitor page, so check before
+      you go. Showrooms set their own hours.
   - q: How do I get to THE MART by public transit?
-    a: Take the CTA Brown Line to Merchandise Mart. Purple Line Express trains stop there too, at weekday rush hours only. The station is on the Wells Street side and connects straight to the building's second floor. On weekdays, bus 37 stops on Orleans Street, at the other end.
+    a: >-
+      Take the CTA Brown Line to Merchandise Mart. Purple Line Express trains
+      stop there too, at weekday rush hours only. The station is on the Wells
+      Street side and connects straight to the building's second floor. On
+      weekdays, bus 37 stops on Orleans Street, at the other end.
   - q: Can the public actually go inside and browse the showrooms?
-    a: You can walk into the lobby, the shops and the food hall. The kitchen and bath showrooms on the first floor are open to the public too. Many of the upper-floor showrooms sell only through designers, so ask at the door or at the information desk.
+    a: >-
+      You can walk into the lobby, the shops and the food hall. The kitchen and
+      bath showrooms on the first floor are open to the public too. Many of the
+      upper-floor showrooms sell only through designers, so ask at the door or
+      at the information desk.
   - q: Is THE MART worth visiting if I'm not in the design industry?
-    a: Yes, for half an hour on a weekday. The Art Deco lobby has 17 painted murals and a terrazzo floor laid out like a carpet, and eight giant bronze heads of American shopkeepers stand outside by the river.
+    a: >-
+      Yes, for half an hour on a weekday. The Art Deco lobby has 17 painted
+      murals and a terrazzo floor laid out like a carpet, and eight giant bronze
+      heads of American shopkeepers stand outside by the river.
   - q: What's nearby if I want to combine THE MART with other sights?
-    a: The Riverwalk is on the opposite bank, and the Loop starts on the other side of the bridge. The restaurants of River North are a block or two behind the building.
+    a: >-
+      The Riverwalk is on the opposite bank, and the Loop starts on the other
+      side of the bridge. The restaurants of River North are a block or two
+      behind the building.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-25'
 ---
 ## A wholesale building with a painted lobby
 

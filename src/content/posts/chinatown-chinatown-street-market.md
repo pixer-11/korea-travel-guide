@@ -1,6 +1,9 @@
 ---
 title: 'Chinatown Street Market: Travel Guide (4.4★)'
-description: Chinatown Street Market runs along Smith Street and the surrounding shophouse lanes in Singapore's Chinatown, open daily 9am–10pm. 4.4★ (2,649 reviews). What visitors say, hours, and tips.
+description: >-
+  Chinatown Street Market runs along Smith Street and the surrounding shophouse
+  lanes in Singapore's Chinatown, open daily 9am–10pm. 4.4★ (2,697 reviews).
+  What visitors say, hours, and tips.
 country: Singapore
 region: Chinatown
 category: hidden-gem
@@ -20,9 +23,9 @@ gallery: []
 place:
   id: ChIJ44PnOnMZ2jERDhzYwdX5qI4
   name: Chinatown Street Market
-  address: '29 Smith St, Singapore 058943'
+  address: 'Smith St, #29A B, Singapore 058943'
   rating: 4.4
-  userRatingsTotal: 2649
+  userRatingsTotal: 2697
   googleMapsUrl: >-
     https://maps.google.com/?cid=10279740845948673038&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -90,7 +93,7 @@ faq:
       Tooth Relic Temple and Sri Mariamman Temple are both within a short walk.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-22'
+updatedDate: '2026-12-25'
 ---
 ## What you're walking into
 

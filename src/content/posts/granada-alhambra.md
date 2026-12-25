@@ -1,6 +1,10 @@
 ---
 title: 'Alhambra: Granada Travel Guide'
-description: Book Alhambra tickets online weeks (in high season, months) ahead at the official site tickets.alhambra-patronato.es, choosing a specific entry slot for the Nasrid Palaces. This is the one part of the visit that's timed and non-negotiable.
+description: >-
+  Book Alhambra tickets online weeks (in high season, months) ahead at the
+  official site tickets.alhambra-patronato.es, choosing a specific entry slot
+  for the Nasrid Palaces. This is the one part of the visit that's timed and
+  non-negotiable.
 country: Spain
 region: Granada
 category: attraction
@@ -26,7 +30,7 @@ place:
   name: Alhambra
   address: 'C. Real de la Alhambra, s/n, Centro, 18009 Granada, Spain'
   rating: 4.8
-  userRatingsTotal: 161591
+  userRatingsTotal: 162020
   googleMapsUrl: >-
     https://maps.google.com/?cid=9263290833302561407&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -57,7 +61,13 @@ place:
 tags:
   - granada
   - Alhambra
-quickAnswer: Book Alhambra tickets online weeks (in high season, months) ahead at the official site tickets.alhambra-patronato.es, choosing a specific entry slot for the Nasrid Palaces. This is the one part of the visit that's timed and non-negotiable. Plan on 3-4 hours minimum to cover the Nasrid Palaces, Alcazaba fortress, and Generalife gardens, and arrive at least 30 minutes before your palace slot since latecomers are turned away.
+quickAnswer: >-
+  Book Alhambra tickets online weeks (in high season, months) ahead at the
+  official site tickets.alhambra-patronato.es, choosing a specific entry slot
+  for the Nasrid Palaces. This is the one part of the visit that's timed and
+  non-negotiable. Plan on 3-4 hours minimum to cover the Nasrid Palaces,
+  Alcazaba fortress, and Generalife gardens, and arrive at least 30 minutes
+  before your palace slot since latecomers are turned away.
 faq:
   - q: How do I get Alhambra tickets and how far ahead should I book?
     a: >-
@@ -86,7 +96,7 @@ faq:
       Nevada, and continue to Sacromonte for Granada's flamenco cave venues.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-04'
+updatedDate: '2026-12-25'
 ---
 
 ## Why go

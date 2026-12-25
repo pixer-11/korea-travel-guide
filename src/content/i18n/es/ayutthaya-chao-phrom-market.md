@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: ayutthaya-chao-phrom-market
-srcHash: '760f2aede1b5'
+srcHash: '4ab1cf2f7b7d'
 title: 'Mercado Chao Phrom: guía de viaje de Ayutthaya (4.2★)'
-description: 'El mercado Chao Phrom se encuentra en Thanon Uthong, en la orilla este de la "isla" de Ayutthaya, a pocos minutos a pie del embarcadero del ferri y de la zona de albergues para mochileros. 4.2★ (4.710 reseñas): opiniones de los visitantes, horarios y consejos.'
+description: 'El mercado Chao Phrom se encuentra en Thanon Uthong, en la orilla este de la "isla" de Ayutthaya, a pocos minutos a pie del embarcadero del ferri y de la zona de albergues para mochileros. 4.2★ (4.760 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: El mercado Chao Phrom se encuentra en Thanon Uthong, en la orilla este de la "isla" de Ayutthaya, a pocos minutos a pie del embarcadero del ferri y de la zona de albergues para mochileros. Abre todos los días excepto los lunes, de 3:00 a 18:00, y su momento de mayor actividad son los fines de semana entre las 7:00 y el mediodía, por lo que una visita por la tarde o temprano entre semana resulta más tranquila. Merece la pena ir por los puestos del mercado húmedo, el callejón de comida barata y una imagen fiel de la vida cotidiana de Ayutthaya, más que por una experiencia turística pensada para el visitante.
 faq:
   - q: ¿Cuál es el horario del mercado Chao Phrom?

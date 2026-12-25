@@ -1,32 +1,37 @@
 ---
-title: "Ha Long Market: Ha Long Bay Travel Guide (4.1★)"
-description: 'Ha Long Market in Hong Gai, Ha Long Bay, is a working seafood-and-produce market, not a tourist stall setup: think tanks of live crab, squid, and shrimp next to flower and fruit vendors. 4.1★ (3,797 reviews). What visitors say, hours, and tips.'
-country: "Vietnam"
-region: "Ha Long Bay"
-category: "hidden-gem"
-pubDate: "2026-09-22T07:42:03.633Z"
+title: 'Ha Long Market: Ha Long Bay Travel Guide (4.1★)'
+description: >-
+  Ha Long Market in Hong Gai, Ha Long Bay, is a working seafood-and-produce
+  market, not a tourist stall setup: think tanks of live crab, squid, and shrimp
+  next to flower and fruit vendors. 4.1★ (3,797 reviews). What visitors say,
+  hours, and tips.
+country: Vietnam
+region: Ha Long Bay
+category: hidden-gem
+pubDate: '2026-09-22T07:42:03.633Z'
 gallery: []
 place:
-  id: "ChIJJcSvehhYSjERnvYvfSKkmoI"
-  name: "Ha Long Market"
-  address: "Vạn Xuân, Hồng Gai, Quảng Ninh, Vietnam"
+  id: ChIJJcSvehhYSjERnvYvfSKkmoI
+  name: Ha Long Market
+  address: 'Vạn Xuân, Hồng Gai, Quảng Ninh, Vietnam'
   rating: 4.1
-  userRatingsTotal: 3797
-  googleMapsUrl: "https://maps.google.com/?cid=9411014839380211358&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  userRatingsTotal: 3828
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=9411014839380211358&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 20.949991999999998
   lng: 107.0820028
-  phone: "+84 963 246 416"
+  phone: +84 963 246 416
   openingHours:
-    - "Monday: 6:00 AM – 6:30 PM"
-    - "Tuesday: 6:00 AM – 6:30 PM"
-    - "Wednesday: 6:00 AM – 6:30 PM"
-    - "Thursday: 6:00 AM – 6:30 PM"
-    - "Friday: 6:00 AM – 6:30 PM"
-    - "Saturday: 6:00 AM – 6:30 PM"
-    - "Sunday: 6:00 AM – 6:30 PM"
+    - 'Monday: 6:00 AM – 6:30 PM'
+    - 'Tuesday: 6:00 AM – 6:30 PM'
+    - 'Wednesday: 6:00 AM – 6:30 PM'
+    - 'Thursday: 6:00 AM – 6:30 PM'
+    - 'Friday: 6:00 AM – 6:30 PM'
+    - 'Saturday: 6:00 AM – 6:30 PM'
+    - 'Sunday: 6:00 AM – 6:30 PM'
   busyness:
-    updated: 2026-09-22
+    updated: 2026-09-22T00:00:00.000Z
     weekdayBusy:
       - 16
       - 17
@@ -36,24 +41,40 @@ place:
       - 15
       - 16
       - 17
-    venueId: "ven_496f6d6b4b53667659766e52456a53596868657653634a4a496843"
+    venueId: ven_496f6d6b4b53667659766e52456a53596868657653634a4a496843
 tags:
-  - "ha long bay"
-  - "local market"
-quickAnswer: "Ha Long Market in Hong Gai, Ha Long Bay, is a working seafood-and-produce market, not a tourist stall setup: think tanks of live crab, squid, and shrimp next to flower and fruit vendors. It's open daily 6am to 6:30pm, and weekends get packed from 9am to 6pm, so an early-morning visit works best. Budget 30-45 minutes to walk it properly."
+  - ha long bay
+  - local market
+quickAnswer: >-
+  Ha Long Market in Hong Gai, Ha Long Bay, is a working seafood-and-produce
+  market, not a tourist stall setup: think tanks of live crab, squid, and shrimp
+  next to flower and fruit vendors. It's open daily 6am to 6:30pm, and weekends
+  get packed from 9am to 6pm, so an early-morning visit works best. Budget 30-45
+  minutes to walk it properly.
 faq:
-  - q: "What are Ha Long Market's opening hours?"
-    a: "It's open every day, 6:00 AM to 6:30 PM, with no weekly closing day."
-  - q: "When is the quietest time to visit?"
-    a: "The forecast shows no exact quiet window, but weekends get busy from 9am until closing at 6pm, so arriving right at 6am opening on a weekday is the safest bet to avoid crowds."
-  - q: "What can I buy at Ha Long Market?"
-    a: "Mainly fresh seafood: crab, shrimp, squid, and fish sold live or on ice, plus produce and flowers from separate stalls."
-  - q: "Is Ha Long Market touristy or a local shopping spot?"
-    a: "It's a working local market rather than a tourist bazaar, though it's well-known and gets busy, especially on weekends."
-  - q: "Can I eat seafood right there at the market?"
-    a: "The market sells raw seafood for cooking elsewhere; if you want to eat it prepared, ask a nearby restaurant or bring it back to a kitchen at your accommodation."
+  - q: What are Ha Long Market's opening hours?
+    a: 'It''s open every day, 6:00 AM to 6:30 PM, with no weekly closing day.'
+  - q: When is the quietest time to visit?
+    a: >-
+      The forecast shows no exact quiet window, but weekends get busy from 9am
+      until closing at 6pm, so arriving right at 6am opening on a weekday is the
+      safest bet to avoid crowds.
+  - q: What can I buy at Ha Long Market?
+    a: >-
+      Mainly fresh seafood: crab, shrimp, squid, and fish sold live or on ice,
+      plus produce and flowers from separate stalls.
+  - q: Is Ha Long Market touristy or a local shopping spot?
+    a: >-
+      It's a working local market rather than a tourist bazaar, though it's
+      well-known and gets busy, especially on weekends.
+  - q: Can I eat seafood right there at the market?
+    a: >-
+      The market sells raw seafood for cooking elsewhere; if you want to eat it
+      prepared, ask a nearby restaurant or bring it back to a kitchen at your
+      accommodation.
 aiGenerated: true
 draft: true
+updatedDate: '2026-12-25'
 ---
 
 ## What's actually there

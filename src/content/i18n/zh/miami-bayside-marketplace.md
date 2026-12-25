@@ -1,9 +1,9 @@
 ---
 lang: zh
 slug: miami-bayside-marketplace
-srcHash: '7a64e0ceef31'
+srcHash: '57633e1f7881'
 title: 湾畔市场（Bayside Marketplace）迈阿密旅行指南（4.5星）
-description: 湾畔市场（Bayside Marketplace）是迈阿密市中心比斯坎湾（Biscayne Bay）畔的露天购物餐饮区，地址为401 Biscayne Blvd，就位于湾滨公园（Bayfront Park）与美国航空球馆（AmericanAirlines Arena）之间。4.5星（80,099条点评）。游客怎么说、开放时间及实用建议，一并奉上。
+description: 湾畔市场（Bayside Marketplace）是迈阿密市中心比斯坎湾（Biscayne Bay）畔的露天购物餐饮区，地址为401 Biscayne Blvd，就位于湾滨公园（Bayfront Park）与美国航空球馆（AmericanAirlines Arena）之间。4.5星（81,203条点评）。游客怎么说、开放时间及实用建议，一并奉上。
 quickAnswer: 湾畔市场是迈阿密市中心比斯坎湾畔的一处露天购物餐饮区，地址为401 Biscayne Blvd，恰好夹在湾滨公园与美国航空球馆之间。这里人气很旺，算不上什么私藏秘境，如果想避开人群、独享码头和步道，最好赶在早上10点开门后立刻前往。逛一逛大概预留一小时即可，若还想搭船游览或在水边用餐，不妨多留两三个小时。
 faq:
   - q: 湾畔市场具体在什么位置？
