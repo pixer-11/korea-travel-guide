@@ -1,32 +1,29 @@
 Places 예산: backfill 몫 25회 (오늘 사용 0/100)
-Priority: 407 itinerary stop(s) queued first
-  – paris-shwi.md: nothing new (resting 60d)
-  – seattle-pike-place-market.md: nothing new (resting 60d)
-  – seoul-ikseon-dong.md: nothing new (resting 60d)
-  – singapore-changi-village-hawker-centre.md: nothing new (resting 60d)
-  – agra-agra-fort.md: nothing new (resting 60d)
-  – altyn-emel-the-singing-dune.md: nothing new (resting 60d)
+Priority: 436 itinerary stop(s) queued first
+  – busan-cheongsapo.md: nothing new (resting 60d)
+  ✓ busan-haeundae.md +phone +7h hours
+  – cairo-al-azhar-mosque.md: nothing new (resting 60d)
+  – mong-kok-mong-kok-night-market.md: nothing new (resting 60d)
+  – charyn-laffa.md: nothing new (resting 60d)
+  – singapore-smash-street.md: nothing new (resting 60d)
+  – ajman-ajman-secret-beach.md: nothing new (resting 60d)
+  – antalya-hadrian-s-gate.md: nothing new (resting 60d)
+  – avignon-place-du-palais.md: nothing new (resting 60d)
   🚫 belfast-the-dome.md: CLOSED_TEMPORARILY — quarantined (draft), not backfilled
-  – cusco-calle-loreto.md: nothing new (resting 60d)
-  – tashkent-amir-temur-xiyoboni.md: nothing new (resting 60d)
-  – vinicunca-red-valley.md: nothing new (resting 60d)
-  – almaty-ascension-cathedral.md: nothing new (resting 60d)
-  – astana-zhetisu-park.md: nothing new (resting 60d)
-  – calgary-heritage-park.md: nothing new (resting 60d)
-  – giza-the-great-pyramid-of-giza.md: nothing new (resting 60d)
-  – gyeongju-cheomseongdae-observatory.md: nothing new (resting 60d)
-  🚫 kharkhorin-shankh-monastery.md: CLOSED_TEMPORARILY — quarantined (draft), not backfilled
-  – lima-huaca-huallamarca.md: nothing new (resting 60d)
-  – mangystau-sherkala.md: nothing new (resting 60d)
-  – medan-taman-cadika-pramuka.md: nothing new (resting 60d)
-  – niagara-falls-clifton-hill.md: nothing new (resting 60d)
-  – ottawa-confederation-building.md: nothing new (resting 60d)
-  – ottawa-rideau-canal.md: nothing new (resting 60d)
-  ⚠ Places Details 404 — NOT a quota problem: {
-  "error": {
-    "code": 404,
-    "message": "The provided Place ID is no longer valid. Please refresh cached Place IDs as per https://developers.google.com/m
-  – saty-kaindy.md: nothing new (resting 60d)
-  – seoul-bukchon-yukgyeong-photo-spot.md: nothing new (resting 60d)
+  – bohol-philippine-tarsier-sanctuary.md: nothing new (resting 60d)
+  – bohol-punta-cruz-watchtower.md: nothing new (resting 60d)
+  – boracay-i-love-boracay.md: nothing new (resting 60d)
+  – bordeaux-miroir-d-eau.md: nothing new (resting 60d)
+  – busan-huinnyeoul-culture-village.md: nothing new (resting 60d)
+  – calgary-wonderland-sculpture.md: nothing new (resting 60d)
+  – cannes-vue-depuis-le-suquet.md: nothing new (resting 60d)
+  – chivay-colca-canyon.md: nothing new (resting 60d)
+  – clarke-quay-clarke-quay-jetty.md: nothing new (resting 60d)
+  – goa-goa-market.md: nothing new (resting 60d)
+  – granada-mirador-de-san-nicolas.md: nothing new (resting 60d)
+  – lake-louise-peyto-lake-viewpoint.md: nothing new (resting 60d)
+  – mount-bromo-penanjakan-bromo.md: nothing new (resting 60d)
+  – nazca-nazca-spider.md: nothing new (resting 60d)
+  – oaxaca-mercado-benito-juarez.md: nothing new (resting 60d)
 
-BACKFILL RESULT: updated 0, backlog-updated 0, already-complete 1644, no-new-data 870, no-place 1685, closed-quarantined 2, quota-429 0, api-error 1 (last: 404), api-calls 25, remaining-askable 24 (APPLIED).
+BACKFILL RESULT: updated 1, backlog-updated 1, already-complete 815, no-new-data 333, no-place 361, closed-quarantined 1, quota-429 0, api-error 0, api-calls 25, remaining-askable 34 (APPLIED).

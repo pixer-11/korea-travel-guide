@@ -22,6 +22,15 @@ place:
   googleMapsUrl: https://maps.google.com/?cid=14132080542044606344
   lat: 35.1586975
   lng: 129.1603842
+  phone: '+82 51-749-7601'
+  openingHours:
+    - 'Monday: Open 24 hours'
+    - 'Tuesday: Open 24 hours'
+    - 'Wednesday: Open 24 hours'
+    - 'Thursday: Open 24 hours'
+    - 'Friday: Open 24 hours'
+    - 'Saturday: Open 24 hours'
+    - 'Sunday: Open 24 hours'
 tags:
   - busan
   - Haeundae
