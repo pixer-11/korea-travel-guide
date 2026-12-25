@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: almaty-isu-four-continents-figure-skating-championships-2027
-srcHash: '9ed57b6d9647'
+srcHash: '3644466e996e'
 title: 'Campeonato de los Cuatro Continentes de Patinaje Artístico de la ISU 2027: fechas, entradas y sede (Almaty)'
 description: Las fechas del Campeonato de los Cuatro Continentes de Patinaje Artístico de la ISU 2027 son del 9 al 14 de febrero de 2027. Todas las sesiones, y por tanto todas las entradas, corresponden al Almaty Arena, en Almaty (Kazajistán).
 quickAnswer: Las fechas del Campeonato de los Cuatro Continentes de Patinaje Artístico de la ISU 2027 son del 9 al 14 de febrero de 2027. Todas las sesiones, y por tanto todas las entradas, corresponden al Almaty Arena, en Almaty (Kazajistán). En un principio, la organización se adjudicó a Astaná, pero en octubre de 2026 el campeonato pasó a Almaty después de que un incendio en una central eléctrica afectara a la margen izquierda de Astaná. La Unión Internacional de Patinaje (ISU) publica en isu.org el programa de competición, las inscripciones y los resultados.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Qué disciplinas incluye el programa?
     a: Individual masculino, individual femenino, parejas y danza sobre hielo. Los patinadores proceden de América, Asia, África y Oceanía; el horario y los resultados figuran en isu.org.
   - q: ¿Cómo es Almaty en febrero?
-    a: Hace frío y las temperaturas suelen quedarse bajo cero. Son frecuentes la nieve y la bruma invernal en la parte baja de la ciudad. Las excursiones de un día más habituales son Medeu y Shymbulak, en las montañas que dominan la ciudad.
+    a: Hace frío y las temperaturas suelen quedarse bajo cero. Son frecuentes la nieve y la bruma invernal en la parte baja de la ciudad. La excursión de un día más habitual es Shymbulak, en las montañas que dominan la ciudad; la pista de patinaje de Medeu, de camino, está cerrada por obras.
 ---
 
 ## Seis días de patinaje en el Almaty Arena
@@ -33,9 +33,9 @@ En cada disciplina hay primero un programa corto o una danza rítmica y después
 
 ## Almaty, una ciudad hecha para la afición al patinaje
 
-En Almaty, el patinaje se vive como algo propio. Aquí nació Denis Ten, medalla de bronce olímpica de Kazajistán en individual masculino en 2014, y la ciudad sigue recordándolo. Por encima de ella, en las estribaciones del Alatau Transili (Zailiysky Alatau), se encuentra Medeu, una pista de patinaje de velocidad al aire libre situada a gran altitud. Una carretera y un telecabina la comunican con la estación de esquí de Shymbulak, algo más arriba.
+En Almaty, el patinaje se vive como algo propio. Aquí nació Denis Ten, medalla de bronce olímpica de Kazajistán en individual masculino en 2014, y la ciudad sigue recordándolo. Por encima de ella, en las estribaciones del Alatau Transili (Zailiysky Alatau), se encuentra Medeu, una pista de patinaje de velocidad al aire libre situada a gran altitud. Está cerrada por reconstrucción al menos hasta finales de 2027, así que no se podrá patinar en ella durante el campeonato, pero el telecabina que sale de al lado sigue subiendo a la estación de esquí de Shymbulak.
 
-En febrero, la ciudad está nevada y las temperaturas suelen quedarse bajo cero, mientras las montañas blancas cierran el horizonte por el sur. En los días sin viento, la inversión térmica invernal suele retener una capa de bruma sobre la parte baja de la ciudad. Por eso, los aficionados que tienen la mañana libre acostumbran a subir a Medeu, donde el aire es más limpio.
+En febrero, la ciudad está nevada y las temperaturas suelen quedarse bajo cero, mientras las montañas blancas cierran el horizonte por el sur. En los días sin viento, la inversión térmica invernal suele retener una capa de bruma sobre la parte baja de la ciudad. Por eso, los aficionados que tienen la mañana libre acostumbran a subir en telecabina a Shymbulak, donde el aire es más limpio.
 
 ## Cómo llegar al pabellón y a la ciudad
 

@@ -21,25 +21,17 @@ gallery:
     license: "foursquare"
     source: "https://foursquare.com/v/4e01996922717718d3a0fc90"
 place:
-  id: "ChIJeSClJo5ugzgROljKqwhNL48"
-  name: "Ascension Cathedral"
-  address: "Gogol St 40в, Almaty 050010, Kazakhstan"
+  id: ChIJeSClJo5ugzgROljKqwhNL48
+  name: Ascension Cathedral
+  address: Gogol St 40в, Almaty 050010, Kazakhstan
   rating: 4.8
   userRatingsTotal: 7169
-  googleMapsUrl: "https://maps.google.com/?cid=10317549970966337594&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=10317549970966337594&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 43.2587359
   lng: 76.952867
-  openingHours:
-    - "Monday: 10:00 AM – 6:00 PM"
-    - "Tuesday: 10:00 AM – 4:00 PM"
-    - "Wednesday: 10:00 AM – 4:00 PM"
-    - "Thursday: 10:00 AM – 4:00 PM"
-    - "Friday: 10:00 AM – 4:00 PM"
-    - "Saturday: 7:00 AM – 7:00 PM"
-    - "Sunday: 6:00 AM – 6:00 PM"
   busyness:
-    updated: 2026-12-23
+    updated: 2026-12-23T00:00:00.000Z
     weekdayQuiet:
       - 10
       - 16
@@ -53,24 +45,26 @@ place:
       - 15
       - 16
       - 17
-    venueId: "ven_38344c4e6877714b6a6c4f52677a6775356f4a6c4353654a496843"
+    venueId: ven_38344c4e6877714b6a6c4f52677a6775356f4a6c4353654a496843
+  hoursOmitted: open to visitors all day, every day; closes 30 minutes after the evening service (cathedral.kz), so the listed weekday 4 PM close is wrong
 tags:
   - "almaty"
   - "Ascension Cathedral"
-quickAnswer: "Ascension Cathedral stands in Panfilov Park in central Almaty: a wooden Russian Orthodox cathedral consecrated in 1907 that still holds regular services. Give it 30–45 minutes inside and around the park. It is calmest 10am–11am on weekdays and 7am–10am at weekends, and you should avoid 3pm–6pm at weekends, when it is busiest."
+quickAnswer: 'Ascension Cathedral stands in Panfilov Park in central Almaty: a wooden Russian Orthodox cathedral consecrated in 1907 that still holds daily services. Give it 30–45 minutes inside and around the park. It is open all day, every day, and closes half an hour after the evening service. Weekday mornings are calmest. At weekends come before 10am and avoid 3pm–6pm, the busiest stretch.'
 faq:
-  - q: "When is the quietest time to visit Ascension Cathedral?"
-    a: "On weekdays it is calmest 10am–11am, and 4pm–5pm on Monday only, since it currently closes at 4pm Tuesday to Friday. At weekends, 7am–10am is quietest, plus 6pm–7pm on Saturday. Avoid 3pm–6pm at weekends, the busiest window."
-  - q: "How do I get to Ascension Cathedral in Almaty?"
-    a: "It stands inside Panfilov Park at Gogol St 40в. The nearest Almaty Metro stop is Zhibek Zholy, about a 10–15 minute walk away, or take a Yandex Go taxi to the park gates."
-  - q: "Is there a dress code?"
-    a: "Yes, it is an active Orthodox church. Women cover their hair and wear a knee-length or longer skirt. Men remove hats and wear long trousers. Everyone keeps their shoulders covered. Scarves and wraps are often available at the entrance."
-  - q: "How long should I spend there?"
-    a: "About 30 minutes inside and on the steps, or around an hour if you also walk the park to the Memorial of Glory and the Museum of Kazakh Musical Instruments."
-  - q: "What is nearby?"
-    a: "The Memorial of Glory and its eternal flame and the Museum of Kazakh Musical Instruments are both in Panfilov Park. The Green Bazaar is a short walk north."
+  - q: When is the quietest time to visit Ascension Cathedral?
+    a: Weekdays before about 11am, and weekends before 10am. Avoid 3pm–6pm at weekends, the busiest window. The cathedral is open all day, every day, and closes half an hour after the evening service.
+  - q: How do I get to Ascension Cathedral in Almaty?
+    a: It stands inside Panfilov Park at Gogol St 40в. The nearest Almaty Metro stop is Zhibek Zholy, about a 10–15 minute walk away, or take a Yandex Go taxi to the park gates.
+  - q: Is there a dress code?
+    a: Yes, it is an active Orthodox church. Women cover their hair and wear a knee-length or longer skirt. Men remove hats and wear long trousers. Everyone keeps their shoulders covered. Scarves and wraps are often available at the entrance.
+  - q: How long should I spend there?
+    a: About 30 minutes inside and on the steps, or around an hour if you also walk the park to the Memorial of Glory and the Museum of Kazakh Musical Instruments.
+  - q: What is nearby?
+    a: The Memorial of Glory and its eternal flame and the Museum of Kazakh Musical Instruments are both in Panfilov Park. The Green Bazaar is a short walk north.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-25'
 ---
 
 ## Painted timber among the park trees
@@ -109,16 +103,16 @@ Within a few minutes' walk you will find:
 
 Allow about an hour for the cathedral and the park loop together.
 
-## Beating the 4pm weekday close
+## When the doors are open
 
-The opening hours have a quirk that trips people up. At the moment Tuesday to Friday it opens 10am–4pm, so an afternoon visit on those days is cut short. Monday runs later, to 6pm.
+There are services here every day, so the cathedral doesn't run to a museum timetable. According to the cathedral itself, the doors are open to visitors all day and close half an hour after the evening service ends. You may see exact closing times elsewhere, even 4pm on weekdays. Don't build your day around them.
 
-Weekends are longer. Saturday currently runs 7am–7pm and Sunday 6am–6pm. Church hours can shift with feast days, so check the notice at the entrance before planning around a late slot.
+You have the most room to look round between services, usually from mid-morning to late afternoon. Feast days change the timetable and fill the church. If you need the times for a particular day, the duty desk answers in Russian on +7 727 351 40 33.
 
-The forecast crowd patterns fit around this:
+For crowds, the forecast looks like this:
 
-- **Weekdays:** quietest 10am–11am, right at opening. The other quiet window, 4pm–5pm, only works on Monday, since the doors shut at 4pm the rest of the week.
-- **Weekends:** quietest 7am–10am. On Saturday the last hour, 6pm–7pm, is calm too. On Sunday the cathedral closes at 6pm, so that evening slot is not available.
+- **Weekdays:** quietest before about 11am.
+- **Weekends:** quietest before 10am.
 - **Avoid:** 3pm–6pm at weekends, the busiest stretch, when tour groups and families pack the steps.
 
 Early weekend mornings fall during services, which is lovely to witness. Just be ready to stand quietly at the back.
@@ -139,4 +133,4 @@ To light a candle, buy one at the counter near the entrance; the offering is up 
 
 The cathedral sits at Gogol St 40в, inside Panfilov Park. The park is bounded by Gogol, Kunaev, Zenkov and Kazybek Bi streets. The closest stop on Almaty Metro's single line is Zhibek Zholy, roughly a 10–15 minute walk east along the pedestrian streets. Taxis via Yandex Go drop you at the park gates.
 
-From the cathedral, the Green Bazaar (Zelyony Bazaar) is a short walk north. It is the city's big covered market, with dried fruit, nuts, cheeses and horse-meat stalls. Pair the two for a morning: the cathedral at opening, then the market.
+From the cathedral, the Green Bazaar (Zelyony Bazaar) is a short walk north. It is the city's big covered market, with dried fruit, nuts, cheeses and horse-meat stalls. Pair the two for a morning: the cathedral first, then the market, which is closed on Mondays.

@@ -1,77 +1,69 @@
 ---
 lang: es
 slug: almaty-almaty-museum-of-arts
-srcHash: '1ee6df1e8801'
+srcHash: '1ac97a695309'
 title: 'Museo de Arte de Almaty: guía de viaje (4.6★)'
-description: El Museo de Arte de Almaty se encuentra en la avenida Al-Farabi, al sur de Almaty, y actualmente abre de martes a domingo, de 11 a. m. a 9 p. m. (cierra los lunes). Con 4.6★ (535 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
-quickAnswer: El Museo de Arte de Almaty (Almaty Museum of Arts) se encuentra en la avenida Al-Farabi, al sur de Almaty. Por ahora abre de martes a domingo, de 11 a. m. a 9 p. m., y cierra los lunes. Los fines de semana, la mayor afluencia se concentra entre las 12 p. m. y las 8 p. m. Lo ideal es llegar a las 11 a. m., en la última hora antes del cierre o bien un día laborable.
+description: El Museo de Arte de Almaty, en la avenida Al-Farabi, reúne arte kazajo con obras de Richard Serra y Yayoi Kusama. Abre de martes a domingo, de 11 a. m. a 8 p. m. (última entrada, a las 7 p. m.). Con 4.6★ (535 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
+quickAnswer: El Museo de Arte de Almaty (Almaty Museum of Arts) es un museo privado de arte moderno y contemporáneo, inaugurado en septiembre de 2025 en la esquina de las avenidas Al-Farabi y Nazarbayev. Abre de martes a domingo, de 11 a. m. a 8 p. m., con la última entrada a las 7 p. m., y cierra los lunes. Las entradas son para una hora concreta, así que reserve si va en fin de semana. Los momentos más tranquilos son las 11 a. m. y los días laborables antes de las 2 p. m.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Museo de Arte de Almaty?
-    a: Los fines de semana suele haber más gente entre las 12 p. m. y las 8 p. m., así que conviene evitar esa franja. Para no coincidir con el momento de mayor afluencia, llegue a las 11 a. m., justo cuando abren, o después de las 8 p. m. para aprovechar la última hora. Otra opción es ir un día laborable, de martes a viernes.
+    a: A las 11 a. m., cuando abre, o un día laborable antes de las 2 p. m. Los fines de semana suele haber más gente entre las 12 p. m. y las 8 p. m., y los días laborables empieza a llenarse hacia las 2 p. m.
   - q: ¿Cuál es el horario? ¿Abre los lunes?
-    a: Actualmente abre de martes a domingo, de 11 a. m. a 9 p. m., y los lunes permanece cerrado. Como el horario puede variar en días festivos y según la temporada, antes de ir le recomendamos consultar en la web oficial del museo el horario vigente este mes.
+    a: Abre de martes a domingo, de 11 a. m. a 8 p. m., y cierra los lunes. La última entrada es a las 7 p. m., una hora antes del cierre. En festivos el horario puede cambiar, y el museo lo anuncia en su web y en sus redes sociales.
   - q: ¿Cómo se llega al Museo de Arte de Almaty?
-    a: El museo está en la avenida Al-Farabi, al sur de Almaty, una zona a la que no llega el metro. Lo más cómodo es pedir un coche con una aplicación como Yandex Go e indicar el nombre del museo o el código plus 6WGX+QJV. Por la avenida Al-Farabi también pasan autobuses urbanos; la aplicación 2GIS muestra las líneas actuales.
+    a: La dirección es avenida Al-Farabi 28, pero la entrada principal está a la vuelta de la esquina, en la avenida Nazarbayev. Los autobuses 2 y 48 paran en la avenida Nazarbayev, y el 63, el 86 y el 127, en la parada Zheltoksan de Al-Farabi. La estación de metro más cercana, Abay, queda a unos 2 km, por lo que la mayoría de los visitantes llega en taxi.
   - q: ¿Cuánto tiempo conviene dedicarle?
-    a: Para recorrer las salas sin prisas, calcule entre 1.5 y 2 horas. Necesitará más tiempo si hay alguna exposición temporal o si le gusta leer todas las cartelas.
+    a: Calcule unas 2 horas para las salas de artistas, las exposiciones y las esculturas del exterior. Añada una hora si lee todas las cartelas o quiere comer en la cafetería.
   - q: ¿Es el mismo museo que el Museo Estatal de Arte Kasteyev?
-    a: No. El Museo Estatal de Arte A. Kasteyev es otro museo público, situado en una zona distinta de Almaty. Al reservar un taxi, compruebe que el destino indique la avenida Al-Farabi.
+    a: No. El Museo Estatal de Arte A. Kasteyev es la colección pública más antigua, está en otra parte de Almaty y tiene otro horario. Al pedir un taxi, compruebe que el destino indique la avenida Al-Farabi.
 ---
 
-## Tardes en la avenida Al-Farabi
+## La escultura en la que se entra
 
-Un jueves a las 7 p. m., la mayoría de los museos de Almaty ya han cerrado sus puertas, pero el Museo de Arte de Almaty (Almaty Museum of Arts) sigue abierto. De martes a domingo recibe visitantes hasta las 9 p. m., por lo que es uno de los pocos espacios culturales de la ciudad que pueden visitarse al terminar la jornada laboral o al volver de una excursión a la montaña.
+*Junction*, de Richard Serra, tiene una sala propia, construida a su medida. Ocho planchas de acero de más de cuatro metros de altura, 155 toneladas en total, dejan entre ellas unos pasos estrechos, y la idea es que el visitante entre. Una vez dentro, escuche sus propios pasos. Después suba la gran escalera del vestíbulo central, que el museo llama Art Street, y contemple la misma obra desde arriba. Es la última gran pieza que Serra permitió instalar en un nuevo lugar antes de morir en 2024.
 
-Se encuentra en la avenida Al-Farabi, una amplia vía que cruza de este a oeste el sur de la ciudad. Los visitantes lo valoran muy bien, aunque todavía recibe un público reducido. Como la mayoría de los viajeros aún no lo tienen en su lista de imprescindibles de Almaty, visitarlo todavía tiene algo de descubrimiento.
+Pocos esperan encontrar algo así en Almaty. El museo abrió en septiembre de 2025 y en su primer año recibió más de 460 000 visitantes. Es el proyecto privado de Nurlan Smagulov, un empresario que llevaba treinta años coleccionando arte kazajo. El edificio, del estudio británico Chapman Taylor, está formado por dos cuerpos en forma de L que encajan entre sí: uno de piedra caliza, por las montañas, y otro de aluminio, por la ciudad.
 
-## Qué cuelga de sus paredes
+## Qué más ver
 
-El museo se centra en el arte moderno y contemporáneo, con Kazajistán y el conjunto de Asia Central como protagonistas. Su colección reúne pintura, escultura e instalaciones de artistas que trabajaron durante las décadas soviéticas y tras la independencia. Fuera de la región, la obra de muchos de ellos es difícil de ver.
+- **La sala de Kusama.** *LOVE IS CALLING* es una sala de espejos de Yayoi Kusama. En este tipo de salas solo caben unas pocas personas a la vez, así que empiece por ella, antes de que el museo se llene.
+- **Kiefer y Viola.** Anselm Kiefer y el videoartista Bill Viola también tienen sala propia.
+- **Arte kazajo.** La sala Saryarqa muestra la colección del museo con temas que van cambiando. Hasta el 16 de mayo de 2027 es *Müsinder*, con más de cincuenta esculturas realizadas en Kazajistán desde la década de 1950.
+- **Las grandes exposiciones temporales.** La sala Uly Dala, de 1000 metros cuadrados, acoge dos grandes exposiciones al año. *Bill Viola: The Space of Time* puede verse en el museo hasta el 17 de enero de 2027.
+- **El mural de Fernand Léger.** *Mujeres con loro* es una pared de cerámica de casi cuatro metros de alto y casi seis de ancho.
+- **En el exterior.** Hay tres obras encargadas para este lugar. *Nades*, de Jaume Plensa, es la cabeza de doce metros de una niña con trenzas y los ojos cerrados. *Wind Sculpture*, de Yinka Shonibare, mide ocho metros y parece una vela estampada hinchada por el viento. Ante la entrada oeste, junto a la escalinata que da a la avenida Al-Farabi, Alicja Kwade ha colocado diecinueve esferas de piedra inspiradas en las rocas redondas del valle de Torysh, en el oeste de Kazajistán.
 
-Las exposiciones temporales se renuevan a lo largo del año. Si un artista o un tema concreto es el motivo de su visita, consulte antes la programación vigente en la web oficial del museo y en sus redes sociales. Para recorrerlo con calma, reserve entre 1.5 y 2 horas, y algo más si piensa leer todos los textos de sala.
+## Horario y entradas
 
-No debe confundirse con el Museo Estatal de Arte A. Kasteyev, que alberga la colección estatal más antigua y se encuentra en otra parte de la ciudad. Ambos nombres aparecen en las aplicaciones de taxi y en los buscadores, así que asegúrese de que la dirección elegida corresponda a la avenida Al-Farabi.
+El museo abre **de martes a domingo, de 11 a. m. a 8 p. m.**, y cierra los lunes. La última entrada es a las 7 p. m. El Museo Central Estatal cierra dos horas antes, así que este es el que conviene dejar para el final del día. Si quiere pasar dos horas dentro, llegue antes de las 6 p. m.
 
-## Cómo llegar a la avenida Al-Farabi
+Las entradas son para una hora concreta. Se compran en línea o en la taquilla, y el museo aconseja reservar con antelación. Los estudiantes y los pensionistas pagan menos si presentan un justificante, y los niños de hasta seis años entran gratis.
 
-La línea de metro de Almaty no pasa por la avenida Al-Farabi, de modo que la mayoría de los visitantes llegan en taxi. Los vecinos suelen recurrir a aplicaciones de transporte como Yandex Go, que muestran el precio por adelantado y evitan tener que regatear. Para que el punto de destino quede bien situado, escriba el nombre del museo o utilice el código plus 6WGX+QJV, Al-Farabi Avenue.
+Los fines de semana suele haber más gente entre las 12 p. m. y las 8 p. m., y los días laborables a partir de las 2 p. m. Los momentos tranquilos son:
 
-Por la avenida también circulan autobuses urbanos. La aplicación 2GIS, que muestra las paradas en tiempo real, es la herramienta más fiable para planificar trayectos en Almaty. En la hora punta de la tarde el tráfico en la avenida se vuelve muy denso, así que, si sale del centro hacia las 6 p. m., cuente con más tiempo de trayecto o salga un poco más tarde.
+- **las 11 a. m.**, cualquier día de apertura
+- **antes de las 2 p. m.**, de martes a viernes
 
-## La ventaja de cerrar a las 9 p. m.
+## Cómo llegar
 
-Lo mejor del horario de este museo es su cierre tardío. En Almaty, las jornadas suelen dedicarse a las excursiones a la montaña, ya sea a Medeu, Shymbulak o Kok-Tobe, y se aprovechan todas las horas de luz. Con un museo abierto hasta las 9 p. m., ambos planes caben en un mismo día.
+La dirección es avenida Al-Farabi 28, en la esquina con la avenida Nazarbayev, al sur de la ciudad. La entrada principal está en el lado de Nazarbayev.
 
-Si llega en la última o en las dos últimas horas, además, evitará el momento de mayor afluencia de los fines de semana, que suele ir de las 12 p. m. a las 8 p. m. Un sábado o un domingo, entrar después de las 8 p. m. le permitirá disfrutar de una última hora más tranquila en las salas. Procure no llegar demasiado justo, porque es habitual que el personal empiece a desalojar las salas poco antes del cierre.
+- **Autobús:** el 2 y el 48 paran en «Nazarbayev/Al-Farabi», en la avenida Nazarbayev; el 63, el 86 y el 127, en «Zheltoksan», en la avenida Al-Farabi.
+- **Taxi:** escriba el nombre del museo en Yandex Go y compruebe que la dirección sea la avenida Al-Farabi. En la misma búsqueda aparece el Museo Estatal de Arte A. Kasteyev, la colección pública más antigua, que está en otra parte de la ciudad.
+- **Metro:** la estación más cercana es Abay, a unos 2 km hacia el norte.
 
-Este es el horario que figura actualmente en Google, pero los museos suelen modificarlo en días festivos y según la temporada. En la web oficial puede consultar el horario de este mes. Con el horario actual hay una norma que no cambia: **los lunes está cerrado**. No organice un lunes en torno a esta visita.
+La avenida Al-Farabi se atasca en la hora punta de la tarde. Si su entrada es para las 6 p. m., salga con tiempo.
 
-## Cómo evitar las aglomeraciones del fin de semana
+## Antes de entrar
 
-En este museo, elegir bien la hora es lo más importante. Los fines de semana, entre las 12 p. m. y las 8 p. m., las salas se llenan y la taquilla va más lenta. Evite presentarse un sábado a mediodía y elija mejor una de estas opciones:
-
-- **A las 11 a. m. en punto** el fin de semana, antes de que empiece a llegar el público del mediodía
-- **Después de las 8 p. m.** el sábado o el domingo, para aprovechar la última hora
-- **Cualquier día laborable de martes a viernes**, cuando no hay que lidiar con la afluencia del fin de semana
-
-En Almaty pagar es sencillo: las tarjetas bancarias se aceptan casi en todas partes y muchos vecinos pagan con los códigos QR de la aplicación Kaspi. Consulte el precio actual de las entradas y los posibles días de acceso gratuito o reducido en la web oficial del museo o en la taquilla, en lugar de fiarse de cifras antiguas publicadas en internet.
-
-Los museos de Almaty suelen disponer de guardarropa (*garderob*), y es posible que el personal le pida dejar allí el abrigo grueso o las bolsas grandes, sobre todo en invierno. Las normas sobre fotografía pueden variar de una exposición a otra, así que, antes de sacar el móvil, fíjese en los carteles de cada sala.
-
-## El idioma en la taquilla
-
-En Almaty se habla a diario kazajo y ruso. Saber unas pocas palabras de ruso resulta útil en cualquier rincón de la ciudad, y en la taquilla un simple *zdravstvuyte* (hola) o *spasibo* (gracias) se agradece mucho.
-
-Los espacios culturales más recientes de la ciudad suelen rotular sus exposiciones en inglés, además de en kazajo y ruso, aunque la información en inglés varía según la muestra. Si desea profundizar en el contexto, pregunte en la taquilla si durante su visita se ofrecen visitas guiadas o audioguía en inglés.
+- Los bolsos de más de 35 × 25 × 15 cm se dejan en el guardarropa.
+- Puede hacer fotos para uso personal, salvo que un cartel de la sala indique lo contrario.
+- Los menores de 12 años deben ir acompañados de un adulto.
+- La guía multimedia se abre gratis en su propio móvil con el código QR de la taquilla. Lleve auriculares.
+- Cafe Alma, la cafetería del museo, abre de 10 a. m. a 9 p. m., de modo que puede cenar cuando cierran las salas.
 
 ## Cómo encajarlo en un día en Almaty
 
-La avenida Al-Farabi es un buen punto de partida para pasar la tarde. Abundan los centros comerciales, cafeterías y restaurantes, así que podrá comer o cenar antes o después de la visita sin atravesar la ciudad. Por eso, el museo es también una buena alternativa cuando la lluvia o la nieve dan al traste con los planes de montaña.
-
-Le proponemos tres maneras de combinarlo:
-
-- **Primero la montaña, después el arte.** Pase el día en Medeu o Shymbulak y, al bajar, diríjase a la avenida Al-Farabi para una visita a última hora.
-- **Dos museos, dos miradas.** Visite el Museo Estatal de Arte Kasteyev para conocer sus colecciones clásicas y de la época soviética, y venga después aquí a ver la obra más reciente.
-- **Atardecer en Kok-Tobe y después, las salas del museo.** Consulte ese mismo día ambos horarios, ya que los del teleférico y los del museo cambian según la temporada.
-
-Si solo dispone de una tarde libre en Almaty, dedicar un par de horas a este museo es una excelente manera de aprovecharla.
+- **Dos museos a pie.** El Museo Central Estatal queda 1 km al norte, a unos 15 minutos andando. Empiece allí a las 9 a. m., almuerce y esté aquí antes de las 2 p. m. Aquel cierra los martes y este los lunes, así que lo mejor es ir de miércoles a viernes.
+- **Después de la montaña.** Si baja de Shymbulak a media tarde, reserve entrada para las 5 p. m.
+- **Antes de Kok-Tobe.** La estación inferior del teleférico está a 2 km, en la avenida Dostyk. Vea primero el museo y suba después a contemplar las luces de la ciudad.

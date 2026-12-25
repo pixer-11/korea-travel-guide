@@ -1,78 +1,59 @@
 ---
 lang: es
 slug: almaty-cafe-apa-katya-gorelnik-visit-center
-srcHash: 'b075eb5f4399'
+srcHash: '587cbb332fe4'
 title: 'Cafe Apa Katya: guía de viaje de Almaty (4.6★)'
-description: En el centro de visitantes de Gorelnik (Gorelnik Visit Center), en Kerey Zhanibek Khandar 443, junto a la carretera que sube de Almaty a Medeu, el Cafe Apa Katya es una parada de precio medio para desayunar o entrar en calor antes de adentrarse en la garganta de Gorelnik. 4.6★ (435 reseñas). Opiniones de los visitantes, horarios y consejos.
-quickAnswer: En el centro de visitantes de Gorelnik (Gorelnik Visit Center), en Kerey Zhanibek Khandar 443, junto a la carretera que sube de Almaty a Medeu, el Cafe Apa Katya es una parada de precio medio para desayunar o entrar en calor antes de adentrarse en la garganta de Gorelnik. Abre todos los días de 7am–10pm. Entre semana, las horas más tranquilas son de 7am–8am y de 6pm–10pm. Los fines de semana conviene evitar la franja de 8am a 7pm, cuando lo llenan los excursionistas.
+description: El Cafe Apa Katya es la cafetería de montaña del centro de visitantes de Gorelnik, unos 2 km más arriba de la pista de Medeu, en las afueras de Almaty. La carretera está cerrada hasta finales de marzo de 2028, así que se sube a pie por la Senda de los Estudiantes. 4.6★ (435 reseñas). Opiniones de los visitantes, horarios y consejos.
+quickAnswer: El Cafe Apa Katya es la cafetería del centro de visitantes de Gorelnik, en las montañas, unos 2 km más arriba de la pista de Medeu, en las afueras de Almaty. Sirve desayunos, sándwiches y, los fines de semana, plov, con mesas al aire libre frente a las cumbres. La carretera está cerrada a coches y peatones hasta finales de marzo de 2028, de modo que se llega a pie por la Senda de los Estudiantes, que empieza en la última parada de los autobuses 12 y 21. Llame al +7 701 710 9559 antes de salir.
 faq:
   - q: ¿Dónde se encuentra exactamente el Cafe Apa Katya?
-    a: Está dentro del centro de visitantes de Gorelnik (Gorelnik Visit Center), en Kerey Zhanibek Khandar 443. Esta carretera, antes llamada calle Gornaya, sube desde Almaty hacia Medeu y Shymbulak. El café se halla a la entrada de la garganta de Gorelnik, en el Parque Nacional Ile-Alatau.
+    a: En el centro de visitantes de Gorelnik, en Kerey-Zhanibek Khandar 443, unos 2 km garganta arriba desde la pista de Medeu, camino de Shymbulak. Queda por encima de la presa de Medeu, no en el lado de la ciudad.
   - q: ¿Cuál es el momento más tranquilo para ir?
-    a: Entre semana, la mayor calma se da de 7am–8am y de 6pm–10pm. Los fines de semana, la franja tranquila va de 8pm–10pm. Conviene evitar los fines de semana entre las 8am y las 7pm, el periodo de más afluencia.
+    a: Entre semana, de 7am–8am y a partir de las 6pm. Mientras la carretera siga cerrada, lo más práctico es una mañana entre semana, porque conviene caminar con luz. Los fines de semana hay mucha gente de 8am a 7pm.
   - q: ¿Cuál es el horario?
-    a: Abre todos los días de 7am–10pm. Como el horario puede cambiar, es recomendable consultar su ficha de Google antes de ir.
+    a: Abre todos los días a las 7am; la hora de cierre figura como las 9pm o las 10pm, según dónde se consulte. Mientras la carretera esté cerrada, llame antes si piensa llegar muy temprano o muy tarde.
   - q: ¿Cómo se llega desde el centro de Almaty?
-    a: 'Lo más sencillo es pedir un taxi de Yandex Go a la dirección postal. También sube por la carretera de Medeu el autobús 12: basta con pedir al conductor que pare en Gorelnik.'
+    a: Tome el autobús 12 en la parada situada frente al Hotel Kazajistán, o el 21, hasta la última parada, junto a la presa de Medeu, y suba a pie por la Senda de los Estudiantes hasta el centro de visitantes. En taxi solo se puede llegar hasta Medeu. Calcule hasta dos horas de subida desde la parada.
   - q: ¿Qué se puede visitar en los alrededores?
-    a: Por esta zona arranca el sendero que lleva a la cascada de Gorelnik. Más arriba, por la misma carretera, se encuentran la pista de patinaje de Medeu y la estación de esquí de Shymbulak, con su teleférico.
+    a: Justo al lado están la fuente termal de Gorelnik y la garganta, con sus dos cascadas. Shymbulak es una excursión aparte, en telecabina desde Medeu.
 ---
 
-## Una mesa a las puertas de la garganta
+## El nombre de una maestra
 
-Almaty se va empinando a medida que se acerca a las montañas. Cuando la cuadrícula urbana cede el paso a la carretera de Medeu, los bloques de viviendas ya se han convertido en abetos y el río corre ruidoso junto al asfalto. Justo en ese punto de transición, dentro del centro de visitantes de Gorelnik (Gorelnik Visit Center), en Kerey Zhanibek Khandar 443, se encuentra el Cafe Apa Katya.
+Apa Katya existió de verdad: fue una maestra que dio clase a miles de niños y era conocida por lo bien que cocinaba. La cafetería que lleva su nombre pertenece al centro de visitantes de Gorelnik, un pequeño refugio de montaña situado unos 2 km más arriba de la pista de Medeu, camino de Shymbulak. La gente viene a comer antes o después de caminar, con las cumbres delante.
 
-Su nombre combina dos idiomas. En kazajo, *apa* designa a la hermana mayor o a la tía, mientras que Katya es un nombre ruso muy familiar. Resulta un nombre muy apropiado para un café situado en una carretera por la que pasan por igual familias de la ciudad, senderistas de fin de semana y viajeros extranjeros.
+## Compruebe primero la carretera
 
-## Para qué sirve la parada de Gorelnik
+En diciembre de 2026 no se puede llegar en coche, y tampoco se puede subir a pie por la carretera. El tramo de Medeu a Shymbulak está cerrado por obras a coches y peatones del 1 de octubre de 2026 al 31 de marzo de 2028. Quienes suben caminando usan la **Senda de los Estudiantes** (*Studencheskaya tropa*), que empieza en la última parada de los autobuses 12 y 21, junto a la presa de Medeu, y termina en el centro de visitantes.
 
-Gorelnik es una de las gargantas laterales del valle del Malaya Almatinka, dentro del Parque Nacional Ile-Alatau. El centro de visitantes existe precisamente para orientar a quienes se adentran en ella. En el café, por su parte, uno puede sentarse antes o después de la caminata, que es justo cuando más se agradecen una silla y un plato caliente.
+- Es un camino de tierra con tramos empinados, así que lleve botas de montaña o zapatillas con buen agarre.
+- Calcule hasta dos horas de subida.
+- En invierno, salga por la mañana y vuelva a la parada del autobús antes de que anochezca.
+- Llame al centro de visitantes antes de salir (+7 701 710 9559). En octubre de 2026 la zona quedó cerrada por completo durante cuatro días mientras se instalaban tubos de drenaje bajo la carretera.
 
-La mayoría de la gente se detiene aquí porque en esta zona arranca el sendero hacia la cascada de Gorelnik. Lo ideal es usar el café como campamento base:
+## Qué se come
 
-- Coma algo antes de empezar a subir, cuando a esta altitud el aire de la mañana todavía es frío.
-- Al bajar, vuelva para tomar un té y algo contundente.
-- Refúgiese aquí mientras pasa un chubasco, porque en la montaña el tiempo cambia muy deprisa.
+La carta está pensada para quien lleva al aire libre desde temprano: huevos, gachas, tortitas de queso (*syrniki*), sándwiches y ensaladas, con té caliente, café y zumos naturales. Los fines de semana se prepara plov. Es un sitio de montaña, así que los precios son más altos que en la ciudad. Se puede pagar con tarjeta o en efectivo.
 
-## Cómo elegir la hora
+La mayoría de las mesas están fuera. Hay además un rincón con pufs, un brasero, wifi, aseos y un vestuario.
 
-Aquí el momento de la visita importa más que en cualquier café de la ciudad. Entre semana, la mayor tranquilidad se da de 7am a 8am, nada más abrir, y de nuevo desde las 6pm hasta el cierre, a las 10pm. Esa primera franja es perfecta para los senderistas que quieren desayunar y ponerse en camino antes de que apriete el calor.
+## Qué más hay en Gorelnik
 
-El fin de semana es otra historia. Los sábados y domingos, cuando medio Almaty se marcha a la montaña y las mesas se llenan, es mejor no llegar entre las 8am y las 7pm. Si no le queda más remedio que ir en fin de semana, hágalo entre las 8pm y las 10pm, cuando los caminantes ya han vuelto a casa.
+- **El mirador** está cerca de la cafetería, al final de un caminito de grava.
+- **La fuente termal**, junto al centro, tiene pequeñas pozas, vestuarios y un cenador con mesa.
+- **La garganta** tiene dos cascadas y un sendero de dificultad media. No hay cobertura y algún visitante ha hablado de un alud, así que en invierno y a principios de primavera pregunte en el centro de visitantes antes de entrar.
 
-Por ahora mantiene el mismo horario todos los días de la semana, de 7am–10pm. Como puede variar, conviene consultar su ficha de Google antes de desplazarse expresamente.
+## Cuándo ir
 
-## Cómo subir por la carretera de Medeu
+La cafetería abre todos los días a las 7am, y la hora de cierre figura en unos sitios como las 9pm y en otros como las 10pm. Según la previsión, lo más tranquilo es entre semana de 7am–8am y a partir de las 6pm, mientras que los fines de semana hay mucha gente de 8am a 7pm. Con la carretera cerrada, lo mejor es una mañana entre semana: se sube con luz y se baja sin prisas.
 
-La mayoría de la gente sigue llamando a Kerey Zhanibek Khandar por su antiguo nombre, Gornaya. Esta calle sale de la ciudad y asciende hacia la pista de patinaje de Medeu y Shymbulak. Gorelnik queda a mitad de camino, de modo que cualquier ruta hacia Medeu pasa por delante de la puerta.
+Los fines de semana de buen tiempo, los autobuses de Medeu van llenos, por la mañana hacia arriba y al atardecer hacia abajo. No admiten efectivo: pague con la tarjeta Onay o con su aplicación.
 
-- **Taxi:** en Almaty lo habitual es recurrir a Yandex Go. Para que la ubicación sea exacta, introduzca la dirección postal en lugar de «Apa Katya».
-- **Autobús:** la línea 12 sube desde la ciudad por la carretera de Medeu. Pida al conductor que pare en Gorelnik y esté atento al centro de visitantes, que queda al borde de la carretera.
-- **Coche:** los fines de semana de buen tiempo la carretera se congestiona, y las dificultades para aparcar coinciden con las horas de más afluencia del café.
+## Cómo organizar el día
 
-Incluso en verano, la temperatura es bastante más fresca que en el centro de Almaty. Lleve alguna prenda de abrigo que pueda quitarse una vez dentro.
+- **Primero,** tome temprano el autobús 12 en la parada frente al Hotel Kazajistán. El trayecto dura entre 35 y 50 minutos.
+- **Después,** suba por la Senda de los Estudiantes y desayune en Apa Katya.
+- **A continuación,** báñese en la fuente termal o recorra la entrada de la garganta, y baje por el mismo camino.
+- **Si le quedan fuerzas,** suba los 842 escalones de la presa de Medeu para ver el paisaje.
 
-## Pedir y pagar en Apa Katya
-
-En la mayoría de los cafés de Almaty se trabaja en ruso, aunque el kazajo se entiende en todas partes. Con un sencillo «zdravstvuyte» al sentarse y un «schyot, pozhaluysta» para pedir la cuenta, se apañará sin problema. En los locales frecuentados por turistas, el personal suele defenderse algo en inglés, pero para descifrar la carta viene bien llevar una aplicación de traducción en el móvil.
-
-El pago funciona igual que en el resto de la ciudad:
-
-- Las tarjetas bancarias se aceptan en casi todos los cafés de Almaty.
-- Los clientes locales pagan con el móvil mediante Kaspi QR, cuyo código verá junto a la caja.
-- Antes de dejar propina, compruebe si la cuenta incluye un cargo por servicio. Muchos restaurantes de Almaty lo añaden y, en ese caso, no hace falta dejar nada más.
-
-Los precios son moderados, pensados más para los excursionistas de la ciudad que para mochileros con poco presupuesto. La oferta y los precios vigentes figuran en la propia carta. Coma sin prisas: aquí nadie apremia a un grupo de senderistas recién bajados del sendero.
-
-## Cómo combinarlo con el resto del valle
-
-Apa Katya cobra todo su sentido como una parada más dentro de una jornada completa por la garganta. Siguiendo la carretera hacia arriba se llega a Medeu, la pista de patinaje al aire libre situada a gran altitud, y por encima de ella se encuentra la estación de esquí de Shymbulak. El teleférico de Shymbulak sale de la zona de Medeu.
-
-Un itinerario práctico para un día laborable:
-
-- Desayuno en el café nada más abrir, a las 7am.
-- Caminata por la garganta de Gorelnik en dirección a la cascada.
-- Por la tarde, continuación hasta Medeu en taxi o en autobús.
-- Ya de bajada, cena en Apa Katya a partir de las 6pm, cuando está tranquilo.
-
-Aunque se encuentra en una de las carreteras de ocio más transitadas de Almaty, sigue siendo una dirección poco conocida. Quienes paran aquí suelen venir por la garganta, y una comida caliente antes de echarse al sendero es motivo más que suficiente para madrugar.
+La pista de patinaje de Medeu está cerrada por reconstrucción al menos hasta finales de 2027. Shymbulak es una excursión aparte, en telecabina desde Medeu. Lleve algo de abrigo incluso en verano, porque aquí arriba hace entre 5 y 8 °C menos que en la ciudad.

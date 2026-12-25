@@ -39,10 +39,10 @@ faq:
   - q: What is the weather like in Almaty in late February?
     a: It's cold. Sub-zero evenings and snow are typical, and winter smog is common. Concertgoers usually wear layers they can take off inside the warm arena.
   - q: What else can visitors do in Almaty in February?
-    a: Popular winter options are skating at Medeu, skiing at Shymbulak, the cable car up Kok-Tobe, the Green Bazaar, and Ascension Cathedral in Panfilov Park.
+    a: Popular winter options are skiing at Shymbulak, the cable car up Kok-Tobe, the Green Bazaar, and Ascension Cathedral in Panfilov Park. The Medeu skating rink is closed for rebuilding.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-25'
 ---
 
 A rapper from Pavlodar, a steppe city on the Irtysh, became one of the most recognisable voices in Russian-language hip-hop. Now there is a February night in Almaty with his name on an arena. For fans across Kazakhstan, that is the whole story in one sentence.
@@ -100,7 +100,7 @@ Most of the crowd will be in their twenties and thirties, the generation that gr
 
 Travellers coming for the concert often add a winter day or two in the city. February is still ski season:
 
-- **Medeu:** the high-altitude outdoor skating rink in the gorge above the city
+- **Medeu:** the gorge above the city with its dam and 842 steps; the famous skating rink is closed for rebuilding until at least the end of 2027
 - **Shymbulak:** the ski resort further up the same valley, reached by gondola from Medeu
 - **Kok-Tobe:** the hilltop park reached by cable car from near the centre, with views over the city when the haze lifts
 - **Green Bazaar (Zelyony Bazaar):** the covered market for dried fruit, nuts, *kurt* (dried cheese balls) and horse-meat sausage

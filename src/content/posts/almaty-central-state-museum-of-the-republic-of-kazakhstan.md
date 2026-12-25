@@ -21,26 +21,18 @@ gallery:
     license: "foursquare"
     source: "https://foursquare.com/v/6a141a6b8379f84a7e234e7d"
 place:
-  id: "ChIJH-WXHONugzgRqRb1UoeGy_4"
-  name: "Central State Museum of the Republic of Kazakhstan"
-  address: "Samal-1, 44, Almaty 050059, Kazakhstan"
+  id: ChIJH-WXHONugzgRqRb1UoeGy_4
+  name: Central State Museum of the Republic of Kazakhstan
+  address: Samal-1, 44, Almaty 050059, Kazakhstan
   rating: 4.3
   userRatingsTotal: 3729
-  googleMapsUrl: "https://maps.google.com/?cid=18359916221676459689&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=18359916221676459689&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 43.2359413
   lng: 76.95074269999999
-  phone: "+7 7272 64 26 80"
-  openingHours:
-    - "Monday: 9:00 AM – 6:00 PM"
-    - "Tuesday: Closed"
-    - "Wednesday: 9:00 AM – 6:00 PM"
-    - "Thursday: 9:00 AM – 6:00 PM"
-    - "Friday: 9:00 AM – 6:00 PM"
-    - "Saturday: 9:00 AM – 6:00 PM"
-    - "Sunday: 9:00 AM – 6:00 PM"
+  phone: +7 7272 64 26 80
   busyness:
-    updated: 2026-12-23
+    updated: 2026-12-23T00:00:00.000Z
     weekdayBusy:
       - 11
       - 12
@@ -57,24 +49,34 @@ place:
       - 15
       - 16
       - 17
-    venueId: "ven_345f7947656f553162527152677a67754e4f4858572d484a496843"
+    venueId: ven_345f7947656f553162527152677a67754e4f4858572d484a496843
+  openingHours:
+    - 'Monday: 9:00 AM – 6:00 PM'
+    - 'Tuesday: Closed'
+    - 'Wednesday: 9:00 AM – 6:00 PM'
+    - 'Thursday: 9:00 AM – 6:00 PM'
+    - 'Friday: 9:00 AM – 6:00 PM'
+    - 'Saturday: 9:00 AM – 6:00 PM'
+    - 'Sunday: 9:00 AM – 6:00 PM'
+  hoursSource: https://csmrk.kz/
 tags:
   - "almaty"
   - "hidden gem"
-quickAnswer: "The Central State Museum of the Republic of Kazakhstan sits at Samal-1, 44 in Almaty, a short walk uphill from Republic Square. It is the country's broadest single sweep of history, from Saka gold and steppe archaeology to yurts and the independence era. Allow 2–3 hours. It is currently closed on Tuesdays, and on weekends it is best to arrive before 11am, because 11am–6pm is when it usually gets busiest."
+quickAnswer: The Central State Museum of the Republic of Kazakhstan sits at Samal-1, 44 in Almaty, a short walk uphill from Republic Square. It is the country's broadest single sweep of history, from Saka gold and steppe archaeology to yurts and the independence era. Allow 2–3 hours. It is closed on Tuesdays, and on weekends it is best to arrive before 11am, because 11am–6pm is when it usually gets busiest.
 faq:
-  - q: "When is the quietest time to visit?"
-    a: "Weekends are usually busiest from 11am to 6pm, so avoid that window. If you can only come on a Saturday or Sunday, arrive close to the 9am opening."
-  - q: "Which day is the museum closed?"
-    a: "At the moment it is closed on Tuesdays and open 9am–6pm on the other days. Hours can change with holidays, so check the official listing before you go."
-  - q: "How long should I spend there?"
-    a: "Allow 2–3 hours to cover every hall in order. About 90 minutes is enough if you focus on the archaeology hall (Golden Man) and the ethnography hall (the furnished yurt)."
-  - q: "How do I get to the Central State Museum in Almaty?"
-    a: "Take a Yandex Go taxi to Samal-1, 44, or walk uphill from Republic Square and the Independence Monument."
-  - q: "Are the exhibits labelled in English?"
-    a: "Labels are mainly in Kazakh and Russian, and English coverage varies between halls. A translation app with camera mode is very useful, especially in the Soviet and modern history sections."
+  - q: When is the quietest time to visit?
+    a: Weekends are usually busiest from 11am to 6pm, so avoid that window. If you can only come on a Saturday or Sunday, arrive close to the 9am opening.
+  - q: Which day is the museum closed?
+    a: It is closed on Tuesdays and open 9am–6pm on the other days. The ticket desk closes at 5:30pm. Hours can change on public holidays.
+  - q: How long should I spend there?
+    a: Allow 2–3 hours to cover every hall in order. About 90 minutes is enough if you focus on the archaeology hall (Golden Man) and the ethnography hall (the furnished yurt).
+  - q: How do I get to the Central State Museum in Almaty?
+    a: Take a Yandex Go taxi to Samal-1, 44, or walk uphill from Republic Square and the Independence Monument.
+  - q: Are the exhibits labelled in English?
+    a: Labels are mainly in Kazakh and Russian, and English coverage varies between halls. A translation app with camera mode is very useful, especially in the Soviet and modern history sections.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-25'
 ---
 
 A pale, boxy Soviet-era block, crowned with a blue dome and patterned in Kazakh ornament. That is your landmark in the Samal-1 microdistrict, set back from the traffic above Republic Square. Inside, the building takes you from Bronze Age burial finds through nomad felt and silver to the flags and documents of an independent state. It covers the whole arc of a country you may only have known as a blank space on the map.
@@ -109,7 +111,7 @@ Budget 2–3 hours for a proper look, or about 90 minutes if you go straight for
 
 ## Tuesdays and the weekend crunch
 
-The schedule has one trap: at the moment the museum is closed on Tuesdays. On every other day it currently runs 9am–6pm, but museum hours can change with holidays and seasons. Check the official listing before you set out.
+The schedule has one trap: this museum is closed on Tuesdays, while the city's art museums take Mondays off. On every other day it is open 9am–6pm, and the ticket desk closes at 5:30pm. Hours can change on public holidays.
 
 On weekends, try not to arrive after 11am. From 11am to 6pm is usually the busiest stretch, with families and school groups filling the archaeology hall first.
 

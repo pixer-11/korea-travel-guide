@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: almaty-skryptonite-scriptonite-almaty-concert
-srcHash: '41a1b4c2afab'
+srcHash: '5ae2f4fefcfa'
 title: 'Concierto de Skryptonite (Scriptonite) en Almaty: fechas, entradas y recinto (Almaty)'
 description: El concierto de Skryptonite (Scriptonite) en Almaty es el 21 de febrero de 2027, en el Almaty Arena del distrito de Alatau.
 quickAnswer: El concierto de Skryptonite (Scriptonite) en Almaty es el 21 de febrero de 2027, en el Almaty Arena del distrito de Alatau. Forma parte de los conciertos con los que el rapero regresa a los escenarios de Kazajistán tras una larga pausa. Las entradas y los detalles del evento se publican en kino.kz.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Qué tiempo hace en Almaty a finales de febrero?
     a: Hace frío. Lo habitual son noches bajo cero y nieve, y la contaminación invernal es frecuente. El público suele vestirse con varias capas para poder quitárselas dentro del pabellón, donde hace calor.
   - q: ¿Qué más se puede hacer en Almaty en febrero?
-    a: Entre los planes invernales más populares figuran patinar en Medeu, esquiar en Shymbulak, subir en teleférico a Kok-Tobe, recorrer el Bazar Verde y visitar la catedral de la Ascensión, en el parque Panfilov.
+    a: Entre los planes invernales más populares figuran esquiar en Shymbulak, subir en teleférico a Kok-Tobe, recorrer el Bazar Verde y visitar la catedral de la Ascensión, en el parque Panfilov. La pista de patinaje de Medeu está cerrada por obras.
 ---
 
 Nacido en Pavlodar, una ciudad esteparia a orillas del Irtish, este rapero llegó a convertirse en una de las voces más reconocibles del hip-hop en lengua rusa. Ahora su nombre ocupa el cartel de un pabellón de Almaty durante una noche de febrero. Para sus seguidores de todo Kazajistán, no hace falta decir más.
@@ -73,7 +73,7 @@ El grueso del público ronda los veinte y los treinta años: la generación que 
 
 Muchos de quienes viajan para el concierto aprovechan para pasar uno o dos días de invierno en la ciudad. En febrero todavía es temporada de esquí:
 
-- **Medeu:** la pista de patinaje al aire libre, situada a gran altitud en el desfiladero que se abre sobre la ciudad
+- **Medeu:** el desfiladero que se abre sobre la ciudad, con su presa y sus 842 escalones; la famosa pista de patinaje está cerrada por reconstrucción al menos hasta finales de 2027
 - **Shymbulak:** la estación de esquí que se encuentra más arriba en el mismo valle, a la que se sube en telecabina desde Medeu
 - **Kok-Tobe:** el parque en lo alto de una colina, accesible en teleférico desde las inmediaciones del centro, con vistas sobre la ciudad cuando se disipa la neblina
 - **Bazar Verde (Zelyony Bazaar):** el mercado cubierto donde se venden frutos secos, fruta deshidratada, *kurt* (bolitas de queso seco) y embutido de carne de caballo

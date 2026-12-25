@@ -1,6 +1,6 @@
 ---
 title: "Cafe Apa Katya: Almaty Travel Guide (4.6★)"
-description: "Cafe Apa Katya sits inside the Gorelnik Visit Center at Kerey Zhanibek Khandar 443, on the road from Almaty up to Medeu, and works as a mid-range breakfast or warm-up stop for anyone heading into the Gorelnik gorge. 4.6★ (435 reviews). What visitors say, hours, and tips."
+description: Cafe Apa Katya is the mountain café of the Gorelnik visitor centre, about 2 km above the Medeu rink outside Almaty. The road is closed until the end of March 2028, so you walk up by the Student Trail. 4.6★ (435 reviews). What visitors say, hours, and tips.
 country: "Kazakhstan"
 region: "Almaty"
 category: "trendy"
@@ -21,27 +21,28 @@ gallery:
     license: "foursquare"
     source: "https://foursquare.com/v/6028edcf7fbd223e5a79b978"
 place:
-  id: "ChIJ0ZBSh717gzgRm1QV1Ibfm-k"
-  name: "Cafe Apa Katya / Gorelnik Visit Center"
-  address: "Керей Жанибек хандар 443, Almaty, Kazakhstan"
+  id: ChIJ0ZBSh717gzgRm1QV1Ibfm-k
+  name: Cafe Apa Katya / Gorelnik Visit Center
+  address: Kerey-Zhanibek Khandar 443, Almaty, Kazakhstan
+  addressSource: https://sxodim.com/almaty/place/visit-tsentr-gorelnik
   rating: 4.6
   userRatingsTotal: 435
   priceLevel: 2
-  googleMapsUrl: "https://maps.google.com/?cid=16833293802404140187&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=16833293802404140187&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 43.141848499999995
   lng: 77.065784
-  phone: "+7 701 710 9559"
+  phone: +7 701 710 9559
   openingHours:
-    - "Monday: 7:00 AM – 10:00 PM"
-    - "Tuesday: 7:00 AM – 10:00 PM"
-    - "Wednesday: 7:00 AM – 10:00 PM"
-    - "Thursday: 7:00 AM – 10:00 PM"
-    - "Friday: 7:00 AM – 10:00 PM"
-    - "Saturday: 7:00 AM – 10:00 PM"
-    - "Sunday: 7:00 AM – 10:00 PM"
+    - 'Monday: 7:00 AM – 10:00 PM'
+    - 'Tuesday: 7:00 AM – 10:00 PM'
+    - 'Wednesday: 7:00 AM – 10:00 PM'
+    - 'Thursday: 7:00 AM – 10:00 PM'
+    - 'Friday: 7:00 AM – 10:00 PM'
+    - 'Saturday: 7:00 AM – 10:00 PM'
+    - 'Sunday: 7:00 AM – 10:00 PM'
   busyness:
-    updated: 2026-12-24
+    updated: 2026-12-24T00:00:00.000Z
     weekdayQuiet:
       - 7
       - 18
@@ -63,82 +64,63 @@ place:
       - 16
       - 17
       - 18
-    venueId: "ven_6b2d6d666249315651316d52677a673731376853425a304a496843"
+    venueId: ven_6b2d6d666249315651316d52677a673731376853425a304a496843
 tags:
   - "almaty"
   - "trendy cafe"
-quickAnswer: Cafe Apa Katya sits inside the Gorelnik Visit Center at Kerey Zhanibek Khandar 443, on the road from Almaty up to Medeu, and works as a mid-range breakfast or warm-up stop for anyone heading into the Gorelnik gorge. It opens 7am–10pm every day; on weekdays it's quietest 7am–8am and 6pm–10pm. Try not to come between 8am and 7pm on weekends, when the hiking crowd fills it.
+quickAnswer: Cafe Apa Katya is the café of the Gorelnik visitor centre, in the mountains about 2 km above the Medeu rink outside Almaty. It serves breakfasts, sandwiches and, at weekends, plov, with outdoor seats facing the peaks. The road is closed to cars and walkers until the end of March 2028, so you reach it on foot by the Student Trail, which starts at the last stop of buses 12 and 21. Phone +7 701 710 9559 before you set out.
 faq:
   - q: Where exactly is Cafe Apa Katya?
-    a: It is inside the Gorelnik Visit Center at Kerey Zhanibek Khandar 443, on the road (formerly Gornaya Street) that climbs from Almaty toward Medeu and Shymbulak. It sits at the Gorelnik gorge in Ile-Alatau National Park.
+    a: It is at the Gorelnik visitor centre, Kerey-Zhanibek Khandar 443, about 2 km up the gorge from the Medeu rink on the way to Shymbulak. That is above the Medeu dam, not on the city side of it.
   - q: When is the quietest time to visit?
-    a: On weekdays it's calmest 7am–8am and 6pm–10pm. On weekends the quiet window is 8pm–10pm. Avoid weekends between 8am and 7pm, which is the busiest stretch.
+    a: On weekdays, from 7am to 8am and after 6pm. While the road is closed, a weekday morning is the practical choice, because you want daylight for the walk. Weekends are busy from 8am to 7pm.
   - q: What are the opening hours?
-    a: It's open 7am–10pm every day. Hours can change, so check the Google listing before you go.
+    a: The café is listed as open from 7am every day, until 9pm or 10pm depending on where you look. While the road is closed, phone ahead if you plan to arrive early or late.
   - q: How do I get there from central Almaty?
-    a: A Yandex Go taxi to the street address is easiest. Bus 12 also runs up the Medeu road; ask to get off at Gorelnik.
+    a: Take bus 12 from the stop opposite Hotel Kazakhstan, or bus 21, to the last stop by the Medeu dam, then walk up the Student Trail to the visitor centre. A taxi can take you only as far as Medeu. Allow up to two hours for the climb from the bus stop.
   - q: What can I combine it with nearby?
-    a: The trail toward the Gorelnik waterfall starts in this area. Further up the same road are the Medeu skating rink and the Shymbulak ski resort with its cable car.
+    a: The Gorelnik hot spring and the gorge with its two waterfalls are right beside it. Shymbulak is a separate outing, by gondola from Medeu.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-25'
 ---
 
-## A table at the edge of the gorge
+## Named after a teacher
 
-Almaty tilts uphill toward the mountains. By the time the city's grid gives way to the Medeu road, apartment blocks have turned into spruce and the river runs loud beside the asphalt. Cafe Apa Katya sits at that hinge point, inside the Gorelnik Visit Center at Kerey Zhanibek Khandar 443.
+Apa Katya was a real person: a schoolteacher who taught thousands of children and was known for her cooking. The café that carries her name belongs to the Gorelnik visitor centre, a small mountain base about 2 km above the Medeu rink, on the way to Shymbulak. People come here to eat before or after a walk, with the peaks in front of them.
 
-The name mixes two languages. *Apa* is the Kazakh word for an older sister or auntie, and Katya is a familiar Russian name. It makes a fitting name for a café on a road that local families, weekend hikers and visitors from abroad all share.
+## Check the road first
 
-## What the Gorelnik stop is for
+As of December 2026 you can't drive here, and you can't walk up the road either. The stretch from Medeu to Shymbulak is closed to cars and pedestrians from 1 October 2026 to 31 March 2028 for road works. Walkers use the **Student Trail** (*Studencheskaya tropa*) instead. It starts at the last stop of buses 12 and 21, by the Medeu dam, and comes out at the visitor centre.
 
-Gorelnik is one of the side gorges off the Malaya Almatinka valley, inside Ile-Alatau National Park. The visit centre exists to orient people heading into it. The café gives you somewhere to sit before or after the walk, which is exactly when you want hot food and a chair.
+- It is an earth path with steep sections, so wear hiking shoes or trainers with grip.
+- Allow up to two hours for the climb.
+- In winter, start in the morning and be back at the bus stop before dark.
+- Phone the visitor centre before you leave (+7 701 710 9559). In October 2026 the area was shut completely for four days while drainage pipes were laid under the road.
 
-The trail toward the Gorelnik waterfall starts in this area, and it's the reason most people pull over here. Treat the café as base camp:
+## What's on the table
 
-- Eat before you climb, when the morning air is cold at this altitude.
-- Come back down for tea and something filling.
-- Use it to wait out a passing shower; mountain weather moves fast here.
+The menu suits people who have been outdoors since early: eggs, porridge, cheese pancakes (*syrniki*), sandwiches and salads, with hot tea, coffee and fresh juice. Plov is cooked at weekends. You are up a mountain, so prices are higher than in town. Cards and cash are both accepted.
 
-## Picking your hour
+Most of the seats are outside. There is also a lounge corner with beanbags, a fire bowl, Wi-Fi, toilets and a changing room.
 
-Timing matters more here than at a city café. It's calmest on weekdays between 7am and 8am, right at opening, and again from 6pm until the 10pm close. That early slot suits hikers who want breakfast and the trail before the day warms up.
+## What else is at Gorelnik
 
-Weekends are a different story. Try not to arrive between 8am and 7pm on Saturday or Sunday; that's when Almaty heads for the hills and tables fill. If the weekend is your only option, come between 8pm and 10pm, after the walkers have driven home.
+- **The viewing platform** is close to the café, along a gravel path.
+- **The hot spring** beside the base has small pools, changing cabins and a pavilion with a table.
+- **The gorge** has two waterfalls and a moderately hard trail. There is no phone signal, and visitors have reported an avalanche there, so in winter and early spring ask at the visitor centre before you go in.
 
-Currently it keeps the same 7am–10pm hours every day of the week. Hours can change, so check its Google listing before a special trip.
+## When to come
 
-## Getting up the Medeu road
+The café opens at 7am every day. Closing time is given as 9pm in some places and 10pm in others. The forecast shows weekdays from 7am to 8am and after 6pm as the calmest times, and weekends as busy from 8am to 7pm. While the road is closed, a weekday morning works best: you walk up in daylight and come down without hurrying.
 
-Kerey Zhanibek Khandar is the street most people still know by its old name, Gornaya. It climbs out of the city toward the Medeu skating rink and Shymbulak. Gorelnik sits partway up, so any route to Medeu passes the door.
+On fine weekends the buses to Medeu are packed, going up in the morning and down in the evening. They don't take cash, so pay with an Onay card or its app.
 
-- **Taxi:** Yandex Go is the usual choice in Almaty. Enter the street address rather than "Apa Katya" for a precise pin.
-- **Bus:** route 12 runs from the city up the Medeu road. Ask the driver for Gorelnik and watch for the visit centre on the roadside.
-- **Car:** the road gets crowded on fine weekends, so the parking problem matches the café's busy hours.
+## Making a day of it
 
-Expect it to be noticeably cooler than downtown Almaty, even in summer. Bring a layer you can take off once you're inside.
+- **First,** take an early bus 12 from the stop opposite Hotel Kazakhstan. The ride takes 35–50 minutes.
+- **Then** walk up the Student Trail and have breakfast at Apa Katya.
+- **After that,** soak in the hot spring or see the first part of the gorge, and go down the same way.
+- **If you have energy left,** climb the 842 steps of the Medeu dam for the view.
 
-## Ordering and paying at Apa Katya
-
-Russian is the working language of most Almaty cafés, and Kazakh is widely understood. A simple "zdravstvuyte" when you sit down and "schyot, pozhaluysta" for the bill will carry you through. Staff in tourist-facing spots usually manage some English, but a translation app on your phone helps with the menu.
-
-Payment works like it does in the rest of the city:
-
-- Bank cards are widely accepted in Almaty cafés.
-- Locals pay by phone with Kaspi QR, which you'll see at the till.
-- Check the bill for a service line before tipping. Many Almaty restaurants add one, and if it's there you don't need to add more.
-
-Prices are mid-range, set for city day-trippers rather than backpackers on a budget. The current menu and prices are on the menu itself. Eat at a relaxed pace: nobody here hurries a table of hikers who just came off the trail.
-
-## Pairing it with the rest of the valley
-
-Apa Katya works best as one stop in a longer day up the gorge. Continue up the road and you reach Medeu, the high-altitude outdoor skating rink, with the Shymbulak ski resort above it. The Shymbulak cable car runs up from the Medeu area.
-
-A practical sequence for a weekday:
-
-- Breakfast at the café at opening, 7am.
-- Walk into Gorelnik gorge toward the waterfall.
-- Carry on to Medeu by taxi or bus in the afternoon.
-- Stop back at Apa Katya after 6pm, when it's quiet, for dinner on the way down.
-
-This is still a lesser-known address, even though it's on one of the busiest leisure roads in Almaty. Visitors who stop here usually come for the gorge, and a hot meal before the trail is reason enough to arrive early.
+The Medeu rink is closed for rebuilding until at least the end of 2027. Shymbulak is a separate outing, by gondola from Medeu. Bring a warm layer even in summer, because it is 5–8°C cooler up here than in the city.

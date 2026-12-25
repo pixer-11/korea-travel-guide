@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: almaty-central-state-museum-of-the-republic-of-kazakhstan
-srcHash: 'ebcdf1a6ba33'
+srcHash: '5bb3fef1fe4e'
 title: 'Museo Central Estatal de la República de Kazajistán: guía de viaje de Almaty'
 description: 'A pocos minutos a pie cuesta arriba desde la plaza de la República, en Samal-1, 44 (Almaty), se encuentra el Museo Central Estatal de la República de Kazajistán. Valoración de 4.3★ (3,729 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: 'A pocos minutos a pie cuesta arriba desde la plaza de la República, en Samal-1, 44 (Almaty), se encuentra el Museo Central Estatal de la República de Kazajistán. Ningún otro lugar del país ofrece un recorrido tan amplio por su historia: del oro saka y la arqueología de la estepa a las yurtas y la etapa de la independencia. Calcule entre 2–3 horas de visita. Por ahora cierra los martes. Los fines de semana conviene llegar antes de las 11am, ya que la mayor afluencia suele concentrarse entre las 11am–6pm.'
+quickAnswer: 'A pocos minutos a pie cuesta arriba desde la plaza de la República, en Samal-1, 44 (Almaty), se encuentra el Museo Central Estatal de la República de Kazajistán. Ningún otro lugar del país ofrece un recorrido tan amplio por su historia: del oro saka y la arqueología de la estepa a las yurtas y la etapa de la independencia. Calcule entre 2–3 horas de visita. Cierra los martes. Los fines de semana conviene llegar antes de las 11am, ya que la mayor afluencia suele concentrarse entre las 11am–6pm.'
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
     a: Los fines de semana, la mayor afluencia suele darse entre las 11am y las 6pm, así que conviene evitar esa franja. Si solo puede ir en sábado o domingo, llegue poco después de la apertura, a las 9am.
   - q: ¿Qué día cierra el museo?
-    a: Actualmente cierra los martes; el resto de los días abre de 9am–6pm. Como el horario puede variar en festivos, consulte la información oficial antes de ir.
+    a: Cierra los martes; el resto de los días abre de 9am–6pm. La taquilla cierra a las 5:30pm. El horario puede variar en festivos.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Para recorrer todas las salas en orden, calcule entre 2–3 horas. Si se centra en la sala de arqueología (el Hombre de Oro) y la de etnografía (la yurta amueblada), bastan unos 90 minutos.
   - q: ¿Cómo se llega al Museo Central Estatal de Almaty?
@@ -52,7 +52,7 @@ Para una visita detenida, reserve entre 2–3 horas; si se limita a arqueología
 
 ## Los martes y la aglomeración del fin de semana
 
-El horario esconde una trampa: actualmente el museo cierra los martes. El resto de los días abre, por ahora, de 9am–6pm, aunque los horarios de los museos pueden variar en festivos y según la temporada. Consulte la información oficial antes de salir.
+El horario esconde una trampa: este museo cierra los martes, mientras que los museos de arte de la ciudad descansan los lunes. El resto de los días abre de 9am–6pm, y la taquilla cierra a las 5:30pm. En festivos el horario puede variar.
 
 Los fines de semana, procure no llegar después de las 11am. Entre las 11am y las 6pm suele registrarse la mayor afluencia, y las familias y los grupos escolares llenan primero la sala de arqueología.
 

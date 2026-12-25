@@ -36,9 +36,10 @@ faq:
   - q: Which disciplines are on the programme?
     a: Men's singles, women's singles, pairs and ice dance. Skaters come from the Americas, Asia, Africa and Oceania, and the timetable and results are on isu.org.
   - q: What is Almaty like in February?
-    a: Cold and usually below freezing, often with snow and winter haze in the lower city. Medeu and Shymbulak in the mountains above town are the usual day trips.
+    a: Cold and usually below freezing, often with snow and winter haze in the lower city. Shymbulak, in the mountains above town, is the usual day trip; the Medeu rink on the way is closed for rebuilding.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-25'
 ---
 
 ## Six days of skating at Almaty Arena
@@ -56,9 +57,9 @@ Each discipline has a short programme or rhythm dance, then a free skate. Entrie
 
 ## Why Almaty fits a skating crowd
 
-Almaty treats skating as home ground. Denis Ten, Kazakhstan's 2014 Olympic bronze medallist in men's singles, was born here, and the city still remembers him. Above town sits Medeu, the high-altitude outdoor speed-skating rink in the Zailiysky Alatau foothills. A road and gondola connect it with the Shymbulak ski resort further up.
+Almaty treats skating as home ground. Denis Ten, Kazakhstan's 2014 Olympic bronze medallist in men's singles, was born here, and the city still remembers him. Above town sits Medeu, the high-altitude outdoor speed-skating rink in the Zailiysky Alatau foothills. It is closed for rebuilding until at least the end of 2027, so you can't skate there during the championships, but the gondola beside it still runs up to the Shymbulak ski resort.
 
-In February the city is snowy and usually below freezing, with the mountains white along the southern skyline. Winter inversions often trap haze over the lower city on still days. Fans with free mornings usually head up to Medeu, where the air is clearer.
+In February the city is snowy and usually below freezing, with the mountains white along the southern skyline. Winter inversions often trap haze over the lower city on still days. Fans with a free morning usually head up past Medeu to Shymbulak, where the air is clearer.
 
 ## Reaching the arena and the city
 

@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: almaty-ascension-cathedral
-srcHash: '40e20a929d41'
+srcHash: 'ffbe60ac9670'
 title: 'Catedral de la Ascensión: guía de viaje de Almaty (4.8★)'
 description: En pleno centro de Almaty, dentro del Parque Panfilov, se alza la Catedral de la Ascensión, un templo ortodoxo ruso de madera consagrado en 1907 donde todavía se celebran oficios con regularidad. Con 4.8★ (7,169 reseñas), reunimos aquí las opiniones de los visitantes, los horarios y varios consejos prácticos.
-quickAnswer: En pleno centro de Almaty, dentro del Parque Panfilov, se alza la Catedral de la Ascensión, un templo ortodoxo ruso de madera consagrado en 1907 en el que todavía se celebran oficios con regularidad. Entre el interior y los alrededores del parque bastan 30–45 minutos. Los momentos más tranquilos son de 10am–11am entre semana y de 7am–10am el fin de semana. Conviene evitar la franja de 3pm–6pm del sábado y el domingo, cuando hay más gente.
+quickAnswer: En pleno centro de Almaty, dentro del Parque Panfilov, se alza la Catedral de la Ascensión, un templo ortodoxo ruso de madera consagrado en 1907 en el que todavía se celebran oficios a diario. Entre el interior y los alrededores del parque bastan 30–45 minutos. Abre todos los días, durante todo el día, y cierra media hora después del oficio de la tarde. Lo más tranquilo es ir por la mañana entre semana o antes de las 10am el fin de semana. Conviene evitar la franja de 3pm–6pm del sábado y el domingo, cuando hay más gente.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar la Catedral de la Ascensión?
-    a: Entre semana, la franja más sosegada es de 10am–11am. Solo los lunes cabe añadir la de 4pm–5pm, ya que de martes a viernes la catedral cierra actualmente a las 4pm. El fin de semana lo más tranquilo es de 7am–10am, y el sábado también de 6pm–7pm. Conviene evitar de 3pm–6pm el sábado y el domingo, cuando hay más afluencia.
+    a: Entre semana, hasta las 11am, más o menos; el fin de semana, antes de las 10am. Conviene evitar de 3pm–6pm el sábado y el domingo, cuando hay más afluencia. La catedral abre todos los días, durante todo el día, y cierra media hora después del oficio de la tarde.
   - q: ¿Cómo se llega a la Catedral de la Ascensión de Almaty?
     a: Está dentro del Parque Panfilov, en Gogol St 40в. La parada de metro más cercana es Zhibek Zholy, a unos 10–15 minutos a pie. También puede pedir un taxi a través de Yandex Go, que le dejará en las puertas del parque.
   - q: ¿Hay que respetar alguna norma de vestimenta?
@@ -54,16 +54,16 @@ A pocos minutos a pie encontrará:
 
 Para recorrer la catedral y dar la vuelta al parque, calcule alrededor de una hora.
 
-## Cómo sortear el cierre de las 4pm entre semana
+## Cuándo están abiertas las puertas
 
-El horario tiene una peculiaridad que pilla desprevenido a más de uno. Actualmente, de martes a viernes abre de 10am–4pm, de modo que una visita por la tarde esos días se queda corta. Los lunes, en cambio, cierra más tarde, a las 6pm.
+Aquí hay oficios todos los días, así que la catedral no se rige por un horario de museo. Según la propia catedral, las puertas permanecen abiertas a los visitantes durante todo el día y se cierran media hora después de terminar el oficio de la tarde. En otros sitios verá horas de cierre exactas, incluso las 4pm entre semana; no organice el día en función de ellas.
 
-Los fines de semana el horario es más amplio. Ahora mismo, el sábado abre de 7am–7pm y el domingo de 6am–6pm. Como las horas pueden variar en los días de fiesta religiosa, antes de contar con una visita a última hora conviene consultar el aviso colgado en la entrada.
+Entre un oficio y otro hay más espacio para verla con calma, normalmente desde media mañana hasta última hora de la tarde. En los días de fiesta religiosa cambian los horarios y la iglesia se llena. Si necesita las horas de un día concreto, el servicio de guardia atiende en ruso en el +7 727 351 40 33.
 
-La afluencia prevista se ajusta a ese horario:
+En cuanto a la afluencia, la previsión es esta:
 
-- **Entre semana:** el momento más tranquilo es de 10am–11am, justo al abrir. La otra franja sosegada, de 4pm–5pm, solo sirve los lunes, porque el resto de la semana las puertas se cierran a las 4pm.
-- **Fin de semana:** lo más tranquilo es de 7am–10am. El sábado, la última hora (6pm–7pm) también resulta apacible. El domingo no existe esa opción, porque la catedral cierra a las 6pm.
+- **Entre semana:** el momento más tranquilo es hasta las 11am, más o menos.
+- **Fin de semana:** lo más tranquilo es antes de las 10am.
 - **Mejor evitar:** de 3pm–6pm el sábado y el domingo, la franja de mayor afluencia, cuando los grupos organizados y las familias abarrotan la escalinata.
 
 A primera hora del fin de semana se celebran oficios, algo muy hermoso de presenciar. Eso sí, permanezca de pie y en silencio al fondo.
@@ -84,4 +84,4 @@ Si desea encender una vela, cómprela en el mostrador próximo a la entrada; el 
 
 La catedral se encuentra en Gogol St 40в, dentro del Parque Panfilov, que está delimitado por las calles Gogol, Kunaev, Zenkov y Kazybek Bi. La parada más cercana de la única línea del metro de Almaty es Zhibek Zholy, situada al este, a unos 10–15 minutos a pie por las calles peatonales. Los taxis que se piden a través de Yandex Go le dejarán en las puertas del parque.
 
-Desde la catedral, un corto paseo hacia el norte lleva al Bazar Verde (Zelyony Bazaar), el gran mercado cubierto de la ciudad, con puestos de fruta deshidratada, frutos secos, quesos y carne de caballo. Ambos lugares combinan bien para llenar una mañana: primero la catedral a la hora de apertura y después el mercado.
+Desde la catedral, un corto paseo hacia el norte lleva al Bazar Verde (Zelyony Bazaar), el gran mercado cubierto de la ciudad, con puestos de fruta deshidratada, frutos secos, quesos y carne de caballo. Ambos lugares combinan bien para llenar una mañana: primero la catedral y después el mercado, que cierra los lunes.
