@@ -63,10 +63,10 @@ faq:
     a: Taipa Village, with its lanes around Rua do Cunha and the Taipa Houses-Museum, is just to the north. Coloane village and Hac Sa beach are a short taxi ride south, and the LRT takes you from Lotus station to Hengqin station at the port.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-26'
 ---
 
-Stand on the footbridge over Estrada do Istmo after sunset and turn slowly. On one side, a half-scale Eiffel Tower is lit gold. Behind you, a replica of Big Ben glows above The Londoner. Across the road, the steel lattice of Morpheus has a hole cut through its middle. None of this land existed a generation ago, and the buildings seem to know it.
+Stand on the footbridge over Estrada do Istmo after sunset and turn slowly. On one side, a half-scale Eiffel Tower is lit gold. Behind you, a full-size replica of Big Ben glows in front of The Londoner. Across the road, the steel lattice of Morpheus has a hole cut through its middle. None of this land existed a generation ago, and the buildings seem to know it.
 
 ## Land that used to be sea
 

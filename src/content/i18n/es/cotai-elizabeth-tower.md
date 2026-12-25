@@ -1,82 +1,70 @@
 ---
 lang: es
 slug: cotai-elizabeth-tower
-srcHash: 'a5f46a2e62a2'
+srcHash: 'c6b82a448172'
 title: 'Elizabeth Tower: guía de viaje de Cotai'
-description: La Elizabeth Tower de Cotai es la versión macaense de la célebre torre del reloj de Londres. Figura en el local 2203D&E de la planta 2 de Shoppes at Cotai Central, dentro del complejo Sands Cotai Central.
-quickAnswer: La Elizabeth Tower de Cotai es la versión macaense de la célebre torre del reloj de Londres. Figura en el local 2203D&E de la planta 2 de Shoppes at Cotai Central, dentro del complejo Sands Cotai Central. Según la información actual, abre las 24 horas. Cualquier día de la semana conviene ir entre las 6pm y las 7pm; los fines de semana, también de 10am a 1pm. Los sábados y domingos, la franja de 10pm a 11pm suele ser la de mayor afluencia, así que es mejor evitarla.
+description: 'La Elizabeth Tower de Cotai es una copia a tamaño real de la torre del reloj de Londres: 96 metros, al aire libre, delante de The Londoner Macao. La esfera ofrece un espectáculo de un minuto cada hora y la fachada se ilumina desde las 7:30pm.'
+quickAnswer: 'La Elizabeth Tower de Cotai es una copia a tamaño real de la torre del reloj de Londres, con sus 96 metros de altura, delante del complejo The Londoner Macao. Está al aire libre, así que puede verla a cualquier hora y gratis. A cada hora en punto suenan las campanas y la esfera del reloj proyecta un espectáculo de un minuto. El mejor momento es la noche: de 7:30pm a 11:30pm, una vez por hora, toda la fachada ofrece un espectáculo de luz y sonido.'
 faq:
   - q: ¿Dónde se encuentra exactamente la Elizabeth Tower de Cotai?
-    a: Figura en el local 2203D&E, planta 2, de Shoppes at Cotai Central, dentro del complejo Sands Cotai Central, en la franja de Cotai. Siga los paneles informativos del centro comercial hasta la planta 2.
-  - q: ¿Cuál es el momento más tranquilo para visitarla?
-    a: Entre semana suele haber más calma de 6pm a 7pm. Los fines de semana, los periodos tranquilos son de 10am a 1pm y de 6pm a 7pm. Evite la franja de 10pm a 11pm del sábado y el domingo, que suele ser la hora de mayor afluencia.
-  - q: ¿De verdad abre las 24 horas?
-    a: Según la información actual, abre las 24 horas todos los días. No obstante, los horarios de los complejos y de las atracciones pueden cambiar, así que conviene consultar con el complejo antes de una visita a horas muy tardías o muy tempranas.
+    a: Al aire libre, delante de The Londoner Macao, en la Estrada do Istmo (el Cotai Strip) y frente a The Venetian Macao. The Londoner se llamaba antes Sands Cotai Central, por lo que algunos mapas y direcciones antiguos aún muestran ese nombre.
+  - q: ¿Cuál es el mejor momento para verla?
+    a: De noche y a la hora en punto. La esfera proyecta su espectáculo de un minuto cada hora, de día y de noche. El de luz y sonido de la fachada contigua se repite cada hora, a y media, de 7:30pm a 11:30pm.
+  - q: ¿Se puede subir a la torre?
+    a: El complejo la presenta como un monumento para contemplar y no anuncia ninguna forma de subir. Si busca una vista desde lo alto, la Torre Eiffel de The Parisian, al otro lado de la calle, tiene miradores.
   - q: ¿Cómo se llega desde las terminales de ferris?
-    a: Desde las terminales de ferris y los pasos fronterizos de Macao salen autobuses lanzadera gratuitos hacia los complejos de Cotai; consulte los recorridos vigentes en las dársenas. También puede ir en taxi hasta Sands Cotai Central, que está comunicado mediante pasarelas cubiertas con The Venetian, su vecino.
+    a: Hay autobuses lanzadera gratuitos a The Londoner desde las terminales de ferris, el aeropuerto, los pasos fronterizos y el puerto del puente Hong Kong-Zhuhai-Macao. En metro ligero, baje en Cotai East, en la línea de Taipa, tome la salida A y camine unos diez minutos. También hay un autobús directo, el One Bus, desde Jordan, en Hong Kong.
   - q: ¿Cuánto tiempo hay que dedicarle y qué hay cerca?
-    a: Para ver la torre bastan de 20 a 30 minutos. Puede combinar la visita con The Venetian Macao, justo al lado, y con la Torre Eiffel del Parisian Macao, al otro lado de la calle. Después, un breve trayecto en taxi le llevará a la Rua do Cunha, en el pueblo de Taipa, para comer.
+    a: Con quince minutos basta para las fotos y para ver una vez el espectáculo del reloj. Calcule unas dos horas si también quiere ver el de la fachada y el cambio de guardia. The Venetian y The Parisian están al otro lado de la calle, City of Dreams queda justo al lado y la Vila de Taipa, a un corto trayecto en taxi hacia el norte.
 ---
 
-## La esfera de Westminster en plena franja de Cotai
+La torre se ve antes que el complejo: un reloj gótico de 96 metros con palmeras a sus pies. La Elizabeth Tower de Cotai no es un recuerdo a escala reducida. Mide lo mismo que la de Londres y se alza en el extremo norte de una fachada que copia el Parlamento británico. Detrás está The Londoner Macao, un complejo con hoteles, centro comercial y casino.
 
-En los terrenos ganados al mar entre Taipa y Coloane se alza una réplica de la torre del reloj más famosa de Londres. La mayoría la visita para hacerse una foto y pasar un rato divertido. Lo que encuentra es una silueta de estilo neogótico integrada en un complejo turístico, a pocos pasos de un campanario veneciano y de una Torre Eiffel a media escala.
+Hasta 2021 el complejo se llamó Sands Cotai Central. Algunos mapas conservan ese nombre o indican un número de local dentro del centro comercial. No haga caso del número: la torre está fuera, en la Estrada do Istmo, frente a The Venetian.
 
-El nombre oficial del original londinense es Elizabeth Tower. Se le puso en 2012, con motivo del jubileo de diamante de la reina Isabel II. Aun así, casi todo el mundo la sigue llamando Big Ben, aunque en realidad así se llama la gran campana que alberga en su interior. La versión de Cotai conserva el nombre correcto, y es el que verá en mapas y señales.
+## Qué ocurre a la hora en punto
 
-## Cómo llegar al local 2203D&E
+Aquí hay dos espectáculos que siguen el reloj, y es fácil confundirlos.
 
-La dirección registrada es muy concreta: local 2203D&E, planta 2, Shoppes at Cotai Central, dentro de Sands Cotai Central. Como las plantas del centro comercial se comunican mediante largos pasillos interiores, lo mejor es guiarse por los paneles informativos y subir directamente a la planta 2. No pierda el tiempo buscándola en la planta baja.
+- **La esfera del reloj.** A cada hora en punto, de día y de noche, suenan las campanas y la esfera se convierte en una pantalla que muestra durante un minuto escenas de Londres. La original de Westminster no lo hace.
+- **La fachada.** El espectáculo Londoner Light and Sound Spectacular se repite cada hora, a y media, de 7:30pm a 11:30pm. Taxis negros, autobuses de dos pisos y una carroza real cruzan un muro de 400 metros de largo, con música de James Bond, los Beatles y Robbie Williams.
 
-Desde cualquiera de las dos terminales de ferris o desde el paso fronterizo de Portas do Cerco (Border Gate), llegar a Cotai es sencillo:
+En Navidad y en el Año Nuevo chino, las luces y la música cambian según la época.
 
-- **Autobuses lanzadera gratuitos:** los grandes complejos de Cotai ofrecen este servicio desde las terminales de ferris y los pasos fronterizos. Como los recorridos cambian, consulte los vigentes en las dársenas de los autobuses.
-- **Taxis:** le dejarán en la zona principal de llegada del complejo. Enséñele al conductor el nombre «Sands Cotai Central» por escrito.
-- **A pie desde los complejos vecinos:** los establecimientos de la franja de Cotai están unidos por pasarelas peatonales cubiertas, de modo que puede venir caminando desde The Venetian Macao sin exponerse al calor.
+## Dentro de The Londoner
 
-## Las 6 de la tarde, el punto de inflexión
+El vestíbulo principal es el Crystal Palace, un atrio de tres niveles. Allí se celebra el **cambio de guardia,** con más de 20 artistas de gorro de piel de oso y casaca roja, trompetas, tambores y pantallas LED en movimiento.
 
-El ritmo diario de este lugar es curioso. Según la información actual abre las 24 horas, y la hora más tranquila coincide entre semana y en fin de semana: de 6pm a 7pm. Es el momento en que los compradores diurnos se marchan y el público de la cena y del juego todavía no ha llenado los pasillos.
+- **De martes a jueves:** 6pm y 8:30pm
+- **De viernes a domingo y festivos:** 4pm, 6pm y 8:30pm
+- **Lunes:** no hay función
 
-Los fines de semana hay además un segundo periodo de calma, de 10am a 1pm, muy cómodo para quien llega desde Hong Kong en un ferri matinal. Procure no acudir un sábado o un domingo entre las 10pm y las 11pm: es la hora punta, cuando los grupos que salen de cenar se agolpan en los mejores rincones para las fotos.
+En algunos festivos cambian los horarios, así que consulte la página de The Londoner si viene expresamente por esto.
 
-Para ver la torre bastan entre veinte y treinta minutos. Que una atracción figure como abierta las 24 horas no es habitual, y los horarios de los complejos pueden variar, así que consulte con el complejo antes de planear una visita a altas horas.
+El complejo reúne además otras piezas londinenses: un autobús Routemaster rojo de 1966, copias de la Columna de Nelson y de los leones de Landseer de Trafalgar Square, y la fuente conmemorativa de Shaftesbury, de Piccadilly Circus.
 
-## La réplica frente al original
+## Cómo fotografiar la torre
 
-Los detalles que se ven aquí reproducen un edificio real. La torre londinense la diseñó Augustus Pugin como parte del Palacio de Westminster reconstruido por Charles Barry tras el incendio de 1834, y se terminó en 1859. Fue Pugin quien le dio sus rasgos más conocidos:
+- **Para que quepa entera,** cruce la Estrada do Istmo hasta el lado de The Venetian o suba a una de las pasarelas. Desde la explanada es demasiado alta para el encuadre.
+- **El autobús de 1966** está delante, con la fachada detrás: es la foto londinense más fácil.
+- **El anochecer** da la mejor luz, cuando la fachada ya está encendida y el cielo aún conserva algo de color.
+- **En las salas de juego no se permiten cámaras** y hay que tener 21 años para entrar. El centro comercial, el vestíbulo y la explanada están abiertos a todo el mundo.
 
-- **Cuatro esferas de reloj**, una en cada cara, rodeadas de ornamentos dorados
-- **Tracería gótica apuntada**, dispuesta en paneles verticales a lo largo del fuste
-- **Una empinada cubierta en aguja** sobre el campanario, rematada por un fino pináculo
+## La copia y el original
 
-Lo divertido es comprobar cuánto se ha conservado. Fíjese primero en la esfera y en los paneles de piedra que hay debajo, porque son lo que hace reconocible al instante el original. Después, aléjese unos pasos y contémplela junto a los demás guiños londinenses del complejo.
+La torre de Londres se terminó en 1859, según el diseño de Augustus Pugin, como parte del reconstruido palacio de Westminster. Se llama Elizabeth Tower desde 2012, cuando la rebautizaron por el Jubileo de Diamante de Isabel II. Big Ben es solo la gran campana del interior, aunque casi nadie hace la distinción.
 
-## Normas para fotografiar en una franja de casinos
+La de Macao parece de piedra caliza, pero por fuera son paneles de hormigón reforzado con fibra de vidrio, montados sobre una estructura de hormigón y acero.
 
-Cotai tiene su propio código de conducta, y gira sobre todo en torno a las cámaras. En los centros comerciales y en los pasillos públicos se puede fotografiar sin problema. En las salas de juego de los casinos, en cambio, está prohibido, y el personal de seguridad interviene enseguida. Antes de sacar el móvil, compruebe que no aparezca ninguna mesa ni máquina tragaperras en el encuadre.
+## Cómo llegar
 
-Conviene tener en cuenta algunas cosas más:
+- **Autobuses lanzadera gratuitos** a The Londoner desde el aeropuerto, las terminales de ferris, los pasos fronterizos y el puerto del puente Hong Kong-Zhuhai-Macao. No hace falta tener habitación reservada.
+- **Metro ligero:** estación Cotai East de la línea de Taipa, salida A. Desde allí hay unos diez minutos a pie.
+- **Desde Hong Kong:** el autobús One Bus va directo de Jordan, en Kowloon, a The Londoner varias veces al día.
+- **A pie:** The Venetian y The Parisian están al otro lado de la calle, y City of Dreams, justo al norte.
 
-- **Edad mínima:** en Macao hay que tener 21 años para entrar en las zonas de juego. Las familias pueden recorrer igualmente las plantas del centro comercial donde figura la torre.
-- **Dinero:** en Cotai se aceptan sin problema tanto las patacas de Macao como los dólares de Hong Kong, y en la mayoría de las tiendas del centro comercial se puede pagar con tarjeta. Es frecuente que le den el cambio en patacas.
-- **Turnos para las fotos:** no hay ninguna organización formal. La gente espera su turno en el mejor ángulo, hace unas cuantas fotos y se aparta, así que no se entretenga con una sesión larga si hay alguien esperando.
-- **Idiomas:** el personal de los complejos de Cotai suele hablar inglés, cantonés y mandarín. La señalización también está en inglés.
+## Una noche en torno a la torre
 
-## Por qué sigue pareciendo un hallazgo
+Esté fuera para oír las campanas a las 7pm y quédese al espectáculo de la fachada a las 7:30pm. Luego entre a ver el cambio de guardia a las 8:30pm, cualquier noche menos el lunes. En el centro comercial sobran sitios para cenar antes o después. Con niños pequeños es más cómodo el cambio de guardia de las 4pm o las 6pm, de viernes a domingo.
 
-La Elizabeth Tower no atrae a las multitudes que se congregan ante la Torre Eiffel del Parisian o junto a los canales del Venetian. Pocos visitantes la reseñan, y la mayoría recorre los centros comerciales de Cotai Central sin darse cuenta de que se trata de un monumento aparte. Quienes sí la descubren le dan, de forma constante, buenas valoraciones.
-
-Precisamente su escasa afluencia es lo que justifica la parada. Sin tener que abrirse paso entre grupos de turistas, sobre todo entre las 6 y las 7 de la tarde, podrá llevarse una foto limpia de un emblema de Westminster en el Macao tropical.
-
-## Un circuito de Londres a París
-
-La torre luce más como una etapa dentro de un paseo temático por la franja. Cotai concentra varias réplicas europeas en poca distancia, y todas pueden enlazarse a través de pasarelas cubiertas:
-
-- **The Venetian Macao**, justo al lado, con su Gran Canal interior, sus techos pintados como cielos y sus gondoleros
-- **The Parisian Macao**, al otro lado de la calle, cuya Torre Eiffel a media escala es el monumento más fácil de localizar en la franja
-- **Galaxy Macau y City of Dreams**, en el lado opuesto de la carretera de Cotai, para seguir con más restaurantes y tiendas
-
-Si le apetece desconectar de los complejos, el pueblo de Taipa (Taipa Village) queda a un breve trayecto en taxi hacia el norte. Allí, en la Rua do Cunha, se suceden las tiendas de galletas de almendra y de bocadillos de chuleta de cerdo, y las casas bajas de la época portuguesa parecen de otro mundo frente a las torres de imitación.
-
-Una buena propuesta para la tarde: empiece por el Parisian a última hora de la tarde, llegue a la Elizabeth Tower entre las 6pm y las 7pm y diríjase luego al pueblo de Taipa para cenar, antes de que vuelva a formarse en la franja la aglomeración de los fines de semana de 10pm a 11pm.
+Si llega todavía con luz, los miradores de la Torre Eiffel de The Parisian dan a todo el Strip. La Vila de Taipa, con las tiendas de dulces de la Rua do Cunha, queda a un corto trayecto en taxi hacia el norte.

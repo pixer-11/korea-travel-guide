@@ -24,13 +24,10 @@ gallery:
 place:
   id: ChIJcdNCwlg_WBQRsqBpd7z8tbQ
   name: Al-Azhar Park
-  address: >-
-    10 Salah Salem St, El-Darb El-Ahmar, Al-Darb Al-Ahmar, Cairo Governorate
-    4294010, Egypt
+  address: 10 Salah Salem St, El-Darb El-Ahmar, Al-Darb Al-Ahmar, Cairo Governorate 4294010, Egypt
   rating: 4.5
   userRatingsTotal: 41572
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=13021591783999119538&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=13021591783999119538&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 30.041425800000003
   lng: 31.265581100000002
@@ -66,44 +63,25 @@ place:
       - 20
       - 21
     venueId: ven_516274387a376470427173525142575f676c77434e64634a496843
+  hoursSource: https://www.cairo.gov.eg/en/tourism/tourism-destinations/entertainment/gardens/
 tags:
   - cairo
   - park
-quickAnswer: >-
-  Al-Azhar Park sits on a hill in Cairo's Al-Darb Al-Ahmar district, with its
-  entrance on Salah Salem Street and views across the Citadel and the minarets
-  of Islamic Cairo. It's calmest between 9am and 1pm on weekdays and 9am–12pm on
-  weekends. Try not to arrive between 4pm and 10pm on weekends, when families
-  pack the lawns. It's currently open 9am–10pm, but check the official site
-  before you go because park hours can change.
+quickAnswer: Al-Azhar Park sits on a hill in Cairo's Al-Darb Al-Ahmar district, with its entrance on Salah Salem Street and views across the Citadel and the minarets of Islamic Cairo. It's calmest between 9am and 1pm on weekdays and 9am–12pm on weekends. Try not to arrive between 4pm and 10pm on weekends, when families pack the lawns. The park is open daily from 9am to 10pm, though hours can shift during Ramadan and on holidays.
 faq:
   - q: When is the quietest time to visit Al-Azhar Park?
-    a: >-
-      On weekdays it's usually quietest between 9am and 1pm. On weekends,
-      9am–12pm is calmest. Weekend evenings from 4pm to 10pm are the busiest
-      stretch.
+    a: On weekdays it's usually quietest between 9am and 1pm. On weekends, 9am–12pm is calmest. Weekend evenings from 4pm to 10pm are the busiest stretch.
   - q: What are the opening hours?
-    a: >-
-      At the moment it's listed as open daily from 9:00am to 10:00pm. Hours can
-      change for the season, during Ramadan and on holidays, so check the
-      official site before you go.
+    a: The park is open daily from 9am to 10pm. Hours can change for the season, during Ramadan and on holidays, so check before you go.
   - q: How do I get to Al-Azhar Park?
-    a: >-
-      Take a taxi, Uber or Careem to the entrance at 10 Salah Salem St, and ask
-      for "Hadiqat al-Azhar." No metro station is within easy walking distance.
+    a: Take a taxi, Uber or Careem to the entrance at 10 Salah Salem St, and ask for "Hadiqat al-Azhar." No metro station is within easy walking distance.
   - q: How long should I spend there?
-    a: >-
-      An hour covers a quick loop for the views. Allow two to three hours to
-      walk the main axis, see the Ayyubid Wall, stop at a café and stay for
-      sunset.
+    a: An hour covers a quick loop for the views. Allow two to three hours to walk the main axis, see the Ayyubid Wall, stop at a café and stay for sunset.
   - q: What's nearby?
-    a: >-
-      Al-Azhar Mosque, Khan el-Khalili bazaar, Bab Zuweila and the Citadel of
-      Saladin are all a short ride away. The Al-Darb Al-Ahmar neighbourhood,
-      with the Blue Mosque, sits just beyond the park's western wall.
+    a: Al-Azhar Mosque, Khan el-Khalili bazaar, Bab Zuweila and the Citadel of Saladin are all a short ride away. The Al-Darb Al-Ahmar neighbourhood, with the Blue Mosque, sits just beyond the park's western wall.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-10'
+updatedDate: '2026-12-26'
 ---
 Cairo is short on open green space, and from the top lawns of Al-Azhar Park you can see why. On one side the city spreads out in tan concrete and satellite dishes. On the other the Citadel and the pencil minarets of the Muhammad Ali Mosque stand along the skyline. Between them run clipped grass, water channels and palms, set on a hill in the middle of medieval Cairo.
 
@@ -158,8 +136,8 @@ The park is one of the most-reviewed places in Cairo, and it isn't a secret. Pla
 - **Photos:** couples and families come here for portraits, especially on weekend evenings. Ask before you photograph people, and expect some to ask to photograph you.
 - **Cafés:** table service is normal and a small tip for the waiter is usual. Check the menu for current prices before you order.
 
-## Currently 9am to 10pm
+## Two good times to come
 
-At the moment Google lists the park as open every day from 9:00am to 10:00pm. Parks and gardens in Cairo can change their hours for the season, during Ramadan and on public holidays. Check the official site or ask your hotel before planning around a late visit.
+The gates are open every day from 9am to 10pm. Parks and gardens in Cairo can change their hours for the season, during Ramadan and on public holidays, so check the official site or ask your hotel before planning a late visit.
 
-During those hours you have two good options. Arrive at 9am on a weekday and you'll have the main axis mostly to yourself, with gardeners still working on the beds. Or come later on a weekday, settle at a café facing the Citadel, and watch the lights come on across the old city.
+Within those hours there are two good options. Arrive at 9am on a weekday and you'll have the main axis mostly to yourself, with gardeners still working on the beds. Or come later on a weekday, settle at a café facing the Citadel, and watch the lights come on across the old city.

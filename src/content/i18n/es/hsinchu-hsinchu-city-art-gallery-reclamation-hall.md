@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: hsinchu-hsinchu-city-art-gallery-reclamation-hall
-srcHash: 'e1af36b9cfef'
+srcHash: '99cbf1a32bed'
 title: 'Museo de Arte de Hsinchu y Sala de la Colonización: guía de viaje'
 description: En la calle Zhongyang, en el distrito Este de Hsinchu, el Museo de Arte de la ciudad y la Sala de la Colonización quedan a un paseo de la estación de tren y del antiguo foso de la Puerta Este. Con 4.3★ (1,444 reseñas), le contamos qué opinan los visitantes, los horarios y algunos consejos.
-quickAnswer: En la calle Zhongyang (Zhongyang Road), dentro del distrito Este de Hsinchu, se encuentran el Museo de Arte de la ciudad y la Sala de la Colonización (Hsinchu City Art Gallery & Reclamation Hall). Desde la estación de tren de Hsinchu y desde el antiguo foso que rodea la Puerta Este se llega cómodamente a pie. Por ahora abre de martes a domingo, de 9am a 5pm, y cierra los lunes. Los fines de semana conviene llegar entre las 9am y las 10am y marcharse antes de las 12pm, ya que la franja de mayor afluencia es la tarde, de 12pm a 5pm.
+quickAnswer: En la calle Zhongyang (Zhongyang Road), dentro del distrito Este de Hsinchu, se encuentran el Museo de Arte de la ciudad y la Sala de la Colonización (Hsinchu City Art Gallery & Reclamation Hall). Desde la estación de tren de Hsinchu y desde el antiguo foso que rodea la Puerta Este se llega cómodamente a pie. Abre de martes a domingo, de 9am a 5pm, y cierra los lunes. Los fines de semana conviene llegar entre las 9am y las 10am y marcharse antes de las 12pm, ya que la franja de mayor afluencia es la tarde, de 12pm a 5pm.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Museo de Arte de Hsinchu y la Sala de la Colonización?
-    a: Los fines de semana, la franja más tranquila suele ser de 9am a 10am. Conviene evitar sábados y domingos de 12pm a 5pm, cuando normalmente se registra la mayor afluencia. Si puede ir entre semana, recuerde que actualmente cierra los lunes.
+    a: Los fines de semana, la franja más tranquila suele ser de 9am a 10am. Conviene evitar sábados y domingos de 12pm a 5pm, cuando normalmente se registra la mayor afluencia. Si puede ir entre semana, recuerde que cierra los lunes.
   - q: ¿Cuál es el horario?
-    a: Por ahora abre de martes a domingo, de 9am a 5pm, y cierra los lunes. Como el horario puede variar en días festivos y entre exposiciones, consulte la web oficial antes de ir.
+    a: Abre de martes a domingo, de 9am a 5pm, y cierra los lunes, los días de elecciones y algunas fiestas tradicionales. El horario también puede variar entre exposiciones, así que consulte la web oficial antes de ir.
   - q: ¿Cómo se llega desde la estación de Hsinchu?
     a: Desde la estación de tren de Hsinchu (TRA) hay unos diez minutos a pie, por terreno llano, en dirección al foso y la Puerta Este. La dirección es No. 116, Zhongyang Road. Si llega a la estación del tren de alta velocidad (HSR), tome primero el tren lanzadera de la línea Liujia de la TRA hasta la estación de Hsinchu.
   - q: ¿Cuánto tiempo conviene dedicarle?
@@ -42,9 +42,9 @@ Desde la estación de tren de Hsinchu, de la red de Ferrocarriles de Taiwán (TR
 
 Si viaja en tren de alta velocidad, tenga en cuenta que la estación de Hsinchu del HSR no está en la ciudad, sino en Zhubei. Desde allí, tome el tren lanzadera de la línea Liujia de la TRA hasta la estación de Hsinchu y continúe a pie. La tarjeta EasyCard sirve tanto para ese trayecto como para los autobuses urbanos. También es sencillo coger un taxi en la estación del HSR: basta con enseñar al conductor la dirección, No. 116, Zhongyang Road.
 
-## Lunes cerrado y la ventaja de llegar a las 9am
+## Cuándo ir
 
-Aquí la hora de la visita importa más que en la mayoría de los museos pequeños. Actualmente el museo cierra los lunes y abre de martes a domingo, de 9am a 5pm. Los museos taiwaneses modifican sus horarios en los días festivos nacionales y entre exposiciones, de modo que conviene consultar el calendario del mes en la web oficial antes de ir.
+Aquí la hora de la visita importa más que en la mayoría de los museos pequeños. El museo cierra los lunes y abre de martes a domingo, de 9am a 5pm. Los museos taiwaneses modifican sus horarios en los días festivos nacionales y entre exposiciones, de modo que conviene consultar el calendario del mes en la web oficial antes de ir.
 
 Los fines de semana siguen una pauta muy clara. Lo habitual es que la hora más tranquila sea de 9am a 10am, mientras que entre las 12pm y las 5pm se concentra el mayor número de visitantes: familias, grupos escolares y excursionistas que recorren el casco antiguo. No cuente con encontrar las salas vacías un sábado por la tarde.
 

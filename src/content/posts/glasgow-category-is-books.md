@@ -19,42 +19,43 @@ gallery:
     license: "wikimedia"
     source: "https://commons.wikimedia.org/wiki/File:Category_Is_Books_(Queer_Bookshop),_Glasgow,_Scotland_09.jpg"
 place:
-  id: "ChIJR88t6c9HiEgR798g_SRVhY8"
-  name: "Category Is Books"
-  address: "34 Allison St, Govanhill, Glasgow G42 8NN, UK"
+  id: ChIJR88t6c9HiEgR798g_SRVhY8
+  name: Category Is Books
+  address: 34 Allison St, Govanhill, Glasgow G42 8NN, UK
   rating: 5
   userRatingsTotal: 260
-  googleMapsUrl: "https://maps.google.com/?cid=10341765736680185839&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=10341765736680185839&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 55.836836
   lng: -4.2683145
-  phone: "+44 141 463 4934"
+  phone: +44 141 463 4934
   openingHours:
-    - "Monday: Closed"
-    - "Tuesday: Closed"
-    - "Wednesday: Closed"
-    - "Thursday: 11:00 AM – 5:00 PM"
-    - "Friday: 11:00 AM – 5:00 PM"
-    - "Saturday: 11:00 AM – 5:00 PM"
-    - "Sunday: 11:00 AM – 5:00 PM"
+    - 'Monday: Closed'
+    - 'Tuesday: Closed'
+    - 'Wednesday: Closed'
+    - 'Thursday: 11:00 AM – 5:00 PM'
+    - 'Friday: 11:00 AM – 5:00 PM'
+    - 'Saturday: 11:00 AM – 5:00 PM'
+    - 'Sunday: 11:00 AM – 5:00 PM'
 tags:
   - "glasgow"
   - "bookshop"
-quickAnswer: "Category Is Books is an independent queer bookshop at 34 Allison Street in Govanhill, on Glasgow's Southside, a short walk from Queens Park station. At the moment it opens only Thursday to Sunday, 11am–5pm, and is closed Monday to Wednesday. Pair it with a walk through Queen's Park or a meal on Allison Street."
+quickAnswer: Category Is Books is an independent queer bookshop at 34 Allison Street in Govanhill, on Glasgow's Southside, a short walk from Queens Park station. It opens only Thursday to Sunday, 11am–5pm. Pair it with a walk through Queen's Park or a meal on Allison Street.
 faq:
-  - q: "Where is Category Is Books and how do I get there?"
-    a: "It's at 34 Allison Street in Govanhill, on Glasgow's Southside. The easiest route is a train on the Cathcart Circle from Glasgow Central to Queens Park station, about ten minutes, then a short walk east to Allison Street. Buses along Victoria Road also stop nearby."
-  - q: "What days is Category Is Books open?"
-    a: "Currently it opens Thursday to Sunday, 11am–5pm, and is closed Monday, Tuesday and Wednesday. Hours at small independents can change around holidays, so check the shop's own channels before a special trip."
-  - q: "What kind of books does it sell?"
-    a: "It's an LGBTQIA+ bookshop, focused on queer writing across fiction, non-fiction and books for younger readers. If something isn't on the shelf, ask whether they can order it in."
-  - q: "How long should I spend there?"
-    a: "Allow 30 minutes to an hour for the shop itself. It's small, but it's a place for slow browsing and asking for recommendations. Add a couple of hours if you're combining it with Queen's Park or Govanhill Baths."
-  - q: "What else is nearby?"
-    a: "Queen's Park and its hilltop view of the city, Govanhill Baths on Calder Street, the food shops and cafés of Allison Street and Victoria Road, and Shawlands a little further west."
+  - q: Where is Category Is Books and how do I get there?
+    a: It's at 34 Allison Street in Govanhill, on Glasgow's Southside. The easiest route is a train on the Cathcart Circle from Glasgow Central to Queens Park station, about ten minutes, then a short walk east to Allison Street. Buses along Victoria Road also stop nearby.
+  - q: What days is Category Is Books open?
+    a: It opens Thursday to Sunday, 11am–5pm, and is closed Monday, Tuesday and Wednesday. Hours at small independents can change around holidays, so check the shop's own channels before a special trip.
+  - q: What kind of books does it sell?
+    a: It's an LGBTQIA+ bookshop, focused on queer writing across fiction, non-fiction and books for younger readers. If something isn't on the shelf, ask whether they can order it in.
+  - q: How long should I spend there?
+    a: Allow 30 minutes to an hour for the shop itself. It's small, but it's a place for slow browsing and asking for recommendations. Add a couple of hours if you're combining it with Queen's Park or Govanhill Baths.
+  - q: What else is nearby?
+    a: Queen's Park and its hilltop view of the city, Govanhill Baths on Calder Street, the food shops and cafés of Allison Street and Victoria Road, and Shawlands a little further west.
 aiGenerated: true
 draft: false
 galleryAddedOn: '2026-11-21'
+updatedDate: '2026-12-26'
 ---
 
 ## Four days a week on Allison Street
@@ -63,7 +64,7 @@ Allison Street is not a shopping street in the city-centre sense. It runs throug
 
 That setting is the point. You aren't stepping off Buchanan Street into a chain store. You're in one of Scotland's most mixed neighbourhoods, where signs on the same block can be in several languages, and a small independent bookshop fits that pattern rather than standing apart from it.
 
-Currently the door opens only Thursday to Sunday, 11am–5pm. Monday, Tuesday and Wednesday it is closed. If your Glasgow trip runs midweek only, this one won't work, so plan around it.
+The shop opens only four days a week, Thursday to Sunday, 11am–5pm. If your Glasgow trip runs midweek only, this one won't work, so plan around it.
 
 ## What "Category is" means
 
@@ -107,7 +108,7 @@ A few habits that go down well:
 
 A Saturday or Sunday afternoon is the likeliest time to find the shop lively, simply because those are the free days for most people. If you want a quieter browse and more of the bookseller's attention, a Thursday or Friday visit, when most locals are at work, makes sense.
 
-## The Thursday-to-Sunday window
+## Planning around a four-day week
 
 The short week shapes how you plan. The shop's four open days line up neatly with a weekend break, so a Friday arrival or a Sunday before an evening train both work.
 

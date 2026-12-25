@@ -1,6 +1,6 @@
 ---
 title: 'Ramkhamhaeng National Park: Sukhothai Travel Guide (4.7★)'
-description: Ramkhamhaeng National Park sits in the Khao Luang range about 25-30km west of Sukhothai's Old City, and it's still quiet enough to count as an under-the-radar day trip. 4.7★ (1,476 reviews). What visitors say, hours, and tips.
+description: Ramkhamhaeng National Park covers Khao Luang, the 1,200-metre mountain 25 km by road south of Old Sukhothai, with a steep trail up to a campsite and viewpoints. 4.7★ (1,476 reviews). What visitors say, hours, and tips.
 country: Thailand
 region: Sukhothai
 category: attraction
@@ -24,110 +24,90 @@ gallery:
 place:
   id: ChIJQav4DjBf3jAR63iiJz_qKOE
   name: Ramkhamhaeng National Park
-  address: 'VMGV+X6G, Na Choeng Khiri, Khiri Mat District, Sukhothai 64160, Thailand'
+  address: VMGV+X6G, Na Choeng Khiri, Khiri Mat District, Sukhothai 64160, Thailand
   rating: 4.7
   userRatingsTotal: 1476
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=16224475214571010283&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=16224475214571010283&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 16.8774283
   lng: 99.69307189999999
   phone: +66 98 883 9297
-  openingHours:
-    - 'Monday: 7:00 AM – 2:00 PM'
-    - 'Tuesday: 7:00 AM – 2:00 PM'
-    - 'Wednesday: 7:00 AM – 2:00 PM'
-    - 'Thursday: 7:00 AM – 2:00 PM'
-    - 'Friday: 7:00 AM – 2:00 PM'
-    - 'Saturday: 6:00 AM – 2:00 PM'
-    - 'Sunday: 6:00 AM – 2:00 PM'
+  hoursOmitted: sources disagree (8am or 8:30am to 4:30pm; the listing says 2pm); what counts is the early-afternoon cut-off for starting the summit trail and its March-May closure, both given in the text
 tags:
   - sukhothai
   - park
-quickAnswer: >-
-  Ramkhamhaeng National Park sits in the Khao Luang range about 25-30km west of
-  Sukhothai's Old City, and it's still quiet enough to count as an
-  under-the-radar day trip. Gates open at 7am on weekdays and 6am on weekends,
-  but everything closes by 2pm, so this is a morning outing, not an afternoon
-  one. Bring your own vehicle or arrange a driver, since there's no public
-  transport up the mountain road.
+quickAnswer: 'Ramkhamhaeng National Park covers Khao Luang, the 1,200-metre mountain 25 km by road south of Old Sukhothai. The main reason to come is the summit trail: 3.7 km and steep, three to four hours up and about two back down. Be at park headquarters around 8am. Rangers stop people starting the climb in the early afternoon, and the path has no lights. The summit usually closes from about March to May.'
 faq:
   - q: How do you get to Ramkhamhaeng National Park from Sukhothai?
-    a: >-
-      There's no public bus to the park. Rent a motorbike or car, or hire a
-      driver from Sukhothai's Old City; the drive takes roughly an hour via
-      Khiri Mat District.
+    a: No bus goes to the gate. Rent a car or motorbike, or hire a driver for the day. It's about 25 km from Old Sukhothai to park headquarters, 35 to 45 minutes by road. You can also get off a bus in Khiri Mat and hire a songthaew there for the last 16 km.
   - q: What are the opening hours?
-    a: >-
-      7am to 2pm Monday through Friday, and 6am to 2pm on Saturday and Sunday.
-      The park closes firmly at 2pm every day, so plan a morning visit.
+    a: 'The park is open every day of the year from about 8am to 4:30pm. The summit trail has limits of its own. Rangers turn back people who start too late (the cut-off has been around 1:30pm), and it usually closes from about March to May. If you''re coming for the climb, phone first: +66 98 883 9297.'
   - q: What's the main hike inside the park?
-    a: >-
-      The most popular route leads to Tham Phra Ruang, a limestone cave tied to
-      the Sukhothai era, a 30-45 minute round trip with some scrambling. Fitter
-      hikers can continue toward the Khao Luang summit ridge.
+    a: The trail up Khao Luang. It's 3.7 km each way, steep, over rocks and roots. Allow three to four hours up and about two down, or stay the night at the campsite on top.
   - q: When is the best time of year to visit?
-    a: >-
-      Cool season, roughly November to February, offers the clearest views and
-      the most active flowering plants. Avoid the trail right after heavy rain
-      in the June-to-October wet season, when the cave scramble gets slippery.
-  - q: 'Is it crowded, and what else is nearby?'
-    a: >-
-      It's far less visited than Sukhothai Historical Park, so trails are
-      usually quiet even on weekends. Combine it with a stop in Khiri Mat
-      District town on the way up or down for food and fuel.
+    a: November to February, when the air is coolest and the plain is usually clearest. By February, smoke from burning fields can blur the view. June to October is green and the waterfalls run, but the trail is slippery. From about March to May the summit is usually closed.
+  - q: Is it crowded, and what else is nearby?
+    a: No. On a weekday you'll mostly meet a few Thai hikers. Cool-season weekends and long holidays are busier, above all at the campsite. The climb takes a whole day, so give Sukhothai Historical Park a day of its own.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-22'
+updatedDate: '2026-12-26'
 ---
 
-Most visitors to Sukhothai never make it past the historical park's brick temples, which is exactly why Ramkhamhaeng National Park feels like a different province entirely. This is Khao Luang, a limestone and sandstone massif that rises abruptly out of the flat central plain, and the park wraps around its upper slopes with a mix of dry evergreen forest, pine stands at altitude, and the eroded rock formations the range is known for.
+Most people come to Sukhothai for flat ground: brick temples, lotus ponds, a rented bicycle. South of all that, a forested mountain rises straight out of the rice plain. This is Khao Luang, about 1,200 metres high and the highest point in the province. Ramkhamhaeng National Park was set up around it in 1980.
 
-The name honours King Ramkhamhaeng, the Sukhothai-era ruler credited with developing the Thai script, and local tradition holds that Khao Luang's caves and heights were tied to the old kingdom's spiritual life. Whether or not every legend checks out, the mountain clearly mattered to the people who built their capital in its shadow.
+The park is named after King Ramkhamhaeng, who is credited with the Thai script. The mountain mattered to the old kingdom too. On it there's a Buddha footprint carved in slate that is thought to be about 600 years old.
 
-## Getting up the mountain
+Don't mix it up with Khao Luang National Park near Nakhon Si Thammarat, in the far south. Same name, different mountain.
 
-There's no public bus route into the park, so you'll need your own transport, a rented motorbike, or a hired driver from Sukhothai town. The paved road climbs steadily from the district town of Khiri Mat, with switchbacks tight enough that you'll want a vehicle you trust on hills.
+## The climb up Khao Luang
 
-Budget close to an hour for the drive from Sukhothai's Old City, more if you stop at the roadside viewpoints on the way up. A few basic food stalls cluster near the park entrance and visitor center, useful for topping up on water before you start walking, since there's little for sale higher up.
+The trail starts at park headquarters and is 3.7 km long. That sounds like a stroll, and it isn't. It goes up steeply nearly all the way, over rock and tree roots, and most people need three to four hours to the top and about two back down. It's hard to get lost, though. Signs along the way tell you how far you've come.
 
-## The 7am-to-2pm window
+On the way you pass:
 
-This park keeps unusually short hours: 7am to 2pm Monday through Friday, and an earlier 6am opening on weekends. There is no late afternoon or evening access at all, which catches out visitors used to parks that stay open until dusk.
+- **A stream and big trees** on the first stretch, where the forest is thickest.
+- **A viewpoint about halfway,** with bamboo benches and the first look across the plain.
+- **Sai Ngam,** an old banyan around the 2.5 km mark, its roots spread over the rock. Everyone stops here for a rest.
+- **The bat cave,** just below the top. It's a small hole with bats in it. Take a torch if you're curious, and don't expect more.
 
-That early closing time isn't a suggestion, it's when the gates shut, so plan your visit as a morning trip and be back down before early afternoon. Arriving right at opening is also your best strategy for cooler temperatures, since the exposed rock sections heat up fast once the sun is high.
+## At the top
 
-## Tham Phra Ruang and the summit trails
+The trail ends at a campsite in a clearing, not on a peak. There's a small stall with water, cup noodles and rice with an omelette, and paths lead off to the separate summits.
 
-The park's best-known feature is Tham Phra Ruang, a limestone cave associated with the Sukhothai period, reachable via a marked trail from the main visitor area. Steps and a rope-assisted scramble lead up through boulders to the cave mouth, and the surrounding karst has smaller chambers worth a look with a flashlight.
+- **Khao Narai** is the one to pick if you're short of time. It's about 400 metres along the path to the right, with bare rocks above the valley. Campers come here for sunrise.
+- **The highest point,** a little over 1,200 metres, is up the path to the left.
 
-Beyond the cave, trails continue toward Khao Luang's summit ridge, passing through changing forest types as you gain elevation. Signage is present but not dense, so a guide or a clear map from the visitor center helps if you're pushing further than the cave loop.
+If you're walking back down the same day, choose one and be on your way by 3pm. The sun sets before 6pm in December, and the path has no lights.
 
-- Tham Phra Ruang cave: moderate scramble, roughly 30-45 minutes round trip from the trailhead
-- Summit trail: a half-day undertaking for reasonably fit hikers, steep in sections
-- Waterfall trails near the entrance: shorter, family-friendly options when water levels are up
+## When to go
 
-## Reading the rock: Sukhothai's border wall
+**November to February** is the comfortable season. The air on the ridge is cool, and the plain is clearest in the first half; by February, smoke from burning fields can blur it.
 
-One thing that sets this park apart from other forested mountains in the region is the presence of an ancient stone wall running along part of the ridge, believed to be a defensive structure from the Sukhothai kingdom guarding its western approach. Walking alongside it, you're tracing a boundary that mattered to a 13th and 14th century capital rather than a modern park perimeter.
+**June to October** is when the forest is greenest and the waterfalls run. The rocks and roots are slippery then, and cloud often covers the viewpoints by midday.
 
-It's a low, weathered line of stacked stone rather than anything monumental, easy to miss if you're not looking for it. Ask staff at the entrance to point out where the trail intersects it, since it isn't always signed clearly.
+**From about March to May** the summit trail and the campsite usually close so the forest can recover. The dates change from year to year, so phone before you plan a trip around the climb: +66 98 883 9297.
 
-## Cool-season colour and native plants
+Whatever the month, be at headquarters when the trail opens, at about 8am. You'll climb in the cooler hours and have time to spare at the top. Rangers stop people who turn up too late, and the cut-off has been around 1:30pm.
 
-The park's forests shift noticeably with the season. Cool months, roughly November through February, bring drier air, better summit visibility, and are when many of the park's flowering trees and orchids are most active, according to the park's own emphasis on its native plant life.
+## Sleeping on the mountain
 
-Rainy season, June through October, greens up the forest but can make the cave scramble and steeper trail sections slick and best avoided after heavy rain. Hot season, March to May, is manageable early in the morning but punishing by late morning on exposed rock.
+Plenty of hikers stay for the sunset and the sunrise. You can rent a tent and a mat. Reserve them at headquarters before you start up, not at the top, especially at weekends and on long holidays. In the cool season bring a sleeping bag and a jacket, because nights at 1,200 metres are cold.
 
-## Visiting without crowding the trail
+In the main hiking season porters carry bags up and charge by the kilo. Ask the park a few days ahead. If you'd rather sleep in a bed, there are bungalows down at headquarters.
 
-Because Ramkhamhaeng National Park isn't yet on the standard Sukhothai itinerary the way the historical park is, you can often have long stretches of trail to yourself, even on a weekend morning. That's part of the appeal: it rewards visitors willing to go a bit further than the temple ruins everyone else stops at.
+## If you don't want to climb
 
-A few practical habits make the visit smoother:
+- **The nature trail** near headquarters is about 3 km long and takes around two hours. It goes past **Hin Rang Waterfall,** a small one that only runs from about August to October.
+- **Sai Rung Waterfall,** the "rainbow waterfall", is in another part of the park, 35 to 40 km by road from headquarters, so treat it as a separate trip. It has four tiers. The first is about 900 metres' walk from the ranger station and the last about 1.2 km. Go in the rainy season or just after it. Between 11am and 4pm the sun in the spray can make a rainbow.
 
-- Fill up on water and snacks at the stalls near the entrance; options thin out fast once you're on the trail
-- Wear proper hiking shoes for the Tham Phra Ruang scramble, sandals aren't enough on the loose rock
-- Bring a flashlight or headlamp if you want to explore inside the cave chambers
-- Start as close to opening time as your schedule allows, both for cooler hiking and because the 2pm closure leaves less margin than it seems
+## Getting there
 
-There's no ticket booth with fixed foreign-visitor pricing widely published for this park the way there is at Sukhothai Historical Park, so confirm current entrance fees at the gate rather than assuming a figure in advance. Cash is the safe assumption for any small entrance or parking fee, since card facilities this far from town are unlikely.
+It's about 25 km by road from Old Sukhothai to park headquarters, 35 to 45 minutes by car or motorbike. No bus goes to the gate. If you don't drive, hire a driver and agree on the pickup time before you start walking. The other way is to get off a bus in Khiri Mat, on Highway 101, and hire a songthaew (a pickup truck with benches in the back) for the last 16 km.
+
+## What to bring
+
+- **Water,** two litres or more each. There are taps along the trail, but you'd need a filter bottle to drink from them.
+- **Shoes with good grip.** Sandals won't do on the rocks.
+- **Lunch.** There's a canteen at headquarters, and only snacks at the top.
+- **A torch,** in case the walk down takes longer than you planned.
+- **Cash in baht** for the park fee, the tent and the stall. Foreign visitors pay a higher fee than Thais.

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hac-sa-lou-lim-ioc-garden
-srcHash: '5d4bd7db1fbd'
+srcHash: '7ce375a2ed3a'
 title: 'Jardín de Lou Lim Ioc: guía de viaje de la península de Macao (4.4★)'
 description: El Jardín de Lou Lim Ioc (Lou Lim Ioc Garden) se encuentra en el 10 de la Estrada de Adolfo Loureiro, en la península de Macao, a poca distancia a pie de la plaza de Tap Seac. Con 4.4★ (729 reseñas), le contamos qué opinan los visitantes, el horario y consejos prácticos.
 quickAnswer: El Jardín de Lou Lim Ioc (Lou Lim Ioc Garden) se encuentra en el 10 de la Estrada de Adolfo Loureiro, en la península de Macao, a pocos minutos a pie de la plaza de Tap Seac. Se trata de un pequeño jardín amurallado al estilo de Suzhou, con pabellones, un puente en zigzag y un estanque de lotos. Abre todos los días de 6am a medianoche. Calcule entre 45 minutos y una hora de visita; si busca tranquilidad, lo ideal es ir a primera hora de la mañana o ya de noche.
@@ -52,13 +52,13 @@ Enfrente se levanta la rocalla, una colina artificial de piedra erosionada. Por 
 
 En los márgenes se reparten pabellones más pequeños. No son piezas de exposición, sino rincones a la sombra donde detenerse a contemplar, y ahí reside precisamente su gracia. Este jardín se disfruta más sentado que tachando lugares de una lista.
 
-## De las seis de la mañana a medianoche
+## El jardín por la mañana y de noche
 
 Su amplio horario es poco habitual. Las puertas abren a las 6am y cierran a medianoche todos los días de la semana, de modo que puede acudir prácticamente a cualquier hora. Y según el momento, encontrará dos jardines muy distintos.
 
-A primera hora, los parques de Macao se llenan de gente que hace ejercicio. Es posible que vea a vecinos practicando taichí, estirando o dando vueltas antes de ir a trabajar. Desde media mañana hasta la tarde llegan más visitantes, y con ellos la sombra y el calor del día.
+A primera hora, los parques de Macao se llenan de gente que hace ejercicio. Es posible que vea a vecinos practicando taichí, estirando o dando vueltas antes de ir a trabajar. Desde media mañana hasta la tarde llegan más visitantes y aprieta el calor, aunque nunca falta sombra.
 
-Al caer la noche, el jardín se ilumina y reina una calma mucho mayor. Si cena cerca de Tap Seac, es fácil dar un paseo vespertino, siempre que salga antes de medianoche.
+Al caer la noche, el jardín se ilumina y reina una calma mucho mayor. Si cena cerca de Tap Seac, es fácil añadir un paseo nocturno, siempre que salga antes de medianoche.
 
 ## Cómo recorrer el jardín con discreción
 

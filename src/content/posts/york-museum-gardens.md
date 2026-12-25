@@ -20,41 +20,43 @@ gallery:
     license: "wikimedia"
     source: "https://commons.wikimedia.org/wiki/File:York_Museum_Gardens_Edible_Wood.jpg"
 place:
-  id: "ChIJm6Unw6cxeUgR5tx9zhqBHVk"
-  name: "Museum Gardens"
-  address: "Museum St, York YO1 7FR, UK"
+  id: ChIJm6Unw6cxeUgR5tx9zhqBHVk
+  name: Museum Gardens
+  address: Museum St, York YO1 7FR, UK
   rating: 4.7
   userRatingsTotal: 9388
-  googleMapsUrl: "https://maps.google.com/?cid=6421430595833683174&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=6421430595833683174&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 53.96154440000001
   lng: -1.088125
-  phone: "+44 1904 687687"
+  phone: +44 1904 687687
   openingHours:
-    - "Monday: 9:00 AM – 6:00 PM"
-    - "Tuesday: 9:00 AM – 6:00 PM"
-    - "Wednesday: 9:00 AM – 6:00 PM"
-    - "Thursday: 9:00 AM – 6:00 PM"
-    - "Friday: 9:00 AM – 6:00 PM"
-    - "Saturday: 9:00 AM – 6:00 PM"
-    - "Sunday: 9:00 AM – 6:00 PM"
+    - 'Monday: 9:00 AM – 6:00 PM'
+    - 'Tuesday: 9:00 AM – 6:00 PM'
+    - 'Wednesday: 9:00 AM – 6:00 PM'
+    - 'Thursday: 9:00 AM – 6:00 PM'
+    - 'Friday: 9:00 AM – 6:00 PM'
+    - 'Saturday: 9:00 AM – 6:00 PM'
+    - 'Sunday: 9:00 AM – 6:00 PM'
+  hoursSource: https://www.yorkmuseumgardens.org.uk/your-visit/visitor-information/
 tags:
   - "york"
   - "park"
-quickAnswer: "Museum Gardens in York is a free botanical park on Museum Street, between Lendal Bridge and the River Ouse, a 10-minute walk from York station. It holds the Roman Multangular Tower, the ruins of St Mary's Abbey and the Yorkshire Museum. The gates are open 9am to 6pm every day, and an hour covers the gardens; allow longer if you add the museum."
+quickAnswer: Museum Gardens in York is a free botanical park on Museum Street, between Lendal Bridge and the River Ouse, a 10-minute walk from York station. It holds the Roman Multangular Tower, the ruins of St Mary's Abbey and the Yorkshire Museum. The gates are open 9am to 6pm daily, except 25 and 26 December and 1 January. An hour covers the gardens; allow longer if you add the museum.
 faq:
-  - q: "How do I get to Museum Gardens from York station?"
-    a: "Walk along Station Road and cross Lendal Bridge. The main gate is on Museum Street, on your left just after the bridge. It takes about 10 minutes on flat ground. There is a second entrance on Marygate."
-  - q: "What are the opening hours?"
-    a: "The gardens are open 9am to 6pm every day of the week. The gates close at 6pm even on light summer evenings, so plan sunset views somewhere else."
-  - q: "Do I need a ticket?"
-    a: "Not for the gardens, which are free to walk around. The Yorkshire Museum inside the grounds needs its own ticket. You can buy it at the museum or on the York Museums Trust website."
-  - q: "How long should I spend there?"
-    a: "About an hour for the gardens, the Multangular Tower and St Mary's Abbey. Allow another two hours if you visit the Yorkshire Museum."
-  - q: "What is nearby?"
-    a: "King's Manor, Exhibition Square, York Art Gallery and Bootham Bar are just beyond the abbey side. York Minster is a short walk along the city walls. The River Ouse and Lendal Bridge run along the gardens' edge."
+  - q: How do I get to Museum Gardens from York station?
+    a: Walk along Station Road and cross Lendal Bridge. The main gate is on Museum Street, on your left just after the bridge. It takes about 10 minutes on flat ground. There is a second entrance on Marygate.
+  - q: What are the opening hours?
+    a: The gardens open 9am to 6pm every day except Christmas Day, Boxing Day and New Year's Day, when they stay closed. On Christmas Eve and New Year's Eve the gates close at 4pm. On all other days they shut at 6pm even on light summer evenings, so plan sunset views somewhere else.
+  - q: Do I need a ticket?
+    a: Not for the gardens, which are free to walk around. The Yorkshire Museum inside the grounds needs its own ticket. You can buy it at the museum or on the York Museums Trust website.
+  - q: How long should I spend there?
+    a: About an hour for the gardens, the Multangular Tower and St Mary's Abbey. Allow another two hours if you visit the Yorkshire Museum.
+  - q: What is nearby?
+    a: King's Manor, Exhibition Square, York Art Gallery and Bootham Bar are just beyond the abbey side. York Minster is a short walk along the city walls. The River Ouse and Lendal Bridge run along the gardens' edge.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-26'
 ---
 
 ## Ten acres between the river and the Roman wall
@@ -95,9 +97,9 @@ The main gate is on Museum Street, on the city side of Lendal Bridge. From York 
 
 The second entrance is on Marygate, on the north side. Use it if you're coming from Bootham or walking along the river path from the Scarborough Bridge direction. Exhibition Square, York Art Gallery and Bootham Bar are just beyond the abbey side. That makes the gardens an easy link between the river and the old city walls.
 
-## Picnics, squirrels and the 6pm gate
+## Picnics, squirrels and closing time
 
-The gardens keep the same hours every day of the week, 9am to 6pm. On long summer evenings that catches people out: the light lasts well past closing, but the gates don't stay open. Make the abbey your afternoon stop, not your sunset one.
+The gardens keep the same hours all week and all year, 9am to 6pm. The exceptions come at the holidays: closed on 25 and 26 December and 1 January, and a 4pm close on 24 and 31 December. On long summer evenings that catches people out: the light lasts well past closing, but the gates don't stay open. Make the abbey your afternoon stop, not your sunset one.
 
 Some practical points:
 

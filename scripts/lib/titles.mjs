@@ -23,13 +23,27 @@ export function cleanVenueName(name) {
   if (s.includes(' / ')) s = s.split(' / ')[0].trim();
   const latin = s.replace(/[^ -ɏḀ-ỿ]/g, ' ').replace(/\s+/g, ' ').trim();
   // "Jumunjin Lighthouse (주문진등대)" must not leave "( )" behind: five titles did (2026-12-24).
-  if (/[A-Za-z].*[A-Za-z]/.test(latin)) s = latin.replace(/\s*(?:\(\s*\)|\[\s*\])/g, '').trim();
-  // Tidy separators left dangling after stripping a bilingual half.
+  if (/[A-Za-z].*[A-Za-z]/.test(latin)) s = latin === s ? s.replace(/\s*(?:\(\s*\)|\[\s*\])/g, '').trim() : tidyStripped(latin);
+  // Tidy separators left dangling after stripping a bilingual half, and the comma
+  // some listings end on: "Shri Nageshi Temple,: Goa Travel Guide" was live (2026-12-26).
   s = s
-    .replace(/\s*[|/·–—-]+\s*$/g, '')
-    .replace(/^\s*[|/·–—-]+\s*/g, '')
+    .replace(/\s*[|/·–—,;-]+\s*$/g, '')
+    .replace(/^\s*[|/·–—,;-]+\s*/g, '')
     .trim();
   return s;
+}
+
+// The punctuation of a local name is Latin text and survives the letters around
+// it: "Kok-Saray (Кок-Сарай)" became "Kok-Saray ( - )" and went live as a title
+// (2026-12-26). Runs only on a name that lost letters, so "Bar (-1)" keeps its floor.
+function tidyStripped(s) {
+  return s
+    .replace(/\s*[([][^\p{L}\p{N}()[\]]*[)\]]/gu, '')
+    .replace(/([([])[\s,;|/·–—-]+/g, '$1')
+    .replace(/[\s,;|/·–—-]+([)\]])/g, '$1')
+    .replace(/([|/·–—-])(?:\s+[|/·–—-])+(?=\s)/g, '$1')
+    .replace(/\s+([,;])/g, '$1')
+    .trim();
 }
 
 // Venue-first, ~45 chars where possible (so BaseLayout can append the brand
@@ -82,7 +96,8 @@ export function makeTitle(name, target, place) {
   const region = target.region;
   let base = cleanVenueName(name);
   const reg = region.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-  const deEchoed = base.replace(new RegExp(`[\\s,\\-–—]+${reg}$`, 'i'), '').trim();
+  // "|" and "·" too: "… San Francisco | Lima" kept its bar before the colon (2026-12-26).
+  const deEchoed = base.replace(new RegExp(`[\\s,;|·\\-–—]+${reg}$`, 'i'), '').trim();
   // Only de-echo when what's left still stands on its own. Stripping the city from
   // "Classical Gardens of Suzhou" / "CQ @ Clarke Quay" / "Vieux Lyon" left a
   // dangling connector — "Classical Gardens of: Suzhou Travel Guide" — or a

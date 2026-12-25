@@ -1,70 +1,78 @@
 ---
 lang: es
 slug: sukhothai-ramkhamhaeng-national-park
-srcHash: 'f943d878cc37'
+srcHash: '44e898f18e99'
 title: 'Parque Nacional Ramkhamhaeng: guía de viaje de Sukhothai (4.7★)'
-description: 'El Parque Nacional Ramkhamhaeng se encuentra en la cordillera de Khao Luang, unos 25-30 km al oeste del casco histórico de Sukhothai, y sigue siendo lo bastante tranquilo como para considerarse una excursión de un día poco conocida. 4.7★ (1.476 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: El Parque Nacional Ramkhamhaeng se encuentra en la cordillera de Khao Luang, unos 25-30 km al oeste del casco histórico de Sukhothai, y sigue siendo lo bastante tranquilo como para considerarse una excursión de un día poco conocida. Las puertas abren a las 7:00 los días de semana y a las 6:00 los fines de semana, pero todo cierra a las 14:00, así que se trata de una salida matinal, no de una tarde entera. Conviene llevar vehículo propio o contratar un conductor, ya que no hay transporte público que suba por la carretera de montaña.
+description: 'El Parque Nacional Ramkhamhaeng abarca el Khao Luang, la montaña de 1.200 metros situada a 25 km por carretera al sur de la antigua Sukhothai, con un sendero empinado hasta un campamento y varios miradores. 4.7★ (1.476 reseñas): lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: 'El Parque Nacional Ramkhamhaeng abarca el Khao Luang, la montaña de 1.200 metros situada a 25 km por carretera al sur de la antigua Sukhothai. Se viene sobre todo por el sendero a la cumbre: 3,7 km muy empinados, de tres a cuatro horas de subida y unas dos de bajada. Llegue a la sede del parque hacia las 8:00. A primera hora de la tarde los guardas ya no dejan empezar la subida, y el camino no tiene luces. La cumbre suele cerrar de marzo a mayo, aproximadamente.'
 faq:
   - q: ¿Cómo se llega al Parque Nacional Ramkhamhaeng desde Sukhothai?
-    a: No existe autobús público hasta el parque. Hay que alquilar una moto o un coche, o contratar un conductor desde el casco histórico de Sukhothai; el trayecto dura aproximadamente una hora pasando por el distrito de Khiri Mat.
+    a: Ningún autobús llega hasta la entrada. Alquile un coche o una moto, o contrate un conductor para todo el día. De la antigua Sukhothai a la sede del parque hay unos 25 km, entre 35 y 45 minutos por carretera. También puede bajarse de un autobús en Khiri Mat y contratar allí un songthaew para los últimos 16 km.
   - q: ¿Cuál es el horario de apertura?
-    a: De 7:00 a 14:00 de lunes a viernes, y de 6:00 a 14:00 los sábados y domingos. El parque cierra sin excepción a las 14:00 todos los días, así que conviene planear una visita matinal.
+    a: 'El parque abre todos los días del año, más o menos de 8:00 a 16:30. El sendero a la cumbre tiene sus propios límites: los guardas no dejan subir a quien llega tarde (el tope ha estado en torno a las 13:30) y suele cerrar de marzo a mayo, aproximadamente. Si viene por la subida, llame antes al +66 98 883 9297.'
   - q: ¿Cuál es la caminata principal dentro del parque?
-    a: La ruta más popular lleva hasta Tham Phra Ruang, una cueva de piedra caliza vinculada a la época de Sukhothai, con un recorrido de ida y vuelta de 30 a 45 minutos que incluye algo de trepada. Los excursionistas más en forma pueden continuar hacia la cresta de la cumbre de Khao Luang.
+    a: El sendero que sube al Khao Luang. Son 3,7 km de ida, empinados, entre rocas y raíces. Calcule de tres a cuatro horas para subir y unas dos para bajar, o pase la noche en el campamento de arriba.
   - q: ¿Cuál es la mejor época del año para visitarlo?
-    a: La estación fresca, aproximadamente de noviembre a febrero, ofrece las vistas más despejadas y la mayor actividad de las plantas en flor. Conviene evitar el sendero justo después de lluvias fuertes durante la temporada de lluvias, de junio a octubre, cuando la trepada hacia la cueva se vuelve resbaladiza.
+    a: De noviembre a febrero, cuando el aire es más fresco y la llanura suele verse más nítida. Hacia febrero, el humo de la quema de los campos puede enturbiar la vista. De junio a octubre todo está verde y las cascadas llevan agua, pero el sendero resbala. De marzo a mayo, aproximadamente, la cumbre suele estar cerrada.
   - q: ¿Hay mucha gente y qué más hay cerca?
-    a: Recibe muchas menos visitas que el Parque Histórico de Sukhothai, por lo que los senderos suelen estar tranquilos incluso los fines de semana. Se puede combinar con una parada en el pueblo del distrito de Khiri Mat, a la subida o a la bajada, para comer y repostar combustible.
+    a: No. Entre semana apenas se cruzará con unos cuantos excursionistas tailandeses. Los fines de semana de la estación fresca y los puentes hay más gente, sobre todo en el campamento. La subida ocupa el día entero, así que reserve otro día para el Parque Histórico de Sukhothai.
 ---
 
-La mayoría de los visitantes de Sukhothai no van más allá de los templos de ladrillo del parque histórico, y precisamente por eso el Parque Nacional Ramkhamhaeng parece pertenecer a otra provincia. Aquí se encuentra Khao Luang, un macizo de piedra caliza y arenisca que se eleva de golpe sobre la llanura central plana, y el parque envuelve sus laderas superiores con una mezcla de bosque seco siempre verde, pinares en altura y las formaciones rocosas erosionadas por las que la cordillera es conocida.
+Casi todo el mundo viene a Sukhothai por el terreno llano: templos de ladrillo, estanques con lotos y una bicicleta alquilada. Al sur de todo eso, una montaña cubierta de bosque se levanta de golpe sobre los arrozales. Es el Khao Luang, de unos 1.200 metros, el punto más alto de la provincia. En torno a él se creó en 1980 el Parque Nacional Ramkhamhaeng.
 
-El nombre honra al rey Ramkhamhaeng, el gobernante de la era de Sukhothai al que se le atribuye el desarrollo de la escritura tailandesa, y la tradición local sostiene que las cuevas y las alturas de Khao Luang estuvieron ligadas a la vida espiritual del antiguo reino. Compruebe o no cada leyenda, está claro que la montaña tuvo gran importancia para quienes construyeron su capital a su sombra.
+El parque lleva el nombre del rey Ramkhamhaeng, a quien se atribuye la escritura tailandesa. La montaña también contaba para el antiguo reino: en ella hay una huella de Buda tallada en pizarra a la que se calculan unos 600 años.
 
-## Cómo subir a la montaña
+No lo confunda con el Parque Nacional Khao Luang, cerca de Nakhon Si Thammarat, en el sur del país. Se llama igual, pero es otra montaña.
 
-No existe una ruta de autobús público hacia el parque, así que hará falta transporte propio, una moto alquilada o un conductor contratado desde la ciudad de Sukhothai. La carretera pavimentada asciende de forma constante desde la ciudad del distrito de Khiri Mat, con curvas cerradas que hacen recomendable llevar un vehículo de confianza en pendientes.
+## La subida al Khao Luang
 
-Conviene calcular casi una hora de trayecto desde el casco histórico de Sukhothai, más si se hacen paradas en los miradores junto a la carretera durante la subida. Cerca de la entrada del parque y del centro de visitantes se agrupan algunos puestos básicos de comida, útiles para reponer agua antes de empezar a caminar, ya que más arriba apenas hay nada a la venta.
+El sendero sale de la sede del parque y mide 3,7 km. Suena a paseo, pero no lo es. Sube con fuerza casi todo el tiempo, entre rocas y raíces, y la mayoría tarda de tres a cuatro horas en llegar arriba y unas dos en bajar. Es difícil perderse, eso sí: hay carteles que indican cuánto se lleva recorrido.
 
-## La franja horaria de 7:00 a 14:00
+Por el camino pasará por:
 
-Este parque mantiene un horario inusualmente corto: de 7:00 a 14:00 de lunes a viernes, con una apertura más temprana, a las 6:00, los fines de semana. No hay acceso alguno por la tarde ni por la noche, algo que sorprende a quienes están acostumbrados a parques que permanecen abiertos hasta el atardecer.
+- **Un arroyo y árboles enormes** en el primer tramo, donde el bosque es más espeso.
+- **Un mirador a media subida,** con bancos de bambú y la primera vista de la llanura.
+- **Sai Ngam,** un viejo baniano hacia el kilómetro 2,5, con las raíces extendidas sobre la roca. Todo el mundo para aquí a descansar.
+- **La cueva de los murciélagos,** justo debajo de la cima. Es un agujero pequeño con murciélagos dentro: lleve una linterna si siente curiosidad y no espere más.
 
-Esa hora de cierre no es una sugerencia: es el momento exacto en que se cierran las puertas, así que conviene planear la visita como una salida matinal y estar de vuelta antes de primera hora de la tarde. Llegar justo a la apertura también es la mejor estrategia para aprovechar las temperaturas más frescas, ya que los tramos de roca expuesta se calientan rápido en cuanto el sol está alto.
+## En la cima
 
-## Tham Phra Ruang y los senderos hacia la cumbre
+El sendero no termina en un pico, sino en un campamento, en un claro del bosque. Hay un puesto pequeño con agua, fideos instantáneos y arroz con tortilla, y de allí salen los caminos a las distintas cumbres.
 
-El elemento más conocido del parque es Tham Phra Ruang, una cueva de piedra caliza asociada al período de Sukhothai, a la que se llega por un sendero señalizado desde la zona principal de visitantes. Escalones y una trepada asistida con cuerda conducen a través de rocas hasta la boca de la cueva, y en el karst circundante hay cámaras más pequeñas que merece la pena explorar con una linterna.
+- **Khao Narai** es la que conviene si va justo de tiempo. Está a unos 400 metros por el camino de la derecha, con rocas desnudas sobre el valle. Quienes acampan vienen aquí a ver amanecer.
+- **El punto más alto,** algo por encima de los 1.200 metros, está subiendo por el camino de la izquierda.
 
-Más allá de la cueva, los senderos continúan hacia la cresta de la cumbre de Khao Luang, atravesando distintos tipos de bosque a medida que se gana altitud. Hay señalización, pero no es abundante, por lo que un guía o un mapa claro del centro de visitantes resulta útil si se piensa ir más allá del circuito de la cueva.
+Si baja el mismo día, elija una y emprenda el regreso a las 15:00. En diciembre el sol se pone antes de las 18:00 y el camino no tiene luces.
 
-- Cueva de Tham Phra Ruang: trepada de dificultad moderada, entre 30 y 45 minutos de ida y vuelta desde el inicio del sendero
-- Sendero a la cumbre: una excursión de medio día para caminantes en buena forma física, con tramos empinados
-- Senderos a las cascadas cerca de la entrada: opciones más cortas y aptas para familias cuando el caudal de agua es suficiente
+## Cuándo ir
 
-## Leer la roca: la muralla fronteriza de Sukhothai
+**De noviembre a febrero** es cuando mejor se camina. El aire de la cresta es fresco y la llanura se ve más nítida en la primera mitad de la temporada; hacia febrero, el humo de la quema de los campos puede enturbiarla.
 
-Algo que distingue a este parque de otras montañas boscosas de la región es la presencia de un antiguo muro de piedra que recorre parte de la cresta, considerado una estructura defensiva del reino de Sukhothai que protegía su frontera occidental. Caminar junto a él supone seguir un límite que fue importante para una capital de los siglos XIII y XIV, y no el perímetro de un parque moderno.
+**De junio a octubre** el bosque está más verde y las cascadas llevan agua. A cambio, las rocas y las raíces resbalan, y las nubes suelen tapar los miradores a mediodía.
 
-Se trata de una línea baja y desgastada de piedras apiladas, sin nada monumental, fácil de pasar por alto si no se está atento. Conviene preguntar al personal de la entrada dónde el sendero se cruza con ella, ya que no siempre está señalizada con claridad.
+**De marzo a mayo, aproximadamente,** el sendero a la cumbre y el campamento suelen cerrar para que el bosque se recupere. Las fechas cambian cada año, así que llame antes de organizar el viaje en torno a la subida: +66 98 883 9297.
 
-## El color de la estación fresca y las plantas nativas
+Sea cual sea el mes, llegue a la sede cuando abre el sendero, hacia las 8:00. Subirá con el fresco y le quedará tiempo para disfrutar de la cima. A quien llega demasiado tarde los guardas no le dejan subir, y el tope ha estado en torno a las 13:30.
 
-Los bosques del parque cambian notablemente según la estación. Los meses frescos, aproximadamente de noviembre a febrero, traen aire más seco y mejor visibilidad desde la cumbre, y es cuando muchos de los árboles en flor y orquídeas del parque están más activos, según destaca el propio parque respecto a su vida vegetal nativa.
+## Dormir en la montaña
 
-La temporada de lluvias, de junio a octubre, reverdece el bosque, pero puede dejar resbaladizos la trepada hacia la cueva y los tramos de sendero más empinados, por lo que es mejor evitarlos tras lluvias fuertes. La temporada calurosa, de marzo a mayo, resulta llevadera a primera hora de la mañana, pero se vuelve agotadora hacia el mediodía en las zonas de roca expuesta.
+Muchos excursionistas se quedan a ver la puesta de sol y el amanecer. Se pueden alquilar tienda y esterilla. Resérvelas en la sede antes de empezar a subir, no arriba, sobre todo en fines de semana y puentes. En la estación fresca lleve saco de dormir y una chaqueta: a 1.200 metros las noches son frías.
 
-## Cómo visitarlo sin saturar el sendero
+En plena temporada hay porteadores que suben el equipaje y cobran por kilo. Pregunte al parque unos días antes. Si prefiere dormir en una cama, hay bungalós abajo, junto a la sede.
 
-Como el Parque Nacional Ramkhamhaeng aún no forma parte del itinerario habitual de Sukhothai, a diferencia del parque histórico, es frecuente disfrutar de largos tramos de sendero en soledad, incluso una mañana de fin de semana. Ahí radica parte de su atractivo: recompensa a quienes están dispuestos a ir un poco más allá de las ruinas de los templos donde todos los demás se detienen.
+## Si no quiere subir
 
-Algunos hábitos prácticos hacen que la visita resulte más sencilla:
+- **El sendero natural,** cerca de la sede, mide unos 3 km y lleva alrededor de dos horas. Pasa por la pequeña **cascada Hin Rang,** que solo lleva agua de agosto a octubre, más o menos.
+- **La cascada Sai Rung,** o «cascada del arcoíris», está en otra zona del parque, a entre 35 y 40 km por carretera de la sede, así que es una excursión aparte. Tiene cuatro saltos: el primero está a unos 900 metros a pie del puesto de los guardas y el último, a 1,2 km. Vaya en la estación de lluvias o justo después. Entre las 11:00 y las 16:00 el sol puede dibujar un arcoíris en el agua pulverizada.
 
-- Abastecerse de agua y aperitivos en los puestos cercanos a la entrada, ya que las opciones escasean rápidamente una vez en el sendero
-- Usar calzado adecuado de senderismo para la trepada de Tham Phra Ruang, pues las sandalias no bastan sobre la roca suelta
-- Llevar una linterna o linterna frontal si se quiere explorar el interior de las cámaras de la cueva
-- Comenzar la visita lo más cerca posible de la hora de apertura, tanto por el frescor para caminar como porque el cierre a las 14:00 deja menos margen del que parece
+## Cómo llegar
 
-No hay una taquilla con tarifas fijas para visitantes extranjeros ampliamente publicadas para este parque, como sí ocurre en el Parque Histórico de Sukhothai, así que conviene confirmar el precio de entrada vigente en la propia puerta en lugar de dar por hecho una cifra de antemano. Lo más seguro es llevar efectivo para cualquier pequeña tarifa de entrada o de aparcamiento, ya que es poco probable contar con la opción de pagar con tarjeta tan lejos de la ciudad.
+De la antigua Sukhothai a la sede del parque hay unos 25 km por carretera, entre 35 y 45 minutos en coche o en moto. Ningún autobús llega a la entrada. Si no conduce, contrate un conductor y acuerde la hora de recogida antes de echar a andar. Otra opción es bajarse de un autobús en Khiri Mat, en la carretera 101, y contratar un songthaew (una camioneta con asientos en la parte trasera) para los últimos 16 km.
+
+## Qué llevar
+
+- **Agua,** dos litros o más por persona. Hay grifos a lo largo del sendero, pero para beber de ellos hace falta una botella con filtro.
+- **Calzado con buen agarre.** Las sandalias no sirven en las rocas.
+- **El almuerzo.** En la sede hay comedor; arriba solo venden algo ligero.
+- **Una linterna,** por si la bajada se alarga más de lo previsto.
+- **Efectivo en bahts** para la entrada, la tienda de campaña y el puesto. Los extranjeros pagan más que los tailandeses.

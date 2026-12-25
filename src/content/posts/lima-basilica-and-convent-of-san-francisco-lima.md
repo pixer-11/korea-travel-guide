@@ -1,6 +1,6 @@
 ---
-title: "Basílica and Convent of San Francisco |: Lima Travel Guide"
-description: The Basílica and Convent of San Francisco | Lima stands on Jirón Lampa in Lima's historic centre, about two blocks from the Plaza Mayor. 4.6★ (18,169 reviews). What visitors say, hours, and tips.
+title: 'Basílica and Convent of San Francisco: Lima Travel Guide'
+description: The Basílica and Convent of San Francisco stands on Jirón Lampa in Lima's historic centre, about two blocks from the Plaza Mayor. 4.6★ (18,169 reviews). What visitors say, hours, and tips.
 country: "Peru"
 region: "Lima"
 category: "attraction"
@@ -20,26 +20,26 @@ gallery:
     license: "wikimedia"
     source: "https://commons.wikimedia.org/wiki/File:Lima_convento_san_francisco_de_asis.jpg"
 place:
-  id: "ChIJ9UnW-bPIBZERxR5lJ91WCGk"
-  name: "Basílica and Convent of San Francisco | Lima"
-  address: "XX3F+P6Q, Jr. Lampa, Lima 15001, Peru"
+  id: ChIJ9UnW-bPIBZERxR5lJ91WCGk
+  name: Basílica and Convent of San Francisco
+  address: XX3F+P6Q, Jr. Lampa, Lima 15001, Peru
   rating: 4.6
   userRatingsTotal: 18169
-  googleMapsUrl: "https://maps.google.com/?cid=7568394681644818117&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=7568394681644818117&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: -12.045655499999999
   lng: -77.026905
-  phone: "+51 1 4267377"
+  phone: +51 1 4267377
   openingHours:
-    - "Monday: 9:00 AM – 6:00 PM"
-    - "Tuesday: 9:00 AM – 6:00 PM"
-    - "Wednesday: 9:00 AM – 6:00 PM"
-    - "Thursday: 9:00 AM – 6:00 PM"
-    - "Friday: 9:00 AM – 6:00 PM"
-    - "Saturday: 9:00 AM – 6:00 PM"
-    - "Sunday: 9:00 AM – 6:00 PM"
+    - 'Monday: 9:00 AM – 6:00 PM'
+    - 'Tuesday: 9:00 AM – 6:00 PM'
+    - 'Wednesday: 9:00 AM – 6:00 PM'
+    - 'Thursday: 9:00 AM – 6:00 PM'
+    - 'Friday: 9:00 AM – 6:00 PM'
+    - 'Saturday: 9:00 AM – 6:00 PM'
+    - 'Sunday: 9:00 AM – 6:00 PM'
   busyness:
-    updated: 2026-10-23
+    updated: 2026-10-23T00:00:00.000Z
     weekdayQuiet:
       - 9
       - 10
@@ -52,11 +52,11 @@ place:
       - 15
       - 16
       - 17
-    venueId: "ven_6b47435731394a6c35527852455a424950622d576e55394a496843"
+    venueId: ven_6b47435731394a6c35527852455a424950622d576e55394a496843
 tags:
   - "lima"
   - "Basilica and Convent of San Francisco"
-quickAnswer: "The Basílica and Convent of San Francisco | Lima stands on Jirón Lampa in Lima's historic centre, about two blocks from the Plaza Mayor. You enter on a guided tour through the cloisters, the old library and the bone-lined catacombs. Go between 9am and 11am on a weekday, or 9am–10am on a weekend, and avoid weekend afternoons from 12pm–6pm, when it's at its busiest."
+quickAnswer: The Basílica and Convent of San Francisco stands on Jirón Lampa in Lima's historic centre, about two blocks from the Plaza Mayor. You enter on a guided tour through the cloisters, the old library and the bone-lined catacombs. Go between 9am and 11am on a weekday, or 9am–10am on a weekend, and avoid weekend afternoons from 12pm–6pm, when it's at its busiest.
 faq:
   - q: "When is the quietest time to visit the Basílica and Convent of San Francisco?"
     a: "On weekdays it's calmest from 9am to 11am. On weekends the quiet window is 9am–10am. The busiest stretch is weekend afternoons from 12pm to 6pm, so avoid those hours if you can."
@@ -70,6 +70,7 @@ faq:
     a: "The Plaza Mayor is about two minutes' walk west, with the Government Palace, the Cathedral of Lima and the Archbishop's Palace around it. Casa de Aliaga and the Casa de la Literatura Peruana, in the old Desamparados station, are a short walk north."
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-26'
 ---
 
 ## A yellow facade and a plaza full of pigeons
@@ -101,13 +102,13 @@ Your timing matters more here than at most Lima sights. On weekdays it's calmest
 
 How it works on the ground:
 
-- **Buy tickets at the window by the museum entrance**, which sits to the side of the church doors. Current prices are posted there and on the convent's official channels.
+- **Buy tickets at the window by the museum entrance**, which sits to the side of the church doors. Current prices are posted there.
 - **Ask for the next tour in your language.** Tours run in Spanish and English, and the English ones fill up first at busy times.
 - **Leave the camera down.** Photography is not allowed inside the museum or the catacombs, and guides do enforce it.
 - **Dress for a working church.** The basilica still holds Mass. Covered shoulders and quiet voices are expected if you step into the nave, and you should keep to the back during a service.
 - **Tip your guide** if the tour was good. It's customary, though not required.
 
-At the moment the convent opens 9am–6pm every day of the week. Church museums in Lima change their hours around religious holidays, so check the official listing before you plan a late visit.
+The convent opens 9am–6pm every day of the week. Church museums in Lima change their hours around religious holidays, so phone before you plan a late visit (+51 1 426 7377).
 
 ## Reaching Jirón Lampa
 

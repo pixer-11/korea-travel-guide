@@ -1,6 +1,6 @@
 ---
 title: "Elizabeth Tower: Cotai Travel Guide"
-description: "Elizabeth Tower in Cotai is Macau's take on London's famous clock tower, listed at Shop 2203D&E on Level 2 of the Shoppes at Cotai Central in the Sands Cotai Central complex."
+description: Elizabeth Tower in Cotai is a full-size, 96-metre copy of London's clock tower, standing outdoors in front of The Londoner Macao. The clock face puts on a one-minute show every hour, and the façade lights up from 7:30pm.
 country: "Macau"
 region: "Cotai"
 category: "attraction"
@@ -21,114 +21,85 @@ gallery:
     license: "foursquare"
     source: "https://foursquare.com/v/64244f95dfa0fc3c15efabea"
 place:
-  id: "ChIJEb79HypxATQRkOM8goXVVm0"
-  name: "Elizabeth Tower"
-  address: "Shop 2203D&E, Level 2 Shoppes at Cotai Central Sands Cotai Central Macao"
+  id: ChIJEb79HypxATQRkOM8goXVVm0
+  name: Elizabeth Tower
+  address: The Londoner Macao, Estrada do Istmo s/n, Cotai, Macao
+  addressSource: https://www.londonermacao.com/macau-attractions.html
   rating: 4.9
   userRatingsTotal: 52
-  googleMapsUrl: "https://maps.google.com/?cid=7878719367523656592&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=7878719367523656592&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 22.1472055
   lng: 113.56434589999999
-  phone: "+853 2882 2878"
-  openingHours:
-    - "Monday: Open 24 hours"
-    - "Tuesday: Open 24 hours"
-    - "Wednesday: Open 24 hours"
-    - "Thursday: Open 24 hours"
-    - "Friday: Open 24 hours"
-    - "Saturday: Open 24 hours"
-    - "Sunday: Open 24 hours"
-  busyness:
-    updated: 2026-12-06
-    weekdayQuiet:
-      - 18
-    weekendQuiet:
-      - 10
-      - 11
-      - 12
-      - 18
-    weekendBusy:
-      - 22
-    venueId: "ven_306d5656586f67384d4f6b5251544178707948393762454a496843"
+  phone: +853 2886 6888
+  hoursOmitted: an outdoor landmark, visible at any hour; the show times (clock face on the hour, façade 7:30-11:30pm, Changing of the Guard) are in the text
 tags:
   - "cotai"
   - "night view"
-quickAnswer: "Elizabeth Tower in Cotai is Macau's take on London's famous clock tower, listed at Shop 2203D&E on Level 2 of the Shoppes at Cotai Central in the Sands Cotai Central complex. It is currently listed as open 24 hours. Go between 6pm and 7pm on any day, or 10am–1pm at weekends, and avoid weekend evenings from 10pm to 11pm, which are usually the busiest."
+quickAnswer: 'Elizabeth Tower in Cotai is a full-size copy of London''s clock tower, 96 metres tall, in front of The Londoner Macao resort. It stands outdoors, so you can see it at any hour for free. On the hour the bells chime and the clock face plays a one-minute show. Evening is the best time to come: the whole façade puts on a light and sound show every hour from 7:30pm to 11:30pm.'
 faq:
-  - q: "Where exactly is Elizabeth Tower in Cotai?"
-    a: "It is listed at Shop 2203D&E, Level 2, Shoppes at Cotai Central, inside the Sands Cotai Central resort on the Cotai Strip. Follow the mall directory boards to Level 2."
-  - q: "When is the quietest time to visit?"
-    a: "It is usually calmest 6pm–7pm on weekdays. At weekends the quiet windows are 10am–1pm and 6pm–7pm. Avoid 10pm–11pm on weekends, which is typically the busiest hour."
-  - q: "Is it really open 24 hours?"
-    a: "It is currently listed as open 24 hours every day. Resort and attraction hours can change, so check with the resort before a very late or very early visit."
-  - q: "How do I get there from the ferry terminals?"
-    a: "Free resort shuttle buses run from Macau's ferry terminals and border crossings to the Cotai resorts. Check the current routes at the shuttle bays. A taxi to Sands Cotai Central also works, and covered walkways connect it to The Venetian next door."
-  - q: "How long should I spend there and what's nearby?"
-    a: "20–30 minutes covers the tower. Pair it with The Venetian Macao next door and the Parisian Macao's Eiffel Tower across the road, then take a short taxi to Taipa Village's Rua do Cunha for food."
+  - q: Where exactly is Elizabeth Tower in Cotai?
+    a: Outdoors in front of The Londoner Macao, on Estrada do Istmo (the Cotai Strip), across the road from The Venetian Macao. The Londoner used to be called Sands Cotai Central, so older maps and addresses may still show that name.
+  - q: When is the best time to see it?
+    a: After dark, and on the hour. The clock face plays its one-minute show every hour, day and night. The light and sound show on the façade beside it runs at half past each hour from 7:30pm to 11:30pm.
+  - q: Can you go up the tower?
+    a: The resort presents it as a landmark to look at and doesn't advertise a way up. For a view from above, the Eiffel Tower at The Parisian, across the road, has observation decks.
+  - q: How do I get there from the ferry terminals?
+    a: Free shuttle buses run to The Londoner from the ferry terminals, the airport, the border gates and the Hong Kong–Zhuhai–Macao Bridge port. By light rail, get off at Cotai East on the Taipa Line, take exit A and walk about ten minutes. There's also a direct coach, the One Bus, from Jordan in Hong Kong.
+  - q: How long should I spend there and what's nearby?
+    a: Fifteen minutes is enough for photos and one hourly clock show. Allow about two hours if you also want the façade show and the Changing of the Guard. The Venetian and The Parisian are across the road, City of Dreams is next door, and Taipa Village is a short taxi ride north.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-26'
 ---
 
-## A Westminster clock face on the Cotai Strip
+You see it before you see the resort: a Gothic clock tower, 96 metres tall, with palm trees at its feet. Elizabeth Tower in Cotai isn't a scaled-down souvenir. It's the same height as the one in London, and it stands at the north end of a façade that copies the Houses of Parliament. Behind them is The Londoner Macao, a resort with hotels, a mall and a casino.
 
-London's best-known clock tower has a stand-in on reclaimed land between Taipa and Coloane. You come here for a photo and a laugh. You find a Gothic Revival outline set into a resort complex, a short walk from a Venetian campanile and a half-size Eiffel Tower.
+The resort was called Sands Cotai Central until 2021. Some maps still use that name, or give a shop number inside the mall. Ignore the shop number. The tower is outside, on Estrada do Istmo, across the road from The Venetian.
 
-Elizabeth Tower is the official name of the London original. It was renamed in 2012 for Queen Elizabeth II's Diamond Jubilee, though most people still call it Big Ben, which is really the name of the great bell inside. The Cotai version keeps the proper name, and that is how you will find it on maps and signs.
+## What happens on the hour
 
-## Finding Shop 2203D&E
+Two different shows run to the clock here, and they're easy to mix up.
 
-The listed address is precise: Shop 2203D&E, Level 2, Shoppes at Cotai Central, inside Sands Cotai Central. The mall's levels connect through long indoor walkways, so use the directory boards and head for Level 2. Don't wander the ground floor looking for it.
+- **The clock face.** On every hour, day and night, the bells chime and the dial turns into a screen for a one-minute show of London scenes. The original in Westminster doesn't do that.
+- **The façade.** The Londoner Light and Sound Spectacular runs at half past each hour from 7:30pm to 11:30pm. Black cabs, double-decker buses and a royal carriage cross a wall 400 metres long, to music from James Bond, the Beatles and Robbie Williams.
 
-Getting to Cotai is simple from either ferry terminal or the Border Gate:
+Around Christmas and Chinese New Year the lights and music change with the season.
 
-- **Free resort shuttle buses** run from the ferry terminals and border crossings to the big Cotai resorts. Check the current routes at the shuttle bays, because they change.
-- **Taxis** go to the resort's main drop-off. Show the driver "Sands Cotai Central" in writing.
-- **On foot from neighbouring resorts:** covered pedestrian links join the Cotai Strip properties, so you can walk across from The Venetian Macao without going out into the heat.
+## Inside The Londoner
 
-## The 6pm hinge
+The main lobby is the Crystal Palace, an atrium three levels high. This is where the **Changing of the Guard** takes place: more than 20 performers in bearskin hats and red tunics, with trumpets, drums and moving LED screens.
 
-This place has an odd daily rhythm. It is currently listed as open 24 hours, and the quietest hour is the same on weekdays and weekends: 6pm–7pm. That is when daytime shoppers leave and the dinner and gaming crowd hasn't yet filled the walkways.
+- **Tuesday to Thursday:** 6pm and 8:30pm
+- **Friday to Sunday and public holidays:** 4pm, 6pm and 8:30pm
+- **Mondays:** no show
 
-At weekends you get a second quiet stretch from 10am to 1pm. That suits anyone arriving on a morning ferry from Hong Kong. Try not to come between 10pm and 11pm on a Saturday or Sunday. That's the peak, when after-dinner groups crowd the photo spots.
+Times move on some holidays, so check The Londoner's website if the show is your reason for coming.
 
-Twenty to thirty minutes is enough for the tower itself. The 24-hour listing is unusual for an attraction, and resort hours can change, so check with the resort before planning a very late visit.
+The resort has collected a few more pieces of London too: a red Routemaster bus from 1966, copies of Nelson's Column and the Landseer lions from Trafalgar Square, and the Shaftesbury Memorial Fountain from Piccadilly Circus.
 
-## Reading the replica against the original
+## Photographing the tower
 
-The details you see here copy a real building. The London tower was designed by Augustus Pugin as part of Charles Barry's rebuilt Palace of Westminster after the 1834 fire, and it was finished in 1859. Pugin gave it its familiar features:
+- **To get all of it in,** cross Estrada do Istmo to The Venetian's side, or use one of the footbridges. From the forecourt the tower is too tall for the frame.
+- **The 1966 bus** stands out front with the façade behind it, so that's the easy London shot.
+- **Dusk** gives the best light, when the façade is already lit and the sky still has some colour.
+- **Casino floors are off limits for cameras,** and you have to be 21 to enter them. The mall, the lobby and the forecourt are open to everyone.
 
-- **Four clock dials**, one on each face, with gilded detailing around them
-- **Pointed Gothic tracery** running up the shaft in vertical panels
-- **A steep, spired roof** above the belfry, ending in a slim finial
+## How the copy compares
 
-The fun is in checking how much has carried over. Look at the dial and the stonework panels below it first, because those are what make the original instantly recognisable. Then step back and look at it beside the resort's other London touches.
+The London tower was finished in 1859, to Augustus Pugin's design, as part of the rebuilt Palace of Westminster. It has been called Elizabeth Tower since 2012, when it was renamed for Queen Elizabeth II's Diamond Jubilee. Big Ben is only the great bell inside, though hardly anyone sticks to that.
 
-## Photo manners on a casino strip
+The Macau one looks like limestone, but its skin is made of cast panels of glass-fibre-reinforced concrete on a frame of concrete and steel.
 
-Cotai has its own etiquette, and it's mostly about cameras. Photography is fine in shopping malls and public walkways. It is not allowed on casino gaming floors, and security staff will step in quickly. Before you lift your phone, check whether a table or slot machine is in the shot.
+## Getting there
 
-A few more things to know:
+- **Free shuttle buses** run to The Londoner from the airport, the ferry terminals, the border gates and the Hong Kong–Zhuhai–Macao Bridge port. You don't need a room booking.
+- **Light rail:** Cotai East on the Taipa Line, exit A. The tower is about ten minutes' walk from there.
+- **From Hong Kong:** the One Bus coach runs from Jordan, in Kowloon, straight to The Londoner several times a day.
+- **On foot:** The Venetian and The Parisian are across the road, and City of Dreams is next door to the north.
 
-- **Age limit:** you must be 21 to enter gaming areas in Macau. Families can still walk the mall levels where the tower is listed.
-- **Money:** Macau patacas and Hong Kong dollars are both widely accepted in Cotai, and cards work in most mall shops. You'll often get change in patacas.
-- **Queues for photos:** nothing is formally organised. People wait their turn at the best angle, take a few frames and move on, so don't settle in for a long shoot when someone is waiting.
-- **Language:** staff in Cotai resorts generally speak English, Cantonese and Mandarin. Wayfinding signs are in English too.
+## An evening around the tower
 
-## Why it still feels like a find
+Be outside for the chimes at 7pm and stay for the façade show at 7:30pm. Then go in for the Changing of the Guard at 8:30pm, on any night but Monday. The mall has plenty of places to eat before or after. With small children, the 4pm or 6pm guard from Friday to Sunday is easier.
 
-Elizabeth Tower doesn't attract the crowds that gather at the Parisian's Eiffel Tower or the Venetian's canals. Few people review it, and most visitors walk through the Cotai Central malls without realising it's a separate landmark. Those who do find it rate it consistently well.
-
-The low traffic is what makes it worth the stop. You can take a clean photo of a Westminster landmark in tropical Macau without fighting a tour group, especially in that 6pm window.
-
-## Making a London-to-Paris loop of it
-
-The tower works best as one stop on a themed walk down the Strip. Cotai packs several European copies into a short distance, and you can link them through covered walkways:
-
-- **The Venetian Macao**, next door, with its indoor Grand Canal, painted-sky ceilings and gondoliers
-- **The Parisian Macao**, across the road, whose half-scale Eiffel Tower is the easiest landmark to spot on the Strip
-- **Galaxy Macau and City of Dreams**, on the other side of the Cotai road, for more dining and shopping
-
-If you'd like a break from the resorts, Taipa Village is a short taxi ride north. Rua do Cunha there is lined with almond-cookie and pork-chop-bun shops, and the low Portuguese-era houses are a world away from the replica towers.
-
-A good evening plan: start at the Parisian in late afternoon, reach Elizabeth Tower between 6pm and 7pm, then go to Taipa Village for dinner before the weekend 10pm–11pm rush builds back on the Strip.
+If you arrive while it's still light, The Parisian's Eiffel Tower has observation decks with a view along the Strip. Taipa Village, with its snack shops on Rua do Cunha, is a short taxi ride north.

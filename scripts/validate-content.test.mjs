@@ -82,6 +82,10 @@ flags('dangling connector before colon', 'BROKEN TITLE', { title: 'Classical Gar
 clean('accented name ending in a connector-looking syllable', { title: 'Panthéon: Paris Travel Guide (4.6★)' });
 flags('dangling connector after an accented word', 'BROKEN TITLE', { title: 'Musée de: Paris Travel Guide' });
 flags('empty brackets where the local name was', 'BROKEN TITLE', { title: 'Kurarie ( ): Seoul Travel Guide' });
+flags('a hyphen left in the brackets', 'BROKEN TITLE', { title: 'Kok-Saray ( - ): Where to Eat in Shymkent' });
+flags('a comma left before the colon', 'BROKEN TITLE', { title: 'Shri Nageshi Temple,: Goa Travel Guide' });
+flags('a bar left before the colon', 'BROKEN TITLE', { title: 'Convent of San Francisco |: Lima Travel Guide' });
+clean('brackets that hold a word, a bar between two names', { title: 'Museum of Art (MoA) | Annex: Seoul Travel Guide' });
 clean('a tour that spells its name with empty brackets', { title: "wave to earth 'the () pieces tour' Seoul: Dates, Tickets & Venue" });
 flags('filler subtitle regression', 'FILLER', { title: "Bukchon Hanok Village: A Visitor's Guide" });
 

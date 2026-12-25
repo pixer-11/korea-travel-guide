@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cotai-the-cotai-strip
-srcHash: '1f485642fa6f'
+srcHash: '11bb5867234a'
 title: 'Cotai Strip: guía de viaje (4.7★)'
 description: 'En Cotai (Macao), a lo largo de la Estrada do Istmo, se alinean los gigantescos complejos de hoteles y casinos que forman el Cotai Strip, cuyo mejor momento llega al anochecer, con las fachadas iluminadas. 4.7★ (289 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En Cotai (Macao), a lo largo de la Estrada do Istmo, se alinean los gigantescos complejos de hoteles y casinos que forman el Cotai Strip. Conviene visitarlo al anochecer, cuando se iluminan las fachadas. Está abierto las 24 horas. Para recorrer a pie The Venetian, The Parisian, The Londoner y City of Dreams, reserve una velada de tres a cinco horas. Puede llegar en los autobuses lanzadera gratuitos de los complejos o en el metro ligero de la línea de Taipa (Taipa Line).
@@ -18,7 +18,7 @@ faq:
     a: Justo al norte se encuentra la Vila de Taipa, con sus callejuelas en torno a la Rua do Cunha y las Casas-Museo de Taipa (Taipa Houses-Museum). Al sur, a un corto trayecto en taxi, están el pueblo de Coloane y la playa de Hac Sa. Para cruzar por el puerto de Hengqin, tome el metro ligero desde Lotus hasta Hengqin.
 ---
 
-Al caer el sol, súbase a la pasarela peatonal que cruza la Estrada do Istmo y gire despacio sobre sí mismo. A un lado brilla en dorado una torre Eiffel a media escala. A su espalda resplandece una réplica del Big Ben sobre The Londoner. Al otro lado de la calzada se alza el entramado de acero del Morpheus, con un gran hueco abierto en el centro. Hace una generación, nada de este suelo existía, y los edificios parecen saberlo.
+Al caer el sol, súbase a la pasarela peatonal que cruza la Estrada do Istmo y gire despacio sobre sí mismo. A un lado brilla en dorado una torre Eiffel a media escala. A su espalda resplandece una réplica a tamaño real del Big Ben, delante de The Londoner. Al otro lado de la calzada se alza el entramado de acero del Morpheus, con un gran hueco abierto en el centro. Hace una generación, nada de este suelo existía, y los edificios parecen saberlo.
 
 ## Una tierra que antes era mar
 

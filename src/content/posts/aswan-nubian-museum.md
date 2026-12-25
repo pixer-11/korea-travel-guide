@@ -15,26 +15,26 @@ heroImage:
     y: 40
 gallery: []
 place:
-  id: "ChIJCeghfVljNhQRR1EA_pXlJ8o"
-  name: "Nubian Museum"
-  address: "3VHQ+P67, Assuan, Sheyakhah Oula, Aswan 1, Aswan Governorate 1240842, Egypt"
+  id: ChIJCeghfVljNhQRR1EA_pXlJ8o
+  name: Nubian Museum
+  address: 3VHQ+P67, Assuan, Sheyakhah Oula, Aswan 1, Aswan Governorate 1240842, Egypt
   rating: 4.6
   userRatingsTotal: 4276
-  googleMapsUrl: "https://maps.google.com/?cid=14566863952127480135&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=14566863952127480135&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 24.0794249
   lng: 32.8891749
-  phone: "+20 97 2484133"
+  phone: +20 97 2484133
   openingHours:
-    - "Monday: 9:00 AM – 5:00 PM"
-    - "Tuesday: 9:00 AM – 5:00 PM"
-    - "Wednesday: 9:00 AM – 5:00 PM"
-    - "Thursday: 9:00 AM – 5:00 PM, 6:00 – 9:00 PM"
-    - "Friday: 9:00 AM – 5:00 PM, 6:00 – 9:00 PM"
-    - "Saturday: 9:00 AM – 5:00 PM"
-    - "Sunday: 9:00 AM – 5:00 PM"
+    - 'Monday: 9:00 AM – 5:00 PM'
+    - 'Tuesday: 9:00 AM – 5:00 PM'
+    - 'Wednesday: 9:00 AM – 5:00 PM'
+    - 'Thursday: 9:00 AM – 5:00 PM, 6:00 – 9:00 PM'
+    - 'Friday: 9:00 AM – 5:00 PM, 6:00 – 9:00 PM'
+    - 'Saturday: 9:00 AM – 5:00 PM'
+    - 'Sunday: 9:00 AM – 5:00 PM'
   busyness:
-    updated: 2026-11-09
+    updated: 2026-11-09T00:00:00.000Z
     weekdayQuiet:
       - 9
     weekendQuiet:
@@ -43,24 +43,26 @@ place:
       - 14
       - 15
       - 16
-    venueId: "ven_6f384a6c58705f414531525251684e6a6c5666686765434a496843"
+    venueId: ven_6f384a6c58705f414531525251684e6a6c5666686765434a496843
+  hoursSource: https://egymonuments.gov.eg/museums/nubia-museum/
 tags:
   - "aswan"
   - "Nubian Museum"
 quickAnswer: "The Nubian Museum in Aswan sits on the hillside above the Corniche, near the Old Cataract Hotel. It tells the story of Nubia from prehistory to the villages drowned by Lake Nasser. Arrive between 9am and 10am, when it's usually quietest. Avoid weekend afternoons from 2pm to 5pm, and plan on about two hours."
 faq:
-  - q: "When is the quietest time to visit the Nubian Museum?"
-    a: "The forecast puts the quietest window at 9am–10am, on weekdays and at weekends alike. The busiest period is weekends from 2pm to 5pm, so avoid it if you can."
-  - q: "How long should I spend at the Nubian Museum?"
-    a: "Allow about two hours for the indoor galleries and the landscaped garden. Three hours suits a slow read of the history sections."
-  - q: "Can I visit the Nubian Museum in the evening?"
-    a: "At the moment it has an extra 6pm–9pm session on Thursdays and Fridays, as well as daytime hours of 9am–5pm every day. It closes between 5pm and 6pm. Hours can change by season and during Ramadan, so check the official site first."
-  - q: "How do I get to the Nubian Museum from the Corniche?"
-    a: "It's up the hill from the Corniche, near the Old Cataract Hotel. You can walk the steep climb, but in the heat most visitors take a short taxi or ride-hailing trip up and walk back down."
-  - q: "What else is near the Nubian Museum?"
-    a: "The Fatimid Cemetery is close by. The Unfinished Obelisk is a short taxi ride away. Down on the Corniche you can catch a felucca or ferry to Elephantine Island."
+  - q: When is the quietest time to visit the Nubian Museum?
+    a: The forecast puts the quietest window at 9am–10am, on weekdays and at weekends alike. The busiest period is weekends from 2pm to 5pm, so avoid it if you can.
+  - q: How long should I spend at the Nubian Museum?
+    a: Allow about two hours for the indoor galleries and the landscaped garden. Three hours suits a slow read of the history sections.
+  - q: Can I visit the Nubian Museum in the evening?
+    a: Yes, on Thursdays and Fridays, when it reopens from 6pm to 9pm and sells tickets until 8pm. Daytime hours are 9am–5pm every day, with the ticket window closing at 4pm. During Ramadan the museum opens 9am–3pm, so check the official site if your trip falls then.
+  - q: How do I get to the Nubian Museum from the Corniche?
+    a: It's up the hill from the Corniche, near the Old Cataract Hotel. You can walk the steep climb, but in the heat most visitors take a short taxi or ride-hailing trip up and walk back down.
+  - q: What else is near the Nubian Museum?
+    a: The Fatimid Cemetery is close by. The Unfinished Obelisk is a short taxi ride away. Down on the Corniche you can catch a felucca or ferry to Elephantine Island.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-26'
 ---
 ## A building that looks like it grew out of the rock
 
@@ -93,11 +95,11 @@ Don't leave straight from the last gallery. The museum stands in landscaped grou
 
 There's little shade on the lower paths, and Aswan gets fiercely hot for much of the year. Walk the garden straight after your morning visit inside, while the sun is still low. Leave it until mid-afternoon and it's a different experience.
 
-## Thursday and Friday after dark
+## Going after dark
 
-At the moment the museum keeps an unusual schedule. It opens 9am–5pm every day. On Thursdays and Fridays it also reopens for an evening session from 6pm to 9pm. That makes it one of the few major sights in Aswan you can visit after sunset on those nights.
+The museum keeps an unusual schedule. It opens 9am–5pm every day, and on Thursdays and Fridays it reopens for an evening session from 6pm to 9pm. On those nights it is one of the few major sights in Aswan you can visit after sunset.
 
-Don't arrive at 5:30pm expecting to wander in: it shuts between sessions. Like most Egyptian museums, its hours can shift with the season, during Ramadan and on public holidays. Check the official antiquities site before you plan around the evening opening.
+The ticket window closes an hour before each session ends, at 4pm and at 8pm, and the doors are shut between 5pm and 6pm. During Ramadan the museum opens 9am–3pm, with the last ticket at 2pm. Public holidays can change things too, so check the official antiquities site before you plan around an evening visit.
 
 ## Getting the timing right
 

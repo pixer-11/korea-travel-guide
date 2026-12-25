@@ -15,24 +15,25 @@ heroImage:
     y: 55
 gallery: []
 place:
-  id: "ChIJF6VDkuB6ATQRvIAwb2hRiT8"
-  name: "Lou Lim Ioc Garden"
-  address: "10 Estr. de Adolfo Loureiro, Macao"
+  id: ChIJF6VDkuB6ATQRvIAwb2hRiT8
+  name: Lou Lim Ioc Garden
+  address: 10 Estr. de Adolfo Loureiro, Macao
   rating: 4.4
   userRatingsTotal: 729
-  googleMapsUrl: "https://maps.google.com/?cid=4578280005182718140&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=4578280005182718140&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 22.2006066
   lng: 113.5476172
-  phone: "+853 2831 5566"
+  phone: +853 2831 5566
   openingHours:
-    - "Monday: 6:00 AM – 12:00 AM"
-    - "Tuesday: 6:00 AM – 12:00 AM"
-    - "Wednesday: 6:00 AM – 12:00 AM"
-    - "Thursday: 6:00 AM – 12:00 AM"
-    - "Friday: 6:00 AM – 12:00 AM"
-    - "Saturday: 6:00 AM – 12:00 AM"
-    - "Sunday: 6:00 AM – 12:00 AM"
+    - 'Monday: 6:00 AM – 12:00 AM'
+    - 'Tuesday: 6:00 AM – 12:00 AM'
+    - 'Wednesday: 6:00 AM – 12:00 AM'
+    - 'Thursday: 6:00 AM – 12:00 AM'
+    - 'Friday: 6:00 AM – 12:00 AM'
+    - 'Saturday: 6:00 AM – 12:00 AM'
+    - 'Sunday: 6:00 AM – 12:00 AM'
+  hoursSource: https://nature.iam.gov.mo/c/park/detail/e9cfbdb8-2cb8-4e60-99eb-5c35ddb459b1
 tags:
   - macau peninsula
   - park
@@ -50,6 +51,7 @@ faq:
     a: "Walk north through the old streets for roughly 20 minutes, or take a taxi to Estrada de Adolfo Loureiro. Several city buses stop on the nearby avenues, so check a live route planner for the best line."
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-26'
 ---
 
 ## A Suzhou garden behind a city wall
@@ -86,7 +88,7 @@ Opposite stands the rockery, a man-made hill of eroded stone. Narrow paths climb
 
 Smaller pavilions sit around the edges. They're shaded places to stop and look rather than exhibits, and that's the point. The garden rewards sitting more than ticking things off.
 
-## Six in the morning to midnight
+## The garden by morning and by night
 
 The long hours are unusual. The gates open at 6am and close at midnight every day of the week, so you can come at almost any hour. That gives you two quite different gardens.
 

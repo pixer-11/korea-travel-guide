@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: lima-basilica-and-convent-of-san-francisco-lima
-srcHash: '465f2c61dd5f'
+srcHash: '935a35e81082'
 title: 'Basílica y Convento de San Francisco de Lima: guía de viaje'
 description: En pleno centro histórico de Lima, sobre el jirón Lampa y a unas dos cuadras de la Plaza Mayor, se levantan la Basílica y el Convento de San Francisco. Con 4.6★ (18,169 reseñas), reunimos aquí opiniones de visitantes, horarios y consejos.
 quickAnswer: En pleno centro histórico de Lima, sobre el jirón Lampa y a unas dos cuadras de la Plaza Mayor, se levantan la Basílica y el Convento de San Francisco. La visita se hace siempre con guía y recorre los claustros, la antigua biblioteca y las catacumbas revestidas de huesos. Lo ideal es acudir entre semana de 9am a 11am, o el fin de semana de 9am a 10am. Conviene evitar las tardes del sábado y el domingo, de 12pm a 6pm, que es cuando más gente hay.
@@ -47,13 +47,13 @@ Aquí el momento de la visita importa más que en casi cualquier otro lugar de L
 
 Algunas indicaciones prácticas:
 
-- **Compre la entrada en la taquilla junto al acceso del museo**, a un costado de las puertas de la iglesia. Allí, al igual que en los canales oficiales del convento, figuran los precios vigentes.
+- **Compre la entrada en la taquilla junto al acceso del museo**, a un costado de las puertas de la iglesia. Allí figuran los precios vigentes.
 - **Pida el próximo recorrido en su idioma.** Hay visitas en español y en inglés, y en las horas de mayor afluencia las de inglés son las primeras en completarse.
 - **Guarde la cámara.** Está prohibido fotografiar dentro del museo y de las catacumbas, y los guías hacen cumplir la norma.
 - **Vístase como corresponde a una iglesia en uso.** En la basílica se sigue celebrando misa. Si entra en la nave, se espera que lleve los hombros cubiertos y hable en voz baja; durante los oficios, permanezca al fondo.
 - **Deje una propina al guía** si el recorrido le ha gustado. Es costumbre, aunque no obligatorio.
 
-Actualmente el convento abre todos los días de la semana, de 9am a 6pm. Los museos eclesiásticos de Lima modifican sus horarios en las festividades religiosas, de modo que conviene consultar la información oficial antes de planear una visita a última hora.
+El convento abre todos los días de la semana, de 9am a 6pm. Los museos eclesiásticos de Lima modifican sus horarios en las festividades religiosas, de modo que conviene llamar antes de planear una visita a última hora (+51 1 426 7377).
 
 ## Cómo llegar al jirón Lampa
 

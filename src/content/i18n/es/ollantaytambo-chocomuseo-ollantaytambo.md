@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: ollantaytambo-chocomuseo-ollantaytambo
-srcHash: '4b83a47dc0b1'
+srcHash: '306246cc87c1'
 title: 'ChocoMuseo de Ollantaytambo: guía de viaje (4.2★)'
 description: En Ollantaytambo, el pueblo del Valle Sagrado del que parten casi todos los trenes a Machu Picchu, se encuentra la chocolatería ChocoMuseo. Con 4.2★ (125 reseñas), le contamos qué opinan los visitantes, su horario y algunos consejos.
-quickAnswer: ChocoMuseo es una chocolatería de Ollantaytambo, el pueblo del Valle Sagrado del que sale la mayoría de los trenes a Machu Picchu. Actualmente abre todos los días de 9am a 6pm, salvo los miércoles, cuando permanece cerrada. Para curiosear bastan 20–30 minutos; si reserva uno de los talleres que han dado fama a la marca ChocoMuseo, necesitará más tiempo.
+quickAnswer: ChocoMuseo es una chocolatería con un pequeño museo gratuito en Ollantaytambo, el pueblo del Valle Sagrado del que sale la mayoría de los trenes a Machu Picchu. Abre todos los días de 9am a 5pm, salvo los miércoles. Para curiosear bastan 20–30 minutos; si reserva uno de sus talleres de chocolate, necesitará más tiempo.
 faq:
   - q: ¿Abre el ChocoMuseo de Ollantaytambo los miércoles?
-    a: No. Según Google, los miércoles está cerrado. Los otros seis días abre de 9am a 6pm. Conviene confirmarlo poco antes de la visita, porque las tiendas pequeñas suelen modificar su horario en los días festivos.
+    a: No, los miércoles está cerrado. Los otros seis días abre de 9am a 5pm. Conviene confirmarlo poco antes de la visita, porque las tiendas pequeñas suelen modificar su horario en los días festivos.
   - q: ¿Cuánto tiempo hay que dedicar al ChocoMuseo de Ollantaytambo?
-    a: Para curiosear y comprar, cuente con 20–30 minutos. Si en la tienda se imparte algún taller de elaboración de chocolate, reserve un par de horas y pregunte con antelación por los horarios en el mostrador.
+    a: Para mirar y comprar, cuente con 20–30 minutos. Si reserva un taller, puede elegir entre uno corto, pensado para quien va con prisa, y otro más largo en el que se elabora el chocolate desde el grano hasta la tableta; para este último reserve un par de horas.
   - q: ¿Se puede visitar antes de tomar el tren a Machu Picchu?
-    a: Sí. Queda de paso hacia la estación de Ollantaytambo, de donde salen los trenes de PeruRail e Inca Rail con destino a Aguas Calientes. Vaya dentro del horario de apertura, es decir, antes de las 6pm, y guarde el chocolate en el fondo de la mochila, protegido del sol.
+    a: Sí. Queda de paso hacia la estación de Ollantaytambo, de donde salen los trenes de PeruRail e Inca Rail con destino a Aguas Calientes. Vaya dentro del horario de apertura, es decir, antes de las 5pm, y guarde el chocolate en el fondo de la mochila, protegido del sol.
   - q: ¿Cómo se llega a Ollantaytambo desde Cusco?
     a: El trayecto por carretera dura unas dos horas. Puede optar por un traslado privado, un tour por el Valle Sagrado o un colectivo compartido que pasa por Urubamba. Ya en el pueblo, todo queda a poca distancia a pie de la Plaza de Armas.
   - q: ¿Qué más hay cerca del ChocoMuseo de Ollantaytambo?
@@ -28,7 +28,7 @@ Tiene buenas reseñas, aunque no es un lugar famoso. Como casi todo el mundo lle
 
 ChocoMuseo es una marca peruana de chocolate con sucursales en Cusco y en otras ciudades. Su nombre lo dice todo: un museo del chocolate. La marca se ha dado a conocer sobre todo por sus pequeñas exposiciones sobre la transformación del cacao en chocolate y, en algunos locales, por sus talleres prácticos de elaboración.
 
-En Google esta sucursal figura como chocolatería, así que conviene pensar en ella ante todo como tienda y no llegar esperando una exposición completa. Pregunte en el mostrador si durante su visita se imparte algún taller y a qué hora.
+Esta sucursal tiene un poco de todo: la tienda, un pequeño museo gratuito sobre la historia y la elaboración del chocolate, y dos talleres, uno corto y otro más largo, del grano a la tableta. Si tiene que tomar un tren, reserve el taller con antelación en la web de ChocoMuseo para que le cuadren las horas.
 
 Perú produce un cacao de gran calidad. Una de las zonas de cultivo más próximas es la provincia de La Convención, en los alrededores de Quillabamba, dentro de la misma región de Cusco que el Valle Sagrado. Fíjese en las etiquetas para saber de dónde procede el grano: es un buen motivo para comprar aquí y no en el aeropuerto.
 
@@ -41,13 +41,13 @@ Ollantaytambo es pequeño, de modo que importa más cuándo va a cada sitio que 
 - **El trazado del casco antiguo**: las callejuelas al norte de la Plaza de Armas, donde los muros incas aún enmarcan las puertas de viviendas habitadas hoy en día.
 - **La estación de tren**: abajo, junto al río, de donde salen los trenes de PeruRail e Inca Rail con destino a Aguas Calientes.
 
-La chocolatería es una buena última parada antes del tren, aunque también sirve de recompensa tras subir los escalones de la fortaleza. Pida indicaciones en su hotel o pregunte por «el ChocoMuseo» a cualquier persona cerca de la plaza.
+La chocolatería es una buena última parada antes del tren, aunque también sirve de recompensa tras subir los escalones de la fortaleza. Está en la Calle Convención: desde la plaza del mercado, mirando hacia las ruinas, baje una cuadra por la calle peatonal empedrada de la izquierda.
 
-## El horario y el problema de los miércoles
+## Horario de apertura
 
-Antes de acercarse, compruebe qué día es. Actualmente abre de 9am a 6pm los lunes, los martes y de jueves a domingo, y **cierra los miércoles**. Si su jornada en el Valle Sagrado cae en miércoles, lo mejor es visitar alguna de las sucursales de ChocoMuseo en Cusco.
+Antes de acercarse, compruebe qué día es. Abre de 9am a 5pm los lunes, los martes y de jueves a domingo, y **cierra los miércoles**. Si su jornada en el Valle Sagrado cae en miércoles, lo mejor es visitar alguna de las sucursales de ChocoMuseo en Cusco.
 
-Las tiendas pequeñas cambian su horario en festivos y en temporada baja, así que vuelva a consultarlo poco antes de su visita. Además, como cierra a las 6pm, si su tren sale a última hora no podrá comprar después de cenar: vaya por la tarde.
+Las tiendas pequeñas cambian su horario en festivos y en temporada baja, así que vuelva a consultarlo poco antes de su visita. Además, como cierra a las 5pm, si su tren sale de noche no podrá comprar después de cenar: vaya a primera hora de la tarde.
 
 ## Comprar chocolate sin complicaciones
 

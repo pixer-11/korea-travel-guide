@@ -16,42 +16,43 @@ heroImage:
     y: 35
 gallery: []
 place:
-  id: "ChIJQyyo02vqbZER2Ql3iLefg4k"
-  name: "ChocoMuseo Ollantaytambo"
-  address: "Ollantaytambo 08676, Peru"
+  id: ChIJQyyo02vqbZER2Ql3iLefg4k
+  name: ChocoMuseo Ollantaytambo
+  address: Ollantaytambo 08676, Peru
   rating: 4.2
   userRatingsTotal: 125
-  googleMapsUrl: "https://maps.google.com/?cid=9908939215762557401&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=9908939215762557401&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: -13.2580466
   lng: -72.26571849999999
-  phone: "+51 997 744 409"
+  phone: +51 997 744 409
   openingHours:
-    - "Monday: 9:00 AM – 6:00 PM"
-    - "Tuesday: 9:00 AM – 6:00 PM"
-    - "Wednesday: Closed"
-    - "Thursday: 9:00 AM – 6:00 PM"
-    - "Friday: 9:00 AM – 6:00 PM"
-    - "Saturday: 9:00 AM – 6:00 PM"
-    - "Sunday: 9:00 AM – 6:00 PM"
+    - 'Monday: 9:00 AM – 5:00 PM'
+    - 'Tuesday: 9:00 AM – 5:00 PM'
+    - 'Wednesday: Closed'
+    - 'Thursday: 9:00 AM – 5:00 PM'
+    - 'Friday: 9:00 AM – 5:00 PM'
+    - 'Saturday: 9:00 AM – 5:00 PM'
+    - 'Sunday: 9:00 AM – 5:00 PM'
+  hoursSource: https://www.chocomuseo.com/peru/ollantaytambo/
 tags:
   - "ollantaytambo"
   - "bakery"
-quickAnswer: "ChocoMuseo Ollantaytambo is a chocolate shop in Ollantaytambo, the Sacred Valley town where most Machu Picchu trains begin. At the moment it opens 9am–6pm every day except Wednesday, when it is closed. Give it 20–30 minutes for browsing, or longer if you book one of the workshops the ChocoMuseo brand is known for."
+quickAnswer: ChocoMuseo Ollantaytambo is a chocolate shop with a small free museum in Ollantaytambo, the Sacred Valley town where most Machu Picchu trains begin. It opens 9am–5pm every day except Wednesday. Give it 20–30 minutes for browsing, or longer if you book one of its chocolate-making workshops.
 faq:
-  - q: "Is ChocoMuseo Ollantaytambo open on Wednesdays?"
-    a: "No. Google currently lists it as closed on Wednesday. On the other six days it opens 9am–6pm. Check again close to your visit, as small shops change their hours around holidays."
-  - q: "How long should I spend at ChocoMuseo Ollantaytambo?"
-    a: "Plan on 20–30 minutes to browse and buy. If the branch is running a chocolate-making workshop, allow a couple of hours and ask at the counter about times in advance."
-  - q: "Can I visit before catching the train to Machu Picchu?"
-    a: "Yes, it makes an easy stop on the way to Ollantaytambo station, where PeruRail and Inca Rail trains leave for Aguas Calientes. Go during opening hours, before 6pm, and pack your chocolate deep in your bag, away from the sun."
-  - q: "How do I get to Ollantaytambo from Cusco?"
-    a: "The drive takes about two hours. You can take a private transfer, a Sacred Valley tour, or a shared colectivo via Urubamba. Once you're in town, everything is within walking distance of the Plaza de Armas."
-  - q: "What else is near ChocoMuseo in Ollantaytambo?"
-    a: "The Ollantaytambo archaeological site and its terraces, the Pinkuylluna storehouses on the opposite hillside, the Inca-era street grid north of the plaza, and the railway station by the Urubamba River."
+  - q: Is ChocoMuseo Ollantaytambo open on Wednesdays?
+    a: No, it's closed on Wednesdays. On the other six days it opens 9am–5pm. Check again close to your visit, as small shops change their hours around holidays.
+  - q: How long should I spend at ChocoMuseo Ollantaytambo?
+    a: Plan on 20–30 minutes to look around and buy. If you book a workshop, choose between a short one made for tight schedules and a longer bean-to-bar class, and leave a couple of hours for the longer one.
+  - q: Can I visit before catching the train to Machu Picchu?
+    a: Yes, it makes an easy stop on the way to Ollantaytambo station, where PeruRail and Inca Rail trains leave for Aguas Calientes. Go during opening hours, before 5pm, and pack your chocolate deep in your bag, away from the sun.
+  - q: How do I get to Ollantaytambo from Cusco?
+    a: The drive takes about two hours. You can take a private transfer, a Sacred Valley tour, or a shared colectivo via Urubamba. Once you're in town, everything is within walking distance of the Plaza de Armas.
+  - q: What else is near ChocoMuseo in Ollantaytambo?
+    a: The Ollantaytambo archaeological site and its terraces, the Pinkuylluna storehouses on the opposite hillside, the Inca-era street grid north of the plaza, and the railway station by the Urubamba River.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-25'
+updatedDate: '2026-12-26'
 ---
 
 ## A cacao stop between the stones
@@ -64,7 +65,7 @@ It is well reviewed without being famous. Most people here are thinking about Ma
 
 ChocoMuseo is a Peruvian chocolate brand with branches in Cusco and other cities. The name means "chocolate museum". The brand is best known for small displays about how cacao becomes chocolate, plus hands-on chocolate-making workshops at some locations.
 
-Google lists this branch as a chocolate shop, so think of shopping first. Don't arrive expecting a full exhibition. Ask at the counter which workshops, if any, are running here during your visit, and when.
+This branch has a bit of everything: a shop, a small free museum about the history and making of chocolate, and two workshops, a short one and a longer bean-to-bar class. If you have a train to catch, book the workshop ahead on the ChocoMuseo website so the times fit.
 
 Peru grows serious cacao. One of the closest growing areas is La Convención province, around Quillabamba, in the same Cusco region as the Sacred Valley. Read the labels for where the beans come from. It is a good reason to buy here rather than at the airport.
 
@@ -77,13 +78,13 @@ Ollantaytambo is small, so your timing matters more than your route. A typical d
 - **The old town grid**: the lanes north of the Plaza de Armas, where Inca walls still frame doorways that people live behind today.
 - **The railway station**: down by the river, where PeruRail and Inca Rail trains leave for Aguas Calientes.
 
-The chocolate shop slots in well as a last stop before your train. It also works as a reward after the fortress steps. Ask your hotel for directions, or ask anyone near the plaza for "el ChocoMuseo".
+The chocolate shop slots in well as a last stop before your train. It also works as a reward after the fortress steps. It's on Calle Convención: from the market square, face the ruins and walk one block down the cobbled pedestrian street on the left.
 
-## Hours, and the Wednesday problem
+## Opening hours
 
-Check what day it is before you walk over. Currently it opens 9am–6pm Monday, Tuesday and Thursday through Sunday, and it is **closed on Wednesdays**. If your Sacred Valley day lands on a Wednesday, plan to visit a ChocoMuseo branch in Cusco instead.
+Check what day it is before you walk over. It opens 9am–5pm Monday, Tuesday and Thursday through Sunday, and it is **closed on Wednesdays**. If your Sacred Valley day lands on a Wednesday, plan to visit a ChocoMuseo branch in Cusco instead.
 
-Small shops change their schedules around holidays and the low season, so check again close to your visit. A 6pm close also means a late-evening train leaves you no time to shop after dinner: go in the afternoon.
+Small shops change their schedules around holidays and the low season, so check again close to your visit. A 5pm close also means that with an evening train you have no time to shop after dinner: go early in the afternoon.
 
 ## Buying chocolate without the fuss
 

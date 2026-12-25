@@ -20,26 +20,26 @@ gallery:
     license: "wikimedia"
     source: "https://commons.wikimedia.org/wiki/File:%E6%96%B0%E7%AB%B9%E7%BE%8E%E8%A1%93%E6%9A%A8%E9%96%8B%E6%8B%93%E9%A4%A8_Hsinchu_City_Art_Gallery_%26_Reclamation_Hall_02_-_panoramio.jpg"
 place:
-  id: "ChIJu9tHZME1aDQRTni3uaeIq9Q"
-  name: "Hsinchu City Art Gallery & Reclamation Hall"
-  address: "No. 116號, Zhongyang Rd, Zhongzheng Village, East District, Hsinchu City, Taiwan 300"
+  id: ChIJu9tHZME1aDQRTni3uaeIq9Q
+  name: Hsinchu City Art Gallery & Reclamation Hall
+  address: No. 116號, Zhongyang Rd, Zhongzheng Village, East District, Hsinchu City, Taiwan 300
   rating: 4.3
   userRatingsTotal: 1444
-  googleMapsUrl: "https://maps.google.com/?cid=15324492411014969422&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=15324492411014969422&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 24.806341699999997
   lng: 120.97008949999999
-  phone: "+886 3 524 7218"
+  phone: +886 3 524 7218
   openingHours:
-    - "Monday: Closed"
-    - "Tuesday: 9:00 AM – 5:00 PM"
-    - "Wednesday: 9:00 AM – 5:00 PM"
-    - "Thursday: 9:00 AM – 5:00 PM"
-    - "Friday: 9:00 AM – 5:00 PM"
-    - "Saturday: 9:00 AM – 5:00 PM"
-    - "Sunday: 9:00 AM – 5:00 PM"
+    - 'Monday: Closed'
+    - 'Tuesday: 9:00 AM – 5:00 PM'
+    - 'Wednesday: 9:00 AM – 5:00 PM'
+    - 'Thursday: 9:00 AM – 5:00 PM'
+    - 'Friday: 9:00 AM – 5:00 PM'
+    - 'Saturday: 9:00 AM – 5:00 PM'
+    - 'Sunday: 9:00 AM – 5:00 PM'
   busyness:
-    updated: 2026-11-26
+    updated: 2026-11-26T00:00:00.000Z
     weekdayBusy:
       - 10
       - 11
@@ -55,24 +55,25 @@ place:
       - 14
       - 15
       - 16
-    venueId: "ven_5139714965617533696e545251446131454d5a487439754a496843"
+    venueId: ven_5139714965617533696e545251446131454d5a487439754a496843
 tags:
   - "hsinchu"
   - "art gallery"
-quickAnswer: "Hsinchu City Art Gallery & Reclamation Hall sits on Zhongyang Road in Hsinchu's East District, an easy walk from Hsinchu Railway Station and the old moat around East Gate. It currently opens Tuesday to Sunday from 9am to 5pm and is closed on Mondays. On weekends, arrive between 9am and 10am and try to leave before 12pm, because the afternoon from 12pm to 5pm is the busiest stretch."
+quickAnswer: Hsinchu City Art Gallery & Reclamation Hall sits on Zhongyang Road in Hsinchu's East District, an easy walk from Hsinchu Railway Station and the old moat around East Gate. It opens Tuesday to Sunday from 9am to 5pm and is closed on Mondays. On weekends, arrive between 9am and 10am and try to leave before 12pm, because the afternoon from 12pm to 5pm is the busiest stretch.
 faq:
-  - q: "When is the quietest time to visit Hsinchu City Art Gallery & Reclamation Hall?"
-    a: "On weekends, the quietest window is usually 9am–10am. Avoid 12pm–5pm on Saturdays and Sundays, which is typically the busiest stretch. If you can go on a weekday, remember it's currently closed on Mondays."
-  - q: "What are the opening hours?"
-    a: "At the moment it opens Tuesday to Sunday, 9am–5pm, and is closed on Mondays. Hours can change around holidays and between exhibitions, so check the official site before you go."
-  - q: "How do I get there from Hsinchu Station?"
-    a: "It's roughly a ten-minute flat walk from Hsinchu Railway Station (TRA) towards the moat and East Gate. The address is No. 116, Zhongyang Road. From Hsinchu HSR Station, take the TRA Liujia Line shuttle to Hsinchu Station first."
-  - q: "How long should I spend there?"
-    a: "Around 45 minutes to an hour covers both floors. Add another hour or two to walk to East Gate and the moat, and to have lunch near the City God Temple."
-  - q: "What else is nearby?"
-    a: "East Gate (Yingxi Gate), the moat walkway, the Hsinchu Municipal Image Museum and the City God Temple, with its meatball and rice noodle stalls, are all within about fifteen minutes on foot."
+  - q: When is the quietest time to visit Hsinchu City Art Gallery & Reclamation Hall?
+    a: On weekends, the quietest window is usually 9am–10am. Avoid 12pm–5pm on Saturdays and Sundays, which is typically the busiest stretch. If you can go on a weekday, remember it's closed on Mondays.
+  - q: What are the opening hours?
+    a: It opens Tuesday to Sunday, 9am–5pm, and is closed on Mondays, on election days and on some folk holidays. Hours can also change between exhibitions, so check the official site before you go.
+  - q: How do I get there from Hsinchu Station?
+    a: It's roughly a ten-minute flat walk from Hsinchu Railway Station (TRA) towards the moat and East Gate. The address is No. 116, Zhongyang Road. From Hsinchu HSR Station, take the TRA Liujia Line shuttle to Hsinchu Station first.
+  - q: How long should I spend there?
+    a: Around 45 minutes to an hour covers both floors. Add another hour or two to walk to East Gate and the moat, and to have lunch near the City God Temple.
+  - q: What else is nearby?
+    a: East Gate (Yingxi Gate), the moat walkway, the Hsinchu Municipal Image Museum and the City God Temple, with its meatball and rice noodle stalls, are all within about fifteen minutes on foot.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-26'
 ---
 
 ## A city office that now shows art
@@ -99,9 +100,9 @@ From Hsinchu Railway Station on the TRA line, it's roughly a ten-minute walk. Th
 
 Arriving on the high-speed rail? Hsinchu HSR Station is out in Zhubei, not in the city. Take the TRA Liujia Line shuttle to Hsinchu Station, then walk. An EasyCard covers the TRA hop and local buses. Taxis from the HSR station are straightforward too. Show the driver the address: No. 116, Zhongyang Road.
 
-## The Monday lock and the 9am window
+## When to go
 
-Timing matters more here than at most small museums. At the moment the gallery is closed on Mondays and open 9am–5pm from Tuesday to Sunday. Museums in Taiwan adjust hours around national holidays and between exhibitions, so check the official site for this month's schedule before you go.
+Timing matters more here than at most small museums. The gallery is closed on Mondays and open 9am–5pm from Tuesday to Sunday. Museums in Taiwan adjust hours around national holidays and between exhibitions, so check the official site for this month's schedule before you go.
 
 Weekends follow a clear pattern. The quietest hour is usually 9am–10am. Between 12pm and 5pm it's typically at its busiest, which means families, school groups and day-trippers working through the old town. Don't plan a Saturday afternoon visit expecting empty rooms.
 

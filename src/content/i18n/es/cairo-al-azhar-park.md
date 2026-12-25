@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: cairo-al-azhar-park
-srcHash: 'e3753374e508'
+srcHash: 'eb171e545be5'
 title: 'Parque Al-Azhar: guía de viaje de El Cairo (4.5★)'
 description: 'En lo alto de una colina del barrio cairota de Al-Darb Al-Ahmar, con acceso por la calle Salah Salem, el Parque Al-Azhar ofrece vistas de la Ciudadela y de los minaretes del Cairo islámico. 4.5★ (41,572 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: En lo alto de una colina del barrio cairota de Al-Darb Al-Ahmar, con acceso por la calle Salah Salem, el Parque Al-Azhar ofrece vistas de la Ciudadela y de los minaretes del Cairo islámico. Entre semana, la franja más tranquila va de 9am a 1pm; los fines de semana, de 9am a 12pm. Conviene evitar la llegada entre las 4pm y las 10pm del fin de semana, cuando las familias llenan el césped. El horario actual es de 9am a 10pm, aunque los parques pueden modificarlo, así que consulte la web oficial antes de ir.
+quickAnswer: En lo alto de una colina del barrio cairota de Al-Darb Al-Ahmar, con acceso por la calle Salah Salem, el Parque Al-Azhar ofrece vistas de la Ciudadela y de los minaretes del Cairo islámico. Entre semana, la franja más tranquila va de 9am a 1pm; los fines de semana, de 9am a 12pm. Conviene evitar la llegada entre las 4pm y las 10pm del fin de semana, cuando las familias llenan el césped. El parque abre todos los días de 9am a 10pm, aunque el horario puede variar durante el Ramadán y en festivos.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Parque Al-Azhar?
     a: Entre semana suele haber menos gente de 9am a 1pm. Los fines de semana, la franja más tranquila es la de 9am a 12pm. Las tardes del fin de semana, de 4pm a 10pm, son las de mayor afluencia.
   - q: ¿Cuál es el horario de apertura?
-    a: Actualmente figura abierto todos los días de 9:00am a 10:00pm. Como el horario puede variar según la temporada, durante el Ramadán y en días festivos, es aconsejable consultar la web oficial antes de la visita.
+    a: Abre todos los días de 9am a 10pm. El horario puede variar según la temporada, durante el Ramadán y en días festivos, así que consúltelo antes de ir.
   - q: ¿Cómo se llega al Parque Al-Azhar?
     a: Lo más práctico es tomar un taxi, un Uber o un Careem hasta la entrada, situada en 10 Salah Salem St, y pedir al conductor «Hadiqat al-Azhar». No hay ninguna estación de metro a una distancia cómoda a pie.
   - q: ¿Cuánto tiempo conviene dedicarle?
@@ -71,8 +71,8 @@ El parque figura entre los lugares con más reseñas de El Cairo y no tiene nada
 - **Fotografías:** parejas y familias acuden a hacerse retratos, sobre todo las tardes de fin de semana. Pida permiso antes de fotografiar a alguien y no se extrañe si alguien le pide a usted una foto.
 - **Cafés:** lo habitual es el servicio en mesa, y se acostumbra a dejar una pequeña propina al camarero. Antes de pedir, consulte los precios actuales en la carta.
 
-## Horario actual: de 9am a 10pm
+## Dos buenos momentos para ir
 
-Según Google, el parque abre actualmente todos los días de 9:00am a 10:00pm. Los parques y jardines de El Cairo pueden cambiar su horario según la temporada, durante el Ramadán y en los días festivos, de modo que conviene consultar la web oficial o preguntar en el hotel antes de planear una visita tardía.
+El parque abre todos los días de 9am a 10pm. Los parques y jardines de El Cairo pueden cambiar su horario según la temporada, durante el Ramadán y en los días festivos, de modo que conviene consultar la web oficial o preguntar en el hotel antes de planear una visita tardía.
 
 Dentro de ese horario hay dos buenas opciones. Si llega a las 9am un día laborable, tendrá el eje principal prácticamente para usted, con los jardineros todavía atendiendo los parterres. La otra posibilidad es acudir más tarde, también entre semana, instalarse en un café frente a la Ciudadela y ver cómo se encienden las luces sobre la ciudad vieja.

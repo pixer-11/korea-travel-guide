@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: aswan-nubian-museum
-srcHash: 'a48b7e5262f0'
+srcHash: '7257ce737294'
 title: 'Museo Nubio de Asuán: guía de viaje (4.6★)'
 description: En una ladera sobre la Corniche de Asuán, a poca distancia del hotel Old Cataract, se alza el Museo Nubio. Con 4.6★ (4,276 reseñas), le contamos qué opinan los visitantes, cuáles son sus horarios y algunos consejos.
 quickAnswer: En una ladera sobre la Corniche de Asuán, a poca distancia del hotel Old Cataract, se alza el Museo Nubio. Su recorrido narra la historia de Nubia desde la prehistoria hasta las aldeas que quedaron sumergidas bajo el lago Nasser. El momento más tranquilo suele ser entre las 9am y las 10am. Conviene evitar las tardes de fin de semana, de 2pm a 5pm, y reservar unas dos horas para la visita.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cuánto tiempo se necesita para ver el Museo Nubio?
     a: Con unas dos horas le dará tiempo a recorrer las salas interiores y el jardín. Si quiere leer con calma los apartados históricos, cuente con tres.
   - q: ¿Se puede visitar el Museo Nubio por la noche?
-    a: Además de su horario diurno, de 9am–5pm todos los días, el museo abre actualmente en una sesión adicional de 6pm–9pm los jueves y viernes. Entre las 5pm y las 6pm permanece cerrado. Como los horarios pueden variar según la temporada y durante el Ramadán, consulte antes la web oficial.
+    a: Sí, los jueves y los viernes, cuando vuelve a abrir de 6pm a 9pm y vende entradas hasta las 8pm. El horario diurno es de 9am–5pm todos los días, y la taquilla cierra a las 4pm. Durante el Ramadán el museo abre de 9am–3pm, así que consulte la web oficial si viaja en esas fechas.
   - q: ¿Cómo se llega al Museo Nubio desde la Corniche?
     a: El museo queda colina arriba desde la Corniche, cerca del hotel Old Cataract. La subida, aunque empinada, puede hacerse a pie; con el calor, sin embargo, la mayoría de los visitantes prefiere subir en un breve trayecto de taxi o de vehículo con conductor solicitado por aplicación y luego bajar andando.
   - q: ¿Qué más hay cerca del Museo Nubio?
@@ -49,11 +49,11 @@ Al terminar la última sala, no se marche enseguida. El museo está rodeado de u
 
 En los senderos inferiores apenas hay sombra, y durante buena parte del año el calor de Asuán es implacable. Lo ideal es pasear por el jardín justo después de la visita matinal al interior, cuando el sol todavía está bajo. A media tarde, la experiencia es muy distinta.
 
-## Jueves y viernes, ya de noche
+## Ir ya de noche
 
-Por ahora, el museo mantiene un horario poco habitual. Abre de 9am–5pm todos los días y, los jueves y viernes, vuelve a abrir en una sesión nocturna de 6pm a 9pm. Esas noches es, por tanto, uno de los pocos grandes atractivos de Asuán que pueden visitarse tras la puesta de sol.
+El museo tiene un horario poco habitual. Abre de 9am–5pm todos los días y, los jueves y viernes, vuelve a abrir en una sesión nocturna de 6pm a 9pm. Esas noches es uno de los pocos grandes atractivos de Asuán que pueden visitarse tras la puesta de sol.
 
-Entre una sesión y otra permanece cerrado, de modo que no llegue a las 5:30pm con la idea de entrar. Como ocurre en la mayoría de los museos egipcios, el horario puede cambiar según la temporada, durante el Ramadán y en los días festivos. Antes de organizar su visita en torno a la apertura nocturna, consulte la web oficial de antigüedades.
+La taquilla cierra una hora antes del final de cada sesión, a las 4pm y a las 8pm, y entre las 5pm y las 6pm el museo permanece cerrado. Durante el Ramadán abre de 9am–3pm y la última entrada se vende a las 2pm. Los festivos también pueden alterar el horario, de modo que consulte la web oficial de antigüedades antes de organizar su visita en torno a la apertura nocturna.
 
 ## Cómo acertar con el horario
 

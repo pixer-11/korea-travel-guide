@@ -1,5 +1,5 @@
 ---
-title: 'Shri Nageshi Temple,: Goa Travel Guide (4.8★)'
+title: 'Shri Nageshi Temple: Goa Travel Guide (4.8★)'
 description: Shri Nageshi Temple sits in the village of Bandiwade near Ponda, one of Goa's oldest and best-preserved Hindu temples, dedicated to Nageshi (a form of Shiva as serpent-lord). 4.8★ (3,124 reviews). What visitors say, hours, and tips.
 country: India
 region: Goa
@@ -21,12 +21,11 @@ gallery:
       https://commons.wikimedia.org/wiki/File:Shri_Nageshi_Temple,_Bandiwade,_Donshiwado,_Ponda,_Goa_vrvbgoa2k24_(15).jpg
 place:
   id: ChIJ9Z288fW6vzsRiiAZ44P99zg
-  name: 'Shri Nageshi Temple,'
-  address: 'Bandiwade, Donshiwado, Ponda, Bandiwada, Goa 403401, India'
+  name: Shri Nageshi Temple
+  address: Bandiwade, Donshiwado, Ponda, Bandiwada, Goa 403401, India
   rating: 4.8
   userRatingsTotal: 3124
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=4105028328264114314&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=4105028328264114314&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 15.407464
   lng: 73.9837052
@@ -62,30 +61,18 @@ tags:
 quickAnswer: Shri Nageshi Temple sits in the village of Bandiwade near Ponda, one of Goa's oldest and best-preserved Hindu temples, dedicated to Nageshi (a form of Shiva as serpent-lord). Go on a weekday between 7am and 9am for the calmest visit. Weekends get busy from noon through 8pm. It's open daily 6am–8:30pm (Mondays until 10pm), and an hour is plenty to see the shrine and wander its old stone courtyard.
 faq:
   - q: What are the opening hours?
-    a: >-
-      6am–8:30pm daily, except Monday when it stays open until 10pm. Hours can
-      shift for festivals, so it's worth confirming locally if you're visiting
-      on a special date.
+    a: 6am–8:30pm daily, except Monday when it stays open until 10pm. Hours can shift for festivals, so it's worth confirming locally if you're visiting on a special date.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekdays between 7am and 9am are calmest. On weekends, arrive between 7am
-      and 8am, before the midday-to-evening rush (12pm–8pm) builds up.
+    a: Weekdays between 7am and 9am are calmest. On weekends, arrive between 7am and 8am, before the midday-to-evening rush (12pm–8pm) builds up.
   - q: How do I get to Shri Nageshi Temple?
-    a: >-
-      It's in Bandiwade village near Ponda, best reached by scooter, taxi, or
-      rental car — about 45 minutes from Panjim. There's no direct train or bus
-      station nearby, and on-site parking is available.
+    a: It's in Bandiwade village near Ponda, best reached by scooter, taxi or rental car. It takes about 45 minutes from Panjim. There's no direct train or bus station nearby, and on-site parking is available.
   - q: How long should I plan to spend here?
-    a: >-
-      About 45 minutes to an hour covers the sanctum, courtyard, deepstambha,
-      and tank at an unhurried pace.
+    a: About 45 minutes to an hour covers the sanctum, courtyard, deepstambha, and tank at an unhurried pace.
   - q: Is there an entry fee?
-    a: >-
-      No entry fee is charged, though small cash donations are customary if you
-      join a puja or receive prasad.
+    a: No entry fee is charged, though small cash donations are customary if you join a puja or receive prasad.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-04'
+updatedDate: '2026-12-26'
 ---
 
 ## Why go

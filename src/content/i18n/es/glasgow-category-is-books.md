@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: glasgow-category-is-books
-srcHash: '6cd0c818890e'
+srcHash: '6625ce2df9ec'
 title: 'Category Is Books: guía de viaje de Glasgow (5.0★)'
 description: En el número 34 de Allison Street, en el barrio de Govanhill, al sur de Glasgow (el llamado Southside), se encuentra Category Is Books, una librería queer independiente que queda a pocos minutos a pie de la estación de Queens Park. Con una valoración de 5.0★ (260 reseñas), aquí encontrará la opinión de los visitantes, el horario y algunos consejos.
-quickAnswer: En el número 34 de Allison Street, en el barrio de Govanhill, al sur de Glasgow (Southside), se encuentra Category Is Books, una librería queer independiente que queda a pocos minutos a pie de la estación de Queens Park. Por ahora solo abre de jueves a domingo, de 11am–5pm; de lunes a miércoles permanece cerrada. La visita se completa bien con un paseo por Queen's Park o una comida en la propia Allison Street.
+quickAnswer: En el número 34 de Allison Street, en el barrio de Govanhill, al sur de Glasgow (Southside), se encuentra Category Is Books, una librería queer independiente que queda a pocos minutos a pie de la estación de Queens Park. Solo abre de jueves a domingo, de 11am–5pm. La visita se completa bien con un paseo por Queen's Park o una comida en la propia Allison Street.
 faq:
   - q: ¿Dónde está Category Is Books y cómo se llega?
     a: La librería está en el número 34 de Allison Street, en Govanhill, al sur de Glasgow (Southside). Lo más cómodo es tomar en Glasgow Central un tren de la línea Cathcart Circle hasta la estación de Queens Park, un trayecto de unos diez minutos, y caminar luego un breve tramo hacia el este hasta Allison Street. También paran cerca los autobuses que recorren Victoria Road.
   - q: ¿Qué días abre Category Is Books?
-    a: Actualmente abre de jueves a domingo, de 11am–5pm, y cierra los lunes, martes y miércoles. Como los pequeños comercios independientes suelen cambiar el horario en época de vacaciones, conviene consultar los canales de la propia librería antes de desplazarse expresamente.
+    a: Abre de jueves a domingo, de 11am–5pm, y cierra los lunes, martes y miércoles. Como los pequeños comercios independientes suelen cambiar el horario en época de vacaciones, conviene consultar los canales de la propia librería antes de desplazarse expresamente.
   - q: ¿Qué tipo de libros vende?
     a: 'Es una librería LGTBIQA+ especializada en literatura queer: ficción, ensayo y libros para lectores jóvenes. Si no encuentra un título en las estanterías, pregunte si pueden encargarlo.'
   - q: ¿Cuánto tiempo conviene dedicarle?
@@ -24,7 +24,7 @@ Nadie confundiría Allison Street con una calle comercial del centro. Atraviesa 
 
 Y precisamente ahí reside su gracia. Aquí no se sale de Buchanan Street para entrar en una gran cadena, sino que se pisa uno de los barrios más diversos de Escocia, donde en una misma manzana conviven rótulos en varios idiomas. Lejos de desentonar, una pequeña librería independiente encaja con naturalidad en ese paisaje.
 
-Por ahora solo abre de jueves a domingo, de 11am–5pm, y los lunes, martes y miércoles permanece cerrada. Si su estancia en Glasgow se limita a entre semana, no podrá visitarla, así que organícese con antelación.
+La librería abre solo cuatro días por semana, de jueves a domingo, de 11am–5pm. Si su estancia en Glasgow se limita a entre semana, no podrá visitarla, así que organícese con antelación.
 
 ## Qué significa «Category is»
 
@@ -68,7 +68,7 @@ Algunas costumbres que se agradecen:
 
 Lo más probable es que encuentre la librería animada un sábado o un domingo por la tarde, sencillamente porque son los días libres de la mayoría. Si prefiere curiosear con calma y contar con más atención del librero, le conviene ir un jueves o un viernes, cuando casi todos los vecinos están trabajando.
 
-## De jueves a domingo
+## Una semana de solo cuatro días
 
 Una semana tan corta condiciona la planificación. Por suerte, los cuatro días de apertura coinciden de lleno con una escapada de fin de semana: puede pasarse el viernes nada más llegar o el domingo antes de tomar el tren de la tarde.
 
