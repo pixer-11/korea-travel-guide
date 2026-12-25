@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: barcelona-casa-batllo
-srcHash: '30a0a0d3dda7'
+srcHash: '5af4b7eed9a4'
 title: 'Casa Batlló: Guía de viaje de Barcelona (4,7★)'
-description: 'Casa Batlló, en el Passeig de Gràcia, en el distrito del Eixample de Barcelona, abre todos los días de 8:30 a 22:30, y las horas más tranquilas para recorrer sus pasillos ondulantes son justo después de la apertura, antes de la avalancha de fin de semana que se acumula desde el mediodía hasta las 20:00. 4,7★ (227.833 reseñas): lo que opinan los visitantes, horarios y consejos.'
-quickAnswer: 'Casa Batlló, en el Passeig de Gràcia, en el distrito del Eixample de Barcelona, abre todos los días de 8:30 a 22:30, y las horas más tranquilas para recorrer sus pasillos ondulantes son justo después de la apertura, antes de la avalancha de fin de semana que se acumula desde el mediodía hasta las 20:00. Reserva una entrada con hora fija en línea con antelación: es uno de los monumentos más visitados de la ciudad, y las colas el mismo día en la puerta son habituales. Reserva entre 1 y 1,5 horas para la visita, más si te detienes en la azotea.'
+description: 'Casa Batlló, en el Passeig de Gràcia, en el distrito del Eixample de Barcelona, abre todos los días de 8:30 a 21:30, y las horas más tranquilas para recorrer sus pasillos ondulantes son justo después de la apertura, antes de la avalancha de fin de semana que se acumula desde el mediodía hasta las 20:00. 4,7★ (227.833 reseñas): lo que opinan los visitantes, horarios y consejos.'
+quickAnswer: 'Casa Batlló, en el Passeig de Gràcia, en el distrito del Eixample de Barcelona, abre todos los días de 8:30 a 21:30, y las horas más tranquilas para recorrer sus pasillos ondulantes son justo después de la apertura, antes de la avalancha de fin de semana que se acumula desde el mediodía hasta las 20:00. Reserva una entrada con hora fija en línea con antelación: es uno de los monumentos más visitados de la ciudad, y las colas el mismo día en la puerta son habituales. Reserva entre 1 y 1,5 horas para la visita, más si te detienes en la azotea.'
 faq:
   - q: ¿Cuánto dura una visita a Casa Batlló?
     a: Calcula entre 1 y 1,5 horas para el recorrido autoguiado por el Piso Noble, el patio de luces, el ático y la azotea, más tiempo si quieres detenerte a hacer fotos en la terraza del tejado.
   - q: ¿Cuál es el momento más tranquilo para visitarla?
-    a: Justo a la apertura (8:30) cualquier día suele ser lo más tranquilo, junto con las tardes-noche antes del cierre a las 22:30. El tramo de 12:00 a 20:00 los fines de semana es la franja más concurrida y conviene evitarla si es posible.
+    a: Ir entre las 9:00 y las 10:00, poco después de la apertura a las 8:30, suele ser lo más tranquilo cualquier día. El tramo de 12:00 a 20:00 los fines de semana es la franja más concurrida y conviene evitarla si es posible.
   - q: ¿Cómo llego a Casa Batlló en transporte público?
     a: Toma las líneas de metro L2, L3 o L4 hasta la estación de Passeig de Gràcia, que está a un par de minutos a pie de la entrada, en Passeig de Gràcia, 43, en el distrito del Eixample.
   - q: ¿Debo reservar las entradas con antelación?

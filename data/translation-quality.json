@@ -833,11 +833,11 @@
   "at": "2026-08-15T03:15:33.518Z"
  },
  "es/barcelona-casa-batllo": {
-  "hash": "53cc10a21970",
+  "hash": "f3ef8cdf747d",
   "score": 1,
   "registerBreak": false,
-  "worst": "no es un rincón poco conocido.",
-  "at": "2026-08-15T03:15:33.711Z"
+  "worst": "Los patrones de afluencia son constantes y predecibles: tanto entre semana como el fin de sem",
+  "at": "2026-12-25T07:35:27.076Z"
  },
  "es/barcelona-christopher-columbus-monument": {
   "hash": "e423a2ccb5ca",
@@ -4921,11 +4921,11 @@
   "at": "2026-08-15T10:39:32.568Z"
  },
  "es/new-orleans-napoleon-house": {
-  "hash": "f610858d14cc",
+  "hash": "88ec96c1fbd7",
   "score": 1,
   "registerBreak": false,
-  "worst": "se mantiene constante desde la apertura hasta el cierre... pero el punto de mayor congestión... es de 3pm a 8pm",
-  "at": "2026-08-15T03:29:50.607Z"
+  "worst": "Y conviene pedir un Pimm's Cup sea lo que sea que elijas comer",
+  "at": "2026-12-25T07:35:31.393Z"
  },
  "es/new-orleans-new-orleans-botanical-garden": {
   "hash": "29698583f8ae",
@@ -8204,11 +8204,11 @@
   "at": "2026-08-15T02:46:16.556Z"
  },
  "ja/barcelona-casa-batllo": {
-  "hash": "160546fcc45b",
+  "hash": "2c946175d071",
   "score": 1,
-  "registerBreak": false,
-  "worst": "アントニ・ガウディが1904年から1906年にかけて改築したこの集合住宅は、建物全体がまるで熱に浮かされた夢を石とガラスに翻訳したかのようで",
-  "at": "2026-08-15T02:46:14.338Z"
+  "registerBreak": true,
+  "worst": "たどり着く前からその姿は目に飛び込んでくる。",
+  "at": "2026-12-25T07:35:53.425Z"
  },
  "ja/barcelona-christopher-columbus-monument": {
   "hash": "a5981e448e3d",
@@ -12138,11 +12138,11 @@
   "at": "2026-08-15T03:02:05.917Z"
  },
  "ja/new-orleans-napoleon-house": {
-  "hash": "7d32d5f716b6",
+  "hash": "7b35f749e437",
   "score": 1,
   "registerBreak": false,
-  "worst": "漆喰がゆっくりと、まるで意図したかのようにまだらに剥がれ落ち、油絵の肖像画は経年で暗く沈み",
-  "at": "2026-08-15T03:02:13.300Z"
+  "worst": "漆喰がゆっくりと、まるで意図したかのようにまだらに剥がれ落ち、油絵の肖像画は経年で暗く沈み、どんなデザイナーも真似できない風合いを醸している。",
+  "at": "2026-12-25T07:36:00.025Z"
  },
  "ja/new-orleans-new-orleans-botanical-garden": {
   "hash": "9abbddf64869",
@@ -15442,11 +15442,11 @@
   "at": "2026-09-14T15:43:40.083Z"
  },
  "ko/barcelona-casa-batllo": {
-  "hash": "b0450f53be5d",
+  "hash": "575276ac2601",
   "score": 1,
   "registerBreak": false,
-  "worst": "지어졌다기보다 아이싱을 입힌 듯한 외벽에는 파랑, 초록, 보라 빛깔의 깨진 도자기 조각들이 촘촘히 박혀 있어",
-  "at": "2026-12-07T08:15:11.010Z"
+  "worst": "직선도, 평평한 면도 없이, 기둥 대신 뼈대가 자리합니다.",
+  "at": "2026-12-25T07:36:07.287Z"
  },
  "ko/barcelona-christopher-columbus-monument": {
   "hash": "d74ce690849c",
@@ -19355,11 +19355,11 @@
   "at": "2026-08-15T02:28:44.040Z"
  },
  "ko/new-orleans-napoleon-house": {
-  "hash": "0f5bece60879",
+  "hash": "92609faec902",
   "score": 1,
   "registerBreak": false,
-  "worst": "...받아들여진다: 이곳은 늘 자기만의 시간 속에서 움직여 왔다.",
-  "at": "2026-08-15T09:05:39.552Z"
+  "worst": "회벽은 천천히, 마치 의도한 듯 벗겨져 있고, 유화 초상화들은 세월에 색이 짙게 가라앉아 있으며",
+  "at": "2026-12-25T07:36:12.543Z"
  },
  "ko/new-orleans-new-orleans-botanical-garden": {
   "hash": "61ba5e1a98ee",
@@ -22470,11 +22470,11 @@
   "at": "2026-08-15T03:43:36.624Z"
  },
  "zh/barcelona-casa-batllo": {
-  "hash": "9d43452b0c1e",
+  "hash": "d8024a0d47cd",
   "score": 1,
   "registerBreak": false,
-  "worst": "这座建筑每天都开放，所以不用担心某天会提前闭馆。",
-  "at": "2026-08-15T03:43:49.405Z"
+  "worst": "整座建筑像是一场用石头和玻璃凝固下来的狂想：找不到一条直线，也找不到一块平面，撑起它的不是立柱，而是一根根",
+  "at": "2026-12-25T07:38:22.469Z"
  },
  "zh/barcelona-christopher-columbus-monument": {
   "hash": "aee7c80fd0e8",
@@ -44896,5 +44896,40 @@
   "registerBreak": false,
   "worst": "夜里离开时，可以坐在桌边就先叫好车。",
   "at": "2026-12-24T08:37:51.450Z"
+ },
+ "es/seville-alamillo-park": {
+  "hash": "994adc21b9ca",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "Quienes lleguen en coche encontrarán aparcamiento informal en los bordes del parque, más que en un",
+  "at": "2026-12-25T07:35:32.466Z"
+ },
+ "ja/seville-alamillo-park": {
+  "hash": "39462411b9b4",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "想像しているよりも多くの時間を見ておいてください。",
+  "at": "2026-12-25T07:36:04.193Z"
+ },
+ "ko/seville-alamillo-park": {
+  "hash": "eb6a9e3362b7",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "수백 에이커에 달하는 부지에 자전거 도로와 흙길이 그물처럼 얽혀 있습니다.",
+  "at": "2026-12-25T07:36:13.495Z"
+ },
+ "zh/new-orleans-napoleon-house": {
+  "hash": "3a203b20e066",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "这里几乎是每一份法国区行程单上都会出现的知名景点，别指望能包场独享——聪明的做法是把握好时间",
+  "at": "2026-12-25T07:36:16.656Z"
+ },
+ "zh/seville-alamillo-park": {
+  "hash": "547146727cb3",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "占地数百英亩，纵横交错着自行车道和土路小径",
+  "at": "2026-12-25T07:36:17.598Z"
  }
 }

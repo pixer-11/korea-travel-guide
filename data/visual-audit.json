@@ -39420,6 +39420,12 @@
   "reason": "publish gate: Shows restaurant entrance with signage, matching venue name",
   "at": "2026-12-24T08:21:42.978Z"
  },
+ "shymkent-museum-of-victims-of-political-repression\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Museum_of_victims_of_political_repression_01.jpg/3840px-Museum_of_victims_of_political_repression_01.jpg": {
+  "slug": "shymkent-museum-of-victims-of-political-repression",
+  "verdict": "MATCH",
+  "reason": "publish gate: Exterior of museum building with signage, matches venue type",
+  "at": "2026-12-25T07:28:08.509Z"
+ },
  "shymkent-procoffee\u0001https://fastly.4sqi.net/img/general/original/135082019_OUHaoaS8I1AJTKGOQ1RsseaxsuG3031btck3YAjnbIA.jpg": {
   "slug": "shymkent-procoffee",
   "verdict": "MATCH",
@@ -47627,6 +47633,12 @@
   "verdict": "MATCH",
   "reason": "publish gate: Traditional courtyard with well, doors, matches heritage village",
   "at": "2026-10-02T07:54:35.284Z"
+ },
+ "yas-island-yas-bay\u0001https://fastly.4sqi.net/img/general/original/1363292626_bDK0sOhzk6dtHNxI8aGQ5FJTU9KLyth8SNQgCa8fXN4.jpg": {
+  "slug": "yas-island-yas-bay",
+  "verdict": "MATCH",
+  "reason": "publish gate: Pool terrace at Yas Bay with city lights visible",
+  "at": "2026-12-25T07:28:08.453Z"
  },
  "yellowknife-aurora-emporium-art-gallery\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Aurora_Emporium_Art_Gallery.jpg/3840px-Aurora_Emporium_Art_Gallery.jpg": {
   "slug": "yellowknife-aurora-emporium-art-gallery",

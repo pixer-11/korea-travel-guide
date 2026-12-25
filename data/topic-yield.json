@@ -22,16 +22,16 @@
    "hits": 41
   },
   "night view": {
-   "attempts": 124,
-   "hits": 55
+   "attempts": 126,
+   "hits": 56
   },
   "waterfront": {
    "attempts": 65,
    "hits": 6
   },
   "museum": {
-   "attempts": 109,
-   "hits": 54
+   "attempts": 111,
+   "hits": 55
   },
   "noodles": {
    "attempts": 82,
@@ -42,7 +42,7 @@
    "hits": 61
   },
   "local market": {
-   "attempts": 140,
+   "attempts": 144,
    "hits": 45
   },
   "bookshop": {
@@ -74,7 +74,7 @@
    "hits": 7
   },
   "bar": {
-   "attempts": 65,
+   "attempts": 66,
    "hits": 0
   },
   "vegetarian": {
@@ -1574,5 +1574,5 @@
    "hits": 1
   }
  },
- "updated": "2026-12-24T08:21:43.357Z"
+ "updated": "2026-12-25T07:28:08.972Z"
 }

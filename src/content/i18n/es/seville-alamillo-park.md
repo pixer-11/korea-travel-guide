@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: seville-alamillo-park
-srcHash: '2c97ea628ffc'
+srcHash: '09246d5b45e8'
 title: 'Parque del Alamillo: guía de viaje de Sevilla (4,6★)'
 description: 'El Parque del Alamillo, en Sevilla, es una extensa zona verde en la orilla oeste del Guadalquivir, dividida en dos mitades por el antiguo cauce del río. 4,6★ (11.089 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: 'El Parque del Alamillo, en Sevilla, es una extensa zona verde en la orilla oeste del Guadalquivir, dividida en dos mitades por el antiguo cauce del río. Abre todos los días de 7:00 a 22:00, y conviene visitarlo temprano: entre semana, de 7:00 a 10:00, o los fines de semana, de 7:00 a 9:00, son las franjas tranquilas antes de que lleguen las multitudes a partir de las 11:00. Se puede alquilar una bicicleta, recorrer los senderos del humedal o llevar un picnic; conviene reservar al menos dos horas para la visita.'
+quickAnswer: 'El Parque del Alamillo, en Sevilla, es una extensa zona verde en la orilla oeste del Guadalquivir, dividida en dos mitades por el antiguo cauce del río. Abre todos los días de 7:00 a 20:00, y conviene visitarlo temprano: entre semana, de 7:00 a 10:00, o los fines de semana, de 7:00 a 9:00, son las franjas tranquilas antes de que lleguen las multitudes a partir de las 11:00. Se puede alquilar una bicicleta, recorrer los senderos del humedal o llevar un picnic; conviene reservar al menos dos horas para la visita.'
 faq:
   - q: ¿Cómo se llega al Parque del Alamillo desde el centro de Sevilla?
     a: Se encuentra al otro lado del Guadalquivir respecto al casco antiguo. El Puente del Alamillo, el puente atirantado diseñado por Calatrava, marca la entrada principal por el sur y puede cruzarse a pie o en bicicleta desde los barrios ribereños. Además, varias líneas de autobús urbano dan servicio a la zona.
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
-    a: Entre semana, de 7:00 a 10:00, o los fines de semana, de 7:00 a 9:00. A partir de esas horas, sobre todo los fines de semana, la afluencia aumenta y se mantiene alta hasta el cierre del parque a las 22:00.
+    a: Entre semana, de 7:00 a 10:00, o los fines de semana, de 7:00 a 9:00. A partir de esas horas, sobre todo los fines de semana, la afluencia aumenta y se mantiene alta hasta el cierre del parque a las 20:00.
   - q: ¿Cuánto tiempo conviene dedicarle a la visita?
     a: Al menos dos horas si uno se limita a los prados del sur y a las vistas del puente; media jornada si se quiere llegar en bicicleta hasta los humedales y el lago del norte.
   - q: ¿Cuál es la diferencia entre la zona norte y la zona sur?
@@ -40,7 +40,7 @@ La mayoría de los visitantes que llegan por primera vez se quedan en la mitad s
 
 ## Cuándo ir
 
-El parque abre a las 7:00 y cierra a las 22:00 todos los días de la semana, sin variaciones estacionales. Entre semana, las mañanas de 7:00 a 10:00 son el tramo más tranquilo, antes de que corredores y ciclistas empiecen a llenar los caminos. Los fines de semana, la franja de calma es aún más breve: de 7:00 a 9:00, después de lo cual la afluencia aumenta de forma constante y se mantiene alta desde las 11:00 hasta el cierre.
+El parque abre a las 7:00 y cierra a las 20:00 todos los días de la semana. Entre semana, las mañanas de 7:00 a 10:00 son el tramo más tranquilo, antes de que corredores y ciclistas empiecen a llenar los caminos. Los fines de semana, la franja de calma es aún más breve: de 7:00 a 9:00, después de lo cual la afluencia aumenta de forma constante y se mantiene alta desde las 11:00 hasta el cierre.
 
 Para quien busque caminos vacíos y buena luz para fotografiar el puente, una visita temprana entre semana es siempre mejor opción que cualquier horario de fin de semana.
 

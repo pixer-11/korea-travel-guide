@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: new-orleans-napoleon-house
-srcHash: '5e22ab9cec6d'
+srcHash: '0fd77df78c4c'
 title: 'Napoleon House: dónde comer en Nueva Orleans'
 description: Napoleon House, en el 500 de Chartres St, en el Barrio Francés (French Quarter), es el lugar ideal para probar una muffaletta y un Pimm's Cup en un patio interior desgastado y de tonos sepia que lleva sirviendo desde 1914.
-quickAnswer: 'Napoleon House, en el 500 de Chartres St, en el Barrio Francés (French Quarter), es el lugar ideal para probar una muffaletta y un Pimm''s Cup en un patio interior desgastado y de tonos sepia que lleva sirviendo desde 1914. Abre todos los días (de 11am a 9pm la mayoría de las noches, hasta las 10pm de viernes a sábado), y como suele estar realmente concurrido, lo mejor es ir a almorzar temprano en un día de semana en lugar de enfrentarse al ajetreo del fin de semana de 3pm a 8pm. Reserva al menos una hora para disfrutarlo con calma: este es un lugar para sentarse y quedarse, no solo para comer rápido.'
+quickAnswer: 'Napoleon House, en el 500 de Chartres St, en el Barrio Francés (French Quarter), es el lugar ideal para probar una muffaletta y un Pimm''s Cup en un patio interior desgastado y de tonos sepia que lleva sirviendo desde 1914. Abre todos los días de 11am a 10pm, y como suele estar realmente concurrido, lo mejor es ir a almorzar temprano en un día de semana en lugar de enfrentarse al ajetreo del fin de semana de 3pm a 8pm. Reserva al menos una hora para disfrutarlo con calma: este es un lugar para sentarse y quedarse, no solo para comer rápido.'
 faq:
   - q: ¿Cuál es el mejor momento para ir y evitar las multitudes?
     a: Ve justo a la apertura (11am) cualquier día, o a última hora de la tarde en un día de semana. La franja de más ajetreo es de 3pm a 8pm los fines de semana, así que evita ese horario si quieres una mesa en el patio.
