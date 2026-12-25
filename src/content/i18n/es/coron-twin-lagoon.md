@@ -1,65 +1,67 @@
 ---
 lang: es
 slug: coron-twin-lagoon
-srcHash: '580a7a93d5f2'
+srcHash: '4b283730df60'
 title: 'Twin Lagoon: guía de viaje de Coron (4,8★)'
-description: 'Twin Lagoon es un par de piscinas de agua salada rodeadas de paredes de piedra caliza cerca de la isla de Coron, a las que solo se llega en barco, donde se puede nadar o bucear con esnórquel entre una cuenca turquesa poco profunda y una laguna más honda y fría, conectadas por un estrecho canal de roca. 4,8★ (1,001 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: Twin Lagoon es un par de piscinas de agua salada rodeadas de paredes de piedra caliza cerca de la isla de Coron, a las que solo se llega en barco, donde se puede nadar o bucear con esnórquel entre una cuenca turquesa poco profunda y una laguna más honda y fría, conectadas por un estrecho canal de roca. La mayoría de los visitantes la incluyen como una parada dentro de un tour de día completo por las islas de Coron (Tour A). Conviene llegar temprano, antes de las 9 a.m., antes de que las lanchas se amontonen frente a la escalera de entrada.
+description: Twin Lagoon son dos lagunas profundas de la isla de Coron separadas por una delgada pared de piedra caliza. Los barcos paran en la exterior; a la interior se pasa por una escalera con marea alta o por un hueco bajo la roca con marea baja. El chaleco salvavidas es obligatorio en el agua.
+quickAnswer: Twin Lagoon son dos lagunas profundas rodeadas de acantilados en la isla de Coron, separadas por una delgada pared de piedra caliza. Los barcos paran en la laguna exterior, y a la interior se pasa por una escalera de madera con marea alta o nadando por un hueco bajo la roca con marea baja. No hay playa y casi no hay dónde hacer pie, así que póngase el chaleco salvavidas o alquile un kayak. Muchos tours de isla en isla que salen del pueblo de Coron paran aquí, y la hora con más gente es el mediodía.
 faq:
   - q: ¿Cómo se llega a Twin Lagoon?
-    a: 'En la práctica no se puede visitar por cuenta propia: solo se llega en barco como parte del Tour A de Island Hopping de Coron, que sale desde el pueblo de Coron y suele incluir también el lago Kayangan y el lago Barracuda.'
+    a: En barco desde el pueblo de Coron, en un tour compartido o en un barco alquilado. Unos operadores la incluyen en el Tour A y otros en el Tour B, y también está en los tours más largos, los «Ultimate». Compruebe la lista de paradas antes de reservar, porque las letras no significan lo mismo en todas partes.
+  - q: ¿Cómo se pasa a la segunda laguna?
+    a: 'Con marea alta, por una escalera de madera que salva la pared de roca. Con marea baja queda un hueco al pie de la pared y se pasa nadando. El guía le dirá cuál toca ese día. En los dos casos vaya despacio: la roca corta y la escalera está mojada.'
+  - q: ¿Pueden disfrutarla quienes no saben nadar?
+    a: 'Solo con el chaleco puesto, y mejor todavía en kayak. La laguna exterior no es una piscina poco profunda: el agua es honda hasta la misma pared y no hay playa. Se alquilan kayaks, pero se agotan pronto cuando hay gente; pida a la tripulación que le reserve uno.'
   - q: ¿Hay que pagar entrada?
-    a: Sí, en la isla se cobra una tarifa ambiental aparte, destinada a la comunidad indígena tagbanua, que se suma al precio del tour. Conviene llevar efectivo en billetes pequeños.
-  - q: ¿Cuál es el mejor momento para ir y evitar las multitudes?
-    a: 'Si puedes organizar el orden de tu tour, ve antes de las 9 a.m.: hasta media mañana las lanchas se acumulan en la pequeña escalera de entrada de Twin Lagoon.'
-  - q: ¿Pueden disfrutarlo quienes no saben nadar bien?
-    a: 'Sí: la laguna exterior es poco profunda y tranquila. Para llegar a la laguna interior, más honda, hay que nadar un tramo corto por un canal, así que quienes nadan con menos soltura pueden usar un chaleco salvavidas.'
-  - q: ¿En qué época del año el agua está más clara?
-    a: La temporada seca, aproximadamente de noviembre a mayo, ofrece el mar más calmo y la mejor visibilidad. De junio a octubre llueve más y las travesías en barco son más movidas.
+    a: Sí, aparte del barco. Los tours compartidos suelen incluirla; si alquila un barco, la paga usted. Lleve efectivo en billetes pequeños.
+  - q: ¿Cuál es el mejor momento para ir?
+    a: A primera hora, antes de que lleguen los tours; hacia el mediodía la laguna exterior se llena de barcos. De diciembre a abril llueve menos y el mar está más tranquilo. En abril y mayo pueden aparecer medusas pequeñas, así que conviene llevar una camiseta de licra.
 ---
 
-## Por qué vale la pena el trayecto en barco hasta Twin Lagoon
+## Dos lagunas y una pared
 
-Se percibe antes de verla: el motor del barco se apaga y, de repente, solo queda el agua chocando suavemente contra la piedra caliza. Twin Lagoon está escondida en una cala de la isla de Coron, entre acantilados que se alzan casi verticales, de un gris verdoso surcado por manchas minerales y enredaderas colgantes.
+Desde fuera, Twin Lagoon parece una grieta entre los acantilados. El barco se cuela por ella, apaga el motor y ya está usted en la primera laguna: agua verde y honda, con roca por los cuatro costados.
 
-El agua de abajo es tan cristalina que se pueden contar las rocas a tres metros de profundidad. Esto no es una playa: apenas hay arena. Es una experiencia que se vive nadando, y precisamente en eso consiste su encanto.
+Lo que justifica el viaje es la segunda, escondida tras una delgada pared de piedra caliza. Es más grande, los barcos de los tours no entran y los acantilados la cierran casi por completo.
 
-## Qué se hace realmente allí
+## Cómo pasar a la laguna interior
 
-Los barcos atracan junto a una plataforma de madera y una escalera empotrada en la roca. Desde allí se baja hasta la laguna exterior, una piscina poco profunda y templada por el sol, ideal para quienes nadan con menos soltura.
+Depende de la marea.
 
-Desde ese punto, una abertura estrecha en la piedra caliza conduce a la laguna interior. Al nadar o bucear con esnórquel por ese pasaje, el agua se enfría de forma notable: una capa de agua dulce flota sobre el agua salada, y se puede sentir esa termoclina en la piel al atravesarla.
+- Con marea alta se sube por una escalera de madera y se baja al otro lado de la pared
+- Con marea baja queda un hueco al pie de la pared y se pasa nadando, con la roca justo encima
 
-La laguna interior es más profunda, más silenciosa y está completamente rodeada de roca. Ahí dentro el sonido se comporta de manera extraña: las voces rebotan en los acantilados.
+El guía le indicará por dónde. No tenga prisa: la escalera está mojada, la caliza corta y casi siempre viene alguien en sentido contrario.
 
-- Lleva una bolsa impermeable, ya que la plataforma no tiene un lugar seco donde guardar tus cosas
-- Evita el protector solar antes de nadar, pues daña la piedra caliza y el coral
-- El equipo de esnórquel ayuda, aunque no es imprescindible, ya que el tramo a nado por el canal es corto
-- Ten cuidado al pisar la escalera, porque la roca se vuelve resbaladiza
+Según dónde amarre el barco, puede haber unos 200 metros a nado hasta la pared. Por el camino no hay playa y apenas hay dónde hacer pie.
+
+## Agua honda: chaleco siempre
+
+Es fácil pensar que la laguna exterior es una piscina poco profunda. No lo es. En las dos, el agua es honda hasta la misma roca, y el chaleco salvavidas es obligatorio para nadar. Suele haber uno para usted en el barco del tour: póngaselo antes de bajar y compruebe que le queda bien.
+
+Si no nada con soltura, pida un kayak. Se alquilan unos pocos allí mismo, pero vuelan; si puede, encárguelo a la tripulación el día anterior.
+
+Bajo la superficie se encuentran el agua salada, templada, y el agua dulce y fría que rezuma de la roca. Notará zonas frías de repente y, a través de las gafas, verá borroso donde se mezclan. Es normal, y también la razón por la que no es el mejor punto del día para hacer esnórquel.
 
 ## Cómo llegar
 
-Twin Lagoon se encuentra dentro de la isla de Coron, frente a la costa del pueblo de Coron, en el norte de Palawan. Casi nadie la visita por su cuenta: la gran mayoría de los barcos llegan como parte del "Tour A" de Island Hopping de Coron, que suele incluir también el lago Kayangan y el lago Barracuda.
+El pueblo de Coron está en la isla de Busuanga, y la isla de Coron es el muro de piedra caliza al otro lado del canal. Los barcos salen del pueblo desde las 8am más o menos y hacen varias paradas, así que Twin Lagoon es una parte de un día entero en el mar.
 
-Los tours salen desde la playa pública del pueblo de Coron o desde el punto de recogida de tu resort, generalmente hacia las 8 o 9 de la mañana, y se desarrollan como excursiones de día completo con varias paradas. En la entrada de la isla se cobra, aparte del costo del tour, una tarifa ambiental destinada a la comunidad indígena tagbanua, así que conviene llevar efectivo en billetes pequeños.
+Unos operadores la ponen en el Tour A, otros en el Tour B, y también está en los tours largos que se venden como «Ultimate». Guíese por la lista de paradas, no por el nombre. El lago Kayangan queda a pocos minutos en barco; con un barco propio se ven los dos en una mañana.
+
+La entrada se paga aparte. Los tours compartidos suelen incluirla; si alquila el barco, corre de su cuenta. Lleve efectivo en billetes pequeños.
 
 ## Cuándo ir
 
-La temporada seca, aproximadamente de noviembre a mayo, ofrece el mar más calmo y el agua más clara, tanto para la travesía como para el buceo con esnórquel. De junio a octubre llueve más y los trayectos en barco se sienten más movidos, aunque los tours se siguen realizando.
+Casi todos los tours de la zona paran aquí, y la laguna exterior se llena sobre todo hacia el mediodía. El momento tranquilo es a primera hora. Con barco propio, salga sobre las 7am y empiece por aquí o por el lago Kayangan; en un tour compartido, pregunte en qué orden hacen las paradas antes de elegir.
 
-Dentro del día, si puedes organizarlo, llega a Twin Lagoon antes de las 9 a.m. Las lanchas se acumulan hasta media mañana, y la pequeña escalera y el canal de entrada se convierten en un cuello de botella cuando varios grupos desembarcan al mismo tiempo.
+De diciembre a abril es cuando menos llueve y más calmado está el mar. De junio a octubre sopla el monzón del suroeste y, cuando la guardia costera emite un aviso, los barcos no salen: deje un día libre en el plan.
 
-## Cómo visitarla como un local
+En abril y mayo pueden llegar medusas pequeñas. Una camiseta de licra protege de ellas y del sol.
 
-Twin Lagoon sigue siendo relativamente poco conocida en comparación con la otra parada famosa de la isla de Coron, el lago Kayangan, que atrae a más multitudes y filas más largas. Esa diferencia juega a tu favor.
+## Qué llevar
 
-Pide a tu operador de barco que incluya Twin Lagoon al principio o al final del recorrido del Tour A, en lugar de a media mañana, cuando la plataforma se llena de gente. La mayoría de los grupos siguen más o menos el mismo orden, así que un pequeño cambio en los horarios marca una gran diferencia.
-
-- Paga a tu operador de tour en efectivo y reserva billetes pequeños para la tarifa de entrada a la isla
-- Usa una camiseta de protección solar (rash guard) en lugar de protector solar, ya que aquí los productos aptos para arrecifes son escasos
-- No te quedes bloqueando la escalera, pues es el único punto de entrada y salida
-- Pregunta si puedes nadar el canal por tu cuenta en lugar de quedarte en la piscina exterior, ya que algunas tripulaciones dan por hecho que los turistas solo quieren flotar
-
-El error más común entre los visitantes es tratar Twin Lagoon como una parada rápida para tomar fotos. Conviene reservar tiempo de verdad para nadar hasta la laguna interior: el cambio de temperatura y las paredes de roca que la encierran son la verdadera experiencia, no la vista desde la plataforma.
-
-Si tienes una cámara acuática o resistente al agua, llévala: en una mañana de mar en calma, la visibilidad es lo bastante buena como para que valga la pena. Y no esperes encontrar wifi, puestos de comida ni otras instalaciones: aquí solo hay mar abierto y roca, así que lleva agua y snacks en el barco de antemano.
+- Una bolsa estanca para el teléfono, si va a pasar nadando bajo la pared
+- Sus gafas y su tubo, si los tiene
+- Una camiseta de licra o de manga larga
+- Agua y algo de comer: allí apenas hay nada que comprar
