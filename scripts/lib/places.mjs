@@ -15,6 +15,10 @@ const FIELD_MASK = [
   'places.location',
   'places.photos',
   'places.editorialSummary',
+  // What the listing is, for lib/topic-fit. Both sit in cheaper tiers than the summary
+  // above, and a call is billed at its dearest field, so they add nothing.
+  'places.primaryType',
+  'places.types',
 ].join(',');
 
 // What one Details call asks for, by job. Google bills a call at the tier of the
@@ -209,8 +213,7 @@ function normalizePlace(p) {
     lng: p.location?.longitude,
     editorialSummary: p.editorialSummary?.text,
     photos: p.photos ?? [],
-    // Only when the mask asked (DETAILS_FIELDS.recheck).
-    openingHours: p.regularOpeningHours?.weekdayDescriptions,
+    openingHours: p.regularOpeningHours?.weekdayDescriptions, // only when the mask asked (DETAILS_FIELDS.recheck)
     primaryType: p.primaryType,
     types: p.types,
   };

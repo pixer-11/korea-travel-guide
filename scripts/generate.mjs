@@ -31,6 +31,7 @@ import { topicKey } from './lib/topic-key.mjs';
 import { loadYield, saveYield, recordOutcome, orderByYield, describeYield } from './lib/topic-yield.mjs';
 import { pausedRegionCheck } from './lib/paused-regions.mjs';
 import { closedVenueReason } from './lib/closed-venues.mjs';
+import { topicMismatch } from './lib/topic-fit.mjs';
 import { checkPlace, isImageAllowed } from './lib/guardrails.mjs';
 import { heroUrlOf, isUsedImage, markUsedImage } from './lib/hero-url.mjs';
 import { qualifyingPosts } from '../src/lib/itinerary.mjs';
@@ -1147,6 +1148,9 @@ async function buildLivePost(target) {
     if (!/[a-z0-9]/i.test(cand.name || '')) { dropped.push(`${cand.name}: no Latin name`); continue; }
     const shut = closedVenueReason(target.country, cand.name);
     if (shut) { dropped.push(`${cand.name}: ${shut}`); continue; }
+    // A market search can answer with a souvenir shop called "Central Market".
+    const wrongKind = topicMismatch(target.topic, cand);
+    if (wrongKind) { dropped.push(`${cand.name}: ${wrongKind}`); continue; }
     if (cand.id && RESERVED_PLACES.has(cand.id)) { LAST_SKIP_RESERVED = true; dropped.push(`${cand.name}: being written this run`); continue; }
     if (cand.id && USED_PLACE_IDS.has(cand.id)) { dropped.push(`${cand.name}: used this run`); continue; }
     // The region is the venue's, not the query's. A template search for "best
@@ -1344,7 +1348,7 @@ async function buildLivePost(target) {
     if (raw === null) DETAILS_FAILED++;
     if (localSignals) {
       const lf = localSignals.localsFavorite ? ' · locals-favourite' : '';
-      console.log(`  📍 signals: ${localSignals.popularity}${lf}${localSignals.localSecretOk ? ' · secret-ok' : ''}`);
+      console.log(`  📍 signals: ${localSignals.popularity}${lf}${localSignals.localSecretOk ? ' · secret-ok' : ''} · ${target.topic} → ${localSignals.venueType ?? 'no type'}`);
     }
   } catch (e) {
     // Distinguish "we chose not to call" from "the call failed" — the second
