@@ -98,7 +98,7 @@ Uzbekistan is a socially conservative country, but arena concerts are relaxed. N
 Many visitors from abroad turn a Tashkent concert into a longer stay. The city rewards a day or two either side of the show.
 
 - **Chorsu Bazaar:** the big domed market in the old city, selling spices, dried fruit, bread and nuts
-- **Khast Imam Complex:** the religious heart of old Tashkent, with madrasas and a library holding an early Quran manuscript
+- **Khast Imam Complex:** the religious heart of old Tashkent, with madrasas and, next door, the Center for Islamic Civilization, which displays an early Quran manuscript
 - **Plov:** Uzbekistan's national rice dish, traditionally cooked in huge kazan pots and usually eaten at lunchtime
 
 Samarkand and Bukhara are both reachable by high-speed Afrosiyob train, so plenty of travellers fold the concert into a wider Silk Road route.

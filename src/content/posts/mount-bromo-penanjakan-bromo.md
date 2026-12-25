@@ -20,40 +20,42 @@ gallery:
     license: "wikimedia"
     source: "https://commons.wikimedia.org/wiki/File:Mount_Penanjakan_(Bromo-Tengger-Semeru)_civil_twilight.jpg"
 place:
-  id: "ChIJqR8CVIA21i0RyjTjUfLc2YU"
-  name: "Penanjakan Bromo"
-  address: "Kedewung I, Keduwung, Kec. Puspo, Pasuruan, Jawa Timur 67176, Indonesia"
+  id: ChIJqR8CVIA21i0RyjTjUfLc2YU
+  name: Penanjakan Bromo
+  address: Kedewung I, Keduwung, Kec. Puspo, Pasuruan, Jawa Timur 67176, Indonesia
   rating: 4.8
   userRatingsTotal: 8546
-  googleMapsUrl: "https://maps.google.com/?cid=9644983010304668874&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=9644983010304668874&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: -7.9045913
   lng: 112.9510862
   openingHours:
-    - "Monday: Open 24 hours"
-    - "Tuesday: Open 24 hours"
-    - "Wednesday: Open 24 hours"
-    - "Thursday: Open 24 hours"
-    - "Friday: Open 24 hours"
-    - "Saturday: Open 24 hours"
-    - "Sunday: Open 24 hours"
+    - 'Monday: 12:00 AM – 5:00 PM'
+    - 'Tuesday: 12:00 AM – 5:00 PM'
+    - 'Wednesday: 12:00 AM – 5:00 PM'
+    - 'Thursday: 12:00 AM – 5:00 PM'
+    - 'Friday: 12:00 AM – 5:00 PM'
+    - 'Saturday: 12:00 AM – 5:00 PM'
+    - 'Sunday: 12:00 AM – 5:00 PM'
+  hoursSource: https://bromotenggersemeru.id/peraturan/lembah-watangan
 tags:
   - "mount bromo"
   - "old quarter"
 quickAnswer: "Penanjakan Bromo is the main sunrise viewpoint above the Tengger caldera on the Pasuruan side of Mount Bromo, East Java, and the best time to be there is before dawn in the dry season, roughly May to October. Most people arrive by 4x4 jeep from Cemoro Lawang or Tosari in the small hours, so bring serious warm layers and expect company: this is one of the most visited viewpoints in Indonesia."
 faq:
-  - q: "How do I get to Penanjakan Bromo?"
-    a: "Most visitors take a 4x4 jeep tour from Cemoro Lawang on the Probolinggo side or from Tosari and Wonokitri on the Pasuruan side. Jeeps drive up in the small hours and drop you a short uphill walk below the viewing terraces."
-  - q: "What is the best time to visit Penanjakan?"
-    a: "Go before sunrise in the dry season, roughly May to October, when the skies are clearest. In the wet months, cloud often covers the caldera. Get there well before first light to find a spot at the rail."
-  - q: "How long should I plan for Penanjakan and Bromo?"
-    a: "Plan for about an hour at the viewpoint for sunrise. Then allow two to three hours more for the Sea of Sand, Pura Luhur Poten and the stairs up to Bromo's crater rim. Most tours are finished by late morning."
-  - q: "How cold is it, and what should I bring?"
-    a: "At around 2,700 metres before dawn, temperatures can get close to freezing. Bring a warm jacket, a hat, gloves and a scarf or mask for the sand and sulphur. Vendors at the top rent jackets and sell beanies if you forget."
-  - q: "Is the viewpoint always open?"
-    a: "It currently shows as open 24 hours. The national park can still restrict access during volcanic alerts or the Yadnya Kasada ceremony, so check the official park site before you go. Current entry fees are posted there too."
+  - q: How do I get to Penanjakan Bromo?
+    a: Most visitors take a 4x4 jeep tour from Cemoro Lawang on the Probolinggo side or from Tosari and Wonokitri on the Pasuruan side. Jeeps drive up in the small hours and drop you a short uphill walk below the viewing terraces.
+  - q: What is the best time to visit Penanjakan?
+    a: Go before sunrise in the dry season, roughly May to October, when the skies are clearest. In the wet months, cloud often covers the caldera. Get there well before first light to find a spot at the rail.
+  - q: How long should I plan for Penanjakan and Bromo?
+    a: 'Plan for about an hour at the viewpoint for sunrise. Then allow two to three hours more for the Sea of Sand and a look at Pura Luhur Poten. The stairs up to Bromo''s crater rim are closed: since the eruption of 5 November 2026 nobody may go within 1 km of the crater. Most tours are finished by late morning.'
+  - q: How cold is it, and what should I bring?
+    a: At around 2,700 metres before dawn, temperatures can get close to freezing. Bring a warm jacket, a hat, gloves and a scarf or mask for the sand and sulphur. Vendors at the top rent jackets and sell beanies if you forget.
+  - q: Is the viewpoint always open?
+    a: The national park admits day visitors from midnight to 5pm. It restricts access during volcanic alerts and closes for Tengger ceremonies, next from 5pm on 6 January 2027 until the end of the following day, so check the official park site before you go. Current entry fees are posted there too.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-25'
 ---
 
 ## Above the caldera at first light
@@ -73,7 +75,7 @@ Nearly everyone comes up in a jeep. Old Toyota Land Cruisers are the standard ve
 
 Jeeps drop you below the top. You walk the last stretch uphill past food stalls. Short of breath is normal at this altitude, so take it slowly.
 
-The viewpoint currently shows as open 24 hours. Park access can still close during volcanic alerts or ceremonies, though, so check the official national park site before you travel. Entry fees are posted there and at the park gates.
+The national park admits day visitors from midnight to 5pm. Access can close during volcanic alerts or ceremonies, though, so check the official national park site before you travel. Entry fees are posted there and at the park gates.
 
 ## Claiming your place on the rail
 
@@ -82,7 +84,7 @@ The viewing area is a set of stepped concrete terraces facing the caldera. The f
 - **Arrive well before first light.** Jeeps leave the villages in the small hours precisely so passengers can get a spot before the crowd builds.
 - **Stand, don't sprawl.** Tripods and big bags at the front block people behind you. Most visitors shoot handheld and then step back.
 - **Carry small rupiah notes.** The warung sell hot tea, coffee and instant noodles. Vendors also rent jackets and sell beanies and gloves, and cash is how most of that gets paid.
-- **Agree on the jeep plan the night before.** Tours usually bundle Penanjakan, the sand sea and the crater. Confirm the stops and your meeting point, because hundreds of nearly identical jeeps park on the same slope.
+- **Agree on the jeep plan the night before.** Tours usually bundle Penanjakan and the sand sea. Confirm the stops and your meeting point, because hundreds of nearly identical jeeps park on the same slope.
 
 If the main deck is packed, ask your driver about the lower viewpoints along the road, such as Seruni Point or King Kong Hill. They give a similar angle on Bromo and Batok.
 
@@ -90,9 +92,9 @@ If the main deck is packed, ask your driver about the lower viewpoints along the
 
 The jeeps go down once the sun is up. They cross the Lautan Pasir, the Sea of Sand, a flat grey plain that crunches underfoot and blows into everything.
 
-At its centre stands Pura Luhur Poten, a Hindu temple of the Tengger people built of dark volcanic stone. From the parking area you can walk or hire a horse from Tenggerese handlers to the foot of Bromo. Then a long concrete staircase climbs to the crater rim. From the top you look down into a sulphurous, steaming throat.
+At its centre stands Pura Luhur Poten, a Hindu temple of the Tengger people built of dark volcanic stone. You can walk across the sand or hire a horse from Tenggerese handlers, but only as far as the warning signs. Bromo erupted on 5 November 2026, and while the alert stays at Level II the park keeps everyone 1 km from the crater. The long concrete staircase to the rim lies inside that zone and is closed.
 
-Bring a scarf or mask for the dust and the sulphur. The temple and crater are sacred to the Tengger community. During Yadnya Kasada, worshippers throw offerings into the crater, and access can change around that ceremony.
+Bring a scarf or mask for the dust and the sulphur. The temple and crater are sacred to the Tengger community. During Yadnya Kasada, worshippers throw offerings into the crater, and the park closes the caldera to tourists for those days.
 
 ## Cold, cloud and the calendar
 
@@ -100,7 +102,7 @@ The cold surprises most people. Before dawn, temperatures on the rim can drop cl
 
 The dry season, roughly May to October, gives the clearest sunrises. In the wet months, cloud often fills the caldera and can hide the view entirely. Even in the best season, mist is never ruled out.
 
-Plan for a full morning. You'll spend about an hour at Penanjakan for sunrise, then another two or three hours in the sand sea and at the crater. You can be back in Cemoro Lawang for a late breakfast.
+Plan for a full morning. You'll spend about an hour at Penanjakan for sunrise, then another two or three hours in the sand sea. You can be back in Cemoro Lawang for a late breakfast.
 
 ## What the view is really like
 

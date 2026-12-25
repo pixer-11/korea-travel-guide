@@ -84,7 +84,7 @@ Hotels near Amir Temur Square and along the central avenues put you close to the
 
 The fair ends each afternoon, and the city is close by.
 
-- **Khast Imam complex:** the old-city religious ensemble, home to a library known for holding an early Quran manuscript.
+- **Khast Imam complex:** the old-city religious ensemble, next to the Center for Islamic Civilization, where an early Quran manuscript is on display.
 - **Chorsu Bazaar:** a huge turquoise dome over spice, bread and dried-fruit traders, busiest in the morning but worth an end-of-day wander.
 - **Minor Mosque:** white marble on the bank of the Ankhor canal, lit after dark.
 - **Amir Temur Square:** the city's central roundabout park, ringed by the Hotel Uzbekistan's latticed façade.

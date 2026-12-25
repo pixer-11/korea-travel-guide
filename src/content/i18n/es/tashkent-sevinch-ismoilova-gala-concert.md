@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tashkent-sevinch-ismoilova-gala-concert
-srcHash: '714040a792fd'
+srcHash: 'f9a662ae1275'
 title: 'Concierto de gala de Sevinch Ismoilova: fechas, entradas y recinto (Taskent)'
 description: El concierto de gala de Sevinch Ismoilova en Taskent lleva por título «Melodías de la patria», y sus fechas son el 22 y el 23 de enero de 2027.
 quickAnswer: El concierto de gala de Sevinch Ismoilova en Taskent lleva por título «Melodías de la patria», y sus fechas son el 22 y el 23 de enero de 2027. Las dos funciones tienen lugar en el Palacio de la Amistad de los Pueblos (Xalqlar Do'stligi saroyi). Las entradas y el programa se publican en iticket.uz. La mayoría del público llega en metro o en un taxi de Yandex Go, y va bien abrigada para una fría noche de enero.
@@ -62,4 +62,4 @@ Con los grandes temas aparecen los teléfonos móviles, y el público de aquí s
 
 En las calles que rodean el Palacio predominan los edificios oficiales y las grandes avenidas, así que la mayoría de los asistentes cena en el centro de la ciudad antes o después del concierto. El plov, el plato de arroz de Taskent que se cocina en enormes cazuelas llamadas *kazan*, se toma tradicionalmente al mediodía. Por la noche se suelen pedir más bien shashlik (brochetas a la parrilla), samsa y fideos lagman.
 
-Quien disponga de una hora libre durante el día tiene a un corto trayecto en metro el bazar Chorsu, cuya nave con cúpula turquesa rebosa de especias, frutos secos y pan. Algo más allá se encuentra el complejo Hazrati Imam, que custodia uno de los coranes más antiguos del mundo.
+Quien disponga de una hora libre durante el día tiene a un corto trayecto en metro el bazar Chorsu, cuya nave con cúpula turquesa rebosa de especias, frutos secos y pan. Algo más allá se encuentra el complejo Hazrati Imam y, a su lado, el Centro de Civilización Islámica, donde se expone uno de los coranes más antiguos del mundo.

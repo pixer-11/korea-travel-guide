@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tashkent-2027-sabre-fencing-world-cup-tashkent
-srcHash: '5b2fe8a00a15'
+srcHash: '365c916a7781'
 title: 'Copa del Mundo de Sable 2027 en Taskent: fechas, entradas y sede (Taskent)'
 description: 'Las fechas de la Copa del Mundo de Sable 2027 en Taskent son del 28 al 31 de enero de 2027: cuatro días de competición internacional de sable en la capital de Uzbekistán.'
 quickAnswer: 'Las fechas de la Copa del Mundo de Sable 2027 en Taskent son del 28 al 31 de enero de 2027: cuatro días en los que tiradores de sable de todo el mundo compiten en la capital de Uzbekistán. La Federación Internacional de Esgrima (FIE) publica en su calendario de competiciones la sede, el programa y la información de inscripción de cada etapa de la Copa del Mundo. A finales de enero, en Taskent las temperaturas rondan los cero grados, por lo que la mayoría de los visitantes combinan los asaltos con visitas a lugares cubiertos y desplazamientos en metro.'
@@ -61,7 +61,7 @@ Moverse por la ciudad resulta sencillo:
 Entre una sesión y otra, la ciudad vieja queda a un corto trayecto del centro:
 
 - **El bazar Chorsu**, bajo su enorme cúpula turquesa, ofrece pan, frutos secos y especias.
-- **El complejo Hast Imam (Khast Imam)** reúne varias madrasas y la biblioteca que custodia un antiguo manuscrito del Corán.
+- **El complejo Hast Imam (Khast Imam)** reúne varias madrasas y mezquitas. Al lado, el Centro de Civilización Islámica expone un antiguo manuscrito del Corán.
 - **La plaza de Amir Timur** es el eje del centro moderno.
 
 Para comer, el Centro de Plov de Asia Central, al que los vecinos llaman Besh Qozon, prepara el plov en calderos enormes. Los habitantes de Taskent lo toman a mediodía, y lo mejor de cada tanda suele acabarse mucho antes de que caiga la tarde.

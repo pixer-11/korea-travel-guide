@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: mount-bromo-bromo-tengger-semeru-national-park
-srcHash: '126aab723529'
+srcHash: 'c076245edb88'
 title: 'Parque Nacional Bromo Tengger Semeru: Guía de viaje al Monte Bromo'
 description: 'El Parque Nacional Bromo Tengger Semeru es un paisaje volcánico de altura en Java Oriental donde se contempla el amanecer sobre el cráter humeante del Monte Bromo desde un mirador sobre un vasto "Mar de Arena" gris. 4.8★ (47,374 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Parque Nacional Bromo Tengger Semeru es un paisaje volcánico de altura en Java Oriental donde se contempla el amanecer sobre el cráter humeante del Monte Bromo desde un mirador sobre un vasto "Mar de Arena" gris. La mayoría de los visitantes se une a un tour en jeep desde Cemoro Lawang o Malang antes del amanecer; la entrada se reserva por internet y las visitas al amanecer están sujetas a los cierres del parque. Ve en la temporada seca, de abril a octubre, para las vistas más despejadas.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cómo llego al Monte Bromo desde Surabaya o Malang?
     a: Desde Surabaya son unas 3-4 horas en coche hasta la zona del parque; desde Malang, también aproximadamente 3-4 horas. La mayoría de los visitantes se instala en el pueblo de Cemoro Lawang o en Malang y se une a un tour en jeep 4x4 reservado con antelación para la subida previa al amanecer.
   - q: ¿El parque está abierto para el amanecer todos los días?
-    a: Por lo general, sí, incluso los fines de semana. La caldera se cierra durante algunas ceremonias tenggeresas. Consulta los avisos del parque antes de reservar. Los horarios de oficina entre semana que puedes ver listados en internet corresponden a las oficinas administrativas del parque, no al acceso de visitantes. Tu operador de jeep o tu alojamiento se encargan de gestionar la entrada al parque nacional.
+    a: Por lo general, sí, incluso los fines de semana. La caldera se cierra durante algunas ceremonias tenggeresas; el próximo cierre va de las 5pm del 6 de enero de 2027 hasta el final del día siguiente. Consulta los avisos del parque antes de reservar. Los horarios de oficina entre semana que puedes ver listados en internet corresponden a las oficinas administrativas del parque, no al acceso de visitantes. Tu operador de jeep o tu alojamiento se encargan de gestionar la entrada al parque nacional.
   - q: ¿Cuál es la mejor época del año para visitar?
     a: La temporada seca, de abril a octubre, ofrece los cielos más despejados y las mejores vistas del amanecer. Los meses de lluvia, de diciembre a febrero, suelen traer niebla que puede ocultar el cráter por completo.
   - q: ¿Cuánto dura la excursión al amanecer?
@@ -32,13 +32,13 @@ La mayoría de los viajeros se instala en Cemoro Lawang, el pueblo más cercano 
 
 Está prohibido entrar en coche particular al mar de arena y a la sabana. Casi todo el mundo reserva una excursión en jeep 4x4, organizado a través de un alojamiento o una agencia la noche anterior. Los jeeps se reúnen antes del amanecer y suben en convoy hasta los miradores.
 
-El acceso tiene un horario establecido y requiere reserva por internet. Las entradas del parque nacional se verifican en las carreteras de acceso, y casi todos los operadores incluyen la tarifa en el precio del tour o la compran por ti. Los horarios de oficina entre semana que aparecen listados en internet para el parque corresponden a sus oficinas administrativas, no al acceso de visitantes: las excursiones al amanecer suelen salir también los fines de semana, salvo durante los cierres por ceremonias o motivos de seguridad.
+El parque admite visitantes de un día desde medianoche hasta las 5pm, y hay que reservar por internet. Las entradas del parque nacional se verifican en las carreteras de acceso, y casi todos los operadores incluyen la tarifa en el precio del tour o la compran por ti. Los horarios de oficina entre semana que aparecen listados en internet para el parque corresponden a sus oficinas administrativas, no al acceso de visitantes: las excursiones al amanecer suelen salir también los fines de semana, salvo durante los cierres por ceremonias o motivos de seguridad.
 
 ## Lo que realmente verás
 
 El parque protege dos volcanes activos y el mar de arena entre ellos, un paisaje sin parangón en el resto de Java.
 
-- **El cráter del Monte Bromo**: contémplalo desde lejos. Mientras siga vigente la zona de exclusión de 1 km alrededor del cráter, no pases de Pura Luhur Poten.
+- **El cráter del Monte Bromo**: contémplalo desde lejos. El Bromo entró en erupción el 5 de noviembre de 2026 y, mientras siga vigente la zona de exclusión de 1 km alrededor del cráter, no pases de las señales de advertencia.
 - **El Mar de Arena (Segara Wedi)**: una llanura volcánica plana que los jeeps atraviesan, curiosamente lunar y gris.
 - **Pura Luhur Poten**: un templo hindú perteneciente al pueblo tenggerés, situado a los pies del Bromo.
 - **Monte Semeru**: el pico más alto de Java, a menudo visible humeando suavemente en la distancia; cuando se abre la ruta, el permiso de senderismo solo permite llegar hasta Ranu Kumbolo. Está prohibido continuar hasta la cima.

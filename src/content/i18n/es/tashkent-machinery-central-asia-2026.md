@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tashkent-machinery-central-asia-2026
-srcHash: 'd4bb05ff0263'
+srcHash: '16737d4a5d40'
 title: 'Machinery Central Asia 2026: fechas, entradas y sede (Taskent)'
 description: Del 10 al 12 de noviembre de 2026, Machinery Central Asia 2026 se celebra en Uzexpocentre, el principal recinto ferial de Uzbekistán, situado en la avenida Amir Temur de Taskent.
 quickAnswer: Del 10 al 12 de noviembre de 2026, Machinery Central Asia 2026 se celebra en Uzexpocentre, el principal recinto ferial de Uzbekistán, situado en la avenida Amir Temur de Taskent. Esta 18.ª edición gira en torno a la fabricación inteligente, la automatización y la Industria 4.0. Para registrarse como visitante o consultar las entradas, hay que acudir a la web oficial del organizador.
@@ -70,7 +70,7 @@ En la mesa, lo habitual es pedir:
 
 En noviembre, Taskent vive el final del otoño. Los días suelen ser frescos y grises, las noches frías y no se descarta la lluvia, así que un buen abrigo se gana su sitio en la maleta. El calor veraniego que tanto marca la fama de la ciudad queda ya muy atrás, y sus bulevares arbolados empiezan a quedarse sin hojas.
 
-Las tardes quedan libres, y Taskent sabe llenarlas. En la ciudad vieja, bajo su gran cúpula turquesa, el bazar Chorsu despliega hileras de puestos de especias, frutos secos y pan. Más al sur, el complejo Khast Imam custodia el Corán de Uthman, uno de los manuscritos coránicos más antiguos que se conservan. A ambos se llega en metro desde el centro.
+Las tardes quedan libres, y Taskent sabe llenarlas. En la ciudad vieja, bajo su gran cúpula turquesa, el bazar Chorsu despliega hileras de puestos de especias, frutos secos y pan. Más al norte queda el complejo Khast Imam y, a su lado, el Centro de Civilización Islámica expone el Corán de Uthman, uno de los manuscritos coránicos más antiguos que se conservan. A ambos se llega en metro desde el centro.
 
 Más cerca de la feria, la plaza Amir Temur y la calle peatonal Sayilgoh (conocida como Broadway) invitan a pasear, igual que la iluminada Mezquita Minor, junto al canal Ankhor. Los tres lugares quedan a un corto trayecto en taxi de Uzexpocentre y, juntos, ofrecen una velada tranquila después de un día entero de pie.
 

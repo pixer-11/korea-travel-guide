@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tashkent-friendly-thug-52-ngg-tashkent-concert
-srcHash: 'c947fb2cb586'
+srcHash: 'c00d7f6586f3'
 title: 'Concierto de Friendly Thug 52 NGG en Taskent: fechas, entradas y recinto (Taskent)'
 description: El 5 de diciembre de 2026, Friendly Thug 52 NGG ofrecerá un concierto en el distrito de Yunusabad, en Taskent (Uzbekistán).
 quickAnswer: El 5 de diciembre de 2026, Friendly Thug 52 NGG ofrecerá un concierto en el distrito de Yunusabad, en Taskent (Uzbekistán). Este barrio ocupa el norte de la ciudad. Para llegar se puede tomar la línea Yunusobod del metro, y los taxis de Yandex Go cubren el resto del trayecto. El recinto y los precios figuran en la página de venta de entradas del organizador. Esta guía se centra en la fecha, el distrito y el clima, y explica cómo suele transcurrir una noche de concierto en Taskent.
@@ -73,7 +73,7 @@ Yunusabad ofrece la comida sencilla y contundente propia de un barrio residencia
 Quienes pasen más de una noche en Taskent pueden combinar fácilmente el concierto con los atractivos diurnos de la ciudad:
 
 - **Bazar de Chorsu**: el mercado con cúpula de la ciudad vieja.
-- **Complejo Khast Imam**: aquí se conserva un antiguo manuscrito del Corán.
+- **Complejo Khast Imam**: al lado, el Centro de Civilización Islámica expone un antiguo manuscrito del Corán.
 - **Museo de Amir Timur**: se encuentra junto a la plaza central.
 
 Los ciudadanos de muchos países pueden entrar en Uzbekistán sin visado para estancias cortas, y el Aeropuerto Internacional de Taskent está a un breve trayecto en taxi del centro. Los visitantes que vienen sobre todo por el concierto suelen alojarse cerca de la plaza de Amir Temur o a lo largo de la línea Yunusobod, de modo que el viaje hacia el recinto, en el norte, resulta corto.

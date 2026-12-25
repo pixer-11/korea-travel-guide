@@ -84,7 +84,7 @@ The upside is light crowds at the sights and hot food everywhere. Plov, Tashkent
 A free morning before an afternoon round fits several of the city's best-known sights.
 
 - **Chorsu Bazaar:** a market under a large blue-tiled dome, piled with bread, dried fruit, spices and nuts. It is next to Chorsu metro station.
-- **Hazrati Imam (Khast Imam) Complex:** mosques and madrasas in the old town, home to a Quran manuscript that is among the oldest in existence.
+- **Hazrati Imam (Khast Imam) Complex:** mosques and madrasas in the old town. A Quran manuscript that is among the oldest in existence is on display next door, in the Center for Islamic Civilization.
 - **Amir Timur Square:** a central square with an equestrian statue of Timur, close to the Museum of the Timurid History.
 - **Kukeldash Madrasa:** a 16th-century madrasa near Chorsu, an easy pairing with the bazaar.
 

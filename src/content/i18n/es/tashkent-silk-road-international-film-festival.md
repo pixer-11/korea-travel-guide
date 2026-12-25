@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tashkent-silk-road-international-film-festival
-srcHash: 'f24bad83c317'
+srcHash: 'd9114bb2c1b9'
 title: 'Festival Internacional de Cine de la Ruta de la Seda: fechas, entradas y sede (Taskent)'
 description: Las fechas anunciadas para la 14.ª edición del Festival Internacional de Cine de la Ruta de la Seda eran del 9 al 15 de noviembre de 2026, en Taskent (Uzbekistán), con cine centroasiático e internacional.
 quickAnswer: Las fechas anunciadas para la 14.ª edición del Festival Internacional de Cine de la Ruta de la Seda eran del 9 al 15 de noviembre de 2026, en Taskent (Uzbekistán). Durante una semana, su programa reunía cine centroasiático e internacional. El festival se celebra cada año, y en Taskent tiene su sede Uzbekfilm, el estudio cinematográfico nacional.
@@ -82,6 +82,6 @@ La hospitalidad se toma muy en serio. Lo cortés es aceptar al menos un cuenco d
 
 ## Más allá de las pantallas
 
-Un festival de una semana deja tiempo para conocer la propia ciudad. Bajo la cúpula turquesa de su gran nave, el bazar Chorsu es el lugar donde ver a los habitantes de Taskent comprar especias, fruta seca y pan. Muy cerca, el complejo Hazrati Imam guarda un manuscrito del Corán de varios siglos de antigüedad que muchos visitantes acuden expresamente a ver.
+Un festival de una semana deja tiempo para conocer la propia ciudad. Bajo la cúpula turquesa de su gran nave, el bazar Chorsu es el lugar donde ver a los habitantes de Taskent comprar especias, fruta seca y pan. Muy cerca, junto al complejo Hazrati Imam, el Centro de Civilización Islámica expone un manuscrito del Corán de varios siglos de antigüedad que muchos visitantes acuden expresamente a ver.
 
 En el centro, la plaza de Amir Timur queda a un corto paseo del Teatro de Ópera y Ballet Alisher Navoi. Este teatro se construyó en la década de 1940, en parte gracias al trabajo de prisioneros de guerra japoneses. Quienes disponen de un día más suelen tomar el tren de alta velocidad Afrosiyob hasta Samarcanda, a unas dos horas de distancia, y los asistentes al festival a menudo encajan la excursión antes o después de la semana de proyecciones.

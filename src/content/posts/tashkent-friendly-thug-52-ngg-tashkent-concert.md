@@ -104,7 +104,7 @@ Yunusabad has the plain, filling food of a residential district. That means **pl
 For travellers in Tashkent for more than one night, the concert pairs easily with the city's daytime sights:
 
 - **Chorsu Bazaar**, the domed market in the old town
-- **Khast Imam** complex, home of an early Quran manuscript
+- **Khast Imam** complex, with an early Quran manuscript on display in the Center for Islamic Civilization next door
 - **Amir Timur Museum**, by the central square
 
 Many nationalities can enter Uzbekistan visa-free for a short stay, and Tashkent International Airport is a short taxi ride from the centre. Visitors coming mainly for the show usually stay around Amir Temur Square or along the Yunusobod line. That keeps the ride north to the venue short.

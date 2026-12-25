@@ -20,24 +20,21 @@ gallery:
 place:
   id: ChIJCa7Wc1g21i0R2hZIQ0qxwkI
   name: Sea of Sand Bromo
-  address: >-
-    Cemorolawang, Ngadisari, Kec. Sukapura, Kabupaten Probolinggo, Jawa Timur
-    67254, Indonesia
+  address: Cemorolawang, Ngadisari, Kec. Sukapura, Kabupaten Probolinggo, Jawa Timur 67254, Indonesia
   rating: 4.8
   userRatingsTotal: 11321
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=4810602284499605210&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=4810602284499605210&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: -7.9291214
   lng: 112.95433440000001
   openingHours:
-    - 'Monday: Open 24 hours'
-    - 'Tuesday: Open 24 hours'
-    - 'Wednesday: Open 24 hours'
-    - 'Thursday: Open 24 hours'
-    - 'Friday: Open 24 hours'
-    - 'Saturday: Open 24 hours'
-    - 'Sunday: Open 24 hours'
+    - 'Monday: 12:00 AM – 5:00 PM'
+    - 'Tuesday: 12:00 AM – 5:00 PM'
+    - 'Wednesday: 12:00 AM – 5:00 PM'
+    - 'Thursday: 12:00 AM – 5:00 PM'
+    - 'Friday: 12:00 AM – 5:00 PM'
+    - 'Saturday: 12:00 AM – 5:00 PM'
+    - 'Sunday: 12:00 AM – 5:00 PM'
   busyness:
     updated: 2026-08-12T00:00:00.000Z
     weekdayBusy:
@@ -51,30 +48,25 @@ place:
       - 10
       - 11
     venueId: ven_496b7778713051495a68325230693132673163573761434a496843
+  hoursSource: https://bromotenggersemeru.id/peraturan/lembah-watangan
 tags:
   - mount bromo
   - top attraction
-quickAnswer: >-
-  The Sea of Sand (Lautan Pasir) is the flat, grey volcanic plain you cross on
-  foot or by jeep between the Bromo viewpoint parking area and the crater
-  itself. It's open 24 hours, but plan around sunrise — the jeeps roll through
-  in convoy from roughly 4am, and the plain gets busiest between 7am and 12pm on
-  weekends. Go early, wear closed shoes, and expect a fine dust that gets into
-  everything.
+quickAnswer: 'The Sea of Sand (Lautan Pasir) is the flat, grey volcanic plain you cross on foot or by jeep between the Bromo viewpoint parking area and the crater itself. The national park admits day visitors from midnight to 5pm, but plan around sunrise: the jeeps roll through in convoy from roughly 4am, and the plain gets busiest between 7am and 12pm on weekends. Go early, wear closed shoes, and expect a fine dust that gets into everything.'
 faq:
   - q: How do I get to the Sea of Sand?
     a: Base yourself in Cemorolawang or Ngadisari and book a jeep tour through your homestay — they collect you before dawn and drive down onto the plain after the sunrise viewpoint stop.
   - q: When is the quietest time to visit?
     a: Weekdays are calmer overall, and on any day try to be on the sand before 7am. Weekends get busiest from 7am to 12pm as sunrise crowds descend.
   - q: How long does a visit take?
-    a: The full sunrise-viewpoint-to-crater loop typically runs 4 to 6 hours from hotel pickup to drop-off.
+    a: The sunrise viewpoint and the Sea of Sand together typically take 4 to 6 hours from hotel pickup to drop-off.
   - q: Do I need a jeep, or can I walk?
-    a: Jeeps are how almost everyone crosses the plain and reach the crater base; walking in is possible but long and very dusty without one.
+    a: Almost everyone crosses the plain by jeep. Walking in is possible, but it is a long and very dusty way. Private cars are not allowed on the sand.
   - q: What should I wear?
     a: Layers — it's cold at the pre-dawn viewpoint and hot and shadeless by mid-morning on the open sand. Closed shoes are essential for the volcanic ash.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-18'
+updatedDate: '2026-12-25'
 ---
 
 ## What the Sea of Sand actually is
@@ -91,18 +83,20 @@ Most visitors base themselves in Cemorolawang village, right on the caldera rim,
 
 From here, jeep tours (organized through your homestay or a local cooperative) pick you up in the small hours and drive down onto the sand itself. Independent hikers can also walk in, though it's a long, dusty trek without a vehicle.
 
-The plain has no official opening hours (it's open 24 hours, every day), but nobody visits at random times. Nearly everyone comes for the pre-dawn viewpoint runs, then descends through the sand afterward.
+The national park admits day visitors from midnight to 5pm, but nobody visits at random times. Nearly everyone comes for the pre-dawn viewpoint runs, then descends through the sand afterward.
 
-## The sunrise-to-crater route
+## The sunrise route across the sand
 
 The typical sequence goes: hotel pickup around 3–4am, a stop at Penanjakan or King Kong viewpoint for sunrise, then a jeep ride down onto the Sea of Sand itself.
 
 From the sand, you can:
-- Walk or take a horse partway to the base of Bromo's cone
-- Climb roughly 250 steps up to the crater rim
-- Peer into the active, sulfur-smelling crater (stay behind the railings)
+- Walk or take a horse towards Bromo's cone, as far as the warning signs
+- See Pura Luhur Poten, the dark stone temple of the Tengger people, from outside its walls
+- Watch the steam rise from the crater at a safe distance
 
-The whole loop (viewpoint, sand crossing, crater climb) usually takes 4 to 6 hours door to door from your homestay.
+The crater itself is closed. Bromo erupted on 5 November 2026, and while the alert stays at Level II the park keeps everyone 1 km away from it. The stairway of roughly 250 steps up to the rim lies inside that zone.
+
+The whole loop (viewpoint and sand crossing) usually takes 4 to 6 hours door to door from your homestay.
 
 ## What to bring and wear
 
@@ -111,7 +105,7 @@ The temperature swings hard here. At the viewpoint before dawn it can feel close
 - Warm jacket for the pre-sunrise wait, removable in layers
 - Closed shoes, sandals will fill with ash immediately
 - A scarf or mask for the fine dust the jeeps throw up
-- Sunscreen and a hat for the crater climb
+- Sunscreen and a hat for the open sand
 - Cash in small rupiah notes for horse rides or entrance fees
 
 ## How to visit like a local
@@ -120,13 +114,13 @@ The busiest window on weekends is 7am to 12pm, once the sunrise crowd descends o
 
 Jeep drivers work in a fixed cooperative system rather than free-for-all taxis, your homestay books a specific driver and route, and haggling happens before you leave, not on the sand. Tipping the driver a modest amount at the end is customary but not obligatory.
 
-Horses at the base of the climb are a genuine local livelihood, not a tourist gimmick; agree the price before mounting. The common tourist mistake is treating the crater rim casually. It's an active volcano with loose gravel edges, so stay on the marked path and behind barriers even when it looks calm.
+The horses waiting on the plain are a genuine local livelihood, not a tourist gimmick; agree the price before mounting. The common tourist mistake is treating the volcano casually. Steam blasts can come without warning, so stay behind the warning signs even when it looks calm.
 
 Because this is one of Java's most-visited natural sites, don't expect solitude at sunrise. The trade-off is a genuinely dramatic, otherworldly plain that photographs like nowhere else in Indonesia, arriving outside the peak morning rush is the best way to actually feel that scale.
 
 ## When to go
 
-The dry season, roughly April through October, gives the clearest skies and the best odds of an unobstructed sunrise. Outside those months, cloud and rain can blot out the whole show.
+The dry season, roughly April through October, gives the clearest skies and the best odds of an unobstructed sunrise. Outside those months, cloud and rain can blot out the whole show. The caldera also closes for Tengger rituals, next from 5pm on 6 January 2027 until the end of the following day.
 
 Weekdays are calmer than weekends across the board, since domestic tourists flood in for Saturday–Sunday trips. If your schedule is flexible, a Tuesday or Wednesday sunrise run means a thinner jeep convoy and more breathing room on the sand itself.
 

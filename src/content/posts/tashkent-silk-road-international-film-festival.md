@@ -100,6 +100,6 @@ Hospitality is taken seriously. Accepting at least one bowl of poured tea is the
 
 ## Beyond the screens
 
-A week-long festival leaves room for the city itself. Chorsu Bazaar, under its turquoise-domed hall, is the place to see Tashkent shopping for spices, dried fruit and bread. Close by, the Hazrati Imam complex holds a centuries-old Quran manuscript that many visitors come specifically to see.
+A week-long festival leaves room for the city itself. Chorsu Bazaar, under its turquoise-domed hall, is the place to see Tashkent shopping for spices, dried fruit and bread. Close by, next to the Hazrati Imam complex, the Center for Islamic Civilization displays a centuries-old Quran manuscript that many visitors come specifically to see.
 
 In the centre, Amir Timur Square sits a short walk from the Alisher Navoi Opera and Ballet Theatre. That theatre was built in the 1940s, partly by Japanese prisoners of war. Visitors with an extra day often take the high-speed Afrosiyob train to Samarkand, about two hours away, and festival-goers commonly fit it in before or after the festival week.

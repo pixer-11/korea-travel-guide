@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tashkent-lvbel-c5-tashkent-concert
-srcHash: 'd7c6783650cb'
+srcHash: 'daccbf5dea61'
 title: 'Concierto de LVBEL C5 en Taskent: fechas, entradas y recinto (Taskent)'
 description: El concierto de LVBEL C5 en Taskent es el 9 de diciembre de 2026, en el Humo Arena de Taskent (Uzbekistán).
 quickAnswer: El concierto de LVBEL C5 en Taskent es el 9 de diciembre de 2026, en el Humo Arena de Taskent (Uzbekistán). Es la primera vez que el rapero turco actúa en el país. La venta de entradas y la distribución de asientos corren a cargo del promotor del concierto. Para llegar al recinto, el público suele optar por el metro o por un taxi de Yandex Go.
@@ -70,7 +70,7 @@ Uzbekistán es un país socialmente conservador, pero el ambiente de los concier
 Muchos visitantes extranjeros alargan su estancia en torno al concierto. Merece la pena dedicar a la ciudad uno o dos días antes o después.
 
 - **Bazar Chorsu:** el gran mercado bajo cúpula de la ciudad vieja, con especias, fruta seca, pan y frutos secos
-- **Complejo Khast Imam:** el corazón religioso del antiguo Taskent, con madrasas y una biblioteca que guarda un antiguo manuscrito del Corán
+- **Complejo Khast Imam:** el corazón religioso del antiguo Taskent, con madrasas y, al lado, el Centro de Civilización Islámica, que expone un antiguo manuscrito del Corán
 - **Plov:** el plato nacional de arroz de Uzbekistán, que tradicionalmente se cocina en enormes ollas llamadas kazán y suele tomarse a mediodía
 
 Tanto Samarcanda como Bujará están comunicadas por el tren de alta velocidad Afrosiyob, por lo que muchos viajeros incluyen el concierto en una ruta más amplia por la Ruta de la Seda.

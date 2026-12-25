@@ -96,7 +96,7 @@ Paper tickets and phone screens are both common at Tashkent events. Most people 
 A Friday concert leaves the weekend free for the city.
 
 - **Chorsu Bazaar:** The domed market in the old town. It's busiest on weekend mornings, when stalls sell dried fruit, nuts, bread and spices.
-- **Khast Imam complex:** Tashkent's religious centre. Its library holds the Uthman Quran, one of the oldest surviving Qurans in the world.
+- **Khast Imam complex:** Tashkent's religious centre. The Uthman Quran, one of the oldest surviving Qurans in the world, is on display next door in the Center for Islamic Civilization, which sells its own timed tickets.
 - **Amir Temur Square and Broadway (Sayilgoh Street):** The central square and the pedestrian street beside it, linked by metro to Yunusobod.
 - **Plov for lunch:** Tashkent's rice-and-meat dish is traditionally a midday meal. The big plov centres often run out by mid-afternoon.
 

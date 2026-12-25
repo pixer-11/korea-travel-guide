@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tashkent-traders-fair-2026-uzbekistan
-srcHash: '6a9291e4ff69'
+srcHash: '0f21d92d5714'
 title: 'Traders Fair 2026 Uzbekistán: fechas, entradas y sede (Taskent)'
 description: 'Traders Fair 2026 Uzbekistán estaba prevista en Taskent el 14 de noviembre de 2026: una jornada única dedicada al sector financiero y del trading.'
 quickAnswer: Traders Fair 2026 Uzbekistán estaba programada en Taskent para el sábado 14 de noviembre de 2026. Se trataba de un evento de un solo día dirigido al sector financiero y del trading. Quienes llegan en avión suelen aterrizar en el Aeropuerto Internacional de Taskent y se desplazan por la ciudad en metro o con Yandex Go, la aplicación de vehículos con conductor.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Cómo se desplazaba uno por Taskent durante el evento?
     a: La mayoría de los visitantes recurre al metro de Taskent, económico y con tres líneas principales que atraviesan el centro, o a Yandex Go, la aplicación de vehículos con conductor. Los vuelos internacionales llegan al Aeropuerto Internacional de Taskent, a poca distancia en coche del centro.
   - q: ¿Qué había para ver cerca del centro de Taskent después de la feria?
-    a: En la ciudad vieja, el bazar de Chorsu y la madrasa de Kukeldash están uno junto al otro. A un breve trayecto se encuentra el complejo de Hazrati Imam, que guarda un antiguo manuscrito del Corán. La plaza de Amir Timur es el corazón del centro moderno.
+    a: En la ciudad vieja, el bazar de Chorsu y la madrasa de Kukeldash están uno junto al otro. A un breve trayecto se encuentra el complejo de Hazrati Imam y, al lado, el Centro de Civilización Islámica, que expone un antiguo manuscrito del Corán. La plaza de Amir Timur es el corazón del centro moderno.
 ---
 
 Acreditaciones colgadas del cuello, logotipos de brókeres en las lonas del fondo y un programa de charlas sobre mercados y plataformas de trading: así es una jornada típica de Traders Fair. La edición de 2026 estaba prevista en Taskent el 14 de noviembre de 2026, en la capital de un país cuyo sector financiero se ha abierto con rapidez durante la última década.
@@ -63,4 +63,4 @@ Los ciudadanos de muchos países pueden entrar en Uzbekistán sin visado para es
 
 Una tarde libre o una mañana bastan para conocer el casco antiguo de Taskent. El bazar de Chorsu se levanta bajo una gran cúpula turquesa y reparte en naves distintas el pan, los frutos secos y las especias. Justo al lado se alza la madrasa de Kukeldash, del siglo XVI.
 
-A un breve trayecto, el complejo de Hazrati Imam alberga una biblioteca que expone un antiguo manuscrito del Corán, a menudo asociado al califa Uthman. Para cenar, el plato emblemático de la ciudad es el plov, que se cocina en enormes calderos y que, por tradición, se sirve a mediodía. El shashlik y las samsas recién salidas del horno tandoor completan la oferta.
+A un breve trayecto queda el complejo de Hazrati Imam. Al lado, el Centro de Civilización Islámica expone un antiguo manuscrito del Corán, a menudo asociado al califa Uthman. Para cenar, el plato emblemático de la ciudad es el plov, que se cocina en enormes calderos y que, por tradición, se sirve a mediodía. El shashlik y las samsas recién salidas del horno tandoor completan la oferta.

@@ -39,44 +39,23 @@ place:
 tags:
   - mount bromo
   - historic site
-quickAnswer: >-
-  Pura Luhur Poten Gunung Bromo is the Hindu temple sitting alone on the Sea of
-  Sand at the foot of Mount Bromo, in Ngadisari, Probolinggo, East Java. It's a
-  quick stop most travelers tack onto their sunrise-viewpoint and crater-rim
-  trip rather than a destination on its own, so it stays quiet even when the
-  volcano itself is crowded. Best time to see it working rather than empty is
-  during the Yadnya Kasada festival, usually held around the full moon of the
-  Tenggerese month of Kasada (roughly July or August).
+quickAnswer: Pura Luhur Poten Gunung Bromo is the Hindu temple sitting alone on the Sea of Sand at the foot of Mount Bromo, in Ngadisari, Probolinggo, East Java. It's a quick stop on most sunrise jeep trips rather than a destination on its own, so it stays quiet even when the viewpoints are crowded. It fills up once a year, for the Yadnya Kasada ritual, but the park has closed the whole caldera to tourists on those days in recent years.
 faq:
   - q: Do you need a ticket to enter Pura Luhur Poten?
-    a: >-
-      There's no separate ticket for the temple itself; it sits on open ground
-      within the Bromo Tengger Semeru National Park, which you'll already have
-      paid an entrance fee for at the park gate.
+    a: There's no separate ticket for the temple itself; it sits on open ground within the Bromo Tengger Semeru National Park, which you'll already have paid an entrance fee for at the park gate.
   - q: How long should I spend at the temple?
-    a: >-
-      Most visitors spend 10 to 15 minutes here on the way to Bromo's crater
-      steps, unless visiting during the Yadnya Kasada festival, when people stay
-      through the night.
+    a: '10 to 15 minutes is plenty. The crater steps further on are closed for now: since the eruption of 5 November 2026 nobody may go within 1 km of the crater.'
   - q: When is Yadnya Kasada held?
-    a: >-
-      It falls around the full moon of the Tenggerese month of Kasada, usually
-      landing in July or August, but the exact date shifts yearly with the lunar
-      calendar, so confirm locally before planning around it.
+    a: It falls around the full moon of the Tenggerese month of Kasada, and the date moves every year. The park closed to tourists for it from 10 to 13 June in 2025 and from 30 May to 2 June in 2026, so check the national park's announcements before you fix your dates.
   - q: Is the temple crowded like the Bromo sunrise viewpoints?
-    a: >-
-      No. Because it's a brief stop rather than the main destination, it stays
-      quiet even on busy sunrise mornings; lingering a few minutes after your
-      group moves on usually gets you the place alone.
+    a: No. Because it's a brief stop rather than the main destination, it stays quiet even on busy sunrise mornings; lingering a few minutes after your group moves on usually gets you the place alone.
   - q: What should I wear or bring?
-    a: >-
-      Closed shoes for the loose volcanic sand, a scarf for windblown dust, and
-      your own water, since there's no shade or vendors at the temple itself.
+    a: Closed shoes for the loose volcanic sand, a scarf for windblown dust, and your own water, since there's no shade or vendors at the temple itself.
 aiGenerated: true
-updatedDate: '2026-12-21'
+updatedDate: '2026-12-25'
 ---
 
-Most people driving across the Sea of Sand are aiming for the base of Bromo's crater steps, eyes on the volcano, and they barely register the temple until they're almost on top of it. Pura Luhur Poten sits by itself on the grey volcanic plain, walled in black stone, with the cone of Bromo smoking gently behind it. There's no village around it, no row of stalls pressing in. Just sand, wind, and a temple that looks like it grew out of the ash rather than being built on it.
+Most people crossing the Sea of Sand have their eyes on the volcano, and they barely register the temple until they're almost on top of it. Pura Luhur Poten sits by itself on the grey volcanic plain, walled in black stone, with the cone of Bromo smoking gently behind it. There's no village around it, no row of stalls pressing in. Just sand, wind, and a temple that looks like it grew out of the ash rather than being built on it.
 
 ## What you're actually looking at
 
@@ -84,28 +63,30 @@ This is the main temple of the Tengger people, an ethnic group who practice a fo
 
 ## Getting there and what the visit actually involves
 
-Almost everyone arrives here as a stop between the Mount Penanjakan or King Kong Hill sunrise viewpoint and the walk up to Bromo's crater rim. From the parking area at Cemorolawang or wherever your jeep drops you on the Sea of Sand, it's a short walk across open sand to the temple gate, then another 30 to 45 minutes on foot (or by horse, offered by local handlers) to the base of the crater steps.
+Almost everyone arrives here by jeep after watching the sunrise from Mount Penanjakan or King Kong Hill. From wherever your jeep drops you on the Sea of Sand, it's a short walk across open sand to the temple, or a short ride on a horse offered by local handlers.
+
+The crater steps further on are closed for now. Bromo erupted on 5 November 2026, and while the alert stays at Level II the park keeps everyone 1 km from the crater, so stop at the warning signs.
 
 - Jeep tours from Cemoro Lawang or Probolinggo typically include this stretch of the Sea of Sand as a drive-through or brief photo stop
 - Wear closed shoes; the volcanic sand is loose and can be hot underfoot by mid-morning
 - A scarf or bandana helps when wind kicks up ash and fine sand
 - There's no shade and no water source at the temple itself, so carry your own
 
-Because it's a genuine place of worship, modest dress and quiet behaviour inside the courtyard walls are expected, even though there's rarely anyone enforcing it.
+This is a genuine place of worship. Look at it from outside the walls unless you're invited in, dress modestly and keep your voice down.
 
 ## Why it stays quiet even when Bromo doesn't
 
-Bromo pulls big numbers for sunrise, and the crater rim gets properly crowded by mid-morning. The temple doesn't share that traffic. It's a stop, not the goal, so most visitors give it five or ten minutes on the way past rather than lingering.
+Bromo pulls big numbers for sunrise, and the viewpoints get properly crowded before dawn. The temple doesn't share that traffic. It's a stop, not the goal, so most visitors give it five or ten minutes on the way past rather than lingering.
 
-That makes it one of the few spots in the Bromo area where you can actually stand still without a crowd behind you. If you want it to yourself, hang back from your jeep group for a few extra minutes after the standard photo stop rather than rushing to catch up at the crater steps.
+That makes it one of the few spots in the Bromo area where you can actually stand still without a crowd behind you. If you want it to yourself, hang back from your jeep group for a few extra minutes after the standard photo stop rather than rushing back to the car.
 
 ## Yadnya Kasada: the one night this temple fills up
 
-Once a year, this quiet temple becomes the center of the Tengger calendar. During Yadnya Kasada, held around the full moon of the Tenggerese month of Kasada (typically falling in July or August), Tengger villagers walk down from surrounding highland communities carrying offerings of rice, fruit, livestock and vegetables.
+Once a year, this quiet temple becomes the center of the Tengger calendar. During Yadnya Kasada, held around the full moon of the Tenggerese month of Kasada, Tengger villagers walk down from surrounding highland communities carrying offerings of rice, fruit, livestock and vegetables.
 
-The procession ends at Pura Luhur Poten, where prayers are held through the night, before the crowd continues up to the crater rim to throw offerings into Bromo's caldera itself, an act meant to ask for blessing and prosperity. If your trip happens to land on this date, it's worth restructuring your schedule around it; outside of it, the temple is a five-minute stop, but on this one night it's the reason people come to Bromo at all.
+The procession ends at Pura Luhur Poten, where prayers are held through the night, before the crowd continues up to the crater rim to throw offerings into Bromo's caldera itself, an act meant to ask for blessing and prosperity. It isn't a night for sightseers. In 2025 and 2026 the park closed the whole caldera to tourists and let in only those taking part in the ritual.
 
-Exact dates shift year to year with the lunar calendar, so check with a local guide or your accommodation ahead of a Bromo trip if you want to time a visit to it.
+The date shifts from year to year. The park shut from 10 to 13 June in 2025 and from 30 May to 2 June in 2026. If you're travelling around then, check the national park's announcements and plan your Bromo morning before or after the closure.
 
 ## The Sea of Sand around it
 
@@ -115,6 +96,6 @@ Jeeps and horses are the two ways most people cross it since walking the full di
 
 ## Planning the rest of your stop
 
-Most itineraries here run on a single pass: sunrise viewpoint, drive across the Sea of Sand past the temple, then the crater climb, all before the heat and crowds build. Give the temple itself ten to fifteen minutes if you're not visiting during Kasada; there isn't a ticket booth or formal opening hours since it's a religious site sitting on open, unfenced ground within the national park.
+Most itineraries here run on a single pass: sunrise viewpoint, then the drive across the Sea of Sand past the temple, all before the heat and crowds build. Give the temple itself ten to fifteen minutes. It has no ticket booth of its own, but the park admits day visitors only from midnight to 5pm.
 
-Bring a printed or downloaded map if you're self-driving, since phone signal across the Sea of Sand is patchy. Most travelers book a jeep package that already includes this stretch, which is the simpler option unless you're experienced with the terrain and the park's access rules.
+Private cars aren't allowed onto the Sea of Sand, so most travelers book a jeep package that already includes this stretch. If you walk in from Cemoro Lawang, download a map first, since phone signal on the sand is patchy.

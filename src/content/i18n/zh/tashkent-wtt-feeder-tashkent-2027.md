@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: tashkent-wtt-feeder-tashkent-2027
-srcHash: 'fe3cc79654a0'
+srcHash: '6be694890f57'
 title: 2027年WTT支线赛塔什干站：日期、门票与场馆（塔什干）
 description: 2027年WTT支线赛塔什干站是在乌兹别克斯坦塔什干举办的一项世界乒联赛事，日程为2027年3月16日至20日，比赛地点为塔什干奥林匹克城（Olympic Town Tashkent）。
 quickAnswer: 2027年WTT支线赛塔什干站是世界乒联在乌兹别克斯坦塔什干举办的一项赛事，日程为2027年3月16日至20日，比赛地点为塔什干奥林匹克城（Olympic Town Tashkent）。赛程、签表和票务信息由世界乒联发布在worldtabletennis.com的赛事专页上。
@@ -48,7 +48,7 @@ faq:
 比赛间隙，体育迷通常会去这些地方：
 
 - **乔尔苏巴扎（Chorsu Bazaar）**：绿色棱纹穹顶下汇集了干果、坚果、香料和新鲜出炉的馕。
-- **哈斯特伊玛目建筑群（Khast Imam）**：这里收藏着现存最古老的古兰经手抄本之一——奥斯曼古兰经。
+- **哈斯特伊玛目建筑群（Khast Imam）**：旁边的伊斯兰文明中心展出奥斯曼古兰经，这是现存最古老的古兰经手抄本之一。
 - **帖木儿广场**（Amir Timur Square）以及市中心的百老汇步行街（Sayilgoh Street）。
 - **抓饭中心**：比如中亚抓饭中心（Central Asian Plov Centre），每到午餐时分，厨师就用宽口大锅（kazan）现做这道米饭料理。
 

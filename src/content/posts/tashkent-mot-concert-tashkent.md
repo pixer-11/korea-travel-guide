@@ -94,7 +94,7 @@ By dinnertime, the city's other dishes take over:
 A night concert leaves the day free for the city. These are the classic daytime stops:
 
 - **Chorsu Bazaar**: the domed market in the old town, with stalls of dried fruit, spices, bread and fresh produce
-- **Hazrati Imam complex**: a religious ensemble of madrasas and mosques, known for housing an early Quran manuscript
+- **Hazrati Imam complex**: a religious ensemble of madrasas and mosques, next to the Center for Islamic Civilization with its early Quran manuscript
 - **Amir Timur Square**: the leafy centre of the modern city, with the equestrian statue of Timur
 - **Tashkent TV Tower**: the tallest structure in Central Asia, close to the plov centre
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tashkent-wtt-feeder-tashkent-2027
-srcHash: 'fe3cc79654a0'
+srcHash: '6be694890f57'
 title: 'WTT Feeder Tashkent 2027: fechas, entradas y sede (Taskent)'
 description: El WTT Feeder Tashkent 2027 es un torneo del circuito World Table Tennis en Taskent (Uzbekistán). Sus fechas son del 16 al 20 de marzo de 2027, con sede en la Ciudad Olímpica de Taskent (Olympic Town Tashkent).
 quickAnswer: El WTT Feeder Tashkent 2027 es un torneo del circuito World Table Tennis en Taskent (Uzbekistán). Sus fechas son del 16 al 20 de marzo de 2027, con sede en la Ciudad Olímpica de Taskent (Olympic Town Tashkent). En la página propia del evento, dentro de worldtabletennis.com, World Table Tennis publica el calendario, los cuadros y la información sobre las entradas.
@@ -48,7 +48,7 @@ A mediados de marzo, en Taskent empieza la primavera. Los días son templados, l
 Entre sesión y sesión, los aficionados al deporte suelen acercarse a estos lugares:
 
 - **El bazar Chorsu**, bajo su cúpula verde nervada, para comprar fruta deshidratada, frutos secos, especias y pan non recién hecho.
-- **El complejo Khast Imam**, que alberga el Corán de Uthman, uno de los manuscritos coránicos más antiguos que se conservan.
+- **El complejo Khast Imam**, junto al Centro de Civilización Islámica, donde se expone el Corán de Uthman, uno de los manuscritos coránicos más antiguos que se conservan.
 - **La plaza de Amir Timur** y Broadway, la zona peatonal de la calle Sayilgoh, en el centro.
 - **Los centros de plov**, como el Centro del Plov de Asia Central (Central Asian Plov Centre), donde este plato de arroz se cocina a mediodía en amplios calderos kazán.
 

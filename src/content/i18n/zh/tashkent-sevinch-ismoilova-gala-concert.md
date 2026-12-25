@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: tashkent-sevinch-ismoilova-gala-concert
-srcHash: '714040a792fd'
+srcHash: 'f9a662ae1275'
 title: 塞温奇·伊斯莫伊洛娃（Sevinch Ismoilova）塔什干演唱会：日期、门票与场馆
 description: 塞温奇·伊斯莫伊洛娃塔什干演唱会以《祖国的旋律》为题，日程为2027年1月22日至23日。
 quickAnswer: 塞温奇·伊斯莫伊洛娃（Sevinch Ismoilova）塔什干演唱会以《祖国的旋律》为题，日程为2027年1月22日至23日，地点在人民友谊宫（Xalqlar Do'stligi saroyi）。门票和演出时间表在iticket.uz上公布。观众大多搭乘地铁或叫Yandex Go出租车前往，衣着也会按一月寒夜的标准准备。
@@ -62,4 +62,4 @@ faq:
 
 人民友谊宫周边多是政府建筑和宽阔大道，观众通常在演出前后去市中心吃饭。抓饭（plov）是塔什干的招牌菜，用巨大的喀山锅（kazan）焖制，传统上是午餐，所以晚上大家更常点烤肉串（shashlik）、烤包子（samsa）和拉条子（lagman）。
 
-白天若有一小时空闲，可以坐几站地铁去乔尔苏巴扎（Chorsu Bazaar），绿松石色的圆顶大厅里满是香料、干果和馕。再往前走一点就是哈兹拉蒂·伊玛目建筑群（Hazrati Imam），那里珍藏着世界上最古老的《古兰经》之一。
+白天若有一小时空闲，可以坐几站地铁去乔尔苏巴扎（Chorsu Bazaar），绿松石色的圆顶大厅里满是香料、干果和馕。再往前走一点就是哈兹拉蒂·伊玛目建筑群（Hazrati Imam），旁边的伊斯兰文明中心展出世界上最古老的《古兰经》之一。

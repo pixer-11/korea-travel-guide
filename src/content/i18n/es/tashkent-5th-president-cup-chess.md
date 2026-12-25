@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tashkent-5th-president-cup-chess
-srcHash: '5b096b80b1a2'
+srcHash: 'a696fcaa0ef3'
 title: '5.ª Copa del Presidente de ajedrez: fechas, entradas y sede (Taskent)'
 description: La 5.ª Copa del Presidente de ajedrez, torneo del Circuito FIDE con los mejores grandes maestros uzbekos y rivales de otros países, tenía como fechas anunciadas del 28 de noviembre al 6 de diciembre de 2026 en Taskent (Uzbekistán).
 quickAnswer: Las fechas anunciadas para la 5.ª Copa del Presidente de ajedrez eran del 28 de noviembre al 6 de diciembre de 2026, en Taskent (Tashkent), Uzbekistán. Se trataba de un torneo del Circuito FIDE en el que competían los mejores grandes maestros uzbekos junto a jugadores de otros países. La sede y la venta de entradas dependían de la organización del torneo. La mayoría de los aficionados seguía las partidas jugada a jugada por internet y dejaba la visita en persona para las rondas finales, las decisivas.
@@ -64,7 +64,7 @@ La parte buena es que los monumentos están poco concurridos y hay comida calien
 Una mañana libre antes de una ronda vespertina daba para recorrer varios de los lugares más conocidos de la ciudad.
 
 - **Bazar Chorsu:** un mercado bajo una gran cúpula de azulejos azules, repleto de pan, frutos secos, fruta deshidratada y especias. Se encuentra junto a la estación de metro Chorsu.
-- **Complejo Hazrati Imam (Khast Imam):** mezquitas y madrasas en la ciudad vieja que albergan uno de los manuscritos del Corán más antiguos que se conservan.
+- **Complejo Hazrati Imam (Khast Imam):** mezquitas y madrasas en la ciudad vieja. Uno de los manuscritos del Corán más antiguos que se conservan se expone al lado, en el Centro de Civilización Islámica.
 - **Plaza de Amir Timur:** una plaza céntrica presidida por una estatua ecuestre de Tamerlán, muy cerca del Museo de Historia de los Timúridas.
 - **Madrasa Kukeldash:** una madrasa del siglo XVI próxima a Chorsu que se combina fácilmente con la visita al bazar.
 

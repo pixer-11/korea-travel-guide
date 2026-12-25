@@ -1,24 +1,24 @@
 ---
 lang: es
 slug: mount-bromo-pura-luhur-poten-gunung-bromo
-srcHash: '66d8a6b9ae70'
+srcHash: 'a354377ee743'
 title: 'Pura Luhur Poten Gunung Bromo: guía de viaje al monte Bromo'
 description: 'Pura Luhur Poten Gunung Bromo es el templo hindú que se alza solitario sobre el Mar de Arena, al pie del monte Bromo, en Ngadisari, Probolinggo, Java Oriental. 4.7★ (738 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: Pura Luhur Poten Gunung Bromo es el templo hindú que se alza solitario sobre el Mar de Arena, al pie del monte Bromo, en Ngadisari, Probolinggo, Java Oriental. La mayoría de los viajeros lo incluyen como una parada rápida dentro de su recorrido hacia el mirador del amanecer y el borde del cráter, más que como un destino en sí mismo, por lo que se mantiene tranquilo incluso cuando el volcán está a rebosar. La mejor época para verlo en plena actividad, y no vacío, es durante el festival de Yadnya Kasada, que suele celebrarse en torno a la luna llena del mes tengerés de Kasada (aproximadamente en julio o agosto).
+quickAnswer: Pura Luhur Poten Gunung Bromo es el templo hindú que se alza solitario sobre el Mar de Arena, al pie del monte Bromo, en Ngadisari, Probolinggo, Java Oriental. Más que un destino en sí mismo, es una parada rápida en la mayoría de las excursiones en jeep para ver el amanecer, por lo que se mantiene tranquilo incluso cuando los miradores están a rebosar. Una vez al año se llena para el ritual de Yadnya Kasada, pero en los últimos años el parque ha cerrado toda la caldera a los turistas en esas fechas.
 faq:
   - q: ¿Hace falta entrada para acceder a Pura Luhur Poten?
     a: 'No existe una entrada específica para el templo: se encuentra en terreno abierto dentro del Parque Nacional Bromo Tengger Semeru, cuyo acceso ya se paga en la puerta del parque.'
   - q: ¿Cuánto tiempo conviene dedicarle al templo?
-    a: La mayoría de los visitantes le dedican entre 10 y 15 minutos de camino hacia los escalones del cráter del Bromo, salvo durante el festival de Yadnya Kasada, cuando la gente permanece toda la noche.
+    a: 'Con 10 o 15 minutos basta. Los escalones del cráter, más adelante, están cerrados por ahora: desde la erupción del 5 de noviembre de 2026 nadie puede acercarse a menos de 1 km del cráter.'
   - q: ¿Cuándo se celebra el Yadnya Kasada?
-    a: Cae en torno a la luna llena del mes tengerés de Kasada, normalmente en julio o agosto, aunque la fecha exacta varía cada año según el calendario lunar, así que conviene confirmarla localmente antes de planificar el viaje en torno a ella.
+    a: Cae en torno a la luna llena del mes tengerés de Kasada, y la fecha cambia cada año. Por este ritual, el parque cerró a los turistas del 10 al 13 de junio en 2025 y del 30 de mayo al 2 de junio en 2026, así que conviene consultar los avisos del parque nacional antes de fijar las fechas del viaje.
   - q: ¿Está tan concurrido como los miradores del amanecer del Bromo?
     a: No. Al tratarse de una parada breve y no del destino principal, se mantiene tranquilo incluso en las mañanas más concurridas del amanecer; basta con quedarse unos minutos más después de que el grupo siga adelante para tener el lugar en solitario.
   - q: ¿Qué conviene llevar puesto o en la mochila?
     a: Calzado cerrado para la arena volcánica suelta, un pañuelo para el polvo que levanta el viento y agua propia, ya que en el templo no hay sombra ni puestos de venta.
 ---
 
-La mayoría de quienes cruzan el Mar de Arena en vehículo tienen la vista puesta en la base de los escalones del cráter del Bromo, con los ojos fijos en el volcán, y apenas reparan en el templo hasta que lo tienen casi encima. Pura Luhur Poten se alza en solitario sobre la llanura gris de origen volcánico, cercado por muros de piedra negra, con el cono del Bromo humeando suavemente detrás.
+La mayoría de quienes cruzan el Mar de Arena llevan los ojos fijos en el volcán y apenas reparan en el templo hasta que lo tienen casi encima. Pura Luhur Poten se alza en solitario sobre la llanura gris de origen volcánico, cercado por muros de piedra negra, con el cono del Bromo humeando suavemente detrás.
 
 No hay ningún pueblo alrededor, ni una hilera de puestos apretujados contra sus muros. Solo arena, viento y un templo que parece haber brotado de la ceniza en lugar de haber sido construido sobre ella.
 
@@ -30,28 +30,30 @@ Es un templo en activo, no una pieza de museo, por lo que suelen verse ofrendas 
 
 ## Cómo llegar y en qué consiste realmente la visita
 
-Casi todo el mundo llega aquí como parada intermedia entre el mirador del amanecer del monte Penanjakan o de King Kong Hill y la caminata hasta el borde del cráter del Bromo. Desde el aparcamiento de Cemorolawang, o desde donde el jeep deje al viajero en el Mar de Arena, se camina un breve trecho por arena abierta hasta la puerta del templo, y después quedan otros 30 a 45 minutos a pie (o a caballo, con guías locales que ofrecen el servicio) hasta la base de los escalones del cráter.
+Casi todo el mundo llega aquí en jeep después de ver el amanecer desde el monte Penanjakan o King Kong Hill. Desde donde el jeep deje al viajero en el Mar de Arena, el templo queda a un breve paseo por arena abierta, o a un corto trayecto a caballo con los guías locales que ofrecen el servicio.
+
+Los escalones del cráter, más adelante, están cerrados por ahora. El Bromo entró en erupción el 5 de noviembre de 2026 y, mientras la alerta siga en el nivel II, el parque mantiene a todo el mundo a 1 km del cráter. Hay que detenerse ante las señales de advertencia.
 
 - Los tours en jeep desde Cemoro Lawang o Probolinggo suelen incluir este tramo del Mar de Arena como paso rápido en el trayecto o como breve parada para fotos.
 - Conviene llevar calzado cerrado, ya que la arena volcánica es suelta y puede calentarse bastante hacia media mañana.
 - Un pañuelo o bandana ayuda cuando el viento levanta ceniza y arena fina.
 - En el templo no hay sombra ni fuente de agua, así que hay que llevar la propia.
 
-Al tratarse de un lugar de culto en activo, se espera vestimenta discreta y comportamiento respetuoso dentro de los muros del patio, aunque rara vez haya alguien que lo haga cumplir.
+Es un lugar de culto en activo. Salvo invitación expresa, hay que verlo desde fuera de los muros, con vestimenta discreta y en voz baja.
 
 ## Por qué se mantiene tranquilo incluso cuando el Bromo no lo está
 
-El Bromo atrae a multitudes para ver el amanecer, y hacia media mañana el borde del cráter ya está bastante concurrido. El templo no comparte ese tránsito. Es una parada, no la meta final, así que la mayoría de los visitantes le dedican cinco o diez minutos de paso en lugar de quedarse más tiempo.
+El Bromo atrae a multitudes para ver el amanecer, y los miradores se llenan antes del alba. El templo no comparte ese tránsito. Es una parada, no la meta final, así que la mayoría de los visitantes le dedican cinco o diez minutos de paso en lugar de quedarse más tiempo.
 
-Eso lo convierte en uno de los pocos lugares de la zona del Bromo donde de verdad se puede parar sin tener una multitud detrás. Para tenerlo en solitario, basta con rezagarse unos minutos del grupo del jeep tras la parada habitual para fotos, en vez de apresurarse para alcanzarlos en los escalones del cráter.
+Eso lo convierte en uno de los pocos lugares de la zona del Bromo donde de verdad se puede parar sin tener una multitud detrás. Para tenerlo en solitario, basta con rezagarse unos minutos del grupo del jeep tras la parada habitual para fotos, en vez de volver enseguida al vehículo.
 
 ## Yadnya Kasada: la única noche en que este templo se llena
 
-Una vez al año, este templo silencioso se convierte en el centro del calendario tenggerés. Durante el Yadnya Kasada, celebrado en torno a la luna llena del mes tengerés de Kasada (que suele caer en julio o agosto), los habitantes de las comunidades tenggeresas bajan desde las aldeas del altiplano cargando ofrendas de arroz, fruta, ganado y verduras.
+Una vez al año, este templo silencioso se convierte en el centro del calendario tenggerés. Durante el Yadnya Kasada, celebrado en torno a la luna llena del mes tengerés de Kasada, los habitantes de las comunidades tenggeresas bajan desde las aldeas del altiplano cargando ofrendas de arroz, fruta, ganado y verduras.
 
-La procesión termina en Pura Luhur Poten, donde se celebran oraciones durante toda la noche, antes de que la multitud continúe subiendo hasta el borde del cráter para arrojar las ofrendas dentro de la propia caldera del Bromo, un gesto con el que se pide bendición y prosperidad. Si el viaje coincide con esta fecha, vale la pena reorganizar el itinerario en torno a ella; fuera de esos días, el templo es una parada de cinco minutos, pero esa única noche es, para muchos, la razón misma de ir al Bromo.
+La procesión termina en Pura Luhur Poten, donde se celebran oraciones durante toda la noche, antes de que la multitud continúe subiendo hasta el borde del cráter para arrojar las ofrendas dentro de la propia caldera del Bromo, un gesto con el que se pide bendición y prosperidad. No es una noche para hacer turismo: en 2025 y 2026 el parque cerró toda la caldera y solo dejó entrar a quienes participaban en el ritual.
 
-Las fechas exactas varían cada año según el calendario lunar, así que conviene consultarlas con un guía local o con el alojamiento antes del viaje si se quiere coincidir con la celebración.
+La fecha cambia cada año. El parque cerró del 10 al 13 de junio en 2025 y del 30 de mayo al 2 de junio en 2026. Si el viaje cae por esas fechas, conviene consultar los avisos del parque nacional y dejar la mañana del Bromo para antes o después del cierre.
 
 ## El Mar de Arena que lo rodea
 
@@ -61,6 +63,6 @@ El jeep y el caballo son las dos formas en que la mayoría lo cruza, ya que reco
 
 ## Cómo planificar el resto de la parada
 
-La mayoría de los itinerarios siguen aquí un único recorrido: mirador del amanecer, trayecto por el Mar de Arena pasando junto al templo y, después, la subida al cráter, todo antes de que aprieten el calor y las multitudes. Conviene dedicarle al templo entre diez y quince minutos si no se visita durante el Kasada; no hay taquilla ni horario formal de apertura, ya que se trata de un sitio religioso situado en terreno abierto y sin vallar dentro del parque nacional.
+La mayoría de los itinerarios siguen aquí un único recorrido: mirador del amanecer y, después, trayecto por el Mar de Arena pasando junto al templo, todo antes de que aprieten el calor y las multitudes. Al templo conviene dedicarle entre diez y quince minutos. No tiene taquilla propia, pero el parque solo admite visitantes de un día desde medianoche hasta las 17:00.
 
-Quienes conduzcan por su cuenta deberían llevar un mapa impreso o descargado, ya que la señal del teléfono es irregular en todo el Mar de Arena. La mayoría de los viajeros contrata un paquete de jeep que ya incluye este tramo, la opción más sencilla salvo que se tenga experiencia con el terreno y con las normas de acceso del parque.
+Los coches particulares no pueden entrar en el Mar de Arena, así que la mayoría de los viajeros contrata un paquete de jeep que ya incluye este tramo. Quien entre a pie desde Cemoro Lawang debería descargarse antes un mapa, ya que la señal del teléfono es irregular en la arena.

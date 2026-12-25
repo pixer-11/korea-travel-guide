@@ -86,7 +86,7 @@ October is one of the gentler months here. Days are usually mild and evenings tu
 Rest days and mornings leave time to see the city. The obvious lunch is plov, Uzbekistan's rice dish with lamb, carrot and chickpeas. It is cooked in huge cauldrons at the Central Asian Plov Centre (Besh Qozon) near the TV tower, and the plov there is traditionally a midday meal.
 
 - **Chorsu Bazaar:** a green-domed market hall with spice sellers, dried fruit and stacks of round *non* bread.
-- **Hazrati Imam (Khast Imam) complex:** mosques and madrasas in the old town, home to an early Quran manuscript.
+- **Hazrati Imam (Khast Imam) complex:** mosques and madrasas in the old town. An early Quran manuscript is on display next door, in the Center for Islamic Civilization.
 - **Amir Timur Square and Broadway (Sayilgoh Street):** the modern centre, for an evening walk after play ends.
 
 Seven days of top-level table tennis suit one of Central Asia's most walkable capitals. Fans who travel for the medal rounds of a continental championship usually stay for at least the final weekend.

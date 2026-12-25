@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tashkent-boris-nikolaenov-concert
-srcHash: '1c3523e350c0'
+srcHash: 'b24e17f093da'
 title: 'Concierto de Boris Nikolaenov en Taskent: fechas, entradas y recinto'
 description: El concierto de Boris Nikolaenov en Taskent es el 15 de enero de 2027 en el Complejo Deportivo Yunusabad, situado en Yunusobod, distrito del norte de la ciudad.
 quickAnswer: El concierto de Boris Nikolaenov en Taskent es el 15 de enero de 2027 en el Complejo Deportivo Yunusabad, situado en Yunusobod, distrito del norte de la ciudad. Las entradas y el plano de asientos corren a cargo del organizador, que es quien informa de los precios y los horarios de inicio. Para llegar en una fría noche de enero, la mayoría del público toma la línea Yunusobod del metro o pide un taxi por aplicación.
@@ -72,7 +72,7 @@ En los eventos de Taskent son habituales tanto las entradas en papel como las qu
 Al ser un concierto en viernes, el fin de semana queda libre para conocer la ciudad.
 
 - **Bazar de Chorsu:** El mercado de la cúpula, en la ciudad vieja. Su momento de mayor bullicio son las mañanas del fin de semana, cuando los puestos venden fruta seca, frutos secos, pan y especias.
-- **Complejo Khast Imam:** Es el centro religioso de Taskent. Su biblioteca alberga el Corán de Uthmán, uno de los coranes más antiguos que se conservan en el mundo.
+- **Complejo Khast Imam:** Es el centro religioso de Taskent. El Corán de Uthmán, uno de los más antiguos que se conservan en el mundo, se expone al lado, en el Centro de Civilización Islámica, que vende sus propias entradas con horario.
 - **Plaza de Amir Temur y Broadway (calle Sayilgoh):** La plaza central y la calle peatonal contigua, comunicadas con Yunusobod por metro.
 - **Plov para comer:** El tradicional plato de arroz con carne de Taskent se toma, por costumbre, a mediodía. En los grandes centros de plov se suele acabar a media tarde.
 

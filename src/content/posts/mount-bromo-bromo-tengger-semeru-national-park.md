@@ -1,6 +1,6 @@
 ---
 title: 'Bromo Tengger Semeru National Park: Mount Bromo Travel Guide'
-description: Bromo Tengger Semeru National Park is a highland volcanic landscape in East Java where you watch sunrise over Mount Bromo's smoking crater from a viewpoint above a vast grey "Sea of Sand. 4.8★ (47,374 reviews). What visitors say, hours, and tips.
+description: Bromo Tengger Semeru National Park is a highland volcanic landscape in East Java where you watch sunrise over Mount Bromo's smoking crater from a viewpoint above a vast grey "Sea of Sand". 4.8★ (47,374 reviews). What visitors say, hours, and tips.
 country: Indonesia
 region: Mount Bromo
 category: hidden-gem
@@ -39,7 +39,7 @@ faq:
   - q: How do I get to Mount Bromo from Surabaya or Malang?
     a: From Surabaya it's about 3-4 hours by car to the park area; from Malang, also roughly 3-4 hours. Most visitors base in Cemoro Lawang village or Malang and join a pre-booked 4WD jeep tour for the pre-dawn drive up.
   - q: Is the park open for sunrise every day?
-    a: Usually, including weekends, but the park closes the caldera for some Tenggerese ceremonies. Check the park's notices before booking. Weekday office hours you may see listed online belong to the park's administration desks, not visitor access. Your jeep operator or guesthouse arranges the national-park entry ticket.
+    a: Usually, including weekends, but the park closes the caldera for some Tenggerese ceremonies, next from 5pm on 6 January 2027 until the end of the following day. Check the park's notices before booking. Weekday office hours you may see listed online belong to the park's administration desks, not visitor access. Your jeep operator or guesthouse arranges the national-park entry ticket.
   - q: When is the best time of year to visit?
     a: The dry season, April through October, offers the clearest skies and best sunrise views. Rainy months from December to February often bring fog that can obscure the crater entirely.
   - q: How long does the sunrise tour take?
@@ -65,13 +65,13 @@ Most travelers base themselves in Cemoro Lawang, the closest village to the crat
 
 Private cars are prohibited on the Sea of Sand and savanna. Most visitors book a local 4WD jeep tour, arranged through a guesthouse or agency the night before. Jeeps gather pre-dawn and convoy up to the viewpoints together.
 
-The park has set admission hours. Online tickets are checked on the access roads, and nearly every operator folds the fee into the tour price or buys it for you. Sunrise tours normally run on weekdays and weekends, except during closures for ceremonies or safety reasons.
+The park admits day visitors from midnight to 5pm. Online tickets are checked on the access roads, and nearly every operator folds the fee into the tour price or buys it for you. Sunrise tours normally run on weekdays and weekends, except during closures for ceremonies or safety reasons.
 
 ## What you'll actually see
 
 The park protects two active volcanoes and the sand sea between them, a landscape unlike anywhere else in Java.
 
-- **Mount Bromo's crater**: admire it from a distance. While the 1 km exclusion zone is in force, go no farther than Pura Luhur Poten.
+- **Mount Bromo's crater**: admire it from a distance. Bromo erupted on 5 November 2026, and while the 1 km exclusion zone is in force you must stop at the warning signs.
 - **The Sea of Sand (Segara Wedi)**: a flat volcanic plain the jeeps cross, oddly lunar and grey.
 - **Pura Luhur Poten**: a Hindu temple belonging to the Tenggerese people, sitting at the foot of Bromo.
 - **Mount Semeru**: Java's highest peak, often visible smoking in the distance. When the trail is open, a separate hiking permit takes you only as far as Ranu Kumbolo. The summit is off limits.

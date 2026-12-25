@@ -31,20 +31,21 @@ place:
 tags:
   - "mount bromo"
   - "night view"
-quickAnswer: "Mount Bromo is an active volcano in East Java's Bromo Tengger Semeru National Park. Most visitors base themselves in Cemoro Lawang village, on the caldera rim on the Probolinggo side. For the classic trip, take a pre-dawn jeep to the Penanjakan viewpoint for sunrise, then cross the Sea of Sand and climb the stairway to the crater. The dry months, roughly May to October, give the best chance of clear skies; always check the volcano's current alert level before you go."
+quickAnswer: 'Mount Bromo is an active volcano in East Java''s Bromo Tengger Semeru National Park. Most visitors base themselves in Cemoro Lawang village, on the caldera rim on the Probolinggo side. For the classic trip, take a pre-dawn jeep to the Penanjakan viewpoint for sunrise, then cross the Sea of Sand. The stairway up to the crater is off limits for now: since the eruption of 5 November 2026 nobody may go within 1 km of it. The dry months, roughly May to October, give the best chance of clear skies; always check the volcano''s current alert level before you go.'
 faq:
-  - q: "Where is the best base for visiting Mount Bromo?"
-    a: "Cemoro Lawang, a village on the caldera rim on the Probolinggo side. You can walk from there to the Sea of Sand and the sunrise ridge, and jeeps leave from the village. Wonokitri, on the Pasuruan side, also works if you're driving from Surabaya."
-  - q: "How do I get to Mount Bromo by public transport?"
-    a: "Take a train or bus to Probolinggo in East Java, then a minibus or private car up the mountain road to Cemoro Lawang. Many travellers also join jeep tours that start from Malang or Surabaya."
-  - q: "How long should I spend at Mount Bromo?"
-    a: "The sunrise viewpoint, the Sea of Sand and the crater climb take most of a morning. Staying one or two nights nearby means you don't have to make an all-night drive."
-  - q: "What is the best time of year to visit Mount Bromo?"
-    a: "The dry season, roughly May to October, gives the best chance of a clear sunrise. Whatever the month, check the volcano's current alert level first, because the crater can be closed when activity rises."
-  - q: "How hard is the climb to the crater?"
-    a: "You walk through soft ash to a concrete stairway of roughly 250 steps up to the rim. Horses can carry you across the sand to the foot of the stairs, but you climb the steps yourself."
+  - q: Where is the best base for visiting Mount Bromo?
+    a: Cemoro Lawang, a village on the caldera rim on the Probolinggo side. You can walk from there to the Sea of Sand and the sunrise ridge, and jeeps leave from the village. Wonokitri, on the Pasuruan side, also works if you're driving from Surabaya.
+  - q: How do I get to Mount Bromo by public transport?
+    a: Take a train or bus to Probolinggo in East Java, then a minibus or private car up the mountain road to Cemoro Lawang. Many travellers also join jeep tours that start from Malang or Surabaya.
+  - q: How long should I spend at Mount Bromo?
+    a: The sunrise viewpoint and the Sea of Sand take most of a morning. Staying one or two nights nearby means you don't have to make an all-night drive.
+  - q: What is the best time of year to visit Mount Bromo?
+    a: The dry season, roughly May to October, gives the best chance of a clear sunrise. Whatever the month, check the volcano's current alert level first, because the crater can be closed when activity rises.
+  - q: How hard is the climb to the crater?
+    a: You can't climb it at the moment. Since the eruption of 5 November 2026 the park keeps everyone 1 km from the crater, and the stairway lies inside that zone. Once it reopens, you walk through soft ash to a concrete stairway of roughly 250 steps up to the rim. Horses can carry you across the sand to the foot of the stairs, but you climb the steps yourself.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-25'
 ---
 
 ## A crater inside a crater
@@ -70,7 +71,9 @@ This is no secret, and the platforms fill with hundreds of people. Get there ear
 
 Next you head down. The caldera floor is called the Lautan Pasir, the Sea of Sand, and jeeps churn across it towards the foot of Bromo. In the middle stands Pura Luhur Poten, a Hindu temple of dark stone that belongs to the Tengger people. Its gates look stark against all that grey.
 
-From the parking area it's a walk uphill through soft ash to a concrete stairway, roughly 250 steps up to the crater rim. That stairway is what the park's own description singles out. At the top, a narrow lip looks straight down into a churning, sulphurous vent. Some sections have no real railing, so keep back from the edge.
+**The crater is closed for now.** Bromo erupted on 5 November 2026. While the alert stays at Level II (Waspada), the park lets nobody within 1 km of the crater. Signs on site mark where to stop, and the stairway lies beyond them.
+
+When the zone is lifted, it's a walk uphill from the parking area through soft ash to a concrete stairway, roughly 250 steps up to the crater rim. That stairway is what the park's own description singles out. At the top, a narrow lip looks straight down into a churning, sulphurous vent. Some sections have no real railing, so keep back from the edge.
 
 Many jeep packages add the Whispering Sands (Pasir Berbisik) and the green savanna on the caldera's south side, nicknamed Teletubbies Hill. Plan on most of a morning for the full circuit.
 
@@ -88,7 +91,7 @@ Tengger men in sarongs and knitted hats wait at the jeep park with ponies. They 
 
 Jeeps are hired for the whole vehicle, so travellers often team up in their guesthouse to share one. Park entry tickets are separate from the jeep. Check the national park's official channels for how tickets are currently sold.
 
-The crater is sacred to the Tengger. During the Yadnya Kasada festival, worshippers climb to the rim and throw offerings of crops, flowers and livestock into the vent. If your visit falls in that period, give people space on the stairs. Don't climb into the slope below the rim to grab offerings for a photo.
+The crater is sacred to the Tengger. During the Yadnya Kasada festival, worshippers climb to the rim and throw offerings of crops, flowers and livestock into the vent. The park closes the caldera to tourists for those days. In 2026 it was shut from 30 May to 2 June, and the date moves every year.
 
 At the temple, stay outside the inner courtyard unless you're invited in, and dress modestly.
 
@@ -98,9 +101,9 @@ Pack for winter at the equator. Before dawn on the rim it is properly cold, some
 
 - A warm jacket and a hat
 - A scarf or buff to keep ash and sulphur out of your mouth
-- A torch for the dark walk to the stairs
+- A torch for walking in the dark
 - Sunglasses for the glare and grit once the sun is up
 
 Hawkers at the viewpoints sell beanies and gloves if you forget.
 
-The dry season, roughly May to October, gives the clearest sunrises. The wet months bring cloud and mud. Bromo is active, though, and the authorities sometimes close the crater or set an exclusion zone around it. Check the current alert level and the park's announcements before you travel.
+The dry season, roughly May to October, gives the clearest sunrises. The wet months bring cloud and mud. Bromo is active, though, and the authorities sometimes close the crater or set an exclusion zone around it. Check the current alert level and the park's announcements before you travel. The whole caldera also closes for the Tengger ritual of Wulan Kapitu, next from 5pm on 6 January 2027 until the end of the following day.

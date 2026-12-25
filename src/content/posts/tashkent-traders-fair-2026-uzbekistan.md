@@ -32,7 +32,7 @@ faq:
   - q: How do I get around Tashkent during the event?
     a: Most visitors use the Tashkent Metro, which is inexpensive and crosses the centre on three main lines, or the Yandex Go ride-hailing app. International flights arrive at Tashkent International Airport, a short drive from the centre.
   - q: What is there to see near central Tashkent after the fair?
-    a: Chorsu Bazaar and the Kukeldash Madrasah sit side by side in the old city. The Hazrati Imam complex, with its early Qur'an manuscript, is a short ride away. Amir Timur Square anchors the modern centre.
+    a: Chorsu Bazaar and the Kukeldash Madrasah sit side by side in the old city. The Hazrati Imam complex is a short ride away, and an early Qur'an manuscript is on display next door in the Center for Islamic Civilization. Amir Timur Square anchors the modern centre.
 aiGenerated: true
 draft: false
 ---
@@ -81,4 +81,4 @@ Many nationalities can enter Uzbekistan visa-free for short stays. Others use th
 
 A free evening or a morning is enough for Tashkent's old core. Chorsu Bazaar sits under a large turquoise dome, with bread, dried fruit and spices sold in separate halls. The 16th-century Kukeldash Madrasah stands right beside it.
 
-A short ride away, the Hazrati Imam complex holds a library that displays an early Qur'an manuscript, often linked to Caliph Uthman. For dinner, plov is the city's signature dish, cooked in huge cauldrons and traditionally served at midday. Shashlik and samsa from tandoor ovens fill in the gaps.
+A short ride away is the Hazrati Imam complex. Next door, the Center for Islamic Civilization displays an early Qur'an manuscript often linked to Caliph Uthman. For dinner, plov is the city's signature dish, cooked in huge cauldrons and traditionally served at midday. Shashlik and samsa from tandoor ovens fill in the gaps.

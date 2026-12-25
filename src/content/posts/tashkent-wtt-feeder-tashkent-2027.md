@@ -73,7 +73,7 @@ Mid-March is early spring in Tashkent. Days are mild, evenings turn cool, and th
 Between sessions, sports fans usually head for:
 
 - **Chorsu Bazaar**, under its green ribbed dome, for dried fruit, nuts, spices and fresh non bread.
-- **Khast Imam complex**, home of the Uthman Qur'an, one of the oldest surviving Qur'an manuscripts.
+- **Khast Imam complex**, next to the Center for Islamic Civilization, where the Uthman Qur'an, one of the oldest surviving Qur'an manuscripts, is on display.
 - **Amir Timur Square** and the Broadway pedestrian strip (Sayilgoh Street) in the centre.
 - **Plov centres** such as the Central Asian Plov Centre, where the rice dish is cooked at lunchtime in wide kazan pots.
 

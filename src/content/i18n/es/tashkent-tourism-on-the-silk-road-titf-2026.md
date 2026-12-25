@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tashkent-tourism-on-the-silk-road-titf-2026
-srcHash: '8a3d1d29401f'
+srcHash: 'd068c3a2e251'
 title: 'Turismo en la Ruta de la Seda (TITF 2026): fechas, entradas y sede (Taskent)'
 description: Turismo en la Ruta de la Seda (TITF 2026) era la 31.ª edición de la exposición internacional de turismo de Taskent. Las fechas anunciadas eran del 25 al 27 de noviembre de 2026.
 quickAnswer: Turismo en la Ruta de la Seda (TITF 2026) era la 31.ª edición de la exposición internacional de turismo de Taskent, con fechas anunciadas del 25 al 27 de noviembre de 2026. En el sitio oficial de la exposición, el organizador publicaba la sede, la inscripción de visitantes y la información sobre entradas. Muchos delegados aprovechaban los tres días de feria para pasar una o dos veladas en la ciudad vieja, en torno al complejo Hast Imam (Khast Imam) y al bazar Chorsu.
@@ -61,7 +61,7 @@ Alojarse en los hoteles de la plaza Amir Timur o de las grandes avenidas del cen
 
 Cada jornada de la feria terminaba por la tarde, con la ciudad a un paso.
 
-- **Complejo Hast Imam (Khast Imam):** conjunto religioso de la ciudad vieja, con una biblioteca famosa por custodiar un manuscrito temprano del Corán.
+- **Complejo Hast Imam (Khast Imam):** conjunto religioso de la ciudad vieja, junto al Centro de Civilización Islámica, donde se expone un manuscrito temprano del Corán.
 - **Bazar Chorsu:** bajo su enorme cúpula turquesa se reúnen vendedores de especias, pan y frutos secos. Tiene más ambiente por la mañana, pero un paseo al final del día también merece la pena.
 - **Mezquita Minor:** construida en mármol blanco a orillas del canal Anhor, se ilumina al caer la noche.
 - **Plaza Amir Timur:** parque circular en el corazón de la ciudad, rodeado entre otros edificios por la fachada de celosía del Hotel Uzbekistán.

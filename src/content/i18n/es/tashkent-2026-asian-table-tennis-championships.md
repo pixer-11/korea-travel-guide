@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tashkent-2026-asian-table-tennis-championships
-srcHash: '5f41ac2fa521'
+srcHash: 'e1088f5f24a0'
 title: 'Campeonato Asiático de Tenis de Mesa 2026: fechas, entradas y sede (Taskent)'
 description: El Campeonato Asiático de Tenis de Mesa 2026 tenía como fechas del 19 al 25 de octubre de 2026 en Taskent (Uzbekistán), con el japonés Tomokazu Harimoto como vigente campeón.
 quickAnswer: Las fechas anunciadas para el Campeonato Asiático de Tenis de Mesa 2026 eran del 19 al 25 de octubre de 2026, en Taskent (Uzbekistán). La organización de esta 29.ª edición correspondía a la Unión Asiática de Tenis de Mesa (Asian Table Tennis Union), y la federación uzbeka actuaba como anfitriona. Entre los inscritos anunciados figuraban el japonés Tomokazu Harimoto, vigente campeón, y la selección nacional de China.
@@ -65,7 +65,7 @@ Octubre es uno de los meses más benignos del año. Los días suelen ser templad
 Los días de descanso y las mañanas dejan tiempo para conocer la ciudad. Para comer, lo obvio es el plov, el plato uzbeko de arroz con cordero, zanahoria y garbanzos. En el Centro del Plov de Asia Central (Besh Qozon), junto a la torre de televisión, se cocina en enormes calderos y, por tradición, se toma a mediodía.
 
 - **Bazar Chorsu:** un mercado cubierto bajo una cúpula verde, con puestos de especias, fruta seca y montones de pan redondo *non*.
-- **Complejo Hazrati Imam (Khast Imam):** mezquitas y madrasas en la ciudad vieja, donde se guarda un antiguo manuscrito del Corán.
+- **Complejo Hazrati Imam (Khast Imam):** mezquitas y madrasas en la ciudad vieja. Un antiguo manuscrito del Corán se expone al lado, en el Centro de Civilización Islámica.
 - **Plaza de Amir Timur y Broadway (calle Sayilgoh):** el centro moderno, perfecto para pasear por la tarde al terminar la jornada.
 
 Siete días de tenis de mesa de primer nivel encajan a la perfección en una de las capitales más agradables de recorrer a pie de Asia Central. Los aficionados que viajan para ver las rondas por las medallas de un campeonato continental suelen quedarse, como mínimo, el último fin de semana.

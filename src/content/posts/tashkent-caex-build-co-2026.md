@@ -99,7 +99,7 @@ Most visitors stay in central Tashkent, around Amir Temur Square and the hotel c
 For a spare half-day, three stops stand out:
 
 - **Chorsu Bazaar:** a huge domed market of dried fruit, nuts, spices and bread in the old city
-- **Hazrati Imam complex:** the city's main religious ensemble, home to what is said to be one of the oldest surviving Qurans
+- **Hazrati Imam complex:** the city's main religious ensemble, next to the Center for Islamic Civilization, which displays what is said to be one of the oldest surviving Qurans
 - **Amir Temur Square and Broadway (Sayilgoh Street):** the walkable centre, with the Timurid History Museum close by
 
 Entry rules for Uzbekistan depend on the passport. Many nationalities enter visa-free, and others use the government's e-visa system. Visitors usually register their stay through the hotel, which handles the paperwork at check-in.

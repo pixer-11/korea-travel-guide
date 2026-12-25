@@ -89,4 +89,4 @@ Phones come out for the big numbers, and audiences here often sing along to song
 
 The streets around the Palace mostly hold government buildings and wide avenues. Most concertgoers eat in the city centre before or after the show. Plov, Tashkent's rice dish cooked in huge kazan pots, is traditionally a lunchtime meal, so in the evening people tend to order shashlik (grilled skewers), samsa and lagman noodles.
 
-With a spare daytime hour, Chorsu Bazaar is a short metro ride away, with its turquoise domed hall full of spices, dried fruit and bread. The Hazrati Imam complex lies just beyond it, home to one of the oldest Qurans in the world.
+With a spare daytime hour, Chorsu Bazaar is a short metro ride away, with its turquoise domed hall full of spices, dried fruit and bread. The Hazrati Imam complex lies just beyond it, and one of the oldest Qurans in the world is on display beside it, in the Center for Islamic Civilization.

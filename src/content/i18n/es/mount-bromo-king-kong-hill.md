@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: mount-bromo-king-kong-hill
-srcHash: 'ec527ce976df'
+srcHash: '81f4c8c04606'
 title: 'King Kong Hill: guía de viaje del monte Bromo (4.7★)'
 description: 'Sobre Cemoro Lawang, la aldea asomada al borde de la caldera de Tengger en el monte Bromo, se alza King Kong Hill, un mirador al aire libre para ver el amanecer al que se llega a pie desde el pueblo, aún de noche, o en jeep. 4.7★ (3,989 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: Sobre Cemoro Lawang, la aldea asomada al borde de la caldera de Tengger en el monte Bromo, se alza King Kong Hill, un mirador al aire libre para ver el amanecer al que se llega a pie desde el pueblo, aún de noche, o en jeep. Los fines de semana, la mayor afluencia se concentra entre las 7am y las 8am, justo después de que salga el sol. Si prefiere contemplar el mar de arena con más calma, vaya entre semana de 1pm a 3pm, o bien los fines de semana a cualquier hora a partir de las 12pm.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar King Kong Hill?
-    a: Según la previsión de afluencia habitual de BestTime, entre semana suele haber más calma de 1pm a 3pm y de 6pm a 11pm. Los fines de semana, lo normal es que esté tranquilo de 12pm a 11pm. Conviene evitar la franja de 7am a 8am del fin de semana, que suele ser la de mayor afluencia.
+    a: Según la previsión de afluencia habitual de BestTime, entre semana suele haber más calma de 1pm a 3pm. Los fines de semana, lo normal es que esté tranquilo desde las 12pm hasta las 5pm, cuando termina la visita diurna al parque. Conviene evitar la franja de 7am a 8am del fin de semana, que suele ser la de mayor afluencia.
   - q: ¿Cómo se llega a King Kong Hill desde Cemoro Lawang?
     a: Desde el pueblo parte un sendero que recorre el borde de la caldera; antes del alba, con linterna frontal, se tarda aproximadamente una hora. Otra opción es contratar una excursión en jeep al amanecer o tomar un mototaxi en Cemoro Lawang.
   - q: ¿Es mejor King Kong Hill que Penanjakan para ver el amanecer?
@@ -15,7 +15,7 @@ faq:
   - q: ¿Hace falta entrada?
     a: El mirador se encuentra dentro del Parque Nacional de Bromo Tengger Semeru, por lo que se necesita la entrada al parque. Como las tarifas y las normas de reserva cambian, consulte la información vigente en la web oficial del parque o en el puesto de control.
   - q: ¿Cuánto tiempo hay que reservar?
-    a: Para el amanecer en King Kong Hill calcule entre dos y tres horas, incluida la caminata desde Cemoro Lawang. Si después piensa cruzar el Mar de Arena y subir al cráter del Bromo, sume unas cuantas horas más.
+    a: Para el amanecer en King Kong Hill calcule entre dos y tres horas, incluida la caminata desde Cemoro Lawang. Si después piensa cruzar el Mar de Arena, sume unas cuantas horas más.
 ---
 
 ## Una cornisa sobre el mar de arena
@@ -52,8 +52,8 @@ Los fines de semana, procure no llegar ni marcharse en esa franja. Instálese mu
 
 Las horas tranquilas son numerosas:
 
-- **Entre semana:** suele haber más calma de 1pm a 3pm y, de nuevo, de 6pm a 11pm.
-- **Fines de semana:** lo habitual es que esté tranquilo de 12pm a 11pm.
+- **Entre semana:** suele haber más calma de 1pm a 3pm.
+- **Fines de semana:** lo habitual es que esté tranquilo desde las 12pm hasta las 5pm, cuando termina la visita diurna al parque.
 
 Si va a primera hora de la tarde, se quedará sin los colores del amanecer. A cambio, tendrá el mar de arena prácticamente para usted solo y, siempre que no haya nubes, verá sombras nítidas sobre las crestas del Batok.
 
@@ -68,13 +68,13 @@ Cemoro Lawang es tierra del pueblo tengger, y muchos de sus habitantes viven del
 
 El mirador en sí no tiene taquilla ni asientos; basta con buscar un hueco a lo largo del borde. Llegue pronto, hágase con su trozo de cornisa y no se coloque delante de quien lleva esperando desde antes del alba.
 
-## Cuando llega la luz: bajada al cráter
+## Cuando llega la luz: bajada al Mar de Arena
 
-Una vez que ha salido el sol, la mayoría de la gente desciende. Desde Cemoro Lawang baja una pista hasta el Mar de Arena, que puede cruzarse a pie, en jeep o a caballo hasta llegar al pie del Bromo.
+Una vez que ha salido el sol, la mayoría de la gente desciende. Desde Cemoro Lawang baja una pista hasta el Mar de Arena, que puede cruzarse a pie, en jeep o a caballo.
 
-Una escalinata sube hasta el borde del cráter, desde donde se puede asomar a la boca humeante. Junto a la base, sobre la arena, se levanta Pura Luhur Poten, el templo hindú de los tengger. Muchos recorridos en jeep paran también en la sabana y en la zona de las «arenas susurrantes», en el extremo opuesto de la caldera.
+La escalinata que sube al borde del cráter está cerrada. El Bromo entró en erupción el 5 de noviembre de 2026 y, mientras la alerta siga en el nivel II, el parque mantiene a todo el mundo a 1 km del cráter, así que deténgase ante las señales de advertencia. Junto a la base, sobre la arena, se levanta Pura Luhur Poten, el templo hindú de los tengger. Muchos recorridos en jeep paran también en la sabana y en la zona de las «arenas susurrantes», en el extremo opuesto de la caldera.
 
-Para toda la mañana, mirador y cráter incluidos, calcule entre cuatro y seis horas. Solo el amanecer, con la caminata, ocupa de dos a tres horas.
+Para toda la mañana, mirador y Mar de Arena incluidos, calcule entre cuatro y seis horas. Solo el amanecer, con la caminata, ocupa de dos a tres horas.
 
 ## Qué llevar a la altura de la caldera
 
@@ -82,8 +82,8 @@ Cemoro Lawang está a unos 2,000 metros de altitud. Antes del amanecer hace un f
 
 - Una prenda de abrigo, gorro y guantes, ya que la mayor parte de la espera se pasa sin moverse.
 - Una linterna frontal, para llevar las manos libres por el irregular sendero del borde.
-- Un tubular o una mascarilla contra el polvo volcánico, más intenso en la arena y en las escaleras del cráter.
+- Un tubular o una mascarilla contra el polvo volcánico, más intenso abajo, en la arena.
 - Agua y, si sube a pie, algo de comer.
 - Una gamuza para el objetivo, porque la arenilla se posa sobre todo.
 
-La estación seca, aproximadamente de mayo a octubre, suele traer los amaneceres más despejados. En los meses de lluvias, las nubes pueden llenar por completo la caldera, algo que tiene su propio encanto. El nivel de actividad del Bromo también varía y las autoridades cierran en ocasiones la zona del cráter, así que consulte las alertas vigentes antes de planear el descenso.
+La estación seca, aproximadamente de mayo a octubre, suele traer los amaneceres más despejados. En los meses de lluvias, las nubes pueden llenar por completo la caldera, algo que tiene su propio encanto. El nivel de actividad del Bromo también varía, así que consulte las alertas vigentes antes de planear el descenso. Toda la caldera se cierra durante los rituales tengger; el próximo cierre va de las 5pm del 6 de enero de 2027 hasta el final del día siguiente.

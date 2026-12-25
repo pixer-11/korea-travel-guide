@@ -86,7 +86,7 @@ Getting around is straightforward:
 Between sessions, the old city sits a short ride from the centre:
 
 - **Chorsu Bazaar** is under its huge turquoise dome, with bread, dried fruit and spices.
-- **The Khast Imam complex** has madrasas and the library holding an early Quran manuscript.
+- **The Khast Imam complex** has madrasas and mosques, and the Center for Islamic Civilization next door displays an early Quran manuscript.
 - **Amir Timur Square** anchors the modern centre.
 
 For lunch, the Central Asian Plov Centre, known locally as Besh Qozon, cooks plov in enormous cauldrons. Locals eat it at midday, and the best of each batch tends to go well before evening.

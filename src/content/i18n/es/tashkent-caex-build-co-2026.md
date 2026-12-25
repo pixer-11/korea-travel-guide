@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tashkent-caex-build-co-2026
-srcHash: 'c4a9d70103cf'
+srcHash: '2924de972847'
 title: 'CAEx Build & Co. 2026: fechas, entradas y recinto en Taskent'
 description: Las fechas anunciadas de CAEx Build & Co. 2026 eran del 19 al 21 de noviembre de 2026, en el centro de exposiciones CAEx Uzbekistan de Taskent (Tashkent).
 quickAnswer: Las fechas anunciadas de CAEx Build & Co. 2026 eran del 19 al 21 de noviembre de 2026, en el centro de exposiciones CAEx Uzbekistan de Taskent (Tashkent). Se presentaba como la 3.ª Exposición Internacional de Construcción y Edificación. En las ferias profesionales de este tipo, la mayoría de los visitantes recorre los pabellones en una sola jornada completa, mientras que los expositores suelen permanecer todos los días que dura el certamen.
@@ -77,7 +77,7 @@ La mayoría de los visitantes se aloja en el centro de Taskent, en los alrededor
 Para una media jornada libre, destacan tres visitas:
 
 - **Bazar Chorsu:** un enorme mercado cubierto por una cúpula, en la ciudad vieja, con frutos secos, especias, pan y fruta deshidratada
-- **Complejo Hazrati Imam:** el principal conjunto religioso de la ciudad, que alberga lo que se considera uno de los coranes más antiguos que se conservan
+- **Complejo Hazrati Imam:** el principal conjunto religioso de la ciudad, junto al Centro de Civilización Islámica, donde se expone lo que se considera uno de los coranes más antiguos que se conservan
 - **Plaza de Amir Temur y Broadway (calle Sayilgoh):** el centro, cómodo de recorrer a pie, con el Museo de Historia de los Timúridas muy cerca
 
 Los requisitos de entrada en Uzbekistán dependen del pasaporte. Los ciudadanos de muchos países entran sin visado, y los demás recurren al sistema de visado electrónico del Gobierno. El registro de la estancia suele hacerlo el propio hotel, que se encarga del trámite al registrar la llegada del huésped.

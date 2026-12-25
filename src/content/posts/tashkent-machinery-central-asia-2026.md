@@ -93,7 +93,7 @@ At the table, the usual order is:
 
 November is late autumn here. Days are usually cool and grey, with chilly evenings, and rain is possible. A proper jacket earns its place in the suitcase. The summer heat that dominates Tashkent's reputation is long gone, and the city's tree-lined boulevards are turning bare.
 
-The evenings are free, and Tashkent fills them well. Chorsu Bazaar sits under its great turquoise dome in the old town, with spice, dried fruit and bread sellers in rows. Further south, Khast Imam complex holds the Uthman Quran, one of the oldest surviving Qur'an manuscripts. Both are a metro ride from the city centre.
+The evenings are free, and Tashkent fills them well. Chorsu Bazaar sits under its great turquoise dome in the old town, with spice, dried fruit and bread sellers in rows. The Khast Imam complex lies further north, and the Uthman Quran, one of the oldest surviving Qur'an manuscripts, is on display beside it in the Center for Islamic Civilization. Both are a metro ride from the city centre.
 
 Closer to the exhibition, Amir Temur Square and the pedestrian Sayilgoh Street (Broadway) are fine for a walk. So is the illuminated Minor Mosque beside the Ankhor canal. All three sit within easy taxi distance of Uzexpocentre. Together they make an easy evening after a day on your feet.
 
