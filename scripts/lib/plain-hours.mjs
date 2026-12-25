@@ -2,8 +2,8 @@
 //
 // "At the moment it opens 9am–5pm every day of the week." The writer was told
 // that the hours it gets are "the schedule for THIS WEEK" and that one week is
-// no year-round fact, and it said so out loud: on 2026-12-25 659 of 4,574 live
-// guides carried such sentences, up to nine in one guide. A guide is read for
+// no year-round fact, and it said so out loud: on 2026-12-25 519 of 4,574 live
+// guides carried 1,230 such sentences, up to five in one guide. A guide is read for
 // years. The word tells nobody anything (the hours box beside the text is
 // refreshed on its own), and a page full of it reads as if a machine had typed it.
 //
