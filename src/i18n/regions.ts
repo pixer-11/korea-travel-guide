@@ -41,8 +41,8 @@ const REGION_INFO_EN: Record<string, RegionInfo> = {
   },
   Gyeongju: {
     blurb:
-      'The capital of the Silla kingdom for nearly a thousand years, Gyeongju is often called a "museum without walls": grassy royal tombs, the UNESCO-listed Bulguksa temple and Seokguram grotto, and the night-lit Donggung Palace and Wolji Pond, all in a walkable, low-rise old town.',
-    getting: 'KTX to Singyeongju Station (about 2 hours from Seoul), then a bus or taxi into town; easy as a stop between Seoul and Busan.',
+      'The capital of the Silla kingdom for nearly a thousand years, Gyeongju is often called a "museum without walls": grassy royal tombs and the night-lit Donggung Palace and Wolji Pond in a walkable, low-rise old town, with the UNESCO-listed Bulguksa temple and Seokguram grotto on Mount Toham outside town.',
+    getting: 'KTX to Gyeongju Station (about 2 hours from Seoul), then a bus or taxi into town; easy as a stop between Seoul and Busan.',
     days: '1–2 days covers the tombs, Bulguksa, and Wolji Pond after dark.',
   },
   Incheon: {
@@ -53,7 +53,7 @@ const REGION_INFO_EN: Record<string, RegionInfo> = {
   },
   Jeonju: {
     blurb:
-      'Jeonju is Korea\'s food capital and the birthplace of bibimbap, centred on a 700-house Hanok Village of traditional tiled roofs, tea houses, and makgeolli bars. A UNESCO City of Gastronomy, it\'s all about eating your way slowly through the old town.',
+      'Jeonju is Korea\'s food capital, famous for its bibimbap and for a Hanok Village of around 700 traditional houses, with tea houses and makgeolli bars under the tiled roofs. A UNESCO City of Gastronomy, it\'s all about eating your way slowly through the old town.',
     getting: 'KTX to Jeonju Station (1.5 to 2 hours from Seoul), then a short bus or taxi to the Hanok Village.',
     days: '1–2 days for the Hanok Village, food alleys, and Nambu Market.',
   },
