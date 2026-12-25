@@ -1,86 +1,89 @@
 ---
 title: 'Secret Lagoon: Palawan Travel Guide'
-description: >-
-  Secret Lagoon is a pocket-sized, cave-hidden pool near El Nido town, reached
-  by ducking through a low limestone opening (sometimes only passable by
-  swimming through at certain tides) into a still, jade-green basin ringed by
-  cliffs.
+description: Secret Lagoon is a small pool closed in by cliffs on Miniloc Island, off El Nido, entered through a hole in the rock beside a little beach. It's a short stop on island-hopping Tour A, and easiest at low tide.
 country: Philippines
 region: Palawan
 category: hidden-gem
 pubDate: '2026-07-29T10:01:43.395Z'
 heroImage:
-  url: >-
-    https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Secret_Lagoon_at_Malakdang%2C_Sabtang_Island%2C_Batanes.jpg/1920px-Secret_Lagoon_at_Malakdang%2C_Sabtang_Island%2C_Batanes.jpg
-  credit: 'Photo: Sahara Shandra Datuimam / Wikimedia Commons (CC BY-SA 4.0)'
+  url: https://upload.wikimedia.org/wikipedia/commons/b/b5/Secret_lagoon_beach_on_Miniloc_island_-_panoramio_-_Tuderna_%281%29.jpg
+  credit: 'Photo: Tuderna / Wikimedia Commons (CC BY 3.0)'
   license: wikimedia
-  source: >-
-    https://commons.wikimedia.org/wiki/File:Secret_Lagoon_at_Malakdang,_Sabtang_Island,_Batanes.jpg
-gallery: []
+  source: https://commons.wikimedia.org/wiki/File:Secret_lagoon_beach_on_Miniloc_island_-_panoramio_-_Tuderna_(1).jpg
+  focus:
+    x: 50
+    'y': 55
+gallery:
+  - url: https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Secret_lagoon_beach_on_Miniloc_island_-_panoramio.jpg/1280px-Secret_lagoon_beach_on_Miniloc_island_-_panoramio.jpg
+    credit: 'Photo: Tuderna / Wikimedia Commons (CC BY 3.0)'
+    license: wikimedia
+    source: https://commons.wikimedia.org/wiki/File:Secret_lagoon_beach_on_Miniloc_island_-_panoramio.jpg
 place:
   id: ChIJgQMlc_JTtjMR7WdrITcL5Cs
   name: Secret Lagoon
-  address: 'Secret Lagoon, El Nido, Palawan, Philippines'
+  address: Secret Lagoon, El Nido, Palawan, Philippines
   rating: 4.4
   userRatingsTotal: 1385
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=3162665169732724717&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=3162665169732724717&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 11.145541999999999
   lng: 119.3127177
 tags:
   - palawan
   - hidden gem
-quickAnswer: >-
-  Secret Lagoon is a pocket-sized, cave-hidden pool near El Nido town, reached
-  by ducking through a low limestone opening (sometimes only passable by
-  swimming through at certain tides) into a still, jade-green basin ringed by
-  cliffs. It's included on most El Nido island-hopping "Tour A" itineraries, so
-  go early or aim for a private/land approach if you want it quiet — 1,382+
-  visitors have rated it 4.4, and it's best treated as a 20-30 minute stop
-  rather than a full beach day.
+quickAnswer: Secret Lagoon is a small pool closed in by cliffs on Miniloc Island, off El Nido. You reach it on island-hopping Tour A and go in through a hole in the rock beside a little beach. At low tide you wade through; when the water is high or rough you may have to swim, with the guides helping on both sides. It's a short stop, so come for the setting rather than a long swim, and wear water shoes.
 faq:
   - q: How do you get into Secret Lagoon?
-    a: You can only enter by swimming through a narrow, partially submerged opening in the limestone cliff. There's no walking path or land entrance. Boat crews will tell you if the tide makes it passable that day.
-  - q: Is Secret Lagoon included in El Nido island-hopping tours?
-    a: Yes, it's typically one of four to five stops on the standard 'Tour A' boat circuit, alongside Big Lagoon, Small Lagoon, and Shimizu Island, bookable through resorts or tour operators in El Nido town.
+    a: Through a small opening in the cliff next to the beach where the boats stop. At low tide you can wade and duck through. At high tide or in waves you may have to swim, and the guides help people through from both sides. Sharp rock and coral line the way in whatever the tide.
+  - q: Which El Nido tour includes Secret Lagoon?
+    a: Tour A, with Big Lagoon, Shimizu Island and Seven Commandos Beach. Small Lagoon is no longer on that route; it moved to Tour D in late 2018.
   - q: How long do you spend at Secret Lagoon?
-    a: Most visits last around 20-30 minutes, since it's a small enclosed pool rather than a beach to linger on. Groups are cycled through due to the tight cave entrance.
-  - q: When is the best time to visit to avoid crowds?
-    a: Book the first morning tour departure out of El Nido; the lagoon gets busier as more boats arrive mid-morning through midday.
+    a: Not long. The pool is small and one group follows another, so people go in, look up at the ring of rock and the patch of sky, take a few photos and make room for the next boat.
+  - q: Is Secret Lagoon the same as Secret Beach?
+    a: No. Secret Lagoon is on Miniloc Island and belongs to Tour A. Secret Beach is on Matinloc Island, further out, and belongs to Tour C.
   - q: What's the best season to visit?
-    a: November through May (dry season) offers calmer seas and a more reliable swim-through entrance; June to October's wetter, choppier conditions can sometimes force operators to skip this stop entirely.
+    a: Roughly November to May, when it's drier and the sea is calmer. From June to October, waves can make the opening difficult, and the crew decides on the day whether to stop.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-18'
+updatedDate: '2026-12-26'
 ---
 
 ## Why go
 
-You don't see Secret Lagoon until you're almost inside it. The boat cuts its engine somewhere off a wall of grey limestone that looks, from the water, like it couldn't possibly hide anything. Then your guide points at a gap barely wider than a doorway, half-submerged, and tells you to swim through. On the other side, the noise of the outboard motors disappears and you're floating in a cupped hollow of rock, the water a flat, glassy green because almost no wind reaches in here.
+From the boat you see a small beach under a wall of grey limestone, and no lagoon. Then somebody walks up to the cliff and disappears. The way in is a hole in the rock, not the beach, and behind it lies a pool with walls going straight up and a patch of sky on top.
 
-Vines and stunted limestone karst hang over the rim. It's less a lagoon than a secret room that happens to be full of seawater, and that sense of having slipped through a crack in the island is the whole appeal.
+It's tiny, which is the charm and also the catch. A 2022 study for the Asian Development Bank put the number of swimmers this lagoon can take without harm at 186 a day; for Big Lagoon the figure was 727. On a standard tour you'll share it.
 
 ## Getting there
 
-Secret Lagoon sits along the limestone coastline near El Nido town, on the standard "Tour A" boat circuit that most travelers book through their resort, a beach-front tour operator, or directly at the El Nido tourism office along the seafront. You won't drive here, access is strictly by boat, usually a traditional outrigger banca that takes you out from El Nido's town beach or Corong-Corong.
+Secret Lagoon is on Miniloc Island in Bacuit Bay, and you can only come by boat. It's a regular stop on **Tour A**, together with Big Lagoon, Shimizu Island and Seven Commandos Beach.
 
-The lagoon is grouped on itineraries alongside Big Lagoon, Small Lagoon, Shimizu Island, and Seven Commandos Beach, so expect it as one stop among four or five on a full-day trip. The cave mouth itself is only passable at certain tide levels, at low tide you may need to duck or briefly submerge to get through, and at very high tide boat crews sometimes decide conditions aren't safe to enter at all, so there's a real element of luck in whether you get in on a given day.
+Older pages list Small Lagoon on the same tour. That one moved to Tour D in late 2018, and group tours no longer combine the two.
 
-## What to see and do
+Boats leave El Nido's town beach around 9am and are back between 4pm and 5pm, lunch included. Of the four island tours, A copes best with so-so weather.
 
-Once inside, there isn't much "to do" in the activity sense, no snorkeling gear needed, since the appeal is the enclosed, cliff-walled stillness rather than reef life. Tread water, float on your back and look straight up at the ring of rock and sky above you, or just sit at the cave mouth and watch each new boatload of visitors dip under the opening one by one.
+## Through the gap
 
-Because the entrance is tight, groups are staggered, so even on a busy day you'll usually get a few minutes where it's just your group inside. Most people spend twenty to thirty minutes here before the guide calls everyone back out. It's a short, dramatic stop, not a lounging beach.
+How you get in depends on the water. At low tide you wade up to the opening, bend down and step through. With a higher tide or some swell you swim, and the guides stand on either side to steer people through.
+
+Two things to know first:
+
+- **The rock is sharp,** and so is the coral around it. Wear water shoes and mind your hands and knees.
+- **You leave the same way.** If the swell is building, don't be the last one in.
+
+If you aren't a confident swimmer, tell the crew before you jump off the boat, and keep the life vest on.
 
 ## When to go
 
-Mornings, ideally the first tour departures out of El Nido, give you calmer water and softer light coming down through the opening in the rock, before the midday sun turns it into a bright glare and the lagoon fills with the day's full run of tour boats. El Nido's dry season, roughly November through May, gives the most reliable calm-water conditions for the swim-through entrance; during the wetter months (June–October) swells and rain can make the cave mouth trickier or force operators to skip it.
+A calm day at low tide makes it easy. Ask the crew in the morning what the tide is doing and whether they expect to stop here.
 
-Since it's tide-dependent as well as weather-dependent, ask your boatman before you leave the beach whether Secret Lagoon is on the day's route, operators sometimes swap it out if conditions aren't right.
+The drier months, roughly November to May, give you the best odds. From June to October the stop is dropped more often.
 
-## How to visit like a local
+Everyone on Tour A comes through here, so an early boat helps.
 
-Secret Lagoon is genuinely well-known. It's a fixture of the standard tour circuit, not a hidden find, so don't expect to have it to yourself. The smartest move is booking the earliest possible morning slot, before the mid-morning wave of boats converges here around the same time. Pay your tour operator directly for the package (cash is standard in El Nido, and small tips for boat crew are customary but not obligatory), and remember El Nido charges a separate eco-tourism development fee collected on arrival in town, which covers access to protected sites like this one. Keep the receipt, as it may be checked.
+## Practical notes
 
-Wear a swimsuit under your clothes and reef-safe sunscreen, since you'll be in and out of the water repeatedly across the day's stops. The mistake most first-timers make is treating this like a swim destination and packing snorkel gear or floaties. There's nothing to see underwater, and gear just gets in the way at the narrow entrance. Travel light through the cave mouth, and let the boat crew guide the timing of your swim-through; they know the tide better than any schedule does.
+- **Fees:** El Nido charges an eco-tourism fee that is valid for ten days. Keep the receipt, as it may be checked. Big Lagoon, on the same tour, has a user fee of its own. Everything is paid in cash.
+- **Fins and floats:** leave them on the boat. They only get in the way at the opening.
+- **Phone:** put it in a waterproof pouch. You'll be in the water.
+- **Names:** Secret Beach is a different place, on Tour C. If you book by name, check the letter.

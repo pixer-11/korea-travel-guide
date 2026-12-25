@@ -181,6 +181,18 @@
   "why": "the Catur Muka crossroads where Denfest is held",
   "at": "2026-11-12T16:26:16.149Z"
  },
+ "el-nido-cadlao-lagoon": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Topography_of_Cadlao_Lagoon.jpg",
+  "credit": "Photo: Micluna / Wikimedia Commons (CC BY-SA 4.0)",
+  "license": "wikimedia",
+  "source": "https://commons.wikimedia.org/wiki/File:Topography_of_Cadlao_Lagoon.jpg",
+  "focus": {
+   "x": 50,
+   "y": 50
+  },
+  "why": "drone view of the lagoon itself, April 2026; the old photo was a dark cliff from a beach venue",
+  "at": "2026-12-25T17:19:31.813Z"
+ },
  "fukuoka-fukuoka-christmas-market-christmas-advent": {
   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Christmas_Market_in_front_of_Hakata_Station.jpg/3840px-Christmas_Market_in_front_of_Hakata_Station.jpg",
   "credit": "Photo: そらみみ / Wikimedia Commons (CC BY-SA 4.0)",
@@ -536,6 +548,18 @@
   },
   "why": "IMPACT Arena, the venue",
   "at": "2026-10-09T12:46:32.909Z"
+ },
+ "palawan-secret-lagoon": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Secret_lagoon_beach_on_Miniloc_island_-_panoramio_-_Tuderna_%281%29.jpg",
+  "credit": "Photo: Tuderna / Wikimedia Commons (CC BY 3.0)",
+  "license": "wikimedia",
+  "source": "https://commons.wikimedia.org/wiki/File:Secret_lagoon_beach_on_Miniloc_island_-_panoramio_-_Tuderna_(1).jpg",
+  "focus": {
+   "x": 50,
+   "y": 55
+  },
+  "why": "the beach and cliffs at Secret Lagoon on Miniloc Island; the old photo was a namesake on Sabtang, Batanes",
+  "at": "2026-12-25T17:19:18.935Z"
  },
  "palm-jumeirah-the-view-palm-jumeirah": {
   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/The_View_at_the_Palm%2C_Dubai.jpg/3840px-The_View_at_the_Palm%2C_Dubai.jpg",

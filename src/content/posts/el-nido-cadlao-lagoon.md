@@ -1,133 +1,92 @@
 ---
 title: 'Cadlao Lagoon: El Nido Travel Guide (4.8★)'
-description: Cadlao Lagoon is a quiet, jade-green pocket of water tucked against Cadlao Island's cliffs, reachable only by boat from El Nido town. 4.8★ (232 reviews). What visitors say, hours, and tips.
+description: Cadlao Lagoon is a cliff-lined inlet on the west side of Cadlao Island, the big island facing El Nido town. It's a regular stop on island-hopping Tour D; most boats wait at the mouth and you go on by kayak or swim. 4.8★ (232 reviews). What visitors say, hours, and tips.
 country: Philippines
 region: El Nido
 category: attraction
 pubDate: '2026-08-21T08:14:06.891Z'
 gallery:
-  - url: >-
-      https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Cadlao_Lagoon_%2848108503048%29.jpg/960px-Cadlao_Lagoon_%2848108503048%29.jpg
+  - url: https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Cadlao_Lagoon_%2848108503048%29.jpg/960px-Cadlao_Lagoon_%2848108503048%29.jpg
     credit: 'Photo: David Stanley from Nanaimo, Canada / Wikimedia Commons (CC BY 2.0)'
     license: wikimedia
-    source: 'https://commons.wikimedia.org/wiki/File:Cadlao_Lagoon_(48108503048).jpg'
+    source: https://commons.wikimedia.org/wiki/File:Cadlao_Lagoon_(48108503048).jpg
+  - url: https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Limestone_Topography_of_Cadlao_Lagoon.jpg/1920px-Limestone_Topography_of_Cadlao_Lagoon.jpg
+    credit: 'Photo: Micluna / Wikimedia Commons (CC BY-SA 4.0)'
+    license: wikimedia
+    source: https://commons.wikimedia.org/wiki/File:Limestone_Topography_of_Cadlao_Lagoon.jpg
 heroImage:
-  url: >-
-    https://fastly.4sqi.net/img/general/original/125542906_Mo31fgMNRtyAUxSCI4bHSS2J0uwf98yz7zrJ0vhJiQ0.jpg
-  credit: 'Photo: Foursquare user content (Cadlao Beach)'
-  license: foursquare
-  source: 'https://foursquare.com/v/50ad6492e4b0f706ce24eb79'
+  url: https://upload.wikimedia.org/wikipedia/commons/d/d1/Topography_of_Cadlao_Lagoon.jpg
+  credit: 'Photo: Micluna / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: https://commons.wikimedia.org/wiki/File:Topography_of_Cadlao_Lagoon.jpg
   focus:
-    x: 45
-    'y': 45
+    x: 50
+    'y': 50
 place:
   id: ChIJqy7XzyyrtzMRwEk1-ZdyXUk
   name: Cadlao Lagoon
-  address: '687W+V5G, Unnamed Road, El Nido, Palawan, Philippines'
+  address: 687W+V5G, Unnamed Road, El Nido, Palawan, Philippines
   rating: 4.8
   userRatingsTotal: 232
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=5286507534649477568&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=5286507534649477568&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 11.2146796
   lng: 119.34544839999998
-  openingHours:
-    - 'Monday: Open 24 hours'
-    - 'Tuesday: Open 24 hours'
-    - 'Wednesday: Open 24 hours'
-    - 'Thursday: Open 24 hours'
-    - 'Friday: Open 24 hours'
-    - 'Saturday: Open 24 hours'
-    - 'Sunday: Open 24 hours'
-  busyness:
-    updated: 2026-08-21T00:00:00.000Z
-    weekdayQuiet:
-      - 20
-    weekdayBusy:
-      - 10
-    weekendQuiet:
-      - 7
-      - 17
-      - 18
-      - 19
-      - 20
-      - 21
-    weekendBusy:
-      - 9
-      - 10
-      - 11
-      - 14
-      - 15
-    venueId: ven_6b555879645a2d316b4577524d7a747279797a583779714a496843
+  hoursOmitted: a stretch of sea without opening hours; tour boats visit by day
 tags:
   - el nido
   - park
-quickAnswer: Cadlao Lagoon is a quiet, jade-green pocket of water tucked against Cadlao Island's cliffs, reachable only by boat from El Nido town. It's not on the standard Island Hopping A-D routes, so go with a private banca or ask a tour operator to add it. On weekends the lagoon is usually quietest from 7am to 8am and from 5pm to 7pm. Budget half a day round-trip including boat time and swimming.
+quickAnswer: Cadlao Lagoon is a cliff-lined inlet on the west side of Cadlao Island, the big island facing El Nido town. It's a regular stop on Tour D, the same boat trip that visits Small Lagoon, so you don't need a private charter. Most tour boats wait at the mouth, and you paddle or swim in over clear, partly shallow water. The entrance can be choppy; further in it calms down.
 faq:
-  - q: How do I get to Cadlao Lagoon?
-    a: Only by boat — charter a private banca from El Nido town or Corong-Corong beach, or book a customized tour, since it's not included on the standard Island Hopping Tour A–D routes. The ride takes about 20–30 minutes each way.
+  - q: Which tour goes to Cadlao Lagoon?
+    a: Tour D, together with Small Lagoon, Pasandigan Cove and beaches such as Paradise, Bukal, Ipil or Natnat. It used to be on Tour C, so older pages can be out of date. Stops vary a little between operators, so check the list before you pay.
   - q: Is there an entrance fee?
-    a: There's no formal ticket booth or fixed admission; costs are wrapped into whatever you negotiate for the boat charter or private tour.
-  - q: When is the quietest time to visit?
-    a: On weekends, aim for 7am–8am or 5pm–7pm, when the lagoon is usually quietest. The busiest stretches are usually 9am–12pm and 2pm–4pm. On weekdays, try to arrive before the 10am–11am rush. Most boats only run during daylight.
-  - q: How long should I plan to spend there?
-    a: Most visitors spend 30–60 minutes swimming and exploring the lagoon itself, plus travel time — figure on a half-day outing round-trip from El Nido town.
+    a: The extra fees published for these tours are for Big Lagoon, Small Lagoon and Matinloc Shrine; none is listed for Cadlao Lagoon. You do need El Nido's eco-tourism fee, which is valid for ten days, and cash for a kayak if you rent one.
+  - q: Can the boat go into the lagoon?
+    a: Usually not. Only small boats and kayaks go in, so tour boats wait at the entrance. The waves can be strong right there; if you aren't sure of yourself, let the guide handle the kayak until the water settles.
+  - q: How much time do you get there?
+    a: It's one of four or five stops on a day tour, so count on a paddle and a short swim. If you want longer, a private boat lets you set the order and the pace.
   - q: What should I bring?
-    a: Reef-safe sunscreen applied before boarding, water shoes for any rocky scrambling, a dry bag for electronics, and your own water and snacks, since there are no facilities or vendors at the lagoon.
+    a: Water shoes, a dry bag, drinking water, and sunscreen put on before you board. The boat supplies life vests and lunch, and there's nothing to buy at the lagoon.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-26'
 ---
 ## Why go
 
-Cadlao Island dominates the view from El Nido's beaches, but almost nobody stops at its lagoon. That's the appeal.
+Cadlao is the big island you look at from El Nido's beach all day. Its lagoon is on the west side: an inlet with a few rocky islets in it and limestone cliffs on either hand.
 
-The water sits in a narrow cut between limestone walls, shifting from turquoise at the mouth to a deep jade further in where the cliffs block direct sun. Fish shadows flicker over the sandy bottom. There's no dock, no vendor, no queue of tourist boats jostling for photos, just rock, water, and the occasional swiftlet darting into a crevice overhead.
+The water runs from pale aquamarine to turquoise, and it's clear enough to see the bottom. Parts of it are shallow enough to stand in.
 
-Because it's under-the-radar, you get a version of El Nido's famous scenery without the crowd that has built up around Big Lagoon and Small Lagoon in Bacuit Bay.
+It gets tour boats every day, so don't expect a secret. But the groups come and go, and visitors who paddled in at lunchtime report having it to themselves for a quarter of an hour.
 
 ## Getting there
 
-Cadlao Lagoon sits on the western side of Cadlao Island, a short boat ride from El Nido town proper. There's no road access. This is boat-only territory, and no public jeepney or tricycle gets you close.
+The lagoon is on **Tour D**, one of El Nido's four standard island-hopping routes. The same boat normally stops at Small Lagoon, Pasandigan Cove and two or three beaches: Paradise, Bukal, Ipil or Natnat.
 
-Your options:
+Boats leave the town beach around 9am and return between 4pm and 5pm, with lunch included. You wade out to the boat to board.
 
-- Charter a private banca from El Nido's town beach or Corong-Corong, and ask the boatman specifically for Cadlao Lagoon (it's not on the standard lettered tour routes).
-- Book a customized or "special" tour through a local operator, since most standard Island Hopping Tours A through D skip it entirely.
-- Combine it with a visit to Cadlao Island's other coves if your boatman knows the coastline well.
+A private boat is the other way. It costs more, but you choose the order of the stops and can stay longer.
 
-Expect roughly 20–30 minutes of boat travel each way from town, depending on sea conditions.
+## In the water
 
-## What to see and do
+Most tour boats wait at the entrance, because only small boats and kayaks go in. That first stretch can be rough when there's a swell. A little further in the current eases, and you can slide off the kayak and swim.
 
-Once inside, cut the engine and swim. The lagoon is narrow enough that paddling from one end to the other takes only a few minutes, but the walls are the real draw.
-
-Limestone karst rises straight out of the water, streaked grey and rust-colored, with pockets of greenery clinging to ledges. Snorkeling here is casual rather than a major reef destination. Expect clear visibility and small reef fish rather than dramatic coral gardens.
-
-Bring:
-
-- Reef-safe sunscreen (apply before you leave shore; there's no shade once you're in the water)
-- Water shoes if you plan to scramble onto any rocky ledges
-- A dry bag for your phone, since there's nowhere to leave belongings
-
-Most visitors spend 30–60 minutes here before moving on to another stop on Cadlao or heading back to town.
+Watch for sharp rock near the walls, and keep your feet off the coral.
 
 ## When to go
 
-The lagoon is open 24 hours, but boats only run during daylight, so timing really means picking your hours within that window.
+Roughly November to May is the drier and calmer part of the year. From June to October, tours go out when the sea allows.
 
-Weekdays tend to be quieter overall, with fewer boats making the trip out. On weekends, boat traffic picks up as more visitors head out for the day.
+Tour D stays inside Bacuit Bay, so it runs on more days than Tour C, which is the first to be called off when the swell picks up.
 
-If you can, aim for an early morning departure, before the late-morning rush and before the sun climbs high enough to flatten the color contrast in the water.
+With only one day, the usual advice is Tour A, for Big Lagoon. With two days, A and D together give you the four best-known lagoons.
 
-## How to visit like a local
+## What to bring
 
-There's no ticket booth, no fixed fee, and no set schedule here, everything runs on your boatman's arrangement, so negotiate the price and route before you leave the dock.
+- **Cash:** for the eco-tourism fee if you haven't paid it yet, a kayak and a tip for the crew.
+- **Water shoes:** you wade out to the boat, and the rock is sharp.
+- **A dry bag:** for your phone, once you're in a kayak.
+- **Drinking water and a hat:** there's little shade on the boat stops.
 
-- **Ask by name.** Cadlao Lagoon isn't part of the standard tour packages, so say it clearly when booking, or your guide may default to the more crowded lagoons in Bacuit Bay.
-- **Pay in cash.** Boat charters and any informal guiding fees are settled in Philippine pesos, not card or mobile pay.
-- **Go early.** Locals who fish or ferry supplies around Cadlao Island tend to be out at dawn; boat traffic builds through midmorning.
-- **Don't expect facilities.** No restrooms, no food stalls, no ranger station. Pack water and snacks from town.
-- **Respect the quiet.** Because so few tour groups stop here, loud speakers or large groups feel more intrusive than they would at a busier site.
-
-The mistake most visitors make is assuming any El Nido boat tour automatically includes this lagoon. It doesn't. You have to request it specifically, ideally when booking or the night before.
+Take your rubbish back to town with you.

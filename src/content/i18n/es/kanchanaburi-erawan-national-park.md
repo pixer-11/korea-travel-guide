@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kanchanaburi-erawan-national-park
-srcHash: 'd257ed2cc68e'
+srcHash: '284146c1885c'
 title: 'Parque Nacional de Erawan: Guía de viaje de Kanchanaburi (4.6★)'
 description: 'A unas dos horas de la ciudad de Kanchanaburi, el Parque Nacional de Erawan es famoso por su cascada turquesa de siete niveles y sus piscinas naturales excavadas en la piedra caliza. 4.6★ (17.037 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: 'A unas dos horas de la ciudad de Kanchanaburi, el Parque Nacional de Erawan es famoso por su cascada turquesa de siete niveles y sus piscinas naturales excavadas en la piedra caliza. Conviene llegar justo a las 8:00, cuando abre, ya que es el momento más tranquilo, entre las 8:00 y las 10:00; a media mañana los fines de semana (11:00–16:00) los niveles inferiores se llenan de gente. Hay que reservar el día completo: un mínimo de 3 a 4 horas si se quiere recorrer los siete niveles a pie y nadar.'
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuánto tiempo hay que planear para la visita al parque?
     a: Conviene reservar al menos entre 3 y 4 horas si se quiere recorrer los siete niveles a pie y nadar por el camino. El parque abre todos los días de 8:00 a 16:30.
   - q: ¿Es seguro nadar en los siete niveles?
-    a: Se permite nadar en la mayoría de los niveles, salvo donde la señalización lo restringe debido a rocas resbaladizas. Se recomienda encarecidamente el uso de calzado acuático, especialmente en los niveles 5 a 7.
+    a: En la mayoría de los niveles se puede nadar, pero hay normas. Dentro del agua es obligatorio el chaleco salvavidas, aunque parezca poco profunda. Solo se alquila junto al primer nivel, así que conviene hacerse con uno antes de subir. No se debe entrar donde los carteles avisan de rocas resbaladizas. Cuando el agua sube mucho, el parque suspende el baño por completo. El calzado acuático ayuda, sobre todo en los niveles 5 a 7.
   - q: ¿Qué hay que llevar, y se puede pagar con tarjeta?
     a: Conviene llevar efectivo para la entrada y los casilleros, calzado acuático, una bolsa estanca y protector solar sin base oleosa. El pago con tarjeta no es una opción fiable a esta distancia de la ciudad.
 ---
@@ -38,7 +38,7 @@ Desde la entrada del parque, un sendero señalizado sigue el curso del arroyo y 
 
 Cada nivel tiene su propio carácter. Las pozas inferiores, cerca de la entrada, son amplias y tranquilas, ideales para el primer chapuzón. Más arriba, el agua se estrecha en canales y pequeñas cascadas bajo las que uno puede sentarse directamente.
 
-Los niveles 2 y 4 suelen ser los más fotografiados por su aspecto escalonado. Se permite nadar en todos los niveles, salvo donde la señalización lo restringe cerca de superficies rocosas resbaladizas.
+Los niveles 2 y 4 suelen ser los más fotografiados por su aspecto escalonado. Se puede nadar en la mayoría de los niveles, salvo donde los carteles cierran el paso por rocas resbaladizas. **El chaleco salvavidas es obligatorio** en el agua y solo se alquila junto al primer nivel, así que conviene hacerse con uno antes de subir.
 
 Qué llevar:
 - Calzado acuático (las rocas son afiladas y resbalan)
@@ -52,7 +52,7 @@ Cabe señalar que el estilo de baño aquí es bastante conservador: los lugareñ
 
 El parque abre de 8:00 a 16:30 todos los días, y la última entrada al sendero está calculada para que se pueda descender antes del cierre. La temporada seca (de noviembre a marzo) ofrece el agua más cristalina y el terreno más fácil de transitar.
 
-Durante el monzón y justo después (aproximadamente de junio a octubre), las cascadas bajan más caudalosas y espectaculares, aunque el sendero se embarra y algunos niveles superiores pueden cerrar ocasionalmente si el nivel del agua sube demasiado. Conviene consultar las condiciones actuales antes de ir, ya que el acceso al nivel 7 es lo primero que se cierra en caso de lluvias fuertes.
+Durante el monzón y justo después (aproximadamente de junio a octubre), las cascadas bajan más caudalosas y espectaculares, pero el sendero se embarra y, tras lluvias fuertes, los niveles superiores son los primeros en cerrarse. Si el agua sube demasiado, el parque suspende el baño, como ocurrió en septiembre de 2025. En abril de 2026 cerró brevemente por los incendios forestales y el humo. Antes de salir, conviene consultar la página de Facebook del parque o llamar al +66 34 574 222.
 
 ## Cómo visitarlo como un local
 

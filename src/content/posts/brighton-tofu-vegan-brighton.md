@@ -1,6 +1,6 @@
 ---
 title: 'Tofu Vegan: Where to Eat in Brighton (5.0★)'
-description: Tofu Vegan Brighton is a fully vegan restaurant at 15 Meeting House Lane, in the narrow alleys of The Lanes in central Brighton. 5.0★ (949 reviews). What visitors say, hours, and tips.
+description: Tofu Vegan Brighton is a vegan Chinese restaurant at 15 Meeting House Lane, in the narrow alleys of The Lanes in central Brighton. 5.0★ (949 reviews). What visitors say, hours, and tips.
 country: United Kingdom
 region: Brighton
 category: restaurant
@@ -20,73 +20,51 @@ gallery: []
 place:
   id: ChIJXZO-XKyFdUgRxePiQtQj1QY
   name: Tofu Vegan Brighton
-  address: '15 Meeting House Ln, Brighton and Hove, Brighton BN1 1HB, UK'
+  address: 15 Meeting House Ln, Brighton and Hove, Brighton BN1 1HB, UK
   rating: 5
   userRatingsTotal: 949
   priceLevel: 2
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=492339128829141957&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=492339128829141957&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 50.822260799999995
   lng: -0.14034249999999998
   phone: +44 1273 526085
   openingHours:
-    - 'Monday: 12:00 – 10:00 PM'
-    - 'Tuesday: Closed'
-    - 'Wednesday: 12:00 – 10:00 PM'
-    - 'Thursday: 12:00 – 11:00 PM'
-    - 'Friday: 12:00 – 11:00 PM'
-    - 'Saturday: 12:00 – 11:00 PM'
-    - 'Sunday: 12:00 – 9:30 PM'
+    - 'Monday: 12:00 – 10:00 PM'
+    - 'Tuesday: 12:00 – 10:00 PM'
+    - 'Wednesday: 12:00 – 10:00 PM'
+    - 'Thursday: 12:00 – 10:00 PM'
+    - 'Friday: 12:00 – 10:00 PM'
+    - 'Saturday: 12:00 – 10:00 PM'
+    - 'Sunday: 12:00 – 9:30 PM'
+  hoursSource: https://www.tofuvegan.com/home
 tags:
   - brighton
   - vegetarian
-quickAnswer: >-
-  Tofu Vegan Brighton is a fully vegan restaurant at 15 Meeting House Lane, in
-  the narrow alleys of The Lanes in central Brighton. It is moderately priced,
-  opens at noon every day except Tuesday, and stays open until 11pm Thursday to
-  Saturday. Pair it with a walk to the Royal Pavilion or the seafront, both a
-  few minutes away on foot.
+quickAnswer: Tofu Vegan Brighton is a vegan Chinese restaurant at 15 Meeting House Lane, in the narrow alleys of The Lanes in central Brighton. It is moderately priced and opens at noon every day, closing at 10pm from Monday to Saturday and at 9:30pm on Sunday. Pair it with a walk to the Royal Pavilion or the seafront, both a few minutes away on foot.
 faq:
   - q: Where exactly is Tofu Vegan Brighton?
-    a: >-
-      It's at 15 Meeting House Lane, BN1 1HB, in The Lanes in central Brighton.
-      The lane is named after the Friends Meeting House at its western end near
-      Ship Street. It's about a 12–15 minute walk downhill from Brighton
-      station.
+    a: It's at 15 Meeting House Lane, BN1 1HB, in The Lanes in central Brighton. The lane is named after the Friends Meeting House at its western end near Ship Street. It's about a 12–15 minute walk downhill from Brighton station.
   - q: Is Tofu Vegan Brighton open on Tuesdays?
-    a: >-
-      No, Tuesday is its only closed day. It opens at 12pm on every other day.
-      It closes at 10pm on Monday and Wednesday, 11pm Thursday to Saturday, and
-      9:30pm on Sunday.
+    a: Yes. It opens at 12pm every day and closes at 10pm from Monday to Saturday and at 9:30pm on Sunday.
   - q: Is everything on the menu vegan?
-    a: >-
-      Yes. It's a fully vegan restaurant built around tofu. If you have
-      allergies, especially to soy, ask staff for allergen information, which UK
-      restaurants must provide on request.
+    a: Yes. It's a fully vegan restaurant built around tofu. If you have allergies, especially to soy, ask staff for allergen information, which UK restaurants must provide on request.
   - q: How long should I allow for a meal?
-    a: >-
-      Around 60–90 minutes for a relaxed sit-down meal, longer if you're sharing
-      several dishes. The Royal Pavilion, North Laine and the seafront are all
-      within a short walk, so it's easy to fit into a half-day.
+    a: You have the table for 1 hour 50 minutes, which is enough for several shared dishes. The Royal Pavilion, North Laine and the seafront are all within a short walk, so it's easy to fit into a half-day.
   - q: Do I need to book?
-    a: >-
-      It's a small restaurant in the Lanes and could fill up on Friday and
-      Saturday evenings. Check the restaurant's own website or social channels
-      to see whether it takes reservations, especially if you're coming as a
-      group.
+    a: You can book on the restaurant's website, and walk-ins are welcome when there's room. Tables are held for 15 minutes. For six or more people, phone +44 1273 526085; groups leave a deposit that comes off the bill. If your plans change, cancel at least 24 hours ahead.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-10'
+updatedDate: '2026-12-26'
 ---
 
 ## A table in the twittens
 
 Meeting House Lane is barely wider than a shopfront. It is one of the old twittens of The Lanes, Brighton's tangle of narrow alleys, and it twists between jewellers' windows and small café doorways. Number 15 is where Tofu Vegan Brighton sits.
 
-The name tells you two things. Everything on the menu is plant-based, and tofu is the point, not a substitute. Brighton has long been one of Britain's most vegan-friendly cities. Even so, a place that puts the bean curd in its own name is making a specific promise.
+This is Chinese cooking without meat or dairy. The kitchen works with tofu, mushrooms and meat substitutes made from bean protein, and draws on dishes from Sichuan, Guangdong and the north-east of China. The other branches are all in London.
 
-Its rating is unusually strong for a restaurant with several hundred reviews. Yet it stays a quieter find, tucked off the main shopping streets where few people walking past would spot it by chance.
+For a restaurant with this many reviews, the rating is unusually high.
 
 ## Finding 15 Meeting House Lane
 
@@ -99,19 +77,16 @@ The Lanes are easy to get lost in. That's part of the pleasure, but it helps to 
 
 Paths here are paved and uneven in places. The lanes also narrow enough that two pushchairs passing is a negotiation.
 
-## The Tuesday rule and the late weekends
+## When it's open
 
-The schedule is simple once you know it. There is one trap: **Tuesday is closed**. That catches out visitors planning a midweek day trip, so build your plans around it.
+It opens at noon every day and doesn't close between lunch and dinner.
 
-The rest of the week looks like this:
+- **Monday to Saturday:** 12pm–10pm
+- **Sunday:** 12pm–9:30pm
 
-- **Monday and Wednesday:** 12pm–10pm
-- **Thursday, Friday and Saturday:** 12pm–11pm
-- **Sunday:** 12pm–9:30pm, the earliest close of the week
+So lunch works on any day of the week. If you're seeing a show at Brighton Dome, a short walk away, eat before it rather than after: when a performance ends around 10pm, the kitchen here has closed.
 
-The kitchen opens at noon every open day, so a proper sit-down lunch works on six days out of seven. The later Thursday-to-Saturday hours suit a post-show dinner after something at Brighton Dome, which is a short walk east.
-
-On Sundays, remember the 9:30pm close. Leave enough time to eat without rushing.
+To have your full 1 hour 50 minutes at the table, sit down by about 8pm, or 7:30pm on Sundays.
 
 ## Ordering around the tofu
 
@@ -131,17 +106,17 @@ Paying works the way it does in most British sit-down restaurants. A few habits 
 - **Card and contactless** are standard in Brighton restaurants. Phone payments are widely accepted too.
 - **Check the bill before tipping.** Many UK restaurants add a discretionary service charge, usually shown as a separate line. If it's already there, you don't need to add more.
 - **If there's no service charge,** leaving around 10–12.5% for good table service is the normal custom. Tipping is never compulsory.
-- **Booking:** a small room in the Lanes can fill up on a Friday or Saturday evening. Check the restaurant's own channels for whether it takes reservations before you set out with a group.
+- **Booking:** tables can be booked on the restaurant's website and are held for 15 minutes. For six or more people you phone and leave a deposit, which comes off the bill.
 
 You usually ask for the bill rather than waiting for it. Catch your server's eye, or ask when they next come by. Lingering after your plates are cleared is perfectly normal.
 
 ## Before and after: the Lanes on foot
 
-Tofu Vegan Brighton is in the most walkable part of the city, so a meal fits easily into a half-day. Allow 60–90 minutes at the table. Then spend the rest of your time on foot:
+Tofu Vegan Brighton is in the most walkable part of the city, so a meal fits easily into a half-day. Allow up to two hours for the meal. Then spend the rest of your time on foot:
 
 - **The Royal Pavilion:** George IV's Indian-style palace with onion domes, about five minutes east past the Old Steine.
 - **Brighton Palace Pier and the seafront:** straight south, good for a walk along the shingle after an evening meal.
 - **North Laine:** across North Street, a grid of independent shops, record stores and cafés that suits a lunchtime visit.
 - **The Lanes themselves:** the jewellers and antique dealers that line the twittens around Meeting House Lane.
 
-Doing lunch? Come on a Monday, Wednesday or Sunday, then walk the Lanes while the shops are open. Doing dinner? Choose Thursday to Saturday for the latest kitchen.
+For lunch, eat first and walk the Lanes afterwards, while the shops are open. For dinner, do it the other way round.

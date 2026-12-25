@@ -1,73 +1,58 @@
 ---
 lang: es
 slug: el-nido-cadlao-lagoon
-srcHash: '9d2f0cffdb1a'
+srcHash: '82a152bb791b'
 title: 'Laguna de Cadlao: Guía de viaje de El Nido (4.8★)'
-description: 'La laguna de Cadlao es un tranquilo rincón de agua color jade escondido entre los acantilados de la isla Cadlao, al que solo se llega en barco desde el pueblo de El Nido. 4.8★ (232 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: La laguna de Cadlao es un tranquilo rincón de agua color jade escondido entre los acantilados de la isla Cadlao, al que solo se llega en barco desde el pueblo de El Nido. No forma parte de las rutas estándar de Island Hopping A-D, así que conviene ir en una banca privada o pedirle a un operador turístico que la incluya en el recorrido. Los fines de semana la laguna suele estar más tranquila de 7 h a 8 h y de 17 h a 19 h. Calcule medio día para la excursión completa, incluyendo el trayecto en barco y el tiempo de baño.
+description: 'La laguna de Cadlao es una ensenada entre acantilados en el lado oeste de la isla Cadlao, la isla grande que se ve frente al pueblo de El Nido. Es una parada habitual del Tour D; casi todos los barcos esperan en la boca y se entra en kayak o a nado. 4.8★ (232 reseñas): opiniones de los visitantes, horarios y consejos.'
+quickAnswer: La laguna de Cadlao es una ensenada entre acantilados en el lado oeste de la isla Cadlao, la isla grande que se ve frente al pueblo de El Nido. Es una parada habitual del Tour D, el mismo que visita Small Lagoon, así que no hace falta fletar un barco. Casi todos los barcos esperan en la boca y se entra remando o nadando por un agua clara y poco profunda en algunos tramos. La entrada puede estar picada; más adentro se calma.
 faq:
-  - q: ¿Cómo se llega a la laguna de Cadlao?
-    a: 'Solo en barco: hay que fletar una banca privada desde el pueblo de El Nido o la playa de Corong-Corong, o reservar un tour personalizado, ya que no está incluida en las rutas estándar del Island Hopping Tour A-D. El trayecto dura entre 20 y 30 minutos en cada dirección.'
+  - q: ¿Qué tour va a la laguna de Cadlao?
+    a: El Tour D, junto con Small Lagoon, Pasandigan Cove y playas como Paradise, Bukal, Ipil o Natnat. Antes estaba en el Tour C, así que las páginas antiguas pueden haber quedado desfasadas. Las paradas varían un poco según el operador; mire la lista antes de pagar.
   - q: ¿Hay que pagar entrada?
-    a: No existe una taquilla formal ni una tarifa fija; el costo queda incluido en lo que se negocie por el alquiler del barco o el tour privado.
-  - q: ¿Cuál es el mejor momento para evitar las multitudes?
-    a: Los fines de semana suele haber menos gente de 7 h a 8 h y de 17 h a 19 h, y más de 9 h a 12 h y de 14 h a 16 h. Entre semana, procure llegar antes de las 10 h, pues de 10 h a 11 h suele haber más visitantes. La mayoría de los barcos solo navegan de día.
-  - q: ¿Cuánto tiempo conviene reservar para la visita?
-    a: La mayoría de los visitantes pasa entre 30 y 60 minutos nadando y explorando la laguna, sin contar el tiempo de traslado; en total, hay que calcular una excursión de medio día de ida y vuelta desde el pueblo de El Nido.
+    a: Las tasas aparte que se publican para estos tours son las de Big Lagoon, Small Lagoon y Matinloc Shrine; para la laguna de Cadlao no figura ninguna. Sí hace falta la tasa de ecoturismo de El Nido, que vale para diez días, y efectivo si alquila un kayak.
+  - q: ¿Entra el barco en la laguna?
+    a: Normalmente no. Solo entran barcas pequeñas y kayaks, así que los barcos de los tours esperan fuera. Justo en la entrada puede haber olas fuertes; si no se siente seguro, deje que el guía lleve el kayak hasta que el agua se calme.
+  - q: ¿Cuánto tiempo se pasa allí?
+    a: Es una de las cuatro o cinco paradas de un tour de un día, así que cuente con un rato de kayak y un baño corto. Si quiere más tiempo, con un barco privado usted decide el orden y el ritmo.
   - q: ¿Qué hay que llevar?
-    a: Protector solar biodegradable aplicado antes de subir al barco, calzado acuático para trepar sobre las rocas, una bolsa impermeable para los aparatos electrónicos, y agua y snacks propios, ya que en la laguna no hay instalaciones ni vendedores.
+    a: Calzado de agua, bolsa estanca, agua para beber y el protector solar ya puesto antes de embarcar. El barco pone los chalecos y el almuerzo, y en la laguna no hay nada que comprar.
 ---
 
 ## Por qué ir
 
-La isla Cadlao domina el paisaje que se ve desde las playas de El Nido, pero casi nadie se detiene en su laguna. Ahí radica su encanto.
+Cadlao es la isla grande que se tiene delante todo el día desde la playa de El Nido. La laguna está en su lado oeste: una ensenada con unos cuantos islotes de roca y acantilados de caliza a ambos lados.
 
-El agua se cuela por un estrecho corte entre paredes de piedra caliza, y su color cambia de turquesa en la entrada a un jade profundo hacia el interior, donde los acantilados bloquean la luz directa del sol. Las sombras de los peces se deslizan sobre el fondo arenoso. No hay muelle, ni vendedores, ni fila de lanchas turísticas peleando por la mejor foto: solo roca, agua y, de vez en cuando, algún vencejo que se lanza hacia una grieta en lo alto.
+El agua va del aguamarina pálido al turquesa y es tan clara que se ve el fondo. En algunas partes se hace pie.
 
-Al tratarse de un lugar poco conocido, aquí se puede disfrutar del célebre paisaje de El Nido sin la multitud que suele concentrarse en la Laguna Grande y la Laguna Pequeña de la bahía de Bacuit.
+Los barcos de los tours llegan todos los días, así que no espere un lugar secreto. Pero los grupos van y vienen, y hay visitantes que entraron en kayak a la hora del almuerzo y cuentan que la tuvieron para ellos solos durante un cuarto de hora.
 
 ## Cómo llegar
 
-La laguna de Cadlao se encuentra en el lado occidental de la isla Cadlao, a un corto trayecto en barco desde el pueblo de El Nido. No hay acceso por carretera: este es un territorio exclusivamente marítimo, al que no llega ningún jeepney ni tricycle público.
+La laguna está en el **Tour D**, una de las cuatro rutas habituales por las islas de El Nido. El mismo barco suele parar en Small Lagoon, en Pasandigan Cove y en dos o tres playas: Paradise, Bukal, Ipil o Natnat.
 
-Estas son las opciones:
+Los barcos salen de la playa del pueblo hacia las 9am y vuelven entre las 4pm y las 5pm, con el almuerzo incluido. Se sube a bordo desde el agua.
 
-- Fletar una banca privada desde la playa del pueblo de El Nido o desde Corong-Corong, pidiéndole expresamente al lanchero que lleve a la laguna de Cadlao (no figura en las rutas estándar identificadas por letras).
-- Reservar un tour personalizado o "especial" a través de un operador local, ya que la mayoría de los Island Hopping Tours A a D la omiten por completo.
-- Combinarla con la visita a otras calas de la isla Cadlao, si el lanchero conoce bien la costa.
+La otra opción es un barco privado. Cuesta más, pero usted elige el orden de las paradas y puede quedarse más tiempo.
 
-El trayecto en barco desde el pueblo dura, en cada dirección, entre 20 y 30 minutos aproximadamente, según las condiciones del mar.
+## En el agua
 
-## Qué ver y hacer
+Casi todos los barcos esperan en la entrada, porque solo pasan barcas pequeñas y kayaks. Ese primer tramo puede estar movido cuando hay oleaje. Un poco más adentro la corriente afloja y ya se puede bajar del kayak y nadar.
 
-Al llegar, lo mejor es apagar el motor y nadar. La laguna es lo bastante estrecha como para cruzarla a nado de un extremo a otro en pocos minutos, pero el verdadero atractivo son sus paredes.
-
-El karst de piedra caliza se eleva directamente desde el agua, con vetas grises y rojizas, y bolsones de vegetación aferrados a las cornisas. El buceo de superficie aquí es más bien casual, sin pretensión de gran destino arrecifal: se puede esperar buena visibilidad y pequeños peces de arrecife, más que jardines de coral espectaculares.
-
-Conviene llevar:
-
-- Protector solar biodegradable (hay que aplicarlo antes de salir de la orilla, ya que no hay sombra una vez dentro del agua).
-- Calzado acuático, por si se planea trepar a alguna cornisa rocosa.
-- Una bolsa impermeable para el teléfono, ya que no hay dónde dejar las pertenencias.
-
-La mayoría de los visitantes pasa entre 30 y 60 minutos aquí antes de continuar hacia otra parada en la isla Cadlao o regresar al pueblo.
+Cuidado con la roca afilada junto a las paredes, y no pise el coral.
 
 ## Cuándo ir
 
-La laguna permanece abierta las 24 horas, pero los barcos solo operan durante el día, así que en la práctica elegir el horario significa escoger bien el momento dentro de esa franja.
+Más o menos de noviembre a mayo es la época más seca y tranquila. De junio a octubre se sale cuando el mar lo permite.
 
-Entre semana suele haber más tranquilidad en general, con menos barcos que hacen el trayecto. Los fines de semana, el tráfico de embarcaciones aumenta a medida que más visitantes salen a pasar el día.
+El Tour D no abandona la bahía de Bacuit, así que funciona más días que el Tour C, el primero que se cancela cuando sube el oleaje.
 
-De ser posible, conviene salir temprano por la mañana, antes de la avalancha de las 9 h y antes de que el sol suba lo suficiente como para apagar el contraste de colores en el agua.
+Si solo tiene un día, lo que se suele aconsejar es el Tour A, por Big Lagoon. Con dos días, el A y el D juntos cubren las cuatro lagunas más conocidas.
 
-## Cómo visitarla como un local
+## Qué llevar
 
-Aquí no hay taquilla, ni tarifa fija, ni horario establecido: todo depende de lo que se acuerde con el lanchero, así que conviene negociar el precio y la ruta antes de zarpar.
+- **Efectivo:** para la tasa de ecoturismo si aún no la ha pagado, el kayak y una propina para la tripulación.
+- **Calzado de agua:** se embarca desde el agua y la roca corta.
+- **Bolsa estanca:** para el teléfono cuando vaya en kayak.
+- **Agua para beber y sombrero:** en las paradas casi no hay sombra.
 
-- **Pídala por su nombre.** La laguna de Cadlao no forma parte de los paquetes turísticos estándar, así que hay que mencionarla claramente al reservar, o el guía podría llevarlo por defecto a las lagunas más concurridas de la bahía de Bacuit.
-- **Pague en efectivo.** Los alquileres de barco y cualquier honorario informal de guía se cobran en pesos filipinos, no con tarjeta ni pago móvil.
-- **Salga temprano.** Los pescadores locales y quienes transportan suministros alrededor de la isla Cadlao suelen estar activos al amanecer; el tráfico de embarcaciones aumenta a media mañana.
-- **No espere instalaciones.** No hay baños, ni puestos de comida, ni caseta de guardaparques, así que hay que llevar agua y snacks desde el pueblo.
-- **Respete el silencio del lugar.** Como muy pocos grupos turísticos se detienen aquí, los parlantes a alto volumen o los grupos numerosos resultan más intrusivos que en un sitio más concurrido.
-
-El error más común entre los visitantes es suponer que cualquier tour en barco por El Nido incluye automáticamente esta laguna. No es así: hay que pedirla específicamente, lo ideal es hacerlo al reservar o la noche anterior.
+Llévese la basura de vuelta al pueblo.

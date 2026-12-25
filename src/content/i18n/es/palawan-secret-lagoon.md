@@ -1,51 +1,59 @@
 ---
 lang: es
 slug: palawan-secret-lagoon
-srcHash: '61c478f755d9'
+srcHash: '50e172bae330'
 title: 'Laguna Secreta: Guía de viaje de Palawan'
-description: La Laguna Secreta es una piscina diminuta escondida en una cueva cerca del pueblo de El Nido, a la que se accede agachándose por una abertura baja de piedra caliza (a veces solo se puede pasar nadando).
-quickAnswer: La Laguna Secreta es una piscina diminuta escondida en una cueva cerca del pueblo de El Nido, a la que se accede agachándose por una abertura baja de piedra caliza (a veces solo se puede pasar nadando, según la marea) hacia una cuenca quieta de color verde jade rodeada de acantilados. Está incluida en la mayoría de los itinerarios del "Tour A" de island-hopping de El Nido, así que conviene ir temprano o buscar un acceso privado/terrestre si se quiere tranquilidad — más de 1.382 visitantes la han calificado con 4.4, y lo mejor es considerarla una parada de 20-30 minutos en lugar de un día completo de playa.
+description: La Laguna Secreta es una pequeña poza cerrada por acantilados en la isla de Miniloc, frente a El Nido, a la que se entra por un agujero en la roca junto a una playita. Es una parada corta del Tour A y se pasa mejor con marea baja.
+quickAnswer: 'La Laguna Secreta (Secret Lagoon) es una pequeña poza cerrada por acantilados en la isla de Miniloc, frente a El Nido. Se llega con el Tour A y se entra por un agujero en la roca, junto a una playita. Con marea baja se pasa andando por el agua; si está alta o hay olas, puede que haya que nadar, con los guías ayudando a ambos lados. Es una parada corta: vaya por el lugar, no por un baño largo, y lleve calzado de agua.'
 faq:
   - q: ¿Cómo se entra a la Laguna Secreta?
-    a: Solo se puede entrar nadando a través de una abertura estrecha y parcialmente sumergida en el acantilado de piedra caliza; no hay sendero a pie ni entrada terrestre. La tripulación del bote te dirá si la marea permite el paso ese día.
-  - q: ¿Está incluida la Laguna Secreta en los tours de island-hopping de El Nido?
-    a: Sí, normalmente es una de las cuatro o cinco paradas del circuito estándar en bote 'Tour A', junto con Big Lagoon, Small Lagoon y Shimizu Island, reservable a través de resorts u operadores turísticos en el pueblo de El Nido.
-  - q: ¿Cuánto tiempo se pasa en la Laguna Secreta?
-    a: La mayoría de las visitas duran entre 20 y 30 minutos, ya que es una piscina pequeña y cerrada en lugar de una playa para quedarse; los grupos van rotando debido a la estrecha entrada de la cueva.
-  - q: ¿Cuál es el mejor momento para visitar y evitar las multitudes?
-    a: Reserva la primera salida del tour matutino desde El Nido; la laguna se vuelve más concurrida a medida que llegan más botes a media mañana y hasta el mediodía.
-  - q: ¿Cuál es la mejor temporada para visitar?
-    a: De noviembre a mayo (temporada seca) ofrece mares más calmados y una entrada nadando más confiable; las condiciones más húmedas y agitadas de junio a octubre a veces obligan a los operadores a saltarse esta parada por completo.
+    a: Por una pequeña abertura del acantilado, al lado de la playa donde paran los barcos. Con marea baja se pasa andando por el agua y agachándose. Con marea alta u oleaje puede que haya que nadar, y los guías ayudan desde los dos lados. En la entrada hay roca y coral afilados sea cual sea la marea.
+  - q: ¿En qué tour de El Nido está?
+    a: 'En el Tour A, con Big Lagoon, la isla Shimizu y la playa Seven Commandos. Small Lagoon ya no forma parte de esa ruta: pasó al Tour D a finales de 2018.'
+  - q: ¿Cuánto tiempo se pasa allí?
+    a: Poco. La poza es pequeña y los grupos entran uno tras otro, así que se entra, se mira hacia arriba el círculo de roca y el trozo de cielo, se hacen unas fotos y se deja sitio al siguiente barco.
+  - q: ¿Es lo mismo la Laguna Secreta que Secret Beach?
+    a: No. La Laguna Secreta está en la isla de Miniloc y corresponde al Tour A. Secret Beach está en la isla de Matinloc, más lejos, y corresponde al Tour C.
+  - q: ¿Cuál es la mejor época para ir?
+    a: Más o menos de noviembre a mayo, cuando llueve menos y el mar está más tranquilo. De junio a octubre el oleaje puede complicar el paso, y la tripulación decide cada día si para.
 ---
 
 ## Por qué ir
 
-No se ve la Laguna Secreta hasta que casi estás dentro de ella. El bote apaga el motor frente a una pared de piedra caliza gris que, vista desde el agua, parece incapaz de esconder nada. Entonces el guía señala una abertura apenas más ancha que una puerta, medio sumergida, y te dice que nades a través de ella. Al otro lado, el ruido de los motores fuera de borda desaparece y flotas en una hondonada de roca en forma de cuenco, con el agua de un verde plano y cristalino porque casi no entra viento aquí dentro.
+Desde el barco se ve una playita bajo una pared gris de caliza, y ninguna laguna. De pronto alguien camina hacia el acantilado y desaparece. Se entra por un agujero en la roca, no por la playa, y detrás hay una poza con paredes verticales y un trozo de cielo encima.
 
-Enredaderas y karst calizo raquítico cuelgan sobre el borde. Más que una laguna, es una habitación secreta que resulta estar llena de agua de mar, y esa sensación de haberse colado por una grieta de la isla es todo el atractivo.
+Es diminuta, y ahí están su encanto y su pega. Un estudio de 2022 para el Banco Asiático de Desarrollo calculó que esta laguna puede recibir sin daño a 186 bañistas al día; para Big Lagoon la cifra era de 727. En un tour normal la compartirá con otros grupos.
 
 ## Cómo llegar
 
-La Laguna Secreta se encuentra en la costa caliza cerca del pueblo de El Nido, dentro del circuito estándar en bote "Tour A" que la mayoría de los viajeros reserva a través de su resort, un operador turístico frente a la playa, o directamente en la oficina de turismo de El Nido junto al malecón. No se llega en coche: el acceso es estrictamente en bote, generalmente una banca tradicional con balancines que sale desde la playa del pueblo de El Nido o desde Corong-Corong.
+La Laguna Secreta está en la isla de Miniloc, en la bahía de Bacuit, y solo se llega en barco. Es una parada habitual del **Tour A**, junto con Big Lagoon, la isla Shimizu y la playa Seven Commandos.
 
-La laguna se agrupa en los itinerarios junto con Big Lagoon, Small Lagoon, Shimizu Island y Seven Commandos Beach, así que espera que sea una parada entre cuatro o cinco en una excursión de día completo. La boca de la cueva solo es transitable en ciertos niveles de marea: con marea baja puede que tengas que agacharte o sumergirte brevemente para pasar, y con marea muy alta, a veces la tripulación decide que las condiciones no son seguras para entrar, así que hay un elemento real de suerte en si logras entrar o no un día determinado.
+Las páginas antiguas incluyen Small Lagoon en el mismo tour. Esa laguna pasó al Tour D a finales de 2018, y los tours en grupo ya no combinan las dos.
 
-## Qué ver y hacer
+Los barcos salen de la playa del pueblo de El Nido hacia las 9am y vuelven entre las 4pm y las 5pm, con el almuerzo incluido. De los cuatro tours por las islas, el A es el que mejor aguanta el tiempo regular.
 
-Una vez dentro, no hay mucho "que hacer" en el sentido de actividad: no se necesita equipo de esnórquel, ya que el atractivo es la quietud cerrada entre acantilados y no la vida de arrecife. Puedes flotar, tumbarte de espaldas y mirar directamente hacia el anillo de roca y cielo sobre ti, o simplemente sentarte en la boca de la cueva y observar cómo cada nuevo grupo de visitantes se sumerge bajo la abertura, uno por uno.
+## El paso por la roca
 
-Como la entrada es estrecha, los grupos entran escalonados, así que incluso en un día concurrido normalmente tendrás unos minutos en los que solo estará tu grupo dentro. La mayoría de la gente pasa entre veinte y treinta minutos aquí antes de que el guía llame a todos de vuelta afuera; es una parada breve y espectacular, no una playa para relajarse.
+Cómo se entra depende del agua. Con marea baja se camina hasta la abertura, se agacha uno y pasa. Con la marea más alta o algo de oleaje se nada, y los guías se colocan a los dos lados para dirigir a la gente.
+
+Dos cosas que conviene saber antes:
+
+- **La roca corta,** y el coral de alrededor también. Lleve calzado de agua y cuidado con las manos y las rodillas.
+- **Se sale por el mismo sitio.** Si el oleaje va a más, no sea el último en entrar.
+
+Si no nada con soltura, dígaselo a la tripulación antes de bajar del barco y no se quite el chaleco.
 
 ## Cuándo ir
 
-Las mañanas, idealmente las primeras salidas de tour desde El Nido, ofrecen agua más calmada y una luz más suave que entra por la abertura de la roca, antes de que el sol del mediodía la convierta en un resplandor intenso y la laguna se llene con toda la tanda de botes turísticos del día. La temporada seca de El Nido, aproximadamente de noviembre a mayo, ofrece las condiciones de agua en calma más confiables para la entrada nadando; durante los meses más húmedos (junio a octubre), el oleaje y la lluvia pueden dificultar la boca de la cueva o forzar a los operadores a saltarse esta parada.
+Lo más fácil es un día tranquilo con marea baja. Pregunte por la mañana a la tripulación cómo está la marea y si cuentan con parar aquí.
 
-Como también depende de la marea además del clima, pregúntale a tu botero antes de salir de la playa si la Laguna Secreta está en la ruta del día; los operadores a veces la cambian si las condiciones no son las adecuadas.
+Los meses más secos, más o menos de noviembre a mayo, son los de mejores probabilidades. De junio a octubre la parada se suprime más a menudo.
 
-## Cómo visitarla como un local
+Todos los del Tour A pasan por aquí, así que ayuda ir en un barco que salga temprano.
 
-La Laguna Secreta es genuinamente conocida. Es un punto fijo del circuito turístico estándar, no un hallazgo oculto, así que no esperes tenerla para ti solo. La jugada más inteligente es reservar el horario matutino más temprano posible, antes de que la ola de botes de media mañana converja aquí más o menos a la misma hora. Paga directamente a tu operador turístico por el paquete (el efectivo es lo habitual en El Nido, y las pequeñas propinas para la tripulación del bote son costumbre pero no obligatorias), y recuerda que El Nido cobra una tarifa aparte de desarrollo ecoturístico que se recauda al llegar al pueblo, la cual cubre el acceso a sitios protegidos como este; guarda el recibo, ya que puede ser revisado.
+## Datos prácticos
 
-Usa traje de baño debajo de la ropa y protector solar respetuoso con los arrecifes, ya que entrarás y saldrás del agua repetidamente a lo largo de las paradas del día. El error que cometen la mayoría de los primerizos es tratar esto como un destino para nadar y llevar equipo de esnórquel o flotadores; no hay nada que ver bajo el agua, y el equipo simplemente estorba en la entrada estrecha.
-
-Viaja ligero a través de la boca de la cueva, y deja que la tripulación del bote guíe el momento de tu nado; ellos conocen la marea mejor que cualquier horario.
+- **Tasas:** El Nido cobra una tasa de ecoturismo que vale para diez días. Guarde el recibo, porque pueden pedírselo. Big Lagoon, en el mismo tour, tiene su propia tasa. Todo se paga en efectivo.
+- **Aletas y flotadores:** déjelos en el barco. En el paso solo estorban.
+- **Teléfono:** en una funda impermeable, porque va a meterse en el agua.
+- **Nombres:** Secret Beach es otro sitio, del Tour C. Si reserva por el nombre, fíjese en la letra.

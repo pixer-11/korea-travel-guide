@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: phong-nha-phong-nha-cave
-srcHash: '1032d0b0bb86'
+srcHash: 'd78495a63dd8'
 title: 'Cueva de Phong Nha: Guía de viaje (4.7★)'
 description: 'La Cueva de Phong Nha es la cueva turística dentro del Parque Nacional Phong Nha-Ke Bang, a la que se llega tras un breve paseo en barca por el río Son desde el pueblo de Phong Nha. 4.7★ (2.981 opiniones): qué dicen los visitantes, horarios y consejos.'
-quickAnswer: 'La Cueva de Phong Nha es la cueva turística dentro del Parque Nacional Phong Nha-Ke Bang, a la que se llega tras un breve paseo en barca por el río Son desde el pueblo de Phong Nha. Reserva medio día: ida en barca, aproximadamente una hora recorriendo y vadeando las cámaras iluminadas de la cueva, y luego el regreso. Ve a primera hora de la mañana en días de semana para evitar las multitudes de autobuses turísticos que se acumulan a media mañana.'
+quickAnswer: 'La Cueva de Phong Nha es la cueva turística dentro del Parque Nacional Phong Nha-Ke Bang, a la que se llega tras un breve paseo en barca por el río Son desde el pueblo de Phong Nha. Reserva medio día: la ida en barca, aproximadamente una hora en las cámaras iluminadas, primero a bordo y luego a pie por un sendero llano, y el regreso. Ve a primera hora de la mañana en días de semana para evitar las multitudes de autobuses turísticos que se acumulan a media mañana.'
 faq:
   - q: ¿Cómo se llega a la Cueva de Phong Nha?
     a: 'Toma una barca desde el muelle del pueblo de Phong Nha, río arriba por el río Son: un trayecto de unos 30 minutos hasta la entrada de la cueva. La mayoría de los viajeros se alojan en el pueblo de Phong Nha, al que se llega por carretera desde Đồng Hới, la ciudad más cercana con aeropuerto y estación de tren.'
@@ -15,7 +15,7 @@ faq:
   - q: ¿Merece la pena visitar la Cueva de Phong Nha en comparación con la Cueva del Paraíso?
     a: 'Son experiencias diferentes: Phong Nha es una cueva fluvial a la que se entra en barca, mientras que la Cueva del Paraíso es una cueva seca que se recorre a pie. Muchos visitantes hacen ambas en un mismo viaje, ya que están a unos 30 minutos de distancia entre sí.'
   - q: ¿Necesito reservar una barca con antelación?
-    a: Normalmente es posible conseguir una barca al llegar al muelle, con un precio por barca y no por persona, así que conviene juntarse con otros viajeros para compartir el costo.
+    a: 'Normalmente no. Se paga en efectivo en el embarcadero del pueblo de Phong Nha: una entrada por persona y, aparte, una barca, que se alquila entera y lleva hasta 12 pasajeros. Si viajas solo o en pareja, pregunta en la taquilla si puedes unirte a otro grupo. Las barcas salen más o menos desde las 8am y las últimas parten a media tarde.'
 ---
 
 ## Por qué ir
@@ -39,13 +39,13 @@ La barca apaga el motor al acercarse a la entrada, y el barquero pasa a remar. E
 
 Focos de colores iluminan formaciones con nombres como el León, la Corte Real y el Buda, estalactitas y estalagmitas formadas a lo largo de cientos de milenios. Alrededor de 1.500 metros de la cueva están abiertos a las barcas y pasarelas.
 
-A mitad del recorrido, se desembarca y se camina sobre una plataforma de madera a través de cámaras más secas antes de volver a subir a la barca. Todo el tramo subterráneo dura aproximadamente una hora, desde la boca de la cueva hasta la salida.
+A mitad del recorrido se baja a una orilla de arena dentro de la cueva y se camina entre las columnas por un sendero llano e iluminado, antes de volver a subir a la barca. Todo el tramo subterráneo dura aproximadamente una hora, desde la boca de la cueva hasta la salida.
 
 Lleva una chaqueta ligera: el interior de la cueva se mantiene notablemente más fresco y húmedo que el aire tropical del exterior.
 
 ## Cuándo ir
 
-Procura ir en la estación seca, aproximadamente de febrero a agosto, cuando el nivel del río es bajo y la cueva permanece totalmente accesible. Las fuertes lluvias de septiembre a noviembre pueden elevar el nivel del agua lo suficiente como para acortar o cerrar la ruta.
+Procura ir en la estación seca, aproximadamente de febrero a agosto, cuando el nivel del río es bajo y la cueva permanece totalmente accesible. Tras lluvias fuertes, el río puede crecer hasta cubrir la boca de la cueva, y entonces no entra ninguna barca. Ocurre sobre todo entre octubre y diciembre.
 
 Las salidas de primera hora de la mañana, antes de que lleguen los grandes grupos turísticos desde Đồng Hới y Hue, significan un paseo en barca más tranquilo y menos ruido dentro de la cueva. El sol de mediodía sobre el río también es intenso, así que la mañana resulta más cómoda independientemente de las multitudes.
 
@@ -54,9 +54,9 @@ Las salidas de primera hora de la mañana, antes de que lleguen los grandes grup
 La Cueva de Phong Nha está bien establecida en el circuito turístico, así que no esperes encontrar un secreto tranquilo: planea en función de las multitudes en lugar de esperar evitarlas por completo.
 
 - Llega al muelle tan pronto como operen las barcas, idealmente antes de media mañana, cuando los grupos de autobuses de Hue y Đồng Hới empiezan a llenar la cola.
-- Las barcas suelen cobrarse por barca y no por persona, así que únete a otros viajeros para compartir el costo.
+- Se paga una entrada por persona y, aparte, la barca entera, con sitio para 12. Únete a otros viajeros para compartir el costo.
 - Paga en dong vietnamita; las pequeñas taquillas junto al río rara vez aceptan tarjeta, así que lleva efectivo.
-- Usa sandalias o calzado que no te importe mojar: en parte del recorrido tendrás que vadear o caminar sobre plataformas húmedas.
+- Lleva calzado que agarre, mejor que unas chanclas: se baja de la barca sobre arena y luego se camina un rato por un sendero llano.
 - Baja la voz una vez dentro. El sonido se propaga enormemente en las cámaras principales, y la calma de la cueva es parte de la experiencia.
 - No toques las formaciones. Los aceites de la piel decoloran estalactitas que se han estado formando desde antes de que existiera el ser humano.
 - Si quieres evitar tantas barcas alrededor, pregunta por combinar la Cueva de Phong Nha con una visita adicional a la Cueva del Paraíso o a la Cueva Oscura (Dark Cave) más tarde en el día, una vez que haya pasado el ajetreo matutino en Phong Nha.
@@ -65,4 +65,4 @@ La Cueva de Phong Nha está bien establecida en el circuito turístico, así que
 
 El propio pueblo de Phong Nha es pequeño y se puede recorrer a pie, con cafés junto al río y hospedajes pensados para viajeros que pasan por el parque nacional.
 
-La Cueva del Paraíso (Paradise Cave), una cueva seca con cámaras iluminadas de forma espectacular, se encuentra a unos 30 minutos en coche y combina de forma natural con una mañana en la Cueva de Phong Nha. La Cueva Oscura (Dark Cave), conocida por sus baños de barro y tirolinas, es otra popular excursión de medio día para un itinerario más largo por el parque nacional.
+Lo más cercano es la cueva de Tien Son, un poco más allá en barca, con entrada propia y una media hora a pie. La Cueva del Paraíso (Paradise Cave), una cueva seca con cámaras iluminadas de forma espectacular, se encuentra a unos 30 minutos en coche y combina de forma natural con una mañana en la Cueva de Phong Nha. La Cueva Oscura (Dark Cave), conocida por sus baños de barro y tirolinas, es otra popular excursión de medio día para un itinerario más largo por el parque nacional.

@@ -1,6 +1,6 @@
 ---
 title: 'Taraw Cliff: El Nido Travel Guide (4.5★)'
-description: Taraw Cliff is El Nido's limestone karst climb rising straight out of Buena Suerte, best tackled at sunrise or mid-morning before the heat and haze set in. 4.5★ (371 reviews). What visitors say, hours, and tips.
+description: Taraw Cliff is the grey limestone wall that rises straight behind El Nido town. The way up for visitors is the Canopy Walk, a guided route with harness and helmet to a view deck partway up; the scramble to the peak is closed after serious falls. 4.5★ (371 reviews). What visitors say, hours, and tips.
 country: Philippines
 region: El Nido
 category: attraction
@@ -11,108 +11,82 @@ heroImage:
   credit: 'Photo: David Stanley from Nanaimo, Canada / Wikimedia Commons (CC BY 2.0)'
   license: wikimedia
   source: 'https://commons.wikimedia.org/wiki/File:Taraw_Cliff,_El_Nido.jpg'
-gallery: []
+gallery:
+  - url: https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/El_Nido_Town_Beach.jpg/1920px-El_Nido_Town_Beach.jpg
+    credit: 'Photo: Micluna / Wikimedia Commons (CC BY-SA 4.0)'
+    license: wikimedia
+    source: https://commons.wikimedia.org/wiki/File:El_Nido_Town_Beach.jpg
+  - url: https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Cadlao_Island_view_from_Canopy_Walk.jpg/1920px-Cadlao_Island_view_from_Canopy_Walk.jpg
+    credit: 'Photo: Micluna / Wikimedia Commons (CC BY-SA 4.0)'
+    license: wikimedia
+    source: https://commons.wikimedia.org/wiki/File:Cadlao_Island_view_from_Canopy_Walk.jpg
 place:
   id: ChIJ0SnmgRZVtjMR0yJFmVGxPbQ
   name: Taraw Cliff
-  address: '59HQ+JGQ, Buena Suerte Pob. (Barangay 2), El Nido, Palawan, Philippines'
+  address: 59HQ+JGQ, Buena Suerte Pob. (Barangay 2), El Nido, Palawan, Philippines
   rating: 4.5
   userRatingsTotal: 371
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=12987731864428290771&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=12987731864428290771&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 11.1790798
   lng: 119.38886289999999
-  openingHours:
-    - 'Monday: Open 24 hours'
-    - 'Tuesday: Open 24 hours'
-    - 'Wednesday: Open 24 hours'
-    - 'Thursday: Open 24 hours'
-    - 'Friday: Open 24 hours'
-    - 'Saturday: Open 24 hours'
-    - 'Sunday: Open 24 hours'
-  busyness:
-    updated: 2026-08-10T00:00:00.000Z
-    weekdayBusy:
-      - 18
-      - 19
-      - 20
-      - 21
-      - 22
-    weekendBusy:
-      - 16
-      - 17
-      - 18
-      - 19
-      - 20
-      - 21
-      - 22
-    venueId: ven_5162507847566d464a7930524d6a74565a52676d6e53304a496843
+  hoursOmitted: the cliff itself has no gate; the Canopy Walk starts groups in two daily sessions, given in the text
 tags:
   - el nido
   - top attraction
-quickAnswer: >-
-  Taraw Cliff is El Nido's limestone karst climb rising straight out of Buena
-  Suerte, best tackled at sunrise or mid-morning before the heat and haze set
-  in. Expect a steep 30–45 minute scramble with ropes, a suspension bridge, and
-  a canopy walk before the summit view opens over the bay. It's open 24 hours
-  with no gate, but weekend afternoons (4pm–11pm) draw the most foot traffic, so
-  aim earlier in the day.
+quickAnswer: 'Taraw Cliff is the grey limestone wall right behind El Nido town, and the safe way up is the Canopy Walk: a guided route on fixed steel cables, with harness and helmet, to a view deck over the rooftops and Bacuit Bay. Groups set off from Rizal Street from 8am to 11:30am and from 1pm to 4:30pm, and the visit takes 30 to 60 minutes. The old scramble to the peak is closed after serious falls, so turn it down if someone in town offers it.'
 faq:
-  - q: How long does the Taraw Cliff hike take?
-    a: Around 30–45 minutes up, and a similar time back down. Budget 1.5–2 hours total including time at the summit.
-  - q: Is there an entrance fee?
-    a: No official fee or ticket booth as of now. It's a public trail. If a local guide leads you, tipping is customary.
-  - q: When is the quietest time to visit?
-    a: Weekday mornings are calmest. Avoid weekend afternoons between 4pm and 11pm, when foot traffic peaks.
-  - q: Do I need a guide?
-    a: Not strictly, but the trail is unmarked in places and steep enough that a local guide adds safety and context, especially for a sunrise climb.
-  - q: Is it safe for kids or people afraid of heights?
-    a: The climb involves rope-assisted scrambling, a suspension bridge, and an unfenced summit ledge, better suited to older kids and confident hikers than young children or anyone uneasy with exposed heights.
+  - q: Can you still climb Taraw Cliff to the top?
+    a: No. The scramble to the peak has been closed since a run of serious falls, and in 2019 the regional environment office stated that no operator or guide was authorised to sell it. A few guides still take people up before dawn on the quiet, but there are no ropes and no rails on that route. The Canopy Walk is the way up that is open to visitors.
+  - q: What is the El Nido Canopy Walk?
+    a: 'A via ferrata on the lower part of Taraw Cliff: steel steps and cables fixed to the rock, a hanging bridge and a view deck. You wear a harness and helmet and go with a guide, all included in the ticket. The longer circuit adds the Dreamcatcher, a set of large rope nets you cross while clipped in.'
+  - q: How long does it take, and do I need to book?
+    a: 'Allow 30 to 45 minutes for the half circuit to the view deck and 45 to 60 minutes for the full one with the nets, including getting the gear on. There''s no need to book: you pay in cash at the office on Rizal Street, and a small entrance fee is collected separately on the way up.'
+  - q: When does the Canopy Walk run?
+    a: Groups start between 8am and 11:30am and again between 1pm and 4:30pm, every day (as of late 2026). Some booking sites give 3pm as the last admission, so aim to be there by early afternoon. The first start is too late for sunrise, and the walk can pause in rain or strong wind.
+  - q: Is it suitable for children or people afraid of heights?
+    a: You don't need climbing experience, but the steps are steep and even the short circuit crosses a hanging bridge. The waiver has you confirm that you have no heart condition or high blood pressure and that you aren't pregnant. Sources disagree about a minimum height, so with young children ask at the office first.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-03'
+updatedDate: '2026-12-26'
 ---
-## Why climb Taraw Cliff
+## What it is
 
-You see it before you see anything else in El Nido: a jagged wall of grey limestone shooting up behind the rooftops of Buena Suerte. It looks improbable, almost theatrical, and that first glimpse is what pulls most people toward the trailhead.
+You see Taraw before anything else in El Nido: a jagged grey wall of limestone standing directly behind the market and the tin roofs of Buena Suerte. It's also the one big outing here that needs no boat, which makes it handy for the afternoon you arrive, a rest day between island tours or the morning before a flight.
 
-Unlike El Nido's boat tours, this view costs nothing but sweat. No entrance fee, no ticket booth, just a dirt path that starts climbing almost immediately.
+The name covers two very different things. One is the Canopy Walk, a guided route on steel cables that ends at a view deck partway up. The other is the bare rock scramble to the peak, and that one is closed.
 
-## Getting there and the climb itself
+## The Canopy Walk
 
-The trailhead sits in Barangay 2, a short walk from El Nido town proper. Most guesthouses are 10-15 minutes away on foot. Ask locally for the "Taraw Cliff trail" and you'll be pointed toward Buena Suerte.
+El Nido Via Ferrata runs the route. You pay at the office on Rizal Street, sign a waiver and are fitted with a harness and helmet. Then a guide leads the group up steep steel steps and across a hanging bridge to the deck.
 
-The route itself is short in distance but relentless in gradient. You're on loose rock and packed dirt almost the whole way, hauling yourself up with fixed ropes bolted into the cliff face.
+There are two versions:
 
-Midway you cross a wobbling suspension bridge strung between outcrops, then a canopy walkway threaded through dry forest. Both are somewhat rickety, part of the appeal, and neither takes long to cross.
+- **Half circuit:** up to the view deck and back, 30 to 45 minutes including the gear.
+- **Full circuit:** the same plus the Dreamcatcher, large rope nets you walk across while clipped to a line, 45 to 60 minutes.
 
-Most people reach the top in 30 to 45 minutes. Coming down takes almost as long, since the same loose gravel that slows your ascent makes descent just as careful.
+From the deck you look over the roofs of the town to Bacuit Bay, with the tour boats at anchor and the bulk of Cadlao Island on the far side.
 
-## What you see from the top
+## Why the peak is off limits
 
-The summit is a bare rock ledge, not a platform, and it's smaller than the photos suggest. From it you get a full sweep of El Nido Bay: the limestone islets scattered offshore, longtail boats crawling toward the lagoons, and the town laid out in a grid of tin roofs below.
+Older travel pages still describe a free public trail to the top. There isn't one. The route to the peak is an unroped scramble over limestone with edges sharp enough to cut, usually started in the dark to catch the sunrise.
 
-On a clear morning the water shifts through bands of turquoise and navy as the light changes. Haze builds through the day, so the crispest views belong to whoever gets up there first.
+After serious falls, the regional environment office stated in 2019 that no operator or guide was authorised to sell the climb, and asked the village to keep people off it. In 2026 local guides said it was no longer offered.
 
-There's no railing at the top edge. Footing is uneven rock, so this isn't a spot for flip-flops or for anyone uneasy with heights and drop-offs.
+You may still hear the offer in town, often for a 5am start. Say no. There is no rail, no fixed rope and nothing to stop a slip.
 
 ## When to go
 
-Sunrise climbers get the coolest air and the clearest light, though it means navigating ropes and loose rock in near-darkness with a headlamp. Mid-morning, once the sun is up but before peak heat, is the easier compromise.
+Groups start between 8am and 11:30am and between 1pm and 4:30pm, with a lunch break in between. That was the timetable in late 2026. Because some booking sites stop admission at 3pm, don't leave it to the end of the day.
 
-Weekend evenings are when this area sees the most foot traffic in and around El Nido, so if you want the trail and summit to yourself, avoid that window. A weekday morning is your quietest bet.
+Midday is the hottest time to be on the rock, so the first groups of the morning have it best. In rain or strong wind the walk may be paused; ask at the office before you pay.
 
-Because the site has no gate and no posted hours, it's genuinely open around the clock. Climbing after dark isn't advisable given the terrain, headlamp or not.
+For the sunset, try Las Cabanas beach south of town. It faces west and there's no charge to be there.
 
-## How to visit like a local
+## Before you go
 
-Taraw Cliff hasn't been absorbed into the standard tour-boat circuit the way the lagoons have, so it stays relatively uncrowded outside weekend evenings. That's your advantage, use it.
-
-- **Start early.** Beat both the heat and the afternoon haze that dulls the bay view.
-- **Wear real shoes.** Closed-toe trainers or hiking shoes, not sandals, the rope sections demand grip.
-- **Bring water, no vendors up top.** There's nothing to buy on the trail or summit.
-- **Pay nothing, tip if guided.** There's no official entrance fee; if a local guide walks you up, a small cash tip is customary and appreciated.
-- **Travel light.** You'll want both hands free for the ropes, so a small daypack beats a shoulder bag.
-
-The common mistake is treating this like a casual afternoon stroll after a full day of island-hopping. It's a proper scramble, steep and exposed, and tired legs make the descent riskier than the climb. Save it for when you're fresh, ideally your first or second morning in town before the sun and fatigue catch up with you.
+- **Shoes:** trainers with grip, or sandals with a heel strap. The way down is steeper than the way up.
+- **Clothes:** shorts or trousers rather than a skirt, because of the harness.
+- **Cash:** small notes. You pay for the walk at the office and the entrance fee on the way up, and the cash machines in town can run empty at weekends.
+- **Phone:** in a zipped pocket or on a strap. Drones can't be launched from the walkway.
+- **Finding it:** the office is about 400 metres from the Municipal Hall, five minutes on foot.

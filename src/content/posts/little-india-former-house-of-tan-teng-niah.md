@@ -1,9 +1,6 @@
 ---
 title: 'Former House of Tan Teng Niah: Little India Travel Guide'
-description: >-
-  The Former House of Tan Teng Niah, at 37 Kerbau Road, is the last surviving
-  Chinese villa in Little India — an 1900-built, two-storey mansion now painted
-  in vivid pastel hues.
+description: 'The Former House of Tan Teng Niah, at 37 Kerbau Road, is the last surviving Chinese villa in Little India: a two-storey mansion from 1900, painted in vivid pastel hues and best seen from the street.'
 country: Singapore
 region: Little India
 category: attraction
@@ -20,11 +17,10 @@ heroImage:
 place:
   id: ChIJX0z5sbgZ2jERbP7t9-0hs_E
   name: Former House of Tan Teng Niah
-  address: '37 Kerbau Rd, Singapore 219168'
+  address: 37 Kerbau Rd, Singapore 219168
   rating: 4.3
   userRatingsTotal: 2353
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=17416301489922375276&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=17416301489922375276&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: CLOSED_TEMPORARILY
   lat: 1.3070541
   lng: 103.85096019999999
@@ -55,15 +51,10 @@ place:
 tags:
   - little india
   - top attraction
-quickAnswer: >-
-  The Former House of Tan Teng Niah, at 37 Kerbau Road, is the last surviving
-  Chinese villa in Little India — an 1900-built, two-storey mansion now painted
-  in vivid pastel hues. It's free to view from the street (it's a private
-  commercial building, not a museum), takes only 15-20 minutes to see, and pairs
-  well with a walk down Kerbau Road toward Tekka Centre or Serangoon Road.
+quickAnswer: 'The Former House of Tan Teng Niah, at 37 Kerbau Road, is the last surviving Chinese villa in Little India: a two-storey mansion from 1900, painted in vivid pastel hues. It''s a private building, not a museum, so you see it from the street, for free, and 15-20 minutes is enough. In late 2026 it was closed for renovation, which changes little for a visit that stays outside anyway. It pairs well with a walk down Kerbau Road toward Tekka Centre or Serangoon Road.'
 faq:
   - q: Can you go inside the Former House of Tan Teng Niah?
-    a: No, it's a privately occupied commercial building today, so there's no public interior access. Visits are exterior/photo stops only.
+    a: No. It's a private commercial building with no public access, and in late 2026 it was closed for renovation as well. You look at it and photograph it from the street.
   - q: How do I get there by MRT?
     a: Take the North East Line or Downtown Line to Little India MRT, exit E, and walk about 5-8 minutes via Serangoon Road to Kerbau Road.
   - q: Is there an entrance fee?
@@ -73,7 +64,7 @@ faq:
   - q: What else is nearby?
     a: Sri Veeramakaliamman Temple, Tekka Centre market, and Mustafa Centre are all within a 5-10 minute walk, making it easy to combine into a longer Little India walk.
 aiGenerated: true
-updatedDate: '2026-12-13'
+updatedDate: '2026-12-26'
 draft: false
 ---
 
@@ -83,7 +74,7 @@ Little India is best known for its Hindu temples, spice shops, and gold merchant
 
 It's the last remaining Chinese villa in the district, a reminder that Little India once had a sizable Chinese trading community living alongside its Indian and Malay residents. Today the building has been restored and repainted in a rotating palette of turquoise, pink, yellow, and lilac, with ornate carved shutters, decorative plaster mouldings, and a distinctly Peranakan-influenced style of ornamentation layered onto a Chinese courtyard-house structure.
 
-It now houses commercial offices, so the appeal is entirely the exterior, but that exterior is one of the most photographed facades in Singapore.
+The building has been used as offices, so the appeal is entirely the exterior, and that exterior is one of the most photographed facades in Singapore. In late 2026 it was closed for renovation, but you could still see the front from the street.
 
 ## Getting there
 

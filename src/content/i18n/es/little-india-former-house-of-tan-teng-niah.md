@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: little-india-former-house-of-tan-teng-niah
-srcHash: '158e468f0c74'
+srcHash: 'c676c139f3c2'
 title: 'Antigua Casa de Tan Teng Niah: guía de viaje por Little India'
 description: 'En el número 37 de Kerbau Road se alza la Antigua Casa de Tan Teng Niah, la última villa china que se conserva en Little India: una mansión de dos plantas construida en 1900 y pintada hoy en vivos tonos pastel.'
-quickAnswer: En el número 37 de Kerbau Road se alza la Antigua Casa de Tan Teng Niah (Former House of Tan Teng Niah), la última villa china que se conserva en Little India. Esta mansión de dos plantas, construida en 1900, luce hoy unos vivos tonos pastel. Puede contemplarse gratis desde la calle, ya que no es un museo, sino un edificio comercial privado. Basta con dedicarle entre 15-20 minutos, y la visita se completa muy bien con un paseo por Kerbau Road en dirección a Tekka Centre o a Serangoon Road.
+quickAnswer: En el número 37 de Kerbau Road se alza la Antigua Casa de Tan Teng Niah (Former House of Tan Teng Niah), la última villa china que se conserva en Little India. Esta mansión de dos plantas, construida en 1900, luce hoy unos vivos tonos pastel. Puede contemplarse gratis desde la calle, ya que no es un museo, sino un edificio comercial privado. A finales de 2026 estaba cerrado por obras de renovación, algo que cambia poco una visita que se hace desde fuera. Basta con dedicarle entre 15-20 minutos, y la visita se completa muy bien con un paseo por Kerbau Road en dirección a Tekka Centre o a Serangoon Road.
 faq:
   - q: ¿Se puede entrar en la Antigua Casa de Tan Teng Niah?
-    a: No. Hoy es un edificio comercial ocupado por particulares y el interior no está abierto al público, así que la visita se limita a contemplar el exterior y hacer fotos.
+    a: No. Es un edificio comercial privado, sin acceso al público, y a finales de 2026 estaba además cerrado por obras. La visita se limita a contemplar la fachada desde la calle y hacer fotos.
   - q: ¿Cómo se llega en MRT?
     a: Tome la línea North East o la línea Downtown hasta la estación de Little India y salga por la salida E. Desde allí, son unos 5-8 minutos a pie por Serangoon Road hasta Kerbau Road.
   - q: ¿Hay que pagar entrada?
@@ -24,7 +24,7 @@ Little India es conocida sobre todo por sus templos hindúes, sus tiendas de esp
 
 Se trata de la última villa china que queda en el distrito, testimonio de la notable comunidad de comerciantes chinos que en otro tiempo convivió aquí con la población india y malaya. El edificio ha sido restaurado y se repinta periódicamente con una paleta cambiante de turquesa, rosa, amarillo y lila. Sobre la estructura de una casa china con patio se superponen contraventanas con elaboradas tallas, molduras decorativas de yeso y una ornamentación de clara influencia peranakan.
 
-Hoy alberga oficinas comerciales, de modo que todo su atractivo reside en el exterior. Eso sí, su fachada es una de las más fotografiadas de Singapur.
+El edificio se ha usado como oficinas, de modo que todo su atractivo reside en el exterior. Eso sí, su fachada es una de las más fotografiadas de Singapur. A finales de 2026 estaba cerrado por obras de renovación, aunque la fachada seguía viéndose desde la calle.
 
 ## Cómo llegar
 

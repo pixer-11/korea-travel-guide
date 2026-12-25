@@ -1,68 +1,63 @@
 ---
 lang: es
 slug: el-nido-small-lagoon
-srcHash: 'e41f8c290554'
+srcHash: '1426eba628a8'
 title: 'Small Lagoon: Guía de viaje de El Nido (4.9★)'
-description: Small Lagoon se encuentra dentro de la bahía de Bacuit (Bacuit Bay), frente a la isla de Miniloc, y solo se puede llegar en barco como parte del Tour A de El Nido. 4.9★ (320 reseñas). Lo que dicen los visitantes, horarios y consejos.
-quickAnswer: 'Small Lagoon se encuentra dentro de la bahía de Bacuit (Bacuit Bay), frente a la isla de Miniloc, y solo se puede llegar en barco como parte del Tour A de El Nido. Ve temprano, antes de que llegue el convoy de barcos de island-hopping a media mañana, y navega en kayak a través de la estrecha grieta de piedra caliza hasta la laguna cerrada que hay al otro lado. Lleva protector solar apto para arrecifes, calzado acuático y efectivo para el alquiler de kayaks: aquí no hay muelle, carretera ni tiendas.'
+description: Small Lagoon es una laguna cerrada por paredes de caliza en la isla de Miniloc, a la que se entra en kayak o nadando por una abertura de la roca. Está en el Tour D de El Nido, no en el Tour A, y ningún tour en grupo la combina con Big Lagoon. 4.9★ (320 reseñas). Lo que dicen los visitantes, horarios y consejos.
+quickAnswer: 'Small Lagoon es una laguna cerrada por paredes de caliza en la isla de Miniloc, a la que se entra en kayak o nadando por una abertura estrecha de la roca. A finales de 2018 pasó del Tour A al Tour D y, por los límites de visitantes, ningún tour en grupo la combina con Big Lagoon: si quiere ver las dos, reserve dos días. Lleve efectivo para la tasa de la laguna y el kayak, y calzado de agua, porque la roca y el coral de la entrada cortan.'
 faq:
-  - q: ¿Cómo llego a Small Lagoon?
-    a: Solo en barco, como parte de la ruta de island-hopping del Tour A de El Nido desde el pueblo de El Nido. El trayecto por la bahía de Bacuit (Bacuit Bay) dura entre 30 y 40 minutos, y los barcos se reservan a través de los resorts o de las agencias de tours en el pueblo el día anterior.
-  - q: ¿Hay tarifa de entrada?
-    a: Small Lagoon está incluida en la tarifa ambiental de El Nido, que la mayoría de los operadores de tours cobran por adelantado, además de una pequeña tarifa en efectivo por el alquiler de kayaks en la entrada misma de la laguna.
-  - q: ¿Cuál es el mejor momento del día para visitarla?
-    a: Intenta llegar antes de las 10am, idealmente como primera parada de tu tour, para evitar la aglomeración de barcos que convergen a media mañana en la estrecha entrada de kayaks.
-  - q: ¿Necesito saber nadar o puedo simplemente ir en kayak?
-    a: El kayak es la forma más fácil de atravesar el canal rocoso poco profundo, pero los nadadores seguros pueden vadear o nadar para entrar. Se recomienda usar calzado acuático en cualquier caso, debido a lo rocoso y con coral disperso que es la entrada.
-  - q: ¿Qué más hay cerca en el mismo tour?
-    a: Small Lagoon suele combinarse con Big Lagoon, la isla Shimizu (Shimizu Island) y la playa Seven Commandos (Seven Commandos Beach) en el circuito estándar del Tour A por la bahía de Bacuit (Bacuit Bay).
+  - q: ¿Qué tour va a Small Lagoon?
+    a: El Tour D, junto con la laguna de Cadlao y playas como Paradise, Bukal, Ipil o Natnat. Hasta finales de 2018 estaba en el Tour A, y las páginas antiguas todavía lo dicen. Los barcos salen del pueblo de El Nido hacia las 9am y vuelven entre las 4pm y las 5pm.
+  - q: ¿Se pueden visitar Big Lagoon y Small Lagoon el mismo día?
+    a: En un tour en grupo, no. Big Lagoon pertenece al Tour A y Small Lagoon al Tour D, y ya no se permiten los tours combinados. Reserve dos días o pregunte a un operador qué posibilidades hay con un barco privado.
+  - q: ¿Hay que nadar o se puede entrar en kayak?
+    a: Las dos cosas valen. Los barcos con motor no pueden entrar, así que el del tour se queda en la boca y usted entra remando o nadando por la abertura con chaleco salvavidas. Los kayaks son de dos plazas y se cobran por kayak, no por persona.
+  - q: ¿Hay que pagar entrada?
+    a: Sí. Small Lagoon tiene su propia tasa, aparte de la tasa de ecoturismo de El Nido, que vale para diez días, y el alquiler del kayak también se paga aparte. El precio del tour no suele incluirlos, así que lleve efectivo.
+  - q: ¿Qué horario tiene la laguna y cuándo hay menos gente?
+    a: Admite visitantes de 7am a 4pm, con un tope de 30 personas y 15 kayaks por hora, y los operadores inscriben a sus clientes por adelantado. Los primeros barcos del día la encuentran más vacía, así que pregunte cuál es la primera parada de su tour.
 ---
 
-## Por qué Small Lagoon merece su nombre
+## Por qué ir
 
-Small Lagoon es la hermana más tranquila de la famosa Big Lagoon de El Nido, escondida entre los acantilados de piedra caliza de la isla de Miniloc. Mientras que Big Lagoon atrae multitudes por su amplia y fotogénica vista, Small Lagoon es más estrecha, más sombreada y fácil de pasar por alto si tu botero no te la señala.
+Small Lagoon está al lado de Big Lagoon, en la isla de Miniloc, con una cresta de caliza entre las dos. Big Lagoon se abre de par en par al mar. Esta se esconde: desde el barco solo se ve una pared gris con una abertura de unos dos metros de alto, y nada hace pensar que detrás haya agua.
 
-Se llega en barco, apagando el motor bastante antes de la costa. La entrada es una hendidura angosta en la roca, apenas lo suficientemente ancha para un kayak, con un agua tan clara que se puede ver el fondo arenoso a dos metros y medio de profundidad.
+Al cruzarla, las paredes se separan y aparece una laguna tranquila y transparente. Los acantilados frenan las olas, así que es fácil remar, nadar o mirar el fondo con unas gafas.
 
-## Cómo llegar
+En el extremo hay una pequeña cueva medio llena de agua. Si los sitios estrechos le agobian, sáltesela: lo que hay que ver es la propia laguna.
 
-No hay carretera hasta Small Lagoon: solo se accede en barco, como parte del circuito estándar de island-hopping "Tour A" que sale del pueblo de El Nido. La mayoría de las bancas (banca boats) salen de la playa pública o del muelle de tu resort entre las 8am y las 9am.
+Estos acantilados fueron una de las sedes de la prueba inaugural de Red Bull Cliff Diving en 2025. Los saltos, para los profesionales.
 
-El trayecto desde el pueblo de El Nido dura entre 30 y 40 minutos cruzando la bahía de Bacuit (Bacuit Bay). Los operadores de tours combinan Small Lagoon con Big Lagoon, la isla Shimizu (Shimizu Island) y la playa Seven Commandos (Seven Commandos Beach) en la misma ruta de medio día.
+## Ahora está en el Tour D
 
-La reserva suele hacerse la tarde anterior, a través de tu alojamiento o de alguna de las agencias de tours que se encuentran en la calle principal del pueblo.
+A la laguna se llega con uno de los cuatro tours por las islas de El Nido, y la letra importa. Desde finales de 2018 Small Lagoon está en el **Tour D**, que también para en la laguna de Cadlao, en Pasandigan Cove y en playas como Paradise, Bukal, Ipil y Natnat. El **Tour A** lleva a Big Lagoon, Secret Lagoon, la isla Shimizu y la playa Seven Commandos.
 
-## Qué hacer una vez que estás allí
+Las separaron para repartir a los visitantes. Ningún tour en grupo hace las dos lagunas en un día; si alguien se lo ofrece, le está vendiendo un itinerario antiguo.
 
-El agua del interior es tersa como un espejo, rodeada de paredes verticales que bloquean la mayor parte del viento. Esta quietud es precisamente lo que la hace ideal para remar más que para nadar largos.
+Los barcos salen de la playa del pueblo hacia las 9am y vuelven entre las 4pm y las 5pm, con el almuerzo por el camino. Se sube a bordo desde el agua, así que cuente con mojarse los pies antes de zarpar.
 
-- Alquila un kayak en la entrada (solo efectivo, tarifa pequeña): es la única forma de atravesar el canal rocoso poco profundo
-- Rema hacia la cámara interior, donde las paredes se abren a una piscina más amplia y escondida
-- Observa a los lugareños y turistas atrevidos que saltan desde los salientes rocosos; únete solo si primero has comprobado la profundidad
-- Practica esnórquel cerca de los bordes, donde pequeños peces de arrecife se refugian en las grietas de la roca
+## Cómo se entra
 
-Lleva calzado acuático. El canal de entrada tiene coral y roca afilados bajo los pies, y es probable que tengas que vadear parte del trayecto.
+Los barcos del tour se quedan en la boca, porque dentro no se permiten motores. Desde allí hay dos opciones:
+
+- **En kayak:** de dos plazas, y se cobra por kayak. Algunos barcos llevan los suyos, así que pregunte antes de alquilar.
+- **Nadando:** por la abertura, con el chaleco del barco. Cuidado con la roca y el coral afilados de ambos lados.
+
+La laguna admite visitantes de 7am a 4pm, con un máximo de 30 personas y 15 kayaks por hora. A veces el barco tiene que esperar turno fuera.
 
 ## Cuándo ir
 
-Llega tan cerca como te permita tu horario de barco del inicio del tour, idealmente antes de las 10am. A media mañana, el estrecho canal de kayaks se convierte en un embotellamiento cuando varios barcos de tour desembarcan a la vez.
+Los meses más secos, más o menos de noviembre a mayo, son los de mar más tranquila. De junio a octubre, el viento y la lluvia pueden acortar un tour o cancelarlo.
 
-La temporada seca, de noviembre a mayo, ofrece el agua más tranquila y la mejor visibilidad para hacer esnórquel. Los chubascos de la tarde son comunes en los meses más lluviosos, de junio a octubre, y los operadores de barcos acortarán los recorridos si las condiciones se complican.
+El Tour D no sale de la bahía de Bacuit, así que funciona más días que el Tour C, que va a las islas más expuestas y es el primero que se cancela.
 
-Calcula entre 30 y 45 minutos aquí: es una parada dentro de un circuito más largo, no un destino para todo el día.
+Los primeros barcos encuentran la laguna más vacía. Al reservar, pregunte cuál es la primera parada.
 
-## Cómo visitarla como un local
+## Qué llevar
 
-Small Lagoon todavía pasa bastante desapercibida en comparación con su homónima más grande de al lado, y puedes mantenerlo así si organizas tu visita con cuidado.
+- **Efectivo:** para la tasa de la laguna, el kayak y la tasa de ecoturismo si aún no la ha pagado.
+- **Calzado de agua:** la entrada está llena de aristas.
+- **Bolsa estanca:** en un kayak no hay dónde dejar nada seco.
+- **Protector solar respetuoso con el coral:** póngaselo bastante antes de entrar en el agua.
 
-- Pídele a tu botero que visite Small Lagoon primero en el itinerario, antes de la avalancha de otros barcos del Tour A a media mañana
-- Paga el alquiler de kayaks en efectivo, con billetes pequeños, ya que no hay cajeros automáticos ni lectores de tarjeta cerca de la isla de Miniloc
-- Olvídate de debatir sobre el chaleco salvavidas: la mayoría de los operadores lo exigen dentro del kayak, y vale la pena usarlo dada la corriente en la entrada
-- No dejes basura ni residuos de protector solar en las rocas de la entrada: usa únicamente protector solar apto para arrecifes, aplicado antes de bajar del barco
-- Da propina a tu botero y guía directamente al final del día; es lo habitual en los tours de island-hopping de la zona, no un cargo adicional
-
-El error que comete la mayoría de los visitantes es tratar Small Lagoon como algo secundario frente a Big Lagoon. Como es más pequeña y menos fotografiada, los grupos suelen entrar rápido en kayak, tomar una foto y marcharse en menos de diez minutos.
-
-Mejor tómatelo con calma. Rema más allá de la primera cámara hacia la piscina interior más tranquila, donde las multitudes se dispersan y las paredes de piedra caliza se cierran sobre tu cabeza. Esa es la parte que realmente vale la pena.
-
-Lleva una bolsa impermeable para tu teléfono o cámara: no hay ningún lugar seco donde guardar tus pertenencias una vez que estás en el kayak, y las salpicaduras en el canal de entrada son inevitables.
+El chaleco salvavidas lo da el barco, y llevarlo es obligatorio.

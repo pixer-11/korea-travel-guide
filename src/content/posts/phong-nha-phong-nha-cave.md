@@ -22,23 +22,17 @@ gallery:
 place:
   id: ChIJ36vIegC7ODER1BDZUo_ppzg
   name: Phong Nha Cave
-  address: 'Vườn quốc gia, Phong Nha, Quảng Trị, Vietnam'
+  address: Vườn quốc gia, Phong Nha, Quảng Trị, Vietnam
   rating: 4.7
   userRatingsTotal: 2981
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=4082488389014196436&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=4082488389014196436&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 17.5816795
   lng: 106.283462
 tags:
   - phong nha
   - top attraction
-quickAnswer: >-
-  Phong Nha Cave is the show cave inside Phong Nha-Ke Bang National Park,
-  reached by a short boat ride up the Son River from Phong Nha town. Budget half
-  a day: boat out, roughly an hour drifting and wading through the cave's lit
-  chambers, then back. Go early morning on weekdays to beat tour-bus crowds that
-  build by mid-morning.
+quickAnswer: 'Phong Nha Cave is the show cave inside Phong Nha-Ke Bang National Park, reached by a short boat ride up the Son River from Phong Nha town. Budget half a day: the boat out, about an hour in the lit chambers, first afloat and then on foot along a flat path, and the ride back. Go early morning on weekdays to beat tour-bus crowds that build by mid-morning.'
 faq:
   - q: How do I get to Phong Nha Cave?
     a: Take a boat from the pier in Phong Nha town up the Son River — about a 30-minute ride to the cave entrance. Most travelers base themselves in Phong Nha town, reachable by road from Đồng Hới, the nearest city with an airport and train station.
@@ -49,10 +43,10 @@ faq:
   - q: Is Phong Nha Cave worth visiting compared to Paradise Cave?
     a: They're different experiences. Phong Nha is a river cave you enter by boat, while Paradise Cave is a dry cave you walk through. Many visitors do both in one trip since they're about 30 minutes apart.
   - q: Do I need to book a boat in advance?
-    a: It's usually possible to arrange a boat on arrival at the pier, priced per boat rather than per person, so it helps to team up with other travelers to share the cost.
+    a: 'Usually not. You pay at the boat station in Phong Nha town, in cash: an entry ticket for each person and, separately, a boat, which is hired whole and holds up to 12. If there are only one or two of you, ask at the counter about joining another group. Boats go from about 8am, and the last ones leave in mid-afternoon.'
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-31'
+updatedDate: '2026-12-26'
 ---
 
 ## Why go
@@ -76,13 +70,13 @@ The boat cuts its engine as you approach the entrance, and the boatman switches 
 
 Coloured floodlights pick out formations with names like the Lion, the Royal Court, and the Buddha, stalactites and stalagmites built up over hundreds of millennia. About 1,500 metres of the cave are open to boats and walkways.
 
-Partway through, you disembark and walk on a wooden platform through drier chambers before rejoining the boat. The whole underground stretch takes roughly an hour, cave mouth to exit.
+Partway through you climb out onto a sandy bank inside the cave and walk a flat, lit path among the columns before rejoining the boat. The whole underground stretch takes roughly an hour, cave mouth to exit.
 
 Bring a light jacket. The cave interior stays noticeably cooler and damper than the tropical air outside.
 
 ## When to go
 
-Aim for the dry season, roughly February through August, when river levels are low and the cave stays fully accessible. Heavy rains from September to November can raise water levels enough to shorten or close the route.
+Aim for the dry season, roughly February through August, when river levels are low and the cave stays fully accessible. After heavy rain the river can rise over the cave mouth, and then no boats go in. That happens mostly between October and December.
 
 Early morning departures, before the big tour groups arrive from Đồng Hới and Hue, mean a quieter boat ride and less noise inside the cave. Midday sun on the river is also intense, so morning is more comfortable regardless of crowds.
 
@@ -91,9 +85,9 @@ Early morning departures, before the big tour groups arrive from Đồng Hới a
 Phong Nha Cave is well established on the tourist circuit, so don't expect a quiet secret. Plan around the crowds instead of hoping to avoid them entirely.
 
 - Arrive at the pier as early as boats run, ideally before mid-morning, when bus groups from Hue and Đồng Hới start filling the queue.
-- Boats typically operate on a per-boat rate rather than per-person, so team up with other travelers to split the cost.
+- You pay an entry ticket per person, plus a boat that's hired whole and holds up to 12. Team up with other travelers to split it.
 - Pay in Vietnamese dong; small riverside ticket offices rarely take cards, so carry cash.
-- Wear sandals or shoes you don't mind getting wet. You'll wade or walk on damp platforms partway through.
+- Wear shoes with some grip rather than flip-flops. You step off the boat onto sand and then walk for a while on a flat path.
 - Keep voices down once inside. Sound carries enormously in the main chambers, and the cave's calm is part of the experience.
 - Don't touch the formations. Oils from skin discolor stalactites that have been forming since before humans existed.
 - If you want fewer boats around you, ask about combining Phong Nha Cave with a Paradise Cave or Dark Cave add-on later in the day, once the morning rush at Phong Nha has moved on.
@@ -102,4 +96,4 @@ Phong Nha Cave is well established on the tourist circuit, so don't expect a qui
 
 Phong Nha town itself is small and walkable, with riverside cafés and guesthouses geared toward travelers passing through the national park.
 
-Paradise Cave, a dry cave with dramatically lit chambers, sits about a 30-minute drive away and pairs naturally with a Phong Nha Cave morning. The Dark Cave, known for mud baths and zip-lining, is another popular half-day add-on for a longer national park itinerary.
+Closest is Tien Son Cave, a little further by boat, with its own ticket and about half an hour of walking. Paradise Cave, a dry cave with dramatically lit chambers, sits about a 30-minute drive away and pairs naturally with a Phong Nha Cave morning. The Dark Cave, known for mud baths and zip-lining, is another popular half-day add-on for a longer national park itinerary.

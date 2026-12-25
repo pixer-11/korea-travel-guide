@@ -12275,6 +12275,12 @@
   "reason": "publish gate: Karst lagoon scene matches El Nido attraction type",
   "at": "2026-08-21T08:13:57.900Z"
  },
+ "el-nido-cadlao-lagoon\u0001https://upload.wikimedia.org/wikipedia/commons/d/d1/Topography_of_Cadlao_Lagoon.jpg": {
+  "slug": "el-nido-cadlao-lagoon",
+  "verdict": "MATCH",
+  "reason": "hand-picked: drone view of the lagoon itself, April 2026; the old photo was a dark cliff from a beach venue — Aerial lagoon with karst cliffs matches El Nido lagoon type",
+  "at": "2026-12-25T17:19:31.829Z"
+ },
  "el-nido-matinloc-shrine\u0001https://upload.wikimedia.org/wikipedia/commons/4/4a/Matinloc_Shrine_-_panoramio.jpg": {
   "slug": "el-nido-matinloc-shrine",
   "verdict": "MATCH",
@@ -32684,6 +32690,12 @@
   "reason": "Iconic underground river cavern with limestone cliffs",
   "reasonKo": "석회암 절벽의 유명한 지하강",
   "at": "2026-08-03T14:34:34.804Z"
+ },
+ "palawan-secret-lagoon\u0001https://upload.wikimedia.org/wikipedia/commons/b/b5/Secret_lagoon_beach_on_Miniloc_island_-_panoramio_-_Tuderna_%281%29.jpg": {
+  "slug": "palawan-secret-lagoon",
+  "verdict": "MATCH",
+  "reason": "hand-picked: the beach and cliffs at Secret Lagoon on Miniloc Island; the old photo was a namesake on Sabtang, Batanes — Lagoon beach with boat, karst cliffs, matches Palawan locale",
+  "at": "2026-12-25T17:19:18.951Z"
  },
  "palawan-secret-lagoon\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Secret_Lagoon_at_Malakdang%2C_Sabtang_Island%2C_Batanes.jpg/1920px-Secret_Lagoon_at_Malakdang%2C_Sabtang_Island%2C_Batanes.jpg": {
   "slug": "palawan-secret-lagoon",
