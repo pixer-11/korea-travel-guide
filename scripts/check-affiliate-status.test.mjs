@@ -11,6 +11,7 @@ import { mkdtempSync, writeFileSync, rmSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { spawn } from 'node:child_process';
+import { listenOpen } from './lib/listen-open.mjs';
 
 const GOOD_AID = 'api%7C13694%7Ce07882045e234650b32ac6a66-754088%7Cpid%7C754088';
 const EMPTY_AID = 'api%7C13694%7C-754088%7Cpid%7C754088';
@@ -47,7 +48,7 @@ function server(mode) {
     if (mode.widget === 'jsWithHtml') { res.writeHead(200, { 'Content-Type': 'application/javascript' }); return res.end('var doc="<!doctype html><html><body></body></html>";' + 'x'.repeat(3000)); }
     res.writeHead(200, { 'Content-Type': 'application/javascript' }); res.end('/*widget*/' + 'x'.repeat(3000));
   });
-  return new Promise((r) => srv.listen(0, () => r(srv)));
+  return listenOpen(srv);
 }
 
 async function run(mode) {

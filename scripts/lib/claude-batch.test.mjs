@@ -4,6 +4,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { runBatch, CANCEL_WAIT_MIN, REPLACEMENT_CHAR, batchWaitMin } from './claude-batch.mjs';
+import { listenOpen } from './listen-open.mjs';
 
 test('a batch wait never outruns the GitHub job', () => {
   const t0 = 1_000_000;
@@ -126,7 +127,7 @@ test('results are decoded whole: a letter split across network chunks survives',
     res.write(bytes.subarray(0, cut));
     setTimeout(() => res.end(bytes.subarray(cut)), 20);
   });
-  await new Promise((r) => server.listen(0, r));
+  await listenOpen(server);
   try {
     const c = fakeClient();
     c.apiKey = 'test-key';

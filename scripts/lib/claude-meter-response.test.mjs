@@ -9,6 +9,7 @@ import assert from 'node:assert/strict';
 import http from 'node:http';
 import Anthropic from '@anthropic-ai/sdk';
 import { meterTally } from './claude-meter.mjs';
+import { listenOpen } from './listen-open.mjs';
 
 const BODY = JSON.stringify({
   id: 'msg_1', type: 'message', role: 'assistant', model: 'claude-opus-5-5',
@@ -18,7 +19,7 @@ const BODY = JSON.stringify({
 
 async function withServer(fn) {
   const srv = http.createServer((_, res) => { res.writeHead(200, { 'content-type': 'application/json' }); res.end(BODY); });
-  await new Promise((r) => srv.listen(0, '127.0.0.1', r));
+  await listenOpen(srv, '127.0.0.1');
   try { return await fn(new Anthropic({ apiKey: 'x', baseURL: `http://127.0.0.1:${srv.address().port}`, maxRetries: 0 })); }
   finally { srv.close(); }
 }

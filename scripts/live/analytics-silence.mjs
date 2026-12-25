@@ -16,6 +16,7 @@
 // It opens no page of the real site — the tag is read with a plain fetch.
 import http from 'node:http';
 import { BASE, launch, verdict } from './lib.mjs';
+import { listenOpen } from '../lib/listen-open.mjs';
 
 const html = await (await fetch(`${BASE}/`, { headers: { Accept: 'text/html', 'User-Agent': 'Mozilla/5.0 (WanderAtlas live check; tag fetch, no JS)' } })).text();
 const tag = (html.match(/<script[^>]*cloudflareinsights[^>]*><\/script>/) || [])[0];
@@ -30,7 +31,7 @@ if (!tag) {
     res.writeHead(200, { 'Content-Type': 'text/html; charset=utf-8' });
     res.end(`<!doctype html><html><head><title>t</title></head><body><h1>analytics silence</h1><p style="height:3000px">x</p>${tag}</body></html>`);
   });
-  await new Promise((r) => server.listen(0, '127.0.0.1', r));
+  await listenOpen(server, '127.0.0.1');
   const url = `http://127.0.0.1:${server.address().port}/`;
 
   const b = await launch();
