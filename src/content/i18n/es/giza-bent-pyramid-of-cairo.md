@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: giza-bent-pyramid-of-cairo
-srcHash: '86b4367a8dbb'
+srcHash: '7b82c8ee279b'
 title: 'Pirámide Acodada de El Cairo: guía de viaje por Guiza (4.8★)'
 description: En pleno desierto de Dahshur, en el distrito de Badrshein (gobernación de Guiza) y a unos 40 km al sur del centro de El Cairo, se alza la Pirámide Acodada. Con 4.8★ (2,256 reseñas), le contamos qué opinan los visitantes, cuáles son sus horarios y algunos consejos.
-quickAnswer: En pleno desierto de Dahshur, en el distrito de Badrshein (gobernación de Guiza) y a unos 40 km al sur del centro de El Cairo, se alza la Pirámide Acodada. Su horario actual es de 9am–4pm. Entre semana, los momentos más tranquilos son de 9am–10am y de 3pm–4pm. Los fines de semana conviene evitar la franja de 11am–2pm.
+quickAnswer: En pleno desierto de Dahshur, en el distrito de Badrshein (gobernación de Guiza) y a unos 40 km al sur del centro de El Cairo, se alza la Pirámide Acodada. Abre todos los días de 8am a 4pm. Entre semana, los momentos más tranquilos son de 9am–10am y de 3pm–4pm. Los fines de semana conviene evitar la franja de 11am–2pm.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar la Pirámide Acodada?
     a: Entre semana, de 9am–10am y de 3pm–4pm. Los fines de semana, de 9am–10am y de 2pm–4pm. Evite los sábados y domingos de 11am–2pm, que es cuando más gente hay.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Cuánto tiempo hay que dedicarle?
     a: La Pirámide Acodada requiere entre 1 y 1,5 horas. Si quiere ver también la vecina Pirámide Roja, sume algo más de tiempo. Para combinar la visita con Saqqara y Menfis, reserve media jornada o el día entero.
   - q: ¿Cuál es el horario de apertura?
-    a: Por ahora abre todos los días de 9am–4pm. Como el horario varía según la temporada y en los días festivos, consulte la web oficial de antigüedades antes de ir.
+    a: Abre todos los días de 8am a 4pm. Como el horario varía según la temporada y en los días festivos, consulte la web oficial de antigüedades antes de ir.
 ---
 
 ## Una pirámide que cambió de idea
@@ -50,9 +50,9 @@ Dahshur se combina de forma natural con otros yacimientos cercanos:
 
 ## Cuándo visitar el desierto
 
-Lo ideal es llegar a las 9am, justo cuando abren las puertas. Entre semana, las horas más tranquilas son de 9am–10am y de nuevo de 3pm–4pm. Los fines de semana, de 9am–10am y de 2pm–4pm. Los sábados y domingos, evite la franja de 11am–2pm, que es cuando llegan las furgonetas de excursiones procedentes de Saqqara.
+Las puertas abren a las 8am, así que conviene madrugar. Entre semana, las horas más tranquilas son de 9am–10am y de nuevo de 3pm–4pm. Los fines de semana, de 9am–10am y de 2pm–4pm. Los sábados y domingos, evite la franja de 11am–2pm, que es cuando llegan las furgonetas de excursiones procedentes de Saqqara.
 
-Actualmente el horario es de 9am–4pm. Los yacimientos arqueológicos egipcios modifican sus horarios a lo largo del año y en torno a los festivos, así que consulte la web del Ministerio de Turismo y Antigüedades antes de ir. La última hora es la más fresca y la más tranquila, pero no apure: baje por el pasillo con tiempo de sobra antes del cierre.
+El recinto abre todos los días de 8am a 4pm. Los yacimientos arqueológicos egipcios modifican sus horarios a lo largo del año y en torno a los festivos, así que consulte la web del Ministerio de Turismo y Antigüedades antes de ir. La última hora también suele ser tranquila, pero no apure: baje por el pasillo con tiempo de sobra antes del cierre.
 
 Algunas costumbres prácticas para la visita:
 

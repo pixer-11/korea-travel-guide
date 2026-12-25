@@ -32,13 +32,13 @@ place:
   lat: 29.9752687
   lng: 31.1375674
   openingHours:
-    - 'Monday: 7:00 AM – 4:00 PM'
-    - 'Tuesday: 7:00 AM – 4:00 PM'
-    - 'Wednesday: 7:00 AM – 4:00 PM'
-    - 'Thursday: 7:00 AM – 4:00 PM'
-    - 'Friday: 7:00 AM – 4:00 PM'
-    - 'Saturday: 7:00 AM – 4:00 PM'
-    - 'Sunday: 7:00 AM – 4:00 PM'
+    - 'Monday: 7:00 AM – 5:00 PM'
+    - 'Tuesday: 7:00 AM – 5:00 PM'
+    - 'Wednesday: 7:00 AM – 5:00 PM'
+    - 'Thursday: 7:00 AM – 5:00 PM'
+    - 'Friday: 7:00 AM – 5:00 PM'
+    - 'Saturday: 7:00 AM – 5:00 PM'
+    - 'Sunday: 7:00 AM – 5:00 PM'
   busyness:
     updated: 2026-11-09T00:00:00.000Z
     weekdayQuiet:
@@ -58,7 +58,7 @@ place:
       - 12
       - 13
     venueId: ven_6b383077624b516d31627152514257504a326f756d61654a496843
-  hoursSource: https://egymonuments.com/details/Pyramids
+  hoursSource: https://egymonuments.gov.eg/en/archaeological-sites/giza-plateau
 tags:
   - giza
   - Great Sphinx of Giza
@@ -71,7 +71,7 @@ faq:
   - q: When is the quietest time to visit the Great Sphinx?
     a: Usually 7am–9am, on weekdays and weekends alike. On weekends, avoid 9am–2pm, which is typically the busiest stretch.
   - q: What are the opening hours?
-    a: At the moment it opens 7:00am–4:00pm daily. Giza's hours change with the season and on holidays, so check the official Egyptian monuments ticketing site before you go.
+    a: It opens at 7am every day. Last entry is at 4pm and the plateau closes at 5pm. During Ramadan it opens at 8am and last entry is at 3:30pm. Check the official Egyptian monuments ticketing site before you go.
   - q: Which entrance is closest to the Sphinx?
     a: The Sphinx gate beside Nazlet el-Samman, at the bottom of the plateau, leads almost straight into the Valley Temple of Khafre. The main entrance is now the visitor centre on the Fayoum Highway, on the south side of the plateau.
   - q: How long should I spend at the Sphinx?
@@ -80,7 +80,7 @@ faq:
     a: No. Visitors look down on it from a terrace at the edge of its sunken enclosure, and barriers keep you away from the paws and body.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-25'
 ---
 
 ## Carved from the plateau itself
@@ -97,7 +97,7 @@ Go early. That is the whole strategy. Usually the quietest window is 7am–9am, 
 
 On weekends, avoid 9am–2pm. That is when tour coaches unload and the viewing terrace fills shoulder to shoulder. If you can only come later, a weekday afternoon is the better gamble.
 
-At the moment the site opens 7:00am–4:00pm every day of the week. Giza's hours shift through the year and on holidays, though, so check the official Egyptian antiquities ticketing site for this month's times. The evening Sound and Light show runs separately from daytime entry and has its own schedule.
+The plateau is open from 7am to 5pm every day of the week, and last entry is at 4pm. During Ramadan it opens at 8am and last entry is at 3:30pm. Check the official Egyptian antiquities ticketing site before you go. The evening Sound and Light show runs separately from daytime entry and has its own schedule.
 
 ## Reaching the Sphinx gate
 

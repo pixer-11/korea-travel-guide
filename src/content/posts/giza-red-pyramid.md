@@ -18,73 +18,53 @@ gallery: []
 place:
   id: ChIJyXTcJCNLWBQR3d_j4GP4zfE
   name: Red Pyramid
-  address: 'Red Pyramid, Al Giza Desert, Giza Governorate 3300001, Egypt'
+  address: Red Pyramid, Al Giza Desert, Giza Governorate 3300001, Egypt
   rating: 4.8
   userRatingsTotal: 2702
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=17423855641224798173&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=17423855641224798173&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 29.8086087
   lng: 31.206613400000002
   openingHours:
-    - 'Monday: 9:00 AM – 5:00 PM'
-    - 'Tuesday: 9:00 AM – 5:00 PM'
-    - 'Wednesday: 9:00 AM – 5:00 PM'
-    - 'Thursday: 9:00 AM – 5:00 PM'
-    - 'Friday: 9:00 AM – 5:00 PM'
-    - 'Saturday: 9:00 AM – 5:00 PM'
-    - 'Sunday: 9:00 AM – 5:00 PM'
+    - 'Monday: 8:00 AM – 4:00 PM'
+    - 'Tuesday: 8:00 AM – 4:00 PM'
+    - 'Wednesday: 8:00 AM – 4:00 PM'
+    - 'Thursday: 8:00 AM – 4:00 PM'
+    - 'Friday: 8:00 AM – 4:00 PM'
+    - 'Saturday: 8:00 AM – 4:00 PM'
+    - 'Sunday: 8:00 AM – 4:00 PM'
   busyness:
     updated: 2026-11-09T00:00:00.000Z
-    weekdayQuiet:
-      - 15
-      - 16
+    weekdayQuiet: [15]
     weekdayBusy:
       - 10
       - 11
       - 12
-    weekendQuiet:
-      - 15
-      - 16
+    weekendQuiet: [15]
     weekendBusy:
       - 10
       - 11
       - 12
     venueId: ven_45667a345047346a5f6433525142574c4e434a635458794a496843
+  hoursSource: https://egymonuments.gov.eg/en/archaeological-sites/dahshur
 tags:
   - giza
   - Red Pyramid
-quickAnswer: >-
-  The Red Pyramid stands at Dahshur in Giza Governorate, about 40 km south of
-  central Cairo, and you can walk down inside it to its corbelled burial
-  chambers. It's currently open 9am–5pm. It is usually calmest from 3pm to 5pm,
-  and on weekends it's best to avoid 10am–1pm.
+quickAnswer: The Red Pyramid stands at Dahshur in Giza Governorate, about 40 km south of central Cairo, and you can walk down inside it to its corbelled burial chambers. It's open daily from 8am to 4pm. The last hour, from 3pm, is usually the calmest, and on weekends it's best to avoid 10am–1pm.
 faq:
   - q: When is the quietest time to visit the Red Pyramid?
-    a: >-
-      It's usually calmest from 3pm to 5pm on both weekdays and weekends.
-      Weekends from 10am to 1pm are typically the busiest.
+    a: It's usually calmest in the last hour before closing, from 3pm to 4pm, on both weekdays and weekends. Be at the entrance by 3pm, because the visit takes at least an hour. Weekends from 10am to 1pm are typically the busiest.
   - q: Can you go inside the Red Pyramid?
-    a: >-
-      Yes. You climb about 28 metres up the north face, then crouch down a
-      sloping passage roughly 60 metres long to two corbelled antechambers and
-      the burial chamber.
+    a: Yes. You climb about 28 metres up the north face, then crouch down a sloping passage roughly 60 metres long to two corbelled antechambers and the burial chamber.
   - q: How do I get to the Red Pyramid from Cairo or Giza?
-    a: >-
-      No public rail goes there. Hire a driver or take a ride-hail car to
-      Dahshur, about 40 km south of central Cairo. Many people combine it with
-      Saqqara and Memphis.
+    a: No public rail goes there. Hire a driver or take a ride-hail car to Dahshur, about 40 km south of central Cairo. Many people combine it with Saqqara and Memphis.
   - q: How long should I spend at the Red Pyramid?
-    a: >-
-      Allow 1–1.5 hours including the descent. Add about an hour if you also
-      want to see the Bent Pyramid in the same Dahshur site.
+    a: Allow 1–1.5 hours including the descent. Add about an hour if you also want to see the Bent Pyramid in the same Dahshur site.
   - q: What are the opening hours?
-    a: >-
-      It currently opens 9am–5pm daily. Hours shift with the season and on some
-      holidays, so check the official antiquities site before you go.
+    a: It's open from 8am to 4pm every day. Hours shift with the season and on some holidays, so check the official antiquities site before you go.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-10'
+updatedDate: '2026-12-25'
 ---
 
 ## Sneferu's smooth-sided experiment
@@ -117,9 +97,9 @@ Allow 1–1.5 hours at the Red Pyramid, including the descent. Add another hour 
 
 ## Timing the climb and the descent
 
-At the moment it opens 9am–5pm every day of the week. Hours at Egyptian antiquities sites change with the season and around holidays, so check the official antiquities site before you set out.
+The site is open from 8am to 4pm every day of the week. Hours at Egyptian antiquities sites change with the season and around holidays, so check the official antiquities site before you set out.
 
-It's usually quietest between 3pm and 5pm, both on weekdays and at weekends. Weekends between 10am and 1pm are when it typically fills up. Arriving then can mean a queue on that single narrow passage, with people climbing up past you as you go down.
+It's usually quietest in the last hour, from 3pm to 4pm, both on weekdays and at weekends. If you choose that hour, be at the entrance by 3pm so you have time for the descent. Weekends between 10am and 1pm are when it typically fills up. Arriving then can mean a queue on that single narrow passage, with people climbing up past you as you go down.
 
 Tickets are sold at the site gate, and the current price is posted there. A few practical habits help:
 

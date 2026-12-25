@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: giza-red-pyramid
-srcHash: 'f980e5fb7d7f'
+srcHash: 'b8cb0ea2f3dc'
 title: 'Pirámide Roja: guía de viaje de Guiza (4.8★)'
 description: 'En Dahshur, dentro de la gobernación de Guiza y a unos 40 km al sur del centro de El Cairo, se alza la Pirámide Roja, cuyo interior puede recorrerse a pie hasta las cámaras funerarias con bóveda en saledizo. 4.8★ (2,702 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: En Dahshur, dentro de la gobernación de Guiza y a unos 40 km al sur del centro de El Cairo, se alza la Pirámide Roja. Es posible bajar a pie por su interior hasta las cámaras funerarias con bóveda en saledizo. Actualmente abre de 9am–5pm. La franja más tranquila suele ser de 3pm a 5pm, y conviene evitar el horario de 10am–1pm durante los fines de semana.
+quickAnswer: En Dahshur, dentro de la gobernación de Guiza y a unos 40 km al sur del centro de El Cairo, se alza la Pirámide Roja. Es posible bajar a pie por su interior hasta las cámaras funerarias con bóveda en saledizo. Abre todos los días de 8am a 4pm. La última hora, a partir de las 3pm, suele ser la más tranquila, y conviene evitar el horario de 10am–1pm durante los fines de semana.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar la Pirámide Roja?
-    a: Tanto entre semana como en fin de semana, la calma suele reinar de 3pm a 5pm. La mayor afluencia se concentra normalmente los fines de semana, de 10am a 1pm.
+    a: Tanto entre semana como en fin de semana, lo más tranquilo suele ser la última hora antes del cierre, de 3pm a 4pm. Llegue a la entrada a las 3pm como muy tarde, porque la visita lleva al menos una hora. La mayor afluencia se concentra normalmente los fines de semana, de 10am a 1pm.
   - q: ¿Se puede entrar en la Pirámide Roja?
     a: Sí. Primero se suben unos 28 metros por la cara norte. Después se desciende agachado por un pasadizo inclinado de unos 60 metros que conduce a dos antecámaras con bóveda en saledizo y a la cámara funeraria.
   - q: ¿Cómo se llega a la Pirámide Roja desde El Cairo o Guiza?
@@ -15,7 +15,7 @@ faq:
   - q: ¿Cuánto tiempo hay que dedicar a la Pirámide Roja?
     a: Calcule entre 1 y 1,5 horas, descenso incluido. Si además quiere ver la Pirámide Acodada, que se encuentra en el mismo recinto de Dahshur, sume aproximadamente una hora más.
   - q: ¿Cuál es el horario de apertura?
-    a: Actualmente abre todos los días de 9am–5pm. Como el horario varía según la temporada y en algunos días festivos, consulte la web oficial de antigüedades antes de ir.
+    a: Abre todos los días de 8am a 4pm. Como el horario varía según la temporada y en algunos días festivos, consulte la web oficial de antigüedades antes de ir.
 ---
 
 ## El experimento de Snefru con caras lisas
@@ -48,9 +48,9 @@ Reserve entre 1 y 1,5 horas para la Pirámide Roja, descenso incluido. Si tambi�
 
 ## Cuándo subir y bajar
 
-Por ahora abre de 9am–5pm todos los días de la semana. En los yacimientos arqueológicos de Egipto el horario cambia según la temporada y en torno a los días festivos, así que consulte la web oficial de antigüedades antes de salir.
+Abre de 8am a 4pm todos los días de la semana. En los yacimientos arqueológicos de Egipto el horario cambia según la temporada y en torno a los días festivos, así que consulte la web oficial de antigüedades antes de salir.
 
-La franja más tranquila suele ser entre las 3pm y las 5pm, tanto entre semana como en fin de semana. Los fines de semana, entre las 10am y la 1pm, es cuando más gente suele acudir. Si llega a esas horas, quizá tenga que hacer cola en el único y estrecho pasadizo, por el que otros visitantes suben mientras usted baja.
+La franja más tranquila suele ser la última hora, de 3pm a 4pm, tanto entre semana como en fin de semana. Si elige ese momento, llegue a la entrada a las 3pm como muy tarde para tener tiempo de bajar. Los fines de semana, entre las 10am y la 1pm, es cuando más gente suele acudir. Si llega a esas horas, quizá tenga que hacer cola en el único y estrecho pasadizo, por el que otros visitantes suben mientras usted baja.
 
 Las entradas se venden en la puerta del recinto, donde figura el precio vigente. Algunas costumbres prácticas le serán de ayuda:
 

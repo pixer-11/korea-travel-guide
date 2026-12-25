@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: giza-great-sphinx-of-giza
-srcHash: 'e7fb09e8ac9a'
+srcHash: '657979b3bea2'
 title: 'Gran Esfinge de Guiza: guía de viaje (4.7★)'
 description: 'Al pie oriental de la meseta de Guiza, en Al Haram, y bajo la pirámide de Kefrén se alza la Gran Esfinge. 4.7★ (26,054 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: La Gran Esfinge de Guiza se encuentra al pie oriental de la meseta de Guiza, en Al Haram, justo debajo de la pirámide de Kefrén. Lo ideal es visitarla entre las 7am y las 9am, la franja que suele ser más tranquila tanto entre semana como en fin de semana. En fin de semana conviene no llegar entre las 9am y las 2pm, cuando se concentra la mayor afluencia.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuándo hay menos gente en la Gran Esfinge?
     a: Por lo general, entre las 7am y las 9am, tanto entre semana como en fin de semana. En fin de semana conviene evitar la franja de 9am a 2pm, que suele ser la de mayor afluencia.
   - q: ¿Cuál es el horario de apertura?
-    a: Actualmente abre todos los días de 7:00am a 4:00pm. Los horarios de Guiza cambian según la temporada y en los días festivos, así que consulte la web oficial de venta de entradas de los monumentos egipcios antes de ir.
+    a: Abre todos los días a las 7am, la última entrada es a las 4pm y la meseta cierra a las 5pm. Durante el Ramadán abre a las 8am y la última entrada es a las 3:30pm. Consulte la web oficial de venta de entradas de los monumentos egipcios antes de ir.
   - q: ¿Qué entrada queda más cerca de la Esfinge?
     a: La puerta de la Esfinge, situada al pie de la meseta junto a Nazlet el-Samman, conduce casi directamente al Templo del Valle de Kefrén. La entrada principal está ahora en el centro de visitantes de la autopista de Fayum (Fayoum Highway), en el lado sur de la meseta.
   - q: ¿Cuánto tiempo hay que dedicar a la Esfinge?
@@ -32,7 +32,7 @@ Toda la estrategia se resume en madrugar. La franja más tranquila suele ser la 
 
 En fin de semana, evite el tramo de 9am a 2pm: a esas horas llegan los autocares de los grupos organizados y la terraza mirador se llena hasta no caber un alfiler. Si no le queda más remedio que ir más tarde, apueste mejor por la tarde de un día laborable.
 
-Actualmente el recinto abre todos los días de la semana de 7:00am a 4:00pm. Aun así, los horarios de Guiza varían a lo largo del año y en los días festivos, de modo que le recomendamos consultar los del mes en curso en la web oficial de venta de entradas de las antigüedades egipcias. El espectáculo nocturno de Luz y Sonido no forma parte de la visita diurna y tiene su propio horario.
+El recinto abre todos los días de la semana de 7am a 5pm, y la última entrada es a las 4pm. Durante el Ramadán abre a las 8am y la última entrada es a las 3:30pm. Antes de ir, consulte la web oficial de venta de entradas de las antigüedades egipcias. El espectáculo nocturno de Luz y Sonido no forma parte de la visita diurna y tiene su propio horario.
 
 ## Cómo llegar a la puerta de la Esfinge
 

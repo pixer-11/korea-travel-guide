@@ -1,6 +1,6 @@
 ---
 title: 'Aswan Museum: Travel Guide (4.0★)'
-description: Aswan Museum sits at the southern tip of Elephantine Island in Aswan, across the Nile from the Corniche. 4.0★ (423 reviews). What visitors say, hours, and tips.
+description: Aswan Museum sits at the southern tip of Elephantine Island, across the Nile from the Corniche. The old villa is closed for restoration, but you can visit the ruins around it. 4.0★ (423 reviews). What visitors say, hours, and tips.
 country: Egypt
 region: Aswan
 category: attraction
@@ -18,66 +18,41 @@ gallery: []
 place:
   id: ChIJGRsYv0x7NhQR6LXBtO-jmIE
   name: Aswan Museum
-  address: 'Sheyakhah Oula, Aswan, Aswan Governorate 1240861, Egypt'
+  address: Sheyakhah Oula, Aswan, Aswan Governorate 1240861, Egypt
   rating: 4
   userRatingsTotal: 423
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=9338394077277828584&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=9338394077277828584&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 24.085037399999997
   lng: 32.887026899999995
-  openingHours:
-    - 'Monday: 9:00 AM – 7:00 PM'
-    - 'Tuesday: 9:00 AM – 7:00 PM'
-    - 'Wednesday: 9:00 AM – 7:00 PM'
-    - 'Thursday: 9:00 AM – 7:00 PM'
-    - 'Friday: 9:00 AM – 7:00 PM'
-    - 'Saturday: 9:00 AM – 7:00 PM'
-    - 'Sunday: 9:00 AM – 7:00 PM'
+  hoursOmitted: The old villa is closed for restoration (planned until the end of 2027); the text gives the hours of the Elephantine site
 tags:
   - aswan
   - top attraction
-quickAnswer: >-
-  Aswan Museum sits at the southern tip of Elephantine Island in Aswan, across
-  the Nile from the Corniche. It holds Egyptian and Roman finds dug up during
-  work on the Aswan Dam. It is open 9:00 AM–7:00 PM at the moment, so give it
-  about an hour and pair it with the ruins of ancient Abu next door.
+quickAnswer: Aswan Museum sits at the southern tip of Elephantine Island in Aswan, across the Nile from the Corniche. Its old villa has been closed for restoration for more than a decade, and the authorities aim to finish by the end of 2027. The ruins of ancient Abu around it are open daily from 8am to 4pm. Allow an hour or more for them, and ask at the ticket office whether the small annex is open.
 faq:
   - q: How do I get to Aswan Museum?
-    a: >-
-      Take a public ferry or hire a felucca from the Corniche el-Nil to
-      Elephantine Island, then walk to the island's southern tip, where the
-      museum stands beside the ancient ruins of Abu.
+    a: Take a public ferry or hire a felucca from the Corniche el-Nil to Elephantine Island, then walk to the island's southern tip, where the museum stands beside the ancient ruins of Abu.
   - q: What are the opening hours?
-    a: >-
-      At the moment Google lists 9:00 AM–7:00 PM every day. Antiquities sites
-      change hours seasonally and on holidays, so check the official Ministry of
-      Tourism and Antiquities site before you go.
+    a: The archaeological site on Elephantine, which the museum belongs to, is open daily from 8am to 4pm. The old villa itself is closed for restoration. Hours can change on holidays and during Ramadan, so check the official Ministry of Tourism and Antiquities site before you go.
   - q: How long should I spend there?
-    a: >-
-      Around an hour for the museum itself, plus an hour or more for the Temple
-      of Khnum remains, the Temple of Satet and the Nilometer outside.
+    a: An hour or more for the Temple of Khnum remains, the Temple of Satet and the Nilometer. If the annex is open, add about half an hour.
   - q: What is the museum known for?
-    a: >-
-      Egyptian and Roman artefacts found during excavations for the Aswan Dam,
-      displayed in an old villa. Its best-known piece is a mummified ram linked
-      to the god Khnum.
+    a: Finds from Aswan, Nubia and Elephantine Island itself. Its best-known pieces were the mummified rams linked to the god Khnum, but they were shown in the old villa, which is closed. A ram mummy from the island with a gilded head is in the Mummification Museum in Luxor.
   - q: Should I visit this or the Nubian Museum?
-    a: >-
-      The Nubian Museum on the east bank is larger and the better pick if you
-      only have time for one. Aswan Museum adds the archaeology of Elephantine
-      Island itself and pairs well with a walk through the island's Nubian
-      villages.
+    a: The Nubian Museum on the east bank. It is far larger and opens every day, while the old villa here is closed for restoration. Come to Elephantine for the ruins of Abu and a walk through its Nubian villages.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-11'
+updatedDate: '2026-12-25'
 ---
 
-## A villa full of the dam's leftovers
+## The villa is closed, the ruins are open
 
-The museum is small, and that suits it. It occupies a colonial-era villa on Elephantine Island, a house linked to the British engineers who built the first Aswan Dam. The collection came out of the ground during that construction: pottery, statuary, funerary goods and Roman-period pieces from Nubia and the cataract region.
+The museum began in a house built in 1898 for William Willcocks, the British engineer who designed the first Aswan Dam. It opened to the public in 1917, with finds from Nubia, the cataract region and Elephantine itself. The villa has been closed for restoration for more than a decade, and the authorities now aim to finish by the end of 2027.
 
-You walk from room to room past glass cases rather than through grand halls. The best-known exhibit is a mummified ram, tied to Khnum, the ram-headed creator god worshipped on this island. Outside, the grounds open onto the excavated remains of Abu, the ancient town that Elephantine once was.
+About ten metres to the north stands a small annex from the 1990s. It reopened in 2017 with pieces from the German and Swiss excavations on the island, from prehistory to the Islamic period. At times it has been the only part open, so ask at the ticket office before you pay. The mummified rams of Khnum, the ram-headed creator god worshipped on this island, were kept in the old villa. Another ram mummy from the island, with a gilded head, is on show at the Mummification Museum in Luxor.
+
+Outside, the grounds open onto the excavated remains of Abu, the ancient town that Elephantine once was. For now, they are the reason to come.
 
 ## Crossing to Elephantine
 
@@ -89,16 +64,16 @@ You need a boat to get there. Public ferries cross from the Corniche el-Nil on t
 
 ## Ruins, Nilometer and the rest of the island
 
-Budget about an hour for the museum, then another hour or more outside. The archaeological zone around it covers the Temple of Khnum's foundations, a reconstructed Temple of Satet, and one of Aswan's ancient Nilometers. The Nilometer is a stone stairway cut down to the river, with markings that tracked the height of the annual flood.
+Budget an hour or more for the ruins, and about half an hour extra if the annex is open. The archaeological zone around the museum covers the Temple of Khnum's foundations, a reconstructed Temple of Satet, and one of Aswan's ancient Nilometers. The Nilometer is a stone stairway cut down to the river, with markings that tracked the height of the annual flood.
 
-Afterwards you can walk back north through the Nubian villages, where the houses are painted in bright colours. Across the water on the west bank sit the Tombs of the Nobles. Inland on the east side is the much larger Nubian Museum. If you are short on time, choose that one; if you already know it, this museum fills in the local story.
+Afterwards you can walk back north through the Nubian villages, where the houses are painted in bright colours. Across the water on the west bank sit the Tombs of the Nobles. Inland on the east side is the much larger Nubian Museum. If you are short on time, choose that one; if you already know it, the ruins here fill in the local story.
 
 ## Getting the most from your hour on the island
 
-Most of the shade is indoors, so it helps to plan the outdoor ruins around the sun. Currently the doors open at 9:00 AM and close at 7:00 PM. Antiquities sites shift their hours through the year and on holidays, so confirm on the Ministry of Tourism and Antiquities site before crossing.
+There is little shade among the ruins, so in the hot months it pays to arrive at opening time. The site opens at 8am and closes at 4pm. Antiquities sites shift their hours through the year and on holidays, so confirm on the Ministry of Tourism and Antiquities site before crossing.
 
-- **Tickets:** buy them at the entrance and check there what the ticket covers, museum only or the ruins as well. Payment rules at Egyptian sites change, so carry a card and some cash.
+- **Tickets:** buy them at the entrance, and ask there whether the annex is open and included. Payment rules at Egyptian sites change, so carry a card and some cash.
 - **Guardians:** site attendants may offer to unlock a corner or point out a carving, then expect a small baksheesh. You can say a polite "la, shukran" (no, thank you) up front.
-- **Photography:** rules on phones and cameras are posted at the ticket window. Ask before photographing the mummies.
+- **Photography:** rules on phones and cameras are posted at the ticket window. Ask before photographing any exhibits.
 - **Dress:** cover your shoulders and knees for the walk through the villages; they are residential, not a theme park.
 - **Water:** bring it with you. The southern tip has few places to buy any.

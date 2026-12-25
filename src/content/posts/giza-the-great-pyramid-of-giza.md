@@ -29,13 +29,13 @@ place:
   lat: 29.979236800000002
   lng: 31.1342008
   openingHours:
-    - 'Monday: 7:00 AM – 4:00 PM'
-    - 'Tuesday: 7:00 AM – 4:00 PM'
-    - 'Wednesday: 7:00 AM – 4:00 PM'
-    - 'Thursday: 7:00 AM – 4:00 PM'
-    - 'Friday: 7:00 AM – 4:00 PM'
-    - 'Saturday: 7:00 AM – 4:00 PM'
-    - 'Sunday: 7:00 AM – 4:00 PM'
+    - 'Monday: 7:00 AM – 5:00 PM'
+    - 'Tuesday: 7:00 AM – 5:00 PM'
+    - 'Wednesday: 7:00 AM – 5:00 PM'
+    - 'Thursday: 7:00 AM – 5:00 PM'
+    - 'Friday: 7:00 AM – 5:00 PM'
+    - 'Saturday: 7:00 AM – 5:00 PM'
+    - 'Sunday: 7:00 AM – 5:00 PM'
   busyness:
     updated: 2026-11-09T00:00:00.000Z
     weekdayQuiet:
@@ -54,7 +54,7 @@ place:
       - 11
       - 12
     venueId: ven_45494476386a6f6c53434a5251425746644972506d79474a496843
-  hoursSource: https://egymonuments.com/details/Pyramids
+  hoursSource: https://egymonuments.gov.eg/en/archaeological-sites/giza-plateau
 tags:
   - "giza"
   - "Great Pyramid of Giza"

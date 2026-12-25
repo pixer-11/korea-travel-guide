@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: aswan-the-high-dam-of-aswan
-srcHash: '6b12f83f5875'
+srcHash: '89da789a0e0a'
 title: 'La Presa Alta de Asuán: guía de viaje (4.4★)'
 description: A unos 13 km al sur de la ciudad egipcia de Asuán se alza la Presa Alta. Con una valoración de 4.4★ (6,699 reseñas), le contamos qué opinan los visitantes, los horarios y algunos consejos.
-quickAnswer: A unos 13 km al sur de la ciudad egipcia de Asuán se encuentra la Presa Alta. La mayoría de los visitantes le dedica entre 30–60 minutos, como una parada más de un recorrido de media jornada que incluye el templo de Filae y el Obelisco Inacabado. Aunque Google indica actualmente que está abierta las 24 horas, conviene ir por la mañana, antes de que apriete el calor. Lleve consigo el pasaporte para el control policial y consulte en la entrada la tarifa vigente, que está expuesta allí mismo.
+quickAnswer: A unos 13 km al sur de la ciudad egipcia de Asuán se encuentra la Presa Alta. La mayoría de los visitantes le dedica entre 30–60 minutos, como una parada más de un recorrido de media jornada que incluye el templo de Filae y el Obelisco Inacabado. Conviene ir por la mañana, antes de que apriete el calor. Lleve consigo el pasaporte para el control policial y consulte en la entrada la tarifa vigente, que está expuesta allí mismo.
 faq:
   - q: ¿Cómo se llega a la Presa Alta de Asuán?
     a: En coche. Queda a unos 13 km al sur de la ciudad de Asuán y no existe un transporte público que resulte práctico para el visitante. Lo habitual es contratar en la Corniche un taxi o un conductor privado por media jornada, o bien apuntarse a una excursión del hotel o del crucero que combine la presa con el templo de Filae y el Obelisco Inacabado.
   - q: ¿Cuánto tiempo conviene dedicar a la presa?
     a: La mayoría de los visitantes pasa allí entre 30–60 minutos. Es tiempo suficiente para asomarse al mirador central, con vistas al lago Nasser y al río, y para detenerse ante el monumento de la Torre del Loto, en la orilla occidental.
   - q: ¿Cuál es la mejor época para visitarla?
-    a: Lo ideal es ir por la mañana y, a ser posible, en invierno. En lo alto de la presa no hay sombra alguna, y en Asuán el calor es muy intenso desde finales de la primavera hasta principios del otoño. Google indica que el recinto abre las 24 horas, pero es preferible plantearlo como una visita diurna y preguntar allí antes de programar cualquier visita más tardía.
+    a: Lo ideal es ir por la mañana y, a ser posible, en invierno. En lo alto de la presa no hay sombra alguna, y en Asuán el calor es muy intenso desde finales de la primavera hasta principios del otoño. Plantéela como una visita diurna. La hora de cierre varía y las normas del control pueden cambiar, así que pregunte en su hotel o a su conductor antes de ir a última hora.
   - q: ¿Necesito el pasaporte? ¿Se pueden hacer fotos?
     a: Sí, lleve el pasaporte, ya que la policía revisa los vehículos en el acceso. Fotografiar el lago y el río no plantea ningún problema. En cambio, no se deben fotografiar los puestos de seguridad ni las instalaciones eléctricas, y tampoco está permitido volar drones.
   - q: ¿Qué más se puede ver en los alrededores?
@@ -63,7 +63,7 @@ Solo se puede llegar en coche, ya que no hay transporte público útil para el v
 
 ## Más que de las multitudes, preocúpese del calor
 
-Según Google, la presa está abierta actualmente a todas horas. En la práctica, se visita de día, y las normas del control pueden cambiar, de modo que no organice una salida al anochecer sin preguntar antes en la zona. El verdadero factor limitante es el sol.
+Por la presa circulan vehículos de día y de noche, pero el mirador es una parada diurna. La hora de cierre varía y las normas del control pueden cambiar, así que pregunte en su hotel o a su conductor antes de organizar una salida al anochecer. El verdadero factor limitante es el sol.
 
 Desde finales de la primavera hasta principios del otoño, Asuán es uno de los lugares más calurosos de Egipto, y en lo alto de la presa no hay dónde resguardarse. Madrugue. Como los grupos de los cruceros suelen hacer el recorrido por la mañana, cuente con encontrarse autocares, aunque un conductor privado normalmente sabrá esquivarlos. El invierno es la estación más agradable y, también, la de mayor afluencia.
 
