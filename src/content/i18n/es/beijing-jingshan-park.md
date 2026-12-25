@@ -1,51 +1,48 @@
 ---
 lang: es
 slug: beijing-jingshan-park
-srcHash: 'e04b04ae2b44'
+srcHash: 'cdbf0aa5c223'
 title: 'Parque Jingshan: Guía de viaje de Pekín (4,6★)'
-description: 'El parque Jingshan se encuentra justo al norte de la Ciudad Prohibida, en el distrito de Xicheng, Pekín, y su colina central ofrece el mejor mirador sobre los tejados dorados del palacio. 4,6★ (1.631 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: El parque Jingshan se encuentra justo al norte de la Ciudad Prohibida, en el distrito de Xicheng, Pekín, y su colina central ofrece el mejor mirador sobre los tejados dorados del palacio. El momento más tranquilo es entre las 7:00 y las 11:00, tanto entre semana como los fines de semana; los fines de semana conviene evitar la franja que va desde media mañana hasta el final de la tarde, cuando los senderos se llenan de gente. Conviene reservar entre 45 y 60 minutos para la subida y el pabellón mirador.
+description: 'Cómo ver la Ciudad Prohibida desde arriba: a qué pico subir en el parque Jingshan, a qué hora abre, cómo comprar la entrada con el pasaporte y qué hay detrás de la colina.'
+quickAnswer: El parque Jingshan es la colina que queda al otro lado de la calle, frente a la puerta norte de la Ciudad Prohibida. Desde el pabellón Wanchun, en el pico central, se ven los tejados del palacio a sus pies. La entrada se compra con el pasaporte en la puerta sur, este u oeste, sin reserva. Vaya antes de las 11:00, cuando hay menos gente, y calcule entre 45 y 60 minutos. Abre a las 6:00 de abril a octubre y a las 6:30 de noviembre a marzo.
 faq:
-  - q: ¿Cómo se llega al parque Jingshan?
-    a: Basta con caminar hacia el norte desde la puerta Shenwumen (Puerta Norte) de la Ciudad Prohibida; la puerta sur del parque queda justo enfrente. En metro, la estación Beihai North de la Línea 6 está a unos 10 minutos a pie, y la estación Shichahai de la Línea 8, a unos 15 minutos.
-  - q: ¿Cuál es el mejor momento para ir y evitar las multitudes?
-    a: El tramo entre las 7:00 y las 11:00 es, de forma constante, el más tranquilo, tanto en días laborables como en fin de semana. Los fines de semana la afluencia aumenta desde media mañana y se mantiene durante toda la tarde, así que conviene evitar llegar en esa franja si es posible.
+  - q: ¿Cómo compran la entrada los visitantes extranjeros?
+    a: El mismo día, con el pasaporte, en la taquilla de la puerta sur, este u oeste. Se puede pagar en efectivo, con tarjeta extranjera, con WeChat o con Alipay, y no hace falta reservar. También se vende en bjgyol.com.cn hasta siete días antes, pero la web pide un número de teléfono de China continental.
+  - q: ¿Qué horario tiene el parque Jingshan?
+    a: De abril a octubre abre de 6:00 a 21:00, con última entrada a las 20:30. De noviembre a marzo, de 6:30 a 20:00, con última entrada a las 19:30. El palacio Shouhuang, detrás de la colina, cierra los lunes, salvo los festivos.
+  - q: ¿Cuál es la mejor hora para las vistas?
+    a: Antes de las 11:00, el momento más tranquilo de cualquier día. El palacio queda al sur, así que la luz es mejor por la mañana o a última hora de la tarde que a mediodía. Los fines de semana los senderos se llenan a partir de las 12:00.
   - q: ¿Cuánto dura la visita?
-    a: 'La mayoría de los visitantes dedica entre 45 y 60 minutos: la subida al pabellón Wanchun, un rato en la cima para hacer fotos y el descenso por uno de los jardines laterales.'
-  - q: ¿Hay que pagar entrada?
-    a: Sí, se cobra una pequeña tarifa en todas las puertas (sur, norte, este y oeste); la mayoría de los visitantes paga con código QR desde el móvil (Alipay o WeChat Pay), aunque en general también se acepta efectivo.
-  - q: ¿Qué más hay cerca?
-    a: La Ciudad Prohibida está justo al sur, el parque Beihai queda a un corto paseo hacia el oeste, y el barrio del lago Shichahai, con sus hutongs, está a unos 15 minutos a pie.
+    a: Entre 45 y 60 minutos para subir, disfrutar de la vista desde el pabellón Wanchun y bajar. Añada algo más de tiempo si quiere ver el palacio Shouhuang o, en primavera, las peonías.
+  - q: ¿Cómo se llega al parque Jingshan?
+    a: Desde la Ciudad Prohibida, salga por la puerta norte y cruce la calle. Desde otros puntos, tome la línea 8 de metro hasta el Museo Nacional de Arte y cambie al autobús 58 o 111, que lo dejan en la puerta este. Los autobuses 58, 101, 103, 109 y 124 paran en Shenwumen, junto a la puerta sur.
 ---
 
-El parque Jingshan es una colina artificial construida con la tierra extraída para excavar los fosos de la Ciudad Prohibida, amontonada justo detrás de la puerta norte del palacio. Ahí radica todo el secreto del lugar: basta con subir unos 45 metros para que toda la Ciudad Prohibida se despliegue abajo en un eje perfectamente recto de tejas amarillas.
+Jingshan es una colina artificial. A principios del siglo XV, la tierra que salió al excavar el foso de la Ciudad Prohibida se amontonó detrás de la puerta norte, y 45,7 metros bastaron para convertirla en el punto más alto de la ciudad antigua. Desde la cima se ve el palacio entero, un tejado amarillo tras otro, hasta el extremo sur.
 
-## La colina y las vistas
+## La subida
 
-Cinco cimas recorren la cresta, cada una coronada por un pabellón construido durante la dinastía Qing. El pabellón Wanchun, el central y también el más alto, es la fotografía que todos vienen a buscar: la Ciudad Prohibida en primer plano, el perfil del distrito financiero (CBD) detrás y, en los días despejados, colinas que se adivinan al fondo. La subida en sí es corta —una sucesión de escalinatas de piedra y recodos—, lo bastante empinada como para que se note un poco el esfuerzo.
+Cinco picos pequeños recorren la cresta, cada uno con su pabellón. Vaya al del centro. El pabellón Wanchun, construido en 1750, está justo sobre el antiguo eje central de Pekín. Desde su terraza se ve el palacio al sur, la Torre del Tambor al norte y la pagoda blanca del parque Beihai al oeste. Hay tramos de escalones empinados, pero la subida es corta.
 
-Si el tiempo apremia, conviene saltarse los pabellones laterales. Solo con Wanchun se obtiene la panorámica completa, y además se alinea directamente con el eje central norte-sur del palacio.
+El palacio queda al sur, así que hacia el mediodía se tiene el sol de frente. Por la mañana y a última hora de la tarde la luz entra de lado y resalta las tejas amarillas.
 
-## Cómo llegar y distribución del parque
+## Qué más hay en el parque
 
-La puerta sur del parque queda justo enfrente de la puerta Shenwumen (Puerta Norte) de la Ciudad Prohibida, al otro lado de la calle, por lo que resulta la parada natural tras visitar el palacio. La estación de Shichahai, de la Línea 8 del metro, está a 15 minutos a pie hacia el noroeste; la estación Beihai North, de la Línea 6, queda más cerca, a unos 10 minutos.
+- **Torre Qiwang**, nada más entrar por la puerta sur: aquí rendían homenaje a Confucio los alumnos de la escuela imperial que había en el recinto.
+- **La sófora de la ladera este**: en este lugar se ahorcó en 1644 el emperador Chongzhen, el último de la dinastía Ming, cuando los rebeldes tomaron la ciudad.
+- **Palacio Shouhuang**, en el eje, detrás de la colina: los emperadores Qing guardaban en estas salas los retratos de sus antepasados. Cierra los lunes, salvo los festivos.
+- **Peonías**: florecen desde mediados o finales de abril hasta mayo. En esas semanas hay una exposición floral y la entrada cuesta más.
 
-El parque está distribuido de forma simétrica alrededor de la colina central. Más allá de las cimas, merece la pena buscar:
+## Entradas y puertas
 
-- El palacio Chonghua y el pabellón Fuxiang, antiguos edificios del jardín imperial situados en el lado este
-- El sitio del árbol de acacia (locust tree), cerca de la puerta este
-- Los jardines de peonías y lilas que flanquean las laderas bajas, en su mejor momento en abril y mayo
+Vaya con el pasaporte a la taquilla de la puerta sur, este u oeste. Puede pagar en efectivo, con tarjeta extranjera, con WeChat o con Alipay, y no necesita reserva. En algunas páginas oficiales sigue apareciendo una norma antigua que obliga a los extranjeros a llamar un día antes; la administración de parques de Pekín ha aclarado después que no es necesario. Si tiene dudas, llame al parque, +86 10 6403 8098: atienden en inglés de 8:00 a 17:00.
 
-## Cuándo evitar las aglomeraciones
+- **Puerta sur**: frente a la puerta norte de la Ciudad Prohibida. Parada de autobús Shenwumen, líneas 58, 101, 103, 109 y 124.
+- **Puerta este**: parada Jingshan Dongmen, líneas 58, 111 y 124. La 58 y la 111 también se pueden tomar en la estación del Museo Nacional de Arte, en la línea 8 de metro.
+- **Puerta oeste**: parada Xibanqiao, líneas 5 y 58. La puerta este del parque Beihai queda a un paso.
 
-Las mañanas entre las 7:00 y las 11:00, tanto entre semana como en fin de semana, son el momento más tranquilo, antes de que lleguen los grupos turísticos procedentes del palacio vecino. Los fines de semana la afluencia aumenta rápidamente, y las multitudes empiezan a formarse a media mañana y se mantienen durante toda la tarde.
+## Cuándo ir
 
-El amanecer y el atardecer son horarios muy solicitados para hacer fotos, precisamente porque la luz incide en ángulo sobre los tejados dorados; por eso, incluso a primera hora de la mañana, es probable encontrar compañía en la cima. Para tener la plataforma del pabellón para uno mismo, aunque sea unos minutos, conviene llegar justo a la hora de apertura.
+Antes de las 11:00 es cuando hay menos gente, tanto entre semana como en fin de semana. Después se va llenando, desde las 12:00 los fines de semana y desde las 13:00 los demás días, y sigue animado hasta el anochecer. A primera hora compartirá los senderos de abajo con los vecinos que vienen a bailar, cantar y practicar taichí.
 
-## Entradas y recorrido
-
-La entrada tiene un coste reducido que se paga en las puertas sur, norte, este u oeste; conviene llevar efectivo o estar preparado para escanear un código QR, ya que la mayoría de las taquillas de los parques de Pekín favorecen hoy el pago móvil (Alipay o WeChat Pay) frente a la tarjeta. En todas las puertas se realizan revisiones de bolsos de forma habitual, igual que en la Ciudad Prohibida.
-
-La mayoría de los visitantes entra por la puerta sur y sale por la norte, o hace el recorrido a la inversa, según la estación de metro a la que se dirijan después. El parque recibe tantas visitas que la manera más práctica de encajarlo sin tener que cruzar la ciudad dos veces es combinarlo con una visita matutina a la Ciudad Prohibida, en lugar de tratarlo como una excursión aparte.
-
-Los vecinos del barrio usan el parque por la mañana para practicar tai chi y baile del abanico cerca de los jardines bajos, sobre todo antes de las 8:00; merece la pena echar un vistazo, aunque el objetivo principal sea llegar a la cima.
+De la Ciudad Prohibida solo se sale por las puertas norte y este, y mucha gente sube a la colina justo después. Si ya no puede con las piernas, vuelva a la mañana siguiente: reconocerá uno por uno los tejados del día anterior.

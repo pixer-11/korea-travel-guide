@@ -49,7 +49,9 @@ faq:
   - q: "Is it accessible with a pram or wheelchair?"
     a: "Not really. The street is steep, stepped and paved with uneven granite that gets slippery when wet. Use the Central–Mid-Levels Escalator on Cochrane Street, one block east, instead."
 aiGenerated: true
-draft: false
+draft: true
+heldReason: duplicate
+heldFinal: the old nickname of Pottinger Street; central-pottinger-street is the same street and receives this address. Decided 2026-12-25.
 ---
 ## A staircase pretending to be a street
 

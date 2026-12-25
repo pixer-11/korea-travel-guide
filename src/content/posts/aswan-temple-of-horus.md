@@ -41,7 +41,9 @@ faq:
   - q: What else can I combine it with?
     a: The Unfinished Obelisk and the Aswan High Dam are both on the same southern route, and many drivers combine all three in a half day. Later, take a felucca to Elephantine Island or the Nubian villages on the West Bank.
 aiGenerated: true
-draft: false
+draft: true
+heldReason: duplicate
+heldFinal: a map pin inside the Philae temple complex (50 reviews); aswan-philae-temple (15,046) covers it and receives this address. The great Temple of Horus is at Edfu. Decided 2026-12-25.
 ---
 
 ## Horus, on Isis's island

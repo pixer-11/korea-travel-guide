@@ -2,7 +2,7 @@
 lang: es
 slug: barcelona-3-days
 sourceHash: 1178a0c92999191d973e776aab001975c34c7c5d
-sourceText: ef9710a694bff9c6093e03b485da2ae409a7c141
+sourceText: 2002ed81a16c159a7d19f3150939a3c96c0d810f
 title: 'Itinerario de 3 días en Barcelona: Gaudí, Barrio Gótico y Montjuïc'
 description: Dedique tres días en Barcelona a descubrir los edificios de Gaudí en el Eixample, recorrer las callejuelas de Ciutat Vella y contemplar la ciudad desde Sant Martí y Montjuïc.
 quickAnswer: El primer día, vaya a pie de la Casa Batlló a La Rambla y pase la tarde en Ciutat Vella. El segundo, empiece en el Park Güell, visite la Sagrada Família y el Mirador Torre Glòries por la tarde y deje La Pedrera para la noche. El tercero, recorra la Boqueria y el MACBA por la mañana y dedique la tarde al Museu Nacional d'Art de Catalunya, en Montjuïc.
@@ -33,7 +33,7 @@ whys:
   barcelona-basilica-of-the-sagrada-familia: Tras una mañana entre los mosaicos de Gaudí, fíjese en cómo usó el color en las vidrieras de la basílica. El metro le deja junto a la entrada para su visita de la tarde.
   barcelona-mirador-torre-glories: Desde la Sagrada Família llegará a la torre en 22 minutos a pie. Dedique un rato de la tarde a contemplar Barcelona desde 125 metros de altura.
   barcelona-la-pedrera-casa-mila: Deje para la noche este edificio de viviendas de piedra que diseñó Gaudí en el Passeig de Gràcia. Cuando baja la afluencia del fin de semana, puede recorrer con más calma el desván y la azotea ondulada.
-  barcelona-mercat-de-la-boqueria: Llegue temprano para recorrer los puestos antes de que se llenen los pasillos, sobre todo el fin de semana. Busque el jamón y los batidos de fruta y siga hasta las barras de tapas del fondo.
+  barcelona-mercat-de-la-boqueria: Llegue temprano para recorrer los puestos antes de que se llenen los pasillos, sobre todo los sábados. Busque el jamón y los batidos de fruta y siga hasta las barras de tapas del fondo.
   barcelona-museu-d-art-contemporani-de-barcelona: El MACBA está a siete minutos a pie del mercado y sus salas están más tranquilas por las mañanas entre semana. Dedique dos horas al arte catalán e internacional desde la década de 1940.
   barcelona-museu-nacional-d-art-de-catalunya: Reserve dos horas y media de la tarde y empiece por las salas de arte románico para ver los murales de las iglesias del Pirineo. Termine en la terraza principal con vistas a Barcelona.
 rainWhys: {}

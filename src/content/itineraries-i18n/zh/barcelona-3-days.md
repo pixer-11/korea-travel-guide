@@ -2,7 +2,7 @@
 lang: zh
 slug: barcelona-3-days
 sourceHash: 1178a0c92999191d973e776aab001975c34c7c5d
-sourceText: ef9710a694bff9c6093e03b485da2ae409a7c141
+sourceText: 2002ed81a16c159a7d19f3150939a3c96c0d810f
 title: 巴塞罗那3日行程:高迪建筑、哥特区与蒙锥克山
 description: 用三天时间游览巴塞罗那，探访爱三扩区的高迪建筑，漫步老城区的街巷，再从圣马丁区和蒙锥克山眺望全城。
 quickAnswer: 第一天从巴特罗之家步行到兰布拉大道，下午逛老城区。第二天先去奎尔公园，下午参观圣家堂和荣耀塔观景台，晚上去米拉之家。第三天上午逛博盖利亚市场和巴塞罗那当代艺术博物馆，下午到蒙锥克山上的加泰罗尼亚国家艺术博物馆看展。
@@ -33,7 +33,7 @@ whys:
   barcelona-basilica-of-the-sagrada-familia: 上午看过高迪的马赛克，下午再看看他如何在教堂的彩色玻璃上运用色彩。出了地铁站就是教堂入口。
   barcelona-mirador-torre-glories: 从圣家堂步行22分钟就到观景塔。下午登上125米高的观景台，俯瞰巴塞罗那的城市风光。
   barcelona-la-pedrera-casa-mila: 格拉西亚大道上这座由高迪设计的石砌公寓，可以留到晚上再看。周末的人潮渐渐散去，逛阁楼和波浪形屋顶露台也更从容。
-  barcelona-mercat-de-la-boqueria: 趁早上过道还不拥挤，慢慢逛逛摊位，周末尤其要早些来。找找卖火腿和水果冰沙的摊子，再往市场深处走，那里有塔帕斯小吃吧。
+  barcelona-mercat-de-la-boqueria: 趁早上过道还不拥挤，慢慢逛逛摊位，周六尤其要早些来。找找卖火腿和水果冰沙的摊子，再往市场深处走，那里有塔帕斯小吃吧。
   barcelona-museu-d-art-contemporani-de-barcelona: 从市场步行七分钟就到巴塞罗那当代艺术博物馆，工作日上午展厅里人比较少。留出两小时，欣赏20世纪40年代以来加泰罗尼亚和世界各地的艺术作品。
   barcelona-museu-nacional-d-art-de-catalunya: 下午留出两个半小时，先到罗马式艺术展厅欣赏来自比利牛斯山区的教堂壁画。最后走到正面露台，眺望巴塞罗那市区。
 rainWhys: {}

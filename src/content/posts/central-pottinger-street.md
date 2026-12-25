@@ -1,6 +1,6 @@
 ---
 title: "Pottinger Street: Central Travel Guide"
-description: "Pottinger Street in Central, Hong Kong is a steep, granite-slabbed lane that climbs from Des Voeux Road Central up to Hollywood Road, lined with small stalls selling costumes, party props and haberdashery."
+description: Pottinger Street in Central, Hong Kong climbs from Queen's Road Central to Hollywood Road on steep granite steps, past small stalls selling costumes, party props and haberdashery.
 country: "Hong Kong"
 region: "Central"
 category: "hidden-gem"
@@ -39,33 +39,34 @@ place:
 tags:
   - "central"
   - "old quarter"
-quickAnswer: "Pottinger Street in Central, Hong Kong is a steep, granite-slabbed lane that climbs from Des Voeux Road Central up to Hollywood Road, lined with small stalls selling costumes, party props and haberdashery. It is a public street, open 24 hours, and an easy 30 to 45 minute walk from MTR Central Station that links neatly with Lyndhurst Terrace, Gage Street and the Mid-Levels Escalator."
+quickAnswer: Pottinger Street in Central, Hong Kong climbs from Queen's Road Central to Hollywood Road on steep granite steps, past small stalls selling costumes, party props and haberdashery. It is a public street, open 24 hours. Allow 30 to 45 minutes from MTR Central Station to the top, and add Lyndhurst Terrace, Gage Street or the Mid-Levels Escalator on the way.
 faq:
-  - q: "How do I get to Pottinger Street by MTR?"
-    a: "Take the MTR to Central Station and use Exit D2 onto Queen's Road Central. Walk a few minutes west and the stone steps of Pottinger Street begin uphill on your left. The Des Voeux Road Central tram also stops near the lower end."
-  - q: "Is Pottinger Street open at night?"
-    a: "Yes. It is a public street, open 24 hours every day. The kiosks keep their own unpublished hours, though, and most are shuttered after dark. Go during the day if you want to shop, and in the evening for a quiet, lamp-lit walk."
-  - q: "How long should I spend on Pottinger Street?"
-    a: "Allow 30 to 45 minutes to climb from Queen's Road Central to Hollywood Road while browsing the stalls. Make it two hours or more if you add Gage Street, Lyndhurst Terrace, Tai Kwun or PMQ."
-  - q: "When is the best time of year to visit for the costume stalls?"
-    a: "The weeks before Halloween and Christmas, when the costume and party stock is at its widest. Chinese New Year brings red and gold decorations. Shop early for a specific event, as popular sizes sell out."
-  - q: "What is near the top of Pottinger Street?"
-    a: "Hollywood Road. Tai Kwun, the former Central Police Station, is to the east. Antique shops, PMQ and Man Mo Temple are to the west. Lan Kwai Fong and the Central-Mid-Levels Escalator are both a few minutes' walk away."
+  - q: How do I get to Pottinger Street by MTR?
+    a: Take the MTR to Central Station, leave by Exit D2, walk to Queen's Road Central and turn right. Walk a few minutes west and the stone steps of Pottinger Street begin uphill on your left. The Des Voeux Road Central tram also stops near the lower end.
+  - q: Is Pottinger Street open at night?
+    a: Yes. It is a public street, open 24 hours every day. The kiosks keep their own unpublished hours, though, and most are shuttered after dark. Go during the day if you want to shop, and in the evening for a quiet, lamp-lit walk.
+  - q: How long should I spend on Pottinger Street?
+    a: Allow 30 to 45 minutes to climb from Queen's Road Central to Hollywood Road while browsing the stalls. Make it two hours or more if you add Gage Street, Lyndhurst Terrace, Tai Kwun or PMQ.
+  - q: When is the best time of year to visit for the costume stalls?
+    a: The weeks before Halloween and Christmas, when the costume and party stock is at its widest. Chinese New Year brings red and gold decorations. Shop early for a specific event, as popular sizes sell out.
+  - q: What is near the top of Pottinger Street?
+    a: Hollywood Road. Tai Kwun, the former Central Police Station, is directly opposite. Antique shops, PMQ and Man Mo Temple are to the west. Lan Kwai Fong and the Central-Mid-Levels Escalator are both a few minutes' walk away.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-25'
 ---
 
 ## A staircase built for a hill
 
-Pottinger Street is mostly steps. From Queen's Road Central it rises toward Hollywood Road in shallow, uneven tiers of granite slabs. Cantonese speakers call it Shek Pan Gai, "stone slab street", and that name tells you more than any sign does.
+Pottinger Street is best known for its steps. From Queen's Road Central it rises toward Hollywood Road in shallow, uneven tiers of granite slabs. Cantonese speakers call it Shek Pan Gai, "stone slab street", and that name tells you more than any sign does.
 
-The slabs are laid with raised edges and gaps on purpose. They give your feet some grip on the slope and send rainwater running downhill. They are also why the street has never become a road for cars, and why it feels slower than the office towers a block away.
+The slabs were left rough so that people could climb the slope without slipping. They were laid slightly higher in the middle of the street, which sends rainwater into the channels on either side. The steps are for pedestrians, while cars use the lower stretch toward Connaught Road Central.
 
 ## Who Pottinger was, and why the street is still here
 
-The street is named after Sir Henry Pottinger, the first Governor of Hong Kong. It dates from the colony's earliest decades, when this slope between the harbour and the hill was the town. Many Central lanes from that period were widened, paved over or flattened. Pottinger Street kept its stones.
+The street is named after Sir Henry Pottinger, the first Governor of Hong Kong. It was laid out around 1845, when this slope between the harbour and the hill was the town, and is thought to have carried goods and building materials up to the new prison and magistracy. Many Central lanes from that period were widened, paved over or flattened. Pottinger Street kept its stones.
 
-Today it is classed as a historical landmark, and it reads like one. Glass towers stand at the bottom on Des Voeux Road Central. Older walk-ups and tenement frontages sit in the middle stretch. Antique shops and galleries line Hollywood Road at the top. Walk it once from bottom to top and you cover a cross-section of the city's growth.
+The stepped section is now part of the Central and Western Heritage Trail. Glass towers stand along the lower stretch near Des Voeux Road Central. Older walk-ups and tenement frontages sit in the middle stretch. Antique shops and galleries line Hollywood Road at the top. Walk it once from bottom to top and you cover a cross-section of the city's growth.
 
 ## Costume season on the slabs
 
@@ -80,7 +81,7 @@ Stock follows the calendar. Halloween and Christmas are when the costume racks t
 
 ## Getting onto the stones
 
-The easiest start is **MTR Central Station, Exit D2**, which comes out on Queen's Road Central. Walk west a few minutes and the slabs begin on your left, climbing uphill. The Des Voeux Road Central tram also stops close to the lower end, and you may find that start more fun.
+The easiest start is **MTR Central Station, Exit D2**, from which you walk to Queen's Road Central and turn right. Walk west a few minutes and the slabs begin on your left, climbing uphill. The Des Voeux Road Central tram also stops close to the lower end, and you may find that start more fun.
 
 Climb upward rather than down. The bottom-to-top route matches the street's history, and it is much easier on wet stone. Allow 30 to 45 minutes if you browse the stalls. Make it a couple of hours if you add the side streets below.
 
@@ -90,14 +91,14 @@ The cross streets are worth as much time as the street itself:
 
 - **Wellington Street**: old-style noodle and congee shops close to the lower half.
 - **Lyndhurst Terrace and Gage Street**: Gage Street's wet market and Lan Fong Yuen, known for Hong Kong milk tea, are a short walk west.
-- **Central-Mid-Levels Escalator**: runs a block or two west, a quick way to carry on uphill.
-- **Hollywood Road**: at the top. Head east toward Tai Kwun, the former Central Police Station compound, or west toward Man Mo Temple, passing the antique dealers.
+- **Central-Mid-Levels Escalator**: runs a block or two west and carries you uphill from 10 am to midnight.
+- **Hollywood Road**: at the top. Cross the road for Tai Kwun, the former Central Police Station compound, or head west past the antique dealers toward Man Mo Temple.
 - **PMQ**: the former Police Married Quarters on Aberdeen Street, now design studios, a few minutes west of the top.
 - **Lan Kwai Fong**: the bar district, just east of the upper section, if you finish in the evening.
 
 ## Browsing the kiosks without blocking the stairs
 
-The stalls are tight and the steps are busy, so a little street manners helps. Step to the side of the slabs before you stop to look. The middle of the staircase is how delivery workers and office staff get up and down the hill. Bags are best worn in front rather than swinging behind you.
+The stalls are tight and the steps are busy, so a little courtesy helps. Step to the side of the slabs before you stop to look. The middle of the staircase is how delivery workers and office staff get up and down the hill. Bags are best worn in front rather than swinging behind you.
 
 Many kiosks are small cash businesses, so carry some Hong Kong dollars. Some take an Octopus card, but don't count on it. Prices are often marked on the goods. If they aren't, just ask. Polite questions work better than hard haggling here. Get permission before photographing a stall owner, though shooting the slope itself is fine.
 
@@ -105,6 +106,6 @@ If you're buying a costume for a particular night, shop well ahead of Halloween.
 
 ## Timing the climb
 
-This is a street that seldom appears on a tourist's first list, and you can see that from how few reviews it has next to Central's big sights. Even in the shopping seasons it doesn't feel like a queue. You can still have the upper steps nearly to yourself.
+The costume stalls draw plenty of shoppers in the weeks before Halloween. The steps can get crowded then. For a quieter walk, try the upper steps outside the festive rush.
 
 Daylight on a weekday shows the stalls at their fullest. In the evening the kiosks close up and the street lamps light the old stone, a good time for photographs on the way to Lan Kwai Fong. After rain, take care: the granite gets slick, so soft-soled shoes that grip are worth wearing. In a Hong Kong summer, climb in the morning and save your energy for Hollywood Road at the top.

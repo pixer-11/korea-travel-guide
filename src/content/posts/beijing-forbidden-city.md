@@ -1,6 +1,6 @@
 ---
 title: 'Forbidden City: Beijing Travel Guide'
-description: Enter from Meridian Gate (Wu Men) on the south side, facing Tiananmen Square, and exit north through Shenwu Gate toward Jingshan Park. Walking the full north-south axis takes about 2.5-3 hours.
+description: How to book Forbidden City tickets from abroad, which gate to use, the opening hours by season, and a route through the palace that leaves time for the quieter side courts.
 country: China
 region: Beijing
 category: attraction
@@ -13,70 +13,107 @@ heroImage:
   source: >-
     https://commons.wikimedia.org/wiki/File:The_Forbidden_City_-_View_from_Coal_Hill.jpg
 place:
-  id: ChIJPdQVRelS8DURnwfTTb3idAY
+  id: ChIJq4HNm91S8DURZGAQm-3qQ94
   name: Forbidden City
-  address: '4 Jing Shan Qian Jie, Dong Cheng Qu, Bei Jing Shi, China, 100009'
+  address: 4 Jing Shan Qian Jie, Dong Cheng Qu, Bei Jing Shi, China, 100009
   rating: 4.6
-  userRatingsTotal: 3242
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=465245964208375711&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  userRatingsTotal: 17082
+  priceLevel: 4
+  googleMapsUrl: https://maps.google.com/?cid=16015903006089306212&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
-  lat: 39.9168038
-  lng: 116.39716209999999
+  lat: 39.916344699999996
+  lng: 116.3971546
   phone: +86 400 950 1925
   openingHours:
     - 'Monday: Closed'
-    - 'Tuesday: 8:30 AM – 4:00 PM'
-    - 'Wednesday: 8:30 AM – 4:00 PM'
-    - 'Thursday: 8:30 AM – 4:00 PM'
-    - 'Friday: 8:30 AM – 4:00 PM'
-    - 'Saturday: 8:30 AM – 4:00 PM'
-    - 'Sunday: 8:30 AM – 4:00 PM'
+    - 'Tuesday: 8:30 AM – 4:30 PM'
+    - 'Wednesday: 8:30 AM – 4:30 PM'
+    - 'Thursday: 8:30 AM – 4:30 PM'
+    - 'Friday: 8:30 AM – 4:30 PM'
+    - 'Saturday: 8:30 AM – 4:30 PM'
+    - 'Sunday: 8:30 AM – 4:30 PM'
+  busyness:
+    updated: 2026-08-04T00:00:00.000Z
+    weekdayBusy:
+      - 11
+      - 12
+      - 13
+      - 14
+      - 15
+    weekendBusy:
+      - 10
+      - 11
+      - 12
+      - 13
+      - 14
+      - 15
+    venueId: ven_34395171332d6d5141475a525544385331396d4e4834714a496843
 tags:
   - beijing
   - Forbidden City
-quickAnswer: Enter from Meridian Gate (Wu Men) on the south side, facing Tiananmen Square, and exit north through Shenwu Gate toward Jingshan Park. Walking the full north-south axis takes about 2.5-3 hours. Book timed tickets online in advance (the Forbidden City caps daily visitors and often sells out), and aim for a weekday morning right at opening to beat the crowds that build steadily after 10am.
+quickAnswer: 'Book first: the Forbidden City sells no tickets on the day. They go on sale at 8pm Beijing time seven days ahead, on the Palace Museum''s own site, against your passport number. Everyone goes in from the south, through the Meridian Gate, and leaves by the north or the east gate. Allow about three hours for the central halls and one side gallery. It opens at 8:30am and is closed on Mondays, except on public holidays.'
 faq:
   - q: How do I get tickets to the Forbidden City?
-    a: Tickets must be booked online in advance (official Palace Museum website or app) with your passport number. There is no reliable same-day gate sale, and popular dates sell out, especially weekends and holidays.
+    a: On the Palace Museum's booking site, bookingticket.dpm.org.cn, which has an English version and takes foreign cards. Sales open at 8pm Beijing time seven days before the visit, with one ticket per passport and none on the day itself. Pick a morning or an afternoon slot, and bring the passport you booked with. The museum says it has authorised no other seller.
   - q: How long should I spend inside?
-    a: Plan on 2.5 to 3 hours for a walk through the main south-north axis plus one or two side galleries; history enthusiasts can easily spend a full day.
+    a: Two hours is enough to walk the central axis from gate to gate. With three you can add the Treasure Gallery or the Clock Gallery. The museum also suggests routes for half a day and a full day, which suit anyone who likes side courts and exhibitions.
   - q: What's the nearest subway station?
-    a: Tian'anmen East or Tian'anmen West, both on Line 1 — either puts you within a short walk across Tiananmen Square to the ticket entrance near Wu Men (Meridian Gate).
+    a: Tian'anmen East and Tian'anmen West, both on Line 1. From either you walk north through the Gate of Heavenly Peace to the Meridian Gate, with a security check on the way; that passage is open from 8am to 4pm, Tuesday to Sunday. If you are going only to the palace, you can avoid the queue for the square by coming along the moat, from Nanchizi Street on the east side or Nanchang Street on the west.
   - q: When is the best time of day to avoid crowds?
-    a: Go straight to the entrance at opening time on a weekday morning; the central halls get progressively busier from mid-morning onward, especially on weekends.
+    a: Opening time on a weekday between November and March, the museum's low season. July, August and the first week of October are the busiest, and days with fresh snow sell out. Morning tickets have to be used by noon, and afternoon tickets are accepted from 11am.
   - q: What should I see nearby afterward?
-    a: Exit north through Shenwu Gate and walk a few minutes to Jingshan Park, where the hilltop pavilion gives a panoramic view over the palace's golden rooftops.
+    a: 'Jingshan Park, across the street from the north gate: the pavilion on its middle hill looks straight down on the palace roofs. You can buy a ticket at its gate on the day, with your passport. Tiananmen Square, south of the palace, is free but needs its own booking one to seven days ahead.'
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-27'
+updatedDate: '2026-12-25'
+gallery:
+  - url: https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/The_Palace_Museum.jpg/1280px-The_Palace_Museum.jpg
+    credit: 'Photo: Kikolipu / Wikimedia Commons (CC0)'
+    license: wikimedia
+    source: https://commons.wikimedia.org/wiki/File:The_Palace_Museum.jpg
 ---
-You feel the scale before you understand it. Standing at the Meridian Gate, Wu Men, the crenellated wings curve around you like a stone embrace, and the crowd funnels through a single opening in a wall that once separated the emperor from everyone else on earth. Completed in 1420 under the Yongle Emperor, this was the seat of Ming and Qing power for nearly five centuries, and it still holds together as one continuous, walled world: 980-odd buildings, nested courtyards, and not a single modern structure to break the spell once you're inside.
+The Forbidden City was finished in 1420 and was the palace of the Ming and Qing emperors until the last of them gave up the throne in 1912. About 980 buildings still stand inside the moat, lined up from south to north. It has been a museum since 1925, which is why tickets and signs say Palace Museum. For a visitor, two things matter more than any date: you need a ticket before you go, and there is only one way in.
 
-## Orientation: how the palace is built
+## Tickets: book a week ahead
 
-The Forbidden City runs on a strict north-south spine. You enter from the south at Wu Men, cross the vast paved expanse of the Outer Court (where the Hall of Supreme Harmony (Taihe Dian) rises on its triple marble terrace, the largest wooden structure of its kind in China) then pass into the Inner Court, the emperor's actual living quarters, tighter and more human in scale.
+- **On sale:** 8pm Beijing time, seven days before the visit. Popular days sell out, so be ready at eight.
+- **Where:** bookingticket.dpm.org.cn, in English, with a passport and a foreign card. The Palace Museum says it has authorised no other seller.
+- **Which slot:** morning tickets have to be used by noon; afternoon tickets are accepted from 11am.
+- **Side galleries:** the Treasure Gallery and the Clock Gallery have tickets of their own, on sale at the same moment. Add them when you book.
 
-The axis ends at Shenwu Gate on the north wall. Most visitors walk south to north, which is also the direction the ticketing and security queues push you, so don't fight it.
+Bring the passport itself. Foreign visitors go through the manual ticket lane at the Meridian Gate.
 
-## What to actually look at
+## Opening hours
 
-Don't just photograph the big halls and move on. Duck into the side courtyards. The Hall of Clocks and Watches and the Treasure Gallery in the eastern sections hold some of the finest decorative arts anywhere in China, and they're usually far less crowded than the central axis. The Imperial Garden just before Shenwu Gate is small but dense with twisted cypress trees, rockeries, and pavilions, a good place to sit for ten minutes before you're spat back out into modern Beijing.
+- **1 April to 31 October:** 8:30am to 5pm, last entry 4pm
+- **1 November to 31 March:** 8:30am to 4:30pm, last entry 3:30pm
+- **Mondays:** closed, except on public holidays
 
-Look down as much as up: the drainage carvings, the bronze vats once filled with water for firefighting, the worn stone dragons on the terraces all reward slow attention.
+## Getting to the right gate
 
-## Getting there
+Every visitor enters through the Meridian Gate (午门, Wumen) on the south side. Shenwumen in the north and Donghuamen in the east are exits only, so a taxi that drops you at the north gate leaves you with a long walk round the moat.
 
-The nearest subway stop is Tian'anmen East or Tian'anmen West, both on Line 1, from either, it's a walk across Tiananmen Square and under the Chairman Mao portrait at the Gate of Heavenly Peace to reach the Forbidden City's ticket entrance near Wu Men. Security screening here is airport-style, so budget extra time. The complex sits in Dong Cheng District, and once you exit north at Shenwu Gate you're a few minutes' walk from Jingshan Park, whose central hill gives you the classic postcard view down over the palace's golden roofs.
+By metro, take Line 1 to Tian'anmen East or Tian'anmen West and walk north through the Gate of Heavenly Peace. There is a security check, and the passage is open from 8am to 4pm, Tuesday to Sunday. During big holidays trains may pass both stations without stopping.
+
+If the palace is all you want to see, there is a quieter way. Follow Nanchizi or Beichizi Street on the east side, or Nanchang or Beichang Street on the west, and then the moat to the Meridian Gate. This skips the queue for Tiananmen Square, which is free but needs a booking of its own.
+
+## A route that works
+
+1. **The three great halls.** Behind the Meridian Gate a wide courtyard leads to the Hall of Supreme Harmony on its three-tiered marble terrace, with the halls of Central Harmony and Preserving Harmony behind it. The tour groups gather here, so do this part first.
+2. **The living quarters.** Beyond the Gate of Heavenly Purity everything becomes smaller. West of the axis is the Hall of Mental Cultivation, where the later Qing emperors lived and worked. It reopened in December 2025 after almost ten years of restoration.
+3. **One side gallery.** The Treasure Gallery in the north-east has gold and jade, the Nine Dragon Screen and the first two courtyards of the Qianlong Garden, open to visitors since 2025. The Clock Gallery shows the clocks the Qing court collected.
+4. **The Imperial Garden, and out.** Old cypresses, rockeries and pavilions, then the north gate.
+
+Some halls close for repairs at short notice; Yanxi Palace has been shut since the autumn of 2026 with no date for its return. The map on the museum's site shows what is open.
+
+## Bags, wheelchairs and small rules
+
+Bags checked in at the Meridian Gate can be taken to the north gate for you free of charge, as long as they hold nothing valuable or fragile. The visitor centre has wheelchairs and pushchairs. Flash and tripods are not allowed in the exhibition halls, and drones, bicycles and scooters are not allowed at all. There is little shade in the courtyards and the paving is uneven, so wear good shoes and take a hat in summer.
 
 ## When to go
 
-Spring (April-May) and autumn (September-October) give you mild temperatures and the clearest light for photos across those long courtyards. Summer is hot with little shade over the open plazas, and winter is cold but genuinely atmospheric, with far fewer people and snow occasionally dusting the roof tiles. Whatever the season, the palace does not sell tickets at the gate, you need a timed-entry booking in advance, and days can and do sell out, especially weekends and Chinese public holidays.
+November to March is the low season: cold, often clear, and easier to walk around in. Snow is the exception, because everyone wants that photograph and the tickets go at once. July, August and the first week of October are the busiest.
 
-## How to visit like a local
+## Afterwards
 
-This is one of the most visited sites on the planet, not a quiet corner of Beijing, so plan around the crowds rather than pretending you'll avoid them entirely. Arrive right as it opens and head first to the Outer Court's big halls before the tour groups catch up, by mid-morning the central axis is dense with people, and it only builds through early afternoon.
-
-Buy your ticket online in advance through the official Forbidden City (Palace Museum) website or app using your passport number, since same-day gate sales aren't reliably available; payment inside the complex for any extras is mostly mobile (WeChat Pay/Alipay), so carry your phone rather than relying on cash. The single biggest mistake visitors make is trying to see everything: pick the Outer Court halls, one or two eastern side galleries, and the Imperial Garden, and let the rest go rather than rushing the whole 180-acre complex in one exhausted lap.
-
-Wear real walking shoes, the ground is uneven paving stone throughout, and know there's minimal shade, so bring water and a hat in summer. Combine the visit with Tiananmen Square beforehand and Jingshan Park afterward for the skyline view; together it makes a natural half-day arc through the historic center of Beijing.
+Cross the street from the north gate to Jingshan Park and climb to Wanchun Pavilion on the middle hill, where the whole palace lies below you. The park is open until 9pm from April to October and until 8pm from November to March. Tickets are sold on the day at the south gate, opposite the palace; bring your passport. For food and shops, leave by Donghuamen instead: Wangfujing is about 800 metres to the east.

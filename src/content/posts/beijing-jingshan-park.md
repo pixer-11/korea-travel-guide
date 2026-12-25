@@ -1,6 +1,6 @@
 ---
 title: 'Jingshan Park: Beijing Travel Guide (4.6★)'
-description: Jingshan Park sits directly north of the Forbidden City in Xicheng District, Beijing, and its central hill is the single best vantage point over the palace's golden roofs. 4.6★ (1,631 reviews). What visitors say, hours, and tips.
+description: 'How to see the Forbidden City from above: which peak to climb in Jingshan Park, when the gates open, how to buy a ticket with a passport, and what stands behind the hill.'
 country: China
 region: Beijing
 category: attraction
@@ -26,11 +26,10 @@ gallery:
 place:
   id: ChIJiaRNz-BS8DURW2N_nAufVJU
   name: Jingshan Park
-  address: '44 Jing Shan Xi Jie, 景山 Xi Cheng Qu, Bei Jing Shi, China, 100009'
+  address: 44 Jing Shan Xi Jie, 景山 Xi Cheng Qu, Bei Jing Shi, China, 100009
   rating: 4.6
   userRatingsTotal: 1631
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=10760400281914008411&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=10760400281914008411&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 39.9250988
   lng: 116.39684329999999
@@ -50,7 +49,6 @@ place:
       - 17
       - 18
       - 19
-      - 21
     weekendQuiet:
       - 7
       - 8
@@ -66,74 +64,52 @@ place:
       - 18
       - 19
       - 20
-      - 21
     venueId: ven_554a566675416e5f4e32575255443853422d7a4e5261694a496843
+  hoursOmitted: 'two seasons, both given in the text: April to October 6:00-21:00, November to March 6:30-20:00'
 tags:
   - beijing
   - park
-quickAnswer: >-
-  Jingshan Park sits directly north of the Forbidden City in Xicheng District,
-  Beijing, and its central hill is the single best vantage point over the
-  palace's golden roofs. It's calmest on weekdays and weekends alike between 7am
-  and 11am; avoid noon to 10pm on weekends when the paths fill up. Budget 45–60
-  minutes for the climb and viewing pavilion.
+quickAnswer: Jingshan Park is the hill across the street from the Forbidden City's north gate, and the pavilion on its middle peak looks straight down on the palace roofs. Buy a ticket at the south, east or west gate with your passport; there's no need to book. Come before 11am, when it's quietest, and budget 45–60 minutes. It opens at 6am from April to October and at 6:30am from November to March.
 faq:
-  - q: How do I get to Jingshan Park?
-    a: >-
-      Walk north from the Forbidden City's Shenwumen (North Gate); the park's
-      south gate faces it directly. By subway, Line 6's Beihai North station is
-      about a 10-minute walk, Line 8's Shichahai station about 15 minutes.
-  - q: What is the best time to visit for the view and fewest crowds?
-    a: >-
-      7am to 11am on either a weekday or weekend is consistently the quietest
-      window. Weekends get busy from noon through 10pm, so avoid arriving midday
-      if you can.
+  - q: How do foreign visitors buy a ticket for Jingshan Park?
+    a: Take your passport to the window at the south, east or west gate on the day. Cash, foreign bank cards, WeChat and Alipay are accepted, and no reservation is needed. You can also book up to seven days ahead at bjgyol.com.cn, but the site asks for a mainland Chinese phone number.
+  - q: What are the opening hours of Jingshan Park?
+    a: From April to October it is open from 6am to 9pm, with last entry at 8:30pm. From November to March the hours are 6:30am to 8pm, with last entry at 7:30pm. Shouhuang Palace, behind the hill, is closed on Mondays except on public holidays.
+  - q: When is the best time for the view?
+    a: Before 11am, the quietest part of any day. You look south over the palace, so the light is better in the morning or late afternoon than at midday. At weekends the paths fill up from noon.
   - q: How long does a visit take?
-    a: >-
-      Most people spend 45–60 minutes: the climb to Wanchun Pavilion, time at
-      the top for photos, and a walk back down through one of the side gardens.
-  - q: Is there an entrance fee?
-    a: >-
-      Yes, a small fee is charged at all gates (south, north, east, west); most
-      visitors pay by mobile QR code (Alipay/WeChat Pay), though cash is
-      generally accepted too.
-  - q: What else is nearby?
-    a: >-
-      The Forbidden City is immediately south, Beihai Park is a short walk west,
-      and the Shichahai lake district with its hutongs is about 15 minutes on
-      foot.
+    a: Most people need 45 to 60 minutes for the climb, the view from Wanchun Pavilion and the walk down. Add a little more for Shouhuang Palace or, in spring, the peonies.
+  - q: How do I get to Jingshan Park?
+    a: From the Forbidden City, leave by the north gate and cross the street. From elsewhere, take metro Line 8 to the National Art Museum and change to bus 58 or 111 for the east gate, or take bus 58, 101, 103, 109 or 124 to Shenwumen for the south gate.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-22'
+updatedDate: '2026-12-25'
 ---
-Jingshan Park is an artificial hill built from the earth dug out to create the Forbidden City's moats, piled up directly behind the palace's north gate. That's the whole trick of the place: climb roughly 45 meters and the entire Forbidden City unrolls below in a straight axis of yellow roof tiles.
+Jingshan is a man-made hill. When the moat of the Forbidden City was dug in the early 15th century, the earth was heaped up behind the north gate, and 45.7 metres was enough to make it the highest point in the old city. From the top the palace lies below you, one yellow roof behind another, all the way south.
 
-## The hill and the view
+## The climb
 
-Five peaks run across the ridge, each topped with a pavilion built in the Qing dynasty. Wanchun Pavilion, the central and tallest one, is the photo everyone comes for: Forbidden City in the foreground, CBD skyline behind it, hills faintly visible on clear days. The climb itself is short, a series of stone stairs and switchbacks, steep enough to feel like a bit of a workout.
+Five small peaks run along the ridge, each with a pavilion on top. Make for the middle one. Wanchun Pavilion, built in 1750, stands right on the city's old central axis. From its terrace you look south over the palace, north to the Drum Tower and west to the white pagoda in Beihai Park. The steps are steep in places, but the climb is short.
 
-Skip the side pavilions if you're short on time. Wanchun alone gives the full panorama, and it's directly on the central north-south axis with the palace.
+The palace is to the south, so around midday the sun is in front of you. In the morning and late afternoon it comes from the side and picks out the yellow tiles.
 
-## Getting there and layout
+## What else is in the park
 
-The park's south gate faces the Forbidden City's Shenwumen (North Gate) directly across the street, making it the natural next stop after a palace visit. Line 8 subway's Shichahai station is a 15-minute walk northwest; Line 6's Beihai North station is closer, about 10 minutes.
+- **Qiwang Tower**, just inside the south gate: pupils of the imperial school in the grounds came here to honour Confucius.
+- **The locust tree** on the eastern slope: the Chongzhen Emperor, the last of the Ming, hanged himself here in 1644 as rebels took the city.
+- **Shouhuang Palace**, on the axis behind the hill: the Qing emperors kept their ancestors' portraits in these halls. They are closed on Mondays, except on public holidays.
+- **Peonies**, in bloom from mid or late April into May. The park puts on a flower show then, and tickets cost more while it lasts.
 
-The park is laid out symmetrically around the central hill. Beyond the peaks, look for:
+## Tickets and gates
 
-- Chonghua Palace and Fuxiang Pavilion, former imperial garden buildings on the east side
-- The locust tree site near the east gate
-- Peony and lilac gardens flanking the lower slopes, best in April and May
+Take your passport to the ticket window at the south, east or west gate. You can pay in cash, by foreign bank card, or with WeChat or Alipay, and you don't need a reservation. Some official pages still carry an old rule that foreign visitors must phone a day ahead; the parks authority has since said it isn't necessary. If in doubt, call the park on +86 10 6403 8098, in English from 8am to 5pm.
 
-## Timing the crowds
+- **South gate:** opposite the north gate of the Forbidden City. Bus stop Shenwumen, lines 58, 101, 103, 109 and 124.
+- **East gate:** bus stop Jingshan East Gate, lines 58, 111 and 124. You can also catch the 58 and 111 at the National Art Museum station on metro Line 8.
+- **West gate:** bus stop Xibanqiao, lines 5 and 58. The east gate of Beihai Park is a short walk away.
 
-Weekday and weekend mornings between 7am and 11am are the quiet window, before tour groups arrive from the palace next door. Weekends turn busy fast, with crowds building from late morning and holding steady through the afternoon.
+## When to go
 
-Sunrise and sunset are popular for photos precisely because the light hits the golden roofs at an angle, so expect company at the summit even in the early morning slot. Arrive right at opening if you want the pavilion platform to yourself for even a few minutes.
+The hill is calmest before 11am, on weekdays and at weekends alike. After that it fills up, from noon at weekends and from about 1pm on weekdays, and stays busy until evening. Early in the day you share the lower paths with neighbours who come to dance, sing and practise tai chi.
 
-## Buying in and moving through
-
-Entry is a small fee, paid at gates on the south, north, east or west sides; bring cash or be ready to scan a QR code, as most Beijing park ticket booths now favor mobile payment (Alipay or WeChat Pay) over card. Bag checks are routine at every gate, same as at the Forbidden City.
-
-Most visitors enter from the south gate and exit north, or reverse it depending on which subway station they're headed to next. The park is well-visited enough that pairing it with an early Forbidden City visit, rather than treating it as a standalone trip, is how most people fit it in without doubling back across the city.
-
-Locals use the park for morning tai chi and fan dancing near the lower gardens, mostly before 8am; it's worth a look even if the summit is your main goal.
+The Forbidden City lets people out only by the north and east gates, so many of them climb the hill straight afterwards. If your legs have had enough, come back the next morning instead. You'll recognise the roofs you walked under.

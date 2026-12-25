@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: taipa-village-rua-do-cunha
-srcHash: 'c0fb72ac3a1a'
+srcHash: 'bd9fdb0dbc9f'
 title: 'Rua do Cunha: guía de viaje de Taipa Village (4.2★)'
 description: En el pueblo de Taipa, en Macao, se encuentra la Rua do Cunha, una estrecha calle peatonal de tentempiés. Con una valoración de 4.2★ (940 reseñas), aquí encontrará la opinión de los visitantes, los horarios y consejos prácticos.
 quickAnswer: En pleno pueblo de Taipa (Taipa Village), en Macao, la Rua do Cunha es una estrecha calle peatonal dedicada a los tentempiés. Merece la visita por sus galletas de almendra, sus bocadillos de chuleta de cerdo, la serradura y las tartaletas de huevo. A pocos minutos a pie quedan las Casas-Museo de Taipa. La calle está abierta a todas horas, aunque cada tienda tiene su propio horario. Para recorrerla picoteando sin prisa, basta con una o dos horas.
@@ -20,15 +20,15 @@ faq:
 
 ## Una calle hecha para picotear
 
-La Rua do Cunha apenas es más ancha que un carrito de reparto. A ambos lados se alinean edificios bajos de dos plantas, pintados con los amarillos, verdes y rosas de la época portuguesa de Macao. Como los comercios se abren directamente a la acera, la calle entera funciona como un largo mostrador.
+La Rua do Cunha tiene unos cinco metros de ancho. A ambos lados se alinean edificios bajos de dos plantas, pintados con los amarillos, verdes y rosas de la época portuguesa de Macao. Como los comercios se abren directamente a la acera, la calle entera funciona como un largo mostrador.
 
 En la esquina, levante la vista para ver el rótulo de la calle. Como casi todos los de Macao, está hecho de azulejos azules y blancos y muestra el nombre portugués junto al chino, 官也街 (Kun Ya Kai). Esa convivencia de idiomas resume bien el lugar: es una calle de comida cantonesa con ropaje portugués.
 
-La mayoría de quienes visitan Macao no pasan nunca de la península a Taipa, y el público de los casinos del Cotai Strip rara vez sale al exterior. Por eso la Rua do Cunha resulta un hallazgo más tranquilo y a escala más humana: más que un centro comercial, es una calle de pueblo.
+Los restaurantes y las tiendas de dulces de la Rua do Cunha atraen a un público constante. Esta pequeña calle de pueblo se llena de gente, sobre todo los días festivos.
 
 ## Qué comprar, bocado a bocado
 
-En la Rua do Cunha se va a picar algo, no a sentarse a comer. Estas son las especialidades que le han dado fama:
+En la Rua do Cunha hay tanto puestos de tentempiés como restaurantes donde sentarse a comer. Estas son las especialidades que le han dado fama:
 
 - **Galletas de almendra:** redondas, prensadas y de textura que se deshace en la boca. Se venden en latas y cajas y son el recuerdo clásico de Macao.
 - **Bocadillo de chuleta de cerdo (猪扒包):** una chuleta marinada dentro de un panecillo crujiente. Es el bocadillo más célebre de Macao.

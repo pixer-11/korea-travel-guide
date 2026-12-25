@@ -53,7 +53,9 @@ faq:
   - q: "What is near the Stadtgraben?"
     a: "At the north end are the Triton fountain, the Hofgarten park and the Kö-Bogen. The Altstadt, Carlsplatz market and the Rhine promenade are a short walk west."
 aiGenerated: true
-draft: false
+draft: true
+heldReason: duplicate
+heldFinal: the moat down the middle of the same street; dusseldorf-konigsallee (3,348 reviews against 104) describes both and receives this address. Decided 2026-12-25.
 ---
 
 ## Water down the middle of the Kö

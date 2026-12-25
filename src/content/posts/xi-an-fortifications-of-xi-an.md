@@ -1,12 +1,9 @@
 ---
-title: 'Fortifications of Xi''an: Travel Guide'
-description: >-
-  The Xi'an City Wall is the most complete ancient city fortification surviving
-  in China — a 13.7km rectangular loop of Ming-dynasty ramparts, moat, and
-  watchtowers you can walk, cycle, or golf-cart around.
+title: 'Xi''an City Wall: Travel Guide'
+description: The Xi'an City Wall is a 13.7km rectangle of Ming-dynasty ramparts around the old city, wide enough on top to cycle. Which gate to use, how the bikes work and when to go up.
 country: China
 region: Xi'an
-category: hidden-gem
+category: attraction
 pubDate: '2026-08-02T09:39:50.713Z'
 heroImage:
   url: >-
@@ -15,7 +12,11 @@ heroImage:
   license: wikimedia
   source: >-
     https://commons.wikimedia.org/wiki/File:City_wall_of_Xi%27an_51550-Xian_(27959363326).jpg
-gallery: []
+gallery:
+  - url: https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Towers_of_ancient_city_wall%2C_Xi%27an%2C_China_-_panoramio.jpg/1920px-Towers_of_ancient_city_wall%2C_Xi%27an%2C_China_-_panoramio.jpg
+    credit: 'Photo: Aaron Zhu / Wikimedia Commons (CC BY-SA 3.0)'
+    license: wikimedia
+    source: https://commons.wikimedia.org/wiki/File:Towers_of_ancient_city_wall,_Xi%27an,_China_-_panoramio.jpg
 place:
   id: ChIJodN_-FZ6YzYRhtqcQ2dSq7k
   name: Fortifications of Xi'an
@@ -29,74 +30,60 @@ place:
   lng: 108.94724099999999
 tags:
   - xi'an
-  - hidden gem
-quickAnswer: >-
-  The Xi'an City Wall is the most complete ancient city fortification surviving
-  in China — a 13.7km rectangular loop of Ming-dynasty ramparts, moat, and
-  watchtowers you can walk, cycle, or golf-cart around. Enter at South Gate
-  (Yongningmen) for the best sense of scale, allow 2-3 hours to cycle the full
-  loop, and go in late afternoon when the stone glows amber and the crowds thin
-  out.
+  - Xi'an City Wall
+quickAnswer: The Xi'an City Wall is a 13.7km rectangle of Ming-dynasty ramparts around the old city, and you can walk or cycle along the top. Go up at the South Gate (Yongningmen, metro Line 2), which has the grandest gatehouse and is one of the last to close. Allow an hour for a stroll between two gates or about three for a circuit by bike, and aim for the last couple of hours of daylight.
 faq:
   - q: How do I get to the Xi'an City Wall?
-    a: >-
-      Take metro Line 2 to Yongningmen (South Gate) station and walk up to the
-      South Gate entrance, the most atmospheric of the four main gates. Other
-      access points ring the whole wall near the old city center, close to the
-      Bell Tower.
-  - q: How long should I plan to spend there?
-    a: >-
-      Walking a short stretch and taking photos takes under an hour; renting a
-      bike and doing the full 13.7km loop takes roughly 2-3 hours including
-      stops at watchtowers.
-  - q: Is it better to walk or cycle?
-    a: >-
-      Cycling is the classic way to experience the wall and is far less tiring
-      given the loop's length; bikes and electric carts are rented at the gates,
-      with fixed return points, so plan your route around getting back to a
-      rental station.
-  - q: What's the best time of day to visit?
-    a: >-
-      Early morning is quiet and cool with locals exercising along the ramparts;
-      late afternoon into evening gives the best light and, after dark, the wall
-      and moat are illuminated for photos.
-  - q: Is the City Wall crowded like other Xi'an sights?
-    a: >-
-      It's well regarded but still relatively under the radar compared to the
-      Terracotta Army or Muslim Quarter, so you can usually find quieter
-      stretches away from South Gate even during the day.
+    a: Take metro Line 2 to Yongningmen Station. Leave by Exit D1 or A1 and walk north for about five minutes to the South Gate. From the Bell Tower it is a 10 to 15 minute walk straight down Nan Dajie (South Street).
+  - q: Can I cycle the whole way round?
+    a: Nearly. The section beside the South Gate is closed to bikes, so riders start at the rental station on one side of it, finish at the one on the other and walk the gap, a little over a kilometre. The loop takes two to three hours with stops. During the New Year lantern festival the no-cycling section is longer.
+  - q: What time does the wall open and close?
+    a: The gates open at 8am. The South Gate, Zhongshan Gate and Jianguo Gate stay open until 10pm for most of the year, while the North, East and West Gates close at 8pm. Closing times can be earlier in winter, so check on the day if you're planning an evening visit.
+  - q: Do I need to book?
+    a: Not normally. Tickets are sold at the gates and in the wall's WeChat mini-program, and bike hire is paid for separately on top. The exception is the lantern festival around Chinese New Year, which has its own ticket and can sell out.
+  - q: Is there a way up without stairs?
+    a: The lift at Hanguang Gate is the only one, and it isn't always running, so ask before you go. The top of the wall is level, and electric carts run between the gates for anyone who would rather not walk or ride.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-20'
+updatedDate: '2026-12-25'
 ---
-You come up the ramp expecting a ruin and instead find a fully intact rampart wide enough to drive a bus down. That's the first surprise of Xi'an's city wall: it isn't a fragment behind glass, it's a continuous, walkable fortress loop encircling the entire old city, thick grey brick underfoot, crenellations marching off in both directions until they disappear around a curve you can't see the end of.
+From the pavement the wall looks like a cliff of grey brick with traffic pouring through the holes in it. Climb the steps at the South Gate and the noise drops away. You're standing on a roadway 12 to 14 metres wide that runs in a straight line to the next tower, and to the one after that.
 
-## Why it's worth your time
+## A wall that stayed up
 
-Most Chinese cities tore their walls down in the 20th century to build ring roads. Xi'an didn't, and what survives is the largest and best-preserved city wall in the country, a rectangle roughly 13.7 kilometers around, built on Tang-dynasty foundations and rebuilt to its current form under the early Ming emperors in the 1370s. Outside the wall runs a wide moat; inside it, watchtowers, ramp gates, and a surprisingly green parkland strip where locals do tai chi at dawn.
+Most Chinese cities pulled their walls down in the 20th century to make room for roads. Xi'an kept its own, and at 13.7km round it is the most complete city wall left in China.
 
-It's a working monument, not a museum piece, and that's what makes an hour or two up top feel different from most "ancient wall" stops elsewhere in Asia.
+The shape you see is Ming. Builders raised it in rammed earth in the 1370s, following the walls of the Tang imperial city along the south and west sides, and the brick skin was added in 1568. The gatehouses have been burnt and rebuilt more than once. The arrow tower at the South Gate was destroyed in the siege of 1926 and only went back up in 2013–14.
 
-## Getting there and getting up
+Outside the wall run the moat and a ring of parkland, which is free to enter. Early in the morning it fills with people doing tai chi and dancing.
 
-The wall rings the entire city center, so you don't so much "arrive" as pick an entrance. The four main gates align with the compass (Yongningmen (South Gate), Anyuanmen (North), Changlemen (East), and Andingmen (West)), and South Gate is the most atmospheric, with a restored barbican, drawbridge, and moat crossing that gives you a sense of what an approaching army would have faced.
+## Which gate to use
 
-Xi'an's metro Line 2 stops at Yongningmen (South Gate) station, putting you a short walk from the ramp. Line 2 and Line 1 also brush the Bell Tower area a few minutes' walk from the wall's inner ring. Access points with ticket booths and stairs or ramps up onto the wall are spaced around the loop, so you can choose an entrance close to wherever else you're staying in the old town.
+The four old gates face the points of the compass: Yongning (south), Changle (east), Anyuan (north) and Anding (west). There are 15 places to get up in all, so you can choose by what you want to see next.
 
-## What to actually do up there
+- **South Gate (Yongningmen):** the one for a first visit. It has the moat, the drawbridge and the best-preserved barbican, with bike hire close by. Take metro Line 2 to Yongningmen Station, Exit D1 or A1.
+- **Wenchang Gate:** about 1km east of the South Gate, or 20 minutes on foot along the top. Come down here for the Forest of Stone Steles museum and Shuyuanmen, the old calligraphy street.
+- **Hanguang Gate:** about 1.5km west of the South Gate. A small museum with its own opening hours protects the remains of the Tang gate that stood here, and this is the gate with a lift.
+- **Zhongshan Gate:** on the east side, next to the Yongxingfang food street. It's about 4.5km from the South Gate, a little over an hour's walk.
 
-Once you're on top, the wall itself is the attraction: wide enough (12-14 meters) that it was historically used as a parade and defense platform, now used for a dedicated cycling path and pedestrian walkway. Renting a bike at the gate and riding a stretch, or the full loop if you have the stamina, is the classic way to experience it; electric golf carts are also available for those who don't want to walk or pedal far.
+All of them open at 8am. The South, Zhongshan and Jianguo gates stay open latest, until 10pm for most of the year, while the North, East and West Gates shut at 8pm. If you lose track of time up there, staff stay on to let people out at the East, North, West and Zhongshan gates and on the city side of the South Gate.
 
-Watchtowers and corner turrets punctuate the route at intervals, and gaps between the crenellations were originally arrow slits for archers. Look down on the inner side and you'll see the moat gardens and the low rooftops of the old city; look toward the center and the Bell Tower and Drum Tower rise above the rooftops, illuminated gold after dark.
+## Riding it
 
-## When to go
+Bikes are rented on top of the wall, from stations near the main gates. You leave a deposit, take one for three hours and can hand it back at any station, so half a circuit is a perfectly good plan. They're heavy, with fat tyres, and the old brick still rattles your wrists.
 
-Early morning brings soft light and locals exercising along the ramparts; late afternoon into early evening brings warm light on the brick and, after dusk, the wall and moat are lit up, which is when photographs of the gates look their best. Spring (March-May) and autumn (September-November) give you mild temperatures for the exposed, shade-free walk or ride, summer up there is hot with no real cover, and midday sun reflecting off the stone makes an already long loop feel longer.
+The stretch beside the South Gate, a little over a kilometre, is closed to cyclists. A full circuit starts at the station on one side of the gate, ends at the one on the other and finishes with a walk. Two to three hours is comfortable with stops. The stations stop renting around 8pm and may close in heavy rain. Riders have to be between 12 and 65 and at least 1.3 metres tall, and under-18s need an adult riding with them. The bigger stations have tandems and child seats.
 
-## How to visit like a local
+On foot the whole wall takes three to four hours and gets repetitive. South Gate to Wenchang Gate is the better short walk.
 
-This is a well-preserved landmark rather than a secret, but it's genuinely under the visited-by-tourists radar compared to the Terracotta Army or Muslim Quarter, so you can still get a stretch of wall almost to yourself, especially away from South Gate. Buy your entry ticket at whichever gate you pick, South Gate and East Gate tend to have the steadiest ticket-counter lines, and confirm current opening hours and ticket prices before you go, since they can shift seasonally.
+## Sunset, seasons and the lantern festival
 
-Locals doing their morning walk or tai chi routine tend to use the wall as a park, not a photo op, so keep to the outer edge if you're not moving fast on a bike. If you rent a bicycle, note the return points are fixed at specific gates, not wherever you stop, so plan your loop distance around getting back to a rental station rather than pushing on impulsively.
+There is no shade at all up there. In summer go early or wait until about 5pm. In winter the crowds thin out and the wind is what you dress for. Spring and autumn are the easiest. Inside the wall you look down on tiled roofs and the Bell Tower, and outside it on glass towers. After sunset the gatehouses and parapets are lit, so going up late and coming down in the dark gives you both.
 
-Bring a portable charger and water; there's little shade and few shops once you're up on the ramparts, and the flat brick surface makes the distances deceptively longer on foot than they look from ground level.
+Around Chinese New Year the southern stretch, from Hanguang Gate to Heping Gate, hosts a lantern festival with its own, dearer ticket, which lets you in at any of the five gates along it. In 2027 it is due to run from 1 January to 5 April. During the festival cycling is banned between Hanguang Gate and Jianguo Gate, and the bike stations west of the South Gate and east of Wenchang Gate are closed. If riding is the point of your visit, go up at the East, North or West Gate. An ordinary ticket still covers the wall outside the festival area.
+
+## Before you go up
+
+Buy your ticket at the gate or in the wall's WeChat mini-program. Bike hire is paid for separately on top. Most people pay by phone, and a little cash is a sensible fallback. Bring water, since the stalls near the gates charge sightseeing prices, and a hat from May to September. The brick is uneven in places and slippery after rain, so flat shoes with some grip are best.
+
+Locals come up for their morning exercise, so slow down around them if you're riding. The Muslim Quarter is about 20 minutes' walk from the South Gate, which makes it the natural place for dinner afterwards.

@@ -1,53 +1,65 @@
 ---
 lang: es
 slug: beijing-forbidden-city
-srcHash: 'e15d640e8503'
+srcHash: 'abf51501fd51'
 title: 'Ciudad Prohibida: Guía de viaje a Pekín'
-description: Entra por la Puerta del Meridiano (Wu Men) en el lado sur, frente a la plaza de Tiananmén, y sal por el norte a través de la Puerta Shenwu hacia el parque Jingshan; recorrer todo el eje norte-sur toma entre 2,5 y 3 horas.
-quickAnswer: Entra por la Puerta del Meridiano (Wu Men) en el lado sur, frente a la plaza de Tiananmén, y sal por el norte a través de la Puerta Shenwu hacia el parque Jingshan; recorrer todo el eje norte-sur toma entre 2,5 y 3 horas. Reserva las entradas con horario fijo por internet con antelación (la Ciudad Prohibida limita el número de visitantes diarios y suele agotarse), y procura ir un día laborable a primera hora de la apertura para evitar las multitudes, que aumentan de forma constante a partir de las 10 de la mañana.
+description: Cómo reservar desde el extranjero las entradas de la Ciudad Prohibida, por qué puerta se entra, el horario según la temporada y un recorrido que deja tiempo para los patios laterales, más tranquilos.
+quickAnswer: 'Reserve primero: la Ciudad Prohibida no vende entradas para el mismo día. Salen a la venta siete días antes, a las 20:00 hora de Pekín, en la web del Museo del Palacio, y se compran con el número de pasaporte. Todo el mundo entra por el sur, por la Puerta del Meridiano, y sale por la puerta norte o por la este. Calcule unas tres horas para los salones centrales y una galería lateral. Abre a las 8:30 y cierra los lunes, salvo los festivos.'
 faq:
-  - q: ¿Cómo consigo entradas para la Ciudad Prohibida?
-    a: Las entradas deben reservarse por internet con antelación (en la web o app oficial del Museo del Palacio) usando el número de pasaporte; no existe una venta fiable en taquilla el mismo día, y las fechas populares se agotan, especialmente los fines de semana y días festivos.
-  - q: ¿Cuánto tiempo debería pasar dentro?
-    a: Calcula entre 2,5 y 3 horas para recorrer el eje principal sur-norte más una o dos galerías laterales; los aficionados a la historia pueden pasar fácilmente un día entero.
+  - q: ¿Cómo se consiguen las entradas para la Ciudad Prohibida?
+    a: En la web de reservas del Museo del Palacio, bookingticket.dpm.org.cn, que tiene versión en inglés y admite tarjetas extranjeras. La venta se abre siete días antes de la visita, a las 20:00 hora de Pekín, con una entrada por pasaporte y ninguna para el mismo día. Elija turno de mañana o de tarde y lleve el pasaporte con el que reservó. El museo advierte de que no ha autorizado a ningún otro vendedor.
+  - q: ¿Cuánto tiempo conviene dedicar a la visita?
+    a: Con dos horas basta para recorrer el eje central de puerta a puerta. Con tres puede añadir la Galería del Tesoro o la Galería de los Relojes. El museo propone también recorridos de medio día y de un día entero para quien disfrute con los patios laterales y las exposiciones.
   - q: ¿Cuál es la estación de metro más cercana?
-    a: Tian'anmen East o Tian'anmen West, ambas en la Línea 1; desde cualquiera de las dos, un breve paseo cruzando la plaza de Tiananmén te lleva hasta la entrada de venta de billetes cerca de Wu Men (Puerta del Meridiano).
-  - q: ¿Cuál es la mejor hora del día para evitar las multitudes?
-    a: Ve directamente a la entrada a la hora de apertura un día laborable por la mañana; los salones centrales se van llenando progresivamente a media mañana, especialmente los fines de semana.
-  - q: ¿Qué debería ver cerca después de la visita?
-    a: Sal por el norte a través de la Puerta Shenwu y camina unos minutos hasta el parque Jingshan, donde el pabellón en la cima de la colina ofrece una vista panorámica sobre los tejados dorados del palacio.
+    a: Tian'anmen East y Tian'anmen West, las dos en la línea 1. Desde cualquiera de ellas se camina hacia el norte, por la Puerta de la Paz Celestial, hasta la Puerta del Meridiano, con un control de seguridad por el camino; ese paso está abierto de 8:00 a 16:00, de martes a domingo. Si solo va al palacio, puede evitar la cola de la plaza siguiendo el foso desde la calle Nanchizi, al este, o la calle Nanchang, al oeste.
+  - q: ¿A qué hora hay menos gente?
+    a: A la hora de apertura de un día laborable entre noviembre y marzo, la temporada baja del museo. Las épocas con más gente son julio, agosto y la primera semana de octubre, y los días de nieve se agotan las entradas. Las de la mañana hay que usarlas antes de las 12:00 y las de la tarde valen desde las 11:00.
+  - q: ¿Qué se puede ver cerca después?
+    a: El parque Jingshan está justo enfrente de la puerta norte. Desde el pabellón de la colina central se ven los tejados del palacio a sus pies. La entrada se compra el mismo día en la taquilla del parque, con el pasaporte. La plaza de Tiananmén, al sur del palacio, es gratuita, pero exige su propia reserva entre uno y siete días antes.
 ---
 
-Sientes la escala antes de comprenderla. De pie ante la Puerta del Meridiano —Wu Men—, las alas almenadas se curvan a tu alrededor como un abrazo de piedra, y la multitud se cuela por una única abertura en un muro que en su día separaba al emperador del resto del mundo. Terminada en 1420 bajo el emperador Yongle, esta fue la sede del poder Ming y Qing durante casi cinco siglos, y todavía se mantiene como un mundo amurallado y continuo: unos 980 edificios, patios anidados y ni una sola estructura moderna que rompa el hechizo una vez que estás dentro.
+La Ciudad Prohibida se terminó en 1420 y fue el palacio de los emperadores Ming y Qing hasta que el último abdicó en 1912. Dentro del foso siguen en pie unos 980 edificios, alineados de sur a norte. Es museo desde 1925, y por eso en las entradas y los carteles pone Museo del Palacio. Para el visitante hay dos cosas más importantes que cualquier fecha: la entrada se compra antes de ir y solo hay una puerta por la que pasar.
 
-## Orientación: cómo está construido el palacio
+## Entradas: reserve con una semana de antelación
 
-La Ciudad Prohibida se organiza en torno a un eje estricto de norte a sur. Se entra por el sur, en Wu Men, se cruza la vasta explanada pavimentada de la Corte Exterior —donde el Salón de la Armonía Suprema (Taihe Dian) se alza sobre su terraza de mármol de tres niveles, la estructura de madera de este tipo más grande de China—, y luego se pasa a la Corte Interior, las verdaderas dependencias del emperador, más reducidas y de escala más humana.
+- **Cuándo salen a la venta:** siete días antes de la visita, a las 20:00 hora de Pekín. Los días más solicitados se agotan, así que esté preparado a esa hora.
+- **Dónde:** en bookingticket.dpm.org.cn, en inglés, con pasaporte y tarjeta extranjera. El Museo del Palacio advierte de que no ha autorizado a ningún otro vendedor.
+- **Qué turno:** las entradas de mañana hay que usarlas antes de las 12:00; las de tarde valen desde las 11:00.
+- **Galerías aparte:** la Galería del Tesoro y la Galería de los Relojes tienen entrada propia, que sale a la venta a la misma hora. Añádalas al reservar.
 
-El eje termina en la Puerta Shenwu, en el muro norte. La mayoría de los visitantes camina de sur a norte, que es también la dirección hacia la que empujan las colas de entradas y de seguridad, así que no conviene ir a contracorriente.
+Lleve el pasaporte original. Los visitantes extranjeros pasan por el control manual de la Puerta del Meridiano.
 
-## Qué mirar realmente
+## Horario
 
-No te limites a fotografiar los grandes salones y seguir adelante. Adéntrate en los patios laterales: el Salón de los Relojes y el Pabellón de los Tesoros, en las secciones orientales, albergan algunas de las mejores artes decorativas de toda China, y suelen estar mucho menos concurridos que el eje central. El Jardín Imperial, justo antes de la Puerta Shenwu, es pequeño pero está repleto de cipreses retorcidos, rocallas y pabellones; un buen lugar para sentarse diez minutos antes de que te devuelvan al Pekín moderno.
+- **Del 1 de abril al 31 de octubre:** de 8:30 a 17:00, última entrada a las 16:00
+- **Del 1 de noviembre al 31 de marzo:** de 8:30 a 16:30, última entrada a las 15:30
+- **Lunes:** cerrado, salvo los festivos
 
-Mira tanto hacia abajo como hacia arriba: los tallados de desagüe, las tinajas de bronce que antes se llenaban de agua contra incendios y los dragones de piedra desgastados en las terrazas merecen una atención pausada.
+## Cómo llegar a la puerta correcta
 
-## Cómo llegar
+Todos los visitantes entran por la Puerta del Meridiano (午门, Wumen), en el lado sur. Shenwumen, al norte, y Donghuamen, al este, son solo salidas, así que si el taxi lo deja en la puerta norte le espera un buen paseo alrededor del foso.
 
-La estación de metro más cercana es Tian'anmen East o Tian'anmen West, ambas en la Línea 1; desde cualquiera de las dos, se camina cruzando la plaza de Tiananmén y bajo el retrato del presidente Mao en la Puerta de la Paz Celestial (Tiananmén) hasta llegar a la entrada de venta de billetes de la Ciudad Prohibida, cerca de Wu Men.
+En metro, baje en Tian'anmen East o Tian'anmen West, en la línea 1, y camine hacia el norte por la Puerta de la Paz Celestial. Hay control de seguridad, y el paso está abierto de 8:00 a 16:00, de martes a domingo. En los grandes festivos los trenes pueden pasar por las dos estaciones sin parar.
 
-El control de seguridad aquí es al estilo aeroportuario, así que conviene reservar tiempo extra. El complejo se encuentra en el distrito de Dong Cheng, y una vez que sales por el norte por la Puerta Shenwu, estás a pocos minutos a pie del parque Jingshan, cuya colina central ofrece la clásica vista de postal sobre los tejados dorados del palacio.
+Si solo quiere ver el palacio, hay un camino más tranquilo. Tome la calle Nanchizi o la Beichizi, por el este, o la Nanchang o la Beichang, por el oeste, y siga el foso hasta la Puerta del Meridiano. Así se ahorra la cola de la plaza de Tiananmén, que es gratuita pero necesita una reserva aparte.
+
+## Un recorrido que funciona
+
+1. **Los tres grandes salones.** Tras la Puerta del Meridiano, un patio enorme lleva al Salón de la Armonía Suprema, sobre una terraza de mármol de tres niveles, y detrás están los de la Armonía Central y la Armonía Preservada. Aquí se juntan los grupos, así que empiece por esta parte.
+2. **Las estancias privadas.** Pasada la Puerta de la Pureza Celestial, todo se vuelve más pequeño. Al oeste del eje está el Salón del Cultivo Mental, donde vivían y trabajaban los últimos emperadores Qing. Reabrió en diciembre de 2025 después de casi diez años de restauración.
+3. **Una galería lateral.** La Galería del Tesoro, al noreste, guarda oro y jade, el Muro de los Nueve Dragones y los dos primeros patios del Jardín de Qianlong, abiertos al público desde 2025. La Galería de los Relojes muestra los que reunió la corte Qing.
+4. **El Jardín Imperial y la salida.** Cipreses viejos, rocallas y pabellones, y después la puerta norte.
+
+Algunos edificios cierran por obras con poco aviso; el Palacio Yanxi lleva cerrado desde el otoño de 2026 sin fecha de reapertura. El plano de la web del museo indica qué está abierto.
+
+## Equipaje, sillas de ruedas y normas
+
+El equipaje que deje en la consigna de la Puerta del Meridiano se puede trasladar gratis a la puerta norte, siempre que no contenga objetos de valor ni frágiles. El centro de visitantes tiene sillas de ruedas y cochecitos. En las salas no se permiten el flash ni los trípodes, y los drones, las bicicletas y los patinetes no pueden entrar. En los patios casi no hay sombra y el empedrado es irregular, así que lleve buen calzado y, en verano, un sombrero.
 
 ## Cuándo ir
 
-La primavera (abril-mayo) y el otoño (septiembre-octubre) ofrecen temperaturas suaves y la luz más clara para fotografiar esos largos patios. El verano es caluroso, con poca sombra en las plazas abiertas, y el invierno es frío pero genuinamente evocador, con muchas menos personas y, ocasionalmente, nieve espolvoreando las tejas del tejado. Sea cual sea la temporada, el palacio no vende entradas en la puerta: hace falta una reserva con horario fijo por adelantado, y los días pueden agotarse, especialmente los fines de semana y los días festivos chinos.
+De noviembre a marzo es temporada baja: hace frío, suele estar despejado y se camina con más calma. La excepción es la nieve, porque todo el mundo quiere esa foto y las entradas vuelan. Las épocas con más gente son julio, agosto y la primera semana de octubre.
 
-## Cómo visitarlo como un local
+## Después de la visita
 
-Este es uno de los lugares más visitados del planeta, no un rincón tranquilo de Pekín, así que conviene planificar en función de las multitudes en lugar de pretender evitarlas por completo. Llega justo a la hora de apertura y dirígete primero a los grandes salones de la Corte Exterior antes de que lleguen los grupos turísticos; a media mañana el eje central ya está lleno de gente, y la afluencia sigue aumentando hasta primera hora de la tarde.
-
-Compra tu entrada por internet con antelación a través de la web o app oficial de la Ciudad Prohibida (Museo del Palacio) usando tu número de pasaporte, ya que la venta en taquilla el mismo día no está garantizada; el pago dentro del complejo para cualquier extra es principalmente móvil (WeChat Pay/Alipay), así que lleva el teléfono en lugar de depender del efectivo.
-
-El error más grande que cometen los visitantes es intentar verlo todo: elige los salones de la Corte Exterior, una o dos galerías laterales del este y el Jardín Imperial, y deja el resto en lugar de recorrer a toda prisa, y agotado, todo el complejo de 73 hectáreas en una sola vuelta.
-
-Usa calzado cómodo de verdad para caminar —el suelo es de piedra irregular en todo el recorrido— y ten en cuenta que hay muy poca sombra, así que lleva agua y sombrero en verano. Combina la visita con la plaza de Tiananmén antes y el parque Jingshan después para disfrutar de la vista del horizonte; juntos forman un arco natural de medio día por el centro histórico de Pekín.
+Cruce la calle desde la puerta norte hasta el parque Jingshan y suba al pabellón Wanchun, en la colina central, desde donde se ve todo el palacio a sus pies. El parque abre hasta las 21:00 de abril a octubre y hasta las 20:00 de noviembre a marzo. La entrada se vende el mismo día en la puerta sur, frente al palacio; lleve el pasaporte. Si prefiere comer o ir de compras, salga por Donghuamen: Wangfujing queda a unos 800 metros hacia el este.

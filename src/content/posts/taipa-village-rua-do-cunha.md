@@ -3,7 +3,7 @@ title: "Rua do Cunha: Taipa Village Travel Guide (4.2★)"
 description: Rua do Cunha is the narrow pedestrian snack street of Taipa Village, Macau. 4.2★ (940 reviews). What visitors say, hours, and tips.
 country: "Macau"
 region: "Taipa Village"
-category: "hidden-gem"
+category: attraction
 pubDate: "2026-10-06T14:41:06.898Z"
 heroImage:
   url: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Rua_do_Cunha_30-10-2023%281%29.jpg/3840px-Rua_do_Cunha_30-10-2023%281%29.jpg"
@@ -54,19 +54,20 @@ faq:
     a: "Yes. Hong Kong dollars are widely accepted, though change is usually given in Macau patacas. Many shops also accept mobile payments. Prices are posted in each shop."
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-25'
 ---
 
 ## A lane built for grazing
 
-Rua do Cunha is barely wider than a delivery cart. Low two-storey buildings line both sides, painted in the yellows, greens and pinks of Macau's Portuguese era. Shopfronts open straight onto the paving, so the street works like one long counter.
+Rua do Cunha is about five metres wide. Low two-storey buildings line both sides, painted in the yellows, greens and pinks of Macau's Portuguese era. Shopfronts open straight onto the paving, so the street works like one long counter.
 
 Look up at the corner for the street sign. Like most in Macau, it's blue-and-white tiles carrying both the Portuguese name and the Chinese one, 官也街 (Kun Ya Kai). That pairing of languages sums up the place. It's a Cantonese food street wearing a Portuguese coat.
 
-Most visitors to Macau never cross from the peninsula to Taipa, and the casino crowds on the Cotai Strip tend to stay indoors. That leaves Rua do Cunha as a quieter, smaller-scale find. It's a village lane rather than a mall.
+Rua do Cunha draws a steady stream of visitors to its restaurants and snack shops. The little street gets particularly crowded on holidays. It's a village lane rather than a mall.
 
 ## What to buy, bite by bite
 
-Rua do Cunha is a street for snacking, not for sit-down meals. These are the things the street is known for:
+Rua do Cunha has both snack counters and sit-down restaurants. These are the things the street is known for:
 
 - **Almond cookies:** crumbly, pressed rounds sold in tins and boxes. They're the classic Macau souvenir.
 - **Pork chop bun (猪扒包):** a marinated chop in a crusty roll. It's Macau's best-known sandwich.

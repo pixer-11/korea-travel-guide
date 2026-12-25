@@ -90,7 +90,7 @@ itinerary:
     stops:
       - slug: barcelona-mercat-de-la-boqueria
         slot: morning
-        why: Arrive early while there’s still room to browse the stalls, especially at weekends. Look for jamón and fruit smoothies, then work your way back to the tapas counters.
+        why: Arrive early while there’s still room to browse the stalls, especially on Saturdays. Look for jamón and fruit smoothies, then work your way back to the tapas counters.
         dwellMin: 75
         walkToNext:
           km: 0.6

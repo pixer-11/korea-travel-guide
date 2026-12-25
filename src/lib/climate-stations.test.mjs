@@ -47,8 +47,8 @@ test('교외 공연장은 그 도시의 날씨를 쓴다, 표에 적힌 도시�
   assert.ok(cities.length > 15);
   for (const [c, r] of cities) assert.ok(placeKey(c, r) in DATA.cities, `${r}: 글이 없어 관측소를 찾지 못한다`);
 });
-test('관측소에서 멀거나 훨씬 높은 명소는 목록에 있다: 심불라크, 바나힐, 무지개산', () => {
-  for (const id of ['almaty-shymbulak', 'da-nang-ba-na-hills', 'cusco-vinicunca-rainbow-mountain']) assert.ok(DATA.apart.some((x) => x === id || x.startsWith(id)), `${id} 이 없다`);
+test('관측소에서 멀거나 훨씬 높은 명소는 목록에 있다: 심불라크, 바나힐, 콜카 협곡', () => {
+  for (const id of ['almaty-shymbulak', 'da-nang-ba-na-hills', 'chivay-colca-canyon']) assert.ok(DATA.apart.some((x) => x === id || x.startsWith(id)), `${id} 이 없다`);
   assert.ok(!DATA.apart.includes('new-york-central-park') && !DATA.apart.includes('seoul-gyeongbokgung-palace'));
   assert.ok(DATA.apart.length > 60 && DATA.apart.length < 250, `${DATA.apart.length}편`);
   assert.ok(NEAR_KM === 30 && RISE_M === 300); // 설명 페이지에 적힌 거리

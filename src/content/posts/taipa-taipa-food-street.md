@@ -36,8 +36,10 @@ faq:
   - q: "Can I pay with Hong Kong dollars or by phone?"
     a: "Yes. Hong Kong dollars and Macau patacas are both widely accepted, and QR wallets like MPay and Alipay are common. Expect change in patacas."
 aiGenerated: true
-draft: false
+draft: true
 photoless: true
+heldReason: duplicate
+heldFinal: the same street as taipa-village-rua-do-cunha (940 reviews against 308), which receives this address. Decided 2026-12-25.
 ---
 
 ## A lane built for grazing

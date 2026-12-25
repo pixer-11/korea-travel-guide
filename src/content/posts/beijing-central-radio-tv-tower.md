@@ -3,7 +3,7 @@ title: "Central Radio & TV Tower: Beijing Travel Guide (4.1★)"
 description: The Central Radio & TV Tower stands on the West Third Ring Road in Beijing's Haidian District, across the road from Yuyuantan Park. 4.1★ (129 reviews). What visitors say, hours, and tips.
 country: "China"
 region: "Beijing"
-category: "attraction"
+category: hidden-gem
 pubDate: "2026-11-12T07:49:34.033Z"
 heroImage:
   url: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Central_TV_Tower_from_Yuyuantan_%2820211022095011%29.jpg/1920px-Central_TV_Tower_from_Yuyuantan_%2820211022095011%29.jpg"
@@ -26,8 +26,8 @@ place:
   lng: 116.30631899999999
   phone: "+86 10 6845 0715"
 tags:
-  - "beijing"
-  - "viewpoint"
+  - beijing
+  - viewpoint
 quickAnswer: "The Central Radio & TV Tower stands on the West Third Ring Road in Beijing's Haidian District, across the road from Yuyuantan Park. It has a revolving restaurant and an open-air observation deck that looks across the whole city. Go on a clear day, ideally after a north wind has cleared the air, and give yourself 1.5–2 hours."
 faq:
   - q: "How do I get to the Central Radio & TV Tower by subway?"

@@ -1,53 +1,60 @@
 ---
 lang: es
 slug: xi-an-fortifications-of-xi-an
-srcHash: '3f20a38e26e1'
-title: 'Fortificaciones de Xi''an: Guía de viaje'
-description: 'La Muralla de Xi''an es la fortificación urbana antigua más completa que se conserva en China: un circuito rectangular de 13,7 km de murallas, foso y torres de vigilancia de la dinastía Ming que se puede recorrer a pie, en bicicleta o en carrito de golf.'
-quickAnswer: 'La Muralla de Xi''an es la fortificación urbana antigua más completa que se conserva en China: un circuito rectangular de 13,7 km de murallas, foso y torres de vigilancia de la dinastía Ming que se puede recorrer a pie, en bicicleta o en carrito de golf. Entra por la Puerta Sur (Yongningmen) para hacerte una mejor idea de su escala, calcula entre 2 y 3 horas para recorrer todo el circuito en bicicleta, y ve a última hora de la tarde, cuando la piedra brilla con un tono ámbar y las multitudes disminuyen.'
+srcHash: '1eb70a8bb6b0'
+title: 'Muralla de Xi''an: guía de viaje'
+description: La muralla de Xi'an es un rectángulo de 13,7 km levantado por la dinastía Ming alrededor del casco antiguo, tan ancho que se puede recorrer en bicicleta. Por qué puerta subir, cómo funcionan las bicicletas y cuándo ir.
+quickAnswer: 'La muralla de Xi''an es un rectángulo de 13,7 km levantado por la dinastía Ming alrededor del casco antiguo, y se puede recorrer a pie o en bicicleta por la parte superior. Suba por la Puerta Sur (Yongningmen), en la línea 2 de metro: es la más imponente y una de las últimas en cerrar. Calcule una hora para pasear entre dos puertas o unas tres para dar la vuelta en bicicleta, y procure ir en las dos últimas horas de luz.'
 faq:
-  - q: ¿Cómo se llega a la Muralla de Xi'an?
-    a: Toma la línea 2 del metro hasta la estación de Yongningmen (Puerta Sur) y camina hasta la entrada de la Puerta Sur, la más evocadora de las cuatro puertas principales. Hay otros puntos de acceso repartidos por toda la muralla, cerca del casco histórico y de la Torre de la Campana.
-  - q: ¿Cuánto tiempo debería dedicarle?
-    a: Caminar un tramo corto y tomar fotos lleva menos de una hora; alquilar una bicicleta y hacer el circuito completo de 13,7 km lleva aproximadamente entre 2 y 3 horas, incluidas las paradas en las torres de vigilancia.
-  - q: ¿Es mejor caminar o ir en bicicleta?
-    a: Ir en bicicleta es la forma clásica de recorrer la muralla y resulta mucho menos cansado dada la longitud del circuito; se alquilan bicicletas y carritos eléctricos en las puertas, con puntos de devolución fijos, así que planifica tu ruta pensando en volver a una estación de alquiler.
-  - q: ¿Cuál es el mejor momento del día para visitarla?
-    a: Por la mañana temprano hay tranquilidad y frescor, con lugareños haciendo ejercicio a lo largo de las murallas; a última hora de la tarde y al anochecer se obtiene la mejor luz y, después de que oscurece, la muralla y el foso se iluminan, ideal para fotos.
-  - q: ¿Está tan llena de gente como otros lugares de Xi'an?
-    a: Es un sitio muy valorado, pero todavía relativamente poco frecuentado por turistas en comparación con el Ejército de Terracota o el Barrio Musulmán, así que normalmente se pueden encontrar tramos más tranquilos lejos de la Puerta Sur incluso durante el día.
+  - q: ¿Cómo se llega a la muralla de Xi'an?
+    a: Tome la línea 2 de metro hasta la estación de Yongningmen. Salga por la D1 o la A1 y camine unos cinco minutos hacia el norte hasta la Puerta Sur. Desde la Torre de la Campana son entre 10 y 15 minutos a pie, todo recto por Nan Dajie (la calle del Sur).
+  - q: ¿Se puede dar la vuelta completa en bicicleta?
+    a: Casi. El tramo junto a la Puerta Sur está cerrado a las bicicletas, así que se sale del puesto de alquiler que hay a un lado, se termina en el del otro y se camina el resto, algo más de un kilómetro. Con paradas, la vuelta lleva de dos a tres horas. Durante el festival de los faroles de Año Nuevo, el tramo sin bicicletas es más largo.
+  - q: ¿A qué hora abre y cierra la muralla?
+    a: Las puertas abren a las 8:00. La Puerta Sur, la de Zhongshan y la de Jianguo cierran a las 22:00 durante la mayor parte del año, y las puertas Norte, Este y Oeste, a las 20:00. En invierno pueden cerrar antes, así que compruebe el horario del día si piensa ir por la tarde o por la noche.
+  - q: ¿Hay que reservar?
+    a: Normalmente no. Las entradas se venden en las puertas y en el miniprograma de WeChat de la muralla, y el alquiler de la bicicleta se paga aparte, arriba. La excepción es el festival de los faroles, alrededor del Año Nuevo chino, que tiene su propia entrada y puede agotarse.
+  - q: ¿Se puede subir sin escaleras?
+    a: Solo con el ascensor de la puerta de Hanguang, que no siempre funciona, así que pregunte antes de ir. La parte superior de la muralla es llana, y entre las puertas circulan carritos eléctricos para quien prefiera no caminar ni pedalear.
 ---
 
-Subes por la rampa esperando encontrar una ruina y, en cambio, te topas con una muralla totalmente intacta y lo bastante ancha como para que circule un autobús por ella. Esa es la primera sorpresa de la muralla de Xi'an: no es un fragmento tras un cristal, sino un fortín continuo y transitable que rodea toda la ciudad vieja, con gruesos ladrillos grises bajo los pies y almenas que se suceden en ambas direcciones hasta perderse en una curva cuyo final no alcanzas a ver.
+Desde la acera, la muralla parece un acantilado de ladrillo gris con el tráfico saliendo a borbotones por sus arcos. Al subir las escaleras de la Puerta Sur, el ruido se apaga. Bajo los pies hay una calzada de 12 a 14 metros de ancho que avanza en línea recta hasta la siguiente torre, y hasta la que viene después.
 
-## Por qué vale la pena
+## Una muralla que se quedó en pie
 
-La mayoría de las ciudades chinas derribaron sus murallas en el siglo XX para construir anillos viales. Xi'an no lo hizo, y lo que sobrevive es la muralla urbana más grande y mejor conservada del país: un rectángulo de unos 13,7 kilómetros de perímetro, construido sobre cimientos de la dinastía Tang y reconstruido en su forma actual bajo los primeros emperadores Ming en la década de 1370.
+La mayoría de las ciudades chinas derribaron sus murallas en el siglo XX para ensanchar las calles. Xi'an conservó la suya, y con sus 13,7 km de perímetro es la muralla urbana más completa que queda en China.
 
-Por fuera de la muralla corre un ancho foso; por dentro, torres de vigilancia, rampas de acceso y una franja de parque sorprendentemente verde donde los lugareños practican tai chi al amanecer.
+La forma actual es de época Ming. Se levantó con tierra apisonada en la década de 1370, siguiendo por el sur y el oeste las murallas de la ciudad imperial Tang, y el revestimiento de ladrillo se añadió en 1568. Las torres de las puertas han ardido y se han reconstruido más de una vez. La torre de las flechas de la Puerta Sur quedó destruida en el asedio de 1926 y no volvió a levantarse hasta 2013-2014.
 
-Es un monumento en uso, no una pieza de museo, y eso es lo que hace que una hora o dos allí arriba se sientan distintas a la mayoría de las paradas de "muralla antigua" en otras partes de Asia.
+Por fuera corren el foso y un anillo de parques de entrada libre. A primera hora de la mañana se llena de gente que practica taichí y baila.
 
-## Cómo llegar y cómo subir
+## Por qué puerta subir
 
-La muralla rodea todo el centro de la ciudad, así que más que "llegar" a ella, lo que haces es elegir una entrada. Las cuatro puertas principales están alineadas con los puntos cardinales: Yongningmen (Puerta Sur), Anyuanmen (Norte), Changlemen (Este) y Andingmen (Oeste). La Puerta Sur es la más evocadora, con una barbacana restaurada, un puente levadizo y un cruce sobre el foso que te da una idea de lo que habría enfrentado un ejército atacante.
+Las cuatro puertas antiguas miran a los puntos cardinales: Yongning (sur), Changle (este), Anyuan (norte) y Anding (oeste). En total hay 15 accesos, así que puede elegir según lo que quiera ver después.
 
-La línea 2 del metro de Xi'an tiene parada en la estación de Yongningmen (Puerta Sur), a poca distancia a pie de la rampa de acceso. Las líneas 2 y 1 también pasan cerca de la zona de la Torre de la Campana, a pocos minutos a pie del anillo interior de la muralla. Hay puntos de acceso con taquillas y escaleras o rampas para subir a la muralla repartidos por todo el circuito, así que puedes elegir la entrada más cercana a donde te alojes en el casco antiguo.
+- **Puerta Sur (Yongningmen):** la mejor para una primera visita. Tiene el foso, el puente levadizo y la barbacana mejor conservada, con alquiler de bicicletas muy cerca. Línea 2 de metro, estación de Yongningmen, salida D1 o A1.
+- **Puerta de Wenchang:** a 1 km al este de la Puerta Sur, unos 20 minutos a pie por arriba. Baje aquí para ver el Bosque de Estelas y Shuyuanmen, la antigua calle de los calígrafos.
+- **Puerta de Hanguang:** a 1,5 km al oeste de la Puerta Sur. Un pequeño museo con horario propio protege los restos de la puerta Tang que hubo en este lugar, y es la única con ascensor.
+- **Puerta de Zhongshan:** en el lado este, junto a la calle gastronómica de Yongxingfang. Está a unos 4,5 km de la Puerta Sur, algo más de una hora a pie.
 
-## Qué hacer una vez arriba
+Todas abren a las 8:00. Las que cierran más tarde son la Puerta Sur y las de Zhongshan y Jianguo, a las 22:00 durante la mayor parte del año, mientras que las puertas Norte, Este y Oeste cierran a las 20:00. Si se le hace tarde arriba, en las puertas Este, Norte, Oeste y Zhongshan, y en el acceso de la Puerta Sur que da a la ciudad, queda personal para dejar salir a la gente.
 
-Una vez arriba, la propia muralla es la atracción: lo bastante ancha (entre 12 y 14 metros) como para que históricamente se usara como plataforma de desfiles y defensa, y que hoy alberga un carril bici dedicado y un paseo peatonal. Alquilar una bicicleta en la puerta y recorrer un tramo —o el circuito completo si tienes resistencia— es la forma clásica de vivir la experiencia; también hay carritos de golf eléctricos disponibles para quienes no quieran caminar o pedalear mucho.
+## En bicicleta
 
-Torres de vigilancia y torreones en las esquinas jalonan el recorrido a intervalos, y los huecos entre las almenas eran originalmente troneras para arqueros. Si miras hacia el lado interior, verás los jardines del foso y los tejados bajos de la ciudad vieja; si miras hacia el centro, la Torre de la Campana y la Torre del Tambor se alzan por encima de los tejados, iluminadas en dorado tras el anochecer.
+Las bicicletas se alquilan en lo alto de la muralla, en puestos cercanos a las puertas principales. Se deja una fianza, se usan durante tres horas y se pueden devolver en cualquier puesto, así que media vuelta es un plan estupendo. Son pesadas y de rueda ancha, y aun así el ladrillo antiguo se nota en las muñecas.
 
-## Cuándo ir
+El tramo junto a la Puerta Sur, algo más de un kilómetro, está cerrado a los ciclistas. La vuelta completa empieza en el puesto de un lado de la puerta, acaba en el del otro y termina con un paseo. Con paradas, bastan dos o tres horas. Los puestos dejan de alquilar hacia las 20:00 y pueden cerrar si llueve mucho. Para montar hay que tener entre 12 y 65 años y medir al menos 1,30 m, y los menores de 18 deben ir acompañados de un adulto. Los puestos grandes cuentan con tándems y sillas infantiles.
 
-Por la mañana temprano hay una luz suave y lugareños haciendo ejercicio a lo largo de las murallas; a última hora de la tarde y al principio del anochecer, la luz cálida realza el ladrillo y, tras la puesta de sol, la muralla y el foso se iluminan, el momento en que las fotos de las puertas quedan mejor. La primavera (marzo-mayo) y el otoño (septiembre-noviembre) ofrecen temperaturas suaves para el paseo o el recorrido en bicicleta, expuesto y sin sombra; en verano hace calor allí arriba sin cobertura real, y el sol del mediodía reflejándose en la piedra hace que un circuito ya de por sí largo se sienta aún más largo.
+A pie, la muralla entera lleva de tres a cuatro horas y se hace repetitiva. Para un paseo corto es mejor ir de la Puerta Sur a la de Wenchang.
 
-## Cómo visitarla como un local
+## Atardecer, estaciones y festival de los faroles
 
-Se trata de un monumento bien conservado y no de un secreto, pero sigue estando genuinamente poco frecuentado por turistas en comparación con el Ejército de Terracota o el Barrio Musulmán, así que todavía puedes conseguir un tramo de muralla casi para ti solo, especialmente lejos de la Puerta Sur. Compra tu entrada en la puerta que elijas —la Puerta Sur y la Puerta Este suelen tener las colas más constantes en taquilla— y confirma los horarios de apertura y los precios de las entradas antes de ir, ya que pueden variar según la temporada.
+Arriba no hay nada de sombra. En verano, vaya temprano o espere hasta las 17:00. En invierno hay menos gente, pero el viento obliga a abrigarse. La primavera y el otoño son las estaciones más agradables. Hacia dentro se ven los tejados y la Torre de la Campana; hacia fuera, torres de cristal. Al ponerse el sol se iluminan las puertas y las almenas, de modo que subir tarde y bajar de noche permite ver las dos caras.
 
-Los lugareños que hacen su caminata matutina o su rutina de tai chi suelen usar la muralla como un parque, no como un lugar para hacerse fotos, así que mantente en el borde exterior si no vas rápido en bicicleta. Si alquilas una bicicleta, ten en cuenta que los puntos de devolución son fijos en determinadas puertas, no donde tú decidas parar, así que planifica la distancia de tu recorrido pensando en volver a una estación de alquiler en lugar de seguir avanzando por impulso.
+Alrededor del Año Nuevo chino, el tramo sur, entre las puertas de Hanguang y Heping, acoge un festival de faroles con una entrada propia y más cara, que sirve para acceder por cualquiera de las cinco puertas de ese tramo. En 2027 está previsto del 1 de enero al 5 de abril. Durante el festival no se puede pedalear entre las puertas de Hanguang y Jianguo, y cierran los puestos de alquiler situados al oeste de la Puerta Sur y al este de la de Wenchang. Si va por la bicicleta, suba por la puerta Este, Norte u Oeste. La entrada normal sigue sirviendo para la muralla fuera de la zona del festival.
 
-Lleva un cargador portátil y agua; hay poca sombra y pocas tiendas una vez que estás arriba en las murallas, y la superficie plana de ladrillo hace que las distancias a pie parezcan engañosamente más largas de lo que se ven desde el nivel de la calle.
+## Antes de subir
+
+Compre la entrada en la puerta o en el miniprograma de WeChat de la muralla. El alquiler de la bicicleta se paga aparte, arriba. Casi todo el mundo paga con el móvil, pero conviene llevar algo de efectivo. Lleve agua, porque los puestos cercanos a las puertas tienen precios de zona turística, y un sombrero de mayo a septiembre. El ladrillo es irregular en algunos puntos y resbala después de llover, así que lo mejor es un calzado plano con buen agarre.
+
+Los vecinos suben por la mañana a hacer ejercicio, así que reduzca la velocidad al pasar a su lado si va en bicicleta. El barrio musulmán queda a unos 20 minutos a pie de la Puerta Sur y es el lugar natural para cenar después.

@@ -49,7 +49,9 @@ faq:
   - q: "Is there a less crowded alternative?"
     a: "Palccoyo is another rainbow mountain near Cusco, reached by a shorter and gentler walk. It suits people worried about the altitude or the crowds at Vinicunca."
 aiGenerated: true
-draft: false
+draft: true
+heldReason: duplicate
+heldFinal: the same mountain as vinicunca-vinicunca, which receives this address. Decided 2026-12-25.
 ---
 
 ## Stripes at five thousand metres

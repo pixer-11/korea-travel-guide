@@ -3,7 +3,7 @@ title: 'Königsallee: Düsseldorf Travel Guide (4.6★)'
 description: Königsallee, the "Kö", is Düsseldorf's city-centre shopping boulevard. 4.6★ (3,348 reviews). What visitors say, hours, and tips.
 country: Germany
 region: Düsseldorf
-category: hidden-gem
+category: attraction
 pubDate: '2026-10-31T07:54:35.421Z'
 heroImage:
   url: >-
@@ -45,34 +45,18 @@ quickAnswer: >-
   leave Sunday for strolling, because most shops are shut.
 faq:
   - q: How do I get to Königsallee by public transport?
-    a: >-
-      Take the U-Bahn to Heinrich-Heine-Allee for the northern end near the
-      Triton fountain and Kö-Bogen. Steinstraße/Königsallee on the Wehrhahn line
-      comes up mid-boulevard. From Düsseldorf Hauptbahnhof it is about a
-      15-minute walk.
+    a: Take the U-Bahn to Heinrich-Heine-Allee for the northern end near the Triton fountain and Kö-Bogen. Steinstraße/Königsallee on the U79 comes up mid-boulevard. From Düsseldorf Hauptbahnhof it is about a 15-minute walk.
   - q: How long should I spend on the Kö?
-    a: >-
-      Walking the full length on both banks takes 30–45 minutes. Allow half a
-      day if you want to shop or sit at a café terrace.
+    a: Walking the full length on both banks takes 30–45 minutes. Allow half a day if you want to shop or sit at a café terrace.
   - q: Are the shops open on Sunday?
-    a: >-
-      Mostly no. German trading laws close most shops on Sundays, apart from
-      occasional city-approved shopping Sundays. Sunday is still a calm day to
-      stroll and look at the windows.
+    a: Mostly no. German trading laws close most shops on Sundays, apart from occasional city-approved shopping Sundays. Sunday is still a calm day to stroll and look at the windows.
   - q: What is near Königsallee?
-    a: >-
-      The Hofgarten park is beyond the northern fountain, the Altstadt and
-      Bolkerstraße are a few minutes north, and the Rhine promenade is about a
-      10-minute walk west. Kö-Bogen II's hedge-covered facade is right at the
-      top of the street.
+    a: The Hofgarten park is beyond the northern fountain, the Altstadt and Bolkerstraße are a few minutes west of the fountain, and the Rhine promenade is about a 10-minute walk west. Kö-Bogen II's hedge-covered facade is right at the top of the street.
   - q: Why is it called Königsallee?
-    a: >-
-      The avenue was renamed "King's Avenue" in 1851. It was a conciliatory
-      gesture after King Friedrich Wilhelm IV of Prussia was insulted there in
-      1848.
+    a: The avenue was renamed "King's Avenue" in 1851. It was a conciliatory gesture after King Friedrich Wilhelm IV of Prussia was insulted there in 1848.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-31'
+updatedDate: '2026-12-25'
 ---
 
 ## Two Banks, One Canal
@@ -85,22 +69,22 @@ The name has a story behind it. In 1848 the street was the scene of an insult to
 
 ## From the Triton Fountain South
 
-Start at the northern end, where the canal opens out at the **Tritonenbrunnen**, a bronze fountain of a sea god set against the Hofgarten's greenery. From there:
+Start at the northern end, where the canal opens out at the **Tritonenbrunnen**, a limestone fountain depicting a sea god set against the Hofgarten's greenery. From there:
 
 - **Kö-Bogen**: Daniel Libeskind's curved white-and-glass buildings frame the top of the street.
 - **Kö-Bogen II**: across the square, its sloping facade is covered in hornbeam hedges, which makes it one of Europe's largest green walls.
 - **Kö-Galerie**: an indoor arcade on the east side, useful when it rains.
-- **Graf-Adolf-Platz**: the southern end, near the listed address at Königsallee 71.
+- **Graf-Adolf-Platz**: the southern end, near the LVA tower at Königsallee 71.
 
 A slow walk down one bank and back up the other takes 30–45 minutes. Allow half a day if you plan to shop.
 
 ## Getting There and Linking Up
 
-The U-Bahn drops you at either end. **Heinrich-Heine-Allee** is served by several U-Bahn lines and puts you at the north tip, a few minutes from the Altstadt's lanes and the Rhine promenade. **Steinstraße/Königsallee**, on the Wehrhahn line, comes up mid-boulevard. Trams also stop at Graf-Adolf-Platz.
+The U-Bahn stops at the top of the street and halfway down it. **Heinrich-Heine-Allee** is served by several U-Bahn lines and puts you at the north tip, a few minutes from the Altstadt's lanes and the Rhine promenade. **Steinstraße/Königsallee**, served by the U79, comes up mid-boulevard. Trams also stop at Graf-Adolf-Platz.
 
 From Düsseldorf Hauptbahnhof it is about a 15-minute walk west, or a couple of stops on the U-Bahn. The Kö pairs easily with other sights:
 
-- **Altstadt**: altbier halls on Bolkerstraße, just north.
+- **Altstadt**: altbier halls on Bolkerstraße, just west of the northern end.
 - **Hofgarten**: Düsseldorf's oldest public park, directly beyond the fountain.
 - **Rheinuferpromenade**: about a 10-minute walk west.
 

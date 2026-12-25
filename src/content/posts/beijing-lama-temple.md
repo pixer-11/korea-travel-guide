@@ -45,37 +45,21 @@ place:
 tags:
   - beijing
   - historic site
-quickAnswer: >-
-  Lama Temple (Yonghegong) sits on Yonghegong Dajie in northeastern Dongcheng,
-  right by its own subway stop of the same name. It's open daily 9am–5pm, and
-  the calmest hours are right at opening or after 3:30pm, well before the
-  closing rush. Budget 90 minutes to two hours to move through all five main
-  halls without feeling rushed.
+quickAnswer: Lama Temple (Yonghegong) sits on Yonghegong Dajie in northeastern Dongcheng, right by its own subway stop of the same name. It opens daily at 9am and closes at 5pm, earlier in winter. Tickets are booked ahead, through WeChat. The calmest hours are right at opening and after 3:30pm. Budget 90 minutes to two hours to move through all five main halls without feeling rushed.
 faq:
   - q: How do I get to Lama Temple by subway?
-    a: >-
-      Take Line 2 or Line 5 to Yonghegong Lama Temple station; an exit leads
-      almost directly to the main entrance on Yonghegong Dajie.
+    a: Take Line 2 or Line 5 to Yonghegong Lama Temple station; an exit leads almost directly to the main entrance on Yonghegong Dajie.
   - q: How long should I spend at Lama Temple?
-    a: >-
-      Plan on 90 minutes to two hours to walk through all five halls, including
-      time to burn incense and look around the final pavilion.
+    a: Plan on 90 minutes to two hours to walk through all five halls, including time to burn incense and look around the final pavilion.
   - q: What is the quietest time to visit?
-    a: >-
-      Right at opening (9am) or after about 3:30pm tend to be calmer than
-      midday, especially on weekends and around Chinese New Year.
-  - q: What else is nearby worth seeing?
-    a: >-
-      The Confucius Temple and Guozijian imperial academy sit directly across
-      the street on the same hutong, and pair well with a Lama Temple visit.
+    a: Right at opening (9am) or after about 3:30pm tend to be calmer than midday, especially on weekends and around Chinese New Year.
+  - q: Do I need to book Lama Temple in advance?
+    a: Yes. Tickets are sold for a morning or an afternoon through the temple's WeChat account (雍和宫游客信众服务), and you need the passport you booked with. No other seller is authorised. Without WeChat, ask your hotel to book, or take your passport to the ticket window early in the day and ask what's left.
   - q: Do I need to buy my own incense to burn?
-    a: >-
-      No, incense sticks are available to buy near the entrance; visitors
-      typically light three sticks at a time at the designated burners in each
-      courtyard.
+    a: No. The temple hands out incense free of charge and asks visitors not to bring any. Three sticks at a time is the custom. Light them at the burners in the courtyards and don't carry them into the halls.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-22'
+updatedDate: '2026-12-25'
 ---
 Yonghegong, known in English as the Lama Temple, is the largest and most complete Tibetan Buddhist monastery outside Tibet proper still functioning inside a major Chinese city. It began in 1694 as a residence for court officials, later became the boyhood home of the Yongzheng Emperor, and was converted to a lamasery in 1744. That imperial pedigree explains the yellow-glazed roof tiles, normally reserved for the palace, and the scale of the halls that follow one after another down a long north-south axis.
 
@@ -83,7 +67,7 @@ You enter from the south through a sequence of gates and courtyards that get pro
 
 ## The five halls, one after another
 
-The complex is organized as a straight line of five main halls, each larger than the last.
+The complex is organized as a straight line of five main halls.
 
 - **Hall of the Heavenly Kings** – the entry hall, guarded by the four Heavenly Kings and a smiling Maitreya Buddha
 - **Hall of Harmony and Peace** – the main hall, with three bronze Buddha statues representing past, present and future
@@ -99,18 +83,25 @@ Stand back in the courtyard before entering the final pavilion and look at the r
 
 Photography rules are stricter in this hall than elsewhere in the complex, so check the posted signage before raising a phone.
 
+## Tickets
+
+Tickets are sold online, for a morning or an afternoon, through the temple's own WeChat account (雍和宫游客信众服务). They are issued in your name, so bring the passport you booked with. The temple says it has authorised nobody else to sell them, and that a ticket bought elsewhere may not get you in.
+
+If you don't use WeChat, ask your hotel to book for you. Failing that, take your passport to the ticket window by the gate early in the day and ask whether any places are left. Last entry can be as early as 4pm, so be inside before then.
+
 ## When to go
 
-Lama Temple opens daily from 9am to 5pm. Arriving right at 9am is the surest way to walk the courtyards with some breathing room before tour groups arrive later in the morning. The complex is popular enough that midday, especially on weekends and around Chinese New Year, gets genuinely crowded around the main incense-burning stations.
+Lama Temple opens daily at 9am and closes at 5pm, earlier in winter. Arriving right at 9am is the surest way to walk the courtyards with some breathing room before tour groups arrive later in the morning. The complex is popular enough that midday, especially on weekends and around Chinese New Year, gets genuinely crowded around the main incense-burning stations.
 
 Late afternoon, after about 3:30pm, is the other quiet stretch, though you'll want to move briskly to see all five halls before closing. Weekday mornings outside major holidays remain a reasonably calm option even at a well-known site like this one.
 
 ## Lighting incense the right way
 
-Incense burning here isn't a photo prop, it's an active devotional practice, and following the same steps as everyone else around you keeps things running smoothly.
+Incense burning here isn't a photo prop. It's an active devotional practice, and following the same steps as everyone else around you keeps things running smoothly.
 
-- Buy or collect incense sticks near the entrance rather than bringing your own
+- Take the incense the temple hands out free of charge; it asks visitors not to bring their own
 - Light three sticks at a time (a number with symbolic weight in Chinese Buddhist practice) at the designated burners, not at random spots
+- Don't carry burning incense into the halls
 - Hold the sticks with both hands, bow once toward each hall, then place them upright in the burner's sand or ash
 - Move in the same direction as the crowd around each courtyard rather than cutting across
 
@@ -120,7 +111,7 @@ Nobody will stop a visitor doing this slightly wrong, but watching for a beat be
 
 The temple has its own subway stop, Yonghegong Lama Temple, served by Lines 2 and 5, with an exit that puts you almost directly across from the main entrance gate. This makes it one of the easiest major sights in Beijing to reach without a taxi or rideshare.
 
-Just across the street sits the Confucius Temple and Guozijian, the old imperial academy, on the hutong-lined lane the address references. Pairing the two makes sense: the contrast between Yonghegong's incense-thick devotional energy and the quiet, scholarly courtyards of the Confucius Temple next door is worth the extra half hour. Guozijian hutong itself is worth a slow walk, lined with old grey-brick courtyard walls and small shops.
+Just across the street sit the Confucius Temple and Guozijian, the old imperial academy, on the hutong-lined lane the address references. Pairing the two makes sense: the contrast between Yonghegong's incense-thick devotional energy and the quiet, scholarly courtyards of the Confucius Temple next door is worth the extra half hour. Guozijian hutong itself is worth a slow walk, lined with old grey-brick courtyard walls and small shops.
 
 ## Planning around the crowds and the calendar
 

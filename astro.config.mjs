@@ -601,6 +601,18 @@ export function regionRedirects() {
     ['byron-bay-cape-byron-lighthouse', 'byron-bay-byron-bay-lighthouse'],
     // No record for either in Google or Bing: the plain address stays.
     ['matamata-hobbitontm-movie-set-tours', 'matamata-hobbiton-movie-set'],
+    // Nine more of the same kind (25 Dec): one sight, two listings, two guides. The three
+    // that needed it were written again from official sources: palace, tomb, city wall.
+    ['beijing-the-palace-museum', 'beijing-forbidden-city'],
+    ['konya-mevlana-museum', 'konya-tomb-of-mevlana-rumi'],
+    ['xian-ancient-city-wall', 'xi-an-fortifications-of-xi-an'],
+    ['lantau-island-big-buddha', 'lantau-island-tian-tan-buddha'],
+    ['taipa-taipa-food-street', 'taipa-village-rua-do-cunha'],
+    ['central-stone-slab-street', 'central-pottinger-street'],
+    ['cusco-vinicunca-rainbow-mountain', 'vinicunca-vinicunca'],
+    // The canal down the middle of Königsallee, and a pin inside the Philae complex.
+    ['dusseldorf-stadtgraben-konigsallee', 'dusseldorf-konigsallee'],
+    ['aswan-temple-of-horus', 'aswan-philae-temple'],
   ];
   // Resolve one hop at build time: when the KEPT twin is itself quarantined,
   // pointing at it produced a 301→301 chain ending wherever the draft rule

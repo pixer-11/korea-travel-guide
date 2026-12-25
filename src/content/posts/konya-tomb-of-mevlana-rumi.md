@@ -1,6 +1,6 @@
 ---
-title: 'Tomb of Mevlana Rumi: Konya Travel Guide (4.9★)'
-description: The Tomb of Mevlana Rumi (the Mevlana Museum) in Konya's Karatay district is open daily 9am–4:40pm, Mondays from 10am, and needs about 60–90 minutes. 4.9★ (248 reviews). What visitors say, hours, and tips.
+title: 'Mevlana Museum and Rumi''s Tomb: Konya Travel Guide (4.7★)'
+description: The Mevlana Museum in Konya is the old dervish lodge built around Rumi's tomb, under the turquoise dome. Entry is free, it opens every day, and 60–90 minutes is enough. 4.7★ (77,291 reviews). What visitors say, hours, and tips.
 country: Turkey
 region: Konya
 category: attraction
@@ -14,91 +14,92 @@ heroImage:
   focus:
     x: 55
     'y': 55
-gallery: []
+gallery:
+  - url: https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Maulana_Jelaledin_Muhammad_Rumi_in_konya.jpg/1920px-Maulana_Jelaledin_Muhammad_Rumi_in_konya.jpg
+    credit: 'Photo: Emad Nemati / Wikimedia Commons (CC BY-SA 4.0)'
+    license: wikimedia
+    source: https://commons.wikimedia.org/wiki/File:Maulana_Jelaledin_Muhammad_Rumi_in_konya.jpg
+  - url: https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Mevlana_Museum%2C_Konya_07.jpg/1920px-Mevlana_Museum%2C_Konya_07.jpg
+    credit: 'Photo: Murat Özsoy 1958 / Wikimedia Commons (CC BY-SA 4.0)'
+    license: wikimedia
+    source: https://commons.wikimedia.org/wiki/File:Mevlana_Museum,_Konya_07.jpg
 place:
-  id: ChIJqY939jGF0BQRdbqRl9WDlWM
+  id: ChIJo7nXQRCF0BQREJS6hYaxO4Q
   name: Tomb of Mevlana Rumi
-  address: 'Aziziye, Şht. Nazım Bey Cd. No:2, 42030, 42030 Karatay/Konya, Türkiye'
-  rating: 4.9
-  userRatingsTotal: 248
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=7175786534678936181&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  address: Aziziye, Mevlana Cd. No:1, 42030 Karatay/Konya, Türkiye
+  rating: 4.7
+  userRatingsTotal: 77291
+  googleMapsUrl: https://maps.google.com/?cid=9528404627959747600&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
-  lat: 37.870663
-  lng: 32.5051603
-  openingHours:
-    - 'Monday: 10:00 AM – 4:40 PM'
-    - 'Tuesday: 9:00 AM – 4:40 PM'
-    - 'Wednesday: 9:00 AM – 4:40 PM'
-    - 'Thursday: 9:00 AM – 4:40 PM'
-    - 'Friday: 9:00 AM – 4:40 PM'
-    - 'Saturday: 9:00 AM – 4:40 PM'
-    - 'Sunday: 9:00 AM – 4:40 PM'
+  lat: 37.8707281
+  lng: 32.504999
+  phone: +90 332 351 12 15
+  busyness:
+    updated: 2026-08-11T00:00:00.000Z
+    weekdayQuiet:
+      - 9
+      - 10
+    weekendQuiet:
+      - 9
+    weekendBusy:
+      - 12
+      - 13
+      - 14
+      - 15
+      - 16
+    venueId: ven_51344f7861596836534a455251423046435251586e376f4a496843
+  hoursOmitted: winter and summer hours differ; the ministry page shows only the current ones (9:00–17:00, ticket office until 16:30, Mondays from 10:00, seen 2026-12-25)
 tags:
   - konya
   - museum
-quickAnswer: >-
-  The Tomb of Mevlana Rumi (the Mevlana Museum) in Konya's Karatay district is
-  open daily 9am–4:40pm, Mondays from 10am, and needs about 60–90 minutes. Go
-  early on a weekday morning to see the fluted turquoise dome and Rumi's
-  sarcophagus without a crowd. It's still under-the-radar by
-  international-tourism standards, so you won't be fighting the scrum you'd find
-  at Istanbul's big sights.
+quickAnswer: Rumi, known in Turkey as Mevlana, is buried under the turquoise dome of the Mevlana Museum in central Konya. Entry is free. The museum opens every day at 9am, an hour later on Mondays, and in winter it closes at 5pm, with last entry at 4:30pm. About three million people come each year, so be there at opening time and allow 60–90 minutes.
 faq:
   - q: How long should I spend at the Tomb of Mevlana Rumi?
-    a: Plan on 60–90 minutes to see the mausoleum, the Semahane, dervish cells, and manuscript hall without rushing.
+    a: Sixty to ninety minutes is enough for the tomb hall, the manuscripts and relics, and the dervish cells around the courtyard. Allow longer at weekends and in mid-December, when there is a queue for the tomb hall.
   - q: What are the opening hours?
-    a: Tuesday through Sunday it's open 9:00am–4:40pm; on Mondays it opens later, at 10:00am, closing at the same 4:40pm.
-  - q: When is the best time to visit to avoid crowds?
-    a: Arrive right at opening on a weekday morning. The site is still relatively under-the-radar for international visitors, so early hours are typically calm.
-  - q: How do I get there and is it far from central Konya?
-    a: It's in the Karatay district at Şehit Nazım Bey Caddesi No:2, an easy walk from most old-city hotels and reachable by Konya's central tram stops.
+    a: Every day from 9am, and from 10am on Mondays. In winter the museum closes at 5pm and lets nobody in after 4:30pm. In summer it closes later.
+  - q: Is there an entrance fee?
+    a: No, entry is free. You only pay if you want an audio guide.
+  - q: How do I get there?
+    a: Take the tram from Alaaddin towards Şehir Hastanesi and get off at Mevlana, a couple of minutes from the gate. On foot it is about 15 minutes along Mevlana Caddesi from Alaaddin Hill.
   - q: Is there a dress code?
-    a: Yes, dress modestly with shoulders and knees covered, and it's respectful for women to bring a headscarf. You'll also remove your shoes before entering the tomb chamber.
+    a: Cover your shoulders and knees. Many women also cover their hair in the tomb hall, so bring a scarf. At the door you are given covers to pull over your shoes.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-12'
+updatedDate: '2026-12-25'
 ---
 
-You spot the dome before you spot the entrance: a ribbed cone of turquoise tile rising above Karatay's rooftops, catching the light differently depending on whether it's 9am haze or late-afternoon sun. That's the Kubbe-i Hadra, the "Green Dome," and it marks the resting place of Jalal ad-Din Muhammad Rumi, the 13th-century poet and mystic whose followers founded the Mevlevi order, the "whirling dervishes."
+You see the dome before you find the gate: a ribbed cone of turquoise tile above the low roofs of central Konya. Under it lies Jalal ad-Din Muhammad Rumi, the 13th-century poet whom Turks call Mevlana, "our master". The dervish lodge that grew up around his tomb is now the Mevlana Museum.
 
-## Why go
+## A museum where people pray
 
-This isn't just a tomb; it's the former lodge (dergah) of the Mevlevi order, converted into a museum but still functioning, in spirit, as a pilgrimage site. Turkish and international visitors alike arrive quietly, some in tears, some just curious about the whirling ceremony's origins.
+Few visitors treat this as an ordinary museum. Families pray at the tomb, some people weep, and travellers who know a line or two of the poems stand in the same queue. It is also one of the busiest museums in Turkey, with just over three million visitors in 2024, so don't come expecting a hidden corner.
 
-Inside, silver-railed sarcophagi belonging to Rumi, his father, and other key Mevlevi figures sit beneath painted ceilings and gilded calligraphy panels. Adjoining halls display dervish cells, musical instruments like the ney flute, illuminated manuscripts of the Masnavi, and robes and relics tied to the order's ceremonies.
+The tomb went up in 1274, the year after Rumi's death. His followers, the Mevlevi order, are the "whirling dervishes", and this lodge was their centre for some 650 years. The hall for the ceremony, the small mosque, the cells and the kitchen were added in the 16th century. The young republic closed all dervish lodges in 1925, and this one reopened as a museum a year later.
 
-## Getting there and what to expect
+## What you'll see
 
-The address is Aziziye, Şehit Nazım Bey Caddesi No:2, in Karatay, central Konya, walkable from most of the old city's hotels and from the Alaeddin Hill area. Tram lines running through the city center stop within a short walk; ask your hotel for the nearest stop, as routes get renumbered.
+- **The tomb hall:** directly under the dome, an embroidered cloth covers the marble cenotaph of Rumi and his son Sultan Veled. The tall wooden one next to it is his father's. Other members of the family and elders of the order lie around them.
+- **The semahane:** the hall where the dervishes whirled now shows musical instruments, robes and manuscripts of the Masnavi. Handwritten Qurans are on display in the small mosque beside it.
+- **The cells and the kitchen:** the dervishes lived in the small rooms round the courtyard. In the kitchen, life-size figures show how novices cooked and were trained.
+- **The courtyard:** a covered ablution fountain and the best view of the dome. Take your photos here.
 
-Budget 60–90 minutes: 20–30 minutes for the mausoleum itself, the rest for the surrounding museum halls and gardens. Expect to remove your shoes before entering the tomb chamber, and to see visitors covering their heads out of respect even where it isn't strictly required.
+## Opening hours and the quiet time
 
-## When to go
+- **Every day:** from 9am, Mondays from 10am
+- **Winter:** closes at 5pm, last entry 4:30pm
+- **Summer:** closes later
+- **Entry:** free, with an audio guide for a fee
 
-- **Opening hours:** Tuesday–Sunday 9:00am–4:40pm; Monday 10:00am–4:40pm
-- **Best window:** first hour after opening, before tour groups arrive from other Anatolian cities
-- **Best season:** spring or autumn, Konya's summer sun turns the courtyard stone into a griddle by midday
-- **Seasonal bonus:** if you're here in mid-December, the Şeb-i Arus commemorations mark Rumi's death anniversary with citywide dervish ceremonies
+The first hour is the quietest. Tour groups arrive from mid-morning, and at weekends it stays full from noon until about 5pm. From 7 to 17 December Konya marks the anniversary of Rumi's death with the Şeb-i Arus ceremonies. The museum is at its fullest then, and hotels are booked out early.
 
-Because it closes at 4:40pm daily, don't plan this as a dusk visit. Arrive with real daylight left.
+## In the tomb hall
 
-## What to see inside
+At the door you get covers to pull over your shoes, so there is no need to take them off. Wear something that covers your shoulders and knees, and bring a scarf if you'd like to cover your hair, as many women do. Speak quietly, and pass behind people who are praying, never in front of them. Look for the signs on photography before you take out a camera, and don't use flash.
 
-Beyond the main sarcophagus hall, slow down in these spots:
+## Getting there and what to combine
 
-- **The Semahane**, the former ceremonial hall, where whirling rituals once took place, now displaying instruments and dervish artifacts
-- **The dervish cells**, small rooms furnished to show how Mevlevi initiates actually lived
-- **The manuscript hall**, illuminated copies of the Masnavi and Divan-i Kebir, Rumi's major poetic works
-- **The garden courtyard**, a good spot to pause and look back up at the tiled dome before you leave
+The tram between Alaaddin and Şehir Hastanesi (the city hospital) stops at Mevlana, a couple of minutes from the gate. You can also walk from Alaaddin Hill in about 15 minutes, along Mevlana Caddesi. If you arrive by high-speed train, a taxi from the station is the simplest way.
 
-## How to visit like a local
-
-Come right at opening on a weekday rather than midday or weekend, this site sees far fewer international tourists than Istanbul's major sights, so an early slot often means having whole rooms to yourself. Dress modestly: shoulders and knees covered, and a headscarf for women is respectful, though enforcement varies.
-
-Move quietly near the sarcophagus chamber. This is an active site of reverence, not purely a museum stop, and you'll notice locals praying or reciting quietly beside the railings. Photography is generally tolerated in the outer halls but be discreet and avoid flash near the tomb itself.
-
-Most visitors pair this with a walk through Karatay's old quarter or the nearby Karatay Medrese, so there's no need to rush straight back out. If you want context beforehand, reading even a short primer on Rumi's poetry and the Mevlevi order's history transforms the visit from "nice old building" into something considerably more affecting.
-
-Cash and card are both commonly accepted for any museum admission fee, but confirm current pricing and hours locally before you go, since both can shift.
+The Ottoman Selimiye Mosque stands right next to the museum and is free to enter too. On the way back to Alaaddin Hill, stop at the Karatay Madrasa, a Seljuk school with a beautiful tiled dome that now shows ceramics. The dervishes don't whirl in the museum itself. Ceremonies are usually held on Saturday evenings at the Mevlana Cultural Centre, a short walk east, so check the programme and tickets before you plan your stay around one.
 

@@ -1,61 +1,53 @@
 ---
 lang: es
 slug: konya-tomb-of-mevlana-rumi
-srcHash: '4f3ce80096df'
-title: 'Tumba de Mevlana Rumi: guía de viaje de Konya (4,9★)'
-description: 'La Tumba de Mevlana Rumi (el Museo Mevlana), en el distrito de Karatay, en Konya, abre todos los días de 9:00 a 16:40, los lunes desde las 10:00, y requiere entre 60 y 90 minutos de visita. 4,9★ (248 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: La Tumba de Mevlana Rumi (el Museo Mevlana), en el distrito de Karatay, en Konya, abre todos los días de 9:00 a 16:40, los lunes desde las 10:00, y requiere entre 60 y 90 minutos de visita. Conviene llegar temprano en una mañana de entre semana para contemplar la cúpula acanalada de color turquesa y el sarcófago de Rumi sin aglomeraciones. El lugar todavía pasa bastante desapercibido para el turismo internacional, así que no encontrará el tumulto que hay en los grandes sitios de Istanbul.
+srcHash: '6842ba5ae31f'
+title: 'Museo Mevlana y tumba de Rumi: guía de viaje de Konya (4,7★)'
+description: 'El Museo Mevlana de Konya es el antiguo convento de derviches levantado en torno a la tumba de Rumi, bajo la cúpula turquesa. La entrada es gratuita, abre todos los días y bastan entre 60 y 90 minutos. 4,7★ (77.291 reseñas): lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: Rumi, a quien en Turquía llaman Mevlana, está enterrado bajo la cúpula turquesa del Museo Mevlana, en el centro de Konya. La entrada es gratuita. El museo abre todos los días a las 9:00, los lunes a las 10:00, y en invierno cierra a las 17:00, con último acceso a las 16:30. Lo visitan unos tres millones de personas al año, así que conviene llegar a la hora de apertura y reservar entre 60 y 90 minutos.
 faq:
-  - q: ¿Cuánto tiempo hay que dedicarle a la visita de la Tumba de Mevlana Rumi?
-    a: Conviene reservar entre 60 y 90 minutos para recorrer con calma el mausoleo, el Semahane, las celdas de los dervices y la sala de manuscritos.
+  - q: ¿Cuánto tiempo hay que dedicarle a la visita de la tumba de Mevlana Rumi?
+    a: Entre 60 y 90 minutos bastan para ver la sala de la tumba, los manuscritos y reliquias y las celdas de los derviches en torno al patio. Calcule más tiempo los fines de semana y a mediados de diciembre, cuando se forma cola para entrar en la sala de la tumba.
   - q: ¿Cuál es el horario de apertura?
-    a: De martes a domingo abre de 9:00 a 16:40; los lunes abre más tarde, a las 10:00, y cierra a la misma hora, 16:40.
-  - q: ¿Cuál es el mejor momento para visitarlo y evitar las multitudes?
-    a: Lo mejor es llegar justo a la apertura en una mañana de entre semana. El lugar sigue siendo relativamente desconocido para los visitantes internacionales, por lo que las primeras horas suelen estar tranquilas.
-  - q: ¿Cómo se llega y está lejos del centro de Konya?
-    a: Se encuentra en el distrito de Karatay, en Şehit Nazım Bey Caddesi No:2, a poca distancia a pie de la mayoría de los hoteles del casco antiguo y accesible desde las paradas centrales del tranvía de Konya.
+    a: Abre todos los días a las 9:00 y los lunes a las 10:00. En invierno cierra a las 17:00 y el último acceso es a las 16:30. En verano cierra más tarde.
+  - q: ¿Hay que pagar entrada?
+    a: No, la entrada es gratuita. Solo se paga la audioguía, si se quiere.
+  - q: ¿Cómo se llega?
+    a: En el tranvía que va de Alaaddin a Şehir Hastanesi, hasta la parada Mevlana, a un par de minutos a pie de la entrada. A pie son unos 15 minutos por Mevlana Caddesi desde la colina de Alaaddin.
   - q: ¿Existe algún código de vestimenta?
-    a: 'Sí: hay que vestir con recato, con los hombros y las rodillas cubiertos, y es un gesto de respeto que las mujeres lleven un pañuelo para la cabeza. Además, habrá que quitarse los zapatos antes de entrar en la cámara de la tumba.'
+    a: Hay que llevar cubiertos los hombros y las rodillas. Muchas mujeres se cubren también el pelo en la sala de la tumba, así que conviene llevar un pañuelo. En la puerta dan fundas para ponerse sobre los zapatos.
 ---
 
-La cúpula se distingue antes que la entrada: un cono acanalado de azulejos turquesa que se alza sobre los tejados de Karatay y que cambia de tono según la hora, ya sea con la bruma de las nueve de la mañana o con el sol de última hora de la tarde. Se trata de la Kubbe-i Hadra, la "Cúpula Verde", que señala el lugar de descanso de Jalal ad-Din Muhammad Rumi, el poeta y místico del siglo XIII cuyos seguidores fundaron la orden mevleví, conocida como los "dervices giróvagos".
+La cúpula se ve antes que la entrada: un cono acanalado de azulejos turquesa sobre los tejados bajos del centro de Konya. Debajo descansa Jalal ad-Din Muhammad Rumi, el poeta del siglo XIII a quien los turcos llaman Mevlana, "nuestro maestro". El convento de derviches que creció en torno a su tumba es hoy el Museo Mevlana.
 
-## Por qué ir
+## Un museo al que se va a rezar
 
-No se trata solo de una tumba: es el antiguo convento (dergah) de la orden mevleví, convertido en museo pero que sigue funcionando, en espíritu, como lugar de peregrinación. Tanto turcos como visitantes internacionales llegan en silencio; algunos entre lágrimas, otros simplemente curiosos por conocer el origen de la ceremonia giróvaga.
+Pocos visitantes lo recorren como un museo cualquiera. Hay familias que rezan ante la tumba, gente que llora y viajeros que recuerdan un par de versos, todos en la misma cola. Es también uno de los museos más concurridos de Turquía: en 2024 recibió algo más de tres millones de visitantes, así que no espere un rincón escondido.
 
-En el interior, los sarcófagos con barandillas de plata de Rumi, su padre y otras figuras clave de la orden mevleví reposan bajo techos pintados y paneles de caligrafía dorada. En las salas contiguas se exhiben las celdas de los dervices, instrumentos musicales como el flautín ney, manuscritos iluminados del Masnavi, así como túnicas y reliquias vinculadas a las ceremonias de la orden.
+La tumba se levantó en 1274, un año después de la muerte de Rumi. Sus seguidores, la orden mevleví, son los "derviches giróvagos", y este convento fue su centro durante unos 650 años. La sala de la ceremonia, la pequeña mezquita, las celdas y la cocina se añadieron en el siglo XVI. En 1925 la joven república cerró todos los conventos de derviches, y este reabrió como museo al año siguiente.
 
-## Cómo llegar y qué esperar
+## Qué se ve
 
-La dirección es Aziziye, Şehit Nazım Bey Caddesi No:2, en Karatay, en pleno centro de Konya, a poca distancia a pie de la mayoría de los hoteles del casco antiguo y de la zona de la colina de Alaeddin. Varias líneas de tranvía que recorren el centro de la ciudad tienen paradas a poca distancia; conviene preguntar en el hotel cuál es la más cercana, ya que las rutas suelen renumerarse.
+- **La sala de la tumba:** justo debajo de la cúpula, un paño bordado cubre el cenotafio de mármol de Rumi y de su hijo Sultan Veled. Al lado, el alto cenotafio de madera es el de su padre. Alrededor reposan otros familiares y ancianos de la orden.
+- **El semahane:** la sala donde giraban los derviches expone hoy instrumentos musicales, túnicas y manuscritos del Masnavi. Los coranes manuscritos están en la pequeña mezquita contigua.
+- **Las celdas y la cocina:** los derviches vivían en las pequeñas habitaciones que rodean el patio. En la cocina, unas figuras de tamaño natural muestran cómo cocinaban y se formaban los novicios.
+- **El patio:** tiene una fuente cubierta para las abluciones y la mejor vista de la cúpula. Haga aquí las fotos.
 
-Conviene reservar entre 60 y 90 minutos: de 20 a 30 minutos para el mausoleo en sí y el resto para las salas del museo y los jardines circundantes. Hay que contar con quitarse los zapatos antes de entrar en la cámara de la tumba, y no es raro ver a visitantes que se cubren la cabeza por respeto, incluso donde no es estrictamente obligatorio.
+## Horario y horas tranquilas
 
-## Cuándo ir
+- **Todos los días:** desde las 9:00, los lunes desde las 10:00
+- **Invierno:** cierra a las 17:00, último acceso a las 16:30
+- **Verano:** cierra más tarde
+- **Entrada:** gratuita; la audioguía se paga aparte
 
-- **Horario de apertura:** de martes a domingo, de 9:00 a 16:40; los lunes, de 10:00 a 16:40
-- **Mejor franja horaria:** la primera hora tras la apertura, antes de que lleguen los grupos turísticos procedentes de otras ciudades de Anatolia
-- **Mejor temporada:** primavera u otoño, ya que el sol del verano en Konya convierte la piedra del patio en una plancha al mediodía
-- **Extra de temporada:** si la visita coincide con mediados de diciembre, las conmemoraciones de Şeb-i Arus marcan el aniversario de la muerte de Rumi con ceremonias de dervices en toda la ciudad
+La primera hora es la más tranquila. Los grupos llegan a partir de media mañana, y los fines de semana hay mucha gente desde el mediodía hasta cerca de las 17:00. Del 7 al 17 de diciembre Konya conmemora la muerte de Rumi con las ceremonias de Şeb-i Arus. Es cuando más lleno está el museo, y los hoteles se ocupan con mucha antelación.
 
-Como cierra todos los días a las 16:40, no conviene planear la visita al atardecer: hay que llegar con luz de día de sobra.
+## En la sala de la tumba
 
-## Qué ver en el interior
+En la puerta dan fundas para ponerse sobre los zapatos, de modo que no hace falta descalzarse. Lleve ropa que cubra los hombros y las rodillas, y un pañuelo si prefiere cubrirse el pelo, como hacen muchas mujeres. Hable en voz baja y pase por detrás de quienes rezan, nunca por delante. Antes de sacar la cámara, mire los carteles sobre fotografía, y no use el flash.
 
-Más allá de la sala principal de los sarcófagos, merece la pena detenerse en estos puntos:
+## Cómo llegar y qué más ver
 
-- **El Semahane**, la antigua sala ceremonial donde se celebraban los rituales giróvagos, que hoy exhibe instrumentos y objetos de los dervices
-- **Las celdas de los dervices**, pequeñas habitaciones amuebladas que muestran cómo vivían realmente los iniciados mevlevíes
-- **La sala de manuscritos**, con copias iluminadas del Masnavi y el Divan-i Kebir, las obras poéticas más importantes de Rumi
-- **El patio del jardín**, un buen lugar para detenerse y contemplar una última vez la cúpula de azulejos antes de partir
+El tranvía que une Alaaddin con Şehir Hastanesi (el hospital de la ciudad) para en Mevlana, a un par de minutos a pie de la entrada. Desde la colina de Alaaddin también se puede ir a pie por Mevlana Caddesi, en unos 15 minutos. Si llega en tren de alta velocidad, lo más sencillo es tomar un taxi en la estación.
 
-## Cómo visitarlo como un local
-
-Es mejor llegar justo a la apertura en un día entre semana, en lugar de al mediodía o en fin de semana: este lugar recibe muchos menos turistas internacionales que los grandes sitios de Istanbul, por lo que llegar temprano suele significar tener salas enteras a solas. Hay que vestir con recato, con los hombros y las rodillas cubiertos, y es un gesto de respeto que las mujeres lleven un pañuelo para la cabeza, aunque la exigencia varía según el momento.
-
-Conviene moverse en silencio cerca de la cámara del sarcófago, ya que se trata de un lugar de veneración activo y no solo de una parada de museo; no es raro ver a locales rezando o recitando en voz baja junto a las barandillas. En general se tolera la fotografía en las salas exteriores, pero hay que ser discreto y evitar el flash cerca de la tumba propiamente dicha.
-
-La mayoría de los visitantes combina esta parada con un paseo por el casco antiguo de Karatay o por la cercana Medrese Karatay, así que no hay necesidad de salir corriendo enseguida. Si se busca contexto previo, incluso una breve introducción a la poesía de Rumi y a la historia de la orden mevleví puede transformar la visita, convirtiendo lo que parecería "un edificio antiguo bonito" en algo mucho más conmovedor.
-
-Tanto el efectivo como la tarjeta suelen aceptarse para cualquier entrada al museo, pero conviene confirmar in situ los precios y horarios vigentes, ya que ambos pueden cambiar.
+Justo al lado del museo está la mezquita otomana de Selimiye, también de entrada gratuita. De vuelta a la colina de Alaaddin, deténgase en la madrasa de Karatay, una escuela selyúcida con una bella cúpula de azulejos que hoy expone cerámica. Los derviches no giran en el museo. Las ceremonias suelen celebrarse los sábados por la noche en el Centro Cultural Mevlana, a un corto paseo hacia el este, así que consulte el programa y las entradas antes de organizar el viaje en torno a una.

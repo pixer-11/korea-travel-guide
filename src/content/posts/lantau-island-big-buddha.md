@@ -69,8 +69,10 @@ faq:
       has shops and food by the cable car terminal, and the Wisdom Path is a
       20-30 minute walk away.
 aiGenerated: true
-draft: false
+draft: true
 updatedDate: '2026-12-13'
+heldReason: duplicate
+heldFinal: the same statue as lantau-island-tian-tan-buddha (19,986 reviews against 302), which receives this address; this one still sent readers to the closed Wisdom Path. Decided 2026-12-25.
 ---
 Lantau Island is Hong Kong's largest outlying island, and its highest-profile landmark sits on a plateau 500 metres up: the Tian Tan Buddha, known to almost everyone simply as the Big Buddha. Cast in bronze and seated on a lotus throne, it faces north toward mainland China, visible from the South China Sea on a clear day.
 

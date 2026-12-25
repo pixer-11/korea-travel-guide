@@ -65,6 +65,9 @@ faq:
       or aim for early morning/late afternoon instead of midday in summer.
 aiGenerated: true
 updatedDate: '2026-11-19'
+draft: true
+heldReason: duplicate
+heldFinal: the same wall as xi-an-fortifications-of-xi-an (1,075 reviews against 464), rewritten the same day, which receives this address. Decided 2026-12-25.
 ---
 
 ## Why the wall still matters

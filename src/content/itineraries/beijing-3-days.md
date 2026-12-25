@@ -6,26 +6,28 @@ title: 'Beijing in 3 days: Forbidden City, Jingshan Park, Summer Palace and more
 description: Spend three days in Beijing walking through the Forbidden City, browsing Liulichang’s antique shops and exploring the gardens of Prince Gong Mansion and the Summer Palace. Finish among the cypresses and altars of the Temple of Heaven.
 quickAnswer: Spend your first morning in the Forbidden City, then browse Wangfujing Bookstore and the shops of Liulichang. On day two, climb the hill in Jingshan Park and explore Prince Gong Mansion before an afternoon at the Central Radio & TV Tower. On day three, spend the morning at the Summer Palace and the afternoon at Lama Temple and the Temple of Heaven.
 pubDate: '2026-10-24T10:01:34.509Z'
-stopsHash: c3831d5429b248502a79e8ab69be894525806cf7
+stopsHash: c74c784f9f22bf0552b9a466f215608902251ed6
 faq:
   - q: When should I walk and when should I take public transport in Beijing?
     a: Walk from the Forbidden City to Wangfujing Bookstore on day one and from Jingshan Park to Prince Gong Mansion on day two. Each walk takes about 25 minutes. Use public transport for the other journeys, including both legs on day three.
   - q: How long should I allow for the palaces, the Temple of Heaven and Wangfujing Bookstore?
-    a: Allow three and a half hours each for the Forbidden City and the Summer Palace, and two and a half each for Prince Gong Mansion and the Temple of Heaven. An hour is enough for a browse at Wangfujing Bookstore.
+    a: Allow about three hours for the Forbidden City, three and a half for the Summer Palace, and two and a half each for Prince Gong Mansion and the Temple of Heaven. An hour is enough for a browse at Wangfujing Bookstore.
   - q: What's the best time of day to visit the busiest sites?
     a: Start early at the Forbidden City, Jingshan Park and the Summer Palace on successive mornings. The paths at Jingshan get particularly busy around midday at weekends. Expect company at the Temple of Heaven in the afternoon.
   - q: What should I do if the weather turns bad?
     a: Check the plan for the day to see if there’s an indoor visit you can swap in. If you can, save the outdoor deck at the Central Radio & TV Tower for a clear afternoon.
   - q: Which tickets should I book in advance?
-    a: Book a timed ticket for the Forbidden City online before you go. There’s a daily limit on visitors, so tickets can sell out.
+    a: Book the Forbidden City online before you go. Tickets go on sale a week ahead, visitor numbers are limited, and none are sold on the day. Don’t let day one fall on a Monday, unless it’s a public holiday. The Lama Temple also sells its tickets ahead, through its WeChat account. Jingshan Park needs no booking. Buy at the gate with your passport.
+  - q: Where does the Great Wall fit in?
+    a: Give it a day of its own. Mutianyu, a long restored stretch, is about 70 km from the centre, an hour and a half away by taxi, and you’ll want three to four hours there. Add a fourth day or, if you only have three, swap it for day two.
 itinerary:
   - label: Forbidden City to Liulichang's antique lanes
-    intro: Spend three and a half hours crossing the Forbidden City from south to north. In the afternoon, browse the shelves at Wangfujing Bookstore, then take public transport to Xicheng for the calligraphy and antique shops of Liulichang.
+    intro: Spend about three hours crossing the Forbidden City from south to north. In the afternoon, browse the shelves at Wangfujing Bookstore, then take public transport to Xicheng for the calligraphy and antique shops of Liulichang.
     stops:
-      - slug: beijing-the-palace-museum
+      - slug: beijing-forbidden-city
         slot: morning
-        why: Enter through Meridian Gate early, before the crowds build. With three and a half hours ahead of you, you can follow the imperial palace’s central axis all the way north.
-        dwellMin: 210
+        why: Enter through the Meridian Gate early, before the crowds build. In about three hours you can follow the central axis all the way north and add one of the side galleries.
+        dwellMin: 180
         walkToNext:
           km: 1.9
           minutes: 25
@@ -96,6 +98,6 @@ itinerary:
     rainSwapSlug: null
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24T19:08:23.311Z'
+updatedDate: '2026-12-25T03:30:22.912Z'
 ---
 

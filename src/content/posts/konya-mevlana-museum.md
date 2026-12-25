@@ -70,8 +70,10 @@ faq:
   - q: Is there a dress code?
     a: Yes, cover shoulders and knees, and remove your shoes before entering the mausoleum hall. It's a working shrine as well as a museum.
 aiGenerated: true
-draft: false
+draft: true
 updatedDate: '2026-12-12'
+heldReason: duplicate
+heldFinal: the same building as konya-tomb-of-mevlana-rumi, which now carries this listing with a rewritten guide and receives this address. Decided 2026-12-25.
 ---
 
 ## Why go

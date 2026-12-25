@@ -81,6 +81,9 @@ faq:
     a: Tiananmen Square sits just south of the entrance, and Jingshan Park, with its hilltop view over the palace roofs, is directly north of the exit gate.
 aiGenerated: true
 updatedDate: '2026-11-27'
+draft: true
+heldReason: duplicate
+heldFinal: the same place as beijing-forbidden-city, which now carries this listing (opening hours, crowd forecast, 17,082 reviews) with a rewritten guide and receives this address. Decided 2026-12-25.
 ---
 You come up out of the underpass at Tiananmen Square, cross the moat, and there it is: the Meridian Gate, a red-walled, gold-roofed wall of a building so wide it swallows the crowd milling in front of it. This is the only way in for visitors, and once you're through, the noise of the avenue drops away and you're standing at the edge of a stone courtyard big enough to lose a few thousand people in, which, on a busy day, it will.
 
