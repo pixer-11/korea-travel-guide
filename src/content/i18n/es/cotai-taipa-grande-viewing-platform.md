@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cotai-taipa-grande-viewing-platform
-srcHash: 'a4664724a24b'
+srcHash: '2db70cce2743'
 title: 'Mirador de Taipa Grande: guía de viaje de Cotai (4.7★)'
 description: 'En Taipa Grande, la mayor de las colinas de la isla de Taipa, justo al norte de Cotai (Macao), se alza este mirador. Valoración de 4.7★ (176 reseñas): opiniones de los visitantes, horario y consejos.'
 quickAnswer: En Taipa Grande, la mayor de las colinas de la isla de Taipa, situada justo al norte de Cotai (Macao), se encuentra este mirador (Taipa Grande Viewing Platform). Desde allí se domina la pista del aeropuerto, junto con los puentes que llevan a la península de Macao y el perfil de rascacielos de Cotai. Según Google, permanece abierto las 24 horas. Es un respiro tranquilo, y aparentemente gratuito, lejos de los casinos que combina muy bien con una tarde por el casco antiguo de Taipa.
@@ -48,7 +48,7 @@ Reserve entre una y dos horas, contando la subida, que es lo que más tiempo lle
 
 ## La pista, la bruma y el momento oportuno
 
-En esta colina importa más el tiempo atmosférico que el reloj. Esta semana Google indica que la plataforma está abierta a todas horas, pero la vista depende de la limpieza del aire. Los días de bruma, la península se convierte en un contorno gris y los puentes se desvanecen a mitad de recorrido. En cambio, los días despejados, frecuentes en otoño y a principios del invierno, lo revelan todo.
+En esta colina importa más el tiempo atmosférico que el reloj. La plataforma está abierta a todas horas, pero la vista depende de la limpieza del aire. Los días de bruma, la península se convierte en un contorno gris y los puentes se desvanecen a mitad de recorrido. En cambio, los días despejados, frecuentes en otoño y a principios del invierno, lo revelan todo.
 
 El aeropuerto pone su propio espectáculo. Abajo, en la pista, los aviones despegan y aterrizan sin cesar. Si le gusta observarlos, merece la pena esperar un rato entre un movimiento y otro. Desde aquí se sigue toda la aproximación sobre el agua, sin tener que estirar el cuello junto a una valla para ver pasar la panza del aparato.
 

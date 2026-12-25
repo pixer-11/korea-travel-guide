@@ -41,7 +41,7 @@ faq:
     a: The moving Ali and Nino statue, the Batumi Lighthouse, a Ferris wheel and the long beachfront Batumi Boulevard are all a few minutes' walk away.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-19'
+updatedDate: '2026-12-25'
 heroImage:
   url: https://fastly.4sqi.net/img/general/original/14526525_VVl8Kseu0wQoe9KAYFONW7QrAoaw2ZlR7P_0DjQyVu4.jpg
   credit: 'Photo: Foursquare user content (Alphabetic Tower Restaurant)'
@@ -72,7 +72,7 @@ The revolving restaurant turns slowly, so you get the full panorama without movi
 
 At night the tower becomes a light show. LEDs run along the helix and the letters, and the colours shift and pulse along the structure. From the beach you can see it a long way down the shoreline.
 
-At the moment the tower opens 11am–10pm every day of this week. Observation decks often change their hours through the season, though, so check the official listing before planning a late visit. The safest plan is to go up in the last hour of daylight and stay on the boulevard afterwards to watch the letters come on.
+The tower opens 11am–10pm every day. Observation decks often change their hours through the season, though, so check the official listing before planning a late visit. The safest plan is to go up in the last hour of daylight and stay on the boulevard afterwards to watch the letters come on.
 
 ## Getting up without the wait
 

@@ -56,6 +56,7 @@ faq:
     a: "Ask the staff first. Photo rules can vary by artist and exhibition."
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-25'
 ---
 
 ## A gallery between the boutiques
@@ -83,7 +84,7 @@ Commercial galleries in Singapore usually work as walk-ins. The door is open dur
 - **Keep bags and drinks clear of the work.** Bubble tea from the Orchard kiosks is best finished outside.
 - **Talk to the staff.** Questions about an artist's process or the current show are welcome, and you won't be pushed to buy.
 
-Hours are currently 10am–7pm on all seven days, with no midweek closure this week. Opening at 10am suits a morning start before the big malls fill up. Shows change, so check the gallery's own channels to see what's hanging before you make a special trip.
+The gallery is open 10am–7pm on all seven days. Opening at 10am suits a morning start before the big malls fill up. Shows change, so check the gallery's own channels to see what's hanging before you make a special trip.
 
 ## Building a west-Orchard afternoon
 

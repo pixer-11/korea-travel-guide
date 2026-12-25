@@ -73,6 +73,7 @@ faq:
     a: "Allow two to three hours. That covers security screening, a full rotation of the restaurant (about 72 minutes) and time on the LookOut and Glass Floor."
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-25'
 ---
 
 ## A dining room that moves
@@ -97,7 +98,7 @@ Reservations are the normal way in, and this is one of Toronto's most visited at
 
 - **Quietest:** weekdays 12pm–4pm, when the room is calmest.
 - **Avoid:** weekends 5pm–10pm, the busiest stretch. Those are also the prime sunset tables, so book early if that's your plan.
-- **Hours:** currently 11:30am–10:30pm every day this week. Check the official site before you go, because holidays and special events can change them.
+- **Hours:** 11:30am–10:30pm every day. Check the official site before you go, because holidays and special events can change them.
 
 A dining reservation usually includes access to the tower's main observation level. Confirm this when you book, because it can make dinner better value than a separate observation ticket. Cards are standard, and in Canada a tip of 15–20% on the pre-tax bill is expected at a sit-down restaurant like this.
 

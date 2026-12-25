@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: cafayate-bodega-vasija-secreta
-srcHash: '6abfa32887fb'
+srcHash: '288bccf6f18b'
 title: 'Bodega Vasija Secreta: guía de viaje de Cafayate (4.5★)'
 description: 'En la entrada norte de Cafayate, sobre la Ruta 40, se encuentra Bodega Vasija Secreta, una bodega de larga trayectoria en la provincia argentina de Salta, a poca distancia en taxi o bicicleta de la plaza del pueblo. 4.5★ (2,933 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: En la entrada norte de Cafayate, sobre la Ruta 40, se encuentra Bodega Vasija Secreta, una bodega de larga trayectoria en la provincia argentina de Salta. Desde la plaza del pueblo se llega en pocos minutos en taxi o bicicleta. Esta semana abre todos los días de 9:00 AM a 5:30 PM. Le conviene ir por la mañana para degustar un Torrontés antes de recorrer las demás bodegas de ese mismo tramo de la ruta.
+quickAnswer: En la entrada norte de Cafayate, sobre la Ruta 40, se encuentra Bodega Vasija Secreta, una bodega de larga trayectoria en la provincia argentina de Salta. Desde la plaza del pueblo se llega en pocos minutos en taxi o bicicleta. Abre todos los días de 9:00 AM a 5:30 PM. Le conviene ir por la mañana para degustar un Torrontés antes de recorrer las demás bodegas de ese mismo tramo de la ruta.
 faq:
   - q: ¿Dónde está exactamente Bodega Vasija Secreta?
     a: En el Km 4343 de la Ruta Nacional 40, a la entrada norte de Cafayate, en la provincia de Salta. Desde la plaza del pueblo se tarda unos minutos en taxi, y en bicicleta el trayecto es sencillo.
   - q: ¿Cuál es el horario de apertura?
-    a: Según la información publicada, esta semana abre todos los días de 9:00 AM a 5:30 PM, domingo incluido. Como el horario puede variar, conviene confirmarlo antes de ir.
+    a: Abre todos los días de 9:00 AM a 5:30 PM, domingo incluido. Como el horario puede variar, conviene confirmarlo antes de ir.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Entre 45 minutos y una hora bastan para hacer una degustación y ver la antigua maquinaria vitivinícola. La mayoría de los visitantes la combina con otras bodegas de la Ruta 40, como El Esteco, en una salida de media jornada.
   - q: ¿Qué vino debería probar?

@@ -54,6 +54,7 @@ faq:
     a: "Oriental Bay beach and Cuba Street are each about 10 minutes' walk away. Wellington Museum is on Queens Wharf, and the Cable Car leaves from Lambton Quay."
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-25'
 ---
 
 ## Six floors on the harbour edge
@@ -79,7 +80,7 @@ Te Papa treats the marae as a living space, not a display. Before you step into 
 
 Daily guided tours and family activities start from the ground floor information desk. Signing up there is the quickest way to make sense of the Māori collections. Payment in the shop and cafés is contactless card as standard. Tipping is not expected in New Zealand. Go at the 10am opening if you can: you get about an hour before school groups fill the nature galleries.
 
-Opening hours are currently 10am–6pm every day of this week. Museum hours shift around holidays and special events, so check the official Te Papa site before you go. Entry charges and paid exhibitions are listed on the same site.
+The museum is open 10am–6pm every day. Museum hours shift around holidays and special events, so check the official Te Papa site before you go. Entry charges and paid exhibitions are listed on the same site.
 
 ## Getting there and what's next door
 

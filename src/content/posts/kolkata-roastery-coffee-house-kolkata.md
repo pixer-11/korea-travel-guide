@@ -68,7 +68,7 @@ place:
 tags:
   - "kolkata"
   - "breakfast"
-quickAnswer: "Roastery coffee house ! Kolkata is a very popular, mid-range café inside the South India Club at 70B Hindustan Park, in the Golpark–Gariahat area of south Kolkata. It currently opens 8am–11pm every day of this week. For a calm table, go between 8am and 2pm on weekdays or 8am and 11am on weekends, and avoid weekends from 3pm to 10pm, when it's usually at its busiest."
+quickAnswer: Roastery coffee house ! Kolkata is a very popular, mid-range café inside the South India Club at 70B Hindustan Park, in the Golpark–Gariahat area of south Kolkata. It opens 8am–11pm every day. For a calm table, go between 8am and 2pm on weekdays or 8am and 11am on weekends, and avoid weekends from 3pm to 10pm, when it's usually at its busiest.
 faq:
   - q: "When is the quietest time to visit Roastery coffee house ! in Kolkata?"
     a: "It's usually calmest from 8am to 2pm on weekdays and from 8am to 11am on weekends. Try to avoid weekends between 3pm and 10pm, which is typically the busiest stretch."
@@ -82,6 +82,7 @@ faq:
     a: "Gariahat Market and the shopping streets around Gariahat crossing, the Ramakrishna Mission Institute of Culture at the Golpark roundabout, Rabindra Sarobar lake, and Dakshinapan Shopping Complex in Dhakuria are all close by."
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-25'
 ---
 
 ## A café with a club for an address
@@ -112,7 +113,7 @@ Coming from the lakes? Rabindra Sarobar is close enough to pair with a morning w
 
 ## The 8am window
 
-Timing matters more here than at most cafés. Right now the doors open at 8am and stay open until 11pm, all seven days of this week. The early hours are the calm ones.
+Timing matters more here than at most cafés. The doors open at 8am and stay open until 11pm, seven days a week. The early hours are the calm ones.
 
 On weekdays the quietest stretch usually runs from 8am to 2pm. On weekends that calm window shrinks to 8am–11am. If you want a table for a laptop, a long conversation or a slow breakfast, that is when to come.
 

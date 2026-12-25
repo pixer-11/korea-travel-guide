@@ -16,41 +16,35 @@ heroImage:
     y: 35
 gallery: []
 place:
-  id: "ChIJwxdGx8eTll0Rn3wWNhN9n_Y"
-  name: "Chinggis Khaan National Museum Mongolia"
-  address: "Sambuu St Huvisgalchdiin urgun chuluu, CHD - 4 khoroo, Ulaanbaatar 15141, Mongolia"
+  id: ChIJwxdGx8eTll0Rn3wWNhN9n_Y
+  name: Chinggis Khaan National Museum Mongolia
+  address: Sambuu St Huvisgalchdiin urgun chuluu, CHD - 4 khoroo, Ulaanbaatar 15141, Mongolia
   rating: 4.5
   userRatingsTotal: 1900
-  googleMapsUrl: "https://maps.google.com/?cid=17771060176092560543&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=17771060176092560543&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 47.9226227
   lng: 106.9148724
-  phone: "+976 7021 2222"
-  openingHours:
-    - "Monday: 9:00 AM – 5:00 PM"
-    - "Tuesday: 9:00 AM – 5:00 PM"
-    - "Wednesday: 9:00 AM – 5:00 PM"
-    - "Thursday: 9:00 AM – 5:00 PM"
-    - "Friday: 9:00 AM – 5:00 PM"
-    - "Saturday: 9:00 AM – 5:00 PM"
-    - "Sunday: 9:00 AM – 5:00 PM"
+  phone: +976 7021 2222
+  hoursOmitted: 'season: 9am–8pm daily 15 May–14 September, otherwise 9am–5pm and closed on Tuesdays (Chinggis Khaan National Museum)'
 tags:
   - "ulaanbaatar"
   - "National Museum of Mongolia"
-quickAnswer: "The Chinggis Khaan National Museum Mongolia sits on Sambuu Street in central Ulaanbaatar, a short walk north-west of Sükhbaatar Square, and is the city's big museum of the steppe empires and the Mongol Empire. Plan on 2–3 hours. At the moment it opens 9am–5pm every day of the week, but museum hours change with the season, so check the official site for this month's times before you go."
+quickAnswer: The Chinggis Khaan National Museum Mongolia sits on Sambuu Street in central Ulaanbaatar, a short walk north-west of Sükhbaatar Square, and is the city's big museum of the steppe empires and the Mongol Empire. Plan on 2–3 hours. From mid-May to mid-September it opens 9am–8pm every day. For the rest of the year it opens 9am–5pm and is closed on Tuesdays.
 faq:
-  - q: "Where is the Chinggis Khaan National Museum in Ulaanbaatar?"
-    a: "It's on Sambuu Street at Revolutionaries Avenue, in the 4th khoroo of Chingeltei District. That's a short walk north-west of Sükhbaatar Square in central Ulaanbaatar. For a taxi, show the driver the Mongolian name: Чингис хаан үндэсний музей."
-  - q: "What are the opening hours?"
-    a: "At the moment it opens 9am–5pm every day, Monday to Sunday. Museum hours can shift with the season and around public holidays, so check the official site for current times before you go."
-  - q: "How long should I spend there?"
-    a: "Allow 2–3 hours to move through the galleries in order and read the labels. With only about 90 minutes, focus on the Mongol Empire galleries."
-  - q: "Is it worth visiting in winter?"
-    a: "Yes. Ulaanbaatar is the coldest national capital in the world, and a large heated museum is one of the best indoor options in the city from October to April. Use the cloakroom if one is offered."
-  - q: "What else is nearby?"
-    a: "Sükhbaatar Square with the Government Palace and its Chinggis Khaan statue is a short walk away. So are the Central Museum of Mongolian Dinosaurs and the Choijin Lama Temple Museum. Gandantegchinlen Monastery is a short taxi ride west."
+  - q: Where is the Chinggis Khaan National Museum in Ulaanbaatar?
+    a: 'It''s on Sambuu Street at Revolutionaries Avenue, in the 4th khoroo of Chingeltei District. That''s a short walk north-west of Sükhbaatar Square in central Ulaanbaatar. For a taxi, show the driver the Mongolian name: Чингис хаан үндэсний музей.'
+  - q: What are the opening hours?
+    a: From 15 May to 14 September it opens 9am–8pm every day. From 15 September to 14 May it opens 9am–5pm and is closed on Tuesdays. The ticket desk shuts an hour before the museum.
+  - q: How long should I spend there?
+    a: Allow 2–3 hours to move through the galleries in order and read the labels. With only about 90 minutes, focus on the Mongol Empire galleries.
+  - q: Is it worth visiting in winter?
+    a: Yes. Ulaanbaatar is the coldest national capital in the world, and a large heated museum is one of the best indoor options in the city from October to April. Use the cloakroom if one is offered.
+  - q: What else is nearby?
+    a: Sükhbaatar Square with the Government Palace and its Chinggis Khaan statue is a short walk away. So are the Central Museum of Mongolian Dinosaurs and the Choijin Lama Temple Museum. Gandantegchinlen Monastery is a short taxi ride west.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-25'
 ---
 
 Ulaanbaatar has statues of Chinggis Khaan almost everywhere you look. This is where the objects behind the legend are kept. The museum opened in 2022 as a purpose-built national institution, and it carries the story of the Mongolian steppe from long before the empire to long after it.
@@ -92,14 +86,14 @@ If you're staying anywhere near Peace Avenue, walking is usually faster than a c
 
 ## Timing it: hours, winter and Naadam
 
-The current schedule is simple. Right now the museum opens 9am–5pm every day, Monday through Sunday, with no shorter day this week. That can change with the season and around public holidays, so check the official site before you commit to a day.
+The year splits in two. From 15 May to 14 September the museum opens 9am–8pm every day. From 15 September to 14 May it opens 9am–5pm from Wednesday to Monday and is **closed on Tuesdays**. The ticket desk shuts an hour before the museum, which also closes on some public holidays, New Year's Day among them.
 
 Two seasonal patterns matter more than the clock:
 
 - **Winter**: Ulaanbaatar is the coldest national capital on earth. A long indoor museum is one of the best ways to spend a January afternoon in the city.
 - **Naadam (mid-July)**: the national festival fills the city with domestic and foreign visitors. Holiday closures are possible too, so confirm the dates before planning around it.
 
-Arriving soon after opening generally gives you the first galleries before tour groups build up. Last entry is likely before closing time, so don't turn up at 4:30pm expecting to see much.
+Arriving soon after opening generally gives you the first galleries before tour groups build up. Tickets are sold until an hour before closing: 7pm in summer, but only 4pm in the colder months, when a mid-afternoon arrival already leaves you short of time.
 
 ## At the ticket desk and in the galleries
 

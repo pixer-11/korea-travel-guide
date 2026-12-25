@@ -44,38 +44,21 @@ place:
 tags:
   - niagara falls
   - museum
-quickAnswer: >-
-  Ripley's Believe It or Not! sits at 4960 Clifton Hill, Niagara Falls, on the
-  tourist strip a short walk uphill from the river and the Falls. It's a
-  self-guided museum of oddities, including shrunken heads and rare animal
-  skeletons, and most visitors take about an hour. At the moment it opens
-  10am–11pm every day, so it works well as an evening stop after the Falls.
+quickAnswer: Ripley's Believe It or Not! sits at 4960 Clifton Hill, Niagara Falls, on the tourist strip a short walk uphill from the river and the Falls. It's a self-guided museum of oddities, including shrunken heads and rare animal skeletons, and most visitors take about an hour. It opens at 10am and stays open until 11pm, so it works well as an evening stop after the Falls.
 faq:
   - q: Where is Ripley's Believe It or Not! in Niagara Falls?
-    a: >-
-      It's at 4960 Clifton Hill, on the attraction strip that runs uphill from
-      the Niagara Parkway, close to Rainbow Bridge and the American Falls
-      viewpoints.
+    a: It's at 4960 Clifton Hill, on the attraction strip that runs uphill from the Niagara Parkway, close to Rainbow Bridge and the American Falls viewpoints.
   - q: How long does a visit take?
-    a: >-
-      Most people spend about an hour on the self-guided route. Allow a little
-      more if you read every exhibit.
+    a: Most people spend about an hour on the self-guided route. Allow a little more if you read every exhibit.
   - q: What are the opening hours?
-    a: >-
-      At the moment it's open 10am–11pm every day. Hours can change by season,
-      so check the official site before you go.
+    a: 10am–11pm, every day of the week. Hours can change by season, so check the official site before you go.
   - q: Is it suitable for young children?
-    a: >-
-      Mostly, yes. Some exhibits, such as the shrunken human heads, are graphic,
-      so it's worth looking ahead in each gallery before sensitive kids do.
+    a: Mostly, yes. Some exhibits, such as the shrunken human heads, are graphic, so it's worth looking ahead in each gallery before sensitive kids do.
   - q: What else is nearby?
-    a: >-
-      The Niagara SkyWheel and the other Clifton Hill attractions are steps
-      away. Niagara City Cruises is at the bottom of the hill, and the Horseshoe
-      Falls is about a 20–25 minute walk along the Parkway.
+    a: The Niagara SkyWheel and the other Clifton Hill attractions are steps away. Niagara City Cruises is at the bottom of the hill, and the Horseshoe Falls is about a 20–25 minute walk along the Parkway.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-24'
+updatedDate: '2026-12-25'
 ---
 
 ## Shrunken heads on Clifton Hill
@@ -99,7 +82,7 @@ From Table Rock at the Horseshoe Falls, walk north along the Niagara Parkway pas
 Everything nearby is within a few minutes' walk:
 
 - **Niagara SkyWheel**, the big observation wheel further up the strip
-- **Niagara City Cruises**, the boat to the base of the Falls, at the bottom of the hill
+- **Niagara City Cruises**, the boat to the base of the Falls, at the bottom of the hill (not in winter)
 - **Rainbow Bridge**, the crossing to the US, just north
 - **Queen Victoria Park**, the riverside gardens, across the Parkway
 

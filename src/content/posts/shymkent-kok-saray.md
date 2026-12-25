@@ -58,20 +58,21 @@ place:
 tags:
   - "shymkent"
   - "local restaurant"
-quickAnswer: "Kok-Saray (Кок-Сарай) is a plov-and-shashlyk restaurant in Shymkent, at Tauke Khan Avenue 121 on the corner with Zholdasbekov Street. It's currently open 9am–12:30am every day of this week, and the calmest times are usually 9am–10am on weekdays and 9am–3pm at weekends. The full name, \"Plov i Shashlyk v Shymkente\", tells you exactly what to order."
+quickAnswer: Kok-Saray (Кок-Сарай) is a plov-and-shashlyk restaurant in Shymkent, at Tauke Khan Avenue 121 on the corner with Zholdasbekov Street. It's open 9am–12:30am every day, and the calmest times are usually 9am–10am on weekdays and 9am–3pm at weekends. The full name, "Plov i Shashlyk v Shymkente", tells you exactly what to order.
 faq:
-  - q: "When is the quietest time to visit Kok-Saray?"
-    a: "It's usually calmest from 9am to 10am on weekdays and from 9am to 3pm at weekends. Evenings tend to be busier with groups and families."
-  - q: "What are Kok-Saray's opening hours?"
-    a: "This week it's open 9am–12:30am every day, Monday to Sunday. Hours can change, so check the current listing before a late visit."
-  - q: "What should I order?"
-    a: "Order what the name says: plov (rice cooked in a kazan with meat and carrots) and shashlyk (skewers grilled over coals). Have them with flatbread, a tomato-and-onion salad and green tea. Plov is traditionally a midday dish, so lunch is the safest time to be sure of it."
-  - q: "How do I get to Kok-Saray?"
-    a: "It's at Tauke Khan Avenue 121, on the corner with Zholdasbekov Street 24, in central Shymkent. The city has no metro, so take a taxi or Yandex Go and enter Кок-Сарай with the address in Cyrillic."
-  - q: "Can I pay by card?"
-    a: "Cards are widely accepted in Shymkent restaurants, and locals often pay by Kaspi QR. Carry some tenge as a backup, and check the bill for a service charge line before tipping."
+  - q: When is the quietest time to visit Kok-Saray?
+    a: It's usually calmest from 9am to 10am on weekdays and from 9am to 3pm at weekends. Evenings tend to be busier with groups and families.
+  - q: What are Kok-Saray's opening hours?
+    a: It's open 9am–12:30am every day, Monday to Sunday. Hours can change, so check the current listing before a late visit.
+  - q: What should I order?
+    a: 'Order what the name says: plov (rice cooked in a kazan with meat and carrots) and shashlyk (skewers grilled over coals). Have them with flatbread, a tomato-and-onion salad and green tea. Plov is traditionally a midday dish, so lunch is the safest time to be sure of it.'
+  - q: How do I get to Kok-Saray?
+    a: It's at Tauke Khan Avenue 121, on the corner with Zholdasbekov Street 24, in central Shymkent. The city has no metro, so take a taxi or Yandex Go and enter Кок-Сарай with the address in Cyrillic.
+  - q: Can I pay by card?
+    a: Cards are widely accepted in Shymkent restaurants, and locals often pay by Kaspi QR. Carry some tenge as a backup, and check the bill for a service charge line before tipping.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-25'
 ---
 
 ## Two dishes on the sign
@@ -117,7 +118,7 @@ City buses run along Tauke Khan Avenue as well. Routes change, though, so check 
 
 ## From breakfast to after midnight
 
-The hours are generous. This week it opens at 9am and closes at 12:30am every day, Monday to Sunday. Hours can change, so check the listing before a late-night trip.
+The hours are generous. It opens at 9am and closes at 12:30am every day, Monday to Sunday. Hours can change, so check the listing before a late-night trip.
 
 That long day gives you options, and the crowd forecast shows when the room is easiest:
 - **Weekdays:** it's typically quietest from 9am to 10am. That's an early slot, but it suits a heavy plov breakfast, which is a genuine local habit in the south.

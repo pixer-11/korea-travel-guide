@@ -82,7 +82,7 @@ faq:
       Bring your passport.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-02'
+updatedDate: '2026-12-25'
 ---
 
 Stand in Pisac's plaza and look up. The green steps climbing the mountain behind the market stalls are Inca agricultural terraces, and the ruins are spread along the ridge above them. Parque Arqueológico Pisac is the site that draws most visitors to this town.
@@ -142,7 +142,7 @@ If your taxi waits for you at the top, agree on how long and settle the fare fir
 
 ## Beating the day tours to the 8am gate
 
-At the moment the park opens 8:00am–4:30pm every day this week. Hours at Peruvian archaeological sites can shift through the year and on holidays, so confirm on the official site before you go.
+The park opens 8:00am–4:30pm every day. Hours at Peruvian archaeological sites can shift through the year and on holidays, so confirm on the official site before you go.
 
 Day tours leave Cusco in the morning and usually reach Pisac mid-morning. If you sleep in Pisac or the valley and are at the gate for 8am, you get the Intihuatana before the groups pile in behind you. Late afternoon can also thin out, but leave yourself enough time to walk down before closing.
 

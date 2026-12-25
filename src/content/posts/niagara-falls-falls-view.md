@@ -1,6 +1,6 @@
 ---
 title: "Falls View: Niagara Falls Travel Guide"
-description: "Falls View in Niagara Falls, Ontario, is a small, consistently well-rated lookout in the Fallsview district, on the bluff above the Horseshoe Falls, and it's currently listed as open 24 hours."
+description: Falls View in Niagara Falls, Ontario, is a small, consistently well-rated lookout in the Fallsview district, on the bluff above the Horseshoe Falls. It's outdoors, so you can go by day or at night.
 country: "Canada"
 region: "Niagara Falls"
 category: "attraction"
@@ -40,20 +40,21 @@ place:
 tags:
   - "niagara falls"
   - "night view"
-quickAnswer: "Falls View in Niagara Falls, Ontario, is a small, consistently well-rated lookout in the Fallsview district, on the bluff above the Horseshoe Falls, and it's currently listed as open 24 hours. Come early in the morning for clear views before the day-trippers arrive, or after dark when coloured lights play over the water. Allow 20–40 minutes here, then walk down to Table Rock for the brink of the falls."
+quickAnswer: Falls View in Niagara Falls, Ontario, is a small, consistently well-rated lookout in the Fallsview district, on the bluff above the Horseshoe Falls. It's outdoors, so you can go by day or at night. Come early in the morning for clear views before the day-trippers arrive, or after dark when coloured lights play over the water. Allow 20–40 minutes here, then walk down to Table Rock for the brink of the falls.
 faq:
-  - q: "Where exactly is Falls View in Niagara Falls?"
-    a: "It's in the Fallsview district of Niagara Falls, Ontario (postcode L2G 7G1). The district sits on the escarpment above the Horseshoe Falls and the Table Rock area, around Fallsview Boulevard and Portage Road. The Falls Incline Railway connects it with the river level below."
-  - q: "When is the best time to visit?"
-    a: "Come in daylight between April and October to see the falls at full volume. A 1950 treaty allows more water to be diverted for hydro power at night and in the off-season. For coloured lights, come after dark, and check Niagara Parks' official site for current illumination times and fireworks dates. Early mornings are usually calmest, before the tour coaches arrive."
-  - q: "How long should I spend at Falls View?"
-    a: "About 20–40 minutes is enough for the lookout itself. Most people combine it with the walk down to Table Rock and along the Niagara Parkway, which takes half a day."
-  - q: "Can I get there without a car?"
-    a: "Yes. GO Transit trains run from Toronto's Union Station to Niagara Falls station, and WEGO buses connect the station, Clifton Hill, Table Rock and the Fallsview hotels. You can also walk up from the river or take the Falls Incline Railway."
-  - q: "What else is nearby?"
-    a: "Nearby are the Table Rock Welcome Centre and Journey Behind the Falls, Queen Victoria Park, Clifton Hill, the Skylon Tower and the Fallsview Casino Resort. The boat tours into the mist leave from the docks at the foot of Clifton Hill."
+  - q: Where exactly is Falls View in Niagara Falls?
+    a: It's in the Fallsview district of Niagara Falls, Ontario (postcode L2G 7G1). The district sits on the escarpment above the Horseshoe Falls and the Table Rock area, around Fallsview Boulevard and Portage Road. The Falls Incline Railway connects it with the river level below.
+  - q: When is the best time to visit?
+    a: Come in daylight between April and October to see the falls at full volume. A 1950 treaty allows more water to be diverted for hydro power at night and in the off-season. For coloured lights, come after dark, and check Niagara Parks' official site for current illumination times and fireworks dates. Early mornings are usually calmest, before the tour coaches arrive.
+  - q: How long should I spend at Falls View?
+    a: About 20–40 minutes is enough for the lookout itself. Most people combine it with the walk down to Table Rock and along the Niagara Parkway, which takes half a day.
+  - q: Can I get there without a car?
+    a: Yes. GO Transit trains run from Toronto's Union Station to Niagara Falls station, and WEGO buses connect the station, Clifton Hill, Table Rock and the Fallsview hotels. You can also walk up from the river or take the Falls Incline Railway.
+  - q: What else is nearby?
+    a: Nearby are the Table Rock Welcome Centre and Journey Behind the Falls, Queen Victoria Park, Clifton Hill, the Skylon Tower and the Fallsview Casino Resort. The boat tours into the mist leave from the docks at the foot of Clifton Hill, but they don't run from late December to the end of March.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-25'
 ---
 
 ## Above the brink, not at it
@@ -90,7 +91,7 @@ At night the view changes completely. The falls are lit from banks of lights acr
 
 In the warmer months there are often fireworks over the gorge on scheduled nights. Niagara Parks publishes the illumination times and fireworks dates on its official site, and they shift through the year, so check before you plan an evening around them.
 
-Winter is worth the cold. Mist freezes onto railings, trees and lamp posts, and ice builds up at the base of the American Falls. The lookout is listed as open around the clock at the moment, so a late walk after dinner is easy.
+Winter is worth the cold. Mist freezes onto railings, trees and lamp posts, and ice builds up at the base of the American Falls. The lookout has no closing time, so a late walk after dinner is easy.
 
 ## Getting up to Fallsview
 

@@ -90,7 +90,7 @@ faq:
       Parliament Hill is under 20 minutes on foot.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-25'
+updatedDate: '2026-12-25'
 ---
 
 ## Glass, Granite and a Long Ramp
@@ -126,7 +126,7 @@ The hours have a twist worth planning around. At the moment the gallery opens at
 
 That Thursday evening matters. The quietest weekday window is 5pm–6pm, and Thursday is the only weekday the doors are still open then. The daytime crowds thin out and the light over the river changes through the Colonnade glass. It's the best time for a slow walk through the Canadian galleries.
 
-These are this week's hours. Museums adjust schedules around holidays and special exhibitions, so confirm the current month's times on the official site before you go.
+Museums adjust schedules around holidays and special exhibitions, so confirm the current month's times on the official site before you go.
 
 ## Getting to 380 Sussex Drive
 

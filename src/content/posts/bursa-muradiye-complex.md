@@ -91,7 +91,7 @@ faq:
       you remove your shoes before entering the mosque or any tomb.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-07'
+updatedDate: '2026-12-25'
 galleryAddedOn: '2026-11-08'
 ---
 ## A garden full of princes
@@ -124,7 +124,7 @@ Entry to the mosque is free. If there is a ticket for the tomb area, the price i
 
 ## When the courtyard is calm
 
-Timing makes a big difference here. The site currently opens 8am–6pm every day of this week's schedule. Hours at historic sites shift through the year, though, so check the Bursa municipality or museum listings for the current month.
+Timing makes a big difference here. The site opens 8am–6pm every day. Hours at historic sites shift through the year, though, so check the Bursa municipality or museum listings for the current month.
 
 It is usually calmest from 8am to 11am on both weekdays and weekends. Try not to arrive between 1pm and 6pm on weekends: that is when local families and tour groups typically pack the paths, and the queues at the small tomb doors get slow. An early start also catches the softer light under the trees.
 

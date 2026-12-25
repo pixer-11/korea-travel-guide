@@ -1,19 +1,19 @@
 ---
 lang: es
 slug: christchurch-christchurch-tram
-srcHash: 'eeb1599360e4'
+srcHash: '783fa3c6df8b'
 title: 'Tranvía de Christchurch: guía de viaje (4.6★)'
 description: El tranvía histórico de Christchurch (Christchurch Tram) recorre en circuito el centro de la ciudad con comentarios en directo. Se puede subir en paradas como la de 109 Worcester Street y bajar y volver a subir libremente entre lugares emblemáticos como Cathedral Square, New Regent Street o el Arts Centre. Con una valoración de 4.6★ (2,318 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
-quickAnswer: El tranvía histórico de Christchurch (Christchurch Tram) recorre en circuito el centro de la ciudad con comentarios en directo. Se puede subir en paradas como la de 109 Worcester Street y bajar y volver a subir libremente entre lugares emblemáticos como Cathedral Square, New Regent Street o el Arts Centre. Actualmente funciona de 8:30am–6:30pm. La franja más tranquila es de 5pm–6pm, tanto entre semana como el fin de semana. Si quiere asegurarse un asiento junto a la ventanilla, evite los fines de semana de 10am–5pm.
+quickAnswer: 'El tranvía histórico de Christchurch (Christchurch Tram) recorre en circuito el centro de la ciudad con comentarios en directo. Se puede subir en paradas como la de 109 Worcester Street y bajar y volver a subir libremente entre lugares emblemáticos como Cathedral Square, New Regent Street o el Arts Centre. Circula todos los días: hasta las 8pm de diciembre a febrero, hasta las 6:30pm en primavera y otoño y solo hasta las 5pm de mayo a septiembre. Fuera del invierno, la hora más tranquila es de 5pm a 6pm. Si quiere asegurarse un asiento junto a la ventanilla, evite los fines de semana de 10am a 5pm, cuando hay más gente.'
 faq:
   - q: ¿Cuál es el momento más tranquilo para subir al tranvía de Christchurch?
-    a: La franja de 5pm–6pm es la más tranquila, tanto entre semana como el fin de semana. La de mayor afluencia corresponde a los fines de semana de 10am–5pm. Tenga en cuenta que el circuito completo dura alrededor de una hora y que el tranvía funciona actualmente hasta las 6:30pm. Antes de planear un trayecto a las 5pm, compruebe a qué hora sale la última vuelta completa.
+    a: De octubre a abril, la hora más tranquila es de 5pm a 6pm, tanto entre semana como el fin de semana. De mayo a septiembre el tranvía deja de circular a las 5pm, así que elija una mañana entre semana. La mayor afluencia, durante todo el año, se da los fines de semana de 10am a 5pm.
   - q: ¿Cuánto dura el circuito del tranvía de Christchurch?
-    a: Sin bajarse, la vuelta completa con comentarios dura aproximadamente una hora. Si aprovecha el billete de subida y bajada libre para visitar el museo, el Jardín Botánico y New Regent Street, calcule media jornada o más.
+    a: Sin bajarse, la vuelta completa con comentarios dura unos 50 minutos; reserve una hora. Si aprovecha el billete de subida y bajada libre para visitar el Arts Centre, el Jardín Botánico y New Regent Street, calcule media jornada o más.
   - q: ¿Dónde se sube al tranvía de Christchurch?
     a: El circuito del centro cuenta con varias paradas. Una de ellas está en 109 Worcester Street, cerca de Cathedral Square. Otras dan servicio al Arts Centre, al Museo de Canterbury (Canterbury Museum), a New Regent Street y a la zona de Riverside Market. Solo se puede subir en las paradas señalizadas.
   - q: ¿Cuál es el horario?
-    a: Por ahora, el tranvía funciona todos los días de la semana de 8:30am–6:30pm. Como el horario puede variar según la temporada y en los días festivos, conviene consultar la web oficial del Christchurch Tram antes de ir.
+    a: 'Circula todos los días: de 8:30am a 8pm de diciembre a febrero, de 8:30am a 6:30pm en marzo, abril, octubre y noviembre, y de 9am a 5pm de mayo a septiembre. El día de Navidad funciona de 9:30am a 4pm. El último tranvía sale de la parada 1 una hora antes del cierre.'
   - q: ¿Qué hay cerca del recorrido del tranvía de Christchurch?
     a: El circuito pasa por Cathedral Square, Worcester Boulevard, el Arts Centre, el Museo de Canterbury, el Jardín Botánico, New Regent Street y la zona comercial reconstruida en torno a Cashel Street y Riverside Market. Desde varias paradas también es posible pasear a orillas del río Avon.
 ---
@@ -26,9 +26,9 @@ Se trata del tranvía histórico de Christchurch (Christchurch Tram), una línea
 
 ## El circuito y lo que se ve desde la ventanilla
 
-Sin bajarse, la vuelta completa dura aproximadamente una hora y pasa precisamente por los lugares del centro que casi todos los visitantes quieren conocer. Entre lo más destacado que se divisa desde la ventanilla figuran:
+Sin bajarse, la vuelta completa dura unos 50 minutos y pasa precisamente por los lugares del centro que casi todos los visitantes quieren conocer. Entre lo más destacado que se divisa desde la ventanilla figuran:
 
-- **Cathedral Square**, donde se alza la catedral de ChristChurch, dañada por el terremoto y hoy en restauración
+- **Cathedral Square**, donde la catedral de ChristChurch, dañada por el terremoto, sigue tras las vallas con la restauración parada desde 2024
 - **Worcester Boulevard**, el tramo de estilo neogótico que conduce al Arts Centre
 - **El Arts Centre y el Museo de Canterbury**, ambos muy próximos al Jardín Botánico, en Rolleston Avenue
 - **New Regent Street**, con su hilera de tiendas de los años treinta pintadas en tonos pastel
@@ -48,11 +48,11 @@ Pocas cosas influyen tanto en la experiencia como la hora elegida. Según la pre
 
 Procure no subir los fines de semana entre las 10am y las 5pm. Es el periodo de mayor afluencia: los vagones se llenan y quizá acabe de pie en la parte trasera, lejos de los comentarios. Si la tarde no le viene bien, las mañanas de los días laborables son una alternativa razonable.
 
-Hay, eso sí, un inconveniente. El tranvía funciona actualmente de 8:30am–6:30pm y la vuelta completa dura alrededor de una hora, de modo que el último circuito completo sale antes del cierre. Antes de organizar el día en torno a las 5pm, consulte la hora de la última salida en la parada o en la web oficial. Este horario corresponde a la semana en curso y puede cambiar, sobre todo en los días festivos.
+Hay, eso sí, un inconveniente: la temporada. El tranvía circula hasta las 8pm de diciembre a febrero y hasta las 6:30pm en marzo, abril, octubre y noviembre, pero de mayo a septiembre termina a las 5pm y esa hora tranquila no existe. En cualquier época, el último tranvía sale de la parada 1 una hora antes del cierre, así que en primavera u otoño llegue con tiempo a la parada si quiere subir hacia las 5pm.
 
 ## Subir y bajar sin complicaciones
 
-El billete permite subir y bajar libremente, aunque la mayoría comete el error de dar una sola vuelta y marcharse. Puede comprarlo en la web oficial del Christchurch Tram o en los puntos de venta de las paradas principales. Allí se publican las tarifas vigentes y también se indica durante cuánto tiempo es válido el billete.
+El billete permite subir y bajar libremente, aunque la mayoría comete el error de dar una sola vuelta y marcharse. Puede comprarlo en la web oficial del Christchurch Tram o en los puntos de venta de las paradas principales. Allí se publican las tarifas vigentes. El billete es válido durante un día.
 
 Algunas costumbres le facilitarán el día:
 
@@ -71,11 +71,11 @@ Desde cada parada, un breve paseo lleva a algún lugar que merece al menos una h
 - **El Jardín Botánico**, con entrada por Rolleston Avenue
 - **La sede temporal del Museo de Canterbury (Canterbury Museum Pop-Up)**, gratuita, en 66 Gloucester Street mientras se reforma el edificio de Rolleston Avenue
 - **El Arts Centre**, un conjunto de edificios neogóticos de piedra restaurados, con patios, tiendas y galerías
-- **Cathedral Square**, para ver la restauración de la catedral y Tūranga, la biblioteca central de la ciudad
+- **Cathedral Square**, para ver la catedral dañada y Tūranga, la biblioteca central de la ciudad
 - **El río Avon (Ōtākaro)**, por cuya orilla se puede pasear o navegar en batea desde las inmediaciones de los Antigua Boatsheds
 - **Riverside Market**, un mercado gastronómico cubierto muy práctico para almorzar
 
-Una jornada bien planteada podría ser así: por la mañana, la vuelta completa en tranvía. Luego, bajarse en el museo y recorrer el Jardín Botánico. Para comer, retomar el tranvía hasta las cercanías del mercado y, ya a última hora de la tarde, cuando hay menos gente, dar un último paseo.
+Una jornada bien planteada podría ser así: por la mañana, la vuelta completa en tranvía. Luego, bajarse en el Arts Centre y recorrer el Jardín Botánico. Para comer, retomar el tranvía hasta las cercanías del mercado y, ya a última hora de la tarde, cuando hay menos gente, dar un último paseo.
 
 ## Cómo planificar el trayecto
 

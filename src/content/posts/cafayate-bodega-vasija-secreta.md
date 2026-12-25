@@ -40,38 +40,21 @@ place:
 tags:
   - cafayate
   - hidden gem
-quickAnswer: >-
-  Bodega Vasija Secreta is a long-established winery on Ruta 40 at the northern
-  entrance to Cafayate, in Argentina's Salta province, and a short taxi or bike
-  ride from the town plaza. It currently opens 9:00 AM–5:30 PM every day this
-  week. Go in the morning for a Torrontés tasting before you visit the other
-  bodegas on the same stretch of road.
+quickAnswer: Bodega Vasija Secreta is a long-established winery on Ruta 40 at the northern entrance to Cafayate, in Argentina's Salta province, and a short taxi or bike ride from the town plaza. It opens 9:00 AM–5:30 PM every day. Go in the morning for a Torrontés tasting before you visit the other bodegas on the same stretch of road.
 faq:
   - q: Where exactly is Bodega Vasija Secreta?
-    a: >-
-      On Ruta Nacional 40 at Km 4343, at the northern entrance to Cafayate in
-      Salta province. It's a few minutes by taxi or an easy bike ride from the
-      town plaza.
+    a: On Ruta Nacional 40 at Km 4343, at the northern entrance to Cafayate in Salta province. It's a few minutes by taxi or an easy bike ride from the town plaza.
   - q: What are the opening hours?
-    a: >-
-      This week it's listed as open 9:00 AM–5:30 PM every day, including Sunday.
-      Hours can change, so check before you go.
+    a: It's open 9:00 AM–5:30 PM every day, including Sunday. Hours can change, so check before you go.
   - q: How long should I spend there?
-    a: >-
-      About 45 minutes to an hour covers a tasting and a look at the old
-      winemaking equipment. Most visitors pair it with other bodegas on Ruta 40,
-      such as El Esteco, for a half-day.
+    a: About 45 minutes to an hour covers a tasting and a look at the old winemaking equipment. Most visitors pair it with other bodegas on Ruta 40, such as El Esteco, for a half-day.
   - q: What wine should I try?
-    a: >-
-      Torrontés, the aromatic white the Cafayate valley is known for. After
-      that, move on to the reds.
+    a: Torrontés, the aromatic white the Cafayate valley is known for. After that, move on to the reds.
   - q: Can I drive between wineries?
-    a: >-
-      Not after tasting. Salta province has zero tolerance for alcohol behind
-      the wheel, so use a bike, a taxi or a remis.
+    a: Not after tasting. Salta province has zero tolerance for alcohol behind the wheel, so use a bike, a taxi or a remis.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-27'
+updatedDate: '2026-12-25'
 ---
 ## A secret in name only
 

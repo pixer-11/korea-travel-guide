@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: surabaya-monumen-bambu-runcing
-srcHash: '4c3eb8394e03'
+srcHash: '30c6a3dc09b1'
 title: 'Monumen Bambu Runcing: guía de viaje de Surabaya (4.7★)'
 description: 'En la calle Jalan Panglima Sudirman, en pleno distrito de Genteng, en el centro de Surabaya, se alza el Monumen Bambu Runcing: un grupo de enormes lanzas de bambú en hormigón rodeadas por una fuente y parterres de flores. 4.7★ (6,195 reseñas): opiniones de los visitantes, horario y consejos.'
 quickAnswer: 'En la calle Jalan Panglima Sudirman, en pleno distrito de Genteng, en el centro de Surabaya, se alza el Monumen Bambu Runcing: un grupo de enormes lanzas de bambú en hormigón rodeadas por una fuente y parterres de flores. Según la información actual, el recinto abre las 24 horas y la entrada es libre. Bastan 20–30 minutos, a primera hora de la mañana o a última de la tarde, cuando el calor da tregua. Si lo combina con el Tugu Pahlawan y el Museo 10 de Noviembre, tendrá media jornada dedicada a la historia de la independencia en Surabaya.'
@@ -46,7 +46,7 @@ Con veinte o treinta minutos tiene de sobra, salvo que quiera preparar fotograf�
 
 ## Elegir bien la hora con el calor de Surabaya
 
-Según Google, el recinto abre actualmente las 24 horas. Aunque es un espacio público al aire libre, tómelo como el horario de esta semana y no como una garantía para cualquier fecha. En Surabaya hace calor y humedad todo el año, y a mediodía la isleta apenas ofrece sombra.
+Es un espacio público al aire libre, abierto las 24 horas. En Surabaya hace calor y humedad todo el año, y a mediodía la isleta apenas ofrece sombra.
 
 Por eso importa tanto la hora. A primera hora de la mañana se está más fresco y la luz cae más suave sobre el hormigón. La otra buena franja es el final de la tarde, cuando el calor afloja y las sombras se alargan sobre los parterres.
 

@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: glasgow-sugarfall-patisserie
-srcHash: '3a6a4b3ac29a'
+srcHash: '9b99f114c193'
 title: 'SugarFall Patisserie: guía de viaje de Glasgow (4.6★)'
 description: En el West End de Glasgow, entre las estaciones de metro de Hillhead y Kelvinhall, se encuentra SugarFall Patisserie, una acogedora pastelería con salón de té situada en el 153 de Byres Road. Valoración de 4.6★ (408 reseñas). Opiniones de los visitantes, horarios y consejos.
 quickAnswer: En el 153 de Byres Road, en pleno West End de Glasgow y entre las estaciones de metro de Hillhead y Kelvinhall, se encuentra SugarFall Patisserie, un acogedor salón de té especializado en repostería. Ofrece pasteles de alta repostería, bombones, tartas para ocasiones especiales y té de la tarde. Actualmente abre de lunes a domingo, de 11am–6pm. Lo ideal es pasar a media tarde, después de visitar la Universidad de Glasgow o Kelvingrove. Si desea tomar el té de la tarde o encargar una tarta de celebración, póngase antes en contacto con el establecimiento.
 faq:
   - q: ¿Cuál es el horario de SugarFall Patisserie?
-    a: Según la información publicada esta semana, abre de lunes a domingo, de 11am–6pm. Como los pequeños comercios suelen cambiar de horario, conviene consultar los datos actualizados antes de desplazarse expresamente.
+    a: Abre de lunes a domingo, de 11am–6pm. Como los pequeños comercios suelen cambiar de horario, conviene consultar los datos actualizados antes de desplazarse expresamente.
   - q: ¿Cuál es la estación de metro más cercana a SugarFall Patisserie?
     a: El local está en el 153 de Byres Road, calle que discurre entre las estaciones de Hillhead y Kelvinhall. Ambas pertenecen a la única línea circular del metro de Glasgow y quedan a pocos minutos a pie.
   - q: ¿Hay que reservar para el té de la tarde?

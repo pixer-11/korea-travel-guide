@@ -97,7 +97,7 @@ faq:
       short walk away.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-13'
+updatedDate: '2026-12-25'
 ---
 
 ## A pink front on Plaza 9 de Julio
@@ -133,7 +133,7 @@ For Salteños, Güemes is a source of real local pride. You'll see his name on s
 
 ## Planning around the midday closure
 
-The cathedral closes in the middle of the day, so plan your visit around that gap. At the moment it opens at 6:30am on weekdays and 7:30am on weekends. The morning session ends at 1:30pm, or 1pm on Sunday. It reopens in the late afternoon: 4:30pm on most days, 5pm on Wednesday and Friday, and 5:30pm on Sunday. These are this week's times, and holidays and the September festival can change them.
+The cathedral closes in the middle of the day, so plan your visit around that gap. It opens at 6:30am on weekdays and 7:30am on weekends. The morning session ends at 1:30pm, or 1pm on Sunday. It reopens in the late afternoon: 4:30pm on most days, 5pm on Wednesday and Friday, and 5:30pm on Sunday. Holidays and the September festival can change these times.
 
 On weekends, foot traffic is lightest between 8am and 9am and between 5pm and 6pm. On Sunday the doors don't reopen until 5:30pm, so that afternoon window is half an hour shorter. Try not to arrive between 10am and 12pm or between 7pm and 9pm on weekends. Those are the busiest hours, partly because they overlap with services.
 

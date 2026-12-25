@@ -49,6 +49,7 @@ faq:
     a: "Big Giftun (Giftun Kebir) is the larger, closer island with the sandy beach stops such as Mahmya and Orange Bay. Small Giftun (Giftun Soghayar) is mainly visited by dive boats for its drift sites along the reef wall."
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-25'
 ---
 
 ## Limestone, sand and a lot of blue
@@ -89,7 +90,7 @@ The water is cooler in winter. A thin wetsuit or rash vest makes longer swims co
 
 ## Working with the 9am–6pm window
 
-The island side runs on a fixed daytime schedule. At the moment, access is 9am–6pm Sunday to Friday and closes earlier, at 5pm, on Saturdays. These are this week's listed times, so confirm with your operator before booking a late trip.
+The island side runs on a fixed daytime schedule. Access is 9am–6pm Sunday to Friday and closes earlier, at 5pm, on Saturdays. Confirm the times with your operator before booking a late trip.
 
 In practice, that means a morning departure. Boats leaving around 9am get the most time on the reef and the sand. If you book on a Saturday, you lose an hour at the end of the day, which matters if you wanted a long beach stop after lunch.
 

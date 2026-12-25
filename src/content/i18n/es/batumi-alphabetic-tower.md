@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: batumi-alphabetic-tower
-srcHash: 'd8181beb7437'
+srcHash: 'e2b92e97bdc1'
 title: 'Torre del Alfabeto: guía de viaje de Batumi (4.3★)'
 description: 'La Torre del Alfabeto se alza en el Parque de los Milagros, en el extremo norte del bulevar de Batumi, frente al mar (Georgia). 4.3★ (5,404 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: La Torre del Alfabeto (Alphabetic Tower) se alza en el Parque de los Milagros (Miracle Park), en el extremo norte del bulevar de Batumi, junto al paseo marítimo de esta ciudad georgiana. Se trata de una doble hélice de acero en la que se enroscan las 33 letras del alfabeto georgiano. En lo alto hay un mirador y un restaurante giratorio. Actualmente abre de 11am–10pm, de modo que, si sube poco antes del anochecer, contemplará el mar Negro con luz de día y verá las letras ya iluminadas al bajar.
@@ -38,7 +38,7 @@ Como el restaurante gira despacio, puede disfrutar de la panorámica completa si
 
 Al caer la noche, la torre se transforma en un espectáculo de luz. Los LED que recorren la hélice y las letras cambian de color y palpitan a lo largo de la estructura. Desde la playa se distingue a mucha distancia, costa abajo.
 
-Esta semana la torre abre todos los días de 11am–10pm. No obstante, los miradores suelen modificar su horario según la temporada, así que conviene consultar la información oficial antes de planear una visita tardía. Lo más seguro es subir durante la última hora de luz y quedarse luego en el bulevar para ver cómo se van encendiendo las letras.
+La torre abre todos los días de 11am–10pm. No obstante, los miradores suelen modificar su horario según la temporada, así que conviene consultar la información oficial antes de planear una visita tardía. Lo más seguro es subir durante la última hora de luz y quedarse luego en el bulevar para ver cómo se van encendiendo las letras.
 
 ## Cómo subir sin esperar
 

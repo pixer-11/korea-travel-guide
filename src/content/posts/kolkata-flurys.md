@@ -77,6 +77,7 @@ faq:
     a: "Allow 45 minutes to an hour for a sit-down meal. Trincas, Peter Cat and the Oxford Bookstore are on Park Street itself. South Park Street Cemetery, the Indian Museum and the Victoria Memorial are all a short ride away."
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-25'
 ---
 
 ## Breakfast on Park Street since 1927
@@ -102,7 +103,7 @@ The price level is on the pricier side for Kolkata, and the menu inside has curr
 
 The crowd pattern here is clear, so use it. On both weekdays and weekends, Flurys is calmest from 7am to 10am. That suits the breakfast menu, so the early hours are both the quietest and the most typical way to eat here.
 
-Avoid weekend afternoons and evenings. From 1pm to 11pm on Saturdays and Sundays the room is at its busiest, and the waits get longer as the day goes on. If a weekend is your only option, get there by mid-morning. Hours apply to this week only and can change around holidays, so check Google before you set off.
+Avoid weekend afternoons and evenings. From 1pm to 11pm on Saturdays and Sundays the room is at its busiest, and the waits get longer as the day goes on. If a weekend is your only option, get there by mid-morning. Hours can change around holidays, so check before you set off.
 
 ## Getting a seat without the scrum
 

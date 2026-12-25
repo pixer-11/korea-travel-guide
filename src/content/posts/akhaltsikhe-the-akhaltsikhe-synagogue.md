@@ -51,6 +51,7 @@ faq:
     a: "Rabati Castle is in town. The Vardzia cave monastery is about 60 km south, Sapara Monastery is a short drive into the hills, and the spa town of Borjomi is about an hour away on the road back to Tbilisi."
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-25'
 ---
 ## A prayer hall that outlived its congregation
 
@@ -68,7 +69,7 @@ Before you go, it helps to read a little about Georgian Jews. Their traditions a
 
 ## What "open 24 hours" really means here
 
-Google currently shows the synagogue as open 24 hours, every day of this week. Treat that as a description of the site, not a promise about the door.
+You can walk up to the building at any time of day. Whether the door is open is another matter.
 
 Small synagogues in towns with tiny congregations are usually kept locked. Someone from the community or a nearby neighbour typically holds the key. In practice:
 

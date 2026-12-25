@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: salta-catedral-basilica-de-salta
-srcHash: 'afa165e94e56'
+srcHash: '7aaa28eb5f34'
 title: 'Catedral Basílica de Salta: guía de viaje (4.8★)'
 description: En el lado norte de la Plaza 9 de Julio, la plaza principal del centro de Salta, se alza la Catedral Basílica de Salta, en España 558. Con 4.8★ (9,211 reseñas), aquí encontrará qué opinan los visitantes, los horarios y algunos consejos.
 quickAnswer: La Catedral Basílica de Salta ocupa el lado norte de la Plaza 9 de Julio, la plaza principal del centro de Salta, en España 558. Es una catedral en pleno culto, de fachada rosada e interior dorado, y cierra al mediodía. Los fines de semana hay menos gente de 8am a 9am y de 5pm a 6pm. Conviene evitar las franjas de 10am a 12pm y de 7pm a 9pm.
@@ -51,7 +51,7 @@ Güemes es motivo de auténtico orgullo para los salteños, y su nombre aparece 
 
 ## Cómo organizarse con el cierre del mediodía
 
-Como la catedral cierra a mitad del día, conviene planificar la visita en torno a esa pausa. Actualmente abre a las 6:30am entre semana y a las 7:30am los fines de semana. El horario de mañana termina a la 1:30pm, o a la 1pm los domingos. Por la tarde vuelve a abrir a las 4:30pm la mayoría de los días, a las 5pm los miércoles y viernes y a las 5:30pm los domingos. Son los horarios de esta semana; los feriados y la fiesta de septiembre pueden modificarlos.
+Como la catedral cierra a mitad del día, conviene planificar la visita en torno a esa pausa. Abre a las 6:30am entre semana y a las 7:30am los fines de semana. El horario de mañana termina a la 1:30pm, o a la 1pm los domingos. Por la tarde vuelve a abrir a las 4:30pm la mayoría de los días, a las 5pm los miércoles y viernes y a las 5:30pm los domingos. Los feriados y la fiesta de septiembre pueden modificar este horario.
 
 Los fines de semana, la afluencia es menor de 8am a 9am y de 5pm a 6pm. Dado que los domingos las puertas no se abren hasta las 5:30pm, esa franja de la tarde se reduce en media hora. Procure no llegar de 10am a 12pm ni de 7pm a 9pm durante el fin de semana: son las horas de mayor movimiento, en parte porque coinciden con las celebraciones religiosas.
 

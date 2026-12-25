@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: tbilisi-mtatsminda-park
-srcHash: '3cdba7db3aab'
+srcHash: '0371563d2799'
 title: 'Parque Mtatsminda: guía de viaje de Tiflis (4.6★)'
 description: En lo alto del monte Mtatsminda, por encima de los barrios de Sololaki y del casco antiguo de Tiflis, se encuentra el parque Mtatsminda, al que tradicionalmente se sube en el funicular que parte de la calle Daniel Chonkadze. Con una valoración de 4.6★ (26,740 reseñas), le contamos qué opinan los visitantes, cuál es el horario y algunos consejos útiles.
-quickAnswer: El parque Mtatsminda ocupa la cumbre del monte del mismo nombre, por encima de Sololaki y del casco antiguo de Tiflis, y la forma clásica de subir es el funicular que sale de la calle Daniel Chonkadze. Esta semana abre todos los días de 11:30am a 11pm. Como el horario varía a lo largo del año, conviene consultar la web oficial antes de ir. Cuente con 2–3 horas para subir, montar en algunas atracciones y disfrutar de las vistas.
+quickAnswer: El parque Mtatsminda ocupa la cumbre del monte del mismo nombre, por encima de Sololaki y del casco antiguo de Tiflis, y la forma clásica de subir es el funicular que sale de la calle Daniel Chonkadze. Abre todos los días de 11:30am a 11pm. Como el horario varía a lo largo del año, conviene consultar la web oficial antes de ir. Cuente con 2–3 horas para subir, montar en algunas atracciones y disfrutar de las vistas.
 faq:
   - q: ¿Cómo se llega al parque Mtatsminda?
     a: Lo más habitual es tomar el funicular en la estación inferior, situada en lo alto de la calle Daniel Chonkadze, en Sololaki. Desde la plaza de la Libertad se llega con un paseo corto o en taxi. También puede pedir un taxi de Bolt, que sube directamente al parque por la carretera de la colina.
@@ -57,7 +57,7 @@ En los restaurantes con servicio de mesa, la propina sigue la costumbre local. M
 
 De día se aprecia bien la disposición de la ciudad, pero es al atardecer y por la noche cuando se entiende por qué la gente sube hasta aquí. Los puentes, las iglesias y las murallas de la fortaleza de Tiflis se iluminan al caer la noche, y no hay mejor palco que esta colina.
 
-Esta semana el parque permanece abierto hasta las 11pm. No obstante, el horario cambia según la temporada, así que confirme la hora de cierre y la del último funicular de bajada antes de planear una visita tardía. Lleve algo de abrigo: la cumbre se alza varios cientos de metros por encima del casco antiguo y allí suele soplar más el viento.
+El parque permanece abierto hasta las 11pm. No obstante, el horario cambia según la temporada, así que confirme la hora de cierre y la del último funicular de bajada antes de planear una visita tardía. Lleve algo de abrigo: la cumbre se alza varios cientos de metros por encima del casco antiguo y allí suele soplar más el viento.
 
 ## Cómo combinarlo con el casco antiguo
 

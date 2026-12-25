@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: ollantaytambo-chocomuseo-ollantaytambo
-srcHash: '4e450ecef831'
+srcHash: '4b83a47dc0b1'
 title: 'ChocoMuseo de Ollantaytambo: guía de viaje (4.2★)'
 description: En Ollantaytambo, el pueblo del Valle Sagrado del que parten casi todos los trenes a Machu Picchu, se encuentra la chocolatería ChocoMuseo. Con 4.2★ (125 reseñas), le contamos qué opinan los visitantes, su horario y algunos consejos.
 quickAnswer: ChocoMuseo es una chocolatería de Ollantaytambo, el pueblo del Valle Sagrado del que sale la mayoría de los trenes a Machu Picchu. Actualmente abre todos los días de 9am a 6pm, salvo los miércoles, cuando permanece cerrada. Para curiosear bastan 20–30 minutos; si reserva uno de los talleres que han dado fama a la marca ChocoMuseo, necesitará más tiempo.
@@ -47,7 +47,7 @@ La chocolatería es una buena última parada antes del tren, aunque también sir
 
 Antes de acercarse, compruebe qué día es. Actualmente abre de 9am a 6pm los lunes, los martes y de jueves a domingo, y **cierra los miércoles**. Si su jornada en el Valle Sagrado cae en miércoles, lo mejor es visitar alguna de las sucursales de ChocoMuseo en Cusco.
 
-Este es el horario que muestra Google esta semana. Las tiendas pequeñas lo modifican en festivos y en temporada baja, así que vuelva a consultarlo poco antes de su visita. Además, como cierra a las 6pm, si su tren sale a última hora no podrá comprar después de cenar: vaya por la tarde.
+Las tiendas pequeñas cambian su horario en festivos y en temporada baja, así que vuelva a consultarlo poco antes de su visita. Además, como cierra a las 6pm, si su tren sale a última hora no podrá comprar después de cenar: vaya por la tarde.
 
 ## Comprar chocolate sin complicaciones
 

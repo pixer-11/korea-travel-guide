@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: mtskheta-samtavro-s-convent
-srcHash: 'c07fbbd5ea5c'
+srcHash: '91382661a4a7'
 title: 'Convento de Samtavro: guía de viaje de Mtsjeta (4.9★)'
 description: El convento de Samtavro está en el norte de Mtsjeta, a pocos minutos a pie de la catedral de Svetitsjoveli. Tiene una valoración de 4.9★ (3,234 reseñas). Aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
 quickAnswer: El convento de Samtavro está en el norte de Mtsjeta, a pocos minutos a pie de la catedral de Svetitsjoveli. Es un convento de monjas en activo. En su recinto reposan el rey Mirian III y la reina Nana, se alza la pequeña iglesia vinculada a santa Nino y se encuentra la tumba de san Gabriel, un monje muy venerado. La visita lleva entre 45 y 90 minutos. Según Google, abre actualmente de 9am–7pm, y para entrar se exige vestimenta recatada.

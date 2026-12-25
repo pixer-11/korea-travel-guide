@@ -1,6 +1,6 @@
 ---
 title: "Karagandy Zoo: Karaganda Travel Guide (4.1★)"
-description: Karagandy Zoo in Karaganda, central Kazakhstan, is currently open 10am to 7pm every day of this week, and the times can shift with the season. 4.1★ (3,156 reviews). What visitors say, hours, and tips.
+description: Karagandy Zoo in Karaganda, central Kazakhstan, is open 10am to 7pm every day, and the times can shift with the season. 4.1★ (3,156 reviews). What visitors say, hours, and tips.
 country: "Kazakhstan"
 region: "Karaganda"
 category: "attraction"
@@ -53,7 +53,7 @@ place:
 tags:
   - "karaganda"
   - "top attraction"
-quickAnswer: "Karagandy Zoo in Karaganda, central Kazakhstan, is currently open 10am to 7pm every day of this week, and the times can shift with the season. On weekdays it is calmest in the last hour, 6pm–7pm. On weekends, try not to arrive between 1pm and 6pm, when family crowds usually peak."
+quickAnswer: Karagandy Zoo in Karaganda, central Kazakhstan, is open 10am to 7pm every day, and the times can shift with the season. On weekdays it is calmest in the last hour, 6pm–7pm. On weekends, try not to arrive between 1pm and 6pm, when family crowds usually peak.
 faq:
   - q: "When is the quietest time to visit Karagandy Zoo?"
     a: "On weekdays it is usually calmest from 6pm to 7pm, which is the last hour before closing. On weekends, avoid 1pm–6pm, when it is typically busiest, and go close to the 10am opening instead."
@@ -67,6 +67,7 @@ faq:
     a: "Kaspi QR payments are the norm in Kazakhstan, and foreign cards are not accepted everywhere, so carry some tenge. The current ticket price is posted at the gate."
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-25'
 ---
 
 ## A zoo for a steppe city

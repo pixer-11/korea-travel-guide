@@ -59,18 +59,19 @@ tags:
   - "night view"
 quickAnswer: "Macau Tower Convention and Entertainment Center stands on the Sai Van Lake waterfront in Barra, at the southern tip of the Macau peninsula, and its 338-metre tower is the city's highest viewpoint. Go between 10am and 12pm, which is usually the quietest window every day of the week, and avoid weekends from 3pm to 8pm. Allow 1–2 hours for the observation decks, longer if you book the bungy or a meal in the revolving restaurant."
 faq:
-  - q: "When is the quietest time to visit Macau Tower?"
-    a: "It is usually quietest between 10am and 12pm on both weekdays and weekends. Avoid weekends from 3pm to 8pm, when it is typically at its busiest."
-  - q: "What are the opening hours?"
-    a: "At the moment the centre lists 10:00am to 8:00pm every day this week. Observation deck and adventure hours can shift through the year, so check the official site for the current times."
-  - q: "How do I get to Macau Tower from A-Ma Temple?"
-    a: "Walk along the Sai Van Lake promenade for about 20 minutes on flat ground. Taxis and city buses also serve the waterfront roads by the tower."
-  - q: "How long should I spend there?"
-    a: "Allow 1–2 hours for the indoor and outdoor observation decks. Add time for a bungy jump, Skywalk or a meal in the revolving 360 Café."
-  - q: "Do I need to book the bungy jump in advance?"
-    a: "Booking ahead online with AJ Hackett is the safer choice, especially for weekend afternoons, which fill first."
+  - q: When is the quietest time to visit Macau Tower?
+    a: It is usually quietest between 10am and 12pm on both weekdays and weekends. Avoid weekends from 3pm to 8pm, when it is typically at its busiest.
+  - q: What are the opening hours?
+    a: The centre lists 10:00am to 8:00pm every day. Observation deck and adventure hours can shift through the year, so check the official site for the current times.
+  - q: How do I get to Macau Tower from A-Ma Temple?
+    a: Walk along the Sai Van Lake promenade for about 20 minutes on flat ground. Taxis and city buses also serve the waterfront roads by the tower.
+  - q: How long should I spend there?
+    a: Allow 1–2 hours for the indoor and outdoor observation decks. Add time for a bungy jump, Skywalk or a meal in the revolving 360 Café.
+  - q: Do I need to book the bungy jump in advance?
+    a: Booking ahead online with AJ Hackett is the safer choice, especially for weekend afternoons, which fill first.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-25'
 ---
 ## A concrete needle over Sai Van Lake
 
@@ -91,7 +92,7 @@ Prices for the decks, jumps and dining are posted at the ticket counter and on t
 
 ## Timing your ascent
 
-At the moment the centre lists 10:00am to 8:00pm on every day this week. Observation deck and adventure hours can change through the year, so check the official site before you plan an evening visit.
+The centre lists 10:00am to 8:00pm every day. Observation deck and adventure hours can change through the year, so check the official site before you plan an evening visit.
 
 It's calmest between 10am and 12pm on both weekdays and weekends. Try not to arrive on a weekend after 3pm. The busy stretch usually runs to 8pm, and the lift queues and crowded windows come with it.
 

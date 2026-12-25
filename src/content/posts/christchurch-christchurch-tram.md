@@ -26,25 +26,14 @@ gallery:
 place:
   id: ChIJBd_wPSOKMW0Rai-MoinUpeA
   name: Christchurch Tram
-  address: >-
-    109 Worcester Street, Christchurch Central City, Christchurch 8011, New
-    Zealand
+  address: 109 Worcester Street, Christchurch Central City, Christchurch 8011, New Zealand
   rating: 4.6
   userRatingsTotal: 2318
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=16187577710938959722&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=16187577710938959722&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: -43.5304492
   lng: 172.63882350000003
   phone: +64 3 366 7830
-  openingHours:
-    - 'Monday: 8:30 AM – 6:30 PM'
-    - 'Tuesday: 8:30 AM – 6:30 PM'
-    - 'Wednesday: 8:30 AM – 6:30 PM'
-    - 'Thursday: 8:30 AM – 6:30 PM'
-    - 'Friday: 8:30 AM – 6:30 PM'
-    - 'Saturday: 8:30 AM – 6:30 PM'
-    - 'Sunday: 8:30 AM – 6:30 PM'
   busyness:
     updated: 2026-10-23T00:00:00.000Z
     weekdayQuiet:
@@ -60,48 +49,25 @@ place:
       - 15
       - 16
     venueId: ven_416570556e696f4d2d69615230574d4b4f5350775f64424a496843
+  hoursOmitted: 'season: hours change four times a year (Christchurch Attractions)'
 tags:
   - christchurch
   - Christchurch Tram
-quickAnswer: >-
-  The Christchurch Tram is a narrated heritage tram loop around Christchurch
-  Central City, boarding from stops including 109 Worcester Street, with hop-on,
-  hop-off travel between landmarks like Cathedral Square, New Regent Street and
-  the Arts Centre. It currently runs 8:30am–6:30pm. The quietest window is
-  5pm–6pm on both weekdays and weekends, so avoid 10am–5pm on weekends if you
-  want a seat by the window.
+quickAnswer: The Christchurch Tram is a narrated heritage tram loop around Christchurch Central City, boarding from stops including 109 Worcester Street, with hop-on, hop-off travel between landmarks like Cathedral Square, New Regent Street and the Arts Centre. It runs every day, until 8pm from December to February, 6:30pm in spring and autumn, and only 5pm from May to September. Outside winter the quietest hour is 5pm–6pm; weekends from 10am to 5pm are the busiest, so avoid them if you want a seat by the window.
 faq:
   - q: When is the quietest time to ride the Christchurch Tram?
-    a: >-
-      5pm–6pm is the quietest window on both weekdays and weekends. The busiest
-      time is 10am–5pm on weekends. A full loop takes about an hour and the tram
-      currently runs until 6:30pm, so check the last full-circuit departure
-      before you plan on a 5pm ride.
+    a: From October to April, 5pm–6pm is the quietest hour on both weekdays and weekends. From May to September the tram stops at 5pm, so go on a weekday morning instead. The busiest time all year is 10am–5pm on weekends.
   - q: How long does the Christchurch Tram loop take?
-    a: >-
-      A full narrated loop takes roughly an hour if you stay on board. If you
-      use the hop-on, hop-off pass to visit the museum, the Botanic Gardens and
-      New Regent Street, plan for half a day or more.
+    a: Allow an hour for the full narrated loop, which takes about 50 minutes if you stay on board. If you use the hop-on, hop-off pass to visit the Arts Centre, the Botanic Gardens and New Regent Street, plan for half a day or more.
   - q: Where do I board the Christchurch Tram?
-    a: >-
-      There are several stops around the central city loop. One of them is at
-      109 Worcester Street, near Cathedral Square. Other stops serve the Arts
-      Centre, Canterbury Museum, New Regent Street and the Riverside Market
-      area. Board only at the marked stops.
+    a: There are several stops around the central city loop. One of them is at 109 Worcester Street, near Cathedral Square. Other stops serve the Arts Centre, Canterbury Museum, New Regent Street and the Riverside Market area. Board only at the marked stops.
   - q: What are the opening hours?
-    a: >-
-      At the moment the tram runs 8:30am–6:30pm every day of the week. Hours can
-      change by season and on public holidays, so check the official
-      Christchurch Tram website before you go.
+    a: 'The tram runs every day: 8:30am–8pm from December to February, 8:30am–6:30pm in March, April, October and November, and 9am–5pm from May to September. On Christmas Day it runs 9:30am–4pm. The last tram leaves stop 1 an hour before closing.'
   - q: What's near the Christchurch Tram route?
-    a: >-
-      The loop passes Cathedral Square, Worcester Boulevard, the Arts Centre,
-      Canterbury Museum, the Botanic Gardens, New Regent Street and the rebuilt
-      retail area around Cashel Street and Riverside Market. You can also walk
-      along the Avon River from several stops.
+    a: The loop passes Cathedral Square, Worcester Boulevard, the Arts Centre, Canterbury Museum, the Botanic Gardens, New Regent Street and the rebuilt retail area around Cashel Street and Riverside Market. You can also walk along the Avon River from several stops.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-25'
 ---
 ## Wood, brass and a driver with a microphone
 
@@ -111,9 +77,9 @@ This is the Christchurch Tram, a heritage line that circles the central city. Tr
 
 ## The loop and what you see from it
 
-The full circuit takes roughly an hour if you stay on board. It passes the places most visitors want to see in the centre anyway. Highlights from the window include:
+The full circuit takes about 50 minutes if you stay on board. It passes the places most visitors want to see in the centre anyway. Highlights from the window include:
 
-- **Cathedral Square**, with the earthquake-damaged ChristChurch Cathedral, which is being restored
+- **Cathedral Square**, with the earthquake-damaged ChristChurch Cathedral behind its hoardings, its restoration on hold since 2024
 - **Worcester Boulevard**, the Gothic Revival stretch toward the Arts Centre
 - **The Arts Centre and Canterbury Museum**, both close to the Botanic Gardens on Rolleston Avenue
 - **New Regent Street**, the pastel row of 1930s shops
@@ -133,11 +99,11 @@ Timing changes this ride more than almost anything else. The forecast quiet wind
 
 Try to avoid boarding between 10am and 5pm on weekends. That's the busiest stretch, when carriages fill and you can end up standing at the back, away from the narration. Weekday mornings are a reasonable alternative if evenings don't suit.
 
-There's one catch. The tram currently runs 8:30am–6:30pm, and a full loop takes about an hour, so the last complete circuit leaves before closing. Check the last departure time at the stop or on the official site before you plan around 5pm. These hours are this week's schedule and can shift, especially on public holidays.
+There's one catch: the season. The tram runs until 8pm from December to February and until 6:30pm in March, April, October and November, but from May to September it stops at 5pm and this quiet hour doesn't exist. All year, the last tram leaves stop 1 an hour before closing, so for a 5pm ride in spring or autumn be at the stop in good time.
 
 ## Hopping on and off without fuss
 
-The ticket is a hop-on, hop-off pass. Most people make the mistake of riding the loop once and walking away. Buy your ticket through the official Christchurch Tram website or where it's sold at the main stops. Current fares are posted there, and they're also where you'll learn how long a ticket stays valid.
+The ticket is a hop-on, hop-off pass. Most people make the mistake of riding the loop once and walking away. Buy your ticket through the official Christchurch Tram website or where it's sold at the main stops. Current fares are posted there. A ticket is valid for one day.
 
 A few habits make the day easier:
 
@@ -156,11 +122,11 @@ Each stop puts you within a short walk of somewhere worth an hour or more. Good 
 - **The Botanic Gardens**, off Rolleston Avenue
 - **Canterbury Museum Pop-Up**, the museum's free temporary home at 66 Gloucester Street while its Rolleston Avenue building is redeveloped
 - **The Arts Centre**, a precinct of restored Gothic Revival stone buildings with courtyards, shops and galleries
-- **Cathedral Square**, for the cathedral restoration and the city's central library, Tūranga
+- **Cathedral Square**, for the damaged cathedral and the city's central library, Tūranga
 - **The Avon River (Ōtākaro)**, which you can walk beside, or punt on from near the Antigua Boatsheds
 - **Riverside Market**, an indoor food hall that works well for lunch
 
-A sensible day might go like this. Ride the loop in the morning. Get off at the museum and walk through the Botanic Gardens. Pick the tram back up for lunch near the market, then go for a last spin in the quieter late afternoon.
+A sensible day might go like this. Ride the loop in the morning. Get off at the Arts Centre and walk through the Botanic Gardens. Pick the tram back up for lunch near the market, then go for a last spin in the quieter late afternoon.
 
 ## Planning the ride
 

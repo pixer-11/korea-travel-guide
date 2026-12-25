@@ -100,7 +100,7 @@ faq:
       campus is also in Côte-des-Neiges.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-06'
+updatedDate: '2026-12-25'
 ---
 
 ## A dome above Queen Mary Road
@@ -142,7 +142,7 @@ There's parking on site for drivers. For anyone who'd rather avoid the stairs, t
 
 ## Beating the weekend crush
 
-At the moment the Oratory opens from 6:30am to 9pm every day. Treat that as this week's schedule, not a fixed rule: times can shift through the year and around religious holidays. The official site lists the current hours and Mass times.
+The Oratory opens from 6:30am to 9pm every day. Times can shift through the year and around religious holidays. The official site lists the current hours and Mass times.
 
 It's usually calmest between 7am and 10am on weekdays and between 7am and 9am on weekends. Try not to arrive between 10am and 8pm on a Saturday or Sunday. That's when tour coaches, families and Mass-goers all pile onto the same stairs. Early morning also tends to have the softest light on the façade and the city below.
 

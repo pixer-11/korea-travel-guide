@@ -37,13 +37,7 @@ place:
 tags:
   - gori
   - historic site
-quickAnswer: >-
-  Stalin Park in Gori, Georgia, is the landscaped ground on Stalin Avenue that
-  surrounds the Joseph Stalin Museum, his birth house under a columned pavilion
-  and his green railway carriage. It currently opens 10am–6pm every day of this
-  week, but hours can shift through the year, so check before you travel. Give
-  it 1.5–2 hours with the museum, and pair it with Gori Fortress or Uplistsikhe
-  for a full day trip from Tbilisi.
+quickAnswer: Stalin Park in Gori, Georgia, is the landscaped ground on Stalin Avenue that surrounds the Joseph Stalin Museum, his birth house under a columned pavilion and his green railway carriage. It opens 10am–6pm every day, but hours can shift through the year, so check before you travel. Give it 1.5–2 hours with the museum, and pair it with Gori Fortress or Uplistsikhe for a full day trip from Tbilisi.
 faq:
   - q: What is there to see at Stalin Park in Gori?
     a: >-
@@ -72,7 +66,7 @@ faq:
       as an afternoon add-on.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-20'
+updatedDate: '2026-12-25'
 ---
 
 ## An Avenue That Still Carries His Name

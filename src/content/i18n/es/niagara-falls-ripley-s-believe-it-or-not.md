@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: niagara-falls-ripley-s-believe-it-or-not
-srcHash: 'cbcffd3bd86d'
+srcHash: '70f81633d3b4'
 title: 'Ripley''s Believe It or Not! en las cataratas del Niágara: guía de viaje'
 description: En el 4960 de Clifton Hill, en plena zona turística de Niagara Falls y a un breve paseo cuesta arriba desde el río y las cataratas, se encuentra Ripley's Believe It or Not!. Con una valoración de 4.4★ (3,312 reseñas), le contamos qué opinan los visitantes, el horario y algunos consejos.
-quickAnswer: En el 4960 de Clifton Hill, en plena zona turística de Niagara Falls, se encuentra Ripley's Believe It or Not!, a un breve paseo cuesta arriba desde el río y las cataratas. Este museo de rarezas se recorre sin guía y reúne piezas como cabezas humanas reducidas y esqueletos de animales poco comunes. La mayoría de los visitantes tarda alrededor de una hora en verlo. Actualmente abre todos los días de 10am a 11pm, de modo que resulta una buena opción para la noche, después de visitar las cataratas.
+quickAnswer: En el 4960 de Clifton Hill, en plena zona turística de Niagara Falls, se encuentra Ripley's Believe It or Not!, a un breve paseo cuesta arriba desde el río y las cataratas. Este museo de rarezas se recorre sin guía y reúne piezas como cabezas humanas reducidas y esqueletos de animales poco comunes. La mayoría de los visitantes tarda alrededor de una hora en verlo. Abre todos los días de 10am a 11pm, de modo que resulta una buena opción para la noche, después de visitar las cataratas.
 faq:
   - q: ¿Dónde se encuentra Ripley's Believe It or Not! en Niagara Falls?
     a: En el 4960 de Clifton Hill, la calle de atracciones que sube desde la Niagara Parkway, cerca del Rainbow Bridge y de los miradores de las cataratas Americanas.
   - q: ¿Cuánto dura la visita?
     a: La mayoría de la gente dedica alrededor de una hora al recorrido libre. Si piensa leer todas las piezas expuestas, reserve algo más de tiempo.
   - q: ¿Cuál es el horario de apertura?
-    a: Actualmente abre todos los días de 10am a 11pm. Como el horario puede variar según la temporada, consulte la web oficial antes de ir.
+    a: Todos los días, de 10am a 11pm. Como el horario puede variar según la temporada, consulte la web oficial antes de ir.
   - q: ¿Es adecuado para niños pequeños?
     a: En general, sí. Algunas piezas, como las cabezas humanas reducidas, son explícitas, así que conviene revisar cada sala antes de que entren los niños más impresionables.
   - q: ¿Qué más hay en los alrededores?
@@ -32,14 +32,14 @@ Lo kitsch es precisamente la gracia del lugar. Las cartelas parecen sacadas de l
 
 ## Cómo encajarlo en la visita a las cataratas
 
-Calcule aproximadamente una hora, o algo más si quiere leer cada vitrina. Actualmente abre a diario de 10am a 11pm. Es, por tanto, una de las pocas opciones a cubierto que siguen abiertas después de cenar, cuando los miradores de las cataratas ya se han vaciado.
+Calcule aproximadamente una hora, o algo más si quiere leer cada vitrina. Cierra a las 11pm. Es, por tanto, una de las pocas opciones a cubierto que siguen abiertas después de cenar, cuando los miradores de las cataratas ya se han vaciado.
 
 Desde Table Rock, junto a las cataratas Horseshoe, camine hacia el norte por la Niagara Parkway y, tras dejar atrás las cataratas Americanas, suba por Clifton Hill. El trayecto dura unos 20–25 minutos. Si prefiere ahorrarse la caminata, el autobús turístico WEGO tiene una parada cerca del pie de la cuesta.
 
 A pocos minutos a pie encontrará todo lo siguiente:
 
 - **Niagara SkyWheel**: la gran noria panorámica, situada más arriba en la misma calle
-- **Niagara City Cruises**: al pie de la cuesta salen los barcos que llevan hasta la base de las cataratas
+- **Niagara City Cruises**: al pie de la cuesta salen los barcos que llevan hasta la base de las cataratas (en invierno no navegan)
 - **Rainbow Bridge**: el paso fronterizo hacia Estados Unidos, justo al norte
 - **Queen Victoria Park**: los jardines junto al río, al otro lado de la Parkway
 

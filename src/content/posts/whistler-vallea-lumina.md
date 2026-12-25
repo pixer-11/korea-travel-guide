@@ -21,52 +21,46 @@ gallery:
     license: "foursquare"
     source: "https://foursquare.com/v/5b62b2d256c89f002c6f7aeb"
 place:
-  id: "ChIJwx9gOU8jh1QR65MbTh62WZg"
-  name: "Vallea Lumina"
-  address: "Sixteen Mile Creek Forest Service Rd, Whistler, BC V0N 1B8, Canada"
+  id: ChIJwx9gOU8jh1QR65MbTh62WZg
+  name: Vallea Lumina
+  address: Sixteen Mile Creek Forest Service Rd, Whistler, BC V0N 1B8, Canada
   rating: 4.7
   userRatingsTotal: 2488
-  googleMapsUrl: "https://maps.google.com/?cid=10978005807967998955&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=10978005807967998955&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 50.1718676
   lng: -122.9223745
-  phone: "+1 833-800-8480"
-  openingHours:
-    - "Monday: 6:30 – 9:00 PM"
-    - "Tuesday: 6:30 – 9:00 PM"
-    - "Wednesday: 6:30 – 9:00 PM"
-    - "Thursday: 6:30 – 9:00 PM"
-    - "Friday: 6:30 – 9:00 PM"
-    - "Saturday: 6:30 – 9:00 PM"
-    - "Sunday: 6:30 – 9:00 PM"
+  phone: +1 833-800-8480
+  hoursOmitted: 'starts after sunset, so the times move all year: first tour from 5pm in winter, as late as 10pm in summer (vallealumina.com)'
 tags:
   - "whistler"
   - "night view"
-quickAnswer: "Vallea Lumina is a guided-by-light night walk through old-growth forest on Sixteen Mile Creek Forest Service Road, a short drive north of Whistler Village near Green Lake. At the moment entry runs from 6:30 to 9:00 PM, but the season and times shift through the year, so book a timed slot on the official site first. Plan on about an hour on the trail and bring a warm layer."
+quickAnswer: Vallea Lumina is a guided-by-light night walk through old-growth forest on Sixteen Mile Creek Forest Service Road, a short drive north of Whistler Village near Green Lake. It runs all year and starts after sunset, so the first tour can leave as early as 5pm in winter and as late as 10pm in summer. Allow 30 to 60 minutes on the trail, book a timed slot first and bring a warm layer.
 faq:
-  - q: "Where exactly is Vallea Lumina?"
-    a: "It's on Sixteen Mile Creek Forest Service Road, off Highway 99 north of Whistler Village and past Green Lake. It's not within walking distance of the village. Drive there, or check whether your booking includes transport."
-  - q: "What time does Vallea Lumina run?"
-    a: "At the moment it runs from 6:30 to 9:00 PM every day. Because the show needs darkness, the season and start times change through the year, so confirm the current schedule on the official site before you plan."
-  - q: "How long does the walk take?"
-    a: "The trail is roughly a kilometre and a half, and most people take about an hour. Allow extra time to drive the gravel forest road and to arrive ahead of your timed slot."
-  - q: "Do I need to book in advance?"
-    a: "Yes. Entry is by timed slot and the attraction is well known, so summer evenings and holiday weekends fill up. Book online ahead of time. Ticket prices are posted on the official Vallea Lumina site."
-  - q: "What should I wear?"
-    a: "Wear warm layers and a rain shell if showers are forecast, since it's cool under the trees at night. Closed shoes with grip suit the gravel and roots on the path."
+  - q: Where exactly is Vallea Lumina?
+    a: It's on Sixteen Mile Creek Forest Service Road, off Highway 99 north of Whistler Village and past Green Lake. It's not within walking distance of the village. Take the shuttle bus you can book with your ticket, a taxi, or your own car; parking there is limited and paid.
+  - q: What time does Vallea Lumina run?
+    a: It runs all year and starts after sunset, so the time moves with the season. In winter the first tour can start as early as 5pm, in summer as late as 10pm. The booking page on the official site shows the start times for each date.
+  - q: How long does the walk take?
+    a: That depends on the season. The winter course, from November to April, is about a kilometre and takes 30 to 40 minutes. The summer course, from May to October, is about a kilometre and a half and takes 45 to 60 minutes. Allow extra time to drive the gravel forest road and to arrive ahead of your timed slot.
+  - q: Do I need to book in advance?
+    a: It's the safe choice. Entry is by timed slot, and summer evenings and holiday weekends fill up. Without a booking you get in only if there is room. Ticket prices are posted on the official Vallea Lumina site.
+  - q: What should I wear?
+    a: Wear warm layers and a rain shell if showers are forecast, since it's cool under the trees at night. Closed shoes with grip suit the gravel and roots on the path. From November to April, expect icy patches and wear winter boots.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-25'
 ---
 
 ## A trail that only exists after dark
 
-Up here the forest goes black early. Vallea Lumina takes that darkness and threads a story through it: a walk of roughly a kilometre and a half under cedars and Douglas firs, lit by projections, sound and hidden lights. The multimedia studio Moment Factory, based in Montreal, designed it.
+Once the sun is down, the forest here goes properly black. Vallea Lumina takes that darkness and threads a story through it: a walk of a kilometre or more under cedars and Douglas firs, lit by projections, sound and hidden lights. The multimedia studio Moment Factory, based in Montreal, designed it.
 
 The story follows two hikers who went into this valley long ago and left traces behind. You walk the trail they took. Sound comes out of the trees, light picks out moss and bark, and the trail keeps opening onto new clearings.
 
 ## What you walk through
 
-Expect a gravel forest path rather than a gallery floor. It rises and falls gently, with roots at the edges and real forest all around the installations. The scenes come in a sequence, and each clearing reveals the next part of the story, so it rewards walking slowly.
+Expect a gravel forest path rather than a gallery floor. It rises and falls, with some stairs, roots at the edges and real forest all around the installations. The scenes come in a sequence, and each clearing reveals the next part of the story, so it rewards walking slowly.
 
 The best stretches use the forest itself as the screen:
 
@@ -75,19 +69,19 @@ The best stretches use the forest itself as the screen:
 - Spots where the soundtrack reacts as you pass
 - A final open area that works as the closing scene
 
-Most visitors spend around an hour on the trail. Linger and it can stretch longer. There's no reason to hurry, and the soundscape is easy to miss if you keep talking over it.
+The winter course takes most people 30 to 40 minutes, the longer summer course 45 to 60. Linger and it can stretch further. There's no reason to hurry, and the soundscape is easy to miss if you keep talking over it.
 
 ## Getting out to Sixteen Mile Creek
 
 The trail is not in Whistler Village. It sits off Highway 99 to the north, past Green Lake, on Sixteen Mile Creek Forest Service Road near the Cougar Mountain area. By car it's a short run up the highway, then onto the forest service road.
 
-That road is gravel, so take it at an easy pace. After the show you'll be driving it in full darkness. Check your booking confirmation for parking directions and for whether transport from the village is offered with your ticket. Without a car, it is the simplest way to get there, since there's no walking route from town.
+That road is gravel, so take it at an easy pace. After the show you'll be driving it in full darkness, and parking at the base camp is limited and paid. Without a car, choose a showtime that includes the shuttle bus from Whistler Village. It leaves from the Gateway bus loop and has to be booked in advance. There's no walking route from town.
 
 ## Booking a slot and arriving on time
 
 Entry works by timed slots, and the place is well known and consistently well rated. Evening slots in peak summer and on holiday weekends tend to go first. Book ahead rather than turning up on spec.
 
-Right now the listed schedule is 6:30 to 9:00 PM every day of the week. These are this week's times only. The show depends on darkness and on the season, so the opening weeks and start times move through the year. The official Vallea Lumina site lists the current dates and posts ticket prices.
+There is no fixed opening time. The show runs all year and starts after sunset, so the first tour can leave as early as 5pm in winter and as late as 10pm in summer. The trail changes too. From November to April you walk a levelled course of about a kilometre. From May to October it is about a kilometre and a half, with several demanding staircases. The official Vallea Lumina site shows the start times and prices for each date.
 
 A few habits that make the night go better:
 
@@ -100,13 +94,13 @@ A few habits that make the night go better:
 
 Even after a warm day in the village, it's cooler under the trees once the sun is gone. Add the damp air off the creek and the long slow pauses, and you'll want more than a T-shirt.
 
-Pack a fleece or light insulated jacket, and a rain shell if the forecast looks unsettled, because the show runs in the forest whatever the weather. Wear closed shoes with grip for the gravel and roots. Insect repellent helps on still summer evenings near water.
+Pack a fleece or light insulated jacket, and a rain shell if the forecast looks unsettled, because the show runs in the forest whatever the weather. Wear closed shoes with grip for the gravel and roots. From November to April the path is cleared of snow and gritted, but it can still be icy, so winter boots are the better choice. Insect repellent helps on still summer evenings near water.
 
-The path suits most walking abilities, but it isn't paved. Anyone with mobility concerns should contact the operator before booking to ask about the terrain.
+The path isn't paved, and both courses include stairs, so strollers aren't allowed; bring a carrier for a small child. The operator warns that the walk may not suit anyone with limited mobility, serious back or joint trouble, or low vision. If you're unsure, ask before you book.
 
 ## Building an evening around it
 
-The start time makes this an easy after-dinner plan. Eat in Whistler Village or at Function Junction, then drive north with plenty of margin before your slot.
+How you fit it into an evening depends on the season. In winter you can walk the trail first and still be back in Whistler Village for dinner. In summer, eat first in the village or at Function Junction, then drive north with plenty of margin before your slot.
 
 Use the daylight hours on the same stretch of Highway 99. Green Lake is right beside the route, with its milky green glacial water. Further north, Nairn Falls Provincial Park has a short riverside trail to a two-tiered waterfall on the Green River, near Pemberton. Stopping at the Green Lake pullouts on the way up fills the gap before dark.
 

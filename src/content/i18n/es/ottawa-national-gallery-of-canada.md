@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: ottawa-national-gallery-of-canada
-srcHash: '85ef05b97bf4'
+srcHash: 'd500c125d86f'
 title: 'Galería Nacional de Canadá: guía de viaje de Ottawa (4.7★)'
 description: 'En el 380 de Sussex Drive, en Ottawa, a pocos pasos del mercado ByWard y de la Colina del Parlamento, se alza la Galería Nacional de Canadá. 4.7★ (10,958 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: La Galería Nacional de Canadá se encuentra en el 380 de Sussex Drive, en Ottawa, a poca distancia a pie del mercado ByWard (ByWard Market) y de la Colina del Parlamento (Parliament Hill). En la actualidad abre de martes a domingo a partir de las 9:30am y cierra los lunes; los jueves prolonga su horario hasta las 8pm. Los momentos de mayor tranquilidad son el sábado o el domingo de 10am–11am, o el jueves después de las 5pm. La mayor afluencia se concentra los fines de semana de 1pm–4pm.
@@ -51,7 +51,7 @@ El horario esconde una particularidad que merece la pena tener en cuenta. Por ah
 
 Esa tarde del jueves es clave. Entre semana, la franja más tranquila va de 5pm–6pm, y el jueves es el único día laborable en que las puertas siguen abiertas a esa hora. Las multitudes del día se dispersan y la luz sobre el río va cambiando a través del cristal de la Columnata. No hay mejor momento para recorrer sin prisas las salas de arte canadiense.
 
-Estos son los horarios de esta semana. Los museos modifican su calendario en torno a los días festivos y las exposiciones especiales, por lo que conviene confirmar en el sitio web oficial los horarios del mes en curso antes de ir.
+Los museos modifican su calendario en torno a los días festivos y las exposiciones especiales, por lo que conviene confirmar en el sitio web oficial los horarios del mes en curso antes de ir.
 
 ## Cómo llegar al 380 de Sussex Drive
 

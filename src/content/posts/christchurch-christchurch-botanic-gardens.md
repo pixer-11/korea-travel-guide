@@ -19,42 +19,35 @@ gallery:
     license: "wikimedia"
     source: "https://commons.wikimedia.org/wiki/File:Footbridge_to_Christchurch_Botanic_Gardens,_Christchurch,_New_Zealand.jpg"
 place:
-  id: "ChIJNfFGGdscMm0RRsX9sIs5Dlg"
-  name: "Christchurch Botanic Gardens"
-  address: "Rolleston Avenue, Christchurch Central City, Christchurch 8013, New Zealand"
+  id: ChIJNfFGGdscMm0RRsX9sIs5Dlg
+  name: Christchurch Botanic Gardens
+  address: Rolleston Avenue, Christchurch Central City, Christchurch 8013, New Zealand
   rating: 4.7
   userRatingsTotal: 15030
-  googleMapsUrl: "https://maps.google.com/?cid=6345072197144266054&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=6345072197144266054&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: -43.530698900000004
   lng: 172.6232211
-  phone: "+64 3 941 7590"
-  openingHours:
-    - "Monday: 7:00 AM – 8:30 PM"
-    - "Tuesday: 7:00 AM – 8:30 PM"
-    - "Wednesday: 7:00 AM – 8:30 PM"
-    - "Thursday: 7:00 AM – 8:30 PM"
-    - "Friday: 7:00 AM – 8:30 PM"
-    - "Saturday: 7:00 AM – 8:30 PM"
-    - "Sunday: 7:00 AM – 8:30 PM"
+  phone: +64 3 941 7590
+  hoursOmitted: 'season: gates close 6:30pm, 8:30pm or 9pm depending on the month (Christchurch City Council)'
 tags:
   - "christchurch"
   - "top attraction"
-quickAnswer: "Christchurch Botanic Gardens sit on Rolleston Avenue in Christchurch Central City, inside Hagley Park, with the Avon River curving around three sides. Entry to the grounds is free. Allow two to three hours for the rose garden, the native section and the Cuningham House glasshouse. Gates currently open at 7am, but the hours shift with the season, so check the city council's site for this month's closing time."
+quickAnswer: Christchurch Botanic Gardens sit on Rolleston Avenue in Christchurch Central City, inside Hagley Park, with the Avon River curving around three sides. Entry to the grounds is free. Allow two to three hours for the rose garden, the native section and the Cuningham House glasshouse. The gates open at 7am all year and close between 6:30pm and 9pm depending on the season; the glasshouses are open 10am–4pm.
 faq:
   - q: Where is the entrance to Christchurch Botanic Gardens?
     a: The main entrance is on Rolleston Avenue in Christchurch Central City, right beside Canterbury Museum. From Cathedral Square it's about a 10–15 minute walk west along Worcester Boulevard, and the heritage tram stops nearby.
   - q: How long should I spend at the gardens?
     a: Give it two to three hours for a loop taking in the Peacock Fountain, the Central Rose Garden, Cuningham House, the native section and the riverbank. Add more time for a picnic or a punt on the Avon.
   - q: What are the opening hours?
-    a: This week the grounds open from 7am to 8:30pm, but closing times change with the seasons. The glasshouses keep shorter hours than the grounds, so check the Christchurch City Council Botanic Gardens page before you go.
+    a: The gates open at 7am all year. They close at 9pm from November to February, at 8:30pm in March and October, and at 6:30pm from April to September. The glasshouses are open 10am–4pm every day.
   - q: When is the best season to visit?
     a: Come in spring (September–November) for blossom and daffodils, in summer (December–February) for the roses at their peak, or in autumn (March–May) for colour along the river. In winter, the warm Cuningham House glasshouse is the main draw.
   - q: What else is nearby?
     a: The Arts Centre is right by the Rolleston Avenue gates. Canterbury Museum beside them is closed for redevelopment, with a free pop-up museum at 66 Gloucester Street. Punts leave from the Antigua Boat Sheds on the gardens' southern edge, and the rest of Hagley Park surrounds the gardens.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-25'
 ---
 ## Inside the river's bend
 
@@ -83,7 +76,7 @@ In a Canterbury winter, this glasshouse is the warmest room in town. Cuningham H
 
 The humidity is real, so take a layer off before you go in, and glasses will fog for a minute. Close by, the smaller Foweraker House holds alpine plants and ferns in cooler conditions. It's an interesting contrast after the heat.
 
-The conservatories keep shorter hours than the outdoor grounds. If they're the reason you came, check the times on the council's Botanic Gardens page and get there well before the gates close.
+The glasshouses open 10am–4pm every day, much shorter hours than the grounds. If they're the reason you came, see them first and leave the lawns and the river for later.
 
 ## Reading the seasons
 
@@ -94,7 +87,7 @@ The calendar decides what you'll see. Christchurch calls itself the Garden City,
 - **Autumn (March–May):** English trees turning gold and red along the river, many of them planted in the gardens' first decades
 - **Winter (June–August):** bare branches, frosty mornings and Cuningham House at its most welcome
 
-Opening hours follow the seasons too. This week the gates open at 7am and close at 8:30pm, but closing time moves through the year. Check the official page before planning a late visit.
+Opening hours follow the seasons too. The gates open at 7am all year, but they close at 9pm from November to February, at 8:30pm in March and October, and at 6:30pm from April to September. The visitor centre and its café shut earlier, at 5pm for most of the year and at 4pm from June to August.
 
 ## Getting in from Rolleston Avenue
 

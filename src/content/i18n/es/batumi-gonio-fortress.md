@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: batumi-gonio-fortress
-srcHash: '8720dbcfd048'
+srcHash: '8516a95c6657'
 title: 'Fortaleza de Gonio: guía de viaje desde Batumi (4.5★)'
 description: 'A unos 12 km al sur del centro de Batumi, en la localidad de Gonio y junto a la carretera costera que lleva a la frontera turca de Sarpi, se alza la fortaleza de Gonio, una excursión sencilla de media jornada en minibús, taxi o Bolt. Valoración de 4.5★ (6,747 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En la localidad de Gonio, a unos 12 km al sur del centro de Batumi y junto a la carretera costera que conduce a la frontera turca de Sarpi, se encuentra la fortaleza de Gonio. Llegar en minibús, taxi o Bolt es fácil, y la visita ocupa cómodamente media jornada. Dentro del recinto amurallado conviene calcular entre 1 y 1,5 horas. Actualmente abre de 10am a 5pm, aunque el horario varía a lo largo del año, por lo que se recomienda consultar la web oficial antes de ir.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cuánto tiempo conviene dedicar a la fortaleza de Gonio?
     a: Con 1 o 1,5 horas hay tiempo suficiente para ver las murallas, los cimientos romanos excavados, el pequeño museo y la tumba de san Matías. Si además quiere bañarse en la playa de Gonio, al otro lado de la carretera, reserve algo más de tiempo.
   - q: ¿Cuál es el horario de apertura?
-    a: Esta semana abre todos los días de 10am a 5pm. El horario varía a lo largo del año y en algunos festivos, así que es aconsejable consultar la web oficial antes de ir.
+    a: Abre todos los días de 10am a 5pm. El horario varía a lo largo del año y en algunos festivos, así que es aconsejable consultar la web oficial antes de ir.
   - q: ¿Está realmente enterrado allí san Matías?
     a: Según la tradición, el apóstol Matías reposa dentro de la fortaleza, en un lugar señalado con una cruz. No hay pruebas que lo confirmen, pero muchos visitantes georgianos lo consideran un lugar de peregrinación, por lo que se ruega mantener una actitud respetuosa.
   - q: ¿Qué más se puede ver en los alrededores?

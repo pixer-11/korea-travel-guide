@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: toronto-360-the-restaurant-at-the-cn-tower
-srcHash: '7e1f00362270'
+srcHash: 'bc5812abe8b4'
 title: '360 The Restaurant, en la Torre CN: guía de viaje de Toronto'
 description: 'A 350 metros sobre el centro de Toronto gira 360 The Restaurant, en la Torre CN (290 Bremner Blvd), junto a Union Station. Valoración de 4.1★ (9,022 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: A 350 metros sobre el centro de Toronto, en lo alto de la Torre CN (290 Bremner Blvd, junto a Union Station), se encuentra 360 The Restaurant, un restaurante giratorio de cocina regional canadiense. Su horario actual es de 11:30am–10:30pm. Conviene reservar con antelación. Si busca el ambiente más tranquilo, elija un día laborable entre las 12pm y las 4pm.
@@ -40,7 +40,7 @@ Lo habitual es acceder con reserva, y no hay que olvidar que se trata de una de 
 
 - **Momento más tranquilo:** los días laborables de 12pm–4pm, cuando hay menos ajetreo en la sala.
 - **Mejor evitar:** los fines de semana de 5pm–10pm, la franja de mayor afluencia. Como coincide con las mesas más codiciadas para ver la puesta de sol, reserve pronto si ese es su plan.
-- **Horario:** actualmente de 11:30am–10:30pm todos los días de esta semana. Consulte la web oficial antes de ir, ya que los festivos y los eventos especiales pueden modificarlo.
+- **Horario:** De 11:30am–10:30pm todos los días. Consulte la web oficial antes de ir, ya que los festivos y los eventos especiales pueden modificarlo.
 
 Por lo general, la reserva para comer incluye el acceso a la planta principal de observación de la torre. Compruébelo al reservar: en ese caso, la cena puede salir más a cuenta que una entrada aparte para el mirador. Se paga normalmente con tarjeta, y en Canadá se espera una propina del 15–20% sobre el importe antes de impuestos en restaurantes con servicio de mesa como este.
 

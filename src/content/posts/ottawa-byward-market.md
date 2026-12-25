@@ -58,39 +58,21 @@ place:
 tags:
   - ottawa
   - local market
-quickAnswer: >-
-  ByWard Market is Ottawa's oldest public market, trading since 1826 in
-  Lowertown a short walk from Rideau Station on the O-Train Line 1. The market
-  building at 55 Byward Market Square currently opens 10am–6pm every day this
-  week. Go on a weekday between 10am and 12pm, or 5pm and 6pm, for the calmest
-  aisles, and avoid weekends from 12pm to 6pm.
+quickAnswer: ByWard Market is Ottawa's oldest public market, trading since 1826 in Lowertown a short walk from Rideau Station on the O-Train Line 1. The market building at 55 Byward Market Square opens 10am–6pm every day. Go on a weekday between 10am and 12pm, or 5pm and 6pm, for the calmest aisles, and avoid weekends from 12pm to 6pm.
 faq:
   - q: When is the quietest time to visit ByWard Market?
-    a: >-
-      On weekdays it is calmest between 10am and 12pm and again between 5pm and
-      6pm. Avoid weekends from 12pm to 6pm, the busiest stretch.
+    a: On weekdays it is calmest between 10am and 12pm and again between 5pm and 6pm. Avoid weekends from 12pm to 6pm, the busiest stretch.
   - q: How do I get to ByWard Market by transit?
-    a: >-
-      Take the O-Train Confederation Line (Line 1) to Rideau Station, exit
-      through CF Rideau Centre and walk a few minutes north into Lowertown.
+    a: Take the O-Train Confederation Line (Line 1) to Rideau Station, exit through CF Rideau Centre and walk a few minutes north into Lowertown.
   - q: What are the market building's hours?
-    a: >-
-      This week the building at 55 Byward Market Square opens 10am–6pm every
-      day. Hours can shift with holidays and seasons, so check before going.
-      Surrounding restaurants and bars keep their own hours.
+    a: The building at 55 Byward Market Square opens 10am–6pm every day. Hours can shift with holidays and seasons, so check before going. Surrounding restaurants and bars keep their own hours.
   - q: How long should I spend there?
-    a: >-
-      Allow 1–2 hours for the market. Pair it with Notre-Dame Cathedral
-      Basilica, the National Gallery of Canada and Parliament Hill, all
-      walkable, for a half day.
+    a: Allow 1–2 hours for the market. Pair it with Notre-Dame Cathedral Basilica, the National Gallery of Canada and Parliament Hill, all walkable, for a half day.
   - q: Is ByWard Market worth visiting in winter?
-    a: >-
-      Yes, though outdoor stalls are reduced. The indoor building, the
-      district's restaurants and nearby skating on the Rideau Canal (when
-      conditions allow) make it a solid winter stop.
+    a: Yes, though outdoor stalls are reduced. The indoor building, the district's restaurants and nearby skating on the Rideau Canal (when conditions allow) make it a solid winter stop.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-27'
+updatedDate: '2026-12-25'
 ---
 
 ## Four blocks older than the country

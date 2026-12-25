@@ -54,6 +54,7 @@ faq:
     a: "Currently 8am–5pm daily, but hours for protected areas can change through the year. Check CONANP's official channels or with your operator before you go."
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-25'
 ---
 
 ## A reef that came back
@@ -100,7 +101,7 @@ The best season depends on what you want to see. From December to March, humpbac
 
 Spring brings mobula rays, which can gather in large schools and leap clear of the surface. Summer into autumn brings the warmest water and often the clearest visibility. That is also hurricane season, so build flexibility into your dates. Wind can cancel boat trips at any time of year.
 
-Opening hours are currently 8am–5pm every day. Treat that as this week's schedule. Protected-area hours can change with the season and holidays, so check CONANP's official channels before you drive two hours.
+The park is open 8am–5pm every day. Protected-area hours can change with the season and holidays, so check CONANP's official channels before you drive two hours.
 
 ## Making it more than a day trip
 

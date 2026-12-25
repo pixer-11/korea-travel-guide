@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: astana-ma-famille
-srcHash: '8d6d167f1a48'
+srcHash: 'bc99f7add34f'
 title: 'Ma Famille: guía de viaje de Astaná (4.6★)'
-description: En Kenesary St 30, dentro del antiguo centro de Astaná en la margen derecha, se encuentra Ma Famille, una cafetería de precio medio muy bien valorada. Esta semana abre todos los días de 9am a 10pm.
-quickAnswer: En Kenesary St 30, dentro del antiguo centro de Astaná en la margen derecha, se encuentra Ma Famille, una cafetería de precio medio muy bien valorada. Esta semana abre todos los días de 9am a 10pm. Entre semana, los momentos más tranquilos van de 9am a 1pm y de 9pm a 10pm. El fin de semana conviene llegar entre 9am y 10am, ya que de 10am a 9pm el local alcanza su mayor afluencia.
+description: En Kenesary St 30, dentro del antiguo centro de Astaná en la margen derecha, se encuentra Ma Famille, una cafetería de precio medio muy bien valorada. Abre todos los días de 9am a 10pm.
+quickAnswer: En Kenesary St 30, dentro del antiguo centro de Astaná en la margen derecha, se encuentra Ma Famille, una cafetería de precio medio muy bien valorada. Abre todos los días de 9am a 10pm. Entre semana, los momentos más tranquilos van de 9am a 1pm y de 9pm a 10pm. El fin de semana conviene llegar entre 9am y 10am, ya que de 10am a 9pm el local alcanza su mayor afluencia.
 faq:
   - q: ¿Cuál es el mejor momento para visitar Ma Famille con poca gente?
     a: De lunes a viernes, la mayor calma se da de 9am a 1pm y de 9pm a 10pm. Los sábados y domingos solo hay tranquilidad de 9am a 10am, pues entre 10am y 9pm suele haber más público.
   - q: ¿Qué horario tiene Ma Famille?
-    a: Esta semana abre todos los días de 9am a 10pm. Como el horario puede variar, le recomendamos consultar la ficha actualizada antes de acudir.
+    a: Abre todos los días de 9am a 10pm. Como el horario puede variar, le recomendamos consultar la ficha actualizada antes de acudir.
   - q: ¿Dónde se encuentra Ma Famille en Astaná?
     a: En Kenesary St 30, dentro del centro histórico de la ciudad, a orillas del Ishim por su margen derecha. Si viaja en un taxi de Yandex Go, indíquele al conductor «Kenesary 30».
   - q: ¿Qué formas de pago acepta Ma Famille?

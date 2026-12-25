@@ -80,6 +80,7 @@ faq:
     a: "Jurong Lake and its parkland are right beside the garden. Jurong East (EW24), one MRT stop east, has malls and hawker food."
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-25'
 ---
 
 ## A garden set below the lake path
@@ -104,7 +105,7 @@ Weekdays are the easy option. The forecast shows the quietest hour as 12pm–1pm
 
 Weekends are trickier. The calm stretch runs from 10am to 2pm. Don't arrive between 7am and 9am, when early walkers fill the lakeside paths. Avoid 2pm–11pm as well, the long busy block when families come out once the heat breaks.
 
-At the moment it opens 5:30am–12:00am every day of this week. Garden hours can change with maintenance and public holidays, so check the National Parks Board site before a very early or late visit.
+It's open from 5:30am to midnight every day. Garden hours can change with maintenance and public holidays, so check the National Parks Board site before a very early or late visit.
 
 Afternoon thunderstorms are common, especially in the monsoon months. When lightning warnings come on, people leave open lawns and lakeside paths quickly. Do the same.
 

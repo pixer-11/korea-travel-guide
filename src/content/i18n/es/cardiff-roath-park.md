@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: cardiff-roath-park
-srcHash: '6a4b502c6696'
+srcHash: '1fee786ef20d'
 title: 'Roath Park: guía de viaje de Cardiff (4.7★)'
 description: 'En el norte de Cardiff se extiende Roath Park, un gran parque victoriano que rodea un largo lago navegable y cuenta con el faro del Scott Memorial en su extremo sur, además de jardín botánico, rosaleda, zona de juegos infantiles y cafetería. 4.7★ (6,323 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: En el norte de Cardiff se extiende Roath Park, un gran parque victoriano que rodea un largo lago navegable. En su extremo sur se alza el faro del Scott Memorial, y el recinto cuenta además con jardín botánico, rosaleda, zona de juegos infantiles y cafetería. Según la información actual, las puertas abren de 6am–10pm, aunque el horario puede variar a lo largo del año; si piensa ir muy temprano o a última hora, consulte antes la web del Ayuntamiento de Cardiff (Cardiff Council). Para recorrer el contorno del lago y los jardines conviene reservar dos horas. Los fines de semana soleados, quien quiera encontrar sitio en el paseo junto al agua hará bien en llegar pronto.
+quickAnswer: En el norte de Cardiff se extiende Roath Park, un gran parque victoriano que rodea un largo lago navegable. En su extremo sur se alza el faro del Scott Memorial, y el recinto cuenta además con jardín botánico, rosaleda, zona de juegos infantiles y cafetería. El parque abre a las 7:30am y cierra 30 minutos antes de la puesta de sol, es decir, a media tarde en diciembre y ya de noche en junio. Para recorrer el contorno del lago y los jardines conviene reservar dos horas. Los fines de semana soleados, quien quiera encontrar sitio en el paseo junto al agua hará bien en llegar pronto.
 faq:
   - q: ¿Cómo se llega a Roath Park desde el centro de Cardiff?
     a: El parque está a unas dos millas al norte del centro. Puede ir caminando en unos 40 minutos por Albany Road y Wellfield Road, o bien tomar un autobús de Cardiff Bus en dirección a Roath o Cyncoed (las líneas vigentes figuran en el planificador de trayectos de Cardiff Bus). Otra opción es el tren hasta Heath High Level o Heath Low Level, desde donde se tarda entre 15–20 minutos a pie hasta el extremo norte del lago.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Qué es el faro de Roath Park?
     a: Es el Scott Memorial, una torre con reloj construida con forma de faro. Rinde homenaje al capitán Scott, cuyo barco de expedición antártica, el Terra Nova, zarpó de Cardiff en 1910.
   - q: ¿Cuál es el horario de Roath Park?
-    a: Según Google, esta semana el parque abre todos los días de 6am–10pm. Como el horario puede cambiar según la estación, conviene consultar el vigente en la web del Ayuntamiento de Cardiff.
+    a: 'El parque y los jardines de recreo abren a las 7:30am y cierran 30 minutos antes de la puesta de sol, así que la hora de cierre cambia a lo largo del año. Solo el campo de recreo está abierto las 24 horas. El invernadero tiene su propio horario: de 10:30am a 4pm en verano y de 10:30am a 3pm en invierno; cierra el día de Navidad y el de Año Nuevo.'
 ---
 
 ## Un lago con su propio faro
@@ -38,7 +38,7 @@ En los meses cálidos se alquilan barcas en el lago, pero se trata de un servici
 
 ## Los jardines al pie de la presa
 
-El lago no es más que una parte del parque. Al sur del paseo se encuentran los antiguos jardines de recreo, que albergan la rosaleda, los jardines botánico y silvestre y el invernadero conocido como Roath Park Conservatory. Las condiciones de acceso a este último han cambiado en los últimos años, así que confirme si está abierto antes de organizar la visita en torno a él.
+El lago no es más que una parte del parque. Por debajo del paseo, el jardín botánico reúne árboles centenarios, parterres de flores, la zona de juegos de aventura y el invernadero conocido como **Roath Park Conservatory**. Tiene calefacción y está lleno de palmeras, plataneras y orquídeas, con un estanque donde viven tortugas y patos silbadores. Abre a diario desde las 10:30am, hasta las 4pm en verano y hasta las 3pm en invierno, y cierra el día de Navidad y el de Año Nuevo. Se cobra una pequeña entrada.
 
 La zona botánica invita a recorrerla sin prisa, con sus senderos sinuosos, sus árboles identificados con carteles y un pequeño arroyo que la atraviesa. La rosaleda luce en todo su esplendor a principios del verano. En primavera, los árboles en flor que bordean los senderos del lago son el motivo por el que muchos vecinos de Cardiff vuelven año tras año.
 
@@ -59,10 +59,10 @@ Es uno de los parques más frecuentados de la ciudad, y cualquier fin de semana 
 - **Olvídese del pan.** Dar de comer a las aves acuáticas forma parte de la tradición del lugar, pero las organizaciones británicas de protección de la fauna lo desaconsejan. Lleve en su lugar copos de avena, semillas o alpiste.
 - **Puede pagar con tarjeta** en la cafetería y en los quioscos. En Cardiff, la mayoría de los pagos se hacen sin contacto.
 - **Los perros son bienvenidos** en casi todo el parque, salvo en la zona de juegos infantiles. En los jardines ornamentales, preste atención a la señalización.
-- **Madrugue si busca un lago tranquilo.** Según la información disponible, las puertas abren a las 6am. Quien llega poco después de la apertura suele adelantarse a las familias y al público del alquiler de barcas, que aparecen ya avanzada la mañana.
+- **Madrugue si busca un lago tranquilo.** El parque abre a las 7:30am. Quien llega poco después de la apertura suele adelantarse a las familias y al público del alquiler de barcas, que aparecen ya avanzada la mañana.
 
 ## Cómo organizar la jornada
 
 A la mayoría de los visitantes les bastan dos o tres horas para dar la vuelta al lago, pasear por los jardines y hacer una parada en la cafetería. Si viaja con niños, cuente con algo más de tiempo para el parque de aventuras infantil. Las instalaciones deportivas, entre ellas pistas de tenis y campos de bolos sobre hierba, las utilizan sobre todo clubes locales y usuarios habituales.
 
-Google indica actualmente que el parque abre todos los días de esta semana de 6am–10pm. Aun así, los parques ajustan sus horarios según la estación, de modo que, si piensa ir al amanecer o al atardecer, consulte la web del Ayuntamiento de Cardiff. Para después de la visita, las cafeterías y los restaurantes independientes de Wellfield Road y Albany Road quedan a diez minutos a pie hacia el sur.
+En invierno, vigile la hora: el parque cierra 30 minutos antes de la puesta de sol, de modo que en diciembre hay que salir hacia las 3:30pm. Además, las obras relacionadas con la presa del extremo sur pueden afectar a algún tramo del paseo; la página del ayuntamiento sobre Roath Park tiene la información al día. Para después de la visita, las cafeterías y los restaurantes independientes de Wellfield Road y Albany Road quedan a diez minutos a pie hacia el sur.

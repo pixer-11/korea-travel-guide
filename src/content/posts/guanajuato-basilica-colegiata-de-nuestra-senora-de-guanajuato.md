@@ -55,6 +55,7 @@ faq:
     a: "Teatro Juárez, Jardín de la Unión, the steps of the Universidad de Guanajuato, the Templo de la Compañía de Jesús and the Callejón del Beso are all a short walk from Plaza de la Paz."
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-25'
 ---
 
 ## A yellow front on Plaza de la Paz
@@ -95,7 +96,7 @@ The street address is C. Ponciano Aguilar 7. If a map app tries to send you into
 
 The posted hours are short, so plan around them. At the moment the doors open at 9:30am. They close at 4pm Monday to Friday and at 12:30pm on Saturday. Google currently lists Sunday as closed, which is unusual for a parish church. Don't plan a Sunday visit without checking first.
 
-These are the visiting hours Google shows this week. Mass times and feast days can change what is open and when, so check with the basilica or the local tourist office before you build a day around it. A weekday morning gives you the most room. You won't be up against a closing time, and you can carry on to the museums nearby, which keep their own hours.
+Mass times and feast days can change what is open and when, so check with the basilica or the local tourist office before you build a day around it. A weekday morning gives you the most room. You won't be up against a closing time, and you can carry on to the museums nearby, which keep their own hours.
 
 The city's big moment for the Virgin comes in early August. That is when Guanajuato marks her arrival with processions and celebrations around the basilica. Expect the plaza to be full, and the inside to be busy with worshippers, not sightseers.
 

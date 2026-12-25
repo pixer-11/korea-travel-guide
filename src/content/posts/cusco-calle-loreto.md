@@ -20,40 +20,34 @@ gallery:
     license: "wikimedia"
     source: "https://commons.wikimedia.org/wiki/File:Cusco_-_Calle_Loreto_-_panoramio.jpg"
 place:
-  id: "ChIJq0rvlXTWbZERi5LYBudKkyA"
-  name: "Calle Loreto"
-  address: "F2JF+J4V, Loreto, Cusco 08002, Peru"
+  id: ChIJq0rvlXTWbZERi5LYBudKkyA
+  name: Calle Loreto
+  address: F2JF+J4V, Loreto, Cusco 08002, Peru
   rating: 4.7
   userRatingsTotal: 65
-  googleMapsUrl: "https://maps.google.com/?cid=2347302186902917771&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=2347302186902917771&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: -13.5183913
   lng: -71.9772042
-  openingHours:
-    - "Monday: 8:00 AM – 5:30 AM"
-    - "Tuesday: 8:00 AM – 5:30 AM"
-    - "Wednesday: 8:00 AM – 5:30 AM"
-    - "Thursday: 8:00 AM – 5:30 AM"
-    - "Friday: 8:00 AM – 5:30 AM"
-    - "Saturday: 8:00 AM – 1:00 PM"
-    - "Sunday: Closed"
+  hoursOmitted: a public street without gates; the listed office-like hours are not real
 tags:
   - "cusco"
   - "old quarter"
-quickAnswer: "Calle Loreto is a narrow stone lane in central Cusco that runs off the Plaza de Armas beside La Compañía church, walled on both sides by original Inca masonry. It is a short walk from the square and takes 15–30 minutes, and it fits easily on the way to Qorikancha. Google currently lists it as open weekdays from 8am and Saturdays 8am–1pm, with Sunday shown as closed, so check before you plan a Sunday stroll."
+quickAnswer: Calle Loreto is a narrow stone lane in central Cusco that runs off the Plaza de Armas beside La Compañía church, walled on both sides by original Inca masonry. It is a short walk from the square and takes 15–30 minutes, and it fits easily on the way to Qorikancha. It's a public street, free to walk on any day, and quietest early in the morning.
 faq:
-  - q: "How do I get to Calle Loreto?"
-    a: "Walk from the Plaza de Armas. The lane starts beside La Compañía church on the square's southeast side and runs toward the streets leading to Avenida El Sol and Qorikancha."
-  - q: "How long should I spend there?"
-    a: "Allow 15–30 minutes for the lane itself. Plan more time if you combine it with Santa Catalina, La Compañía and Qorikancha as one walking loop."
-  - q: "Is Calle Loreto open every day?"
-    a: "Google currently lists it as open weekdays from 8am, Saturdays 8am–1pm, and closed on Sundays. Hours can change, so check the listing again before you go."
-  - q: "What exactly am I looking at?"
-    a: "Original Inca walls. The west side is the wall of Amarucancha, linked to Huayna Capac. The east side is the wall of the Acllahuasi, the House of the Chosen Women, now beneath the Convent of Santa Catalina."
-  - q: "Is it a good walk for my first day at altitude?"
-    a: "Yes. It is short, mostly flat and close to the plaza. Go slowly, though, because the stone paving is uneven and can be slippery when wet."
+  - q: How do I get to Calle Loreto?
+    a: Walk from the Plaza de Armas. The lane starts beside La Compañía church on the square's southeast side and runs toward the streets leading to Avenida El Sol and Qorikancha.
+  - q: How long should I spend there?
+    a: Allow 15–30 minutes for the lane itself. Plan more time if you combine it with Santa Catalina, La Compañía and Qorikancha as one walking loop.
+  - q: Is Calle Loreto open every day?
+    a: Yes. It's a public street, so there's no ticket and no closing day. Early morning brings the fewest people and the best light.
+  - q: What exactly am I looking at?
+    a: Original Inca walls. The west side is the wall of Amarucancha, linked to Huayna Capac. The east side is the wall of the Acllahuasi, the House of the Chosen Women, now beneath the Convent of Santa Catalina.
+  - q: Is it a good walk for my first day at altitude?
+    a: Yes. It is short, mostly flat and close to the plaza. Go slowly, though, because the stone paving is uneven and can be slippery when wet.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-25'
 ---
 
 ## Two walls, five centuries apart from the plaza
@@ -74,9 +68,9 @@ Run your eye along the Acllahuasi side. The courses are long, even rectangles, l
 
 ## Timing your walk
 
-The lane itself takes 15–30 minutes, longer if you stop to photograph the joints. Google currently shows it open from 8am on weekdays, from 8am until 1pm on Saturdays, and closed on Sundays. Treat these as this week's listing and check again before you go.
+The lane itself takes 15–30 minutes, longer if you stop to photograph the joints. It's a public street, so there are no opening hours to plan around.
 
-Morning light suits the stone. Weekday mornings after 8am also line up neatly with visits to nearby sites, so you can build a compact walking loop. Avoid planning a Saturday afternoon visit, since the listing currently ends at 1pm.
+Morning light suits the stone, and the lane is quietest then. Late afternoon gives warmer light for photos, with more people about. From the plaza through the lane to Qorikancha is only about five minutes on foot, so it fits into a compact walking loop.
 
 ## Walking Loreto without rushing it
 

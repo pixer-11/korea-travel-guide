@@ -20,42 +20,36 @@ gallery:
     license: "foursquare"
     source: "https://foursquare.com/v/4b643dccf964a520eca52ae3"
 place:
-  id: "ChIJv16BVaVd04kRz1q_DdYczxg"
-  name: "Brock's Monument"
-  address: "14184 Niagara River Pkwy, Niagara-on-the-Lake, ON L0S 1J0, Canada"
+  id: ChIJv16BVaVd04kRz1q_DdYczxg
+  name: Brock's Monument
+  address: 14184 Niagara River Pkwy, Niagara-on-the-Lake, ON L0S 1J0, Canada
   rating: 4.7
   userRatingsTotal: 608
-  googleMapsUrl: "https://maps.google.com/?cid=1787679282768599759&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=1787679282768599759&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 43.1601338
   lng: -79.05304129999999
-  phone: "+1 905-262-4759"
-  openingHours:
-    - "Monday: 10:00 AM – 5:00 PM"
-    - "Tuesday: 10:00 AM – 5:00 PM"
-    - "Wednesday: 10:00 AM – 5:00 PM"
-    - "Thursday: 10:00 AM – 5:00 PM"
-    - "Friday: 10:00 AM – 5:00 PM"
-    - "Saturday: 10:00 AM – 5:00 PM"
-    - "Sunday: 10:00 AM – 5:00 PM"
+  phone: +1 905-262-4759
+  hoursOmitted: 'seasonal: the stair is open from about May to October; the park around it is open all year (parks.canada.ca, friendsoffortgeorge.ca)'
 tags:
   - "niagara falls"
   - "historic site"
-quickAnswer: "Brock's Monument stands on Queenston Heights in Niagara-on-the-Lake, about a 15-minute drive north of the Falls along the Niagara River Parkway. Climb the narrow spiral stair inside the column to a small lookout over the river gorge, and allow 60 to 90 minutes with a walk around the battlefield. Google currently lists it as open 10am to 5pm, but hours change with the seasons, so check Parks Canada before you go."
+quickAnswer: Brock's Monument stands on Queenston Heights in Niagara-on-the-Lake, about a 15-minute drive north of the Falls along the Niagara River Parkway. Climb the narrow spiral stair inside the column to a small lookout over the river gorge, and allow 60 to 90 minutes with a walk around the battlefield. The stair is open only in the warm season, roughly May to October. The park around it stays open all year.
 faq:
-  - q: "How do I get to Brock's Monument from Niagara Falls?"
-    a: "Drive north on the Niagara River Parkway for about 15 minutes to Queenston Heights Park, where there is parking. Niagara Parks' seasonal WEGO bus also runs along the parkway. Check its current route before you go."
-  - q: "Can you go to the top of Brock's Monument?"
-    a: "Yes. A narrow spiral staircase of roughly 235 steps leads to a small viewing platform below the statue. There is no elevator."
-  - q: "How long should I spend there?"
-    a: "Allow 60 to 90 minutes. That covers the climb, the plaques at the base and a short walk on the battlefield trail or to the Laura Secord Monument."
-  - q: "What are the opening hours?"
-    a: "Google currently lists 10am to 5pm daily. Parks Canada changes the hours with the season and the tower may close in winter, so check its official page before visiting."
-  - q: "What else is nearby?"
-    a: "Queenston Heights Park has the Laura Secord Monument and the Bruce Trail's southern cairn. Queenston village, the Floral Clock, Niagara Glen and the old town of Niagara-on-the-Lake are all a short drive away."
+  - q: How do I get to Brock's Monument from Niagara Falls?
+    a: Drive north on the Niagara River Parkway for about 15 minutes to Queenston Heights Park, where there is parking. Niagara Parks' seasonal WEGO bus also runs along the parkway. Check its current route before you go.
+  - q: Can you go to the top of Brock's Monument?
+    a: Yes, from May to October. A narrow spiral staircase of roughly 235 steps leads to a small viewing platform below the statue. There is no elevator.
+  - q: How long should I spend there?
+    a: Allow 60 to 90 minutes. That covers the climb, the plaques at the base and a short walk on the battlefield trail or to the Laura Secord Monument.
+  - q: What are the opening hours?
+    a: The climb is seasonal, and visitor services run from May to October. Guided programmes take place daily in July and August and at weekends in May and June. The park and the outside of the monument can be seen all year. The timetable shifted during repairs in 2026, so check with the Friends of Fort George, who run the site, before you go (+1 905-468-6621).
+  - q: What else is nearby?
+    a: Queenston Heights Park has the Laura Secord Monument and the Bruce Trail's southern cairn. Queenston village, the Floral Clock, Niagara Glen and the old town of Niagara-on-the-Lake are all a short drive away.
 aiGenerated: true
 draft: false
 galleryAddedOn: '2026-11-08'
+updatedDate: '2026-12-25'
 ---
 
 ## A column on the battlefield
@@ -72,7 +66,7 @@ The climb is the point of coming. Inside, a tight stone spiral of roughly 235 st
 - **The view:** the Niagara River leaves the gorge below you and widens towards Lake Ontario. New York State is on the far bank.
 - **Pace:** visitors going up and coming down share the stairs, so take it slowly and give way at the wider turns.
 
-The tours are self-guided. Panels at ground level explain the battle and who is buried in the base. Expect about 30 to 45 minutes for the climb and the history, then more time outside.
+You climb at your own pace. A small museum at ground level covers Brock's early life and the battle, and in summer costumed guides lead walks over the battlefield. Expect about 30 to 45 minutes for the climb and the history, then more time outside.
 
 ## Walking Queenston Heights
 
@@ -87,7 +81,9 @@ To the south along the parkway you'll find the Floral Clock, the Niagara Glen tr
 
 ## Timing the climb at Queenston Heights
 
-Google currently shows the monument open 10am to 5pm every day of the week. Parks Canada changes the hours with the season and sometimes closes the tower in winter, so check its official page for this month's schedule. Entry fees are posted there too.
+The tower keeps a season. Visitor services run from May to October. The Friends of Fort George, who operate the site, lead tours daily in July and August and at weekends in May and June, and their website has the opening times and entry fees. In winter the stair is closed, but you can still walk the park and the battlefield trail.
+
+The column spent the winter of 2025–26 behind scaffolding. Masons repointed the joints and swapped damaged limestone for stone from the Queenston Quarry, and visitors were let back up on July 13, 2026.
 
 This site gets far fewer visitors than the Falls. Tour coaches heading for the Horseshoe Falls usually fill the parkway later in the day, so a morning start at opening normally means fewer people on the stairs.
 

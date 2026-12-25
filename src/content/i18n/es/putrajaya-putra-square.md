@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: putrajaya-putra-square
-srcHash: 'efd4ae03e145'
+srcHash: 'fbe6fd14c7ad'
 title: 'Plaza Putra: guía de viaje de Putrajaya (4.6★)'
 description: La Plaza Putra (Dataran Putra) es la explanada ceremonial circular del Presint 1 de Putrajaya. Se encuentra entre la Mezquita Putra, de cúpula rosada, y Perdana Putra, sede de la oficina del primer ministro. Tiene una valoración de 4.6★ (5,446 reseñas). Aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
 quickAnswer: En el Presint 1 de Putrajaya, entre la Mezquita Putra y su cúpula rosada y Perdana Putra, donde despacha el primer ministro, se extiende la Plaza Putra (Dataran Putra), una explanada ceremonial de planta circular. Cualquier día de la semana, el momento más tranquilo suele ser entre las 7am y las 9am. Los fines de semana, en cambio, se llena de gente de 2pm a 10pm. Como en la actualidad abre de 6am a 10pm, si madruga disfrutará de una luz suave y de espacio de sobra para sus fotografías.
@@ -42,7 +42,7 @@ Aquí, elegir bien la hora es lo más importante. Tanto entre semana como en fin
 
 Procure no venir en fin de semana entre las 2pm y las 10pm. Es entonces cuando la plaza suele estar más concurrida y los grupos en autocar comparten el pavimento con familias y sesiones fotográficas de boda. A mediodía, sea cual sea el día, surge otro inconveniente: el granito al descubierto acumula el calor y apenas hay sombra.
 
-Actualmente, la plaza abre a las 6am y cierra a las 10pm todos los días de esta semana. El horario puede variar, de modo que conviene confirmarlo si piensa ir a última hora de la tarde.
+La plaza abre a las 6am y cierra a las 10pm todos los días. El horario puede variar, de modo que conviene confirmarlo si piensa ir a última hora de la tarde.
 
 ## Cómo llegar desde Kuala Lumpur
 

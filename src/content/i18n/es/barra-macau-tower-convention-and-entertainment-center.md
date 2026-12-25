@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: barra-macau-tower-convention-and-entertainment-center
-srcHash: '46933ae80958'
+srcHash: '444fbc8285f8'
 title: 'Torre de Macao (Macau Tower Convention and Entertainment Center): guía de viaje de Barra'
 description: 'Frente al lago Sai Van, en Barra, en el extremo sur de la península de Macao, se alza el Macau Tower Convention and Entertainment Center, cuya torre de 338 metros ofrece el mirador más alto de la ciudad. 4.4★ (8,492 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En el paseo del lago Sai Van, en Barra, en el extremo sur de la península de Macao, se encuentra el Macau Tower Convention and Entertainment Center. Su torre de 338 metros es el mirador más alto de la ciudad. La franja más tranquila suele ir de 10am a 12pm, cualquier día de la semana; conviene evitar los fines de semana de 3pm a 8pm. Para recorrer los miradores bastan 1–2 horas, aunque necesitará más tiempo si reserva el salto de puenting o una comida en el restaurante giratorio.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuál es el momento más tranquilo para visitar la Torre de Macao?
     a: Tanto entre semana como en fin de semana, la afluencia suele ser menor de 10am a 12pm. Los fines de semana de 3pm a 8pm, en cambio, es cuando normalmente hay más gente, así que es mejor evitarlos.
   - q: ¿Cuál es el horario de apertura?
-    a: Por ahora, el centro indica un horario de 10:00am a 8:00pm todos los días de esta semana. Como el horario de los miradores y de las actividades de aventura puede variar a lo largo del año, conviene consultar la web oficial para conocer el vigente.
+    a: El centro indica un horario de 10:00am a 8:00pm todos los días. Como el horario de los miradores y de las actividades de aventura puede variar a lo largo del año, conviene consultar la web oficial para conocer el vigente.
   - q: ¿Cómo se llega a la Torre de Macao desde el templo de A-Ma?
     a: Basta con recorrer a pie el paseo del lago Sai Van, un trayecto llano de unos 20 minutos. También hay taxis y autobuses urbanos que circulan por las avenidas del litoral junto a la torre.
   - q: ¿Cuánto tiempo hay que dedicarle?
@@ -37,7 +37,7 @@ Los precios de los miradores, los saltos y el restaurante figuran en la taquilla
 
 ## Cuándo subir
 
-Por ahora, el centro indica un horario de 10:00am a 8:00pm todos los días de esta semana. El horario de los miradores y de las actividades de aventura puede cambiar a lo largo del año, por lo que conviene consultar la web oficial antes de planear una visita al anochecer.
+El centro indica un horario de 10:00am a 8:00pm todos los días. El horario de los miradores y de las actividades de aventura puede cambiar a lo largo del año, por lo que conviene consultar la web oficial antes de planear una visita al anochecer.
 
 Los momentos de mayor calma se dan de 10am a 12pm, tanto entre semana como en fin de semana. Procure no llegar un fin de semana después de las 3pm: la hora punta suele prolongarse hasta las 8pm y trae consigo colas en los ascensores y ventanales abarrotados.
 

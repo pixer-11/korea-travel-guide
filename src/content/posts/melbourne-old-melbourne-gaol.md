@@ -68,6 +68,7 @@ faq:
     a: "State Library Victoria, which displays Ned Kelly's armour, is a short walk west along La Trobe Street. Melbourne Central and the former Magistrates' Court are also close by, and Queen Victoria Market is a short trip northwest."
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-25'
 ---
 
 ## Bluestone, Iron and Three Tiers of Cells
@@ -100,7 +101,7 @@ Avoid weekends between 12pm and 3pm. That is when the narrow walkways fill up an
 
 The catch is that 4pm–5pm is the last hour before closing. On a weekday, arrive in the middle of the afternoon so your final, unhurried hour falls in the quiet window. Plan on roughly two hours to see the cell block and do the Watch House properly.
 
-The gaol is currently open 10am–5pm every day of this week. Hours can shift through the year and around holidays, so check the National Trust's official site before you go.
+The gaol is open 10am–5pm every day. Hours can shift through the year and around holidays, so check the National Trust's official site before you go.
 
 ## Reaching Russell Street
 

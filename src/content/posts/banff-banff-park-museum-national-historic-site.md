@@ -15,41 +15,35 @@ heroImage:
     y: 45
 gallery: []
 place:
-  id: "ChIJGUbz_kbKcFMR-b6FuZVcjYU"
-  name: "Banff Park Museum National Historic Site"
-  address: "91 Banff Ave, Banff, AB T1L 1K2, Canada"
+  id: ChIJGUbz_kbKcFMR-b6FuZVcjYU
+  name: Banff Park Museum National Historic Site
+  address: 91 Banff Ave, Banff, AB T1L 1K2, Canada
   rating: 4.6
   userRatingsTotal: 912
-  googleMapsUrl: "https://maps.google.com/?cid=9623449776893050617&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=9623449776893050617&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 51.1737657
   lng: -115.5716774
-  phone: "+1 403-762-1558"
-  openingHours:
-    - "Monday: 9:30 AM – 5:00 PM"
-    - "Tuesday: Closed"
-    - "Wednesday: Closed"
-    - "Thursday: 9:30 AM – 5:00 PM"
-    - "Friday: 9:30 AM – 5:00 PM"
-    - "Saturday: 9:30 AM – 5:00 PM"
-    - "Sunday: 9:30 AM – 5:00 PM"
+  phone: +1 403-762-1558
+  hoursOmitted: 'season: Parks Canada opens the museum only 15 May–15 October, Thursday to Monday'
 tags:
   - "banff"
   - "museum"
-quickAnswer: "Banff Park Museum National Historic Site stands at 91 Banff Ave in downtown Banff, at the river end of the main street next to the Bow River Bridge. It is a small natural history museum: an hour of mounted Rockies wildlife inside a 1903 timber building. At the moment it opens 9:30am–5pm Thursday to Monday and is closed Tuesday and Wednesday, but Parks Canada changes hours through the year, so check the official site first."
+quickAnswer: 'Banff Park Museum National Historic Site stands at 91 Banff Ave in downtown Banff, at the river end of the main street next to the Bow River Bridge. It is a small natural history museum: an hour of mounted Rockies wildlife inside a 1903 timber building. It opens only from 15 May to 15 October, 9:30am–5pm from Thursday to Monday. It is closed on Tuesdays and Wednesdays, and all winter, when the Whyte Museum and Cave and Basin are the places to go instead.'
 faq:
-  - q: "What days is Banff Park Museum open?"
-    a: "At the moment it opens 9:30am–5pm on Monday, Thursday, Friday, Saturday and Sunday, and is closed Tuesday and Wednesday. Parks Canada changes hours through the year, so check the official site for this month's schedule before you go."
-  - q: "How long do I need at Banff Park Museum?"
-    a: "About an hour covers both floors at a steady pace. Allow longer if you want to read the labels closely or talk to the Parks Canada interpreters."
-  - q: "Where is it and how do I get there?"
-    a: "It is at 91 Banff Ave, at the south end of the main street, just before the Bow River Bridge and beside Central Park. From downtown it is a short walk. Roam Transit buses run along Banff Avenue, and Calgary is about 90 minutes' drive west on Highway 1."
-  - q: "What will I actually see inside?"
-    a: "Mounted Rockies wildlife (bears, elk, bighorn sheep, small mammals and birds) in old glass-and-wood cases, mostly collected in the early twentieth century. They are displayed in a 1903 Douglas fir hall with an upper gallery. There are no interactive exhibits."
-  - q: "What is nearby to combine with a visit?"
-    a: "Cross the Bow River Bridge to Cascade of Time Garden, walk the Bow River trail from the bridge, or head to the Whyte Museum of the Canadian Rockies on Bear Street. Cave and Basin National Historic Site is about 2km west."
+  - q: What days is Banff Park Museum open?
+    a: From 15 May to 15 October it opens 9:30am–5pm from Thursday to Monday and is closed on Tuesdays and Wednesdays. From 16 October to 14 May it is closed altogether.
+  - q: How long do I need at Banff Park Museum?
+    a: About an hour covers both floors at a steady pace. Allow longer if you want to read the labels closely or talk to the Parks Canada interpreters.
+  - q: Where is it and how do I get there?
+    a: It is at 91 Banff Ave, at the south end of the main street, just before the Bow River Bridge and beside Central Park. From downtown it is a short walk. Roam Transit buses run along Banff Avenue, and Calgary is about 90 minutes' drive west on Highway 1.
+  - q: What will I actually see inside?
+    a: Mounted Rockies wildlife (bears, elk, bighorn sheep, small mammals and birds) in old glass-and-wood cases, mostly collected in the early twentieth century. They are displayed in a 1903 Douglas fir hall with an upper gallery. There are no interactive exhibits.
+  - q: What is nearby to combine with a visit?
+    a: Cross the Bow River Bridge to Cascade of Time Garden, walk the Bow River trail from the bridge, or head to the Whyte Museum of the Canadian Rockies on Bear Street. Cave and Basin National Historic Site is about 2km west.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-25'
 ---
 ## A timber pagoda where Banff Avenue ends
 
@@ -84,11 +78,11 @@ Roam Transit buses run along Banff Avenue if you are staying further out, on Tun
 
 Parking in the downtown core fills up and the rules change, so check the Town of Banff parking map before you go. Many visitors park on the edge of town and walk or take the bus in.
 
-## Planning around a five-day week
+## A summer museum with a five-day week
 
-The schedule catches people out. Right now the museum opens 9:30am–5pm on Monday, Thursday, Friday, Saturday and Sunday, and it is **closed Tuesday and Wednesday**. If your Banff trip falls midweek, plan it for the start or end of your stay.
+The schedule catches people out. The museum opens only from 15 May to 15 October, and then only from Thursday to Monday, 9:30am–5pm. It is **closed on Tuesdays and Wednesdays, and all winter**. If your summer trip falls midweek, plan it for the start or end of your stay.
 
-These are this week's hours, not fixed ones. Parks Canada sites change their schedules by season and may close on some holidays, so check the official Banff Park Museum page for this month's times. Admission is charged; check the official page for the current fee.
+Between mid-October and mid-May you can only look at the building from outside. For an indoor hour in winter, go to the Whyte Museum on Bear Street, which opens daily for most of the year, or to Cave and Basin, which opens from Thursday to Monday in the colder months. Admission to the park museum is charged; Parks Canada's page has the current fee.
 
 An hour is enough for most people. Allow longer if you read every label or come back down to the main floor after the gallery. It suits a wet afternoon well, when the trails are poor and the town is full of people with nowhere to go.
 

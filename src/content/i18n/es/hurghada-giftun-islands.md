@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hurghada-giftun-islands
-srcHash: 'ba380862c9a4'
+srcHash: 'dd1dbd817975'
 title: 'Islas Giftun: guía de viaje de Hurghada'
 description: A poca distancia en barco al este de Hurghada se encuentran las islas Giftun, que se visitan en excursiones de un día desde los puertos deportivos o los embarcaderos de los hoteles, casi siempre con paradas para hacer esnórquel en los arrecifes cercanos.
 quickAnswer: A poca distancia en barco al este de Hurghada se encuentran las islas Giftun, que se visitan en excursiones de un día desde los puertos deportivos o los embarcaderos de los hoteles, casi siempre con paradas para hacer esnórquel en los arrecifes cercanos. Por ahora, el acceso a las islas está abierto de 9am–6pm casi todos los días y de 9am–5pm los sábados. Conviene, por tanto, salir por la mañana y llevar consigo el pasaporte para el control de los guardacostas.
@@ -56,7 +56,7 @@ En invierno el agua está más fresca. Aproximadamente entre diciembre y marzo, 
 
 ## Cómo aprovechar el horario de 9am–6pm
 
-En las islas rige un horario diurno fijo. Por ahora, el acceso está abierto de 9am–6pm de domingo a viernes, mientras que los sábados cierra antes, a las 5pm. Se trata del horario publicado para esta semana, por lo que conviene confirmarlo con la empresa antes de reservar una excursión tardía.
+En las islas rige un horario diurno fijo. El acceso está abierto de 9am–6pm de domingo a viernes, mientras que los sábados cierra antes, a las 5pm. Conviene confirmar la hora con la empresa antes de reservar una excursión tardía.
 
 En la práctica, esto obliga a salir por la mañana. Los barcos que zarpan hacia las 9am son los que más tiempo pasan en el arrecife y en la playa. Si reserva en sábado, perderá una hora al final de la jornada, algo que importa si pensaba alargar la parada en la playa después del almuerzo.
 

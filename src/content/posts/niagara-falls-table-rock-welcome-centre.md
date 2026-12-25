@@ -25,60 +25,32 @@ gallery:
 place:
   id: ChIJfU-hBglD04kR6tJpRWsEgis
   name: Table Rock Welcome Centre
-  address: '6650 Niagara River Pkwy, Niagara Falls, ON L2E 6T2, Canada'
+  address: 6650 Niagara River Pkwy, Niagara Falls, ON L2E 6T2, Canada
   rating: 4.6
   userRatingsTotal: 2541
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=3135073149375861482&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=3135073149375861482&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 43.0791675
   lng: -79.0788306
-  openingHours:
-    - 'Monday: Open 24 hours'
-    - 'Tuesday: Open 24 hours'
-    - 'Wednesday: Open 24 hours'
-    - 'Thursday: Open 24 hours'
-    - 'Friday: Open 24 hours'
-    - 'Saturday: Open 24 hours'
-    - 'Sunday: Open 24 hours'
+  hoursOmitted: the promenade railing never closes; the building opens at 9 AM and closes between 4 PM (January–February weekdays) and 9 PM (summer), see the niagaraparks.com calendar
 tags:
   - niagara falls
   - Horseshoe Falls
-quickAnswer: >-
-  Table Rock Welcome Centre sits on the Niagara River Parkway in Niagara Falls,
-  Ontario, right at the brink of the Horseshoe Falls. It's the closest you can
-  stand to the falls on land, and Journey Behind the Falls starts inside the
-  building. Google currently lists the grounds as open 24 hours, but the shops
-  and attractions keep their own hours, which change with the season.
+quickAnswer: Table Rock Welcome Centre sits on the Niagara River Parkway in Niagara Falls, Ontario, right at the brink of the Horseshoe Falls. It's the closest you can stand to the falls on land, and Journey Behind the Falls starts inside the building. You can stand at the railing outside early in the morning and late at night, when the building is shut. The building opens at 9am and closes anywhere between 4pm in midwinter and 9pm in summer.
 faq:
   - q: Is Table Rock Welcome Centre open at night?
-    a: >-
-      Google currently lists the grounds as open 24 hours, so you can visit the
-      outdoor overlook after dark to see the falls lit up. The shops, restaurant
-      and Journey Behind the Falls keep shorter hours that change with the
-      season. Check Niagara Parks' official site for this month's times.
+    a: The railing outside is, and the falls are lit after dark. The building keeps shorter hours. It opens at 9am, or 8am in high summer. It closes at 4pm on weekdays in January and February, between 5pm and 8pm in spring and autumn, and at 9pm in summer. Niagara Parks' official site lists the times for each date.
   - q: How do I get to Table Rock from Clifton Hill or the Fallsview hotels?
-    a: >-
-      From Clifton Hill, walk south along the riverside promenade through Queen
-      Victoria Park, which is about 1.5 km. From Fallsview, take the Falls
-      Incline Railway down from Portage Road. Niagara Parks' WEGO buses also
-      stop at Table Rock.
+    a: From Clifton Hill, walk south along the riverside promenade through Queen Victoria Park, which is about 1.5 km. From Fallsview, take the Falls Incline Railway down from Portage Road. Niagara Parks' WEGO buses also stop at Table Rock.
   - q: How long should I spend at Table Rock?
-    a: >-
-      Allow about 30 minutes for the railing and a quick look inside. Plan on
-      1–2 hours if you're doing Journey Behind the Falls.
+    a: Allow about 30 minutes for the railing and a quick look inside. Plan on 1–2 hours if you're doing Journey Behind the Falls.
   - q: Will I get wet at Table Rock?
-    a: >-
-      Often, yes. Depending on the wind, mist from the Horseshoe Falls blows
-      over the promenade railing. Journey Behind the Falls hands out ponchos for
-      the lower deck.
+    a: Often, yes. Depending on the wind, mist from the Horseshoe Falls blows over the promenade railing. Journey Behind the Falls hands out ponchos for the lower deck.
   - q: Where can I park near Table Rock?
-    a: >-
-      Niagara Parks runs parking lots along the Niagara River Parkway near the
-      centre. Current rates are posted at each lot entrance.
+    a: Niagara Parks runs parking lots along the Niagara River Parkway near the centre. Current rates are posted at each lot entrance.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-21'
+updatedDate: '2026-12-25'
 ---
 
 ## The railing at the edge
@@ -91,7 +63,7 @@ The name comes from a flat rock shelf that once stuck out over the gorge. It has
 
 The centre works as a base for the falls. Inside you'll find:
 
-- **Journey Behind the Falls:** an elevator takes you down through the bedrock to tunnels, viewing portals behind the falling water and a lower deck at the base. Ponchos are handed out.
+- **Journey Behind the Falls:** an elevator takes you down through the bedrock to tunnels, viewing portals behind the falling water and a lower deck at the base. Ponchos are handed out. Ice shuts the lower deck in winter.
 - **Indoor viewing levels:** you see the falls through glass, so this is where to go in rain or a Niagara winter.
 - **Shops and food:** souvenir halls and casual dining, run by Niagara Parks.
 
@@ -109,7 +81,7 @@ Stay on foot if you can. The riverside promenade runs north from Table Rock thro
 
 Table Rock is well known and busy. Nobody gets the railing to themselves. Here's what helps:
 
-- **Go early in the morning or after dark.** Google lists the grounds as open around the clock at the moment. Tour groups arrive mid-morning and stay through the afternoon, so the edges of the day usually give you more room. The outdoor overlook is the part that stays open late. Shop and Journey Behind the Falls hours change through the year, so check Niagara Parks' official site for this month's times.
+- **Go early in the morning or after dark.** Tour groups arrive mid-morning and stay through the afternoon, so the edges of the day usually give you more room. The promenade railing doesn't depend on the building's hours. The shops and Journey Behind the Falls close at different times through the year, so check your date on Niagara Parks' official site.
 - **Wait for the evening lights.** The falls are lit in colour every night. In summer there are often fireworks too; dates are on the Niagara Parks calendar.
 - **Watch the wind.** On a breezy day the mist from the Horseshoe Falls soaks the railing. Put your phone in a zip bag, or stand further back along the wall.
 - **Pay by card.** Canadians pay by tap almost everywhere. If you get table service in the restaurant, a tip of 15–20% is normal.

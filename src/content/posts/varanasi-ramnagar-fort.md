@@ -54,6 +54,7 @@ faq:
     a: "October to March has the most comfortable weather. Around Dussehra (September–October), the town hosts the month-long Ramnagar Ramlila, which is the year's biggest event here."
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-25'
 ---
 
 ## Across the river from the ghats
@@ -78,7 +79,7 @@ Inside the grounds there is also a temple to Ved Vyasa, author of the Mahabharat
 
 Ramnagar is on the opposite bank, south of Banaras Hindu University. By road, take an auto-rickshaw or taxi from Lanka or the BHU gate over the Samne Ghat bridge. The ride is short, but traffic near Lanka can make it longer. You can also hire a rowing boat or motorboat from Assi Ghat, which lets you see the fort from the water first.
 
-Currently the fort opens 10:00 AM – 5:00 PM every day of this week. Museum hours can change with the season and on holidays, so check before you cross. Aim to be through the gate by early afternoon. Then you won't be rushing the riverside terrace at the end, and that terrace is the best view of the city's ghats from this bank.
+The fort opens 10:00 AM – 5:00 PM every day. Museum hours can change with the season and on holidays, so check before you cross. Aim to be through the gate by early afternoon. Then you won't be rushing the riverside terrace at the end, and that terrace is the best view of the city's ghats from this bank.
 
 The fort's biggest event is the **Ramnagar Ramlila**. It is a month-long open-air performance of the Ramayana around Dussehra (September–October), backed by the Maharaja since the 19th century. Scenes move between sets spread across the town. Plan an autumn trip around it if you can.
 

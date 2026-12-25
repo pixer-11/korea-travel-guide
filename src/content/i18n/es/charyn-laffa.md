@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: charyn-laffa
-srcHash: 'd2c323c19c06'
+srcHash: '685b54f8bc5f'
 title: 'Laffa: guía de viaje de Charyn (4.1★)'
 description: En Chundzha, el pueblo situado al este del cañón de Charyn, se encuentra Laffa, un café de precio medio que ahora abre todos los días de 10 de la mañana a medianoche. Tiene una valoración de 4.1★ con 450 reseñas. Aquí encontrará las opiniones de los visitantes, el horario y algunos consejos.
 quickAnswer: En Chundzha, el pueblo situado al este del cañón de Charyn, se encuentra Laffa, un café de precio medio que actualmente abre toda la semana de 10 de la mañana a medianoche. Conviene evitar los fines de semana entre la 1 y las 3 de la tarde, que es cuando suele haber más gente. Los momentos más tranquilos suelen ser las mañanas del fin de semana, de 10 a 12, y la última hora de la noche entre semana, de 10 a 11.
@@ -59,4 +59,4 @@ Algunos consejos prácticos para el viaje:
 
 - Llene el depósito en Chundzha o antes, porque las gasolineras escasean a medida que uno se acerca al cañón.
 - En verano, las tardes en la zona de Charyn son calurosas y apenas hay sombra, otro motivo para comer tarde.
-- El horario indicado corresponde a esta semana. Si piensa llegar a medianoche, compruebe antes la información actualizada.
+- El horario puede cambiar. Si piensa llegar a medianoche, compruebe antes la información actualizada.

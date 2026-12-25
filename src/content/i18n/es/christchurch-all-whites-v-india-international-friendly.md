@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: christchurch-all-whites-v-india-international-friendly
-srcHash: '9bdf0ac11075'
+srcHash: 'eb254853d3a5'
 title: 'All Whites vs. India (amistoso internacional): fechas, entradas y estadio (Christchurch)'
 description: El amistoso entre los All Whites e India estaba fijado para el 15 de noviembre de 2026 en el One New Zealand Stadium (Te Kaha), el nuevo estadio techado del centro de Christchurch.
 quickAnswer: El amistoso internacional entre los All Whites e India estaba fijado para el domingo 15 de noviembre de 2026 en el One New Zealand Stadium (Te Kaha), el nuevo estadio cubierto del centro de Christchurch. La venta de entradas corría a cargo de la Federación de Fútbol de Nueva Zelanda (New Zealand Football) y de la empresa de venta oficial del estadio, que eran quienes fijaban la hora de inicio, la distribución de las localidades y los precios.
@@ -77,7 +77,7 @@ El estadio se ubica en la parte de la ciudad que más cambió después de 2011, 
 - **Riverside Market:** mercado cubierto con zona de restauración y productos frescos junto al Avon, en Oxford Terrace; muy concurrido para comer antes del partido.
 - **New Regent Street:** breve hilera de edificios de estilo misión española en tonos pastel, con pequeños locales para comer. El tranvía histórico circula justo por el centro de la calle.
 - **El río Avon (Ōtākaro):** su paseo ribereño atraviesa la ciudad. Recorrer el Avon en batea es una de las excursiones clásicas de Christchurch.
-- **Cathedral Square:** el centro histórico de la ciudad, donde continúa la restauración de la catedral de ChristChurch.
+- **Cathedral Square:** el centro histórico de la ciudad. La catedral de ChristChurch sigue aquí tras las vallas, con la restauración parada desde 2024.
 - **Margaret Mahy Family Playground:** amplio parque infantil a orillas del río, muy práctico para familias con aficionados pequeños.
 - **Hagley Park y el Jardín Botánico:** en el límite occidental del centro. En una mañana despejada de noviembre, el jardín es un lugar agradable para pasar unas horas.
 

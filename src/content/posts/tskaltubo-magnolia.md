@@ -55,6 +55,7 @@ heroImage:
   focus:
     x: 50
     'y': 50
+updatedDate: '2026-12-25'
 ---
 
 ## A late table in a sleepy spa town
@@ -74,7 +75,7 @@ The hours are the thing to plan around. At the moment the schedule alternates da
 
 In practice, a Friday night that turns into a 2am dinner works. A Saturday night like that does not, because the doors close at midnight. On the shorter days you can still sit down for lunch from 11am or dinner into the late evening.
 
-This is the schedule Google shows this week, not a promise for every season. Restaurants in spa towns often shift their hours as the visitor calendar changes. Check the live listing before you count on a post-midnight meal, especially if you are arriving on a late flight into Kutaisi International Airport.
+Restaurants in spa towns often shift their hours as the visitor calendar changes. Check with the restaurant before you count on a post-midnight meal, especially if you are arriving on a late flight into Kutaisi International Airport.
 
 ## What to look for on the table
 

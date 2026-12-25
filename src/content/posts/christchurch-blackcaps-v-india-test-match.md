@@ -33,9 +33,10 @@ faq:
   - q: What should I take for a day on the grass banks?
     a: Regulars bring a rug or low chair, a wide-brimmed hat, sunscreen and a warm layer for the evening session. UV levels in New Zealand are high in early summer, and the banks are mostly unshaded.
   - q: What is there to do nearby during breaks or after an early finish?
-    a: The Christchurch Botanic Gardens are about ten minutes' walk away. Canterbury Museum, the Arts Centre, the heritage tram, punting on the Avon and Riverside Market are all within walking distance.
+    a: The Christchurch Botanic Gardens are about ten minutes' walk away. The Arts Centre, the heritage tram, punting on the Avon, Riverside Market and Canterbury Museum's free pop-up at 66 Gloucester Street are all within walking distance.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-25'
 ---
 ## Five days, one weekend in the middle
 
@@ -99,7 +100,7 @@ The oval sits inside the city's best green space, so the lunch and tea breaks go
 
 A little further on are the places most visitors tick off on a free morning:
 
-- **Canterbury Museum and the Arts Centre**, the Gothic Revival stone buildings on Rolleston Avenue
+- **The Arts Centre**, the Gothic Revival stone buildings by Rolleston Avenue. Canterbury Museum opposite is closed for redevelopment, with a free pop-up at 66 Gloucester Street
 - **The Christchurch Tram**, a heritage loop through the central city
 - **Punting on the Avon**, which runs through the gardens and the park
 - **Riverside Market**, an indoor food market on the edge of the central city

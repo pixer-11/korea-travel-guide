@@ -51,6 +51,7 @@ faq:
     a: "Taipa Village is at the foot of the hill. Head there for the snack shops on Rua do Cunha and the colonial villas of the Taipa Houses-Museum. The Cotai resorts are a short ride south."
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-25'
 ---
 
 ## Green hill, glass skyline
@@ -83,7 +84,7 @@ Give it about an hour or two, including the walk up. Most of that is the approac
 
 ## Runway, haze and the timing that matters
 
-On this hill, the weather matters more than the clock. Google shows the platform as open around the clock this week. Even so, the view depends on how clear the air is. On hazy days the peninsula turns into a grey outline and the bridges disappear halfway across. Clear days, often in autumn and early winter, show you everything.
+On this hill, the weather matters more than the clock. The platform is open around the clock. Even so, the view depends on how clear the air is. On hazy days the peninsula turns into a grey outline and the bridges disappear halfway across. Clear days, often in autumn and early winter, show you everything.
 
 The airport adds its own show. Aircraft come and go on the runway below. If you like watching planes, it's worth pausing a while between movements. You see the whole approach over the water, so you don't need to crane up at a belly from the end of a fence.
 

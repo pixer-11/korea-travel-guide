@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: ulaanbaatar-chinggis-khaan-national-museum-mongolia
-srcHash: 'ca70df087bb6'
+srcHash: 'f3be3724737d'
 title: 'Museo Nacional Chinggis Khaan de Mongolia: guía de viaje de Ulán Bator'
 description: 'En la calle Sambuu, en pleno centro de Ulán Bator y a pocos pasos al noroeste de la plaza Sükhbaatar, se alza el Museo Nacional Chinggis Khaan de Mongolia, el gran museo de la ciudad dedicado a los imperios de la estepa y al Imperio mongol. 4.5★ (1,900 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: En la calle Sambuu, en pleno centro de Ulán Bator y a pocos pasos al noroeste de la plaza Sükhbaatar, se alza el Museo Nacional Chinggis Khaan de Mongolia, el gran museo de la ciudad dedicado a los imperios de la estepa y al Imperio mongol. Conviene reservar entre 2–3 horas para la visita. Actualmente abre todos los días de la semana de 9am–5pm, aunque el horario varía según la temporada; antes de ir, compruebe en la web oficial el horario de este mes.
+quickAnswer: En la calle Sambuu, en pleno centro de Ulán Bator y a pocos pasos al noroeste de la plaza Sükhbaatar, se alza el Museo Nacional Chinggis Khaan de Mongolia, el gran museo de la ciudad dedicado a los imperios de la estepa y al Imperio mongol. Conviene reservar entre 2–3 horas para la visita. De mediados de mayo a mediados de septiembre abre todos los días de 9am a 8pm; el resto del año abre de 9am a 5pm y cierra los martes.
 faq:
   - q: ¿Dónde se encuentra el Museo Nacional Chinggis Khaan de Ulán Bator?
     a: 'Está en la esquina de la calle Sambuu con la avenida de los Revolucionarios, dentro del 4.º khoroo del distrito de Chingeltei, es decir, a poca distancia a pie al noroeste de la plaza Sükhbaatar, en el centro de Ulán Bator. Si va en taxi, enseñe al conductor el nombre en mongol: Чингис хаан үндэсний музей.'
   - q: ¿Cuál es el horario de apertura?
-    a: Por ahora abre de lunes a domingo, de 9am–5pm. Como el horario puede variar según la temporada y en torno a los días festivos, le recomendamos consultar la web oficial antes de la visita.
+    a: Del 15 de mayo al 14 de septiembre abre todos los días de 9am a 8pm. Del 15 de septiembre al 14 de mayo abre de 9am a 5pm y cierra los martes. La taquilla cierra una hora antes que el museo.
   - q: ¿Cuánto tiempo hay que dedicarle?
     a: Para recorrer las salas en orden y leer las cartelas, calcule entre 2–3 horas. Si solo dispone de unos 90 minutos, céntrese en las salas del Imperio mongol.
   - q: ¿Merece la pena visitarlo en invierno?
@@ -57,14 +57,14 @@ Si se aloja cerca de la avenida de la Paz (Peace Avenue), ir andando suele ser m
 
 ## Cuándo ir: horarios, invierno y Naadam
 
-El horario actual es sencillo: de lunes a domingo, el museo abre todos los días de 9am–5pm, sin jornadas reducidas esta semana. Puede cambiar según la temporada y en torno a los festivos, así que consulte la web oficial antes de fijar el día.
+El año se divide en dos. Del 15 de mayo al 14 de septiembre, el museo abre todos los días de 9am a 8pm. Del 15 de septiembre al 14 de mayo abre de miércoles a lunes, de 9am a 5pm, y **cierra los martes**. La taquilla cierra una hora antes que el museo, que tampoco abre algunos festivos, entre ellos el día de Año Nuevo.
 
 Más que el reloj, importan dos factores estacionales:
 
 - **Invierno**: Ulán Bator es la capital nacional más fría del planeta, y una larga visita a un museo cubierto es una de las mejores maneras de pasar una tarde de enero en la ciudad.
 - **Naadam (mediados de julio)**: durante la fiesta nacional, la ciudad se llena de visitantes mongoles y extranjeros. También pueden producirse cierres por festividad, de modo que confirme las fechas antes de organizar la visita en torno a ella.
 
-Si llega poco después de la apertura, por lo general podrá ver las primeras salas antes de que se acumulen los grupos organizados. Lo más probable es que el último acceso sea anterior a la hora de cierre, así que no se presente a las 4:30pm con la idea de ver gran cosa.
+Si llega poco después de la apertura, por lo general podrá ver las primeras salas antes de que se acumulen los grupos organizados. Las entradas se venden hasta una hora antes del cierre: hasta las 7pm en verano, pero solo hasta las 4pm en los meses fríos, cuando llegar a media tarde ya deja poco tiempo.
 
 ## En la taquilla y en las salas
 

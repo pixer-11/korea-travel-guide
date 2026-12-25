@@ -81,6 +81,7 @@ faq:
     a: "The Cable Car Museum is right beside the Kelburn terminal. Space Place at Carter Observatory and the Wellington Botanic Garden are a short walk away. The Lady Norwood Rose Garden and Bolton Street Cemetery are on the walk back down to the city."
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-25'
 ---
 
 ## A red car in a shopping street
@@ -141,7 +142,7 @@ On board, hold the rail or sit down. The car starts and stops on a real gradient
 
 ## Timing the ride around the day
 
-Opening times are currently 7:30am–8pm Monday to Thursday, 7:30am–9pm on Friday, 8:30am–9pm on Saturday and 8:30am–7pm on Sunday. These are this week's hours and can change, so confirm on the official site before a late ride.
+Opening times are 7:30am–8pm Monday to Thursday, 7:30am–9pm on Friday, 8:30am–9pm on Saturday and 8:30am–7pm on Sunday. Hours can change, so confirm on the official site before a late ride.
 
 An early weekday ride lets you look down on the city waking up before the 9am office rush. The quiet evening windows catch the CBD lights coming on below the lookout. How dark it is when you get there depends on the season.
 

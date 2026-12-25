@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: banff-banff-gondola
-srcHash: '0c0012e1c61a'
+srcHash: '3a182294167d'
 title: 'Teleférico de Banff (Banff Gondola): guía de viaje (4.7★)'
 description: Desde el 100 Mountain Avenue, a poca distancia al sur del centro de Banff, el teleférico de Banff sube en unos ocho minutos hasta la cresta de la montaña Sulphur, donde le esperan una pasarela, restaurantes y un museo interpretativo. Con 4.7★ (17,404 reseñas), aquí encontrará la opinión de los visitantes, el horario y consejos prácticos.
-quickAnswer: Desde el 100 Mountain Avenue, a poca distancia al sur del centro de Banff, el teleférico de Banff (Banff Gondola) sube en unos ocho minutos hasta la cresta de la montaña Sulphur. Arriba hay una pasarela, restaurantes y un museo interpretativo. Conviene reservar con antelación por internet las entradas con franja horaria. Esta semana funciona de 10am–9pm, pero el horario cambia según la temporada, así que consulte la web oficial para la fecha de su visita.
+quickAnswer: Desde el 100 Mountain Avenue, a poca distancia al sur del centro de Banff, el teleférico de Banff (Banff Gondola) sube en unos ocho minutos hasta la cresta de la montaña Sulphur. Arriba hay una pasarela, restaurantes y un museo interpretativo. Conviene reservar con antelación por internet las entradas con franja horaria. Abre a las 10am en invierno y a las 8am en pleno verano, funciona hasta la noche y cierra casi dos semanas en enero por mantenimiento, así que consulte la web oficial para la fecha de su visita.
 faq:
   - q: ¿Hay que reservar con antelación las entradas del teleférico de Banff?
     a: Sí, es muy recomendable. La web oficial del Banff Gondola vende las entradas por franjas horarias, y en verano las horas más demandadas se agotan. Allí mismo se publica también el precio vigente.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuánto tiempo hay que dedicar a la visita?
     a: Cada trayecto dura unos ocho minutos. La mayoría de los visitantes pasa en total entre dos y tres horas, contando el paseo de aproximadamente 1 km por la pasarela hasta el pico Sanson (Sanson's Peak), la visita al museo y una parada para comer.
   - q: ¿Cuál es el horario?
-    a: Esta semana funciona todos los días de 10am–9pm. El horario varía según la temporada y el servicio puede interrumpirse si hay vientos fuertes, por lo que conviene consultar la web oficial para sus fechas.
+    a: Cambia con la temporada. De mediados de octubre a finales de abril abre a las 10am y suele cerrar a las 9pm, algo más tarde los viernes y sábados y en las fiestas de Navidad. De mayo a mediados de octubre funciona de 9am a 10pm, y del 19 de junio al 6 de septiembre de 2027 abre a las 8am. La última subida sale al menos 90 minutos antes del cierre. Cierra por mantenimiento anual del 4 al 15 de enero de 2027 y puede detenerse si hay vientos fuertes.
   - q: ¿Qué ropa conviene llevar para la cima?
     a: Lleve una prenda de abrigo y una chaqueta cortavientos. La cima está a unos 2,281 metros y hace mucho más frío que en el pueblo; fuera de pleno verano, la pasarela puede tener hielo o nieve.
 ---
@@ -24,7 +24,7 @@ Cuatro personas dentro de una cabina de cristal suben por un cable que trepa con
 
 La estación base se encuentra en Mountain Avenue, junto a las termas Banff Upper Hot Springs y a unos 4 km cuesta arriba desde Banff Avenue. Las cabinas, totalmente cerradas y con cuatro plazas, circulan en un bucle continuo. Como se agrupa a los pasajeros, cuando hay mucha gente es posible que una pareja comparta cabina con desconocidos.
 
-El trayecto es suave y silencioso; la reseña editorial lo resume en una palabra: tranquilo. Si en la subida se sienta mirando hacia abajo, verá cómo el valle se abre a sus espaldas. Mirando hacia arriba, en cambio, tendrá delante la hilera de cabinas que asciende hacia el edificio de la cima. A quien le impresionen las alturas, el asiento orientado hacia arriba le transmitirá más estabilidad.
+El trayecto es suave y silencioso. Si en la subida se sienta mirando hacia abajo, verá cómo el valle se abre a sus pies. Mirando hacia arriba, en cambio, tendrá delante la hilera de cabinas que asciende hacia el edificio de la cima. A quien le impresionen las alturas, el asiento orientado hacia arriba le transmitirá más estabilidad.
 
 ## Qué le espera en la cima
 
@@ -58,7 +58,7 @@ Hay visitantes que prefieren subir a pie. El sendero de la montaña Sulphur arra
 
 Reserve para la visita completa entre dos y tres horas, incluidos el paseo por la pasarela, un recorrido por el museo y un café o una comida. Si piensa cenar sentado en la cima, cuente con más tiempo y haga la reserva aparte.
 
-Actualmente el teleférico funciona todos los días de la semana de 10am–9pm. Sin embargo, el horario va cambiando a lo largo del año, y las cabinas también se detienen por mantenimiento o cuando sopla viento fuerte. Consulte el calendario oficial para sus fechas. Las mañanas despejadas ofrecen las vistas más nítidas de las cumbres, mientras que las largas tardes de verano bañan el valle con una luz baja y cálida en el momento en que se encienden las luces del pueblo.
+El horario del teleférico sigue las estaciones. De mediados de octubre a abril abre a las 10am y cierra hacia las 9pm; de mayo a mediados de octubre funciona desde las 9am, o desde las 8am en pleno verano, hasta las 10pm. La última subida sale al menos 90 minutos antes del cierre. Una vez al año cierra por mantenimiento, en 2027 del 4 al 15 de enero, y también se detiene cuando sopla viento fuerte. Consulte el calendario oficial para sus fechas. Las mañanas despejadas ofrecen las vistas más nítidas de las cumbres, mientras que las largas tardes de verano bañan el valle con una luz baja y cálida en el momento en que se encienden las luces del pueblo.
 
 ## Cómo combinarlo con el resto de Mountain Avenue
 

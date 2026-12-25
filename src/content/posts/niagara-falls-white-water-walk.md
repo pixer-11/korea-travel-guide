@@ -30,63 +30,33 @@ gallery:
 place:
   id: ChIJwU829NRC04kRV9IJHqdqmJg
   name: White Water Walk
-  address: '4330 River Rd, Niagara Falls, ON L2G 6T2, Canada'
+  address: 4330 River Rd, Niagara Falls, ON L2G 6T2, Canada
   rating: 4.6
   userRatingsTotal: 8208
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=10995655756221108823&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=10995655756221108823&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 43.1109554
   lng: -79.0604553
   phone: +1 877-642-7275
-  openingHours:
-    - 'Monday: 10:00 AM – 5:00 PM'
-    - 'Tuesday: 10:00 AM – 5:00 PM'
-    - 'Wednesday: 10:00 AM – 5:00 PM'
-    - 'Thursday: 10:00 AM – 5:00 PM'
-    - 'Friday: 10:00 AM – 5:00 PM'
-    - 'Saturday: 10:00 AM – 5:00 PM'
-    - 'Sunday: 10:00 AM – 5:00 PM'
+  hoursOmitted: 'seasonal: open from late April to the end of October only (niagaraparks.com calendar: closed until 22 April 2027)'
 tags:
   - niagara falls
   - hidden gem
-quickAnswer: >-
-  White Water Walk in Niagara Falls, Ontario, is a Niagara Parks attraction on
-  River Road, about 3 km downriver from the Horseshoe Falls. An elevator and
-  tunnel take you to a boardwalk at the bottom of the gorge, right beside the
-  Class 6 Whirlpool Rapids. Give it 45–60 minutes. It currently opens 10am–5pm,
-  but the season changes through the year, so check the Niagara Parks site
-  before you go.
+quickAnswer: White Water Walk in Niagara Falls, Ontario, is a Niagara Parks attraction on River Road, about 3 km downriver from the Horseshoe Falls. An elevator and tunnel take you to a boardwalk at the bottom of the gorge, right beside the Class 6 Whirlpool Rapids. It opens from late April to the end of October and is closed all winter. Give it 45–60 minutes.
 faq:
   - q: How do you get to White Water Walk from the Horseshoe Falls?
-    a: >-
-      It's about 3 km north along the Niagara Parkway, at 4330 River Rd. You can
-      walk the riverside path, take the Niagara Parks WEGO bus (it stops at the
-      attraction) or drive and use the on-site parking.
+    a: It's about 3 km north along the Niagara Parkway, at 4330 River Rd. You can walk the riverside path, take the Niagara Parks WEGO bus (it stops at the attraction) or drive and use the on-site parking.
   - q: What are the opening hours of White Water Walk?
-    a: >-
-      At the moment it opens 10am–5pm daily. The attraction is seasonal, closes
-      in winter and changes its hours through the year, so check the Niagara
-      Parks website for this month's schedule. Don't arrive right at closing
-      time.
+    a: It opens every day from late April to the end of October and stays shut all winter. In spring and October the hours are 10am–5pm, with an extra hour on many weekends. From late June to late August they are 9am–8pm. The Niagara Parks website lists the times for each date. Don't arrive right at closing time.
   - q: How long does White Water Walk take?
-    a: >-
-      Most visitors spend 45 minutes to an hour. That includes the elevator
-      descent, the tunnel and an out-and-back walk along the boardwalk of about
-      300 metres.
+    a: Most visitors spend 45 minutes to an hour. That includes the elevator descent, the tunnel and an out-and-back walk along the boardwalk of about 300 metres.
   - q: Is White Water Walk worth it if I've already seen the falls?
-    a: >-
-      Yes, if you want a different side of the river. You stand a few metres
-      from Class 6 rapids at the bottom of the gorge, which is a very different
-      experience from looking at the falls from above.
+    a: Yes, if you want a different side of the river. You stand a few metres from Class 6 rapids at the bottom of the gorge, which is a very different experience from looking at the falls from above.
   - q: What else is nearby?
-    a: >-
-      The Whirlpool Aero Car is a short way north, with the Niagara Parks
-      Botanical Gardens and Floral Clock further along the Parkway. Clifton Hill
-      and the Horseshoe Falls are to the south.
+    a: The Whirlpool Aero Car is a short way north, with the Niagara Parks Botanical Gardens and Floral Clock further along the Parkway. Clifton Hill and the Horseshoe Falls are to the south. The Aero Car closes for the winter too, but the gardens are open all year.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-25'
+updatedDate: '2026-12-25'
 ---
 
 ## Down Through the Rock
@@ -109,9 +79,9 @@ Most people walk to the end, turn around and do it again slowly. The second pass
 
 ## Timing Your Visit
 
-The current schedule is 10am to 5pm every day. Treat that as this week's schedule, not a fixed rule. White Water Walk is seasonal. It shuts for winter, and its hours shift through spring, summer and autumn. The Niagara Parks website lists this month's times.
+White Water Walk is seasonal. It opens in late April, closes at the end of October and stays shut through the winter. In 2027 the season is due to run from April 23 to October 31. The hours follow the daylight: 10am–5pm in spring and October, with an extra hour on many weekends, and 9am–8pm from late June to late August. The Niagara Parks website has a calendar with the times for each day.
 
-The last elevator down runs some time before closing, so don't turn up right at 5pm. Arriving soon after the 10am opening usually puts you ahead of the tour groups working their way along the Parkway from the falls. In summer, a late-afternoon visit means the sun lights up the spray on the gorge walls.
+The last elevator down runs some time before closing, so don't leave it to the final half hour. Arriving soon after opening usually puts you ahead of the tour groups working their way along the Parkway from the falls. In summer, a late-afternoon visit means the sun lights up the spray on the gorge walls.
 
 Allow 45 minutes to an hour. That covers the elevator, the walk out and back, and some time just watching the water.
 
@@ -135,6 +105,6 @@ This is one of the Parkway's busiest attractions. The main way to beat the crowd
 
 ## Pairing It With the Rest of the Parkway
 
-North of the walk, the Niagara River bends into a huge whirlpool. You can see it from above on the Whirlpool Aero Car, a cable car that crosses the basin. Seeing the rapids at water level and then the whirlpool from the air shows you the full force of the river.
+North of the walk, the Niagara River bends into a huge whirlpool. You can see it from above on the Whirlpool Aero Car, a cable car that crosses the basin. Seeing the rapids at water level and then the whirlpool from the air shows you the full force of the river. The Aero Car also closes for the winter, though it reopens earlier, in mid-March.
 
 Further downriver on the Parkway are the Niagara Parks Botanical Gardens and the Floral Clock, both easy WEGO or car stops. Heading back south brings you to Clifton Hill and then Table Rock at the brink of the Horseshoe Falls. Doing the falls in the morning and the gorge in the afternoon makes a full, well-paced day.

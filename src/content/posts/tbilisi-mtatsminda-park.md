@@ -40,7 +40,7 @@ place:
 tags:
   - "tbilisi"
   - "Mtatsminda Park"
-quickAnswer: "Mtatsminda Park in Tbilisi sits on the summit of Mount Mtatsminda, above the Sololaki and Old Tbilisi districts, and the classic way up is the funicular from Daniel Chonkadze Street. At the moment the park is open 11:30am–11pm every day of this week. Hours shift through the year, so check the official site before you go, and plan on 2–3 hours for the ride up, the rides and the view."
+quickAnswer: Mtatsminda Park in Tbilisi sits on the summit of Mount Mtatsminda, above the Sololaki and Old Tbilisi districts, and the classic way up is the funicular from Daniel Chonkadze Street. The park is open 11:30am–11pm every day. Hours shift through the year, so check the official site before you go, and plan on 2–3 hours for the ride up, the rides and the view.
 faq:
   - q: How do I get to Mtatsminda Park?
     a: Take the funicular from the lower station at the top of Daniel Chonkadze Street in Sololaki, a short walk or taxi from Liberty Square. You can also take a Bolt taxi straight up the hill road to the park.
@@ -54,7 +54,7 @@ faq:
     a: The Mtatsminda Pantheon at the funicular's middle station, the Sololaki district at the bottom, Rustaveli Avenue, and the ridge with the Mother of Georgia statue across the old town by cable car. Narikala Fortress, on the same ridge, is closed for restoration.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-25'
 ---
 
 The city's TV tower is the landmark here. Its red-and-white lattice stands over Tbilisi from almost every street in the old town, and the amusement park spreads out along the ridge just below it. Opened in the 1930s, Mtatsminda Park is part fairground and part viewing platform. The whole valley of the Mtkvari River lies below you.
@@ -96,7 +96,7 @@ Tipping in the sit-down restaurants follows the city norm. Many bills already in
 
 Daylight shows you the layout of the city. Dusk and after dark show you why people come up. Tbilisi's bridges, churches and the fortress walls are lit at night, and the hill is the best seat for it.
 
-This week the park stays open until 11pm. Hours change with the season, though, so confirm the current closing time and the last funicular down before you plan a late visit. Bring a layer. The summit sits several hundred metres above the old town and is usually breezier.
+The park stays open until 11pm. Hours change with the season, though, so confirm the current closing time and the last funicular down before you plan a late visit. Bring a layer. The summit sits several hundred metres above the old town and is usually breezier.
 
 ## Pairing it with the old town
 

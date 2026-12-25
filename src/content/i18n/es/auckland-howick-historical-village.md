@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: auckland-howick-historical-village
-srcHash: '850e3a9162dc'
+srcHash: '08d17cbc324b'
 title: 'Howick Historical Village: guía de viaje de Auckland (4.7★)'
 description: En el parque Lloyd Elsmore, sobre Bells Road, en Pakuranga (este de Auckland), Howick Historical Village recrea un asentamiento colonial. Tiene una valoración de 4.7★ (842 reseñas). Aquí encontrará qué opinan los visitantes, los horarios y algunos consejos.
-quickAnswer: En el parque Lloyd Elsmore, sobre Bells Road, en Pakuranga (este de Auckland), Howick Historical Village recrea un asentamiento colonial. Cuenta con escuelas, tiendas y casitas de época, además de exposiciones de ropa y objetos del siglo XIX. Esta semana abre de martes a jueves y el domingo de 10am a 4pm, y el viernes y el sábado ofrece sesiones nocturnas de 5pm a 9pm. Cierra los lunes. La mayor afluencia se concentra los fines de semana entre las 10am y las 4pm.
+quickAnswer: En el parque Lloyd Elsmore, sobre Bells Road, en Pakuranga (este de Auckland), Howick Historical Village recrea un asentamiento colonial. Cuenta con escuelas, tiendas y casitas de época, además de exposiciones de ropa y objetos del siglo XIX. Abre de martes a domingo de 10am a 4pm, con última entrada a las 3pm, y cierra los lunes. La mayor afluencia se concentra los fines de semana.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar Howick Historical Village?
-    a: 'La previsión no muestra ninguna franja tranquila, pero sí la de mayor afluencia: los fines de semana de 10am a 4pm. Para evitarla, vaya de martes a jueves, dentro del horario actual de 10am a 4pm.'
+    a: 'La previsión no muestra ninguna franja tranquila, pero sí la de mayor afluencia: los fines de semana de 10am a 4pm. Para evitarla, vaya de martes a viernes.'
   - q: ¿Qué días abre Howick Historical Village?
-    a: Esta semana abre el martes, el miércoles, el jueves y el domingo de 10am a 4pm, y el viernes y el sábado por la tarde-noche, de 5pm a 9pm. Los lunes cierra. Los horarios varían según la temporada y los eventos, así que consulte antes la web oficial.
+    a: De martes a domingo, de 10am a 4pm, con última entrada a las 3pm. Cierra los lunes, el Viernes Santo, del 24 al 26 de diciembre y el día de Año Nuevo. En los Live Days, el segundo domingo de cada mes, cierra a las 3pm.
   - q: ¿Cómo se llega a Howick Historical Village?
     a: Se encuentra en el parque Lloyd Elsmore, sobre Bells Road, en Pakuranga (este de Auckland), y dispone de aparcamiento. En transporte público, tome el Eastern Busway desde la estación de Panmure hasta Pakuranga y, desde allí, siga en un autobús local o a pie.
   - q: ¿Cuánto tiempo conviene dedicarle?
@@ -34,13 +34,13 @@ Esa historia la narran los propios edificios de la aldea, que abarcan aproximada
 
 Conviene leer los paneles explicativos durante el recorrido, ya que relacionan cada edificio con las familias que llegaron en los barcos de los fencibles. Sin ellos, la aldea no pasa de ser un bonito decorado. Con ellos, se convierte en una historia social de los barrios del este que usted acaba de atravesar para llegar.
 
-## El cambio de horario del viernes y el sábado
+## Los Live Days y las noches especiales
 
-El calendario actual tiene una peculiaridad que conviene tener en cuenta. Por ahora, la aldea abre de 10am a 4pm el martes, el miércoles, el jueves y el domingo. El viernes y el sábado solo abre por la tarde-noche, de 5pm a 9pm, y el lunes permanece cerrada.
+Una semana normal es sencilla: la aldea abre de martes a domingo de 10am a 4pm, deja entrar a los últimos visitantes a las 3pm y cierra los lunes. El mejor día para ir es un **Live Day**, el segundo domingo de cada mes. Los vecinos aparecen vestidos de época, herreros, torneros y encuadernadores trabajan a la vista de todos, y usted puede asistir a una clase de la escuela o ayudar a batir mantequilla. Los Live Days terminan a las 3pm y la entrada cuesta un poco más.
 
-Por tanto, no se presente un sábado por la mañana con la idea de entrar. Las sesiones nocturnas apuntan a los eventos especiales que la aldea organiza a lo largo del año. También resultan cómodas para una visita después del trabajo o tras pasar el día en otra zona de Auckland.
+Algunas noches al año la aldea abre también después de oscurecer. En 2026 hubo un festival de Halloween a finales de octubre y dos veladas navideñas en diciembre, con las casitas iluminadas. En esas semanas el horario diurno puede cambiar, así que consulte la página de eventos de la web oficial si va a finales de octubre o en diciembre.
 
-Los museos de este tipo modifican sus horarios según la temporada y en torno a los días festivos, así que tome el horario de esta semana como una referencia puntual. Antes de salir, consulte en la web oficial de Howick Historical Village el horario de este mes y las reservas para eventos.
+Tampoco abre el Viernes Santo, del 24 al 26 de diciembre ni el día de Año Nuevo, y el 25 de abril, ANZAC Day, no abre hasta la 1pm. La cafetería del recinto, Homestead Café, abre de 9am a 3pm y su cocina cierra a las 2pm.
 
 ## Cómo llegar al parque Lloyd Elsmore
 
@@ -55,10 +55,10 @@ Reserve entre dos y tres horas. Es tiempo suficiente para entrar en la mayoría 
 Qué llevar:
 
 - En verano, sombrero y agua, ya que gran parte de la visita transcurre al aire libre, de un edificio a otro
-- Una prenda de abrigo para las sesiones nocturnas, porque en el parque refresca enseguida
+- Una prenda de abrigo si va a un evento nocturno, porque en el parque refresca enseguida
 - Calzado apto para la grava y el césped mojado después de la lluvia
 
-La franja de mayor afluencia prevista corresponde a los fines de semana de 10am a 4pm. Si desea recorrer las casitas a solas, procure no llegar a mitad del domingo. Si va un martes, un miércoles o un jueves, evitará por completo ese pico del fin de semana.
+La franja de mayor afluencia prevista corresponde a los fines de semana de 10am a 4pm. Si desea recorrer las casitas a solas, procure no llegar a mitad del domingo. Si va de martes a viernes, evitará por completo ese pico del fin de semana.
 
 ## Recorrer la aldea con los voluntarios
 

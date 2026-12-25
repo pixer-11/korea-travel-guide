@@ -39,20 +39,21 @@ place:
 tags:
   - "cairo"
   - "Mosque of Ibn Tulun"
-quickAnswer: "The Mosque of Ibn Tulun sits in Cairo's Sayyida Zeinab district, a short taxi ride from the Citadel. It is a vast 9th-century brick courtyard with a spiral minaret you can climb from the outside. Google currently lists it as open 9am–4pm every day of this week. Avoid Friday midday prayers, plan on 1–2 hours, and pair it with the Gayer-Anderson Museum next door."
+quickAnswer: The Mosque of Ibn Tulun sits in Cairo's Sayyida Zeinab district, a short taxi ride from the Citadel. It is a vast 9th-century brick courtyard with a spiral minaret you can climb from the outside. It's open 9am–4pm every day. Avoid Friday midday prayers, plan on 1–2 hours, and pair it with the Gayer-Anderson Museum next door.
 faq:
-  - q: "How do I get to the Mosque of Ibn Tulun?"
-    a: "It is on Ahmed Ibn Tolon Square in Sayyida Zeinab. The nearest metro is Sayeda Zeinab on Line 1, then about a 20-minute walk. A taxi or ride-hailing car is easier. From Sultan Hassan or the Citadel it is roughly a 15-minute walk west along Sharia al-Saliba."
-  - q: "What are the opening hours?"
-    a: "Google currently lists 9am–4pm every day this week. Hours can change around prayer times, Ramadan and holidays, and visitors are asked to step back during Friday midday prayers, so check before you go."
-  - q: "Can you climb the minaret?"
-    a: "Yes. The spiral minaret has an outside staircase reached through the outer enclosure (ziyada). The steps are worn and have no railing in places, so wear shoes with grip."
-  - q: "What should I wear?"
-    a: "Cover your shoulders and knees. Women should bring a scarf to cover their hair. At the entrance, attendants usually tie cloth covers over your shoes or ask you to take them off."
-  - q: "How long should I spend, and what is nearby?"
-    a: "Allow 1–2 hours for the mosque and minaret. The Gayer-Anderson Museum is right next door, and Sharia al-Saliba leads to the Sabil-Kuttab of Qaitbay, Sultan Hassan, Al-Rifa'i and the Citadel."
+  - q: How do I get to the Mosque of Ibn Tulun?
+    a: It is on Ahmed Ibn Tolon Square in Sayyida Zeinab. The nearest metro is Sayeda Zeinab on Line 1, then about a 20-minute walk. A taxi or ride-hailing car is easier. From Sultan Hassan or the Citadel it is roughly a 15-minute walk west along Sharia al-Saliba.
+  - q: What are the opening hours?
+    a: It's open 9am–4pm every day. Hours can change around prayer times, Ramadan and holidays, and visitors are asked to step back during Friday midday prayers, so check before you go.
+  - q: Can you climb the minaret?
+    a: Yes. The spiral minaret has an outside staircase reached through the outer enclosure (ziyada). The steps are worn and have no railing in places, so wear shoes with grip.
+  - q: What should I wear?
+    a: Cover your shoulders and knees. Women should bring a scarf to cover their hair. At the entrance, attendants usually tie cloth covers over your shoes or ask you to take them off.
+  - q: How long should I spend, and what is nearby?
+    a: Allow 1–2 hours for the mosque and minaret. The Gayer-Anderson Museum is right next door, and Sharia al-Saliba leads to the Sabil-Kuttab of Qaitbay, Sultan Hassan, Al-Rifa'i and the Citadel.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-25'
 ---
 
 ## A courtyard you cross in minutes
@@ -87,7 +88,7 @@ This is a working mosque, and the routine at the door is simple once you know it
 - **Prayer:** visitors are asked to step back during the five daily prayers. Friday midday prayer is the longest.
 - **Photography:** it is generally fine in the courtyard. Never point a camera at someone who is praying.
 
-The hours Google shows this week are 9am–4pm daily. Mosque visiting hours shift around prayer times, Ramadan and holidays, so check before you go. Getting there close to 9am usually means you share the minaret with fewer people, because tour groups tend to fit Ibn Tulun around the Citadel.
+The mosque is open 9am–4pm every day. Mosque visiting hours shift around prayer times, Ramadan and holidays, so check before you go. Getting there close to 9am usually means you share the minaret with fewer people, because tour groups tend to fit Ibn Tulun around the Citadel.
 
 ## Reaching Ibn Tulun
 

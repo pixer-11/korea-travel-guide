@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: cotai-the-ritz-carlton-cafe
-srcHash: 'f1318cedfd86'
+srcHash: 'e81cf2a087e6'
 title: 'The Ritz-Carlton Cafe: guía de viaje de Cotai (4.3★)'
-description: 'En la planta baja de The Ritz-Carlton Macau, dentro del complejo Galaxy Macau, en Cotai, se encuentra The Ritz-Carlton Cafe, que esta semana abre todos los días de 7am a 10:30pm. 4.3★ (136 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: En la planta baja de The Ritz-Carlton Macau, dentro del complejo Galaxy Macau, en Cotai, se encuentra The Ritz-Carlton Cafe, que esta semana abre todos los días de 7am a 10:30pm. Sus famosos vecinos acaparan casi toda la atención, de modo que resulta ideal para comer con calma sentado a la mesa o para tomar un café entre los casinos y los centros comerciales de Cotai. La carta vigente y las reservas pueden consultarse en la web oficial del hotel.
+description: 'En la planta baja de The Ritz-Carlton Macau, dentro del complejo Galaxy Macau, en Cotai, se encuentra The Ritz-Carlton Cafe, que abre todos los días de 7am a 10:30pm. 4.3★ (136 reseñas): opiniones de los visitantes, horarios y consejos.'
+quickAnswer: En la planta baja de The Ritz-Carlton Macau, dentro del complejo Galaxy Macau, en Cotai, se encuentra The Ritz-Carlton Cafe, que abre todos los días de 7am a 10:30pm. Sus famosos vecinos acaparan casi toda la atención, de modo que resulta ideal para comer con calma sentado a la mesa o para tomar un café entre los casinos y los centros comerciales de Cotai. La carta vigente y las reservas pueden consultarse en la web oficial del hotel.
 faq:
   - q: ¿Dónde se encuentra exactamente The Ritz-Carlton Cafe?
     a: Está en la planta baja de The Ritz-Carlton Macau, hotel que forma parte del complejo Galaxy Macau, en la Estrada da Baía de Nossa Senhora da Esperança, en Cotai. Una vez dentro de Galaxy, siga las indicaciones hacia The Ritz-Carlton.

@@ -78,7 +78,7 @@ faq:
       20-minute walk west along Paseo Güemes.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-13'
+updatedDate: '2026-12-25'
 ---
 
 ## A green wall at the end of the street
@@ -113,7 +113,7 @@ Give the summit at least an hour. Walk the full rim of the lookouts, because the
 
 ## Timing the hill and the light
 
-The hill is currently listed as open 9:00 AM – 7:00 PM every day this week. Hours for the cable car and the summit can shift with the season, so confirm on the official tourism site or at the base station before you plan around a specific time.
+The hill is open 9:00 AM – 7:00 PM every day. Hours for the cable car and the summit can shift with the season, so confirm on the official tourism site or at the base station before you plan around a specific time.
 
 This is one of the most visited spots in Salta, and it fills predictably. Arriving close to opening usually beats the tour groups that come through after breakfast. Late afternoon brings warmer light on the rooftops, though you should leave enough margin for the walk down before the gates close.
 

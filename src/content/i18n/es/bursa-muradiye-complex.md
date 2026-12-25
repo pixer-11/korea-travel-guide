@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bursa-muradiye-complex
-srcHash: 'ded6ffa2247b'
+srcHash: 'b9a38bf97fec'
 title: 'Complejo de Muradiye: guía de viaje de Bursa (4.9★)'
 description: En el barrio de Muradiye, al oeste del centro de Bursa, el sultán Murad II levantó en el siglo XV una mezquita y una madrasa junto a un jardín amurallado de tumbas reales. La visita requiere 1–1.5 horas. Con una valoración de 4.9★ (3,920 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: En el barrio de Muradiye, al oeste del centro de Bursa, se encuentra el complejo que el sultán Murad II mandó construir en el siglo XV. Reúne una mezquita, una madrasa y un jardín amurallado con tumbas reales, y su visita requiere 1–1.5 horas. Actualmente abre de 8am–6pm. Cualquier día de la semana, la franja más tranquila suele ser de 8am a 11am. Conviene evitar las tardes de fin de semana, entre 1pm y 6pm.
@@ -48,7 +48,7 @@ La entrada a la mezquita es gratuita. Si se cobra entrada para la zona de las tu
 
 ## Cuándo encontrar el patio en calma
 
-Elegir bien la hora cambia mucho la visita. Según el horario de esta semana, el recinto abre todos los días de 8am–6pm. No obstante, en los lugares históricos los horarios cambian a lo largo del año, así que consulte la información del ayuntamiento de Bursa o de los museos para el mes en curso.
+Elegir bien la hora cambia mucho la visita. El recinto abre todos los días de 8am–6pm. No obstante, en los lugares históricos los horarios cambian a lo largo del año, así que consulte la información del ayuntamiento de Bursa o de los museos para el mes en curso.
 
 Tanto entre semana como en fin de semana, el momento más tranquilo suele ser de 8am a 11am. Procure no llegar un fin de semana entre 1pm y 6pm. A esas horas, las familias de la zona y los grupos organizados suelen abarrotar los senderos, y las colas ante las pequeñas puertas de las tumbas avanzan despacio. Además, si madruga podrá disfrutar de una luz más suave bajo los árboles.
 

@@ -18,25 +18,22 @@ gallery: []
 place:
   id: ChIJXQFL_Y7D9RQRmwOz6ziv66I
   name: Alexandria National Museum
-  address: >-
-    131 El-Shaheed Galal El-Desouky, باب شرقي ووابور المياه، باب شرق، محافظة
-    الإسكندرية 5423004, Egypt
+  address: 131 El-Shaheed Galal El-Desouky, باب شرقي ووابور المياه، باب شرق، محافظة الإسكندرية 5423004, Egypt
   rating: 4.4
   userRatingsTotal: 3268
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=11739669512678736795&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=11739669512678736795&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 31.2007415
   lng: 29.913197699999998
   phone: +20 3 4835519
   openingHours:
-    - 'Monday: 9:00 AM – 4:30 PM'
-    - 'Tuesday: 9:00 AM – 4:30 PM'
-    - 'Wednesday: 9:00 AM – 4:30 PM'
-    - 'Thursday: 9:00 AM – 4:30 PM'
-    - 'Friday: 9:00 AM – 4:30 PM'
-    - 'Saturday: 9:00 AM – 4:30 PM'
-    - 'Sunday: 9:00 AM – 4:30 PM'
+    - 'Monday: 9:00 AM – 5:00 PM'
+    - 'Tuesday: 9:00 AM – 5:00 PM'
+    - 'Wednesday: 9:00 AM – 5:00 PM'
+    - 'Thursday: 9:00 AM – 5:00 PM'
+    - 'Friday: 9:00 AM – 5:00 PM'
+    - 'Saturday: 9:00 AM – 5:00 PM'
+    - 'Sunday: 9:00 AM – 5:00 PM'
   busyness:
     updated: 2026-11-10T00:00:00.000Z
     weekdayQuiet:
@@ -57,6 +54,7 @@ place:
       - 13
       - 14
     venueId: ven_49363676697a367a4f776d525152394437595f4c4651584a496843
+  hoursSource: https://egymonuments.gov.eg/en/museums/alexandria-national-museum
 tags:
   - alexandria
   - museum
@@ -68,33 +66,18 @@ quickAnswer: >-
   weekends, and skip 11am–3pm on weekends, when it is busiest.
 faq:
   - q: When is the quietest time to visit the Alexandria National Museum?
-    a: >-
-      On weekdays it is usually calmest from 9am to 10am. At weekends the quiet
-      windows are 9am–11am and 3pm–4pm. Weekends from 11am to 3pm are the
-      busiest time, so avoid them if you can.
+    a: On weekdays it is usually calmest from 9am to 10am. At weekends the quiet windows are 9am–11am and 3pm–4pm. Weekends from 11am to 3pm are the busiest time, so avoid them if you can.
   - q: How long should I spend there?
-    a: >-
-      Allow 1.5 to 2 hours for all three floors. That covers the Pharaonic
-      basement, the Graeco-Roman ground floor and the Coptic, Islamic and modern
-      rooms upstairs.
+    a: Allow 1.5 to 2 hours for all three floors. That covers the Pharaonic basement, the Graeco-Roman ground floor and the Coptic, Islamic and modern rooms upstairs.
   - q: What are the opening hours?
-    a: >-
-      At the moment it is open 9am–4:30pm every day of the week. Hours can
-      change around holidays and Ramadan, so check the Ministry of Tourism and
-      Antiquities listing before you go.
+    a: 9am–5pm every day, and the ticket window closes at 4pm. During Ramadan museums in Egypt usually close earlier, so check the Ministry of Tourism and Antiquities page if you travel then.
   - q: How do I get to the museum?
-    a: >-
-      A taxi or ride-hailing app is easiest. Ask for the National Museum on
-      Tariq al-Horreya (Fouad Street), at 131 El-Shaheed Galal El-Desouky in Bab
-      Sharqi, central Alexandria.
+    a: A taxi or ride-hailing app is easiest. Ask for the National Museum on Tariq al-Horreya (Fouad Street), at 131 El-Shaheed Galal El-Desouky in Bab Sharqi, central Alexandria.
   - q: What else is nearby?
-    a: >-
-      The Roman theatre at Kom el-Dikka is a short walk away. The Bibliotheca
-      Alexandrina and the Corniche are a short taxi ride north, and Raml
-      Station's old cafés are close enough for lunch.
+    a: The Roman theatre at Kom el-Dikka is a short walk away. The Bibliotheca Alexandrina and the Corniche are a short taxi ride north, and Raml Station's old cafés are close enough for lunch.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-10'
+updatedDate: '2026-12-25'
 ---
 
 ## A palace you read from the bottom up
@@ -117,11 +100,11 @@ Upstairs the mood shifts. Coptic textiles and icons give way to Islamic coins, c
 
 ## Planning around the crowds
 
-The museum is currently open 9am–4:30pm every day this week. Hours in Egypt can change around holidays and during Ramadan, so check the Ministry of Tourism and Antiquities listing before you set out.
+The museum is open 9am–5pm every day, but the ticket window closes at 4pm. Hours in Egypt are often shorter during Ramadan, so check the Ministry of Tourism and Antiquities page if you travel then.
 
 On weekdays it is usually calmest from 9am to 10am. At weekends the quiet windows are 9am–11am and 3pm–4pm. Avoid weekends between 11am and 3pm, when school groups and families fill the narrow basement rooms.
 
-Plan on 1.5 to 2 hours. If you arrive at 3pm on a weekend, you have enough time for the basement and ground floor before closing, but the upper floor will feel rushed.
+Plan on 1.5 to 2 hours. Arriving at 3pm at the weekend still gives you enough time for all three floors. By 4pm you are too late: no more tickets are sold.
 
 ## Getting through the door
 

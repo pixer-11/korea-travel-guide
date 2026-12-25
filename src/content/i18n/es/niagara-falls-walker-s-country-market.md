@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: niagara-falls-walker-s-country-market
-srcHash: '0e3e7e340ec4'
+srcHash: '552a8b1870a8'
 title: 'Walker''s Country Market: guía de viaje de las cataratas del Niágara (4.6★)'
 description: En el 15796 de la Niagara River Parkway, en Niagara-on-the-Lake, Walker's Country Market vende fruta, bollería y sándwiches desde hace muchos años. Se llega por una carretera panorámica que bordea el río al norte de las cataratas del Niágara. Con una valoración de 4.6★ (1,828 reseñas), aquí encontrará las opiniones de los visitantes, el horario y algunos consejos.
-quickAnswer: En el 15796 de la Niagara River Parkway, en Niagara-on-the-Lake, se encuentra Walker's Country Market, una tienda de fruta, bollería y sándwiches con muchos años de historia. Para llegar basta con seguir el río hacia el norte desde las cataratas del Niágara por una carretera de gran belleza. Actualmente abre todos los días de la semana de 9am a 5pm, de modo que resulta una parada cómoda para almorzar o picar algo entre las cataratas y el casco antiguo. Si busca la mayor variedad de fruta local, vaya en verano o a principios de otoño. Si lo que le interesa es la mejor bollería, conviene ir por la mañana.
+quickAnswer: En el 15796 de la Niagara River Parkway, en Niagara-on-the-Lake, se encuentra Walker's Country Market, una tienda de fruta, bollería y sándwiches con muchos años de historia. Para llegar basta con seguir el río hacia el norte desde las cataratas del Niágara por una carretera de gran belleza. Es una tienda de temporada que cierra en invierno. Desde finales de primavera hasta el otoño resulta una parada cómoda para almorzar o picar algo entre las cataratas y el casco antiguo. Si busca la mayor variedad de fruta local, vaya en verano o a principios de otoño. Si lo que le interesa es la mejor bollería, conviene ir por la mañana.
 faq:
   - q: ¿Dónde se encuentra exactamente Walker's Country Market?
     a: Su dirección es 15796 Niagara River Pkwy, Niagara-on-the-Lake, ON. Está en la Niagara River Parkway, al norte de las cataratas del Niágara, en el tramo que va de Queenston al casco antiguo de Niagara-on-the-Lake.
   - q: ¿Cuál es el horario de apertura?
-    a: Esta semana abre de lunes a domingo, de 9am a 5pm. El horario puede variar según la temporada, así que consulte la información actualizada antes de desplazarse expresamente.
+    a: Cierra en invierno y el horario cambia con la temporada. A finales de octubre de 2026 abría todos los días de 9am a 5pm. Fuera de los meses fuertes de la fruta, llame al +1 905-468-2767 antes de desplazarse expresamente.
   - q: ¿Qué conviene comprar allí?
     a: Lo mejor es la fruta local de temporada. A principios de verano hay fresas y cerezas, más adelante melocotones y ciruelas, y en otoño peras y manzanas. También encontrará bollería, sándwiches para el almuerzo, jaleas, mermeladas y regalos gourmet.
   - q: ¿Puedo llevarme fruta del mercado a Estados Unidos?
@@ -34,11 +34,11 @@ La oferta cambia cada mes. En la región, el calendario suele ser este:
 - **De mediados a finales de verano:** melocotones, ciruelas y albaricoques
 - **De finales de verano al otoño:** peras, uvas y manzanas
 
-Fuera de la temporada de cultivo encontrará menos fruta fresca y más conservas y repostería. Pregunte en el mostrador qué es lo último que ha llegado. En una tienda de la zona frutícola, esa pregunta le llevará directamente a lo mejor del local.
+Al principio y al final de la temporada encontrará menos fruta fresca y más conservas y repostería. Pregunte en el mostrador qué es lo último que ha llegado. En una tienda de la zona frutícola, esa pregunta le llevará directamente a lo mejor del local.
 
 ## Almuerzo junto al río
 
-Gracias a los sándwiches, esta es una parada muy práctica para almorzar. Por ahora abre a las 9am y cierra a las 5pm, con el mismo horario todos los días de esta semana. Hay tiempo de sobra para comer a mediodía o para acercarse a media tarde a por algún dulce.
+Gracias a los sándwiches, esta es una parada muy práctica para almorzar. Abre por la mañana y sigue abierta por la tarde, así que hay tiempo de sobra para comer a mediodía o para acercarse a media tarde a por algún dulce.
 
 Con la bolsa en la mano puede ir hacia el sur, hasta Queenston Heights Park. Allí el Monumento a Brock se alza sobre el desfiladero y hay zonas de césped ideales para un pícnic. También puede ir hacia el norte, a los apartaderos de la Parkway junto al río, desde donde la orilla de enfrente ya pertenece al estado de Nueva York.
 
@@ -55,7 +55,7 @@ Unas cuantas costumbres le facilitarán la visita:
 - **No deje propina.** En Ontario nadie la espera cuando se compra en el mostrador de un mercado.
 - **Pague sin contacto si puede.** Las tarjetas contactless son lo habitual en todo Canadá. Si tiene dudas sobre los medios de pago aceptados, pregunte en caja.
 - **Fíjese en los carteles de precios.** La fruta de temporada se cotiza a diario, así que no intente adivinar y consulte las etiquetas de las estanterías y los carteles de los cajones.
-- **Elija bien el momento.** Si llega poco después de las 9am, lo normal es encontrar la vitrina de bollería más surtida y adelantarse al tráfico de mediodía en la Parkway. Si llega justo antes de las 5pm, la tienda estará a punto de cerrar y en las estanterías quedará poco donde elegir.
+- **Elija bien el momento.** Si llega poco después de la apertura, lo normal es encontrar la vitrina de bollería más surtida y adelantarse al tráfico de mediodía en la Parkway. A la hora del cierre queda poco donde elegir en las estanterías.
 - **Deje la fruta para el final.** Los melocotones maduros del Niágara se magullan con el calor dentro del coche. Si viaja en verano, una bolsa nevera bien merece el espacio que ocupa.
 
 Hay un error que aquí puede salirle caro. Si va a volver a Estados Unidos, tenga en cuenta que la fruta fresca puede estar restringida o ser confiscada en la frontera. Antes de cargar el coche de melocotones, revise la normativa de la Oficina de Aduanas y Protección Fronteriza de EE. UU. (US Customs and Border Protection). Como recuerdo, las mermeladas cerradas y la bollería suelen dar menos problemas.

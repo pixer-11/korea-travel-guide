@@ -55,6 +55,7 @@ faq:
 aiGenerated: true
 draft: false
 galleryAddedOn: '2026-11-14'
+updatedDate: '2026-12-25'
 ---
 
 ## Sandstone first, art second
@@ -101,7 +102,7 @@ The layout rewards patience. The centre spreads across connected warehouses on s
 A few habits help:
 
 - **Pick up a printed program or check signage near the entrance** to see which galleries and events are open that day.
-- **Come before mid-afternoon.** Current hours are 9am–5pm every day this week, and individual studios and shops can close earlier than the building.
+- **Come before mid-afternoon.** The building is open 9am–5pm every day, and individual studios and shops can close earlier.
 - **Buy directly from makers.** When artists sell from their studios or from the centre's shops, the money goes closer to the person who made the work. Card payment is standard across Hobart.
 - **Keep voices down near studios.** These are working spaces, not just display rooms.
 

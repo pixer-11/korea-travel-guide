@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: wellington-wellington-cable-car
-srcHash: '1b0a074ed32d'
+srcHash: '3332a3be472e'
 title: 'Funicular de Wellington (Wellington Cable Car): guía de viaje (4.6★)'
 description: El funicular de Wellington sale de Cable Car Lane, junto al 280 de Lambton Quay, en el centro de la ciudad, y sube hasta Kelburn en unos cinco minutos. Con 4.6★ (7,586 reseñas), reunimos aquí opiniones de visitantes, horarios y consejos.
 quickAnswer: El funicular de Wellington (Wellington Cable Car) parte de Cable Car Lane, un callejón junto al 280 de Lambton Quay, en el centro de Wellington, y en unos cinco minutos llega a Kelburn. Arriba le esperan el mirador sobre el puerto, el Museo del Funicular (Cable Car Museum) y la entrada del Jardín Botánico de Wellington. Entre semana, las horas más tranquilas van de 8am–9am y de 7pm hasta el cierre. El fin de semana conviene subir antes de las 11am o después de las 5pm para evitar la hora punta de 11am–5pm.
@@ -76,7 +76,7 @@ Una vez a bordo, siéntese o agárrese a la barra, ya que el vagón arranca y fr
 
 ## Cuándo subir según la hora del día
 
-El horario actual es de 7:30am–8pm de lunes a jueves, de 7:30am–9pm el viernes, de 8:30am–9pm el sábado y de 8:30am–7pm el domingo. Corresponde a esta semana y puede variar, por lo que conviene confirmarlo en la web oficial antes de subir a última hora.
+El horario es de 7:30am–8pm de lunes a jueves, de 7:30am–9pm el viernes, de 8:30am–9pm el sábado y de 8:30am–7pm el domingo. El horario puede variar, por lo que conviene confirmarlo en la web oficial antes de subir a última hora.
 
 Si sube temprano un día laborable, verá desde lo alto cómo despierta la ciudad antes de la avalancha de oficinistas de las 9am. En las tranquilas franjas de la tarde, en cambio, podrá contemplar desde el mirador cómo se encienden las luces del centro. Lo oscuro que esté al llegar dependerá de la estación del año.
 

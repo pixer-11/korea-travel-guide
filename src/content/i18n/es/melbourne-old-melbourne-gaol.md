@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: melbourne-old-melbourne-gaol
-srcHash: '802367f56af4'
+srcHash: '233d207bffac'
 title: 'Antigua cárcel de Melbourne (Old Melbourne Gaol): guía de viaje (4.5★)'
 description: En el 377 de Russell St, en pleno centro de Melbourne y a poca distancia de la estación Melbourne Central, se encuentra la antigua cárcel de Melbourne (Old Melbourne Gaol). Con una valoración de 4.5★ (3,835 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
 quickAnswer: La antigua cárcel de Melbourne (Old Melbourne Gaol) se encuentra en el 377 de Russell St, en el centro de la ciudad (CBD), a pocos minutos a pie de la estación Melbourne Central. Este museo penitenciario de piedra azul fue el escenario de la ejecución de Ned Kelly, ahorcado en 1880, y puede recorrerse por libre o con guía. Actualmente abre de 10am–5pm. Entre semana, la franja más tranquila es de 4pm–5pm; los fines de semana, de 10am–11am o de 3pm–5pm. Conviene evitar los fines de semana entre las 12pm y las 3pm.
@@ -48,7 +48,7 @@ Evite los fines de semana entre las 12pm y las 3pm. A esas horas las estrechas p
 
 El inconveniente es que la franja de 4pm–5pm corresponde a la última hora antes del cierre. Si va entre semana, llegue a media tarde para que esa hora final, sin prisas, coincida con el momento más tranquilo. Para ver bien el pabellón de celdas y completar la experiencia de la Watch House, cuente con unas dos horas.
 
-Esta semana la cárcel abre todos los días de 10am–5pm. El horario puede cambiar a lo largo del año y en torno a los festivos, así que conviene consultar la web oficial del National Trust antes de ir.
+La cárcel abre todos los días de 10am–5pm. El horario puede cambiar a lo largo del año y en torno a los festivos, así que conviene consultar la web oficial del National Trust antes de ir.
 
 ## Cómo llegar a Russell Street
 

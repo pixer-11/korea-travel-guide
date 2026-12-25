@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tskaltubo-magnolia
-srcHash: '0973aa5fe392'
+srcHash: '827e324d1dd0'
 title: 'Magnolia: guía de viaje de Tskaltubo (4.3★)'
 description: En la calle Zakaria Paliashvili 1 de Tskaltubo, el antiguo balneario soviético situado a pocos minutos en coche al noroeste de Kutaisi, se encuentra Magnolia, un restaurante de cocina de Europa del Este con precios moderados. Tiene una valoración de 4.3★ (845 reseñas). Aquí encontrará las opiniones de los visitantes, el horario y algunos consejos.
 quickAnswer: En la calle Zakaria Paliashvili 1 de Tskaltubo, el antiguo balneario soviético situado a pocos minutos en coche al noroeste de Kutaisi, se encuentra Magnolia, un restaurante de cocina de Europa del Este con precios moderados. Su horario actual es poco habitual. Los lunes, miércoles, viernes y domingos no cierra en todo el día, mientras que los martes, jueves y sábados abre de 11:00 a 00:00. Por eso es uno de los pocos sitios de esta tranquila localidad donde se puede cenar tarde después de visitar las cuevas o los baños, siempre que se elija bien la noche.
@@ -35,7 +35,7 @@ Conviene organizarse en función del horario, que por ahora cambia de un día a 
 
 En la práctica, una noche de viernes que se alarga hasta cenar a las dos de la madrugada es perfectamente posible. Un sábado, en cambio, no lo es, porque a medianoche se cierran las puertas. En los días de horario reducido se puede almorzar desde las 11:00 o cenar hasta bien entrada la noche.
 
-Este es el horario que muestra Google esta semana, sin garantía de que se mantenga en todas las temporadas. Los restaurantes de las localidades termales suelen ajustar sus horas según la afluencia de visitantes. Antes de contar con una comida pasada la medianoche, consulte la ficha actualizada, sobre todo si llega en un vuelo nocturno al Aeropuerto Internacional de Kutaisi.
+Los restaurantes de las localidades termales suelen ajustar sus horas según la afluencia de visitantes. Antes de contar con una comida pasada la medianoche, consulte con el restaurante, sobre todo si llega en un vuelo nocturno al Aeropuerto Internacional de Kutaisi.
 
 ## Qué buscar en la mesa
 

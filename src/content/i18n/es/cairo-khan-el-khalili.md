@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cairo-khan-el-khalili
-srcHash: '57e5f34d310c'
+srcHash: 'a398c59343c3'
 title: 'Khan el-Khalili: guía de viaje de El Cairo (4.4★)'
 description: El gran bazar de El Cairo se encuentra en el barrio de El Gamaliya, en el Cairo islámico, junto a la mezquita de Al-Hussein y frente a la mezquita de Al-Azhar. Tiene una valoración de 4.4★ (76,541 reseñas). Aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: Khan el-Khalili, el gran bazar de El Cairo, se encuentra en el barrio de El Gamaliya, dentro del Cairo islámico. Queda junto a la mezquita de Al-Hussein y al otro lado de la calle de la mezquita de Al-Azhar. Actualmente, las tiendas abren de 11am a 11pm. Los momentos más tranquilos son de 11am a 3pm entre semana y de 11am a 2pm los fines de semana. Las tardes del fin de semana, de 4pm a 10pm, son las de mayor afluencia.
@@ -60,7 +60,7 @@ Los viernes, la oración del mediodía llena los alrededores de Al-Hussein. Proc
 
 ## Cómo esquivar las aglomeraciones
 
-Según el calendario de esta semana, las tiendas abren todos los días de 11am a 11pm. El margen es amplio, pero la experiencia cambia mucho en función de la hora que elija.
+Las tiendas abren todos los días de 11am a 11pm. El margen es amplio, pero la experiencia cambia mucho en función de la hora que elija.
 
 La mayor tranquilidad se encuentra entre las 11am y las 3pm entre semana, y entre las 11am y las 2pm los fines de semana. En esas horas podrá curiosear a fondo y regatear sin una multitud empujando a su espalda.
 

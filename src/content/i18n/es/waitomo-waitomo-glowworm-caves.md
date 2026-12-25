@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: waitomo-waitomo-glowworm-caves
-srcHash: '093ea3bd2351'
+srcHash: 'a94e50bf9b8a'
 title: 'Cuevas de luciérnagas de Waitomo: guía de viaje (4.5★)'
 description: Las cuevas de luciérnagas de Waitomo (Waitomo Glowworm Caves) se encuentran en el 39 de Waitomo Village Road, en el pueblo de Waitomo, a unas tres horas en coche al sur de Auckland. Con 4.5★ (13,766 reseñas), le contamos qué opinan los visitantes, los horarios y algunos consejos.
 quickAnswer: Las cuevas de luciérnagas de Waitomo (Waitomo Glowworm Caves) están en el 39 de Waitomo Village Road, en el pueblo de Waitomo, a unas tres horas en coche al sur de Auckland. La visita guiada recorre varias salas de piedra caliza y culmina con un paseo en barca, en completo silencio, bajo un techo cubierto de luciérnagas. Conviene reservar en línea un horario concreto y elegir las primeras o las últimas horas del día para esquivar los autocares de excursiones desde Auckland. Calcule unos 45 minutos bajo tierra, más el tiempo que pase en el centro de visitantes.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Se pueden hacer fotos dentro de la cueva?
     a: No. Dentro de la cueva está prohibido hacer fotografías, porque la luz y el ruido alteran a las luciérnagas. Sí pueden tomarse fotos en el centro de visitantes y en la salida al río.
   - q: ¿Cuál es el horario de apertura?
-    a: Esta semana el recinto abre todos los días de 9am–6:30pm, aunque los horarios varían a lo largo del año y en torno a los días festivos. Consulte en la web oficial de Waitomo los horarios actualizados de las visitas y reserve su plaza en línea.
+    a: Las cuevas abren todos los días de 9am a 5pm, con visitas a lo largo de toda la jornada. Reserve su turno en línea con antelación y preséntese 30 minutos antes; quien llega tarde pierde la entrada.
   - q: ¿Qué más se puede hacer en los alrededores?
     a: La misma empresa gestiona las cuevas vecinas de Ruakuri y Aranui. En el pueblo, otras empresas independientes organizan salidas de black-water rafting. Además, el sendero gratuito de Ruakuri es un breve circuito por el bosque que pasa junto a arcos de piedra caliza.
 ---
@@ -47,7 +47,7 @@ Se trata de uno de los lugares más visitados de la Isla Norte, así que la visi
 - **Guarde la cámara.** Dentro de la cueva no se permite hacer fotografías. La luz y el ruido alteran a las luciérnagas, y el paseo en barca solo funciona si todo el mundo guarda silencio.
 - **Preste atención a los relatos del guía.** Los guías combinan la geología con la historia familiar y los nombres maoríes de la cueva. Preguntar por Tane Tinorau es siempre bienvenido.
 
-Esta semana el recinto abre todos los días de 9am–6:30pm, pero las cuevas modifican sus horarios según la temporada y en torno a los días festivos. Antes de ponerse en camino, consulte en la web oficial de Waitomo los horarios de las visitas de este mes.
+Las cuevas abren todos los días de 9am a 5pm. Preséntese en el centro de visitantes 30 minutos antes de su visita. Si pierde el turno, pierde también la entrada, así que calcule con holgura el tiempo de carretera, sobre todo si sale de Auckland esa misma mañana.
 
 ## Ruakuri, Aranui y las opciones más húmedas
 

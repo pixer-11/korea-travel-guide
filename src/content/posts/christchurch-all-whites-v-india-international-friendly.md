@@ -36,6 +36,7 @@ faq:
     a: Riverside Market, New Regent Street, the Avon River promenade, Cathedral Square and the Margaret Mahy Family Playground are all within an easy walk. Hagley Park and the Botanic Gardens are on the western edge of the central city.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-25'
 ---
 ## The fixture at a glance
 
@@ -96,7 +97,7 @@ The stadium sits in the part of the city that changed most after 2011, so the ma
 - **Riverside Market:** An indoor food hall and produce market by the Avon on Oxford Terrace, popular for a pre-match meal.
 - **New Regent Street:** A short row of pastel Spanish Mission-style buildings with small eateries. The heritage tram runs straight down the middle.
 - **The Avon River (Ōtākaro):** The riverside promenade runs through the city. Punting on the Avon is a classic Christchurch outing.
-- **Cathedral Square:** The city's historic centre, where restoration of ChristChurch Cathedral is ongoing.
+- **Cathedral Square:** The city's historic centre. ChristChurch Cathedral stands behind hoardings here, its restoration on hold since 2024.
 - **Margaret Mahy Family Playground:** A large riverside playground, handy for families with younger fans.
 - **Hagley Park and the Botanic Gardens:** On the western edge of the centre. On a clear November morning, the gardens are a pleasant place to spend a few hours.
 

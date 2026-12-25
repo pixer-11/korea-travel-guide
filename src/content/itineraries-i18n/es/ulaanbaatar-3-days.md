@@ -2,10 +2,10 @@
 lang: es
 slug: ulaanbaatar-3-days
 sourceHash: b6275a2a98f0c04a0e49c2966cd21555a69dc3de
-sourceText: 27e549f3089048f74467a2833e4e27aa6ed1f801
+sourceText: 42a09500fc3809ef7474466c3dbf5035d2ed390f
 title: 'Ulán Bator en 3 días: museos, monasterios y el Bogd Khan Uul'
 description: 'Tres días en Ulán Bator: los grandes almacenes y los museos de historia en torno a la avenida de la Paz, una mañana en el bosque del Bogd Khan Uul y los cánticos de los monjes en Gandan.'
-quickAnswer: Pase el primer día en el centro, con los Grandes Almacenes Estatales, los budas de bronce del Museo Zanabazar y el Museo Nacional Chinggis Khaan. El segundo, camine por la mañana por el bosque del Bogd Khan Uul y vuelva después a la plaza Sükhbaatar y al Museo Nacional de Mongolia. El tercer día empieza con los monjes del monasterio de Gandantegchinlen, sigue en las salas pintadas del templo de Choijin Lama y acaba en el Museo Militar de Mongolia. Evite que el segundo día caiga en lunes y el tercero en martes, porque en cada caso hay un museo que no abre.
+quickAnswer: Pase el primer día en el centro, con los Grandes Almacenes Estatales, los budas de bronce del Museo Zanabazar y el Museo Nacional Chinggis Khaan. El segundo, camine por la mañana por el bosque del Bogd Khan Uul y vuelva después a la plaza Sükhbaatar y al Museo Nacional de Mongolia. El tercer día empieza con los monjes del monasterio de Gandantegchinlen, sigue en las salas pintadas del templo de Choijin Lama y acaba en el Museo Militar de Mongolia. No empiece en domingo, porque el Museo Nacional descansa los lunes y el Militar, los martes. De mediados de septiembre a mediados de mayo tampoco empiece en martes, porque ese día no abre el Museo Chinggis Khaan.
 faq:
   - q: ¿Cómo me muevo entre las paradas?
     a: Por el centro, a pie. Los grandes almacenes, el Museo Zanabazar, el Museo Chinggis Khaan, la plaza Sükhbaatar y el Museo Nacional están a pocos minutos unos de otros, y con tanto tráfico se suele llegar antes andando. Tome un taxi para ir al Bogd Khan Uul, a Gandan y al Museo Militar. La ciudad no tiene metro, y con una aplicación como UBCab se ahorra el regateo.

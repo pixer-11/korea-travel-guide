@@ -51,6 +51,7 @@ faq:
     a: "The Ollantaytambo archaeological site and its terraces, the Pinkuylluna storehouses on the opposite hillside, the Inca-era street grid north of the plaza, and the railway station by the Urubamba River."
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-25'
 ---
 
 ## A cacao stop between the stones
@@ -82,7 +83,7 @@ The chocolate shop slots in well as a last stop before your train. It also works
 
 Check what day it is before you walk over. Currently it opens 9am–6pm Monday, Tuesday and Thursday through Sunday, and it is **closed on Wednesdays**. If your Sacred Valley day lands on a Wednesday, plan to visit a ChocoMuseo branch in Cusco instead.
 
-These are the hours Google shows this week. Small shops change their schedules around holidays and the low season, so check again close to your visit. A 6pm close also means a late-evening train leaves you no time to shop after dinner: go in the afternoon.
+Small shops change their schedules around holidays and the low season, so check again close to your visit. A 6pm close also means a late-evening train leaves you no time to shop after dinner: go in the afternoon.
 
 ## Buying chocolate without the fuss
 

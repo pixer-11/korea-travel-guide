@@ -1,6 +1,6 @@
 ---
 title: "Ma Famille: Astana Travel Guide (4.6★)"
-description: "Ma Famille is a well-rated, mid-range coffee shop at Kenesary St 30 in Astana's older right-bank centre, currently open 9am–10pm every day of this week."
+description: Ma Famille is a well-rated, mid-range coffee shop at Kenesary St 30 in Astana's older right-bank centre, open 9am–10pm every day.
 country: "Kazakhstan"
 region: "Astana"
 category: "trendy"
@@ -62,20 +62,21 @@ place:
 tags:
   - "astana"
   - "trendy cafe"
-quickAnswer: "Ma Famille is a well-rated, mid-range coffee shop at Kenesary St 30 in Astana's older right-bank centre, currently open 9am–10pm every day of this week. It's calmest on weekdays between 9am and 1pm or 9pm and 10pm; at weekends, come at 9am–10am, because from 10am to 9pm is when it's busiest."
+quickAnswer: Ma Famille is a well-rated, mid-range coffee shop at Kenesary St 30 in Astana's older right-bank centre, open 9am–10pm every day. It's calmest on weekdays between 9am and 1pm or 9pm and 10pm; at weekends, come at 9am–10am, because from 10am to 9pm is when it's busiest.
 faq:
-  - q: "When is the quietest time to visit Ma Famille?"
-    a: "On weekdays it's calmest 9am–1pm and 9pm–10pm. On weekends only 9am–10am is quiet; from 10am to 9pm it's typically busiest."
-  - q: "What are Ma Famille's opening hours?"
-    a: "This week it is open 9am–10pm every day. Hours can change, so check the current listing before you go."
-  - q: "Where is Ma Famille in Astana?"
-    a: "At Kenesary St 30, on the right bank of the Ishim in the city's older centre. Tell a Yandex Go driver \"Kenesary 30\"."
-  - q: "How do I pay at Ma Famille?"
-    a: "Cards are standard in Astana and many locals pay by Kaspi QR. Carry a little tenge as a backup. Current prices are on the menu."
-  - q: "How long should I spend there?"
-    a: "Around 45 minutes to an hour for coffee and food. Longer on a quiet weekday morning if you're working or catching up."
+  - q: When is the quietest time to visit Ma Famille?
+    a: On weekdays it's calmest 9am–1pm and 9pm–10pm. On weekends only 9am–10am is quiet; from 10am to 9pm it's typically busiest.
+  - q: What are Ma Famille's opening hours?
+    a: It's open 9am–10pm every day. Hours can change, so check the current listing before you go.
+  - q: Where is Ma Famille in Astana?
+    a: At Kenesary St 30, on the right bank of the Ishim in the city's older centre. Tell a Yandex Go driver "Kenesary 30".
+  - q: How do I pay at Ma Famille?
+    a: Cards are standard in Astana and many locals pay by Kaspi QR. Carry a little tenge as a backup. Current prices are on the menu.
+  - q: How long should I spend there?
+    a: Around 45 minutes to an hour for coffee and food. Longer on a quiet weekday morning if you're working or catching up.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-25'
 ---
 
 ## A French name on Kenesary Street

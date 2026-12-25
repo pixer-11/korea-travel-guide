@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: victoria-fan-tan-alley
-srcHash: '9a051c431f75'
+srcHash: 'f63e89cda995'
 title: 'Fan Tan Alley: guía de viaje de Victoria (4.5★)'
 description: En pleno barrio chino de Victoria, el callejón de ladrillo Fan Tan Alley une Fisgard Street con Pandora Avenue y tiene fama de ser la calle más estrecha de Canadá. Con una valoración de 4.5★ (218 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
 quickAnswer: Entre muros de ladrillo, en pleno barrio chino de Victoria, Fan Tan Alley une Fisgard Street con Pandora Avenue y suele considerarse la calle más estrecha de Canadá. Recorrerlo lleva apenas dos minutos, aunque conviene reservar entre 20 y 30 para curiosear en las pequeñas tiendas encajadas en sus paredes. Según el horario publicado actualmente, abre de 8am a 8pm, salvo los miércoles, cuando lo hace a las 10am.
@@ -60,6 +60,6 @@ Al salir por el extremo de Pandora, Market Square queda a un corto paseo. Se tra
 
 ## Cuándo ir
 
-El horario publicado es de 8am a 8pm los lunes, los martes y de jueves a domingo; los miércoles abre más tarde, a las 10am. Es el horario que muestra Google esta semana y podría variar según la temporada, de modo que conviene comprobarlo si piensa ir muy temprano o muy tarde. Dentro de esa franja, cada tienda tiene su propio horario.
+El horario es de 8am a 8pm los lunes, los martes y de jueves a domingo; los miércoles abre más tarde, a las 10am. Podría variar según la temporada, de modo que conviene comprobarlo si piensa ir muy temprano o muy tarde. Dentro de esa franja, cada tienda tiene su propio horario.
 
 No necesitará mucho tiempo. Con diez minutos le basta para ir y volver, y en media hora podrá mirar las tiendas con calma. Una buena opción es media mañana, cuando ya han abierto los comercios y los excursionistas llegados del puerto todavía no han llenado el barrio chino. El centro de Victoria es tan compacto que resulta fácil incluir esta visita en cualquier jornada a pie, sin necesidad de coche. Los autobuses urbanos que circulan por Douglas Street paran a un par de manzanas.

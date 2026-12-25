@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: salta-san-bernardo-s-hill
-srcHash: '7534fb9bb2e2'
+srcHash: '476d50aedc7b'
 title: 'Cerro San Bernardo: guía de viaje de Salta (4.7★)'
 description: 'El Cerro San Bernardo se alza de golpe en el este de Salta. A su mirador de la cumbre se sube en teleférico desde el Parque San Martín o por una larga escalinata de piedra que nace detrás del Monumento a Güemes. 4.7★ (53,283 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: 'El Cerro San Bernardo se alza de golpe en el este de Salta. A su mirador de la cumbre se llega en teleférico desde el Parque San Martín o a pie, por una larga escalinata de piedra que nace detrás del Monumento a Güemes. Conviene reservar entre 2 y 3 horas: subida, una hora arriba y bajada a pie. El horario publicado actualmente es de 9:00 AM a 7:00 PM todos los días, aunque varía a lo largo del año, así que consulte antes el del teleférico.'
@@ -50,7 +50,7 @@ Dedique a la cumbre al menos una hora y recorra todo el contorno de los miradore
 
 ## Cuándo ir para aprovechar la luz
 
-Según la información actual, el cerro abre de 9:00 AM a 7:00 PM todos los días de esta semana. El horario del teleférico y de la cumbre puede variar con la temporada, así que confírmelo en el sitio oficial de turismo o en la estación base antes de organizarse en torno a una hora concreta.
+El cerro abre de 9:00 AM a 7:00 PM todos los días. El horario del teleférico y de la cumbre puede variar con la temporada, así que confírmelo en el sitio oficial de turismo o en la estación base antes de organizarse en torno a una hora concreta.
 
 Es uno de los lugares más visitados de Salta y se llena de forma previsible. Llegar cerca de la apertura suele permitir adelantarse a los grupos organizados, que aparecen después del desayuno. A última hora de la tarde la luz cae más cálida sobre los tejados, aunque conviene dejar margen suficiente para bajar a pie antes de que cierren.
 

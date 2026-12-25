@@ -24,63 +24,40 @@ gallery:
 place:
   id: ChIJnY8moFcnbG0R-r9L-pPgEPo
   name: Pohutu Geyser
-  address: '20 Hemo Road, Rotorua 3010, New Zealand'
+  address: 20 Hemo Road, Rotorua 3010, New Zealand
   rating: 4.6
   userRatingsTotal: 1261
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=18019149035273437178&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=18019149035273437178&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: -38.163513099999996
   lng: 176.25402549999998
   openingHours:
-    - 'Monday: 9:00 AM – 4:00 PM'
-    - 'Tuesday: 9:00 AM – 4:00 PM'
-    - 'Wednesday: 9:00 AM – 4:00 PM'
-    - 'Thursday: 9:00 AM – 4:00 PM'
-    - 'Friday: 9:00 AM – 4:00 PM'
-    - 'Saturday: 9:00 AM – 4:00 PM'
-    - 'Sunday: 9:00 AM – 4:00 PM'
+    - 'Monday: 8:45 AM – 5:00 PM'
+    - 'Tuesday: 8:45 AM – 5:00 PM'
+    - 'Wednesday: 8:45 AM – 5:00 PM'
+    - 'Thursday: 8:45 AM – 5:00 PM'
+    - 'Friday: 8:45 AM – 5:00 PM'
+    - 'Saturday: 8:45 AM – 5:00 PM'
+    - 'Sunday: 8:45 AM – 5:00 PM'
+  hoursSource: https://www.tepuia.com/faqs/
 tags:
   - rotorua
   - Te Puia
-quickAnswer: >-
-  Pohutu Geyser sits inside Te Puia at 20 Hemo Road in Rotorua's Whakarewarewa
-  geothermal valley, about 3km south of the city centre. It's New Zealand's
-  largest geyser and erupts many times a day, so plan on at least an hour on the
-  viewing decks and you'll almost always see it go. Hours currently run 9am–4pm,
-  but they change through the year, so check Te Puia's official site for this
-  month's times.
+quickAnswer: Pohutu Geyser sits inside Te Puia at 20 Hemo Road in Rotorua's Whakarewarewa geothermal valley, about 3km south of the city centre. It's New Zealand's largest geyser and erupts many times a day, so plan on at least an hour on the viewing decks and you'll almost always see it go. Te Puia is open 8:45am–5pm every day, and the last guided tour leaves at 4pm.
 faq:
   - q: How often does Pohutu Geyser erupt?
-    a: >-
-      Many times a day, but not to a fixed schedule. If the Prince of Wales'
-      Feathers geyser next to it starts to build, Pohutu often follows soon
-      after. An hour on the viewing decks usually gives you a good chance of
-      seeing it.
+    a: Up to 20 times a day, but not to a fixed schedule. If the Prince of Wales' Feathers geyser next to it starts to build, Pohutu often follows soon after. An hour on the viewing decks usually gives you a good chance of seeing it.
   - q: How do I get to Pohutu Geyser from central Rotorua?
-    a: >-
-      Pohutu is inside Te Puia at 20 Hemo Road, about 3km south of the city
-      centre. It's a short drive down Fenton Street, with parking at the
-      entrance, or a flat walk of around 40 minutes. You enter through Te Puia's
-      gate.
+    a: Pohutu is inside Te Puia at 20 Hemo Road, about 3km south of the city centre. It's a short drive down Fenton Street, with parking at the entrance, or a flat walk of around 40 minutes. You enter through Te Puia's gate.
   - q: What are the opening hours?
-    a: >-
-      Right now Te Puia shows 9am–4pm every day. Hours change through the year
-      and there are separate evening experiences, so check Te Puia's official
-      site for this month's times.
+    a: Te Puia is open 8:45am–5pm every day, and the last guided tour of the day leaves at 4pm. The evening experiences with dinner are separate and need their own booking.
   - q: How long should I spend there?
-    a: >-
-      Allow an hour if you only want to see the geyser. Allow two to three hours
-      to also walk the mud pools and terraces, see the kiwi house, and watch the
-      carvers and weavers at the New Zealand Māori Arts and Crafts Institute.
+    a: Allow an hour if you only want to see the geyser. Allow two to three hours to also walk the mud pools and terraces, see the kiwi house, and watch the carvers and weavers at the New Zealand Māori Arts and Crafts Institute.
   - q: What else is nearby?
-    a: >-
-      Whakarewarewa: The Living Māori Village sits across the valley, and the
-      Redwoods Whakarewarewa Forest is a few minutes east. Kuirau Park and Lake
-      Rotorua are back toward the city centre.
+    a: 'Whakarewarewa: The Living Māori Village sits across the valley, and the Redwoods Whakarewarewa Forest is a few minutes east. Kuirau Park and Lake Rotorua are back toward the city centre.'
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-12'
+updatedDate: '2026-12-25'
 ---
 
 Steam is the constant here. It drifts off the silica terraces of the Whakarewarewa valley in sheets, and the ground under the boardwalk is pale, crusted and warm. Then, with very little warning, a column of boiling water climbs out of a vent in the rock and keeps climbing.
@@ -131,15 +108,15 @@ The geyser can't be booked and won't erupt on cue, so the winning move is to be 
 - **Watch the Feathers.** Keep half an eye on the Prince of Wales' Feathers geyser. When it starts building, people tend to drift toward the railings.
 - **Stay on the marked paths.** The crust beside the boardwalk can be thin over boiling water. The barriers mark the edge of safe ground.
 - **Treat it as Māori land.** The valley is Te Arawa land. If you're welcomed onto the marae area or join a guided walk, follow the guide's lead on where to stand and when to take photos.
-- **Ask about guided walks** at the entrance. Te Puia's guides know the valley's stories and can point out features you'd walk straight past.
+- **Join the guided tour.** It is included in daytime admission and takes about 90 minutes. Te Puia's guides know the valley's stories and point out features you'd walk straight past. The last one leaves at 4pm.
 
 A simple "kia ora" to staff costs nothing. In a place run around Māori culture, people notice it.
 
 ## Timing your visit around the light
 
-Hours currently run 9am–4pm every day this week. The hours shift with the season, though, and Te Puia also runs evening experiences, so the official site is the place to check before you go.
+Te Puia is open 8:45am–5pm every day, with the last guided tour at 4pm. After that the evening programme takes over: cultural performance and a hāngī dinner, with sittings at 5:30pm and 7:15pm that you book separately.
 
-Because the doors open at 9am, the first hour is your best chance of catching the morning's big steam plumes. Arriving right at opening usually also beats the tour coaches that run day trips into Rotorua. Leave yourself plenty of time before the listed closing: an unhurried hour on the decks is what gives you the best odds of an eruption.
+The doors open at 8:45am, and the first hour is your best chance of catching the morning's big steam plumes. Arriving right at opening usually also beats the tour coaches that run day trips into Rotorua. If you come in the afternoon, leave yourself plenty of time before the 5pm closing: an unhurried hour on the decks is what gives you the best odds of an eruption.
 
 Rain doesn't stop the geyser. It does make the silica paths slippery, so wear shoes with real grip.
 

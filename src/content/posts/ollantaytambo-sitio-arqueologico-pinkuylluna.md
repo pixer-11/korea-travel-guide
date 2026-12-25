@@ -77,7 +77,7 @@ faq:
       plaza, and the train station for Machu Picchu is a short walk away.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-24'
+updatedDate: '2026-12-25'
 ---
 
 ## Storehouses Hanging Over the Rooftops
@@ -119,7 +119,7 @@ From the fortress side, many people point out a rock formation on Pinkuylluna th
 
 ## Climbing Pinkuylluna the Sensible Way
 
-Good timing matters more than fitness here. At the moment the site opens 7:30am–4:30pm every day this week, though archaeological sites in the Sacred Valley can change hours with the season. Check at the gate or locally before you plan around it.
+Good timing matters more than fitness here. The site opens 7:30am–4:30pm every day, though archaeological sites in the Sacred Valley can change hours with the season. Check at the gate or locally before you plan around it.
 
 - **Go early if you can.** Starting soon after opening gives you cooler air and softer light on the fortress across the valley.
 - **Don't leave it late.** Starting after about 3:30pm leaves little time before the gate closes.

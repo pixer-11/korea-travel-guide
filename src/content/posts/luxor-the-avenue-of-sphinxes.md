@@ -80,7 +80,7 @@ faq:
       the Kings, is a short walk from Luxor Temple.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-12'
+updatedDate: '2026-12-25'
 ---
 
 ## A processional road between two temples
@@ -103,7 +103,7 @@ To walk the whole length at a steady pace, allow 40–60 minutes. With stops for
 
 ## Timing the walk
 
-The shade runs out quickly. There are very few trees along the avenue, and Luxor heat is severe from late spring through early autumn. Google currently lists it as open 6:00 AM to 5:00 PM every day this week. Heritage sites in Egypt change their hours with the season, so confirm at the gate or on the official Egyptian antiquities channels.
+The shade runs out quickly. There are very few trees along the avenue, and Luxor heat is severe from late spring through early autumn. It's open 6:00 AM to 5:00 PM every day. Heritage sites in Egypt change their hours with the season, so confirm at the gate or on the official Egyptian antiquities channels.
 
 An early start pays off twice: cooler air and low, raking light across the sphinx faces. Many visitors only see the avenue from inside Luxor Temple's forecourt. That leaves the middle stretch comparatively quiet, which makes it a good place to slow down between the two big temple complexes.
 

@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: borjomi-borjomi-plato-cafe-bar
-srcHash: '47f082b58874'
+srcHash: '0339a7f9d916'
 title: 'Borjomi Plato Cafe&Bar: guía de viaje (4.4★)'
 description: En Borjomi, la ciudad balneario georgiana famosa por su agua mineral, Borjomi Plato Cafe&Bar ofrece bar y parrilla a precios moderados. Con 4.4★ (190 reseñas), repasamos qué opinan los visitantes, el horario y algunos consejos.
-quickAnswer: Borjomi Plato Cafe&Bar es un bar con parrilla de precio medio situado en Borjomi, la ciudad balneario de Georgia conocida por su agua mineral. Esta semana abre todos los días de 10am a 10pm. Según las previsiones, la franja de mayor afluencia son las noches del fin de semana, de 7pm a 9pm. Si almuerza tarde o cena temprano, conseguirá mesa con menos espera.
+quickAnswer: Borjomi Plato Cafe&Bar es un bar con parrilla de precio medio situado en Borjomi, la ciudad balneario de Georgia conocida por su agua mineral. Abre todos los días de 10am a 10pm. Según las previsiones, la franja de mayor afluencia son las noches del fin de semana, de 7pm a 9pm. Si almuerza tarde o cena temprano, conseguirá mesa con menos espera.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar Borjomi Plato Cafe&Bar?
     a: Según la previsión, la franja más concurrida son las noches del fin de semana de 7pm a 9pm, así que es mejor evitarla. Un almuerzo tardío, una cena de fin de semana antes de las 7pm o una visita entre semana le permitirán esquivar el pico. Actualmente abre a las 10am.
   - q: ¿Cuál es el horario de apertura?
-    a: Esta semana figura abierto todos los días, de lunes a domingo, de 10am a 10pm. Los horarios pueden cambiar, así que consulte la ficha de Google antes de desplazarse expresamente.
+    a: Abre todos los días, de lunes a domingo, de 10am a 10pm. Los horarios pueden cambiar, así que consulte la ficha de Google antes de desplazarse expresamente.
   - q: ¿Dónde se encuentra exactamente? ¿Está arriba, en la meseta?
     a: «Plato» es el nombre local de la meseta que domina Borjomi, a la que se sube en teleférico desde las inmediaciones del Parque Central, pero la dirección registrada solo indica Borjomi. Compruebe la ubicación en el mapa antes de salir para no subir en teleférico cuando las mesas están abajo, en la ciudad, o al revés.
   - q: ¿Cómo se llega a Borjomi desde Tiflis?
@@ -32,7 +32,7 @@ Aunque el nombre alude a esa meseta, la dirección registrada solo indica «Borj
 
 ## Cuándo se llenan las mesas
 
-Según el horario de esta semana, el local abre a las 10am y cierra a las 10pm los siete días. Una jornada tan larga y regular deja margen para elegir.
+El local abre a las 10am y cierra a las 10pm los siete días. Una jornada tan larga y regular deja margen para elegir.
 
 El momento que conviene evitar es la noche del fin de semana. La previsión de BestTime sitúa la franja de mayor afluencia los sábados y domingos entre las 7pm y las 9pm, cuando los excursionistas llegados de Tiflis y los huéspedes de los balnearios quieren cenar a la vez. Quien llegue entonces deberá esperar o compartir el comedor con mucha gente.
 

@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: alexandria-montaza-palace
-srcHash: '526b85f5c472'
+srcHash: 'c9c41065e73b'
 title: 'Palacio de Montaza: guía de viaje de Alejandría (4.5★)'
 description: En el barrio de Montaza, al final de la Corniche de Alejandría por el este, se alza el Palacio de Montaza. Con 4.5★ (19,147 reseñas), le contamos qué opinan los visitantes, sus horarios y algunos consejos.
-quickAnswer: En el barrio de Montaza, justo donde termina la Corniche de Alejandría por el este, se encuentra el Palacio de Montaza. El edificio solo puede contemplarse desde fuera. Lo que de verdad merece la visita son sus extensos jardines junto al mar, sus calas y su puente. Calcule entre dos y tres horas. Por ahora las puertas abren a las 8 a. m. y cierran a medianoche, y esta semana el viernes figura como abierto las 24 horas. Como el horario del parque varía a lo largo del año, conviene comprobarlo si piensa ir tarde.
+quickAnswer: En el barrio de Montaza, justo donde termina la Corniche de Alejandría por el este, se encuentra el Palacio de Montaza. El edificio solo puede contemplarse desde fuera. Lo que de verdad merece la visita son sus extensos jardines junto al mar, sus calas y su puente. Calcule entre dos y tres horas. Las puertas abren a las 8 a. m. y cierran a medianoche, y los viernes permanecen abiertas las 24 horas. Como el horario del parque varía a lo largo del año, conviene comprobarlo si piensa ir tarde.
 faq:
   - q: ¿Se puede entrar en el Palacio de Montaza?
     a: Por lo general, no. El Haramlik se contempla desde el exterior. La visita gira en torno a los jardines, la bahía y las playas, además del puente que conduce al islote.
   - q: ¿Cómo se llega al Palacio de Montaza desde el centro de Alejandría?
     a: Lo más cómodo es ir en taxi o en un coche de VTC hacia el este por la Corniche (El-Gaish Road) hasta el barrio de Montaza, que está en el extremo oriental del paseo marítimo. Pida que le lleven al «Qasr el-Montaza» e indique por qué puerta quiere entrar. Los microbuses de la Corniche salen más baratos.
   - q: ¿Cuál es el horario de apertura?
-    a: Por ahora abre de sábado a jueves de 8 a. m. a medianoche, y esta semana el viernes figura como abierto las 24 horas. El horario del parque cambia según la temporada y en los días festivos. Si piensa ir tarde, confírmelo antes.
+    a: Abre de sábado a jueves de 8 a. m. a medianoche, y los viernes, las 24 horas. El horario del parque cambia según la temporada y en los días festivos. Si piensa ir tarde, confírmelo antes.
   - q: ¿Cuándo hay más gente?
     a: Los días de mayor afluencia son el viernes y el sábado, que forman el fin de semana en Egipto. También se llena en las noches de verano, cuando las familias salen al bajar el calor. Las mañanas entre semana suelen ser la opción más tranquila.
   - q: ¿Cuánto tiempo conviene dedicarle?
@@ -69,7 +69,7 @@ Recoja bien los restos de su pícnic y no pise el césped acordonado, porque los
 
 ## Noches en el césped
 
-Montaza cierra excepcionalmente tarde. Según el horario publicado esta semana, las puertas abren a las 8 a. m. y cierran a medianoche, y el viernes figura como abierto las 24 horas. Tómelo como el horario actual y no como algo fijo, ya que los parques modifican sus horarios según la temporada y en los días festivos.
+Montaza cierra excepcionalmente tarde. Las puertas abren a las 8 a. m. y cierran a medianoche, y los viernes permanecen abiertas las 24 horas. Los parques modifican sus horarios según la temporada y en los días festivos.
 
 Las largas veladas marcan el modo en que los alejandrinos disfrutan del lugar. En verano, en cuanto baja el calor, el césped y el malecón se llenan de familias que se quedan durante horas. Si busca tranquilidad, venga por la mañana. Si prefiere ver el parque en su momento más animado, venga al caer la tarde.
 

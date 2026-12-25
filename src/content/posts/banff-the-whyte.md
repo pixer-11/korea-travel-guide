@@ -20,26 +20,26 @@ gallery:
     license: "wikimedia"
     source: "https://commons.wikimedia.org/wiki/File:Whyte_Museum_of_the_Canadian_Rockies.JPG"
 place:
-  id: "ChIJadzLf0bKcFMR9XLTxGWitO4"
-  name: "The Whyte"
-  address: "111 Bear St, Banff, AB T1L 1A3, Canada"
+  id: ChIJadzLf0bKcFMR9XLTxGWitO4
+  name: The Whyte
+  address: 111 Bear St, Banff, AB T1L 1A3, Canada
   rating: 4.4
   userRatingsTotal: 605
-  googleMapsUrl: "https://maps.google.com/?cid=17200551434812355317&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=17200551434812355317&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 51.17518820000001
   lng: -115.5732864
-  phone: "+1 403-762-2291"
+  phone: +1 403-762-2291
   openingHours:
-    - "Monday: 10:00 AM – 5:00 PM"
-    - "Tuesday: 10:00 AM – 5:00 PM"
-    - "Wednesday: 10:00 AM – 5:00 PM"
-    - "Thursday: 10:00 AM – 5:00 PM"
-    - "Friday: 10:00 AM – 5:00 PM"
-    - "Saturday: 10:00 AM – 5:00 PM"
-    - "Sunday: 10:00 AM – 5:00 PM"
+    - 'Monday: 10:00 AM – 5:00 PM'
+    - 'Tuesday: 10:00 AM – 5:00 PM'
+    - 'Wednesday: 10:00 AM – 5:00 PM'
+    - 'Thursday: 10:00 AM – 5:00 PM'
+    - 'Friday: 10:00 AM – 5:00 PM'
+    - 'Saturday: 10:00 AM – 5:00 PM'
+    - 'Sunday: 10:00 AM – 5:00 PM'
   busyness:
-    updated: 2026-10-23
+    updated: 2026-10-23T00:00:00.000Z
     weekdayQuiet:
       - 10
       - 11
@@ -51,7 +51,8 @@ place:
       - 14
       - 15
       - 16
-    venueId: "ven_344f7469574778544c5839524d46634b6230664c7a64614a496843"
+    venueId: ven_344f7469574778544c5839524d46634b6230664c7a64614a496843
+  hoursSource: https://www.whyte.org/visit
 tags:
   - "banff"
   - "museum"
@@ -69,6 +70,7 @@ faq:
     a: "The Bow River paths and the Bow River Bridge are a short walk south. Across the river are the Cascade of Time Garden and, a bit farther, the Cave and Basin National Historic Site. Banff Avenue's shops and restaurants are one block east."
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-25'
 ---
 
 ## Two painters and a block off Banff Avenue
@@ -106,7 +108,7 @@ Timing matters more here than the museum's size suggests. Banff town fills fast 
 
 On weekdays it's calmest from 10am to 12pm. On weekends the quiet window is short, just 10am to 11am. Try not to arrive between 12pm and 5pm on a Saturday or Sunday; that's when the galleries are busiest and tour spots go first.
 
-At the moment, the museum is open 10am to 5pm every day of the week. Museum hours in Banff shift through the year and around holidays, so check the official site for this month's schedule. Plan for 1.5 to 2 hours if you're doing the galleries and a heritage home tour. An hour covers the galleries alone.
+The museum is open 10am to 5pm every day except 24–26 December, New Year's Day and 30 September. Plan for 1.5 to 2 hours if you're doing the galleries and a heritage home tour. An hour covers the galleries alone.
 
 ## Getting to Bear Street
 

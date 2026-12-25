@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: luxor-valley-of-the-queens
-srcHash: '4fb4637c7a1c'
+srcHash: 'e961cde83dec'
 title: 'Valle de las Reinas: guía de viaje de Luxor (4.5★)'
 description: 'En la orilla occidental de Luxor, a poca distancia en coche de los Colosos de Memnón, se encuentra el Valle de las Reinas, que cierra por el sur la necrópolis tebana. Valoración de 4.5★ (2,414 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: 'En la orilla occidental de Luxor, a poca distancia en coche de los Colosos de Memnón, se encuentra el Valle de las Reinas, que cierra por el sur la necrópolis tebana. Alberga unas 90 tumbas de esposas reales y príncipes. La joya del conjunto es la tumba de Nefertari, para la que se necesita una entrada aparte. Conviene madrugar: actualmente abre a las 6am, y una visita matinal de 1.5–2 horas le ahorrará el calor de la tarde.'
@@ -71,7 +71,7 @@ Los precios cambian; las tarifas vigentes figuran en la taquilla y en la web ofi
 
 ## Cómo combatir el calor del uadi
 
-En el valle abierto apenas hay sombra, y la caliza devuelve el reflejo del sol. Por ahora abre a las 6am y cierra a las 5pm todos los días de esta semana. Sin embargo, los horarios de la orilla occidental varían a lo largo del año, por lo que conviene confirmar los de este mes en la web oficial antes de salir.
+En el valle abierto apenas hay sombra, y la caliza devuelve el reflejo del sol. Abre a las 6am y cierra a las 5pm todos los días. Sin embargo, los horarios de la orilla occidental varían a lo largo del año, por lo que conviene confirmar los de este mes en la web oficial antes de salir.
 
 Si llega cerca de la hora de apertura, el aire estará más fresco mientras camina de una tumba a otra. Los grupos organizados suelen visitar primero el Valle de los Reyes y llegan al de las Reinas a media mañana, de modo que madrugar casi siempre le permitirá adelantarse. Calcule entre 1.5 y 2 horas, y algo más si añade a Nefertari.
 

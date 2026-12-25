@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: taupo-craters-of-the-moon
-srcHash: 'd2b39dc69e11'
+srcHash: '580f67862fd1'
 title: 'Craters of the Moon: guía de viaje de Taupō (4.3★)'
 description: En Wairakei, a pocos minutos en coche al norte de Taupō y junto a la State Highway 1, se encuentra Craters of the Moon, un paseo geotérmico cuyas pasarelas rodean fumarolas y cráteres burbujeantes. Con una valoración de 4.3★ (3,733 reseñas), le contamos qué opinan los visitantes, cuál es el horario y qué conviene saber.
-quickAnswer: A pocos minutos en coche al norte de Taupō, junto a la State Highway 1, Craters of the Moon ofrece en Wairakei un paseo geotérmico por pasarelas que rodean fumarolas y cráteres burbujeantes. Para completar el circuito conviene reservar entre 45 minutos y una hora. Actualmente abre de 9:30am–4pm, aunque el horario puede variar según la temporada, así que consulte la web oficial antes de ir.
+quickAnswer: A pocos minutos en coche al norte de Taupō, junto a la State Highway 1, Craters of the Moon ofrece en Wairakei un paseo geotérmico por pasarelas que rodean fumarolas y cráteres burbujeantes. Para completar el circuito conviene reservar entre 45 minutos y una hora. Abre de 9:30am a 5pm todos los días salvo el de Navidad, con última entrada a las 4pm.
 faq:
   - q: ¿Cómo se llega a Craters of the Moon desde Taupō?
     a: En coche, por la State Highway 1 en dirección norte, hasta girar por Karapiti Road en Wairakei. Desde la ciudad se tarda unos 10 minutos y en la entrada hay aparcamiento. No hay ningún autobús público que llegue hasta allí.
   - q: ¿Cuánto dura el paseo?
     a: El circuito principal se recorre en un tiempo de entre 45 minutos y una hora. El desvío al mirador superior suma unos 20 minutos.
   - q: ¿Cuál es el horario de apertura?
-    a: Actualmente abre todos los días de 9:30am–4pm. Como el horario puede cambiar a lo largo del año, consulte la web oficial y procure llegar hacia las 3pm para poder terminar el circuito.
+    a: Abre de 9:30am a 5pm todos los días salvo el de Navidad. La última entrada es a las 4pm en punto; si quiere subir también al mirador, llegue hacia las 3:30pm.
   - q: ¿Cuándo se ve mejor el vapor?
     a: En las mañanas frescas, en invierno y después de llover. Con el aire frío, las columnas de vapor son más densas y blancas que en una calurosa tarde de verano.
   - q: ¿Qué más se puede ver en los alrededores?
@@ -38,8 +38,8 @@ No abandone nunca la pasarela. La costra de tierra que la bordea es muy fina, y 
 
 El vapor luce más con el aire fresco. Una mañana fría o una tarde de invierno regalan densas columnas blancas. En un caluroso día de verano las fumarolas parecen más tenues, aunque su actividad sea la misma. La lluvia no impide el paseo y a menudo espesa el vapor.
 
-- **Horario:** según el calendario de esta semana, abre todos los días de 9:30am–4pm. Como puede cambiar a lo largo del año, confírmelo en la web oficial.
-- **Última entrada:** para recorrer el circuito completo antes del cierre, procure llegar hacia las 3pm.
+- **Horario:** de 9:30am a 5pm todos los días salvo el de Navidad.
+- **Última entrada:** a las 4pm, sin excepciones. A esa hora aún da tiempo a hacer el circuito principal; si quiere añadir el mirador, llegue hacia las 3:30pm.
 - **Afluencia:** al tratarse de una parada muy conocida en la ruta por Taupō, quien llega poco después de la apertura suele encontrar menos gente en la estrecha pasarela.
 - **Tarifas:** se pagan en la taquilla de la entrada, donde están expuestos los precios vigentes.
 

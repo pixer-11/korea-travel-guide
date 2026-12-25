@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: wellington-museum-of-new-zealand-te-papa-tongarewa
-srcHash: '41448fcc19c2'
+srcHash: '639439e5824a'
 title: 'Museo de Nueva Zelanda Te Papa Tongarewa: guía de viaje de Wellington'
 description: En pleno paseo marítimo de Wellington, en el 55 de Cable Street (Te Aro), se encuentra el Museo de Nueva Zelanda Te Papa Tongarewa, a unos 15 minutos a pie y sin cuestas desde la estación de ferrocarril. Con una valoración de 4.7★ (26,440 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
 quickAnswer: En pleno paseo marítimo de Wellington, en el 55 de Cable Street (Te Aro), se alza el Museo de Nueva Zelanda Te Papa Tongarewa. Desde la estación de ferrocarril de Wellington (Wellington Railway Station) se llega en unos 15 minutos a pie por terreno llano. Actualmente abre de 10am–6pm. Reserve entre tres y cuatro horas para ver el calamar colosal, el marae Rongomaraeroa y las galerías de Toi Art, y consulte en la web oficial el horario de este mes y las posibles tarifas.
@@ -41,7 +41,7 @@ Para Te Papa, el marae no es una pieza de exposición, sino un espacio vivo. Ant
 
 Desde el mostrador de información de la planta baja parten cada día visitas guiadas y actividades para familias. Apuntarse allí es la forma más rápida de comprender las colecciones maoríes. En la tienda y en las cafeterías se paga habitualmente con tarjeta sin contacto. En Nueva Zelanda no se acostumbra a dejar propina. Si puede, llegue a la apertura de las 10am: dispondrá de una hora aproximadamente antes de que los grupos escolares llenen las galerías de naturaleza.
 
-Esta semana el museo abre todos los días de 10am–6pm. Como el horario cambia en festivos y con motivo de eventos especiales, consulte la web oficial de Te Papa antes de ir. En esa misma página figuran las tarifas de entrada y las exposiciones de pago.
+El museo abre todos los días de 10am–6pm. Como el horario cambia en festivos y con motivo de eventos especiales, consulte la web oficial de Te Papa antes de ir. En esa misma página figuran las tarifas de entrada y las exposiciones de pago.
 
 ## Cómo llegar y qué hay en los alrededores
 

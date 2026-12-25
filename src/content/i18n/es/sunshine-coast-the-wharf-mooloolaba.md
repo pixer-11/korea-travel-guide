@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: sunshine-coast-the-wharf-mooloolaba
-srcHash: '43e2b831af1b'
+srcHash: '304959953dba'
 title: 'The Wharf Mooloolaba: guía de viaje de la Sunshine Coast (4.5★)'
 description: A orillas del río, en el 123 Parkyn Parade de Mooloolaba (Sunshine Coast), The Wharf Mooloolaba reúne en un mismo paseo de madera el acuario SEA LIFE Sunshine Coast, restaurantes junto al agua y los puntos de salida de los cruceros por el puerto. Con una valoración de 4.5★ (3,303 reseñas), le contamos qué opinan los visitantes, cuáles son sus horarios y algunos consejos prácticos.
-quickAnswer: En el 123 Parkyn Parade de Mooloolaba, en la Sunshine Coast, se encuentra The Wharf Mooloolaba, un recinto de restauración y ocio situado junto al río. En su paseo de madera conviven el acuario SEA LIFE Sunshine Coast, varios restaurantes con vistas al agua y los puntos de embarque de los cruceros por el puerto. Según la información publicada, esta semana el recinto abre todos los días de 6:30am a 11pm, aunque cada establecimiento tiene su propio horario. Es un buen lugar para tomar un café temprano o cenar al atardecer. Si además piensa visitar el acuario, reserve entre 2 y 4 horas.
+quickAnswer: En el 123 Parkyn Parade de Mooloolaba, en la Sunshine Coast, se encuentra The Wharf Mooloolaba, un recinto de restauración y ocio situado junto al río. En su paseo de madera conviven el acuario SEA LIFE Sunshine Coast, varios restaurantes con vistas al agua y los puntos de embarque de los cruceros por el puerto. El recinto abre todos los días de 6:30am a 11pm, aunque cada establecimiento tiene su propio horario. Es un buen lugar para tomar un café temprano o cenar al atardecer. Si además piensa visitar el acuario, reserve entre 2 y 4 horas.
 faq:
   - q: ¿Dónde está The Wharf Mooloolaba y cómo se llega?
     a: Está en el 123 Parkyn Parade de Mooloolaba, a orillas del río Mooloolah. Queda a unos 90 minutos en coche al norte de Brisbane y a unos 25 minutos del aeropuerto de la Sunshine Coast. Como el tren no llega a Mooloolaba, consulte el planificador de trayectos de Translink para ver las opciones de autobús. Desde la playa de Mooloolaba también puede ir a pie en unos 20 minutos.

@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: cusco-calle-loreto
-srcHash: 'e64f30abcabf'
+srcHash: 'be84ad0c42b3'
 title: 'Calle Loreto: guía de viaje de Cusco'
 description: En pleno centro de Cusco, junto a la iglesia de La Compañía, la calle Loreto es un estrecho callejón de piedra que parte de la Plaza de Armas entre dos muros de auténtica cantería inca.
-quickAnswer: En pleno centro de Cusco, junto a la iglesia de La Compañía, la calle Loreto es un estrecho callejón de piedra que parte de la Plaza de Armas entre dos muros de auténtica cantería inca. Queda a pocos pasos de la plaza, se recorre en 15–30 minutos y encaja sin esfuerzo en el camino hacia el Qorikancha. Según la ficha actual de Google, abre de lunes a viernes desde las 8am y los sábados de 8am a 1pm, mientras que el domingo figura como cerrado. Si piensa pasear por allí un domingo, conviene que lo confirme antes.
+quickAnswer: 'En pleno centro de Cusco, junto a la iglesia de La Compañía, la calle Loreto es un estrecho callejón de piedra que parte de la Plaza de Armas entre dos muros de auténtica cantería inca. Queda a pocos pasos de la plaza, se recorre en 15–30 minutos y encaja sin esfuerzo en el camino hacia el Qorikancha. Es una calle pública: se puede recorrer gratis cualquier día, y a primera hora de la mañana es cuando está más tranquila.'
 faq:
   - q: ¿Cómo se llega a la calle Loreto?
     a: A pie desde la Plaza de Armas. El callejón nace en el lado sureste de la plaza, junto a la iglesia de La Compañía, y avanza hacia las calles que desembocan en la Avenida El Sol y el Qorikancha.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: El callejón en sí requiere entre 15 y 30 minutos. Si lo incluye en un circuito a pie junto con Santa Catalina, La Compañía y el Qorikancha, reserve más tiempo.
   - q: ¿La calle Loreto abre todos los días?
-    a: Según la ficha actual de Google, abre de lunes a viernes desde las 8am y los sábados de 8am a 1pm, y cierra los domingos. Como los horarios pueden cambiar, vuelva a consultarla antes de ir.
+    a: Sí. Es una calle pública, así que no hay entrada ni día de cierre. A primera hora de la mañana hay menos gente y la luz es la mejor.
   - q: ¿Qué es exactamente lo que se ve?
     a: Muros incas originales. El del lado oeste perteneció al Amarucancha, vinculado a Huayna Cápac. El del lado este es el del Acllahuasi, la Casa de las Escogidas, sobre el que hoy se levanta el Convento de Santa Catalina.
   - q: ¿Es un buen paseo para el primer día en la altura?
@@ -36,9 +36,9 @@ Recorra con la mirada el lado del Acllahuasi. Sus hiladas forman rectángulos la
 
 ## Cuándo ir
 
-Recorrer el callejón lleva entre 15 y 30 minutos, algo más si se detiene a fotografiar las juntas. Según la ficha actual de Google, abre de lunes a viernes desde las 8am, los sábados desde las 8am hasta la 1pm, y permanece cerrado los domingos. Tome estos datos como el horario de esta semana y vuelva a comprobarlos antes de ir.
+Recorrer el callejón lleva entre 15 y 30 minutos, algo más si se detiene a fotografiar las juntas. Es una calle pública, así que no hay ningún horario al que ajustarse.
 
-La luz de la mañana favorece a la piedra. Además, las mañanas de entre semana a partir de las 8am se combinan muy bien con la visita a los lugares cercanos, de modo que puede trazar un circuito a pie bien compacto. No programe la visita para un sábado por la tarde, ya que el horario publicado termina actualmente a la 1pm.
+La luz de la mañana favorece a la piedra, y es también cuando el callejón está más tranquilo. A última hora de la tarde la luz es más cálida para las fotos, aunque pasa más gente. Desde la plaza, cruzando el callejón, se llega al Qorikancha en unos cinco minutos a pie, de modo que encaja bien en un circuito corto.
 
 ## Recorrer Loreto sin prisas
 

@@ -37,7 +37,7 @@ place:
 tags:
   - "sharm el sheikh"
   - "top attraction"
-quickAnswer: "SOHO Square Sharm El Sheikh is an open-air entertainment plaza in the hotel strip north of Naama Bay, close to the airport, with fountains, restaurants, lounges and an ice rink. It currently opens 1pm–3am every day this week, and it's at its best after sunset, when the fountains and lit restaurant terraces take over. Plan on two to three hours and take a taxi or your hotel shuttle."
+quickAnswer: SOHO Square Sharm El Sheikh is an open-air entertainment plaza in the hotel strip north of Naama Bay, close to the airport, with fountains, restaurants, lounges and an ice rink. It opens 1pm–3am every day, and it's at its best after sunset, when the fountains and lit restaurant terraces take over. Plan on two to three hours and take a taxi or your hotel shuttle.
 faq:
   - q: "What are SOHO Square's opening hours?"
     a: "At the moment it opens 1pm–3am every day of the week. Hours can change, so check before a late visit."
@@ -51,6 +51,7 @@ faq:
     a: "Yes. The ice rink, the fountains and the open plaza make it a popular family evening out. The main square stays relaxed and casual."
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-25'
 ---
 
 ## A square that wakes up late

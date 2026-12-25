@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: pisac-parque-arqueologico-pisac
-srcHash: '923216f8c8ef'
+srcHash: '15a933c45826'
 title: 'Parque Arqueológico de Pisac: guía de viaje (4.8★)'
 description: En la cresta que domina el pueblo de Pisac, en el Valle Sagrado del Perú, el Parque Arqueológico de Pisac reúne andenes, templos y un cementerio excavado en el acantilado, todo ello a gran altura sobre el río Urubamba. Con una valoración de 4.8★ (10,264 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y consejos prácticos.
 quickAnswer: Justo encima del pueblo de Pisac, en el Valle Sagrado del Perú, se extiende por la ladera de la montaña el Parque Arqueológico de Pisac. Sus andenes incas, sus templos y su cementerio en el acantilado dominan desde lo alto el río Urubamba. Actualmente el acceso abre de 8:00am a 4:30pm y el sitio recibe muchísimos visitantes. Lo más recomendable es subir en taxi desde el pueblo a la hora de apertura, antes de que lleguen las excursiones de un día desde Cusco. Calcule entre 2–3 horas para la visita y regrese a pie por el sendero que baja hasta el mercado.
@@ -75,7 +75,7 @@ Si quiere que el taxi le espere arriba, pacte primero el tiempo de espera y el p
 
 ## Cómo adelantarse a las excursiones: la entrada de las 8am
 
-Actualmente el parque abre todos los días de esta semana de 8:00am a 4:30pm. Los horarios de los sitios arqueológicos peruanos pueden variar a lo largo del año y en días festivos, por lo que es aconsejable confirmarlos en la web oficial antes de ir.
+El parque abre todos los días de 8:00am a 4:30pm. Los horarios de los sitios arqueológicos peruanos pueden variar a lo largo del año y en días festivos, por lo que es aconsejable confirmarlos en la web oficial antes de ir.
 
 Las excursiones de un día salen de Cusco por la mañana y suelen llegar a Pisac a media mañana. Si pernocta en Pisac o en el valle y se presenta en la entrada a las 8am, podrá disfrutar del Intihuatana antes de que los grupos se agolpen a sus espaldas. A última hora de la tarde también suele haber menos gente, pero calcule el tiempo suficiente para bajar antes del cierre.
 

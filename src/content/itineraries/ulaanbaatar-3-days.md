@@ -4,7 +4,7 @@ country: Mongolia
 days: 3
 title: 'Ulaanbaatar in 3 days: museums, monasteries and Bogd Khan Uul'
 description: 'Three days in Ulaanbaatar: the big store and the history museums around Peace Avenue, a morning in the forest of Bogd Khan Uul, and the monks'' chanting at Gandan.'
-quickAnswer: Spend day one in the centre with the State Department Store, the bronze Buddhas of the Zanabazar Museum and the Chinggis Khaan National Museum. On day two walk in the forest of Bogd Khan Uul in the morning, then come back to Sükhbaatar Square and the National Museum of Mongolia. Day three starts with the monks at Gandantegchinlen Monastery, goes on to the painted halls of Choijin Lama Temple and ends at the Mongolian Military Museum. Keep day two off a Monday and day three off a Tuesday, because one museum is shut each time.
+quickAnswer: Spend day one in the centre with the State Department Store, the bronze Buddhas of the Zanabazar Museum and the Chinggis Khaan National Museum. On day two walk in the forest of Bogd Khan Uul in the morning, then come back to Sükhbaatar Square and the National Museum of Mongolia. Day three starts with the monks at Gandantegchinlen Monastery, goes on to the painted halls of Choijin Lama Temple and ends at the Mongolian Military Museum. Don't start on a Sunday, because the National Museum takes Mondays off and the Military Museum takes Tuesdays off. From mid-September to mid-May don't start on a Tuesday either, because the Chinggis Khaan museum is shut then.
 pubDate: '2026-12-25T07:39:31.113Z'
 stopsHash: b6275a2a98f0c04a0e49c2966cd21555a69dc3de
 faq:

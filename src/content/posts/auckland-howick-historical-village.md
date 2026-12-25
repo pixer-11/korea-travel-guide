@@ -27,23 +27,22 @@ gallery:
 place:
   id: ChIJE__9bQtLDW0RMNdIKDnR-HU
   name: Howick Historical Village
-  address: 'Lloyd Elsmore Park, Bells Road, Pakuranga, Auckland 2010, New Zealand'
+  address: Lloyd Elsmore Park, Bells Road, Pakuranga, Auckland 2010, New Zealand
   rating: 4.7
   userRatingsTotal: 842
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=8500774340081014576&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=8500774340081014576&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: -36.9073974
   lng: 174.90328889999998
   phone: +64 9 576 9506
   openingHours:
     - 'Monday: Closed'
-    - 'Tuesday: 10:00 AM – 4:00 PM'
-    - 'Wednesday: 10:00 AM – 4:00 PM'
-    - 'Thursday: 10:00 AM – 4:00 PM'
-    - 'Friday: 5:00 – 9:00 PM'
-    - 'Saturday: 5:00 – 9:00 PM'
-    - 'Sunday: 10:00 AM – 4:00 PM'
+    - 'Tuesday: 10:00 AM – 4:00 PM'
+    - 'Wednesday: 10:00 AM – 4:00 PM'
+    - 'Thursday: 10:00 AM – 4:00 PM'
+    - 'Friday: 10:00 AM – 4:00 PM'
+    - 'Saturday: 10:00 AM – 4:00 PM'
+    - 'Sunday: 10:00 AM – 4:00 PM'
   busyness:
     updated: 2026-10-29T00:00:00.000Z
     weekendBusy:
@@ -54,44 +53,25 @@ place:
       - 14
       - 15
     venueId: ven_55482d526e444b49644e4d523057444c745162395f5f454a496843
+  hoursSource: https://www.historicalvillage.org.nz/visit
 tags:
   - auckland
   - old quarter
-quickAnswer: >-
-  Howick Historical Village is a recreated colonial settlement inside Lloyd
-  Elsmore Park on Bells Road, Pakuranga, in east Auckland. It has period
-  schools, stores, cottages and displays of 19th-century clothing and artefacts.
-  This week it opens Tuesday to Thursday and Sunday from 10am to 4pm, with
-  evening sessions Friday and Saturday from 5pm to 9pm. It is closed Monday, and
-  weekend days between 10am and 4pm are its busiest window.
+quickAnswer: Howick Historical Village is a recreated colonial settlement inside Lloyd Elsmore Park on Bells Road, Pakuranga, in east Auckland. It has period schools, stores, cottages and displays of 19th-century clothing and artefacts. It opens 10am–4pm from Tuesday to Sunday, with last admission at 3pm, and is closed on Mondays. Weekends are its busiest time.
 faq:
   - q: When is the quietest time to visit Howick Historical Village?
-    a: >-
-      The forecast shows no quiet window, only the busiest one: weekends from
-      10am to 4pm. To avoid it, visit Tuesday to Thursday during the current
-      10am to 4pm opening.
+    a: 'The forecast shows no quiet window, only the busiest one: weekends from 10am to 4pm. To avoid it, come between Tuesday and Friday.'
   - q: What days is Howick Historical Village open?
-    a: >-
-      This week it opens Tuesday, Wednesday, Thursday and Sunday from 10am to
-      4pm, and Friday and Saturday evenings from 5pm to 9pm. It is closed
-      Monday. Hours change seasonally and for events, so check the official
-      website first.
+    a: Tuesday to Sunday, 10am–4pm, with last admission at 3pm. It is closed on Mondays, Good Friday, Christmas Eve, Christmas Day, Boxing Day and New Year's Day. On Live Days, the second Sunday of the month, it closes at 3pm.
   - q: How do I get to Howick Historical Village?
-    a: >-
-      It is in Lloyd Elsmore Park on Bells Road, Pakuranga, east Auckland, and
-      has parking. By public transport, take the Eastern Busway from Panmure
-      station to Pakuranga, then use a local bus or walk.
+    a: It is in Lloyd Elsmore Park on Bells Road, Pakuranga, east Auckland, and has parking. By public transport, take the Eastern Busway from Panmure station to Pakuranga, then use a local bus or walk.
   - q: How long should I spend there?
-    a: >-
-      Allow two to three hours to enter the cottages, schoolhouse and stores and
-      read the displays. Families with children often stay longer.
+    a: Allow two to three hours to enter the cottages, schoolhouse and stores and read the displays. Families with children often stay longer.
   - q: What is nearby?
-    a: >-
-      Howick township, settled by the Fencible soldiers, is a short drive east.
-      So are the beaches of Cockle Bay and Mellons Bay.
+    a: Howick township, settled by the Fencible soldiers, is a short drive east. So are the beaches of Cockle Bay and Mellons Bay.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-29'
+updatedDate: '2026-12-25'
 ---
 
 ## A colonial village on a suburban park
@@ -110,13 +90,13 @@ The village tells that story through its buildings. It covers roughly the decade
 
 Read the interpretation panels as you go. They connect each building to the families who arrived on the Fencible ships. Without them, the village is a pretty set. With them, it becomes a social history of the eastern suburbs you drove through to get here.
 
-## The Friday and Saturday evening switch
+## Live Days and evening events
 
-The current schedule has a quirk worth planning around. At the moment the village opens 10am to 4pm on Tuesday, Wednesday, Thursday and Sunday. On Friday and Saturday it opens only in the evening, from 5pm to 9pm, and on Monday it is closed.
+An ordinary week is simple: the village opens 10am–4pm from Tuesday to Sunday, lets in its last visitors at 3pm and stays closed on Mondays. The best day to come is a **Live Day**, the second Sunday of the month. Costumed villagers fill the place, blacksmiths, woodturners and bookbinders work in front of you, and you can sit through a school lesson or help churn butter. Live Days end at 3pm and cost slightly more.
 
-That means you cannot turn up on a Saturday morning expecting to get in. The evening sessions suggest special events, which the village runs through the year. They also suit a visit after work or after a day elsewhere in Auckland.
+On a few evenings a year the village opens after dark. In 2026 there was a Halloween festival at the end of October and there were two Christmas evenings in December, with the cottages lit up. Daytime hours can change in those weeks, so look at the events page on the website if you come in late October or December.
 
-Museums like this change their hours with the season and around public holidays, so treat this week's pattern as a snapshot. Check the official Howick Historical Village website for this month's hours and any event bookings before you set off.
+The village is also closed on Good Friday, from Christmas Eve to Boxing Day and on New Year's Day, and it opens only at 1pm on ANZAC Day, 25 April. The Homestead Café inside is open 9am–3pm, and its kitchen stops at 2pm.
 
 ## Getting to Lloyd Elsmore Park
 
@@ -131,10 +111,10 @@ Allow two to three hours. That is enough to step inside most buildings, read the
 What to bring:
 
 - A hat and water for summer, as you spend much of the visit outdoors moving between buildings
-- A layer for evening sessions, when the park cools quickly
+- A warm layer if you come for an evening event, because the park cools quickly
 - Shoes that handle gravel and grass after rain
 
-The busiest window in the forecast is weekends from 10am to 4pm. Try not to arrive in the middle of a Sunday if you want the cottages to yourself. A Tuesday, Wednesday or Thursday visit avoids that weekend peak entirely.
+The busiest window in the forecast is weekends from 10am to 4pm. Try not to arrive in the middle of a Sunday if you want the cottages to yourself. A visit between Tuesday and Friday avoids that weekend peak entirely.
 
 ## Moving through the village with the volunteers
 

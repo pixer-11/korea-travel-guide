@@ -54,6 +54,7 @@ faq:
     a: "It's a working cathedral, so cover your shoulders and knees, and men should take off their hats. Don't use flash, and don't take photos during Mass."
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-25'
 ---
 
 ## A façade the length of the plaza
@@ -74,7 +75,7 @@ Guided museum tours often include the roof. Up there, between the towers, you lo
 
 ## Timing around Mass
 
-The listed hours are this week's worship schedule: currently 7:00–10:00 AM and 5:00–6:00 PM every day. Outside those windows the doors are generally shut. Church hours can change for feast days and Holy Week, so check the posted notice at the door.
+The cathedral opens for worship from 7:00 to 10:00 AM and from 5:00 to 6:00 PM every day. Outside those windows the doors are generally shut. Church hours can change for feast days and Holy Week, so check the posted notice at the door.
 
 Remember that these are Mass hours, not tourist slots. During a service, stay at the back, keep your voice low and put the camera away. The museum keeps its own schedule, and its prices are posted at its entrance. If you want the volcano views from the roof, ask there first.
 

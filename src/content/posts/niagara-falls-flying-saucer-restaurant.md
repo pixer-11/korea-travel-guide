@@ -65,41 +65,21 @@ place:
 tags:
   - niagara falls
   - local restaurant
-quickAnswer: >-
-  Flying Saucer Restaurant is a UFO-shaped American diner at 6768 Lundy's Lane
-  in Niagara Falls, Ontario, a short drive west of the falls and Clifton Hill.
-  Currently it opens 7am–10pm every day of this week. To skip the wait, go
-  between 7am and 9am or after 8pm on weekdays, and avoid weekends from 9am to
-  9pm, when it's busiest.
+quickAnswer: Flying Saucer Restaurant is a UFO-shaped American diner at 6768 Lundy's Lane in Niagara Falls, Ontario, a short drive west of the falls and Clifton Hill. It opens 7am–10pm every day. To skip the wait, go between 7am and 9am or after 8pm on weekdays, and avoid weekends from 9am to 9pm, when it's busiest.
 faq:
   - q: When is the quietest time to visit Flying Saucer Restaurant?
-    a: >-
-      On weekdays it's calmest from 7am to 9am and from 8pm to 10pm. On weekends
-      the quiet windows shrink to 7am–8am and 9pm–10pm. Avoid weekends between
-      9am and 9pm, which is the busiest stretch.
+    a: On weekdays it's calmest from 7am to 9am and from 8pm to 10pm. On weekends the quiet windows shrink to 7am–8am and 9pm–10pm. Avoid weekends between 9am and 9pm, which is the busiest stretch.
   - q: What are the opening hours?
-    a: >-
-      This week Google lists 7am–10pm every day. Hours can change, so check the
-      restaurant's listing before you make a special trip.
+    a: It's open 7am–10pm every day. Hours can change, so check before you make a special trip.
   - q: How do I get there from the falls?
-    a: >-
-      It's at 6768 Lundy's Lane, a few kilometres west of the Horseshoe Falls.
-      Most people drive or take a taxi or rideshare from the Fallsview area. The
-      seasonal WEGO bus also serves the Lundy's Lane corridor, so check the
-      current route map first.
+    a: It's at 6768 Lundy's Lane, a few kilometres west of the Horseshoe Falls. Most people drive or take a taxi or rideshare from the Fallsview area. The seasonal WEGO bus also serves the Lundy's Lane corridor, so check the current route map first.
   - q: What kind of food does it serve?
-    a: >-
-      Classic American diner food: breakfast plates, burgers, sandwiches and
-      comfort-food dinners, all in a budget-friendly price range. The current
-      menu and prices are on the restaurant's menu and website.
+    a: 'Classic American diner food: breakfast plates, burgers, sandwiches and comfort-food dinners, all in a budget-friendly price range. The current menu and prices are on the restaurant''s menu and website.'
   - q: What else is nearby on Lundy's Lane?
-    a: >-
-      Drummond Hill Cemetery, the site of the War of 1812 Battle of Lundy's
-      Lane, is a short drive east toward the falls. Clifton Hill and the
-      Horseshoe Falls are a few minutes further on.
+    a: Drummond Hill Cemetery, the site of the War of 1812 Battle of Lundy's Lane, is a short drive east toward the falls. Clifton Hill and the Horseshoe Falls are a few minutes further on.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-24'
+updatedDate: '2026-12-25'
 ---
 
 ## A spaceship parked on Lundy's Lane

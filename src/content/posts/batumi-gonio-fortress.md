@@ -53,32 +53,18 @@ quickAnswer: >-
   before you go.
 faq:
   - q: How do I get to Gonio Fortress from Batumi?
-    a: >-
-      It is about 12 km south of central Batumi on the coast road to Sarpi.
-      Southbound minibuses marked Gonio or Sarpi stop nearby, and a taxi or Bolt
-      takes about 20–30 minutes.
+    a: It is about 12 km south of central Batumi on the coast road to Sarpi. Southbound minibuses marked Gonio or Sarpi stop nearby, and a taxi or Bolt takes about 20–30 minutes.
   - q: How long should I spend at Gonio Fortress?
-    a: >-
-      About 1–1.5 hours covers the walls, the excavated Roman foundations, the
-      small museum and the Saint Matthias grave. Add time if you want a swim at
-      Gonio beach across the road.
+    a: About 1–1.5 hours covers the walls, the excavated Roman foundations, the small museum and the Saint Matthias grave. Add time if you want a swim at Gonio beach across the road.
   - q: What are the opening hours?
-    a: >-
-      This week it opens 10am–5pm every day. Hours change through the year and
-      on some holidays, so check the official site before you go.
+    a: It opens 10am–5pm every day. Hours change through the year and on some holidays, so check the official site before you go.
   - q: Is Saint Matthias really buried there?
-    a: >-
-      Tradition holds that the apostle Matthias is buried inside the fortress,
-      and a cross marks the spot. The claim isn't proven, but many Georgian
-      visitors treat it as a place of pilgrimage, so be respectful there.
+    a: Tradition holds that the apostle Matthias is buried inside the fortress, and a cross marks the spot. The claim isn't proven, but many Georgian visitors treat it as a place of pilgrimage, so be respectful there.
   - q: What else is nearby?
-    a: >-
-      Gonio and Kvariati beaches are just south, and the Tamar Lookout sits
-      above the Turkish border at Sarpi. The Batumi Botanical Garden is an easy
-      stop on the way back north.
+    a: Gonio and Kvariati beaches are just south, and the Tamar Lookout sits above the Turkish border at Sarpi. The Batumi Botanical Garden is an easy stop on the way back north.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-19'
+updatedDate: '2026-12-25'
 ---
 ## Inside the Roman rectangle
 

@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: rotorua-pohutu-geyser
-srcHash: '4af71b6bd7fe'
+srcHash: '833e1808d95e'
 title: 'Géiser Pohutu: guía de viaje de Rotorua (4.6★)'
 description: El géiser Pohutu se encuentra dentro de Te Puia, en 20 Hemo Road, en el valle geotérmico de Whakarewarewa, unos 3km al sur del centro de Rotorua. Con 4.6★ (1,261 reseñas), le contamos qué opinan los visitantes y le damos horarios y consejos.
-quickAnswer: El géiser Pohutu se encuentra dentro de Te Puia, en 20 Hemo Road, en pleno valle geotérmico de Whakarewarewa, a unos 3km al sur del centro de Rotorua. Es el mayor géiser de Nueva Zelanda y entra en erupción muchas veces al día. Si reserva al menos una hora para quedarse en los miradores, lo verá en acción casi con total seguridad. El horario actual es de 9am a 4pm, aunque varía a lo largo del año, de modo que conviene consultar en la web oficial de Te Puia el horario de este mes.
+quickAnswer: El géiser Pohutu se encuentra dentro de Te Puia, en 20 Hemo Road, en pleno valle geotérmico de Whakarewarewa, a unos 3km al sur del centro de Rotorua. Es el mayor géiser de Nueva Zelanda y entra en erupción muchas veces al día. Si reserva al menos una hora para quedarse en los miradores, lo verá en acción casi con total seguridad. Te Puia abre todos los días de 8:45am a 5pm y la última visita guiada sale a las 4pm.
 faq:
   - q: ¿Con qué frecuencia entra en erupción el géiser Pohutu?
-    a: Lo hace muchas veces al día, aunque sin un horario fijo. Cuando el géiser vecino de las Plumas del Príncipe de Gales empieza a cobrar fuerza, Pohutu suele activarse poco después. Si pasa una hora en los miradores, normalmente tendrá bastantes posibilidades de verlo.
+    a: Hasta 20 veces al día, aunque sin un horario fijo. Cuando el géiser vecino de las Plumas del Príncipe de Gales empieza a cobrar fuerza, Pohutu suele activarse poco después. Si pasa una hora en los miradores, normalmente tendrá bastantes posibilidades de verlo.
   - q: ¿Cómo se llega al géiser Pohutu desde el centro de Rotorua?
     a: Pohutu está dentro de Te Puia, en 20 Hemo Road, a unos 3km al sur del centro. En coche es un trayecto corto por Fenton Street y hay aparcamiento en la entrada; a pie se tarda unos 40 minutos por terreno llano. El acceso se hace por la entrada de Te Puia.
   - q: ¿Cuál es el horario de apertura?
-    a: Ahora mismo Te Puia indica un horario de 9am a 4pm todos los días. Como varía a lo largo del año y además hay actividades nocturnas aparte, conviene consultar en la web oficial de Te Puia el horario de este mes.
+    a: Te Puia abre todos los días de 8:45am a 5pm, y la última visita guiada sale a las 4pm. Las actividades nocturnas con cena van aparte y hay que reservarlas por separado.
   - q: ¿Cuánto tiempo conviene dedicar a la visita?
     a: Si solo quiere ver el géiser, basta con una hora. Para recorrer también las pozas de lodo y las terrazas, visitar la casa de kiwis y ver trabajar a los tallistas y tejedores del Instituto de Artes y Oficios Maoríes de Nueva Zelanda, reserve de dos a tres horas.
   - q: ¿Qué más se puede visitar cerca?
@@ -66,15 +66,15 @@ No hay forma de reservar el géiser ni de saber cuándo va a estallar, así que 
 - **No pierda de vista las Plumas.** Eche un ojo de vez en cuando al géiser de las Plumas del Príncipe de Gales. Cuando empieza a cobrar fuerza, la gente suele acercarse poco a poco a las barandillas.
 - **No se salga de los senderos señalizados.** Junto a la pasarela, la costra puede ser muy fina y cubrir agua hirviendo. Las barreras marcan el límite del terreno seguro.
 - **Recuerde que pisa tierra maorí.** El valle pertenece a los Te Arawa. Si le dan la bienvenida en la zona del marae o se une a una visita guiada, siga las indicaciones del guía sobre dónde colocarse y cuándo hacer fotos.
-- **Pregunte por las visitas guiadas** en la entrada. Los guías de Te Puia conocen las historias del valle y le señalarán detalles que, de otro modo, pasaría por alto.
+- **Únase a la visita guiada.** Está incluida en la entrada diurna y dura unos 90 minutos. Los guías de Te Puia conocen las historias del valle y le señalarán detalles que, de otro modo, pasaría por alto. La última sale a las 4pm.
 
 Saludar al personal con un sencillo «kia ora» no cuesta nada, y en un lugar organizado en torno a la cultura maorí es un gesto que se agradece.
 
 ## Elija bien la hora según la luz
 
-Esta semana el horario es de 9am a 4pm todos los días. No obstante, varía según la temporada y Te Puia organiza también actividades nocturnas, por lo que lo más recomendable es consultar la web oficial antes de ir.
+Te Puia abre todos los días de 8:45am a 5pm, con la última visita guiada a las 4pm. Después empieza el programa nocturno: espectáculo maorí y cena *hāngī*, en dos turnos, a las 5:30pm y a las 7:15pm, que se reservan aparte.
 
-Como abren a las 9am, la primera hora es la mejor ocasión para contemplar las grandes columnas de vapor matinales. Llegar justo a la apertura suele servir, además, para adelantarse a los autocares de las excursiones de un día a Rotorua. Procure llegar con margen de sobra respecto a la hora de cierre indicada: lo que más posibilidades da de ver una erupción es pasar una hora tranquila en los miradores.
+Abren a las 8:45am, y la primera hora es la mejor ocasión para contemplar las grandes columnas de vapor matinales. Llegar justo a la apertura suele servir, además, para adelantarse a los autocares de las excursiones de un día a Rotorua. Si va por la tarde, procure llegar con margen de sobra antes del cierre, a las 5pm: lo que más posibilidades da de ver una erupción es pasar una hora tranquila en los miradores.
 
 La lluvia no detiene al géiser, pero vuelve resbaladizos los senderos de sílice. Lleve calzado con buen agarre.
 

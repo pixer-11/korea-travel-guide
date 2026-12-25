@@ -56,6 +56,7 @@ faq:
     a: "Yes. Lugard Road, the footpath that starts by the Peak Tower, has free open views of Victoria Harbour and the Central skyline along its cliffside section."
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-25'
 ---
 
 ## On the Roof of the Wok
@@ -94,7 +95,7 @@ An Octopus card works on the tram, the buses and the minibus.
 
 ## Timing the Light and the Haze
 
-At the moment, Sky Terrace 428 opens 8:30am–10pm every day of this week. Observation decks change their hours with the seasons and around holidays, though, so check the official site for this month's times before you go.
+Sky Terrace 428 opens 8:30am–10pm every day. Observation decks change their hours with the seasons and around holidays, though, so check the official site for this month's times before you go.
 
 The best plan is to arrive in late afternoon and stay into the evening. That way you see the harbour in daylight, watch the sun set behind the western islands, and then see the towers light up one by one.
 

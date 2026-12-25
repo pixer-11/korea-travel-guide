@@ -100,7 +100,7 @@ faq:
       south.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-09'
+updatedDate: '2026-12-25'
 ---
 
 ## A market laid out in 1382
@@ -145,7 +145,7 @@ On Fridays, the midday prayer fills the area around Al-Hussein. Arrive after it 
 
 ## Timing your visit around the crowds
 
-Shops currently open 11am–11pm every day of this week's schedule. That gives you a long window, and the hours you choose change the experience a great deal.
+Shops open 11am–11pm every day. That gives you a long window, and the hours you choose change the experience a great deal.
 
 It's calmest between 11am and 3pm on weekdays, and between 11am and 2pm at weekends. Those are the hours to browse properly and bargain without a crowd pressing behind you.
 

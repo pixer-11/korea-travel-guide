@@ -49,20 +49,21 @@ place:
 tags:
   - "borjomi"
   - "night view"
-quickAnswer: "Borjomi Plato Cafe&Bar is a mid-range bar and grill in Borjomi, the Georgian spa town known for its mineral water. It is currently open 10am–10pm every day this week. Weekend evenings from 7pm–9pm are its forecast busiest window, so a late lunch or early dinner gets you a table with less waiting."
+quickAnswer: Borjomi Plato Cafe&Bar is a mid-range bar and grill in Borjomi, the Georgian spa town known for its mineral water. It is open 10am–10pm every day. Weekend evenings from 7pm–9pm are its forecast busiest window, so a late lunch or early dinner gets you a table with less waiting.
 faq:
-  - q: "When is the quietest time to visit Borjomi Plato Cafe&Bar?"
-    a: "The forecast flags weekend evenings from 7pm–9pm as the busiest stretch, so that's the window to avoid. A late lunch, a weekend dinner before 7pm, or a weekday visit gets you out of the peak. It currently opens at 10am."
-  - q: "What are the opening hours?"
-    a: "This week it is listed as open 10am–10pm every day, Monday to Sunday. Hours can change, so check the Google listing before you make a special trip."
-  - q: "Where exactly is it? Is it up on the plateau?"
-    a: "\"Plato\" is the local name for the plateau above Borjomi, reached by cable car near Central Park, but the listed address only says Borjomi. Check the map pin before you head out so you don't take the cable car up when the tables are down in town, or the other way round."
-  - q: "How do I get to Borjomi from Tbilisi?"
-    a: "Marshrutkas leave from Didube bus station and take about two and a half to three hours. A slower train also runs. By car, take the main highway west and turn south into the gorge at Khashuri."
-  - q: "What else can I combine it with nearby?"
-    a: "Borjomi Central Park and its mineral spring, the open-air sulphur pools at the far end of the park, the cable car up to the plateau, and Likani palace just west of town. Borjomi-Kharagauli National Park is good for a full day of hiking."
+  - q: When is the quietest time to visit Borjomi Plato Cafe&Bar?
+    a: The forecast flags weekend evenings from 7pm–9pm as the busiest stretch, so that's the window to avoid. A late lunch, a weekend dinner before 7pm, or a weekday visit gets you out of the peak. It currently opens at 10am.
+  - q: What are the opening hours?
+    a: It's open 10am–10pm every day, Monday to Sunday. Hours can change, so check the Google listing before you make a special trip.
+  - q: Where exactly is it? Is it up on the plateau?
+    a: '"Plato" is the local name for the plateau above Borjomi, reached by cable car near Central Park, but the listed address only says Borjomi. Check the map pin before you head out so you don''t take the cable car up when the tables are down in town, or the other way round.'
+  - q: How do I get to Borjomi from Tbilisi?
+    a: Marshrutkas leave from Didube bus station and take about two and a half to three hours. A slower train also runs. By car, take the main highway west and turn south into the gorge at Khashuri.
+  - q: What else can I combine it with nearby?
+    a: Borjomi Central Park and its mineral spring, the open-air sulphur pools at the far end of the park, the cable car up to the plateau, and Likani palace just west of town. Borjomi-Kharagauli National Park is good for a full day of hiking.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-25'
 ---
 
 ## A grill stop in a mineral-water town
@@ -79,7 +80,7 @@ The name nods to that plateau, but the listed address only says "Borjomi". Check
 
 ## When the tables fill
 
-The doors currently open at 10am and close at 10pm, seven days a week on this week's schedule. That long, even day gives you room to choose.
+The doors open at 10am and close at 10pm, seven days a week. That long, even day gives you room to choose.
 
 The crunch to avoid is the weekend evening. BestTime's forecast puts the busiest stretch on Saturdays and Sundays between 7pm and 9pm. That's when day-trippers from Tbilisi and spa guests all want dinner at once. If you arrive then, expect to wait or share the room with a crowd.
 

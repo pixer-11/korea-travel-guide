@@ -94,7 +94,7 @@ faq:
       women cover their hair, and shoes come off.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-06'
+updatedDate: '2026-12-25'
 ---
 
 ## A circle drawn for the camera
@@ -121,7 +121,7 @@ Timing matters more than anything else here. The quietest stretch is usually 7am
 
 Try not to come on a weekend between 2pm and 10pm. That is when the square is typically at its busiest, with coach groups, wedding shoots and families all sharing the same paving. Midday on any day brings a second problem: the open granite holds the heat and offers almost no shade.
 
-The square currently opens at 6am and closes at 10pm, every day this week. Hours can change, so check before a late-evening trip.
+The square opens at 6am and closes at 10pm, every day. Hours can change, so check before a late-evening trip.
 
 ## Getting out from Kuala Lumpur
 

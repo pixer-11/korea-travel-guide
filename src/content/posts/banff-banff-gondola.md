@@ -26,62 +26,33 @@ gallery:
 place:
   id: ChIJoXKdCWPJcFMRifTm8zB9kek
   name: Banff Gondola
-  address: 'Box 1140, 100 Mountain Ave, Banff, AB T1L 1J3, Canada'
+  address: Box 1140, 100 Mountain Ave, Banff, AB T1L 1J3, Canada
   rating: 4.7
   userRatingsTotal: 17404
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=16830370931664155785&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=16830370931664155785&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 51.1479321
   lng: -115.555465
   phone: +1 866-756-1904
-  openingHours:
-    - 'Monday: 10:00 AM – 9:00 PM'
-    - 'Tuesday: 10:00 AM – 9:00 PM'
-    - 'Wednesday: 10:00 AM – 9:00 PM'
-    - 'Thursday: 10:00 AM – 9:00 PM'
-    - 'Friday: 10:00 AM – 9:00 PM'
-    - 'Saturday: 10:00 AM – 9:00 PM'
-    - 'Sunday: 10:00 AM – 9:00 PM'
+  hoursOmitted: hours change six times a year and it closes for maintenance 4–15 January 2027 (banffjaspercollection.com)
 tags:
   - banff
   - top attraction
-quickAnswer: >-
-  The Banff Gondola lifts you from 100 Mountain Avenue, a short ride south of
-  downtown Banff, to the summit ridge of Sulphur Mountain in about eight
-  minutes, with a boardwalk, restaurants and an interpretive museum at the top.
-  Book timed tickets online in advance. This week it runs 10am–9pm, but hours
-  change with the season, so check the official site for the date you plan to
-  go.
+quickAnswer: The Banff Gondola lifts you from 100 Mountain Avenue, a short ride south of downtown Banff, to the summit ridge of Sulphur Mountain in about eight minutes, with a boardwalk, restaurants and an interpretive museum at the top. Book timed tickets online in advance. It opens at 10am in winter and at 8am in high summer, runs into the evening, and closes for nearly two weeks of maintenance in January, so check the official site for the date you plan to go.
 faq:
   - q: Do I need to book Banff Gondola tickets in advance?
-    a: >-
-      Yes, it's strongly recommended. Tickets are sold in timed slots on the
-      official Banff Gondola website, and popular times sell out in summer. The
-      current price is posted there too.
+    a: Yes, it's strongly recommended. Tickets are sold in timed slots on the official Banff Gondola website, and popular times sell out in summer. The current price is posted there too.
   - q: How do I get to the Banff Gondola without a car?
-    a: >-
-      Take the Roam Transit Sulphur Mountain route from downtown Banff, which
-      stops at the base station on Mountain Avenue. You can also take a taxi, or
-      hike up the 5.5 km Sulphur Mountain trail from near the base.
+    a: Take the Roam Transit Sulphur Mountain route from downtown Banff, which stops at the base station on Mountain Avenue. You can also take a taxi, or hike up the 5.5 km Sulphur Mountain trail from near the base.
   - q: How long does a visit take?
-    a: >-
-      The ride takes about eight minutes each way. Most people spend two to
-      three hours in total, including the roughly 1 km boardwalk to Sanson's
-      Peak, the museum and a stop to eat.
+    a: The ride takes about eight minutes each way. Most people spend two to three hours in total, including the roughly 1 km boardwalk to Sanson's Peak, the museum and a stop to eat.
   - q: What are the opening hours?
-    a: >-
-      This week it runs 10am–9pm every day. Hours change with the season and the
-      gondola can pause in high winds, so check the official site for your
-      dates.
+    a: They change with the season. From mid-October to the end of April it opens at 10am and usually closes at 9pm, a little later on Fridays and Saturdays and over the Christmas holidays. From May to mid-October it runs 9am–10pm, opening at 8am from 19 June to 6 September 2027. The last ride up leaves at least 90 minutes before closing. It closes for annual maintenance from 4 to 15 January 2027 and can pause in high winds.
   - q: What should I wear at the top?
-    a: >-
-      Bring a warm layer and a windproof jacket. The summit is around 2,281
-      metres, much colder than town, and the boardwalk can be icy or snowy
-      outside high summer.
+    a: Bring a warm layer and a windproof jacket. The summit is around 2,281 metres, much colder than town, and the boardwalk can be icy or snowy outside high summer.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-21'
+updatedDate: '2026-12-25'
 ---
 
 Four people, a glass box, and a cable that climbs steeply up the forested face of Sulphur Mountain. The town of Banff shrinks below you to a grid of rooftops beside the Bow River. Mount Rundle's tilted slab fills the window opposite. About eight minutes later the cabin slides into the upper terminal, and you step out onto a ridge at roughly 2,281 metres.
@@ -90,7 +61,7 @@ Four people, a glass box, and a cable that climbs steeply up the forested face o
 
 The base station sits on Mountain Avenue, next to the Banff Upper Hot Springs and about 4 km uphill from Banff Avenue. The cabins are fully enclosed four-seaters that run on a continuous loop. Parties are seated together, so a couple may share with strangers when it's busy.
 
-The ride is smooth and quiet, as the editorial summary puts it: calm. Facing downhill on the way up gives you the valley opening out behind you. Facing uphill shows the line of cabins climbing towards the summit building. If heights bother you, the uphill seat feels steadier.
+The ride is smooth and quiet. Facing downhill on the way up, you watch the valley open out below you. Facing uphill shows the line of cabins climbing towards the summit building. If heights bother you, the uphill seat feels steadier.
 
 ## What waits at the summit
 
@@ -124,7 +95,7 @@ Some visitors hike up instead. The Sulphur Mountain trail starts near the base s
 
 Give the whole visit two to three hours, including the boardwalk, a look round the museum and a coffee or meal. If you're having a sit-down dinner at the summit, allow longer and book it separately.
 
-At the moment the gondola runs 10am–9pm every day of the week. Those hours shift through the year, though, and the cabins also stop for maintenance and in high winds. Look at the official schedule for your dates. Clear mornings bring the sharpest views of the peaks. Long summer evenings give low, warm light across the valley as the town lights come on.
+The gondola's hours follow the season. From mid-October to April it opens at 10am and closes at about 9pm. From May to mid-October it runs from 9am, or 8am in high summer, until 10pm. The last ride up leaves at least 90 minutes before closing. Once a year it closes for maintenance, in 2027 from 4 to 15 January, and it stops in high winds. Look at the official schedule for your dates. Clear mornings bring the sharpest views of the peaks. Long summer evenings give low, warm light across the valley as the town lights come on.
 
 ## Pairing it with the rest of Mountain Avenue
 

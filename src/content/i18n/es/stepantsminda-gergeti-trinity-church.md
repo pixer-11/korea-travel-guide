@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: stepantsminda-gergeti-trinity-church
-srcHash: '1aa3f825fa46'
+srcHash: '1c0fe6f980eb'
 title: 'Iglesia de la Trinidad de Gergeti: guía de viaje de Stepantsminda (4.8★)'
 description: Sobre una loma de hierba, a unos 2,170 metros de altitud, la iglesia de la Trinidad de Gergeti domina la localidad de Stepantsminda (Kazbegi), en el norte de Georgia. Con una valoración de 4.8★ (10,519 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
-quickAnswer: A unos 2,170 metros de altitud, sobre una loma de hierba que domina la localidad de Stepantsminda (Kazbegi), en el norte de Georgia, se alza la iglesia de la Trinidad de Gergeti. Desde el pueblo se sube a pie en aproximadamente 1.5–2 horas, aunque también puede tomar un taxi 4x4 por la carretera asfaltada. Como recibe muchísimos visitantes, conviene hacer noche en Stepantsminda y llegar a la apertura de las 9am de esta semana, antes de que aparezcan las excursiones de un día desde Tiflis.
+quickAnswer: A unos 2,170 metros de altitud, sobre una loma de hierba que domina la localidad de Stepantsminda (Kazbegi), en el norte de Georgia, se alza la iglesia de la Trinidad de Gergeti. Desde el pueblo se sube a pie en aproximadamente 1.5–2 horas, aunque también puede tomar un taxi 4x4 por la carretera asfaltada. Como recibe muchísimos visitantes, conviene hacer noche en Stepantsminda y llegar a la apertura de las 9am, antes de que aparezcan las excursiones de un día desde Tiflis.
 faq:
   - q: ¿Cuánto se tarda en subir a pie desde Stepantsminda hasta la iglesia de la Trinidad de Gergeti?
     a: Desde el centro de Stepantsminda, la mayoría de la gente tarda unas 1.5–2 horas. El camino atraviesa la aldea de Gergeti y continúa por una senda boscosa, con un desnivel de aproximadamente 400 metros. La bajada es más rápida. Hay quien sube en 4x4 y regresa andando.

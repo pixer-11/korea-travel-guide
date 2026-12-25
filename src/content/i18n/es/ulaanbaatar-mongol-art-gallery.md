@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: ulaanbaatar-mongol-art-gallery
-srcHash: 'b68c5febebec'
+srcHash: '7b657865461a'
 title: 'Mongol Art Gallery: guía de viaje de Ulán Bator'
 description: En el distrito de Bayanzürkh, en Ulán Bator, la Mongol Art Gallery es una galería de arte pequeña que recibe valoraciones buenas de forma constante. Su dirección es BZD - 26 khoroo.
 quickAnswer: En el distrito de Bayanzürkh, en Ulán Bator, la Mongol Art Gallery es una galería de arte pequeña que recibe valoraciones buenas de forma constante. Se encuentra en BZD - 26 khoroo. Actualmente abre de lunes a viernes de 10am–6pm y los fines de semana de 10am–5pm. La visita lleva entre 30–60 minutos. Lo más práctico es llegar en taxi o con una aplicación de transporte, indicando la dirección.
@@ -34,7 +34,7 @@ Ulán Bator no tiene metro, y en hora punta el tráfico de la avenida de la Paz 
 
 ## Ver, comprar y tramitar la exportación
 
-El horario actual es de 10am–6pm entre semana y de 10am–5pm sábados y domingos, de modo que los fines de semana cierra una hora antes. Corresponde a esta semana, y las galerías pequeñas suelen modificarlo en festivos y durante los cambios de exposición. Los cierres más probables coinciden con el Tsagaan Sar y el Naadam (a mediados de julio), así que consulte la ficha de Google antes de cruzar la ciudad.
+El horario es de 10am–6pm entre semana y de 10am–5pm sábados y domingos, de modo que los fines de semana cierra una hora antes. Las galerías pequeñas suelen modificar su horario en festivos y durante los cambios de exposición. Los cierres más probables coinciden con el Tsagaan Sar y el Naadam (a mediados de julio), así que compruébelo antes de cruzar la ciudad.
 
 Algunas costumbres prácticas le serán útiles:
 

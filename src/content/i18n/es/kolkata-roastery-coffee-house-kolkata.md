@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: kolkata-roastery-coffee-house-kolkata
-srcHash: 'cf5e2894ab12'
+srcHash: '7b30d0a5571a'
 title: 'Roastery coffee house !: dónde comer en Calcuta (4.5★)'
 description: 'Roastery coffee house ! es una cafetería de precio medio muy concurrida de Calcuta, situada dentro del South India Club, en 70B Hindustan Park, en la zona de Golpark–Gariahat, al sur de la ciudad. 4.5★ (9,800 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: Dentro del South India Club, en 70B Hindustan Park, en la zona de Golpark–Gariahat del sur de Calcuta, se encuentra Roastery coffee house !, una cafetería de precio medio que goza de gran popularidad. Esta semana abre todos los días de 8am a 11pm. Si busca una mesa tranquila, acuda entre las 8am y las 2pm los días laborables, o entre las 8am y las 11am los fines de semana. Conviene evitar los fines de semana de 3pm a 10pm, que es cuando suele haber más gente.
+quickAnswer: Dentro del South India Club, en 70B Hindustan Park, en la zona de Golpark–Gariahat del sur de Calcuta, se encuentra Roastery coffee house !, una cafetería de precio medio que goza de gran popularidad. Abre todos los días de 8am a 11pm. Si busca una mesa tranquila, acuda entre las 8am y las 2pm los días laborables, o entre las 8am y las 11am los fines de semana. Conviene evitar los fines de semana de 3pm a 10pm, que es cuando suele haber más gente.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar Roastery coffee house ! en Calcuta?
     a: La mayor calma suele darse entre las 8am y las 2pm los días laborables, y entre las 8am y las 11am los fines de semana. Procure no ir los fines de semana entre las 3pm y las 10pm, la franja de mayor afluencia.
@@ -46,7 +46,7 @@ La otra opción ferroviaria cercana es la estación de Ballygunge, en las línea
 
 ## La franja de las 8am
 
-Aquí la hora importa más que en la mayoría de las cafeterías. Actualmente abre a las 8am y cierra a las 11pm los siete días de esta semana, y las primeras horas son las más tranquilas.
+Aquí la hora importa más que en la mayoría de las cafeterías. Abre a las 8am y cierra a las 11pm los siete días de la semana, y las primeras horas son las más tranquilas.
 
 Entre semana, el periodo más sosegado suele ir de las 8am a las 2pm. Los fines de semana, esa calma se reduce a la franja de 8am–11am. Es el momento de venir si quiere una mesa para trabajar con el portátil, una conversación larga o un desayuno sin prisas.
 

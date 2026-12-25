@@ -67,6 +67,7 @@ faq:
 aiGenerated: true
 draft: false
 photoless: true
+updatedDate: '2026-12-25'
 ---
 
 Most visitors to Tbilisi do their looking from Narikala or Mtatsminda. This spot faces the other way. It's marked on Google simply as "Viewpoint", plus code MQW2+XR, and it sits on the green slopes at the city's western edge. From there the city spreads away from you to the east, and the dense blocks of Vake and Saburtalo fill the foreground.
@@ -75,7 +76,7 @@ It has only a modest number of reviews, and they are strongly positive. That's t
 
 ## A lookout with no ticket booth
 
-Keep your expectations right. This is a vantage point, not a monument. Google lists no gate, no entry desk and no fixed schedule, and it shows the spot as open 24 hours on every day of the current week.
+Keep your expectations right. This is a vantage point, not a monument. There's no gate, no entry desk and no fixed schedule: it's open around the clock.
 
 What you get is distance and height. Downtown Tbilisi sits in a river valley with hills on both sides. From the western slopes you look across the whole bowl, toward the ridges on the far side of the Mtkvari.
 

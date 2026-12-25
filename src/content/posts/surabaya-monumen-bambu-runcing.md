@@ -54,6 +54,7 @@ faq:
     a: "Tugu Pahlawan and the 10 November Museum, the Monumen Kapal Selam submarine museum, and the colonial-era Jalan Tunjungan are all a short ride away and make an easy half-day loop."
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-25'
 ---
 
 ## Spears in the middle of the traffic
@@ -84,7 +85,7 @@ Twenty to thirty minutes is plenty unless you are setting up careful photographs
 
 ## Getting the timing right in Surabaya's heat
 
-Google currently lists the grounds as open 24 hours. It is an open-air public space, but treat that as this week's listing and not a promise for every date. Surabaya is hot and humid all year, and the island has little shade at midday.
+It is an open-air public space, open around the clock. Surabaya is hot and humid all year, and the island has little shade at midday.
 
 That makes the time of day matter. Early morning is cooler and the light is softer on the concrete. Late afternoon is the other good window, as the heat eases and the shadows lengthen across the flower beds.
 

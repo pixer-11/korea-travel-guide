@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: paracas-reserva-nacional-de-paracas
-srcHash: '025505565638'
+srcHash: '9ffa45fa8e88'
 title: 'Reserva Nacional de Paracas: guía de viaje (4.6★)'
 description: 'Al sur del pueblo de Paracas, en la costa sur del Perú, se extiende la Reserva Nacional de Paracas, una reserva de desierto costero. 4.6★ (7,451 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: 'Justo al sur del pueblo de Paracas, en la costa sur del Perú, se encuentra la Reserva Nacional de Paracas, una reserva de desierto costero. A la mayoría de los visitantes les basta medio día para recorrerla: Playa Roja, el mirador de La Catedral y un almuerzo en Lagunillas. Conviene llegar a primera hora de la mañana, ya que el viento de Paracas suele arreciar a lo largo de la tarde. Según Google, la reserva abre actualmente de 9:00 AM a 4:00 PM.'
@@ -48,7 +48,7 @@ Desde el pueblo, la entrada de la reserva queda a pocos minutos en coche hacia e
 
 ## Cómo esquivar el viento y las furgonetas
 
-Según Google, la reserva abre actualmente todos los días de esta semana de 9:00 AM a 4:00 PM. Como los horarios de las áreas protegidas pueden variar a lo largo del año, consulte los canales oficiales del SERNANP antes de planear una visita a última hora.
+La reserva abre todos los días de 9:00 AM a 4:00 PM. Como los horarios de las áreas protegidas pueden variar a lo largo del año, consulte los canales oficiales del SERNANP antes de planear una visita a última hora.
 
 El nombre de Paracas suele asociarse al fuerte viento cargado de arena que barre la península. Dado que este viento acostumbra a arreciar después del mediodía, las mañanas suelen ser más despejadas y tranquilas para hacer fotos. Además, muchas excursiones visitan primero en barco las islas Ballestas y solo después envían sus furgonetas a la reserva. Si entra poco después de la apertura de las 9:00 AM, por lo general se adelantará a esa oleada.
 

@@ -54,6 +54,7 @@ faq:
     a: "The Gate of Harmonious Interest on Fisgard Street, the shops and bakeries of Chinatown, Market Square just off the Pandora end, and Lower Johnson Street's boutiques are all within a few minutes' walk."
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-25'
 ---
 
 ## Brick close enough to touch
@@ -98,6 +99,6 @@ Come out the Pandora end and you're a short walk from Market Square. It's a rest
 
 ## Timing your visit
 
-The listed hours are 8am–8pm Monday, Tuesday and Thursday through Sunday. On Wednesdays it opens later, at 10am. These hours are what Google shows this week and may change with the season, so check before planning an early or late visit. Individual shops keep their own hours inside that window.
+The alley is open 8am–8pm Monday, Tuesday and Thursday through Sunday. On Wednesdays it opens later, at 10am. Hours may change with the season, so check before planning an early or late visit. Individual shops keep their own hours inside that window.
 
 You don't need long here. Ten minutes covers a there-and-back walk, and half an hour lets you browse properly. Mid-morning, after the shops open, is a good bet: everything is open and the day-trippers from the harbour haven't filled Chinatown yet. Downtown Victoria is compact enough to fold this into any walking day without a car. City buses running along Douglas Street stop a couple of blocks away.

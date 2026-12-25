@@ -41,21 +41,22 @@ place:
 tags:
   - "naoshima"
   - "Benesse House Museum"
-quickAnswer: "Benesse House Museum is Tadao Ando's hillside contemporary art museum on the south coast of Naoshima, a short free shuttle ride from the Tsutsuji-so stop and about twenty minutes by bus or bike from Miyanoura Port. At the moment it is listed as open 8am–9pm every day of this week, which makes it the easiest major Naoshima museum to fit around ferry times. Give it one to two hours inside, plus time for the outdoor works along the shore."
+quickAnswer: Benesse House Museum is Tadao Ando's hillside contemporary art museum on the south coast of Naoshima, a short free shuttle ride from the Tsutsuji-so stop and about twenty minutes by bus or bike from Miyanoura Port. It is open 8am–9pm every day, which makes it the easiest major Naoshima museum to fit around ferry times. Give it one to two hours inside, plus time for the outdoor works along the shore.
 faq:
-  - q: "How do I get to Benesse House Museum from the ferry?"
-    a: "Ferries from Uno Port (Okayama) and Takamatsu Port arrive at Miyanoura Port. Take the town bus to Tsutsuji-so and transfer to the free Benesse Art Site shuttle, or rent a bicycle or e-bike near the port. The last stretch is uphill."
-  - q: "What are the opening hours?"
-    a: "Google currently lists it open 8am–9pm every day of this week. The museum is open every day of the year, 8am–9pm with last entry at 8pm; the official Benesse Art Site website posts any change."
-  - q: "How long should I spend there?"
-    a: "Allow one to two hours inside, plus extra time to walk down to Yayoi Kusama's yellow Pumpkin and the outdoor sculptures along the shore."
-  - q: "Do I need to book tickets in advance?"
-    a: "Tickets are sold at the entrance. Chichu Art Museum nearby uses timed online tickets, so check each site's rules separately on the official website."
-  - q: "Can I visit on a Monday?"
-    a: "Yes, it is listed as open on Mondays this week. Chichu Art Museum and Lee Ufan Museum usually close on Mondays, so Monday suits a visit centred on Benesse House and the outdoor works."
+  - q: How do I get to Benesse House Museum from the ferry?
+    a: Ferries from Uno Port (Okayama) and Takamatsu Port arrive at Miyanoura Port. Take the town bus to Tsutsuji-so and transfer to the free Benesse Art Site shuttle, or rent a bicycle or e-bike near the port. The last stretch is uphill.
+  - q: What are the opening hours?
+    a: The museum is open every day of the year, 8am–9pm, with last entry at 8pm; the official Benesse Art Site website posts any change.
+  - q: How long should I spend there?
+    a: Allow one to two hours inside, plus extra time to walk down to Yayoi Kusama's yellow Pumpkin and the outdoor sculptures along the shore.
+  - q: Do I need to book tickets in advance?
+    a: Tickets are sold at the entrance. Chichu Art Museum nearby uses timed online tickets, so check each site's rules separately on the official website.
+  - q: Can I visit on a Monday?
+    a: Yes, it is open on Mondays. Chichu Art Museum and Lee Ufan Museum usually close on Mondays, so Monday suits a visit centred on Benesse House and the outdoor works.
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-24'
+updatedDate: '2026-12-25'
 ---
 
 ## Concrete, glass and the Inland Sea

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: niagara-falls-clifton-hill
-srcHash: 'df1451841f1d'
+srcHash: '1b3e62d9fd06'
 title: 'Clifton Hill: guía de viaje de Niagara Falls (4.7★)'
 description: En Niagara Falls (Ontario), Clifton Hill es una calle turística corta y empinada que sube desde el río Niágara, junto al Rainbow Bridge, hasta Victoria Avenue. Tiene una valoración de 4.7★ (1,588 reseñas). Aquí encontrará las opiniones de los visitantes, los horarios y algunos consejos.
 quickAnswer: En Niagara Falls (Ontario), Clifton Hill es una calle turística corta y empinada que sube desde el río Niágara, junto al Rainbow Bridge, hasta Victoria Avenue. A ambos lados se apiñan la noria Niagara SkyWheel, campos de minigolf, museos de cera, casas del terror y restaurantes de cadena. Calcule entre 2 y 4 horas de visita y baje hasta los miradores de las cataratas, al pie de la cuesta. Antes de comprar entradas, consulte los precios y horarios en los carteles de cada atracción o en las webs oficiales.
@@ -79,7 +79,7 @@ Lo mejor de los alrededores de Clifton Hill no está en la propia calle. Baje ha
 
 Muy cerca se encuentran:
 
-- **Niagara City Cruises**, cuyos barcos zarpan del muelle situado bajo la cuesta y se adentran en la bruma al pie de las cataratas
+- **Niagara City Cruises**, cuyos barcos zarpan del muelle situado bajo la cuesta y se adentran en la bruma al pie de las cataratas (no navegan desde finales de diciembre hasta finales de marzo)
 - **El Rainbow Bridge**, que puede cruzarse a pie o en coche hasta Niagara Falls, en el estado de Nueva York (no olvide el pasaporte)
 - **Table Rock Centre**, al borde de las cataratas Herradura, a unos 20–25 minutos a pie hacia el sur
 - **Casino Niagara** y el complejo hotelero y de ocio de Falls Avenue, al pie de la cuesta

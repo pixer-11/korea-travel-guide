@@ -67,34 +67,18 @@ quickAnswer: >-
   to 12pm are the busiest.
 faq:
   - q: When is the quietest time to visit the Valley of the Kings?
-    a: >-
-      It's usually calmest from 3pm to 5pm on weekdays and from 2pm to 5pm at
-      weekends. Avoid weekend mornings from 7am to 12pm, which are the busiest.
-      Arrive early enough in the afternoon that the ticket office is still
-      selling tickets.
+    a: It's usually calmest from 3pm to 5pm on weekdays and from 2pm to 5pm at weekends. Avoid weekend mornings from 7am to 12pm, which are the busiest. Arrive early enough in the afternoon that the ticket office is still selling tickets.
   - q: How do I get to the Valley of the Kings from Luxor?
-    a: >-
-      Cross to the West Bank by the Luxor Bridge, the public ferry or a
-      motorboat. Then take a taxi past the Colossi of Memnon and up into the
-      hills. Many visitors hire a driver for the day to combine it with
-      Hatshepsut's temple and Medinet Habu.
+    a: Cross to the West Bank by the Luxor Bridge, the public ferry or a motorboat. Then take a taxi past the Colossi of Memnon and up into the hills. Many visitors hire a driver for the day to combine it with Hatshepsut's temple and Medinet Habu.
   - q: Is Tutankhamun's tomb included in the standard ticket?
-    a: >-
-      No. Tutankhamun's tomb (KV62), Seti I (KV17) and Ramesses VI (KV9) each
-      need a separate ticket from the visitor centre. The standard ticket covers
-      a set number of the other tombs that are open on the day.
+    a: No. Tutankhamun's tomb (KV62), Seti I (KV17) and Ramesses VI (KV9) each need a separate ticket from the visitor centre. The standard ticket covers a set number of the other tombs that are open on the day.
   - q: How long should I spend there?
-    a: >-
-      Plan on two to three hours for the standard tombs plus one add-on. Allow
-      half a day if you want to see several of the separately ticketed tombs.
+    a: Plan on two to three hours for the standard tombs plus one add-on. Allow half a day if you want to see several of the separately ticketed tombs.
   - q: What are the opening hours?
-    a: >-
-      It's currently open 6am–5pm every day of this week. Hours on the West Bank
-      shift through the year, so check the official site for the current month
-      before you go.
+    a: It's open 6am–5pm every day. Hours on the West Bank shift through the year, so check the official site for the current month before you go.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-11'
+updatedDate: '2026-12-25'
 ---
 
 ## A valley cut for the dead

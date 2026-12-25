@@ -16,41 +16,35 @@ heroImage:
     y: 50
 gallery: []
 place:
-  id: "ChIJ4xg3u_AoRUAR7NEa89VCxkw"
-  name: "Gudauri Ski Resort"
-  address: "Redco New, Gudauri 4702, Georgia"
+  id: ChIJ4xg3u_AoRUAR7NEa89VCxkw
+  name: Gudauri Ski Resort
+  address: Redco New, Gudauri 4702, Georgia
   rating: 4.6
   userRatingsTotal: 4657
-  googleMapsUrl: "https://maps.google.com/?cid=5532182678945321452&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=5532182678945321452&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 42.4676969
   lng: 44.49013360000001
-  phone: "+995 599 48 11 04"
-  openingHours:
-    - "Monday: 9:00 AM – 5:00 PM"
-    - "Tuesday: 9:00 AM – 5:00 PM"
-    - "Wednesday: 9:00 AM – 5:00 PM"
-    - "Thursday: 9:00 AM – 5:00 PM"
-    - "Friday: 9:00 AM – 5:00 PM"
-    - "Saturday: 9:00 AM – 5:00 PM"
-    - "Sunday: 9:00 AM – 5:00 PM"
+  phone: +995 599 48 11 04
+  hoursOmitted: 'season: lifts run late December to April, usually 10am–5pm'
 tags:
   - "gudauri"
   - "top attraction"
-quickAnswer: "Gudauri Ski Resort sits beside the Georgian Military Highway in Gudauri, roughly 120 km north of Tbilisi. It has more than 70km of slopes and some of the most open off-piste terrain in the Caucasus. This week the lifts run 9am–5pm daily, but hours change through the season, so check the official site before you drive up."
+quickAnswer: Gudauri Ski Resort sits beside the Georgian Military Highway in Gudauri, roughly 120 km north of Tbilisi. It has more than 70km of slopes and some of the most open off-piste terrain in the Caucasus. The 2026–27 season runs from 20 December to 18 April, and the lifts usually run 10am–5pm.
 faq:
-  - q: "How do I get to Gudauri Ski Resort from Tbilisi?"
-    a: "Follow the Georgian Military Highway (E117) north for about 120 km, which takes roughly 2–3 hours. Minibuses bound for Stepantsminda leave from Didube bus station and can drop you at Gudauri. A taxi or pre-booked transfer is easier if you have ski gear."
-  - q: "When is the best time to ski Gudauri?"
-    a: "The season usually runs from December into April, and the deepest snow tends to fall in mid-winter. Lift hours change through the season. This week they run 9am–5pm daily, so check the official site for the month you are going."
-  - q: "Is Gudauri good for off-piste skiing?"
-    a: "Yes. The treeless slopes are among the best freeride terrain in the Caucasus, and heli-skiing runs from here too. There is real avalanche risk, so hire a local guide and carry a transceiver, shovel and probe."
-  - q: "Can the road to Gudauri close?"
-    a: "Yes. Heavy snow or avalanche danger can close the highway near the Jvari Pass. Check conditions before you set off and leave a buffer day before flights home."
-  - q: "What is there to see near Gudauri?"
-    a: "The Russia–Georgia Friendship Monument is just north of the resort, above the Devil's Valley. Stepantsminda and Gergeti Trinity Church are about 40 km away over the Jvari Pass. Ananuri Fortress is on the drive up from Tbilisi."
+  - q: How do I get to Gudauri Ski Resort from Tbilisi?
+    a: Follow the Georgian Military Highway (E117) north for about 120 km, which takes roughly 2–3 hours. Minibuses bound for Stepantsminda leave from Didube bus station and can drop you at Gudauri. A taxi or pre-booked transfer is easier if you have ski gear.
+  - q: When is the best time to ski Gudauri?
+    a: The 2026–27 season is due to run from 20 December to 18 April. In most years it lasts from late December to April, and the deepest snow tends to fall in mid-winter. The lifts usually run 10am–5pm.
+  - q: Is Gudauri good for off-piste skiing?
+    a: Yes. The treeless slopes are among the best freeride terrain in the Caucasus, and heli-skiing runs from here too. There is real avalanche risk, so hire a local guide and carry a transceiver, shovel and probe.
+  - q: Can the road to Gudauri close?
+    a: Yes. Heavy snow or avalanche danger can close the highway near the Jvari Pass. Check conditions before you set off and leave a buffer day before flights home.
+  - q: What is there to see near Gudauri?
+    a: The Russia–Georgia Friendship Monument is just north of the resort, above the Devil's Valley. Stepantsminda and Gergeti Trinity Church are about 40 km away over the Jvari Pass. Ananuri Fortress is on the drive up from Tbilisi.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-25'
 ---
 
 ## Treeless slopes above the Aragvi
@@ -73,7 +67,7 @@ Every road in climbs from Tbilisi along the Georgian Military Highway (E117). Th
 The weather sets the timetable here. Heavy snow or avalanche danger can shut the highway near the Jvari Pass, sometimes for a day or more. Check the road status before you leave Tbilisi, and plan a buffer day before any flight home.
 
 - **Passes:** you buy them as rechargeable cards at the ticket offices by the lift stations. Current prices are posted there and on the resort's official site.
-- **Hours:** at the moment the lifts run 9am–5pm every day. Times shift through the season, and the last uphill ride leaves before closing.
+- **Hours:** the lifts usually run 10am–5pm in the season, and the last uphill ride leaves before closing.
 - **Off-piste:** the open slopes look gentle, but avalanches do happen in this terrain. Hire a local guide and carry a transceiver, shovel and probe. Never ski alone off the marked runs.
 - **Timing:** the gondolas closest to the hotels get the morning rush. Starting on a lift further from the base usually saves you some waiting.
 - **Money:** the currency is the Georgian lari. Card payment is common in the base area. Carry some cash for the roadside stalls on the drive.

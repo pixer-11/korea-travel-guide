@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: los-cabos-parque-nacional-cabo-pulmo
-srcHash: 'bf1b40d0e16d'
+srcHash: '3c32e7ea711c'
 title: 卡波普尔莫国家公园：洛斯卡沃斯旅行指南（4.8★）
 description: 卡波普尔莫国家公园（Parque Nacional Cabo Pulmo）是一座海洋国家公园，位于洛斯卡沃斯东岬，从圣何塞德尔卡沃向北驾车约两小时可达。园内守护着科尔特斯海为数不多的硬珊瑚礁之一。评分4.8★（2,359条评价），这里汇总了游客评价、开放时间和实用贴士。
 quickAnswer: 卡波普尔莫国家公园（Parque Nacional Cabo Pulmo）位于洛斯卡沃斯东岬，从圣何塞德尔卡沃（San José del Cabo）向北驾车约两小时即到。这座海洋国家公园以科尔特斯海为数不多的硬珊瑚礁之一为核心。建议在村里找一家持证的本地潜水或浮潜机构同行。公园目前公布的开放时间为上午8点至下午5点，但全年会有调整，上午的行程请按实际时间安排。

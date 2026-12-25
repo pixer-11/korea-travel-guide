@@ -1,19 +1,19 @@
 ---
 lang: es
 slug: quebec-city-montmorency-falls
-srcHash: 'c16bc4fe2b8f'
+srcHash: '2d3ea32a5ae5'
 title: 'Cataratas Montmorency: guía de viaje de la ciudad de Quebec (4.7★)'
 description: En el sector de Beauport, a unos 15 minutos en coche al este del Viejo Quebec, el río Montmorency se precipita 83 metros antes de unirse al San Lorenzo. Con una valoración de 4.7★ (39,082 reseñas), le contamos qué opinan los visitantes y le damos horarios y consejos.
-quickAnswer: Las cataratas Montmorency se encuentran en el sector de Beauport de la ciudad de Quebec, a unos 15 minutos en coche al este del Viejo Quebec. Allí el río Montmorency cae 83 metros antes de desembocar en el San Lorenzo. Actualmente abren de 9am–6pm, y la franja más tranquila, tanto entre semana como en fin de semana, va de 9am–10am. Conviene evitar los fines de semana entre las 11am y las 5pm, cuando se concentra la mayor afluencia.
+quickAnswer: Las cataratas Montmorency se encuentran en el sector de Beauport de la ciudad de Quebec, a unos 15 minutos en coche al este del Viejo Quebec. Allí el río Montmorency cae 83 metros antes de desembocar en el San Lorenzo. El parque está abierto todo el año, pero el teleférico y el centro de información tienen horarios de temporada y cierran varias semanas a finales de otoño y otra vez en enero, así que consulte su fecha en la web de la Sépaq. La hora más tranquila es de 9am a 10am; los fines de semana, evite la franja de 11am a 5pm.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar las cataratas Montmorency?
     a: La mayor calma se da entre las 9am y las 10am, tanto entre semana como en fin de semana. Los fines de semana entre las 11am y las 5pm son la franja de mayor afluencia, así que es mejor evitarlos.
   - q: ¿Cómo se llega a las cataratas Montmorency desde el Viejo Quebec sin coche?
-    a: El Métrobus 800 de la RTC une la ciudad con las cataratas. En coche, el parque queda a unos 12 km al este del Viejo Quebec. Hay aparcamientos de pago tanto abajo como arriba, y las tarifas figuran en la entrada y en el sitio web de la Sépaq.
+    a: El Métrobus 800 de la RTC une la ciudad con las cataratas. En coche, el parque queda a unos 12 km al este del Viejo Quebec. El aparcamiento es gratuito y el principal está abajo, junto al teleférico. Lo que se paga es la entrada al parque, los días en que sus servicios están en funcionamiento; las tarifas figuran en el sitio web de la Sépaq.
   - q: ¿Cuánto tiempo hay que dedicar a las cataratas Montmorency?
     a: Con unas dos horas le dará tiempo a recorrer el puente colgante, la escalera, el teleférico y los miradores. Si piensa lanzarse en tirolesa o comer en el Manoir Montmorency, calcule una hora más.
   - q: ¿Merece la pena visitar las cataratas Montmorency en invierno?
-    a: Sí. Al congelarse, la espuma forma al pie de la cascada un cono de hielo conocido como el pain de sucre (pan de azúcar). En los meses de hielo la escalera suele permanecer cerrada, y atracciones como el teleférico siguen horarios de temporada, de modo que conviene consultar antes el sitio web de la Sépaq.
+    a: Sí. Al congelarse, la espuma forma al pie de la cascada un cono de hielo conocido como el pain de sucre (pan de azúcar), y se puede seguir paseando por la pasarela del acantilado y el puente colgante. La escalera permanece cerrada todo el invierno y el teleférico solo funciona en determinadas fechas, de modo que conviene consultar antes el sitio web de la Sépaq.
   - q: ¿Qué hay cerca de las cataratas Montmorency?
     a: Justo al otro lado del puente que se divisa desde las cataratas está la isla de Orleans (Île d'Orléans), cuya carretera de circunvalación está salpicada de puestos de productos de granja. Más al este, siguiendo la Côte-de-Beaupré, se alza la basílica de Sainte-Anne-de-Beaupré.
 ---
@@ -26,36 +26,36 @@ Las cataratas son la pieza central del Parc de la Chute-Montmorency, un parque p
 
 ## Cuatro maneras de ver una misma cascada
 
-Como cada mirador ofrece una versión distinta de las cataratas, conviene probar al menos dos. El propio parque menciona senderos, escalones, un puente colgante y un teleférico, y cada elemento cumple una función concreta:
+Como cada mirador ofrece una versión distinta de las cataratas, conviene probar al menos dos:
 
 - **El puente colgante** atraviesa la cresta. Desde él se queda justo encima del punto en que el río se precipita al vacío, y el estruendo le llega a través de las tablas.
 - **La escalera panorámica** baja en zigzag por la pared del acantilado, junto a la cascada. Tiene cerca de 500 peldaños y varios rellanos donde detenerse a mirar.
 - **El teleférico** (téléphérique) comunica la zona baja con la parte alta, una alternativa cómoda para quien prefiera no subir a pie.
 - **Los senderos de lo alto del acantilado** parten del Manoir Montmorency y llevan a miradores sobre la desembocadura del río y la isla de Orleans.
 
-La mayoría de los visitantes hace un circuito: sube por un camino y baja por el otro. Subir en teleférico y bajar por la escalera resulta más llevadero para las rodillas y, además, le permite tener la cascada delante durante todo el descenso.
+De primavera a otoño, la mayoría de los visitantes hace un circuito: sube por un camino y baja por el otro. Subir en teleférico y bajar por la escalera resulta más llevadero para las rodillas y, además, le permite tener la cascada delante durante todo el descenso.
 
 ## Las cataratas Montmorency en invierno: el pan de azúcar
 
 El frío da lugar a algo que el verano nunca ofrece. La espuma de la cascada se congela al caer y, a lo largo del invierno, va formando un cono de hielo al pie del salto. Los quebequenses lo llaman *pain de sucre*, es decir, pan de azúcar. En los inviernos más duros alcanza tal altura que la parte baja de la cascada parece verterse sobre una colina blanca.
 
-El invierno también cambia la forma de recorrer el parque. En los meses de hielo la escalera suele estar cerrada, y tanto el teleférico como otras atracciones siguen sus propios horarios de temporada. Antes de ir, consulte en el sitio oficial del parque de la Sépaq qué está en funcionamiento. Abríguese contra el viento que sopla desde el río, porque al pie de la cascada la espuma helada lo cubre todo.
+El invierno también cambia la forma de recorrer el parque. La escalera y el paseo del lado este, al pie de la cascada, permanecen cerrados toda la temporada, y está prohibido subirse al pan de azúcar. La pasarela de lo alto del acantilado se mantiene limpia de nieve y lleva hasta el puente colgante. El teleférico solo funciona en determinadas fechas: en el invierno de 2026-27, del 19 de diciembre al 3 de enero (de 9:30am a 4:30pm, salvo el día de Navidad) y del 30 de enero al 31 de marzo (de 10am a 4pm). En las semanas intermedias el parque sigue abierto, sin servicios y sin cobrar entrada. Abríguese contra el viento que sopla desde el río, porque al pie de la cascada la espuma helada lo cubre todo.
 
 ## Cómo llegar desde el Viejo Quebec
 
-El parque está a unos 12 kilómetros al este del Viejo Quebec, siguiendo el curso del río. Lo más sencillo es ir en coche. Hay aparcamiento abajo, cerca de la estación del teleférico, y arriba, junto a la mansión. Ambos son de pago, y las tarifas se indican en la entrada del parque y en el sitio web de la Sépaq.
+El parque está a unos 12 kilómetros al este del Viejo Quebec, siguiendo el curso del río. Lo más sencillo es ir en coche, y aparcar es gratis. El aparcamiento principal está abajo, junto a La Manufacture, el edificio que reúne la estación del teleférico, el punto de información, la tienda y un local de bocadillos. El de arriba está reservado a los visitantes de la mansión. Lo que sí se paga es la entrada al parque, los días en que sus servicios están en funcionamiento, y el teleférico se cobra aparte. Las tarifas figuran en el sitio web de la Sépaq.
 
 Si no dispone de coche, el Métrobus 800 de la RTC lleva desde la ciudad hasta las cataratas, de modo que la visita se convierte en una cómoda excursión de media jornada en transporte público. Muchos circuitos organizados hacen aquí una parada de camino a la isla de Orleans o a Sainte-Anne-de-Beaupré, y esa es una de las razones por las que el parque se llena a media mañana.
 
-Elija el aparcamiento en función de dónde quiera empezar. Abajo tendrá la cascada justo enfrente y el teleférico a su lado. Arriba quedará junto a la mansión y al puente, por lo que la escalera será su camino de bajada.
+Empiece, pues, por abajo. Tendrá la cascada justo enfrente y la estación del teleférico al lado del aparcamiento. Suba en él, camine por lo alto del acantilado hasta el puente y, de primavera a otoño, baje por la escalera.
 
 ## Cómo esquivar las aglomeraciones del fin de semana
 
-Aquí la cuestión del horario es sencilla. La mayor tranquilidad se da entre las 9am y las 10am, tanto entre semana como en fin de semana. Ahora mismo el parque abre a las 9am, así que si llega a esa hora disfrutará del puente y de la escalera cuando aún están en calma.
+Aquí la cuestión del horario es sencilla. La mayor tranquilidad se da entre las 9am y las 10am, tanto entre semana como en fin de semana. Si llega a esa hora, disfrutará del puente cuando aún está en calma. En invierno el primer teleférico sale algo más tarde, a las 9:30am o a las 10am.
 
-Evite los fines de semana entre las 11am y las 5pm, la franja de mayor afluencia. Es entonces cuando el puente se llena de fotógrafos y en la escalera hay que avanzar al ritmo del grupo más lento. Si solo puede ir en fin de semana, llegue a las 9am o espere a última hora de la tarde, cuando la gente empieza a marcharse antes del cierre de las 6pm.
+Evite los fines de semana entre las 11am y las 5pm, la franja de mayor afluencia. Es entonces cuando el puente se llena de fotógrafos y en la escalera hay que avanzar al ritmo del grupo más lento. Si solo puede ir en fin de semana, llegue a las 9am o espere a última hora de la tarde, cuando la gente empieza a marcharse.
 
-El horario actual, de 9am–6pm, corresponde a esta semana y no es fijo. Los horarios del parque varían a lo largo del año y algunas atracciones cierran durante parte de la temporada, así que consulte en el sitio oficial el horario de este mes.
+El parque en sí no cierra en ninguna época del año. Los que sí paran son La Manufacture y el teleférico: en 2026-27, del 2 de noviembre al 18 de diciembre y de nuevo del 4 al 29 de enero, y en invierno su horario es más corto. Si cuenta con subir en teleférico, mire antes su fecha en el sitio oficial.
 
 ## Cómo moverse por el parque
 
@@ -63,9 +63,9 @@ Algunas costumbres le harán la visita más agradable:
 
 - **Suba la escalera en fila y por la derecha.** Por ella se circula en ambos sentidos, así que, para hacer fotos, apártese a un rellano en lugar de pararse a mitad de un tramo.
 - **Salude en francés.** El personal es bilingüe, pero en Quebec lo habitual es decir «bonjour» en el teleférico o en la mansión.
-- **Pague con tarjeta.** En todo Quebec es lo normal, también en las taquillas y los aparcamientos del parque.
+- **Pague con tarjeta.** En todo Quebec es lo normal, también en las taquillas del parque.
 - **Cuente con mojarse cerca del pie de la cascada.** El viento decide hacia dónde va la espuma, así que más que a usted conviene proteger la cámara.
-- **Reserve las actividades con antelación en temporada alta.** El parque cuenta con una tirolesa que cruza la cascada y con vías ferratas en el acantilado. En verano, resérvelas en el sitio web de la Sépaq en lugar de confiar en encontrar plaza al llegar.
+- **Reserve la tirolesa con antelación.** Cruza la ensenada frente a la cascada y funciona de mediados de junio a mediados de octubre. Resérvela en el sitio web de la Sépaq en lugar de confiar en encontrar plaza al llegar.
 
 ## La mansión y cuánto tiempo quedarse
 

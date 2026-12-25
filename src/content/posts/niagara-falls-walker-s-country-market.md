@@ -20,62 +20,33 @@ gallery: []
 place:
   id: ChIJidR6YVNe04kRC6_kSrYtbPw
   name: Walker's Country Market
-  address: '15796 Niagara River Pkwy, Niagara-on-the-Lake, ON L0S 1J0, Canada'
+  address: 15796 Niagara River Pkwy, Niagara-on-the-Lake, ON L0S 1J0, Canada
   rating: 4.6
   userRatingsTotal: 1828
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=18188963256006389515&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=18188963256006389515&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 43.2262582
   lng: -79.05868869999999
   phone: +1 905-468-2767
-  openingHours:
-    - 'Monday: 9:00 AM – 5:00 PM'
-    - 'Tuesday: 9:00 AM – 5:00 PM'
-    - 'Wednesday: 9:00 AM – 5:00 PM'
-    - 'Thursday: 9:00 AM – 5:00 PM'
-    - 'Friday: 9:00 AM – 5:00 PM'
-    - 'Saturday: 9:00 AM – 5:00 PM'
-    - 'Sunday: 9:00 AM – 5:00 PM'
+  hoursOmitted: seasonal shop, closed in winter; the listed 9 AM–5 PM were its hours in October 2026
 tags:
   - niagara falls
   - local market
-quickAnswer: >-
-  Walker's Country Market is a longtime fruit, bakery and sandwich shop at 15796
-  Niagara River Parkway in Niagara-on-the-Lake, a scenic drive north of Niagara
-  Falls along the river. Right now it opens 9am to 5pm each day of the week, so
-  it works as a lunch or snack stop between the Falls and Old Town. Come in
-  summer or early autumn for the most local fruit, and in the morning if you
-  want the best of the baked goods.
+quickAnswer: Walker's Country Market is a longtime fruit, bakery and sandwich shop at 15796 Niagara River Parkway in Niagara-on-the-Lake, a scenic drive north of Niagara Falls along the river. It's a seasonal shop that closes for the winter. From late spring to autumn it works as a lunch or snack stop between the Falls and Old Town. Come in summer or early autumn for the most local fruit, and in the morning if you want the best of the baked goods.
 faq:
   - q: Where exactly is Walker's Country Market?
-    a: >-
-      It's at 15796 Niagara River Pkwy, Niagara-on-the-Lake, ON. That's on the
-      Niagara River Parkway between Queenston and Old Town Niagara-on-the-Lake,
-      north of Niagara Falls.
+    a: It's at 15796 Niagara River Pkwy, Niagara-on-the-Lake, ON. That's on the Niagara River Parkway between Queenston and Old Town Niagara-on-the-Lake, north of Niagara Falls.
   - q: What are the opening hours?
-    a: >-
-      This week it opens 9am to 5pm, Monday to Sunday. Hours can change with the
-      season, so check the current listing before you make a special trip.
+    a: The market closes for the winter, and its hours move with the season. In late October 2026 it was open 9am to 5pm every day. Outside the main fruit months, call +1 905-468-2767 before you make a special trip.
   - q: What should I buy there?
-    a: >-
-      Get whatever local fruit is in season: strawberries and cherries in early
-      summer, peaches and plums later on, then pears and apples in autumn. There
-      are also baked goods, sandwiches for lunch, and jellies, jams and gourmet
-      gifts.
+    a: 'Get whatever local fruit is in season: strawberries and cherries in early summer, peaches and plums later on, then pears and apples in autumn. There are also baked goods, sandwiches for lunch, and jellies, jams and gourmet gifts.'
   - q: Can I take fruit from the market back to the US?
-    a: >-
-      Fresh fruit may be restricted or confiscated at the US border, so check US
-      Customs and Border Protection rules first. Sealed jams and baked goods are
-      usually the safer things to bring home.
-  - q: 'How long should I plan to spend, and what''s nearby?'
-    a: >-
-      Allow 20 to 45 minutes. Nearby you have Queenston Heights and Brock's
-      Monument, the Floral Clock, Queenston village, Parkway wineries and Old
-      Town Niagara-on-the-Lake.
+    a: Fresh fruit may be restricted or confiscated at the US border, so check US Customs and Border Protection rules first. Sealed jams and baked goods are usually the safer things to bring home.
+  - q: How long should I plan to spend, and what's nearby?
+    a: Allow 20 to 45 minutes. Nearby you have Queenston Heights and Brock's Monument, the Floral Clock, Queenston village, Parkway wineries and Old Town Niagara-on-the-Lake.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-28'
+updatedDate: '2026-12-25'
 ---
 
 ## A fruit stop on the slow road
@@ -94,11 +65,11 @@ What you find depends on the month. Across the region, it usually runs like this
 - **Mid to late summer:** peaches, plums, apricots
 - **Late summer into autumn:** pears, grapes, apples
 
-Outside the growing season, expect less fresh fruit and more preserves and baking. Ask at the counter what came in most recently. In a fruit-belt shop, that question gets you the best thing in the room.
+At the start and end of the season, expect less fresh fruit and more preserves and baking. Ask at the counter what came in most recently. In a fruit-belt shop, that question gets you the best thing in the room.
 
 ## Lunch on the river road
 
-The sandwiches make this a practical place to stop for lunch. At the moment the doors open at 9am and close at 5pm, with the same hours every day this week. Lunchtime fits easily inside that, and so does a mid-afternoon pastry run.
+The sandwiches make this a practical place to stop for lunch. It opens in the morning and trades through the afternoon, so lunchtime fits easily, and so does a mid-afternoon pastry run.
 
 Take your bag south to Queenston Heights Park, where Brock's Monument stands above the gorge and there are lawns for a picnic. Or take it north to the riverside pull-offs along the Parkway, where the far bank is New York State.
 
@@ -115,7 +86,7 @@ A few habits make the visit smoother:
 - **Don't tip.** Nobody expects a tip when you buy over a market counter in Ontario.
 - **Pay by tap if you can.** Contactless cards are the norm across Canada, but ask at the till if you're unsure what's accepted.
 - **Check prices on the signs.** Read the shelf labels and bin signs rather than guessing, because seasonal fruit is priced by the day.
-- **Get the timing right.** Arriving soon after 9am usually means a fuller bakery case before the midday Parkway traffic. Arriving just before 5pm means the shop is closing and the shelves have been picked over.
+- **Get the timing right.** Arriving soon after opening usually means a fuller bakery case before the midday Parkway traffic. By closing time the shelves have been picked over.
 - **Buy fruit last.** Ripe Niagara peaches bruise in a hot car. If you're driving in summer, a cooler bag earns its space.
 
 One mistake can actually cost you here. If you're crossing back into the United States, fresh fruit can be restricted or confiscated at the border. Check US Customs and Border Protection rules before you load up on peaches. Sealed jams and baked goods are usually the easier souvenir.

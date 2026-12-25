@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: orchard-road-yang-gallery
-srcHash: '9eea38c6f049'
+srcHash: '5d7d0491b5b4'
 title: 'YANG Gallery: guía de viaje de Orchard Road'
 description: 'En la planta baja del hotel Voco Orchard (581 Orchard Rd), en el local #01-11, se encuentra YANG Gallery, sobre la célebre Orchard Road de Singapur.'
 quickAnswer: 'En la planta baja del hotel Voco Orchard (581 Orchard Rd), en el local #01-11, se encuentra YANG Gallery, sobre la célebre Orchard Road de Singapur. Por ahora abre todos los días de la semana, de 10am–7pm, y recorrerla lleva entre 20–40 minutos. Para llegar, conviene bajarse en la estación de MRT Orchard o en la de Orchard Boulevard y caminar hacia el oeste por la avenida.'
@@ -43,7 +43,7 @@ En Singapur, las galerías comerciales suelen ser de entrada libre. Durante el h
 - **Mantenga bolsos y bebidas lejos de las obras.** Si compró un té de burbujas en algún quiosco de Orchard, es preferible terminarlo fuera.
 - **Converse con el personal.** Las preguntas sobre el proceso de un artista o sobre la exposición en curso son bienvenidas, y nadie lo presionará para comprar.
 
-Ahora mismo abre los siete días de la semana, de 10am–7pm, y esta semana no cierra ningún día entre semana. Al abrir a las 10am, encaja bien en una mañana temprana, antes de que se llenen los grandes centros comerciales. Las exposiciones cambian, de modo que conviene consultar los canales de la propia galería para saber qué se expone antes de desplazarse expresamente.
+Abre los siete días de la semana, de 10am–7pm. Al abrir a las 10am, encaja bien en una mañana temprana, antes de que se llenen los grandes centros comerciales. Las exposiciones cambian, de modo que conviene consultar los canales de la propia galería para saber qué se expone antes de desplazarse expresamente.
 
 ## Una tarde por el oeste de Orchard
 

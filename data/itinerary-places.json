@@ -199,7 +199,7 @@
   "christchurch-barnett-park-cave": {"best":["morning","afternoon"],"bad":["evening"]},
   "christchurch-cardboard-cathedral": {"best":["afternoon"],"bad":["evening"]},
   "christchurch-christchurch-botanic-gardens": {"best":["morning","afternoon"],"bad":["evening"]},
-  "christchurch-christchurch-tram": {"best":["afternoon"],"bad":["evening"],"stay":"A full narrated loop takes roughly an hour if you stay on board"},
+  "christchurch-christchurch-tram": {"best":["afternoon"],"bad":["evening"],"stay":"Allow an hour for the full narrated loop"},
   "christchurch-christchurch-tramway-restaurant": {"best":["evening"],"bad":["morning","afternoon"]},
   "christchurch-new-zealand-world-peace-bell": {"best":["morning","afternoon"],"bad":["evening"]},
   "christchurch-ravenscar-house-museum": {"best":["morning","afternoon"],"bad":["evening"]},

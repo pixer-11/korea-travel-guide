@@ -72,6 +72,7 @@ faq:
     a: "Chundzha is known for its thermal hot springs, and Charyn Canyon is to the west. The village is also a common stop on routes towards Kolsai Lakes and back to Almaty."
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-25'
 ---
 
 ## Midnight Kitchen on the Canyon Road
@@ -115,4 +116,4 @@ Practical points for the road:
 
 - Fuel up in Chundzha or earlier; stations thin out towards the canyon.
 - Summer afternoons in the Charyn area are hot and exposed, which is another reason to eat late.
-- The hours shown are this week's schedule; check the current listing before planning a midnight arrival.
+- Check the opening hours before planning a midnight arrival.

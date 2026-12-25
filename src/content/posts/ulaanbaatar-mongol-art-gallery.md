@@ -50,6 +50,7 @@ faq:
     a: "The Zanabazar Fine Arts Museum and the Mongolian National Modern Art Gallery on Sükhbaatar Square both pair well with it. Do those in the morning and this gallery in the afternoon."
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-25'
 ---
 
 ## A gallery in the eastern district
@@ -68,7 +69,7 @@ Ulaanbaatar has no metro, and traffic on Peace Avenue (Enkh Taivny Örgön Chöl
 
 ## Looking, buying, and the export paperwork
 
-Hours are currently 10am–6pm on weekdays and 10am–5pm on Saturday and Sunday, so weekend visits end an hour earlier. These are this week's times, and small galleries change them around holidays and exhibition changeovers. Tsagaan Sar and Naadam (mid-July) are the most likely closures, so check the Google listing before you travel across town.
+The gallery is open 10am–6pm on weekdays and 10am–5pm on Saturday and Sunday, so weekend visits end an hour earlier. Small galleries change their hours around holidays and exhibition changeovers. Tsagaan Sar and Naadam (mid-July) are the most likely closures, so check before you travel across town.
 
 Some practical habits help here:
 

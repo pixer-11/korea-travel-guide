@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: banff-banff-park-museum-national-historic-site
-srcHash: 'ba53105272c4'
+srcHash: '2ec440018b12'
 title: 'Sitio Histórico Nacional Banff Park Museum: guía de viaje'
 description: En el 91 Banff Ave, en pleno centro de Banff, se alza el Sitio Histórico Nacional Banff Park Museum, al final de la calle principal que da al río y junto al puente del río Bow (Bow River Bridge). Tiene una valoración de 4.6★ (912 reseñas). Aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
-quickAnswer: En el 91 Banff Ave, en pleno centro de Banff, se encuentra el Sitio Histórico Nacional Banff Park Museum. Está al final de la calle principal, del lado del río, junto al puente del río Bow (Bow River Bridge). Es un pequeño museo de historia natural donde, en un edificio de madera de 1903, se recorre en una hora la fauna disecada de las Rocosas. Actualmente abre de jueves a lunes de 9:30am–5pm y cierra martes y miércoles. Como Parks Canada modifica el horario a lo largo del año, conviene consultar antes la web oficial.
+quickAnswer: En el 91 Banff Ave, en pleno centro de Banff, se encuentra el Sitio Histórico Nacional Banff Park Museum. Está al final de la calle principal, del lado del río, junto al puente del río Bow (Bow River Bridge). Es un pequeño museo de historia natural donde, en un edificio de madera de 1903, se recorre en una hora la fauna disecada de las Rocosas. Parks Canada solo lo abre del 15 de mayo al 15 de octubre, de jueves a lunes de 9:30am a 5pm. Cierra los martes, los miércoles y todo el invierno; en esa época, vaya en su lugar al Whyte Museum o a Cave and Basin.
 faq:
   - q: ¿Qué días abre el Banff Park Museum?
-    a: Actualmente abre lunes, jueves, viernes, sábado y domingo de 9:30am–5pm, y cierra martes y miércoles. Parks Canada modifica el horario a lo largo del año, de modo que antes de ir conviene consultar en la web oficial el calendario del mes en curso.
+    a: Del 15 de mayo al 15 de octubre abre de jueves a lunes, de 9:30am a 5pm, y cierra los martes y los miércoles. Del 16 de octubre al 14 de mayo permanece cerrado.
   - q: ¿Cuánto tiempo hace falta para visitar el Banff Park Museum?
     a: Con una hora, a buen ritmo, se recorren las dos plantas. Si desea leer con detenimiento las cartelas o charlar con los guías intérpretes de Parks Canada, reserve algo más de tiempo.
   - q: ¿Dónde está y cómo se llega?
@@ -51,11 +51,11 @@ Si se aloja más lejos, en Tunnel Mountain o cerca del Banff Springs Hotel, pued
 
 El aparcamiento en el centro se llena y las normas varían, por lo que conviene consultar antes el mapa de estacionamiento del ayuntamiento de Banff (Town of Banff). Muchos visitantes dejan el coche en las afueras y llegan a pie o en autobús.
 
-## Una semana de cinco días
+## Un museo de verano que abre cinco días
 
-El horario pilla desprevenida a más de una persona. Actualmente el museo abre lunes, jueves, viernes, sábado y domingo de 9:30am–5pm, y **cierra martes y miércoles**. Si su viaje a Banff cae entre semana, programe la visita para el principio o el final de la estancia.
+El horario pilla desprevenida a más de una persona. El museo solo abre del 15 de mayo al 15 de octubre y, dentro de esas fechas, de jueves a lunes de 9:30am a 5pm. **Cierra los martes, los miércoles y todo el invierno**. Si su viaje de verano cae entre semana, programe la visita para el principio o el final de la estancia.
 
-Se trata del horario de esta semana, no de uno fijo. Los sitios de Parks Canada cambian de horario según la temporada y pueden cerrar algunos festivos, así que consulte en la página oficial del Banff Park Museum el horario del mes en curso. La entrada es de pago; consulte la tarifa vigente en la página oficial.
+Entre mediados de octubre y mediados de mayo solo podrá ver el edificio por fuera. Si en invierno busca una hora bajo techo, el Whyte Museum, en Bear Street, abre a diario casi todo el año, y Cave and Basin abre de jueves a lunes en los meses fríos. La entrada al museo del parque es de pago; consulte la tarifa vigente en la página de Parks Canada.
 
 A la mayoría le basta con una hora. Si quiere leer todas las cartelas o volver a la planta principal tras recorrer la galería, cuente con algo más. Es un plan ideal para una tarde lluviosa, cuando los senderos están en malas condiciones y el pueblo se llena de gente sin saber adónde ir.
 

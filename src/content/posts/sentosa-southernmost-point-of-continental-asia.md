@@ -67,6 +67,7 @@ faq:
     a: "Currently it is open 9am–6:30pm every day. Hours on Sentosa can change, so check Sentosa's official website before you go."
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-25'
 ---
 
 ## A bridge that moves under your feet
@@ -114,7 +115,7 @@ The rule here is simple: the bridge is narrow, and everyone wants the same photo
 
 People generally keep to one side of the bridge so others can pass the opposite way. Don't stop dead in the middle for a selfie when there's a line behind you. Step off at the islet end, then shoot back towards the beach.
 
-At the moment the islet is open from 9am to 6:30pm every day of this week. Hours on Sentosa can change, so check the official site before planning a late visit.
+The islet is open from 9am to 6:30pm every day. Hours on Sentosa can change, so check the official site before planning a late visit.
 
 ## Making a morning of Sentosa's south shore
 

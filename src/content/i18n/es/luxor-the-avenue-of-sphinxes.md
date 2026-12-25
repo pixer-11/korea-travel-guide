@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: luxor-the-avenue-of-sphinxes
-srcHash: '9e1cec42bed9'
+srcHash: '764e4e85375d'
 title: 'La Avenida de las Esfinges: guía de viaje de Luxor (4.7★)'
 description: 'Con unos 2,7 km de recorrido por la orilla oriental de Luxor, la Avenida de las Esfinges une el templo de Karnak, al norte, con el templo de Luxor, junto a la Corniche del Nilo. Valoración de 4.7★ (973 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: Con unos 2,7 km de recorrido por la orilla oriental de Luxor, la Avenida de las Esfinges une el templo de Karnak, al norte, con el templo de Luxor, situado junto a la Corniche del Nilo. Según el horario publicado actualmente, abre de 6:00 AM a 5:00 PM, de modo que conviene recorrerla temprano, antes de que apriete el calor. A pie se tarda alrededor de una hora; también puede combinarse con la visita a cualquiera de los dos templos.
@@ -38,7 +38,7 @@ Para recorrerla entera a buen paso, calcule entre 40 y 60 minutos. Si se detiene
 
 ## Cuándo recorrerla
 
-La sombra escasea enseguida. Apenas hay árboles a lo largo de la avenida, y en Luxor el calor es extremo desde finales de la primavera hasta principios del otoño. Según Google, esta semana abre todos los días de 6:00 AM a 5:00 PM. Dado que los recintos arqueológicos de Egipto modifican sus horarios según la temporada, conviene confirmarlo en la entrada o en los canales oficiales de antigüedades egipcias.
+La sombra escasea enseguida. Apenas hay árboles a lo largo de la avenida, y en Luxor el calor es extremo desde finales de la primavera hasta principios del otoño. Abre todos los días de 6:00 AM a 5:00 PM. Dado que los recintos arqueológicos de Egipto modifican sus horarios según la temporada, conviene confirmarlo en la entrada o en los canales oficiales de antigüedades egipcias.
 
 Madrugar tiene una doble ventaja: el aire es más fresco y la luz, baja y rasante, realza los rostros de las esfinges. Muchos visitantes se limitan a contemplar la avenida desde el patio delantero del templo de Luxor, por lo que el tramo central suele estar relativamente tranquilo. Es un buen lugar para bajar el ritmo entre los dos grandes complejos.
 

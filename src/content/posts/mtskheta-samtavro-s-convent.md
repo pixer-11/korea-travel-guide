@@ -76,7 +76,7 @@ faq:
       same UNESCO World Heritage listing as Samtavro.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-20'
+updatedDate: '2026-12-25'
 ---
 
 ## Stone walls, a working convent
@@ -123,7 +123,7 @@ You'll see Georgians cross themselves three times, right to left, at the door. N
 
 ## Timing your visit
 
-At the moment, Google lists the convent as open 9am–7pm every day of the week. Religious sites change their hours for feast days and services, so treat these as this week's times and not a permanent schedule.
+The convent is open 9am–7pm every day of the week. Religious sites change their hours for feast days and services, so check again before a late visit.
 
 Arriving soon after the 9am opening usually beats the day-tour groups from Tbilisi. Those groups tend to start at Jvari and reach town later in the morning. Major Orthodox feasts draw large crowds of pilgrims, especially days linked to Saint Nino and Saint Gabriel. On those days the grounds are fuller, and you'll also see the convent at its most devoted.
 

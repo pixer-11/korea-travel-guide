@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: ollantaytambo-sitio-arqueologico-pinkuylluna
-srcHash: '9bfe38eb6eb4'
+srcHash: '042f003b719c'
 title: 'Sitio arqueológico Pinkuylluna: guía de viaje de Ollantaytambo'
 description: 'En la montaña que domina el pueblo de Ollantaytambo se alzan las ruinas de los almacenes incas de Pinkuylluna, a las que se sube por un empinado sendero de piedra que arranca de la calle Lares, junto a la plaza principal. 4.7★ (862 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En la montaña que se levanta justo encima del pueblo de Ollantaytambo se encuentran las ruinas de Pinkuylluna, unos antiguos almacenes incas. Se llega a ellas por un empinado sendero de piedra que sale de la calle Lares, muy cerca de la plaza principal. El horario actual es de 7:30am–4:30pm, así que conviene empezar la subida a media tarde como muy tarde. Entre subir, contemplar la fortaleza de enfrente y volver a bajar, calcule de 1–2 horas en total.
@@ -57,7 +57,7 @@ Desde el lado de la fortaleza, muchos señalan en Pinkuylluna una formación roc
 
 ## Cómo subir a Pinkuylluna con sensatez
 
-Aquí importa más elegir bien el momento que la forma física. Esta semana el sitio abre todos los días de 7:30am–4:30pm, aunque los sitios arqueológicos del Valle Sagrado pueden modificar su horario según la temporada. Compruébelo en la entrada o en el pueblo antes de organizar la visita.
+Aquí importa más elegir bien el momento que la forma física. El sitio abre todos los días de 7:30am–4:30pm, aunque los sitios arqueológicos del Valle Sagrado pueden modificar su horario según la temporada. Compruébelo en la entrada o en el pueblo antes de organizar la visita.
 
 - **Madrugue si puede.** Salir poco después de la apertura le permitirá disfrutar de un aire más fresco y de una luz más suave sobre la fortaleza de enfrente.
 - **No lo deje para muy tarde.** Si empieza después de las 3:30pm, apenas tendrá tiempo antes de que cierren.

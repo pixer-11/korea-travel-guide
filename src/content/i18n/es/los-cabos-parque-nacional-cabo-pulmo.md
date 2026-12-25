@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: los-cabos-parque-nacional-cabo-pulmo
-srcHash: 'bf1b40d0e16d'
+srcHash: '3c32e7ea711c'
 title: 'Parque Nacional Cabo Pulmo: guía de viaje de Los Cabos (4.8★)'
 description: En el East Cape de Los Cabos, a unas dos horas en coche al norte de San José del Cabo, el Parque Nacional Cabo Pulmo protege uno de los pocos arrecifes de coral duro del mar de Cortés. Con 4.8★ (2,359 reseñas), le contamos qué opinan los visitantes, cuáles son los horarios y qué conviene saber antes de ir.
 quickAnswer: A unas dos horas en coche al norte de San José del Cabo, en el East Cape de Los Cabos, se encuentra el Parque Nacional Cabo Pulmo, un parque marino que gira en torno a uno de los pocos arrecifes de coral duro del mar de Cortés. Lo recomendable es contratar la salida con alguno de los operadores locales de buceo o esnórquel del pueblo que cuentan con licencia. Organice la mañana según el horario publicado por el parque, que hoy es de 8am–5pm, aunque varía a lo largo del año.
@@ -62,7 +62,7 @@ La mejor temporada depende de lo que quiera ver. Entre diciembre y marzo, las ba
 
 En primavera llegan las mantas mobula, que a veces forman grandes bancos y saltan por completo fuera del agua. Entre el verano y el otoño el agua está más cálida y la visibilidad suele ser la mejor del año. Esa época coincide, sin embargo, con la temporada de huracanes, así que deje margen en sus fechas. El viento, por otra parte, puede obligar a cancelar las salidas en cualquier mes.
 
-Por ahora el parque abre todos los días de 8am–5pm, pero tome ese dato como el horario de esta semana. En las áreas protegidas, los horarios pueden variar según la temporada y los días festivos, por lo que conviene consultar los canales oficiales de la CONANP antes de emprender dos horas de carretera.
+El parque abre todos los días de 8am–5pm. En las áreas protegidas, los horarios pueden variar según la temporada y los días festivos, por lo que conviene consultar los canales oficiales de la CONANP antes de emprender dos horas de carretera.
 
 ## Más que una excursión de un día
 

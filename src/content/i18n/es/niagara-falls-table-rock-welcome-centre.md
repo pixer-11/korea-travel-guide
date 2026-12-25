@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: niagara-falls-table-rock-welcome-centre
-srcHash: '16021ed1d033'
+srcHash: 'd1b1555c7210'
 title: 'Table Rock Welcome Centre: guía de viaje de las cataratas del Niágara (4.6★)'
 description: Al borde mismo de las cataratas Horseshoe, en la Niagara River Parkway de Niagara Falls (Ontario), se encuentra el Table Rock Welcome Centre. Con una valoración de 4.6★ en 2,539 reseñas, aquí encontrará las opiniones de los visitantes, los horarios y consejos útiles.
-quickAnswer: En la Niagara River Parkway de Niagara Falls (Ontario), justo al borde de las cataratas Horseshoe, se alza el Table Rock Welcome Centre. En tierra firme no hay otro lugar desde el que pueda acercarse más a las cataratas, y la atracción Journey Behind the Falls comienza dentro del propio edificio. Según Google, el recinto permanece abierto las 24 horas, aunque las tiendas y atracciones tienen horarios propios que varían según la temporada.
+quickAnswer: En la Niagara River Parkway de Niagara Falls (Ontario), justo al borde de las cataratas Horseshoe, se alza el Table Rock Welcome Centre. En tierra firme no hay otro lugar desde el que pueda acercarse más a las cataratas, y la atracción Journey Behind the Falls comienza dentro del propio edificio. A la barandilla exterior se puede acudir también a primera hora y ya entrada la noche, con el edificio cerrado. Este abre a las 9am y cierra entre las 4pm de pleno invierno y las 9pm del verano.
 faq:
   - q: ¿El Table Rock Welcome Centre está abierto por la noche?
-    a: Según Google, el recinto está abierto actualmente las 24 horas, de modo que puede acudir al mirador exterior después del anochecer para ver las cataratas iluminadas. Las tiendas, el restaurante y Journey Behind the Falls cierran antes, con horarios que varían según la temporada. Consulte los de este mes en la web oficial de Niagara Parks.
+    a: La barandilla exterior, sí, y al anochecer las cataratas se iluminan. El edificio tiene un horario más corto. Abre a las 9am, o a las 8am en pleno verano. Cierra a las 4pm los días laborables de enero y febrero, entre las 5pm y las 8pm en primavera y otoño, y a las 9pm en verano. La web oficial de Niagara Parks indica el horario de cada fecha.
   - q: ¿Cómo se llega a Table Rock desde Clifton Hill o desde los hoteles de Fallsview?
     a: Desde Clifton Hill, camine hacia el sur por el paseo ribereño atravesando Queen Victoria Park; son aproximadamente 1.5 km. Desde Fallsview, tome el funicular Falls Incline Railway, que baja desde Portage Road. Los autobuses WEGO de Niagara Parks también paran en Table Rock.
   - q: ¿Cuánto tiempo conviene dedicar a Table Rock?
@@ -28,7 +28,7 @@ El nombre procede de una plataforma de roca plana que en otro tiempo sobresalía
 
 El centro sirve como punto de partida para conocer las cataratas. En su interior encontrará:
 
-- **Journey Behind the Falls:** un ascensor desciende a través de la roca madre hasta unos túneles con ventanas que dan a la cortina de agua por detrás, así como a una plataforma inferior situada en la base. Se reparten chubasqueros.
+- **Journey Behind the Falls:** un ascensor desciende a través de la roca madre hasta unos túneles con ventanas que dan a la cortina de agua por detrás, así como a una plataforma inferior situada en la base. Se reparten chubasqueros. En invierno el hielo obliga a cerrar la plataforma inferior.
 - **Plantas de observación cubiertas:** desde ellas se contemplan las cataratas a través de un cristal, por lo que son la mejor opción en días de lluvia o durante el invierno del Niágara.
 - **Tiendas y restauración:** salas de recuerdos y restaurantes informales gestionados por Niagara Parks.
 
@@ -46,7 +46,7 @@ Lo ideal es desplazarse a pie. Desde Table Rock, el paseo ribereño discurre hac
 
 Table Rock es un lugar muy conocido y concurrido, así que nadie tiene la barandilla para sí solo. Estos consejos le serán útiles:
 
-- **Vaya a primera hora de la mañana o cuando ya haya anochecido.** Actualmente Google indica que el recinto está abierto a todas horas. Los grupos organizados llegan a media mañana y se quedan toda la tarde, de modo que al principio y al final del día suele haber más espacio. Lo que permanece abierto hasta tarde es el mirador exterior. Los horarios de las tiendas y de Journey Behind the Falls cambian a lo largo del año; consulte en la web oficial de Niagara Parks los de este mes.
+- **Vaya a primera hora de la mañana o cuando ya haya anochecido.** Los grupos organizados llegan a media mañana y se quedan toda la tarde, de modo que al principio y al final del día suele haber más espacio. La barandilla del paseo no depende del horario del edificio. Las tiendas y Journey Behind the Falls cierran a horas distintas según la época del año, así que consulte la de su fecha en la web oficial de Niagara Parks.
 - **Espere a que se enciendan las luces.** Cada noche las cataratas se iluminan de colores. En verano suele haber también fuegos artificiales, cuyas fechas aparecen en el calendario de Niagara Parks.
 - **Tenga en cuenta el viento.** Los días de brisa, la llovizna de las cataratas Horseshoe empapa la barandilla. Guarde el teléfono en una bolsa con cierre hermético o colóquese algo más atrás a lo largo del muro.
 - **Pague con tarjeta.** En Canadá se paga sin contacto prácticamente en todas partes. Si le atienden en mesa en el restaurante, lo habitual es dejar una propina del 15–20%.

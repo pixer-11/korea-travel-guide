@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: christchurch-christchurch-botanic-gardens
-srcHash: '00f6711a0dac'
+srcHash: '5c70f87da849'
 title: 'Jardines Botánicos de Christchurch: guía de viaje (4.7★)'
 description: En pleno centro de Christchurch (Christchurch Central City), sobre Rolleston Avenue, los Jardines Botánicos ocupan un rincón de Hagley Park que el río Avon rodea por tres de sus lados. Con una valoración de 4.7★ (15,030 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y consejos prácticos.
-quickAnswer: En pleno centro de Christchurch (Christchurch Central City), sobre Rolleston Avenue, los Jardines Botánicos ocupan un rincón de Hagley Park que el río Avon rodea por tres de sus lados. No se paga entrada. Para recorrer la rosaleda, la sección de flora autóctona y el invernadero de Cuningham House conviene reservar entre dos y tres horas. Las puertas abren ahora a las 7am, aunque el horario varía según la estación; consulte la web del ayuntamiento para saber a qué hora cierran este mes.
+quickAnswer: En pleno centro de Christchurch (Christchurch Central City), sobre Rolleston Avenue, los Jardines Botánicos ocupan un rincón de Hagley Park que el río Avon rodea por tres de sus lados. No se paga entrada. Para recorrer la rosaleda, la sección de flora autóctona y el invernadero de Cuningham House conviene reservar entre dos y tres horas. Las puertas abren a las 7am todo el año y cierran entre las 6:30pm y las 9pm, según la estación; los invernaderos abren de 10am a 4pm.
 faq:
   - q: ¿Dónde está la entrada de los Jardines Botánicos de Christchurch?
     a: El acceso principal se encuentra en Rolleston Avenue, en el centro de Christchurch (Christchurch Central City), justo al lado del Museo de Canterbury (Canterbury Museum). Desde Cathedral Square se llega en unos 10–15 minutos a pie caminando hacia el oeste por Worcester Boulevard. El tranvía histórico también para muy cerca.
   - q: ¿Cuánto tiempo conviene dedicar a los jardines?
     a: Con dos o tres horas basta para dar una vuelta que incluya la Fuente del Pavo Real (Peacock Fountain), la Rosaleda Central, Cuningham House, la sección de flora autóctona y la orilla del río. Si piensa hacer un pícnic o pasear en batea por el Avon, calcule algo más.
   - q: ¿Cuál es el horario?
-    a: Esta semana el recinto abre de 7am a 8:30pm, pero la hora de cierre cambia con cada estación. Los invernaderos cierran antes que los jardines exteriores, así que antes de ir conviene consultar la página de los Jardines Botánicos del Ayuntamiento de Christchurch (Christchurch City Council).
+    a: Las puertas abren a las 7am todo el año. Cierran a las 9pm de noviembre a febrero, a las 8:30pm en marzo y octubre, y a las 6:30pm de abril a septiembre. Los invernaderos abren todos los días de 10am a 4pm.
   - q: ¿Cuál es la mejor época para visitarlos?
     a: La primavera (septiembre–noviembre) trae la floración de los árboles y los narcisos; el verano (diciembre–febrero), las rosas en todo su esplendor; y el otoño (marzo–mayo), los colores de los árboles junto al río. En invierno, el gran atractivo es el cálido invernadero de Cuningham House.
   - q: ¿Qué más hay cerca?
@@ -45,7 +45,7 @@ Durante el invierno de Canterbury, no hay en la ciudad sala más cálida que est
 
 La humedad se nota de verdad: quítese una prenda antes de entrar y cuente con que las gafas se le empañarán durante un minuto. Muy cerca, la pequeña Foweraker House alberga plantas alpinas y helechos en un ambiente más fresco, un contraste curioso después del calor.
 
-Los invernaderos cierran antes que los jardines exteriores. Si son el motivo de su visita, consulte el horario en la página de los Jardines Botánicos del ayuntamiento y llegue con tiempo de sobra antes del cierre.
+Los invernaderos abren todos los días de 10am a 4pm, muchas menos horas que los jardines exteriores. Si son el motivo de su visita, empiece por ellos y deje el césped y la orilla del río para después.
 
 ## Las estaciones del jardín
 
@@ -56,7 +56,7 @@ Lo que vea dependerá del calendario. Christchurch presume de ser la Ciudad Jard
 - **Otoño (marzo–mayo):** a orillas del río, los árboles ingleses, muchos de ellos plantados en las primeras décadas del jardín, se tiñen de dorado y rojo
 - **Invierno (junio–agosto):** ramas desnudas, mañanas de escarcha y un Cuningham House más acogedor que nunca
 
-El horario también cambia con las estaciones. Esta semana las puertas abren a las 7am y cierran a las 8:30pm, pero la hora de cierre varía a lo largo del año. Si piensa ir a última hora, consulte antes la página oficial.
+El horario también cambia con las estaciones. Las puertas abren a las 7am todo el año, pero cierran a las 9pm de noviembre a febrero, a las 8:30pm en marzo y octubre, y a las 6:30pm de abril a septiembre. El centro de visitantes y su cafetería cierran antes: a las 5pm la mayor parte del año y a las 4pm de junio a agosto.
 
 ## Cómo llegar por Rolleston Avenue
 

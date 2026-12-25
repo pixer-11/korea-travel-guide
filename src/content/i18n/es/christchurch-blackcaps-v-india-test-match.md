@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: christchurch-blackcaps-v-india-test-match
-srcHash: '9b148c25d826'
+srcHash: '222de9311a70'
 title: 'Test BLACKCAPS-India en Christchurch: fechas, entradas y estadio'
 description: Las fechas anunciadas para el test entre los BLACKCAPS e India en Christchurch iban del viernes 27 de noviembre al martes 1 de diciembre de 2026, con el Hagley Oval como sede.
 quickAnswer: Las fechas anunciadas para el test entre los BLACKCAPS e India en Christchurch iban del viernes 27 de noviembre al martes 1 de diciembre de 2026. La sede era el Hagley Oval, el campo de test de la ciudad. Se trata de un óvalo rodeado de taludes de césped, situado dentro de Hagley Park, en el borde occidental del centro. El sábado y el domingo correspondían a la segunda y la tercera jornada.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Qué se llevaba para pasar el día en los taludes de césped?
     a: Los habituales llevan una manta o una silla baja, un sombrero de ala ancha, protector solar y una prenda de abrigo para la sesión de la tarde. A comienzos del verano, los niveles de radiación UV en Nueva Zelanda son altos, y los taludes apenas tienen sombra.
   - q: ¿Qué había cerca para las pausas o para después de un final anticipado?
-    a: El Jardín Botánico de Christchurch queda a unos diez minutos a pie. El Canterbury Museum, el Arts Centre, el tranvía histórico, los paseos en batea por el Avon y el Riverside Market están todos a poca distancia caminando.
+    a: El Jardín Botánico de Christchurch queda a unos diez minutos a pie. El Arts Centre, el tranvía histórico, los paseos en batea por el Avon, el Riverside Market y la sede temporal y gratuita del Canterbury Museum, en 66 Gloucester Street, están todos a poca distancia caminando.
 ---
 
 ## Cinco días con un fin de semana en medio
@@ -80,7 +80,7 @@ El óvalo se encuentra en el mejor espacio verde de la ciudad, de modo que las p
 
 Un poco más allá están los lugares que la mayoría de los visitantes recorre en una mañana libre:
 
-- **El Canterbury Museum y el Arts Centre**, los edificios de piedra de estilo neogótico de Rolleston Avenue
+- **El Arts Centre**, los edificios de piedra de estilo neogótico junto a Rolleston Avenue. El Canterbury Museum, enfrente, está cerrado por reforma y tiene una sede temporal gratuita en 66 Gloucester Street
 - **El tranvía de Christchurch**, un circuito histórico por el centro de la ciudad
 - **Los paseos en batea por el Avon**, el río que atraviesa el jardín botánico y el parque
 - **El Riverside Market**, un mercado gastronómico cubierto en el límite del centro

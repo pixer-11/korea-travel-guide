@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: montreal-saint-joseph-s-oratory-of-mount-royal
-srcHash: 'ab982f0304b4'
+srcHash: 'ce093a018662'
 title: 'Oratorio de San José del Monte Real: guía de viaje de Montreal'
 description: En la ladera noroeste del Monte Real, dentro del barrio montrealés de Côte-des-Neiges, se alza el Oratorio de San José, a poca distancia a pie de la estación de metro Côte-des-Neiges, en la línea azul. Con una valoración de 4.8★ (25,992 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: En la ladera noroeste del Monte Real, dentro del barrio montrealés de Côte-des-Neiges, se alza el Oratorio de San José, a poca distancia a pie de la estación de metro Côte-des-Neiges, en la línea azul. Reserve entre dos y tres horas para recorrer la basílica, la Capilla Votiva con la tumba del hermano André y los jardines del Vía Crucis. Las horas más tranquilas suelen ser de 7am–10am entre semana y de 7am–9am los fines de semana. La mayor afluencia se concentra los fines de semana de 10am–8pm.
@@ -57,7 +57,7 @@ Quienes vayan en coche disponen de aparcamiento en el propio recinto. Si prefier
 
 ## Cómo esquivar las aglomeraciones del fin de semana
 
-Actualmente, el Oratorio abre todos los días de 6:30am a 9pm. Tómelo como el horario de esta semana y no como una norma fija, ya que puede variar a lo largo del año y en torno a las festividades religiosas. En la web oficial figuran los horarios vigentes y los de las misas.
+El Oratorio abre todos los días de 6:30am a 9pm. El horario puede variar a lo largo del año y en torno a las festividades religiosas. En la web oficial figuran los horarios vigentes y los de las misas.
 
 Las horas de mayor calma suelen ser de 7am a 10am entre semana y de 7am a 9am los fines de semana. Procure no llegar entre las 10am y las 8pm un sábado o un domingo, cuando autocares de excursiones, familias y fieles que acuden a misa coinciden en las mismas escaleras. A primera hora de la mañana, además, la luz sobre la fachada y sobre la ciudad a sus pies suele ser más suave.
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: varanasi-ramnagar-fort
-srcHash: '7f26ebb900fc'
+srcHash: '0280d768956f'
 title: 'Fuerte de Ramnagar: guía de viaje de Varanasi (4.2★)'
 description: El Fuerte de Ramnagar se alza en Ramnagar, en la orilla oriental del Ganges, frente al centro de Varanasi. Con una valoración de 4.2★ (37,678 reseñas), le contamos qué opinan los visitantes, cuáles son sus horarios y algunos consejos prácticos.
 quickAnswer: En la orilla oriental del Ganges, justo enfrente del centro de Varanasi, se encuentra Ramnagar, y allí se alza su fuerte. Esta fortaleza de arenisca del siglo XVIII sigue siendo la residencia familiar del maharajá de Benarés, y en su museo se exponen automóviles antiguos, trajes reales y una armería. Actualmente abre de 10:00 AM a 5:00 PM. Conviene dedicarle entre 1.5 y 2 horas y llegar por la mañana para recorrer con calma tanto el museo como las murallas que dan al río.
@@ -40,7 +40,7 @@ Dentro del recinto hay además un templo dedicado a Ved Vyasa, autor del Mahabha
 
 Ramnagar se encuentra en la orilla opuesta, al sur de la Universidad Hindú de Benarés. Si va por carretera, tome un autorickshaw o un taxi desde Lanka o desde la puerta de la BHU y cruce el puente de Samne Ghat. El trayecto es corto, aunque el tráfico en los alrededores de Lanka puede alargarlo. También es posible alquilar una barca de remos o una lancha en Assi Ghat; así podrá contemplar primero el fuerte desde el agua.
 
-Esta semana el fuerte abre todos los días de 10:00 AM a 5:00 PM. Dado que el horario del museo puede variar según la temporada y en días festivos, compruébelo antes de cruzar. Lo ideal es entrar como muy tarde a primera hora de la tarde. De este modo no tendrá que recorrer con prisas, al final de la visita, la terraza junto al río, que ofrece desde esta orilla la mejor vista de los ghats de la ciudad.
+El fuerte abre todos los días de 10:00 AM a 5:00 PM. Dado que el horario del museo puede variar según la temporada y en días festivos, compruébelo antes de cruzar. Lo ideal es entrar como muy tarde a primera hora de la tarde. De este modo no tendrá que recorrer con prisas, al final de la visita, la terraza junto al río, que ofrece desde esta orilla la mejor vista de los ghats de la ciudad.
 
 El gran acontecimiento del fuerte es el **Ramlila de Ramnagar**, una representación al aire libre del Ramayana que se prolonga durante un mes en torno a Dussehra (septiembre–octubre) y que cuenta con el patrocinio del maharajá desde el siglo XIX. Las escenas van cambiando de un escenario a otro por toda la localidad. Si le es posible, organice su viaje otoñal en función de estas fechas.
 

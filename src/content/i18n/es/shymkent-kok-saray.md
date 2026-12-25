@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: shymkent-kok-saray
-srcHash: 'a69cf7bf3fbc'
+srcHash: '4f4315c3fd1a'
 title: 'Kok-Saray ( - ): dónde comer en Shymkent (4.4★)'
 description: Kok-Saray (Кок-Сарай) es un restaurante de plov y shashlik de Shymkent, situado en el número 121 de la avenida Tauke Khan, en la esquina con la calle Zholdasbekov. Tiene una valoración de 4.4★ (1,916 reseñas). Aquí encontrará las opiniones de los visitantes, el horario y algunos consejos.
-quickAnswer: Kok-Saray (Кок-Сарай) es un restaurante de plov y shashlik de Shymkent que se encuentra en el número 121 de la avenida Tauke Khan, en la esquina con la calle Zholdasbekov. Esta semana abre todos los días de 9am a 12:30am. Los momentos más tranquilos suelen ser de 9am a 10am entre semana y de 9am a 3pm los fines de semana. Su nombre completo, «Plov i Shashlyk v Shymkente», ya indica con precisión qué conviene pedir.
+quickAnswer: Kok-Saray (Кок-Сарай) es un restaurante de plov y shashlik de Shymkent que se encuentra en el número 121 de la avenida Tauke Khan, en la esquina con la calle Zholdasbekov. Abre todos los días de 9am a 12:30am. Los momentos más tranquilos suelen ser de 9am a 10am entre semana y de 9am a 3pm los fines de semana. Su nombre completo, «Plov i Shashlyk v Shymkente», ya indica con precisión qué conviene pedir.
 faq:
   - q: ¿Cuándo hay menos gente en Kok-Saray?
     a: Lo habitual es que el local esté más tranquilo de 9am a 10am entre semana y de 9am a 3pm los fines de semana. Por la noche suele llenarse de grupos y familias.
   - q: ¿Cuál es el horario de Kok-Saray?
-    a: Esta semana abre todos los días, de lunes a domingo, de 9am a 12:30am. Como el horario puede variar, conviene consultar la ficha actualizada antes de acudir a última hora.
+    a: Abre todos los días, de lunes a domingo, de 9am a 12:30am. Como el horario puede variar, conviene consultar la ficha actualizada antes de acudir a última hora.
   - q: ¿Qué debería pedir?
     a: 'Lo que anuncia el propio nombre: plov, un arroz cocinado en kazán con carne y zanahoria, y shashlik, unas brochetas asadas sobre brasas. Acompáñelos con pan plano, una ensalada de tomate y cebolla y té verde. Por tradición, el plov se come a mediodía, así que la hora del almuerzo es la más segura para encontrarlo.'
   - q: ¿Cómo se llega a Kok-Saray?
@@ -61,7 +61,7 @@ Por la avenida Tauke Khan también circulan autobuses urbanos. Ahora bien, las l
 
 ## Del desayuno a pasada la medianoche
 
-El horario es amplio. Esta semana abre todos los días, de lunes a domingo, de 9am a 12:30am. Como puede cambiar, consulte la ficha antes de una visita nocturna.
+El horario es amplio. Abre todos los días, de lunes a domingo, de 9am a 12:30am. Como puede cambiar, consulte la ficha antes de una visita nocturna.
 
 Una jornada tan larga da margen para elegir, y la previsión de afluencia indica cuándo es más fácil encontrar sitio:
 - **Entre semana:** el momento más tranquilo suele ser de 9am a 10am. Es temprano, pero encaja con un desayuno contundente de plov, una costumbre muy arraigada en el sur.

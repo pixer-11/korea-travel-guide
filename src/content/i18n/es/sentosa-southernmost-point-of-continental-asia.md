@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: sentosa-southernmost-point-of-continental-asia
-srcHash: '06c400a750dd'
+srcHash: 'c8a519b64e99'
 title: 'Punto más meridional de Asia continental: guía de viaje de Sentosa'
 description: 'En un diminuto islote frente a la playa de Palawan, en Sentosa (Singapur), se encuentra el punto más meridional de Asia continental: se llega por un puente colgante de cuerdas y lo coronan dos miradores de madera. 4.4★ (1,663 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En un diminuto islote frente a la playa de Palawan (Palawan Beach), en Sentosa (Singapur), se encuentra el punto más meridional de Asia continental. Se accede por un puente colgante de cuerdas y en lo alto se alzan dos miradores de madera. Para adelantarse a las multitudes, conviene ir entre semana de 9am a 12pm, o el fin de semana de 9am a 10am. Actualmente abre de 9am a 6:30pm, y la visita al islote lleva unos 30–45 minutos.
@@ -63,7 +63,7 @@ La norma es sencilla: el puente es estrecho y todo el mundo quiere la misma foto
 
 Por lo general, la gente circula por un lado del puente para que otros puedan pasar en sentido contrario. Si hay fila detrás, no se detenga en seco a mitad de camino para hacerse un selfi: espere a llegar al islote y dispare desde allí hacia la playa.
 
-Esta semana el islote abre todos los días de 9am a 6:30pm. Los horarios en Sentosa pueden cambiar, así que, si piensa ir a última hora, consulte antes la web oficial.
+El islote abre todos los días de 9am a 6:30pm. Los horarios en Sentosa pueden cambiar, así que, si piensa ir a última hora, consulte antes la web oficial.
 
 ## Una mañana por la costa sur de Sentosa
 

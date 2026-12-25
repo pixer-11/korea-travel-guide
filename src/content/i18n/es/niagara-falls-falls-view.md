@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: niagara-falls-falls-view
-srcHash: '2d01637e290d'
+srcHash: '0709d532e846'
 title: 'Falls View: guía de viaje de las cataratas del Niágara'
-description: En el distrito de Fallsview, en Niagara Falls (Ontario), Falls View es un pequeño mirador que goza de valoraciones excelentes de forma constante. Se alza sobre el acantilado que domina la catarata Herradura y, según consta actualmente, abre las 24 horas.
-quickAnswer: En el distrito de Fallsview, en Niagara Falls (Ontario), Falls View es un pequeño mirador que goza de valoraciones excelentes de forma constante. Se alza sobre el acantilado que domina la catarata Herradura y, según consta actualmente, abre las 24 horas. Para disfrutar de vistas despejadas conviene llegar a primera hora de la mañana, antes que los excursionistas de un día, o bien al anochecer, cuando las luces de colores bailan sobre el agua. Reserve entre 20 y 40 minutos para la visita y después baje a pie hasta Table Rock para asomarse al borde mismo de las cataratas.
+description: En el distrito de Fallsview, en Niagara Falls (Ontario), Falls View es un pequeño mirador que goza de valoraciones excelentes de forma constante. Se alza sobre el acantilado que domina la catarata Herradura y, como está al aire libre, puede visitarse de día y de noche.
+quickAnswer: En el distrito de Fallsview, en Niagara Falls (Ontario), Falls View es un pequeño mirador que goza de valoraciones excelentes de forma constante. Se alza sobre el acantilado que domina la catarata Herradura y, como está al aire libre, puede visitarse de día y de noche. Para disfrutar de vistas despejadas conviene llegar a primera hora de la mañana, antes que los excursionistas de un día, o bien al anochecer, cuando las luces de colores bailan sobre el agua. Reserve entre 20 y 40 minutos para la visita y después baje a pie hasta Table Rock para asomarse al borde mismo de las cataratas.
 faq:
   - q: ¿Dónde se encuentra exactamente Falls View, en Niagara Falls?
     a: Está en el distrito de Fallsview, en Niagara Falls (Ontario), con código postal L2G 7G1. Este barrio ocupa la escarpa que domina la catarata Herradura y la zona de Table Rock, en torno a Fallsview Boulevard y Portage Road. El funicular Falls Incline Railway lo comunica con la orilla del río, situada más abajo.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Se puede llegar sin coche?
     a: Sí. Los trenes de GO Transit enlazan la estación Union de Toronto con la estación de Niagara Falls, y los autobuses WEGO conectan la estación con Clifton Hill, Table Rock y los hoteles de Fallsview. También puede subir a pie desde el río o tomar el funicular Falls Incline Railway.
   - q: ¿Qué más hay en los alrededores?
-    a: Muy cerca se encuentran el Table Rock Welcome Centre y Journey Behind the Falls, el parque Queen Victoria, Clifton Hill, la torre Skylon y el Fallsview Casino Resort. Los barcos que se adentran en la bruma zarpan de los muelles situados al pie de Clifton Hill.
+    a: Muy cerca se encuentran el Table Rock Welcome Centre y Journey Behind the Falls, el parque Queen Victoria, Clifton Hill, la torre Skylon y el Fallsview Casino Resort. Los barcos que se adentran en la bruma zarpan de los muelles situados al pie de Clifton Hill, aunque no navegan desde finales de diciembre hasta finales de marzo.
 ---
 
 ## Sobre el borde, no junto a él
@@ -52,7 +52,7 @@ De noche, el panorama se transforma por completo. Desde el otro lado del desfila
 
 En los meses cálidos, ciertas noches programadas suele haber fuegos artificiales sobre el desfiladero. Niagara Parks publica en su web oficial los horarios de iluminación y las fechas de los fuegos, que varían a lo largo del año; consúltelos antes de organizar una velada en torno a ellos.
 
-El invierno compensa el frío. La bruma se congela sobre barandillas, árboles y farolas, y el hielo se acumula al pie de las cataratas Americanas. Como, según consta, el mirador abre actualmente a cualquier hora, resulta sencillo dar un paseo tardío después de cenar.
+El invierno compensa el frío. La bruma se congela sobre barandillas, árboles y farolas, y el hielo se acumula al pie de las cataratas Americanas. Como el mirador no tiene hora de cierre, resulta sencillo dar un paseo tardío después de cenar.
 
 ## Cómo subir a Fallsview
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tbilisi-viewpoint
-srcHash: 'a55477948661'
+srcHash: '2b4dd6cbb70b'
 title: 'Viewpoint: guía de viaje de Tiflis'
 description: En las colinas occidentales de Tiflis, por encima del barrio de Vake, se encuentra Viewpoint, un pequeño mirador con valoraciones siempre altas. Su código plus (MQW2+XR) lo sitúa en la misma loma boscosa que el lago de la Tortuga.
 quickAnswer: En las colinas occidentales de Tiflis, por encima del barrio de Vake, se encuentra Viewpoint, un pequeño mirador con valoraciones siempre altas. Su código plus (MQW2+XR) lo sitúa en la misma loma boscosa que el lago de la Tortuga. Figura como abierto las 24 horas y recibe pocos visitantes. Introduzca el código plus en su aplicación de mapas y suba a última hora de la tarde o hacia el atardecer, cuando la luz es mejor. Reserve entre 30 y 60 minutos para la visita.

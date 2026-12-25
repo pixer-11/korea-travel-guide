@@ -39,20 +39,21 @@ place:
 tags:
   - "alexandria"
   - "Montaza Palace Gardens"
-quickAnswer: "Montaza Palace sits at the far eastern end of Alexandria's Corniche, in the Montaza district. The palace itself is seen from outside, and the real visit is its large seaside gardens, coves and bridge. Give it two to three hours. Currently the gates open at 8am and close at midnight, with Friday listed as open 24 hours this week, but park hours shift through the year, so check before a late visit."
+quickAnswer: Montaza Palace sits at the far eastern end of Alexandria's Corniche, in the Montaza district. The palace itself is seen from outside, and the real visit is its large seaside gardens, coves and bridge. Give it two to three hours. The gates open at 8am and close at midnight, and on Fridays they stay open 24 hours, but park hours shift through the year, so check before a late visit.
 faq:
-  - q: "Can you go inside Montaza Palace?"
-    a: "Generally not. The Haramlik is viewed from the outside, and the visit centres on the gardens, the bay, the beaches and the bridge out to the islet."
-  - q: "How do I get to Montaza Palace from downtown Alexandria?"
-    a: "Take a taxi or ride-hailing car east along the Corniche (El-Gaish Road) to the Montaza district, at the eastern end of the seafront. Ask for 'Qasr el-Montaza' and name the gate you want. Corniche microbuses are a cheaper alternative."
-  - q: "What are the opening hours?"
-    a: "Currently it opens 8am to midnight Saturday to Thursday, and Friday is listed as open 24 hours this week. Park hours change with the season and on holidays, so confirm before a late visit."
-  - q: "When is it busiest?"
-    a: "Fridays and Saturdays, Egypt's weekend, and summer evenings when families come out after the heat breaks. Weekday mornings are usually the calmer choice."
-  - q: "How long should I spend there?"
-    a: "Two to three hours lets you walk the palace lawns, the bay and the islet bridge. Allow longer if you plan to swim or picnic, and add Mamoura beach or Abu Qir nearby."
+  - q: Can you go inside Montaza Palace?
+    a: Generally not. The Haramlik is viewed from the outside, and the visit centres on the gardens, the bay, the beaches and the bridge out to the islet.
+  - q: How do I get to Montaza Palace from downtown Alexandria?
+    a: Take a taxi or ride-hailing car east along the Corniche (El-Gaish Road) to the Montaza district, at the eastern end of the seafront. Ask for 'Qasr el-Montaza' and name the gate you want. Corniche microbuses are a cheaper alternative.
+  - q: What are the opening hours?
+    a: It opens 8am to midnight Saturday to Thursday and stays open 24 hours on Fridays. Park hours change with the season and on holidays, so confirm before a late visit.
+  - q: When is it busiest?
+    a: Fridays and Saturdays, Egypt's weekend, and summer evenings when families come out after the heat breaks. Weekday mornings are usually the calmer choice.
+  - q: How long should I spend there?
+    a: Two to three hours lets you walk the palace lawns, the bay and the islet bridge. Allow longer if you plan to swim or picnic, and add Mamoura beach or Abu Qir nearby.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-25'
 ---
 
 ## A palace you circle, not enter
@@ -106,7 +107,7 @@ Keep your picnic tidy and stay off roped-off lawns. Guards do ask people to move
 
 ## Late hours on the lawns
 
-Montaza keeps unusually late hours. As listed this week, the gates open at 8am and close at midnight, and Friday shows as open 24 hours. Treat this as the current schedule, not a permanent one. Parks change their hours with the season and on holidays.
+Montaza keeps unusually late hours. The gates open at 8am and close at midnight, and on Fridays they stay open 24 hours. Parks change their hours with the season and on holidays.
 
 The long evenings shape how locals use the place. Once the summer heat breaks, the lawns and sea wall fill with families who stay for hours. If you prefer quiet, come in the morning. If you want to see the park at its liveliest, come in the evening.
 

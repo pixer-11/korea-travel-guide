@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: niagara-falls-niagara-parks-botanical-gardens
-srcHash: '2cca32405bdd'
+srcHash: 'ebda5cdb63ee'
 title: 'Jardines Botánicos de Niagara Parks: guía de viaje de las Cataratas del Niágara'
 description: A unos 9 km al norte de la Herradura (Horseshoe Falls), junto a la Niagara River Parkway de Niagara Falls (Ontario), se encuentran los Jardines Botánicos de Niagara Parks. Con una valoración de 4.7★ (8,035 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
-quickAnswer: Los Jardines Botánicos de Niagara Parks (Niagara Parks Botanical Gardens) se encuentran junto a la Niagara River Parkway, en Niagara Falls (Ontario), a unos 9 km al norte de la Herradura (Horseshoe Falls). Los momentos más tranquilos son de 7am a 9am cualquier día y, entre semana, a partir de las 6pm. Conviene evitar los fines de semana entre las 10am y las 6pm, cuando tanto los senderos como el aparcamiento registran su máxima afluencia.
+quickAnswer: Los Jardines Botánicos de Niagara Parks (Niagara Parks Botanical Gardens) se encuentran junto a la Niagara River Parkway, en Niagara Falls (Ontario), a unos 9 km al norte de la Herradura (Horseshoe Falls). La entrada es gratuita y abren todo el año, desde el amanecer hasta el anochecer. Los momentos más tranquilos son antes de las 9am cualquier día y, en verano, a partir de las 6pm entre semana. Conviene evitar los fines de semana entre las 10am y las 6pm, cuando tanto los senderos como el aparcamiento registran su máxima afluencia.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar los Jardines Botánicos de Niagara Parks?
-    a: Por lo general, de 7am a 9am, cualquier día de la semana. Por la tarde-noche reina la calma de 6pm a 11pm entre semana y de 8pm a 11pm los fines de semana. Mejor evitar los fines de semana de 10am a 6pm.
+    a: Antes de las 9am, cualquier día de la semana. En verano también reina la calma entre semana desde las 6pm, aproximadamente, hasta que anochece. Mejor evitar los fines de semana de 10am a 6pm.
   - q: ¿A qué distancia quedan de las propias cataratas?
     a: A unos 9 km al norte de la Herradura (Horseshoe Falls), por la Niagara River Parkway. Se puede llegar en coche o en el autobús WEGO de la Línea Verde (Green Line).
   - q: ¿Cuánto tiempo conviene dedicarles?
@@ -15,7 +15,7 @@ faq:
   - q: ¿Cuándo lucen mejor las rosas?
     a: La rosaleda alcanza su máxima floración en junio. Los cultivos de hierbas aromáticas y hortalizas, en cambio, están en su mejor momento entre mediados y finales del verano.
   - q: ¿Qué más se puede ver en los alrededores?
-    a: A poca distancia en coche hacia el norte está el Reloj Floral (Floral Clock). Hacia el sur, siguiendo la Parkway, se encuentran Niagara Glen y el teleférico Whirlpool Aero Car.
+    a: A poca distancia en coche hacia el norte está el Reloj Floral (Floral Clock). Hacia el sur, siguiendo la Parkway, se encuentran Niagara Glen y el teleférico Whirlpool Aero Car, que no funciona en invierno.
 ---
 
 ## Cuarenta hectáreas cuidadas por estudiantes
@@ -36,9 +36,9 @@ La dirección es 2565 Niagara River Pkwy. Los jardines quedan al norte de la zon
 
 Los fines de semana, entre las 10am y las 6pm, los jardines se llenan. Los autocares turísticos coinciden con los visitantes del conservatorio y los macizos de rosas se abarrotan. Lo mejor es no planear la visita para un sábado a mediodía.
 
-Encontrar horas tranquilas no es difícil. A primera hora, de 7am a 9am, hay calma todos los días. Las tardes también son apacibles: de 6pm a 11pm entre semana y de 8pm a 11pm los fines de semana.
+Encontrar horas tranquilas no es difícil. Desde que amanece hasta las 9am hay calma todos los días. De primavera a principios de otoño también son apacibles las tardes entre semana, desde las 6pm, aproximadamente, hasta que oscurece. En diciembre ya es de noche a las 5pm, así que conviene ir en las horas centrales del día.
 
-Según Google, el recinto abre actualmente de 6am a medianoche. Conviene tomarlo como el horario de esta semana y no como una norma fija, ya que varía según la temporada y el conservatorio cierra mucho antes. Consulte el sitio de Niagara Parks antes de ir.
+El recinto abre al amanecer y cierra al anochecer todos los días del año. El Conservatorio de Mariposas tiene su propio horario: de 9am a 5pm en invierno y hasta las 8pm en julio. El día de Navidad cierra. La web de Niagara Parks indica el horario de cada fecha.
 
 ## Cómo recorrer los parterres como es debido
 
@@ -54,6 +54,6 @@ La visita puede combinarse con otras paradas de la Parkway:
 
 - **El Reloj Floral (Floral Clock):** a poca distancia en coche hacia el norte, frente a las centrales hidroeléctricas Sir Adam Beck.
 - **Niagara Glen:** algo más al sur, con senderos que descienden hasta el río.
-- **Whirlpool Aero Car:** más al sur todavía; este teleférico cruza por encima del remolino.
+- **Whirlpool Aero Car:** más al sur todavía; este teleférico cruza por encima del remolino. Funciona desde mediados de marzo hasta el otoño.
 
 Si madruga, podrá ver los jardines y el Reloj Floral antes de que lleguen los autocares.

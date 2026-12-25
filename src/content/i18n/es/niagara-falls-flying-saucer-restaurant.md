@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: niagara-falls-flying-saucer-restaurant
-srcHash: '64d5f6eb93b3'
+srcHash: '40376ffc97e3'
 title: 'Flying Saucer Restaurant: dónde comer en Niagara Falls'
 description: 'En el 6768 de Lundy''s Lane, en Niagara Falls (Ontario), a pocos minutos en coche al oeste de las cataratas y de Clifton Hill, se alza Flying Saucer Restaurant, un diner americano con forma de ovni. Valoración de 4.4★ (9,783 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: En el 6768 de Lundy's Lane, en Niagara Falls (Ontario), a pocos minutos en coche al oeste de las cataratas y de Clifton Hill, se encuentra Flying Saucer Restaurant, un diner americano con forma de ovni. Esta semana abre todos los días de 7am a 10pm. Si no quiere hacer cola, vaya entre semana de 7am a 9am o a partir de las 8pm. Los fines de semana, la franja de 9am a 9pm es la de mayor afluencia y conviene evitarla.
+quickAnswer: En el 6768 de Lundy's Lane, en Niagara Falls (Ontario), a pocos minutos en coche al oeste de las cataratas y de Clifton Hill, se encuentra Flying Saucer Restaurant, un diner americano con forma de ovni. Abre todos los días de 7am a 10pm. Si no quiere hacer cola, vaya entre semana de 7am a 9am o a partir de las 8pm. Los fines de semana, la franja de 9am a 9pm es la de mayor afluencia y conviene evitarla.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar Flying Saucer Restaurant?
     a: Entre semana, la mayor calma se da de 7am a 9am y de 8pm a 10pm. El fin de semana, esos márgenes se reducen a las franjas de 7am–8am y 9pm–10pm. Los sábados y domingos conviene evitar el tramo de 9am a 9pm, que es el de mayor afluencia.
   - q: ¿Cuál es el horario de apertura?
-    a: Según Google, esta semana abre todos los días de 7am a 10pm. Como el horario puede cambiar, consulte la ficha del restaurante antes de desplazarse expresamente.
+    a: Abre todos los días de 7am a 10pm. Como el horario puede cambiar, consulte la ficha del restaurante antes de desplazarse expresamente.
   - q: ¿Cómo se llega desde las cataratas?
     a: Se encuentra en el 6768 de Lundy's Lane, a pocos kilómetros al oeste de las cataratas de la Herradura (Horseshoe Falls). La mayoría de la gente va en coche, en taxi o con una aplicación de VTC desde la zona de Fallsview. El autobús de temporada WEGO también cubre el eje de Lundy's Lane, aunque conviene consultar antes el plano de rutas vigente.
   - q: ¿Qué tipo de comida sirven?

@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: almaty-cafe-apa-katya-gorelnik-visit-center
-srcHash: '091deda8372f'
+srcHash: 'b075eb5f4399'
 title: 'Cafe Apa Katya: guía de viaje de Almaty (4.6★)'
 description: En el centro de visitantes de Gorelnik (Gorelnik Visit Center), en Kerey Zhanibek Khandar 443, junto a la carretera que sube de Almaty a Medeu, el Cafe Apa Katya es una parada de precio medio para desayunar o entrar en calor antes de adentrarse en la garganta de Gorelnik. 4.6★ (435 reseñas). Opiniones de los visitantes, horarios y consejos.
-quickAnswer: En el centro de visitantes de Gorelnik (Gorelnik Visit Center), en Kerey Zhanibek Khandar 443, junto a la carretera que sube de Almaty a Medeu, el Cafe Apa Katya es una parada de precio medio para desayunar o entrar en calor antes de adentrarse en la garganta de Gorelnik. Esta semana abre todos los días de 7am–10pm. Entre semana, las horas más tranquilas son de 7am–8am y de 6pm–10pm. Los fines de semana conviene evitar la franja de 8am a 7pm, cuando lo llenan los excursionistas.
+quickAnswer: En el centro de visitantes de Gorelnik (Gorelnik Visit Center), en Kerey Zhanibek Khandar 443, junto a la carretera que sube de Almaty a Medeu, el Cafe Apa Katya es una parada de precio medio para desayunar o entrar en calor antes de adentrarse en la garganta de Gorelnik. Abre todos los días de 7am–10pm. Entre semana, las horas más tranquilas son de 7am–8am y de 6pm–10pm. Los fines de semana conviene evitar la franja de 8am a 7pm, cuando lo llenan los excursionistas.
 faq:
   - q: ¿Dónde se encuentra exactamente el Cafe Apa Katya?
     a: Está dentro del centro de visitantes de Gorelnik (Gorelnik Visit Center), en Kerey Zhanibek Khandar 443. Esta carretera, antes llamada calle Gornaya, sube desde Almaty hacia Medeu y Shymbulak. El café se halla a la entrada de la garganta de Gorelnik, en el Parque Nacional Ile-Alatau.
   - q: ¿Cuál es el momento más tranquilo para ir?
     a: Entre semana, la mayor calma se da de 7am–8am y de 6pm–10pm. Los fines de semana, la franja tranquila va de 8pm–10pm. Conviene evitar los fines de semana entre las 8am y las 7pm, el periodo de más afluencia.
   - q: ¿Cuál es el horario?
-    a: Según la información publicada, esta semana abre todos los días de 7am–10pm. Como el horario puede cambiar, es recomendable consultar su ficha de Google antes de ir.
+    a: Abre todos los días de 7am–10pm. Como el horario puede cambiar, es recomendable consultar su ficha de Google antes de ir.
   - q: ¿Cómo se llega desde el centro de Almaty?
     a: 'Lo más sencillo es pedir un taxi de Yandex Go a la dirección postal. También sube por la carretera de Medeu el autobús 12: basta con pedir al conductor que pare en Gorelnik.'
   - q: ¿Qué se puede visitar en los alrededores?

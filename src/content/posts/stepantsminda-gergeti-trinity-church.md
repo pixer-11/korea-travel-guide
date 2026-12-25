@@ -40,7 +40,7 @@ place:
 tags:
   - "stepantsminda"
   - "Gergeti Trinity Church"
-quickAnswer: "Gergeti Trinity Church stands on a grassy ridge about 2,170 metres up, above the town of Stepantsminda (Kazbegi) in northern Georgia. You can walk up from town in roughly 1.5–2 hours or take a 4x4 taxi up the paved road. It's very popular, so stay overnight in Stepantsminda and get there for this week's 9am opening, before the day tours from Tbilisi turn up."
+quickAnswer: Gergeti Trinity Church stands on a grassy ridge about 2,170 metres up, above the town of Stepantsminda (Kazbegi) in northern Georgia. You can walk up from town in roughly 1.5–2 hours or take a 4x4 taxi up the paved road. It's very popular, so stay overnight in Stepantsminda and get there for the 9am opening, before the day tours from Tbilisi turn up.
 faq:
   - q: "How long does the hike from Stepantsminda to Gergeti Trinity Church take?"
     a: "Most people take about 1.5–2 hours to climb from the centre of Stepantsminda, through Gergeti village and up a forested path, gaining roughly 400 metres. Coming down is quicker. Some people take a 4x4 up and walk back down."
@@ -54,6 +54,7 @@ faq:
     a: "Trails continue uphill towards the Gergeti Glacier and Mount Kazbek. From Stepantsminda, the Truso and Juta valleys and Dariali Gorge make good day trips. On the drive from Tbilisi you pass Ananuri fortress, Gudauri and the Russia–Georgia Friendship Monument near the Jvari Pass."
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-25'
 ---
 
 ## A stone church with a 5,000-metre backdrop

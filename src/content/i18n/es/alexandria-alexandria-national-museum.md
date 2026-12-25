@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: alexandria-alexandria-national-museum
-srcHash: '1a9671db6d9e'
+srcHash: 'e18c0b9bef61'
 title: 'Museo Nacional de Alejandría: guía de viaje (4.4★)'
 description: En el barrio alejandrino de Bab Sharqi, sobre Tariq al-Horreya (calle Fouad), un palacio de estilo italiano restaurado reúne en tres plantas la historia de Egipto, desde las estatuas faraónicas hasta las monedas islámicas. Con 4.4★ (3,268 reseñas), le contamos qué opinan los visitantes, cuál es el horario y qué conviene saber antes de ir.
 quickAnswer: En Tariq al-Horreya (calle Fouad), en el barrio de Bab Sharqi, se encuentra el Museo Nacional de Alejandría. Ocupa un palacio de estilo italiano restaurado, y sus tres plantas recorren la historia de Egipto desde las estatuas faraónicas hasta las monedas islámicas. Calcule entre 1.5 y 2 horas para la visita. Entre semana, el mejor momento es de 9am a 10am. Los fines de semana, las franjas más tranquilas son de 9am a 11am y de 3pm a 4pm, y conviene evitar el intervalo de 11am a 3pm, cuando más gente hay.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cuánto tiempo hace falta para la visita?
     a: Para recorrer las tres plantas, reserve entre 1.5 y 2 horas. Así tendrá tiempo para el sótano faraónico, la planta baja grecorromana y, arriba, las salas copta, islámica y moderna.
   - q: ¿Cuál es el horario?
-    a: Actualmente abre todos los días de la semana, de 9am a 4:30pm. Como el horario puede variar en días festivos y durante el Ramadán, consulte antes de ir la información publicada por el Ministerio de Turismo y Antigüedades.
+    a: Abre todos los días de 9am a 5pm y la taquilla cierra a las 4pm. Durante el Ramadán, los museos de Egipto suelen cerrar antes; si viaja en esas fechas, consulte la página del Ministerio de Turismo y Antigüedades.
   - q: ¿Cómo se llega al museo?
     a: La opción más cómoda es el taxi o una aplicación de transporte con conductor. Pida que le lleven al Museo Nacional de Tariq al-Horreya (calle Fouad). La dirección exacta es 131 El-Shaheed Galal El-Desouky, en Bab Sharqi, en el centro de Alejandría.
   - q: ¿Qué más se puede ver en los alrededores?
@@ -38,11 +38,11 @@ Arriba, el tono cambia. Primero aparecen los tejidos y los iconos coptos, y desp
 
 ## Cómo evitar las aglomeraciones
 
-Esta semana, el museo abre todos los días de 9am a 4:30pm. En Egipto los horarios pueden variar en días festivos y durante el Ramadán, así que consulte la información del Ministerio de Turismo y Antigüedades antes de salir.
+El museo abre todos los días de 9am a 5pm, pero la taquilla cierra a las 4pm. En Egipto los horarios suelen acortarse durante el Ramadán, así que consulte la página del Ministerio de Turismo y Antigüedades si viaja en esas fechas.
 
 Entre semana, lo habitual es que haya más calma de 9am a 10am. Los fines de semana, las franjas más tranquilas van de 9am a 11am y de 3pm a 4pm. Evite el fin de semana entre las 11am y las 3pm, cuando los grupos escolares y las familias llenan las estrechas salas del sótano.
 
-Cuente con entre 1.5 y 2 horas. Si llega un fin de semana a las 3pm, le dará tiempo a ver el sótano y la planta baja antes del cierre, pero tendrá que recorrer la planta superior con prisas.
+Cuente con entre 1.5 y 2 horas. Aunque llegue un fin de semana a las 3pm, le dará tiempo a ver las tres plantas. A partir de las 4pm ya no se venden entradas.
 
 ## Cómo entrar sin contratiempos
 

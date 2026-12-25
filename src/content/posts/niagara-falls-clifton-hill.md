@@ -73,7 +73,7 @@ faq:
       so check the age guidance posted at each door.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-23'
+updatedDate: '2026-12-25'
 ---
 
 ## A street that runs downhill to the falls
@@ -137,7 +137,7 @@ The best things near Clifton Hill aren't on it. Walk to the bottom and cross Riv
 
 Close by:
 
-- **Niagara City Cruises**, whose boats leave from the dock below the hill and head into the mist at the base of the falls
+- **Niagara City Cruises**, whose boats leave from the dock below the hill and head into the mist at the base of the falls (no sailings from late December to the end of March)
 - **The Rainbow Bridge**, for walking or driving across to Niagara Falls, New York (bring your passport)
 - **Table Rock Centre**, at the brink of the Horseshoe Falls, about a 20–25 minute walk south
 - **Casino Niagara** and the Falls Avenue hotel and entertainment complex, at the foot of the hill

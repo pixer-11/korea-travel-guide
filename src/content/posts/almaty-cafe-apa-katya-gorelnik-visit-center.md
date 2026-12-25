@@ -67,20 +67,21 @@ place:
 tags:
   - "almaty"
   - "trendy cafe"
-quickAnswer: "Cafe Apa Katya sits inside the Gorelnik Visit Center at Kerey Zhanibek Khandar 443, on the road from Almaty up to Medeu, and works as a mid-range breakfast or warm-up stop for anyone heading into the Gorelnik gorge. It currently opens 7am–10pm every day of this week; on weekdays it's quietest 7am–8am and 6pm–10pm. Try not to come between 8am and 7pm on weekends, when the hiking crowd fills it."
+quickAnswer: Cafe Apa Katya sits inside the Gorelnik Visit Center at Kerey Zhanibek Khandar 443, on the road from Almaty up to Medeu, and works as a mid-range breakfast or warm-up stop for anyone heading into the Gorelnik gorge. It opens 7am–10pm every day; on weekdays it's quietest 7am–8am and 6pm–10pm. Try not to come between 8am and 7pm on weekends, when the hiking crowd fills it.
 faq:
-  - q: "Where exactly is Cafe Apa Katya?"
-    a: "It is inside the Gorelnik Visit Center at Kerey Zhanibek Khandar 443, on the road (formerly Gornaya Street) that climbs from Almaty toward Medeu and Shymbulak. It sits at the Gorelnik gorge in Ile-Alatau National Park."
-  - q: "When is the quietest time to visit?"
-    a: "On weekdays it's calmest 7am–8am and 6pm–10pm. On weekends the quiet window is 8pm–10pm. Avoid weekends between 8am and 7pm, which is the busiest stretch."
-  - q: "What are the opening hours?"
-    a: "This week it is listed as open 7am–10pm every day. Hours can change, so check the Google listing before you go."
-  - q: "How do I get there from central Almaty?"
-    a: "A Yandex Go taxi to the street address is easiest. Bus 12 also runs up the Medeu road; ask to get off at Gorelnik."
-  - q: "What can I combine it with nearby?"
-    a: "The trail toward the Gorelnik waterfall starts in this area. Further up the same road are the Medeu skating rink and the Shymbulak ski resort with its cable car."
+  - q: Where exactly is Cafe Apa Katya?
+    a: It is inside the Gorelnik Visit Center at Kerey Zhanibek Khandar 443, on the road (formerly Gornaya Street) that climbs from Almaty toward Medeu and Shymbulak. It sits at the Gorelnik gorge in Ile-Alatau National Park.
+  - q: When is the quietest time to visit?
+    a: On weekdays it's calmest 7am–8am and 6pm–10pm. On weekends the quiet window is 8pm–10pm. Avoid weekends between 8am and 7pm, which is the busiest stretch.
+  - q: What are the opening hours?
+    a: It's open 7am–10pm every day. Hours can change, so check the Google listing before you go.
+  - q: How do I get there from central Almaty?
+    a: A Yandex Go taxi to the street address is easiest. Bus 12 also runs up the Medeu road; ask to get off at Gorelnik.
+  - q: What can I combine it with nearby?
+    a: The trail toward the Gorelnik waterfall starts in this area. Further up the same road are the Medeu skating rink and the Shymbulak ski resort with its cable car.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-25'
 ---
 
 ## A table at the edge of the gorge

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: lima-love-park
-srcHash: '16f64fd2e39c'
+srcHash: 'b0877955111c'
 title: 'Parque del Amor: guía de viaje de Lima (4.5★)'
 description: En lo alto del acantilado del Malecón Cisneros, en Miraflores (Lima), el Parque del Amor es un espacio gratuito sobre el Pacífico, famoso por la gigantesca escultura de un beso de Víctor Delfín y por sus bancas de mosaico al estilo de Gaudí. Con 4.5★ (30,925 reseñas), aquí encontrará las opiniones de los visitantes, el horario y varios consejos.
 quickAnswer: En lo alto del acantilado del Malecón Cisneros, en Miraflores (Lima), el Parque del Amor es un espacio gratuito asomado al Pacífico. Lo han hecho famoso la gigantesca escultura de un beso de Víctor Delfín y sus bancas de mosaico al estilo de Gaudí. Los momentos más tranquilos son de 7am a 10am entre semana y de 7am a 9am los fines de semana. Los sábados y domingos conviene evitar la franja de 2pm a 11pm, que es cuando más gente lo visita.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuándo hay menos gente en el Parque del Amor?
     a: Lo ideal es ir entre las 7am y las 10am de lunes a viernes, o entre las 7am y las 9am el fin de semana. Los fines de semana conviene evitar la franja de 2pm a 11pm, que es la de mayor afluencia.
   - q: ¿Cuál es el horario del Parque del Amor?
-    a: Para esta semana figura abierto todos los días de 6:00am a 11:00pm. Como el horario de los parques puede variar según la temporada, le recomendamos consultar la web de la Municipalidad de Miraflores antes de ir.
+    a: Abre todos los días de 6:00am a 11:00pm. Como el horario de los parques puede variar según la temporada, le recomendamos consultar la web de la Municipalidad de Miraflores antes de ir.
   - q: ¿Cómo se llega al Parque del Amor desde el Parque Kennedy?
     a: Basta con caminar por Miraflores en dirección al mar. En unos 15 minutos se llega al Malecón Cisneros. También resulta sencillo pedir un taxi por aplicación con destino al Parque del Amor.
   - q: ¿Cuánto tiempo conviene dedicarle?
@@ -39,7 +39,7 @@ Merece la pena sumar la visita a un paseo por el malecón. Muy cerca queda el Pa
 
 ## Cuándo ir según la luz y la afluencia
 
-Durante esta semana, el parque abre todos los días de 6:00am a 11:00pm. Los horarios de los parques de la ciudad pueden cambiar según la temporada, así que consulte en la web de la Municipalidad de Miraflores los de este mes.
+El parque abre todos los días de 6:00am a 11:00pm. Los horarios de los parques de la ciudad pueden cambiar según la temporada, así que consulte en la web de la Municipalidad de Miraflores los de este mes.
 
 Las primeras horas del día son las mejores. Entre las **7am y las 10am de lunes a viernes**, y entre las **7am y las 9am los fines de semana**, podrá fotografiar la escultura sin desconocidos en el encuadre.
 

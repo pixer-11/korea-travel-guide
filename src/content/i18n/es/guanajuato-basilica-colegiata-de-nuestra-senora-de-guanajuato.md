@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: guanajuato-basilica-colegiata-de-nuestra-senora-de-guanajuato
-srcHash: 'cbb0202617df'
+srcHash: 'af38e1217e09'
 title: 'Basílica Colegiata de Nuestra Señora de Guanajuato: guía de viaje'
 description: En plena Plaza de la Paz, en la Zona Centro de la ciudad de Guanajuato (C. Ponciano Aguilar 7), se alza la Basílica Colegiata de Nuestra Señora de Guanajuato, a la que se llega cómodamente a pie desde el Jardín de la Unión. Con 4.8★ (2,155 reseñas), aquí encontrará la opinión de los visitantes, los horarios y consejos prácticos.
 quickAnswer: En plena Plaza de la Paz, en la Zona Centro de la ciudad de Guanajuato (C. Ponciano Aguilar 7), se alza la Basílica Colegiata de Nuestra Señora de Guanajuato, a la que se llega cómodamente a pie desde el Jardín de la Unión. Su horario actual es de 9:30am–4pm de lunes a viernes y de 9:30am–12:30pm los sábados; según Google, el domingo permanece cerrada. Basta con dedicarle entre 20 y 40 minutos. Lo que de verdad merece la visita es la Virgen de madera del altar mayor, una imagen que, según se cree, data del siglo VIII.
@@ -56,7 +56,7 @@ La dirección es C. Ponciano Aguilar 7. Si la aplicación de mapas se empeña en
 
 Como el horario publicado es corto, conviene organizar la visita en función de él. Actualmente las puertas abren a las 9:30am y cierran a las 4pm de lunes a viernes y a las 12:30pm los sábados. Google indica que el domingo está cerrada, algo poco habitual en una parroquia, así que no cuente con visitarla en domingo sin comprobarlo antes.
 
-Este es el horario de visita que muestra Google esta semana. Las misas y las festividades pueden modificar tanto lo que se puede ver como el momento de hacerlo, de modo que es aconsejable consultar en la propia basílica o en la oficina de turismo antes de planear el día en torno a ella. La mañana de un día laborable es la opción más holgada: no tendrá la hora de cierre encima y podrá seguir después hacia los museos cercanos, que tienen sus propios horarios.
+Las misas y las festividades pueden modificar tanto lo que se puede ver como el momento de hacerlo, de modo que es aconsejable consultar en la propia basílica o en la oficina de turismo antes de planear el día en torno a ella. La mañana de un día laborable es la opción más holgada: no tendrá la hora de cierre encima y podrá seguir después hacia los museos cercanos, que tienen sus propios horarios.
 
 La gran fiesta de la Virgen en la ciudad llega a principios de agosto, cuando Guanajuato conmemora su llegada con procesiones y celebraciones alrededor de la basílica. En esas fechas la plaza se llena y el interior se abarrota de fieles más que de turistas.
 

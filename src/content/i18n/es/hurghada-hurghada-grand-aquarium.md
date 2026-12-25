@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: hurghada-hurghada-grand-aquarium
-srcHash: 'e10ff77fc7d1'
+srcHash: '5ca73bc4ac8b'
 title: 'Gran Acuario de Hurghada (Hurghada Grand Aquarium): guía de viaje (4.1★)'
 description: 'En Villages Road, la larga franja hotelera que bordea el mar Rojo en Hurghada, el Gran Acuario reúne tanques de agua salada y dulce, un túnel submarino, una exposición sobre la vida beduina, un pequeño zoológico y un restaurante. 4.1★ (12,500 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: En Villages Road, la larga franja hotelera que bordea el mar Rojo en Hurghada, el Gran Acuario reúne tanques de agua salada y dulce, un túnel submarino, una exposición sobre la vida beduina, un pequeño zoológico y un restaurante. Esta semana abre todos los días de 9am–6pm, aunque el horario puede variar a lo largo del año, por lo que conviene consultar la web oficial antes de ir. Calcule entre 2–3 horas de visita y procure llegar cerca de la apertura para adelantarse a los grupos que organizan los hoteles.
+quickAnswer: En Villages Road, la larga franja hotelera que bordea el mar Rojo en Hurghada, el Gran Acuario reúne tanques de agua salada y dulce, un túnel submarino, una exposición sobre la vida beduina, un pequeño zoológico y un restaurante. Abre todos los días de 9am a 8pm, con última entrada a las 6pm. Calcule entre 2–3 horas de visita y procure llegar cerca de la apertura para adelantarse a los grupos que organizan los hoteles.
 faq:
   - q: ¿Dónde se encuentra el Gran Acuario de Hurghada?
     a: En Villages Road, Hurghada 1, la vía principal que recorre la zona de complejos turísticos de la costa de Hurghada. Tanto los taxis como los traslados de los hoteles de esa franja llegan directamente hasta la puerta.
   - q: ¿Cuál es el horario de apertura?
-    a: Actualmente abre todos los días de la semana de 9am–6pm. Como el horario puede cambiar según la temporada y en días festivos, conviene consultar la web oficial antes de ir.
+    a: Abre todos los días de 9am a 8pm, con última entrada a las 6pm. Los tanques, el túnel y el zoológico llevan entre 2 y 3 horas, así que si va por la tarde conviene llegar hacia las 5pm.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Calcule entre 2–3 horas para recorrer los tanques, el túnel submarino, la exposición sobre la vida beduina y el zoológico. Si piensa comer en el restaurante, añada algo más de tiempo.
   - q: ¿Cómo se pueden evitar las aglomeraciones?
@@ -51,4 +51,4 @@ Su enorme popularidad condiciona el momento ideal para ir. Las excursiones de lo
 - **Propinas:** en Egipto es habitual dejar pequeñas propinas, o *baksheesh*, a los conductores y a cualquiera que le ayude. Tenga a mano billetes de poco valor.
 - **Calor:** es un buen refugio a mediodía. Aproveche las primeras horas, más frescas, en la playa, refúgiese bajo techo cuando el sol apriete más y deje margen suficiente antes del cierre.
 
-El horario puede variar según la temporada y en días festivos. El de 9am–6pm que figura actualmente corresponde a esta semana, así que confírmelo antes de contratar un conductor.
+El acuario abre todos los días de 9am a 8pm, pero solo vende entradas hasta las 6pm. La visita lleva entre 2 y 3 horas; si va por la tarde, preséntese hacia las 5pm y reserve el conductor de vuelta para las 8pm.

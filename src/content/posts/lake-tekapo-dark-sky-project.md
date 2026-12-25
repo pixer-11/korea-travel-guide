@@ -76,6 +76,7 @@ faq:
     a: "The Church of the Good Shepherd is a short walk along the shore. The Mt John Summit Track and Tekapo Springs hot pools are both at the foot of Mt John, just outside town."
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-25'
 ---
 
 Look up from Lake Tekapo on a clear night and the Milky Way is bright enough to read by its outline. Dark Sky Project exists for that sky. It's a lakefront building on Motuariki Lane, in the middle of the small township. Its guides run telescope sessions and tours here and up on Mt John, the summit across the water where the University of Canterbury runs its observatory.
@@ -126,7 +127,7 @@ Once you're in town, everything is close together. The building is on the lakesh
 
 ## Timing your visit to the building
 
-The doors are currently open 9:00am–11:30pm, every day of this week's schedule. Hours can shift, so check the official site close to your date. It's usually quietest on weekdays between 9am and 10am, and every evening from 8pm to 11pm.
+The doors are open 9:00am–11:30pm, every day. Hours can shift, so check the official site close to your date. It's usually quietest on weekdays between 9am and 10am, and every evening from 8pm to 11pm.
 
 Try not to turn up on a weekend between 10am and 5pm. That's when coach stops and day-trippers usually fill the place. A weekday morning gives you the exhibits and the Brashear telescope with room to look properly.
 

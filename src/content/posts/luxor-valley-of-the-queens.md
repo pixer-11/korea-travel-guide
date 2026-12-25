@@ -73,7 +73,7 @@ faq:
       gate on the day.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-15'
+updatedDate: '2026-12-25'
 ---
 
 The road ends in a dead-end wadi of pale limestone. Low cliffs close in on three sides, and the walkways are swept gravel. Small doorways lead into the rock, each fronted by a metal gate and a little shaded sign. From the car park you see almost nothing of what you came for. Everything is underground.
@@ -129,7 +129,7 @@ Ticket prices change, and the current rates are posted at the ticket office and 
 
 ## Beating the heat in the wadi
 
-The open valley has almost no shade, and the limestone reflects the sun back at you. At the moment it opens at 6am and closes at 5pm every day this week. Opening times on the West Bank shift through the year, though, so confirm this month's hours on the official site before you set out.
+The open valley has almost no shade, and the limestone reflects the sun back at you. It opens at 6am and closes at 5pm every day. Opening times on the West Bank shift through the year, though, so confirm this month's hours on the official site before you set out.
 
 Arriving close to opening means cooler air on the walk between tombs. Tour groups often do the Valley of the Kings first and reach the Queens later in the morning, so an early start usually puts you ahead of them. Allow 1.5–2 hours, longer if you add Nefertari.
 

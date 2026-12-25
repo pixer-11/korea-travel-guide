@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: ottawa-byward-market
-srcHash: '05ad3d4e1cff'
+srcHash: '20d1cc562479'
 title: 'Mercado ByWard: guía de viaje de Ottawa (4.4★)'
 description: Desde 1826, el mercado ByWard (ByWard Market) es el mercado público más antiguo de Ottawa. Se encuentra en Lowertown, a pocos minutos a pie de la estación Rideau (línea 1 del O-Train). Con una valoración de 4.4★ (8,653 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
-quickAnswer: Desde 1826, el mercado ByWard (ByWard Market) es el mercado público más antiguo de Ottawa. Está en el barrio de Lowertown, a poca distancia a pie de la estación Rideau (Rideau Station), en la línea 1 del O-Train. Esta semana, el edificio del mercado, situado en 55 Byward Market Square, abre todos los días de 10am–6pm. Si busca pasillos tranquilos, vaya entre semana de 10am a 12pm o de 5pm a 6pm. Los fines de semana conviene evitar la franja de 12pm a 6pm.
+quickAnswer: Desde 1826, el mercado ByWard (ByWard Market) es el mercado público más antiguo de Ottawa. Está en el barrio de Lowertown, a poca distancia a pie de la estación Rideau (Rideau Station), en la línea 1 del O-Train. El edificio del mercado, situado en 55 Byward Market Square, abre todos los días de 10am–6pm. Si busca pasillos tranquilos, vaya entre semana de 10am a 12pm o de 5pm a 6pm. Los fines de semana conviene evitar la franja de 12pm a 6pm.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el mercado ByWard?
     a: Entre semana, la calma es mayor de 10am a 12pm y de nuevo de 5pm a 6pm. Los fines de semana, la franja de 12pm a 6pm es la más concurrida y conviene evitarla.
   - q: ¿Cómo se llega al mercado ByWard en transporte público?
     a: Tome la línea Confederation del O-Train (línea 1) hasta la estación Rideau y salga por el centro comercial CF Rideau Centre. Desde allí basta con caminar unos minutos hacia el norte para llegar a Lowertown.
   - q: ¿Qué horario tiene el edificio del mercado?
-    a: Esta semana, el edificio de 55 Byward Market Square abre todos los días de 10am–6pm. El horario puede variar en festivos y según la temporada, así que le recomendamos comprobarlo antes de ir. Los restaurantes y bares de los alrededores tienen su propio horario.
+    a: El edificio de 55 Byward Market Square abre todos los días de 10am–6pm. El horario puede variar en festivos y según la temporada, así que le recomendamos comprobarlo antes de ir. Los restaurantes y bares de los alrededores tienen su propio horario.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Reserve entre 1 y 2 horas para el mercado. Para completar media jornada, combínelo con la basílica-catedral de Notre-Dame, la Galería Nacional de Canadá y la colina del Parlamento, ya que todas quedan a poca distancia a pie.
   - q: ¿Vale la pena visitar el mercado ByWard en invierno?

@@ -44,18 +44,19 @@ tags:
   - "bakery"
 quickAnswer: "SugarFall Patisserie is a cosy pastry café at 153 Byres Road in Glasgow's West End, between Hillhead and Kelvinhall subway stations. It does fancy pastries, chocolates, special-occasion cakes and afternoon tea, and is currently open 11am–6pm Monday to Sunday. Go mid-afternoon after the University of Glasgow or Kelvingrove, and arrange afternoon tea or a celebration cake with the shop in advance."
 faq:
-  - q: "What are SugarFall Patisserie's opening hours?"
-    a: "This week's listing shows 11am–6pm, Monday through Sunday. Small shops change their hours, so check the current listing before making a special trip."
-  - q: "What is the nearest subway station to SugarFall Patisserie?"
-    a: "It is at 153 Byres Road, which runs between Hillhead and Kelvinhall stations on the Glasgow Subway's single loop. Both are a short walk away."
-  - q: "Do I need to book afternoon tea?"
-    a: "Afternoon tea is a sit-down meal, so contact the shop before you go to reserve a table. Do the same for special-occasion cakes, which need notice."
-  - q: "How long should I spend there?"
-    a: "About 30 minutes for a pastry and a drink, or an hour or more for afternoon tea."
-  - q: "What is nearby?"
-    a: "The University of Glasgow and the Hunterian Museum, Ashton Lane, Kelvingrove Art Gallery and Museum, and the Botanic Gardens with the Kibble Palace are all within walking distance."
+  - q: What are SugarFall Patisserie's opening hours?
+    a: It's open 11am–6pm, Monday through Sunday. Small shops change their hours, so check before making a special trip.
+  - q: What is the nearest subway station to SugarFall Patisserie?
+    a: It is at 153 Byres Road, which runs between Hillhead and Kelvinhall stations on the Glasgow Subway's single loop. Both are a short walk away.
+  - q: Do I need to book afternoon tea?
+    a: Afternoon tea is a sit-down meal, so contact the shop before you go to reserve a table. Do the same for special-occasion cakes, which need notice.
+  - q: How long should I spend there?
+    a: About 30 minutes for a pastry and a drink, or an hour or more for afternoon tea.
+  - q: What is nearby?
+    a: The University of Glasgow and the Hunterian Museum, Ashton Lane, Kelvingrove Art Gallery and Museum, and the Botanic Gardens with the Kibble Palace are all within walking distance.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-25'
 ---
 
 ## A glass case on Byres Road

@@ -61,42 +61,21 @@ place:
 tags:
   - niagara falls
   - top attraction
-quickAnswer: >-
-  Journey Behind the Falls in Niagara Falls, Ontario, takes you by elevator down
-  through the rock beside Horseshoe Falls, into tunnels with portals behind the
-  water and out to observation decks at its base. Plan on 45–60 minutes. On
-  weekdays it's calmest between 9am–10am and 6pm–8pm, and on weekends between
-  9am–10am; avoid weekends from 11am–7pm.
+quickAnswer: Journey Behind the Falls in Niagara Falls, Ontario, takes you by elevator down through the rock beside Horseshoe Falls, into tunnels with portals behind the water and out to observation decks at its base. Plan on 45–60 minutes. It's open all year, though ice shuts the lower deck in winter. The calmest time is 9am–10am on any day, and after 6pm on weekdays in the months when it stays open late. Avoid weekends from 11am–7pm.
 faq:
   - q: When is the quietest time to visit Journey Behind the Falls?
-    a: >-
-      On weekdays it's calmest from 9am–10am and again from 6pm until closing.
-      On weekends the quiet window is 9am–10am. Avoid weekends from 11am–7pm,
-      the busiest period.
+    a: 9am–10am is the quiet window every day. On weekdays it calms down again after 6pm, in the months when closing time is later than 7pm. Avoid weekends from 11am–7pm, the busiest period.
   - q: How long does Journey Behind the Falls take?
-    a: >-
-      Most visitors spend 45–60 minutes, including the elevator down, the
-      portals and the observation decks. It takes longer at peak times because
-      the elevators run in batches.
+    a: Most visitors spend 45–60 minutes, including the elevator down, the portals and the observation decks. It takes longer at peak times because the elevators run in batches.
   - q: Will I get wet?
-    a: >-
-      Yes, especially on the lower observation deck. You get a poncho at entry,
-      but your shoes and anything uncovered will still get damp, so protect your
-      phone.
+    a: Yes, especially on the lower observation deck. You get a poncho at entry, but your shoes and anything uncovered will still get damp, so protect your phone.
   - q: Is it open in winter?
-    a: >-
-      Niagara Parks runs it year-round, but ice can close parts of the outdoor
-      decks, and hours change with the seasons. Check the official Niagara Parks
-      site for current hours.
+    a: Yes. The tunnels and portals are open all year. The lower observation deck closes in winter because ice builds up on it, and it usually reopens in April. In a hard frost the portals can ice over too. Closing time ranges from 5pm on February weekdays to 10pm in high summer, so check your date on the official Niagara Parks site.
   - q: Where is it and how do I get there?
-    a: >-
-      It's inside the Table Rock Centre at 6650 Niagara River Parkway, at the
-      brink of Horseshoe Falls. You can walk there along the Niagara Parkway
-      promenade, take a WEGO bus, or park at the Niagara Parks Falls Parking lot
-      nearby.
+    a: It's inside the Table Rock Centre at 6650 Niagara River Parkway, at the brink of Horseshoe Falls. You can walk there along the Niagara Parkway promenade, take a WEGO bus, or park at the Niagara Parks Falls Parking lot nearby.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-21'
+updatedDate: '2026-12-25'
 ---
 
 ## Under the Edge of the Horseshoe
@@ -111,7 +90,7 @@ The tunnels branch out to two kinds of viewpoint. Each feels completely differen
 
 - **The portals:** a close-up of the back of Horseshoe Falls. It's loud, wet and mostly white water.
 - **The observation decks:** outdoor platforms at the foot of the falls. You look up at the water dropping from the crest, with mist rising out of the gorge.
-- **The lower deck:** this is where you get properly soaked. On a sunny afternoon you'll often see rainbows in the spray.
+- **The lower deck:** this is where you get properly soaked. On a sunny afternoon you'll often see rainbows in the spray. Ice shuts it in winter.
 
 Staff hand out a poncho when you go in. Take it, because the lower deck soaks anything you leave uncovered. Shoes get wet too, so leave suede at the hotel.
 
@@ -121,11 +100,13 @@ This is one of the most-reviewed attractions in Niagara Falls, and the elevators
 
 Here's when to go:
 
-- **Weekdays:** quietest from 9am–10am, and again from 6pm until closing.
+- **Weekdays:** quietest from 9am–10am, and again after 6pm in the months when it stays open late.
 - **Weekends:** the only calm window is 9am–10am.
 - **Avoid:** weekends from 11am–7pm, the busiest stretch.
 
-Right now it opens at 9am every day. It closes at 7pm Monday to Thursday and 8pm Friday to Sunday. Niagara Parks runs it year-round, but hours shift with the seasons. In winter, ice can close parts of the decks, so check the official Niagara Parks site for this month's schedule before you go.
+The attraction is open all year. It opens at 9am, or at 8am from late June to early September. Closing time moves with the season: 10pm in high summer, around 7pm in autumn, and as early as 5pm on February weekdays. The Niagara Parks website lists the times for each date.
+
+Two things are worth knowing before you book. In winter the lower deck is shut because ice builds up on it. It usually reopens in April, and in a hard frost the portals can ice over as well. The site is also being rebuilt in stages. A tunnel dug in 1903 is due to reopen in summer 2027 and will lead to a new platform that can be used all year. The lower deck is to be rebuilt after that, with an opening planned for summer 2028. The attraction stays open during the work.
 
 ## How Entry Works on the Day
 
@@ -146,7 +127,7 @@ Without a car, the WEGO bus system connects the hotel districts, Clifton Hill an
 Journey Behind the Falls shows you the falls from below. Other nearby sights cover the remaining angles.
 
 - **Table Rock railing:** right outside the door, the closest point anywhere to the crest of Horseshoe Falls.
-- **Niagara City Cruises:** boats leave from the base of the Clifton Hill area and sail into the mist of the Horseshoe basin.
+- **Niagara City Cruises:** boats leave from the base of the Clifton Hill area and sail into the mist of the Horseshoe basin. They don't run from late December to the end of March.
 - **Niagara Parks Power Station:** a restored hydro station a short walk south, with its own tunnel down to the river.
 - **Falls Incline Railway:** a short funicular linking the falls level with the Fallsview hotel district above.
 - **Skylon Tower:** the overhead view, best saved for evening.

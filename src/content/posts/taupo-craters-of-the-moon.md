@@ -20,41 +20,43 @@ gallery:
     license: "wikimedia"
     source: "https://commons.wikimedia.org/wiki/File:Craters_of_the_Moon,_Taupo_-_panoramio.jpg"
 place:
-  id: "ChIJbabXDhT3a20RRUbS4RRljCU"
-  name: "Craters of the Moon"
-  address: "171 Karapiti Road, Wairakei, Taupō 3377, New Zealand"
+  id: ChIJbabXDhT3a20RRUbS4RRljCU
+  name: Craters of the Moon
+  address: 171 Karapiti Road, Wairakei, Taupō 3377, New Zealand
   rating: 4.3
   userRatingsTotal: 3733
-  googleMapsUrl: "https://maps.google.com/?cid=2705648616505230917&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=2705648616505230917&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: -38.6443021
   lng: 176.0714386
-  phone: "+64 27 656 4684"
+  phone: +64 27 656 4684
   openingHours:
-    - "Monday: 9:30 AM – 4:00 PM"
-    - "Tuesday: 9:30 AM – 4:00 PM"
-    - "Wednesday: 9:30 AM – 4:00 PM"
-    - "Thursday: 9:30 AM – 4:00 PM"
-    - "Friday: 9:30 AM – 4:00 PM"
-    - "Saturday: 9:30 AM – 4:00 PM"
-    - "Sunday: 9:30 AM – 4:00 PM"
+    - 'Monday: 9:30 AM – 5:00 PM'
+    - 'Tuesday: 9:30 AM – 5:00 PM'
+    - 'Wednesday: 9:30 AM – 5:00 PM'
+    - 'Thursday: 9:30 AM – 5:00 PM'
+    - 'Friday: 9:30 AM – 5:00 PM'
+    - 'Saturday: 9:30 AM – 5:00 PM'
+    - 'Sunday: 9:30 AM – 5:00 PM'
+  hoursSource: https://www.cratersofthemoon.co.nz/
 tags:
   - "taupo"
   - "top attraction"
-quickAnswer: "Craters of the Moon is a geothermal walk at Wairakei, a short drive north of Taupō town off State Highway 1, where boardwalks loop past steam vents and bubbling craters. Allow 45 minutes to an hour for the loop. At the moment it opens 9:30am–4pm, but check the official site before you go because hours can change with the season."
+quickAnswer: Craters of the Moon is a geothermal walk at Wairakei, a short drive north of Taupō town off State Highway 1, where boardwalks loop past steam vents and bubbling craters. Allow 45 minutes to an hour for the loop. It opens 9:30am–5pm every day except Christmas Day, with last entry at 4pm.
 faq:
-  - q: "How do I get to Craters of the Moon from Taupō?"
-    a: "Drive north on State Highway 1 and turn onto Karapiti Road in Wairakei. It is about 10 minutes from town, with parking at the entrance. No public bus goes there."
-  - q: "How long does the walk take?"
-    a: "The main loop takes 45 minutes to an hour. The upper lookout spur adds around 20 minutes."
-  - q: "What are the opening hours?"
-    a: "At the moment it opens 9:30am–4pm daily. Hours can change through the year, so check the official site, and arrive by about 3pm so you can finish the loop."
-  - q: "When does the steam look best?"
-    a: "On cool mornings, in winter and after rain. Cold air makes the plumes denser and whiter than on a hot summer afternoon."
-  - q: "What else is nearby?"
-    a: "Huka Falls, Aratiatia Rapids and Wairakei Terraces are all a short drive away in Wairakei Park, so they fit easily into a half-day loop."
+  - q: How do I get to Craters of the Moon from Taupō?
+    a: Drive north on State Highway 1 and turn onto Karapiti Road in Wairakei. It is about 10 minutes from town, with parking at the entrance. No public bus goes there.
+  - q: How long does the walk take?
+    a: The main loop takes 45 minutes to an hour. The upper lookout spur adds around 20 minutes.
+  - q: What are the opening hours?
+    a: 9:30am–5pm every day except Christmas Day. Last entry is strictly at 4pm; arrive by about 3:30pm if you want to add the upper lookout.
+  - q: When does the steam look best?
+    a: On cool mornings, in winter and after rain. Cold air makes the plumes denser and whiter than on a hot summer afternoon.
+  - q: What else is nearby?
+    a: Huka Falls, Aratiatia Rapids and Wairakei Terraces are all a short drive away in Wairakei Park, so they fit easily into a half-day loop.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-25'
 ---
 
 ## Steam on a scrubby hillside
@@ -77,8 +79,8 @@ Stay on the boardwalk without exception. The crust beside it is thin, and the st
 
 Steam shows best in cool air. A crisp morning or a winter afternoon gives you dense white plumes. On a hot summer day the vents look thinner, though they're just as active. Rain doesn't stop the walk, and it often thickens the steam.
 
-- **Hours:** currently 9:30am–4pm every day of this week's schedule. Times can shift through the year, so confirm on the official site.
-- **Last entry:** to walk the full loop before closing, arrive by about 3pm.
+- **Hours:** 9:30am–5pm every day except Christmas Day.
+- **Last entry:** strictly 4pm. That leaves time for the main loop; for the upper lookout as well, arrive by about 3:30pm.
 - **Groups:** this is a well-known stop on the Taupō circuit, so arriving soon after opening usually means fewer people on the narrow boardwalk.
 - **Fees:** pay at the entrance kiosk, where the current charges are posted.
 

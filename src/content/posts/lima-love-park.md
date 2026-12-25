@@ -74,31 +74,18 @@ quickAnswer: >-
   its busiest.
 faq:
   - q: When is the quietest time to visit Love Park?
-    a: >-
-      Go between 7am and 10am on weekdays, or 7am and 9am on weekends. Avoid
-      weekends from 2pm to 11pm, which is the busiest stretch.
+    a: Go between 7am and 10am on weekdays, or 7am and 9am on weekends. Avoid weekends from 2pm to 11pm, which is the busiest stretch.
   - q: What are Love Park's opening hours?
-    a: >-
-      This week it's listed as open 6:00am–11:00pm every day. Park hours can
-      change with the season, so check the Miraflores municipality's site before
-      you go.
+    a: It's open 6:00am–11:00pm every day. Park hours can change with the season, so check the Miraflores municipality's site before you go.
   - q: How do I get to Love Park from Parque Kennedy?
-    a: >-
-      Walk toward the ocean through Miraflores. It takes about 15 minutes to
-      reach the Malecón Cisneros. A taxi from a ride-hailing app is also easy if
-      you ask for Parque del Amor.
+    a: Walk toward the ocean through Miraflores. It takes about 15 minutes to reach the Malecón Cisneros. A taxi from a ride-hailing app is also easy if you ask for Parque del Amor.
   - q: How long should I spend there?
-    a: >-
-      Allow 30–45 minutes for the park itself. Add an hour if you want to walk
-      the malecón to Parque Raimondi and on to Larcomar.
+    a: Allow 30–45 minutes for the park itself. Add an hour if you want to walk the malecón to Parque Raimondi and on to Larcomar.
   - q: What is the kissing statue?
-    a: >-
-      It's El Beso, by the Peruvian sculptor Víctor Delfín. It shows the artist
-      and his wife embracing, and has stood here since the park opened on
-      Valentine's Day 1993.
+    a: It's El Beso, by the Peruvian sculptor Víctor Delfín. It shows the artist and his wife embracing, and has stood here since the park opened on Valentine's Day 1993.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-22'
+updatedDate: '2026-12-25'
 ---
 
 ## A kiss on the cliff edge
@@ -122,7 +109,7 @@ Combine it with the malecón walk. Parque Raimondi, where tandem paragliders lau
 
 ## Timing the light and the crowds
 
-The gates currently open 6:00am–11:00pm every day of this week. Hours for city parks can change with the season, so check the Miraflores municipality's site for this month's times.
+The gates open 6:00am–11:00pm every day. Hours for city parks can change with the season, so check the Miraflores municipality's site for this month's times.
 
 The best hours are early. From **7am–10am on weekdays** and **7am–9am on weekends**, you can photograph the sculpture without strangers in the frame.
 

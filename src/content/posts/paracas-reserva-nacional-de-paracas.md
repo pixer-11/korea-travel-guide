@@ -77,7 +77,7 @@ faq:
       the Ballestas Islands, then drive into the reserve afterwards.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-27'
+updatedDate: '2026-12-25'
 ---
 
 ## Where the desert hits the ocean
@@ -110,7 +110,7 @@ From town, the reserve entrance is a few minutes' drive south. You have three op
 
 ## Beating the wind and the vans
 
-Google currently lists the reserve as open 9:00 AM–4:00 PM every day this week. Hours at protected areas can shift through the year, so check SERNANP's official channels before you plan around a late visit.
+It's open 9:00 AM–4:00 PM every day. Hours at protected areas can shift through the year, so check SERNANP's official channels before you plan around a late visit.
 
 The name Paracas is often linked to the strong, sand-laden wind that sweeps the peninsula. The wind usually builds after midday, so mornings tend to be clearer and calmer for photos. Many tours go to the Ballestas Islands by boat first and send their vans into the reserve afterwards. That means getting in close to the 9:00 AM opening usually puts you ahead of that wave.
 

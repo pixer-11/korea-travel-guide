@@ -1,6 +1,6 @@
 ---
 title: "The Ritz-Carlton Cafe: Cotai Travel Guide (4.3★)"
-description: The Ritz-Carlton Cafe is the ground-floor restaurant of The Ritz-Carlton Macau, inside the Galaxy Macau resort in Cotai, and it currently serves from 7am to 10:30pm every day this week. 4.3★ (136 reviews). What visitors say, hours, and tips.
+description: The Ritz-Carlton Cafe is the ground-floor restaurant of The Ritz-Carlton Macau, inside the Galaxy Macau resort in Cotai, and it serves from 7am to 10:30pm every day. 4.3★ (136 reviews). What visitors say, hours, and tips.
 country: "Macau"
 region: "Cotai"
 category: "trendy"
@@ -37,7 +37,7 @@ place:
 tags:
   - "cotai"
   - "trendy cafe"
-quickAnswer: "The Ritz-Carlton Cafe is the ground-floor restaurant of The Ritz-Carlton Macau, inside the Galaxy Macau resort in Cotai, and it currently serves from 7am to 10:30pm every day this week. It gets far less attention than the big-name dining rooms around it, so it works as a calm sit-down meal or a coffee break between Cotai's casinos and shopping malls. Check the hotel's official site for the current menu and to book."
+quickAnswer: The Ritz-Carlton Cafe is the ground-floor restaurant of The Ritz-Carlton Macau, inside the Galaxy Macau resort in Cotai, and it serves from 7am to 10:30pm every day. It gets far less attention than the big-name dining rooms around it, so it works as a calm sit-down meal or a coffee break between Cotai's casinos and shopping malls. Check the hotel's official site for the current menu and to book.
 faq:
   - q: "Where exactly is The Ritz-Carlton Cafe?"
     a: "It is on the ground floor of The Ritz-Carlton Macau, which is part of the Galaxy Macau resort on Estrada da Baía de Nossa Senhora da Esperança in Cotai. Inside Galaxy, follow the signs for The Ritz-Carlton."
@@ -51,6 +51,7 @@ faq:
     a: "In the Galaxy complex you have the Grand Resort Deck, Broadway Macau and The Promenade shopping arcade. City of Dreams, The Venetian Macao and The Londoner are across the road, and Taipa Village is a short taxi ride north."
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-25'
 ---
 
 ## A quieter door off the Cotai noise

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: banff-the-whyte
-srcHash: '0ed10b032e2b'
+srcHash: 'ce684e5ceab2'
 title: 'The Whyte: guía de viaje de Banff (4.4★)'
 description: 'En el centro de Banff, en el 111 de Bear St y a una manzana de Banff Avenue, el Whyte Museum of the Canadian Rockies (The Whyte) reúne pintura de paisaje de montaña, exposiciones sobre el patrimonio de las Rocosas y varias casas y cabañas de los primeros tiempos de Banff conservadas. 4.4★ (605 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En el centro de Banff, en el 111 de Bear St y a una manzana de Banff Avenue, el Whyte Museum of the Canadian Rockies (The Whyte) reúne pintura de paisaje de montaña, exposiciones sobre el patrimonio de las Rocosas y varias casas y cabañas de los primeros tiempos de Banff conservadas. Los momentos más tranquilos son de 10am a 12pm entre semana y de 10am a 11am el fin de semana. Conviene evitar las tardes del fin de semana, de 12pm a 5pm, cuando hay más afluencia. Calcule entre 1.5 y 2 horas de visita.
@@ -53,7 +53,7 @@ Aquí el momento elegido importa más de lo que el tamaño del museo haría pens
 
 Entre semana, el horario más tranquilo es de 10am a 12pm. El fin de semana ese margen se reduce a la hora que va de 10am a 11am. Procure no llegar entre las 12pm y las 5pm un sábado o un domingo: es cuando las salas están más concurridas y antes se agotan las plazas de las visitas guiadas.
 
-Actualmente el museo abre de 10am a 5pm todos los días de la semana. Como los horarios de los museos de Banff cambian a lo largo del año y en los días festivos, consulte en la web oficial el calendario del mes. Si piensa ver las salas y hacer la visita a una casa histórica, reserve entre 1.5 y 2 horas; para las salas solas basta con una hora.
+El museo abre todos los días de 10am a 5pm, salvo del 24 al 26 de diciembre, el 1 de enero y el 30 de septiembre. Si piensa ver las salas y hacer la visita a una casa histórica, reserve entre 1.5 y 2 horas; para las salas solas basta con una hora.
 
 ## Cómo llegar a Bear Street
 

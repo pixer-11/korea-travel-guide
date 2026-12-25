@@ -41,7 +41,7 @@ place:
 tags:
   - "sunshine coast"
   - "old quarter"
-quickAnswer: "The Wharf Mooloolaba is a riverside dining and attractions precinct at 123 Parkyn Parade, Mooloolaba, on the Sunshine Coast, where SEA LIFE Sunshine Coast, waterfront restaurants and harbour cruise departures share one boardwalk. The precinct is currently listed as open 6:30am–11pm every day this week, but each venue sets its own hours. Come for an early boardwalk coffee or a sunset dinner, and give it 2–4 hours if you're adding the aquarium."
+quickAnswer: The Wharf Mooloolaba is a riverside dining and attractions precinct at 123 Parkyn Parade, Mooloolaba, on the Sunshine Coast, where SEA LIFE Sunshine Coast, waterfront restaurants and harbour cruise departures share one boardwalk. The precinct is open 6:30am–11pm every day, but each venue sets its own hours. Come for an early boardwalk coffee or a sunset dinner, and give it 2–4 hours if you're adding the aquarium.
 faq:
   - q: "Where is The Wharf Mooloolaba and how do I get there?"
     a: "It's at 123 Parkyn Parade, Mooloolaba, on the Mooloolah River. It's about 90 minutes' drive north of Brisbane and about 25 minutes from Sunshine Coast Airport. There's no train into Mooloolaba, so check the Translink journey planner for buses. You can also walk there in around 20 minutes from Mooloolaba Beach."
@@ -55,6 +55,7 @@ faq:
     a: "Humpback whales pass the Sunshine Coast roughly from June to November. Cruises leave from the Mooloolaba harbour area, and booking ahead is wise in peak months."
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-25'
 ---
 
 ## Boardwalk, river, masts
