@@ -1,5 +1,7 @@
 // Live check: where the affiliate links added on 2026-10-04 go, by rules that
 // hold however many cities or venues the tables grow to.
+//  - city pages, guides and plans carry one luggage card where the city has a
+//    storage page (2026-12-26);
 //  - /essentials/luggage-storage (5 languages): a "book by city" list of
 //    Radical Storage deep links (p=5867), every one rel=sponsored, 100+ of them;
 //  - a country page shows its storage cities once (Japan: under its luggage
@@ -28,6 +30,19 @@ for (const [p, min] of [['/essentials/japan/', 3], ['/essentials/united-kingdom/
   const boxes = (html.match(/class="ess-rs"/g) || []).length;
   const n = hrefs(html).filter((a) => /[?&]p=5867\b/.test(a.href)).length;
   check(status === 200 && boxes === 1 && n >= min, `${p}: ${boxes} storage box, ${n} cities`);
+}
+
+// The luggage card in the "plan your trip" block (2026-12-26): on every page of
+// a city with a storage page, districts included, and nowhere else.
+for (const [p, slug] of [['/ko/regions/rome/', 'rome'], ['/posts/rome-colosseum/', 'rome'], ['/zh/regions/tsim-sha-tsui/', 'hong-kong'], ['/itinerary/tokyo-3-days/', 'tokyo']]) {
+  const { status, html } = await get(p);
+  const cards = hrefs(html).filter((a) => /class="plan-card"/.test(a.tag) && /[?&]p=5867\b/.test(a.href));
+  check(status === 200 && cards.length === 1 && /rel="[^"]*sponsored/.test(cards[0].tag) && decodeURIComponent(cards[0].href).includes(`/luggage-storage/${slug}&`),
+    `${p}: one luggage card, to ${slug}`);
+}
+{
+  const { status, html } = await get('/regions/sukhothai/');
+  check(status === 200 && !/data-affiliate-placement="plan-trip-luggage"/.test(html), 'Sukhothai (no storage page) has no luggage card');
 }
 
 const venue = (html) => hrefs(html).filter((a) => /sub_id=post_place/.test(a.href)).map((a) => decodeURIComponent(a.href));

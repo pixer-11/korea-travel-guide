@@ -11,6 +11,7 @@
 const PLACEMENT_KO = {
   'sticky-bar': '하단 고정 예약 바',
   'plan-trip': '글 끝 여행 준비 칸',
+  'plan-trip-luggage': '여행 준비 칸의 짐 보관',
   'post-sidebar': '글 옆 카드',
   'post-sidebar-stay': '글 옆 숙소 카드(행사)',
   'post-sidebar-ended': '글 옆 카드(끝난 행사)',

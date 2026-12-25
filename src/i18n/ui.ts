@@ -283,6 +283,8 @@ export const ui = {
     'widget.carDesc': 'Compare local car-hire deals',
     'widget.transferLabel': 'Airport transfer',
     'widget.transferDesc': 'Pre-book a private pickup',
+    'widget.storageLabel': 'Luggage storage',
+    'widget.storageDesc': 'Book a place for your bags in {city}',
     'widget.esimLabel': 'eSIM data',
     'widget.esimDesc': 'Get online the moment you land',
 
@@ -982,6 +984,8 @@ export const ui = {
     'widget.carDesc': '현지 렌터카 요금 비교',
     'widget.transferLabel': '공항 픽업',
     'widget.transferDesc': '프라이빗 픽업 미리 예약',
+    'widget.storageLabel': '짐 보관',
+    'widget.storageDesc': '{city}에서 짐 맡길 곳 예약',
     'widget.esimLabel': 'eSIM 데이터',
     'widget.esimDesc': '도착하자마자 바로 인터넷 연결',
 
@@ -1673,6 +1677,8 @@ export const ui = {
     'widget.carDesc': '現地のレンタカー料金を比較',
     'widget.transferLabel': '空港送迎',
     'widget.transferDesc': 'プライベート送迎を事前予約',
+    'widget.storageLabel': '荷物預かり',
+    'widget.storageDesc': '{city}で荷物の預け先を予約',
     'widget.esimLabel': 'eSIMデータ',
     'widget.esimDesc': '到着後すぐにネット接続',
 
@@ -2364,6 +2370,8 @@ export const ui = {
     'widget.carDesc': 'Compara ofertas de alquiler locales',
     'widget.transferLabel': 'Traslado al aeropuerto',
     'widget.transferDesc': 'Reserva un traslado privado',
+    'widget.storageLabel': 'Consigna de equipaje',
+    'widget.storageDesc': 'Reserva dónde dejar las maletas en {city}',
     'widget.esimLabel': 'Datos eSIM',
     'widget.esimDesc': 'Conéctate nada más aterrizar',
 
@@ -3055,6 +3063,8 @@ export const ui = {
     'widget.carDesc': '比较当地租车优惠',
     'widget.transferLabel': '机场接送',
     'widget.transferDesc': '预订私人接送',
+    'widget.storageLabel': '行李寄存',
+    'widget.storageDesc': '预订{city}的行李寄存点',
     'widget.esimLabel': 'eSIM 上网',
     'widget.esimDesc': '落地即刻联网',
 

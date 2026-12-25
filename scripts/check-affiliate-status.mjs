@@ -23,6 +23,7 @@
 import { appendFileSync, readdirSync, readFileSync, statSync } from 'node:fs';
 import { join } from 'node:path';
 import { request as httpsRequest } from 'node:https';
+import { gunzipSync } from 'node:zlib';
 
 const MARKER = '754088';
 const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0 Safari/537.36';
@@ -237,6 +238,42 @@ for (const { promo, file } of widgets.values()) {
   if (r.verdict === 'unmeasured') r = await checkWidget(promo);
   rows.push({ what: `widget promo_id=${promo}`, file, ...r });
 }
+
+// The storage city pages themselves (2026-12-26). Only London was followed above,
+// so when Radical Storage took Da Nang's page down our essentials page went on
+// linking to a 404. One request reads their public city list; a city that is no
+// longer on it is opened, and counts as broken only if that page is really gone.
+// A refusal (403, 429, 5xx) is not evidence; a list that moved or came back
+// nearly empty is, because then this check no longer sees anything.
+async function storageCityRows() {
+  const file = 'src/lib/radical-storage.mjs';
+  const base = process.env.STORAGE_BASE || 'https://radicalstorage.com';
+  const { RS_CITIES } = await import(new URL('../src/lib/radical-storage.mjs', import.meta.url));
+  const slugs = Object.values(RS_CITIES).flat().map((x) => x.slug);
+  const what = `luggage storage, ${slugs.length} city pages`;
+  const open = (path) => fetch(base + path, { headers: { 'User-Agent': UA }, signal: AbortSignal.timeout(20000) });
+  const isGone = (status) => status === 404 || status === 410;
+  let listed;
+  try {
+    const r = await open('/sitemap-en-city-1.xml.gz');
+    if (!r.ok) return [{ what, file, verdict: isGone(r.status) ? 'broken' : 'unmeasured', detail: `their city list answers HTTP ${r.status}` }];
+    let body = Buffer.from(await r.arrayBuffer());
+    if (body[0] === 0x1f && body[1] === 0x8b) body = gunzipSync(body);
+    listed = new Set([...body.toString('utf8').matchAll(/\/luggage-storage\/([a-z0-9-]+)<\/loc>/g)].map((m) => m[1]));
+  } catch (e) {
+    return [{ what, file, verdict: 'unmeasured', detail: `their city list: ${e.message}` }];
+  }
+  if (listed.size < slugs.length) return [{ what, file, verdict: 'broken', detail: `their city list holds only ${listed.size} cities — it changed shape, this check is blind` }];
+  const out = [];
+  for (const slug of slugs.filter((s) => !listed.has(s))) {
+    try {
+      const { status } = await open(`/luggage-storage/${slug}`);
+      if (isGone(status)) out.push({ what: `luggage storage in ${slug}`, file, verdict: 'broken', detail: `HTTP ${status}, the city page is gone — take it out of RS_CITIES` });
+    } catch { /* not measured, and the list alone proves nothing */ }
+  }
+  return out.length ? out : [{ what, file, verdict: 'ok', detail: 'all still there' }];
+}
+rows.push(...await storageCityRows());
 
 const icon = { ok: '✅', broken: '❌', unmeasured: '⚪' };
 for (const r of rows) console.log(`${icon[r.verdict]} ${r.what}  — ${r.detail}  (${r.file})`);

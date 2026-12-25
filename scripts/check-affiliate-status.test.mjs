@@ -11,7 +11,9 @@ import { mkdtempSync, writeFileSync, rmSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { spawn } from 'node:child_process';
+import { gzipSync } from 'node:zlib';
 import { listenOpen } from './lib/listen-open.mjs';
+import { RS_CITIES } from '../src/lib/radical-storage.mjs';
 
 const GOOD_AID = 'api%7C13694%7Ce07882045e234650b32ac6a66-754088%7Cpid%7C754088';
 const EMPTY_AID = 'api%7C13694%7C-754088%7Cpid%7C754088';
@@ -36,6 +38,16 @@ function server(mode) {
       res.writeHead(302, { Location: tq });
       return res.end();
     }
+    // Radical Storage's own city list and city pages (12-26).
+    if (req.url === '/sitemap-en-city-1.xml.gz') {
+      if (mode.cityList) { res.writeHead(mode.cityList); return res.end('nope'); }
+      const all = Object.values(RS_CITIES).flat().map((x) => x.slug).concat('aachen');
+      const kept = mode.cityListEmpty ? all.slice(0, 2) : all.filter((s) => s !== mode.unlisted);
+      const xml = `<urlset>${kept.map((s) => `<url><loc>https://radicalstorage.com/luggage-storage/${s}</loc></url>`).join('')}</urlset>`;
+      res.writeHead(200, { 'Content-Type': 'application/gzip' });
+      return res.end(gzipSync(xml));
+    }
+    if (req.url.startsWith('/luggage-storage/')) { res.writeHead(mode.cityPage ?? 200); return res.end('city'); }
     if (req.url.startsWith('/hop/')) {
       const n = Number(req.url.split('/')[2]);
       res.writeHead(302, { Location: n < mode.hops ? `/hop/${n + 1}` : `https://affiliate.klook.com/redirect?aid=${mode.aid}&k_site=x` });
@@ -61,7 +73,7 @@ async function run(mode) {
     return await new Promise((resolve) => {
       let out = '';
       const c = spawn(process.execPath, ['scripts/check-affiliate-status.mjs', src], {
-        env: { ...process.env, SITE_URL: base, WIDGET_BASE: base, TIQETS_BASE: base },
+        env: { ...process.env, SITE_URL: base, WIDGET_BASE: base, TIQETS_BASE: base, STORAGE_BASE: base },
         stdio: ['ignore', 'pipe', 'pipe'],
       });
       c.stdout.on('data', (d) => (out += d));
@@ -78,7 +90,7 @@ async function run(mode) {
 test('정상 토큰 링크 + 정상 위젯은 통과한다', async () => {
   const r = await run({ aid: GOOD_AID, widget: 'ok' });
   assert.equal(r.code, 0, r.out);
-  assert.match(r.out, /ok=4 broken=0/);
+  assert.match(r.out, /ok=5 broken=0/);
   assert.match(r.out, /✅ \S+p=5867\S+ {2}— radicalstorage\.com/);
 });
 
@@ -160,4 +172,26 @@ test('754088 이 아무 데나 있을 뿐 제휴 꼬리표가 없는 Tiqets 도�
   const r = await run({ aid: GOOD_AID, widget: 'ok', tiqets: 'stray' });
   assert.equal(r.code, 1, r.out);
   assert.match(r.out, /cannot be credited/);
+});
+
+// ── 짐 보관 도시 페이지 (12-26): 다낭 페이지가 사라졌는데 필수정보 화면은 계속 404 로 보내고 있었다 ──
+test('업체 목록에서 빠지고 페이지도 404 인 도시는 실패로 잡는다', async () => {
+  const r = await run({ aid: GOOD_AID, widget: 'ok', unlisted: 'rome', cityPage: 404 });
+  assert.equal(r.code, 1, r.out);
+  assert.match(r.out, /luggage storage in rome {2}— HTTP 404/);
+});
+
+test('목록에서 빠졌어도 페이지가 열리면 실패가 아니다', async () => {
+  const r = await run({ aid: GOOD_AID, widget: 'ok', unlisted: 'rome', cityPage: 200 });
+  assert.equal(r.code, 0, r.out);
+});
+
+test('업체가 목록을 거절하면(403) 못 잰 것, 목록이 없어졌거나 거의 비었으면 실패다', async () => {
+  const refused = await run({ aid: GOOD_AID, widget: 'ok', cityList: 403 });
+  assert.equal(refused.code, 0, refused.out);
+  assert.match(refused.out, /⚪ luggage storage, \d+ city pages/);
+  assert.equal((await run({ aid: GOOD_AID, widget: 'ok', cityList: 404 })).code, 1);
+  const empty = await run({ aid: GOOD_AID, widget: 'ok', cityListEmpty: true });
+  assert.equal(empty.code, 1, empty.out);
+  assert.match(empty.out, /this check is blind/);
 });

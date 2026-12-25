@@ -1651,7 +1651,7 @@ html[lang^='zh'] .cover-inner h1 {
   .plan-txt strong { font-size: 0.9rem; line-height: 1.25; }
   .plan-txt span, .plan-arw { display: none; }
 }
-/* Four in a row, five as 3 + 2, six as 3 + 3 where the block itself is wide. Its own
+/* Four in a row, five as 3 + 2, six as 3 + 3, seven as 3 + 4 where the block itself is wide. Its own
    width, not the screen's: beside a guide's sidebar it has 626px on an 1100px screen. */
 @container plan (min-width: 860px) {
   .plan-grid:has(> .plan-card:nth-child(4):last-child) { grid-template-columns: repeat(4, minmax(0, 1fr)); }
@@ -1659,6 +1659,9 @@ html[lang^='zh'] .cover-inner h1 {
   .plan-grid:has(> .plan-card:nth-child(5):last-child) { grid-template-columns: repeat(6, minmax(0, 1fr)); }
   .plan-grid:has(> .plan-card:nth-child(5):last-child) > .plan-card { grid-column: span 2; }
   .plan-grid:has(> .plan-card:nth-child(5):last-child) > .plan-card:nth-child(n+4) { grid-column: span 3; }
+  .plan-grid:has(> .plan-card:nth-child(7):last-child) { grid-template-columns: repeat(12, minmax(0, 1fr)); }
+  .plan-grid:has(> .plan-card:nth-child(7):last-child) > .plan-card { grid-column: span 4; }
+  .plan-grid:has(> .plan-card:nth-child(7):last-child) > .plan-card:nth-child(n+4) { grid-column: span 3; }
 }
 .tours-cta { text-decoration: none; }
 

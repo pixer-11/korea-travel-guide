@@ -14,6 +14,7 @@ import { hotelUrl } from '../lib/hotel-link.mjs';
 import { klookCityDest } from '../lib/klookCities';
 import { tiqetsCityUrl } from '../lib/tiqets-link.mjs';
 import { hasCarRental } from '../lib/car-rental-countries.mjs';
+import { radicalStorageUrl, storageCityFor } from '../lib/radical-storage.mjs';
 // `hotels`: a post page used to stack THREE affiliate sections after the prose
 // (Tours widget, Where to stay, Plan your trip) — about 1,250px of commerce on
 // a phone standing between the article and its FAQ and related guides, with
@@ -40,6 +41,11 @@ const klookHref = city
   // every reader to the English home with no SubID (2026-10-05 audit).
   : `/go/klook?to=${encodeURIComponent(`https://www.klook.com/${klookLocale(lang)}/`)}&sub_id=${encodeURIComponent(`plantrip_${(country ?? 'home').toLowerCase().replace(/[^a-z0-9]+/g, '_')}`)}`;
 
+// Where to leave bags, only for cities whose storage page we have opened. From
+// 10-04 until 2026-12-26 this was offered on the essentials pages alone: no city
+// page, guide or plan mentioned it, and the owner asked whether it had been removed.
+const storage = city ? storageCityFor(city, country) : null;
+
 const esimSlug = country ? countriesData.countries.find((c) => c.name === country)?.slug : undefined;
 const esimGuide = !!esimSlug && !!(esimFacts as Record<string, unknown>)[esimSlug];
 const services: { icon: string; label: string; desc: string; href: string; internal?: boolean; placement?: string }[] = [
@@ -55,6 +61,8 @@ const services: { icon: string; label: string; desc: string; href: string; inter
   // 404'd ever since. Corrected + verified: 302 → kiwitaxi.com, tpo …-754088.
   // (Owner's Welcome Pickups link https://tpx.lv/DR9LOcP9 also works — spare.)
   { icon: 'taxi', label: t('widget.transferLabel'), desc: t('widget.transferDesc'), href: 'https://kiwitaxi.tpx.lv/yRbl5tIp?sub_id=plantrip_pickup' },
+  ...(storage ? [{ icon: 'luggage', label: t('widget.storageLabel'), desc: withArticle(t('widget.storageDesc').replace('{city}', localizePlace(storage.city, lang))),
+    href: radicalStorageUrl({ slug: storage.slug, subId: `plantrip_luggage_${storage.slug}` }), placement: 'plan-trip-luggage' }] : []),
   // eSIM: straight to Yesim (18%, 90-day cookie). It used to go through our
   // /tools/esim guide first, and about one reader a month made the second
   // hop (funnel audit, 2026-10-05). The guide stays linked as a small line
