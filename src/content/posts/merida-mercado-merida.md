@@ -1,6 +1,6 @@
 ---
-title: 'Mercado Mérida: Merida Travel Guide (4.4★)'
-description: Mercado Mérida is a well-reviewed market in Centro, Mérida, open 7:00 AM to 7:30 PM Monday to Saturday and 7:00 AM to 4:00 PM on Sunday. 4.4★ (1,600 reviews). What visitors say, hours, and tips.
+title: 'Mercado Lucas de Gálvez: Merida Travel Guide (4.3★)'
+description: Mercado Lucas de Gálvez is Mérida's big central market for fruit, vegetables, seafood and sandals, with the butchers and food counters of Mercado San Benito next door. 4.3★ (349 reviews). What visitors say, hours, and tips.
 country: Mexico
 region: Merida
 category: hidden-gem
@@ -22,89 +22,68 @@ gallery:
     license: "wikimedia"
     source: "https://commons.wikimedia.org/wiki/File:Mercado_Lucas_de_Galvez,_M%C3%A9rida,_Yucat%C3%A1n,_Junio_2024.jpg"
 place:
-  id: ChIJK7w8VWNxVo8RxcFbc4RCPCc
-  name: Mercado Mérida
-  address: 'Centro, 97000 Mérida, Yuc., Mexico'
-  rating: 4.4
-  userRatingsTotal: 1600
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=2827207802720338373&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  id: ChIJeV8pmWRxVo8RJDObcmT3kuo
+  name: Mercado Lucas de Gálvez
+  address: Calle 54 521h, Centro, 97000 Mérida, Yuc., Mexico
+  rating: 4.3
+  userRatingsTotal: 349
+  googleMapsUrl: https://maps.google.com/?cid=16902844362266456868
   businessStatus: OPERATIONAL
-  lat: 20.9622399
-  lng: -89.6205626
-  openingHours:
-    - 'Monday: 7:00 AM – 7:30 PM'
-    - 'Tuesday: 7:00 AM – 7:30 PM'
-    - 'Wednesday: 7:00 AM – 7:30 PM'
-    - 'Thursday: 7:00 AM – 7:30 PM'
-    - 'Friday: 7:00 AM – 7:30 PM'
-    - 'Saturday: 7:00 AM – 7:30 PM'
-    - 'Sunday: 7:00 AM – 4:00 PM'
+  lat: 20.9636741
+  lng: -89.6206763
+  hoursOmitted: stalls keep their own hours; sources give closing times from 5pm to 9:30pm
 tags:
   - merida
   - local market
-quickAnswer: >-
-  Mercado Mérida is a well-reviewed market in Centro, Mérida, open 7:00 AM to
-  7:30 PM Monday to Saturday and 7:00 AM to 4:00 PM on Sunday. Go in the morning
-  for the coolest air and the freshest produce and cooked food, and bring small
-  peso notes.
+quickAnswer: 'Mercado Lucas de Gálvez is Mérida''s big central market for fruit, vegetables, seafood and sandals. Right beside it stands Mercado San Benito, a newer hall known for its butchers and cheap food counters, so see both in one go. Come in the morning: stalls open around 7am, and cochinita and lechón are breakfast dishes here that often sell out. It''s less than ten minutes on foot from the Plaza Grande. Allow an hour, and bring cash.'
 faq:
-  - q: What are Mercado Mérida's opening hours?
-    a: >-
-      Monday to Saturday it's open from 7:00 AM to 7:30 PM. On Sunday it opens
-      at 7:00 AM and closes early, at 4:00 PM.
-  - q: Where exactly is Mercado Mérida?
-    a: >-
-      It's in Centro, Mérida's historic core around the Plaza Grande (postcode
-      97000). The listed address doesn't include a street number, so pin it in a
-      maps app before you go.
-  - q: What's the best time to go?
-    a: >-
-      Go in the morning, not long after 7:00 AM. It's cooler then, the produce
-      is freshest and the cooked-food stalls still have their full daily batch.
+  - q: What are the opening hours?
+    a: Most stalls open around 7am and trade until late afternoon or early evening. On Sundays many pack up by about 4pm. The cooked food goes first, so mornings are best on any day.
+  - q: Where exactly is Mercado Lucas de Gálvez?
+    a: In the Centro, on the block between Calle 65 and Calle 67 and Calle 54 and Calle 56, side by side with Mercado San Benito. From the Plaza Grande it's less than ten minutes on foot to the south-east.
+  - q: What's the difference between Lucas de Gálvez and San Benito?
+    a: Lucas de Gálvez is older, larger and busier, with fruit, vegetables, seafood, clothes and souvenirs. San Benito is the newer hall next door. Meat is its main trade, with food counters, flowers and spices around it.
   - q: How long should I spend there?
-    a: >-
-      About 45 minutes to an hour covers a full lap, a plate of regional food
-      and some shopping for spices like recado.
+    a: About an hour for both markets, including something to eat.
   - q: Do vendors take cards?
-    a: >-
-      Assume cash. Small peso notes and coins are the most practical way to pay
-      at market stalls.
+    a: Assume cash. Small peso notes and coins are the easiest way to pay at market stalls.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-09'
+updatedDate: '2026-12-26'
 ---
 
-## A Centro market that keeps market hours
+Mérida does its everyday shopping in two markets that stand side by side. Mercado Lucas de Gálvez is the old one that everybody knows. Mercado San Benito, next door, went up about twenty years ago, and visitors often wander into it without noticing they've changed buildings. Neither was made for tourists, and that's the reason to go.
 
-The gates open at 7:00 AM every day. Mexican markets do most of their trade early: produce is unloaded, cooked-food stalls start serving breakfast, and shoppers buy for the day's lunch. By late afternoon the fresh food has thinned out.
+## What each market is for
 
-Mercado Mérida sits in Centro, the colonial grid around the Plaza Grande and the cathedral. Its listed address is just "Centro, 97000", so drop a pin in your maps app before setting out. Street numbers in Centro won't help you without one.
+- **Lucas de Gálvez:** large, loud and colourful. Fruit, vegetables and seafood share narrow aisles with clothes, sandals and souvenirs.
+- **San Benito:** meat above all. The butchers work through the night, and the counters are busiest from Thursday to Saturday. Around them are food counters, flowers, spices and honey.
 
-## What to look for at the stalls
+If the sight and smell of raw meat puts you off, do your browsing in Lucas de Gálvez and go to San Benito only for its food counters.
 
-Yucatán cooks differently from the rest of Mexico. The tastes are Maya: achiote, sour orange and habanero. Market food stalls in Mérida usually lean on the regional staples, so these are the names to recognise:
+## What to eat and take home
 
-- **Cochinita pibil**: pork marinated in achiote and sour orange, then slow-cooked. It's usually served in tacos or tortas, often in the morning.
-- **Panuchos and salbutes**: small fried tortillas with toppings. Panuchos are stuffed with black beans; salbutes are puffy and plain.
-- **Sopa de lima**: chicken broth sharpened with the local lime.
-- **Recado**: spice pastes sold in blocks, achiote red or charred black. They pack flat and survive a suitcase.
-- **Habanero salsa**: it's on the table for a reason. Taste a drop first.
+Yucatán cooks differently from the rest of Mexico. The flavours come from achiote, sour orange and habanero.
 
-Walk one full lap before you buy, and follow the stools that are already full.
+- **Cochinita pibil:** pork marinated in achiote and sour orange and cooked slowly until it falls apart. It comes in tacos or in a torta, a filled bread roll.
+- **Lechón:** roast pork, usually in a torta with a piece of crackling on top.
+- **Recado:** the seasoning paste behind both dishes, red with achiote or black with charred chillies. Wrap it well, because it stains.
+- **Habanero sauce and local honey:** the easiest things to take home in a checked bag.
+
+Walk one lap before you order, then sit down where most of the stools are taken.
 
 ## Ordering at the counter
 
-Cash is the norm at Mexican market stalls, so carry small peso notes and coins. Big notes are a nuisance at a fonda counter first thing in the morning. Prices are usually posted on a board or handwritten sign. If there isn't one, ask "¿Cuánto cuesta?" before you order.
+Prices are usually on a board. If they aren't, ask "¿Cuánto cuesta?" first. "Me da dos de cochinita, por favor" gets you two tacos. You share the counter with whoever is there, and a "provecho" to your neighbours is normal politeness. You pay when you've finished.
 
-Point and use simple Spanish: "Me da dos de cochinita, por favor" gets you two tacos. Fonda seating is shared, so take any free stool. Saying "provecho" to the people next to you is ordinary courtesy. You pay when you finish, and leaving the coins from your change is appreciated rather than expected.
+## When to go
 
-The market is well known, not a secret. Arriving soon after 7:00 AM usually means more choice, room at the counters and less heat.
+Go in the morning, between breakfast and about 11am. It's cooler, the produce is fresh and the pots are still full. By early afternoon a covered hall in Mérida is hot, and many of the food counters are cleaning up. On Sundays don't leave it until the afternoon at all.
 
-## Timing your visit
+This is a working market, so floors are wet in places. Wear closed shoes, and keep your phone and wallet in a front pocket in the narrow aisles.
 
-Mérida is hot for most of the year, and a covered market traps that heat by midday. The morning is the most comfortable time and the best for food. Most stalls run out of their daily batch of cooked dishes once lunch is over.
+## Getting there and what's nearby
 
-Watch Sunday: the market closes at 4:00 PM instead of 7:30 PM. Allow 45 minutes to an hour for a lap, a plate and some spice shopping. Then walk back through Centro to the Plaza Grande, the cathedral and the Casa de Montejo.
+From the Plaza Grande, walk south-east through the Centro for less than ten minutes. The streets around the markets are full of buses and stalls, so a taxi won't get you there any faster.
 
-Bring a cloth bag for produce and recado, and keep your phone and wallet in a front pocket in the narrow aisles.
+Afterwards, head back to the square for the cathedral and the Casa de Montejo, or walk ten minutes west to the Arco de San Juan, one of the old city gates.

@@ -397,6 +397,18 @@
   "why": "Victoria Park with the tennis stadium, the venue",
   "at": "2026-12-22T03:01:53.931Z"
  },
+ "jaipur-market-jaipur": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Jaipur-Tripolia_Bazar-Bedspread_shop-20131017.jpg/3840px-Jaipur-Tripolia_Bazar-Bedspread_shop-20131017.jpg",
+  "credit": "Photo: Daniel VILLAFRUELA / Wikimedia Commons (CC BY-SA 3.0)",
+  "license": "wikimedia",
+  "source": "https://commons.wikimedia.org/wiki/File:Jaipur-Tripolia_Bazar-Bedspread_shop-20131017.jpg",
+  "focus": {
+   "x": 50,
+   "y": 40
+  },
+  "why": "a textile shop on Tripolia Bazaar, one of the streets this guide walks through",
+  "at": "2026-12-25T16:26:26.806Z"
+ },
  "konya-mevlana-festival-whirling-dervishes-festival": {
   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Whirling_Dervishes_in_Konya.jpg/3840px-Whirling_Dervishes_in_Konya.jpg",
   "credit": "Photo: Tahirceylan / Wikimedia Commons (CC BY-SA 4.0)",
@@ -500,6 +512,18 @@
   },
   "why": "2019 Japanese GP at Motegi",
   "at": "2026-10-09T12:46:32.910Z"
+ },
+ "naples-city-view": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Naples_%2817341321139%29.jpg/3840px-Naples_%2817341321139%29.jpg",
+  "credit": "Photo: Alpha 350 from Hungary / Wikimedia Commons (CC BY 2.0)",
+  "license": "wikimedia",
+  "source": "https://commons.wikimedia.org/wiki/File:Naples_(17341321139).jpg",
+  "focus": {
+   "x": 50,
+   "y": 50
+  },
+  "why": "view from the San Martino belvedere over the old town to Vesuvius",
+  "at": "2026-12-25T16:26:21.194Z"
  },
  "nonthaburi-f-forever-1st-world-tour-in-bangkok": {
   "url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Impact_Arena_Muang_Thong_Thani_at_nighttime.jpg",

@@ -1,19 +1,19 @@
 ---
 lang: es
 slug: pisac-parque-arqueologico-pisac
-srcHash: '15a933c45826'
+srcHash: '38be2ceec2b7'
 title: 'Parque Arqueológico de Pisac: guía de viaje (4.8★)'
 description: En la cresta que domina el pueblo de Pisac, en el Valle Sagrado del Perú, el Parque Arqueológico de Pisac reúne andenes, templos y un cementerio excavado en el acantilado, todo ello a gran altura sobre el río Urubamba. Con una valoración de 4.8★ (10,264 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y consejos prácticos.
-quickAnswer: Justo encima del pueblo de Pisac, en el Valle Sagrado del Perú, se extiende por la ladera de la montaña el Parque Arqueológico de Pisac. Sus andenes incas, sus templos y su cementerio en el acantilado dominan desde lo alto el río Urubamba. Actualmente el acceso abre de 8:00am a 4:30pm y el sitio recibe muchísimos visitantes. Lo más recomendable es subir en taxi desde el pueblo a la hora de apertura, antes de que lleguen las excursiones de un día desde Cusco. Calcule entre 2–3 horas para la visita y regrese a pie por el sendero que baja hasta el mercado.
+quickAnswer: Justo encima del pueblo de Pisac, en el Valle Sagrado del Perú, se extiende por la ladera de la montaña el Parque Arqueológico de Pisac. Sus andenes incas, sus templos y su cementerio en el acantilado dominan desde lo alto el río Urubamba. El sitio recibe muchísimos visitantes, así que suba en taxi desde el pueblo a primera hora, antes de que lleguen las excursiones de un día desde Cusco, y termine la visita hacia las 4:30pm como muy tarde. Calcule entre 2 y 3 horas y regrese a pie por el sendero que baja hasta el mercado.
 faq:
   - q: ¿Cómo se sube desde el pueblo de Pisac hasta el parque arqueológico?
     a: Puede tomar un taxi en las inmediaciones del mercado o del puente. El trayecto hasta la entrada superior dura una media hora por una carretera llena de curvas. También puede subir a pie desde las afueras del pueblo por el empinado sendero que atraviesa los andenes, en unas 1.5–2 horas. Muchos visitantes optan por subir en taxi y bajar caminando.
   - q: ¿Cuál es el horario de apertura?
-    a: Actualmente abre todos los días de 8:00am a 4:30pm. Como los horarios de los sitios arqueológicos peruanos pueden variar según la temporada y en días festivos, conviene consultar la web oficial antes de ir.
+    a: Planee la visita entre las 8:00am y las 4:30pm, cualquier día de la semana. Algunas fuentes dan un horario más amplio, así que pregunte en la taquilla si necesita ir antes o quedarse hasta más tarde.
   - q: ¿Cuánto tiempo hay que dedicar a las ruinas de Pisac?
     a: Para recorrer los sectores altos, incluido el Intihuatana, y bajar después por los andenes hasta el pueblo, calcule entre 2–3 horas. Si decide subir a pie desde el pueblo, necesitará más tiempo.
   - q: ¿Cuál es el mejor momento para evitar las aglomeraciones?
-    a: Lo ideal es llegar a la entrada a las 8am, cuando abren, ya que las excursiones de un día desde Cusco suelen presentarse a media mañana. En cuanto al clima, la temporada seca (aproximadamente de mayo a septiembre) ofrece cielos más despejados, aunque coincide también con la época de mayor afluencia turística.
+    a: Lo ideal es estar en la entrada a las 8am, ya que las excursiones de un día desde Cusco suelen presentarse a media mañana. En cuanto al clima, la temporada seca (aproximadamente de mayo a septiembre) ofrece cielos más despejados, aunque coincide también con la época de mayor afluencia turística.
   - q: ¿Qué entrada se necesita?
     a: El acceso está incluido en el Boleto Turístico del Cusco, que también da entrada a Ollantaytambo, Chinchero y Moray. Las modalidades y precios vigentes se publican en los canales oficiales de venta del boleto turístico de Cusco y en las taquillas. No olvide llevar el pasaporte.
 ---
@@ -73,9 +73,9 @@ En la práctica, conviene tener en cuenta lo siguiente:
 
 Si quiere que el taxi le espere arriba, pacte primero el tiempo de espera y el precio. Los conductores suelen cobrar en efectivo y en soles.
 
-## Cómo adelantarse a las excursiones: la entrada de las 8am
+## Cómo adelantarse a las excursiones
 
-El parque abre todos los días de 8:00am a 4:30pm. Los horarios de los sitios arqueológicos peruanos pueden variar a lo largo del año y en días festivos, por lo que es aconsejable confirmarlos en la web oficial antes de ir.
+Planee la visita entre las 8:00am y las 4:30pm. El horario de este sitio varía según la fuente, así que, si necesita ir antes o quedarse hasta más tarde, pregunte en la taquilla.
 
 Las excursiones de un día salen de Cusco por la mañana y suelen llegar a Pisac a media mañana. Si pernocta en Pisac o en el valle y se presenta en la entrada a las 8am, podrá disfrutar del Intihuatana antes de que los grupos se agolpen a sus espaldas. A última hora de la tarde también suele haber menos gente, pero calcule el tiempo suficiente para bajar antes del cierre.
 

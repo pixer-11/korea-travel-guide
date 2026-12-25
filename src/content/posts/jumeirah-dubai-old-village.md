@@ -65,8 +65,10 @@ faq:
       Early morning or after 4pm, especially outside winter, since there's
       little shade and midday heat can be uncomfortable.
 aiGenerated: true
-draft: false
+draft: true
 updatedDate: '2026-12-09'
+heldReason: duplicate
+heldFinal: the same rebuilt quarter on the Al Seef waterfront as dubai-dubai-old-city, 200 metres away and with four times the reviews, which receives this address; this one said no metro was near. Decided 2026-12-26.
 ---
 ## What you're actually looking at
 

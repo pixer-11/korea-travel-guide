@@ -25,11 +25,10 @@ gallery:
 place:
   id: ChIJcw7c_NMJOxMRlrkHF2kT0JA
   name: Mercato Pignasecca
-  address: 'Piazza Pignasecca, 3, 80134 Napoli NA, Italy'
+  address: Piazza Pignasecca, 3, 80134 Napoli NA, Italy
   rating: 4.4
   userRatingsTotal: 321
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=10434861678696315286&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=10434861678696315286&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 40.8463918
   lng: 14.247711899999999
@@ -44,32 +43,18 @@ quickAnswer: >-
   longer if you stop to eat at one of the fry stalls along the way.
 faq:
   - q: Where exactly is Mercato Pignasecca?
-    a: >-
-      It's centred on Piazza Pignasecca, 3, in the Montesanto district of
-      Naples, between Via Toledo and the Quartieri Spagnoli.
+    a: It's centred on Piazza Pignasecca, 3, in the Montesanto district of Naples, between Via Toledo and the Quartieri Spagnoli.
   - q: How do I get to Mercato Pignasecca?
-    a: >-
-      The easiest route is to the Montesanto station, served by the Cumana and
-      Circumflegrea railways, the Montesanto funicular, and Naples' Line 2
-      metro, all about a two-minute walk from the market.
+    a: The easiest route is to the Montesanto station, served by the Cumana and Circumflegrea railways and Naples' Line 2 metro, about a two-minute walk from the market. The Montesanto funicular from Vomero ends there too, but it has been closed for an overhaul since May 2026 and is due back in spring 2027.
   - q: What's the best time to visit?
-    a: >-
-      Go in the morning through early afternoon when the fish and produce stalls
-      are fully stocked. Many vendors close by mid-afternoon and on Sundays, so
-      avoid planning a visit for those hours.
+    a: Go in the morning through early afternoon when the fish and produce stalls are fully stocked. Many vendors close by mid-afternoon and on Sundays, so avoid planning a visit for those hours.
   - q: What should I eat there?
-    a: >-
-      Look for the fry stalls along Via Pignasecca and the piazza selling pizza
-      fritta, arancini, and frittatine di pasta, eaten standing up straight from
-      the paper wrapping.
+    a: Look for the fry stalls along Via Pignasecca and the piazza selling pizza fritta, arancini, and frittatine di pasta, eaten standing up straight from the paper wrapping.
   - q: Is Mercato Pignasecca touristy?
-    a: >-
-      Not really. It's a working neighbourhood market with a solid but modest
-      reputation locally, so you'll see far more Neapolitans doing their
-      shopping than tour groups.
+    a: Not really. It's a working neighbourhood market with a solid but modest reputation locally, so you'll see far more Neapolitans doing their shopping than tour groups.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-22'
+updatedDate: '2026-12-26'
 ---
 
 Naples has three big historic markets and Pignasecca is the one closest to the centre, wedged into the streets between Via Toledo and the Quartieri Spagnoli. Unlike the souvenir stretch of Via Toledo two minutes away, this is where people from Montesanto actually buy dinner.
@@ -102,7 +87,7 @@ This isn't a sit-down meal. You queue at the counter, order by pointing or namin
 
 ## Getting there
 
-The market sits at Piazza Pignasecca, 3, in the Montesanto district. The Montesanto stop, served by the Cumana and Circumflegrea suburban railways and the Montesanto funicular, is a two-minute walk away.
+The market sits at Piazza Pignasecca, 3, in the Montesanto district. The Montesanto stop, served by the Cumana and Circumflegrea suburban railways, is a two-minute walk away. The Montesanto funicular up to Vomero also leaves from there, but it closed in May 2026 for an overhaul and is due back in spring 2027. Until then, go up from Via Toledo on the Centrale funicular.
 
 If you're coming from the centro storico or Via Toledo, it's an easy 10-minute walk downhill through the Quartieri Spagnoli, though those streets are steep and stepped in places. The Montesanto metro station on Naples' Line 2 is also close by, so this works well as a stop between Piazza Plebiscito and the Cumana line out toward Pozzuoli.
 

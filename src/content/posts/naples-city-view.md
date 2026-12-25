@@ -1,87 +1,89 @@
 ---
-title: 'City view: Naples Travel Guide (4.8★)'
-description: '"City view" is a small, little-visited lookout point on Via Tito Angelini in the Vomero district, up on the hill behind the Castel Sant''Elmo and San Martino monastery complex. 4.8★ (221 reviews). What visitors say, hours, and tips.'
+title: 'Belvedere San Martino: Naples Travel Guide (4.8★)'
+description: Belvedere San Martino is the free viewpoint on the square in front of the Certosa di San Martino, up in Vomero, with old Naples and Vesuvius straight ahead. 4.8★ (221 reviews). What visitors say, hours, and tips.
 country: Italy
 region: Naples
 category: attraction
 pubDate: '2026-08-06T10:19:55.332Z'
 gallery:
-  - url: >-
-      https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Piazza_Sannazzaro%2C_Naples_-_City_Sightseeing_Napoli_%287592947440%29.jpg/3840px-Piazza_Sannazzaro%2C_Naples_-_City_Sightseeing_Napoli_%287592947440%29.jpg
-    credit: >-
-      Photo: Elliott Brown from Birmingham, United Kingdom / Wikimedia Commons
-      (CC BY 2.0)
+  - url: https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Pedamentina.jpg/3840px-Pedamentina.jpg
+    credit: 'Photo: Baku / Wikimedia Commons (CC BY-SA 4.0)'
     license: wikimedia
-    source: >-
-      https://commons.wikimedia.org/wiki/File:Piazza_Sannazzaro,_Naples_-_City_Sightseeing_Napoli_(7592947440).jpg
+    source: https://commons.wikimedia.org/wiki/File:Pedamentina.jpg
 place:
   id: ChIJqcC8Y0IJOxMRGH8gBhPdR8A
-  name: City view
-  address: 'Via Tito Angelini, 20, 80129 Napoli NA, Italy'
+  name: Belvedere San Martino
+  address: Via Tito Angelini, 20, 80129 Napoli NA, Italy
   rating: 4.8
   userRatingsTotal: 221
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=13855285852405530392&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=13855285852405530392&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 40.8444518
   lng: 14.2400156
 tags:
   - naples
   - viewpoint
-quickAnswer: '"City view" is a small, little-visited lookout point on Via Tito Angelini in the Vomero district, up on the hill behind the Castel Sant''Elmo and San Martino monastery complex. It rewards a short uphill walk (or a quick funicular ride) with an open, uncluttered panorama over the rooftops of Naples to the bay and Vesuvius, best at golden hour when the light softens and the crowds from the monastery terraces have thinned. Budget 20-30 minutes, bring no expectations of facilities, and pair it with a wander through Vomero.'
+quickAnswer: Belvedere San Martino is the free viewpoint on the square in front of the Certosa di San Martino, up in Vomero. The old town lies right below you, with Vesuvius behind it. Follow Via Tito Angelini past the entrance to Castel Sant'Elmo and keep going to the very end. It's about 15 minutes on foot from Vanvitelli on Metro Line 1. Come an hour or two before sunset, when the sun is behind you, and allow 20 to 30 minutes.
 faq:
-  - q: How do I get to City view in Naples?
-    a: Take the Montesanto or Centrale funicular up to Vomero, then walk 5-10 minutes uphill to Via Tito Angelini, near Castel Sant'Elmo's main entrance. There's no direct bus stop, so the last stretch is on foot.
+  - q: How do I get to Belvedere San Martino?
+    a: Take Metro Line 1 to Vanvitelli, or the Centrale funicular from Via Toledo to Piazza Fuga, then walk about 15 minutes to the end of Via Tito Angelini. The Montesanto funicular, which has the nearest stop, has been closed for an overhaul since May 2026 and is due back in spring 2027.
   - q: Is there an entrance fee?
-    a: No, it's an open roadside viewpoint with no ticket, gate, or set opening hours, unlike the paid terraces at Castel Sant'Elmo or San Martino nearby.
+    a: No. The square is public and open day and night. You only pay if you go into the Certosa, which is now a museum, or up Castel Sant'Elmo.
   - q: What's the best time of day to go?
-    a: Late afternoon, an hour or two before sunset, when the haze over the bay tends to clear and the light turns the rooftops golden. Midday can be hazier and there's little shade.
+    a: An hour or two before sunset. The viewpoint faces east, so by then the light comes from behind you and falls on the rooftops and the volcano. Wait a little longer and you'll see the city lights come on. In the morning you're looking into the sun.
   - q: How long should I spend here?
-    a: 20-30 minutes is enough for the view itself; most visitors combine it with a longer stop at Castel Sant'Elmo, the Certosa di San Martino, or a walk through Vomero's cafés and shops.
-  - q: Is it worth it if I've already seen the view from Castel Sant'Elmo?
-    a: Yes if you want the same panorama without the ticket line or crowds. It's a genuinely under-visited alternative just a few minutes' walk from the fortress.
+    a: Twenty to thirty minutes is enough for the view. Add the Certosa and Castel Sant'Elmo next door and you have a half day.
+  - q: Is it worth it if I'm going up Castel Sant'Elmo anyway?
+    a: Yes. It's a couple of minutes' walk away and it's free. The castle is higher and shows the whole gulf, but its ramparts close in strong wind. On those days the square is the view to go for.
 aiGenerated: true
-updatedDate: '2026-12-20'
+updatedDate: '2026-12-26'
 heroImage:
-  url: 'https://live.staticflickr.com/2864/11590590754_6e810fbed9_b.jpg'
-  credit: 'Photo: Nicola since 1972 / flickr (BY)'
-  license: openverse-cc
-  source: 'https://www.flickr.com/photos/15216811@N06/11590590754'
+  url: https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Naples_%2817341321139%29.jpg/3840px-Naples_%2817341321139%29.jpg
+  credit: 'Photo: Alpha 350 from Hungary / Wikimedia Commons (CC BY 2.0)'
+  license: wikimedia
+  source: https://commons.wikimedia.org/wiki/File:Naples_(17341321139).jpg
   focus:
-    x: 60
+    x: 50
     'y': 50
 ---
 
-## Why this view, and not the famous one
+Via Tito Angelini runs along the top of the Vomero hill, passes the entrance to Castel Sant'Elmo and ends at a square in front of an old monastery, the Certosa di San Martino. One side of the square is open. Walk to the edge and most of old Naples is underneath you: domes, terracotta roofs, the long green roof of Santa Chiara and, at the back, Vesuvius.
 
-Every guidebook sends you to the terrace of Castel Sant'Elmo or the belvedere at San Martino for the classic Naples panorama, and both are worth the ticket. But a five-minute walk further along Via Tito Angelini, past the last souvenir cart and the last tour group, the street simply opens up on one side and Naples spreads out below you again, this time with no barrier, no entrance fee, and almost nobody else standing there.
+The square is called Largo San Martino. Some maps just mark the spot as "City view".
 
-Locals call this stretch of road, cut into the flank of the Vomero hill, one of the few remaining spots where the city drops away in a single uninterrupted sweep: terracotta rooftops, the grey dome of Vesuvius on the horizon, and the bay doing that flat, hazy, silver-blue thing it does in the afternoon.
+## What you can see
 
-## Getting there
+- **Straight below** is the old town. Find the long green roof of Santa Chiara first. The straight line running away from you beside it is Spaccanapoli, the street that cuts the old town in two.
+- **Behind it** stands a clump of office towers. That's the Centro Direzionale, next to the main railway station.
+- **To the right** you have Vesuvius and a piece of the harbour, up to the point where the monastery walls get in the way.
 
-The easiest route is the Montesanto funicular from the lower city up to Morgen station, followed by a ten-minute walk uphill along Via Morghen and onto Via Tito Angelini, the same road that leads to Castel Sant'Elmo's main gate. Alternatively, the Centrale funicular from Via Toledo drops you closer to Piazza Fuga, from which it's a similar walk through Vomero's quieter residential streets.
+For the whole gulf, with Capri on a clear day, you need a ticket: either the terraces of the Certosa or the ramparts of Castel Sant'Elmo.
 
-If you're already visiting the Castel or the Certosa di San Martino, you're a few minutes' walk from this viewpoint and it makes sense to fold it into the same outing rather than treat it as a separate trip. There's no dedicated bus stop right at the spot, so plan on arriving on foot regardless of which funicular you take.
+If you're walking beside the castle and the view seems a bit of a letdown, keep going. Along parts of the road the castle hides the volcano. The open side is at the very end.
 
-## What you'll actually see
+## Getting up there
 
-Unlike the paid terraces nearby, there's no railing installation, no gift shop, no plaque, just a natural pull-off in the road where the hillside drops steeply and the view is uninterrupted. On a clear day you can trace the curve of the bay from the port up past Mergellina toward Posillipo, with Capri sometimes visible as a pale shape on the horizon.
+- **Metro Line 1 to Vanvitelli,** then about 15 minutes on foot. The last part is uphill.
+- **The Centrale funicular** from Via Toledo (Augusteo station) to Piazza Fuga, then about 15 minutes on foot.
+- **The Chiaia funicular** to Cimarosa, if you're coming from the Piazza Amedeo side. The walk is about the same.
+- **Bus V1,** if you'd rather not walk. You can get on near Piazza Fuga, and the last stop is the square itself. Look up the next departure in the ANM app before you wait for it.
 
-It's a scenic spot in the truest sense: nothing to buy, nothing to queue for, just the city laid out below you. Bring your own water and don't expect benches. This is a stop, not a park.
+Older directions send you up on the **Montesanto funicular** to Morghen, the closest stop of all. That line shut in May 2026 for its twenty-year overhaul, and the city expects it back in March or April 2027. Check that it's running before you count on it.
 
-## When to go
+## Take the steps back down
 
-Given how few reviews this place has relative to its rating, it's clearly not on the main tourist circuit yet, and that's exactly its appeal: you get the same rooftops-and-bay panorama tourists queue for at Castel Sant'Elmo, but without the ticket line. Late afternoon, an hour or two before sunset, is the sweet spot, the sun moves west over the bay and the light turns the rooftops amber-gold, while the haze that often sits over Naples at midday tends to clear.
+The **Pedamentina di San Martino** starts at the side of the square. It's a stairway of 414 steps, begun in the 14th century when the monastery was being built, and it zigzags down the hill to Corso Vittorio Emanuele. The city keeps coming back into view on the way.
 
-Mornings can be hazier and the light flatter for photos. Avoid midday in summer, less because of crowds and more because there's no shade along this stretch of road.
+The stones are uneven and there's a fair amount of graffiti. Go in daylight and wear shoes that grip. From the Corso it's a short walk on down to Montesanto and the Pignasecca market.
 
-## Pair it with Vomero
+## When to come
 
-Because it's tucked into the upper reaches of Vomero, you're a short walk from Piazza Vanvitelli's cafés, Via Scarlatti's shopping street, and the quieter, more residential feel of Naples' hill district, a useful contrast after the density of the historic centre below. The Certosa di San Martino, with its Baroque church and museum of Neapolitan life, and Castel Sant'Elmo's star-shaped fortress are both close enough to combine in a single half-day loop that ends here.
+Late afternoon is best. The square faces east, so in the morning you're looking into the sun and Vesuvius is only a grey outline. From mid-afternoon the light is behind you and picks out the rooftops. The sun goes down behind the hill, so you won't see it sink into the sea from here. What you do get, about twenty minutes later, is the streets lighting up one after another. That's worth waiting for.
 
-## How to visit like a local
+It isn't a secret spot. People gather around sunset, but they come and go, and you won't wait long for a place at the front.
 
-There's no ticket, no gate, and no set hours. It's a public roadside viewpoint, so you simply walk up and look. Because it sees so little foot traffic compared to the paid terraces nearby, there's no queue etiquette to worry about: you won't be jostling for space at a railing. The mistake visitors make is treating Vomero as a box to tick between funicular rides. Locals treat it as a neighborhood to slow down in, stopping for a coffee standing at a bar counter (a euro or two, paid at the register first) before or after the walk.
+## Right next door
 
-Wear shoes that can handle uneven pavement and a real gradient; this is a hill neighborhood, not a flat old-town stroll. If you want the photo without a single stranger in frame, this is the spot the crowds haven't found yet. Go before that changes.
+- **Certosa di San Martino.** The monastery is now a museum, known for its marble cloister and its Neapolitan nativity scenes, with terraces over the gulf. It's closed on Wednesdays, and on most other days it shuts in the late afternoon. See it first and keep the viewpoint for afterwards.
+- **Castel Sant'Elmo.** From the ramparts of this star-shaped fortress you can see in every direction. They close in strong wind.
+- **Vomero.** On the way back to the metro you pass Via Scarlatti, a pedestrian shopping street, and the cafés of Piazza Vanvitelli.

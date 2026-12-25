@@ -77,8 +77,10 @@ faq:
       The Pisac market around the town plaza is the main draw, and Sunday is its
       biggest day. Further up the Sacred Valley are Urubamba and Ollantaytambo.
 aiGenerated: true
-draft: false
+draft: true
 updatedDate: '2026-11-02'
+heldReason: duplicate
+heldFinal: a second listing (117 reviews) for the same Inca ruins as pisac-parque-arqueologico-pisac (10,264), which receives this address. Decided 2026-12-26.
 ---
 
 From up here, Pisac looks like a map of itself. The river runs along the valley floor in a pale ribbon. The town's grid of tin and tile roofs sits beside it, and the slopes above are cut into the stepped Inca terraces the place is known for.

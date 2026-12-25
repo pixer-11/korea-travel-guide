@@ -1,85 +1,60 @@
 ---
 lang: es
 slug: jaipur-market-jaipur
-srcHash: '598b9ed8bdee'
-title: 'Market: Guía de Viaje de Jaipur (4,4★)'
-description: 'Market Jaipur se encuentra en D-13 Sansar Chandra Road, en la zona de Jalupura, en pleno centro de Jaipur, a poca distancia de MI Road y de la amurallada Ciudad Rosa. 4,4★ (3.734 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: Market Jaipur se encuentra en D-13 Sansar Chandra Road, en la zona de Jalupura, en pleno centro de Jaipur, a poca distancia de MI Road y de la amurallada Ciudad Rosa. Abre todos los días de 11:00 a 22:30, así que puede encajarlo tras una mañana en los bazares de la ciudad vieja o visitarlo al anochecer, cuando ya haya pasado el calor de la tarde.
+srcHash: '3c21efa2be0d'
+title: 'Bazares del casco antiguo: guía de viaje de Jaipur'
+description: Los bazares del casco antiguo de Jaipur son las calles comerciales de dentro de las murallas de la Ciudad Rosa, desde los joyeros de Johari Bazaar hasta las babuchas de cuero de Bapu Bazaar. Qué se vende en cada calle, cómo recorrerlas y consejos.
+quickAnswer: 'Los bazares del casco antiguo de Jaipur son las calles comerciales de dentro de las murallas de la Ciudad Rosa, y cada una tiene su oficio: joyas y telas teñidas en Johari Bazaar, babuchas de cuero en Bapu Bazaar, pulseras y latón en Tripolia Bazaar. Empiece en Badi Chaupar, el cruce junto al Hawa Mahal, que tiene su propia estación de metro. La vuelta por las calles principales suma algo más de 3 km, así que calcule de dos a tres horas. Las tiendas abren a media mañana y hay ambiente hasta la noche.'
 faq:
-  - q: ¿Dónde está exactamente Market Jaipur?
-    a: Se encuentra en D-13 Sansar Chandra Road, en la zona de Jalupura, en pleno centro de Jaipur. Queda justo al lado de MI Road, cerca de la estación de autobuses de Sindhi Camp y de la estación de tren Jaipur Junction. Al conductor puede decirle simplemente "Sansar Chandra Road, cerca de MI Road".
-  - q: ¿Cuál es el horario de Market Jaipur?
-    a: Abre todos los días, de lunes a domingo, de 11:00 a 22:30. No hay ningún día con horario reducido ni día de cierre semanal.
-  - q: ¿Cómo se llega en transporte público?
-    a: Tome la Línea Rosa del metro de Jaipur hasta la estación de Sindhi Camp y desde allí camine o tome un breve trayecto en auto-rickshaw o e-rickshaw hasta Sansar Chandra Road. Uber y Ola también cubren la zona.
-  - q: ¿Cuál es el mejor momento del día para ir?
-    a: 'De abril a junio, mejor ir por la tarde-noche: las tardes son muy calurosas, y el cierre a las 22:30 deja tiempo de sobra tras la puesta de sol. De octubre a marzo, una visita a última hora de la mañana, justo después de la apertura a las 11:00, también funciona bien.'
-  - q: ¿Qué se puede combinar con esta visita en los alrededores?
-    a: La ciudad amurallada, la Ciudad Rosa, queda a poca distancia. Entre por la puerta de Chandpole y recorra Bapu Bazaar, Johari Bazaar, Hawa Mahal, el City Palace y el Jantar Mantar. Para ver la puesta de sol, vaya al fuerte de Nahargarh antes de bajar de nuevo al anochecer.
+  - q: ¿Por dónde conviene empezar?
+    a: Por Badi Chaupar, el cruce junto al Hawa Mahal. La estación de metro lleva el mismo nombre y está en la Línea Rosa. Desde el cruce, Johari Bazaar baja hacia el sur y Tripolia Bazaar sale hacia el oeste.
+  - q: ¿A qué hora abren las tiendas?
+    a: La mayoría abre a media mañana y cierra por la noche, pero cada tienda tiene su horario. Los domingos parte de los bazares antiguos no abre, sobre todo Tripolia Bazaar, así que elija otro día si va principalmente a comprar.
+  - q: ¿Qué comprar en cada bazar?
+    a: En Johari Bazaar, joyas y telas teñidas; en Bapu y Nehru Bazaar, babuchas de cuero y algodón estampado; en Tripolia Bazaar, pulseras y latón; en Kishanpole Bazaar, tejidos y madera; en Chandpole Bazaar, mármol.
+  - q: ¿Hay que regatear?
+    a: En los bazares de calle, sí. Pregunte el precio de lo mismo en dos o tres tiendas, ofrezca bastante menos y esté dispuesto a marcharse. Las tiendas de precio fijo suelen indicarlo en un cartel.
+  - q: ¿Es seguro comprar piedras preciosas?
+    a: Cómprelas solo en una tienda establecida que le dé factura y certificado. Si un desconocido amable le propone comprar piedras aquí para venderlas con ganancia en su país, diga que no. Es una estafa antigua en Jaipur.
 ---
 
-## Una dirección de horario generoso
+Jaipur se trazó en 1727 en cuadrícula, con anchas calles de mercado que van de puerta a puerta. Casi trescientos años después, cada calle conserva su oficio. A una se va por pulseras, a otra por zapatos y a una tercera por un dios de mármol. En cuanto se sabe cuál es cuál, comprar en el casco antiguo resulta fácil.
 
-En Market Jaipur rara vez hace falta mirar el reloj. Google lo ubica en D-13 Sansar Chandra Road, en la zona de Jalupura, justo a las afueras de la ciudad amurallada. Abre de 11:00 a 22:30, los siete días de la semana, sin horario reducido ni día de cierre.
+## Una vuelta por las calles principales
 
-Ese horario resuelve gran parte de la planificación. Puede pasar a media mañana, antes de adentrarse en la ciudad vieja, o dejarlo para después del anochecer, cuando las calles de Jaipur empiezan a refrescar.
+Empiece en Badi Chaupar, el gran cruce junto al Hawa Mahal. Desde allí se puede hacer un círculo de algo más de 3 km sin repetir calle.
 
-Tiene una valoración consistentemente buena, respaldada por varios miles de reseñas en Google. No se trata de un rincón por descubrir: mucha gente ya lo conoce, y se encuentra en una calle por la que los visitantes pasan constantemente.
+1. **Johari Bazaar,** hacia el sur desde Badi Chaupar. Es la calle de los joyeros: oro, plata y piedras, y entre medias telas bandhani (teñidas con nudos) y estampadas a mano.
+2. **Bapu Bazaar,** a la derecha nada más llegar a Sanganeri Gate, sin salir de la muralla. Aquí se vienen a buscar los mojari, las babuchas de cuero bordadas, además de ropa de algodón, bolsos y frasquitos de perfume attar.
+3. **Nehru Bazaar,** el siguiente tramo por dentro de la muralla. Más calzado y más telas, y más clientes locales que turistas.
+4. **Kishanpole Bazaar,** hacia el norte desde Ajmeri Gate. Tejidos, plata y carpinteros que venden camas de madera.
+5. **Tripolia Bazaar,** hacia el este desde Chhoti Chaupar, de vuelta al punto de partida. Ollas de latón y de acero apiladas hasta el techo y pulseras de laca de todos los colores.
 
-## Lo que la ficha cuenta y lo que no
+Chandpole Bazaar sigue hacia el oeste desde Chhoti Chaupar hasta Chandpole Gate. Añádalo si quiere ver los talleres de mármol. Cuando los pies digan basta, hay estaciones de metro en Chandpole, Chhoti Chaupar y Badi Chaupar.
 
-Google clasifica esta dirección como mercado.
+## Callejones que merecen el desvío
 
-Si busca algo en concreto, conviene repasar las fotos y reseñas recientes de la ficha antes de ir. Reflejan mucho mejor lo que hay ahora mismo que cualquier descripción escrita una sola vez y nunca actualizada. Con eso en mente, la visita no debería depararle sorpresas.
+- **Maniharon ka Rasta,** al sur de Tripolia Bazaar. Los artesanos de las pulseras trabajan en talleres abiertos a la calle, calentando la laca y dándole forma a mano, y a nadie le molesta que uno se pare a mirar.
+- **Khazane Walon ka Rasta,** junto a Chandpole Bazaar. Es el callejón de los escultores, con dioses de mármol en todas las fases del trabajo.
+- **Isarlat,** también llamada Swargasuli, es la torre alta que hay junto a Tripolia Bazaar. Desde arriba se ve toda la cuadrícula del casco antiguo.
 
-## Sansar Chandra Road, entre la estación y las murallas
+## Cuándo ir
 
-La propia calle explica por qué esta dirección resulta tan práctica. Sansar Chandra Road es una de las vías que desembocan en MI Road, la larga arteria comercial que recorre el lado sur de la ciudad amurallada desde Ajmeri Gate. Es una calle de actividad constante, con hoteles, oficinas y comercios, y tráfico durante todo el día.
+El mejor ambiente se vive desde la última parte de la tarde hasta alrededor de las 20:00. De abril a junio es además el único rato agradable, porque el calor de primera hora de la tarde es feroz. En invierno también se está muy bien a última hora de la mañana.
 
-Buena parte del transporte de Jaipur queda muy cerca:
+Los domingos buena parte de Tripolia Bazaar está cerrada, y también algunas tiendas de las demás calles. En los días previos a Diwali ocurre lo contrario: las calles se llenan de luces, toda la ciudad sale a comprar y se avanza al paso de la multitud.
 
-- La **estación de autobuses de Sindhi Camp**, donde llegan la mayoría de los autobuses interurbanos
-- **Jaipur Junction**, la estación de tren principal
-- La **estación de metro de Sindhi Camp**, en la Línea Rosa, que también llega hasta Chandpole
+## Comprar sin arrepentirse
 
-Precisamente por esta ubicación tan céntrica, el mercado funciona mejor como parada entre otros planes que como una excursión en sí misma.
+- **Compare primero.** Los mismos zapatos cuelgan en veinte tiendas. Pregunte en dos o tres antes de hacer una oferta.
+- **Entre por su cuenta.** Si un conductor de rickshaw le lleva a una tienda, cobra una comisión, y esa comisión acaba en el precio.
+- **Cuidado con las piedras preciosas.** Pida factura y certificado, y rechace a quien le ofrezca piedras para revender en su país.
+- **Lleve billetes pequeños.** Facilitan el regateo, y los vendedores de la calle a menudo no tienen cambio.
 
-## Cómo llegar a D-13
+## Cómo llegar
 
-Los auto-rickshaws y e-rickshaws cubren esta zona de la ciudad de forma constante. Uber y Ola también operan en todo Jaipur.
+Tome la Línea Rosa hasta Badi Chaupar. Llega directa desde la estación de tren principal y desde la de autobuses de Sindhi Camp. En autorickshaw, pida que le dejen en Badi Chaupar o en Sanganeri Gate. Dentro de las murallas el tráfico apenas avanza, así que una vez allí se va más rápido a pie.
 
-A la hora de indicar el destino, diga "Sansar Chandra Road" y añada "cerca de MI Road" como referencia. Los conductores conocen bien la calle, pero un número de casa como D-13 les dice menos que un cruce conocido cercano. Si toma un auto en la calle, acuerde el precio antes de subir.
+## Qué combinar
 
-La Línea Rosa del metro de Jaipur es una opción cómoda si se aloja a lo largo de su recorrido. Baje en Sindhi Camp y haga el último tramo en rickshaw o a pie. Cruzar el tráfico de MI Road caminando requiere paciencia, así que conviene dejar un margen de tiempo para ello.
-
-## El cierre a las 22:30 y el calor de Jaipur
-
-El horario de cierre tardío le viene bien a esta ciudad. Entre abril y junio, las tardes en Jaipur son extremadamente calurosas, y caminar de tienda en tienda bajo el sol del mediodía resulta agotador. Una visita al anochecer es, sencillamente, mucho más llevadera.
-
-Ese horario amplio permite además una combinación sencilla: ver la puesta de sol desde el fuerte de Nahargarh, en la cresta que domina la ciudad, y luego bajar hacia Sansar Chandra Road con tiempo de sobra antes del cierre. De octubre a marzo los días son más suaves, y una visita a media mañana, justo después de la apertura a las 11:00, también resulta agradable.
-
-Sea cual sea la temporada, el horario no cambia según el día. Los fines de semana y los días laborables tienen el mismo horario, así que puede elegir el día en función del resto de su itinerario.
-
-## Pagar y regatear en Sansar Chandra Road
-
-Pagar en Jaipur tiene sus propias costumbres, y conviene conocerlas antes de llegar a la caja.
-
-- **Los códigos QR de UPI están por todas partes.** Los indios pagan escaneando con aplicaciones como Google Pay, PhonePe o Paytm. La mayoría requieren una cuenta bancaria india, así que muchos visitantes internacionales no pueden usarlas.
-- **Lleve billetes pequeños de rupias.** El cambio de billetes grandes puede escasear, sobre todo en los puestos más pequeños.
-- **Las tarjetas funcionan en las tiendas más grandes**, pero no cuente con ellas en todas partes. Pregunte antes de elegir algo.
-- **El regateo depende de si hay precio marcado.** Donde los precios no están indicados, es normal en los bazares de Jaipur pedir educadamente una rebaja. Donde sí están impresos, suelen respetarse.
-
-Unas palabras en hindi ayudan mucho: "Namaste" para saludar, "kitna hai?" para preguntar "¿cuánto cuesta?", y "bhaiya" (hermano) para dirigirse con cercanía a un vendedor. Vestir con hombros y rodillas cubiertos es la norma en las zonas comerciales de Jaipur y llama menos la atención.
-
-## Sumar los bazares de la ciudad amurallada
-
-Los famosos bazares están a poca distancia. Una vez terminada la visita a Sansar Chandra Road, la ciudad vieja queda lo bastante cerca como para completar una ruta de medio día.
-
-- **Bapu Bazaar**, justo dentro de la muralla sur, conocido por sus textiles estampados con sello (block-printed) y sus zapatillas bordadas *mojari*
-- **Johari Bazaar**, la antigua calle de los joyeros, que sube hacia Badi Chaupar
-- **Hawa Mahal**, la fachada de arenisca rosa con sus ventanas caladas, en Badi Chaupar
-- **City Palace y Jantar Mantar**, uno junto al otro, en el centro de la ciudad amurallada
-
-Viniendo desde Sansar Chandra Road, la puerta de Chandpole, en la muralla occidental, es el acceso más cercano a la Ciudad Rosa. La parada de Chandpole de la Línea Rosa se encuentra justo al lado. Desde allí, las calles rectas y en cuadrícula de la ciudad vieja hacen difícil perderse de verdad.
-
-Un orden razonable: los monumentos de la ciudad amurallada por la mañana, un descanso durante las horas de más calor, y Market Jaipur al anochecer. Sigue abierto mucho después de que cierre la mayoría de los lugares turísticos.
+El Hawa Mahal está en la esquina donde empieza la vuelta. El Palacio de la Ciudad y el Jantar Mantar quedan a pocos minutos a pie. Desde las puertas del sur hay unos diez minutos andando hasta el Museo Albert Hall.

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: naples-mercato-pignasecca
-srcHash: '5a2ceec76799'
+srcHash: 'eba0296dc557'
 title: 'Mercato Pignasecca: guía de viaje de Nápoles (4,4★)'
 description: 'El Mercato Pignasecca es el mercado al aire libre más antiguo de Nápoles, encajado entre los Quartieri Spagnoli y Via Toledo, en la zona de Montesanto. 4,4★ (321 reseñas): qué dicen los visitantes, horarios y consejos.'
 quickAnswer: El Mercato Pignasecca es el mercado al aire libre más antiguo de Nápoles, encajado entre los Quartieri Spagnoli y Via Toledo, en la zona de Montesanto. Se trata de un mercado de barrio pensado para el día a día de los vecinos, no una parada turística, así que conviene ir por la mañana, cuando los puestos están más llenos y el pescado más fresco. Calcule media hora para recorrerlo, más si se detiene a comer en alguno de los puestos de fritura del camino.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Dónde está exactamente el Mercato Pignasecca?
     a: Se encuentra en Piazza Pignasecca, 3, en el distrito de Montesanto, en Nápoles, entre Via Toledo y los Quartieri Spagnoli.
   - q: ¿Cómo se llega al Mercato Pignasecca?
-    a: La forma más sencilla es dirigirse a la estación de Montesanto, por donde pasan los ferrocarriles Cumana y Circumflegrea, el funicular de Montesanto y la Línea 2 del metro de Nápoles; todos quedan a unos dos minutos a pie del mercado.
+    a: La forma más sencilla es dirigirse a la estación de Montesanto, por donde pasan los ferrocarriles Cumana y Circumflegrea y la Línea 2 del metro de Nápoles, a unos dos minutos a pie del mercado. Allí termina también el funicular de Montesanto, que baja del Vomero, pero está cerrado por una revisión general desde mayo de 2026 y debería volver en la primavera de 2027.
   - q: ¿Cuál es el mejor momento para visitarlo?
     a: Conviene ir por la mañana y hasta primera hora de la tarde, cuando los puestos de pescado y de productos frescos están totalmente surtidos. Muchos vendedores cierran a media tarde y los domingos, así que es mejor evitar esas franjas horarias.
   - q: ¿Qué se puede comer allí?
@@ -48,7 +48,7 @@ No es una comida para sentarse a la mesa. Se hace cola en el mostrador, se pide 
 
 ## Cómo llegar
 
-El mercado se encuentra en Piazza Pignasecca, 3, en el distrito de Montesanto. La parada de Montesanto, por donde pasan los ferrocarriles suburbanos Cumana y Circumflegrea y el funicular de Montesanto, queda a dos minutos a pie.
+El mercado se encuentra en Piazza Pignasecca, 3, en el distrito de Montesanto. La parada de Montesanto, por donde pasan los ferrocarriles suburbanos Cumana y Circumflegrea, queda a dos minutos a pie. De allí sale también el funicular de Montesanto, que sube al Vomero, pero cerró en mayo de 2026 por una revisión general y se espera que vuelva en la primavera de 2027. Hasta entonces, suba desde Via Toledo en el funicular Centrale.
 
 Si se viene desde el centro histórico o desde Via Toledo, es un trayecto fácil de 10 minutos cuesta abajo a través de los Quartieri Spagnoli, aunque en algunos tramos las calles son empinadas y con escalones. La estación de metro de Montesanto, en la Línea 2 de Nápoles, también está cerca, por lo que este mercado funciona bien como parada intermedia entre Piazza Plebiscito y la línea Cumana en dirección a Pozzuoli.
 

@@ -1,77 +1,52 @@
 ---
 lang: es
 slug: bukhara-bukhara-tower
-srcHash: 'c80315fc5f58'
+srcHash: '9dbcb7917283'
 title: 'Torre de Bujará: Guía de Viaje (4,1★)'
-description: 'La Torre de Bujará es una moderna torre mirador y depósito de agua situada en el límite del casco antiguo, abierta todos los días de 8:00 a 22:00, y es la forma más sencilla de contemplar desde las alturas el perfil de adobe de Bujará y el horizonte desértico. 4,1★ (228 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: 'La Torre de Bujará es una moderna torre mirador y depósito de agua situada en el límite del casco antiguo, abierta todos los días de 8:00 a 22:00, y es la forma más sencilla de contemplar desde las alturas el perfil de adobe de Bujará y el horizonte desértico. Conviene ir temprano: los fines de semana, el tramo más tranquilo es de 8:00 a 9:00, antes de que se llene desde media mañana hasta primera hora de la tarde y de nuevo entre las 16:00 y las 17:00. Calcule entre 45 y 60 minutos, incluyendo la subida y un paseo tranquilo por la plataforma.'
+description: 'La Torre de Bujará es un depósito de agua de acero de los años veinte, justo enfrente del Ark, con un ascensor de cristal y un mirador sobre el casco antiguo. 4,1★ (228 reseñas): lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: La Torre de Bujará es un depósito de agua de acero de los años veinte, justo enfrente del Ark, con un ascensor de cristal y un mirador sobre el casco antiguo. La diseñó el ingeniero Vladímir Shújov y reabrió como mirador en 2019. Abre todos los días de 8:00 a 22:00. Vaya a última hora de la tarde, con el sol a la espalda y el Ark iluminado. Con media hora basta.
 faq:
   - q: ¿Cuál es el horario de la Torre de Bujará?
-    a: Abre todos los días de la semana, de 8:00 a 22:00, sin ningún día de cierre indicado.
-  - q: ¿Cuál es el momento más tranquilo para visitarla?
-    a: Los fines de semana, el tramo más tranquilo va de 8:00 a 9:00. Conviene evitar la franja de media mañana a primera hora de la tarde y la de 16:00 a 17:00 los sábados y domingos, que es cuando hay más afluencia.
+    a: Abre todos los días de 8:00 a 22:00. El mirador es de pago.
+  - q: ¿Cuál es el mejor momento para subir?
+    a: A última hora de la tarde. El sol queda a la espalda e ilumina el Ark y las cúpulas que hay detrás. En verano, evite las horas centrales del día.
   - q: ¿Cómo se llega a la Torre de Bujará?
-    a: Se puede llegar caminando en unos 15-20 minutos desde los alojamientos del centro del casco antiguo, o en un trayecto corto y económico en taxi hasta QCH5+59P, Bujará.
+    a: A pie. Está en la plaza Registán de Bujará, enfrente de la puerta del Ark. Se tarda unos diez minutos desde el minarete Kalan y unos veinte desde Labi Hovuz.
   - q: ¿Cuánto tiempo conviene dedicarle?
-    a: La mayoría de las visitas duran entre 45 minutos y una hora, contando el tiempo en la plataforma mirador y la subida y bajada.
+    a: Media hora da para el ascensor, el mirador y un vistazo a la estructura desde abajo. Calcule más si quiere quedarse a ver la puesta de sol o comer allí.
   - q: ¿Qué se puede ver desde arriba?
-    a: Vistas panorámicas del casco antiguo de Bujará, con el Minarete Kalián, la Fortaleza Ark y el horizonte desértico más allá de los tejados.
+    a: El Ark justo enfrente, la mezquita Bolo Hauz a sus pies y, hacia el este, el minarete Kalan y las cúpulas del casco antiguo.
 ---
 
-## Por qué ir
+El perfil de Bujará es de adobe y cúpulas turquesa, con una excepción: la red de acero que se levanta enfrente del Ark. Parece construida ayer. En realidad tiene casi cien años, y durante décadas fue el depósito de agua de la ciudad. Hoy un ascensor sube hasta un mirador desde el que se ve por dentro la fortaleza de los emires.
 
-El casco antiguo de Bujará es una extensión de tejados planos y bajos, todos del mismo tono ocre curtido por el sol, lo que hace que la vista desde las alturas resulte realmente desconcertante, en el buen sentido. La Torre de Bujará ofrece esa perspectiva sin necesidad de subir a un minarete. Desde arriba se abarca todo el conjunto: cúpulas, minaretes y, más allá del último tejado, la pálida vegetación del desierto.
+## De depósito a mirador
 
-No es uno de esos monumentos de postal, ni pretende serlo. Los propios habitantes le otorgan un sólido y sin pretensiones 4,1: una estructura moderna que cumple bien su función.
+La torre la diseñó Vladímir Shújov, el ingeniero de la famosa torre de radio de la calle Shábolovka de Moscú, y se terminó en 1929. La estructura está hecha solo de tiras rectas de acero. Se cruzan en diagonal, y eso basta para que la torre tenga su cintura curva.
 
-## Qué es en realidad
+Abasteció de agua a Bujará hasta que un incendio destruyó el revestimiento de madera del depósito. En los años noventa se abrió un restaurante en lo alto, que cerró cuando se averió el ascensor. La torre reabrió en marzo de 2019 con su nombre actual, un ascensor nuevo, un mirador y sitios para comer en los niveles inferiores.
 
-No hay que esperar un minarete antiguo. Se trata de una torre mirador contemporánea, construida precisamente con este propósito: elevar a los visitantes por encima del perfil urbano para ofrecerles una vista panorámica del centro histórico.
+## La subida
 
-De cerca, la estructura en sí no tiene nada de particular: acero, cristal, y un ascensor o unas escaleras según el diseño. Todo el atractivo está arriba.
+- **El mirador es de pago.** Arriba hay prismáticos.
+- **El ascensor es de cristal.** Si le dan miedo las alturas, mire al Ark y no hacia abajo.
+- **Póngase también debajo.** Vista desde el suelo, la celosía se cierra sobre la cabeza como un encaje, y es la mejor foto de la visita.
 
-- Una plataforma de observación abierta o semiabierta
-- Vistas de 360 grados sobre las cúpulas y minaretes del casco antiguo
-- En días despejados, líneas de visión hacia el borde desértico de la ciudad
-- Una alternativa más tranquila y con menos aglomeraciones que subir a la zona del Minarete Kalián para obtener una vista
-
-Conviene llevar el teléfono o una cámara: la luz es mejor a primera hora de la mañana o una o dos horas antes de la puesta de sol, cuando el color del adobe se intensifica.
-
-## Cómo llegar
-
-La torre se encuentra en el límite del centro de Bujará, lo bastante cerca como para llegar a pie desde la mayoría de los alojamientos del casco antiguo en 15-20 minutos. La dirección para indicar a un taxista o conductor de aplicación es: QCH5+59P, Bujará.
-
-Si ya se está recorriendo la zona de la alberca Lyabi-Hauz o la fortaleza Ark, un breve trayecto en taxi permite llegar en pocos minutos; las tarifas son bajas para estándares internacionales, así que no vale la pena regatear demasiado. Ir caminando también es una buena opción si no molesta el sol del mediodía; conviene llevar agua.
-
-Bujará no cuenta con metro ni tranvía, de modo que las opciones se reducen a taxis, aplicaciones de transporte o ir a pie.
+Con media hora basta para todo.
 
 ## Cuándo ir
 
-La torre abre todos los días, de 8:00 a 22:00, por lo que no hay que preocuparse por sorpresas de cierre en lunes ni días similares.
+Vaya a última hora de la tarde. El sol queda a la espalda, así que la muralla del Ark y las cúpulas de detrás reciben toda la luz. Se pone por el otro lado, sobre el parque del mausoleo de Ismail Samani.
 
-Los fines de semana, el tramo más tranquilo es justo después de la apertura, de 8:00 a 9:00. La afluencia aumenta rápido y alcanza su punto máximo entre media mañana y primera hora de la tarde, con otro tramo concurrido de 16:00 a 17:00, así que quien visite un sábado o domingo no debería llegar al mediodía esperando encontrar la plataforma vacía.
-
-Entre semana la previsión no marca ninguna franja tranquila y la hora de más afluencia es de 19:00 a 20:00, así que llegar cerca de la apertura es una apuesta segura.
-
-Las tardes-noche tienen su propio encanto: como la torre permanece abierta hasta las 22:00, una visita después de cenar permite ver el casco antiguo iluminado contra la oscuridad.
+En julio y agosto el calor del mediodía es brutal, y el acero no da sombra. La torre cierra tarde, así que en verano es mejor subir después de cenar.
 
 ## Qué ver cerca
 
-Conviene combinar la torre con un paseo por el núcleo histórico en lugar de tratarla como una parada aislada:
+A los principales lugares de Bujará se llega a pie.
 
-- **Lyabi-Hauz**: la plaza con alberca a la sombra donde se concentra buena parte de la vida social de Bujará
-- **Fortaleza Ark**: la antigua ciudadela real, visible desde la plataforma de la torre
-- **Minarete Kalián y complejo Poi Kalián**: el hito más alto del perfil urbano, fácil de identificar desde arriba
-- **Cúpulas comerciales (Toki Zargaron, Toki Sarrafon)**: bazares cubiertos a pocos minutos a pie del centro del casco antiguo
+- **El Ark:** la fortaleza de los emires, justo al otro lado de la plaza.
+- **Mezquita Bolo Hauz:** a dos minutos, con columnas de madera pintada que se reflejan en un estanque.
+- **Mausoleo de Ismail Samani:** a unos diez minutos hacia el oeste, atravesando el parque; tiene más de mil años.
+- **Minarete y mezquita Kalan:** a unos diez minutos hacia el este.
 
-Conviene dedicar entre 45 minutos y una hora a la torre en sí, y dejar luego que la vista marque el siguiente destino a pie.
-
-## Cómo visitarla como un local
-
-Lo mejor es tratar la torre como una parada rápida y funcional, no como un lugar donde demorarse horas; así es como la usa la mayoría de los visitantes, y de ese modo la experiencia resulta más eficiente.
-
-- **Horario**: conviene apuntar al tramo de 8:00 a 9:00 los fines de semana para evitar las mayores aglomeraciones; de media mañana a primera hora de la tarde y entre las 16:00 y las 17:00 es cuando más se llena.
-- **Pago**: es recomendable llevar algo de moneda local (som) para la entrada o el quiosco del lugar, ya que en atracciones pequeñas como esta no siempre se puede pagar con tarjeta.
-- **Comportamiento**: conviene mantener la circulación en la plataforma, ya que es un espacio compartido y a veces estrecho; lo apropiado es dejar que otros tomen su foto y apartarse en lugar de acaparar un sitio.
-- **Error común**: muchos turistas la omiten por completo porque no es "histórica", y luego lamentan no haber tenido una referencia aérea para el resto de su recorrido por el casco antiguo. Conviene ir primero y explorar después: la vista ayuda a situar todo lo demás.
-- **Vestimenta**: Bujará se vuelve intensamente calurosa al mediodía desde finales de primavera hasta principios de otoño, así que una visita temprana permite evitar tanto el calor como las multitudes.
+La plaza que hay delante del Ark se llama Registán. No la confunda con el Registán de Samarcanda, el de las tres madrasas.

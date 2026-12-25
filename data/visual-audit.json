@@ -19130,6 +19130,12 @@
   "reason": "publish gate: Vibrant vegetable market scene, representative of Jaipur street market",
   "at": "2026-09-24T07:48:21.350Z"
  },
+ "jaipur-market-jaipur\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Jaipur-Tripolia_Bazar-Bedspread_shop-20131017.jpg/3840px-Jaipur-Tripolia_Bazar-Bedspread_shop-20131017.jpg": {
+  "slug": "jaipur-market-jaipur",
+  "verdict": "MATCH",
+  "reason": "hand-picked: a textile shop on Tripolia Bazaar, one of the streets this guide walks through — Colorful fabric bazaar shop, representative of Jaipur old city",
+  "at": "2026-12-25T16:26:26.823Z"
+ },
  "jaipur-sheesh-mahal-amber-fort\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/PXL_20260305_040302328.MP_Sheesh_Mahal%2C_Amber_Fort_JAIGARH_FORT%2C_Devisinghpura%2C_Amer%2C_Jaipur%2C_Rajasthan_302028_06.jpg/3840px-PXL_20260305_040302328.MP_Sheesh_Mahal%2C_Amber_Fort_JAIGARH_FORT%2C_Devisinghpura%2C_Amer%2C_Jaipur%2C_Rajasthan_302028_06.jpg": {
   "slug": "jaipur-sheesh-mahal-amber-fort",
   "verdict": "MATCH",
@@ -29997,6 +30003,12 @@
   "verdict": "MISMATCH",
   "reason": "hand-reviewed: strip wider than 3.3:1, blurry sliver in a 16:9 banner (owner photo review 2026-11-13)",
   "at": "2026-11-12T16:38:00.826Z"
+ },
+ "naples-city-view\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Naples_%2817341321139%29.jpg/3840px-Naples_%2817341321139%29.jpg": {
+  "slug": "naples-city-view",
+  "verdict": "MATCH",
+  "reason": "hand-picked: view from the San Martino belvedere over the old town to Vesuvius — Panoramic view of Naples from Belvedere San Martino viewpoint",
+  "at": "2026-12-25T16:26:21.210Z"
  },
  "naples-mercato-pignasecca\u0001https://upload.wikimedia.org/wikipedia/commons/6/60/Fish_at_Mercato_Pignasecca_%284122802618%29.jpg": {
   "slug": "naples-mercato-pignasecca",

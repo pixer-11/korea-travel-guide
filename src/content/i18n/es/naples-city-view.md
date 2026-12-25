@@ -1,53 +1,60 @@
 ---
 lang: es
 slug: naples-city-view
-srcHash: 'e34a29fd35b6'
-title: 'Vista de la ciudad: Guía de viaje de Nápoles (4,8★)'
-description: '"City view" es un pequeño mirador poco visitado en Via Tito Angelini, en el distrito de Vomero, en la colina detrás del complejo del Castel Sant''Elmo y la Cartuja de San Martino. 4,8★ (221 reseñas). Qué dicen los visitantes, horarios y consejos.'
-quickAnswer: '"City view" es un pequeño mirador poco visitado en Via Tito Angelini, en el distrito de Vomero, en la colina detrás del complejo del Castel Sant''Elmo y la Cartuja de San Martino. Recompensa una breve caminata cuesta arriba (o un rápido viaje en funicular) con un panorama abierto y despejado sobre los tejados de Nápoles hasta la bahía y el Vesubio — mejor a la hora dorada, cuando la luz se suaviza y las multitudes de las terrazas del monasterio ya han menguado. Calcula entre 20 y 30 minutos, no esperes encontrar instalaciones, y combínalo con un paseo por Vomero.'
+srcHash: '443c9b053255'
+title: 'Belvedere San Martino: Guía de viaje de Nápoles (4,8★)'
+description: El Belvedere San Martino es el mirador gratuito de la plaza que hay delante de la Cartuja de San Martino, en lo alto del Vomero, con el casco antiguo de Nápoles y el Vesubio de frente. 4,8★ (221 reseñas). Qué dicen los visitantes, horarios y consejos.
+quickAnswer: El Belvedere San Martino es el mirador gratuito de la plaza que hay delante de la Cartuja de San Martino, en lo alto del Vomero. El casco antiguo queda justo debajo, con el Vesubio al fondo. Siga Via Tito Angelini, pase la entrada del Castel Sant'Elmo y camine hasta el final de la calle. Está a unos 15 minutos a pie de la estación Vanvitelli, de la línea 1 de metro. Vaya una o dos horas antes de la puesta de sol, cuando el sol queda a la espalda, y calcule de 20 a 30 minutos.
 faq:
-  - q: ¿Cómo llego a City view en Nápoles?
-    a: Toma el funicular de Montesanto o el Centrale hasta Vomero, y luego camina 5-10 minutos cuesta arriba hasta Via Tito Angelini, cerca de la entrada principal del Castel Sant'Elmo. No hay parada de autobús directa, así que el último tramo se hace a pie.
+  - q: ¿Cómo se llega al Belvedere San Martino?
+    a: En la línea 1 de metro hasta Vanvitelli, o en el funicular Centrale desde Via Toledo hasta Piazza Fuga, y luego unos 15 minutos a pie hasta el final de Via Tito Angelini. El funicular de Montesanto, que tiene la parada más cercana, está cerrado por una revisión general desde mayo de 2026 y debería volver en la primavera de 2027.
   - q: ¿Hay que pagar entrada?
-    a: No, es un mirador abierto junto a la carretera, sin ticket, sin verja ni horario fijo, a diferencia de las terrazas de pago del Castel Sant'Elmo o del cercano San Martino.
+    a: No. La plaza es pública y está abierta de día y de noche. Solo se paga para entrar en la cartuja, que hoy es un museo, o en el Castel Sant'Elmo.
   - q: ¿Cuál es el mejor momento del día para ir?
-    a: A última hora de la tarde, una o dos horas antes del atardecer, cuando la neblina sobre la bahía suele despejarse y la luz tiñe los tejados de dorado. Al mediodía puede haber más neblina y apenas hay sombra.
-  - q: ¿Cuánto tiempo debería quedarme aquí?
-    a: Con 20-30 minutos basta para disfrutar de la vista en sí; la mayoría de los visitantes lo combina con una parada más larga en el Castel Sant'Elmo, la Certosa di San Martino, o un paseo por los cafés y tiendas de Vomero.
-  - q: ¿Merece la pena si ya he visto la vista desde el Castel Sant'Elmo?
-    a: Sí, si quieres el mismo panorama sin la cola de entrada ni las multitudes. Es una alternativa realmente poco visitada, a solo unos minutos a pie de la fortaleza.
+    a: Una o dos horas antes de la puesta de sol. El mirador da al este, así que a esa hora la luz llega por la espalda e ilumina los tejados y el volcán. Si espera un poco más, verá encenderse las luces de la ciudad. Por la mañana se mira a contraluz.
+  - q: ¿Cuánto tiempo hace falta?
+    a: Con 20 o 30 minutos basta para la vista. Si añade la cartuja y el Castel Sant'Elmo, que están al lado, sale una visita de medio día.
+  - q: ¿Merece la pena si ya voy a subir al Castel Sant'Elmo?
+    a: Sí. Está a un par de minutos a pie y es gratis. El castillo es más alto y desde allí se ve todo el golfo, pero con viento fuerte cierran la parte alta. Esos días, la vista que queda es la de la plaza.
 ---
 
-## Por qué esta vista, y no la famosa
+Via Tito Angelini recorre lo alto de la colina del Vomero, pasa por la entrada del Castel Sant'Elmo y termina en la plaza de un antiguo monasterio, la Cartuja de San Martino (Certosa di San Martino). Uno de los lados de la plaza está abierto. Al acercarse al borde aparece debajo casi todo el casco antiguo de Nápoles: cúpulas, tejados rojizos, el largo tejado verde de Santa Chiara y, al fondo, el Vesubio.
 
-Todas las guías te envían a la terraza del Castel Sant'Elmo o al mirador de San Martino para conseguir el panorama clásico de Nápoles, y ambos merecen la entrada. Pero cinco minutos más de camino por Via Tito Angelini, pasado el último puesto de recuerdos y el último grupo de turistas, la calle simplemente se abre por un lado y Nápoles vuelve a extenderse a tus pies — esta vez sin barrera, sin entrada, y casi sin nadie más allí.
+La plaza se llama Largo San Martino. En algunos mapas el lugar figura solo como «City view».
 
-Los vecinos llaman a este tramo de carretera, tallado en el flanco de la colina de Vomero, uno de los pocos lugares que quedan donde la ciudad cae en una sola panorámica ininterrumpida: tejados de terracota, la cúpula gris del Vesubio en el horizonte, y la bahía haciendo ese efecto plano, brumoso y azul plateado que adopta por las tardes.
+## Qué se ve
 
-## Cómo llegar
+- **Justo debajo** está el casco antiguo. Busque primero el largo tejado verde de Santa Chiara. La línea recta que se aleja a su lado es Spaccanapoli, la calle que parte en dos el centro histórico.
+- **Detrás** asoma un grupo de torres de oficinas. Es el Centro Direzionale, junto a la estación central.
+- **A la derecha** se ven el Vesubio y un trozo del puerto, hasta donde los muros de la cartuja tapan la vista.
 
-La ruta más sencilla es tomar el funicular de Montesanto desde la ciudad baja hasta la estación de Morgen, y luego caminar diez minutos cuesta arriba por Via Morghen hasta Via Tito Angelini: la misma calle que lleva a la puerta principal del Castel Sant'Elmo. Otra opción es el funicular Centrale desde Via Toledo, que te deja más cerca de Piazza Fuga, desde donde hay una caminata similar por las calles residenciales más tranquilas de Vomero.
+Para ver el golfo entero, con Capri en los días claros, hace falta una entrada: la de las terrazas de la cartuja o la del Castel Sant'Elmo.
 
-Si ya estás visitando el Castel o la Certosa di San Martino, estás a pocos minutos a pie de este mirador, así que tiene sentido incluirlo en la misma salida en lugar de tratarlo como una excursión aparte. No hay parada de autobús justo en el lugar, así que cuenta con llegar a pie sea cual sea el funicular que tomes.
+Si va caminando junto al castillo y la vista le parece poca cosa, siga adelante. En algunos tramos de la calle el castillo tapa el volcán. El lado abierto está al final del todo.
 
-## Lo que realmente verás
+## Cómo subir
 
-A diferencia de las terrazas de pago cercanas, aquí no hay barandillas instaladas, ni tienda de regalos, ni placa conmemorativa — solo un ensanche natural de la carretera donde la ladera cae bruscamente y la vista queda despejada. En un día claro se puede seguir la curva de la bahía desde el puerto, pasando por Mergellina, hasta Posillipo, con Capri a veces visible como una forma pálida en el horizonte.
+- **Línea 1 de metro hasta Vanvitelli** y unos 15 minutos a pie. El último tramo es cuesta arriba.
+- **Funicular Centrale** desde Via Toledo (estación Augusteo) hasta Piazza Fuga y unos 15 minutos a pie.
+- **Funicular de Chiaia** hasta Cimarosa, si viene de la zona de Piazza Amedeo. La caminata es parecida.
+- **Autobús V1,** si prefiere no caminar. Se puede tomar cerca de Piazza Fuga y la última parada es la propia plaza. Antes de esperarlo, mire la próxima salida en la aplicación de ANM.
 
-Es un lugar escénico en el sentido más puro: nada que comprar, ninguna cola que hacer, solo la ciudad extendida ante ti. Trae tu propia agua y no esperes encontrar bancos. Es una parada, no un parque.
+Las indicaciones antiguas mandan subir en el **funicular de Montesanto** hasta Morghen, la parada más cercana de todas. Esa línea cerró en mayo de 2026 por la revisión general que toca cada veinte años, y se espera que vuelva en marzo o abril de 2027. Compruebe que funciona antes de contar con ella.
+
+## Baje por la escalinata
+
+A un lado de la plaza empieza la **Pedamentina di San Martino,** una escalinata de 414 peldaños. Se comenzó en el siglo XIV, cuando se construía el monasterio, y baja en zigzag por la ladera hasta Corso Vittorio Emanuele. Por el camino la ciudad vuelve a aparecer una y otra vez.
+
+La piedra es irregular y hay bastantes pintadas. Baje con luz de día y con calzado que agarre. Desde el Corso queda un corto paseo, también cuesta abajo, hasta Montesanto y el Mercato Pignasecca.
 
 ## Cuándo ir
 
-A juzgar por la escasa cantidad de reseñas que tiene este lugar en relación con su valoración, está claro que aún no forma parte del circuito turístico principal, y ese es precisamente su atractivo: obtienes el mismo panorama de tejados y bahía por el que los turistas hacen cola en el Castel Sant'Elmo, pero sin la cola de entrada. La última hora de la tarde, una o dos horas antes del atardecer, es el momento ideal. El sol se desplaza hacia el oeste sobre la bahía y la luz tiñe los tejados de un dorado ámbar, mientras la neblina que suele posarse sobre Nápoles al mediodía tiende a despejarse.
+Lo mejor es la última parte de la tarde. La plaza da al este, así que por la mañana se tiene el sol de frente y el Vesubio es solo un contorno gris. Desde media tarde la luz llega por la espalda y resalta los tejados. El sol se pone detrás de la colina, de modo que desde aquí no se ve caer en el mar. A cambio, unos veinte minutos después las calles se van encendiendo una tras otra. Vale la pena esperar.
 
-Las mañanas pueden tener más neblina y una luz más plana para las fotos. Evita el mediodía en verano, menos por las multitudes que por la falta de sombra en este tramo de carretera.
+No es un lugar secreto. Al atardecer se junta gente, pero va y viene, y no se tarda en encontrar sitio en primera fila.
 
-## Combínalo con Vomero
+## Justo al lado
 
-Al estar situado en las zonas altas de Vomero, estás a poca distancia a pie de los cafés de Piazza Vanvitelli, de la calle comercial de Via Scarlatti, y del ambiente más tranquilo y residencial del distrito de la colina de Nápoles: un contraste útil después de la densidad del centro histórico, más abajo. La Certosa di San Martino, con su iglesia barroca y su museo de la vida napolitana, y la fortaleza en forma de estrella del Castel Sant'Elmo, están ambas lo bastante cerca como para combinarlas en una sola excursión de medio día que termine aquí.
-
-## Cómo visitarlo como un local
-
-No hay ticket, ni verja, ni horario fijo. Es un mirador público junto a la carretera, así que simplemente subes y miras. Como recibe muy poco tráfico en comparación con las terrazas de pago cercanas, no hay que preocuparse por ninguna etiqueta de cola: no tendrás que pelear por espacio junto a una barandilla. El error que cometen los visitantes es tratar Vomero como una casilla que marcar entre viajes en funicular: los locales lo tratan como un barrio en el que hay que tomarse su tiempo, parando a tomar un café de pie en la barra de un bar (uno o dos euros, que se pagan primero en la caja) antes o después del paseo.
-
-Lleva calzado que aguante un pavimento irregular y una pendiente real; esto es un barrio de colina, no un paseo llano por el casco antiguo. Si quieres la foto sin un solo desconocido en el encuadre, este es el lugar que las multitudes todavía no han descubierto. Ve antes de que eso cambie.
+- **Cartuja de San Martino.** Hoy es un museo, conocido por su claustro de mármol y sus belenes napolitanos, con terrazas sobre el golfo. Cierra los miércoles, y los demás días suele cerrar a última hora de la tarde. Visítela primero y deje el mirador para después.
+- **Castel Sant'Elmo.** Desde lo alto de esta fortaleza con forma de estrella se ve en todas direcciones. Con viento fuerte cierran esa parte.
+- **El Vomero.** De vuelta al metro se pasa por Via Scarlatti, una calle comercial peatonal, y por los cafés de Piazza Vanvitelli.

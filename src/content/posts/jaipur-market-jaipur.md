@@ -1,124 +1,87 @@
 ---
-title: "Market: Jaipur Travel Guide (4.4★)"
-description: Market Jaipur is at D-13 Sansar Chandra Road in the Jalupura area of central Jaipur, a short ride from MI Road and the walled Pink City. 4.4★ (3,734 reviews). What visitors say, hours, and tips.
+title: 'Old City Bazaars: Jaipur Travel Guide'
+description: Jaipur's old city bazaars are the shopping streets inside the Pink City walls, from the jewellers of Johari Bazaar to the leather slippers of Bapu Bazaar. Which street sells what, how to walk it, and tips.
 country: "India"
 region: "Jaipur"
 category: "hidden-gem"
 pubDate: "2026-09-24T07:48:32.338Z"
 heroImage:
-  url: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Jaipur_Market.jpg/3840px-Jaipur_Market.jpg"
-  credit: "Photo: Chris Brown / Wikimedia Commons (CC BY-SA 2.0)"
-  license: "wikimedia"
-  source: "https://commons.wikimedia.org/wiki/File:Jaipur_Market.jpg"
-  via: "act"
+  url: https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Jaipur-Tripolia_Bazar-Bedspread_shop-20131017.jpg/3840px-Jaipur-Tripolia_Bazar-Bedspread_shop-20131017.jpg
+  credit: 'Photo: Daniel VILLAFRUELA / Wikimedia Commons (CC BY-SA 3.0)'
+  license: wikimedia
+  source: https://commons.wikimedia.org/wiki/File:Jaipur-Tripolia_Bazar-Bedspread_shop-20131017.jpg
   focus:
-    x: 40
-    y: 55
+    x: 50
+    'y': 40
 gallery:
-  - url: "https://upload.wikimedia.org/wikipedia/commons/7/73/Jaipur%2C_India%2C_Market.jpg"
-    credit: "Photo: Vyacheslav Argenberg If you have any questions / Wikimedia Commons (CC BY 4.0)"
-    license: "wikimedia"
-    source: "https://commons.wikimedia.org/wiki/File:Jaipur,_India,_Market.jpg"
+  - url: https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Jaipur-Tripolia_Bazar-Bracelets_shop-20131017.jpg/3840px-Jaipur-Tripolia_Bazar-Bracelets_shop-20131017.jpg
+    credit: 'Photo: Daniel VILLAFRUELA / Wikimedia Commons (CC BY-SA 3.0)'
+    license: wikimedia
+    source: https://commons.wikimedia.org/wiki/File:Jaipur-Tripolia_Bazar-Bracelets_shop-20131017.jpg
 place:
-  id: "ChIJX7YmclaxbTkRzkgWVnWbu-g"
-  name: "Market Jaipur"
-  address: "D-13, Sansar Chandra Rd, Chandpol Bazar, Jalupura, Jaipur, Jaipur Nagar Nigam Area, Rajasthan 302001, India"
-  rating: 4.4
-  userRatingsTotal: 3734
-  googleMapsUrl: "https://maps.google.com/?cid=16770168565701953742&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
-  lat: 26.9264501
-  lng: 75.80872939999999
-  phone: "+91 141 274 0140"
-  openingHours:
-    - "Monday: 11:00 AM – 10:30 PM"
-    - "Tuesday: 11:00 AM – 10:30 PM"
-    - "Wednesday: 11:00 AM – 10:30 PM"
-    - "Thursday: 11:00 AM – 10:30 PM"
-    - "Friday: 11:00 AM – 10:30 PM"
-    - "Saturday: 11:00 AM – 10:30 PM"
-    - "Sunday: 11:00 AM – 10:30 PM"
+  name: Old City Bazaars
+  address: Badi Chaupar, Pink City, Jaipur, Rajasthan 302002, India
+  googleMapsUrl: https://www.google.com/maps/search/?api=1&query=26.9225798,75.8267125
+  lat: 26.9225798
+  lng: 75.8267125
+  hoursOmitted: 'a group of market streets: every shop keeps its own hours, and sources disagree on Sundays'
 tags:
   - "jaipur"
   - "local market"
-quickAnswer: "Market Jaipur is at D-13 Sansar Chandra Road in the Jalupura area of central Jaipur, a short ride from MI Road and the walled Pink City. It's open every day from 11am to 10:30pm, so you can fit it around a morning at the old-city bazaars or come after sunset once the afternoon heat has gone."
+quickAnswer: 'Jaipur''s old city bazaars are the shopping streets inside the Pink City walls, and each has its own trade: jewellery and tie-dye in Johari Bazaar, leather slippers in Bapu Bazaar, bangles and brass in Tripolia Bazaar. Start at Badi Chaupar, the crossing beside Hawa Mahal, which has its own metro station. A loop through the main streets is just over 3 km, so allow two to three hours. Shops open from mid-morning and stay busy into the evening.'
 faq:
-  - q: "Where exactly is Market Jaipur?"
-    a: "It's at D-13 Sansar Chandra Road in the Jalupura area of central Jaipur. That's just off MI Road, close to Sindhi Camp bus stand and Jaipur Junction railway station. Tell your driver \"Sansar Chandra Road, near MI Road.\""
-  - q: "What are Market Jaipur's opening hours?"
-    a: "It's open every day, Monday to Sunday, from 11am to 10:30pm. No day has shorter hours and there's no weekly closing day."
-  - q: "How do I get there by public transport?"
-    a: "Take the Jaipur Metro Pink Line to Sindhi Camp station, then walk or take a short auto-rickshaw or e-rickshaw ride to Sansar Chandra Road. Uber and Ola also cover the area."
-  - q: "When is the best time of day to go?"
-    a: "From April to June, go in the evening. Afternoons are very hot, and the 10:30pm close leaves plenty of time after sunset. From October to March, a late-morning visit after the 11am opening works well too."
-  - q: "What can I combine it with nearby?"
-    a: "The walled Pink City is a short ride away. Enter at Chandpole Gate and work your way to Bapu Bazaar, Johari Bazaar, Hawa Mahal, City Palace and Jantar Mantar. For sunset, go to Nahargarh Fort before heading back down in the evening."
+  - q: Where should I start?
+    a: At Badi Chaupar, the crossing beside Hawa Mahal. The metro station there has the same name and is on the Pink Line. Johari Bazaar runs south from the crossing and Tripolia Bazaar runs west.
+  - q: What time do the shops open?
+    a: Most open from mid-morning and close some time in the evening, but every shop keeps its own hours. On Sundays parts of the old bazaars stay shut, Tripolia Bazaar in particular, so pick another day if shopping is the point of your visit.
+  - q: Which bazaar is best for what?
+    a: Johari Bazaar for jewellery and tie-dye cloth, Bapu and Nehru Bazaar for leather slippers and printed cotton, Tripolia Bazaar for bangles and brass, Kishanpole Bazaar for textiles and woodwork, Chandpole Bazaar for marble.
+  - q: Do I have to bargain?
+    a: In the street bazaars, yes. Ask the price of the same thing in two or three shops, offer well below it, and be ready to walk away. Shops with fixed prices usually say so on a sign.
+  - q: Is it safe to buy gemstones?
+    a: Buy them only from an established shop that gives you a proper bill and a certificate. If a friendly stranger suggests buying stones here to sell at a profit back home, say no. It's an old swindle in Jaipur.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-26'
 ---
 
-## An address that keeps long hours
+Jaipur was laid out in 1727 on a grid, with wide market streets running from gate to gate. Nearly three hundred years later those streets still have their own trades. You go to one for bangles, another for slippers and a third for a marble god. Once you know which is which, the old city is easy to shop in.
 
-Market Jaipur rarely leaves you checking the clock. Google lists it at D-13 Sansar Chandra Road, in the Jalupura area just outside the walled city. It's open from 11am to 10:30pm, seven days a week, with no short day and no closing day.
+## A loop through the main streets
 
-That schedule does a lot of the planning for you. You can stop in late morning before heading into the old city, or leave it until after dark when Jaipur's streets start to cool.
+Start at Badi Chaupar, the big crossing beside Hawa Mahal. From there you can walk a circle of just over 3 km without retracing your steps.
 
-It's consistently well rated, with a few thousand Google reviews behind it. This isn't an undiscovered corner. Plenty of people have found it already, and it sits on a road that visitors pass along all the time.
+1. **Johari Bazaar,** south from Badi Chaupar. This is the jewellers' street: gold, silver and gemstones, with bandhani (tie-dye) and block-printed cloth in between.
+2. **Bapu Bazaar,** to the right just inside Sanganeri Gate. Come here for mojari, the embroidered leather slippers, and for cotton clothes, bags and small bottles of attar perfume.
+3. **Nehru Bazaar,** the next stretch along the inside of the wall. More slippers and fabric, and more local shoppers than tourists.
+4. **Kishanpole Bazaar,** north from Ajmeri Gate. Textiles, silver, and carpenters selling wooden cots.
+5. **Tripolia Bazaar,** east from Chhoti Chaupar and back to where you began. Brass and steel pots piled up to the ceiling, and lac bangles in every colour.
 
-## What the listing does and doesn't tell you
+Chandpole Bazaar carries on west from Chhoti Chaupar to Chandpole Gate. Add it if you want to see the marble workshops. When your feet give out, the metro has stations at Chandpole, Chhoti Chaupar and Badi Chaupar.
 
-Google files this address as a market.
+## Lanes worth turning into
 
-If you're after something specific, look through the recent photos and reviews on the listing before you go. They'll show you what's there right now much better than any description written once and left alone. Go with that in mind and the visit won't catch you out.
+- **Maniharon ka Rasta,** south of Tripolia Bazaar. Bangle makers work here in open shopfronts, heating and shaping the lac by hand, and nobody minds if you stop to watch.
+- **Khazane Walon ka Rasta,** off Chandpole Bazaar. This is the stone carvers' lane, lined with marble gods in every stage of completion.
+- **Isarlat,** also called Swargasuli, is the tall tower beside Tripolia Bazaar. The view from the top takes in the whole grid of the old city.
 
-## Sansar Chandra Road, between the station and the walls
+## When to go
 
-The street explains why this address is so handy. Sansar Chandra Road is one of the roads feeding MI Road, the long commercial strip that runs along the southern side of the walled city from Ajmeri Gate. It's a working street of hotels, offices and shopfronts, with traffic all day.
+The streets are at their liveliest from late afternoon until around 8pm. From April to June that's also the only comfortable time, because the early afternoon is fierce. In winter, late morning is just as pleasant.
 
-A lot of Jaipur's transport sits close by:
+On Sundays much of Tripolia Bazaar stays shut, and some shops in the other streets do too. In the days before Diwali the opposite happens: the streets are hung with lights, everyone is out shopping, and you move at the speed of the crowd.
 
-- **Sindhi Camp bus stand**, where most intercity buses arrive
-- **Jaipur Junction**, the main railway station
-- **Sindhi Camp metro station** on the Pink Line, which also runs to Chandpole
+## Buying without regrets
 
-Because it's this central, the market works well as a stop between other plans rather than a trip of its own.
+- **Compare first.** The same slippers hang in twenty shops. Ask in two or three before you make an offer.
+- **Go in alone.** If a rickshaw driver leads you to a shop, he's paid a commission, and it ends up in your price.
+- **Take care with gemstones.** Get a bill and a certificate, and turn down anyone who offers you stones to resell at home.
+- **Carry small notes.** They make bargaining easier, and street sellers are often short of change.
 
-## Getting to D-13
+## Getting there
 
-Auto-rickshaws and e-rickshaws cover this part of town constantly. Uber and Ola also operate across Jaipur.
+Take the Pink Line to Badi Chaupar. It's a direct ride from the main railway station and from Sindhi Camp bus stand. By auto-rickshaw, ask for Badi Chaupar or Sanganeri Gate. Traffic inside the walls crawls, so once you've arrived it's quicker to walk.
 
-When you give directions, say "Sansar Chandra Road" and add "near MI Road" as a landmark. Drivers know the road, but a named house number like D-13 means less to them than a well-known junction nearby. If you take a street auto, agree the fare before you get in.
+## Combine it with
 
-The Jaipur Metro Pink Line is an easy option if you're staying along the corridor. Get off at Sindhi Camp and do the last stretch by rickshaw or on foot. Crossing the traffic on MI Road on foot takes patience, so leave a little time for it.
-
-## The 10:30pm close and Jaipur's heat
-
-The late closing time suits this city. From April to June, Jaipur afternoons are fiercely hot, and walking between shopfronts in the midday sun is hard work. An evening visit is simply more comfortable.
-
-The late hours make an easy pairing possible. Watch the sunset from Nahargarh Fort on the ridge above the city, then come down and head to Sansar Chandra Road with time to spare before closing. From October to March the days are milder, and a late-morning visit just after the 11am opening is pleasant too.
-
-Whatever the season, the schedule doesn't change by day. Weekends and weekdays run the same hours, so pick your day around the rest of your itinerary.
-
-## Paying and haggling on Sansar Chandra Road
-
-Paying for things in Jaipur has its own habits. It helps to know them before you reach the counter.
-
-- **UPI QR codes are everywhere.** Indians pay by scanning with apps like Google Pay, PhonePe or Paytm. Most of these need an Indian bank account, so many international visitors can't use them.
-- **Carry small rupee notes.** Change for large notes can be hard to find, especially at smaller counters.
-- **Cards work at larger shops**, but don't count on them everywhere. Ask before you pick something out.
-- **Haggling depends on the label.** Where prices aren't marked, asking politely for a better price is normal in Jaipur's bazaars. Where they're printed, they usually stand.
-
-A few words of Hindi go a long way. "Namaste" to open, "kitna hai?" for "how much is it?", and "bhaiya" (brother) to address a male shopkeeper warmly. Shoulders-and-knees-covered clothing is the norm in commercial Jaipur and draws less attention.
-
-## Adding the walled-city bazaars
-
-The famous bazaars are a short ride away. Once you're done on Sansar Chandra Road, the old city is close enough to make it a half-day loop.
-
-- **Bapu Bazaar**, just inside the southern wall, for block-printed textiles and embroidered *mojari* slippers
-- **Johari Bazaar**, the old jewellers' street, running up towards Badi Chaupar
-- **Hawa Mahal**, the pink sandstone facade of latticed windows at Badi Chaupar
-- **City Palace and Jantar Mantar**, side by side in the centre of the walled city
-
-Coming from Sansar Chandra Road, Chandpole Gate on the western wall is the nearest way into the Pink City. The Pink Line's Chandpole stop sits right beside it. From there, the old city's straight, grid-planned streets make it hard to get badly lost.
-
-A sensible order: the walled-city sights in the morning, a rest through the hottest hours, then Market Jaipur in the evening. It stays open well after most sightseeing closes.
+Hawa Mahal is on the corner where the loop starts. The City Palace and Jantar Mantar are a few minutes' walk from there. From the southern gates it's about ten minutes on foot to the Albert Hall Museum.

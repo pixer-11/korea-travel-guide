@@ -26,11 +26,10 @@ gallery:
 place:
   id: ChIJEcaWNKVwbpERdZaV8OjsBaw
   name: Parque Arqueológico Pisac
-  address: 'H5R4+X8X, Pisac 08105, Peru'
+  address: H5R4+X8X, Pisac 08105, Peru
   rating: 4.8
   userRatingsTotal: 10264
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=12395574034620061301&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=12395574034620061301&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: -13.407523399999999
   lng: -71.84415419999999
@@ -45,44 +44,21 @@ place:
 tags:
   - pisac
   - top attraction
-quickAnswer: >-
-  Parque Arqueológico Pisac sits on the ridge directly above Pisac town in
-  Peru's Sacred Valley: Inca terraces, temples and a cliff cemetery spread along
-  a mountainside high over the Urubamba River. At the moment the gate is open
-  8:00am–4:30pm, and the site is very popular. Take a taxi up from town for
-  opening time, before the Cusco day tours arrive, then allow 2–3 hours and walk
-  the trail back down to the market.
+quickAnswer: 'Parque Arqueológico Pisac sits on the ridge directly above Pisac town in Peru''s Sacred Valley: Inca terraces, temples and a cliff cemetery spread along a mountainside high over the Urubamba River. The site is very popular, so take a taxi up from town early, before the Cusco day tours arrive, and be finished by about 4:30pm. Allow 2–3 hours and walk the trail back down to the market.'
 faq:
   - q: How do I get from Pisac town up to the archaeological park?
-    a: >-
-      Take a taxi from near the market or bridge to the upper entrance, a
-      winding drive of around half an hour. Or hike the steep trail through the
-      terraces from the edge of town, which takes about 1.5–2 hours. Many
-      visitors ride up and walk down.
+    a: Take a taxi from near the market or bridge to the upper entrance, a winding drive of around half an hour. Or hike the steep trail through the terraces from the edge of town, which takes about 1.5–2 hours. Many visitors ride up and walk down.
   - q: What are the opening hours?
-    a: >-
-      At the moment it opens 8:00am–4:30pm every day. Hours at Peruvian
-      archaeological sites can change with the season and on holidays, so check
-      the official site before you go.
+    a: Plan your visit between 8am and 4:30pm, on any day of the week. Some sources give longer hours, so ask at the ticket office if you need to come earlier or stay later.
   - q: How long should I spend at Pisac ruins?
-    a: >-
-      Allow 2–3 hours for the upper sectors, including the Intihuatana, and the
-      walk down through the terraces to town. Give yourself longer if you climb
-      up from town on foot.
+    a: Allow 2–3 hours for the upper sectors, including the Intihuatana, and the walk down through the terraces to town. Give yourself longer if you climb up from town on foot.
   - q: What is the best time to visit to avoid crowds?
-    a: >-
-      Be at the gate when it opens at 8am. Day tours from Cusco usually arrive
-      mid-morning. For weather, the dry season (roughly May to September) brings
-      clearer skies, though it is also the busiest travel period.
+    a: Be at the gate by 8am. Day tours from Cusco usually arrive mid-morning. For weather, the dry season (roughly May to September) brings clearer skies, though it is also the busiest travel period.
   - q: Which ticket do I need?
-    a: >-
-      Entry is covered by the Boleto Turístico del Cusco, which also includes
-      Ollantaytambo, Chinchero and Moray. Current options and prices are posted
-      on the official Cusco tourism ticket channels and at the ticket offices.
-      Bring your passport.
+    a: Entry is covered by the Boleto Turístico del Cusco, which also includes Ollantaytambo, Chinchero and Moray. Current options and prices are posted on the official Cusco tourism ticket channels and at the ticket offices. Bring your passport.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-25'
+updatedDate: '2026-12-26'
 ---
 
 Stand in Pisac's plaza and look up. The green steps climbing the mountain behind the market stalls are Inca agricultural terraces, and the ruins are spread along the ridge above them. Parque Arqueológico Pisac is the site that draws most visitors to this town.
@@ -140,9 +116,9 @@ How it works on the ground:
 
 If your taxi waits for you at the top, agree on how long and settle the fare first. Drivers usually expect cash in soles.
 
-## Beating the day tours to the 8am gate
+## Ahead of the day tours
 
-The park opens 8:00am–4:30pm every day. Hours at Peruvian archaeological sites can shift through the year and on holidays, so confirm on the official site before you go.
+Plan your visit between 8am and 4:30pm. Sources give different opening times for this site, so if you need to come earlier or stay later, ask at the ticket office.
 
 Day tours leave Cusco in the morning and usually reach Pisac mid-morning. If you sleep in Pisac or the valley and are at the gate for 8am, you get the Intihuatana before the groups pile in behind you. Late afternoon can also thin out, but leave yourself enough time to walk down before closing.
 

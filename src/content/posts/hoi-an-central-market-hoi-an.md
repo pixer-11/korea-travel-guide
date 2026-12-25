@@ -1,6 +1,6 @@
 ---
-title: "Central Market Hội An: Hoi An Travel Guide (4.9★)"
-description: Central Market Hội An sits at 49 Nguyễn Phúc Tần, on the riverside edge of An Hội near the Cẩm Nam bridge, and it's a quieter alternative to the produce market across the river. 4.9★ (379 reviews). What visitors say, hours, and tips.
+title: 'Hoi An Central Market: Vietnam Travel Guide'
+description: Hoi An Central Market (Chợ Hội An) is the old town's working market, a yellow hall between Trần Phú Street and the river, with fresh produce, a food court and fabric stalls. What to eat, what to buy, hours, and tips.
 country: Vietnam
 region: Hoi An
 category: hidden-gem
@@ -20,101 +20,79 @@ gallery:
     license: wikimedia
     source: https://commons.wikimedia.org/wiki/File:Hoi_An_Central_Market_(15242342368).jpg
 place:
-  id: ChIJ1-8yI5QPQjERpwGEmxgjVH4
-  name: Central Market Hội An
-  address: 49 Nguyễn Phúc Tần, An Hội, Hội An, Đà Nẵng 50000, Vietnam
-  rating: 4.9
-  userRatingsTotal: 379
-  googleMapsUrl: https://maps.google.com/?cid=9102939335417921959&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  name: Hoi An Central Market (Chợ Hội An)
+  address: Trần Phú – Bạch Đằng – Trần Quý Cáp – Tiểu La, Hội An, Đà Nẵng, Vietnam
+  addressSource: https://danangfantasticity.com/en/hoi-an-market
+  googleMapsUrl: https://www.google.com/maps/search/?api=1&query=15.8768181,108.3313443
   businessStatus: OPERATIONAL
-  lat: 15.875027000000001
-  lng: 108.32617200000001
+  lat: 15.8768181
+  lng: 108.3313443
   openingHours:
-    - "Monday: 9:00 AM – 9:00 PM"
-    - "Tuesday: 9:00 AM – 9:00 PM"
-    - "Wednesday: 9:00 AM – 9:00 PM"
-    - "Thursday: 9:00 AM – 9:00 PM"
-    - "Friday: 9:00 AM – 9:00 PM"
-    - "Saturday: 9:00 AM – 9:00 PM"
-    - "Sunday: 9:00 AM – 9:00 PM"
+    - 'Monday: 5:00 AM – 6:00 PM'
+    - 'Tuesday: 5:00 AM – 6:00 PM'
+    - 'Wednesday: 5:00 AM – 6:00 PM'
+    - 'Thursday: 5:00 AM – 6:00 PM'
+    - 'Friday: 5:00 AM – 6:00 PM'
+    - 'Saturday: 5:00 AM – 6:00 PM'
+    - 'Sunday: 5:00 AM – 6:00 PM'
+  hoursSource: https://danangfantasticity.com/en/hoi-an-market
 tags:
   - hoi an
   - local market
-quickAnswer: Central Market Hội An sits at 49 Nguyễn Phúc Tần, on the riverside edge of An Hội near the Cẩm Nam bridge, and it's a quieter alternative to the produce market across the river. Go between 9am and 11am if you want stall owners to have time to talk to you, since the shop-style hours here run 9am to 9pm daily. It's rated locally as a near-perfect stop but still flies under most tourist radars.
+quickAnswer: Hoi An Central Market (Chợ Hội An) is the old town's working market, a yellow hall between Trần Phú Street and the river. Come between about 6am and 9am, when people from town do their shopping, then sit down in the food court for a bowl of cao lầu. The market opens around 5am and winds down by about 6pm. An hour is enough for most people. Bring small notes and closed shoes.
 faq:
-  - q: Where exactly is Central Market Hội An?
-    a: It's at 49 Nguyễn Phúc Tần in the An Hội area, on the north bank of the Thu Bồn river, a short walk across the Cẩm Nam bridge from Hội An's old town.
-  - q: Is this the same as Hội An's main produce market?
-    a: No. The well-known produce market is on Trần Phú on the old town side. Central Market Hội An is smaller, store-like, and sits across the river in An Hội.
-  - q: What are the opening hours?
-    a: It's open every day of the week from 9am to 9pm, with no listed closing day, so it also works as an after-dinner stop.
-  - q: What should I buy here?
-    a: Dried spices, silk and linen scarves, lacquerware, and vacuum-packed Vietnamese coffee are the main draws; it's better for gifts than fresh produce.
-  - q: Is bargaining expected?
-    a: Yes, light haggling is normal, but the pace here is calmer and less pushy than at the bigger tourist market, so a fair counter-offer and small cash notes go a long way.
+  - q: Where is Hoi An Central Market?
+    a: On the old-town side of the river, between Trần Phú, Bạch Đằng, Trần Quý Cáp and Tiểu La streets. From the Japanese Bridge it's about ten minutes on foot, straight along Trần Phú.
+  - q: Is "Central Market Hội An" on Nguyễn Phúc Tần the same place?
+    a: No. That's a souvenir shop across the river in An Hội with a similar name. The market is the long yellow hall on Trần Phú with "Chợ Hội An" in red letters on the gable.
+  - q: What time does it open?
+    a: Around 5am, and it winds down by about 6pm. For the produce and the fish, come before 9am. For fabric and souvenirs, any time of day will do.
+  - q: What should I eat there?
+    a: Cao lầu first, the town's own noodle dish, then white rose dumplings or a bánh xèo. The counters in the food court post their prices, so you know what a dish costs before you sit down.
+  - q: Do I need to bargain?
+    a: For clothes, bags and souvenirs, yes. Ask at two or three stalls, make an offer and stay friendly. In the food court the prices are fixed.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-26'
 ---
 
-Cross the river from the old town's lantern-strung lanes and you land in An Hội, a strip of Hội An that most day-trippers skip because the postcard shot is on the other bank. Central Market Hội An sits right here, at 49 Nguyễn Phúc Tần, close enough to the water that you can hear the boat engines idling while you shop.
+This is where Hoi An does its own shopping. There has been a market on this spot since around 1848. Before that it stood a few streets away, by the Ông Voi communal house on Lê Lợi Street. The long yellow hall is newer, from the early 2000s, with a tiled roof and "Chợ Hội An" in red letters on the gable.
 
-Don't confuse it with the big roofed produce market on Trần Phú, the one every guidebook photographs with pyramids of dragon fruit. This is a smaller, calmer operation, run more like a store than a sprawling wet market, and that distinction is exactly why it's worth the ten-minute walk across the bridge.
+Inside is the food court. Around the hall and in the streets next to it, sellers lay out vegetables, herbs, fruit, fish, spices, pots, shoes and baskets.
 
-## Why this one and not the famous one
+## Go early
 
-The main Hội An market gets the tour buses and the parked-up bicycles by 9am. This place doesn't.
+Between about 6am and 9am the market belongs to the town. People are buying for the day, and the herbs, pumpkin flowers, shrimp and fish that came in from the villages and the coast are all still on display. After that the tour groups arrive, it gets hot, and the best of the fresh food has gone.
 
-With an under-the-radar reputation and a near-perfect local rating built from under 400 reviews, it's the kind of stop that hasn't been folded into every itinerary yet. That won't last forever, but for now you can walk the aisles without someone's selfie stick in your ear.
+If you're after gifts rather than groceries, late afternoon works well too. You can walk down to the river afterwards and be there when the lanterns come on.
 
-## What's actually on the shelves
+## Eat in the hall
 
-Expect the standard backbone of a Hội An market stall: dried spices, conical hats, silk scarves, lacquerware, and the usual run of coffee bags and candied ginger aimed at visitors who want something packable. Look for:
+The food court is just inside the entrance at the corner of Trần Phú and Nguyễn Huệ. Small counters stand in rows, each with a few stools and a list of prices. These are the dishes to look for:
 
-- Vietnamese dried spices and chili mixes sold by weight
-- Silk and linen scarves, often cheaper here than the tailor shops in the old town
-- Small lacquerware bowls and chopsticks
-- Vacuum-packed Vietnamese coffee, useful since it survives the flight home
+- **Cao lầu** is Hoi An's own noodle dish: thick, chewy noodles with sliced pork, herbs and only a little broth. By tradition the noodles are made with water from the town's old wells.
+- **White rose dumplings** (bánh bao vạc) are small shrimp dumplings in thin, almost see-through rice dough.
+- **Bánh xèo** is a crisp yellow pancake with shrimp and pork. You roll it up with herbs and dip it.
+- **Mì Quảng** is a bowl of broad noodles with herbs, peanuts and a shallow broth, from the region around Hoi An.
 
-Nothing here is going to be a museum piece. It's a practical stop for gifts and souvenirs, not a destination for rare antiques.
+## What to buy
 
-## The bridge-side rhythm
-
-What makes this market distinct isn't the goods, it's the location. Nguyễn Phúc Tần runs along the Thu Bồn river, and the market sits close enough to the Cẩm Nam bridge that you can shop, then walk two minutes to river's edge and watch basket boats and tour skiffs pass.
-
-Locals and market vendors here treat the river as part of the working day, not scenery. Deliveries come by boat as often as by road, so don't be surprised if the aisle you're in gets briefly blocked by someone hauling in crates from the water side.
-
-## Getting the timing right
-
-The market runs 9am to 9pm, seven days a week, no closed day to plan around. That's a wider window than most produce markets in Vietnam, which often wind down by early afternoon.
-
-Because it keeps evening hours, it works well as a stop after dinner in the old town, once the lantern crowds have peaked and you want something less frantic. Arriving close to opening, before the old town's dinner rush spills across the bridge, tends to mean more room to browse and more attention from whoever's minding the stall.
-
-## Bargaining without the performance
-
-Vietnamese markets run on a light, unhurried version of haggling, and this one is no exception. The starting price is rarely the real price, but the back-and-forth here tends to be shorter and friendlier than at the bigger tourist market, since fewer visitors pass through and stallholders aren't running the same script forty times a day.
-
-A few things that help:
-
-- Ask the price, then counter with something reasonable rather than insultingly low
-- Cash is the norm; small notes make the negotiation smoother on both sides
-- A smile and a bit of patience goes further than a hard bargaining stance
-- If a price feels fair, it's fine to just pay it. Not every stall expects a fight
-
-Nobody here is going to chase you down the aisle. If you walk away from a price, that's usually the end of it, not a set-up for a lower offer.
-
-## Pairing it with the rest of An Hội
-
-Because this market sits on the An Hội side, it makes sense to treat it as one stop in a loop rather than a special trip. The neighbourhood has its own scattering of small cafés and guesthouses, quieter than the old town proper, and the riverside path gives you a walking route back toward the Japanese Covered Bridge without retracing your steps.
-
-If you're staying on this side of the river already, this market can realistically replace a trip to the busier one, especially for scarves, spices, and packaged gifts rather than fresh produce.
+- **Food to take home:** mung-bean cakes, sesame candy, Hoi An chilli sauce, dried cao lầu noodles, or coffee with a small metal filter. Check that the packet has an expiry date, and ask how to store it. Leave the fresh fruit and anything with meat in it if you're flying home, because many countries won't let it in.
+- **Fabric:** the market sells cloth, and tailors in and around it make shirts, dresses and áo dài to measure. Go at the start of your stay, because you'll need to come back for a fitting. Bring a photo of what you want.
+- **Souvenirs:** lanterns, woven baskets, cloth bags, leather sandals. Compare two or three stalls before you make an offer.
 
 ## Before you go
 
-A few practical notes worth knowing ahead of time:
+- **Carry small notes.** You'll pay for most things in cash.
+- **Wear closed shoes.** The floor in the meat and fish section is wet and slippery, and it smells the way you'd expect. If that isn't for you, stick to the food court and the fabric stalls.
+- **Think about a cooking class.** Many of the town's classes begin with a shopping round here, which is a good way to learn what all those herbs are.
 
-- The market has no listed weekly closure, so you can build it into any day of your trip
-- It's smaller than Hội An's main market, so budget less time, maybe 20 to 30 minutes rather than a full morning
-- Reviews are limited in number but strongly positive, suggesting a small, satisfied crowd rather than mass tourist traffic
-- Bring small denomination Vietnamese đồng notes, since bargaining works more smoothly with them
+## A shop with nearly the same name
 
-Treat it as a supporting stop on a riverside walk rather than a headline attraction, and it earns its place.
+Some maps show "Central Market Hội An" at 49 Nguyễn Phúc Tần. That's a souvenir shop across the river in An Hội. The market itself is on the old-town side, towards the eastern end of Trần Phú.
+
+## What's nearby
+
+The Quan Cong Temple is right across the street. Walk west along Trần Phú from there and you'll pass the Fujian Assembly Hall on the way to the Japanese Bridge, about ten minutes in all.
+
+The night market is somewhere else again. It's on Nguyễn Hoàng Street in An Hội, over the footbridge, and it only gets going in the evening.

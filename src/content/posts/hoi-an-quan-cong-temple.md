@@ -23,93 +23,79 @@ gallery:
 place:
   id: ChIJAR9RbH8OQjERKg6s43s5-_E
   name: Quan Cong Temple
-  address: '24 Trần Phú, Old Town, Hội An, Đà Nẵng, Vietnam'
+  address: 24 Trần Phú, Old Town, Hội An, Đà Nẵng, Vietnam
   rating: 4.4
   userRatingsTotal: 217
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=17436593586558471722&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=17436593586558471722&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 15.8775421
   lng: 108.33137239999999
   phone: +84 971 198 995
-  openingHours:
-    - 'Monday: 7:30 AM – 3:30 PM'
-    - 'Tuesday: 7:30 AM – 3:30 PM'
-    - 'Wednesday: 7:30 AM – 3:30 PM'
-    - 'Thursday: 7:30 AM – 5:30 PM'
-    - 'Friday: 7:30 AM – 3:30 PM'
-    - 'Saturday: 7:30 AM – 3:30 PM'
-    - 'Sunday: 7:30 AM – 3:30 PM'
+  hoursOmitted: sources differ on the closing time, and the listing showed one odd day
 tags:
   - hoi an
   - historic site
-quickAnswer: >-
-  Quan Cong Temple is a small 17th-century Chinese temple on Trần Phú Street in
-  Hoi An's Old Town, dedicated to the revered general Quan Cong. It's open daily
-  7:30am–3:30pm (Thursdays until 5:30pm), and since it's under-the-radar
-  compared to nearby sights, you can usually explore it in 15-20 minutes without
-  crowds. It pairs easily with a walk to the Japanese Covered Bridge, just a few
-  minutes away on foot.
+quickAnswer: Quan Cong Temple is a small 17th-century Chinese temple on Trần Phú Street in Hoi An's Old Town, dedicated to the revered general Quan Cong. It stands right across the street from the Central Market, about ten minutes on foot from the Japanese Covered Bridge. Entry is covered by the Old Town ticket. Come in the morning, because the temple opens around 7:30am and closes in the afternoon. You can see all of it in 15 to 20 minutes.
 faq:
   - q: How much time should I budget for Quan Cong Temple?
     a: 15 to 20 minutes is enough to see the main altar, the courtyard, and the carved details, unless you linger for photos.
   - q: What are the opening hours?
-    a: 7:30am–3:30pm daily, except Thursdays when it stays open until 5:30pm. It's closed by mid-afternoon, so plan a morning visit.
+    a: It opens around 7:30am and closes in the afternoon, often by 3:30pm, so plan a morning visit.
   - q: Is there an entrance fee?
-    a: There's no standalone ticket for the temple, though Hoi An's Old Town heritage zone sometimes runs a general admission scheme covering several sites. Check at a tourist information booth for the current setup.
+    a: Entry is covered by the Old Town ticket, sold at the booths at the edge of the Old Town. It lets you into one of the two best-known sights, this temple or the Japanese Covered Bridge, plus a few smaller sites of your choice.
   - q: When is the quietest time to visit?
-    a: Morning, ideally before 10am. The temple is under-the-radar compared to nearby sights, so it rarely feels crowded, but early hours still give you the calmest, best-lit experience.
+    a: Morning, ideally before 10am. Tour groups pass through around midday, and by mid-afternoon the temple may already be closed.
   - q: What's nearby?
-    a: The Japanese Covered Bridge is about 5 minutes away on foot, and Hoi An's Central Market is a short walk further along Trần Phú Street.
+    a: Hoi An's Central Market is right across the street. The Japanese Covered Bridge is about ten minutes away on foot, at the other end of Trần Phú Street.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-06'
+updatedDate: '2026-12-26'
 ---
 
 ## Why go
 
-Tucked along Trần Phú Street, Quan Cong Temple is easy to walk past without noticing. That's part of its appeal.
+Quan Cong Temple is small, and it's easy to fit in, because it stands right opposite the Central Market.
 
-While tour groups cluster at the Japanese Covered Bridge a few blocks away, this 17th-century pagoda sits quiet, its red lacquered doors barely disturbed by foot traffic. Inside, the air is thick with the sweet, woody smell of incense smoke curling up from coiled bundles hanging from the ceiling.
+Hoi An's Chinese community founded it in 1653. Behind the red front it's dim, and the air is thick with the sweet, woody smell of the big incense coils that hang from the ceiling.
 
 The temple honors Quan Cong, a general from China's Three Kingdoms period who became a folk symbol of loyalty and integrity. Merchants once prayed here for honest dealings, a fitting origin for a temple in a town built on centuries of trade.
 
 ## What you'll see inside
 
-The centerpiece is a towering statue of Quan Cong himself, flanked by two guardian generals and his loyal horse, rendered in painted plaster and set behind a low altar.
+On the central altar is Quan Cong himself: a partly gilded statue made of papier-mâché on a wooden frame. His guardian, General Châu Xương, stands on one side and his adopted son Quan Bình on the other. Look out for the two life-size horses as well, one white and one red, like the ones he rode into battle.
 
-Look up and the ceiling beams reveal faded gold-leaf carvings of dragons and phoenixes, worn soft by decades of humidity and smoke. The walls carry lacquered panels depicting scenes from Chinese legend, their colors muted to ochre and burgundy with age.
+Old lacquered boards with Chinese calligraphy, poems and inscriptions hang on the walls.
 
-A small courtyard just past the entrance lets light spill onto the stone floor, breaking up the dim, incense-heavy interior. It's a good spot to pause and let your eyes adjust before continuing in.
+A small courtyard just past the entrance lets the daylight in. It's a good spot to pause and let your eyes adjust before you go further. Look up while you're there: the rain spouts on the roof are shaped like carp, a symbol of patience.
 
 ## Getting there and what it costs
 
-The temple sits at 24 Trần Phú, in the heart of Hoi An's pedestrian Old Town, an easy 5-minute walk from the Japanese Covered Bridge.
+The temple is at 24 Trần Phú, in the heart of Hoi An's pedestrian Old Town. The Central Market is right across the street, and the Japanese Covered Bridge is about ten minutes away on foot.
 
-If you're staying outside the Old Town, cycling or walking in is simplest. Most of this area is closed to cars and heavy traffic during the day. There's no separate entrance fee for the temple itself, though it sits within the Old Town's protected heritage zone, where a general admission ticket sometimes covers a handful of sites. Rules shift from year to year, so confirm current ticketing at one of the tourist information booths near the Old Town entrances before you go.
+If you're staying outside the Old Town, cycling or walking in is simplest, since most of this area is closed to cars and motorbikes during the day. You get in with the Old Town ticket, sold at the booths where you enter the Old Town. With it you choose between this temple and the Japanese Covered Bridge, and you can add a few smaller sites. The rules change now and then, so ask at the booth what's included.
 
 ## When to go
 
-Hours run 7:30am to 3:30pm most days, with Thursdays stretching to 5:30pm.
+The temple opens around 7:30am and closes in the afternoon, often by 3:30pm.
 
-Morning is your best window. The light through the courtyard is softer, and the temple is nearly empty. Because it's overlooked next to Hoi An's bigger draws, you won't fight crowds here even at midday, but arriving before 10am still gets you the most peaceful visit and the best photos of the altar without other visitors in frame.
+Come in the morning, ideally before 10am. It's cooler, the light in the courtyard is soft, and you're ahead of the tour groups that pass through around midday.
 
 ## How to visit like a local
 
 Dress modestly, shoulders and knees covered, as this is an active place of worship, not a museum piece.
 
-Remove your hat before entering and keep your voice low; locals still come here to burn incense and leave offerings. If you want to light incense yourself, small bundles are usually available near the entrance for a modest donation, follow the lead of whoever's ahead of you if you're unsure of the process.
+Remove your hat before entering, take your shoes off before you step onto the platform in front of the statue, and keep your voice low; locals still come here to burn incense and leave offerings. If you want to light incense yourself, small bundles are usually available near the entrance for a modest donation, follow the lead of whoever's ahead of you if you're unsure of the process.
 
-Photography is generally fine but skip flash near the altar. There's no ticket booth to navigate and no queue to plan around, so the main "trick" locals use is simply timing: come in the quiet morning hours rather than squeezing it into a rushed afternoon between other sights.
+Photography is generally fine, but skip the flash near the altar.
 
-Pair the visit with a slow wander down Trần Phú itself, the temple works best as a five-minute stop woven into a longer walk past the merchant houses and shopfronts nearby, rather than a single destination trip.
+Pair the visit with a slow walk along Trần Phú. The temple works best as a short stop on the way past the merchant houses and shopfronts, not as a trip of its own.
 
 ## Nearby to combine with your visit
 
-Since it's so close to Hoi An's most photographed landmark, build your visit around a short loop:
+It's easy to fit the temple into a walk along Trần Phú:
 
-- Japanese Covered Bridge, 5 minutes on foot
-- Hoi An Old Town's riverside walkway, for lantern-lit evenings, though the temple itself closes by mid-afternoon
-- Central Market, a few minutes further along Trần Phú, for a livelier contrast after the temple's hush
+- Central Market, right across the street, for a livelier contrast after the temple's hush
+- Japanese Covered Bridge, about ten minutes on foot at the other end of the street
+- The riverside walkway, for lantern-lit evenings
 
 Because Quan Cong Temple closes in the afternoon, save the lantern-lit riverside stroll for evening and slot this visit into your morning Old Town route instead.

@@ -613,6 +613,11 @@ export function regionRedirects() {
     // The canal down the middle of Königsallee, and a pin inside the Philae complex.
     ['dusseldorf-stadtgraben-konigsallee', 'dusseldorf-konigsallee'],
     ['aswan-temple-of-horus', 'aswan-philae-temple'],
+    // Three more (26 Dec), found by asking what a map pin with a bare name really marks:
+    // the ruins above Pisac, the rebuilt quarter on Al Seef, the lake park in Taiping.
+    ['pisac-pisac', 'pisac-parque-arqueologico-pisac'],
+    ['jumeirah-dubai-old-village', 'dubai-dubai-old-city'],
+    ['taiping-taiping-lake-garden', 'taiping-taiping-lake-gardens'],
   ];
   // Resolve one hop at build time: when the KEPT twin is itself quarantined,
   // pointing at it produced a 301→301 chain ending wherever the draft rule

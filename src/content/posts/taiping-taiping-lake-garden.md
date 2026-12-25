@@ -57,8 +57,10 @@ faq:
   - q: Is it crowded?
     a: It's genuinely under-the-radar and rarely busy, though weekend mornings see local families arrive for picnics. Weekdays are the quietest time to visit.
 aiGenerated: true
-draft: false
+draft: true
 updatedDate: '2026-11-24'
+heldReason: duplicate
+heldFinal: the same park as taiping-taiping-lake-gardens (10,425 reviews against 65), which receives this address. Decided 2026-12-26.
 ---
 
 ## Why go
