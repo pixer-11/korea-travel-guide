@@ -66,7 +66,7 @@ quickAnswer: >-
   right through to 8pm, so aim for a late-afternoon coffee instead.
 faq:
   - q: How do I get to The Alchemist Cafe in Sha Tin?
-    a: Take the MTR Ma On Shan Line to Che Kung Temple Station, Exit B, then walk about 10 minutes along the river path to the Hong Kong Heritage Museum, where the cafe is on the ground floor (Shop G6).
+    a: Take the MTR Tuen Ma Line to Che Kung Temple Station, Exit B, then walk about 10 minutes along the river path to the Hong Kong Heritage Museum, where the cafe is on the ground floor (Shop G6).
   - q: What are the opening hours?
     a: Monday to Friday it's open 10am–10pm. Saturday and Sunday it opens earlier at 8:30am, still closing at 10pm.
   - q: When is the quietest time to visit?
@@ -77,7 +77,7 @@ faq:
     a: It's mid-range pricing, enough for a proper brunch or lunch. Most visitors spend 45 minutes to an hour, often bookending a museum visit or river walk.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-23'
+updatedDate: '2026-12-25'
 ---
 
 ## Why go
@@ -90,7 +90,7 @@ The room does a lot of the work. Light comes in low and even through big windows
 
 The address is Shop G6, Hong Kong Heritage Museum, 1 Man Lam Road, Sha Tin, so the easiest way in is through the museum itself.
 
-- **MTR**: Che Kung Temple Station (Ma On Shan Line), Exit B, about a 10-minute walk along the river path.
+- **MTR**: Che Kung Temple Station (Tuen Ma Line), Exit B, about a 10-minute walk along the river path.
 - **Alternative**: Sha Tin Station (East Rail Line) is a bit further, roughly 15–20 minutes on foot, but walkable if you're combining it with a stroll along the Shing Mun River.
 - You don't need a museum ticket to reach the cafe; it sits near the entrance level and functions as a standalone stop.
 

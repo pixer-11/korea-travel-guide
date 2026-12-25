@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: antalya-lower-duden-waterfalls
-srcHash: '3bccc91197cf'
+srcHash: 'ffacd30d0145'
 title: 'Cataratas de Duden Bajo: Guía de viaje de Antalya (4.7★)'
 description: 'Las Cataratas de Duden Bajo se forman donde el río Duden cae directamente desde un acantilado hacia el Mediterráneo, justo al este de Antalya, cerca de la playa de Lara. 4.7★ (33.046 opiniones): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: Las Cataratas de Duden Bajo se forman donde el río Duden cae directamente desde un acantilado hacia el Mediterráneo, justo al este de Antalya, cerca de la playa de Lara. El acceso es de 24 horas, pero conviene ir a primera hora de la mañana o al final de la tarde para evitar las multitudes de autobuses turísticos y disfrutar de la mejor luz en las plataformas de observación junto al acantilado.
@@ -20,7 +20,7 @@ faq:
 
 ## Por qué ir
 
-Aquí se viene por una sola imagen: un río que desaparece por un acantilado y cae directamente al mar. Las Cataratas de Duden Bajo (Alçak Düden Şelalesi) son esa rara catarata que se observa desde arriba en lugar de mirarla desde abajo, con el Mediterráneo extendiéndose más allá de la espuma.
+Aquí se viene por una sola imagen: un río que desaparece por un acantilado y cae directamente al mar. Las Cataratas de Duden Bajo (Aşağı Düden Şelalesi) son esa rara catarata que se observa desde arriba en lugar de mirarla desde abajo, con el Mediterráneo extendiéndose más allá de la espuma.
 
 La pared del acantilado está veteada de verde y negro por los depósitos minerales, y en un día despejado el agua atrapa la luz del sol de tal manera que hace salir a la vez todos los teléfonos de la multitud.
 

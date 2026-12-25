@@ -78,7 +78,7 @@ updatedDate: '2026-11-25'
 ---
 ## Why go
 
-You come here for one view: a river vanishing off a cliff, straight into the sea. Lower Duden Waterfalls (Alçak Düden Şelalesi) is that rare waterfall you look down on rather than up at, with the Mediterranean stretching out beyond the spray.
+You come here for one view: a river vanishing off a cliff, straight into the sea. Lower Duden Waterfalls (Aşağı Düden Şelalesi) is that rare waterfall you look down on rather than up at, with the Mediterranean stretching out beyond the spray.
 
 The cliff face is streaked green and black with mineral deposits, and on a clear day the water catches the sun in a way that makes every phone in the crowd come out at once.
 

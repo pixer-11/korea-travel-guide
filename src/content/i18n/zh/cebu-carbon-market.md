@@ -2,15 +2,15 @@
 lang: zh
 slug: cebu-carbon-market
 srcHash: '50e5468c8c73'
-title: 仙人掌市场（Carbon Market）：宿务旅行指南（4.2★）
-description: 仙人掌市场（Carbon Market）是宿务市历史最悠久、规模最大的露天市场，坐落于市中心的布里奥内斯街（M. C. Briones Street），距离哥伦街（Colon Street）和圣婴大教堂（Basilica del Santo Niño）不远，步行即达。4.2★（7,582条点评）。游客怎么说、营业时间和实用建议，一次看懂。
-quickAnswer: 仙人掌市场（Carbon Market）是宿务市历史最悠久、规模最大的露天市场，位于市中心的布里奥内斯街（M. C. Briones Street），从哥伦街（Colon Street）和圣婴大教堂（Basilica del Santo Niño）步行即可到达。建议上午前往，出发前务必先确认当天的营业时间：周五10:30就会关门，周六则是下午3:30打烊。周末下午3点到7点人潮最为拥挤，最好避开这个时间段。
+title: 卡尔邦市场（Carbon Market）：宿务旅行指南（4.2★）
+description: 卡尔邦市场（Carbon Market）是宿务市历史最悠久、规模最大的露天市场，坐落于市中心的布里奥内斯街（M. C. Briones Street），距离哥伦街（Colon Street）和圣婴大教堂（Basilica del Santo Niño）不远，步行即达。4.2★（7,582条点评）。游客怎么说、营业时间和实用建议，一次看懂。
+quickAnswer: 卡尔邦市场（Carbon Market）是宿务市历史最悠久、规模最大的露天市场，位于市中心的布里奥内斯街（M. C. Briones Street），从哥伦街（Colon Street）和圣婴大教堂（Basilica del Santo Niño）步行即可到达。建议上午前往，出发前务必先确认当天的营业时间：周五10:30就会关门，周六则是下午3:30打烊。周末下午3点到7点人潮最为拥挤，最好避开这个时间段。
 faq:
-  - q: 仙人掌市场（Carbon Market）什么时候人最多？
+  - q: 卡尔邦市场（Carbon Market）什么时候人最多？
     a: 周末下午3点到7点是人流最密集的时段。由于周六下午3:30就打烊，人潮最拥挤的时候其实集中在周日下午。工作日的早晨则是更好的选择。
-  - q: 仙人掌市场（Carbon Market）周五营业吗？
+  - q: 卡尔邦市场（Carbon Market）周五营业吗？
     a: 营业，不过只在凌晨12:30到上午10:30这段时间开放。周六下午3:30打烊，周四则是早上5:00才开门。其余每天的营业时间都是从午夜到晚上7:00。
-  - q: 怎么去仙人掌市场（Carbon Market）？
+  - q: 怎么去卡尔邦市场（Carbon Market）？
     a: 可以叫Grab或搭计程车前往宿务市中心的布里奥内斯街（M. C. Briones Street），也可以乘坐标有“Carbon”字样的吉普尼（jeepney）。从哥伦街（Colon Street）、圣婴大教堂（Basilica del Santo Niño）和麦哲伦十字架（Magellan's Cross）步行过来都很近。
   - q: 应该在这里待多久？
     a: 大约一小时就足够逛完生鲜、海鲜和干货区。之后可以继续步行前往圣佩德罗堡（Fort San Pedro）以及其他老城区的历史景点。
@@ -20,7 +20,7 @@ faq:
 
 ## 从午夜就开始摆摊
 
-仙人掌市场（Carbon Market）遵循的是农户的作息时间。大多数日子从午夜就开始营业，这时来自宿务高地的货车还在卸货。摊位沿着有顶棚的通道排开，一直延伸到布里奥内斯街（M. C. Briones Street）两旁的人行道上。这里能买到：
+卡尔邦市场（Carbon Market）遵循的是农户的作息时间。大多数日子从午夜就开始营业，这时来自宿务高地的货车还在卸货。摊位沿着有顶棚的通道排开，一直延伸到布里奥内斯街（M. C. Briones Street）两旁的人行道上。这里能买到：
 
 - 新鲜农产品：芒果、香蕉、高地蔬菜，还有一捆捆的香草
 - 冰镇海鲜，按重量出售
@@ -31,7 +31,7 @@ faq:
 
 ## 前往市中心
 
-市场地址是布里奥内斯街59号（59 M. C. Briones St），位于宿务市老港区一带。乘坐Grab叫车或计程车是最方便的方式，直接告诉司机要去仙人掌市场（Carbon Market）就行，每个司机都认得这个地方。
+市场地址是布里奥内斯街59号（59 M. C. Briones St），位于宿务市老港区一带。乘坐Grab叫车或计程车是最方便的方式，直接告诉司机要去卡尔邦市场（Carbon Market）就行，每个司机都认得这个地方。
 
 标着"Carbon"字样的吉普尼（jeepney）终点站就在这里，票价便宜，班次也很密集，但很容易坐满。从市场出发，步行不远就能到达老城区的其他景点：
 

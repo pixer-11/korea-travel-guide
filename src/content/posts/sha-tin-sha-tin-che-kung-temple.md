@@ -1,6 +1,6 @@
 ---
 title: 'Sha Tin Che Kung Temple: Travel Guide (4.5★)'
-description: Sha Tin Che Kung Temple is a working Chinese temple in Sha Tin, New Territories, best reached via Che Kung Temple MTR Station on the East Rail Line. 4.5★ (5,830 reviews). What visitors say, hours, and tips.
+description: Sha Tin Che Kung Temple is a working Chinese temple in Sha Tin, New Territories, best reached via Che Kung Temple MTR Station on the Tuen Ma Line. 4.5★ (5,830 reviews). What visitors say, hours, and tips.
 country: Hong Kong
 region: Sha Tin
 category: attraction
@@ -62,16 +62,10 @@ place:
 tags:
   - sha tin
   - historic site
-quickAnswer: >-
-  Sha Tin Che Kung Temple is a working Chinese temple in Sha Tin, New
-  Territories, best reached via Che Kung Temple MTR Station on the East Rail
-  Line. It's open daily 8am–6pm and gets busiest on weekends between 10am and
-  5pm, so arrive right at 8am on a Saturday or Sunday if you want it calm.
-  Budget 30–45 minutes, and pair it with a walk along the nearby Shing Mun
-  River.
+quickAnswer: Sha Tin Che Kung Temple is a working Chinese temple in Sha Tin, New Territories, best reached via Che Kung Temple MTR Station on the Tuen Ma Line. It's open daily 8am–6pm and gets busiest on weekends between 10am and 5pm, so arrive right at 8am on a Saturday or Sunday if you want it calm. Budget 30–45 minutes, and pair it with a walk along the nearby Shing Mun River.
 faq:
   - q: How do I get to Sha Tin Che Kung Temple by MTR?
-    a: Take the East Rail Line to Che Kung Temple Station and leave via Exit B. The temple is a five-minute walk from there.
+    a: Take the Tuen Ma Line to Che Kung Temple Station and leave via Exit B. If you come up the East Rail Line, change at Tai Wai and ride one stop. The temple is a five-minute walk from there.
   - q: What is the quietest time to visit?
     a: Weekdays are calm throughout the 8am–6pm opening hours. On weekends, go right at 8am–9am before crowds build; avoid 10am–5pm when it's busiest.
   - q: How long should I spend at the temple?
@@ -82,7 +76,7 @@ faq:
     a: The Shing Mun River promenade is a scenic 15-minute walk away, and Sha Tin's town centre and shopping malls are easily combined with the visit.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-25'
+updatedDate: '2026-12-25'
 ---
 ## Why go
 
@@ -94,7 +88,7 @@ It's one of the most visited temples in Hong Kong, drawing worshippers and curio
 
 The temple sits at 7 Che Kung Miu Rd in Sha Tin, and getting there is almost embarrassingly easy.
 
-- Take the MTR East Rail Line to Che Kung Temple Station
+- Take the MTR Tuen Ma Line to Che Kung Temple Station, one stop from Tai Wai, where the line meets the East Rail Line
 - Leave via Exit B and follow signs. It's a five-minute walk
 - From Sha Tin town centre, it's a pleasant 15-minute stroll along the Shing Mun River promenade
 

@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: sha-tin-the-alchemist-cafe-shatin
-srcHash: '25f6b35c584d'
+srcHash: '88204343fc80'
 title: 'The Alchemist Cafe (Sha Tin): guía de viaje de Sha Tin (4.0★)'
 description: 'The Alchemist Cafe se encuentra dentro del complejo del Museo del Patrimonio de Hong Kong en Sha Tin (local G6, Man Lam Road), un espacio luminoso y lleno de plantas ideal para desayunar tarde o tomar un café entre galerías. 4.0★ (749 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: The Alchemist Cafe se encuentra dentro del complejo del Museo del Patrimonio de Hong Kong en Sha Tin (local G6, Man Lam Road), un espacio luminoso y lleno de plantas ideal para desayunar tarde o tomar un café entre galerías. Los días de semana, de 10:00 a 22:00, son los más tranquilos, así que si puede, vaya un martes por la mañana. Los fines de semana abre más temprano, a las 8:30, y se mantiene concurrido hasta las 20:00, por lo que conviene reservar la visita para un café a última hora de la tarde.
 faq:
   - q: ¿Cómo se llega a The Alchemist Cafe en Sha Tin?
-    a: Tome la línea Ma On Shan del MTR hasta la estación de Che Kung Temple, salida B, y camine unos 10 minutos por el camino junto al río hasta el Museo del Patrimonio de Hong Kong; el café está en la planta baja (local G6).
+    a: Tome la línea Tuen Ma del MTR hasta la estación de Che Kung Temple, salida B, y camine unos 10 minutos por el camino junto al río hasta el Museo del Patrimonio de Hong Kong; el café está en la planta baja (local G6).
   - q: ¿Cuál es el horario de apertura?
     a: De lunes a viernes abre de 10:00 a 22:00. Los sábados y domingos abre antes, a las 8:30, y cierra igualmente a las 22:00.
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
@@ -28,7 +28,7 @@ El propio espacio hace buena parte del trabajo: la luz entra baja y uniforme por
 
 La dirección es Local G6, Museo del Patrimonio de Hong Kong, 1 Man Lam Road, Sha Tin, así que lo más sencillo es acceder a través del propio museo.
 
-- **MTR**: estación de Che Kung Temple (línea Ma On Shan), salida B; unos 10 minutos a pie por el camino junto al río.
+- **MTR**: estación de Che Kung Temple (línea Tuen Ma), salida B; unos 10 minutos a pie por el camino junto al río.
 - **Alternativa**: la estación de Sha Tin (línea East Rail) queda algo más lejos, unos 15-20 minutos a pie, pero es una opción viable si se combina con un paseo por el río Shing Mun.
 - No se necesita entrada al museo para llegar al café: se encuentra cerca del nivel de acceso y funciona como parada independiente.
 

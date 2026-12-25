@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: beijing-central-radio-tv-tower
-srcHash: 'a21c94090ba5'
+srcHash: 'f3697b3ed99a'
 title: 'Torre Central de Radio y Televisión: guía de viaje de Pekín (4.1★)'
 description: 'En el distrito de Haidian, junto a la Tercera Ronda Oeste y frente al parque Yuyuantan, se alza la Torre Central de Radio y Televisión de Pekín. 4.1★ (129 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En el distrito de Haidian, junto a la Tercera Ronda Oeste de Pekín y justo enfrente del parque Yuyuantan, se alza la Torre Central de Radio y Televisión. Cuenta con un restaurante giratorio y con un mirador al aire libre desde el que se domina toda la ciudad. Conviene subir un día despejado, a ser posible cuando el viento del norte haya limpiado el aire, y reservar entre 1.5 y 2 horas para la visita.
 faq:
   - q: ¿Cómo se llega en metro a la Torre Central de Radio y Televisión?
-    a: La parada más cercana es la estación de Baiduizi, en la línea 9. Desde allí hay que caminar bordeando el parque Yuyuantan hasta la Tercera Ronda Oeste. Consulte en una aplicación de mapas cuál es la mejor salida. En taxi o Didi, indicando 西三环中路11号, le dejarán justo en la base.
+    a: 'Tome la línea 1 o la 10 hasta Gongzhufen. La torre está a unos 1,4 km al norte de la estación, por la Tercera Ronda Oeste: vaya a pie o en autobús hasta la parada Hangtianqiao Sur (航天桥南), cerca de la entrada. En taxi o Didi, indicando 西三环中路11号, le dejarán justo en la base.'
   - q: ¿Cuál es el mejor momento para subir?
-    a: Elija un día despejado, normalmente justo después de un fuerte viento del norte, algo más frecuente en otoño e invierno. Consulte esa misma mañana una aplicación de calidad del aire. Si sube a última hora de la tarde, verá la ciudad primero con luz de día y después iluminada. Como no se indican los horarios, confirme los de apertura vigentes antes de ir.
+    a: Elija un día despejado, normalmente justo después de un fuerte viento del norte, algo más frecuente en otoño e invierno. Consulte esa misma mañana una aplicación de calidad del aire. Si sube a última hora de la tarde, verá la ciudad primero con luz de día y después iluminada. La torre abre de 8:30 a 22:00, con último acceso a las 21:30.
   - q: ¿Cuánto tiempo hay que dedicarle?
     a: Alrededor de una hora entre el control de seguridad, el ascensor y el mirador. Si come en el restaurante giratorio, calcule entre 1.5 y 2 horas.
   - q: ¿Necesito el pasaporte?
@@ -26,7 +26,7 @@ Hoy cumple una doble función: sigue emitiendo y, al mismo tiempo, eleva a los v
 
 ## Por el interior del fuste hasta el mirador
 
-La entrada está en la base. Tras pasar un control de seguridad, un ascensor sube por el núcleo de la torre hasta la cápsula superior, donde se encuentran los niveles de observación y el restaurante giratorio. El verdadero motivo de la visita es el mirador al aire libre: allí se está fuera, protegido por barandillas, con el viento soplando desde todas direcciones.
+La entrada está en la base. Tras pasar un control de seguridad, un ascensor sube por el núcleo de la torre hasta la cápsula superior, donde se encuentran los niveles de observación y el restaurante giratorio. El verdadero motivo de la visita es el mirador al aire libre, a 238 metros de altura: allí se está fuera, protegido por barandillas, con el viento soplando desde todas direcciones.
 
 Esto es lo que se distingue en un día despejado:
 
@@ -47,7 +47,7 @@ Quien prefiera ahorrarse el restaurante tendrá de sobra con el mirador. Con res
 
 La vista depende por completo de la calidad del aire. La neblina de Pekín puede convertir en una mancha gris todo lo que quede a más de unos pocos kilómetros. Los días más claros suelen llegar tras un fuerte viento del norte, sobre todo en otoño e invierno. Consulte una aplicación de calidad del aire la misma mañana de la visita y, si el índice es alto, cambie de plan y vuelva otro día.
 
-La última hora de la tarde es un momento muy solicitado: primero se ve la ciudad con luz natural y después se van encendiendo las luces a lo largo de las rondas. Los horarios de apertura pueden cambiar, así que compruébelos con la propia torre o en una ficha reciente antes de salir.
+La última hora de la tarde es un momento muy solicitado: primero se ve la ciudad con luz natural y después se van encendiendo las luces a lo largo de las rondas. La torre abre de 8:30 a 22:00, con último acceso a las 21:30. El restaurante giratorio sirve almuerzos de 11:00 a 14:00 y cenas de 17:00 a 21:00.
 
 ## Entradas, pasaporte y pagos en la torre
 
@@ -62,6 +62,6 @@ En la taquilla de la base se exponen los precios vigentes de la entrada y del re
 
 ## Combinarla con Yuyuantan y el oeste de la ciudad
 
-Lo más cómodo es incluir la torre en una jornada por el oeste de Pekín. En metro, la parada más cercana es la estación de Baiduizi, en la línea 9; desde allí se llega a pie bordeando el parque Yuyuantan. Antes de ir, mire en una aplicación de mapas cuál es la salida más conveniente. En taxi o Didi, el coche le deja justo en la base y se evita cruzar la ronda andando.
+Lo más cómodo es incluir la torre en una jornada por el oeste de Pekín. En metro, baje en Gongzhufen (líneas 1 y 10) y siga 1,4 km hacia el norte por la Tercera Ronda Oeste, a pie o en autobús hasta la parada Hangtianqiao Sur (航天桥南). En taxi o Didi, el coche le deja justo en la base y se evita cruzar la ronda andando.
 
 El complemento natural es el parque Yuyuantan, cuyos cerezos en flor atraen en primavera a grandes multitudes los fines de semana. En un día despejado, desde el mirador se ve el parque entero a sus pies. A poca distancia en dirección sur se encuentran el Monumento del Milenio de China y el Museo Militar de la Revolución del Pueblo Chino. Juntos permiten organizar sin complicaciones media jornada lejos de los lugares más céntricos.

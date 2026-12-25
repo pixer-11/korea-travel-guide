@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: jordan-hong-kong-heritage-museum
-srcHash: '2809eb5246a6'
+srcHash: '2e01d6758eeb'
 title: 'Museo del Patrimonio de Hong Kong: guía de viaje de Sha Tin (4.3★)'
 description: 'El Museo del Patrimonio de Hong Kong se encuentra en Sha Tin, Nuevos Territorios, junto al río Shing Mun, y es uno de los museos más grandes y visitados del territorio. 4.3★ (7.982 reseñas): lo que opinan los visitantes, horarios y consejos.'
 quickAnswer: El Museo del Patrimonio de Hong Kong se encuentra en Sha Tin, Nuevos Territorios, junto al río Shing Mun, y es uno de los museos más grandes y visitados del territorio. La mejor hora para ir es un día de semana por la mañana, justo a la apertura de las 10:00, ya que los fines de semana recibe multitudes y permanece cerrado todo el martes. Conviene reservar entre dos y tres horas para recorrer con calma la galería de Bruce Lee, la sala de ópera cantonesa y las galerías de diseño.
 faq:
   - q: ¿Está el Museo del Patrimonio de Hong Kong realmente en Jordan?
-    a: 'No: se encuentra en Sha Tin, Nuevos Territorios, a unos 30-40 minutos de Jordan pasando por la estación de Che Kung Temple, en la línea East Rail.'
+    a: 'No: se encuentra en Sha Tin, Nuevos Territorios, a unos 30-40 minutos de Jordan pasando por la estación de Che Kung Temple, en la línea Tuen Ma.'
   - q: ¿Cuál es el horario de apertura?
     a: De 10:00 a 18:00 de miércoles a viernes, de 10:00 a 19:00 los fines de semana, y de 10:00 a 18:00 el lunes. Permanece cerrado todo el martes.
   - q: ¿Cuánto tiempo conviene dedicarle?

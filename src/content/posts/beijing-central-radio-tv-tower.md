@@ -15,33 +15,43 @@ heroImage:
     y: 40
 gallery: []
 place:
-  id: "ChIJb4fKj-ZR8DURRiZPFG3-XNM"
-  name: "Central Radio & TV Tower"
-  address: "China, Bei Jing Shi, Hai Dian Qu, 西三环中路11号 邮政编码: 100048"
+  id: ChIJb4fKj-ZR8DURRiZPFG3-XNM
+  name: Central Radio & TV Tower
+  address: 'China, Bei Jing Shi, Hai Dian Qu, 西三环中路11号 邮政编码: 100048'
   rating: 4.1
   userRatingsTotal: 129
-  googleMapsUrl: "https://maps.google.com/?cid=15230327784305796678&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=15230327784305796678&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 39.919565999999996
   lng: 116.30631899999999
-  phone: "+86 10 6845 0715"
+  phone: +86 10 6845 0715
+  openingHours:
+    - 'Monday: 8:30 AM – 10:00 PM'
+    - 'Tuesday: 8:30 AM – 10:00 PM'
+    - 'Wednesday: 8:30 AM – 10:00 PM'
+    - 'Thursday: 8:30 AM – 10:00 PM'
+    - 'Friday: 8:30 AM – 10:00 PM'
+    - 'Saturday: 8:30 AM – 10:00 PM'
+    - 'Sunday: 8:30 AM – 10:00 PM'
+  hoursSource: https://english.beijing.gov.cn/latest/news/202503/t20250314_4034576.html
 tags:
   - beijing
   - viewpoint
 quickAnswer: "The Central Radio & TV Tower stands on the West Third Ring Road in Beijing's Haidian District, across the road from Yuyuantan Park. It has a revolving restaurant and an open-air observation deck that looks across the whole city. Go on a clear day, ideally after a north wind has cleared the air, and give yourself 1.5–2 hours."
 faq:
-  - q: "How do I get to the Central Radio & TV Tower by subway?"
-    a: "The nearest stop is Baiduizi Station on Line 9, then a walk along the edge of Yuyuantan Park to the West Third Ring Road. Check the best exit in a map app. A taxi or Didi to 西三环中路11号 drops you right at the base."
-  - q: "When is the best time to go up?"
-    a: "Pick a clear day, usually right after a strong north wind, which happens most often in autumn and winter. Check an air-quality app that morning. Late afternoon lets you see the city in daylight and then lit up. Hours aren't listed, so confirm the current opening times before you go."
-  - q: "How long should I spend there?"
-    a: "About an hour for the security check, the lift and the observation deck. Allow 1.5–2 hours if you eat in the revolving restaurant."
-  - q: "Do I need my passport?"
-    a: "Bring it. Foreign visitors are often asked for ID at the ticket desk or the security check, and tickets may be linked to your ID number."
-  - q: "What is nearby?"
-    a: "Yuyuantan Park is right across the road and is known for its spring cherry blossoms. The China Millennium Monument and the Military Museum are a short ride south along the Chang'an Avenue corridor."
+  - q: How do I get to the Central Radio & TV Tower by subway?
+    a: 'Take Line 1 or Line 10 to Gongzhufen. The tower is about 1.4 km north of the station along the West Third Ring Road: walk, or take a bus to Hangtianqiao South (航天桥南), close to the gate. A taxi or Didi to 西三环中路11号 drops you right at the base.'
+  - q: When is the best time to go up?
+    a: Pick a clear day, usually right after a strong north wind, which happens most often in autumn and winter. Check an air-quality app that morning. Late afternoon lets you see the city in daylight and then lit up. The tower is open from 8:30am to 10pm, with last entry at 9:30pm.
+  - q: How long should I spend there?
+    a: About an hour for the security check, the lift and the observation deck. Allow 1.5–2 hours if you eat in the revolving restaurant.
+  - q: Do I need my passport?
+    a: Bring it. Foreign visitors are often asked for ID at the ticket desk or the security check, and tickets may be linked to your ID number.
+  - q: What is nearby?
+    a: Yuyuantan Park is right across the road and is known for its spring cherry blossoms. The China Millennium Monument and the Military Museum are a short ride south along the Chang'an Avenue corridor.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-25'
 ---
 
 ## A concrete needle on the Third Ring
@@ -52,7 +62,7 @@ Today it has two jobs. It still broadcasts, and it lifts visitors far above the 
 
 ## Up the shaft and onto the deck
 
-You enter at the base, pass a security check, and ride a lift up through the core of the tower. The upper pod holds the viewing levels and the revolving restaurant. The open-air deck is the reason to come: you stand outside, behind barriers, with the wind coming at you from every direction.
+You enter at the base, pass a security check, and ride a lift up through the core of the tower. The upper pod holds the viewing levels and the revolving restaurant. The open-air deck, 238 metres up, is the reason to come: you stand outside, behind barriers, with the wind coming at you from every direction.
 
 On a clear day, here is what you can pick out:
 
@@ -73,7 +83,7 @@ If you'd rather not spend on the restaurant, the deck alone is enough. Plan on 1
 
 The view depends entirely on the air. Beijing's haze can flatten everything past a few kilometres into grey. The clearest days usually come after a strong north wind, most often in autumn and in winter. Check an air-quality app on the morning you plan to go. If the index is high, go somewhere else and come back another day.
 
-Late afternoon is a popular time. You see the city in daylight, then the lights come on along the ring roads. Opening hours can change, so check the current times with the tower or a recent listing before you set out.
+Late afternoon is a popular time. You see the city in daylight, then the lights come on along the ring roads. The tower is open from 8:30am to 10pm, with last entry at 9:30pm. The revolving restaurant serves lunch from 11am to 2pm and dinner from 5pm to 9pm.
 
 ## Tickets, passports and paying at the tower
 
@@ -88,6 +98,6 @@ The current admission and restaurant prices are posted at the ticket office at t
 
 ## Pairing it with Yuyuantan and the west side
 
-The tower is easiest to fit into a western Beijing day. On the subway, Baiduizi Station on Line 9 is the nearest stop, and from there it's a walk along the edge of Yuyuantan Park. Check the best exit in a map app before you go. A taxi or Didi drops you right at the base and avoids crossing the ring road on foot.
+The tower is easiest to fit into a western Beijing day. By subway, get off at Gongzhufen (Lines 1 and 10) and go about 1.4 km north along the West Third Ring Road, on foot or by bus to Hangtianqiao South (航天桥南). A taxi or Didi drops you right at the base and avoids crossing the ring road on foot.
 
 Yuyuantan Park is the natural partner. In spring its cherry blossoms draw big weekend crowds, and on a clear day you can see the whole park laid out below you from the deck. The China Millennium Monument and the Military Museum of the Chinese People's Revolution are a short ride south. Together they make an easy half day away from the central sights.

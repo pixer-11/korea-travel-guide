@@ -47,7 +47,7 @@ quickAnswer: >-
   galleries.
 faq:
   - q: Is the Hong Kong Heritage Museum actually in Jordan?
-    a: No, it's in Sha Tin, New Territories, about 30-40 minutes from Jordan via Che Kung Temple Station on the East Rail Line.
+    a: No, it's in Sha Tin, New Territories, about 30-40 minutes from Jordan via Che Kung Temple Station on the Tuen Ma Line.
   - q: What are the opening hours?
     a: 10am-6pm Wednesday to Friday, 10am-7pm on weekends, and 10am-6pm on Monday. It's closed all day Tuesday.
   - q: How long should I spend there?
@@ -58,7 +58,7 @@ faq:
     a: New Town Plaza shopping mall and the Shing Mun River promenade are both a short walk from the museum, near Sha Tin Station.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-09'
+updatedDate: '2026-12-25'
 ---
 ## Getting your bearings first
 

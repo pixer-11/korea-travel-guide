@@ -2,11 +2,11 @@
 lang: zh
 slug: gyeongju-yangdongmaeul-gil
 srcHash: '8abdeeee7d45'
-title: 良洞马乙街(Yangdongmaeul-gil):庆州旅行指南
-description: 良洞马乙街(Yangdongmaeul-gil)是通往良洞村(Yangdong Village)的进村道路。这是一座位于江东面(Gangdong-myeon)、有数百年历史的两班(贵族阶层)宗族村落，距庆州市中心东北方向约40分钟车程。
-quickAnswer: 良洞马乙街(Yangdongmaeul-gil)是通往良洞村(Yangdong Village)的进村道路。这是一座位于江东面(Gangdong-myeon)、有数百年历史的两班(贵族阶层)宗族村落，距庆州市中心东北方向约40分钟车程。建议安排半天时间前往，最好选在工作日上午，漫步于瓦顶韩屋与茅草农舍之间的静谧小巷，这里至今仍住着孙氏与李氏两大家族的后人。由于公交班次稀少，最好自驾或打车前往，也很适合顺路游览附近的玉山书院(Oksan Seowon)。
+title: 良洞村路(Yangdongmaeul-gil):庆州旅行指南
+description: 良洞村路(Yangdongmaeul-gil)是通往良洞村(Yangdong Village)的进村道路。这是一座位于江东面(Gangdong-myeon)、有数百年历史的两班(贵族阶层)宗族村落，距庆州市中心东北方向约40分钟车程。
+quickAnswer: 良洞村路(Yangdongmaeul-gil)是通往良洞村(Yangdong Village)的进村道路。这是一座位于江东面(Gangdong-myeon)、有数百年历史的两班(贵族阶层)宗族村落，距庆州市中心东北方向约40分钟车程。建议安排半天时间前往，最好选在工作日上午，漫步于瓦顶韩屋与茅草农舍之间的静谧小巷，这里至今仍住着孙氏与李氏两大家族的后人。由于公交班次稀少，最好自驾或打车前往，也很适合顺路游览附近的玉山书院(Oksan Seowon)。
 faq:
-  - q: 没有车的话，怎么去良洞马乙街？
+  - q: 没有车的话，怎么去良洞村路？
     a: 可以从庆州市外巴士客运站(Gyeongju Intercity Bus Terminal)乘坐公交车或打车前往；公交班次较少（通常每小时一班或更少），所以当天往返的话，打车或租车会更可靠。
   - q: 应该预留多长时间游览？
     a: 游览村中主要小巷和重点建筑建议预留1.5至2小时；如果顺路前往附近的玉山书院(Oksan Seowon)，再额外增加30至45分钟。
@@ -20,13 +20,13 @@ faq:
 
 ## 为什么值得一去
 
-良洞村(Yangdong Village，又称良洞马乙)经由位于江东面(Gangdong-myeon)的良洞马乙街(Yangdongmaeul-gil)可以到达，是韩国仅有的两座联合国教科文组织(UNESCO)认定的宗族村落之一（于2010年与安东(Andong)的河回村(Hahoe Village)一同列入名录）。与游客众多的河回村不同，良洞村的访客数量要少得多，对于想体验相同朝鲜王朝时代村落氛围、又不愿被旅游大巴人潮包围的人来说，这里堪称真正的隐藏宝地。
+良洞村(Yangdong Village)经由位于江东面(Gangdong-myeon)的良洞村路(Yangdongmaeul-gil)可以到达，是韩国仅有的两座联合国教科文组织(UNESCO)认定的宗族村落之一（于2010年与安东(Andong)的河回村(Hahoe Village)一同列入名录）。与游客众多的河回村不同，良洞村的访客数量要少得多，对于想体验相同朝鲜王朝时代村落氛围、又不愿被旅游大巴人潮包围的人来说，这里堪称真正的隐藏宝地。
 
 这座村落已由骊江李氏(Yeogang Lee)和月城（庆州）孙氏(Wolseong/Gyeongju Son)两大家族连续居住了500多年，如今仍保留着约150栋传统建筑，既有两班贵族居住的瓦顶“giwa”房屋，也有曾供仆役与佃农居住的茅顶“choga”房屋。村落本身的布局便是一大看点：房屋依雪唱山(Seolchangsan)的自然地势而建，当地人将这种格局形容为“树上的藤蔓”——富裕人家的宅邸位于高处，平民住所则分布在低处。
 
 ## 交通方式
 
-良洞马乙街(Yangdongmaeul-gil)位于江东面(Gangdong-myeon)，距庆州市区东北方向约16公里（车程约40分钟）。自驾是最实用的方式——村口道路尽头设有一处收费停车场。从庆州市外巴士客运站(Gyeongju Intercity Bus Terminal)有公交车可达，但班次较少（通常每小时一班或更少），如果打算搭乘公交，出发前请务必确认最新时刻表，或预留充足的等待时间。若不租车，从庆州市中心打车也是一个不错的选择，许多游客也会选择租车一日游，将佛国寺(Bulguksa)或杨南(Yangnam)海岸线一并纳入行程。
+良洞村路(Yangdongmaeul-gil)位于江东面(Gangdong-myeon)，距庆州市区东北方向约16公里（车程约40分钟）。自驾是最实用的方式——村口道路尽头设有一处收费停车场。从庆州市外巴士客运站(Gyeongju Intercity Bus Terminal)有公交车可达，但班次较少（通常每小时一班或更少），如果打算搭乘公交，出发前请务必确认最新时刻表，或预留充足的等待时间。若不租车，从庆州市中心打车也是一个不错的选择，许多游客也会选择租车一日游，将佛国寺(Bulguksa)或杨南(Yangnam)海岸线一并纳入行程。
 
 这里没有KTX或地铁直达，最近的主要铁路枢纽是新庆州站(Singyeongju Station)，从那里仍需转乘出租车或公交车前往。
 
