@@ -1,68 +1,57 @@
 ---
 lang: es
 slug: sen-monorom-bousra-waterfall
-srcHash: '391b77990197'
+srcHash: '257b6df7d807'
 title: 'Catarata de Bousra: Guía de viaje de Sen Monorom (4,5★)'
-description: 'La catarata de Bousra, en el distrito de Pech Chreada a una hora de Sen Monorom, es la famosa cascada de tres niveles de la provincia de Mondulkiri, con varias plataformas de observación. 4,5★ (1.804 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: La catarata de Bousra, en el distrito de Pech Chreada a una hora de Sen Monorom, es la famosa cascada de tres niveles de la provincia de Mondulkiri, con varias plataformas de observación. Abre todos los días de 7:00 a 17:00; conviene llegar justo a la apertura, entre las 7:00 y las 9:00, para evitar la avalancha de grupos turísticos que se forma de 10:00 a 16:00 los fines de semana. Hay que reservar medio día, contando el trayecto de ida y vuelta por el camino irregular.
+description: 'La catarata de Bousra, a una hora o menos de Sen Monorom por carretera asfaltada, tiene dos grandes saltos a los que se baja a pie. La corriente es fuerte: se va a mirar, no a nadar. 4,5★ (1.804 reseñas): lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: Bousra es la catarata más grande de Mondulkiri y está a entre 45 y 60 minutos de Sen Monorom por carretera asfaltada. Se baja a pie hasta dos grandes saltos; el tercero queda en un bosque sin sendero señalizado. Abre todos los días de 7:00 a 17:00. La corriente es muy fuerte, así que no se bañe en la temporada de lluvias. Vaya entre junio y octubre para ver más agua o en los meses secos para bajar con más comodidad, y reserve medio día con el trayecto.
 faq:
   - q: ¿A qué distancia está la catarata de Bousra de Sen Monorom?
-    a: Está a unos 40 kilómetros, aproximadamente una hora en coche hacia el noreste, dentro del distrito de Pech Chreada; el último tramo es principalmente de caminos de tierra.
-  - q: ¿Cuál es el momento más tranquilo para visitarla?
-    a: Entre las 7:00 y las 9:00, tanto entre semana como los fines de semana. Los fines de semana se llena de 10:00 a 16:00 con la llegada de grupos turísticos, así que conviene llegar justo a la apertura.
+    a: A unos 40 kilómetros al noreste, entre 45 minutos y una hora en moto o en coche. La carretera está asfaltada.
   - q: ¿Se puede nadar en la catarata de Bousra?
-    a: Sí, principalmente en la poza inferior, cerca del segundo nivel, aunque las corrientes pueden ser más fuertes de lo que parecen, por lo que conviene quedarse en las zonas de baño señalizadas.
-  - q: ¿Cuánto tiempo debería planear pasar allí?
-    a: Al menos una hora en la catarata, sin contar el trayecto. Muchos visitantes lo convierten en una excursión de medio día combinándola con una parada en un poblado bunong cercano o en una plantación de café.
-  - q: ¿Necesito coche o se puede llegar en transporte público?
-    a: No hay transporte público hasta Bousra. Hace falta alquilar una moto, contratar un tuk-tuk o un coche privado a través de algún guesthouse de Sen Monorom.
+    a: 'En la temporada de lluvias, no: la corriente es muy fuerte, incluso donde la poza parece tranquila. Cuando hay poca agua, algunas familias de la zona se meten en la poza del primer salto. Si se une a ellas, quédese junto a la orilla y siga las indicaciones del personal.'
+  - q: ¿Cuál es la mejor época para ir?
+    a: La catarata lleva más agua de junio a octubre, aunque entonces los escalones están mojados. De noviembre a enero suele quedar bastante agua y los senderos están más secos. En marzo y abril puede reducirse a un hilo.
+  - q: ¿Cuánto tiempo hace falta?
+    a: Una o dos horas en la catarata, y medio día contando el trayecto.
+  - q: ¿Hace falta transporte propio?
+    a: Sí, o un conductor. Alquile una moto en Sen Monorom o pida en su alojamiento un tuk-tuk o un coche. No cuente con que haya autobús.
 ---
 
-## Por qué vale la pena ir hasta la catarata de Bousra
+## Qué se va a ver
 
-Los caminos de tierra roja de Mondulkiri terminan por escupirlo a uno frente a una pared de ruido antes incluso de que se vea nada. Ese ruido es el nivel superior de Bousra, una amplia cortina de agua que cae sobre roca basáltica negra, la misma piedra volcánica que da a toda esta meseta su tierra color óxido.
+Cuando los camboyanos hablan de una catarata en Mondulkiri, suelen referirse a esta. En la temporada de lluvias, el primer salto es una ancha cortina de unos 16 metros de alto. Un poco más abajo el río vuelve a caer, esta vez hasta 25 metros. Esos son los dos saltos que ven los visitantes. El tercero queda en un bosque espeso sin sendero señalizado, así que no lo busque por su cuenta.
 
-La catarata tiene tres niveles, aunque la mayoría de los visitantes solo llega a ver los dos primeros. El nivel superior es la postal clásica: ancho, atronador, enmarcado por la selva. Un sendero baja hasta un segundo salto, más alto, donde una plataforma de observación permite sentir la llovizna del agua en la cara.
-
-Bousra se encuentra dentro del bosque protegido de Mondulkiri, en el distrito de Pech Chreada. Es uno de los sitios más conocidos de la provincia, así que hay que contar con compartirlo con furgonetas de turistas, sobre todo avanzado el día.
+La catarata está en el distrito de Pech Chreada, a unos 15 kilómetros de la frontera con Vietnam. Muchas familias camboyanas vienen a pasar el día y traen la comida, así que espere un lugar alegre y concurrido, no un rincón solitario en la selva.
 
 ## Cómo llegar desde Sen Monorom
 
-La catarata está a unos 40 kilómetros al noreste de la ciudad de Sen Monorom, alrededor de una hora por carretera. La mayoría de los viajeros contratan una moto o alquilan un scooter, aunque el último tramo de camino de tierra puede volverse resbaladizo y lleno de baches después de la lluvia.
+Bousra está a unos 40 kilómetros al noreste de la ciudad. La carretera está asfaltada y el trayecto dura entre 45 minutos y una hora. Alquile una moto si está acostumbrado a llevarla; si no, pida en su alojamiento un tuk-tuk o un coche con conductor. No cuente con que haya autobús.
 
-Los tuk-tuks y los coches privados son fáciles de conseguir a través de cualquier guesthouse de Sen Monorom. Muchos aprovechan el trayecto para parar en un poblado de la minoría bunong o en una plantación de café, ya que las fincas cafetaleras de Mondulkiri bordean buena parte de esta ruta.
+Si va con conductor, acuerde la hora de vuelta antes de bajar. Si conduce usted, llene el depósito en la ciudad.
 
-No hay transporte público hasta aquí: hace falta vehículo propio o un conductor contratado. Conviene confirmar la hora de regreso con el conductor antes de salir, ya que la señal telefónica se debilita cerca de la catarata.
+## En la catarata
 
-## Qué ver y hacer una vez allí
+La entrada se paga en la puerta y el aparcamiento va aparte. Quienes la visitaron en noviembre de 2026 hablan de puestos de comida a lo largo del paseo, un restaurante de cocina jemer, una cafetería, baños limpios y una tirolina. Se baja por unas escaleras largas y muy empinadas. También hay un vehículo que baja por un suplemento, pero se llena los días de más público.
 
-Escaleras de madera y plataformas de observación recorren ambos niveles, ofreciendo ángulos imposibles de conseguir desde la carretera. La poza inferior es donde la mayoría se baña, aunque las corrientes cerca de la base pueden ser más fuertes de lo que aparentan.
+Hay plataformas en lo alto, de modo que la catarata se ve desde arriba y también desde abajo. El camino termina en la poza del primer salto y desde allí un tramo corto de río lleva al segundo. Cuando hay poca agua, algunas personas bajan por las rocas hasta el pie del segundo salto. En la temporada de lluvias no es posible.
 
-Cerca de la entrada, algunos vendedores ofrecen maíz asado, fruta y bebidas, algo útil ya que no hay mucho más en los alrededores. Un breve camino conecta las dos plataformas principales; en días secos se puede recorrer sin problema en chanclas, pero conviene usar calzado cerrado cuando está mojado.
+Las salpicaduras mantienen resbaladizas las rocas y los escalones todo el año. Lleve calzado con buen agarre y manténgase lejos del borde en lo alto del segundo salto.
 
-- Plataforma superior: vista panorámica de la cortina principal
-- Plataforma inferior: más cerca de la poza, con más neblina y más ruido
-- Formaciones de roca basáltica: merecen una mirada detenida, propias de esta meseta volcánica
-- Vendedores cercanos: maíz, fruta, bebidas frías y bocadillos sencillos
+## El baño
 
-Conviene reservar al menos una hora en la catarata propiamente dicha, y más si se piensa nadar o comer con calma en algún puesto de comida.
+Piense en Bousra como una catarata para mirar. La corriente es muy fuerte y en la temporada de lluvias nadie debería nadar aquí. En los meses secos, cuando hay poca agua, verá a familias de la zona en la poza del primer salto. Si se une a ellas, quédese junto a la orilla, donde haga pie, y tenga a los niños al alcance de la mano.
 
 ## Cuándo ir
 
-La catarata de Bousra abre todos los días de 7:00 a 17:00. El patrón de afluencia es bastante claro: los fines de semana se llena de verdad entre las 10:00 y las 16:00, cuando llegan en oleadas los grupos turísticos desde Sen Monorom y otros puntos.
+- **Temporada de lluvias, más o menos de mayo a octubre:** más agua, más estruendo y escalones mojados.
+- **De noviembre a enero:** suele quedar bastante agua y los senderos están más secos.
+- **De febrero a abril:** es cuando se camina mejor, pero al final de la temporada seca la catarata puede reducirse a un hilo.
 
-Tanto entre semana como los fines de semana, el momento más tranquilo es de 7:00 a 9:00, justo al abrir. Llegar a esa hora permite disfrutar de la catarata con mucha menos gente en las fotos y un recorrido más calmado por las plataformas.
+La entrada abre todos los días de 7:00 a 17:00. Los días de más gente son los fines de semana y los festivos camboyanos, sobre todo el Año Nuevo jemer, a mediados de abril, y el Pchum Ben, en septiembre u octubre. Lo más tranquilo es ir temprano entre semana.
 
-La temporada de lluvias, más o menos de junio a octubre, trae el mayor caudal de agua, pero también los caminos más embarrados. La temporada seca ofrece un trayecto más fácil, aunque hacia el final, por marzo y abril, la cortina de agua se nota notablemente más delgada.
+## Antes de salir de la ciudad
 
-## Cómo visitarla como un local
+Lleve efectivo en rieles o dólares, en billetes pequeños. Meta en la mochila agua, una bolsa impermeable para el móvil y, en los meses de lluvia, un chubasquero ligero.
 
-Bousra es un lugar muy conocido y muy visitado, así que lo importante es adelantarse a la multitud, no buscar una entrada secreta, porque no la hay. Si se llega a la apertura, a las 7:00, es probable tener la plataforma superior casi para uno solo durante un buen rato.
-
-Se paga en riel camboyano o en dólares estadounidenses, siempre en efectivo; ni en la entrada ni en los puestos de comida aceptan tarjeta. Conviene llevar billetes pequeños, ya que el cambio suele ser limitado en los puestos.
-
-Conviene usar sandalias o calzado apto para el agua, y llevar una bolsa impermeable para el teléfono si se va a bajar a la poza inferior. La protección solar también importa, ya que el camino entre plataformas tiene poca sombra.
-
-El error más común es tratar este lugar como una parada rápida para la foto. Llegar corriendo al mediodía, tomar una imagen y marcharse significa lidiar con las multitudes de los autobuses turísticos y perderse la luz más fresca y calmada de la mañana, que es lo que realmente hace que el basalto y la llovizna valgan el viaje.
-
-Combinar la visita con un almuerzo de vuelta en Sen Monorom, o en algún puesto junto a la carretera cerca de un poblado bunong, completa una mañana tranquila y plena en Mondulkiri.
+Si le queda tiempo, la catarata de Monorom está cerca de la ciudad y recibe menos visitantes. La meseta que rodea Sen Monorom es además tierra de café, y la cafetería de una plantación es una buena última parada.

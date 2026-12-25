@@ -1,6 +1,6 @@
 ---
 title: 'Mitra''s Ranch: Palawan Travel Guide (4.2★)'
-description: Mitra's Ranch is a hilltop viewpoint on Mitra Road just outside Puerto Princesa, open daily 5am–6pm, with sweeping views over the city and the sea, plus a zip line and picnic huts. 4.2★ (1,375 reviews). What visitors say, hours, and tips.
+description: Mitra's Ranch is a hilltop park outside Puerto Princesa with a wide view over the city and Honda Bay, a café, horses and a zip line. Open daily, 5am to 6pm. 4.2★ (1,375 reviews). What visitors say, hours, and tips.
 country: Philippines
 region: Palawan
 category: attraction
@@ -61,68 +61,50 @@ place:
 tags:
   - palawan
   - park
-quickAnswer: >-
-  Mitra's Ranch is a hilltop viewpoint on Mitra Road just outside Puerto
-  Princesa, open daily 5am–6pm, with sweeping views over the city and the sea,
-  plus a zip line and picnic huts. Go between 7am and 9am, when it's quietest on
-  both weekdays and weekends, and skip the 2pm–6pm weekend rush. Give it 45
-  minutes to 1.5 hours, longer if you ride the zip line.
+quickAnswer: Mitra's Ranch is a grassy hilltop about 10 kilometers by road from the center of Puerto Princesa, once the estate of Senator Ramon Mitra. People come for the view over the city and Honda Bay; there's also a café, horse riding, a giant slide and a short zip line. It's open daily from 5am to 6pm for a small entrance fee. An hour is enough, and Baker's Hill is on the same road.
 faq:
   - q: How do I get to Mitra's Ranch without a private tour?
-    a: Hire a tricycle or habal-habal (motorbike taxi) from downtown Puerto Princesa. There's no direct jeepney route, and the final approach road is steep, so a motorbike or car is easier than walking or cycling.
+    a: By tricycle, motorbike taxi (habal-habal) or car, 15 to 20 minutes from the center of Puerto Princesa. Ask the driver to wait, or agree on a time to be picked up.
   - q: What's the entrance fee?
-    a: There's a small entrance fee, plus minor separate charges for parking and the zip line. Amounts can change, so bring cash in pesos and treat any figure you're told as approximate.
-  - q: When is the quietest time to visit?
-    a: Between 7am and 9am, on both weekdays and weekends, according to typical foot-traffic. Avoid weekend afternoons from 2pm to 6pm, when it's busiest.
+    a: It's small, and you pay it in cash at the gate. The horses, the slide and the zip line cost extra.
+  - q: When is the best time to visit?
+    a: Early or late in the day. There's little shade, so the middle of the day is hot. The gate opens at 5am, in time for sunrise over the bay, and closes at 6pm.
   - q: How long should I spend at Mitra's Ranch?
-    a: Plan for 45 minutes to 1.5 hours — longer if you want to ride the zip line or linger for sunrise or sunset light.
+    a: About an hour. Allow more if you want breakfast at the café or a go on the rides.
   - q: What else is nearby?
-    a: It pairs well with a Puerto Princesa city tour, and Honda Bay's island-hopping trips depart from a wharf not far from downtown, making it easy to combine with a hilltop-and-beach day.
+    a: Baker's Hill, a bakery with gardens, is on the same road, and most city tours stop at both.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-17'
+updatedDate: '2026-12-26'
 ---
 ## Why go
 
-You come to Mitra's Ranch for one thing: the view. From the hilltop, Puerto Princesa spreads out below in a patchwork of rooftops and coconut palms, with Honda Bay's islands scattered across the water in the distance.
+The view is the reason. From the top of the hill you look over the roofs and palms of Puerto Princesa to Honda Bay and its islands. The land was the private estate of the late Senator Ramon Mitra, and the grounds are still well looked after, with lawns, paths and places to sit.
 
-It's not a manicured garden or a polished attraction. It's a working hillside with grass, dirt paths, and a scattering of nipa huts, which is exactly why the panorama feels earned rather than staged.
+It's a popular family outing and a regular stop on city tours. Come expecting a hilltop park with a few simple rides, not a nature reserve.
+
+## What there is to do
+
+- **The viewpoint:** the city on one side, the sea on the other.
+- **Horse riding:** short rides around the grounds.
+- **A giant slide and a hanging bridge:** the slide is short, the bridge wobbles.
+- **A zip line:** about 100 meters long.
+- **Rancho Cafe Palawan:** the café opens at 6am, so breakfast with a view is possible.
+
+You pay for the rides separately. Ask which ones are running before you buy a ticket.
 
 ## Getting there
 
-Mitra's Ranch sits on Mitra Road, a few kilometers north of downtown Puerto Princesa. Most visitors arrive by tricycle, rented motorbike, or as a stop on a private island-hopping or city tour.
+The ranch is on Mitra Road, about 10 kilometers by road from the center of Puerto Princesa. A car takes around 15 minutes, a tricycle a little longer, and the last stretch is uphill. If you come by tricycle or habal-habal, ask the driver to wait.
 
-There's no jeepney route that runs directly to the entrance, so a habal-habal (motorbike taxi) or a hired van is the practical option. The road climbs steadily near the end, so if you're on a scooter, take the last stretch slowly. It's steep and can be loose gravel after rain.
-
-## What to see and do
-
-The main draw is the lookout point near the top, where a simple platform and a few benches frame the view. Bring a wide-angle lens if you have one; the whole bay curves into the frame at once.
-
-Beyond the view, there are a few low-key activities worth your time:
-
-- A zip line that runs across the hillside, with the city and coastline as backdrop
-- Picnic huts and open grass areas for laying out food you've brought
-- Small refreshment stalls selling drinks and snacks near the entrance
-- Photo spots with rope swings and simple wooden frames set against the skyline
-
-None of it is elaborate. The appeal is the setting, not the infrastructure. This is a place to slow down, not to check off a list of rides.
+Half-day city tours usually combine the ranch with Baker's Hill, which is on the same road.
 
 ## When to go
 
-Mitra's Ranch is open every day from 5am to 6pm, which means catching it at sunrise or in the golden hour before closing are both genuinely possible. Early morning is worth the effort: the air is cooler, the haze over the bay hasn't built up yet, and the light rakes low across the grass.
+It's open daily from 5am to 6pm. The bay lies to the east, so if you get up early you can watch the sun rise over the water. There's little shade on the hill, so avoid the middle of the day or bring a hat and water. On weekends local families come up too.
 
-Mornings tend to be the calmest time to visit, before tour groups arrive. If you're visiting on a Saturday or Sunday, expect it to get busier in the afternoon.
+## Good to know
 
-Midday sun is harsh and offers little shade, so if sunrise isn't realistic, aim for late afternoon instead, arriving well before the 6pm close.
-
-## How to visit like a local
-
-Come early. The 7am–9am window isn't just quieter. It's cooler, better lit for photos, and gives you the ranch largely to yourself before tour vans start arriving.
-
-Payment at the entrance and refreshment stalls is typically cash-based, so bring small bills in Philippine pesos; card and mobile payment aren't reliable this far outside the city center. Fees here are minor add-ons for entrance, parking, or the zip line rather than a major expense, so exact amounts can shift, treat any price you're quoted as approximate.
-
-There's no formal booking system. You simply show up, pay the entrance fee at the gate, and walk up. If you want the zip line, expect a short wait during busy hours but little to none in the early morning.
-
-The mistake most visitors make is treating this as a quick five-minute photo stop squeezed between other tours. Give it closer to an hour, enough time to walk the grounds, sit with the view, and let the light change if you've come at sunrise or sunset.
-
-Wear shoes with grip. The paths are unpaved dirt and grass, sometimes uneven, and can turn slick if it's rained recently. Locals treat Mitra's Ranch as a relaxed half-day add-on paired with a Puerto Princesa city tour rather than a standalone destination. Plan it that way and you'll get the most out of the visit.
+- Bring cash in small peso bills for the entrance fee and the rides.
+- An hour is enough for most people.
+- After rain the grass and the paths are slippery. Wear shoes with some grip.

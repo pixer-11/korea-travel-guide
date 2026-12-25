@@ -1,57 +1,51 @@
 ---
 lang: es
 slug: palawan-fort-santa-isabel
-srcHash: 'f43f000ccb8d'
+srcHash: '1cca02e6d130'
 title: 'Fuerte de Santa Isabel: Guía de viaje de Palawan (4,4★)'
-description: 'El Fuerte de Santa Isabel se alza sobre un pequeño promontorio en las afueras de la localidad de Taytay, en la costa norte de Palawan, y abre a diario de 8:00 a 16:30. 4,4★ (456 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: 'El Fuerte de Santa Isabel se alza sobre un pequeño promontorio en las afueras de la localidad de Taytay, en la costa norte de Palawan, y abre a diario de 8:00 a 16:30. Se trata de un modesto fuerte de piedra español del siglo XVII con amplias vistas sobre la bahía de Taytay: merece una visita de 30 a 45 minutos, y lo mejor es ir por la mañana, con la luz más fresca, antes de continuar rumbo a El Nido. Sigue siendo un lugar poco conocido, así que lo más probable es que tenga las murallas casi para usted solo.'
+description: 'El Fuerte de Santa Isabel es un pequeño fuerte español de piedra de coral junto al mar en Taytay, una parada fácil en la carretera entre Puerto Princesa y El Nido. Abre a diario de 8:00 a 16:30. 4,4★ (456 reseñas): lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: El Fuerte de Santa Isabel es un pequeño fuerte español de piedra de coral junto al mar en Taytay, en el norte de Palawan, con un jardín, una capilla, un museo de una sola sala y una amplia vista de la bahía de Taytay. Abre a diario de 8:00 a 16:30 y cobra una entrada fija, que se paga en efectivo. Basta con entre media hora y una hora. Por carretera está a entre 1 hora y 1 hora y media de El Nido y a 4 o 5 horas de Puerto Princesa.
 faq:
   - q: ¿Cuánto cuesta la entrada al Fuerte de Santa Isabel?
-    a: Por lo general se cobra en la puerta un pequeño donativo en lugar de un precio de entrada fijo. Conviene llevar efectivo en billetes pequeños de pesos.
+    a: Hay una entrada de precio fijo que se paga en la puerta. Conviene llevar efectivo en billetes pequeños de pesos. Los guías del lugar trabajan por propinas.
   - q: ¿Cuánto tiempo debería dedicarle al fuerte?
-    a: La mayoría de los visitantes dedica entre 30 y 45 minutos a recorrer las murallas, la capilla y los cañones, y a disfrutar de la vista de la bahía. Es un lugar compacto, no una atracción para media jornada.
+    a: En media hora se ven las murallas, la capilla y la sala del museo. Con guía, o para contemplar la bahía con calma, conviene reservar una hora.
   - q: ¿Cuál es el mejor momento del día para visitarlo?
-    a: Conviene ir por la mañana, poco después de la apertura a las 8:00, cuando las temperaturas son más frescas y la luz más suave, o bien a última hora de la tarde, antes del cierre a las 16:30, para disfrutar de la puesta de sol sobre la bahía de Taytay.
+    a: Poco después de la apertura a las 8:00, cuando hace menos calor, porque dentro hay poca sombra. La bahía queda al este, así que las fotos del mar salen mejor por la tarde, con el sol a la espalda. El fuerte cierra a las 16:30, mucho antes de la puesta de sol.
   - q: ¿Cómo se llega al Fuerte de Santa Isabel desde El Nido o Puerto Princesa?
-    a: Hay que tomar una furgoneta o un autobús por la carretera Puerto Princesa–El Nido hasta la localidad de Taytay, a una hora aproximadamente desde El Nido o de 2,5 a 3 horas desde Puerto Princesa, y luego un corto trayecto en tricycle o una caminata de 15 minutos hasta el fuerte.
+    a: En autobús o furgoneta por la carretera que une las dos localidades, bajando en Taytay. Hay que contar entre 1 hora y 1 hora y media desde El Nido y 4 o 5 horas desde Puerto Princesa, más un corto trayecto en tricycle hasta el mar.
   - q: ¿Hay mucha gente en el Fuerte de Santa Isabel?
-    a: No; sigue siendo una parada poco conocida que la mayoría de los viajeros se salta camino a El Nido, por lo que normalmente se tiene el recinto casi en exclusiva.
+    a: Rara vez. La mayoría de los viajeros pasa de largo por Taytay camino a El Nido.
 ---
 
-## Por qué ir
+## Por qué parar aquí
 
-El Fuerte de Santa Isabel es una de las construcciones más antiguas de la época española que aún se conservan en Palawan, y casi nadie se detiene a visitarlo. La mayoría de los viajeros pasa de largo por Taytay durante el largo trayecto entre Puerto Princesa y El Nido. Es una pena, porque se lo pierden.
+Taytay se fundó en 1623 y llegó a ser la capital de la provincia. Su fuerte viene de aquella época. El primero, levantado en madera en 1667 bajo los agustinos recoletos, servía de defensa contra los ataques que llegaban por mar. En el siglo XVIII lo sustituyó el que se ve hoy, de piedra caliza de coral.
 
-El fuerte fue construido en el siglo XVII por frailes y soldados españoles para proteger la costa de las incursiones moras, y todavía vigila la bahía de Taytay. Sus muros de piedra coralina, gruesos y decolorados por el sol, rodean una pequeña capilla y varios cañones oxidados. Tras subir un breve tramo de escalones de piedra, la bahía se despliega ante los ojos del visitante: casas sobre pilotes, barcas de pesca y una costa bordeada de manglares que se extiende hacia las colinas.
+Las murallas se restauraron en 2018 y 2019, de modo que es un fuerte pequeño y cuidado junto al agua, no una ruina cubierta de maleza.
+
+## Qué hay para ver
+
+Dentro de las murallas hay un jardín bien cuidado, una pequeña capilla y un museo de una sola sala. Un par de cañones antiguos siguen apuntando al mar. Desde lo alto de las murallas se abre la bahía de Taytay, con sus islas y sus barcas de pesca.
+
+En el lugar hay guías que trabajan por propinas. Merece la pena pedir uno si interesa la historia del sitio y no solo la vista.
+
+Hay poca sombra, así que conviene llevar sombrero y agua.
 
 ## Cómo llegar
 
-Taytay se encuentra a unas 2,5 o 3 horas en furgoneta desde Puerto Princesa, y a alrededor de una hora al sur de El Nido por la carretera nacional. Las furgonetas y autobuses que cubren la ruta Puerto Princesa–El Nido pasan directamente por el centro de Taytay.
+Desde Puerto Princesa son algo más de 200 kilómetros, de 4 a 5 horas en autobús o furgoneta. Desde El Nido son unos 60 kilómetros, entre 1 hora y 1 hora y media. Hay que avisar al conductor de que se baja en Taytay. Desde allí, un tricycle lleva hasta el mar.
 
-Desde el centro del pueblo, se llega al fuerte en un corto trayecto en tricycle o en una caminata de 15 minutos por el malecón. Basta con preguntar por "Fort Santa Isabel" o "Fuerte de Santa Isabel"; los lugareños lo conocen por ambos nombres. No hay un estacionamiento designado, pero los conductores de tricycle suelen esperar por una pequeña tarifa mientras se recorre el lugar.
-
-## Qué encontrará dentro
-
-El fuerte en sí es de tamaño reducido, así que no debe esperarse un complejo extenso. En el centro se encuentra una capilla de una sola sala, que todavía se usa ocasionalmente para misa, con un altar desgastado por el tiempo y una imagen de Nuestra Señora de Guadalupe.
-
-Viejos cañones españoles, picados por el óxido, apuntan hacia el mar por donde antes llegaban los atacantes. En algunos tramos, las murallas perimetrales son lo bastante bajas como para subirse a ellas, lo que permite disfrutar de una vista despejada de la bahía de Taytay y, en los días claros, de las montañas al fondo.
-
-Conviene llevar sombrero: apenas hay sombra dentro de las murallas, y la piedra coralina irradia calor hacia el mediodía.
+Antes de empezar la visita, conviene averiguar cuándo sale el siguiente autobús o furgoneta para no tener que buscar transporte de noche.
 
 ## Cuándo ir
 
-El fuerte abre todos los días de 8:00 a 16:30. Lo ideal es llegar durante la primera hora o dos tras la apertura, cuando la luz es más suave y el calor todavía no ha arreciado.
+El fuerte abre a diario de 8:00 a 16:30. Por la mañana hace menos calor. Para fotografiar la bahía es mejor la tarde, porque el mar queda al este y entonces se tiene el sol a la espalda. No hay que contar con la puesta de sol: la puerta cierra mucho antes y el sol se pone al otro lado, sobre tierra.
 
-Como el fuerte está justo frente a la bahía, la luz del atardecer a última hora de la tarde también puede resultar espectacular; eso sí, hay que asegurarse de estar dentro antes del cierre a las 16:30. La temporada seca, aproximadamente de noviembre a mayo, ofrece las vistas más despejadas y facilita la caminata; en los meses de lluvia, en cambio, el terreno puede quedar embarrado y los escalones de piedra resbaladizos.
+De noviembre a mayo llueve menos y el viaje resulta más cómodo. Después de la lluvia, los escalones de piedra resbalan.
 
-## Cómo visitarlo como un local
+## Conviene saber
 
-Para los habitantes de Taytay, el fuerte es un rincón tranquilo del pueblo y no una parada turística más, y esa es justamente la actitud con la que conviene visitarlo.
-
-- **Lleve efectivo.** Los billetes pequeños de pesos son útiles para pagar el tricycle y cualquier donativo de entrada que pueda encontrar; el efectivo es la norma en sitios patrimoniales pequeños como este.
-- **Evite las multitudes eligiendo bien el horario.** En realidad casi nunca hay aglomeraciones, pero las mañanas entre semana son las más tranquilas si se busca tener las murallas para uno mismo.
-- **Combínelo con el casco antiguo.** Después, camine por el malecón hacia la otra iglesia de la época española en Taytay, la de San José, y hacia los barrios de casas sobre pilotes cercanos; los lugareños consideran el fuerte una parada más dentro de un paseo costero más largo, no un destino aislado.
-- **Salude al cuidador.** Suele haber un cuidador o guardia local en el lugar, encantado de señalar detalles como el pozo original o la dirección hacia la que apuntaban los cañones; un simple "kumusta" y unos minutos de charla marcan la diferencia.
-- **El error que cometen los visitantes:** tratarlo como una parada fotográfica de cinco minutos. Vale la pena sentarse un rato en la muralla frente a la bahía, ya que la vista de las barcas de pesca y los manglares es la verdadera recompensa, más que las ruinas en sí.
-
-Como el Fuerte de Santa Isabel sigue siendo un lugar genuinamente poco conocido, premia a quienes se toman su tiempo. No hay taquilla, ni tienda de recuerdos, ni colas: solo piedra antigua, aire salado y una bahía que lleva cuatro siglos velando por Taytay.
+- **Efectivo:** la entrada, las propinas y los tricycles se pagan en pesos, así que hacen falta billetes pequeños.
+- **Tiempo:** entre media hora y una hora es suficiente.
+- **Con equipaje:** si se para de camino entre Puerto Princesa y El Nido, se puede preguntar en la puerta si guardan las maletas durante la visita.

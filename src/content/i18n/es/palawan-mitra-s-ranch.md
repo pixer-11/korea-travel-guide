@@ -1,64 +1,51 @@
 ---
 lang: es
 slug: palawan-mitra-s-ranch
-srcHash: 'd4ced13c6e05'
+srcHash: '476e297d6261'
 title: 'Mitra''s Ranch: Guía de Viaje de Palawan (4.2★)'
-description: 'Mitra''s Ranch es un mirador en lo alto de una colina sobre Mitra Road, a las afueras de Puerto Princesa, abierto todos los días de 5:00 a 18:00, con vistas panorámicas sobre la ciudad y el mar, además de una tirolina y cabañas para pícnic. 4.2★ (1,375 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: Mitra's Ranch es un mirador en lo alto de una colina sobre Mitra Road, a las afueras de Puerto Princesa, abierto todos los días de 5:00 a 18:00, con vistas panorámicas sobre la ciudad y el mar, además de una tirolina y cabañas para pícnic. Conviene ir entre las 7:00 y las 9:00, cuando hay menos gente tanto entre semana como los fines de semana, y evitar la avalancha del fin de semana entre las 14:00 y las 18:00. Calcule entre 45 minutos y 1.5 horas, más tiempo si se anima a subir a la tirolina.
+description: 'Mitra''s Ranch es un parque en lo alto de una colina a las afueras de Puerto Princesa, con una amplia vista de la ciudad y Honda Bay, un café, caballos y una tirolina. Abre todos los días de 5:00 a 18:00. 4.2★ (1,375 reseñas): lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: Mitra's Ranch es una colina cubierta de hierba a unos 10 kilómetros por carretera del centro de Puerto Princesa, antigua finca del senador Ramon Mitra. Se va por la vista de la ciudad y de Honda Bay; también hay un café, paseos a caballo, un tobogán gigante y una tirolina corta. Abre todos los días de 5:00 a 18:00 y cobra una entrada pequeña. Basta con una hora, y Baker's Hill está en el mismo camino.
 faq:
   - q: ¿Cómo llego a Mitra's Ranch sin un tour privado?
-    a: Contrate un triciclo o un habal-habal (mototaxi) desde el centro de Puerto Princesa. No hay ninguna ruta directa de jeepney, y el tramo final del camino es empinado, así que una moto o un auto resultan más prácticos que ir caminando o en bicicleta.
+    a: En triciclo, habal-habal (mototaxi) o auto, de 15 a 20 minutos desde el centro de Puerto Princesa. Pida al conductor que espere o acuerde una hora para que lo recoja.
   - q: ¿Cuál es el precio de entrada?
-    a: Hay una pequeña tarifa de entrada, además de cargos menores independientes por el estacionamiento y la tirolina. Los montos pueden cambiar, así que lleve efectivo en pesos y considere cualquier cifra que le indiquen como aproximada.
-  - q: ¿Cuál es el momento con menos gente para visitar?
-    a: Entre las 7:00 y las 9:00, tanto entre semana como los fines de semana, según la afluencia habitual. Evite las tardes de fin de semana entre las 14:00 y las 18:00, cuando hay más movimiento.
+    a: Es pequeño y se paga en efectivo en la puerta. Los caballos, el tobogán y la tirolina se pagan aparte.
+  - q: ¿Cuál es el mejor momento para ir?
+    a: A primera o a última hora. Hay poca sombra y al mediodía hace calor. La puerta abre a las 5:00, a tiempo para ver salir el sol sobre la bahía, y cierra a las 18:00.
   - q: ¿Cuánto tiempo debería dedicarle a Mitra's Ranch?
-    a: Calcule entre 45 minutos y 1.5 horas, más tiempo si quiere subir a la tirolina o quedarse a disfrutar la luz del amanecer o del atardecer.
+    a: Más o menos una hora. Reserve más si quiere desayunar en el café o probar las atracciones.
   - q: ¿Qué más hay cerca?
-    a: Combina bien con un tour por la ciudad de Puerto Princesa, y los paseos para conocer las islas de Honda Bay salen de un muelle no muy lejos del centro, lo que facilita combinar en un mismo día la colina y la playa.
+    a: Baker's Hill, una panadería con jardines, está en el mismo camino, y la mayoría de los tours por la ciudad para en los dos sitios.
 ---
 
 ## Por qué ir
 
-A Mitra's Ranch se viene por una sola razón: la vista. Desde lo alto de la colina, Puerto Princesa se extiende abajo como un mosaico de techos y palmeras de coco, mientras las islas de Honda Bay salpican el agua a lo lejos.
+La razón es la vista. Desde lo alto de la colina se ven los tejados y las palmeras de Puerto Princesa y, más allá, Honda Bay con sus islas. El terreno fue la finca privada del difunto senador Ramon Mitra y sigue bien cuidado, con césped, senderos y lugares donde sentarse.
 
-No se trata de un jardín cuidado ni de una atracción pulida, sino de una ladera de trabajo con pasto, senderos de tierra y algunas cabañas de nipa dispersas. Precisamente por eso el panorama se siente auténtico y no fabricado para la ocasión.
+Es una salida popular entre las familias y una parada habitual de los tours por la ciudad. Vaya con la idea de un parque en una colina con unas cuantas atracciones sencillas, no de una reserva natural.
+
+## Qué se puede hacer
+
+- **El mirador:** la ciudad a un lado y el mar al otro.
+- **Paseos a caballo:** vueltas cortas por el recinto.
+- **Un tobogán gigante y un puente colgante:** el tobogán es corto y el puente se mueve bastante.
+- **Una tirolina:** de unos 100 metros de largo.
+- **Rancho Cafe Palawan:** abre a las 6:00, así que se puede desayunar con vistas.
+
+Las atracciones se pagan aparte. Pregunte cuáles están funcionando antes de comprar el boleto.
 
 ## Cómo llegar
 
-Mitra's Ranch se encuentra en Mitra Road, a pocos kilómetros al norte del centro de Puerto Princesa. La mayoría de los visitantes llega en triciclo, en moto alquilada o como parada dentro de un tour privado de isla o de ciudad.
+El rancho está en Mitra Road, a unos 10 kilómetros por carretera del centro de Puerto Princesa. En auto son unos 15 minutos, en triciclo algo más, y el último tramo es cuesta arriba. Si va en triciclo o en habal-habal, pida al conductor que espere.
 
-Como ninguna ruta de jeepney llega directamente hasta la entrada, lo más práctico es tomar un habal-habal (mototaxi) o contratar una van. Cerca del final, el camino sube de forma pronunciada, así que si va en scooter, conviene tomar con calma el último tramo: es empinado y, después de la lluvia, puede haber grava suelta.
-
-## Qué ver y hacer
-
-El principal atractivo es el mirador cerca de la cima, donde una plataforma sencilla y algunas bancas enmarcan la vista. Si tiene un lente gran angular, llévelo: toda la bahía entra de una vez en el encuadre.
-
-Más allá de la vista, hay algunas actividades sencillas que vale la pena probar:
-
-- Una tirolina que cruza la ladera, con la ciudad y la costa de fondo
-- Cabañas para pícnic y zonas de pasto abierto para extender la comida que haya llevado
-- Pequeños puestos de refrigerios que venden bebidas y bocadillos cerca de la entrada
-- Rincones fotográficos con columpios de cuerda y marcos de madera sencillos, con el horizonte como telón de fondo
-
-Nada de esto es elaborado. El atractivo está en el entorno, no en la infraestructura: este es un lugar para bajar el ritmo, no para tachar actividades de una lista.
+Los tours de medio día por la ciudad suelen combinar el rancho con Baker's Hill, que está en el mismo camino.
 
 ## Cuándo ir
 
-Mitra's Ranch abre todos los días de 5:00 a 18:00, lo que hace realmente posible llegar al amanecer o durante la hora dorada antes del cierre. Vale la pena el esfuerzo de madrugar: el aire está más fresco, la neblina sobre la bahía todavía no se ha formado y la luz baña el pasto en un ángulo bajo.
+Abre todos los días de 5:00 a 18:00. La bahía queda al este, así que quien madruga puede ver salir el sol sobre el agua. En la colina hay poca sombra: evite el mediodía o lleve sombrero y agua. Los fines de semana suben también muchas familias de la zona.
 
-Las mañanas suelen ser el momento más tranquilo para visitar, antes de que lleguen los grupos de turistas. Si va un sábado o domingo, espere que se llene más por la tarde.
+## Conviene saber
 
-El sol del mediodía es intenso y hay poca sombra, así que si madrugar no es una opción, lo mejor es ir a media tarde, llegando con tiempo de sobra antes del cierre a las 18:00.
-
-## Cómo visitarlo como un local
-
-Llegue temprano. La franja entre las 7:00 y las 9:00 no solo tiene menos gente: también está más fresco, la luz es mejor para las fotos y prácticamente tendrá el lugar para usted antes de que empiecen a llegar las vans de turistas.
-
-Tanto en la entrada como en los puestos de refrigerios se paga generalmente en efectivo, así que lleve billetes pequeños en pesos filipinos, ya que las tarjetas y los pagos móviles no son confiables tan lejos del centro de la ciudad. Las tarifas aquí son cargos menores por entrada, estacionamiento o la tirolina, más que un gasto importante, y los montos exactos pueden variar, así que tome cualquier precio que le den como una referencia aproximada.
-
-No existe un sistema formal de reservas. Simplemente se llega, se paga la entrada en la puerta y se sube caminando. Si quiere subir a la tirolina, puede haber una breve espera en horas concurridas, pero prácticamente ninguna temprano por la mañana.
-
-El error más común de los visitantes es tratar este lugar como una parada rápida de cinco minutos para la foto, apretada entre otros tours. Dedíquele cerca de una hora: el tiempo suficiente para recorrer el terreno, sentarse a disfrutar la vista y dejar que la luz cambie si llegó al amanecer o al atardecer.
-
-Use calzado con buen agarre. Los senderos son de tierra y pasto sin pavimentar, a veces irregulares, y pueden volverse resbaladizos si ha llovido recientemente. Los locales suelen tratar Mitra's Ranch como un complemento relajado de medio día, combinado con un tour por la ciudad de Puerto Princesa, más que como un destino independiente. Planéelo de esa manera y sacará el mayor provecho de la visita.
+- Lleve efectivo en billetes pequeños de pesos para la entrada y las atracciones.
+- A la mayoría le basta con una hora.
+- Después de la lluvia, la hierba y los senderos resbalan. Lleve calzado con buen agarre.
