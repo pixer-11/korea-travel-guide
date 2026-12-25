@@ -53,32 +53,18 @@ quickAnswer: >-
   without the midday day-trip groups.
 faq:
   - q: How do I get to Rothenburg ob der Tauber's old town by train?
-    a: >-
-      Take the branch line from Steinach to Rothenburg station. From there it's
-      roughly a ten-minute walk west to the Röder Gate, which leads straight
-      into the walled Altstadt.
+    a: Take the branch line from Steinach to Rothenburg station. From there it's roughly a ten-minute walk west to the Röder Gate, which leads straight into the walled Altstadt.
   - q: Where do I park when visiting the Altstadt?
-    a: >-
-      Traffic inside the walls is restricted. Use the numbered car parks just
-      outside the ring and walk in through the nearest gate.
+    a: Traffic inside the walls is restricted. Use the numbered car parks just outside the ring and walk in through the nearest gate.
   - q: How long should I spend in Rothenburg's old town?
-    a: >-
-      A full day covers the Plönlein, the Marktplatz, St. Jakob, the Burggarten
-      and part of the wall walk. One night lets you see it in the evening and
-      early morning, without the day-trip crowds.
+    a: A full day covers the Plönlein, the Marktplatz, St. Jakob, the Burggarten and part of the wall walk. One night lets you see it in the evening and early morning, without the day-trip crowds.
   - q: Can I walk the town walls?
-    a: >-
-      Yes. The covered Wehrgang walkway runs along the inside of the wall, and
-      you can climb up at several towers. It's narrow in places, so be ready to
-      step aside for other walkers.
+    a: Yes. The covered Wehrgang walkway runs along the inside of the wall, and you can climb up at several towers. It's narrow in places, so be ready to step aside for other walkers.
   - q: What's nearby or special to try?
-    a: >-
-      Try a Schneeballen pastry and a glass of Franconian Silvaner. Take the
-      Night Watchman evening tour from the Marktplatz, and visit the Medieval
-      Crime Museum. In winter, don't miss the Reiterlesmarkt Christmas market.
+    a: Try a Schneeballen pastry and a glass of Franconian Silvaner. Take the Night Watchman evening tour from the Marktplatz, and visit the Medieval Crime Museum. In the weeks before Christmas, don't miss the Reiterlesmarkt Christmas market.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-11'
+updatedDate: '2026-12-25'
 ---
 
 ## Inside the ring of walls
@@ -91,14 +77,14 @@ Inside, cobbled lanes run between half-timbered houses with steep gables. Most s
 
 Plan on a full day, or one night, to see the old town properly. These are the anchors:
 
-- **Plönlein**: the narrow yellow half-timbered house where the lane forks, with the Siebers Tower above and the Kobolzell Gate below. It's the town's most photographed corner.
+- **Plönlein**: the little square where the lane forks, with a yellow half-timbered house, a fountain, the Siebers Tower above and the Kobolzell Gate below. It's the town's most photographed corner.
 - **Marktplatz and Rathaus**: the town hall is Gothic on one side and Renaissance on the other. Its tower climb gives the widest view over the roofs.
 - **Ratstrinkstube clock**: on certain hours, figures in the gable window act out the Meistertrunk. That's the legend of a mayor who drained a huge tankard of wine in 1631 to stop General Tilly sacking the town.
 - **St. Jakob**: the Gothic church holds Tilman Riemenschneider's carved Holy Blood Altar.
 - **Burggarten**: the former castle site at the western tip, with views down into the Tauber valley.
 - **Medieval Crime Museum**: shame masks, punishment tools and legal history, laid out over several floors.
 
-In winter the Reiterlesmarkt Christmas market fills the Marktplatz. Bakeries all over town sell Schneeballen, strips of fried pastry wrapped into a ball and dusted with sugar or chocolate.
+The Reiterlesmarkt Christmas market fills the Marktplatz from late November through December 23. Bakeries all over town sell Schneeballen, strips of dough shaped into a ball, deep-fried and coated with sugar or chocolate.
 
 ## Arriving by rail or road
 

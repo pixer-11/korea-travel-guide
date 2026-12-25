@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: berlin-brandenburg-gate
-srcHash: '419d67c743da'
+srcHash: 'f241e53d1472'
 title: 'Puerta de Brandeburgo: guía de viaje de Berlín (4.7★)'
 description: En la Pariser Platz, en pleno distrito berlinés de Mitte, se alza la Puerta de Brandeburgo. Con 4.7★ (190,364 reseñas), le contamos qué opinan los visitantes, cuándo ir y algunos consejos prácticos.
 quickAnswer: La Puerta de Brandeburgo se alza en la Pariser Platz, en el distrito berlinés de Mitte. Como monumento al aire libre, puede cruzarse gratis y a cualquier hora. La estación Brandenburger Tor (U5 y S-Bahn S1, S2, S25, S26) tiene la salida justo al lado. Para la puerta en sí bastan entre 30 y 45 minutos. Es uno de los lugares más visitados de Alemania, así que, si quiere fotografías sin aglomeraciones, venga a primera hora de la mañana o ya entrada la noche.
@@ -18,7 +18,7 @@ faq:
     a: Justo al norte queda el Reichstag, y justo al sur, el Monumento al Holocausto. Hacia el oeste se extienden el Tiergarten y la Columna de la Victoria, mientras que, hacia el este, la avenida Unter den Linden conduce hasta la Isla de los Museos.
 ---
 
-En el extremo oriental del Tiergarten, doce columnas de arenisca, seis a cada lado, sostienen un entablamento plano. En lo alto, una diosa guía cuatro caballos de bronce en dirección a Unter den Linden. Se llega a ella atravesando una amplia plaza adoquinada y peatonal, rodeada en tres de sus lados por embajadas y grandes hoteles. Entre usted y las columnas no hay más obstáculo que el resto de visitantes.
+En el extremo oriental del Tiergarten, doce columnas de arenisca, seis a cada lado, sostienen un entablamento plano. En lo alto, una diosa guía cuatro caballos de cobre en dirección a Unter den Linden. Se llega a ella atravesando una amplia plaza adoquinada y peatonal, rodeada en tres de sus lados por embajadas y grandes hoteles. Entre usted y las columnas no hay más obstáculo que el resto de visitantes.
 
 ## Una puerta concebida para la paz
 
@@ -26,7 +26,7 @@ La diseñó Carl Gotthard Langhans entre 1788 y 1791 por encargo del rey prusian
 
 La Cuadriga que la corona es obra del escultor Johann Gottfried Schadow. En un principio, la auriga debía representar a Eirene, diosa de la paz, pero ese significado duró poco. En 1806, Napoleón se llevó el conjunto entero a París. A su regreso, en 1814, la figura pasó a ser Victoria, y a su cetro se le añadieron una cruz de hierro y un águila prusiana.
 
-La Segunda Guerra Mundial dejó la puerta gravemente dañada. La Cuadriga actual se volvió a fundir en la década de 1950 a partir de moldes de yeso del original. Entre 2000 y 2002, la arenisca se sometió a una restauración completa.
+La Segunda Guerra Mundial dejó la puerta gravemente dañada. La Cuadriga actual se reprodujo en la década de 1950 en cobre repujado a partir de moldes de yeso del original. Entre 2000 y 2002, la arenisca se sometió a una restauración completa.
 
 ## Los años del Muro, grabados en el pavimento
 
@@ -46,7 +46,7 @@ Al anochecer, los focos iluminan la puerta y la plaza se vacía considerablement
 
 ## Cómo llegar a la Pariser Platz
 
-La estación Brandenburger Tor se encuentra justo debajo de Unter den Linden. Le dan servicio la U5 y las líneas de S-Bahn S1, S2, S25 y S26. Si sigue los carteles de Pariser Platz, saldrá a la superficie a pocos pasos al este de las columnas. Desde la estación central de Berlín (Berlin Hauptbahnhof) son apenas unas pocas paradas en la U5 o en el S-Bahn.
+La estación Brandenburger Tor se encuentra justo debajo de Unter den Linden. Le dan servicio la U5 y las líneas de S-Bahn S1, S2, S25 y S26. Si sigue los carteles de Pariser Platz, saldrá a la superficie a pocos pasos al este de las columnas. Desde Berlin Hauptbahnhof son dos paradas en la U5. Si toma el S-Bahn, haga transbordo en Friedrichstraße.
 
 También pasa cerca el autobús 100, un autobús de dos pisos que une Zoologischer Garten con Alexanderplatz y que, de paso, sirve como recorrido turístico económico. Si va a pie, tenga en cuenta que la puerta se halla en el extremo occidental de Unter den Linden: bajando por la avenida desde la Isla de los Museos, llegará directamente a ella.
 
@@ -75,8 +75,8 @@ La plaza se reconstruyó tras la reunificación, y merece la pena recorrerla sin
 
 ## Adónde ir después
 
-La puerta se disfruta más como una parada dentro de un recorrido por el centro de Berlín. A pocos minutos a pie hacia el norte se encuentra el Reichstag, con su cúpula de cristal; para visitarla hay que registrarse previamente en la web del Bundestag. Un corto paseo hacia el sur le llevará al Monumento a los Judíos de Europa Asesinados, con su campo de estelas de hormigón.
+La puerta se disfruta más como una parada dentro de un recorrido por el centro de Berlín. A pocos minutos a pie hacia el norte se encuentra el Reichstag, con su cúpula de cristal; reserve la visita en la web del Bundestag o, si quedan plazas, en el centro de visitantes con al menos dos horas de antelación. Un corto paseo hacia el sur le llevará al Monumento a los Judíos de Europa Asesinados, con su campo de estelas de hormigón.
 
 Al oeste de la puerta se abre el Tiergarten, y la Straße des 17. Juni conduce hasta la Columna de la Victoria. Hacia el este, Unter den Linden pasa ante la Universidad Humboldt y la Ópera Estatal camino de la Isla de los Museos.
 
-Aquí se celebran también grandes acontecimientos. La meta del Maratón de Berlín está justo después de la puerta, y la fiesta de Nochevieja llena todo el tramo hasta la Columna de la Victoria. Esos días, el acceso está vallado y controlado, así que consulte los avisos municipales sobre eventos antes de organizar sus planes en torno a ellos.
+Aquí se celebran también grandes acontecimientos. La meta del Maratón de Berlín está justo después de la puerta, y para la fiesta de Nochevieja junto a la puerta puede hacer falta una entrada. Esos días, el acceso está vallado y controlado, así que consulte los avisos municipales sobre eventos antes de organizar sus planes en torno a ellos.

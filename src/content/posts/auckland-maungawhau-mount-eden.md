@@ -40,26 +40,27 @@ place:
 tags:
   - "auckland"
   - "Maungawhau / Mount Eden"
-quickAnswer: "Maungawhau / Mount Eden is the volcanic cone in Auckland's Mount Eden suburb, a short climb from Mount Eden Road to a deep grassed crater and a 360-degree view across both harbours. Walk up, because private cars are no longer allowed to the summit. Give it 1–2 hours, and check the current gate times first: this week it opens at 7am and closes at 8:30pm, but those hours change through the year."
+quickAnswer: Maungawhau / Mount Eden is the volcanic cone in Auckland's Mount Eden suburb, a short climb from Mount Eden Road to a deep grassed crater and a 360-degree view across both harbours. Most visitors walk up, though people with limited mobility can request vehicle access. Allow 1–2 hours. The main gate opens at 7am and closes at 8:30pm during daylight saving or 7pm during standard time.
 faq:
-  - q: "Can I drive to the top of Maungawhau / Mount Eden?"
-    a: "No. Private vehicles are no longer allowed on the summit road. Park in the surrounding streets or take a bus along Mount Eden Road from the city centre, then walk up. Most people reach the top in 15–25 minutes."
-  - q: "What are the opening hours?"
-    a: "Right now the summit is open from 7am to 8:30pm every day. Auckland's maunga change their hours through the year, so check the Tūpuna Maunga Authority website for the current month before you go."
-  - q: "Can I walk into the crater?"
-    a: "No. The crater, Te Ipu-a-Mataaho, is tapu (sacred) and its slopes are fragile. View it from the rim and the boardwalk, and stay on the formed paths."
-  - q: "How long should I spend at Mount Eden?"
-    a: "Allow one to two hours for the climb, the walk around the crater rim and time at the view. Allow longer if you add Eden Garden or a stop in Mount Eden Village."
-  - q: "When is the best time to go?"
-    a: "Sunset is the most popular time for the light over the Manukau Harbour, so start climbing well before the gate closes. Early mornings are usually calmer. Bring a layer whenever you go, because the summit is exposed to the wind."
+  - q: Can I drive to the top of Maungawhau / Mount Eden?
+    a: Generally, no. If limited mobility prevents you from walking up, call the number at the gate to request an access code. Park in the surrounding streets or take a bus along Mount Eden Road from the city centre, then walk up. Most people reach the top in 15–25 minutes.
+  - q: What are the opening hours?
+    a: The main entrance gate opens daily at 7am. It closes at 8:30pm during daylight saving and 7pm during standard time. Check the Tūpuna Maunga Authority website before you go.
+  - q: Can I walk into the crater?
+    a: No. The crater, Te Ipu-a-Mataaho, is tapu (sacred) and its slopes are fragile. View it from the rim and the boardwalk, and stay on the formed paths.
+  - q: How long should I spend at Mount Eden?
+    a: Allow one to two hours for the climb, the walk around the crater rim and time at the view. Allow longer if you add Eden Garden or a stop in Mount Eden Village.
+  - q: When is the best time to go?
+    a: Sunset is the most popular time for the light over the Manukau Harbour, so start climbing well before the gate closes. Early mornings are usually calmer. Bring a layer whenever you go, because the summit is exposed to the wind.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-25'
 ---
 Halfway up the path, the suburb drops away below you. Villa roofs, Mount Eden Road and the city grid fall behind, and the slope turns into stepped earth terraces under the grass. Those terraces are the remains of a Māori pā. Up top, the ground falls into a bowl so steep and even that it looks pressed out with a giant spoon.
 
 ## A crater you look into, never walk into
 
-Maungawhau is the highest natural point on the Auckland isthmus. It rises to roughly 196 metres, and you climb it on foot from a residential street. It formed in a volcanic eruption thousands of years ago. The name means "mountain of the whau tree".
+Maungawhau is the highest natural point on the Auckland isthmus. It rises to roughly 196 metres, and you climb it on foot from a residential street. It formed in two eruptions about 28,000 years ago. The name means "mountain of the whau tree".
 
 The summit crater is the thing people come for. It's about 50 metres deep, a smooth grassy cone known as Te Ipu-a-Mataaho, the bowl of Mataaho. Mataaho is the guardian of the secrets hidden in the earth. The crater is tapu, or sacred, so you look down into it from the rim and stay out of it.
 
@@ -79,15 +80,15 @@ Seeing both harbours from one spot shows you how narrow the isthmus is. Auckland
 
 ## Getting up Maungawhau
 
-The listed address is 250 Mount Eden Road, on the mountain's eastern side. Several paths start from the streets around the base. The climb is short but steep in places, and fit walkers usually reach the top in 15–25 minutes.
+The entrance at 250 Mount Eden Road is on the mountain's western side. Several paths start from the streets around the base. The climb is short but steep in places, and fit walkers usually reach the top in 15–25 minutes.
 
-The road to the summit is closed to private vehicles. The Tūpuna Maunga Authority, which co-governs Auckland's volcanic cones, removed cars to protect the site. Park in the surrounding streets or come by bus. Mount Eden Road carries regular buses from the city centre, and the ride takes about 15 minutes.
+Private vehicles are allowed on the summit road only with permission for visitors with limited mobility. The Tūpuna Maunga Authority, which co-governs Auckland's volcanic cones, removed cars to protect the site. Park in the surrounding streets or come by bus. Mount Eden Road carries regular buses from the city centre, and the ride takes about 15 minutes.
 
 Eden Garden sits on the eastern flank, and Mount Eden Village is at the foot of the mountain. That makes a walk up easy to combine with a coffee stop or a wander through the garden.
 
 ## Timing your climb around the gates
 
-Hours here aren't fixed. The summit's opening and closing times shift through the year rather than staying fixed, so check the Tūpuna Maunga Authority website for the current month before you plan an early or late visit.
+The main gate opens at 7am year-round. It closes at 8:30pm during daylight saving and 7pm during standard time. Check the Tūpuna Maunga Authority website before planning an early or late visit.
 
 Sunset is the most popular slot, and the view across the Manukau at golden hour makes it clear why. If you want that view, start climbing well before closing so you aren't rushed off the rim. Early mornings are usually calmer because the visitor groups and school trips haven't arrived yet.
 
@@ -101,7 +102,7 @@ Maungawhau is a wāhi tapu, a sacred place, as well as a lookout. Every Auckland
 - **Never enter the crater.** Climbing, sliding or rolling down into it is disrespectful, and the slopes are fragile.
 - **Don't build anything or take anything.** Stacking stones or writing words in rocks on the crater floor is a long-running problem the authority asks visitors to avoid.
 - **Bring water and take your rubbish home.** Don't count on bins or a kiosk at the top.
-- **Leave the drone at home** unless you have checked the current rules with the authority.
+- **Leave the drone at home.** Flying requires prior approval from the authority.
 
 It's a very popular site, so on fine weekends you'll share the rim with plenty of others. The best way to get breathing space is to come early, or walk on a weekday.
 

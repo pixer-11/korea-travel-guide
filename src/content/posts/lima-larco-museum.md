@@ -24,13 +24,10 @@ gallery:
 place:
   id: ChIJPWUAUBrJBZER6aEuGlDVVBY
   name: Larco Museum
-  address: >-
-    169 (frente al Parque Larco PE, Ingreso por la, Av. Simón Bolívar 1515,
-    Pueblo Libre 21, Peru
+  address: Av. Simón Bolívar 1515, Pueblo Libre, Lima 21, Peru
   rating: 4.8
   userRatingsTotal: 18055
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=1609145506891473385&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=1609145506891473385&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: -12.072569000000001
   lng: -77.0710106
@@ -46,45 +43,26 @@ place:
 tags:
   - lima
   - museum
-quickAnswer: >-
-  The Larco Museum (Museo Larco) is in Pueblo Libre, Lima. It is an 18th-century
-  mansion holding one of Peru's best-known private collections of pre-Columbian
-  art, including its famous gallery of erotic ceramics. Give it 2–3 hours, take
-  a taxi or ride-hail from Miraflores, and check the official site for this
-  month's hours. The current schedule is 9am–7pm.
+quickAnswer: The Larco Museum (Museo Larco) is in Pueblo Libre, Lima. It is an 18th-century mansion holding one of Peru's best-known private collections of pre-Columbian art, including its famous gallery of erotic ceramics. Give it 2–3 hours, take a taxi or ride-hail from Miraflores, and check the official site for this month's hours. Regular hours are 9am–7pm, with shorter hours over Christmas and New Year.
 faq:
   - q: How do I get to the Larco Museum from Miraflores?
-    a: >-
-      Most visitors take a taxi or a ride-hailing app like Uber or Cabify to
-      Museo Larco on Avenida Simón Bolívar in Pueblo Libre. The drive usually
-      takes 20–40 minutes depending on traffic.
+    a: Most visitors take a taxi or a ride-hailing app like Uber or Cabify to Museo Larco on Avenida Simón Bolívar in Pueblo Libre. The drive usually takes 35–50 minutes depending on traffic.
   - q: How long should I spend at the Larco Museum?
-    a: >-
-      Plan on 2–3 hours for the main galleries, the open storerooms and the
-      erotic gallery. Add time if you want lunch at the garden café or plan to
-      walk on to the national museum on Plaza Bolívar.
+    a: Plan on 2–3 hours for the main galleries, the open storerooms and the erotic gallery. Add time if you want lunch at the garden café or plan to walk on to the national museum on Plaza Bolívar.
   - q: What are the opening hours?
-    a: >-
-      At the moment it opens 9am–7pm every day of the week. Hours can change for
-      holidays and seasons, so check the museum's official website before you
-      go.
+    a: It opens daily from 9am to 7pm, closing at 6pm on December 24, 25 and 31 and January 1. Hours can change for holidays and seasons, so check the museum's official website before you go.
   - q: Is the erotic gallery suitable for children?
-    a: >-
-      It is explicit, but it sits in a separate space from the main galleries.
-      Families can easily skip it or take turns visiting it.
+    a: It is explicit, but it sits in a separate space from the main galleries. Families can easily skip it or take turns visiting it.
   - q: What else is nearby?
-    a: >-
-      A painted blue line on the pavement leads about 15–20 minutes on foot to
-      the Museo Nacional de Arqueología, Antropología e Historia del Perú on
-      Plaza Bolívar. The historic Antigua Taberna Queirolo bar is close by too.
+    a: A painted blue line on the pavement leads about 15–20 minutes on foot to the Museo Nacional de Arqueología, Antropología e Historia del Perú on Plaza Bolívar. The historic Antigua Taberna Queirolo bar is close by too.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-24'
+updatedDate: '2026-12-25'
 ---
 
 ## A white mansion on top of a pyramid
 
-Start at the gate on Avenida Simón Bolívar. The walls are whitewashed, and the gardens behind them are thick with bougainvillea. It looks like a colonial country house dropped into a residential street in Pueblo Libre, and in a sense it is one. The viceregal-era mansion was built on top of a much older pre-Columbian pyramid.
+Start at the entrance at Calle Navarra 169. The walls are whitewashed, and the gardens behind them are thick with bougainvillea. It looks like a colonial country house dropped into a residential street in Pueblo Libre, and in a sense it is one. The viceregal-era mansion was built on top of a much older pre-Columbian pyramid.
 
 Rafael Larco Hoyle started the collection in 1926 on his family's hacienda in northern Peru. He moved it to Lima in 1958, and it is still privately run. The scale is unusual for a private museum: tens of thousands of objects covering several thousand years of Peruvian history.
 
@@ -121,12 +99,12 @@ If you are visiting with children, know that this gallery is separate. It is eas
 
 ## Taxis, tickets and the walk to Plaza Bolívar
 
-Pueblo Libre is not on Lima's Metropolitano bus spine in any convenient way. Most visitors arrive by taxi or by ride-hailing apps such as Uber or Cabify, which are widely used in Lima. Set the destination as "Museo Larco". The drive from Miraflores or Barranco usually takes 20–40 minutes depending on traffic.
+Pueblo Libre is not on Lima's Metropolitano bus spine in any convenient way. Most visitors arrive by taxi or by ride-hailing apps such as Uber or Cabify, which are widely used in Lima. Set the destination as "Museo Larco". Allow 35–50 minutes from Miraflores, and potentially longer from Barranco, depending on traffic.
 
 Practical points:
 
 - **Tickets**: buy them at the entrance or through the museum's official website. The current price is posted there.
-- **Hours**: right now it opens 9am–7pm, Monday through Sunday. Museum hours change with holidays and seasons, so confirm on the official site before you go.
+- **Hours**: the museum opens daily from 9am to 7pm. On December 24, 25 and 31 and January 1, it closes at 6pm.
 - **Timing**: you have no crowd forecast to plan around, but arriving close to opening usually puts you ahead of the tour groups that come in from Miraflores later in the morning.
 - **Language**: staff at the front desk are used to international visitors. A "buenos días" at the counter is still the normal courtesy.
 

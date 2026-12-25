@@ -56,14 +56,14 @@ faq:
     a: No, the iconic pink wall is visible and photographable for free from the public street; you only pay to enter the interior and climb up to the windows.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-08'
+updatedDate: '2026-12-25'
 ---
 
 ## Why go
 
 You've seen the photo a hundred times (the salmon-pink lattice wall rising five stories above a pink city street, punctured by 953 tiny windows), but nothing quite prepares you for standing beneath it at street level. The scale is bigger than it looks in pictures, and the detail is finer: each *jharokha* window is edged in white trim, and the whole facade curves gently, built in the shape of Krishna's crown.
 
-It was constructed in 1799 by Maharaja Sawai Pratap Singh, not as a palace to live in but as a screen: the *purdah*-observing royal women could watch processions, festivals, and the ordinary chaos of the bazaar below without ever being seen from the street. That single, specific purpose is what makes the building worth understanding before you go, because the "palace" itself is startlingly thin, really just a wall, one room deep in most places.
+Maharaja Sawai Pratap Singh had it built in 1799 as a summer retreat for himself and his family. Behind the latticework, the *purdah*-observing royal women could watch processions, festivals, and the ordinary chaos of the bazaar below without ever being seen from the street. The same openings let cool air circulate through the palace, whose upper floors are surprisingly narrow.
 
 ## Getting there
 

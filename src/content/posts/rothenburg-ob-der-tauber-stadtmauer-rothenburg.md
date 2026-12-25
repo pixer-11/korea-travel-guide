@@ -64,12 +64,7 @@ place:
 tags:
   - rothenburg ob der tauber
   - top attraction
-quickAnswer: >-
-  The Stadtmauer Rothenburg is the medieval town wall around Rothenburg ob der
-  Tauber. You can walk long stretches of its covered wooden walkway for free at
-  any hour, and the easiest way up is beside the Rödertor on Röderschütt. Go on
-  a weekend between 9am and 12pm, when it is quietest, and avoid 2pm to 10pm,
-  when it is busiest.
+quickAnswer: The Stadtmauer Rothenburg is the medieval town wall around Rothenburg ob der Tauber. You can walk long stretches of its covered walkway for free at any hour, and the easiest way up is beside the Rödertor on Röderschütt. Go on a weekend between 9am and 12pm, when it is quietest, and avoid 2pm to 10pm, when it is busiest.
 faq:
   - q: When is the quietest time to walk the Stadtmauer Rothenburg?
     a: >-
@@ -97,12 +92,12 @@ faq:
       pushchairs.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-12'
+updatedDate: '2026-12-25'
 ---
 
 ## A roof over your head, a town at your feet
 
-The wall walk is a corridor in the sky. A timber roof shelters a narrow plank walkway, and the stone parapet on your outer side is broken by arrow slits. On the inner side, the steep red-tiled roofs and half-timbered gables of Rothenburg ob der Tauber sit close enough to read the window boxes.
+The wall walk is a corridor in the sky. A timber roof shelters a narrow walkway with stone and wooden sections, and the stone parapet on your outer side is broken by arrow slits. On the inner side, the steep red-tiled roofs and half-timbered gables of Rothenburg ob der Tauber sit close enough to read the window boxes.
 
 Rothenburg's fortifications date largely from the 13th to 16th centuries. Their survival is the reason the town looks the way it does. Down in the lanes you are one face in the crowd. Up here, a single file of walkers spreads people out, and the wall often feels like the quietest way to see the old town.
 
@@ -122,7 +117,7 @@ The wall is open 24 hours, every day. The stairs are steep stone or wooden fligh
 
 ## The route around the ramparts
 
-The covered walk runs most of the way around the town. One clear gap is the western edge above the Tauber valley, where the cliff did the defending. From the Rödertor, most people head south, and a relaxed walk to the Spitalbastei takes around an hour with stops.
+About 2.2 kilometres of the circuit follow the covered wall walk. One clear gap is the western edge above the Tauber valley, where the cliff did the defending. From the Rödertor, most people head south, and a relaxed walk to the Spitalbastei takes around an hour with stops.
 
 What you pass on the way:
 
@@ -131,17 +126,17 @@ What you pass on the way:
 - **Spitalbastei**, a multi-level bastion with gun ports and its own courtyards
 - Short drops back to street level near the Plönlein, the tilted little square with the yellow half-timbered house
 
-The beams are low in places, so tall walkers will be ducking often. Two people can only just pass each other on the planks, so step into a gap to let others by.
+The beams are low in places, so tall walkers will be ducking often. Two people can only just pass each other on the walkway, so step into a gap to let others by.
 
 ## Names in the stone
 
 Look down at the parapet as you walk. Hundreds of small stone plaques carry names, towns and countries. Some honour families and companies, and some come from as far away as the United States and Japan.
 
-They date from the rebuilding after March 1945, when an air raid destroyed a large part of the eastern old town and a long section of wall. Donors around the world paid for the reconstruction by the metre, and the plaques record who paid for each stretch. The repair is easy to spot once you know to look: the stone is lighter, and the names cluster thickly along the eastern side near the Rödertor.
+The tradition goes back to the rebuilding after March 1945, when an air raid destroyed much of the eastern old town and a long section of wall. Donors around the world helped fund reconstruction by the metre. New plaques also honour people who contribute to the wall’s upkeep today. The repair is easy to spot once you know to look: the stone is lighter, and the names cluster thickly along the eastern side near the Rödertor.
 
 ## Beating the day-trippers up on the wall
 
-Timing matters more here than almost anywhere in town. Rothenburg fills up when the coach groups arrive. On weekends, the wall is quietest **between 9am and 12pm**, so start at the Rödertor straight after breakfast. Try not to arrive **between 2pm and 10pm** on a weekend: that is when it is busiest, and the narrow planks stop moving freely.
+Timing matters more here than almost anywhere in town. Rothenburg fills up when the coach groups arrive. On weekends, the wall is quietest **between 9am and 12pm**, so start at the Rödertor straight after breakfast. Try not to arrive **between 2pm and 10pm** on a weekend: that is when it is busiest, and foot traffic slows on the narrow walkway.
 
 A few habits help:
 

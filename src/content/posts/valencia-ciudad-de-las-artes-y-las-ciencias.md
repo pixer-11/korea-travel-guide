@@ -25,11 +25,10 @@ gallery:
 place:
   id: ChIJgUOb0elIYA0RlPjrpQdE62I
   name: Ciudad de las Artes y las Ciencias
-  address: 'Quatre Carreres, 46013 València, Valencia, Spain'
+  address: Quatre Carreres, 46013 València, Valencia, Spain
   rating: 4.7
   userRatingsTotal: 157487
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=7127865634883106964&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=7127865634883106964&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 39.454875099999995
   lng: -0.3504904
@@ -46,14 +45,7 @@ place:
       - 18
     venueId: ven_49323645645170726a506c52304159496c6530624f55674a496843
   phone: +34 961 97 46 86
-  openingHours:
-    - 'Monday: 10:00 AM – 7:00 PM'
-    - 'Tuesday: 10:00 AM – 7:00 PM'
-    - 'Wednesday: 10:00 AM – 7:00 PM'
-    - 'Thursday: 10:00 AM – 7:00 PM'
-    - 'Friday: 10:00 AM – 7:00 PM'
-    - 'Saturday: 10:00 AM – 7:00 PM'
-    - 'Sunday: 10:00 AM – 7:00 PM'
+  hoursOmitted: Each venue keeps its own seasonal schedule, so one set of hours for the whole complex would mislead
 tags:
   - valencia
   - City of Arts and Sciences
@@ -68,9 +60,9 @@ quickAnswer: >-
   fierce sun on the white concrete.
 faq:
   - q: How do I get to the Ciudad de las Artes y las Ciencias without a car?
-    a: Take Metro Line 9 to Alameda or Jesús station, then walk 10–15 minutes through the Turia Gardens park; buses 35 and 95 also serve the area.
+    a: Take tram Line 10 to Ciutat Arts i Ciències - Justícia or Oceanogràfic; buses 35 and 95 also serve the area.
   - q: Do I need to book tickets in advance?
-    a: Yes, especially for L'Oceanogràfic and the Hemisfèric/Museu de les Ciències — booking online avoids queues and combined multi-attraction tickets are often cheaper than separate entries.
+    a: Advance booking is recommended, especially for L'Oceanogràfic and the Hemisfèric. Buying online saves time at the ticket office, and combined tickets often cost less than separate entries.
   - q: How much time should I plan for a visit?
     a: Allow 2–3 hours to walk the grounds and photograph the buildings for free; add a half day if you're touring the aquarium and science museum as well.
   - q: Is the site worth visiting even without paying for the attractions inside?
@@ -79,12 +71,12 @@ faq:
     a: Early morning or late afternoon are best to avoid heat and crowds, and spring or early autumn offer milder weather than the peak summer months; the complex is also lit up attractively at night.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-17'
+updatedDate: '2026-12-25'
 ---
 
 ## Why go
 
-Few cityscapes look like this. The Ciudad de las Artes y las Ciencias (City of Arts and Sciences) is a cluster of gleaming white, shell-like structures designed largely by Valencia-born architect Santiago Calatrava, built along a 2-kilometer stretch of the old Turia riverbed that was rerouted after a catastrophic 1957 flood and turned into a public park. The complex opened in stages between 1998 and 2005 and has become Valencia's defining landmark, rated 4.7 stars across nearly 154,000 reviews.
+Few cityscapes look like this. The Ciudad de las Artes y las Ciencias (City of Arts and Sciences) is a cluster of gleaming white, shell-like structures designed largely by Valencia-born architect Santiago Calatrava, built along a 2-kilometer stretch of the old Turia riverbed that was rerouted after a catastrophic 1957 flood and turned into a public park. The complex opened in stages beginning in 1998, with the Àgora added in 2009, and has become Valencia's defining landmark, rated 4.7 stars across nearly 154,000 reviews.
 
 Even visitors who skip every ticketed attraction still walk away impressed simply from strolling among the buildings, reflecting pools, and sculptural bridges.
 
@@ -94,14 +86,14 @@ The complex is made up of distinct buildings, and it helps to know what each one
 
 - **L'Hemisfèric** – the "eye" building, with a huge concave eyelid-like structure housing an IMAX cinema, planetarium, and digital projection dome. It's the oldest part of the complex, opened in 1998.
 - **Museu de les Ciències Príncipe Felipe** – an interactive science museum shaped like a giant fish skeleton, aimed at families, with hands-on exhibits on genetics, physics, and space.
-- **L'Oceanogràfic** – the largest aquarium in Europe, designed by Félix Candela, organized around marine ecosystems (Arctic, tropical, Mediterranean, Red Sea) with a beluga and dolphin section and an underwater tunnel restaurant. This is the complex's biggest single draw and usually needs a separate, timed ticket.
-- **L'Àgora** – a multipurpose oval-domed venue used for concerts, exhibitions, and the Valencia Open tennis tournament.
+- **L'Oceanogràfic** – one of Europe's largest aquariums, designed by Félix Candela, organized around marine ecosystems (Arctic, tropical, Mediterranean, Red Sea) with a beluga and dolphin section and a restaurant surrounded by a circular aquarium. This is the complex's biggest single draw and usually needs a separate, timed ticket.
+- **L'Àgora** – the former Valencia Open tennis venue, now home to CaixaForum València and its exhibitions and cultural events.
 - **Umbracle** – a landscaped walkway/garden with native and Mediterranean plant species, free to walk through, offering good vantage points for photos of the whole site.
 - **Palau de les Arts Reina Sofía** – the opera house and performing arts venue at the western end, distinctive for its helmet-like roof.
 
 ## Getting there
 
-The complex sits in the Quatre Carreres district at the eastern end of the Turia Gardens (Jardí del Túria), roughly 4 km from Valencia's old town. The most convenient public transport is **Metro Line 9**, alighting at **Alameda** or **Jesús** station and walking about 10–15 minutes along the riverbed park. Bus lines 35 and 95 also stop nearby, and the EMT bike-share system has docking stations right along the park path.
+The complex sits in the Quatre Carreres district at the eastern end of the Turia Gardens (Jardí del Túria), roughly 4 km from Valencia's old town. The most convenient option is **tram Line 10** from Alacant, with stops at **Ciutat Arts i Ciències - Justícia** and **Oceanogràfic**. Bus lines 35 and 95 also stop nearby, and the Valenbisi bike-share system has docking stations right along the park path.
 
 Driving is possible but parking near the buildings fills quickly on weekends; there are paid underground lots close to the Oceanogràfic entrance.
 
@@ -113,6 +105,6 @@ Spring (April–June) and early autumn (September–October) bring milder temper
 
 ## Tips for visiting
 
-Buy tickets for L'Oceanogràfic and the Hemisfèric/Museu de les Ciències online in advance, combined tickets covering multiple attractions are usually available and can save money versus paying separately, though exact pricing should be confirmed on the official website since it changes seasonally. Wear sunglasses and a hat; the light bouncing off the white trencadís-tiled surfaces is intense. Bring swimwear if visiting in warm months, as there's a small artificial beach area near the Oceanogràfic entrance.
+Buy tickets for L'Oceanogràfic and the Hemisfèric/Museu de les Ciències online in advance, combined tickets covering multiple attractions are usually available and can save money versus paying separately, though exact pricing should be confirmed on the official website since it changes seasonally. Wear sunglasses and a hat; the light bouncing off the white trencadís-tiled surfaces is intense. Even in summer, wear regular clothes to the Oceanogràfic. You can't enter in swimwear or swim in the lakes.
 
 After visiting, the beach district of Malvarrosa and the historic center are both reachable within 15–20 minutes by tram or taxi, making the City of Arts and Sciences an easy add-on to either a beach day or a city-center itinerary.

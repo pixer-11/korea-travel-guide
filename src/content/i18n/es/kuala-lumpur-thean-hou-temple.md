@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kuala-lumpur-thean-hou-temple
-srcHash: '1c936a282543'
+srcHash: '4e94f30150f0'
 title: 'Templo Thean Hou: guía de viaje de Kuala Lumpur (4,6★)'
 description: 'El templo Thean Hou es un templo budista-taoísta de seis niveles situado en Robson Heights, abierto todos los días de 8:00 a 20:00. Conviene visitarlo entre semana o justo a las 8:00 los fines de semana, antes de que llegue la ola de visitantes de 10:00 a 20:00. 4,6★ (17.420 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El templo Thean Hou es un templo budista-taoísta de seis niveles situado en Robson Heights, abierto todos los días de 8:00 a 20:00. Conviene visitarlo entre semana o justo a las 8:00 los fines de semana, antes de que llegue la ola de visitantes de 10:00 a 20:00. Calcule entre 45 y 90 minutos para recorrer el salón de oraciones, las terrazas y disfrutar de las vistas de la ciudad. La entrada es gratuita, aunque se esperan pequeños donativos en los altares.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
     a: 'Entre semana el ambiente se mantiene bastante tranquilo desde las 8:00 hasta las 19:00. Los fines de semana la cosa cambia: conviene ir justo a las 8:00, ya que a partir de las 10:00 la afluencia crece rápido y se mantiene alta hasta el cierre, a las 20:00.'
   - q: ¿Cómo llegar al templo Thean Hou sin coche?
-    a: Tome la red ferroviaria hasta la estación de Awan Besar o Bukit Jalil y luego complete el trayecto cuesta arriba en un breve viaje en Grab o taxi. El tramo final es empinado y no se puede recorrer a pie.
+    a: Tome el tren hasta KL Sentral o Bangsar y suba la colina en Grab o taxi. El tramo final es empinado, aunque se puede recorrer a pie.
   - q: ¿Cuánto tiempo conviene dedicarle a la visita?
     a: Con unos 45 minutos se cubre lo esencial; si quiere sentarse en los jardines junto al estanque de las tortugas y disfrutar de las vistas del horizonte, calcule hasta 90 minutos.
   - q: ¿Qué ropa hay que llevar?
@@ -30,9 +30,9 @@ Inaugurado en 1989, la comunidad hainanesa lo construyó como homenaje a Thean H
 
 Dentro del salón principal de oraciones hay tres altares uno junto a otro, cada uno envuelto en el humo del incienso que asciende en volutas hacia las vigas talladas.
 
-El altar central rinde homenaje a la propia Thean Hou; los otros dos están dedicados conjuntamente a Guanyin, la diosa de la misericordia, y a Guan Di, dios de la guerra y de la literatura. Todas las superficies cercanas están decoradas con dragones tallados, celosías doradas y paneles pintados con escenas del folclore local.
+El altar central está dedicado a Thean Hou y los dos laterales a Guanyin, diosa de la misericordia, y a Shui Wei Sheng Niang, protectora de las riberas. Todas las superficies cercanas están decoradas con dragones tallados, celosías doradas y paneles pintados con escenas del folclore local.
 
-En el exterior, las terrazas se abren a una amplia vista sobre el horizonte del sur de Kuala Lumpur, y un pequeño estanque de tortugas junto a un jardín ofrece un lugar donde sentarse que no sea una escalera. En las mañanas despejadas, desde la terraza superior se distinguen incluso las Torres Petronas.
+En el exterior, las terrazas ofrecen una amplia panorámica del centro de Kuala Lumpur, y un pequeño estanque de tortugas junto a un jardín ofrece un lugar donde sentarse que no sea una escalera. En las mañanas despejadas, desde la terraza superior se distinguen incluso las Torres Petronas.
 
 - Salón principal de oraciones con tres altares
 - Tejado escalonado de seis niveles con faroles en los aleros
@@ -42,9 +42,9 @@ En el exterior, las terrazas se abren a una amplia vista sobre el horizonte del 
 
 ## Cómo llegar
 
-El templo se encuentra al sur del centro de la ciudad, más cerca de Bukit Jalil que del habitual conjunto de KLCC y Bukit Bintang.
+El templo se encuentra al suroeste del centro de la ciudad, cerca del centro comercial Mid Valley Megamall y del barrio de Brickfields.
 
-La opción más sencilla es tomar un Grab o un taxi con taxímetro, ya que el tramo a pie cuesta arriba desde la vía principal más cercana es empinado y carece de acera adecuada en gran parte del recorrido. Si prefiere el tren, las estaciones más cercanas son Awan Besar o Bukit Jalil, dentro de la red ferroviaria de Kuala Lumpur; desde allí hay que completar el trayecto con un breve taxi cuesta arriba, ya que no resulta realmente caminable dado el desnivel.
+La opción más sencilla es tomar un Grab o un taxi con taxímetro, ya que el tramo a pie cuesta arriba desde la vía principal más cercana es empinado y carece de acera adecuada en gran parte del recorrido. Si prefiere el tren, baje en Bangsar, Mid Valley o KL Sentral y tome un taxi hasta el templo. También puede subir a pie, aunque con el calor la cuesta se hace pesada.
 
 Calcule entre 20 y 30 minutos de trayecto desde el centro de Kuala Lumpur, según el tráfico, y confirme con el conductor que conoce Persiaran Endah, Taman Persiaran Desa, ya que el templo no siempre está bien señalizado desde la vía principal de abajo.
 
@@ -68,7 +68,7 @@ Busque un día entre semana o, si esa es su única opción, la franja de 8:00 a 
 - Los pequeños donativos junto a los altares son habituales, aunque no obligatorios; sirven monedas o billetes pequeños
 - La fotografía suele estar permitida en el exterior y en el salón principal, pero conviene ser discreto justo delante de los fieles
 
-El error más habitual de los visitantes es limitarse a la terraza superior y saltarse el salón de la planta baja, los jardines y el estanque: el templo merece un recorrido completo y pausado, no solo una foto rápida desde arriba.
+El error más habitual de los visitantes es limitarse a la terraza superior y pasar por alto los puestos de recuerdos de la planta baja, los jardines y el estanque: el templo merece un recorrido completo y pausado, no solo una foto rápida desde arriba.
 
 ## Alrededores y datos prácticos
 

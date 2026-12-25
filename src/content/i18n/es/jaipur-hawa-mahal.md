@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: jaipur-hawa-mahal
-srcHash: 'a7fbbaaf63a9'
+srcHash: 'f0f7ebc3b986'
 title: 'Hawa Mahal: guía de viaje de Jaipur'
 description: El Hawa Mahal es la fachada rosa de cinco pisos con forma de panal que se alza en Badi Choupad, en la Ciudad Vieja de Jaipur. Conviene llegar justo a la apertura (9 de la mañana) o en la última hora antes del cierre para evitar a los grupos de autobuses turísticos, y calcular entre 45 minutos y una hora para la visita interior.
 quickAnswer: El Hawa Mahal es la fachada rosa de cinco pisos con forma de panal que se alza en Badi Choupad, en la Ciudad Vieja de Jaipur. Conviene llegar justo a la apertura (9 de la mañana) o en la última hora antes del cierre para evitar a los grupos de autobuses turísticos, y calcular entre 45 minutos y una hora para la visita interior. La entrada se encuentra en la parte trasera, por Tripolia Bazaar Road, y no a través del famoso muro que da a la calle, así que no pierda tiempo buscando una puerta en esa fachada tan fotografiada.
@@ -22,7 +22,7 @@ faq:
 
 Habrá visto la foto un centenar de veces: el muro de celosía rosa salmón que se eleva cinco pisos sobre una calle rosada de la ciudad, perforado por 953 ventanitas. Sin embargo, nada prepara del todo para el momento de quedar de pie bajo esa fachada, a pie de calle. La escala es mayor de lo que sugieren las fotografías, y el detalle es más fino: cada ventana *jharokha* está bordeada en blanco, y el conjunto de la fachada se curva suavemente, ya que fue construida con la forma de la corona de Krishna.
 
-La mandó construir en 1799 el maharajá Sawai Pratap Singh, no como un palacio para habitar, sino como una pantalla: desde allí, las mujeres reales sometidas al *purdah* podían observar procesiones, festividades y el bullicio cotidiano del bazar de abajo sin ser vistas jamás desde la calle. Precisamente ese propósito, tan concreto, es lo que vale la pena entender antes de ir, porque el "palacio" en sí resulta sorprendentemente delgado: en la mayor parte de su extensión no es más que un muro de una sola habitación de fondo.
+El maharajá Sawai Pratap Singh mandó construir el palacio en 1799 como residencia de verano para él y su familia. Desde detrás de las celosías, las mujeres reales sometidas al *purdah* podían observar procesiones, festividades y el bullicio cotidiano del bazar de abajo sin ser vistas jamás desde la calle. Las mismas celosías dejaban circular el aire fresco por el palacio, cuyas plantas superiores tienen sorprendentemente poco fondo.
 
 ## Cómo llegar
 

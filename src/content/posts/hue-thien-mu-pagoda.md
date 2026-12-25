@@ -93,7 +93,7 @@ faq:
       since this can change.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-12'
+updatedDate: '2026-12-25'
 ---
 Seven tiled roofs stack above the treeline as you approach from the river road, each tier smaller than the one below it, the whole tower the color of old brick left in the sun. This is the Phuoc Duyen tower, and it's what every photo of Hue's skyline is quietly borrowing from. The pagoda behind it dates to 1601, making it one of the oldest religious structures in the city, and monks still live and study on the grounds today.
 
@@ -101,24 +101,24 @@ Seven tiled roofs stack above the treeline as you approach from the river road, 
 
 The pagoda sits in Kim Long ward, on the north bank of the Perfume River, roughly 4-5km upstream from Hue's Imperial City. Most visitors arrive one of two ways: a short taxi or motorbike ride along Kim Long street, or a dragon boat from the docks near Trang Tien Bridge.
 
-The boat trip takes about 30-40 minutes downstream and is the more atmospheric option, gliding past fishing rafts and riverside gardens before the tower comes into view. Many boat operators combine it with stops at the royal tombs further south, so ask before booking if you want the pagoda on its own or as part of a half-day river loop.
+The boat trip takes about 30-40 minutes upstream and is the more atmospheric option, gliding past fishing rafts and riverside gardens before the tower comes into view. Many boat operators combine it with stops at the royal tombs further south, so ask before booking if you want the pagoda on its own or as part of a half-day river loop.
 
 ## What's actually on the grounds
 
-Past the tower, a triple gate opens onto a courtyard with a large stone stele set on the back of a marble turtle, a common Buddhist symbol of longevity. Beyond that sits the main sanctuary, still an active place of worship, with a laughing Buddha statue near the entrance and quieter halls further back.
+Near the tower, before the triple gate, a large stone stele rests on the back of a stone turtle, a Buddhist symbol of longevity. Beyond the gate sits the main sanctuary, still an active place of worship, with a laughing Buddha statue near the entrance and quieter halls further back.
 
-Walk further into the grounds and you'll find:
+Around the grounds you'll find:
 
-- The bell tower, housing a large bronze bell said to be audible for miles along the river
+- The pavilion beside the tower, housing a large bronze bell said to be audible for miles along the river
 - Manicured pine and frangipani gardens that monks tend daily
 - Monks' living quarters, generally off-limits to visitors but visible from a respectful distance
-- A small parking area at the back where the site's most talked-about relic sits
+- A small tiled-roof garage behind the sanctuary where a historic car is displayed
 
 ## The blue Austin behind the sanctuary
 
-Walk around to the rear courtyard and you'll come across a pale blue 1961 Austin car, kept under a simple shelter. This is the car that carried the monk Thich Quang Duc to Saigon in 1963, where he performed the self-immolation that became one of the defining images of the Vietnam War era protests against religious persecution.
+Walk around to the rear courtyard and you'll come across a pale blue Austin A95 Westminster, on display in a tiled-roof garage. This is the car that carried the monk Thich Quang Duc through Saigon in 1963 to the intersection where he performed the self-immolation that became one of the defining images of the Vietnam War era protests against religious persecution.
 
-It's a jarring, quiet corner of the site: no crowds gather around it the way they do at the tower out front, and there's little signage beyond a basic plaque. Take a few minutes here anyway. It's the part of Thien Mu that turns the visit from scenic to genuinely historical.
+Outside the garage, photographs and panels in Vietnamese and English tell the story of the monk's life and his protest. Take a few minutes to look through them. It's the part of Thien Mu that turns the visit from scenic to genuinely historical.
 
 ## Reading the grounds without a guide
 
@@ -140,6 +140,6 @@ There's no ticket booth and no entrance fee at time of writing, though this is t
 
 ## Nearby to combine with your visit
 
-Thien Mu pairs naturally with a river-based itinerary. Boat tours from the city center often bundle it with the tomb of Minh Mang or Tu Duc further downstream, both worth the extra hour if you have a half day free.
+Thien Mu pairs naturally with a river-based itinerary. Some tours from central Hue combine the boat ride with a visit to the tomb of Minh Mang or Tu Duc, often continuing by road. Allow half a day for a combined tour.
 
 Back on land, Kim Long ward itself has a handful of old garden houses and small local eateries along the main road, a quieter alternative to central Hue if you want lunch somewhere without a tour bus parked outside.

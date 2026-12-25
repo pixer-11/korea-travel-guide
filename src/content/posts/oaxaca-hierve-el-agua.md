@@ -21,7 +21,7 @@ gallery:
 place:
   id: ChIJ45FElP7IwIUR_Y671emlmy0
   name: Hierve el Agua
-  address: Hierve el Agua, 70477 Oaxaca de Juárez, Oax., Mexico
+  address: Hierve el Agua, San Isidro Roaguía, San Lorenzo Albarradas, Oaxaca, Mexico
   rating: 4.6
   userRatingsTotal: 23785
   googleMapsUrl: https://maps.google.com/?cid=3286402776828710653&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
@@ -54,7 +54,7 @@ faq:
     a: It's usually paired with the Mitla ruins, the Árbol del Tule, the rug-weaving village of Teotitlán del Valle and the mezcal distilleries around Santiago Matatlán, all on or near Highway 190.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-14'
+updatedDate: '2026-12-25'
 ---
 
 ## Water that turned to stone
@@ -81,7 +81,7 @@ Most visitors come on a day tour from Oaxaca city. A typical tour also stops at 
 
 ## Paying the ejido and beating the vans
 
-Local communities run the site and charge at checkpoints on the access road, and sometimes again at the entrance. Pay in cash pesos and keep small notes ready. The amount is set by the community and posted at the booths, not online. Disputes between communities have closed the site before, so check its current status with your hotel or tour office before you go.
+Local communities run the site. On the usual route from Mitla, expect a road toll and a separate admission charge at the entrance. Pay in cash pesos and keep small notes ready. The amount is set by the community and posted at the booths, not online. Disputes between communities have closed the site before, so check its current status with your hotel or tour office before you go.
 
 Tour vans usually leave Oaxaca city mid-morning, so they arrive around midday. With your own transport, aim to be there soon after the 7:00 AM opening. You get the pools before the groups and the light before it turns harsh. The gates close at 6:00 PM every day, and the mountain road is better done in daylight.
 

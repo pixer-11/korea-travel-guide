@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: milan-galleria-vittorio-emanuele-ii
-srcHash: '7e5e71d7f1f5'
+srcHash: '8b363641a2fb'
 title: 'Galleria Vittorio Emanuele II: Guía de viaje de Milán (4,7★)'
 description: 'La Galleria Vittorio Emanuele II es la gran galería milanesa del siglo XIX con techo de cristal que une la Piazza del Duomo con la Piazza della Scala: entrada gratuita, abierta 24 horas, y mejor vista entre las 7 y las 9 de la mañana, antes de que lleguen los grupos turísticos y los compradores. 4,7★ (117.804 reseñas). Qué dicen los visitantes, horarios y consejos.'
 quickAnswer: 'La Galleria Vittorio Emanuele II es la gran galería milanesa del siglo XIX con techo de cristal que une la Piazza del Duomo con la Piazza della Scala: entrada gratuita, abierta 24 horas, y mejor vista entre las 7 y las 9 de la mañana, antes de que lleguen los grupos turísticos y los compradores. Vale la pena ir por los suelos de mosaico, el techo de hierro y cristal, y un café en Camparino, no para ir de compras a buen precio. Calcula entre 20 y 30 minutos para mirar hacia arriba y alrededor, más si lo combinas con el Duomo, justo al lado.'
@@ -26,15 +26,15 @@ Esta es la Galleria Vittorio Emanuele II, construida entre las décadas de 1860 
 
 ## Qué verás en realidad
 
-Los mosaicos del suelo son el detalle que todo el mundo fotografía, especialmente el toro de Turín: la tradición dice que girar tres veces sobre el talón encima de la parte más "sensible" del toro trae buena suerte, y se puede ver una zona del mármol algo desgastada donde un siglo de visitantes ha hecho exactamente eso. Por encima, la bóveda de hierro y cristal (restaurada más de una vez, incluso tras los daños de los bombardeos de la Segunda Guerra Mundial) deja pasar una luz difusa hacia las cuatro alas que se abren hacia el Duomo, el teatro de ópera La Scala, Via Dante y Corso Vittorio Emanuele.
+Los mosaicos del suelo son el detalle que todo el mundo fotografía, especialmente el toro de Turín: la tradición dice que girar tres veces sobre el talón encima de la parte más "sensible" del toro trae buena suerte, y la costumbre desgasta tanto el mármol que en junio de 2026 se restauró el mosaico. Por encima, la bóveda de hierro y cristal (restaurada más de una vez, incluso tras los daños de los bombardeos de la Segunda Guerra Mundial) deja pasar una luz difusa hacia las cuatro alas que se abren hacia el Duomo, el teatro de ópera La Scala, Via Silvio Pellico y Via Ugo Foscolo.
 
-En la planta baja se alinean boutiques de lujo, pero conviene mirar hacia arriba, hacia las enjutas con frescos y las figuras alegóricas que representan el Arte, la Industria, la Ciencia y la Agricultura: la Galleria se concibió como un monumento a una Italia recién unificada, no como una simple calle comercial.
+En la planta baja se alinean boutiques de lujo, pero levanta la vista en los extremos de los brazos cortos para ver los mosaicos que representan el Arte, la Industria, la Ciencia y la Agricultura: la Galleria se concibió como un monumento a una Italia recién unificada, no como una simple calle comercial.
 
 ## Comer y beber aquí
 
-Camparino in Galleria, en el extremo cercano al Duomo, es el histórico bar donde nació el propio Campari, todo espejos y herrajes de latón estilo Art Nouveau: un café o un aperitivo aquí cuesta más que en otras partes de Milán, pero lo que se paga es tanto el entorno como la bebida. Savini, un restaurante milanés de la vieja escuela, ocupa un rincón de la Galleria desde hace más de un siglo.
+Camparino in Galleria, en el extremo cercano al Duomo, es el histórico bar que abrió Davide Campari en 1915, todo espejos y herrajes de latón estilo Art Nouveau: un café o un aperitivo aquí cuesta más que en otras partes de Milán, pero lo que se paga es tanto el entorno como la bebida. Savini, un restaurante milanés de la vieja escuela, ocupa un rincón de la Galleria desde hace más de un siglo.
 
-También hay heladerías y un McDonald's (alojado, no sin polémica, en un espacio catalogado como patrimonio), así que la Galleria abarca todo el espectro, desde la trampa turística hasta la auténtica institución milanesa: elige con criterio.
+También hay heladerías. Encontrarás desde locales pensados para turistas hasta auténticas instituciones milanesas, así que elige con criterio.
 
 ## Cómo llegar
 

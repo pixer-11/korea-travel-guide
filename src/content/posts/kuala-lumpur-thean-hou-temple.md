@@ -79,14 +79,14 @@ faq:
   - q: What's the quietest time to visit?
     a: Weekdays stay fairly calm from 8am right through to 7pm. On weekends, go right at 8am. Crowds build fast after 10am and stay heavy until the 8pm closing time.
   - q: How do I get to Thean Hou Temple without a car?
-    a: Take the rail network to Awan Besar or Bukit Jalil station, then a short Grab or taxi ride up the hill. The final approach is steep and not walkable.
+    a: Take the train to KL Sentral or Bangsar, then take a Grab or taxi up the hill. You can walk the final stretch, but it's steep.
   - q: How long should I spend there?
     a: About 45 minutes covers the highlights; allow up to 90 minutes if you want to sit in the gardens by the turtle pond and enjoy the skyline view.
   - q: What should I wear?
     a: Modest clothing covering shoulders and knees, since it's an active place of worship, and remove hats before entering the main prayer hall.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-12'
+updatedDate: '2026-12-25'
 ---
 ## First impression
 
@@ -100,9 +100,9 @@ Opened in 1989, it was built by the Hainanese community as a dedication to Thean
 
 Inside the main prayer hall, three altars sit side by side, each thick with incense smoke that curls up toward carved beams.
 
-The central altar honours Thean Hou herself; the others are shared with Guanyin, the goddess of mercy, and Guan Di, a god of war and literature. Every surface nearby is worked with dragon carvings, gilded lattice screens and painted panels of folklore scenes.
+The central altar honours Thean Hou. The two flanking altars are dedicated to Guanyin, the goddess of mercy, and Shui Wei Sheng Niang, the goddess of the waterfront. Every surface nearby is worked with dragon carvings, gilded lattice screens and painted panels of folklore scenes.
 
-Outside, the terraces open onto a wide view over KL's southern skyline, and a small turtle pond and garden give you somewhere to sit that isn't a stairwell. On clear mornings you can pick out the Petronas Towers from the upper deck.
+Outside, the terraces offer sweeping views towards central Kuala Lumpur, and a small turtle pond and garden give you somewhere to sit that isn't a stairwell. On clear mornings you can pick out the Petronas Towers from the upper deck.
 
 - Main prayer hall with three altars
 - Six-tiered roofline with lantern-lined eaves
@@ -112,9 +112,9 @@ Outside, the terraces open onto a wide view over KL's southern skyline, and a sm
 
 ## Getting there
 
-The temple sits south of the city centre, closer to Bukit Jalil than the usual KLCC/Bukit Bintang cluster.
+The temple sits southwest of the city centre, near Mid Valley Megamall and Brickfields.
 
-Grab or a metered taxi is the most straightforward option, since the walk uphill from the nearest main road is steep and has no proper footpath for most of the way. If you're using rail, the closest stations are Awan Besar or Bukit Jalil on the KL rail network, followed by a short taxi ride up the hill. It's not realistically walkable with the elevation change.
+Grab or a metered taxi is the most straightforward option, since the walk uphill from the nearest main road is steep and has no proper footpath for most of the way. If you're coming by train, get off at Bangsar, Mid Valley or KL Sentral and take a taxi up the hill. You can walk up, but the climb is demanding in the heat.
 
 Budget 20–30 minutes travel time from central KL depending on traffic, and confirm your driver knows Persiaran Endah, Taman Persiaran Desa, since the temple isn't always well signed from the main road below.
 
@@ -138,7 +138,7 @@ Aim for a weekday, or the 8–9am slot on weekends if that's your only window, a
 - Small donations near the altars are customary but not obligatory, coins or small notes are fine
 - Photography is generally fine outdoors and in the main hall, but be discreet directly in front of worshippers
 
-The most common mistake visitors make is treating the upper terrace as the whole visit and skipping the ground-floor hall, gardens and pond, the temple rewards a slower, full loop rather than a quick photo stop at the top.
+The most common mistake visitors make is treating the upper terrace as the whole visit and skipping the ground-floor souvenir stalls, gardens and pond, the temple rewards a slower, full loop rather than a quick photo stop at the top.
 
 ## Nearby and practical notes
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: oaxaca-hierve-el-agua
-srcHash: '246bc6ed8997'
+srcHash: 'b3966a529b9c'
 title: 'Hierve el Agua: guía de viaje en Oaxaca (4.6★)'
 description: 'Al borde de un acantilado, a unos 70 km al este de la ciudad de Oaxaca y en los cerros que dominan Mitla, Hierve el Agua reúne una cascada petrificada y pozas minerales alimentadas por manantiales. 4.6★ (23,785 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: A unos 70 km al este de la ciudad de Oaxaca, en los cerros que dominan Mitla, Hierve el Agua reúne una cascada petrificada y varias pozas minerales alimentadas por manantiales, todo ello al borde de un acantilado. Abre todos los días de 7:00 AM a 6:00 PM. Como es un lugar muy concurrido, conviene llegar cerca de la hora de apertura, antes que las camionetas de tours procedentes de Oaxaca, y llevar pesos en efectivo para pagar en las casetas comunitarias de acceso.
@@ -42,7 +42,7 @@ La mayoría de los visitantes llega en un tour de un día desde la ciudad de Oax
 
 ## El pago al ejido y cómo adelantarse a las camionetas
 
-El sitio está gestionado por las comunidades locales, que cobran la entrada en varios puntos de control de la carretera de acceso y, en ocasiones, de nuevo en la entrada. Pague en pesos en efectivo y tenga a mano billetes pequeños. La comunidad fija la tarifa y la anuncia en las casetas, no en internet. Los conflictos entre comunidades han llegado a cerrar el sitio en el pasado, de modo que antes de ir conviene confirmar su situación con el hotel o la agencia de tours.
+Las comunidades locales gestionan el sitio. En la ruta habitual desde Mitla se paga un peaje en el camino y, por separado, la entrada al recinto. Pague en pesos en efectivo y tenga a mano billetes pequeños. La comunidad fija la tarifa y la anuncia en las casetas, no en internet. Los conflictos entre comunidades han llegado a cerrar el sitio en el pasado, de modo que antes de ir conviene confirmar su situación con el hotel o la agencia de tours.
 
 Las camionetas de los tours suelen salir de la ciudad de Oaxaca a media mañana y llegan hacia el mediodía. Si viaja por su cuenta, procure estar allí poco después de la apertura, a las 7:00 AM. Tendrá las pozas para usted antes que los grupos y disfrutará de una luz que aún no es dura. El acceso cierra todos los días a las 6:00 PM, y es preferible recorrer la carretera de montaña con luz de día.
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: rothenburg-ob-der-tauber-altstadt-rothenburg
-srcHash: '8746420ee5f2'
+srcHash: 'e5941da15b2c'
 title: 'Casco antiguo de Rothenburg: guía de viaje de Rothenburg ob der Tauber'
 description: 'El casco antiguo amurallado de Rothenburg ob der Tauber (Alemania) conserva su trazado medieval y se encuentra en la Ruta Romántica, en la región bávara de Franconia. Valoración de 4.8★ (112 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: El casco antiguo de Rothenburg ob der Tauber (Altstadt Rothenburg) es un recinto medieval amurallado de Alemania que se encuentra en la Ruta Romántica, en la región bávara de Franconia. Sus calles pueden recorrerse a cualquier hora del día o de la noche. Para disfrutar del Plönlein, la Marktplatz y el adarve cubierto de la muralla sin los grupos de excursionistas del mediodía, lo mejor es pasar allí la noche o llegar a primera hora de la mañana o al atardecer.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Se puede pasear por las murallas?
     a: Sí. El Wehrgang, un adarve cubierto, recorre la cara interior de la muralla, y se puede subir a él desde varias torres. Como en algunos tramos es estrecho, hay que estar dispuesto a apartarse para dejar pasar a otros paseantes.
   - q: ¿Qué hay cerca o qué especialidades conviene probar?
-    a: Pruebe un Schneeballen, el dulce típico, y una copa de Silvaner de Franconia. Apúntese a la ruta vespertina del Vigilante Nocturno, que sale de la Marktplatz, y visite el Museo del Crimen Medieval. En invierno, no se pierda el mercado navideño Reiterlesmarkt.
+    a: Pruebe un Schneeballen, el dulce típico, y una copa de Silvaner de Franconia. Apúntese a la ruta vespertina del Vigilante Nocturno, que sale de la Marktplatz, y visite el Museo del Crimen Medieval. En las semanas previas a Navidad, no se pierda el mercado navideño Reiterlesmarkt.
 ---
 
 ## Dentro del anillo de murallas
@@ -28,14 +28,14 @@ En el interior, entre casas de entramado de madera con hastiales empinados, se a
 
 Para conocer bien el casco antiguo conviene reservar un día completo o pasar una noche. Estos son los imprescindibles:
 
-- **Plönlein**: en la bifurcación de la calle se alza una estrecha casa amarilla de entramado de madera, con la torre Siebers por encima y la puerta de Kobolzell más abajo. Es el rincón más fotografiado de la ciudad.
+- **Plönlein**: en esta pequeña plaza donde se bifurca la calle hay una fuente y una casa amarilla de entramado de madera. Más arriba se ve la torre Siebers y más abajo, la puerta de Kobolzell. Es el rincón más fotografiado de la ciudad.
 - **Marktplatz y Rathaus**: el ayuntamiento presenta un lado gótico y otro renacentista. Desde lo alto de su torre se obtiene la panorámica más amplia sobre los tejados.
 - **Reloj de la Ratstrinkstube**: a determinadas horas, unas figuras representan el Meistertrunk en la ventana del hastial. Según esta leyenda, en 1631 un alcalde se bebió de un trago una enorme jarra de vino para evitar que el general Tilly saqueara la ciudad.
 - **St. Jakob**: esta iglesia gótica alberga el Retablo de la Santa Sangre, tallado por Tilman Riemenschneider.
 - **Burggarten**: ocupa el antiguo emplazamiento del castillo, en el extremo occidental, y ofrece vistas sobre el valle del Tauber.
 - **Museo del Crimen Medieval**: sus varias plantas reúnen máscaras de la vergüenza, instrumentos de castigo y la historia del derecho.
 
-En invierno, el mercado navideño Reiterlesmarkt llena la Marktplatz. Las panaderías de toda la ciudad venden Schneeballen, unas tiras de masa frita enrolladas en forma de bola y espolvoreadas con azúcar o chocolate.
+Desde finales de noviembre hasta el 23 de diciembre, el mercado navideño Reiterlesmarkt llena la Marktplatz. Las panaderías de toda la ciudad venden Schneeballen, unas tiras de masa que se moldean en forma de bola, se fríen y se cubren de azúcar o chocolate.
 
 ## Cómo llegar en tren o por carretera
 

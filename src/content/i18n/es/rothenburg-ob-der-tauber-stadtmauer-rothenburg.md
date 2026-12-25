@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: rothenburg-ob-der-tauber-stadtmauer-rothenburg
-srcHash: 'adf87e01ff6a'
+srcHash: '9f5aa2d9ffc9'
 title: 'Muralla de Rothenburg (Stadtmauer): guía de viaje de Rothenburg ob der Tauber'
 description: 'La muralla de Rothenburg (Stadtmauer) es el recinto medieval que rodea Rothenburg ob der Tauber. Valoración de 4.8★ (835 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: La muralla de Rothenburg (Stadtmauer) es el recinto medieval que rodea Rothenburg ob der Tauber. Su adarve de madera, cubierto por un tejado, puede recorrerse en largos tramos de forma gratuita y a cualquier hora. El acceso más sencillo está junto al Rödertor, en Röderschütt. Si va en fin de semana, la franja más tranquila es entre las 9am y las 12pm; conviene evitar la de 2pm a 10pm, que es cuando más gente hay.
+quickAnswer: La muralla de Rothenburg (Stadtmauer) es el recinto medieval que rodea Rothenburg ob der Tauber. Su adarve, cubierto por un tejado, puede recorrerse en largos tramos de forma gratuita y a cualquier hora. El acceso más sencillo está junto al Rödertor, en Röderschütt. Si va en fin de semana, la franja más tranquila es entre las 9am y las 12pm; conviene evitar la de 2pm a 10pm, que es cuando más gente hay.
 faq:
   - q: ¿Cuál es el momento más tranquilo para recorrer la muralla de Rothenburg?
     a: Los fines de semana, la mayor calma se da entre las 9am y las 12pm. La afluencia alcanza su punto máximo entre las 2pm y las 10pm, así que, si va un sábado o un domingo, suba por la mañana.
@@ -20,7 +20,7 @@ faq:
 
 ## Un tejado sobre la cabeza y la ciudad a sus pies
 
-Caminar por la muralla es como recorrer un pasillo suspendido en el aire. Un tejado de madera protege un estrecho entablado, y en el lado exterior se alza un parapeto de piedra salpicado de saeteras. Hacia dentro, los empinados tejados de teja roja y los hastiales de entramado de Rothenburg ob der Tauber quedan tan cerca que se distinguen hasta las jardineras de las ventanas.
+Caminar por la muralla es como recorrer un pasillo suspendido en el aire. Un tejado de madera protege un paso estrecho con tramos de piedra y de madera, y en el lado exterior se alza un parapeto de piedra salpicado de saeteras. Hacia dentro, los empinados tejados de teja roja y los hastiales de entramado de Rothenburg ob der Tauber quedan tan cerca que se distinguen hasta las jardineras de las ventanas.
 
 La mayor parte de las fortificaciones de Rothenburg se levantó entre los siglos XIII y XVI, y a su conservación debe la ciudad el aspecto que tiene hoy. Abajo, en las callejuelas, uno no es más que otro rostro entre la multitud. Arriba, en cambio, los paseantes avanzan en fila india y la gente se dispersa, por lo que la muralla suele ser la forma más tranquila de contemplar el casco antiguo.
 
@@ -40,7 +40,7 @@ La muralla permanece abierta las 24 horas, todos los días. Como se sube por emp
 
 ## El recorrido por las murallas
 
-El paseo cubierto rodea casi toda la ciudad. La interrupción más clara está en el borde occidental, sobre el valle del Tauber, donde el propio acantilado hacía las veces de defensa. Desde el Rödertor, la mayoría de la gente se dirige hacia el sur; llegar con calma hasta la Spitalbastei, haciendo paradas, lleva alrededor de una hora.
+Unos 2,2 km del recorrido alrededor de la ciudad discurren por el adarve cubierto. La interrupción más clara está en el borde occidental, sobre el valle del Tauber, donde el propio acantilado hacía las veces de defensa. Desde el Rödertor, la mayoría de la gente se dirige hacia el sur; llegar con calma hasta la Spitalbastei, haciendo paradas, lleva alrededor de una hora.
 
 Por el camino irá encontrando:
 
@@ -49,17 +49,17 @@ Por el camino irá encontrando:
 - **Spitalbastei**, un bastión de varios niveles con troneras y patios propios
 - Breves bajadas a la calle cerca del Plönlein, la pequeña plaza en pendiente con la casa amarilla de entramado
 
-En algunos puntos las vigas quedan bajas, así que quien sea alto tendrá que agacharse a menudo. Sobre el entablado apenas caben dos personas a la vez, de modo que, para ceder el paso, apártese a uno de los huecos.
+En algunos puntos las vigas quedan bajas, así que quien sea alto tendrá que agacharse a menudo. En el adarve apenas caben dos personas a la vez, de modo que, para ceder el paso, apártese a uno de los huecos.
 
 ## Nombres grabados en la piedra
 
 Mientras camina, fíjese en el parapeto. En él hay cientos de pequeñas placas de piedra con nombres de personas, ciudades y países. Algunas rinden homenaje a familias y empresas, y otras proceden de lugares tan lejanos como Estados Unidos y Japón.
 
-Todas ellas son fruto de la reconstrucción posterior a marzo de 1945, cuando un bombardeo aéreo arrasó buena parte del casco antiguo oriental y un largo tramo de la muralla. Donantes de todo el mundo costearon las obras por metros, y las placas recuerdan quién pagó cada tramo. Sabiendo qué buscar, la reparación salta a la vista: la piedra es más clara y los nombres se concentran en gran número en el lado este, cerca del Rödertor.
+La tradición se remonta a la reconstrucción posterior a marzo de 1945, cuando un bombardeo aéreo arrasó buena parte del casco antiguo oriental y un largo tramo de la muralla. Donantes de todo el mundo ayudaron a costear la reconstrucción por metros. Hoy también se colocan placas en homenaje a quienes contribuyen a conservar la muralla. Sabiendo qué buscar, la reparación salta a la vista: la piedra es más clara y los nombres se concentran en gran número en el lado este, cerca del Rödertor.
 
 ## Cómo adelantarse a los excursionistas
 
-En pocos lugares de la ciudad importa tanto elegir bien la hora. Rothenburg se llena en cuanto llegan los grupos en autocar. Los fines de semana, la muralla está más tranquila **entre las 9am y las 12pm**, así que lo ideal es empezar en el Rödertor nada más desayunar. En fin de semana, procure no llegar **entre las 2pm y las 10pm**: es la franja de mayor afluencia y por el estrecho entablado ya no se avanza con fluidez.
+En pocos lugares de la ciudad importa tanto elegir bien la hora. Rothenburg se llena en cuanto llegan los grupos en autocar. Los fines de semana, la muralla está más tranquila **entre las 9am y las 12pm**, así que lo ideal es empezar en el Rödertor nada más desayunar. En fin de semana, procure no llegar **entre las 2pm y las 10pm**: es la franja de mayor afluencia y por el estrecho adarve ya no se avanza con fluidez.
 
 Algunas costumbres ayudan:
 

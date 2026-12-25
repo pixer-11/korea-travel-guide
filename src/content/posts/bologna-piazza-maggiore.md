@@ -46,7 +46,7 @@ quickAnswer: >-
   the brickwork, and walk the perimeter's porticoes.
 faq:
   - q: Is Piazza Maggiore free to visit?
-    a: Yes, the square is always open and free. Entry to Basilica di San Petronio's main nave is also free, though the museum, crypt, or tower access (when open) may carry a small separate fee. Confirm current details on site.
+    a: Yes, the square is always open and free. Individual visitors can also enter the main nave and museum of San Petronio free of charge. A separate ticket covers the Chapel of the Three Kings and two other chapels.
   - q: What's the quietest time to visit?
     a: Early morning, before the cafés and shops fully open, and again after dinner. Midday through early evening is consistently the busiest stretch, given the square's heavy year-round foot traffic.
   - q: How do I get to Piazza Maggiore from Bologna Centrale station?
@@ -57,7 +57,7 @@ faq:
     a: The Due Torri towers (10-minute walk), the Archiginnasio and its Anatomical Theatre (2 minutes), and the Quadrilatero food market district are all within easy walking distance.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-28'
+updatedDate: '2026-12-25'
 ---
 
 ## Why go
@@ -72,11 +72,11 @@ The unmissable wall on the square's south side is the Basilica di San Petronio, 
 
 Step inside, it's free to enter the nave, and you're in one of the largest brick-built churches on earth, with a sundial etched into the floor by the astronomer Cassini in 1655 that still works.
 
-Turn around and the medieval Palazzo d'Accursio (also called Palazzo Comunale) dominates the west side, still Bologna's city hall, its clock tower visible for blocks. Palazzo dei Notai and Palazzo del Podestà, with its arcaded ground floor you can walk straight through, close off the other edges. Slip through that arcade and you land in Piazza del Nettuno, where Giambologna's 1566 bronze Neptune (muscular, four sea-nymphs at his feet, one hand raised) presides over a fountain that's been a meeting point for centuries.
+Turn around and the medieval Palazzo d'Accursio (also called Palazzo Comunale) dominates the west side, still Bologna's city hall, its clock tower visible for blocks. Palazzo dei Notai stands beside San Petronio, Palazzo dei Banchi lines the east side, and the arcade of Palazzo del Podestà runs along the north side. Slip through that arcade and you land in Piazza del Nettuno, where Giambologna's 1566 bronze Neptune (muscular, four sea-nymphs at his feet, one hand raised) presides over a fountain that's been a meeting point for centuries.
 
 ## Getting there
 
-The piazza sits dead-center in Bologna's historic core, a 15–20 minute walk from Bologna Centrale station straight down via dell'Indipendenza, an easy, mostly porticoed walk that's pleasant even in rain. If you'd rather not walk, city buses (lines including 11, 13, 14, 19, Metrobus routes) stop within a couple of minutes of the square; ask for "Piazza Maggiore" or "via Rizzoli." There's no parking here. This is pedestrian-only historic center, and that's part of what makes it work as a square.
+The piazza sits dead-center in Bologna's historic core, a 15–20 minute walk from Bologna Centrale station straight down via dell'Indipendenza, an easy, mostly porticoed walk that's pleasant even in rain. If you'd rather ride, check TPER for buses from the station to stops near Piazza Maggiore. Routes through Via Rizzoli can change on weekends and public holidays. There's no parking here. This is pedestrian-only historic center, and that's part of what makes it work as a square.
 
 ## When to go
 
@@ -92,5 +92,5 @@ Cash and card are both fine everywhere. Skip the pushy street vendors selling se
 
 ## Nearby to pair with your visit
 
-The Archiginnasio (former university, home to the extraordinary Anatomical Theatre) is a two-minute walk south. The Due Torri, Bologna's leaning medieval towers, are a 10-minute walk east down via Rizzoli. Quadrilatero market district, tangled lanes of food stalls and delis, sits just behind Palazzo dei Notai. Go hungry.
+The Archiginnasio (former university, home to the extraordinary Anatomical Theatre) is a two-minute walk south. The Due Torri, Bologna's leaning medieval towers, are a 10-minute walk east down via Rizzoli. Quadrilatero market district, tangled lanes of food stalls and delis, sits just behind Palazzo dei Banchi on the east side of the square. Go hungry.
 

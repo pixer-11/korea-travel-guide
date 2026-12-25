@@ -39,27 +39,28 @@ place:
 tags:
   - "kharkhorin"
   - "park"
-quickAnswer: "Orkhon Waterfall (Ulaan Tsutgalan) is a basalt-gorge cascade in the upper Orkhon Valley, a long 4x4 drive southwest of Kharkhorin in Övörkhangai province. It's at its fullest in July and August after the summer rains, and it can be a thin trickle in spring. Give it a full day from Kharkhorin, or better, stay a night in a nearby ger camp."
+quickAnswer: Orkhon Waterfall (Ulaan Tsutgalan) is a basalt-gorge cascade in the upper Orkhon Valley, a long 4x4 drive southwest of Kharkhorin in Övörkhangai province. It's at its fullest in July and August after the summer rains, and it can dry up completely in spring. Give it a full day from Kharkhorin, or better, stay a night in a nearby ger camp.
 faq:
-  - q: "How do I get to Orkhon Waterfall from Kharkhorin?"
-    a: "By hired 4x4 with a driver. It's about 120 km, mostly on dirt tracks, and takes several hours each way, more after rain. No public transport goes there."
-  - q: "When is the best time to see the waterfall flowing?"
-    a: "July and August, after the summer rains. In a dry spring or early summer the flow can be thin, and in winter the falls freeze over."
-  - q: "Can you walk down to the bottom of the falls?"
-    a: "Yes. A steep, rough path drops into the basalt gorge. Wear shoes with good grip and keep your hands free. Plan on 1–2 hours at the site."
-  - q: "Is there anywhere to stay near Orkhon Waterfall?"
-    a: "Several ger camps and summer herding families are close to the falls. Most travellers stay one night instead of doing the round trip from Kharkhorin in a day."
-  - q: "What else is nearby?"
-    a: "Tövkhön Monastery, the Khujirt hot springs, Naiman Nuur (Eight Lakes) by horse, and Erdene Zuu Monastery back in Kharkhorin."
+  - q: How do I get to Orkhon Waterfall from Kharkhorin?
+    a: By hired 4x4 with a driver. It's about 120 km, mostly on dirt tracks, and takes several hours each way, more after rain. No public transport goes there.
+  - q: When is the best time to see the waterfall flowing?
+    a: July and August, after the summer rains. In a dry spring or early summer the falls can dry up, and in winter the falls freeze over.
+  - q: Can you walk down to the bottom of the falls?
+    a: Yes. A steep, rough path drops into the basalt gorge. Wear shoes with good grip and keep your hands free. Plan on 1–2 hours at the site.
+  - q: Is there anywhere to stay near Orkhon Waterfall?
+    a: Several ger camps and summer herding families are close to the falls. Most travellers stay one night instead of doing the round trip from Kharkhorin in a day.
+  - q: What else is nearby?
+    a: Tövkhön Monastery, the Khujirt hot springs, Naiman Nuur (Eight Lakes) by horse, and Erdene Zuu Monastery back in Kharkhorin.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-25'
 ---
 
 ## A river that drops into the steppe
 
-The Orkhon River runs flat across open grassland, then falls into a black basalt crack. That gorge was formed by ancient volcanic and seismic activity. Most sources put the drop at about 20 metres, and the cliff edge has no railings. Larch-dotted hills and grazing yak and horse herds surround the rim.
+The Ulaan River drops into a black basalt gorge just before joining the Orkhon. That gorge was formed by ancient volcanic and seismic activity. Most sources put the drop at about 20 metres, and the cliff edge has no railings. Larch-dotted hills and grazing yak and horse herds surround the rim.
 
-The falls lie inside the Orkhon Valley Cultural Landscape, a UNESCO World Heritage Site since 2004. In Mongolian it's Ulaan Tsutgalan, the "Red Waterfall". This corner of the valley is still well off the main circuit. On a lot of days you'll share the rim with a few drivers and a herding family.
+The falls lie inside the Orkhon Valley Cultural Landscape, a UNESCO World Heritage Site since 2004. In Mongolian it's Ulaan Tsutgalan, the "Red Waterfall". The falls are one of Mongolia's most popular summer attractions. In July and August, expect to share the rim with other travellers.
 
 ## The road from Kharkhorin
 
@@ -72,7 +73,7 @@ You can't get here by public transport. Most visitors hire a driver with a Russi
 
 ## When the water is worth it
 
-Water levels decide the visit. The rains come in July and August, and that's when the falls run broad and brown-white. In a dry spring or early summer the flow can shrink to ribbons. Ask your driver about recent rainfall before you commit to the drive.
+Water levels decide the visit. The rains come in July and August, and that's when the falls run broad and brown-white. In a dry spring or early summer the flow can dwindle or stop altogether. Ask your driver about recent rainfall before you commit to the drive.
 
 In winter the falls freeze into a column of ice, and very few people make the trip. The site is open grassland with no gate, but road conditions limit when you can actually reach it, so check with local operators.
 
@@ -84,7 +85,7 @@ Herding families set up nearby in summer, and several ger camps sit within reach
 
 - Step over the threshold, never on it.
 - Move clockwise once you're inside.
-- Take a bowl of tea or airag (fermented mare's milk) with your right hand, or with both hands, and at least sip it.
+- Accept tea or airag (fermented mare's milk) with your right hand or both hands. Avoid drinking unpasteurised milk products.
 - Don't point your feet at the stove or the family altar.
 
 Bring Mongolian tögrög in cash for horse rides, yak rides or dairy snacks bought from families. Card readers are rare out here. Rangers may collect a protected-area fee: pay the posted amount and keep the receipt. Pack all your rubbish out, because there's no collection at the falls.

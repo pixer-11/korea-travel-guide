@@ -1,6 +1,6 @@
 ---
 title: 'Makishi Public Market: Okinawa Travel Guide (4.1★)'
-description: Makishi Public Market sits in Naha's Matsuo district, one block off Kokusai Street, open daily 8am to 10pm. 4.1★ (3,241 reviews). What visitors say, hours, and tips.
+description: Makishi Public Market sits in Naha's Matsuo district, one block off Kokusai Street, open 8am to 10pm on trading days. 4.1★ (3,241 reviews). What visitors say, hours, and tips.
 country: Japan
 region: Okinawa
 category: hidden-gem
@@ -71,64 +71,48 @@ place:
 tags:
   - okinawa
   - local market
-quickAnswer: >-
-  Makishi Public Market sits in Naha's Matsuo district, one block off Kokusai
-  Street, open daily 8am to 10pm. It's well-known rather than a secret, so
-  weekends fill up from 11am to 8pm; go right at 8am for elbow room among the
-  stalls. Budget 45 minutes to browse, longer if you eat upstairs.
+quickAnswer: Makishi Public Market sits in Naha's Matsuo district, one block off Kokusai Street, open 8am to 10pm on trading days. It's well-known rather than a secret, so weekends fill up from 11am to 8pm; go right at 8am for elbow room among the stalls. Budget 45 minutes to browse, longer if you eat upstairs.
 faq:
   - q: Where exactly is Makishi Public Market?
-    a: >-
-      In Naha's Matsuo district, 2-chōme-10-1 Matsuo, just off Kokusai Street
-      and a short walk from Makishi or Asahibashi Yui Rail stations.
+    a: In Naha's Matsuo district, 2-chōme-10-1 Matsuo, just off Kokusai Street and about a 9-minute walk from Makishi or 10 minutes from Miebashi on the Yui Rail.
   - q: What is the quietest time to visit?
-    a: >-
-      Weekday or weekend mornings from 8am, right at opening, stay calm all day
-      according to crowd data; the crush hits weekends specifically between 11am
-      and 8pm.
+    a: The market is usually quietest around opening at 8am, even on weekends. Weekdays get busier around lunch, and weekends are busiest between 11am and 8pm.
   - q: How does the market's food system work?
-    a: >-
-      You buy raw fish, shellfish or meat at ground-floor stalls, then carry it
-      upstairs where partner restaurants cook it for a separate charge, a system
-      locally called mise-age.
+    a: You buy fish, shellfish or meat downstairs and arrange to have it cooked upstairs by a partner restaurant for a separate charge, a system locally called mochiage.
   - q: How long should I plan to spend there?
-    a: >-
-      Allow at least 45 minutes to browse the stalls; add 30-60 minutes if you
-      buy seafood and eat upstairs.
+    a: Allow at least 45 minutes to browse the stalls; add 30-60 minutes if you buy seafood and eat upstairs.
   - q: Is the market open every day?
-    a: >-
-      Yes, it runs 8am to 10pm daily with no midday closure, so lunch, dinner
-      and late-afternoon visits all work.
+    a: No. It closes on the fourth Sunday of each month except December, January 1–3, the first two days of Lunar New Year and the two days after Okinawan Obon.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-15'
+updatedDate: '2026-12-25'
 ---
 ## What's actually inside
 
-The market occupies a multi-story building at 2-chōme-10-1 Matsuo, Naha, a short walk off Kokusai Street. Ground-floor stalls sell fish, pork cuts, seaweed and Okinawan produce you won't see on mainland Japan: purple sweet potato, goya (bitter melon), rafute pork belly ready-cooked. Upstairs holds small eateries where staff cook the fish or meat you just bought downstairs for a set cooking charge. That "buy downstairs, cook upstairs" system is the whole point of visiting; it's called mise-age.
+The market occupies a multi-story building at 2-chōme-10-1 Matsuo, Naha, a short walk off Kokusai Street. Ground-floor stalls sell fish, pork cuts, seaweed and Okinawan produce you won't see on mainland Japan: purple sweet potato, goya (bitter melon), rafute pork belly ready-cooked. Upstairs holds small eateries where staff cook the fish or meat you just bought downstairs for a set cooking charge. That "buy downstairs, cook upstairs" system is the whole point of visiting; it's called mochiage.
 
-Look for tanks of ikasumi (squid ink) preparations, whole reef fish like irabucha, and Okinawan pork parts rarely sold elsewhere, pig ear, pig face, blocks of pig knuckle. Vendors will fillet or portion on request. Reviewers consistently flag the seafood counters and the upstairs restaurants as the reason to come, not souvenirs.
+Downstairs, look for whole reef fish such as irabucha and unusual pork cuts including ears, face and knuckles. Upstairs, try an ikasumi (squid ink) dish. Vendors will fillet or portion on request. Reviewers consistently flag the seafood counters and the upstairs restaurants as the reason to come, not souvenirs.
 
 ## When to go
 
-Hours run 8am to 10pm every day of the week, no midday closure. Crowd patterns show weekends busiest from 11am to 8pm, so arrive before 11am to shop stalls without queuing. Weekday mornings stay calm through the whole 8am-to-10pm window. Evenings after 8pm thin out as stall owners start packing perishables.
+The market opens 8am to 10pm on trading days. Shop hours vary. Last orders are 7:45pm for cooking eligible downstairs purchases and 8pm for restaurant dishes. Crowd patterns show weekends busiest from 11am to 8pm, so arrive before 11am to shop stalls without queuing. Weekday mornings are generally quieter than lunchtime and late afternoon. Evenings after 8pm thin out as stall owners start packing perishables.
 
 This is a well-known stop on Naha itineraries, not an undiscovered spot, so tour groups and cruise-ship visitors do pass through midday. Plan around the 11am–8pm weekend crush rather than expecting to have it to yourself.
 
 ## Buying downstairs, eating upstairs
 
-The mise-age process runs in a set order:
+The mochiage process runs in a set order:
 
 - Pick your fish, shellfish or meat from a ground-floor stall and pay the vendor directly.
-- Ask the stall to write or mark what you bought; they'll direct you to a specific upstairs restaurant partnered with them.
-- Head upstairs and hand your purchase to the kitchen; they charge a separate cooking fee per dish, sashimi, grilled or fried.
+- Tell the vendor how you'd like it cooked and ask which upstairs restaurant to visit. The stall can arrange the handoff.
+- Head to the restaurant the vendor recommends, where the basic seafood cooking fee is charged per person and covers up to three items. Ask about extras before ordering.
 - Cash is the safer bet at the small stalls, though some now take IC cards; carry small bills for the fish counters regardless.
 - Point and gesture if you don't speak Japanese; vendors are used to tourists and will hold up fingers for quantities.
 
-Don't wander upstairs first hoping to order off a menu without buying anything below; that's the one sequence that confuses first-timers and slows the whole floor down.
+You can also go straight upstairs and order from a restaurant menu. Buying ingredients downstairs is optional, and the eateries serve Okinawan classics such as goya champuru.
 
 ## Getting there and around
 
-The market is walkable from central Naha; Kokusai Street's covered arcades feed directly into the building's side entrances. If you're coming by monorail, the nearest Yui Rail stations are Makishi or Asahibashi, both a short walk. Combine the visit with a stroll down Kokusai Street itself, Naha's main shopping strip, before or after.
+The market is walkable from central Naha; Kokusai Street's covered arcades feed directly into the building's side entrances. If you're coming by monorail, the nearest Yui Rail stations are Makishi and Miebashi, about nine and ten minutes away on foot respectively. Combine the visit with a stroll down Kokusai Street itself, Naha's main shopping strip, before or after.
 
 Bring a reusable bag if you're buying dried goods or produce to take back to your hotel; stalls typically bag fresh seafood in ice but won't necessarily supply extra carriers for a full haul. Wear shoes you don't mind smelling faintly of fish afterward, the ground floor is a working seafood market first, tourist stop second.

@@ -40,50 +40,27 @@ quickAnswer: >-
   want to walk the boardwalks around each lake.
 faq:
   - q: How do I get to Blue Moon Valley from Lijiang?
-    a: >-
-      It's inside the Jade Dragon Snow Mountain scenic area, about 40 minutes to
-      an hour by car or taxi from central Lijiang. Once inside the scenic area,
-      an internal shuttle bus network connects the entrance, cable car stations,
-      and Blue Moon Valley.
+    a: It's inside the Jade Dragon Snow Mountain scenic area, about 40 minutes to an hour by car or taxi from central Lijiang. Once inside the scenic area, shuttles run from the visitor center to the cable car stations and Blue Moon Valley.
   - q: How much time should I spend at Blue Moon Valley?
-    a: >-
-      A quick loop past the main lakes and viewpoints takes about 45 minutes.
-      Walking the full boardwalk system around all four lakes takes closer to 90
-      minutes.
+    a: A quick loop past the main lakes and viewpoints takes about 45 minutes. Walking the full boardwalk system around all four lakes takes closer to 90 minutes.
   - q: When is the best time to visit for photos?
-    a: >-
-      Arrive early, right around scenic-area opening, before mid-morning tour
-      groups heading to the cable cars pass through. Sunny mornings bring out
-      the deepest blue and jade tones in the water; overcast skies mute the
-      color noticeably.
+    a: Arrive early, right around scenic-area opening, before mid-morning tour groups heading to the cable cars pass through. Sunny mornings bring out the deepest blue and jade tones in the water; overcast skies mute the color noticeably.
   - q: Do I need a separate ticket for Blue Moon Valley?
-    a: >-
-      Blue Moon Valley is part of the larger Jade Dragon Snow Mountain scenic
-      area, which uses a combined entry ticket covering multiple attractions
-      rather than a standalone fee. Check current pricing and shuttle
-      arrangements before you go, since the mountain area is large.
+    a: Blue Moon Valley is part of the larger Jade Dragon Snow Mountain scenic area, which uses a combined entry ticket covering multiple attractions rather than a standalone fee. Check current pricing and shuttle arrangements before you go, since the mountain area is large.
   - q: Is Blue Moon Valley crowded?
-    a: >-
-      It sees lighter foot traffic than the cable car summit points nearby,
-      since it sits lower in the scenic area and slightly off the main cable car
-      route. It hasn't become as overrun as the mountain's bigger attractions,
-      but arriving early still helps.
+    a: It sees lighter foot traffic than the cable car summit points nearby, since it sits lower in the scenic area and slightly off the main cable car route. It hasn't become as overrun as the mountain's bigger attractions, but arriving early still helps.
   - q: What else is nearby worth seeing?
-    a: >-
-      Baishuihe (White Water River), fed by the same glacial meltwater system,
-      is close by and offers a quieter version of the same blue-white water.
-      Many visitors combine the trip with the Impression Lijiang outdoor show or
-      a Jade Dragon Snow Mountain cable car ride.
+    a: The Baishui River (White Water River) flows through the valley and forms the four lakes. Look for the white terraces upstream. Many visitors combine the trip with the Impression Lijiang outdoor show or a Jade Dragon Snow Mountain cable car ride.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-21'
+updatedDate: '2026-12-25'
 ---
 
-Jade Dragon Snow Mountain throws a long shadow over this valley, and the water underneath it runs a blue that looks retouched even when it isn't. Blue Moon Valley is a chain of four lakes, terraced one below the other, filled by snowmelt that's picked up dissolved limestone on the way down. That mineral content is what gives the water its color: somewhere between turquoise and a pale electric blue, depending on the light and the season.
+Jade Dragon Snow Mountain throws a long shadow over this valley, and the water underneath it runs a blue that looks retouched even when it isn't. Blue Moon Valley is a chain of four lakes, terraced one below the other, filled by snowmelt that's picked up dissolved limestone on the way down. The water ranges from turquoise to pale electric blue, depending on the light and the season.
 
 ## What you're actually looking at
 
-The four lakes have names, roughly in order as the water descends: Spirit Water, White Water, Blue Moon, and Listening to Tao. Each one is small enough to walk around in a few minutes, connected by wooden boardwalks and stone paths that hug the shoreline.
+The four lakes have names, roughly in order as the water descends: Yuye Lake, Jingtan Lake, Lanyue Lake, and Tingtao Lake. Each one is small enough to walk around in a few minutes, connected by wooden boardwalks and stone paths that hug the shoreline.
 
 Willow trees lean out over the water in places, and on clear days Jade Dragon Snow Mountain's snow-streaked peak sits directly behind the lakes, which is the shot everyone is trying to get.
 
@@ -91,13 +68,13 @@ Willow trees lean out over the water in places, and on clear days Jade Dragon Sn
 
 Blue Moon Valley sits inside the larger Jade Dragon Snow Mountain scenic area, in Yulong Naxi Autonomous County, about 40 minutes to an hour from central Lijiang by car or taxi. Most visitors arrive as part of a broader Jade Dragon Snow Mountain trip, often combined with the Impression Lijiang show or a cable car ride up the mountain.
 
-There's a shuttle bus network inside the scenic area itself that links the ticket gates, the cable car stations, and Blue Moon Valley, since the distances between attractions are too far to walk. Confirm current shuttle routes and the overall scenic-area entry ticket before you go, since the mountain area is large and the fee structure covers multiple attractions rather than Blue Moon Valley alone.
+At the visitor center, transfer to the park shuttles for the cable car stations or Blue Moon Valley, since the distances between attractions are too far to walk. Confirm current shuttle routes and the overall scenic-area entry ticket before you go, since the mountain area is large and the fee structure covers multiple attractions rather than Blue Moon Valley alone.
 
 ## Why the water looks retouched
 
-The color isn't a filter and it isn't seasonal food coloring, whatever the more skeptical visitors assume on first glance. It comes from calcium carbonate dissolved in the glacial runoff, the same process that colors lakes in places like Jiuzhaigou and Banff.
+The color isn't a filter and it isn't seasonal food coloring, whatever the more skeptical visitors assume on first glance. Sunlight, the clarity of the water and the pale rock beneath it all help bring out those vivid shades of blue.
 
-The shade shifts through the day and across the four lakes; some pools run a deeper jade green, others a lighter, milkier blue, depending on depth and mineral concentration. Overcast days mute the color somewhat, so a sunny morning is genuinely worth chasing if photography is the point of your visit.
+The shade shifts through the day and across the four lakes; some pools run a deeper jade green, others a lighter, milkier blue, depending on the depth of the water and the light. Overcast days mute the color somewhat, so a sunny morning is genuinely worth chasing if photography is the point of your visit.
 
 ## Walking the boardwalks
 
@@ -109,7 +86,7 @@ Benches and small platforms are positioned at the points with the cleanest mount
 
 Blue Moon Valley shares its scenic area with the Jade Dragon Snow Mountain cable cars, which pull large tour groups on fixed schedules, mostly mid-morning through early afternoon. Because the valley sits lower down and slightly off the main cable car route, it generally sees lighter foot traffic than the summit platforms, and it hasn't yet become as crowded as the mountain's bigger draws.
 
-Arriving early, close to when the scenic area opens, is the simplest way to get the lakes with fewer people in frame. If you're coming by shuttle from the ticket gates, ask which stop serves Blue Moon Valley directly rather than backtracking from the cable car base.
+Arriving early, close to when the scenic area opens, is the simplest way to get the lakes with fewer people in frame. One easy route is to take the shuttle from the visitor center to the Spruce Meadow (Yunshanping) stop, then walk about 600 meters downhill to the valley.
 
 ## Dressing for the altitude
 
@@ -117,11 +94,11 @@ The scenic area sits well above Lijiang Old Town, and the air is noticeably thin
 
 - Bring a light jacket even in warmer months
 - Wear shoes with grip for the boardwalk sections, which can be damp
-- Carry water and take the walk slowly if you feel short of breath
+- Carry water and stop to rest if you feel short of breath. If you're breathless at rest, seek emergency help and descend immediately if possible
 - Sunglasses help on bright days when the light off the water is sharp
 
 ## The Naxi villages nearby
 
 Yulong Naxi Autonomous County takes its name from the Naxi ethnic group, who have lived in the shadow of Jade Dragon Snow Mountain for centuries and consider the mountain sacred. Small settlements and roadside stalls around the scenic area sell local snacks and handicrafts, a gentler complement to the more commercial stretches of Lijiang Old Town.
 
-If you have time after the lakes, Baishuihe (White Water River), also fed by the same glacial system, is nearby and worth a stop for a similar but less visited stretch of blue-white water.
+If you have time after the lakes, follow the Baishui River upstream to the white terraces, where meltwater cascades over pale rock.

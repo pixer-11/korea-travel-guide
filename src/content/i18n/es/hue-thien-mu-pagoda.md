@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hue-thien-mu-pagoda
-srcHash: '23fde8592a90'
+srcHash: '144cea1da482'
 title: 'Pagoda Thien Mu: Guía de Viaje de Hue (4.6★)'
 description: 'La Pagoda Thien Mu se alza en la orilla norte del río Perfume, en Kim Long, a unos 5 km al oeste de la Ciudadela Imperial de Hue, y abre todos los días de 7:00 a 17:30. 4.6★ (20.642 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: La Pagoda Thien Mu se alza en la orilla norte del río Perfume, en Kim Long, a unos 5 km al oeste de la Ciudadela Imperial de Hue, y abre todos los días de 7:00 a 17:30. Conviene llegar justo a la apertura, entre las 7:00 y las 9:00, el momento más tranquilo tanto entre semana como los fines de semana, ya que los autobuses turísticos llenan el recinto de 10:00 a 17:00. Calcule entre 45 minutos y una hora para la visita, más si llega en barco por el río.
@@ -26,24 +26,24 @@ La pagoda que se alza detrás data de 1601, lo que la convierte en una de las co
 
 La pagoda se encuentra en el barrio de Kim Long, en la orilla norte del río Perfume, unos 4-5 km río arriba de la Ciudadela Imperial de Hue. La mayoría de los visitantes llega de dos maneras: en un breve trayecto en taxi o moto por la calle Kim Long, o en un barco dragón desde los muelles cercanos al puente Trang Tien.
 
-El trayecto en barco dura entre 30 y 40 minutos río abajo y resulta la opción más evocadora, ya que se navega junto a balsas de pescadores y jardines ribereños antes de que la torre aparezca a la vista. Muchos operadores de barcos combinan este recorrido con paradas en las tumbas reales más al sur, así que conviene preguntar antes de reservar si se desea visitar solo la pagoda o incluirla en un recorrido fluvial de medio día.
+El trayecto en barco dura entre 30 y 40 minutos río arriba y resulta la opción más evocadora, ya que se navega junto a balsas de pescadores y jardines ribereños antes de que la torre aparezca a la vista. Muchos operadores de barcos combinan este recorrido con paradas en las tumbas reales más al sur, así que conviene preguntar antes de reservar si se desea visitar solo la pagoda o incluirla en un recorrido fluvial de medio día.
 
 ## Qué hay realmente en el recinto
 
-Tras la torre, una puerta triple da paso a un patio donde se alza una gran estela de piedra sobre el lomo de una tortuga de mármol, símbolo budista habitual de longevidad. Más allá se encuentra el santuario principal, que sigue siendo un lugar de culto activo, con una estatua del Buda risueño cerca de la entrada y salas más silenciosas al fondo.
+Junto a la torre, antes de la puerta triple, se alza una gran estela sobre el lomo de una tortuga de piedra, símbolo budista de longevidad. Al cruzar la puerta se encuentra el santuario principal, que sigue siendo un lugar de culto activo, con una estatua del Buda risueño cerca de la entrada y salas más silenciosas al fondo.
 
-Si se avanza más en el recinto, se pueden encontrar:
+En el recinto también encontrará:
 
-- La torre de la campana, que alberga una gran campana de bronce cuyo sonido, según se dice, se oye a kilómetros de distancia a lo largo del río
+- El pabellón junto a la torre, que alberga una gran campana de bronce cuyo sonido, según se dice, se oye a kilómetros de distancia a lo largo del río
 - Jardines de pinos y frangipanis cuidados a diario por los monjes
 - Las viviendas de los monjes, generalmente vedadas a los visitantes pero visibles desde una distancia prudente
-- Un pequeño aparcamiento en la parte trasera, donde se encuentra la reliquia más comentada del lugar
+- Un pequeño garaje con tejado de tejas detrás del santuario, donde se conserva el histórico automóvil
 
 ## El Austin azul detrás del santuario
 
-Al rodear el santuario hacia el patio trasero, se encuentra un automóvil Austin de 1961, de color azul pálido, resguardado bajo un sencillo cobertizo. Este fue el vehículo que trasladó al monje Thich Quang Duc a Saigón en 1963, donde llevó a cabo la autoinmolación que se convirtió en una de las imágenes más definitorias de las protestas de la era de la guerra de Vietnam contra la persecución religiosa.
+Al rodear el santuario hacia el patio trasero, se encuentra un Austin A95 Westminster de color azul pálido, expuesto en un garaje con tejado de tejas. Este fue el vehículo que trasladó al monje Thich Quang Duc hasta un cruce de Saigón en 1963, donde llevó a cabo la autoinmolación que se convirtió en una de las imágenes más definitorias de las protestas de la era de la guerra de Vietnam contra la persecución religiosa.
 
-Es un rincón discreto y algo desconcertante del recinto: no se agolpan multitudes a su alrededor como sí ocurre junto a la torre de la entrada, y apenas hay más señalización que una placa básica. Aun así, vale la pena detenerse unos minutos aquí. Es el elemento que transforma la visita a Thien Mu de un simple paseo pintoresco a una experiencia genuinamente histórica.
+En el exterior del garaje hay fotografías y paneles en vietnamita e inglés que cuentan la vida del monje y explican su protesta. Vale la pena detenerse unos minutos para verlos. Es el elemento que transforma la visita a Thien Mu de un simple paseo pintoresco a una experiencia genuinamente histórica.
 
 ## Cómo recorrer el recinto sin guía
 
@@ -65,6 +65,6 @@ Hasta el momento no hay taquilla ni tarifa de entrada, aunque es el tipo de deta
 
 ## Lugares cercanos para combinar con la visita
 
-Thien Mu combina de forma natural con un itinerario fluvial. Los recorridos en barco desde el centro de la ciudad suelen incluirla junto con la tumba de Minh Mang o la de Tu Duc, más al sur, ambas dignas de la hora adicional que requieren si se dispone de medio día libre.
+Thien Mu combina de forma natural con un itinerario fluvial. Algunas excursiones desde el centro combinan el paseo en barco con una visita a la tumba de Minh Mang o la de Tu Duc, más al sur, a menudo con un tramo por carretera. Conviene reservar medio día para el recorrido.
 
 Ya en tierra, el propio barrio de Kim Long cuenta con varias casas-jardín antiguas y pequeños restaurantes locales a lo largo de la calle principal, una alternativa más tranquila que el centro de Hue para almorzar en algún sitio sin autobuses turísticos aparcados en la puerta.

@@ -27,23 +27,23 @@ gallery:
 place:
   id: ChIJa3LLzXTjEJERhmPEQa-c_0I
   name: Huacachina Oasis
-  address: 'Unnamed Road, Huacachina 11000, Peru'
+  address: Unnamed Road, Huacachina 11000, Peru
   rating: 4.6
   userRatingsTotal: 5070
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=4827749602101060486&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=4827749602101060486&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: -14.0873523
   lng: -75.76310579999999
   phone: +51 906 988 369
   openingHours:
-    - 'Monday: Open 24 hours'
-    - 'Tuesday: Open 24 hours'
-    - 'Wednesday: Open 24 hours'
-    - 'Thursday: Open 24 hours'
-    - 'Friday: Open 24 hours'
-    - 'Saturday: Open 24 hours'
-    - 'Sunday: Open 24 hours'
+    - 'Monday: 5:00 AM – 10:00 PM'
+    - 'Tuesday: 5:00 AM – 10:00 PM'
+    - 'Wednesday: 5:00 AM – 10:00 PM'
+    - 'Thursday: 5:00 AM – 10:00 PM'
+    - 'Friday: 5:00 AM – 10:00 PM'
+    - 'Saturday: 5:00 AM – 10:00 PM'
+    - 'Sunday: 5:00 AM – 10:00 PM'
+  hoursSource: https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=237
   busyness:
     updated: 2026-10-22T00:00:00.000Z
     weekdayQuiet:
@@ -77,32 +77,18 @@ quickAnswer: >-
   sunset buggy tours go out.
 faq:
   - q: When is the quietest time to visit Huacachina Oasis?
-    a: >-
-      Early morning. It's calmest from 7am to 9am on weekdays and 7am to 8am at
-      weekends. Avoid weekends from 12pm to 9pm, the busiest stretch.
+    a: Early morning. It's calmest from 7am to 9am on weekdays and 7am to 8am at weekends. Avoid weekends from 12pm to 9pm, the busiest stretch.
   - q: How do I get to Huacachina from Lima?
-    a: >-
-      Take a long-distance bus down the Panamericana Sur to Ica, which takes
-      roughly 4–5 hours. Then it's a 10–15 minute taxi or mototaxi ride to the
-      oasis. Some hop-on, hop-off backpacker buses stop in Huacachina directly.
+    a: Take a long-distance bus down the Panamericana Sur to Ica, which takes roughly 4–5 hours. Then it's a 10–15 minute taxi or mototaxi ride to the oasis. Some hop-on, hop-off backpacker buses stop in Huacachina directly.
   - q: How long should I spend in Huacachina?
-    a: >-
-      One night is ideal. You get a sunset buggy and sandboarding tour of about
-      two hours, plus a quiet early-morning climb up the dune behind the lagoon.
+    a: One night is ideal. You get a sunset buggy and sandboarding tour of about two hours, plus a quiet early-morning climb up the dune behind the lagoon.
   - q: Is the buggy tour safe?
-    a: >-
-      Generally yes, but check the buggy before you get in. Look for
-      over-the-shoulder seatbelts, and tell the driver to slow down if you want
-      to. Pick an operator you've compared rather than the first one to approach
-      you.
+    a: Serious and fatal accidents have occurred. Inspect the buggy before boarding. Look for over-the-shoulder seatbelts, and tell the driver to slow down if you want to. Pick an operator you've compared rather than the first one to approach you.
   - q: What's near Huacachina?
-    a: >-
-      Ica's pisco and wine bodegas are a short taxi ride away. Paracas and the
-      Ballestas Islands are about an hour north, and the Nazca Lines are roughly
-      2.5 hours south.
+    a: Ica's pisco and wine bodegas are a short taxi ride away. Paracas is about an hour north. The Ballestas Islands are another 40 minutes away by boat. The Nazca Lines are roughly 2.5 hours south.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-22'
+updatedDate: '2026-12-25'
 ---
 
 ## Water at the bottom of a sand bowl
@@ -117,7 +103,7 @@ Everyone comes through Ica.
 
 - **From Lima:** long-distance buses run the Panamericana Sur to Ica in roughly 4–5 hours. Hop-on, hop-off backpacker buses also stop in Huacachina itself.
 - **From Ica:** a taxi or mototaxi from the bus terminals takes about 10–15 minutes. Agree the fare before you get in.
-- **Onward:** Paracas and the Ballestas Islands are about an hour north. The Nazca Lines are roughly 2.5 hours south.
+- **Onward:** Paracas is about an hour north by road. From there, the boat to the Ballestas Islands takes about 40 minutes. The Nazca Lines are roughly 2.5 hours south.
 
 Most visitors stay one night. That gives you a sunset on the dunes and the empty early morning that day-trippers miss.
 
@@ -126,7 +112,7 @@ Most visitors stay one night. That gives you a sunset on the dunes and the empty
 The dunes are the reason people come. Open-frame dune buggies roar up the faces and drop over the crests. Between runs they stop at the top of long slopes for sandboarding. Most first-timers ride down on their stomachs, head first.
 
 - **Tour length:** typically about two hours, timed to finish at sunset.
-- **Walking up:** the ridge right behind the lagoon is free to climb. Expect a steep 20–30 minute slog in soft sand.
+- **Walking up:** you can climb the ridge behind the lagoon on foot. Check whether you need a reserve entry ticket. Expect a steep 20–30 minute slog in soft sand.
 - **Bring:** sunglasses or a buff for flying sand, water, and a zip bag for your phone.
 - **Nearby:** Ica's pisco and wine bodegas are a short taxi ride away, and many tour desks bundle them into a half-day trip.
 
@@ -138,8 +124,8 @@ This is one of Peru's most visited spots. Planning around the crowds matters mor
 
 - **Go early:** the lagoon and the ridge are calmest from 7am to 9am on weekdays and 7am to 8am at weekends. Climb then for photos without people in them.
 - **Avoid weekend afternoons:** from 12pm to 9pm on Saturdays and Sundays, Lima weekenders fill the promenade and the dunes. Do your buggy tour on a weekday if you can.
-- **Booking:** tour desks and hostels along the promenade all sell the same buggy-and-board trips. Compare a few, and ask whether the dune entry charge at the reserve checkpoint is included. It's paid separately, so check the current amount at the desk.
-- **Safety:** check the buggy before you get in. Seatbelts should buckle across both shoulders, and the driver should go at a pace you're happy with. Saying "más despacio, por favor" (slower, please) works.
+- **Booking:** tour desks and hostels along the promenade sell buggy-and-board trips that vary in length and equipment. Compare a few, and ask whether the dune entry charge at the reserve checkpoint is included. It's paid separately, so check the current amount at the desk.
+- **Safety:** check the buggy carefully and refuse to ride if safety equipment is missing. Seatbelts should buckle across both shoulders, and the driver should go at a pace you're happy with. Saying "más despacio, por favor" (slower, please) works.
 - **Paying:** carry Peruvian soles in cash for tours, mototaxis and small cafés. Card readers are patchy.
 
 The village has no gates and you can walk in at any hour. Hostel bars run late, so ask for a room away from the promenade if you want to sleep.

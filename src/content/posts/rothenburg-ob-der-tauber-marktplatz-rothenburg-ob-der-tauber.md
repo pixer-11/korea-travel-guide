@@ -44,53 +44,34 @@ place:
 tags:
   - rothenburg ob der tauber
   - local market
-quickAnswer: >-
-  Marktplatz in Rothenburg ob der Tauber is the sloping main square of the
-  walled old town. It is framed by the Town Hall, whose tower you can climb, and
-  by the Councillors' Tavern clock, where the Meistertrunk figures appear on the
-  hour. It is open 24 hours, and early morning or evening is your best chance at
-  a quieter square, before and after the day-tour coaches.
+quickAnswer: Marktplatz in Rothenburg ob der Tauber is the sloping main square of the walled old town. It is framed by the Town Hall, whose tower you can climb, and by the Councillors' Tavern clock, where the Meistertrunk figures appear on the hour from 10am to 10pm. It is open 24 hours, and early morning or evening is your best chance at a quieter square, before and after the day-tour coaches.
 faq:
   - q: When is the quietest time to visit Marktplatz?
-    a: >-
-      The square is open 24 hours. Coach tours tend to arrive around midday, so
-      early morning or evening is usually calmer. No crowd forecast is available
-      for this square.
+    a: The square is open 24 hours. Coach tours tend to arrive around midday, so early morning or evening is usually calmer. No crowd forecast is available for this square.
   - q: When does the Meistertrunk clock perform?
-    a: >-
-      The Tilly and Nusch figures appear on the hour through the day. Check the
-      exact schedule at the tourist office in the Ratstrinkstube.
+    a: The Tilly and Nusch figures appear hourly from 10am to 10pm. Check the exact schedule at the tourist office in the Ratstrinkstube.
   - q: Is the Town Hall tower climb difficult?
-    a: >-
-      It is about 220 steps to a 60-metre platform. The final section is steep
-      and close to a ladder, and space at the top is limited. It is not suitable
-      for anyone uneasy on narrow stairs.
+    a: It is about 220 steps to a 60-metre platform. The final section is steep and close to a ladder, and space at the top is limited. It is not suitable for anyone uneasy on narrow stairs.
   - q: How do I get to Marktplatz from the train station?
-    a: >-
-      Walk about 15 minutes west from Rothenburg ob der Tauber station, through
-      the Rödertor gate and down Rödergasse. Drivers should park in the P1 to P5
-      car parks outside the walls.
+    a: Walk about 15 minutes west from Rothenburg ob der Tauber station, through the Rödertor gate and down Rödergasse. Drivers should park in the P1 to P5 car parks outside the walls.
   - q: What is nearby?
-    a: >-
-      Plönlein is about five minutes south and St. Jakob's Church with the
-      Riemenschneider altar is a couple of minutes north. Herrngasse leads west
-      to the Burggarten.
+    a: Plönlein is about five minutes south and St. Jakob's Church with the Riemenschneider altar is a couple of minutes north. Herrngasse leads west to the Burggarten.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-11'
+updatedDate: '2026-12-25'
 ---
 
 ## A square on a slope
 
-Marktplatz tilts gently downhill, so you take it in from the top of Herrngasse. On its west side is the Rathaus, the Town Hall, built in two halves. The Gothic wing at the back dates from the 13th century. The Renaissance front onto the square, with its arcade, was added in the late 16th century after a fire.
+Marktplatz tilts gently downhill, so you take it in from the top of Herrngasse. On its west side is the Rathaus, the Town Hall, built in two halves. The Gothic wing at the back dates from the 13th century. After the fire of 1501, the Renaissance front was built in the late 16th century. The Baroque arcade followed in 1681.
 
-On the north side is the Ratstrinkstube, the former Councillors' Tavern. It has a stepped gable and three clock faces, and its ground floor now holds the tourist information office. In the lower corner stands the Georgsbrunnen. Built in 1608, this fountain once served as the town's water reserve in case of siege.
+On the north side is the Ratstrinkstube, the former Councillors' Tavern. It has a stepped gable and three clock faces, and its ground floor now holds the tourist information office. In the lower corner stands the Georgsbrunnen. Built in 1446, this fountain once served as the town's water reserve in case of siege.
 
 ## The clock and the tower
 
 Two things draw crowds here, and both are easy to time.
 
-- **The Meistertrunk clock:** windows open on either side of the Ratstrinkstube clock and two figures come out. They are the Catholic general Tilly and the former mayor Nusch. According to legend, Nusch saved the town in 1631, during the Thirty Years' War, by drinking more than three litres of wine in one go. The figures appear on the hour through the day. Check the schedule at the tourist office.
+- **The Meistertrunk clock:** windows open on either side of the Ratstrinkstube clock and two figures come out. They are the Catholic general Tilly and the former mayor Nusch. According to legend, Nusch saved the town in 1631, during the Thirty Years' War, by drinking more than three litres of wine in one go. The figures appear hourly from 10am to 10pm. Check the schedule at the tourist office.
 - **The Rathaus tower:** a staircase of about 220 steps climbs to a 60-metre platform. The last stretch is steep and narrow and close to a ladder, and only a few people fit at the top. From there you see the red roofs and the full ring of the town wall. Opening times and the entry charge are posted at the foot of the stairs.
 
 Give the square itself 20 minutes. Allow about an hour if you add the tower climb and wait for a clock show.

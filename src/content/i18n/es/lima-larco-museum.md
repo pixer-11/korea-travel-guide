@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: lima-larco-museum
-srcHash: '66e9fb1db178'
+srcHash: '8fd3b43fcae4'
 title: 'Museo Larco: guía de viaje de Lima (4.8★)'
 description: 'En el distrito limeño de Pueblo Libre, una casona del siglo XVIII alberga el Museo Larco, una de las colecciones privadas de arte precolombino más conocidas del Perú, con su célebre sala de cerámica erótica. 4.8★ (18,055 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: En el distrito limeño de Pueblo Libre, una casona del siglo XVIII alberga el Museo Larco, una de las colecciones privadas de arte precolombino más conocidas del Perú, con su célebre sala de cerámica erótica. Conviene dedicarle entre 2 y 3 horas. Desde Miraflores, lo práctico es llegar en taxi o con una aplicación de transporte. Antes de ir, consulte en la web oficial el horario del mes; el actual es de 9am–7pm.
+quickAnswer: En el distrito limeño de Pueblo Libre, una casona del siglo XVIII alberga el Museo Larco, una de las colecciones privadas de arte precolombino más conocidas del Perú, con su célebre sala de cerámica erótica. Conviene dedicarle entre 2 y 3 horas. Desde Miraflores, lo práctico es llegar en taxi o con una aplicación de transporte. El horario habitual es de 9:00 a 19:00, con cierres anticipados en algunas fechas de Navidad y Año Nuevo.
 faq:
   - q: ¿Cómo se llega al Museo Larco desde Miraflores?
-    a: La mayoría de los visitantes toma un taxi o pide un coche por aplicación, como Uber o Cabify, hasta el Museo Larco, situado en la avenida Simón Bolívar de Pueblo Libre. Según el tráfico, el trayecto suele durar entre 20 y 40 minutos.
+    a: La mayoría de los visitantes toma un taxi o pide un coche por aplicación, como Uber o Cabify, hasta el Museo Larco, situado en la avenida Simón Bolívar de Pueblo Libre. Según el tráfico, el trayecto suele durar entre 35 y 50 minutos.
   - q: ¿Cuánto tiempo hay que dedicar al Museo Larco?
     a: Para recorrer las salas principales, los depósitos abiertos y la sala erótica, calcule entre 2 y 3 horas. Necesitará más tiempo si piensa almorzar en el café del jardín o continuar a pie hasta el museo nacional de la plaza Bolívar.
   - q: ¿Cuál es el horario de apertura?
-    a: Actualmente abre todos los días de la semana de 9am–7pm. Como el horario puede variar en festivos y según la temporada, conviene consultar la web oficial del museo antes de la visita.
+    a: Abre todos los días de 9:00 a 19:00. El 24, 25 y 31 de diciembre y el 1 de enero cierra a las 18:00.
   - q: ¿Es apropiada la sala erótica para niños?
     a: Su contenido es explícito, pero ocupa un espacio aparte de las salas principales. Las familias pueden saltársela sin dificultad o visitarla por turnos.
   - q: ¿Qué más hay cerca?
@@ -20,7 +20,7 @@ faq:
 
 ## Una casona blanca sobre una pirámide
 
-La visita empieza en la puerta de la avenida Simón Bolívar. Tras los muros encalados asoman unos jardines cubiertos de buganvillas. A primera vista parece una casa de campo colonial trasladada a una calle residencial de Pueblo Libre, y en cierto modo lo es: la casona, de época virreinal, se levantó sobre una pirámide precolombina mucho más antigua.
+La visita empieza en la entrada de la calle Navarra 169. Tras los muros encalados asoman unos jardines cubiertos de buganvillas. A primera vista parece una casa de campo colonial trasladada a una calle residencial de Pueblo Libre, y en cierto modo lo es: la casona, de época virreinal, se levantó sobre una pirámide precolombina mucho más antigua.
 
 Rafael Larco Hoyle inició la colección en 1926, en la hacienda familiar del norte del Perú. En 1958 la trasladó a Lima, y hoy sigue siendo de gestión privada. Sus dimensiones son poco habituales en un museo particular: decenas de miles de objetos que abarcan varios milenios de historia peruana.
 
@@ -57,12 +57,12 @@ Si viaja con niños, tenga en cuenta que esta sala está aparte. Resulta fácil 
 
 ## Taxis, entradas y el paseo hasta la plaza Bolívar
 
-El Metropolitano, el principal eje de autobuses de Lima, no ofrece un acceso cómodo a Pueblo Libre. La mayoría de los visitantes llega en taxi o mediante aplicaciones como Uber o Cabify, de uso muy extendido en la ciudad. Basta con indicar «Museo Larco» como destino. Desde Miraflores o Barranco, el trayecto suele durar entre 20 y 40 minutos, según el tráfico.
+El Metropolitano, el principal eje de autobuses de Lima, no ofrece un acceso cómodo a Pueblo Libre. La mayoría de los visitantes llega en taxi o mediante aplicaciones como Uber o Cabify, de uso muy extendido en la ciudad. Basta con indicar «Museo Larco» como destino. Desde Miraflores, calcule entre 35 y 50 minutos. Desde Barranco puede tardar más, según el tráfico.
 
 Información práctica:
 
 - **Entradas**: se compran en la taquilla o en la web oficial del museo, donde figura el precio vigente.
-- **Horario**: actualmente abre de lunes a domingo, de 9am–7pm. Como el horario varía en festivos y según la temporada, confírmelo en la web oficial antes de ir.
+- **Horario**: abre todos los días de 9:00 a 19:00. El 24, 25 y 31 de diciembre y el 1 de enero cierra a las 18:00.
 - **Cuándo ir**: no hay previsión de afluencia que sirva de referencia, pero llegar poco después de la apertura suele permitir adelantarse a los grupos organizados que vienen de Miraflores a media mañana.
 - **Idioma**: el personal de recepción está acostumbrado a recibir visitantes extranjeros. Aun así, lo cortés es saludar con un «buenos días» en el mostrador.
 

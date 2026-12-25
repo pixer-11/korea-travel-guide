@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: bologna-piazza-maggiore
-srcHash: 'df31f881e29f'
+srcHash: 'fa49926d5437'
 title: 'Piazza Maggiore: guía de viaje de Bolonia'
 description: Piazza Maggiore es el corazón medieval de Bolonia, enmarcado por la fachada de mármol inacabada de la Basílica de San Petronio, el almenado Palazzo d'Accursio y el Palazzo dei Notai, y la vecina Piazza del Nettuno con la fuente de bronce de Neptuno de Giambologna.
-quickAnswer: Piazza Maggiore es el corazón medieval de Bolonia, enmarcado por la fachada de mármol inacabada de la Basílica de San Petronio, el almenado Palazzo d'Accursio y el Palazzo dei Notai, y la vecina Piazza del Nettuno con la fuente de bronce de Neptuno de Giambologna. Es gratuita, está abierta todo el día, y se disfruta mejor a primera hora de la mañana (antes de las 9h) o después de cenar, ya que a mediodía y a primera hora de la tarde es cuando hay más afluencia. Reserva entre 45 minutos y una hora solo para sentarte, contemplar el ladrillo visto y recorrer los soportales del perímetro.
+quickAnswer: Piazza Maggiore es el corazón medieval de Bolonia, enmarcado por la fachada de mármol inacabada de la Basílica de San Petronio, el almenado Palazzo d'Accursio y el Palazzo dei Notai, y la vecina Piazza del Nettuno con la fuente de bronce de Neptuno de Giambologna. Es gratuita, está abierta todo el día, y se disfruta mejor a primera hora de la mañana (antes de las 9h) o después de cenar, ya que a mediodía y al caer la tarde es cuando hay más afluencia. Reserva entre 45 minutos y una hora solo para sentarte, contemplar el ladrillo visto y recorrer los soportales del perímetro.
 faq:
   - q: ¿Es gratis visitar Piazza Maggiore?
-    a: Sí, la plaza está siempre abierta y es gratuita. La entrada a la nave principal de la Basílica de San Petronio también es gratuita, aunque el museo, la cripta o el acceso a la torre (cuando está abierta) pueden tener un pequeño coste aparte; conviene confirmar los detalles actuales in situ.
+    a: Sí, la plaza está siempre abierta y es gratuita. Las visitas individuales a la nave principal y al museo de la Basílica de San Petronio también son gratuitas. Para visitar la capilla de los Reyes Magos y otras dos capillas se necesita una entrada aparte.
   - q: ¿Cuál es el momento más tranquilo para visitarla?
-    a: A primera hora de la mañana, antes de que los cafés y las tiendas abran del todo, y de nuevo después de cenar. Del mediodía hasta primera hora de la tarde es, de forma constante, el tramo con más gente, dado el intenso tránsito peatonal que tiene la plaza todo el año.
+    a: A primera hora de la mañana, antes de que los cafés y las tiendas abran del todo, y de nuevo después de cenar. Desde el mediodía hasta el atardecer suele concentrarse la mayor afluencia, dado el intenso tránsito peatonal que tiene la plaza todo el año.
   - q: ¿Cómo llego a Piazza Maggiore desde la estación de Bologna Centrale?
     a: Son unos 15-20 minutos caminando en línea recta por via dell'Indipendenza, en su mayor parte bajo soportales. Varios autobuses urbanos también paran a un par de minutos a pie, por si prefieres ir en transporte público.
   - q: ¿Cuánto tiempo debería dedicar a Piazza Maggiore?
@@ -30,11 +30,11 @@ El muro imponente en el lado sur de la plaza es la Basílica de San Petronio (Ba
 
 Entra —la nave es gratuita— y estarás dentro de una de las iglesias de ladrillo más grandes del mundo, con un reloj de sol grabado en el suelo por el astrónomo Cassini en 1655 que todavía funciona.
 
-Date la vuelta y verás el medieval Palazzo d'Accursio (también llamado Palazzo Comunale) dominando el lado oeste, todavía el ayuntamiento de Bolonia, con su torre del reloj visible desde varias calles. El Palazzo dei Notai y el Palazzo del Podestà, con su planta baja porticada por la que se puede pasar directamente, cierran los otros lados. Cruza ese pórtico y llegarás a Piazza del Nettuno, donde el Neptuno de bronce de Giambologna (1566) —musculoso, con cuatro ninfas marinas a sus pies y una mano alzada— preside una fuente que ha sido punto de encuentro durante siglos.
+Date la vuelta y verás el medieval Palazzo d'Accursio (también llamado Palazzo Comunale) dominando el lado oeste, todavía el ayuntamiento de Bolonia, con su torre del reloj visible desde varias calles. El Palazzo dei Notai se alza junto a San Petronio y el Palazzo dei Banchi ocupa el lado este. Al norte se encuentra el Palazzo del Podestà, con su planta baja porticada. Cruza ese pórtico y llegarás a Piazza del Nettuno, donde el Neptuno de bronce de Giambologna (1566) —musculoso, con cuatro ninfas marinas a sus pies y una mano alzada— preside una fuente que ha sido punto de encuentro durante siglos.
 
 ## Cómo llegar
 
-La plaza se encuentra justo en el centro del casco histórico de Bolonia, a 15-20 minutos a pie desde la estación de Bologna Centrale bajando en línea recta por via dell'Indipendenza, un paseo fácil y en su mayor parte bajo soportales, agradable incluso con lluvia. Si prefieres no caminar, los autobuses urbanos (líneas como la 11, 13, 14, 19 y rutas de Metrobus) paran a un par de minutos de la plaza; pide que te indiquen "Piazza Maggiore" o "via Rizzoli".
+La plaza se encuentra justo en el centro del casco histórico de Bolonia, a 15-20 minutos a pie desde la estación de Bologna Centrale bajando en línea recta por via dell'Indipendenza, un paseo fácil y en su mayor parte bajo soportales, agradable incluso con lluvia. Si prefieres ir en autobús, consulta en TPER qué líneas van desde la estación hasta las inmediaciones de Piazza Maggiore. Los fines de semana y festivos puede haber desvíos en via Rizzoli.
 
 Aquí no hay aparcamiento: es centro histórico peatonal, y eso forma parte de lo que hace que la plaza funcione como tal.
 
@@ -42,7 +42,7 @@ Aquí no hay aparcamiento: es centro histórico peatonal, y eso forma parte de l
 
 Con más de 88.000 reseñas y una valoración de 4.7, este es el lugar más visitado de Bolonia, así que no esperes soledad al mediodía. A primera hora de la mañana, antes de que las tiendas y los cafés abran del todo, la plaza pertenece a corredores, palomas y bicicletas de reparto: la luz baja incide de forma rasante sobre el ladrillo y el mármol de la fachada de San Petronio brilla con un tono rosado.
 
-Las tardes después de cenar son igualmente tranquilas y atmosféricas, con la basílica iluminada y estudiantes repantigados en los escalones bajos de la iglesia. Del mediodía hasta primera hora de la tarde es cuando más afluencia hay de grupos turísticos, artistas callejeros y gente almorzando; si estás aquí en ese momento, trátalo como un lugar de paso en lugar de una parada prolongada, y vuelve más tarde.
+Por la noche, después de cenar, también se respira cierta tranquilidad, con la basílica iluminada y estudiantes repantigados en los escalones bajos de la iglesia. Desde el mediodía hasta el atardecer es cuando más afluencia hay de grupos turísticos, artistas callejeros y gente almorzando; si estás aquí en ese momento, trátalo como un lugar de paso en lugar de una parada prolongada, y vuelve más tarde.
 
 ## Cómo visitarla como un local
 
@@ -54,4 +54,4 @@ Se puede pagar en efectivo y con tarjeta en todas partes. Evita a los vendedores
 
 ## Qué visitar cerca
 
-El Archiginnasio (antigua sede de la universidad, hogar del extraordinario Teatro Anatómico) está a dos minutos a pie hacia el sur. Las Due Torri, las torres medievales inclinadas de Bolonia, están a 10 minutos a pie hacia el este por via Rizzoli. El barrio del mercado Quadrilatero, un entramado de callejuelas con puestos de comida y delicatessen, se encuentra justo detrás del Palazzo dei Notai: ve con hambre.
+El Archiginnasio (antigua sede de la universidad, hogar del extraordinario Teatro Anatómico) está a dos minutos a pie hacia el sur. Las Due Torri, las torres medievales inclinadas de Bolonia, están a 10 minutos a pie hacia el este por via Rizzoli. El barrio del mercado Quadrilatero, un entramado de callejuelas con puestos de comida y delicatessen, se encuentra justo detrás del Palazzo dei Banchi, al este de la plaza. Ve con hambre.

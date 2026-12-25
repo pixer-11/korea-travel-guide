@@ -72,9 +72,9 @@ faq:
       leads east to Museum Island.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-02'
+updatedDate: '2026-12-25'
 ---
-Twelve sandstone columns, six on each side, carry a flat entablature across the eastern end of the Tiergarten. On top, a goddess drives four bronze horses toward Unter den Linden. You approach across a wide cobbled square closed to traffic, with embassies and grand hotels on three sides. Nothing stands between you and the columns except other visitors.
+Twelve sandstone columns, six on each side, carry a flat entablature across the eastern end of the Tiergarten. On top, a goddess drives four copper horses toward Unter den Linden. You approach across a wide cobbled square closed to traffic, with embassies and grand hotels on three sides. Nothing stands between you and the columns except other visitors.
 
 ## A gate built for peace
 
@@ -82,7 +82,7 @@ Carl Gotthard Langhans designed it between 1788 and 1791 for the Prussian king F
 
 Johann Gottfried Schadow sculpted the Quadriga on top. The charioteer was first meant as Eirene, goddess of peace. That meaning did not survive long. Napoleon carted the whole group off to Paris in 1806. When it came home in 1814, the figure became Victoria, and an iron cross and Prussian eagle were added to her staff.
 
-The gate came through the Second World War badly scarred. The Quadriga you see today was recast in the 1950s from plaster moulds of the original. The sandstone was given a full restoration between 2000 and 2002.
+The gate came through the Second World War badly scarred. The Quadriga you see today was recreated in the 1950s in hammered copper using plaster moulds of the original. The sandstone was given a full restoration between 2000 and 2002.
 
 ## The Wall years, written in the pavement
 
@@ -102,7 +102,7 @@ After dark the gate is floodlit, and the square empties out a good deal. If you 
 
 ## Getting to Pariser Platz
 
-Brandenburger Tor station sits right under Unter den Linden. It is served by the U5 and by the S-Bahn lines S1, S2, S25 and S26. Follow the signs for Pariser Platz and you surface a short walk east of the columns. From Berlin Hauptbahnhof it is just a few stops on the U5 or S-Bahn.
+Brandenburger Tor station sits right under Unter den Linden. It is served by the U5 and by the S-Bahn lines S1, S2, S25 and S26. Follow the signs for Pariser Platz and you surface a short walk east of the columns. From Berlin Hauptbahnhof, take the U5 two stops or change S-Bahn trains at Friedrichstraße.
 
 Bus 100, the double-decker that runs between Zoologischer Garten and Alexanderplatz, also passes nearby. It doubles as a cheap sightseeing ride. On foot, the gate sits at the western end of Unter den Linden, so walking from Museum Island down the boulevard brings you straight to it.
 
@@ -131,8 +131,8 @@ The square was rebuilt after reunification, and its buildings are worth a slow l
 
 ## Where to walk next
 
-The gate works best as one stop on a loop through central Berlin. The Reichstag, with its glass dome, is a few minutes' walk north; dome visits need advance registration on the Bundestag website. A short walk south brings you to the Memorial to the Murdered Jews of Europe, with its field of concrete stelae.
+The gate works best as one stop on a loop through central Berlin. The Reichstag, with its glass dome, is a few minutes' walk north; book the dome online or, if places remain, register at the visitor centre at least two hours ahead. A short walk south brings you to the Memorial to the Murdered Jews of Europe, with its field of concrete stelae.
 
 West of the gate, the Tiergarten opens up, and Straße des 17. Juni leads to the Victory Column. East, Unter den Linden runs past the Humboldt University and the State Opera towards Museum Island.
 
-Big events also land here. The Berlin Marathon finishes just past the gate, and the New Year's Eve party fills the stretch towards the Victory Column. On those days access is fenced and controlled, so check the city's event notices before planning around them.
+Big events also land here. The Berlin Marathon finishes just past the gate, and New Year's Eve celebrations at the gate may require a ticket. On those days access is fenced and controlled, so check the city's event notices before planning around them.

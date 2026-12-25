@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: chamonix-telepherique-aiguille-du-midi
-srcHash: 'fa8c99baa884'
+srcHash: '4b80b58a1931'
 title: 'Teleférico de la Aiguille du Midi: guía de viaje de Chamonix (4.7★)'
 description: Desde el extremo sur del centro de Chamonix, el teleférico de la Aiguille du Midi sube en dos tramos hasta una cumbre de 3,842 metros situada frente al Mont Blanc. Con una valoración de 4.7★ (16,547 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y consejos prácticos.
 quickAnswer: Desde el extremo sur del centro de Chamonix, el teleférico de la Aiguille du Midi (Téléphérique Aiguille du Midi) sube en dos tramos hasta una cumbre de 3,842 metros situada frente al Mont Blanc. Lo más recomendable es reservar por internet con antelación un billete con hora asignada y elegir la cabina más temprana posible, porque las mañanas suelen ser las más despejadas. Calcule media jornada para la visita. Haga el tiempo que haga en el pueblo, lleve ropa de abrigo de verdad y gafas de sol.
@@ -9,13 +9,13 @@ faq:
   - q: ¿Cómo se llega a la estación del teleférico de la Aiguille du Midi?
     a: La estación inferior se encuentra en 100 Place de l'Aiguille du Midi, en el límite sur del centro peatonal de Chamonix. Desde la estación de tren de Chamonix-Mont-Blanc (línea Mont-Blanc Express) hay un paseo llano de unos 10 a 15 minutos. Los aparcamientos cercanos se llenan pronto los días despejados.
   - q: ¿Cuál es el mejor momento del día para subir?
-    a: A primera hora de la mañana. Las cumbres alpinas suelen amanecer despejadas y las nubes tienden a formarse con el paso de las horas. Antes de ir, consulte las cámaras web de la cumbre en la página de la Compagnie du Mont-Blanc. Si desde el pueblo ve el pico cubierto, es mejor dejarlo para otro día.
+    a: A primera hora de la mañana. Las cumbres alpinas suelen amanecer despejadas y las nubes tienden a formarse con el paso de las horas. Antes de ir, consulte las cámaras web de la cumbre en la página de la Compagnie du Mont-Blanc. Si las cámaras de la cumbre siguen mostrando niebla, valore ir otro día.
   - q: ¿Cuánto tiempo hay que reservar para la visita?
     a: Para la ida y la vuelta conviene contar con media jornada, que incluye el tiempo en las terrazas de la cumbre y el cambio de cabina en Plan de l'Aiguille. Si además quiere tomar en verano la telecabina hasta Pointe Helbronner, en Italia, o recorrer a pie el Grand Balcon Nord hasta Montenvers, prevea el día entero.
   - q: ¿Me afectará la altitud?
-    a: Es posible. En unos veinte minutos se asciende hasta los 3,842 metros, y es habitual notar cierto mareo o dolor de cabeza. Muévase despacio, beba agua y baje si los síntomas empeoran. Las personas con problemas cardíacos o respiratorios deben consultar a un médico antes de subir.
+    a: Es posible. En unos veinte minutos se asciende hasta los 3,842 metros, y es habitual notar cierto mareo o dolor de cabeza. Muévase despacio, beba agua y baje si los síntomas empeoran. La compañía desaconseja la subida a las personas con problemas cardíacos. Si tiene problemas respiratorios, consulte antes a un médico.
   - q: ¿Es necesario reservar con antelación?
-    a: En temporada alta, sí. La Compagnie du Mont-Blanc vende en su página web billetes con hora de embarque asignada y publica allí las tarifas vigentes. Los días despejados de verano, las plazas de venta directa en taquilla pueden agotarse muy pronto.
+    a: Es obligatorio reservar fecha y hora en cualquier temporada. En invierno, la última subida con billete de ida y vuelta sale a las 15:00 y la última cabina de bajada, a las 16:30. La Compagnie du Mont-Blanc vende en su página web billetes con hora de embarque asignada y publica allí las tarifas vigentes. Los días despejados de verano, las plazas de venta directa en taquilla pueden agotarse muy pronto.
 ---
 
 Sitúese en la Place de l'Aiguille du Midi y mire hacia arriba. Desde el tejado de la estación, los cables se alejan en dirección a una aguja de granito tan alta que parece pintada sobre el cielo. Ese es su destino: una cima a 3,842 metros de altura, justo enfrente del Mont Blanc, con los glaciares de por medio. El trayecto dura unos veinte minutos.
@@ -36,7 +36,7 @@ La estación inferior se encuentra en 100 Place de l'Aiguille du Midi, en el lí
 
 - **A pie desde el pueblo:** siga hacia el sur las indicaciones que bordean el río Arve y deje atrás los bloques de apartamentos de Chamonix Sud.
 - **En coche:** junto a la estación hay aparcamientos públicos, aunque se llenan las mañanas despejadas de verano. Resulta más sencillo alojarse en el pueblo e ir andando.
-- **En autobús urbano:** los autobuses del valle de Chamonix tienen parada cerca. Quienes se alojan en el valle suelen recibir una tarjeta de huésped que cubre el transporte local; pídala en su hotel.
+- **En autobús urbano:** los autobuses del valle de Chamonix tienen parada cerca. Pida en su hotel la tarjeta de huésped. Permite comprar con antelación billetes de autobús diurnos con descuento, pero la tarjeta por sí sola no sirve para viajar.
 
 ## En la cumbre: terrazas, túneles y el cubo de cristal
 
@@ -46,7 +46,7 @@ Desde allí arriba se contempla:
 
 - **El Mont Blanc**, justo enfrente, con la cúpula de su cima tan cerca que se distingue la ruta de los alpinistas.
 - **La Vallée Blanche**, la cuenca glaciar donde arranca el famoso descenso de esquí fuera de pista.
-- **Las Grandes Jorasses y las Aiguilles de Chamonix**, las agujas rocosas que jalonan la frontera con Italia.
+- **Las Grandes Jorasses y las Aiguilles de Chamonix**, picos rocosos que se alzan en la frontera italiana y sobre el valle de Chamonix, respectivamente.
 - **El valle de Chamonix**, casi 3,000 metros más abajo, donde el pueblo queda reducido a una mancha gris.
 
 La parada más célebre es el **Paso al Vacío** (*Le Pas dans le Vide*), un cubo de cristal anclado a la pared rocosa, con suelo transparente y aproximadamente un kilómetro de aire bajo los pies. Suele tener su propia cola: la gente espera su turno, entra para hacerse una foto y vuelve a salir.
@@ -60,7 +60,7 @@ En ningún otro punto del viaje pesará tanto la altitud. En unos veinte minutos
 - **Muévase despacio** por las escaleras y haga pausas en las terrazas.
 - **Beba agua** y deje la cerveza de celebración para cuando esté de vuelta abajo.
 - **Baje** si el mareo o el dolor de cabeza empeoran. El descenso es el mejor remedio.
-- **Consulte antes a un médico** si padece problemas cardíacos o respiratorios, o si está embarazada. Lo mismo vale para los niños muy pequeños.
+- **Consulte antes a un médico** si tiene problemas respiratorios o está embarazada. La compañía desaconseja la subida a las personas con problemas cardíacos. Los menores de tres años no pueden subir y se desaconseja la visita a los menores de cinco.
 
 El frío también sorprende a muchos visitantes. Incluso en agosto, la temperatura en la cumbre puede quedarse muy por debajo de cero, con viento barriendo las terrazas. Lleve una chaqueta de abrigo, gorro y guantes. El reflejo del sol en el glaciar es intensísimo, así que no olvide gafas de sol y protector solar.
 
@@ -68,7 +68,7 @@ El frío también sorprende a muchos visitantes. Incluso en agosto, la temperatu
 
 El tiempo condiciona toda la visita. Las cumbres alpinas suelen amanecer despejadas, y las nubes tienden a acumularse en torno a ellas a medida que la tarde se calienta. Por eso las primeras cabinas son las más codiciadas.
 
-Antes de decidirse, consulte las cámaras web y el estado de la cumbre en la página de la Compagnie du Mont-Blanc. Si desde el pueblo la aguja aparece envuelta en nubes, casi con total seguridad arriba no verá más que blanco. Como el sentido de la subida son las vistas, más vale tener un día flexible que un plan cerrado. Además, el viento puede obligar a detener el teleférico por completo.
+Antes de decidirse, consulte las cámaras web y el estado de la cumbre en la página de la Compagnie du Mont-Blanc. Aunque las nubes oculten la aguja desde el pueblo, la cumbre puede estar despejada por encima de ellas. Como el sentido de la subida son las vistas, más vale tener un día flexible que un plan cerrado. Además, el viento puede obligar a detener el teleférico por completo.
 
 En verano funciona otra telecabina, la Panoramic Mont-Blanc, que cruza los glaciares desde la cumbre hasta Pointe Helbronner, en la vertiente italiana. Si tiene previsto hacer esa travesía, vaya temprano, porque las colas crecen conforme avanza el día.
 

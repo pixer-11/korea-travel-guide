@@ -21,11 +21,10 @@ gallery:
 place:
   id: ChIJw7aG_QY1eUcRFtQJWKmcCyc
   name: Galleria Vittorio Emanuele II
-  address: '20123 Milan, Metropolitan City of Milan, Italy'
+  address: Galleria Vittorio Emanuele II, 20121 Milano MI, Italy
   rating: 4.7
   userRatingsTotal: 117804
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=2813514643363451926&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=2813514643363451926&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 45.4658434
   lng: 9.1899401
@@ -92,7 +91,7 @@ faq:
     a: The Duomo di Milano and its rooftop terraces are right at one end, and Teatro alla Scala opera house is a two-minute walk at the other end of the arcade.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-17'
+updatedDate: '2026-12-25'
 ---
 
 ## Why go
@@ -103,15 +102,15 @@ This is the Galleria Vittorio Emanuele II, built in the 1860s-70s and named for 
 
 ## What you'll actually see
 
-The floor mosaics are the detail everyone photographs, especially the Turin bull, tradition says spinning three times on your heel on the bull's more sensitive anatomy brings good luck, and you'll see a shallow worn patch in the marble where a century of visitors has done exactly that. Overhead, the glass-and-iron vault (restored more than once, including after WWII bombing damage) throws diffused light down four wings that funnel out toward the Duomo, La Scala opera house, Via Dante and Corso Vittorio Emanuele.
+Everyone photographs the floor mosaics, especially the Turin bull. Tradition says spinning three times on your heel on the bull's more sensitive anatomy brings good luck. The ritual wears down the marble, which was restored in June 2026. Overhead, the glass-and-iron vault (restored more than once, including after WWII bombing damage) throws diffused light down four wings that funnel out toward the Duomo, La Scala opera house, Via Silvio Pellico and Via Ugo Foscolo.
 
-High-end boutiques line the ground floor, but look up at the frescoed spandrels and allegorical figures representing Art, Industry, Science and Agriculture. The Galleria was conceived as a monument to a newly unified Italy, not just a shopping strip.
+High-end boutiques line the ground floor, but look up at the ends of the shorter wings to see mosaics representing Art, Industry, Science and Agriculture. The Galleria was conceived as a monument to a newly unified Italy, not just a shopping strip.
 
 ## Eating and drinking here
 
-Camparino in Galleria, at the Duomo end, is the historic bar where Campari itself was born, all Art Nouveau mirrors and brass fittings. A coffee or aperitivo here costs more than elsewhere in Milan, but you're paying for the room as much as the drink. Savini, an old-school Milanese restaurant, has occupied a corner of the Galleria for well over a century.
+Camparino in Galleria, at the Duomo end, is the historic bar opened by Davide Campari in 1915, all Art Nouveau mirrors and brass fittings. A coffee or aperitivo here costs more than elsewhere in Milan, but you're paying for the room as much as the drink. Savini, an old-school Milanese restaurant, has occupied a corner of the Galleria for well over a century.
 
-There are gelato counters and a McDonald's too (itself controversially housed in a landmarked space), so the Galleria spans the full range from tourist-trap to genuine Milanese institution, choose accordingly.
+There are gelato counters too. The Galleria has everything from tourist traps to genuine Milanese institutions, so choose accordingly.
 
 ## Getting there
 

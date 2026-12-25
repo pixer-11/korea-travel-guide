@@ -58,17 +58,17 @@ faq:
   - q: What's the best time of day to visit?
     a: Early morning before 9am or evening after 7pm are calmest and give the best light on the facade; midday and weekend afternoons draw the biggest crowds.
   - q: Is it worth buying tickets in advance?
-    a: Yes, buying timed-entry tickets online for the Duomo and its rooftop terraces in advance lets you skip the on-site queues, which can be long, especially in the middle of the day.
+    a: Yes, buying timed-entry tickets online for the Duomo and its rooftop terraces in advance lets you skip the ticket-office queue. Allow extra time for security checks, especially at midday.
   - q: What else is near Piazza del Duomo?
     a: The Royal Palace (Palazzo Reale) sits right on the square, and the Galleria Vittorio Emanuele II arcade opens directly off it, leading toward La Scala opera house a short walk away.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-17'
+updatedDate: '2026-12-25'
 ---
 
 ## Why go
 
-You come up out of the metro and the light changes first, the street narrows, then suddenly opens, and there it is: the Duomo's facade, white and grey-veined marble stacked with spires, saints, and gargoyles, over three thousand statues in total if you believe the guides (and it's roughly true). Piazza del Duomo isn't a quiet monument you admire from a distance; it's Milan's living room, ringed by pigeons, street performers, gelato carts, and the constant low hum of a city that never quite stops moving through it.
+You climb the metro stairs into daylight, and the square opens up before you. There it is, the Duomo's facade, white and grey-veined marble stacked with spires, saints, and gargoyles, over three thousand statues in total if you believe the guides (and it's roughly true). Piazza del Duomo isn't a quiet monument you admire from a distance; it's Milan's living room, ringed by pigeons, street performers, gelato carts, and the constant low hum of a city that never quite stops moving through it.
 
 This is the spot every Milan itinerary starts from, and for good reason, within a two-minute walk you've got the cathedral, the Royal Palace (Palazzo Reale), and the glass-vaulted Galleria Vittorio Emanuele II, one of the world's oldest shopping arcades.
 
@@ -78,7 +78,7 @@ The piazza sits directly above the Duomo metro station, served by the M1 (red) a
 
 ## What to see
 
-The cathedral itself is the obvious centerpiece, its facade took nearly six centuries to complete, a patchwork of Gothic spires and later neoclassical additions that somehow reads as unified from a distance. To its left, the Royal Palace hosts rotating art exhibitions in a building that once housed Milan's rulers. Behind you as you face the Duomo, the mouth of the Galleria opens up: check the mosaic floor for the bull (Torino's symbol) and spin on its groin with your heel for luck, a habit so worn into the marble you can see the depression underfoot.
+The cathedral took nearly six centuries to complete. From a distance, the Gothic spires and the elaborate marble carvings of the facade form a surprisingly harmonious whole. As you face the Duomo, the Royal Palace on your right hosts rotating art exhibitions in a building that once housed Milan's rulers. On your left is the entrance to the Galleria: look for the mosaic bull, Turin's symbol. Three turns on your heel over its groin are said to bring good luck. The worn mosaic was restored in 2026.
 
 Overhead, the arcade's iron-and-glass roof throws diagonal light across the cafés and boutiques below. Don't skip looking up at the Duomo's roof terraces, accessible by stairs or elevator (book tickets in advance), where you walk among the spires at close range with the city sprawling out below.
 
@@ -90,7 +90,7 @@ Evenings after dinner are a close second: the floodlit facade takes on a warmer,
 
 ## How to visit like a local
 
-Don't expect to have this place to yourself. It's one of the most visited squares in Italy, not a hidden corner, so plan around the crowds rather than hoping to avoid them entirely. The single biggest mistake visitors make is queuing for cathedral or rooftop tickets on-site in the middle of the day; buy timed-entry tickets online in advance and you'll skip the worst of the line.
+Don't expect to have this place to yourself. It's one of the most visited squares in Italy, not a hidden corner, so plan around the crowds rather than hoping to avoid them entirely. The single biggest mistake visitors make is queuing for cathedral or rooftop tickets on-site in the middle of the day; buy timed-entry tickets online in advance to avoid the ticket-office queue.
 
 Most cafés and shops around the piazza take cards and contactless payment without issue, though carrying some small cash is useful for street vendors and the occasional gelato stand. If you want a coffee, stand at the bar rather than sitting at a table. It's cheaper and it's how Milanese actually drink their espresso, in two minutes, standing up.
 

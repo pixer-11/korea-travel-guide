@@ -17,14 +17,14 @@ place:
 tags:
   - lake khuvsgul
   - top attraction
-quickAnswer: Khuvsgul Lake is in Khövsgöl province in far northern Mongolia, and the usual way in is through Khatgal, a village at its southern tip about 100km from the provincial capital Mörön. Go in June to August for open water, ger camps and horse treks along the larch-forested shores. Go in deep winter if you want to walk on solid ice.
+quickAnswer: Khuvsgul Lake is in Khövsgöl province in far northern Mongolia, and the usual way in is through Khatgal, a village at its southern tip about 100km from the provincial capital Mörön. Go from late June through August for open water, ger camps and horse treks along the larch-forested shores. In winter, walk on the ice only where local authorities allow it.
 faq:
   - q: How do I get to Khuvsgul Lake from Ulaanbaatar?
     a: Fly or drive to Mörön, the capital of Khövsgöl province, then take a jeep or shared minivan about 100km north to Khatgal at the lake's southern tip.
   - q: When is the best time to visit Khuvsgul Lake?
-    a: June to August, when the water is open and ger camps, horse treks and kayaking are running. In winter the lake freezes solid, and Khatgal holds an ice festival in late winter.
+    a: Late June to August, when the lake is usually ice-free and ger camps, horse treks and kayaking are running. The lake ices over in winter, and Khatgal holds an ice festival toward the end of the season.
   - q: How many days should I spend at the lake?
-    a: Plan 3–5 days. Getting there from Ulaanbaatar takes about a day each way, so a shorter trip leaves you very little time on the shore.
+    a: Plan 3–5 days. Allow about a day each way by road from Ulaanbaatar. Flying to Mörön leaves more time at the lake.
   - q: Can I visit the reindeer herders from the lake?
     a: The Dukha (Tsaatan) live in the remote taiga west of the lake. Reaching their camps means a multi-day trip with a guide, usually on horseback. Reindeer near the lakeside tracks have usually been brought down for visitors.
   - q: Is there a park fee?
@@ -39,6 +39,7 @@ heroImage:
   focus:
     x: 50
     'y': 50
+updatedDate: '2026-12-25'
 ---
 
 ## A sea in the mountains
@@ -51,11 +52,11 @@ The water is clear enough to see stones well below the surface, and it stays col
 
 Most trips start with a domestic flight or a long road journey from Ulaanbaatar to Mörön. From there it is about 100km north to Khatgal by jeep or shared minivan. Khatgal is the practical base, with guesthouses, small shops and the park checkpoint.
 
-Khövsgöl Lake National Park covers the lake and its shores. You pay a park entry fee at the checkpoint, and the current amount is posted there. Most ger camps line the west shore north of Khatgal around Jankhai, reached by rough tracks. The east shore is wilder and much harder to drive.
+Khövsgöl Lake National Park covers the lake and its shores. You pay a park entry fee at the checkpoint, and the current amount is posted there. Most ger camps line the west shore north of Khatgal around Jankhai, reached by the paved road from Khatgal. The east shore is wilder and much harder to drive.
 
-- **How long:** plan 3–5 days. The journey alone takes a full day each way.
-- **Summer (June–August):** open water, camps operating, horse and kayak trips.
-- **Winter:** the lake freezes thick enough for vehicles to cross. Khatgal holds an ice festival in late winter.
+- **How long:** plan 3–5 days. Allow a full day each way by road, less if you fly to Mörön.
+- **Summer (June–August):** camps open and horse treks run. For kayaking, aim for late June onward.
+- **Winter:** ice thickness varies. Do not drive onto the frozen lake. Khatgal holds an ice festival in late winter.
 - **Shoulder months:** many camps close and nights drop well below freezing.
 
 ## On the shore and in the saddle
