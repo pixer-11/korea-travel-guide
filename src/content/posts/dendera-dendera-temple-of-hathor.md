@@ -63,38 +63,21 @@ place:
 tags:
   - dendera
   - hidden gem
-quickAnswer: >-
-  Dendera Temple of Hathor stands on the west bank of the Nile opposite Qena,
-  roughly 1.5 hours' drive north of Luxor. Its painted astronomical ceiling and
-  rooftop zodiac chapel are among the best-preserved temple interiors in Egypt.
-  It is currently open 7am–5pm, and the quietest windows are usually 7am–8am and
-  4pm–5pm.
+quickAnswer: Dendera Temple of Hathor stands on the west bank of the Nile opposite Qena, roughly 1.5 hours' drive north of Luxor. Its painted astronomical ceiling and rooftop zodiac chapel are among the best-preserved temple interiors in Egypt. It's open 7am–5pm, with last entry at 4pm. The quietest times are usually 7am–8am and the final hour before closing.
 faq:
   - q: How do I get to Dendera Temple from Luxor?
-    a: >-
-      Most visitors hire a private car or taxi for the drive, which takes about
-      1.5 hours. You can also take the train to Qena and a short taxi across the
-      Nile to the temple.
+    a: Most visitors hire a private car or taxi for the drive, which takes about 1.5 hours. You can also take the train to Qena and a short taxi across the Nile to the temple.
   - q: When is the quietest time to visit?
-    a: >-
-      Usually 7am–8am and 4pm–5pm on both weekdays and weekends. Avoid weekends
-      between 8am and 2pm, which are typically the busiest hours.
+    a: Usually 7am–8am and 4pm–5pm on both weekdays and weekends. For the latter, enter before 4pm. Avoid weekends between 8am and 2pm, which are typically the busiest hours.
   - q: What are the opening hours?
-    a: >-
-      At the moment it opens 7am–5pm. Hours at Egyptian sites can shift by
-      season and on holidays, so confirm on the official antiquities site before
-      going.
+    a: It's open 7am–5pm, with last entry at 4pm. Hours at Egyptian sites can shift by season and on holidays, so confirm on the official antiquities site before going.
   - q: How long should I spend at Dendera?
-    a: >-
-      Allow two to three hours to see the hypostyle hall, the roof chapels, the
-      crypts, the Cleopatra relief and the grounds.
+    a: Allow two to three hours to see the hypostyle hall, the roof chapels, the crypts, the Cleopatra relief and the grounds.
   - q: Is the original Dendera zodiac still at the temple?
-    a: >-
-      No. The original was removed in the 19th century and is in the Louvre in
-      Paris. The rooftop Osiris chapel has a cast of it.
+    a: No. The original was removed in the 19th century and is in the Louvre in Paris. The rooftop Osiris chapel has a cast of it.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-09'
+updatedDate: '2026-12-25'
 ---
 
 ## Under Nut's Blue Body
@@ -108,7 +91,7 @@ Most of what you see dates from the Ptolemaic and Roman periods. The temple was 
 The main hall holds people longest. The rest of the complex rewards anyone who keeps walking:
 
 - **The roof stairs.** Two staircases carry reliefs of priests in procession, climbing on one side and descending on the other, as they did at the New Year festival.
-- **The Osiris chapel on the roof.** It has a cast of the circular Dendera zodiac. The original ceiling was removed in the 19th century and is now in the Louvre.
+- **The Osiris chapel on the roof.** It has a cast of the circular Dendera zodiac. The original zodiac relief was removed in the 19th century and is now in the Louvre.
 - **The crypts.** These narrow passages in the walls hold the much-discussed "Dendera light" reliefs. Bring a torch.
 - **The rear outer wall.** Cleopatra VII and her son Caesarion appear here in large relief, making offerings.
 - **The grounds.** Look for the birth houses (mammisi), a sanatorium and the sunken sacred lake, now planted with palms.
@@ -121,13 +104,13 @@ Most visitors come as a day trip from Luxor by private car or taxi, and the driv
 
 Trains run from Luxor to Qena. From the station it is a short taxi ride across the Nile bridge to the temple. Some Nile cruises also stop nearby.
 
-The current schedule is 7am–5pm. Ancient sites in Egypt can change their hours by season and on holidays, so check the official antiquities site before you set out.
+The temple is open 7am–5pm, with last entry at 4pm. Ancient sites in Egypt can change their hours by season and on holidays, so check the official antiquities site before you set out.
 
 ## Timing It Around the Tour Vans
 
 Dendera is well known and sits on the Luxor day-trip circuit. It is busiest on weekends between 8am and 2pm, when the minibuses from Luxor tend to arrive together. Try not to land in the hypostyle hall in that window.
 
-Arrive between 7am and 8am, or come between 4pm and 5pm. Either way you can usually stand under the ceiling with only the guards for company.
+Arrive between 7am and 8am, or around 2pm to 3pm for an afternoon visit. The hall is often quiet just after opening and in the last hour before closing.
 
 Practical habits that help here:
 

@@ -1,21 +1,21 @@
 ---
 lang: es
 slug: edinburgh-palace-of-holyroodhouse
-srcHash: '80e0d43544c8'
+srcHash: 'eb4508daccf3'
 title: 'Palacio de Holyroodhouse: guía de viaje de Edimburgo (4.6★)'
 description: 'Residencia oficial del monarca en Escocia, el Palacio de Holyroodhouse se alza al final de la Milla Real (Royal Mile), en Canongate, dentro de la Ciudad Vieja de Edimburgo. 4.6★ (23,629 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: Al final de la Milla Real (Royal Mile), en Canongate, dentro de la Ciudad Vieja de Edimburgo, se encuentra el Palacio de Holyroodhouse, residencia oficial del monarca en Escocia. Conviene reservar entre 1.5 y 2 horas para recorrer los Aposentos de Estado, las estancias de María Estuardo y las ruinas de la Abadía de Holyrood. Los fines de semana registran la mayor afluencia de 10am a 5pm, así que es preferible ir un lunes, jueves o viernes, o llegar a la apertura de las 9:30am.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Palacio de Holyroodhouse?
-    a: Los fines de semana registran la mayor afluencia de 10am a 5pm, así que conviene evitar el sábado y el domingo en esa franja. Lo ideal es ir un lunes, jueves o viernes y, a ser posible, llegar a la apertura de las 9:30am. Actualmente cierra los martes y miércoles.
+    a: Los fines de semana registran la mayor afluencia de 10am a 5pm, así que conviene evitar el sábado y el domingo en esa franja. Lo ideal es ir un lunes, jueves o viernes y, a ser posible, llegar a la apertura de las 9:30am. Fuera del verano suele cerrar los martes y miércoles.
   - q: ¿Cuánto tiempo hace falta para visitar Holyroodhouse?
-    a: Calcule entre 1.5 y 2 horas para los Aposentos de Estado, las estancias de María Estuardo y la Abadía de Holyrood. Necesitará más si piensa ver el jardín o la Queen's Gallery, o si quiere subir después a Arthur's Seat.
+    a: Calcule entre 1.5 y 2 horas para los Aposentos de Estado, las estancias de María Estuardo y la Abadía de Holyrood. Necesitará más si piensa ver el jardín o la King's Gallery, o si quiere subir después a Arthur's Seat.
   - q: ¿Cómo se llega desde la estación de Edinburgh Waverley o desde el castillo?
-    a: Desde Waverley hay unos 15–20 minutos a pie por la Milla Real o por Calton Road. Desde el Castillo de Edimburgo, basta con bajar aproximadamente una milla por la Milla Real. La línea 35 de Lothian Buses también recorre Canongate hasta el palacio.
+    a: Desde Waverley hay unos 15–20 minutos a pie por la Milla Real o por Calton Road. Desde el Castillo de Edimburgo, basta con bajar aproximadamente una milla por la Milla Real. La línea 35 de Lothian Buses para cerca del palacio, en Scottish Parliament, en Canongate.
   - q: ¿Cierra alguna vez el palacio a los visitantes?
     a: Sí. Cierra cuando la familia real se aloja en él, sobre todo durante la Semana de Holyrood, hacia finales de junio y principios de julio, y también con motivo de actos oficiales. Además, los días de apertura varían a lo largo del año, por lo que conviene consultar la web del Royal Collection Trust antes de ir.
   - q: ¿Qué se puede ver en los alrededores?
-    a: Justo enfrente se encuentra el Parlamento escocés. Al lado está la Queen's Gallery, que acoge exposiciones de la Colección Real. Detrás del palacio se elevan el parque de Holyrood y Arthur's Seat, y el resto de la Milla Real sube hasta el Castillo de Edimburgo.
+    a: Justo enfrente se encuentra el Parlamento escocés. Al lado está la King's Gallery, que acoge exposiciones de la Colección Real. Detrás del palacio se elevan el parque de Holyrood y Arthur's Seat, y el resto de la Milla Real sube hasta el Castillo de Edimburgo.
 ---
 
 ## Donde termina la Milla Real
@@ -32,8 +32,8 @@ Casi todo lo que se ve hoy data de la década de 1670. Fue entonces cuando Carlo
 
 No deje de fijarse en:
 
-- **El Salón del Trono**, que aún acoge recepciones e investiduras
-- **El Salón de Mañana** (Morning Drawing Room), con su recargado techo de yesería y sus tapices
+- **El Salón del Trono**, que aún acoge recepciones y otros actos de Estado
+- **La Cámara Privada** (Privy Chamber), conocida como Salón de Mañana en tiempos de la reina Victoria
 - **La Gran Galería**, la estancia más larga del palacio, cuyas paredes cubren los retratos de monarcas escoceses que Jacob de Wet pintó en la década de 1680
 
 La Gran Galería encierra una curiosidad célebre. Como De Wet carecía de un modelo fiel para muchos de los primeros reyes, buena parte de esos rostros son inventados y no pocos se parecen entre sí. Mientras recorre la sala de punta a punta, intente descubrir ese aire de familia.
@@ -50,7 +50,7 @@ Una placa señala el lugar donde, según la tradición, murió. Durante siglos, 
 
 La visita concluye al aire libre. Junto al palacio se alzan, sin techumbre, los restos de la Abadía de Holyrood, fundada por David I en 1128; el propio palacio nació a partir de su antigua hospedería. Sus arcos góticos se abren al cielo y en su interior reposan restos de la realeza escocesa.
 
-El jardín del palacio suele abrir durante los meses más cálidos. Desde allí se contemplan, por encima de los muros, los riscos de Salisbury Crags. Enfrente, la Queen's Gallery acoge exposiciones temporales de la Colección Real. Como requiere una entrada aparte, consulte antes la programación.
+El jardín abre todo el año si el tiempo lo permite y cierra antes en invierno. Desde allí se contemplan, por encima de los muros, los riscos de Salisbury Crags. Justo al lado, la King's Gallery acoge exposiciones temporales de la Colección Real. Requiere entrada aparte y permanece cerrada del 7 de diciembre de 2026 al 22 de abril de 2027.
 
 Si aún le quedan fuerzas, el parque de Holyrood comienza justo a sus espaldas. Subir a Arthur's Seat supone una auténtica caminata de una hora o más, de modo que es mejor dejarla para después del palacio.
 
@@ -60,7 +60,7 @@ Lo más sencillo es ir a pie, ya que desde la Ciudad Vieja todo el trayecto es c
 
 - **Desde la estación de Edinburgh Waverley:** unos 15–20 minutos por la Milla Real, o bien por Calton Road, un camino más llano
 - **Desde el Castillo de Edimburgo:** aproximadamente una milla en línea recta bajando por la Milla Real, es decir, 20–30 minutos si se detiene a curiosear por los callejones
-- **En autobús:** la línea 35 de Lothian Buses recorre Canongate hasta el palacio. Se admite el pago sin contacto.
+- **En autobús:** tome la línea 35 de Lothian Buses hasta Scottish Parliament y siga a pie por Canongate hasta el palacio. Se admite el pago sin contacto.
 
 En los alrededores escasea el aparcamiento y las calles son estrechas, por lo que conviene dejar el coche en otro lugar.
 
@@ -68,7 +68,7 @@ En los alrededores escasea el aparcamiento y las calles son estrechas, por lo qu
 
 Los fines de semana hay mucha gente. Sábados y domingos, la mayor afluencia se concentra de 10am a 5pm, es decir, prácticamente toda la jornada. Es entonces cuando se forman colas en la entrada y se atasca la escalera que sube a las estancias de María Estuardo.
 
-Actualmente, el palacio abre de 9:30am a 6pm los lunes, jueves, viernes, sábados y domingos, y cierra los martes y miércoles. Como los días y horarios varían a lo largo del año, consulte el calendario del mes en la web oficial del Royal Collection Trust. La mejor manera de evitar las aglomeraciones del fin de semana es acudir entre semana a las 9:30am.
+El palacio suele abrir de jueves a lunes, de 9:30 a 16:30 de noviembre a marzo y de 9:30 a 18:00 de abril a octubre. En verano abre a diario. Consulte en la web del Royal Collection Trust las excepciones, como el cierre del 23 al 26 de diciembre de 2026. La mejor manera de evitar las aglomeraciones del fin de semana es acudir entre semana a las 9:30am.
 
 Más determinante resulta la presencia de la familia real. Cuando esta se aloja en el palacio, la visita se suspende, sobre todo durante la Semana de Holyrood, hacia finales de junio y principios de julio, y también con motivo de otros actos oficiales. Compruebe las fechas de cierre antes de reservar, en especial en verano.
 
@@ -80,9 +80,9 @@ Esto es lo que le espera una vez dentro:
 
 - **Control de seguridad** en la entrada, con inspección de bolsos: lleve el equipaje justo
 - **Guía multimedia** incluida en la entrada. Recójala al principio, porque es la que narra la mayor parte de la historia de cada sala.
-- **Fotografía**: está restringida en los Aposentos de Estado, así que respete las indicaciones de cada estancia. En el patio de entrada y en la abadía, por lo general, sí se pueden hacer fotos.
+- **Fotografía**: está prohibido hacer fotos o grabar vídeos en todos los Aposentos de Estado. En el patio de entrada y en la abadía, por lo general, sí se pueden hacer fotos.
 - **Recorrido en sentido único**: el personal le irá guiando siempre en la misma dirección y resulta difícil volver a una sala ya visitada. Tómese su tiempo allí donde le apetezca.
 
-La escalera de caracol que conduce a las estancias de María Estuardo es estrecha y suele estar concurrida. Deje bajar a los demás antes de subir y no se detenga a mitad de camino para hacer fotos. Las personas con movilidad reducida deberían consultar al personal sobre la accesibilidad antes de empezar, pues la torre histórica apenas cuenta con accesos sin escalones.
+La escalera de caracol que conduce a las estancias de María Estuardo es estrecha y suele estar concurrida. Deje bajar a los demás antes de subir y no se detenga a mitad de camino para hacer fotos. El único acceso a las estancias de María Estuardo es una empinada escalera de caracol de 25 peldaños. La guía multimedia incluye vídeos y audios sobre la reina.
 
-Reserve un rato al final para la abadía, que muchos visitan con prisas. Al salir, se encontrará justo al lado de la Queen's Gallery y a los pies del parque de Holyrood, listo para elegir su siguiente destino.
+Reserve un rato al final para la abadía, que muchos visitan con prisas. Al salir, se encontrará justo al lado de la King's Gallery y a los pies del parque de Holyrood, listo para elegir su siguiente destino.

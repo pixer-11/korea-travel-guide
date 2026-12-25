@@ -1,6 +1,6 @@
 ---
 title: 'Chichu Art Museum: Naoshima Travel Guide (4.4★)'
-description: Chichu Art Museum sits on Naoshima, the art island a ferry ride from Takamatsu, and you need a timed ticket booked online in advance. 4.4★ (4,752 reviews). What visitors say, hours, and tips.
+description: Chichu Art Museum sits on Naoshima, the art island a ferry ride from Takamatsu, and admission is by timed ticket. 4.4★ (4,752 reviews). What visitors say, hours, and tips.
 country: Japan
 region: Naoshima
 category: attraction
@@ -60,50 +60,30 @@ place:
 tags:
   - naoshima
   - museum
-quickAnswer: >-
-  Chichu Art Museum sits on Naoshima, the art island a ferry ride from
-  Takamatsu, and you need a timed ticket booked online in advance. It opens
-  10am–5pm, with last entry an hour before closing, and it closes on Mondays (on
-  a Monday holiday it opens and closes the next day). Weekends are busy from
-  10am–4pm, so go on a weekday if you can, and plan on two to three hours plus
-  the ferry.
+quickAnswer: Chichu Art Museum sits on Naoshima, the art island a ferry ride from Takamatsu, and admission is by timed ticket. It opens 10am–5pm, with last entry at 4pm. The museum closes on Mondays (on a Monday holiday it opens and closes the next day). Maintenance closure runs from 12 January through 19 March 2027. Weekends are busy from 10am–4pm, so go on a weekday if you can, and plan on two to three hours plus the ferry.
 faq:
   - q: When is the quietest time to visit Chichu Art Museum?
-    a: >-
-      Weekends are busy from 10am–4pm, which covers most of the opening day. A
-      weekday visit, Tuesday to Friday, is the better choice. On weekends, book
-      the earliest or latest slot available.
+    a: Weekends are busy from 10am–4pm, which covers most of the opening day. A weekday visit, Tuesday to Friday, is the better choice. On weekends, book the earliest or latest slot available.
   - q: Do I need to book tickets in advance?
-    a: >-
-      Yes. Entry is by timed ticket booked on the official Chichu website, where
-      the current price is posted. Weekend slots sell out first.
+    a: No. You can buy a timed ticket at the counter if slots remain. Check the official website for online booking availability. Weekend slots sell out first.
   - q: How do I get from Takamatsu to Chichu Art Museum?
-    a: >-
-      Take a Shikoku Kisen ferry from Takamatsu Port to Miyanoura Port on
-      Naoshima. Then ride the town bus to Tsutsuji-so and change to the Benesse
-      shuttle to the museum. You can also rent a bike, ideally electric, at the
-      port.
+    a: Take a Shikoku Kisen ferry from Takamatsu Port to Miyanoura Port on Naoshima. Then ride the town bus to Tsutsuji-so and change to the Benesse shuttle to the museum. You can also rent a bike, ideally electric, at the port.
   - q: How long should I spend there?
-    a: >-
-      Two to three hours covers the galleries, the Chichu Garden and the café.
-      Add ferry and bus time, and pair it with the nearby Lee Ufan Museum or
-      Benesse House Museum for a full day trip.
+    a: Two to three hours covers the galleries, the Chichu Garden and the café. Add ferry and bus time, and pair it with the nearby Lee Ufan Museum or Benesse House Museum for a full day trip.
   - q: What days is it closed?
-    a: >-
-      It's closed on Mondays and open Tuesday to Sunday, 10am–5pm. Check the
-      official calendar for extra closures around public holidays.
+    a: It's normally open Tuesday to Sunday, 10am–5pm. The museum closes for maintenance from 12 January through 19 March 2027. Check the official calendar for extra closures around public holidays.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-12'
+updatedDate: '2026-12-25'
 ---
 
 ## A museum you walk down into
 
 From the road there's almost nothing to see. Tadao Ando built Chichu, whose name means "in the earth", mostly underground in a hillside on southern Naoshima. It opened in 2004. You see grass, a few concrete edges and a slot of sky.
 
-Inside, the building is bare poured concrete and sharp geometric courtyards. Daylight comes from above and does all the lighting. The rooms get brighter and dimmer as clouds pass, so the art looks different at noon than it does late in the afternoon.
+Inside, the building is bare poured concrete and sharp geometric courtyards. Daylight filters in from above, while some of Turrell's works use artificial light. The rooms get brighter and dimmer as clouds pass, so the art looks different at noon than it does late in the afternoon.
 
-## Three artists, three rooms
+## Three artists and their galleries
 
 The collection is tiny on purpose. Each artist gets a space designed around their work:
 
@@ -121,13 +101,13 @@ From Miyanoura, take the Naoshima town bus toward Tsutsuji-so. Then switch to th
 
 ## Timed tickets and other house rules
 
-You can't just walk up and get in. Book a time slot on the official Chichu website before your trip. The price is posted there too. Slots on weekends and holidays sell out first.
+You can buy a same-day ticket at the ticket centre if slots remain. When online sales are available, book ahead on the museum's website to secure your preferred time. Slots on weekends and holidays sell out first.
 
 - **Arrive early for your slot.** You check in at the ticket centre, then walk a short path uphill to the entrance.
-- **No photos** inside the museum. Staff will remind you. Phones go away once you pass the entrance.
+- **No photos beyond reception.** You can take pictures up to the reception area inside the building.
 - **Shoes off** for the Monet room. Wear shoes that are easy to slip on and off.
 - **Speak quietly.** The concrete carries every sound, and people around you are there for the silence.
-- **Mondays it's closed.** Check the official calendar for extra closures around public holidays.
+- **Usually closed on Mondays.** Check the official calendar for holiday changes and maintenance closures.
 
 ## Beating the weekend rush
 

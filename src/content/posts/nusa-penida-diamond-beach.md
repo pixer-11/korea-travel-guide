@@ -77,19 +77,19 @@ faq:
   - q: When is the quietest time to visit?
     a: The beach stays calm 7am–9am and 4pm–6pm on both weekdays and weekends; the windows to avoid are 10am–2pm on weekdays and 10am–3pm on weekends, when tour groups peak.
   - q: Can you swim at Diamond Beach?
-    a: Wading near shore is fine on calm days, but currents are strong. This isn't considered a safe swimming beach, so stay shallow and skip it if the surf looks rough.
+    a: Swimming is prohibited at Diamond Beach, even when the sea looks calm. Strong currents and unexpected waves can sweep you off your feet, so stay out of the water.
   - q: How do I get to Diamond Beach without a car?
     a: There's no public transit on Nusa Penida; rent a scooter or hire a driver from Sampalan or Toyapakeh harbor, roughly 45-60 minutes with some unpaved road near the end.
   - q: What else is nearby?
-    a: Atuh Beach and the Thousand Islands viewpoint are close by and often visited in the same trip since they share the same general access road and parking area.
+    a: Atuh Beach shares a car park with Diamond Beach. The nearby Thousand Islands viewpoint has a separate parking area a short drive away.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-13'
+updatedDate: '2026-12-25'
 ---
 
 ## Why go
 
-The name isn't hype. Diamond Beach earns it with a limestone arch jutting from the shallows and sand so pale it looks bleached, framed by cliffs on both sides.
+The name isn't hype. Diamond Beach earns it with diamond-shaped limestone rocks rising from the shallows and sand so pale it looks bleached, framed by cliffs on both sides.
 
 You reach it by descending a long, purpose-built staircase cut straight into the rock face. The walk down takes fifteen to twenty minutes; the walk back up, in Bali heat, takes longer and demands water.
 
@@ -101,11 +101,11 @@ Diamond Beach is on Nusa Penida's southeastern flank, near Pejukutan village, wi
 
 There's no public bus network on Penida, scooter rental or a private car-and-driver package are the realistic options. Park at the clifftop lot, where warungs and drink stalls cluster before the staircase begins.
 
-The path down is concrete with rails, but it's steep in sections and can turn slick right after rain.
+The steps cut into the limestone can be slippery after rain. The last stretch is particularly steep and narrow.
 
 ## What to see and do
 
-At the bottom, the beach curves between two headlands with that signature rock arch rising from the surf just offshore. The current here is genuinely strong, so this is a wading and photo beach, not a swimming spot, unless you're sticking close to shore on a calm day.
+At the bottom, the beach curves between two headlands with its distinctive diamond-shaped rocks rising from the surf just offshore. Swimming is prohibited here because of strong currents and unpredictable waves. Take photos from dry sand, well back from the water's edge.
 
 Bring:
 - Reef-safe sunscreen (little shade at midday)
@@ -120,7 +120,7 @@ Gates run 6am to 6pm every day, so there's no early sunrise or late sunset acces
 
 The exception is 10am to 3pm on weekends, when tour groups and day-trippers stack up on the staircase and sand. If you can, aim for the first or last couple of hours the gate is open.
 
-Dry season, roughly April through October, gives you calmer seas and a firmer staircase surface, useful given how exposed the descent is to weather.
+Dry season, roughly April through October, usually brings drier steps, but large swells remain a hazard, especially from June through August.
 
 ## How to visit like a local
 
@@ -128,6 +128,6 @@ Diamond Beach is firmly on the Nusa Penida circuit now, not a quiet find, so the
 
 Pay at the warungs in cash, small denominations, since change can be scarce this far from a bank. There's typically no formal entry fee to the beach itself, but parking and staircase-adjacent stalls run small, informal charges; keep some rupiah loose for that.
 
-The staircase has no real shoulder for passing, so locals and drivers move single file and let faster walkers go first. Do the same rather than pushing past on the outside edge. Don't attempt to swim past the shallows; the undertow here is a genuine hazard, not a formality.
+The staircase has no real shoulder for passing, so locals and drivers move single file and let faster walkers go first. Do the same rather than pushing past on the outside edge. Respect the swimming ban and stay out of the surf. Strong currents can sweep you away even close to shore.
 
 Most visitors combine Diamond Beach with Atuh Beach in the same trip since they share a parking and access area. Plan the pairing rather than doing separate round trips. The single biggest mistake newcomers make is underestimating the climb back up in full midday sun; carry more water than feels necessary and pace the ascent with breaks at the rest points built into the stairs.

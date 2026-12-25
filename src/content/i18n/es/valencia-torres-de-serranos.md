@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: valencia-torres-de-serranos
-srcHash: 'a957b85b1179'
+srcHash: '151d616cbffe'
 title: 'Torres de Serranos: guía para visitarlas en Valencia (4.6★)'
 description: 'Las Torres de Serranos, puerta gótica del siglo XIV, custodiaban la antigua entrada a la Valencia medieval. Merece la pena dedicarles una hora: tras subir su escalera de caracol, la azotea ofrece una panorámica de los jardines del antiguo cauce del Turia y de las cúpulas de azulejos del casco antiguo. 4.6★ (51,818 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: 'Las Torres de Serranos, puerta gótica del siglo XIV, custodiaban la antigua entrada a la Valencia medieval. Merece la pena dedicarles una hora: tras subir su escalera de caracol, la azotea ofrece una panorámica de los jardines del antiguo cauce del Turia y de las cúpulas de azulejos del casco antiguo. La franja más tranquila es de 10am a 11am todos los días (y los sábados, también de 2pm a 3pm). Las aglomeraciones llegan los sábados entre el mediodía y las 2pm y de 3pm a 6pm, y los domingos entre el mediodía y el cierre de las 2pm, así que el fin de semana conviene ir a primera hora (o a última, si es sábado). La entrada es económica y algunos días suele ser gratuita, aunque es mejor confirmar el horario y el precio vigentes antes de ir. Entre la subida y el rato en lo alto, la visita lleva unos 45–60 minutos.'
@@ -20,7 +20,7 @@ faq:
 
 ## Por qué ir
 
-Las Torres de Serranos se divisan mucho antes de llegar a ellas. Sobre la plaza se alzan dos torreones almenados de planta cuadrada, como la proa de un barco de piedra, y siglos de sol han pulido su piedra caliza clara hasta darle un tono miel. Construida a finales del siglo XIV, era una de las doce puertas de la antigua muralla de Valencia, y de las dos que se conservan es la que mejor ha llegado hasta hoy.
+Las Torres de Serranos se divisan mucho antes de llegar a ellas. Sobre la plaza se alzan dos torreones almenados de planta pentagonal, como la proa de un barco de piedra, y siglos de sol han pulido su piedra caliza clara hasta darle un tono miel. Construida a finales del siglo XIV, era una de las doce puertas de la antigua muralla de Valencia, y de las dos que se conservan es la que mejor ha llegado hasta hoy.
 
 Muchas de las llamadas «puertas del casco antiguo» se reducen a un simple arco que se mira de pasada. Esta, en cambio, se recorre por dentro, se sube y se pisa en lo más alto. Como recompensa, una vista de 360 grados: a un lado, la franja verde de los jardines del antiguo cauce del Turia; al otro, el Micalet de la catedral y la maraña de tejados de Ciutat Vella.
 
@@ -36,7 +36,7 @@ Las Torres de Serranos se encuentran en C. de la Blanqueria, 1, en el límite de
 
 El paseo es agradable de por sí: se pasa junto a fuentes y senderos bordeados de jacarandas, entre corredores que aprovechan el viejo cauce seco.
 
-También paran cerca, en el Paseo de la Pechina, varias líneas de autobús urbano. Las torres son además el broche natural de un paseo por el Barrio del Carmen, el barrio bohemio y lleno de murales que se extiende justo al otro lado de la muralla.
+Varias líneas de autobús urbano paran cerca, en Torres dels Serrans - Les Corts o Blanqueria - Pare d’Òrfens. Las torres son además el broche natural de un paseo por el Barrio del Carmen, el barrio bohemio y lleno de murales que se extiende justo al otro lado de la muralla.
 
 ## Cuándo ir
 
@@ -48,7 +48,7 @@ Las tardes de primavera y otoño resultan especialmente gratas, porque el calor 
 
 ## Qué combinar en los alrededores
 
-Al bajar, puede acercarse a las Torres de Quart, la otra puerta que sigue en pie, a 15 minutos a pie en el extremo opuesto del casco antiguo; si dispone de tiempo, compararlas merece la pena. Justo al otro lado de la muralla quedan a mano el Museo Fallero y el IVAM, el museo de arte contemporáneo, y algo más hacia el interior de Ciutat Vella esperan el Mercado Central y La Lonja de la Seda, antigua lonja de contratación declarada Patrimonio de la Humanidad por la UNESCO.
+Al bajar, puede acercarse a las Torres de Quart, la otra puerta que sigue en pie, a 15 minutos a pie hacia el suroeste, en el límite del casco antiguo; si dispone de tiempo, compararlas merece la pena. Dentro del casco antiguo queda a un paseo el IVAM, el museo de arte contemporáneo, y algo más hacia el interior de Ciutat Vella esperan el Mercado Central y La Lonja de la Seda, antigua lonja de contratación declarada Patrimonio de la Humanidad por la UNESCO.
 
 Reserve una hora para las torres o inclúyalas en una ruta de media jornada por el casco antiguo y los jardines del antiguo cauce.
 

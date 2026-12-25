@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: barcelona-la-colmena
-srcHash: '2ef2f2c48252'
+srcHash: '87f328dd6585'
 title: 'La Colmena: Guía de viaje de Barcelona (4,5★)'
 description: 'La Colmena es un histórico mostrador de repostería en la Plaça de l''Àngel, justo en el límite del Barrio Gótico, abierto todos los días de 9:00 a 21:00. 4,5★ (1.848 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: 'La Colmena es un histórico mostrador de repostería en la Plaça de l''Àngel, justo en el límite del Barrio Gótico, abierto todos los días de 9:00 a 21:00. Ve por el turrón, la fruta escarchada y las galletas de estilo tradicional, no a tomar un café sentado: no hay mesas, solo un mostrador de mármol y una cola. Los fines de semana están más tranquilos entre las 9:00 y las 12:00; evita pasar entre las 16:00 y las 20:00 en sábado o domingo, cuando el mostrador se llena.'
@@ -26,9 +26,9 @@ Esto no es una cafetería con sillones y lattes de leche de avena. Es una pastel
 
 ## Cómo llegar
 
-La tienda está justo donde la Carrer de la Llibreteria se encuentra con la Plaça de l'Àngel, a pocos pasos de la puerta de origen romano que da entrada al casco antiguo. La estación de metro más cercana es Jaume I, en la L4 (línea amarilla): al salir, estás a dos o tres minutos a pie en dirección a la Plaça de l'Àngel y la Catedral.
+La tienda está justo en la esquina de la Baixada de la Llibreteria con la Plaça de l'Àngel, a pocos pasos de donde se alzaba una de las puertas de la Barcelona romana. La estación de metro más cercana es Jaume I, en la L4 (línea amarilla): al salir, estás a dos o tres minutos a pie en dirección a la Plaça de l'Àngel y la Catedral.
 
-También se encuentra casi en la línea directa a pie entre la Catedral de Barcelona y la Plaça Sant Jaume, por lo que es fácil incluirla en un paseo por el Barrio Gótico en lugar de hacer un viaje especial. Si vienes desde Barceloneta o la zona de la playa, es una caminata llana y sencilla de 10 minutos subiendo por la Via Laietana.
+En el paseo entre la Catedral de Barcelona y la Plaça de Sant Jaume basta con desviarse un poco hacia la Plaça de l'Àngel para incluir la pastelería en el recorrido por el Barrio Gótico. Si vienes desde la playa de la Barceloneta, calcula unos 20 minutos a pie. El último tramo discurre por la Via Laietana.
 
 ## Qué ver (y qué comer)
 

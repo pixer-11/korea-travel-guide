@@ -58,44 +58,26 @@ place:
 tags:
   - kumamoto
   - park
-quickAnswer: >-
-  Suizenji Jojuen Garden sits on Suizenji Kōen in Chuo Ward, Kumamoto, and it's
-  open daily 8:30am to 5pm. Weekdays are calmer than weekends, when the paths
-  around the miniature Mount Fuji fill up between 10am and 4pm; if you're coming
-  on a weekday any time from 9am on tends to stay manageable. Budget 60 to 90
-  minutes to walk the full loop, longer if you stop for tea at the teahouse
-  overlooking the pond.
+quickAnswer: Suizenji Jojuen Garden sits on Suizenji Kōen in Chuo Ward, Kumamoto, and it's open daily 8:30am to 5pm. Weekdays are calmer than weekends, when the paths around the miniature Mount Fuji fill up between 10am and 4pm; if you're coming on a weekday any time from 9am on tends to stay manageable. Budget 30 to 40 minutes to walk the full loop, longer if you stop for tea at the teahouse overlooking the pond.
 faq:
   - q: What are the opening hours for Suizenji Jojuen Garden?
-    a: >-
-      It's open every day from 8:30am to 5pm, with no listed weekly closing day.
-      Confirm before visiting in case of seasonal changes.
+    a: It's open daily from 8:30am to 5pm, with last admission at 4:30pm. Confirm before visiting in case of seasonal changes.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekdays are calmer throughout the day, from 9am to 5pm. Weekends get busy
-      from 10am to 4pm, especially around the Mount Fuji mound, so aim for early
-      morning or late afternoon if you can only go on a weekend.
+    a: Weekdays are calmer throughout the day, from 9am to 5pm. Weekends get busy from 10am to 4pm, especially around the Mount Fuji mound, so aim for early morning or around 4pm if you can only go on a weekend.
   - q: How long should I spend at the garden?
-    a: >-
-      Most visitors need 60 to 90 minutes to walk the full pond loop, visit
-      Izumi Shrine, and stop for tea at the teahouse.
+    a: Most visitors need 60 to 90 minutes to walk the full pond loop, visit Izumi Shrine, and stop for tea at the teahouse.
   - q: How do I get to Suizenji Jojuen from central Kumamoto?
-    a: >-
-      Take the city tram to the Suizenji-Koen stop, then walk a short distance
-      to the entrance. From Kumamoto Station, the whole trip takes around 30
-      minutes; taxis are also a practical option.
+    a: Take the city tram to the Suizenji-Koen stop, then walk a short distance to the entrance. From Kumamoto Station, the whole trip takes around 40 minutes; taxis are also a practical option.
   - q: What else is nearby worth combining with this visit?
-    a: >-
-      Kumamoto Castle is the standard pairing, though it's on the opposite side
-      of the city center, so plan it as a separate stop rather than a walk-over.
+    a: Kumamoto Castle is the standard pairing, though it's on the opposite side of the city center, so plan it as a separate stop rather than a walk-over.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-19'
+updatedDate: '2026-12-25'
 ---
 
 Suizenji Jojuen Garden is built around a single joke of scale: a whole miniature version of the Tokaido road, the old highway linking Kyoto and Edo, compressed into a walking loop around a spring-fed pond. The centerpiece is a grass mound shaped, unmistakably, like Mount Fuji, clipped low and cone-shaped so it reads as the mountain from every angle on the path.
 
-It's a strolling garden in the classic Edo-period style, meaning it was designed to be walked, not viewed from one fixed point. The Hosokawa clan, who ruled the Kumamoto domain, began laying it out in 1636 and successive lords kept adding to it over roughly 80 years. What you're walking through today is that accumulated, deliberate landscape: clipped pines, stone bridges, a lake fed by underground springs from Mount Aso.
+It's a strolling garden in the classic Edo-period style, meaning it was designed to be walked, not viewed from one fixed point. The garden dates back to the Hosokawa family's arrival in Kumamoto in 1632. It was completed in 1671 under Tsunatoshi, the family's third lord of Kumamoto. What you're walking through today is that accumulated, deliberate landscape: clipped pines, stone bridges, a lake fed by underground springs from Mount Aso.
 
 ## Reading the miniature landscape as you walk
 
@@ -105,7 +87,7 @@ The path circles the pond counterclockwise for most visitors, past stone lantern
 
 Water clarity is part of the design, not an accident. The pond is fed by natural springs originating from Mount Aso's aquifer, which is why it stays clear enough to reflect the pines and the miniature peak on a still day.
 
-## Izumi Shrine and the Kokindenju no Michi
+## Izumi Shrine and the Kokindenju no Ma
 
 Partway around the loop stands Izumi Shrine, a Shinto shrine dedicated to the Hosokawa lords who built the garden. It's a working shrine rather than a museum piece, so expect to see visitors stopping to pray, not just photograph.
 
@@ -113,7 +95,7 @@ Near the shrine is a building associated with Kokindenju, a tradition of secret 
 
 ## The teahouse and a bowl of matcha
 
-There's a traditional teahouse on the grounds overlooking the pond, where you can sit on tatami and order matcha with a small Japanese sweet. It's the natural place to pause partway through the loop rather than push straight through to the exit.
+At the pondside Kokindenju no Ma, you can enjoy matcha and a Japanese sweet on tatami. The historic room normally closes on the second Tuesday of each month. It's the natural place to pause partway through the loop rather than push straight through to the exit.
 
 Sitting at low tables facing the water, you get the view the garden's designers were actually building toward: pond, pines, and the Fuji mound framed together. This is worth timing deliberately rather than treating as an afterthought at the end.
 
@@ -127,15 +109,15 @@ This is a well-visited garden, not a quiet local secret, and the crowd pattern i
 
 Weekdays are consistently calmer across the entire day, from 9am to closing at 5pm. If your schedule allows a weekday visit, take it; the difference in how much breathing room you get around the classic photo angles is real.
 
-If a weekend is your only option, arriving close to the 8:30am opening or in the last hour before 5pm closing gives you a better shot at the mound and pond views without a crowd in the frame. Photography around the Fuji mound is genuinely difficult once tour groups arrive mid-morning.
+If a weekend is your only option, arriving close to the 8:30am opening or around 4pm, before last admission at 4:30pm gives you a better shot at the mound and pond views without a crowd in the frame. Photography around the Fuji mound is genuinely difficult once tour groups arrive mid-morning.
 
 ## Getting to Suizenji Kōen
 
-The garden sits at the eastern edge of Kumamoto city, in a neighborhood that takes its name directly from the site: Suizenji Kōen. From central Kumamoto, the easiest route is the city's tram (streetcar) system, which has a Suizenji-Koen stop within walking distance of the entrance.
+The garden lies southeast of Kumamoto Castle in Chuo Ward, in a neighborhood that takes its name directly from the site: Suizenji Kōen. From central Kumamoto, the easiest route is the city's tram (streetcar) system, which has a Suizenji-Koen stop within walking distance of the entrance.
 
-If you're coming from Kumamoto Station, allow around 30 minutes total including the tram ride and short walk. Taxis are a reasonable option for groups or if you're short on time, since the fare from the station area isn't large.
+If you're coming from Kumamoto Station, allow around 40 minutes for the tram ride and short walk. Taxis are a reasonable option for groups or if you're short on time, since the fare from the station area isn't large.
 
-There's no need to build in extra time for finding the entrance; the garden's gate faces the main road and is clearly the destination for anyone arriving by tram or taxi in this part of the city.
+From the tram stop, cross at the pedestrian crossing and follow the shop-lined approach to the garden. The main gate is about a five-minute walk away.
 
 ## Planning around Kumamoto Castle
 

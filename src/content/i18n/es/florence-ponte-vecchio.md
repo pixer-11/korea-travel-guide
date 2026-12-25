@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: florence-ponte-vecchio
-srcHash: '6fb1217fc52e'
+srcHash: 'd0ee5e8f9cb2'
 title: 'Ponte Vecchio: guía de viaje de Florencia (4.7★)'
 description: 'El Ponte Vecchio es el puente más antiguo de Florencia sobre el Arno. Este paso medieval de piedra, flanqueado por joyerías, une la orilla de los Uffizi con el Oltrarno. 4.7★ (154,425 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: El Ponte Vecchio es el puente más antiguo de Florencia sobre el Arno. Este paso medieval de piedra, flanqueado por joyerías, une la orilla de los Uffizi con el Oltrarno. Figura entre los lugares más visitados de Italia, así que conviene ir a primera hora de la mañana, antes de que se abran las persianas y lleguen los grupos organizados, o bien de noche. Si busca la foto clásica, camine hasta el siguiente puente hacia el oeste, el Ponte Santa Trinita.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Se puede recorrer el Corredor Vasariano que pasa por encima del puente?
     a: Sí. El corredor ha reabierto tras su restauración y se visita con entrada de horario fijo a través de las Galerías Uffizi. Consulte la web oficial de los Uffizi para conocer la disponibilidad y los precios vigentes.
   - q: ¿Qué hay cerca del Ponte Vecchio?
-    a: En la orilla norte se encuentran los Uffizi, la Piazza della Signoria, el Palazzo Vecchio y el Mercato Nuovo, con su jabalí de bronce. En el lado del Oltrarno, Via de' Guicciardini lleva al Palazzo Pitti y al Jardín de Bóboli, y algo más allá se halla el Piazzale Michelangelo, con su panorámica sobre el río.
+    a: En la orilla norte se encuentran los Uffizi, la Piazza della Signoria, el Palazzo Vecchio y el Mercato Nuovo, con su jabalí de bronce. En el lado del Oltrarno, Via de' Guicciardini lleva al Palazzo Pitti y al Jardín de Bóboli. Para ir al Piazzale Michelangelo, gire a la izquierda al cruzar el puente y siga hacia San Niccolò.
 ---
 
 ## Tiendas suspendidas sobre el Arno
@@ -32,7 +32,7 @@ La estructura de piedra que hoy se recorre data de 1345. Sustituyó a un puente 
 
 El puente ha sobrevivido a amenazas peores que las crecidas. En agosto de 1944, el ejército alemán en retirada voló todos los demás puentes de Florencia y respetó únicamente este. Para cortar el paso, destruyó en su lugar los edificios medievales situados en ambos extremos. También resistió la gran inundación del Arno de 1966, si bien las tiendas sufrieron graves daños.
 
-En la terraza central se alza un busto de bronce de Benvenuto Cellini, orfebre y escultor del Renacimiento, colocado en 1901 como homenaje a los joyeros del puente.
+En la terraza central se alza un busto de bronce de Benvenuto Cellini, orfebre y escultor del Renacimiento, inaugurado en 1901 para conmemorar el cuarto centenario del nacimiento de Cellini.
 
 ## El corredor que pasa por encima
 
@@ -51,7 +51,7 @@ Desde el propio puente apenas se aprecia su silueta. Estos puntos ofrecen mejore
 
 ## Cómo cruzar sin agobios
 
-Estos pocos cientos de metros figuran entre los más concurridos de Florencia, y no tienen nada de secreto. Elegir bien el momento lo cambia todo. La primera hora de la mañana es la más tranquila: las tiendas siguen cerradas tras sus viejas contraventanas de madera y el puente se muestra tal como fue durante siglos.
+Este tramo de apenas cien metros es uno de los más concurridos de Florencia y no tiene nada de secreto. Elegir bien el momento lo cambia todo. La primera hora de la mañana es la más tranquila: las tiendas siguen cerradas tras sus viejas contraventanas de madera y el puente se muestra tal como fue durante siglos.
 
 A media mañana y a primera hora de la tarde suelen pasar los grupos guiados que van de los Uffizi al Palazzo Pitti. Al caer la noche cierran las tiendas, a menudo se instalan músicos callejeros junto a las terrazas y las farolas se reflejan en el agua. Merece la pena volver entonces, aunque ya lo haya cruzado de día.
 

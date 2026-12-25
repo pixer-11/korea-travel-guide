@@ -119,7 +119,7 @@
   "bugis-kwan-im-thong-hood-cho-temple": {"best":["morning"],"bad":[]},
   "bugis-lee-kong-chian-natural-history-museum-singapore": {"best":["morning"],"bad":["evening"]},
   "bugis-supertree-grove": {"best":["evening"],"bad":[]},
-  "bukit-timah-bukit-timah-nature-reserve": {"best":["afternoon"],"bad":["evening"]},
+  "bukit-timah-bukit-timah-nature-reserve": {"best":["afternoon"],"bad":["evening"],"stay":"Budget 1.5–3 hours depending on whether"},
   "bukit-timah-bukit-timah-nature-reserve-visitor-centre": {"best":["morning"],"bad":["evening"],"stay":"small but worth ten minutes"},
   "bukit-timah-bukit-timah-plaza": {"best":["evening"],"bad":[]},
   "bukit-timah-former-ford-factory": {"best":["morning"],"bad":["evening"]},

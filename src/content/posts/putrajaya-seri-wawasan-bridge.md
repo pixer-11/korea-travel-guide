@@ -61,29 +61,18 @@ tags:
 quickAnswer: Seri Wawasan Bridge is a striking single-pylon, asymmetrical span over Putrajaya Lake in Presint 8, best seen at dusk when its lights shift color and the pylon's cables catch the last sun. It's open 24 hours, free to visit, and calmest on weekdays between 7am and 8am. Avoid weekend evenings from 5pm to 11pm when crowds peak.
 faq:
   - q: How do I get to Seri Wawasan Bridge without a car?
-    a: >-
-      There's no direct public transit stop at the bridge. The nearest transit
-      hub is Putrajaya Sentral, about 15-20 minutes away by taxi or Grab.
+    a: Bus T509 stops at Jambatan Seri Wawasan P2. The nearest transit hub is Putrajaya Sentral, about 15-20 minutes away by taxi or Grab.
   - q: Is there an entrance fee?
-    a: >-
-      No, the bridge is a free public pedestrian walkway open 24 hours, with no
-      ticket booth or gate.
+    a: No, the road bridge has free pedestrian walkways open 24 hours, with no ticket booth or gate.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekday mornings between 7am and 8am see the fewest visitors. Weekend
-      evenings from 5pm to 11pm are the busiest, so avoid that window if you
-      want space to yourself.
+    a: Weekday mornings between 7am and 8am see the fewest visitors. Weekend evenings from 5pm to 11pm are the busiest, so avoid that window if you want space to yourself.
   - q: What's the best time for photos?
-    a: >-
-      Around sunset, roughly 7pm to 7:30pm, when daylight fades just as the
-      bridge's color-changing lights switch on.
+    a: Around sunset, roughly 7pm to 7:30pm, when daylight fades just as the bridge's color-changing lights switch on.
   - q: How long should I spend here?
-    a: >-
-      Most visitors spend 30-45 minutes walking the span and taking photos;
-      longer if you linger for the evening light display.
+    a: Most visitors spend 30-45 minutes walking the span and taking photos; longer if you linger for the evening light display.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-06'
+updatedDate: '2026-12-25'
 ---
 
 ## Why go
@@ -92,7 +81,7 @@ Seri Wawasan Bridge is one of Putrajaya's signature engineering landmarks, a lea
 
 ## Getting there
 
-The bridge sits on Lebuh Wawasan in Presint 8, on the eastern side of Putrajaya Lake. Most visitors arrive by car or Grab, since public transit doesn't reach the bridge directly. The nearest hub is Putrajaya Sentral, roughly a 15-20 minute drive away, from where you'd need a taxi or ride-share.
+The bridge carries Lebuh Wawasan across Putrajaya Lake between Presint 8 and Presint 2 on the Core Island. You can arrive by car or Grab, or take bus T509 to Jambatan Seri Wawasan P2. The bus runs from MRT Putrajaya Sentral, which is also roughly 15-20 minutes from the bridge by taxi or Grab.
 
 There's roadside and lakeside parking near the bridge approach on both banks. If you're combining it with other precinct sightseeing, plan on driving between landmarks, Putrajaya's precincts are spread out and not really walkable in the tropical heat.
 

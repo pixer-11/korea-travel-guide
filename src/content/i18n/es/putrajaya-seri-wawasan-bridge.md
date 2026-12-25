@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: putrajaya-seri-wawasan-bridge
-srcHash: '11832981afcd'
+srcHash: 'edc917457acd'
 title: 'Puente Seri Wawasan: Guía de viaje de Putrajaya (4.5★)'
 description: 'Con su único pilón y su tramo asimétrico sobre el lago de Putrajaya, en Presint 8, el puente Seri Wawasan luce mejor al atardecer, cuando las luces cambian de color y los cables del pilón capturan los últimos rayos de sol. 4.5★ (2,973 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: Con su único pilón y su tramo asimétrico sobre el lago de Putrajaya, en Presint 8, el puente Seri Wawasan luce mejor al atardecer, cuando las luces cambian de color y los cables del pilón capturan los últimos rayos de sol. Está abierto las 24 horas, la entrada es gratuita, y el momento más tranquilo para visitarlo es entre semana de 7:00 a 8:00 a. m. Conviene evitar las tardes de fin de semana, de 5:00 a 11:00 p. m., cuando se concentra la mayor afluencia.
 faq:
   - q: ¿Cómo llego al puente Seri Wawasan sin auto?
-    a: El puente no cuenta con parada de transporte público directa. La estación más cercana es Putrajaya Sentral, a unos 15-20 minutos en taxi o Grab.
+    a: El autobús T509 tiene parada en Jambatan Seri Wawasan P2. La estación más cercana es Putrajaya Sentral, a unos 15-20 minutos en taxi o Grab.
   - q: ¿Hay que pagar entrada?
-    a: No. El puente es un paso peatonal público y gratuito, abierto las 24 horas, sin caseta de boletos ni portón de acceso.
+    a: No. El puente tiene calzadas para vehículos y aceras de acceso gratuito las 24 horas, sin taquillas ni puertas de entrada.
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
     a: Las mañanas entre semana, de 7:00 a 8:00 a. m., son cuando menos visitantes hay. Las tardes de fin de semana, de 5:00 a 11:00 p. m., son las más concurridas, así que conviene evitar ese horario si se busca tranquilidad.
   - q: ¿Cuál es el mejor momento para tomar fotos?
@@ -24,7 +24,7 @@ El puente Seri Wawasan es uno de los hitos de ingeniería más emblemáticos de 
 
 ## Cómo llegar
 
-El puente se ubica en Lebuh Wawasan, en Presint 8, en el lado oriental del lago de Putrajaya. Como el transporte público no llega directamente hasta el puente, la mayoría de los visitantes llega en auto o en Grab. La estación más cercana, Putrajaya Sentral, queda a unos 15-20 minutos en auto, desde donde habría que tomar un taxi o un servicio de transporte compartido.
+El puente forma parte de Lebuh Wawasan y cruza el lago de Putrajaya entre Presint 8 y Presint 2, en la isla central. Puede llegar en auto o en Grab, o tomar el autobús T509 hasta la parada Jambatan Seri Wawasan P2. El autobús sale de la estación de MRT Putrajaya Sentral, desde donde también puede llegar al puente en taxi o Grab en unos 15-20 minutos.
 
 Hay estacionamiento junto a la carretera y a orillas del lago, cerca de los accesos al puente, en ambas riberas. Si se piensa combinar la visita con otros puntos de interés de los precintos, conviene planear desplazamientos en auto entre un lugar y otro, ya que los precintos de Putrajaya están muy distanciados entre sí y recorrerlos a pie, con el calor tropical, no resulta práctico.
 

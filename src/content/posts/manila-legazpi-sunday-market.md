@@ -1,6 +1,6 @@
 ---
 title: 'Legazpi Sunday Market: Manila Travel Guide (4.4★)'
-description: Legazpi Sunday Market runs every Sunday, 7:30am–2pm, in Legazpi Village, Makati, and only on Sundays, so plan around that. 4.4★ (2,238 reviews). What visitors say, hours, and tips.
+description: Legazpi Sunday Market runs every Sunday, 7am–2pm, in Legazpi Village, Makati, and only on Sundays, so plan around that. 4.4★ (2,238 reviews). What visitors say, hours, and tips.
 country: Philippines
 region: Manila
 category: hidden-gem
@@ -25,11 +25,10 @@ gallery:
 place:
   id: ChIJ6bzx3g3JlzMRaYZRn-QVC2o
   name: Legazpi Sunday Market
-  address: 'Legazpi St, Village, Makati City, Metro Manila, Philippines'
+  address: Legazpi St, Village, Makati City, Metro Manila, Philippines
   rating: 4.4
   userRatingsTotal: 2238
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=7641225264433825385&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=7641225264433825385&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 14.553631599999997
   lng: 121.0186882
@@ -41,16 +40,17 @@ place:
     - 'Thursday: Closed'
     - 'Friday: Closed'
     - 'Saturday: Closed'
-    - 'Sunday: 7:30 AM – 2:00 PM'
+    - 'Sunday: 7:00 AM – 2:00 PM'
+  hoursSource: https://mb.com.ph/2026/09/24/how-legazpi-sunday-market-continues-to-bring-people-together
 tags:
   - manila
   - local market
-quickAnswer: Legazpi Sunday Market runs every Sunday, 7:30am–2pm, in Legazpi Village, Makati, and only on Sundays, so plan around that. Arrive by 8:30am for the best food stalls before the midday crowd and heat hit around 11am. Come hungry, bring cash, and budget an hour or two to graze and browse.
+quickAnswer: Legazpi Sunday Market runs every Sunday, 7am–2pm, in Legazpi Village, Makati, and only on Sundays, so plan around that. Arrive by 8:30am for the best food stalls before the midday crowd and heat hit around 11am. Come hungry, bring cash, and budget an hour or two to graze and browse.
 faq:
   - q: What are the opening hours for Legazpi Sunday Market?
-    a: It's open only on Sundays, from 7:30am to 2:00pm. It's closed every other day of the week.
+    a: It's open only on Sundays, from 7am to 2pm. It's closed every other day of the week.
   - q: What's the quietest time to visit?
-    a: Arrive right at or shortly after opening, around 7:30–8:30am, before the late-morning crowd and heat build up.
+    a: Arrive right at or shortly after opening, around 7–8am, before the late-morning crowd and heat build up.
   - q: How do I get to Legazpi Sunday Market?
     a: It's located on Legazpi Street in Legazpi Village, Makati, near Washington SyCip Park. A Grab ride or taxi from anywhere in Makati or Metro Manila is the easiest option, as there's no nearby MRT station.
   - q: How much time should I budget for a visit?
@@ -59,7 +59,7 @@ faq:
     a: Mostly no. Bring cash, since many small stalls are cash-only and exact change helps move things along at busy counters.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-16'
+updatedDate: '2026-12-25'
 ---
 ## Why go
 
@@ -69,7 +69,7 @@ The draw isn't polish. It's density, dozens of small vendors packed into a compa
 
 ## Getting there
 
-The market sits on Legazpi Street in Legazpi Village, Makati's business district, in a lot beside Rada Street. The closest landmark is Washington SyCip Park, and the market essentially takes over the park's perimeter and adjacent lot every Sunday.
+The market sits on Legazpi Street in Legazpi Village, Makati's business district, in the Corinthian Plaza parking lot. Look for the entrance beside the Asian Institute of Management, near Washington SyCip Park.
 
 From the Ayala or Makati Avenue area, it's a 10–15 minute walk or a short taxi/Grab ride. There's no MRT station within easy walking distance, so a rideshare or taxi is the simplest option if you're coming from elsewhere in Metro Manila.
 
@@ -91,7 +91,7 @@ Bring an appetite and a reusable bag, vendors sell out of popular items by late 
 
 ## When to go
 
-The market only operates one day a week: Sunday, 7:30am to 2pm. It's closed every other day, so there's no backup visit if you show up on a Tuesday.
+The market only operates one day a week: Sunday, 7am to 2pm. It's closed every other day, so there's no backup visit if you show up on a Tuesday.
 
 Morning is genuinely better here, not just for freshness, but for comfort. Metro Manila heat builds fast under an open-air tent setup, and by midday the combination of sun and foot traffic makes browsing less pleasant.
 

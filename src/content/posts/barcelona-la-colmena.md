@@ -63,12 +63,12 @@ faq:
   - q: When is the quietest time to visit?
     a: Weekend mornings between 9am and noon are the calmest. Avoid weekend afternoons from 4pm to 8pm, when the counter gets busiest.
   - q: Is there seating at La Colmena?
-    a: No, it's a counter-serve shop — you buy sweets by weight or in boxes and take them with you rather than sitting down to eat.
+    a: No, it's a counter-serve shop. You buy sweets by weight or in boxes and take them with you rather than sitting down to eat.
   - q: How long should I plan to spend there?
-    a: Most visits are quick — around five to ten minutes to browse the cases, decide, and pay, since it's designed for buying rather than lingering.
+    a: Most visits are quick, around five to ten minutes to browse the cases, decide, and pay, since it's designed for buying rather than lingering.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-27'
+updatedDate: '2026-12-25'
 ---
 ## Why go
 
@@ -78,7 +78,7 @@ This isn't a café with armchairs and oat-milk lattes. It's a working pastry sho
 
 ## Getting there
 
-The shop sits right where Carrer de la Llibreteria meets Plaça de l'Àngel, a few steps from the Roman-era gate into the old city. The nearest metro is Jaume I on the L4 (yellow line). Walk out and you're within two or three minutes on foot, heading toward Plaça de l'Àngel and the Cathedral. It also sits almost on the direct walking line between the Cathedral of Barcelona and Plaça Sant Jaume, so it's easy to fold into a Gothic Quarter wander rather than a special trip. If you're coming from Barceloneta or the beach side, it's a flat, easy 10-minute walk up Via Laietana.
+The shop sits right where Baixada de la Llibreteria meets Plaça de l'Àngel, a few steps from the site of one of Roman Barcelona's gates. The nearest metro is Jaume I on the L4 (yellow line). Walk out and you're within two or three minutes on foot, heading toward Plaça de l'Àngel and the Cathedral. It's a short detour toward Plaça de l'Àngel from the walk between Barcelona Cathedral and Plaça de Sant Jaume, making it easy to include in a Gothic Quarter wander. From Barceloneta beach, allow about 20 minutes on foot, following Via Laietana for the last stretch.
 
 ## What to see (and eat)
 

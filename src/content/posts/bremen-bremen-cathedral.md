@@ -37,28 +37,29 @@ place:
 tags:
   - "bremen"
   - "historic site"
-quickAnswer: "Bremen Cathedral (St. Petri Dom) stands on the Marktplatz in Bremen's old town, right beside the Town Hall and the Roland statue, and it's a two-minute walk from the Domsheide tram stop. Give it 1–2 hours to see the nave, the Romanesque crypts, the cathedral museum, the mummies in the Bleikeller and the south tower. At the moment it opens 10am–5pm Monday to Saturday and 11:30am–5pm on Sunday, after morning worship."
+quickAnswer: Bremen Cathedral (St. Petri Dom) stands on the Marktplatz in Bremen's old town, right beside the Town Hall and the Roland statue, and it's a two-minute walk from the Domsheide tram stop. Give it 1–2 hours to see the nave, the Romanesque crypts, the cathedral museum, the Bleikeller mummies and the south tower. The last two close for winter. At the moment it opens 10am–5pm Monday to Saturday and 11:30am–5pm on Sunday, after morning worship.
 faq:
-  - q: "How do I get to Bremen Cathedral by public transport?"
-    a: "Take a tram to Domsheide, a short walk from the cathedral's south side. From Bremen Hauptbahnhof you can also walk south through the old town in about 15 minutes. The address is Sandstraße 10-12, on the Marktplatz."
-  - q: "What are the opening hours of Bremen Cathedral?"
-    a: "At the moment it opens 10am–5pm Monday to Saturday and 11:30am–5pm on Sunday, after morning worship. Hours change with the season and on church holidays. The tower, museum and Bleikeller keep their own times, so check the official website before you go."
-  - q: "Can you climb the towers of Bremen Cathedral?"
-    a: "Yes. The south tower has a narrow spiral stair of about 265 steps and no lift, and the top looks over the Marktplatz, the Weser and the Schnoor. It often closes in the colder months and in bad weather, so check the official site first."
-  - q: "What is the Bleikeller?"
-    a: "It's the cathedral's 'lead cellar', where several bodies dried out naturally instead of decaying and are now shown in open coffins. It has its own entrance on the outside of the building and its own ticket."
-  - q: "How long should I spend at Bremen Cathedral, and what's nearby?"
-    a: "Allow 1–2 hours for the nave, crypts, museum, Bleikeller and tower, or about 30 minutes for the nave alone. The Town Hall, the Roland statue and the Town Musicians statue are right on the square. Böttcherstraße and the Schnoor quarter are a few minutes' walk away."
+  - q: How do I get to Bremen Cathedral by public transport?
+    a: Take a tram to Domsheide, a short walk from the cathedral's south side. From Bremen Hauptbahnhof you can also walk south through the old town in about 15 minutes. The address is Sandstraße 10-12, on the Marktplatz.
+  - q: What are the opening hours of Bremen Cathedral?
+    a: At the moment it opens 10am–5pm Monday to Saturday and 11:30am–5pm on Sunday, after morning worship. Hours change with the season and on church holidays. The museum keeps separate hours. The tower and Bleikeller close on Mondays and Tuesdays and have a winter break from December 24, 2026 through March 31, 2027.
+  - q: Can you climb the towers of Bremen Cathedral?
+    a: Yes. The south tower has a narrow spiral stair of about 265 steps and no lift, and the top looks over the Marktplatz, the Weser and the Schnoor. The tower closes for winter and may also close in bad weather, so check before you go.
+  - q: What is the Bleikeller?
+    a: The 'lead cellar' is an exhibition of naturally mummified bodies in open coffins, now housed in a cellar south of the cathedral. It has a separate outside entrance. Admission is available on its own or together with the tower climb.
+  - q: How long should I spend at Bremen Cathedral, and what's nearby?
+    a: Allow 1–2 hours for the nave, crypts, museum, Bleikeller and tower, or about 30 minutes for the nave alone. The Town Hall, the Roland statue and the Town Musicians statue are right on the square. Böttcherstraße and the Schnoor quarter are a few minutes' walk away.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-25'
 ---
-Two dark-brick towers with green copper spires rise over the eastern edge of Bremen's Marktplatz. They are easy to mistake for medieval work, but they are not. The church below them was founded in the 11th century. The towers you see went up in a big neo-Gothic rebuild in the late 1800s, after centuries of fire, collapse and patching.
+Two dark-brick towers with green copper spires rise over the eastern edge of Bremen's Marktplatz. Parts of the north tower date back to the Middle Ages. The first church here dates to 789. Work on the present cathedral began after a fire in 1041. Between 1888 and 1893, builders reconstructed the south tower and rebuilt part of the north tower after centuries of damage.
 
 That mix is the reason to come. Inside one building you get Romanesque crypts, a Gothic nave, 19th-century stonework and a cellar of mummified bodies. You also get a tower climb with the whole old town below you.
 
 ## St. Petri Dom on the Market Square
 
-The cathedral's official name is St. Petri Dom, after Saint Peter. You'll see the crossed keys of Peter all over Bremen, including on the city coat of arms. It has been a Lutheran church since the Reformation, and it is still a working parish.
+The cathedral's official name is St. Petri Dom, after Saint Peter. You'll see Saint Peter's key all over Bremen, including the single silver key on the city's coat of arms. It has been a Lutheran church since the Reformation, and it is still a working parish.
 
 The setting matters as much as the building. Turn your back to the west front and you're facing Bremen's main square:
 
@@ -69,15 +70,15 @@ The setting matters as much as the building. Turn your back to the west front an
 
 ## Inside the nave and crypts
 
-The interior is tall, pale and calm next to the square outside. Look for the double-aisled nave, the carved stone pulpit area and the stained glass, much of it from the 19th-century restoration. The cathedral is also known for its organs. The largest is a big Romantic instrument by the Wilhelm Sauer workshop, built in the 1890s.
+The interior is tall, pale and calm next to the square outside. Look for the nave flanked by two side aisles, the richly carved wooden pulpit and the stained glass, installed after the Second World War. The cathedral is also known for its organs. The largest is a big Romantic instrument by the Wilhelm Sauer workshop, built in the 1890s.
 
-Go down into the crypts. The east and west crypts are the oldest parts of the building still standing, with squat Romanesque columns and low vaults. This is the closest you'll get to the original 11th-century church.
+Go down into the crypts. The east and west crypts are the oldest parts of the building still standing, with squat Romanesque columns and low vaults. This is the closest you'll get to the Romanesque cathedral begun in the 11th century.
 
 ## The Bleikeller and the cathedral museum
 
-The Bleikeller, or "lead cellar", is the place people tell their friends about. It's said to get its name from lead that was once stored there for the roof. Bodies placed in the cellar over the centuries dried out instead of decaying, and several mummies now lie in open coffins. It is small, odd and genuinely memorable. Parents of young children may want to look first and decide.
+The Bleikeller, or "lead cellar", is the place people tell their friends about. The name comes from roofing lead once stored in the east crypt, the original Bleikeller. Several bodies dried out naturally in the crypt. Since 1984, the mummies have been displayed in open coffins in a separate cellar. It is small, odd and genuinely memorable. Parents of young children may want to look first and decide.
 
-The Dom Museum shows finds from excavations under the cathedral. These include grave goods from the burials of medieval archbishops, such as vestments and croziers. The Bleikeller has its own entrance on the outside of the building and its own opening times. Check them before you plan around it.
+The Dom Museum shows finds from excavations under the cathedral. These include grave goods from the burials of medieval archbishops, such as vestments and croziers. The Bleikeller has a separate outside entrance and its own opening hours, including a winter break. Check them before you plan around it.
 
 ## Climbing the south tower
 
@@ -87,13 +88,13 @@ The tower climb is a narrow stone spiral of about 265 steps. There's no lift, an
 - the Weser river and its bridges
 - the tight lanes of the Schnoor quarter to the south
 
-The tower is not always open. It often closes in the colder months and for bad weather, and it keeps its own hours. Check the cathedral's official website for this month's times before you count on the view.
+The tower is not always open. It closes for winter and on Mondays and Tuesdays. Bad weather can also prevent climbs. Check the cathedral's official website for this month's times before you count on the view.
 
 ## Sweeping the cathedral steps
 
-You may see a young man in a silly hat sweeping the cathedral steps while his friends throw bottle caps and confetti under his broom. This is *Domtreppenfegen*, a Bremen custom. A man who reaches his 30th birthday unmarried has to sweep the Domtreppe until a single woman kisses him and frees him.
+You may see a young man in a silly hat sweeping the cathedral steps while his friends throw bottle caps and confetti under his broom. This is *Domtreppenfegen*, a Bremen custom. A man who reaches his 30th birthday unmarried has to sweep the Domtreppe until a ceremonial kiss releases him, traditionally from a virgin or someone born under Virgo.
 
-The women's version takes place across the square. Unmarried women turning 30 polish the door handles of the Town Hall, called *Klinkenputzen*. It's a cheerful, public ritual, and taking photos is generally fine. Don't kick the debris about, though: the birthday sweeper has to clear all of it.
+There's a corresponding custom for women. Unmarried women turning 30 polish the door handles of the cathedral or another public building, called *Klinkenputzen*. It's a cheerful, public ritual, and taking photos is generally fine. Don't kick the debris about, though: the birthday sweeper has to clear all of it.
 
 ## Visiting a working church
 
@@ -101,7 +102,7 @@ The cathedral is a place of worship first, and the hours follow that. At the mom
 
 How a visit works:
 
-- **Entry:** the nave is open to walk into. The tower, the museum and the Bleikeller have separate tickets, and prices are posted at the entrances.
+- **Entry:** the nave is open to walk into. The cathedral museum is also free. For the tower and Bleikeller, you can buy individual tickets or a combined ticket.
 - **Services and concerts:** if worship or a rehearsal is going on, stay at the back or come back later. Organ music is common here, so check the cathedral's events listing if you'd like to hear one.
 - **Behaviour:** men take off hats, phones go on silent, and you keep your voice down. Photos without flash are usually fine when no service is on.
 - **Timing:** coming soon after the 10am opening on a weekday usually puts you ahead of walking tours that start from the Marktplatz. Sundays have the shortest visiting window.

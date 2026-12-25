@@ -51,26 +51,27 @@ place:
 tags:
   - "brisbane"
   - "museum"
-quickAnswer: "Queensland Museum Kurilpa is the state's natural history, science and culture museum. It sits in the Queensland Cultural Centre at South Brisbane, a short walk over Victoria Bridge from the CBD, and opens 9:30am to 5pm every day. Weekdays between 4pm and 5pm are the quietest time to visit. On weekends, try to avoid 11am to 4pm, when it is at its busiest."
+quickAnswer: Queensland Museum Kurilpa is the state's natural history, science and culture museum. It sits in the Queensland Cultural Centre at South Brisbane, a short walk over Victoria Bridge from the CBD, and normally opens from 9:30am to 5pm, with public holiday exceptions. Weekdays between 4pm and 5pm are the quietest time to visit. On weekends, try to avoid 11am to 4pm, when it is at its busiest.
 faq:
-  - q: "When is the quietest time to visit Queensland Museum Kurilpa?"
-    a: "On weekdays, it is quietest between 4pm and 5pm. On weekends, avoid 11am to 4pm, which is the busiest window. Arriving at the 9:30am opening is your best weekend option."
-  - q: "What are the opening hours?"
-    a: "It opens 9:30am to 5pm, seven days a week."
-  - q: "How do I get there from Brisbane CBD?"
-    a: "Walk across Victoria Bridge from Queen Street, which takes about 10 minutes, or cross the Kurilpa Bridge from North Quay. By train, get off at South Brisbane station. By bus, use Cultural Centre busway station."
-  - q: "How long should I spend there?"
-    a: "The general galleries take two to three hours. Plan for half a day with children, especially if you add the separately ticketed SparkLab."
-  - q: "What else is nearby?"
-    a: "The Queensland Art Gallery, the Gallery of Modern Art, the State Library of Queensland and QPAC share the Cultural Centre precinct. South Bank Parklands and Streets Beach are a short walk away."
+  - q: When is the quietest time to visit Queensland Museum Kurilpa?
+    a: On weekdays, it is quietest between 4pm and 5pm. On weekends, avoid 11am to 4pm, which is the busiest window. Arriving at the 9:30am opening is your best weekend option.
+  - q: What are the opening hours?
+    a: Usual hours are 9:30am to 5pm. It closes on Good Friday, Christmas Day and Boxing Day, and opens at 1:30pm on Anzac Day.
+  - q: How do I get there from Brisbane CBD?
+    a: Walk across Victoria Bridge from Queen Street, which takes about 10 minutes, or cross the Kurilpa Bridge from North Quay. By train, get off at South Brisbane station. By bus, use Cultural Centre busway station.
+  - q: How long should I spend there?
+    a: The general galleries take two to three hours. Plan for half a day with children, especially if you add the separately ticketed SparkLab.
+  - q: What else is nearby?
+    a: The Queensland Art Gallery, the Gallery of Modern Art, the State Library of Queensland and QPAC share the Cultural Centre precinct. South Bank Parklands and Streets Beach are a short walk away.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-25'
 ---
 ## Concrete, whales and dinosaurs
 
-The building is part of Robin Gibson's Queensland Cultural Centre. It is pale, board-marked concrete, arranged in stacked terraces above the river at South Brisbane. Kurilpa is the traditional name for this stretch of the south bank, and the museum took it on as part of its title.
+The building is part of Robin Gibson's Queensland Cultural Centre. It is pale, lightly sandblasted concrete, arranged in stacked terraces above the river at South Brisbane. Kurilpa is the traditional name for this stretch of the south bank, and the museum took it on as part of its title.
 
-Inside, life-size humpback whale models hang in the open atrium, and the galleries climb from there. The collection is about Queensland: its fossils, reef and rainforest animals, First Nations and Torres Strait Islander culture, and the science that runs through all of it. This is one of the most-reviewed attractions in Brisbane, and it is consistently well rated.
+Outside the entrance, life-size humpback whale models hang above Whale Mall, the covered walkway between the museum and the art gallery. The collection is about Queensland: its fossils, reef and rainforest animals, First Nations and Torres Strait Islander culture, and the science that runs through all of it. This is one of the most-reviewed attractions in Brisbane, and it is consistently well rated.
 
 ## What to find on each level
 
@@ -93,11 +94,11 @@ From the city, walk across Victoria Bridge from the end of Queen Street, which t
 
 The museum is well visited, and the crowds follow school and weekend patterns. On weekends, avoid arriving between 11am and 4pm, when the galleries and SparkLab are busiest. The best weekend option is to be at the door when it opens at 9:30am and head upstairs before the family groups arrive.
 
-On weekdays, the calmest hour is 4pm to 5pm. The museum closes at 5pm every day, so that hour is only long enough to see one or two galleries. A good plan is to spend the morning at the Queensland Art Gallery next door, then walk over for a quiet final hour.
+On weekdays, the calmest hour is 4pm to 5pm. The museum closes at 5pm on opening days, so that hour is only long enough to see one or two galleries. A good plan is to spend the morning at the Queensland Art Gallery next door, then walk over for a quiet final hour.
 
 A few practical habits help:
 
 - Staff at the front desk give out maps and can tell you about any temporary exhibitions, which are often ticketed separately.
 - Card and tap payment are standard at the café and shop.
 - Bags go through a quick check at the entrance, so pack light.
-- The Cultural Centre forecourt links the museum with the State Library of Queensland, QPAC and GOMA. South Bank Parklands and Streets Beach are a five-minute walk downriver if the kids need some open space afterwards.
+- The Cultural Centre forecourt links the museum with the State Library of Queensland, QPAC and GOMA. South Bank Parklands are about five minutes downriver on foot. Allow around 15 minutes to reach Streets Beach.

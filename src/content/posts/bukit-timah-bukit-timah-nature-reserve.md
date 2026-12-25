@@ -52,30 +52,21 @@ place:
 tags:
   - bukit timah
   - top attraction
-quickAnswer: Bukit Timah Nature Reserve is Singapore's tallest hill (163m) and a slice of primary rainforest reachable in about 20 minutes from the city. Go on a weekday afternoon between 2pm and 7pm to dodge crowds. Weekend mornings from 7am to 1pm get packed. Budget 1.5–3 hours depending on whether you tackle the summit trail or the gentler Hindhede Quarry loop.
+quickAnswer: Bukit Timah Nature Reserve is Singapore's tallest hill (163m) and a slice of primary rainforest reachable in about 20 minutes from the city. Go on a weekday afternoon between 2pm and 7pm to dodge crowds. Weekend mornings from 7am to 1pm get packed. Budget 1.5–3 hours depending on whether you tackle the summit trail or the gentler walk to the Hindhede Quarry lookout.
 faq:
   - q: How do I get to Bukit Timah Nature Reserve without a car?
-    a: >-
-      Take the Downtown Line to Beauty World MRT, Exit B, then walk about 10–15
-      minutes along Chun Tin Road and Hindhede Drive to the entrance.
+    a: Take the Downtown Line to Beauty World MRT, use Exit A and walk about 10–15 minutes via Upper Bukit Timah Road and Hindhede Drive to the entrance.
   - q: How long does the hike to the summit take?
-    a: >-
-      Most people take 45–60 minutes each way on the paved summit trail, so plan
-      for 1.5–2 hours round trip if you go all the way up.
+    a: At a leisurely pace, allow 45–60 minutes to climb the paved summit trail and about 30 minutes to descend, or 75–90 minutes round trip.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekday afternoons between 2pm and 7pm are noticeably calmer. Avoid
-      weekend mornings from 7am to 1pm, when the trails and car park are
-      busiest.
+    a: Weekday afternoons between 2pm and 7pm are noticeably calmer. Avoid weekend mornings from 7am to 1pm, when the trails and car park are busiest.
   - q: Is there an entrance fee?
-    a: 'No, entry to the reserve is free and open daily from 7am to 7pm.'
+    a: No, entry to the reserve is free and open daily from 7am to 7pm.
   - q: What should I do if I see monkeys on the trail?
-    a: >-
-      Keep food and plastic bags out of sight, don't make direct eye contact,
-      and give long-tailed macaques space rather than trying to shoo them away.
+    a: Keep food and plastic bags out of sight, don't make direct eye contact, and give long-tailed macaques space rather than trying to shoo them away.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-29'
+updatedDate: '2026-12-25'
 ---
 
 ## Why go
@@ -88,20 +79,20 @@ This is also Singapore's highest natural point, topping out at 163 metres. It's 
 
 ## Getting there
 
-The reserve sits on Hindhede Drive, just off Upper Bukit Timah Road. The nearest MRT is Beauty World on the Downtown Line, from Exit B it's roughly a 10–15 minute walk along Chun Tin Road and Hindhede Drive.
+The reserve sits on Hindhede Drive, just off Upper Bukit Timah Road. The nearest MRT station is Beauty World on the Downtown Line. From Exit A, walk along Upper Bukit Timah Road and Hindhede Drive for about 10–15 minutes.
 
-Several bus services also stop along Upper Bukit Timah Road right outside. Driving is possible, but the small car park at the visitor centre fills fast on weekend mornings, so arrive early or use ride-hailing instead.
+Several buses stop on Upper Bukit Timah Road, about a ten-minute walk from the visitor centre. Driving is possible, but the small car park at the visitor centre fills fast on weekend mornings, so arrive early or use ride-hailing instead.
 
 ## What to see and do
 
-The main draw is the summit trail, a paved but steadily climbing path that takes most walkers 45–60 minutes each way to the top. Along the way you'll pass buttress-rooted dipterocarps and, if you're lucky, a family of long-tailed macaques crossing the canopy overhead.
+The main draw is the summit trail, a paved but steadily climbing path that takes about 45–60 minutes to climb at a leisurely pace and around 30 minutes to descend. Along the way you'll pass buttress-rooted dipterocarps and, if you're lucky, a family of long-tailed macaques crossing the canopy overhead.
 
-For something gentler, loop around Hindhede Quarry near the entrance, a flooded former quarry with a short, flat boardwalk and a good spot to catch your breath in the shade.
+For an easier walk, take the boardwalk beside the visitor centre into Hindhede Nature Park. Follow the trail to the lookout over the flooded quarry, a good spot for a break.
 
 Wildlife to watch for includes:
 
 - Long-tailed macaques (don't feed them or carry visible food. They will take it)
-- Giant squirrels and colugos gliding between trees
+- Plantain squirrels and colugos that glide between trees
 - Banded woodpeckers and other forest birds, more vocal in early morning
 - Monitor lizards near the quarry water's edge
 
@@ -121,6 +112,6 @@ This reserve draws heavy weekend crowds, so the real trick to enjoying it is tim
 
 There's no entry fee and nothing to book, you just walk in, so the only real queue is for parking on weekend mornings. Wear closed shoes with grip; the summit trail is paved but slick after rain, and flip-flops are a common regret here.
 
-Keep a firm grip on bags and food around the macaques, swinging a plastic bag at them or making eye contact tends to provoke rather than deter. Most visitors quietly detour around a troop rather than pushing through.
+Keep food and plastic bags out of sight around macaques. Swinging a bag at them or making eye contact can provoke them. Most visitors quietly detour around a troop rather than pushing through.
 
-The mistake newcomers make is treating this as a quick photo stop. Give the summit trail at least 90 minutes round trip, more if you pause for wildlife, and pack out whatever rubbish you bring in, bins are scarce past the entrance.
+The mistake newcomers make is treating this as a quick photo stop. Allow 75–90 minutes for the round trip, plus time for wildlife stops. Take your rubbish with you, as bins are scarce past the entrance.

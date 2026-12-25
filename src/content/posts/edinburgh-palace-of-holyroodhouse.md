@@ -25,23 +25,14 @@ gallery:
 place:
   id: ChIJA6CjF3e4h0gR1vlnGdvUqyc
   name: Palace of Holyroodhouse
-  address: 'Canongate, Edinburgh EH8 8DX, UK'
+  address: Canongate, Edinburgh EH8 8DX, UK
   rating: 4.6
   userRatingsTotal: 23629
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=2858612425985882582&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=2858612425985882582&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 55.9527138
   lng: -3.1722723999999998
   phone: +44 303 123 7306
-  openingHours:
-    - 'Monday: 9:30 AM – 6:00 PM'
-    - 'Tuesday: Closed'
-    - 'Wednesday: Closed'
-    - 'Thursday: 9:30 AM – 6:00 PM'
-    - 'Friday: 9:30 AM – 6:00 PM'
-    - 'Saturday: 9:30 AM – 6:00 PM'
-    - 'Sunday: 9:30 AM – 6:00 PM'
   busyness:
     updated: 2026-10-13T00:00:00.000Z
     weekdayBusy:
@@ -61,6 +52,7 @@ place:
       - 15
       - 16
     venueId: ven_637971557664476e6c763152673068346533466a4336414a496843
+  hoursOmitted: 'Seasonal: the listing shows the April to October hours all year; winter days and closures are in the text (rct.uk)'
 tags:
   - edinburgh
   - historic site
@@ -72,36 +64,18 @@ quickAnswer: >-
   Monday, Thursday or Friday, or get there at the 9:30am opening.
 faq:
   - q: When is the quietest time to visit the Palace of Holyroodhouse?
-    a: >-
-      Weekends are busiest from 10am to 5pm, so avoid Saturday and Sunday in
-      that window. Your best bet is a Monday, Thursday or Friday, ideally
-      arriving at the 9:30am opening. It's currently closed Tuesday and
-      Wednesday.
+    a: Weekends are busiest from 10am to 5pm, so avoid Saturday and Sunday in that window. Your best bet is a Monday, Thursday or Friday, ideally arriving at the 9:30am opening. Outside summer, it usually closes on Tuesday and Wednesday.
   - q: How long do I need at Holyroodhouse?
-    a: >-
-      Allow 1.5–2 hours for the State Apartments, Mary, Queen of Scots' chambers
-      and Holyrood Abbey. Add more if you visit the garden or the Queen's
-      Gallery, or plan to climb Arthur's Seat afterwards.
+    a: Allow 1.5–2 hours for the State Apartments, Mary, Queen of Scots' chambers and Holyrood Abbey. Add more if you visit the garden or the King's Gallery, or plan to climb Arthur's Seat afterwards.
   - q: How do I get there from Edinburgh Waverley or the Castle?
-    a: >-
-      From Waverley it's about a 15–20 minute walk via the Royal Mile or Calton
-      Road. From Edinburgh Castle, walk about a mile downhill along the Royal
-      Mile. Lothian Bus 35 also runs along Canongate to the palace.
+    a: From Waverley it's about a 15–20 minute walk via the Royal Mile or Calton Road. From Edinburgh Castle, walk about a mile downhill along the Royal Mile. Lothian Bus 35 stops nearby at Scottish Parliament on Canongate.
   - q: Is the palace ever closed to visitors?
-    a: >-
-      Yes. It closes when the royal family is in residence, notably during
-      Holyrood Week around late June and early July, and for official events.
-      Opening days also change through the year, so check the Royal Collection
-      Trust website before you go.
+    a: Yes. It closes when the royal family is in residence, notably during Holyrood Week around late June and early July, and for official events. Opening days also change through the year, so check the Royal Collection Trust website before you go.
   - q: What is there to see nearby?
-    a: >-
-      The Scottish Parliament is directly opposite. The Queen's Gallery is next
-      door and hosts Royal Collection exhibitions. Holyrood Park and Arthur's
-      Seat rise right behind the palace, and the rest of the Royal Mile leads
-      uphill to Edinburgh Castle.
+    a: The Scottish Parliament is directly opposite. The King's Gallery is next door and hosts Royal Collection exhibitions. Holyrood Park and Arthur's Seat rise right behind the palace, and the rest of the Royal Mile leads uphill to Edinburgh Castle.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-13'
+updatedDate: '2026-12-25'
 ---
 
 ## Where the Royal Mile runs out
@@ -118,8 +92,8 @@ Most of what you see dates from the 1670s. Charles II had the palace rebuilt by 
 
 Look out for:
 
-- **The Throne Room**, still used for receptions and investitures
-- **The Morning Drawing Room**, with its ornate plaster ceiling and tapestries
+- **The Throne Room**, still used for receptions and other state occasions
+- **The Privy Chamber**, known as the Morning Drawing Room in Queen Victoria's day
 - **The Great Gallery**, the longest room in the palace, lined with portraits of Scottish monarchs painted by Jacob de Wet in the 1680s
 
 The Great Gallery has a well-known quirk. De Wet painted many of the early kings with no real likeness to copy, so a lot of them are invented faces, and quite a few look alike. Spot the family resemblance as you walk the length of the room.
@@ -136,7 +110,7 @@ A plaque marks the spot where tradition says he died. For centuries guides point
 
 The tour ends outdoors. Holyrood Abbey stands roofless beside the palace, founded by David I in 1128, and the palace grew out of its guest house. Its Gothic arches are open to the sky, and Scottish royal burials lie inside.
 
-The palace garden usually opens in the warmer months. Look for the view of Salisbury Crags above the walls. Across the road, the Queen's Gallery hosts changing exhibitions from the Royal Collection. It's ticketed separately, so check what's on.
+The palace garden opens year-round, weather permitting, and closes earlier in winter. Look for the view of Salisbury Crags above the walls. Next door, the King's Gallery hosts changing exhibitions from the Royal Collection. It requires a separate ticket and is closed from 7 December 2026 to 22 April 2027.
 
 If you still have legs left, Holyrood Park starts right behind you. The path up Arthur's Seat is a proper climb of an hour or more, so leave it until after the palace.
 
@@ -146,7 +120,7 @@ Walking is easiest, and it's all downhill from the Old Town.
 
 - **From Edinburgh Waverley station:** about 15–20 minutes via the Royal Mile, or a flatter route along Calton Road
 - **From Edinburgh Castle:** around a mile straight down the Royal Mile, 20–30 minutes if you stop to look in closes
-- **By bus:** Lothian Bus 35 runs along Canongate to the palace. Buses take contactless payment.
+- **By bus:** Take Lothian Bus 35 to Scottish Parliament and walk down Canongate to the palace. Buses take contactless payment.
 
 Parking nearby is scarce and the streets are narrow, so leave the car elsewhere.
 
@@ -154,7 +128,7 @@ Parking nearby is scarce and the streets are narrow, so leave the car elsewhere.
 
 Weekends get crowded. Saturday and Sunday are busiest from 10am to 5pm, which covers almost the whole day, and that's when queues build at the entrance and the stair up to Mary's rooms backs up.
 
-At the moment the palace opens 9:30am–6pm on Monday, Thursday, Friday, Saturday and Sunday, and is closed Tuesday and Wednesday. Days and times change through the year, so check the official Royal Collection Trust site for this month's schedule. A weekday visit starting at 9:30am is the best way to avoid the weekend crush.
+The palace normally opens Thursday to Monday, 9:30am–4:30pm from November to March and 9:30am–6pm from April to October, with daily opening in summer. Check the Royal Collection Trust calendar for exceptions, including the closure from 23 to 26 December 2026. A weekday visit starting at 9:30am is the best way to avoid the weekend crush.
 
 The bigger issue is royal residence. The palace closes to visitors when the royal family is staying, most famously for Holyrood Week around late June and early July, and for other official events. Check closure dates before you book, especially in summer.
 
@@ -166,9 +140,9 @@ What to expect once you're in:
 
 - **Security check** at the entrance, with bag screening, so pack light
 - **Multimedia guide** included with entry. Pick it up at the start, because it carries most of the room-by-room story.
-- **Photography** is restricted inside the State Apartments, so follow the signs in each room. You can usually photograph the forecourt and the abbey.
+- **Photography** and filming are prohibited throughout the State Apartments. You can usually photograph the forecourt and the abbey.
 - **One-way route**: staff keep you moving in one direction, so you can't easily go back to a room. Linger where you want to linger.
 
-The spiral stair to Mary's chambers is narrow and gets busy. Let people come down before you head up, and don't stop halfway for photos. Visitors with limited mobility should ask staff about access before starting, as the historic tower has limited step-free access.
+The spiral stair to Mary's chambers is narrow and gets busy. Let people come down before you head up, and don't stop halfway for photos. Mary's chambers are accessible only by 25 steep spiral steps. The multimedia guide includes film and audio about Mary.
 
-Allow time at the end for the abbey, since many people rush it. Once you leave through the exit, you're right by the Queen's Gallery and the bottom of Holyrood Park, so you can pick your next stop.
+Allow time at the end for the abbey, since many people rush it. Once you leave through the exit, you're right by the King's Gallery and the bottom of Holyrood Park, so you can pick your next stop.

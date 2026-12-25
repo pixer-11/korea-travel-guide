@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: suzhou-humble-administrator-s-garden
-srcHash: '6df0bc900a02'
+srcHash: 'ee9978ccb71c'
 title: 'Jardín del Administrador Humilde: Guía de viaje de Suzhou'
-description: El Jardín del Administrador Humilde (拙政园, Zhuozheng Yuan), en el número 178 de Dong Bei Jie, en el casco antiguo de Suzhou, es el jardín clásico más grande de China y una obra maestra declarada Patrimonio de la Humanidad por la UNESCO.
-quickAnswer: El Jardín del Administrador Humilde (拙政园, Zhuozheng Yuan), en el número 178 de Dong Bei Jie, en el casco antiguo de Suzhou, es el jardín clásico más grande de China y una obra maestra del diseño paisajístico de la dinastía Ming declarada Patrimonio de la Humanidad por la UNESCO. Calcula entre dos y tres horas, llega justo a la apertura para adelantarte a los grupos turísticos, y concéntrate en el Área Central, donde se concentran los mejores pabellones y estanques de loto del jardín. Combínalo con el cercano Museo de Suzhou y el Jardín del Bosque de Leones para dedicar toda una mañana al casco antiguo.
+description: El Jardín del Administrador Humilde (拙政园, Zhuozheng Yuan), en el número 178 de Dong Bei Jie, en el casco antiguo de Suzhou, es el jardín clásico más grande que se conserva en Suzhou y una obra maestra del paisajismo de la dinastía Ming declarada Patrimonio de la Humanidad por la UNESCO.
+quickAnswer: El Jardín del Administrador Humilde (拙政园, Zhuozheng Yuan), en el número 178 de Dong Bei Jie, en el casco antiguo de Suzhou, es el jardín clásico más grande que se conserva en Suzhou y una obra maestra del diseño paisajístico de la dinastía Ming declarada Patrimonio de la Humanidad por la UNESCO. Calcula entre dos y tres horas, llega justo a la apertura para adelantarte a los grupos turísticos, y concéntrate en el Área Central, donde se concentran los mejores pabellones y estanques de loto del jardín. Combínalo con el cercano Museo de Suzhou y el Jardín del Bosque de Leones para dedicar toda una mañana al casco antiguo.
 faq:
   - q: ¿Cómo llego al Jardín del Administrador Humilde desde el centro de Suzhou?
-    a: Toma la Línea 4 del metro hasta la estación Beisita, y luego camina unos 15–20 minutos hacia el norte, o toma un taxi o servicio de coche directamente hasta la entrada de la Puerta Este, en el número 178 de Dong Bei Jie.
+    a: Toma la línea 6 del metro hasta Zhuozhengyuan Suzhou Museum y utiliza la salida 2. En taxi, pide que te dejen cerca de la entrada sur, en el número 178 de Dong Bei Jie.
   - q: ¿Cuánto tiempo debería dedicarle?
     a: Planea entre dos y tres horas para ver bien el Área Central y el Área Oeste; en menos de una hora solo alcanzarás a hacer un recorrido apresurado por lo más destacado.
   - q: ¿Cuál es el mejor momento para visitarlo y evitar las multitudes?
@@ -26,9 +26,9 @@ Al atravesar las puertas lunares, se entiende de inmediato por qué la UNESCO in
 
 ## Cómo llegar
 
-El jardín se encuentra en el distrito de Gusu, en el sector noreste del casco antiguo, en el número 178 de Dong Bei Jie. La forma más sencilla de llegar es en taxi o servicio de coche directamente hasta la entrada de la Puerta Este, ya que el metro de Suzhou no tiene una estación justo en la puerta: la más cercana es Beisita, en la Línea 4, desde donde hay que caminar 15–20 minutos o tomar un taxi corto hacia el norte.
+El jardín se encuentra en el distrito de Gusu, en el sector noreste del casco antiguo, en el número 178 de Dong Bei Jie. La estación más cercana es Zhuozhengyuan Suzhou Museum (拙政园苏博站), de la línea 6. Desde la salida 2, sigue las indicaciones hacia la entrada sur, en Dong Bei Jie. Si llegas a Beisita en la línea 4, camina hacia el este hasta el jardín.
 
-La mayoría de los visitantes combinan la visita con el Museo de Suzhou (diseñado por I. M. Pei) y el Museo de la Seda de Suzhou, ambos a pocos minutos a pie, y el Jardín del Bosque de Leones está lo bastante cerca como para incluirlo en la misma mañana.
+La mayoría de los visitantes combinan la visita con el Museo de Suzhou (diseñado por I. M. Pei) y el Museo de la Seda de Suzhou, situado más al oeste, cerca de la pagoda Beisi, y el Jardín del Bosque de Leones está lo bastante cerca como para incluirlo en la misma mañana.
 
 ## Qué ver
 
@@ -42,13 +42,13 @@ Calcula entre dos y tres horas para recorrerlo con calma. Hacerlo en menos de un
 
 ## Cuándo ir
 
-La primavera (abril–mayo) y el otoño (octubre–noviembre) traen el clima más templado y la luz más favorecedora para las fotos, pero también son temporada alta para los grupos turísticos nacionales. El verano trae las flores de loto, pero también calor y humedad que hacen incómodos los tramos sin sombra hacia el mediodía. El invierno es la temporada más tranquila, y el aspecto podado y austero de las rocallas tiene su propio encanto, aunque nada esté en flor.
+La primavera (abril–mayo) y el otoño (octubre–noviembre) traen el clima más templado y la luz más favorecedora para las fotos, pero también son temporada alta para los grupos turísticos nacionales. El verano trae las flores de loto, pero también calor y humedad que hacen incómodos los tramos sin sombra hacia el mediodía. El invierno es la época más tranquila. Las rocallas destacan por su belleza austera y, con suerte, podrás disfrutar del aroma del calicanto de invierno en flor.
 
 ## Cómo visitarlo como un local
 
 Este es uno de los sitios más visitados de Suzhou, no un hallazgo tranquilo, así que la verdadera destreza está en saber elegir el momento, más que en tropezar con algo poco conocido. Llega justo cuando abre la puerta por la mañana: la primera hora es notablemente más tranquila que el mediodía, cuando los autobuses turísticos procedentes de Shanghái descargan pasajeros en oleadas.
 
-Compra tu entrada en línea con antelación a través del mini-programa oficial de WeChat o plataformas tipo Ctrip si es posible; las colas en la taquilla física pueden ser largas los fines de semana y días festivos, y a veces las entradas del mismo día se agotan en temporada alta. El pago en el lugar, si llegas a necesitarlo, es casi todo por móvil: Alipay y WeChat Pay son lo habitual, y aun así es prudente llevar efectivo de respaldo, ya que no todas las taquillas aceptan tarjetas extranjeras sin problemas.
+Reserva tu entrada a nombre propio por internet entre uno y siete días antes de la visita. Elige una franja horaria en la plataforma oficial y lleva el documento de identidad que utilizaste para reservar. No cuentes con comprar la entrada en taquilla el mismo día. Para las compras durante la visita, lo habitual es pagar con Alipay o WeChat Pay. Si utilizas una tarjeta extranjera, conviene llevar también algo de efectivo.
 
 Una vez dentro, resiste la tentación de fotografiar cada pabellón de frente desde el camino principal; los locales y los fotógrafos serios se quedan un poco atrás y esperan una pausa entre la multitud para captar el reflejo en los estanques, que es en realidad todo el sentido del diseño. El error más común de los visitantes es tratar este lugar como una parada rápida entre otros puntos de interés: el jardín premia los paseos lentos y en bucle, volviendo sobre el mismo corredor para ver cómo cambia la vista con la luz.
 
@@ -56,4 +56,4 @@ Lleva también calzado con buen agarre: muchos de los caminos son de piedra anti
 
 ## Qué combinar cerca
 
-Al salir por la Puerta Este, el Museo de Suzhou y el antiguo Museo de la Seda de Suzhou están a pocos minutos a pie, y las callejuelas junto al canal de la calle Pingjiang son un buen cierre, sin prisas, para el día, con casas de té y pequeñas tiendas construidas justo a la orilla del agua.
+El Museo de Suzhou está junto al jardín y el Museo de la Seda queda más al oeste, cerca de la pagoda Beisi, y las callejuelas junto al canal de la calle Pingjiang son un buen cierre, sin prisas, para el día, con casas de té y pequeñas tiendas construidas justo a la orilla del agua.

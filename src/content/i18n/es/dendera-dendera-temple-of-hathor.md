@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: dendera-dendera-temple-of-hathor
-srcHash: 'e81edf273a24'
+srcHash: 'a8589dce822f'
 title: 'Templo de Hathor en Dendera: guía de viaje (4.9★)'
 description: En la orilla occidental del Nilo, frente a Qena y a cerca de 1.5 horas en coche al norte de Luxor, se alza el templo de Hathor en Dendera. Con 4.9★ (4,021 reseñas), reunimos aquí las opiniones de los visitantes, el horario y consejos prácticos.
-quickAnswer: El templo de Hathor en Dendera se levanta en la orilla occidental del Nilo, frente a Qena, a cerca de 1.5 horas en coche al norte de Luxor. Su techo astronómico pintado y la capilla del zodíaco de la azotea figuran entre los interiores de templo mejor conservados de Egipto. El horario actual es de 7am–5pm, y lo habitual es encontrar menos gente entre las 7am–8am y entre las 4pm–5pm.
+quickAnswer: El templo de Hathor en Dendera se levanta en la orilla occidental del Nilo, frente a Qena, a cerca de 1.5 horas en coche al norte de Luxor. Su techo astronómico pintado y la capilla del zodíaco de la azotea figuran entre los interiores de templo mejor conservados de Egipto. Abre de 7:00 a 17:00, con última entrada a las 16:00. Suele haber menos gente en la primera y la última hora del día.
 faq:
   - q: ¿Cómo se llega al templo de Dendera desde Luxor?
     a: Lo más habitual es contratar un coche privado o un taxi; el trayecto dura cerca de 1.5 horas. Otra opción es tomar el tren hasta Qena y, desde allí, un breve trayecto en taxi al otro lado del Nilo hasta el templo.
   - q: ¿Cuándo hay menos gente?
-    a: Por lo general entre las 7am–8am y entre las 4pm–5pm, tanto entre semana como en fin de semana. Evite los fines de semana entre las 8am y las 2pm, que suelen ser las horas de mayor afluencia.
+    a: Por lo general, de 7:00 a 8:00 y de 16:00 a 17:00, tanto entre semana como en fin de semana. Si va por la tarde, entre antes de las 16:00. Evite los fines de semana entre las 8am y las 2pm, que suelen ser las horas de mayor afluencia.
   - q: ¿Cuál es el horario?
-    a: Actualmente abre de 7am–5pm. Como en los yacimientos egipcios el horario puede variar según la temporada y en días festivos, confírmelo en la web oficial de antigüedades antes de ir.
+    a: Abre de 7:00 a 17:00, con última entrada a las 16:00. Como en los yacimientos egipcios el horario puede variar según la temporada y en días festivos, confírmelo en la web oficial de antigüedades antes de ir.
   - q: ¿Cuánto tiempo conviene dedicar a Dendera?
     a: Reserve entre dos y tres horas para ver la sala hipóstila, las capillas de la azotea, las criptas, el relieve de Cleopatra y el recinto.
   - q: ¿Sigue en el templo el zodíaco original de Dendera?
@@ -29,7 +29,7 @@ Casi todo lo que puede verse es de época ptolemaica y romana, aunque el templo 
 La sala principal es donde más se detiene la gente, pero el resto del conjunto merece la pena para quien siga caminando:
 
 - **Las escaleras de la azotea.** En los relieves de sus dos escaleras desfilan sacerdotes en procesión, que suben por un lado y bajan por el otro, tal como hacían en la fiesta de Año Nuevo.
-- **La capilla de Osiris en la azotea.** Guarda una réplica del célebre zodíaco circular de Dendera. El techo original se retiró en el siglo XIX y hoy se encuentra en el Louvre.
+- **La capilla de Osiris en la azotea.** Guarda una réplica del célebre zodíaco circular de Dendera. El relieve original del zodíaco se retiró en el siglo XIX y hoy se encuentra en el Louvre.
 - **Las criptas.** En estos estrechos pasadizos abiertos en el interior de los muros se hallan los tan comentados relieves de la «luz de Dendera». Conviene llevar una linterna.
 - **El muro exterior trasero.** Aquí figuran en grandes relieves Cleopatra VII y su hijo Cesarión presentando ofrendas.
 - **El recinto.** Busque los mammisi o casas del nacimiento, un sanatorio y el lago sagrado hundido, donde hoy crecen palmeras.
@@ -42,13 +42,13 @@ La mayoría de los visitantes llega en una excursión de un día desde Luxor, en
 
 También hay trenes de Luxor a Qena. Desde la estación, un breve trayecto en taxi por el puente sobre el Nilo lo deja en el templo. Algunos cruceros por el Nilo hacen además escala cerca.
 
-El horario vigente es de 7am–5pm. Como los yacimientos arqueológicos de Egipto pueden modificarlo según la temporada y en días festivos, consulte la web oficial de antigüedades antes de ponerse en camino.
+El horario es de 7:00 a 17:00, con última entrada a las 16:00. Como los yacimientos arqueológicos de Egipto pueden modificarlo según la temporada y en días festivos, consulte la web oficial de antigüedades antes de ponerse en camino.
 
 ## Cómo esquivar las furgonetas de excursiones
 
 Dendera es un lugar conocido y forma parte del circuito de excursiones de un día desde Luxor. La mayor afluencia se da los fines de semana entre las 8am y las 2pm, cuando los minibuses procedentes de Luxor suelen llegar a la vez. Procure no coincidir con esa franja en la sala hipóstila.
 
-Llegue entre las 7am y las 8am, o bien entre las 4pm y las 5pm. En ambos casos lo normal es que pueda contemplar el techo sin más compañía que la de los vigilantes.
+Llegue entre las 7:00 y las 8:00 o, si prefiere ir por la tarde, entre las 14:00 y las 15:00. A primera hora y durante la última hora de apertura suele poder contemplar el techo con tranquilidad.
 
 Algunas costumbres prácticas que le serán útiles:
 

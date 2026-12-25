@@ -44,36 +44,18 @@ quickAnswer: >-
   Trinita.
 faq:
   - q: How do I get to Ponte Vecchio?
-    a: >-
-      Walk. The historic centre is a restricted traffic zone (ZTL), and the
-      bridge is about 15 minutes on foot from Santa Maria Novella station. From
-      Piazza della Signoria and the Uffizi it's a couple of minutes down Via Por
-      Santa Maria.
+    a: Walk. The historic centre is a restricted traffic zone (ZTL), and the bridge is about 15 minutes on foot from Santa Maria Novella station. From Piazza della Signoria and the Uffizi it's a couple of minutes down Via Por Santa Maria.
   - q: When is the best time to visit Ponte Vecchio?
-    a: >-
-      Early morning is calmest. The shops are still shuttered and the guided
-      groups haven't arrived yet. After dark is also good, once the shops have
-      closed and the bridge is lit. For photos of the bridge itself, go to Ponte
-      Santa Trinita around sunset.
+    a: Early morning is calmest. The shops are still shuttered and the guided groups haven't arrived yet. After dark is also good, once the shops have closed and the bridge is lit. For photos of the bridge itself, go to Ponte Santa Trinita around sunset.
   - q: How long should I spend there?
-    a: >-
-      About 20 minutes covers the crossing and the central terraces. Allow an
-      hour or more if you want to browse the jewellers or walk to the viewpoints
-      at Ponte Santa Trinita and Ponte alle Grazie.
+    a: About 20 minutes covers the crossing and the central terraces. Allow an hour or more if you want to browse the jewellers or walk to the viewpoints at Ponte Santa Trinita and Ponte alle Grazie.
   - q: Can I walk through the Vasari Corridor above the bridge?
-    a: >-
-      Yes. The corridor reopened after restoration and is visited by timed
-      ticket through the Uffizi Galleries. Check the Uffizi's official website
-      for availability and current prices.
+    a: Yes. The corridor reopened after restoration and is visited by timed ticket through the Uffizi Galleries. Check the Uffizi's official website for availability and current prices.
   - q: What's near Ponte Vecchio?
-    a: >-
-      On the north bank you'll find the Uffizi, Piazza della Signoria, Palazzo
-      Vecchio and the Mercato Nuovo with its bronze boar. On the Oltrarno side,
-      Via de' Guicciardini leads to Palazzo Pitti and the Boboli Gardens, and
-      further on is Piazzale Michelangelo's view over the river.
+    a: On the north bank you'll find the Uffizi, Piazza della Signoria, Palazzo Vecchio and the Mercato Nuovo with its bronze boar. On the Oltrarno side, Via de' Guicciardini leads to Palazzo Pitti and the Boboli Gardens. For Piazzale Michelangelo, turn left off the bridge towards San Niccolò.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-29'
+updatedDate: '2026-12-25'
 ---
 
 ## Shops hanging over the Arno
@@ -90,7 +72,7 @@ The stone structure you walk on dates from 1345. It replaced an earlier bridge s
 
 The bridge has survived worse than floods. In August 1944 the retreating German army blew up every other bridge in Florence and spared only this one. To block it, they destroyed the medieval buildings at each end instead. It also came through the great Arno flood of 1966, though its shops were badly damaged.
 
-On the central terrace stands a bronze bust of Benvenuto Cellini, the Renaissance goldsmith and sculptor. It was put up in 1901 in honour of the bridge's jewellers.
+On the central terrace stands a bronze bust of Benvenuto Cellini, the Renaissance goldsmith and sculptor. It was unveiled in 1901 to commemorate the 400th anniversary of Cellini's birth.
 
 ## The corridor overhead
 
@@ -109,7 +91,7 @@ You can't really see the bridge while you're standing on it. These spots work be
 
 ## Crossing without the crush
 
-This is one of the most crowded few hundred metres in Florence, and nothing about it is secret. Your timing makes a huge difference. Early morning is the calmest stretch. The shops are still shut behind their old wooden shutters, so you see the bridge the way it looked for centuries.
+This stretch of barely 100 metres is one of the busiest in Florence, and nothing about it is secret. Your timing makes a huge difference. Early morning is the calmest stretch. The shops are still shut behind their old wooden shutters, so you see the bridge the way it looked for centuries.
 
 Late morning and early afternoon usually bring the guided groups walking between the Uffizi and Palazzo Pitti. After dark the shops close, street musicians often set up near the terraces, and the lamps reflect on the water. That's worth doing even if you've already crossed in daylight.
 

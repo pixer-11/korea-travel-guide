@@ -30,41 +30,42 @@ place:
 tags:
   - "franz josef"
   - "Franz Josef Glacier"
-quickAnswer: "Franz Josef Glacier sits about 5km south of Franz Josef township on New Zealand's West Coast. You can see it on foot via the Glacier Valley Walk, which takes about 1.5 hours return from the Glacier Access Road car park, or you can stand on the ice with a guided helicopter heli-hike. Go early in the day, when cloud is less likely to have closed in over the Southern Alps."
+quickAnswer: Franz Josef Glacier sits about 5km south of Franz Josef township on New Zealand's West Coast. You can see it on foot via the Glacier Valley Walk, which takes about 30 minutes return from the Glacier Access Road car park, or you can stand on the ice with a guided helicopter heli-hike. Go early in the day, when cloud is less likely to have closed in over the Southern Alps.
 faq:
-  - q: "Can you walk onto Franz Josef Glacier?"
-    a: "Not from the valley floor. Guided ice walks from the valley stopped because of the glacier's retreat. The only way onto the ice is a guided helicopter heli-hike booked through an operator in the township."
-  - q: "How long is the Glacier Valley Walk?"
-    a: "About 1.5 hours return from the Glacier Access Road car park. It ends at a viewpoint short of the terminal because of rockfall risk."
-  - q: "What is the best time of day to go?"
-    a: "Morning. Cloud tends to build over the Southern Alps later in the day, and that often grounds helicopter flights and hides the upper glacier."
-  - q: "How far is it from Franz Josef township?"
-    a: "The Glacier Access Road car park is about 5km south of the township, just off State Highway 6."
-  - q: "What else is nearby?"
-    a: "Glacier Hot Pools is in the township, and Fox Glacier is about 25km south on State Highway 6. Roberts Point and Alex Knob are longer tracks with views of Franz Josef from higher up."
+  - q: Can you walk onto Franz Josef Glacier?
+    a: Not from the valley floor. Guided ice walks from the valley stopped because of the glacier's retreat. You can book a guided heli-hike or a helicopter flight with a brief guided stop on the ice in town.
+  - q: How long is the Glacier Valley Walk?
+    a: About 30 minutes return from the Glacier Access Road car park. The walk ends at a viewpoint about 3km from the glacier face. The Waiho River blocks the way beyond it.
+  - q: What is the best time of day to go?
+    a: Morning. Cloud tends to build over the Southern Alps later in the day, and that often grounds helicopter flights and hides the upper glacier.
+  - q: How far is it from Franz Josef township?
+    a: The Glacier Access Road car park is about 5km south of the township, at the end of a 4km road off State Highway 6.
+  - q: What else is nearby?
+    a: Waiho Hot Tubs is in the township, and Fox Glacier is about 25km south on State Highway 6. Roberts Point and Alex Knob are longer tracks with views of Franz Josef from higher up.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-25'
 ---
 
 ## Ice spilling into rainforest
 
-At sea level a river of ice breaks out of temperate rainforest. Franz Josef Glacier, known in Māori as Kā Roimata o Hine Hukatere, runs about 12km (7.5 miles) down from the Southern Alps. It ends in a grey, boulder-strewn valley carved by the Waiho River. Tree ferns and moss grow almost to the moraine.
+A river of ice descends into temperate rainforest hundreds of metres above sea level. Franz Josef Glacier, known in Māori as Kā Roimata o Hine Hukatere, runs about 12km (7.5 miles) down from the Southern Alps. It ends in a grey, boulder-strewn valley carved by the Waiho River. Tree ferns and moss grow almost to the moraine.
 
 The glacier sits inside Westland Tai Poutini National Park, which is part of the Te Wāhipounamu World Heritage Area. It has retreated a long way in recent decades. Signposts along the valley mark where the ice used to reach, and the gap between them and today's terminal is the clearest climate lesson in the country.
 
 ## Walking the valley
 
-The free tracks all start from the Glacier Access Road, just south of the township off State Highway 6.
+The walks are free and start along Glacier Access Road, off State Highway 6 just south of town. Parking at the glacier car park is paid by card only.
 
-- **Glacier Valley Walk:** about 1.5 hours return over gravel riverbed and past waterfalls on the valley walls. It finishes at a viewpoint short of the terminal because rockfall makes the face dangerous.
+- **Glacier Valley Walk:** about 30 minutes return through rainforest, with glimpses of waterfalls and the upper glacier. The Waiho River cuts off the trail beyond the viewpoint, about 3km from the glacier face.
 - **Sentinel Rock:** a 20-minute return climb up a glacial knob for a framed view up the valley.
-- **Peters Pool:** a short, flat loop to a kettle lake that holds still-water reflections of the valley.
+- **Peters Pool:** a short, level out-and-back walk to a kettle lake that holds still-water reflections of the valley.
 - **Roberts Point Track:** about 5 hours return, with swing bridges and steep rocky sections. It's the closest view of the ice you can get on foot.
-- **Alex Knob Track:** the full-day climb of roughly 8 hours return, which looks down on the névé from above.
+- **Alex Knob Track:** the full-day climb of roughly 8 hours return, with sweeping views of the glacier and Southern Alps.
 
 ## Getting onto the ice
 
-Guided walks from the valley floor ended once the glacier's retreat made the approach unstable. Now the only way onto the ice is a helicopter heli-hike. Operators in the township fly you up and fit you with crampons, then guides cut a route through blue ice caves and crevasse fields. Scenic flights that land on the snow at the top of the névé are the other option. Check each operator's website for current prices.
+Guided walks from the valley floor ended once the glacier's retreat made the approach unstable. You can choose a heli-hike or a short guided landing on the ice without the hike. On a heli-hike, you fly up and put on crampons before your guide cuts a route through blue ice caves and crevasse fields. Scenic flights that land on the snow at the top of the névé are the other option. Check each operator's website for current prices.
 
 ## Reading the West Coast weather
 
@@ -75,4 +76,4 @@ How your day goes here depends on the cloud and the river.
 - **Stay behind the barriers.** Ice collapses at the terminal happen without warning, and people who climb past the ropes are the reason the rules exist.
 - **Pack a rain shell and insect repellent.** Sandflies swarm the valley floor, and the West Coast is one of the wettest places in New Zealand.
 
-After the walk, Glacier Hot Pools in the township is the usual place to soak, set in rainforest. Fox Glacier is about 25km south on State Highway 6 if you want a second glacier valley the same day. Plan on half a day for the valley walks and a full day if you add a heli-hike.
+After the walk, soak in a private wood-fired tub surrounded by rainforest at Waiho Hot Tubs in town. Fox Glacier is about 25km south on State Highway 6 if you want a second glacier valley the same day. Plan on half a day for the valley walks and a full day if you add a heli-hike.

@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: manila-legazpi-sunday-market
-srcHash: '30f05ece45fd'
+srcHash: '7269a7e9cfe0'
 title: 'Mercado Dominical de Legazpi: Guía de Viaje de Manila (4.4★)'
-description: 'El Mercado Dominical de Legazpi funciona todos los domingos, de 7:30 a. m. a 2:00 p. m., en Legazpi Village, Makati, y únicamente ese día, así que conviene planificar en función de eso. 4.4★ (2,238 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: El Mercado Dominical de Legazpi funciona todos los domingos, de 7:30 a. m. a 2:00 p. m., en Legazpi Village, Makati, y únicamente ese día, así que conviene planificar en función de eso. Conviene llegar antes de las 8:30 a. m. para aprovechar los mejores puestos de comida antes de que lleguen el calor y la multitud hacia las 11:00 a. m. Vaya con hambre, lleve efectivo y calcule entre una y dos horas para recorrer y disfrutar del lugar.
+description: 'El Mercado Dominical de Legazpi funciona todos los domingos, de 7:00 a. m. a 2:00 p. m., en Legazpi Village, Makati, y únicamente ese día, así que conviene planificar en función de eso. 4.4★ (2,238 reseñas): lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: El Mercado Dominical de Legazpi funciona todos los domingos, de 7:00 a. m. a 2:00 p. m., en Legazpi Village, Makati, y únicamente ese día, así que conviene planificar en función de eso. Conviene llegar antes de las 8:30 a. m. para aprovechar los mejores puestos de comida antes de que lleguen el calor y la multitud hacia las 11:00 a. m. Vaya con hambre, lleve efectivo y calcule entre una y dos horas para recorrer y disfrutar del lugar.
 faq:
   - q: ¿Cuál es el horario del Mercado Dominical de Legazpi?
-    a: Abre únicamente los domingos, de 7:30 a. m. a 2:00 p. m. El resto de la semana permanece cerrado.
+    a: Abre únicamente los domingos, de 7:00 a. m. a 2:00 p. m. El resto de la semana permanece cerrado.
   - q: ¿Cuál es el mejor momento para visitarlo sin tanta gente?
-    a: Conviene llegar justo a la apertura o poco después, entre las 7:30 y las 8:30 a. m., antes de que aumenten el calor y la afluencia de gente hacia media mañana.
+    a: Conviene llegar justo a la apertura o poco después, entre las 7:00 y las 8:00 a. m., antes de que aumenten el calor y la afluencia de gente hacia media mañana.
   - q: ¿Cómo se llega al Mercado Dominical de Legazpi?
     a: Se encuentra en la calle Legazpi, en Legazpi Village, Makati, cerca del Washington SyCip Park. La opción más sencilla es tomar un Grab o un taxi desde cualquier punto de Makati o de Metro Manila, ya que no hay ninguna estación de MRT cercana.
   - q: ¿Cuánto tiempo conviene reservar para la visita?
@@ -26,7 +26,7 @@ Su encanto no está en la sofisticación, sino en la densidad: decenas de peque�
 
 ## Cómo llegar
 
-El mercado se encuentra en la calle Legazpi, dentro de Legazpi Village, el distrito financiero de Makati, en un terreno junto a la calle Rada. El punto de referencia más cercano es el Washington SyCip Park, y prácticamente el mercado ocupa todo el perímetro del parque y el lote contiguo cada domingo.
+El mercado se encuentra en la calle Legazpi, dentro de Legazpi Village, el distrito financiero de Makati, en el estacionamiento de Corinthian Plaza. Busque el estacionamiento junto al Asian Institute of Management, cerca del Washington SyCip Park.
 
 Desde la zona de Ayala o de la avenida Makati, se llega caminando en 10 a 15 minutos, o en un breve trayecto en taxi o Grab. Como no hay ninguna estación de MRT a una distancia cómoda a pie, si se viene desde otro punto de Metro Manila, lo más sencillo es tomar un servicio de transporte privado o un taxi.
 
@@ -48,7 +48,7 @@ Conviene llegar con apetito y llevar una bolsa reutilizable, ya que los producto
 
 ## Cuándo ir
 
-El mercado funciona un solo día a la semana: los domingos, de 7:30 a. m. a 2:00 p. m. El resto de los días permanece cerrado, así que no hay opción de visitarlo, por ejemplo, un martes.
+El mercado funciona un solo día a la semana: los domingos, de 7:00 a. m. a 2:00 p. m. El resto de los días permanece cerrado, así que no hay opción de visitarlo, por ejemplo, un martes.
 
 La mañana es, sin duda, el mejor momento, no solo por la frescura de los productos, sino también por la comodidad. El calor de Metro Manila se intensifica rápido bajo las carpas al aire libre, y hacia el mediodía la combinación de sol y afluencia de gente hace que recorrer el lugar resulte menos agradable.
 

@@ -24,23 +24,14 @@ gallery:
 place:
   id: ChIJh24YuUn2nEcRGNZJt6DvLDE
   name: Hohenschwangau Castle
-  address: 'Alpseestraße 30, 87645 Schwangau-Hohenschwangau, Germany'
+  address: Alpseestraße 30, 87645 Schwangau-Hohenschwangau, Germany
   rating: 4.6
   userRatingsTotal: 38482
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=3543470480382613016&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=3543470480382613016&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 47.5556743
   lng: 10.7363804
   phone: +49 8362 930830
-  openingHours:
-    - 'Monday: 9:00 AM – 4:30 PM'
-    - 'Tuesday: 9:00 AM – 4:30 PM'
-    - 'Wednesday: 9:00 AM – 4:30 PM'
-    - 'Thursday: 9:00 AM – 4:30 PM'
-    - 'Friday: 9:00 AM – 4:30 PM'
-    - 'Saturday: 9:00 AM – 4:30 PM'
-    - 'Sunday: 9:00 AM – 4:30 PM'
   busyness:
     updated: 2026-10-09T00:00:00.000Z
     weekdayQuiet:
@@ -54,44 +45,25 @@ place:
       - 14
       - 15
     venueId: ven_45444c764436744a5a4e475263456e326e5575593432684a496843
+  hoursOmitted: 'Seasonal: the listing shows the summer tour hours all year; winter tours run 10am to 4pm (hohenschwangau.de)'
 tags:
   - füssen
   - museum
-quickAnswer: >-
-  Hohenschwangau Castle sits in the village of Hohenschwangau, about 4 km from
-  Füssen. It's the ochre-yellow childhood home of King Ludwig II, and you can
-  only see the inside on a timed guided tour. The listed hours are 9am to 4:30pm
-  daily, it's calmest from 9am to 11am on weekdays and 9am to 10am at weekends,
-  and you should avoid weekend afternoons from 12pm to 4pm.
+quickAnswer: Hohenschwangau Castle sits in the village of Hohenschwangau, about 4 km from Füssen. It's the ochre-yellow childhood home of King Ludwig II, and you can only see the inside on a timed guided tour. Tours run from 9am to 4:30pm in summer and 10am to 4pm in winter. Book an early tour for a quieter visit and avoid weekends from noon to 4pm.
 faq:
   - q: When is the quietest time to visit Hohenschwangau Castle?
-    a: >-
-      Between 9am and 11am on weekdays, and between 9am and 10am at weekends.
-      Avoid weekends from 12pm to 4pm, which is the busiest stretch.
+    a: In summer, try 9–11am on weekdays or 9–10am at weekends. In winter, book the first tour at 10am. Avoid weekends from 12pm to 4pm, which is the busiest stretch.
   - q: Can I buy tickets at the castle itself?
-    a: >-
-      No. Tickets with timed entry are sold at the Hohenschwangau Ticket Center
-      in the village and on the official online ticketing site. Booking online
-      ahead is strongly advised, especially in summer.
+    a: No. Tickets with timed entry are sold at the Hohenschwangau Ticket Center in the village and on the official online ticketing site. Booking online ahead is strongly advised, especially in summer.
   - q: How do I get to Hohenschwangau from Füssen?
-    a: >-
-      Take bus 73 or 78 from outside Füssen station to Hohenschwangau, a few
-      kilometres away. From the village it's a steep walk of about 15 to 20
-      minutes up to the castle, or you can take a horse-drawn carriage when
-      they're running.
+    a: Take bus 1178 or a 1173 serving Hohenschwangau, Königsschlösser, a few kilometres away. From the ticket centre it's an uphill walk of 20 to 30 minutes to the castle. Horse-drawn carriages run on demand outside the winter season.
   - q: How long does the castle visit take?
-    a: >-
-      The guided tour lasts about half an hour. With the ticket centre, the
-      climb and the gardens, plan on about two hours. Add the Alpsee walk or
-      Neuschwanstein to make it a half or full day.
+    a: The guided tour lasts about 45 minutes. Including the walk up, the gardens and any time needed to buy tickets, allow about two hours. Add the Alpsee walk or Neuschwanstein to make it a half or full day.
   - q: Should I visit Hohenschwangau or Neuschwanstein?
-    a: >-
-      Ideally both, on a combined ticket. Hohenschwangau is the furnished family
-      home where Ludwig II grew up. Neuschwanstein is the unfinished castle he
-      built himself across the valley.
+    a: Ideally both, on a combined ticket. Hohenschwangau is the furnished family home where Ludwig II grew up. Neuschwanstein is the unfinished castle he built himself across the valley.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-09'
+updatedDate: '2026-12-25'
 ---
 
 ## A yellow castle on a wooded knoll
@@ -102,7 +74,7 @@ Crown Prince Maximilian, later King Maximilian II of Bavaria, rebuilt the castle
 
 ## Inside the state rooms
 
-Visits are by guided tour only, and the tours are short and tightly timed. A guide leads your group through a series of furnished rooms, explains each one, and moves you along. Plan on roughly half an hour inside. Photography is not permitted in the interiors, so look properly while you're there.
+Visits are by guided tour only, and the tours are short and tightly timed. A guide leads your group through a series of furnished rooms, explains each one, and moves you along. Plan on roughly 45 minutes inside. Photography is not permitted in the interiors, so look properly while you're there.
 
 What to watch for:
 
@@ -117,11 +89,11 @@ Unlike Neuschwanstein, which Ludwig never finished, these rooms were furnished a
 
 The castle is at Alpseestraße 30, in the small village of Hohenschwangau in the municipality of Schwangau. Füssen is the nearest town. Regional trains run from Munich to Füssen station, usually with a change at Buchloe, and the trip takes about two hours.
 
-From the bus stops outside Füssen station, local buses (lines 73 and 78) run the few kilometres to Hohenschwangau. Drivers will find several paid car parks in the village. From the village, the castle is a steep walk of about 15 to 20 minutes on a paved path. Horse-drawn carriages also run up when they're operating.
+From Füssen station, take bus 1178 to Hohenschwangau, Königsschlösser. Some departures on route 1173 also stop there. Drivers will find several paid car parks in the village. From the ticket centre, allow 20 to 30 minutes for the uphill walk to the castle. Horse-drawn carriages run on demand outside the winter season.
 
-## The ticket centre comes first
+## Where to buy tickets
 
-Don't walk up to the castle gate expecting to buy entry. Tickets for both Hohenschwangau and Neuschwanstein are sold at the Hohenschwangau Ticket Center down in the village. Each ticket has a fixed entry time, and turnstiles at the castle only let you through at your slot.
+Buy your ticket before you climb. If you booked online, you can scan the QR code on your phone at the castle. Tickets for both Hohenschwangau and Neuschwanstein are sold at the Hohenschwangau Ticket Center down in the village. Each ticket has a fixed entry time, and turnstiles at the castle only let you through at your slot.
 
 - **Book online** in advance through the official castle ticketing site, especially in summer. Same-day slots can run out by late morning.
 - **Leave time for the climb.** If you miss your slot, you've missed your tour.
@@ -132,9 +104,9 @@ Current prices and combination options are posted on the official ticketing site
 
 ## Beating the queues at a very busy castle
 
-This is one of the most visited sights in Bavaria, and there's no quiet corner of it. Timing is your best tool. The listed hours are 9am to 4:30pm every day of the week.
+This is one of the most visited sights in Bavaria, and there's no quiet corner of it. Timing is your best tool. Tours run daily from 9am to 4:30pm in summer and from 10am to 4pm in winter. The castle closes on 24, 25 and 31 December and on 1 January.
 
-It's calmest between 9am and 11am on weekdays. At weekends the quiet window is shorter, from 9am to 10am. Try not to come on a weekend between 12pm and 4pm, when the tour groups and day-trippers from Munich all overlap. That's when the walk up and the ticket queues are at their worst.
+In summer, it's calmest between 9am and 11am on weekdays. At weekends the quiet window is shorter, from 9am to 10am. In winter, aim for the first tour at 10am. Try not to come on a weekend between 12pm and 4pm, when the tour groups and day-trippers from Munich all overlap. That's when the walk up and the ticket queues are at their worst.
 
 - **Do Hohenschwangau first.** Book the earliest slot you can get, then cross to Neuschwanstein later, when the morning crowd has moved on.
 - **Stay the night** in Füssen or Schwangau and you'll be at the gate before the first trains from Munich arrive.
@@ -142,12 +114,12 @@ It's calmest between 9am and 11am on weekdays. At weekends the quiet window is s
 
 ## The Alpsee and the view across the valley
 
-The castle's best feature might be what lies around it. The Alpsee spreads out right below the castle hill, a clear, dark lake ringed by forested mountains. A level path runs all the way around it. It's an easy walk of about an hour and a half, and almost none of the castle crowds carry on past the first viewpoint.
+The castle's best feature might be what lies around it. The Alpsee spreads out right below the castle hill, a clear, dark lake ringed by forested mountains. The lakeside circuit has a few climbs, rocky stretches and footbridges. It's an easy walk of about an hour and a half, and almost none of the castle crowds carry on past the first viewpoint.
 
 From the castle terraces and gardens you can look straight across to Neuschwanstein on its ridge. Stories say Ludwig watched his dream castle going up from here. Whatever the truth, the view makes the link between the two buildings obvious. By the lakeshore, the Museum of the Bavarian Kings fills in the family story the tour only touches on.
 
 ## How long to give it
 
-Allow about two hours for Hohenschwangau alone. That covers the ticket centre, the climb, the tour and a look around the gardens. Add the Alpsee loop and the museum, and it becomes a comfortable half day.
+Allow about two hours for Hohenschwangau alone. That covers the climb, the tour, a look around the gardens and a stop at the ticket centre if needed. Add the Alpsee loop and the museum, and it becomes a comfortable half day.
 
 Most people pair it with Neuschwanstein, which makes a full day from Munich. If you can, start the day here. You'll see the castle as Ludwig knew it before you see the one he dreamed up.

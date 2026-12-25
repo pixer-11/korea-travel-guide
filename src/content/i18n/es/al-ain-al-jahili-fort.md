@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: al-ain-al-jahili-fort
-srcHash: '7e2c14743980'
+srcHash: '5adc88fdb0e2'
 title: 'Fuerte Al Jahili: Guía de viaje de Al Ain (4,5★)'
 description: 'El Fuerte Al Jahili abre a diario de 9:00 a 19:00, y el mejor momento para visitarlo es poco después de la apertura o en la última hora antes del atardecer, cuando la luz tiñe de dorado los muros de adobe. 4,5★ (2.692 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: 'El Fuerte Al Jahili abre a diario de 9:00 a 19:00, y el mejor momento para visitarlo es poco después de la apertura o en la última hora antes del atardecer, cuando la luz tiñe de dorado los muros de adobe. Reserva entre 45 y 60 minutos: tiempo suficiente para recorrer las murallas, ver la exposición fotográfica de Wilfred Thesiger y sentarte un rato en el patio ajardinado. La entrada ha sido gratuita históricamente, pero conviene confirmar los horarios y posibles tarifas actuales antes de ir.'
@@ -20,7 +20,7 @@ faq:
 
 ## Por qué visitarlo
 
-El Fuerte Al Jahili es uno de los fuertes históricos más grandes de los Emiratos Árabes Unidos, y no lo disimula. Construido en la década de 1890 bajo el mandato del jeque Zayed bin Khalifa Al Nahyan, se levantó para proteger los palmerales de Al Ain y las fuentes de agua del asentamiento. Vale la pena ir por la magnitud de la torre central circular, por los muros de adobe de color miel y por la sensación de que este fue en su día el verdadero corazón defensivo de la ciudad oasis.
+El Fuerte Al Jahili es uno de los fuertes históricos más grandes de los Emiratos Árabes Unidos, y no lo disimula. Construido en la década de 1890 bajo el mandato del jeque Zayed bin Khalifa Al Nahyan, se levantó para proteger los palmerales de Al Ain y las fuentes de agua del asentamiento. Vale la pena ir por la magnitud de la torre de vigilancia circular exenta, por los muros de adobe de color miel y por la sensación de que este fue en su día el verdadero corazón defensivo de la ciudad oasis.
 
 ## Qué verás
 
@@ -43,7 +43,7 @@ Al Ain no cuenta con metro, así que la forma más práctica de llegar es en coc
 
 El fuerte abre todos los días de 9:00 a 19:00, sin día de cierre semanal. Dado el clima desértico de Al Ain, los meses más frescos, de noviembre a marzo, hacen mucho más agradable tanto el patio exterior como el ascenso a la torre.
 
-Si visitas el lugar en verano, procura ir en las primeras horas tras la apertura o en la última antes del cierre, cuando el sol está más bajo y los muros de piedra retienen menos calor. El mediodía, aproximadamente entre las 12:00 y las 15:00, es cuando el patio se vuelve insoportablemente luminoso y caluroso para hacer fotos, así que conviene reservar ese tramo para el museo y las zonas de sombra, más que para la torre.
+Si visitas el lugar en verano, procura ir en las primeras horas tras la apertura o en la última antes del cierre, cuando el sol está más bajo y la luz en el patio resulta menos deslumbrante. El mediodía, aproximadamente entre las 12:00 y las 15:00, es cuando el patio se vuelve insoportablemente luminoso y caluroso para hacer fotos, así que conviene reservar ese tramo para el museo y las zonas de sombra, más que para la torre.
 
 ## Cómo visitarlo como un local
 
@@ -60,7 +60,7 @@ El error más habitual de los visitantes es recorrer el lugar a toda prisa en qu
 Al Ain se disfruta mejor con un plan de medio día organizado en torno al fuerte, más que como parada única.
 
 - **Oasis de Al Ain** – palmerales transitables a pie con canales de riego, a poca distancia en coche
-- **Museo Nacional de Al Ain** – arqueología e historia regional, justo al lado del fuerte
+- **Museo Nacional de Al Ain** – arqueología e historia regional, a unos 2 km al este del fuerte
 - **Parque Al Jahili** – zona verde y sombreada que bordea el fuerte, ideal para un descanso
 - **Zoco de Al Ain (Al Ain Souq)** – para un contraste más animado y comercial frente a la tranquilidad del fuerte
 
