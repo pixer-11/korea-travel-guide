@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: dubai-books-kinokuniya-dubai
-srcHash: '94bbaefca1c7'
+srcHash: '0adb50462a48'
 title: 'Books Kinokuniya: Guía de viaje de Dubái (4.7★)'
 description: 'Books Kinokuniya Dubái es la gran sucursal de la cadena japonesa dentro de The Dubai Mall, cerca de la entrada de Fashion Parking, y suele tener tanta afluencia que conviene planificar bien la visita. 4.7★ (10.344 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: 'Books Kinokuniya Dubái es la gran sucursal de la cadena japonesa dentro de The Dubai Mall, cerca de la entrada de Fashion Parking, y suele tener tanta afluencia que conviene planificar bien la visita. Conviene ir un día entre semana de 10:00 a 13:00, o los fines de semana por la mañana antes del mediodía, para curiosear sin lidiar con multitudes. No es un lugar secreto: se trata de una de las tiendas más reseñadas del centro comercial, así que hay que esperar compañía la mayoría de las tardes y noches.'
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cuál es el momento más tranquilo para visitarla?
     a: Los días entre semana de 10:00 a 13:00 son los más tranquilos, seguidos de cerca por las mañanas de fin de semana, desde la apertura hasta el mediodía. Conviene evitar las tardes y noches de fin de semana, cuando la afluencia aumenta a partir de las 14:00.
   - q: ¿Cuál es el horario de apertura?
-    a: De domingo a jueves abre de 10:00 a 23:00, y los viernes y sábados permanece abierta hasta la medianoche, lo que la convierte en una buena opción para una visita nocturna.
+    a: Abre todos los días de 10:00 a medianoche, lo que la convierte en una buena opción para una visita nocturna.
   - q: ¿La tienda tiene libros en idiomas además del inglés y el árabe?
     a: Sí; al tratarse de una cadena de origen japonés, cuenta con una auténtica sección en japonés junto a los títulos en inglés y otro material en idiomas locales, además de una amplia selección de manga tanto en inglés como en japonés.
   - q: ¿Qué más hay cerca si quiero dedicarle el día?
@@ -40,7 +40,7 @@ Conviene evitar, en la medida de lo posible, las tardes y noches de fin de seman
 
 ## Horarios que se extienden hasta la noche
 
-Books Kinokuniya mantiene el horario extendido propio de los centros comerciales, algo que conviene tener en cuenta al planificar la visita. De domingo a jueves abre de 10:00 a 23:00, y los viernes y sábados permanece abierta hasta la medianoche.
+Books Kinokuniya mantiene el horario extendido propio de los centros comerciales, algo que conviene tener en cuenta al planificar la visita. Abre todos los días de 10:00 a medianoche.
 
 Ese cierre tardío la convierte en una excelente opción para curiosear después de cenar si se está en Downtown Dubai para ver los espectáculos de la Fuente de Dubái o visitar el Burj Khalifa, y se busca un lugar con aire acondicionado donde terminar la tarde sin prisas. Eso sí, conviene recordar que la afluencia de las noches de fin de semana se mantiene hasta el cierre, así que "tarde" no siempre significa "tranquilo".
 

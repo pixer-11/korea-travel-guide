@@ -10636,6 +10636,12 @@
   "reason": "patrol re-check: Lagoon with limestone cliffs, swimmers, matches Kayangan Lake",
   "at": "2026-08-16T19:56:30.278Z"
  },
+ "coron-mount-tapyas-viewdeck\u0001https://fastly.4sqi.net/img/general/original/263492_kNzZZJuuCv7SufB1LLpVkvIwVJO2skH8Ssg_-GuLbms.jpg": {
+  "slug": "coron-mount-tapyas-viewdeck",
+  "verdict": "MATCH",
+  "reason": "publish gate: Sunset view from viewdeck overlooking islands, matches attraction type",
+  "at": "2026-12-26T07:24:03.501Z"
+ },
  "coron-twin-lagoon\u0001https://upload.wikimedia.org/wikipedia/commons/3/3f/Twin_Lagoon%2C_Coron%2C_Palawan%2C_Philippines_-_panoramio.jpg": {
   "slug": "coron-twin-lagoon",
   "verdict": "MATCH",
@@ -13845,6 +13851,12 @@
   "verdict": "MATCH",
   "reason": "publish gate: Shows pink patisserie counter, shelves, interior decor representative of venue",
   "at": "2026-12-24T07:27:37.019Z"
+ },
+ "glasgow-the-devil-s-roast\u0001https://fastly.4sqi.net/img/general/original/3427125_zAa07niErfrI0sDLZW2KxGwt0qTpZ4nKKrtsZRDisbQ.jpg": {
+  "slug": "glasgow-the-devil-s-roast",
+  "verdict": "MATCH",
+  "reason": "publish gate: Represents bar interior with WiFi sign for venue",
+  "at": "2026-12-26T07:24:03.588Z"
  },
  "glasgow-the-glasgow-necropolis\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Glasgow_Necropolis_-_aerial_-_2025-04-17_01.jpg/1920px-Glasgow_Necropolis_-_aerial_-_2025-04-17_01.jpg": {
   "slug": "glasgow-the-glasgow-necropolis",

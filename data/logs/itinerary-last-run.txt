@@ -47,7 +47,7 @@ Christchurch, New Zealand — 12 qualifying post(s), variants: 3
 Da Nang, Vietnam — 12 qualifying post(s), variants: 3
   = Da Nang 3d — unchanged, skipping
 
-Dubai, United Arab Emirates — 13 qualifying post(s), variants: 3
+Dubai, United Arab Emirates — 12 qualifying post(s), variants: 3
   = Dubai 3d — unchanged, skipping
 
 Florence, Italy — 12 qualifying post(s), variants: 3
@@ -99,6 +99,7 @@ Ulaanbaatar, Mongolia — 14 qualifying post(s), variants: 3
   = Ulaanbaatar 3d — unchanged, skipping
 SKIP new city "Okinawa" — weekly new-city cap (2/7d) reached
 SKIP new city "Toronto" — weekly new-city cap (2/7d) reached
+SKIP new city "Glasgow" — weekly new-city cap (2/7d) reached
 SKIP new city "Kolkata" — weekly new-city cap (2/7d) reached
 SKIP new city "Kyoto" — weekly new-city cap (2/7d) reached
 SKIP new city "London" — weekly new-city cap (2/7d) reached

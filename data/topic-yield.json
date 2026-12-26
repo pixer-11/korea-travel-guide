@@ -6,7 +6,7 @@
    "hits": 24
   },
   "historic site": {
-   "attempts": 130,
+   "attempts": 131,
    "hits": 66
   },
   "park": {
@@ -22,8 +22,8 @@
    "hits": 41
   },
   "night view": {
-   "attempts": 126,
-   "hits": 56
+   "attempts": 127,
+   "hits": 57
   },
   "waterfront": {
    "attempts": 65,
@@ -38,7 +38,7 @@
    "hits": 3
   },
   "old quarter": {
-   "attempts": 156,
+   "attempts": 159,
    "hits": 61
   },
   "local market": {
@@ -82,8 +82,8 @@
    "hits": 4
   },
   "concept cafe": {
-   "attempts": 61,
-   "hits": 1
+   "attempts": 62,
+   "hits": 2
   },
   "top attraction": {
    "attempts": 199,
@@ -1574,5 +1574,5 @@
    "hits": 1
   }
  },
- "updated": "2026-12-25T08:14:02.251Z"
+ "updated": "2026-12-26T07:24:03.624Z"
 }

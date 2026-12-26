@@ -5663,11 +5663,11 @@
   "at": "2026-08-15T03:32:54.417Z"
  },
  "es/pisa-tower-of-pisa": {
-  "hash": "f531f02ee860",
+  "hash": "f5ceae5b9790",
   "score": 1,
   "registerBreak": false,
-  "worst": "uno de los aeropuertos más cercanos a un monumento importante en toda Europa",
-  "at": "2026-08-15T06:41:14.875Z"
+  "worst": "las 11am y las 5pm, la plaza registra la mayor afluencia de visitantes",
+  "at": "2026-12-26T07:26:33.249Z"
  },
  "es/pohang-homigot": {
   "hash": "92bc6725443c",
@@ -20083,11 +20083,11 @@
   "at": "2026-08-15T02:32:14.928Z"
  },
  "ko/pisa-tower-of-pisa": {
-  "hash": "c0e729b884ad",
-  "score": 1,
+  "hash": "3e2d132ba6cd",
+  "score": 0,
   "registerBreak": false,
-  "worst": "관건은 몰래 다니는 것이 아니라 타이밍입니다.",
-  "at": "2026-08-15T02:32:20.343Z"
+  "worst": "",
+  "at": "2026-12-26T07:26:51.180Z"
  },
  "ko/pohang-homigot": {
   "hash": "7595c9b71f95",
@@ -26880,11 +26880,11 @@
   "at": "2026-08-15T07:02:55.903Z"
  },
  "zh/pisa-tower-of-pisa": {
-  "hash": "7280dd7df912",
+  "hash": "9ae2ccc51ef0",
   "score": 1,
   "registerBreak": false,
-  "worst": "斜塔仿佛悬浮在半空，挑战着视觉常理，在绿茵之上洁白矗立。",
-  "at": "2026-08-15T04:11:09.052Z"
+  "worst": "整趟行程都待在草坪上那个“错位拍照”的机位仰头摆拍。拍一张图个乐就好，真正的精彩在塔里面",
+  "at": "2026-12-26T07:26:58.863Z"
  },
  "zh/pohang-homigot": {
   "hash": "ad36306af38c",
@@ -29456,11 +29456,11 @@
   "at": "2026-09-28T16:01:49.547Z"
  },
  "ko/dubai-books-kinokuniya-dubai": {
-  "hash": "abc2b23c99af",
+  "hash": "47d1f736aa0d",
   "score": 1,
   "registerBreak": false,
-  "worst": "이는 일반 서점에 비해 이 매장의 규모가 워낙 크다는 점을 고려하면 특히 유용한 방법입니다.",
-  "at": "2026-09-28T16:01:51.513Z"
+  "worst": "혼잡도 데이터가 보여주는 그림은 명확합니다.",
+  "at": "2026-12-26T07:26:49.424Z"
  },
  "ko/dubai-etihad-museum": {
   "hash": "462709baab17",
@@ -45015,5 +45015,61 @@
   "registerBreak": false,
   "worst": "来这座城市的旅行者本就不多，能找到这家餐厅的就更少了，而这恰恰是它的魅力所在。",
   "at": "2026-12-25T08:27:04.340Z"
+ },
+ "es/dubai-books-kinokuniya-dubai": {
+  "hash": "49182f681ce3",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "Si busca un libro concreto en lugar de simplemente curiosear, el personal del mostrador de información puede consultar e",
+  "at": "2026-12-26T07:26:31.375Z"
+ },
+ "es/kolkata-eco-park": {
+  "hash": "56859372278b",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "Los fines de semana, después de las 4pm, el parque se satura",
+  "at": "2026-12-26T07:26:32.152Z"
+ },
+ "ja/chicago-the-mart": {
+  "hash": "286de523502e",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "あまりの巨大さに、2008年まではこのビルだけで独自の郵便番号を持っていたほどです。",
+  "at": "2026-12-26T07:26:34.197Z"
+ },
+ "ja/dubai-books-kinokuniya-dubai": {
+  "hash": "c6f5b03571be",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "来店者数のデータははっきりとした傾向を示しています。",
+  "at": "2026-12-26T07:26:39.776Z"
+ },
+ "ja/kolkata-eco-park": {
+  "hash": "3812f573fa87",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "インアでも最大級の計画都市公園のひとつで、中心に広がる巨大な湖「プラクリティ・ティルタ」を核として設計されています。",
+  "at": "2026-12-26T07:26:44.537Z"
+ },
+ "ko/kolkata-eco-park": {
+  "hash": "466b049c8855",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "이른 아침 시간대 개장이 없다 보니, 해돋이 산책을 즐길 만한 공원은 아닙니다.",
+  "at": "2026-12-26T07:26:50.574Z"
+ },
+ "zh/dubai-books-kinokuniya-dubai": {
+  "hash": "9b90ae0c5071",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "客流数据说得很清楚：工作日上午10点至下午1点最清静，这段时间刚开门不久",
+  "at": "2026-12-26T07:28:09.579Z"
+ },
+ "zh/kolkata-eco-park": {
+  "hash": "1aca556e2374",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "附近已建成地铁橙线的生态公园站，但截至2026年末仍未开通，打算利用该站出行的话，请先确认是否已经开放",
+  "at": "2026-12-26T07:26:57.539Z"
  }
 }
