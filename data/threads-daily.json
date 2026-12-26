@@ -157,28 +157,28 @@
     "paris-aespa-synk-compl-xity-tour",
     "lorne-lorne-pier-to-pub-mountain-to-surf-running-events",
     "cardiff-the-cardiff-market",
-    "denpasar-galungan-and-kuningan"
+    "denpasar-galungan-and-kuningan",
+    "christchurch-world-buskers-festival"
   ],
-  "lastSentDay": "2026-12-26",
+  "lastSentDay": "2026-12-27",
   "material": {
-    "day": "2026-12-26",
-    "slug": "denpasar-galungan-and-kuningan",
-    "title": "Galungan and Kuningan: Dates, Tickets & Venue (Denpasar)",
+    "day": "2026-12-27",
+    "slug": "christchurch-world-buskers-festival",
+    "title": "World Buskers Festival: Dates, Tickets & Venue (Christchurch)",
     "urls": [
-      "https://wanderatlasguides.com/og/social/2026-12-26-denpasar-galungan-and-kuningan-1.jpg",
-      "https://wanderatlasguides.com/og/social/2026-12-26-denpasar-galungan-and-kuningan-2.jpg",
-      "https://wanderatlasguides.com/og/social/2026-12-26-denpasar-galungan-and-kuningan-3.jpg"
+      "https://wanderatlasguides.com/og/social/2026-12-27-christchurch-world-buskers-festival-1.jpg",
+      "https://wanderatlasguides.com/og/social/2026-12-27-christchurch-world-buskers-festival-2.jpg"
     ],
-    "igCaption": "Bamboo arches line every gate in Denpasar as Galungan and Kuningan unfold Jan 13–23, 2027 — ten days when ancestors are believed to return home. Expect gamelan in the lanes, lawar on the table, and penjor over every street.\n\n#Denpasar #Indonesia #events #Galungan #BaliTemples\n📷 Photo: Roland / Wikimedia Commons (CC BY-SA 2.0) (edited)",
-    "thOption": "Kuningan prayers traditionally wrap up before midday, when the ancestors are believed to head back. Would you plan your whole morning around a deadline like that?",
-    "link": "https://wanderatlasguides.com/posts/denpasar-galungan-and-kuningan/"
+    "igCaption": "Chalk a circle on the pavement, sit down, and let the show begin — Christchurch's World Buskers Festival turns the whole city centre into a stage from January 21-31, 2027. Free street shows run\n\n#Christchurch #NewZealand #events #travel #wanderatlas\n📷 Photo: GregTheBusker / Wikimedia Commons (CC BY 2.0) (edited)",
+    "thOption": "When the hat comes round at the end of an outdoor show, do you drop in notes, coins, or just scan the QR code? At World Buskers Festival, the pitch is part of the performance.",
+    "link": "https://wanderatlasguides.com/posts/christchurch-world-buskers-festival/"
   },
   "social": {
-    "thDay": "2026-12-26",
-    "thId": "18154432618569041",
+    "thDay": "2026-12-27",
+    "thId": "18140678002664804",
     "igDay": "2026-12-25",
     "igId": "17915978154310124",
-    "thSlug": "denpasar-galungan-and-kuningan",
+    "thSlug": "christchurch-world-buskers-festival",
     "igSlug": "cardiff-the-cardiff-market",
     "history": [
       {
@@ -1519,7 +1519,17 @@
       {
         "day": "2026-12-20",
         "slug": "london-aespa-world-tour",
-        "thId": "17922302793505336"
+        "thId": "17922302793505336",
+        "insights": {
+          "at": "2026-12-27",
+          "th": {
+            "views": 17,
+            "likes": 0,
+            "replies": 0,
+            "reposts": 0,
+            "quotes": 0
+          }
+        }
       },
       {
         "day": "2026-12-21",
@@ -1553,6 +1563,11 @@
         "day": "2026-12-26",
         "slug": "denpasar-galungan-and-kuningan",
         "thId": "18154432618569041"
+      },
+      {
+        "day": "2026-12-27",
+        "slug": "christchurch-world-buskers-festival",
+        "thId": "18140678002664804"
       }
     ]
   }
