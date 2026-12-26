@@ -62,7 +62,7 @@ faq:
   - q: When is the quietest time to visit Kensington Gardens?
     a: Between 7am and 10am on weekdays and between 7am and 9am at weekends. In summer, when the gates stay open late, it empties out again after 8pm. At weekends, avoid 11am–7pm, the busiest stretch.
   - q: What are the opening hours of Kensington Gardens?
-    a: The gates open at 6am every day and close at dusk, so closing time changes every few weeks. In 2027 it's 4:30pm until 17 January, 6pm from 22 February, 8pm from 28 March, 9pm from 5 May, 9:45pm from 31 May, 8pm from 30 August and 4:30pm again from 8 November. Kensington Palace and the Diana Memorial Playground set their own hours, so check those separately.
+    a: 'The gates open at 6am every day and close at dusk, so closing time changes every few weeks: 4:30pm from early November to mid-January, 8pm at the start of April, 9:45pm in the first half of June, 8pm again in early September and 6:30pm for most of October. The Royal Parks website gives the time for the week you''re there. Kensington Palace and the Diana Memorial Playground set their own hours, so check those separately.'
   - q: Which Tube station is closest to Kensington Gardens?
     a: Queensway and Lancaster Gate (Central line) are on the north side. High Street Kensington (Circle and District lines) is nearest the palace. South Kensington works for the Albert Memorial via Exhibition Road.
   - q: How long should I spend in Kensington Gardens?

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: london-kensington-gardens
-srcHash: '03dfb322fe6f'
+srcHash: '586f6eba6037'
 title: 'Kensington Gardens: guía de viaje de Londres (4.7★)'
 description: 'Kensington Gardens, en Londres: hora de cierre según la época del año, horas tranquilas, metro más cercano, la estatua de Peter Pan y el parque infantil de Diana. 4.7★ (30,812 reseñas).'
 quickAnswer: 'Kensington Gardens es un parque real situado al oeste de Londres. En su interior se encuentran el Palacio de Kensington (Kensington Palace), el Albert Memorial, la estatua de Peter Pan y el parque infantil en memoria de Diana, princesa de Gales (Diana, Princess of Wales Memorial Playground). Abre todos los días a las 6am y cierra al anochecer: a las 4:30pm en diciembre y a las 9:30pm o más tarde en junio. Las estaciones de metro más próximas son Queensway y Lancaster Gate, en la línea Central, y High Street Kensington, en las líneas Circle y District. Vaya de 7am a 10am entre semana, o antes de las 9am el fin de semana. Los sábados y domingos, la mayor afluencia es de 11am a 7pm.'
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuál es el momento más tranquilo para visitar Kensington Gardens?
     a: De 7am a 10am entre semana y de 7am a 9am los fines de semana. En verano, cuando el parque cierra tarde, vuelve a vaciarse a partir de las 8pm. El sábado y el domingo es mejor evitar el tramo de 11am a 7pm, que es el de mayor afluencia.
   - q: ¿Cuál es el horario de Kensington Gardens?
-    a: Abre todos los días a las 6am y cierra al anochecer, de modo que la hora de cierre cambia cada pocas semanas. En 2027 es a las 4:30pm hasta el 17 de enero, a las 6pm desde el 22 de febrero, a las 8pm desde el 28 de marzo, a las 9pm desde el 5 de mayo, a las 9:45pm desde el 31 de mayo, a las 8pm desde el 30 de agosto y otra vez a las 4:30pm desde el 8 de noviembre. Como el Palacio de Kensington y el parque infantil en memoria de Diana tienen horarios propios, es necesario consultarlos aparte.
+    a: 'Abre todos los días a las 6am y cierra al anochecer, de modo que la hora de cierre cambia cada pocas semanas: las 4:30pm de principios de noviembre a mediados de enero, las 8pm a principios de abril, las 9:45pm en la primera mitad de junio, otra vez las 8pm a principios de septiembre y las 6:30pm durante casi todo octubre. En la web de The Royal Parks figura la hora de la semana de su visita. Como el Palacio de Kensington y el parque infantil en memoria de Diana tienen horarios propios, es necesario consultarlos aparte.'
   - q: ¿Qué estación de metro queda más cerca de Kensington Gardens?
     a: En el lado norte están Queensway y Lancaster Gate, ambas en la línea Central. Para el palacio, la más próxima es High Street Kensington, en las líneas Circle y District. Si se dirige al Albert Memorial, puede bajarse en South Kensington y subir a pie por Exhibition Road.
   - q: ¿Cuánto tiempo conviene dedicar a Kensington Gardens?
