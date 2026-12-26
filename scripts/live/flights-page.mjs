@@ -10,22 +10,16 @@
 //    marker short link and rel="sponsored";
 //  - no horizontal scroll on a phone.
 // Run: node scripts/live/flights-page.mjs [base]
-import { launch, BASE, verdict, ROOT } from './lib.mjs';
-import { execSync } from 'node:child_process';
+import { launch, BASE, verdict, onItsWay } from './lib.mjs';
 
 // Not deployed yet is not broken. The 00:52 KST run on 2026-10-09 failed all
 // five languages because the redesign, committed at 23:57, was still in the
-// build queue — the live page was the old one. When the live build predates
-// the last change to the page or this check, say so and stop.
-{
-  const [, liveAt] = (await (await fetch(`${BASE}/build.txt?t=${Date.now()}`)).text()).trim().split(/\s+/);
-  let pageAt = NaN;
-  try { pageAt = Number(execSync('git log -1 --format=%ct -- src/components/FlightsPage.astro scripts/live/flights-page.mjs', { cwd: ROOT }).toString().trim()); } catch {}
-  // Six hours at most: a deploy stuck for longer is a failure worth hearing about.
-  if (Number.isFinite(Number(liveAt)) && Number.isFinite(pageAt) && Number(liveAt) < pageAt && Date.now() / 1000 - pageAt < 6 * 3600) {
-    console.log(`⚠ the flights page change (${new Date(pageAt * 1000).toISOString()}) is not live yet (build ${new Date(Number(liveAt) * 1000).toISOString()}) — skipped, not failed`);
-    process.exit(0);
-  }
+// build queue — the live page was the old one. While a change of the page is on
+// its way, say so and stop. (Until 12-26 any newer commit skipped it: the
+// runner's checkout holds one commit, so git dated every file by that one.)
+if (await onItsWay(/FlightsPage/)) {
+  console.log('WARN 배포 대기: the flights page change is not live yet — skipped, not failed');
+  process.exit(0);
 }
 
 const b = await launch();
@@ -60,7 +54,7 @@ for (const lang of Object.keys(ORIGIN)) {
 }
 const dead = [];
 const queue = [...hrefs];
-await Promise.all(Array.from({ length: 8 }, async () => { // one by one, 1,512 links took five minutes
+await Promise.all(Array.from({ length: 4 }, async () => { // one by one, 1,512 links took five minutes; eight at a time lost connections
   for (let h = queue.pop(); h; h = queue.pop()) { const r = await fetch(BASE + h, { redirect: 'manual' }); await r.arrayBuffer(); if (r.status !== 200) dead.push(`${r.status} ${h}`); }
 }));
 check(hrefs.size > 40 && dead.length === 0, `${hrefs.size} page links, ${dead.length} not 200 ${dead.slice(0, 5).join(', ')}`);

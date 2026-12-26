@@ -9,18 +9,12 @@
 // clicked the selector's buttons and never the wall.
 //
 // Run: node scripts/live/home-wall-click.mjs [base]
-import { launch, BASE, verdict, ROOT } from './lib.mjs';
-import { execSync } from 'node:child_process';
+import { launch, BASE, verdict, onItsWay } from './lib.mjs';
 
 // The fix not deployed yet is not a failure (same rule as flights-page.mjs).
-{
-  const [, liveAt] = (await (await fetch(`${BASE}/build.txt?t=${Date.now()}`)).text()).trim().split(/\s+/);
-  let pageAt = NaN;
-  try { pageAt = Number(execSync('git log -1 --format=%ct -- src/components/HomePage.astro scripts/live/home-wall-click.mjs', { cwd: ROOT }).toString().trim()); } catch {}
-  if (Number(liveAt) < pageAt && Date.now() / 1000 - pageAt < 6 * 3600) {
-    console.log('⚠ the latest home page change is not live yet — skipped, not failed');
-    process.exit(0);
-  }
+if (await onItsWay(/HomePage|global\.css/)) {
+  console.log('WARN 배포 대기: the latest home page change is not live yet — skipped, not failed');
+  process.exit(0);
 }
 
 const b = await launch();

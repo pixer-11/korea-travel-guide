@@ -17,6 +17,7 @@ import { readdirSync, readFileSync } from 'node:fs';
 import { execSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import { isAnalyticsRequest, CF_RUM_SOURCE } from '../lib/live-analytics-block.mjs';
+import { notShipped } from '../lib/reaches-site.mjs';
 
 /** The repository root, wherever it is checked out (a Windows desk or the Linux runner). */
 export const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
@@ -239,10 +240,12 @@ export async function launch() {
  * not deployed yet? The checks list pages from the repository, and the
  * scheduled run can start in the hour between a publish commit and its deploy
  * (10-02: Germany's essentials, committed 14:44 UTC, live 15:47, checked 15:03).
- * A WARN instead of a failure needs proof, all three (Codex, 10-03: a missing
+ * A WARN instead of a failure needs proof, all four (Codex, 10-03: a missing
  * hub link alone is not proof — a page and its link can break together):
  *  - the live site's build stamp (dist/build.txt, build-check.yml) is a commit
  *    made BEFORE the checkout's commit — the deploy is behind;
+ *  - something that reaches the site changed in between (12-26: a bot's note
+ *    turned a real failure into a warning; lib/reaches-site.mjs);
  *  - the checkout's commit is under 3 hours old — a deploy normally lands
  *    within one, so an older gap is a stuck deploy, which must fail;
  *  - the live hub does not link the page yet.
@@ -254,13 +257,19 @@ const timed = (url) => fetch(url, { signal: AbortSignal.timeout(15_000) }).then(
 let lagMemo;
 export function deployLag() {
   lagMemo ??= (async () => {
-    const [, liveAt] = (await timed(`${BASE}/build.txt`)).trim().split(/\s+/).map((x, i) => (i ? Number(x) : x));
+    const [sha, liveAt] = (await timed(`${BASE}/build.txt`)).trim().split(/\s+/).map((x, i) => (i ? Number(x) : x));
     let mineAt = NaN;
     try { mineAt = Number(execSync('git log -1 --format=%ct', { cwd: ROOT }).toString().trim()); } catch { /* no git */ }
-    const lag = Number.isFinite(liveAt) && Number.isFinite(mineAt) && liveAt < mineAt && Date.now() / 1000 - mineAt < GRACE_S;
-    return { lag, liveAt, mineAt };
+    const newer = Number.isFinite(liveAt) && Number.isFinite(mineAt) && liveAt < mineAt && Date.now() / 1000 - mineAt < GRACE_S;
+    const waiting = newer ? notShipped(sha, ROOT) : [];
+    return { lag: newer && (waiting === null || waiting.length > 0), liveAt, mineAt, waiting };
   })();
   return lagMemo;
+}
+/** Is a change of the files `about` matches still on its way to the site? (Yes when git cannot tell.) */
+export async function onItsWay(about) {
+  const { lag, waiting } = await deployLag();
+  return lag && (waiting === null || waiting.some((f) => about.test(f)));
 }
 const hubCache = new Map();
 export async function notLiveYet(path) {
