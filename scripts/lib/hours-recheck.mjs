@@ -24,6 +24,23 @@ const plain = (list) => (Array.isArray(list) ? list : [])
 /** The same weekly table, whatever its spaces and dashes. */
 export const sameHours = (a, b) => JSON.stringify(plain(a)) === JSON.stringify(plain(b));
 
+/** Weekday → its line in the table, in one spelling. */
+const byDay = (hours) => new Map(plain(hours).map((l) => [l.split(':')[0], l]));
+
+/**
+ * Is the new table the old one bent by a holiday? Either a holiday's weekday that used
+ * to be open is Closed, or nothing moved but one or two holiday weekdays (short hours on
+ * Christmas Eve). A sight that really adds a closing day is believed at the next reading.
+ */
+export function bentByHoliday(before, after, holidays) {
+  if (!holidays?.size) return false;
+  const was = byDay(before), is = byDay(after);
+  const moved = [...is.keys()].filter((d) => was.get(d) !== is.get(d));
+  const shut = (l) => /closed/i.test(l ?? '');
+  return moved.some((d) => holidays.has(d) && shut(is.get(d)) && !shut(was.get(d)))
+    || (moved.length > 0 && moved.length <= 2 && moved.every((d) => holidays.has(d)));
+}
+
 /**
  * Seven lines, one for each day, each of which says something: closed, all day,
  * or from when to when. "Monday: Hours unavailable" is a line and no answer.
@@ -85,14 +102,16 @@ function fitBusyness(place) {
 /**
  * @param {Record<string, any>} place  the post's place block
  * @param {{openingHours?: string[], primaryType?: string, types?: string[]} | null | undefined} fresh  a Details answer (getPlaceById, fields 'recheck')
- * @returns {{ place: Record<string, any>, change: null | 'added' | 'changed' | 'office' | 'shut all week' }}
+ * @param {Set<string>} [holidays]  weekdays of the holidays around today (lib/holiday-week)
+ * @returns {{ place: Record<string, any>, change: null | 'added' | 'changed' | 'office' | 'shut all week' | 'holiday' }}
  *   'shut all week' changes nothing: a sight closed for the season is not closed
  *   to a reader planning June, and hiding the hours would hide them for good. It
  *   is asked before the office question, which would take the table off, and the
  *   office question before "nothing new": an office's week that never changes is
- *   still an office's.
+ *   still an office's. 'holiday' changes nothing either: the table waits for a
+ *   reading outside the holiday week.
  */
-export function recheckHours(place, fresh) {
+export function recheckHours(place, fresh, holidays) {
   const hours = fresh?.openingHours;
   const same = { place, change: null };
   if (!readableWeek(hours) || hoursAreOurs(place)) return same;
@@ -103,6 +122,7 @@ export function recheckHours(place, fresh) {
     return { place: { ...rest, hoursOmitted: office }, change: 'office' };
   }
   if (sameHours(hours, place.openingHours)) return same;
+  if (place.openingHours?.length && bentByHoliday(place.openingHours, hours, holidays)) return { place, change: 'holiday' };
   return {
     place: fitBusyness({ ...place, openingHours: hours }),
     change: place.openingHours?.length ? 'changed' : 'added',

@@ -33,7 +33,7 @@ test('the daily refresh asks before it writes an address', () => {
 
 test('the daily refresh leaves the decision to the one place that asks', () => {
   const src = readFileSync(new URL('../refresh.mjs', import.meta.url), 'utf8');
-  assert.match(src, /const hours = recheckHours\(place, fresh\);/);
+  assert.match(src, /const hours = recheckHours\(place, fresh, holidayWeekdays\(parsed\.data\.country, today\)\);/);
   assert.doesNotMatch(src, /openingHours\s*=\s*fresh/, 'refresh.mjs writes hours past lib/hours-recheck.mjs');
   const { place, change } = recheckHours({ hoursOmitted: 'park office hours' }, {
     openingHours: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'].map((d) => `${d}: 9:00 AM – 5:00 PM`),

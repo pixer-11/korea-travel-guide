@@ -1,6 +1,6 @@
 ---
 title: 'Palace of Versailles: Paris Travel Guide'
-description: Go on a Tuesday, Wednesday or Thursday, come right at opening, and book a timed-entry ticket online in advance. Versailles is closed Mondays and Fridays, and runs 9am–5:30pm the rest of the week.
+description: Go on a Tuesday, Wednesday or Friday, arrive right at 9am when the gates open, and book a timed-entry ticket online in advance. Versailles is closed Mondays and runs 9am–5:30pm the rest of the week.
 country: France
 region: Paris
 category: attraction
@@ -38,7 +38,7 @@ place:
     - 'Tuesday: 9:00 AM – 5:30 PM'
     - 'Wednesday: 9:00 AM – 5:30 PM'
     - 'Thursday: 9:00 AM – 5:30 PM'
-    - 'Friday: Closed'
+    - 'Friday: 9:00 AM – 5:30 PM'
     - 'Saturday: 9:00 AM – 5:30 PM'
     - 'Sunday: 9:00 AM – 5:30 PM'
   busyness:
@@ -60,21 +60,21 @@ place:
 tags:
   - paris
   - Palace of Versailles
-quickAnswer: 'Go on a Tuesday, Wednesday or Thursday, come right at opening, and book a timed-entry ticket online in advance. Versailles is closed Mondays and Fridays, and runs 9am–5:30pm the rest of the week. Avoid arriving between 11am and 5pm on weekends, when the courtyard and Hall of Mirrors get seriously congested. Set aside a full day: half for the palace, half for the gardens and Marie-Antoinette''s estate.'
+quickAnswer: 'Go on a Tuesday, Wednesday or Friday, arrive right at 9am when the gates open, and book a timed-entry ticket online in advance. Versailles is closed Mondays and runs 9am–5:30pm the rest of the week. Avoid arriving between 11am and 5pm on weekends, when the courtyard and Hall of Mirrors get seriously congested. Set aside a full day: half for the palace, half for the gardens and Marie-Antoinette''s estate.'
 faq:
   - q: Do I need to book tickets in advance?
     a: Yes, booking a timed-entry ticket online ahead of time is strongly recommended. Walk-up lines at the palace entrance can take well over an hour, especially on weekends.
   - q: What's the best day and time to visit to avoid crowds?
-    a: Go on a Tuesday, Wednesday, or Thursday and come right at opening. Avoid weekends between 11am and 5pm, when the palace and courtyard are at their busiest.
+    a: Go on a Tuesday, Wednesday, or Friday and arrive right at 9am opening. Avoid weekends between 11am and 5pm, when the palace and courtyard are at their busiest.
   - q: How do I get to Versailles from central Paris?
     a: Take RER C to Versailles Château – Rive Gauche station (about 35–45 minutes from central Paris stops like Saint-Michel Notre-Dame or Invalides), then walk a few minutes to the palace gates. Make sure your ticket covers Zone 4.
   - q: How much time should I set aside?
     a: Plan for a full day. Give the palace interior 2–3 hours, then allow another 3–4 hours for the gardens, Grand Canal, and the Trianon palaces and Hameau if you want to see the full estate.
   - q: Is Versailles open every day?
-    a: No, it's closed on Mondays and Fridays. The rest of the week it's open 9:00 AM to 5:30 PM, with no late-night hours, so plan your arrival accordingly.
+    a: No, it's closed on Mondays, and also on 1 January, 1 May and 25 December. Tuesday through Sunday it's open 9:00 AM to 5:30 PM, with no late-night hours, so plan your arrival accordingly.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-25'
+updatedDate: '2026-12-26'
 ---
 ## Why go
 
@@ -96,7 +96,7 @@ Outside, the gardens designed by André Le Nôtre stretch out in geometric parte
 
 ## When to go
 
-Versailles is closed on Mondays and Fridays, and open the rest of the week. Plan around that, because open days run a fixed 9am–5:30pm, with no late evenings to fall back on. Weekends are the worst crunch, with the courtyard and state apartments busiest between 11am and 5pm; if you can only come on a Saturday or Sunday, get there right at opening or hold out until the last hour or two before closing.
+Versailles is closed on Mondays, and open Tuesday through Sunday. It also shuts on 1 January, 1 May and 25 December. Plan around that, because there's no early or late slot to fall back on. Weekends are the worst crunch, with the courtyard and state apartments busiest between 11am and 5pm; if you can only come on a Saturday or Sunday, get there right at opening or hold out until the last hour or two before closing.
 
 Weekdays, especially Tuesday, Wednesday, and Friday, tend to breathe easier. On days when the Musical Fountains Show runs (spring through autumn, on a published seasonal schedule), the gardens get busier but it's genuinely worth timing a visit around. Check the official calendar before you go since it doesn't run daily.
 

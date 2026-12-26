@@ -38,6 +38,7 @@
 import { isAlwaysVisitable } from './lib/always-visitable.mjs';
 import { hoursAreOurs, addressIsOurs } from './lib/hours-owner.mjs';
 import { noteArrived, noteMoved, readableWeek, recheckHours } from './lib/hours-recheck.mjs';
+import { holidayWeekdays } from './lib/holiday-week.mjs';
 import { lastLooked, refreshQueue } from './lib/refresh-order.mjs';
 import './lib/env.mjs';
 import { readFile, writeFile, readdir } from 'node:fs/promises';
@@ -118,7 +119,7 @@ async function main() {
   const queue = refreshQueue(candidates, cursor, EFFECTIVE_LIMIT, today);
 
   let updated = 0, unpublished = 0, checked = 0, read = 0, withHours = 0, quotaStop = false, unanswered = 0;
-  const hoursSeen = { added: 0, changed: 0, office: 0, 'shut all week': 0 };
+  const hoursSeen = { added: 0, changed: 0, office: 0, 'shut all week': 0, holiday: 0 };
   try {
   for (const { file, full, parsed, pubDate } of queue) {
     if (checked >= EFFECTIVE_LIMIT) break;
@@ -148,10 +149,8 @@ async function main() {
     read++;
     cursor.checked[file] = today;
     const hoursReadOn = cursor.hours[file] ?? lastLooked({ file, pubDate }, {});
-    // Only a whole week counts as read: an answer without one says nothing about
-    // the table we print.
-    if (readableWeek(fresh.openingHours)) { withHours++; cursor.hours[file] = today; delete cursor.hoursTried[file]; }
-    else cursor.hoursTried[file] = today;
+    const wholeWeek = readableWeek(fresh.openingHours);
+    if (wholeWeek) withHours++;
 
     let changed = false;
     for (const key of ['rating', 'userRatingsTotal', 'priceLevel', 'address', 'businessStatus']) {
@@ -163,7 +162,11 @@ async function main() {
     // hours we omitted or typed in ourselves stay (hoursOmitted, hoursSource), an
     // office's hours come off, everything else follows Google. The prose that
     // quoted the old ones is put right by fix-hours-claims in the same run.
-    const hours = recheckHours(place, fresh);
+    const hours = recheckHours(place, fresh, holidayWeekdays(parsed.data.country, today));
+    // Only a whole week counts as read, and not one bent by a holiday: an answer
+    // without one says nothing about the table we print, and is asked again.
+    if (wholeWeek && hours.change !== 'holiday') { cursor.hours[file] = today; delete cursor.hoursTried[file]; }
+    else cursor.hoursTried[file] = today;
     if (hours.change) {
       hoursSeen[hours.change]++;
       const line = (list) => (list ?? []).slice(0, 1).concat((list ?? []).slice(-1)).join(' … ').replace(/[\u2009\u202f]/g, ' ') || 'none';

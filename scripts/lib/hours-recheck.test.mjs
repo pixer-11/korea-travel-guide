@@ -2,6 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import matter from 'gray-matter';
 import { hoursArrived, hoursMoved, noteArrived, noteMoved, oldTables, readableWeek, recheckHours, sameHours } from './hours-recheck.mjs';
+import { holidayWeekdays } from './holiday-week.mjs';
 import { busynessProblems } from '../audit-hours-claims.mjs';
 
 const DAYS = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'];
@@ -156,4 +157,36 @@ test('first hours that move before the text was read against them leave a table 
   noteMoved(moved, 'x.md', b, '2026-12-27');
   assert.deepEqual(oldTables(moved['x.md']), [a, b], 'a repair half done may quote either');
   assert.deepEqual([hoursArrived(moved['x.md']), hoursMoved(moved['x.md'])], [true, false], 'and the text still was written without any');
+});
+
+// Versailles, read on Christmas Day 2026, a Friday: "closed Mondays and Fridays" went out
+// in the fact box, the answer and the FAQ. The palace shuts on Mondays and on three dates.
+test('a holiday is not a weekly closing day', () => {
+  const closedOn = (table, ...days) => table.map((l) => (days.some((d) => l.startsWith(d)) ? `${l.split(':')[0]}: Closed` : l));
+  const palace = { id: 'v', name: 'Palace of Versailles', openingHours: closedOn(summer, 'Monday') };
+  const read = (table, day, country = 'France') => recheckHours(palace, { openingHours: table, types: ['castle'] }, holidayWeekdays(country, day));
+  const bent = closedOn(summer, 'Monday', 'Friday');
+  assert.equal(read(bent, '2026-12-25').change, 'holiday');
+  assert.equal(read(bent, '2026-12-25').place, palace, 'the table we print stays');
+  assert.equal(read(bent, '2026-12-19').change, 'holiday', 'a week ahead');
+  assert.equal(read(bent, '2027-02-10').change, 'changed', 'outside a holiday week it is a closing day');
+  assert.equal(recheckHours(palace, { openingHours: bent }).change, 'changed', 'nobody named a holiday');
+  // The seasons still turn in a holiday week, unless the holiday is in the same answer.
+  assert.equal(read(closedOn(winter, 'Monday'), '2026-12-25').change, 'changed');
+  assert.equal(read(closedOn(winter, 'Monday', 'Friday'), '2026-12-25').change, 'holiday');
+  // Short hours on Christmas Eve (a Thursday) are not every Thursday's.
+  const eve = palace.openingHours.map((l) => (l.startsWith('Thursday') ? 'Thursday: 9:00 AM – 2:00 PM' : l));
+  assert.equal(read(eve, '2026-12-23').change, 'holiday');
+  assert.equal(read(eve, '2027-02-10').change, 'changed');
+  // A place that had no table has nothing to be bent.
+  assert.equal(recheckHours({ name: 'New' }, { openingHours: bent }, holidayWeekdays('France', '2026-12-25')).change, 'added');
+});
+
+test('which weekdays a holiday falls on', () => {
+  assert.deepEqual([...holidayWeekdays('France', '2026-07-13')], ['Tuesday'], 'Bastille Day 2026');
+  assert.equal(holidayWeekdays('France', '2026-07-15').has('Tuesday'), true, 'the day after still sees it');
+  assert.equal(holidayWeekdays('France', '2026-07-16').size, 0);
+  assert.equal(holidayWeekdays('Japan', '2026-12-28').has('Wednesday'), true, 'museums shut from 29 December');
+  assert.equal(holidayWeekdays('Nowhere', '2026-12-25').has('Friday'), true);
+  assert.equal(holidayWeekdays('Nowhere', '2026-07-13').size, 0);
 });

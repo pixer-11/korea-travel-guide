@@ -39,5 +39,5 @@ test('every job that writes hours from Google asks first', () => {
     assert.ok(src.includes(call), `${file} writes openingHours without asking whose they are`);
     assert.ok(src.includes('hoursOmitted'), `${file} does not record the reason`);
   }
-  assert.match(readFileSync(new URL('../refresh.mjs', import.meta.url), 'utf8'), /recheckHours\(place, fresh\)/);
+  assert.match(readFileSync(new URL('../refresh.mjs', import.meta.url), 'utf8'), /recheckHours\(place, fresh, /);
 });

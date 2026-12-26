@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: paris-palace-of-versailles
-srcHash: '2f7a98bdb899'
+srcHash: '8646de620dcf'
 title: 'Palacio de Versalles: Guía de viaje de París'
 description: 'Ve un martes, miércoles o viernes, llega justo a las 9am cuando abren las puertas, y reserva online con antelación una entrada con horario asignado: Versalles cierra los lunes y el resto de la semana abre de 9am a 5:30pm.'
 quickAnswer: 'Ve un martes, miércoles o viernes, llega justo a las 9am cuando abren las puertas, y reserva online con antelación una entrada con horario asignado: Versalles cierra los lunes y el resto de la semana abre de 9am a 5:30pm. Evita llegar entre las 11am y las 5pm los fines de semana, cuando el patio y la Galería de los Espejos se llenan de gente. Reserva un día completo: la mitad para el palacio y la otra mitad para los jardines y la finca de María Antonieta.'
@@ -15,7 +15,7 @@ faq:
   - q: ¿Cuánto tiempo debería reservar para la visita?
     a: Planea un día completo. Dedica de 2 a 3 horas al interior del palacio y otras 3 a 4 horas a los jardines, el Gran Canal y los palacios de Trianon y el Hameau si quieres ver toda la finca.
   - q: ¿Versalles abre todos los días?
-    a: No, cierra los lunes. De martes a domingo abre de 9:00 a 17:30, sin horario nocturno, así que planifica tu llegada en consecuencia.
+    a: No, cierra los lunes, y también el 1 de enero, el 1 de mayo y el 25 de diciembre. De martes a domingo abre de 9:00 a 17:30, sin horario nocturno, así que planifica tu llegada en consecuencia.
 ---
 
 ## Por qué ir
@@ -42,7 +42,7 @@ Afuera, los jardines diseñados por André Le Nôtre se extienden en parterres g
 
 ## Cuándo ir
 
-Versalles cierra los lunes y abre de martes a domingo — organiza tu visita en función de eso, porque no hay un horario alternativo temprano ni nocturno al que recurrir. Los fines de semana son los momentos de mayor aglomeración, con el patio y las Grandes Habitaciones más concurridos entre las 11am y las 5pm; si solo puedes ir un sábado o domingo, llega justo a la apertura o espera hasta la última hora o dos antes del cierre.
+Versalles cierra los lunes y abre de martes a domingo. También cierra el 1 de enero, el 1 de mayo y el 25 de diciembre. Organiza tu visita en función de eso, porque no hay un horario alternativo temprano ni nocturno al que recurrir. Los fines de semana son los momentos de mayor aglomeración, con el patio y las Grandes Habitaciones más concurridos entre las 11am y las 5pm; si solo puedes ir un sábado o domingo, llega justo a la apertura o espera hasta la última hora o dos antes del cierre.
 
 Entre semana, especialmente los martes, miércoles y viernes, suele respirarse mejor ambiente. Los días en que se celebra el Espectáculo de las Fuentes Musicales (de primavera a otoño, según un calendario estacional publicado), los jardines se llenan más, pero realmente vale la pena organizar la visita en torno a ese evento. Consulta el calendario oficial antes de ir, ya que no se celebra a diario.
 
