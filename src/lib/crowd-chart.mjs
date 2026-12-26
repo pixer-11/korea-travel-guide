@@ -7,9 +7,10 @@
 // only for hours the venue is open. A smooth line through those points would
 // be a measurement we never took.
 //
-// Rows are split per half of the week (the page's Weekday / Weekend toggle),
+// Rows are split per half of the week, because that is how the forecast comes,
 // and inside a half, days only share a row when they agree on quiet, busy AND
 // opening hours — every cell is a claim about every day named on its row.
+// weekRows() then joins the halves: the page has one button per row.
 
 import { perDayBusyness, quietToCome, resolveBusyness, DAY_NAMES } from './busyness.mjs';
 import { openHourSetsByDay } from './hours.mjs';
@@ -89,21 +90,20 @@ export function crowdRows(busyness, openingHours) {
 }
 
 /**
- * One half's rows merged by what a sentence would say — rows that differ only
- * in opening hours share one "Quietest" line.
- * @param {Row[]} rows
- * @param {'quiet' | 'busy'} key
- * @returns {{days: string[], hours: number[]}[]}
+ * The week as one list of rows for the drawn day (components/post/CrowdBlock.astro):
+ * every group of days that agrees is one row, a weekend that is just like the
+ * weekdays included (34 guides on 2026-12-26). Empty when nothing was forecast.
+ * @returns {Row[]}
  */
-export function summaryLines(rows, key) {
-  const m = new Map();
-  for (const r of rows) {
-    const hours = [...(key === 'quiet' ? r.come : r.busy)];
-    if (!hours.length) continue;
-    const k = hours.join(',');
-    const g = m.get(k);
-    if (g) g.days.push(...r.days);
-    else m.set(k, { days: [...r.days], hours });
+export function weekRows(busyness, openingHours) {
+  const r = crowdRows(busyness, openingHours);
+  if (!r) return [];
+  const groups = new Map();
+  for (const row of [...r.weekday, ...r.weekend]) {
+    const key = JSON.stringify([row.cells, row.quiet, row.busy]);
+    const g = groups.get(key);
+    if (g) g.days.push(...row.days);
+    else groups.set(key, { ...row, days: [...row.days] });
   }
-  return [...m.values()].map((g) => ({ days: DAY_NAMES.filter((d) => g.days.includes(d)), hours: g.hours }));
+  return [...groups.values()];
 }

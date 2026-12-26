@@ -6,7 +6,8 @@
 //
 // Placeholders: {time} is "HH:MM" (24-hour, every language), {day} is the
 // day.* abbreviation from ui.ts, {n} a localized number, {city} a localized
-// place name, {date} a localized date.
+// place name, {date} a localized date, {month} a month name, {hour} one clock
+// hour the way lib/hours.mjs writes it.
 import type { Lang } from './ui';
 
 export const postStrings = {
@@ -15,7 +16,11 @@ export const postStrings = {
     'ps.crowdDek': 'Crowds by the hour, forecast from real visit patterns',
     'ps.noStandout': 'No standout hour',
     'ps.quietLate': 'Only late in the evening',
-    'ps.chartNote': 'Quiet and busy hours are a forecast from typical visit patterns, not live counts; other open hours show as normal. Bars cover opening hours only.',
+    'ps.chartNote': 'The more people in the picture, the busier that hour is likely to be. This is a forecast from typical visit patterns, not a live count.',
+    'ps.crowdSky': 'The sky follows sunrise and sunset here in {month}.',
+    'ps.crowdNow': 'Now, {hour}',
+    'ps.crowdShut': 'Closed',
+    'ps.crowdSlider': 'Crowd forecast hour by hour',
     'ps.crowdAsOf': 'Forecast fetched {date}',
     'ps.openNow': 'Open now',
     'ps.closedNow': 'Closed now',
@@ -46,7 +51,11 @@ export const postStrings = {
     'ps.crowdDek': '실제 방문 패턴으로 예측한 시간대별 혼잡도',
     'ps.noStandout': '두드러진 시간 없음',
     'ps.quietLate': '늦은 저녁에만',
-    'ps.chartNote': '한산·붐빔 시간은 평소 방문 패턴으로 만든 예측이며 실시간 집계가 아닙니다. 그 밖의 영업시간은 보통으로 표시하고, 막대는 영업시간에만 그립니다.',
+    'ps.chartNote': '사람이 많이 서 있을수록 붐빌 것으로 예상되는 시간입니다. 평소 방문 패턴으로 만든 예측이며 실시간 집계가 아닙니다.',
+    'ps.crowdSky': '하늘은 {month} 현지의 해 뜨고 지는 시각을 따랐습니다.',
+    'ps.crowdNow': '지금 {hour}',
+    'ps.crowdShut': '영업 안 함',
+    'ps.crowdSlider': '시간대별 혼잡 예측',
     'ps.crowdAsOf': '예측 받은 날 {date}',
     'ps.openNow': '지금 영업 중',
     'ps.closedNow': '지금 영업 종료',
@@ -77,7 +86,11 @@ export const postStrings = {
     'ps.crowdDek': '実際の来訪パターンから予測した時間帯別の混雑度',
     'ps.noStandout': '目立った時間帯なし',
     'ps.quietLate': '夜遅い時間帯のみ',
-    'ps.chartNote': '空いている・混雑する時間は普段の来訪パターンからの予測で、リアルタイムの集計ではありません。その他の営業時間は「普通」と表示し、棒グラフは営業時間内のみです。',
+    'ps.chartNote': '人が多く描かれている時間ほど、混雑が予想されます。普段の来訪パターンからの予測で、リアルタイムの集計ではありません。',
+    'ps.crowdSky': '空は{month}の現地の日の出・日の入りに合わせています。',
+    'ps.crowdNow': '現在{hour}',
+    'ps.crowdShut': '営業時間外',
+    'ps.crowdSlider': '時間帯ごとの混雑予測',
     'ps.crowdAsOf': '予測の取得日 {date}',
     'ps.openNow': '営業中',
     'ps.closedNow': '営業時間外',
@@ -108,7 +121,11 @@ export const postStrings = {
     'ps.crowdDek': 'Afluencia por horas, prevista a partir de patrones reales de visitas',
     'ps.noStandout': 'Ninguna hora destacada',
     'ps.quietLate': 'Solo a última hora de la noche',
-    'ps.chartNote': 'Las horas tranquilas y concurridas son una previsión basada en patrones habituales de visitas, no un recuento en tiempo real; el resto del horario se muestra como normal. Las barras solo cubren el horario de apertura.',
+    'ps.chartNote': 'Cuanta más gente hay en el dibujo, más concurrida se prevé esa hora. Es una previsión basada en patrones habituales de visitas, no un recuento en tiempo real.',
+    'ps.crowdSky': 'El cielo sigue la salida y la puesta del sol del lugar en {month}.',
+    'ps.crowdNow': 'Ahora, {hour}',
+    'ps.crowdShut': 'Cerrado',
+    'ps.crowdSlider': 'Previsión de afluencia hora a hora',
     'ps.crowdAsOf': 'Previsión obtenida el {date}',
     'ps.openNow': 'Abierto ahora',
     'ps.closedNow': 'Cerrado ahora',
@@ -139,7 +156,11 @@ export const postStrings = {
     'ps.crowdDek': '根据真实到访规律预测的分时段拥挤程度',
     'ps.noStandout': '没有特别突出的时段',
     'ps.quietLate': '仅深夜时段',
-    'ps.chartNote': '人少和拥挤的时段是根据平时到访规律做出的预测，并非实时统计；其余营业时段显示为一般。柱状图只覆盖营业时间。',
+    'ps.chartNote': '画面中的人越多，预计该时段越拥挤。这是根据平时到访规律做出的预测，并非实时统计。',
+    'ps.crowdSky': '天空按当地{month}的日出日落时间绘制。',
+    'ps.crowdNow': '现在{hour}',
+    'ps.crowdShut': '非营业时间',
+    'ps.crowdSlider': '分时段拥挤预测',
     'ps.crowdAsOf': '预测获取日期 {date}',
     'ps.openNow': '营业中',
     'ps.closedNow': '已打烊',

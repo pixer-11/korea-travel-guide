@@ -12,12 +12,12 @@
 // it: post labels at 10.9-11.8px on every guide, 8 other templates below that.
 // Words in a details are counted (the sweep opens them), hidden ones are not.
 // Run: node scripts/live/mobile-sweep.mjs [base]
-import { launch, BASE, verdict } from './lib.mjs';
+import { launch, BASE, verdict, chosen } from './lib.mjs';
 
-const PATHS = ['', 'destinations', 'destinations/japan', 'destinations/spain', 'regions', 'regions/seoul', 'regions/ho-chi-minh-city', 'regions/barcelona',
-  'continents/europe', 'posts/seoul-gyeongbokgung-palace', 'itinerary', 'itinerary/tokyo-3-days', 'events', 'events/japan', 'essentials', 'essentials/visa',
+const PATHS = chosen(['', 'destinations', 'destinations/japan', 'destinations/spain', 'regions', 'regions/seoul', 'regions/ho-chi-minh-city', 'regions/barcelona',
+  'continents/europe', 'posts/seoul-gyeongbokgung-palace', 'posts/nara-nara-park', 'itinerary', 'itinerary/tokyo-3-days', 'events', 'events/japan', 'essentials', 'essentials/visa',
   'essentials/japan', 'tools/best-time', 'tools/when-to-go', 'tools/when-to-go/japan', 'tools/holiday-overlap', 'tools/whats-closed', 'tools/esim', 'tools/esim/japan', 'my-trip',
-  'free/trip-checklist', 'flights', 'newsletter', 'about', 'privacy', 'contact', 'methodology', 'terms', 'day-trips/seoul'];
+  'free/trip-checklist', 'flights', 'newsletter', 'about', 'privacy', 'contact', 'methodology', 'terms', 'day-trips/seoul']);
 const LANGS = ['', '/ko', '/ja', '/es', '/zh'];
 const WIDTH = 320;
 

@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { crowdRows, summaryLines } from './crowd-chart.mjs';
+import { crowdRows, weekRows } from './crowd-chart.mjs';
 
 const week = (text) => ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'].map((d) => `${d}: ${text}`);
 
@@ -41,15 +41,15 @@ test('a park that never closes: the bar keeps the empty night, the sentence does
   const b = { weekdayQuiet: [7, 21, 22], weekdayBusy: [16], weekendQuiet: [21, 22], weekendBusy: [15] };
   const r = crowdRows(b, week('Open 24 hours'));
   assert.equal(r.weekday[0].cells.find((c) => c.h === 21).level, 'quiet');
-  assert.deepEqual(summaryLines(r.weekday, 'quiet').map((l) => l.hours), [[7]]);
-  assert.deepEqual(summaryLines(r.weekend, 'quiet'), [], 'the page says "only late in the evening" for this');
+  assert.deepEqual(r.weekday[0].come, [7]);
+  assert.deepEqual(r.weekend[0].come, [], 'the page says "only late in the evening" for this');
   assert.deepEqual(r.weekend[0].quiet, [21, 22]);
   // no opening hours at all: the same rule
   const u = crowdRows(b, undefined);
-  assert.deepEqual(summaryLines(u.weekday, 'quiet').map((l) => l.hours), [[7]]);
+  assert.deepEqual(u.weekday[0].come, [7]);
   // doors: a quiet last hour is a real tip
   const m = crowdRows({ weekdayQuiet: [20], weekdayBusy: [], weekendQuiet: [], weekendBusy: [] }, week('10:00 AM – 9:00 PM'));
-  assert.deepEqual(summaryLines(m.weekday, 'quiet').map((l) => l.hours), [[20]]);
+  assert.deepEqual(m.weekday[0].come, [20]);
 });
 
 test('late-night hours run after the evening, not before the morning', () => {
@@ -61,11 +61,7 @@ test('days with different hours get separate rows', () => {
   const lines = week('9:00 AM – 5:00 PM');
   lines[4] = 'Friday: 9:00 AM – 9:00 PM';
   const r = crowdRows({ weekdayQuiet: [9], weekdayBusy: [], weekendQuiet: [], weekendBusy: [] }, lines);
-  assert.equal(r.weekday.length, 2);
-  // … but one sentence, because the quiet hours are the same
-  const s = summaryLines(r.weekday, 'quiet');
-  assert.equal(s.length, 1);
-  assert.equal(s[0].days.length, 5);
+  assert.deepEqual(r.weekday.map((x) => x.days.length), [4, 1]);
 });
 
 test('closed days get no row', () => {
@@ -79,4 +75,15 @@ test('unknown opening hours fall back to the 7am–10pm window', () => {
   const r = crowdRows({ weekdayQuiet: [8], weekdayBusy: [12], weekendQuiet: [], weekendBusy: [] }, undefined);
   assert.equal(r.weekday[0].cells.length, 16);
   assert.equal(r.weekday[0].cells[0].h, 7);
+});
+
+test('the week as one list: a weekend like the weekdays is one row, a different one its own', () => {
+  const same = weekRows({ weekdayQuiet: [9], weekdayBusy: [13], weekendQuiet: [9], weekendBusy: [13] }, week('9:00 AM – 5:00 PM'));
+  assert.equal(same.length, 1);
+  assert.equal(same[0].days.length, 7);
+  const apart = weekRows({ weekdayQuiet: [9], weekdayBusy: [13], weekendQuiet: [], weekendBusy: [13] }, week('9:00 AM – 5:00 PM'));
+  assert.deepEqual(apart.map((r) => r.days.length), [5, 2]);
+  // Only the weekend was forecast: one row, and it names two days, not the week.
+  assert.deepEqual(weekRows({ weekdayQuiet: [], weekdayBusy: [], weekendQuiet: [9], weekendBusy: [] }, week('9:00 AM – 5:00 PM')).map((r) => r.days), [['Saturday', 'Sunday']]);
+  assert.deepEqual(weekRows(undefined, week('9:00 AM – 5:00 PM')), []);
 });

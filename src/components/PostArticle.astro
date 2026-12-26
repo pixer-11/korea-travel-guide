@@ -992,6 +992,11 @@ const saveExtra = tripExtra(post);
         postId={post.id}
         placeName={p.name}
         timeZone={venueTz}
+        lat={p.lat}
+        lng={p.lng}
+        category={d.category}
+        tags={d.tags}
+        climate={wx?.months ?? (countryFactsData.countries as Record<string, any>)[country]?.climate}
       />
     )}
 

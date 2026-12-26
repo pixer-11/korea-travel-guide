@@ -1,19 +1,22 @@
 ---
-// "When is it quiet?" — the measured crowd block, near the top of a place guide.
+// "When is it quiet?" — the crowd forecast, near the top of a place guide.
 //
 // This used to sit at the bottom of the "At a glance" table, under seven lines
 // of opening hours and beside an embed code: the one thing on the page no map
 // app publishes, and the easiest thing on it to miss (owner review 2026-09-24).
 //
-// The chart is honest about what we measured (lib/crowd-chart.mjs): BestTime
-// gives quiet and busy hour SETS, not a curve, so each open hour is drawn at
-// one of three levels and nothing is interpolated. Hours the venue is closed
-// are not drawn. The words in the two cells below say the same thing as the
-// bars, so the bars are hidden from screen readers.
-import Emoji from '../Emoji.astro';
-import { crowdRows, summaryLines } from '../../lib/crowd-chart.mjs';
-import { dayGroupText } from '../../lib/busyness.mjs';
+// Since 2026-12-26 the day is drawn instead of charted (components/DayScene.astro;
+// the dark panel of bars looked like every generated dashboard). The claim is the
+// same: BestTime gives quiet and busy hour SETS, not a curve, so an hour holds one
+// person, a few or a crowd, and nothing in between is made up. The two answers
+// under the picture say it in words, so the picture is hidden from screen readers.
+import DayScene from '../DayScene.astro';
+import { weekRows } from '../../lib/crowd-chart.mjs';
+import { dayGroupKind, dayGroupText } from '../../lib/busyness.mjs';
 import { formatHour, formatHourRanges } from '../../lib/hours.mjs';
+import { backdropFor, dayScene, firstHour } from '../../lib/day-scene.mjs';
+import { buildToday } from '../../lib/buildDay.mjs';
+import { WEEK } from '../../lib/open-now.mjs';
 import { useTranslations, localizePath, localeCodes } from '../../i18n/utils';
 import type { Lang } from '../../i18n/ui';
 import { usePostStrings } from '../../i18n/post-strings';
@@ -26,31 +29,40 @@ interface Props {
   postId: string;
   placeName?: string;
   timeZone?: string | null;
+  lat?: number;
+  lng?: number;
+  category?: string;
+  tags?: string[];
+  climate?: any[] | null; // twelve months, the city's own where we have a station
 }
-const { busyness, openingHours, lang, postId, placeName = '', timeZone } = Astro.props;
+const { busyness, openingHours, lang, postId, placeName = '', timeZone, lat, lng, category = '', tags = [], climate } = Astro.props;
 const t = useTranslations(lang);
 const ps = usePostStrings(lang);
-const rows = crowdRows(busyness, openingHours);
+const rows = weekRows(busyness, openingHours);
 
-const hourLabel = (h: number) => formatHour(h, { am: t('post.am'), pm: t('post.pm'), lang });
-const ranges = (hours: number[]) => formatHourRanges(hours, { am: t('post.am'), pm: t('post.pm'), lang });
+const clock = { am: t('post.am'), pm: t('post.pm'), lang };
+const ranges = (hours: number[]) => formatHourRanges(hours, clock);
+// One hour, spelled the way the ranges under the picture are: "10 AM", not the "10am" of the city tool.
+const hourLabel = (h: number) => (lang === 'en' || lang === 'es' ? `${h % 12 || 12} ${h < 12 ? clock.am : clock.pm}` : formatHour(h, clock));
 
-type Tab = { id: 'weekday' | 'weekend'; label: string; allDays: string[]; rows: any[] };
-const tabs: Tab[] = rows
-  ? ([
-      { id: 'weekday', label: t('post.weekdays'), allDays: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'], rows: rows.weekday },
-      { id: 'weekend', label: t('post.weekends'), allDays: ['Saturday', 'Sunday'], rows: rows.weekend },
-    ] as Tab[]).filter((x) => x.rows.length)
-  : [];
+const today = buildToday();
+const month = today.toLocaleDateString(localeCodes[lang], { month: 'long', timeZone: 'UTC' });
+const scene = rows.length ? dayScene({
+  rows, lat, lng, timeZone, today, seed: postId,
+  climate: climate?.[today.getUTCMonth()],
+  backdrop: backdropFor({ category, tags, name: placeName }),
+}) : null;
+const starts = scene ? rows.map((r: any, i: number) => firstHour(r, scene.hours, scene.levels[i])) : [];
 
-// A row or sentence needs its own day label only when it does not speak for
-// the whole half the tab is already named after.
-const sameDays = (a: string[], b: string[]) => a.length === b.length && a.every((d) => b.includes(d));
-const cellLines = (tab: Tab, key: 'quiet' | 'busy') =>
-  summaryLines(tab.rows, key).map((l) => ({
-    label: sameDays(l.days, tab.allDays) ? '' : dayGroupText(l.days, t),
-    text: ranges(l.hours) ?? '',
-  })).filter((l) => l.text);
+// What the page says for one group of days. "Only late in the evening" is not
+// "no quiet hour": the picture shows those hours, the sentence does not send
+// anybody there (lib/busyness.mjs quietToCome).
+const answer = (r: any, key: 'quiet' | 'busy') =>
+  ranges(key === 'quiet' ? r.come : r.busy) ?? ps(key === 'quiet' && r.quiet.length ? 'ps.quietLate' : 'ps.noStandout');
+
+const words = {
+  quiet: t('tool.quiet'), mid: t('tool.normal'), busy: t('tool.busy'), closed: ps('ps.crowdShut'), now: ps('ps.crowdNow'),
+};
 
 // The day the forecast was fetched (2026-11-02). Each venue's forecast is taken
 // once, when its guide is published, and never re-fetched — the oldest date from
@@ -62,71 +74,51 @@ const asOf = busyness?.updated instanceof Date && !Number.isNaN(busyness.updated
 const embedSrc = siteHref(`/embed/crowd/${postId.replace(/\.md$/, '')}`, Astro.site);
 const embedTitle = `${placeName.replace(/"/g, '&quot;')} busy times — Wander Atlas`;
 ---
-{tabs.length > 0 && (
-  <section class="pcrowd" aria-labelledby="pcrowd-title" data-crowd data-tz={timeZone ?? ''}>
+{scene && (
+  <section class="pcrowd" aria-labelledby="pcrowd-title" data-crowd data-tz={timeZone ?? ''} data-words={JSON.stringify(words)} data-days={JSON.stringify(rows.map((r: any) => r.days.map((d: string) => WEEK.indexOf(d))))}>
     <div class="pcrowd-head">
       <div>
-        <h2 id="pcrowd-title" class="pcrowd-title"><Emoji name="chart-increasing" /> {ps('ps.crowdTitle')}</h2>
+        <h2 id="pcrowd-title" class="pcrowd-title">{ps('ps.crowdTitle')}</h2>
         <p class="pcrowd-dek">{ps('ps.crowdDek')}</p>
       </div>
-      {tabs.length > 1 && (
-        <div class="pcrowd-toggle" role="group" aria-label={ps('ps.crowdTitle')}>
-          {tabs.map((tab, i) => (
-            <button type="button" data-crowd-tab={tab.id} aria-pressed={i === 0 ? 'true' : 'false'}>{tab.label}</button>
-          ))}
+      {rows.length > 1 ? (
+        <div class="pcrowd-days" role="group" aria-label={ps('ps.crowdTitle')}>
+          {rows.map((r: any, i: number) => <button type="button" data-crowd-row={i} aria-pressed={i === 0 ? 'true' : 'false'}>{dayGroupText(r.days, t)}</button>)}
         </div>
-      )}
+      ) : dayGroupKind(rows[0].days).kind !== 'daily' && <p class="pcrowd-only">{dayGroupText(rows[0].days, t)}</p>}
     </div>
 
-    {tabs.map((tab, i) => (
-      <div class="pcrowd-panel" data-crowd-panel={tab.id} hidden={i > 0}>
-        {tabs.length === 1 && <p class="pcrowd-only">{tab.label}</p>}
-        <div class="pcrowd-charts" aria-hidden="true">
-          {tab.rows.map((r: any) => (
-            <div class="pcrowd-row">
-              {!sameDays(r.days, tab.allDays) && <span class="pcrowd-row-days">{dayGroupText(r.days, t)}</span>}
-              <div class="pcrowd-bars">
-                {r.cells.map((c: any) => <i class={`lv-${c.level}`} title={c.level === 'closed' ? undefined : hourLabel(c.h)}></i>)}
-              </div>
-              <div class="pcrowd-axis">
-                <span>{hourLabel(r.cells[0].h)}</span>
-                {r.cells.length > 4 && <span>{hourLabel(r.cells[Math.floor(r.cells.length / 2)].h)}</span>}
-                <span>{hourLabel(r.cells[r.cells.length - 1].h)}</span>
-              </div>
-            </div>
-          ))}
-        </div>
-        <div class="pcrowd-cells">
-          {(['quiet', 'busy'] as const).map((key) => {
-            const lines = cellLines(tab, key);
-            return (
-              <div class={`pcrowd-cell pcrowd-cell--${key}`}>
-                <span class="pcrowd-cell-k">{key === 'quiet' ? t('post.quietest') : t('post.busiest')}</span>
-                <span class="pcrowd-cell-v">
-                  {lines.length
-                    ? lines.map((l, j) => <>{j ? <br /> : null}{l.label && <b>{l.label} </b>}{l.text}</>)
-                    : ps(key === 'quiet' && tab.rows.some((r: any) => r.quiet.length) ? 'ps.quietLate' : 'ps.noStandout')}
-                </span>
-              </div>
-            );
-          })}
-        </div>
-      </div>
+    <DayScene
+      scene={scene}
+      start={starts[0]}
+      axis={scene.hours.map((h: number) => String(lang === 'en' ? h % 12 || 12 : h))}
+      label={ps('ps.crowdSlider')}
+      data={{
+        hours: scene.hours,
+        labels: scene.hours.map(hourLabel),
+        rows: scene.levels.map((l: string[]) => l.map((x) => x[0]).join('')),
+        people: [scene.people.quiet, scene.people.mid, scene.people.busy],
+        height: scene.height.map((y: number) => Number(y.toFixed(2))),
+        night: scene.night.map((x: boolean) => (x ? '1' : '0')).join(''),
+        start: starts,
+      }}
+    />
+
+    {rows.map((r: any, i: number) => (
+      <dl class="pcrowd-say" data-crowd-say={i} hidden={i > 0}>
+        <div><dt>{t('post.quietest')}</dt><dd>{answer(r, 'quiet')}</dd></div>
+        <div><dt>{t('post.busiest')}</dt><dd>{answer(r, 'busy')}</dd></div>
+      </dl>
     ))}
 
-    <p class="pcrowd-legend" aria-hidden="true">
-      <span><i class="lv-quiet"></i>{t('tool.quiet')}</span>
-      <span><i class="lv-mid"></i>{t('tool.normal')}</span>
-      <span><i class="lv-busy"></i>{t('tool.busy')}</span>
-    </p>
-    <p class="pcrowd-note">{ps('ps.chartNote')}</p>
+    <p class="pcrowd-note">{ps('ps.chartNote')}{scene.sun && `${lang === 'ja' || lang === 'zh' ? '' : ' '}${ps('ps.crowdSky').replace('{month}', month)}`}</p>
     <p class="pcrowd-foot">
-      <span>{`${t('post.footTraffic')} `}<a href="https://besttime.app" target="_blank" rel="noopener nofollow">BestTime.app</a>{asOf && <span class="pcrowd-asof">{` · ${asOf}`}</span>}</span>
+      <span>{`${t('post.footTraffic')} `}<a href="https://besttime.app" target="_blank" rel="noopener nofollow">BestTime.app</a>{asOf && ' · '}{asOf && <span class="pcrowd-asof">{asOf}</span>}</span>
       {/* The crowd tool is the site's #2 page; a reader looking at one venue's
           quiet hours is the one who wants the whole-city comparison. */}
       <a class="pcrowd-more" href={localizePath('/tools/best-time', lang)}>{t('post.compareQuiet')} →</a>
     </p>
-    {/* Any site can embed this chart; the snippet links back here, so the data
+    {/* Any site can embed these hours; the snippet links back here, so the data
         earns backlinks instead of us chasing them. Kept, just not up front. */}
     <details class="bz-embed pcrowd-embed">
       <summary>{t('post.embedChart')}</summary>
@@ -138,21 +130,32 @@ const embedTitle = `${placeName.replace(/"/g, '&quot;')} busy times — Wander A
 
 <script>
   import { venueClock } from '../../lib/open-now.mjs';
+  import { mountDay } from '../../lib/day-scene-live.mjs';
   document.querySelectorAll<HTMLElement>('[data-crowd]').forEach((box) => {
-    const buttons = [...box.querySelectorAll<HTMLButtonElement>('[data-crowd-tab]')];
-    if (!buttons.length) return;
-    const show = (id: string) => {
-      buttons.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.crowdTab === id)));
-      box.querySelectorAll<HTMLElement>('[data-crowd-panel]').forEach((p) => { p.hidden = p.dataset.crowdPanel !== id; });
-    };
-    buttons.forEach((b) => b.addEventListener('click', () => show(b.dataset.crowdTab!)));
-    // Open on the half of the week it is AT THE VENUE right now.
-    const tz = box.dataset.tz;
-    if (tz) {
+    const root = box.querySelector<HTMLElement>('.day');
+    if (!root) return;
+    const groups: number[][] = JSON.parse(box.dataset.days!);
+    const buttons = [...box.querySelectorAll<HTMLButtonElement>('[data-crowd-row]')];
+    // The day and hour it is AT THE VENUE right now. A bar open until 2am on
+    // Saturday night is still having its Saturday at 1am.
+    let day = -1, hour = -1;
+    if (box.dataset.tz) {
       try {
-        const { day } = venueClock(new Date(), tz);
-        if (day >= 5 && buttons.some((b) => b.dataset.crowdTab === 'weekend')) show('weekend');
-      } catch { /* unknown zone in this browser: keep weekdays */ }
+        const now = venueClock(new Date(), box.dataset.tz);
+        hour = Math.floor(now.min / 60);
+        day = hour < 5 ? (now.day + 6) % 7 : now.day;
+      } catch { /* unknown zone in this browser: no "now" */ }
     }
+    const todayRow = groups.findIndex((g) => g.includes(day));
+    const hours: number[] = JSON.parse(root.dataset.day!).hours;
+    const scene = mountDay(root, { words: JSON.parse(box.dataset.words!), isNow: (row: number, i: number) => row === todayRow && hours[i] === hour });
+    const show = (k: number, first = false) => {
+      buttons.forEach((b, i) => b.setAttribute('aria-pressed', String(i === k)));
+      box.querySelectorAll<HTMLElement>('[data-crowd-say]').forEach((el, i) => { el.hidden = i !== k; });
+      scene.pick(k, first);
+    };
+    buttons.forEach((b, i) => b.addEventListener('click', () => show(i)));
+    show(Math.max(0, todayRow), true);
+    scene.start();
   });
 </script>

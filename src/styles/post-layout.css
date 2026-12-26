@@ -104,82 +104,39 @@
 @media (min-width: 1100px) { .toc-fold { display: none; } }
 .article--post .article-head .disclosure-details { margin: 0.45rem 0 0; }
 
-/* ── "When is it quiet?" ── */
-.pcrowd {
-  --cw-bg: color-mix(in srgb, var(--pine) 88%, #000);
-  --cw-ink: #fff;
-  --cw-quiet: color-mix(in srgb, var(--pine) 20%, #8ee6b4); /* mint: must read apart from 'normal' */
-  --cw-mid: color-mix(in srgb, #fff 30%, transparent);
-  --cw-busy: color-mix(in srgb, var(--accent) 72%, #fff);
-  margin: 1.6rem 0;
-  padding: 1.2rem 1.25rem 1rem;
-  border-radius: var(--r-lg);
-  background: var(--cw-bg);
-  color: var(--cw-ink);
+/* ── "When is it quiet?" ── The picture itself is styles/day-scene.css. */
+.pcrowd { margin: 2rem 0; }
+.pcrowd-head { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 0.3rem 1.4rem; margin-bottom: 0.8rem; }
+.pcrowd-title { margin: 0; font-size: 1.45rem; line-height: 1.25; }
+.pcrowd-dek { margin: 0.2rem 0 0; font-size: 0.875rem; color: var(--muted); }
+.pcrowd-days { display: flex; flex-wrap: wrap; gap: 0 1.1rem; margin-bottom: -0.35rem; }
+.pcrowd-days button {
+  min-height: 44px; padding: 0 0.1rem; border: 0; border-bottom: 2px solid transparent; background: none;
+  font: inherit; font-size: 0.9375rem; font-weight: 600; color: var(--muted); cursor: pointer;
 }
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme='light']) .pcrowd {
-    --cw-bg: color-mix(in srgb, var(--pine) 18%, var(--surface));
-    --cw-ink: var(--ink);
-    --cw-quiet: var(--pine);
-    --cw-mid: color-mix(in srgb, var(--ink) 38%, transparent);
-    --cw-busy: var(--accent);
-    border: 1px solid color-mix(in srgb, var(--pine) 35%, var(--line));
-  }
-}
-:root[data-theme='dark'] .pcrowd {
-  --cw-bg: color-mix(in srgb, var(--pine) 18%, var(--surface));
-  --cw-ink: var(--ink);
-  --cw-quiet: var(--pine);
-  --cw-mid: color-mix(in srgb, var(--ink) 38%, transparent);
-  --cw-busy: var(--accent);
-  border: 1px solid color-mix(in srgb, var(--pine) 35%, var(--line));
-}
-.pcrowd-head { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: 0.6rem 1rem; margin-bottom: 0.9rem; }
-.pcrowd-title { display: flex; align-items: center; gap: 0.4rem; margin: 0; font-size: 1.3rem; line-height: 1.2; color: inherit; }
-.pcrowd-dek { margin: 0.25rem 0 0; font-size: 0.84rem; opacity: 0.85; }
-.pcrowd-toggle { display: inline-flex; padding: 3px; gap: 2px; border-radius: var(--r-pill); border: 1px solid color-mix(in srgb, var(--cw-ink) 35%, transparent); }
-.pcrowd-toggle button {
-  font: inherit; font-size: 0.82rem; font-weight: 600; padding: 0.35rem 0.85rem; border: 0; border-radius: var(--r-pill);
-  background: transparent; color: var(--cw-ink); cursor: pointer;
-}
-.pcrowd-toggle button[aria-pressed='true'] { background: var(--cw-ink); color: var(--cw-bg); }
-.pcrowd-toggle button:focus-visible { outline: 2px solid var(--cw-ink); outline-offset: 2px; }
-.pcrowd-only { margin: 0 0 0.4rem; font-size: 0.8125rem; font-weight: 700; opacity: 0.85; }
+.pcrowd-days button:hover { color: var(--ink); }
+.pcrowd-days button[aria-pressed='true'] { color: var(--ink); border-color: var(--ink); }
+.pcrowd-days button:focus-visible { outline: 2px solid var(--accent-text); outline-offset: 2px; }
+.pcrowd-only { margin: 0; font-size: 0.9375rem; font-weight: 600; color: var(--ink); }
 
-.pcrowd-charts { display: grid; gap: 0.9rem; }
-.pcrowd-row-days { display: block; margin-bottom: 0.3rem; font-size: 0.8125rem; font-weight: 700; opacity: 0.9; }
-.pcrowd-bars { display: flex; align-items: flex-end; gap: 3px; height: 84px; border-bottom: 1px solid color-mix(in srgb, var(--cw-ink) 25%, transparent); }
-.pcrowd-bars i { flex: 1 1 0; min-width: 0; border-radius: 3px 3px 1px 1px; }
-.pcrowd-bars i.lv-quiet { height: 36%; background: var(--cw-quiet); }
-.pcrowd-bars i.lv-mid { height: 64%; background: var(--cw-mid); }
-.pcrowd-bars i.lv-busy { height: 100%; background: var(--cw-busy); }
-.pcrowd-bars i.lv-closed { height: 0; }
-.pcrowd-axis { display: flex; justify-content: space-between; margin-top: 0.3rem; font-size: 0.8125rem; opacity: 0.8; }
-
-.pcrowd-cells { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.6rem; margin-top: 0.95rem; }
-.pcrowd-cell { display: grid; gap: 0.2rem; padding: 0.7rem 0.8rem; border-radius: var(--r-md); background: color-mix(in srgb, var(--cw-ink) 9%, transparent); }
-.pcrowd-cell-k { display: flex; align-items: center; gap: 0.35rem; font-size: 0.8125rem; font-weight: 700; opacity: 0.85; }
-.pcrowd-cell-k::before { content: ''; width: 0.6rem; height: 0.6rem; border-radius: 2px; flex: none; }
-.pcrowd-cell--quiet .pcrowd-cell-k::before { background: var(--cw-quiet); }
-.pcrowd-cell--busy .pcrowd-cell-k::before { background: var(--cw-busy); }
-.pcrowd-cell-v { font-size: 0.95rem; font-weight: 600; line-height: 1.4; overflow-wrap: anywhere; }
-.pcrowd-cell-v b { font-size: 0.8125rem; font-weight: 700; opacity: 0.8; margin-right: 0.35em; }
-
-.pcrowd-legend { display: flex; flex-wrap: wrap; gap: 0.2rem 0.9rem; margin: 0.8rem 0 0; font-size: 0.8125rem; opacity: 0.9; }
-.pcrowd-legend span { display: inline-flex; align-items: center; gap: 0.3rem; }
-.pcrowd-legend i { width: 0.65rem; height: 0.65rem; border-radius: 2px; }
-.pcrowd-legend i.lv-quiet { background: var(--cw-quiet); }
-.pcrowd-legend i.lv-mid { background: var(--cw-mid); }
-.pcrowd-legend i.lv-busy { background: var(--cw-busy); }
-.pcrowd-note { margin: 0.35rem 0 0; font-size: 0.8125rem; line-height: 1.5; opacity: 0.8; }
-.pcrowd-foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.3rem 1rem; margin: 0.6rem 0 0; font-size: 0.8125rem; }
+.pcrowd-say { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 1.6rem; margin: 1rem 0 0; }
+.pcrowd-say[hidden] { display: none; }
+.pcrowd-say dt { font-size: 0.875rem; font-weight: 600; color: var(--muted); }
+.pcrowd-say dd { margin: 0.05rem 0 0; font-size: 1.15rem; font-weight: 700; line-height: 1.4; font-variant-numeric: tabular-nums; overflow-wrap: anywhere; text-wrap: balance; }
+.pcrowd-say dd:lang(ja) { word-break: auto-phrase; }
+.pcrowd-note { margin: 0.75rem 0 0; font-size: 0.8125rem; line-height: 1.55; color: var(--muted); }
+.pcrowd-foot { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 0.3rem 1rem; margin: 0.45rem 0 0; font-size: 0.8125rem; color: var(--muted); }
+.pcrowd-asof { display: inline-block; }
 .pcrowd-foot a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
-.pcrowd-foot .pcrowd-more { font-weight: 700; }
-.pcrowd .pcrowd-embed { margin-top: 0.5rem; }
-.pcrowd .pcrowd-embed summary { color: inherit; opacity: 0.75; }
-.pcrowd .pcrowd-embed summary:hover { color: inherit; opacity: 1; }
-.pcrowd .pcrowd-embed .bz-embed-hint { color: inherit; opacity: 0.8; }
+.pcrowd-foot .pcrowd-more { display: inline-block; padding: 0.2rem 0; font-size: 0.9375rem; font-weight: 700; color: var(--accent-text); text-decoration: none; }
+.pcrowd-foot .pcrowd-more:hover { text-decoration: underline; text-underline-offset: 3px; }
+.pcrowd .pcrowd-embed { margin-top: 0.4rem; }
+@media (max-width: 560px) {
+  .pcrowd-title { font-size: 1.3rem; }
+  .pcrowd-days { width: 100%; }
+  .pcrowd-say { gap: 0 1rem; }
+  .pcrowd-say dd { font-size: 1rem; }
+}
 
 /* ── Side column ── */
 .post-side { margin: 0.4rem 0 1.4rem; }
@@ -283,11 +240,6 @@ html[lang^='es'] .side-row { grid-template-columns: 6rem minmax(0, 1fr); }
   .side-card { display: none; }
 }
 @media (max-width: 420px) {
-  .pcrowd { padding: 1rem 0.95rem 0.9rem; border-radius: var(--r-md); }
-  .pcrowd-title { font-size: 1.15rem; }
-  .pcrowd-bars { gap: 2px; height: 72px; }
-  .pcrowd-cells { gap: 0.45rem; }
-  .pcrowd-cell { padding: 0.6rem 0.65rem; }
   .side-row { grid-template-columns: 4.6rem minmax(0, 1fr); }
 }
 @media (max-width: 720px) {
@@ -319,10 +271,8 @@ html[lang^='es'] .side-row { grid-template-columns: 6rem minmax(0, 1fr); }
 /* Phone text floor: 12px, the rule in global.css (08-22). Here because this sheet loads after that one and
    the same selector there loses to these (measured: 7 of the post labels did not move, 11-08). */
 @media (max-width: 760px) {
-  .pcrowd-row-days, .pcrowd-axis, .pcrowd-cell-k, .pcrowd-cell-v b, .pcrowd-legend, .pcrowd-note,
   .side-h, .side-status-note, .side-k, .side-toc a::before, .side-card-k, .side-card-note,
   .wtgc-now-k, .wtgc-stats small, .wtgc-city { font-size: 0.8125rem; }
   /* Tap targets, 20-22px tall until 11-08. */
-  .pcrowd-foot .pcrowd-more { display: inline-block; padding-block: 0.2rem; }
   .post-byline a { padding-block: 0.15rem; }
 }

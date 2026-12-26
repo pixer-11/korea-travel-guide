@@ -1,0 +1,115 @@
+// Moves one drawn day (components/DayScene.astro) in the browser: the label, the sun
+// and the people follow the hour under the mouse, a tap or the arrow keys.
+//
+// The picture and the words beside it are complete without this. Nothing loops, and
+// a reader who asked for less motion gets every change at once.
+
+const LEVELS = { q: 'quiet', m: 'mid', b: 'busy', c: 'closed' };
+const DOTS = { q: '#4d8a63', m: '#d6a23c', b: '#d1553f', c: '#8a8f98' };
+const POP = 'cubic-bezier(.2,.9,.25,1.2)';
+
+/**
+ * @param {HTMLElement} root the .day element
+ * @param {{words: Record<string, string>, isNow?: (row: number, column: number) => boolean}} o
+ *   words: quiet/mid/busy/closed, and "now" with its {hour}
+ */
+export function mountDay(root, { words, isNow = () => false }) {
+  const d = JSON.parse(root.dataset.day);
+  const n = d.labels.length;
+  const calm = matchMedia('(prefers-reduced-motion: reduce)');
+  const all = (s) => [...root.querySelectorAll(s)];
+  const input = root.querySelector('input');
+  const tag = root.querySelector('.day-tag');
+  const [tagHour, tagLevel] = tag.children;
+  const orb = root.querySelector('.day-orb');
+  const hours = all('.day-hours span');
+  const folk = all('.day-one').map((el) => ({ el, i: Number(el.dataset.i), j: Number(el.dataset.j) }));
+  const people = { c: 0, q: d.people[0], m: d.people[1], b: d.people[2] };
+  const stands = (f) => f.j < people[d.rows[row][f.i]];
+  let row = 0;
+  let column = -1;
+
+  const place = (ms) => {
+    const x = ((column + 0.5) / n) * root.clientWidth;
+    const move = calm.matches || !ms ? 'none' : `transform ${ms}ms cubic-bezier(.2,.8,.2,1)`;
+    if (orb) {
+      const y = -d.height[column] * orb.clientHeight;
+      for (const el of orb.children) {
+        el.style.transition = move === 'none' ? 'opacity .25s' : `${move}, opacity .25s`;
+        el.style.transform = `translate(${x}px,${y}px)`;
+      }
+    }
+    const w = tag.offsetWidth;
+    tag.style.transition = move;
+    tag.style.transform = `translateX(${Math.min(root.clientWidth - w - 10, Math.max(10, x - w / 2))}px)`;
+  };
+
+  const show = (i, { ms = 0, hop = false } = {}) => {
+    if (i === column) return;
+    column = i;
+    const level = d.rows[row][i];
+    const said = isNow(row, i) ? words.now.replace('{hour}', d.labels[i]) : d.labels[i];
+    tagHour.textContent = said;
+    tagLevel.textContent = words[LEVELS[level]];
+    tagLevel.style.setProperty('--level', DOTS[level]);
+    hours.forEach((el, k) => el.classList.toggle('on', k === i));
+    root.classList.toggle('after-dark', d.night[i] === '1');
+    place(ms);
+    input.setAttribute('aria-valuetext', `${said}, ${words[LEVELS[level]]}`);
+    if (!hop || calm.matches) return;
+    folk.filter((f) => f.i === i && stands(f)).forEach((f, k) => f.el.animate(
+      [{ translate: '0 0' }, { translate: `0 ${-6 - (k % 3) * 2}px`, offset: 0.4 }, { translate: '0 0' }],
+      { duration: 320, delay: k * 24, easing: 'cubic-bezier(.3,.1,.3,1)' },
+    ));
+  };
+
+  /** Another group of days: people come and go, the hours stay where they are. */
+  const pick = (k, first = false) => {
+    row = k;
+    hours.forEach((el, i) => el.classList.toggle('shut', d.rows[k][i] === 'c'));
+    for (const f of folk) {
+      const was = !f.el.classList.contains('off');
+      const now = stands(f);
+      f.el.classList.toggle('off', !now);
+      if (first || was || !now || calm.matches) continue;
+      f.el.animate([{ opacity: 0, translate: '0 10px', scale: 0.66 }, { opacity: 1, translate: '0 0', scale: 1 }], { duration: 300, delay: f.i * 14 + f.j * 10, easing: POP, fill: 'backwards' });
+    }
+    column = -1;
+    input.value = String(d.start[k]);
+    show(d.start[k], { ms: first ? 0 : 420 });
+  };
+
+  const under = (e) => {
+    const box = root.getBoundingClientRect();
+    return Math.min(n - 1, Math.max(0, Math.floor(((e.clientX - box.left) / box.width) * n)));
+  };
+  input.addEventListener('input', () => show(Number(input.value), { ms: 180, hop: true }));
+  // Safari does not move a range to where it is tapped, so the tap is read here.
+  root.addEventListener('click', (e) => {
+    if (!e.clientX && !e.clientY) return;
+    input.value = String(under(e));
+    show(under(e), { ms: 180, hop: true });
+  });
+  root.addEventListener('pointermove', (e) => { if (e.pointerType === 'mouse' && !e.buttons) show(under(e), { ms: 240, hop: true }); });
+  root.addEventListener('pointerleave', () => show(Number(input.value), { ms: 420 }));
+  new ResizeObserver(() => { if (column >= 0) place(0); }).observe(root);
+
+  return { pick, start() {
+    root.classList.add('live');
+    if (column >= 0) place(0);
+    if (calm.matches || !('IntersectionObserver' in window)) return;
+    // The people walk in once, when the picture first comes into view.
+    root.classList.add('waiting');
+    const step = Math.min(52, 620 / n);
+    const io = new IntersectionObserver((seen) => {
+      if (!seen.some((x) => x.isIntersecting)) return;
+      io.disconnect();
+      root.classList.remove('waiting');
+      for (const f of folk) {
+        if (f.el.classList.contains('off')) continue;
+        f.el.animate([{ opacity: 0, translate: '0 12px', scale: 0.6 }, { opacity: 1, translate: '0 0', scale: 1 }], { duration: 360, delay: 60 + f.i * step + f.j * 18, easing: POP, fill: 'backwards' });
+      }
+    }, { threshold: 0.3 });
+    io.observe(root);
+  } };
+}
