@@ -86,7 +86,17 @@ function collect() {
     if (handled) continue;
     const range = document.createRange();
     range.selectNodeContents(node);
-    paper.cells.push({ what: name(el), text: node.nodeValue.trim(), px: parseFloat(getComputedStyle(el).fontSize), right: Math.max(...[...range.getClientRects()].map((r) => r.right)), edge: cell.getBoundingClientRect().right });
+    let right = Math.max(...[...range.getClientRects()].map((r) => r.right));
+    // A kept space at the end of a line hangs past the box, and nobody sees a space
+    // (the credit line on /ja/tools/best-time, 3.4px, 2026-12-26): word by word there.
+    if (/pre-wrap|break-spaces/.test(getComputedStyle(el).whiteSpace)) {
+      right = -Infinity;
+      for (const w of node.nodeValue.matchAll(/\S+/g)) {
+        range.setStart(node, w.index); range.setEnd(node, w.index + w[0].length);
+        for (const r of range.getClientRects()) right = Math.max(right, r.right);
+      }
+    }
+    paper.cells.push({ what: name(el), text: node.nodeValue.trim(), px: parseFloat(getComputedStyle(el).fontSize), right, edge: cell.getBoundingClientRect().right });
   }
 
   // The link inside clips its own words, so both boxes are read.

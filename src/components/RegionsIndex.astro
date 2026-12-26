@@ -619,12 +619,12 @@ const jsonLd = {
   .rg-card-link { display: flex; gap: 10px; align-items: center; text-decoration: none; color: var(--ink); padding-right: 34px; }
   .rg-thumb { width: 44px; height: 44px; border-radius: 50%; overflow: hidden; flex: none; background: linear-gradient(135deg, var(--rg-sand), var(--rg-green)); }
   .rg-thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
-  .rg-card-txt { display: grid; gap: 1px; min-width: 0; flex: 1; }
+  .rg-card-txt { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1px; min-width: 0; flex: 1; }
   .rg-card-txt b { font-size: .95rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
   .rg-card-country { display: none; font-size: 0.8125rem; color: var(--muted); }
   .rg.is-alpha .rg-card-country { display: block; }
   .rg-card-n { display: flex; align-items: center; gap: 8px; font-size: 0.8125rem; font-weight: 600; color: var(--ink-soft); white-space: nowrap; }
-  .rg-card-n i { flex: 1; height: 5px; border-radius: 999px; background: var(--rg-sand); overflow: hidden; min-width: 14px; }
+  .rg-card-n i { flex: 1; height: 5px; border-radius: 999px; background: var(--rg-sand); overflow: hidden; min-width: 0; } /* the bar gives way, not the card: 3px out in Japanese at 1100px */
   .rg-card.is-deep .rg-card-n i { background: rgba(255,255,255,.55); }
   .rg-card-n em { display: block; height: 100%; background: #6f8a52; border-radius: inherit; }
   .rg-card .rg-fav { position: absolute; top: 10px; right: 8px; width: 28px; height: 28px; background: var(--rg-sand); }

@@ -19,7 +19,7 @@ on:
         required: false
         default: 'false'
       quiet:
-        description: 'true = a verification run (after a fix): no Telegram alert either way'
+        description: 'true = a verification run (after a fix): no alert and no failure mail; read the log'
         required: false
         default: 'false'
       only:
@@ -61,7 +61,12 @@ jobs:
 
       # The runner image ships Google Chrome; playwright-core drives it, so
       # nothing is downloaded.
+      # quiet=true never turns the run red: GitHub mails the owner about every
+      # failed run, on any branch, whatever the Telegram step below decides
+      # (2026-12-26: my own trial run arrived as one more failure mail). Whoever
+      # started it reads the result in the log.
       - name: Run the live checks
+        continue-on-error: ${{ inputs.quiet == 'true' }}
         env:
           PW_CHANNEL: chrome
           LIVE_OUT: /tmp/live
