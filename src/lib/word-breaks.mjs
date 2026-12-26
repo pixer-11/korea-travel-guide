@@ -26,15 +26,20 @@ const zhJoins = (prev, s) => ZH_CLOSING.test(s) || OPENING.test(prev)
 
 // Japanese: a run of katakana is one word, a particle or an ending (up to three
 // hiragana) stays with the word it follows, a lone kanji with its neighbour, and
-// "旅行 | ガイド" is one label.
+// "旅行 | ガイド" is one label. An honorific ご or お opens the word after it: the card
+// "旅行をご計画中ですか" broke as "旅行をご / 計画中" (2026-12-26). After a kanji it is
+// part of a verb (過ごし方).
 const JA = new Intl.Segmenter('ja', { granularity: 'word' });
 const JA_CLOSING = /^[·・、。：；！？）》」』】〉”’%:,.!?)★\s\]／/〜~ー=＝]+$/;
 const KATA_END = /[\u30a1-\u30fa\u30fc]$/, KATA_START = /^[\u30a1-\u30fa\u30fc]/;
 const JA_LEADS = /^[旧新大小聖東西南北第各全]$/;
 const LONE_HAN = new RegExp(`(?:^|[^${HAN}々])[${HAN}々]$`);
 const ENDING = /^[\u3041-\u309f]{1,3}$/;
+const HONORIFIC = /^[ごお]$/, OPENS_POLITE = /^[（「『【〈《“‘(\[]*[ごお]$/;
 const jaJoins = (prev, s) => !/\s$/.test(prev) && (
-  JA_CLOSING.test(s) || OPENING.test(prev) || ENDING.test(s)
+  JA_CLOSING.test(s) || OPENING.test(prev) || s === '方'
+  || (ENDING.test(s) && (HAN_END.test(prev) || !HONORIFIC.test(s)))
+  || (OPENS_POLITE.test(prev) && /^[\u3041-\u30ff\u4e00-\u9fff]/.test(s))
   || (KATA_END.test(prev) && KATA_START.test(s))
   || (HAN1.test(s) && (HAN_END.test(prev) || (KATA_END.test(prev) && !JA_LEADS.test(s))))
   || (HAN1.test(prev) && KATA_START.test(s))

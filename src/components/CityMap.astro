@@ -8,6 +8,7 @@ import { slugifyRegion } from '../lib/slug';
 import { MIN_PINS, mapPlaces, placePins, scaleBar, spread } from '../lib/city-map.mjs';
 import { useTranslations, type Lang } from '../i18n/utils';
 import { thumbOr } from '../lib/wall';
+import HeadlineText from './HeadlineText.astro';
 
 interface Props {
   region: string;
@@ -93,7 +94,7 @@ const pct = (v: number, of: number) => `${((v / of) * 100).toFixed(2)}%`;
                   <li>
                     <a href={href(p.post)}>
                       <b class={`cm-${p.category}`} aria-hidden="true">{p.n}</b>
-                      <span>{name(p.post)}<i>{cat(p.category)}{p.dir != null && ` · ${off(p.dir, p.away)}`}</i></span>
+                      <span><HeadlineText text={name(p.post)} lang={lang} /><i>{cat(p.category)}{p.dir != null && ` · ${off(p.dir, p.away)}`}</i></span>
                     </a>
                   </li>
                 ))}

@@ -17,7 +17,17 @@ export const NO_EM_DASH =
   'between clauses. Readers have learned to read them as machine-written. A sentence that seems to need one ' +
   'is almost always two sentences, or wants a colon. Ranges keep their dash (9am–11am, 2–4 days).';
 
+// Eight guides in the United States gave the weather as "highs in the 60s" and nothing
+// else, and about 180 guides a language said miles, feet and acres to readers in China,
+// Japan, Korea and Spain (2026-12-26). translate-posts.mjs converts what is left.
+export const UNITS =
+  'Units: readers come from every country. A temperature carries both scales, Celsius first ' +
+  '("around 20°C (68°F)"), never "highs in the 60s" alone. Distances, heights and areas are ' +
+  'metric (km, m, hectares); in the United States and the United Kingdom, where the signs are ' +
+  'in miles and feet, those follow in brackets ("3km (2 miles)"). Convert by arithmetic and stay ' +
+  'as loose as the source: about 3 miles is about 5km, not 4.83km.';
+
 // Everything a reader-facing English prompt should carry. Kept as one export so a
 // caller adds a line, not a checklist, and a future rule reaches every generator
 // the moment it lands here.
-export const HOUSE_STYLE = NO_EM_DASH;
+export const HOUSE_STYLE = `${NO_EM_DASH}\n\n${UNITS}`;

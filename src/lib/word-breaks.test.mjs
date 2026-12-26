@@ -72,6 +72,16 @@ test('Japanese prefixes go with what follows, and a very long word may break by 
   assert.ok(longWord('サンフランシスコ・') && !longWord('チャイニーズ・') && !longWord('Botanical Garden'));
 });
 
+test('a Japanese honorific opens the word after it, and a way of doing something stays whole', () => {
+  const ja = (t) => headlineWords(t, 'ja').join('|');
+  assert.equal(ja('京都への旅行をご計画中ですか？'), '京都への|旅行を|ご計画中ですか？');
+  assert.equal(ja('食事・お酒と、お店でのお会計'), '食事・|お酒と、|お店での|お会計');
+  assert.equal(ja('（ご注意）お祭りの日程'), '（ご注意）|お祭りの|日程');
+  // ご inside a verb or at a word's end is no honorific
+  assert.equal(ja('夜の過ごし方と歩き方'), '夜の|過ごし方と|歩き方');
+  assert.equal(ja('いちご狩りの季節'), 'いちご|狩りの|季節');
+});
+
 test('headings inside an article: same words, same id, nothing else touched', () => {
   const html = '<h2 id="a">為什麼</h2><p>三泷寺的安静</p><h2 id="b" class="x">在伊斯坦布尔餐饮版图中的位置</h2><h3 id="c">R&amp;B 之夜</h3><h2 id="d"><a href="/x/">三泷寺</a></h2>';
   const out = breakHeadings(html, 'zh', nameIndex(['伊斯坦布尔']));
