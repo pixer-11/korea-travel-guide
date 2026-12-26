@@ -97,6 +97,21 @@ async function look(l, shape, id) {
     await pg.waitForTimeout(60);
     const tap = await read();
     if (!tap.tag.includes(await pg.evaluate(() => JSON.parse(document.querySelector('.day').dataset.day).labels.at(-1)))) problems.push(`오른쪽 끝을 눌렀는데 ${tap.tag}`);
+    // Scrolling past with the finger on the picture moves the page, not the hour.
+    const cdp = await pg.context().newCDPSession(pg);
+    await pg.locator('.day input').focus();
+    await pg.keyboard.press('Home');
+    await pg.evaluate(() => { const b = document.querySelector('.day').getBoundingClientRect(); scrollTo({ top: scrollY + b.top - innerHeight / 2, behavior: 'instant' }); });
+    await pg.waitForTimeout(400);
+    const was = await pg.evaluate(() => { const b = document.querySelector('.day').getBoundingClientRect(); return { y: scrollY, hour: document.querySelector('.day input').value, px: b.left + b.width * 0.7, py: b.top + b.height / 2 }; });
+    const finger = (type, dy) => cdp.send('Input.dispatchTouchEvent', { type, touchPoints: type === 'touchEnd' ? [] : [{ x: was.px, y: was.py - dy }] });
+    await finger('touchStart', 0);
+    for (let k = 1; k <= 12; k++) { await finger('touchMove', 15 * k); await pg.waitForTimeout(16); }
+    await finger('touchEnd');
+    await pg.waitForTimeout(500);
+    const past = await pg.evaluate(() => ({ y: scrollY, hour: document.querySelector('.day input').value }));
+    if (past.y - was.y < 60) problems.push(`그림 위에서 밀면 화면이 안 내려간다 (${Math.round(past.y - was.y)}px)`);
+    if (past.hour !== was.hour) problems.push(`스쳐 내려갔는데 시각이 바뀐다 ${was.hour}→${past.hour}`);
     if (r.buttons.length > 1) {
       const other = (row + 1) % r.buttons.length;
       await pg.locator('[data-crowd-row]').nth(other).click();

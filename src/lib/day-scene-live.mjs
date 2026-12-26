@@ -110,6 +110,17 @@ export function mountDay(root, { words, isNow = () => false, rise = false }) {
     return Math.min(n - 1, Math.max(0, Math.floor(((e.clientX - box.left) / box.width) * n)));
   };
   input.addEventListener('input', () => show(Number(input.value), { ms: 180, hop: true }));
+  // A finger on its way down the page presses the slider first, and the hour jumped to
+  // wherever it landed (measured on a phone, 2026-12-26). Once the browser takes the
+  // movement for a scroll it cancels the press: the hour from before comes back.
+  let before = null;
+  input.addEventListener('pointerdown', (e) => { before = e.pointerType === 'mouse' ? null : input.value; });
+  input.addEventListener('pointercancel', () => {
+    if (before === null) return;
+    input.value = before;
+    show(Number(before), { ms: 240 });
+    before = null;
+  });
   // Safari does not move a range to where it is tapped, so the tap is read here.
   root.addEventListener('click', (e) => {
     if (!e.clientX && !e.clientY) return;
