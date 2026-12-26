@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: tokyo-tokyo-skytree
-srcHash: '3450474de3cb'
+srcHash: 'a091bca00f65'
 title: 'Tokyo Skytree: Guía de viaje (4,4★)'
-description: 'El Tokyo Skytree, en Sumida City, es la torre de retransmisión de 634 metros con dos miradores: el Tembo Deck a 350 m y el Tembo Galleria a 450 m. 4,4★ (119.715 reseñas): lo que dicen los visitantes, horarios y consejos.'
+description: 'El Tokyo Skytree, en Sumida City, es la torre de retransmisión de 634 metros con dos miradores: el Tembo Deck a 350 m y el Tembo Galleria a 450 m. 4,4★ (123.667 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: 'El Tokyo Skytree, en Sumida City, es la torre de retransmisión de 634 metros con dos miradores: el Tembo Deck a 350 m y el Tembo Galleria a 450 m. Los fines de semana se llena entre las 12:00 y las 20:00, así que conviene ir a primera hora entre semana o por la noche, después de las 20:00, para ver la ciudad iluminada sin aglomeraciones. Reserva las entradas con horario fijado online con antelación, ya que se trata de una de las atracciones más visitadas de Tokio.'
 faq:
   - q: ¿Cuál es el mejor momento para visitar el Tokyo Skytree y evitar las aglomeraciones?

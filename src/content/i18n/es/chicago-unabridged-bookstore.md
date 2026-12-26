@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: chicago-unabridged-bookstore
-srcHash: '10a12ef63231'
+srcHash: 'f62d482a8c30'
 title: 'Unabridged Bookstore: Guía de viaje de Chicago (4,9★)'
-description: 'Unabridged Bookstore es una librería independiente de toda la vida en North Broadway, en el barrio de Lakeview de Chicago, a poca distancia a pie de la parada de Belmont de las líneas Red/Brown/Purple. 4,9★ (1.237 reseñas): opiniones de los visitantes, horarios y consejos.'
+description: 'Unabridged Bookstore es una librería independiente de toda la vida en North Broadway, en el barrio de Lakeview de Chicago, a poca distancia a pie de la parada de Belmont de las líneas Red/Brown/Purple. 4,9★ (1.257 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: Unabridged Bookstore es una librería independiente de toda la vida en North Broadway, en el barrio de Lakeview de Chicago, a poca distancia a pie de la parada de Belmont de las líneas Red/Brown/Purple. Abre todos los días de 10:00 a 19:00, así que no hace falta calcular la visita para evitar el cierre. Vale la pena ir por la sección de literatura LGBT y por los libros infantiles, ambas tan completas que justifican el viaje aunque hayas entrado buscando otra cosa.
 faq:
   - q: ¿Cómo llego a Unabridged Bookstore sin coche?

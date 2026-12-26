@@ -27,7 +27,7 @@ place:
   name: Gardens by the Bay
   address: '18 Marina Gardens Dr, Singapore 018953'
   rating: 4.7
-  userRatingsTotal: 160112
+  userRatingsTotal: 160231
   googleMapsUrl: >-
     https://maps.google.com/?cid=7064342931399756406&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -75,18 +75,34 @@ quickAnswer: >-
   time your visit around the 7:45pm and 8:45pm Garden Rhapsody light show.
 faq:
   - q: How do I get to Gardens by the Bay by MRT?
-    a: Take the Circle or Downtown Line to Bayfront MRT Station and follow the underground link directly to the gardens; it's a short, covered walk. Marina Bay MRT (Circle, North-South, Thomson-East Coast Lines) is a 10–15 minute walk along the waterfront.
+    a: >-
+      Take the Circle or Downtown Line to Bayfront MRT Station and follow the
+      underground link directly to the gardens; it's a short, covered walk.
+      Marina Bay MRT (Circle, North-South, Thomson-East Coast Lines) is a 10–15
+      minute walk along the waterfront.
   - q: Is Gardens by the Bay free?
-    a: The outdoor areas (Supertree Grove, Bay East Garden, Dragonfly Lake) are free to enter. Flower Dome, Cloud Forest, and the OCBC Skyway require separate paid tickets, best booked online in advance for a timed slot.
+    a: >-
+      The outdoor areas (Supertree Grove, Bay East Garden, Dragonfly Lake) are
+      free to enter. Flower Dome, Cloud Forest, and the OCBC Skyway require
+      separate paid tickets, best booked online in advance for a timed slot.
   - q: How much time should I budget?
-    a: 'Plan at least half a day: roughly 45–60 minutes each for Flower Dome and Cloud Forest, plus time for the Skyway and a stroll through Supertree Grove, especially if you want to catch the evening light show.'
+    a: >-
+      Plan at least half a day: roughly 45–60 minutes each for Flower Dome and
+      Cloud Forest, plus time for the Skyway and a stroll through Supertree
+      Grove, especially if you want to catch the evening light show.
   - q: What time is the Supertree light show?
-    a: Garden Rhapsody typically runs twice nightly, around 7:45pm and 8:45pm, though timings can shift seasonally. Check the official schedule on arrival.
+    a: >-
+      Garden Rhapsody typically runs twice nightly, around 7:45pm and 8:45pm,
+      though timings can shift seasonally. Check the official schedule on
+      arrival.
   - q: What else is nearby?
-    a: Marina Bay Sands, the ArtScience Museum, and Merlion Park are all within a 10–20 minute walk, making it easy to combine a gardens visit with an evening Marina Bay waterfront circuit.
+    a: >-
+      Marina Bay Sands, the ArtScience Museum, and Merlion Park are all within a
+      10–20 minute walk, making it easy to combine a gardens visit with an
+      evening Marina Bay waterfront circuit.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-16'
+updatedDate: '2026-12-26'
 ---
 
 ## Why go

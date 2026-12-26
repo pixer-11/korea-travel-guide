@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: mong-kok-mong-kok-night-market
-srcHash: '5509ce0cea63'
+srcHash: '66e1a328c25f'
 title: 'Ladies'' Market (mercado nocturno de Mong Kok): guía de viaje (4,1★)'
-description: 'El mercado nocturno de Mong Kok es el Ladies'' Market de Tung Choi Street: cuatro manzanas de puestos, desde el mediodía hasta las 23:00. 4,1★ (269 reseñas): opiniones de los visitantes, horarios y consejos.'
+description: 'El mercado nocturno de Mong Kok es el Ladies'' Market de Tung Choi Street: cuatro manzanas de puestos, desde el mediodía hasta las 23:00. 4,2★ (295 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: 'El mercado nocturno de Mong Kok es el Ladies'' Market: cuatro manzanas de puestos al aire libre en Tung Choi Street, entre Argyle Street y Dundas Street, a tres minutos a pie de la salida D3 de la estación de Mong Kok. La licencia permite vender de 12:00 a 23:00, pero muchos puestos no están montados hasta media tarde. Vaya después de las 16:00, cuando la calle se cierra además al tráfico. Encontrará ropa, bolsos, camisetas de fútbol y recuerdos, y lo normal es regatear.'
 faq: []
 ---

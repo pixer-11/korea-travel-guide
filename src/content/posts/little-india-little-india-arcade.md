@@ -1,60 +1,89 @@
 ---
-title: "Little India Arcade: Travel Guide (4.3★)"
-description: Little India Arcade is a covered market of small shops on Serangoon Road in Little India, Singapore, open daily from 9am to 10pm. 4.3★ (2,308 reviews). What visitors say, hours, and tips.
-country: "Singapore"
-region: "Little India"
-category: "hidden-gem"
-pubDate: "2026-09-23T07:48:13.136Z"
+title: 'Little India Arcade: Travel Guide (4.3★)'
+description: >-
+  Little India Arcade is a covered market of small shops on Serangoon Road in
+  Little India, Singapore, open daily from 9am to 10pm. 4.3★ (2,334 reviews).
+  What visitors say, hours, and tips.
+country: Singapore
+region: Little India
+category: hidden-gem
+pubDate: '2026-09-23T07:48:13.136Z'
 heroImage:
-  url: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Little_India_Arcade%2C_Singapore_-_20070108.jpg/3840px-Little_India_Arcade%2C_Singapore_-_20070108.jpg"
-  credit: "Photo: alex.ch / Wikimedia Commons (CC BY 2.0)"
-  license: "wikimedia"
-  source: "https://commons.wikimedia.org/wiki/File:Little_India_Arcade,_Singapore_-_20070108.jpg"
-  via: "act"
+  url: >-
+    https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Little_India_Arcade%2C_Singapore_-_20070108.jpg/3840px-Little_India_Arcade%2C_Singapore_-_20070108.jpg
+  credit: 'Photo: alex.ch / Wikimedia Commons (CC BY 2.0)'
+  license: wikimedia
+  source: >-
+    https://commons.wikimedia.org/wiki/File:Little_India_Arcade,_Singapore_-_20070108.jpg
+  via: act
   focus:
     x: 55
-    y: 35
+    'y': 35
 gallery:
-  - url: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Little_India_Arcade%2C_Campbell_Lane%2C_Singapore.jpg/3840px-Little_India_Arcade%2C_Campbell_Lane%2C_Singapore.jpg"
-    credit: "Photo: Maksym Kozlenko / Wikimedia Commons (CC BY-SA 4.0)"
-    license: "wikimedia"
-    source: "https://commons.wikimedia.org/wiki/File:Little_India_Arcade,_Campbell_Lane,_Singapore.jpg"
+  - url: >-
+      https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Little_India_Arcade%2C_Campbell_Lane%2C_Singapore.jpg/3840px-Little_India_Arcade%2C_Campbell_Lane%2C_Singapore.jpg
+    credit: 'Photo: Maksym Kozlenko / Wikimedia Commons (CC BY-SA 4.0)'
+    license: wikimedia
+    source: >-
+      https://commons.wikimedia.org/wiki/File:Little_India_Arcade,_Campbell_Lane,_Singapore.jpg
 place:
-  id: "ChIJh1P4ybgZ2jERs1cDC4eUvFg"
-  name: "Little India Arcade"
-  address: "48 Serangoon Rd, #02-07, Singapore 217959"
+  id: ChIJh1P4ybgZ2jERs1cDC4eUvFg
+  name: Little India Arcade
+  address: '48 Serangoon Rd, #02-07, Singapore 217959'
   rating: 4.3
-  userRatingsTotal: 2308
-  googleMapsUrl: "https://maps.google.com/?cid=6394148878685525939&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  userRatingsTotal: 2334
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=6394148878685525939&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 1.3053728000000002
   lng: 103.85205049999999
-  phone: "+65 6295 5998"
+  phone: +65 6295 5998
   openingHours:
-    - "Monday: 9:00 AM – 10:00 PM"
-    - "Tuesday: 9:00 AM – 10:00 PM"
-    - "Wednesday: 9:00 AM – 10:00 PM"
-    - "Thursday: 9:00 AM – 10:00 PM"
-    - "Friday: 9:00 AM – 10:00 PM"
-    - "Saturday: 9:00 AM – 10:00 PM"
-    - "Sunday: 9:00 AM – 10:00 PM"
+    - 'Monday: 9:00 AM – 10:00 PM'
+    - 'Tuesday: 9:00 AM – 10:00 PM'
+    - 'Wednesday: 9:00 AM – 10:00 PM'
+    - 'Thursday: 9:00 AM – 10:00 PM'
+    - 'Friday: 9:00 AM – 10:00 PM'
+    - 'Saturday: 9:00 AM – 10:00 PM'
+    - 'Sunday: 9:00 AM – 10:00 PM'
 tags:
-  - "little india"
-  - "local market"
-quickAnswer: "Little India Arcade is a covered market of small shops on Serangoon Road in Little India, Singapore, open daily from 9am to 10pm. It's best treated as a 30-45 minute browse for garlands, spices, saris and incense rather than a single \"sight,\" slotted in alongside a walk through the surrounding district. It's well-known rather than a secret find, so expect other visitors, especially on weekends."
+  - little india
+  - local market
+quickAnswer: >-
+  Little India Arcade is a covered market of small shops on Serangoon Road in
+  Little India, Singapore, open daily from 9am to 10pm. It's best treated as a
+  30-45 minute browse for garlands, spices, saris and incense rather than a
+  single "sight," slotted in alongside a walk through the surrounding district.
+  It's well-known rather than a secret find, so expect other visitors,
+  especially on weekends.
 faq:
-  - q: "Where exactly is Little India Arcade and how do I get there?"
-    a: "It's at 48 Serangoon Rd, #02-07, inside a row of 1920s shophouses. The easiest route is on foot from Little India MRT station (Downtown and North East Lines), a couple of minutes' walk along Serangoon Road."
-  - q: "What are the opening hours?"
-    a: "It's open every day from 9am to 10pm, with no variation by day of the week, so you don't need to plan around an early closing."
-  - q: "How long should I spend there?"
-    a: "Most visitors need 30 to 45 minutes to walk the stalls. It pairs well with a longer loop that includes Sri Veeramakaliamman Temple and Campbell Lane nearby."
-  - q: "Is it touristy or do locals actually shop there?"
-    a: "It's a well-known stop for visitors, but the flower, spice and textile stalls serve real daily needs for people in the neighbourhood too, so you'll see both locals and tourists browsing side by side."
-  - q: "What's nearby if I want to eat afterward?"
-    a: "Tekka Centre hawker complex is at the other end of Serangoon Road, and Race Course Road, a short walk away, has several well-established banana-leaf restaurants."
+  - q: Where exactly is Little India Arcade and how do I get there?
+    a: >-
+      It's at 48 Serangoon Rd, #02-07, inside a row of 1920s shophouses. The
+      easiest route is on foot from Little India MRT station (Downtown and North
+      East Lines), a couple of minutes' walk along Serangoon Road.
+  - q: What are the opening hours?
+    a: >-
+      It's open every day from 9am to 10pm, with no variation by day of the
+      week, so you don't need to plan around an early closing.
+  - q: How long should I spend there?
+    a: >-
+      Most visitors need 30 to 45 minutes to walk the stalls. It pairs well with
+      a longer loop that includes Sri Veeramakaliamman Temple and Campbell Lane
+      nearby.
+  - q: Is it touristy or do locals actually shop there?
+    a: >-
+      It's a well-known stop for visitors, but the flower, spice and textile
+      stalls serve real daily needs for people in the neighbourhood too, so
+      you'll see both locals and tourists browsing side by side.
+  - q: What's nearby if I want to eat afterward?
+    a: >-
+      Tekka Centre hawker complex is at the other end of Serangoon Road, and
+      Race Course Road, a short walk away, has several well-established
+      banana-leaf restaurants.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-26'
 ---
 
 Walk in from Serangoon Road and the street noise drops almost immediately. The building dates to the 1920s, a row of shophouses joined under one roof, and the narrow aisles inside still feel like several separate shops pushed up against each other rather than one planned mall. That's more or less what it is: dozens of small, independently run stalls sharing corridors barely wide enough for two people to pass.

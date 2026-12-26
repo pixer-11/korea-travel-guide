@@ -1,6 +1,10 @@
 ---
 title: 'American Museum of Natural History: New York Travel Guide'
-description: The American Museum of Natural History sits on Central Park West at 79th Street, opposite the park, and is best tackled on a weekday when it's calmest, or right at opening on a weekend if you can only manage a weekend visit. 4.6★ (26,855 reviews). What visitors say, hours, and tips.
+description: >-
+  The American Museum of Natural History sits on Central Park West at 79th
+  Street, opposite the park, and is best tackled on a weekday when it's calmest,
+  or right at opening on a weekend if you can only manage a weekend visit. 4.6★
+  (27,782 reviews). What visitors say, hours, and tips.
 country: United States
 region: New York
 category: attraction
@@ -28,7 +32,7 @@ place:
   name: American Museum of Natural History
   address: '200 Central Prk W, New York, NY 10024, USA'
   rating: 4.6
-  userRatingsTotal: 26855
+  userRatingsTotal: 27782
   googleMapsUrl: >-
     https://maps.google.com/?cid=11708656934508584369&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -67,17 +71,28 @@ quickAnswer: >-
   opening are far more breathable.
 faq:
   - q: How long should I plan to spend at the museum?
-    a: Budget at least 3 hours to see the highlights (dinosaurs, ocean life, Rose Center); a full half-day lets you cover most halls without rushing.
+    a: >-
+      Budget at least 3 hours to see the highlights (dinosaurs, ocean life, Rose
+      Center); a full half-day lets you cover most halls without rushing.
   - q: What's the closest subway station?
-    a: B/C trains stop directly outside at 81st Street–Museum of Natural History; the 1 train at 79th Street is a short walk across Central Park West.
+    a: >-
+      B/C trains stop directly outside at 81st Street–Museum of Natural History;
+      the 1 train at 79th Street is a short walk across Central Park West.
   - q: When is the museum least crowded?
-    a: Weekdays are calm throughout the day. If visiting on a weekend, come right at the 10am opening rather than the noon–5pm peak, when it's busiest.
+    a: >-
+      Weekdays are calm throughout the day. If visiting on a weekend, come right
+      at the 10am opening rather than the noon–5pm peak, when it's busiest.
   - q: Do I need to book the planetarium show separately?
-    a: Yes, the Hayden Planetarium space show is usually a separate timed ticket or add-on to general admission, and it can sell out on busy days, so book it when you buy your entry ticket.
+    a: >-
+      Yes, the Hayden Planetarium space show is usually a separate timed ticket
+      or add-on to general admission, and it can sell out on busy days, so book
+      it when you buy your entry ticket.
   - q: What's nearby if I want to extend my visit?
-    a: Central Park is directly across the street, and the New-York Historical Society is about a block south for a second museum stop.
+    a: >-
+      Central Park is directly across the street, and the New-York Historical
+      Society is about a block south for a second museum stop.
 aiGenerated: true
-updatedDate: '2026-09-23'
+updatedDate: '2026-12-26'
 ---
 ## Why go
 

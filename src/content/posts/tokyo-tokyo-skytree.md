@@ -1,45 +1,53 @@
 ---
-title: "Tokyo Skytree: Travel Guide (4.4★)"
-description: Tokyo Skytree in Sumida City is the 634-meter broadcasting tower with two observation decks, the Tembo Deck at 350m and the Tembo Galleria at 450m. 4.4★ (119,715 reviews). What visitors say, hours, and tips.
-country: "Japan"
-region: "Tokyo"
-category: "attraction"
-pubDate: "2026-09-22T00:43:34.978Z"
+title: 'Tokyo Skytree: Travel Guide (4.4★)'
+description: >-
+  Tokyo Skytree in Sumida City is the 634-meter broadcasting tower with two
+  observation decks, the Tembo Deck at 350m and the Tembo Galleria at 450m. 4.4★
+  (123,667 reviews). What visitors say, hours, and tips.
+country: Japan
+region: Tokyo
+category: attraction
+pubDate: '2026-09-22T00:43:34.978Z'
 heroImage:
-  url: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Worm%27s-eye_view_of_Tokyo_Skytree_with_vertical_symmetry_impression%2C_a_sunny_day%2C_in_Japan.jpg/3840px-Worm%27s-eye_view_of_Tokyo_Skytree_with_vertical_symmetry_impression%2C_a_sunny_day%2C_in_Japan.jpg"
-  credit: "Photo: Basile Morin / Wikimedia Commons (CC BY-SA 4.0)"
-  license: "wikimedia"
-  source: "https://commons.wikimedia.org/wiki/File:Worm%27s-eye_view_of_Tokyo_Skytree_with_vertical_symmetry_impression,_a_sunny_day,_in_Japan.jpg"
-  via: "act"
+  url: >-
+    https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Worm%27s-eye_view_of_Tokyo_Skytree_with_vertical_symmetry_impression%2C_a_sunny_day%2C_in_Japan.jpg/3840px-Worm%27s-eye_view_of_Tokyo_Skytree_with_vertical_symmetry_impression%2C_a_sunny_day%2C_in_Japan.jpg
+  credit: 'Photo: Basile Morin / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: >-
+    https://commons.wikimedia.org/wiki/File:Worm%27s-eye_view_of_Tokyo_Skytree_with_vertical_symmetry_impression,_a_sunny_day,_in_Japan.jpg
+  via: act
   focus:
     x: 50
-    y: 30
+    'y': 30
 gallery:
-  - url: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Asahi_Breweries_headquarters_building_with_the_Asahi_Flame_and_Skytree_at_blue_hour_with_full_moon%2C_Sumida-ku%2C_Tokyo%2C_Japan.jpg/3840px-Asahi_Breweries_headquarters_building_with_the_Asahi_Flame_and_Skytree_at_blue_hour_with_full_moon%2C_Sumida-ku%2C_Tokyo%2C_Japan.jpg"
-    credit: "Photo: Basile Morin / Wikimedia Commons (CC BY-SA 4.0)"
-    license: "wikimedia"
-    source: "https://commons.wikimedia.org/wiki/File:Asahi_Breweries_headquarters_building_with_the_Asahi_Flame_and_Skytree_at_blue_hour_with_full_moon,_Sumida-ku,_Tokyo,_Japan.jpg"
+  - url: >-
+      https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Asahi_Breweries_headquarters_building_with_the_Asahi_Flame_and_Skytree_at_blue_hour_with_full_moon%2C_Sumida-ku%2C_Tokyo%2C_Japan.jpg/3840px-Asahi_Breweries_headquarters_building_with_the_Asahi_Flame_and_Skytree_at_blue_hour_with_full_moon%2C_Sumida-ku%2C_Tokyo%2C_Japan.jpg
+    credit: 'Photo: Basile Morin / Wikimedia Commons (CC BY-SA 4.0)'
+    license: wikimedia
+    source: >-
+      https://commons.wikimedia.org/wiki/File:Asahi_Breweries_headquarters_building_with_the_Asahi_Flame_and_Skytree_at_blue_hour_with_full_moon,_Sumida-ku,_Tokyo,_Japan.jpg
 place:
-  id: "ChIJ35ov0dCOGGARKvdDH7NPHX0"
-  name: "Tokyo Skytree"
-  address: "1-chōme-1-2 Oshiage, Sumida City, Tokyo 131-0045, Japan"
+  id: ChIJ35ov0dCOGGARKvdDH7NPHX0
+  name: Tokyo Skytree
+  address: '1-chōme-1-2 Oshiage, Sumida City, Tokyo 131-0045, Japan'
   rating: 4.4
-  userRatingsTotal: 119715
-  googleMapsUrl: "https://maps.google.com/?cid=9015449659807889194&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  userRatingsTotal: 123667
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=9015449659807889194&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 35.7100627
   lng: 139.81070040000003
-  phone: "+81 570-550-634"
+  phone: +81 570-550-634
   openingHours:
-    - "Monday: 10:00 AM – 10:00 PM"
-    - "Tuesday: 10:00 AM – 10:00 PM"
-    - "Wednesday: 10:00 AM – 10:00 PM"
-    - "Thursday: 10:00 AM – 10:00 PM"
-    - "Friday: 10:00 AM – 10:00 PM"
-    - "Saturday: 9:00 AM – 10:00 PM"
-    - "Sunday: 9:00 AM – 10:00 PM"
+    - 'Monday: 10:00 AM – 10:00 PM'
+    - 'Tuesday: 10:00 AM – 10:00 PM'
+    - 'Wednesday: 10:00 AM – 10:00 PM'
+    - 'Thursday: 10:00 AM – 10:00 PM'
+    - 'Friday: 10:00 AM – 10:00 PM'
+    - 'Saturday: 9:00 AM – 10:00 PM'
+    - 'Sunday: 9:00 AM – 10:00 PM'
   busyness:
-    updated: 2026-09-22
+    updated: 2026-09-22T00:00:00.000Z
     weekdayQuiet:
       - 10
       - 21
@@ -55,25 +63,45 @@ place:
       - 17
       - 18
       - 19
-    venueId: "ven_305848504e37484464764b524147474f436430766f35334a496843"
+    venueId: ven_305848504e37484464764b524147474f436430766f35334a496843
 tags:
-  - "tokyo"
-  - "Tokyo Skytree"
-quickAnswer: "Tokyo Skytree in Sumida City is the 634-meter broadcasting tower with two observation decks, the Tembo Deck at 350m and the Tembo Galleria at 450m. Weekends get packed between 12pm and 8pm, so aim for a weekday opening slot or an evening visit after 8pm to see the city lit up without the crush. Book timed tickets online in advance since this is one of Tokyo's most-visited attractions."
+  - tokyo
+  - Tokyo Skytree
+quickAnswer: >-
+  Tokyo Skytree in Sumida City is the 634-meter broadcasting tower with two
+  observation decks, the Tembo Deck at 350m and the Tembo Galleria at 450m.
+  Weekends get packed between 12pm and 8pm, so aim for a weekday opening slot or
+  an evening visit after 8pm to see the city lit up without the crush. Book
+  timed tickets online in advance since this is one of Tokyo's most-visited
+  attractions.
 faq:
-  - q: "What's the best time to visit Tokyo Skytree to avoid crowds?"
-    a: "Weekday mornings right at the 10am opening are calmest. On weekends, arrive before 9am or after 8pm, and avoid the noon-to-8pm window when crowds peak."
-  - q: "How do I get to Tokyo Skytree?"
-    a: "Take the Tobu Skytree Line to Tokyo Skytree Station, which sits directly beneath the tower, or the Hanzomon Line, Toei Asakusa Line, or Keisei Oshiage Line to Oshiage Station, connected by an underground passage."
-  - q: "Should I book tickets in advance?"
-    a: "Yes, advance online tickets include a timed entry slot that bypasses the same-day ticket line, which can be long given how popular the tower is."
-  - q: "How long should I plan to spend at Tokyo Skytree?"
-    a: "Budget at least 90 minutes for the Tembo Deck alone, more if you're also doing the Tembo Galleria, plus extra time for elevator queues on weekend afternoons."
-  - q: "What's nearby if I want to combine it with other sights?"
-    a: "Tokyo Solamachi surrounds the tower's base with shopping, an aquarium, and a planetarium, and Asakusa's Senso-ji temple and the Sumida River are a short trip away."
+  - q: What's the best time to visit Tokyo Skytree to avoid crowds?
+    a: >-
+      Weekday mornings right at the 10am opening are calmest. On weekends,
+      arrive before 9am or after 8pm, and avoid the noon-to-8pm window when
+      crowds peak.
+  - q: How do I get to Tokyo Skytree?
+    a: >-
+      Take the Tobu Skytree Line to Tokyo Skytree Station, which sits directly
+      beneath the tower, or the Hanzomon Line, Toei Asakusa Line, or Keisei
+      Oshiage Line to Oshiage Station, connected by an underground passage.
+  - q: Should I book tickets in advance?
+    a: >-
+      Yes, advance online tickets include a timed entry slot that bypasses the
+      same-day ticket line, which can be long given how popular the tower is.
+  - q: How long should I plan to spend at Tokyo Skytree?
+    a: >-
+      Budget at least 90 minutes for the Tembo Deck alone, more if you're also
+      doing the Tembo Galleria, plus extra time for elevator queues on weekend
+      afternoons.
+  - q: What's nearby if I want to combine it with other sights?
+    a: >-
+      Tokyo Solamachi surrounds the tower's base with shopping, an aquarium, and
+      a planetarium, and Asakusa's Senso-ji temple and the Sumida River are a
+      short trip away.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-25'
+updatedDate: '2026-12-26'
 ---
 
 Rising over the flat sprawl of Sumida City, Tokyo Skytree is impossible to miss from almost anywhere in the eastern half of the city. At 634 meters it's the tallest structure in Japan, and the lattice-like steel frame narrows as it climbs, so the shape itself changes depending on where you're standing when you look up.

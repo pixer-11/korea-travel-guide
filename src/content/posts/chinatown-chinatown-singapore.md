@@ -1,6 +1,9 @@
 ---
 title: 'Chinatown Singapore: Travel Guide (4.4★)'
-description: Chinatown Singapore sits at 75 Pagoda St in the heart of Chinatown, a short walk or one MRT stop from the bay's skyline. 4.4★ (8,365 reviews). What visitors say, hours, and tips.
+description: >-
+  Chinatown Singapore sits at 75 Pagoda St in the heart of Chinatown, a short
+  walk or one MRT stop from the bay's skyline. 4.4★ (8,417 reviews). What
+  visitors say, hours, and tips.
 country: Singapore
 region: Chinatown
 category: hidden-gem
@@ -17,16 +20,18 @@ heroImage:
     x: 55
     'y': 45
 gallery:
-  - url: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Pagoda_Street_Chinatown_Singapore.jpg/3840px-Pagoda_Street_Chinatown_Singapore.jpg"
-    credit: "Photo: kallerna / Wikimedia Commons (CC BY-SA 4.0)"
-    license: "wikimedia"
-    source: "https://commons.wikimedia.org/wiki/File:Pagoda_Street_Chinatown_Singapore.jpg"
+  - url: >-
+      https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Pagoda_Street_Chinatown_Singapore.jpg/3840px-Pagoda_Street_Chinatown_Singapore.jpg
+    credit: 'Photo: kallerna / Wikimedia Commons (CC BY-SA 4.0)'
+    license: wikimedia
+    source: >-
+      https://commons.wikimedia.org/wiki/File:Pagoda_Street_Chinatown_Singapore.jpg
 place:
   id: ChIJQ37YS3MZ2jEReqrALU2hEew
   name: Chinatown Singapore
   address: '75 Pagoda St, Singapore 059234'
   rating: 4.4
-  userRatingsTotal: 8365
+  userRatingsTotal: 8417
   googleMapsUrl: >-
     https://maps.google.com/?cid=17010554620407229050&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -77,7 +82,7 @@ faq:
       main street.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-23'
+updatedDate: '2026-12-26'
 ---
 
 ## What you're actually walking into

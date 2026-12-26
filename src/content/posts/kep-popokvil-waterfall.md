@@ -1,56 +1,79 @@
 ---
 title: 'Popokvil Waterfall: Kampot Travel Guide (4.0★)'
-description: Popokvil Waterfall sits inside Bokor National Park, on the plateau above Kampot. 4.0★ (1,043 reviews). What visitors say, hours, and tips.
-country: "Cambodia"
+description: >-
+  Popokvil Waterfall sits inside Bokor National Park, on the plateau above
+  Kampot. 4.0★ (1,091 reviews). What visitors say, hours, and tips.
+country: Cambodia
 region: Kampot
-category: "hidden-gem"
-pubDate: "2026-09-23T12:51:34.239Z"
+category: hidden-gem
+pubDate: '2026-09-23T12:51:34.239Z'
 heroImage:
-  url: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/01-Popokvil_Waterfall-nX-2.jpg/3840px-01-Popokvil_Waterfall-nX-2.jpg"
-  credit: "Photo: PsamatheM / Wikimedia Commons (CC BY-SA 4.0)"
-  license: "wikimedia"
-  source: "https://commons.wikimedia.org/wiki/File:01-Popokvil_Waterfall-nX-2.jpg"
-  via: "act"
+  url: >-
+    https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/01-Popokvil_Waterfall-nX-2.jpg/3840px-01-Popokvil_Waterfall-nX-2.jpg
+  credit: 'Photo: PsamatheM / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:01-Popokvil_Waterfall-nX-2.jpg'
+  via: act
   focus:
     x: 50
-    y: 50
+    'y': 50
 gallery: []
 place:
-  id: "ChIJRR7GLYA4CDERFYNurmqxM6o"
-  name: "Popokvil Waterfall"
-  address: "M352+GG2, Phumi Pôpôk Vil, Cambodia"
+  id: ChIJRR7GLYA4CDERFYNurmqxM6o
+  name: Popokvil Waterfall
+  address: 'M352+GG2, Phumi Pôpôk Vil, Cambodia'
   rating: 4
-  userRatingsTotal: 1043
-  googleMapsUrl: "https://maps.google.com/?cid=12264341282011120405&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  userRatingsTotal: 1091
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=12264341282011120405&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 10.6587523
   lng: 104.0512562
-  phone: "+855 88 411 0143"
+  phone: +855 88 411 0143
   openingHours:
-    - "Monday: Open 24 hours"
-    - "Tuesday: Open 24 hours"
-    - "Wednesday: Open 24 hours"
-    - "Thursday: Open 24 hours"
-    - "Friday: Open 24 hours"
-    - "Saturday: Open 24 hours"
-    - "Sunday: Open 24 hours"
+    - 'Monday: Open 24 hours'
+    - 'Tuesday: Open 24 hours'
+    - 'Wednesday: Open 24 hours'
+    - 'Thursday: Open 24 hours'
+    - 'Friday: Open 24 hours'
+    - 'Saturday: Open 24 hours'
+    - 'Sunday: Open 24 hours'
 tags:
   - kampot
   - old quarter
-quickAnswer: "Popokvil Waterfall sits inside Bokor National Park, on the plateau above Kampot. It's a two-tier cascade split by a walking trail, busiest in the wet season (roughly May to October) when the water actually flows. Go early, since the park's mountain fog and rain build up by mid-afternoon."
+quickAnswer: >-
+  Popokvil Waterfall sits inside Bokor National Park, on the plateau above
+  Kampot. It's a two-tier cascade split by a walking trail, busiest in the wet
+  season (roughly May to October) when the water actually flows. Go early, since
+  the park's mountain fog and rain build up by mid-afternoon.
 faq:
-  - q: "How do I get to Popokvil Waterfall?"
-    a: "Take the Bokor plateau road that climbs from Kampot. There's no public bus; rent a motorbike or arrange a tuk-tuk/car from Kampot."
-  - q: "When is the best time to see the waterfall flowing?"
-    a: "Aim for the wet season, roughly May to October, when both tiers run full. In the dry season (November–April) the water can slow to a trickle or dry up entirely."
-  - q: "How long should I spend at Popokvil?"
-    a: "An hour or two covers the walking trail and both tiers. Most visitors fold it into a half-day loop with Bokor Hill Station and the nearby hilltop church."
-  - q: "Is the park open all day?"
-    a: "Bokor National Park is listed as open 24 hours, but there's no lighting or services after dark and the mountain road is best driven in daylight, ideally before afternoon cloud and rain move in."
-  - q: "What else is nearby?"
-    a: "The abandoned Bokor Hill Station, an old Catholic church, and Wat Sampov Pram are all on the same access road inside the park, making an easy combined day trip from Kep or Kampot."
+  - q: How do I get to Popokvil Waterfall?
+    a: >-
+      Take the Bokor plateau road that climbs from Kampot. There's no public
+      bus; rent a motorbike or arrange a tuk-tuk/car from Kampot.
+  - q: When is the best time to see the waterfall flowing?
+    a: >-
+      Aim for the wet season, roughly May to October, when both tiers run full.
+      In the dry season (November–April) the water can slow to a trickle or dry
+      up entirely.
+  - q: How long should I spend at Popokvil?
+    a: >-
+      An hour or two covers the walking trail and both tiers. Most visitors fold
+      it into a half-day loop with Bokor Hill Station and the nearby hilltop
+      church.
+  - q: Is the park open all day?
+    a: >-
+      Bokor National Park is listed as open 24 hours, but there's no lighting or
+      services after dark and the mountain road is best driven in daylight,
+      ideally before afternoon cloud and rain move in.
+  - q: What else is nearby?
+    a: >-
+      The abandoned Bokor Hill Station, an old Catholic church, and Wat Sampov
+      Pram are all on the same access road inside the park, making an easy
+      combined day trip from Kep or Kampot.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-26'
 ---
 
 ## Getting to Bokor National Park

@@ -1,6 +1,11 @@
 ---
 title: 'Roman Forum: Rome Travel Guide (4.8★)'
-description: Enter the Roman Forum right at 9am (either through the Via della Salaria Vecchia entrance near Arch of Titus or combined with the Colosseum/Palatine ticket) to catch the site before the tour groups arrive — 9am–10am is the quietest window every day, while 11am–2pm on weekends is when crowds peak. 4.8★ (147,474 reviews). What visitors say, hours, and tips.
+description: >-
+  Enter the Roman Forum right at 9am (either through the Via della Salaria
+  Vecchia entrance near Arch of Titus or combined with the Colosseum/Palatine
+  ticket) to catch the site before the tour groups arrive — 9am–10am is the
+  quietest window every day, while 11am–2pm on weekends is when crowds peak.
+  4.8★ (148,577 reviews). What visitors say, hours, and tips.
 country: Italy
 region: Rome
 category: attraction
@@ -24,7 +29,7 @@ place:
   name: Roman Forum
   address: '00186 Rome, Metropolitan City of Rome Capital, Italy'
   rating: 4.8
-  userRatingsTotal: 147474
+  userRatingsTotal: 148577
   googleMapsUrl: >-
     https://maps.google.com/?cid=18055282783150702054&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -63,18 +68,32 @@ quickAnswer: >-
   morning or early-afternoon visit.
 faq:
   - q: What are the opening hours for the Roman Forum?
-    a: It's open daily from 9:00am to 4:30pm year-round, with last entry typically earlier than closing time. There are no late evening hours, so plan a morning or early-afternoon visit.
+    a: >-
+      It's open daily from 9:00am to 4:30pm year-round, with last entry
+      typically earlier than closing time. There are no late evening hours, so
+      plan a morning or early-afternoon visit.
   - q: When is the quietest time to visit?
-    a: Foot-traffic data shows 9am–10am is the calmest window on both weekdays and weekends. Try to avoid 11am–2pm on Saturdays and Sundays, when it's busiest.
+    a: >-
+      Foot-traffic data shows 9am–10am is the calmest window on both weekdays
+      and weekends. Try to avoid 11am–2pm on Saturdays and Sundays, when it's
+      busiest.
   - q: How do I get to the Roman Forum?
-    a: Take Metro Line B to Colosseo station, then walk about two minutes to the entrance near the Arch of Titus. An alternate entrance is on Via della Salaria Vecchia, below Piazza del Campidoglio.
+    a: >-
+      Take Metro Line B to Colosseo station, then walk about two minutes to the
+      entrance near the Arch of Titus. An alternate entrance is on Via della
+      Salaria Vecchia, below Piazza del Campidoglio.
   - q: How long should I plan for a visit?
-    a: Budget two to three hours for the Forum alone, more if you're combining it with the Palatine Hill, which shares the same ticket and entrance area.
+    a: >-
+      Budget two to three hours for the Forum alone, more if you're combining it
+      with the Palatine Hill, which shares the same ticket and entrance area.
   - q: Is the ticket combined with the Colosseum?
-    a: Yes, a single ticket typically covers the Roman Forum, Palatine Hill, and Colosseum with one entry to each within a set validity window. Buy it online ahead of time to skip queues.
+    a: >-
+      Yes, a single ticket typically covers the Roman Forum, Palatine Hill, and
+      Colosseum with one entry to each within a set validity window. Buy it
+      online ahead of time to skip queues.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-08'
+updatedDate: '2026-12-26'
 ---
 ## Why go
 

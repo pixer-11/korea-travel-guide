@@ -1,6 +1,9 @@
 ---
 title: 'Mont Saint-Michel: Travel Guide (4.7★)'
-description: Mont Saint-Michel's abbey is open daily 9:30am–6:30pm (last entry around an hour before close), and the island itself is free to walk at any time. 4.7★ (124,941 reviews). What visitors say, hours, and tips.
+description: >-
+  Mont Saint-Michel's abbey is open daily 9:30am–6:30pm (last entry around an
+  hour before close), and the island itself is free to walk at any time. 4.7★
+  (124,976 reviews). What visitors say, hours, and tips.
 country: France
 region: Mont Saint-Michel
 category: attraction
@@ -17,7 +20,7 @@ place:
   name: Mont Saint-Michel
   address: 'L''Abbaye, 50170 Le Mont-Saint-Michel, France'
   rating: 4.7
-  userRatingsTotal: 124941
+  userRatingsTotal: 124976
   googleMapsUrl: >-
     https://maps.google.com/?cid=4268045901867032470&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -35,7 +38,13 @@ place:
 tags:
   - mont saint-michel
   - top attraction
-quickAnswer: 'Mont Saint-Michel''s abbey is open daily 9:30am–6:30pm (last entry around an hour before close), and the island itself is free to walk at any time. Come at opening or after 4pm to thin the crowds on the Grande Rue, and check tide tables before you go. This is a very-popular site, so expect company year-round. Give it a half-day minimum: an hour up to the abbey, more if you linger on the ramparts or catch the tide surging in across the bay.'
+quickAnswer: >-
+  Mont Saint-Michel's abbey is open daily 9:30am–6:30pm (last entry around an
+  hour before close), and the island itself is free to walk at any time. Come at
+  opening or after 4pm to thin the crowds on the Grande Rue, and check tide
+  tables before you go. This is a very-popular site, so expect company
+  year-round. Give it a half-day minimum: an hour up to the abbey, more if you
+  linger on the ramparts or catch the tide surging in across the bay.
 faq:
   - q: How do I get to Mont Saint-Michel?
     a: >-
@@ -63,7 +72,7 @@ faq:
       explore the sand.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-18'
+updatedDate: '2026-12-26'
 ---
 
 ## Why go

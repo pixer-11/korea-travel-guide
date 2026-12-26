@@ -1,6 +1,11 @@
 ---
 title: 'La Pedrera - Casa Milà: Barcelona Travel Guide (4.6★)'
-description: La Pedrera (Casa Milà) is Gaudí's undulating stone apartment building on Passeig de Gràcia 92, open daily 9am–11pm. Go right at 9am or after 7pm to walk the rippling roof terrace and attic without the crowd crush that builds between 11am and 7pm on weekends. 4.6★ (116,172 reviews). What visitors say, hours, and tips.
+description: >-
+  La Pedrera (Casa Milà) is Gaudí's undulating stone apartment building on
+  Passeig de Gràcia 92, open daily 9am–11pm. Go right at 9am or after 7pm to
+  walk the rippling roof terrace and attic without the crowd crush that builds
+  between 11am and 7pm on weekends. 4.6★ (116,868 reviews). What visitors say,
+  hours, and tips.
 country: Spain
 region: Barcelona
 category: hidden-gem
@@ -29,7 +34,7 @@ place:
   name: La Pedrera - Casa Milà
   address: 'Pg. de Gràcia, 92, Eixample, 08008 Barcelona, Spain'
   rating: 4.6
-  userRatingsTotal: 116172
+  userRatingsTotal: 116868
   googleMapsUrl: >-
     https://maps.google.com/?cid=14168222595362004586&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -72,21 +77,40 @@ place:
 tags:
   - barcelona
   - hidden gem
-quickAnswer: La Pedrera (Casa Milà) is Gaudí's undulating stone apartment building on Passeig de Gràcia 92, open daily 9am–11pm. Go right at 9am or after 7pm to walk the rippling roof terrace and attic without the crowd crush that builds between 11am and 7pm on weekends. Budget about 1.5–2 hours, and book your timed-entry ticket online before you go since this is one of Barcelona's most-visited sights, not a hidden find.
+quickAnswer: >-
+  La Pedrera (Casa Milà) is Gaudí's undulating stone apartment building on
+  Passeig de Gràcia 92, open daily 9am–11pm. Go right at 9am or after 7pm to
+  walk the rippling roof terrace and attic without the crowd crush that builds
+  between 11am and 7pm on weekends. Budget about 1.5–2 hours, and book your
+  timed-entry ticket online before you go since this is one of Barcelona's
+  most-visited sights, not a hidden find.
 faq:
   - q: What are the opening hours for La Pedrera?
-    a: It's open every day of the week, 9:00 AM to 11:00 PM, with no weekly closing day — one of the more flexible schedules among Barcelona's major sights.
+    a: >-
+      It's open every day of the week, 9:00 AM to 11:00 PM, with no weekly
+      closing day — one of the more flexible schedules among Barcelona's major
+      sights.
   - q: When is the quietest time to visit?
-    a: Foot-traffic data shows the calmest windows are right at opening (9am) and in the evening; the busiest stretch, especially on weekends, is 11am to 7pm, so booking an early or late slot pays off.
+    a: >-
+      Foot-traffic data shows the calmest windows are right at opening (9am) and
+      in the evening; the busiest stretch, especially on weekends, is 11am to
+      7pm, so booking an early or late slot pays off.
   - q: How do I get to La Pedrera by metro?
-    a: Take Line 3 or 5 to Diagonal station, about a two-minute walk, or Lines 2/3/4 to Passeig de Gràcia station, a short walk down the same avenue.
+    a: >-
+      Take Line 3 or 5 to Diagonal station, about a two-minute walk, or Lines
+      2/3/4 to Passeig de Gràcia station, a short walk down the same avenue.
   - q: How long should I plan to spend there?
-    a: Budget 1.5 to 2 hours to see the attic exhibition, the restored apartment, and the roof terrace without rushing.
+    a: >-
+      Budget 1.5 to 2 hours to see the attic exhibition, the restored apartment,
+      and the roof terrace without rushing.
   - q: Should I book tickets in advance?
-    a: Yes, this is one of the most-visited buildings in Barcelona, and online timed-entry tickets let you skip the walk-up queue that forms during peak midday hours.
+    a: >-
+      Yes, this is one of the most-visited buildings in Barcelona, and online
+      timed-entry tickets let you skip the walk-up queue that forms during peak
+      midday hours.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-27'
+updatedDate: '2026-12-26'
 ---
 ## Why go
 

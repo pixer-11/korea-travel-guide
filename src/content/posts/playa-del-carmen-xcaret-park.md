@@ -1,6 +1,9 @@
 ---
 title: 'Xcaret Park: Playa del Carmen Travel Guide (4.8★)'
-description: Xcaret Park is on the coast just south of Playa del Carmen, about an hour's drive down Highway 307 from Cancun. 4.8★ (118,472 reviews). What visitors say, hours, and tips.
+description: >-
+  Xcaret Park is on the coast just south of Playa del Carmen, about an hour's
+  drive down Highway 307 from Cancun. 4.8★ (119,553 reviews). What visitors say,
+  hours, and tips.
 country: Mexico
 region: Playa del Carmen
 category: attraction
@@ -22,7 +25,7 @@ place:
     Carretera Chetumal, Puerto Juarez km 282-Int B, Colonia Rancho Xcaret,
     Juárez, 77580 Playa del Carmen, Q.R., Mexico
   rating: 4.8
-  userRatingsTotal: 118472
+  userRatingsTotal: 119553
   googleMapsUrl: >-
     https://maps.google.com/?cid=9242204603315390885&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -59,8 +62,8 @@ faq:
   - q: How long should I spend at Xcaret?
     a: >-
       Give it the whole day. Most visitors arrive at opening and stay through
-      the evening show, Xcaret México Espectacular, which is the park's last
-      big event of the day.
+      the evening show, Xcaret México Espectacular, which is the park's last big
+      event of the day.
   - q: Can I bring my own sunscreen?
     a: >-
       Only biodegradable sunscreen. Regular sunscreen isn't allowed in the
@@ -73,7 +76,7 @@ faq:
       ahead of the tour coaches that arrive later in the morning.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-07'
+updatedDate: '2026-12-26'
 ---
 
 ## Water That Runs Through Rock

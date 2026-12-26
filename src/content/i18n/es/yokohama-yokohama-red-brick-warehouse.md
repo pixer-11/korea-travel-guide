@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: yokohama-yokohama-red-brick-warehouse
-srcHash: 'b0f2875fed6b'
+srcHash: 'cbebb8469e0a'
 title: 'Almacenes de Ladrillo Rojo de Yokohama: Guía de Viaje (4.1★)'
-description: 'Los Almacenes de Ladrillo Rojo de Yokohama (Yokohama Akarenga Soko) se encuentran en el distrito costero de Shinko, en el barrio de Naka, a poca distancia a pie de Minato Mirai y de la estación de Bashamichi. 4.1★ (43.850 reseñas): lo que dicen los visitantes, horarios y consejos.'
+description: 'Los Almacenes de Ladrillo Rojo de Yokohama (Yokohama Akarenga Soko) se encuentran en el distrito costero de Shinko, en el barrio de Naka, a poca distancia a pie de Minato Mirai y de la estación de Bashamichi. 4.1★ (44.921 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: Los Almacenes de Ladrillo Rojo de Yokohama (Yokohama Akarenga Soko) se encuentran en el distrito costero de Shinko, en el barrio de Naka, a poca distancia a pie de Minato Mirai y de la estación de Bashamichi. Ambos edificios abren todos los días de 11:00 a 20:00, y suele haber bastante gente, así que conviene ir a última hora de la mañana en un día de semana si se quiere recorrer las tiendas sin hacer cola. Conviene reservar unos 90 minutos para visitar los dos almacenes, y algo más si hay algún mercado de temporada en la plaza exterior.
 faq:
   - q: ¿Cuál es la estación más cercana a los Almacenes de Ladrillo Rojo?

@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: little-india-little-india-arcade
-srcHash: '3ae795000b3c'
+srcHash: '8d748520febd'
 title: 'Little India Arcade: Guía de viaje (4.3★)'
-description: 'Little India Arcade es un mercado cubierto de pequeñas tiendas en Serangoon Road, en Little India, Singapur, abierto todos los días de 9:00 a 22:00. 4.3★ (2,308 reseñas): opiniones de visitantes, horarios y consejos.'
+description: 'Little India Arcade es un mercado cubierto de pequeñas tiendas en Serangoon Road, en Little India, Singapur, abierto todos los días de 9:00 a 22:00. 4.3★ (2,334 reseñas): opiniones de visitantes, horarios y consejos.'
 quickAnswer: Little India Arcade es un mercado cubierto de pequeñas tiendas en Serangoon Road, en Little India, Singapur, abierto todos los días de 9:00 a 22:00. Conviene verlo como una parada de 30 a 45 minutos para curiosear entre guirnaldas, especias, saris e incienso, más que como una "atracción" en sí misma, y encaja bien dentro de un paseo por el barrio circundante. Es un lugar conocido, no un hallazgo secreto, así que hay que contar con la presencia de otros visitantes, sobre todo los fines de semana.
 faq:
   - q: ¿Dónde está exactamente Little India Arcade y cómo se llega?

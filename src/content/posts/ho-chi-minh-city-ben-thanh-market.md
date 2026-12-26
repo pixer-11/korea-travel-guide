@@ -1,6 +1,10 @@
 ---
 title: 'Ben Thanh Market: Ho Chi Minh City Travel Guide (4.0★)'
-description: Ben Thanh Market sits at the center of District 1 in Ho Chi Minh City, right where Le Loi, Ham Nghi and Tran Hung Dao streets converge, and it's one of the most-reviewed markets in the country, not a quiet find. 4.0★ (86,858 reviews). What visitors say, hours, and tips.
+description: >-
+  Ben Thanh Market sits at the center of District 1 in Ho Chi Minh City, right
+  where Le Loi, Ham Nghi and Tran Hung Dao streets converge, and it's one of the
+  most-reviewed markets in the country, not a quiet find. 4.0★ (90,036 reviews).
+  What visitors say, hours, and tips.
 country: Vietnam
 region: Ho Chi Minh City
 category: hidden-gem
@@ -16,16 +20,17 @@ heroImage:
     x: 50
     'y': 35
 gallery:
-  - url: "https://fastly.4sqi.net/img/general/original/141871670_M2Z0a_XpL6Jax6SSVM9gKRZUHCXN8vUUsWwiZ9zvir4.jpg"
-    credit: "Photo: Foursquare user content (Ben Thanh Market (Chợ Bến Thành))"
-    license: "foursquare"
-    source: "https://foursquare.com/v/4bb0afc2f964a520e6543ce3"
+  - url: >-
+      https://fastly.4sqi.net/img/general/original/141871670_M2Z0a_XpL6Jax6SSVM9gKRZUHCXN8vUUsWwiZ9zvir4.jpg
+    credit: 'Photo: Foursquare user content (Ben Thanh Market (Chợ Bến Thành))'
+    license: foursquare
+    source: 'https://foursquare.com/v/4bb0afc2f964a520e6543ce3'
 place:
   id: ChIJTeYpMT8vdTERMH8sUnkta40
   name: Ben Thanh Market
   address: 'Ben Thanh, Ho Chi Minh, Vietnam'
   rating: 4
-  userRatingsTotal: 86858
+  userRatingsTotal: 90036
   googleMapsUrl: >-
     https://maps.google.com/?cid=10190288580948819760&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -69,7 +74,7 @@ faq:
       either.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-23'
+updatedDate: '2026-12-26'
 ---
 
 The building itself gives it away before you're inside: a squat, French-colonial-era structure with a clock tower over the main southern entrance, facing what locals still call Quach Thi Trang roundabout. Stalls run in tight rows under a corrugated roof, packed so close that two people can barely pass without turning sideways.

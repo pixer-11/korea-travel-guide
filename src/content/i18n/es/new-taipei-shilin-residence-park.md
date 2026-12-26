@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: new-taipei-shilin-residence-park
-srcHash: '873ca0a8a31c'
+srcHash: 'd1ddbfb04906'
 title: 'Parque de la Residencia de Shilin: guía de viaje de Taipéi (4.7★)'
-description: En el distrito de Shilin, en Taipéi, el Parque de la Residencia de Shilin abre todos los días de 8am a 6pm y la entrada a sus jardines es gratuita. Con una valoración de 4.7★ (1,488 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
+description: En el distrito de Shilin, en Taipéi, el Parque de la Residencia de Shilin abre todos los días de 8am a 6pm y la entrada a sus jardines es gratuita. Con una valoración de 4.7★ (1,609 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: El Parque de la Residencia de Shilin (Shilin Residence Park) se encuentra en el distrito de Shilin, en Taipéi. Abre a diario de 8am a 6pm y no se paga por entrar a los jardines. Los momentos más tranquilos son las mañanas entre semana, justo después de la apertura, antes de que lleguen los grupos turísticos y las excursiones escolares. Para recorrer con calma el jardín chino, el occidental y la antigua residencia, conviene reservar entre 45–90 minutos.
 faq:
   - q: ¿Cuánto cuesta la entrada al Parque de la Residencia de Shilin?

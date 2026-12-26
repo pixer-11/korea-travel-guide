@@ -1,6 +1,9 @@
 ---
 title: 'Chiang Rai Night Bazaar: Travel Guide (4.2★)'
-description: Chiang Rai Night Bazaar sits behind the old bus station near Th Prasopsuk, a five-minute walk from most guesthouses in the Wiang district. 4.2★ (15,354 reviews). What visitors say, hours, and tips.
+description: >-
+  Chiang Rai Night Bazaar sits behind the old bus station near Th Prasopsuk, a
+  five-minute walk from most guesthouses in the Wiang district. 4.2★ (15,803
+  reviews). What visitors say, hours, and tips.
 country: Thailand
 region: Chiang Rai
 category: hidden-gem
@@ -21,7 +24,7 @@ place:
   name: Chiang Rai Night Bazaar
   address: 'WR4M+5M2, Wiang, Mueang Chiang Rai District, Chiang Rai 57000, Thailand'
   rating: 4.2
-  userRatingsTotal: 15354
+  userRatingsTotal: 15803
   googleMapsUrl: >-
     https://maps.google.com/?cid=2495050782346488007&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -79,7 +82,7 @@ faq:
       around if you want a good seat.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-23'
+updatedDate: '2026-12-26'
 ---
 
 You come off Th Prasopsuk into a grid of covered stalls lit by strip lighting and hanging bulbs, the kind of layout that fits neatly into an evening between dinner and bed rather than swallowing a whole night. Chiang Rai Night Bazaar is small by regional standards, nothing like the sprawl of Chiang Mai's night markets, and that's the point: you can walk the whole thing twice and still find your way back to the noodle stall you liked.

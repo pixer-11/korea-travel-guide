@@ -21,7 +21,7 @@ place:
   name: Topkapi Palace Museum
   address: 'Cankurtaran, Babı Hümayun Cad No: 1, 34122 Fatih/İstanbul, Türkiye'
   rating: 4.6
-  userRatingsTotal: 123165
+  userRatingsTotal: 123545
   googleMapsUrl: >-
     https://maps.google.com/?cid=1561087999662445312&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -62,18 +62,30 @@ quickAnswer: >-
   three hours to cover the courtyards, treasury, and Harem without rushing.
 faq:
   - q: Do I need separate tickets for the Harem?
-    a: Yes. General admission covers the palace courtyards, Treasury, and Sacred Relics, but the Harem requires an additional ticket purchased at its own entrance near the Second Courtyard. Buy both at once online to save time.
+    a: >-
+      Yes. General admission covers the palace courtyards, Treasury, and Sacred
+      Relics, but the Harem requires an additional ticket purchased at its own
+      entrance near the Second Courtyard. Buy both at once online to save time.
   - q: What's the nearest public transport?
-    a: Sultanahmet or Gülhane station on the T1 tram line, both about a 10-minute walk through Gülhane Park to the palace entrance on Bab-ı Hümayun Caddesi.
+    a: >-
+      Sultanahmet or Gülhane station on the T1 tram line, both about a 10-minute
+      walk through Gülhane Park to the palace entrance on Bab-ı Hümayun Caddesi.
   - q: How long should I plan to spend there?
-    a: At least three hours for the main palace and Treasury; closer to four if you add the Harem, since the complex spans four large courtyards.
+    a: >-
+      At least three hours for the main palace and Treasury; closer to four if
+      you add the Harem, since the complex spans four large courtyards.
   - q: Which day should I avoid?
-    a: The palace is closed on Tuesdays, so plan around that when booking tickets or building an itinerary.
+    a: >-
+      The palace is closed on Tuesdays, so plan around that when booking tickets
+      or building an itinerary.
   - q: Is it walkable from Hagia Sophia and the Blue Mosque?
-    a: Yes, all three sit on the same historic peninsula in Sultanahmet, within a 10-15 minute walk of each other, making a single half-day itinerary easy to arrange.
+    a: >-
+      Yes, all three sit on the same historic peninsula in Sultanahmet, within a
+      10-15 minute walk of each other, making a single half-day itinerary easy
+      to arrange.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-08'
+updatedDate: '2026-12-26'
 ---
 ## Why go
 

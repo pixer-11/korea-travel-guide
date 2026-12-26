@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: bengaluru-bangalore-market
-srcHash: '6b61d95a97f0'
+srcHash: 'e50f2c282ec3'
 title: 'Bangalore Market: Guía de viaje de Bengaluru (4.1★)'
-description: 'Bangalore Market se encuentra en Santhusapet, en pleno corazón de Chickpet, el antiguo barrio mayorista de Bengaluru. 4.1★ (2.220 reseñas): opiniones de los visitantes, horarios y consejos.'
+description: 'Bangalore Market se encuentra en Santhusapet, en pleno corazón de Chickpet, el antiguo barrio mayorista de Bengaluru. 4.1★ (2.224 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: Bangalore Market se encuentra en Santhusapet, en pleno corazón de Chickpet, el antiguo barrio mayorista de Bengaluru. Cierra los domingos y abre de 10:30 a 20:00 la mayoría de los días de la semana, y desde las 11:00 los sábados; los fines de semana el mayor movimiento va de mediodía a las 20:00. Conviene ir un día de semana por la mañana, justo después de la apertura, si se quiere espacio para moverse.
 faq:
   - q: ¿Cómo se llega a Bangalore Market?

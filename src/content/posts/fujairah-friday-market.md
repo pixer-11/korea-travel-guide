@@ -1,6 +1,10 @@
 ---
 title: 'Friday Market: Fujairah Travel Guide (4.3★)'
-description: Friday Market in Fujairah (also called Souq Al Jumʻah) sits along the Al Dhaid road in the mountains between Fujairah and Masafi, and despite the name it runs daily, roughly 7am to midnight on most days and until 1am Thursday through Saturday. 4.3★ (6,191 reviews). What visitors say, hours, and tips.
+description: >-
+  Friday Market in Fujairah (also called Souq Al Jumʻah) sits along the Al Dhaid
+  road in the mountains between Fujairah and Masafi, and despite the name it
+  runs daily, roughly 7am to midnight on most days and until 1am Thursday
+  through Saturday. 4.3★ (6,275 reviews). What visitors say, hours, and tips.
 country: United Arab Emirates
 region: Fujairah
 category: hidden-gem
@@ -26,7 +30,7 @@ place:
   name: Friday Market
   address: شارع الذيد - Souq Al Jumʻah - Fujairah - United Arab Emirates
   rating: 4.3
-  userRatingsTotal: 6191
+  userRatingsTotal: 6275
   googleMapsUrl: >-
     https://maps.google.com/?cid=9935807920237895529&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -78,7 +82,7 @@ faq:
       multiple items from one stall often gets a better combined price.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-23'
+updatedDate: '2026-12-26'
 ---
 
 ## What you're actually walking into

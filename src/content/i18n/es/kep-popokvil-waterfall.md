@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: kep-popokvil-waterfall
-srcHash: '038df634d930'
+srcHash: '1bd6603efd2e'
 title: 'Cascada de Popokvil: guía de viaje de Kampot (4.0★)'
-description: En el Parque Nacional de Bokor, sobre la meseta que domina Kampot, se encuentra la cascada de Popokvil. Con 4.0★ (1,043 reseñas), aquí tiene las opiniones de los visitantes, el horario y consejos prácticos.
+description: En el Parque Nacional de Bokor, sobre la meseta que domina Kampot, se encuentra la cascada de Popokvil. Con 4.0★ (1,091 reseñas), aquí tiene las opiniones de los visitantes, el horario y consejos prácticos.
 quickAnswer: La cascada de Popokvil se encuentra en el Parque Nacional de Bokor, en la meseta que se alza sobre Kampot. Un sendero une sus dos saltos. La época de más afluencia es la estación de lluvias (aproximadamente de mayo a octubre), que es cuando de verdad corre el agua. Conviene ir temprano, porque a media tarde la niebla y la lluvia de montaña ya se han apoderado del parque.
 faq:
   - q: ¿Cómo se llega a la cascada de Popokvil?

@@ -1,9 +1,9 @@
 ---
 lang: zh
 slug: bengaluru-bangalore-market
-srcHash: '6b61d95a97f0'
+srcHash: 'e50f2c282ec3'
 title: 班加罗尔市场：班加罗尔（Bengaluru）旅行指南（4.1★）
-description: 班加罗尔市场位于圣图萨佩特（Santhusapet），坐落在班加罗尔老牌批发商圈奇克佩特（Chickpet）深处。4.1★（2,220条评价）。游客怎么说、营业时间与实用建议，一文看懂。
+description: 班加罗尔市场位于圣图萨佩特（Santhusapet），坐落在班加罗尔老牌批发商圈奇克佩特（Chickpet）深处。4.1★（2,224条评价）。游客怎么说、营业时间与实用建议，一文看懂。
 quickAnswer: 班加罗尔市场位于圣图萨佩特（Santhusapet），坐落在班加罗尔老牌批发商圈奇克佩特（Chickpet）深处。周日休市，工作日大多上午10:30至晚上8:00营业，周六则从上午11点开始，周末正午到晚上8点是人最多的时段。想要清静一点逛，最好选工作日刚开门的早上过去。
 faq:
   - q: 怎么去班加罗尔市场？

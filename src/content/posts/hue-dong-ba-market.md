@@ -1,6 +1,9 @@
 ---
 title: 'Dong Ba Market: Hue Travel Guide (4.2★)'
-description: Dong Ba Market sits on Trần Hưng Đạo along the Perfume River in Hue, a short walk or cyclo ride from the Citadel. 4.2★ (3,542 reviews). What visitors say, hours, and tips.
+description: >-
+  Dong Ba Market sits on Trần Hưng Đạo along the Perfume River in Hue, a short
+  walk or cyclo ride from the Citadel. 4.2★ (3,685 reviews). What visitors say,
+  hours, and tips.
 country: Vietnam
 region: Hue
 category: hidden-gem
@@ -16,16 +19,17 @@ heroImage:
     x: 50
     'y': 30
 gallery:
-  - url: "https://fastly.4sqi.net/img/general/original/5510098_H2vBxpcI72Wc4yvfk0FCrMcV6r2frD2u8nP7hzfdmCw.jpg"
-    credit: "Photo: Foursquare user content (Chợ Đông Ba (Dong Ba Market))"
-    license: "foursquare"
-    source: "https://foursquare.com/v/4dfc513cd22d879302f4fe64"
+  - url: >-
+      https://fastly.4sqi.net/img/general/original/5510098_H2vBxpcI72Wc4yvfk0FCrMcV6r2frD2u8nP7hzfdmCw.jpg
+    credit: 'Photo: Foursquare user content (Chợ Đông Ba (Dong Ba Market))'
+    license: foursquare
+    source: 'https://foursquare.com/v/4dfc513cd22d879302f4fe64'
 place:
   id: ChIJ72zuj9WhQTER79-ldHt0UeQ
   name: Dong Ba Market
   address: '2 Trần Hưng Đạo, Phú Xuân, Huế, Vietnam'
   rating: 4.2
-  userRatingsTotal: 3542
+  userRatingsTotal: 3685
   googleMapsUrl: >-
     https://maps.google.com/?cid=16452058987347959791&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -77,7 +81,7 @@ faq:
       after.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-23'
+updatedDate: '2026-12-26'
 ---
 
 ## What you're walking into

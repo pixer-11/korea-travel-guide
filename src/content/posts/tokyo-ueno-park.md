@@ -1,44 +1,52 @@
 ---
-title: "Ueno Park: Tokyo Travel Guide (4.4★)"
-description: Ueno Park in Taito City, Tokyo, is open daily from 5am to 11pm and holds the city's densest cluster of museums, a zoo, and a lake with boat rentals inside a single green space. 4.4★ (34,828 reviews). What visitors say, hours, and tips.
-country: "Japan"
-region: "Tokyo"
-category: "attraction"
-pubDate: "2026-09-22T00:44:16.889Z"
+title: 'Ueno Park: Tokyo Travel Guide (4.4★)'
+description: >-
+  Ueno Park in Taito City, Tokyo, is open daily from 5am to 11pm and holds the
+  city's densest cluster of museums, a zoo, and a lake with boat rentals inside
+  a single green space. 4.4★ (35,708 reviews). What visitors say, hours, and
+  tips.
+country: Japan
+region: Tokyo
+category: attraction
+pubDate: '2026-09-22T00:44:16.889Z'
 heroImage:
-  url: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Ueno_park.jpg/1920px-Ueno_park.jpg"
-  credit: "Photo: Bernard Gagnon / Wikimedia Commons (CC BY-SA 3.0)"
-  license: "wikimedia"
-  source: "https://commons.wikimedia.org/wiki/File:Ueno_park.jpg"
+  url: >-
+    https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Ueno_park.jpg/1920px-Ueno_park.jpg
+  credit: 'Photo: Bernard Gagnon / Wikimedia Commons (CC BY-SA 3.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Ueno_park.jpg'
   focus:
     x: 50
-    y: 30
+    'y': 30
 gallery:
-  - url: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Hanami_Matsuri_picknick_in_Ueno_park%2C_Tokyo_Japan.jpg/3840px-Hanami_Matsuri_picknick_in_Ueno_park%2C_Tokyo_Japan.jpg"
-    credit: "Photo: EllieBellie25 / Wikimedia Commons (CC BY-SA 4.0)"
-    license: "wikimedia"
-    source: "https://commons.wikimedia.org/wiki/File:Hanami_Matsuri_picknick_in_Ueno_park,_Tokyo_Japan.jpg"
+  - url: >-
+      https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Hanami_Matsuri_picknick_in_Ueno_park%2C_Tokyo_Japan.jpg/3840px-Hanami_Matsuri_picknick_in_Ueno_park%2C_Tokyo_Japan.jpg
+    credit: 'Photo: EllieBellie25 / Wikimedia Commons (CC BY-SA 4.0)'
+    license: wikimedia
+    source: >-
+      https://commons.wikimedia.org/wiki/File:Hanami_Matsuri_picknick_in_Ueno_park,_Tokyo_Japan.jpg
 place:
-  id: "ChIJw2qQRZuOGGARWmROEiM2y7E"
-  name: "Ueno Park"
-  address: "4 Uenokoen, Taito City, Tokyo 110-0007, Japan"
+  id: ChIJw2qQRZuOGGARWmROEiM2y7E
+  name: Ueno Park
+  address: '4 Uenokoen, Taito City, Tokyo 110-0007, Japan'
   rating: 4.4
-  userRatingsTotal: 34828
-  googleMapsUrl: "https://maps.google.com/?cid=12811393089244390490&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  userRatingsTotal: 35708
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=12811393089244390490&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 35.7147557
   lng: 139.7734312
-  phone: "+81 3-3828-5644"
+  phone: +81 3-3828-5644
   openingHours:
-    - "Monday: 5:00 AM – 11:00 PM"
-    - "Tuesday: 5:00 AM – 11:00 PM"
-    - "Wednesday: 5:00 AM – 11:00 PM"
-    - "Thursday: 5:00 AM – 11:00 PM"
-    - "Friday: 5:00 AM – 11:00 PM"
-    - "Saturday: 5:00 AM – 11:00 PM"
-    - "Sunday: 5:00 AM – 11:00 PM"
+    - 'Monday: 5:00 AM – 11:00 PM'
+    - 'Tuesday: 5:00 AM – 11:00 PM'
+    - 'Wednesday: 5:00 AM – 11:00 PM'
+    - 'Thursday: 5:00 AM – 11:00 PM'
+    - 'Friday: 5:00 AM – 11:00 PM'
+    - 'Saturday: 5:00 AM – 11:00 PM'
+    - 'Sunday: 5:00 AM – 11:00 PM'
   busyness:
-    updated: 2026-09-22
+    updated: 2026-09-22T00:00:00.000Z
     weekdayQuiet:
       - 7
       - 8
@@ -65,27 +73,56 @@ place:
       - 15
       - 16
       - 17
-    venueId: "ven_453779324d69454f526d57524147474f755a52517132774a496843"
+    venueId: ven_453779324d69454f526d57524147474f755a52517132774a496843
 tags:
-  - "tokyo"
-  - "Ueno Park"
-quickAnswer: 'Ueno Park in Taito City, Tokyo, is open daily from 5am to 11pm and holds the city''s densest cluster of museums, a zoo, and a lake with boat rentals inside a single green space. The calmest hours are early morning through the 7am hour on both weekdays and weekends; weekend crowds thicken between 10am and 6pm, especially under the cherry trees in late March and early April. Budget half a day if you''re combining the park with even one museum, a full day if you want the zoo too. Ueno Zoo no longer has giant pandas: the last two left for China on 27 January 2026.'
+  - tokyo
+  - Ueno Park
+quickAnswer: >-
+  Ueno Park in Taito City, Tokyo, is open daily from 5am to 11pm and holds the
+  city's densest cluster of museums, a zoo, and a lake with boat rentals inside
+  a single green space. The calmest hours are early morning through the 7am hour
+  on both weekdays and weekends; weekend crowds thicken between 10am and 6pm,
+  especially under the cherry trees in late March and early April. Budget half a
+  day if you're combining the park with even one museum, a full day if you want
+  the zoo too. Ueno Zoo no longer has giant pandas: the last two left for China
+  on 27 January 2026.
 faq:
   - q: What's the quietest time to visit Ueno Park?
-    a: Early morning works best on both weekdays and weekends, roughly from opening at 5am through the 7am hour, before the weekend crowd builds toward its 10am–6pm peak.
+    a: >-
+      Early morning works best on both weekdays and weekends, roughly from
+      opening at 5am through the 7am hour, before the weekend crowd builds
+      toward its 10am–6pm peak.
   - q: How do I get to Ueno Park from Ueno Station?
-    a: Take the Park Exit (Kōen-guchi) from Ueno Station, served by the JR Yamanote Line and the Tokyo Metro Ginza and Hibiya lines; the park entrance is a couple of minutes' walk from the exit.
+    a: >-
+      Take the Park Exit (Kōen-guchi) from Ueno Station, served by the JR
+      Yamanote Line and the Tokyo Metro Ginza and Hibiya lines; the park
+      entrance is a couple of minutes' walk from the exit.
   - q: How long should I spend at Ueno Park?
-    a: Plan on three to four hours to walk the park, pond, and museum exteriors. Add a museum visit or the zoo and it easily becomes a half-day or full-day outing.
+    a: >-
+      Plan on three to four hours to walk the park, pond, and museum exteriors.
+      Add a museum visit or the zoo and it easily becomes a half-day or full-day
+      outing.
   - q: When is cherry blossom season at Ueno Park?
-    a: Typically late March into early April, when the main boulevard's cherry trees bloom. This is the park's busiest and most photographed stretch of the year.
+    a: >-
+      Typically late March into early April, when the main boulevard's cherry
+      trees bloom. This is the park's busiest and most photographed stretch of
+      the year.
   - q: Are there still giant pandas at Ueno Zoo?
-    a: 'No. The last two, Xiao Xiao and Lei Lei, left for China on 27 January 2026. You can still see Sumatran tigers, gorillas, elephants, polar bears, giraffes, shoebills and red pandas. The zoo opens at 9:30am, with last entry at 4pm, and closes on Mondays and from 29 December to 1 January. It fits into one day with a museum: do the zoo first, because some animals can no longer be seen after about 3pm.'
+    a: >-
+      No. The last two, Xiao Xiao and Lei Lei, left for China on 27 January
+      2026. You can still see Sumatran tigers, gorillas, elephants, polar bears,
+      giraffes, shoebills and red pandas. The zoo opens at 9:30am, with last
+      entry at 4pm, and closes on Mondays and from 29 December to 1 January. It
+      fits into one day with a museum: do the zoo first, because some animals
+      can no longer be seen after about 3pm.
   - q: What's near Ueno Park worth combining with a visit?
-    a: Ameyoko market sits just outside the park's south exit toward Ueno Station, a street of food stalls, dried seafood shops, and cheap retail worth an hour or two.
+    a: >-
+      Ameyoko market sits just outside the park's south exit toward Ueno
+      Station, a street of food stalls, dried seafood shops, and cheap retail
+      worth an hour or two.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-26'
 ---
 
 Ueno Park sits directly above Ueno Station, which means most visitors arrive by accident on their way to somewhere else and end up staying for hours. The park spreads across a former Kan'ei-ji temple estate, and that history is still visible in the scattered pagodas, stone lanterns, and shrine gates tucked between the museum buildings. At 4.4 stars from close to 35,000 reviews, it's one of the most reviewed green spaces in the country, and on any given Saturday it feels like it.

@@ -1,45 +1,52 @@
 ---
-title: "Shinjuku Golden-Gai: Tokyo Travel Guide (4.3★)"
-description: Shinjuku Golden-Gai is the maze of six narrow alleys packed with roughly 200 tiny bars just northeast of Kabukicho in Tokyo's Shinjuku district. 4.3★ (13,104 reviews). What visitors say, hours, and tips.
-country: "Japan"
-region: "Tokyo"
-category: "hidden-gem"
-pubDate: "2026-09-22T00:42:52.187Z"
+title: 'Shinjuku Golden-Gai: Tokyo Travel Guide (4.3★)'
+description: >-
+  Shinjuku Golden-Gai is the maze of six narrow alleys packed with roughly 200
+  tiny bars just northeast of Kabukicho in Tokyo's Shinjuku district. 4.3★
+  (13,447 reviews). What visitors say, hours, and tips.
+country: Japan
+region: Tokyo
+category: hidden-gem
+pubDate: '2026-09-22T00:42:52.187Z'
 heroImage:
-  url: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/2024-10-20_Shinjuku_Golden_Gai_at_night.jpg/3840px-2024-10-20_Shinjuku_Golden_Gai_at_night.jpg"
-  credit: "Photo: Alexkom000 / Wikimedia Commons (CC BY 4.0)"
-  license: "wikimedia"
-  source: "https://commons.wikimedia.org/wiki/File:2024-10-20_Shinjuku_Golden_Gai_at_night.jpg"
-  via: "act"
+  url: >-
+    https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/2024-10-20_Shinjuku_Golden_Gai_at_night.jpg/3840px-2024-10-20_Shinjuku_Golden_Gai_at_night.jpg
+  credit: 'Photo: Alexkom000 / Wikimedia Commons (CC BY 4.0)'
+  license: wikimedia
+  source: >-
+    https://commons.wikimedia.org/wiki/File:2024-10-20_Shinjuku_Golden_Gai_at_night.jpg
+  via: act
   focus:
     x: 50
-    y: 40
+    'y': 40
 gallery:
-  - url: "https://fastly.4sqi.net/img/general/original/78732565_PV1bU99cvSikmD_PZ8j5qJ36vvwX8viBwAVihBxKpEY.jpg"
-    credit: "Photo: Foursquare user content (Shinjuku Golden-gai (新宿ゴールデン街))"
-    license: "foursquare"
-    source: "https://foursquare.com/v/4beac2d861aca593f61c8400"
+  - url: >-
+      https://fastly.4sqi.net/img/general/original/78732565_PV1bU99cvSikmD_PZ8j5qJ36vvwX8viBwAVihBxKpEY.jpg
+    credit: 'Photo: Foursquare user content (Shinjuku Golden-gai (新宿ゴールデン街))'
+    license: foursquare
+    source: 'https://foursquare.com/v/4beac2d861aca593f61c8400'
 place:
-  id: "ChIJr7mGZdmMGGARjxoMFeHApXE"
-  name: "Shinjuku Golden-Gai"
-  address: "Japan, 〒160-0021 Tokyo, Shinjuku City, Kabukichō, 1-chōme−1−６ あかるい花園 五番街"
+  id: ChIJr7mGZdmMGGARjxoMFeHApXE
+  name: Shinjuku Golden-Gai
+  address: 'Japan, 〒160-0021 Tokyo, Shinjuku City, Kabukichō, 1-chōme−1−６ あかるい花園 五番街'
   rating: 4.3
-  userRatingsTotal: 13104
-  googleMapsUrl: "https://maps.google.com/?cid=8189163570396404367&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  userRatingsTotal: 13447
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=8189163570396404367&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 35.6941118
   lng: 139.70476109999998
-  phone: "+81 3-3209-6418"
+  phone: +81 3-3209-6418
   openingHours:
-    - "Monday: Open 24 hours"
-    - "Tuesday: Open 24 hours"
-    - "Wednesday: Open 24 hours"
-    - "Thursday: Open 24 hours"
-    - "Friday: Open 24 hours"
-    - "Saturday: Open 24 hours"
-    - "Sunday: Open 24 hours"
+    - 'Monday: Open 24 hours'
+    - 'Tuesday: Open 24 hours'
+    - 'Wednesday: Open 24 hours'
+    - 'Thursday: Open 24 hours'
+    - 'Friday: Open 24 hours'
+    - 'Saturday: Open 24 hours'
+    - 'Sunday: Open 24 hours'
   busyness:
-    updated: 2026-09-22
+    updated: 2026-09-22T00:00:00.000Z
     weekdayQuiet:
       - 7
       - 8
@@ -65,24 +72,46 @@ place:
       - 20
       - 21
       - 22
-    venueId: "ven_455870414865464d6f786a524147474d6d645a476d37724a496843"
+    venueId: ven_455870414865464d6f786a524147474d6d645a476d37724a496843
 tags:
-  - "tokyo"
-  - "old quarter"
-quickAnswer: "Shinjuku Golden-Gai is the maze of six narrow alleys packed with roughly 200 tiny bars just northeast of Kabukicho in Tokyo's Shinjuku district. It's open around the clock, but the bars themselves keep their own hours, mostly evening into the small hours, and the district is calmest on weekdays between 7am and 3pm. Go after 11pm on a weekend and you'll be shoulder to shoulder in a corridor barely wide enough for two people."
+  - tokyo
+  - old quarter
+quickAnswer: >-
+  Shinjuku Golden-Gai is the maze of six narrow alleys packed with roughly 200
+  tiny bars just northeast of Kabukicho in Tokyo's Shinjuku district. It's open
+  around the clock, but the bars themselves keep their own hours, mostly evening
+  into the small hours, and the district is calmest on weekdays between 7am and
+  3pm. Go after 11pm on a weekend and you'll be shoulder to shoulder in a
+  corridor barely wide enough for two people.
 faq:
-  - q: "How do I get to Shinjuku Golden-Gai?"
-    a: "Walk from Shinjuku Station's east exit toward Kabukicho, or use Seibu Shinjuku Station, which is even closer. The alleys sit at the northeast edge of Kabukicho, near Hanazono Shrine."
-  - q: "When is Golden-Gai least crowded?"
-    a: "Weekdays between 7am and 3pm, or weekend mornings before 2pm, are quietest since most bars haven't opened yet. Avoid weekend evenings between 7pm and 11pm, when the alleys are at their busiest."
-  - q: "Do I need to speak Japanese to get into a bar?"
-    a: "Not always. Some bars post English signs welcoming visitors; if there's no English signage at the door, it's often a sign the owner isn't expecting non-Japanese-speaking walk-ins that night."
-  - q: "How long should I spend at Golden-Gai?"
-    a: "An hour or two is enough to walk the six alleys and settle into one bar. Most visitors pick a single spot for the evening rather than hopping between bars, since seating is limited to a handful of stools each."
-  - q: "What's nearby if Golden-Gai is full?"
-    a: "Omoide Yokocho, another postwar alley cluster known for yakitori, is on the opposite side of Shinjuku Station. Hanazono Shrine is a short walk east of Golden-Gai."
+  - q: How do I get to Shinjuku Golden-Gai?
+    a: >-
+      Walk from Shinjuku Station's east exit toward Kabukicho, or use Seibu
+      Shinjuku Station, which is even closer. The alleys sit at the northeast
+      edge of Kabukicho, near Hanazono Shrine.
+  - q: When is Golden-Gai least crowded?
+    a: >-
+      Weekdays between 7am and 3pm, or weekend mornings before 2pm, are quietest
+      since most bars haven't opened yet. Avoid weekend evenings between 7pm and
+      11pm, when the alleys are at their busiest.
+  - q: Do I need to speak Japanese to get into a bar?
+    a: >-
+      Not always. Some bars post English signs welcoming visitors; if there's no
+      English signage at the door, it's often a sign the owner isn't expecting
+      non-Japanese-speaking walk-ins that night.
+  - q: How long should I spend at Golden-Gai?
+    a: >-
+      An hour or two is enough to walk the six alleys and settle into one bar.
+      Most visitors pick a single spot for the evening rather than hopping
+      between bars, since seating is limited to a handful of stools each.
+  - q: What's nearby if Golden-Gai is full?
+    a: >-
+      Omoide Yokocho, another postwar alley cluster known for yakitori, is on
+      the opposite side of Shinjuku Station. Hanazono Shrine is a short walk
+      east of Golden-Gai.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-26'
 ---
 
 Six alleys, maybe two hundred bars, most of them fitting five or six people if everyone breathes in. That's Golden-Gai in one sentence, and it's the reason the district feels like nowhere else in Shinjuku.
