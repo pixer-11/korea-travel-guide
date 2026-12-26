@@ -15,15 +15,13 @@ eventOffers:
   url: https://wcc2026.fide.com
 eventFactsAsked: true
 heroImage:
-  url: https://upload.wikimedia.org/wikipedia/commons/9/9a/FIDE_World_FR_Chess_Championship_2019_-_Wesley_So.jpg
-  credit: 'Photo: Lennart Ootes / Wikimedia Commons (CC BY-SA 4.0)'
+  url: https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Botanical_Garden%2C_Batumi_kz02.jpg/3840px-Botanical_Garden%2C_Batumi_kz02.jpg
+  credit: 'Photo: Krzysztof Ziarnek, Kenraiz / Wikimedia Commons (CC BY-SA 4.0)'
   license: wikimedia
-  source: https://commons.wikimedia.org/wiki/File:FIDE_World_FR_Chess_Championship_2019_-_Wesley_So.jpg
+  source: https://commons.wikimedia.org/wiki/File:Botanical_Garden,_Batumi_kz02.jpg
   focus:
-    x: 29
-    'y': 26
-    top: 0
-    bottom: 52
+    x: 60
+    'y': 40
 gallery: []
 tags:
   - batumi

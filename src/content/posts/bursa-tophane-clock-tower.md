@@ -16,11 +16,10 @@ gallery: []
 place:
   id: ChIJNwvkyuI9yhQRmORbmMWi9ps
   name: Tophane Clock Tower
-  address: 'Tophane Park, Osmangazi, Yiğitler Cd., 16040 Osmangazi̇/Bursa, Türkiye'
+  address: Tophane Park, Osmangazi, Yiğitler Cd., 16040 Osmangazi/Bursa, Türkiye
   rating: 4.7
   userRatingsTotal: 27128
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=11238348889698067608&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=11238348889698067608&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 40.187534899999996
   lng: 29.057522

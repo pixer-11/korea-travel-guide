@@ -22,11 +22,10 @@ gallery:
 place:
   id: ChIJG4meHgAWyhQRk8hSEmB43XU
   name: Muradiye Complex
-  address: 'Muradiye, Prf. Dr. Halil İnalcık Sk., 16050 Osmangazi̇/Bursa, Türkiye'
+  address: Muradiye, Prf. Dr. Halil İnalcık Sk., 16050 Osmangazi/Bursa, Türkiye
   rating: 4.9
   userRatingsTotal: 3920
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=8493076826310232211&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=8493076826310232211&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 40.190643699999995
   lng: 29.045938799999995
