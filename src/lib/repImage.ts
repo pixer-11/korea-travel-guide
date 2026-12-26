@@ -136,6 +136,16 @@ export function placeCoverUrl(kind: 'country' | 'city', name: string, own: HeroP
 const nameOf = (p: HeroPost) => `${p.data.place?.name ?? ''} ${p.data.title ?? ''}`;
 const SOMBRE = /genocide|war remnants|war memorial|killing fields|massacre|concentration camp|holocaust|atomic bomb|peace memorial|hellfire pass|jallianwala|tuol sleng|prison history|ground zero|september 11|9\/11/i;
 
+// Photos looked at one by one (2026-12-26) that do not say which country they are
+// from at the size of a stamp: a market roof from the air, an aquarium in the dark,
+// a relief close up. Guide -> name of the photo it had that day; once the guide has
+// another photo it is back in the rotation.
+const SET_ASIDE: Record<string, string> = (() => {
+  try { return JSON.parse(readFileSync(join(process.cwd(), 'data', 'rotation-skip.json'), 'utf8')); }
+  catch { return {}; }
+})();
+const isSetAside = (p: HeroPost) => !!p.id && SET_ASIDE[p.id] === wallName(p.data.heroImage!.url!);
+
 export function repHeroPool(posts: HeroPost[], n = 8): string[] {
   const usable = posts.filter(
     (p) =>
@@ -143,7 +153,8 @@ export function repHeroPool(posts: HeroPost[], n = 8): string[] {
       p.data.category !== 'event' &&
       p.data.heroImage?.url &&
       !p.data.heroImage.url.includes('placeholder') &&
-      !isPanorama(p.data.heroImage.url)
+      !isPanorama(p.data.heroImage.url) &&
+      !isSetAside(p)
   );
   const sights = usable.filter((p) => (CAT_RANK[p.data.category] ?? 5) <= 1);
   const base = sights.length >= 2 ? sights : usable;
@@ -167,9 +178,10 @@ import { join } from 'node:path';
 import { wikimediaThumb } from './wikimediaThumb.mjs';
 
 const WALL_DIR = join(process.cwd(), 'public', 'wall');
+const wallName = (url: string) => createHash('sha1').update(url).digest('hex').slice(0, 16);
 
 export function tileSize(url: string): string {
-  const name = `${createHash('sha1').update(url).digest('hex').slice(0, 16)}.webp`;
+  const name = `${wallName(url)}.webp`;
   if (existsSync(join(WALL_DIR, name))) return `/wall/${name}`;
   // 960 is on Wikimedia's served ladder, so this one was legal by luck. Routed
   // through the helper anyway: an off-ladder width here would blank every tile

@@ -2,6 +2,8 @@
 // when-to-go index.  node --test src/lib/repImage-pool.test.mjs
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import { createHash } from 'node:crypto';
+import { readFileSync } from 'node:fs';
 import { repHeroPool } from './repImage.ts';
 
 const post = (category, url, name = 'Somewhere') => ({ data: { category, heroImage: { url }, place: { name } } });
@@ -15,6 +17,17 @@ test('sights only, no events or placeholders, in the caller order', () => {
     post('attraction', 'https://x/placeholder-1.jpg'),
   ]);
   assert.deepEqual(pool, ['https://x/palace.jpg', 'https://x/alley.jpg']);
+});
+
+test('a photo that was looked at and set aside stays out until the guide gets another one', () => {
+  const [id, name] = Object.entries(JSON.parse(readFileSync('data/rotation-skip.json', 'utf8')))[0];
+  const guide = readFileSync(`src/content/posts/${id}.md`, 'utf8');
+  const urls = [...guide.matchAll(/https:\/\/[^\s"'>]+/g)].map((m) => m[0]);
+  const judged = urls.find((u) => createHash('sha1').update(u).digest('hex').slice(0, 16) === name);
+  const other = post('attraction', 'https://x/palace.jpg');
+  // Once every guide on the list has a new photo the list itself is history.
+  if (judged) assert.deepEqual(repHeroPool([{ id, ...post('attraction', judged) }, other]), ['https://x/palace.jpg']);
+  assert.deepEqual(repHeroPool([{ id, ...post('attraction', 'https://x/new.jpg') }, other]), ['https://x/new.jpg', 'https://x/palace.jpg']);
 });
 
 test('with fewer than two sights, cafés and food may fill the rotation', () => {

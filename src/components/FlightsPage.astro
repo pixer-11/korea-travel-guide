@@ -690,18 +690,18 @@ const jsonLd = {
   .fl-chip-city { font-weight: 700; }
   .fl-chip-city small { color: var(--muted); font-weight: 500; font-size: 0.8125rem; }
   .fl-chip-country { color: var(--muted); font-size: 0.82rem; }
-  .fl-pill { justify-self: start; font-size: 0.8125rem; font-weight: 600; padding: 0.12rem 0.5rem; border-radius: var(--r-pill); border: 1px solid; margin-top: 0.2rem; }
+  .fl-pill { justify-self: start; font-size: 0.8125rem; font-weight: 600; padding: 0.12rem 0.5rem; border-radius: var(--r-pill); margin-top: 0.2rem; }
 
   .fl-months { margin-top: 1.1rem; padding: 1.1rem 1.2rem; border-radius: var(--r-lg); background: var(--surface-2); border: 1px solid var(--line-soft); }
   .fl-pick { margin: 0; color: var(--muted); }
   .fl-year h3 { margin: 0 0 0.75rem; font-size: 1.1rem; }
   .fl-strip { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 0.3rem; }
-  .fl-strip a { display: flex; align-items: flex-end; justify-content: center; height: 3.4rem; border-radius: var(--r-sm); border: 1px solid;
+  .fl-strip a { display: flex; align-items: flex-end; justify-content: center; height: 3.4rem; border-radius: var(--r-sm);
     text-decoration: none; font-size: 0.8125rem; font-weight: 600; padding-bottom: 0.3rem; }
   .fl-strip a.is-now { outline: 2px solid var(--ink); outline-offset: 2px; }
   .fl-legend { list-style: none; padding: 0; margin: 0.7rem 0 0; display: flex; flex-wrap: wrap; gap: 0.4rem 1rem; font-size: 0.8125rem; color: var(--ink-soft); }
   .fl-legend li { display: flex; align-items: center; gap: 0.35rem; }
-  .sw { width: 0.8rem; height: 0.8rem; border-radius: 999px; border: 1px solid; display: inline-block; }
+  .sw { width: 0.8rem; height: 0.8rem; border-radius: 4px; display: inline-block; }
   .fl-basis { margin: 0.6rem 0 0; font-size: 0.8125rem; color: var(--muted); }
   .fl-best { margin: 0.4rem 0 0; font-size: 0.9rem; }
   .fl-all { display: inline-block; margin-top: 0.6rem; font-weight: 600; }
@@ -724,18 +724,7 @@ const jsonLd = {
   .fl-faq summary { cursor: pointer; font-weight: 600; }
   .fl-faq p { margin: 0.55rem 0 0; color: var(--ink-soft); font-size: 0.92rem; line-height: 1.6; }
 
-  /* Same four colours as the when-to-go pages (WhenToGoCountry.astro) —
-     one scale across the site, not a fourth set of greens. */
-  .b-good  { background: #8fa06a; color: #1d2812; border-color: #7c8d59; }
-  .b-fine  { background: #dfe8ce; color: #45573a; border-color: #c8d5b4; }
-  .b-fair  { background: #efab80; color: #63300f; border-color: #dd9366; }
-  .b-harsh { background: #7b451d; color: #f6e7d7; border-color: #663810; }
-  @media (prefers-color-scheme: dark) {
-    .b-good  { background: #5f7340; color: #f0f6e2; border-color: #85995b; }
-    .b-fine  { background: #3f4a35; color: #d3e0c1; border-color: #526043; }
-    .b-fair  { background: #b4763f; color: #2a1608; border-color: #c78d56; }
-    .b-harsh { background: #8c3f16; color: #ffe6d5; border-color: #a5522a; }
-  }
+  /* .b-good … .b-harsh: the one scale in global.css. */
 
   @media (max-width: 900px) {
     .fl-hero-grid, .fl-faq-grid { grid-template-columns: 1fr; }

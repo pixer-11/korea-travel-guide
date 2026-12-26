@@ -17,10 +17,10 @@ import { buildToday } from '../lib/buildDay.mjs';
 // a crawler can reach every one of the 204 from, and to let a reader who knows
 // only "somewhere in March" start from the month instead of the country.
 //
-// Until 2026-09-11 it did only the first half of that: 240 identical grey chips,
-// the lowest information density on the site on the page that carries its one
-// real differentiator. Every chip now carries the month's average daytime high
-// and a colour, so the shape of a country's year is readable without clicking.
+// Until 2026-09-11 it did only the first half of that: 240 identical grey chips.
+// Every month then got its average daytime high and a colour. Since 2026-12-26 it
+// does the second half too: the month names stand once, on top, and pressing one
+// brings the places that are good in it to the top of the list.
 //
 // The colour is RELATIVE, and the legend says so. Ranking months against an
 // absolute comfort band collapses in the tropics — Bangkok and Siem Reap are
@@ -50,6 +50,11 @@ const monthName = (m: number) =>
   new Intl.DateTimeFormat(localeCodes[lang], { month: 'long' }).format(new Date(Date.UTC(2026, m - 1, 1)));
 const monthShort = (m: number) =>
   new Intl.DateTimeFormat(localeCodes[lang], { month: 'short' }).format(new Date(Date.UTC(2026, m - 1, 1)));
+// "April" and "abril" in a sentence, "4월" and "4月" in the languages that count their months.
+const counts = lang !== 'en' && lang !== 'es';
+const monthSay = (m: number) => (counts ? monthShort(m) : monthName(m));
+// The heading of a column, split so that a phone can keep the first part alone: 4|월, A|pr.
+const monthMark = (m: number) => { const s = monthShort(m); return counts ? [String(m), s.slice(String(m).length)] : [s[0].toUpperCase(), s.slice(1)]; };
 
 const title = t('wtg.indexTitle');
 const dek = t('wtg.indexDek');
@@ -85,6 +90,9 @@ const rows = countries.map((c, i) => {
     best,
   };
 });
+
+// What the line over the list says once a month is picked.
+const says = MONTHS.map((m: number) => one(fill('wtg.idxSayMonth', { n: rows.filter((r) => r.byMonth.get(m)?.band === 'good').length, month: monthSay(m) }), lang));
 
 // Which services measured these, read off the data: Taiwan has its own.
 const source = climateSources(countries.map((c) => c.climateSource), lang);
@@ -124,8 +132,7 @@ const jsonLd = {
   <article class="wtgi">
     <header class="wtgi-head">
       <h1><HeadlineText text={title} lang={lang} /></h1>
-      <p class="dek">{dek}</p>
-      <p class="how">{t('wtg.idxHow')}</p>
+      <p class="dek">{t('wtg.idxLead')}</p>
       <ul class="legend">
         {LEGEND.map((l) => (
           <li><span class={`sw b-${l.band}`} aria-hidden="true"></span>{l.label}</li>
@@ -133,141 +140,258 @@ const jsonLd = {
       </ul>
     </header>
 
-    {rows.map((c) => (
-      <section class="wtgi-row">
-        <div class="who">
-          {c.photo
-            ? <img class="wtgi-photo" src={c.photo} alt="" width="96" height="64" loading="lazy" decoding="async" />
-            : <span class="wtgi-photo no-photo" aria-hidden="true"></span>}
-          <div class="who-text">
-          <h2>{localizePlace(c.country, lang)}</h2>
-          <p class="meta">
-            {c.climateCity && <span>{fill('wtg.idxBasis', { city: localizePlace(c.climateCity, lang) })}</span>}
-            {c.climateCity && c.venues > 0 && <span class="sep" aria-hidden="true">·</span>}
-            {c.venues > 0 && <span>{one(fill('wtg.idxGuides', { n: c.venues }), lang)}</span>}
-          </p>
-          </div>
+    <div class="wtgi-table" data-wtgi data-say={JSON.stringify(says)}>
+      <div class="wtgi-bar">
+        <div class="wtgi-say">
+          <p class="wtgi-count" aria-live="polite">{one(fill('wtg.idxAll', { n: rows.length }), lang)}</p>
+          <p>{t('wtg.idxNote')}</p>
         </div>
+        <div class="wtgi-ruler" role="group" aria-label={t('wtg.idxRuler')}>
+          <span class="wtgi-knob" aria-hidden="true"></span>
+          {MONTHS.map((m) => (
+            <button type="button" aria-pressed="false" aria-label={monthSay(m)} style={`grid-column:${m}`}>{monthMark(m)[0]}<i class:list={{ unit: counts }}>{monthMark(m)[1]}</i></button>
+          ))}
+        </div>
+        <span class="wtgi-best-h" aria-hidden="true">{t('wtg.idxBest')}</span>
+      </div>
 
-        <ul class="months">
-          {MONTHS.map((m) => {
-            const x = c.byMonth.get(m);
-            return (
-              <li>
-                <a
-                  href={path(c.slug, m)}
-                  class={`chip b-${x?.band ?? 'none'}`}
-                  title={`${localizePlace(c.country, lang)} · ${monthName(m)}${x && verdictOf(x.band) ? ` · ${verdictOf(x.band)}` : ''}`}
-                >
-                  <span class="mo">{monthShort(m)}</span>
-                  {x && <span class="hi">{x.hi}°</span>}
-                  {x && verdictOf(x.band) && <span class="sr-only">{verdictOf(x.band)}</span>}
-                </a>
-              </li>
-            );
-          })}
-        </ul>
+      <div class="wtgi-rows">
+        {rows.map((c) => (
+          <section class="wtgi-row" data-grades={MONTHS.map((m) => c.byMonth.get(m)?.band ?? 'none').join(' ')} data-scores={MONTHS.map((m) => (c.byMonth.get(m)?.score ?? 99).toFixed(3)).join(' ')}>
+            <a class="who" href={localizePath(`/tools/when-to-go/${c.slug}`, lang)}>
+              {c.photo
+                ? <img class="wtgi-photo" src={c.photo} alt="" width="72" height="52" loading="lazy" decoding="async" />
+                : <span class="wtgi-photo" aria-hidden="true"></span>}
+              <span class="who-text">
+                <h2>{localizePlace(c.country, lang)}</h2>
+                {c.climateCity && <span class="meta">{fill('wtg.idxBasis', { city: localizePlace(c.climateCity, lang) })}</span>}
+              </span>
+            </a>
 
-        {c.best && (
-          <p class="best">
-            <span class="best-k">{t('wtg.idxBest')}</span>
-            <a href={path(c.slug, c.best.m)}>{monthShort(c.best.m)}</a>
-          </p>
-        )}
-      </section>
-    ))}
+            <ul class="months">
+              {MONTHS.map((m) => {
+                const x = c.byMonth.get(m);
+                const band = x?.band ?? 'none';
+                const says = [monthSay(m), x && verdictOf(x.band)].filter(Boolean).join(', ');
+                return (
+                  <li class:list={[c.byMonth.get(m - 1)?.band !== band && 'first', c.byMonth.get(m + 1)?.band !== band && 'last']}>
+                    <a href={path(c.slug, m)} class:list={['chip', `b-${band}`, x && x.hi < -9 && 'long']} title={`${localizePlace(c.country, lang)} · ${says.replace(', ', ' · ')}`}>
+                      <span class="sr-only">{says} </span>{x && <>{String(x.hi).replace('-', '−')}<i>°</i></>}
+                    </a>
+                  </li>
+                );
+              })}
+            </ul>
 
+            {c.best && (
+              <p class="best">
+                <span class="best-k">{t('wtg.idxBest')}</span>{' '}
+                <a href={path(c.slug, c.best.m)}>{monthShort(c.best.m)}</a>
+              </p>
+            )}
+          </section>
+        ))}
+      </div>
+    </div>
+
+    <details class="how">
+      <summary>{t('wtg.idxHowT')}</summary>
+      <p>{t('wtg.idxHow')}</p>
+    </details>
     <p class="disclosure">{fill('wtg.idxSource', { source })}</p>
   </article>
 
   <Newsletter lang={lang} />
 </BaseLayout>
 
+<script>
+  // Pressing a month brings the places that are good in it to the top. Inside a grade
+  // they stand in the order of the score the grades come from (monthComfort), so the
+  // list is never our taste. #4 in the address is April: a reader who comes back from
+  // a month page, or is sent the link, finds the same list.
+  const table = document.querySelector<HTMLElement>('[data-wtgi]');
+  if (table) {
+    const RANK: Record<string, number> = { good: 0, fine: 1, fair: 2, harsh: 3, none: 4 };
+    const list = table.querySelector<HTMLElement>('.wtgi-rows')!;
+    const say = table.querySelector<HTMLElement>('.wtgi-count')!;
+    const ruler = table.querySelector<HTMLElement>('.wtgi-ruler')!;
+    const knob = ruler.querySelector<HTMLElement>('.wtgi-knob')!;
+    const buttons = [...ruler.querySelectorAll('button')];
+    const all = say.textContent!;
+    const says: string[] = JSON.parse(table.dataset.say!);
+    const calm = matchMedia('(prefers-reduced-motion: reduce)');
+    const rows = [...list.children].map((node, at) => {
+      const el = node as HTMLElement;
+      return {
+        el, at,
+        cells: [...el.querySelectorAll('.months > li')],
+        grade: el.dataset.grades!.split(' ').map((g) => RANK[g]),
+        score: el.dataset.scores!.split(' ').map(Number),
+      };
+    });
+    let month = 0;
+
+    const pick = (m: number, first = false) => {
+      if (m === month) return;
+      month = m;
+      const k = m - 1;
+      const before = new Map(rows.map((r) => [r, r.el.getBoundingClientRect().top]));
+      const order = m ? [...rows].sort((a, b) => a.grade[k] - b.grade[k] || a.score[k] - b.score[k] || a.at - b.at) : rows;
+      const good = m ? order.filter((r) => r.grade[k] === 0) : [];
+      buttons.forEach((b, i) => b.setAttribute('aria-pressed', String(i === k)));
+      table.classList.toggle('on', m > 0);
+      if (m) knob.style.transform = `translateX(${k * 100}%)`;
+      for (const r of order) {
+        list.append(r.el);
+        r.cells.forEach((c, i) => c.classList.toggle('on', i === k));
+        r.el.classList.toggle('last-good', r === good.at(-1));
+      }
+      say.textContent = m ? says[k] : all;
+      history.replaceState(history.state, '', m ? `#${m}` : location.pathname + location.search);
+      // The answer is the top of the list. Pressed from further down, go there.
+      if (m && !first && table.getBoundingClientRect().top < 0) table.scrollIntoView({ behavior: 'instant', block: 'start' });
+      if (first || calm.matches) return;
+      const h = innerHeight;
+      const seen = (y: number) => y > -80 && y < h;
+      for (const r of rows) {
+        r.el.getAnimations().forEach((a) => a.cancel());
+        const was = before.get(r)!, now = r.el.getBoundingClientRect().top;
+        if (was === now || (!seen(was) && !seen(now))) continue;
+        // From out of sight a row starts at the edge of the screen, not a page away.
+        const from = seen(was) ? was - now : Math.max(-h, Math.min(h, was - now));
+        r.el.animate([{ transform: `translateY(${from}px)` }, { transform: 'none' }], { duration: 460, easing: 'cubic-bezier(.2,.8,.2,1)' });
+      }
+    };
+
+    // A press picks, a second press on the same month lets go; a finger can also slide along.
+    let held: number | null = null, from = 0, slid = false;
+    buttons.forEach((b, i) => b.addEventListener('click', () => { if (!slid) pick(month === i + 1 ? 0 : i + 1); slid = false; }));
+    ruler.addEventListener('pointerdown', (e) => { held = e.pointerId; from = e.clientX; slid = false; });
+    ruler.addEventListener('pointermove', (e) => {
+      if (e.pointerId !== held || !e.buttons || (!slid && Math.abs(e.clientX - from) < 9)) return;
+      if (!slid) { slid = true; ruler.setPointerCapture(e.pointerId); }
+      const left = buttons[0].getBoundingClientRect().left, right = buttons[11].getBoundingClientRect().right;
+      pick(1 + Math.min(11, Math.max(0, Math.floor(((e.clientX - left) / (right - left)) * 12))));
+    });
+    for (const end of ['pointerup', 'pointercancel']) ruler.addEventListener(end, () => { held = null; });
+    ruler.addEventListener('keydown', (e) => {
+      const step = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
+      const at = buttons.indexOf(document.activeElement as HTMLButtonElement);
+      if (!step || at < 0) return;
+      e.preventDefault();
+      const next = (at + step + 12) % 12;
+      buttons[next].focus();
+      pick(next + 1);
+    });
+
+    const asked = Number(location.hash.slice(1));
+    if (asked >= 1 && asked <= 12) pick(asked, true);
+  }
+</script>
+
 <style>
   /* --wrap was never defined, so the page ran edge to edge while the logo sat
      168px further in (2026-12-22). Same box as .wrap. */
   .wtgi { max-width: var(--max); margin: 0 auto; padding: 2rem 1.5rem 0; }
-  .wtgi-head h1 { margin: 0 0 0.5rem; }
-  .dek { color: var(--muted); margin: 0 0 0.6rem; }
-  .how { color: var(--ink-soft); margin: 0 0 1rem; font-size: 0.92rem; max-width: 54rem; }
+  .wtgi-head h1 { margin: 0 0 0.4rem; }
+  .dek { margin: 0 0 0.8rem; color: var(--ink-soft); font-size: 1.06rem; text-wrap: pretty; }
+  .legend { list-style: none; display: flex; flex-wrap: wrap; gap: 0.3rem 1.2rem;
+    margin: 0 0 1rem; padding: 0; font-size: 0.875rem; color: var(--ink-soft); }
+  .legend li { display: flex; align-items: center; gap: 0.45rem; }
+  .sw { width: 1.5rem; height: 0.85rem; border-radius: 4px; }
 
-  .legend { list-style: none; display: flex; flex-wrap: wrap; gap: 0.5rem 1.1rem;
-    margin: 0 0 1.8rem; padding: 0; font-size: 0.82rem; color: var(--ink-soft); }
-  .legend li { display: flex; align-items: center; gap: 0.4rem; }
-  .sw { width: 0.85rem; height: 0.85rem; border-radius: 999px; border: 1px solid var(--line-strong); }
+  /* One row of months for the whole table: each country used to print all twelve
+     again. It stays in view, so every number stands under its month. The table
+     paints the page colour out to both edges, or the wave pattern of the page
+     shows between the cards and the months above them. */
+  .wtgi-table { --cols: minmax(11rem, 15rem) minmax(0, 1fr) 5.6rem; --side: calc(0.95rem + 1px); position: relative; scroll-margin-top: 64px;
+    background: var(--bg); box-shadow: 0 0 0 100vmax var(--bg); clip-path: inset(0 -100vmax); }
+  .wtgi-bar { position: sticky; top: 64px; z-index: 6; display: grid; grid-template-columns: var(--cols); align-items: center; gap: 0 1.4rem;
+    min-height: 5rem; padding: 0.4rem var(--side); background: var(--bg); }
+  .wtgi-say p { margin: 0; font-size: 0.8125rem; line-height: 1.45; color: var(--muted); }
+  .wtgi-say .wtgi-count { color: var(--ink); font-size: 1rem; font-weight: 700; }
+  .wtgi-ruler { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); touch-action: pan-y; }
+  .wtgi-ruler > * { grid-row: 1; }
+  .wtgi-ruler button { position: relative; min-height: 44px; padding: 0; border: 0; background: none; color: var(--ink); cursor: pointer;
+    font: 700 1rem/1 var(--font-body); font-variant-numeric: tabular-nums; transition: color 0.15s ease-out; }
+  .wtgi-ruler i { font-style: normal; }
+  .wtgi-ruler .unit { margin-left: 1px; font-weight: 500; font-size: 0.8125rem; }
+  .wtgi-ruler button:hover { color: var(--accent-text); }
+  .wtgi-ruler button[aria-pressed='true'] { color: var(--bg); }
+  .wtgi-ruler button:focus-visible { outline: 2px solid var(--accent-text); outline-offset: -3px; border-radius: 10px; }
+  .wtgi-knob { grid-column: 1; margin: 3px 0; border-radius: 10px; background: var(--ink);
+    opacity: 0; transition: transform 0.32s cubic-bezier(0.2, 0.8, 0.2, 1), opacity 0.15s; }
+  .on .wtgi-knob { opacity: 1; }
+  .wtgi-best-h { text-align: right; font-size: 0.875rem; color: var(--muted); }
 
-  /* Name, the twelve months, then the answer — and on a narrow screen the same
-     three things stacked, which is why this is a grid and not a flex row.
-     Each country is its own raised card rather than a table rule: at twenty
+  /* Each country is its own raised card rather than a table rule: at twenty
      rows of twelve chips, a hairline is not enough separation to keep an eye
      on one country's year (owner's note on the 2026-09-11 mock). */
-  .wtgi-row {
-    display: grid; grid-template-columns: minmax(12rem, 18rem) minmax(0, 1fr) auto;
-    align-items: center; gap: 0.6rem 1.2rem;
-    padding: 0.85rem 1.2rem; margin-bottom: 0.5rem;
-    background: var(--surface); border: 1px solid var(--line-soft);
-    border-radius: var(--r-lg);
-  }
-  .wtgi-row h2 { font-size: 1rem; margin: 0; }
-  .who { display: flex; align-items: center; gap: 0.75rem; min-width: 0; }
+  .wtgi-row { display: grid; grid-template-columns: var(--cols); align-items: center; gap: 0 1.4rem;
+    padding: 0.5rem 0.95rem; margin-bottom: 6px;
+    background: var(--surface); border: 1px solid var(--line-soft); border-radius: var(--r-md); }
+  .wtgi-row.last-good { margin-bottom: 1.5rem; }
+  .who { display: flex; align-items: center; gap: 0.75rem; min-width: 0; color: var(--ink); text-decoration: none; }
   .who-text { min-width: 0; }
-  .wtgi-photo { flex: none; width: 96px; height: 64px; border-radius: 14px; object-fit: cover; background: var(--surface-2); }
-  .wtgi-photo.no-photo { display: block; background: linear-gradient(135deg, var(--surface-2), #dfe8ce); }
-  .meta { margin: 0.15rem 0 0; font-size: 0.875rem; color: var(--muted); }
-  .meta .sep { margin: 0 0.3rem; }
+  .who h2 { margin: 0; font-size: 1.05rem; line-height: 1.3; }
+  .who:hover h2 { color: var(--accent-text); }
+  .wtgi-photo { flex: none; display: block; width: 72px; height: 52px; border-radius: 9px; object-fit: cover; background: var(--surface-2); }
+  .meta { display: block; font-size: 0.8125rem; line-height: 1.4; color: var(--muted); }
 
-  .months { list-style: none; margin: 0; padding: 0;
-    display: grid; grid-template-columns: repeat(12, minmax(0, 3.3rem));
-    justify-content: start; gap: 0.3rem; }
-  .chip {
-    display: flex; flex-direction: column; align-items: center; justify-content: center;
-    gap: 0.02rem; padding: 0.35rem 0.1rem; min-height: 2.85rem;
-    border: 1px solid transparent; border-radius: 999px;
-    text-decoration: none; line-height: 1.15;
+  /* Neighbouring months of one grade run together as one bar: the shape of a
+     country's year is read before any number is. The colours are .b-* in global.css. */
+  .months { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); }
+  .months li { padding-right: 1px; }
+  .months li.last { padding-right: 3px; }
+  .chip { display: flex; align-items: center; justify-content: center; height: 38px; text-decoration: none;
+    font-size: 0.875rem; font-weight: 600; font-variant-numeric: tabular-nums; transition: background-color 0.2s ease-out, color 0.2s ease-out; }
+  .chip i { font-style: normal; }
+  .first .chip { border-radius: 9px 0 0 9px; }
+  .last .chip { border-radius: 0 9px 9px 0; }
+  .first.last .chip { border-radius: 9px; }
+  .chip:hover { box-shadow: inset 0 0 0 2px var(--ink); }
+  .chip:focus-visible { position: relative; z-index: 1; outline: 2px solid var(--ink); outline-offset: 1px; }
+
+  /* A month is picked: the other eleven step back. */
+  .on .months li:not(.on) .chip { color: var(--ink-soft); font-weight: 500; }
+  .on li:not(.on) .b-good { background: color-mix(in srgb, var(--grade-good) 28%, var(--surface)); }
+  .on li:not(.on) .b-fine { background: color-mix(in srgb, var(--grade-fine) 45%, var(--surface)); }
+  .on li:not(.on) .b-fair { background: color-mix(in srgb, var(--grade-fair) 34%, var(--surface)); }
+  .on li:not(.on) .b-harsh { background: color-mix(in srgb, var(--grade-harsh) 34%, var(--surface)); }
+  .on .months li.on .chip { border-radius: 9px; font-size: 1rem; font-weight: 800; }
+
+  .best { margin: 0; text-align: right; white-space: nowrap; font-size: 0.8125rem; color: var(--muted); }
+  .best-k { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .best a { color: var(--grade-good-text); font-size: 1.05rem; font-weight: 800; text-decoration: none; }
+  .best a:hover { text-decoration: underline; text-underline-offset: 3px; }
+
+  .how { margin-top: 1.4rem; font-size: 0.9375rem; color: var(--ink-soft); }
+  .how summary { padding: 0.3rem 0; font-weight: 600; cursor: pointer; }
+  .how p { max-width: 46rem; margin: 0.4rem 0 0; line-height: 1.65; }
+  .disclosure { margin-top: 0.8rem; color: var(--muted); font-size: 0.8125rem; }
+
+  /* No room for three columns: the year goes under the name, and only the months stay in view. */
+  @media (max-width: 60rem) {
+    .wtgi-bar { display: contents; }
+    .wtgi-ruler { position: sticky; top: 64px; z-index: 6; padding: 0 var(--side); margin-bottom: 0.3rem; background: var(--bg); }
+    .wtgi-best-h { display: none; }
+    .wtgi-row { grid-template-columns: minmax(0, 1fr) auto; gap: 0.45rem 0.6rem; }
+    .months { grid-column: 1 / -1; }
+    .best { grid-row: 1; grid-column: 2; }
+    .best-k { position: static; display: block; width: auto; height: auto; clip-path: none; }
   }
-  .chip .mo { font-size: 0.8125rem; font-weight: 700; }
-  .chip .hi { font-size: 0.8125rem; font-variant-numeric: tabular-nums; }
-  .chip:hover, .chip:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
-
-  /* Earth palette, shared with the month page (see WhenToGoPage.astro) so the
-     index and the page it links to read as one tool. Olive means go, terracotta
-     means the crowd or the weather is against you. */
-  .b-good  { background: #8fa06a; color: #1d2812; border-color: #7c8d59; }
-  .b-fine  { background: #dfe8ce; color: #45573a; border-color: #c8d5b4; }
-  .b-fair  { background: #efab80; color: #63300f; border-color: #dd9366; }
-  .b-harsh { background: #7b451d; color: #f6e7d7; border-color: #663810; }
-  .b-none  { background: var(--surface-2); color: var(--ink); border-color: var(--line); }
-
-  .best { margin: 0; text-align: right; font-size: 0.875rem; color: var(--muted); white-space: nowrap; }
-  .best-k { display: block; letter-spacing: 0.02em; }
-  .best a { color: #5f7040; font-weight: 800; text-decoration: none;
-    font-size: 1.05rem; line-height: 1.3; }
-  .best a:hover { text-decoration: underline; }
-
-  .disclosure { margin-top: 2rem; color: var(--muted); font-size: 0.8125rem; }
-
   @media (max-width: 46rem) {
-    .wtgi-row { grid-template-columns: minmax(0, 1fr) auto; padding: 0.85rem 0.9rem; }
-    .wtgi-photo { width: 72px; height: 52px; border-radius: 12px; }
-    .months { grid-column: 1 / -1; grid-template-columns: repeat(6, minmax(0, 1fr)); }
-    .best { text-align: left; align-self: end; }
-    .best-k { display: inline; margin-right: 0.35rem; }
+    .legend { gap: 0.3rem 0.9rem; }
+    .sw { width: 1rem; }
+    .wtgi-table { --side: calc(0.7rem + 1px); }
+    /* 25px a month: the first letter or the number of the month, and no degree sign. */
+    .wtgi-ruler i, .chip i { display: none; }
+    .wtgi-ruler button { font-size: 0.875rem; }
+    .wtgi-row { padding: 0.65rem 0.7rem; }
+    .wtgi-photo { width: 60px; height: 44px; }
+    .months li.last { padding-right: 2px; }
+    .chip { height: 32px; font-size: 0.8125rem; }
+    .chip.long { letter-spacing: -0.08em; } /* −15 in 22px */
+    .on .months li.on .chip { font-size: 0.875rem; }
   }
-
-  /* Dark needs the two green bands to separate from the card AND the two warm
-     bands to separate from each other. The first dark pass kept the light
-     palette's "harsh is the darkest" rule, and on a #1e1a15 card that made
-     harsh and the card itself nearly the same brown. So the warm pair inverts:
-     fair is ochre, harsh is a hotter, redder brown. */
-  @media (prefers-color-scheme: dark) {
-    /* #5f7340, not #6e8247: the pale month label on the lighter green measured
-       3.84:1 — under AA for 12px text on 118 chips (2026-09-14). Now 4.73. */
-    .b-good  { background: #5f7340; color: #f0f6e2; border-color: #85995b; }
-    .b-fine  { background: #3f4a35; color: #d3e0c1; border-color: #526043; }
-    .b-fair  { background: #b4763f; color: #2a1608; border-color: #c78d56; }
-    .b-harsh { background: #8c3f16; color: #ffe6d5; border-color: #a5522a; }
-    .best a { color: #b7c98f; }
-  }
-  /* Phone text floor: 12px, the rule in global.css (08-22); these labels were born outside its list (11-08). */
-  @media (max-width: 760px) { .chip .mo, .chip .hi, .best { font-size: 0.8125rem; } }
 </style>

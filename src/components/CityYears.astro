@@ -67,17 +67,7 @@ const rows = cities.map((c) => {
   .cy-legend li { display: flex; align-items: center; gap: .4rem; }
   .cy-legend span { width: .85rem; height: .85rem; border-radius: 4px; }
 
-  /* The four colours of WhenToGoIndex.astro, light and dark: keep them the same. */
-  .b-good  { background: #8fa06a; color: #1d2812; }
-  .b-fine  { background: #dfe8ce; color: #45573a; }
-  .b-fair  { background: #efab80; color: #63300f; }
-  .b-harsh { background: #7b451d; color: #f6e7d7; }
-  @media (prefers-color-scheme: dark) {
-    .b-good  { background: #5f7340; color: #f0f6e2; }
-    .b-fine  { background: #3f4a35; color: #d3e0c1; }
-    .b-fair  { background: #b4763f; color: #2a1608; }
-    .b-harsh { background: #8c3f16; color: #ffe6d5; }
-  }
+  /* .b-good … .b-harsh: the one scale in global.css. */
 
   /* A phone gives the whole width to the months: the city stands above its row and
      every cell names its own month. */

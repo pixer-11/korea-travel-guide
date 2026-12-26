@@ -56,6 +56,21 @@
   --cta: #b45f2d;
   --cta-deep: #9d5226;
 
+  /* When to go: how a month ranks in a place's own year. Olive says go, clay says
+     wait; one scale for every screen that shows it (.b-* below). All six pairs stay
+     apart for red-green colour blindness, light and dark: OKLab distance 10 or more. The set before
+     2026-12-26 had pairs at 7.5, and painted the months to avoid in its heaviest
+     colour, a dark brown. */
+  --grade-good: #5c7236;
+  --grade-good-ink: #ffffff;
+  --grade-good-text: #54692f;
+  --grade-fine: #e4edd6;
+  --grade-fine-ink: #3f4f30;
+  --grade-fair: #efb577;
+  --grade-fair-ink: #4f2a0c;
+  --grade-harsh: #c97f66;
+  --grade-harsh-ink: #2e1108;
+
   /* ---- Type ---- */
   --font-display: 'Fraunces Variable', 'Fraunces', 'Hahmlet Variable', 'Hahmlet', 'Fraunces Stand-in', Georgia, serif;
   --font-body: 'Inter Variable', 'Inter', 'Inter Stand-in', system-ui, -apple-system, sans-serif;
@@ -112,6 +127,15 @@ html.dark {
     --accent-fill: #b3443a; /* white on it 5.8:1 */
     --pine: #6fae98;
     --gold: #d6ab5c;
+    --grade-good: #aec67f; /* on the dark card the brightest one is the one to go in */
+    --grade-good-ink: #161c0c;
+    --grade-good-text: #b9cc92;
+    --grade-fine: #2f382b;
+    --grade-fine-ink: #d8e4c7;
+    --grade-fair: #c08445;
+    --grade-fair-ink: #1d0f04;
+    --grade-harsh: #8c4d31;
+    --grade-harsh-ink: #ffe9db;
     --shadow-sm: 0 1px 2px rgba(0,0,0,0.4), 0 2px 8px rgba(0,0,0,0.3);
     --shadow-md: 0 4px 12px rgba(0,0,0,0.45), 0 12px 32px rgba(0,0,0,0.4);
     --shadow-lg: 0 12px 28px rgba(0,0,0,0.5), 0 28px 60px rgba(0,0,0,0.45);
@@ -1829,6 +1853,13 @@ html[lang^='zh'] {
   line-break: strict;
   overflow-wrap: break-word;
 }
+
+/* The four grades of a month (see --grade-* at the top). */
+.b-good { background: var(--grade-good); color: var(--grade-good-ink); }
+.b-fine { background: var(--grade-fine); color: var(--grade-fine-ink); }
+.b-fair { background: var(--grade-fair); color: var(--grade-fair-ink); }
+.b-harsh { background: var(--grade-harsh); color: var(--grade-harsh-ink); }
+.b-none { background: var(--surface-2); color: var(--ink); }
 
 /* Announced to screen readers, invisible on screen. Used for the saved-list live
    region: removing an item repainted the list and said nothing out loud. */

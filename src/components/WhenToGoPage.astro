@@ -408,13 +408,7 @@ const onThisMonth: { name: string; region: string; href: string; at: number; whe
      twelve filled pills a colour change alone would just read as another band. */
   .chip.is-cur { outline: 2px solid var(--ink); outline-offset: 2px; cursor: default; }
 
-  /* Shared with WhenToGoIndex.astro — the grid there and this row are the same
-     scale and must not drift into two different greens. */
-  .b-good  { background: #8fa06a; color: #1d2812; border-color: #7c8d59; }
-  .b-fine  { background: #dfe8ce; color: #45573a; border-color: #c8d5b4; }
-  .b-fair  { background: #efab80; color: #63300f; border-color: #dd9366; }
-  .b-harsh { background: #7b451d; color: #f6e7d7; border-color: #663810; }
-  .b-none  { background: var(--surface-2); color: var(--ink); border-color: var(--line); }
+  /* .b-good … .b-harsh: the one scale in global.css. */
 
   .wtg-read { margin: 1rem 0 0; color: var(--ink-soft); font-size: 0.92rem; }
 
@@ -484,17 +478,6 @@ const onThisMonth: { name: string; region: string; href: string; at: number; whe
     .hero-stats dd { font-size: 1.1rem; }
   }
 
-  /* Must stay identical to WhenToGoIndex.astro's dark block — see the note
-     there for why the warm pair inverts in dark. */
-  @media (prefers-color-scheme: dark) {
-    /* #5f7340, not #6e8247: the pale month label on the lighter green measured
-       3.84:1 — under AA for 12px text on 118 chips (2026-09-14). Now 4.73. */
-    .b-good  { background: #5f7340; color: #f0f6e2; border-color: #85995b; }
-    .b-fine  { background: #3f4a35; color: #d3e0c1; border-color: #526043; }
-    .b-fair  { background: #b4763f; color: #2a1608; border-color: #c78d56; }
-    .b-harsh { background: #8c3f16; color: #ffe6d5; border-color: #a5522a; }
-    .chip.is-cur { outline-color: #f2ece1; }
-  }
   /* Phone text floor: 12px, the rule in global.css (08-22); these labels were born outside its list (11-08). */
   @media (max-width: 760px) { .hero-stats dt, .chip .hi { font-size: 0.8125rem; } }
 </style>

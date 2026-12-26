@@ -11,6 +11,8 @@ test('하나면 단수로 적는다', () => {
   assert.equal(one('In 1 days', 'en'), 'In 1 day');
   assert.equal(one('Faltan 1 días', 'es'), 'Falta 1 día');
   assert.equal(one('1 places were shared with you.', 'en'), '1 place was shared with you.');
+  assert.equal(one('1 good places to go in April', 'en'), '1 good place to go in April');
+  assert.equal(one('1 buenos destinos para abril', 'es'), '1 buen destino para abril');
 });
 
 test('둘 이상, 소수, 다른 언어, 모르는 낱말은 그대로', () => {
