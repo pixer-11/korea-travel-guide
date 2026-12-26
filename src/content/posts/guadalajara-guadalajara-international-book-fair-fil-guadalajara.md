@@ -16,13 +16,13 @@ eventOffers:
   url: https://www.fil.com.mx
 eventFactsAsked: true
 heroImage:
-  url: 'https://upload.wikimedia.org/wikipedia/commons/f/fc/Guadalajara_M%C3%A9xico_Temple_2.jpeg'
-  credit: 'Photo: Richard E. Struempler / Wikimedia Commons (CC BY-SA 3.0)'
+  url: https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Entrada_a_la_FIL_Guadalajara_2024.jpg/3840px-Entrada_a_la_FIL_Guadalajara_2024.jpg
+  credit: 'Photo: Freddy eduardo / Wikimedia Commons (CC BY-SA 4.0)'
   license: wikimedia
-  source: 'https://commons.wikimedia.org/wiki/File:Guadalajara_M%C3%A9xico_Temple_2.jpeg'
+  source: https://commons.wikimedia.org/wiki/File:Entrada_a_la_FIL_Guadalajara_2024.jpg
   focus:
     x: 50
-    y: 40
+    'y': 35
 gallery: []
 tags:
   - guadalajara

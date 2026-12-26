@@ -16,13 +16,13 @@ eventOffers:
   url: https://www.f-marathon.jp/en/news/
 eventFactsAsked: true
 heroImage:
-  url: https://upload.wikimedia.org/wikipedia/commons/1/19/Fukuoka_Japan_Temple_by_tylermhawkins.jpeg
-  credit: 'Photo: Tyler Hawkins from Edmonton, Canada / Wikimedia Commons (CC BY-SA 2.0)'
+  url: https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Tenjin-nanotsu_Street_view_NNE_from_Nanotsuguchi_Intersection_Tenjin-3-ch%C5%8Dme_Ch%C5%AB%C5%8D-ku_Fukuoka_City_20221229.jpg/3840px-Tenjin-nanotsu_Street_view_NNE_from_Nanotsuguchi_Intersection_Tenjin-3-ch%C5%8Dme_Ch%C5%AB%C5%8D-ku_Fukuoka_City_20221229.jpg
+  credit: 'Photo: Hirho / Wikimedia Commons (CC BY-SA 4.0)'
   license: wikimedia
-  source: https://commons.wikimedia.org/wiki/File:Fukuoka_Japan_Temple_by_tylermhawkins.jpeg
+  source: https://commons.wikimedia.org/wiki/File:Tenjin-nanotsu_Street_view_NNE_from_Nanotsuguchi_Intersection_Tenjin-3-ch%C5%8Dme_Ch%C5%AB%C5%8D-ku_Fukuoka_City_20221229.jpg
   focus:
-    x: 35
-    'y': 40
+    x: 50
+    'y': 50
 gallery: []
 tags:
   - fukuoka

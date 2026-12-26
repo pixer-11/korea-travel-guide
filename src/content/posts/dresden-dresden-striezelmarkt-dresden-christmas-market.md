@@ -14,13 +14,13 @@ eventOffers:
   currency: EUR
 eventFactsAsked: true
 heroImage:
-  url: https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/31932-Dresden-1997-wie_31931-Br%C3%BCck_%26_Sohn_Kunstverlag.jpg/3840px-31932-Dresden-1997-wie_31931-Br%C3%BCck_%26_Sohn_Kunstverlag.jpg
-  credit: 'Photo: Brück Sohn / Wikimedia Commons (CC BY-SA 4.0)'
+  url: https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Dresden%2C_Striezelmarkt_--_2023_--_9306.jpg/3840px-Dresden%2C_Striezelmarkt_--_2023_--_9306.jpg
+  credit: 'Photo: Dietmar Rabich / Wikimedia Commons (CC BY-SA 4.0)'
   license: wikimedia
-  source: https://commons.wikimedia.org/wiki/File:31932-Dresden-1997-wie_31931-Br%C3%BCck_%26_Sohn_Kunstverlag.jpg
+  source: https://commons.wikimedia.org/wiki/File:Dresden,_Striezelmarkt_--_2023_--_9306.jpg
   focus:
-    x: 65
-    'y': 55
+    x: 49
+    'y': 50
 gallery:
   - url: https://upload.wikimedia.org/wikipedia/commons/2/2b/33575-Dresden-2012-Striezelmarkt_mit_Schnee_%28HF%29-Br%C3%BCck_%26_Sohn_Kunstverlag.jpg
     credit: 'Photo: Brück Sohn / Wikimedia Commons (CC BY-SA 4.0)'

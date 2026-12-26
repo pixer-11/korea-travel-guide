@@ -13,14 +13,13 @@ eventOrganizer:
   url: https://www.atptour.com/
 eventFactsAsked: true
 heroImage:
-  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Old_Frisco_Depot%2C_550_West_Dickson%2C_Fayetteville%2C_Washington_County%2C_AR_HABS_ARK%2C72-FAYV%2C4-_%28sheet_2_of_5%29.png/1280px-Old_Frisco_Depot%2C_550_West_Dickson%2C_Fayetteville%2C_Washington_County%2C_AR_HABS_ARK%2C72-FAYV%2C4-_%28sheet_2_of_5%29.png'
-  credit: 'Photo: Related names:
-
-Denham, Elam L, faculty sponsor
-University of Arkansas, School of Architecture, sponsor
-Gajda, Paul N, delineator (Public domain)'
+  url: https://upload.wikimedia.org/wikipedia/commons/4/46/The_Star_in_Frisco_front_view_-_20261020.jpg
+  credit: 'Photo: 매일 누군가가 도둑맞을 때마다 / Wikimedia Commons (CC0)'
   license: wikimedia
-  source: 'File:Old Frisco Depot, 550 West Dickson, Fayetteville, Washington County, AR HABS ARK,72-FAYV,4- (sheet 2 of 5).png'
+  source: https://commons.wikimedia.org/wiki/File:The_Star_in_Frisco_front_view_-_20261020.jpg
+  focus:
+    x: 50
+    'y': 45
 gallery: []
 tags:
   - frisco

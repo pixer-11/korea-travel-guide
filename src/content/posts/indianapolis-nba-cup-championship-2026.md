@@ -14,13 +14,13 @@ eventOrganizer:
   url: https://www.nba.com
 eventFactsAsked: true
 heroImage:
-  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/James_Whitcomb_Riley_House_in_Indianapolis%2C_front_and_western_side.jpg/1280px-James_Whitcomb_Riley_House_in_Indianapolis%2C_front_and_western_side.jpg'
-  credit: 'Photo: Nyttend (Public domain)'
+  url: https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Hinkle_Fieldhouse_-_October_2015_-_Tom_Woodward.jpg/3840px-Hinkle_Fieldhouse_-_October_2015_-_Tom_Woodward.jpg
+  credit: 'Photo: Tom Woodward / Wikimedia Commons (CC BY-SA 2.0)'
   license: wikimedia
-  source: 'File:James Whitcomb Riley House in Indianapolis, front and western side.jpg'
+  source: https://commons.wikimedia.org/wiki/File:Hinkle_Fieldhouse_-_October_2015_-_Tom_Woodward.jpg
   focus:
     x: 50
-    y: 45
+    'y': 50
 tags:
   - indianapolis
   - event

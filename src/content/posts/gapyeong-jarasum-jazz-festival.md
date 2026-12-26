@@ -11,13 +11,13 @@ eventRecurring: true
 eventVenue: Jarasum Island
 eventFactsAsked: true
 heroImage:
-  url: 'https://upload.wikimedia.org/wikipedia/commons/d/da/Hoban-ro%2C_Gapyeong-eup%2C_Gapyeong-gun%2C_Gyeonggi-do%2C_South_Korea_-_panoramio.jpg'
-  credit: 'Photo: Phong Phat G / Wikimedia Commons (CC BY-SA 3.0)'
+  url: https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/%EB%82%A8%EC%9D%B4%EC%84%AC_%284%29.JPG/3840px-%EB%82%A8%EC%9D%B4%EC%84%AC_%284%29.JPG
+  credit: 'Photo: Jocelyndurrey / Wikimedia Commons (CC BY-SA 4.0)'
   license: wikimedia
-  source: 'https://commons.wikimedia.org/wiki/File:Hoban-ro,_Gapyeong-eup,_Gapyeong-gun,_Gyeonggi-do,_South_Korea_-_panoramio.jpg'
+  source: https://commons.wikimedia.org/wiki/File:%EB%82%A8%EC%9D%B4%EC%84%AC_(4).JPG
   focus:
-    x: 55
-    y: 45
+    x: 50
+    'y': 50
 gallery: []
 tags:
   - gapyeong

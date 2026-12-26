@@ -13,13 +13,13 @@ eventOrganizer:
   url: https://www.ettu.org/
 eventFactsAsked: true
 heroImage:
-  url: https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Mustafapa%C5%9Fa%2C_Nev%C5%9Fehir_03.jpg/1280px-Mustafapa%C5%9Fa%2C_Nev%C5%9Fehir_03.jpg
-  credit: 'Photo: Bernard Gagnon (CC BY-SA 3.0)'
+  url: https://upload.wikimedia.org/wikipedia/commons/3/3c/NevsehirKalesi.jpg
+  credit: 'Photo: Ebubekir Boyar / Wikimedia Commons (CC BY-SA 4.0)'
   license: wikimedia
-  source: File:Mustafapaşa, Nevşehir 03.jpg
+  source: https://commons.wikimedia.org/wiki/File:NevsehirKalesi.jpg
   focus:
-    x: 50
-    'y': 55
+    x: 55
+    'y': 45
 gallery: []
 tags:
   - nevşehir

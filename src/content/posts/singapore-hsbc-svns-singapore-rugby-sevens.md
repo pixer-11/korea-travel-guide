@@ -31,13 +31,13 @@ faq:
 aiGenerated: true
 draft: false
 heroImage:
-  url: https://upload.wikimedia.org/wikipedia/commons/4/4f/National_stadium_kallang_sg_z.JPG
-  credit: 'Photo: Chensiyuan / Wikimedia Commons (CC BY-SA 4.0)'
+  url: https://upload.wikimedia.org/wikipedia/commons/3/36/Singapore_National_Stadium_from_Kallang_Footbridge.jpg
+  credit: 'Photo: Exec8 / Wikimedia Commons (CC BY-SA 4.0)'
   license: wikimedia
-  source: https://commons.wikimedia.org/wiki/File:National_stadium_kallang_sg_z.JPG
+  source: https://commons.wikimedia.org/wiki/File:Singapore_National_Stadium_from_Kallang_Footbridge.jpg
   focus:
     x: 50
-    'y': 40
+    'y': 35
 eventVerifiedOn: '2026-12-01'
 ---
 

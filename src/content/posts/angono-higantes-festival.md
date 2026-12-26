@@ -13,13 +13,15 @@ eventOffers:
   currency: PHP
 eventFactsAsked: true
 heroImage:
-  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Angono%2CRizaljf4763_11.JPG/1280px-Angono%2CRizaljf4763_11.JPG'
-  credit: 'Photo: Ramon FVelasquez (CC BY-SA 3.0)'
+  url: https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Giants_of_Joy.jpg/3840px-Giants_of_Joy.jpg
+  credit: 'Photo: Emman Asuncion Foronda / Wikimedia Commons (CC BY-SA 4.0)'
   license: wikimedia
-  source: 'File:Angono,Rizaljf4763 11.JPG'
+  source: https://commons.wikimedia.org/wiki/File:Giants_of_Joy.jpg
   focus:
-    x: 50
-    y: 40
+    x: 47
+    'y': 17
+    top: 0
+    bottom: 33
 gallery: []
 tags:
   - angono

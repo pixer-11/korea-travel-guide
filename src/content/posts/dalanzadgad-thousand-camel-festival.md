@@ -11,13 +11,13 @@ eventRecurring: true
 eventVenue: South Gobi Desert
 eventFactsAsked: true
 heroImage:
-  url: 'https://upload.wikimedia.org/wikipedia/commons/6/6b/Dalanzadgad_01.JPG'
-  credit: 'Photo: Brücke-Osteuropa / Wikimedia Commons (Public domain)'
+  url: https://upload.wikimedia.org/wikipedia/commons/f/fb/Camel_breeder_family.jpg
+  credit: 'Photo: Tsetsegsumiya / Wikimedia Commons (CC BY-SA 4.0)'
   license: wikimedia
-  source: 'https://commons.wikimedia.org/wiki/File:Dalanzadgad_01.JPG'
+  source: https://commons.wikimedia.org/wiki/File:Camel_breeder_family.jpg
   focus:
     x: 50
-    y: 40
+    'y': 50
 gallery: []
 tags:
   - dalanzadgad

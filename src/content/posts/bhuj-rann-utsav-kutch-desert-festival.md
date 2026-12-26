@@ -14,13 +14,13 @@ eventOrganizer:
   url: https://www.rannutsav.in
 eventFactsAsked: true
 heroImage:
-  url: https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/%27WHITE_DESERT%27_at_Dhordo_in_Great_Rann_of_Kutch.JPG/3840px-%27WHITE_DESERT%27_at_Dhordo_in_Great_Rann_of_Kutch.JPG
-  credit: 'Photo: Rudolph.A.furtado / Wikimedia Commons (CC0)'
+  url: https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Rann_utsav_01.jpg/3840px-Rann_utsav_01.jpg
+  credit: 'Photo: Mekshaa / Wikimedia Commons (CC BY-SA 4.0)'
   license: wikimedia
-  source: https://commons.wikimedia.org/wiki/File:%27WHITE_DESERT%27_at_Dhordo_in_Great_Rann_of_Kutch.JPG
+  source: https://commons.wikimedia.org/wiki/File:Rann_utsav_01.jpg
   focus:
     x: 50
-    'y': 50
+    'y': 70
 gallery:
   - url: https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/%27Camel_Rides%27_on_%27White_Desert%27_at_Rann_Utsav.JPG/3840px-%27Camel_Rides%27_on_%27White_Desert%27_at_Rann_Utsav.JPG
     credit: 'Photo: Rudolph.A.furtado / Wikimedia Commons (CC0)'

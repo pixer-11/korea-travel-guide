@@ -13,12 +13,12 @@ eventOffers:
   currency: JPY
 eventFactsAsked: true
 heroImage:
-  url: https://upload.wikimedia.org/wikipedia/commons/6/6a/2015_Hakone_Ekiden_Chairman_car_MIRAI.jpg
-  credit: 'Photo: Comyu / Wikimedia Commons (CC BY-SA 4.0)'
+  url: https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Hakone_Ekiden_2026.jpg/3840px-Hakone_Ekiden_2026.jpg
+  credit: 'Photo: Syced / Wikimedia Commons (CC0)'
   license: wikimedia
-  source: https://commons.wikimedia.org/wiki/File:2015_Hakone_Ekiden_Chairman_car_MIRAI.jpg
+  source: https://commons.wikimedia.org/wiki/File:Hakone_Ekiden_2026.jpg
   focus:
-    x: 55
+    x: 50
     'y': 55
 gallery:
   - url: https://upload.wikimedia.org/wikipedia/commons/e/e9/2015_Hakone_Ekiden_Team_support_car_Esquire.jpg

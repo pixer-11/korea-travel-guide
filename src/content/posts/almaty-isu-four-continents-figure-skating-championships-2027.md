@@ -12,15 +12,13 @@ eventRecurring: false
 eventVenue: Almaty Arena
 eventFactsAsked: true
 heroImage:
-  url: https://upload.wikimedia.org/wikipedia/commons/4/4b/ISU_Four_Continents_Speed_Skating_Championships_2022_Centre_de_glaces_Quebec_14.jpg
-  credit: 'Photo: Cephas / Wikimedia Commons (CC BY-SA 4.0)'
+  url: https://upload.wikimedia.org/wikipedia/commons/9/93/Ice_Palace_%22Almaty_Arena%22.jpg
+  credit: 'Photo: МаратД / Wikimedia Commons (CC BY-SA 4.0)'
   license: wikimedia
-  source: https://commons.wikimedia.org/wiki/File:ISU_Four_Continents_Speed_Skating_Championships_2022_Centre_de_glaces_Quebec_14.jpg
+  source: https://commons.wikimedia.org/wiki/File:Ice_Palace_%22Almaty_Arena%22.jpg
   focus:
-    x: 61
-    'y': 18
-    top: 10
-    bottom: 25
+    x: 55
+    'y': 45
 gallery: []
 tags:
   - almaty

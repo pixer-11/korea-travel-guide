@@ -13,13 +13,13 @@ eventOffers:
   currency: MYR
 eventFactsAsked: true
 heroImage:
-  url: https://upload.wikimedia.org/wikipedia/commons/2/22/Blurhand_%28406423813%29.jpg
-  credit: 'Photo: istolethetv from Hong Kong, China / Wikimedia Commons (CC BY 2.0)'
+  url: https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Thean_Hou_Temple%2C_2023_%2803%29.jpg/3840px-Thean_Hou_Temple%2C_2023_%2803%29.jpg
+  credit: 'Photo: Bahnfrend / Wikimedia Commons (CC BY-SA 4.0)'
   license: wikimedia
-  source: https://commons.wikimedia.org/wiki/File:Blurhand_(406423813).jpg
+  source: https://commons.wikimedia.org/wiki/File:Thean_Hou_Temple,_2023_(03).jpg
   focus:
-    x: 50
-    'y': 50
+    x: 75
+    'y': 30
 gallery: []
 tags:
   - kuala lumpur

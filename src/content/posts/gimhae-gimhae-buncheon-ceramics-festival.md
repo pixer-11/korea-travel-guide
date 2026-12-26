@@ -10,13 +10,13 @@ eventEndDate: '2026-11-10'
 eventRecurring: true
 eventFactsAsked: true
 heroImage:
-  url: https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/TRIAL_MART%2C_Gimhae%2C_South_Korea%2C_2015-05-07.jpg/1280px-TRIAL_MART%2C_Gimhae%2C_South_Korea%2C_2015-05-07.jpg
-  credit: 'Photo: Prime number (CC BY 4.0)'
+  url: https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Clayarch_Gimhae_Museum.JPG/3840px-Clayarch_Gimhae_Museum.JPG
+  credit: 'Photo: HappyMidnight / Wikimedia Commons (CC BY-SA 4.0)'
   license: wikimedia
-  source: File:TRIAL MART, Gimhae, South Korea, 2015-05-07.jpg
+  source: https://commons.wikimedia.org/wiki/File:Clayarch_Gimhae_Museum.JPG
   focus:
     x: 50
-    'y': 45
+    'y': 40
 gallery: []
 tags:
   - gimhae

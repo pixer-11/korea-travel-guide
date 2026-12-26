@@ -17,13 +17,15 @@ eventPerformer:
   kind: person
 eventFactsAsked: true
 heroImage:
-  url: https://upload.wikimedia.org/wikipedia/commons/e/e6/Flickr_-_moses_namkung_-_St._Vincent_1.jpg
-  credit: 'Photo: Moses / Wikimedia Commons (CC BY 2.0)'
+  url: https://upload.wikimedia.org/wikipedia/commons/c/ca/St._Vincent_01-19-2017_-6_%2832578497532%29.jpg
+  credit: 'Photo: Justin Higuchi from Los Angeles, CA, USA / Wikimedia Commons (CC BY 2.0)'
   license: wikimedia
-  source: https://commons.wikimedia.org/wiki/File:Flickr_-_moses_namkung_-_St._Vincent_1.jpg
+  source: https://commons.wikimedia.org/wiki/File:St._Vincent_01-19-2017_-6_(32578497532).jpg
   focus:
-    x: 50
-    'y': 50
+    x: 43
+    'y': 23
+    top: 0
+    bottom: 45
 gallery: []
 tags:
   - shanghai

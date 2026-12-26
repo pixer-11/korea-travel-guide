@@ -14,13 +14,13 @@ eventOrganizer:
   url: https://www.totalsport.co.nz
 eventFactsAsked: true
 heroImage:
-  url: https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Lake_Taup%C5%8D.jpg/1280px-Lake_Taup%C5%8D.jpg
-  credit: 'Photo: Alexander Gerst (CC BY-SA 2.0)'
+  url: https://upload.wikimedia.org/wikipedia/commons/3/36/Huka_falls_river.jpg
+  credit: 'Photo: Panamitsu / Wikimedia Commons (CC BY-SA 4.0)'
   license: wikimedia
-  source: File:Lake Taupō.jpg
+  source: https://commons.wikimedia.org/wiki/File:Huka_falls_river.jpg
   focus:
-    x: 35
-    'y': 30
+    x: 50
+    'y': 50
 gallery: []
 tags:
   - taupō

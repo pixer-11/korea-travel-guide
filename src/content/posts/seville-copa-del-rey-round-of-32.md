@@ -13,13 +13,15 @@ eventOrganizer:
   url: https://rfef.es/
 eventFactsAsked: true
 heroImage:
-  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Alc%C3%A1zar_Seville_April_2019-11.jpg/3840px-Alc%C3%A1zar_Seville_April_2019-11.jpg'
-  credit: 'Photo: Alvesgaspar / Wikimedia Commons (CC BY-SA 4.0)'
+  url: https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/2023_05_06_Final_de_la_Copa_del_Rey_-_52878866141.jpg/3840px-2023_05_06_Final_de_la_Copa_del_Rey_-_52878866141.jpg
+  credit: 'Photo: Junta de Andalucía / Wikimedia Commons (CC BY-SA 2.0)'
   license: wikimedia
-  source: 'https://commons.wikimedia.org/wiki/File:Alc%C3%A1zar_Seville_April_2019-11.jpg'
+  source: https://commons.wikimedia.org/wiki/File:2023_05_06_Final_de_la_Copa_del_Rey_-_52878866141.jpg
   focus:
-    x: 50
-    y: 50
+    x: 51
+    'y': 24
+    top: 20
+    bottom: 27
 gallery: []
 tags:
   - seville

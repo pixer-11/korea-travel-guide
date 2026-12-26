@@ -12,13 +12,13 @@ eventRecurring: true
 eventVenue: HMB Hotel Guadalajara
 eventFactsAsked: true
 heroImage:
-  url: 'https://upload.wikimedia.org/wikipedia/commons/8/8a/Skyline_Guadalajara_Americas_IMG_20211017_145130.jpg'
-  credit: 'Photo: Isacdaavid / Wikimedia Commons (CC BY-SA 4.0)'
+  url: https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Guadalajara%2C_Jalisco%2C_Mexico_%282021%29_-_166.jpg/3840px-Guadalajara%2C_Jalisco%2C_Mexico_%282021%29_-_166.jpg
+  credit: 'Photo: Another Believer / Wikimedia Commons (CC BY-SA 4.0)'
   license: wikimedia
-  source: 'https://commons.wikimedia.org/wiki/File:Skyline_Guadalajara_Americas_IMG_20211017_145130.jpg'
+  source: https://commons.wikimedia.org/wiki/File:Guadalajara,_Jalisco,_Mexico_(2021)_-_166.jpg
   focus:
-    x: 50
-    y: 40
+    x: 30
+    'y': 35
 gallery: []
 tags:
   - guadalajara

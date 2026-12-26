@@ -13,13 +13,13 @@ eventOffers:
   url: https://www.takbo.ph/
 eventFactsAsked: true
 heroImage:
-  url: https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/9317Santolan_Pasig_City_Roads_Buildings_Landmarks_36.jpg/1280px-9317Santolan_Pasig_City_Roads_Buildings_Landmarks_36.jpg
-  credit: 'Photo: Judgefloro (CC0)'
+  url: https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Ortigas_Center_from_Bridgetowne%2C_Dec_2026.jpg/3840px-Ortigas_Center_from_Bridgetowne%2C_Dec_2026.jpg
+  credit: 'Photo: Ralff Nestor Nacor / Wikimedia Commons (CC BY-SA 4.0)'
   license: wikimedia
-  source: File:9317Santolan Pasig City Roads Buildings Landmarks 36.jpg
+  source: https://commons.wikimedia.org/wiki/File:Ortigas_Center_from_Bridgetowne,_Dec_2026.jpg
   focus:
     x: 50
-    'y': 45
+    'y': 40
 gallery: []
 tags:
   - pasig

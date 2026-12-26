@@ -17,15 +17,15 @@ eventPerformer:
   kind: person
 eventFactsAsked: true
 heroImage:
-  url: https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/2022_KATUSA%27s_Got_Talent_-_015.jpg/3840px-2022_KATUSA%27s_Got_Talent_-_015.jpg
-  credit: 'Photo: Spc. Kianna Scott / Wikimedia Commons (Public domain)'
+  url: https://upload.wikimedia.org/wikipedia/commons/7/76/2017_Young_K_Taiwan.jpg
+  credit: 'Photo: Shuohyun at Chinese Wikipedia / Wikimedia Commons (CC BY-SA 4.0)'
   license: wikimedia
-  source: https://commons.wikimedia.org/wiki/File:2022_KATUSA%27s_Got_Talent_-_015.jpg
+  source: https://commons.wikimedia.org/wiki/File:2017_Young_K_Taiwan.jpg
   focus:
-    x: 54
-    'y': 22
-    top: 15
-    bottom: 28
+    x: 77
+    'y': 26
+    top: 7
+    bottom: 44
 gallery: []
 tags:
   - singapore

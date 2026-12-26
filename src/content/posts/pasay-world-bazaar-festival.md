@@ -14,10 +14,10 @@ eventOrganizer:
   url: https://worldbexevents.com/
 eventFactsAsked: true
 heroImage:
-  url: https://upload.wikimedia.org/wikipedia/commons/9/93/World_Bazaar_at_TDL.jpg
-  credit: 'Photo: ARICAD / Wikimedia Commons (CC BY-SA 3.0)'
+  url: https://upload.wikimedia.org/wikipedia/commons/0/00/Maximizing-World-Trade-Center-Manila-The-Best-Convention-Center-In-The-Philippines.jpg
+  credit: 'Photo: Lizfajardo07 / Wikimedia Commons (CC BY-SA 4.0)'
   license: wikimedia
-  source: https://commons.wikimedia.org/wiki/File:World_Bazaar_at_TDL.jpg
+  source: https://commons.wikimedia.org/wiki/File:Maximizing-World-Trade-Center-Manila-The-Best-Convention-Center-In-The-Philippines.jpg
   focus:
     x: 50
     'y': 45

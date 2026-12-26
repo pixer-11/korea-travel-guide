@@ -18,15 +18,13 @@ eventOffers:
   currency: USD
 eventFactsAsked: true
 heroImage:
-  url: https://upload.wikimedia.org/wikipedia/commons/2/23/NATALISE%2C_singer_during_2004_Chinese_New_Year%27s_activities_in_San_Francisco.jpg
-  credit: 'Photo: Nancy Wong / Wikimedia Commons (CC BY-SA 4.0)'
+  url: https://upload.wikimedia.org/wikipedia/commons/2/2a/Dragon_dance_with_ball%2C_Chinese_New_Year_Parade_in_San_Francisco_%282006%29.jpg
+  credit: 'Photo: Eric Chan / Wikimedia Commons (CC BY 2.0)'
   license: wikimedia
-  source: https://commons.wikimedia.org/wiki/File:NATALISE,_singer_during_2004_Chinese_New_Year%27s_activities_in_San_Francisco.jpg
+  source: https://commons.wikimedia.org/wiki/File:Dragon_dance_with_ball,_Chinese_New_Year_Parade_in_San_Francisco_(2006).jpg
   focus:
-    x: 43
-    'y': 28
-    top: 10
-    bottom: 45
+    x: 45
+    'y': 30
 gallery:
   - url: https://upload.wikimedia.org/wikipedia/commons/4/45/Year_of_the_Monkey_in_San_Francisco%27s_Chinatown.jpg
     credit: 'Photo: Nancy Wong / Wikimedia Commons (CC BY-SA 4.0)'

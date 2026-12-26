@@ -14,13 +14,13 @@ eventOrganizer:
   url: https://www.ironman.com
 eventFactsAsked: true
 heroImage:
-  url: https://upload.wikimedia.org/wikipedia/commons/2/2d/Fa_Yu_Temple_-03-_Puerto_Princesa_City.jpg
-  credit: 'Photo: Herbertkikoy / Wikimedia Commons (CC BY-SA 4.0)'
+  url: https://upload.wikimedia.org/wikipedia/commons/c/c1/Puerto_Princesa_City_Baywalk_%28Puerto_Princesa%2C_Palawan%3B_08-03-2023%29.jpg
+  credit: 'Photo: Patrickroque01 / Wikimedia Commons (CC BY-SA 4.0)'
   license: wikimedia
-  source: https://commons.wikimedia.org/wiki/File:Fa_Yu_Temple_-03-_Puerto_Princesa_City.jpg
+  source: https://commons.wikimedia.org/wiki/File:Puerto_Princesa_City_Baywalk_(Puerto_Princesa,_Palawan;_08-03-2023).jpg
   focus:
     x: 50
-    'y': 40
+    'y': 50
 tags:
   - puerto princesa
   - event

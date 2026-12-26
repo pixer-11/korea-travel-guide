@@ -14,15 +14,13 @@ eventOrganizer:
   url: https://www.jta-tennis.or.jp/
 eventFactsAsked: true
 heroImage:
-  url: https://upload.wikimedia.org/wikipedia/commons/3/3b/Toray_PPO_2009_Sabine_Lisicki-1.jpg
-  credit: 'Photo: Arcimboldo (Eckhard Pecher) / Wikimedia Commons (CC BY 3.0)'
+  url: https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Ariake_Coliseum_20220919a3.jpg/3840px-Ariake_Coliseum_20220919a3.jpg
+  credit: 'Photo: 江戸村のとくぞう / Wikimedia Commons (CC BY-SA 4.0)'
   license: wikimedia
-  source: https://commons.wikimedia.org/wiki/File:Toray_PPO_2009_Sabine_Lisicki-1.jpg
+  source: https://commons.wikimedia.org/wiki/File:Ariake_Coliseum_20220919a3.jpg
   focus:
-    x: 42
-    'y': 40
-    top: 32
-    bottom: 47
+    x: 50
+    'y': 45
 tags:
   - tokyo
   - event

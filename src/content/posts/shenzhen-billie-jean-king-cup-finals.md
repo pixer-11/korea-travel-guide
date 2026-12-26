@@ -26,13 +26,15 @@ aiGenerated: true
 draft: false
 eventRecurring: true
 heroImage:
-  url: https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/2022_NWSL_Championship_09_-_Billie_Jean_King.jpg/3840px-2022_NWSL_Championship_09_-_Billie_Jean_King.jpg
-  credit: 'Photo: Legoktm / Wikimedia Commons (CC BY-SA 4.0)'
+  url: https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Fed_Cup_Final_2016_FRA_vs_CZE_PPP_3555_%2831030096876%29.jpg/3840px-Fed_Cup_Final_2016_FRA_vs_CZE_PPP_3555_%2831030096876%29.jpg
+  credit: 'Photo: Peter Menzel / Wikimedia Commons (CC BY-SA 2.0)'
   license: wikimedia
-  source: https://commons.wikimedia.org/wiki/File:2022_NWSL_Championship_09_-_Billie_Jean_King.jpg
+  source: https://commons.wikimedia.org/wiki/File:Fed_Cup_Final_2016_FRA_vs_CZE_PPP_3555_(31030096876).jpg
   focus:
-    x: 35
-    'y': 35
+    x: 63
+    'y': 27
+    top: 22
+    bottom: 32
 eventOrganizer:
   name: International Tennis Federation
   url: https://www.itftennis.com

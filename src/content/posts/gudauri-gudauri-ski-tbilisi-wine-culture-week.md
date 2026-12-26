@@ -16,13 +16,13 @@ eventOffers:
   url: https://swallowdontspitwine.com/product/adventure-division/georgia/
 eventFactsAsked: true
 heroImage:
-  url: 'https://upload.wikimedia.org/wikipedia/commons/a/a4/232_Gudauri_mineral_spring_%281541503792%29.jpg'
-  credit: 'Photo: DAVID HOLT from London, England / Wikimedia Commons (CC BY-SA 2.0)'
+  url: https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/The_Caucasus_Mountains%2C_Georgia_-_CaucasusMts7998.jpg/3840px-The_Caucasus_Mountains%2C_Georgia_-_CaucasusMts7998.jpg
+  credit: 'Photo: lumoplank / Wikimedia Commons (CC0)'
   license: wikimedia
-  source: 'https://commons.wikimedia.org/wiki/File:232_Gudauri_mineral_spring_(1541503792).jpg'
+  source: https://commons.wikimedia.org/wiki/File:The_Caucasus_Mountains,_Georgia_-_CaucasusMts7998.jpg
   focus:
-    x: 50
-    y: 40
+    x: 65
+    'y': 45
 gallery: []
 tags:
   - gudauri

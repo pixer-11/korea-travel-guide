@@ -14,15 +14,13 @@ eventOffers:
   currency: AUD
 eventFactsAsked: true
 heroImage:
-  url: https://upload.wikimedia.org/wikipedia/commons/c/c9/Tom_Slingsby_aboard_Perpetual_Loyal_for_2014_Sydney_Hobart_Race.jpg
-  credit: 'Photo: Hpeterswald / Wikimedia Commons (CC BY-SA 3.0)'
+  url: https://upload.wikimedia.org/wikipedia/commons/0/04/2012_Sydney-Hobart_Start.jpg
+  credit: 'Photo: Albinfo / Wikimedia Commons (CC BY-SA 3.0)'
   license: wikimedia
-  source: https://commons.wikimedia.org/wiki/File:Tom_Slingsby_aboard_Perpetual_Loyal_for_2014_Sydney_Hobart_Race.jpg
+  source: https://commons.wikimedia.org/wiki/File:2012_Sydney-Hobart_Start.jpg
   focus:
-    x: 48
-    'y': 21
-    top: 2
-    bottom: 40
+    x: 50
+    'y': 45
 gallery:
   - url: https://upload.wikimedia.org/wikipedia/commons/0/0d/2012_Sydney-Hobart_NorthHead_boats.jpg
     credit: 'Photo: Albinfo / Wikimedia Commons (CC BY-SA 3.0)'

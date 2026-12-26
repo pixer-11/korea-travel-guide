@@ -11,13 +11,13 @@ eventRecurring: true
 eventVenue: LDLC Arena
 eventFactsAsked: true
 heroImage:
-  url: 'https://upload.wikimedia.org/wikipedia/commons/7/73/Cours_Lafayette_%28Lyon%29_de_nuit_en_janvier_2019.JPG'
-  credit: 'Photo: Benoît Prieur / Wikimedia Commons (CC0)'
+  url: https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/LDLC_Arena_-_D%C3%A9cines-Charpieu_%28FR69%29_-_2023-12-28_-_1.jpg/3840px-LDLC_Arena_-_D%C3%A9cines-Charpieu_%28FR69%29_-_2023-12-28_-_1.jpg
+  credit: 'Photo: Chabe01 / Wikimedia Commons (CC BY-SA 4.0)'
   license: wikimedia
-  source: 'https://commons.wikimedia.org/wiki/File:Cours_Lafayette_(Lyon)_de_nuit_en_janvier_2019.JPG'
+  source: https://commons.wikimedia.org/wiki/File:LDLC_Arena_-_D%C3%A9cines-Charpieu_(FR69)_-_2023-12-28_-_1.jpg
   focus:
     x: 50
-    y: 50
+    'y': 40
 gallery: []
 tags:
   - lyon

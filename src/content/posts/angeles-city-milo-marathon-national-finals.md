@@ -14,15 +14,13 @@ eventOrganizer:
   url: https://www.runrio.com
 eventFactsAsked: true
 heroImage:
-  url: https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Toni_J_milo_marathon_2017.jpg/1280px-Toni_J_milo_marathon_2017.jpg
-  credit: 'Photo: Tjedshaul / Wikimedia Commons (CC BY-SA 4.0)'
+  url: https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Clark_Parade_Grounds_Dec_2019.jpg/3840px-Clark_Parade_Grounds_Dec_2019.jpg
+  credit: 'Photo: Ralff Nestor Nacor / Wikimedia Commons (CC BY-SA 4.0)'
   license: wikimedia
-  source: https://commons.wikimedia.org/wiki/File:Toni_J_milo_marathon_2017.jpg
+  source: https://commons.wikimedia.org/wiki/File:Clark_Parade_Grounds_Dec_2019.jpg
   focus:
-    x: 49
-    'y': 21
-    top: 13
-    bottom: 28
+    x: 50
+    'y': 45
 gallery: []
 tags:
   - angeles city

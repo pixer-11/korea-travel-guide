@@ -11,13 +11,13 @@ eventRecurring: true
 eventVenue: Expo Santa Fe
 eventFactsAsked: true
 heroImage:
-  url: https://upload.wikimedia.org/wikipedia/commons/6/62/Time_Warp_%28Canada%27s_Wonderland%29_04.jpg
-  credit: 'Photo: https://www.flickr.com/photos/jmbone/ / Wikimedia Commons (CC BY-SA 2.0)'
+  url: https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Semana_Nacional_del_Emprendedor._Encuentro_con_emprendedores_y_empresarios._%2822071017861%29.jpg/3840px-Semana_Nacional_del_Emprendedor._Encuentro_con_emprendedores_y_empresarios._%2822071017861%29.jpg
+  credit: 'Photo: Presidencia de la República Mexicana / Wikimedia Commons (CC BY 2.0)'
   license: wikimedia
-  source: https://commons.wikimedia.org/wiki/File:Time_Warp_(Canada%27s_Wonderland)_04.jpg
+  source: https://commons.wikimedia.org/wiki/File:Semana_Nacional_del_Emprendedor._Encuentro_con_emprendedores_y_empresarios._(22071017861).jpg
   focus:
-    x: 45
-    'y': 40
+    x: 60
+    'y': 30
 gallery: []
 tags:
   - mexico city

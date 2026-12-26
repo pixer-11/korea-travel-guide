@@ -17,13 +17,13 @@ eventOffers:
   url: https://www.daytonainternationalspeedway.com/events/rolex24-at-daytona/
 eventFactsAsked: true
 heroImage:
-  url: https://upload.wikimedia.org/wikipedia/commons/2/25/2023RolexDaytonaLeMansWinnercaseback_%28cropped%29.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/CadillacVLMDhwithPorsche963s_%28cropped%29.jpg/3840px-CadillacVLMDhwithPorsche963s_%28cropped%29.jpg
   credit: 'Photo: 350z33 / Wikimedia Commons (CC BY-SA 4.0)'
   license: wikimedia
-  source: https://commons.wikimedia.org/wiki/File:2023RolexDaytonaLeMansWinnercaseback_(cropped).jpg
+  source: https://commons.wikimedia.org/wiki/File:CadillacVLMDhwithPorsche963s_(cropped).jpg
   focus:
-    x: 45
-    'y': 45
+    x: 60
+    'y': 55
 gallery:
   - url: https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Manila_Pen_December_13_2026_Rolex_Oyster_Perpetual_04.jpg/3840px-Manila_Pen_December_13_2026_Rolex_Oyster_Perpetual_04.jpg
     credit: 'Photo: P1898 / Wikimedia Commons (CC BY 4.0)'

@@ -14,13 +14,13 @@ eventPerformer:
   kind: group
 eventFactsAsked: true
 heroImage:
-  url: 'https://upload.wikimedia.org/wikipedia/commons/6/60/Nanterre_-_Parc_des_Anciennes_Mairies_-_1.JPG'
-  credit: 'Photo: Misaki Imaoka Sanson / Wikimedia Commons (CC BY-SA 4.0)'
+  url: https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Entr%C3%A9e_4_Paris_D%C3%A9fense_Arena_-_Nanterre_%28FR92%29_-_2022-07-24_-_1.jpg/3840px-Entr%C3%A9e_4_Paris_D%C3%A9fense_Arena_-_Nanterre_%28FR92%29_-_2022-07-24_-_1.jpg
+  credit: 'Photo: Chabe01 / Wikimedia Commons (CC BY-SA 4.0)'
   license: wikimedia
-  source: 'https://commons.wikimedia.org/wiki/File:Nanterre_-_Parc_des_Anciennes_Mairies_-_1.JPG'
+  source: https://commons.wikimedia.org/wiki/File:Entr%C3%A9e_4_Paris_D%C3%A9fense_Arena_-_Nanterre_(FR92)_-_2022-07-24_-_1.jpg
   focus:
     x: 50
-    y: 50
+    'y': 40
 gallery: []
 tags:
   - nanterre

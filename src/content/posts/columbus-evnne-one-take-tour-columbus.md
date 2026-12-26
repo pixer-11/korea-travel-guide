@@ -15,13 +15,13 @@ eventPerformer:
   kind: group
 eventFactsAsked: true
 heroImage:
-  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Columbus_Bridge-Columbus_MS.jpg/1280px-Columbus_Bridge-Columbus_MS.jpg'
-  credit: 'Photo: rossograph (CC BY-SA 4.0)'
+  url: https://upload.wikimedia.org/wikipedia/commons/3/36/Columbus_Scioto_Mile_%28cropped%29.jpg
+  credit: 'Photo: Scott / Wikimedia Commons (CC BY-SA 2.0)'
   license: wikimedia
-  source: 'File:Columbus Bridge-Columbus MS.jpg'
+  source: https://commons.wikimedia.org/wiki/File:Columbus_Scioto_Mile_(cropped).jpg
   focus:
-    x: 50
-    y: 50
+    x: 60
+    'y': 45
 gallery: []
 tags:
   - columbus

@@ -14,13 +14,13 @@ eventOffers:
   currency: JPY
 eventFactsAsked: true
 heroImage:
-  url: https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Naha_Okinawa_Japan_Naha-City-Hall-01.jpg/1280px-Naha_Okinawa_Japan_Naha-City-Hall-01.jpg
-  credit: 'Photo: CEphoto, Uwe Aranas (CC BY-SA 3.0)'
+  url: https://upload.wikimedia.org/wikipedia/commons/7/7c/Naha_Tug_of_War.jpg
+  credit: 'Photo: 那覇市観光協会 / Wikimedia Commons (CC BY-SA 2.1 jp)'
   license: wikimedia
-  source: File:Naha Okinawa Japan Naha-City-Hall-01.jpg
+  source: https://commons.wikimedia.org/wiki/File:Naha_Tug_of_War.jpg
   focus:
-    x: 50
-    'y': 45
+    x: 45
+    'y': 55
 gallery: []
 tags:
   - naha

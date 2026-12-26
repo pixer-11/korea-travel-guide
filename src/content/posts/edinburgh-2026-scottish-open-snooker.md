@@ -14,13 +14,13 @@ eventOrganizer:
   url: https://www.wst.tv/
 eventFactsAsked: true
 heroImage:
-  url: 'https://upload.wikimedia.org/wikipedia/commons/c/c4/Edinburgh_Castle_from_Grass_Market.jpg'
-  credit: 'Photo: George Washington Wilson / Adam Cuerden / Wikimedia Commons (Public domain)'
+  url: https://upload.wikimedia.org/wikipedia/commons/2/25/Edinburgh_skyline_from_Calton_Hill_-_geograph.org.uk_-_7467002.jpg
+  credit: 'Photo: Jim Barton / Wikimedia Commons (CC BY-SA 2.0)'
   license: wikimedia
-  source: 'https://commons.wikimedia.org/wiki/File:Edinburgh_Castle_from_Grass_Market.jpg'
+  source: https://commons.wikimedia.org/wiki/File:Edinburgh_skyline_from_Calton_Hill_-_geograph.org.uk_-_7467002.jpg
   focus:
-    x: 50
-    y: 35
+    x: 60
+    'y': 40
 gallery: []
 tags:
   - edinburgh

@@ -14,13 +14,13 @@ eventOffers:
   currency: MNT
 eventFactsAsked: true
 heroImage:
-  url: 'https://upload.wikimedia.org/wikipedia/commons/6/65/Ulaanbaatar%2C_Mongolia_%28ASTER%29.jpg'
-  credit: 'Photo: NASA/METI/AIST/Japan Space Systems, and U.S./Japan ASTER / Wikimedia Commons (Public domain)'
+  url: https://upload.wikimedia.org/wikipedia/commons/8/83/S%C3%BCkhbaatar_Square.jpg
+  credit: 'Photo: Bernard Gagnon / Wikimedia Commons (CC0)'
   license: wikimedia
-  source: 'https://commons.wikimedia.org/wiki/File:Ulaanbaatar,_Mongolia_(ASTER).jpg'
+  source: https://commons.wikimedia.org/wiki/File:S%C3%BCkhbaatar_Square.jpg
   focus:
     x: 50
-    y: 50
+    'y': 50
 gallery: []
 tags:
   - ulaanbaatar

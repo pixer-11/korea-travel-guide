@@ -11,13 +11,13 @@ eventVerifiedOn: '2026-12-16'
 eventRecurring: true
 eventFactsAsked: true
 heroImage:
-  url: https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/21-1-31%2C_rallye_Monte-Carlo%2C_vue_g%C3%A9n%C3%A9rale_-_btv1b532384770.jpg/3840px-21-1-31%2C_rallye_Monte-Carlo%2C_vue_g%C3%A9n%C3%A9rale_-_btv1b532384770.jpg
-  credit: 'Photo: Agence Rol. Agence photographique (commanditaire) / Wikimedia Commons (Public domain)'
+  url: https://upload.wikimedia.org/wikipedia/commons/f/f7/Rhys_Yates_%26_James_Morgan%2C_M-Sport_Ford_Fiesta_Rally2%2C_Rallye_Monte-Carlo_2020.jpg
+  credit: 'Photo: PushingPace / Wikimedia Commons (CC BY-SA 4.0)'
   license: wikimedia
-  source: https://commons.wikimedia.org/wiki/File:21-1-31,_rallye_Monte-Carlo,_vue_g%C3%A9n%C3%A9rale_-_btv1b532384770.jpg
+  source: https://commons.wikimedia.org/wiki/File:Rhys_Yates_%26_James_Morgan,_M-Sport_Ford_Fiesta_Rally2,_Rallye_Monte-Carlo_2020.jpg
   focus:
-    x: 55
-    'y': 55
+    x: 68
+    'y': 62
 gallery: []
 tags:
   - monaco

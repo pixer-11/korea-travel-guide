@@ -14,13 +14,15 @@ eventPerformer:
   kind: group
 eventFactsAsked: true
 heroImage:
-  url: https://upload.wikimedia.org/wikipedia/commons/7/71/Evoque-westlife-oman-2_%285627087235%29.jpg
-  credit: 'Photo: Land Rover MENA / Wikimedia Commons (CC BY 2.0)'
+  url: https://upload.wikimedia.org/wikipedia/commons/d/de/Westlife_2011_2.jpg
+  credit: 'Photo: Khánh Hmoong from Nha Trang, Vietnam / Wikimedia Commons (CC BY 2.0)'
   license: wikimedia
-  source: https://commons.wikimedia.org/wiki/File:Evoque-westlife-oman-2_(5627087235).jpg
+  source: https://commons.wikimedia.org/wiki/File:Westlife_2011_2.jpg
   focus:
-    x: 50
-    'y': 40
+    x: 18
+    'y': 24
+    top: 15
+    bottom: 32
 gallery: []
 tags:
   - kuala lumpur

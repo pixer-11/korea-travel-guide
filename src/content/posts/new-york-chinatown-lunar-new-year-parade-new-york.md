@@ -17,13 +17,13 @@ eventOffers:
   currency: USD
 eventFactsAsked: true
 heroImage:
-  url: https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/2024_Oakland_Chinatown_Lunar_New_Year_Parade_-_drummers.jpg/3840px-2024_Oakland_Chinatown_Lunar_New_Year_Parade_-_drummers.jpg
-  credit: 'Photo: Firstcultural / Wikimedia Commons (CC0)'
+  url: https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Kimlau_Memorial_Arch_and_Statue_of_Lin_Zexu%2C_Chatham_Square%2C_Chinatown%2C_Manhattan%2C_New_York_%287237354944%29.jpg/3840px-Kimlau_Memorial_Arch_and_Statue_of_Lin_Zexu%2C_Chatham_Square%2C_Chinatown%2C_Manhattan%2C_New_York_%287237354944%29.jpg
+  credit: 'Photo: Ken Lund from Reno, Nevada, USA / Wikimedia Commons (CC BY-SA 2.0)'
   license: wikimedia
-  source: https://commons.wikimedia.org/wiki/File:2024_Oakland_Chinatown_Lunar_New_Year_Parade_-_drummers.jpg
+  source: https://commons.wikimedia.org/wiki/File:Kimlau_Memorial_Arch_and_Statue_of_Lin_Zexu,_Chatham_Square,_Chinatown,_Manhattan,_New_York_(7237354944).jpg
   focus:
-    x: 70
-    'y': 55
+    x: 50
+    'y': 45
 gallery: []
 tags:
   - new york

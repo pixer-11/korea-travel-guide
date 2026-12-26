@@ -17,13 +17,15 @@ eventPerformer:
   kind: person
 eventFactsAsked: true
 heroImage:
-  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/0456Plaridel_Bulacan_Landmarks_15.jpg/1280px-0456Plaridel_Bulacan_Landmarks_15.jpg'
-  credit: 'Photo: Judgefloro (CC0)'
+  url: https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/IU_at_The_Golden_Hour_concert_in_Seoul%2C_18_September_2022_02.jpg/3840px-IU_at_The_Golden_Hour_concert_in_Seoul%2C_18_September_2022_02.jpg
+  credit: 'Photo: Selfiepod / Wikimedia Commons (CC BY 4.0)'
   license: wikimedia
-  source: 'File:0456Plaridel Bulacan Landmarks 15.jpg'
+  source: https://commons.wikimedia.org/wiki/File:IU_at_The_Golden_Hour_concert_in_Seoul,_18_September_2022_02.jpg
   focus:
-    x: 50
-    y: 45
+    x: 49
+    'y': 24
+    top: 16
+    bottom: 32
 gallery: []
 tags:
   - bulacan

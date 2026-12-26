@@ -10,15 +10,13 @@ eventEndDate: '2026-12-06'
 eventRecurring: true
 eventFactsAsked: true
 heroImage:
-  url: https://upload.wikimedia.org/wikipedia/commons/d/df/Gran_Canaria_Maraton_EM1B2577_%2832315048252%29.jpg
-  credit: 'Photo: Bengt Nyman from Vaxholm, Sweden / Wikimedia Commons (CC BY 2.0)'
+  url: https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Malec%C3%B3n_de_Mazatl%C3%A1n%2C_4_de_marzo_de_2025.jpg/3840px-Malec%C3%B3n_de_Mazatl%C3%A1n%2C_4_de_marzo_de_2025.jpg
+  credit: 'Photo: DogeGamer2015MZT / Wikimedia Commons (CC0)'
   license: wikimedia
-  source: https://commons.wikimedia.org/wiki/File:Gran_Canaria_Maraton_EM1B2577_(32315048252).jpg
+  source: https://commons.wikimedia.org/wiki/File:Malec%C3%B3n_de_Mazatl%C3%A1n,_4_de_marzo_de_2025.jpg
   focus:
-    x: 50
-    'y': 30
-    top: 0
-    bottom: 60
+    x: 80
+    'y': 40
 gallery: []
 tags:
   - mazatlán

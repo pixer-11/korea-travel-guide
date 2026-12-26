@@ -15,13 +15,13 @@ eventPerformer:
   kind: group
 eventFactsAsked: true
 heroImage:
-  url: https://upload.wikimedia.org/wikipedia/commons/7/71/Tomos_NTX_%282%29.jpg
-  credit: 'Photo: Shabicht / Wikimedia Commons (CC BY-SA 4.0)'
+  url: https://upload.wikimedia.org/wikipedia/commons/d/d1/Cologne_-_panoramic_image_of_the_old_town_at_dusk_%28cropped1%29.jpg
+  credit: 'Photo: Cologne_-_Panoramic_Image_of_the_old_town_at_dusk.jpg: / Wikimedia Commons (CC BY-SA 3.0)'
   license: wikimedia
-  source: https://commons.wikimedia.org/wiki/File:Tomos_NTX_(2).jpg
+  source: https://commons.wikimedia.org/wiki/File:Cologne_-_panoramic_image_of_the_old_town_at_dusk_(cropped1).jpg
   focus:
-    x: 55
-    'y': 45
+    x: 54
+    'y': 40
 gallery: []
 tags:
   - cologne

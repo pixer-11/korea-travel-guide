@@ -12,13 +12,13 @@ eventRecurring: true
 eventVenue: Avenue des Champs-Élysées
 eventFactsAsked: true
 heroImage:
-  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Boutique_Lancel%2C_Champs_Elys%C3%A9es%2C_Paris.jpg/3840px-Boutique_Lancel%2C_Champs_Elys%C3%A9es%2C_Paris.jpg'
-  credit: 'Photo: Yann Forget / Wikimedia Commons (CC BY-SA 4.0)'
+  url: https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Arc_de_Triomphe%2C_Avenue_des_Champs-%C3%89lys%C3%A9es%2C_Paris%2C_France_%28_Ank_Kumar_%2C_Infosys_Limited_%29_03.jpg/3840px-Arc_de_Triomphe%2C_Avenue_des_Champs-%C3%89lys%C3%A9es%2C_Paris%2C_France_%28_Ank_Kumar_%2C_Infosys_Limited_%29_03.jpg
+  credit: 'Photo: Ank Kumar / Wikimedia Commons (CC BY-SA 4.0)'
   license: wikimedia
-  source: 'https://commons.wikimedia.org/wiki/File:Boutique_Lancel,_Champs_Elys%C3%A9es,_Paris.jpg'
+  source: https://commons.wikimedia.org/wiki/File:Arc_de_Triomphe,_Avenue_des_Champs-%C3%89lys%C3%A9es,_Paris,_France_(_Ank_Kumar_,_Infosys_Limited_)_03.jpg
   focus:
-    x: 50
-    y: 45
+    x: 45
+    'y': 45
 tags:
   - paris
   - event

@@ -13,13 +13,15 @@ eventOffers:
   currency: MNT
 eventFactsAsked: true
 heroImage:
-  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Ulaanbaatar_Pollution.jpg/3840px-Ulaanbaatar_Pollution.jpg'
-  credit: 'Photo: Quintin Soloviev / Wikimedia Commons (CC0)'
+  url: https://upload.wikimedia.org/wikipedia/commons/8/86/The_Big_Statue_of_Chinggis_Khaan.JPG
+  credit: 'Photo: Shoyuramen / Wikimedia Commons (CC BY-SA 3.0)'
   license: wikimedia
-  source: 'https://commons.wikimedia.org/wiki/File:Ulaanbaatar_Pollution.jpg'
+  source: https://commons.wikimedia.org/wiki/File:The_Big_Statue_of_Chinggis_Khaan.JPG
   focus:
-    x: 25
-    y: 35
+    x: 53
+    'y': 21
+    top: 12
+    bottom: 29
 gallery: []
 tags:
   - ulaanbaatar

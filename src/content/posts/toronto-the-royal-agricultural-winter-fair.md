@@ -16,13 +16,13 @@ eventOffers:
   url: https://www.royalfair.org
 eventFactsAsked: true
 heroImage:
-  url: https://upload.wikimedia.org/wikipedia/commons/0/04/Coliseum_exterior_photo_ca_1922.jpg
-  credit: 'Photo: Unknown authorUnknown author / Wikimedia Commons (Public domain)'
+  url: https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Horse_Show_at_the_2026_Royal_Agricultural_Winter_Fair_1.jpg/3840px-Horse_Show_at_the_2026_Royal_Agricultural_Winter_Fair_1.jpg
+  credit: 'Photo: Gogerr / Wikimedia Commons (CC BY-SA 4.0)'
   license: wikimedia
-  source: https://commons.wikimedia.org/wiki/File:Coliseum_exterior_photo_ca_1922.jpg
+  source: https://commons.wikimedia.org/wiki/File:Horse_Show_at_the_2026_Royal_Agricultural_Winter_Fair_1.jpg
   focus:
     x: 50
-    'y': 30
+    'y': 50
 gallery:
   - url: https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Royal_Agricultural_Winter_Fair.jpg/3840px-Royal_Agricultural_Winter_Fair.jpg
     credit: 'Photo: Matt MacGillivray from Toronto, Canada / Wikimedia Commons (CC BY 2.0)'

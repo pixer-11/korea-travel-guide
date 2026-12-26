@@ -15,13 +15,13 @@ eventOrganizer:
   url: https://www.wst.tv
 eventFactsAsked: true
 heroImage:
-  url: 'https://upload.wikimedia.org/wikipedia/commons/5/5d/YuShan_Mt_skyline_9030.jpg'
-  credit: 'Photo: Lee ming hsien / Wikimedia Commons (CC BY-SA 4.0)'
+  url: https://upload.wikimedia.org/wikipedia/commons/a/a9/Yushan_Chengqiang_2018.01.03_13-41-15.jpg
+  credit: 'Photo: Zhangzhugang / Wikimedia Commons (CC BY-SA 4.0)'
   license: wikimedia
-  source: 'https://commons.wikimedia.org/wiki/File:YuShan_Mt_skyline_9030.jpg'
+  source: https://commons.wikimedia.org/wiki/File:Yushan_Chengqiang_2018.01.03_13-41-15.jpg
   focus:
     x: 50
-    y: 45
+    'y': 45
 gallery: []
 tags:
   - yushan

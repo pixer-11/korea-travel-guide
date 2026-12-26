@@ -13,13 +13,13 @@ eventOffers:
   url: https://www.takbo.ph/
 eventFactsAsked: true
 heroImage:
-  url: https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Robinsons_Dumaguete.jpg/3840px-Robinsons_Dumaguete.jpg
-  credit: 'Photo: Kingprince2424 / Wikimedia Commons (CC0)'
+  url: https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Monument_of_Dr._Jose_Rizal_in_Dumaguete_City_09.jpg/3840px-Monument_of_Dr._Jose_Rizal_in_Dumaguete_City_09.jpg
+  credit: 'Photo: Iampjanz / Wikimedia Commons (CC BY-SA 4.0)'
   license: wikimedia
-  source: https://commons.wikimedia.org/wiki/File:Robinsons_Dumaguete.jpg
+  source: https://commons.wikimedia.org/wiki/File:Monument_of_Dr._Jose_Rizal_in_Dumaguete_City_09.jpg
   focus:
-    x: 50
-    'y': 50
+    x: 57
+    'y': 55
 gallery: []
 tags:
   - dumaguete

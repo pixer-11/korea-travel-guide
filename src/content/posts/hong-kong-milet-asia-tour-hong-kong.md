@@ -15,13 +15,13 @@ eventPerformer:
   kind: person
 eventFactsAsked: true
 heroImage:
-  url: 'https://upload.wikimedia.org/wikipedia/commons/c/ca/Hong_Kong_Disneyland_Main_Street.jpg'
-  credit: 'Photo: Louiemantia / Wikimedia Commons (CC BY-SA 4.0)'
+  url: https://upload.wikimedia.org/wikipedia/commons/a/a9/HK_Arena_AsiaWorld-Expo_west_side_n_Hong_Kong_Logo.JPG
+  credit: 'Photo: Midloa / Wikimedia Commons (CC BY-SA 3.0)'
   license: wikimedia
-  source: 'https://commons.wikimedia.org/wiki/File:Hong_Kong_Disneyland_Main_Street.jpg'
+  source: https://commons.wikimedia.org/wiki/File:HK_Arena_AsiaWorld-Expo_west_side_n_Hong_Kong_Logo.JPG
   focus:
-    x: 50
-    y: 45
+    x: 45
+    'y': 35
 gallery: []
 tags:
   - hong kong

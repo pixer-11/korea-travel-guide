@@ -28,13 +28,13 @@ faq:
 aiGenerated: true
 draft: false
 heroImage:
-  url: https://upload.wikimedia.org/wikipedia/commons/d/de/Cappadocia_19.JPG
-  credit: 'Photo: Sanjageni / Wikimedia Commons (CC BY-SA 4.0)'
+  url: https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Cappadocia_Goreme_hike_red_valley_fairy_chimneys_badlands.jpg/3840px-Cappadocia_Goreme_hike_red_valley_fairy_chimneys_badlands.jpg
+  credit: 'Photo: Aquinoxmedia / Wikimedia Commons (CC BY-SA 4.0)'
   license: wikimedia
-  source: https://commons.wikimedia.org/wiki/File:Cappadocia_19.JPG
+  source: https://commons.wikimedia.org/wiki/File:Cappadocia_Goreme_hike_red_valley_fairy_chimneys_badlands.jpg
   focus:
     x: 55
-    'y': 40
+    'y': 45
 ---
 ## A race run on soft rock
 

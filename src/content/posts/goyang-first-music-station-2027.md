@@ -11,13 +11,13 @@ eventRecurring: true
 eventVenue: KINTEX
 eventFactsAsked: true
 heroImage:
-  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Goyang.jpg/3840px-Goyang.jpg'
-  credit: 'Photo: Brücke-Osteuropa / Wikimedia Commons (CC0)'
+  url: https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/%E9%AB%98%E9%99%BD%E5%B8%82%E5%85%AC%E5%9C%92_2017-06-29_01.jpg/3840px-%E9%AB%98%E9%99%BD%E5%B8%82%E5%85%AC%E5%9C%92_2017-06-29_01.jpg
+  credit: 'Photo: Cookai1205 / Wikimedia Commons (CC BY-SA 4.0)'
   license: wikimedia
-  source: 'https://commons.wikimedia.org/wiki/File:Goyang.jpg'
+  source: https://commons.wikimedia.org/wiki/File:%E9%AB%98%E9%99%BD%E5%B8%82%E5%85%AC%E5%9C%92_2017-06-29_01.jpg
   focus:
     x: 50
-    y: 50
+    'y': 50
 gallery: []
 tags:
   - goyang

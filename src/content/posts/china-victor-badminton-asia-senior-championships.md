@@ -36,7 +36,8 @@ faq:
   - q: How do I pay for food and transport around the venue?
     a: Alipay and WeChat Pay are used almost everywhere in China. Both apps let foreign visitors link an international bank card. Train tickets are sold on the 12306 national railway platform and are tied to your passport.
 aiGenerated: true
-draft: false
+draft: true
+heldReason: wrong-country
 ---
 ## Seven days of badminton for veteran players
 

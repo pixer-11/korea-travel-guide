@@ -14,13 +14,13 @@ eventOffers:
   currency: JPY
 eventFactsAsked: true
 heroImage:
-  url: https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Observation_deck_at_Kyoto_Tower_with_staff_cleaning_the_windows%2C_Japan.jpg/3840px-Observation_deck_at_Kyoto_Tower_with_staff_cleaning_the_windows%2C_Japan.jpg
-  credit: 'Photo: Basile Morin / Wikimedia Commons (CC BY-SA 4.0)'
+  url: https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/20111023_Jidai_0061.jpg/3840px-20111023_Jidai_0061.jpg
+  credit: 'Photo: Rainer Haeßner / Wikimedia Commons (CC BY-SA 3.0)'
   license: wikimedia
-  source: https://commons.wikimedia.org/wiki/File:Observation_deck_at_Kyoto_Tower_with_staff_cleaning_the_windows,_Japan.jpg
+  source: https://commons.wikimedia.org/wiki/File:20111023_Jidai_0061.jpg
   focus:
     x: 50
-    'y': 45
+    'y': 30
 gallery: []
 tags:
   - kyoto

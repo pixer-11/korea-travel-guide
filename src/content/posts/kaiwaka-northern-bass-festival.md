@@ -11,13 +11,13 @@ eventRecurring: true
 eventVenue: Worsfold Farm
 eventFactsAsked: true
 heroImage:
-  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Kaiwaka_dove.jpg/3840px-Kaiwaka_dove.jpg'
-  credit: 'Photo: Gadfium / Wikimedia Commons (CC0)'
+  url: https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Kaiwaka_1.jpg/3840px-Kaiwaka_1.jpg
+  credit: 'Photo: LBM1948 / Wikimedia Commons (CC BY-SA 4.0)'
   license: wikimedia
-  source: 'https://commons.wikimedia.org/wiki/File:Kaiwaka_dove.jpg'
+  source: https://commons.wikimedia.org/wiki/File:Kaiwaka_1.jpg
   focus:
     x: 50
-    y: 45
+    'y': 50
 gallery: []
 tags:
   - kaiwaka

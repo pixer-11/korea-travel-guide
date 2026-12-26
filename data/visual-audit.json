@@ -1468,6 +1468,12 @@
   "reason": "event publish gate: Figure/speed skater athlete, valid for skating event hero",
   "at": "2026-12-23T21:03:57.582Z"
  },
+ "almaty-isu-four-continents-figure-skating-championships-2027\u0001https://upload.wikimedia.org/wikipedia/commons/9/93/Ice_Palace_%22Almaty_Arena%22.jpg": {
+  "slug": "almaty-isu-four-continents-figure-skating-championships-2027",
+  "verdict": "MATCH",
+  "reason": "hand-picked: the arena it is held in, not a speed skating rink in another city — Shows Almaty Arena venue exterior clearly",
+  "at": "2026-12-26T02:42:31.768Z"
+ },
  "almaty-kok-tobe-hill\u0001https://fastly.4sqi.net/img/general/original/550781571_nPuhy9UcRUq84yxnG6Y9ljBm_sQ_G_OFav-ajAe6sjg.jpg": {
   "slug": "almaty-kok-tobe-hill",
   "verdict": "MATCH",
@@ -1594,6 +1600,18 @@
   "verdict": "MATCH",
   "reason": "event publish gate: Athlete with race bib at Milo Marathon event",
   "at": "2026-10-29T00:35:01.910Z"
+ },
+ "angeles-city-milo-marathon-national-finals\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Clark_Parade_Grounds_Dec_2019.jpg/3840px-Clark_Parade_Grounds_Dec_2019.jpg": {
+  "slug": "angeles-city-milo-marathon-national-finals",
+  "verdict": "MATCH",
+  "reason": "hand-picked: the ground the race starts on, not a stranger's portrait — Clark Parade Grounds sign, venue area in Angeles City",
+  "at": "2026-12-26T02:49:35.695Z"
+ },
+ "angono-higantes-festival\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Giants_of_Joy.jpg/3840px-Giants_of_Joy.jpg": {
+  "slug": "angono-higantes-festival",
+  "verdict": "MATCH",
+  "reason": "hand-picked: the festival itself, not a garden gate — Giant higante puppet shown at festival, representative hero image",
+  "at": "2026-12-26T02:49:42.315Z"
  },
  "ankara-an-tkabir\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Ataturk%27s_Mausoleum_%286225341313%29.jpg/1920px-Ataturk%27s_Mausoleum_%286225341313%29.jpg": {
   "slug": "ankara-an-tkabir",
@@ -5493,6 +5511,12 @@
   "reason": "patrol reject: Visible photographer watermark overlaid on image",
   "at": "2026-11-25T21:19:35.961Z"
  },
+ "bengaluru-bengaluru-open-atp-125\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Vidhana_Soudha%2C_front_%2801%29.jpg/3840px-Vidhana_Soudha%2C_front_%2801%29.jpg": {
+  "slug": "bengaluru-bengaluru-open-atp-125",
+  "verdict": "MATCH",
+  "reason": "hand-picked: the city's best-known building, not an apartment block — Vidhana Soudha, recognizable landmark building in Bengaluru",
+  "at": "2026-12-26T03:32:07.588Z"
+ },
  "bengaluru-bengaluru-palace\u0001https://upload.wikimedia.org/wikipedia/commons/8/8f/Bangalore_Mysore_Maharaja_Palace.jpg": {
   "slug": "bengaluru-bengaluru-palace",
   "verdict": "MATCH",
@@ -5968,6 +5992,12 @@
   "verdict": "MATCH",
   "reason": "event publish gate: White salt desert landscape matches Rann of Kutch venue",
   "at": "2026-11-25T20:55:43.159Z"
+ },
+ "bhuj-rann-utsav-kutch-desert-festival\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Rann_utsav_01.jpg/3840px-Rann_utsav_01.jpg": {
+  "slug": "bhuj-rann-utsav-kutch-desert-festival",
+  "verdict": "MATCH",
+  "reason": "hand-picked: the festival's own tent city — Crowd on white salt desert at sunset, Rann Utsav venue",
+  "at": "2026-12-26T02:42:37.980Z"
  },
  "bilbao-cafe-bar-bilbao\u0001https://upload.wikimedia.org/wikipedia/commons/4/44/Caf%C3%A9_Bar_Bilbao_kafetegi_historikoaren_sarrera.jpg": {
   "slug": "bilbao-cafe-bar-bilbao",
@@ -7461,6 +7491,18 @@
   "verdict": "MATCH",
   "reason": "publish gate: Aerial view of boardwalk through nature park, Singapore skyline",
   "at": "2026-09-14T07:47:24.666Z"
+ },
+ "bulacan-iu-world-tour-manila\u0001https://upload.wikimedia.org/wikipedia/commons/d/d9/IU_at_The_Golden_Hour_concert_in_Seoul%2C_18_September_2022_23.jpg": {
+  "slug": "bulacan-iu-world-tour-manila",
+  "verdict": "MATCH",
+  "reason": "hand-picked: the performer, not a town hall gate — Photo of IU, the performer, valid hero",
+  "at": "2026-12-26T03:32:13.819Z"
+ },
+ "bulacan-iu-world-tour-manila\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/IU_at_The_Golden_Hour_concert_in_Seoul%2C_18_September_2022_02.jpg/3840px-IU_at_The_Golden_Hour_concert_in_Seoul%2C_18_September_2022_02.jpg": {
+  "slug": "bulacan-iu-world-tour-manila",
+  "verdict": "MATCH",
+  "reason": "hand-picked: same concert without the fan-site mark in the corner — Performer singing on stage, valid hero for tour event",
+  "at": "2026-12-26T05:20:04.357Z"
  },
  "buleleng-pemuteran-bay-festival\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Damai.jpg/3840px-Damai.jpg": {
   "slug": "buleleng-pemuteran-bay-festival",
@@ -9199,6 +9241,18 @@
   "reason": "event publish gate: ATP Challenger Tour match, player serving on court",
   "at": "2026-11-09T00:44:52.364Z"
  },
+ "chennai-chennai-open-international-grandmaster-chess-tournament\u0001https://upload.wikimedia.org/wikipedia/commons/2/2e/Marina_Beach_Road_5.jpg": {
+  "slug": "chennai-chennai-open-international-grandmaster-chess-tournament",
+  "verdict": "MATCH",
+  "reason": "hand-picked: Chennai seafront, brighter than a college wall — Aerial coastal cityscape view of Chennai beach and buildings",
+  "at": "2026-12-26T02:43:10.301Z"
+ },
+ "chennai-chennai-open-international-grandmaster-chess-tournament\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Chennai_Central_Railway_Station.jpg/3840px-Chennai_Central_Railway_Station.jpg": {
+  "slug": "chennai-chennai-open-international-grandmaster-chess-tournament",
+  "verdict": "MATCH",
+  "reason": "hand-picked: the city's best known building instead of the back of a housing block — Recognisable Chennai Central railway station exterior view",
+  "at": "2026-12-26T05:20:16.565Z"
+ },
  "chennai-government-museum-chennai\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Madras_museum_theatre_in_October_2007.jpg/1920px-Madras_museum_theatre_in_October_2007.jpg": {
   "slug": "chennai-government-museum-chennai",
   "verdict": "MATCH",
@@ -10467,6 +10521,12 @@
   "reason": "event publish gate: Shows NTX branded motorcycle, matches event's named model/type",
   "at": "2026-12-13T21:00:48.668Z"
  },
+ "cologne-ntx-2027-europe-tour-x-connect-cologne\u0001https://upload.wikimedia.org/wikipedia/commons/d/d1/Cologne_-_panoramic_image_of_the_old_town_at_dusk_%28cropped1%29.jpg": {
+  "slug": "cologne-ntx-2027-europe-tour-x-connect-cologne",
+  "verdict": "MATCH",
+  "reason": "hand-picked: the city it is held in, not a motorcycle that shares three letters — Cologne Cathedral and bridge skyline, well lit at night",
+  "at": "2026-12-26T03:32:25.239Z"
+ },
  "cologne-rheingarten\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Cologne_Rheingarten_%2853442390856%29.jpg/3840px-Cologne_Rheingarten_%2853442390856%29.jpg": {
   "slug": "cologne-rheingarten",
   "verdict": "MATCH",
@@ -10508,6 +10568,12 @@
   "verdict": "MISMATCH",
   "reason": "patrol reject: Logo/badge image, not the venue or performer",
   "at": "2026-12-13T21:28:43.943Z"
+ },
+ "columbus-evnne-one-take-tour-columbus\u0001https://upload.wikimedia.org/wikipedia/commons/3/36/Columbus_Scioto_Mile_%28cropped%29.jpg": {
+  "slug": "columbus-evnne-one-take-tour-columbus",
+  "verdict": "MATCH",
+  "reason": "hand-picked: Columbus, Ohio, not the bridge in Columbus, Mississippi — Columbus skyline with river and bridges, accurate city view",
+  "at": "2026-12-26T04:17:18.338Z"
  },
  "cordoba-alcazar-de-los-reyes-cristianos\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Cordoba-6_%2848026780817%29.jpg/1920px-Cordoba-6_%2848026780817%29.jpg": {
   "slug": "cordoba-alcazar-de-los-reyes-cristianos",
@@ -11095,6 +11161,12 @@
   "reason": "publish gate: Monastery buildings in Mongolian desert landscape, representative view",
   "at": "2026-10-12T08:03:15.414Z"
  },
+ "dalanzadgad-thousand-camel-festival\u0001https://upload.wikimedia.org/wikipedia/commons/f/fb/Camel_breeder_family.jpg": {
+  "slug": "dalanzadgad-thousand-camel-festival",
+  "verdict": "MATCH",
+  "reason": "hand-picked: the festival itself, not the airport — Camels with traditional dress, fits festival venue theme",
+  "at": "2026-12-26T04:00:22.564Z"
+ },
  "dallas-boynextdoor-knock-on-vol-2-tour\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/BoyNextDoor_at_Music_Bank%2C_2023_%2820230908%29.jpg/3840px-BoyNextDoor_at_Music_Bank%2C_2023_%2820230908%29.jpg": {
   "slug": "dallas-boynextdoor-knock-on-vol-2-tour",
   "verdict": "MATCH",
@@ -11231,6 +11303,12 @@
   "verdict": "MATCH",
   "reason": "event publish gate: Rolex watch commemorating event, relevant to Rolex 24 Daytona",
   "at": "2026-12-20T20:51:42.346Z"
+ },
+ "daytona-beach-rolex-24-at-daytona\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/CadillacVLMDhwithPorsche963s_%28cropped%29.jpg/3840px-CadillacVLMDhwithPorsche963s_%28cropped%29.jpg": {
+  "slug": "daytona-beach-rolex-24-at-daytona",
+  "verdict": "MATCH",
+  "reason": "hand-picked: the race itself, not the back of a watch — Race cars on track, representative of Rolex 24 event",
+  "at": "2026-12-26T02:43:15.392Z"
  },
  "deira-abra-dubai\u0001https://upload.wikimedia.org/wikipedia/commons/9/91/Dubai_Creek_from_an_abra_5.jpg": {
   "slug": "deira-abra-dubai",
@@ -11449,6 +11527,12 @@
   "verdict": "MATCH",
   "reason": "publish gate: Shows Zabeel Palace gate archway in Downtown Dubai plausibly",
   "at": "2026-09-15T07:48:21.928Z"
+ },
+ "dresden-dresden-striezelmarkt-dresden-christmas-market\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Dresden%2C_Striezelmarkt_--_2023_--_9306.jpg/3840px-Dresden%2C_Striezelmarkt_--_2023_--_9306.jpg": {
+  "slug": "dresden-dresden-striezelmarkt-dresden-christmas-market",
+  "verdict": "MATCH",
+  "reason": "hand-picked: the market's own gate and tree, not a scan of a postcard — Shows iconic Christmas tree and entrance sign of Striezelmarkt",
+  "at": "2026-12-26T02:49:29.041Z"
  },
  "dresden-dresden-striezelmarkt-dresden-christmas-market\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/31932-Dresden-1997-wie_31931-Br%C3%BCck_%26_Sohn_Kunstverlag.jpg/3840px-31932-Dresden-1997-wie_31931-Br%C3%BCck_%26_Sohn_Kunstverlag.jpg": {
   "slug": "dresden-dresden-striezelmarkt-dresden-christmas-market",
@@ -12020,6 +12104,12 @@
   "reason": "publish gate: Lake surrounded by forested mountains matches natural park scenery",
   "at": "2026-09-19T07:45:45.110Z"
  },
+ "dumaguete-dumaguete-runfest\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Monument_of_Dr._Jose_Rizal_in_Dumaguete_City_09.jpg/3840px-Monument_of_Dr._Jose_Rizal_in_Dumaguete_City_09.jpg": {
+  "slug": "dumaguete-dumaguete-runfest",
+  "verdict": "MATCH",
+  "reason": "hand-picked: Rizal Boulevard on the seafront, not a shopping centre — Boulevard statue and seaside promenade view of Dumaguete",
+  "at": "2026-12-26T04:01:53.011Z"
+ },
  "dumaguete-dumaguete-runfest\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Robinsons_Dumaguete.jpg/3840px-Robinsons_Dumaguete.jpg": {
   "slug": "dumaguete-dumaguete-runfest",
   "verdict": "MATCH",
@@ -12142,6 +12232,12 @@
   "verdict": "MATCH",
   "reason": "publish gate: Pylon and ruins of Edfu Temple, representative view",
   "at": "2026-11-09T07:45:45.433Z"
+ },
+ "edinburgh-2026-scottish-open-snooker\u0001https://upload.wikimedia.org/wikipedia/commons/2/25/Edinburgh_skyline_from_Calton_Hill_-_geograph.org.uk_-_7467002.jpg": {
+  "slug": "edinburgh-2026-scottish-open-snooker",
+  "verdict": "MATCH",
+  "reason": "hand-picked: Edinburgh today, not a photograph from the 1800s — Edinburgh skyline with castle, monuments, recognizable cityscape view",
+  "at": "2026-12-26T03:30:04.057Z"
  },
  "edinburgh-2026-scottish-open-snooker\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/2022_Scottish_Open_-_Renaissance_Club_%2852963612666%29.jpg/3840px-2022_Scottish_Open_-_Renaissance_Club_%2852963612666%29.jpg": {
   "slug": "edinburgh-2026-scottish-open-snooker",
@@ -12686,6 +12782,12 @@
   "reason": "hand-reviewed: WA Museum Boola Bardip in Perth (owner photo review 2026-11-13)",
   "at": "2026-11-12T16:37:53.956Z"
  },
+ "frisco-nexo-dallas-open-atp-500\u0001https://upload.wikimedia.org/wikipedia/commons/4/46/The_Star_in_Frisco_front_view_-_20261020.jpg": {
+  "slug": "frisco-nexo-dallas-open-atp-500",
+  "verdict": "MATCH",
+  "reason": "hand-picked: The Star in Frisco, where the arena is, not a railway depot in Arkansas — Exterior view of Ford Center at The Star, Frisco",
+  "at": "2026-12-26T04:18:39.644Z"
+ },
  "fujairah-al-bithnah-fort\u0001https://fastly.4sqi.net/img/general/original/48064788_LNGacHOyNa--OAK_8CrR6_9I5Kur6Z-yq2zuJCiyc70.jpg": {
   "slug": "fujairah-al-bithnah-fort",
   "verdict": "MATCH",
@@ -12868,6 +12970,12 @@
   "verdict": "MISMATCH",
   "reason": "patrol reject: Unrelated monument/plaque scene, not marathon event or venue",
   "at": "2026-10-08T14:35:04.763Z"
+ },
+ "fukuoka-fukuoka-marathon\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Tenjin-nanotsu_Street_view_NNE_from_Nanotsuguchi_Intersection_Tenjin-3-ch%C5%8Dme_Ch%C5%AB%C5%8D-ku_Fukuoka_City_20221229.jpg/3840px-Tenjin-nanotsu_Street_view_NNE_from_Nanotsuguchi_Intersection_Tenjin-3-ch%C5%8Dme_Ch%C5%AB%C5%8D-ku_Fukuoka_City_20221229.jpg": {
+  "slug": "fukuoka-fukuoka-marathon",
+  "verdict": "MATCH",
+  "reason": "hand-picked: Tenjin, where the race starts, not a temple outside the course — Japanese street scene with signage, plausible Fukuoka cityscape",
+  "at": "2026-12-26T04:02:00.893Z"
  },
  "fukuoka-gyukatsu-motomura-fukuoka-parco-branch\u0001https://fastly.4sqi.net/img/general/original/7196245_1YC1Q10_9CJGHes16Fs_UsRBM0nEmyIVrU_HqXDi4jc.jpg": {
   "slug": "fukuoka-gyukatsu-motomura-fukuoka-parco-branch",
@@ -13216,6 +13324,12 @@
   "reason": "event publish gate: Shows venue garden/house at Garden of Morning Calm",
   "at": "2026-11-18T21:11:00.747Z"
  },
+ "gapyeong-jarasum-jazz-festival\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/%EB%82%A8%EC%9D%B4%EC%84%AC_%284%29.JPG/3840px-%EB%82%A8%EC%9D%B4%EC%84%AC_%284%29.JPG": {
+  "slug": "gapyeong-jarasum-jazz-festival",
+  "verdict": "MATCH",
+  "reason": "hand-picked: the river beside Jarasum, not a station forecourt — Lake, mountains, and tower view consistent with Gapyeong",
+  "at": "2026-12-26T04:02:06.567Z"
+ },
  "gardena-nam-kitchen\u0001https://fastly.4sqi.net/img/general/original/11155708_bAVE-MBPBYY_G3Kb1ZixCHvAdQQ9NKqGRshzq0mS9L4.jpg": {
   "slug": "gardena-nam-kitchen",
   "verdict": "MISMATCH",
@@ -13539,6 +13653,12 @@
   "reason": "Sunset beach scene, horse rider, Gili Islands setting",
   "reasonKo": "길리섬 해변 석양, 말 탄 사람, 적절한 배경",
   "at": "2026-09-18T16:41:41.491Z"
+ },
+ "gimhae-gimhae-buncheon-ceramics-festival\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Clayarch_Gimhae_Museum.JPG/3840px-Clayarch_Gimhae_Museum.JPG": {
+  "slug": "gimhae-gimhae-buncheon-ceramics-festival",
+  "verdict": "MATCH",
+  "reason": "hand-picked: the ceramics museum in the pottery district, not a supermarket — Exterior view of Clayarch Gimhae Museum, a landmark building",
+  "at": "2026-12-26T02:50:35.632Z"
  },
  "gisborne-first-light-marathon-gisborne\u0001https://upload.wikimedia.org/wikipedia/commons/9/96/Rose%2C_First_Light%2C_%E3%83%90%E3%83%A9%2C_%E3%83%95%E3%82%A1%E3%83%BC%E3%82%B9%E3%83%88_%E3%83%A9%E3%82%A4%E3%83%88%2C_%2814340262648%29.jpg": {
   "slug": "gisborne-first-light-marathon-gisborne",
@@ -13915,6 +14035,12 @@
   "reason": "patrol reject: Random rock and tree, not marathon or venue",
   "at": "2026-10-29T00:58:34.264Z"
  },
+ "goreme-cappadocia-wildmarathon\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Cappadocia_Goreme_hike_red_valley_fairy_chimneys_badlands.jpg/3840px-Cappadocia_Goreme_hike_red_valley_fairy_chimneys_badlands.jpg": {
+  "slug": "goreme-cappadocia-wildmarathon",
+  "verdict": "MATCH",
+  "reason": "hand-picked: the valleys the race runs through, not a view through a windscreen — Shows Cappadocia fairy chimney landscape typical of Göreme",
+  "at": "2026-12-26T02:50:41.887Z"
+ },
  "gori-gori-ethnographic-museum\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Gori_Ethnographic_Museum.jpg/3840px-Gori_Ethnographic_Museum.jpg": {
   "slug": "gori-gori-ethnographic-museum",
   "verdict": "MATCH",
@@ -14024,6 +14150,12 @@
   "verdict": "MATCH",
   "reason": "patrol replace: Concert performer on stage, plausible for event",
   "at": "2026-09-23T22:26:54.144Z"
+ },
+ "goyang-first-music-station-2027\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/%E9%AB%98%E9%99%BD%E5%B8%82%E5%85%AC%E5%9C%92_2017-06-29_01.jpg/3840px-%E9%AB%98%E9%99%BD%E5%B8%82%E5%85%AC%E5%9C%92_2017-06-29_01.jpg": {
+  "slug": "goyang-first-music-station-2027",
+  "verdict": "MATCH",
+  "reason": "hand-picked: the lake park of the city it is held in — Plausible wetland/lake landscape, consistent with Goyang's Lake Park",
+  "at": "2026-12-26T03:30:47.544Z"
  },
  "goyang-gyeongdong-market\u0001https://fastly.4sqi.net/img/general/original/20240162_3c2-39TOpBE3MU84aRx8Bm6Y_JYgO3XxwoYcudmkgjY.jpg": {
   "slug": "goyang-gyeongdong-market",
@@ -14243,11 +14375,23 @@
   "reason": "patrol reject: Generic indoor panel discussion, not fair venue specific",
   "at": "2026-10-25T23:22:59.265Z"
  },
+ "guadalajara-guadalajara-international-book-fair-fil-guadalajara\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Entrada_a_la_FIL_Guadalajara_2024.jpg/3840px-Entrada_a_la_FIL_Guadalajara_2024.jpg": {
+  "slug": "guadalajara-guadalajara-international-book-fair-fil-guadalajara",
+  "verdict": "MATCH",
+  "reason": "hand-picked: the entrance of the fair itself, not a Mormon temple — Shows Expo Guadalajara venue entrance with event signage at night",
+  "at": "2026-12-26T02:50:49.027Z"
+ },
  "guadalajara-guadalajara-s-cathedral\u0001https://upload.wikimedia.org/wikipedia/commons/5/5f/Cathedral_of_Guadalajara%2C_Mexico_-_Gente_En_Movimiento_%2859822788%29.jpg": {
   "slug": "guadalajara-guadalajara-s-cathedral",
   "verdict": "MATCH",
   "reason": "publish gate: Clear view of Guadalajara Cathedral's iconic twin spires",
   "at": "2026-10-06T07:41:20.431Z"
+ },
+ "guadalajara-guadalayork-dance-festival\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Guadalajara%2C_Jalisco%2C_Mexico_%282021%29_-_166.jpg/3840px-Guadalajara%2C_Jalisco%2C_Mexico_%282021%29_-_166.jpg": {
+  "slug": "guadalajara-guadalayork-dance-festival",
+  "verdict": "MATCH",
+  "reason": "hand-picked: the old centre of Guadalajara — Aerial view of Guadalajara Cathedral and plaza, representative landmark",
+  "at": "2026-12-26T02:43:29.399Z"
  },
  "guadalajara-jardin-hidalgo\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Jard%C3%ADn_Hidalgo_Tlaquepaque_de_noche.jpg/1920px-Jard%C3%ADn_Hidalgo_Tlaquepaque_de_noche.jpg": {
   "slug": "guadalajara-jardin-hidalgo",
@@ -14527,6 +14671,18 @@
   "verdict": "MATCH",
   "reason": "publish gate: Snowy mountain landscape plausible for Gudauri ski resort",
   "at": "2026-10-19T15:41:57.872Z"
+ },
+ "gudauri-gudauri-ski-tbilisi-wine-culture-week\u0001https://upload.wikimedia.org/wikipedia/commons/8/8a/Georgian_Military_Road_on_May_2013_-_03.jpg": {
+  "slug": "gudauri-gudauri-ski-tbilisi-wine-culture-week",
+  "verdict": "MATCH",
+  "reason": "hand-picked: the mountain road to Gudauri, not a map — Watermark present but landscape view matches Gudauri mountain scenery",
+  "at": "2026-12-26T04:00:33.147Z"
+ },
+ "gudauri-gudauri-ski-tbilisi-wine-culture-week\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/The_Caucasus_Mountains%2C_Georgia_-_CaucasusMts7998.jpg/3840px-The_Caucasus_Mountains%2C_Georgia_-_CaucasusMts7998.jpg": {
+  "slug": "gudauri-gudauri-ski-tbilisi-wine-culture-week",
+  "verdict": "MATCH",
+  "reason": "hand-picked: the ski resort above the village of Gudauri, not a mineral spring, and no watermark — Snowy mountain landscape with ski resort buildings, matches Gudauri",
+  "at": "2026-12-26T04:17:13.197Z"
  },
  "gudauri-gudauri-view-point\u0001https://fastly.4sqi.net/img/general/original/1377755274_VGRcdbIUaYINL7zmC3ka9IAOmkrbXwslYZC3xdrOLVo.jpg": {
   "slug": "gudauri-gudauri-view-point",
@@ -15257,6 +15413,12 @@
   "reason": "patrol reject: Standard Chartered building, unrelated to Hanoi Marathon event",
   "at": "2026-10-01T23:26:27.853Z"
  },
+ "hanoi-standard-chartered-hanoi-marathon-heritage-race\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Hanoi_-_Turtle_Tower_%28Th%C3%A1p_R%C3%B9a%29%2C_Ho%C3%A0n_Ki%E1%BA%BFm_Lake.jpg/3840px-Hanoi_-_Turtle_Tower_%28Th%C3%A1p_R%C3%B9a%29%2C_Ho%C3%A0n_Ki%E1%BA%BFm_Lake.jpg": {
+  "slug": "hanoi-standard-chartered-hanoi-marathon-heritage-race",
+  "verdict": "MATCH",
+  "reason": "hand-picked: Hoan Kiem Lake on the course, not a loaded scooter — Hoan Kiem Lake with Turtle Tower, iconic Hanoi view",
+  "at": "2026-12-26T04:02:22.254Z"
+ },
  "hanoi-standard-chartered-hanoi-marathon-heritage-race\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Standard_Chartered_headquarters_in_London-Front_view.jpg/3840px-Standard_Chartered_headquarters_in_London-Front_view.jpg": {
   "slug": "hanoi-standard-chartered-hanoi-marathon-heritage-race",
   "verdict": "MISMATCH",
@@ -15471,6 +15633,12 @@
   "verdict": "MATCH",
   "reason": "publish gate: Brewery pub interior with copper kettle, seating, decor",
   "at": "2026-10-03T12:54:05.071Z"
+ },
+ "heping-lishan-light-art-festival\u0001https://upload.wikimedia.org/wikipedia/commons/8/87/Lishan_Guest_House_in_the_evening_on_20_March_2014.jpg": {
+  "slug": "heping-lishan-light-art-festival",
+  "verdict": "MATCH",
+  "reason": "hand-picked: Lishan itself, not a bridge in Keelung — Lit venue building at Lishan Scenic Area, clearly visible",
+  "at": "2026-12-26T03:30:36.461Z"
  },
  "heping-lishan-light-art-festival\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/View_on_part_of_the_town_of_Lishan.jpg/3840px-View_on_part_of_the_town_of_Lishan.jpg": {
   "slug": "heping-lishan-light-art-festival",
@@ -16783,6 +16951,12 @@
   "reason": "event publish gate: Performers on concert stage, valid event photo",
   "at": "2026-10-08T00:27:43.378Z"
  },
+ "hong-kong-milet-asia-tour-hong-kong\u0001https://upload.wikimedia.org/wikipedia/commons/a/a9/HK_Arena_AsiaWorld-Expo_west_side_n_Hong_Kong_Logo.JPG": {
+  "slug": "hong-kong-milet-asia-tour-hong-kong",
+  "verdict": "MATCH",
+  "reason": "hand-picked: the venue, not Disneyland — Shows AsiaWorld-Expo venue exterior with signage",
+  "at": "2026-12-26T04:00:38.492Z"
+ },
  "hong-kong-milet-asia-tour-hong-kong\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Milet.jpg/3840px-Milet.jpg": {
   "slug": "hong-kong-milet-asia-tour-hong-kong",
   "verdict": "MISMATCH",
@@ -17222,6 +17396,12 @@
   "verdict": "MISMATCH",
   "reason": "patrol reject: Old gas station, unrelated to Houston Marathon event",
   "at": "2026-12-23T21:31:42.082Z"
+ },
+ "houston-chevron-houston-marathon\u0001https://upload.wikimedia.org/wikipedia/commons/e/e0/2007_Houston_Marathon_08_%28357323558%29.jpg": {
+  "slug": "houston-chevron-houston-marathon",
+  "verdict": "MATCH",
+  "reason": "hand-picked: the race itself, not a school — Marathon race scene with runners, matches event type",
+  "at": "2026-12-26T04:00:44.105Z"
  },
  "houston-chevron-houston-marathon\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Chevron_Headquarters.jpg/3840px-Chevron_Headquarters.jpg": {
   "slug": "houston-chevron-houston-marathon",
@@ -17974,6 +18154,12 @@
   "verdict": "MISMATCH",
   "reason": "hand-reviewed: filename shares only \"nba\" with the event title (audit-event-hero-identity --reject)",
   "at": "2026-11-16T08:12:55.986Z"
+ },
+ "indianapolis-nba-cup-championship-2026\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Hinkle_Fieldhouse_-_October_2015_-_Tom_Woodward.jpg/3840px-Hinkle_Fieldhouse_-_October_2015_-_Tom_Woodward.jpg": {
+  "slug": "indianapolis-nba-cup-championship-2026",
+  "verdict": "MATCH",
+  "reason": "hand-picked: the court the game is played on, not a poet's house — Shows Hinkle Fieldhouse arena, a Butler/Indianapolis venue",
+  "at": "2026-12-26T02:51:10.440Z"
  },
  "indianapolis-nba-cup-championship-2026\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Magic_Johnson_at_Lakers_NBA_championship_rally.jpg/3840px-Magic_Johnson_at_Lakers_NBA_championship_rally.jpg": {
   "slug": "indianapolis-nba-cup-championship-2026",
@@ -19478,6 +19664,12 @@
   "reason": "patrol reject: Concert band photo, unrelated to a running festival",
   "at": "2026-10-01T23:28:40.788Z"
  },
+ "jakarta-jakarta-running-festival\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/GBK_Main_Stadium_during_Athletics_APG2018_%285%29.jpg/3840px-GBK_Main_Stadium_during_Athletics_APG2018_%285%29.jpg": {
+  "slug": "jakarta-jakarta-running-festival",
+  "verdict": "MATCH",
+  "reason": "hand-picked: the stadium the run is based at, not a tarpaulin stall — Stadium venue with track, correct event setting",
+  "at": "2026-12-26T03:35:34.553Z"
+ },
  "jakarta-joyland-festival\u0001https://live.staticflickr.com/4013/4708914100_2b9a3ea17c_b.jpg": {
   "slug": "jakarta-joyland-festival",
   "verdict": "MISMATCH",
@@ -20465,6 +20657,12 @@
   "verdict": "MATCH",
   "reason": "publish gate: Whale tail breaching ocean, matches Kaikoura whale watching",
   "at": "2026-10-20T14:47:21.944Z"
+ },
+ "kaiwaka-northern-bass-festival\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Kaiwaka_1.jpg/3840px-Kaiwaka_1.jpg": {
+  "slug": "kaiwaka-northern-bass-festival",
+  "verdict": "MATCH",
+  "reason": "hand-picked: the village it is held outside, not a bird — Rural landscape view plausible for Kaiwaka countryside",
+  "at": "2026-12-26T02:42:13.171Z"
  },
  "kalibo-ati-atihan-festival\u0001https://upload.wikimedia.org/wikipedia/commons/1/1f/The_Mobonians2007a.jpg": {
   "slug": "kalibo-ati-atihan-festival",
@@ -22005,6 +22203,12 @@
   "reason": "event publish gate: Street scene with confetti, Chinese signage, celebratory event",
   "at": "2026-11-29T20:52:37.670Z"
  },
+ "kuala-lumpur-chinese-new-year-celebrations\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Thean_Hou_Temple%2C_2023_%2803%29.jpg/3840px-Thean_Hou_Temple%2C_2023_%2803%29.jpg": {
+  "slug": "kuala-lumpur-chinese-new-year-celebrations",
+  "verdict": "MATCH",
+  "reason": "hand-picked: Kuala Lumpur's temple under its lanterns, not a street in New York — Chinese temple with red lanterns, fits CNY celebration",
+  "at": "2026-12-26T03:35:42.383Z"
+ },
  "kuala-lumpur-comic-fiesta\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Comic_Fiesta_2025_gateway%2C_19_December.jpg/3840px-Comic_Fiesta_2025_gateway%2C_19_December.jpg": {
   "slug": "kuala-lumpur-comic-fiesta",
   "verdict": "MATCH",
@@ -22608,6 +22812,12 @@
   "reason": "event publish gate: Concert stage with performers, matches live event imagery",
   "at": "2026-12-02T20:56:41.088Z"
  },
+ "kuala-lumpur-westlife-live-in-kuala-lumpur\u0001https://upload.wikimedia.org/wikipedia/commons/d/de/Westlife_2011_2.jpg": {
+  "slug": "kuala-lumpur-westlife-live-in-kuala-lumpur",
+  "verdict": "MATCH",
+  "reason": "hand-picked: the group on stage — Westlife performers singing live on stage",
+  "at": "2026-12-26T04:00:49.392Z"
+ },
  "kuala-lumpur-yesung-10th-anniversary-tour-about-the-things-we-called-ordinary\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Yesung_from_%22My_Korean_Teacher%22_at_Opening_Ceremony_of_the_Tokyo_International_Film_Festival_2016_%2833603066516%29.jpg/3840px-Yesung_from_%22My_Korean_Teacher%22_at_Opening_Ceremony_of_the_Tokyo_International_Film_Festival_2016_%2833603066516%29.jpg": {
   "slug": "kuala-lumpur-yesung-10th-anniversary-tour-about-the-things-we-called-ordinary",
   "verdict": "MATCH",
@@ -22895,6 +23105,12 @@
   "verdict": "CITY-TIER",
   "reason": "third tier (owner rule 2026-09-11): 파일명이 도시(Kyoto)를 가리킨다",
   "at": "2026-09-20T06:36:10.647Z"
+ },
+ "kyoto-jidai-matsuri\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/20111023_Jidai_0061.jpg/3840px-20111023_Jidai_0061.jpg": {
+  "slug": "kyoto-jidai-matsuri",
+  "verdict": "MATCH",
+  "reason": "hand-picked: the procession at Heian Shrine, not window cleaning at Kyoto Tower — Shows Heian Jingu Shrine with Jidai Matsuri procession",
+  "at": "2026-12-26T02:51:16.234Z"
  },
  "kyoto-kinkaku-ji\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Water_reflection_of_Kinkaku-ji_Temple_a_sunny_day%2C_Kyoto%2C_Japan.jpg/1920px-Water_reflection_of_Kinkaku-ji_Temple_a_sunny_day%2C_Kyoto%2C_Japan.jpg": {
   "slug": "kyoto-kinkaku-ji",
@@ -25479,6 +25695,12 @@
   "reason": "hand-reviewed: filename shares no word with the event title (audit-event-hero-identity --reject)",
   "at": "2026-11-05T08:00:36.340Z"
  },
+ "lyon-k-pop-forever\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/LDLC_Arena_-_D%C3%A9cines-Charpieu_%28FR69%29_-_2023-12-28_-_1.jpg/3840px-LDLC_Arena_-_D%C3%A9cines-Charpieu_%28FR69%29_-_2023-12-28_-_1.jpg": {
+  "slug": "lyon-k-pop-forever",
+  "verdict": "MATCH",
+  "reason": "hand-picked: the arena it is held in, not a shopping street — Exterior of LDLC Arena venue with crowd at night",
+  "at": "2026-12-26T02:41:56.404Z"
+ },
  "lyon-k-pop-forever\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/LDLC_Arena_2024.jpg/3840px-LDLC_Arena_2024.jpg": {
   "slug": "lyon-k-pop-forever",
   "verdict": "MISMATCH",
@@ -26626,6 +26848,12 @@
   "reason": "event-mode back-audit: Photo of band 5SOS, correct performer hero image",
   "at": "2026-09-20T06:36:19.475Z"
  },
+ "manila-aia-rock-n-roll-manila-marathon\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Roxas_Boulevard%2C_Manila%2C_Philippines.jpg/3840px-Roxas_Boulevard%2C_Manila%2C_Philippines.jpg": {
+  "slug": "manila-aia-rock-n-roll-manila-marathon",
+  "verdict": "MATCH",
+  "reason": "hand-picked: Roxas Boulevard on the course, not a church interior — Manila skyline with palm trees, plausible cityscape view",
+  "at": "2026-12-26T04:02:39.006Z"
+ },
  "manila-ayala-triangle-gardens\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/McMicking_Memorial_%26_Courtyard%2C_Ayala_Center%2C_Makati_City.jpg/1920px-McMicking_Memorial_%26_Courtyard%2C_Ayala_Center%2C_Makati_City.jpg": {
   "slug": "manila-ayala-triangle-gardens",
   "verdict": "MATCH",
@@ -27263,6 +27491,12 @@
   "verdict": "MATCH",
   "reason": "event publish gate: Runner portrait plausibly from marathon event, athlete focused",
   "at": "2026-11-15T20:53:47.919Z"
+ },
+ "mazatlan-gran-maraton-pacifico-mazatlan\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Malec%C3%B3n_de_Mazatl%C3%A1n%2C_4_de_marzo_de_2025.jpg/3840px-Malec%C3%B3n_de_Mazatl%C3%A1n%2C_4_de_marzo_de_2025.jpg": {
+  "slug": "mazatlan-gran-maraton-pacifico-mazatlan",
+  "verdict": "MATCH",
+  "reason": "hand-picked: the seafront the race runs along, not a man at another marathon — Coastal skyline view of Mazatlán, representative cityscape",
+  "at": "2026-12-26T02:51:21.450Z"
  },
  "medan-maha-vihara-maitreya\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Vihara_Maitreya.jpg/1920px-Vihara_Maitreya.jpg": {
   "slug": "medan-maha-vihara-maitreya",
@@ -28045,6 +28279,12 @@
   "reason": "event publish gate: Roller coaster ride, matches amusement park event type",
   "at": "2026-11-05T01:17:24.333Z"
  },
+ "mexico-city-time-warp-mexico-city-2026\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Semana_Nacional_del_Emprendedor._Encuentro_con_emprendedores_y_empresarios._%2822071017861%29.jpg/3840px-Semana_Nacional_del_Emprendedor._Encuentro_con_emprendedores_y_empresarios._%2822071017861%29.jpg": {
+  "slug": "mexico-city-time-warp-mexico-city-2026",
+  "verdict": "MATCH",
+  "reason": "hand-picked: the exhibition centre it is held in, not a roller coaster called Time Warp — Expo Santa Fe venue exterior with attendees queuing",
+  "at": "2026-12-26T04:02:55.767Z"
+ },
  "mexico-city-vive-latino-2027\u0001https://upload.wikimedia.org/wikipedia/commons/0/07/Escenario_Doritos_Vive_Latino_2017.jpg": {
   "slug": "mexico-city-vive-latino-2027",
   "verdict": "MATCH",
@@ -28593,6 +28833,12 @@
   "verdict": "MISMATCH",
   "reason": "patrol reject: Seascape unrelated to marathon trail running event",
   "at": "2026-12-13T21:29:54.712Z"
+ },
+ "monaco-rallye-monte-carlo-wrc\u0001https://upload.wikimedia.org/wikipedia/commons/f/f7/Rhys_Yates_%26_James_Morgan%2C_M-Sport_Ford_Fiesta_Rally2%2C_Rallye_Monte-Carlo_2020.jpg": {
+  "slug": "monaco-rallye-monte-carlo-wrc",
+  "verdict": "MATCH",
+  "reason": "hand-picked: the rally as it is today, not a photograph from the 1920s — WRC rally car on mountain stage, matches event type",
+  "at": "2026-12-26T04:00:55.825Z"
  },
  "monaco-rallye-monte-carlo-wrc\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/21-1-31%2C_rallye_Monte-Carlo%2C_vue_g%C3%A9n%C3%A9rale_-_btv1b532384770.jpg/3840px-21-1-31%2C_rallye_Monte-Carlo%2C_vue_g%C3%A9n%C3%A9rale_-_btv1b532384770.jpg": {
   "slug": "monaco-rallye-monte-carlo-wrc",
@@ -29689,6 +29935,12 @@
   "reason": "patrol reject: Ryukyu Village theme park, unrelated to tug-of-war event",
   "at": "2026-10-01T23:33:08.990Z"
  },
+ "naha-naha-great-tug-of-war\u0001https://upload.wikimedia.org/wikipedia/commons/7/7c/Naha_Tug_of_War.jpg": {
+  "slug": "naha-naha-great-tug-of-war",
+  "verdict": "MATCH",
+  "reason": "hand-picked: the tug-of-war itself, not the city hall — Shows the tug-of-war rope event with massive crowd",
+  "at": "2026-12-26T02:51:27.298Z"
+ },
  "naha-naha-great-tug-of-war\u0001https://upload.wikimedia.org/wikipedia/commons/b/b3/Naha_Great_Tug-of-War_Festival_rope_in_Ryukyu_Mura_%28detail%29.jpg": {
   "slug": "naha-naha-great-tug-of-war",
   "verdict": "MISMATCH",
@@ -29724,6 +29976,12 @@
   "verdict": "MATCH",
   "reason": "publish gate: Exterior building with matching name signage on entrance",
   "at": "2026-09-21T14:22:28.158Z"
+ },
+ "namwon-namwon-chunghyang-national-marathon\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/%EA%B4%91%ED%95%9C%EB%A3%A8%28AMJ%29.jpg/3840px-%EA%B4%91%ED%95%9C%EB%A3%A8%28AMJ%29.jpg": {
+  "slug": "namwon-namwon-chunghyang-national-marathon",
+  "verdict": "MATCH",
+  "reason": "hand-picked: Gwanghallu, the pavilion of the Chunhyang story — Traditional pavilion by pond, representative Namwon landmark view",
+  "at": "2026-12-26T04:03:12.596Z"
  },
  "nan-an-wang-wenjiao-cup-nan-an-china-international-challenge\u0001https://upload.wikimedia.org/wikipedia/commons/2/22/Belle_%26_Sebastian_%40_Wang%2C_Boston%2C_MA_%285102789054%29.jpg": {
   "slug": "nan-an-wang-wenjiao-cup-nan-an-china-international-challenge",
@@ -29778,6 +30036,12 @@
   "verdict": "MISMATCH",
   "reason": "patrol reject: Visible watermark/signature overlaid on photo",
   "at": "2026-12-06T21:26:30.391Z"
+ },
+ "nanterre-d-awards-txt-ateez-p1harmony-k-pop-concert\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Entr%C3%A9e_4_Paris_D%C3%A9fense_Arena_-_Nanterre_%28FR92%29_-_2022-07-24_-_1.jpg/3840px-Entr%C3%A9e_4_Paris_D%C3%A9fense_Arena_-_Nanterre_%28FR92%29_-_2022-07-24_-_1.jpg": {
+  "slug": "nanterre-d-awards-txt-ateez-p1harmony-k-pop-concert",
+  "verdict": "MATCH",
+  "reason": "hand-picked: the arena it is held in, not a park — Entrance of Paris La Défense Arena venue",
+  "at": "2026-12-26T02:57:24.318Z"
  },
  "nanterre-enhypen-paris-concert-2027\u0001https://upload.wikimedia.org/wikipedia/commons/3/3a/Enhypen_-_Border_DAY_ONE_%28Cover%29.jpg": {
   "slug": "nanterre-enhypen-paris-concert-2027",
@@ -30203,6 +30467,12 @@
   "verdict": "MATCH",
   "reason": "event publish gate: Davis Cup trophy itself, representative of the event",
   "at": "2026-12-20T20:59:49.975Z"
+ },
+ "nevsehir-ettu-european-u13-championships\u0001https://upload.wikimedia.org/wikipedia/commons/3/3c/NevsehirKalesi.jpg": {
+  "slug": "nevsehir-ettu-european-u13-championships",
+  "verdict": "MATCH",
+  "reason": "hand-picked: Nevşehir castle and the town, not a door — Aerial view of Nevşehir castle and cityscape",
+  "at": "2026-12-26T03:30:09.710Z"
  },
  "new-delhi-bwf-world-championships-2026\u0001https://upload.wikimedia.org/wikipedia/commons/0/08/Alistair_Casey_-_2007_BWF_World_Championships.jpg": {
   "slug": "new-delhi-bwf-world-championships-2026",
@@ -30878,6 +31148,12 @@
   "verdict": "MATCH",
   "reason": "event publish gate: Parade with drummers in Chinatown street, matches event",
   "at": "2026-11-25T20:51:22.017Z"
+ },
+ "new-york-chinatown-lunar-new-year-parade-new-york\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Kimlau_Memorial_Arch_and_Statue_of_Lin_Zexu%2C_Chatham_Square%2C_Chinatown%2C_Manhattan%2C_New_York_%287237354944%29.jpg/3840px-Kimlau_Memorial_Arch_and_Statue_of_Lin_Zexu%2C_Chatham_Square%2C_Chinatown%2C_Manhattan%2C_New_York_%287237354944%29.jpg": {
+  "slug": "new-york-chinatown-lunar-new-year-parade-new-york",
+  "verdict": "MATCH",
+  "reason": "hand-picked: Manhattan's Chinatown, not a parade in Oakland — Chinatown street view, NYC, representative cityscape",
+  "at": "2026-12-26T04:01:01.172Z"
  },
  "new-york-city-atomix\u0001https://fastly.4sqi.net/img/general/original/2488950_m3DGWWkDUawf5k7DNt3SRuWCr_cXtwE1KUBYZINX-RY.jpg": {
   "slug": "new-york-city-atomix",
@@ -32903,6 +33179,12 @@
   "reason": "hand-reviewed: filename shares only \"10km\" with the event title (audit-event-hero-identity --reject)",
   "at": "2026-12-09T22:40:44.239Z"
  },
+ "paris-10km-des-champs-elysees\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Arc_de_Triomphe%2C_Avenue_des_Champs-%C3%89lys%C3%A9es%2C_Paris%2C_France_%28_Ank_Kumar_%2C_Infosys_Limited_%29_03.jpg/3840px-Arc_de_Triomphe%2C_Avenue_des_Champs-%C3%89lys%C3%A9es%2C_Paris%2C_France_%28_Ank_Kumar_%2C_Infosys_Limited_%29_03.jpg": {
+  "slug": "paris-10km-des-champs-elysees",
+  "verdict": "MATCH",
+  "reason": "hand-picked: the avenue the race runs on, not a handbag shop — Clear view of Champs-Élysées and Arc de Triomphe",
+  "at": "2026-12-26T02:43:51.478Z"
+ },
  "paris-200-years-of-the-palais-brongniart\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/2025-06-26_Railway_200_Years_Exhibition_Train_at_London_Paddington_03.jpg/3840px-2025-06-26_Railway_200_Years_Exhibition_Train_at_London_Paddington_03.jpg": {
   "slug": "paris-200-years-of-the-palais-brongniart",
   "verdict": "MISMATCH",
@@ -33967,6 +34249,12 @@
   "reason": "event publish gate: Westlife performing on stage, matches event type",
   "at": "2026-11-12T04:28:10.384Z"
  },
+ "pasay-world-bazaar-festival\u0001https://upload.wikimedia.org/wikipedia/commons/0/00/Maximizing-World-Trade-Center-Manila-The-Best-Convention-Center-In-The-Philippines.jpg": {
+  "slug": "pasay-world-bazaar-festival",
+  "verdict": "MATCH",
+  "reason": "hand-picked: the hall it is held in, not Tokyo Disneyland — Shows venue World Trade Center Metro Manila exterior",
+  "at": "2026-12-26T04:17:34.747Z"
+ },
  "pasay-world-bazaar-festival\u0001https://upload.wikimedia.org/wikipedia/commons/9/93/World_Bazaar_at_TDL.jpg": {
   "slug": "pasay-world-bazaar-festival",
   "verdict": "MATCH",
@@ -33984,6 +34272,12 @@
   "verdict": "MISMATCH",
   "reason": "patrol reject: Parking garage entrance, unrelated to marathon event",
   "at": "2026-11-02T00:55:45.759Z"
+ },
+ "pasig-run-ortigas-half-marathon\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Ortigas_Center_from_Bridgetowne%2C_Dec_2026.jpg/3840px-Ortigas_Center_from_Bridgetowne%2C_Dec_2026.jpg": {
+  "slug": "pasig-run-ortigas-half-marathon",
+  "verdict": "MATCH",
+  "reason": "hand-picked: the towers of Ortigas, not a church altar — Representative skyline view of Pasig city, Philippines",
+  "at": "2026-12-26T02:52:24.980Z"
  },
  "pasig-run-ortigas-half-marathon\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/570SM_City_East_Ortigas_04.jpg/3840px-570SM_City_East_Ortigas_04.jpg": {
   "slug": "pasig-run-ortigas-half-marathon",
@@ -34609,6 +34903,12 @@
   "reason": "event publish gate: NBA All-Star 2021 event backdrop, related past edition photo",
   "at": "2026-12-09T20:54:43.093Z"
  },
+ "phoenix-nba-all-star-game-2027\u0001https://upload.wikimedia.org/wikipedia/commons/f/fc/Tip_Off_2009_NBA_All_Star_Game.jpg": {
+  "slug": "phoenix-nba-all-star-game-2027",
+  "verdict": "MATCH",
+  "reason": "hand-picked: the 2009 game, held in the same arena — NBA All-Star Phoenix 2009 jump ball, past edition venue",
+  "at": "2026-12-26T02:44:08.199Z"
+ },
  "phong-nha-paradise-cave\u0001https://upload.wikimedia.org/wikipedia/commons/5/53/Paradise_cave.JPG": {
   "slug": "phong-nha-paradise-cave",
   "verdict": "MATCH",
@@ -34727,6 +35027,12 @@
   "verdict": "MISMATCH",
   "reason": "patrol reject: width: 908px < 1024",
   "at": "2026-09-24T22:46:57.717Z"
+ },
+ "phu-quoc-vietnam-international-flute-festival-viff-2026\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Sunset-town-phu-quoc-1.jpg/3840px-Sunset-town-phu-quoc-1.jpg": {
+  "slug": "phu-quoc-vietnam-international-flute-festival-viff-2026",
+  "verdict": "MATCH",
+  "reason": "hand-picked: Phu Quoc itself, not a stock flute — Representative coastal townscape view, plausible Phu Quoc resort architecture",
+  "at": "2026-12-26T02:52:31.543Z"
  },
  "phu-quoc-vietnam-international-flute-festival-viff-2026\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Flute_with_musicial_notes.jpg/3840px-Flute_with_musicial_notes.jpg": {
   "slug": "phu-quoc-vietnam-international-flute-festival-viff-2026",
@@ -35383,6 +35689,12 @@
   "verdict": "MISMATCH",
   "reason": "patrol reject: audit: Cycling event, not Ironman triathlon venue",
   "at": "2026-10-25T22:01:00.863Z"
+ },
+ "puerto-princesa-ironman-70-3-puerto-princesa\u0001https://upload.wikimedia.org/wikipedia/commons/c/c1/Puerto_Princesa_City_Baywalk_%28Puerto_Princesa%2C_Palawan%3B_08-03-2023%29.jpg": {
+  "slug": "puerto-princesa-ironman-70-3-puerto-princesa",
+  "verdict": "MATCH",
+  "reason": "hand-picked: the city's baywalk, not a temple — Baywalk promenade with palm trees, representative Puerto Princesa view",
+  "at": "2026-12-26T03:30:15.037Z"
  },
  "puerto-princesa-ironman-70-3-puerto-princesa\u0001https://upload.wikimedia.org/wikipedia/commons/d/db/Bart_Aernouts_Ironman_70.3_Austria_2012.jpg": {
   "slug": "puerto-princesa-ironman-70-3-puerto-princesa",
@@ -36837,6 +37149,12 @@
   "verdict": "MATCH",
   "reason": "event publish gate: Performer singing on stage, fits parade event performer type",
   "at": "2026-11-22T20:46:19.273Z"
+ },
+ "san-francisco-san-francisco-chinese-new-year-parade\u0001https://upload.wikimedia.org/wikipedia/commons/2/2a/Dragon_dance_with_ball%2C_Chinese_New_Year_Parade_in_San_Francisco_%282006%29.jpg": {
+  "slug": "san-francisco-san-francisco-chinese-new-year-parade",
+  "verdict": "MATCH",
+  "reason": "hand-picked: the parade itself — Dragon dance parade performers, matches Chinese New Year parade event",
+  "at": "2026-12-26T02:44:23.782Z"
  },
  "san-francisco-san-francisco-museum-of-modern-art\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/2017_SFMOMA_from_Yerba_Buena_Gardens.jpg/1920px-2017_SFMOMA_from_Yerba_Buena_Gardens.jpg": {
   "slug": "san-francisco-san-francisco-museum-of-modern-art",
@@ -38764,6 +39082,12 @@
   "reason": "patrol reject: Crowd event, not depicting Copa del Rey football match",
   "at": "2026-10-19T23:09:04.493Z"
  },
+ "seville-copa-del-rey-round-of-32\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/2023_05_06_Final_de_la_Copa_del_Rey_-_52878866141.jpg/3840px-2023_05_06_Final_de_la_Copa_del_Rey_-_52878866141.jpg": {
+  "slug": "seville-copa-del-rey-round-of-32",
+  "verdict": "MATCH",
+  "reason": "hand-picked: the cup itself, not a ceiling — Trophy celebration from Copa del Rey event, athlete holding trophy",
+  "at": "2026-12-26T04:04:01.936Z"
+ },
  "seville-copa-del-rey-round-of-32\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Celebraci%C3%B3_Pla%C3%A7a_Ajuntament_Copa_del_Rei_2019_%282%29.jpg/3840px-Celebraci%C3%B3_Pla%C3%A7a_Ajuntament_Copa_del_Rei_2019_%282%29.jpg": {
   "slug": "seville-copa-del-rey-round-of-32",
   "verdict": "MISMATCH",
@@ -39275,6 +39599,12 @@
   "reasonKo": "상징적인 나선형 디자인의 상하이 타워",
   "at": "2026-08-05T00:27:09.857Z"
  },
+ "shanghai-st-vincent-shanghai-concert\u0001https://upload.wikimedia.org/wikipedia/commons/c/ca/St._Vincent_01-19-2017_-6_%2832578497532%29.jpg": {
+  "slug": "shanghai-st-vincent-shanghai-concert",
+  "verdict": "MATCH",
+  "reason": "hand-picked: the performer — Performer singing with guitar, valid hero for her concert",
+  "at": "2026-12-26T03:30:31.482Z"
+ },
  "shanghai-st-vincent-shanghai-concert\u0001https://upload.wikimedia.org/wikipedia/commons/e/e6/Flickr_-_moses_namkung_-_St._Vincent_1.jpg": {
   "slug": "shanghai-st-vincent-shanghai-concert",
   "verdict": "MATCH",
@@ -39399,6 +39729,12 @@
   "reason": "hero is only 152px wide — unusable as a banner",
   "reasonKo": "사진이 152px로 너무 작음",
   "at": "2026-08-05T21:27:37.684Z"
+ },
+ "shenzhen-billie-jean-king-cup-finals\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Fed_Cup_Final_2016_FRA_vs_CZE_PPP_3555_%2831030096876%29.jpg/3840px-Fed_Cup_Final_2016_FRA_vs_CZE_PPP_3555_%2831030096876%29.jpg": {
+  "slug": "shenzhen-billie-jean-king-cup-finals",
+  "verdict": "MATCH",
+  "reason": "hand-picked: the final of the same cup under its old name — Fed Cup trophy ceremony, relevant event photo",
+  "at": "2026-12-26T02:53:22.669Z"
  },
  "shenzhen-billie-jean-king-cup-finals\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/2022_NWSL_Championship_09_-_Billie_Jean_King.jpg/3840px-2022_NWSL_Championship_09_-_Billie_Jean_King.jpg": {
   "slug": "shenzhen-billie-jean-king-cup-finals",
@@ -40417,6 +40753,12 @@
   "reasonKo": "전통 중국식 저택의 역사적 건축물",
   "at": "2026-09-03T16:39:26.267Z"
  },
+ "singapore-hsbc-svns-singapore-rugby-sevens\u0001https://upload.wikimedia.org/wikipedia/commons/3/36/Singapore_National_Stadium_from_Kallang_Footbridge.jpg": {
+  "slug": "singapore-hsbc-svns-singapore-rugby-sevens",
+  "verdict": "MATCH",
+  "reason": "hand-picked: the stadium it is played in, not one pulled down in Hong Kong — Shows National Stadium venue exterior in Singapore",
+  "at": "2026-12-26T04:01:06.812Z"
+ },
  "singapore-hsbc-svns-singapore-rugby-sevens\u0001https://upload.wikimedia.org/wikipedia/commons/4/4f/National_stadium_kallang_sg_z.JPG": {
   "slug": "singapore-hsbc-svns-singapore-rugby-sevens",
   "verdict": "MATCH",
@@ -41062,6 +41404,12 @@
   "reason": "event publish gate: Portrait of Yesung, the performer for this fan meeting",
   "at": "2026-10-21T23:50:30.006Z"
  },
+ "singapore-young-k-youngest-solo-tour\u0001https://upload.wikimedia.org/wikipedia/commons/7/76/2017_Young_K_Taiwan.jpg": {
+  "slug": "singapore-young-k-youngest-solo-tour",
+  "verdict": "MATCH",
+  "reason": "hand-picked: the performer on stage — Performer photo for his solo tour article",
+  "at": "2026-12-26T02:45:12.419Z"
+ },
  "singapore-young-k-youngest-solo-tour\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/2022_KATUSA%27s_Got_Talent_-_015.jpg/3840px-2022_KATUSA%27s_Got_Talent_-_015.jpg": {
   "slug": "singapore-young-k-youngest-solo-tour",
   "verdict": "MATCH",
@@ -41164,6 +41512,12 @@
   "verdict": "MATCH",
   "reason": "patrol replace: Sokcho Lighthouse with distinctive cylindrical tower design",
   "at": "2026-11-28T01:36:04.945Z"
+ },
+ "spain-rolex-grand-final-challenge-tour-championship\u0001https://upload.wikimedia.org/wikipedia/commons/b/be/Far_de_l%27Illa_d%27Alcanada.JPG": {
+  "slug": "spain-rolex-grand-final-challenge-tour-championship",
+  "verdict": "MATCH",
+  "reason": "hand-picked: Alcanada in Mallorca, where the final was played, not a town hall in Madrid — Coastal lighthouse landscape view, plausible Spain location",
+  "at": "2026-12-26T04:18:49.513Z"
  },
  "spain-rolex-grand-final-challenge-tour-championship\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Window_reflections%2C_Rolex_headquarters%2C_Geneva-07.jpg/3840px-Window_reflections%2C_Rolex_headquarters%2C_Geneva-07.jpg": {
   "slug": "spain-rolex-grand-final-challenge-tour-championship",
@@ -42019,6 +42373,12 @@
   "verdict": "MATCH",
   "reason": "event publish gate: Sydney Harbour Bridge with NYE fireworks, correct venue",
   "at": "2026-11-18T21:15:42.340Z"
+ },
+ "sydney-sydney-to-hobart-yacht-race\u0001https://upload.wikimedia.org/wikipedia/commons/0/04/2012_Sydney-Hobart_Start.jpg": {
+  "slug": "sydney-sydney-to-hobart-yacht-race",
+  "verdict": "MATCH",
+  "reason": "hand-picked: the start in the harbour, city behind it — Sydney Harbour with yachts and skyline, event venue",
+  "at": "2026-12-26T03:29:58.814Z"
  },
  "sydney-sydney-to-hobart-yacht-race\u0001https://upload.wikimedia.org/wikipedia/commons/c/c9/Tom_Slingsby_aboard_Perpetual_Loyal_for_2014_Sydney_Hobart_Race.jpg": {
   "slug": "sydney-sydney-to-hobart-yacht-race",
@@ -44130,6 +44490,12 @@
   "reason": "publish gate: Geothermal cave with steam and pool, matches venue",
   "at": "2026-10-24T14:04:05.511Z"
  },
+ "taupo-the-poronui-passage\u0001https://upload.wikimedia.org/wikipedia/commons/3/36/Huka_falls_river.jpg": {
+  "slug": "taupo-the-poronui-passage",
+  "verdict": "MATCH",
+  "reason": "hand-picked: the Waikato near Taupō, not a satellite picture — Huka Falls river rapids, recognizable Taupo landmark view",
+  "at": "2026-12-26T04:04:50.877Z"
+ },
  "taupo-waipahihi-botanical-reserve\u0001https://upload.wikimedia.org/wikipedia/commons/0/01/Waipahihi_Botanical_Gardens.jpg": {
   "slug": "taupo-waipahihi-botanical-reserve",
   "verdict": "MATCH",
@@ -44842,6 +45208,12 @@
   "reason": "event publish gate: Toyota car with Hakone Ekiden signage, event-related vehicle",
   "at": "2026-11-05T01:12:33.152Z"
  },
+ "tokyo-hakone-ekiden\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Hakone_Ekiden_2026.jpg/3840px-Hakone_Ekiden_2026.jpg": {
+  "slug": "tokyo-hakone-ekiden",
+  "verdict": "MATCH",
+  "reason": "hand-picked: the crowd at the finish of the race, not a parked car — Crowd and signage at Hakone Ekiden roadside event",
+  "at": "2026-12-26T04:01:13.877Z"
+ },
  "tokyo-hamarikyu-gardens\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Hamarikyu_Garden_as_seen_from_Shiodome.jpg/1920px-Hamarikyu_Garden_as_seen_from_Shiodome.jpg": {
   "slug": "tokyo-hamarikyu-gardens",
   "verdict": "MATCH",
@@ -45031,6 +45403,12 @@
   "verdict": "MATCH",
   "reason": "event publish gate: Tennis player with racket, plausible event action shot",
   "at": "2026-10-18T22:44:35.385Z"
+ },
+ "tokyo-pan-pacific-open-toray-pan-pacific-open\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Ariake_Coliseum_20220919a3.jpg/3840px-Ariake_Coliseum_20220919a3.jpg": {
+  "slug": "tokyo-pan-pacific-open-toray-pan-pacific-open",
+  "verdict": "MATCH",
+  "reason": "hand-picked: the tournament itself in the Ariake Coliseum — Tennis venue Ariake Tennis Park, matches event location",
+  "at": "2026-12-26T02:53:28.895Z"
  },
  "tokyo-pres-de-l-as\u0001https://fastly.4sqi.net/img/general/original/4823834_Q5zIfnGrLAyc2ZIIuV6_24qjT7Kjpct9go7gMg10DYo.jpg": {
   "slug": "tokyo-pres-de-l-as",
@@ -45709,6 +46087,12 @@
   "reason": "event publish gate: Coliseum building at Exhibition Place, venue of fair",
   "at": "2026-10-29T00:39:53.923Z"
  },
+ "toronto-the-royal-agricultural-winter-fair\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Horse_Show_at_the_2026_Royal_Agricultural_Winter_Fair_1.jpg/3840px-Horse_Show_at_the_2026_Royal_Agricultural_Winter_Fair_1.jpg": {
+  "slug": "toronto-the-royal-agricultural-winter-fair",
+  "verdict": "MATCH",
+  "reason": "hand-picked: the fair's horse show, not a photograph from 1922 — Event arena with riders, flag, audience at fair",
+  "at": "2026-12-26T02:53:34.963Z"
+ },
  "toronto-toronto-christmas-market-distillery-winter-village\u0001https://upload.wikimedia.org/wikipedia/commons/f/fc/Toronto_Christmas_Market_2018_lights.jpg": {
   "slug": "toronto-toronto-christmas-market-distillery-winter-village",
   "verdict": "MATCH",
@@ -45726,6 +46110,12 @@
   "verdict": "MATCH",
   "reason": "event publish gate: Toronto Maple Leafs team jersey, valid event hero",
   "at": "2026-11-29T20:56:55.889Z"
+ },
+ "toronto-toronto-maple-leafs-home-games-nhl\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Scotiabank_Arena_Toronto_Carolina_March_20_2026.jpg/3840px-Scotiabank_Arena_Toronto_Carolina_March_20_2026.jpg": {
+  "slug": "toronto-toronto-maple-leafs-home-games-nhl",
+  "verdict": "MATCH",
+  "reason": "hand-picked: a Leafs home game in the arena — Scotiabank Arena interior during Maple Leafs game",
+  "at": "2026-12-26T02:42:02.522Z"
  },
  "toronto-toronto-raptors-nba-games-scotiabank-arena\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/NBA_basketball%2C_Raptors_in_Phoenix.jpg/3840px-NBA_basketball%2C_Raptors_in_Phoenix.jpg": {
   "slug": "toronto-toronto-raptors-nba-games-scotiabank-arena",
@@ -46249,6 +46639,12 @@
   "reason": "patrol reject: Illustration/painting, not a photo of event",
   "at": "2026-10-22T00:22:02.724Z"
  },
+ "ulaanbaatar-genghis-khan-s-birthday\u0001https://upload.wikimedia.org/wikipedia/commons/8/86/The_Big_Statue_of_Chinggis_Khaan.JPG": {
+  "slug": "ulaanbaatar-genghis-khan-s-birthday",
+  "verdict": "MATCH",
+  "reason": "hand-picked: the statue the ceremony is held at, not a power station — Statue of Genghis Khan, representative for his birthday event",
+  "at": "2026-12-26T03:30:20.282Z"
+ },
  "ulaanbaatar-genghis-khan-s-birthday\u0001https://upload.wikimedia.org/wikipedia/commons/b/b3/Genghis_Khan_Hunts_a_Tiger.jpg": {
   "slug": "ulaanbaatar-genghis-khan-s-birthday",
   "verdict": "MISMATCH",
@@ -46326,6 +46722,12 @@
   "verdict": "MISMATCH",
   "reason": "patrol reject: Indian Republic Day event, not Mongolia Republic Day",
   "at": "2026-10-18T23:16:09.772Z"
+ },
+ "ulaanbaatar-mongolia-republic-day\u0001https://upload.wikimedia.org/wikipedia/commons/8/83/S%C3%BCkhbaatar_Square.jpg": {
+  "slug": "ulaanbaatar-mongolia-republic-day",
+  "verdict": "MATCH",
+  "reason": "hand-picked: the square the ceremony is held on, not a satellite picture — Shows Sukhbaatar Square venue in Ulaanbaatar",
+  "at": "2026-12-26T03:30:25.087Z"
  },
  "ulaanbaatar-mongolia-republic-day\u0001https://upload.wikimedia.org/wikipedia/commons/e/e0/Republic_day_%282023%29.png": {
   "slug": "ulaanbaatar-mongolia-republic-day",
@@ -48048,6 +48450,12 @@
   "verdict": "MISMATCH",
   "reason": "patrol reject: This is a map/diagram, not event or venue photo",
   "at": "2026-12-21T19:37:44.923Z"
+ },
+ "yushan-world-open-snooker\u0001https://upload.wikimedia.org/wikipedia/commons/a/a9/Yushan_Chengqiang_2018.01.03_13-41-15.jpg": {
+  "slug": "yushan-world-open-snooker",
+  "verdict": "MATCH",
+  "reason": "hand-picked: the town of Yushan in Jiangxi, not the mountain of the same name in Taiwan — Riverside city view with buildings, matches Yushan landscape",
+  "at": "2026-12-26T04:17:29.692Z"
  },
  "yushan-world-open-snooker\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/World_Championship_Snooker_2_tables.jpg/3840px-World_Championship_Snooker_2_tables.jpg": {
   "slug": "yushan-world-open-snooker",

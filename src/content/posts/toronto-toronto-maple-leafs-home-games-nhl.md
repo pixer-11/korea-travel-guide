@@ -14,13 +14,13 @@ eventOrganizer:
   url: https://www.nhl.com/mapleleafs
 eventFactsAsked: true
 heroImage:
-  url: https://upload.wikimedia.org/wikipedia/commons/5/5b/Toronto_Maple_Leafs_bild.JPG
-  credit: 'Photo: Egon Eagle / Wikimedia Commons (CC BY 2.5)'
+  url: https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Scotiabank_Arena_Toronto_Carolina_March_20_2026.jpg/3840px-Scotiabank_Arena_Toronto_Carolina_March_20_2026.jpg
+  credit: 'Photo: Adam Bishop / Wikimedia Commons (CC BY-SA 4.0)'
   license: wikimedia
-  source: https://commons.wikimedia.org/wiki/File:Toronto_Maple_Leafs_bild.JPG
+  source: https://commons.wikimedia.org/wiki/File:Scotiabank_Arena_Toronto_Carolina_March_20_2026.jpg
   focus:
     x: 50
-    'y': 35
+    'y': 45
 gallery: []
 tags:
   - toronto

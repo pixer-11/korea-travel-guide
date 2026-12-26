@@ -13,13 +13,13 @@ eventOrganizer:
   url: https://www.atptour.com
 eventFactsAsked: true
 heroImage:
-  url: 'https://upload.wikimedia.org/wikipedia/commons/d/d6/Bengaluru_Skyline_from_Tata_Promont.jpg'
-  credit: 'Photo: Kushagra140 / Wikimedia Commons (CC BY-SA 4.0)'
+  url: https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Vidhana_Soudha%2C_front_%2801%29.jpg/3840px-Vidhana_Soudha%2C_front_%2801%29.jpg
+  credit: 'Photo: Moheen Reeyad / Wikimedia Commons (CC BY-SA 4.0)'
   license: wikimedia
-  source: 'https://commons.wikimedia.org/wiki/File:Bengaluru_Skyline_from_Tata_Promont.jpg'
+  source: https://commons.wikimedia.org/wiki/File:Vidhana_Soudha,_front_(01).jpg
   focus:
-    x: 75
-    y: 40
+    x: 50
+    'y': 35
 tags:
   - bengaluru
   - event

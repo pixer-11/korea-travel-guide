@@ -10,10 +10,10 @@ eventEndDate: '2027-10-24'
 eventRecurring: true
 eventFactsAsked: true
 heroImage:
-  url: https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Jakarta_Indonesia_Business-in-Kota-Jakarta-01.jpg/3840px-Jakarta_Indonesia_Business-in-Kota-Jakarta-01.jpg
-  credit: 'Photo: CEphoto, Uwe Aranas / Wikimedia Commons (CC BY-SA 3.0)'
+  url: https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/GBK_Main_Stadium_during_Athletics_APG2018_%285%29.jpg/3840px-GBK_Main_Stadium_during_Athletics_APG2018_%285%29.jpg
+  credit: 'Photo: Emille Ilmansyah from Jakarta, Indonesia / Wikimedia Commons (CC BY-SA 2.0)'
   license: wikimedia
-  source: https://commons.wikimedia.org/wiki/File:Jakarta_Indonesia_Business-in-Kota-Jakarta-01.jpg
+  source: https://commons.wikimedia.org/wiki/File:GBK_Main_Stadium_during_Athletics_APG2018_(5).jpg
   focus:
     x: 50
     'y': 50

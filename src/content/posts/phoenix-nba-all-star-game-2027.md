@@ -15,15 +15,13 @@ eventOrganizer:
   url: https://www.nba.com
 eventFactsAsked: true
 heroImage:
-  url: https://upload.wikimedia.org/wikipedia/commons/4/44/Joe_Hogsett_at_NBA_All-Star_Game_announcement_2020-02-27.jpg
-  credit: 'Photo: City of Indianapolis | Mayor''s Office / Wikimedia Commons (Public domain)'
+  url: https://upload.wikimedia.org/wikipedia/commons/f/fc/Tip_Off_2009_NBA_All_Star_Game.jpg
+  credit: 'Photo: neepster / Wikimedia Commons (CC BY-SA 2.0)'
   license: wikimedia
-  source: https://commons.wikimedia.org/wiki/File:Joe_Hogsett_at_NBA_All-Star_Game_announcement_2020-02-27.jpg
+  source: https://commons.wikimedia.org/wiki/File:Tip_Off_2009_NBA_All_Star_Game.jpg
   focus:
-    x: 46
-    'y': 19
-    top: 7
-    bottom: 30
+    x: 55
+    'y': 45
 gallery: []
 tags:
   - phoenix
