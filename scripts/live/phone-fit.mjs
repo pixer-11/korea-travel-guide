@@ -116,6 +116,7 @@ const b = await launch();
 const found = new Map();
 const note = (kind, where, detail) => { if (!found.has(kind)) found.set(kind, `${where} ${detail}`); };
 let pages = 0;
+const english = { read: 0, inter: 0 };
 
 async function read(pg, path, width, l) {
   const where = `${l || '/en'}/${path} ${width}px`;
@@ -123,6 +124,10 @@ async function read(pg, path, width, l) {
   await pg.waitForTimeout(500);
   if (!res || res.status() !== 200) { note(`응답 ${res?.status()} ${path}`, where, ''); return; }
   pages++;
+  // Measured in the reader's own fonts, not in the stand-ins shown until they arrive.
+  const inter = await pg.evaluate(() => Promise.race([document.fonts.ready, new Promise((r) => { setTimeout(r, 6000); })])
+    .then(() => [...document.fonts].some((f) => f.status === 'loaded' && f.family.includes('Inter Variable'))));
+  if (!l) { english.read++; if (inter) english.inter++; }
   const p = await pg.evaluate(collect);
   for (const r of p.cards) { const o = pastBy(r.right, r.edge); if (o) note(`카드에 잘림 ${r.what}`, where, `${r.card} 밖으로 ${o.toFixed(1)}px`); }
   for (const r of p.grids) { const o = pastBy(r.right, r.edge); if (o) note(`격자 밖으로 나감 ${r.what}`, where, `${r.item} ${o.toFixed(1)}px`); }
@@ -145,6 +150,9 @@ async function sweep(width) {
 await Promise.all(WIDTHS.map(sweep));
 for (const width of STRIP_WIDTHS) await sweep(width);
 await b.close();
+// Widths taken in the stand-in fonts say nothing about the site: a dev server that refused
+// the font files let a morning's work through (2026-12-26).
+if (english.inter < english.read / 2) note('웹 글꼴이 안 떴다', '', `영어 ${english.read}쪽 가운데 ${english.inter}쪽만, 나머지는 대체 글꼴로 잰 값`);
 // A page that never loaded is not a clean page.
 if (pages < PATHS.length * LANGS.length * WIDTHS.length) note('읽은 쪽이 모자람', '', `${pages}쪽`);
 for (const [k, where] of found) console.log(`✗ ${k} — ${where}`);

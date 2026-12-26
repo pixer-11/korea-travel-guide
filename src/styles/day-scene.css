@@ -25,6 +25,9 @@
 .day-near { height: 15%; opacity: 0.2; }
 .day--town .day-far { height: 34%; }
 .day--town .day-near { height: 19%; }
+/* Several places taking turns in one picture (the home page): the class names the setting. */
+.day--town .day-hills, .day:not(.day--town) :is(.day-roofs, .day-windows), .day:not(.day--green) .day-trees { display: none; }
+.day-stars .off, .day-windows .off, .day-lamps .off { opacity: 0; }
 .day-cloud { left: 60%; top: 20%; width: calc(230px * var(--u)); height: auto; fill: #fffaf0; opacity: 0.72; }
 
 .day-stars { inset: 0 0 var(--g); }

@@ -1,0 +1,69 @@
+---
+// Who is behind the guides, shown instead of claimed: photos the editor took
+// (data/editor-row.json; small copies from scripts/build-editor-row.mjs), then how
+// the guides are made. A photo whose guide is not public is left out.
+import row from '../../../data/editor-row.json';
+import { useTranslations, localizePath, type Lang } from '../../i18n/utils';
+import { homeT } from '../../i18n/home-strings';
+import { localizeVenueOrTitle, whereLabel } from '../../i18n/places';
+
+interface Props { lang: Lang; posts: any[]; card: any; countries: number }
+const { lang, posts, card, countries } = Astro.props;
+const t = useTranslations(lang);
+const H = homeT(lang);
+const shots = row.flatMap(({ post, photo, names }: { post: string; photo: string; names?: Partial<Record<Lang, string>> }) => {
+  const p = posts.find((x) => x.id === post);
+  return p ? [{
+    href: card.href(p.id, true),
+    img: `/editor-photos/row/${photo}.webp`,
+    name: names?.[lang] ?? localizeVenueOrTitle(p.data.place?.name, card.title(p.id, p.data.title), lang),
+    where: whereLabel(p.data.region, p.data.country ?? 'South Korea', lang),
+  }] : [];
+});
+---
+<section class="section sec-trust">
+  <div class="wrap">
+    <div class="home-hd">
+      <h2>{H('edTitle')}</h2>
+      <p>{H('edText', { n: countries })} <a class="home-more" href={localizePath('/about/', lang)}>{H('edLink')}</a></p>
+    </div>
+  </div>
+  {shots.length > 0 && (
+    <div class="ed-row">
+      {shots.map((s) => (
+        <a href={s.href}>
+          <img src={s.img} alt={H('edAlt', { name: s.name })} width="480" height="640" loading="lazy" decoding="async" />
+          <b>{s.name}</b><small>{s.where}</small>
+        </a>
+      ))}
+    </div>
+  )}
+  <div class="wrap ed-notes">
+    <p><b>{t('trust.reviewedTitle')}</b> {t('trust.reviewedText')}</p>
+    <p><b>{t('trust.factsTitle')}</b> {t('trust.factsText')}</p>
+    <p><b>{t('trust.updatedTitle')}</b> {t('trust.updatedText')}</p>
+  </div>
+</section>
+
+<style>
+  .ed-row { --side: max(1.5rem, calc((100vw - var(--max)) / 2 + 1.5rem)); display: flex; gap: 14px; align-items: flex-start; padding-inline: var(--side); overflow-x: auto; scrollbar-width: none; scroll-snap-type: x proximity; scroll-padding-inline: var(--side); }
+  .ed-row::-webkit-scrollbar { display: none; }
+  .ed-row a { flex: 1 1 0; min-width: 150px; scroll-snap-align: start; color: var(--ink); text-decoration: none; }
+  .ed-row img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 4; object-fit: cover; border-radius: 6px; }
+  .ed-row b { display: block; margin-top: 0.55rem; font-size: 0.9375rem; font-weight: 600; line-height: 1.35; }
+  .ed-row small { display: block; color: var(--muted); font-size: 0.875rem; }
+  .ed-row a:hover b { color: var(--accent-text); }
+  .ed-notes { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2.2rem; margin-top: 2rem; }
+  .ed-notes p { margin: 0; font-size: 0.9375rem; line-height: 1.65; color: var(--ink-soft); }
+  .ed-notes b { display: block; color: var(--ink); font-size: 1rem; }
+  @media (min-width: 900px) {
+    /* Pinned up by hand, not lined up by a grid. */
+    .ed-row a:nth-child(3n + 2) { margin-top: 2.6rem; }
+    .ed-row a:nth-child(3n) { margin-top: 1.1rem; }
+  }
+  @media (max-width: 899px) {
+    .ed-row a { flex: 0 0 42vw; }
+    .ed-notes { display: block; margin-top: 1.4rem; }
+    .ed-notes p + p { margin-top: 0.9rem; }
+  }
+</style>

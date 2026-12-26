@@ -228,6 +228,7 @@ export function dayScene({ rows, hours = axisHours(rows), lat, lng, timeZone, to
     land: hours.map((_, i) => (sun ? landAt(sun[i]) : '#e8d2a6')),
     sun: !!sun,
     night,
+    dark: hours.map((_, i) => !!sun && sun[i] < DARK),
     height,
     stars: hours.flatMap((_, i) => (sun && sun[i] < DARK ? scatter(i, each, (x) => ({ x, y: 6 + r() * 40, size: r() < 0.3 ? 3 : 2 })) : [])),
     lamps: hours.map((_, i) => i).filter((i) => night[i] && (n <= 9 || i % 2)).map((i) => ((i + 0.02) / n) * 100),

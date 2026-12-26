@@ -14,9 +14,10 @@ const BASE = process.env.SMOKE_BASE || 'https://wanderatlasguides.com';
 const cb = () => `v=${Math.random().toString(36).slice(2, 8)}`;
 
 const CHECKS = [
-  ['/', ['hero-wall', 'itin-row', 'crowd-demo-bar', '/#editor']],
-  ['/ko/', ['topbar-langs', 'nl-form', 'essentials-strip']],
-  ['/ja/', ['tool-card--crowd']],
+  // A comma lists alternatives: the page before and after the home redesign of 12-26.
+  ['/', ['hero-wall', 'itin-row', 'crowd-demo-bar,data-dayline', '/#editor']],
+  ['/ko/', ['topbar-langs', 'nl-form', 'essentials-strip,ess2']],
+  ['/ja/', ['tool-card--crowd,data-dayline']],
   ['/destinations/', ['country-grid']],
   ['/tools/best-time/', ['tool']],
   ['/itinerary/', ['itin']],

@@ -1,0 +1,45 @@
+---
+// The checklist a new subscriber gets, as a sheet of paper lying in the newsletter
+// band: its real words (i18n/checklist-strings.ts), the first few ticked by hand.
+// A picture for the eye; the list itself is at /free/trip-checklist.
+import { CHECKLIST } from '../i18n/checklist-strings';
+import type { Lang } from '../i18n/ui';
+
+interface Props { lang: Lang }
+const L = CHECKLIST[(Astro.props as Props).lang];
+const pen = ['M2 12c3 2 5 5 7 9C13 12 19 5 29 0', 'M3 11c3 3 4 5 6 8C14 10 20 4 27-2', 'M1 13c4 1 6 4 8 7C12 11 20 3 30-1'];
+---
+<div class="cks" aria-hidden="true">
+  <div class="cks-paper">
+    <p class="cks-eye">{L.eyebrow}</p>
+    <p class="cks-title">{L.h1a} {L.h1b}{L.h1c}</p>
+    <p class="cks-fill"><span>{L.depart}</span><span>{L.dest}</span></p>
+    {L.groups.slice(0, 3).map((g, k) => (
+      <>
+        <p class="cks-stage"><b>{g.title}</b> {g.sub}</p>
+        <ul>
+          {g.items.map(([text], i) => (
+            <li><i>{k === 0 && i < 3 && <svg viewBox="0 -4 32 28"><path d={pen[i]} /></svg>}</i>{text}</li>
+          ))}
+        </ul>
+      </>
+    ))}
+  </div>
+</div>
+
+<style>
+  /* Set at reading size and shrunk whole, like the real sheet seen from further away. */
+  .cks { position: relative; }
+  .cks-paper { position: absolute; left: 0; top: 0; width: 560px; padding: 44px 46px 60px; background: #fffdf8; color: #201c17; transform: scale(0.47) rotate(-3.2deg); transform-origin: 0 0; box-shadow: 0 30px 70px rgba(0, 0, 0, 0.42); text-align: left; }
+  .cks p { margin: 0; }
+  .cks-eye { font-size: 15px; font-weight: 600; color: #675e52; }
+  .cks .cks-title { margin: 8px 0 20px; font-family: var(--font-display); font-weight: 700; font-size: 34px; line-height: 1.18; letter-spacing: -0.01em; text-wrap: balance; }
+  .cks-fill { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; font-size: 15px; font-weight: 700; }
+  .cks-fill span { padding-bottom: 26px; border-bottom: 2px solid #201c17; }
+  .cks .cks-stage { margin: 30px 0 4px; padding-bottom: 8px; border-bottom: 1.5px solid #cbbfa9; font-size: 15px; color: #675e52; }
+  .cks-stage b { font-family: var(--font-display); font-size: 23px; color: #201c17; margin-right: 6px; }
+  .cks ul { list-style: none; margin: 0; padding: 0; }
+  .cks li { display: flex; gap: 14px; align-items: baseline; padding: 9px 0; font-size: 18px; line-height: 1.4; border-bottom: 1px solid #ece5d8; }
+  .cks i { position: relative; flex: none; width: 18px; height: 18px; border: 2px solid #8a7c62; border-radius: 4px; translate: 0 3px; }
+  .cks svg { position: absolute; left: -2px; top: -12px; width: 32px; height: 28px; max-width: none; overflow: visible; fill: none; stroke: #c8443a; stroke-width: 4.5; stroke-linecap: round; stroke-linejoin: round; }
+</style>

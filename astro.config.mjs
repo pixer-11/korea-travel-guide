@@ -1,7 +1,7 @@
 // @ts-check
 import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
-import { readFileSync, readdirSync, writeFileSync, statSync } from 'node:fs';
+import { readFileSync, readdirSync, writeFileSync, statSync, realpathSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
 import { isRecurringEvent } from './src/lib/eventRecurrence.mjs';
@@ -895,6 +895,10 @@ import remarkCjkEmphasis from './src/lib/remark-cjk-emphasis.mjs';
 
 export default defineConfig({
   site: SITE,
+  // A second working copy borrows node_modules through a folder link. The dev server
+  // refused the font files behind it (403) and English and Spanish pages were looked at,
+  // and measured, in the stand-in fonts (2026-12-26).
+  vite: { server: { fs: { allow: [__dirname, realpathSync(join(__dirname, 'node_modules'))] } } },
   markdown: {
     remarkPlugins: [remarkCjkEmphasis],
     rehypePlugins: [rehypeMidCta, rehypeLocalizeLinks, rehypeCjkQuotes],

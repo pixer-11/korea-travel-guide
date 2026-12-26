@@ -1,0 +1,228 @@
+---
+// "Same place, two hours apart", drawn: five places a week take turns in one
+// picture of their day (components/DayScene.astro, the picture on a place guide),
+// so the point is seen before it is read. Which five: lib/home-day.mjs.
+import DayScene from '../DayScene.astro';
+import { HOURS, backdropFor, dayTurns, pickPlaces, showsWell } from '../../lib/home-day.mjs';
+import { weekRows } from '../../lib/crowd-chart.mjs';
+import { dayGroupText } from '../../lib/busyness.mjs';
+import { formatHour, formatHourRanges } from '../../lib/hours.mjs';
+import { guideClimate } from '../../lib/city-climate';
+import { venueTimeZone } from '../../lib/venue-tz.mjs';
+import { WEEK } from '../../lib/open-now.mjs';
+import { useTranslations, localizePath, localeCodes, type Lang } from '../../i18n/utils';
+import { usePostStrings } from '../../i18n/post-strings';
+import { homeT } from '../../i18n/home-strings';
+import { localizeVenueOrTitle, whereLabel } from '../../i18n/places';
+
+interface Props {
+  lang: Lang;
+  posts: any[]; // every public guide
+  card: any; // cardHelpers(): titles and addresses in this language
+  today: Date;
+  week: number;
+  near: string[]; // countries this page's readers look for
+  count: number; // guides with a forecast, as the tool counts them
+}
+const { lang, posts, card, today, week, near, count } = Astro.props;
+const t = useTranslations(lang);
+const ps = usePostStrings(lang);
+const H = homeT(lang);
+const locale = localeCodes[lang];
+const month = today.toLocaleDateString(locale, { month: 'long', timeZone: 'UTC' });
+
+// A name that fits a tab: "马德普拉塔哥伦布广场（Plaza Colón）" goes without its bracket.
+const nameOf = (p: any) => localizeVenueOrTitle(p.data.place?.name, card.title(p.id, p.data.title), lang).replace(/\s*[（(][^（()）]*[）)]\s*$/, '');
+const width = (s: string) => [...s].reduce((n, c) => n + (c.codePointAt(0)! > 0x2e7f ? 1.8 : 1), 0);
+
+const pool = [];
+for (const p of posts) {
+  const place = p.data.place;
+  if (p.data.category !== 'attraction' || !place?.busyness || (place.userRatingsTotal ?? 0) < 30000) continue;
+  const country = p.data.country ?? 'South Korea';
+  const timeZone = venueTimeZone(country, p.data.region);
+  if (!timeZone || !Number.isFinite(place.lat) || !Number.isFinite(place.lng)) continue;
+  const rows = weekRows(place.busyness, place.openingHours);
+  const name = nameOf(p);
+  if (!showsWell(rows) || width(name) > 26) continue;
+  const climate = await guideClimate(country, p.data.region, p.id, place);
+  if (!climate) continue; // the line under the picture says the clothes follow the weather there
+  pool.push({
+    id: p.id, country, reviews: place.userRatingsTotal, name, rows, timeZone, lat: place.lat, lng: place.lng,
+    where: whereLabel(p.data.region, country, lang),
+    climate: climate.months[today.getUTCMonth()],
+    backdrop: backdropFor({ category: p.data.category, tags: p.data.tags, name: place.name }),
+  });
+}
+const places = pickPlaces(pool, { week, near });
+const { scene, turns } = places.length > 1 ? dayTurns(places, { today }) : { scene: null, turns: [] };
+
+const clock = { am: t('post.am'), pm: t('post.pm'), lang };
+const hourLabel = (h: number) => (lang === 'en' || lang === 'es' ? `${h % 12 || 12} ${h < 12 ? clock.am : clock.pm}` : formatHour(h, clock));
+const labels = HOURS.map(hourLabel);
+const data = {
+  hours: HOURS,
+  words: { quiet: t('tool.quiet'), mid: t('tool.normal'), busy: t('tool.busy'), closed: ps('ps.crowdShut'), now: ps('ps.crowdNow') },
+  places: places.map((p: any, k: number) => ({
+    ...turns[k],
+    link: H('dayGuide', { name: p.name }),
+    href: card.href(p.id, true),
+    where: p.where,
+    tz: p.timeZone,
+    days: p.rows.map((r: any) => r.days.map((d: string) => WEEK.indexOf(d))),
+    groups: p.rows.map((r: any) => dayGroupText(r.days, t)),
+    say: p.rows.map((r: any) => [formatHourRanges(r.come, clock), formatHourRanges(r.busy, clock)]),
+  })),
+};
+const first = data.places[0];
+const most = Math.max(1, ...places.map((p: any) => p.rows.length));
+---
+{scene && (
+  <section class="dayline" data-dayline aria-labelledby="dayline-title">
+    <div class="wrap dl-top">
+      <div class="home-hd">
+        <h2 id="dayline-title">{t('home.crowd.title')}</h2>
+        <p>{t('home.crowd.dek').replace('{n}', count.toLocaleString(locale))}</p>
+      </div>
+      <div class="dl-bar">
+        <div class="dl-tabs dl-places" role="group" aria-label={H('dayPlaces')}>
+          {places.map((p: any, k: number) => <button type="button" data-place={k} aria-pressed={k === 0 ? 'true' : 'false'}>{p.name}</button>)}
+        </div>
+        <div class="dl-tabs dl-days" role="group" aria-label={H('dayDays')} data-groups hidden={first.groups.length < 2}>
+          {Array.from({ length: most }, (_, i) => <button type="button" data-group={i} aria-pressed={i === 0 ? 'true' : 'false'} hidden={!first.groups[i]}>{first.groups[i]}</button>)}
+        </div>
+      </div>
+    </div>
+    <DayScene
+      turns
+      scene={scene}
+      start={first.start[0]}
+      axis={HOURS.map((h) => String(lang === 'en' ? h % 12 || 12 : h))}
+      label={ps('ps.crowdSlider')}
+      data={{ labels, rows: first.rows, people: first.people, height: first.height, night: first.night, start: first.start }}
+    />
+    <div class="wrap dl-foot">
+      <div>
+        <p class="dl-say" aria-live="polite">
+          <span><b>{t('post.quietest')}</b> <span data-quiet>{first.say[0][0]}</span></span>
+          <span><b>{t('post.busiest')}</b> <span data-busy>{first.say[0][1]}</span></span>
+        </p>
+        <p class="dl-note"><b data-where>{first.where}</b> {H('dayNote', { month })}</p>
+      </div>
+      <p class="dl-links"><a data-guide href={first.href}>{first.link}</a><a href={localizePath('/tools/best-time/', lang)}>{t('home.crowd.cta')}</a></p>
+    </div>
+    <script type="application/json" data-turns set:html={JSON.stringify(data).replace(/</g, '\\u003c')}></script>
+  </section>
+)}
+
+<script>
+  import { venueClock } from '../../lib/open-now.mjs';
+  import { mountDay } from '../../lib/day-scene-live.mjs';
+  const box = document.querySelector<HTMLElement>('[data-dayline]');
+  const root = box?.querySelector<HTMLElement>('.day');
+  if (box && root) {
+    const D = JSON.parse(box.querySelector('[data-turns]')!.textContent!);
+    const tabs = [...box.querySelectorAll<HTMLButtonElement>('[data-place]')];
+    const groups = [...box.querySelectorAll<HTMLButtonElement>('[data-group]')];
+    const $ = <T extends HTMLElement = HTMLElement>(s: string) => box.querySelector<T>(s)!;
+    let p = D.places[0];
+    let now = { day: -1, hour: -1 };
+    const scene = mountDay(root, { words: D.words, rise: true, isNow: (row: number, i: number) => p.days[row].includes(now.day) && D.hours[i] === now.hour });
+
+    const show = (row: number, first = false) => {
+      groups.forEach((b, i) => { b.hidden = !p.groups[i]; b.textContent = p.groups[i] ?? ''; b.setAttribute('aria-pressed', String(i === row)); });
+      $('[data-quiet]').textContent = p.say[row][0];
+      $('[data-busy]').textContent = p.say[row][1];
+      scene.pick(row, first);
+    };
+    const go = (k: number, first = false) => {
+      p = D.places[k];
+      // The day and hour it is there: the picture opens on it, unless the gates are shut.
+      now = { day: -1, hour: -1 };
+      try { const c = venueClock(new Date(), p.tz); const hour = Math.floor(c.min / 60); now = { hour, day: hour < 5 ? (c.day + 6) % 7 : c.day }; } catch { /* unknown zone in this browser */ }
+      const row = Math.max(0, p.days.findIndex((g: number[]) => g.includes(now.day)));
+      const at = D.hours.indexOf(now.hour);
+      const start = p.start.map((s: number, i: number) => (i === row && at >= 0 && p.rows[i][at] !== 'c' ? at : s));
+      tabs.forEach((b, i) => b.setAttribute('aria-pressed', String(i === k)));
+      $('[data-groups]').hidden = p.groups.length < 2;
+      $('[data-where]').textContent = p.where;
+      const a = $<HTMLAnchorElement>('[data-guide]');
+      a.href = p.href; a.textContent = p.link;
+      scene.load({ ...p, start });
+      show(row, first);
+    };
+    tabs.forEach((b, k) => b.addEventListener('click', () => {
+      if (p === D.places[k]) return;
+      go(k);
+      b.scrollIntoView({ block: 'nearest', inline: 'nearest' });
+    }));
+    groups.forEach((b, i) => b.addEventListener('click', () => show(i)));
+    go(0, true);
+    scene.start();
+  }
+</script>
+
+<style>
+  .dayline { padding-top: clamp(3rem, 5vw, 4.6rem); }
+  .dayline .home-hd { margin-bottom: 0.7rem; max-width: 36rem; }
+  .dayline .home-hd h2 { font-size: clamp(1.9rem, 3.4vw, 2.9rem); line-height: 1.16; }
+  .dl-bar { display: flex; justify-content: space-between; align-items: flex-end; gap: 1.5rem; }
+  .dl-tabs { flex: none; display: flex; gap: 1.1rem; }
+  .dl-tabs[hidden] { display: none; }
+  .dl-places { flex: 1 1 auto; min-width: 0; gap: 1.6rem; overflow-x: auto; scrollbar-width: none; margin: 0 -4px; padding: 0 4px; }
+  .dl-places::-webkit-scrollbar { display: none; }
+  .dl-tabs button { position: relative; flex: none; min-height: 48px; padding: 0; border: 0; background: none; color: var(--muted); font: 600 1.0625rem/1.2 var(--font-body); cursor: pointer; white-space: nowrap; }
+  .dl-tabs button[hidden] { display: none; }
+  .dl-tabs button::after { content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 3px; background: var(--ink); transform: scaleX(0); transform-origin: 0 50%; }
+  .dl-tabs button:hover, .dl-tabs button[aria-pressed='true'] { color: var(--ink); }
+  .dl-tabs button[aria-pressed='true']::after { transform: none; }
+
+  /* Wider than a guide's picture: bigger people, a deeper sky. */
+  .dayline :global(.day) { height: clamp(380px, 33vw, 470px); border-radius: 0; }
+  .dayline :global(.day *) { --u: 0.8; --g: 98px; }
+  .dayline :global(.day-orb) { top: 64px; }
+  .dayline :global(.day-tag) { top: 16px; font-size: 0.9375rem; }
+  @container (max-width: 1180px) { .dayline :global(.day *) { --u: 0.68; --g: 90px; } }
+  @container (max-width: 900px) { .dayline :global(.day *) { --u: 0.56; --g: 80px; } }
+  @container (max-width: 740px) { .dayline :global(.day *) { --u: 0.47; --g: 72px; } }
+  @container (max-width: 480px) {
+    .dayline :global(.day *) { --u: 0.335; --g: 60px; }
+    .dayline :global(.day-orb) { top: 74px; --d: 34px; }
+  }
+  @media (max-width: 900px) { .dayline :global(.day) { height: 360px; } }
+  @media (max-width: 560px) { .dayline :global(.day) { height: 290px; } }
+  @media (prefers-reduced-motion: no-preference) {
+    .dl-places { scroll-behavior: smooth; }
+    .dl-tabs button { transition: color 0.15s ease-out; }
+    .dl-tabs button::after { transition: transform 0.22s ease-out; }
+    .dayline :global(.live :is(.day-sky, .day-land) i) { transition: background-color 0.6s ease; }
+    .dayline :global(:is(.day-stars b, .day-windows b, .day-lamps u)) { transition: opacity 0.4s ease; }
+  }
+
+  .dl-foot { display: flex; justify-content: space-between; align-items: flex-start; gap: 0.5rem 2.4rem; padding-top: 1.05rem; }
+  .dl-say { margin: 0; display: flex; flex-wrap: wrap; gap: 0.15rem 1.8rem; font-variant-numeric: tabular-nums; }
+  .dl-say b { font-weight: 700; margin-right: 0.25rem; }
+  .dl-note { margin: 0.3rem 0 0; color: var(--muted); font-size: 0.875rem; line-height: 1.55; max-width: 62ch; text-wrap: pretty; }
+  .dl-note b { margin-right: 0.35rem; font-weight: 600; color: var(--ink-soft); }
+  .dl-links { flex: none; margin: 0; display: flex; flex-wrap: wrap; gap: 0.2rem 1.6rem; }
+  .dl-links a { color: var(--accent-text); font-weight: 700; text-decoration: none; }
+  .dl-links a:hover { text-decoration: underline; text-underline-offset: 3px; }
+  @media (max-width: 900px) {
+    .dl-foot { display: block; }
+    .dl-links { margin-top: 0.4rem; }
+    .dl-links a { display: inline-flex; align-items: center; min-height: 44px; }
+  }
+  /* A phone: the places have the whole width to themselves, and the days hang from
+     the picture's lower edge, above the two answers they change. */
+  @media (max-width: 640px) {
+    .dayline { display: flex; flex-direction: column; }
+    .dl-top, .dl-bar { display: contents; }
+    .dayline .home-hd, .dl-days { margin-inline: 1.5rem; }
+    .dl-places { margin: 0; padding: 0 1.5rem; gap: 1.4rem; scroll-padding-inline: 3.5rem; }
+    .dl-days { order: 1; gap: 1.4rem; }
+    .dl-days button::after { top: 0; bottom: auto; }
+    .dl-foot { order: 2; padding-top: 0.35rem; }
+    .dayline:has(.dl-days[hidden]) .dl-foot { padding-top: 1.05rem; }
+    .dl-tabs button { font-size: 1rem; }
+  }
+</style>

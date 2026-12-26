@@ -7,13 +7,15 @@
 import { SITE } from '../siteConfig';
 import { getLangFromUrl, useTranslations, type Lang } from '../i18n/utils';
 import Emoji from './Emoji.astro';
+import ChecklistSheet from './ChecklistSheet.astro';
 import { interestFields } from '../lib/interest';
 // `heading`/`dek` optionally override the default translated copy so the signup
 // can MESSAGE-MATCH the page context (e.g. "Planning a trip to Busan?" on a Busan
 // page). When omitted, the i18n defaults render unchanged — localized pages that
 // don't pass overrides keep full translation.
-interface Props { compact?: boolean; lang?: Lang; heading?: string; dek?: string; cta?: string; region?: string; country?: string }
-const { compact = false, lang: langProp, heading, dek, cta, region = '', country = '' } = Astro.props;
+// `band`: the home page's full-width strip, with the checklist lying in it.
+interface Props { compact?: boolean; band?: boolean; lang?: Lang; heading?: string; dek?: string; cta?: string; region?: string; country?: string }
+const { compact = false, band = false, lang: langProp, heading, dek, cta, region = '', country = '' } = Astro.props;
 const lang = langProp ?? getLangFromUrl(Astro.url);
 const t = useTranslations(lang);
 const interest = interestFields({ region, country, lang, source: Astro.url.pathname });
@@ -22,7 +24,7 @@ const interest = interestFields({ region, country, lang, source: Astro.url.pathn
 // many browsers ("Network hiccup"); a first-party path can't be blocked.
 const ML_ACTION = '/api/subscribe';
 ---
-<section id="newsletter" class:list={['newsletter', { 'newsletter-compact': compact }]}>
+<section id="newsletter" class:list={['newsletter', { 'newsletter-compact': compact, 'newsletter-band': band }]}>
   <div class="wrap">
     {/* 좌우 두 칸: 왼쪽은 '왜 구독하나', 오른쪽은 '무엇을 하면 되나'.
         한 덩어리로 쌓여 있을 때는 카피와 입력칸이 서로를 밀어냈다. 폼을 밝은
@@ -30,6 +32,7 @@ const ML_ACTION = '/api/subscribe';
         한 칸으로 접힌다(아래 미디어쿼리). .nl-form 자체는 건드리지 않는다 —
         팝업·일정 메일함이 같은 클래스를 쓴다. */}
     <div class="nl-inner nl-split">
+      {band && <ChecklistSheet lang={lang} />}
       <div class="nl-copy">
         <p class="kicker gold">{SITE.name} {t('home.newsletterKicker')}</p>
         <h2>{heading ?? t('home.newsletterTitle')}</h2>

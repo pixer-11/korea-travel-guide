@@ -22,6 +22,14 @@ test('numbers never cover each other and stay on the sheet', () => {
   }
 });
 
+test('photo pins, bigger than a number, keep the wider gap they ask for', () => {
+  const at = placeStops(routeFrame(day), day, { gap: 138, edge: 78 });
+  for (let i = 0; i < at.length; i++) {
+    assert.ok(at[i].x >= 78 && at[i].x <= 922 && at[i].y >= 78);
+    for (let j = i + 1; j < at.length; j++) assert.ok(Math.hypot(at[i].x - at[j].x, at[i].y - at[j].y) > 130, `${i} ${j}`);
+  }
+});
+
 test('a stop lifted off the credit line still leaves room for its neighbour', () => {
   const f = { lat: 50.83136, lng: -0.14175, km: 4.19, h: 700 }; // Brighton, day 3
   const at = placeStops(f, [{ lat: 50.8223, lng: -0.1377 }, { lat: 50.8263, lng: -0.1387 }]);

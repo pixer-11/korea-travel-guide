@@ -13,27 +13,32 @@ interface Props {
   axis: string[]; // the short hour under each column
   label: string; // what the slider moves through
   data: Record<string, unknown>; // read back by lib/day-scene-live.mjs
+  turns?: boolean; // several places take turns in this one picture (home/HomeDay.astro)
 }
-const { scene, row = 0, start, axis, label, data } = Astro.props;
+const { scene, row = 0, start, axis, label, data, turns = false } = Astro.props;
 const n = scene.hours.length;
 const shown = (f: any) => f.j < scene.people[scene.levels[row][f.i]];
 const pct = (x: number) => `${x.toFixed(1)}%`;
+// A guide draws the one setting its place has; a picture with turns holds them all
+// and shows the one its class names (day-scene.css).
+const has = (b: string) => turns || scene.backdrop === b;
 ---
-<div class:list={['day', `day--${scene.backdrop}`, n > 13 && 'day--tight']} style={`--n:${n}`} data-day={JSON.stringify(data)}>
+<div class:list={['day', `day--${scene.backdrop}`, n > 13 && !turns && 'day--tight']} style={`--n:${n}`} data-day={JSON.stringify(data)}>
   <div class="day-sky" aria-hidden="true">{scene.sky.map((c: string) => <i style={`background-color:${c}`}></i>)}</div>
-  {scene.stars.length > 0 && <div class="day-stars" aria-hidden="true">{scene.stars.map((s: any) => <b style={`left:${pct(s.x)};top:${pct(s.y)};--r:${s.size}px`}></b>)}</div>}
+  {scene.stars.length > 0 && <div class="day-stars" aria-hidden="true">{scene.stars.map((s: any) => <b class:list={[s.off && 'off']} data-i={s.i} style={`left:${pct(s.x)};top:${pct(s.y)};--r:${s.size}px`}></b>)}</div>}
   {scene.sun && <div class="day-orb" aria-hidden="true"><span class="day-sun"></span><span class="day-moon"></span></div>}
   <svg class="day-cloud" viewBox="0 0 220 60" aria-hidden="true"><path d="M20,52a16,16 0 0 1 4,-31a26,26 0 0 1 49,-7a22,22 0 0 1 38,8a15,15 0 0 1 27,9a11,11 0 0 1 1,21Z"/></svg>
-  {scene.backdrop === 'town' ? (
-    <svg class="day-far" viewBox="0 0 1600 200" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><path d="M0,200V43h10v-9H44v9H54V166V51A24.5,15 0 0 1 103,51V166V72H180V166V106A38,23 0 0 1 256,106V166V136H269.5A24,24 0 0 1 290.5,112V101a3,3 0 0 1 6,0V112A24,24 0 0 1 317.5,136H331V166V115h14v-9H392v9H406V166V125H418.5A21,21 0 0 1 436.5,104V93a3,3 0 0 1 6,0V104A21,21 0 0 1 460.5,125H473V166V60A38.5,23 0 0 1 550,60V166V117h11v-9H598v9H609V166V93H658V166V125h26v-26H715V166V87h10v-9H763v9H773V166V49A36,22 0 0 1 845,49V166V45h32v-26H915V166V136A36.5,22 0 0 1 988,136V166V136h32v-26H1060V166V136A42.5,26 0 0 1 1145,136V166V119h37v-26H1228V166V47H1283V166V101A28,17 0 0 1 1339,101V166V86h17v-7a9,6 0 0 1 18,0v7H1394V166V111H1475V166V120h17v-7a9,6 0 0 1 18,0v7H1533V166V114H1545.5A21,21 0 0 1 1563.5,93V82a3,3 0 0 1 6,0V93A21,21 0 0 1 1587.5,114H1600V166V200Z"/></svg>
-    <svg class="day-near" viewBox="0 0 1600 200" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><path d="M0,200V123h18v-9H82v9H100V168V141A37,22 0 0 1 174,141V168V122L208,99Q212,95 216,99L250,122V168V133h12v-9H306v9H318V168V120A39,23 0 0 1 396,120V168V121H466V168V110A55.5,33 0 0 1 577,110V168V141h17v-9H657v9H674V168V115H744V168V125h21v-14h9v14H849V168V139L897,108Q901,104 905,108L953,139V168V137h17v-9H1028v9H1045V168V140L1080,117Q1084,113 1088,117L1123,140V168V110h14v-9H1188v9H1202V168V137h21v-14h9v14H1307V168V119h18v-9H1387v9H1405V168V136A38.5,23 0 0 1 1482,136V168V117H1594V168V119A3,2 0 0 1 1600,119V168V200Z"/></svg>
-  ) : (
-    <svg class="day-far" viewBox="0 0 1600 200" preserveAspectRatio="none" aria-hidden="true"><path d="M0,200V120C120,84 210,70 330,104C450,138 520,60 660,58C800,56 860,122 980,120C1100,118 1160,66 1290,72C1420,78 1500,112 1600,92V200Z"/></svg>
-    <svg class="day-near" viewBox="0 0 1600 200" preserveAspectRatio="none" aria-hidden="true"><path d="M0,200V96C70,70 150,84 240,118C350,158 450,70 590,84C720,97 800,164 930,150C1070,135 1140,72 1270,88C1390,103 1490,150 1600,104V200Z"/></svg>
-  )}
-  {scene.windows.length > 0 && <div class="day-windows" aria-hidden="true">{scene.windows.map((w: any) => <b style={`left:${pct(w.x)};bottom:${pct(w.y)}`}></b>)}</div>}
+  {has('town') && <>
+    <svg class="day-far day-roofs" viewBox="0 0 1600 200" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><path d="M0,200V43h10v-9H44v9H54V166V51A24.5,15 0 0 1 103,51V166V72H180V166V106A38,23 0 0 1 256,106V166V136H269.5A24,24 0 0 1 290.5,112V101a3,3 0 0 1 6,0V112A24,24 0 0 1 317.5,136H331V166V115h14v-9H392v9H406V166V125H418.5A21,21 0 0 1 436.5,104V93a3,3 0 0 1 6,0V104A21,21 0 0 1 460.5,125H473V166V60A38.5,23 0 0 1 550,60V166V117h11v-9H598v9H609V166V93H658V166V125h26v-26H715V166V87h10v-9H763v9H773V166V49A36,22 0 0 1 845,49V166V45h32v-26H915V166V136A36.5,22 0 0 1 988,136V166V136h32v-26H1060V166V136A42.5,26 0 0 1 1145,136V166V119h37v-26H1228V166V47H1283V166V101A28,17 0 0 1 1339,101V166V86h17v-7a9,6 0 0 1 18,0v7H1394V166V111H1475V166V120h17v-7a9,6 0 0 1 18,0v7H1533V166V114H1545.5A21,21 0 0 1 1563.5,93V82a3,3 0 0 1 6,0V93A21,21 0 0 1 1587.5,114H1600V166V200Z"/></svg>
+    <svg class="day-near day-roofs" viewBox="0 0 1600 200" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><path d="M0,200V123h18v-9H82v9H100V168V141A37,22 0 0 1 174,141V168V122L208,99Q212,95 216,99L250,122V168V133h12v-9H306v9H318V168V120A39,23 0 0 1 396,120V168V121H466V168V110A55.5,33 0 0 1 577,110V168V141h17v-9H657v9H674V168V115H744V168V125h21v-14h9v14H849V168V139L897,108Q901,104 905,108L953,139V168V137h17v-9H1028v9H1045V168V140L1080,117Q1084,113 1088,117L1123,140V168V110h14v-9H1188v9H1202V168V137h21v-14h9v14H1307V168V119h18v-9H1387v9H1405V168V136A38.5,23 0 0 1 1482,136V168V117H1594V168V119A3,2 0 0 1 1600,119V168V200Z"/></svg>
+  </>}
+  {(has('green') || has('plain')) && <>
+    <svg class="day-far day-hills" viewBox="0 0 1600 200" preserveAspectRatio="none" aria-hidden="true"><path d="M0,200V120C120,84 210,70 330,104C450,138 520,60 660,58C800,56 860,122 980,120C1100,118 1160,66 1290,72C1420,78 1500,112 1600,92V200Z"/></svg>
+    <svg class="day-near day-hills" viewBox="0 0 1600 200" preserveAspectRatio="none" aria-hidden="true"><path d="M0,200V96C70,70 150,84 240,118C350,158 450,70 590,84C720,97 800,164 930,150C1070,135 1140,72 1270,88C1390,103 1490,150 1600,104V200Z"/></svg>
+  </>}
+  {scene.windows.length > 0 && <div class="day-windows" aria-hidden="true">{scene.windows.map((w: any) => <b class:list={[w.off && 'off']} data-i={w.i} style={`left:${pct(w.x)};bottom:${pct(w.y)}`}></b>)}</div>}
   <div class="day-land" aria-hidden="true">{scene.land.map((c: string) => <i style={`background-color:${c}`}></i>)}</div>
-  {scene.backdrop === 'green' && (
+  {has('green') && (
     <div class="day-trees" aria-hidden="true">
       {[[13, 1, 0], [37, 0.82, 1], [61, 1.04, 0], [88, 0.8, 1]].map(([x, k, round]) => (
         <svg viewBox="-60 -190 120 196" style={`left:${x}%;--k:${k}`}>
@@ -47,7 +52,7 @@ const pct = (x: number) => `${x.toFixed(1)}%`;
   )}
   {scene.lamps.length > 0 && (
     <div class="day-lamps" aria-hidden="true">
-      {scene.lamps.map((x: number) => <u style={`left:${pct(x)}`}><svg viewBox="-34 -150 68 154"><circle cy="-118" r="31" fill="#f1c877" opacity=".2"/><circle cy="-118" r="18" fill="#f1c877" opacity=".32"/><path d="M0,0V-104" stroke="#12233a" stroke-width="5" stroke-linecap="round"/><circle cy="-118" r="9.5" fill="#f8dd9d"/></svg></u>)}
+      {scene.lamps.map((l: any) => <u class:list={[l.off && 'off']} data-i={l.i} style={`left:${pct(l.x ?? l)}`}><svg viewBox="-34 -150 68 154"><circle cy="-118" r="31" fill="#f1c877" opacity=".2"/><circle cy="-118" r="18" fill="#f1c877" opacity=".32"/><path d="M0,0V-104" stroke="#12233a" stroke-width="5" stroke-linecap="round"/><circle cy="-118" r="9.5" fill="#f8dd9d"/></svg></u>)}
     </div>
   )}
   <div class="day-folk" aria-hidden="true">

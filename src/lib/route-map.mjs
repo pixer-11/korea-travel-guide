@@ -31,22 +31,25 @@ export const routeHolds = (frame, pts) => pts.length > 1 && pts.every((p) => {
   return q.x >= 20 && q.x <= VIEW_W - 20 && q.y >= 20 && q.y <= ROUTE_H - 20;
 });
 
-/** Stops in visiting order; neighbours that would cover each other step aside. */
-export function placeStops(frame, pts) {
+/**
+ * Stops in visiting order; neighbours that would cover each other step aside.
+ * `gap` and `edge` are for bigger pins than a number (home/HomeItineraries.astro).
+ */
+export function placeStops(frame, pts, { gap = GAP, edge = EDGE } = {}) {
   const at = pts.map((p) => { const q = project(frame, p.lat, p.lng); return { x: q.x, y: q.y, tx: q.x, ty: q.y }; });
   for (let step = 0; step < 300; step++) {
     let moved = false;
     for (let i = 0; i < at.length; i++) for (let j = i + 1; j < at.length; j++) {
       const a = at[i], b = at[j];
       let vx = b.x - a.x, vy = b.y - a.y, d = Math.hypot(vx, vy);
-      if (d >= GAP - 0.5) continue;
+      if (d >= gap - 0.5) continue;
       if (d < 0.5) { vx = Math.cos(j); vy = Math.sin(j); d = 1; }
-      const push = (GAP - d) / 2 + 0.3;
+      const push = (gap - d) / 2 + 0.3;
       a.x -= (vx / d) * push; a.y -= (vy / d) * push; b.x += (vx / d) * push; b.y += (vy / d) * push;
       moved = true;
     }
     for (const p of at) {
-      const x = Math.min(VIEW_W - EDGE, Math.max(EDGE, p.x)), y = Math.min(FLOOR, Math.max(EDGE, p.y));
+      const x = Math.min(VIEW_W - edge, Math.max(edge, p.x)), y = Math.min(FLOOR, Math.max(edge, p.y));
       if (x !== p.x || y !== p.y) moved = true; // brought back onto the sheet: look at the neighbours again
       p.x = x; p.y = y;
     }

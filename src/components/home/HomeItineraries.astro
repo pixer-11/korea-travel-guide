@@ -1,0 +1,207 @@
+---
+// The itineraries on the home page: a handful of cities (lib/featuredItineraries.mjs)
+// and, beside them, the first day of the one under the mouse on its real street map
+// (public/route-maps/, drawn by scripts/build-route-maps.mjs), so a reader sees what
+// a finished day looks like. The page's full map is components/RouteMap.astro.
+import routeMaps from '../../../data/route-maps.json';
+import { mapPoint } from '../../lib/china-maps.mjs';
+import { ROUTE_H, legCurve, placeStops, routeHolds } from '../../lib/route-map.mjs';
+import { thumbOr } from '../../lib/wall';
+import { useTranslations, localizePath, type Lang } from '../../i18n/utils';
+import { homeT } from '../../i18n/home-strings';
+import { localizePlace } from '../../i18n/places';
+import { shortPlaceLabel } from '../../lib/placeLabel.mjs';
+import Parts from './Parts.astro';
+
+interface Props { lang: Lang; featured: any[]; posts: any[]; card: any }
+const { lang, featured, posts, card } = Astro.props;
+const t = useTranslations(lang);
+const H = homeT(lang);
+const P = (path: string) => localizePath(path, lang);
+const byId = new Map(posts.map((p) => [p.id, p]));
+
+const rows = featured.map((g: any) => {
+  const it = g.courses[0];
+  const city = localizePlace(g.city, lang);
+  const slugs: string[] = (it.data.itinerary ?? []).flatMap((d: any) => (d.stops ?? []).map((s: any) => s.slug));
+  const ratings = slugs.map((s) => Number(byId.get(s)?.data.place?.rating)).filter((r) => r > 0);
+  const avg = ratings.length >= 3 ? (ratings.reduce((a, b) => a + b, 0) / ratings.length).toFixed(1) : null;
+  const meta = [
+    H('itDays', { n: it.data.days }),
+    t('home.itin.stops').replace('{n}', String(slugs.length)),
+    avg && t('home.itin.avg').replace('{r}', avg),
+    ...g.courses.slice(1).map((c: any) => H('itAlso', { n: c.data.days })),
+  ];
+
+  // The first day on its map. A stop replaced since the drawing was made: no map
+  // for this city until tonight's redraw, as on the itinerary page itself.
+  const stops = it.data.itinerary?.[0]?.stops ?? [];
+  const found = stops.map((s: any) => byId.get(s.slug));
+  const frame = (routeMaps as Record<string, any>)[`${it.id}-1`];
+  const pts = found.map((p: any) => (p ? mapPoint(p.data.country, p.data.place?.lat, p.data.place?.lng) : null));
+  const map = frame?.v && pts.every((p: any) => Number.isFinite(p?.lat)) && routeHolds(frame, pts) ? (() => {
+    // Photo pins are bigger than the numbered ones of the itinerary page: more room between them.
+    const at = placeStops(frame, pts, { gap: 138, edge: 78 });
+    const names = found.map((p: any) => shortPlaceLabel(card.title(p.id, p.data.title), lang) || p.data.place?.name);
+    return {
+      img: `/route-maps/${it.id}-1.svg?v=${frame.v}`,
+      at,
+      photos: found.map((p: any) => (p.data.heroImage?.url ? thumbOr(p.data.heroImage.url) : '')),
+      legs: at.slice(1).map((b: any, i: number) => ({ d: legCurve(at[i], b).d, ride: !!stops[i].walkToNext?.transit })),
+      say: H('itCap', { city, names: names.join(' → ') }),
+    };
+  })() : null;
+  return { href: P(`/itinerary/${it.id}/`), city, meta, map };
+});
+const maps = rows.filter((r) => r.map);
+const pct = (v: number, of: number) => `${((v / of) * 100).toFixed(2)}%`;
+---
+<section class="section sec-tools">
+  <div class:list={['wrap', maps.length > 0 && 'it2']}>
+    <div>
+      <div class="home-hd">
+        <h2>{t('home.itin.title')}</h2>
+        <p>{t('home.itin.dek')}</p>
+      </div>
+      <ul class="it-list">
+        {rows.map((r) => (
+          <li><a class:list={['itin-row', r === maps[0] && 'on']} href={r.href} data-it={r.map ? maps.indexOf(r) : undefined}><b>{r.city}</b><span><Parts of={r.meta} /></span></a></li>
+        ))}
+      </ul>
+      <p class="it-all"><a class="home-more" href={P('/itinerary/')}>{t('home.itin.all')}</a></p>
+    </div>
+    {maps.length > 0 && (
+      <div class="it-map" data-it-map>
+        <a class="rt-frame" href={maps[0].href} data-rt-link>
+          {maps.map((r, k) => {
+            // The first map is in the page; the others wait in a template, so a phone
+            // does not fetch twenty pictures nobody asked for.
+            const m = r.map!;
+            const Tag = k ? 'template' : 'div';
+            return (
+              <Tag class={k ? undefined : 'rt'} data-rt={k}>
+                <img class="rt-base" src={m.img} alt={m.say} width="1000" height={ROUTE_H} loading="lazy" decoding="async" />
+                <svg viewBox={`0 0 1000 ${ROUTE_H}`} aria-hidden="true">
+                  {m.at.map((p: any) => Math.hypot(p.x - p.tx, p.y - p.ty) > 30 && <g class="rt-tick"><line x1={p.tx.toFixed(0)} y1={p.ty.toFixed(0)} x2={p.x.toFixed(0)} y2={p.y.toFixed(0)} /><circle cx={p.tx.toFixed(0)} cy={p.ty.toFixed(0)} r="9" /></g>)}
+                  {m.legs.map((l: any, i: number) => (
+                    <g style={`--k:${i}`}>
+                      <mask id={`hrt-${k}-${i}`} maskUnits="userSpaceOnUse" x="0" y="0" width="1000" height={ROUTE_H}><path d={l.d} pathLength="1" /></mask>
+                      <g mask={`url(#hrt-${k}-${i})`}><path class="rt-under" d={l.d} /><path class:list={['rt-line', l.ride && 'ride']} d={l.d} /></g>
+                    </g>
+                  ))}
+                </svg>
+                {m.at.map((p: any, i: number) => (
+                  <span class="rt-pin" aria-hidden="true" style={`left:${pct(p.x, 1000)};top:${pct(p.y, ROUTE_H)};--k:${i}`}>
+                    {m.photos[i] && <img src={m.photos[i]} alt="" width="60" height="60" loading="lazy" decoding="async" />}
+                    <b>{i + 1}</b>
+                  </span>
+                ))}
+              </Tag>
+            );
+          })}
+        </a>
+        <p class="rt-cap"><span data-rt-say>{maps[0].map!.say}</span> <small>© <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener nofollow">OpenStreetMap contributors</a></small></p>
+      </div>
+    )}
+  </div>
+</section>
+
+<script>
+  const box = document.querySelector<HTMLElement>('[data-it-map]');
+  if (box) {
+    const frame = box.querySelector<HTMLAnchorElement>('[data-rt-link]')!;
+    const say = box.querySelector<HTMLElement>('[data-rt-say]')!;
+    const rows = [...document.querySelectorAll<HTMLAnchorElement>('.itin-row[data-it]')];
+    let at = 0;
+    let seen = false;
+    /** The map of city k, taken out of its template the first time it is asked for. */
+    const map = (k: number) => {
+      const el = frame.querySelector<HTMLElement>(`[data-rt="${k}"]`)!;
+      if (!(el instanceof HTMLTemplateElement)) return el;
+      const div = document.createElement('div');
+      div.className = 'rt off';
+      div.dataset.rt = String(k);
+      div.append(el.content.cloneNode(true));
+      el.replaceWith(div);
+      div.getBoundingClientRect(); // so it fades in instead of just being there
+      return div;
+    };
+    const draw = (el: HTMLElement) => { el.classList.remove('draw'); el.getBoundingClientRect(); el.classList.add('draw'); };
+    const go = (k: number) => {
+      if (k === at) return;
+      const next = map(k);
+      map(at).classList.add('off');
+      next.classList.remove('off');
+      at = k;
+      rows.forEach((r) => r.classList.toggle('on', Number(r.dataset.it) === k));
+      frame.href = rows.find((r) => Number(r.dataset.it) === k)!.href;
+      say.textContent = next.querySelector('img')!.alt;
+      if (seen) draw(next);
+    };
+    for (const r of rows) {
+      r.addEventListener('pointerenter', (e) => { if (e.pointerType === 'mouse') go(Number(r.dataset.it)); });
+      r.addEventListener('focus', () => go(Number(r.dataset.it)));
+    }
+    // The walk draws itself when the map is first seen.
+    if (!matchMedia('(prefers-reduced-motion: reduce)').matches && 'IntersectionObserver' in window) {
+      frame.classList.add('wait');
+      new IntersectionObserver((es, io) => {
+        if (!es.some((e) => e.isIntersecting)) return;
+        io.disconnect();
+        frame.classList.remove('wait');
+        seen = true;
+        draw(map(at));
+      }, { threshold: 0.4 }).observe(frame);
+    }
+  }
+</script>
+
+<style>
+  .it2 { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(2rem, 4.4vw, 4rem); align-items: center; }
+  .it-list { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
+  .it-list li { border-bottom: 1px solid var(--line); }
+  .itin-row { display: flex; align-items: baseline; justify-content: space-between; gap: 0.2rem 1rem; padding: 0.82rem 0; color: var(--ink); text-decoration: none; }
+  .itin-row b { flex: none; font-family: var(--font-display); font-size: 1.3rem; transition: color 0.15s ease-out; }
+  .itin-row > span { color: var(--muted); font-size: 0.9375rem; text-align: right; text-wrap: balance; }
+  .itin-row:hover b { color: var(--accent-text); }
+  .it-all { margin: 1.1rem 0 0; }
+
+  .rt-frame { position: relative; display: block; aspect-ratio: 1000 / 700; border-radius: 12px; overflow: hidden; background: #ece0ca; }
+  /* The other cities' maps are put in by the script below, out of reach of scoped rules. */
+  .it-map :global(.rt) { position: absolute; inset: 0; }
+  .it-map :global(.rt.off) { opacity: 0; visibility: hidden; }
+  .it-map :global(.rt-base), .it-map :global(.rt > svg) { position: absolute; inset: 0; width: 100%; height: 100%; display: block; max-width: none; }
+  .it-map :global(.rt > svg) { fill: none; stroke-linecap: round; }
+  .it-map :global(.rt mask path) { stroke: #fff; stroke-width: 26; }
+  .it-map :global(.rt-under) { stroke: #fffdf6; stroke-width: 15; }
+  .it-map :global(.rt-line) { stroke: #c8443a; stroke-width: 8; }
+  .it-map :global(.rt-line.ride) { stroke-dasharray: 1 17; stroke-width: 9; }
+  .it-map :global(.rt-tick line) { stroke: #14253c; stroke-width: 3; }
+  .it-map :global(.rt-tick circle) { fill: #14253c; stroke: #fffdf6; stroke-width: 4; }
+  .it-map :global(.rt-pin) { position: absolute; width: clamp(42px, 4.1vw, 58px); aspect-ratio: 1; translate: -50% -50%; border-radius: 50%; background: #14253c; box-shadow: 0 0 0 3px #fffdf6, 0 5px 14px rgba(20, 37, 60, 0.32); }
+  .it-map :global(.rt-pin img) { width: 100%; height: 100%; border-radius: 50%; object-fit: cover; display: block; }
+  .it-map :global(.rt-pin b) { position: absolute; left: -6px; top: -5px; width: 20px; height: 20px; border-radius: 50%; background: #14253c; color: #fff; font: 800 13px/20px var(--font-body); text-align: center; box-shadow: 0 0 0 2px #fffdf6; }
+  .rt-cap { display: flex; justify-content: space-between; gap: 0.2rem 1.5rem; margin: 0.75rem 0 0; font-size: 0.9375rem; color: var(--ink-soft); line-height: 1.5; }
+  .rt-cap small { flex: none; color: var(--muted); font-size: 0.8125rem; }
+  .rt-cap a { color: inherit; text-decoration: none; }
+
+  @media (min-width: 900px) and (hover: hover) { .itin-row.on b { color: var(--accent-text); } }
+  @media (max-width: 899px) {
+    .it2 { display: block; }
+    .it-map { margin-top: 1.6rem; }
+    .rt-cap { display: block; }
+    .rt-cap small { display: block; margin-top: 0.2rem; }
+    .itin-row { display: block; }
+    .itin-row b { display: block; }
+    .itin-row > span { display: block; margin-top: 0.15rem; font-size: 0.875rem; text-align: left; text-wrap: wrap; }
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    .it-map :global(.rt) { transition: opacity 0.28s ease; }
+    .it-map :global(.rt.off) { transition: opacity 0.28s ease, visibility 0s 0.28s; }
+    .it-map :global(.draw mask path) { stroke-dasharray: 1; animation: rt-draw 0.7s calc(var(--k) * 0.55s + 0.15s) cubic-bezier(0.5, 0, 0.2, 1) backwards; }
+    .it-map :global(.draw .rt-pin) { animation: rt-pop 0.38s calc(var(--k) * 0.55s) cubic-bezier(0.2, 0.9, 0.3, 1.25) backwards; }
+    .wait :global(:is(.rt-pin, .rt > svg)) { opacity: 0; }
+  }
+  @keyframes rt-draw { from { stroke-dashoffset: 1; } }
+  @keyframes rt-pop { from { opacity: 0; scale: 0.4; } }
+</style>

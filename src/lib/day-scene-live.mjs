@@ -10,11 +10,12 @@ const POP = 'cubic-bezier(.2,.9,.25,1.2)';
 
 /**
  * @param {HTMLElement} root the .day element
- * @param {{words: Record<string, string>, isNow?: (row: number, column: number) => boolean}} o
- *   words: quiet/mid/busy/closed, and "now" with its {hour}
+ * @param {{words: Record<string, string>, isNow?: (row: number, column: number) => boolean, rise?: boolean}} o
+ *   words: quiet/mid/busy/closed, and "now" with its {hour}; rise: the sun comes up
+ *   with the people when the picture is first seen
  */
-export function mountDay(root, { words, isNow = () => false }) {
-  const d = JSON.parse(root.dataset.day);
+export function mountDay(root, { words, isNow = () => false, rise = false }) {
+  let d = JSON.parse(root.dataset.day);
   const n = d.labels.length;
   const calm = matchMedia('(prefers-reduced-motion: reduce)');
   const all = (s) => [...root.querySelectorAll(s)];
@@ -24,8 +25,9 @@ export function mountDay(root, { words, isNow = () => false }) {
   const orb = root.querySelector('.day-orb');
   const hours = all('.day-hours span');
   const folk = all('.day-one').map((el) => ({ el, i: Number(el.dataset.i), j: Number(el.dataset.j) }));
-  const people = { c: 0, q: d.people[0], m: d.people[1], b: d.people[2] };
+  const people = { c: 0, q: d.people[0], m: d.people[1], b: d.people[2] }; // the same for every place with as many columns
   const stands = (f) => f.j < people[d.rows[row][f.i]];
+  const fresh = new Set(); // people who changed clothes since the last pick()
   let row = 0;
   let column = -1;
 
@@ -68,15 +70,39 @@ export function mountDay(root, { words, isNow = () => false }) {
     row = k;
     hours.forEach((el, i) => el.classList.toggle('shut', d.rows[k][i] === 'c'));
     for (const f of folk) {
-      const was = !f.el.classList.contains('off');
+      const was = !f.el.classList.contains('off') && !fresh.has(f);
       const now = stands(f);
       f.el.classList.toggle('off', !now);
       if (first || was || !now || calm.matches) continue;
-      f.el.animate([{ opacity: 0, translate: '0 10px', scale: 0.66 }, { opacity: 1, translate: '0 0', scale: 1 }], { duration: 300, delay: f.i * 14 + f.j * 10, easing: POP, fill: 'backwards' });
+      f.el.animate([{ opacity: 0, translate: '0 10px', scale: 0.66 }, { opacity: 1, translate: '0 0', scale: 1 }], { duration: 300, delay: f.i * (fresh.size ? 24 : 14) + f.j * 10, easing: POP, fill: 'backwards' });
     }
+    const far = fresh.size > 0;
+    fresh.clear();
     column = -1;
     input.value = String(d.start[k]);
-    show(d.start[k], { ms: first ? 0 : 420 });
+    show(d.start[k], { ms: first ? 0 : far ? 700 : 420 });
+  };
+
+  /**
+   * Another place takes its turn in the same picture (lib/home-day.mjs dayTurns):
+   * its sky, its setting, its people. Call pick() next for its forecast.
+   */
+  const load = (next) => {
+    d = { ...d, ...next };
+    root.className = root.className.replace(/\bday--(town|green|plain)\b/, `day--${d.set}`);
+    all('.day-sky i').forEach((el, i) => { el.style.backgroundColor = d.sky[i]; });
+    all('.day-land i').forEach((el, i) => { el.style.backgroundColor = d.land[i]; });
+    hours.forEach((el, i) => el.classList.toggle('light', d.light[i] === '1'));
+    for (const [what, on] of [['.day-stars b', d.dark], ['.day-windows b', d.night], ['.day-lamps u', d.night]]) {
+      for (const el of all(what)) el.classList.toggle('off', on[Number(el.dataset.i)] !== '1');
+    }
+    folk.forEach((f, k) => {
+      const use = f.el.querySelector('use');
+      const [file, id] = use.getAttribute('href').split('#');
+      if (d.who[k] === '-' || d.who[k] === id) return;
+      use.setAttribute('href', `${file}#${d.who[k]}`);
+      fresh.add(f);
+    });
   };
 
   const under = (e) => {
@@ -94,7 +120,7 @@ export function mountDay(root, { words, isNow = () => false }) {
   root.addEventListener('pointerleave', () => show(Number(input.value), { ms: 420 }));
   new ResizeObserver(() => { if (column >= 0) place(0); }).observe(root);
 
-  return { pick, start() {
+  return { pick, load, start() {
     root.classList.add('live');
     if (column >= 0) place(0);
     if (calm.matches || !('IntersectionObserver' in window)) return;
@@ -109,6 +135,9 @@ export function mountDay(root, { words, isNow = () => false }) {
         if (f.el.classList.contains('off')) continue;
         f.el.animate([{ opacity: 0, translate: '0 12px', scale: 0.6 }, { opacity: 1, translate: '0 0', scale: 1 }], { duration: 360, delay: 60 + f.i * step + f.j * 18, easing: POP, fill: 'backwards' });
       }
+      if (!rise || !orb || d.night[column] === '1') return;
+      const path = d.height.slice(0, column + 1).flatMap((h, i) => (d.night[i] === '1' ? [] : [{ transform: `translate(${((i + 0.5) / n) * root.clientWidth}px,${-h * orb.clientHeight}px)` }]));
+      if (path.length > 1) orb.children[0].animate(path, { duration: 160 + path.length * step * 1.5, easing: 'cubic-bezier(.35,0,.25,1)' });
     }, { threshold: 0.3 });
     io.observe(root);
   } };

@@ -1,7 +1,6 @@
 ---
 import TypesetPlate from './TypesetPlate.astro';
 import { getCollection } from 'astro:content';
-import { busynessDayGroups, dayGroupText } from '../lib/busyness.mjs';
 import HeadlineText from './HeadlineText.astro';
 import { pickFeatured } from '../lib/featuredItineraries.mjs';
 import BaseLayout from '../layouts/BaseLayout.astro';
@@ -10,6 +9,10 @@ import Flag from './Flag.astro';
 import Emoji from './Emoji.astro';
 import Newsletter from './Newsletter.astro';
 import Search from './Search.astro';
+import HomeDay from './home/HomeDay.astro';
+import HomeItineraries from './home/HomeItineraries.astro';
+import HomeEditor from './home/HomeEditor.astro';
+import Parts from './home/Parts.astro';
 import { useTranslations, localizePath, localeCodes, type Lang } from '../i18n/utils';
 import { homeT } from '../i18n/home-strings';
 import { eventShortName } from '../lib/eventShortName.mjs';
@@ -141,14 +144,14 @@ const wallPool = posts.filter(
     p.data.heroImage?.url && !p.data.heroImage.url.includes('placeholder') &&
     wallFor(p.data.heroImage.url),
 );
-const wallTiles = roundRobinByCountry(shuffle(wallPool), 14).map((p) => ({
+const wallTiles = roundRobinByCountry(shuffle(wallPool), 21).map((p) => ({
   img: wallFor(p.data.heroImage!.url),
   href: card.href(p.id, true),
   name: localizeVenueOrTitle(p.data.place?.name, card.title(p.id, p.data.title), lang),
   where: whereLabel(p.data.region, countryOf(p), lang),
 }));
-const wallRow1 = wallTiles.slice(0, 7);
-const wallRow2 = wallTiles.slice(7, 14);
+// Three rows on a wide screen; a phone keeps two (the third is not even fetched there).
+const wallRows = [wallTiles.slice(0, 7), wallTiles.slice(7, 14), wallTiles.slice(14, 21)];
 
 // ── The hero's three-way selector ───────────────────────────────────────────
 // Month verdicts are when-to-go's own monthComfort bands (climate normals of
@@ -296,65 +299,26 @@ const eventCardName = (p: any) => {
   return lang === 'en' || tt === p.data.title ? eventShortName(p.data.title, 'en') : eventShortName(tt, lang);
 };
 const fmtEventDates = (p: any) => fmtEventRange(p.data.eventStartDate, p.data.eventEndDate, locale, monthOnly(p));
+// The date set large beside each pick: the day it starts, or its last day once it is
+// on. An event known only by its month gets the month and no day.
+const monFmt = new Intl.DateTimeFormat(locale, { month: 'short', timeZone: 'UTC' });
+const dayFmt = new Intl.DateTimeFormat(locale, { month: 'short', day: 'numeric', timeZone: 'UTC' });
+const leafOf = (p: any) => {
+  const from = new Date(p.data.eventStartDate as any);
+  const to = new Date((p.data.eventEndDate ?? p.data.eventStartDate) as any);
+  if (monthOnly(p)) return { mon: '', day: monFmt.format(from), note: '' };
+  const on = from.getTime() < today.getTime() && to > from;
+  const d = on ? to : from;
+  return { mon: monFmt.format(d), day: String(d.getUTCDate()), note: on ? H('moLast') : to > from ? H('moUntil', { d: dayFmt.format(to) }) : H('moOneDay') };
+};
 
-// ── Crowd demo: ONE real venue's measured hours, rotating weekly ────────────
-const crowdDemoPool = posts
-  .filter((p) => {
-    const b = p.data.place?.busyness;
-    return (
-      p.data.category === 'attraction' && !!b &&
-      (b.weekdayQuiet?.length || 0) > 0 && (b.weekendBusy?.length || 0) > 0 &&
-      (p.data.place?.userRatingsTotal ?? 0) >= 5000
-    );
-  })
-  .sort((a, b) => a.id.localeCompare(b.id));
-// Each language's home leans the demo toward countries its readers search for.
-const demoAffinity: Record<string, string[]> = {
+// Each language's home leans the drawn day toward countries its readers search for.
+const demoAffinity: Partial<Record<Lang, string[]>> = {
   ko: ['South Korea', 'Japan', 'Thailand', 'Vietnam'],
   ja: ['Japan', 'South Korea', 'Taiwan', 'Thailand'],
   zh: ['Japan', 'Thailand', 'Singapore', 'South Korea'],
   es: ['Spain', 'Japan', 'Thailand'],
 };
-const affinityPool = crowdDemoPool.filter((p) => (demoAffinity[lang] ?? []).includes(p.data.country ?? ''));
-// A demo has to show something: a venue whose hours are nearly all alike drew a
-// flat strip (2026-12-23). Every day group needs three quiet hours and three
-// busy ones; with no such venue in the pool, any of them will do.
-const showsContrast = (p: any) => {
-  const groups = busynessDayGroups(p.data.place.busyness, p.data.place.openingHours) ?? [];
-  const day = (hs: number[]) => hs.filter((h) => h >= 7 && h <= 22).length;
-  return groups.length > 0 && groups.every((g: any) => day([...g.quiet]) >= 3 && day([...g.busy]) >= 3);
-};
-const demoBase = affinityPool.length ? affinityPool : crowdDemoPool;
-const demoClear = demoBase.filter(showsContrast);
-const demoPickPool = demoClear.length >= 4 ? demoClear : demoBase;
-const crowdDemo = demoPickPool.length ? demoPickPool[isoWeek(today) % demoPickPool.length] : null;
-const demoHours = Array.from({ length: 16 }, (_, i) => i + 7);
-// One bar per group of days that agree on EVERY cell (busynessDayGroups — the
-// tool's own hour-bar grouping). The first version drew quietDayGroups' biggest
-// group, which narrows busy hours to what all its days share, so a group that
-// took in Sunday painted Sunday's crowded noon "normal" (Codex, live, 10-04:
-// Ikuta Shrine 12:00, Wolmi 16:00) — and the "now" mark then pointed at it.
-// The script shows the group holding the venue's local weekday.
-const cellsOf = (q: Set<number>, busy: Set<number>) => demoHours.map((h) => (busy.has(h) ? 'busy' : q.has(h) ? 'quiet' : 'mid'));
-const demoGroups = crowdDemo
-  ? (() => {
-      const b = crowdDemo.data.place!.busyness!;
-      const groups = busynessDayGroups(b, crowdDemo.data.place?.openingHours);
-      if (groups?.length) {
-        return groups.map((g: any) => ({ days: g.days as string[], label: dayGroupText(g.days, t), cells: cellsOf(new Set(g.quiet), new Set(g.busy)) }));
-      }
-      // No readable opening hours: the stored weekday / weekend split as is.
-      const wk = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'];
-      return [
-        { days: wk, label: t('post.weekdays'), cells: cellsOf(new Set(b.weekdayQuiet ?? []), new Set((b as any).weekdayBusy ?? [])) },
-        { days: ['Saturday', 'Sunday'], label: t('post.weekends'), cells: cellsOf(new Set(b.weekendQuiet ?? []), new Set(b.weekendBusy ?? [])) },
-      ];
-    })()
-  : [];
-// 24-hour labels read the same in all five languages (they were a hard-coded
-// English "7am/2pm/10pm" on every home).
-const hourLabel = (h: number) => `${h}:00`;
-const demoTz = crowdDemo ? COUNTRY_TIME[(countriesData.countries.find((c) => c.name === countryOf(crowdDemo))?.iso2 ?? '').toUpperCase()] : undefined;
 // Same eligibility the crowd tool itself uses — the number must match the tool.
 const busynessCount = posts.filter((p) => {
   const b = p.data.place?.busyness;
@@ -363,14 +327,6 @@ const busynessCount = posts.filter((p) => {
 
 // Itinerary band: the REAL courses, pinned flagships + two weekly rotations.
 const featured = pickFeatured(itins, { pinned: ['Tokyo', 'Bangkok', 'Seoul'], rotate: 2 });
-const itinMeta = (it: any) => {
-  const slugs: string[] = (it.data.itinerary ?? []).flatMap((d: any) => (d.stops ?? []).map((s: any) => s.slug));
-  const ratings = slugs
-    .map((s) => Number(posts.find((p) => p.id === s)?.data.place?.rating))
-    .filter((r) => Number.isFinite(r) && r > 0);
-  const avg = ratings.length >= 3 ? (ratings.reduce((a, b) => a + b, 0) / ratings.length).toFixed(1) : null;
-  return { stops: slugs.length, avg };
-};
 
 // ── Countries by region, each with its photo ────────────────────────────────
 // A country added but not yet published shows as a "coming soon" tile, the way
@@ -387,6 +343,13 @@ const groups = GROUP_ORDER.map((g) => ({
     .filter((c) => homeGroup(countriesData.countries.find((x) => x.slug === c.slug)?.continent, c.iso2) === g)
     .sort((a, b) => b.guides - a.guides),
 })).filter((g) => g.items.length);
+// At most five columns on a wide screen: a region with one country goes under its neighbour.
+const columns = groups.map((g) => [g]);
+while (columns.length > 5) {
+  const size = (c: any[]) => c.reduce((n, g) => n + g.items.length + 2, 0);
+  const k = columns.slice(1).reduce((best, _, i) => (size(columns[i]) + size(columns[i + 1]) < size(columns[best]) + size(columns[best + 1]) ? i : best), 0);
+  columns.splice(k, 2, [...columns[k], ...columns[k + 1]]);
+}
 
 // ── One "fresh guides" list (was two, both all-German after a bulk publish) ──
 const freshGuides = diverseNewest(posts.filter((p) => p.id !== cover?.id && trustworthyCard(p)), { n: 6 });
@@ -404,22 +367,22 @@ const editorCountries = EDITOR_VISITED.filter((v) => !v.region).length;
 >
   <section class="hero-wall hv3">
     <div class="wall-rows" aria-label={H('wallHint')} role="group">
-      {[wallRow1, wallRow2].map((row, r) => (
-        <div class:list={['wall-row', r === 0 ? 'r1' : 'r2']}>
+      {wallRows.map((row, r) => (
+        <div class={`wall-row r${r + 1}`}>
           {/* The row is drawn twice for the endless scroll; the second copy is
               for the eye only (hidden from screen readers and the tab order).
-              A phone shows two or three tiles, so only the first three load
-              eagerly (24 images, ~1MB, on a 375px screen — 2026-08-22). */}
+              A phone shows two or three tiles, so only those load eagerly
+              (24 images, ~1MB, on a 375px screen — 2026-08-22). Row 2 starts
+              halfway along: its first tiles in view are the second copy's. */}
           {[...row, ...row].map((tile, i) => (
             <a class="wall-tile" href={tile.href} aria-hidden={i >= row.length ? 'true' : undefined} tabindex={i >= row.length ? -1 : undefined}>
-              <img src={tile.img} alt={i >= row.length ? '' : tile.name} width="640" height="427" loading={r === 0 && i < 3 ? 'eager' : 'lazy'} decoding="async" />
+              <img src={tile.img} alt={i >= row.length ? '' : tile.name} width="640" height="427" loading={(r === 0 && i < 3) || (r === 1 && i >= 7 && i < 10) ? 'eager' : 'lazy'} decoding="async" />
               <span class="wall-cap"><b>{tile.name}</b><small>{tile.where}</small></span>
             </a>
           ))}
         </div>
       ))}
     </div>
-    <div class="cover-scrim"></div>
     <div class="cover-inner wrap hv3-inner">
       <div class="hv3-copy">
         <h1><HeadlineText text={H('h1')} lang={lang} phrases /></h1>
@@ -526,7 +489,7 @@ const editorCountries = EDITOR_VISITED.filter((v) => !v.region).length;
   {holidayBlocks.length > 0 && (
     <section class="hv3-hol" data-hol>
       <div class="wrap hv3-hol-in">
-        <p class="hv3-hol-title"><Emoji name="spiral-calendar" /> {H('holTitle')}</p>
+        <p class="hv3-hol-title">{H('holTitle')}</p>
         <ul>
           {holidayBlocks.map((b, i) => (
             <li data-start={b.start} data-end={b.end} hidden={i >= 3}>
@@ -540,38 +503,45 @@ const editorCountries = EDITOR_VISITED.filter((v) => !v.region).length;
     </section>
   )}
 
+  {busynessCount >= 100 && <HomeDay lang={lang} posts={posts} card={card} today={today} week={isoWeek(today)} near={demoAffinity[lang] ?? []} count={busynessCount} />}
+
   {monthSets.some((m) => m.picks.length >= 2) && (
     <section class="section sec-monthly" data-monthly data-build={monthSets[0].key} hidden={monthlyPicks.length < 2}>
       <div class="wrap">
-        {monthSets.map((m) => (
-          <p class="kicker gold" data-set={m.key} hidden={!m.current}>{t('home.monthly.kicker').replace('{month}', m.label)}</p>
-        ))}
-        <h2>{t('home.monthly.title')}</h2>
-        <p class="ess-dek">{t('home.monthly.dek')}</p>
-        <div class="stories">
+        <div class="home-hd">
+          <h2>{t('home.monthly.title')}</h2>
+          <p>{t('home.monthly.dek')}</p>
+        </div>
+        <div class="picks">
           {monthSets.flatMap((m) => m.picks.map((p: any, i: number) => (
-            <a class="story" href={card.href(p.id, true)} data-set={m.key} data-ev-end={evEndOf(p)} data-tz={venueTimeZone(p.data.country ?? 'South Korea', p.data.region) ?? undefined} hidden={!(m.current && i < PICKS)}>
-              <div class="story-thumb">
+            <a class="story" href={card.href(p.id, true)} data-set={m.key} data-at={m.current && i < PICKS ? i : undefined} data-ev-end={evEndOf(p)} data-tz={venueTimeZone(p.data.country ?? 'South Korea', p.data.region) ?? undefined} hidden={!(m.current && i < PICKS)}>
+              <span class="story-pic">
                 {/* The event's short name, as on /events/ (EventsList.astro): the
-                    card already prints dates, city and country, and ko/ja cards
+                    pick already prints dates, city and country, and ko/ja picks
                     were carrying the whole 60-character SEO headline ("…: 일정,
-                    티켓 및 공연장 안내 (라스베이거스)") — 2026-11-02 review. The
-                    alt text follows the page's language too. */}
+                    티켓 및 공연장 안내 (라스베이거스)") — 2026-11-02 review. */}
                 {p.data.heroImage ? (
-                  <img src={tileSize(p.data.heroImage.url)} alt={eventCardName(p)} loading="lazy" width="600" height="400" />
+                  <img src={tileSize(p.data.heroImage.url)} alt={eventCardName(p)} loading="lazy" width="640" height="427" />
                 ) : (
                   <TypesetPlate name={eventCardName(p)} />
                 )}
-                {goodMonthFor(countryOf(p), m.m) && <span class="story-badge">{H('goodChip')}</span>}
-              </div>
-              <span class="kicker gold">{fmtEventDates(p)}</span>
-              <h3>{eventCardName(p)}</h3>
-              <p class="story-meta">
-                {whereLabel(p.data.region, countryOf(p), lang)} · {guidesIn(p.data.region) === 1 ? H('guideOne') : t('home.monthly.guides').replace('{n}', String(guidesIn(p.data.region)))}
-              </p>
-              {editorHasTraveled(p.data.country, p.data.region) && (
-                <p class="story-meta editor-traveled">{withArticle(t('home.monthly.visited').replace('{country}', localizePlace(countryOf(p), lang)))}</p>
-              )}
+              </span>
+              <span class="story-txt">
+                {[leafOf(p)].map((l) => (
+                  <span class:list={['leaf', !l.mon && 'leaf-month']} aria-hidden="true">{l.mon && <small>{l.mon}</small>}<b>{l.day}</b>{l.note && <em>{l.note}</em>}</span>
+                ))}
+                <span class="story-say">
+                  <h3>{eventCardName(p)}</h3>
+                  <span class="sr-only">{fmtEventDates(p)}</span>
+                  <span class="story-meta">
+                    <span><Parts of={[...whereLabel(p.data.region, countryOf(p), lang).split(' · '), guidesIn(p.data.region) === 1 ? H('guideOne') : t('home.monthly.guides').replace('{n}', String(guidesIn(p.data.region)))]} /></span>
+                    {goodMonthFor(countryOf(p), m.m) && <span class="story-good">{H('goodChip')}</span>}
+                  </span>
+                  {editorHasTraveled(p.data.country, p.data.region) && (
+                    <span class="story-meta editor-traveled">{withArticle(t('home.monthly.visited').replace('{country}', localizePlace(countryOf(p), lang)))}</span>
+                  )}
+                </span>
+              </span>
             </a>
           )))}
         </div>
@@ -579,82 +549,7 @@ const editorCountries = EDITOR_VISITED.filter((v) => !v.region).length;
     </section>
   )}
 
-  {/* The two tool promotions share ONE section as a two-column duo. The crowd
-      card's data is HOURLY (clamped to opening hours) — no month-level claims. */}
-  {(itins.length >= 3 || busynessCount >= 100) && (
-    <section class="section sec-tools">
-      <div class="wrap">
-        <div class="tools-duo">
-          {itins.length >= 3 && (
-            <div class="widget tool-card tool-card--itin">
-              <div class="itin-copy">
-                <p class="kicker gold">{t('home.itin.kicker')}</p>
-                <h2>{t('home.itin.title')}</h2>
-                <p class="ess-dek">{t('home.itin.dek')}</p>
-                <a class="btn btn-primary itin-all" href={P('/itinerary/')}>{t('home.itin.all')}</a>
-              </div>
-              <div class="itin-panel">
-                <div class="itin-panel-head">
-                  <b>{t('home.itin.panelTitle')}</b>
-                  <span>{t('home.itin.panelMeta').replace('{n}', String(itins.length))}</span>
-                </div>
-                {featured.map((g: any) => {
-                  const it = g.courses[0];
-                  const m = itinMeta(it);
-                  const more = g.courses.slice(1).map((c: any) => t('home.itin.chipDays').replace('{d}', String(c.data.days)));
-                  return (
-                    <a class="itin-row" href={P(`/itinerary/${it.id}/`)}>
-                      <span class="itin-days">{t('home.itin.chipDays').replace('{d}', String(it.data.days))}</span>
-                      <span class="itin-row-main">
-                        <b>{localizePlace(g.city, lang)}</b>
-                        <small>
-                          {t('home.itin.stops').replace('{n}', String(m.stops))}
-                          {m.avg && ` · ${t('home.itin.avg').replace('{r}', m.avg)}`}
-                          {more.length > 0 && ` · +${more.join(' · ')}`}
-                        </small>
-                      </span>
-                      <span class="itin-chev" aria-hidden="true">›</span>
-                    </a>
-                  );
-                })}
-              </div>
-            </div>
-          )}
-          {busynessCount >= 100 && (
-            <div class="widget tool-card tool-card--crowd">
-              <div class="crowd-copy">
-                <p class="kicker">{t('home.crowd.kicker')}</p>
-                <h2>{t('home.crowd.title')}</h2>
-                <p class="ess-dek">{t('home.crowd.dek').replace('{n}', busynessCount.toLocaleString(locale))}</p>
-                <a class="btn btn-primary" href={P('/tools/best-time/')}>{t('home.crowd.cta')}</a>
-              </div>
-              {crowdDemo && (
-                <div class="crowd-panel" data-crowd-tz={demoTz && !demoTz.multi ? demoTz.tz : ''} data-crowd-city={demoTz && !demoTz.multi ? localizePlace(demoTz.city, lang) : ''} data-now-tpl={H('nowIn')}>
-                  <div class="crowd-panel-head">
-                    <b>{localizeVenueOrTitle(crowdDemo.data.place?.name, card.title(crowdDemo.id, crowdDemo.data.title), lang)}</b>
-                    <span>{t('home.crowd.panelMeta')}</span>
-                  </div>
-                  {demoGroups.map((g, gi) => (
-                    <div class="crowd-day" data-days={g.days.join(',')} hidden={gi > 0}>
-                      <p class="crowd-days">{g.label}</p>
-                      <div class="crowd-demo-bar">{g.cells.map((c, i) => <i class={c} data-h={demoHours[i]}></i>)}</div>
-                    </div>
-                  ))}
-                  <div class="crowd-demo-lab"><span>{hourLabel(7)}</span><span>{hourLabel(14)}</span><span>{hourLabel(22)}</span></div>
-                  <p class="crowd-now" data-crowd-now hidden></p>
-                  <div class="crowd-legend">
-                    <span><i class="lg-quiet"></i>{t('tool.quiet')}</span>
-                    <span><i class="lg-mid"></i>{t('tool.normal')}</span>
-                    <span><i class="lg-busy"></i>{t('tool.busy')}</span>
-                  </div>
-                </div>
-              )}
-            </div>
-          )}
-        </div>
-      </div>
-    </section>
-  )}
+  {itins.length >= 3 && <HomeItineraries lang={lang} featured={featured} posts={posts} card={card} />}
 
   <section class="section hv3-countries">
     <div class="wrap">
@@ -663,7 +558,10 @@ const editorCountries = EDITOR_VISITED.filter((v) => !v.region).length;
         <a href={P('/destinations/')} class="rule-link">{H('cAll')}</a>
       </div>
       <p class="bento-note">{H('cDek')}</p>
-      {groups.map((g) => (
+      <div class:list={['hv3-cols', columns.some((c) => c[0].label.length > 22) && 'tall']} style={`--cols:${columns.length}`}>
+      {columns.map((col) => (
+        <div class="hv3-col">
+        {col.map((g) => (
         <div class="hv3-group">
           <h3>{g.label}</h3>
           <div class="hv3-ctry">
@@ -685,53 +583,50 @@ const editorCountries = EDITOR_VISITED.filter((v) => !v.region).length;
             ))}
           </div>
         </div>
+        ))}
+        </div>
       ))}
+      </div>
     </div>
   </section>
 
-  <Newsletter lang={lang} />
+  <Newsletter lang={lang} band />
 
   {lang !== 'ko' && (
     <section class="section sec-spot">
       <div class="wrap">
         <div class="spotlight">
           <div class="spotlight-media">
-            <img src={tileSize(koreaCover?.data.heroImage?.url ?? '') || repImage('South Korea') || '/images/placeholder-market.svg'} alt={localizePlace('South Korea', lang)} loading="lazy" width="800" height="1000" />
+            <img src={tileSize(koreaCover?.data.heroImage?.url ?? '') || repImage('South Korea') || '/images/placeholder-market.svg'} alt={localizePlace('South Korea', lang)} loading="lazy" width="640" height="427" />
           </div>
           <div class="spotlight-body">
-            <p class="kicker gold"><Flag code="kr" class="flag-ico" /> {t('home.destinations')}</p>
             <h2>{localizePlace('South Korea', lang)}</h2>
             <p>{t('home.spotlightDesc').replace('{n}', String(countFor('South Korea')))}</p>
             <div class="spotlight-links">
               {koreaLinks.map((l) => <a href={P(`/regions/${l.toLowerCase()}/`)}>{localizePlace(l, lang)}</a>)}
             </div>
-            <a class="btn btn-primary" href={P('/destinations/south-korea/')}>{localizePlace('South Korea', lang)} →</a>
+            <a class="home-more" href={P('/destinations/south-korea/')}>{localizePlace('South Korea', lang)} →</a>
           </div>
         </div>
       </div>
     </section>
   )}
 
+  <HomeEditor lang={lang} posts={posts} card={card} countries={editorCountries} />
+
   <section class="section sec-ess">
-    <div class="wrap">
-      <div class="widget essentials-widget">
-      <div class="ess-copy">
-        <p class="kicker gold">{t('ess.sectionKicker')}</p>
+    <div class="wrap ess2">
+      <div class="home-hd">
         <h2>{t('ess.sectionTitle')}</h2>
-        <p class="ess-dek">{t('ess.sectionDek')}</p>
+        <p>{t('ess.sectionDek')}</p>
+        <p><a class="home-more" href={P('/essentials/')}>{t('ess.all')}&nbsp;→</a></p>
       </div>
-      {/* eSIM and flights are the two cards that earn: marked as affiliate, the
-          way the mock does, and drawn a shade stronger. */}
-      <div class="essentials-strip">
-        <a class="essential-card" href={P('/essentials/visa/')}><span class="ico"><Emoji name="passport-control" /></span><div><h3>{t('ess.visa')}</h3><p>{t('ess.visaDek')}</p></div></a>
-        <a class="essential-card" href={P('/essentials/transport/')}><span class="ico"><Emoji name="metro" /></span><div><h3>{t('ess.transport')}</h3><p>{t('ess.transportDek')}</p></div></a>
-        <a class="essential-card ess-earn" href={P('/tools/esim/')}><span class="ico"><Emoji name="antenna-bars" /></span><div><h3>{t('ess.esim')} <em class="aff">{H('aff')}</em></h3><p>{t('ess.esimDek')}</p></div></a>
-        <a class="essential-card" href={P('/essentials/money/')}><span class="ico"><Emoji name="credit-card" /></span><div><h3>{t('ess.money')}</h3><p>{t('ess.moneyDek')}</p></div></a>
-        <a class="essential-card ess-earn" href={P('/flights/')}><span class="ico"><Emoji name="airplane" /></span><div><h3>{t('ess.flights')} <em class="aff">{H('aff')}</em></h3><p>{t('ess.flightsDek')}</p></div></a>
-        <a class="essential-card" href={P('/essentials/emergency/')}><span class="ico"><Emoji name="police-car-light" /></span><div><h3>{t('ess.emergency')}</h3><p>{t('ess.emergencyDek')}</p></div></a>
-      </div>
-      </div>
-      <p style="margin-top:1.1rem"><a href={P('/essentials/')} class="rule-link">{t('ess.all')} →</a></p>
+      {/* eSIM and flights are the two that earn: marked as affiliate. */}
+      <ul>
+        {([['ess.visa', '/essentials/visa/'], ['ess.transport', '/essentials/transport/'], ['ess.esim', '/tools/esim/', true], ['ess.money', '/essentials/money/'], ['ess.flights', '/flights/', true], ['ess.emergency', '/essentials/emergency/']] as [string, string, boolean?][]).map(([k, to, earns]) => (
+          <li><a href={P(to)}><b>{t(k as any)}{earns && <em class="aff">{H('aff')}</em>}</b><span>{t(`${k}Dek` as any)}</span></a></li>
+        ))}
+      </ul>
     </div>
   </section>
 
@@ -742,7 +637,7 @@ const editorCountries = EDITOR_VISITED.filter((v) => !v.region).length;
           <h2 class="kicker">{H('ngTitle')}{newThisWeek > 0 && <span class="ng-count"> · {H('ngKicker', { n: newThisWeek })}</span>}</h2>
           <a href={P('/destinations/')} class="rule-link">{H('ngAll')}</a>
         </div>
-        <div class="grid">
+        <div class="fresh">
           {freshGuides.map((post) => (
             <PostCard
               href={card.href(post.id, true)}
@@ -759,20 +654,6 @@ const editorCountries = EDITOR_VISITED.filter((v) => !v.region).length;
       </div>
     </section>
   )}
-
-  <section class="section sec-trust">
-    <div class="wrap">
-      <div class="trust hv3-trust">
-        <div><span class="ico"><Emoji name="passport-control" /></span><h3>{t('trust.reviewedTitle')}</h3><p>{t('trust.reviewedText')}</p></div>
-        <div><span class="ico"><Emoji name="round-pushpin" /></span><h3>{t('trust.factsTitle')}</h3><p>{t('trust.factsText')}</p></div>
-        <div><span class="ico"><Emoji name="three-oclock" /></span><h3>{t('trust.updatedTitle')}</h3><p>{t('trust.updatedText')}</p></div>
-        <a class="hv3-editor" href={P('/about/')}>
-          <span class="hv3-ed-mono" aria-hidden="true">P</span>
-          <span><small>{H('edRole')}</small><b>Pixer</b><span>{H('edText', { n: editorCountries })}</span><em>{H('edLink')}</em></span>
-        </a>
-      </div>
-    </div>
-  </section>
 
   <script>
     import { isOver } from '../lib/evDay';
@@ -910,28 +791,6 @@ const editorCountries = EDITOR_VISITED.filter((v) => !v.region).length;
       hol.hidden = shown === 0;
     }
 
-    // ── Crowd demo: the venue's local time, and its hour lit ──────────────
-    const crowd = document.querySelector<HTMLElement>('[data-crowd-tz]');
-    if (crowd?.dataset.crowdTz) {
-      const tz = crowd.dataset.crowdTz;
-      const parts = new Intl.DateTimeFormat('en-US', { hour: 'numeric', hourCycle: 'h23', weekday: 'long', timeZone: tz }).formatToParts(new Date());
-      const hour = Number(parts.find((p) => p.type === 'hour')?.value);
-      const weekday = parts.find((p) => p.type === 'weekday')?.value || '';
-      // The bar for the venue's own today; "now" only on a bar that is about today.
-      const days = [...crowd.querySelectorAll<HTMLElement>('.crowd-day')];
-      const today = days.find((d) => (d.dataset.days || '').split(',').includes(weekday));
-      if (today) {
-        for (const d of days) d.hidden = d !== today;
-        today.querySelector(`.crowd-demo-bar i[data-h="${hour}"]`)?.classList.add('now');
-      }
-      const out = crowd.querySelector<HTMLElement>('[data-crowd-now]');
-      if (out) {
-        const time = new Intl.DateTimeFormat(document.documentElement.lang || undefined, { hour: 'numeric', minute: '2-digit', timeZone: tz }).format(new Date());
-        out.textContent = (crowd.dataset.nowTpl || '').split('{city}').join(crowd.dataset.crowdCity || '').split('{time}').join(time);
-        out.hidden = false;
-      }
-    }
-
     // ── "This month": the reader's month, picks not yet ended ─────────────
     {
       const key = `${n.getFullYear()}-${String(n.getMonth() + 1).padStart(2, '0')}`;
@@ -941,54 +800,47 @@ const editorCountries = EDITOR_VISITED.filter((v) => !v.region).length;
       if (sec) {
         const sets = new Set([...sec.querySelectorAll<HTMLElement>('[data-set]')].map((e) => e.dataset.set || ''));
         const use = sets.has(key) ? key : sec.dataset.build || key;
-        for (const k of sec.querySelectorAll<HTMLElement>('.kicker[data-set]')) k.hidden = k.dataset.set !== use;
         let shown = 0;
         for (const c of sec.querySelectorAll<HTMLElement>('.story[data-set]')) {
           const on = c.dataset.set === use && !ended(c) && shown < 3;
           c.hidden = !on;
-          if (on) shown++;
+          // Its place in the layout: the first is the big one.
+          if (on) c.dataset.at = String(shown++); else delete c.dataset.at;
         }
         sec.hidden = shown < 2;
       }
-    }
-
-    const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    if (!reduce && 'IntersectionObserver' in window) {
-      const els = Array.from(document.querySelectorAll('main .story, main .hv3-c, main .essential-card, main .card')) as HTMLElement[];
-      els.forEach((el) => el.classList.add('js-reveal'));
-      const io = new IntersectionObserver((entries, obs) => {
-        entries.forEach((e) => { if (e.isIntersecting) { (e.target as HTMLElement).classList.add('in'); obs.unobserve(e.target); } });
-      }, { threshold: 0.1, rootMargin: '0px 0px -30px 0px' });
-      els.forEach((el) => io.observe(el));
-      setTimeout(() => els.forEach((el) => el.classList.add('in')), 1500);
     }
   </script>
 </BaseLayout>
 
 <style>
-  /* ── Hero v3: the wall stays (owner: "the part of this page I care about");
-     the selector card sits on the scrim's dark side, the wall shows right. */
-  .hv3 { height: auto; min-height: min(92vh, 760px); }
-  .hv3 .wall-rows { pointer-events: auto; }
-  .hv3 .cover-scrim { pointer-events: none; }
-  .hv3-inner { pointer-events: none; display: grid; grid-template-columns: minmax(0, 560px); gap: 1.1rem; padding-top: 3.2rem; }
+  /* ── Hero: words on plain ground, the photo wall beside them. The wall stays (owner:
+     "the part of this page I care about") and no photo is dimmed: until 2026-12-26 the
+     headline lay on the photos behind a dark veil. */
+  .hv3 { height: auto; min-height: max(700px, min(100vh - 104px, 800px)); background: var(--night); }
+  .hv3 .wall-rows { inset: 0 0 0 auto; width: calc(50vw - 6px); gap: 12px; pointer-events: auto; -webkit-mask: linear-gradient(90deg, transparent, #000 104px); mask: linear-gradient(90deg, transparent, #000 104px); }
+  .hv3 .wall-row { flex: 1 1 0; min-height: 0; gap: 12px; padding-right: 12px; }
+  .hv3-inner { pointer-events: none; display: grid; grid-template-columns: minmax(0, min(580px, 52vw)); gap: 1.1rem; padding-block: 3rem; }
   .hv3-inner > * { pointer-events: auto; }
-  .hv3-copy h1 { margin-top: 0; }
+  .hv3-copy h1 { margin-top: 0; text-shadow: none; }
   /* Three lines at reading size, one phrase to a line, so the search box and the
      finder below it are on the first screen (it was four lines at 5rem). */
   html:is([lang^='en'], [lang^='es']) .hv3-copy h1 { font-size: clamp(2.2rem, 5vw, 4rem); line-height: 1.05; max-width: none; }
   /* "Vayas donde vayas," is the longest phrase of the five languages. */
   html[lang^='es'] .hv3-copy h1 { font-size: clamp(1.9rem, 4.6vw, 3.55rem); }
-  .hv3-tag { font-weight: 600; margin: 0; }
-  .hv3-hint { margin: 0.4rem 0 0; font-size: 0.82rem; color: rgba(250,245,236,0.78); text-shadow: 0 1px 10px rgba(0,0,0,0.6); }
+  .hv3-copy .hv3-tag { font-weight: 600; margin: 0; text-shadow: none; }
+  .hv3-copy :global(.search-input) { box-shadow: none; }
+  .hv3-hint { margin: 0.4rem 0 0; font-size: 0.82rem; color: rgba(250,245,236,0.78); }
 
-  .wall-tile { position: relative; display: block; flex: none; border-radius: 12px; overflow: hidden; outline-offset: 3px; }
-  .wall-tile img { display: block; transition: transform 0.4s ease; }
-  .wall-cap { position: absolute; inset: auto 0 0 0; padding: 1.6rem 0.75rem 0.6rem; display: flex; flex-direction: column; gap: 0.1rem; color: #fff; background: linear-gradient(to top, rgba(10,8,5,0.82), transparent); opacity: 0; transform: translateY(6px); transition: opacity 0.2s ease, transform 0.2s ease; }
+  .wall-tile { position: relative; display: block; flex: none; width: 366px; border-radius: 8px; overflow: hidden; background: var(--night-2); outline-offset: 3px; }
+  .hv3 .wall-row .wall-tile img { position: absolute; inset: 0; width: 100%; height: 100%; aspect-ratio: auto; border-radius: 0; transition: transform 0.4s ease; }
+  .wall-cap { position: absolute; inset: auto 0 0 0; padding: 2.4rem 0.75rem 0.6rem; display: flex; flex-direction: column; gap: 0.1rem; color: #fff; background: linear-gradient(to top, rgba(10,8,5,0.84), rgba(10,8,5,0.66) 58%, transparent); opacity: 0; transform: translateY(6px); transition: opacity 0.2s ease, transform 0.2s ease; }
   .wall-cap b { font-size: 0.92rem; line-height: 1.25; }
   .wall-cap small { font-size: 0.8125rem; opacity: 0.85; }
   .wall-tile:hover .wall-cap, .wall-tile:focus-visible .wall-cap { opacity: 1; transform: none; }
-  .wall-tile:hover img { transform: scale(1.04); }
+  .hv3 .wall-row .wall-tile:hover img { transform: scale(1.04); }
+  .wall-row.r3 { animation: wall-l 84s linear infinite; }
+  @media (prefers-reduced-motion: reduce) { .wall-row.r3 { animation: none; } }
   .wall-rows:hover .wall-row { animation-play-state: paused; }
   /* Keyboard: the moving copy can hold the focused tile offscreen (row 2 starts
      at -50%), so on focus the rows stop, sit at rest and scroll to it. */
@@ -999,7 +851,7 @@ const editorCountries = EDITOR_VISITED.filter((v) => !v.region).length;
   .wall-rows:has(.wall-tile:focus-visible) { overflow-x: auto; scrollbar-width: none; }
   .wall-rows:has(.wall-tile:focus-visible) .wall-row { animation: none; transform: none; }
 
-  .hv3-card { background: var(--surface); color: var(--ink); border-radius: var(--r-lg); box-shadow: var(--shadow-lg); padding: 0.55rem 1.1rem 1.05rem; }
+  .hv3-card { background: var(--surface); color: var(--ink); border-radius: 16px; padding: 0.55rem 1.1rem 1.05rem; }
   .hv3-tabs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.3rem; background: var(--bg-tint); border-radius: var(--r-pill); padding: 0.25rem; margin: 0.45rem 0 0.9rem; }
   .hv3-tabs button { border: 0; background: transparent; font: inherit; font-size: 0.86rem; font-weight: 600; color: var(--ink-soft); padding: 0.55rem 0.4rem; border-radius: var(--r-pill); cursor: pointer; line-height: 1.25; }
   .hv3-tabs button[aria-selected='true'] { background: var(--surface); color: var(--ink); box-shadow: var(--shadow-sm); }
@@ -1035,92 +887,153 @@ const editorCountries = EDITOR_VISITED.filter((v) => !v.region).length;
   .hv3-shortcuts a { display: flex; align-items: center; gap: 0.5rem; padding: 0.65rem 0.75rem; border-radius: var(--r-md); background: var(--bg); border: 1px solid var(--line); color: var(--ink); text-decoration: none; font-size: 0.88rem; font-weight: 600; min-width: 0; }
   .hv3-shortcuts a:hover { border-color: var(--cta); }
   .hv3-shortcuts a span { min-width: 0; overflow-wrap: anywhere; }
-  .aff { font-style: normal; font-size: 0.8125rem; font-weight: 700; color: var(--gold-text); background: #f4e6c8; padding: 0.08rem 0.4rem; border-radius: var(--r-pill); margin-left: auto; white-space: nowrap; }
-  h3 .aff { margin-left: 0.35rem; vertical-align: middle; }
+  .aff { font-style: normal; font-family: var(--font-body); font-size: 0.8125rem; font-weight: 700; color: var(--gold-text); background: #f4e6c8; padding: 0.08rem 0.4rem; border-radius: var(--r-pill); margin-left: auto; white-space: nowrap; }
 
-  .hv3-stats { background: #201c17; color: #f4ede1; }
+  .hv3-stats { background: var(--night); color: #f4ede1; border-top: 1px solid rgba(255,255,255,0.14); }
   .hv3-stats-in { display: flex; align-items: center; gap: 1.4rem 2.2rem; flex-wrap: wrap; padding-block: 1.1rem; }
   .hv3-stats-head { margin: 0; font-weight: 700; font-size: 0.86rem; display: flex; align-items: center; gap: 0.5rem; color: #f1c877; }
-  .hv3-stats-head .dot { width: 0.55rem; height: 0.55rem; border-radius: 50%; background: #8fd16a; box-shadow: 0 0 0 4px rgba(143,209,106,0.18); }
+  .hv3-stats-head .dot { width: 0.55rem; height: 0.55rem; border-radius: 50%; background: #8fd16a; }
   .hv3-stats dl { display: flex; gap: 1.2rem 2rem; flex-wrap: wrap; margin: 0; flex: 1 1 auto; }
   .hv3-stats dl div { display: flex; align-items: baseline; gap: 0.5rem; }
   .hv3-stats dt { font-family: var(--font-display); font-size: 1.5rem; font-weight: 800; }
-  .hv3-stats dd { margin: 0; font-size: 0.82rem; color: rgba(244,237,225,0.78); max-width: 22ch; }
+  .hv3-stats dd { margin: 0; font-size: 0.82rem; color: rgba(244,237,225,0.78); max-width: 28ch; text-wrap: balance; }
   .hv3-stats a { color: #f1c877; font-weight: 700; font-size: 0.84rem; text-decoration: none; }
   /* On a wide screen the strip is one line; the last link used to fall alone onto a second. */
   @media (min-width: 1100px) { .hv3-stats-in { flex-wrap: nowrap; } .hv3-stats dl { flex: 1 1 0; flex-wrap: nowrap; } .hv3-stats a { flex: none; max-width: 18ch; } }
 
-  .hv3-hol { background: #fbe3d7; }
-  .hv3-hol-in { display: flex; align-items: center; gap: 0.8rem 1rem; flex-wrap: wrap; padding-block: 0.9rem; }
-  /* The button keeps its place at the end of the row; long dates wrap among themselves. */
+  .hv3-hol { border-bottom: 1px solid var(--line); }
+  .hv3-hol-in { display: flex; align-items: baseline; gap: 0.5rem 1.8rem; flex-wrap: wrap; padding-block: 1rem; font-size: 0.9375rem; }
+  /* The link keeps its place at the end of the row; long dates wrap among themselves. */
   @media (min-width: 60rem) { .hv3-hol-in { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; } }
-  .hv3-hol-title { margin: 0; font-weight: 800; display: flex; gap: 0.4rem; align-items: center; }
-  .hv3-hol ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.4rem; flex: 1 1 auto; }
-  .hv3-hol li { background: rgba(255,255,255,0.7); border-radius: var(--r-pill); padding: 0.3rem 0.65rem; font-size: 0.84rem; color: #3b2a20; }
-  .hv3-hol li span { color: #6c5546; }
-  .hv3-hol li em { font-style: normal; font-weight: 700; margin-left: 0.25rem; }
+  .hv3-hol-title { margin: 0; font-weight: 800; }
+  .hv3-hol ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.3rem 1.6rem; flex: 1 1 auto; }
+  .hv3-hol li span { color: var(--muted); }
+  .hv3-hol li em { font-style: normal; font-weight: 700; margin-left: 0.15rem; white-space: nowrap; }
   .hv3-hol li em.now { color: #fff; background: var(--cta); padding: 0.05rem 0.45rem; border-radius: var(--r-pill); font-size: 0.8125rem; }
-  .hv3-hol-cta { background: var(--cta); color: #fff; font-weight: 700; font-size: 0.84rem; padding: 0.5rem 0.95rem; border-radius: var(--r-pill); text-decoration: none; }
-  .hv3-hol-cta:hover { background: var(--cta-deep); }
+  .hv3-hol-cta { color: var(--accent-text); font-weight: 700; text-decoration: none; }
+  .hv3-hol-cta:hover { text-decoration: underline; text-underline-offset: 3px; }
 
-  .story-thumb { position: relative; }
-  .story-badge { position: absolute; top: 0.6rem; left: 0.6rem; background: rgba(230,240,222,0.95); color: #2c4a22; font-size: 0.8125rem; font-weight: 700; padding: 0.2rem 0.55rem; border-radius: var(--r-pill); }
+  /* ── This month: one large pick and two beside it, each with its date set big, like
+     a page off a wall calendar. data-at is its place, given by the script above. */
+  .picks { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.6rem 2.2rem; }
+  .story { display: block; min-width: 0; color: inherit; text-decoration: none; }
+  .story-pic { position: relative; display: block; overflow: hidden; border-radius: 10px; background: var(--line); aspect-ratio: 16 / 10.4; }
+  .story-pic img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+  .story-txt { display: flex; gap: 1.15rem; align-items: flex-start; padding-top: 1rem; }
+  .leaf { flex: none; display: grid; justify-items: start; min-width: 3.6rem; font-variant-numeric: lining-nums tabular-nums; }
+  .leaf small { font-size: 0.875rem; font-weight: 700; color: var(--accent-text); }
+  .leaf b { font-family: var(--font-display); font-weight: 700; font-size: 4rem; line-height: 0.95; letter-spacing: -0.03em; }
+  .leaf em { font-style: normal; font-size: 0.8125rem; color: var(--muted); white-space: nowrap; margin-top: 0.3rem; }
+  .leaf-month b { font-size: 2.6rem; line-height: 1.1; }
+  .story-say { display: grid; grid-template-columns: minmax(0, 1fr); gap: 0.25rem; min-width: 0; padding-top: 0.3rem; }
+  .story h3 { margin: 0; font-family: var(--font-display); font-weight: 700; font-size: 1.7rem; line-height: 1.25; text-wrap: balance; overflow-wrap: break-word; }
+  .story:hover h3 { color: var(--accent-text); }
+  .story-meta { display: flex; flex-wrap: wrap; gap: 0.1rem 0.7em; font-size: 0.9375rem; line-height: 1.5; color: var(--ink-soft); text-wrap: balance; }
+  .story-good { font-weight: 700; color: var(--pine); white-space: nowrap; }
+  .editor-traveled { font-size: 0.875rem; font-weight: 600; color: var(--accent-text); }
+  @media (min-width: 900px) {
+    .picks:has([data-at='2']) { grid-template-columns: minmax(0, 1.42fr) minmax(0, 1fr); grid-template-rows: 1fr 1fr; }
+    .picks:has([data-at='2']) .story:not([data-at='0']) { display: grid; grid-template-columns: 46% minmax(0, 1fr); gap: 1.2rem; align-items: start; }
+    .picks .story[data-at='2'] { border-top: 1px solid var(--line); padding-top: 1.6rem; }
+    .picks:has([data-at='2']) .story[data-at='0'] { grid-row: 1 / 3; }
+    .picks:has([data-at='2']) .story[data-at='0'] .leaf b { font-size: 4.6rem; }
+    .picks:has([data-at='2']) .story[data-at='0'] .leaf-month b { font-size: 3rem; }
+    .picks:has([data-at='2']) .story[data-at='0'] h3 { font-size: 2rem; }
+    .picks:has([data-at='2']) .story:not([data-at='0']) .story-pic { aspect-ratio: 1 / 1.16; }
+    .picks:has([data-at='2']) .story:not([data-at='0']) .story-txt { display: block; padding-top: 0; }
+    .picks:has([data-at='2']) .story:not([data-at='0']) .leaf { grid-template-columns: auto auto 1fr; align-items: baseline; gap: 0.4rem; margin-bottom: 0.45rem; }
+    .picks:has([data-at='2']) .story:not([data-at='0']) .leaf b { font-size: 2.5rem; }
+    .picks:has([data-at='2']) .story:not([data-at='0']) .leaf-month b { font-size: 1.8rem; }
+    .picks:has([data-at='2']) .story:not([data-at='0']) .story-say { padding-top: 0; }
+    .picks:has([data-at='2']) .story:not([data-at='0']) h3 { font-size: 1.28rem; }
+  }
+  @media (max-width: 899px) {
+    .picks { display: block; }
+    .story:not([data-at='0']) { border-top: 1px solid var(--line); margin-top: 1.4rem; padding-top: 1.4rem; }
+    .leaf b { font-size: 3.4rem; }
+    .leaf-month b { font-size: 2.1rem; }
+    .story h3 { font-size: 1.45rem; }
+  }
+  @media (min-width: 600px) and (max-width: 899px) {
+    .story { display: grid; grid-template-columns: 46% minmax(0, 1fr); gap: 1.4rem; align-items: center; }
+    .story-txt { padding-top: 0; }
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    .story-pic img { transition: transform 0.5s cubic-bezier(0.2, 0.7, 0.2, 1); }
+    .story:hover .story-pic img { transform: scale(1.025); }
+  }
 
-  .hv3-group { display: grid; grid-template-columns: 11rem minmax(0, 1fr); gap: 0.8rem 1.2rem; padding: 1rem 0; border-top: 1px solid var(--line-soft); }
-  .hv3-group h3 { margin: 0.4rem 0 0; font-size: 0.95rem; }
-  .hv3-ctry { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 0.6rem; }
-  .hv3-c { position: relative; }
-  .hv3-c-main { height: 100%; display: flex; align-items: center; gap: 0.7rem; padding: 0.4rem; border-radius: var(--r-md); background: var(--surface); border: 1px solid var(--line); text-decoration: none; color: var(--ink); min-width: 0; }
-  .hv3-c-main:hover { border-color: var(--cta); box-shadow: var(--shadow-sm); }
-  .hv3-c-soon { border-style: dashed; color: var(--muted); }
-  .hv3-c-soon:hover { border-color: var(--line); box-shadow: none; }
-  .hv3-c-main img, .hv3-c-noimg { width: 64px; height: 48px; border-radius: 10px; object-fit: cover; flex: none; background: var(--bg-tint); display: grid; place-items: center; }
-  .hv3-c-txt { display: grid; min-width: 0; }
-  .hv3-c-txt b { font-size: 0.95rem; overflow-wrap: anywhere; }
+  /* ── Countries: a plain list by region, like the index of an atlas. */
+  .hv3-countries .rule-head, .sec-more .rule-head { border: 0; padding: 0; margin-bottom: 1.2rem; }
+  .hv3-countries .rule-head { margin-bottom: 0.5rem; }
+  .hv3-countries .kicker, .sec-more .kicker { font-size: clamp(1.6rem, 2.7vw, 2.25rem); letter-spacing: -0.015em; }
+  .hv3-countries .bento-note { margin: 0 0 1.6rem; max-width: 44rem; font-size: 1rem; line-height: 1.65; color: var(--ink-soft); }
+  .hv3-group + .hv3-group { margin-top: 1.9rem; }
+  .hv3-group h3 { margin: 0; padding-bottom: 0.55rem; border-bottom: 2px solid var(--ink); font-size: 1.0625rem; }
+  .hv3-c { position: relative; border-bottom: 1px solid var(--line); }
+  .hv3-c-main { display: flex; align-items: center; gap: 0.7rem; padding: 0.55rem 0; min-height: 54px; box-sizing: content-box; text-decoration: none; color: var(--ink); }
+  .hv3-c-main img, .hv3-c-noimg { width: 54px; height: 54px; border-radius: 9px; object-fit: cover; flex: none; background: var(--bg-tint); display: grid; place-items: center; }
+  .hv3-c-txt { display: grid; gap: 0.1rem; min-width: 0; }
+  .hv3-c-txt b { font-size: 0.95rem; line-height: 1.3; overflow-wrap: anywhere; text-wrap: balance; }
   .hv3-c-txt small { color: var(--muted); font-size: 0.875rem; }
-  .hv3-c-esim { position: absolute; bottom: 0.45rem; right: 0.45rem; font-size: 0.8125rem; font-weight: 700; color: var(--gold-text); background: #f4e6c8; padding: 0.1rem 0.42rem; border-radius: var(--r-pill); text-decoration: none; }
+  a.hv3-c-main:hover b { color: var(--accent-text); }
+  .hv3-c-soon { color: var(--muted); }
+  .hv3-c-esim { position: absolute; bottom: 0.6rem; right: 0; font-size: 0.8125rem; font-weight: 700; color: var(--gold-text); background: #f4e6c8; padding: 0.1rem 0.42rem; border-radius: var(--r-pill); text-decoration: none; }
   .hv3-c-esim:hover { background: var(--gold); color: #fff; }
-
-  .ess-earn { box-shadow: inset 0 0 0 1.5px #e7cf9f; }
-  .ng-count { color: var(--muted); font-weight: 600; }
-
-  .hv3-trust { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-  .hv3-editor { display: flex; gap: 0.9rem; align-items: flex-start; background: #2b2620; color: #f4ede1; border-radius: var(--r-lg); padding: 1.2rem; text-decoration: none; }
-  .hv3-editor > span:last-child { display: grid; gap: 0.2rem; }
-  .hv3-editor small { color: #f1c877; font-size: 0.8125rem; font-weight: 700; }
-  .hv3-editor b { font-family: var(--font-display); font-size: 1.3rem; }
-  .hv3-editor span span { font-size: 0.85rem; color: rgba(244,237,225,0.85); }
-  .hv3-editor em { font-style: normal; color: #f1a77a; font-weight: 700; font-size: 0.84rem; }
-  .hv3-ed-mono { flex: none; width: 3rem; height: 3rem; border-radius: 50%; background: var(--cta); color: #fff; font-family: var(--font-display); font-weight: 800; font-size: 1.4rem; display: grid; place-items: center; }
-
-  .crowd-demo-bar :global(i.now) { outline: 2px solid #fff; outline-offset: 1px; }
-  .crowd-now { margin: 0.5rem 0 0; font-size: 0.82rem; font-weight: 700; color: #f1c877; } /* the panel is dark in both themes */
-  .crowd-day[hidden] { display: none; }
-  .crowd-days { margin: 0 0 0.4rem; font-size: 0.8125rem; font-weight: 700; color: #f1c877; }
-
   @media (min-width: 1000px) {
-    .hv3-inner { grid-template-columns: minmax(0, 580px); }
+    .hv3-cols { display: grid; grid-template-columns: repeat(var(--cols), minmax(0, 1fr)); gap: 0 1.9rem; align-items: start; }
+    /* One region's name takes two lines: every heading stands on the same rule. */
+    .hv3-cols.tall .hv3-col > .hv3-group:first-child h3 { display: flex; align-items: flex-end; min-height: 2lh; box-sizing: content-box; }
   }
-  @media (max-width: 900px) {
-    .hv3-trust { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  /* Five narrow columns: a smaller photo leaves room for the count beside the eSIM link. */
+  @media (min-width: 1000px) and (max-width: 1199px) {
+    .hv3-cols { column-gap: 1.1rem; }
+    .hv3-c-main { gap: 0.5rem; }
+    .hv3-c-main img, .hv3-c-noimg { width: 40px; height: 40px; }
   }
-  /* Phone: the wall is its own band on top (still tappable), the hero copy and
-     card sit below it on the dark ground instead of over the photos. */
-  @media (max-width: 768px) {
+  @media (max-width: 999px) {
+    .hv3-col + .hv3-col { margin-top: 1.9rem; }
+    .hv3-ctry { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 0 1.5rem; }
+  }
+
+  .ess2 { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.9fr); gap: clamp(2rem, 5vw, 4.5rem); }
+  .ess2 ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 2.4rem; border-top: 1px solid var(--ink); }
+  .ess2 li { border-bottom: 1px solid var(--line); }
+  .ess2 li a { display: block; padding: 1rem 0 1.05rem; color: var(--ink); text-decoration: none; }
+  .ess2 li b { display: block; font-family: var(--font-display); font-size: 1.25rem; line-height: 1.35; }
+  .ess2 li a:hover b { color: var(--accent-text); }
+  .ess2 li a > span { color: var(--ink-soft); font-size: 0.9375rem; line-height: 1.55; }
+  .ess2 .aff { margin-left: 0.5rem; vertical-align: 0.2em; }
+
+  /* ── New guides: six small photos, not six cards. */
+  .sec-more { padding-top: 0; }
+  .ng-count { color: var(--muted); font-weight: 600; font-size: 1rem; letter-spacing: 0; }
+  .fresh { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 18px; }
+  .fresh :global(.card) { background: none; border: 0; box-shadow: none; border-radius: 0; overflow: visible; }
+  .fresh :global(.card:hover) { transform: none; box-shadow: none; }
+  .fresh :global(.thumb) { aspect-ratio: 1; border-radius: 8px; }
+  .fresh :global(.card-body) { padding: 0.65rem 0 0; gap: 0.15rem; }
+  .fresh :global(.region-label) { font-size: 0.875rem; letter-spacing: 0; }
+  .fresh :global(h3) { font-size: 1.0625rem; line-height: 1.35; }
+  .fresh :global(.card:hover h3) { color: var(--accent-text); }
+
+  /* Phone and small tablet: the wall is its own band on top (still tappable), the
+     words and the card sit below it. */
+  @media (max-width: 899px) {
     .hv3 { display: block; min-height: 0; }
-    .hv3 .wall-rows { position: relative; inset: auto; padding-top: 0.9rem; gap: 0.6rem; }
-    .hv3 .wall-row :global(img) { height: 112px; }
-    .hv3 .wall-cap { opacity: 1; transform: none; padding: 1rem 0.5rem 0.35rem; }
+    .hv3 .wall-rows { position: relative; inset: auto; width: auto; padding-top: 0.9rem; gap: 0.6rem; -webkit-mask: none; mask: none; }
+    .hv3 .wall-row { flex: none; gap: 0.6rem; padding-right: 0.6rem; }
+    .wall-row.r3 { display: none; }
+    .wall-tile { width: clamp(168px, 26vw, 220px); aspect-ratio: 3 / 2; border-radius: 10px; }
+    .hv3 .wall-cap { opacity: 1; transform: none; padding: 1rem 0.5rem 0.35rem; background: linear-gradient(to top, rgba(10,8,5,0.82), transparent); } /* always on show here: as light as it can be */
     /* Venue names are often English-only; on a phone the tile says where. */
     .hv3 .wall-cap b { display: none; }
     .hv3 .wall-cap small { font-size: 0.8125rem; font-weight: 700; opacity: 1; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-    /* The 12px phone floor (08-22) — v3's new labels sat at 10.6-11.8px, the
-       affiliate disclosure smallest of all (2026-11-02 review). Phone only;
-       the desktop sizes above are untouched. */
-    .story-badge, .hv3-basis, .aff, .crowd-days, .hv3-editor small, .hv3-hol li em.now { font-size: 0.8125rem; }
-    .hv3 .cover-scrim { display: none; }
-    .hv3-inner { padding-top: 1.4rem; }
+    .hv3-inner { grid-template-columns: minmax(0, 1fr); padding-block: 1.4rem 2.2rem; }
     .hv3-hint { display: none; }
+    .fresh { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px 16px; }
+  }
+  @media (max-width: 768px) {
     .hv3-tabs { border-radius: var(--r-md); }
     .hv3-tabs button { font-size: 0.8125rem; border-radius: var(--r-sm); padding: 0.5rem 0.25rem; }
     /* Korean wraps between words, not syllables: at 375px "어디 갈지 고민 중"
@@ -1130,18 +1043,25 @@ const editorCountries = EDITOR_VISITED.filter((v) => !v.region).length;
     /* keep-all alone still breaks at the space before "중"; balance evens the
        two lines ("어디 갈지 / 고민 중"). Harmless in every language. */
     .hv3-tabs button { text-wrap: balance; }
-    .hv3-group { grid-template-columns: minmax(0, 1fr); gap: 0.5rem; }
-    .hv3-ctry { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-    .hv3-c-main { gap: 0.5rem; }
-    .hv3-c-main img, .hv3-c-noimg { width: 44px; height: 40px; }
+    .hv3-ctry { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 1.3rem; }
+    .hv3-c-main { gap: 0.55rem; min-height: 44px; }
+    .hv3-c-main img, .hv3-c-noimg { width: 44px; height: 44px; }
     .hv3-c-txt b { font-size: 0.9rem; } /* "Kazakhstan" broke before its last letter at 375px */
+    .hv3-ctry:lang(ja) { column-gap: 1rem; }
+    .hv3-c-txt b:lang(ja) { font-size: 0.85rem; } /* ニュージーランド on one line */
     .hv3-c-esim { display: none; }
-    .hv3-trust { grid-template-columns: minmax(0, 1fr); }
     .hv3-stats-in { gap: 0.7rem; padding-block: 0.9rem; }
     .hv3-stats dl { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.6rem; width: 100%; }
     .hv3-stats dl div { display: grid; gap: 0.15rem; align-content: start; }
     .hv3-stats dt { font-size: 1.25rem; }
     .hv3-stats dd { font-size: 0.8125rem; }
+    .ess2 { display: block; }
+    .ess2 ul { column-gap: 1.4rem; }
+    .ess2 li b { font-size: 1.1rem; }
+  }
+  @media (max-width: 520px) {
+    .fresh { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .fresh > :global(:nth-child(n + 5)) { display: none; }
   }
   /* A new country's card says "coming soon" until its first guide, and the
      Spanish word is one long unbreakable "Próximamente": 7px wider than the
@@ -1150,7 +1070,7 @@ const editorCountries = EDITOR_VISITED.filter((v) => !v.region).length;
     .hv3-c-main img, .hv3-c-noimg { width: 40px; }
   }
   /* 320px: beside even a small photo, ten-letter names broke mid-word. */
-  @media (max-width: 345px) { .hv3-c-main { padding: 0.5rem 0.7rem; } .hv3-c-main img, .hv3-c-noimg { display: none; } }
+  @media (max-width: 345px) { .hv3-c-main img, .hv3-c-noimg { display: none; } }
 
   /* Dark mode: the light tints above sit behind text that turns light in dark
      mode (var(--ink), var(--gold-text)) — "good this month" pills and the
@@ -1162,18 +1082,13 @@ const editorCountries = EDITOR_VISITED.filter((v) => !v.region).length;
     :global(:root:not([data-theme='light'])) .hv3-verdict.b-g { background: #2b3524; }
     :global(:root:not([data-theme='light'])) .aff,
     :global(:root:not([data-theme='light'])) .hv3-c-esim { background: #3a2e1a; }
-    :global(:root:not([data-theme='light'])) .hv3-hol { background: #3a2620; }
-    :global(:root:not([data-theme='light'])) .hv3-hol li { background: rgba(255,255,255,0.08); color: var(--ink); }
-    :global(:root:not([data-theme='light'])) .hv3-hol li span { color: var(--ink-soft); }
+    :global(:root:not([data-theme='light'])) .story-good { color: #aec67f; }
   }
   :global(:root[data-theme='dark']) .hv3-pill.b-g,
   :global(:root[data-theme='dark']) .hv3-verdict.b-g { background: #2b3524; }
   :global(:root[data-theme='dark']) .aff,
   :global(:root[data-theme='dark']) .hv3-c-esim { background: #3a2e1a; }
-  :global(:root[data-theme='dark']) .hv3-hol { background: #3a2620; }
-  /* The chip stayed light on the dark band and its date read 3.78:1 (11-08). */
-  :global(:root[data-theme='dark']) .hv3-hol li { background: rgba(255,255,255,0.08); color: var(--ink); }
-  :global(:root[data-theme='dark']) .hv3-hol li span { color: var(--ink-soft); }
+  :global(:root[data-theme='dark']) .story-good { color: #aec67f; }
   /* Phone tap targets, 15-23px tall until 11-08: more height, same words. */
-  @media (max-width: 760px) { .hv3-foot a, .hv3-stats a { display: inline-block; padding-block: .2rem; } }
+  @media (max-width: 760px) { .hv3-foot a, .hv3-stats a, .hv3-hol-cta { display: inline-block; padding-block: .2rem; } }
 </style>

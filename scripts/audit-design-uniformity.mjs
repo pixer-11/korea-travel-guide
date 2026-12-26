@@ -64,9 +64,16 @@ try {
 const css = readdirSync(cssDir).filter((f) => f.endsWith('.css'))
   .map((f) => readFileSync(join(cssDir, f), 'utf8')).join('\n');
 
-// 1) crowd chart semantics: busy must be the red tone, mid the beige.
-if (css.includes('e08574') && !css.match(/crowd-demo-bar i\{[^}]*c67139/)) ok('crowd chart: busy=red, mid=beige');
-else bad('DESIGN-CROWD-PALETTE', 'crowd chart palette regressed (busy must be #e08574, mid beige)');
+// 1) crowd chart semantics (owner, 2026-08-09): busy is the red, mid the beige.
+// The chart is the finder's since 12-26, when the home page's bars became a drawn day.
+const tone = (hex) => { const [r, g, b] = [1, 3, 5].map((i) => parseInt(hex.slice(i, i + 2), 16)); return { r, g, b }; };
+const busyBar = /\.bt-bar i\.busy\{[^}]*var\(--b1\),\s*var\(--b2\)/.test(css);
+const busyInk = /--b2:\s*(#[0-9a-f]{6})/i.exec(css)?.[1];
+const midInk = /\.bt-bar i\{[^}]*background:\s*(#[0-9a-f]{6})/i.exec(css)?.[1];
+const red = busyInk && tone(busyInk);
+const beige = midInk && tone(midInk);
+if (busyBar && red && red.r > 1.8 * red.g && red.r > 1.8 * red.b && beige && Math.min(beige.r, beige.g, beige.b) > 200) ok('crowd chart: busy=red, mid=beige');
+else bad('DESIGN-CROWD-PALETTE', `crowd chart palette regressed (busy ${busyInk ?? 'missing'} must be red, mid ${midInk ?? 'missing'} beige)`);
 
 // 2) newsletter must collapse by CONTAINER width, not only viewport.
 if (css.includes('container-type:inline-size') || css.includes('container-type: inline-size')) ok('newsletter: container-based collapse present');

@@ -1,0 +1,6 @@
+---
+// "3 days · 11 stops · avg 4.6★": a narrow line breaks between the parts, never inside one.
+interface Props { of: (string | null | undefined | false)[] }
+const parts = (Astro.props as Props).of.filter(Boolean) as string[];
+---
+{parts.map((s, i) => <>{i ? ' ' : ''}<span class="part">{s}{i < parts.length - 1 ? ' ·' : ''}</span></>)}
