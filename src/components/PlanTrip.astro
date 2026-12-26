@@ -3,6 +3,7 @@
 // already active on our Travelpayouts account (trs/source id 553157; the affiliate MARKER is 754088). Link-based
 // programs use city-agnostic homepage links (readers pick their city there);
 // flights point to our own /flights page. Affiliate links use rel="sponsored".
+import HeadlineText from './HeadlineText.astro';
 import { SITE } from '../siteConfig';
 import Emoji from './Emoji.astro';
 import { getLangFromUrl, useTranslations, klookLocale, localizePath } from '../i18n/utils';
@@ -85,7 +86,7 @@ const services: { icon: string; label: string; desc: string; href: string; inter
 ];
 ---
 <section class="plan-trip" data-affiliate-placement="plan-trip">
-  <div class="rule-head"><h2 class="kicker">{city ? withArticle(t('widget.planTripCity').replace('{city}', cityLabel)) : t('widget.planTrip')}</h2></div>
+  <div class="rule-head"><h2 class="kicker"><HeadlineText text={city ? withArticle(t('widget.planTripCity').replace('{city}', cityLabel)) : t('widget.planTrip')} lang={lang} /></h2></div>
   <div class="plan-grid">
     {services.map((s) => (
       <a
@@ -96,7 +97,7 @@ const services: { icon: string; label: string; desc: string; href: string; inter
         data-affiliate-placement={s.placement}
       >
         <span class="plan-ico"><Emoji name={s.icon} /></span>
-        <span class="plan-txt"><strong>{s.label}</strong><span>{s.desc}</span></span>
+        <span class="plan-txt"><strong><HeadlineText text={s.label} lang={lang} /></strong><span>{s.desc}</span></span>
         <span class="plan-arw">→</span>
       </a>
     ))}

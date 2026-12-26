@@ -52,6 +52,8 @@ import { linkMentions } from '../lib/body-links.mjs';
 import { tripHoursAndQuiet, tripExtra } from '../lib/tripSave';
 import { cardPlaceLabel, shortPlaceLabel } from '../lib/placeLabel.mjs';
 import HeadlineText from './HeadlineText.astro';
+import { breakHeadings } from '../lib/word-breaks.mjs';
+import { ZH_NAMES } from '../lib/headline-names';
 import ogMirror from '../../data/og-mirror.json';
 import PhoneSource from './PhoneSource.astro';
 import BodyPhotos from './BodyPhotos.astro';
@@ -517,7 +519,7 @@ const ownHead = shortPlaceLabel(postTitle(post), lang).toLowerCase();
 const linkTargets = (await linkTargetsFor(thisCountry, lang, { title: postTitle, href: postHref }))
   .filter((x) => x.id !== post.id && x.lower !== ownHead);
 const linkedHtml = linkMentions(renderedHtml, linkTargets, { max: 4, minLen: 2 });
-proseParts = splitProse(linkedHtml);
+proseParts = splitProse(breakHeadings(linkedHtml, lang, lang === 'zh' ? ZH_NAMES : undefined));
 
 // Itinerary flywheel (spec §3): if this post is a stop in a published itinerary,
 // link back to it — "This spot is Day N of our City X-day itinerary". The map
@@ -1090,7 +1092,7 @@ const saveExtra = tripExtra(post);
     {showToc && (
       <details class="toc-fold">
         <summary>{t('post.toc')}</summary>
-        <ol>{tocItems.map((h) => <li><a href={`#${h.id}`}>{h.label}</a></li>)}</ol>
+        <ol>{tocItems.map((h) => <li><a href={`#${h.id}`}><HeadlineText text={h.label} lang={lang} /></a></li>)}</ol>
       </details>
     )}
 
@@ -1102,7 +1104,7 @@ const saveExtra = tripExtra(post);
           {midRelated && (
             <aside class="read-next">
               <span class="read-next-label">{t('post.readNext')}</span>
-              <a href={postHref(midRelated.id)}>{cardPlaceLabel(postTitle(midRelated), lang)}</a>
+              <a href={postHref(midRelated.id)}><HeadlineText text={cardPlaceLabel(postTitle(midRelated), lang)} lang={lang} /></a>
               <span class="rel-region">{localizePlace(midRelated.data.region, lang)}{following && ` · ${fmtEventRange(following.data.eventStartDate, following.data.eventEndDate)}`}</span>
             </aside>
           )}
@@ -1130,7 +1132,7 @@ const saveExtra = tripExtra(post);
             collapsed content may be skipped. Readers can still fold an answer. */}
         {faq.map((f: any) => (
           <details open>
-            <summary>{f.q}</summary>
+            <summary><HeadlineText text={f.q} lang={lang} /></summary>
             <p>{f.a}</p>
           </details>
         ))}
@@ -1168,13 +1170,13 @@ const saveExtra = tripExtra(post);
             {prevInCity ? (
               <a class="related-nav-prev" href={postHref(prevInCity.id)}>
                 <span class="related-nav-k">{t('post.prevInCity').replace('{city}', regionLabel)}</span>
-                <span class="related-nav-t">{postTitle(prevInCity)}</span>
+                <span class="related-nav-t"><HeadlineText text={postTitle(prevInCity)} lang={lang} /></span>
               </a>
             ) : null}
             {nextInCity && (
               <a class="related-nav-next" href={postHref(nextInCity.id)}>
                 <span class="related-nav-k">{t('post.nextInCity').replace('{city}', regionLabel)}</span>
-                <span class="related-nav-t">{postTitle(nextInCity)}</span>
+                <span class="related-nav-t"><HeadlineText text={postTitle(nextInCity)} lang={lang} /></span>
               </a>
             )}
           </nav>
@@ -1192,7 +1194,7 @@ const saveExtra = tripExtra(post);
                   preferring it printed "Gyeongbokgung Palace" on the Korean page. */}
               {nearby.map(({ r, km }) => (
                 <a class="nearby-chip" href={postHref(r.id)}>
-                  <span class="nearby-chip-t">{shortPlaceLabel(postTitle(r), lang) || r.data.place?.name}</span>
+                  <span class="nearby-chip-t"><HeadlineText text={shortPlaceLabel(postTitle(r), lang) || r.data.place?.name || ''} lang={lang} /></span>
                   {kmLabel(km) && <span class="nearby-km">{kmLabel(km)}</span>}
                 </a>
               ))}
@@ -1216,7 +1218,7 @@ const saveExtra = tripExtra(post);
         {itineraryBacklinks.map((b) => (
           <a class="itin-backlink-card" href={itineraryHref(b.itineraryId)}>
             <span class="itin-backlink-ico"><Emoji name="world-map" /></span>
-            <p>{t('itin.postBacklink').replace('{n}', String(b.dayNumber)).replace('{city}', localizePlace(b.city, lang)).replace('{days}', String(b.days))}</p>
+            <p><HeadlineText text={t('itin.postBacklink').replace('{n}', String(b.dayNumber)).replace('{city}', localizePlace(b.city, lang)).replace('{days}', String(b.days))} lang={lang} /></p>
           </a>
         ))}
       </section>

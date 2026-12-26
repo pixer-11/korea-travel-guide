@@ -1,4 +1,5 @@
 ---
+import HeadlineText from './HeadlineText.astro';
 import { getCollection } from 'astro:content';
 import { createHash } from 'node:crypto';
 import { existsSync } from 'node:fs';
@@ -577,7 +578,7 @@ const jsonLd = {
       </div>
       <div class="ep-faq-list">
         {t.faq.map(([q, a], i) => (
-          <details open={i === 0}><summary>{q}</summary><p>{a}</p></details>
+          <details open={i === 0}><summary><HeadlineText text={q} lang={lang} /></summary><p>{a}</p></details>
         ))}
       </div>
     </section>

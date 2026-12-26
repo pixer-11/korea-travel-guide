@@ -1,4 +1,5 @@
 ---
+import HeadlineText from './HeadlineText.astro';
 import { isEventPast } from '../lib/eventStatus';
 import { getLangFromUrl, useTranslations } from '../i18n/utils';
 import { localizePlace } from '../i18n/places';
@@ -74,7 +75,7 @@ const ended = isEventPast({ category, eventEndDate });
   </div>
   <div class="card-body">
     <span class="region-label">{regionLabel}{rating ? ` · ★ ${rating.toFixed(1)}` : ''}</span>
-    <h3>{cardHeading(title, lang)}</h3>
+    <h3><HeadlineText text={cardHeading(title, lang)} lang={lang} /></h3>
     {description && <p>{description}</p>}
   </div>
 </a>

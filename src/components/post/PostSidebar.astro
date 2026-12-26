@@ -17,6 +17,7 @@
 // (lib/open-now.mjs). No zone, no readable week, a "24 hours" listing, or an
 // event: no status at all. Public holidays are not in Google's weekly hours, so
 // the status always carries the caveat line.
+import HeadlineText from '../HeadlineText.astro';
 import Emoji from '../Emoji.astro';
 import { useTranslations, localeCodes } from '../../i18n/utils';
 import type { Lang } from '../../i18n/ui';
@@ -194,7 +195,7 @@ const hasFacts = !!(p && (statusData || hourGroups || hoursAllDay || rawHours.le
     <nav class="side-box side-toc" aria-label={t('post.toc')}>
       <h2 class="side-h">{t('post.toc')}</h2>
       <ol>
-        {tocItems.map((h) => <li><a href={`#${h.id}`}>{h.label}</a></li>)}
+        {tocItems.map((h) => <li><a href={`#${h.id}`}><HeadlineText text={h.label} lang={lang} /></a></li>)}
       </ol>
       <svg class="toc-pin" viewBox="5.2 2.6 21.6 27.6" width="15" height="19" aria-hidden="true"><path d="M16 2.6A10.8 10.8 0 0 1 26.8 13.4C26.8 19.3 21.9 23.2 16 30.2C10.1 23.2 5.2 19.3 5.2 13.4A10.8 10.8 0 0 1 16 2.6Z" /><circle cx="16" cy="13.2" r="4.1" /></svg>
     </nav>

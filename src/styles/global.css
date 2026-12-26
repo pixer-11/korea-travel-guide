@@ -204,6 +204,8 @@ h1, h2, h3, h4 {
 }
 /* A headline that wraps splits evenly: "699 places. / Where first?", never one word left alone (2026-12-24). */
 h1, h2 { text-wrap: balance; }
+/* Chrome and Edge find Japanese phrases themselves; HeadlineText.astro does it for the rest. */
+:is(h1, h2, h3, h4, summary, button, label, dt, th, strong, b):lang(ja) { word-break: auto-phrase; }
 
 .wrap { width: 100%; max-width: var(--max); margin-inline: auto; padding-inline: 1.5rem; }
 
@@ -717,7 +719,8 @@ img[data-portrait] { object-position: 50% 20%; }
 .typeset-meta { font-size: 1.05rem; color: var(--ink-soft); }
 .typeset--card .typeset-plate { gap: 0.25rem; max-width: 22ch; }
 .typeset--card .typeset-name { font-size: 1.05rem; line-height: 1.22;
-  display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; }
+  display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden;
+  word-break: normal; } /* a line kept whole leaves no room for the clamp's "…" */
 .typeset--card .typeset-meta { font-size: 0.8125rem; }
 /* The card plate lands in boxes from 140x93 (an itinerary stop at 1280px) to
    325x216 (a hub card), so it measures itself against its OWN box, not the
@@ -1410,6 +1413,7 @@ main:has(> .hero-wall) :is(h2, h3, p, dd):lang(ja) { word-break: auto-phrase; }
 .book-cta .tp-disclosure { flex-basis: 100%; margin: 0; }
 /* HeadlineText.astro: Chinese and Japanese break only at the <wbr>s. */
 .h1-words { word-break: keep-all; overflow-wrap: anywhere; }
+.h1-long { display: inline-block; word-break: normal; } /* whole on the next line, or broken without a "・" at a line start */
 .h1-dot { white-space: nowrap; }
 .h1-phrase, .part { display: inline-block; } /* .part: home/Parts.astro */
 /* Free entry, said beside the ask. The fact lived only in the frontmatter on

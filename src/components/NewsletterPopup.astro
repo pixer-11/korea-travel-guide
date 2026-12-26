@@ -6,6 +6,7 @@
 // appears only on engagement (50% scroll) or exit intent (desktop mouseout).
 // Frequency: once per session; dismiss = 14-day snooze; subscribe = never again
 // (localStorage). Skipped on the checklist page itself (it IS the magnet).
+import HeadlineText from './HeadlineText.astro';
 import { getLangFromUrl, useTranslations } from '../i18n/utils';
 import { interestFields } from '../lib/interest';
 import Emoji from './Emoji.astro';
@@ -21,8 +22,8 @@ const onChecklistPage = Astro.url.pathname.includes('/free/trip-checklist');
 {!onChecklistPage && (
 <aside class="nl-popup" data-nl-popup hidden aria-hidden="true" role="dialog" aria-labelledby="nlp-title">
   <button class="nlp-close" data-nlp-close aria-label={t('a11y.close')}>&times;</button>
-  <p class="nlp-title" id="nlp-title"><Emoji name="wrapped-gift" /> {t('popup.title')}</p>
-  <p class="nlp-dek">{t('popup.dek')}</p>
+  <p class="nlp-title" id="nlp-title"><Emoji name="wrapped-gift" /> <HeadlineText text={t('popup.title')} lang={lang} /></p>
+  <p class="nlp-dek"><HeadlineText text={t('popup.dek')} lang={lang} /></p>
   <form class="nlp-form" data-ml-action="/api/subscribe" data-checklist={checklistHref} data-success={t('popup.success')} data-error={t('popup.error')} data-unsub={t('nl.msgUnsub')} novalidate>
     <input type="email" name="email" placeholder="you@email.com" aria-label={t('a11y.email')} autocomplete="email" required />
     <input type="hidden" name="region" value={interest.region} />

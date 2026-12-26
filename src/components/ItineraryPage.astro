@@ -1,4 +1,5 @@
 ---
+import HeadlineText from './HeadlineText.astro';
 import ShareRow from './ShareRow.astro';
 import { perDayBusyness, quietToCome, DAY_NAMES } from '../lib/busyness.mjs';
 import { siteHref } from '../lib/urls.mjs';
@@ -508,7 +509,7 @@ const coverImage = mosaic[0]?.src;
         data-rain-closed={day.rainPost ? closedDaysOf(day.rainPost.data.place?.openingHours).join(',') : ''}>
         <h2 class="itin-day-title">
           {t('itin.day').replace('{n}', String(di + 1))}
-          <span class="itin-day-date" data-day-date hidden></span> · {day.label}
+          <span class="itin-day-date" data-day-date hidden></span> · <HeadlineText text={day.label} lang={lang} />
         </h2>
         <p class="itin-day-intro">{day.intro}</p>
         <RouteMap id={itinerary.id} day={di + 1} stops={day.stops} lang={lang}
@@ -689,7 +690,7 @@ const coverImage = mosaic[0]?.src;
         <h2>{t('post.faqTitle')}</h2>
         {faq.map((f: any) => (
           <details>
-            <summary>{f.q}</summary>
+            <summary><HeadlineText text={f.q} lang={lang} /></summary>
             <p>{f.a}</p>
           </details>
         ))}

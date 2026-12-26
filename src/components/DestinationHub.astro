@@ -421,7 +421,7 @@ const metaDesc = blurb ? clip(blurb) : countryLabel;
                       <li>
                         <a href={localizePath(`/itinerary/${it.id}`, lang)}>
                           <span class="dh-itin-badge">{t('itin.badge').replace('{n}', String(it.data.days))} · {localizePlace(it.data.city, lang)}</span>
-                          <strong>{itinTitle(it)}</strong>
+                          <strong><HeadlineText text={itinTitle(it)} lang={lang} /></strong>
                           <span class="dh-itin-meta">{t('itin.stopsCount').replace('{n}', String(itinStopCount(it)))} · {t('itin.viewItinerary')}</span>
                         </a>
                       </li>
@@ -474,7 +474,7 @@ const metaDesc = blurb ? clip(blurb) : countryLabel;
                       {thumb && <img class="dh-guide-thumb" src={thumb} alt="" width="72" height="72" loading="lazy" decoding="async" />}
                       <span class="dh-guide-body">
                         <span class="dh-guide-meta">{localizePlace(post.data.region, lang)} · {t(`cat.${post.data.category}` as any) || post.data.category}</span>
-                        <strong class="dh-guide-name">{placeName(post)}</strong>
+                        <strong class="dh-guide-name"><HeadlineText text={placeName(post)} lang={lang} /></strong>
                         {rating ? (
                           <span class="dh-guide-rating">★ {rating.toFixed(1)}{reviews ? <span> · {h('reviews', { n: nf.format(reviews) })}</span> : null}</span>
                         ) : null}

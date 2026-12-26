@@ -1,4 +1,5 @@
 ---
+import HeadlineText from './HeadlineText.astro';
 import { getCollection } from 'astro:content';
 import { heroOf, TOOL_OG } from '../lib/toolOgPhoto.mjs';
 import { tileSize, placeCoverUrl, regionCoverUrl } from '../lib/repImage';
@@ -279,7 +280,7 @@ const jsonLd = {
           <section class="rg-country" data-group={c.slug} data-group-cont={slugOfContinent(c.continent)}>
             <div class="rg-country-head">
               <span class="rg-flag rg-flag-lg"><Flag code={c.iso2} /></span>
-              <h3>{c.local} <small data-group-sum data-tpl={L.regSum}>{fill(L.regSum, { r: c.regions, g: nf.format(c.guides) })}</small></h3>
+              <h3><HeadlineText text={c.local} lang={lang} /> <small data-group-sum data-tpl={L.regSum}>{fill(L.regSum, { r: c.regions, g: nf.format(c.guides) })}</small></h3>
               {c.slug && <a href={localizePath(`/destinations/${c.slug}`, lang)}>{fill(L.countryAll, { x: c.local })}</a>}
             </div>
             <div class="rg-grid">
@@ -319,7 +320,7 @@ const jsonLd = {
     <section class="rg-faq">
       <div><h2>{L.faqH}</h2><p>{L.faqSub} <a href={localizePath('/contact', lang)}>{L.faqLink}</a>.</p></div>
       <div class="rg-faq-list">
-        {L.faq.map(([q, a], i) => <details open={i === 0}><summary>{q}</summary><p>{a}</p></details>)}
+        {L.faq.map(([q, a], i) => <details open={i === 0}><summary><HeadlineText text={q} lang={lang} /></summary><p>{a}</p></details>)}
       </div>
     </section>
 
@@ -607,7 +608,7 @@ const jsonLd = {
   .rg-country, .rg-letter { scroll-margin-top: 150px; }
   .rg-country-head { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 12px; }
   .rg-country-head h3 { font-family: var(--font-display); font-size: 1.4rem; margin: 0; flex: 1; }
-  .rg-country-head h3 small { font-family: var(--font-body, inherit); font-size: 0.8125rem; font-weight: 400; color: var(--muted); margin-left: 6px; }
+  .rg-country-head h3 small { white-space: nowrap; font-family: var(--font-body, inherit); font-size: 0.8125rem; font-weight: 400; color: var(--muted); margin-left: 6px; }
   .rg-country-head a { font-size: .84rem; font-weight: 700; color: var(--rg-link); text-decoration: none; }
   .rg-letter { display: grid; grid-template-columns: 52px minmax(0, 1fr); gap: 14px; align-items: start; }
   .rg-letter-key { width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center; background: var(--rg-peach); font-family: var(--font-display); font-weight: 700; font-size: 1.1rem; position: sticky; top: 170px; }

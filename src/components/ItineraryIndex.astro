@@ -1,4 +1,5 @@
 ---
+import HeadlineText from './HeadlineText.astro';
 import { buildToday } from '../lib/buildDay.mjs';
 import { monthKeyUTC, nextMonthUTC, prevMonthUTC } from '../lib/readerMonth';
 import { getCollection } from 'astro:content';
@@ -154,7 +155,7 @@ const features = [
       <div class="wrap ixh-hero-grid">
         <div>
           <nav class="ixh-crumbs" aria-label={t('a11y.breadcrumb')}><a href={localizePath('/', lang)}>{t('post.home')}</a><span aria-hidden="true">·</span><span>{t('itin.indexEyebrow')}</span></nav>
-          <h1 class="ixh-h1">{u('h1a')}<span>{u('h1b')}</span></h1>
+          <h1 class="ixh-h1"><HeadlineText text={u('h1a')} lang={lang} /><span><HeadlineText text={u('h1b')} lang={lang} /></span></h1>
           <p class="ixh-dek">{description}</p>
           <ul class="ixh-feats">
             {[u('feat1'), u('feat2'), u('feat3')].map((f) => <li><span aria-hidden="true">✓</span>{f}</li>)}
@@ -204,7 +205,7 @@ const features = [
                   {c.photo && <img src={c.photo} alt="" loading="lazy" decoding="async" width="640" height="400" style={`object-position:${c.focus}`} />}
                   <span class="ixh-pick-body">
                     <span class="ixh-pill">{u('daysN', { n: x.days })} · {u('stopsN', { n: x.stopCount })}</span>
-                    <strong>{x.title}</strong>
+                    <strong><HeadlineText text={x.title} lang={lang} /></strong>
                     {seasonOf.get(c.country)?.line && <span class="ixh-pick-line">{seasonOf.get(c.country)!.line}</span>}
                     <span class="ixh-pick-cta">{u('viewCourse')}</span>
                   </span>
@@ -251,7 +252,7 @@ const features = [
                 )}
                 {c.courses.map((x: any, i: number) => (
                   <div class="ixh-course" data-course={x.days} data-course-cats={x.cats.join(',')} hidden={i !== 0}>
-                    <h3><a href={x.href}>{x.title}</a></h3>
+                    <h3><a href={x.href}><HeadlineText text={x.title} lang={lang} /></a></h3>
                     <ol>{x.dayLabels.slice(0, 5).map((l: string) => <li>{l}</li>)}</ol>
                     <p class="ixh-card-foot"><span>{u('routeDone', { n: x.stopCount })}</span><a class="ixh-btn" href={x.href} aria-label={`${u('viewCourse').replace(/\s*→$/, '')}: ${x.title}`}>{u('viewCourse')}</a></p>
                   </div>

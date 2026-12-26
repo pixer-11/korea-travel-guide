@@ -4,6 +4,7 @@
 // MailerLite embedded-form endpoint (double opt-in is ON in MailerLite, so the
 // real confirmation happens via an email we don't send ourselves). The endpoint
 // returns {"success":true} with open CORS, so we read it for accurate feedback.
+import HeadlineText from './HeadlineText.astro';
 import { SITE } from '../siteConfig';
 import { getLangFromUrl, useTranslations, type Lang } from '../i18n/utils';
 import Emoji from './Emoji.astro';
@@ -35,11 +36,11 @@ const ML_ACTION = '/api/subscribe';
       {band && <ChecklistSheet lang={lang} />}
       <div class="nl-copy">
         <p class="kicker gold">{SITE.name} {t('home.newsletterKicker')}</p>
-        <h2>{heading ?? t('home.newsletterTitle')}</h2>
+        <h2><HeadlineText text={heading ?? t('home.newsletterTitle')} lang={lang} /></h2>
         <p class="nl-dek">{dek ?? t('home.newsletterDek')}</p>
       </div>
       <div class="nl-card">
-      <p class="nl-bonus"><Emoji name="wrapped-gift" /> {t('home.newsletterBonus')}</p>
+      <p class="nl-bonus"><Emoji name="wrapped-gift" /> <HeadlineText text={t('home.newsletterBonus')} lang={lang} /></p>
       <form class="nl-form" data-ml-action={ML_ACTION} novalidate
         data-msg-ok={t('nl.msgOk')} data-msg-err={t('nl.msgErr')} data-msg-net={t('nl.msgNet')}
         data-msg-unsub={t('nl.msgUnsub')}

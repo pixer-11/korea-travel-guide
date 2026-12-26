@@ -12,6 +12,7 @@
 // photos the mock-up left out. Everything a crawler or an assistant reads —
 // names, hours in words, the bars — is still rendered here at build time; the
 // script only filters, re-orders and re-colours.
+import HeadlineText from './HeadlineText.astro';
 import { postHref } from '../lib/postHref';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { siteHref } from '../lib/urls.mjs';
@@ -589,7 +590,7 @@ const cellCls = { q: 'quiet', b: 'busy', m: 'mid', x: 'closed' } as const;
           </a>
           <div class="bt-body">
             <div class="bt-top"><span class="bt-where">{d.r === d.c ? d.r : `${d.r} · ${d.c}`}</span>{d.rating > 0 && <span class="bt-rate">★ {d.rating.toFixed(1)}</span>}</div>
-            <h3><a href={d.u}>{cardHeading(d.t, lang)}</a></h3>
+            <h3><a href={d.u}><HeadlineText text={cardHeading(d.t, lang)} lang={lang} /></a></h3>
             <p class="bt-status" data-status></p>
             <div class="bt-barwrap" aria-hidden="true">
               <div class="bt-bar">{d.cells.map((c) => <i class={cellCls[c as keyof typeof cellCls]}></i>)}</div>
@@ -728,7 +729,7 @@ const cellCls = { q: 'quiet', b: 'busy', m: 'mid', x: 'closed' } as const;
         <h2 class="bt-h2">{T.faqTitle}</h2>
         <p class="bt-sub">{T.faqDek} <a href={localizePath('/methodology', lang)}>{T.faqLink}</a>.</p>
       </div>
-      <div class="bt-faq-list">{T.faq.map(([q, a], i) => <details open={i === 0}><summary>{q}</summary><p>{a}</p></details>)}</div>
+      <div class="bt-faq-list">{T.faq.map(([q, a], i) => <details open={i === 0}><summary><HeadlineText text={q} lang={lang} /></summary><p>{a}</p></details>)}</div>
     </section>
 
     <!-- Day plan: bottom bar + dialog -->

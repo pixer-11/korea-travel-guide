@@ -1,4 +1,5 @@
 ---
+import HeadlineText from './HeadlineText.astro';
 import { livePosts, liveItineraries, translatedPosts, translatedItineraries } from '../lib/post-index.mjs';
 import { siteHref } from '../lib/urls.mjs';
 import BaseLayout from '../layouts/BaseLayout.astro';
@@ -339,7 +340,7 @@ const dayTripHub = buildDayTrips(allPosts).find((h) => h.city === region) ?? nul
               <span class="itin-hub-card-ico"><Emoji name="world-map" /></span>
               <div class="itin-hub-card-body">
                 <span class="itin-hub-card-badge">{t('itin.badge').replace('{n}', String(it.data.days))}</span>
-                <h2>{itinTitle(it)}</h2>
+                <h2><HeadlineText text={itinTitle(it)} lang={lang} /></h2>
                 <p>{t('itin.stopsCount').replace('{n}', String(itinStopCount(it)))}</p>
               </div>
               <span class="itin-hub-card-cta">{t('itin.viewItinerary')}</span>
@@ -468,7 +469,7 @@ const dayTripHub = buildDayTrips(allPosts).find((h) => h.city === region) ?? nul
           <h2>{t('region.faqTitle').replace('{region}', regionLabel)}</h2>
           {faq.map((f) => (
             <details>
-              <summary>{f.q}</summary>
+              <summary><HeadlineText text={f.q} lang={lang} /></summary>
               <p>{f.a}</p>
             </details>
           ))}

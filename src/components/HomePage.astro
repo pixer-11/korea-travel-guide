@@ -394,9 +394,9 @@ const editorCountries = EDITOR_VISITED.filter((v) => !v.region).length;
 
       <div class="hv3-card" data-hero>
         <div class="hv3-tabs" role="tablist">
-          <button type="button" role="tab" id="hv3-t0" aria-controls="hv3-p0" aria-selected="true" tabindex="0" data-tab="0">{H('tabWhere')}</button>
-          <button type="button" role="tab" id="hv3-t1" aria-controls="hv3-p1" aria-selected="false" tabindex="-1" data-tab="1">{H('tabDecided')}</button>
-          <button type="button" role="tab" id="hv3-t2" aria-controls="hv3-p2" aria-selected="false" tabindex="-1" data-tab="2">{H('tabTrip')}</button>
+          <button type="button" role="tab" id="hv3-t0" aria-controls="hv3-p0" aria-selected="true" tabindex="0" data-tab="0"><HeadlineText text={H('tabWhere')} lang={lang} /></button>
+          <button type="button" role="tab" id="hv3-t1" aria-controls="hv3-p1" aria-selected="false" tabindex="-1" data-tab="1"><HeadlineText text={H('tabDecided')} lang={lang} /></button>
+          <button type="button" role="tab" id="hv3-t2" aria-controls="hv3-p2" aria-selected="false" tabindex="-1" data-tab="2"><HeadlineText text={H('tabTrip')} lang={lang} /></button>
         </div>
 
         {/* Every panel is in the HTML (crawlable links); the script only toggles. */}
@@ -575,7 +575,7 @@ const editorCountries = EDITOR_VISITED.filter((v) => !v.region).length;
                 ) : (
                 <a class="hv3-c-main" href={P(`/destinations/${c.slug}/`)}>
                   {c.img ? <img src={c.img} alt="" width="160" height="107" loading="lazy" /> : <span class="hv3-c-noimg"><Flag code={c.iso2} /></span>}
-                  <span class="hv3-c-txt"><b>{c.name}</b><small>{guidesLabel(c.guides)}</small></span>
+                  <span class="hv3-c-txt"><b><HeadlineText text={c.name} lang={lang} /></b><small>{guidesLabel(c.guides)}</small></span>
                 </a>
                 )}
                 {c.esim && <a class="hv3-c-esim" href={P(`/tools/esim/${c.slug}/`)} aria-label={`${c.name} eSIM`}>eSIM</a>}
@@ -634,7 +634,7 @@ const editorCountries = EDITOR_VISITED.filter((v) => !v.region).length;
     <section class="section sec-more">
       <div class="wrap">
         <div class="rule-head">
-          <h2 class="kicker">{H('ngTitle')}{newThisWeek > 0 && <span class="ng-count"> · {H('ngKicker', { n: newThisWeek })}</span>}</h2>
+          <h2 class="kicker">{H('ngTitle')}{newThisWeek > 0 && <span class="ng-count"><i> · </i>{H('ngKicker', { n: newThisWeek })}</span>}</h2>
           <a href={P('/destinations/')} class="rule-link">{H('ngAll')}</a>
         </div>
         <div class="fresh">
@@ -1012,6 +1012,7 @@ const editorCountries = EDITOR_VISITED.filter((v) => !v.region).length;
 
   /* ── New guides: six small photos, not six cards. */
   .sec-more { padding-top: 0; }
+  .ng-count i { font-style: normal; }
   .ng-count { color: var(--muted); font-weight: 600; font-size: 1rem; letter-spacing: 0; }
   .fresh { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 18px; }
   .fresh :global(.card) { background: none; border: 0; box-shadow: none; border-radius: 0; overflow: visible; }
@@ -1055,6 +1056,9 @@ const editorCountries = EDITOR_VISITED.filter((v) => !v.region).length;
     .hv3-ctry:lang(ja) { column-gap: 1rem; }
     .hv3-c-txt b:lang(ja) { font-size: 0.85rem; } /* ニュージーランド on one line */
     .hv3-c-esim { display: none; }
+    /* On its own line the count needs no dot in front (2026-12-26). */
+    .ng-count { display: block; margin-top: 0.2rem; }
+    .ng-count i { display: none; }
     .hv3-stats-in { gap: 0.7rem; padding-block: 0.9rem; }
     .hv3-stats dl { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.6rem; width: 100%; }
     .hv3-stats dl div { display: grid; gap: 0.15rem; align-content: start; }

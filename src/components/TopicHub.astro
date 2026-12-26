@@ -596,7 +596,7 @@ const cellOf = (r: any) => (k === 'Visa' ? r.entry : k === 'Transport' ? r.trans
           <div class="tph-faq-list">
             {(d.faq ?? []).map((f: any, i: number) => (
               <details open={i === 0}>
-                <summary>{f.q}</summary>
+                <summary><HeadlineText text={f.q} lang={lang} /></summary>
                 <p>{f.a}</p>
               </details>
             ))}

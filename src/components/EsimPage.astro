@@ -1,4 +1,5 @@
 ---
+import HeadlineText from './HeadlineText.astro';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { siteHref } from '../lib/urls.mjs';
 import Newsletter from './Newsletter.astro';
@@ -183,13 +184,13 @@ const jsonLd = {
         <div class="es-rec-head"><h2 id="es-rec-h">{E('recTitle')}</h2><span>{E('recHint')}</span></div>
         <p class="es-rec-label" id="es-q-people">{E('recPeople')}</p>
         <div class="es-seg" data-q="people" role="group" aria-labelledby="es-q-people">
-          {Object.entries(people).map(([k, v]) => <button type="button" data-v={k} aria-pressed={k === DEFAULT.people ? 'true' : 'false'}>{v}</button>)}
+          {Object.entries(people).map(([k, v]) => <button type="button" data-v={k} aria-pressed={k === DEFAULT.people ? 'true' : 'false'}><HeadlineText text={v} lang={lang} /></button>)}
         </div>
         <label class="es-rec-label" for="es-days" data-days-label>{E('recDays', { n: DEFAULT.days })}</label>
         <input id="es-days" type="range" min="1" max="30" value={DEFAULT.days} data-days />
         <p class="es-rec-label" id="es-q-prio">{E('recPrio')}</p>
         <div class="es-seg es-seg-soft" data-q="prio" role="group" aria-labelledby="es-q-prio">
-          {Object.entries(prios).map(([k, v]) => <button type="button" data-v={k} aria-pressed={k === DEFAULT.prio ? 'true' : 'false'}>{v}</button>)}
+          {Object.entries(prios).map(([k, v]) => <button type="button" data-v={k} aria-pressed={k === DEFAULT.prio ? 'true' : 'false'}><HeadlineText text={v} lang={lang} /></button>)}
         </div>
         <div class="es-rec-out" aria-live="polite">
           <p class="es-rec-name"><span class="es-badge">{E('recBadge')}</span> <b data-rec-name>{optNames.esim}</b></p>
@@ -323,7 +324,7 @@ const jsonLd = {
       <div class="es-cta-card">
         <dl>
           <div><dt>{E('sumCond')}</dt><dd data-sum>{people.solo} · {E('recDays', { n: DEFAULT.days }).split('·').pop()?.trim()} · {prios.cost}</dd></div>
-          <div><dt>{t('esim.netCarriers')}</dt><dd>{country.facts.carriers.join(' · ')}</dd></div>
+          <div><dt><HeadlineText text={t('esim.netCarriers')} lang={lang} /></dt><dd>{country.facts.carriers.join(' · ')}</dd></div>
           <div><dt>{E('sumSeller')}</dt><dd>Yesim</dd></div>
         </dl>
         <a class="es-btn es-btn-wide" href={esimHref('cta')} target="_blank" rel="sponsored noopener" data-esim-cta>{fill('esim.ctaBtn')} ↗</a>
@@ -336,7 +337,7 @@ const jsonLd = {
       <div>
         {faqs.map((f, i) => (
           <details class="es-faq-item" open={i === 0}>
-            <summary>{f.q}</summary>
+            <summary><HeadlineText text={f.q} lang={lang} /></summary>
             <p>{f.a}</p>
           </details>
         ))}

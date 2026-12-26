@@ -1,4 +1,5 @@
 ---
+import HeadlineText from './HeadlineText.astro';
 import { getCollection } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import Flag from './Flag.astro';
@@ -177,7 +178,7 @@ const jsonLd = {
         <div>
           <nav class="exh-crumbs" aria-label={t('a11y.breadcrumb')}><a href={localizePath('/', lang)}>{t('post.home')}</a><span aria-hidden="true">·</span><span>{t('home.travelEssentials')}</span></nav>
           <p class="exh-badge">{h('badge', { n })}</p>
-          <h1 class="exh-h1">{h('h1a')}<span>{h('h1b')}</span></h1>
+          <h1 class="exh-h1"><HeadlineText text={h('h1a')} lang={lang} /><span><HeadlineText text={h('h1b')} lang={lang} /></span></h1>
           <p class="exh-dek">{h('dek')}</p>
           <div class="exh-search" data-exh-search>
             <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M11 19a8 8 0 1 0 0-16 8 8 0 0 0 0 16zM21 21l-4.3-4.3"/></svg>
@@ -226,7 +227,7 @@ const jsonLd = {
                         <small>{c.label}</small>
                         {c.tz
                           ? (<><strong data-exh-diff>—</strong><span data-exh-now>{c.multi}</span></>)
-                          : (<><strong>{c.title}</strong>{c.sub && <span>{c.sub}</span>}</>)}
+                          : (<><strong><HeadlineText text={c.title} lang={lang} /></strong>{c.sub && <span>{c.sub}</span>}</>)}
                       </span>
                     </div>
                   ))}
@@ -285,7 +286,7 @@ const jsonLd = {
         {tools.map((tl) => (
           <a class="exh-tool" href={localizePath(tl.href, lang)}>
             <small>{h('toolsKicker')}</small>
-            <strong>{tl.name}</strong>
+            <strong><HeadlineText text={tl.name} lang={lang} /></strong>
             <span>{tl.dek}</span>
           </a>
         ))}
@@ -301,7 +302,7 @@ const jsonLd = {
         <div class="exh-faq">
           {faq.map((f, i) => (
             <details open={i === 0}>
-              <summary>{f.q}<span aria-hidden="true"></span></summary>
+              <summary><HeadlineText text={f.q} lang={lang} /><span aria-hidden="true"></span></summary>
               <p>{f.a}</p>
             </details>
           ))}
