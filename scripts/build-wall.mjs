@@ -19,8 +19,7 @@ import sharp from 'sharp';
 import { upright } from './lib/upright.mjs';
 import yaml from 'js-yaml';
 import { cropWindowTop, focusKey } from './lib/head-box.mjs';
-import { imageFetch } from './lib/image-fetch.mjs';
-import { wikimediaThumb } from '../src/lib/wikimediaThumb.mjs';
+import { fetchLight } from './lib/image-fetch.mjs';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = join(__dirname, '..');
@@ -137,7 +136,7 @@ async function main() {
         // new event heroes even after 3 polite retries — two blank cards. The
         // thumb NAME stays the hash of the stored URL (wall.ts looks it up by
         // that), only the download gets smaller. Never upscales (see helper).
-        const res = await imageFetch(wikimediaThumb(url, 1280), { ua: UA, tries: 3, baseMs: 3000 });
+        const res = await fetchLight(url, 1280, { ua: UA, tries: 3, baseMs: 3000 });
         if (!res.ok) throw new Error(`HTTP ${res.status}`);
         buf = Buffer.from(await res.arrayBuffer());
       }

@@ -44,7 +44,7 @@ import { AwsClient } from 'aws4fetch';
 import yaml from 'js-yaml';
 import { politeFetch } from './lib/polite-fetch.mjs';
 import { upright } from './lib/upright.mjs';
-import { articlePhoto, wikimediaThumb } from '../src/lib/wikimediaThumb.mjs';
+import { lightFirst } from './lib/image-fetch.mjs';
 import { phonePhoto, PHONE_W } from '../src/lib/phonePhoto.mjs';
 
 const POSTS = fileURLToPath(new URL('../src/content/posts/', import.meta.url));
@@ -131,11 +131,6 @@ console.log(`${heroes.length} hero URL(s), ${bodies.length} in-body photo(s), ${
 // copy. A file narrower than that has no such rung and answers 4xx; the stored
 // url comes next. The name is a plain one: whose site this is stays out of it.
 const UA = 'photo-mirror/1.0';
-const sources = (u) => {
-  if (!/^https:\/\/upload\.wikimedia\.org\//.test(u)) return [u];
-  const rung = /\/thumb\//.test(u) ? wikimediaThumb(u, 1920) : articlePhoto(u).replace('/1280px-', '/1920px-');
-  return [...new Set([rung, u])];
-};
 
 let done = 0, skipped = 0, failed = 0;
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -148,10 +143,10 @@ const turn = async () => { const at = Math.max(Date.now(), free); free = at + 25
 async function mirror(url) {
   try {
     let res;
-    for (const from of sources(url)) {
+    for (const from of lightFirst(url, 1920)) {
       await turn();
       res = await politeFetch(from, { headers: { 'user-agent': UA }, tries: 3, baseMs: 4000, onRetry: ({ status, waitMs }) => { if (status === 429) busy++; free = Math.max(free, Date.now() + waitMs); } });
-      if (res.ok) break;
+      if (res.ok || res.status === 429) break; // throttled: the heavier file is no answer
     }
     if (!res.ok) throw new Error(`fetch ${res.status}`);
     const buf = await upright(Buffer.from(await res.arrayBuffer()));

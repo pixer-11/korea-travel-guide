@@ -14,7 +14,7 @@ import Anthropic from '@anthropic-ai/sdk';
 import './claude-meter.mjs'; // counts this file's Claude spend into the cost ledger
 import sharp from 'sharp';
 import { upright } from './upright.mjs';
-import { imageFetch } from './image-fetch.mjs';
+import { fetchLight } from './image-fetch.mjs';
 import { HEAD_BOX_ASK, HEAD_BOX_JSON, focusFromReply } from './head-box.mjs';
 import { serializeAuditStore } from './visual-audit-store.mjs';
 
@@ -101,7 +101,8 @@ async function fetchAsBase64(url) {
   // imageFetch adds the UA ladder on top of that retry: a host that answers
   // our honest name with 502 (Flickr does, ~5 times in 6) gets one more try
   // under a browser UA. Without it a good photo reads as "image unusable".
-  const res = await imageFetch(abs, { tries: 3, baseMs: 2500 });
+  // 1280px are enough for the 1024px the model is shown; the original can be 20 MB.
+  const res = await fetchLight(abs, 1280, { tries: 3, baseMs: 2500 });
   if (!res.ok) throw new Error(`image fetch ${res.status}`);
   const buf = Buffer.from(await res.arrayBuffer());
   return (await sharp(await upright(buf)).resize(1024, 1024, { fit: 'inside', withoutEnlargement: true }).jpeg({ quality: 80 }).toBuffer()).toString('base64');

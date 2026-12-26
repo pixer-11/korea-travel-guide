@@ -25,6 +25,7 @@
 //  a photo we have JUDGED).
 // ─────────────────────────────────────────────────────────────
 import { politeFetch } from './polite-fetch.mjs';
+import { articlePhoto, legalWidth, wikimediaThumb } from '../../src/lib/wikimediaThumb.mjs';
 
 export const IMAGE_UA = 'WanderAtlasBot/1.0 (https://wanderatlasguides.com)';
 
@@ -75,4 +76,34 @@ export async function imageFetch(url, opts = {}) {
   } catch {
     return res; // both rungs failed — hand back the first verdict
   }
+}
+
+/**
+ * The addresses to ask for a photo when `width` pixels are enough, the light one first.
+ *
+ * Wikimedia asks robots for thumbnails rather than originals
+ * (wikitech.wikimedia.org/wiki/Robot_policy) and throttles whoever pulls many megabytes:
+ * on 2026-12-26 the small copies of fourteen event photos failed two runs in a row with
+ * HTTP 429, because what those guides store is the original. At 1280px all fourteen came
+ * at the first try. A file narrower than the rung has none and answers 4xx, so the
+ * stored address stays, second.
+ */
+export function lightFirst(url, width = 1280) {
+  const s = String(url ?? '');
+  if (!/^https:\/\/upload\.wikimedia\.org\//.test(s)) return [s];
+  const light = /\/thumb\//.test(s) ? wikimediaThumb(s, width) : articlePhoto(s).replace('/1280px-', `/${legalWidth(width)}px-`);
+  return [...new Set([light, s])];
+}
+
+/**
+ * imageFetch from the lightest address that answers. A host that throttles or is down is
+ * not asked for the heavier file: that is what it is throttling.
+ */
+export async function fetchLight(url, width, opts) {
+  let res;
+  for (const from of lightFirst(url, width)) {
+    res = await imageFetch(from, opts);
+    if (res.ok || REFUSED.has(res.status) || res.status >= 500) return res;
+  }
+  return res;
 }

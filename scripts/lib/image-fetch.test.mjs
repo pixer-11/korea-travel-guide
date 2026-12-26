@@ -17,7 +17,8 @@
 //   node --test scripts/lib/image-fetch.test.mjs
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { imageFetch, IMAGE_UA, FALLBACK_UA } from './image-fetch.mjs';
+import { readFileSync } from 'node:fs';
+import { imageFetch, fetchLight, lightFirst, IMAGE_UA, FALLBACK_UA } from './image-fetch.mjs';
 
 /** 호출된 UA를 순서대로 기록하는 가짜 fetch. */
 function recorder(statuses) {
@@ -101,4 +102,43 @@ test('호출자가 준 헤더(Range 등)는 두 번째 시도에도 살아 있�
   assert.equal(sent.length, 2);
   assert.equal(sent[0].headers.Range, 'bytes=0-131071');
   assert.equal(sent[1].headers.Range, 'bytes=0-131071');
+});
+
+// 2026-12-26: 새 행사 사진 14장의 작은 판이 두 번 연달아 429 로 실패했다. 그 글들이
+// 저장한 주소가 원본(몇 MB)이라, 1280px 를 달라는 자리에서 원본을 통째로 받고 있었다.
+const FILE = 'https://upload.wikimedia.org/wikipedia/commons/3/36/Columbus_%28cropped%29.jpg';
+const RUNG = (w) => `https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Columbus_%28cropped%29.jpg/${w}px-Columbus_%28cropped%29.jpg`;
+
+test('가벼운 주소를 먼저, 저장된 주소를 그다음에 묻는다', () => {
+  assert.deepEqual(lightFirst(FILE, 1280), [RUNG(1280), FILE]);
+  assert.deepEqual(lightFirst(FILE, 1920), [RUNG(1920), FILE]);
+  assert.deepEqual(lightFirst(FILE, 1200), [RUNG(1280), FILE], '사다리에 없는 폭은 만들지 않는다');
+  assert.deepEqual(lightFirst(RUNG(3840), 1280), [RUNG(1280), RUNG(3840)]);
+  assert.deepEqual(lightFirst(RUNG(960), 1280), [RUNG(960)], '저장본보다 큰 것은 달라고 하지 않는다');
+  assert.deepEqual(lightFirst('https://fastly.4sqi.net/img/general/original/a.jpg', 1280), ['https://fastly.4sqi.net/img/general/original/a.jpg']);
+  assert.deepEqual(lightFirst('https://wanderatlasguides.com/og/a.webp', 1280), ['https://wanderatlasguides.com/og/a.webp']);
+});
+
+test('폭이 모자란 파일은 400 을 받고 저장된 주소로 간다', async () => {
+  const { impl, sent } = recorder([400, 200]);
+  assert.equal((await fetchLight(FILE, 1280, opts(impl))).status, 200);
+  assert.deepEqual(sent.map((s) => s.url), [RUNG(1280), FILE]);
+});
+
+test('막힌 곳에 더 무거운 파일을 달라고 하지 않는다', async () => {
+  const { impl, sent } = recorder([429, 429, 200]);
+  assert.equal((await fetchLight(FILE, 1280, opts(impl))).status, 429);
+  assert.deepEqual([...new Set(sent.map((s) => s.url))], [RUNG(1280)]);
+});
+
+test('한 번에 받으면 두 번째 주소는 부르지 않는다', async () => {
+  const { impl, sent } = recorder([200]);
+  await fetchLight(FILE, 1280, opts(impl));
+  assert.equal(sent.length, 1);
+});
+
+test('큰 사진을 줄여 쓰는 세 자리는 가벼운 주소부터 묻는다', () => {
+  for (const [file, call] of [['../build-wall.mjs', 'fetchLight(url, 1280'], ['./vision-check.mjs', 'fetchLight(abs, 1280'], ['../mirror-og-images.mjs', 'lightFirst(url, 1920)']]) {
+    assert.ok(readFileSync(new URL(file, import.meta.url), 'utf8').includes(call), file);
+  }
 });
