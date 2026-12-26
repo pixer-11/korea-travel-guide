@@ -37,7 +37,31 @@ export function cleanVenueName(name) {
     .replace(/\s*[|/·–—,;-]+\s*$/g, '')
     .replace(/^\s*[|/·–—,;-]+\s*/g, '')
     .trim();
+  // A name wholly in quotation marks. The local word that said what it is fell away
+  // with its alphabet: "Музей "Ertis"" went live as «"Ertis": Pavlodar Travel Guide»
+  // (2026-12-26). The marks go, and the word comes back in English.
+  const quoted = s.match(/^["'\u00ab\u00bb]+\s*([^"\u00ab\u00bb]*[^"'\u00ab\u00bb\s])\s*["'\u00ab\u00bb]+$/);
+  if (quoted) s = `${quoted[1]}${kindOfPlace(String(name), quoted[1])}`;
   return s;
+}
+
+// What the Russian or Kazakh word beside the name calls the place. The cathedral
+// stands before the café: "кафедральный собор" holds both words.
+const KINDS = [
+  [/музе|мұражай/iu, 'Museum'],
+  [/мечет|мешіт/iu, 'Mosque'],
+  [/собор/iu, 'Cathedral'],
+  [/церков|храм/iu, 'Church'],
+  [/театр/iu, 'Theatre'],
+  [/галере/iu, 'Gallery'],
+  [/парк|саябақ/iu, 'Park'],
+  [/рынок|базар/iu, 'Market'],
+  [/ресторан|мейрамхана/iu, 'Restaurant'],
+  [/кафе|кофейн/iu, 'Cafe'],
+];
+function kindOfPlace(name, latin) {
+  const kind = KINDS.find(([re]) => re.test(name))?.[1];
+  return kind && !new RegExp(`\\b${kind}\\b`, 'i').test(latin) ? ` ${kind}` : '';
 }
 
 /**

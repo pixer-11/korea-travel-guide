@@ -477,16 +477,36 @@ export function declaredRegionInAddress(address, declared, current, { country = 
  * The live corpus on that day: the farthest guide from its own region's centre
  * was 206 km (the San Ignacio ruins under Puerto Iguazú, a known long day
  * trip), then 149 km; the default leaves room above that.
+ *
+ * Under that line a second question: is another city of the site far nearer?
+ * "Museum in Charyn" came back with the car museum in Konaev, 183 km from the
+ * canyon's guides and 73 km from Almaty's. 183 is under 300, no guide stands
+ * within 3 km of it, and its address names a town the site has no page for, so
+ * nothing objected: "Retro Museum: Charyn Travel Guide" went live (2026-12-26).
+ * Beyond `nearerKm`, with another region (at least `minPeers` guides) at least
+ * `nearerRatio` times nearer and the searched one missing from the address, the
+ * candidate is dropped. Of the 4,578 live guides that rule names this one only.
+ *
  * Catch-all labels (a city over its districts, the country's own name) are
  * not judged. Needs at least one live guide in the region.
  * @returns {number|null} the distance in km, or null when it is not too far
  */
-export function farFromRegion(cand, { country, region }, committed, { maxKm = 300 } = {}) {
+export function farFromRegion(cand, { country, region }, committed, { maxKm = 300, nearerKm = 60, nearerRatio = 2, minPeers = DEFAULTS.minPeers } = {}) {
   if (!country || !region || !hasCoords(cand)) return null;
   const live = committed.filter((p) => p.country === country && !p.draft && p.region);
   if ((catchAllRegions(live).get(country) ?? new Set([country])).has(region)) return null;
   const centre = regionCentre(live.filter((p) => p.region === region));
   if (!centre) return null;
   const km = haversineKm(cand.lat, cand.lng, centre.lat, centre.lng);
-  return km > maxKm ? km : null;
+  if (km > maxKm) return km;
+  // One guide has no middle to measure from: the lone "Shakhrisabz" guide stood in a
+  // national park 149 km off, and would have thrown out the town's own palace.
+  if (km > nearerKm && centre.n >= 2 && !mentions(cand.address, region)) {
+    for (const r of new Set(live.map((p) => p.region))) {
+      if (r === region) continue;
+      const c = regionCentre(live.filter((p) => p.region === r));
+      if (c && c.n >= minPeers && haversineKm(cand.lat, cand.lng, c.lat, c.lng) * nearerRatio <= km) return km;
+    }
+  }
+  return null;
 }

@@ -24,8 +24,20 @@
 // Abbreviations that ALWAYS have something following them — a street name, a
 // mountain, a number, a person. A dot here is never the end of a sentence.
 // Bare initials ("J. M. Barrie", "R.E. Martadinata") behave the same way.
-const ALWAYS_MEDIAL =
-  /(?:^|[\s(\[«"'—–-])(?:[A-Za-z]|Pl|Pza|Plz|Ste|Sta|Sto|Ave|Blvd|Bd|Rte|Hwy|Apt|Bldg|Rm|Fl|Dr|Prof|Mr|Mrs|Ms|Sra|Mt|Mte|Nr|No|Nos|Núm|Jl|Jln|Soi|vs|approx|e\.g|i\.e|cf|ca)\.$/;
+//
+// The list held no street word of Kazakhstan's or Mexico's: "…in Semey,
+// Kazakhstan, sits at ул. 4.6★ (378 reviews)" (ул. Достоевского 118) and
+// "restaurant at Av. 10 Ote. 4.1★" (10 Oriente, number 2) were live until
+// 2026-12-26. The words added that day are the ones the site's own addresses
+// use IN FRONT of a name or a number, counted over all 4,918 guides; "Cd.",
+// "Sk." and "Str." come after the name, like "St.", and may end a sentence.
+const ALWAYS_MEDIAL = new RegExp(
+  '(?:^|[\\s(\\[«"\'—–-])(?:[A-Za-zĐđ]' +
+  '|Pl|Pza|Plz|Ste|Sta|Sto|Ave|Blvd|Bd|Rte|Hwy|Apt|Bldg|Rm|Fl|Dr|Prof|Mr|Mrs|Ms|Sra|Mt|Mte|Nr|No|Nos|Núm|Jl|Jln|Soi|vs|approx|e\\.g|i\\.e|cf|ca' +
+  '|Av|Avda|Boul|Chem|Cdad|Ctra|Estr|Gral|Kab|Kec|Pg|Pje|Ote|Pte|Nte' +
+  // Russian and Kazakh: street, avenue, square, lane, boulevard, embankment,
+  // "named after", district — and any single Cyrillic letter (г., д., ш.).
+  '|[\\u0400-\\u04FF]|ул|пр|просп|пл|пер|бул|наб|им|мкр|мкрн|обл|көш|даң)\\.$');
 
 // `St.` is both "Saint" (always medial: "framed by St. Louis Cathedral") and
 // "Street" (a legitimate sentence end: "201 E Randolph St."). The word before

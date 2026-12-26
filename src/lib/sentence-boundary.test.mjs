@@ -97,3 +97,22 @@ test('mid-text, a label letter stays medial so a clipper never cuts a name (Code
   assert.equal(isSentenceEnd(s, s.indexOf('B.') + 1), false);
   assert.equal(lastSentenceEnd(s.slice(0, 30)), -1);
 });
+
+// 2026-12-26: six live descriptions stopped at a street word the list did not know
+// ("…sits at ул. 4.6★", "…bookshop at Av. 4.8★", "…on Av.").
+test('a street word in front of its name never ends a sentence, in any of the languages the addresses use', () => {
+  for (const s of ['The museum in Semey, Kazakhstan, sits at ул.', 'A 1919 theatre turned bookshop at Av.', 'A Mexican restaurant at Av. 10 Ote.',
+    'It is on the Ctra.', 'The market is on Đ.', 'The office is at Gral.', 'It stands on просп.', 'Meet at пл.', 'The mosque is on көш.', 'The café is at д.']) {
+    assert.equal(endsInAbbreviation(s), true, s);
+  }
+  const s = 'Dostoevsky House Museum sits at ул. Достоевского 118. It opens at ten.';
+  assert.equal(isSentenceEnd(s, s.indexOf('ул.') + 2), false);
+  assert.equal(isSentenceEnd(s, s.indexOf('118.') + 3), true);
+});
+
+test('the words that come after a name still end a sentence', () => {
+  for (const s of ['The show stars Jimmy Carr.', 'It is on Istiklal Cd.', 'The bar is on Torstr.', 'The café is in Almaty.',
+    'Музей стоит на берегу.', 'They play in the Prom.', 'It is a five-minute walk to the Pavilion.', 'The gate is by the canal.']) {
+    assert.equal(endsInAbbreviation(s), false, s);
+  }
+});

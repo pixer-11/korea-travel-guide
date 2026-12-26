@@ -1421,6 +1421,11 @@ async function buildLivePost(target) {
     busiestWeekend: span(inOpen(bz.weekendBusy)),
   };
 
+  // What the photo gate saw. "Retro Museum" was written, translated and published
+  // without one word about the sixty cars in it, while the gate had just noted "Retro
+  // car museum interior with vintage vehicles on display" (2026-12-26).
+  const leadPhoto = LAST_HERO_VERDICT?.reason && LAST_HERO_VERDICT.reason !== 'approved' ? LAST_HERO_VERDICT.reason : null;
+
   const facts = {
     name: place.name,
     address: place.address,
@@ -1439,6 +1444,7 @@ async function buildLivePost(target) {
     // model had no way to know.
     ...(place.openingHours?.length && { openingHours: place.openingHours }),
     ...(localSignals && { localSignals }),
+    ...(leadPhoto && { leadPhoto }),
     ...(crowdFacts && Object.values(crowdFacts).some(Boolean) && { crowdData: crowdFacts }),
   };
 

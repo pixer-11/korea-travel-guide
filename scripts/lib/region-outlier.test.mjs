@@ -503,3 +503,34 @@ test('a city label still holds its own districts, whatever the address calls the
   ];
   assert.deepEqual(findRegionOutliers(uae), []);
 });
+
+// 2026-12-26: "museum in Charyn" 을 찾으니 코나예프의 자동차 박물관이 왔다. 협곡 글들에서 183 km,
+// 알마티 글들에서 73 km. 300 km 안이고, 3 km 안에 다른 글도 없고, 주소의 도시는 우리에게 없는 곳이라
+// 아무도 말리지 않아 「Retro Museum: Charyn Travel Guide」 가 라이브였다.
+const KZ = [
+  { file: 'charyn-0.md', country: 'Kazakhstan', region: 'Charyn', lat: 43.3515, lng: 79.0803, address: 'Charyn Canyon, Kazakhstan' },
+  { file: 'charyn-1.md', country: 'Kazakhstan', region: 'Charyn', lat: 43.5369, lng: 79.4637, address: 'GFP7+QF9, Chundzha, Kazakhstan' },
+  ...[[43.2389, 76.9549], [43.2567, 76.9286], [43.2282, 76.9441], [43.2331, 76.9763]].map(([lat, lng], i) => ({ file: `almaty-${i}.md`, country: 'Kazakhstan', region: 'Almaty', lat, lng, address: `Dostyk Ave ${i}, Almaty, Kazakhstan` })),
+  { file: 'saty-0.md', country: 'Kazakhstan', region: 'Saty', lat: 42.9846, lng: 78.4656, address: 'Saty, Kazakhstan' },
+];
+
+test('farFromRegion: 다른 도시가 두 배 넘게 가까우면 300 km 안이라도 쓰지 않는다 (샤린/코나예프 12-26)', async () => {
+  const { farFromRegion } = await import('./region-outlier.mjs');
+  const at = (region, lat, lng, address = '') => farFromRegion({ lat, lng, address }, { country: 'Kazakhstan', region }, KZ);
+  const km = at('Charyn', 43.88175, 77.0625, 'Industrialnaya St 16/5, Konaev, Kazakhstan');
+  assert.ok(km > 150 && km < 200, `코나예프 박물관은 걸린다 (${km})`);
+  // 같은 박물관을 알마티 근교로 쓰는 것은 괜찮다
+  assert.equal(at('Almaty', 43.88175, 77.0625, 'Industrialnaya St 16/5, Konaev, Kazakhstan'), null);
+});
+
+test('farFromRegion 역방향: 당일치기 거리, 자기 도시를 말하는 주소, 글이 한 편뿐인 도시는 막지 않는다', async () => {
+  const { farFromRegion } = await import('./region-outlier.mjs');
+  const at = (region, lat, lng, address = '', posts = KZ) => farFromRegion({ lat, lng, address }, { country: 'Kazakhstan', region }, posts);
+  assert.equal(at('Charyn', 43.5, 79.2), null, '협곡 근처');
+  assert.equal(at('Charyn', 43.6, 77.9, 'Road to Charyn, Kazakhstan'), null, '주소가 그 도시를 부른다');
+  assert.equal(at('Saty', 43.3515, 79.0803), null, '글 한 편으로는 가운데를 재지 못한다');
+  // 가까운 쪽 도시의 글이 두 편뿐이면 그 도시도 기준이 못 된다
+  assert.equal(at('Charyn', 43.88175, 77.0625, '', KZ.filter((p) => !/almaty-[23]/.test(p.file))), null);
+  // 300 km 규칙은 그대로
+  assert.ok(at('Almaty', 51.12, 71.43) > 900);
+});

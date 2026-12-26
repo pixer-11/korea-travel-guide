@@ -76,3 +76,21 @@ test('아포스트로피가 빠진 제목을 찾고, 멀쩡한 제목은 건드�
   assert.equal(lostApostrophe('Hai s Restaurant: Where to Eat in Ho Chi Minh City'), 'Hai s');
   for (const [t, n] of [["The Devil's Roast: Glasgow Travel Guide", 'The Devil\u2019s Roast'], ['Tokyo Tower: Travel Guide', 'Tokyo Tower'], ['Plan S Gallery: Seoul Travel Guide', 'Plan S Gallery'], ['Vitamin D Bar: Lima Travel Guide', 'Vitamin D Bar'], ["Tecate Pa'l Norte 2027: Dates, Tickets & Venue", 'OCESA'], ['St Peter and Paul: Vilnius Travel Guide', 'St. Peter\u2019s and Paul\u2019s']]) assert.equal(lostApostrophe(t, n), '', t);
 });
+
+// 2026-12-26: 러시아어 이름 「Музей "Ertis"」가 라틴 글자만 남아 «"Ertis": Pavlodar Travel Guide» 로 라이브였다.
+test('통째로 따옴표에 든 이름은 따옴표를 벗고, 옆의 현지 낱말이 말한 종류를 영어로 되돌린다', () => {
+  const at = { region: 'Pavlodar', category: 'attraction' };
+  assert.equal(makeTitle('Музей "Ertis"', at), 'Ertis Museum: Pavlodar Travel Guide');
+  assert.equal(cleanVenueName('Музей «Ertis»'), 'Ertis Museum');
+  assert.equal(cleanVenueName('Мұражайы "Abai"'), 'Abai Museum');
+  assert.equal(cleanVenueName('Кафе "Nomad"'), 'Nomad Cafe');
+  assert.equal(cleanVenueName('Кафедральный собор "Voznesensky"'), 'Voznesensky Cathedral');
+  assert.equal(cleanVenueName('"Trophy" Restaurant мейрамхана'), '"Trophy" Restaurant');
+  // 이미 종류를 말하면 두 번 붙이지 않는다
+  assert.equal(cleanVenueName('Музей "Ertis Museum"'), 'Ertis Museum');
+  // 반대 방향: 이름 일부만 따옴표에 든 것, 따옴표가 없는 것은 그대로
+  assert.equal(cleanVenueName('Cake "Bumer"'), 'Cake "Bumer"');
+  assert.equal(cleanVenueName('Музей Ertis'), 'Ertis');
+  assert.equal(cleanVenueName("Harry's Bar"), "Harry's Bar");
+  assert.equal(cleanVenueName('"Nova"'), 'Nova');
+});
