@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hong-kong-montana
-srcHash: 'af358cd89410'
+srcHash: '5813beca15d6'
 title: 'Montana: guía de viaje de Hong Kong'
 description: Montana es una coctelería de dos plantas en el 108 de Hollywood Road, en Hong Kong, de los responsables de Bar Leone y del Sips de Barcelona. Qué beber, a qué hora abre y cómo entrar sin reserva.
 quickAnswer: Montana es una coctelería de dos plantas en el 108 de Hollywood Road, entre Central y Sheung Wan, donde los viejos cócteles cubanos se juntan con el Miami de los años setenta. La abrieron en verano de 2025 Lorenzo Antinori, de Bar Leone, y Simone Caporale, del Sips de Barcelona, y quedó en el puesto 36 de The World's 50 Best Bars de 2026. Abre a las 18:00 de martes a jueves y a las 17:00 de viernes a domingo, y cierra los lunes. Se puede reservar mesa por internet para primera hora de la noche. A partir de las 20:00 se entra solo por orden de llegada.
@@ -20,7 +20,7 @@ faq:
 
 Montana no tiene nada que ver con el estado norteamericano ni con el Tony Montana de *Scarface*. Se llama así por el Montana Daiquiri, un cóctel casi olvidado que aparece en el manual del Club de Cantineros, el gremio de bármanes de la vieja Habana. Pida uno para empezar: es un daiquiri con un poco de marrasquino y un toque de aguardiente de frambuesa por encima, según la receta de los años treinta.
 
-El bar es de dos italianos que se conocieron trabajando en hoteles de Londres. Lorenzo Antinori lleva Bar Leone, elegido dos veces mejor bar del mundo. Simone Caporale lleva Sips, en Barcelona, que también ha tenido ese título. Montana quedó en el puesto 36 de la lista mundial de 2026 y en el 47 de la asiática.
+Detrás del bar hay dos bármanes italianos. Lorenzo Antinori lleva Bar Leone, elegido dos veces mejor bar del mundo. Simone Caporale lleva Sips, en Barcelona, que también ha tenido ese título. Montana quedó en el puesto 36 de la lista mundial de 2026 y en el 47 de la asiática.
 
 ## El local y la música
 

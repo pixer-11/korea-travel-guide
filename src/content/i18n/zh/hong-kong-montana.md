@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: hong-kong-montana
-srcHash: 'af358cd89410'
+srcHash: '5813beca15d6'
 title: 蒙大拿（Montana）：香港旅行指南
 description: 蒙大拿（Montana）是香港荷李活道108号的一家两层鸡尾酒吧，由Bar Leone和巴塞罗那Sips的两位主理人开设。喝什么、几点开门、没有预订怎么进，这里都写清楚了。
 quickAnswer: 蒙大拿（Montana）是荷李活道108号的一家两层鸡尾酒吧，位于中环和上环之间，把老古巴的鸡尾酒和20世纪70年代的迈阿密氛围合在一起。Bar Leone的Lorenzo Antinori和巴塞罗那Sips的Simone Caporale在2025年夏天开了它，2026年排在“世界50最佳酒吧”第36位。周二至周四傍晚6点开门，周五至周日下午5点开门，周一休息。傍晚早段的位子可以网上预订，晚上8点以后只按先来后到入座。
@@ -20,7 +20,7 @@ faq:
 
 这个名字和美国的蒙大拿州没有关系，也不是电影《疤面煞星》里的托尼·蒙大拿。它来自“蒙大拿得其利”（Montana Daiquiri），一款几乎被遗忘的鸡尾酒，记载在老哈瓦那调酒师公会Club de Cantineros的手册里。第一杯就点它：得其利加一点黑樱桃利口酒，上面浮一层覆盆子白兰地，按30年代的配方调制。
 
-开店的是两位意大利调酒师，当年在伦敦的酒店工作时认识。Lorenzo Antinori经营Bar Leone，那家店两度获选世界最佳酒吧；Simone Caporale经营巴塞罗那的Sips，也拿过同样的头衔。蒙大拿自己在2026年排世界第36位、亚洲第47位。
+开店的是两位意大利调酒师。Lorenzo Antinori经营Bar Leone，那家店两度获选世界最佳酒吧；Simone Caporale经营巴塞罗那的Sips，也拿过同样的头衔。蒙大拿自己在2026年排世界第36位、亚洲第47位。
 
 ## 空间和音乐
 

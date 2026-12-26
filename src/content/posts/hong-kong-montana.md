@@ -29,12 +29,12 @@ heroImage:
   focus:
     x: 40
     'y': 45
-updatedDate: '2026-12-25'
+updatedDate: '2026-12-26'
 ---
 
 Montana has nothing to do with the American state, or with Tony Montana from *Scarface*. It's named after the Montana Daiquiri, a half-forgotten drink from the handbook of the Club de Cantineros, the bartenders' guild of old Havana. Order one first. It's a daiquiri with a little maraschino and a float of raspberry eau-de-vie, made from the 1930s recipe.
 
-The bar comes from two Italians who met while working in London hotels. Lorenzo Antinori runs Bar Leone, which has twice been named the world's best bar. Simone Caporale runs Sips in Barcelona, which has held the same title. Montana itself came 36th on the 2026 list and 47th in Asia.
+The bar comes from two Italian bartenders. Lorenzo Antinori runs Bar Leone, which has twice been named the world's best bar. Simone Caporale runs Sips in Barcelona, which has held the same title. Montana itself came 36th on the 2026 list and 47th in Asia.
 
 ## The room and the music
 
