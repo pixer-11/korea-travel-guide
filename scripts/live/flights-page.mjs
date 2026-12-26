@@ -59,7 +59,10 @@ for (const lang of Object.keys(ORIGIN)) {
   for (const m of main.matchAll(/href="(\/[^"#]*)"/g)) hrefs.add(m[1]);
 }
 const dead = [];
-for (const h of hrefs) { const r = await fetch(BASE + h, { redirect: 'manual' }); if (r.status !== 200) dead.push(`${r.status} ${h}`); }
+const queue = [...hrefs];
+await Promise.all(Array.from({ length: 8 }, async () => { // one by one, 1,512 links took five minutes
+  for (let h = queue.pop(); h; h = queue.pop()) { const r = await fetch(BASE + h, { redirect: 'manual' }); await r.arrayBuffer(); if (r.status !== 200) dead.push(`${r.status} ${h}`); }
+}));
 check(hrefs.size > 40 && dead.length === 0, `${hrefs.size} page links, ${dead.length} not 200 ${dead.slice(0, 5).join(', ')}`);
 
 // A chip loads that destination into the widget and opens only its year.

@@ -28,7 +28,8 @@ on:
         default: ''
 
 concurrency:
-  group: live-checks
+  # One full run at a time; runs of a few checks ("only") may go side by side.
+  group: live-checks${{ inputs.only && format('-{0}', inputs.only) || '' }}
   cancel-in-progress: false
 
 jobs:
