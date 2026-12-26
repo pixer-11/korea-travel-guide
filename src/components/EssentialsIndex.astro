@@ -495,7 +495,8 @@ const jsonLd = {
   /* Topics */
   .exh-topics { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
   .exh-topic { display: flex; flex-direction: column; gap: .6rem; padding: 1.4rem 1.4rem 1.5rem; border-radius: 26px; background: var(--x-card); border: 1px solid var(--line-soft); color: var(--ink); text-decoration: none; transition: transform .15s ease; }
-  .exh-topic:hover { transform: translateY(-3px); }
+  .exh-topic:hover { border-color: var(--line-field); }
+  .exh-topic:hover strong { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.16em; }
   .exh-topic-top { display: flex; justify-content: space-between; align-items: flex-start; color: var(--muted); }
   .exh-topic-ico { display: grid; place-items: center; width: 2.8rem; height: 2.8rem; border-radius: 50%; background: var(--x-sand); color: var(--x-brown); }
   .exh-topic strong { font-family: var(--font-display); font-size: 1.35rem; }

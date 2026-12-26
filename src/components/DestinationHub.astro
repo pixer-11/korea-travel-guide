@@ -553,7 +553,7 @@ const metaDesc = blurb ? clip(blurb) : countryLabel;
   .dh-mo.is-best b { color: #4f7f3a; font-weight: 800; }
   /* 700, not 800: Windows turns Arial 800 into Arial Black, which is as wide as the fonts this avoids. */
   .dh-mo.is-best b:lang(ja), .dh-mo.is-best b:lang(zh) { font-weight: 700; }
-  .dh-cell:hover { transform: translateY(-3px); border-color: var(--tone); box-shadow: var(--shadow-lg, var(--shadow-md)); }
+  .dh-cell:hover { border-color: var(--tone); }
   .dh-cell-label { display: flex; align-items: center; gap: 0.35rem; font-size: 0.8125rem; font-weight: 700; letter-spacing: 0.03em; color: var(--muted); }
   .dh-cell-label :global(.emoji) { width: 16px; height: 16px; }
   .dh-cell-value { font-family: var(--font-display); font-size: 1.35rem; line-height: 1.2; color: var(--ink); overflow-wrap: anywhere; }
@@ -567,7 +567,7 @@ const metaDesc = blurb ? clip(blurb) : countryLabel;
   /* ── Where to go ── */
   .dh-top-cities { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr)); gap: 0.9rem; }
   .dh-city { --tone: var(--accent); --tone-text: var(--accent-text); display: flex; flex-direction: column; gap: 0.15rem; min-width: 0; padding: 1.2rem 1.3rem 1.3rem; border-radius: var(--r-lg); border: 1px solid color-mix(in srgb, var(--tone) 30%, var(--line)); background: color-mix(in srgb, var(--tone) 12%, var(--surface)); color: var(--ink); text-decoration: none; transition: transform .15s ease, box-shadow .15s ease; }
-  .dh-city:hover { transform: translateY(-3px); box-shadow: var(--shadow-md); }
+  .dh-city:hover { border-color: var(--line-field); }
   /* With a photo: the picture fills the card, a dark gradient keeps the text
      readable, and the tone survives as the count colour's highlight. */
   .dh-city { position: relative; overflow: hidden; isolation: isolate; }
@@ -588,7 +588,7 @@ const metaDesc = blurb ? clip(blurb) : countryLabel;
   /* More cities: small photo cards in the same family as the big ones. */
   .dh-minis { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(190px, 100%), 1fr)); gap: 0.6rem; }
   .dh-mini { display: flex; align-items: center; gap: 0.7rem; padding: 0.45rem 0.8rem 0.45rem 0.45rem; border: 1px solid var(--line); border-radius: var(--r-md); background: var(--surface); color: var(--ink); text-decoration: none; transition: transform .15s ease, border-color .15s ease, box-shadow .15s ease; }
-  .dh-mini:hover { transform: translateY(-2px); border-color: var(--accent); box-shadow: var(--shadow-md); }
+  .dh-mini:hover { border-color: var(--accent); }
   .dh-mini-img { flex: none; width: 52px; height: 52px; border-radius: calc(var(--r-md) - 4px); object-fit: cover; background: var(--surface-2); }
   .dh-mini-img--none { display: grid; place-items: center; font-family: var(--font-display); font-weight: 700; font-size: 1.3rem; color: var(--accent-text); background: var(--accent-soft); }
   .dh-mini-text { display: flex; flex-direction: column; min-width: 0; }
@@ -649,7 +649,7 @@ const metaDesc = blurb ? clip(blurb) : countryLabel;
   /* ── Latest guides ── */
   .dh-latest { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(280px, 100%), 1fr)); gap: 0.7rem; }
   .dh-guide { display: flex; align-items: center; gap: 0.85rem; height: 100%; padding: 0.7rem; background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-md); color: var(--ink); text-decoration: none; transition: transform .15s ease, border-color .15s ease; }
-  .dh-guide:hover { transform: translateY(-2px); border-color: var(--accent); }
+  .dh-guide:hover { border-color: var(--accent); }
   .dh-guide-thumb { flex: none; width: 72px; height: 72px; object-fit: cover; border-radius: var(--r-sm); background: var(--surface-2); }
   .dh-guide-body { display: flex; flex-direction: column; gap: 0.15rem; min-width: 0; }
   .dh-guide-meta { font-size: 0.8125rem; font-weight: 700; color: var(--muted); }

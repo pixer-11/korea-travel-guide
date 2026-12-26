@@ -639,7 +639,7 @@ const cityTone = ['tone-green', 'tone-brown', 'tone-sand'];
   .ess-summary.n2 { grid-template-columns: repeat(2, 1fr); }
   .ess-summary.n1 { grid-template-columns: minmax(0, 1fr); }
   .ess-sum { display: flex; flex-direction: column; gap: 0.35rem; padding: 1.3rem 1.3rem 1.4rem; border-radius: 24px; background: var(--ess-card); color: var(--ink); text-decoration: none; box-shadow: var(--shadow-sm); transition: transform 0.15s; }
-  .ess-sum:hover { transform: translateY(-2px); }
+  .ess-sum:hover strong { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.16em; }
   .ess-sum.lead { background: var(--ess-forest); color: var(--ess-on-dark); }
   .ess-ico { width: 2.6rem; height: 2.6rem; border-radius: 50%; display: grid; place-items: center; background: var(--ess-sand); margin-bottom: 0.9rem; }
   .ess-sum.lead .ess-ico { background: rgba(255, 255, 255, 0.14); }

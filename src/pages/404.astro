@@ -4,44 +4,90 @@
 // 0-byte body. The status code was right and the visitor saw a blank white
 // screen with no header, no search, no way anywhere.
 //
-// One page serves every locale (Cloudflare serves a single 404.html), so it
-// offers its links in all five languages rather than guessing the reader's.
+// One page serves every locale (Cloudflare serves a single 404.html), so all five
+// languages are written here. The address says which one the reader came in
+// (/ko/…): that one is shown, and the search box above it is pointed at that
+// language's index (2026-12-26; until then a Korean reader got an English page
+// with Korean on its fifth line). Without the script all five are listed.
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { SITE } from '../siteConfig';
+import { useTranslations, localizePath } from '../i18n/utils';
 
-const langs = [
-  { code: '', label: 'English', dest: 'Destinations', ev: 'Events', cta: 'Back to the homepage', search: 'Or search the atlas from the homepage.' },
-  { code: 'ko', label: '한국어', dest: '여행지', ev: '이벤트', cta: '홈으로 돌아가기', search: '홈 화면에서 검색해 보세요.' },
-  { code: 'ja', label: '日本語', dest: '旅行先', ev: 'イベント', cta: 'ホームへ戻る', search: 'ホームの検索もご利用ください。' },
-  { code: 'es', label: 'Español', dest: 'Destinos', ev: 'Eventos', cta: 'Volver a la página principal', search: 'O usa el buscador de la página principal.' },
-  { code: 'zh', label: '中文', dest: '目的地', ev: '活动', cta: '返回首页', search: '也可以在首页使用搜索。' },
-];
+const TEXT = {
+  en: ["This road isn't on our map.", 'The address may have changed, or the guide has been taken down. Search above, or start from one of these.', 'Homepage'],
+  ko: ['이 길은 저희 지도에 없습니다.', '주소가 바뀌었거나 내려간 가이드일 수 있습니다. 위에서 검색하거나, 아래에서 시작해 보세요.', '홈'],
+  ja: ['この道は地図にありません。', 'アドレスが変わったか、公開を終えたガイドかもしれません。上で検索するか、下のページからどうぞ。', 'ホーム'],
+  es: ['Este camino no está en nuestro mapa.', 'Puede que la dirección haya cambiado o que la guía ya no esté publicada. Busca arriba o empieza por aquí.', 'Inicio'],
+  zh: ['这条路不在我们的地图上。', '地址可能已经更改，或者这篇指南已经下架。请在上方搜索，或从下面的页面开始。', '首页'],
+} as const;
+const langs = (['en', 'ko', 'ja', 'es', 'zh'] as const).map((code) => {
+  const t = useTranslations(code);
+  const [title, dek, home] = TEXT[code];
+  return {
+    code, title, dek,
+    Tag: (code === 'en' ? 'h1' : 'h2') as 'h1' | 'h2', // one h1 to a document; the script below lifts the reader's own
+    links: [['/', home], ['/destinations', t('nav.destinations')], ['/itinerary', t('nav.itineraries')], ['/events', t('nav.events')]].map(([to, label]) => ({ href: localizePath(to, code), label })),
+    search: {
+      index: code === 'en' ? '/search.json' : `/${code}/search.json`, placeholder: t('home.searchPlaceholder'),
+      labels: { Country: t('search.kind.Country'), City: t('search.kind.City'), Itinerary: t('search.kind.Itinerary'), Event: t('search.kind.Event'), Guide: t('search.kind.Guide'), ended: t('search.ended'), empty: t('search.empty') },
+    },
+  };
+});
 ---
 
 <BaseLayout title={`Page not found · ${SITE.name}`} description="This page does not exist." noindex={true}>
-  <section class="nf">
-    <h1>404</h1>
-    <p class="nf-sub">This page doesn't exist, but the rest of the atlas does.</p>
-    <ul class="nf-langs">
-      {langs.map((l) => (
-        <li>
-          <a href={l.code ? `/${l.code}/` : '/'}>{l.label}: {l.cta} →</a>
-          <span class="nf-more"><a href={`${l.code ? `/${l.code}` : ''}/destinations/`}>{l.dest}</a><a href={`${l.code ? `/${l.code}` : ''}/events/`}>{l.ev}</a></span>
-          <span class="nf-hint">{l.search}</span>
-        </li>
-      ))}
-    </ul>
+  <section class="nf" data-nf>
+    {/* The route the site draws everywhere, and the pin standing beside it. */}
+    <svg class="nf-road" viewBox="0 0 360 150" aria-hidden="true">
+      <path class="way" d="M6 118C48 96 74 128 112 108S170 60 206 74S262 118 300 96S342 62 356 66" />
+      <circle cx="6" cy="118" r="5" /><circle cx="112" cy="108" r="5" /><circle cx="206" cy="74" r="5" /><circle cx="300" cy="96" r="5" />
+      <g class="lost"><ellipse cx="247" cy="47" rx="13" ry="3.4" /><path d="M247 47C233 30 228 24 228 14A19 19 0 0 1 266 14C266 24 261 30 247 47Z" /><circle class="eye" cx="247" cy="14" r="7" /></g>
+    </svg>
+    {langs.map((l) => (
+      <div class="nf-one" lang={l.code} data-search={JSON.stringify(l.search)}>
+        <l.Tag class="nf-t">{l.title}</l.Tag>
+        <p class="nf-dek">{l.dek}</p>
+        <p class="nf-links">{l.links.map((x) => <a href={x.href}>{x.label}</a>)}</p>
+      </div>
+    ))}
   </section>
 </BaseLayout>
 
+<script is:inline>
+  // Runs before the search box's own (deferred) script, which reads data-index once.
+  (() => {
+    const root = document.querySelector('[data-nf]');
+    const lang = /^\/(ko|ja|es|zh)(\/|$)/.exec(location.pathname)?.[1] ?? 'en';
+    const mine = root?.querySelector(`.nf-one[lang="${lang}"]`);
+    if (!mine) return;
+    root.classList.add('is-one');
+    mine.classList.add('is-mine');
+    mine.querySelector('.nf-t').setAttribute('aria-level', '1');
+    const { index, placeholder, labels } = JSON.parse(mine.dataset.search);
+    document.querySelectorAll('[data-site-search]').forEach((box) => {
+      box.dataset.index = index;
+      box.dataset.labels = JSON.stringify(labels);
+      box.querySelector('input').placeholder = placeholder;
+    });
+  })();
+</script>
+
 <style>
-  .nf { max-width: 560px; margin: 0 auto; padding: 4rem 1.5rem 6rem; }
-  .nf h1 { font-size: 5rem; margin: 0; color: var(--accent); }
-  .nf-sub { font-size: 1.15rem; color: var(--muted); margin: 0 0 2rem; }
-  .nf-langs { list-style: none; padding: 0; margin: 0; display: grid; gap: 1rem; }
-  .nf-langs a { font-weight: 600; color: var(--accent); text-decoration: none; }
-  .nf-langs a:hover { text-decoration: underline; }
-  .nf-more { display: flex; gap: 1.1rem; margin-top: 0.25rem; }
-  .nf-langs .nf-more a { display: inline-flex; align-items: center; min-height: 32px; font-weight: 500; color: var(--ink-soft); text-decoration: underline; text-underline-offset: 3px; }
-  .nf-hint { display: block; color: var(--muted); font-size: 0.85rem; margin-top: 0.15rem; }
+  .nf { max-width: 620px; margin: 0 auto; padding: 3rem 1.5rem 6rem; }
+  .nf-road { display: block; width: min(360px, 100%); height: auto; margin: 0 0 1.4rem; overflow: visible; }
+  .nf-road .way { fill: none; stroke: var(--line-field); stroke-width: 2; stroke-dasharray: 6 7; stroke-linecap: round; }
+  .nf-road circle { fill: var(--bg); stroke: var(--line-field); stroke-width: 2; }
+  .nf-road .lost ellipse { fill: var(--ink); opacity: 0.14; }
+  .nf-road .lost path { fill: var(--accent); }
+  .nf-road .lost .eye { fill: var(--bg); stroke: none; }
+  .nf-one + .nf-one { margin-top: 2.4rem; }
+  .is-one .nf-one:not(.is-mine) { display: none; }
+  .nf-t { font-size: clamp(1.7rem, 4.4vw, 2.5rem); line-height: 1.2; margin: 0; text-wrap: balance; }
+  .nf-dek { max-width: 34rem; margin: 0.7rem 0 0; font-size: 1.05rem; line-height: 1.65; color: var(--ink-soft); text-wrap: pretty; }
+  .nf-links { display: flex; flex-wrap: wrap; gap: 0 1.5rem; margin: 1rem 0 0; }
+  .nf-links a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 650; color: var(--accent-text); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.25em; }
+  /* This page is built as an English one, so the other scripts bring their own faces. */
+  .nf-one[lang='ko'], .nf-one[lang='ko'] .nf-t { font-family: 'Pretendard Variable', Pretendard, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif; word-break: keep-all; }
+  .nf-one[lang='ja'], .nf-one[lang='ja'] .nf-t { font-family: 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', 'BIZ UDPGothic', Meiryo, sans-serif; word-break: auto-phrase; }
+  .nf-one[lang='zh'], .nf-one[lang='zh'] .nf-t { font-family: 'PingFang SC', 'Noto Sans SC', 'Microsoft YaHei', sans-serif; }
 </style>

@@ -18,16 +18,10 @@
   }
   .post-top { grid-area: top; }
   .post-body { grid-area: body; }
-  .post-side {
-    grid-area: side;
-    align-self: start;
-    position: sticky;
-    top: 80px; /* under the 64px sticky header */
-    max-height: calc(100vh - 96px);
-    overflow-y: auto;
-    padding-top: 0.25rem;
-    scrollbar-width: thin;
-  }
+  /* As tall as the article, so what is pinned in it stays to the end. No
+     max-height and no scrollbar of its own: they cut the last card in half. */
+  .post-side { grid-area: side; padding-top: 0.25rem; }
+  .side-pin { position: sticky; top: 80px; /* under the 64px sticky header */ }
 
   /* 본문을 한 장의 카드로 (2026-09-28, 픽서님 요청). 넓은 화면에서 글자가
      물결무늬 배경 위에 그대로 떠 있고 오른쪽만 카드라 좌우 무게가 안 맞았다.
@@ -175,14 +169,36 @@ html[lang^='es'] .side-row { grid-template-columns: 6rem minmax(0, 1fr); }
 }
 .side-maps:hover { border-color: var(--accent); color: var(--accent-text); }
 
-.side-toc ol { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.1rem; counter-reset: toc; }
-.side-toc li { counter-increment: toc; }
-.side-toc a {
-  display: flex; gap: 0.5rem; padding: 0.3rem 0.1rem; font-size: 0.88rem; line-height: 1.4; color: var(--ink-soft); text-decoration: none;
-  border-radius: var(--r-sm);
+/* The contents as a short route: a stop for each section, a dotted way between
+   them, and the brand pin standing on the stop being read. */
+.side-toc { position: relative; --stop: 0.97rem; /* the middle of a stop's first line */ }
+.side-toc ol { list-style: none; margin: 0; padding: 0; }
+.side-toc li { position: relative; padding-left: 1.6rem; }
+.side-toc li::before {
+  content: ''; position: absolute; left: 0.25rem; top: calc(var(--stop) - 0.25rem); width: 0.5rem; height: 0.5rem; border-radius: 50%;
+  border: 1.5px solid var(--muted); background: var(--surface); transition: background-color 0.2s ease;
 }
-.side-toc a::before { content: counter(toc, decimal-leading-zero); flex: none; font-size: 0.8125rem; font-variant-numeric: tabular-nums; color: var(--muted); padding-top: 0.12rem; }
+.side-toc li:not(:last-child)::after {
+  content: ''; position: absolute; left: 0.47rem; top: calc(var(--stop) + 0.45rem); bottom: calc(0.45rem - var(--stop)); border-left: 1px dashed var(--line-field);
+}
+.side-toc li.is-past::before { background: var(--muted); }
+.side-toc a { display: block; padding: 0.34rem 0; font-size: 0.9rem; line-height: 1.4; color: var(--ink-soft); text-decoration: none; }
 .side-toc a:hover { color: var(--accent-text); }
+.side-toc a[aria-current] { color: var(--ink); font-weight: 650; }
+.toc-pin {
+  position: absolute; left: calc(1.1rem + 0.5rem - 7.5px); top: calc(var(--stop) - 18px);
+  fill: var(--accent); opacity: 0; pointer-events: none; transition: transform 0.38s cubic-bezier(0.65, 0, 0.35, 1), opacity 0.2s ease;
+}
+.toc-pin circle { fill: var(--surface); }
+.side-toc.is-reading .toc-pin { opacity: 1; }
+@media (prefers-reduced-motion: reduce) { .toc-pin, .side-toc li::before { transition: none; } }
+/* A 768px laptop leaves about 650px: ten sections and the booking card just fit
+   when the list sits closer. */
+@media (min-width: 1100px) and (max-height: 720px) {
+  .side-pin .side-box { margin-bottom: 0.7rem; padding-block: 0.8rem; }
+  .side-toc { --stop: 0.76rem; }
+  .side-toc a { padding: 0.18rem 0; font-size: 0.875rem; line-height: 1.32; }
+}
 
 .side-wtg { margin: 0 0 1rem; font-size: 0.88rem; }
 .side-wtg a { color: var(--accent-text); font-weight: 600; text-decoration: none; }
@@ -254,9 +270,9 @@ html[lang^='es'] .side-row { grid-template-columns: 6rem minmax(0, 1fr); }
 @media (max-width: 1099px) {
   .side-map, .side-toc { display: none; }
 }
-/* On a short desktop screen (a 768px-high laptop shows ~670px of the sticky
-   column) the map tile pushed the booking card out of view again. The Open in
-   Google Maps button stays (2026-09-24 visual check). */
+/* On a short desktop screen (a 768px-high laptop shows ~650px) the map tile keeps
+   the booking card out of view for another 150px of reading. The Open in Google
+   Maps button stays (2026-09-24 visual check, kept 2026-12-26). */
 @media (min-width: 1100px) and (max-height: 900px) {
   .side-map { display: none; }
 }

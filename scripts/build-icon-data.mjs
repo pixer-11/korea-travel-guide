@@ -53,6 +53,8 @@ export const MAP = {
   'incoming-envelope': 'mail',
   // 2026-09-05: the sixth essentials topic, luggage storage.
   luggage: 'luggage',
+  // 2026-12-26: "save" everywhere. It was the map pin, which also means "open the map".
+  heart: 'heart',
 };
 
 const set = require('@iconify-json/lucide/icons.json');

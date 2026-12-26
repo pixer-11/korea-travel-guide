@@ -69,7 +69,7 @@ const payload = JSON.stringify({
   data-label-blocked={t('save.blocked')}
   aria-pressed="false"
 >
-  <span class="save-ico" aria-hidden="true"><Emoji name="round-pushpin" /></span>
+  <span class="save-ico" aria-hidden="true"><Emoji name="heart" /></span>
   <span class="save-text">{t('save.add')}</span>
 </button>
 
@@ -87,7 +87,11 @@ const payload = JSON.stringify({
   .save-btn[aria-pressed='true'] {
     background: var(--cta); border-color: var(--cta); color: #fff;
   }
-  .save-btn[aria-pressed='true'] .save-ico { filter: brightness(0) invert(1); }
+  /* The heart fills when the place is kept, and gives a little under the finger. */
+  .save-ico { display: inline-flex; transition: transform 0.22s cubic-bezier(0.34, 1.56, 0.64, 1); }
+  .save-btn:active .save-ico { transform: scale(0.8); transition-duration: 0.08s; }
+  .save-btn[aria-pressed='true'] .save-ico :global(path) { fill: currentColor; }
+  @media (prefers-reduced-motion: reduce) { .save-ico { transition: none; } .save-btn:active .save-ico { transform: none; } }
   .save-btn--compact { padding: 0.35rem 0.7rem; font-size: 0.8125rem; }
   .save-btn--hero {
     border-color: var(--accent); color: var(--accent-text, var(--accent));

@@ -2,10 +2,15 @@
 // The place guide's side column: the facts a visitor acts on, the page's
 // contents, and ONE affiliate card.
 //
-// Desktop: a sticky column beside the article. Phone: it stacks under the crowd
-// block and above the prose, so "is it open, where is it, what's in here" is
-// answered before the reading starts — and the affiliate card is hidden there,
-// because the phone already has the sticky booking bar (StickyBook).
+// Desktop: a column beside the article. The facts scroll away with the page;
+// what a reader wants DURING the reading (the booking card, the contents list)
+// stays in view (.side-pin). Until 2026-12-26 the whole column was sticky with a
+// scrollbar of its own: on a 768px laptop it showed 672 of its 1,230px, so the
+// last card was always cut through the middle.
+// Phone: it stacks under the crowd block and above the prose, so "is it open,
+// where is it, what's in here" is answered before the reading starts — and the
+// affiliate card is hidden there, because the phone already has the sticky
+// booking bar (StickyBook).
 //
 // "Open now" is worked out in the browser against the VENUE's clock
 // (lib/venue-tz.mjs), from the same parsed week that prints the condensed hours
@@ -136,7 +141,7 @@ const hasFacts = !!(p && (statusData || hourGroups || hoursAllDay || rawHours.le
         <div class="side-row"><span class="side-k">{t('post.phone')}</span><span class="side-v"><a class="phone-link" href={`tel:${p.phone.replace(/[^+\d]/g, '')}`}>{p.phone}</a></span></div>
       )}
       {gettingThereId && (
-        <a class="side-link" href={`#${gettingThereId}`}><Emoji name="round-pushpin" /> {ps('ps.gettingThere')} ↓</a>
+        <a class="side-link" href={`#${gettingThereId}`}>{ps('ps.gettingThere')} ↓</a>
       )}
       {mapMosaic && mapsHref && (
         <a class="map-facade side-map" href={mapsHref} target="_blank" rel={mapsIsSearch ? 'noopener nofollow' : 'noopener'} aria-label={mapsLabel}>
@@ -165,10 +170,12 @@ const hasFacts = !!(p && (statusData || hourGroups || hoursAllDay || rawHours.le
     <p class="side-box side-actions"><a class="side-maps" href={mapsHref} target="_blank" rel={mapsIsSearch ? 'noopener nofollow' : 'noopener'}><Emoji name="round-pushpin" /> {mapsLabel}</a></p>
   )}
 
-  {/* The booking card sits ABOVE the contents list. At the bottom it was at
-      938px inside a sticky column that shows ~800px, so on a desktop it was
-      never on screen unless the reader scrolled the column itself — the
-      page's only desktop affiliate surface (2026-09-24 visual check). */}
+  {/* Stays beside the text for the whole article. The booking card is FIRST: it
+      is the page's only desktop affiliate surface, and the first card here is
+      the one every screen height shows whole (2026-09-24, 2026-12-26). The
+      weather card is last, because on a low laptop screen the last one runs on
+      below the window until the article ends. */}
+  <div class="side-pin">
   {/* kind 'stay' (upcoming events, 2026-09-29): same card, hotel icon and a
       "Where to stay" kicker. placement keeps the event cards apart from the
       place-guide card in the click report. */}
@@ -179,6 +186,18 @@ const hasFacts = !!(p && (statusData || hourGroups || hoursAllDay || rawHours.le
       <a class="side-card-btn" href={affiliate.href} target="_blank" rel="sponsored noopener">{ps('ps.cardCta').replace('{brand}', affiliateBrand(affiliate.href, lang))} →</a>
       <p class="side-card-note">{ps('ps.affNote')}</p>
     </div>
+  )}
+
+  {/* The contents as stops on a route, with the brand pin at the section being
+      read. Without the script it is the same list with no pin. */}
+  {tocItems.length > 0 && (
+    <nav class="side-box side-toc" aria-label={t('post.toc')}>
+      <h2 class="side-h">{t('post.toc')}</h2>
+      <ol>
+        {tocItems.map((h) => <li><a href={`#${h.id}`}>{h.label}</a></li>)}
+      </ol>
+      <svg class="toc-pin" viewBox="5.2 2.6 21.6 27.6" width="15" height="19" aria-hidden="true"><path d="M16 2.6A10.8 10.8 0 0 1 26.8 13.4C26.8 19.3 21.9 23.2 16 30.2C10.1 23.2 5.2 19.3 5.2 13.4A10.8 10.8 0 0 1 16 2.6Z" /><circle cx="16" cy="13.2" r="4.1" /></svg>
+    </nav>
   )}
 
   {/* "언제 갈까" 카드(2026-09-28). 목차 아래 글자 한 줄이라 아무도 못 봤다 —
@@ -203,20 +222,12 @@ const hasFacts = !!(p && (statusData || hourGroups || hoursAllDay || rawHours.le
     </section>
   )}
 
-  {tocItems.length > 0 && (
-    <nav class="side-box side-toc" aria-label={t('post.toc')}>
-      <h2 class="side-h">{t('post.toc')}</h2>
-      <ol>
-        {tocItems.map((h) => <li><a href={`#${h.id}`}>{h.label}</a></li>)}
-      </ol>
-    </nav>
-  )}
-
   {wtgHref && wtgLabel && (
     <p class:list={['side-wtg', { 'side-wtg--narrow': wtgCard }]}><a href={wtgHref}>{wtgLabel} →</a></p>
   )}
 
   <slot name="after" />
+  </div>
 </aside>
 
 <script>
@@ -243,5 +254,33 @@ const hasFacts = !!(p && (statusData || hourGroups || hoursAllDay || rawHours.le
       box.classList.toggle('is-open', !!s.open);
       box.hidden = false;
     } catch { /* no status rather than a wrong one */ }
+  });
+
+  // The pin moves to the section under the reader's eyes. Positions are read only
+  // when a heading crosses the reading line, never on every scroll event.
+  document.querySelectorAll<HTMLElement>('.side-toc').forEach((toc) => {
+    const pin = toc.querySelector<SVGElement>('.toc-pin');
+    const stops = [...toc.querySelectorAll<HTMLAnchorElement>('ol a')].flatMap((a) => {
+      const head = document.getElementById(decodeURIComponent(a.hash.slice(1)));
+      return head ? [{ a, li: a.parentElement as HTMLElement, head }] : [];
+    });
+    if (!pin || !stops.length) return;
+    const place = () => {
+      const line = innerHeight * 0.4;
+      const at = stops.findLastIndex((s) => s.head.getBoundingClientRect().top <= line);
+      stops.forEach((s, i) => {
+        s.li.classList.toggle('is-past', i < at);
+        if (i === at) s.a.setAttribute('aria-current', 'location'); else s.a.removeAttribute('aria-current');
+      });
+      toc.classList.toggle('is-reading', at >= 0);
+      if (at >= 0) pin.style.transform = `translateY(${stops[at].li.offsetTop}px)`;
+    };
+    // Everything above the line counts as "in", however far up: a jump from one
+    // section to another then still reports each heading it passed.
+    const seen = new IntersectionObserver(place, { rootMargin: '99999px 0px -60% 0px' });
+    stops.forEach((s) => seen.observe(s.head));
+    addEventListener('resize', place, { passive: true });
+    // The web font arrives after the first look and breaks a stop's lines elsewhere.
+    new ResizeObserver(place).observe(stops[0].li.parentElement as HTMLElement);
   });
 </script>

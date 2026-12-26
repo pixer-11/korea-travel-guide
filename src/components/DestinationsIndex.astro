@@ -411,7 +411,8 @@ const [titleA, titleB] = (() => {
   @media (prefers-color-scheme: dark) { .dx-group-head a { color: #eaa57a; } }
   .dx-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
   .dx-card { display: flex; flex-direction: column; background: var(--surface); border: 1px solid var(--line); border-radius: 26px; overflow: hidden; text-decoration: none; color: var(--ink); transition: transform .15s, box-shadow .15s; }
-  a.dx-card:hover { transform: translateY(-2px); box-shadow: var(--shadow-md); }
+  a.dx-card:hover { border-color: var(--line-field); }
+  a.dx-card:hover h3 { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.16em; }
   .dx-photo { position: relative; aspect-ratio: 16 / 9; background-size: cover; background-position: center; background-color: var(--dx-sand); }
   .dx-photo.no-photo { background: linear-gradient(135deg, var(--dx-sand), var(--dx-green)); }
   .dx-flag { position: absolute; left: 14px; bottom: -18px; width: 42px; height: 42px; border-radius: 50%; overflow: hidden; border: 3px solid var(--surface); background: var(--surface); display: grid; place-items: center; }

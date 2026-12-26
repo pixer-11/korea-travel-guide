@@ -35,12 +35,18 @@ await pg.click('.menu-toggle');
 await pg.waitForTimeout(400);
 const top = await pg.$$eval('.nav > a, .nav .nav-drill[data-to]', (as) => as.filter((a) => a.offsetParent).length);
 check(top >= 6, `phone top level shows ${top} rows`);
+// A rule meant for the "›" also hit the labels: every second row was larger and
+// paler than its neighbours, for months (2026-12-26).
+const looks = await pg.$$eval('.nav > a, .nav .nav-drill[data-to]', (as) => [...new Set(as.filter((a) => a.offsetParent).map((a) => { const c = getComputedStyle(a.matches('a') ? a : a.querySelector('span')); return `${c.fontSize} ${c.fontWeight} ${c.color}`; }))]);
+check(looks.length === 1, `phone rows share one look (${looks.join(' | ')})`);
 for (const [dd, min] of [['tools', 6], ['ess', 7]]) {
   await pg.click(`.nav-drill[data-to="${dd}"]`);
   await pg.waitForTimeout(300);
   const links = await pg.$$eval(`[data-dd="${dd}"] .nav-dd-menu a`, (as) => as.filter((a) => a.offsetParent).length);
   const strays = await pg.$$eval('.nav a, .nav button', (as, d) => as.filter((a) => a.offsetParent && !a.closest(`[data-dd="${d}"]`) && !a.classList.contains('nav-back')).length, dd);
   check(links >= min && strays === 0, `phone ${dd} list: ${links} links, ${strays} stray rows`);
+  const back = await pg.$eval('.nav-back-label', (e) => e.textContent.trim());
+  check(back, `phone ${dd} list: the way back has a name ("${back}")`);
   await pg.click('.nav-back');
   await pg.waitForTimeout(200);
 }

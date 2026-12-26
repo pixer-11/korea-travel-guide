@@ -3,6 +3,7 @@ import { buildToday } from '../lib/buildDay.mjs';
 import { getCollection } from 'astro:content';
 import { livePosts } from '../lib/post-index.mjs';
 import Logo from './Logo.astro';
+import Wordmark from './Wordmark.astro';
 import Flag from './Flag.astro';
 import EmojiColor from './EmojiColor.astro';
 import { SITE } from '../siteConfig';
@@ -83,7 +84,7 @@ const navGroups = CONT_ORDER
 
 <header class="site-header">
   <div class="wrap">
-    <a href={localizePath('/', lang)} class="brand"><Logo size={26} /> <span>{SITE.name}</span></a>
+    <a href={localizePath('/', lang)} class="brand"><Logo size={26} /> <Wordmark /><span class="sr-only">{SITE.name}</span></a>
 
     <input type="checkbox" id="nav-toggle" hidden />
     <label for="nav-toggle" class="menu-toggle" aria-label={t('a11y.menu')} role="button" tabindex="0" aria-expanded="false" aria-controls="site-nav">
@@ -99,7 +100,7 @@ const navGroups = CONT_ORDER
           so the menu steps down: top level → continents → that continent's
           countries. Desktop ignores all of this and keeps the hover dropdown. */}
       <button type="button" class="nav-back" hidden>
-        <span aria-hidden="true">←</span> <span class="nav-back-label"></span>
+        <span aria-hidden="true">←</span> <span class="nav-back-label" data-top={t('a11y.menu')}></span>
       </button>
 
       <div class="nav-dd dest-dd">
@@ -111,7 +112,7 @@ const navGroups = CONT_ORDER
           {navGroups.map((g) => (
             <div class="nav-cont" data-cont={g.slug}>
               <a class="nav-dd-head nav-dd-head-link" href={localizePath(`/continents/${g.slug}`, lang)}><EmojiColor name="globe-showing-asia-australia" class="nav-ico" /> {continentLabel(t, g.name)} →</a>
-              <button type="button" class="nav-drill" data-to="3" data-cont={g.slug} data-label={continentLabel(t, g.name)}>
+              <button type="button" class="nav-drill" data-to="3" data-cont={g.slug}>
                 {continentLabel(t, g.name)} <span aria-hidden="true">›</span>
               </button>
               <div class="nav-cont-list">
@@ -159,7 +160,7 @@ const navGroups = CONT_ORDER
       {/* Always shown since /my-trip has a first-visit page of its own (10-01);
           the badge still appears once something is saved. */}
       <a href={localizePath('/my-trip', lang)} class="nav-trip">
-        <EmojiColor name="round-pushpin" class="nav-ico" /> {t('trip.title')} <span class="nav-trip-n" hidden></span>
+        <EmojiColor name="red-heart" class="nav-ico" /> {t('trip.title')} <span class="nav-trip-n" hidden></span>
       </a>
       {/* The language dropdown lived here until 2026-08-08. The topbar strip
           above the header now shows all five languages on every viewport
@@ -236,12 +237,13 @@ const navGroups = CONT_ORDER
     const backLabel = nav.querySelector('.nav-back-label') as HTMLElement | null;
     const rootLabel = (nav.querySelector('.nav-drill[data-to="2"]')?.textContent || '').replace('›', '').trim();
 
-    const setLevel = (level: string, contSlug?: string, label?: string) => {
+    const setLevel = (level: string, contSlug?: string) => {
       nav.setAttribute('data-level', level);
       nav.querySelectorAll('.nav-cont').forEach((el) => el.classList.toggle('open', el.getAttribute('data-cont') === contSlug));
       if (back) back.hidden = level === '1';
-      if (backLabel) backLabel.textContent = level === '3' ? rootLabel : level === '2' ? '' : '';
-      if (level === '3' && backLabel && label) backLabel.textContent = rootLabel;
+      // Where the arrow leads. One level down it stood alone until 2026-12-26: a bare
+      // arrow with no name, on the screen and to a screen reader.
+      if (backLabel) backLabel.textContent = level === '3' ? rootLabel : backLabel.dataset.top ?? '';
       nav.scrollTop = 0;
     };
 
@@ -257,7 +259,7 @@ const navGroups = CONT_ORDER
         const b = btn as HTMLButtonElement;
         const to = b.dataset.to || '1';
         entered.push(b);
-        setLevel(to, b.dataset.cont, b.dataset.label);
+        setLevel(to, b.dataset.cont);
         (to === 'ess' || to === 'tools'
           ? firstVisible(`[data-dd="${to}"] .nav-dd-menu a`)
           : firstVisible('.nav-drill[data-to="3"], .nav-cont.open .nav-cont-list a') ?? back)?.focus();

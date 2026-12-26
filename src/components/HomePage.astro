@@ -466,7 +466,7 @@ const editorCountries = EDITOR_VISITED.filter((v) => !v.region).length;
             <a data-k="quiet" href={P('/tools/best-time/')}><Emoji name="three-oclock" /><span>{H('scQuiet')}</span></a>
             <a data-k="closed" href={`${P('/tools/whats-closed/')}?c=${encodeURIComponent(defaultCountry.en)}`}><Emoji name="spiral-calendar" /><span>{H('scClosed')}</span></a>
             <a data-k="emer" href={`${P('/essentials/emergency/')}#c=${defaultCountry.slug}`}><Emoji name="police-car-light" /><span>{H('scEmergency')}</span></a>
-            <a data-k="trip" href={P('/my-trip/')}><Emoji name="round-pushpin" /><span>{H('scMyTrip')}</span></a>
+            <a data-k="trip" href={P('/my-trip/')}><Emoji name="heart" /><span>{H('scMyTrip')}</span></a>
           </div>
         </div>
         <script type="application/json" data-hero-json set:html={heroData}></script>
@@ -819,15 +819,20 @@ const editorCountries = EDITOR_VISITED.filter((v) => !v.region).length;
      headline lay on the photos behind a dark veil. */
   .hv3 { height: auto; min-height: max(700px, min(100vh - 104px, 800px)); background: var(--night); }
   .hv3 .wall-rows { inset: 0 0 0 auto; width: calc(50vw - 6px); gap: 12px; pointer-events: auto; -webkit-mask: linear-gradient(90deg, transparent, #000 104px); mask: linear-gradient(90deg, transparent, #000 104px); }
-  .hv3 .wall-row { flex: 1 1 0; min-height: 0; gap: 12px; padding-right: 12px; }
+  /* Only the lowest row stretches. When all three did, every photo grew whenever the
+     finder gained a line: once as the fonts arrived, and again at each month pressed. */
+  .hv3 .wall-row { flex: none; height: 262px; gap: 12px; padding-right: 12px; }
+  .hv3 .wall-row.r3 { flex: 1 1 0; height: auto; min-height: 0; }
   .hv3-inner { pointer-events: none; display: grid; grid-template-columns: minmax(0, min(580px, 52vw)); gap: 1.1rem; padding-block: 3rem; }
   .hv3-inner > * { pointer-events: auto; }
   .hv3-copy h1 { margin-top: 0; text-shadow: none; }
   /* Three lines at reading size, one phrase to a line, so the search box and the
      finder below it are on the first screen (it was four lines at 5rem). */
-  html:is([lang^='en'], [lang^='es']) .hv3-copy h1 { font-size: clamp(2.2rem, 5vw, 4rem); line-height: 1.05; max-width: none; }
+  html:is([lang^='en'], [lang^='es']) .hv3-copy h1 { font-size: clamp(min(2.2rem, 9.8vw), 5vw, 4rem); line-height: 1.05; max-width: none; }
   /* "Vayas donde vayas," is the longest phrase of the five languages. */
-  html[lang^='es'] .hv3-copy h1 { font-size: clamp(1.9rem, 4.6vw, 3.55rem); }
+  html[lang^='es'] .hv3-copy h1 { font-size: clamp(min(1.9rem, 8.7vw), 4.6vw, 3.55rem); }
+  /* On a phone the last two phrases fit one line in the stand-in face but not in Fraunces. */
+  @media (max-width: 479px) { html[lang^='es'] .hv3-copy h1 :global(.h1-phrase) { display: block; } }
   .hv3-copy .hv3-tag { font-weight: 600; margin: 0; text-shadow: none; }
   .hv3-copy :global(.search-input) { box-shadow: none; }
   .hv3-hint { margin: 0.4rem 0 0; font-size: 0.82rem; color: rgba(250,245,236,0.78); }
@@ -1022,7 +1027,7 @@ const editorCountries = EDITOR_VISITED.filter((v) => !v.region).length;
   @media (max-width: 899px) {
     .hv3 { display: block; min-height: 0; }
     .hv3 .wall-rows { position: relative; inset: auto; width: auto; padding-top: 0.9rem; gap: 0.6rem; -webkit-mask: none; mask: none; }
-    .hv3 .wall-row { flex: none; gap: 0.6rem; padding-right: 0.6rem; }
+    .hv3 .wall-row { height: auto; gap: 0.6rem; padding-right: 0.6rem; }
     .wall-row.r3 { display: none; }
     .wall-tile { width: clamp(168px, 26vw, 220px); aspect-ratio: 3 / 2; border-radius: 10px; }
     .hv3 .wall-cap { opacity: 1; transform: none; padding: 1rem 0.5rem 0.35rem; background: linear-gradient(to top, rgba(10,8,5,0.82), transparent); } /* always on show here: as light as it can be */

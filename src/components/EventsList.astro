@@ -724,7 +724,7 @@ const row = (p: any, withBadge = true) => ({ p, cat: catOf(p), b: withBadge ? ba
     border-radius: 22px; background: var(--surface); border: 1px solid var(--line-soft);
     text-decoration: none; color: inherit; transition: transform .15s ease, box-shadow .15s ease;
   }
-  .ev-end-card:hover { transform: translateY(-2px); box-shadow: var(--shadow-sm); }
+  .ev-end-card:hover { border-color: var(--line-field); }
   .ev-end-card:hover .ev-name { color: var(--accent-text); }
   .ev-end-img { display: block; width: 100%; aspect-ratio: 16 / 9; height: auto; object-fit: cover; background: var(--ev-sand); }
   .ev-end-body { display: flex; flex-direction: column; gap: .35rem; padding: .9rem 1rem 1rem; flex: 1; }
@@ -795,7 +795,7 @@ const row = (p: any, withBadge = true) => ({ p, cat: catOf(p), b: withBadge ? ba
     background: var(--surface); border: 1px solid var(--line-soft); border-radius: 22px;
     transition: transform .15s ease, border-color .15s ease, box-shadow .15s ease;
   }
-  .ev-row:hover { transform: translateY(-2px); border-color: var(--line-strong); box-shadow: var(--shadow-sm); }
+  .ev-row:hover { border-color: var(--line-field); }
   .ev-row:hover .ev-name { color: var(--accent-text); }
   .ev-badge {
     grid-row: span 2; display: flex; flex-direction: column; align-items: center; justify-content: center;

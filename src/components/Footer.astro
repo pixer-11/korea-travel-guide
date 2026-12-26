@@ -1,5 +1,6 @@
 ---
 import Logo from './Logo.astro';
+import Wordmark from './Wordmark.astro';
 import { SITE } from '../siteConfig';
 import { getLangFromUrl, useTranslations, localizePath } from '../i18n/utils';
 import { buildToday } from '../lib/buildDay.mjs';
@@ -11,7 +12,7 @@ const year = buildToday().getUTCFullYear();
 <footer class="site-footer">
   <div class="wrap">
     <div>
-      <a href={localizePath('/', lang)} class="brand"><Logo size={24} /> <span>{SITE.name}</span></a>
+      <a href={localizePath('/', lang)} class="brand"><Logo size={24} /> <Wordmark /><span class="sr-only">{SITE.name}</span></a>
       <p>{t('footer.tagline')}</p>
       <p style="margin-top:0.6rem">&copy; {year} {SITE.name}</p>
     </div>
