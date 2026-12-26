@@ -35,6 +35,7 @@ import { isMeasurementFailure } from './lib/audit-verdict.mjs';
 import { isUsedImage, markUsedImage } from './lib/hero-url.mjs';
 import { verifyHeroImage } from './lib/vision-check.mjs';
 import { REJECTS_FILE, loadRejections, wasRejected, rememberRejection, pruneRejections } from './lib/city-hero-rejects.mjs';
+import { cityPhotoNameProblem, hasCity } from './lib/city-photo-name.mjs';
 
 // A file that names an EVENT is that event's photo, not the city's: "Santander
 // La Mezza di Torino 2017" (a half marathon) went onto the Torino City
@@ -53,24 +54,15 @@ const LANDMARKS_PER_POST = 6;
 const SCENES = ['old town', 'mosque', 'temple', 'cathedral', 'square', 'monument', 'museum', 'river', 'lake', 'park', 'at night', 'panorama', 'landscape', 'aerial view'];
 const picksIn = new Map(); // region → photos placed this run, to rotate the search order
 const spentViews = new Map(); // region → view searches that already placed a photo this run
-// Photographs of a place as it was (the Prokudin-Gorsky "Syr Darya Oblast. City
-// of Tashkent" plates came up for a 2026 expo). The archive-year rule in
-// commons only sees a year in the title, and these carry none.
-// Narrow on purpose: "Giza Governorate", "colonial era buildings" and "Oblast
-// Museum" are modern photos of old things (review, 11-12). The plates are
-// titled "<Region> Oblast. <Place>.", and a dated archive says "circa 1910".
-const HISTORICAL = /\b(prokudin|gorsky|gorskii)\b|\boblast\.\s|\b(c\.|circa)\s?1[89]\d\d\b|\bsoviet[\s-]era\b/i;
-// A city view is taken outdoors. "Al-Furqon mosque interior Denpasar" — an empty
-// prayer hall — went on a Balinese arts festival, and vision passed it as a
-// landmark (owner photo review, 11-13). Not applied to the event's own venue.
-const NOT_A_CITY_VIEW = /\b(interior|interiors|inside|indoor|indoors|ceiling|ceilings|mihrab|altar|nave|lobby|corridor|staircase)\b/i;
 // What vision is asked to accept. The city tier also refuses what the eye
 // review threw out and no file name says: three passers-by walking at the
 // camera in Rizal Park for a concert in Manila. Both tiers refuse a protest:
 // two of the first three "Opéra Bastille" files are a yellow-vest rally on its
 // steps ("Opéra Bastille GJ"), and nothing in the name says so.
 const VIEW_KIND = 'present-day city, venue, landscape or landmark view that would make an attractive banner (not an archival or historical photo, not a vehicle, animal, product or close-up, not a protest, rally or crowd of demonstrators)';
-const CITY_VIEW_KIND = `${VIEW_KIND.slice(0, -1)}, not an interior or a ceiling, not a photo whose main subject is people)`;
+// 12-26, every event hero looked at again: a supermarket in Gimhae, a handbag shop on
+// the Champs-Élysées, a bungalow in Indianapolis, a satellite image of Ulaanbaatar.
+const CITY_VIEW_KIND = `${VIEW_KIND.slice(0, -1)}, not an interior or a ceiling, not a photo whose main subject is people, not a shop front, supermarket, ordinary house, office block, plain road or car park, not an image from space)`;
 
 const readJson = (p) => { try { return JSON.parse(readFileSync(p, 'utf8')); } catch { return {}; } };
 const covers = readJson('data/region-covers.json');
@@ -87,6 +79,7 @@ let rejectsChanged = pruneRejections(rejects);
 // building, not that it is not Frankfurt (Codex, 11-12).
 const regionOf = new Map();
 const landmarks = new Map(); // region → [{name, n}] from the site's own sight guides
+const addresses = new Map(); // region → the addresses its guides print: they name the state
 const handRejectedInRegion = (region, url) => {
   const fam = photoFamily(url);
   if (!fam) return false;
@@ -158,6 +151,10 @@ for (const f of files) {
     const list = landmarks.get(key) ?? landmarks.set(key, []).get(key);
     if (name) list.push({ name, n: Number(data.place?.userRatingsTotal) || 0 });
   }
+  if (data.region && data.place?.address) {
+    const key = String(data.region).trim();
+    addresses.set(key, `${addresses.get(key) ?? ''} ${data.place.address}`);
+  }
   const url = data.heroImage?.url;
   if (url) { markUsedImage(used, url); continue; }
   if (data.draft === true) continue;
@@ -201,7 +198,7 @@ for (const t of targets) {
     // (cross + heroTierReason), so a sight's photo is only taken when it says
     // where it is. Each post of the same city starts one step further down
     // this list, so seventeen Tashkent events do not all get the same park.
-    const views = [
+    const views = !hasCity(region, country) ? [] : [
       `${region} skyline`, `${region} cityscape`,
       ...[...(landmarks.get(region) ?? [])].sort((a, b) => b.n - a.n).slice(0, LANDMARKS_PER_POST).map((l) => `${l.name} ${region}`),
       ...SCENES.map((s) => `${region} ${s}`),
@@ -217,7 +214,7 @@ for (const t of targets) {
     const searches = [
       ...(venueUsable ? [`${venue} ${region}`, venue].map((q) => ({ q, cross: tokens(venue) })) : []),
       ...ordered.map((q) => ({ q, cross: regionTokens, view: true })),
-      ...[`${region} ${country}`, region].map((q) => ({ q, cross: regionTokens })),
+      ...(hasCity(region, country) ? [`${region} ${country}`, region].map((q) => ({ q, cross: regionTokens })) : []),
     ];
     const looked = new Set(used);
     let visionLeft = VISION_PER_POST;
@@ -232,7 +229,6 @@ for (const t of targets) {
         // so nothing placed here is stripped the next morning.
         const tier = heroTierReason(hit.url, t.data, covers);
         if (!tier) continue;
-        if (HISTORICAL.test(fileOf(hit.url).replace(/[_]+/g, ' '))) continue;
         // A file that names another place on the site is that place: "Nice view
         // of Chicago skyline" names Nice only as an adjective (11-12 dry run).
         if (otherPlaceIn(hit.url, [region, country, venue])) continue;
@@ -265,7 +261,8 @@ for (const t of targets) {
         // a city file saying "Hong Kong Expo 2026" names an event.
         const venueWords = venuePhoto ? new Set(tokens(venue)) : new Set();
         if (NAMES_AN_EVENT.test(words.filter((w) => !venueWords.has(w)).join(' '))) continue;
-        if (!venuePhoto && NOT_A_CITY_VIEW.test(words.join(' '))) continue;
+        // An old photo, an interior, a satellite image, the other Columbus.
+        if (cityPhotoNameProblem(fileOf(hit.url), { region, country, venue, venuePhoto, about: `${t.raw} ${addresses.get(region) ?? ''}` })) continue;
         // The question vision is asked, and the key its answer is kept under:
         // "not a view of the hall" must not stop the photo as a view of the city.
         const ask = venuePhoto ? `a view of ${venue} in ${region}` : `a view of ${region}`;

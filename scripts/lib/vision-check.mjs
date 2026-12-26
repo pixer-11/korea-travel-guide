@@ -37,6 +37,27 @@ export const WATERMARK_RULE =
 export const HERO_PROMPT_RULES = `${WATERMARK_RULE}\n`;
 export const AUDIT_PROMPT_RULES = `${WATERMARK_RULE}\nAnswer MISMATCH for such a stamped photo.\n`;
 
+// What only shares a NAME with an event is not the event. All 1,147 event heroes were
+// looked at on 2026-12-26: a motorcycle for the band NTX, the back of a watch for the
+// Rolex 24, clip art for a flute festival, a mayor at a press conference for the NBA
+// All-Star Game, speed skating for a figure-skating championship. Each had passed,
+// because the event rule above it says "taken anywhere is fine" and stops there.
+// New photos only: a photo already on a page is never re-judged by a stricter rule.
+export const EVENT_NAMESAKE_RULE =
+  'FOR AN EVENT ALSO REJECT what merely shares a name with it: an object shown on its own (a product, watch, medal, ' +
+  'trophy, ticket, instrument, parked vehicle), unless the event is a fair or show of such things; a drawing, card, ' +
+  'record cover or clip art; an official or speaker at a press event; a different sport, act or festival with a ' +
+  'similar name; an ordinary shop, house, office block, road or car park.';
+
+// A yes whose own reason says the photo is stamped is a no. "Watermark present but
+// landscape view matches Gudauri" went onto a guide on 2026-12-26: the rule above is
+// in the prompt, the model saw the mark, and weighed it against the scenery.
+const SAYS_STAMPED = /(?<!\b(?:no|not a|non|without|free of|any|zero)\s(?:visible\s|obvious\s|added\s|overlaid\s)?)\bwatermark(?:s|ed)?\b/i;
+const settle = (j) => {
+  const reason = String(j.reason || '');
+  return j.ok && SAYS_STAMPED.test(reason) ? { ok: false, reason: `stamped photo: ${reason}` } : { ok: !!j.ok, reason };
+};
+
 const client = new Anthropic({ apiKey: process.env.ANTHROPIC_API_KEY, maxRetries: 6 });
 const MODEL = process.env.VISION_MODEL || 'claude-sonnet-5';
 
@@ -161,8 +182,7 @@ export async function verifyGalleryImage({ url, heroUrl, name, category, region,
       const text = msg.content.filter((b) => b.type === 'text').map((b) => b.text).join('');
       const m = text.match(/\{[\s\S]*\}/);
       if (!m) throw new Error('no JSON in reply');
-      const j = JSON.parse(m[0]);
-      return { ok: !!j.ok, reason: String(j.reason || '') };
+      return settle(JSON.parse(m[0]));
     } catch (e) {
       if (attempt === 1) {
         // Unlike heroes, a gallery photo is optional — never fail open.
@@ -234,6 +254,7 @@ export async function verifyHeroImage({ url, name, category, region, country, ev
               `EXCEPTION: if the subject IS a viewpoint, observation deck or scenic overlook, the panorama seen FROM it is what visitors come for — a photo of that view, consistent with this locale, is a CORRECT hero.\n` +
               `REJECT the place in a state a visitor will not see: under construction, scaffolded, being restored, closed off, or before it was finished.\n` +
               `REJECT a photograph OF A SIGN, notice, plaque, map, poster, banner or screen — text about the place is not a picture of it, however clearly it names it.\n` +
+              (eventMode && !existing ? `${EVENT_NAMESAKE_RULE}\n` : '') +
               // Selection only. Brightness numbers cannot say this: measured on
               // all 3,644 live heroes (2026-11-13), a floodlit bridge and an
               // unlit lane at night have the same mean luma and the same share
@@ -275,7 +296,9 @@ export async function verifyHeroImage({ url, name, category, region, country, ev
     if (msg.stop_reason === 'max_tokens' && !/\}\s*$/.test(text.trim())) throw new Error('reply truncated at max_tokens');
     const j = JSON.parse(text.replace(/^[\s\S]*?\{/, '{').replace(/\}[\s\S]*$/, '}'));
     const focus = focusFromReply(j);
-    return { ok: !!j.ok, reason: String(j.reason || ''), ...(focus ? { focus } : {}) };
+    // Choosing only: a re-audit keeps its own, looser bar (above).
+    const verdict = existing ? { ok: !!j.ok, reason: String(j.reason || '') } : settle(j);
+    return { ...verdict, ...(focus ? { focus } : {}) };
   } catch (e) {
     if (/image|fetch|url/i.test(e.message)) return fetchFailure(e);
     // An overloaded/rate-limited API is NOT evidence the photo is right.
