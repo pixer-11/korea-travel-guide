@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { cleanVenueName, latinTitleName, makeTitle } from './titles.mjs';
+import { cleanVenueName, latinTitleName, lostApostrophe, makeTitle } from './titles.mjs';
 
 test('latinTitleName drops only a bracket holding non-Latin letters', () => {
   assert.equal(latinTitleName('MandoWave Festival (曼波祭)'), 'MandoWave Festival');
@@ -52,4 +52,27 @@ test('이름 끝의 쉼표와 도시를 뺀 자리의 세로줄이 콜론 앞에
   assert.equal(makeTitle('Classical Gardens of Suzhou', { region: 'Suzhou', category: 'attraction' }), 'Classical Gardens of Suzhou: Travel Guide');
   assert.equal(makeTitle('Eat Me!', { region: 'Bangkok', category: 'restaurant' }), 'Eat Me!: Where to Eat in Bangkok');
   assert.equal(makeTitle('Smith & Co.', { region: 'London', category: 'attraction' }), 'Smith & Co.: London Travel Guide');
+});
+
+// 2026-12-26: 굽은 아포스트로피가 라틴 글자가 아니라고 지워져 "The Devil s Roast", "Saint Peter
+// s Basilica" 같은 영어 제목 여덟이 라이브였다.
+test('이름의 아포스트로피는 제목에 남는다, 어떤 모양으로 적혔든', () => {
+  const at = { region: 'Rome', category: 'attraction' };
+  assert.equal(makeTitle('Saint Peter\u2019s Basilica', at), "Saint Peter's Basilica: Rome Travel Guide");
+  assert.equal(makeTitle('The Devil\u2019s Roast', { region: 'Glasgow', category: 'trendy' }), "The Devil's Roast: Glasgow Travel Guide");
+  assert.equal(cleanVenueName('Galleria dell\u2019Accademia di Firenze'), "Galleria dell'Accademia di Firenze");
+  assert.equal(cleanVenueName('Museu d\u2019Art Contemporani'), "Museu d'Art Contemporani");
+  assert.equal(cleanVenueName('Hawai\u02bbi Museum'), "Hawai'i Museum");
+  assert.equal(cleanVenueName('Trader Joe\u2032s'), "Trader Joe's");
+  assert.equal(cleanVenueName('Cafe\u0301 Nova'), 'Caf\u00e9 Nova');
+  // 반대 방향: 곧은 것은 그대로, 따옴표로 쓰인 것은 전처럼 빠진다
+  assert.equal(cleanVenueName("Harry's Bar"), "Harry's Bar");
+  assert.equal(cleanVenueName('\u2018Nova\u2019 Cafe'), 'Nova Cafe');
+});
+
+test('아포스트로피가 빠진 제목을 찾고, 멀쩡한 제목은 건드리지 않는다', () => {
+  assert.equal(lostApostrophe('The Devil s Roast: Glasgow Travel Guide (4.3\u2605)', 'The Devil\u2019s Roast'), 'Devil s');
+  assert.equal(lostApostrophe('Museu d Art Contemporani de Barcelona: Travel Guide', 'Museu d\u2019Art Contemporani de Barcelona'), 'd Art');
+  assert.equal(lostApostrophe('Hai s Restaurant: Where to Eat in Ho Chi Minh City'), 'Hai s');
+  for (const [t, n] of [["The Devil's Roast: Glasgow Travel Guide", 'The Devil\u2019s Roast'], ['Tokyo Tower: Travel Guide', 'Tokyo Tower'], ['Plan S Gallery: Seoul Travel Guide', 'Plan S Gallery'], ['Vitamin D Bar: Lima Travel Guide', 'Vitamin D Bar'], ["Tecate Pa'l Norte 2027: Dates, Tickets & Venue", 'OCESA'], ['St Peter and Paul: Vilnius Travel Guide', 'St. Peter\u2019s and Paul\u2019s']]) assert.equal(lostApostrophe(t, n), '', t);
 });

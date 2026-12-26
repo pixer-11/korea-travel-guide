@@ -13,8 +13,15 @@ function cap(s) {
 // the local-script half of a bilingual name). Unicode ranges written as escapes
 // so this file stays pure-ASCII:  -ɏ = Latin through Latin-Extended-B,
 // Ḁ-ỿ = Latin Extended-Additional (preserves Vietnamese diacritics).
+//
+// A curly apostrophe is not in those ranges. "The Devil\u2019s Roast", "Saint Peter\u2019s
+// Basilica" and "Galleria dell\u2019Accademia" went live as "The Devil s Roast", "Saint
+// Peter s Basilica" and "Galleria dell Accademia" (eight titles, 2026-12-26). And a name
+// typed as letter + accent mark ("Cafe\u0301") would lose the mark: hence NFC.
 export function cleanVenueName(name) {
   let s = String(name)
+    .normalize('NFC')
+    .replace(/(?<=\p{L})[\u2018\u2019\u02bb\u02bc\u2032\u00b4`](?=\p{L})/gu, "'")
     .replace(/\s*[-–—]\s*michelin[^,]*$/i, '') // "- Michelin Selected 2025-2026"
     .replace(/\s*\((?:michelin|selected)[^)]*\)\s*$/i, '')
     .trim();
@@ -31,6 +38,19 @@ export function cleanVenueName(name) {
     .replace(/^\s*[|/·–—,;-]+\s*/g, '')
     .trim();
   return s;
+}
+
+/**
+ * The words a title tore apart where the place's own name has an apostrophe
+ * ("Devil s" for "Devil\u2019s"), or a lone "s" that can be nothing else. Empty when fine.
+ * @param {string} title @param {string} [placeName]
+ */
+export function lostApostrophe(title, placeName = '') {
+  const t = String(title ?? '').normalize('NFC');
+  for (const [, a, b] of String(placeName ?? '').normalize('NFC').matchAll(/([\p{L}\p{M}]+)['\u2018\u2019\u02bb\u02bc\u2032\u00b4`]([\p{L}\p{M}]+)/gu)) {
+    if (new RegExp(`(?<![\\p{L}\\p{N}])${a} ${b}(?![\\p{L}\\p{N}])`, 'iu').test(t)) return `${a} ${b}`;
+  }
+  return t.match(/(?<![\p{L}\p{N}])\p{L}{2,} s(?=[ :])/u)?.[0] ?? '';
 }
 
 // The punctuation of a local name is Latin text and survives the letters around

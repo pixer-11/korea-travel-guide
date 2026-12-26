@@ -22,7 +22,7 @@ import { offTopicToken } from './lib/offtopic.mjs';
 import { topicKey, FILLER } from './lib/topic-key.mjs';
 import { liveTwinOf, noteLive, twinDecided } from './lib/live-twin.mjs';
 import { readFrontmatter } from './lib/frontmatter-edit.mjs';
-import { CONNECTOR_HEAD } from './lib/titles.mjs';
+import { CONNECTOR_HEAD, lostApostrophe } from './lib/titles.mjs';
 import { CURRENCY_WORDS_AFTER_ADJECTIVE, CURRENCY_WORDS_ALONE, CURRENCY_ADJECTIVES, CODED_AMOUNT_PATTERN, AMOUNT_DIGITS, SYMBOL_AFTER_DIGITS } from './lib/money-claim.mjs';
 import { eventKey, isEventTwin } from './lib/event-twin.mjs';
 import { identityRejection } from './lib/photo-verdict.mjs';
@@ -371,6 +371,9 @@ export function postProblems(p, { today = new Date().toISOString().slice(0, 10),
   // may write "the () pieces tour", so only brackets around a space or a leftover
   // separator: "Kok-Saray ( - )" passed the space-only rule (2026-12-26).
   if (/[(（[][\s,;|/·–—-]+[)）\]]|（）/.test(p.title)) issues.push(`BROKEN TITLE (empty brackets): ${p.f} — "${p.title}"`);
+  // "Saint Peter s Basilica" was live for months (2026-12-26).
+  const torn = lostApostrophe(p.title, p.placeName);
+  if (torn) issues.push(`BROKEN TITLE (apostrophe lost, "${torn}"): ${p.f} — "${p.title}"`);
 
   // A place.name that is really a leftover search-tag dump ("x / y restaurant / z vegan /")
   // renders in the fact box AND the schema. Length alone is NOT the signal:
