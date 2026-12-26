@@ -49,3 +49,26 @@ test('the Latin stand-ins come in a plain and a bold cut', () => {
     assert.deepEqual(cuts, ['100-599', '600-900'], name);
   }
 });
+
+// "Nhă´ng Nướng" on Japanese pages, one letter in Times on Korean and Chinese ones
+// (2026-12-26): their faces lack these letters, or claim them and set the accent aside.
+test('letters the CJK faces lack come from a Latin face, and only those', () => {
+  const css = readFileSync(join(SRC, 'styles/global.css'), 'utf8');
+  const covers = (family) => {
+    const faces = [...css.matchAll(new RegExp(`@font-face \\{ font-family: '${family}';[^}]*unicode-range: ([^;]+);`, 'g'))].map((m) => m[1]);
+    assert.ok(faces.length > 0, `${family} is gone`);
+    assert.equal(new Set(faces).size, 1, `${family}: every cut names the same letters`);
+    const ranges = faces[0].split(',').map((r) => r.trim().replace('U+', '').split('-').map((h) => parseInt(h, 16)));
+    return (c) => ranges.some(([a, b = a]) => c.codePointAt(0) >= a && c.codePointAt(0) <= b);
+  };
+  const stack = (lang, token) => css.slice(css.indexOf(`html[lang^='${lang}'] {`)).match(new RegExp(`--font-${token}: ([^;]+);`))[1].split(',').map((f) => f.trim().replace(/'/g, ''));
+  const sans = covers('Far Latin'), serif = covers('Far Latin Serif');
+  for (const c of 'ắềởẵộĐơưşğıİłřōē') assert.ok(sans(c), c);
+  for (const c of 'şğıİłřŌēū') assert.ok(serif(c), c);
+  for (const c of 'aZ0 é·の가中') assert.ok(!sans(c) && !serif(c), c);
+  for (const c of 'ắềởĐđơưă') assert.ok(!serif(c), `${c}: Noto Serif draws it well`);
+  assert.deepEqual(stack('ko', 'body').slice(0, 3), ['Pretendard Variable', 'Pretendard', 'Far Latin']);
+  assert.deepEqual(stack('ja', 'body').slice(0, 2), ['Narrow Degree', 'Far Latin']);
+  assert.equal(stack('zh', 'body')[0], 'Far Latin');
+  for (const l of ['ja', 'zh']) assert.equal(stack(l, 'display')[0], 'Far Latin Serif');
+});

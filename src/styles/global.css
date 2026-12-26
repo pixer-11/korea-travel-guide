@@ -1502,8 +1502,17 @@ main:has(> .hero-wall) :is(h2, h3, p, dd):lang(ja) { word-break: auto-phrase; }
    loaded ONLY on that language's pages (see BaseLayout), so English/Spanish
    readers download nothing extra. Spanish stays on Inter (Latin script).
    `lang` is the html attribute, and zh renders as "zh-Hans" → match on prefix. */
+/* Letters like ắ ề Đ ş ğ ł: Pretendard, YaHei and the Japanese faces have few or none.
+   On Windows single letters came out in Times inside a sans word, and Japanese pages set
+   the accent beside its letter, "Nhă´ng" (320 guides name a Vietnamese street or dish;
+   2026-12-26). Those letters alone come from the reader's own Latin face. The Japanese
+   and Chinese faces claim them and draw them badly, so there it stands in front. */
+@font-face { font-family: 'Far Latin'; src: local('Segoe UI'), local('SegoeUI'), local('Helvetica Neue'), local('HelveticaNeue'), local('Roboto'), local('Arial'); font-weight: 100 599; unicode-range: U+100-24F, U+1E00-1EFF; }
+@font-face { font-family: 'Far Latin'; src: local('Segoe UI Bold'), local('SegoeUI-Bold'), local('Helvetica Neue Bold'), local('HelveticaNeue-Bold'), local('Roboto Bold'), local('Roboto-Bold'), local('Arial Bold'), local('Arial-BoldMT'); font-weight: 600 900; unicode-range: U+100-24F, U+1E00-1EFF; }
+/* Noto Serif has the Vietnamese ones. It lacks ş ğ ł and sets the bar of ō aside. */
+@font-face { font-family: 'Far Latin Serif'; src: local('Cambria Bold'), local('Cambria-Bold'), local('Georgia Bold'), local('Georgia-Bold'); font-weight: 100 900; unicode-range: U+100-101, U+104-10F, U+112-127, U+12A-167, U+16A-19F, U+1A2-1AE, U+1B1-24F; }
 html[lang^='ko'] {
-  --font-body: 'Pretendard Variable', Pretendard, 'Pretendard Stand-in', system-ui, sans-serif;
+  --font-body: 'Pretendard Variable', Pretendard, 'Far Latin', 'Pretendard Stand-in', system-ui, sans-serif;
   /* 제목만 명조(함렡) — 라틴의 Fraunces 와 같은 세리프 성격이라 언어가 바뀌어도
      같은 브랜드로 읽힌다. 본문은 Pretendard 유지: 명조는 작은 글씨에서 획이 뭉갠다. */
   --font-display: 'Hahmlet', 'Hahmlet Stand-in', 'Hahmlet Stand-in Apple', 'Pretendard Variable', Pretendard, Georgia, serif;
@@ -1517,15 +1526,15 @@ html[lang^='ja'] {
      data for 18 seconds; the system faces are what Japanese and Chinese sites
      use. Headings keep the serif: that is the brand. Meiryo and BIZ UDP before
      system-ui, which on Windows is Yu Gothic UI, thin and narrow. */
-  --font-body: 'Narrow Degree', 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', 'BIZ UDPGothic', Meiryo, 'Yu Gothic Medium', system-ui, sans-serif;
-  --font-display: 'Noto Serif JP', 'Hiragino Mincho ProN', 'Yu Mincho', Georgia, serif;
+  --font-body: 'Narrow Degree', 'Far Latin', 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', 'BIZ UDPGothic', Meiryo, 'Yu Gothic Medium', system-ui, sans-serif;
+  --font-display: 'Far Latin Serif', 'Noto Serif JP', 'Hiragino Mincho ProN', 'Yu Mincho', Georgia, serif;
 }
 html[lang^='zh'] {
-  --font-body: 'PingFang SC', 'Noto Sans SC', 'Microsoft YaHei', system-ui, sans-serif;
+  --font-body: 'Far Latin', 'PingFang SC', 'Noto Sans SC', 'Microsoft YaHei', system-ui, sans-serif;
   /* One declaration only. A duplicate sans line below this used to win the
      cascade, so zh headings rendered gothic while the page downloaded the
      serif font it never used (design audit, 2026-08-08). */
-  --font-display: 'Noto Serif SC', 'Songti SC', 'PingFang SC', 'Microsoft YaHei', Georgia, serif;
+  --font-display: 'Far Latin Serif', 'Noto Serif SC', 'Songti SC', 'PingFang SC', 'Microsoft YaHei', Georgia, serif;
 }
 /* CJK display text needs a touch more weight/line-height than the Latin serif
    it replaces, or big headings look thin and cramped. */
