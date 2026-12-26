@@ -1,8 +1,6 @@
 ---
 title: 'Basilica of the Sagrada Familia: Barcelona Travel Guide'
-description: >-
-  Book a timed-entry ticket online at least 2-3 weeks ahead (longer in summer)
-  and arrive 15 minutes before your slot.
+description: 'How to visit the Sagrada Família: opening hours by season, tickets sold online only, the hours with the best light, the towers and the dress code.'
 country: Spain
 region: Barcelona
 category: attraction
@@ -27,109 +25,82 @@ gallery:
 place:
   id: ChIJk_s92NyipBIRUMnDG8Kq2Js
   name: Basilica of the Sagrada Familia
-  address: 'Carrer de Mallorca, 401, Eixample, 08013 Barcelona, Spain'
+  address: Carrer de Mallorca, 401, Eixample, 08013 Barcelona, Spain
   rating: 4.8
   userRatingsTotal: 343256
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=11229913421514525008&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=11229913421514525008&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 41.4036299
   lng: 2.1743558
-  busyness:
-    updated: '2026-07-23'
-    weekdayQuiet:
-      - 9
-      - 18
-      - 19
-    weekdayBusy:
-      - 12
-      - 13
-      - 14
-      - 15
-      - 16
-    weekendQuiet:
-      - 9
-      - 18
-      - 19
-    weekendBusy:
-      - 11
-      - 12
-      - 13
-      - 14
-      - 15
-      - 16
-      - 17
-    venueId: ven_734a32714b3847446e4d555249427069794e3239735f6b4a496843
   phone: +34 932 08 04 14
-  openingHours:
-    - 'Monday: 9:00 AM – 8:00 PM'
-    - 'Tuesday: 9:00 AM – 8:00 PM'
-    - 'Wednesday: 9:00 AM – 8:00 PM'
-    - 'Thursday: 9:00 AM – 8:00 PM'
-    - 'Friday: 9:00 AM – 8:00 PM'
-    - 'Saturday: 9:00 AM – 6:00 PM'
-    - 'Sunday: 10:30 AM – 8:00 PM'
+  hoursOmitted: 'Seasonal: Google keeps the April to September hours all year; from November to February the church closes at 6pm (sagradafamilia.org)'
 tags:
   - barcelona
   - Sagrada Familia
-quickAnswer: >-
-  Book a timed-entry ticket online at least 2-3 weeks ahead (longer in summer)
-  and arrive 15 minutes before your slot. Go for the first morning entry (9:00)
-  or the last of the day for softer light through the stained glass, and budget
-  90 minutes to 2 hours inside, more if you add a tower climb. The nearest metro
-  stop, Sagrada Família (Lines 2 and 5), puts you right at the door.
+quickAnswer: Buy a timed ticket online before you travel. The Sagrada Família sells them only on its own website and app, from about two months ahead. Go at 9am (10:30am on Sundays) for the calmest hour and the blue and green light, or late in the afternoon for the reds. Bring photo ID and come 15 minutes early, because latecomers aren't let in. Allow 60 to 90 minutes, plus 45 for a tower. Sagrada Família metro station (Lines 2 and 5) is right beside the church.
 faq:
   - q: How do I get to the Sagrada Família by public transport?
-    a: >-
-      Take the metro to Sagrada Família station, served by Line 2 (purple) and
-      Line 5 (blue). The exits open directly onto the plaza in front of the
-      basilica.
+    a: Take metro Line 2 or 5 to Sagrada Família station, right beside the church. Visitors with their own ticket go in at the Nativity façade, on Carrer de la Marina.
   - q: How far in advance should I book tickets?
-    a: >-
-      Book online at least 2-3 weeks ahead; in peak season (April-September)
-      popular time slots can sell out a month or more in advance.
+    a: Tickets go on sale about two months before the date, and only online. Book as soon as your day is fixed, above all between April and September or if you want the first or last slot.
   - q: How long should I plan to spend there?
-    a: >-
-      Allow 60-90 minutes for the nave, facades, and museum, plus another 45
-      minutes if you add a tower climb.
+    a: Allow 60-90 minutes for the nave, facades, and museum, plus another 45 minutes if you add a tower climb.
   - q: Is the tower climb worth it?
-    a: >-
-      Yes for the close-up spire views and rooftop panorama, but note there's
-      typically an elevator up and a narrow spiral staircase down, so it's less
-      suited to those with mobility issues or claustrophobia.
-  - q: What else is nearby worth visiting?
-    a: >-
-      Other Gaudí landmarks, Casa Milà and Casa Batlló, are a short metro ride
-      away on Passeig de Gràcia, and the surrounding Eixample district has
-      plenty of cafes and tapas bars for a post-visit break.
+    a: Yes, if the way down suits you. A lift takes you up to the pinnacles and the view over the city, but you walk down about 400 steps. Children under six and anyone with trouble walking, vertigo or claustrophobia can't go up.
+  - q: Is the Sagrada Família finished?
+    a: Not yet. The outside of its central tower was completed in February 2026, and at 172.5 metres it is now the tallest church in the world. Work inside that tower goes on through 2028, and the Glory façade is still to come.
 aiGenerated: true
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-26'
 ---
 
 ## Why go
 
-Antoni Gaudí's Basilica of the Sagrada Família, on Carrer de Mallorca in the Eixample district, is Barcelona's defining landmark and one of the most visited churches in the world, rated 4.8 from over 326,000 reviews. Construction began in 1882 and the building remains unfinished, which is part of its fascination: you're watching an active construction site that also happens to be a UNESCO World Heritage-listed masterpiece.
+The Sagrada Família, on Carrer de Mallorca in the Eixample district, is the church Antoni Gaudí gave more than forty years of his life to. Building began in 1882 and he took over the next year. When he died in 1926, only one of its bell towers was finished.
 
-Gaudí took over the project in 1883 and worked on it until his death in 1926, folding in his signature naturalistic forms, columns modeled on trees, ceilings that mimic forest canopies, facades dense with organic, almost melting stone. The current target for substantial completion has shifted many times over the decades, so treat any finish date you hear as provisional.
+2026 was a big year here. On 20 February the last piece of the cross went onto the central Tower of Jesus Christ. At 172.5 metres (566 feet), it makes this the tallest church in the world. Pope Leo XIV blessed the tower on 10 June, a hundred years to the day after Gaudí's death. The church still isn't finished: work inside the tower runs through 2027 and 2028, and the Glory façade is still to come. Some scaffolding is part of the view.
 
 ## Getting there
 
-The purpose-built Sagrada Família metro station (Lines 2, purple, and 5, blue) sits directly beneath the basilica, with exits opening onto Plaça de la Sagrada Família facing the Passion Façade. This is by far the easiest approach, no walking directions needed once you surface. Buses (routes including 19, 33, 34, 43, 44, and 50-series lines) also stop nearby along Carrer de Mallorca and Avinguda Gaudí, and the hop-on hop-off tourist buses include it as a standard stop.
-
-If arriving by taxi or rideshare, ask to be dropped on Carrer de Mallorca near the Nativity Façade side, which tends to have less pedestrian congestion than the Passion Façade plaza.
+- **Metro:** Sagrada Família station, on Line 2 (purple) and Line 5 (blue). The exits come up right beside the church.
+- **Bus:** lines 19, 33, 34, D50, H10 and B24 stop nearby.
+- **Entrance:** with your own ticket, go to the Nativity façade on Carrer de la Marina. If you surface on the Passion side, walk round the block.
 
 ## What to see
 
-The building has three facades, each telling a different part of Christ's story. The Nativity Façade (east, facing Carrer de Marina) is Gaudí's own work and the most ornate, carved with a riot of natural imagery. The Passion Façade (west) is starker and more angular, designed later by sculptor Josep Maria Subirachs based on Gaudí's sketches. The Glory Façade (south, the main entrance) is still being completed and is intended as the grandest of the three once finished.
+The church tells its story on its outside walls. The **Nativity façade**, on Carrer de la Marina, is Gaudí's own and the most richly carved, crowded with plants, animals and people. Together with the crypt, it is the part on UNESCO's World Heritage list. The **Passion façade**, on the opposite side, is bare and angular on purpose. Its figures are by the sculptor Josep Maria Subirachs. The **Glory façade** will be the main entrance one day and isn't finished.
 
-Inside, don't rush past the nave: the forest of branching columns and the play of light through the stained-glass windows (cool blues and greens on one side, warm oranges and reds on the other) are the reason to visit in person rather than look at photos. Time your visit around midday if possible, when sunlight activates the glass most dramatically.
+Inside, the columns branch like trees and the ceiling looks like the roof of a forest. Let the windows decide your hour. Morning sun lights the blues and greens on the Nativity side, and late-afternoon sun lights the reds and oranges on the Passion side.
 
-Consider adding a tower ascent (Nativity or Passion tower, booked as a separate ticket add-on) for close-up views of the spires and mosaic-tipped pinnacles, plus rooftop views over Barcelona. Note there's a lift up but often a narrow spiral staircase down, so it's not ideal for anyone with mobility concerns. The on-site museum in the basilica's lower level covers the building's history, Gaudí's design models, and ongoing construction plans, and is worth 20-30 minutes.
+The museum below the church shows Gaudí's plaster models and how the building grew out of them. Give it 20 to 30 minutes.
 
-## When to go and how long to stay
+## Going up a tower
 
-Early morning (opening, generally around 9:00), and late afternoon slots tend to have thinner crowds and better light angles for photos. Midday brings the biggest tour groups. A basic visit (nave, facades, museum) takes about 60-90 minutes; add 45 minutes if you're climbing a tower. Because it's an active construction site, expect some scaffolding somewhere on the exterior at any given time, this is normal and not a sign you've picked a bad moment to visit.
+You choose a tower, Nativity or Passion, when you buy the ticket. A lift takes you up. There is no lift down: you walk about 400 steps, as many as in a 23-storey building.
 
-## Nearby & practical tips
+- **Children:** nobody under six. Those aged 6 to 16 need an adult with them.
+- **Health:** you can't go up if you have trouble walking, vertigo, claustrophobia, or a heart or breathing problem.
+- **Bags:** they stay in a locker while you're up there.
+- **Weather:** the towers may close for safety. You then get the tower part of the ticket back.
 
-Tickets are timed-entry and should be bought online in advance directly through the official Sagrada Família website; walk-up availability is unreliable, especially April through September. Audio guides are available in multiple languages and are worth it given the density of symbolism. After visiting, the Eixample grid around the basilica has plenty of casual tapas spots and bakeries for a break, and it's a manageable walk or short metro ride to other Gaudí sites like Casa Milà and Casa Batlló along Passeig de Gràcia. Security screening is airport-style, so arrive with time to spare and keep bags small.
+## Hours and the best time
+
+The church opens at 9am from Monday to Saturday and at 10:30am on Sundays. Closing time changes with the season:
+
+- **November to February:** 6pm every day.
+- **March and October:** 7pm, but 6pm on Saturdays.
+- **April to September:** 8pm, but 6pm on Saturdays.
+- **25 and 26 December, 1 and 6 January:** open from 9am to 2pm only.
+
+From 9am to 10am is a quiet hour. You need earphones for any audio guide, and visitors are asked to keep quiet. The middle of the day, when the tour groups arrive, is the busiest.
+
+## Tickets and rules
+
+- **Buy online.** Tickets are sold on the official website and app only. On the spot, QR codes around the church sell whatever is left for that day.
+- **Bring photo ID.** Each ticket carries a name, and it can't be changed later.
+- **Be on time.** A ticket is valid only for the time on it. To move or cancel a visit, ask at least 48 hours ahead.
+- **Dress for a church.** Shorts and skirts must reach mid-thigh, and swimwear and see-through clothes are refused. Hats come off inside.
+- **Travel light.** Bags are checked at the door, food and drink aren't allowed in, and there are no lockers for suitcases.
+
+## Nearby
+
+Cross Carrer de la Marina to Plaça de Gaudí, where a pond mirrors the Nativity façade. Avinguda de Gaudí, lined with café terraces, leads from the church to Hospital de Sant Pau, another landmark of the same period. For more Gaudí, take Line 5 two stops to Diagonal for Casa Milà. Casa Batlló is a short walk further down Passeig de Gràcia.
