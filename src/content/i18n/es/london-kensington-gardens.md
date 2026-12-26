@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: london-kensington-gardens
-srcHash: '910f8edf10b7'
+srcHash: '03dfb322fe6f'
 title: 'Kensington Gardens: guía de viaje de Londres (4.7★)'
-description: En el barrio de Kensington, al oeste de Londres, se encuentra el parque real de Kensington Gardens, que abre todos los días de 6am a 9:30pm. Dentro de sus límites están el Palacio de Kensington, el Albert Memorial, la estatua de Peter Pan y el parque infantil en memoria de Diana, princesa de Gales. Tiene una valoración de 4.7★ (30,812 reseñas); aquí encontrará la opinión de los visitantes, los horarios y consejos prácticos.
-quickAnswer: Kensington Gardens es un parque real situado en Kensington, al oeste de Londres, y abre todos los días de 6am a 9:30pm. En su interior se encuentran el Palacio de Kensington (Kensington Palace), el Albert Memorial, la estatua de Peter Pan y el parque infantil en memoria de Diana, princesa de Gales (Diana, Princess of Wales Memorial Playground). Las estaciones de metro más próximas son Queensway y Lancaster Gate, en la línea Central, y High Street Kensington, en las líneas Circle y District. Las franjas más tranquilas son de 7am a 10am y de 8pm a 9pm entre semana, y de 7am a 9am y de 8pm a 9pm los fines de semana. Los fines de semana conviene evitar el tramo de 11am a 7pm, que es cuando más gente acude.
+description: 'Kensington Gardens, en Londres: hora de cierre según la época del año, horas tranquilas, metro más cercano, la estatua de Peter Pan y el parque infantil de Diana. 4.7★ (30,812 reseñas).'
+quickAnswer: 'Kensington Gardens es un parque real situado al oeste de Londres. En su interior se encuentran el Palacio de Kensington (Kensington Palace), el Albert Memorial, la estatua de Peter Pan y el parque infantil en memoria de Diana, princesa de Gales (Diana, Princess of Wales Memorial Playground). Abre todos los días a las 6am y cierra al anochecer: a las 4:30pm en diciembre y a las 9:30pm o más tarde en junio. Las estaciones de metro más próximas son Queensway y Lancaster Gate, en la línea Central, y High Street Kensington, en las líneas Circle y District. Vaya de 7am a 10am entre semana, o antes de las 9am el fin de semana. Los sábados y domingos, la mayor afluencia es de 11am a 7pm.'
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar Kensington Gardens?
-    a: Entre semana, las franjas tranquilas son de 7am a 10am y de 8pm a 9pm; los fines de semana, de 7am a 9am y de 8pm a 9pm. El sábado y el domingo es mejor evitar el tramo de 11am a 7pm, que es el de mayor afluencia. Las horas más sosegadas son las primeras de la mañana, justo después de que el parque abra a las 6am.
+    a: De 7am a 10am entre semana y de 7am a 9am los fines de semana. En verano, cuando el parque cierra tarde, vuelve a vaciarse a partir de las 8pm. El sábado y el domingo es mejor evitar el tramo de 11am a 7pm, que es el de mayor afluencia.
   - q: ¿Cuál es el horario de Kensington Gardens?
-    a: El parque abre los siete días de la semana de 6am a 9:30pm. Como el Palacio de Kensington y el parque infantil en memoria de Diana tienen horarios propios, es necesario consultarlos aparte.
+    a: Abre todos los días a las 6am y cierra al anochecer, de modo que la hora de cierre cambia cada pocas semanas. En 2027 es a las 4:30pm hasta el 17 de enero, a las 6pm desde el 22 de febrero, a las 8pm desde el 28 de marzo, a las 9pm desde el 5 de mayo, a las 9:45pm desde el 31 de mayo, a las 8pm desde el 30 de agosto y otra vez a las 4:30pm desde el 8 de noviembre. Como el Palacio de Kensington y el parque infantil en memoria de Diana tienen horarios propios, es necesario consultarlos aparte.
   - q: ¿Qué estación de metro queda más cerca de Kensington Gardens?
     a: En el lado norte están Queensway y Lancaster Gate, ambas en la línea Central. Para el palacio, la más próxima es High Street Kensington, en las líneas Circle y District. Si se dirige al Albert Memorial, puede bajarse en South Kensington y subir a pie por Exhibition Road.
   - q: ¿Cuánto tiempo conviene dedicar a Kensington Gardens?
@@ -35,7 +35,7 @@ Desde cada una de estas cuatro estaciones de metro se llega a pie en poco tiempo
 - **High Street Kensington** (líneas Circle y District): queda al suroeste y es la mejor opción para el Palacio de Kensington.
 - **South Kensington** (líneas Piccadilly, Circle y District): obliga a subir a pie un buen trecho por Exhibition Road hasta el Albert Memorial. Resulta muy cómoda si piensa combinar el parque con los museos.
 
-El horario del parque es el mismo todos los días, de 6am a 9:30pm. El Palacio de Kensington tiene horario y entradas propios, de modo que conviene consultar la web de Historic Royal Palaces antes de organizar la jornada en torno a la visita.
+El parque abre todos los días a las 6am y cierra al anochecer, así que la hora de cierre depende de la época del año: las 4:30pm de principios de noviembre a mediados de enero, las 8pm a principios de abril y las 9:45pm en la primera mitad de junio. En la web de The Royal Parks figura la hora de la semana de su visita. El Palacio de Kensington tiene horario y entradas propios, de modo que conviene consultar la web de Historic Royal Palaces antes de organizar la jornada en torno a la visita.
 
 ## Del estanque redondo a las fuentes italianas
 
@@ -59,9 +59,9 @@ Las Serpentine Galleries exponen arte contemporáneo en dos edificios. Serpentin
 
 ## Cuándo ir: primeras horas y fines de semana
 
-Según los datos de afluencia de Kensington Gardens, las franjas tranquilas son de 7am a 10am y de 8pm a 9pm entre semana, y de 7am a 9am y de 8pm a 9pm los fines de semana. Un día laborable, como mucho tendrá que compartir algún sendero.
+Según los datos de afluencia de Kensington Gardens, la franja tranquila es de 7am a 10am entre semana y de 7am a 9am los fines de semana. En verano, cuando el parque cierra tarde, vuelve la calma desde las 8pm. Un día laborable, como mucho tendrá que compartir algún sendero.
 
-Los fines de semana la situación cambia. Procure no llegar el sábado o el domingo entre las 11am y las 7pm, cuando el parque registra su mayor afluencia. Lo primero en llenarse son la entrada del parque infantil y los Jardines Italianos. Si solo puede ir en fin de semana, madrugue: las puertas abren a las 6am y, a las 7am, el Broad Walk es casi exclusivo de corredores y personas que pasean al perro. También puede acudir después de las 7pm, con margen aún antes del cierre de las 9:30pm.
+Los fines de semana la situación cambia. Procure no llegar el sábado o el domingo entre las 11am y las 7pm, cuando el parque registra su mayor afluencia. Lo primero en llenarse son la entrada del parque infantil y los Jardines Italianos. Si solo puede ir en fin de semana, madrugue: las puertas abren a las 6am y, a las 7am, el Broad Walk es casi exclusivo de corredores y personas que pasean al perro. De principios de mayo a mediados de agosto también puede acudir después de las 7pm, porque el parque cierra a las 9pm o más tarde.
 
 ## Normas de convivencia en el Broad Walk
 

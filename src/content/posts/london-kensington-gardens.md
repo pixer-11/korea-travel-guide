@@ -1,6 +1,6 @@
 ---
 title: 'Kensington Gardens: London Travel Guide (4.7★)'
-description: Kensington Gardens is a royal park in Kensington, west London, open 6am–9:30pm every day, with Kensington Palace, the Albert Memorial, the Peter Pan statue and the Diana, Princess of Wales Memorial Playground all inside it. 4.7★ (30,812 reviews). What visitors say, hours, and tips.
+description: 'Kensington Gardens, London: closing times by season, quiet hours, the nearest Tube stations, the Peter Pan statue and the Diana playground. 4.7★ (30,812 reviews).'
 country: United Kingdom
 region: London
 category: attraction
@@ -24,36 +24,25 @@ gallery:
 place:
   id: ChIJPaOn4FAFdkgRfLe2KIKp7mI
   name: Kensington Gardens
-  address: 'London, UK'
+  address: London, UK
   rating: 4.7
   userRatingsTotal: 30812
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=7128821636667979644&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=7128821636667979644&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 51.506986999999995
   lng: -0.179165
   phone: +44 300 061 2000
-  openingHours:
-    - 'Monday: 6:00 AM – 9:30 PM'
-    - 'Tuesday: 6:00 AM – 9:30 PM'
-    - 'Wednesday: 6:00 AM – 9:30 PM'
-    - 'Thursday: 6:00 AM – 9:30 PM'
-    - 'Friday: 6:00 AM – 9:30 PM'
-    - 'Saturday: 6:00 AM – 9:30 PM'
-    - 'Sunday: 6:00 AM – 9:30 PM'
   busyness:
     updated: 2026-10-03T00:00:00.000Z
     weekdayQuiet:
       - 7
       - 8
       - 9
-      - 20
     weekdayBusy:
       - 15
     weekendQuiet:
       - 7
       - 8
-      - 20
     weekendBusy:
       - 11
       - 12
@@ -64,39 +53,25 @@ place:
       - 17
       - 18
     venueId: ven_496d37704b494b32654c6652676b64464146346e4f61504a496843
+  hoursOmitted: Closes at dusk, from 4:30pm in December to 9:45pm in June; Google shows a summer 9:30pm all year (royalparks.org.uk)
 tags:
   - london
   - park
-quickAnswer: Kensington Gardens is a royal park in Kensington, west London, open 6am–9:30pm every day, with Kensington Palace, the Albert Memorial, the Peter Pan statue and the Diana, Princess of Wales Memorial Playground all inside it. The nearest Tube stops are Queensway and Lancaster Gate (Central line) or High Street Kensington (Circle and District lines). The quiet windows run 7am–10am and 8pm–9pm on weekdays and 7am–9am and 8pm–9pm at weekends, and at weekends you should avoid 11am–7pm, when it is busiest.
+quickAnswer: Kensington Gardens is a royal park in west London, with Kensington Palace, the Albert Memorial, the Peter Pan statue and the Diana, Princess of Wales Memorial Playground all inside it. It opens at 6am every day and closes at dusk, which means 4:30pm in December and 9:30pm or later in June. The nearest Tube stops are Queensway and Lancaster Gate (Central line) or High Street Kensington (Circle and District lines). Come between 7am and 10am on a weekday, or before 9am at a weekend. Saturdays and Sundays are busiest from 11am to 7pm.
 faq:
   - q: When is the quietest time to visit Kensington Gardens?
-    a: >-
-      The quiet windows are 7am–10am and 8pm–9pm on weekdays and 7am–9am and 8pm–9pm on weekends. At weekends,
-      avoid 11am–7pm, the busiest stretch. Early mornings after the 6am opening
-      are the calmest.
+    a: Between 7am and 10am on weekdays and between 7am and 9am at weekends. In summer, when the gates stay open late, it empties out again after 8pm. At weekends, avoid 11am–7pm, the busiest stretch.
   - q: What are the opening hours of Kensington Gardens?
-    a: >-
-      The listed hours are 6am to 9:30pm, seven days a week. Kensington Palace
-      and the Diana Memorial Playground set their own hours, so check those
-      separately.
+    a: The gates open at 6am every day and close at dusk, so closing time changes every few weeks. In 2027 it's 4:30pm until 17 January, 6pm from 22 February, 8pm from 28 March, 9pm from 5 May, 9:45pm from 31 May, 8pm from 30 August and 4:30pm again from 8 November. Kensington Palace and the Diana Memorial Playground set their own hours, so check those separately.
   - q: Which Tube station is closest to Kensington Gardens?
-    a: >-
-      Queensway and Lancaster Gate (Central line) are on the north side. High
-      Street Kensington (Circle and District lines) is nearest the palace. South
-      Kensington works for the Albert Memorial via Exhibition Road.
+    a: Queensway and Lancaster Gate (Central line) are on the north side. High Street Kensington (Circle and District lines) is nearest the palace. South Kensington works for the Albert Memorial via Exhibition Road.
   - q: How long should I spend in Kensington Gardens?
-    a: >-
-      Two to three hours covers the Round Pond, the Italian Gardens, the Peter
-      Pan statue and the Albert Memorial at an easy pace. Allow more with
-      children or if you're touring Kensington Palace.
+    a: Two to three hours covers the Round Pond, the Italian Gardens, the Peter Pan statue and the Albert Memorial at an easy pace. Allow more with children or if you're touring Kensington Palace.
   - q: What is near Kensington Gardens?
-    a: >-
-      Hyde Park and the Serpentine are just east across West Carriage Drive. The
-      Royal Albert Hall is opposite the Albert Memorial. The South Kensington
-      museums are a short walk south down Exhibition Road.
+    a: Hyde Park and the Serpentine are just east across West Carriage Drive. The Royal Albert Hall is opposite the Albert Memorial. The South Kensington museums are a short walk south down Exhibition Road.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-06'
+updatedDate: '2026-12-26'
 ---
 
 ## A palace on one side, a pond below
@@ -116,7 +91,7 @@ Four Tube stations each leave you a short walk from a gate:
 - **High Street Kensington** (Circle and District lines): the south-west, best for Kensington Palace.
 - **South Kensington** (Piccadilly, Circle and District lines): a longer walk up Exhibition Road to the Albert Memorial. It works well if you're combining the park with the museums.
 
-The park lists the same hours every day, 6am to 9:30pm. Kensington Palace has its own tickets and its own hours, so check the Historic Royal Palaces website before you plan the day around it.
+The park opens at 6am every day and closes at dusk, so closing time moves with the season: 4:30pm from early November to mid-January, 8pm at the start of April, 9:45pm in the first half of June. The Royal Parks website gives the time for the week you're there. Kensington Palace has its own tickets and its own hours, so check the Historic Royal Palaces website before you plan the day around it.
 
 ## From the Round Pond to the Italian fountains
 
@@ -140,9 +115,9 @@ The Serpentine Galleries show contemporary art in two buildings. Serpentine Sout
 
 ## When to go: early mornings and weekends
 
-The crowd data for Kensington Gardens marks 7am–10am and 8pm–9pm as the quiet windows on weekdays, and 7am–9am and 8pm–9pm on weekends. On a weekday you'll rarely have to share much more than a path.
+The crowd data for Kensington Gardens marks 7am–10am as the quiet window on weekdays and 7am–9am at weekends. In summer, when the park stays open late, it's quiet again from 8pm. On a weekday you'll rarely have to share much more than a path.
 
-Weekends are different. Try not to arrive between 11am and 7pm on a Saturday or Sunday, when the park is at its busiest. The playground gate and the Italian Gardens fill first. If a weekend is your only option, go early. The gates open at 6am, and by 7am the Broad Walk mostly belongs to dog walkers and runners. Or come after 7pm, while there's still time before the 9:30pm close.
+Weekends are different. Try not to arrive between 11am and 7pm on a Saturday or Sunday, when the park is at its busiest. The playground gate and the Italian Gardens fill first. If a weekend is your only option, go early. The gates open at 6am, and by 7am the Broad Walk mostly belongs to dog walkers and runners. From early May to mid-August you can also come after 7pm, because the gates stay open until 9pm or later.
 
 ## Manners on the Broad Walk
 
